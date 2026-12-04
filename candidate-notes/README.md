@@ -66,6 +66,12 @@
 - [X: sharp_maker の投稿](https://x.com/sharp_maker/status/2128318342293561406)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2120657713353097364)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2120657279779471868)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2120656998736023877)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2120623978041721162)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2120559885872251335)
@@ -88,6 +94,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: old_pgmrs_will の投稿](https://x.com/old_pgmrs_will/status/2120544751284023596)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
+- [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2120659877559427150)
+  - 公開に必須の根拠がそろっていません。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2120640992244294047)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2120561438041501994)
@@ -134,6 +142,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: flxrnc の投稿](https://x.com/flxrnc/status/2116506488193650942)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: fixedseed の投稿](https://x.com/fixedseed/status/2120659146471350655)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2120609500118069489)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: dextune の投稿](https://x.com/dextune/status/2120577296490745904)
