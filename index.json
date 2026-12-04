@@ -1,5 +1,5 @@
 {
-  "count": 2025,
+  "count": 2042,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11277,6 +11277,22 @@
       "path": "articles/2026-11-06-author-after-courting-trump-corporate-america-faces-a-democratic-reckoning.md"
     },
     {
+      "name": "Agents Are Software: Introducing the Next Chapter of Redis Iris",
+      "genre": "article",
+      "url": "https://redis.io/blog/agents-are-software-introducing-the-next-chapter-of-redis-iris/",
+      "published": "2026-11-04",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagasawatsubasa/status/2119272195792965766"
+      ],
+      "fetched_at": "2026-12-04T10:33:56.933408+00:00",
+      "path": "articles/2026-11-04-author-agents-are-software-introducing-the-next-chapter-of-redis-iris.md"
+    },
+    {
       "name": "Almost no one uses AI agents to book their Uber, company says",
       "genre": "article",
       "url": "https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/",
@@ -11325,6 +11341,24 @@
       ],
       "fetched_at": "2026-11-16T08:16:42.142206+00:00",
       "path": "articles/2026-11-13-author-an-update-on-our-recent-security-incident.md"
+    },
+    {
+      "name": "Ancient Cemetery Discovered in Northern Egypt",
+      "genre": "article",
+      "url": "https://archaeology.org/news/2026/11/19/ancient-cemetery-discovered-in-northern-egypt/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はAhram Onlineの報道を要約している。Ahram Onlineには初期ローマ時代に及ぶ可能性、数百の石棺、埋葬者の社会階層についての記述があるが、Archaeology Magazineの記事にはないため、記事の主張として扱っていない。発掘成果の独立検証は行っていない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/RheaJohnson_MC/status/2123896239569895760"
+      ],
+      "fetched_at": "2026-12-04T10:26:27.190082+00:00",
+      "path": "articles/2026-11-19-author-ancient-cemetery-discovered-in-northern-egypt.md"
     },
     {
       "name": "Anthropic’s IPO Is Said to Be Multiple Times Oversubscribed",
@@ -11533,6 +11567,24 @@
       ],
       "fetched_at": "2026-11-30T13:36:14.249870+00:00",
       "path": "articles/2026-11-10-author-cncf-openshell-sandbox-ai.md"
+    },
+    {
+      "name": "CPython 0-Day Vulnerabilities Threaten the AI Supply Chain",
+      "genre": "article",
+      "url": "https://runsybil.com/blog/cpython-0-day-vulnerabilities-threaten-the-ai-supply-chain",
+      "published": "2026-11-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事のサンドボックス脱出・コード実行の実証や、各組織の対応に関する記述はRunSybilの報告。CPythonのissueはクラッシュにつながる不具合を記録しているが、記事の攻撃影響全体を独立に確認する資料ではない。記事公開後の2026-12-01付RunSybil記事はHugging Face Transformers 5.22.2以降の緩和策を案内しているため、元記事の「未修正」記述は公開時点の説明として読む必要がある。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2119568655239303566"
+      ],
+      "fetched_at": "2026-12-04T10:30:39.854306+00:00",
+      "path": "articles/2026-11-03-author-cpython-0-day-vulnerabilities-threaten-the-ai-supply-chain.md"
     },
     {
       "name": "Cerebras secures Microsoft as a customer",
@@ -12169,6 +12221,24 @@
       ],
       "fetched_at": "2026-11-10T11:18:42Z",
       "path": "articles/2026-11-06-author-design-the-muse-app-just-for-you.md"
+    },
+    {
+      "name": "Draft in Parallel, Condition Through Depth: Adjacent Causal Injection for Speculative Decoding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2609.36173",
+      "published": "2026-09-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スループットと受理長の数値は論文著者による実験結果の報告であり、独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2119598854936961382"
+      ],
+      "fetched_at": "2026-12-04T10:32:35.491627+00:00",
+      "path": "articles/2026-09-28-author-draft-in-parallel-condition-through-depth-adjacent-causal-injection-for-speculat.md"
     },
     {
       "name": "Dreaming with a dynamic workflow",
@@ -13800,6 +13870,22 @@
       "path": "articles/2026-11-01-author-my-youtube-tier-list-six-years-later.md"
     },
     {
+      "name": "NVIDIA AI Day Seoul Highlights Korea’s Advances in Sovereign, Agentic and Physical AI — Live Updates",
+      "genre": "article",
+      "url": "https://blogs.nvidia.com/ai-day-seoul-2026/",
+      "published": "2026-11-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NVIDIAAI/status/2119656485420708034"
+      ],
+      "fetched_at": "2026-12-04T10:33:53.935147+00:00",
+      "path": "articles/2026-11-08-author-nvidia-ai-day-seoul-highlights-korea-s-advances-in-sovereign-agentic-and-physica.md"
+    },
+    {
       "name": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
       "genre": "article",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
@@ -14316,6 +14402,24 @@
       "path": "articles/2026-11-13-author-sckit-abuses-screenconnect-to-deploy-remote-access-and-target-technician-session.md"
     },
     {
+      "name": "Sagittarius Season 2026: Sun Enters Sagittarius Nov. 22",
+      "genre": "article",
+      "url": "https://morethanastrology.com/planets-transits/sagittarius-season-2026-sun-enters-sagittarius-nov-22/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "天体位置・日時は記事の発行元がAstronomy Engineで計算したと説明していますが、この記事では計算の独立検証は確認できていません。星座別の意味や行動提案は占星術上の解釈です。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/RheaJohnson_MC/status/2123896239569895760"
+      ],
+      "fetched_at": "2026-12-04T10:29:34.311835+00:00",
+      "path": "articles/2026-11-17-author-sagittarius-season-2026-sun-enters-sagittarius-nov.-22.md"
+    },
+    {
       "name": "SalesforceとOpenAI、ChatGPTforceを発表",
       "genre": "article",
       "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-and-OpenAI-Introduce-ChatGPTforce-Bringing-the-Power-of-the-1-AI-CRM-into-ChatGPT/default.aspx",
@@ -14407,6 +14511,24 @@
       "path": "articles/2026-11-02-author-sparks-of-weight-space-programming-llms-can-natively-read-write-neural-network-w.md"
     },
     {
+      "name": "SpecOPD: Branch-Parallel On-Policy Distillation for Speculative Decoding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.02846",
+      "published": "2026-11-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・受理長の改善値は論文の評価条件と構成に依存する著者報告。異なる環境での再現性や汎用的な効果はここでは独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2119482330033316332"
+      ],
+      "fetched_at": "2026-12-04T10:24:50.456318+00:00",
+      "path": "articles/2026-11-02-author-specopd-branch-parallel-on-policy-distillation-for-speculative-decoding.md"
+    },
+    {
       "name": "Speculative Self-Distillation enables Efficient Knowledge Internalization",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.12016",
@@ -14477,6 +14599,22 @@
       "path": "articles/2026-11-09-author-telegram-bot-api-10.4-html.md"
     },
     {
+      "name": "Terminal-RSI: Recursive Self-Improving Terminal Agents via Recursive Self-Rewrite and Policy-Refine",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.22192",
+      "published": "2026-10-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2119656988195844436"
+      ],
+      "fetched_at": "2026-12-04T10:34:08.883741+00:00",
+      "path": "articles/2026-10-15-author-terminal-rsi-recursive-self-improving-terminal-agents-via-recursive-self-rewrite.md"
+    },
+    {
       "name": "The Complete Guide to Building Skills for Claude",
       "genre": "article",
       "url": "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf",
@@ -14491,6 +14629,24 @@
       ],
       "fetched_at": "2026-11-18T21:16:27.801951+00:00",
       "path": "articles/2026-01-29-author-the-complete-guide-to-building-skills-for-claude.md"
+    },
+    {
+      "name": "The Dolphin Man – the phenomenon of Jacques Mayol",
+      "genre": "article",
+      "url": "https://alertdiver.eu/en_US/blog/the-dolphin-man-the-phenomenon-of-jacques-mayol/",
+      "published": "2026-01-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記録や生理学的説明は記事中の著者の叙述・紹介として記載されている。引用された研究の詳細な検証条件は記事だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/RheaJohnson_MC/status/2123896239569895760"
+      ],
+      "fetched_at": "2026-12-04T10:28:36.254525+00:00",
+      "path": "articles/2026-01-08-author-the-dolphin-man-the-phenomenon-of-jacques-mayol.md"
     },
     {
       "name": "The Johnson brothers — AIキャラを「家族」に増やす成長プレイブック",
@@ -14511,6 +14667,24 @@
       ],
       "fetched_at": "2026-11-08T06:51:00+00:00",
       "path": "articles/2026-10-16-y0urdumble-dumble-the-johnson-brothers-ai.md"
+    },
+    {
+      "name": "The Sky This Week from November 20 to 27: Uranus at opposition",
+      "genre": "article",
+      "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-november-20-to-27-2026/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "時刻・高度・方角は記事が示す米国中部の基準位置または現地時刻に基づくものがあり、観測地によって見え方やイベント時刻は異なります。記事中の観望説明は著者による案内で、独立した実地検証を示すものではありません。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/RheaJohnson_MC/status/2123896239569895760"
+      ],
+      "fetched_at": "2026-12-04T10:28:49.113089+00:00",
+      "path": "articles/2026-11-20-author-the-sky-this-week-from-november-20-to-27-uranus-at-opposition.md"
     },
     {
       "name": "The Surprising Effectiveness of Deleting Weights in LLM Post-Training",
@@ -14582,6 +14756,24 @@
       ],
       "fetched_at": "2026-11-10T05:45:12Z",
       "path": "articles/2026-10-23-oliver-jensen-mateo-wang-litellm-the-attack-chain-behind-the-v1.107.0-litellm-release.md"
+    },
+    {
+      "name": "The companies ahead use Claude",
+      "genre": "article",
+      "url": "https://www.theaireport.ai/newsletter/the-companies-ahead-use-claude",
+      "published": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値はThe AI Reportのベンチマーク回答者による自己申告の集計で、全企業を代表するとは確認できない。また、AI導入段階とClaude利用の関連を示すスナップショットであり、Claude利用が導入段階の進展をもたらす証拠ではない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/tetumemo/status/2119576959449763989"
+      ],
+      "fetched_at": "2026-12-04T10:32:22.574785+00:00",
+      "path": "articles/2026-11-08-author-the-companies-ahead-use-claude.md"
     },
     {
       "name": "The components of agent memory",
@@ -14656,6 +14848,24 @@
       ],
       "fetched_at": "2026-11-10T06:22:24Z",
       "path": "articles/2026-10-30-chris-porter-nvidia-things-that-go-beep-in-the-night-agentic-ai-joins-the-search-for-extraterrestria.md"
+    },
+    {
+      "name": "This Week's Sky at a Glance, November 20–29",
+      "genre": "article",
+      "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-november-20-29/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事のコメント欄で、Algolの極小時刻について記事本文とSky & Telescopeの別ページで異なる値が示されているとの指摘があります。本文の時刻を確定情報として扱わないでください。観望案内は対象期間・観測地に依存します。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/RheaJohnson_MC/status/2123896239569895760"
+      ],
+      "fetched_at": "2026-12-04T10:28:45.822681+00:00",
+      "path": "articles/2026-11-20-author-this-week-s-sky-at-a-glance-november-20-29.md"
     },
     {
       "name": "Threat Overview of ARTEX Autonomous Penetration Testing Framework",
@@ -15466,6 +15676,24 @@
       "path": "articles/2026-10-01-bernat-vadell-ai.md"
     },
     {
+      "name": "ローカルLLM利用のクリニックを受診してみた　PCマニアの院長が自力で構築、その導入効果は？",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/09/2000002916/",
+      "published": "2026-11-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「事務員1人分くらい」の効果や患者数増加への寄与は院長の説明で、記事も効果の定量化は難しく季節要因もあるとしている。独立した効果測定の結果ではない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/topitmedia/status/2119570680161374611"
+      ],
+      "fetched_at": "2026-12-04T10:30:54.806763+00:00",
+      "path": "articles/2026-11-09-author-llm-pc.md"
+    },
+    {
       "name": "仕様書インスペクションの Agent 試作と評価の仕組み",
       "genre": "article",
       "url": "https://engineering.dena.com/blog/2026/10/intern-2026-daaq-agent/",
@@ -15556,6 +15784,22 @@
       ],
       "fetched_at": "2026-11-10T12:05:03+09:00",
       "path": "articles/2026-10-14-jarvis11x-2dae9ce2.md"
+    },
+    {
+      "name": "北海道大学、電子線照射で単純立方構造の銀結晶を観察",
+      "genre": "article",
+      "url": "https://www.global.hokudai.ac.jp/news/28597/",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RheaJohnson_MC/status/2123896239569895760"
+      ],
+      "fetched_at": "2026-12-04T10:26:57.931564+00:00",
+      "path": "articles/2026-11-19-author-04e8c3b1.md"
     },
     {
       "name": "吉田修平氏、インディーゲーム開発へのAI活用と創造性について語る",
@@ -15700,6 +15944,24 @@
       ],
       "fetched_at": "2026-12-01T06:46:04.246752+00:00",
       "path": "articles/2026-11-27-author-sns.md"
+    },
+    {
+      "name": "每周福利｜100M Tokens 等你领取！",
+      "genre": "article",
+      "url": "https://autoclaw.zhipuai.cn/blog/news/M11W4/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "活動は北京时间 2026-11-29 23:59 に終了し、特典も同時刻に失効したため、現在は利用できない。Tokens の具体的な用途や対象モデルは記事に記載されていない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/20060702zyl/status/2124115568316059693"
+      ],
+      "fetched_at": "2026-12-04T10:32:24.370600+00:00",
+      "path": "articles/2026-11-20-author-100m-tokens.md"
     },
     {
       "name": "没入型体験施設の写真から人を消す──サマーインターンで挑んだワンダリア横浜の技術検証",
@@ -15871,6 +16133,40 @@
       ],
       "fetched_at": "2026-12-02T10:19:57.417242+00:00",
       "path": "articles/2026-11-10-author-85-3000.md"
+    },
+    {
+      "name": "電子線照射で単純立方構造の銀ナノ結晶を生成・観察",
+      "genre": "article",
+      "url": "https://www.jst.go.jp/pr/announce/20261021-4/index.html",
+      "published": "2026-10-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RheaJohnson_MC/status/2123896239569895760"
+      ],
+      "fetched_at": "2026-12-04T10:27:34.582689+00:00",
+      "path": "articles/2026-10-21-author-2641471a.md"
+    },
+    {
+      "name": "魔搭社区「魔粒体系」正式上线！",
+      "genre": "article",
+      "url": "https://www.modelscope.cn/posts/435591",
+      "published": "2026-08-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "每日额度、奖励条件、消耗量及账号绑定要求は記事掲載者の説明。個別モデル・サービスでの適用条件や利用上限、記載の数値が現在も有効かは、参照した記事だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xiao_wang24004/status/2123899444777390233"
+      ],
+      "fetched_at": "2026-12-04T10:25:18.299326+00:00",
+      "path": "articles/2026-08-10-author-831fe7ae.md"
     },
     {
       "name": "세무사 수석 ‘AI 부정’ 자백…인력공단, 국가자격시험 전수조사 [종합]",
