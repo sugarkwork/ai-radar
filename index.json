@@ -1,5 +1,5 @@
 {
-  "count": 2019,
+  "count": 2021,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11004,6 +11004,22 @@
     {
       "name": "AIで業務自動化するには「AIシステム基盤」が要る",
       "genre": "article",
+      "url": "https://x.com/xb_bittensor/status/2126505987578466766/video/1",
+      "published": "2026-11-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2127592922099134887"
+      ],
+      "fetched_at": "2026-12-01T06:39:34.313769+00:00",
+      "path": "articles/2026-11-28-author-ai-ai-2d369de5b86823e7.md"
+    },
+    {
+      "name": "AIで業務自動化するには「AIシステム基盤」が要る",
+      "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-28-ai-system-kiban-gyomu-jidoka.html",
       "published": "2026-11-28",
       "flags": [
@@ -14902,6 +14918,24 @@
       ],
       "fetched_at": "2026-11-30T00:19:12.775228+00:00",
       "path": "articles/2026-11-09-author-which-claude-model-should-you-build-with-fable-opus-sonnet-or-haiku.md"
+    },
+    {
+      "name": "WorldFoundry: Towards Unified Infrastructure for World Intelligence",
+      "genre": "article",
+      "url": "https://arxiv.org/pdf/2611.10771",
+      "published": "2026-11-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能やカタログ数は論文の記載に基づく。独立した実機検証や性能比較の裏付けとしては扱わない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120352321519415489"
+      ],
+      "fetched_at": "2026-12-01T05:41:23.804253+00:00",
+      "path": "articles/2026-11-07-author-worldfoundry-towards-unified-infrastructure-for-world-intelligence-910aae2237d99053.md"
     },
     {
       "name": "WorldFoundry: Towards Unified Infrastructure for World Intelligence",
