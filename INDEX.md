@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2097 件 — リポジトリ 1464, リンク集 136, 記事 428, モデル 55, プロンプト 14 / ⚑ 要確認 1747 件
+収録 2099 件 — リポジトリ 1464, リンク集 136, 記事 430, モデル 55, プロンプト 14 / ⚑ 要確認 1749 件
 
 ## リポジトリ（1464）
 
@@ -2080,9 +2080,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（428）
+## 記事（430）
 
-### 記事（357）
+### 記事（359）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2263,6 +2263,7 @@
 - **[Mellum2.1 Gets to Work: A Fast Open Model for Coding Agents](articles/2026-10-08-author-mellum2.1-gets-to-work-a-fast-open-model-for-coding-agents.md)** ⚑
 - **[MemT-1.0: Towards Memory-Native Evolution](articles/2026-10-19-author-memt-1.0-towards-memory-native-evolution.md)** ⚑
 - **[Meta AIのMuse、3日使い倒して分かった始め方と使いどころ。Xの評判185件の調査レポートと、チャットから自宅PCのCodex・Claude Codeを動かすSkillを配布します](articles/2026-10-29-author-meta-ai-muse-3-x-185-pc-codex-claude-code-skill.md)** ⚑
+- **[Meta AIのMuse、日本提供開始時の招待コード案内](articles/2026-10-23-author-meta-ai-muse.md)** ⚑
 - **[Metatron — A Promptable Whole-Body Execution Layer for Humanoids](articles/2026-10-01-author-metatron-a-promptable-whole-body-execution-layer-for-humanoids.md)** ⚑
 - **[MetaのAIエージェント向けフロンティアモデル「Muse Wonder」発表と公称ベンチマーク](articles/2026-10-13-author-meta-ai-muse-wonder.md)** ⚑
 - **[Microsoft 365の大規模障害まとめ（2026年11月）](articles/2026-11-14-author-microsoft-365-2026-11.md)** ⚑
@@ -2275,6 +2276,7 @@
 - **[Muse「スペース」で作る日常向けツールの作例と選び方](articles/2026-11-07-author-muse.md)** ⚑
 - **[Museで試作し入力素材をSeedanceへ引き継ぐ動画制作案](articles/2026-10-26-jarvis11x-muse-seedance.md)** ⚑  @jarvis11x
 - **[MuseのシステムファイルをZIPにまとめ、AIと内容を確認する](articles/2026-11-07-author-muse-zip-ai.md)** ⚑
+- **[Museのトークン消費が気になるので、画像と動画の生成はMeta AIに投げてみた](articles/2026-11-11-author-muse-meta-ai.md)** ⚑
 - **[My YouTube tier list, six years later](articles/2026-11-01-author-my-youtube-tier-list-six-years-later.md)**
 - **[NVIDIA AI Day Seoul Highlights Korea’s Advances in Sovereign, Agentic and Physical AI — Live Updates](articles/2026-11-08-author-nvidia-ai-day-seoul-highlights-korea-s-advances-in-sovereign-agentic-and-physica.md)**
 - **[NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](articles/2026-12-01-author-nvidia-s-justin-boitano-building-the-technology-foundation-for-safe-secure-agent.md)** ⚑
@@ -2966,6 +2968,7 @@
 - [Mellum2.1 Gets to Work: A Fast Open Model for Coding Agents](articles/2026-10-08-author-mellum2.1-gets-to-work-a-fast-open-model-for-coding-agents.md) — unverified / 記事は評価結果の図を掲載していますが、本文だけでは評価スコアや再現に必要な全条件を確認できません。投稿者のRTX 3080上の速度・PA Coreスコアは投稿者による報告で、独立検証は確認できていません。
 - [MemT-1.0: Towards Memory-Native Evolution](articles/2026-10-19-author-memt-1.0-towards-memory-native-evolution.md) — unverified / 性能値やベンチマーク結果は論文著者による報告で、今回、独立した再現・実機評価は確認していない。論文のCode欄は公式リポジトリにリンクするが、ソフトウェアの利用条件は論文と異なる。
 - [Meta AIのMuse、3日使い倒して分かった始め方と使いどころ。Xの評判185件の調査レポートと、チャットから自宅PCのCodex・Claude Codeを動かすSkillを配布します](articles/2026-10-29-author-meta-ai-muse-3-x-185-pc-codex-claude-code-skill.md) — unverified / Skillの配布物の内容や利用条件、記事に記載された利用結果は独立確認していない。
+- [Meta AIのMuse、日本提供開始時の招待コード案内](articles/2026-10-23-author-meta-ai-muse.md) — unverified / 招待コード「ESYY13」の利用可能枠、現在の有効性、トークンの金銭換算額は未確認。投稿者は数量限定と述べ、別の投稿では30枠が約2時間でなくなったとしているため、現在利用できるとは限らない。
 - [Metatron — A Promptable Whole-Body Execution Layer for Humanoids](articles/2026-10-01-author-metatron-a-promptable-whole-body-execution-layer-for-humanoids.md) — unverified / 実演値や改善の説明はNVIDIA掲載資料の報告であり、独立検証ではない。歩行品質・安定性の改善は定性的評価と明記されている。
 - [MetaのAIエージェント向けフロンティアモデル「Muse Wonder」発表と公称ベンチマーク](articles/2026-10-13-author-meta-ai-muse-wonder.md) — unverified / ベンチマーク値はMetaが掲載した比較結果であり、独立した再現評価ではない。
 - [Microsoft 365の大規模障害まとめ（2026年11月）](articles/2026-11-14-author-microsoft-365-2026-11.md) — unverified / 原因の解説には記事著者による推論が含まれる。記事自身も、著者はMicrosoft関係者ではなく障害内容を独自に検証していないと明記している。Microsoftの現在の公開サービス正常性ページでは当時のインシデント詳細を確認できず、特に復旧の連鎖的な仕組みや約36時間という経過は記事内で挙げられた報道・発表の範囲で読む必要がある。
@@ -2977,6 +2980,7 @@
 - [Muse「スペース」で作る日常向けツールの作例と選び方](articles/2026-11-07-author-muse.md) — unverified / 保存、外部連携、定期更新、写真からの自動登録などの機能や作例の動作は投稿者の報告であり、独立した検証や公式資料による裏付けは確認できていない。
 - [Museで試作し入力素材をSeedanceへ引き継ぐ動画制作案](articles/2026-10-26-jarvis11x-muse-seedance.md) — unverified / 品質、費用、再現性は未計測。投稿のSeedanceバージョンは不明。
 - [MuseのシステムファイルをZIPにまとめ、AIと内容を確認する](articles/2026-11-07-author-muse-zip-ai.md) — unverified / ZIPに含まれるファイルの具体的な範囲や、別環境への移行・再利用の可否は確認できていません。記載内容は投稿者の報告で、独立した動作確認ではありません。
+- [Museのトークン消費が気になるので、画像と動画の生成はMeta AIに投げてみた](articles/2026-11-11-author-muse-meta-ai.md) — unverified / 記事本文はWebから取得できず、図解の手順やMuseとMeta AIで同じ生成モデルを使うという主張は未確認。Meta公式資料では画像生成の無料利用は案内されているが、動画生成の無料条件や利用上限は確認できない。
 - [NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](articles/2026-12-01-author-nvidia-s-justin-boitano-building-the-technology-foundation-for-safe-secure-agent.md) — unverified / 安全性や規制産業での適用に関する効果はNVIDIAおよび登壇者の説明であり、この記事では独立した評価結果や実環境での検証方法を示していない。
 - [NVIDIA、企業・産業向けオープンモデルの拡充を発表](articles/2026-12-01-author-nvidia.md) — unverified / Nemotron 4 Superは2027年初頭、Nemotron 3.5 Decisionは12月中旬の提供予定。記事は、記載された製品・機能の開発や提供時期は変更される可能性があるとも説明している。最大5倍のスループットはNVIDIAの発表であり、独立した実測としては確認していない。
 - [Nemotron 3.5 Bolt E4B on Jetson Orin Nano Super at 27.7 tok/s!](articles/2026-11-05-author-nemotron-3.5-bolt-e4b-on-jetson-orin-nano-super-at-27.7-tok-s.md) — unverified / 27.7 tok/sと比較対象の15 tok/sは投稿者の報告であり、この資料だけでは測定条件や独立検証を確認できない。

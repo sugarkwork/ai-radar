@@ -1,5 +1,5 @@
 {
-  "count": 2097,
+  "count": 2099,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13962,6 +13962,24 @@
       "path": "articles/2026-10-29-author-meta-ai-muse-3-x-185-pc-codex-claude-code-skill.md"
     },
     {
+      "name": "Meta AIのMuse、日本提供開始時の招待コード案内",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2113424600956870703",
+      "published": "2026-10-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "招待コード「ESYY13」の利用可能枠、現在の有効性、トークンの金銭換算額は未確認。投稿者は数量限定と述べ、別の投稿では30枠が約2時間でなくなったとしているため、現在利用できるとは限らない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/tetumemo/status/2120664135994372309"
+      ],
+      "fetched_at": "2026-12-04T14:22:49.064854+00:00",
+      "path": "articles/2026-10-23-author-meta-ai-muse.md"
+    },
+    {
       "name": "Metatron — A Promptable Whole-Body Execution Layer for Humanoids",
       "genre": "article",
       "url": "https://research.nvidia.com/labs/par/projects/metatron/",
@@ -14175,6 +14193,24 @@
       ],
       "fetched_at": "2026-11-17T14:14:49.957767+00:00",
       "path": "articles/2026-11-07-author-muse-zip-ai.md"
+    },
+    {
+      "name": "Museのトークン消費が気になるので、画像と動画の生成はMeta AIに投げてみた",
+      "genre": "article",
+      "url": "https://x.com/i/article/2120335190950375424",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文はWebから取得できず、図解の手順やMuseとMeta AIで同じ生成モデルを使うという主張は未確認。Meta公式資料では画像生成の無料利用は案内されているが、動画生成の無料条件や利用上限は確認できない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/tetumemo/status/2120664123516318081"
+      ],
+      "fetched_at": "2026-12-04T14:20:30.729805+00:00",
+      "path": "articles/2026-11-11-author-muse-meta-ai.md"
     },
     {
       "name": "My YouTube tier list, six years later",
