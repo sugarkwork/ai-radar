@@ -8,15 +8,22 @@
 
 ## 2026-12-04（日本時間）
 
+- [X: zuohai の投稿](https://x.com/zuohai/status/2119950666877567149)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/heizolshao/status/2103817677219275125>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/heizolshao/status/2111616231723970623>。
 - [X: yuma_1_or の投稿](https://x.com/yuma_1_or/status/2128663396082221446)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: yoshiyuki_hongo の投稿](https://x.com/yoshiyuki_hongo/status/2125431787820122489)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: xuncaidujin の投稿](https://x.com/xuncaidujin/status/2128683320921964552)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: xsmryze の投稿](https://x.com/xsmryze/status/2120635742548312351)
   - 公開に必須の根拠がそろっていません。
 - [X: xiaoshan0413 の投稿](https://x.com/xiaoshan0413/status/2119955817986503033)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: xb_bittensor の投稿](https://x.com/xb_bittensor/status/2124829207809437750)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2119463879508185483)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/tianyi/status/2119433744671273441>。
 - [X: toyoshim の投稿](https://x.com/toyoshim/status/2120588370078478592)
@@ -33,6 +40,8 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120649023715733741)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/room_206_AI/status/2120186760122777707>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/room_206_AI/status/2120186760122777707>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2119727954096013507)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: swordBluesy の投稿](https://x.com/swordBluesy/status/2119956303208661354)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sharp_maker の投稿](https://x.com/sharp_maker/status/2128318342293561406)
@@ -102,6 +111,8 @@
 - [X: francescoinweb3 の投稿](https://x.com/francescoinweb3/status/2120601459385376975)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: flxrnc の投稿](https://x.com/flxrnc/status/2116506488193650942)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2120609500118069489)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: dextune の投稿](https://x.com/dextune/status/2120577296490745904)
@@ -112,6 +123,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: cywcycw の投稿](https://x.com/cywcycw/status/2119271596569264396)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: brendenvonhouse の投稿](https://x.com/brendenvonhouse/status/2119879902753370481)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120607997722329475)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120592646670360619)
@@ -188,6 +201,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/unsloth/Qwen3.8-27B-GGUF>。
 - [X: Tomkins1211 の投稿](https://x.com/Tomkins1211/status/2128375013959213313)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: TencentHunyuan の投稿](https://x.com/TencentHunyuan/status/2125170622049485093)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120633918143545726)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120626368937619627)
@@ -202,6 +217,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120543321210990791)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2119961991146320253)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RheaJohnson_MC の投稿](https://x.com/RheaJohnson_MC/status/2123896239569895760)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 最終下書きが照合済みの対象または出力契約と一致しません。
@@ -211,6 +228,8 @@
 - [X: QwenDevs の投稿](https://x.com/QwenDevs/status/2128676358192857276)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Qwen/Qwen4-35B-A3B>。
+- [X: NickOtmazgin の投稿](https://x.com/NickOtmazgin/status/2119443999643603232)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NVIDIAAI の投稿](https://x.com/NVIDIAAI/status/2120617173286883692)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120627418469974200)
@@ -249,6 +268,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: N01ennn の投稿](https://x.com/N01ennn/status/2120629372763984051)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: N01ennn の投稿](https://x.com/N01ennn/status/2119794209410474321)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: MiniMax_AI の投稿](https://x.com/MiniMax_AI/status/2128508504067436763)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -327,6 +348,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Qwen/Qwen4-35B-A3B>。
 - [X: AIWarper の投稿](https://x.com/AIWarper/status/2120582833110700230)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: AIWarper の投稿](https://x.com/AIWarper/status/2119897649394663604)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: 20060702zyl の投稿](https://x.com/20060702zyl/status/2124115568316059693)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 ## 2026-12-03（日本時間）
