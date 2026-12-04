@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2108 件 — リポジトリ 1471, リンク集 136, 記事 432, モデル 55, プロンプト 14 / ⚑ 要確認 1758 件
+収録 2109 件 — リポジトリ 1472, リンク集 136, 記事 432, モデル 55, プロンプト 14 / ⚑ 要確認 1759 件
 
-## リポジトリ（1471）
+## リポジトリ（1472）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1109,7 +1109,7 @@
 | [3dmodel](entries/3d-motion/fletcherholt-3dmodel-skill.md) ⚑ | 8 | 1 | 停滞 | 0 | 2026-06-16 | 2026-11-23 | 2026-12-04 | unknown |
 | [Lida-V/LidaAngelToon](entries/3d-motion/lida-v-lidaangeltoon.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-04 | NOASSERTION |
 
-### モデル推論・配信（64）
+### モデル推論・配信（65）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1163,6 +1163,7 @@
 | [bloomery](entries/model-serving/midagedev-bloomery.md) | 77 | 7 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-04 | MIT |
 | [Colab T4 Local OpenAI API Replication Package](entries/model-serving/mingzi206-gh-colab-t4-local-api.md) ⚑ | 51 | 16 | 月次 | 2 | 2026-11-08 | 2026-11-23 | 2026-12-04 | unknown |
 | [qwen-warp](entries/model-serving/tuan3w-qwen-warp.md) ⚑ | 50 | 6 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-04 | MIT |
+| [strata-5090-4070](entries/model-serving/extv-strata-5090-4070.md) ⚑ | 39 | 5 | 週次 | 5 | 2026-11-11 | 2026-12-04 | 2026-12-04 | unknown |
 | [Volta sPLIt: DeepSeek-V4.1-Flash-1017 on eight V100-SXM2 32 GB cards](entries/model-serving/proprietarylegal-volta-split-deepseek-v4.1-flash-1017-8xv100-sxm2-pp2xtp4.md) ⚑ | 37 | 4 | 週次 | 14 | 2026-11-19 | 2026-11-23 | 2026-12-04 | Apache-2.0 |
 | [GLM-5.3-Flash 2×RTX PRO 6000 配備レシピ（TensorFold）](entries/model-serving/miaai-lab-glm-5.3-flash-2x-rtx-pro-6000.md) ⚑ | 34 | 4 | 毎日 | 38 | 2026-11-21 | 2026-11-23 | 2026-12-04 | Apache-2.0 |
 | [nf12](entries/model-serving/dphnai-nf12.md) ⚑ | 34 | 3 | 週次 | 12 | 2026-11-14 | 2026-11-23 | 2026-12-04 | Apache-2.0 |
@@ -3638,6 +3639,7 @@
 - [BasinKV](entries/model-serving/zellige-ai-basinkv.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Colab T4 Local OpenAI API Replication Package](entries/model-serving/mingzi206-gh-colab-t4-local-api.md) — unverified / ライセンスはGitHub API上でunknownで、READMEもプロジェクトのLICENSEは未選定と記載。Colabの利用条件・リソースは変化し、無料利用、長時間稼働、中断なしの復旧は保証されない。128Kコンテキストは設定値で、T4上で任意の長さを処理できる保証はない。 GitHub APIでライセンスを確認できていません。
 - [qwen-warp](entries/model-serving/tuan3w-qwen-warp.md) — unverified / 元投稿が解説する「SpecPilot」(W12・ツリー検証・自律エージェント探索・4.46x→10.87x)は別リポジトリ StargazerX0/SpecPilot の内容で、本リポジトリは返信スレッドに別リンクとして挙がっているだけ。本リポジトリの速度・品質数値は作者が RTX 3090 1枚で自己計測したもので第三者検証はない(stars 3/forks 1、作成から5日)。RTX 3090(sm_86)専用で他の GPU は未テスト、同時1リクエストのみ、logprobs/structured output/bad_words は HTTP 400、モデル重みは別ライセンス(swift-open-license-1.0, gated)でリポジトリの MIT 対象外、エージェント多ターンの成功率は未計測と README に明記。
+- [strata-5090-4070](entries/model-serving/extv-strata-5090-4070.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Volta sPLIt: DeepSeek-V4.1-Flash-1017 on eight V100-SXM2 32 GB cards](entries/model-serving/proprietarylegal-volta-split-deepseek-v4.1-flash-1017-8xv100-sxm2-pp2xtp4.md) — unverified / READMEの速度・遅延・品質に関する結果は作者が記載した測定値で、独立検証は確認できていません。公開ツリーは1スロット構成と説明されており、3チャットスロットの実装は公開ツリーに含まれないとREADMEにあります。
 - [GLM-5.3-Flash 2×RTX PRO 6000 配備レシピ（TensorFold）](entries/model-serving/miaai-lab-glm-5.3-flash-2x-rtx-pro-6000.md) — unverified / 2×96GBのRTX PRO 6000（Blackwell sm_120）が必須。チェックポイント約164GiB、Dockerイメージ約40GiB。TensorFold（ashhart/TensorFold、Zig/CUDA）をDockerでビルドし、GLM-5.3-FlashのEXL3 4bpw量子化を配備する。既定のdrafterはCC BY-NC-ND 4.0（非商用）で、商用はDRAFTER=mtp/noneに切り替える。投稿のKV 973K→1.05M、再起動後約1秒で会話復元、thinking off時の出力短縮、誤ネット設定の自動修正はREADMEと方向性が一致するが数値は自己申告で未検証。当方でビルド・実行は未実施。
 - [nf12](entries/model-serving/dphnai-nf12.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。

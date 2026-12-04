@@ -1,5 +1,5 @@
 {
-  "count": 2108,
+  "count": 2109,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -35836,6 +35836,37 @@
       "commits_90d": 100,
       "path": "entries/model-serving/tuan3w-qwen-warp.md",
       "summary": "RTX 3090 1枚で Qwen3.8-27B の INT4 チェックポイントを動かし、OpenAI 互換の HTTP API を :8000 に公開する。中身は vLLM 0.30.0 の OpenAI フロントエンドで、モデル名は swift、ルートは /health・/v1/models・/v1/chat/co"
+    },
+    {
+      "name": "strata-5090-4070",
+      "genre": "model-serving",
+      "url": "https://github.com/ExTV/strata-5090-4070",
+      "repo": "ExTV/strata-5090-4070",
+      "stars": 39,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 996,
+      "language": "Python",
+      "created": "2026-10-02",
+      "updated": "2026-11-11",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 5,
+      "commits_90d": 25,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120686021117366339"
+      ],
+      "fetched_at": "2026-12-04T21:24:43.257954+00:00",
+      "path": "entries/model-serving/extv-strata-5090-4070.md",
+      "summary": "Strata v0.2.1に8つのパッチと専用設定を適用し、Qwen3.8-Flash-Nextをローカルで配信する構成です。READMEではOpenAI互換のchat completionsとAnthropic互換のmessages、画像入力、ツール呼び出しを説明しています。性能・品質の数値は作者による2026-11"
     },
     {
       "name": "Volta sPLIt: DeepSeek-V4.1-Flash-1017 on eight V100-SXM2 32 GB cards",
