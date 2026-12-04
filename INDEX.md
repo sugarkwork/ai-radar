@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2111 件 — リポジトリ 1474, リンク集 136, 記事 432, モデル 55, プロンプト 14 / ⚑ 要確認 1761 件
+収録 2112 件 — リポジトリ 1475, リンク集 136, 記事 432, モデル 55, プロンプト 14 / ⚑ 要確認 1762 件
 
-## リポジトリ（1474）
+## リポジトリ（1475）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -991,7 +991,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-04 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-04 | unknown |
 
-### 3D・モーション（114）
+### 3D・モーション（115）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1098,6 +1098,7 @@
 | [CurioMesh](entries/3d-motion/curiocrafter-curiomesh.md) | 71 | 8 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-04 | GPL-3.0 |
 | [ComfyUI-InstantHMR — 写真・動画・ライブ人物モーション推定](entries/3d-motion/jtydhr88-comfyui-instanthmr.md) ⚑ | 59 | 10 | 週次 | 19 | 2026-11-08 | 2026-11-23 | 2026-12-04 | Apache-2.0 |
 | [Faltwerk](entries/3d-motion/edrethardo-faltwerk.md) | 49 | 3 | 週次 | 4 | 2026-11-14 | 2026-11-23 | 2026-12-04 | MIT |
+| [AffineGS](entries/3d-motion/eldentse-affinegs.md) ⚑ | 47 | 8 | 月次 | 2 | 2026-11-14 | 2026-12-04 | 2026-12-04 | Apache-2.0 |
 | [lovisdotio/video-to-texture](entries/3d-motion/lovisdotio-video-to-texture.md) ⚑ | 46 | 2 | 週次 | 6 | 2026-10-27 | 2026-11-23 | 2026-12-04 | MIT |
 | [ComfyUI-SAM3DBody-openpose-editor](entries/3d-motion/tori29umai0123-comfyui-sam3dbody-openpose-editor.md) ⚑ | 31 | 5 | 週次 | 16 | 2026-11-07 | 2026-11-23 | 2026-12-04 | GPL-3.0 |
 | [Three.js AI Skills](entries/3d-motion/alton47-threejs-skills.md) ⚑ | 23 | 6 | 停滞 | 0 | 2026-03-25 | 2026-11-23 | 2026-12-04 | MIT |
@@ -2655,6 +2656,7 @@
 - [Lida-V/3DCharaMakeSkills-Lida](entries/3d-motion/lida-v-3dcharamakeskills-lida.md) — unverified / Lida Attribution License1.0は商用・改変・組込み・再配布を許すが再配布時は出典保持。制作物へのクレジットは不要という原チェック記録。外部API費用は別。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Globes](entries/3d-motion/willwaltz-globes.md) — unverified / README記載の性能値・描画効果は作者の説明であり、独立した実測ではない。
 - [ComfyUI-InstantHMR — 写真・動画・ライブ人物モーション推定](entries/3d-motion/jtydhr88-comfyui-instanthmr.md) — unverified / コードはApache-2.0だが重みはSAM License。nano/tiny/small/mediumは追加で非商用限定。商用用途はmedium_commercialを選びSAM条件を確認する。投稿の約2.5ms/人・40fps超は作者の報告で測定条件やエンドツーエンド性能を当方は再現していない。 当方でインストール・動作・性能の実行検証はしていない。
+- [AffineGS](entries/3d-motion/eldentse-affinegs.md) — unverified / READMEではRTX 3090上の再現結果を報告している。独立した実測ではない。Depth-Anything-V2-Largeの重みはCC-BY-NC-4.0と記載されており、リポジトリ本体のApache-2.0とは別に利用条件の確認が必要。
 - [lovisdotio/video-to-texture](entries/3d-motion/lovisdotio-video-to-texture.md) — unverified / 4096²・120フレームを55.8秒等は作者申告。SfM不要でも元メッシュ・既知カメラ・有料生成が必要で、ゼロ費用ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [ComfyUI-SAM3DBody-openpose-editor](entries/3d-motion/tori29umai0123-comfyui-sam3dbody-openpose-editor.md) — unverified / READMEでは必要モデルを初回使用時に自動ダウンロードすると説明しているが、モデルの配布条件・料金はREADMEから確認できない。
 - [Three.js AI Skills](entries/3d-motion/alton47-threejs-skills.md) — unverified / エージェント別の導入とスキル読込、生成コードの動作、スキル有無による品質差、対応バージョンは未検証。閲覧した公開リリース一覧には掲載がなかったが、最新リリースのAPI確認は未実施。

@@ -1,5 +1,5 @@
 {
-  "count": 2111,
+  "count": 2112,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3438,6 +3438,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/edrethardo-faltwerk.md",
       "summary": ".falt ビットストリームの Python リファレンス実装（encoder / decoder、rANS・曲線・コードブック・予測）を同梱。python -m codec.measure で、同じシンボルに対するエンコード・復号・サイズと所要時間の測定ができる。"
+    },
+    {
+      "name": "AffineGS",
+      "genre": "3d-motion",
+      "url": "https://github.com/eldentse/AffineGS",
+      "repo": "eldentse/AffineGS",
+      "license": "Apache-2.0",
+      "stars": 47,
+      "language": "Python",
+      "created": "2026-09-30",
+      "updated": "2026-11-14",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 8486,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではRTX 3090上の再現結果を報告している。独立した実測ではない。Depth-Anything-V2-Largeの重みはCC-BY-NC-4.0と記載されており、リポジトリ本体のApache-2.0とは別に利用条件の確認が必要。",
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/tokufxug/status/2120697725880762791"
+      ],
+      "fetched_at": "2026-12-04T23:18:15.114405+00:00",
+      "path": "entries/3d-motion/eldentse-affinegs.md",
+      "summary": "AffineGSは、3D Gaussian Splatting（3DGS）に空間的に変化するアフィン補正を加える手法の実装です。READMEでは、MuSHRoomの6シーンを学習し、テストビューのレンダリング・深度と、抽出メッシュを評価する手順を案内しています。"
     },
     {
       "type": "repo",
