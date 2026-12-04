@@ -1,5 +1,5 @@
 {
-  "count": 2105,
+  "count": 2106,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -43331,6 +43331,37 @@
       "last_release_at": "",
       "path": "entries/other/faceplugin-ltd-open-source-face-recognition-sdk.md",
       "summary": "READMEによると、画像から顔を検出してバウンディングボックス、顔のランドマーク、特徴量埋め込みを取得できます。2つの埋め込みを比較し、0〜100の類似度スコアを返すAPIも説明されています。対応画像形式としてJPG、PNG、BMP、TIFFが挙げられています。"
+    },
+    {
+      "name": "tscircuit",
+      "genre": "other",
+      "url": "https://github.com/tscircuit/tscircuit",
+      "repo": "tscircuit/tscircuit",
+      "license": "MIT",
+      "stars": 3126,
+      "language": "TypeScript",
+      "created": "2024-03-14",
+      "updated": "2026-12-02",
+      "forks": 365,
+      "open_issues": 27,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11999,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/dextune/status/2120683000778387823"
+      ],
+      "fetched_at": "2026-12-04T20:20:56.278536+00:00",
+      "path": "entries/other/tscircuit-tscircuit.md",
+      "summary": "TypeScriptとReactのコンポーネントで回路と接続を記述し、回路図、PCBレイアウト、3Dモデルをプレビューできます。Gerber、Pick'n'Place、BOMなど製造用ファイルの出力、回路コンポーネントの再利用、レジストリでの共有に対応するとREADMEに記載されています。"
     },
     {
       "name": "Dungeon Crawl Stone Soup",
