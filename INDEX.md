@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2046 件 — リポジトリ 1464, リンク集 136, 記事 377, モデル 55, プロンプト 14 / ⚑ 要確認 1699 件
+収録 2056 件 — リポジトリ 1464, リンク集 136, 記事 387, モデル 55, プロンプト 14 / ⚑ 要確認 1709 件
 
 ## リポジトリ（1464）
 
@@ -2080,9 +2080,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（377）
+## 記事（387）
 
-### 記事（307）
+### 記事（317）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2098,6 +2098,7 @@
 - **[AI is dramatically accelerating AI research right now](articles/2026-11-06-author-ai-is-dramatically-accelerating-ai-research-right-now.md)** ⚑
 - **[AI text-to-speech programs could one day unlearn](articles/2025-07-15-author-ai-text-to-speech-programs-could-one-day-unlearn.md)**
 - **[AI text-to-speech programs could “unlearn” how to imitate certain people](articles/2025-07-15-author-ai-text-to-speech-programs-could-unlearn-how-to-imitate-certain-people.md)** ⚑
+- **[AIで仕事がなくなると抵抗する前に——AI導入の提案に行くたびに感じる「人間が社会の足をひっぱっている」という話](articles/2026-11-17-author-ai-ai.md)** ⚑
 - **[AIで業務自動化するには「AIシステム基盤」が要る](articles/2026-11-28-author-ai-ai-2d369de5b86823e7.md)**
 - **[AIで業務自動化するには「AIシステム基盤」が要る](articles/2026-11-28-author-ai-ai.md)** ⚑
 - **[AIの出力がバラバラにならなくなる、Pydantic AIの「型で縛る」使い方](articles/2026-10-23-opensourcelab9-ai-pydantic-ai.md)**  opensourcelab9
@@ -2134,6 +2135,7 @@
 - **[Cerebras secures Microsoft as a customer](articles/2026-11-13-author-cerebras-secures-microsoft-as-a-customer.md)** ⚑
 - **[ChatGPT + Obsidian で組む英語リスニング訓練システム](articles/2026-09-27-momoai_daily-momoai-chatgpt-obsidian.md)** ⚑  @momoai_daily（momoai沫沫🫧）
 - **[ChatGPT Images 2.6のGIF生成・参照画像機能](articles/2026-11-04-author-chatgpt-images-2.6-gif.md)** ⚑
+- **[ChatGPTが国会議員の「実績」を確かめる時代へ｜国政報告の話は、国会の記録と照らされる](articles/2026-11-15-author-chatgpt.md)** ⚑
 - **[Claude Code に Blender シーンを Python で書かせ、ヘッドレスで回す6段階](articles/2026-10-22-y0urdumble-claude-code-blender-python-6.md)** ⚑  @Y0urDumble
 - **[Claude Code、Codex＋Seedance：AI 影片製作從分鏡到剪輯怎麼做？](articles/2026-11-05-author-claude-code-codex-seedance-ai.md)**
 - **[Claude Codeで作った帆走シミュレーターで複数モデルを競走させた事例](articles/2026-11-06-author-claude-code.md)** ⚑
@@ -2250,6 +2252,7 @@
 - **[Meta AIのMuse、3日使い倒して分かった始め方と使いどころ。Xの評判185件の調査レポートと、チャットから自宅PCのCodex・Claude Codeを動かすSkillを配布します](articles/2026-10-29-author-meta-ai-muse-3-x-185-pc-codex-claude-code-skill.md)** ⚑
 - **[Metatron — A Promptable Whole-Body Execution Layer for Humanoids](articles/2026-10-01-author-metatron-a-promptable-whole-body-execution-layer-for-humanoids.md)** ⚑
 - **[MetaのAIエージェント向けフロンティアモデル「Muse Wonder」発表と公称ベンチマーク](articles/2026-10-13-author-meta-ai-muse-wonder.md)** ⚑
+- **[Microsoft 365の大規模障害まとめ（2026年11月）](articles/2026-11-14-author-microsoft-365-2026-11.md)** ⚑
 - **[Microsoft confirms Windows activation failures after November updates](articles/2026-11-13-author-microsoft-confirms-windows-activation-failures-after-november-updates.md)** ⚑
 - **[Microsoft’s November 2026 Patch Tuesday addresses 1093 CVEs (CVE-2026-124194)](articles/2026-11-10-author-microsoft-s-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194.md)**
 - **[Mistral Multimodal Embed（Clipstral）](articles/2026-11-30-author-mistral-multimodal-embed-clipstral.md)** ⚑
@@ -2348,6 +2351,7 @@
 - **[「見えない貢献」が数値に表れはじめた。川崎ブレイブサンダース 佐藤GM × DeNA・AIエンジニア柳辺のデータ活用](articles/2026-11-05-author-gm-dena-ai.md)** ⚑
 - **[「長くなる一方のSkill」を「短く効くSkill」にする、Matt Pocock式の作り方](articles/2026-10-20-sumika45379-skills-studio-skill-skill-matt-pocock.md)** ⚑  @sumika45379 (Skills Studio)
 - **[【公式】Claude Codeの「直しました」で終わらせない。画面の確認まで任せるSkillの作り方](articles/2026-10-23-sumika45379-skills-studio-claude-code-skill.md)** ⚑  sumika45379 / Skills Studio
+- **[あっすん逮捕の風営法違反（無許可営業）とは｜「接待の許可」と午前1時の壁、罰則は5年以下・1,000万円以下に](articles/2026-11-16-author-1-5-1-000.md)** ⚑
 - **[お名前.com デスクトップクラウドの不正アクセスとFX口座の不正利用](articles/2026-10-23-author-com-fx.md)**
 - **[ウォーレン・バフェットの言葉を20個紹介するX記事](articles/2026-12-01-author-20-x.md)** ⚑
 - **[オリジナリティとは“奇をてらう”ことにあらず。インディーゲーム開発者のαPop氏が説く「面白さ」の神髄とは【IDC2026】](articles/2026-12-02-author-pop-idc2026.md)** ⚑
@@ -2357,6 +2361,7 @@
 - **[ゲームNPCに会話・記憶・音声を加えるための8つのオープンソースプロジェクト](articles/2026-11-07-author-npc-8.md)**
 - **[ジェンスン・フアンがCNNで語ったAIを使った学習と回答の比較](articles/2025-07-13-cnn-cnn-ai.md)** ⚑  CNN
 - **[スマホ操作をLLMに任せよう：LLMに「押させる」前に決めたこと](articles/2026-09-30-author-llm-llm.md)** ⚑
+- **[タマホームの保険金不正請求——火災保険の写真の使い回し・水増しの手口と、「第二のビッグモーター事件」といわれる理由](articles/2026-11-13-author-3e53a65d.md)** ⚑
 - **[テスト作成工数を最大90%削減するAI×QA専門家のサービス「DAAQ」提供開始](articles/2026-10-23-author-90-ai-qa-daaq.md)**
 - **[デジタル化・AI導入補助金の申請条件と交付順序](articles/2026-11-09-https-x.com-makeai_ceo-status-2089261252120051821.md)** ⚑  @ai_ai_ailover
 - **[マジで詰む、AIがCドライブを勝手に削除した。「削除禁止」では止まらなかった理由と、Claude Code・Codex・dots・Muse・Grok Botにそのまま貼れる「消させない」ルール集を作った](articles/2026-11-04-author-ai-c-claude-code-codex-dots-muse-grok-bot-cb424550bf.md)** ⚑
@@ -2370,11 +2375,15 @@
 - **[動くLINEスタンプ、気になっているけど時間が取れない方へ。Claude CodeやCodexで、絵を1枚も描かずに作る制作Skillsキットを配布します](articles/2026-09-03-author-line-claude-code-codex-1-skills-9629cc191a.md)** ⚑
 - **[動画サイトの月途中の売上報告](articles/2026-10-14-jarvis11x-2dae9ce2.md)** ⚑  @jarvis11x
 - **[北海道大学、電子線照射で単純立方構造の銀結晶を観察](articles/2026-11-19-author-04e8c3b1.md)**
+- **[受発注システムを買い切りで｜FAX・電話の注文をWeb注文に。工具通販X-Directの運営会社が作る、月額なしの業務システム8選](articles/2026-11-17-author-fax-web-x-direct-8.md)** ⚑
+- **[合成の誤謬とは？貯金とボランティアは資本主義の「悪」なのか——本当の悪は、お金と人の力が止まっていること](articles/2026-11-17-author-b8d9c989.md)** ⚑
 - **[吉田修平氏、インディーゲーム開発へのAI活用と創造性について語る](articles/2026-11-10-author-ai.md)** ⚑
 - **[多地-32℃？ APP显示天气预报“离大谱”](articles/2026-11-04-author-32-app.md)**
 - **[姿勢推定を用いたバスケットボールにおけるショット期待値モデルの改善](articles/2026-11-05-author-c33c3fe8.md)** ⚑
 - **[富士通、Fujitsu Kozuchi PHOTONとフルスクラッチLLMを発表](articles/2026-12-04-author-fujitsu-kozuchi-photon-llm.md)** ⚑
+- **[情報漏洩対策は「兆候」を見張ることから——不正アクセス対策と、Zabbixで当社が監視していること](articles/2026-11-13-author-zabbix.md)** ⚑
 - **[数学の勉強のKnowledge Tracingと個人別ロードマップの検証](articles/2026-10-22-author-knowledge-tracing.md)** ⚑
+- **[文字起こしAI「Haas-ja-v1.0」とは——使い方と弱点](articles/2026-11-03-author-ai-haas-ja-v1.0.md)** ⚑
 - **[業務エージェントの共通基盤と用途別テンプレート](articles/2026-11-07-mike-gannotti-5de4a7af.md)** ⚑  Mike Gannotti
 - **[業務手順の構築と運用でエージェントの役割を分ける提案](articles/2026-10-09-bernat-vadell-b4c1fb04.md)** ⚑  Bernat Vadell
 - **[死後にスマホやSNSを見られたくない。データ削除を実現する方法を考える](articles/2026-11-27-author-sns.md)** ⚑
@@ -2387,6 +2396,7 @@
 - **[約1,150件のPRとTLA+で作ったゲームの開発記録](articles/2026-11-01-author-1-150-pr-tla.md)** ⚑
 - **[自主制作AIドラマ《最后的巨魔》](articles/2026-10-22-jiuyueaigc-ai.md)** ⚑  @JiuYueAIGC
 - **[英語リスニングプロダクト「キコエルート」におけるKnowledge Tracingの改善提案〜英語リスニングの技能に焦点を当てて〜](articles/2026-10-19-author-knowledge-tracing.md)** ⚑
+- **[販路拡大をメーカー・問屋がAIで進める方法｜初期費用なしでX-Directに出品し、価格表と商品データはAIの業務システムで整える](articles/2026-11-17-author-ai-x-direct-ai.md)** ⚑
 - **[闲鱼¥85一套卖了3000单！手把手教你用即梦、豆包做动态表情包接单搞钱，全套提示词+脚本开源！](articles/2026-11-10-author-85-3000.md)** ⚑
 - **[電子線照射で単純立方構造の銀ナノ結晶を生成・観察](articles/2026-10-21-author-2641471a.md)**
 - **[魔搭社区「魔粒体系」正式上线！](articles/2026-08-10-author-831fe7ae.md)** ⚑
@@ -2780,6 +2790,7 @@
 - [AEGEAN — Three.jsで描く海辺の3D体験](articles/2026-09-30-chetan-ankola-aegean-three.js-3d.md) — unverified / 制作に使ったモデルの正式名称と操作性は未確認。
 - [AI is dramatically accelerating AI research right now](articles/2026-11-06-author-ai-is-dramatically-accelerating-ai-research-right-now.md) — unverified / 「1年以内に極端な超知能に至る」という見通しは、著者による加速が滑らかに複利で続く場合の素朴な外挿で、METRが実証した予測ではない。METRはAECIの加速推定に幅があり、重要な根拠の多くが非公開で、広範な能力への当てはまりやボトルネック評価にも不確実性があると述べている。
 - [AI text-to-speech programs could “unlearn” how to imitate certain people](articles/2025-07-15-author-ai-text-to-speech-programs-could-unlearn-how-to-imitate-certain-people.md) — unverified / 効果の記述は研究チームの論文・デモに基づくもので、独立した再現確認ではない。評価は研究で使用したモデル・データセットの条件に限られる。
+- [AIで仕事がなくなると抵抗する前に——AI導入の提案に行くたびに感じる「人間が社会の足をひっぱっている」という話](articles/2026-11-17-author-ai-ai.md) — unverified / AI導入の障壁や効果、筆者の会社での作業量に関する記述は筆者の経験・見解として述べられており、記事内で独立した調査や実測条件は示されていない。
 - [AIで業務自動化するには「AIシステム基盤」が要る](articles/2026-11-28-author-ai-ai.md) — unverified / 約40システムを120時間で開発した実績や、自社業務をAIと運用しているという記述は記事著者の報告であり、独立した検証は確認していない。
 - [AIを使ったSEOと動画サイトの収益報告](articles/2026-10-23-jarvis11x-ai-seo.md) — unverified / 収益は自己申告。決済原票、施策の詳細と因果関係は未確認。
 - [AIアニメ動画を「作って終わり」にしない。0→1で作品を作り、最初の売上につなげる完全ロードマップ](articles/2026-10-23-8fa0ce29-ai-0-1.md) — unverified / 有料部分の具体的な手順、使用モデルや実行条件、テンプレートの再配布条件、特典の内容と受取期限、制作手法の再現性と売上への効果は未確認。
@@ -2806,6 +2817,7 @@
 - [Cerebras secures Microsoft as a customer](articles/2026-11-13-author-cerebras-secures-microsoft-as-a-customer.md) — unverified / Microsoftとの契約の詳細は記事時点で未公表。記事は決算説明会の発言を報じた二次資料であり、Cerebrasは詳細を2027年に説明するとしている。
 - [ChatGPT + Obsidian で組む英語リスニング訓練システム](articles/2026-09-27-momoai_daily-momoai-chatgpt-obsidian.md) — unverified / 本文は全文取得済みだが、初回60%→80%の目安や復習間隔は著者の経験則で定量データなし。Obsidian への自動書き込みは公式連携がなく手動運用。
 - [ChatGPT Images 2.6のGIF生成・参照画像機能](articles/2026-11-04-author-chatgpt-images-2.6-gif.md) — unverified / GIF作成は段階的に提供中。利用可能かどうかはアカウントによって異なる場合があります。
+- [ChatGPTが国会議員の「実績」を確かめる時代へ｜国政報告の話は、国会の記録と照らされる](articles/2026-11-15-author-chatgpt.md) — unverified / ChatGPT-Userのアクセス188回などは記事著者が自社サーバーのアクセス記録から報告した値で、独立に確認したものではない。記事は国会トラッカーが議員の質疑で政府が動いたかを判定しないと明記しており、時系列や記録だけでは因果関係を確定できない。
 - [Claude Code に Blender シーンを Python で書かせ、ヘッドレスで回す6段階](articles/2026-10-22-y0urdumble-claude-code-blender-python-6.md) — unverified, low-quality / 主張: 719 voxels・12 joints・16秒/120bpm・音楽も Python 合成・参考画像1枚で修正・『Opus 5.5 が無料でやった』『Blender を一度も開いていない』。確認できた: blender -b（UIなし）と -P（スクリプト実行）は公式引数で、-f によるフレーム単位レンダーも公式。EEVEE は実在しラスタライズ方式。Blender 5.2.3 LTS は投稿当日の 2026-10-22 リリースで無料（GPL）。動画は実測 16.04 秒で『16 sec』と一致。確認できず: 719 voxels / 12 joints / 120bpm / 音楽合成のいずれも投稿と動画キャプション以外の裏付けがなく、再現スクリプトも第三者検証もない。手順3の t.co は scene.py が URL と誤認されたもので資料ではない。誤り・誇張: Free プランに Claude Code は含まれず『無料』は不正確（Pro 月20ドル、Opus 5.5 API は $4/$20 per MTok）。動画のオーバーレイは『CLAUDE OPUS 5.5 x BLENDER MCP』『mcp.connect(blender)』で、ヘッドレス実行とも『一度も開いていない』とも食い違う。『28 beats . 120 bpm』は14秒、ログの beats=12 は6秒で、16秒と整合しない。配布物 arjun988/blender-skills は MCP 前提の 94 skills で、headless/719/120bpm/12 joints の記述は0件——投稿の主張と配布物の実体は別物。『3Dはドリフトしない』は形状のみで、ライティング・フレーミング・アニメーションで印象は変わる（返信で同旨の指摘、著者も同意）。記事本文はログイン必須で未取得のため、記事内の詳細・コード・プロンプトは未確認。
 - [Claude Codeで作った帆走シミュレーターで複数モデルを競走させた事例](articles/2026-11-06-author-claude-code.md) — unverified / 結果は作者による個別の競走報告で、独立したベンチマークではない。作者はコメントでマークの通過ルールが明確でなかったと述べており、コードや条件を確認できないため、勝敗や費用の一般化には注意が必要。
 - [Claude Codeで作業ディレクトリ外のファイルアクセスを制限する設定](articles/2026-11-10-author-claude-code.md) — unverified / 公式資料によると、この設定が制限するのはClaude Codeのファイルツールで、シェルコマンド、MCPツール、フックが実行するプログラムには適用されません。投稿にあるdenyパターン「Read(//**/.env)」「Read(~/.ssh/**)」「Read(~/.aws/**)」の個別のマッチ範囲は公式資料で確認できていません。
@@ -2903,6 +2915,7 @@
 - [Meta AIのMuse、3日使い倒して分かった始め方と使いどころ。Xの評判185件の調査レポートと、チャットから自宅PCのCodex・Claude Codeを動かすSkillを配布します](articles/2026-10-29-author-meta-ai-muse-3-x-185-pc-codex-claude-code-skill.md) — unverified / Skillの配布物の内容や利用条件、記事に記載された利用結果は独立確認していない。
 - [Metatron — A Promptable Whole-Body Execution Layer for Humanoids](articles/2026-10-01-author-metatron-a-promptable-whole-body-execution-layer-for-humanoids.md) — unverified / 実演値や改善の説明はNVIDIA掲載資料の報告であり、独立検証ではない。歩行品質・安定性の改善は定性的評価と明記されている。
 - [MetaのAIエージェント向けフロンティアモデル「Muse Wonder」発表と公称ベンチマーク](articles/2026-10-13-author-meta-ai-muse-wonder.md) — unverified / ベンチマーク値はMetaが掲載した比較結果であり、独立した再現評価ではない。
+- [Microsoft 365の大規模障害まとめ（2026年11月）](articles/2026-11-14-author-microsoft-365-2026-11.md) — unverified / 原因の解説には記事著者による推論が含まれる。記事自身も、著者はMicrosoft関係者ではなく障害内容を独自に検証していないと明記している。Microsoftの現在の公開サービス正常性ページでは当時のインシデント詳細を確認できず、特に復旧の連鎖的な仕組みや約36時間という経過は記事内で挙げられた報道・発表の範囲で読む必要がある。
 - [Microsoft confirms Windows activation failures after November updates](articles/2026-11-13-author-microsoft-confirms-windows-activation-failures-after-november-updates.md) — unverified / 記事は修正が数日以内に提供される見込みと報じていますが、現在の修正提供状況はこの記事から確認できません。Microsoft のサービス通知への直接リンクも記事内で確認できません。
 - [Mistral Multimodal Embed（Clipstral）](articles/2026-11-30-author-mistral-multimodal-embed-clipstral.md) — unverified / 投稿者が述べる量子化GGUFの容量、必要RAM、精度保持率、およびEmbeddingGemma 2との比較は、この記事の一次資料では確認できていない。
 - [Moonshot Rents Nvidia’s Top AI Chips in China, Documents Show](articles/2026-11-10-author-moonshot-rents-nvidia-s-top-ai-chips-in-china-documents-show.md) — unverified / Bloombergの記事本文は閲覧制限により検索結果の抜粋までしか確認できていない。32台のサーバーの契約に関する記述はBloombergの報道内容として紹介し、独立に確認した事実とは扱わない。
@@ -2978,12 +2991,14 @@
 - [「見えない貢献」が数値に表れはじめた。川崎ブレイブサンダース 佐藤GM × DeNA・AIエンジニア柳辺のデータ活用](articles/2026-11-05-author-gm-dena-ai.md) — unverified / トラッキングデータの精度や編成・プレーへの効果は記事中のDeNA担当者とクラブGMの説明であり、独立した評価結果は記事に示されていない。
 - [「長くなる一方のSkill」を「短く効くSkill」にする、Matt Pocock式の作り方](articles/2026-10-20-sumika45379-skills-studio-skill-skill-matt-pocock.md) — unverified / 2026-10-10時点「スター28万超」という記事の数字は当時の値を再現できず、2026-11-08実測は318,171（記事の数字は古いスナップショットで、現在は上回る）。種動画の内容は説明欄のチャプター（5段）と公開日まで確認、本編の逐語と図版は未確認。動画側の「22 million+ people use them」は一次確認なし（記事はこの種のインストール数を載せていない）。効果（送り返しの減少）の第三者計測は記事にも当方にも見つからない。記事は本文中2箇所でLINE友だち追加による「Skill10選」配布へ誘導する販促導線を含む。
 - [【公式】Claude Codeの「直しました」で終わらせない。画面の確認まで任せるSkillの作り方](articles/2026-10-23-sumika45379-skills-studio-claude-code-skill.md) — unverified / 記事ページは非ログインだと x.com のログイン画面へリダイレクトされ（HTTP 200）、本文は封筒JSONの articleText に依拠。published は発見元ポストの日時（2026-10-23）で、記事ページ上の公開日は未確認。動画の字幕が取得できず、動画内の具体発言（3つの確認例、CLS 実演）は直接確認していない。v2.1.286 の自動実行は公式ドキュメントで確認済みだが、著者自身は /verify を実行しておらず、記事もその旨を明記している。末尾に LINE 友だち追加でプロンプト集を配る導線がある。
+- [あっすん逮捕の風営法違反（無許可営業）とは｜「接待の許可」と午前1時の壁、罰則は5年以下・1,000万円以下に](articles/2026-11-16-author-1-5-1-000.md) — unverified / 記事が報道をもとに述べる逮捕容疑・店舗の営業実態・午前1時までの地域規制は、今回確認した法令・国会資料では個別事案まで裏付けていない。記事中の国会委員会答弁の日付は2025年4月1日とされるが、記事にリンクされた答弁資料は2025年5月14日開催の記録で、日付の食い違いがある。
 - [ウォーレン・バフェットの言葉を20個紹介するX記事](articles/2026-12-01-author-20-x.md) — unverified / 「28歳で億に到達した」という体験談や、紹介された言葉がバフェット本人の発言であることは独立に確認していない。記事は一部の言葉について出典不明と説明している。個別の投資判断や成果を裏付ける資料ではない。
 - [オリジナリティとは“奇をてらう”ことにあらず。インディーゲーム開発者のαPop氏が説く「面白さ」の神髄とは【IDC2026】](articles/2026-12-02-author-pop-idc2026.md) — unverified / 講演者の考えと事例を記事が紹介したもので、手法の効果を独立に検証した資料ではありません。
 - [カブアンドのデメリット｜株引換券はポイントより発行側の負担が大きい](articles/2026-11-27-author-4e8ea388.md) — unverified / 記事は、ARIGATOBANKとの決済にかかる手数料や買い戻し代金の支払方法は公開資料で確認できなかったと明記している。費用の実額や最終的な負担者についての著者の見解は、独立した確認済み事実ではない。
 - [クマムシの生存能力になぞらえたAIスキル紹介投稿](articles/2026-11-11-author-ai.md) — unverified / 「2027年までに多くの仕事が消える」という予測、AIスキルが雇用を守るという含意、各ツールの成果は投稿内の主張であり、確認した一次資料では裏付けられない。Google Workspace CLIについても、投稿の「Google Workspace CLI」という名称とREADMEの当該CLIの位置づけには変更があり、READMEはコミュニティ製CLIと説明し、Google公式CLIへの移行案内を掲示している。
 - [ジェンスン・フアンがCNNで語ったAIを使った学習と回答の比較](articles/2025-07-13-cnn-cnn-ai.md) — unverified / 認知能力の向上は本人の自己評価。学習効果、複数のAIによる相互批評の精度向上、引用投稿が述べる認知能力の低下や格差拡大は、この資料では実証されていない。
 - [スマホ操作をLLMに任せよう：LLMに「押させる」前に決めたこと](articles/2026-09-30-author-llm-llm.md) — unverified / 工数削減率や所要時間、検出数などの数値は登壇資料に記載された社内記録であり、独立した検証結果ではない。資料中でも一部の記録は請求明細と未照合、または下限値と説明されている。
+- [タマホームの保険金不正請求——火災保険の写真の使い回し・水増しの手口と、「第二のビッグモーター事件」といわれる理由](articles/2026-11-13-author-3e53a65d.md) — unverified / 記事公開時点でタマホームは調査中で、個別の不正内容を公表していない。件数・金額・他支店への広がりは報道に基づく疑いであり、確定した全容ではない。筆者の「写真の重複を調べる仕組みがあれば早く気づけた可能性」は筆者の見解。タマホームは2026年11月14日付の公表で全国調査と保険代理業の廃業に向けた申し入れを説明し、11月26日には特別調査委員会を設置した。
 - [デジタル化・AI導入補助金の申請条件と交付順序](articles/2026-11-09-https-x.com-makeai_ceo-status-2089261252120051821.md) — unverified / PC等の1/2以内・上限10万円は原チェック時の公式確認。誰でも単体PCを先に買えば補助される制度ではなく、現行公募要領と対象者を確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [マジで詰む、AIがCドライブを勝手に削除した。「削除禁止」では止まらなかった理由と、Claude Code・Codex・dots・Muse・Grok Botにそのまま貼れる「消させない」ルール集を作った](articles/2026-11-04-author-ai-c-claude-code-codex-dots-muse-grok-bot-cb424550bf.md) — unverified / 記事は有料として掲載されています。記事内の事故経緯や対策後の結果は作者の報告であり、独立した実測ではありません。
 - [マジで詰む、AIがCドライブを勝手に削除した。「削除禁止」では止まらなかった理由と、Claude Code・Codex・dots・Muse・Grok Botにそのまま貼れる「消させない」ルール集を作った](articles/2026-11-04-author-ai-c-claude-code-codex-dots-muse-grok-bot.md) — unverified / 有料部分のルール集とチェックリストは閲覧できておらず、記事の表示では購読料は月額¥980（税込み）、バックナンバーは別途購入。掲載の手順は作者のWindows 11環境を対象とし、Macでは未確認。事故や復旧、対策の有効性は作者の報告であり、独立検証ではない。
@@ -2995,10 +3010,14 @@
 - [公開済みサイトのSEO・GEO監査と再測定](articles/2026-09-02-jarvis11x-seo-geo.md) — unverified / 計測期間が異なり、SEO施策の効果と売上への寄与は独立検証できていない。
 - [動くLINEスタンプ、気になっているけど時間が取れない方へ。Claude CodeやCodexで、絵を1枚も描かずに作る制作Skillsキットを配布します](articles/2026-09-03-author-line-claude-code-codex-1-skills-9629cc191a.md) — unverified / 制作時間・費用・承認結果などは著者の自己報告。記事の方法による再現性や販売実績は独立に確認していない。
 - [動画サイトの月途中の売上報告](articles/2026-10-14-jarvis11x-2dae9ce2.md) — unverified / 本文と日付は公開ミラー経由。売上の真正性とSEOの効果は未確認。
+- [受発注システムを買い切りで｜FAX・電話の注文をWeb注文に。工具通販X-Directの運営会社が作る、月額なしの業務システム8選](articles/2026-11-17-author-fax-web-x-direct-8.md) — unverified / 月額なし・保守契約なし・ソースコード付属・記載価格などは記事の著者および販売元による説明で、独立した検証結果ではない。導入時のサーバー費用や個別要件への適合性は記事だけでは確定できない。
+- [合成の誤謬とは？貯金とボランティアは資本主義の「悪」なのか——本当の悪は、お金と人の力が止まっていること](articles/2026-11-17-author-b8d9c989.md) — unverified / 合成の誤謬や節約のパラドックスの解説、および貯金・ボランティア・AI業務利用への評価は記事筆者の説明・見解として記載。本文に外部資料への出典提示がなく、統計値や因果関係は独立に確認していない。
 - [吉田修平氏、インディーゲーム開発へのAI活用と創造性について語る](articles/2026-11-10-author-ai.md) — unverified / 「5年かかる開発を3年に短縮できる」などの効果は吉田氏の見解であり、独立した計測結果として確認したものではない。
 - [姿勢推定を用いたバスケットボールにおけるショット期待値モデルの改善](articles/2026-11-05-author-c33c3fe8.md) — unverified / 記事では、遮蔽などの影響で奥行きのずれが残るショットが全体の約2割と報告されている。評価値や実例は記事の著者による報告であり、独立検証ではない。
 - [富士通、Fujitsu Kozuchi PHOTONとフルスクラッチLLMを発表](articles/2026-12-04-author-fujitsu-kozuchi-photon-llm.md) — unverified / ベンチマーク値と速度向上は富士通による測定結果。記事記載の測定条件は特定のGPU環境、モデル、長文処理条件に基づくため、他の環境で同じ性能が得られるかは未確認。
+- [情報漏洩対策は「兆候」を見張ることから——不正アクセス対策と、Zabbixで当社が監視していること](articles/2026-11-13-author-zabbix.md) — unverified / 監視項目や約2万件のログイン失敗、fail2ban・SSH設定変更後の確認結果は記事著者による自社環境の報告であり、独立検証ではありません。情報漏洩事件の経緯は記事中で報道やpiyologを参照したとされていますが、個別の一次発表への出典対応は本文だけでは確認できません。
 - [数学の勉強のKnowledge Tracingと個人別ロードマップの検証](articles/2026-10-22-author-knowledge-tracing.md) — unverified / 学習計画の1問あたりの学習効果はログから確認できず、仮定として幅を持たせている。記事では計画の本番適用も設計として説明されており、利用者への学習効果が実証されたとは確認できない。評価結果は記事内のデータによる報告で、独立検証ではない。
+- [文字起こしAI「Haas-ja-v1.0」とは——使い方と弱点](articles/2026-11-03-author-ai-haas-ja-v1.0.md) — unverified / 記事中のKurage AI MOM Pro（Haas版）の価格・提供予定は記事著者側の計画であり、Haas-ja-v1.0自体の仕様ではない。性能値は開発元の公開ベンチマークで、H200・所定のバッチサイズ等に依存する。
 - [業務エージェントの共通基盤と用途別テンプレート](articles/2026-11-07-mike-gannotti-5de4a7af.md) — unverified / 公開日は共有投稿のUTC日付。運用実績と費用対効果は未検証。
 - [業務手順の構築と運用でエージェントの役割を分ける提案](articles/2026-10-09-bernat-vadell-b4c1fb04.md) — unverified / 公開日はUTC。製品の提供状況と効果は未確認。
 - [死後にスマホやSNSを見られたくない。データ削除を実現する方法を考える](articles/2026-11-27-author-sns.md) — unverified / 記事は完成したサービスの提供や一連の実機検証を報告するものではない。利用可否は端末・OS・登録方式・各サービスの条件に依存し、オフライン端末やクラウド、第三者が保有する複製などは即時または完全には削除できない。
@@ -3011,6 +3030,7 @@
 - [約1,150件のPRとTLA+で作ったゲームの開発記録](articles/2026-11-01-author-1-150-pr-tla.md) — unverified / 開発手順や約1,150件のPRという数値は作者の投稿内容であり、独立した検証はしていない。
 - [自主制作AIドラマ《最后的巨魔》](articles/2026-10-22-jiuyueaigc-ai.md) — unverified / 再生数と制作ツールは未確認。
 - [英語リスニングプロダクト「キコエルート」におけるKnowledge Tracingの改善提案〜英語リスニングの技能に焦点を当てて〜](articles/2026-10-19-author-knowledge-tracing.md) — unverified / 予測・能力推定の改善は合成データ上の結果であり、実際の学習者データでの精度や学習体験への効果は未検証。記事は2026年9月時点の取り組みで、現在のプロダクトには変更された箇所があると記載。
+- [販路拡大をメーカー・問屋がAIで進める方法｜初期費用なしでX-Directに出品し、価格表と商品データはAIの業務システムで整える](articles/2026-11-17-author-ai-x-direct-ai.md) — unverified / 出品費用や手数料、AIによる商品ページ作成、業務システムの費用・時間削減、211件を1日で改定した事例は記事の運営会社による説明で、独立した裏取りはしていない。本文中のAI-IT顧問の料金表記も揺れており、記事本文では月16時間・税別16万円、候補投稿の説明では月15時間・税別15万円とされているため、最新の契約条件は確認が必要。
 - [闲鱼¥85一套卖了3000单！手把手教你用即梦、豆包做动态表情包接单搞钱，全套提示词+脚本开源！](articles/2026-11-10-author-85-3000.md) — unverified / 販売価格・注文数・売上などの商業実績は投稿者の主張であり、独立確認していない。記事の説明する制作結果や収益性も独立実測ではない。
 - [魔搭社区「魔粒体系」正式上线！](articles/2026-08-10-author-831fe7ae.md) — unverified / 每日额度、奖励条件、消耗量及账号绑定要求は記事掲載者の説明。個別モデル・サービスでの適用条件や利用上限、記載の数値が現在も有効かは、参照した記事だけでは確認できない。
 - [세무사 수석 ‘AI 부정’ 자백…인력공단, 국가자격시험 전수조사 [종합]](articles/2026-11-15-author-ai.md) — unverified / 당사자의 부정행위 관련 내용은 기사에 인용된 본인의 시인 등을 바탕으로 보도되었으며, 수사·행정 절차의 최종 결과는 확인되지 않았다.

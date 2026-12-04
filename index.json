@@ -1,5 +1,5 @@
 {
-  "count": 2046,
+  "count": 2056,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11002,6 +11002,24 @@
       "path": "articles/2025-07-15-author-ai-text-to-speech-programs-could-unlearn-how-to-imitate-certain-people.md"
     },
     {
+      "name": "AIで仕事がなくなると抵抗する前に——AI導入の提案に行くたびに感じる「人間が社会の足をひっぱっている」という話",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-17-ai-shigoto-nakunaru-ningen-ashi-wo-hipparu.html",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AI導入の障壁や効果、筆者の会社での作業量に関する記述は筆者の経験・見解として述べられており、記事内で独立した調査や実測条件は示されていない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:17:08.214524+00:00",
+      "path": "articles/2026-11-17-author-ai-ai.md"
+    },
+    {
       "name": "AIで業務自動化するには「AIシステム基盤」が要る",
       "genre": "article",
       "url": "https://x.com/xb_bittensor/status/2126505987578466766/video/1",
@@ -11640,6 +11658,24 @@
       ],
       "fetched_at": "2026-11-16T16:25:45.203442+00:00",
       "path": "articles/2026-11-04-author-chatgpt-images-2.6-gif.md"
+    },
+    {
+      "name": "ChatGPTが国会議員の「実績」を確かめる時代へ｜国政報告の話は、国会の記録と照らされる",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-15-chatgpt-kokkai-factcheck.html",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ChatGPT-Userのアクセス188回などは記事著者が自社サーバーのアクセス記録から報告した値で、独立に確認したものではない。記事は国会トラッカーが議員の質疑で政府が動いたかを判定しないと明記しており、時系列や記録だけでは因果関係を確定できない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:18:06.007213+00:00",
+      "path": "articles/2026-11-15-author-chatgpt.md"
     },
     {
       "name": "Claude Code に Blender シーンを Python で書かせ、ヘッドレスで回す6段階",
@@ -13729,6 +13765,24 @@
       "path": "articles/2026-10-13-author-meta-ai-muse-wonder.md"
     },
     {
+      "name": "Microsoft 365の大規模障害まとめ（2026年11月）",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-14-microsoft-365-shogai-keii-genin.html",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "原因の解説には記事著者による推論が含まれる。記事自身も、著者はMicrosoft関係者ではなく障害内容を独自に検証していないと明記している。Microsoftの現在の公開サービス正常性ページでは当時のインシデント詳細を確認できず、特に復旧の連鎖的な仕組みや約36時間という経過は記事内で挙げられた報道・発表の範囲で読む必要がある。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:18:32.940002+00:00",
+      "path": "articles/2026-11-14-author-microsoft-365-2026-11.md"
+    },
+    {
       "name": "Microsoft confirms Windows activation failures after November updates",
       "genre": "article",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-activation-failures-after-november-updates/",
@@ -15475,6 +15529,24 @@
       "path": "articles/2026-10-23-sumika45379-skills-studio-claude-code-skill.md"
     },
     {
+      "name": "あっすん逮捕の風営法違反（無許可営業）とは｜「接待の許可」と午前1時の壁、罰則は5年以下・1,000万円以下に",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-16-assun-taiho-fueiho-ihan-mukyoka-eigyo.html",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が報道をもとに述べる逮捕容疑・店舗の営業実態・午前1時までの地域規制は、今回確認した法令・国会資料では個別事案まで裏付けていない。記事中の国会委員会答弁の日付は2025年4月1日とされるが、記事にリンクされた答弁資料は2025年5月14日開催の記録で、日付の食い違いがある。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:17:30.607560+00:00",
+      "path": "articles/2026-11-16-author-1-5-1-000.md"
+    },
+    {
       "name": "お名前.com デスクトップクラウドの不正アクセスとFX口座の不正利用",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2113469220021514408",
@@ -15630,6 +15702,24 @@
       ],
       "fetched_at": "2026-11-27T13:22:52.097857+00:00",
       "path": "articles/2026-09-30-author-llm-llm.md"
+    },
+    {
+      "name": "タマホームの保険金不正請求——火災保険の写真の使い回し・水増しの手口と、「第二のビッグモーター事件」といわれる理由",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-13-tamahome-hokenkin-fusei-seikyu-kasai-hoken.html",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事公開時点でタマホームは調査中で、個別の不正内容を公表していない。件数・金額・他支店への広がりは報道に基づく疑いであり、確定した全容ではない。筆者の「写真の重複を調べる仕組みがあれば早く気づけた可能性」は筆者の見解。タマホームは2026年11月14日付の公表で全国調査と保険代理業の廃業に向けた申し入れを説明し、11月26日には特別調査委員会を設置した。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:19:11.443226+00:00",
+      "path": "articles/2026-11-13-author-3e53a65d.md"
     },
     {
       "name": "テスト作成工数を最大90%削減するAI×QA専門家のサービス「DAAQ」提供開始",
@@ -15874,6 +15964,42 @@
       "path": "articles/2026-11-19-author-04e8c3b1.md"
     },
     {
+      "name": "受発注システムを買い切りで｜FAX・電話の注文をWeb注文に。工具通販X-Directの運営会社が作る、月額なしの業務システム8選",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-17-juhacchu-system-kaikiri-gyomu-system.html",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "月額なし・保守契約なし・ソースコード付属・記載価格などは記事の著者および販売元による説明で、独立した検証結果ではない。導入時のサーバー費用や個別要件への適合性は記事だけでは確定できない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:16:16.266212+00:00",
+      "path": "articles/2026-11-17-author-fax-web-x-direct-8.md"
+    },
+    {
+      "name": "合成の誤謬とは？貯金とボランティアは資本主義の「悪」なのか——本当の悪は、お金と人の力が止まっていること",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-17-gosei-no-gobyu-chokin-volunteer-shihonshugi.html",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "合成の誤謬や節約のパラドックスの解説、および貯金・ボランティア・AI業務利用への評価は記事筆者の説明・見解として記載。本文に外部資料への出典提示がなく、統計値や因果関係は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:16:11.561388+00:00",
+      "path": "articles/2026-11-17-author-b8d9c989.md"
+    },
+    {
       "name": "吉田修平氏、インディーゲーム開発へのAI活用と創造性について語る",
       "genre": "article",
       "url": "https://gamestalk.net/shuhei-yoshida-ai-game-development-three-years-creativity/",
@@ -15944,6 +16070,24 @@
       "path": "articles/2026-12-04-author-fujitsu-kozuchi-photon-llm.md"
     },
     {
+      "name": "情報漏洩対策は「兆候」を見張ることから——不正アクセス対策と、Zabbixで当社が監視していること",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-13-joho-roei-taisaku-fusei-access-kanshi-zabbix.html",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "監視項目や約2万件のログイン失敗、fail2ban・SSH設定変更後の確認結果は記事著者による自社環境の報告であり、独立検証ではありません。情報漏洩事件の経緯は記事中で報道やpiyologを参照したとされていますが、個別の一次発表への出典対応は本文だけでは確認できません。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:18:45.801038+00:00",
+      "path": "articles/2026-11-13-author-zabbix.md"
+    },
+    {
       "name": "数学の勉強のKnowledge Tracingと個人別ロードマップの検証",
       "genre": "article",
       "url": "https://engineering.dena.com/blog/2026/10/intern-sirus-knowledge-tracing/",
@@ -15960,6 +16104,24 @@
       ],
       "fetched_at": "2026-11-27T13:27:52.734871+00:00",
       "path": "articles/2026-10-22-author-knowledge-tracing.md"
+    },
+    {
+      "name": "文字起こしAI「Haas-ja-v1.0」とは——使い方と弱点",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-03-haas-ja-v1-japanese-asr-kaimom-pro.html",
+      "published": "2026-11-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中のKurage AI MOM Pro（Haas版）の価格・提供予定は記事著者側の計画であり、Haas-ja-v1.0自体の仕様ではない。性能値は開発元の公開ベンチマークで、H200・所定のバッチサイズ等に依存する。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:17:22.126097+00:00",
+      "path": "articles/2026-11-03-author-ai-haas-ja-v1.0.md"
     },
     {
       "name": "業務エージェントの共通基盤と用途別テンプレート",
@@ -16187,6 +16349,24 @@
       ],
       "fetched_at": "2026-11-27T13:23:54.986009+00:00",
       "path": "articles/2026-10-19-author-knowledge-tracing.md"
+    },
+    {
+      "name": "販路拡大をメーカー・問屋がAIで進める方法｜初期費用なしでX-Directに出品し、価格表と商品データはAIの業務システムで整える",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-17-hanro-kakudai-maker-tonya-ai-x-direct.html",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "出品費用や手数料、AIによる商品ページ作成、業務システムの費用・時間削減、211件を1日で改定した事例は記事の運営会社による説明で、独立した裏取りはしていない。本文中のAI-IT顧問の料金表記も揺れており、記事本文では月16時間・税別16万円、候補投稿の説明では月15時間・税別15万円とされているため、最新の契約条件は確認が必要。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:16:18.231565+00:00",
+      "path": "articles/2026-11-17-author-ai-x-direct-ai.md"
     },
     {
       "name": "闲鱼¥85一套卖了3000单！手把手教你用即梦、豆包做动态表情包接单搞钱，全套提示词+脚本开源！",
