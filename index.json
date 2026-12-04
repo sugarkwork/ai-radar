@@ -1,5 +1,5 @@
 {
-  "count": 2109,
+  "count": 2111,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31367,6 +31367,37 @@
       "summary": "セルフホスト型の予約管理プラットフォームを提供する。READMEではCal.comを基にしたコミュニティ主導のオープンソースプロジェクトと説明されている。"
     },
     {
+      "name": "词光 · Word Atlas",
+      "genre": "link-service",
+      "url": "https://github.com/designfuchen/word-atlas",
+      "repo": "designfuchen/word-atlas",
+      "license": "MIT",
+      "stars": 5649,
+      "language": "TypeScript",
+      "created": "2026-10-25",
+      "updated": "2026-11-28",
+      "forks": 1207,
+      "open_issues": 64,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 30,
+      "size_kb": 671419,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、語彙・例文・イラスト・録音は生成され、個別の人手確認は未実施のため誤りが含まれる可能性がある。公式オンライン版はリポジトリ版と独立して更新され、機能が異なる。",
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120692554538848714"
+      ],
+      "fetched_at": "2026-12-04T22:18:53.897872+00:00",
+      "path": "entries/link-service/designfuchen-word-atlas.md",
+      "summary": "イラスト、中英語の語義、例文、英米発音を使った雅思向け語彙学習アプリ。看義選択、画像の文補完、音声識別、綴り練習、FSRSによる復習、学習進捗の星図表示、ローカル進捗の書き出し・復元に対応するとREADMEに記載。語彙データはJSON/CSVで提供される。"
+    },
+    {
       "name": "Aura",
       "genre": "link-service",
       "url": "https://www.aura.build/",
@@ -42419,6 +42450,37 @@
       "fetched_at": "2026-11-12T15:08:49.664301+00:00",
       "path": "entries/other/perplexityai-bumblebee.md",
       "summary": "macOS・Linuxの開発端末で、パッケージ、エディタ・ブラウザ拡張、対応するMCP設定などのメタデータを読み取り、NDJSON形式のコンポーネント記録を出力する。露出カタログを指定すると、既知の対象との一致を検出できる。READMEは「read-only exposure checks」と説明している。出典: ht"
+    },
+    {
+      "name": "F3D",
+      "genre": "other",
+      "url": "https://github.com/f3d-app/f3d",
+      "repo": "f3d-app/f3d",
+      "license": "BSD-3-Clause",
+      "stars": 5136,
+      "language": "C++",
+      "created": "2020-02-17",
+      "updated": "2026-12-04",
+      "forks": 496,
+      "open_issues": 324,
+      "commits_30d": 68,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17989,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには対応する自然言語の記載がなく、日本語対応は不明。",
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/dextune/status/2120690542451556411"
+      ],
+      "fetched_at": "2026-12-04T22:17:18.802079+00:00",
+      "path": "entries/other/f3d-app-f3d.md",
+      "summary": "デジタルコンテンツや科学データを含む3Dファイルを表示するデスクトップアプリ。README記載の対応形式にはglTF、USD、STL、STEP、PLY、OBJ、FBX、Alembicがある。アニメーション表示、サムネイル生成、各種レンダリング・テクスチャ設定が可能。コマンドラインと設定ファイルで操作でき、ブラウザー版も"
     },
     {
       "name": "Arduino CLI",
