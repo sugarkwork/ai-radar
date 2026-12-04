@@ -1,5 +1,5 @@
 {
-  "count": 2112,
+  "count": 2113,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1777,6 +1777,37 @@
       "type": "repo",
       "path": "entries/3d-motion/vast-ai-research-unirig.md",
       "summary": "**任意の3Dメッシュに骨格とスキニングウェイトを自動で付ける**（SIGGRAPH 2025 / TOG）。人型・動物・手足の無い奇妙な形状も、1つのモデルで扱う。"
+    },
+    {
+      "name": "SuperMimic",
+      "genre": "3d-motion",
+      "url": "https://github.com/HybridRobotics/supermimic",
+      "repo": "HybridRobotics/supermimic",
+      "license": "Apache-2.0",
+      "stars": 2242,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-21",
+      "forks": 196,
+      "open_issues": 29,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 22,
+      "size_kb": 891,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは依存パッケージのバージョン、対応OS、必要なGPU・CUDAの条件は特定されていません。実機での動作や学習効果は確認されていません。",
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/Ryrenz/status/2120698675433263328"
+      ],
+      "fetched_at": "2026-12-04T23:20:23.784464+00:00",
+      "path": "entries/3d-motion/hybridrobotics-supermimic.md",
+      "summary": "微分可能な世界モデルを使って、人形ロボットの全身動作トラッカーを訓練します。READMEには、学習済みモデルを再生する手順もあります。"
     },
     {
       "name": "glTF Transform",
