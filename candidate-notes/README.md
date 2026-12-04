@@ -110,6 +110,12 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Qwen/Qwen4-35B-A3B>。
 - [X: ammaar の投稿](https://x.com/ammaar/status/2120605420066595029)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120638707824824643)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120638528686030959)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120638527109058708)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120623867995591088)
@@ -211,6 +217,11 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/MiniMaxAI/MiniMax-H3-Image>。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2120563957228359947)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/PedroMarinhoDev/ReCaVSR-ComfyUI>。
+- [X: JujoHotaru の投稿](https://x.com/JujoHotaru/status/2128484659973812621)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/JujoHotaru/BreedSeriesForAnima>。
 - [X: JacobDev15 の投稿](https://x.com/JacobDev15/status/2119955297120727336)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HuggingPapers の投稿](https://x.com/HuggingPapers/status/2128099866014548389)
