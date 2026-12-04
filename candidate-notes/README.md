@@ -14,6 +14,8 @@
 - [X: tukimichan_ai の投稿](https://x.com/tukimichan_ai/status/2120666210677518648)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/tetumemo/status/2120660368448209218>。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2120695802985406823)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Solvaix/status/2119523947167298007>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120675524171403665)
   - 最終下書きが照合済みの対象または出力契約と一致しません。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -52,6 +54,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: fngly343149 の投稿](https://x.com/fngly343149/status/2128818837093298511)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: dextune の投稿](https://x.com/dextune/status/2120690542820663674)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2120683001143292071)
   - 提案された種別と配布先を確認できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -67,6 +71,9 @@
 - [X: daaihq の投稿](https://x.com/daaihq/status/2120677214262116774)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120692554538848714)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: asoda_recruit の投稿](https://x.com/asoda_recruit/status/2120667953779851733)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120686021117366339)
@@ -77,10 +84,14 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: TigerTide1024 の投稿](https://x.com/TigerTide1024/status/2119958389715616048)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120694316297498819)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120686766629814684)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/imjustnewatai/status/2120383964686729410>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120679216970633577)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2120691699576193404)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2120684753146048724)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2120682994029727756)
@@ -98,6 +109,10 @@
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2120665597323423992)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: ARTJUNKIEinc の投稿](https://x.com/ARTJUNKIEinc/status/2128822512725397816)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120693068852801913)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic>。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120693066738921526)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 ## 2026-12-04（日本時間）
 
