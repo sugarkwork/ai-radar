@@ -1,5 +1,5 @@
 {
-  "count": 2103,
+  "count": 2104,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -43204,6 +43204,37 @@
       "fetched_at": "2026-12-04T08:18:52.012686+00:00",
       "path": "entries/other/charlespikachu-videodl.md",
       "summary": "動画URLの解析とダウンロードに対応するPythonベースのライブラリ。READMEの対応クライアント一覧では、各サービスについて解析・ダウンロードの対応状況を示している。対応状況は変更されるため、一覧と日次更新のステータスダッシュボードで対象サービスを確認できる。"
+    },
+    {
+      "name": "Zrythm",
+      "genre": "other",
+      "url": "https://github.com/zrythm/zrythm",
+      "repo": "zrythm/zrythm",
+      "license": "unknown",
+      "stars": 3230,
+      "language": "C++",
+      "created": "2019-07-11",
+      "updated": "2026-12-03",
+      "forks": 157,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 233496,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/dextune/status/2120675443678532079"
+      ],
+      "fetched_at": "2026-12-04T18:17:21.748765+00:00",
+      "path": "entries/other/zrythm-zrythm.md",
+      "summary": "録音したオーディオやMIDIを編集できるデジタルオーディオワークステーションです。テイク付きのオーディオ/MIDI録音、ベロシティ編集機能を備えたピアノロール、コード提案、オーディオ編集、オートメーション、ミキシング機能をREADMEが挙げています。VST3、CLAP、LV2、LADSPA、AudioUnitプラグイン"
     },
     {
       "name": "TotalSegmentator",
