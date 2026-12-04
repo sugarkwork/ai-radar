@@ -15,18 +15,18 @@ repo: "ccch1mneyyy/dsh-Go"
 license: "AGPL-3.0"
 language: "Dart"
 created: "2026-10-25"
-updated: "2026-11-16"
-stars: 24732
-forks: 1179
-open_issues: 662
+updated: "2026-11-23"
+stars: 30735
+forks: 1478
+open_issues: 915
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 675399
+size_kb: 792617
 archived: false
-fetched_at: "2026-11-16T21:36:59Z"
-last_release: "v1.1.0"
-last_release_at: "2026-11-15"
+fetched_at: "2026-11-23T21:31:30Z"
+last_release: "v1.3.0"
+last_release_at: "2026-11-20"
 ---
 
 # ccch1mneyyy/dsh-Go

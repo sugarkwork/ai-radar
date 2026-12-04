@@ -4,23 +4,23 @@ name: "machine-learning-for-trading"
 genre: finance-quant
 url: "https://github.com/stefan-jansen/machine-learning-for-trading"
 license: "MIT"
-stars: 21838
+stars: 22010
 language: "Jupyter Notebook"
 created: "2018-05-09"
-updated: "2026-11-13"
+updated: "2026-11-22"
 added: "2026-11-03"
 first_seen: "2026-11-03"
 sources: []
 flags: []
 risk_notes: ""
-forks: 5789
+forks: 5811
 open_issues: 0
-commits_30d: 18
+commits_30d: 14
 commit_cadence: "weekly"
-size_kb: 1294740
+size_kb: 1301847
 archived: false
 commits_90d: 100
-fetched_at: "2026-11-16T21:51:06Z"
+fetched_at: "2026-11-23T21:47:00Z"
 last_release: "v3.1.0-artifacts"
 last_release_at: "2026-09-20"
 ---

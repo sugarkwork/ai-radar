@@ -4,16 +4,16 @@ genre: "other"
 url: "https://github.com/Aminark/legado-ios"
 repo: "Aminark/legado-ios"
 license: "GPL-3.0"
-stars: 232
+stars: 306
 language: "Swift"
 created: "2026-10-13"
-updated: "2026-11-13"
-forks: 66
-open_issues: 3
-commits_30d: 22
+updated: "2026-11-23"
+forks: 88
+open_issues: 9
+commits_30d: 20
 commit_cadence: "daily"
-commits_90d: 24
-size_kb: 12285
+commits_90d: 31
+size_kb: 11875
 archived: false
 flags: ["unverified"]
 risk_notes: "在线书源和内容由用户自行提供；README 提醒书源兼容性可能受复杂 JavaScript、登录、验证码、WebView 规则及来源网站变化影响。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/fhwofjow51260/status/2119052219882647575"]
-fetched_at: "2026-11-16T21:58:34Z"
-last_release: "v0.1.15"
-last_release_at: "2026-11-13"
+fetched_at: "2026-11-23T21:55:25Z"
+last_release: "v0.1.16"
+last_release_at: "2026-11-23"
 ---
 
 # 小浣熊阅读

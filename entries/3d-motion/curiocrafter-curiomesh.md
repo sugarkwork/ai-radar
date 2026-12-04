@@ -4,10 +4,10 @@ name: CurioMesh
 genre: 3d-motion
 url: https://github.com/CurioCrafter/CurioMesh
 license: GPL-3.0
-stars: 61
+stars: 71
 language: Python
 created: 2025-08-11
-updated: "2026-11-11"
+updated: "2026-11-18"
 added: 2026-11-05
 first_seen: 2026-11-05
 source_post: https://x.com/happy_modeling/status/2118466746629976101
@@ -15,14 +15,14 @@ sources:
   - https://modelinghappy.com/archives/71416
 flags: []
 risk_notes: ""
-forks: 6
+forks: 8
 open_issues: 0
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 49090
+size_kb: 49099
 archived: false
-fetched_at: "2026-11-16T21:32:33Z"
+fetched_at: "2026-11-23T21:26:37Z"
 last_release: "v0.9.9"
 last_release_at: "2026-11-11"
 ---

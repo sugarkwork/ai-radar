@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/0xCarrera/status/2123762450935771202"]
-fetched_at: "2026-11-22T04:49:27.251868+00:00"
+fetched_at: "2026-11-23T21:27:59Z"
+last_release: "v1.1.1"
+last_release_at: "2019-10-23"
 ---
 
 # Zdog

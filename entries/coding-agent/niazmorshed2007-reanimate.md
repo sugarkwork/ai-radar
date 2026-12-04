@@ -4,12 +4,12 @@ genre: "coding-agent"
 url: "https://github.com/NiazMorshed2007/reanimate"
 repo: "NiazMorshed2007/reanimate"
 license: "MIT"
-stars: 1721
+stars: 2390
 language: "JavaScript"
 created: "2026-10-29"
 updated: "2026-10-31"
-forks: 147
-open_issues: 7
+forks: 209
+open_issues: 9
 commits_30d: 20
 commit_cadence: "daily"
 commits_90d: 20
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/ganfanren_ai/status/2118311436485321040"]
-fetched_at: "2026-11-16T21:46:31Z"
+fetched_at: "2026-11-23T21:42:15Z"
 last_release: ""
 last_release_at: ""
 ---

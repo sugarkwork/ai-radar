@@ -3,8 +3,8 @@ name: "Three.js Game Skills"
 genre: "coding-agent"
 url: "https://github.com/majidmanzarpour/threejs-game-skills"
 repo: "majidmanzarpour/threejs-game-skills"
-stars: 2828
-forks: 284
+stars: 2886
+forks: 288
 open_issues: 5
 size_kb: 444
 language: "Python"
@@ -21,7 +21,7 @@ added: "2026-11-15"
 first_seen: "2026-11-15"
 risk_notes: ""
 sources: ["https://x.com/Y0urDumble/status/2119023461267833047"]
-fetched_at: "2026-11-16T21:45:41Z"
+fetched_at: "2026-11-23T21:41:25Z"
 last_release: ""
 last_release_at: ""
 ---

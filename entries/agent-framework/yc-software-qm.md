@@ -3,13 +3,13 @@ name: "QM"
 genre: "agent-framework"
 url: "https://github.com/yc-software/qm"
 repo: "yc-software/qm"
-stars: 15714
-forks: 1963
-open_issues: 1066
-size_kb: 166789
+stars: 15769
+forks: 1961
+open_issues: 1132
+size_kb: 271246
 language: "TypeScript"
 created: "2026-07-29"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/bkdgiffug/status/2119031107567878386"]
-fetched_at: "2026-11-16T21:41:45Z"
+fetched_at: "2026-11-23T21:37:04Z"
 last_release: "v0.1.18"
 last_release_at: "2026-11-11"
 ---

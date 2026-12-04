@@ -3,17 +3,17 @@ name: "DSH Game Studio"
 genre: "coding-agent"
 url: "https://github.com/ZSeven-W/dsh-game-studio"
 repo: "ZSeven-W/dsh-game-studio"
-stars: 569
-forks: 47
+stars: 852
+forks: 103
 open_issues: 1
-size_kb: 9264
+size_kb: 9616
 language: "TypeScript"
 created: "2026-11-05"
-updated: "2026-11-09"
+updated: "2026-11-21"
 archived: false
 license: "MIT"
-commits_30d: 11
-commits_90d: 11
+commits_30d: 17
+commits_90d: 17
 commit_cadence: "weekly"
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/Leviwoyun/status/2118714367302877635"]
-fetched_at: "2026-11-16T21:48:43Z"
+fetched_at: "2026-11-23T21:45:03Z"
 last_release: ""
 last_release_at: ""
 ---

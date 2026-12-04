@@ -5,13 +5,13 @@ url: "https://github.com/gloom-sh/gloomberb"
 flags: ["unverified"]
 risk_notes: "Proの料金はREADMEに記載がありません。"
 repo: "gloom-sh/gloomberb"
-stars: 2763
-forks: 204
-open_issues: 6
-size_kb: 884989
+stars: 2790
+forks: 212
+open_issues: 1
+size_kb: 972575
 language: "TypeScript"
 created: "2026-03-25"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/ruyi3699/status/2119076909514461335"]
-fetched_at: "2026-11-16T21:50:20Z"
-last_release: "v0.20.17"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:46:21Z"
+last_release: "v0.20.20"
+last_release_at: "2026-11-21"
 ---
 
 # Gloom

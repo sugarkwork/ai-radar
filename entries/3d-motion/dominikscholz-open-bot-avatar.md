@@ -4,16 +4,16 @@ genre: "3d-motion"
 url: "https://github.com/DominikScholz/open-bot-avatar"
 repo: "DominikScholz/open-bot-avatar"
 license: "MIT"
-stars: 633
+stars: 787
 language: "TypeScript"
 created: "2026-11-02"
-updated: "2026-11-17"
-forks: 58
-open_issues: 3
-commits_30d: 17
-commit_cadence: "weekly"
-commits_90d: 17
-size_kb: 7988
+updated: "2026-11-23"
+forks: 71
+open_issues: 1
+commits_30d: 25
+commit_cadence: "daily"
+commits_90d: 25
+size_kb: 17381
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 依存関係。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/dextune/status/2119240990762631334"]
-fetched_at: "2026-11-17T21:12:29.366032+00:00"
+fetched_at: "2026-11-23T21:26:45Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # open-bot-avatar

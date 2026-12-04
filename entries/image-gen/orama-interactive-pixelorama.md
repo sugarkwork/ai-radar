@@ -3,16 +3,16 @@ name: "Pixelorama"
 genre: "image-gen"
 url: "https://github.com/Orama-Interactive/Pixelorama"
 repo: "Orama-Interactive/Pixelorama"
-stars: 11121
-forks: 616
-open_issues: 88
-size_kb: 69862
+stars: 11186
+forks: 622
+open_issues: 86
+size_kb: 69897
 language: "GDScript"
 created: "2019-08-18"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
-commits_30d: 44
+commits_30d: 30
 commits_90d: 100
 commit_cadence: "daily"
 flags: ["unverified"]
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/RealMarvelX/status/2118330503040221345"]
-fetched_at: "2026-11-16T21:52:14Z"
+fetched_at: "2026-11-23T21:48:13Z"
 last_release: "v1.2.4"
 last_release_at: "2026-11-03"
 ---

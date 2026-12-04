@@ -6,12 +6,12 @@ url: "https://github.com/gargpratyush/jev-router"
 author: "gargpratyush"
 type: "repo"
 license: "MIT"
-stars: 669
+stars: 673
 language: "JavaScript"
 created: "2026-09-16"
 updated: "2026-09-19"
 forks: 102
-open_issues: 54
+open_issues: 53
 commits_30d: 0
 commits_90d: 48
 commit_cadence: "monthly"
@@ -24,7 +24,7 @@ risk_notes: "README にベンチマークが無く、ルーティング精度や
 added: "2026-11-09"
 first_seen: "2026-11-09"
 sources: ["https://x.com/thegreatest_sv/status/2114378197932617766"]
-fetched_at: "2026-11-16T21:56:15Z"
+fetched_at: "2026-11-23T21:52:25Z"
 ---
 
 # jev-router — Claude Code / Codex をターン毎に安いモデルへ振り分けるルータ

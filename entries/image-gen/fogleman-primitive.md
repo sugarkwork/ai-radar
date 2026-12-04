@@ -3,9 +3,9 @@ name: "Primitive Pictures"
 genre: "image-gen"
 url: "https://github.com/fogleman/primitive"
 repo: "fogleman/primitive"
-stars: 13597
-forks: 671
-open_issues: 55
+stars: 13612
+forks: 672
+open_issues: 54
 size_kb: 2348
 language: "Go"
 created: "2016-09-13"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/awe0_io/status/2118741744045146377"]
-fetched_at: "2026-11-16T21:51:57Z"
+fetched_at: "2026-11-23T21:47:55Z"
 last_release: ""
 last_release_at: ""
 ---

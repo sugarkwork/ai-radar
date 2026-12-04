@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/mingzi206/status/2119431410549416162"]
-fetched_at: "2026-11-22T13:03:14.890090+00:00"
+fetched_at: "2026-11-23T21:53:17Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Colab T4 Local OpenAI API Replication Package

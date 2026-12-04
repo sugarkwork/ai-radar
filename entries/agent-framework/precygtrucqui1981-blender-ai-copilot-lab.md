@@ -4,7 +4,7 @@ genre: "agent-framework"
 url: "https://github.com/precygtrucqui1981/blender-ai-copilot-lab"
 repo: "precygtrucqui1981/blender-ai-copilot-lab"
 license: "MIT"
-stars: 507
+stars: 506
 forks: 13
 created: "2026-11-12"
 updated: "2026-11-15"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/TheArthiAI/status/2121435010939142280"]
-fetched_at: "2026-11-16T21:40:30Z"
+fetched_at: "2026-11-23T21:35:39Z"
 last_release: "v1.0.0"
 last_release_at: "2026-11-15"
 ---

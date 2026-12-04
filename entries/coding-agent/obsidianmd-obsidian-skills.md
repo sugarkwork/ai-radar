@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/obsidianmd/obsidian-skills"
 repo: "obsidianmd/obsidian-skills"
 license: "MIT"
-stars: 52945
+stars: 53553
 language: "Shell"
 created: "2026-01-02"
-updated: "2026-11-16"
-forks: 3771
-open_issues: 2
-commits_30d: 34
+updated: "2026-11-20"
+forks: 3814
+open_issues: 4
+commits_30d: 37
 commit_cadence: "daily"
-commits_90d: 44
-size_kb: 187
+commits_90d: 47
+size_kb: 185
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 依存関係・実行条件。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/stewy0x/status/2121929768996110590"]
-fetched_at: "2026-11-16T21:46:38Z"
-last_release: "1.2.0"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:42:26Z"
+last_release: "1.2.1"
+last_release_at: "2026-11-20"
 ---
 
 # Obsidian Agent Skills

@@ -15,16 +15,16 @@ repo: "opensandbox-group/OpenSandbox"
 license: "Apache-2.0"
 language: "Python"
 created: "2025-12-17"
-updated: "2026-11-16"
-stars: 17353
-forks: 1656
-open_issues: 197
+updated: "2026-11-23"
+stars: 17838
+forks: 1720
+open_issues: 215
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 119964
+size_kb: 123206
 archived: false
-fetched_at: "2026-11-16T21:40:07Z"
+fetched_at: "2026-11-23T21:35:12Z"
 last_release: "release-1.2.1"
 last_release_at: "2026-11-13"
 ---

@@ -7,12 +7,12 @@ license: "unknown"
 stars: 28
 language: "Swift"
 created: "2022-08-20"
-updated: "2026-11-11"
+updated: "2026-11-17"
 forks: 6
 open_issues: 0
-commits_30d: 9
+commits_30d: 10
 commit_cadence: "weekly"
-commits_90d: 44
+commits_90d: 45
 size_kb: 1562
 archived: false
 flags: ["unverified"]
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/dextune/status/2119082194282979423"]
-fetched_at: "2026-11-16T21:57:51Z"
+fetched_at: "2026-11-23T21:54:32Z"
 last_release: ""
 last_release_at: ""
 ---

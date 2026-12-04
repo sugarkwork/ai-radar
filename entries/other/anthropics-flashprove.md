@@ -3,9 +3,9 @@ name: "FlashProve"
 genre: "other"
 url: "https://github.com/anthropics/FlashProve"
 repo: "anthropics/FlashProve"
-stars: 1063
-forks: 113
-open_issues: 4
+stars: 1092
+forks: 119
+open_issues: 5
 size_kb: 174468
 language: "Lean"
 created: "2026-10-30"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/Ryrenz/status/2118253498458317171"]
-fetched_at: "2026-11-16T21:58:42Z"
+fetched_at: "2026-11-23T21:55:32Z"
 last_release: ""
 last_release_at: ""
 ---

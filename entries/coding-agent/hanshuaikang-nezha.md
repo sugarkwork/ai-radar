@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/BIGMayrr/status/2119203067925053448"]
-fetched_at: "2026-11-19T07:10:16.787365+00:00"
+fetched_at: "2026-11-23T21:40:19Z"
+last_release: "v0.5.0"
+last_release_at: "2026-09-17"
 ---
 
 # Nezha

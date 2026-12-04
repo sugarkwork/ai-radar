@@ -15,16 +15,16 @@ repo: "google/skills"
 license: "Apache-2.0"
 language: "Python"
 created: "2026-03-31"
-updated: "2026-11-16"
-stars: 24366
-forks: 2016
-open_issues: 41
+updated: "2026-11-23"
+stars: 24580
+forks: 2040
+open_issues: 42
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 6483
+size_kb: 7047
 archived: false
-fetched_at: "2026-11-16T21:38:14Z"
+fetched_at: "2026-11-23T21:33:01Z"
 last_release: ""
 last_release_at: ""
 ---

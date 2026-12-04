@@ -5,8 +5,8 @@ url: "https://github.com/AlephAITech/DoubaoWorkGuide"
 flags: ["unverified"]
 risk_notes: "製品の機能・画面・価格・権限・利用範囲は変更される可能性があり、READMEも具体的な操作では製品の現行版と公式説明を参照するよう案内している。"
 repo: "AlephAITech/DoubaoWorkGuide"
-stars: 257
-forks: 31
+stars: 272
+forks: 34
 open_issues: 1
 size_kb: 413268
 language: "JavaScript"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/Ryrenz/status/2119370604662968543"]
-fetched_at: "2026-11-19T19:12:57.114647+00:00"
+fetched_at: "2026-11-23T21:55:13Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # 豆包工作蓝皮书（DoubaoWork Guide）

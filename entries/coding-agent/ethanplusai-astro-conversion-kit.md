@@ -3,8 +3,8 @@ name: "astro-conversion-kit"
 genre: "coding-agent"
 url: "https://github.com/ethanplusai/astro-conversion-kit"
 repo: "ethanplusai/astro-conversion-kit"
-stars: 132
-forks: 25
+stars: 138
+forks: 26
 open_issues: 2
 size_kb: 5720
 language: "JavaScript"
@@ -12,16 +12,16 @@ created: "2026-10-22"
 updated: "2026-10-31"
 archived: false
 license: "MIT"
-commits_30d: 100
+commits_30d: 2
 commits_90d: 100
-commit_cadence: "daily"
+commit_cadence: "monthly"
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
 type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/AIExplorerTim/status/2118910064606233060"]
-fetched_at: "2026-11-16T21:44:14Z"
+fetched_at: "2026-11-23T21:39:34Z"
 last_release: ""
 last_release_at: ""
 ---

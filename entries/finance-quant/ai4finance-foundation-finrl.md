@@ -4,16 +4,16 @@ genre: "finance-quant"
 url: "https://github.com/AI4Finance-Foundation/FinRL"
 repo: "AI4Finance-Foundation/FinRL"
 license: "MIT"
-stars: 17123
+stars: 17175
 language: "Jupyter Notebook"
 created: "2020-07-26"
-updated: "2026-11-03"
-forks: 3658
-open_issues: 329
-commits_30d: 7
+updated: "2026-11-18"
+forks: 3664
+open_issues: 327
+commits_30d: 6
 commit_cadence: "weekly"
-commits_90d: 37
-size_kb: 84571
+commits_90d: 41
+size_kb: 84584
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 依存関係。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ruyi3699/status/2119255838049104106"]
-fetched_at: "2026-11-18T05:13:47.840391+00:00"
+fetched_at: "2026-11-23T21:45:53Z"
+last_release: "v0.3.8"
+last_release_at: "2026-03-20"
 ---
 
 # FinRL

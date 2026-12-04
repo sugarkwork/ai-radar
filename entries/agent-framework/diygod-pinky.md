@@ -3,13 +3,13 @@ name: "Pinky"
 genre: "agent-framework"
 url: "https://github.com/DIYgod/pinky"
 repo: "DIYgod/pinky"
-stars: 2645
-forks: 277
-open_issues: 18
-size_kb: 58247
+stars: 2715
+forks: 282
+open_issues: 19
+size_kb: 58621
 language: "Go"
 created: "2026-11-06"
-updated: "2026-11-22"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
 commits_30d: 100
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/Leviwoyun/status/2119412710240878949"]
-fetched_at: "2026-11-22T04:31:56.048232+00:00"
+fetched_at: "2026-11-23T21:32:03Z"
+last_release: "v2026.1123.6"
+last_release_at: "2026-11-23"
 ---
 
 # Pinky

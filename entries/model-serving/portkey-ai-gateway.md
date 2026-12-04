@@ -4,16 +4,16 @@ genre: "model-serving"
 url: "https://github.com/Portkey-AI/gateway"
 repo: "Portkey-AI/gateway"
 license: "MIT"
-stars: 13394
+stars: 13433
 language: "TypeScript"
 created: "2023-08-23"
-updated: "2026-05-25"
-forks: 1383
-open_issues: 344
+updated: "2026-11-20"
+forks: 1392
+open_issues: 350
 commits_30d: 0
 commit_cadence: "stale"
 commits_90d: 0
-size_kb: 67695
+size_kb: 67203
 archived: false
 flags: ["unverified"]
 risk_notes: "READMEは「250+ LLM」と「1600+ language, vision, audio, and image models」の両方を記載しており、対象数の数え方は確認できない。README記載の機能・性能値は独立検証していない。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/irongiantXBT/status/2122709093102285099"]
-fetched_at: "2026-11-17T23:17:43.944784+00:00"
+fetched_at: "2026-11-23T21:53:54Z"
+last_release: "v1.15.2"
+last_release_at: "2026-01-12"
 ---
 
 # Portkey AI Gateway

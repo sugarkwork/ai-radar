@@ -4,13 +4,13 @@ genre: "3d-motion"
 url: "https://github.com/google/model-viewer"
 repo: "google/model-viewer"
 license: "Apache-2.0"
-stars: 8351
+stars: 8352
 language: "TypeScript"
 created: "2018-10-18"
 updated: "2026-11-18"
 forks: 964
 open_issues: 119
-commits_30d: 11
+commits_30d: 10
 commit_cadence: "weekly"
 commits_90d: 19
 size_kb: 4478236
@@ -21,7 +21,9 @@ added: "2026-11-23"
 first_seen: "2026-11-23"
 risk_notes: ""
 sources: ["https://x.com/0xCarrera/status/2123762450935771202"]
-fetched_at: "2026-11-22T04:49:14.084776+00:00"
+fetched_at: "2026-11-23T21:27:14Z"
+last_release: "v4.4.0"
+last_release_at: "2026-10-09"
 ---
 
 # Google model-viewer

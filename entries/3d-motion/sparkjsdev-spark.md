@@ -4,11 +4,11 @@ genre: "3d-motion"
 url: "https://github.com/sparkjsdev/spark"
 repo: "sparkjsdev/spark"
 license: "MIT"
-stars: 3938
+stars: 3949
 language: "TypeScript"
 created: "2025-05-23"
 updated: "2026-11-19"
-forks: 595
+forks: 597
 open_issues: 115
 commits_30d: 8
 commit_cadence: "weekly"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/0xCarrera/status/2123762450935771202"]
-fetched_at: "2026-11-22T04:46:42.393928+00:00"
+fetched_at: "2026-11-23T21:29:19Z"
+last_release: "v2.4.0"
+last_release_at: "2026-10-20"
 ---
 
 # Spark

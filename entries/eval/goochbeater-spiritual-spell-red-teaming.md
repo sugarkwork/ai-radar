@@ -15,16 +15,16 @@ repo: "Goochbeater/Spiritual-Spell-Red-Teaming"
 license: "unknown"
 language: "unknown"
 created: "2025-12-15"
-updated: "2026-11-15"
-stars: 4973
-forks: 870
-open_issues: 4
-commits_30d: 37
+updated: "2026-11-20"
+stars: 5186
+forks: 908
+open_issues: 2
+commits_30d: 63
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 2587
+size_kb: 2794
 archived: false
-fetched_at: "2026-11-16T21:49:25Z"
+fetched_at: "2026-11-23T21:45:15Z"
 last_release: ""
 last_release_at: ""
 ---

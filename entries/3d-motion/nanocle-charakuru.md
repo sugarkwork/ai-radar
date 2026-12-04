@@ -16,15 +16,15 @@ license: "NOASSERTION"
 language: "unknown"
 created: "2026-10-06"
 updated: "2026-11-02"
-stars: 1637
-forks: 137
+stars: 1768
+forks: 149
 open_issues: 5
-commits_30d: 2
+commits_30d: 0
 commits_90d: 10
 commit_cadence: "monthly"
 size_kb: 9444
 archived: false
-fetched_at: "2026-11-16T21:34:14Z"
+fetched_at: "2026-11-23T21:28:14Z"
 license_detail: "原チェックのLICENSE/README解釈: Charakuru Source-Available License and Terms of Use v1.2。APIのSPDX判定とは別。利用前に現行本文を確認。"
 last_release: "v1.1.1"
 last_release_at: "2026-11-02"

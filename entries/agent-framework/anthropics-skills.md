@@ -16,15 +16,15 @@ license: "unknown"
 language: "Python"
 created: "2025-09-22"
 updated: "2026-11-16"
-stars: 195972
-forks: 23004
-open_issues: 1548
+stars: 199423
+forks: 23339
+open_issues: 1575
 commits_30d: 4
-commits_90d: 13
+commits_90d: 12
 commit_cadence: "weekly"
 size_kb: 5542
 archived: false
-fetched_at: "2026-11-16T21:36:27Z"
+fetched_at: "2026-11-23T21:30:48Z"
 last_release: ""
 last_release_at: ""
 ---

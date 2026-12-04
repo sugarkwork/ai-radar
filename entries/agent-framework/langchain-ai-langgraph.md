@@ -4,16 +4,16 @@ genre: "agent-framework"
 url: "https://github.com/langchain-ai/langgraph"
 repo: "langchain-ai/langgraph"
 license: "MIT"
-stars: 45031
+stars: 45317
 language: "Python"
 created: "2023-08-09"
-updated: "2026-11-16"
-forks: 7776
-open_issues: 481
+updated: "2026-11-23"
+forks: 7835
+open_issues: 487
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 532762
+size_kb: 534190
 archived: false
 flags: []
 type: "repo"
@@ -21,7 +21,9 @@ added: "2026-11-22"
 first_seen: "2026-11-22"
 risk_notes: ""
 sources: ["https://x.com/RoundtableSpace/status/2119101320187560002"]
-fetched_at: "2026-11-16T21:17:49.397247+00:00"
+fetched_at: "2026-11-23T21:33:37Z"
+last_release: "1.2.24"
+last_release_at: "2026-11-20"
 ---
 
 # LangGraph

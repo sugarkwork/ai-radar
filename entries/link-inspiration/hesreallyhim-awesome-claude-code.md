@@ -4,16 +4,16 @@ genre: "link-inspiration"
 url: "https://github.com/hesreallyhim/awesome-claude-code"
 repo: "hesreallyhim/awesome-claude-code"
 license: "unknown"
-stars: 58156
+stars: 58675
 language: "Python"
 created: "2025-04-19"
-updated: "2026-11-16"
-forks: 4971
-open_issues: 1278
+updated: "2026-11-23"
+forks: 5005
+open_issues: 1308
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 36902
+size_kb: 37003
 archived: false
 flags: ["unverified"]
 risk_notes: "ライセンスはGitHub API上でunknown。利用・再配布条件は確認できていない。 GitHub APIでライセンスを確認できていません。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-12"
 first_seen: "2026-11-12"
 sources: ["https://x.com/Bober_smart/status/2118429681892364383"]
-fetched_at: "2026-11-16T21:53:30Z"
+fetched_at: "2026-11-23T21:49:18Z"
 last_release: ""
 last_release_at: ""
 ---

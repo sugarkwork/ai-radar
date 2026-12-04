@@ -3,13 +3,13 @@ name: "Product Engineering"
 genre: "coding-agent"
 url: "https://github.com/phuryn/product-engineering"
 repo: "phuryn/product-engineering"
-stars: 611
-forks: 83
+stars: 775
+forks: 95
 open_issues: 0
-size_kb: 6209
+size_kb: 6637
 language: "Python"
 created: "2026-10-29"
-updated: "2026-11-16"
+updated: "2026-11-21"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/TiagerBao/status/2120107853809856738"]
-fetched_at: "2026-11-16T21:46:58Z"
-last_release: "v1.12.0"
-last_release_at: "2026-11-14"
+fetched_at: "2026-11-23T21:42:51Z"
+last_release: "v1.20.0"
+last_release_at: "2026-11-21"
 ---
 
 # Product Engineering

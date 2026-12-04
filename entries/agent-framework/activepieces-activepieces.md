@@ -4,13 +4,13 @@ genre: "agent-framework"
 url: "https://github.com/activepieces/activepieces"
 repo: "activepieces/activepieces"
 license: "unknown"
-stars: 25568
-forks: 4476
-open_issues: 959
-size_kb: 1059844
+stars: 25691
+forks: 4498
+open_issues: 1017
+size_kb: 1079116
 language: "TypeScript"
 created: "2022-12-03"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 commits_30d: 100
 commits_90d: 100
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/thegreatest_sv/status/2118325722850697573"]
-fetched_at: "2026-11-16T21:35:45Z"
+fetched_at: "2026-11-23T21:30:06Z"
 last_release: "0.93.0"
 last_release_at: "2026-11-08"
 ---

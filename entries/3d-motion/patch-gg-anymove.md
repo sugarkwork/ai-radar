@@ -16,15 +16,15 @@ license: "Apache-2.0"
 language: "Python"
 created: "2026-10-27"
 updated: "2026-11-13"
-stars: 609
-forks: 67
-open_issues: 4
+stars: 657
+forks: 72
+open_issues: 3
 commits_30d: 12
 commits_90d: 12
 commit_cadence: "weekly"
 size_kb: 14117
 archived: false
-fetched_at: "2026-11-16T21:34:25Z"
+fetched_at: "2026-11-23T21:28:32Z"
 last_release: "examples-v1"
 last_release_at: "2026-10-27"
 ---

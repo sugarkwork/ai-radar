@@ -3,8 +3,8 @@ name: "Grok Build"
 genre: "coding-agent"
 url: "https://github.com/xai-org/grok-build"
 repo: "xai-org/grok-build"
-stars: 27802
-forks: 5248
+stars: 27837
+forks: 5261
 open_issues: 0
 size_kb: 62238
 language: "Rust"
@@ -13,7 +13,7 @@ updated: "2026-09-29"
 archived: false
 license: "Apache-2.0"
 commits_30d: 0
-commits_90d: 16
+commits_90d: 13
 commit_cadence: "monthly"
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/RealMarvelX/status/2119329098929426902"]
-fetched_at: "2026-11-19T07:29:58.292576+00:00"
+fetched_at: "2026-11-23T21:44:43Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Grok Build

@@ -4,16 +4,16 @@ genre: "link-asset"
 url: "https://github.com/awesome-selfhosted/awesome-selfhosted"
 repo: "awesome-selfhosted/awesome-selfhosted"
 license: "unknown"
-stars: 337694
+stars: 339838
 language: "unknown"
 created: "2015-06-01"
-updated: "2026-11-16"
-forks: 15862
+updated: "2026-11-22"
+forks: 15919
 open_issues: 0
-commits_30d: 16
+commits_30d: 15
 commit_cadence: "weekly"
-commits_90d: 79
-size_kb: 17526
+commits_90d: 71
+size_kb: 17296
 archived: false
 flags: ["unverified"]
 risk_notes: "README describes the list as Free Software, with non-free software listed separately. Repository license is unknown in the supplied measured data; individual entries have their own listed licenses and deployment technologies. GitHub APIでライセンスを確認できていません。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-12"
 first_seen: "2026-11-12"
 sources: ["https://x.com/awe0_io/status/2118384339348324428"]
-fetched_at: "2026-11-16T21:53:07Z"
+fetched_at: "2026-11-23T21:48:53Z"
 last_release: "1.0.0"
 last_release_at: "2023-08-22"
 ---

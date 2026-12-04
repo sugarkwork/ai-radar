@@ -5,24 +5,24 @@ genre: "mcp-server"
 url: "https://github.com/Graphicle-AI/graphicle"
 repo: "Graphicle-AI/graphicle"
 license: "Apache-2.0"
-stars: 580
+stars: 624
 language: "Rust"
 created: "2026-10-14"
-updated: "2026-11-16"
+updated: "2026-11-21"
 added: "2026-11-06"
 first_seen: "2026-11-05"
 sources: ["https://x.com/Ryrenz/status/2118146955763130525", "https://www.karlex.ai/graphicle"]
 flags: []
 risk_notes: "速度・メモリ・記憶精度の数値はすべてベンダーの自己計測（docs/benchmarks.md に手法と条件が書かれている）。速度比較の相手 Graphify 0.9.100 は、更新差分が無いケースでは Graphicle より速かったと README 自身が5件の反例を挙げている。コードグラフのエンジンは Graphify の Rust 移植で、Graphify Labs とは無関係と明記されている。インストールは Homebrew か `curl -fsSL .../install.sh | sh` 形式なので中身を確認してから実行したい。`graphicle setup` は AGENTS.md の書き換えと Git フック（post-commit / post-merge / post-checkout）の設置を行うが、変更前にバックアップを取り `graphicle disconnect` で戻せる。既定で1日1回の新バージョン確認リクエストだけは自動送信される（GRAPHICLE_NO_UPDATE_NOTIFIER=1 で停止）。Windows は x86-64 のプレビュー版で未コード署名。投稿が挙げる SWE-bench Verified の『上位5ファイルで75/100命中、BM25は61』は README の記載と一致するが独立検証はしていない。"
-forks: 44
-open_issues: 2
+forks: 46
+open_issues: 1
 commits_30d: 100
 commit_cadence: "daily"
-size_kb: 35172
+size_kb: 35643
 archived: false
-fetched_at: "2026-11-16T21:54:24Z"
-last_release: "v0.1.18"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:50:21Z"
+last_release: "v0.1.19"
+last_release_at: "2026-11-21"
 commits_90d: 100
 ---
 

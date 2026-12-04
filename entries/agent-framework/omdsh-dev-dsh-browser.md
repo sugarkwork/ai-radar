@@ -15,18 +15,18 @@ repo: "omdsh-dev/dsh-browser"
 license: "MIT"
 language: "TypeScript"
 created: "2026-08-06"
-updated: "2026-11-15"
-stars: 1081
-forks: 86
-open_issues: 35
-commits_30d: 41
+updated: "2026-11-22"
+stars: 1127
+forks: 89
+open_issues: 36
+commits_30d: 46
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 1817
+size_kb: 2213
 archived: false
-fetched_at: "2026-11-16T21:39:55Z"
-last_release: "v0.1.5"
-last_release_at: "2026-11-15"
+fetched_at: "2026-11-23T21:35:02Z"
+last_release: "v0.1.7"
+last_release_at: "2026-11-22"
 ---
 
 # omdsh-dev/dsh-browser

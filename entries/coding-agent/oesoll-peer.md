@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/RoundtableSpace/status/2119244765325594625"]
-fetched_at: "2026-11-18T00:28:37.737506+00:00"
+fetched_at: "2026-11-23T21:42:28Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # peer

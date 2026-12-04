@@ -4,26 +4,26 @@ name: paperclip
 genre: agent-framework
 url: https://github.com/paperclipai/paperclip
 license: MIT
-stars: 114334
+stars: 116274
 language: TypeScript
 created: 2026-03-02
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: 2026-11-05
 first_seen: 2026-11-04
 source_post: https://x.com/thegreatest_sv/status/2117687388214272339
 sources: []
 flags: []
 risk_notes: "複数の自律エージェントに権限と予算を与えて走らせるため、権限範囲・承認フロー・支出上限を先に設計すること。既定の認証なし構成で外部公開しない。"
-forks: 18959
-open_issues: 6786
+forks: 19311
+open_issues: 7068
 commits_30d: 100
-size_kb: 554814
+size_kb: 572640
 archived: false
 commits_90d: 100
 commit_cadence: "daily"
-fetched_at: "2026-11-16T21:40:20Z"
-last_release: "v2026.1106.0"
-last_release_at: "2026-11-06"
+fetched_at: "2026-11-23T21:35:26Z"
+last_release: "v2026.1117.0"
+last_release_at: "2026-11-18"
 ---
 
 # Paperclip

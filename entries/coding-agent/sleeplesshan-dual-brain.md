@@ -7,14 +7,14 @@ url: "https://github.com/sleeplesshan/dual-brain"
 author: "sleeplesshan"
 license: "MIT"
 language: "Python"
-stars: 155
+stars: 157
 forks: 11
 open_issues: 0
 created: "2026-05-24"
 updated: "2026-11-06"
-commits_30d: 4
+commits_30d: 3
 commits_90d: 6
-commit_cadence: "weekly"
+commit_cadence: "monthly"
 size_kb: 130
 archived: false
 risk_notes: "MIT。投稿のMS関連社内ハッカソンでAI審査員から満点という説明は作者の自己申告で、公式採点記録・Microsoftの推薦や認証を確認したものではない。READMEは旧5事例ベンチの比較条件・トークン二重計上に問題があり旧総数を撤回と明記。普遍的な性能改善や低遅延は保証しない。 当方でインストール・動作・性能の実行検証はしていない。"
@@ -22,7 +22,7 @@ sources: ["https://x.com/sleepless_han/status/2119291833322729923", "https://git
 added: "2026-11-09"
 first_seen: "2026-11-08"
 source_post: "https://x.com/sleepless_han/status/2119291833322729923"
-fetched_at: "2026-11-16T21:47:24Z"
+fetched_at: "2026-11-23T21:43:40Z"
 flags: ["unverified"]
 last_release: "v1.7.0"
 last_release_at: "2026-11-06"

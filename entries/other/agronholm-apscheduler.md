@@ -4,10 +4,10 @@ name: APScheduler
 genre: other
 url: https://github.com/agronholm/apscheduler
 license: MIT
-stars: 7706
+stars: 7721
 language: Python
 created: 2016-03-27
-updated: "2026-10-26"
+updated: "2026-11-21"
 added: 2026-11-05
 first_seen: 2026-11-05
 source_post: https://x.com/roundtablespace/status/2118172700757889191
@@ -15,14 +15,14 @@ sources:
   - https://apscheduler.readthedocs.io
 flags: []
 risk_notes: ""
-forks: 832
-open_issues: 98
-commits_30d: 1
-commits_90d: 21
+forks: 837
+open_issues: 103
+commits_30d: 2
+commits_90d: 16
 commit_cadence: "monthly"
-size_kb: 6069
+size_kb: 6074
 archived: false
-fetched_at: "2026-11-16T21:58:22Z"
+fetched_at: "2026-11-23T21:55:04Z"
 last_release: "3.11.3"
 last_release_at: "2026-06-28"
 ---

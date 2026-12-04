@@ -15,12 +15,12 @@ flags: []
 risk_notes: ""
 forks: 4
 open_issues: 0
-commits_30d: 10
+commits_30d: 0
 commits_90d: 10
-commit_cadence: "weekly"
+commit_cadence: "monthly"
 size_kb: 960
 archived: false
-fetched_at: "2026-11-16T21:40:49Z"
+fetched_at: "2026-11-23T21:36:00Z"
 last_release: ""
 last_release_at: ""
 ---

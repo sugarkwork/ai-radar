@@ -5,13 +5,13 @@ url: "https://github.com/open-webui/open-webui"
 flags: ["unverified"]
 risk_notes: "READMEの説明に基づく機能情報です。実機での動作や効果は独立検証されていません。 GitHub APIでライセンスを確認できていません。"
 repo: "open-webui/open-webui"
-stars: 158839
-forks: 23087
-open_issues: 252
-size_kb: 568583
+stars: 159356
+forks: 23128
+open_issues: 274
+size_kb: 683271
 language: "Svelte"
 created: "2023-10-06"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "unknown"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/naka_1717/status/2119034856676159987"]
-fetched_at: "2026-11-16T21:57:23Z"
-last_release: "v0.13.3"
-last_release_at: "2026-11-08"
+fetched_at: "2026-11-23T21:53:45Z"
+last_release: "v0.13.4"
+last_release_at: "2026-11-17"
 ---
 
 # Open WebUI

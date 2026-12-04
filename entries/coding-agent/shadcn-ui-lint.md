@@ -4,13 +4,13 @@ genre: "coding-agent"
 url: "https://github.com/shadcn-ui/lint"
 repo: "shadcn-ui/lint"
 license: "MIT"
-stars: 3366
+stars: 3459
 language: "TypeScript"
 created: "2026-09-02"
 updated: "2026-11-02"
-forks: 76
-open_issues: 12
-commits_30d: 36
+forks: 75
+open_issues: 13
+commits_30d: 34
 commit_cadence: "daily"
 commits_90d: 96
 size_kb: 1064
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/awe0_io/status/2119116454360658418"]
-fetched_at: "2026-11-17T00:12:57.025052+00:00"
+fetched_at: "2026-11-23T21:43:27Z"
+last_release: "@shadcn/lint@0.2.5"
+last_release_at: "2026-11-02"
 ---
 
 # @shadcn/lint

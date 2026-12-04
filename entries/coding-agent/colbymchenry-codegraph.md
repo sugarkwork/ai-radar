@@ -4,10 +4,10 @@ name: "CodeGraph"
 genre: "coding-agent"
 url: "https://github.com/colbymchenry/codegraph"
 license: "MIT"
-stars: 77745
+stars: 78508
 language: "TypeScript"
 created: "2026-01-18"
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: "2026-11-03"
 flags: []
 risk_notes: ""
@@ -15,16 +15,16 @@ source_post: "https://x.com/goan999999/status/2117462867050144107"
 sources:
   - "https://x.com/goan999999/status/2117462867050144107"
   - "https://colbymchenry.github.io/codegraph/"
-forks: 5189
-open_issues: 311
+forks: 5227
+open_issues: 243
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 53634
+size_kb: 59700
 archived: false
-fetched_at: "2026-11-16T21:43:23Z"
-last_release: "v1.6.2"
-last_release_at: "2026-10-03"
+fetched_at: "2026-11-23T21:38:51Z"
+last_release: "v1.6.4"
+last_release_at: "2026-11-20"
 ---
 
 # CodeGraph

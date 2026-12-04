@@ -4,16 +4,16 @@ genre: "mcp-server"
 url: "https://github.com/evolus/pencil"
 repo: "evolus/pencil"
 license: "GPL-2.0"
-stars: 9917
+stars: 9924
 language: "JavaScript"
 created: "2014-06-19"
-updated: "2026-11-13"
-forks: 797
+updated: "2026-11-18"
+forks: 796
 open_issues: 530
-commits_30d: 14
-commit_cadence: "weekly"
+commits_30d: 0
+commit_cadence: "monthly"
 commits_90d: 52
-size_kb: 38990
+size_kb: 39032
 archived: false
 flags: []
 type: "repo"
@@ -21,7 +21,9 @@ added: "2026-11-22"
 first_seen: "2026-11-22"
 risk_notes: ""
 sources: ["https://x.com/dextune/status/2119127752301506815"]
-fetched_at: "2026-11-17T01:16:55.896931+00:00"
+fetched_at: "2026-11-23T21:50:07Z"
+last_release: "v4.0.0"
+last_release_at: "2026-10-24"
 ---
 
 # Pencil

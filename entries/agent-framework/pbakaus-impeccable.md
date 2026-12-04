@@ -4,23 +4,23 @@ name: Impeccable
 genre: agent-framework
 url: https://github.com/pbakaus/impeccable
 license: Apache-2.0
-stars: 111325
+stars: 115566
 language: Rust
 created: 2025-11-16
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: 2026-11-03
 sources:
   - https://x.com/dragono64v/status/2117278757690253492
-forks: 6654
-open_issues: 48
+forks: 6889
+open_issues: 71
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 914075
+size_kb: 932823
 archived: false
-fetched_at: "2026-11-16T21:40:24Z"
-last_release: "cli-v4.9.2"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:35:29Z"
+last_release: "loop-v0.2.2"
+last_release_at: "2026-11-23"
 ---
 
 # Impeccable

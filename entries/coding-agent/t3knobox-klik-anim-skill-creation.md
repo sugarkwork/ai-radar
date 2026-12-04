@@ -4,11 +4,11 @@ genre: "coding-agent"
 url: "https://github.com/t3knobox/klik-anim-skill-creation"
 repo: "t3knobox/klik-anim-skill-creation"
 license: "unknown"
-stars: 97
+stars: 107
 language: "Python"
 created: "2026-08-03"
 updated: "2026-08-06"
-forks: 19
+forks: 20
 open_issues: 0
 commits_30d: 0
 commit_cadence: "stale"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-12"
 first_seen: "2026-11-12"
 sources: ["https://x.com/PromptLabCN/status/2120750742785171596"]
-fetched_at: "2026-11-16T21:47:44Z"
+fetched_at: "2026-11-23T21:44:02Z"
 last_release: ""
 last_release_at: ""
 ---

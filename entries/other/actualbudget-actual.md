@@ -3,13 +3,13 @@ repo: "actualbudget/actual"
 name: "Actual Budget"
 genre: "other"
 url: "https://github.com/actualbudget/actual"
-stars: 30311
-forks: 3325
-open_issues: 223
-size_kb: 677617
+stars: 30422
+forks: 3375
+open_issues: 195
+size_kb: 721278
 language: "TypeScript"
 created: "2022-04-29"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -22,7 +22,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/thegreatest_sv/status/2117960732184633699"]
-fetched_at: "2026-11-16T21:58:11Z"
+fetched_at: "2026-11-23T21:54:52Z"
 last_release_at: "2026-11-02"
 ---
 

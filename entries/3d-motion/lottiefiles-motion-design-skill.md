@@ -3,25 +3,25 @@ repo: "LottieFiles/motion-design-skill"
 name: "Motion Design Skill"
 genre: "3d-motion"
 url: "https://github.com/LottieFiles/motion-design-skill"
-stars: 3227
-forks: 233
-open_issues: 4
-size_kb: 34
+stars: 3618
+forks: 271
+open_issues: 9
+size_kb: 40
 language: "unknown"
 created: "2026-03-12"
-updated: "2026-05-18"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
-commits_30d: 0
-commits_90d: 0
-commit_cadence: "stale"
+commits_30d: 5
+commits_90d: 5
+commit_cadence: "weekly"
 flags: ["unverified"]
 risk_notes: "確認範囲は公開READMEとスキル定義の記述。導入とエージェントでの動作、出力品質の改善、発見投稿で紹介された動画制作工程での効果は未検証。利用するエージェントの料金や条件は未確認。"
 type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/Y0urDumble/status/2115193601458151552"]
-fetched_at: "2026-11-16T21:33:47Z"
+fetched_at: "2026-11-23T21:27:49Z"
 last_release: ""
 last_release_at: ""
 ---

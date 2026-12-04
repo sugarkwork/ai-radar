@@ -6,13 +6,13 @@ url: "https://github.com/pmndrs/postprocessing"
 last_release: "v6.39.6"
 flags: ["unverified"]
 risk_notes: ["実機での描画、GPU別の性能差、発見投稿が紹介したAI制作フロー全体は未検証。"]
-stars: 2980
-forks: 260
+stars: 2990
+forks: 262
 open_issues: 30
-size_kb: 262336
+size_kb: 262342
 language: "JavaScript"
 created: "2015-12-08"
-updated: "2026-11-01"
+updated: "2026-11-22"
 archived: false
 license: "Zlib"
 commits_30d: 6
@@ -22,7 +22,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/RealMarvelX/status/2117956876369264741"]
-fetched_at: "2026-11-16T21:34:32Z"
+fetched_at: "2026-11-23T21:28:43Z"
 last_release_at: "2026-11-01"
 ---
 

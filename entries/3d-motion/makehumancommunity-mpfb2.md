@@ -6,23 +6,23 @@ url: "https://github.com/makehumancommunity/mpfb2"
 last_release: "v2.0.18"
 flags: ["unverified"]
 risk_notes: "公式資料に基づく確認。Blenderでの動作、Python経由の自動化、外部モーションキャプチャとの互換性、制作時間や工程全体の費用は未検証。GitHubの最新タグは確認したが、公開日時の年とタイムゾーンは確認できていない。 GitHub APIでライセンスを確認できていません。"
-stars: 708
-forks: 109
-open_issues: 71
-size_kb: 90240
+stars: 730
+forks: 113
+open_issues: 72
+size_kb: 89263
 language: "Python"
 created: "2021-02-06"
-updated: "2026-11-12"
+updated: "2026-11-22"
 archived: false
 license: "unknown"
-commits_30d: 20
-commits_90d: 69
-commit_cadence: "daily"
+commits_30d: 5
+commits_90d: 72
+commit_cadence: "weekly"
 type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/Y0urDumble/status/2117030430507401326"]
-fetched_at: "2026-11-16T21:33:55Z"
+fetched_at: "2026-11-23T21:27:56Z"
 last_release_at: "2026-10-11"
 ---
 

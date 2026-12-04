@@ -4,16 +4,16 @@ genre: "model-serving"
 url: "https://github.com/OpenSenseNova/SenseNova-Loop"
 repo: "OpenSenseNova/SenseNova-Loop"
 license: "Apache-2.0"
-stars: 157
+stars: 290
 language: "unknown"
 created: "2026-10-29"
-updated: "2026-11-17"
-forks: 9
-open_issues: 1
-commits_30d: 37
+updated: "2026-11-18"
+forks: 23
+open_issues: 6
+commits_30d: 46
 commit_cadence: "daily"
-commits_90d: 37
-size_kb: 101572
+commits_90d: 46
+size_kb: 101633
 archived: false
 flags: ["unverified"]
 risk_notes: "READMEの提示範囲では、具体的な導入・推論手順と依存関係・実行環境の要件を確認できない。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/watayuki_334BM/status/2122731117400981890"]
-fetched_at: "2026-11-17T23:11:48.778147+00:00"
+fetched_at: "2026-11-23T21:53:51Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # SenseNova-Loop-9B

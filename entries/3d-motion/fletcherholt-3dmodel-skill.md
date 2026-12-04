@@ -4,11 +4,11 @@ name: "3dmodel"
 genre: "3d-motion"
 url: "https://github.com/fletcherholt/3dmodel-skill"
 license: "unknown"
-stars: 7
+stars: 8
 language: "unknown"
 created: "2026-06-15"
 updated: "2026-06-16"
-forks: 0
+forks: 1
 open_issues: 0
 commits_30d: 0
 commit_cadence: "stale"
@@ -23,7 +23,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/CryptooGG_/status/2119312343892976064"]
-fetched_at: "2026-11-16T21:33:02Z"
+fetched_at: "2026-11-23T21:27:04Z"
 ---
 
 # 3dmodel — Claude Codeで3D素材とインタラクティブビューアを作るスキル

@@ -4,12 +4,12 @@ genre: "mcp-server"
 url: "https://github.com/21st-dev/magic-mcp"
 repo: "21st-dev/magic-mcp"
 license: "ISC"
-stars: 6570
+stars: 6649
 language: "TypeScript"
 created: "2025-02-19"
 updated: "2026-09-09"
-forks: 536
-open_issues: 9
+forks: 547
+open_issues: 8
 commits_30d: 0
 commit_cadence: "monthly"
 commits_90d: 5
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/thegreatest_sv/status/2118770137646162218"]
-fetched_at: "2026-11-16T21:53:36Z"
+fetched_at: "2026-11-23T21:49:23Z"
 last_release: "v0.2.3"
 last_release_at: "2026-09-09"
 ---

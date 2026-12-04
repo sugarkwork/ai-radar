@@ -5,13 +5,13 @@ url: "https://github.com/tangency-labs/solidcraft"
 repo: "tangency-labs/solidcraft"
 flags: ["unverified"]
 risk_notes: "ライセンス表記に差異があります。READMEは「MIT OR Apache-2.0」と記載していますが、提供された測定値ではApache-2.0です。採用前にライセンスファイルを確認してください。"
-stars: 16660
-forks: 2299
-open_issues: 7287
-size_kb: 599241
+stars: 17906
+forks: 2556
+open_issues: 7682
+size_kb: 710487
 language: "Rust"
 created: "2026-10-07"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-12"
 first_seen: "2026-11-12"
 sources: ["https://x.com/Leviwoyun/status/2118546148860526934"]
-fetched_at: "2026-11-16T21:55:33Z"
-last_release: "v0.43.0"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:51:27Z"
+last_release: "v0.47.0"
+last_release_at: "2026-11-23"
 ---
 
 # SolidCraft

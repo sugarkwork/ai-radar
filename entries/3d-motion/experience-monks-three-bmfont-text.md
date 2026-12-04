@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/0xclayo/status/2123016316353155192"]
-fetched_at: "2026-11-18T14:13:10.730582+00:00"
+fetched_at: "2026-11-23T21:26:59Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # three-bmfont-text

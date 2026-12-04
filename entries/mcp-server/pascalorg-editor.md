@@ -4,16 +4,16 @@ genre: "mcp-server"
 url: "https://github.com/pascalorg/editor"
 repo: "pascalorg/editor"
 license: "MIT"
-stars: 25556
+stars: 25698
 language: "TypeScript"
 created: "2025-10-16"
-updated: "2026-11-14"
-forks: 3177
+updated: "2026-11-23"
+forks: 3204
 open_issues: 57
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 192437
+size_kb: 190817
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 有効性・依存関係・実行条件。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/awe0_io/status/2119016448001728685"]
-fetched_at: "2026-11-16T21:55:06Z"
-last_release: "@pascal-app/cli@1.1.4"
-last_release_at: "2026-11-12"
+fetched_at: "2026-11-23T21:50:57Z"
+last_release: "@pascal-app/cli@1.1.6"
+last_release_at: "2026-11-17"
 ---
 
 # Pascal Editor

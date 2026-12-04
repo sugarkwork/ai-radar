@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-12"
 first_seen: "2026-11-12"
 sources: ["https://x.com/binbin_eth/status/2120710960247615505"]
-fetched_at: "2026-11-16T21:44:01Z"
+fetched_at: "2026-11-23T21:39:24Z"
 last_release: ""
 last_release_at: ""
 ---

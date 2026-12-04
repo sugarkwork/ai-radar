@@ -4,16 +4,16 @@ genre: "model-serving"
 url: "https://github.com/Generated-Computers/Locals"
 repo: "Generated-Computers/Locals"
 license: "Apache-2.0"
-stars: 651
+stars: 810
 language: "Python"
 created: "2026-10-12"
-updated: "2026-11-16"
-forks: 43
-open_issues: 8
-commits_30d: 100
+updated: "2026-11-23"
+forks: 57
+open_issues: 7
+commits_30d: 64
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 4202
+size_kb: 4689
 archived: false
 flags: ["unverified"]
 risk_notes: "速度・処理性能に関する数値はREADME記載の作者による測定報告です。READMEに示された機種・メモリ・比較条件の範囲での報告であり、独立実測ではありません。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-12"
 first_seen: "2026-11-12"
 sources: ["https://x.com/Ryrenz/status/2118555228756639888"]
-fetched_at: "2026-11-16T21:56:18Z"
+fetched_at: "2026-11-23T21:52:29Z"
 last_release: ""
 last_release_at: ""
 ---

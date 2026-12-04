@@ -4,16 +4,16 @@ genre: "model-serving"
 url: "https://github.com/janhq/jan"
 repo: "janhq/jan"
 license: "unknown"
-stars: 45747
+stars: 46053
 language: "Rust"
 created: "2023-08-17"
-updated: "2026-11-16"
-forks: 3179
-open_issues: 581
+updated: "2026-11-23"
+forks: 3245
+open_issues: 592
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 1582946
+size_kb: 1583179
 archived: false
 flags: ["unverified"]
 risk_notes: "GitHub APIでライセンスを確認できていません。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/naka_1717/status/2119034856676159987"]
-fetched_at: "2026-11-16T21:56:32Z"
+fetched_at: "2026-11-23T21:52:51Z"
 last_release: "v0.8.8"
 last_release_at: "2026-10-28"
 ---

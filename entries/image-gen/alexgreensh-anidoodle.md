@@ -10,18 +10,20 @@ updated: "2026-11-05"
 archived: false
 flags: ["unverified"]
 risk_notes: "READMEの抜粋は途中で終わっているため、最短手順や対応するエージェント、実行条件、依存関係の全容はこの資料だけでは確認できない。"
-stars: 1861
-forks: 166
+stars: 1985
+forks: 172
 open_issues: 7
 size_kb: 48699
-commits_30d: 36
+commits_30d: 34
 commits_90d: 100
 commit_cadence: "daily"
 type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/flxrnc/status/2123392905934999811"]
-fetched_at: "2026-11-20T03:13:46.477390+00:00"
+fetched_at: "2026-11-23T21:47:32Z"
+last_release: "v0.10.1"
+last_release_at: "2026-10-31"
 ---
 
 # anidoodle

@@ -4,25 +4,25 @@ name: "AI-Infra-Guard (A.I.G)"
 genre: eval
 url: "https://github.com/Tencent/AI-Infra-Guard"
 license: "Apache-2.0"
-stars: 7527
+stars: 7622
 language: "Python"
 created: "2024-12-25"
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: "2026-11-04"
 first_seen: "2026-11-04"
 sources: []
 flags: []
 risk_notes: ""
-forks: 763
-open_issues: 27
-size_kb: 170073
+forks: 790
+open_issues: 30
+size_kb: 170373
 archived: false
-commits_30d: 54
+commits_30d: 80
 commits_90d: 100
 commit_cadence: "daily"
-last_release: "v4.6.10"
-fetched_at: "2026-11-16T21:49:49Z"
-last_release_at: "2026-11-12"
+last_release: "v4.6.11"
+fetched_at: "2026-11-23T21:45:43Z"
+last_release_at: "2026-11-19"
 ---
 
 # AI-Infra-Guard (A.I.G)

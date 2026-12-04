@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/SlipperyGem/status/2120080547779350641"]
-fetched_at: "2026-11-16T21:52:47Z"
+fetched_at: "2026-11-23T21:48:41Z"
 last_release: ""
 last_release_at: ""
 ---

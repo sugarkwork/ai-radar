@@ -4,15 +4,15 @@ genre: "link-asset"
 url: "https://github.com/knowledgefxg/learning-english"
 repo: "knowledgefxg/learning-english"
 license: "unknown"
-stars: 5011
+stars: 5070
 language: "unknown"
 created: "2025-02-22"
 updated: "2026-10-27"
-forks: 505
-open_issues: 39
+forks: 510
+open_issues: 40
 commits_30d: 7
 commit_cadence: "weekly"
-commits_90d: 16
+commits_90d: 14
 size_kb: 1623
 archived: false
 flags: ["unverified"]
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/ruyi3699/status/2119133783496819012"]
-fetched_at: "2026-11-17T02:27:23.216585+00:00"
+fetched_at: "2026-11-23T21:48:58Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Learning English

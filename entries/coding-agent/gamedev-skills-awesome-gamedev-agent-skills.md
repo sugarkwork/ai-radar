@@ -4,13 +4,13 @@ genre: "coding-agent"
 url: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
 repo: "gamedev-skills/awesome-gamedev-agent-skills"
 license: "Apache-2.0"
-stars: 9585
+stars: 10583
 language: "Python"
 created: "2026-06-24"
 updated: "2026-11-12"
-forks: 974
+forks: 1086
 open_issues: 5
-commits_30d: 100
+commits_30d: 70
 commit_cadence: "daily"
 commits_90d: 100
 size_kb: 9139
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/unclejoe_666/status/2119210003542200359"]
-fetched_at: "2026-11-20T02:11:21.648534+00:00"
+fetched_at: "2026-11-23T21:39:46Z"
+last_release: "v2.0.0"
+last_release_at: "2026-11-11"
 ---
 
 # awesome-gamedev-agent-skills

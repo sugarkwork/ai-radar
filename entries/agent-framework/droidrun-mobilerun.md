@@ -5,16 +5,16 @@ genre: "agent-framework"
 url: "https://github.com/droidrun/mobilerun"
 author: "droidrun"
 license: "MIT"
-stars: 10053
+stars: 10104
 language: "Python"
 created: "2025-04-12"
-updated: "2026-11-16"
-forks: 1097
-open_issues: 43
-commits_30d: 58
+updated: "2026-11-18"
+forks: 1100
+open_issues: 39
+commits_30d: 34
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 108315
+size_kb: 108484
 archived: false
 last_release: "v0.7.4"
 last_release_at: "2026-10-27"
@@ -24,7 +24,7 @@ type: "repo"
 added: "2026-11-09"
 first_seen: "2026-11-09"
 sources: ["https://x.com/N01ennn/status/2114070418394927499"]
-fetched_at: "2026-11-16T21:37:31Z"
+fetched_at: "2026-11-23T21:32:07Z"
 ---
 
 # Mobilerun — 実機Android/iOSを自然言語で操作するMITのモバイルエージェント基盤

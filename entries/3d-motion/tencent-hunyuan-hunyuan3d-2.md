@@ -4,9 +4,9 @@ name: "Hunyuan3D-2"
 genre: "3d-motion"
 url: "https://github.com/Tencent-Hunyuan/Hunyuan3D-2"
 license: "unknown"
-stars: 15445
-forks: 1604
-open_issues: 254
+stars: 15534
+forks: 1618
+open_issues: 255
 size_kb: 83148
 language: "Python"
 created: "2025-01-21"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/Y0urDumble/status/2117739253748937033"]
-fetched_at: "2026-11-16T21:35:08Z"
+fetched_at: "2026-11-23T21:29:26Z"
 last_release: ""
 last_release_at: ""
 ---

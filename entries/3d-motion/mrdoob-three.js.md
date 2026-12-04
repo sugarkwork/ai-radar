@@ -4,13 +4,13 @@ name: "Three.js"
 genre: "3d-motion"
 url: "https://github.com/mrdoob/three.js"
 license: "MIT"
-stars: 118656
-forks: 37007
-open_issues: 393
-size_kb: 1703426
+stars: 119232
+forks: 37009
+open_issues: 405
+size_kb: 1707857
 language: "JavaScript"
 created: "2010-03-23"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 commits_30d: 100
 commits_90d: 100
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/okapi_fukugyo/status/2117616982518559161"]
-fetched_at: "2026-11-16T21:34:07Z"
+fetched_at: "2026-11-23T21:28:09Z"
 last_release: "r187"
 last_release_at: "2026-10-30"
 ---

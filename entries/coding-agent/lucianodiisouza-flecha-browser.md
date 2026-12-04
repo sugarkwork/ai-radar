@@ -3,13 +3,13 @@ name: "Flecha"
 genre: "coding-agent"
 url: "https://github.com/lucianodiisouza/flecha-browser"
 repo: "lucianodiisouza/flecha-browser"
-stars: 137
-forks: 22
-open_issues: 2
-size_kb: 5400
+stars: 149
+forks: 26
+open_issues: 0
+size_kb: 5433
 language: "TypeScript"
 created: "2026-10-22"
-updated: "2026-11-11"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/AIExplorerTim/status/2118910064606233060"]
-fetched_at: "2026-11-16T21:45:38Z"
-last_release: "v0.1.3"
-last_release_at: "2026-11-09"
+fetched_at: "2026-11-23T21:41:23Z"
+last_release: "v0.1.6"
+last_release_at: "2026-11-23"
 ---
 
 # Flecha

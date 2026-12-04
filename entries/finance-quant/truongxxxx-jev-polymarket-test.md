@@ -21,7 +21,7 @@ added: "2026-11-10"
 first_seen: "2026-11-10"
 risk_notes: ""
 sources: ["https://x.com/thegreatest_sv/status/2115461838607659474"]
-fetched_at: "2026-11-16T21:51:23Z"
+fetched_at: "2026-11-23T21:47:15Z"
 last_release: ""
 last_release_at: ""
 ---

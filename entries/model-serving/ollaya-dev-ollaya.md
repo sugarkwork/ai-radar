@@ -4,16 +4,16 @@ name: "Ollaya"
 genre: "model-serving"
 url: "https://github.com/ollaya-dev/ollaya"
 license: "Apache-2.0"
-stars: 1468
+stars: 1476
 language: "Rust"
 created: "2026-09-23"
-updated: "2026-11-10"
-forks: 92
-open_issues: 15
-commits_30d: 98
+updated: "2026-11-21"
+forks: 93
+open_issues: 12
+commits_30d: 22
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 9759
+size_kb: 10072
 archived: false
 flags: ["unverified"]
 risk_notes: "速度・精度は開発元の公開測定で、今回の調査では再実行していない。個別ワークロードでの精度、遅延、費用削減、各モデルの利用条件は未確認。GitHubの最新版リンクはv0.18.0を返したが、mainのREADMEには0.19.0の測定への言及があり、最新リリースのタグと公開日時は確定していない。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/thegreatest_sv/status/2116142322543198271"]
-fetched_at: "2026-11-16T21:57:16Z"
+fetched_at: "2026-11-23T21:53:38Z"
 last_release: "v0.18.0"
 last_release_at: "2026-10-25"
 ---

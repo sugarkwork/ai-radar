@@ -4,12 +4,12 @@ genre: "3d-motion"
 url: "https://github.com/nerfstudio-project/gsplat"
 repo: "nerfstudio-project/gsplat"
 license: "Apache-2.0"
-stars: 5930
+stars: 5945
 language: "Python"
 created: "2023-08-25"
 updated: "2026-09-19"
 forks: 1023
-open_issues: 405
+open_issues: 406
 commits_30d: 0
 commit_cadence: "monthly"
 commits_90d: 4
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/0xCarrera/status/2123762450935771202"]
-fetched_at: "2026-11-22T04:47:14.395834+00:00"
+fetched_at: "2026-11-23T21:28:19Z"
+last_release: "v1.5.3"
+last_release_at: "2025-07-04"
 ---
 
 # gsplat

@@ -3,27 +3,27 @@ repo: "vercel-labs/agent-skills"
 name: "Vercel Agent Skills"
 genre: "coding-agent"
 url: "https://github.com/vercel-labs/agent-skills"
-stars: 34200
-forks: 2985
-open_issues: 199
-size_kb: 11801
+stars: 34806
+forks: 3033
+open_issues: 201
+size_kb: 11799
 language: "JavaScript"
 created: "2025-12-08"
-updated: "2026-11-12"
+updated: "2026-11-20"
 archived: false
 license: "unknown"
-commits_30d: 5
-commits_90d: 17
+commits_30d: 9
+commits_90d: 20
 commit_cadence: "weekly"
-last_release: "agent-skills-1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62"
+last_release: "agent-skills-5a37a6329fbad3666c3207392a6a7c0110e92efb"
 flags: ["unverified"]
 risk_notes: "レビュー精度や適用前後の性能差は未実測。GitHubのLatestページでタグは確認したが、年とタイムゾーンを含む公開日時は確認できなかった。READMEはMITと記載しているが、APIの測定値はunknown。エージェント側の料金と導入の実動作は未確認。 GitHub APIでライセンスを確認できていません。"
 type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/thegreatest_sv/status/2117998992126591399"]
-fetched_at: "2026-11-16T21:48:03Z"
-last_release_at: "2026-10-27"
+fetched_at: "2026-11-23T21:44:24Z"
+last_release_at: "2026-11-20"
 ---
 
 # Vercel Agent SkillsでReactの性能とWeb UIをレビューする

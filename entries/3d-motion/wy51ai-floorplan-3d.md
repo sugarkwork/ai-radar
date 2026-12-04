@@ -4,7 +4,7 @@ name: "floorplan-3d"
 genre: 3d-motion
 url: "https://github.com/wy51ai/floorplan-3d"
 license: "MIT"
-stars: 3766
+stars: 3898
 language: "HTML"
 created: "2026-09-29"
 updated: "2026-10-02"
@@ -13,14 +13,14 @@ first_seen: "2026-11-03"
 sources: []
 flags: []
 risk_notes: ""
-forks: 790
-open_issues: 12
+forks: 823
+open_issues: 13
 commits_30d: 0
 commits_90d: 9
 commit_cadence: "monthly"
 size_kb: 18
 archived: false
-fetched_at: "2026-11-16T21:35:32Z"
+fetched_at: "2026-11-23T21:29:54Z"
 last_release: ""
 last_release_at: ""
 ---

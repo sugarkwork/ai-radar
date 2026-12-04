@@ -3,9 +3,9 @@ repo: "xinntao/Real-ESRGAN"
 name: "Real-ESRGAN"
 genre: "image-gen"
 url: "https://github.com/xinntao/Real-ESRGAN"
-stars: 37530
-forks: 4541
-open_issues: 648
+stars: 37625
+forks: 4557
+open_issues: 649
 size_kb: 5514
 language: "Python"
 created: "2021-07-19"
@@ -22,7 +22,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/RealMarvelX/status/2117612832019689696"]
-fetched_at: "2026-11-16T21:52:59Z"
+fetched_at: "2026-11-23T21:48:49Z"
 last_release_at: "2022-09-20"
 ---
 

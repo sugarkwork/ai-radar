@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/rehan-remade/universal-modder"
 repo: "rehan-remade/universal-modder"
 license: "MIT"
-stars: 9830
+stars: 9855
 language: "Python"
 created: "2026-09-30"
-updated: "2026-11-22"
-forks: 1109
-open_issues: 25
+updated: "2026-11-23"
+forks: 1114
+open_issues: 27
 commits_30d: 91
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 41839
+size_kb: 41838
 archived: false
 flags: ["unverified"]
 risk_notes: "falによるアセット生成にはAPIキーが必要で、SprixenとVoidlessは別料金のサービスとして記載されています。ゲーム上での検証などの効果はREADMEの説明に基づき、独立実測ではありません。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/dextune/status/2119407086572364163"]
-fetched_at: "2026-11-22T04:21:34.828119+00:00"
+fetched_at: "2026-11-23T21:43:08Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # universal-modder

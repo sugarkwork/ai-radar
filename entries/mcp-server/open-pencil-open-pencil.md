@@ -3,27 +3,27 @@ repo: "open-pencil/open-pencil"
 name: "OpenPencil"
 genre: "mcp-server"
 url: "https://github.com/open-pencil/open-pencil"
-stars: 9888
-forks: 1072
-open_issues: 126
-size_kb: 84310
+stars: 10063
+forks: 1098
+open_issues: 155
+size_kb: 89451
 language: "TypeScript"
 created: "2026-02-27"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-last_release: "v0.16.0"
+last_release: "v0.17.0"
 flags: ["unverified"]
 risk_notes: ".figの往復保存でレイアウトや変数がどこまで保持されるか、MCP接続と生成結果の品質は実機未検証。リリースの正確な公開日時は未確認。コミット数は各期間100件で打ち切り。"
 type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/thegreatest_sv/status/2116241528737693741"]
-fetched_at: "2026-11-16T21:54:58Z"
-last_release_at: "2026-10-14"
+fetched_at: "2026-11-23T21:50:50Z"
+last_release_at: "2026-11-22"
 ---
 
 # OpenPencil — Claude CodeからMCPで編集できるデザインエディター

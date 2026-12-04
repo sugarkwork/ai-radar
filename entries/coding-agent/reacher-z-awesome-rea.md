@@ -15,16 +15,16 @@ repo: "reacher-z/Awesome-REA"
 license: "MIT"
 language: "Python"
 created: "2026-10-16"
-updated: "2026-11-16"
-stars: 3002
-forks: 502
-open_issues: 1852
+updated: "2026-11-23"
+stars: 3409
+forks: 553
+open_issues: 1789
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 67133
+size_kb: 83634
 archived: false
-fetched_at: "2026-11-16T21:47:10Z"
+fetched_at: "2026-11-23T21:43:04Z"
 last_release: "v0.12.0"
 last_release_at: "2026-10-17"
 ---

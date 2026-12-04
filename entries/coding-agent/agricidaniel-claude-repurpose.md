@@ -4,7 +4,7 @@ genre: "coding-agent"
 url: "https://github.com/AgriciDaniel/claude-repurpose"
 repo: "AgriciDaniel/claude-repurpose"
 license: "MIT"
-stars: 176
+stars: 177
 language: "Python"
 created: "2026-03-31"
 updated: "2026-04-10"
@@ -21,7 +21,9 @@ added: "2026-11-23"
 first_seen: "2026-11-23"
 risk_notes: ""
 sources: ["https://x.com/bkdgiffug/status/2119393495182148078"]
-fetched_at: "2026-11-20T01:13:42.393683+00:00"
+fetched_at: "2026-11-23T21:37:42Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Claude Repurpose

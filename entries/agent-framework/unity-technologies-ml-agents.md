@@ -5,23 +5,25 @@ url: "https://github.com/Unity-Technologies/ml-agents"
 flags: ["unverified"]
 risk_notes: "READMEだけでは、対応するUnity・Pythonのバージョンや具体的な依存関係を確認できない。ライセンスはAPI計測値がunknownで、READMEのApache-2.0バッジ表示との整合を確認できていない。 GitHub APIでライセンスを確認できていません。"
 repo: "Unity-Technologies/ml-agents"
-stars: 19879
-forks: 4521
-open_issues: 22
-size_kb: 3028653
+stars: 19890
+forks: 4523
+open_issues: 24
+size_kb: 3028725
 language: "C#"
 created: "2017-09-08"
-updated: "2026-10-30"
+updated: "2026-11-21"
 archived: false
 license: "unknown"
-commits_30d: 7
+commits_30d: 5
 commits_90d: 10
 commit_cadence: "weekly"
 type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/RoundtableSpace/status/2119161717586366650"]
-fetched_at: "2026-11-17T06:32:44.957768+00:00"
+fetched_at: "2026-11-23T21:36:50Z"
+last_release: "release_23_tag"
+last_release_at: "2025-09-02"
 ---
 
 # Unity ML-Agents Toolkit

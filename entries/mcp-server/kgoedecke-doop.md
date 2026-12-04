@@ -4,16 +4,16 @@ genre: "mcp-server"
 url: "https://github.com/kgoedecke/doop"
 repo: "kgoedecke/doop"
 license: "AGPL-3.0"
-stars: 2078
+stars: 2277
 language: "TypeScript"
 created: "2026-08-22"
-updated: "2026-11-16"
-forks: 263
-open_issues: 89
+updated: "2026-11-23"
+forks: 292
+open_issues: 98
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 19644
+size_kb: 19974
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/awe0_io/status/2119067835708387501"]
-fetched_at: "2026-11-16T21:54:33Z"
+fetched_at: "2026-11-23T21:50:27Z"
 last_release: "desktop-v0.14.0"
 last_release_at: "2026-11-16"
 ---

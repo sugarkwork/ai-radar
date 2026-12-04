@@ -15,16 +15,16 @@ repo: "Tencent/DSpine"
 license: "NOASSERTION"
 language: "Python"
 created: "2026-10-15"
-updated: "2026-11-16"
-stars: 259
+updated: "2026-11-23"
+stars: 282
 forks: 19
 open_issues: 7
-commits_30d: 15
-commits_90d: 16
-commit_cadence: "weekly"
-size_kb: 1354
+commits_30d: 23
+commits_90d: 24
+commit_cadence: "daily"
+size_kb: 1449
 archived: false
-fetched_at: "2026-11-16T21:57:35Z"
+fetched_at: "2026-11-23T21:54:06Z"
 license_detail: "原チェックのLICENSE/README解釈: unknown (README Apache-2.0 badge; LICENSE not confirmed)。APIのSPDX判定とは別。利用前に現行本文を確認。"
 last_release: ""
 last_release_at: ""

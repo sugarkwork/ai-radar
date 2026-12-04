@@ -4,16 +4,16 @@ genre: "agent-framework"
 url: "https://github.com/MemTensor/MemOS"
 repo: "MemTensor/MemOS"
 license: "Apache-2.0"
-stars: 12457
+stars: 12488
 language: "TypeScript"
 created: "2025-07-06"
-updated: "2026-11-20"
+updated: "2026-11-23"
 forks: 1132
-open_issues: 143
-commits_30d: 35
+open_issues: 140
+commits_30d: 23
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 75284
+size_kb: 75601
 archived: false
 flags: ["unverified"]
 risk_notes: "README内のCloud APIサンプルは一部が伏字・破損しており、そのまま実行できる状態ではありません。セルフホスト手順ではAPIキーの設定が必要とされています。ベンチマーク値や効果はREADMEでのプロジェクト側の報告であり、独立検証としては確認していません。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/rosemoni18/status/2119211334797840872"]
-fetched_at: "2026-11-20T03:11:16.888925+00:00"
+fetched_at: "2026-11-23T21:34:15Z"
+last_release: "v2.0.36"
+last_release_at: "2026-11-09"
 ---
 
 # MemOS 2.0 Stardust（星尘）

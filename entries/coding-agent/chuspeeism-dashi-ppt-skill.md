@@ -4,12 +4,12 @@ genre: "coding-agent"
 url: "https://github.com/chuspeeism/dashi-ppt-skill"
 repo: "chuspeeism/dashi-ppt-skill"
 license: "AGPL-3.0"
-stars: 10750
+stars: 11034
 language: "JavaScript"
 created: "2026-06-10"
 updated: "2026-11-06"
-forks: 916
-open_issues: 16
+forks: 929
+open_issues: 17
 commits_30d: 2
 commit_cadence: "monthly"
 commits_90d: 5
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/ruyi3699/status/2118908549656969652"]
-fetched_at: "2026-11-16T21:43:05Z"
+fetched_at: "2026-11-23T21:38:33Z"
 last_release: "readme-assets-v1"
 last_release_at: "2026-07-07"
 ---

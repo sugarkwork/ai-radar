@@ -6,22 +6,22 @@ url: https://github.com/DietrichGebert/ponytail
 license: MIT
 language: JavaScript
 created: 2026-06-12
-updated: "2026-10-29"
+updated: "2026-11-22"
 added: 2026-11-03
 first_seen: 2026-11-03
 sources:
   - https://x.com/sumika45379/status/2117455482256515462
 flags: []
 risk_notes: ""
-stars: 192098
-forks: 10779
-open_issues: 252
-commits_30d: 14
+stars: 197460
+forks: 11161
+open_issues: 321
+commits_30d: 9
 commits_90d: 100
 commit_cadence: "weekly"
-size_kb: 13130
+size_kb: 13139
 archived: false
-fetched_at: "2026-11-16T21:37:28Z"
+fetched_at: "2026-11-23T21:32:01Z"
 last_release: "v5.3.3"
 last_release_at: "2026-10-29"
 ---

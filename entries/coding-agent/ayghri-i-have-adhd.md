@@ -4,15 +4,15 @@ genre: "coding-agent"
 url: "https://github.com/ayghri/i-have-adhd"
 repo: "ayghri/i-have-adhd"
 license: "MIT"
-stars: 61396
+stars: 62061
 language: "Python"
 created: "2026-05-13"
 updated: "2026-10-19"
-forks: 3601
-open_issues: 102
+forks: 3647
+open_issues: 95
 commits_30d: 0
 commit_cadence: "monthly"
-commits_90d: 85
+commits_90d: 79
 size_kb: 442
 archived: false
 flags: ["unverified"]
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/bkdgiffug/status/2119110128209432593"]
-fetched_at: "2026-11-16T23:11:07.763442+00:00"
+fetched_at: "2026-11-23T21:38:07Z"
+last_release: "v0.4.1"
+last_release_at: "2026-10-19"
 ---
 
 # i-have-adhd

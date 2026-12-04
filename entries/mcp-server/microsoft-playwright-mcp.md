@@ -6,25 +6,25 @@ type: "repo"
 url: "https://github.com/microsoft/playwright-mcp"
 author: "Microsoft"
 license: "Apache-2.0"
-stars: 39745
+stars: 40062
 language: "TypeScript"
 created: "2025-03-21"
-updated: "2026-11-16"
-forks: 3448
-open_issues: 4
-commits_30d: 30
-commits_90d: 56
+updated: "2026-11-18"
+forks: 3485
+open_issues: 0
+commits_30d: 37
+commits_90d: 64
 commit_cadence: "daily"
-size_kb: 2050
+size_kb: 2080
 archived: false
-last_release: "v0.0.85"
-last_release_at: "2026-11-09"
+last_release: "v0.0.86"
+last_release_at: "2026-11-18"
 flags: []
 risk_notes: "発見源は宣伝スレッド中の1行コマンドで、性能面の主張は無い。数値はすべて2026-11-09時点のGitHub API実測。README は『Playwright MCP is not a security boundary』と明記しており、任意サイトを操作してログイン情報を扱う用途では --isolated や専用 --user-data-dir での分離が必要。README 自身が coding agent では CLI+SKILLS の方がトークン効率が良いとしており、常時使う道具ではなく用途限定で採用するのが妥当。"
 added: "2026-11-09"
 first_seen: "2026-11-09"
 sources: ["https://x.com/thegreatest_sv/status/2114326860326723736"]
-fetched_at: "2026-11-16T21:54:47Z"
+fetched_at: "2026-11-23T21:50:38Z"
 ---
 
 # Playwright MCP — アクセシビリティスナップショットでブラウザを操作する Microsoft 公式 MCP サーバ

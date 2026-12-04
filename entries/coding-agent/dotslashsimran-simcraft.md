@@ -4,11 +4,11 @@ genre: "coding-agent"
 url: "https://github.com/dotslashsimran/simcraft"
 repo: "dotslashsimran/simcraft"
 license: "MIT"
-stars: 470
+stars: 551
 language: "Python"
 created: "2026-11-05"
 updated: "2026-11-09"
-forks: 36
+forks: 41
 open_issues: 0
 commits_30d: 3
 commit_cadence: "monthly"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/GitTrend0x/status/2121566394286248121"]
-fetched_at: "2026-11-16T21:43:58Z"
+fetched_at: "2026-11-23T21:39:22Z"
 last_release: ""
 last_release_at: ""
 ---

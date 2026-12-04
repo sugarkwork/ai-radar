@@ -4,12 +4,12 @@ genre: "coding-agent"
 url: "https://github.com/huggingface/safeagents"
 repo: "huggingface/safeagents"
 license: "Apache-2.0"
-stars: 396
+stars: 419
 language: "Python"
 created: "2026-10-28"
 updated: "2026-11-18"
-forks: 39
-open_issues: 8
+forks: 43
+open_issues: 9
 commits_30d: 42
 commit_cadence: "daily"
 commits_90d: 42
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ai_hakase_/status/2119400802389205299"]
-fetched_at: "2026-11-20T04:15:08.772213+00:00"
+fetched_at: "2026-11-23T21:40:31Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # safeagents

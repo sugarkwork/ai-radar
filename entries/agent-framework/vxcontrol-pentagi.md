@@ -5,15 +5,15 @@ genre: "agent-framework"
 url: "https://github.com/vxcontrol/pentagi"
 author: "VXControl"
 license: "MIT"
-stars: 34279
+stars: 34868
 language: "Go"
 created: "2025-01-06"
 updated: "2026-11-13"
-forks: 5417
-open_issues: 74
+forks: 5571
+open_issues: 78
 size_kb: 60402
 archived: false
-commits_30d: 1
+commits_30d: 0
 commits_90d: 12
 commit_cadence: "monthly"
 last_release: "v2.2.0"
@@ -24,7 +24,7 @@ type: "repo"
 added: "2026-11-09"
 first_seen: "2026-11-09"
 sources: ["https://x.com/wquguru/status/2113181135522214168"]
-fetched_at: "2026-11-16T21:41:43Z"
+fetched_at: "2026-11-23T21:37:01Z"
 ---
 
 # PentAGI — サンドボックス内で20以上のツールを動かす自律ペネトレーションテスト基盤

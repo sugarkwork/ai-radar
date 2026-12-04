@@ -4,11 +4,11 @@ genre: "finance-quant"
 url: "https://github.com/AI4Finance-Foundation/FinRL-Trading"
 repo: "AI4Finance-Foundation/FinRL-Trading"
 license: "Apache-2.0"
-stars: 3952
+stars: 3964
 language: "Python"
 created: "2020-07-26"
 updated: "2026-09-18"
-forks: 1138
+forks: 1141
 open_issues: 53
 commits_30d: 0
 commit_cadence: "monthly"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ruyi3699/status/2119255838049104106"]
-fetched_at: "2026-11-18T05:14:23.912035+00:00"
+fetched_at: "2026-11-23T21:45:50Z"
+last_release: "v1.0.0"
+last_release_at: "2026-03-25"
 ---
 
 # FinRL-X

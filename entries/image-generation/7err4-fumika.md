@@ -9,10 +9,10 @@ license: "NOASSERTION"
 language: "Python"
 stars: 6
 forks: 3
-open_issues: 1
+open_issues: 0
 created: "2026-10-21"
 updated: "2026-10-25"
-commits_30d: 2
+commits_30d: 1
 commits_90d: 2
 commit_cadence: "monthly"
 size_kb: 10228
@@ -22,7 +22,7 @@ sources: ["https://x.com/dextune/status/2119301388857745593", "https://github.co
 added: "2026-11-09"
 first_seen: "2026-11-09"
 source_post: "https://x.com/dextune/status/2119301388857745593"
-fetched_at: "2026-11-16T21:53:04Z"
+fetched_at: "2026-11-23T21:48:51Z"
 flags: ["unverified"]
 last_release: "v0.1.1"
 last_release_at: "2026-10-25"

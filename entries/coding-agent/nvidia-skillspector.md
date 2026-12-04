@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/NVIDIA/SkillSpector"
 repo: "NVIDIA/SkillSpector"
 license: "Apache-2.0"
-stars: 26672
+stars: 27418
 language: "Python"
 created: "2026-03-21"
-updated: "2026-11-16"
-forks: 2376
-open_issues: 163
+updated: "2026-11-22"
+forks: 2443
+open_issues: 162
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 15426
+size_kb: 16926
 archived: false
 flags: ["unverified"]
 risk_notes: "READMEの脆弱性割合（分析対象31,132件中26.1%に脆弱性、5.2%に悪意の可能性）はプロジェクト側の記載で、ここでは調査手法や結果を独立検証していない。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/saiitoshii/status/2119195054476869800"]
-fetched_at: "2026-11-18T05:11:25.966288+00:00"
+fetched_at: "2026-11-23T21:42:20Z"
+last_release: "v2.13.6"
+last_release_at: "2026-11-16"
 ---
 
 # SkillSpector

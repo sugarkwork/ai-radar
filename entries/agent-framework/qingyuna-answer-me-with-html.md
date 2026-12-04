@@ -4,25 +4,25 @@ name: "Answer me with HTML"
 genre: agent-framework
 url: "https://github.com/QingYunA/answer-me-with-html"
 license: "MIT"
-stars: 6365
+stars: 6627
 language: "JavaScript"
 created: "2026-10-02"
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: "2026-11-04"
 first_seen: "2026-11-04"
 sources: []
 flags: []
 risk_notes: ""
-forks: 429
-open_issues: 4
-size_kb: 25967
+forks: 457
+open_issues: 11
+size_kb: 26083
 archived: false
 commits_30d: 94
 commits_90d: 100
 commit_cadence: "daily"
-last_release: "v0.6.1"
-fetched_at: "2026-11-16T21:40:32Z"
-last_release_at: "2026-11-16"
+last_release: "v0.6.2"
+fetched_at: "2026-11-23T21:35:42Z"
+last_release_at: "2026-11-20"
 ---
 
 # Answer me with HTML

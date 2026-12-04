@@ -7,13 +7,13 @@ license: "MIT"
 stars: 61
 language: "JavaScript"
 created: "2026-09-27"
-updated: "2026-10-20"
+updated: "2026-11-23"
 forks: 7
-open_issues: 2
-commits_30d: 26
-commit_cadence: "daily"
+open_issues: 1
+commits_30d: 1
+commit_cadence: "monthly"
 commits_90d: 100
-size_kb: 7311
+size_kb: 7354
 archived: false
 flags: []
 type: "repo"
@@ -21,7 +21,9 @@ added: "2026-11-22"
 first_seen: "2026-11-22"
 risk_notes: ""
 sources: ["https://x.com/dextune/status/2119203251442573762"]
-fetched_at: "2026-11-17T10:12:10.110044+00:00"
+fetched_at: "2026-11-23T21:31:27Z"
+last_release: "v0.38.1"
+last_release_at: "2026-10-20"
 ---
 
 # Cubicle

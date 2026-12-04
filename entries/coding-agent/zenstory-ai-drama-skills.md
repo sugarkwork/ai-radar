@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/zenstory-ai/drama-skills"
 repo: "zenstory-ai/drama-skills"
 license: "MIT"
-stars: 4350
+stars: 4848
 language: "Python"
 created: "2026-07-16"
-updated: "2026-11-16"
-forks: 760
+updated: "2026-11-22"
+forks: 820
 open_issues: 3
-commits_30d: 68
+commits_30d: 59
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 80214
+size_kb: 81390
 archived: false
 flags: ["unverified"]
 risk_notes: "README記載の「视频生成成本约40元」は作者によるサンプルの説明で、一般的な費用を示すものではありません。実際の費用は記載されていません。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/ganfanren_ai/status/2118721879242633643"]
-fetched_at: "2026-11-16T21:48:40Z"
-last_release: "v0.12.1"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:45:00Z"
+last_release: "v0.13.0"
+last_release_at: "2026-11-22"
 ---
 
 # Drama Skills

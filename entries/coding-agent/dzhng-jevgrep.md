@@ -4,14 +4,14 @@ name: "Jevgrep"
 genre: "coding-agent"
 url: "https://github.com/dzhng/jevgrep"
 license: "MIT"
-stars: 3234
+stars: 3262
 language: "TypeScript"
 created: "2026-09-26"
 updated: "2026-11-12"
-forks: 247
-open_issues: 8
-commits_30d: 66
-commit_cadence: "daily"
+forks: 249
+open_issues: 9
+commits_30d: 19
+commit_cadence: "weekly"
 commits_90d: 100
 size_kb: 11798
 archived: false
@@ -22,7 +22,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/thegreatest_sv/status/2116142322543198271"]
-fetched_at: "2026-11-16T21:44:08Z"
+fetched_at: "2026-11-23T21:39:30Z"
 last_release_at: "2026-10-01"
 ---
 

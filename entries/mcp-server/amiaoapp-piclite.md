@@ -4,26 +4,26 @@ genre: "mcp-server"
 repo: "amiaoapp/PicLite"
 url: "https://github.com/amiaoapp/PicLite"
 license: "GPL-3.0"
-stars: 1100
-forks: 72
-open_issues: 0
-size_kb: 17329
+stars: 1154
+forks: 77
+open_issues: 2
+size_kb: 18614
 language: "TypeScript"
 created: "2026-07-28"
-updated: "2026-11-06"
+updated: "2026-11-23"
 archived: false
-commits_30d: 59
+commits_30d: 62
 commits_90d: 100
 commit_cadence: "daily"
-last_release: "v2.1.5"
+last_release: "v2.2.1"
 flags: ["unverified"]
 risk_notes: ["圧縮率・画質・処理時間、各OS向け配布バイナリと第三者MCPクライアントの実動作は未検証。プロジェクトは公式MCP SDKと実ファイルを使った試験を報告している。"]
 type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/Ryrenz/status/2117830448944382018"]
-fetched_at: "2026-11-16T21:53:41Z"
-last_release_at: "2026-11-06"
+fetched_at: "2026-11-23T21:49:32Z"
+last_release_at: "2026-11-23"
 ---
 
 # PicLite — MCPで呼び出せるローカル画像・GIF圧縮ツール

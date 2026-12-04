@@ -4,11 +4,11 @@ genre: "coding-agent"
 url: "https://github.com/joeseesun/qiaomu-seo"
 repo: "joeseesun/qiaomu-seo"
 license: "MIT"
-stars: 476
+stars: 479
 language: "Python"
 created: "2026-08-03"
 updated: "2026-08-03"
-forks: 62
+forks: 63
 open_issues: 0
 commits_30d: 0
 commit_cadence: "stale"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/bkdgiffug/status/2119062313156084036"]
-fetched_at: "2026-11-16T21:45:05Z"
+fetched_at: "2026-11-23T21:40:48Z"
 last_release: ""
 last_release_at: ""
 ---

@@ -15,16 +15,16 @@ repo: "omdsh-dev/DSH-better-sidebar"
 license: "MIT"
 language: "TypeScript"
 created: "2026-08-07"
-updated: "2026-11-15"
-stars: 5191
-forks: 502
-open_issues: 219
+updated: "2026-11-21"
+stars: 5296
+forks: 518
+open_issues: 207
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 12080
+size_kb: 14559
 archived: false
-fetched_at: "2026-11-16T21:39:51Z"
+fetched_at: "2026-11-23T21:34:59Z"
 last_release: "v0.32.1"
 last_release_at: "2026-11-12"
 ---

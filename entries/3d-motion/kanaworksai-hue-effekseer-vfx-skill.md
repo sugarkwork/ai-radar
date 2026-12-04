@@ -5,7 +5,7 @@ genre: 3d-motion
 url: https://github.com/kanaworksai-hue/effekseer-vfx-skill
 author: KanaWorks_AI（@dextune）
 license: MIT
-stars: 172
+stars: 183
 language: Python
 created: 2026-10-10
 updated: "2026-10-29"
@@ -13,14 +13,14 @@ added: 2026-11-04
 first_seen: 2026-11-04
 source_post: https://x.com/dextune/status/2117798991438192931
 sources: []
-forks: 11
+forks: 13
 open_issues: 0
-commits_30d: 4
+commits_30d: 3
 commits_90d: 11
-commit_cadence: "weekly"
+commit_cadence: "monthly"
 size_kb: 6458
 archived: false
-fetched_at: "2026-11-16T21:33:33Z"
+fetched_at: "2026-11-23T21:27:36Z"
 last_release: ""
 last_release_at: ""
 ---

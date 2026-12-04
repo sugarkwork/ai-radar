@@ -3,16 +3,16 @@ name: "Semantic Router"
 genre: "agent-framework"
 url: "https://github.com/aurelio-labs/semantic-router"
 repo: "aurelio-labs/semantic-router"
-stars: 4033
-forks: 396
-open_issues: 102
-size_kb: 117032
+stars: 4045
+forks: 398
+open_issues: 44
+size_kb: 116819
 language: "Python"
 created: "2023-10-30"
-updated: "2026-11-09"
+updated: "2026-11-22"
 archived: false
 license: "MIT"
-commits_30d: 21
+commits_30d: 26
 commits_90d: 100
 commit_cadence: "daily"
 flags: []
@@ -21,7 +21,9 @@ added: "2026-11-22"
 first_seen: "2026-11-22"
 risk_notes: ""
 sources: ["https://x.com/irongiantXBT/status/2122709093102285099"]
-fetched_at: "2026-11-17T23:23:46.086073+00:00"
+fetched_at: "2026-11-23T21:30:56Z"
+last_release: "v1.2.0"
+last_release_at: "2026-11-22"
 ---
 
 # Semantic Router

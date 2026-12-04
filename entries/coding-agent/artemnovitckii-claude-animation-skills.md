@@ -4,12 +4,12 @@ genre: "coding-agent"
 url: "https://github.com/artemnovitckii/claude-animation-skills"
 repo: "artemnovitckii/claude-animation-skills"
 license: "unknown"
-stars: 894
+stars: 1140
 language: "JavaScript"
 created: "2026-11-01"
 updated: "2026-11-17"
-forks: 128
-open_issues: 5
+forks: 164
+open_issues: 7
 commits_30d: 5
 commit_cadence: "weekly"
 commits_90d: 5
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ganfanren_ai/status/2119276245695516673"]
-fetched_at: "2026-11-18T16:09:46.071451+00:00"
+fetched_at: "2026-11-23T21:37:58Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Claude animation skills

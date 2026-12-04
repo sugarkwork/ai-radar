@@ -4,7 +4,7 @@ genre: "3d-motion"
 url: "https://github.com/tori29umai0123/ComfyUI-SAM3DBody-openpose-editor"
 repo: "tori29umai0123/ComfyUI-SAM3DBody-openpose-editor"
 license: "GPL-3.0"
-stars: 30
+stars: 31
 language: "Python"
 created: "2026-11-06"
 updated: "2026-11-07"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/tori29umai/status/2118716616267743545"]
-fetched_at: "2026-11-16T21:35:14Z"
+fetched_at: "2026-11-23T21:29:31Z"
 last_release: ""
 last_release_at: ""
 ---

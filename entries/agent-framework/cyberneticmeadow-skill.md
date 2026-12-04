@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/Cyber_Meadow/status/2122900231725502631"]
-fetched_at: "2026-11-18T05:11:20.121716+00:00"
+fetched_at: "2026-11-23T21:31:54Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Cybernetic Meadow agent skill

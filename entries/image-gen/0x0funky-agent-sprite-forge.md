@@ -4,7 +4,7 @@ name: "Agent Sprite Forge"
 genre: image-gen
 url: "https://github.com/0x0funky/agent-sprite-forge"
 license: "MIT"
-stars: 5778
+stars: 5943
 language: "Python"
 created: "2026-04-23"
 updated: "2026-11-13"
@@ -15,14 +15,14 @@ source_post: "https://x.com/AiAircle34052/status/2117493224118047187"
 sources:
   - "https://x.com/AiAircle34052/status/2117493224118047187"
   - "https://x.com/Mnilax/status/2116583914684702837"
-forks: 562
+forks: 579
 open_issues: 14
 commits_30d: 19
 commits_90d: 100
 commit_cadence: "weekly"
 size_kb: 105675
 archived: false
-fetched_at: "2026-11-16T21:51:34Z"
+fetched_at: "2026-11-23T21:47:29Z"
 last_release: "v0.6.0"
 last_release_at: "2026-11-13"
 ---

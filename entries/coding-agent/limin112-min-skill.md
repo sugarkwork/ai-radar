@@ -5,23 +5,23 @@ url: "https://github.com/limin112/min-skill"
 repo: "limin112/min-skill"
 flags: ["unverified"]
 risk_notes: "各Skill・ツールの詳細な依存関係や実行条件は、それぞれのディレクトリにあるREADMEで確認が必要。 GitHub APIでライセンスを確認できていません。"
-stars: 642
-forks: 96
+stars: 650
+forks: 98
 open_issues: 1
-size_kb: 37677
+size_kb: 38167
 language: "TypeScript"
 created: "2026-05-18"
-updated: "2026-11-05"
+updated: "2026-11-23"
 archived: false
 license: "unknown"
-commits_30d: 14
-commits_90d: 31
-commit_cadence: "weekly"
+commits_30d: 20
+commits_90d: 37
+commit_cadence: "daily"
 type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/superfang119/status/2118329991687712953"]
-fetched_at: "2026-11-16T21:45:29Z"
+fetched_at: "2026-11-23T21:41:12Z"
 last_release: ""
 last_release_at: ""
 ---

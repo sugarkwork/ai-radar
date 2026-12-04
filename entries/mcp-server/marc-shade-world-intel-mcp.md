@@ -4,7 +4,7 @@ name: "World Intelligence MCP"
 genre: mcp-server
 url: "https://github.com/marc-shade/world-intel-mcp"
 license: "MIT"
-stars: 1080
+stars: 1086
 language: "Python"
 created: "2025-11-29"
 updated: "2026-10-18"
@@ -13,15 +13,15 @@ first_seen: "2026-11-04"
 sources: []
 flags: []
 risk_notes: ""
-forks: 177
-open_issues: 1
+forks: 183
+open_issues: 3
 size_kb: 4483
 archived: false
-commits_30d: 97
+commits_30d: 0
 commits_90d: 100
-commit_cadence: "daily"
+commit_cadence: "monthly"
 last_release: "v0.10.0"
-fetched_at: "2026-11-16T21:54:43Z"
+fetched_at: "2026-11-23T21:50:35Z"
 last_release_at: "2026-09-02"
 ---
 

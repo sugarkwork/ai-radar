@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ai_hakase_/status/2119249805297738022"]
-fetched_at: "2026-11-18T02:19:13.192429+00:00"
+fetched_at: "2026-11-23T21:54:18Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Qwen3.8 Weight-Space Programming (Calmer V2)

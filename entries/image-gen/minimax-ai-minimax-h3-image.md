@@ -6,9 +6,9 @@ repo: "MiniMax-AI/MiniMax-H3-Image"
 license: "unknown"
 flags: ["unverified"]
 risk_notes: "READMEはライセンスを示すバッジとLICENSEへのリンクを掲載していますが、ライセンス名や利用条件は確認できません。 GitHub APIでライセンスを確認できていません。"
-stars: 402
-forks: 21
-open_issues: 3
+stars: 456
+forks: 27
+open_issues: 6
 size_kb: 87564
 language: "unknown"
 created: "2026-11-09"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/bei351009016/status/2120333007949267319"]
-fetched_at: "2026-11-16T21:52:11Z"
+fetched_at: "2026-11-23T21:48:11Z"
 last_release: ""
 last_release_at: ""
 ---

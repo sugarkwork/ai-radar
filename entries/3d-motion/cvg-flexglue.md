@@ -9,7 +9,7 @@ pricing_detail: "コード・重みとも無償公開。ただし重みの DINOv
 signup_required: false
 repo: "cvg/FlexGlue"
 license: "MIT"
-stars: 344
+stars: 369
 language: "Python"
 created: "2026-10-25"
 updated: "2026-11-10"
@@ -18,13 +18,13 @@ first_seen: "2026-11-06"
 sources: ["https://x.com/tokufxug/status/2118163149983781219"]
 flags: []
 risk_notes: "コードは MIT だが、重み flexglue.pth は DINOv3 ConvNeXt-B を含み DINOv3 License で利用が制限される（商用利用は要確認）。実用は CUDA GPU 前提で、重みは約 567MB。README は ONNX モデルが COLMAP に使われると書くが、リポジトリのチェックリストでは COLMAP 統合は未チェック（進行中）。学習・評価コードは未公開。"
-forks: 18
-open_issues: 14
+forks: 19
+open_issues: 16
 commits_30d: 14
 commit_cadence: "weekly"
 size_kb: 4136
 archived: false
-fetched_at: "2026-11-16T21:32:36Z"
+fetched_at: "2026-11-23T21:26:41Z"
 last_release: ""
 last_release_at: ""
 commits_90d: 14

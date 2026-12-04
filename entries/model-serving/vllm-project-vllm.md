@@ -5,13 +5,13 @@ url: "https://github.com/vllm-project/vllm"
 flags: ["unverified"]
 risk_notes: "READMEには、必要なGPU・CPUの最低要件や対応するソフトウェアのバージョン条件が記載されていません。"
 repo: "vllm-project/vllm"
-stars: 97050
-forks: 24904
-open_issues: 10462
-size_kb: 368038
+stars: 97419
+forks: 25187
+open_issues: 10999
+size_kb: 389925
 language: "Python"
 created: "2023-02-09"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/naka_1717/status/2119034856676159987"]
-fetched_at: "2026-11-16T21:57:41Z"
-last_release: "v0.33.0rc3"
-last_release_at: "2026-11-02"
+fetched_at: "2026-11-23T21:54:15Z"
+last_release: "v0.34.0"
+last_release_at: "2026-11-16"
 ---
 
 # vLLM

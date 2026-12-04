@@ -7,7 +7,7 @@ license: "Apache-2.0"
 stars: 58
 language: "Python"
 created: "2026-10-09"
-updated: "2026-10-19"
+updated: "2026-11-22"
 added: "2026-11-04"
 first_seen: "2026-11-04"
 source_post: "https://x.com/dextune/status/2117894618360508907"
@@ -15,14 +15,14 @@ sources: []
 flags: []
 risk_notes: ""
 forks: 2
-open_issues: 1
-size_kb: 16697
+open_issues: 4
+size_kb: 16705
 archived: false
 last_release: "v0.6.1"
-commits_30d: 11
+commits_30d: 0
 commits_90d: 78
-commit_cadence: "weekly"
-fetched_at: "2026-11-16T21:52:42Z"
+commit_cadence: "monthly"
+fetched_at: "2026-11-23T21:48:39Z"
 last_release_at: "2026-10-19"
 ---
 

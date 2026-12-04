@@ -4,8 +4,8 @@ name: "cc-blender-skill"
 genre: "3d-motion"
 url: "https://github.com/RobLe3/cc-blender-skill"
 license: "MIT"
-stars: 168
-forks: 20
+stars: 183
+forks: 21
 open_issues: 0
 size_kb: 23066
 language: "Python"
@@ -22,7 +22,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/CryptooGG_/status/2119312343892976064"]
-fetched_at: "2026-11-16T21:34:44Z"
+fetched_at: "2026-11-23T21:28:57Z"
 last_release_at: "2026-10-12"
 ---
 

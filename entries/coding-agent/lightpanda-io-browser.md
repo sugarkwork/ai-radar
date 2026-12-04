@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/lightpanda-io/browser"
 repo: "lightpanda-io/browser"
 license: "AGPL-3.0"
-stars: 42144
+stars: 42421
 language: "Zig"
 created: "2023-02-07"
-updated: "2026-11-17"
-forks: 2124
-open_issues: 81
+updated: "2026-11-23"
+forks: 2147
+open_issues: 97
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 47378
+size_kb: 48203
 archived: false
 flags: ["unverified"]
 risk_notes: "Linuxのnightlyバイナリはglibc依存で、必要なバージョンはx86_64が2.35、arm64が2.38。musl系LinuxやAndroid/Termuxでは動作せず、WindowsはWSL経由です。ベンチマークの速度・メモリー比較はREADME記載の作者側測定条件による報告です。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/bkdgiffug/status/2119125730760241560"]
-fetched_at: "2026-11-17T01:16:21.359270+00:00"
+fetched_at: "2026-11-23T21:41:06Z"
+last_release: "1.0.5"
+last_release_at: "2026-11-20"
 ---
 
 # Lightpanda Browser

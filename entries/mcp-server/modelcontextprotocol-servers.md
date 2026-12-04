@@ -4,16 +4,16 @@ genre: "mcp-server"
 url: "https://github.com/modelcontextprotocol/servers"
 repo: "modelcontextprotocol/servers"
 license: "unknown"
-stars: 92077
+stars: 92194
 language: "TypeScript"
 created: "2024-11-19"
-updated: "2026-11-18"
-forks: 11978
-open_issues: 38
+updated: "2026-11-19"
+forks: 11977
+open_issues: 18
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 34304
+size_kb: 35084
 archived: false
 flags: ["unverified"]
 risk_notes: "READMEによると、これらは教育・開発向けのリファレンス実装で、本番環境向けではありません。利用時は用途に応じてセキュリティ要件と保護策を評価してください。 GitHub APIでライセンスを確認できていません。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/cc_lab_jp/status/2119195718661374413"]
-fetched_at: "2026-11-18T07:12:02.270608+00:00"
+fetched_at: "2026-11-23T21:50:41Z"
+last_release: "v2.5.0"
+last_release_at: "2026-11-18"
 ---
 
 # Model Context Protocol servers

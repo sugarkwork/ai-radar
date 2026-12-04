@@ -4,16 +4,16 @@ genre: "mcp-server"
 url: "https://github.com/shefq/blendrelay-mcp"
 repo: "shefq/blendrelay-mcp"
 license: "MIT"
-stars: 34
+stars: 41
 language: "Python"
 created: "2026-09-10"
-updated: "2026-11-09"
-forks: 3
+updated: "2026-11-21"
+forks: 6
 open_issues: 2
-commits_30d: 10
-commit_cadence: "weekly"
-commits_90d: 38
-size_kb: 2921
+commits_30d: 20
+commit_cadence: "daily"
+commits_90d: 48
+size_kb: 3896
 archived: false
 flags: []
 type: "repo"
@@ -21,7 +21,9 @@ added: "2026-11-22"
 first_seen: "2026-11-22"
 risk_notes: ""
 sources: ["https://x.com/thegreatest_sv/status/2119129564047982889"]
-fetched_at: "2026-11-17T02:17:48.882758+00:00"
+fetched_at: "2026-11-23T21:51:16Z"
+last_release: "v0.7.9"
+last_release_at: "2026-11-21"
 ---
 
 # BlendRelay MCP

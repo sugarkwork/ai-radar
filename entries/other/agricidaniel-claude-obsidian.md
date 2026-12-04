@@ -4,17 +4,17 @@ name: "claude-obsidian"
 genre: "other"
 url: "https://github.com/AgriciDaniel/claude-obsidian"
 license: "MIT"
-stars: 16541
-forks: 1621
-open_issues: 26
+stars: 16718
+forks: 1637
+open_issues: 27
 size_kb: 38035
 language: "Python"
 created: "2026-04-07"
 updated: "2026-10-25"
 archived: false
-commits_30d: 67
+commits_30d: 0
 commits_90d: 100
-commit_cadence: "daily"
+commit_cadence: "monthly"
 last_release: "v3.0.1"
 flags: ["unverified"]
 type: "repo"
@@ -22,7 +22,7 @@ added: "2026-11-10"
 first_seen: "2026-11-10"
 risk_notes: ""
 sources: ["https://x.com/Bober_smart/status/2117619229465641097"]
-fetched_at: "2026-11-16T21:58:19Z"
+fetched_at: "2026-11-23T21:55:01Z"
 last_release_at: "2026-10-21"
 ---
 

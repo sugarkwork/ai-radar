@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/logancyang/obsidian-copilot"
 repo: "logancyang/obsidian-copilot"
 license: "AGPL-3.0"
-stars: 8005
+stars: 8034
 language: "TypeScript"
 created: "2023-03-31"
-updated: "2026-11-16"
-forks: 775
-open_issues: 168
+updated: "2026-11-23"
+forks: 781
+open_issues: 204
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 184616
+size_kb: 186329
 archived: false
 flags: ["unverified"]
 risk_notes: "利用可能なモデルやサービス上限は変わるため、現在のプランや利用条件はREADME記載の料金ページまたはアプリ内表示で確認が必要。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/stewy0x/status/2121929768996110590"]
-fetched_at: "2026-11-16T21:45:32Z"
-last_release: "4.0.20"
-last_release_at: "2026-11-13"
+fetched_at: "2026-11-23T21:41:15Z"
+last_release: "4.1.0"
+last_release_at: "2026-11-21"
 ---
 
 # Copilot for Obsidian

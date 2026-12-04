@@ -3,7 +3,7 @@ name: "kline-structure-chart"
 genre: "finance-quant"
 url: "https://github.com/xiongcp/stock-skill"
 repo: "xiongcp/stock-skill"
-stars: 121
+stars: 122
 forks: 2
 open_issues: 0
 size_kb: 36732
@@ -12,7 +12,7 @@ created: "2026-10-16"
 updated: "2026-11-18"
 archived: false
 license: "Apache-2.0"
-commits_30d: 95
+commits_30d: 67
 commits_90d: 100
 commit_cadence: "daily"
 flags: ["unverified"]
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/Ryrenz/status/2119401807206031643"]
-fetched_at: "2026-11-20T05:12:26.778461+00:00"
+fetched_at: "2026-11-23T21:47:23Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # kline-structure-chart

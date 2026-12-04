@@ -3,16 +3,16 @@ repo: "tt-a1i/archify"
 name: "Archify"
 genre: "coding-agent"
 url: "https://github.com/tt-a1i/archify"
-last_release: "v3.2.0"
+last_release: "v3.3.0"
 flags: ["unverified"]
 risk_notes: "生成された図の正確性や可読性、各エージェントでの導入と書き出しの動作は独立に検証していない。GitHubの公開ページで最新版タグを確認したが、完全な公開日時は未確認。"
-stars: 97153
-forks: 6636
-open_issues: 371
-size_kb: 1641191
+stars: 99086
+forks: 6777
+open_issues: 360
+size_kb: 1884580
 language: "JavaScript"
 created: "2026-04-15"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
 commits_30d: 100
@@ -22,8 +22,8 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/opensourcelab9/status/2115209466392228235"]
-fetched_at: "2026-11-16T21:47:54Z"
-last_release_at: "2026-10-19"
+fetched_at: "2026-11-23T21:44:14Z"
+last_release_at: "2026-11-22"
 ---
 
 # Archify — AIとの会話で作るインタラクティブな構成図

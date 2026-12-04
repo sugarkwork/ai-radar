@@ -6,7 +6,7 @@ url: https://github.com/brenoepics/video-to-skill
 license: MIT
 language: Rust
 created: 2026-08-05
-updated: "2026-11-11"
+updated: "2026-11-18"
 added: 2026-11-04
 first_seen: 2026-11-04
 sources:
@@ -14,15 +14,15 @@ sources:
   - https://x.com/AI_Caffeine/status/2117511846236135490
 flags: []
 risk_notes: "画面録画をAIモデルに送る構成。社内動画や機密情報を含む場合は送信内容の確認が必要（投稿者も同様の注意をしている）。"
-stars: 158
-forks: 23
-open_issues: 13
+stars: 177
+forks: 26
+open_issues: 14
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 1546
+size_kb: 1543
 archived: false
-fetched_at: "2026-11-16T21:36:47Z"
+fetched_at: "2026-11-23T21:31:16Z"
 last_release: "v0.3.0"
 last_release_at: "2026-11-02"
 ---

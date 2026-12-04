@@ -4,11 +4,11 @@ genre: "agent-framework"
 url: "https://github.com/langchain-ai/langmem"
 repo: "langchain-ai/langmem"
 license: "MIT"
-stars: 1777
+stars: 1788
 language: "Python"
 created: "2025-01-21"
 updated: "2026-11-16"
-forks: 207
+forks: 209
 open_issues: 83
 commits_30d: 6
 commit_cadence: "weekly"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/rosemoni18/status/2119211334797840872"]
-fetched_at: "2026-11-20T03:10:55.245581+00:00"
+fetched_at: "2026-11-23T21:33:41Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # LangMem

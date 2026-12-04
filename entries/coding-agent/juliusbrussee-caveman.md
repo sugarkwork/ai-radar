@@ -5,26 +5,26 @@ genre: "coding-agent"
 url: "https://github.com/JuliusBrussee/caveman"
 author: "Julius Brussee"
 license: "Apache-2.0"
-stars: 120741
+stars: 122399
 language: "Go"
 created: "2026-04-04"
-updated: "2026-11-16"
-forks: 7051
+updated: "2026-11-23"
+forks: 7147
 open_issues: 92
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 22494
+size_kb: 23150
 archived: false
-last_release: "v4.1.0"
-last_release_at: "2026-11-08"
+last_release: "v4.2.0"
+last_release_at: "2026-11-22"
 flags: ["unverified"]
 risk_notes: "効果数値（入力トークン33.2%減、54%安価、18/18正解、圧縮率など）はリポジトリ自身のベンチマークで自己申告であり、本検証では再実行していない。READMEが引用するAdobe ResearchのarXiv論文とJetBrainsのブログは原典を取得しておらず、第三者検証としては未確認。CLIのインストール・実行も未実施。APIのlicenseはApache-2.0だが、リポジトリにはLICENSE-MITも同梱されており、ファイル単位のライセンス区分は未確認。「Caveman」とロゴは商標。"
 type: "repo"
 added: "2026-11-09"
 first_seen: "2026-11-09"
 sources: ["https://x.com/sumika45379/status/2112884125120319643"]
-fetched_at: "2026-11-16T21:45:07Z"
+fetched_at: "2026-11-23T21:40:50Z"
 ---
 
 # Caveman — コーディングエージェントのトークンを削るskill集＋CLI

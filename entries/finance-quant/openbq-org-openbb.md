@@ -4,15 +4,15 @@ genre: "finance-quant"
 url: "https://github.com/openbq-org/OpenBB"
 repo: "openbq-org/OpenBB"
 license: "unknown"
-stars: 75488
+stars: 75675
 language: "Python"
 created: "2020-12-20"
-updated: "2026-11-15"
-forks: 7898
-open_issues: 114
-commits_30d: 17
+updated: "2026-11-18"
+forks: 7894
+open_issues: 133
+commits_30d: 14
 commit_cadence: "weekly"
-commits_90d: 25
+commits_90d: 26
 size_kb: 2439947
 archived: false
 flags: ["unverified"]
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/ruyi3699/status/2119220353964691525"]
-fetched_at: "2026-11-17T15:14:02.841301+00:00"
+fetched_at: "2026-11-23T21:46:38Z"
+last_release: "ODP"
+last_release_at: "2026-09-30"
 ---
 
 # Open Data Platform by OpenBB (ODP)

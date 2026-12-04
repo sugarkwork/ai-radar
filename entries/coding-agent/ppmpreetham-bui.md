@@ -15,16 +15,16 @@ repo: "ppmpreetham/BUI"
 license: "GPL-3.0"
 language: "C++"
 created: "2026-08-26"
-updated: "2026-11-16"
-stars: 2581
-forks: 116
-open_issues: 12
+updated: "2026-11-23"
+stars: 2657
+forks: 123
+open_issues: 16
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 34919
+size_kb: 41573
 archived: false
-fetched_at: "2026-11-16T21:47:01Z"
+fetched_at: "2026-11-23T21:42:54Z"
 last_release: "v0.5.1"
 last_release_at: "2026-11-13"
 ---

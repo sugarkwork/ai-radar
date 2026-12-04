@@ -3,13 +3,13 @@ name: "The Hugging Face Agents Course"
 genre: "agent-framework"
 url: "https://github.com/huggingface/agents-course"
 repo: "huggingface/agents-course"
-stars: 35051
-forks: 2511
-open_issues: 196
-size_kb: 28517
+stars: 35350
+forks: 2540
+open_issues: 200
+size_kb: 28520
 language: "MDX"
 created: "2025-01-16"
-updated: "2026-11-10"
+updated: "2026-11-17"
 archived: false
 license: "Apache-2.0"
 commits_30d: 2
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/DAIEvolutionHub/status/2121642650965315953"]
-fetched_at: "2026-11-16T21:38:31Z"
+fetched_at: "2026-11-23T21:33:18Z"
 last_release: ""
 last_release_at: ""
 ---

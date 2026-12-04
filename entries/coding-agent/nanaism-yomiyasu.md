@@ -3,27 +3,27 @@ name: "yomiyasu（よみやす）"
 genre: "coding-agent"
 url: "https://github.com/nanaism/yomiyasu"
 repo: "nanaism/yomiyasu"
-stars: 3312
-forks: 89
+stars: 3460
+forks: 95
 open_issues: 0
-size_kb: 6669
+size_kb: 5900
 language: "Python"
 created: "2026-09-30"
-updated: "2026-11-12"
+updated: "2026-11-22"
 archived: false
 license: "MIT"
-commits_30d: 23
-commits_90d: 73
-commit_cadence: "daily"
+commits_30d: 17
+commits_90d: 80
+commit_cadence: "weekly"
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
 type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/oga_aiichiro/status/2105309676305072437"]
-fetched_at: "2026-11-16T21:46:18Z"
-last_release: "v3.1.0"
-last_release_at: "2026-11-12"
+fetched_at: "2026-11-23T21:42:03Z"
+last_release: "v3.3.0"
+last_release_at: "2026-11-22"
 ---
 
 # yomiyasu（よみやす）

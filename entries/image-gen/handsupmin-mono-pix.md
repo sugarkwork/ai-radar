@@ -4,7 +4,7 @@ genre: "image-gen"
 url: "https://github.com/handsupmin/mono-pix"
 repo: "handsupmin/mono-pix"
 license: "unknown"
-stars: 160
+stars: 163
 language: "TypeScript"
 created: "2026-03-13"
 updated: "2026-10-12"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/dextune/status/2119218844560478676"]
-fetched_at: "2026-11-17T14:21:50.123532+00:00"
+fetched_at: "2026-11-23T21:47:57Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # MonoPix

@@ -5,15 +5,15 @@ url: "https://github.com/alexshpunt/pi-agent-computer-use"
 repo: "alexshpunt/pi-agent-computer-use"
 license: "MIT"
 language: "TypeScript"
-updated: "2026-11-17"
+updated: "2026-11-23"
 open_issues: 0
-size_kb: 23625
+size_kb: 23705
 archived: false
 commit_cadence: "daily"
 flags: ["unverified"]
 risk_notes: "README excerpt does not include installation or setup instructions, so the exact runtime requirements and shortest setup path remain unconfirmed. Safe mode is described as an extension ownership policy, not an OS security boundary."
-stars: 94
-forks: 5
+stars: 104
+forks: 7
 created: "2026-10-02"
 commits_30d: 100
 commits_90d: 100
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ai_hakase_/status/2119250061229986214"]
-fetched_at: "2026-11-18T02:22:14.833429+00:00"
+fetched_at: "2026-11-23T21:30:19Z"
+last_release: "v0.1.5"
+last_release_at: "2026-11-09"
 ---
 
 # Pi Agent Computer Use

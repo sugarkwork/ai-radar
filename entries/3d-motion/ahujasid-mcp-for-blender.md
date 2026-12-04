@@ -4,21 +4,21 @@ name: MCP for Blender
 genre: 3d-motion
 url: https://github.com/ahujasid/mcp-for-blender
 license: MIT
-stars: 34654
+stars: 35514
 language: Python
 created: 2025-03-07
-updated: "2026-11-15"
+updated: "2026-11-18"
 added: 2026-11-03
 sources:
   - https://x.com/y0urdumble/status/2117396633889427646
-forks: 3165
-open_issues: 63
-commits_30d: 29
-commits_90d: 95
+forks: 3263
+open_issues: 69
+commits_30d: 23
+commits_90d: 90
 commit_cadence: "daily"
-size_kb: 2412
+size_kb: 2706
 archived: false
-fetched_at: "2026-11-16T21:31:51Z"
+fetched_at: "2026-11-23T21:25:56Z"
 last_release: ""
 last_release_at: ""
 ---

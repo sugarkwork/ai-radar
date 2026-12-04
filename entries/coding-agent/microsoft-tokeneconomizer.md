@@ -3,13 +3,13 @@ repo: "microsoft/TokenEconomizer"
 name: "TokenEconomizer"
 genre: "coding-agent"
 url: "https://github.com/microsoft/TokenEconomizer"
-stars: 7110
-forks: 462
-open_issues: 27
-size_kb: 7151
+stars: 8019
+forks: 565
+open_issues: 49
+size_kb: 7733
 language: "Python"
 created: "2026-10-13"
-updated: "2026-11-16"
+updated: "2026-11-20"
 archived: false
 license: "Apache-2.0"
 commits_30d: 100
@@ -22,7 +22,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/opensourcelab9/status/2117504564941508613"]
-fetched_at: "2026-11-16T21:46:02Z"
+fetched_at: "2026-11-23T21:41:47Z"
 last_release_at: "2026-10-26"
 ---
 

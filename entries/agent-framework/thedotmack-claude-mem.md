@@ -15,18 +15,18 @@ repo: "thedotmack/claude-mem"
 license: "Apache-2.0"
 language: "TypeScript"
 created: "2025-08-31"
-updated: "2026-11-16"
-stars: 117660
-forks: 10217
-open_issues: 107
+updated: "2026-11-23"
+stars: 119301
+forks: 10362
+open_issues: 71
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 888472
+size_kb: 941369
 archived: false
-fetched_at: "2026-11-16T21:41:19Z"
-last_release: "v15.19.0"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:36:34Z"
+last_release: "v16.1.0"
+last_release_at: "2026-11-23"
 ---
 
 # thedotmack/claude-mem

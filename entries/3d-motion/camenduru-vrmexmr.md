@@ -18,12 +18,12 @@ flags: [unverified]
 risk_notes: "ライセンス表記がなく、ExMR 側の利用条件（研究用か商用可か）を一次情報で確認できていない。商用利用の前に必ず確認する。"
 forks: 0
 open_issues: 0
-commits_30d: 39
+commits_30d: 21
 commits_90d: 39
 commit_cadence: "daily"
 size_kb: 28180
 archived: false
-fetched_at: "2026-11-16T21:32:18Z"
+fetched_at: "2026-11-23T21:26:23Z"
 last_release: ""
 last_release_at: ""
 ---

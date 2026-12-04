@@ -15,18 +15,18 @@ repo: "ysr666/dsh-vision-router"
 license: "MIT"
 language: "JavaScript"
 created: "2026-08-13"
-updated: "2026-11-16"
-stars: 1281
-forks: 62
-open_issues: 0
+updated: "2026-11-23"
+stars: 1297
+forks: 63
+open_issues: 19
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 9840
+size_kb: 9496
 archived: false
-fetched_at: "2026-11-16T21:41:54Z"
-last_release: "v3.3.0"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:37:11Z"
+last_release: "v3.4.0"
+last_release_at: "2026-11-17"
 ---
 
 # ysr666/dsh-vision-router

@@ -4,7 +4,7 @@ name: "Ultra Water"
 genre: 3d-motion
 url: "https://github.com/Humpalumps/Ultra-Water"
 license: "MIT"
-stars: 675
+stars: 684
 language: "JavaScript"
 created: "2026-10-28"
 updated: "2026-11-02"
@@ -13,14 +13,14 @@ first_seen: "2026-11-03"
 sources: []
 flags: []
 risk_notes: ""
-forks: 100
+forks: 103
 open_issues: 0
 commits_30d: 20
 commits_90d: 20
 commit_cadence: "daily"
 size_kb: 163
 archived: false
-fetched_at: "2026-11-16T21:33:16Z"
+fetched_at: "2026-11-23T21:27:19Z"
 last_release: ""
 last_release_at: ""
 ---

@@ -4,16 +4,16 @@ genre: "agent-framework"
 url: "https://github.com/unclecode/crawl4ai"
 repo: "unclecode/crawl4ai"
 license: "Apache-2.0"
-stars: 87445
+stars: 87726
 language: "Python"
 created: "2024-05-09"
-updated: "2026-11-13"
-forks: 9122
-open_issues: 347
-commits_30d: 13
-commit_cadence: "weekly"
+updated: "2026-11-23"
+forks: 9140
+open_issues: 339
+commits_30d: 100
+commit_cadence: "daily"
 commits_90d: 100
-size_kb: 152019
+size_kb: 152400
 archived: false
 flags: ["unverified"]
 risk_notes: "Cloud APIは従量課金で、READMEに記載の価格はプランや利用量により異なる。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/thegreatest_sv/status/2118325722850697573"]
-fetched_at: "2026-11-16T21:41:29Z"
-last_release: "v0.9.5"
-last_release_at: "2026-10-14"
+fetched_at: "2026-11-23T21:36:45Z"
+last_release: "v0.9.6"
+last_release_at: "2026-11-20"
 ---
 
 # Crawl4AI

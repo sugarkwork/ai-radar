@@ -4,11 +4,11 @@ genre: "coding-agent"
 url: "https://github.com/senlindesign/taste-skill"
 repo: "senlindesign/taste-skill"
 license: "unknown"
-stars: 493
+stars: 514
 language: "JavaScript"
 created: "2026-05-24"
 updated: "2026-07-07"
-forks: 43
+forks: 47
 open_issues: 7
 commits_30d: 0
 commit_cadence: "stale"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/suraj_sharma14/status/2122585528906518837"]
-fetched_at: "2026-11-18T00:44:35.716232+00:00"
+fetched_at: "2026-11-23T21:43:20Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Taste — Design DNA Extractor

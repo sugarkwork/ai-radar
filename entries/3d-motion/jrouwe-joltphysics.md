@@ -4,16 +4,16 @@ name: "Jolt Physics"
 genre: "3d-motion"
 url: "https://github.com/jrouwe/JoltPhysics"
 license: "MIT"
-stars: 12326
+stars: 12395
 language: "C++"
 created: "2021-08-12"
-updated: "2026-11-16"
-forks: 1027
-open_issues: 14
-commits_30d: 60
+updated: "2026-11-23"
+forks: 1059
+open_issues: 13
+commits_30d: 61
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 31667
+size_kb: 31661
 archived: false
 last_release: "v5.7.0"
 flags: ["unverified"]
@@ -22,7 +22,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/okapi_fukugyo/status/2117616982518559161"]
-fetched_at: "2026-11-16T21:33:27Z"
+fetched_at: "2026-11-23T21:27:30Z"
 last_release_at: "2026-11-14"
 ---
 

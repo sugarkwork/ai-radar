@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/claesbackman/AI-research-feedback"
 repo: "claesbackman/AI-research-feedback"
 license: "MIT"
-stars: 569
+stars: 582
 language: "Python"
 created: "2026-03-01"
-updated: "2026-11-15"
-forks: 107
+updated: "2026-11-23"
+forks: 108
 open_issues: 0
-commits_30d: 12
+commits_30d: 17
 commit_cadence: "weekly"
-commits_90d: 18
-size_kb: 3473
+commits_90d: 23
+size_kb: 3517
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 依存関係。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/bkdgiffug/status/2119346182950355149"]
-fetched_at: "2026-11-19T12:19:01.756546+00:00"
+fetched_at: "2026-11-23T21:38:36Z"
+last_release: "v1.0.0"
+last_release_at: "2026-11-19"
 ---
 
 # AI tools for research

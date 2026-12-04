@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/kdsz001/typefree"
 repo: "kdsz001/typefree"
 license: "unknown"
-stars: 398
+stars: 403
 language: "Swift"
 created: "2026-06-05"
-updated: "2026-10-28"
-forks: 70
+updated: "2026-11-20"
+forks: 71
 open_issues: 4
-commits_30d: 2
-commit_cadence: "monthly"
-commits_90d: 46
-size_kb: 18535
+commits_30d: 4
+commit_cadence: "weekly"
+commits_90d: 48
+size_kb: 18342
 archived: false
 flags: ["unverified"]
 risk_notes: "GitHub APIでライセンスを確認できていません。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-13"
 first_seen: "2026-11-13"
 sources: ["https://x.com/ruyi3699/status/2118639527069696057"]
-fetched_at: "2026-11-16T21:45:12Z"
-last_release: "v3.0.15"
-last_release_at: "2026-10-28"
+fetched_at: "2026-11-23T21:40:56Z"
+last_release: "v3.0.16"
+last_release_at: "2026-11-20"
 ---
 
 # Typefree

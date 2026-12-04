@@ -4,14 +4,14 @@ genre: "coding-agent"
 url: "https://github.com/soumatheusgomes/editonny"
 repo: "soumatheusgomes/editonny"
 license: "MIT"
-stars: 832
+stars: 840
 language: "Python"
 created: "2026-10-19"
 updated: "2026-10-21"
-forks: 100
+forks: 102
 open_issues: 12
-commits_30d: 22
-commit_cadence: "daily"
+commits_30d: 0
+commit_cadence: "monthly"
 commits_90d: 27
 size_kb: 486028
 archived: false
@@ -21,7 +21,9 @@ added: "2026-11-23"
 first_seen: "2026-11-23"
 risk_notes: ""
 sources: ["https://x.com/AIExplorerTim/status/2119263644177588604"]
-fetched_at: "2026-11-18T08:17:37.453892+00:00"
+fetched_at: "2026-11-23T21:43:44Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # editonny

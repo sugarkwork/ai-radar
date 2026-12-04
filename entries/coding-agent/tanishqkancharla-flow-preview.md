@@ -8,20 +8,20 @@ risk_notes: "README記載の要件はNode.js 24以降、npm、および生成さ
 stars: 37
 forks: 3
 open_issues: 0
-size_kb: 133
+size_kb: 136
 language: "TypeScript"
 created: "2026-10-23"
-updated: "2026-11-06"
+updated: "2026-11-17"
 archived: false
 license: "Apache-2.0"
-commits_30d: 13
-commits_90d: 13
+commits_30d: 12
+commits_90d: 14
 commit_cadence: "weekly"
 type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/sumika45379/status/2116870373019103693"]
-fetched_at: "2026-11-16T21:47:49Z"
+fetched_at: "2026-11-23T21:44:06Z"
 last_release: ""
 last_release_at: ""
 ---

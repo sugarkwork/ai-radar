@@ -5,23 +5,25 @@ url: "https://github.com/atilaahmettaner/tradingview-mcp"
 flags: ["unverified"]
 risk_notes: "READMEによると市場データは遅延・不正確・不完全な場合があり、出力は投資助言ではない。READMEの作者による機能説明であり、独立した実測結果としては扱っていない。"
 repo: "atilaahmettaner/tradingview-mcp"
-stars: 5301
-forks: 1031
-open_issues: 8
-size_kb: 15852
+stars: 5330
+forks: 1040
+open_issues: 7
+size_kb: 15854
 language: "Python"
 created: "2025-08-08"
-updated: "2026-11-15"
+updated: "2026-11-20"
 archived: false
 license: "MIT"
-commits_30d: 17
-commits_90d: 51
+commits_30d: 11
+commits_90d: 50
 commit_cadence: "weekly"
 type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/bkdgiffug/status/2119094022077591620"]
-fetched_at: "2026-11-16T21:13:10.443960+00:00"
+fetched_at: "2026-11-23T21:49:42Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # TradingView MCP

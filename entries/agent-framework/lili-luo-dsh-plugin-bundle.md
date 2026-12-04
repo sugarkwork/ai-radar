@@ -4,16 +4,16 @@ genre: "agent-framework"
 url: "https://github.com/lili-luo/dsh-plugin-bundle"
 repo: "lili-luo/dsh-plugin-bundle"
 license: "MIT"
-stars: 341
+stars: 351
 language: "JavaScript"
 created: "2026-11-06"
-updated: "2026-11-13"
-forks: 35
+updated: "2026-11-20"
+forks: 37
 open_issues: 1
-commits_30d: 16
+commits_30d: 17
 commit_cadence: "weekly"
-commits_90d: 16
-size_kb: 713
+commits_90d: 17
+size_kb: 751
 archived: false
 flags: ["unverified"]
 risk_notes: "READMEは封号が発生しているとし、特に活動・贈与系プランで多いと述べている。付費プランも安全とは確認されておらず、利用にはアカウント停止リスクがある。コンテキスト解锁スクリプトはローカルのagyバイナリを書き換える。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/mingzi206/status/2119313690659057933"]
-fetched_at: "2026-11-19T01:16:32.300057+00:00"
+fetched_at: "2026-11-23T21:33:53Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # dsh-plugin-bundle

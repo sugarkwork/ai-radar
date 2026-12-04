@@ -4,11 +4,11 @@ name: "Framelink MCP for Figma"
 genre: "mcp-server"
 url: "https://github.com/GLips/Figma-Context-MCP"
 license: "MIT"
-stars: 16217
+stars: 16290
 language: "TypeScript"
 created: "2025-02-13"
 updated: "2026-11-15"
-forks: 1288
+forks: 1299
 open_issues: 30
 commits_30d: 0
 commit_cadence: "stale"
@@ -23,7 +23,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/thegreatest_sv/status/2114739076796428729"]
-fetched_at: "2026-11-16T21:54:16Z"
+fetched_at: "2026-11-23T21:50:16Z"
 ---
 
 # Framelink MCP for Figmaでデザイン情報をAIエージェントに渡す

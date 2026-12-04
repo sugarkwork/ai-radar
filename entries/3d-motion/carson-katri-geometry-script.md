@@ -6,12 +6,12 @@ url: "https://github.com/carson-katri/geometry-script"
 license: "GPL-3.0"
 language: "Python"
 flags: ["unverified"]
-stars: 388
+stars: 390
 forks: 33
 open_issues: 33
 size_kb: 22244
 created: "2022-11-13"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 commits_30d: 0
 commits_90d: 6
@@ -21,7 +21,7 @@ added: "2026-11-10"
 first_seen: "2026-11-10"
 risk_notes: ""
 sources: ["https://x.com/Y0urDumble/status/2115534594854551771"]
-fetched_at: "2026-11-16T21:32:25Z"
+fetched_at: "2026-11-23T21:26:29Z"
 last_release: ""
 last_release_at: ""
 ---

@@ -3,13 +3,13 @@ name: "CrewAI"
 genre: "agent-framework"
 url: "https://github.com/crewAIInc/crewAI"
 repo: "crewAIInc/crewAI"
-stars: 60992
-forks: 9209
-open_issues: 1261
-size_kb: 307915
+stars: 61205
+forks: 9258
+open_issues: 1255
+size_kb: 309584
 language: "Python"
 created: "2023-10-27"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/thegreatest_sv/status/2118325722850697573"]
-fetched_at: "2026-11-16T21:37:18Z"
-last_release: "1.15.41"
-last_release_at: "2026-11-12"
+fetched_at: "2026-11-23T21:31:51Z"
+last_release: "1.15.44"
+last_release_at: "2026-11-19"
 ---
 
 # CrewAI

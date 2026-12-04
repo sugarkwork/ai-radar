@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/blader/humanizer"
 repo: "blader/humanizer"
 license: "MIT"
-stars: 70372
+stars: 72716
 language: "Python"
 created: "2026-01-18"
-updated: "2026-11-10"
-forks: 5526
-open_issues: 5
-commits_30d: 20
+updated: "2026-11-19"
+forks: 5701
+open_issues: 6
+commits_30d: 26
 commit_cadence: "daily"
-commits_90d: 68
-size_kb: 351
+commits_90d: 71
+size_kb: 276
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 依存関係。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/suraj_sharma14/status/2122585528906518837"]
-fetched_at: "2026-11-18T00:42:02.087265+00:00"
+fetched_at: "2026-11-23T21:38:12Z"
+last_release: "v4.0.0"
+last_release_at: "2026-11-10"
 ---
 
 # Humanizer

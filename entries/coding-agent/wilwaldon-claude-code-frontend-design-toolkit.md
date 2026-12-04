@@ -4,11 +4,11 @@ name: "Claude Code Frontend Design Toolkit"
 genre: "coding-agent"
 url: "https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit"
 license: "unknown"
-stars: 1312
+stars: 1386
 language: "unknown"
 created: "2026-02-25"
 updated: "2026-04-11"
-forks: 144
+forks: 154
 open_issues: 3
 commits_30d: 0
 commit_cadence: "stale"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/thegreatest_sv/status/2117998992126591399"]
-fetched_at: "2026-11-16T21:48:15Z"
+fetched_at: "2026-11-23T21:44:38Z"
 last_release: ""
 last_release_at: ""
 ---

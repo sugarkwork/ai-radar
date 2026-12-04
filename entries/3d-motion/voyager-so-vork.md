@@ -6,22 +6,24 @@ repo: "voyager-so/vork"
 license: "unknown"
 flags: ["unverified"]
 risk_notes: "READMEは「source-available」「research preview期間中は無料」と説明していますが、ライセンスの種類は確認できません。README記載の速度比較は作者による報告で、独立実測ではありません。 GitHub APIでライセンスを確認できていません。"
-stars: 1611
-forks: 134
-open_issues: 5
-size_kb: 28448
+stars: 1703
+forks: 147
+open_issues: 6
+size_kb: 28734
 language: "Rust"
 created: "2026-11-05"
-updated: "2026-11-17"
+updated: "2026-11-18"
 archived: false
-commits_30d: 14
-commits_90d: 14
+commits_30d: 15
+commits_90d: 15
 commit_cadence: "weekly"
 type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/RoundtableSpace/status/2119207016069738968"]
-fetched_at: "2026-11-17T11:11:43.832261+00:00"
+fetched_at: "2026-11-23T21:29:48Z"
+last_release: "v0.6.1"
+last_release_at: "2026-11-18"
 ---
 
 # vork

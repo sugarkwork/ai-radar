@@ -5,26 +5,26 @@ genre: "eval"
 url: "https://github.com/promptfoo/promptfoo"
 author: "Promptfoo (OpenAI)"
 license: "MIT"
-stars: 27327
+stars: 27591
 language: "TypeScript"
 created: "2023-04-28"
-updated: "2026-11-16"
-forks: 2784
-open_issues: 966
+updated: "2026-11-23"
+forks: 2826
+open_issues: 1027
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 819766
+size_kb: 835574
 archived: false
-last_release: "0.125.1"
-last_release_at: "2026-10-25"
+last_release: "code-scan-action-0.2.3"
+last_release_at: "2026-11-18"
 flags: ["unverified"]
 risk_notes: "有効性の数値（README の「10M+ users」等）はベンダー自己申告で、独立検証や本環境での再現はしていない。導入・eval・redteam の実行も未実施。Community の red teaming は月10k probes 上限で、SonarQube 出力・チーム共有・カスタムプラグイン・RBAC/SSO・監視は Enterprise 限定（公開価格なし、Custom 見積り）。LLM 採点の assertion は確率的で、しきい値・grader・--repeat の調整が必要。red team の検出結果は誤検知を含む前提で人間が triage する必要がある。README は OpenAI 傘下であることを明記しており、今後のライセンスや提供形態の変更リスクは残る。redteam は有害出力を誘発しうるため、管理下のアプリ以外には使わない。"
 type: "repo"
 added: "2026-11-09"
 first_seen: "2026-11-09"
 sources: ["https://x.com/wquguru/status/2113181135522214168"]
-fetched_at: "2026-11-16T21:49:41Z"
+fetched_at: "2026-11-23T21:45:37Z"
 ---
 
 # promptfoo — プロンプト評価とレッドチーミングを CI に載せる OSS CLI

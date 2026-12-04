@@ -6,15 +6,15 @@ url: "https://github.com/nv-tlabs/kimodo"
 author: "NVIDIA / nv-tlabs"
 repo: "nv-tlabs/kimodo"
 license: "Apache-2.0"
-stars: 4241
-forks: 473
-open_issues: 22
+stars: 4351
+forks: 479
+open_issues: 23
 language: "Python"
 created: "2026-03-16"
 updated: "2026-10-15"
 added: "2026-11-09"
 first_seen: "2026-11-09"
-fetched_at: "2026-11-16T21:34:22Z"
+fetched_at: "2026-11-23T21:28:27Z"
 commits_30d: 0
 commits_90d: 20
 commit_cadence: "monthly"

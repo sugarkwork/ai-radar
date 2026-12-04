@@ -4,16 +4,16 @@ genre: "eval"
 url: "https://github.com/microsoft/PyRIT"
 repo: "microsoft/PyRIT"
 license: "MIT"
-stars: 4888
+stars: 5038
 language: "Python"
 created: "2023-12-12"
-updated: "2026-11-16"
-forks: 1072
-open_issues: 297
+updated: "2026-11-23"
+forks: 1117
+open_issues: 325
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 528187
+size_kb: 532921
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-13"
 first_seen: "2026-11-13"
 sources: ["https://x.com/mingzi206/status/2118628554883883348"]
-fetched_at: "2026-11-16T21:49:31Z"
-last_release: "v1.2.0"
-last_release_at: "2026-11-13"
+fetched_at: "2026-11-23T21:45:28Z"
+last_release: "v1.2.1"
+last_release_at: "2026-11-18"
 ---
 
 # PyRIT (Python Risk Identification Tool for generative AI)

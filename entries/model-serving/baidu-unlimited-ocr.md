@@ -4,14 +4,14 @@ genre: "model-serving"
 url: "https://github.com/baidu/Unlimited-OCR"
 repo: "baidu/Unlimited-OCR"
 license: "MIT"
-stars: 31316
+stars: 32524
 language: "Python"
 created: "2026-06-18"
 updated: "2026-11-16"
-forks: 3358
-open_issues: 96
-commits_30d: 20
-commit_cadence: "daily"
+forks: 3505
+open_issues: 98
+commits_30d: 19
+commit_cadence: "weekly"
 commits_90d: 21
 size_kb: 80188
 archived: false
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ruyi3699/status/2119301390564819406"]
-fetched_at: "2026-11-18T21:26:10.330128+00:00"
+fetched_at: "2026-11-23T21:51:44Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Unlimited OCR 2

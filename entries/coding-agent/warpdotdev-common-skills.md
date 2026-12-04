@@ -4,15 +4,15 @@ name: "Common Skills"
 genre: "coding-agent"
 url: "https://github.com/warpdotdev/common-skills"
 license: "MIT"
-stars: 705
+stars: 726
 language: "Python"
 created: "2026-04-30"
 updated: "2026-11-11"
-forks: 51
+forks: 52
 open_issues: 49
-commits_30d: 2
+commits_30d: 0
 commit_cadence: "monthly"
-commits_90d: 15
+commits_90d: 13
 size_kb: 1024
 archived: false
 flags: ["unverified"]
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/sumika45379/status/2115643537048154583"]
-fetched_at: "2026-11-16T21:48:12Z"
+fetched_at: "2026-11-23T21:44:34Z"
 last_release: ""
 last_release_at: ""
 ---

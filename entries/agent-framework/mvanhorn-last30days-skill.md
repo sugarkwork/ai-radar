@@ -7,12 +7,12 @@ language: "Python"
 archived: false
 flags: ["unverified"]
 risk_notes: "READMEは現行のコマンドやセットアップ動作の正本を別ファイルのSKILL.mdとして案内していますが、その内容は今回の資料に含まれていません。READMEに記載された追加ソースや効果の範囲は独立確認していません。"
-stars: 69049
-forks: 6145
-open_issues: 21
-size_kb: 58496
+stars: 73379
+forks: 6477
+open_issues: 25
+size_kb: 57621
 created: "2026-01-23"
-updated: "2026-11-17"
+updated: "2026-11-23"
 license: "MIT"
 commits_30d: 100
 commits_90d: 100
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/suraj_sharma14/status/2122585528906518837"]
-fetched_at: "2026-11-18T00:41:25.925263+00:00"
+fetched_at: "2026-11-23T21:34:30Z"
+last_release: "v4.6.0"
+last_release_at: "2026-11-22"
 ---
 
 # last30days-skill

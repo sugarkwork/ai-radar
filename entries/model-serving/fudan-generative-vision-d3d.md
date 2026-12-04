@@ -4,7 +4,7 @@ genre: "model-serving"
 url: "https://github.com/fudan-generative-vision/D3D"
 repo: "fudan-generative-vision/D3D"
 license: "MIT"
-stars: 24
+stars: 29
 language: "Python"
 created: "2026-11-01"
 updated: "2026-11-08"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ai_hakase_/status/2119264905119285734"]
-fetched_at: "2026-11-18T10:11:10.364344+00:00"
+fetched_at: "2026-11-23T21:52:20Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding

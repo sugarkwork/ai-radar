@@ -6,14 +6,14 @@ repo: "spring-ai-community/spring-ai-typesafe"
 stars: 66
 forks: 19
 open_issues: 0
-size_kb: 1931
+size_kb: 1968
 language: "Java"
 created: "2026-09-20"
-updated: "2026-11-15"
+updated: "2026-11-20"
 archived: false
 license: "Apache-2.0"
-commits_30d: 1
-commits_90d: 31
+commits_30d: 2
+commits_90d: 32
 commit_cadence: "monthly"
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/GitTrend0x/status/2120147118237114757"]
-fetched_at: "2026-11-16T21:41:05Z"
+fetched_at: "2026-11-23T21:36:20Z"
 last_release: "v0.4.0"
 last_release_at: "2026-10-03"
 ---

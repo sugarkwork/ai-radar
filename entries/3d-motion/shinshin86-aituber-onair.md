@@ -15,18 +15,18 @@ repo: "shinshin86/aituber-onair"
 license: "MIT"
 language: "TypeScript"
 created: "2025-03-15"
-updated: "2026-11-16"
-stars: 335
-forks: 34
-open_issues: 2
-commits_30d: 88
+updated: "2026-11-23"
+stars: 359
+forks: 36
+open_issues: 5
+commits_30d: 81
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 94567
+size_kb: 94977
 archived: false
-fetched_at: "2026-11-16T21:34:56Z"
-last_release: "@aituber-onair/core@0.26.30"
-last_release_at: "2026-11-14"
+fetched_at: "2026-11-23T21:29:09Z"
+last_release: "@aituber-onair/comment-intelligence@0.0.9"
+last_release_at: "2026-11-19"
 ---
 
 # shinshin86/aituber-onair

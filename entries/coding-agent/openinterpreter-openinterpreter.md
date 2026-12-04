@@ -3,16 +3,16 @@ name: "Open Interpreter"
 genre: "coding-agent"
 url: "https://github.com/openinterpreter/openinterpreter"
 repo: "openinterpreter/openinterpreter"
-stars: 68895
-forks: 5950
-open_issues: 36
-size_kb: 306302
+stars: 68955
+forks: 5945
+open_issues: 37
+size_kb: 309550
 language: "Rust"
 created: "2023-07-14"
-updated: "2026-11-15"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
-commits_30d: 20
+commits_30d: 33
 commits_90d: 100
 commit_cadence: "daily"
 flags: ["unverified"]
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/thegreatest_sv/status/2118325722850697573"]
-fetched_at: "2026-11-16T21:46:48Z"
+fetched_at: "2026-11-23T21:42:40Z"
 last_release: "rust-v0.0.61"
 last_release_at: "2026-11-11"
 ---

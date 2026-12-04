@@ -4,11 +4,11 @@ genre: "coding-agent"
 url: "https://github.com/199-biotechnologies/motion-dev-animations-skill"
 repo: "199-biotechnologies/motion-dev-animations-skill"
 license: "MIT"
-stars: 233
+stars: 242
 language: "TypeScript"
 created: "2025-11-07"
 updated: "2026-03-30"
-forks: 36
+forks: 37
 open_issues: 0
 commits_30d: 0
 commit_cadence: "stale"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-12"
 first_seen: "2026-11-12"
 sources: ["https://x.com/PromptLabCN/status/2120750742785171596"]
-fetched_at: "2026-11-16T21:42:03Z"
+fetched_at: "2026-11-23T21:37:20Z"
 last_release: ""
 last_release_at: ""
 ---

@@ -4,11 +4,11 @@ genre: "other"
 url: "https://github.com/0xHadyy/isl-python"
 repo: "0xHadyy/isl-python"
 license: "unknown"
-stars: 480
+stars: 479
 language: "Jupyter Notebook"
 created: "2025-05-12"
 updated: "2026-02-14"
-forks: 44
+forks: 43
 open_issues: 0
 commits_30d: 0
 commit_cadence: "stale"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/bkdgiffug/status/2119219850702946554"]
-fetched_at: "2026-11-17T15:11:58.603994+00:00"
+fetched_at: "2026-11-23T21:54:30Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Introduction to Statistical Learning with Python — Study Journey

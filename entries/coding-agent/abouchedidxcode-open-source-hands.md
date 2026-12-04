@@ -4,7 +4,7 @@ genre: "coding-agent"
 url: "https://github.com/abouchedidxcode/open-source-hands"
 repo: "abouchedidxcode/open-source-hands"
 license: "MIT"
-stars: 216
+stars: 222
 language: "TypeScript"
 created: "2026-11-03"
 updated: "2026-11-03"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/tokufxug/status/2118212439187804520"]
-fetched_at: "2026-11-16T21:42:15Z"
+fetched_at: "2026-11-23T21:37:32Z"
 last_release: ""
 last_release_at: ""
 ---

@@ -4,16 +4,16 @@ genre: "model-serving"
 url: "https://github.com/zml/zml"
 repo: "zml/zml"
 license: "Apache-2.0"
-stars: 4261
+stars: 4325
 language: "Zig"
 created: "2024-09-17"
-updated: "2026-11-18"
-forks: 209
-open_issues: 59
-commits_30d: 99
+updated: "2026-11-23"
+forks: 214
+open_issues: 61
+commits_30d: 84
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 82330
+size_kb: 81529
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 有効性。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ai_hakase_/status/2119310454266741105"]
-fetched_at: "2026-11-19T00:21:30.807863+00:00"
+fetched_at: "2026-11-23T21:54:23Z"
+last_release: "zml-smi-v0.3.0"
+last_release_at: "2026-04-22"
 ---
 
 # ZML

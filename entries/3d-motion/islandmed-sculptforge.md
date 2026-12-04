@@ -6,24 +6,24 @@ url: https://github.com/islandmed/SculptForge
 license: GPL-3.0
 language: C++
 created: 2026-10-21
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: 2026-11-04
 first_seen: 2026-11-04
 sources:
   - https://x.com/Ryrenz/status/2117558671286616452
 flags: []
 risk_notes: ""
-stars: 718
-forks: 89
-open_issues: 26
+stars: 770
+forks: 95
+open_issues: 17
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 233975
+size_kb: 247141
 archived: false
-fetched_at: "2026-11-16T21:33:24Z"
-last_release: "v0.13.3"
-last_release_at: "2026-11-15"
+fetched_at: "2026-11-23T21:27:27Z"
+last_release: "v0.13.12"
+last_release_at: "2026-11-23"
 ---
 
 # SculptForge

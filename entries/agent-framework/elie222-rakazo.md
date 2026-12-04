@@ -4,16 +4,16 @@ genre: "agent-framework"
 url: "https://github.com/elie222/rakazo"
 repo: "elie222/rakazo"
 license: "Apache-2.0"
-stars: 8832
+stars: 9598
 language: "TypeScript"
 created: "2026-08-13"
-updated: "2026-11-16"
-forks: 1584
-open_issues: 231
+updated: "2026-11-23"
+forks: 1726
+open_issues: 332
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 190006
+size_kb: 219729
 archived: false
 flags: ["unverified"]
 risk_notes: "本番運用でHTTPSを前段に置くこと、サンドボックスプロバイダーに応じた設定、開発時のNode.js・pnpm・Docker・Postgres等の条件がある。料金や未記載のプロバイダー条件はREADMEだけでは確認できない。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/NFT_Chen/status/2118825518024040589"]
-fetched_at: "2026-11-16T21:37:40Z"
-last_release: "v0.12.0"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:32:16Z"
+last_release: "v0.15.0"
+last_release_at: "2026-11-23"
 ---
 
 # Rakazo

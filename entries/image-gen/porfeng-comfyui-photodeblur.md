@@ -3,7 +3,7 @@ name: "ComfyUI-PhotoDeblur"
 genre: "image-gen"
 url: "https://github.com/porfeng/ComfyUI-PhotoDeblur"
 repo: "porfeng/ComfyUI-PhotoDeblur"
-stars: 93
+stars: 94
 forks: 5
 open_issues: 0
 size_kb: 3099
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/wildmindai/status/2119174858881785942"]
-fetched_at: "2026-11-17T08:23:58.897740+00:00"
+fetched_at: "2026-11-23T21:48:22Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # ComfyUI-PhotoDeblur

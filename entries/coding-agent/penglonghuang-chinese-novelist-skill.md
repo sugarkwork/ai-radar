@@ -4,15 +4,15 @@ genre: "coding-agent"
 url: "https://github.com/PenglongHuang/chinese-novelist-skill"
 repo: "PenglongHuang/chinese-novelist-skill"
 license: "MIT"
-stars: 4959
+stars: 5510
 language: "JavaScript"
 created: "2026-01-25"
 updated: "2026-11-15"
-forks: 682
-open_issues: 15
-commits_30d: 25
-commit_cadence: "daily"
-commits_90d: 34
+forks: 767
+open_issues: 16
+commits_30d: 16
+commit_cadence: "weekly"
+commits_90d: 30
 size_kb: 1113
 archived: false
 flags: ["unverified"]
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/0xGky/status/2120065171347640759"]
-fetched_at: "2026-11-16T21:46:56Z"
+fetched_at: "2026-11-23T21:42:49Z"
 last_release: "v2.3.2"
 last_release_at: "2026-10-29"
 ---

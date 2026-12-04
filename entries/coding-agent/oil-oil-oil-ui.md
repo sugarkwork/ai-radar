@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/oil-oil/oil-ui"
 repo: "oil-oil/oil-ui"
 license: "MIT"
-stars: 3452
+stars: 3925
 language: "Python"
 created: "2026-09-30"
-updated: "2026-11-16"
-forks: 198
+updated: "2026-11-23"
+forks: 230
 open_issues: 3
-commits_30d: 44
+commits_30d: 43
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 3541
+size_kb: 3901
 archived: false
 flags: ["unverified"]
 risk_notes: "README記載の機能説明は作者による説明で、効果は独立検証されていない。Proの価格として一括払い9.99ドルと記載があるが、現在の価格・購入条件は未確認。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/kangyou82/status/2119987833721278770"]
-fetched_at: "2026-11-16T21:46:43Z"
-last_release: "v0.33.5"
-last_release_at: "2026-11-15"
+fetched_at: "2026-11-23T21:42:34Z"
+last_release: "v0.34.9"
+last_release_at: "2026-11-23"
 ---
 
 # Oil UI

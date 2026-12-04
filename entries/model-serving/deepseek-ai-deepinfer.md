@@ -4,16 +4,16 @@ name: "DeepInfer"
 genre: "model-serving"
 url: "https://github.com/deepseek-ai/DeepInfer"
 license: "Apache-2.0"
-stars: 26112
+stars: 26342
 language: "Python"
 created: "2026-10-16"
-updated: "2026-11-03"
-forks: 3211
-open_issues: 251
-commits_30d: 6
-commit_cadence: "weekly"
+updated: "2026-11-19"
+forks: 3251
+open_issues: 265
+commits_30d: 2
+commit_cadence: "monthly"
 commits_90d: 6
-size_kb: 3212
+size_kb: 3567
 archived: false
 flags: ["unverified"]
 risk_notes: "公開版はオフライン推論用。起動と公表性能の再現は未確認。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/bernvadell/status/2112534880819290613"]
-fetched_at: "2026-11-16T21:55:58Z"
+fetched_at: "2026-11-23T21:52:01Z"
 last_release: ""
 last_release_at: ""
 ---

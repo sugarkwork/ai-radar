@@ -15,18 +15,18 @@ repo: "meta/astryx"
 license: "MIT"
 language: "TypeScript"
 created: "2026-01-09"
-updated: "2026-11-16"
-stars: 29520
-forks: 2304
-open_issues: 804
+updated: "2026-11-23"
+stars: 32542
+forks: 2556
+open_issues: 810
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 1384843
+size_kb: 1383075
 archived: false
-fetched_at: "2026-11-16T21:45:47Z"
-last_release: "v0.7.16"
-last_release_at: "2026-11-14"
+fetched_at: "2026-11-23T21:41:33Z"
+last_release: "v0.7.17"
+last_release_at: "2026-11-20"
 ---
 
 # meta/astryx

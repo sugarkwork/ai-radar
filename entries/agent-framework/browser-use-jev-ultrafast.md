@@ -3,9 +3,9 @@ repo: "browser-use/jev-ultrafast"
 name: "Jev Ultrafast"
 genre: "agent-framework"
 url: "https://github.com/browser-use/jev-ultrafast"
-stars: 24546
-forks: 1888
-open_issues: 214
+stars: 24716
+forks: 1896
+open_issues: 210
 size_kb: 4504
 language: "Python"
 created: "2026-09-16"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/thegreatest_sv/status/2115779290033803462"]
-fetched_at: "2026-11-16T21:36:54Z"
+fetched_at: "2026-11-23T21:31:22Z"
 last_release: ""
 last_release_at: ""
 ---

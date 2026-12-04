@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/deusyu/translate-book"
 repo: "deusyu/translate-book"
 license: "MIT"
-stars: 2425
+stars: 2461
 language: "Python"
 created: "2026-03-15"
-updated: "2026-11-07"
-forks: 279
-open_issues: 2
-commits_30d: 8
+updated: "2026-11-23"
+forks: 284
+open_issues: 4
+commits_30d: 16
 commit_cadence: "weekly"
-commits_90d: 16
-size_kb: 11578
+commits_90d: 24
+size_kb: 12006
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/bkdgiffug/status/2118920628938088657"]
-fetched_at: "2026-11-16T21:43:49Z"
+fetched_at: "2026-11-23T21:39:12Z"
 last_release: ""
 last_release_at: ""
 ---

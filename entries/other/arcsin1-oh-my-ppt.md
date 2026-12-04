@@ -4,15 +4,15 @@ genre: "other"
 url: "https://github.com/arcsin1/oh-my-ppt"
 repo: "arcsin1/oh-my-ppt"
 license: "Apache-2.0"
-stars: 2531
+stars: 2695
 language: "TypeScript"
 created: "2026-04-24"
 updated: "2026-11-16"
-forks: 247
-open_issues: 10
-commits_30d: 13
+forks: 261
+open_issues: 11
+commits_30d: 5
 commit_cadence: "weekly"
-commits_90d: 30
+commits_90d: 29
 size_kb: 81196
 archived: false
 flags: ["unverified"]
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/bkdgiffug/status/2118826257442042003"]
-fetched_at: "2026-11-16T21:58:47Z"
+fetched_at: "2026-11-23T21:55:37Z"
 last_release: "v2.11.0"
 last_release_at: "2026-11-16"
 ---

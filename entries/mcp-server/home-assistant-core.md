@@ -3,13 +3,13 @@ repo: "home-assistant/core"
 name: "Home Assistant Core"
 genre: "mcp-server"
 url: "https://github.com/home-assistant/core"
-stars: 92295
-forks: 39346
-open_issues: 3920
-size_kb: 943535
+stars: 92467
+forks: 39345
+open_issues: 3985
+size_kb: 949438
 language: "Python"
 created: "2013-09-17"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/thegreatest_sv/status/2117960732184633699"]
-fetched_at: "2026-11-16T21:54:27Z"
-last_release: "2026.11.2"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:50:24Z"
+last_release: "2026.11.3"
+last_release_at: "2026-11-23"
 ---
 
 # Home Assistant Core — MCP で家庭内機器を AI クライアントにつなぐ

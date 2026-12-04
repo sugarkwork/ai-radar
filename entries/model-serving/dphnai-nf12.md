@@ -4,12 +4,12 @@ genre: "model-serving"
 url: "https://github.com/dphnAI/nf12"
 repo: "dphnAI/nf12"
 license: "Apache-2.0"
-stars: 32
+stars: 34
 language: "Python"
 created: "2026-11-06"
 updated: "2026-11-14"
 forks: 3
-open_issues: 3
+open_issues: 4
 commits_30d: 12
 commit_cadence: "weekly"
 commits_90d: 12
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/NFT_Chen/status/2118977906474983767"]
-fetched_at: "2026-11-16T21:56:00Z"
+fetched_at: "2026-11-23T21:52:03Z"
 last_release: "v1.1.0"
 last_release_at: "2026-11-11"
 ---

@@ -5,7 +5,7 @@ url: "https://github.com/A-cat-with-carrots/OnlyShot"
 repo: "A-cat-with-carrots/OnlyShot"
 flags: ["unverified"]
 risk_notes: "README記載の积分・費用は作者による2026-05時点の実測報告であり、独立実測ではない。"
-stars: 416
+stars: 426
 forks: 45
 open_issues: 0
 size_kb: 387
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-12"
 first_seen: "2026-11-12"
 sources: ["https://x.com/AIExplorerTim/status/2118530314645672201"]
-fetched_at: "2026-11-16T21:42:09Z"
+fetched_at: "2026-11-23T21:37:25Z"
 last_release: "v0.7.0"
 last_release_at: "2026-11-09"
 ---

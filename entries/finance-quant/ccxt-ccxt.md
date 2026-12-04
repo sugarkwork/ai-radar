@@ -4,25 +4,25 @@ name: "CCXT"
 genre: finance-quant
 url: "https://github.com/ccxt/ccxt"
 license: "MIT"
-stars: 44895
+stars: 44974
 language: "Python"
 created: "2017-05-14"
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: "2026-11-03"
 first_seen: "2026-11-03"
 sources: []
 flags: []
 risk_notes: ""
-forks: 8985
-open_issues: 740
+forks: 8996
+open_issues: 771
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 8964428
+size_kb: 9023639
 archived: false
-fetched_at: "2026-11-16T21:50:01Z"
-last_release: "v4.5.92"
-last_release_at: "2026-11-04"
+fetched_at: "2026-11-23T21:46:04Z"
+last_release: "v4.5.94"
+last_release_at: "2026-11-23"
 ---
 
 # CCXT

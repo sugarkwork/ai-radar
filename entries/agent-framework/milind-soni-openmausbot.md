@@ -15,18 +15,18 @@ repo: "milind-soni/OpenMausBot"
 license: "Apache-2.0"
 language: "TypeScript"
 created: "2026-08-11"
-updated: "2026-11-16"
-stars: 24166
-forks: 3352
-open_issues: 1149
+updated: "2026-11-23"
+stars: 27158
+forks: 3869
+open_issues: 1326
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 578089
+size_kb: 627555
 archived: false
-fetched_at: "2026-11-16T21:39:20Z"
-last_release: "v0.1.165"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:34:21Z"
+last_release: "v0.1.177"
+last_release_at: "2026-11-22"
 ---
 
 # milind-soni/OpenMausBot

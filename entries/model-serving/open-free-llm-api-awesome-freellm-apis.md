@@ -15,16 +15,16 @@ repo: "open-free-llm-api/awesome-freellm-apis"
 license: "MIT"
 language: "unknown"
 created: "2026-05-10"
-updated: "2026-11-16"
-stars: 5715
-forks: 896
-open_issues: 0
-commits_30d: 42
+updated: "2026-11-23"
+stars: 6001
+forks: 938
+open_issues: 4
+commits_30d: 35
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 603
+size_kb: 621
 archived: false
-fetched_at: "2026-11-16T21:57:20Z"
+fetched_at: "2026-11-23T21:53:42Z"
 last_release: ""
 last_release_at: ""
 ---

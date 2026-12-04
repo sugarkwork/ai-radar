@@ -4,7 +4,7 @@ genre: "finance-quant"
 url: "https://github.com/KaustubhPatange/polymarket-trade-engine"
 repo: "KaustubhPatange/polymarket-trade-engine"
 license: "MIT"
-stars: 323
+stars: 324
 language: "TypeScript"
 created: "2026-04-04"
 updated: "2026-06-08"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/thegreatest_sv/status/2116886377698578543"]
-fetched_at: "2026-11-16T21:50:34Z"
+fetched_at: "2026-11-23T21:46:31Z"
 last_release: ""
 last_release_at: ""
 ---

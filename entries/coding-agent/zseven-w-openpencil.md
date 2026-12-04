@@ -15,16 +15,16 @@ repo: "ZSeven-W/openpencil"
 license: "MIT"
 language: "Rust"
 created: "2026-02-17"
-updated: "2026-11-16"
-stars: 7254
+updated: "2026-11-23"
+stars: 7337
 forks: 637
-open_issues: 34
+open_issues: 21
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 493772
+size_kb: 498024
 archived: false
-fetched_at: "2026-11-16T21:48:45Z"
+fetched_at: "2026-11-23T21:45:06Z"
 last_release: ""
 last_release_at: ""
 ---

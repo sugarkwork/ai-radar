@@ -4,16 +4,16 @@ genre: "model-serving"
 url: "https://github.com/mw00/project-maya"
 repo: "mw00/project-maya"
 license: "MIT"
-stars: 3028
+stars: 3276
 language: "C++"
 created: "2026-10-06"
-updated: "2026-11-18"
-forks: 422
-open_issues: 181
+updated: "2026-11-23"
+forks: 465
+open_issues: 271
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 46546
+size_kb: 51787
 archived: false
 flags: ["unverified"]
 risk_notes: "速度・品質の数値はREADME記載のユーザー報告・プロジェクト側の測定値で、独立した再測定は確認していません。commits_30d と commits_90d は各API取得が100件で、提示値は取得上限に達しています。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/dextune/status/2119305676069671413"]
-fetched_at: "2026-11-18T22:13:13.450193+00:00"
+fetched_at: "2026-11-23T21:53:23Z"
+last_release: "v1.1.75"
+last_release_at: "2026-11-23"
 ---
 
 # Project Maya

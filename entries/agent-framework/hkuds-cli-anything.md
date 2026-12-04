@@ -4,10 +4,10 @@ name: CLI-Anything
 genre: agent-framework
 url: https://github.com/HKUDS/CLI-Anything
 license: Apache-2.0
-stars: 58804
+stars: 63519
 language: Python
 created: 2026-03-08
-updated: "2026-09-22"
+updated: "2026-11-20"
 added: 2026-11-05
 first_seen: 2026-10-20
 source_post: https://x.com/opensourcelab9/status/2112672719175331872
@@ -15,14 +15,14 @@ sources:
   - https://clianything.cc/
 flags: []
 risk_notes: ""
-forks: 5299
-open_issues: 245
-size_kb: 42270
+forks: 5772
+open_issues: 291
+size_kb: 42161
 archived: false
 commits_30d: 0
-commits_90d: 20
+commits_90d: 8
 commit_cadence: "monthly"
-fetched_at: "2026-11-16T21:38:29Z"
+fetched_at: "2026-11-23T21:33:15Z"
 last_release: "v0.4.0"
 last_release_at: "2026-06-25"
 ---

@@ -6,8 +6,8 @@ repo: "MiniMax-AI/mcode-stack"
 license: "MIT"
 language: "JavaScript"
 archived: false
-stars: 725
-forks: 49
+stars: 742
+forks: 50
 open_issues: 1
 size_kb: 8645
 created: "2026-10-28"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/AIExplorerTim/status/2118910064606233060"]
-fetched_at: "2026-11-16T21:46:05Z"
+fetched_at: "2026-11-23T21:41:50Z"
 last_release: ""
 last_release_at: ""
 ---

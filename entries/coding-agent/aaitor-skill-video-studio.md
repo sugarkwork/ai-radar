@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/aaitor/skill-video-studio"
 repo: "aaitor/skill-video-studio"
 license: "MIT"
-stars: 397
+stars: 407
 language: "HTML"
 created: "2026-08-26"
-updated: "2026-11-04"
+updated: "2026-11-19"
 forks: 14
-open_issues: 3
-commits_30d: 8
+open_issues: 1
+commits_30d: 12
 commit_cadence: "weekly"
-commits_90d: 27
-size_kb: 15579
+commits_90d: 31
+size_kb: 15602
 archived: false
 flags: ["unverified"]
 risk_notes: "全工程の実行にはローカルのツール環境が必要。README記載の本番要件はNode.js 22以上、FFmpeg/ffprobe、Chromiumおよび補助ツール固有のPython依存関係。ナレーションやアバターには追加サービスまたはGPU環境が必要。効果や費用は確認できない。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/Ryrenz/status/2117952254091145585"]
-fetched_at: "2026-11-16T21:42:12Z"
-last_release: "v1.0.1"
-last_release_at: "2026-11-02"
+fetched_at: "2026-11-23T21:37:27Z"
+last_release: "v1.0.2"
+last_release_at: "2026-11-19"
 ---
 
 # Video Studio Skill

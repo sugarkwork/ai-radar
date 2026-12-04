@@ -4,11 +4,11 @@ genre: "coding-agent"
 url: "https://github.com/shadcn/improve"
 repo: "shadcn/improve"
 license: "MIT"
-stars: 11998
+stars: 12152
 language: "unknown"
 created: "2026-06-10"
 updated: "2026-09-12"
-forks: 487
+forks: 493
 open_issues: 20
 commits_30d: 0
 commit_cadence: "stale"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/TiagerBao/status/2120123324273745941"]
-fetched_at: "2026-11-16T21:47:22Z"
+fetched_at: "2026-11-23T21:43:24Z"
 last_release: ""
 last_release_at: ""
 ---

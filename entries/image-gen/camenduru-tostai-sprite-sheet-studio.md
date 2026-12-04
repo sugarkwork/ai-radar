@@ -4,7 +4,7 @@ genre: "image-gen"
 url: "https://github.com/camenduru/TostAI-Sprite-Sheet-Studio"
 repo: "camenduru/TostAI-Sprite-Sheet-Studio"
 license: "unknown"
-stars: 88
+stars: 89
 language: "Python"
 created: "2026-09-26"
 updated: "2026-10-02"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/dextune/status/2119044699583635664"]
-fetched_at: "2026-11-16T21:51:46Z"
+fetched_at: "2026-11-23T21:47:45Z"
 last_release: ""
 last_release_at: ""
 ---

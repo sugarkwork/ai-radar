@@ -15,18 +15,18 @@ repo: "livliv-dev/player"
 license: "Apache-2.0"
 language: "TypeScript"
 created: "2026-11-04"
-updated: "2026-11-16"
-stars: 1571
-forks: 161
+updated: "2026-11-23"
+stars: 1621
+forks: 167
 open_issues: 3
-commits_30d: 63
-commits_90d: 63
+commits_30d: 66
+commits_90d: 66
 commit_cadence: "daily"
-size_kb: 26656
+size_kb: 32225
 archived: false
-fetched_at: "2026-11-16T21:33:44Z"
-last_release: "v0.5.1"
-last_release_at: "2026-11-15"
+fetched_at: "2026-11-23T21:27:46Z"
+last_release: "v0.6.0"
+last_release_at: "2026-11-23"
 ---
 
 # livliv-dev/player

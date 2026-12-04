@@ -4,16 +4,16 @@ genre: "agent-framework"
 url: "https://github.com/ysunyang4/Nexus"
 repo: "ysunyang4/Nexus"
 license: "AGPL-3.0"
-stars: 375
+stars: 496
 language: "TypeScript"
 created: "2026-11-13"
-updated: "2026-11-15"
-forks: 65
-open_issues: 2
-commits_30d: 10
-commit_cadence: "weekly"
-commits_90d: 10
-size_kb: 14758
+updated: "2026-11-22"
+forks: 89
+open_issues: 3
+commits_30d: 36
+commit_cadence: "daily"
+commits_90d: 36
+size_kb: 54608
 archived: false
 flags: ["low-quality", "unverified"]
 risk_notes: "READMEは「Zero Hallucination Guarantee」といった強い保証表現を含みますが、提示された資料内にその保証を裏付ける独立した根拠はありません。 READMEはサンドボックス、トークン保護、クラッシュ復旧などのセキュリティ・信頼性機能を主張していますが、この資料だけでは実装や効果を独立に確認できません。リリースページの配布物やチェックサムの有無もREADMEでは確認していません。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/shenxiankk/status/2122521103381745949"]
-fetched_at: "2026-11-18T00:37:13.372068+00:00"
+fetched_at: "2026-11-23T21:37:13Z"
+last_release: "v1.3.2"
+last_release_at: "2026-11-19"
 ---
 
 # Nexus

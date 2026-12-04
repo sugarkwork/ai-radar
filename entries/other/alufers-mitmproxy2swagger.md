@@ -7,9 +7,9 @@ license: "unknown"
 stars: 9730
 language: "HTML"
 created: "2022-05-11"
-updated: "2026-11-16"
-forks: 386
-open_issues: 20
+updated: "2026-11-23"
+forks: 384
+open_issues: 19
 commits_30d: 0
 commit_cadence: "stale"
 commits_90d: 0
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/RealMarvelX/status/2119329098929426902"]
-fetched_at: "2026-11-19T07:24:40.351485+00:00"
+fetched_at: "2026-11-23T21:55:22Z"
+last_release: "0.15.0"
+last_release_at: "2026-05-25"
 ---
 
 # mitmproxy2swagger

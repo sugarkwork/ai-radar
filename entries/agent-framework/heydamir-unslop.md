@@ -13,15 +13,15 @@ sources:
   - https://x.com/GitHub_Daily/status/2117557428384682389
 flags: []
 risk_notes: ""
-stars: 17233
-forks: 1001
-open_issues: 4
+stars: 20792
+forks: 1279
+open_issues: 16
 commits_30d: 40
 commits_90d: 40
 commit_cadence: "daily"
 size_kb: 2340
 archived: false
-fetched_at: "2026-11-16T21:38:20Z"
+fetched_at: "2026-11-23T21:33:08Z"
 last_release: ""
 last_release_at: ""
 ---

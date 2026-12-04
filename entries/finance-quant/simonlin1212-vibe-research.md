@@ -4,14 +4,14 @@ genre: "finance-quant"
 url: "https://github.com/simonlin1212/Vibe-Research"
 repo: "simonlin1212/Vibe-Research"
 license: "MIT"
-stars: 3746
+stars: 3860
 language: "TypeScript"
 created: "2026-07-05"
 updated: "2026-11-12"
-forks: 707
-open_issues: 5
-commits_30d: 26
-commit_cadence: "daily"
+forks: 723
+open_issues: 6
+commits_30d: 9
+commit_cadence: "weekly"
 commits_90d: 100
 size_kb: 24056
 archived: false
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/bkdgiffug/status/2118895966543651094"]
-fetched_at: "2026-11-16T21:50:59Z"
+fetched_at: "2026-11-23T21:46:53Z"
 last_release: "v2.2.7"
 last_release_at: "2026-11-12"
 ---

@@ -15,18 +15,18 @@ repo: "ccch1mneyyy/dsh-TUI"
 license: "MIT"
 language: "TypeScript"
 created: "2026-08-13"
-updated: "2026-11-16"
-stars: 7801
-forks: 372
-open_issues: 159
-commits_30d: 100
+updated: "2026-11-23"
+stars: 8156
+forks: 387
+open_issues: 154
+commits_30d: 63
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 53455
+size_kb: 53314
 archived: false
-fetched_at: "2026-11-16T21:37:03Z"
-last_release: "v0.20.1"
-last_release_at: "2026-11-14"
+fetched_at: "2026-11-23T21:31:33Z"
+last_release: "v0.20.2"
+last_release_at: "2026-11-19"
 ---
 
 # ccch1mneyyy/dsh-TUI

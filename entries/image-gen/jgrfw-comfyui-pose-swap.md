@@ -4,7 +4,7 @@ name: ComfyUI AICG3D PoseSwap
 genre: image-gen
 url: https://github.com/JGRFW/comfyui-aicg3d-PoseSwap
 license: MIT
-stars: 393
+stars: 427
 language: HTML
 created: 2026-10-30
 updated: "2026-11-01"
@@ -14,14 +14,14 @@ source_post: https://x.com/servasyy_ai/status/2118524399582371985
 sources: []
 flags: []
 risk_notes: "同梱の約4,300枚の参照画像（頭・ポーズ・衣装）は第三者図庫由来で、コードのMITとは別の利用条件がある。画像を含めた再配布・商用利用は不可。"
-forks: 61
+forks: 71
 open_issues: 1
 commits_30d: 7
 commits_90d: 7
 commit_cadence: "weekly"
 size_kb: 385305
 archived: false
-fetched_at: "2026-11-16T21:52:01Z"
+fetched_at: "2026-11-23T21:48:01Z"
 last_release: ""
 last_release_at: ""
 ---

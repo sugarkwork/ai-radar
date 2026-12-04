@@ -4,15 +4,15 @@ genre: "3d-motion"
 url: "https://github.com/playcanvas/supersplat"
 repo: "playcanvas/supersplat"
 license: "MIT"
-stars: 10702
+stars: 10714
 language: "TypeScript"
 created: "2023-10-19"
 updated: "2026-11-19"
-forks: 1243
-open_issues: 117
-commits_30d: 31
+forks: 1242
+open_issues: 120
+commits_30d: 28
 commit_cadence: "daily"
-commits_90d: 100
+commits_90d: 94
 size_kb: 29157
 archived: false
 flags: ["unverified"]
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/0xCarrera/status/2123762450935771202"]
-fetched_at: "2026-11-22T04:46:57.562671+00:00"
+fetched_at: "2026-11-23T21:28:38Z"
+last_release: "v3.9.2"
+last_release_at: "2026-11-19"
 ---
 
 # SuperSplat Editor

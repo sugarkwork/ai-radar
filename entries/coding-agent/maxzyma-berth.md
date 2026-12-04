@@ -6,10 +6,10 @@ repo: "maxzyma/berth"
 stars: 1
 forks: 0
 open_issues: 0
-size_kb: 2434
+size_kb: 2739
 language: "TypeScript"
 created: "2026-10-26"
-updated: "2026-11-12"
+updated: "2026-11-19"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-12"
 first_seen: "2026-11-12"
 sources: ["https://x.com/binbin_eth/status/2120710960247615505"]
-fetched_at: "2026-11-16T21:45:44Z"
-last_release: "v0.4.11"
-last_release_at: "2026-11-12"
+fetched_at: "2026-11-23T21:41:30Z"
+last_release: "v0.4.13"
+last_release_at: "2026-11-19"
 ---
 
 # Berth

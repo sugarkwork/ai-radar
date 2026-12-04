@@ -3,13 +3,13 @@ repo: "anthropics/claude-code"
 name: "Claude Code"
 genre: "coding-agent"
 url: "https://github.com/anthropics/claude-code"
-stars: 155907
-forks: 25021
-open_issues: 17045
-size_kb: 35372
+stars: 156817
+forks: 25110
+open_issues: 16093
+size_kb: 36682
 language: "TypeScript"
 created: "2025-02-22"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "unknown"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/Y0urDumble/status/2117030430507401326"]
-fetched_at: "2026-11-16T21:42:36Z"
-last_release: "v2.1.325"
-last_release_at: "2026-11-13"
+fetched_at: "2026-11-23T21:37:55Z"
+last_release: "v2.1.331"
+last_release_at: "2026-11-23"
 ---
 
 # Claude Code — CLIとMCPで使えるコーディングエージェント

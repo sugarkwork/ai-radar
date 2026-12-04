@@ -4,26 +4,26 @@ name: cryptofeed
 genre: finance-quant
 url: https://github.com/bmoscon/cryptofeed
 license: AGPL-3.0
-stars: 3036
+stars: 3044
 language: Python
 created: 2017-12-16
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: 2026-11-05
 first_seen: 2026-11-05
 source_post: https://x.com/roundtablespace/status/2118172700757889191
 sources: []
 flags: []
 risk_notes: "AGPL-3.0。改変版をネットワークサービスとして提供する場合はソース公開義務が生じる。取引所のAPI利用規約とレート制限に従うこと。"
-forks: 797
-open_issues: 3
-commits_30d: 54
-commits_90d: 90
+forks: 799
+open_issues: 4
+commits_30d: 53
+commits_90d: 95
 commit_cadence: "daily"
-size_kb: 1157155
+size_kb: 1157499
 archived: false
-fetched_at: "2026-11-16T21:49:58Z"
-last_release: "v3.0.4"
-last_release_at: "2026-11-06"
+fetched_at: "2026-11-23T21:45:58Z"
+last_release: "v3.0.5"
+last_release_at: "2026-11-18"
 ---
 
 # cryptofeed

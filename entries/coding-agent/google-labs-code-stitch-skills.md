@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/google-labs-code/stitch-skills"
 repo: "google-labs-code/stitch-skills"
 license: "Apache-2.0"
-stars: 10093
+stars: 12235
 language: "TypeScript"
 created: "2026-01-16"
-updated: "2026-08-17"
-forks: 1328
-open_issues: 21
-commits_30d: 0
-commit_cadence: "stale"
-commits_90d: 0
-size_kb: 248
+updated: "2026-11-23"
+forks: 1511
+open_issues: 24
+commits_30d: 18
+commit_cadence: "weekly"
+commits_90d: 18
+size_kb: 281
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 実行条件。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/TheArthiAI/status/2122838487741436387"]
-fetched_at: "2026-11-18T00:24:52.717005+00:00"
+fetched_at: "2026-11-23T21:39:57Z"
+last_release: "v1.0"
+last_release_at: "2026-05-18"
 ---
 
 # Stitch Design Skills

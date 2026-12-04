@@ -6,24 +6,24 @@ url: https://github.com/sickn33/agentic-awesome-skills
 license: MIT
 language: Python
 created: 2026-01-14
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: 2026-11-04
 first_seen: 2026-11-04
 sources:
   - https://x.com/csaba_kissi/status/2117522406730572218
 flags: []
 risk_notes: ""
-stars: 49810
-forks: 7216
-open_issues: 3
+stars: 50206
+forks: 7286
+open_issues: 9
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 474622
+size_kb: 494054
 archived: false
-fetched_at: "2026-11-16T21:41:02Z"
-last_release: "v20.10.0"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:36:16Z"
+last_release: "v21.2.0"
+last_release_at: "2026-11-23"
 ---
 
 # agentic-awesome-skills（AAS）

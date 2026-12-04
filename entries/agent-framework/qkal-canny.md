@@ -24,7 +24,7 @@ type: "repo"
 added: "2026-11-09"
 first_seen: "2026-11-09"
 sources: ["https://x.com/thegreatest_sv/status/2114378197932617766"]
-fetched_at: "2026-11-16T21:40:36Z"
+fetched_at: "2026-11-23T21:35:46Z"
 ---
 
 # Canny — 「完了」を台帳の証拠で止める Claude Code / Codex 監督フック

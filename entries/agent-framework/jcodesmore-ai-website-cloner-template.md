@@ -4,7 +4,7 @@ name: ai-website-cloner-template
 genre: agent-framework
 url: https://github.com/JCodesMore/ai-website-cloner-template
 license: MIT
-stars: 39282
+stars: 39670
 language: TypeScript
 created: 2026-03-13
 updated: "2026-11-10"
@@ -14,14 +14,14 @@ source_post: https://x.com/thegreatest_sv/status/2117687388214272339
 sources: []
 flags: []
 risk_notes: "第三者のサイトを丸ごと複製する用途は著作権・商標・利用規約に抵触しうる。学習用のレイアウト分析や自作サイトの移行など、権利のある範囲で使うこと。"
-forks: 5849
-open_issues: 13
+forks: 5900
+open_issues: 14
 commits_30d: 1
 size_kb: 1519
 archived: false
 commits_90d: 13
 commit_cadence: "monthly"
-fetched_at: "2026-11-16T21:38:37Z"
+fetched_at: "2026-11-23T21:33:23Z"
 last_release: "v0.6.1"
 last_release_at: "2026-10-05"
 ---

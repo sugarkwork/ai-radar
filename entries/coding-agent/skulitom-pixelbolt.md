@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/skulitom/Pixelbolt"
 repo: "skulitom/Pixelbolt"
 license: "MIT"
-stars: 113
+stars: 138
 language: "JavaScript"
 created: "2026-09-27"
-updated: "2026-11-17"
-forks: 9
+updated: "2026-11-23"
+forks: 10
 open_issues: 0
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 32685
+size_kb: 49715
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 有効性・依存関係・実行条件。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/dextune/status/2119188149075431723"]
-fetched_at: "2026-11-17T09:10:40.402434+00:00"
+fetched_at: "2026-11-23T21:43:36Z"
+last_release: "v0.19.0"
+last_release_at: "2026-11-20"
 ---
 
 # Pixelbolt

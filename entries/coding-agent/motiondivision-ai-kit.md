@@ -4,14 +4,14 @@ genre: "coding-agent"
 url: "https://github.com/motiondivision/ai-kit"
 repo: "motiondivision/ai-kit"
 license: "unknown"
-stars: 119
+stars: 144
 language: "JavaScript"
 created: "2026-07-27"
 updated: "2026-11-04"
-forks: 17
-open_issues: 5
-commits_30d: 8
-commit_cadence: "weekly"
+forks: 24
+open_issues: 6
+commits_30d: 1
+commit_cadence: "monthly"
 commits_90d: 22
 size_kb: 392
 archived: false
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/codecloude/status/2121669053332775356"]
-fetched_at: "2026-11-16T21:46:11Z"
+fetched_at: "2026-11-23T21:41:56Z"
 last_release: ""
 last_release_at: ""
 ---

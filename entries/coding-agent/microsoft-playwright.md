@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/microsoft/playwright"
 repo: "microsoft/playwright"
 license: "Apache-2.0"
-stars: 100346
+stars: 100909
 language: "TypeScript"
 created: "2019-11-15"
-updated: "2026-11-16"
-forks: 6896
-open_issues: 68
+updated: "2026-11-23"
+forks: 6956
+open_issues: 76
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 247714
+size_kb: 248311
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-12"
 first_seen: "2026-11-12"
 sources: ["https://x.com/kursormaxx/status/2118673610722144590"]
-fetched_at: "2026-11-16T21:45:55Z"
+fetched_at: "2026-11-23T21:41:40Z"
 last_release: "v1.65.1"
 last_release_at: "2026-11-13"
 ---

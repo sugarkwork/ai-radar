@@ -14,14 +14,14 @@ source_post: "https://x.com/bkdgiffug/status/2118124886585454934"
 sources: []
 flags: []
 risk_notes: ""
-forks: 110
+forks: 109
 open_issues: 3
 size_kb: 95
 archived: false
 commits_30d: 0
 commits_90d: 1
 commit_cadence: "stale"
-fetched_at: "2026-11-16T21:50:05Z"
+fetched_at: "2026-11-23T21:46:07Z"
 last_release: ""
 last_release_at: ""
 ---

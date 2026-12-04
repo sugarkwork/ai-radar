@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/YishenTu/claudian"
 repo: "YishenTu/claudian"
 license: "MIT"
-stars: 16007
+stars: 16060
 language: "TypeScript"
 created: "2025-12-05"
-updated: "2026-11-16"
-forks: 1096
-open_issues: 41
+updated: "2026-11-23"
+forks: 1103
+open_issues: 43
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 40223
+size_kb: 39838
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 依存関係。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/stewy0x/status/2121929768996110590"]
-fetched_at: "2026-11-16T21:48:30Z"
-last_release: "2.3.43"
-last_release_at: "2026-11-14"
+fetched_at: "2026-11-23T21:44:54Z"
+last_release: "2.3.46"
+last_release_at: "2026-11-20"
 ---
 
 # Claudian

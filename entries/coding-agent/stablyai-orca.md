@@ -5,13 +5,13 @@ genre: "coding-agent"
 url: "https://github.com/stablyai/orca"
 flags: ["unverified"]
 risk_notes: ["最新安定版のタグと公開日時は未確認。並列実行時の速度、作業品質、リソース消費、既存契約での利用可否は実機で検証していない。"]
-stars: 126702
-forks: 8041
-open_issues: 8485
-size_kb: 2977602
+stars: 134391
+forks: 8589
+open_issues: 9410
+size_kb: 3391817
 language: "TypeScript"
 created: "2026-03-17"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/opensourcelab9/status/2117504564941508613"]
-fetched_at: "2026-11-16T21:47:29Z"
-last_release: "v1.4.261"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:43:47Z"
+last_release: "v1.4.272"
+last_release_at: "2026-11-23"
 ---
 
 # Orca — コーディングエージェントをGit worktreeごとに並列管理

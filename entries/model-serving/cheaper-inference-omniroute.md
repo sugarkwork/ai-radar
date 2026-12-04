@@ -4,25 +4,25 @@ name: "OmniRoute"
 genre: model-serving
 url: "https://github.com/cheaper-inference/OmniRoute"
 license: "MIT"
-stars: 88094
+stars: 89858
 language: "TypeScript"
 created: "2026-02-13"
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: "2026-11-03"
 first_seen: "2026-11-03"
 sources: []
 flags: []
 risk_notes: ""
-forks: 13517
-open_issues: 648
+forks: 13938
+open_issues: 853
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 3547279
+size_kb: 3766245
 archived: false
-fetched_at: "2026-11-16T21:55:54Z"
-last_release: "v3.8.53"
-last_release_at: "2026-11-06"
+fetched_at: "2026-11-23T21:51:57Z"
+last_release: "v3.8.54"
+last_release_at: "2026-11-17"
 ---
 
 # OmniRoute

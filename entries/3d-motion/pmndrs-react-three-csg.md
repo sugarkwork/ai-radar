@@ -10,7 +10,7 @@ updated: "2025-03-02"
 open_issues: 11
 commit_cadence: "stale"
 archived: false
-stars: 372
+stars: 374
 forks: 17
 size_kb: 3081
 commits_30d: 0
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/0xclayo/status/2123016316353155192"]
-fetched_at: "2026-11-18T14:11:21.727949+00:00"
+fetched_at: "2026-11-23T21:28:48Z"
+last_release: "v4.0.0"
+last_release_at: "2025-03-02"
 ---
 
 # react-three-csg

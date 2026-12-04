@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/akitaonrails/ai-memory"
 repo: "akitaonrails/ai-memory"
 license: "MIT"
-stars: 16010
+stars: 16300
 language: "Rust"
 created: "2026-05-21"
-updated: "2026-11-15"
-forks: 1201
-open_issues: 62
+updated: "2026-11-23"
+forks: 1236
+open_issues: 21
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 54713
+size_kb: 55349
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/ruyi3699/status/2119061557858464140"]
-fetched_at: "2026-11-16T21:42:33Z"
-last_release: "v3.4.7"
-last_release_at: "2026-11-15"
+fetched_at: "2026-11-23T21:37:49Z"
+last_release: "v3.5.2"
+last_release_at: "2026-11-23"
 ---
 
 # ai-memory

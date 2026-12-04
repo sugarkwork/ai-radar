@@ -15,16 +15,16 @@ repo: "lucas-martinic/polyfork-catalog"
 license: "NOASSERTION"
 language: "unknown"
 created: "2026-11-02"
-updated: "2026-11-16"
-stars: 754
-forks: 89
+updated: "2026-11-23"
+stars: 863
+forks: 101
 open_issues: 0
-commits_30d: 15
-commits_90d: 15
-commit_cadence: "weekly"
-size_kb: 2849
+commits_30d: 22
+commits_90d: 22
+commit_cadence: "daily"
+size_kb: 3390
 archived: false
-fetched_at: "2026-11-16T21:53:15Z"
+fetched_at: "2026-11-23T21:49:01Z"
 license_detail: "原チェックのLICENSE/README解釈: Polyfork catalog index license (assets have separate terms)。APIのSPDX判定とは別。利用前に現行本文を確認。"
 last_release: ""
 last_release_at: ""

@@ -15,18 +15,18 @@ repo: "NanmiCoder/dsh-agent-teams"
 license: "MIT"
 language: "JavaScript"
 created: "2026-08-12"
-updated: "2026-11-13"
-stars: 2978
-forks: 245
-open_issues: 87
-commits_30d: 71
+updated: "2026-11-18"
+stars: 3074
+forks: 247
+open_issues: 82
+commits_30d: 74
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 17640
+size_kb: 17817
 archived: false
-fetched_at: "2026-11-16T21:39:36Z"
-last_release: "v0.1.30"
-last_release_at: "2026-11-13"
+fetched_at: "2026-11-23T21:34:39Z"
+last_release: "v0.1.31"
+last_release_at: "2026-11-18"
 ---
 
 # NanmiCoder/dsh-agent-teams

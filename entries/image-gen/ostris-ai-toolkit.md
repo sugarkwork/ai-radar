@@ -15,16 +15,16 @@ repo: "ostris/ai-toolkit"
 license: "MIT"
 language: "Python"
 created: "2023-07-05"
-updated: "2026-11-16"
-stars: 12641
-forks: 1621
-open_issues: 85
-commits_30d: 35
+updated: "2026-11-18"
+stars: 12699
+forks: 1627
+open_issues: 90
+commits_30d: 19
 commits_90d: 100
-commit_cadence: "daily"
-size_kb: 34706
+commit_cadence: "weekly"
+size_kb: 34690
 archived: false
-fetched_at: "2026-11-16T21:52:17Z"
+fetched_at: "2026-11-23T21:48:16Z"
 last_release: ""
 last_release_at: ""
 ---

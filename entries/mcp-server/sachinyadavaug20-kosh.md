@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/samtagon38824/status/2118037888986460441"]
-fetched_at: "2026-11-16T21:55:13Z"
+fetched_at: "2026-11-23T21:51:04Z"
 last_release: ""
 last_release_at: ""
 ---

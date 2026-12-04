@@ -4,16 +4,16 @@ name: "Exa MCP Server"
 genre: "mcp-server"
 url: "https://github.com/exa-labs/exa-mcp-server"
 license: "MIT"
-stars: 5240
-forks: 414
-open_issues: 10
-size_kb: 4415
+stars: 5264
+forks: 412
+open_issues: 7
+size_kb: 4444
 language: "TypeScript"
 created: "2024-11-27"
-updated: "2026-11-05"
+updated: "2026-11-21"
 archived: false
-commits_30d: 9
-commits_90d: 17
+commits_30d: 12
+commits_90d: 19
 commit_cadence: "weekly"
 flags: ["unverified"]
 risk_notes: "GitHub の最新リリース用 URL は一覧に転送され、最新リリースのタグと公開日時は確認できなかった。README は GitHub の raw ファイルで確認した。検索精度、本文取得の成功率、匿名枠の具体的な上限、発見投稿が述べる YouTube のトレンド検出や動画制作・収益化の成果は未検証。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/Y0urDumble/status/2114798387249717600"]
-fetched_at: "2026-11-16T21:54:07Z"
+fetched_at: "2026-11-23T21:50:10Z"
 last_release: ""
 last_release_at: ""
 ---

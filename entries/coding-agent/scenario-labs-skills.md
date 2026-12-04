@@ -3,13 +3,13 @@ name: "Scenario Agent Skills"
 genre: "coding-agent"
 url: "https://github.com/scenario-labs/skills"
 repo: "scenario-labs/skills"
-stars: 3837
-forks: 335
-open_issues: 26
-size_kb: 48622
+stars: 3998
+forks: 355
+open_issues: 24
+size_kb: 48859
 language: "Python"
 created: "2026-08-12"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/naka_1717/status/2118183433390465215"]
-fetched_at: "2026-11-16T21:47:13Z"
-last_release: "skills-v0.62.0"
-last_release_at: "2026-11-11"
+fetched_at: "2026-11-23T21:43:14Z"
+last_release: "skills-v0.63.0"
+last_release_at: "2026-11-22"
 ---
 
 # Scenario Agent Skills

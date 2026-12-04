@@ -4,12 +4,12 @@ genre: "mcp-server"
 url: "https://github.com/LaurieWired/GhidraMCP"
 repo: "LaurieWired/GhidraMCP"
 license: "Apache-2.0"
-stars: 11978
+stars: 12015
 language: "Java"
 created: "2025-03-23"
 updated: "2026-10-10"
-forks: 1319
-open_issues: 96
+forks: 1327
+open_issues: 94
 commits_30d: 0
 commit_cadence: "monthly"
 commits_90d: 3
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/RealMarvelX/status/2119329098929426902"]
-fetched_at: "2026-11-19T07:21:36.810148+00:00"
+fetched_at: "2026-11-23T21:50:30Z"
+last_release: "2.0"
+last_release_at: "2026-10-10"
 ---
 
 # ghidraMCP

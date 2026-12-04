@@ -4,7 +4,7 @@ genre: "model-serving"
 url: "https://github.com/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-8xV100-SXM2-PP2xTP4"
 repo: "ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-8xV100-SXM2-PP2xTP4"
 license: "Apache-2.0"
-stars: 36
+stars: 37
 language: "Python"
 created: "2026-11-03"
 updated: "2026-11-19"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ai_hakase_/status/2119384922762674183"]
-fetched_at: "2026-11-19T23:09:16.512645+00:00"
+fetched_at: "2026-11-23T21:53:59Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Volta sPLIt: DeepSeek-V4.1-Flash-1017 on eight V100-SXM2 32 GB cards

@@ -4,25 +4,25 @@ name: "jcode"
 genre: coding-agent
 url: "https://github.com/1jehuang/jcode"
 license: "MIT"
-stars: 21821
+stars: 22006
 language: "Rust"
 created: "2026-01-05"
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: "2026-11-04"
 first_seen: "2026-11-04"
 sources: []
 flags: []
 risk_notes: ""
-forks: 2544
-open_issues: 867
-size_kb: 474179
+forks: 2579
+open_issues: 933
+size_kb: 476277
 archived: false
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-last_release: "v0.99.1"
-fetched_at: "2026-11-16T21:42:05Z"
-last_release_at: "2026-10-22"
+last_release: "v1.1.2"
+fetched_at: "2026-11-23T21:37:22Z"
+last_release_at: "2026-11-23"
 ---
 
 # jcode

@@ -4,7 +4,7 @@ genre: "other"
 url: "https://github.com/abusech/URLhaus"
 repo: "abusech/URLhaus"
 license: "unknown"
-stars: 79
+stars: 77
 language: "Python"
 created: "2018-07-10"
 updated: "2024-11-09"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/RoundtableSpace/status/2119071100307169630"]
-fetched_at: "2026-11-16T21:58:03Z"
+fetched_at: "2026-11-23T21:54:44Z"
 last_release: ""
 last_release_at: ""
 ---

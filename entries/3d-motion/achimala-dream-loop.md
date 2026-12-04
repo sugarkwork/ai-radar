@@ -3,8 +3,8 @@ repo: "achimala/dream-loop"
 name: "dream-loop"
 genre: "3d-motion"
 url: "https://github.com/achimala/dream-loop"
-stars: 2369
-forks: 230
+stars: 2526
+forks: 238
 open_issues: 5
 size_kb: 6768
 language: "JavaScript"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/thegreatest_sv/status/2117231247433118169"]
-fetched_at: "2026-11-16T21:31:49Z"
+fetched_at: "2026-11-23T21:25:54Z"
 last_release: ""
 last_release_at: ""
 ---

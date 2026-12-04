@@ -3,9 +3,9 @@ repo: "emilkowalski/skills"
 name: "Skills for Designers and Engineers"
 genre: "coding-agent"
 url: "https://github.com/emilkowalski/skills"
-stars: 57448
-forks: 3375
-open_issues: 2
+stars: 59070
+forks: 3474
+open_issues: 3
 size_kb: 342
 language: "Markdown"
 created: "2026-03-16"
@@ -13,7 +13,7 @@ updated: "2026-11-15"
 archived: false
 license: "MIT"
 commits_30d: 12
-commits_90d: 21
+commits_90d: 19
 commit_cadence: "weekly"
 flags: ["unverified"]
 risk_notes: "公開文書を確認した。インストールと呼び出しの動作、対応バージョン、導入による品質・性能の改善、エージェント側の料金は未確認。発見投稿のダッシュボードは技術的根拠に含めていない。READMEは公開raw URLで確認した。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/thegreatest_sv/status/2117998992126591399"]
-fetched_at: "2026-11-16T21:44:11Z"
+fetched_at: "2026-11-23T21:39:32Z"
 last_release: ""
 last_release_at: ""
 ---

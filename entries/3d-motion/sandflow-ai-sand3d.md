@@ -3,17 +3,17 @@ name: "sand3d"
 genre: "3d-motion"
 url: "https://github.com/Sandflow-ai/sand3d"
 repo: "Sandflow-ai/sand3d"
-stars: 2080
-forks: 231
-open_issues: 14
-size_kb: 8093
+stars: 2245
+forks: 245
+open_issues: 17
+size_kb: 7910
 language: "HTML"
 created: "2026-11-03"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
-commits_30d: 25
-commits_90d: 25
+commits_30d: 32
+commits_90d: 32
 commit_cadence: "daily"
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/Ryrenz/status/2118917617545072970"]
-fetched_at: "2026-11-16T21:34:49Z"
+fetched_at: "2026-11-23T21:29:03Z"
 last_release: "v1.6.3"
 last_release_at: "2026-11-06"
 ---

@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/boringmarketer/boring-marketing-skills"
 repo: "boringmarketer/boring-marketing-skills"
 license: "MIT"
-stars: 518
+stars: 814
 language: "Python"
 created: "2026-11-16"
 updated: "2026-11-17"
-forks: 201
-open_issues: 1
+forks: 282
+open_issues: 2
 commits_30d: 7
 commit_cadence: "weekly"
 commits_90d: 7
-size_kb: 1143
+size_kb: 1148
 archived: false
 flags: ["unverified"]
 risk_notes: "作者は実キャンペーン由来の知見や効果を述べていますが、READMEだけでは独立した検証を確認できません。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/GitTrend0x/status/2122653626900332544"]
-fetched_at: "2026-11-17T23:28:54.127105+00:00"
+fetched_at: "2026-11-23T21:38:14Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Boring Marketing Skills

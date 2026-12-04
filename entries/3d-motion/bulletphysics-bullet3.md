@@ -3,9 +3,9 @@ name: "Bullet Physics SDK"
 genre: "3d-motion"
 url: "https://github.com/bulletphysics/bullet3"
 repo: "bulletphysics/bullet3"
-stars: 14872
-forks: 3119
-open_issues: 444
+stars: 14893
+forks: 3122
+open_issues: 445
 size_kb: 297050
 language: "C++"
 created: "2011-04-12"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/0xclayo/status/2123016316353155192"]
-fetched_at: "2026-11-18T14:10:53.165757+00:00"
+fetched_at: "2026-11-23T21:26:21Z"
+last_release: "3.25"
+last_release_at: "2022-04-24"
 ---
 
 # Bullet Physics SDK

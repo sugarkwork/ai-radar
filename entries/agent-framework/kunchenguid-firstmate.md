@@ -4,12 +4,12 @@ genre: "agent-framework"
 url: "https://github.com/kunchenguid/firstmate"
 repo: "kunchenguid/firstmate"
 license: "MIT"
-stars: 8916
+stars: 9096
 language: "Shell"
 created: "2026-06-12"
 updated: "2026-11-13"
-forks: 2763
-open_issues: 2767
+forks: 2799
+open_issues: 2888
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/opensourcelab9/status/2116862853928095838"]
-fetched_at: "2026-11-16T21:38:48Z"
+fetched_at: "2026-11-23T21:33:33Z"
 last_release: ""
 last_release_at: ""
 ---

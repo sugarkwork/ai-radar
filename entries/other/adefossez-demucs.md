@@ -5,7 +5,7 @@ url: "https://github.com/adefossez/demucs"
 flags: ["unverified"]
 risk_notes: "READMEではMUSDB HQテストセットでのSDR値を報告しています。これはREADME上の報告であり、この候補についての独立した実測ではありません。実験的な6音源モデルのピアノ分離には漏れやアーティファクトが多いとREADMEに記載されています。"
 repo: "adefossez/demucs"
-stars: 3564
+stars: 3596
 forks: 333
 open_issues: 6
 size_kb: 78746
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/RoundtableSpace/status/2123027189276778909"]
-fetched_at: "2026-11-18T15:14:54.756448+00:00"
+fetched_at: "2026-11-23T21:54:56Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Demucs

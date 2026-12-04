@@ -5,25 +5,25 @@ url: "https://github.com/duyunzhoudyz/dyz-gongwen-skills"
 flags: ["unverified"]
 risk_notes: "GitHub APIのlicense値はunknownですが、READMEのバッジはPolyForm NC 1.0を示しています。ライセンス本文の条件はこの資料では確認できません。 GitHub APIでライセンスを確認できていません。"
 repo: "duyunzhoudyz/dyz-gongwen-skills"
-stars: 883
-forks: 38
+stars: 964
+forks: 43
 open_issues: 0
-size_kb: 18429
+size_kb: 20241
 language: "Python"
 created: "2026-10-15"
-updated: "2026-11-13"
+updated: "2026-11-22"
 archived: false
 license: "unknown"
-commits_30d: 91
+commits_30d: 26
 commits_90d: 100
 commit_cadence: "daily"
 type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/Ryrenz/status/2119008208849133570"]
-fetched_at: "2026-11-16T21:44:04Z"
-last_release: "v1.1.0"
-last_release_at: "2026-11-04"
+fetched_at: "2026-11-23T21:39:27Z"
+last_release: "v1.2.0"
+last_release_at: "2026-11-22"
 ---
 
 # 公文 Skills · dyz-gongwen-skills

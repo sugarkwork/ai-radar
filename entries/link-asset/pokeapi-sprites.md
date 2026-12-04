@@ -4,13 +4,13 @@ genre: "link-asset"
 url: "https://github.com/PokeAPI/sprites"
 repo: "PokeAPI/sprites"
 license: "unknown"
-stars: 1997
+stars: 2010
 language: "Python"
 created: "2016-08-13"
 updated: "2026-11-13"
-forks: 407
-open_issues: 5
-commits_30d: 7
+forks: 409
+open_issues: 6
+commits_30d: 4
 commit_cadence: "weekly"
 commits_90d: 48
 size_kb: 27575485
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/dextune/status/2119097545620410461"]
-fetched_at: "2026-11-16T21:13:38.207669+00:00"
+fetched_at: "2026-11-23T21:49:03Z"
+last_release: "latest"
+last_release_at: "2026-10-04"
 ---
 
 # PokéAPI Sprites

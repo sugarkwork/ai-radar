@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/Jev-Engineering/cookbook"
 repo: "Jev-Engineering/cookbook"
 license: "MIT"
-stars: 35
+stars: 37
 language: "Jupyter Notebook"
 created: "2026-10-06"
-updated: "2026-11-14"
+updated: "2026-11-23"
 forks: 6
-open_issues: 192
-commits_30d: 61
+open_issues: 73
+commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 44016
+size_kb: 59918
 archived: false
 flags: ["unverified"]
 risk_notes: "The README does not identify the license or provide the runtime requirements of each recipe. Box requires the Jev 1.14 preview and experimental images header. Quality, latency, and cost are not established by synthetic runs; live-result claims require held-out recorded inference with model version, date, and sample count."
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/GitTrend0x/status/2120147118237114757"]
-fetched_at: "2026-11-16T21:45:00Z"
+fetched_at: "2026-11-23T21:40:44Z"
 last_release: ""
 last_release_at: ""
 ---

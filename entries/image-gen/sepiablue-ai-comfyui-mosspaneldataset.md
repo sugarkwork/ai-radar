@@ -13,14 +13,14 @@ first_seen: "2026-11-03"
 sources: []
 flags: []
 risk_notes: ""
-forks: 5
+forks: 6
 open_issues: 0
 commits_30d: 18
 commits_90d: 18
 commit_cadence: "weekly"
 size_kb: 47794
 archived: false
-fetched_at: "2026-11-16T21:52:35Z"
+fetched_at: "2026-11-23T21:48:35Z"
 last_release: ""
 last_release_at: ""
 ---

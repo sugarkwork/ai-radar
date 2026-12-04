@@ -3,27 +3,27 @@ repo: "dgtlmoon/changedetection.io"
 name: "changedetection.io"
 genre: "mcp-server"
 url: "https://github.com/dgtlmoon/changedetection.io"
-stars: 35853
-forks: 2255
-open_issues: 387
-size_kb: 76727
+stars: 35983
+forks: 2269
+open_issues: 384
+size_kb: 79824
 language: "Python"
 created: "2021-01-27"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-last_release: "0.70.3"
+last_release: "0.70.4"
 flags: ["unverified"]
 risk_notes: "公開資料の記載を確認した。最新リリースの公開日時は年とタイムゾーンまで確認できていない。監視の検出精度・通知遅延、MCP接続の実動作、発見投稿のGrok Botとの連携は未検証。"
 type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/thegreatest_sv/status/2117960732184633699"]
-fetched_at: "2026-11-16T21:54:00Z"
-last_release_at: "2026-11-09"
+fetched_at: "2026-11-23T21:50:01Z"
+last_release_at: "2026-11-19"
 ---
 
 # changedetection.io｜Webページの変更履歴をMCPでAIから参照

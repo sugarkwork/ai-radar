@@ -15,18 +15,18 @@ repo: "toyxyz/toyxyz_RGBMocap"
 license: "NOASSERTION"
 language: "Python"
 created: "2026-10-26"
-updated: "2026-11-16"
-stars: 1574
-forks: 204
-open_issues: 16
-commits_30d: 62
-commits_90d: 62
+updated: "2026-11-22"
+stars: 3137
+forks: 421
+open_issues: 47
+commits_30d: 87
+commits_90d: 87
 commit_cadence: "daily"
-size_kb: 56133
+size_kb: 60319
 archived: false
-fetched_at: "2026-11-16T21:35:16Z"
-last_release: ""
-last_release_at: ""
+fetched_at: "2026-11-23T21:29:33Z"
+last_release: "unreal-rgbmocap-connect-v0.5.0"
+last_release_at: "2026-11-20"
 ---
 
 # toyxyz/toyxyz_RGBMocap

@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/rtk-ai/rtk"
 repo: "rtk-ai/rtk"
 license: "Apache-2.0"
-stars: 86937
+stars: 87601
 language: "Rust"
 created: "2026-01-22"
-updated: "2026-11-17"
-forks: 5584
-open_issues: 1670
+updated: "2026-11-23"
+forks: 5629
+open_issues: 1673
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 20442
+size_kb: 20054
 archived: false
 flags: ["unverified"]
 risk_notes: "READMEはライセンス表示をApache-2.0とBUSL-1.1の併記としている一方、取得済みAPIデータはApache-2.0を示している。適用されるライセンス条件は未確認。削減率はREADME記載の作者側の説明であり、独立した実測ではない。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/irongiantXBT/status/2122709093102285099"]
-fetched_at: "2026-11-17T23:14:23.081035+00:00"
+fetched_at: "2026-11-23T21:43:11Z"
+last_release: "v1.2.1"
+last_release_at: "2026-11-19"
 ---
 
 # RTK (Rust Token Killer)

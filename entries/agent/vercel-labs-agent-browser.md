@@ -5,19 +5,19 @@ name: "agent-browser"
 genre: "agent"
 url: "https://github.com/vercel-labs/agent-browser"
 license: "Apache-2.0"
-stars: 51976
+stars: 53601
 language: "Rust"
 created: "2026-01-11"
-updated: "2026-11-16"
-forks: 3629
-open_issues: 589
+updated: "2026-11-23"
+forks: 3757
+open_issues: 576
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 36539
+size_kb: 38057
 archived: false
 added: "2026-11-09"
-fetched_at: "2026-11-16T21:35:41Z"
+fetched_at: "2026-11-23T21:30:03Z"
 flags: ["unverified"]
 risk_notes: "Apache-2.0。要素が隠れている等でクリック失敗する場合がある。更新された画面の古いrefを再利用しない。 実行・品質は未検証。"
 sources: ["https://x.com/i/status/2119588334615802105", "https://github.com/vercel-labs/agent-browser"]

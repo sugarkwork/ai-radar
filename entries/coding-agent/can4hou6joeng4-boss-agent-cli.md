@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/can4hou6joeng4/boss-agent-cli"
 repo: "can4hou6joeng4/boss-agent-cli"
 license: "MIT"
-stars: 2225
+stars: 2293
 language: "Python"
 created: "2026-03-20"
-updated: "2026-11-16"
-forks: 194
-open_issues: 8
+updated: "2026-11-23"
+forks: 199
+open_issues: 5
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 64222
+size_kb: 70212
 archived: false
 flags: []
 type: "repo"
@@ -21,9 +21,9 @@ added: "2026-11-15"
 first_seen: "2026-11-15"
 risk_notes: ""
 sources: ["https://x.com/bkdgiffug/status/2118983795194069108"]
-fetched_at: "2026-11-16T21:42:52Z"
-last_release: "v3.4.72"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:38:23Z"
+last_release: "v3.4.182"
+last_release_at: "2026-11-23"
 ---
 
 # boss-agent-cli

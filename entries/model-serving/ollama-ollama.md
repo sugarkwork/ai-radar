@@ -3,16 +3,16 @@ name: "Ollama"
 genre: "model-serving"
 url: "https://github.com/ollama/ollama"
 repo: "ollama/ollama"
-stars: 187256
-forks: 19113
-open_issues: 4669
-size_kb: 97755
+stars: 187905
+forks: 19150
+open_issues: 4742
+size_kb: 98272
 language: "Go"
 created: "2023-06-26"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
-commits_30d: 85
+commits_30d: 68
 commits_90d: 100
 commit_cadence: "daily"
 flags: ["unverified"]
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/bkdgiffug/status/2118778945424212086"]
-fetched_at: "2026-11-16T21:57:12Z"
-last_release: "v0.40.16"
-last_release_at: "2026-11-09"
+fetched_at: "2026-11-23T21:53:35Z"
+last_release: "v0.40.17"
+last_release_at: "2026-11-10"
 ---
 
 # Ollama

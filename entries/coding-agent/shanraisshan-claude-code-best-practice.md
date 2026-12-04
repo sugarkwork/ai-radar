@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/shanraisshan/claude-code-best-practice"
 repo: "shanraisshan/claude-code-best-practice"
 license: "MIT"
-stars: 69210
+stars: 69355
 language: "HTML"
 created: "2025-10-31"
-updated: "2026-11-18"
-forks: 6882
-open_issues: 28
+updated: "2026-11-23"
+forks: 6885
+open_issues: 33
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 77132
+size_kb: 78189
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/okapi_fukugyo/status/2119299912882123032"]
-fetched_at: "2026-11-18T21:15:16.192643+00:00"
+fetched_at: "2026-11-23T21:43:30Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # claude-code-best-practice

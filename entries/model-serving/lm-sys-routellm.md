@@ -4,12 +4,12 @@ genre: "model-serving"
 url: "https://github.com/lm-sys/RouteLLM"
 repo: "lm-sys/RouteLLM"
 license: "Apache-2.0"
-stars: 5712
+stars: 5729
 language: "Python"
 created: "2024-06-03"
 updated: "2024-08-10"
-forks: 455
-open_issues: 45
+forks: 458
+open_issues: 43
 commits_30d: 0
 commit_cadence: "stale"
 commits_90d: 0
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/irongiantXBT/status/2122709093102285099"]
-fetched_at: "2026-11-17T23:21:23.356387+00:00"
+fetched_at: "2026-11-23T21:53:03Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # RouteLLM

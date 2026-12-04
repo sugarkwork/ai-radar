@@ -4,7 +4,7 @@ name: vectorbt
 genre: finance-quant
 url: https://github.com/polakowo/vectorbt
 license: Apache-2.0 + Commons Clause（販売不可）
-stars: 9865
+stars: 9925
 language: Python
 created: 2017-11-14
 updated: "2026-11-11"
@@ -15,14 +15,14 @@ sources:
   - https://vectorbt.dev/
 flags: []
 risk_notes: "Apache-2.0 に Commons Clause が付き、このライブラリの機能を主要価値とする製品・サービスを有償提供することはできない。有償版の vectorbt PRO が別に存在する。"
-forks: 1310
-open_issues: 129
-commits_30d: 46
+forks: 1325
+open_issues: 133
+commits_30d: 25
 commits_90d: 77
 commit_cadence: "daily"
 size_kb: 760289
 archived: false
-fetched_at: "2026-11-16T21:50:44Z"
+fetched_at: "2026-11-23T21:46:41Z"
 last_release: "v1.2.1"
 last_release_at: "2026-11-11"
 ---

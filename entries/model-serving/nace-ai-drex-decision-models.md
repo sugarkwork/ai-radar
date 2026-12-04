@@ -4,13 +4,13 @@ genre: "model-serving"
 url: "https://github.com/nace-ai/drex-decision-models"
 repo: "nace-ai/drex-decision-models"
 license: "Apache-2.0"
-stars: 153
+stars: 156
 language: "Python"
 created: "2026-10-09"
 updated: "2026-11-16"
-forks: 22
+forks: 23
 open_issues: 4
-commits_30d: 33
+commits_30d: 29
 commit_cadence: "daily"
 commits_90d: 61
 size_kb: 2871
@@ -21,7 +21,9 @@ added: "2026-11-23"
 first_seen: "2026-11-23"
 risk_notes: ""
 sources: ["https://x.com/ai_hakase_/status/2119327568226636054"]
-fetched_at: "2026-11-19T07:14:17.165120+00:00"
+fetched_at: "2026-11-23T21:53:26Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Drex decision models

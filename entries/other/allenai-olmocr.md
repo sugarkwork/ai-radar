@@ -4,11 +4,11 @@ genre: "other"
 url: "https://github.com/allenai/olmocr"
 repo: "allenai/olmocr"
 license: "Apache-2.0"
-stars: 19829
+stars: 19842
 language: "Python"
 created: "2024-09-17"
 updated: "2026-03-25"
-forks: 1657
+forks: 1658
 open_issues: 93
 commits_30d: 0
 commit_cadence: "stale"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/bkdgiffug/status/2119235453551604112"]
-fetched_at: "2026-11-17T20:10:46.013009+00:00"
+fetched_at: "2026-11-23T21:55:20Z"
+last_release: "v0.4.27"
+last_release_at: "2026-03-12"
 ---
 
 # olmOCR

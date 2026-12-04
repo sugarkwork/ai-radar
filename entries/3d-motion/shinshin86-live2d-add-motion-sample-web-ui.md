@@ -4,13 +4,13 @@ genre: "3d-motion"
 url: "https://github.com/shinshin86/live2d-add-motion-sample-web-ui"
 repo: "shinshin86/live2d-add-motion-sample-web-ui"
 license: "MIT"
-stars: 298
+stars: 344
 language: "JavaScript"
 created: "2026-07-13"
 updated: "2026-11-03"
-forks: 19
+forks: 24
 open_issues: 0
-commits_30d: 12
+commits_30d: 4
 commit_cadence: "weekly"
 commits_90d: 46
 size_kb: 8927
@@ -21,7 +21,9 @@ added: "2026-11-22"
 first_seen: "2026-11-22"
 risk_notes: ""
 sources: ["https://x.com/dextune/status/2119173045797708268"]
-fetched_at: "2026-11-17T07:21:49.457543+00:00"
+fetched_at: "2026-11-23T21:29:13Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # live2d-add-motion-sample-web-ui

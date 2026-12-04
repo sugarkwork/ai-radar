@@ -4,16 +4,16 @@ genre: "model-serving"
 url: "https://github.com/oguzeldereli/ttf-home"
 repo: "oguzeldereli/ttf-home"
 license: "unknown"
-stars: 18
+stars: 30
 language: "C++"
 created: "2026-11-09"
-updated: "2026-11-17"
+updated: "2026-11-20"
 forks: 4
 open_issues: 2
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 4941
+size_kb: 4991
 archived: false
 flags: ["unverified"]
 risk_notes: "README сообщает о скоростях, точности и качестве аудио, но это заявления автора; независимая проверка не проводилась. Лицензия репозитория не указана в измеренных данных. GitHub APIでライセンスを確認できていません。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/swarogan/status/2122681494019649868"]
-fetched_at: "2026-11-18T00:31:50.217277+00:00"
+fetched_at: "2026-11-23T21:53:32Z"
+last_release: "v0.1.0"
+last_release_at: "2026-11-09"
 ---
 
 # ttf-home

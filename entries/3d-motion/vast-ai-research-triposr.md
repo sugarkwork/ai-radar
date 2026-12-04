@@ -9,8 +9,8 @@ created: "2024-02-07"
 updated: "2026-06-04"
 commit_cadence: "stale"
 archived: false
-stars: 7409
-forks: 959
+stars: 7457
+forks: 963
 open_issues: 109
 size_kb: 37566
 commits_30d: 0
@@ -21,7 +21,9 @@ added: "2026-11-22"
 first_seen: "2026-11-22"
 risk_notes: ""
 sources: ["https://x.com/thegreatest_sv/status/2119129564047982889"]
-fetched_at: "2026-11-17T02:19:55.514071+00:00"
+fetched_at: "2026-11-23T21:29:38Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # TripoSR

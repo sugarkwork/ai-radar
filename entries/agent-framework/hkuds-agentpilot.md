@@ -16,15 +16,15 @@ license: "MIT"
 language: "Python"
 created: "2026-03-24"
 updated: "2026-11-12"
-stars: 8063
-forks: 949
-open_issues: 57
+stars: 8132
+forks: 953
+open_issues: 50
 commits_30d: 4
 commits_90d: 4
 commit_cadence: "weekly"
 size_kb: 113894
 archived: false
-fetched_at: "2026-11-16T21:38:27Z"
+fetched_at: "2026-11-23T21:33:13Z"
 last_release: "agentpilot-v1.0.0"
 last_release_at: "2026-11-01"
 ---

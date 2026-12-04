@@ -5,7 +5,7 @@ url: "https://github.com/Brainwires/jevwire"
 repo: "Brainwires/jevwire"
 stars: 27
 forks: 5
-open_issues: 0
+open_issues: 1
 size_kb: 3836
 language: "TypeScript"
 created: "2026-09-17"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/GitTrend0x/status/2120147118237114757"]
-fetched_at: "2026-11-16T21:36:44Z"
+fetched_at: "2026-11-23T21:31:13Z"
 last_release: "v0.7.2"
 last_release_at: "2026-11-12"
 ---

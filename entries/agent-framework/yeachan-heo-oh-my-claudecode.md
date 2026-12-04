@@ -3,13 +3,13 @@ repo: "Yeachan-Heo/oh-my-claudecode"
 name: "oh-my-claudecode"
 genre: "agent-framework"
 url: "https://github.com/Yeachan-Heo/oh-my-claudecode"
-stars: 40867
-forks: 3648
-open_issues: 30
-size_kb: 165777
+stars: 41033
+forks: 3655
+open_issues: 37
+size_kb: 165702
 language: "TypeScript"
 created: "2026-01-09"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -23,7 +23,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/opensourcelab9/status/2114967848775041508"]
-fetched_at: "2026-11-16T21:41:49Z"
+fetched_at: "2026-11-23T21:37:07Z"
 ---
 
 # oh-my-claudecodeでClaude Codeの開発タスクをチームに分担する

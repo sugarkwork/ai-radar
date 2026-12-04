@@ -16,15 +16,15 @@ license: "MIT"
 language: "TypeScript"
 created: "2026-02-22"
 updated: "2026-11-15"
-stars: 4996
-forks: 158
-open_issues: 3
-commits_30d: 15
-commits_90d: 100
+stars: 5069
+forks: 156
+open_issues: 5
+commits_30d: 12
+commits_90d: 68
 commit_cadence: "weekly"
 size_kb: 12968
 archived: false
-fetched_at: "2026-11-16T21:39:00Z"
+fetched_at: "2026-11-23T21:33:56Z"
 last_release: "v3.27.5"
 last_release_at: "2026-11-15"
 ---

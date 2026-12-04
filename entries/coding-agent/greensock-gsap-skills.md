@@ -4,12 +4,12 @@ name: "GSAP AI Skills"
 genre: "coding-agent"
 url: "https://github.com/greensock/gsap-skills"
 license: "MIT"
-stars: 18549
+stars: 18963
 language: "unknown"
 created: "2026-03-04"
 updated: "2026-07-29"
-forks: 1176
-open_issues: 16
+forks: 1223
+open_issues: 18
 commits_30d: 0
 commit_cadence: "stale"
 commits_90d: 0
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/thegreatest_sv/status/2115876572464812071"]
-fetched_at: "2026-11-16T21:44:38Z"
+fetched_at: "2026-11-23T21:40:05Z"
 last_release: ""
 last_release_at: ""
 ---

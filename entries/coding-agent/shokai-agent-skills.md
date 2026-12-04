@@ -6,14 +6,14 @@ repo: "shokai/agent-skills"
 license: "MIT"
 language: "Shell"
 created: "2026-02-15"
-updated: "2026-11-18"
+updated: "2026-11-23"
 forks: 5
-open_issues: 1
+open_issues: 0
 commit_cadence: "daily"
-size_kb: 387
+size_kb: 403
 archived: false
-stars: 92
-commits_30d: 38
+stars: 94
+commits_30d: 39
 commits_90d: 100
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 依存関係・実行条件。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/tetumemo/status/2119289108103413859"]
-fetched_at: "2026-11-18T18:12:02.518182+00:00"
+fetched_at: "2026-11-23T21:43:33Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Claude Code Agent Skills by shokai

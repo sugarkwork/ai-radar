@@ -4,14 +4,14 @@ genre: "coding-agent"
 url: "https://github.com/CloudAI-X/threejs-skills"
 repo: "CloudAI-X/threejs-skills"
 license: "MIT"
-stars: 4228
+stars: 4359
 language: "unknown"
 created: "2026-01-19"
 updated: "2026-10-19"
-forks: 487
-open_issues: 0
-commits_30d: 20
-commit_cadence: "daily"
+forks: 497
+open_issues: 1
+commits_30d: 0
+commit_cadence: "monthly"
 commits_90d: 20
 size_kb: 169
 archived: false
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-12"
 first_seen: "2026-11-12"
 sources: ["https://x.com/kursormaxx/status/2118673610722144590"]
-fetched_at: "2026-11-16T21:43:08Z"
+fetched_at: "2026-11-23T21:38:38Z"
 last_release: ""
 last_release_at: ""
 ---

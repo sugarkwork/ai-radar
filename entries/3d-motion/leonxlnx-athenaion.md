@@ -5,7 +5,7 @@ url: "https://github.com/Leonxlnx/athenaion"
 flags: ["unverified"]
 risk_notes: "READMEには依存パッケージのバージョン、対応環境、必要なハードウェアの詳細が記載されていない。"
 repo: "Leonxlnx/athenaion"
-stars: 714
+stars: 734
 forks: 92
 open_issues: 0
 size_kb: 62135
@@ -14,14 +14,14 @@ created: "2026-10-17"
 updated: "2026-10-17"
 archived: false
 license: "MIT"
-commits_30d: 2
+commits_30d: 0
 commits_90d: 2
-commit_cadence: "monthly"
+commit_cadence: "stale"
 type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/dextune/status/2119029602257351106"]
-fetched_at: "2026-11-16T21:33:35Z"
+fetched_at: "2026-11-23T21:27:39Z"
 last_release: ""
 last_release_at: ""
 ---

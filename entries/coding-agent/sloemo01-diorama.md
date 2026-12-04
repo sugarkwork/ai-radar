@@ -3,8 +3,8 @@ name: "Diorama"
 genre: "coding-agent"
 url: "https://github.com/sloemo01/diorama"
 repo: "sloemo01/diorama"
-stars: 566
-forks: 48
+stars: 714
+forks: 67
 open_issues: 2
 size_kb: 24146
 language: "JavaScript"
@@ -12,7 +12,7 @@ created: "2026-10-24"
 updated: "2026-11-16"
 archived: false
 license: "MIT"
-commits_30d: 38
+commits_30d: 24
 commits_90d: 38
 commit_cadence: "daily"
 flags: ["unverified"]
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/dextune/status/2119037150305862030"]
-fetched_at: "2026-11-16T21:47:26Z"
+fetched_at: "2026-11-23T21:43:42Z"
 last_release: ""
 last_release_at: ""
 ---

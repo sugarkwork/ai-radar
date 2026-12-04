@@ -4,12 +4,12 @@ genre: "agent-framework"
 url: "https://github.com/google-research/paper-orchestra"
 repo: "google-research/paper-orchestra"
 license: "Apache-2.0"
-stars: 2982
+stars: 6136
 language: "Python"
 created: "2026-05-01"
 updated: "2026-11-15"
-forks: 413
-open_issues: 37
+forks: 790
+open_issues: 56
 commits_30d: 6
 commit_cadence: "weekly"
 commits_90d: 6
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/RoundtableSpace/status/2122627051517833466"]
-fetched_at: "2026-11-18T00:40:18.126480+00:00"
+fetched_at: "2026-11-23T21:32:59Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # PaperOrchestra

@@ -4,16 +4,16 @@ genre: "agent-framework"
 url: "https://github.com/BofAI/skills"
 repo: "BofAI/skills"
 license: "MIT"
-stars: 164
+stars: 167
 language: "JavaScript"
 created: "2026-03-02"
-updated: "2026-11-18"
+updated: "2026-11-19"
 forks: 24
-open_issues: 5
-commits_30d: 12
+open_issues: 3
+commits_30d: 15
 commit_cadence: "weekly"
-commits_90d: 54
-size_kb: 4119
+commits_90d: 55
+size_kb: 4131
 archived: false
 flags: []
 type: "repo"
@@ -21,7 +21,9 @@ added: "2026-11-23"
 first_seen: "2026-11-23"
 risk_notes: ""
 sources: ["https://x.com/joejossy_12/status/2119196000963154122"]
-fetched_at: "2026-11-18T08:13:22.004880+00:00"
+fetched_at: "2026-11-23T21:31:07Z"
+last_release: "v3.1.0"
+last_release_at: "2026-11-19"
 ---
 
 # BANK OF AI Skills

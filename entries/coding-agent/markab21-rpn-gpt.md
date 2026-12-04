@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/ai_hakase_/status/2119236467239100520"]
-fetched_at: "2026-11-17T20:13:45.338326+00:00"
+fetched_at: "2026-11-23T21:41:28Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # rpn-gpt

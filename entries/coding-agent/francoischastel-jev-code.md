@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/FrancoisChastel/jev-code"
 repo: "FrancoisChastel/jev-code"
 license: "MIT"
-stars: 59
+stars: 62
 language: "TypeScript"
 created: "2026-09-19"
-updated: "2026-11-16"
-forks: 9
-open_issues: 3
-commits_30d: 3
-commit_cadence: "monthly"
-commits_90d: 46
-size_kb: 823
+updated: "2026-11-21"
+forks: 10
+open_issues: 1
+commits_30d: 26
+commit_cadence: "daily"
+commits_90d: 69
+size_kb: 460
 archived: false
 flags: ["unverified"]
 risk_notes: "分類結果の品質・較正性能はこのREADMEでは独立検証されていない。利用にはNode.js 20以上と、選択したホストのAPIキーが必要。ホストごとの料金や費用はREADMEに記載なし。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/GitTrend0x/status/2120147118237114757"]
-fetched_at: "2026-11-16T21:44:21Z"
-last_release: "v0.5.0"
-last_release_at: "2026-10-08"
+fetched_at: "2026-11-23T21:39:40Z"
+last_release: "v0.5.1"
+last_release_at: "2026-11-18"
 ---
 
 # jev-code

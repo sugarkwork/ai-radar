@@ -3,13 +3,13 @@ name: "Rune"
 genre: "agent-framework"
 url: "https://github.com/anomalyco/rune"
 repo: "anomalyco/rune"
-stars: 7317
-forks: 290
-open_issues: 444
-size_kb: 163974
+stars: 7875
+forks: 339
+open_issues: 422
+size_kb: 175909
 language: "Rust"
 created: "2026-10-22"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/Ryrenz/status/2118775440810680672"]
-fetched_at: "2026-11-16T21:36:11Z"
+fetched_at: "2026-11-23T21:30:33Z"
 last_release: ""
 last_release_at: ""
 ---

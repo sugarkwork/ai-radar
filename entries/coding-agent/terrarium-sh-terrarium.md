@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/terrarium-sh/terrarium"
 repo: "terrarium-sh/terrarium"
 license: "Apache-2.0"
-stars: 57
+stars: 59
 language: "Rust"
 created: "2026-08-16"
-updated: "2026-11-17"
+updated: "2026-11-23"
 forks: 2
-open_issues: 9
-commits_30d: 62
+open_issues: 3
+commits_30d: 42
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 8019
+size_kb: 9391
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ai_hakase_/status/2119294348093276479"]
-fetched_at: "2026-11-18T20:07:45.081429+00:00"
+fetched_at: "2026-11-23T21:44:11Z"
+last_release: "v0.7.0-beta"
+last_release_at: "2026-11-19"
 ---
 
 # Terrarium

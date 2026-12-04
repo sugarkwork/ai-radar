@@ -15,16 +15,16 @@ repo: "facebookresearch/sam3"
 license: "NOASSERTION"
 language: "Python"
 created: "2025-07-17"
-updated: "2026-11-13"
-stars: 12310
-forks: 1873
-open_issues: 387
+updated: "2026-11-17"
+stars: 12383
+forks: 1885
+open_issues: 388
 commits_30d: 3
-commits_90d: 12
+commits_90d: 13
 commit_cadence: "monthly"
-size_kb: 62018
+size_kb: 62019
 archived: false
-fetched_at: "2026-11-16T21:51:54Z"
+fetched_at: "2026-11-23T21:47:52Z"
 last_release: ""
 last_release_at: ""
 ---

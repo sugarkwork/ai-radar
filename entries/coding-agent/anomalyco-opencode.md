@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/anomalyco/opencode"
 repo: "anomalyco/opencode"
 license: "MIT"
-stars: 227804
+stars: 228795
 language: "TypeScript"
 created: "2025-04-30"
-updated: "2026-11-18"
-forks: 30909
-open_issues: 4114
+updated: "2026-11-23"
+forks: 31109
+open_issues: 4029
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 751528
+size_kb: 755836
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・依存関係・実行条件。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/dextune/status/2119295092918042707"]
-fetched_at: "2026-11-18T20:12:55.476726+00:00"
+fetched_at: "2026-11-23T21:37:52Z"
+last_release: "v1.19.6"
+last_release_at: "2026-11-17"
 ---
 
 # OpenCode

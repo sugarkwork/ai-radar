@@ -4,23 +4,23 @@ name: Open Duet
 genre: agent-framework
 url: https://github.com/Anil-matcha/open-duet
 license: Apache-2.0
-stars: 7093
+stars: 7158
 language: Python
 created: 2023-05-25
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: 2026-11-03
 sources:
   - https://x.com/silvanrec/status/2117272930543403244
   - https://x.com/aridot_/status/2117286296653648315
   - https://x.com/alextalksai/status/2117282806782992875
-forks: 922
-open_issues: 12
+forks: 931
+open_issues: 13
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 7387
+size_kb: 7690
 archived: false
-fetched_at: "2026-11-16T21:36:03Z"
+fetched_at: "2026-11-23T21:30:26Z"
 last_release: ""
 last_release_at: ""
 ---

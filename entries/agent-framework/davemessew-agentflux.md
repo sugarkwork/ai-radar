@@ -5,9 +5,9 @@ url: "https://github.com/davemessew/AgentFlux"
 repo: "davemessew/AgentFlux"
 flags: ["unverified"]
 risk_notes: "READMEによるとログイン機能はなく、単一ユーザー向けです。共有または公開アクセスにはアクセス制御層と適切なネットワーク設定が必要です。"
-stars: 182
-forks: 4
-open_issues: 1
+stars: 309
+forks: 3
+open_issues: 0
 size_kb: 1324
 language: "TypeScript"
 created: "2026-10-27"
@@ -15,13 +15,13 @@ updated: "2026-10-30"
 archived: false
 license: "Apache-2.0"
 commits_30d: 2
-commits_90d: 15
+commits_90d: 14
 commit_cadence: "monthly"
 type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/AIExplorerTim/status/2118910064606233060"]
-fetched_at: "2026-11-16T21:37:23Z"
+fetched_at: "2026-11-23T21:31:56Z"
 last_release: "v0.3.0"
 last_release_at: "2026-10-30"
 ---

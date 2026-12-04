@@ -4,15 +4,15 @@ name: "Claude Quickstarts"
 genre: "agent-framework"
 url: "https://github.com/anthropics/claude-quickstarts"
 license: "MIT"
-stars: 21070
+stars: 21152
 language: "Python"
 created: "2024-08-29"
 updated: "2026-11-06"
-forks: 3500
-open_issues: 244
-commits_30d: 5
+forks: 3507
+open_issues: 252
+commits_30d: 4
 commit_cadence: "weekly"
-commits_90d: 28
+commits_90d: 25
 size_kb: 5848
 archived: false
 flags: ["unverified"]
@@ -22,7 +22,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/N01ennn/status/2117681136306393357"]
-fetched_at: "2026-11-16T21:36:20Z"
+fetched_at: "2026-11-23T21:30:42Z"
 last_release: ""
 last_release_at: ""
 ---

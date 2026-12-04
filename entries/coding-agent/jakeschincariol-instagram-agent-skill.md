@@ -3,9 +3,9 @@ name: "The Instagram agent skill"
 genre: "coding-agent"
 url: "https://github.com/Jakeschincariol/instagram-agent-skill"
 repo: "Jakeschincariol/instagram-agent-skill"
-stars: 6800
-forks: 1329
-open_issues: 61
+stars: 8607
+forks: 1548
+open_issues: 73
 size_kb: 75
 language: "Python"
 created: "2026-09-13"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/Ryrenz/status/2121629259655520446"]
-fetched_at: "2026-11-16T21:44:55Z"
+fetched_at: "2026-11-23T21:40:39Z"
 last_release: ""
 last_release_at: ""
 ---

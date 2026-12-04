@@ -3,8 +3,8 @@ name: "FreeMoCap"
 genre: "3d-motion"
 repo: "freemocap/freemocap"
 url: "https://github.com/freemocap/freemocap"
-stars: 10824
-forks: 1036
+stars: 10888
+forks: 1048
 open_issues: 190
 size_kb: 300461
 language: "TypeScript"
@@ -22,7 +22,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/Y0urDumble/status/2117396633889427646"]
-fetched_at: "2026-11-16T21:33:04Z"
+fetched_at: "2026-11-23T21:27:06Z"
 last_release_at: "2026-11-11"
 ---
 

@@ -4,16 +4,16 @@ name: "Blender"
 genre: "3d-motion"
 url: "https://github.com/blender/blender"
 license: "unknown"
-stars: 22112
+stars: 22385
 language: "C++"
 created: "2019-10-09"
-updated: "2026-11-16"
-forks: 3610
+updated: "2026-11-23"
+forks: 3659
 open_issues: 0
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 1456421
+size_kb: 1475230
 archived: false
 flags: ["unverified"]
 risk_notes: "GitHubミラーの最新リリース、発見投稿のClaudeによる全工程自動化、外部MCPとの接続、総費用、制作結果は未確認。レンダリング速度や画質の独立実測は行っていない。 GitHub APIでライセンスを確認できていません。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/Y0urDumble/status/2117030430507401326"]
-fetched_at: "2026-11-16T21:32:09Z"
+fetched_at: "2026-11-23T21:26:15Z"
 last_release: ""
 last_release_at: ""
 ---

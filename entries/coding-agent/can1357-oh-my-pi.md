@@ -3,13 +3,13 @@ repo: "can1357/oh-my-pi"
 name: "oh-my-pi"
 genre: "coding-agent"
 url: "https://github.com/can1357/oh-my-pi"
-stars: 39203
-forks: 4489
-open_issues: 4930
-size_kb: 821633
+stars: 39738
+forks: 4592
+open_issues: 5098
+size_kb: 846309
 language: "TypeScript"
 created: "2025-12-31"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/opensourcelab9/status/2114967848775041508"]
-fetched_at: "2026-11-16T21:42:49Z"
-last_release: "v18.21.0"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:38:20Z"
+last_release: "v19.1.1"
+last_release_at: "2026-11-23"
 ---
 
 # oh-my-pi — LSPを統合した端末向けAIコーディングエージェント

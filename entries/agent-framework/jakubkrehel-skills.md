@@ -4,10 +4,10 @@ name: jakubkrehel/skills（UI デザインスキル集）
 genre: agent-framework
 url: https://github.com/jakubkrehel/skills
 license: MIT
-stars: 12250
+stars: 12620
 language: Markdown
 created: 2026-07-10
-updated: "2026-11-16"
+updated: "2026-11-19"
 added: 2026-11-05
 first_seen: 2026-10-22
 source_post: https://x.com/sumika45379/status/2113397508152111418
@@ -15,14 +15,14 @@ sources:
   - https://jakub.kr/skills
 flags: []
 risk_notes: ""
-forks: 478
-open_issues: 0
-size_kb: 792
+forks: 493
+open_issues: 1
+size_kb: 882
 archived: false
-commits_30d: 40
-commits_90d: 100
+commits_30d: 49
+commits_90d: 90
 commit_cadence: "daily"
-fetched_at: "2026-11-16T21:38:34Z"
+fetched_at: "2026-11-23T21:33:20Z"
 last_release: ""
 last_release_at: ""
 ---

@@ -4,16 +4,16 @@ genre: "agent-framework"
 url: "https://github.com/EngChooN/ai-office"
 repo: "EngChooN/ai-office"
 license: "MIT"
-stars: 36
+stars: 38
 language: "TypeScript"
 created: "2026-10-25"
-updated: "2026-11-16"
+updated: "2026-11-23"
 forks: 9
-open_issues: 3
+open_issues: 0
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 231121
+size_kb: 253799
 archived: false
 flags: ["unverified"]
 risk_notes: "Windowsでは通知、アプリ外で開始したスタッフへの質問処理、画面キャプチャは未対応。タスク結果の確認にはGit for WindowsとGitHub CLIが必要で、実運用で未検証。Mac版はApple Silicon専用で署名・公証されていない。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-16"
 first_seen: "2026-11-16"
 sources: ["https://x.com/dextune/status/2119074897087570318"]
-fetched_at: "2026-11-16T21:37:47Z"
-last_release: "v1.4.2"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:32:26Z"
+last_release: "v1.6.0"
+last_release_at: "2026-11-23"
 ---
 
 # AI Office

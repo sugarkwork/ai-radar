@@ -3,16 +3,16 @@ repo: "scenario-labs/blender-plugin"
 name: "Scenario for Blender"
 genre: "3d-motion"
 url: "https://github.com/scenario-labs/blender-plugin"
-stars: 1032
-forks: 106
-open_issues: 54
-size_kb: 96743
+stars: 1072
+forks: 116
+open_issues: 59
+size_kb: 96806
 language: "Python"
 created: "2026-08-30"
-updated: "2026-11-13"
+updated: "2026-11-20"
 archived: false
 license: "GPL-3.0"
-commits_30d: 74
+commits_30d: 36
 commits_90d: 100
 commit_cadence: "daily"
 last_release: "blender-plugin-v0.13.1"
@@ -23,7 +23,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/Y0urDumble/status/2115534594854551771"]
-fetched_at: "2026-11-16T21:34:52Z"
+fetched_at: "2026-11-23T21:29:06Z"
 ---
 
 # Scenario for Blender — PBR素材の生成・適用とローカルMCP連携

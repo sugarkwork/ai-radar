@@ -4,27 +4,27 @@ name: "Agent Skills"
 genre: "coding-agent"
 url: "https://github.com/addyosmani/agent-skills"
 license: "MIT"
-stars: 118297
+stars: 119979
 language: "JavaScript"
 created: "2026-02-15"
-updated: "2026-11-14"
-forks: 12355
+updated: "2026-11-18"
+forks: 12466
 open_issues: 130
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 1971
+size_kb: 2001
 archived: false
 author: "Addy Osmani"
-last_release: "0.6.16"
-last_release_at: "2026-11-14"
+last_release: "0.6.17"
+last_release_at: "2026-11-18"
 flags: ["unverified"]
 risk_notes: "品質改善の効果はメンテナ自身の trigger/挙動 eval と著者の主張に限られ、独立した第三者ベンチマークは未確認。コードを実行するツールではなく指示文の集合なので、効果はホストのモデルとルーティング精度に依存し、evals/README.md 自身が発火の不安定さ（TDD 系が 6 回中 1 回）を記録している。browser-testing-with-devtools は chrome-devtools MCP と実ブラウザが必須で、--autoConnect ではログイン済みプロファイルに触れるため取り扱いに注意。"
 type: "repo"
 added: "2026-11-09"
 first_seen: "2026-11-09"
 sources: ["https://x.com/sumika45379/status/2112884125120319643"]
-fetched_at: "2026-11-16T21:42:17Z"
+fetched_at: "2026-11-23T21:37:34Z"
 ---
 
 # Agent Skills — AIコーディングエージェント向け開発スキル25個（Addy Osmani）

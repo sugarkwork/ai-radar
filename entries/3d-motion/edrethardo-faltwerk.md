@@ -6,7 +6,7 @@ url: "https://github.com/edrethardo/Faltwerk"
 author: "Aaron Nowak (@edrethardo) / James Kane (@jameskane05) — co-developer, testing, feedback"
 repo: "edrethardo/Faltwerk"
 license: "MIT"
-stars: 47
+stars: 49
 language: "Python"
 created: "2026-10-27"
 updated: "2026-11-14"
@@ -21,7 +21,7 @@ commits_30d: 4
 commit_cadence: "weekly"
 size_kb: 1429
 archived: false
-fetched_at: "2026-11-16T21:32:48Z"
+fetched_at: "2026-11-23T21:26:51Z"
 source_post: "https://www.linkedin.com/posts/james-c-kane_can-i-interest-anyone-in-a-tiny-angry-james-ugcPost-7523402576223203328-Bdc8/"
 commits_90d: 4
 last_release: ""

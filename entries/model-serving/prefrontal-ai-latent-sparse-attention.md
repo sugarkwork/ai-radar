@@ -5,7 +5,7 @@ genre: model-serving
 url: https://github.com/Prefrontal-AI/latent-sparse-attention
 author: Prefrontal AI
 license: Apache-2.0
-stars: 468
+stars: 474
 language: Python
 created: 2026-10-27
 updated: "2026-11-16"
@@ -15,14 +15,14 @@ source_post: https://x.com/_avichawla/status/2117578508918772134
 sources:
   - https://arxiv.org/abs/2610.42147
   - https://x.com/QwenAIFans/status/2117537750689947650
-forks: 60
-open_issues: 7
+forks: 63
+open_issues: 6
 commits_30d: 23
 commits_90d: 23
 commit_cadence: "daily"
 size_kb: 3817
 archived: false
-fetched_at: "2026-11-16T21:57:30Z"
+fetched_at: "2026-11-23T21:53:56Z"
 last_release: ""
 last_release_at: ""
 ---

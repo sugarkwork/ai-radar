@@ -5,23 +5,25 @@ url: "https://github.com/firstintent/ccteam"
 repo: "firstintent/ccteam"
 flags: ["unverified"]
 risk_notes: "README excerpt does not specify the complete dependency list or installation requirements."
-stars: 649
+stars: 648
 forks: 29
-open_issues: 8
-size_kb: 30247
+open_issues: 10
+size_kb: 30918
 language: "Rust"
 created: "2026-05-04"
-updated: "2026-11-14"
+updated: "2026-11-21"
 archived: false
 license: "MIT"
-commits_30d: 37
+commits_30d: 28
 commits_90d: 100
 commit_cadence: "daily"
 type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/ruyi3699/status/2119097797081501791"]
-fetched_at: "2026-11-16T21:15:45.726390+00:00"
+fetched_at: "2026-11-23T21:32:37Z"
+last_release: "v0.13.2"
+last_release_at: "2026-11-08"
 ---
 
 # ccteam

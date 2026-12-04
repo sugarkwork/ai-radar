@@ -15,16 +15,16 @@ repo: "cactus-compute/cactus"
 license: "Apache-2.0"
 language: "Python"
 created: "2026-02-24"
-updated: "2026-11-16"
-stars: 14775
-forks: 1040
-open_issues: 5
-commits_30d: 30
+updated: "2026-11-23"
+stars: 14898
+forks: 1053
+open_issues: 12
+commits_30d: 27
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 4857
+size_kb: 4874
 archived: false
-fetched_at: "2026-11-16T21:55:51Z"
+fetched_at: "2026-11-23T21:51:54Z"
 last_release: ""
 last_release_at: ""
 ---

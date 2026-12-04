@@ -3,18 +3,18 @@ repo: "Manavarya09/design-extract"
 name: "designlang"
 genre: "mcp-server"
 url: "https://github.com/Manavarya09/design-extract"
-stars: 5119
-forks: 425
+stars: 5196
+forks: 430
 open_issues: 20
-size_kb: 15935
+size_kb: 16331
 language: "HTML"
 created: "2026-04-15"
-updated: "2026-11-13"
+updated: "2026-11-18"
 archived: false
 license: "MIT"
-commits_30d: 25
-commits_90d: 88
-commit_cadence: "daily"
+commits_30d: 15
+commits_90d: 79
+commit_cadence: "weekly"
 last_release: "v13.3.2"
 flags: ["unverified"]
 risk_notes: "最新リリースの公開日時は未確認。抽出精度、サイト間での再現性、CLI・MCP の実動作は未検証。README の出力例は作者による掲載例。"
@@ -22,7 +22,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/thegreatest_sv/status/2117324109478507007"]
-fetched_at: "2026-11-16T21:54:37Z"
+fetched_at: "2026-11-23T21:50:32Z"
 last_release_at: "2026-09-23"
 ---
 

@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/diego3g/craft"
 repo: "diego3g/craft"
 license: "unknown"
-stars: 186
+stars: 447
 language: "JavaScript"
 created: "2026-11-15"
-updated: "2026-11-17"
-forks: 7
+updated: "2026-11-23"
+forks: 23
 open_issues: 0
-commits_30d: 23
+commits_30d: 30
 commit_cadence: "daily"
-commits_90d: 23
-size_kb: 208
+commits_90d: 30
+size_kb: 256
 archived: false
 flags: ["unverified"]
 risk_notes: "READMEではFigmaアダプターは実際の実行で未テストとされています。GitHub APIのlicense値はunknownですが、READMEのLicense欄はMITです。 GitHub APIでライセンスを確認できていません。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/GitTrend0x/status/2122653626900332544"]
-fetched_at: "2026-11-17T23:29:52.235866+00:00"
+fetched_at: "2026-11-23T21:39:18Z"
+last_release: "v0.8.0"
+last_release_at: "2026-11-23"
 ---
 
 # craft

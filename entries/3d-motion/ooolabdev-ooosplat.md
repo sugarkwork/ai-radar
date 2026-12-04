@@ -4,16 +4,16 @@ genre: "3d-motion"
 url: "https://github.com/ooolabdev/ooosplat"
 repo: "ooolabdev/ooosplat"
 license: "Apache-2.0"
-stars: 2545
+stars: 2614
 language: "Rust"
 created: "2026-08-15"
-updated: "2026-11-15"
-forks: 302
-open_issues: 23
-commits_30d: 35
+updated: "2026-11-20"
+forks: 310
+open_issues: 24
+commits_30d: 34
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 16159
+size_kb: 14628
 archived: false
 flags: ["unverified"]
 risk_notes: "READMEの記述に基づく紹介。実機での動作や生成品質は独立検証していない。LinuxはUbuntu 24.04 LTS x86_64のAlphaで、CPU-onlyソフトウェア描画は未検証。macOSはApple Silicon向け未署名・未公証Alpha。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/awe0_io/status/2119268269979025464"]
-fetched_at: "2026-11-18T13:25:20.746260+00:00"
+fetched_at: "2026-11-23T21:28:29Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # OOOSplat

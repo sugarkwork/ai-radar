@@ -5,7 +5,7 @@ genre: agent-framework
 url: https://github.com/RUC-NLPIR/CoworkOS
 author: RUC-NLPIR（中国人民大学 NLP 研究室）
 license: MIT
-stars: 176
+stars: 181
 language: JavaScript
 created: 2026-11-03
 updated: "2026-11-03"
@@ -15,7 +15,7 @@ source_post: https://x.com/wildmindai/status/2117717765696241875
 sources:
   - https://coworkos-ai.github.io/
   - https://arxiv.org/abs/2611.03178
-forks: 17
+forks: 20
 open_issues: 5
 commits_30d: 17
 commits_90d: 17
@@ -23,7 +23,7 @@ commit_cadence: "weekly"
 last_release: "v0.1.3"
 size_kb: 10416
 archived: false
-fetched_at: "2026-11-16T21:40:46Z"
+fetched_at: "2026-11-23T21:35:58Z"
 last_release_at: "2026-11-03"
 ---
 

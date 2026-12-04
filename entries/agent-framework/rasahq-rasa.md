@@ -5,8 +5,8 @@ url: "https://github.com/RasaHQ/rasa"
 repo: "RasaHQ/rasa"
 flags: ["unverified"]
 risk_notes: "現在メンテナンスモード。READMEは後継としてHello RasaとCALMを案内している。"
-stars: 21388
-forks: 4906
+stars: 21403
+forks: 4910
 open_issues: 161
 size_kb: 1707110
 language: "Python"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/RoundtableSpace/status/2119161717586366650"]
-fetched_at: "2026-11-17T06:33:53.672949+00:00"
+fetched_at: "2026-11-23T21:35:49Z"
+last_release: "3.6.21"
+last_release_at: "2025-01-14"
 ---
 
 # Rasa Open Source

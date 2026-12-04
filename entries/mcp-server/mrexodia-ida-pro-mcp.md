@@ -4,11 +4,11 @@ genre: "mcp-server"
 url: "https://github.com/mrexodia/ida-pro-mcp"
 repo: "mrexodia/ida-pro-mcp"
 license: "MIT"
-stars: 13525
+stars: 13550
 language: "Python"
 created: "2025-03-25"
 updated: "2026-11-12"
-forks: 1660
+forks: 1667
 open_issues: 59
 commits_30d: 2
 commit_cadence: "monthly"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/RealMarvelX/status/2119329098929426902"]
-fetched_at: "2026-11-19T07:21:41.307599+00:00"
+fetched_at: "2026-11-23T21:50:47Z"
+last_release: "1.4.0"
+last_release_at: "2025-10-06"
 ---
 
 # IDA Pro MCP

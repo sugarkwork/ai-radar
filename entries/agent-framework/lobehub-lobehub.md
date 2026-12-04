@@ -15,19 +15,19 @@ repo: "lobehub/lobehub"
 license: "NOASSERTION"
 language: "TypeScript"
 created: "2023-05-21"
-updated: "2026-11-16"
-stars: 85642
-forks: 16345
-open_issues: 1378
+updated: "2026-11-23"
+stars: 86051
+forks: 16351
+open_issues: 1449
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 629794
+size_kb: 662210
 archived: false
-fetched_at: "2026-11-16T21:39:06Z"
+fetched_at: "2026-11-23T21:34:03Z"
 license_detail: "原チェックのLICENSE/README解釈: LobeHub Community License。APIのSPDX判定とは別。利用前に現行本文を確認。"
-last_release: "v2.3.3"
-last_release_at: "2026-11-12"
+last_release: "v2.3.5"
+last_release_at: "2026-11-22"
 ---
 
 # lobehub/lobehub

@@ -4,26 +4,26 @@ name: "MotionSites Web Builder"
 genre: "coding-agent"
 url: "https://github.com/Motionsites-AI/claude-skill"
 license: "unknown"
-stars: 2160
-forks: 221
-open_issues: 2
-size_kb: 1942
+stars: 2484
+forks: 258
+open_issues: 3
+size_kb: 8963
 language: "Python"
 created: "2026-10-26"
-updated: "2026-10-26"
+updated: "2026-11-23"
 archived: false
-commits_30d: 2
-commits_90d: 2
-commit_cadence: "monthly"
-last_release: "v1.0.0"
+commits_30d: 4
+commits_90d: 4
+commit_cadence: "weekly"
+last_release: "v2.0.0"
 flags: ["unverified"]
 risk_notes: "['作者のREADMEで手順を確認した。導入、スクリーンショットによる修正ループ、生成品質、外部配信素材の到達性は実測していない。', 'GitHubの公開ページで最新タグを確認した。公開日時の年とタイムゾーンは取得できなかった。'] GitHub APIでライセンスを確認できていません。"
 type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/opensourcelab9/status/2117504564941508613"]
-fetched_at: "2026-11-16T21:46:13Z"
-last_release_at: "2026-10-26"
+fetched_at: "2026-11-23T21:41:58Z"
+last_release_at: "2026-11-23"
 ---
 
 # MotionSites Web Builder — ページを実装し、スクリーンショットで点検するClaudeスキル

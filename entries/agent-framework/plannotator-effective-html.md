@@ -5,7 +5,7 @@ genre: agent-framework
 url: https://github.com/plannotator/effective-html
 author: Plannotator（backnotprop）
 license: MIT
-stars: 4193
+stars: 4304
 language: HTML
 created: 2026-06-09
 updated: "2026-10-31"
@@ -14,14 +14,14 @@ first_seen: 2026-11-04
 source_post: https://x.com/awe0_io/status/2117992033130537470
 sources:
   - https://www.effectivehtml.com/
-forks: 288
-open_issues: 6
+forks: 295
+open_issues: 7
 commits_30d: 4
 commits_90d: 8
 commit_cadence: "weekly"
 size_kb: 20188
 archived: false
-fetched_at: "2026-11-16T21:40:27Z"
+fetched_at: "2026-11-23T21:35:36Z"
 last_release: ""
 last_release_at: ""
 ---

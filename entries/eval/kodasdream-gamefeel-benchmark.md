@@ -15,16 +15,16 @@ repo: "kodasdream/gamefeel-benchmark"
 license: "unknown"
 language: "JavaScript"
 created: "2026-10-16"
-updated: "2026-11-16"
-stars: 16
+updated: "2026-11-23"
+stars: 18
 forks: 0
 open_issues: 0
-commits_30d: 51
-commits_90d: 52
+commits_30d: 82
+commits_90d: 84
 commit_cadence: "daily"
-size_kb: 818
+size_kb: 436
 archived: false
-fetched_at: "2026-11-16T21:49:28Z"
+fetched_at: "2026-11-23T21:45:21Z"
 last_release: ""
 last_release_at: ""
 ---

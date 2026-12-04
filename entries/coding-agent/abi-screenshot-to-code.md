@@ -4,12 +4,12 @@ genre: "coding-agent"
 url: "https://github.com/abi/screenshot-to-code"
 repo: "abi/screenshot-to-code"
 license: "MIT"
-stars: 81296
+stars: 81403
 language: "Python"
 created: "2023-11-14"
 updated: "2026-11-15"
-forks: 9957
-open_issues: 150
+forks: 9964
+open_issues: 148
 commits_30d: 4
 commit_cadence: "weekly"
 commits_90d: 6
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/RealMarvelX/status/2119329098929426902"]
-fetched_at: "2026-11-19T07:27:23.647244+00:00"
+fetched_at: "2026-11-23T21:37:30Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Screenshot to Code

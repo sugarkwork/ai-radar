@@ -4,15 +4,15 @@ genre: "3d-motion"
 url: "https://github.com/pmndrs/react-three-fiber"
 repo: "pmndrs/react-three-fiber"
 license: "MIT"
-stars: 33774
+stars: 33899
 language: "TypeScript"
 created: "2019-02-25"
 updated: "2026-10-21"
-forks: 2111
-open_issues: 26
+forks: 2129
+open_issues: 27
 commits_30d: 0
 commit_cadence: "monthly"
-commits_90d: 44
+commits_90d: 43
 size_kb: 31505
 archived: false
 flags: ["unverified"]
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/thegreatest_sv/status/2118374136799985771"]
-fetched_at: "2026-11-16T21:34:39Z"
+fetched_at: "2026-11-23T21:28:50Z"
 last_release: "v9.8.2"
 last_release_at: "2026-10-15"
 ---

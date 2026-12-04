@@ -4,7 +4,7 @@ name: "pixelfx"
 genre: image-gen
 url: "https://github.com/patch-gg/pixelfx"
 license: "MIT"
-stars: 7750
+stars: 8875
 language: "JavaScript"
 created: "2026-10-30"
 updated: "2026-11-13"
@@ -13,14 +13,14 @@ sources:
   - "https://x.com/daaihq/status/2117446567284367459"
 flags: []
 risk_notes: ""
-forks: 1018
-open_issues: 13
+forks: 1163
+open_issues: 17
 commits_30d: 10
 commits_90d: 10
 commit_cadence: "weekly"
 size_kb: 25365
 archived: false
-fetched_at: "2026-11-16T21:52:20Z"
+fetched_at: "2026-11-23T21:48:19Z"
 last_release: ""
 last_release_at: ""
 ---

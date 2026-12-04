@@ -5,23 +5,23 @@ url: "https://github.com/Teddarific/skills"
 repo: "Teddarific/skills"
 flags: ["unverified"]
 risk_notes: "README記載のインストール方法や実行条件は未検証です。ライセンスはAPIでunknownと確認されています。 GitHub APIでライセンスを確認できていません。"
-stars: 19
+stars: 20
 forks: 1
 open_issues: 1
-size_kb: 8468
+size_kb: 8520
 language: "JavaScript"
 created: "2026-10-14"
-updated: "2026-10-14"
+updated: "2026-11-23"
 archived: false
 license: "unknown"
-commits_30d: 0
-commits_90d: 3
-commit_cadence: "monthly"
+commits_30d: 16
+commits_90d: 19
+commit_cadence: "weekly"
 type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/sumika45379/status/2116730700246417903"]
-fetched_at: "2026-11-16T21:47:52Z"
+fetched_at: "2026-11-23T21:44:09Z"
 last_release: ""
 last_release_at: ""
 ---

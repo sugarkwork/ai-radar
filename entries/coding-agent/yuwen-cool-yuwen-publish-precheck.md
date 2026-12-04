@@ -4,7 +4,7 @@ genre: "coding-agent"
 url: "https://github.com/yuwen-cool/yuwen-publish-precheck"
 repo: "yuwen-cool/yuwen-publish-precheck"
 license: "MIT"
-stars: 816
+stars: 820
 language: "Python"
 created: "2026-07-15"
 updated: "2026-10-08"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/ruyi3699/status/2118862747832025357"]
-fetched_at: "2026-11-16T21:48:35Z"
+fetched_at: "2026-11-23T21:44:58Z"
 last_release: "v1.0.6"
 last_release_at: "2026-09-16"
 ---

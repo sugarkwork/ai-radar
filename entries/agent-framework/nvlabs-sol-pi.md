@@ -5,24 +5,24 @@ genre: agent-framework
 url: https://github.com/NVlabs/SoL-Pi
 author: NVIDIA / NTU / MIT（NVlabs）
 license: MIT
-stars: 3683
+stars: 3697
 language: TypeScript
 created: 2026-09-02
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: 2026-11-04
 first_seen: 2026-11-03
 source_post: https://x.com/AnnatarXBT/status/2117516376201998782
 sources:
   - https://nvlabs.github.io/SoL-Pi/
   - https://arxiv.org/abs/2609.20519
-forks: 303
-open_issues: 92
-commits_30d: 3
-commits_90d: 73
+forks: 304
+open_issues: 96
+commits_30d: 2
+commits_90d: 75
 commit_cadence: "monthly"
-size_kb: 30370
+size_kb: 30555
 archived: false
-fetched_at: "2026-11-16T21:39:46Z"
+fetched_at: "2026-11-23T21:34:53Z"
 last_release: ""
 last_release_at: ""
 ---

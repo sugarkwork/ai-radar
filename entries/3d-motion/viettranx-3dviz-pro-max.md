@@ -5,8 +5,8 @@ genre: "3d-motion"
 url: "https://github.com/viettranx/3dviz-pro-max"
 flags: ["unverified"]
 risk_notes: "描画・導入は独立に再現していない。README掲載の作者評価は各条件1件で、品質向上の一般化は未確認。作者資料でもCodexアプリへの導入とClaude Codeのマーケットプレイス経由の導入は未検証。冒頭の村の映像はスキル開発前の素材で、再配布権は確認中。"
-stars: 1361
-forks: 157
+stars: 1478
+forks: 170
 open_issues: 1
 size_kb: 71449
 language: "JavaScript"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/CryptooGG_/status/2119312343892976064"]
-fetched_at: "2026-11-16T21:35:24Z"
+fetched_at: "2026-11-23T21:29:43Z"
 last_release: ""
 last_release_at: ""
 ---

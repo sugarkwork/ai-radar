@@ -10,8 +10,8 @@ created: "2026-03-02"
 updated: "2026-10-22"
 forks: 4
 open_issues: 0
-commits_30d: 2
-commit_cadence: "monthly"
+commits_30d: 0
+commit_cadence: "stale"
 commits_90d: 2
 size_kb: 1667
 archived: false
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/joejossy_12/status/2119201345802490283"]
-fetched_at: "2026-11-19T05:10:23.077064+00:00"
+fetched_at: "2026-11-23T21:31:05Z"
+last_release: "v1.4.7"
+last_release_at: "2026-07-09"
 ---
 
 # OpenClaw Extension

@@ -4,11 +4,11 @@ genre: "finance-quant"
 url: "https://github.com/calesthio/BreakoutAnalysis"
 repo: "calesthio/BreakoutAnalysis"
 license: "MIT"
-stars: 286
+stars: 288
 language: "Python"
 created: "2025-07-12"
 updated: "2026-02-23"
-forks: 70
+forks: 72
 open_issues: 0
 commits_30d: 0
 commit_cadence: "stale"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/bkdgiffug/status/2119409853064200347"]
-fetched_at: "2026-11-22T04:27:28.399795+00:00"
+fetched_at: "2026-11-23T21:46:01Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # BreakoutAnalysis

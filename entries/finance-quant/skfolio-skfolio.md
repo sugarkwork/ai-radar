@@ -4,10 +4,10 @@ name: skfolio
 genre: finance-quant
 url: https://github.com/skfolio/skfolio
 license: BSD-3-Clause
-stars: 2651
+stars: 2671
 language: Python
 created: 2023-12-14
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: 2026-11-05
 first_seen: 2026-11-05
 source_post: https://x.com/roundtablespace/status/2118172700757889191
@@ -15,16 +15,16 @@ sources:
   - https://skfolio.org
 flags: []
 risk_notes: ""
-forks: 316
-open_issues: 38
-commits_30d: 81
+forks: 320
+open_issues: 33
+commits_30d: 63
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 18047
+size_kb: 17976
 archived: false
-fetched_at: "2026-11-16T21:51:02Z"
-last_release: "v1.12.17"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:46:57Z"
+last_release: "v1.14.4"
+last_release_at: "2026-11-20"
 ---
 
 # skfolio

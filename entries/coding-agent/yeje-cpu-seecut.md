@@ -5,8 +5,8 @@ url: "https://github.com/YeJe-cpu/SeeCut"
 flags: ["unverified"]
 risk_notes: "README says the workflow has only been tested on macOS. The author reports Claude Code tested and other skill-capable agents theoretically compatible; those other agents are not independently verified here. An Antigravity CLI account and sufficient usage quota are required for video review and self-iteration. GitHub APIでライセンスを確認できていません。"
 repo: "YeJe-cpu/SeeCut"
-stars: 464
-forks: 85
+stars: 486
+forks: 89
 open_issues: 0
 size_kb: 301
 language: "JavaScript"
@@ -14,14 +14,14 @@ created: "2026-09-25"
 updated: "2026-10-30"
 archived: false
 license: "unknown"
-commits_30d: 2
+commits_30d: 1
 commits_90d: 11
 commit_cadence: "monthly"
 type: "repo"
 added: "2026-11-12"
 first_seen: "2026-11-12"
 sources: ["https://x.com/ganfanren_ai/status/2118557404522824008"]
-fetched_at: "2026-11-16T21:48:27Z"
+fetched_at: "2026-11-23T21:44:52Z"
 last_release: "demo-v1"
 last_release_at: "2026-09-25"
 ---

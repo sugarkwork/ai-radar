@@ -4,10 +4,10 @@ name: Lightweight Charts
 genre: finance-quant
 url: https://github.com/tradingview/lightweight-charts
 license: Apache-2.0
-stars: 17878
+stars: 17957
 language: TypeScript
 created: 2019-05-24
-updated: "2026-11-16"
+updated: "2026-11-18"
 added: 2026-11-05
 first_seen: 2026-11-05
 source_post: https://x.com/roundtablespace/status/2118172700757889191
@@ -15,14 +15,14 @@ sources:
   - https://tradingview.github.io/lightweight-charts/
 flags: []
 risk_notes: ""
-forks: 2717
-open_issues: 105
+forks: 2740
+open_issues: 117
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 269505
+size_kb: 269948
 archived: false
-fetched_at: "2026-11-16T21:51:20Z"
+fetched_at: "2026-11-23T21:47:12Z"
 last_release: "v5.3.0"
 last_release_at: "2026-11-10"
 ---

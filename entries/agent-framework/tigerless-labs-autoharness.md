@@ -9,11 +9,11 @@ created: "2026-06-09"
 updated: "2026-11-12"
 commit_cadence: "daily"
 archived: false
-stars: 11145
-forks: 666
-open_issues: 15
+stars: 11141
+forks: 671
+open_issues: 16
 size_kb: 1304
-commits_30d: 100
+commits_30d: 88
 commits_90d: 100
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/CY160909/status/2120278073715396948"]
-fetched_at: "2026-11-16T21:41:26Z"
+fetched_at: "2026-11-23T21:36:41Z"
 last_release: ""
 last_release_at: ""
 ---

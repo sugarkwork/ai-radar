@@ -4,16 +4,16 @@ genre: "coding-agent"
 url: "https://github.com/owoevan-dev/music-skill"
 repo: "owoevan-dev/music-skill"
 license: "MIT"
-stars: 241
+stars: 274
 language: "Python"
 created: "2026-11-02"
-updated: "2026-11-17"
-forks: 29
-open_issues: 0
-commits_30d: 45
+updated: "2026-11-23"
+forks: 32
+open_issues: 1
+commits_30d: 48
 commit_cadence: "daily"
-commits_90d: 45
-size_kb: 62764
+commits_90d: 48
+size_kb: 61975
 archived: false
 flags: ["unverified"]
 risk_notes: "READMEで参照されるInstall節の内容は確認できていないため、レンダラーや音源バンクの詳細な依存関係・導入条件は未確認です。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/GitTrend0x/status/2122653626900332544"]
-fetched_at: "2026-11-17T23:27:40.947791+00:00"
+fetched_at: "2026-11-23T21:42:46Z"
+last_release: "v0.9.2"
+last_release_at: "2026-11-23"
 ---
 
 # music-skill

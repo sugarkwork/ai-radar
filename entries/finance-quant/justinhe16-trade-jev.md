@@ -3,17 +3,17 @@ repo: "justinhe16/trade-jev"
 name: "trade-jev"
 genre: "finance-quant"
 url: "https://github.com/justinhe16/trade-jev"
-stars: 13
+stars: 14
 forks: 3
 open_issues: 1
-size_kb: 1042
+size_kb: 1090
 language: "Python"
 created: "2026-09-17"
-updated: "2026-11-13"
+updated: "2026-11-18"
 archived: false
 license: "MIT"
-commits_30d: 20
-commits_90d: 25
+commits_30d: 21
+commits_90d: 27
 commit_cadence: "daily"
 flags: ["unverified"]
 risk_notes: "コードの実行と損益の独立再計算は未実施。別期間での成績、実約定での損益、現行のAPI・市場データ料金、最新リリースは未確認。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/thegreatest_sv/status/2115461838607659474"]
-fetched_at: "2026-11-16T21:50:28Z"
+fetched_at: "2026-11-23T21:46:28Z"
 last_release: ""
 last_release_at: ""
 ---

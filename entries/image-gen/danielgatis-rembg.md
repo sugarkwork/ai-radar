@@ -4,15 +4,15 @@ genre: "image-gen"
 url: "https://github.com/danielgatis/rembg"
 repo: "danielgatis/rembg"
 license: "MIT"
-stars: 25527
+stars: 25651
 language: "Python"
 created: "2020-08-10"
 updated: "2026-11-06"
-forks: 2500
+forks: 2511
 open_issues: 2
-commits_30d: 9
+commits_30d: 5
 commit_cadence: "weekly"
-commits_90d: 19
+commits_90d: 18
 size_kb: 89581
 archived: false
 flags: ["unverified"]
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/cryptowluha/status/2118618563703394414"]
-fetched_at: "2026-11-16T21:51:51Z"
+fetched_at: "2026-11-23T21:47:50Z"
 last_release: "v2.0.87"
 last_release_at: "2026-11-06"
 ---

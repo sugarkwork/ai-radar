@@ -4,11 +4,11 @@ genre: "coding-agent"
 url: "https://github.com/v1ktorrr0x/antigravity-filter-bypass"
 repo: "v1ktorrr0x/antigravity-filter-bypass"
 license: "unknown"
-stars: 525
+stars: 537
 language: "Python"
 created: "2026-11-05"
 updated: "2026-11-06"
-forks: 143
+forks: 146
 open_issues: 1
 commits_30d: 5
 commit_cadence: "weekly"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/mingzi206/status/2119348019447423476"]
-fetched_at: "2026-11-19T13:11:54.307765+00:00"
+fetched_at: "2026-11-23T21:44:22Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # antigravity-filter-bypass

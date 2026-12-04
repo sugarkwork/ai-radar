@@ -3,8 +3,8 @@ name: "react-postprocessing"
 genre: "3d-motion"
 url: "https://github.com/pmndrs/react-postprocessing"
 repo: "pmndrs/react-postprocessing"
-stars: 1640
-forks: 171
+stars: 1737
+forks: 184
 open_issues: 12
 size_kb: 16933
 language: "TypeScript"
@@ -12,16 +12,16 @@ created: "2020-05-07"
 updated: "2026-10-21"
 archived: false
 license: "MIT"
-commits_30d: 7
-commits_90d: 57
-commit_cadence: "weekly"
+commits_30d: 0
+commits_90d: 49
+commit_cadence: "monthly"
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
 type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/thegreatest_sv/status/2118724335905148990"]
-fetched_at: "2026-11-16T21:34:35Z"
+fetched_at: "2026-11-23T21:28:45Z"
 last_release: "v3.2.2"
 last_release_at: "2026-10-21"
 ---

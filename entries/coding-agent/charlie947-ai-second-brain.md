@@ -5,8 +5,8 @@ url: "https://github.com/charlie947/ai-second-brain"
 flags: ["unverified"]
 risk_notes: "README記載の機能・動作条件は独立検証していない。ChatGPTのエクスポートには1〜3日の待ち時間がかかる場合があると記載。"
 repo: "charlie947/ai-second-brain"
-stars: 240
-forks: 47
+stars: 253
+forks: 49
 open_issues: 0
 size_kb: 523
 language: "unknown"
@@ -14,14 +14,14 @@ created: "2026-04-17"
 updated: "2026-10-24"
 archived: false
 license: "MIT"
-commits_30d: 1
+commits_30d: 0
 commits_90d: 1
-commit_cadence: "monthly"
+commit_cadence: "stale"
 type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/Bober_smart/status/2116978958121964030"]
-fetched_at: "2026-11-16T21:42:57Z"
+fetched_at: "2026-11-23T21:38:29Z"
 last_release: ""
 last_release_at: ""
 ---

@@ -4,16 +4,16 @@ genre: "mcp-server"
 url: "https://github.com/oxylabs/web-api-mcp"
 repo: "oxylabs/web-api-mcp"
 license: "MIT"
-stars: 58
+stars: 76
 language: "Python"
 created: "2026-08-23"
-updated: "2026-11-09"
-forks: 9
+updated: "2026-11-23"
+forks: 11
 open_issues: 0
-commits_30d: 28
+commits_30d: 38
 commit_cadence: "daily"
-commits_90d: 70
-size_kb: 210
+commits_90d: 62
+size_kb: 1091
 archived: false
 flags: ["unverified"]
 risk_notes: "利用にはOxylabs Web APIキーが必要です。APIの料金・利用枠はREADMEに記載がなく、費用は確認できません。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/DivyanshT91162/status/2119134534134600107"]
-fetched_at: "2026-11-17T07:15:57.547500+00:00"
+fetched_at: "2026-11-23T21:50:53Z"
+last_release: "v0.3.0"
+last_release_at: "2026-11-19"
 ---
 
 # Oxylabs Web API — MCP Server

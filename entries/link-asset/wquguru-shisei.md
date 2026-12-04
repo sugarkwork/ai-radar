@@ -3,8 +3,8 @@ repo: "wquguru/shisei"
 name: "Shisei"
 genre: "link-asset"
 url: "https://github.com/wquguru/shisei"
-stars: 537
-forks: 112
+stars: 576
+forks: 124
 open_issues: 0
 size_kb: 258738
 language: "Python"
@@ -22,7 +22,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/dextune/status/2117483057343353195"]
-fetched_at: "2026-11-16T21:53:21Z"
+fetched_at: "2026-11-23T21:49:09Z"
 last_release_at: "2026-11-01"
 ---
 

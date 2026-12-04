@@ -4,16 +4,16 @@ genre: "agent-framework"
 url: "https://github.com/codepawl/creator-generalist"
 repo: "codepawl/creator-generalist"
 license: "MIT"
-stars: 216
+stars: 362
 language: "Python"
 created: "2026-11-06"
-updated: "2026-11-16"
-forks: 17
-open_issues: 0
-commits_30d: 56
+updated: "2026-11-23"
+forks: 35
+open_issues: 1
+commits_30d: 65
 commit_cadence: "daily"
-commits_90d: 56
-size_kb: 7870
+commits_90d: 65
+size_kb: 8015
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/CY160909/status/2119983884934734211"]
-fetched_at: "2026-11-16T21:37:12Z"
+fetched_at: "2026-11-23T21:31:42Z"
 last_release: ""
 last_release_at: ""
 ---

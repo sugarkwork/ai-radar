@@ -4,10 +4,10 @@ name: OpenUI
 genre: agent-framework
 url: https://github.com/thesysdev/openui
 license: MIT
-stars: 15274
+stars: 15462
 language: TypeScript
 created: 2024-12-02
-updated: "2026-11-16"
+updated: "2026-11-23"
 added: 2026-11-05
 first_seen: 2026-10-21
 source_post: https://x.com/opensourcelab9/status/2112793520318914852
@@ -15,16 +15,16 @@ sources:
   - https://www.openui.com
 flags: []
 risk_notes: ""
-forks: 1017
-open_issues: 215
-size_kb: 474955
+forks: 1032
+open_issues: 223
+size_kb: 477036
 archived: false
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-fetched_at: "2026-11-16T21:41:23Z"
-last_release: "@openuidev/react-components@0.0.3"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:36:37Z"
+last_release: "@openuidev/react-ui@0.18.12"
+last_release_at: "2026-11-23"
 ---
 
 # OpenUI

@@ -4,16 +4,16 @@ genre: "agent-framework"
 url: "https://github.com/murtaza-nasir/speakr"
 repo: "murtaza-nasir/speakr"
 license: "AGPL-3.0"
-stars: 4180
+stars: 4190
 language: "Python"
 created: "2025-05-05"
-updated: "2026-11-16"
-forks: 361
-open_issues: 6
+updated: "2026-11-21"
+forks: 362
+open_issues: 44
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 134628
+size_kb: 144918
 archived: false
 flags: ["unverified"]
 risk_notes: "料金はREADMEで確認できない。"
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/ruyi3699/status/2118768879308505192"]
-fetched_at: "2026-11-16T21:39:26Z"
-last_release: "v0.11.0"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:34:27Z"
+last_release: "v0.11.3"
+last_release_at: "2026-11-21"
 ---
 
 # Speakr

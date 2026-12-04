@@ -5,23 +5,23 @@ genre: "image-gen"
 url: "https://github.com/anhao/ai-pose-gallery-zh"
 flags: ["unverified"]
 risk_notes: "README に基づく。デモと各生成連携の動作、生成品質、クラウド API の料金、素材ごとの許諾、最新リリースは未確認。 GitHub APIでライセンスを確認できていません。"
-stars: 7097
-forks: 1809
+stars: 7942
+forks: 2068
 open_issues: 17
-size_kb: 1170001
+size_kb: 1163169
 language: "TypeScript"
 created: "2026-10-27"
-updated: "2026-11-04"
+updated: "2026-11-18"
 archived: false
 license: "unknown"
-commits_30d: 82
-commits_90d: 82
+commits_30d: 89
+commits_90d: 89
 commit_cadence: "daily"
 type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/ganfanren_ai/status/2118493023164334541"]
-fetched_at: "2026-11-16T21:51:38Z"
+fetched_at: "2026-11-23T21:47:35Z"
 last_release: ""
 last_release_at: ""
 ---

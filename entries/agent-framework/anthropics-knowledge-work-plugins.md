@@ -3,16 +3,16 @@ name: "Knowledge Work Plugins"
 genre: "agent-framework"
 url: "https://github.com/anthropics/knowledge-work-plugins"
 repo: "anthropics/knowledge-work-plugins"
-stars: 36290
-forks: 4008
-open_issues: 169
-size_kb: 6859
+stars: 36736
+forks: 4058
+open_issues: 176
+size_kb: 6849
 language: "Python"
 created: "2026-01-23"
-updated: "2026-11-13"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
-commits_30d: 32
+commits_30d: 28
 commits_90d: 100
 commit_cadence: "daily"
 flags: ["unverified"]
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/awe0_io/status/2118739120206045238"]
-fetched_at: "2026-11-16T21:36:24Z"
+fetched_at: "2026-11-23T21:30:45Z"
 last_release: ""
 last_release_at: ""
 ---

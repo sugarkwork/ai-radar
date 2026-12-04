@@ -7,13 +7,13 @@ license: "MIT"
 stars: 125
 language: "TypeScript"
 created: "2025-12-16"
-updated: "2026-11-18"
+updated: "2026-11-23"
 forks: 19
 open_issues: 10
-commits_30d: 13
+commits_30d: 14
 commit_cadence: "weekly"
-commits_90d: 13
-size_kb: 52799
+commits_90d: 14
+size_kb: 52946
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 依存関係。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/RealMarvelX/status/2119259433029033988"]
-fetched_at: "2026-11-18T07:14:38.713876+00:00"
+fetched_at: "2026-11-23T21:38:26Z"
+last_release: "v2.2.0"
+last_release_at: "2026-07-30"
 ---
 
 # FrontAgent

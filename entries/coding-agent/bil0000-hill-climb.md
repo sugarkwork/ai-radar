@@ -4,11 +4,11 @@ genre: "coding-agent"
 url: "https://github.com/Bil0000/Hill-Climb"
 repo: "Bil0000/Hill-Climb"
 license: "MIT"
-stars: 140
+stars: 146
 language: "Python"
 created: "2026-11-02"
 updated: "2026-11-12"
-forks: 5
+forks: 6
 open_issues: 3
 commits_30d: 8
 commit_cadence: "weekly"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/GitTrend0x/status/2122653626900332544"]
-fetched_at: "2026-11-17T23:27:49.107122+00:00"
+fetched_at: "2026-11-23T21:38:09Z"
+last_release: "v1.1.0"
+last_release_at: "2026-11-12"
 ---
 
 # Hill Climb

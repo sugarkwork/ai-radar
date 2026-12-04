@@ -4,16 +4,16 @@ genre: "mcp-server"
 url: "https://github.com/samuelgursky/davinci-resolve-mcp"
 repo: "samuelgursky/davinci-resolve-mcp"
 license: "MIT"
-stars: 4187
+stars: 4311
 language: "Python"
 created: "2025-03-18"
-updated: "2026-11-18"
-forks: 484
-open_issues: 3
+updated: "2026-11-23"
+forks: 492
+open_issues: 4
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 64026
+size_kb: 55508
 archived: false
 flags: ["unverified"]
 risk_notes: "無料版向けブリッジはResolve 21.0.xまでの経路として扱うようREADMEが記載。無料版21.1でConsoleからPythonを実行できるかは未確認。Windows・Linuxの確認根拠は作者が紹介する利用者報告で、独立検証ではない。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/RoundtableSpace/status/2123027189276778909"]
-fetched_at: "2026-11-18T15:09:07.343350+00:00"
+fetched_at: "2026-11-23T21:51:07Z"
+last_release: "v5.4.0"
+last_release_at: "2026-11-20"
 ---
 
 # DaVinci Resolve MCP Server

@@ -5,23 +5,25 @@ url: "https://github.com/mem0ai/mem0"
 flags: ["unverified"]
 risk_notes: "ベンチマーク値はMem0の管理プラットフォームでの結果で、READMEはオープンソース版では同一の数値にならないと説明している。"
 repo: "mem0ai/mem0"
-stars: 69090
-forks: 8224
-open_issues: 959
-size_kb: 69585
+stars: 69384
+forks: 8252
+open_issues: 982
+size_kb: 69717
 language: "Python"
 created: "2023-06-20"
-updated: "2026-11-17"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
-commits_30d: 7
-commits_90d: 85
+commits_30d: 8
+commits_90d: 68
 commit_cadence: "weekly"
 type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/RoundtableSpace/status/2119161717586366650"]
-fetched_at: "2026-11-17T06:30:38.950239+00:00"
+fetched_at: "2026-11-23T21:34:12Z"
+last_release: "ts-v3.3.1"
+last_release_at: "2026-09-25"
 ---
 
 # Mem0

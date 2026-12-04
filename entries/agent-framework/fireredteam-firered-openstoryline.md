@@ -4,12 +4,12 @@ name: "FireRed-OpenStoryline"
 genre: "agent-framework"
 url: "https://github.com/FireRedTeam/FireRed-OpenStoryline"
 license: "Apache-2.0"
-stars: 3692
+stars: 3734
 language: "Python"
 created: "2026-02-07"
 updated: "2026-07-31"
-forks: 434
-open_issues: 34
+forks: 443
+open_issues: 33
 commits_30d: 0
 commit_cadence: "stale"
 commits_90d: 0
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-07"
 first_seen: "2026-11-07"
 sources: ["https://x.com/heyrimsha/status/2118662273044807904"]
-fetched_at: "2026-11-16T21:37:56Z"
+fetched_at: "2026-11-23T21:32:35Z"
 last_release: ""
 last_release_at: ""
 ---

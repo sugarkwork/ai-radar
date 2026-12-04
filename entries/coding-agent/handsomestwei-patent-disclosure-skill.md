@@ -3,17 +3,17 @@ name: "中国专利.skill"
 genre: "coding-agent"
 url: "https://github.com/handsomestWei/patent-disclosure-skill"
 repo: "handsomestWei/patent-disclosure-skill"
-stars: 13534
-forks: 1467
-open_issues: 19
-size_kb: 9030
+stars: 13781
+forks: 1487
+open_issues: 20
+size_kb: 9062
 language: "Python"
 created: "2026-04-07"
-updated: "2026-11-17"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
-commits_30d: 7
-commits_90d: 55
+commits_30d: 8
+commits_90d: 54
 commit_cadence: "weekly"
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 依存関係。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/ruyi3699/status/2119149134762410467"]
-fetched_at: "2026-11-17T04:17:16.221098+00:00"
+fetched_at: "2026-11-23T21:40:15Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # 中国专利.skill

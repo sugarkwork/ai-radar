@@ -4,26 +4,26 @@ name: "pstack-claude"
 genre: "coding-agent"
 url: "https://github.com/michael-denyer/pstack-claude"
 license: "MIT"
-stars: 4393
+stars: 4769
 language: "JavaScript"
 created: "2026-05-26"
-updated: "2026-11-13"
-forks: 402
-open_issues: 8
+updated: "2026-11-23"
+forks: 440
+open_issues: 5
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-size_kb: 5991
+size_kb: 7484
 archived: false
-last_release: "v0.9.138"
-last_release_at: "2026-11-13"
+last_release: "v0.9.153"
+last_release_at: "2026-11-23"
 flags: ["unverified"]
 risk_notes: "投稿の media は対象と無関係な日本語ニュース系の転載（静止画は著名人のポートレートで、リポジトリやAIツールの内容を含まない）。動画 mp4 は vision で内容を確認できないため評価に使っていない。effectiveness は README の記述＝作者の主張で、第三者による効果測定は公開されていない。Codex / Copilot / Pi などの対応は各ランタイム向けマッピングと synthetic provider のスモークテストに基づく自己申告で、実モデルの遵守は一部しか確認されていないと docs/reference.md に注記がある。"
 type: "repo"
 added: "2026-11-09"
 first_seen: "2026-11-09"
 sources: ["https://x.com/opensourcelab9/status/2112876589075841167"]
-fetched_at: "2026-11-16T21:45:52Z"
+fetched_at: "2026-11-23T21:41:37Z"
 ---
 
 # pstack-claude — 失敗の再現から検証証拠までを返すエージェント用スキル集（poteto-mode）

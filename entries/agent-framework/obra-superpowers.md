@@ -4,21 +4,21 @@ name: Superpowers
 genre: agent-framework
 url: https://github.com/obra/superpowers
 license: MIT
-stars: 318646
+stars: 324964
 language: Shell
 created: 2025-10-09
 updated: "2026-11-03"
 added: 2026-11-03
 sources:
   - https://x.com/thegreatest_sv/status/2117591176048005131
-forks: 28394
-open_issues: 357
-commits_30d: 3
+forks: 28827
+open_issues: 361
+commits_30d: 1
 commits_90d: 6
 commit_cadence: "monthly"
 size_kb: 8099
 archived: false
-fetched_at: "2026-11-16T21:39:48Z"
+fetched_at: "2026-11-23T21:34:56Z"
 last_release: "v7.0.2"
 last_release_at: "2026-11-03"
 ---

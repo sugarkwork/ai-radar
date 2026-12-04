@@ -5,23 +5,25 @@ url: "https://github.com/turbo-tan/tqllm"
 repo: "turbo-tan/tqllm"
 flags: ["unverified"]
 risk_notes: "READMEの1.6.0記載では、Qwen3.5/3.6のMoE GGUFは未検証。MoEモデルはネイティブWindowsで動作せず、WSL 2が必要。"
-stars: 131
-forks: 17
-open_issues: 10
-size_kb: 20198
+stars: 137
+forks: 18
+open_issues: 7
+size_kb: 21821
 language: "C++"
 created: "2026-10-02"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
-commits_30d: 46
+commits_30d: 72
 commits_90d: 100
 commit_cadence: "daily"
 type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/NFT_Chen/status/2119152668119892110"]
-fetched_at: "2026-11-17T04:18:33.018458+00:00"
+fetched_at: "2026-11-23T21:54:12Z"
+last_release: "v1.7.0"
+last_release_at: "2026-11-23"
 ---
 
 # tqLLM

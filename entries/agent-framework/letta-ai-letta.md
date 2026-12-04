@@ -5,9 +5,9 @@ url: "https://github.com/letta-ai/letta"
 flags: ["unverified"]
 risk_notes: "READMEによると現行ソースは letta-ai/letta-code にあり、このリポジトリのarchiveブランチは退役したLetta V1 APIサーバー。現行プロジェクトでの利用先や、旧ソースの具体的な動作条件は添付READMEだけでは確認できない。"
 repo: "letta-ai/letta"
-stars: 25497
-forks: 2682
-open_issues: 0
+stars: 25521
+forks: 2689
+open_issues: 1
 size_kb: 293683
 language: "unknown"
 created: "2023-10-11"
@@ -15,13 +15,15 @@ updated: "2026-10-18"
 archived: false
 license: "Apache-2.0"
 commits_30d: 0
-commits_90d: 5
+commits_90d: 4
 commit_cadence: "monthly"
 type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/rosemoni18/status/2119211334797840872"]
-fetched_at: "2026-11-20T03:10:33.374793+00:00"
+fetched_at: "2026-11-23T21:33:51Z"
+last_release: "0.16.8"
+last_release_at: "2026-05-14"
 ---
 
 # Letta

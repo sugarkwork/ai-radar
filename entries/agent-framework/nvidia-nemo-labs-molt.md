@@ -3,16 +3,16 @@ name: "Molt"
 genre: "agent-framework"
 url: "https://github.com/NVIDIA-NeMo/labs-molt"
 repo: "NVIDIA-NeMo/labs-molt"
-stars: 1355
-forks: 149
-open_issues: 21
-size_kb: 4146
+stars: 1404
+forks: 154
+open_issues: 23
+size_kb: 4311
 language: "Python"
 created: "2026-06-23"
-updated: "2026-11-17"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
-commits_30d: 55
+commits_30d: 49
 commits_90d: 100
 commit_cadence: "daily"
 flags: ["unverified"]
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/alacheng/status/2122247047881400738"]
-fetched_at: "2026-11-17T08:29:15.274343+00:00"
+fetched_at: "2026-11-23T21:34:49Z"
+last_release: "v0.2.3"
+last_release_at: "2026-11-17"
 ---
 
 # Molt

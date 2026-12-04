@@ -3,9 +3,9 @@ name: "Nerfstudio"
 genre: "3d-motion"
 url: "https://github.com/nerfstudio-project/nerfstudio"
 repo: "nerfstudio-project/nerfstudio"
-stars: 12219
-forks: 1693
-open_issues: 974
+stars: 12246
+forks: 1695
+open_issues: 975
 size_kb: 121997
 language: "Python"
 created: "2022-05-31"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/thegreatest_sv/status/2119129564047982889"]
-fetched_at: "2026-11-17T02:20:10.263239+00:00"
+fetched_at: "2026-11-23T21:28:22Z"
+last_release: "v1.1.5"
+last_release_at: "2024-11-11"
 ---
 
 # Nerfstudio

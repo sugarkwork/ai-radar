@@ -3,7 +3,7 @@ name: "SwiftPulse"
 genre: "model-serving"
 url: "https://github.com/sineld/SwiftPulse"
 repo: "sineld/SwiftPulse"
-stars: 2
+stars: 6
 forks: 0
 open_issues: 0
 size_kb: 2487
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/sineld/status/2119203224909500565"]
-fetched_at: "2026-11-19T08:09:14.680649+00:00"
+fetched_at: "2026-11-23T21:54:01Z"
+last_release: "v1.1"
+last_release_at: "2026-11-07"
 ---
 
 # SwiftPulse

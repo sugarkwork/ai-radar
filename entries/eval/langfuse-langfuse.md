@@ -4,16 +4,16 @@ genre: "eval"
 url: "https://github.com/langfuse/langfuse"
 repo: "langfuse/langfuse"
 license: "unknown"
-stars: 37508
+stars: 37758
 language: "TypeScript"
 created: "2023-05-18"
-updated: "2026-11-16"
-forks: 4240
-open_issues: 1182
+updated: "2026-11-23"
+forks: 4303
+open_issues: 1203
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 284121
+size_kb: 289136
 archived: false
 flags: ["unverified"]
 risk_notes: "GitHub APIでライセンスを確認できていません。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/RoundtableSpace/status/2119131518920433826"]
-fetched_at: "2026-11-17T02:24:01.946569+00:00"
+fetched_at: "2026-11-23T21:45:24Z"
+last_release: "v4.84.0"
+last_release_at: "2026-11-23"
 ---
 
 # Langfuse

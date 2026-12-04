@@ -4,10 +4,10 @@ name: PilotDeck
 genre: agent-framework
 url: https://github.com/OpenBMB/PilotDeck
 license: AGPL-3.0
-stars: 4998
+stars: 5015
 language: TypeScript
 created: 2026-05-22
-updated: "2026-11-16"
+updated: "2026-11-19"
 added: 2026-11-05
 first_seen: 2026-10-20
 source_post: https://x.com/opensourcelab9/status/2112514206511837503
@@ -16,16 +16,16 @@ sources:
   - https://pilotdeck.openbmb.cn
 flags: [unverified]
 risk_notes: "投稿の Workbuddy Bench 79.1点（Qwen3.6-35B-A3B）は README の表に該当がなく一次情報で確認できない。採用した数値は README 側のみ。"
-forks: 564
+forks: 570
 open_issues: 181
-size_kb: 72726
+size_kb: 73301
 archived: false
 commits_30d: 100
 commits_90d: 100
 commit_cadence: "daily"
-fetched_at: "2026-11-16T21:39:58Z"
-last_release: "v2026.11.12"
-last_release_at: "2026-11-12"
+fetched_at: "2026-11-23T21:35:05Z"
+last_release: "v2026.11.19"
+last_release_at: "2026-11-19"
 ---
 
 # PilotDeck

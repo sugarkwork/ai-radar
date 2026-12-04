@@ -5,9 +5,9 @@ genre: "coding-agent"
 url: "https://github.com/VoltAgent/awesome-agent-skills"
 flags: ["unverified"]
 risk_notes: "最新リリースの有無・日時、掲載スキル個別の動作・効果・依存関係・利用条件は未確認。READMEの対応表は掲載元による案内で、互換性の独立検証は行っていない。"
-stars: 37245
-forks: 4148
-open_issues: 16
+stars: 37481
+forks: 4206
+open_issues: 57
 size_kb: 2216
 language: "unknown"
 created: "2025-10-28"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-10"
 first_seen: "2026-11-10"
 sources: ["https://x.com/N01ennn/status/2117681136306393357"]
-fetched_at: "2026-11-16T21:48:09Z"
+fetched_at: "2026-11-23T21:44:30Z"
 last_release: ""
 last_release_at: ""
 ---

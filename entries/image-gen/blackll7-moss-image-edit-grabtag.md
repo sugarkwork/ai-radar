@@ -21,7 +21,9 @@ added: "2026-11-22"
 first_seen: "2026-11-22"
 risk_notes: ""
 sources: ["https://x.com/toyxyz3/status/2119156716340470261"]
-fetched_at: "2026-11-17T05:31:37.855694+00:00"
+fetched_at: "2026-11-23T21:47:43Z"
+last_release: "v0.1.4"
+last_release_at: "2026-11-07"
 ---
 
 # GrabTag

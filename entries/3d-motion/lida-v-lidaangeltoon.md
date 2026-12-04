@@ -24,7 +24,7 @@ commits_90d: 13
 commit_cadence: "monthly"
 size_kb: 4778
 archived: false
-fetched_at: "2026-11-16T21:33:40Z"
+fetched_at: "2026-11-23T21:27:44Z"
 license_detail: "原チェックのLICENSE/README解釈: GPL-3.0-or-later (addon); Lida Attribution License 1.1 (shader)。APIのSPDX判定とは別。利用前に現行本文を確認。"
 last_release: "v0.2.1"
 last_release_at: "2026-10-17"

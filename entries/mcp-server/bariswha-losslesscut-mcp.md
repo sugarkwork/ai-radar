@@ -3,27 +3,27 @@ name: "losslesscut-mcp"
 genre: "mcp-server"
 url: "https://github.com/bariswha/losslesscut-mcp"
 repo: "bariswha/losslesscut-mcp"
-stars: 12
+stars: 13
 forks: 0
 open_issues: 0
-size_kb: 443
+size_kb: 478
 language: "JavaScript"
 created: "2026-11-11"
-updated: "2026-11-12"
+updated: "2026-11-22"
 archived: false
 license: "MIT"
-commits_30d: 3
-commits_90d: 3
-commit_cadence: "monthly"
+commits_30d: 4
+commits_90d: 4
+commit_cadence: "weekly"
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 有効性・実行条件。"
 type: "repo"
 added: "2026-11-15"
 first_seen: "2026-11-15"
 sources: ["https://x.com/doodi_dev/status/2121789030299754718"]
-fetched_at: "2026-11-16T21:53:48Z"
-last_release: "v2.0.0"
-last_release_at: "2026-11-12"
+fetched_at: "2026-11-23T21:49:46Z"
+last_release: "v2.1.0"
+last_release_at: "2026-11-22"
 ---
 
 # losslesscut-mcp

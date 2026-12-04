@@ -6,23 +6,23 @@ url: "https://github.com/shadcn-ui/ui"
 last_release: "shadcn@4.23.0"
 flags: ["unverified"]
 risk_notes: "MCP の接続とコンポーネント追加は公式手順で確認した。実行時の互換性、生成結果の品質、作業時間の短縮効果は実測していない。最新リリースの公開日時は未確認。"
-stars: 128336
-forks: 11403
-open_issues: 1775
-size_kb: 75394
+stars: 128857
+forks: 11444
+open_issues: 1760
+size_kb: 75082
 language: "TypeScript"
 created: "2023-01-04"
-updated: "2026-11-13"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
-commits_30d: 70
+commits_30d: 63
 commits_90d: 100
 commit_cadence: "daily"
 type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/thegreatest_sv/status/2116190137948254226"]
-fetched_at: "2026-11-16T21:55:20Z"
+fetched_at: "2026-11-23T21:51:13Z"
 last_release_at: "2026-10-27"
 ---
 

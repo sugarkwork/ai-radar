@@ -4,16 +4,16 @@ genre: "3d-motion"
 url: "https://github.com/nortikin/sverchok"
 repo: "nortikin/sverchok"
 license: "GPL-3.0"
-stars: 2559
+stars: 2564
 language: "Python"
 created: "2013-10-26"
-updated: "2026-11-16"
+updated: "2026-11-23"
 forks: 248
-open_issues: 207
-commits_30d: 27
+open_issues: 205
+commits_30d: 28
 commit_cadence: "daily"
-commits_90d: 32
-size_kb: 732762
+commits_90d: 40
+size_kb: 735827
 archived: false
 flags: ["unverified"]
 risk_notes: "Blender 5.1、4.5、3.6、2.8対応との記載。追加ライブラリは一部ノードで必要。個別機能の依存条件はREADME記載のDependencies資料を参照。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/RealMarvelX/status/2118330503040221345"]
-fetched_at: "2026-11-16T21:34:19Z"
+fetched_at: "2026-11-23T21:28:24Z"
 last_release: "v1.4.0"
 last_release_at: "2026-03-05"
 ---

@@ -3,13 +3,13 @@ name: "Arize Phoenix"
 genre: "eval"
 url: "https://github.com/Arize-ai/phoenix"
 repo: "Arize-ai/phoenix"
-stars: 12332
-forks: 1308
-open_issues: 1305
-size_kb: 572361
+stars: 12387
+forks: 1324
+open_issues: 1295
+size_kb: 580825
 language: "Python"
 created: "2022-11-09"
-updated: "2026-11-17"
+updated: "2026-11-23"
 archived: false
 license: "unknown"
 commits_30d: 100
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/irongiantXBT/status/2122709093102285099"]
-fetched_at: "2026-11-17T23:21:18.404519+00:00"
+fetched_at: "2026-11-23T21:45:09Z"
+last_release: "arize-phoenix-client-v3.8.0"
+last_release_at: "2026-11-23"
 ---
 
 # Arize Phoenix

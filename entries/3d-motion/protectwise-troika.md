@@ -4,7 +4,7 @@ genre: "3d-motion"
 url: "https://github.com/protectwise/troika"
 repo: "protectwise/troika"
 license: "MIT"
-stars: 1992
+stars: 1995
 language: "JavaScript"
 created: "2019-01-14"
 updated: "2026-11-02"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/0x5668_nft/status/2123395042471710938"]
-fetched_at: "2026-11-19T16:12:47.983768+00:00"
+fetched_at: "2026-11-23T21:28:55Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Troika JS

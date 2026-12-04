@@ -4,16 +4,16 @@ genre: "model-serving"
 url: "https://github.com/BerriAI/litellm"
 repo: "BerriAI/litellm"
 license: "unknown"
-stars: 63442
+stars: 63777
 language: "Python"
 created: "2023-07-27"
-updated: "2026-11-17"
-forks: 13367
-open_issues: 5225
+updated: "2026-11-23"
+forks: 13499
+open_issues: 5508
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 3042632
+size_kb: 3212265
 archived: false
 flags: ["unverified"]
 risk_notes: "GitHub APIの取得データではライセンスがunknownです。ライセンス条件は確認できていません。 GitHub APIでライセンスを確認できていません。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/irongiantXBT/status/2122709093102285099"]
-fetched_at: "2026-11-17T23:23:46.377355+00:00"
+fetched_at: "2026-11-23T21:51:50Z"
+last_release: "v1.110.2"
+last_release_at: "2026-11-20"
 ---
 
 # LiteLLM

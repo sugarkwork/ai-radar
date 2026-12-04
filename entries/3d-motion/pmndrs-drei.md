@@ -4,16 +4,16 @@ genre: "3d-motion"
 url: "https://github.com/pmndrs/drei"
 repo: "pmndrs/drei"
 license: "MIT"
-stars: 10167
+stars: 10192
 language: "JavaScript"
 created: "2020-04-26"
-updated: "2026-10-21"
-forks: 873
+updated: "2026-11-17"
+forks: 877
 open_issues: 151
 commits_30d: 0
 commit_cadence: "monthly"
 commits_90d: 7
-size_kb: 53178
+size_kb: 53277
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/thegreatest_sv/status/2118724335905148990"]
-fetched_at: "2026-11-16T21:34:30Z"
+fetched_at: "2026-11-23T21:28:41Z"
 last_release: "v10.7.9"
 last_release_at: "2026-09-25"
 ---

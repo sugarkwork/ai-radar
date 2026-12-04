@@ -5,12 +5,12 @@ url: "https://github.com/NousResearch/hermes-agent"
 repo: "NousResearch/hermes-agent"
 language: "Python"
 commit_cadence: "daily"
-stars: 263893
-forks: 59510
-open_issues: 53360
-size_kb: 1482988
+stars: 265645
+forks: 60114
+open_issues: 54337
+size_kb: 1552320
 created: "2025-07-22"
-updated: "2026-11-16"
+updated: "2026-11-23"
 archived: false
 license: "MIT"
 commits_30d: 100
@@ -21,9 +21,9 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/RoundtableSpace/status/2118837821079212188"]
-fetched_at: "2026-11-16T21:39:42Z"
-last_release: "v0.23.2"
-last_release_at: "2026-11-16"
+fetched_at: "2026-11-23T21:34:45Z"
+last_release: "v0.23.3"
+last_release_at: "2026-11-20"
 ---
 
 # Hermes Agent

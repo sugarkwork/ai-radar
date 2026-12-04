@@ -4,16 +4,16 @@ genre: "finance-quant"
 url: "https://github.com/akfamily/akshare"
 repo: "akfamily/akshare"
 license: "MIT"
-stars: 23360
+stars: 23446
 language: "Python"
 created: "2019-10-01"
-updated: "2026-11-16"
-forks: 3577
-open_issues: 2
+updated: "2026-11-20"
+forks: 3583
+open_issues: 1
 commits_30d: 100
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 9631
+size_kb: 9659
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/bkdgiffug/status/2118857714390733011"]
-fetched_at: "2026-11-16T21:49:55Z"
+fetched_at: "2026-11-23T21:45:55Z"
 last_release: "v1.20.65"
 last_release_at: "2026-11-15"
 ---

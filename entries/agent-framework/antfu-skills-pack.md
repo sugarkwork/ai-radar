@@ -4,7 +4,7 @@ name: "@antfu/skills（npm で配るスキル詰め合わせ）"
 genre: agent-framework
 url: https://github.com/antfu/skills-pack
 license: MIT
-stars: 342
+stars: 348
 language: TypeScript
 created: 2026-09-25
 updated: "2026-10-30"
@@ -18,10 +18,10 @@ forks: 5
 open_issues: 0
 size_kb: 124
 archived: false
-commits_30d: 6
+commits_30d: 2
 commits_90d: 9
-commit_cadence: "weekly"
-fetched_at: "2026-11-16T21:36:14Z"
+commit_cadence: "monthly"
+fetched_at: "2026-11-23T21:30:36Z"
 last_release: "v0.1.3"
 last_release_at: "2026-10-30"
 ---

@@ -3,13 +3,13 @@ name: "TensorFold"
 genre: "model-serving"
 url: "https://github.com/ashhart/TensorFold"
 repo: "ashhart/TensorFold"
-stars: 2317
-forks: 542
-open_issues: 723
-size_kb: 79982
+stars: 2386
+forks: 554
+open_issues: 604
+size_kb: 91984
 language: "Zig"
 created: "2026-06-19"
-updated: "2026-11-18"
+updated: "2026-11-23"
 archived: false
 license: "Apache-2.0"
 commits_30d: 100
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/dextune/status/2119259662357033209"]
-fetched_at: "2026-11-18T07:15:45.071184+00:00"
+fetched_at: "2026-11-23T21:51:39Z"
+last_release: "v1.3.4"
+last_release_at: "2026-11-22"
 ---
 
 # TensorFold

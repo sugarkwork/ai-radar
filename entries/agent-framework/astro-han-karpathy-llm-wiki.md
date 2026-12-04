@@ -5,9 +5,9 @@ url: "https://github.com/Astro-Han/karpathy-llm-wiki"
 repo: "Astro-Han/karpathy-llm-wiki"
 flags: ["unverified"]
 risk_notes: "READMEに記載された利用統計や運用実績はREADME上の説明であり、独立検証していない。インストール方法としてnpx add-skillが記載されているが、実行条件や追加依存関係はREADMEだけでは確認できない。"
-stars: 2755
-forks: 317
-open_issues: 11
+stars: 2796
+forks: 319
+open_issues: 12
 size_kb: 372
 language: "Python"
 created: "2026-04-05"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-11"
 first_seen: "2026-11-11"
 sources: ["https://x.com/Bober_smart/status/2116978958121964030"]
-fetched_at: "2026-11-16T21:36:34Z"
+fetched_at: "2026-11-23T21:30:54Z"
 last_release: ""
 last_release_at: ""
 ---

@@ -5,8 +5,8 @@ url: "https://github.com/wesbos/3d-model-anything"
 flags: ["unverified"]
 risk_notes: "GitHub APIのlicense値はunknown。READMEでは再利用可能なコードとスキルをMITライセンスとし、オフィス画像・テクスチャには別の利用条件があると説明しています。個別素材の条件はASSETS-LICENSE.mdで確認してください。 GitHub APIでライセンスを確認できていません。"
 repo: "wesbos/3d-model-anything"
-stars: 3035
-forks: 455
+stars: 3129
+forks: 474
 open_issues: 24
 size_kb: 36049
 language: "Swift"
@@ -14,14 +14,16 @@ created: "2026-10-21"
 updated: "2026-10-27"
 archived: false
 license: "unknown"
-commits_30d: 5
+commits_30d: 0
 commits_90d: 5
-commit_cadence: "weekly"
+commit_cadence: "monthly"
 type: "repo"
 added: "2026-11-22"
 first_seen: "2026-11-22"
 sources: ["https://x.com/awe0_io/status/2119114909099380934"]
-fetched_at: "2026-11-16T23:15:29.309826+00:00"
+fetched_at: "2026-11-23T21:44:36Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # 3D Model Anything

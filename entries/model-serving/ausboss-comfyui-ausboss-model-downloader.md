@@ -16,15 +16,15 @@ license: "MIT"
 language: "Python"
 created: "2026-11-06"
 updated: "2026-11-15"
-stars: 9
-forks: 1
+stars: 12
+forks: 2
 open_issues: 1
 commits_30d: 9
 commits_90d: 9
 commit_cadence: "weekly"
 size_kb: 365
 archived: false
-fetched_at: "2026-11-16T21:55:45Z"
+fetched_at: "2026-11-23T21:51:42Z"
 last_release: ""
 last_release_at: ""
 ---

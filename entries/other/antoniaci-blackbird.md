@@ -4,11 +4,11 @@ genre: "other"
 url: "https://github.com/antoniaci/blackbird"
 repo: "antoniaci/blackbird"
 license: "unknown"
-stars: 10187
+stars: 10253
 language: "Python"
 created: "2022-05-06"
 updated: "2026-11-03"
-forks: 1486
+forks: 1501
 open_issues: 16
 commits_30d: 3
 commit_cadence: "monthly"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/ruyi3699/status/2118713263290741015"]
-fetched_at: "2026-11-16T21:58:45Z"
+fetched_at: "2026-11-23T21:55:34Z"
 last_release: ""
 last_release_at: ""
 ---

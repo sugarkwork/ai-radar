@@ -4,16 +4,16 @@ genre: "3d-motion"
 url: "https://github.com/Inochi2D/inochi2d"
 repo: "Inochi2D/inochi2d"
 license: "BSD-2-Clause"
-stars: 1877
+stars: 1886
 language: "D"
 created: "2020-10-08"
-updated: "2026-11-10"
+updated: "2026-11-20"
 forks: 76
-open_issues: 13
-commits_30d: 1
-commit_cadence: "monthly"
-commits_90d: 6
-size_kb: 4381
+open_issues: 14
+commits_30d: 4
+commit_cadence: "weekly"
+commits_90d: 9
+size_kb: 4422
 archived: false
 flags: ["unverified"]
 risk_notes: "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。"
@@ -21,7 +21,7 @@ type: "repo"
 added: "2026-11-14"
 first_seen: "2026-11-14"
 sources: ["https://x.com/aikangarooking/status/2121444332091965629"]
-fetched_at: "2026-11-16T21:33:22Z"
+fetched_at: "2026-11-23T21:27:24Z"
 last_release: "v0.8.7"
 last_release_at: "2024-10-02"
 ---

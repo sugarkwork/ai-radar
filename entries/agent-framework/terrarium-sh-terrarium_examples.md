@@ -7,13 +7,13 @@ license: "unknown"
 stars: 2
 language: "JavaScript"
 created: "2026-09-17"
-updated: "2026-11-13"
+updated: "2026-11-19"
 forks: 1
 open_issues: 0
-commits_30d: 6
+commits_30d: 4
 commit_cadence: "weekly"
-commits_90d: 9
-size_kb: 28
+commits_90d: 10
+size_kb: 31
 archived: false
 flags: ["unverified"]
 risk_notes: "個々の設定例の内容や利用条件は、提供されたREADMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ai_hakase_/status/2119294348093276479"]
-fetched_at: "2026-11-18T20:08:14.088005+00:00"
+fetched_at: "2026-11-23T21:36:32Z"
+last_release: ""
+last_release_at: ""
 ---
 
 # Terrarium Examples

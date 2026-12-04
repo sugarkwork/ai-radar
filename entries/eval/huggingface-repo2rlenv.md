@@ -4,16 +4,16 @@ genre: "eval"
 url: "https://github.com/huggingface/Repo2RLEnv"
 repo: "huggingface/Repo2RLEnv"
 license: "Apache-2.0"
-stars: 799
+stars: 808
 language: "Python"
 created: "2026-05-05"
-updated: "2026-11-16"
-forks: 128
-open_issues: 13
-commits_30d: 58
+updated: "2026-11-23"
+forks: 127
+open_issues: 9
+commits_30d: 48
 commit_cadence: "daily"
 commits_90d: 100
-size_kb: 11687
+size_kb: 11402
 archived: false
 flags: ["unverified"]
 risk_notes: "PR差分パイプラインの採点には判定モデルが必要で、利用できない場合は未採点になる。Dockerを使ったタスク実行にもDockerが必要。"
@@ -21,7 +21,9 @@ type: "repo"
 added: "2026-11-23"
 first_seen: "2026-11-23"
 sources: ["https://x.com/ai_hakase_/status/2119400802389205299"]
-fetched_at: "2026-11-20T04:14:54.865781+00:00"
+fetched_at: "2026-11-23T21:45:18Z"
+last_release: "v0.9.6"
+last_release_at: "2026-11-10"
 ---
 
 # Repo2RLEnv
