@@ -1,5 +1,5 @@
 {
-  "count": 2100,
+  "count": 2101,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -29276,6 +29276,24 @@
       "signup_required": "unknown",
       "path": "links/image-gen/https-www.magnific.com.md",
       "summary": "画像をアップスケール・精細化するMagnific。原チェックではFreepik傘下のmagnific.comへの転送を確認。"
+    },
+    {
+      "name": "MiniMax-H3-ImageをRTX 4070 12GBで解像度別に生成した時間の記録",
+      "genre": "image-gen",
+      "url": "https://x.com/sep_is_heim/status/2120668479351325040",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成時間は投稿者の環境での計測。記事によると各条件は1回ずつで、初回読み込みの有無が混在している。独立した再計測ではない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2120668479351325040"
+      ],
+      "fetched_at": "2026-12-04T17:18:33.187047+00:00",
+      "path": "articles/2026-11-14-author-minimax-h3-image-rtx-4070-12gb.md"
     },
     {
       "type": "link",
