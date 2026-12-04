@@ -1,5 +1,5 @@
 {
-  "count": 2099,
+  "count": 2100,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14347,6 +14347,24 @@
       ],
       "fetched_at": "2026-11-16T08:23:16.579534+00:00",
       "path": "articles/2026-10-26-author-node2shell-brotli-flaw-triggers-patching-across-microsoft-node.js-python-package.md"
+    },
+    {
+      "name": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は、取締役会が黄仁勋氏の去就を協議するとのWall Street Journal報道などを伝えている。取締役会の意図や記事中の不倫・スパイ疑惑は、この記事の記述だけでは独立に確認できない。短縮URLは今回の確認では開けず、投稿内のAnthropicの移植時間や他のニュース項目も対象記事では裏付けられない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/neuronxwhite/status/2120665684883759431"
+      ],
+      "fetched_at": "2026-12-04T15:19:56.880236+00:00",
+      "path": "articles/2026-11-11-author-nvidia-s-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang.md"
     },
     {
       "name": "OpenAI Dots：複数のローカルPCをタスクごとに選択",
