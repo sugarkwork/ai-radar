@@ -48,6 +48,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: realpython の投稿](https://x.com/realpython/status/2119958480236798316)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: likka_ailive の投稿](https://x.com/likka_ailive/status/2120684995274792980)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: fngly343149 の投稿](https://x.com/fngly343149/status/2128818837093298511)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2120683001143292071)
@@ -67,10 +69,16 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: asoda_recruit の投稿](https://x.com/asoda_recruit/status/2120667953779851733)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120686021117366339)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120686019477377224)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120669147323420945)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: TigerTide1024 の投稿](https://x.com/TigerTide1024/status/2119958389715616048)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120686766629814684)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/imjustnewatai/status/2120383964686729410>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120679216970633577)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2120684753146048724)
