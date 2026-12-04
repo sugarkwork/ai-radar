@@ -165,6 +165,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: brendenvonhouse の投稿](https://x.com/brendenvonhouse/status/2119879902753370481)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120661852439138614)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Miaoyww/NonsPlayer>。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120654051415122396)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120607997722329475)
