@@ -1,5 +1,5 @@
 {
-  "count": 2106,
+  "count": 2108,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -33001,6 +33001,37 @@
       "summary": "DaVinci Resolve Studioを公式Scripting API経由で操作するMCPサーバー。編集、メディアプール整理、レンダー設定、レビュー用マーカー、カラーグレーディング、Fusion、Fairlight、プロジェクト管理などの操作を提供する。README記載では標準モードは37ツール、全APIメソッド"
     },
     {
+      "name": "terminal-mac",
+      "genre": "mcp-server",
+      "url": "https://github.com/govijr/terminal-mac",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は表示端末をKittyまたはiTerm2としているが、READMEにはGhosttyも対応とあり、他の端末ではネイティブVMウィンドウを使うと記載されている。投稿の「デフォルトネットワークでホストやLANにアクセスできる」という条件は添付READMEでは確認できない。READMEはライブゲストでの受け入れ確認が未完了とも記載している。",
+      "repo": "govijr/terminal-mac",
+      "stars": 3048,
+      "forks": 219,
+      "open_issues": 10,
+      "size_kb": 89,
+      "language": "Swift",
+      "created": "2026-11-03",
+      "updated": "2026-11-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 32,
+      "commits_90d": 42,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/Ryrenz/status/2120684197438201964"
+      ],
+      "fetched_at": "2026-12-04T21:18:02.951870+00:00",
+      "path": "entries/mcp-server/govijr-terminal-mac.md",
+      "summary": "Apple Virtualizationで実macOSのゲストを動かし、ターミナルから画面を見て操作するツール。MCPサーバーはスクリーンショット、クリック、ドラッグ、スクロール、文字入力、キー入力、状態確認の機能を提供する。READMEによると、操作対象はゲスト内のヘルパーで、ホスト側のポインターやクリップボードは操"
+    },
+    {
       "name": "Doop",
       "genre": "mcp-server",
       "url": "https://github.com/kgoedecke/doop",
@@ -46299,6 +46330,37 @@
       "fetched_at": "2026-11-17T23:22:20.934365+00:00",
       "path": "entries/other/danielfm-pybreaker.md",
       "summary": "危険な外部連携処理をCircuit Breakerで保護するPython実装。失敗閾値とリセット時間の設定、例外の除外、イベントリスナー、ジェネレーター関数の保護、状態の監視・管理に対応するとREADMEに記載されています。Redisによる状態保存とTornado非同期呼び出しはオプションです。"
+    },
+    {
+      "name": "MapAdKiller",
+      "genre": "other",
+      "url": "https://github.com/ldxm666/MapAdKiller",
+      "repo": "ldxm666/MapAdKiller",
+      "license": "GPL-3.0",
+      "stars": 683,
+      "language": "Kotlin",
+      "created": "2026-09-03",
+      "updated": "2026-12-01",
+      "forks": 25,
+      "open_issues": 8,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 92,
+      "size_kb": 17747,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの主な説明はバージョン2.3.8（2026-12-02）。地図の他バージョンでは適合を保証せず、内蔵版はAndroid 9.0以上かつ宿主要件以上、モジュール版はAndroid 8.0以上とAPI 102対応フレームワークが必要。既知の制限として、百度の一部推薦表示経路、高德のブランド起動画面スキップ、端末連携などに未解決・未検証事項が記載されている。READMEは広告除去等を説明しているが、提示資料のみでは対象投稿の個別主張や各機種での効果を独立確認できない。",
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120684753166684431"
+      ],
+      "fetched_at": "2026-12-04T21:19:50.049754+00:00",
+      "path": "entries/other/ldxm666-mapadkiller.md",
+      "summary": "高德・百度・腾讯地图向けに、広告の抑制やホーム画面、ツール、地図表示などの項目を個別設定する。READMEは免rootの内蔵版とXposedモジュール版を案内し、各地図の設定バックアップ・復元にも対応すると説明している。対象地図のバージョンや機能ごとに適用条件があり、未知の表示形式などは残る場合がある。"
     },
     {
       "name": "Enterprise System Design",
