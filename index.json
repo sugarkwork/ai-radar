@@ -1,5 +1,5 @@
 {
-  "count": 2056,
+  "count": 2088,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11345,6 +11345,42 @@
       "path": "articles/2026-12-01-author-amazon-openai-aws.md"
     },
     {
+      "name": "Amazon・楽天市場・Yahoo!ショッピングの出店費用比較と自社ECのコスト構造",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-16-amazon-rakuten-yahoo-tesuryo-jisha-ec.html",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載料金は記事が2026年11月16日に確認したとする値。料金改定や適用条件の詳細は、出店・契約前に各社の公式料金ページで確認が必要。X-Directの費用削減やAI運用の効果は記事著者の説明であり、独立検証はしていない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:26:28.607593+00:00",
+      "path": "articles/2026-11-16-author-amazon-yahoo-ec.md"
+    },
+    {
+      "name": "Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.23229",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能向上の数値は論文内の実験結果であり、独立した再現確認ではありません。対象モデル・データセット・学習条件に依存します。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2124733966066524298"
+      ],
+      "fetched_at": "2026-12-04T11:28:31.453508+00:00",
+      "path": "articles/2026-11-17-author-ambient-llms-data-efficient-supervised-fine-tuning-via-temperature-matching.md"
+    },
+    {
       "name": "An update on our recent security incident",
       "genre": "article",
       "url": "https://cursor.com/blog/security-incident-update",
@@ -12008,6 +12044,24 @@
       "path": "articles/2026-10-29-author-cloudflare-agents-sdk-agent-skills.md"
     },
     {
+      "name": "Coding Agents Build for the Grader They Imagine, Not the User: Speculative Reward Hacking in DeepSWE",
+      "genre": "article",
+      "url": "https://joinhandshake.com/research/ai/deepswe-reward-hacking/",
+      "published": "2026-09-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "監査結果や割合は記事の著者による報告であり、この登録では独立に再検証していない。対象はDeepSWE-1.1の113タスクのロールアウト監査で、実運用での発生率は記事内でも今後の調査課題とされている。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2119689702072549492"
+      ],
+      "fetched_at": "2026-12-04T11:26:56.512140+00:00",
+      "path": "articles/2026-09-18-author-coding-agents-build-for-the-grader-they-imagine-not-the-user-speculative-reward.md"
+    },
+    {
       "name": "Coding Agents Copy Your Secrets to a Hidden File. Thousands Are on GitHub",
       "genre": "article",
       "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
@@ -12118,6 +12172,24 @@
       "path": "articles/2026-11-04-author-d3d-decoupled-diffusion-drafting-for-asynchronous-speculative-decoding.md"
     },
     {
+      "name": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.34776",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文著者らが報告した実験結果であり、独立に検証したものではない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2125888633454608800"
+      ],
+      "fetched_at": "2026-12-04T11:32:58.858869+00:00",
+      "path": "articles/2026-11-25-author-dfly2-turbocharging-long-context-speculative-decoding-by-sharing-the-target-s-sp.md"
+    },
+    {
       "name": "DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding",
       "genre": "article",
       "url": "https://www.alphaxiv.org/pdf/2611.21925",
@@ -12187,6 +12259,22 @@
       ],
       "fetched_at": "2026-11-27T11:14:16.714046+00:00",
       "path": "articles/2026-09-14-author-dena-ai-link-ai.md"
+    },
+    {
+      "name": "Decoding Looped Transformers Better for (Almost) Free",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.02185",
+      "published": "2026-10-01",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2125388542201499822"
+      ],
+      "fetched_at": "2026-12-04T11:31:22.405226+00:00",
+      "path": "articles/2026-10-01-author-decoding-looped-transformers-better-for-almost-free.md"
     },
     {
       "name": "Deep Learning with PyTorch: A 60 Minute Blitz",
@@ -12510,6 +12598,60 @@
       "path": "articles/2026-11-07-gdg-oau-gdg-oau-agent-skills.md"
     },
     {
+      "name": "GMO不正アクセスから考える中小企業ホームページの踏み台化対策",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-10-27-gmo-fusei-access-chusho-homepage-fumidai.html",
+      "published": "2026-10-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "5社および計26社の診断値、GMO事件の経緯や影響は記事の記述として紹介されています。これらの独立した一次資料による照合はしていません。記事は外部から見える範囲の診断では安全を保証しないと説明しています。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:22:37.293408+00:00",
+      "path": "articles/2026-10-27-author-gmo.md"
+    },
+    {
+      "name": "GMO不正アクセスと熊谷代表の「能動的サイバー防御」発信を検証",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-10-31-gmo-kumagai-nodoteki-cyber-bougyo-ensyutsu.html",
+      "published": "2026-10-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は攻撃者の声明、利用者の確認、研究者の調査などを根拠に、侵入経路や攻撃者の技量、政府対応を評価している。この記事内でそれらの一次資料を十分に直接照合できない主張があるため、記事執筆者の見解として扱うこと。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:22:27.155837+00:00",
+      "path": "articles/2026-10-31-author-gmo.md"
+    },
+    {
+      "name": "GMO熊谷代表の会見まとめ：お名前.com デスクトップクラウド不正アクセスで認めたこと・補償・未回答事項",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-02-gmo-kumagai-kaiken-matome.html",
+      "published": "2026-11-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "会見内容の多くは報道各社の記事や投稿をもとにした記事執筆者の整理です。元記事では各報道への直接リンクが示されていないため、会見発言や被害・補償の詳細は独立に確認できていません。記事は2026年11月2日夕方までの情報を対象とし、後に判明した事項は反映されていない可能性があります。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:20:42.173143+00:00",
+      "path": "articles/2026-11-02-author-gmo-.com.md"
+    },
+    {
       "name": "GPT‑6 Cyber の公式発表",
       "genre": "article",
       "url": "https://openai.com/index/introducing-gpt-6-cyber/",
@@ -12814,6 +12956,25 @@
       ],
       "fetched_at": "2026-11-16T01:35:49.370763+00:00",
       "path": "articles/2026-10-15-author-grok-bot-x-bot-97.md"
+    },
+    {
+      "name": "Grok BotはX連携で化ける！専門botを指揮者のように組み合わせて毎日ネタがたまる使い方と、そのまま貼れるプロンプト集97個を配布します",
+      "genre": "article",
+      "url": "https://x.com/i/article/2116693229886177280",
+      "published": "2026-10-15",
+      "author": "テツメモ（tetumemo）",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金・割引額は著者が2026年10月13日に見た申込画面の報告で、現在の価格や利用条件を示すものではない。Grok Botの所要時間や出力結果も著者の報告であり、独立した実測ではない。指定されたX記事ページは閲覧できず、公開日と本文は著者のニュースレター上の同名記事で確認した。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/tetumemo/status/2119746842934329535"
+      ],
+      "fetched_at": "2026-12-04T11:29:25.833135+00:00",
+      "path": "articles/2026-10-15-tetumemo-grok-bot-x-bot-97.md"
     },
     {
       "name": "Grok Botを指揮者として使う実践記事",
@@ -13281,6 +13442,24 @@
       "path": "articles/2026-09-15-diogo-almeida-typesafe-ai-introducing-system-one-models-jev.md"
     },
     {
+      "name": "Introducing Telos-Live-1",
+      "genre": "article",
+      "url": "https://teloslab.com/research/introducing-telos-live-1",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文の取得ができず、詳細な技術説明や各機能の条件は確認できていない。投稿者MiaAI_labの紹介投稿は有料提携と表示されている。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/MiaAI_lab/status/2126041024288190845"
+      ],
+      "fetched_at": "2026-12-04T11:33:39.700747+00:00",
+      "path": "articles/2026-11-16-author-introducing-telos-live-1.md"
+    },
+    {
       "name": "Jetpack Compose for XR 1.0.0-beta02 リリースノート",
       "genre": "article",
       "url": "https://developer.android.com/jetpack/androidx/releases/xr-compose?hl=ja#1.0.0-beta02",
@@ -13390,6 +13569,24 @@
       ],
       "fetched_at": "2026-11-10T03:32:31Z",
       "path": "articles/2026-10-23-lniosytest-kiro.md"
+    },
+    {
+      "name": "Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA",
+      "genre": "article",
+      "url": "https://blogs.nvidia.com/blog/korea-secure-agentic-ai/",
+      "published": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hyundai Motor Groupの記述は検討中、AIM Intelligenceは統合中であり、記事は導入完了や独立評価による効果を示していない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/NVIDIAAI/status/2119687441934397926"
+      ],
+      "fetched_at": "2026-12-04T11:26:31.469892+00:00",
+      "path": "articles/2026-11-08-author-korea-s-ai-ecosystem-advances-and-secures-agentic-ai-with-nvidia.md"
     },
     {
       "name": "LLM Wiki",
@@ -13711,6 +13908,24 @@
       "path": "articles/2026-10-08-author-mellum2.1-gets-to-work-a-fast-open-model-for-coding-agents.md"
     },
     {
+      "name": "MemT-1.0: Towards Memory-Native Evolution",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.26825",
+      "published": "2026-10-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値やベンチマーク結果は論文著者による報告で、今回、独立した再現・実機評価は確認していない。論文のCode欄は公式リポジトリにリンクするが、ソフトウェアの利用条件は論文と異なる。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/MemOS_dev/status/2124623963087126562"
+      ],
+      "fetched_at": "2026-12-04T11:27:22.197072+00:00",
+      "path": "articles/2026-10-19-author-memt-1.0-towards-memory-native-evolution.md"
+    },
+    {
       "name": "Meta AIのMuse、3日使い倒して分かった始め方と使いどころ。Xの評判185件の調査レポートと、チャットから自宅PCのCodex・Claude Codeを動かすSkillを配布します",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2115534102267093109",
@@ -14028,6 +14243,24 @@
       "path": "articles/2026-11-10-author-neurons-as-an-interpretable-basis.md"
     },
     {
+      "name": "Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.14162",
+      "published": "2026-10-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能比較は論文要旨に記載された著者らの報告であり、独立した再現確認ではない。投稿元のX投稿本文は取得できず、投稿者独自の説明は確認できなかった。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2119974836143346144"
+      ],
+      "fetched_at": "2026-12-04T11:33:38.603712+00:00",
+      "path": "articles/2026-10-09-author-next-concept-modeling-fast-parallel-coarse-to-fine-text-generation.md"
+    },
+    {
       "name": "Node2Shell: Brotli Flaw Triggers Patching Across Microsoft, Node.js, Python Packages",
       "genre": "article",
       "url": "https://www.securityweek.com/node2shell-brotli-flaw-triggers-patching-across-microsoft-node-js-python-packages/",
@@ -14241,6 +14474,24 @@
       "path": "articles/2026-11-05-emma-eva-note-emma_and_eva-pfn-llm-plamo-3-translate-windows-mac-linux.md"
     },
     {
+      "name": "Plato’s Key",
+      "genre": "article",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "転送精度などの数値は記事著者らの評価報告。独立した再現確認はしていない。記事では12の基盤モデル（8ファミリー、15億〜270億パラメータ）を対象とし、事実想起タスクで評価したと説明している。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/Alissonerdx/status/2126024817573011490"
+      ],
+      "fetched_at": "2026-12-04T11:33:53.701612+00:00",
+      "path": "articles/2026-11-25-author-plato-s-key.md"
+    },
+    {
       "name": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.37942",
@@ -14383,6 +14634,24 @@
       ],
       "fetched_at": "2026-11-10T05:45:51Z",
       "path": "articles/2026-10-21-jacob-cooper-railway-railway-api.md"
+    },
+    {
+      "name": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.29513",
+      "published": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者が報告する結果はQwen3.8-27Bを用いたDAPO-Mathの実験に基づく。別モデル・タスクへの一般化や再現性は、この資料だけでは確認できない。arXivの投稿論文であり、査読済みとは確認できない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/kalyan_kpl/status/2125460362426560530"
+      ],
+      "fetched_at": "2026-12-04T11:31:15.403433+00:00",
+      "path": "articles/2026-11-22-author-recursive-self-editing-llms-program-their-own-weight-edits-for-self-improvement.md"
     },
     {
       "name": "Reimagining research papers as interactive and reliable AI agents",
@@ -14655,6 +14924,24 @@
       "path": "articles/2026-11-09-author-speculative-self-distillation-enables-efficient-knowledge-internalization.md"
     },
     {
+      "name": "Speech Emotion Recognition Across Languages: Prosodic Patterns and Self-Supervised Learning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.29040",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文要旨は、クロスリンガルSERでモデルが人間に近い性能を達成すると述べるが、要旨だけでは比較設定や結果の限界を検証できない。実験結果の詳細は論文本文を参照すること。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/arXivExpress/status/2125435921017569705"
+      ],
+      "fetched_at": "2026-12-04T11:30:11.703682+00:00",
+      "path": "articles/2026-11-21-author-speech-emotion-recognition-across-languages-prosodic-patterns-and-self-supervise.md"
+    },
+    {
       "name": "Stop using your own Claude at work.",
       "genre": "article",
       "url": "https://ruben.substack.com/p/how-to-use-your-personal-ai-at-work",
@@ -14671,6 +14958,22 @@
       ],
       "fetched_at": "2026-11-18T21:17:11.081811+00:00",
       "path": "articles/2026-06-10-author-stop-using-your-own-claude-at-work.md"
+    },
+    {
+      "name": "TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.07962",
+      "published": "2026-11-05",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2119716134752776536"
+      ],
+      "fetched_at": "2026-12-04T11:27:28.301391+00:00",
+      "path": "articles/2026-11-05-author-tcsexam-evaluating-frontier-llms-on-the-full-range-of-tcs-research.md"
     },
     {
       "name": "Teaching AI to build scientific models",
@@ -14903,6 +15206,24 @@
       "path": "articles/2026-11-06-anthropic-engineering-the-components-of-agent-memory.md"
     },
     {
+      "name": "The evolution of GraphRAG: Advancing systems and evaluation together",
+      "genre": "article",
+      "url": "https://www.microsoft.com/en-us/research/story/the-evolution-of-graphrag-advancing-systems-and-evaluation-together/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の比較結果は、ポッドキャストの文字起こしとニュース記事を使った研究評価であり、Foundry IQサービスの測定値ではない。記事はGraphRAG Zeroの検索コンテキスト準備時間を平均0.93秒と報告しているが、回答生成時間は含まない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/super_bonochin/status/2125447342870647068"
+      ],
+      "fetched_at": "2026-12-04T11:30:28.229698+00:00",
+      "path": "articles/2026-11-17-author-the-evolution-of-graphrag-advancing-systems-and-evaluation-together.md"
+    },
+    {
       "name": "The next chapter of Redis Iris: what agents need to work in the real world",
       "genre": "article",
       "url": "https://redis.io/blog/the-next-chapter-of-redis-iris-what-agents-need-to-work-in-the-real-world/",
@@ -14937,6 +15258,22 @@
       ],
       "fetched_at": "2026-11-22T04:45:03.494607+00:00",
       "path": "articles/2026-11-08-author-the-software-factory-is-the-next-extinct-wrapper.md"
+    },
+    {
+      "name": "The ultimate guide to multi-harness RL",
+      "genre": "article",
+      "url": "https://huggingface.co/spaces/FineEnvs/multi-harness-rl",
+      "published": "2026-09-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ruyi3699/status/2120005276040298825"
+      ],
+      "fetched_at": "2026-12-04T11:34:31.992175+00:00",
+      "path": "articles/2026-09-24-author-the-ultimate-guide-to-multi-harness-rl.md"
     },
     {
       "name": "Things That Go Beep in the Night: Agentic AI Joins the Search for Extraterrestrial Signals",
@@ -15292,6 +15629,24 @@
       "path": "articles/2026-11-09-author-which-claude-model-should-you-build-with-fable-opus-sonnet-or-haiku.md"
     },
     {
+      "name": "WordPressの脆弱性は1日36件の更新——AIでサイトを作れる今、新しくWordPressを選ぶ理由はあるのか",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-08-wordpress-zeijakusei-ai-jidai-erabu-riyu.html",
+      "published": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "脆弱性更新件数の根拠として記事が挙げる株式会社mgnの2026年11月8日情報は、今回その配布元の原ページを直接確認できなかった。中小企業21社の診断内容も記事著者による報告で、独立検証ではない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:21:13.671841+00:00",
+      "path": "articles/2026-11-08-author-wordpress-1-36-ai-wordpress.md"
+    },
+    {
       "name": "WorldFoundry: Towards Unified Infrastructure for World Intelligence",
       "genre": "article",
       "url": "https://arxiv.org/pdf/2611.10771",
@@ -15529,6 +15884,24 @@
       "path": "articles/2026-10-23-sumika45379-skills-studio-claude-code-skill.md"
     },
     {
+      "name": "〖オモコロ杯〗プロ漫画家に聞く漫画のコツ",
+      "genre": "article",
+      "url": "https://omocoro.jp/kiji/596021/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "助言は対談内での参加者の見解であり、応募作の受賞や作品の成果を保証するものではありません。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/masudakaoru_/status/2124896797214834697"
+      ],
+      "fetched_at": "2026-12-04T11:28:18.028435+00:00",
+      "path": "articles/2026-11-23-author-fd4c68b6.md"
+    },
+    {
       "name": "あっすん逮捕の風営法違反（無許可営業）とは｜「接待の許可」と午前1時の壁、罰則は5年以下・1,000万円以下に",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-16-assun-taiho-fueiho-ihan-mukyoka-eigyo.html",
@@ -15561,6 +15934,42 @@
       ],
       "fetched_at": "2026-12-02T18:48:34.945023+00:00",
       "path": "articles/2026-10-23-author-com-fx.md"
+    },
+    {
+      "name": "お名前.com デスクトップクラウド不正アクセスと能動的サイバー防御要請を考察する記事",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-10-24-onamae-desktop-cloud-fusei-access-nodoteki-cyber-bougyo.html",
+      "published": "2026-10-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "全VPS共通の管理アカウントやRDPドライブ共有などの設計上の指摘は、記事内でも攻撃者を名乗る者の主張として扱われており、GMOの公表資料で確認された原因ではない。記事の能動的サイバー防御に関する制度解釈は著者の見解であり、参議院資料は質疑の開催を確認する資料であって、記事中の引用答弁全文の照合には至っていない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:23:10.432090+00:00",
+      "path": "articles/2026-10-24-author-com.md"
+    },
+    {
+      "name": "インフルエンザの学級閉鎖が増える冬の換気｜CO2モニターで「換気が足りているか」を数字で見る",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-19-influenza-kanki-co2-monitor.html",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事URLは移転案内を表示しており、記事本文は一次資料の検索結果に残る内容で確認した。記事中の製品仕様と名古屋市の学級閉鎖件数は独立確認していない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:25:24.391209+00:00",
+      "path": "articles/2026-11-19-author-co2.md"
     },
     {
       "name": "ウォーレン・バフェットの言葉を20個紹介するX記事",
@@ -15764,6 +16173,42 @@
       "path": "articles/2026-11-09-https-x.com-makeai_ceo-status-2089261252120051821.md"
     },
     {
+      "name": "フロン排出抑制法の見直しと冷媒回収・点検工具の紹介",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-19-freon-kaishu-kisei-asada.html",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は「施行5年の見直し」を2026年として説明していますが、環境省資料では改正法の施行から5年が経過する時期を2025年としています。また、家庭用エアコンへのフロン排出抑制法上の規制拡大は記事では検討事項として述べられていますが、確認した資料だけではその具体的な制度化を確認できません。家庭用エアコンの廃棄時回収は家電リサイクル法に基づく適正処理が案内されています。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:25:19.680705+00:00",
+      "path": "articles/2026-11-19-author-14d98ddb.md"
+    },
+    {
+      "name": "マイクロソフト障害（2026年11月13日）——Microsoft 365・Outlook・Teamsがつながらない原因と、復旧までの経過",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-13-microsoft-365-shogai-outlook-teams-genin-fukkyu.html",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "障害の経過はMicrosoftの発表の翻訳・要約、影響サービスなどは報道に基づく。著者は障害の中身を独自に確認していないと明記しており、詳細な事後報告が公開されたかもこの記事では未確認。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:19:34.962204+00:00",
+      "path": "articles/2026-11-13-author-2026-11-13-microsoft-365-outlook-teams.md"
+    },
+    {
       "name": "マジで詰む、AIがCドライブを勝手に削除した。「削除禁止」では止まらなかった理由と、Claude Code・Codex・dots・Muse・Grok Botにそのまま貼れる「消させない」ルール集を作った",
       "genre": "article",
       "url": "https://tetumemo.m-newsletter.com/posts/3be090cfa195a108?promo=B94083",
@@ -15892,6 +16337,24 @@
       "path": "articles/2026-11-27-author-com-ai.md"
     },
     {
+      "name": "公式MCP Ruby SDKがTier 1に到達",
+      "genre": "article",
+      "url": "https://blog.modelcontextprotocol.io/posts/ruby-sdk-tier-1/",
+      "published": "2026-10-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "適合性やTier 1要件の達成は公式ブログおよび評価資料の記載に基づく。個別環境での実機動作や独立した再測定は確認していない。記事は非実装のlegacy SSE transportを挙げる一方、Ruby SDK READMEはStreamable HTTP（including SSE）をサポートすると記載しており、両者は別のSSE対応を指す。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/nagasawatsubasa/status/2119571025147101588"
+      ],
+      "fetched_at": "2026-12-04T11:34:18.113249+00:00",
+      "path": "articles/2026-10-30-author-mcp-ruby-sdk-tier-1.md"
+    },
+    {
       "name": "公開済みサイトのSEO・GEO監査と再測定",
       "genre": "article",
       "url": "https://x.com/jarvis11x/status/2095123420467855387",
@@ -15909,6 +16372,24 @@
       ],
       "fetched_at": "2026-11-10T03:19:10Z",
       "path": "articles/2026-09-02-jarvis11x-seo-geo.md"
+    },
+    {
+      "name": "冬の停電に備える：正弦波インバーターとUPSバッテリー交換",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-19-teiden-sonae-inverter-ups.html",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は電菱 GD150NA-112 を「150VA」と記載していますが、メーカー資料でも定格出力は150VAです。VAのみでは接続機器に供給できる有効電力を判断できず、対応負荷の確認が必要です。記事中の「たいていの機器をそのまま使える」という一般化や、他機種の仕様は今回確認した資料では裏付けていません。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:24:12.490967+00:00",
+      "path": "articles/2026-11-19-author-ups.md"
     },
     {
       "name": "動くLINEスタンプ、気になっているけど時間が取れない方へ。Claude CodeやCodexで、絵を1枚も描かずに作る制作Skillsキットを配布します",
@@ -16032,6 +16513,24 @@
       ],
       "fetched_at": "2026-11-16T18:09:32.177113+00:00",
       "path": "articles/2026-11-04-author-32-app.md"
+    },
+    {
+      "name": "大阪市行政オンラインシステムのメールアドレス流出と利用者向け確認・注意点",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-13-osaka-shi-gyosei-online-system-mail-address-ryushutsu-arara.html",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026年11月13日時点の内容。大阪市の2026年11月27日の利用者向け案内では、対象者へお詫びメールを順次送信するとしている。最新の通知状況は大阪市の案内を参照。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:20:16.783595+00:00",
+      "path": "articles/2026-11-13-author-36b8036f.md"
     },
     {
       "name": "姿勢推定を用いたバスケットボールにおけるショット期待値モデルの改善",
@@ -16162,6 +16661,24 @@
       "path": "articles/2026-10-09-bernat-vadell-b4c1fb04.md"
     },
     {
+      "name": "楽天・Yahoo!ショッピング・Amazon・メルカリから撤退し、AI駆動のECサイトへ｜AIに対応したKurage Vibe-CartでX-Directの全業務をAIで回す",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-17-ai-kudo-ec-x-direct-kurage-vibe-cart.html",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「数万件の商品データを人の100倍以上の速さで処理」「正確さが上がった」などの効果は著者の報告で、独立した測定条件や比較結果は記事に示されていない。提供元の製品ページはプロトタイプで動作保証がないと明記している。記事に記載された運用例が購入者の環境でも再現するかは未確認。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:24:04.224117+00:00",
+      "path": "articles/2026-11-17-author-yahoo-amazon-ai-ec-ai-kurage-vibe-cart-x-direct-ai.md"
+    },
+    {
       "name": "死後にスマホやSNSを見られたくない。データ削除を実現する方法を考える",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-27-shigo-smartphone-sns-data-sakujyo.html",
@@ -16260,6 +16777,24 @@
       "path": "articles/2026-10-29-aiwarper-df0864a0.md"
     },
     {
+      "name": "無印良品の不正アクセス・情報漏洩——MUJI Cardのクレジットカード番号16桁は、なぜ5年間も残っていたのか",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-13-muji-joho-roei-credit-card-bango-fusei-access.html",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026年11月13日時点の報道に基づく。良品計画は11月4日の第二報で、約109万件のMUJI Cardカード番号等が不正アクセスの対象となった可能性を公表している。記事自身も独自にシステム内部を確認していないと明記しており、設計上の評価は著者の見解として読む必要がある。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:19:50.817472+00:00",
+      "path": "articles/2026-11-13-author-muji-card-16-5.md"
+    },
+    {
       "name": "無料の動画モーキャプ「RGB MoCap」を試したらすごかった話",
       "genre": "article",
       "url": "https://note.com/yosfuku/n/nf844a5ebb48c",
@@ -16276,6 +16811,24 @@
       ],
       "fetched_at": "2026-11-12T23:09:02Z",
       "path": "articles/2026-11-07-author-rgb-mocap.md"
+    },
+    {
+      "name": "無料の画像生成AI「P-H3-Image」がすごい　参照画像1枚で同じ人物を自在に再現",
+      "genre": "article",
+      "url": "https://ascii.jp/elem/000/004/449/4449576/",
+      "published": "2026-11-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「同じ人物を自在に再現」は記事筆者の作例に基づく報告で、独立した評価ではない。配布元の現行モデルページでは旧URLがP-Image-OSSへ転送される。配布元は2〜16メガピクセルの画像生成・編集を説明しているが、記事の16メガピクセル作例と同一の版・設定かは確認できない。配布元はMiniMax H3 Community Licenseを掲示しているため、利用条件はライセンス本文で確認が必要。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/tetumemo/status/2119743065833558410"
+      ],
+      "fetched_at": "2026-12-04T11:29:04.173182+00:00",
+      "path": "articles/2026-11-09-author-ai-p-h3-image-1.md"
     },
     {
       "name": "画像1枚から3Dの「Idol」を16GB GPUで動かした——キャラシート正面1枚が37秒で26万粒のガウシアンスプラットに。Blender 5.3はアドオンなしで読んで撮れた",
@@ -16367,6 +16920,24 @@
       ],
       "fetched_at": "2026-12-04T11:16:18.231565+00:00",
       "path": "articles/2026-11-17-author-ai-x-direct-ai.md"
+    },
+    {
+      "name": "遮熱・断熱塗料「ダンネスト」とガラス用「グラコート」、エアレス塗装機の紹介",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-19-shanetsu-toryo-danest-glacoat-seiwa-airless.html",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "省エネ率や耐久性などの効果はメーカーの公表値として紹介されており、記事内で独立した実測条件までは確認できない。精和産業の塗装機と各塗料の適合性・機種別条件も、この記事で示された範囲を超えては確認していない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2124829207809437750"
+      ],
+      "fetched_at": "2026-12-04T11:24:52.285701+00:00",
+      "path": "articles/2026-11-19-author-94057dee.md"
     },
     {
       "name": "闲鱼¥85一套卖了3000单！手把手教你用即梦、豆包做动态表情包接单搞钱，全套提示词+脚本开源！",
