@@ -1,5 +1,5 @@
 {
-  "count": 2042,
+  "count": 2046,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13102,6 +13102,24 @@
       "path": "articles/2026-11-04-author-introducing-images-2.6.md"
     },
     {
+      "name": "Introducing Inkling 2 Mini",
+      "genre": "article",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク結果、性能比較、実行速度や利用体験はThinking Machines Labによる報告。記事は評価設定がモデルごとに異なる場合があると記しており、独立検証の結果ではない。記事中の言語対応、ライセンス、利用制限は確認できていない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/thepirateface/status/2124672021770785250"
+      ],
+      "fetched_at": "2026-12-04T10:37:42.707648+00:00",
+      "path": "articles/2026-11-20-author-introducing-inkling-2-mini.md"
+    },
+    {
       "name": "Introducing Inkling 2 Small",
       "genre": "article",
       "url": "https://thinkingmachines.ai/news/inkling-2-small/",
@@ -14384,6 +14402,24 @@
       "path": "articles/2026-11-10-author-retiring-advanced-and-standard-voice-in-chatgpt.md"
     },
     {
+      "name": "Robotics Special: Xiaomi’s humanoid robots clock in for a full 8-hour factory shift",
+      "genre": "article",
+      "url": "https://www.superhuman.ai/p/robotics-special-xiaomi-s-humanoid-robots-clock-in-for-a-full-8-hour-factory-shift",
+      "published": "2026-11-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は、8時間作業、自律的な異常検知・修正、作業所の1日分の生産需要への対応をXiaomiの主張として紹介しています。稼働率や作業精度などを独立して評価できる数値は記事に示されていません。Xiaomiの投資家向け資料も8時間の安定稼働を記載していますが、同社による報告です。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/tetumemo/status/2119671343021167054"
+      ],
+      "fetched_at": "2026-12-04T10:35:32.490583+00:00",
+      "path": "articles/2026-11-07-author-robotics-special-xiaomi-s-humanoid-robots-clock-in-for-a-full-8-hour-factory-shi.md"
+    },
+    {
       "name": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
       "genre": "article",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
@@ -14491,6 +14527,24 @@
       ],
       "fetched_at": "2026-12-02T15:51:04.737002+00:00",
       "path": "articles/2026-11-04-author-shikhar-ai-sumiro.md"
+    },
+    {
+      "name": "Shizuku-Duplex：自然な間合いで話す日本語 Full-Duplex モデル",
+      "genre": "article",
+      "url": "https://shizuku.ai/blog/1/",
+      "published": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク結果は記事内の著者報告で、独立した再現確認はしていない。記事ではモデルの配布方法や利用条件を確認できない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/2020_hira/status/2119398802918609242"
+      ],
+      "fetched_at": "2026-12-04T10:35:24.904783+00:00",
+      "path": "articles/2026-11-08-author-shizuku-duplex-full-duplex.md"
     },
     {
       "name": "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights",
@@ -15095,6 +15149,24 @@
       ],
       "fetched_at": "2026-12-02T14:16:05.103314+00:00",
       "path": "articles/2026-11-11-author-we-benchmarked-coding-agent-harnesses.-thinking-harder-beat-all-of-them.md"
+    },
+    {
+      "name": "WeLM-Image: A Unified Image Generation Model towards Visual Intelligence",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2611.07392v1",
+      "published": "2026-11-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能順位や処理時間は論文著者による報告で、独立検証は未確認。論文はWeLM-Imageの単一GPU運用を説明しているが、一般利用者向けの配布物や実行手順は確認できない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2119672839364063259"
+      ],
+      "fetched_at": "2026-12-04T10:35:43.931689+00:00",
+      "path": "articles/2026-11-05-author-welm-image-a-unified-image-generation-model-towards-visual-intelligence.md"
     },
     {
       "name": "Weight-space programming: editing Qwen3.5 into a top Pac-Man decision model",
