@@ -1,5 +1,5 @@
 {
-  "count": 2104,
+  "count": 2105,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42886,6 +42886,37 @@
       "fetched_at": "2026-11-19T19:13:42.990946+00:00",
       "path": "entries/other/somarkai-oxr.md",
       "summary": "PDFや文書画像をMarkdownまたはJSONに変換し、レイアウト座標を含むデータを出力する。READMEでは、数式、表、化学式、化学構造、コードブロックなど13種類の文書要素を認識すると説明している。レイアウト解析モジュールは差し替え可能とされる。"
+    },
+    {
+      "name": "CCBaga",
+      "genre": "other",
+      "url": "https://github.com/liseami/CCBaga",
+      "repo": "liseami/CCBaga",
+      "license": "MIT",
+      "stars": 3841,
+      "language": "Rust",
+      "created": "2026-10-11",
+      "updated": "2026-11-15",
+      "forks": 388,
+      "open_issues": 19,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 4209,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿には「独立したブラウザーフィンガープリント」とあるが、READMEは付属のFingerprint Chromiumプロファイルのフィンガープリントを扱うと説明している。READMEで投稿の「一键切换」「言語・タイムゾーン調整」「ブラウザー・システム・ネットワーク出口の比較」に関連する機能は確認できる一方、投稿の全表現どおりの詳細や個々のチェック項目は添付範囲では確認できない。投稿の「近期高星」は投稿者の表現で、独立した評価ではない。",
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120677203306496326"
+      ],
+      "fetched_at": "2026-12-04T19:24:05.737644+00:00",
+      "path": "entries/other/liseami-ccbaga.md",
+      "summary": "Claude CodeとClaude DesktopのローカルID状態を保存・切り替え・空のワークスペースで開始する機能、付属ブラウザーのフィンガープリント更新と再起動、地域に応じた言語・タイムゾーン設定、ブラウザーと端末の読み取り値を実際のネットワーク出口と比較する環境チェックをREADMEが説明している。投稿者も複"
     },
     {
       "name": "Demucs",
