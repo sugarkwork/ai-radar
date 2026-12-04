@@ -1,5 +1,5 @@
 {
-  "count": 2101,
+  "count": 2103,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23366,6 +23366,37 @@
       "summary": "READMEによると、YouTube動画、ブログ記事、ポッドキャスト、ローカルファイルなどを入力し、X、Threads、LinkedIn、Instagram、TikTokなどの投稿案、ニュースレター、記事案、SEOメタデータ、7日間の配信カレンダーを生成します。READMEは30以上のファイルをプラットフォーム別に出力"
     },
     {
+      "name": "Vera",
+      "genre": "coding-agent",
+      "url": "https://github.com/VeraTools/vera",
+      "repo": "VeraTools/vera",
+      "license": "MIT",
+      "stars": 159,
+      "language": "Rust",
+      "created": "2026-03-22",
+      "updated": "2026-11-18",
+      "forks": 20,
+      "open_issues": 4,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 56,
+      "size_kb": 9204,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値は作者側の測定報告で、独立検証ではない。対応する自然言語はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120669148690702610"
+      ],
+      "fetched_at": "2026-12-04T17:24:25.578201+00:00",
+      "path": "entries/coding-agent/veratools-vera.md",
+      "summary": "READMEによると、VeraはAIコーディングエージェントやターミナル利用者向けのコード検索・構造ナビゲーションツール。索引から関連する関数、クラス、呼び出し箇所を順位付けし、ファイルパスと行範囲を返す。BM25とベクトル検索、任意の再ランキング、Tree-sitterによるコード構造の分割、シンボル定義・参照などの"
+    },
+    {
       "type": "repo",
       "repo": "sleeplesshan/dual-brain",
       "name": "Dual-Brain — 設計とコードの二視点レビュー用スキル",
@@ -40703,6 +40734,37 @@
       "fetched_at": "2026-11-19T20:10:44.442378+00:00",
       "path": "entries/other/diasurgical-devilutionx.md",
       "summary": "DiabloとHellfireの移植版。READMEによると、ゲームを動かしやすくすることを目指し、エンジン改善、バグ修正、任意の利便機能を提供します。詳細な機能と設定方法はマニュアルに案内されています。"
+    },
+    {
+      "name": "中小学・高中多学科知识图谱与题库",
+      "genre": "other",
+      "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
+      "repo": "xiaoyang111222/cn-math-taxonomy",
+      "license": "unknown",
+      "language": "Python",
+      "created": "2026-10-18",
+      "updated": "2026-12-04",
+      "forks": 2689,
+      "open_issues": 21,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 61904,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによれば、先修関係や習熟基準、診断問題の答えは教師による確認が必要。高校数学・英語の問題は盲解による再確認がなく、verifyと答えは同じ式に由来する。教育・診断・学習経路の推奨に使う際は、この制約を考慮すること。商用利用は別途許諾が必要。 GitHub APIでライセンスを確認できていません。",
+      "stars": 9960,
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120669402441912539"
+      ],
+      "fetched_at": "2026-12-04T17:26:10.114038+00:00",
+      "path": "entries/other/xiaoyang111222-cn-math-taxonomy.md",
+      "summary": "READMEでは11教科にわたる4,234の知識点、6,671の先修関係、17,104問を収録すると説明している。数学データは data/topics.json、先修関係は data/dependencies.json、教科別問題は data/questions/<教科>.json にある。Python例では、対象知識"
     },
     {
       "name": "Cybersecurity Projects",
