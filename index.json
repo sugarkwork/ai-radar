@@ -1,5 +1,5 @@
 {
-  "count": 2088,
+  "count": 2097,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13050,6 +13050,24 @@
       "path": "articles/2026-03-24-author-harness-design-for-long-running-application-development.md"
     },
     {
+      "name": "How Uber Evals 1 Million Agent Skill Invocations a Month",
+      "genre": "article",
+      "url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用回数やコスト削減率などの数値はUberによる社内計測の報告。記事には独立検証の詳細や各比較の全条件が示されていない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/shubh6200/status/2126163007969579361"
+      ],
+      "fetched_at": "2026-12-04T11:38:22.615418+00:00",
+      "path": "articles/2026-11-23-author-how-uber-evals-1-million-agent-skill-invocations-a-month.md"
+    },
+    {
       "name": "How a deepfake of Marco Rubio exposed the alarming ease of AI voice scams",
       "genre": "article",
       "url": "https://fortune.com/2025/07/10/deepfake-marco-rubio-ai-voice-scams/",
@@ -14032,6 +14050,24 @@
       "path": "articles/2026-11-10-author-microsoft-s-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194.md"
     },
     {
+      "name": "MiniMax H3の脹脛表現を調整する中間調プロンプトと見下ろしカメラの検証",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/11/07/genai-lab-60-minimax-h3-calf-debate-conclusion-midtone-prompt-high-camera/",
+      "published": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は同一seedでの反復と著者の目視評価に基づく。00023では白動画、縦横比、プロンプトを同時に変更しており、各変更の寄与は分離されていない。他のseed・人物への一般化は未確認。投稿元Xは閲覧できず、記事へのリンク関係は確認できなかった。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2118868985861353775"
+      ],
+      "fetched_at": "2026-12-04T11:38:40.762394+00:00",
+      "path": "articles/2026-11-08-author-minimax-h3.md"
+    },
+    {
       "name": "Mistral Multimodal Embed（Clipstral）",
       "genre": "article",
       "url": "https://mistral.ai/news/mistral-multimodal-embed/",
@@ -14670,6 +14706,24 @@
       ],
       "fetched_at": "2026-11-19T01:12:17.888837+00:00",
       "path": "articles/2026-09-16-author-reimagining-research-papers-as-interactive-and-reliable-ai-agents.md"
+    },
+    {
+      "name": "RelayVSR: Large-Small Model Collaboration for Efficient Real-World Video Super-Resolution",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2609.37850",
+      "published": "2026-09-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・メモリ・品質に関する数値は論文の著者らによる実験報告であり、独立した再現確認ではない。比較条件は論文記載の設定に基づく。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/superfang119/status/2118692694662987940"
+      ],
+      "fetched_at": "2026-12-04T11:38:36.359569+00:00",
+      "path": "articles/2026-09-29-author-relayvsr-large-small-model-collaboration-for-efficient-real-world-video-super-re-d4982a7f1077ee4e.md"
     },
     {
       "name": "RelayVSR: Large–Small Model Collaboration for Efficient Real-World Video Super-Resolution",
@@ -16024,6 +16078,24 @@
       "path": "articles/2026-10-20-author-49209eef.md"
     },
     {
+      "name": "カブアンドと大和コネクト証券｜「キックバックは1円もない」は本当か。仕組みを作ってもらったことは、見返りを受けたのと同じではないかを目論見書から考える",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-26-kabuand-daiwa-connect-kickback-mikaeri.html",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "仕組みの構築費用を誰がどれだけ負担したかは記事中でも公表情報から確認できないとしている。「費用を払わずに済むことは受け取ったお金と同じ働きをする」という評価や、恩恵が株主に届くという説明は著者の推論で、独立に確認された金銭的利益を示すものではない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2126096789606658198"
+      ],
+      "fetched_at": "2026-12-04T11:37:10.512879+00:00",
+      "path": "articles/2026-11-26-author-1.md"
+    },
+    {
       "name": "カブアンドのデメリット｜株引換券はポイントより発行側の負担が大きい",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-27-kabuand-demerit-kabu-hikikaeken-cost.html",
@@ -16040,6 +16112,60 @@
       ],
       "fetched_at": "2026-11-28T07:12:50.271854+00:00",
       "path": "articles/2026-11-27-author-4e8ea388.md"
+    },
+    {
+      "name": "カブアンドの一斉買取と買取保証：ID連携の期限・取得価格と1.2倍上限",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-26-kabuand-issei-kaitori-kaitori-hosho.html",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "買取の実行は会社の事業・業績動向により撤回される可能性があると公式FAQに記載。株式の評価額や将来の上場は確定していない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2126096789606658198"
+      ],
+      "fetched_at": "2026-12-04T11:35:49.127289+00:00",
+      "path": "articles/2026-11-26-author-id-1.2.md"
+    },
+    {
+      "name": "カブアンドの証券口座はなぜ大和コネクト証券だけなのか｜100万口座を広告で集めたらいくらか、カブアンドへの見返りは何かを考える",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-07-kabuand-shoken-koza-daiwa-connect-mikaeri.html",
+      "published": "2026-11-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "100万口座に対する広告費換算は一般的な獲得単価を当てはめた概算で、実際の口座獲得費用や契約上の対価を示すものではない。両社間の費用負担・手数料・対価は、確認した資料では不明。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2126096789606658198"
+      ],
+      "fetched_at": "2026-12-04T11:37:10.353682+00:00",
+      "path": "articles/2026-11-07-author-100.md"
+    },
+    {
+      "name": "カブアンドは赤字？決算を目論見書で読む｜第2期は13.5億円の赤字、第3期の中間期は営業黒字4.1億円に",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-26-kabuand-akaji-kessan.html",
+      "published": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の「広告宣伝費や外注費の見直しによって改善」という説明は会社資料の記載に沿うが、会社自身の説明であり独立した因果検証ではない。第3期中間期は半年分で、通期の黒字は未確定。半年実績を年換算した売上の見通しは記事筆者の推測。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2126096789606658198"
+      ],
+      "fetched_at": "2026-12-04T11:35:16.960853+00:00",
+      "path": "articles/2026-11-26-author-2-13.5-3-4.1.md"
     },
     {
       "name": "クマムシの生存能力になぞらえたAIスキル紹介投稿",
@@ -16497,6 +16623,24 @@
       ],
       "fetched_at": "2026-11-28T01:14:14.301855+00:00",
       "path": "articles/2026-11-10-author-ai.md"
+    },
+    {
+      "name": "国会ファクトを作りました｜こくみんファクトの発想に学び、政策の疑問に国会の会議録の原文で答える",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-14-kokkai-fact-seisaku-kaigiroku.html",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "7問・25件の引用照合で食い違い0件という数値や、AI下書きを人が確認する運用は記事執筆者・運営者の報告であり、独立検証はしていない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2126096789606658198"
+      ],
+      "fetched_at": "2026-12-04T11:37:21.171612+00:00",
+      "path": "articles/2026-11-14-author-d2f62557.md"
     },
     {
       "name": "多地-32℃？ APP显示天气预报“离大谱”",
@@ -53187,6 +53331,24 @@
       "signup_required": "unknown",
       "path": "links/rag/https-www.phind.com.md",
       "summary": "開発者向け検索・回答サービスとして紹介されたPhind。"
+    },
+    {
+      "name": "SAG2: Embedding-Free Multi-Hop Retrieval with BM25 and Decision Models",
+      "genre": "rag",
+      "url": "https://arxiv.org/abs/2610.22588",
+      "published": "2026-10-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Recall値や費用比較は論文著者らが記載した実験結果であり、独立に再現確認していない。評価はMuSiQue、2WikiMultiHopQA、HotpotQAの各1,000問サブセット等に基づく。投稿元Xの投稿本文は今回確認できていない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2120017344625832308"
+      ],
+      "fetched_at": "2026-12-04T11:34:49.425590+00:00",
+      "path": "articles/2026-10-15-author-sag2-embedding-free-multi-hop-retrieval-with-bm25-and-decision-models.md"
     },
     {
       "type": "article",
