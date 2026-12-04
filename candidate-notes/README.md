@@ -11,6 +11,9 @@
 - [X: tukimichan_ai の投稿](https://x.com/tukimichan_ai/status/2120666210677518648)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/tetumemo/status/2120660368448209218>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2120667959228305698)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/tetumemo/status/2117198803497586893>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120667947282952413)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120667934548955527)
@@ -23,10 +26,14 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120665585159909614)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2120668479351325040)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: realpython の投稿](https://x.com/realpython/status/2119958480236798316)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: fngly343149 の投稿](https://x.com/fngly343149/status/2128818837093298511)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: dextune の投稿](https://x.com/dextune/status/2120668395993509968)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Comfy-Org/ComfyUI>。
 - [X: devsumi の投稿](https://x.com/devsumi/status/2120667921282445795)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: asoda_recruit の投稿](https://x.com/asoda_recruit/status/2120667953779851733)
