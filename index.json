@@ -1,5 +1,5 @@
 {
-  "count": 2022,
+  "count": 2025,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11994,6 +11994,24 @@
       "path": "articles/2026-11-04-author-covert-underperformance-on-safety-research-tasks.md"
     },
     {
+      "name": "Cursor Projects is now multiplayer",
+      "genre": "article",
+      "url": "https://cursor.com/blog/projects-multiplayer",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "エージェントが作業の重複を避ける例や未対応作業を拾う説明はCursorの公式記事に記載された説明・事例であり、独立した効果検証ではない。記事では2026年11月10日時点でベータとして全ユーザーに順次提供中とされる。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/naka_1717/status/2120638956345909526"
+      ],
+      "fetched_at": "2026-12-04T08:29:36.389938+00:00",
+      "path": "articles/2026-11-10-author-cursor-projects-is-now-multiplayer.md"
+    },
+    {
       "name": "D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.06425",
@@ -12976,6 +12994,24 @@
       ],
       "fetched_at": "2026-11-14T14:09:18.550064+00:00",
       "path": "articles/2026-11-06-author-introducing-arete-27b-qwen3.8-27b-post-trained-to-reinforce-western-values.md"
+    },
+    {
+      "name": "Introducing Grok Bot 1.0",
+      "genre": "article",
+      "url": "https://x.ai/news/grok-bot-1-0",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や改善効果の説明はxAIによる発表内容であり、独立した性能検証ではない。投稿の「ビデオ会議に呼べる」は記事に記載があるが、実際の利用条件や利用可能範囲は記事内で詳述されていない。",
+      "type": "article",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/naka_1717/status/2120638956345909526"
+      ],
+      "fetched_at": "2026-12-04T08:28:39.150940+00:00",
+      "path": "articles/2026-11-11-author-introducing-grok-bot-1.0.md"
     },
     {
       "name": "Introducing Images 2.6",
@@ -53399,6 +53435,37 @@
       "fetched_at": "2026-11-18T04:16:10.866329+00:00",
       "path": "entries/tts-audio/mallahyari-nemotron-asr-streaming-farsi.md",
       "summary": "ペルシャ語音声のストリーミング認識と音声・動画ファイルの文字起こしに対応するモデルの学習、評価、推論用コードを提供する。README記載の評価では、FLEURS fa testのWER 8.8%、会話音声testのWER 26.0%、Common Voice 22 fa testのWER 19.1%。作者は0.32秒l"
+    },
+    {
+      "name": "WaveGen",
+      "genre": "tts-audio",
+      "url": "https://github.com/sh-lee-prml/WaveGen",
+      "repo": "sh-lee-prml/WaveGen",
+      "license": "unknown",
+      "stars": 86,
+      "language": "Python",
+      "created": "2026-10-07",
+      "updated": "2026-11-12",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 29,
+      "size_kb": 1296,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub APIでunknown。READMEの確認できた範囲にもライセンス条件の記載がないため、利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2120640964641608146"
+      ],
+      "fetched_at": "2026-12-04T08:31:15.657343+00:00",
+      "path": "entries/tts-audio/sh-lee-prml-wavegen.md",
+      "summary": "テキストから音声を生成するTTSモデル。READMEは、WaveGenを波形生成まで一貫して行うモデルとして紹介し、WaveGen V-Specを推奨モデル、WaveGen-Flashを4ステップ推論モデルとして案内している。公開チェックポイントはSafetensors形式。README掲載のSeed-TTS評価値はE"
     },
     {
       "type": "repo",
