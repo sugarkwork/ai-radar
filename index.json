@@ -1,5 +1,5 @@
 {
-  "count": 2510,
+  "count": 2513,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14793,6 +14793,24 @@
       ],
       "fetched_at": "2026-11-17T12:19:19.825368+00:00",
       "path": "articles/2026-10-15-author-grok-bot.md"
+    },
+    {
+      "name": "Guillermo Rauch の Claude Fable 5.2 とクラウドSandbox活用に関する投稿",
+      "genre": "article",
+      "url": "https://x.com/rauchg/status/2119878364794372162",
+      "published": "2026-11-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が示した手順の実用性・再現性は未確認。今回確認したVercel公式資料では、該当skillの名前や投稿どおりの設定手順までは確認できなかった。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/RainmeterSjtu/status/2119965256038416441"
+      ],
+      "fetched_at": "2026-12-05T12:21:22.048522+00:00",
+      "path": "articles/2026-11-09-author-guillermo-rauch-claude-fable-5.2-sandbox.md"
     },
     {
       "name": "H3 Imageの高解像度生成と縮小手順",
@@ -52008,6 +52026,37 @@
       "summary": "macOSのメニューバー付近にラインを表示し、スクリーンショットやコピーしたテキスト・リンク・画像を一時保持する。項目のコピー、Markupでの編集、プレビュー、アプリやフォルダへのドラッグ、共有、ピン留め、検索に対応する。スクリーン録画の保持とトリミング、画像内テキストの検索もREADMEに記載されている。"
     },
     {
+      "name": "Kernarium",
+      "genre": "other",
+      "url": "https://github.com/imxieyi/Kernarium",
+      "repo": "imxieyi/Kernarium",
+      "license": "GPL-2.0",
+      "stars": 3396,
+      "language": "C++",
+      "created": "2026-11-07",
+      "updated": "2026-12-01",
+      "forks": 363,
+      "open_issues": 15,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 85732,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はAndroidシミュレーターがTestFlightで公開中と述べるが、READMEではAndariumはApp Storeから削除され、現在App Storeで入手できないと記載。 投稿文の「AndroidシミュレーターがTestFlightで公開中」という記述は、READMEの「App Storeから削除され、現在ダウンロードできない」という説明と食い違う。READMEではAltStoreまたはSideStoreによるサイドロード手順を案内している。Docker、Linuxデスクトップ、Wine/Proton、Androidなどの動作・速度は作者の説明であり、独立した実機検証結果ではない。汎用Linuxアプリは開発初期で、リリース可能な状態ではないとREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/awe0_io/status/2120733790213697768"
+      ],
+      "fetched_at": "2026-12-05T12:28:08.511996+00:00",
+      "path": "entries/other/imxieyi-kernarium.md",
+      "summary": "READMEによると、User-mode Linuxカーネルをarm64ネイティブコードにコンパイルし、iOSランタイムフレームワークにリンクして動作させる。AndariumはKernariumランタイムを使うAndroidエミュレーターアプリとして説明されている。CPU命令はarm64、arm32、x86_64のゲス"
+    },
+    {
       "name": "Murder Engine",
       "genre": "other",
       "url": "https://github.com/isadorasophia/murder",
@@ -56281,6 +56330,37 @@
       "last_release_at": "",
       "path": "entries/other/amirmushichge-pixel-plays.md",
       "summary": "ボッチャ、橋からの飛び込み、洗濯物入れ、テニス、スケートボードの5本を収録。READMEには公開プレイ先が掲載されている。"
+    },
+    {
+      "name": "追客 · Trackr",
+      "genre": "other",
+      "url": "https://github.com/5151561/Trackr",
+      "repo": "5151561/Trackr",
+      "license": "MIT",
+      "stars": 548,
+      "language": "Kotlin",
+      "created": "2026-10-29",
+      "updated": "2026-12-04",
+      "forks": 80,
+      "open_issues": 1,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 23,
+      "size_kb": 3224,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リアルタイム公交データはアプリに含まれず、利用者がJSONルールを導入するか、Trackrデータソースプロトコル対応サービスを用意する必要があります。投稿にある車両速度・ナンバープレート表示はREADMEで確認できません。対応自然言語は不明です。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120732064978784410"
+      ],
+      "fetched_at": "2026-12-05T12:24:27.932781+00:00",
+      "path": "entries/other/5151561-trackr.md",
+      "summary": "Android向けのリアルタイム公交到着追跡アプリです。READMEでは、线路・站点の検索、到着までの時間と残り停留所数の表示、线路追跡、到着通知、デスクトップウィジェット、收藏、経路計画などを説明しています。高徳公交算路による経路計画は、利用可能なデータソースやKeyの設定に依存します。"
     },
     {
       "name": "MitCad",
