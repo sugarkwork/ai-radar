@@ -1,5 +1,5 @@
 {
-  "count": 2522,
+  "count": 2524,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42589,6 +42589,37 @@
       "summary": "GGUFおよびkaiPTQモデルをNVIDIA GPU上で推論し、OpenAI互換APIを提供する。READMEはvLLMによるバッチ処理とllama.cpp/ggmlの一部を利用すると説明している。対応モデル群やGPU別の測定値はリポジトリの速度レポートに掲載されている。性能値は対象チェックポイント、バッチ、ビルドに"
     },
     {
+      "name": "ttf-conversion",
+      "genre": "model-serving",
+      "url": "https://github.com/oguzeldereli/ttf-conversion",
+      "repo": "oguzeldereli/ttf-conversion",
+      "license": "unknown",
+      "stars": 14,
+      "language": "Python",
+      "created": "2026-10-24",
+      "updated": "2026-12-05",
+      "forks": 4,
+      "open_issues": 1,
+      "commits_30d": 24,
+      "commit_cadence": "daily",
+      "commits_90d": 47,
+      "size_kb": 229,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120760006257615321"
+      ],
+      "fetched_at": "2026-12-05T18:18:12.312259+00:00",
+      "path": "entries/model-serving/oguzeldereli-ttf-conversion.md",
+      "summary": "READMEによると、Qwen3.5／Qwen3.8の全精度モデルを、行・列スケール付きの三値重み（−1、0、+1）へ変換し、任意で低ランクアダプターや追加桁の残差を扱う。変換処理はこのリポジトリにあり、ttf-coreのモデル構造、レイヤー、カーネルを利用してチェックポイントを作成する。"
+    },
+    {
       "name": "Shelf",
       "genre": "model-serving",
       "url": "https://github.com/kusuriya-labs/shelf",
@@ -59020,6 +59051,37 @@
       "fetched_at": "2026-12-05T09:39:53.633436+00:00",
       "path": "entries/other/abdosarmini-claude-usage-widget-for-windows-taskbar.md",
       "summary": "READMEでは、Windows 11のタスクバーにClaude Codeの5時間・週間利用状況を表示し、複数アカウント、表示のカスタマイズ、利用状況の詳細表示、任意の更新確認を利用できると説明されている。色は使用率75%超でオレンジ、95%超で赤に変わるとの説明。これらは作者の記述で、独立検証されていない。"
+    },
+    {
+      "name": "ttf-ternary",
+      "genre": "other",
+      "url": "https://github.com/oguzeldereli/ttf-ternary",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得情報で不明。README記載の機能・性能・実験結果は作者による説明で、独立した実測として確認していない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "oguzeldereli/ttf-ternary",
+      "stars": 53,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 78425,
+      "language": "Python",
+      "created": "2026-08-31",
+      "updated": "2026-12-05",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120760006257615321"
+      ],
+      "fetched_at": "2026-12-05T18:18:43.511864+00:00",
+      "path": "entries/other/oguzeldereli-ttf-ternary.md",
+      "summary": "READMEでは、重みを {-1, 0, +1} の三値で保持し、全精度のマスター重みを使わずに言語モデルを学習する手法として説明されている。TTFはAdam正規化勾配を低ランクのリーキー積算器に通し、閾値を越えたときに重みを一段階変える仕組みとされる。Llama系、Qwen3.5/3.8、BitNet b1.58など"
     },
     {
       "name": "Strata",
