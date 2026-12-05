@@ -1,5 +1,5 @@
 {
-  "count": 2517,
+  "count": 2518,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -59874,6 +59874,37 @@
       "fetched_at": "2026-11-11T07:05:39.215402+00:00",
       "path": "entries/other/tuyetloanpham08-png-jianfang.md",
       "summary": "READMEによると、剪坊はローカルで動作するmacOS動画編集アプリ。素材の取り込み、最大2本の動画トラックと4本の音声トラックでのタイムライン編集、字幕の追加・編集とSRTの読み書き、配楽の音量調整・フェード、プロジェクト保存・復元、H.264/AAC MP4のプレビューと書き出しに対応する。対応素材はSDR H."
+    },
+    {
+      "name": "Aurora Farm",
+      "genre": "other",
+      "url": "https://github.com/ArtTemiiss/aurora-farm-watchface",
+      "repo": "ArtTemiiss/aurora-farm-watchface",
+      "license": "MIT",
+      "stars": 5,
+      "language": "unknown",
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 5662,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者が動作確認した機種はGalaxy Watch4 Classic（SM-R895F）のみ。ほかのWear OS機種はWFF v2対応なら動作する可能性があるとREADMEにあるが、未確認。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2120739614528815437"
+      ],
+      "fetched_at": "2026-12-05T15:17:52.130859+00:00",
+      "path": "entries/other/arttemiiss-aurora-farm-watchface.md",
+      "summary": "作者のREADMEによると、45秒周期で昼夜が切り替わるアニメーションを表示する。昼は小屋から出た少年が木を切り、夜はオーロラや星、羊と狼の場面が描かれる。時刻・日付、歩数と目標に応じた表示、Samsung Healthの睡眠表示設定、目標達成時の花火、低バッテリー時の表示変化、羊や小屋をタップした際の反応も説明されて"
     },
     {
       "name": "walkman.c",
