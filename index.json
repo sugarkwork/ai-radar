@@ -1,5 +1,5 @@
 {
-  "count": 2496,
+  "count": 2502,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16266,6 +16266,24 @@
       ],
       "fetched_at": "2026-11-18T12:22:40.503395+00:00",
       "path": "articles/2026-10-16-author-opus-5.5-motion-design-the-complete-playbook.md"
+    },
+    {
+      "name": "Opus 5.5＋Fable 5.2をClaude Codeのadvisorとして使う方法",
+      "genre": "article",
+      "url": "https://x.com/wquguru/status/2120366072910282765",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事にあるPythonバグ修正の費用比較（Fable 5.2 $1.87、Opus $0.97等）の評価条件・算出根拠は確認できず、著者の実測・所感であり独立検証ではない。公式文書上、Fable 5.2をadvisorに使うにはClaude Code v2.1.321以降とFable利用権が必要。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/wquguru/status/2120729106728034696"
+      ],
+      "fetched_at": "2026-12-05T10:34:03.668781+00:00",
+      "path": "articles/2026-11-11-author-opus-5.5-fable-5.2-claude-code-advisor.md"
     },
     {
       "name": "OstrisによるMiniMax H3 Image VAEのround-trip比較",
@@ -49215,6 +49233,37 @@
       "summary": "プレーンテキストで記法を記述し、図を作成できます。READMEには集合論の図の例があり、Domain・Substance・Styleの3つのプログラムで仕様を表しています。"
     },
     {
+      "name": "BERTopic",
+      "genre": "other",
+      "url": "https://github.com/MaartenGr/BERTopic",
+      "repo": "MaartenGr/BERTopic",
+      "license": "MIT",
+      "stars": 8003,
+      "language": "Python",
+      "created": "2020-09-22",
+      "updated": "2026-11-27",
+      "forks": 937,
+      "open_issues": 485,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 32233,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が示す「Xのバズ投稿のリバースエンジニアリング」用途は、添付READMEでは確認できません。READMEのQuick Startは英語の20 Newsgroupsデータを使う例です。実用性・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/Shoumya23/status/2128781372731146712"
+      ],
+      "fetched_at": "2026-12-05T10:26:26.026707+00:00",
+      "path": "entries/other/maartengr-bertopic.md",
+      "summary": "公式READMEでは、Transformersとc-TF-IDFを利用して文書を密なクラスタにまとめ、解釈しやすいトピックを作成する手法として説明されています。ガイド付き、教師あり、半教師あり、階層型、動的、オンライン／増分、マルチモーダルなどの方式も案内されています。"
+    },
+    {
       "name": "云析桌面版 · YunX-Desktop",
       "genre": "other",
       "url": "https://github.com/tidain/YunX-Desktop",
@@ -49369,6 +49418,37 @@
       "type": "repo",
       "path": "entries/other/agronholm-apscheduler.md",
       "summary": "Python のコードを**後で1回**、または**周期的に**実行するスケジューラ。アプリ内に埋め込んで使う。"
+    },
+    {
+      "name": "Cheat on Content",
+      "genre": "other",
+      "url": "https://github.com/XBuilderLAB/cheat-on-content",
+      "repo": "XBuilderLAB/cheat-on-content",
+      "license": "MIT",
+      "stars": 7687,
+      "language": "Python",
+      "created": "2026-05-05",
+      "updated": "2026-11-30",
+      "forks": 992,
+      "open_issues": 21,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 488,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・効果や精度向上の主張は作者による説明で、独立した動作・効果検証は確認していない。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/Shoumya23/status/2128781372731146712"
+      ],
+      "fetched_at": "2026-12-05T10:23:43.915855+00:00",
+      "path": "entries/other/xbuilderlab-cheat-on-content.md",
+      "summary": "READMEによると、投稿前に内容を採点して成果を予測し、公開後にデータを記録・振り返り、評価基準を更新するためのコンテンツ制作者向けスキル。作者は、投稿ごとの記録と振り返りを通じて判断基準が改善すると説明しているが、改善幅は独立に検証されていない。"
     },
     {
       "name": "Mediabunny",
@@ -51988,6 +52068,37 @@
       "summary": "ダンジョンを探索し、戦闘や魔法を使うゲーム。オンラインで他のプレイヤーと競ったり観戦したりでき、ブラウザーまたはSSHからプレイできる。オフライン版にはASCII版とタイル（GUI）版がある。"
     },
     {
+      "name": "twscrape",
+      "genre": "other",
+      "url": "https://github.com/vladkens/twscrape",
+      "repo": "vladkens/twscrape",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2023-05-05",
+      "updated": "2026-12-01",
+      "forks": 358,
+      "open_issues": 16,
+      "commit_cadence": "daily",
+      "size_kb": 7688,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、複数アカウントの利用はX/Twitterの利用規約が推奨していないと記載し、責任をもって利用するよう注意している。実用性・再現性は独立検証されていない。",
+      "stars": 3028,
+      "commits_30d": 20,
+      "commits_90d": 40,
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/Shoumya23/status/2128781372731146712"
+      ],
+      "fetched_at": "2026-12-05T10:23:55.858134+00:00",
+      "path": "entries/other/vladkens-twscrape.md",
+      "summary": "公式READMEでは、X/Twitterの検索・GraphQL APIメソッド、非同期並行実行、Cookieを使ったアカウント設定、セッション保存、アカウントごとのプロキシ、レート制限時のアカウント切り替え、パース済みモデルまたは生APIレスポンスの取得を説明している。"
+    },
+    {
       "name": "webgl-noise",
       "genre": "other",
       "url": "https://github.com/ashima/webgl-noise",
@@ -52500,6 +52611,37 @@
       "type": "repo",
       "path": "entries/other/autumn-27-scopesentry.md",
       "summary": "分散型の資産測絵（ASM）。サーバ1台と複数のスキャンノードで動き、ノードを選んでタスクを振り分ける。"
+    },
+    {
+      "name": "Twitter Archive Parser",
+      "genre": "other",
+      "url": "https://github.com/timhutton/twitter-archive-parser",
+      "repo": "timhutton/twitter-archive-parser",
+      "license": "GPL-3.0",
+      "stars": 2434,
+      "language": "Python",
+      "created": "2022-11-09",
+      "updated": "2022-11-29",
+      "forks": 108,
+      "open_issues": 39,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 209,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/Shoumya23/status/2128781372731146712"
+      ],
+      "fetched_at": "2026-12-05T10:25:03.978824+00:00",
+      "path": "entries/other/timhutton-twitter-archive-parser.md",
+      "summary": "作者のREADMEによると、Twitterアーカイブの投稿をMarkdownとHTMLに変換し、画像・動画・リンクを埋め込む。アーカイブ内で確認できる元URLへのt.coリンク置換、画像の出力フォルダーへのコピー、DMやフォロワー・フォロー一覧の出力にも対応する。欠けているユーザーハンドルの照会と元サイズ画像の取得は、"
     },
     {
       "name": "Synfig Studio",
@@ -53527,6 +53669,37 @@
       "fetched_at": "2026-11-25T23:15:58.803425+00:00",
       "path": "entries/other/b16f00t-whapa.md",
       "summary": "WhatsAppのAndroid・iOSデータベースを解析し、暗号化バックアップの復号、Google Drive/iCloudバックアップの抽出、チャットのマージやエクスポート済みチャットの解析を行うツール群。検索条件を指定したレポート、印刷用レポート、CSVを出力でき、添付メディアをレポートにリンクまたはコピーできる"
+    },
+    {
+      "name": "Scweet",
+      "genre": "other",
+      "url": "https://github.com/Altimis/Scweet",
+      "repo": "Altimis/Scweet",
+      "license": "MIT",
+      "stars": 1675,
+      "language": "Python",
+      "created": "2020-12-14",
+      "updated": "2026-12-02",
+      "forks": 291,
+      "open_issues": 1,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 76,
+      "size_kb": 35307,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには「without the official API」とあるが、X側の利用条件との適合性、記載の各機能・上限の現行動作、実用性は独立確認していない。自ホスト実行ではXアカウントと認証トークンが必要。ホスト版の料金・利用条件はREADMEだけでは詳細不明。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/Shoumya23/status/2128781372731146712"
+      ],
+      "fetched_at": "2026-12-05T10:23:56.110172+00:00",
+      "path": "entries/other/altimis-scweet.md",
+      "summary": "READMEによると、X（Twitter）のキーワード等による投稿検索、プロフィールの投稿一覧、投稿ID検索と返信・リポストしたアカウントの取得、フォロワー／フォロー一覧、プロフィール情報、ユーザー検索、トレンド取得に対応するとされる。取得結果の保存形式としてJSON、CSV、XLSXを挙げる機能はApifyホスト版の"
     },
     {
       "name": "Youwee",
