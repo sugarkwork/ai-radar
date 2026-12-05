@@ -98,6 +98,20 @@
       "stars": 129,
       "updated": "2026-11-28"
     },
+    "1113800942/comfy-h3md-director": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T02:38:22Z",
+      "forks": 15,
+      "last_release": "0.6.94",
+      "last_release_at": "2026-12-05",
+      "open_issues": 0,
+      "size_kb": 227263,
+      "stars": 70,
+      "updated": "2026-12-05"
+    },
     "199-biotechnologies/motion-dev-animations-skill": {
       "archived": false,
       "commit_cadence": "stale",
@@ -195,6 +209,34 @@
       "size_kb": 77331,
       "stars": 97259,
       "updated": "2026-09-09"
+    },
+    "3b1b/videos": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 7,
+      "commits_90d": 89,
+      "fetched_at": "2026-12-05T02:38:25Z",
+      "forks": 2096,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 51,
+      "size_kb": 189645,
+      "stars": 11584,
+      "updated": "2026-11-10"
+    },
+    "42-evey/hermes-plugins": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 0,
+      "commits_90d": 21,
+      "fetched_at": "2026-12-05T02:38:28Z",
+      "forks": 61,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 1,
+      "size_kb": 417,
+      "stars": 560,
+      "updated": "2026-10-24"
     },
     "7err4/fumika": {
       "archived": false,
@@ -308,6 +350,20 @@
       "stars": 411,
       "updated": "2026-11-27"
     },
+    "aakashg/ai-pm-job-radar": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 29,
+      "commits_90d": 69,
+      "fetched_at": "2026-12-05T02:38:30Z",
+      "forks": 2,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 9,
+      "size_kb": 228,
+      "stars": 3,
+      "updated": "2026-12-04"
+    },
     "aandrew-me/ytdownloader": {
       "archived": false,
       "commit_cadence": "daily",
@@ -320,6 +376,20 @@
       "open_issues": 9,
       "size_kb": 5875,
       "stars": 10790,
+      "updated": "2026-12-03"
+    },
+    "aaryan-kapoor/it": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T02:38:33Z",
+      "forks": 35,
+      "last_release": "v0.1.45",
+      "last_release_at": "2026-11-16",
+      "open_issues": 116,
+      "size_kb": 256964,
+      "stars": 282,
       "updated": "2026-12-03"
     },
     "abi/screenshot-to-code": {
@@ -335,6 +405,20 @@
       "size_kb": 11072,
       "stars": 81577,
       "updated": "2026-11-15"
+    },
+    "abilityai/cornelius": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 10,
+      "commits_90d": 20,
+      "fetched_at": "2026-12-05T02:38:36Z",
+      "forks": 38,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 9,
+      "size_kb": 29409,
+      "stars": 123,
+      "updated": "2026-11-28"
     },
     "abouchedidxcode/open-source-hands": {
       "archived": false,
@@ -504,6 +588,20 @@
       "stars": 601,
       "updated": "2026-12-02"
     },
+    "adunis/windrunner-walkingpad-": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 20,
+      "commits_90d": 20,
+      "fetched_at": "2026-12-05T02:38:39Z",
+      "forks": 0,
+      "last_release": "v3.6.1",
+      "last_release_at": "2026-11-18",
+      "open_issues": 1,
+      "size_kb": 142052,
+      "stars": 0,
+      "updated": "2026-11-22"
+    },
     "adventists-ai/sophon-realtime": {
       "archived": false,
       "commit_cadence": "daily",
@@ -531,6 +629,20 @@
       "size_kb": 174775,
       "stars": 2,
       "updated": "2026-11-05"
+    },
+    "aevonix/flashalign": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 2,
+      "commits_90d": 9,
+      "fetched_at": "2026-12-05T02:38:41Z",
+      "forks": 24,
+      "last_release": "v1.2.0",
+      "last_release_at": "2026-11-06",
+      "open_issues": 5,
+      "size_kb": 69206,
+      "stars": 191,
+      "updated": "2026-11-29"
     },
     "affaan-m/ecc": {
       "archived": false,
@@ -784,6 +896,20 @@
       "stars": 50362,
       "updated": "2026-05-22"
     },
+    "aigc3d/lhm": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T02:38:44Z",
+      "forks": 217,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 53,
+      "size_kb": 21121,
+      "stars": 2709,
+      "updated": "2026-03-17"
+    },
     "airbnb/lottie-web": {
       "archived": false,
       "commit_cadence": "stale",
@@ -910,6 +1036,20 @@
       "stars": 1405,
       "updated": "2026-11-18"
     },
+    "aldegad/sprite-gen": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T02:38:46Z",
+      "forks": 466,
+      "last_release": "v4.4.0",
+      "last_release_at": "2026-11-26",
+      "open_issues": 2,
+      "size_kb": 81755,
+      "stars": 4473,
+      "updated": "2026-12-01"
+    },
     "alejandrobujan/tendedero": {
       "archived": false,
       "commit_cadence": "daily",
@@ -965,6 +1105,20 @@
       "size_kb": 24265,
       "stars": 111,
       "updated": "2026-11-29"
+    },
+    "alfredplpl/looped-moe-guide": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "fetched_at": "2026-12-05T02:38:49Z",
+      "forks": 0,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 1015,
+      "stars": 14,
+      "updated": "2026-12-03"
     },
     "alibaba/open-code-review": {
       "archived": false,
@@ -1050,6 +1204,20 @@
       "stars": 19869,
       "updated": "2026-03-25"
     },
+    "allendowney/thinkstats": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 10,
+      "commits_90d": 27,
+      "fetched_at": "2026-12-05T02:38:52Z",
+      "forks": 215,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 414439,
+      "stars": 1369,
+      "updated": "2026-11-10"
+    },
     "alpacahq/alpaca-mcp-server": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -1091,6 +1259,48 @@
       "size_kb": 8984,
       "stars": 9750,
       "updated": "2026-11-23"
+    },
+    "alwaysmavs/agent-skills": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T02:38:54Z",
+      "forks": 2,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 113343,
+      "stars": 21,
+      "updated": "2026-07-13"
+    },
+    "alyssaxuu/screenity": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 3,
+      "commits_90d": 10,
+      "fetched_at": "2026-12-05T02:38:56Z",
+      "forks": 1557,
+      "last_release": "v4.8.2",
+      "last_release_at": "2026-11-25",
+      "open_issues": 8,
+      "size_kb": 101179,
+      "stars": 19034,
+      "updated": "2026-11-25"
+    },
+    "amandaghassaei/gpu-io": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T02:38:58Z",
+      "forks": 59,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 5,
+      "size_kb": 24605,
+      "stars": 1494,
+      "updated": "2024-01-31"
     },
     "amiaoapp/piclite": {
       "archived": false,
@@ -1176,6 +1386,20 @@
       "stars": 1027,
       "updated": "2026-10-28"
     },
+    "anefzaoui/misterdownloadmanager": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T02:39:00Z",
+      "forks": 1817,
+      "last_release": "v0.5.2",
+      "last_release_at": "2026-11-09",
+      "open_issues": 111,
+      "size_kb": 1238879,
+      "stars": 21281,
+      "updated": "2026-12-05"
+    },
     "anhao/ai-pose-gallery-zh": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -1218,6 +1442,20 @@
       "stars": 6706,
       "updated": "2026-11-30"
     },
+    "animede/h3-creator-studio": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T02:39:03Z",
+      "forks": 32,
+      "last_release": "v2.5.6",
+      "last_release_at": "2026-12-04",
+      "open_issues": 0,
+      "size_kb": 31729,
+      "stars": 277,
+      "updated": "2026-12-04"
+    },
     "anishfn/shapeshift": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -1245,6 +1483,20 @@
       "size_kb": 1723,
       "stars": 342,
       "updated": "2026-11-29"
+    },
+    "annnguyentt/anatomy-reveal-skill": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "fetched_at": "2026-12-05T02:39:06Z",
+      "forks": 24,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 2620,
+      "stars": 192,
+      "updated": "2026-10-15"
     },
     "anomalyco/browse": {
       "archived": false,
