@@ -6454,6 +6454,20 @@
       "stars": 39,
       "updated": "2026-11-11"
     },
+    "eyaltoledano/claude-task-master": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T05:08:39Z",
+      "forks": 2640,
+      "last_release": "task-master-ai@0.43.1",
+      "last_release_at": "2026-03-31",
+      "open_issues": 216,
+      "size_kb": 29084,
+      "stars": 28594,
+      "updated": "2026-12-02"
+    },
     "f/prompts.chat": {
       "archived": false,
       "commit_cadence": "daily",
@@ -6509,6 +6523,34 @@
       "size_kb": 78580,
       "stars": 10435,
       "updated": "2024-04-24"
+    },
+    "facebookresearch/faiss": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 79,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:08:40Z",
+      "forks": 4700,
+      "last_release": "v1.16.1",
+      "last_release_at": "2026-12-04",
+      "open_issues": 422,
+      "size_kb": 302075,
+      "stars": 42042,
+      "updated": "2026-12-04"
+    },
+    "facebookresearch/pifuhd": {
+      "archived": true,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T05:08:44Z",
+      "forks": 1463,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 99,
+      "size_kb": 407,
+      "stars": 9711,
+      "updated": "2024-08-19"
     },
     "facebookresearch/sam-3d-body": {
       "archived": false,
@@ -6608,6 +6650,20 @@
       "stars": 209,
       "updated": "2026-11-01"
     },
+    "fakechris/obsidian_vault_pipeline": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 19,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:08:46Z",
+      "forks": 18,
+      "last_release": "v2.2.0",
+      "last_release_at": "2026-11-26",
+      "open_issues": 2,
+      "size_kb": 25974,
+      "stars": 176,
+      "updated": "2026-12-02"
+    },
     "fand/vfx-js": {
       "archived": false,
       "commit_cadence": "daily",
@@ -6636,6 +6692,20 @@
       "stars": 12940,
       "updated": "2026-11-16"
     },
+    "fatwang2/pulse": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 16,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:08:49Z",
+      "forks": 14,
+      "last_release": "v0.16.7",
+      "last_release_at": "2026-12-02",
+      "open_issues": 0,
+      "size_kb": 36559,
+      "stars": 130,
+      "updated": "2026-12-04"
+    },
     "feicaiclub/video-spec-builder": {
       "archived": false,
       "commit_cadence": "stale",
@@ -6649,6 +6719,20 @@
       "size_kb": 247,
       "stars": 1089,
       "updated": "2026-05-18"
+    },
+    "feitangyuan/onetake": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 11,
+      "commits_90d": 32,
+      "fetched_at": "2026-12-05T05:08:51Z",
+      "forks": 359,
+      "last_release": "v1.1.0-lite",
+      "last_release_at": "2026-10-08",
+      "open_issues": 11,
+      "size_kb": 223336,
+      "stars": 4836,
+      "updated": "2026-12-03"
     },
     "feyninc/chonkie": {
       "archived": false,
@@ -6705,6 +6789,34 @@
       "size_kb": 8778,
       "stars": 2114,
       "updated": "2026-12-03"
+    },
+    "filliptm/solv3r-demo": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "fetched_at": "2026-12-05T05:08:53Z",
+      "forks": 1,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 2759,
+      "stars": 25,
+      "updated": "2026-11-09"
+    },
+    "fincept-corporation/finceptterminal": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 22,
+      "commits_90d": 50,
+      "fetched_at": "2026-12-05T05:08:55Z",
+      "forks": 4932,
+      "last_release": "v4.5.3",
+      "last_release_at": "2026-11-18",
+      "open_issues": 10,
+      "size_kb": 833449,
+      "stars": 34521,
+      "updated": "2026-11-19"
     },
     "firecrawl/firecrawl": {
       "archived": false,
@@ -6804,6 +6916,34 @@
       "stars": 12386,
       "updated": "2026-10-27"
     },
+    "flamingpanda101/second-brain-kit": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "fetched_at": "2026-12-05T05:08:58Z",
+      "forks": 2,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 29,
+      "stars": 0,
+      "updated": "2026-10-26"
+    },
+    "flashcat-jordan/flashduck": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 8,
+      "commits_90d": 16,
+      "fetched_at": "2026-12-05T05:09:00Z",
+      "forks": 9,
+      "last_release": "v1.4.0",
+      "last_release_at": "2026-11-29",
+      "open_issues": 0,
+      "size_kb": 12566,
+      "stars": 195,
+      "updated": "2026-12-03"
+    },
     "fletcherholt/3dmodel-skill": {
       "archived": false,
       "commit_cadence": "stale",
@@ -6817,6 +6957,34 @@
       "size_kb": 59,
       "stars": 8,
       "updated": "2026-06-16"
+    },
+    "florencvv/kagami": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "fetched_at": "2026-12-05T05:09:03Z",
+      "forks": 1,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 24069,
+      "stars": 0,
+      "updated": "2026-11-05"
+    },
+    "florencvv/ryumon": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "fetched_at": "2026-12-05T05:09:05Z",
+      "forks": 0,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 24316,
+      "stars": 2,
+      "updated": "2026-11-05"
     },
     "flowiseai/flowise": {
       "archived": true,
