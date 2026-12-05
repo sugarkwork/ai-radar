@@ -21,6 +21,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: shitunote の投稿](https://x.com/shitunote/status/2120741245664518549)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: naka_1717 の投稿](https://x.com/naka_1717/status/2120782156029178250)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: liyue_ai の投稿](https://x.com/liyue_ai/status/2120758499009311063)
   - 公開に必須の根拠がそろっていません。
 - [X: likka_ailive の投稿](https://x.com/likka_ailive/status/2120747664581238946)
