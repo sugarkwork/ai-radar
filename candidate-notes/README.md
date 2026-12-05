@@ -65,8 +65,10 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Solvaix/status/2119523947167298007>。
 - [X: tk_6983 の投稿](https://x.com/tk_6983/status/2129002366901043544)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2120720798164091122)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120720785572868599)
-  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/tetumemo/status/2117236540430844090>。
+  - 公開に必須の根拠がそろっていません。 照合済み参照先: <https://x.com/tetumemo/status/2117236540430844090>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120720749698969792)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -170,6 +172,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Comfy-Org/ComfyUI>。
 - [X: devsumi の投稿](https://x.com/devsumi/status/2120667921282445795)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: daaihq の投稿](https://x.com/daaihq/status/2120721701537493085)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2120677219739820259)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2120677214262116774)
@@ -229,6 +233,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2128777549794914440)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2120722501852426400)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Oomni/mithi-v1-flash>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Oomni/mithi-v1-flash>。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2120691699576193404)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2120684753146048724)
