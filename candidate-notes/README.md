@@ -150,6 +150,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: lemonDefi1 の投稿](https://x.com/lemonDefi1/status/2129019669008814586)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: lb1800 の投稿](https://x.com/lb1800/status/2120728119439138890)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: laopai1990 の投稿](https://x.com/laopai1990/status/2120703986215047525)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: jasontitus の投稿](https://x.com/jasontitus/status/2129020596189274305)
@@ -192,6 +195,11 @@
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120692554538848714)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2120727194716811667)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2120724589953347609)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2120723820495654962)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: asoda_recruit の投稿](https://x.com/asoda_recruit/status/2120667953779851733)
@@ -222,6 +230,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Sukiea1008 の投稿](https://x.com/Sukiea1008/status/2120701111229124733)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120724515026337797)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/AbdoSarmini/claude-usage-widget-for-windows-taskbar>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120716967204003897)
   - 公開に必須の根拠がそろっていません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120709416118817080)
@@ -283,6 +293,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic>。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120693066738921526)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: 0x110119 の投稿](https://x.com/0x110119/status/2129024562901963052)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 ## 2026-12-04（日本時間）
 
 - [X: zuohai の投稿](https://x.com/zuohai/status/2119950666877567149)
