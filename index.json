@@ -1,5 +1,5 @@
 {
-  "count": 2486,
+  "count": 2487,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31003,6 +31003,37 @@
       "fetched_at": "2026-11-26T06:17:50.581187+00:00",
       "path": "entries/finance-quant/charliedream1-ai_quant_trade.md",
       "summary": "READMEでは、学習からシミュレーション、ライブ取引までを対象とする量的取引プラットフォームとして紹介されています。LLM、アルファ探索、従来型戦略、機械学習、深層学習、強化学習などの戦略、複数市場、戦略バックテストやデータ処理などを挙げています。これらは配布者の説明であり、個別機能の動作や取引成績を独立に確認したも"
+    },
+    {
+      "name": "TradingMCP",
+      "genre": "finance-quant",
+      "url": "https://github.com/atilaahmettaner/tradingmcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "バックテストの結果や実運用上の有効性は独立検証されていない。READMEの確認用添付はQuick Start途中で切れており、セルフホストの具体的なセットアップ手順や必要な依存関係の全容は確認できない。",
+      "repo": "atilaahmettaner/tradingmcp",
+      "stars": 5370,
+      "forks": 1042,
+      "open_issues": 9,
+      "size_kb": 20168,
+      "language": "Python",
+      "created": "2025-08-08",
+      "updated": "2026-12-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 17,
+      "commits_90d": 42,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/ruyi3699/status/2120714449761767840"
+      ],
+      "fetched_at": "2026-12-05T05:20:25.458256+00:00",
+      "path": "entries/finance-quant/atilaahmettaner-tradingmcp.md",
+      "summary": "公式READMEは、Claude、ChatGPT、Cursor、CopilotなどのMCPクライアント向けに、市場データ、テクニカル分析、バックテスト、オプション分析、ニュースセンチメントを提供すると説明している。対象として株式、ETF、指数、暗号資産、FX、金属を挙げている。作者の説明では、取引の執行や資金管理は行わ"
     },
     {
       "name": "FinRL-X",
