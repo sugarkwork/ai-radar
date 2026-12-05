@@ -1,5 +1,5 @@
 {
-  "count": 2490,
+  "count": 2492,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4063,6 +4063,37 @@
       "fetched_at": "2026-11-23T12:19:04.567854+00:00",
       "path": "entries/3d-motion/yoruuuchan-create-blender-story-video.md",
       "summary": "READMEによると、創作アイデアや既存の視覚資料から、スタイル固定、絵コンテ、AI参照画像、Blenderシーン、再開可能なレンダリング、読み取り専用の進捗ページ、DaVinci Resolveでの編集、SHA-256に紐づく完成動画QAまでを支援するAgent Skill。5種類のJSON Schema、プロジェク"
+    },
+    {
+      "name": "Anchor4D",
+      "genre": "3d-motion",
+      "url": "https://github.com/Tianhang-Cheng/Anchor4D",
+      "repo": "Tianhang-Cheng/Anchor4D",
+      "license": "Apache-2.0",
+      "stars": 33,
+      "language": "Python",
+      "created": "2026-10-08",
+      "updated": "2026-12-02",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 164017,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、コードはApache-2.0だが、重みには別条件がある。重みの利用条件は添付資料から確認できない。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/CY160909/status/2128978402275156438"
+      ],
+      "fetched_at": "2026-12-05T08:33:18.272012+00:00",
+      "path": "entries/3d-motion/tianhang-cheng-anchor4d.md",
+      "summary": "静的な三角形メッシュと動画フレーム列から、入力メッシュのトポロジーを保ったまま各フレームの頂点位置を生成する。出力は頂点位置の時系列で、制御可能な骨格ではない。"
     },
     {
       "name": "ComfyUI-SAM3DBody-openpose-editor",
@@ -40509,6 +40540,37 @@
       "last_release_at": "",
       "path": "entries/model-serving/lm-sys-routellm.md",
       "summary": "LLMルーターの配信と評価を行うフレームワーク。READMEによると、OpenAIクライアントの置き換えやOpenAI互換サーバーとして利用でき、クエリを強力なモデルと低コストなモデルの間で振り分ける。ルーターの追加や複数ベンチマークでの比較にも対応する。コスト削減や性能に関する数値はプロジェクト側のベンチマーク報告で"
+    },
+    {
+      "name": "Locally Uncensored",
+      "genre": "model-serving",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "license": "AGPL-3.0",
+      "stars": 4906,
+      "language": "TypeScript",
+      "created": "2026-03-24",
+      "updated": "2026-12-02",
+      "forks": 792,
+      "open_issues": 36,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 76777,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能・対応機能・リリースごとの動作状況は独立に検証していません。READMEはチャットが多くのPCで8 GB RAMから動くとし、画像生成には6–8 GB VRAM、より大きな動画モデルには12 GB以上を目安として記載しています。macOS版はベータで、1台での動作実績と一部機能の未確認事項が明記されています。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/diamai_/status/2128879683936690184"
+      ],
+      "fetched_at": "2026-12-05T08:32:48.230633+00:00",
+      "path": "entries/model-serving/purpledoubled-locally-uncensored.md",
+      "summary": "公式READMEは、チャット、コーディングエージェント、画像・動画生成を備えたデスクトップ向けローカルAIアプリと説明しています。ローカルモードでは自分のマシン上で動作し、アカウント不要とされています。Androidアプリについては、対応する端末でのオンデバイス実行、文書への質問、PC上のLUへの接続も説明されています"
     },
     {
       "name": "ZML",
