@@ -1624,6 +1624,20 @@
       "stars": 158061,
       "updated": "2026-12-04"
     },
+    "anthropics/claude-code-action": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 51,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:08:30Z",
+      "forks": 2325,
+      "last_release": "v1",
+      "last_release_at": "2025-08-26",
+      "open_issues": 964,
+      "size_kb": 3723,
+      "stars": 10204,
+      "updated": "2026-12-05"
+    },
     "anthropics/claude-cookbooks": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -1876,6 +1890,20 @@
       "stars": 5108,
       "updated": "2026-12-03"
     },
+    "ardupilot/ardupilot": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:08:33Z",
+      "forks": 21927,
+      "last_release": "Plane-4.7.3",
+      "last_release_at": "2026-11-19",
+      "open_issues": 3539,
+      "size_kb": 695578,
+      "stars": 16487,
+      "updated": "2026-12-04"
+    },
     "arekejoker/qwen21-nsfw-pose-skill": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -1959,6 +1987,20 @@
       "size_kb": 2264,
       "stars": 0,
       "updated": "2026-12-01"
+    },
+    "artokun/comfyui-mcp": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 10,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:08:36Z",
+      "forks": 158,
+      "last_release": "v0.52.206",
+      "last_release_at": "2026-10-14",
+      "open_issues": 77,
+      "size_kb": 98279,
+      "stars": 979,
+      "updated": "2026-11-30"
     },
     "arxhr007/aliens_eye": {
       "archived": false,
@@ -2086,6 +2128,34 @@
       "stars": 30713,
       "updated": "2026-06-14"
     },
+    "atomicbot-ai/atomic-engine": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:08:38Z",
+      "forks": 0,
+      "last_release": "atomic-v0.1.66-r2",
+      "last_release_at": "2026-12-04",
+      "open_issues": 0,
+      "size_kb": 127425,
+      "stars": 1,
+      "updated": "2026-12-04"
+    },
+    "augani/openreel-video": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 53,
+      "commits_90d": 59,
+      "fetched_at": "2026-12-05T03:08:42Z",
+      "forks": 1020,
+      "last_release": "v1.2.5",
+      "last_release_at": "2026-11-30",
+      "open_issues": 31,
+      "size_kb": 52256,
+      "stars": 6702,
+      "updated": "2026-11-30"
+    },
     "aurelio-labs/semantic-router": {
       "archived": false,
       "commit_cadence": "daily",
@@ -2127,6 +2197,34 @@
       "size_kb": 1008,
       "stars": 0,
       "updated": "2026-11-07"
+    },
+    "automazeio/ccpm": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 0,
+      "commits_90d": 5,
+      "fetched_at": "2026-12-05T03:08:44Z",
+      "forks": 837,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 1,
+      "size_kb": 1695,
+      "stars": 8481,
+      "updated": "2026-11-04"
+    },
+    "autonomous-ai/openharness": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:08:46Z",
+      "forks": 156,
+      "last_release": "v0.7.21_cli",
+      "last_release_at": "2026-12-04",
+      "open_issues": 98,
+      "size_kb": 919196,
+      "stars": 1567,
+      "updated": "2026-12-04"
     },
     "autumn-27/scopesentry": {
       "archived": false,
@@ -2198,6 +2296,34 @@
       "stars": 343047,
       "updated": "2026-12-03"
     },
+    "awesomedata/awesome-public-datasets": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:08:49Z",
+      "forks": 11977,
+      "last_release": "v20230903",
+      "last_release_at": "2023-09-03",
+      "open_issues": 173,
+      "size_kb": 1462,
+      "stars": 80663,
+      "updated": "2026-12-04"
+    },
+    "ayanoby/hexanima": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 69,
+      "commits_90d": 69,
+      "fetched_at": "2026-12-05T03:08:52Z",
+      "forks": 8,
+      "last_release": "v1.8.3",
+      "last_release_at": "2026-11-18",
+      "open_issues": 8,
+      "size_kb": 8034,
+      "stars": 41,
+      "updated": "2026-11-18"
+    },
     "ayghri/i-have-adhd": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -2211,6 +2337,34 @@
       "size_kb": 652,
       "stars": 64148,
       "updated": "2026-12-01"
+    },
+    "azec4/telegramgroup": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 2,
+      "commits_90d": 14,
+      "fetched_at": "2026-12-05T03:08:55Z",
+      "forks": 1630,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 9,
+      "size_kb": 1967,
+      "stars": 24991,
+      "updated": "2026-12-02"
+    },
+    "b16f00t/whapa": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T03:08:57Z",
+      "forks": 360,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 68,
+      "size_kb": 31849,
+      "stars": 1715,
+      "updated": "2026-08-02"
     },
     "babylonjs/babylon.js": {
       "archived": false,
@@ -2254,6 +2408,20 @@
       "stars": 23,
       "updated": "2026-12-03"
     },
+    "baranwang/metrix-bar": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "fetched_at": "2026-12-05T03:08:59Z",
+      "forks": 0,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 88,
+      "stars": 19,
+      "updated": "2026-11-13"
+    },
     "bariswha/losslesscut-mcp": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -2295,6 +2463,20 @@
       "size_kb": 61626,
       "stars": 4831,
       "updated": "2026-12-04"
+    },
+    "baturyilmaz/wordpecker-app": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T03:09:02Z",
+      "forks": 236,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 11,
+      "size_kb": 4504,
+      "stars": 2304,
+      "updated": "2025-08-08"
     },
     "bbc/audiowaveform": {
       "archived": false,
@@ -2338,6 +2520,20 @@
       "stars": 16,
       "updated": "2026-11-29"
     },
+    "beluga-labs/beluga": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:09:04Z",
+      "forks": 58,
+      "last_release": "v3.10.1-mac",
+      "last_release_at": "2026-12-03",
+      "open_issues": 3,
+      "size_kb": 130429,
+      "stars": 609,
+      "updated": "2026-12-04"
+    },
     "benjitaylor/skills": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -2351,6 +2547,20 @@
       "size_kb": 1172,
       "stars": 4435,
       "updated": "2026-11-05"
+    },
+    "benjiyaya/comfyui-reavideobreakdown": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "fetched_at": "2026-12-05T03:09:07Z",
+      "forks": 25,
+      "last_release": "v0.2.0",
+      "last_release_at": "2026-11-24",
+      "open_issues": 2,
+      "size_kb": 1855,
+      "stars": 193,
+      "updated": "2026-11-24"
     },
     "bennydaball930/comfyui_hyperflow_int8_nodes": {
       "archived": false,
@@ -2435,6 +2645,20 @@
       "size_kb": 82,
       "stars": 153,
       "updated": "2026-11-12"
+    },
+    "bitwize-music-studio/claude-ai-music-skills": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:09:09Z",
+      "forks": 156,
+      "last_release": "v0.105.1",
+      "last_release_at": "2026-11-20",
+      "open_issues": 6,
+      "size_kb": 13481,
+      "stars": 736,
+      "updated": "2026-12-03"
     },
     "bkingfilm/lapian-notes": {
       "archived": false,
@@ -2561,6 +2785,20 @@
       "size_kb": 14309,
       "stars": 633,
       "updated": "2026-11-09"
+    },
+    "bloopai/vibe-kanban": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 22,
+      "commits_90d": 36,
+      "fetched_at": "2026-12-05T03:09:12Z",
+      "forks": 3079,
+      "last_release": "v0.1.47.1795936102",
+      "last_release_at": "2026-11-29",
+      "open_issues": 471,
+      "size_kb": 104858,
+      "stars": 28910,
+      "updated": "2026-12-01"
     },
     "bmoscon/cryptofeed": {
       "archived": false,
