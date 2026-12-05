@@ -1,5 +1,5 @@
 {
-  "count": 2524,
+  "count": 2526,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -46509,6 +46509,37 @@
       "summary": "Filamentはリアルタイム物理ベースレンダリングエンジンです。READMEには、クラスタードフォワードレンダラー、物理ベースのライティングやマテリアル、影、スクリーンスペース反射・屈折、ポストプロセス処理などが挙げられています。glTF 2.0の読み込み機能も記載されており、対応するプリミティブ、アニメーション、拡"
     },
     {
+      "name": "bettercap",
+      "genre": "other",
+      "url": "https://github.com/bettercap/bettercap",
+      "repo": "bettercap/bettercap",
+      "license": "unknown",
+      "stars": 20407,
+      "forks": 1753,
+      "open_issues": 32,
+      "size_kb": 28870,
+      "language": "Go",
+      "created": "2018-01-07",
+      "updated": "2026-12-04",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/ruyi3699/status/2120760250597077255"
+      ],
+      "fetched_at": "2026-12-05T18:22:25.266167+00:00",
+      "path": "entries/other/bettercap-bettercap.md",
+      "summary": "公式READMEによると、WiFiのスキャンやハンドシェイク取得、Bluetooth Low Energyデバイスのスキャン・特性列挙・読み書き、Ethernetを含むIPネットワークの調査、各種ネットワークでのMITM関連機能、ネットワークスニッファ、ポートスキャナ、REST API、Web UIなどを備える。機能の"
+    },
+    {
       "name": "Cutter",
       "genre": "other",
       "url": "https://github.com/rizinorg/cutter",
@@ -58491,6 +58522,37 @@
       "fetched_at": "2026-11-20T00:13:40.445816+00:00",
       "path": "entries/other/sihanxu-openworld.md",
       "summary": "ブラウザーで遊べるピクセルアートのオープンワールドRPG。千以上のマップ、クエスト、戦闘、クラフト、農業、建築などを備えるとREADMEに記載。TypeScript製の決定論的なエンジンと、ブラウザーまたはデスクトップで使えるエディターも含む。AIルールサービスは任意で、既存ルールのない行動に対するルール案をサンドボッ"
+    },
+    {
+      "name": "英语刷题机",
+      "genre": "other",
+      "url": "https://github.com/wssfk12138/english-multiple-choice-practice-machine",
+      "repo": "wssfk12138/english-multiple-choice-practice-machine",
+      "license": "GPL-3.0",
+      "stars": 130,
+      "language": "Python",
+      "created": "2026-08-04",
+      "updated": "2026-12-03",
+      "forks": 18,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 35,
+      "size_kb": 8344,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は対象ソフトがWindowsとAndroidの両方にあると主張するが、このリポジトリのREADMEはWindowsアプリとして説明し、Android版は別リポジトリに案内している。 投稿文はWindowsとAndroidの両対応を述べていますが、このリポジトリのREADMEが案内する対象はWindows 10/11で、Android版は別リポジトリへのリンクです。このリポジトリ自体のAndroid対応は確認できません。記載された機能・効果はREADMEの説明に基づき、独立した実機検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120761005927973103"
+      ],
+      "fetched_at": "2026-12-05T18:23:43.670905+00:00",
+      "path": "entries/other/wssfk12138-english-multiple-choice-practice-machine.md",
+      "summary": "READMEによると、英語の客観式問題を練習し、年別の問題やランダムな篇目を解いて採点できます。誤答の記録・再演習、単語帳、モデルを使った誤答分析や単語翻訳、Word/PDFの問題草稿取り込み、ESQ形式での問題共有を備えています。モデルを使わない基本的な練習と採点も可能と説明されています。"
     },
     {
       "name": "VictorLoad",
