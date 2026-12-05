@@ -1,5 +1,5 @@
 {
-  "count": 2115,
+  "count": 2117,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15922,6 +15922,24 @@
       ],
       "fetched_at": "2026-11-16T04:26:35.769210+00:00",
       "path": "articles/2026-11-05-author-you-can-edit-your-videos-with-ai-on-instagram-s-new-desktop-edits-app.md"
+    },
+    {
+      "name": "e-means: outperforming k-means (in one-tenth the epochs)",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2611.09501v1",
+      "published": "2026-11-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文著者らの実験報告であり、独立検証ではない。比較は論文記載のデータセット、設定、評価条件に基づく。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/tokufxug/status/2120703916606415024"
+      ],
+      "fetched_at": "2026-12-05T02:14:37.301781+00:00",
+      "path": "articles/2026-11-06-author-e-means-outperforming-k-means-in-one-tenth-the-epochs.md"
     },
     {
       "name": "iPhone『削除済み写真173,521件』主張の検証（PhotoData/Thumbnails）",
@@ -52849,6 +52867,35 @@
       "fetched_at": "2026-11-16T21:10:24.388506+00:00",
       "path": "entries/rag/volcengine-openviking.md",
       "summary": "知識・メモリ・スキルをviking://仮想ファイルシステム上にまとめ、ls、tree、read、write、grepで閲覧・編集できる。ディレクトリ単位の検索、L0要約・L1概要を確認してから詳細（L2）を読む方法、セッションの保存とメモリ抽出を提供するとREADMEに記載されている。READMEはLoCoMoとta"
+    },
+    {
+      "name": "Faiss",
+      "genre": "rag",
+      "url": "https://github.com/facebookresearch/faiss",
+      "repo": "facebookresearch/faiss",
+      "license": "MIT",
+      "stars": 42041,
+      "language": "C++",
+      "created": "2017-02-07",
+      "updated": "2026-12-04",
+      "forks": 4700,
+      "open_issues": 422,
+      "commits_30d": 79,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 302075,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tokufxug/status/2120703916606415024"
+      ],
+      "fetched_at": "2026-12-05T02:15:27.061523+00:00",
+      "path": "entries/rag/facebookresearch-faiss.md",
+      "summary": "密ベクトルの類似検索とクラスタリングを行うライブラリ。L2距離、内積、正規化ベクトルの内積によるコサイン類似度を扱う。CPU・GPUの検索インデックスを提供し、e-meansはk-meansより少ない学習エポックで低い損失に達するとREADMEは説明している。"
     },
     {
       "name": "Khoj",
