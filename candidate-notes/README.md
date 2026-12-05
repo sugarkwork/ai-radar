@@ -177,6 +177,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: jasontitus の投稿](https://x.com/jasontitus/status/2129020596189274305)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: jarvis11x の投稿](https://x.com/jarvis11x/status/2120739165201666502)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: iamericpereira の投稿](https://x.com/iamericpereira/status/2119959944191451210)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: h_okumura の投稿](https://x.com/h_okumura/status/2120705863728185741)
