@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2114 件 — リポジトリ 1476, リンク集 136, 記事 433, モデル 55, プロンプト 14 / ⚑ 要確認 1764 件
+収録 2115 件 — リポジトリ 1476, リンク集 136, 記事 434, モデル 55, プロンプト 14 / ⚑ 要確認 1765 件
 
 ## リポジトリ（1476）
 
@@ -2092,9 +2092,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（433）
+## 記事（434）
 
-### 記事（361）
+### 記事（362）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2333,6 +2333,7 @@
 - **[Shifter Quantization: Compact Representations for Native Integer Computation](articles/2026-11-24-author-shifter-quantization-compact-representations-for-native-integer-computation.md)** ⚑
 - **[ShikharのAI活用ゲーム制作ワークフロー（Sumiro）](articles/2026-11-04-author-shikhar-ai-sumiro.md)** ⚑
 - **[Shizuku-Duplex：自然な間合いで話す日本語 Full-Duplex モデル](articles/2026-11-08-author-shizuku-duplex-full-duplex.md)** ⚑
+- **[Spaghetti Splatting：3D Gaussian Splattingを曲線表現へ拡張する研究](articles/2026-11-11-author-spaghetti-splatting-3d-gaussian-splatting.md)** ⚑
 - **[Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights](articles/2026-11-02-author-sparks-of-weight-space-programming-llms-can-natively-read-write-neural-network-w.md)** ⚑
 - **[SpecOPD: Branch-Parallel On-Policy Distillation for Speculative Decoding](articles/2026-11-02-author-specopd-branch-parallel-on-policy-distillation-for-speculative-decoding.md)** ⚑
 - **[Speculative Self-Distillation enables Efficient Knowledge Internalization](articles/2026-11-09-author-speculative-self-distillation-enables-efficient-knowledge-internalization.md)** ⚑
@@ -3032,6 +3033,7 @@
 - [Shifter Quantization: Compact Representations for Native Integer Computation](articles/2026-11-24-author-shifter-quantization-compact-representations-for-native-integer-computation.md) — unverified / 速度・KL値は論文著者によるベンチマーク報告で、独立した再現結果は確認していない。比較値はモデル、量子化形式、プロンプト長、GPU、ベースラインが異なる条件を含むため、他の環境での性能を保証しない。
 - [ShikharのAI活用ゲーム制作ワークフロー（Sumiro）](articles/2026-11-04-author-shikhar-ai-sumiro.md) — unverified / 24時間で制作したという所要時間や完成度は投稿者の主張であり、独立した検証は確認できていない。
 - [Shizuku-Duplex：自然な間合いで話す日本語 Full-Duplex モデル](articles/2026-11-08-author-shizuku-duplex-full-duplex.md) — unverified / ベンチマーク結果は記事内の著者報告で、独立した再現確認はしていない。記事ではモデルの配布方法や利用条件を確認できない。
+- [Spaghetti Splatting：3D Gaussian Splattingを曲線表現へ拡張する研究](articles/2026-11-11-author-spaghetti-splatting-3d-gaussian-splatting.md) — unverified / 髪の再構成の比較値は論文記載のデータセットと評価条件による。論文は実際の髪の撮影を未解決課題としており、細かなテクスチャには多数の短い線分が必要としている。記事はコード公開予定日を2026-11-23としているが、今回確認した論文資料から公開状況は確認できない。
 - [Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights](articles/2026-11-02-author-sparks-of-weight-space-programming-llms-can-natively-read-write-neural-network-w.md) — unverified / 掲載スコアと重み編集の再現性は独立に検証していない。GPT-6 Astraの利用条件・料金、公開ログの再利用ライセンスは未確認。
 - [SpecOPD: Branch-Parallel On-Policy Distillation for Speculative Decoding](articles/2026-11-02-author-specopd-branch-parallel-on-policy-distillation-for-speculative-decoding.md) — unverified / 速度・受理長の改善値は論文の評価条件と構成に依存する著者報告。異なる環境での再現性や汎用的な効果はここでは独立に確認していない。
 - [Speculative Self-Distillation enables Efficient Knowledge Internalization](articles/2026-11-09-author-speculative-self-distillation-enables-efficient-knowledge-internalization.md) — unverified / 投稿文の「监督tokenを38–69%削減」は教師が生成するトークンの削減と誤解されうる。論文では各応答位置に損失を適用し、教師は系列生成時に全位置で評価される。削減対象はon-policy法との比較におけるsupervised tokens。評価は限られたタスク・モデル条件での著者報告であり、外部の強い別モデルを使う蒸留やAPI費用一般への効果は確認されていない。

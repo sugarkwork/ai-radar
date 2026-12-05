@@ -1,5 +1,5 @@
 {
-  "count": 2114,
+  "count": 2115,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15056,6 +15056,24 @@
       ],
       "fetched_at": "2026-12-04T10:35:24.904783+00:00",
       "path": "articles/2026-11-08-author-shizuku-duplex-full-duplex.md"
+    },
+    {
+      "name": "Spaghetti Splatting：3D Gaussian Splattingを曲線表現へ拡張する研究",
+      "genre": "article",
+      "url": "https://radiancefields.com/spaghetti-splatting-swaps-gaussian-points-for-curves",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "髪の再構成の比較値は論文記載のデータセットと評価条件による。論文は実際の髪の撮影を未解決課題としており、細かなテクスチャには多数の短い線分が必要としている。記事はコード公開予定日を2026-11-23としているが、今回確認した論文資料から公開状況は確認できない。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/tokufxug/status/2120700383001710930"
+      ],
+      "fetched_at": "2026-12-05T01:15:56.950024+00:00",
+      "path": "articles/2026-11-11-author-spaghetti-splatting-3d-gaussian-splatting.md"
     },
     {
       "name": "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights",
