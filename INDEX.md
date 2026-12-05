@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2526 件 — リポジトリ 1860, リンク集 146, 記事 451, モデル 55, プロンプト 14 / ⚑ 要確認 2131 件
+収録 2529 件 — リポジトリ 1862, リンク集 146, 記事 452, モデル 55, プロンプト 14 / ⚑ 要確認 2133 件
 
-## リポジトリ（1860）
+## リポジトリ（1862）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -569,11 +569,12 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-05 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-05 | MIT |
 
-### コーディングエージェント（304）
+### コーディングエージェント（305）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
 | [ECC](entries/coding-agent/affaan-m-ecc.md) ⚑ | 309,518 | 45,532 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-05 | MIT |
+| [DeepSeek Harness (dsh)](entries/coding-agent/deepseek-ai-deepseek-harness.md) ⚑ | 291,238 | 36,552 | 毎日 | 100+ | 2026-12-05 | 2026-12-05 | 2026-12-05 | MIT |
 | [Karpathy Guidelines（karpathy-guidelines スキル）](entries/coding-agent/multica-ai-andrej-karpathy-skills.md) ⚑ | 235,308 | 23,336 | 停滞 | 0 | 2026-04-20 | 2026-11-23 | 2026-12-05 | unknown |
 | [OpenCode](entries/coding-agent/anomalyco-opencode.md) ⚑ | 228,795 | 31,109 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-05 | MIT |
 | [Claude Code](entries/coding-agent/anthropics-claude-code.md) ⚑ | 156,817 | 25,110 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-05 | unknown |
@@ -878,7 +879,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-05 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-05 | unknown |
 
-### エージェント基盤・スキル集（202）
+### エージェント基盤・スキル集（203）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1054,6 +1055,7 @@
 | [AgentFlux](entries/agent-framework/davemessew-agentflux.md) ⚑ | 309 | 3 | 月次 | 2 | 2026-10-30 | 2026-11-23 | 2026-12-05 | Apache-2.0 |
 | [DeepSeek Harness 用の可視化ワークフロープラグイン](entries/agent-framework/xiaoso456-dsh-workflow-lite.md) ⚑ | 304 | 486 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-05 | unknown |
 | [AngelSpec](entries/agent-framework/tencent-angelspec.md) ⚑ | 303 | 31 | 週次 | 12 | 2026-11-26 | 2026-11-26 | 2026-12-05 | unknown |
+| [NamiDSH](entries/agent-framework/aa1143-namidsh.md) ⚑ | 300 | 42 | 月次 | 0 | 2026-11-05 | 2026-12-05 | 2026-12-05 | MIT |
 | [OpenAI Guardrails: Python](entries/agent-framework/openai-openai-guardrails-python.md) ⚑ | 271 | 56 | 週次 | 7 | 2026-12-01 | 2026-12-02 | 2026-12-05 | MIT |
 | [DSH OpenPencil](entries/agent-framework/zseven-w-dsh-openpencil.md) ⚑ | 263 | 15 | 週次 | 4 | 2026-11-10 | 2026-11-22 | 2026-12-05 | MIT |
 | [Agentero × DeepSeek Harness](entries/agent-framework/poco-ai-agentero-dsh-plugin.md) ⚑ | 249 | 12 | 毎日 | 95 | 2026-11-20 | 2026-11-22 | 2026-12-05 | unknown |
@@ -2496,9 +2498,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（451）
+## 記事（452）
 
-### 記事（379）
+### 記事（380）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2810,6 +2812,7 @@
 - **[あっすん逮捕の風営法違反（無許可営業）とは｜「接待の許可」と午前1時の壁、罰則は5年以下・1,000万円以下に](articles/2026-11-16-author-1-5-1-000.md)** ⚑
 - **[お名前.com デスクトップクラウドの不正アクセスとFX口座の不正利用](articles/2026-10-23-author-com-fx.md)**
 - **[お名前.com デスクトップクラウド不正アクセスと能動的サイバー防御要請を考察する記事](articles/2026-10-24-author-com.md)** ⚑
+- **[アマゾン、新AI買い物アシスタント「Alexa for Shopping」を日本展開](articles/2026-11-12-author-ai-alexa-for-shopping.md)**
 - **[インフルエンザの学級閉鎖が増える冬の換気｜CO2モニターで「換気が足りているか」を数字で見る](articles/2026-11-19-author-co2.md)** ⚑
 - **[ウォーレン・バフェットの言葉を20個紹介するX記事](articles/2026-12-01-author-20-x.md)** ⚑
 - **[オリジナリティとは“奇をてらう”ことにあらず。インディーゲーム開発者のαPop氏が説く「面白さ」の神髄とは【IDC2026】](articles/2026-12-02-author-pop-idc2026.md)** ⚑
@@ -3273,6 +3276,7 @@
 - [AgentFlux](entries/agent-framework/davemessew-agentflux.md) — unverified / READMEによるとログイン機能はなく、単一ユーザー向けです。共有または公開アクセスにはアクセス制御層と適切なネットワーク設定が必要です。
 - [DeepSeek Harness 用の可視化ワークフロープラグイン](entries/agent-framework/xiaoso456-dsh-workflow-lite.md) — unverified / 実験段階で、機能やデータ形式は後続版で非互換になる可能性がある。トリガーは特に設定のやり直しや再構築が必要になる可能性があるとREADMEに記載。GitHub APIのlicenseはunknownだが、READMEはMITと記載しており、ライセンスファイルの内容はこの資料では確認していない。 GitHub APIでライセンスを確認できていません。
 - [AngelSpec](entries/agent-framework/tencent-angelspec.md) — unverified / ライセンスのAPI上の値はunknown。READMEにはAngelSpec Licenseの表示とLICENSEへのリンクがあるが、ライセンス条件の詳細はこの資料だけでは確認できない。 GitHub APIでライセンスを確認できていません。
+- [NamiDSH](entries/agent-framework/aa1143-namidsh.md) — unverified / 投稿はDeepSeek Harness 0.2.2-rc.2の更新情報を述べていますが、対象リポジトリはその本体ではなく、構造を学ぶためのミニ版NamiDSHです。投稿中のGitHubレビュー、AgentTeam、サイドバー端末などの機能は、このREADMEでは確認できません。
 - [OpenAI Guardrails: Python](entries/agent-framework/openai-openai-guardrails-python.md) — unverified / READMEからは、機能が対応する自然言語と日本語対応の範囲を確認できません。
 - [DSH OpenPencil](entries/agent-framework/zseven-w-dsh-openpencil.md) — unverified / READMEにあるプレビュー、編集、トランザクション安全性などの説明は配布者の記述であり、独立した動作確認ではない。利用者向け機能の対応言語はREADMEから確認できない。
 - [Agentero × DeepSeek Harness](entries/agent-framework/poco-ai-agentero-dsh-plugin.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -3625,6 +3629,7 @@
 - [魔搭社区「魔粒体系」正式上线！](articles/2026-08-10-author-831fe7ae.md) — unverified / 每日额度、奖励条件、消耗量及账号绑定要求は記事掲載者の説明。個別モデル・サービスでの適用条件や利用上限、記載の数値が現在も有効かは、参照した記事だけでは確認できない。
 - [세무사 수석 ‘AI 부정’ 자백…인력공단, 국가자격시험 전수조사 [종합]](articles/2026-11-15-author-ai.md) — unverified / 당사자의 부정행위 관련 내용은 기사에 인용된 본인의 시인 등을 바탕으로 보도되었으며, 수사·행정 절차의 최종 결과는 확인되지 않았다.
 - [ECC](entries/coding-agent/affaan-m-ecc.md) — unverified / READMEには、実行に必要な具体的な依存関係や環境条件の記載がありません。
+- [DeepSeek Harness (dsh)](entries/coding-agent/deepseek-ai-deepseek-harness.md) — unverified / 投稿にあるコードレビュー、AgentTeamの多層委任、サイドバー端末、DeepSeek Search APIなどの更新内容は、添付READMEでは確認できない。機能の有無や投稿記載の動作例は未確認。READMEはdeveloper previewと互換性を壊す変更の可能性を明記している。
 - [Karpathy Guidelines（karpathy-guidelines スキル）](entries/coding-agent/multica-ai-andrej-karpathy-skills.md) — unverified / 効果は未検証：README の定性チェックリスト以外に実測・ベンチマークがなく、効能は著者の主張にとどまる。Karpathy 本人の監修・寄稿はなく、第三者が本人のX投稿（2026-01-26）を4原則に再構成した非公式プロジェクト（旧リビジョンの README には非公式である旨の免責があったが現行 README では削除済み）。ライセンスは LICENSE ファイルがなく API は null（README・SKILL.md・plugin.json は MIT と記載）のため unknown 扱い。2026-04-20 以降コミットがなく stale、open_issues 139 は Issues 無効化（has_issues=false）のため実質 PR。README のインストール手順は forrestchang 名義の URL で、multica-ai へ301リダイレクトする移管前の記述のまま。
 - [OpenCode](entries/coding-agent/anomalyco-opencode.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [Claude Code](entries/coding-agent/anthropics-claude-code.md) — unverified / 投稿のClaude Opus 5.5の使用、2.5D制作工程の一貫実行、完成動画の品質、費用ゼロの主張は未確認。CLIやMCPは公式文書で確認し、動作と効果の独立実測は行っていない。最新リリースと再配布条件の詳細は未確認。90日コミット数の100は集計上限で、100件以上を示す。 GitHub APIでライセンスを確認できていません。

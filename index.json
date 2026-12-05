@@ -1,5 +1,5 @@
 {
-  "count": 2526,
+  "count": 2529,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11063,6 +11063,37 @@
       "summary": "MTP、DFly2、DFly、DFlash、DFlare、Eagle3、DSparkのドラフトモデルを共通の学習パイプラインで訓練する。READMEでは、構成可能な損失関数、文書境界を保つ系列パッキング、学習中のオンライン評価などを機能として挙げている。DFly2については、対象モデルの疎なKVキャッシュとtop-k選"
     },
     {
+      "name": "NamiDSH",
+      "genre": "agent-framework",
+      "url": "https://github.com/aa1143/NamiDSH",
+      "repo": "aa1143/NamiDSH",
+      "license": "MIT",
+      "stars": 300,
+      "language": "TypeScript",
+      "created": "2026-11-05",
+      "updated": "2026-11-05",
+      "forks": 42,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 3123,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はDeepSeek Harness 0.2.2-rc.2の更新情報を述べていますが、対象リポジトリはその本体ではなく、構造を学ぶためのミニ版NamiDSHです。投稿中のGitHubレビュー、AgentTeam、サイドバー端末などの機能は、このREADMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2120761848966643986"
+      ],
+      "fetched_at": "2026-12-05T19:15:18.290502+00:00",
+      "path": "entries/agent-framework/aa1143-namidsh.md",
+      "summary": "READMEによると、Cordis風のプラグイン基盤、LLM・セッション・ツール・Agentループなどを含むミニ版DeepSeek Harnessの構造を学べます。ブラウザーで動くAgentがあり、DeepSeek接続またはAPIキーなしのオフライン用モックモデルを選べます。READMEは、ミニ版CordisとDeep"
+    },
+    {
       "name": "OpenAI Guardrails: Python",
       "genre": "agent-framework",
       "url": "https://github.com/openai/openai-guardrails-python",
@@ -18055,6 +18086,22 @@
       "path": "articles/2026-10-24-author-com.md"
     },
     {
+      "name": "アマゾン、新AI買い物アシスタント「Alexa for Shopping」を日本展開",
+      "genre": "article",
+      "url": "https://www.watch.impress.co.jp/docs/news/2155885.html",
+      "published": "2026-11-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Awed_Urshy/status/2120761551259058352"
+      ],
+      "fetched_at": "2026-12-05T19:14:07.447045+00:00",
+      "path": "articles/2026-11-12-author-ai-alexa-for-shopping.md"
+    },
+    {
       "name": "インフルエンザの学級閉鎖が増える冬の換気｜CO2モニターで「換気が足りているか」を数字で見る",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-19-influenza-kanki-co2-monitor.html",
@@ -19340,6 +19387,37 @@
       "last_release_at": "2026-10-01",
       "path": "entries/coding-agent/affaan-m-ecc.md",
       "summary": "AIコーディングエージェント向けに、計画、テスト、実装、レビュー、検証、記憶、改善を含むエンジニアリング用ワークフローとツール群を提供します。READMEではClaude Codeで最もよく動作し、CodexとQoderにはネイティブのプラグイン経路があり、Cursor、OpenCode、Gemini、Zedには機能を"
+    },
+    {
+      "name": "DeepSeek Harness (dsh)",
+      "genre": "coding-agent",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "repo": "deepseek-ai/deepseek-harness",
+      "license": "MIT",
+      "stars": 291238,
+      "language": "TypeScript",
+      "created": "2026-08-13",
+      "updated": "2026-12-05",
+      "forks": 36552,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 481252,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるコードレビュー、AgentTeamの多層委任、サイドバー端末、DeepSeek Search APIなどの更新内容は、添付READMEでは確認できない。機能の有無や投稿記載の動作例は未確認。READMEはdeveloper previewと互換性を壊す変更の可能性を明記している。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2120761848966643986"
+      ],
+      "fetched_at": "2026-12-05T19:14:19.175479+00:00",
+      "path": "entries/coding-agent/deepseek-ai-deepseek-harness.md",
+      "summary": "公式READMEでは、DeepSeek AIが開発するオープンソースのエージェントハーネスとして紹介され、Web UIの起動方法が案内されている。投稿にある各更新機能は添付READMEでは確認できない。"
     },
     {
       "repo": "multica-ai/andrej-karpathy-skills",
