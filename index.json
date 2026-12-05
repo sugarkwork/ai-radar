@@ -1,5 +1,5 @@
 {
-  "count": 2113,
+  "count": 2114,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11529,6 +11529,24 @@
       ],
       "fetched_at": "2026-11-19T04:14:04.593919+00:00",
       "path": "articles/2026-11-06-author-anthropic-ipo-ai-1.1-1.3.md"
+    },
+    {
+      "name": "Appleの未公開Macアプリ「Harbor」に関する報道",
+      "genre": "article",
+      "url": "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はHarborをClarisブランドでprivate preview中と報じるが、一般公開の有無、対応Mac・macOS、利用条件や料金、プライバシー説明の実装は確認できていない。一般公開が近いとの記述は記事の見通し。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120699614298779816"
+      ],
+      "fetched_at": "2026-12-05T00:31:10.467686+00:00",
+      "path": "articles/2026-11-10-author-apple-mac-harbor.md"
     },
     {
       "name": "Asia stocks crumble after AI rout hits US markets",
