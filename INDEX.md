@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2519 件 — リポジトリ 1854, リンク集 146, 記事 450, モデル 55, プロンプト 14 / ⚑ 要確認 2124 件
+収録 2521 件 — リポジトリ 1856, リンク集 146, 記事 450, モデル 55, プロンプト 14 / ⚑ 要確認 2126 件
 
-## リポジトリ（1854）
+## リポジトリ（1856）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（551）
+### その他（553）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -179,6 +179,7 @@
 | [Tailcat](entries/other/tailscale-tailcat.md) ⚑ | 10,539 | 496 | 毎日 | 38 | 2026-11-23 | 2026-11-30 | 2026-12-05 | BSD-3-Clause |
 | [微信视频号下载器](entries/other/ltaoo-wx_channels_download.md) ⚑ | 10,534 | 1,748 | 週次 | 5 | 2026-11-12 | 2026-11-13 | 2026-12-05 | unknown |
 | [PiKVM](entries/other/pikvm-pikvm.md) ⚑ | 10,498 | 578 | 月次 | 2 | 2026-11-03 | 2026-11-25 | 2026-12-05 | GPL-3.0 |
+| [AWS Emulator](entries/other/aws-aws-emulator.md) ⚑ | 10,474 | 544 | 毎日 | 100+ | 2026-12-04 | 2026-12-05 | 2026-12-05 | CC0-1.0 |
 | [RetroPie-Setup](entries/other/retropie-retropie-setup.md) ⚑ | 10,463 | 1,411 | 週次 | 11 | 2026-11-08 | 2026-11-28 | 2026-12-05 | unknown |
 | [DeskBox](entries/other/tianyu199509-deskbox.md) ⚑ | 10,299 | 548 | 毎日 | 24 | 2026-12-03 | 2026-12-03 | 2026-12-05 | GPL-3.0 |
 | [Blackbird](entries/other/antoniaci-blackbird.md) ⚑ | 10,253 | 1,501 | 月次 | 3 | 2026-11-03 | 2026-11-23 | 2026-12-05 | unknown |
@@ -303,6 +304,7 @@
 | [Open Source Face Recognition SDK](entries/other/faceplugin-ltd-open-source-face-recognition-sdk.md) ⚑ | 3,169 | 533 | 月次 | 0 | 2026-10-02 | 2026-11-16 | 2026-12-05 | unknown |
 | [tscircuit](entries/other/tscircuit-tscircuit.md) ⚑ | 3,126 | 365 | 毎日 | 100+ | 2026-12-02 | 2026-12-04 | 2026-12-05 | MIT |
 | [Dungeon Crawl Stone Soup](entries/other/crawl-crawl.md) ⚑ | 3,081 | 1,763 | 毎日 | 100+ | 2026-11-19 | 2026-11-19 | 2026-12-05 | unknown |
+| [红果短剧 · 桌面版（hongguo-drama）](entries/other/jackotom-hongguo-drama.md) ⚑ | 3,077 | 520 | 毎日 | 100+ | 2026-12-05 | 2026-12-05 | 2026-12-05 | GPL-3.0 |
 | [twscrape](entries/other/vladkens-twscrape.md) ⚑ | 3,028 | 358 | 毎日 | 20 | 2026-12-01 | 2026-12-05 | 2026-12-05 | MIT |
 | [webgl-noise](entries/other/ashima-webgl-noise.md) ⚑ | 3,023 | 303 | 停滞 | 0 | 2024-11-15 | 2026-11-30 | 2026-12-05 | MIT |
 | [gl-react](entries/other/gre-gl-react.md) ⚑ | 3,016 | 162 | 毎日 | 39 | 2026-11-17 | 2026-11-18 | 2026-12-05 | MIT |
@@ -4438,6 +4440,7 @@
 - [Tailcat](entries/other/tailscale-tailcat.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [微信视频号下载器](entries/other/ltaoo-wx_channels_download.md) — unverified / README記載の利用には管理者権限での実行と証明書のインストールが必要です。ライセンスはAPIでunknownと確認されています。 GitHub APIでライセンスを確認できていません。
 - [PiKVM](entries/other/pikvm-pikvm.md) — unverified / 一次資料で未確認: 実行条件。
+- [AWS Emulator](entries/other/aws-aws-emulator.md) — unverified / READMEは本ツールを本番利用やセキュリティテストに使わないよう案内している。Telemetryは既定で有効。各AWSサービスの対応度には差があり、リリースごとのfidelity scoresと既知の問題を確認する必要がある。リポジトリのライセンス表示はCC0-1.0だが、READMEによるとvendor/内のコードはApache-2.0。
 - [RetroPie-Setup](entries/other/retropie-retropie-setup.md) — unverified / ライセンスは取得済み情報で不明。 GitHub APIでライセンスを確認できていません。
 - [DeskBox](entries/other/tianyu199509-deskbox.md) — unverified / 一次資料で未確認: 実行条件。
 - [Blackbird](entries/other/antoniaci-blackbird.md) — unverified / README記載の「低い誤検出率」やAIによるプロファイリングの有効性は独立検証されていない。ライセンスはAPI上unknown。README内のclone先は別リポジトリ p1ngul1n0/blackbird を指しており、対象リポジトリでの実行・依存関係は確認できない。 GitHub APIでライセンスを確認できていません。
@@ -4546,6 +4549,7 @@
 - [Open Source Face Recognition SDK](entries/other/faceplugin-ltd-open-source-face-recognition-sdk.md) — low-quality, unverified / README заявляет «high accuracy», «real-time» и «completely free», но не приводит измерений точности или скорости; лицензионные условия не указаны. Эти заявления не представлены как независимо проверенные факты. README называет SDK бесплатным и открытым, но API указывает лицензию как unknown. Условия использования и лицензирования не подтверждены. GitHub APIでライセンスを確認できていません。
 - [tscircuit](entries/other/tscircuit-tscircuit.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [Dungeon Crawl Stone Soup](entries/other/crawl-crawl.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [红果短剧 · 桌面版（hongguo-drama）](entries/other/jackotom-hongguo-drama.md) — unverified / README記載の機能・対応環境・手順は作者側の説明であり、独立した実機検証ではない。配信元によって視聴・ダウンロード可能な作品や画質が異なり、全作品・全話の利用は保証されない。v8.6のmacOS版は未署名・未公証、Windows版EXEは未署名とREADMEに記載されている。
 - [twscrape](entries/other/vladkens-twscrape.md) — unverified / READMEは、複数アカウントの利用はX/Twitterの利用規約が推奨していないと記載し、責任をもって利用するよう注意している。実用性・再現性は独立検証されていない。
 - [webgl-noise](entries/other/ashima-webgl-noise.md) — unverified / READMEでは2024年時点で保守中と述べる一方、今後の保守継続は保証していない。
 - [gl-react](entries/other/gre-gl-react.md) — unverified / 一次資料で未確認: 有効性・実行条件。

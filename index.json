@@ -1,5 +1,5 @@
 {
-  "count": 2519,
+  "count": 2521,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -48546,6 +48546,37 @@
       "summary": "Raspberry Piを使ったIP-KVMを構成し、Web UIまたはVNCから対象機器を操作できます。READMEでは、映像配信、USBキーボード・マウスのエミュレーション、仮想CD/DVDやフラッシュドライブ、ATX電源制御、IPMI・Redfish・Wake-on-LAN連携などを機能として挙げています。機能は"
     },
     {
+      "name": "AWS Emulator",
+      "genre": "other",
+      "url": "https://github.com/aws/aws-emulator",
+      "repo": "aws/aws-emulator",
+      "license": "CC0-1.0",
+      "stars": 10474,
+      "language": "Rust",
+      "created": "2026-09-11",
+      "updated": "2026-12-04",
+      "forks": 544,
+      "open_issues": 653,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1830338,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは本ツールを本番利用やセキュリティテストに使わないよう案内している。Telemetryは既定で有効。各AWSサービスの対応度には差があり、リリースごとのfidelity scoresと既知の問題を確認する必要がある。リポジトリのライセンス表示はCC0-1.0だが、READMEによるとvendor/内のコードはApache-2.0。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2120747164875759867"
+      ],
+      "fetched_at": "2026-12-05T17:18:13.764961+00:00",
+      "path": "entries/other/aws-aws-emulator.md",
+      "summary": "公式READMEによると、AWS APIのローカルエミュレーターとして、AWSを呼び出さずにローカルマシン、開発サーバー、CIでソフトウェアをテストできる。AWSアカウントは不要で、リクエストはエミュレーターに送られる。GUIはなく、起動後に環境変数でAWS CLIまたはSDKの接続先をエミュレーターに向ける方法と、S"
+    },
+    {
       "name": "RetroPie-Setup",
       "genre": "other",
       "url": "https://github.com/RetroPie/RetroPie-Setup",
@@ -52402,6 +52433,37 @@
       "fetched_at": "2026-11-19T19:10:15.108863+00:00",
       "path": "entries/other/crawl-crawl.md",
       "summary": "ダンジョンを探索し、戦闘や魔法を使うゲーム。オンラインで他のプレイヤーと競ったり観戦したりでき、ブラウザーまたはSSHからプレイできる。オフライン版にはASCII版とタイル（GUI）版がある。"
+    },
+    {
+      "name": "红果短剧 · 桌面版（hongguo-drama）",
+      "genre": "other",
+      "url": "https://github.com/jackotom/hongguo-drama",
+      "repo": "jackotom/hongguo-drama",
+      "license": "GPL-3.0",
+      "stars": 3077,
+      "language": "JavaScript",
+      "created": "2026-10-07",
+      "updated": "2026-12-05",
+      "forks": 520,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11493,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・対応環境・手順は作者側の説明であり、独立した実機検証ではない。配信元によって視聴・ダウンロード可能な作品や画質が異なり、全作品・全話の利用は保証されない。v8.6のmacOS版は未署名・未公証、Windows版EXEは未署名とREADMEに記載されている。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120746158062436859"
+      ],
+      "fetched_at": "2026-12-05T17:17:54.927306+00:00",
+      "path": "entries/other/jackotom-hongguo-drama.md",
+      "summary": "公式READMEによると、紅果・西饭・河马の検索、カテゴリやランキング表示、共有リンク・ID解析、オンライン／ローカル再生、再生位置の保存、自動連続再生、倍速、画中画、選択した話の一括ダウンロード、失敗時の再試行、複数話のMP4結合に対応する。視聴記録・お気に入り・ダウンロード記録はローカルに保存すると説明されている。"
     },
     {
       "name": "twscrape",
