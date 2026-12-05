@@ -1,5 +1,5 @@
 {
-  "count": 2485,
+  "count": 2486,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13542,6 +13542,24 @@
       ],
       "fetched_at": "2026-11-18T04:14:54.002025+00:00",
       "path": "articles/2026-11-10-author-claude-code-tips-2026-11.md"
+    },
+    {
+      "name": "Claude Codeで最近使っているTips【2026/11】— HTMLレポートとスマホでの閲覧",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2118618142964658490",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の手順・機能説明は著者の記述に基づき、この記事の記載内容や実用性を独立検証したものではない。Artifactsからのスマホ閲覧や各機能の動作条件は、利用するサービス・環境・バージョンに依存する場合がある。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/tetumemo/status/2120709457357459874"
+      ],
+      "fetched_at": "2026-12-05T04:20:30.418272+00:00",
+      "path": "articles/2026-11-10-author-claude-code-tips-2026-11-html.md"
     },
     {
       "name": "Claude Codeの利用量とAPI料金換算の個人報告",
