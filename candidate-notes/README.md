@@ -13,6 +13,9 @@
 - [X: support_huihui の投稿](https://x.com/support_huihui/status/2120751958860685639)
   - 提案された種別と配布先を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
+- [X: superfang119 の投稿](https://x.com/superfang119/status/2120783676141449432)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2120773221347975230)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: superdoccimo の投稿](https://x.com/superdoccimo/status/2119965979249885687)
