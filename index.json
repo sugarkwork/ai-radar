@@ -1,5 +1,5 @@
 {
-  "count": 2507,
+  "count": 2510,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31240,6 +31240,37 @@
       "summary": "公式READMEは、Claude、ChatGPT、Cursor、CopilotなどのMCPクライアント向けに、市場データ、テクニカル分析、バックテスト、オプション分析、ニュースセンチメントを提供すると説明している。対象として株式、ETF、指数、暗号資産、FX、金属を挙げている。作者の説明では、取引の執行や資金管理は行わ"
     },
     {
+      "name": "TradingAgents-Astock",
+      "genre": "finance-quant",
+      "url": "https://github.com/simonlin1212/TradingAgents-astock",
+      "repo": "simonlin1212/TradingAgents-astock",
+      "license": "Apache-2.0",
+      "stars": 4165,
+      "language": "Python",
+      "created": "2026-05-13",
+      "updated": "2026-10-30",
+      "forks": 1031,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 36,
+      "size_kb": 4183,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが述べるデータ取得範囲や機能、投資分析上の有用性、データソースの無料利用可否・継続性は独立確認していない。バックテストの期間、手数料、検証条件および実績も確認できず、将来の収益を示す根拠ではない。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/Edmils66/status/2129145755109589418"
+      ],
+      "fetched_at": "2026-12-05T12:19:58.888026+00:00",
+      "path": "entries/finance-quant/simonlin1212-tradingagents-astock.md",
+      "summary": "READMEによると、A株向けに7種類の分析エージェントを備え、強気・弱気の投研議論、リスク議論、Research ManagerとPortfolio Managerによる分析を行う構成。行情、ニュース、財務、政策、資金動向などを扱うと説明されている。これはREADMEの機能説明であり、独立した実用性や予測精度の確認で"
+    },
+    {
       "name": "FinRL-X",
       "genre": "finance-quant",
       "url": "https://github.com/AI4Finance-Foundation/FinRL-Trading",
@@ -31587,6 +31618,37 @@
       "summary": "READMEによると、行情・K線・題材・涨停・资讯などを集約し、趋势题材分析、个股分级研究、持仓AI巡检・优化、大V文章の同步・复盘、定时监控を提供する。报告では来源陈述・第三方观点・研究推断を区別し、引用や证据时点を保持すると説明されている。"
     },
     {
+      "name": "global-stock-data",
+      "genre": "finance-quant",
+      "url": "https://github.com/simonlin1212/global-stock-data",
+      "repo": "simonlin1212/global-stock-data",
+      "license": "Apache-2.0",
+      "stars": 1990,
+      "language": "unknown",
+      "created": "2026-05-20",
+      "updated": "2026-11-02",
+      "forks": 300,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 426,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のエンドポイント数・データ範囲・市場カバー・機能は作者の説明であり、独立した動作確認やデータ品質の検証は未実施。回測やAI分析の結果は将来の収益を保証しない。READMEはデータソースごとに利用条件が異なると説明しているため、利用前に各提供元の現行条件を確認すること。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/Edmils66/status/2129145755109589418"
+      ],
+      "fetched_at": "2026-12-05T12:18:22.011703+00:00",
+      "path": "entries/finance-quant/simonlin1212-global-stock-data.md",
+      "summary": "公式READMEは、株価・ローソク足、テクニカル指標、ファンダメンタルズ、オプション、SEC提出書類、ショートデータ、金利・為替、マクロ経済指標などの取得・分析用ツールを説明しています。対応範囲やデータソースはREADME記載の作者説明です。"
+    },
+    {
       "name": "基估宝-实时基金估值",
       "genre": "finance-quant",
       "url": "https://github.com/hzm0321/real-time-fund",
@@ -31774,6 +31836,37 @@
       "type": "repo",
       "path": "entries/finance-quant/fadewalk-serenity-stock-choke.md",
       "summary": "「ボトルネック（卡脖子）選股」をエージェントのスキルとして実装したもの。Claude Code / Codex などコマンドを実行できるエージェントに入れて使う。Python 実装で外部依存はほぼ無い。"
+    },
+    {
+      "name": "Finance Quant Skills",
+      "genre": "finance-quant",
+      "url": "https://github.com/lzwme/finance-quant-skills",
+      "repo": "lzwme/finance-quant-skills",
+      "license": "unknown",
+      "stars": 517,
+      "language": "Python",
+      "created": "2026-03-25",
+      "updated": "2026-11-10",
+      "forks": 89,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 4642,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには取引下单に対応するMiniQMTや各データ接続の利用条件が記載されていますが、対象バージョンごとの条件や実用・再現性は未確認です。ライセンスはREADMEがMITと記載する一方、取得済みのGitHub測定値ではunknownです。回测・分析は将来の利益を示すものではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/Edmils66/status/2129145755109589418"
+      ],
+      "fetched_at": "2026-12-05T12:18:27.875427+00:00",
+      "path": "entries/finance-quant/lzwme-finance-quant-skills.md",
+      "summary": "金融量化取引向けのAgent Skillsをまとめたリポジトリです。READMEはデータ取得、バックテスト、戦略開発、金融データ分析、取引フレームワーク文書の参照などの用途を挙げ、各Skillは独立したフォルダーに置かれると説明しています。Skillsの対応範囲や効果はREADME記載の説明です。"
     },
     {
       "repo": "Dzy-HW-XD/a-share-quant-selector",
