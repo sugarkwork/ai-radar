@@ -1,5 +1,5 @@
 {
-  "count": 2484,
+  "count": 2485,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13506,6 +13506,24 @@
       ],
       "fetched_at": "2026-11-27T17:15:35.445799+00:00",
       "path": "articles/2026-11-10-author-claude-code.md"
+    },
+    {
+      "name": "Claude Codeで最近使っているTips【2026/11】",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2113016229715984826",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は複数の機能やツールを扱います。利用効果や使用感の一部は著者の記述であり、独立実測ではありません。記載された手順の実用性・再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/tetumemo/status/2120709445626016037"
+      ],
+      "fetched_at": "2026-12-05T04:18:54.051839+00:00",
+      "path": "articles/2026-11-10-author-claude-code-tips-2026-11-0cd393be7c1fa8ea.md"
     },
     {
       "name": "Claude Codeで最近使っているTips【2026/11】",
