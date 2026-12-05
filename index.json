@@ -1,5 +1,5 @@
 {
-  "count": 2530,
+  "count": 2533,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17462,6 +17462,24 @@
       "path": "articles/2026-11-05-author-towards-foundation-decision-models-drex.md"
     },
     {
+      "name": "Tree-Ising: Repairing Language Models with Bit-Level Ising Edits",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.14210",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果・精度・所要時間・費用は論文著者の報告であり、この確認では独立に再現していません。投稿の「31分・0.90ドル」は本文で確認できた範囲では約0.90ドルの記述と一致しますが、31分は確認できませんでした。投稿のQwen3.5-2B GSM8K 21.6%→69.4%は論文要旨に記載があります。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120777119995215915"
+      ],
+      "fetched_at": "2026-12-05T22:21:21.088485+00:00",
+      "path": "articles/2026-11-10-author-tree-ising-repairing-language-models-with-bit-level-ising-edits.md"
+    },
+    {
       "name": "UN-backed anti-terrorism group calls for urgent policy action to halt spread of 'rogue' AI",
       "genre": "article",
       "url": "https://www.abc.net.au/news/2026-11-15/open-source-ai-like-nazi-coach-un-backed-anti-terror-group-says/107368512",
@@ -28449,6 +28467,37 @@
       "fetched_at": "2026-11-22T15:16:32.822331+00:00",
       "path": "entries/coding-agent/alwaysmavs-agent-skills.md",
       "summary": "画像生成、動画字幕の作成、ブラウザーで開ける単一HTMLプレゼンテーションなどのAgent Skillsを提供する。動画字幕スキルは音声認識、字幕生成・翻訳、字幕のレイアウト調整、字幕ファイルや字幕付き動画への書き出しを案内している。"
+    },
+    {
+      "name": "Codesk",
+      "genre": "coding-agent",
+      "url": "https://github.com/latent-spaces/codesk",
+      "repo": "latent-spaces/codesk",
+      "license": "MIT",
+      "stars": 17,
+      "language": "JavaScript",
+      "created": "2026-11-09",
+      "updated": "2026-11-20",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 5956,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではmacOSでテスト済み、WindowsとLinuxはエンドツーエンド未検証とされている。ウィンドウはローカルコードとしてコマンド実行を含むマシンへのフルアクセスを持つため、信頼できるものだけを導入するようREADMEが案内している。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2120777363201909214"
+      ],
+      "fetched_at": "2026-12-05T22:23:51.882203+00:00",
+      "path": "entries/coding-agent/latent-spaces-codesk.md",
+      "summary": "READMEによると、CodeskはClaude Code、Codexなどのコーディングエージェントをブラウザー上で使うローカルインターフェース。Agent Client Protocol（ACP）対応エージェントを追加でき、チャットの複数タブ、ウィンドウやスキンのカスタマイズ、ローカルコマンドを実行するウィンドウを利"
     },
     {
       "name": "BeeCode",
@@ -59969,6 +60018,37 @@
       "fetched_at": "2026-11-11T01:33:26.777451+00:00",
       "path": "entries/other/ramalhoboss-playbridge.md",
       "summary": "READMEは、PS5のゲーム映像・音声をWindows PCへ配信し、PS5のゲーム一覧を表示して起動できると説明しています。録画、インスタントリプレイ、Go liveではゲーム音声にマイク音声を混ぜられます。可変リフレッシュレートにも対応すると記載されています。出典: https://github.com/rama"
+    },
+    {
+      "name": "Tree-Ising",
+      "genre": "other",
+      "url": "https://github.com/TheQuantumGOAT/Tree-Ising",
+      "repo": "TheQuantumGOAT/Tree-Ising",
+      "license": "unknown",
+      "stars": 15,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-11",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 58,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得情報でunknownです。READMEの参照結果は掲載された実験値であり、この確認では再実行・独立検証していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120777119995215915"
+      ],
+      "fetched_at": "2026-12-05T22:23:06.388043+00:00",
+      "path": "entries/other/thequantumgoat-tree-ising.md",
+      "summary": "READMEによると、BF16モデル重みの一部を符号反転や2の累乗単位で変更して推論ループを修復する実験用コードです。出力行ごとにforward-pass統計からQUBOを構成し、simulated annealing（SA）、simulated bifurcation（SB）、連続値ベースライン、評価、実験的な反復修"
     },
     {
       "repo": "prasanthj/duckdb-jev",
