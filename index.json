@@ -1,5 +1,5 @@
 {
-  "count": 2482,
+  "count": 2484,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13757,6 +13757,26 @@
       "path": "articles/2026-10-29-author-cloudflare-agents-sdk-agent-skills.md"
     },
     {
+      "name": "Cloudflare開発者ドキュメントをAIエージェント向けに読む方法",
+      "author": "Cloudflare",
+      "url": "https://blog.cloudflare.com/agent-readiness/",
+      "published": "2026-04-17",
+      "genre": "article",
+      "type": "article",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "出典に記載された実践手順の要約です。ai-radarでは実動作・再現性・効果を独立に確認していません。",
+      "sources": [
+        "https://developers.cloudflare.com/docs-for-agents/",
+        "https://blog.cloudflare.com/agent-readiness/"
+      ],
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "fetched_at": "2026-12-05T03:30:00Z",
+      "path": "articles/2026-04-17-cloudflare-cloudflare-ai.md"
+    },
+    {
       "name": "Coding Agents Build for the Grader They Imagine, Not the User: Speculative Reward Hacking in DeepSWE",
       "genre": "article",
       "url": "https://joinhandshake.com/research/ai/deepswe-reward-hacking/",
@@ -17484,6 +17504,26 @@
       ],
       "fetched_at": "2026-12-04T11:21:13.671841+00:00",
       "path": "articles/2026-11-08-author-wordpress-1-36-ai-wordpress.md"
+    },
+    {
+      "name": "WorkBuddyでデータ可視化ダッシュボードを試作する手順",
+      "author": "马佳彬",
+      "url": "https://www.woshipm.com/ai/6490333.html",
+      "published": "2026-11-07",
+      "genre": "article",
+      "type": "article",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "出典に記載された実践手順の要約です。ai-radarでは実動作・再現性・効果を独立に確認していません。",
+      "sources": [
+        "https://github.com/AragornZJF/bigdata-dashboard-skill",
+        "https://www.woshipm.com/ai/6490333.html"
+      ],
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "fetched_at": "2026-12-05T03:30:00Z",
+      "path": "articles/2026-11-07-f4b10bfe-workbuddy.md"
     },
     {
       "name": "WorldFoundry: Towards Unified Infrastructure for World Intelligence",
