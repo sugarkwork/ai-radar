@@ -9436,6 +9436,20 @@
       "stars": 453,
       "updated": "2026-12-03"
     },
+    "hugoguerrap/crypto-claude-desk": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T06:38:12Z",
+      "forks": 32,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 1,
+      "size_kb": 783,
+      "stars": 124,
+      "updated": "2026-08-23"
+    },
     "hugohe3/ppt-master": {
       "archived": false,
       "commit_cadence": "daily",
@@ -9590,6 +9604,20 @@
       "stars": 1799,
       "updated": "2026-12-03"
     },
+    "iainkay/ram-altman": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "fetched_at": "2026-12-05T06:38:15Z",
+      "forks": 72,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 34,
+      "size_kb": 16,
+      "stars": 2467,
+      "updated": "2026-11-06"
+    },
     "iart-ai/motion-design-skills": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -9659,6 +9687,20 @@
       "size_kb": 14586,
       "stars": 18,
       "updated": "2026-09-08"
+    },
+    "ichochy/nce": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 4,
+      "commits_90d": 7,
+      "fetched_at": "2026-12-05T06:38:17Z",
+      "forks": 796,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 447,
+      "stars": 4619,
+      "updated": "2026-12-01"
     },
     "icip-cas/pptagent": {
       "archived": false,
@@ -9758,6 +9800,20 @@
       "stars": 120870,
       "updated": "2026-12-04"
     },
+    "imputnet/cobalt": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T06:38:19Z",
+      "forks": 4315,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 300,
+      "size_kb": 18177,
+      "stars": 47754,
+      "updated": "2026-04-06"
+    },
     "imraywang/ray-sticker-shop": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -9771,6 +9827,20 @@
       "size_kb": 16,
       "stars": 547,
       "updated": "2026-11-05"
+    },
+    "index-tts/index-tts": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 0,
+      "commits_90d": 8,
+      "fetched_at": "2026-12-05T06:38:21Z",
+      "forks": 2968,
+      "last_release": "v2.5.0",
+      "last_release_at": "2026-08-13",
+      "open_issues": 423,
+      "size_kb": 37656,
+      "stars": 25424,
+      "updated": "2026-09-29"
     },
     "infiniflow/ragflow": {
       "archived": false,
@@ -9828,6 +9898,34 @@
       "stars": 33772,
       "updated": "2026-12-01"
     },
+    "irthomasthomas/llm-consortium": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T06:38:23Z",
+      "forks": 42,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 10,
+      "size_kb": 47309,
+      "stars": 410,
+      "updated": "2026-09-05"
+    },
+    "isadorasophia/murder": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 26,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T06:38:25Z",
+      "forks": 97,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 16,
+      "size_kb": 18936,
+      "stars": 3365,
+      "updated": "2026-11-30"
+    },
     "isixe/bg2x": {
       "archived": false,
       "commit_cadence": "daily",
@@ -9883,6 +9981,34 @@
       "size_kb": 15914,
       "stars": 13930,
       "updated": "2026-12-05"
+    },
+    "itzcrazykns/vane": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "fetched_at": "2026-12-05T06:38:28Z",
+      "forks": 4334,
+      "last_release": "v1.12.2",
+      "last_release_at": "2026-04-10",
+      "open_issues": 394,
+      "size_kb": 113093,
+      "stars": 38411,
+      "updated": "2026-12-01"
+    },
+    "ix-infrastructure/ix": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T06:38:30Z",
+      "forks": 113,
+      "last_release": "v0.14.0",
+      "last_release_at": "2026-11-10",
+      "open_issues": 115,
+      "size_kb": 16428,
+      "stars": 1348,
+      "updated": "2026-12-03"
     },
     "jacckisback/eclair-skills": {
       "archived": false,
@@ -9940,6 +10066,34 @@
       "stars": 13670,
       "updated": "2026-12-05"
     },
+    "jacobkulberg/fish-gen": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 0,
+      "commits_90d": 16,
+      "fetched_at": "2026-12-05T06:38:34Z",
+      "forks": 3,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 4623,
+      "stars": 17,
+      "updated": "2026-10-18"
+    },
+    "jaisurya-dev-art/rigby2d": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T06:38:36Z",
+      "forks": 56,
+      "last_release": "v0.6.2",
+      "last_release_at": "2026-11-30",
+      "open_issues": 12,
+      "size_kb": 69660,
+      "stars": 454,
+      "updated": "2026-12-04"
+    },
     "jakeatx/llamampere": {
       "archived": false,
       "commit_cadence": "daily",
@@ -9953,6 +10107,20 @@
       "size_kb": 411637,
       "stars": 491,
       "updated": "2026-12-04"
+    },
+    "jakeschincariol/day-trader-skill": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "fetched_at": "2026-12-05T06:38:39Z",
+      "forks": 2656,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 83,
+      "size_kb": 414,
+      "stars": 11008,
+      "updated": "2026-10-20"
     },
     "jakeschincariol/instagram-agent-skill": {
       "archived": false,
