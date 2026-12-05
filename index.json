@@ -1,5 +1,5 @@
 {
-  "count": 2504,
+  "count": 2507,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15742,6 +15742,24 @@
       ],
       "fetched_at": "2026-12-04T11:27:22.197072+00:00",
       "path": "articles/2026-10-19-author-memt-1.0-towards-memory-native-evolution.md"
+    },
+    {
+      "name": "Memorilla: Latent Semantic Memory for LLMs",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.21375",
+      "published": "2026-10-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文中のベンチマーク結果は著者らの報告であり、ここでは独立に再現していない。公式READMEの実行条件はLinux、CUDA GPU、Python 3.11で、レシピはNVIDIA H100 80GBで実施と記載されている。投稿文のAMD Strix Halo移植は別リポジトリの事例で、本記事の対象・公式READMEの対応環境としては確認していない。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120731824179605742"
+      ],
+      "fetched_at": "2026-12-05T11:23:43.693632+00:00",
+      "path": "articles/2026-10-15-author-memorilla-latent-semantic-memory-for-llms.md"
     },
     {
       "name": "Meta AIのMuse、3日使い倒して分かった始め方と使いどころ。Xの評判185件の調査レポートと、チャットから自宅PCのCodex・Claude Codeを動かすSkillを配布します",
@@ -64271,6 +64289,37 @@
       "summary": "年末等の振り返りに使う40の質問を公開したkepanoの資料。"
     },
     {
+      "name": "Memorilla",
+      "genre": "rag",
+      "url": "https://github.com/snap-stanford/memorilla",
+      "repo": "snap-stanford/memorilla",
+      "license": "Apache-2.0",
+      "stars": 1707,
+      "language": "Python",
+      "created": "2026-06-23",
+      "updated": "2026-12-05",
+      "forks": 124,
+      "open_issues": 5,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 41,
+      "size_kb": 3132,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能・精度値はリポジトリ作者の報告で、独立実測ではない。実機での再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120731824179605742"
+      ],
+      "fetched_at": "2026-12-05T11:23:22.213858+00:00",
+      "path": "entries/rag/snap-stanford-memorilla.md",
+      "summary": "公式READMEによると、Memorillaは文書コレクション全体から質問に応じた固定数のメモリトークンを作り、凍結されたLLMへ渡すメモリシステム。README記載の例では、PersonaMem-v2の107件の過去会話を16トークンにしてQwen3-8Bで質問に回答する。"
+    },
+    {
       "name": "SAG-Wiki",
       "genre": "rag",
       "url": "https://github.com/Zleap-AI/SAG-Wiki",
@@ -64458,6 +64507,37 @@
       "fetched_at": "2026-11-09T21:42:11Z",
       "path": "entries/rag/fulcradynamics-agent-skills.md",
       "summary": "エージェントの記憶をFulcraのファイルストアに書き出す。1エージェントごとに agent/<agent-name>/ を作り、index.md（目次）、log.md（更新履歴）、progress.md（直近の作業と次にやること）、role.md（役割・手順）、session/（セッション要約）、task/（複数セッ"
+    },
+    {
+      "name": "Memorilla for Gemma 4 on a Strix Halo",
+      "genre": "rag",
+      "url": "https://github.com/DataBassGit/Memorilla-Gemma4-StrixHalo",
+      "repo": "DataBassGit/Memorilla-Gemma4-StrixHalo",
+      "license": "unknown",
+      "stars": 7,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 2678,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの実験結果は作者による報告で、独立実測ではない。学習済みチェックポイントの最終エポックをStanfordの評価手順に沿って評価したと説明されているが、記載された実行環境での再現性は未確認。ライセンスはAPI情報でunknown。READMEの提供内容が途中で切れているため、依存関係・詳細な実行条件・最短の学習手順はこの資料から確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120731824179605742"
+      ],
+      "fetched_at": "2026-12-05T11:24:30.632936+00:00",
+      "path": "entries/rag/databassgit-memorilla-gemma4-strixhalo.md",
+      "summary": "凍結した4bit量子化のGemma 4 26B-A4Bに、文書埋め込みと質問から作る16個のソフトトークンを入力前置し、文書コレクションを利用するMemorilla方式を試す移植プロジェクト。READMEでは8つのベンチマークすべてで、メモリなしの条件よりスコアが上がったと報告する一方、PV4・PMv2・PubMedQ"
     },
     {
       "name": "Second Brain Template",
