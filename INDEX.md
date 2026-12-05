@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2513 件 — リポジトリ 1850, リンク集 146, 記事 448, モデル 55, プロンプト 14 / ⚑ 要確認 2119 件
+収録 2516 件 — リポジトリ 1852, リンク集 146, 記事 449, モデル 55, プロンプト 14 / ⚑ 要確認 2121 件
 
-## リポジトリ（1850）
+## リポジトリ（1852）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（549）
+### その他（550）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -191,6 +191,7 @@
 | [open-slide](entries/other/open-slide-open-slide.md) ⚑ | 9,729 | 716 | 毎日 | 33 | 2026-11-09 | 2026-11-10 | 2026-12-05 | MIT |
 | [OBLITERATUS](entries/other/elder-plinius-obliteratus.md) | 9,541 | 1,736 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-05 | AGPL-3.0 |
 | [Hex](entries/other/anomalyco-hex.md) ⚑ | 9,518 | 672 | 毎日 | 100+ | 2026-12-03 | 2026-12-03 | 2026-12-05 | MIT |
+| [GB Studio](entries/other/chrismaltby-gb-studio.md) | 9,479 | 588 | 週次 | 9 | 2026-12-03 | 2026-12-05 | 2026-12-05 | MIT |
 | [Obsidian Dataview](entries/other/blacksmithgu-obsidian-dataview.md) ⚑ | 9,446 | 582 | 停滞 | 0 | 2025-11-17 | 2026-11-20 | 2026-12-05 | MIT |
 | [《这本书能让你连接互联网》](entries/other/hoochanlon-fq-book.md) ⚑ | 9,340 | 1,838 | 毎日 | 31 | 2026-11-29 | 2026-11-30 | 2026-12-05 | unknown |
 | [Depth Anything V2](entries/other/depthanything-depth-anything-v2.md) | 9,218 | 950 | 停滞 | 0 | 2026-03-24 | 2026-11-25 | 2026-12-05 | Apache-2.0 |
@@ -1245,7 +1246,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-05 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-05 | unknown |
 
-### 3D・モーション（136）
+### 3D・モーション（137）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1363,6 +1364,7 @@
 | [cc-blender-skill](entries/3d-motion/roble3-cc-blender-skill.md) ⚑ | 183 | 21 | 月次 | 0 | 2026-10-12 | 2026-11-23 | 2026-12-05 | MIT |
 | [effekseer-vfx-skill](entries/3d-motion/kanaworksai-hue-effekseer-vfx-skill.md) | 183 | 13 | 月次 | 3 | 2026-10-29 | 2026-11-23 | 2026-12-05 | MIT |
 | [Blender GameRig](entries/3d-motion/sam-tak-blendergamerig.md) ⚑ | 114 | 15 | 週次 | 9 | 2026-11-27 | 2026-11-30 | 2026-12-05 | GPL-3.0 |
+| [Toyxyz Blender Retargeter](entries/3d-motion/toyxyz-toyxyz-blender-retargeter.md) ⚑ | 92 | 6 | 週次 | 9 | 2026-11-29 | 2026-12-05 | 2026-12-05 | GPL-3.0 |
 | [Lida-V/3DCharaMakeSkills-Lida](entries/3d-motion/lida-v-3dcharamakeskills-lida.md) ⚑ | 83 | 5 | 週次 | 7 | 2026-11-18 | 2026-11-23 | 2026-12-05 | NOASSERTION |
 | [CoLa3D: Composable Latent 3D Decomposition](entries/3d-motion/master-cai-cola3d.md) ⚑ | 79 | 11 | 月次 | 1 | 2026-11-04 | 2026-11-26 | 2026-12-05 | MIT |
 | [Globes](entries/3d-motion/willwaltz-globes.md) ⚑ | 73 | 11 | 停滞 | 0 | 2026-10-20 | 2026-11-30 | 2026-12-05 | MIT |
@@ -2486,9 +2488,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（448）
+## 記事（449）
 
-### 記事（376）
+### 記事（377）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2616,6 +2618,7 @@
 - **[Google Registry、.eat・.fly・.hereの新ドメインを発表](articles/2026-11-10-author-google-registry-.eat-.fly-.here.md)** ⚑
 - **[Google Rolls Out 7 Big Android Features, Including ASL-to-Text](articles/2026-12-01-author-google-rolls-out-7-big-android-features-including-asl-to-text.md)** ⚑
 - **[Gradient-Free Weight Editing Reduces Overthinking in Qwen3.8-27B](articles/2026-11-08-author-gradient-free-weight-editing-reduces-overthinking-in-qwen3.8-27b.md)**
+- **[Grok BotとChatCutを使ったスマートフォンでの文旅紹介動画制作](articles/2026-11-12-author-grok-bot-chatcut.md)** ⚑
 - **[Grok BotはX連携で化ける！専門botを指揮者のように組み合わせて毎日ネタがたまる使い方と、そのまま貼れるプロンプト集97個を配布します](articles/2026-10-15-author-grok-bot-x-bot-97.md)** ⚑
 - **[Grok BotはX連携で化ける！専門botを指揮者のように組み合わせて毎日ネタがたまる使い方と、そのまま貼れるプロンプト集97個を配布します](articles/2026-10-15-tetumemo-grok-bot-x-bot-97.md)** ⚑  テツメモ（tetumemo）
 - **[Grok Botを指揮者として使う実践記事](articles/2026-10-15-author-grok-bot.md)** ⚑
@@ -3078,6 +3081,7 @@
 - [ESCAPEMENT — BlenderをPythonで駆動して制作した36秒の短編映像と再現用ツール群](entries/3d-motion/leonxlnx-escapement.md) — unverified / 再現にはWindows、Blender 5.2、PATH上のffmpegが必要。音源ファイルは同梱されず、指定音源の取得が必要。READMEによると特定のノートPC向けに調整され、iGPUではレンダリングに何時間もかかる場合がある。READMEはClaude Code (Opus 5.5) と記載しているが、そのモデル名や性能は独立確認していない。
 - [cc-blender-skill](entries/3d-motion/roble3-cc-blender-skill.md) — unverified / 動作と生成品質は独立に検証していない。作者資料でもClaude Codeでのスキル検出・振り分け、Blender 5.1.1以外の実機動作、Unrealへのインポートは検証範囲が限られる。発見投稿の参照動画からの編集可能プロジェクト再現は、本リポジトリの機能として確認できていない。
 - [Blender GameRig](entries/3d-motion/sam-tak-blendergamerig.md) — unverified / READMEのUnity向けFBX設定例はBlender 2.80とUnity 2019.1の組み合わせについての記述です。現在のバージョンで同じ結果になるかは資料から確認できません。
+- [Toyxyz Blender Retargeter](entries/3d-motion/toyxyz-toyxyz-blender-retargeter.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Lida-V/3DCharaMakeSkills-Lida](entries/3d-motion/lida-v-3dcharamakeskills-lida.md) — unverified / Lida Attribution License1.0は商用・改変・組込み・再配布を許すが再配布時は出典保持。制作物へのクレジットは不要という原チェック記録。外部API費用は別。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [CoLa3D: Composable Latent 3D Decomposition](entries/3d-motion/master-cai-cola3d.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Globes](entries/3d-motion/willwaltz-globes.md) — unverified / README記載の性能値・描画効果は作者の説明であり、独立した実測ではない。
@@ -3399,6 +3403,7 @@
 - [Google Gemini Business Profile Tools Are Coming To Workspace](articles/2026-11-06-author-google-gemini-business-profile-tools-are-coming-to-workspace.md) — unverified / GoogleのSmall Business BulletinはWorkspace対応を「rolling out now」とする一方、確認したGoogleヘルプページは仕事用アカウントを対象外と記載。記事はこの不一致を指摘している。Workspaceへの提供時期や対象範囲は確定情報として扱わないこと。
 - [Google Registry、.eat・.fly・.hereの新ドメインを発表](articles/2026-11-10-author-google-registry-.eat-.fly-.here.md) — unverified / 登録料金の具体額は記事に記載されていない。記事内の利用例や各サービスの説明はGoogle Registryによる紹介であり、独立検証はしていない。
 - [Google Rolls Out 7 Big Android Features, Including ASL-to-Text](articles/2026-12-01-author-google-rolls-out-7-big-android-features-including-asl-to-text.md) — unverified / Phandroidの元記事は直接取得時に403となったため、本文と著者名は検索結果の表示で確認。Google一次資料で記事の主要な機能説明を照合したが、記事中の細部すべてを検証したわけではない。
+- [Grok BotとChatCutを使ったスマートフォンでの文旅紹介動画制作](articles/2026-11-12-author-grok-bot-chatcut.md) — unverified / 投稿者が報告する約66秒・1080pの完成動画やスマートフォンのみでの一連の制作は独立検証されていない。投稿者自身も史料の正確性と素材の権利確認が必要としている。
 - [Grok BotはX連携で化ける！専門botを指揮者のように組み合わせて毎日ネタがたまる使い方と、そのまま貼れるプロンプト集97個を配布します](articles/2026-10-15-author-grok-bot-x-bot-97.md) — unverified / 利用料金や利用条件は記事公開時の作者の申込画面に基づく記載で、現在の価格・提供条件は確認できていません。約3分での下書き作成などの成果は作者の報告です。記事には、削除指示の誤解でホームフォルダを消した事例も記載されています。
 - [Grok BotはX連携で化ける！専門botを指揮者のように組み合わせて毎日ネタがたまる使い方と、そのまま貼れるプロンプト集97個を配布します](articles/2026-10-15-tetumemo-grok-bot-x-bot-97.md) — unverified / 料金・割引額は著者が2026年10月13日に見た申込画面の報告で、現在の価格や利用条件を示すものではない。Grok Botの所要時間や出力結果も著者の報告であり、独立した実測ではない。指定されたX記事ページは閲覧できず、公開日と本文は著者のニュースレター上の同名記事で確認した。
 - [Grok Botを指揮者として使う実践記事](articles/2026-10-15-author-grok-bot.md) — unverified / 連携手順や約3分で下書きが完成した例、使用量・料金の記述は記事執筆者による報告で、独立した再現確認ではない。料金などの条件は記事内で確認できた時点の情報。

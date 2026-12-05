@@ -1,5 +1,5 @@
 {
-  "count": 2513,
+  "count": 2516,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3752,6 +3752,37 @@
       "fetched_at": "2026-11-30T10:34:25.251018+00:00",
       "path": "entries/3d-motion/sam-tak-blendergamerig.md",
       "summary": "Blender向けのゲーム／リアルタイムコンテンツ用リギングフレームワークです。READMEによると、元のボーン名を変えず、元のボーン階層に変形ボーンを追加したりボーンを挿入したりせずにリグを生成します。IK/FKブレンディング、複数の顔を扱うリグ、制約付きメタボーンの結果と独自の結果とのブレンドに対応すると説明されて"
+    },
+    {
+      "name": "Toyxyz Blender Retargeter",
+      "genre": "3d-motion",
+      "url": "https://github.com/toyxyz/toyxyz-blender-retargeter",
+      "repo": "toyxyz/toyxyz-blender-retargeter",
+      "license": "GPL-3.0",
+      "stars": 92,
+      "language": "Python",
+      "created": "2026-11-12",
+      "updated": "2026-11-29",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 157,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/toyxyz3/status/2120734403605500312"
+      ],
+      "fetched_at": "2026-12-05T13:20:17.665743+00:00",
+      "path": "entries/3d-motion/toyxyz-toyxyz-blender-retargeter.md",
+      "summary": "READMEによると、体型の異なるリグ間で人型モーションを転送し、ライブプレビュー後にBlender Actionへベイクできます。自動ボーン照合、手動マッピング、JSONプリセット、参照ポーズ・四肢のリーチ・ルート移動・足の接地の調整に対応します。手の接触制御には制限があり、荷重動作で手のひらを接地したままにする機能"
     },
     {
       "type": "repo",
@@ -14738,6 +14769,24 @@
       ],
       "fetched_at": "2026-12-01T21:17:55.707856+00:00",
       "path": "articles/2026-11-08-author-gradient-free-weight-editing-reduces-overthinking-in-qwen3.8-27b.md"
+    },
+    {
+      "name": "Grok BotとChatCutを使ったスマートフォンでの文旅紹介動画制作",
+      "genre": "article",
+      "url": "https://x.com/cgnot996/status/2120737579196923953",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が報告する約66秒・1080pの完成動画やスマートフォンのみでの一連の制作は独立検証されていない。投稿者自身も史料の正確性と素材の権利確認が必要としている。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/cgnot996/status/2120737579196923953"
+      ],
+      "fetched_at": "2026-12-05T13:24:06.401218+00:00",
+      "path": "articles/2026-11-12-author-grok-bot-chatcut.md"
     },
     {
       "name": "Grok BotはX連携で化ける！専門botを指揮者のように組み合わせて毎日ネタがたまる使い方と、そのまま貼れるプロンプト集97個を配布します",
@@ -48821,6 +48870,35 @@
       "fetched_at": "2026-12-03T13:16:40.340249+00:00",
       "path": "entries/other/anomalyco-hex.md",
       "summary": "音声を端末上で文字起こしし、カーソル位置へ貼り付けるデスクトップアプリです。音声認識モデルの選択、アプリやサイトごとに設定できる文字列置換・整形などの出力処理、7日間を既定とする履歴、会議録音と文字起こし、CLI、録音済み会議を扱う読み取り専用のローカルMCPサーバーを備えるとREADMEに記載されています。モデルの初"
+    },
+    {
+      "name": "GB Studio",
+      "genre": "other",
+      "url": "https://github.com/chrismaltby/gb-studio",
+      "repo": "chrismaltby/gb-studio",
+      "license": "MIT",
+      "stars": 9479,
+      "language": "TypeScript",
+      "created": "2019-04-17",
+      "updated": "2026-12-03",
+      "forks": 588,
+      "open_issues": 837,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 24,
+      "size_kb": 205799,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2120735303006933075"
+      ],
+      "fetched_at": "2026-12-05T13:23:27.212519+00:00",
+      "path": "entries/other/chrismaltby-gb-studio.md",
+      "summary": "READMEによると、GB StudioはGame Boy向けゲームを作るツール。Electron製のゲームビルダーアプリと、GBDKを使うCベースのゲームエンジンGBVMで構成される。CLIからGBDKプロジェクト、ROM、Pocketファイル、Webビルドを出力でき、ROM使用量レポートも表示できる。音楽エディター"
     },
     {
       "name": "Obsidian Dataview",
