@@ -51,6 +51,13 @@ fetched_at: "2026-11-25T11:24:30.466107+00:00"
 
 - READMEの翻訳指示例に従い、入力文、翻訳先言語名、必要なら用語・文体・書式制約を含む指示をモデルに渡す。具体的なロード方法や実行コマンドは提示されたREADME部分では確認できない。
 
+## 公式論文とモデル配布先
+
+- <https://arxiv.org/abs/2611.27673>
+- <https://huggingface.co/tencent/Hy-MT3-1.8B>
+- <https://huggingface.co/tencent/Hy-MT3-7B>
+- <https://huggingface.co/tencent/Hy-MT3-30B-A3B>
+
 ## 変更履歴
 
 - 2026-12-05: 初回登録
