@@ -1,5 +1,5 @@
 {
-  "count": 2521,
+  "count": 2522,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19074,6 +19074,24 @@
       ],
       "fetched_at": "2026-12-04T11:29:04.173182+00:00",
       "path": "articles/2026-11-09-author-ai-p-h3-image-1.md"
+    },
+    {
+      "name": "生体認証の証券口座で被害　乗っ取りに注意呼びかけ",
+      "genre": "article",
+      "url": "https://news.yahoo.co.jp/pickup/6602183",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Yahoo!ニュースの指定ページは閲覧できなかったため、共同通信配信記事の掲載先で内容と公開日を確認した。記事中の侵入経路は「とみられている」「恐れがある」とする説明で、個別事案の原因を独立に確認したものではない。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/h_okumura/status/2120752614061252618"
+      ],
+      "fetched_at": "2026-12-05T17:20:44.478292+00:00",
+      "path": "articles/2026-11-11-author-61cb41e7.md"
     },
     {
       "name": "用 YouArt Desktop 复刻 YouTube 短视频：作者的制作流程与体验",
