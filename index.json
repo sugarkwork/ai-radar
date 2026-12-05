@@ -1,5 +1,5 @@
 {
-  "count": 2516,
+  "count": 2517,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12552,6 +12552,24 @@
       ],
       "fetched_at": "2026-11-17T14:13:00.609270+00:00",
       "path": "articles/2026-08-13-author-1-fx-4-fx-sbi-fx.md"
+    },
+    {
+      "name": "2026年11月9日 Kintone Documentation MCP アップデート情報",
+      "genre": "article",
+      "url": "https://cybozu.dev/ja/kintone/news/mcp-updates/2026-11-09-update-kintone-documentation-mcp/",
+      "published": "2026-11-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "check_queryの構文検出・修正候補提示、および演算子・関数の制限への対応は投稿者の告知内容。記事は「AIがクエリの正誤をチェックできる」と説明するが、修正候補の提示や制限対応の詳細・実用性は記事中で確認できず、独立した動作検証も未実施。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/kintonedevjp/status/2119965930742780288"
+      ],
+      "fetched_at": "2026-12-05T14:17:45.496394+00:00",
+      "path": "articles/2026-11-09-author-2026-11-9-kintone-documentation-mcp.md"
     },
     {
       "name": "4台のRaspberry Pi 5でStartlux 4B/9B Instantを動かした報告",
