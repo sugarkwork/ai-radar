@@ -2128,6 +2128,20 @@
       "stars": 30713,
       "updated": "2026-06-14"
     },
+    "atilaahmettaner/tradingmcp": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 17,
+      "commits_90d": 42,
+      "fetched_at": "2026-12-05T05:38:26Z",
+      "forks": 1042,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 9,
+      "size_kb": 20168,
+      "stars": 5370,
+      "updated": "2026-12-02"
+    },
     "atomicbot-ai/atomic-engine": {
       "archived": false,
       "commit_cadence": "daily",
@@ -7000,6 +7014,20 @@
       "stars": 55600,
       "updated": "2026-08-13"
     },
+    "fmtlib/fmt": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 69,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:38:28Z",
+      "forks": 3122,
+      "last_release": "12.2.1",
+      "last_release_at": "2026-11-07",
+      "open_issues": 11,
+      "size_kb": 17907,
+      "stars": 26035,
+      "updated": "2026-12-04"
+    },
     "fogleman/primitive": {
       "archived": false,
       "commit_cadence": "stale",
@@ -7168,6 +7196,20 @@
       "stars": 10970,
       "updated": "2026-12-02"
     },
+    "freestylefly/awesome-gpt-image-2": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 11,
+      "commits_90d": 22,
+      "fetched_at": "2026-12-05T05:38:31Z",
+      "forks": 3441,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 12,
+      "size_kb": 237837,
+      "stars": 36420,
+      "updated": "2026-11-23"
+    },
     "freqtrade/freqtrade": {
       "archived": false,
       "commit_cadence": "daily",
@@ -7223,6 +7265,20 @@
       "size_kb": 23311,
       "stars": 2572,
       "updated": "2026-12-04"
+    },
+    "fspecii/ace-step-ui": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T05:38:33Z",
+      "forks": 817,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 64,
+      "size_kb": 20880,
+      "stars": 5304,
+      "updated": "2026-06-27"
     },
     "fudan-generative-vision/d3d": {
       "archived": false,
@@ -7364,6 +7420,34 @@
       "stars": 142514,
       "updated": "2026-12-04"
     },
+    "gathin23/cleanyourtv": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:38:35Z",
+      "forks": 8365,
+      "last_release": "v3.6.0",
+      "last_release_at": "2026-11-20",
+      "open_issues": 167,
+      "size_kb": 104155,
+      "stars": 63139,
+      "updated": "2026-12-04"
+    },
+    "gazebosim/gz-sim": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 55,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:38:38Z",
+      "forks": 536,
+      "last_release": "gz-sim10_10.0.0",
+      "last_release_at": "2025-10-14",
+      "open_issues": 707,
+      "size_kb": 249271,
+      "stars": 1605,
+      "updated": "2026-12-04"
+    },
     "gazijarin/itsgiving": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -7391,6 +7475,20 @@
       "size_kb": 138,
       "stars": 2,
       "updated": "2026-11-07"
+    },
+    "geerlingguy/internet-pi": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "fetched_at": "2026-12-05T05:38:41Z",
+      "forks": 487,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 11,
+      "size_kb": 300,
+      "stars": 4722,
+      "updated": "2026-12-02"
     },
     "generated-computers/locals": {
       "archived": false,
@@ -7447,6 +7545,34 @@
       "size_kb": 1748,
       "stars": 1001,
       "updated": "2026-08-14"
+    },
+    "getagentseal/codeburn": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 70,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:38:43Z",
+      "forks": 922,
+      "last_release": "desktop-v0.9.28",
+      "last_release_at": "2026-11-08",
+      "open_issues": 42,
+      "size_kb": 69321,
+      "stars": 12008,
+      "updated": "2026-12-05"
+    },
+    "getopenscreen/openscreen": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:38:46Z",
+      "forks": 604,
+      "last_release": "v2.4.0",
+      "last_release_at": "2026-11-23",
+      "open_issues": 88,
+      "size_kb": 304620,
+      "stars": 8824,
+      "updated": "2026-12-03"
     },
     "getzep/graphiti": {
       "archived": false,
@@ -7700,6 +7826,20 @@
       "stars": 143,
       "updated": "2026-11-15"
     },
+    "gnekt/my-brain-is-full-crew": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T05:38:49Z",
+      "forks": 367,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 16,
+      "size_kb": 473,
+      "stars": 3940,
+      "updated": "2026-06-27"
+    },
     "godotengine/godot": {
       "archived": false,
       "commit_cadence": "daily",
@@ -7741,6 +7881,20 @@
       "size_kb": 187,
       "stars": 501,
       "updated": "2026-11-08"
+    },
+    "gokayfem/shader-skills": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 26,
+      "commits_90d": 38,
+      "fetched_at": "2026-12-05T05:38:51Z",
+      "forks": 53,
+      "last_release": "v3.0.0",
+      "last_release_at": "2026-11-19",
+      "open_issues": 0,
+      "size_kb": 40882,
+      "stars": 737,
+      "updated": "2026-11-28"
     },
     "goldmansachs/gs-quant": {
       "archived": false,
@@ -7812,6 +7966,20 @@
       "stars": 1506,
       "updated": "2026-11-23"
     },
+    "google-ai-edge/mediapipe": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:38:54Z",
+      "forks": 6262,
+      "last_release": "v1.3.0",
+      "last_release_at": "2026-12-03",
+      "open_issues": 236,
+      "size_kb": 615176,
+      "stars": 38031,
+      "updated": "2026-12-05"
+    },
     "google-antigravity/antigravity-cli": {
       "archived": false,
       "commit_cadence": "daily",
@@ -7882,6 +8050,20 @@
       "stars": 4550,
       "updated": "2026-11-27"
     },
+    "google-gemini/gemini-api-cli": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 61,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:38:57Z",
+      "forks": 343,
+      "last_release": "v0.6.0",
+      "last_release_at": "2026-12-04",
+      "open_issues": 63,
+      "size_kb": 3099,
+      "stars": 4904,
+      "updated": "2026-12-05"
+    },
     "google-gemini/gemini-cli": {
       "archived": false,
       "commit_cadence": "daily",
@@ -7951,6 +8133,20 @@
       "size_kb": 2045,
       "stars": 7270,
       "updated": "2026-12-02"
+    },
+    "google-research/timesfm": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 41,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:39:00Z",
+      "forks": 3550,
+      "last_release": "v3.0.0",
+      "last_release_at": "2026-08-28",
+      "open_issues": 254,
+      "size_kb": 4283,
+      "stars": 36003,
+      "updated": "2026-11-13"
     },
     "google/adk-python": {
       "archived": false,
@@ -8302,6 +8498,34 @@
       "stars": 157101,
       "updated": "2026-12-03"
     },
+    "grawnchtoader/dr-triton": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "fetched_at": "2026-12-05T05:39:02Z",
+      "forks": 0,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 229,
+      "stars": 3,
+      "updated": "2026-11-14"
+    },
+    "grawnchtoader/strata": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "fetched_at": "2026-12-05T05:39:05Z",
+      "forks": 3,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 1,
+      "size_kb": 31004,
+      "stars": 5,
+      "updated": "2026-11-14"
+    },
     "gre/gl-react": {
       "archived": false,
       "commit_cadence": "daily",
@@ -8371,6 +8595,34 @@
       "size_kb": 750,
       "stars": 15,
       "updated": "2026-05-22"
+    },
+    "grymmjack/pixelmon": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:39:07Z",
+      "forks": 3,
+      "last_release": "v1.13.0",
+      "last_release_at": "2026-11-02",
+      "open_issues": 0,
+      "size_kb": 32805,
+      "stars": 69,
+      "updated": "2026-11-04"
+    },
+    "guaguastandup/zotero-pdf2zh": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 87,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T05:39:09Z",
+      "forks": 310,
+      "last_release": "v4.1.8",
+      "last_release_at": "2026-10-30",
+      "open_issues": 54,
+      "size_kb": 144920,
+      "stars": 8726,
+      "updated": "2026-12-03"
     },
     "guillaumeblanc/ozz-animation": {
       "archived": false,
