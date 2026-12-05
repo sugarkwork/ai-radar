@@ -4886,6 +4886,20 @@
       "stars": 12587,
       "updated": "2026-12-02"
     },
+    "deepentropy/tvscreener": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "fetched_at": "2026-12-05T04:38:07Z",
+      "forks": 0,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 7,
+      "stars": 0,
+      "updated": "2026-12-02"
+    },
     "deeplethe/sandstorm": {
       "archived": false,
       "commit_cadence": "daily",
@@ -4927,6 +4941,20 @@
       "size_kb": 37,
       "stars": 25141,
       "updated": "2026-11-03"
+    },
+    "depthanything/depth-anything-v2": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T04:38:09Z",
+      "forks": 957,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 245,
+      "size_kb": 46233,
+      "stars": 9271,
+      "updated": "2026-03-24"
     },
     "designfuchen/word-atlas": {
       "archived": false,
@@ -4984,6 +5012,20 @@
       "stars": 863,
       "updated": "2026-12-02"
     },
+    "dgreenheck/webgpu-claude-skill": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T04:38:11Z",
+      "forks": 126,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 6,
+      "size_kb": 87,
+      "stars": 1311,
+      "updated": "2026-04-10"
+    },
     "dgtlmoon/changedetection.io": {
       "archived": false,
       "commit_cadence": "daily",
@@ -5025,6 +5067,20 @@
       "size_kb": 97487,
       "stars": 10077,
       "updated": "2026-12-03"
+    },
+    "dicklesworthstone/claude_code_agent_farm": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "fetched_at": "2026-12-05T04:38:14Z",
+      "forks": 107,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 1044,
+      "stars": 924,
+      "updated": "2026-09-21"
     },
     "diego3g/craft": {
       "archived": false,
@@ -5110,6 +5166,20 @@
       "stars": 30,
       "updated": "2026-04-17"
     },
+    "dip/cmdk": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T04:38:17Z",
+      "forks": 401,
+      "last_release": "v1.1.1",
+      "last_release_at": "2025-03-14",
+      "open_issues": 89,
+      "size_kb": 798,
+      "stars": 13310,
+      "updated": "2025-10-29"
+    },
     "diygod/pinky": {
       "archived": false,
       "commit_cadence": "daily",
@@ -5124,6 +5194,20 @@
       "stars": 3028,
       "updated": "2026-12-04"
     },
+    "djibrilm/magicvoiceai": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 7,
+      "commits_90d": 21,
+      "fetched_at": "2026-12-05T04:38:19Z",
+      "forks": 5,
+      "last_release": "1.1.0",
+      "last_release_at": "2026-11-17",
+      "open_issues": 0,
+      "size_kb": 38387,
+      "stars": 39,
+      "updated": "2026-11-17"
+    },
     "dmnsgn/canvas-record": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -5137,6 +5221,20 @@
       "size_kb": 27752,
       "stars": 438,
       "updated": "2026-11-13"
+    },
+    "dmunozv04/isponsorblocktv": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 17,
+      "commits_90d": 17,
+      "fetched_at": "2026-12-05T04:38:21Z",
+      "forks": 346,
+      "last_release": "v2.11.0",
+      "last_release_at": "2026-08-21",
+      "open_issues": 83,
+      "size_kb": 666,
+      "stars": 7400,
+      "updated": "2026-11-27"
     },
     "dnotitia/dna-factory": {
       "archived": false,
@@ -5362,6 +5460,20 @@
       "stars": 2596,
       "updated": "2026-03-06"
     },
+    "drawthingsai/local-code-community": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T04:38:23Z",
+      "forks": 13,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 4,
+      "size_kb": 213739,
+      "stars": 185,
+      "updated": "2026-12-05"
+    },
     "dreammis/social-auto-upload": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -5502,6 +5614,34 @@
       "stars": 1018,
       "updated": "2026-12-03"
     },
+    "duyunzhoudyz/dyz-med-paper-skills": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 4,
+      "commits_90d": 11,
+      "fetched_at": "2026-12-05T04:38:26Z",
+      "forks": 5,
+      "last_release": "v0.2.0-beta.1",
+      "last_release_at": "2026-11-22",
+      "open_issues": 1,
+      "size_kb": 5079,
+      "stars": 504,
+      "updated": "2026-11-22"
+    },
+    "dzhng/deep-research": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T04:38:29Z",
+      "forks": 2008,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 92,
+      "size_kb": 74,
+      "stars": 19962,
+      "updated": "2026-04-11"
+    },
     "dzhng/jevgrep": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -5572,6 +5712,20 @@
       "stars": 965,
       "updated": "2026-09-01"
     },
+    "ebony-vinyl/eac-desktop": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 35,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T04:38:31Z",
+      "forks": 104,
+      "last_release": "launcher-v0.1.0",
+      "last_release_at": "2026-10-25",
+      "open_issues": 14,
+      "size_kb": 309428,
+      "stars": 3977,
+      "updated": "2026-11-28"
+    },
     "ebookfoundation/free-programming-books": {
       "archived": false,
       "commit_cadence": "daily",
@@ -5613,6 +5767,20 @@
       "size_kb": 68,
       "stars": 1493,
       "updated": "2026-10-14"
+    },
+    "edgesentry/ontographia": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 27,
+      "commits_90d": 92,
+      "fetched_at": "2026-12-05T04:38:34Z",
+      "forks": 4,
+      "last_release": "v0.1.12",
+      "last_release_at": "2026-12-04",
+      "open_issues": 19,
+      "size_kb": 2571,
+      "stars": 60,
+      "updated": "2026-12-04"
     },
     "edisonmbli/refactoring-ui-skill": {
       "archived": false,
@@ -5683,6 +5851,20 @@
       "size_kb": 221217,
       "stars": 2346,
       "updated": "2026-10-30"
+    },
+    "egalitarianmonkey/hometube": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 16,
+      "commits_90d": 54,
+      "fetched_at": "2026-12-05T04:38:37Z",
+      "forks": 103,
+      "last_release": "v2.14.0",
+      "last_release_at": "2026-12-04",
+      "open_issues": 4,
+      "size_kb": 81004,
+      "stars": 1578,
+      "updated": "2026-12-04"
     },
     "egonex-ai/understand-anything": {
       "archived": false,
@@ -5810,6 +5992,20 @@
       "stars": 29,
       "updated": "2026-11-15"
     },
+    "eloialonso/diamond": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T04:38:40Z",
+      "forks": 171,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 12,
+      "size_kb": 48,
+      "stars": 2138,
+      "updated": "2024-12-06"
+    },
     "elvarofficial/teardown": {
       "archived": false,
       "commit_cadence": "stale",
@@ -5852,6 +6048,20 @@
       "stars": 62709,
       "updated": "2026-12-02"
     },
+    "emilkowalski/sonner": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T04:38:42Z",
+      "forks": 501,
+      "last_release": "v2.0.8",
+      "last_release_at": "2026-08-09",
+      "open_issues": 96,
+      "size_kb": 1389,
+      "stars": 13440,
+      "updated": "2026-08-10"
+    },
     "emily2040/seedance-2.0": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -5865,6 +6075,20 @@
       "size_kb": 33342,
       "stars": 8493,
       "updated": "2026-10-03"
+    },
+    "emollick/ai-portals": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "fetched_at": "2026-12-05T04:38:44Z",
+      "forks": 55,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 3,
+      "size_kb": 52736,
+      "stars": 212,
+      "updated": "2026-11-10"
     },
     "emprcl/signls": {
       "archived": false,
@@ -5922,6 +6146,20 @@
       "stars": 7,
       "updated": "2026-09-21"
     },
+    "epicgames/blendertools": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T04:38:46Z",
+      "forks": 194,
+      "last_release": "20231109043947",
+      "last_release_at": "2023-11-09",
+      "open_issues": 98,
+      "size_kb": 78543,
+      "stars": 3439,
+      "updated": "2026-09-09"
+    },
     "ercelcan/comfyui-h3anim": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -5935,6 +6173,20 @@
       "size_kb": 60910,
       "stars": 119,
       "updated": "2026-11-29"
+    },
+    "ernestoborio/fatpixel": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 33,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T04:38:48Z",
+      "forks": 0,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 2273,
+      "stars": 2,
+      "updated": "2026-11-27"
     },
     "erodozer/open-vt": {
       "archived": false,
@@ -6019,6 +6271,20 @@
       "size_kb": 34553,
       "stars": 5562,
       "updated": "2026-12-04"
+    },
+    "eukosh/youtube-kit": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 3,
+      "commits_90d": 46,
+      "fetched_at": "2026-12-05T04:38:52Z",
+      "forks": 0,
+      "last_release": "v0.8.0",
+      "last_release_at": "2026-11-22",
+      "open_issues": 2,
+      "size_kb": 3296,
+      "stars": 10,
+      "updated": "2026-12-01"
     },
     "evan-kolberg/prediction-market-backtesting": {
       "archived": false,
