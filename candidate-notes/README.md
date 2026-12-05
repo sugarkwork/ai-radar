@@ -252,6 +252,9 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: TigerTide1024 の投稿](https://x.com/TigerTide1024/status/2119958389715616048)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: SulkaMike の投稿](https://x.com/SulkaMike/status/2129197693092188192)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Sukiea1008 の投稿](https://x.com/Sukiea1008/status/2120701111229124733)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Shoumya23 の投稿](https://x.com/Shoumya23/status/2128781372731146712)
@@ -279,6 +282,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2128777549794914440)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: MissMutantApe の投稿](https://x.com/MissMutantApe/status/2119965849532727369)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2120722501852426400)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Oomni/mithi-v1-flash>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Oomni/mithi-v1-flash>。
