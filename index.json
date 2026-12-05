@@ -1,5 +1,5 @@
 {
-  "count": 2502,
+  "count": 2503,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18655,6 +18655,24 @@
       ],
       "fetched_at": "2026-12-04T11:20:16.783595+00:00",
       "path": "articles/2026-11-13-author-36b8036f.md"
+    },
+    {
+      "name": "好用的 Skill 怎么写？从 Matt Pocock 的热门案例，写出自己的工作方法",
+      "genre": "article",
+      "url": "https://x.com/i/article/2120715376086396928",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の比較や試行結果は著者の報告であり、独立した再現確認ではない。著者自身も、少数回の比較では長期的な安定向上を示さないと記している。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/Eileeness160708/status/2120729388140695705"
+      ],
+      "fetched_at": "2026-12-05T10:36:04.072627+00:00",
+      "path": "articles/2026-11-12-author-skill-matt-pocock.md"
     },
     {
       "name": "姿勢推定を用いたバスケットボールにおけるショット期待値モデルの改善",
