@@ -1,5 +1,5 @@
 {
-  "count": 2535,
+  "count": 2537,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -56755,6 +56755,37 @@
       "summary": "Chromeのタブを最大2160p、60〜120fpsでAV1形式のMP4に録画できるとREADMEは説明しています。タブ音声も録音できます。CLIのほか、Playwright Page、Puppeteer Page、CDP sessionを受け取るAPIと、Playwright test fixtureが記載されてい"
     },
     {
+      "name": "PerkRadar",
+      "genre": "other",
+      "url": "https://github.com/luobinger/PerkRadar",
+      "repo": "luobinger/PerkRadar",
+      "license": "MIT",
+      "language": "TypeScript",
+      "created": "2026-11-08",
+      "updated": "2026-12-05",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると取得元は固定の7件で、分類はタイトル規則による推定です。掲載項目の特典の実在性、期限、受取資格は検証されず、Epic以外の活動期限もアプリでは確認できません。原文および公式の活動案内で確認してください。",
+      "stars": 558,
+      "forks": 128,
+      "open_issues": 0,
+      "size_kb": 15708,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/awe0_io/status/2120782725925966203"
+      ],
+      "fetched_at": "2026-12-05T23:21:35.208452+00:00",
+      "path": "entries/other/luobinger-perkradar.md",
+      "summary": "固定された公開ソースから特典情報を取得し、タイトル・原文リンク・短い要約をSQLiteに保存してウェブ看板に表示します。タイトル検索、ソース・分類による絞り込み、並べ替え、保存、受取済みの印付けができます。外部通知はアプリ自体では送信しません。"
+    },
+    {
       "repo": "amirmushichge/pixel-plays",
       "name": "Pixel Plays",
       "genre": "other",
@@ -70621,6 +70652,37 @@
       "fetched_at": "2026-11-24T00:30:01.683878+00:00",
       "path": "entries/video-gen/tencent-hunyuan-hy-worldplay.md",
       "summary": "画像またはテキストで表した世界を入力し、ユーザーの操作に応じた動画フレームを逐次生成する世界モデル。READMEは、各生成チャンクを16フレームとし、過去チャンクから文脈メモリを再構成して長期的な時間・幾何的一貫性を保つ設計と説明している。"
+    },
+    {
+      "name": "explainroo",
+      "genre": "video-gen",
+      "url": "https://github.com/vincentsch/explainroo",
+      "repo": "vincentsch/explainroo",
+      "license": "MIT",
+      "stars": 1590,
+      "language": "JavaScript",
+      "created": "2026-09-25",
+      "updated": "2026-11-30",
+      "forks": 170,
+      "open_issues": 11,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 10087,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/naka_1717/status/2120782156029178250"
+      ],
+      "fetched_at": "2026-12-05T23:20:40.493083+00:00",
+      "path": "entries/video-gen/vincentsch-explainroo.md",
+      "summary": "公式READMEによると、explainrooはAIエージェント向けの解説動画ツール。エージェントがscript.mdにナレーション原稿、scenes.jsに描画内容を書くと、音声・タイミング・描画を組み合わせたMP4を生成する。READMEは、字幕ファイル、YouTubeチャプター、カバー画像の出力、レイアウトや音声"
     },
     {
       "repo": "showheyohtaki/motion-prompt",
