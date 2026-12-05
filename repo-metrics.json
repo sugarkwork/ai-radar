@@ -8680,6 +8680,20 @@
       "stars": 1121,
       "updated": "2026-12-03"
     },
+    "hacksider/deep-live-cam": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 2,
+      "commits_90d": 23,
+      "fetched_at": "2026-12-05T06:08:33Z",
+      "forks": 14535,
+      "last_release": "2.8",
+      "last_release_at": "2026-10-22",
+      "open_issues": 57,
+      "size_kb": 156325,
+      "stars": 99295,
+      "updated": "2026-12-04"
+    },
     "hahnec/color-matcher": {
       "archived": false,
       "commit_cadence": "stale",
@@ -8721,6 +8735,34 @@
       "size_kb": 14826,
       "stars": 1562,
       "updated": "2026-08-12"
+    },
+    "hajimehoshi/ebiten": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 87,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T06:08:35Z",
+      "forks": 814,
+      "last_release": "v2.10.6",
+      "last_release_at": "2026-11-07",
+      "open_issues": 294,
+      "size_kb": 116288,
+      "stars": 13686,
+      "updated": "2026-12-03"
+    },
+    "hamsanders/soundbox": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T06:08:38Z",
+      "forks": 26,
+      "last_release": "v0.7.3",
+      "last_release_at": "2026-12-01",
+      "open_issues": 21,
+      "size_kb": 592995,
+      "stars": 294,
+      "updated": "2026-12-04"
     },
     "handsomestwei/patent-disclosure-skill": {
       "archived": false,
@@ -8792,6 +8834,20 @@
       "stars": 4871,
       "updated": "2026-12-03"
     },
+    "happycola233/tchmaterial-parser": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 3,
+      "commits_90d": 14,
+      "fetched_at": "2026-12-05T06:08:41Z",
+      "forks": 1029,
+      "last_release": "v4.4",
+      "last_release_at": "2026-10-07",
+      "open_issues": 9,
+      "size_kb": 30120,
+      "stars": 8051,
+      "updated": "2026-11-28"
+    },
     "happyhut1708/majelis-ai": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -8834,6 +8890,20 @@
       "stars": 10425,
       "updated": "2026-12-04"
     },
+    "harnessrouter/harnessrouter": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T06:08:44Z",
+      "forks": 518,
+      "last_release": "v0.43.18",
+      "last_release_at": "2026-12-04",
+      "open_issues": 34,
+      "size_kb": 62746,
+      "stars": 4641,
+      "updated": "2026-12-05"
+    },
     "harry0703/moneyprinterturbo": {
       "archived": false,
       "commit_cadence": "daily",
@@ -8847,6 +8917,20 @@
       "size_kb": 542468,
       "stars": 147565,
       "updated": "2026-12-03"
+    },
+    "harvard-edge/cs249r_book": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T06:08:47Z",
+      "forks": 3742,
+      "last_release": "slides-latest",
+      "last_release_at": "2026-05-11",
+      "open_issues": 5,
+      "size_kb": 5481714,
+      "stars": 30392,
+      "updated": "2026-12-05"
     },
     "hasaneyldrm/exercises-dataset": {
       "archived": false,
@@ -8876,6 +8960,20 @@
       "stars": 2242,
       "updated": "2026-11-23"
     },
+    "hazyresearch/ncm": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 18,
+      "commits_90d": 26,
+      "fetched_at": "2026-12-05T06:08:51Z",
+      "forks": 302,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 19,
+      "size_kb": 753,
+      "stars": 2128,
+      "updated": "2026-11-29"
+    },
     "hbai-ltd/toonflow-app": {
       "archived": false,
       "commit_cadence": "daily",
@@ -8889,6 +8987,20 @@
       "size_kb": 328140,
       "stars": 23687,
       "updated": "2026-11-27"
+    },
+    "headroomlabs-ai/headroom": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T06:08:53Z",
+      "forks": 6432,
+      "last_release": "v0.45.0",
+      "last_release_at": "2026-11-22",
+      "open_issues": 376,
+      "size_kb": 112241,
+      "stars": 81515,
+      "updated": "2026-12-05"
     },
     "heartleo/zlib": {
       "archived": false,
@@ -8946,6 +9058,20 @@
       "stars": 59383,
       "updated": "2026-12-05"
     },
+    "heterodoxin/abliteratedoutthebox": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 2,
+      "commits_90d": 6,
+      "fetched_at": "2026-12-05T06:08:58Z",
+      "forks": 23,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 65645,
+      "stars": 242,
+      "updated": "2026-11-22"
+    },
     "hexgrad/kokoro": {
       "archived": false,
       "commit_cadence": "stale",
@@ -9001,6 +9127,76 @@
       "size_kb": 569686,
       "stars": 95859,
       "updated": "2026-12-05"
+    },
+    "heyitsnoah/claudesidian": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T06:09:00Z",
+      "forks": 195,
+      "last_release": "v0.15.1",
+      "last_release_at": "2026-04-11",
+      "open_issues": 11,
+      "size_kb": 438,
+      "stars": 2618,
+      "updated": "2026-04-11"
+    },
+    "hhpetra/pixeldraw": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 7,
+      "commits_90d": 39,
+      "fetched_at": "2026-12-05T06:09:02Z",
+      "forks": 5,
+      "last_release": "v0.2.2",
+      "last_release_at": "2026-10-27",
+      "open_issues": 11,
+      "size_kb": 986,
+      "stars": 16,
+      "updated": "2026-12-05"
+    },
+    "hi-godot/godot-ai": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 65,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T06:09:05Z",
+      "forks": 208,
+      "last_release": "v4.5.0",
+      "last_release_at": "2026-12-04",
+      "open_issues": 9,
+      "size_kb": 37834,
+      "stars": 3904,
+      "updated": "2026-12-04"
+    },
+    "hieunc229/mailflare": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T06:09:07Z",
+      "forks": 1579,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 106,
+      "size_kb": 81297,
+      "stars": 8698,
+      "updated": "2026-12-03"
+    },
+    "hikkian/shura": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 4,
+      "commits_90d": 66,
+      "fetched_at": "2026-12-05T06:09:10Z",
+      "forks": 0,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 16920,
+      "stars": 5,
+      "updated": "2026-11-24"
     },
     "hinln/artex": {
       "archived": false,
@@ -9072,6 +9268,20 @@
       "stars": 25413,
       "updated": "2026-12-03"
     },
+    "hkuds/vibe-trading": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T06:09:13Z",
+      "forks": 6445,
+      "last_release": "v0.1.20",
+      "last_release_at": "2026-12-02",
+      "open_issues": 51,
+      "size_kb": 106274,
+      "stars": 39645,
+      "updated": "2026-12-05"
+    },
     "home-assistant/core": {
       "archived": false,
       "commit_cadence": "daily",
@@ -9084,6 +9294,20 @@
       "open_issues": 3897,
       "size_kb": 961713,
       "stars": 92710,
+      "updated": "2026-12-05"
+    },
+    "homeassistant-ai/ha-mcp": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T06:09:16Z",
+      "forks": 492,
+      "last_release": "v9.4.0",
+      "last_release_at": "2026-12-03",
+      "open_issues": 9,
+      "size_kb": 73993,
+      "stars": 8276,
       "updated": "2026-12-05"
     },
     "hoochanlon/fq-book": {
