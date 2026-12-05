@@ -48,6 +48,11 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120754714358796673)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2120762606998680009)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120761848966643986)
+  - GitHub APIで元のリポジトリを確認できませんでした。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120755850612764867)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120745695770739193)
@@ -58,6 +63,14 @@
 - [X: EianLu の投稿](https://x.com/EianLu/status/2120739487554957633)
   - 元画像を確認できず、画像内の内容は未検証です。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2120761551259058352)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120766046152073533)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120766044461760892)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120766042708529551)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 ## 2026-12-05（日本時間）
 
 - [X: ymt3d の投稿](https://x.com/ymt3d/status/2120720261389639940)
