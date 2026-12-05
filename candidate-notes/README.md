@@ -189,6 +189,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Sukiea1008 の投稿](https://x.com/Sukiea1008/status/2120701111229124733)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120716967204003897)
+  - 公開に必須の根拠がそろっていません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120709416118817080)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120701865818223086)
