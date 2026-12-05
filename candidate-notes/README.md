@@ -117,6 +117,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: realpython の投稿](https://x.com/realpython/status/2119958480236798316)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2128959779603398739)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/local-inference-lab/hyperflare-offload-predictors>。
 - [X: ppmmzzcn の投稿](https://x.com/ppmmzzcn/status/2119960294919397650)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: meow2149 の投稿](https://x.com/meow2149/status/2128668244651487317)
@@ -127,6 +129,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: laopai1990 の投稿](https://x.com/laopai1990/status/2120703986215047525)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: jasontitus の投稿](https://x.com/jasontitus/status/2129020596189274305)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: iamericpereira の投稿](https://x.com/iamericpereira/status/2119959944191451210)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: h_okumura の投稿](https://x.com/h_okumura/status/2120705863728185741)
@@ -212,6 +216,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2120682994029727756)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: LawrenceW_Zen の投稿](https://x.com/LawrenceW_Zen/status/2128916926936256717)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: EKBaeAI の投稿](https://x.com/EKBaeAI/status/2120668849813196946)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2120674100846932209)
