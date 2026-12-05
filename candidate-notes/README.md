@@ -124,6 +124,8 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120665585159909614)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: tamasaburou0 の投稿](https://x.com/tamasaburou0/status/2129191992576053512)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: swordBluesy の投稿](https://x.com/swordBluesy/status/2129001760995840357)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: swarms_corp の投稿](https://x.com/swarms_corp/status/2119961450110480703)
@@ -132,6 +134,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: shimis_88 の投稿](https://x.com/shimis_88/status/2120698628901908636)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2120738677857149209)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2120668479351325040)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sanbuphy の投稿](https://x.com/sanbuphy/status/2128612723478946241)
@@ -168,6 +173,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: laopai1990 の投稿](https://x.com/laopai1990/status/2120703986215047525)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: kintonedevjp の投稿](https://x.com/kintonedevjp/status/2119965930742780288)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: jasontitus の投稿](https://x.com/jasontitus/status/2129020596189274305)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: iamericpereira の投稿](https://x.com/iamericpereira/status/2119959944191451210)
@@ -329,6 +336,12 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: ARTJUNKIEinc の投稿](https://x.com/ARTJUNKIEinc/status/2128822512725397816)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120738621867356171)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120738620130894251)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120738616301572372)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120711184467010034)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120711182831309022)
