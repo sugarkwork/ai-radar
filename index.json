@@ -1,5 +1,5 @@
 {
-  "count": 2480,
+  "count": 2482,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -29273,6 +29273,37 @@
       "summary": "生成AIシステムのセキュリティ・安全性上の弱点を見つけるための評価を支援する。CLIから再現可能な評価を実行するScanner、ブラウザーで結果を確認できるCoPyRIT GUI、独自のレッドチームワークフローを組み立てて拡張するPython frameworkを備える。OpenAI、Anthropic、Azure O"
     },
     {
+      "name": "Awesome-Jailbreak-on-LLMs",
+      "genre": "eval",
+      "url": "https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs",
+      "repo": "yueliu1999/Awesome-Jailbreak-on-LLMs",
+      "license": "MIT",
+      "stars": 2065,
+      "language": "unknown",
+      "created": "2024-06-27",
+      "updated": "2026-11-08",
+      "forks": 253,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 23,
+      "size_kb": 297,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは論文・コード・データセット等を一覧化すると説明しているが、各掲載物の再現性や有効性は個別に確認されていない。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/mingzi206/status/2120707228126924993"
+      ],
+      "fetched_at": "2026-12-05T03:17:37.319795+00:00",
+      "path": "entries/eval/yueliu1999-awesome-jailbreak-on-llms.md",
+      "summary": "LLMのjailbreak攻撃について、論文・コード・データセット・評価・分析をまとめて参照できる。READMEはLRM、ブラックボックス、ホワイトボックス、マルチターン、RAGベース、マルチモーダルの攻撃と、学習ベース／戦略ベースの防御、Guard Model、Moderation API、評価・分析の項目を掲載して"
+    },
+    {
       "name": "Logs: LLMs can understand and write neural network weights",
       "genre": "eval",
       "url": "https://github.com/RikiyaT/lm_understand-logs",
@@ -55309,6 +55340,37 @@
       "fetched_at": "2026-11-27T05:26:20.091570+00:00",
       "path": "entries/other/johnmarktaylor91-torchlens.md",
       "summary": "PyTorchモデルに tl.trace を適用し、実行された演算とその結果を記録します。トレースから演算やモジュールを参照し、活性や勾配の選択・抽出、計算グラフの可視化、活性の編集と編集後の下流への影響の調査ができます。READMEには tl.validate による各ステップの再実行結果の検証も説明されています。"
+    },
+    {
+      "name": "monitor",
+      "genre": "other",
+      "url": "https://github.com/monitor-probe/monitor",
+      "repo": "monitor-probe/monitor",
+      "license": "MIT",
+      "stars": 714,
+      "language": "Rust",
+      "created": "2026-08-27",
+      "updated": "2026-11-30",
+      "forks": 87,
+      "open_issues": 2,
+      "commits_30d": 68,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 947,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるメモリ使用量、agentがポートを待ち受けないこと・指令を実行しないこと、公開ページでIPやホスト名を出力しないこと、ファイルを書き込まないことは、添付READMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120707905834057946"
+      ],
+      "fetched_at": "2026-12-05T03:17:53.046639+00:00",
+      "path": "entries/other/monitor-probe-monitor.md",
+      "summary": "READMEでは、秒単位のリアルタイム監視、Telegramまたは任意のWebhookへの通知（ノード切断、通信量、期限、ログイン）を案内している。公開ページのテーマを変更できるテーマサイトも案内されている。投稿にあるメモリ使用量やagentの安全性に関する記述は、添付READMEでは確認できない。"
     },
     {
       "name": "MOSS-Audio",
