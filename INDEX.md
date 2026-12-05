@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2518 件 — リポジトリ 1853, リンク集 146, 記事 450, モデル 55, プロンプト 14 / ⚑ 要確認 2123 件
+収録 2519 件 — リポジトリ 1854, リンク集 146, 記事 450, モデル 55, プロンプト 14 / ⚑ 要確認 2124 件
 
-## リポジトリ（1853）
+## リポジトリ（1854）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1484,7 +1484,7 @@
 | [octoling](entries/model-serving/mikan-919-octoling.md) ⚑ | 3 | 0 | 毎日 | 55 | 2026-11-24 | 2026-11-25 | 2026-12-05 | MIT |
 | [NInfer](entries/model-serving/andrewleech-ninfer-v100.md) ⚑ | 1 | 0 | 月次 | 1 | 2026-11-08 | 2026-11-23 | 2026-12-05 | Apache-2.0 |
 
-### 金融・クオンツ（71）
+### 金融・クオンツ（72）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1497,6 +1497,7 @@
 | [Kronos](entries/finance-quant/shiyu-coder-kronos.md) | 48,118 | 7,973 | 停滞 | 0 | 2026-04-13 | 2026-11-23 | 2026-12-05 | MIT |
 | [VeighNa（vn.py）](entries/finance-quant/vnpy-vnpy.md) ⚑ | 46,473 | 12,617 | 月次 | 0 | 2026-11-11 | 2026-11-23 | 2026-12-05 | MIT |
 | [CCXT](entries/finance-quant/ccxt-ccxt.md) | 44,974 | 8,996 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-05 | MIT |
+| [Claude for Financial Services](entries/finance-quant/anthropics-financial-services.md) ⚑ | 41,691 | 5,819 | 月次 | 2 | 2026-11-30 | 2026-12-05 | 2026-12-05 | Apache-2.0 |
 | [Vibe-Trading](entries/finance-quant/hkuds-vibe-trading.md) ⚑ | 38,725 | 6,312 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-05 | MIT |
 | [Fincept Terminal](entries/finance-quant/fincept-corporation-finceptterminal.md) ⚑ | 34,114 | 4,891 | 毎日 | 26 | 2026-11-19 | 2026-11-23 | 2026-12-05 | AGPL-3.0 |
 | [NautilusTrader](entries/finance-quant/nautechsystems-nautilus_trader.md) ⚑ | 31,755 | 4,337 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-05 | LGPL-3.0 |
@@ -3934,6 +3935,7 @@
 - [AI Hedge Fund](entries/finance-quant/virattt-ai-hedge-fund.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [Qlib](entries/finance-quant/microsoft-qlib.md) — unverified / READMEには未リリースのartifact loading変更が記載されている。保存済みモデルやデータセットの再読込などに影響し、信頼済みartifactの設定や移行要件がある。変更はタグ付きリリースに含まれるまで未リリースとされているため、利用するソースまたはリリースに対応した移行ガイドを確認すること。
 - [VeighNa（vn.py）](entries/finance-quant/vnpy-vnpy.md) — unverified / README 介绍 VeighNa Fusion 时提及需通过合作期货公司申请开通权限；具体可用服务、费用及接入条件未在所给资料中核实。
+- [Claude for Financial Services](entries/finance-quant/anthropics-financial-services.md) — unverified / 投稿にあるsector-overviewの6段階手順、gh skillによるCodexへのインストール方法、およびその対応条件は、添付READMEでは確認できない。投稿記載の手順・互換性・効果は未確認。README記載のClaude向け機能と区別して参照すること。
 - [Vibe-Trading](entries/finance-quant/hkuds-vibe-trading.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [Fincept Terminal](entries/finance-quant/fincept-corporation-finceptterminal.md) — unverified / AI機能の具体的な対応範囲、自然言語の対応状況、データ接続や利用条件は、提示されたREADMEの範囲では確認できない。Enterprise版およびQuantceptの料金記載はREADME上の提供者説明。
 - [NautilusTrader](entries/finance-quant/nautechsystems-nautilus_trader.md) — unverified / ライブ取引では、会場・通信・タイミング・永続化・外部操作・照合の挙動をシミュレーションで再現できない場合があるとREADMEに記載。

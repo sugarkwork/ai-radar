@@ -1,5 +1,5 @@
 {
-  "count": 2518,
+  "count": 2519,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30428,6 +30428,37 @@
       "type": "repo",
       "path": "entries/finance-quant/ccxt-ccxt.md",
       "summary": "100以上の暗号資産取引所と予測市場（Polymarket / Kalshi / Hyperliquid / Limitless / Myriad）を、1つの統一 API で扱うライブラリ。"
+    },
+    {
+      "name": "Claude for Financial Services",
+      "genre": "finance-quant",
+      "url": "https://github.com/anthropics/financial-services",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるsector-overviewの6段階手順、gh skillによるCodexへのインストール方法、およびその対応条件は、添付READMEでは確認できない。投稿記載の手順・互換性・効果は未確認。README記載のClaude向け機能と区別して参照すること。",
+      "repo": "anthropics/financial-services",
+      "stars": 41691,
+      "forks": 5819,
+      "open_issues": 237,
+      "size_kb": 936,
+      "language": "Python",
+      "created": "2026-02-23",
+      "updated": "2026-11-30",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 2,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/huangcheng943/status/2119966076469719054"
+      ],
+      "fetched_at": "2026-12-05T16:18:52.118198+00:00",
+      "path": "entries/finance-quant/anthropics-financial-services.md",
+      "summary": "金融サービス業務向けの参照エージェント、スキル、データコネクターを提供する。READMEでは投資銀行業務、株式調査、プライベートエクイティ、ウェルスマネジメントなどのワークフローを挙げている。提供経路はClaude CoworkプラグインとClaude Managed Agents API。"
     },
     {
       "name": "Vibe-Trading",
