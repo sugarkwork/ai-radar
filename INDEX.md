@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2492 件 — リポジトリ 1835, リンク集 146, 記事 442, モデル 55, プロンプト 14 / ⚑ 要確認 2098 件
+収録 2493 件 — リポジトリ 1836, リンク集 146, 記事 442, モデル 55, プロンプト 14 / ⚑ 要確認 2099 件
 
-## リポジトリ（1835）
+## リポジトリ（1836）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1892,12 +1892,13 @@
 | [idlerunner00/procedural-pixel-creatures](entries/link-asset/idlerunner00-procedural-pixel-creatures.md) ⚑ | 277 | 35 | 月次 | 0 | 2026-10-05 | 2026-11-23 | 2026-12-05 | MIT |
 | [AI Security Training: Hands-On Labs, Tools and Courses for LLM and Agent Security](entries/link-asset/pwnedlabs-ai-security-labs.md) ⚑ | 117 | 22 | 月次 | 0 | 2026-10-30 | 2026-12-01 | 2026-12-05 | CC-BY-4.0 |
 
-### リンク（作例・インスピレーション）（8）
+### リンク（作例・インスピレーション）（9）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
 | [Awesome](entries/link-inspiration/sindresorhus-awesome.md) ⚑ | 541,897 | 38,645 | 停滞 | 0 | 2026-09-02 | 2026-11-24 | 2026-12-05 | CC0-1.0 |
 | [Awesome Claude Code](entries/link-inspiration/hesreallyhim-awesome-claude-code.md) ⚑ | 58,675 | 5,005 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-05 | unknown |
+| [500+ AI Agent Projects & Use Cases](entries/link-inspiration/ashishpatel26-500-ai-agents-projects.md) ⚑ | 41,017 | 7,332 | 月次 | 2 | 2026-11-24 | 2026-12-05 | 2026-12-05 | MIT |
 | [Awesome DeepSeek Harness (DSH) Plugin](entries/link-inspiration/awesome-dsh-plugin-awesome-dsh-plugin.md) ⚑ | 25,503 | 9,533 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-05 | CC0-1.0 |
 | [Chronicles of the Realm · 江山时序](entries/link-inspiration/deanchensj-jiangshan-map.md) ⚑ | 9,673 | 1,200 | 毎日 | 100+ | 2026-11-30 | 2026-11-30 | 2026-12-05 | GPL-3.0 |
 | [AI副業赚钱资讯合集](entries/link-inspiration/xiaomingx-ai-money-maker-handbook.md) ⚑ | 7,712 | 719 | 毎日 | 30 | 2026-11-24 | 2026-11-24 | 2026-12-05 | Apache-2.0 |
@@ -4042,6 +4043,7 @@
 - [背景ガチャ（九龍城砦セット＋パース補助線）](links/link-asset/tools.oyasumi-gamedev.com-haikeigacha.md) — unverified / AIツールではなく、家具900以上をプログラムで組み合わせる手続き型の背景ジェネレータ（公式の仕組み解説に明記）。開発時のAI利用はClaude Codeのみ。部屋150種類以上に住宅・学校・洋館・中世の城・教会・九龍城砦のセットを追加。パース補助線は書き出しの『下絵（なぞる用）』でアイレベル線・パース補助線・消失点を別レイヤーに分離し、PSDはパースフォルダ内の各レイヤー、SVGは別ファイル、vp.txtに座標を出力する。ブラウザ完結・外部送信なし。β版で、版が上がると同seedでも部屋の作りが変わり得る。書き出し品質・PSDレイヤー構成は未確認（ブラウザツールのため実行検証は未実施）。
 - [Awesome](entries/link-inspiration/sindresorhus-awesome.md) — unverified / 提供されたREADME本文は途中で切れているため、全掲載分野は確認できていない。
 - [Awesome Claude Code](entries/link-inspiration/hesreallyhim-awesome-claude-code.md) — unverified / ライセンスはGitHub API上でunknown。利用・再配布条件は確認できていない。 GitHub APIでライセンスを確認できていません。
+- [500+ AI Agent Projects & Use Cases](entries/link-inspiration/ashishpatel26-500-ai-agents-projects.md) — unverified / README記載の手順や「working implementations」などの説明は、実機での動作・再現性を独立確認していません。
 - [Awesome DeepSeek Harness (DSH) Plugin](entries/link-inspiration/awesome-dsh-plugin-awesome-dsh-plugin.md) — unverified / 掲載はセキュリティ審査を意味しません。READMEは、導入した第三者プラグインが利用者権限で動作し、ファイル・認証情報・ネットワークにアクセスしうると明記しています。
 - [Chronicles of the Realm · 江山时序](entries/link-inspiration/deanchensj-jiangshan-map.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [AI副業赚钱资讯合集](entries/link-inspiration/xiaomingx-ai-money-maker-handbook.md) — unverified / 「已验证的技术赚钱方案」などの収益化に関する記述はREADME上の説明で、成果や再現性の根拠は確認できない。

@@ -1,5 +1,5 @@
 {
-  "count": 2492,
+  "count": 2493,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -35641,6 +35641,37 @@
       "last_release_at": "",
       "path": "entries/link-inspiration/hesreallyhim-awesome-claude-code.md",
       "summary": "Claude Code向けのskills、agents、status lines、開発者ツール、pluginsなどのリソースを一覧から探せる。READMEは「A hand-picked collection」と説明している。"
+    },
+    {
+      "name": "500+ AI Agent Projects & Use Cases",
+      "genre": "link-inspiration",
+      "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+      "repo": "ashishpatel26/500-AI-Agents-Projects",
+      "license": "MIT",
+      "stars": 41017,
+      "language": "Python",
+      "created": "2024-12-20",
+      "updated": "2026-11-24",
+      "forks": 7332,
+      "open_issues": 40,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1941,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順や「working implementations」などの説明は、実機での動作・再現性を独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/Catnologix/status/2128976481829191715"
+      ],
+      "fetched_at": "2026-12-05T09:34:01.828866+00:00",
+      "path": "entries/link-inspiration/ashishpatel26-500-ai-agents-projects.md",
+      "summary": "公式READMEでは、500件超のAIエージェント事例を、LangGraph、CrewAI、AutoGen、Agnoなどのフレームワーク別や、医療・金融・教育・サイバーセキュリティなどの業界別にまとめたコレクションと説明しています。READMEには個別事例の説明とコードへのリンク、フレームワーク比較表もあります。"
     },
     {
       "name": "Awesome DeepSeek Harness (DSH) Plugin",
