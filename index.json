@@ -1,5 +1,5 @@
 {
-  "count": 2487,
+  "count": 2490,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16495,6 +16495,22 @@
       "path": "articles/2026-10-21-jacob-cooper-railway-railway-api.md"
     },
     {
+      "name": "Raster to Pixel | 画像をピクセルアートに変換！グリッド自動検出や減色＆輪郭補修にも対応した無料＆オープンソースツール！",
+      "genre": "article",
+      "url": "https://3dnchu.com/archives/raster-to-pixel/",
+      "published": "2026-11-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ymt3d/status/2120720261389639940"
+      ],
+      "fetched_at": "2026-12-05T07:40:54.985328+00:00",
+      "path": "articles/2026-11-12-author-raster-to-pixel.md"
+    },
+    {
       "name": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.29513",
@@ -18306,6 +18322,24 @@
       "path": "articles/2026-11-09-author-llm-pc.md"
     },
     {
+      "name": "一个人、零预算，如何完成海外 SaaS 的从 0 到 1 推广？",
+      "genre": "article",
+      "url": "https://x.com/i/article/2120715404674990080",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X記事の本文を直接取得できず、著者本人の投稿を転載する外部ページで内容を確認。手順の有効性や成果は独立検証していない。記事の公開日は著者記事の紹介表示で2026-11-12と確認した。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/momo_peggy/status/2120720368675766715"
+      ],
+      "fetched_at": "2026-12-05T07:41:07.575376+00:00",
+      "path": "articles/2026-11-12-author-saas-0-1.md"
+    },
+    {
       "name": "仕様書インスペクションの Agent 試作と評価の仕組み",
       "genre": "article",
       "url": "https://engineering.dena.com/blog/2026/10/intern-2026-daaq-agent/",
@@ -18979,6 +19013,24 @@
       ],
       "fetched_at": "2026-12-02T10:19:57.417242+00:00",
       "path": "articles/2026-11-10-author-85-3000.md"
+    },
+    {
+      "name": "零度博客：MiniMax H3 の h3-ncnn-vulkan ローカル導入手順",
+      "genre": "article",
+      "url": "https://www.freedidi.com/26223.html",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は約3GBのVRAMで動作する可能性を述べるが、公式READMEの計画値は解像度・フレーム数により異なる。例として640×352・124フレームで2304 MiB、832×480・124フレームで3584 MiB。記事の「3GBで5秒程度」という条件を公式READMEで一律には確認できない。記事に記載された実用・再現性は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/lingdujiemi/status/2128839102015611288"
+      ],
+      "fetched_at": "2026-12-05T07:34:56.099172+00:00",
+      "path": "articles/2026-12-03-author-minimax-h3-h3-ncnn-vulkan.md"
     },
     {
       "name": "電子線照射で単純立方構造の銀ナノ結晶を生成・観察",
