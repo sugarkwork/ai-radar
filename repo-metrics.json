@@ -2800,6 +2800,34 @@
       "stars": 28910,
       "updated": "2026-12-01"
     },
+    "blue-b/whispersubtranslate": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 0,
+      "commits_90d": 9,
+      "fetched_at": "2026-12-05T03:38:29Z",
+      "forks": 68,
+      "last_release": "v2.5.2",
+      "last_release_at": "2026-10-10",
+      "open_issues": 1,
+      "size_kb": 19877,
+      "stars": 873,
+      "updated": "2026-12-04"
+    },
+    "bluemap-minecraft/bluemap": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 21,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:38:31Z",
+      "forks": 258,
+      "last_release": "v5.30",
+      "last_release_at": "2026-12-02",
+      "open_issues": 28,
+      "size_kb": 7878,
+      "stars": 2879,
+      "updated": "2026-12-03"
+    },
     "bmoscon/cryptofeed": {
       "archived": false,
       "commit_cadence": "daily",
@@ -2898,6 +2926,34 @@
       "stars": 5641,
       "updated": "2026-12-04"
     },
+    "bradautomates/second-brain": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T03:38:34Z",
+      "forks": 57,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 31,
+      "stars": 239,
+      "updated": "2026-03-29"
+    },
+    "bradmcnally/bitmap16dx": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 18,
+      "commits_90d": 26,
+      "fetched_at": "2026-12-05T03:38:36Z",
+      "forks": 0,
+      "last_release": "v.0.9.1",
+      "last_release_at": "2026-11-22",
+      "open_issues": 0,
+      "size_kb": 42902,
+      "stars": 39,
+      "updated": "2026-11-23"
+    },
     "brainwires/jevwire": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -2967,6 +3023,20 @@
       "size_kb": 1929,
       "stars": 184,
       "updated": "2026-12-02"
+    },
+    "brewed-ops/talking-explainer": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "fetched_at": "2026-12-05T03:38:38Z",
+      "forks": 21,
+      "last_release": "v1.0.0",
+      "last_release_at": "2026-11-02",
+      "open_issues": 0,
+      "size_kb": 28367,
+      "stars": 85,
+      "updated": "2026-11-02"
     },
     "browser-use/browser-use": {
       "archived": false,
@@ -3066,6 +3136,20 @@
       "stars": 2038,
       "updated": "2026-11-22"
     },
+    "bwhdx/brain-starter": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-05T03:38:40Z",
+      "forks": 1,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 288,
+      "stars": 0,
+      "updated": "2026-10-24"
+    },
     "bytebytegohq/system-design-101": {
       "archived": false,
       "commit_cadence": "stale",
@@ -3093,6 +3177,20 @@
       "size_kb": 4045,
       "stars": 106,
       "updated": "2026-11-11"
+    },
+    "bytedance/deer-flow": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:38:43Z",
+      "forks": 12170,
+      "last_release": "v2.2.0",
+      "last_release_at": "2026-11-04",
+      "open_issues": 992,
+      "size_kb": 118556,
+      "stars": 86137,
+      "updated": "2026-12-05"
     },
     "bytedance/latentsync": {
       "archived": false,
@@ -3192,6 +3290,20 @@
       "stars": 289,
       "updated": "2026-02-23"
     },
+    "call-me-sensei-app/angelo": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 5,
+      "commits_90d": 62,
+      "fetched_at": "2026-12-05T03:38:46Z",
+      "forks": 8,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 1,
+      "size_kb": 1314069,
+      "stars": 118,
+      "updated": "2026-11-25"
+    },
     "camenduru/tostai-sprite-sheet-studio": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -3261,6 +3373,20 @@
       "size_kb": 74293,
       "stars": 2327,
       "updated": "2026-12-04"
+    },
+    "capsoftware/cap": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:38:49Z",
+      "forks": 2495,
+      "last_release": "cap-v0.6.3",
+      "last_release_at": "2026-11-11",
+      "open_issues": 633,
+      "size_kb": 1316136,
+      "stars": 25973,
+      "updated": "2026-12-05"
     },
     "career-ops-hq/career-ops": {
       "archived": false,
@@ -3332,6 +3458,20 @@
       "stars": 52,
       "updated": "2026-12-04"
     },
+    "cataclysmbn/cataclysm-bn": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:38:52Z",
+      "forks": 520,
+      "last_release": "v0.13.0",
+      "last_release_at": "2026-09-25",
+      "open_issues": 999,
+      "size_kb": 7344255,
+      "stars": 1327,
+      "updated": "2026-12-04"
+    },
     "cathrynlavery/diagram-design": {
       "archived": false,
       "commit_cadence": "daily",
@@ -3374,6 +3514,20 @@
       "stars": 8686,
       "updated": "2026-12-04"
     },
+    "ccusage/ccusage": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-05T03:38:55Z",
+      "forks": 960,
+      "last_release": "v20.1.2",
+      "last_release_at": "2026-11-25",
+      "open_issues": 16,
+      "size_kb": 26561,
+      "stars": 19741,
+      "updated": "2026-12-05"
+    },
     "ccxt/ccxt": {
       "archived": false,
       "commit_cadence": "daily",
@@ -3415,6 +3569,20 @@
       "size_kb": 39329,
       "stars": 29322,
       "updated": "2026-12-03"
+    },
+    "chaitanya-y/typesafe-jev-workflows": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "fetched_at": "2026-12-05T03:38:57Z",
+      "forks": 0,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 164,
+      "stars": 1,
+      "updated": "2026-11-22"
     },
     "changhaoting1998-star/manufacturing-wechat-miniapp-starter": {
       "archived": false,
