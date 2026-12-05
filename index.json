@@ -1,5 +1,5 @@
 {
-  "count": 2493,
+  "count": 2496,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18371,6 +18371,24 @@
       "path": "articles/2026-11-12-author-saas-0-1.md"
     },
     {
+      "name": "中国移动 RegService：采集内容、检查与停用方法",
+      "genre": "article",
+      "url": "https://bufanche.com/guides/cmcc-regservice/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：記事に記載された端末調査、設定、コマンドの実用性と再現性は独立確認していない。中国移動の規範原文は公開されておらず、規範に関する記述は記事が引用する2017年の適配指南に基づく。データ収集の実態に関する記述には、特定のファームウェアや端末での著者・報告者の解析結果が含まれ、全機種・全設定での動作を示すものではない。停止によるAPN・VoLTE等への影響は一部利用者の報告として記載されている。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/awe0_io/status/2120727127297544654"
+      ],
+      "fetched_at": "2026-12-05T09:41:03.400062+00:00",
+      "path": "articles/2026-11-19-author-regservice.md"
+    },
+    {
       "name": "仕様書インスペクションの Agent 試作と評価の仕組み",
       "genre": "article",
       "url": "https://engineering.dena.com/blog/2026/10/intern-2026-daaq-agent/",
@@ -18917,6 +18935,24 @@
       ],
       "fetched_at": "2026-12-04T11:29:04.173182+00:00",
       "path": "articles/2026-11-09-author-ai-p-h3-image-1.md"
+    },
+    {
+      "name": "用 YouArt Desktop 复刻 YouTube 短视频：作者的制作流程与体验",
+      "genre": "article",
+      "url": "https://x.com/lb1800/status/2120728119439138890",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "文中所述成片规格、制作时长、积分消耗及本地文件和工具的使用情况未独立验证；实际效果与复现条件不明。",
+      "type": "article",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/lb1800/status/2120728119439138890"
+      ],
+      "fetched_at": "2026-12-05T09:44:32.316618+00:00",
+      "path": "articles/2026-11-12-author-youart-desktop-youtube.md"
     },
     {
       "name": "画像1枚から3Dの「Idol」を16GB GPUで動かした——キャラシート正面1枚が37秒で26万粒のガウシアンスプラットに。Blender 5.3はアドオンなしで読んで撮れた",
@@ -58333,6 +58369,37 @@
       "fetched_at": "2026-11-29T01:40:43.842199+00:00",
       "path": "entries/other/shawndeprey-lit.md",
       "summary": "Godotの組み込み2Dライトと併用できるライティングプラグインです。READMEではライト数の上限がないこと、Point・Directional・Spot・Lineライト、ソフト／ハードシャドウ、ライトマスク、法線マップとスペキュラ、Blinn–Phong／PBR、20種類以上のポストプロセス効果などを説明しています"
+    },
+    {
+      "name": "Claude Usage Widget For Windows Taskbar",
+      "genre": "other",
+      "url": "https://github.com/AbdoSarmini/claude-usage-widget-for-windows-taskbar",
+      "repo": "AbdoSarmini/claude-usage-widget-for-windows-taskbar",
+      "license": "MIT",
+      "stars": 58,
+      "language": "Rust",
+      "created": "2026-11-11",
+      "updated": "2026-11-17",
+      "forks": 9,
+      "open_issues": 1,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 27,
+      "size_kb": 311,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のメモリ使用量、CPU使用量、表示動作、プライバシーに関する記述は作者の説明で、独立検証していない。実行にはWindows 11と、Claudeサブスクリプションでサインイン済みのClaude Codeが必要。APIキーおよびClaudeデスクトップアプリ／claude.ai単独には対応しない。",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2120724515026337797"
+      ],
+      "fetched_at": "2026-12-05T09:39:53.633436+00:00",
+      "path": "entries/other/abdosarmini-claude-usage-widget-for-windows-taskbar.md",
+      "summary": "READMEでは、Windows 11のタスクバーにClaude Codeの5時間・週間利用状況を表示し、複数アカウント、表示のカスタマイズ、利用状況の詳細表示、任意の更新確認を利用できると説明されている。色は使用率75%超でオレンジ、95%超で赤に変わるとの説明。これらは作者の記述で、独立検証されていない。"
     },
     {
       "name": "Strata",
