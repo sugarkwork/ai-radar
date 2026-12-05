@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2529 件 — リポジトリ 1862, リンク集 146, 記事 452, モデル 55, プロンプト 14 / ⚑ 要確認 2133 件
+収録 2530 件 — リポジトリ 1863, リンク集 146, 記事 452, モデル 55, プロンプト 14 / ⚑ 要確認 2134 件
 
-## リポジトリ（1862）
+## リポジトリ（1863）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（556）
+### その他（557）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -221,6 +221,7 @@
 | [APScheduler](entries/other/agronholm-apscheduler.md) | 7,721 | 837 | 月次 | 2 | 2026-11-21 | 2026-11-23 | 2026-12-05 | MIT |
 | [Cheat on Content](entries/other/xbuilderlab-cheat-on-content.md) ⚑ | 7,687 | 992 | 週次 | 4 | 2026-11-30 | 2026-12-05 | 2026-12-05 | MIT |
 | [Mediabunny](entries/other/vanilagy-mediabunny.md) | 7,543 | 353 | 毎日 | 100+ | 2026-11-19 | 2026-11-23 | 2026-12-05 | MPL-2.0 |
+| [OpenAuth](entries/other/anomalyco-openauth.md) ⚑ | 7,463 | 323 | 停滞 | 0 | 2026-11-14 | 2026-12-05 | 2026-12-05 | MIT |
 | [Mailflare](entries/other/hieunc229-mailflare.md) ⚑ | 7,444 | 1,313 | 毎日 | 100+ | 2026-11-21 | 2026-11-22 | 2026-12-05 | AGPL-3.0 |
 | [leak-check](entries/other/garinasset-leak-check.md) ⚑ | 7,402 | 759 | 停滞 | 0 | 2026-04-07 | 2026-12-01 | 2026-12-05 | MIT |
 | [iSponsorBlockTV](entries/other/dmunozv04-isponsorblocktv.md) ⚑ | 7,321 | 335 | 週次 | 15 | 2026-11-19 | 2026-11-24 | 2026-12-05 | GPL-3.0 |
@@ -4487,6 +4488,7 @@
 - [tchMaterial-parser](entries/other/happycola233-tchmaterial-parser.md) — unverified / Access Tokenなしでの取得方法は長期有効ではないとREADMEに記載。Tokenの取得にはプラットフォームへのログインが必要で、Tokenには有効期限がある。
 - [HomeBox](entries/other/sysadminsmedia-homebox.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Cheat on Content](entries/other/xbuilderlab-cheat-on-content.md) — unverified / READMEに記載された機能・効果や精度向上の主張は作者による説明で、独立した動作・効果検証は確認していない。
+- [OpenAuth](entries/other/anomalyco-openauth.md) — unverified / READMEではベータ版とされている。投稿にあるストレージ実装の選択肢や各実行環境での具体的な条件は、添付READMEの範囲では詳細を確認できない。
 - [Mailflare](entries/other/hieunc229-mailflare.md) — unverified / メール送信の到達性に関するREADMEの主張は独立に確認していません。
 - [leak-check](entries/other/garinasset-leak-check.md) — unverified / READMEは個人情報を含みうるデータベースの構造例を示していますが、データの取得元、利用者が情報を検索・確認する手順、インストールスクリプトの内容は確認できていません。
 - [iSponsorBlockTV](entries/other/dmunozv04-isponsorblocktv.md) — unverified / READMEではShortsはYouTube側の制限により完全対応ではないと説明されている。Apple TVではAirPlayで別スピーカーへ音声を送る場合、広告ミュートは動作しない。

@@ -1,5 +1,5 @@
 {
-  "count": 2529,
+  "count": 2530,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -49972,6 +49972,37 @@
       "fetched_at": "2026-11-23T08:14:24.055343+00:00",
       "path": "entries/other/vanilagy-mediabunny.md",
       "summary": "READMEでは、MP4、MOV、WebM、MKV、HLS、WAVE、MP3などの読み書き、25種類以上の動画・音声・字幕コーデックのエンコードとデコード、トランスマックスやトランスコード、リサイズ、回転、クロップ、リサンプリング、トリミングなどを案内しています。ブラウザー内でのメディア処理を目的とするJavaScri"
+    },
+    {
+      "name": "OpenAuth",
+      "genre": "other",
+      "url": "https://github.com/anomalyco/openauth",
+      "repo": "anomalyco/openauth",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではベータ版とされている。投稿にあるストレージ実装の選択肢や各実行環境での具体的な条件は、添付READMEの範囲では詳細を確認できない。",
+      "stars": 7463,
+      "forks": 323,
+      "open_issues": 151,
+      "size_kb": 3232,
+      "language": "TypeScript",
+      "created": "2024-11-12",
+      "updated": "2026-11-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "sources": [
+        "https://x.com/ruyi3699/status/2120775601879732708"
+      ],
+      "fetched_at": "2026-12-05T21:17:19.314371+00:00",
+      "path": "entries/other/anomalyco-openauth.md",
+      "summary": "READMEによると、OpenAuthはOAuth 2.0仕様に基づく認証プロバイダーで、単独サービスとしてデプロイするか既存アプリに組み込める。GoogleやGitHubなどの外部プロバイダー、メール／パスワードやPINコードの組み込みフローに対応し、テーマ変更可能なUIを利用または省略できる。"
     },
     {
       "name": "Mailflare",
