@@ -1,5 +1,5 @@
 {
-  "count": 2550,
+  "count": 2551,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -58105,6 +58105,37 @@
       "fetched_at": "2026-11-22T13:29:39.980089+00:00",
       "path": "entries/other/yusufozmen01-openhouse.md",
       "summary": "READMEでは、SteamVRのLighthouseドライバーの置き換えとして動作し、SteamVRのほかMonado/WiVRn経由で利用できると説明されています。複数デバイスで共通のルーム情報を使うこと、追跡復帰、反射光や不良な光ヒットへの対処、高速移動時の追跡処理などの変更が挙げられています。Lighthous"
+    },
+    {
+      "name": "墨观 Inkstone",
+      "genre": "other",
+      "url": "https://github.com/Konata9/inkstone",
+      "repo": "Konata9/inkstone",
+      "license": "MIT",
+      "stars": 293,
+      "language": "TypeScript",
+      "created": "2026-10-21",
+      "updated": "2026-11-16",
+      "forks": 18,
+      "open_issues": 3,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 67,
+      "size_kb": 6367,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120790953128497539"
+      ],
+      "fetched_at": "2026-12-06T02:50:07.690268+00:00",
+      "path": "entries/other/konata9-inkstone.md",
+      "summary": "READMEによると、526種の中国伝統色をもとにした6種類のコードテーマを提供する。VS Code系エディター、Zed、Ghostty、Kaku / WezTerm、OpenCode、DeepSeek Harness（DSH）に対応すると記載されている。"
     },
     {
       "name": "muse-tan",
