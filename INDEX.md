@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2616 件 — リポジトリ 1930, リンク集 148, 記事 469, モデル 55, プロンプト 14 / ⚑ 要確認 2216 件
+収録 2621 件 — リポジトリ 1934, リンク集 148, 記事 470, モデル 55, プロンプト 14 / ⚑ 要確認 2221 件
 
-## リポジトリ（1930）
+## リポジトリ（1934）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -910,7 +910,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-06 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-06 | unknown |
 
-### エージェント基盤・スキル集（206）
+### エージェント基盤・スキル集（207）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1105,6 +1105,7 @@
 | [Project Cornelius](entries/agent-framework/abilityai-cornelius.md) ⚑ | 121 | 36 | 週次 | 4 | 2026-11-25 | 2026-11-26 | 2026-12-06 | MIT |
 | [Axion 1.0](entries/agent-framework/bytedance-axion1_0.md) ⚑ | 104 | 8 | 毎日 | 23 | 2026-11-11 | 2026-11-23 | 2026-12-06 | Apache-2.0 |
 | [Pi Agent Computer Use](entries/agent-framework/alexshpunt-pi-agent-computer-use.md) ⚑ | 104 | 7 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-06 | MIT |
+| [Research Loop Skills](entries/agent-framework/wrencanfly-research-loop-skills.md) ⚑ | 84 | 6 | 月次 | 2 | 2026-11-08 | 2026-12-06 | 2026-12-06 | MIT |
 | [Spring AI TypeSafe](entries/agent-framework/spring-ai-community-spring-ai-typesafe.md) ⚑ | 66 | 19 | 月次 | 2 | 2026-11-20 | 2026-11-23 | 2026-12-06 | Apache-2.0 |
 | [vouch](entries/agent-framework/vouchdev-vouch.md) ⚑ | 66 | 62 | 停滞 | 0 | 2026-08-23 | 2026-11-23 | 2026-12-06 | MIT |
 | [Cubicle](entries/agent-framework/caglarutkuguler-cubicle.md) | 61 | 7 | 月次 | 1 | 2026-11-23 | 2026-11-23 | 2026-12-06 | MIT |
@@ -1121,7 +1122,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-06 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-06 | MIT |
 
-### 動画生成パイプライン（171）
+### 動画生成パイプライン（172）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1167,6 +1168,7 @@
 | [LTX-Video (Legacy)](entries/video-gen/lightricks-ltx-video.md) ⚑ | 11,358 | 1,230 | 月次 | 2 | 2026-11-02 | 2026-11-11 | 2026-12-06 | Apache-2.0 |
 | [OpenShorts](entries/video-gen/mutonby-openshorts.md) ⚑ | 10,225 | 2,183 | 毎日 | 100+ | 2026-12-03 | 2026-12-03 | 2026-12-06 | MIT |
 | [Robust Video Matting (RVM)](entries/video-gen/peterl1n-robustvideomatting.md) ⚑ | 9,620 | 1,196 | 停滞 | 0 | 2024-04-02 | 2026-11-18 | 2026-12-06 | GPL-3.0 |
+| [ArcReel](entries/video-gen/arcreel-arcreel.md) ⚑ | 7,238 | 1,431 | 毎日 | 100+ | 2026-12-06 | 2026-12-06 | 2026-12-06 | AGPL-3.0 |
 | [Jellyfish](entries/video-gen/forget-c-jellyfish.md) ⚑ | 7,185 | 1,237 | 停滞 | 0 | 2026-07-30 | 2026-11-14 | 2026-12-06 | Apache-2.0 |
 | [ProPainter](entries/video-gen/sczhou-propainter.md) ⚑ | 7,079 | 823 | 週次 | 5 | 2026-10-27 | 2026-11-18 | 2026-12-06 | unknown |
 | [OpenFilm](entries/video-gen/openfilm-openfilm.md) ⚑ | 6,950 | 669 | 毎日 | 100+ | 2026-11-13 | 2026-11-14 | 2026-12-06 | MIT |
@@ -1297,7 +1299,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-06 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-06 | unknown |
 
-### 3D・モーション（149）
+### 3D・モーション（150）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1363,6 +1365,7 @@
 | [MeshAnything](entries/3d-motion/buaacyw-meshanything.md) ⚑ | 2,332 | 111 | 停滞 | 0 | 2025-04-28 | 2026-11-29 | 2026-12-06 | unknown |
 | [pixiv/three-vrm](entries/3d-motion/pixiv-three-vrm.md) ⚑ | 2,304 | 209 | 月次 | 0 | 2026-10-22 | 2026-11-23 | 2026-12-06 | MIT |
 | [DSH × Blender](entries/3d-motion/sixtysevenlf-dsh-blender-plugin.md) | 2,258 | 105 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-06 | BSD-3-Clause |
+| [UnityGLTF](entries/3d-motion/khronosgroup-unitygltf.md) ⚑ | 2,252 | 539 | 毎日 | 49 | 2026-11-27 | 2026-12-06 | 2026-12-06 | MIT |
 | [sand3d](entries/3d-motion/sandflow-ai-sand3d.md) ⚑ | 2,245 | 245 | 毎日 | 32 | 2026-11-23 | 2026-11-23 | 2026-12-06 | Apache-2.0 |
 | [UniRig](entries/3d-motion/vast-ai-research-unirig.md) | 2,243 | 214 | 停滞 | 0 | 2026-06-04 | 2026-11-23 | 2026-12-06 | MIT |
 | [SuperMimic](entries/3d-motion/hybridrobotics-supermimic.md) ⚑ | 2,242 | 196 | 週次 | 10 | 2026-11-21 | 2026-12-04 | 2026-12-06 | Apache-2.0 |
@@ -1966,10 +1969,11 @@
 | [JevLight](entries/eval/usail-hkust-jevlight.md) ⚑ | 11 | 3 | 週次 | 9 | 2026-11-23 | 2026-11-23 | 2026-12-06 | unknown |
 | [llm-psicotest](entries/eval/msalsas-llm-psicotest.md) ⚑ | 0 | 0 | 毎日 | 31 | 2026-11-10 | 2026-11-26 | 2026-12-06 | MIT |
 
-### リンク（素材・アイコン・3D）（15）
+### リンク（素材・アイコン・3D）（16）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
+| [Public APIs](entries/link-asset/public-apis-public-apis.md) ⚑ | 503,305 | 56,905 | 毎日 | 100+ | 2026-12-05 | 2026-12-06 | 2026-12-06 | MIT |
 | [Awesome-Selfhosted](entries/link-asset/awesome-selfhosted-awesome-selfhosted.md) ⚑ | 339,838 | 15,919 | 週次 | 15 | 2026-11-22 | 2026-11-23 | 2026-12-06 | unknown |
 | [Awesome Public Datasets](entries/link-asset/awesomedata-awesome-public-datasets.md) ⚑ | 80,329 | 11,949 | 毎日 | 100+ | 2026-11-23 | 2026-11-24 | 2026-12-06 | MIT |
 | [经济学人、纽约客等英语外刊杂志下载](entries/link-asset/hehonghui-awesome-english-ebooks.md) ⚑ | 40,043 | 3,335 | 週次 | 8 | 2026-11-27 | 2026-11-30 | 2026-12-06 | unknown |
@@ -2570,7 +2574,7 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（469）
+## 記事（470）
 
 ### 記事（395）
 
@@ -2992,10 +2996,11 @@
 - **[錬金学総論(62) 走る女性の顔クローズアップ](articles/2026-11-08-author-62.md)** ⚑
 - **[錬金学総論58 MiniMax H3のLoRA一覧](articles/2026-11-09-topic-phantom_202601-h3-lora-list-58.md)** ⚑  @Phantom_202601
 
-### 3D・モーション（10）
+### 3D・モーション（11）
 
 - **[Cascadeur AI inbetweening](articles/2026-11-09-cascadeur-ai-inbetweening-introduction.md)** ⚑  @AYi_AInotes
 - **[Charakuru→Blender→C4D MCP→Octaneトゥーン制作例](articles/2026-11-09-topic-seventhgraphics-charakuru-octane.md)** ⚑  @seventhgraphics
+- **[Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告](articles/2026-11-11-author-fable-5.2-tripo-blender-mcp.md)** ⚑
 - **[InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image](articles/2026-11-05-author-instanthand-feed-forward-3d-gaussian-splatting-for-animatable-hand-avatar-recons.md)** ⚑
 - **[Muse×Blender×PLATEAUで作る「日本の名所」3D化リスト](articles/2026-11-07-29meat_ai-muse-blender-plateau.md)** ⚑  @29meat_ai
 - **[Muse・Blender・PLATEAUの大阪城制作実例と生成破綻](articles/2026-11-09-topic-noel_ai_lab-osaka-castle-muse-plateau.md)** ⚑  @noel_ai_lab
@@ -3146,6 +3151,7 @@
 - [camera-controls](entries/3d-motion/yomotsu-camera-controls.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [MeshAnything](entries/3d-motion/buaacyw-meshanything.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [pixiv/three-vrm](entries/3d-motion/pixiv-three-vrm.md) — unverified / v3.6.0-beta.0のVRMC_springBone_limitはBeta拡張。MITはコードの条件で、各VRMの人物・衣装・モデルの権利は別。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [UnityGLTF](entries/3d-motion/khronosgroup-unitygltf.md) — unverified / READMEの手順と機能説明に基づく登録です。実際の導入・動作および再現性は独立確認していません。HDRPは機能が限定的で、積極的に保守されていないとREADMEに記載されています。
 - [sand3d](entries/3d-motion/sandflow-ai-sand3d.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [SuperMimic](entries/3d-motion/hybridrobotics-supermimic.md) — unverified / READMEでは依存パッケージのバージョン、対応OS、必要なGPU・CUDAの条件は特定されていません。実機での動作や学習効果は確認されていません。
 - [three-gpu-pathtracer](entries/3d-motion/gkjohnson-three-gpu-pathtracer.md) — unverified / ['GitHub の最新リリースは未確認。依存関係と導入手順は main ブランチの公開資料に基づく。', '描画速度、収束時間、画質、端末別の互換性、特定のAIモデルとの連携は実測していない。']
@@ -3221,6 +3227,7 @@
 - [Cascadeur AI inbetweening](articles/2026-11-09-cascadeur-ai-inbetweening-introduction.md) — unverified / AI計算のトークン不要とソフト全体の無料性は別。Indie月1280円・Pro5280円は原チェック時の年払い表示で現行価格は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Charakuru→Blender→C4D MCP→Octaneトゥーン制作例](articles/2026-11-09-topic-seventhgraphics-charakuru-octane.md) — unverified / C4D MCP部分の配布物と公開手順は未確認。画像で制作例が見えることと、手順全体の再現性は別。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [DiMocap AGI](links/3d-motion/https-www.dimocap.com-en-agimocap.html.md) — unverified / 精度1mm・遅延0.01s・30〜60fpsはベンダー申告。Standard2ヶ月50ドル〜永久1100ドル等は原チェック時で現行価格未確認。未導入。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告](articles/2026-11-11-author-fable-5.2-tripo-blender-mcp.md) — unverified / 所要時間「3時間未満」と工程・仕上がりは作者の報告で、独立した実用性・再現性の確認はない。
 - [HairDeck](links/3d-motion/hyzcluster.github.io-hairdeck.md) — unverified / ローカル実行には NVIDIA CUDA GPU (CUDA 12.8) または Apple silicon (MPS)、Python 3.12 / PyTorch 2.8 が必要。セットアップで重み・前処理モデル・Blender 4.2 LTS を取得する。SAM 3 と DINOv3 は Hugging Face 上で gated=manual のため、ライセンス同意と hf auth login が別途必要。必要 VRAM は未記載のため未確認。生成物はゲーム/アバター向けのアセットで、商用利用時はサードパーティモデルのライセンスを個別確認のこと。
 - [ISO-GLOW](links/3d-motion/isoglow.dev-iso-glow.md) — unverified / 3D実装（three.js 0.160.0、OrbitControls、正射影のIso view、.glb取り込み、3D作例12点）は配布zip内のSKILL.mdとgallery-3d.html、および投稿動画のフレームで確認した。ただしClaude上で実際に図を生成する再現テストは未実施で、出力品質や.glbの仕上がりは未検証。バージョン番号・変更履歴は公開されておらず、「更新版」の版を特定できない。配布物は14ファイル約455KBで、サイトの「Six text files, about 300 KB」という説明とは一致しない（機能面への影響は不明）。公式GitHubリポジトリは無く、配布はisoglow.devのzip/tar.gz/.skillのみ。
 - [InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image](articles/2026-11-05-author-instanthand-feed-forward-3d-gaussian-splatting-for-animatable-hand-avatar-recons.md) — unverified / 公式実装のREADMEは、改変版diff-gaussian-rasterizationと事前学習済みチェックポイントが非商用研究用途に制限されるため、リポジトリ全体も非商用研究用途のみと記載。
@@ -3393,6 +3400,7 @@
 - [Project Cornelius](entries/agent-framework/abilityai-cornelius.md) — unverified / README記載の機能や本番利用状況は配布者の説明で、独立検証はしていない。Trinity上での自律運用にはTrinityが必要。
 - [Axion 1.0](entries/agent-framework/bytedance-axion1_0.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Pi Agent Computer Use](entries/agent-framework/alexshpunt-pi-agent-computer-use.md) — unverified / README excerpt does not include installation or setup instructions, so the exact runtime requirements and shortest setup path remain unconfirmed. Safe mode is described as an extension ownership policy, not an OS security boundary.
+- [Research Loop Skills](entries/agent-framework/wrencanfly-research-loop-skills.md) — unverified / 日本語を研究の入力・出力に使えるかは、添付READMEでは確認できない。READMEは読み込み動作がクライアントやモデル間で網羅的に試されていないこと、検査スクリプトは科学的真偽や情報源の信頼性を判定せず、予算上限も実行時に強制しないことを説明している。実用性・再現性は独立確認していない。
 - [Spring AI TypeSafe](entries/agent-framework/spring-ai-community-spring-ai-typesafe.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [vouch](entries/agent-framework/vouchdev-vouch.md) — unverified / READMEの説明に基づく機能であり、効果や実行結果は未検証。LLM機能にはANTHROPIC_API_KEYを渡す手順が記載されているが、料金や利用条件は不明。
 - [AI Office](entries/agent-framework/engchoon-ai-office.md) — unverified / Windowsでは通知、アプリ外で開始したスタッフへの質問処理、画面キャプチャは未対応。タスク結果の確認にはGit for WindowsとGitHub CLIが必要で、実運用で未検証。Mac版はApple Silicon専用で署名・公証されていない。
@@ -4197,6 +4205,7 @@
 - [Glada's MOSS Image Workflow v2](articles/image-generation/gladas-moss-image-workflow-v2.md) — unverified / リプライでの紹介のみ。ComfyUIワークフロー。当方で動作検証はしていない。
 - [Juggernaut Moss V1](models/image-generation/juggernaut-moss-v1.md) — unverified / 当方で生成・品質検証はしていない。V1のため手・細部文字・群衆・一部アートスタイルに課題。投稿者のブラインドテスト結果（勝率73%）を記載。
 - [Z-Image-Turbo：低VRAM向けComfyUI制作記事](articles/image-generation/2026-11-09-zzuurn-z-image-low-vram.md) — unverified / 18+ / NSFW。成人向け表現を扱う。VRAM・速度・長時間安定性は記事の主張で、当方では未検証。公式モデルは16GB環境への適合を説明しており、8GB動作は量子化・オフロードや環境に左右される。モデルや追加素材の条件は個別確認。
+- [Public APIs](entries/link-asset/public-apis-public-apis.md) — unverified / 投稿者の「2,700+」という件数と、全掲載APIが無料であるという主張は、確認したREADMEからは裏付けられない。掲載先ごとに利用条件を確認する必要がある。
 - [Awesome-Selfhosted](entries/link-asset/awesome-selfhosted-awesome-selfhosted.md) — unverified / README describes the list as Free Software, with non-free software listed separately. Repository license is unknown in the supplied measured data; individual entries have their own listed licenses and deployment technologies. GitHub APIでライセンスを確認できていません。
 - [Awesome Public Datasets](entries/link-asset/awesomedata-awesome-public-datasets.md) — unverified / READMEによると掲載データセットの多くは無料だが、一部は有料。個々のデータセットの料金や利用条件は各配布元で確認が必要。
 - [经济学人、纽约客等英语外刊杂志下载](entries/link-asset/hehonghui-awesome-english-ebooks.md) — unverified / 掲載されている雑誌号の配布許諾や権利関係はREADMEから確認できず、リポジトリのライセンスも不明です。 GitHub APIでライセンスを確認できていません。
@@ -5172,6 +5181,7 @@
 - [LTX-Video (Legacy)](entries/video-gen/lightricks-ltx-video.md) — unverified / READMEではLTX-Video v0.9.xは旧版とされ、現在は新規プロジェクトにLTX-2.5を推奨している。モデル重みの利用条件はこのREADME抜粋から確認できない。
 - [OpenShorts](entries/video-gen/mutonby-openshorts.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [Robust Video Matting (RVM)](entries/video-gen/peterl1n-robustvideomatting.md) — unverified / README記載の4K 76FPS・HD 104FPSはNvidia GTX 1080 Ti上での作者報告であり、独立した実測ではありません。現在の環境での性能は未確認です。
+- [ArcReel](entries/video-gen/arcreel-arcreel.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は小説を投入すれば全工程が自動で進み、人手が不要と主張する。READMEは、旁白・解説やストーリー演出では脚本計画を確認し、生成内容をレビュー・変更・再生成できると説明している。 投稿は完全自動で人手が不要と述べていますが、READMEでは制作段階の確認・修正・再生成を案内しています。README記載の機能・手順は実機で未検証です。
 - [Jellyfish](entries/video-gen/forget-c-jellyfish.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [ProPainter](entries/video-gen/sczhou-propainter.md) — unverified / リポジトリのライセンス情報は取得値が unknown。README記載のGPUメモリ値は推定値で、この環境での実機検証はしていない。 GitHub APIでライセンスを確認できていません。
 - [OpenFilm](entries/video-gen/openfilm-openfilm.md) — unverified / 生成音声・音楽・画像・動画の利用には、接続サービスの利用またはOpenFilmへのサインインが必要と記載されています。各サービスの料金や利用条件はREADMEでは確認できません。

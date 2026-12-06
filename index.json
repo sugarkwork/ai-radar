@@ -1,5 +1,5 @@
 {
-  "count": 2616,
+  "count": 2621,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -2052,6 +2052,37 @@
       "last_release_at": "2026-11-05",
       "path": "entries/3d-motion/sixtysevenlf-dsh-blender-plugin.md",
       "summary": "DSHのエージェントをBlenderに接続し、シーンの確認・変更・検証・書き出しを行う。GUIでの対話操作のほか、GUIがない場合のheadlessジョブ、参照画像の計測、パラメトリック面の生成と検査、アセンブリの監査・修復、レンダー比較による受け入れ判定などをREADMEが説明している。"
+    },
+    {
+      "name": "UnityGLTF",
+      "genre": "3d-motion",
+      "url": "https://github.com/KhronosGroup/UnityGLTF",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの手順と機能説明に基づく登録です。実際の導入・動作および再現性は独立確認していません。HDRPは機能が限定的で、積極的に保守されていないとREADMEに記載されています。",
+      "repo": "KhronosGroup/UnityGLTF",
+      "stars": 2252,
+      "forks": 539,
+      "open_issues": 69,
+      "size_kb": 212567,
+      "language": "C#",
+      "created": "2017-03-09",
+      "updated": "2026-11-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 49,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/dextune/status/2120833996154413159"
+      ],
+      "fetched_at": "2026-12-06T20:42:46.690825+00:00",
+      "path": "entries/3d-motion/khronosgroup-unitygltf.md",
+      "summary": "Unity上でglTF 2.0アセットをEditorと実行時にインポート・エクスポートできます。READMEには、複数クリップのアニメーション、スキンメッシュ、ブレンドシェイプ、拡張用プラグインやコールバックの対応が記載されています。WebGLを含むUnity対応プラットフォームで動作するとREADMEは説明しています"
     },
     {
       "name": "sand3d",
@@ -5044,6 +5075,24 @@
       "signup_required": "unknown",
       "path": "links/3d-motion/https-www.dimocap.com-en-agimocap.html.md",
       "summary": "Webカメラ一台で体・指・顔を取るとするDiMocap AGIの商用ソフト案内。"
+    },
+    {
+      "name": "Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告",
+      "genre": "3d-motion",
+      "url": "https://x.com/luccacerf/status/2120305718939021566/video/1",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "所要時間「3時間未満」と工程・仕上がりは作者の報告で、独立した実用性・再現性の確認はない。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/tetumemo/status/2120834257040069026"
+      ],
+      "fetched_at": "2026-12-06T20:43:26.615569+00:00",
+      "path": "articles/2026-11-11-author-fable-5.2-tripo-blender-mcp.md"
     },
     {
       "type": "link",
@@ -12033,6 +12082,37 @@
       "last_release_at": "2026-11-09",
       "path": "entries/agent-framework/alexshpunt-pi-agent-computer-use.md",
       "summary": "Pi coding agentからWindowsアプリやブラウザーのウィンドウを読み取り、クリック、入力、ドラッグなどを行い、操作後の状態を再確認するための拡張です。UI Automationのツリーとスクリーンショット、変更箇所の表示、PlaywrightによるWebページ操作をREADMEが説明しています。"
+    },
+    {
+      "name": "Research Loop Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/wrencanfly/research-loop-skills",
+      "repo": "wrencanfly/research-loop-skills",
+      "license": "MIT",
+      "stars": 84,
+      "language": "Python",
+      "created": "2026-11-08",
+      "updated": "2026-11-08",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1068,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語を研究の入力・出力に使えるかは、添付READMEでは確認できない。READMEは読み込み動作がクライアントやモデル間で網羅的に試されていないこと、検査スクリプトは科学的真偽や情報源の信頼性を判定せず、予算上限も実行時に強制しないことを説明している。実用性・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/lovethelife2333/status/2129431722433409169"
+      ],
+      "fetched_at": "2026-12-06T20:36:16.902049+00:00",
+      "path": "entries/agent-framework/wrencanfly-research-loop-skills.md",
+      "summary": "7つのポータブルなMarkdownスキルで、研究課題の設定、根拠と主張の対応付け、競合仮説と検証方法の設計、検索・計算・実験の実行、結論の確認、証拠と不確実性の統合を支援する。任意のPythonスクリプトは記録の構造や参照、終了条件を検査する。READMEは、科学的真偽や情報源の信頼性、文章の忠実性を判定するものではな"
     },
     {
       "name": "Spring AI TypeSafe",
@@ -36247,6 +36327,37 @@
         "https://docs.comfy.org/tutorials/image/z-image/z-image-turbo"
       ],
       "path": "articles/image-generation/2026-11-09-zzuurn-z-image-low-vram.md"
+    },
+    {
+      "name": "Public APIs",
+      "genre": "link-asset",
+      "url": "https://github.com/public-apis/public-apis",
+      "repo": "public-apis/public-apis",
+      "license": "MIT",
+      "stars": 503305,
+      "language": "Python",
+      "created": "2016-03-20",
+      "updated": "2026-12-05",
+      "forks": 56905,
+      "open_issues": 3284,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 22238,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の「2,700+」という件数と、全掲載APIが無料であるという主張は、確認したREADMEからは裏付けられない。掲載先ごとに利用条件を確認する必要がある。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/unicodef1wn/status/2129324074191163723"
+      ],
+      "fetched_at": "2026-12-06T20:36:03.097786+00:00",
+      "path": "entries/link-asset/public-apis-public-apis.md",
+      "summary": "READMEによると、コミュニティが手動で整理した、さまざまな分野の公開API一覧を閲覧できます。READMEにはAPILayerのAPI紹介もあります。"
     },
     {
       "name": "Awesome-Selfhosted",
@@ -71441,6 +71552,37 @@
       "fetched_at": "2026-11-18T15:16:41.301702+00:00",
       "path": "entries/video-gen/peterl1n-robustvideomatting.md",
       "summary": "動画内の人物を対象に、時間方向の情報を利用してマッティングを行うモデルです。READMEは動画から合成映像、アルファ予測、前景映像を出力する例を示しています。作者はGTX 1080 Tiで4K 76FPS、HD 104FPSと報告していますが、これは作者の記載であり独立実測ではありません。"
+    },
+    {
+      "name": "ArcReel",
+      "genre": "video-gen",
+      "url": "https://github.com/ArcReel/ArcReel",
+      "repo": "ArcReel/ArcReel",
+      "license": "AGPL-3.0",
+      "stars": 7238,
+      "language": "Python",
+      "created": "2026-02-07",
+      "updated": "2026-12-06",
+      "forks": 1431,
+      "open_issues": 93,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 252095,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は小説を投入すれば全工程が自動で進み、人手が不要と主張する。READMEは、旁白・解説やストーリー演出では脚本計画を確認し、生成内容をレビュー・変更・再生成できると説明している。 投稿は完全自動で人手が不要と述べていますが、READMEでは制作段階の確認・修正・再生成を案内しています。README記載の機能・手順は実機で未検証です。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/haoge6699/status/2129311346055381463"
+      ],
+      "fetched_at": "2026-12-06T20:40:08.894517+00:00",
+      "path": "entries/video-gen/arcreel-arcreel.md",
+      "summary": "公式READMEによると、ArcReelは小説・完成脚本・商品素材を短編動画にする自ホスト型AI動画制作ワークスペースです。旁白・解説、ストーリー演出、広告・短編に対応し、生成素材を確認・編集・再生成して、動画または剪映用ドラフトとして出力できます。"
     },
     {
       "name": "Jellyfish",
