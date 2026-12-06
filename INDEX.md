@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2622 件 — リポジトリ 1935, リンク集 148, 記事 470, モデル 55, プロンプト 14 / ⚑ 要確認 2222 件
+収録 2623 件 — リポジトリ 1936, リンク集 148, 記事 470, モデル 55, プロンプト 14 / ⚑ 要確認 2223 件
 
-## リポジトリ（1935）
+## リポジトリ（1936）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -910,7 +910,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-06 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-06 | unknown |
 
-### エージェント基盤・スキル集（207）
+### エージェント基盤・スキル集（208）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -992,6 +992,7 @@
 | [LiveKit Agents](entries/agent-framework/livekit-agents.md) | 15,317 | 4,189 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-06 | Apache-2.0 |
 | [AX](entries/agent-framework/google-ax.md) ⚑ | 15,026 | 829 | 毎日 | 100+ | 2026-12-02 | 2026-12-03 | 2026-12-06 | Apache-2.0 |
 | [e2e](entries/agent-framework/e2e-inc-e2e.md) ⚑ | 14,153 | 790 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-06 | Apache-2.0 |
+| [Hugging Face Speech To Speech](entries/agent-framework/huggingface-speech-to-speech.md) ⚑ | 13,971 | 1,756 | 毎日 | 100+ | 2026-12-05 | 2026-12-06 | 2026-12-06 | Apache-2.0 |
 | [dsh-market/dsh-market](entries/agent-framework/dsh-market-dsh-market.md) ⚑ | 13,329 | 509 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-06 | MIT |
 | [Worktrunk](entries/agent-framework/max-sixty-worktrunk.md) ⚑ | 12,713 | 513 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-06 | MIT OR Apache-2.0 |
 | [jakubkrehel/skills（UI デザインスキル集）](entries/agent-framework/jakubkrehel-skills.md) | 12,620 | 493 | 毎日 | 49 | 2026-11-19 | 2026-11-23 | 2026-12-06 | MIT |
@@ -3305,6 +3306,7 @@
 - [R&D-Agent](entries/agent-framework/microsoft-rd-agent.md) — unverified / MLE-benchの順位・スコアはREADMEに掲載されたプロジェクト側の報告で、ここでは独立検証していない。
 - [AX](entries/agent-framework/google-ax.md) — unverified / READMEによると開発中で、安定版リリース前に大きな互換性のない変更が入る可能性があります。
 - [e2e](entries/agent-framework/e2e-inc-e2e.md) — unverified / エージェント実行には利用者自身のサブスクリプション、APIキー、またはローカルモデルが必要。料金や各モデルの利用条件はREADMEに記載なし。
+- [Hugging Face Speech To Speech](entries/agent-framework/huggingface-speech-to-speech.md) — unverified / 投稿にあるWhisper・ChatTTSバックエンドの選択肢と、クラウドLLM利用条件は、提供されたREADME本文では確認できない。
 - [dsh-market/dsh-market](entries/agent-framework/dsh-market-dsh-market.md) — unverified / 4200以上のプラグインという数は投稿/READMEの主張で独立確認なし。市場の掲載は各プラグインの安全性保証ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Worktrunk](entries/agent-framework/max-sixty-worktrunk.md) — unverified / 発見元の投稿は画面録画MCP（t.co リンク先は gmpetrov/agent-screenplay）の紹介で、worktrunk はそのツールではない。worktrunk は git worktree 管理 CLI で、投稿本文に worktrunk への言及はない。数値・機能は worktrunk 自身の API/README/公式ドキュメントで確認した。
 - [MemOS 2.0 Stardust（星尘）](entries/agent-framework/memtensor-memos.md) — unverified / README内のCloud APIサンプルは一部が伏字・破損しており、そのまま実行できる状態ではありません。セルフホスト手順ではAPIキーの設定が必要とされています。ベンチマーク値や効果はREADMEでのプロジェクト側の報告であり、独立検証としては確認していません。
