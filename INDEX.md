@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2577 件 — リポジトリ 1903, リンク集 147, 記事 458, モデル 55, プロンプト 14 / ⚑ 要確認 2179 件
+収録 2579 件 — リポジトリ 1904, リンク集 147, 記事 459, モデル 55, プロンプト 14 / ⚑ 要確認 2180 件
 
-## リポジトリ（1903）
+## リポジトリ（1904）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（565）
+### その他（566）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -437,6 +437,7 @@
 | [PyBreaker](entries/other/danielfm-pybreaker.md) ⚑ | 702 | 97 | 停滞 | 0 | 2026-09-25 | 2026-11-17 | 2026-12-06 | BSD-3-Clause |
 | [MapAdKiller](entries/other/ldxm666-mapadkiller.md) ⚑ | 683 | 25 | 毎日 | 31 | 2026-12-01 | 2026-12-04 | 2026-12-06 | GPL-3.0 |
 | [Enterprise System Design](entries/other/drhazemali-enterprise-system-design.md) ⚑ | 660 | 135 | 月次 | 0 | 2026-11-12 | 2026-11-16 | 2026-12-06 | unknown |
+| [Portal 2 Source](entries/other/3kh0-portal-2.md) ⚑ | 639 | 291 | 月次 | 2 | 2026-11-30 | 2026-12-06 | 2026-12-06 | unknown |
 | [NamiAgent](entries/other/aa1143-namiagent.md) ⚑ | 602 | 64 | 毎日 | 20 | 2026-10-30 | 2026-11-23 | 2026-12-06 | MIT |
 | [KIKUmap](entries/other/tang1693-kikumap.md) ⚑ | 580 | 21 | 毎日 | 94 | 2026-11-22 | 2026-11-23 | 2026-12-06 | MIT |
 | [chrome-capture](entries/other/paulirish-chrome-capture.md) ⚑ | 569 | 13 | 毎日 | 56 | 2026-11-17 | 2026-11-27 | 2026-12-06 | Apache-2.0 |
@@ -2541,7 +2542,7 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（458）
+## 記事（459）
 
 ### 記事（386）
 
@@ -3013,6 +3014,12 @@
 - **[Muse×Brainアフィリエイトの役割分担・人間承認設計](articles/2026-11-09-https-x.com-i-article-2119167977438527488.md)** ⚑  @AI_jikan
 - **[Muse・Meta AIへの専用モデル展開と無料プラン誤解の訂正](articles/2026-11-09-https-research.meta.ai-blog-specialized-models-for-muse-and-metaai.md)** ⚑  @k_matsumaru
 
+### MCPサーバー（3）
+
+- **[AIエージェントがあなたのデータを求めている、第2回](articles/2026-11-08-author-ai-2.md)** ⚑
+- **[Google Drive MCP サーバーの設定ガイド](articles/2026-12-04-author-google-drive-mcp.md)**
+- **[サインタイム MCPサーバー（提供予定）](articles/2026-11-10-author-mcp.md)** ⚑
+
 ### モデル推論・配信（3）
 
 - **[LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers](articles/2026-11-03-minsoo-cheong-sungjoo-yoo-loopvq-sub-1-bit-kv-cache-quantization-for-looped-transformers.md)** ⚑  Minsoo Cheong, Sungjoo Yoo
@@ -3034,11 +3041,6 @@
 
 - **[Glada's MOSS Image Workflow v2](articles/image-generation/gladas-moss-image-workflow-v2.md)** ⚑  aiaicreate（紹介）
 - **[Z-Image-Turbo：低VRAM向けComfyUI制作記事](articles/image-generation/2026-11-09-zzuurn-z-image-low-vram.md)** ⚑
-
-### MCPサーバー（2）
-
-- **[AIエージェントがあなたのデータを求めている、第2回](articles/2026-11-08-author-ai-2.md)** ⚑
-- **[サインタイム MCPサーバー（提供予定）](articles/2026-11-10-author-mcp.md)** ⚑
 
 ### リンク（作例・インスピレーション）（1）
 
@@ -4765,6 +4767,7 @@
 - [PyBreaker](entries/other/danielfm-pybreaker.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [MapAdKiller](entries/other/ldxm666-mapadkiller.md) — unverified / READMEの主な説明はバージョン2.3.8（2026-12-02）。地図の他バージョンでは適合を保証せず、内蔵版はAndroid 9.0以上かつ宿主要件以上、モジュール版はAndroid 8.0以上とAPI 102対応フレームワークが必要。既知の制限として、百度の一部推薦表示経路、高德のブランド起動画面スキップ、端末連携などに未解決・未検証事項が記載されている。READMEは広告除去等を説明しているが、提示資料のみでは対象投稿の個別主張や各機種での効果を独立確認できない。
 - [Enterprise System Design](entries/other/drhazemali-enterprise-system-design.md) — unverified / READMEにライセンス条件の記載がなく、ライセンスは確認できていません。 GitHub APIでライセンスを確認できていません。
+- [Portal 2 Source](entries/other/3kh0-portal-2.md) — unverified / READMEの管理者は、アーカイブが完全に正規のものかは確定できず、ビルドも完全性も検証していないと説明している。ライセンス欄は不明で、READMEはコードとアセットの権利がValveおよび各作者に属すると記載している。 GitHub APIでライセンスを確認できていません。
 - [NamiAgent](entries/other/aa1143-namiagent.md) — unverified / 最新リリース、テストの成功、デモと実モデルの動作、権限機構の実効性、モデルAPIの料金は未確認。著者は、権限機構で意図的な攻撃を防げないと明記している。
 - [KIKUmap](entries/other/tang1693-kikumap.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [chrome-capture](entries/other/paulirish-chrome-capture.md) — unverified / 性能・画質の数値と環境別のfpsはREADME内の作者によるベンチマーク・報告で、独立した実測ではありません。

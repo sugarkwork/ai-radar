@@ -1,5 +1,5 @@
 {
-  "count": 2577,
+  "count": 2579,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -40796,6 +40796,22 @@
       "summary": "AIエージェント向けに日時計算を提供する。"
     },
     {
+      "name": "Google Drive MCP サーバーの設定ガイド",
+      "genre": "mcp-server",
+      "url": "https://developers.google.com/workspace/drive/api/guides/configure-mcp-server",
+      "published": "2026-12-04",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_edisonZ/status/2129138709715185741"
+      ],
+      "fetched_at": "2026-12-06T08:37:28.451247+00:00",
+      "path": "articles/2026-12-04-author-google-drive-mcp.md"
+    },
+    {
       "name": "OpenCode Browse",
       "genre": "mcp-server",
       "url": "https://opencode.ai/product/browse",
@@ -57603,6 +57619,37 @@
       "last_release_at": "",
       "path": "entries/other/drhazemali-enterprise-system-design.md",
       "summary": "READMEでは、Azure上の分散システム設計コース兼技術リファレンスと説明されています。基礎から本番AIワークロードまでを扱い、信頼性、セキュリティ、運用、検索、モデル提供などの設計を学べます。"
+    },
+    {
+      "name": "Portal 2 Source",
+      "genre": "other",
+      "url": "https://github.com/3kh0/portal-2",
+      "repo": "3kh0/portal-2",
+      "license": "unknown",
+      "stars": 639,
+      "language": "C++",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "forks": 291,
+      "open_issues": 4,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 456006,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの管理者は、アーカイブが完全に正規のものかは確定できず、ビルドも完全性も検証していないと説明している。ライセンス欄は不明で、READMEはコードとアセットの権利がValveおよび各作者に属すると記載している。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/fishjar/status/2129069846809973076"
+      ],
+      "fetched_at": "2026-12-06T08:35:58.476560+00:00",
+      "path": "entries/other/3kh0-portal-2.md",
+      "summary": "READMEによると、Portal / Portal 2のクライアント、サーバー、共有ゲームプレイコード、Sourceエンジンの描画・ネットワーク・音声・パーティクル・スクリプト関連コード、Hammerエディターのソース、VPCスクリプト、開発ツール、プリコンパイル済みライブラリを含むアーカイブ。ほかのプロジェクトのデ"
     },
     {
       "repo": "aa1143/NamiAgent",
