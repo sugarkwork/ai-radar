@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2545 件 — リポジトリ 1874, リンク集 147, 記事 455, モデル 55, プロンプト 14 / ⚑ 要確認 2148 件
+収録 2550 件 — リポジトリ 1878, リンク集 147, 記事 456, モデル 55, プロンプト 14 / ⚑ 要確認 2153 件
 
-## リポジトリ（1874）
+## リポジトリ（1878）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -574,7 +574,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-06 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-06 | MIT |
 
-### コーディングエージェント（309）
+### コーディングエージェント（310）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -785,6 +785,7 @@
 | [Refactoring UI Skill](entries/coding-agent/edisonmbli-refactoring-ui-skill.md) ⚑ | 571 | 38 | 月次 | 2 | 2026-11-16 | 2026-11-28 | 2026-12-06 | unknown |
 | [simcraft](entries/coding-agent/dotslashsimran-simcraft.md) ⚑ | 551 | 41 | 月次 | 3 | 2026-11-09 | 2026-11-23 | 2026-12-06 | MIT |
 | [Lattice](entries/coding-agent/lattice-writer-lattice.md) ⚑ | 549 | 50 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-06 | Apache-2.0 |
+| [sill](entries/coding-agent/lemonadesaltbagel-sill.md) ⚑ | 546 | 103 | 月次 | 0 | 2026-11-04 | 2026-12-06 | 2026-12-06 | unknown |
 | [antigravity-filter-bypass](entries/coding-agent/v1ktorrr0x-antigravity-filter-bypass.md) ⚑ | 537 | 146 | 週次 | 5 | 2026-11-06 | 2026-11-23 | 2026-12-06 | unknown |
 | [sakurai-skill](entries/coding-agent/kociden-sakurai-skill.md) ⚑ | 516 | 46 | 週次 | 5 | 2026-11-12 | 2026-11-23 | 2026-12-06 | unknown |
 | [Taste — Design DNA Extractor](entries/coding-agent/senlindesign-taste-skill.md) ⚑ | 514 | 47 | 停滞 | 0 | 2026-07-07 | 2026-11-23 | 2026-12-06 | unknown |
@@ -1266,7 +1267,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-06 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-06 | unknown |
 
-### 3D・モーション（137）
+### 3D・モーション（138）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1294,6 +1295,7 @@
 | [Zdog](entries/3d-motion/metafizzy-zdog.md) ⚑ | 10,725 | 412 | 停滞 | 0 | 2023-07-18 | 2026-11-23 | 2026-12-06 | unknown |
 | [SuperSplat Editor](entries/3d-motion/playcanvas-supersplat.md) ⚑ | 10,714 | 1,242 | 毎日 | 28 | 2026-11-19 | 2026-11-23 | 2026-12-06 | MIT |
 | [@react-three/drei](entries/3d-motion/pmndrs-drei.md) ⚑ | 10,192 | 877 | 月次 | 0 | 2026-11-17 | 2026-11-23 | 2026-12-06 | MIT |
+| [tween.js](entries/3d-motion/tweenjs-tween.js.md) ⚑ | 10,178 | 1,401 | 毎日 | 43 | 2026-11-27 | 2026-12-06 | 2026-12-06 | unknown |
 | [PIFuHD](entries/3d-motion/facebookresearch-pifuhd.md) ⚑ | 9,713 | 1,465 | 停滞 | 0 | 2024-08-19 | 2026-11-24 | 2026-12-06 | unknown |
 | [Google model-viewer](entries/3d-motion/google-model-viewer.md) | 8,352 | 964 | 週次 | 10 | 2026-11-18 | 2026-11-23 | 2026-12-06 | Apache-2.0 |
 | [TripoSR](entries/3d-motion/vast-ai-research-triposr.md) | 7,457 | 963 | 停滞 | 0 | 2026-06-04 | 2026-11-23 | 2026-12-06 | MIT |
@@ -1408,7 +1410,7 @@
 | [Lida-V/LidaAngelToon](entries/3d-motion/lida-v-lidaangeltoon.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-06 | NOASSERTION |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-06 | Apache-2.0 |
 
-### モデル推論・配信（91）
+### モデル推論・配信（92）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1461,6 +1463,7 @@
 | [NVIDIA Structured Data Models](entries/model-serving/nvidia-structured-data-models.md) ⚑ | 527 | 58 | 毎日 | 100+ | 2026-11-24 | 2026-11-24 | 2026-12-06 | Apache-2.0 |
 | [sushi](entries/model-serving/beamivalice-sushi.md) | 513 | 42 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-06 | MIT |
 | [Latent Sparse Attention (LSA)](entries/model-serving/prefrontal-ai-latent-sparse-attention.md) | 474 | 63 | 毎日 | 23 | 2026-11-16 | 2026-11-23 | 2026-12-06 | Apache-2.0 |
+| [XeStrata](entries/model-serving/mistvvk-xestrata.md) ⚑ | 449 | 33 | 毎日 | 100+ | 2026-12-05 | 2026-12-06 | 2026-12-06 | LGPL-3.0 |
 | [llamAmpere](entries/model-serving/jakeatx-llamampere.md) | 414 | 51 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-06 | MIT |
 | [awesome-free-ai-coding](entries/model-serving/mvalentsev-awesome-free-ai-coding.md) ⚑ | 296 | 41 | 毎日 | 100+ | 2026-12-01 | 2026-12-01 | 2026-12-06 | MIT |
 | [SenseNova-Loop-9B](entries/model-serving/opensensenova-sensenova-loop.md) ⚑ | 290 | 23 | 毎日 | 46 | 2026-11-18 | 2026-11-23 | 2026-12-06 | Apache-2.0 |
@@ -1581,7 +1584,7 @@
 | [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-11-23 | 2026-11-23 | 2026-12-06 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-06 | MIT |
 
-### MCPサーバー（69）
+### MCPサーバー（70）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1620,6 +1623,7 @@
 | [terminal-mac](entries/mcp-server/govijr-terminal-mac.md) ⚑ | 3,048 | 219 | 毎日 | 32 | 2026-11-27 | 2026-12-04 | 2026-12-06 | MIT |
 | [Doop](entries/mcp-server/kgoedecke-doop.md) ⚑ | 2,277 | 292 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-06 | AGPL-3.0 |
 | [New Term Radar](entries/mcp-server/zhuyansen-new-term-radar.md) ⚑ | 2,216 | 654 | 週次 | 19 | 2026-11-22 | 2026-11-23 | 2026-12-06 | MIT |
+| [mcpfs](entries/mcp-server/openai-mcpfs.md) ⚑ | 1,770 | 88 | 月次 | 1 | 2026-12-01 | 2026-12-06 | 2026-12-06 | Apache-2.0 |
 | [MCP PHP SDK](entries/mcp-server/modelcontextprotocol-php-sdk.md) ⚑ | 1,693 | 215 | 毎日 | 85 | 2026-11-27 | 2026-12-03 | 2026-12-06 | unknown |
 | [OpenAI MCP Extensions](entries/mcp-server/openai-mcp-extensions.md) ⚑ | 1,209 | 56 | 月次 | 1 | 2026-11-10 | 2026-12-02 | 2026-12-06 | Apache-2.0 |
 | [Gmail AutoAuth MCP Server](entries/mcp-server/gongrzhe-gmail-mcp-server.md) ⚑ | 1,173 | 421 | 停滞 | 0 | 2025-08-06 | 2026-11-23 | 2026-12-06 | MIT |
@@ -2512,9 +2516,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（455）
+## 記事（456）
 
-### 記事（383）
+### 記事（384）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2594,6 +2598,7 @@
 - **[Cloud CISO Perspectives: Our security forecast for 2027](articles/2026-11-09-author-cloud-ciso-perspectives-our-security-forecast-for-2027.md)** ⚑
 - **[Cloudflare Agents SDKのAgent Skillsをファイルから読み込む機能](articles/2026-10-29-author-cloudflare-agents-sdk-agent-skills.md)**
 - **[Cloudflare開発者ドキュメントをAIエージェント向けに読む方法](articles/2026-04-17-cloudflare-cloudflare-ai.md)** ⚑  Cloudflare
+- **[Code Graph RAGのシンボリックリンク追跡によるパストラバーサル（CVE-2026-87008）](articles/2026-11-10-author-code-graph-rag-cve-2026-87008.md)** ⚑
 - **[Coding Agents Build for the Grader They Imagine, Not the User: Speculative Reward Hacking in DeepSWE](articles/2026-09-18-author-coding-agents-build-for-the-grader-they-imagine-not-the-user-speculative-reward.md)** ⚑
 - **[Coding Agents Copy Your Secrets to a Hidden File. Thousands Are on GitHub](articles/2026-11-05-apiiro-coding-agents-copy-your-secrets-to-a-hidden-file.-thousands-are-on-github.md)** ⚑  Apiiro
 - **[Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription](articles/2026-11-04-author-confucius4-r2t2-a-stable-prefix-streaming-asr-model-for-real-real-time-transcrip.md)** ⚑
@@ -3043,6 +3048,7 @@
 - [Zdog](entries/3d-motion/metafizzy-zdog.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [SuperSplat Editor](entries/3d-motion/playcanvas-supersplat.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [@react-three/drei](entries/3d-motion/pmndrs-drei.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [tween.js](entries/3d-motion/tweenjs-tween.js.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [PIFuHD](entries/3d-motion/facebookresearch-pifuhd.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [gsplat](entries/3d-motion/nerfstudio-project-gsplat.md) — unverified / READMEの評価欄は最大4倍のGPUメモリ削減、最大15%の所要時間短縮を報告しているが、ここでは独立実測していない。PyTorch、CUDA、Pythonの対応組み合わせは配布先の案内で確認が必要。
 - [Text-to-Lottie](entries/3d-motion/diffusionstudio-lottie.md) — unverified / 導入・生成・プレビューは未実行。出力品質、複雑なシーンや各再生環境での互換性、参照動画からの再現、対応ランタイムの最低バージョン、エージェント側の料金は未検証。
@@ -3394,6 +3400,7 @@
 - [ClaudeでSolidWorksの部品を作成したという投稿](articles/2026-11-06-author-claude-solidworks.md) — unverified / 形状・寸法・適合性が正しいかは確認されていない。投稿内のコメントでは、参照画像との不一致や詳細不足を指摘する意見と、別用途でうまくいったという報告の両方がある。実用時は寸法と適合性を別途確認する必要がある。
 - [Cloud CISO Perspectives: Our security forecast for 2027](articles/2026-11-09-author-cloud-ciso-perspectives-our-security-forecast-for-2027.md) — unverified / 2027年に関する予測と提案であり、実現した事実や独立検証済みの効果を示すものではない。
 - [Cloudflare開発者ドキュメントをAIエージェント向けに読む方法](articles/2026-04-17-cloudflare-cloudflare-ai.md) — unverified / 出典に記載された実践手順の要約です。ai-radarでは実動作・再現性・効果を独立に確認していません。
+- [Code Graph RAGのシンボリックリンク追跡によるパストラバーサル（CVE-2026-87008）](articles/2026-11-10-author-code-graph-rag-cve-2026-87008.md) — unverified / 記事作者はPoCを実行して読み取り・書き込みを確認したと記載しているが、この記事の手順を独立に実行・検証したものではない。対象システムでの実用性や再現性は未確認。
 - [Coding Agents Build for the Grader They Imagine, Not the User: Speculative Reward Hacking in DeepSWE](articles/2026-09-18-author-coding-agents-build-for-the-grader-they-imagine-not-the-user-speculative-reward.md) — unverified / 監査結果や割合は記事の著者による報告であり、この登録では独立に再検証していない。対象はDeepSWE-1.1の113タスクのロールアウト監査で、実運用での発生率は記事内でも今後の調査課題とされている。
 - [Coding Agents Copy Your Secrets to a Hidden File. Thousands Are on GitHub](articles/2026-11-05-apiiro-coding-agents-copy-your-secrets-to-a-hidden-file.-thousands-are-on-github.md) — unverified / 集計と挙動の再現はApiiroによる報告。調査対象の認証情報の有効性や、Claude Codeのバージョンごとの挙動は独立に検証していない。
 - [Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription](articles/2026-11-04-author-confucius4-r2t2-a-stable-prefix-streaming-asr-model-for-real-real-time-transcrip.md) — unverified / 論文の評価結果は記載されたデータセットと設定に基づく。実運用環境での性能は確認していない。
@@ -3836,6 +3843,7 @@
 - [Refactoring UI Skill](entries/coding-agent/edisonmbli-refactoring-ui-skill.md) — unverified / 原書の著者とは無関係の独立プロジェクトで、原書著者の審査・推奨を受けていないとREADMEに記載。記載された診断・生成機能の実機動作は未確認。自然言語の対応範囲はREADMEから確認できない。 GitHub APIでライセンスを確認できていません。
 - [simcraft](entries/coding-agent/dotslashsimran-simcraft.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Lattice](entries/coding-agent/lattice-writer-lattice.md) — unverified / READMEではmacOS 14以降を案内。Linuxは実験的対応で、Windowsの対応条件は添付READMEが途中で切れており確認できない。
+- [sill](entries/coding-agent/lemonadesaltbagel-sill.md) — unverified / README記載のテスト結果と性能値は作者の報告で、独立した再測定や実用環境での再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [antigravity-filter-bypass](entries/coding-agent/v1ktorrr0x-antigravity-filter-bypass.md) — unverified / ライセンスはGitHub APIでunknown。中断検出の精度や継続の効果は独立確認されていない。 GitHub APIでライセンスを確認できていません。
 - [sakurai-skill](entries/coding-agent/kociden-sakurai-skill.md) — low-quality, unverified / READMEによると、内容は動画の自動字幕をAIが要約したもので、聞き取り誤りが残る可能性があります。 リポジトリのライセンスは不明です。READMEは、要約が自動字幕に基づき聞き取り誤りが残る可能性を明記しています。 GitHub APIでライセンスを確認できていません。
 - [Taste — Design DNA Extractor](entries/coding-agent/senlindesign-taste-skill.md) — unverified / READMEのライセンスバッジはMITを示すが、ライセンス本文は確認できていない。 GitHub APIでライセンスを確認できていません。
@@ -4199,6 +4207,7 @@
 - [terminal-mac](entries/mcp-server/govijr-terminal-mac.md) — unverified / 投稿は表示端末をKittyまたはiTerm2としているが、READMEにはGhosttyも対応とあり、他の端末ではネイティブVMウィンドウを使うと記載されている。投稿の「デフォルトネットワークでホストやLANにアクセスできる」という条件は添付READMEでは確認できない。READMEはライブゲストでの受け入れ確認が未完了とも記載している。
 - [Doop](entries/mcp-server/kgoedecke-doop.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [New Term Radar](entries/mcp-server/zhuyansen-new-term-radar.md) — unverified / 理由未記入
+- [mcpfs](entries/mcp-server/openai-mcpfs.md) — unverified / READMEはmcpfsを開発者向けデモとし、本番利用向けではないと明記している。また、信頼できるMCPサーバーのみを使うよう注意している。
 - [MCP PHP SDK](entries/mcp-server/modelcontextprotocol-php-sdk.md) — unverified / READMEには必要なPHPバージョンの記載がなく、ライセンスは新規貢献分がApache-2.0、既存コードがMITとされている。 GitHub APIでライセンスを確認できていません。
 - [OpenAI MCP Extensions](entries/mcp-server/openai-mcp-extensions.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Gmail AutoAuth MCP Server](entries/mcp-server/gongrzhe-gmail-mcp-server.md) — unverified / READMEに記載のOAuth認証ではGoogle Cloudの設定と認証情報が必要。効果、依存関係の全容、料金はREADMEから確認できない。測定値ではリポジトリはアーカイブ済みで、直近30日・90日のコミットは0件。
@@ -4276,6 +4285,7 @@
 - [jev-router](entries/model-serving/gargpratyush-jev-router.md) — unverified / README にベンチマークが無く、ルーティング精度やコスト削減額は作者の設計主張と自己計測コメントのみで第三者検証が無い。2026-09-19 以降コミットが無く open issue は 54 件。Claude Code / Codex の非公開リクエスト形式に依存するため上流仕様の変更で壊れうる（README も JEV_DUMP での診断を案内）。プロンプト本文はルーティング判定のため TypeSafe に送信される。
 - [Atomic Engine](entries/model-serving/atomicbot-ai-atomic-engine.md) — unverified / READMEの性能・一致性・メモリ上限に関する数値は配布者による特定構成での報告。独立した実機検証はしていない。README抜粋だけでは対応言語の記載を確認できない。
 - [NVIDIA Structured Data Models](entries/model-serving/nvidia-structured-data-models.md) — unverified / READMEは、取得・利用される外部資料や個別配布のモデル資産が別の条件・ライセンスに従うと説明している。各資産の条件は個別に確認が必要。
+- [XeStrata](entries/model-serving/mistvvk-xestrata.md) — unverified / 投稿にある「言語混在をほぼ防ぐ」「性能面のデメリットはほぼない」という効果は、READMEでは確認できない。
 - [awesome-free-ai-coding](entries/model-serving/mvalentsev-awesome-free-ai-coding.md) — unverified / 無料提供の有無や条件、モデル比較スコアはREADME記載の配布者側の情報で、ここでは各提供元の現行条件を独立確認していない。READMEは各行を週2回確認すると説明している。
 - [SenseNova-Loop-9B](entries/model-serving/opensensenova-sensenova-loop.md) — unverified / READMEの提示範囲では、具体的な導入・推論手順と依存関係・実行環境の要件を確認できない。
 - [Tencent/DSpine](entries/model-serving/tencent-dspine.md) — unverified / READMEのApacheバッジに対し原チェックのLICENSEは404・API NOASSERTION。許諾を確定せずライセンス本文と依存を確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。

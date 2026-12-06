@@ -1,5 +1,5 @@
 {
-  "count": 2545,
+  "count": 2550,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -780,6 +780,37 @@
       "last_release_at": "2026-09-25",
       "path": "entries/3d-motion/pmndrs-drei.md",
       "summary": "@react-three/fiber向けのヘルパーおよび機能を備えた抽象化コンポーネントを提供する。READMEにはカメラ、操作コントロール、ローダー、シェーダー、パフォーマンス関連コンポーネントなどが掲載されている。出典: https://github.com/pmndrs/drei"
+    },
+    {
+      "name": "tween.js",
+      "genre": "3d-motion",
+      "url": "https://github.com/tweenjs/tween.js",
+      "repo": "tweenjs/tween.js",
+      "license": "unknown",
+      "stars": 10178,
+      "language": "TypeScript",
+      "created": "2010-05-28",
+      "updated": "2026-11-27",
+      "forks": 1401,
+      "open_issues": 13,
+      "commits_30d": 43,
+      "commit_cadence": "daily",
+      "commits_90d": 86,
+      "size_kb": 18555,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/renproton/status/2129273503337877746"
+      ],
+      "fetched_at": "2026-12-06T02:40:23.429241+00:00",
+      "path": "entries/3d-motion/tweenjs-tween.js.md",
+      "summary": "公式READMEは、オブジェクトのプロパティを補間するJavaScript（TypeScript）製のtweenエンジンと説明している。例では座標オブジェクトを1秒で目標値へ補間し、Quadratic.InOutのeasingを指定して、更新時にCSS transformを設定する。READMEの説明では、独自のアニメ"
     },
     {
       "name": "PIFuHD",
@@ -13973,6 +14004,24 @@
       "path": "articles/2026-04-17-cloudflare-cloudflare-ai.md"
     },
     {
+      "name": "Code Graph RAGのシンボリックリンク追跡によるパストラバーサル（CVE-2026-87008）",
+      "genre": "article",
+      "url": "https://dailycve.com/code-graph-rag-path-traversal-cve-2026-87008-high-dc-nov2026-4311/",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事作者はPoCを実行して読み取り・書き込みを確認したと記載しているが、この記事の手順を独立に実行・検証したものではない。対象システムでの実用性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/dailycve/status/2119983045461647414"
+      ],
+      "fetched_at": "2026-12-06T02:46:12.045978+00:00",
+      "path": "articles/2026-11-10-author-code-graph-rag-cve-2026-87008.md"
+    },
+    {
       "name": "Coding Agents Build for the Grader They Imagine, Not the User: Speculative Reward Hacking in DeepSWE",
       "genre": "article",
       "url": "https://joinhandshake.com/research/ai/deepswe-reward-hacking/",
@@ -26138,6 +26187,37 @@
       "fetched_at": "2026-11-22T15:52:16.284000+00:00",
       "path": "entries/coding-agent/lattice-writer-lattice.md",
       "summary": "LaTeX原稿とPDFの並列表示、入力補完・診断、SyncTeX、TeX Liveによるビルド、原稿のビジュアル編集、テンプレート、arXiv向けZIP出力を備えるとREADMEに記載。選択範囲の校正・推敲、注釈からの改稿提案、文献管理や引用チェック、Overleafとの双方向同期、Markdown・ホワイトボード・H"
+    },
+    {
+      "name": "sill",
+      "genre": "coding-agent",
+      "url": "https://github.com/lemonadesaltbagel/sill",
+      "repo": "lemonadesaltbagel/sill",
+      "license": "unknown",
+      "stars": 546,
+      "language": "Rust",
+      "created": "2026-10-23",
+      "updated": "2026-11-04",
+      "forks": 103,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 25,
+      "size_kb": 3368,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のテスト結果と性能値は作者の報告で、独立した再測定や実用環境での再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/Ryrenz/status/2120790213148496219"
+      ],
+      "fetched_at": "2026-12-06T02:49:42.900088+00:00",
+      "path": "entries/coding-agent/lemonadesaltbagel-sill.md",
+      "summary": "公式READMEでは、sillはWindows上で動くドロップインのbash.exeとして説明されている。Claude Code、opencode、Codexへの接続に加え、Codex CLIやGemini CLIなどからMCPサーバーとして利用する方法が記載されている。READMEは、引数・パス・文字コードの扱いや、"
     },
     {
       "name": "antigravity-filter-bypass",
@@ -39114,6 +39194,37 @@
       "summary": "X、Hugging Face、GitHub、サイトマップから新しい名称の候補を集め、検索語候補を含むレポートを生成する。MCPでは保存済み候補の参照、指定した名称の検索語調査、収集処理の起動ができる。"
     },
     {
+      "name": "mcpfs",
+      "genre": "mcp-server",
+      "url": "https://github.com/openai/mcpfs",
+      "repo": "openai/mcpfs",
+      "license": "Apache-2.0",
+      "stars": 1770,
+      "language": "Rust",
+      "created": "2026-12-01",
+      "updated": "2026-12-01",
+      "forks": 88,
+      "open_issues": 24,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 121,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはmcpfsを開発者向けデモとし、本番利用向けではないと明記している。また、信頼できるMCPサーバーのみを使うよう注意している。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/mathieu_brglt/status/2128986533965525300"
+      ],
+      "fetched_at": "2026-12-06T02:44:34.351869+00:00",
+      "path": "entries/mcp-server/openai-mcpfs.md",
+      "summary": "公式READMEによると、MCPサーバーを読み取り専用ファイルシステムとして公開する。リソースやスキルを通常のUnixツールで読み、マウントしたツールを名前付きオプションまたはJSON入力でシェルコマンドとして実行できる。Linux FUSEでローカルにマウントする方式と、vhost-user virtio-fs経由で"
+    },
+    {
       "name": "MCP PHP SDK",
       "genre": "mcp-server",
       "url": "https://github.com/modelcontextprotocol/php-sdk",
@@ -41964,6 +42075,37 @@
       "type": "repo",
       "path": "entries/model-serving/prefrontal-ai-latent-sparse-attention.md",
       "summary": "**超長文脈のための疎な注意機構**。キーを学習された潜在空間で階層的にクラスタリングし、各クエリは個々のキーではなく**クラスタの重心**を採点して、選んだ長距離キーだけを見る。FAISS を使ったクラスタベースのベクトル検索を attention の内側でやるイメージ。"
+    },
+    {
+      "name": "XeStrata",
+      "genre": "model-serving",
+      "url": "https://github.com/MistVVK/XeStrata",
+      "repo": "MistVVK/XeStrata",
+      "license": "LGPL-3.0",
+      "stars": 449,
+      "language": "C++",
+      "created": "2026-09-29",
+      "updated": "2026-12-05",
+      "forks": 33,
+      "open_issues": 30,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 191523,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「言語混在をほぼ防ぐ」「性能面のデメリットはほぼない」という効果は、READMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/maruru_289/status/2129343032143327600"
+      ],
+      "fetched_at": "2026-12-06T02:35:45.668835+00:00",
+      "path": "entries/model-serving/mistvvk-xestrata.md",
+      "summary": "単一PC上でチャット、コーディングエージェントAPI、画像生成・編集、動画処理、翻訳、LoRA学習などを提供するローカルAIプラットフォーム。READMEはQwen4-35B-A3BとローカルGGUFの利用に対応すると記載している。"
     },
     {
       "repo": "JakeATX/llamAmpere",
