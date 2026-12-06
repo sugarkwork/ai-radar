@@ -1,5 +1,5 @@
 {
-  "count": 2538,
+  "count": 2540,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -24724,6 +24724,37 @@
       "summary": "READMEによると、Nezhaは複数プロジェクトのClaude Code／Codexセッション管理、タスク通知、会話内容の閲覧とResume、Git操作、Git Worktree、コード・Markdown編集、Skill管理を一つの画面にまとめるデスクトップIDE。これらはREADMEの説明であり、個別機能の実機動作"
     },
     {
+      "name": "deja-vu",
+      "genre": "coding-agent",
+      "url": "https://github.com/vshulcz/deja-vu",
+      "repo": "vshulcz/deja-vu",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は対応対象を43 coding agentsとする一方、公式READMEは53 coding agentsとしている。 READMEに記載された性能値や機能の実用性・再現性は独立確認していない。投稿文は対応エージェント数を43、READMEは53としており、対象数の説明に食い違いがある。",
+      "stars": 1743,
+      "forks": 202,
+      "open_issues": 11,
+      "size_kb": 64684,
+      "language": "Go",
+      "created": "2026-07-14",
+      "updated": "2026-12-05",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/dextune/status/2120788687973687654"
+      ],
+      "fetched_at": "2026-12-06T00:22:00.642856+00:00",
+      "path": "entries/coding-agent/vshulcz-deja-vu.md",
+      "summary": "READMEは、ディスク上のcoding agent履歴をローカルで検索し、エージェント間でgoalや判断、作業中の内容を引き継ぐCLIとして説明している。deja restore <file>で記録された編集範囲を復元し、deja blame <file>:<line>で行を書いた、または置き換えたセッションを調べる"
+    },
+    {
       "name": "OpenHarness",
       "genre": "coding-agent",
       "url": "https://github.com/autonomous-ai/openharness",
@@ -24948,6 +24979,37 @@
       "fetched_at": "2026-11-26T18:14:56.740804+00:00",
       "path": "entries/coding-agent/kubai087-kubai-icons.md",
       "summary": "Claude Code、Codexなどのコーディングエージェントにアイコン作成スキルを導入し、製品に合わせたアニメーションアイコンを描かせられます。READMEでは、レイヤー、ツートーン、線画の3スタイル、React・Vue・JavaScript・Web Components向けパッケージ、静的SVGを案内しています。"
+    },
+    {
+      "name": "lot-map",
+      "genre": "coding-agent",
+      "url": "https://github.com/alexeyw/lot-map",
+      "repo": "alexeyw/lot-map",
+      "license": "MIT",
+      "stars": 1256,
+      "language": "TypeScript",
+      "created": "2026-11-09",
+      "updated": "2026-12-05",
+      "forks": 137,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 40549,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での動作や再現性は独立確認していない。READMEによるとmacOS上のClaude Code 2.1.321で構築・テストされ、WindowsとLinuxは利用者から動作報告がある。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/awe0_io/status/2120789038450036797"
+      ],
+      "fetched_at": "2026-12-06T00:23:00.517262+00:00",
+      "path": "entries/coding-agent/alexeyw-lot-map.md",
+      "summary": "READMEによると、Claude Codeのツール呼び出し、モデル処理、フック、スキルなどを、チャット横のリアルタイム地図として表示するプラグイン。ファイル、シェル、ネットワーク、ブラウザー、エージェント等の操作が対応するステーションに表示され、エラーや拒否は赤く示される。READMEはローカルで動作し、情報を外部送"
     },
     {
       "name": "OpenAI CLI",
