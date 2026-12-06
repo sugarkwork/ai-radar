@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2604 件 — リポジトリ 1924, リンク集 148, 記事 463, モデル 55, プロンプト 14 / ⚑ 要確認 2204 件
+収録 2608 件 — リポジトリ 1926, リンク集 148, 記事 465, モデル 55, プロンプト 14 / ⚑ 要確認 2208 件
 
-## リポジトリ（1924）
+## リポジトリ（1926）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -908,7 +908,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-06 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-06 | unknown |
 
-### エージェント基盤・スキル集（204）
+### エージェント基盤・スキル集（205）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -996,6 +996,7 @@
 | [dsh-purge Community](entries/agent-framework/kingcharleslzy-ai-dsh-purge.md) ⚑ | 11,654 | 4,563 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-06 | MIT |
 | [InkOS](entries/agent-framework/narcooo-inkos.md) | 11,412 | 2,055 | 月次 | 0 | 2026-10-24 | 2026-11-23 | 2026-12-06 | AGPL-3.0 |
 | [AutoHarness](entries/agent-framework/tigerless-labs-autoharness.md) ⚑ | 11,141 | 671 | 毎日 | 88 | 2026-11-12 | 2026-11-23 | 2026-12-06 | MIT |
+| [Mika](entries/agent-framework/wangzan101-mika.md) ⚑ | 10,873 | 2,393 | 毎日 | 100+ | 2026-12-06 | 2026-12-06 | 2026-12-06 | Apache-2.0 |
 | [ADK Recipes](entries/agent-framework/google-adk-recipes.md) ⚑ | 10,731 | 2,976 | 毎日 | 24 | 2026-12-02 | 2026-12-03 | 2026-12-06 | Apache-2.0 |
 | [zhu1090093659/dsh-web](entries/agent-framework/zhu1090093659-dsh-web.md) ⚑ | 10,613 | 649 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-06 | Apache-2.0 |
 | [PinchTab](entries/agent-framework/pinchtab-pinchtab.md) ⚑ | 10,607 | 788 | 月次 | 0 | 2026-11-24 | 2026-11-25 | 2026-12-06 | MIT |
@@ -1702,7 +1703,7 @@
 | [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-11-23 | 2026-11-23 | 2026-12-06 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-06 | MIT |
 
-### 音声・TTS（61）
+### 音声・TTS（62）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1751,6 +1752,7 @@
 | [ElevenLabs Skills](entries/tts-audio/elevenlabs-skills.md) ⚑ | 547 | 94 | 週次 | 13 | 2026-11-04 | 2026-11-10 | 2026-12-06 | MIT |
 | [OpenSpline](entries/tts-audio/openspline-openspline.md) ⚑ | 433 | 54 | 週次 | 10 | 2026-11-14 | 2026-11-22 | 2026-12-06 | MIT |
 | [speech.cpp](entries/tts-audio/nyosegawa-speech.cpp.md) ⚑ | 406 | 28 | 毎日 | 52 | 2026-11-14 | 2026-11-14 | 2026-12-06 | MIT |
+| [ZONOS3-Mini](entries/tts-audio/zyphra-zonos3-mini.md) ⚑ | 394 | 55 | 毎日 | 97 | 2026-12-04 | 2026-12-06 | 2026-12-06 | MIT |
 | [Manim Voiceover](entries/tts-audio/manimcommunity-manim-voiceover.md) | 328 | 86 | 停滞 | 0 | 2026-06-15 | 2026-11-22 | 2026-12-06 | MIT |
 | [Mirli (旧 Soundbox)](entries/tts-audio/hamsanders-soundbox.md) ⚑ | 240 | 24 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-06 | unknown |
 | [Persian ASR: Nemotron streaming, fine-tuned for Persian (Farsi)](entries/tts-audio/mallahyari-nemotron-asr-streaming-farsi.md) ⚑ | 96 | 9 | 月次 | 0 | 2026-10-03 | 2026-11-18 | 2026-12-06 | Apache-2.0 |
@@ -2564,9 +2566,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（463）
+## 記事（465）
 
-### 記事（390）
+### 記事（391）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2886,6 +2888,7 @@
 - **[あっすん逮捕の風営法違反（無許可営業）とは｜「接待の許可」と午前1時の壁、罰則は5年以下・1,000万円以下に](articles/2026-11-16-author-1-5-1-000.md)** ⚑
 - **[お名前.com デスクトップクラウドの不正アクセスとFX口座の不正利用](articles/2026-10-23-author-com-fx.md)**
 - **[お名前.com デスクトップクラウド不正アクセスと能動的サイバー防御要請を考察する記事](articles/2026-10-24-author-com.md)** ⚑
+- **[めーぷるのMuseライフログ構成を紹介する投稿](articles/2026-11-11-author-muse.md)** ⚑
 - **[アマゾン、新AI買い物アシスタント「Alexa for Shopping」を日本展開](articles/2026-11-12-author-ai-alexa-for-shopping.md)**
 - **[インフルエンザの学級閉鎖が増える冬の換気｜CO2モニターで「換気が足りているか」を数字で見る](articles/2026-11-19-author-co2.md)** ⚑
 - **[ウォーレン・バフェットの言葉を20個紹介するX記事](articles/2026-12-01-author-20-x.md)** ⚑
@@ -2994,13 +2997,14 @@
 - **[Solvaix MEP・Claude間取り図からの設計事例](articles/2026-11-09-https-x.com-taziku_co-status-2119267211206635743.md)** ⚑  @taziku_co
 - **[白素体とプロンプトの同時変更による3方向比較（記事54）](articles/2026-11-09-https-make-profit.net-2026-11-06-genai-lab-54-blender-mixamo-h3-soft-body-mannequin-three-angles-regenerated.md)** ⚑  @Phantom_202601
 
-### 音声・TTS（7）
+### 音声・TTS（8）
 
 - **[Introducing Chariot-1-TTS-Multilingual](articles/2026-11-12-author-introducing-chariot-1-tts-multilingual.md)** ⚑
 - **[Museで既存動画へ声を付ける制作メモ（18+注意）](articles/2026-11-09-memuringo7544-muse-video-voiceover.md)** ⚑  @memuringo7544
 - **[Muse・無料GPUによるYuE2実行手順（本文未取得）](articles/2026-11-09-https-x.com-i-article-2118941631386996736.md)** ⚑  @Eris_Create_Lab
 - **[Muse内Irodori音声ライブラリ制作事例](articles/2026-11-09-https-x.com-memuringo7544-status-2118972621866012726.md)** ⚑  @memuringo7544
 - **[Quantifying and Bridging the Spoken–Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](articles/2026-11-27-author-quantifying-and-bridging-the-spoken-written-vocabulary-gap-in-japanese-tts-with.md)** ⚑
+- **[ZONOS3-Mini GGUF 既定音声の設定と話者ID一覧](articles/2026-11-30-author-zonos3-mini-gguf-id.md)** ⚑
 - **[成人向けSEライブラリの分類・検索UI制作事例](articles/2026-11-09-https-x.com-de_nier_ai-status-2119342412611068332.md)** ⚑  @memuringo7544
 - **[音声を短文分割生成し接合部を調整する運用メモ](articles/2026-11-09-topic-ai_1610-audio-segment-join.md)** ⚑  @ai_1610
 
@@ -3289,6 +3293,7 @@
 - [MemOS 2.0 Stardust（星尘）](entries/agent-framework/memtensor-memos.md) — unverified / README内のCloud APIサンプルは一部が伏字・破損しており、そのまま実行できる状態ではありません。セルフホスト手順ではAPIキーの設定が必要とされています。ベンチマーク値や効果はREADMEでのプロジェクト側の報告であり、独立検証としては確認していません。
 - [dsh-purge Community](entries/agent-framework/kingcharleslzy-ai-dsh-purge.md) — unverified / 一次資料で未確認: 依存関係。
 - [AutoHarness](entries/agent-framework/tigerless-labs-autoharness.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Mika](entries/agent-framework/wangzan101-mika.md) — unverified / 実用性と再現性は独立確認していない。READMEのセットアップ手順の詳細は提供された抜粋に含まれていないため、導入の具体的な設定手順は未確認。
 - [ADK Recipes](entries/agent-framework/google-adk-recipes.md) — unverified / READMEでは、レシピはデモおよび出発点向けで、本番利用向けではないと説明されています。Googleの公式サポート対象でもありません。
 - [zhu1090093659/dsh-web](entries/agent-framework/zhu1090093659-dsh-web.md) — unverified / 10選への掲載とGitHub実在確認は動作試験ではない。外部公開時の安全性・セッション保持・料金は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [PinchTab](entries/agent-framework/pinchtab-pinchtab.md) — unverified / 非ローカル環境での運用は、トークン、ネットワーク境界、TLS、公開するエンドポイントの保護が必要とREADMEに記載。公開インターネットへの直接公開は推奨されていない。
@@ -3662,6 +3667,7 @@
 - [〖オモコロ杯〗プロ漫画家に聞く漫画のコツ](articles/2026-11-23-author-fd4c68b6.md) — unverified / 助言は対談内での参加者の見解であり、応募作の受賞や作品の成果を保証するものではありません。
 - [あっすん逮捕の風営法違反（無許可営業）とは｜「接待の許可」と午前1時の壁、罰則は5年以下・1,000万円以下に](articles/2026-11-16-author-1-5-1-000.md) — unverified / 記事が報道をもとに述べる逮捕容疑・店舗の営業実態・午前1時までの地域規制は、今回確認した法令・国会資料では個別事案まで裏付けていない。記事中の国会委員会答弁の日付は2025年4月1日とされるが、記事にリンクされた答弁資料は2025年5月14日開催の記録で、日付の食い違いがある。
 - [お名前.com デスクトップクラウド不正アクセスと能動的サイバー防御要請を考察する記事](articles/2026-10-24-author-com.md) — unverified / 全VPS共通の管理アカウントやRDPドライブ共有などの設計上の指摘は、記事内でも攻撃者を名乗る者の主張として扱われており、GMOの公表資料で確認された原因ではない。記事の能動的サイバー防御に関する制度解釈は著者の見解であり、参議院資料は質疑の開催を確認する資料であって、記事中の引用答弁全文の照合には至っていない。
+- [めーぷるのMuseライフログ構成を紹介する投稿](articles/2026-11-11-author-muse.md) — unverified / 機密性の高い会話・位置・健康・金融等の記録を扱う構成。投稿に記された各連携や自動処理の実用性・再現性は独立確認していない。
 - [インフルエンザの学級閉鎖が増える冬の換気｜CO2モニターで「換気が足りているか」を数字で見る](articles/2026-11-19-author-co2.md) — unverified / 記事URLは移転案内を表示しており、記事本文は一次資料の検索結果に残る内容で確認した。記事中の製品仕様と名古屋市の学級閉鎖件数は独立確認していない。
 - [ウォーレン・バフェットの言葉を20個紹介するX記事](articles/2026-12-01-author-20-x.md) — unverified / 「28歳で億に到達した」という体験談や、紹介された言葉がバフェット本人の発言であることは独立に確認していない。記事は一部の言葉について出典不明と説明している。個別の投資判断や成果を裏付ける資料ではない。
 - [エージェント記憶をイベントログ検索で構成する設計とベンチマーク報告](articles/2026-12-02-author-25ccf90f.md) — unverified / 実験結果はHatcheryの著者による報告で、独立した再現確認はない。記事は比較対象の一部が自己申告値であることを明記しており、提案する階層型メモリ設計の実装・性能評価は今後の課題としている。
@@ -5089,6 +5095,7 @@
 - [ElevenLabs Skills](entries/tts-audio/elevenlabs-skills.md) — unverified / 最新リリースのタグと公開日時は確認できなかった。スキルの起動、生成音の品質・所要時間、個別API機能の課金条件と生成物の商用利用条件は未検証。
 - [OpenSpline](entries/tts-audio/openspline-openspline.md) — unverified / セルフホストではLinux/WSL2とNVIDIA GPUが必要とREADMEに記載。BlackwellおよびAmpere以前のGPUでは推論のハードウェア検証が必要とも記載されています。
 - [speech.cpp](entries/tts-audio/nyosegawa-speech.cpp.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [ZONOS3-Mini](entries/tts-audio/zyphra-zonos3-mini.md) — unverified / 一次資料で未確認: 技術背景。
 - [Mirli (旧 Soundbox)](entries/tts-audio/hamsanders-soundbox.md) — unverified / GitHub APIのライセンス値はunknownだが、READMEはMITと記載。実際のモデルごとの利用条件はモデルのライセンス表示を確認する必要がある。 GitHub APIでライセンスを確認できていません。
 - [Persian ASR: Nemotron streaming, fine-tuned for Persian (Farsi)](entries/tts-audio/mallahyari-nemotron-asr-streaming-farsi.md) — unverified / 評価値はREADMEに記載された作者報告であり、独立に再測定していない。モデル重みはApache-2.0ではなく、README記載のOpenMDW-1.1。
 - [WaveGen](entries/tts-audio/sh-lee-prml-wavegen.md) — unverified / ライセンスはGitHub APIでunknown。READMEの確認できた範囲にもライセンス条件の記載がないため、利用条件は不明。 GitHub APIでライセンスを確認できていません。
@@ -5111,6 +5118,7 @@
 - [Quantifying and Bridging the Spoken–Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](articles/2026-11-27-author-quantifying-and-bridging-the-spoken-written-vocabulary-gap-in-japanese-tts-with.md) — unverified / HTR Datasetの一般公開状況は、確認した論文ページでは確認できていません。精度改善値は論文内の特定モデル・ベンチマークでの報告です。
 - [Sophon-Realtime v1モデル群案内（重み無し）](links/tts-audio/https-huggingface.co-adventists-ai-sophon-realtime-v1.md) — unverified / モデル型ではなく案内リンクとして記録。共通brainと別音声モデル、E2E研究プレビューを区別し、案内だけで全版が入手可能としない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [SoundCloud（AIタグ機能の主張未確認）](links/tts-audio/https-soundcloud.com.md) — unverified / 独立したAIタグ付けツールとしての実体は原チェックでは裏付けられない。現行のAI機能・有料条件は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [ZONOS3-Mini GGUF 既定音声の設定と話者ID一覧](articles/2026-11-30-author-zonos3-mini-gguf-id.md) — unverified / unverified。README記載の設定手順と既定音声の動作は実用・再現性を独立確認していない。
 - [adventists-ai/Sophon-Realtime-32B-Flash](models/tts-audio/adventists-ai-sophon-realtime-32b-flash.md) — unverified / 初音声0.31秒・VoiceBench82.8は配布元の測定。全版が同じ音声品質・遅延ではなく、第三者構成要素の条件も確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [adventists-ai/Sophon-Realtime-32B-Tag](models/tts-audio/adventists-ai-sophon-realtime-32b-tag.md) — unverified / 初音声約0.6秒・VoiceBench82.8は配布元の測定。Apache-2.0表記でもNOTICEの第三者構成要素を確認。日本語対応と実機動作は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [irodori_md / aegigoe-specs v4 成人向け音声演技仕様パック](links/tts-audio/https-note.com-dr1610-n-nb70662a06f7d.md) — unverified / 18+ / NSFW。露骨な本文・音声・プロンプトは転載しない。配布内容・安全性・再配布と商用条件は未確認。声の権利と基底TTSの条件は別。 当方でインストール・推論・生成・ベンチ再現はしていない。

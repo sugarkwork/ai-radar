@@ -1,5 +1,5 @@
 {
-  "count": 2604,
+  "count": 2608,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8473,6 +8473,37 @@
       "last_release_at": "",
       "path": "entries/agent-framework/tigerless-labs-autoharness.md",
       "summary": "Claude Codeのプラグインとして、作業セッションからスキルを作成し、同じシナリオのスキルを統合し、後続の利用状況に応じて更新・整理する。プラグインが生成したスキルだけを対象とし、セッション開始時にそれらの一覧を表示する。作成・更新の判断はスキルごとの台帳に記録される。READMEは、スキルの存続判定を後続ターン"
+    },
+    {
+      "name": "Mika",
+      "genre": "agent-framework",
+      "url": "https://github.com/wangzan101/Mika",
+      "repo": "wangzan101/Mika",
+      "license": "Apache-2.0",
+      "stars": 10873,
+      "language": "Kotlin",
+      "created": "2026-10-29",
+      "updated": "2026-12-06",
+      "forks": 2393,
+      "open_issues": 32,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 454457,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性と再現性は独立確認していない。READMEのセットアップ手順の詳細は提供された抜粋に含まれていないため、導入の具体的な設定手順は未確認。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120820648826359832"
+      ],
+      "fetched_at": "2026-12-06T17:10:35.587346+00:00",
+      "path": "entries/agent-framework/wangzan101-mika.md",
+      "summary": "公式READMEは、画面を読み取ってスマートフォン上のアプリを操作すること、バックグラウンド画面で動作すること、Web閲覧、ファイル処理、Python実行、画像・動画生成、通話、定期タスクなどを機能として説明している。READMEにはアプリ操作やWeb比較などのデモが掲載されている。これらはREADMEおよび作者側の説"
     },
     {
       "name": "ADK Recipes",
@@ -18629,6 +18660,24 @@
       ],
       "fetched_at": "2026-12-04T11:23:10.432090+00:00",
       "path": "articles/2026-10-24-author-com.md"
+    },
+    {
+      "name": "めーぷるのMuseライフログ構成を紹介する投稿",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2120649023715733741",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機密性の高い会話・位置・健康・金融等の記録を扱う構成。投稿に記された各連携や自動処理の実用性・再現性は独立確認していない。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/tetumemo/status/2120820723661066681"
+      ],
+      "fetched_at": "2026-12-06T17:18:39.506673+00:00",
+      "path": "articles/2026-11-11-author-muse.md"
     },
     {
       "name": "アマゾン、新AI買い物アシスタント「Alexa for Shopping」を日本展開",
@@ -68659,6 +68708,37 @@
       "summary": "音声合成、録音音声の文字起こし、発話区間検出、話者ダイアライゼーション、ノイズ除去、マイクのライブ文字起こしを提供する。HTTP経由でOpenAIの音声APIおよびRealtime文字起こしを提供する機能もREADMEに記載されている。出典: https://github.com/nyosegawa/speech.cp"
     },
     {
+      "name": "ZONOS3-Mini",
+      "genre": "tts-audio",
+      "url": "https://github.com/Zyphra/ZONOS3-Mini",
+      "repo": "Zyphra/ZONOS3-Mini",
+      "license": "MIT",
+      "stars": 394,
+      "language": "Python",
+      "created": "2026-10-29",
+      "updated": "2026-12-04",
+      "forks": 55,
+      "open_issues": 3,
+      "commits_30d": 97,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 45431,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120820657537585500"
+      ],
+      "fetched_at": "2026-12-06T17:11:12.313579+00:00",
+      "path": "entries/tts-audio/zyphra-zonos3-mini.md",
+      "summary": "READMEによると、HTTPサーバー、ブラウザー内WebGPUビルド、オフラインPython APIを提供するZONOS3-Miniの推論ランタイム。参照音声または登録済み話者の埋め込みを指定して音声を生成するAPIと、音声を段階的に返すストリーミング手順を掲載している。"
+    },
+    {
       "name": "Manim Voiceover",
       "genre": "tts-audio",
       "url": "https://github.com/ManimCommunity/manim-voiceover",
@@ -69378,6 +69458,24 @@
       "signup_required": "unknown",
       "path": "links/tts-audio/https-soundcloud.com.md",
       "summary": "SoundCloudの音楽配信プラットフォームを紹介するリンク。"
+    },
+    {
+      "name": "ZONOS3-Mini GGUF 既定音声の設定と話者ID一覧",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/Zyphra/ZONOS3-Mini/blob/main/gguf/voices/README.md",
+      "published": "2026-11-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。README記載の設定手順と既定音声の動作は実用・再現性を独立確認していない。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120820658787541072"
+      ],
+      "fetched_at": "2026-12-06T17:14:59.117211+00:00",
+      "path": "articles/2026-11-30-author-zonos3-mini-gguf-id.md"
     },
     {
       "type": "model",
