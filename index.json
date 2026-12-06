@@ -1,5 +1,5 @@
 {
-  "count": 2608,
+  "count": 2613,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7092,6 +7092,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/agent-framework/garrytan-gbrain.md",
       "summary": "明示的な事実とその出典を保存し、訂正や撤回を扱い、複数エージェントから同じ記憶を利用できる。キーワード検索から始め、意味検索、回答合成、バックグラウンド補強を追加できるとREADMEに記載。MCP経由の接続や、知識グラフによる関係検索も説明されている。"
+    },
+    {
+      "name": "ARTEX",
+      "genre": "agent-framework",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "repo": "BaaRai/ARTEX",
+      "license": "AGPL-3.0",
+      "stars": 33302,
+      "language": "Go",
+      "created": "2026-10-08",
+      "updated": "2026-12-06",
+      "forks": 11983,
+      "open_issues": 104,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 22357,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べるCookie/Tokenの同期、反射シェルによる再検証、並行スキャンの速度は、添付READMEの範囲では確認できない。機能としての記載と独立した動作確認は区別すること。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/mingzi206/status/2120823862481043478"
+      ],
+      "fetched_at": "2026-12-06T18:41:12.579062+00:00",
+      "path": "entries/agent-framework/baarai-artex.md",
+      "summary": "公式READMEは、プランナーが目標を分解し、ワーカーが実ツールを実行するセルフホスト型のLLM駆動侵入テスト基盤と説明している。資産グラフとタスクごとの探索グラフを連携させ、発見事項に根拠となるHTTPリクエストとレスポンスを関連付ける設計。スコープ制御、承認ゲート、予算制御も記載されている。これらはREADME上の"
     },
     {
       "name": "Composio",
@@ -15508,6 +15539,24 @@
       "path": "articles/2026-11-16-author-how-the-claude-code-team-thinks-about-verification.md"
     },
     {
+      "name": "How to Hand Your Entire Content Routine to Grok Bot and Stop Paying for It (Full Guide)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2119829434387558400",
+      "published": "2026-11-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "時間短縮や費用に関する数値は著者による報告・仮定に基づく説明で、独立した実測や一般的な成果としては確認できていません。記事は一部の計算を例示・試算と明記しています。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/Av1dlive/status/2120822226719228259"
+      ],
+      "fetched_at": "2026-12-06T18:39:59.768603+00:00",
+      "path": "articles/2026-11-06-author-how-to-hand-your-entire-content-routine-to-grok-bot-and-stop-paying-for-it-full.md"
+    },
+    {
       "name": "How to set up Claude",
       "genre": "article",
       "url": "https://ruben.substack.com/p/how-to-set-up-claude",
@@ -19697,6 +19746,24 @@
       ],
       "fetched_at": "2026-11-13T04:04:05+00:00",
       "path": "articles/2026-10-29-aiwarper-df0864a0.md"
+    },
+    {
+      "name": "無印良品「21年までクレカ番号で顧客を識別していた」　“全ケタ保有＆漏えい“巡り謝罪　削除漏れなぜ発生",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2611/12/2000003144/",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "カード情報へのアクセス可能性や削除漏れの原因、法令抵触の有無は記事時点で確定していない。記事は記者会見の報道であり、独立した技術検証ではない。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/tetumemo/status/2120822972395262119"
+      ],
+      "fetched_at": "2026-12-06T18:40:36.291761+00:00",
+      "path": "articles/2026-11-12-author-21.md"
     },
     {
       "name": "無印良品の不正アクセス・情報漏洩——MUJI Cardのクレジットカード番号16桁は、なぜ5年間も残っていたのか",
@@ -25839,6 +25906,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/artemnovitckii-claude-animation-skills.md",
       "summary": "Claude Codeのスキルとして、グラフ、地図ルート、分解図、ローポリやボクセルなど複数スタイルの縦型アニメーションを制作できる。短い仕様をもとにMP4（1080×1920、30 fps）とセーフエリア付きコンタクトシートを出力する手順が記載されている。解説動画向けのスキルでは、台本、ナレーション、字幕タイミング、"
+    },
+    {
+      "name": "Visualize",
+      "genre": "coding-agent",
+      "url": "https://github.com/Aaryan1524/Visualize",
+      "repo": "Aaryan1524/Visualize",
+      "license": "MIT",
+      "stars": 1112,
+      "language": "TypeScript",
+      "created": "2026-11-11",
+      "updated": "2026-12-06",
+      "forks": 129,
+      "open_issues": 16,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 132265,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はTCP handshakeを含む題材を3D可視化の例に含めるが、READMEはprotocolsを2D Tactile Conceptual Studioの対象に挙げる。投稿の3D対応の一般化をREADMEに合わせて訂正。 投稿はTCP handshakeを含む例を3D生成の対象として挙げているが、READMEではプロトコル等は2Dエンジンの対象とされている。投稿にある3D対応の一般化は確認できないため、本文では2D/3Dの対象をREADMEに沿って記載。README記載の生成・検証効果は作者の説明であり、独立検証ではない。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2129189223148421129"
+      ],
+      "fetched_at": "2026-12-06T18:39:18.145686+00:00",
+      "path": "entries/coding-agent/aaryan1524-visualize.md",
+      "summary": "公式READMEによると、物理的な機械・装置向けの3Dカットアウェイと、アルゴリズム、データ構造、プロトコル、分散システム等向けの2Dインタラクティブ表示を生成するエージェントスキル。READMEは単独で開けるオフラインHTML、音声ガイド、テーマ切替、調整スライダー、理解度確認チャレンジ等を機能として説明している。こ"
     },
     {
       "name": "Codex Slides",
@@ -59629,6 +59727,37 @@
       "fetched_at": "2026-11-27T10:26:03.141808+00:00",
       "path": "entries/other/tencent-hunyuan-hyra-results.md",
       "summary": "Hyraが科学、数学、工学、創作分野の課題で作成した成果物を参照できる。READMEによると、各フォルダには最終成果物があり、関連する場合は自己完結した再現用スクリプトも含まれる。README内にはAI4Scienceなどの成果例と比較値が掲載されている。"
+    },
+    {
+      "name": "RealWorldMC",
+      "genre": "other",
+      "url": "https://github.com/Teddy563/realworldmc",
+      "repo": "Teddy563/realworldmc",
+      "license": "Apache-2.0",
+      "stars": 266,
+      "language": "Java",
+      "created": "2026-10-09",
+      "updated": "2026-10-27",
+      "forks": 12,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 53,
+      "size_kb": 19494,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Google/Cesium等の認証情報が必要で、地図利用に費用が発生する場合があります。料金・利用上限はプロバイダーや利用状況に依存します。READMEによるとmacOS/LinuxではNode.js 22以上が必要で、これらのOSでのゲームプレイ試験は未完了です。他のMinecraftビルドは実験的で機能が少なく、Bedrock・モバイル・Forge・NeoForgeは非対応です。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/dextune/status/2120823920584454575"
+      ],
+      "fetched_at": "2026-12-06T18:42:13.027233+00:00",
+      "path": "entries/other/teddy563-realworldmc.md",
+      "summary": "Minecraft Java内で実世界の3D景観を飛行・探索し、地名または座標へ移動できます。Street Viewでは矢印に沿った移動、ブロック設置、Mob召喚が可能です。新しいワールドは100か所の地点から開始できます。月・火星の飛行は実験的で、歩ける地表はありません。"
     },
     {
       "name": "rea-toon",
