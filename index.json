@@ -1,5 +1,5 @@
 {
-  "count": 2621,
+  "count": 2622,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31313,6 +31313,37 @@
       "signup_required": "unknown",
       "path": "links/eval/https-huggingface.co-datasets-lyricccco-add-and-preserve.md",
       "summary": "画像の追加編集を重ねつつ未編集部分を保つ能力を測るAdd-and-Preserveベンチマークデータ。"
+    },
+    {
+      "name": "ComfyUI Quantization Bench community kit",
+      "genre": "eval",
+      "url": "https://github.com/LSDJesus/comfyui-quant-bench",
+      "repo": "LSDJesus/comfyui-quant-bench",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-10",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 38,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマーク手順、必要環境、配布モデルの容量、計測・結果提出方法は独立検証していない。計測値の再現性や比較可能性も未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120834917114290401"
+      ],
+      "fetched_at": "2026-12-06T21:19:19.970522+00:00",
+      "path": "entries/eval/lsdjesus-comfyui-quant-bench.md",
+      "summary": "READMEによると、Anima、Z-Image、MOSS-Image、Krea 2、SDXL/Illustriousの各モデルファミリーについて、利用可能な量子化形式とbf16原版を読み込み、ウォームアップ後に1024×1024画像を1枚生成して時間、モデルのGPU搭載量、ステップごとの精度チェックを記録する。REA"
     },
     {
       "type": "article",
