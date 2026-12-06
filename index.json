@@ -1,5 +1,5 @@
 {
-  "count": 2540,
+  "count": 2541,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11312,6 +11312,37 @@
       "type": "repo",
       "path": "entries/agent-framework/ruc-nlpir-coworkos.md",
       "summary": "**長期・人手を挟む作業のための cowork ハーネス**。人が AI エージェントと一緒に、計画から検証済みの成果物まで持っていく。対象はコード・調査・文書・プレゼン・CAD・Blender・科学計算のワークフロー。"
+    },
+    {
+      "name": "OmniAiLab AI 影视导演",
+      "genre": "agent-framework",
+      "url": "https://github.com/tomatoparkdao/omniailab-ai-director",
+      "repo": "tomatoparkdao/omniailab-ai-director",
+      "license": "MIT",
+      "stars": 180,
+      "language": "JavaScript",
+      "created": "2026-09-28",
+      "updated": "2026-10-16",
+      "forks": 33,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 28,
+      "size_kb": 20950,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明・対応環境・利用方法は配布者の記述であり、実用性や再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/awe0_io/status/2129102426515116086"
+      ],
+      "fetched_at": "2026-12-06T01:34:36.672010+00:00",
+      "path": "entries/agent-framework/tomatoparkdao-omniailab-ai-director.md",
+      "summary": "READMEによると、定稿脚本の解析から撮影スタイル、角色・道具・场景资产、分镜、视频提示词を経て制作物の生成・編集・書き出しまでを段階的に進めるSkill。写実・アニメーションに対応すると説明され、各段階に利用者の確認工程を設ける。"
     },
     {
       "repo": "brenoepics/video-to-skill",
