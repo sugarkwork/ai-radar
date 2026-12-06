@@ -1,5 +1,5 @@
 {
-  "count": 2553,
+  "count": 2556,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -71727,6 +71727,37 @@
       "summary": "長尺動画を複数のクリップに分割し、動画の縦横比を16:9から9:16などに変更する。READMEでは、文字起こしを基にクリップを探し、リサイズ時には現在の話者に焦点を合わせると説明している。"
     },
     {
+      "name": "tela",
+      "genre": "video-gen",
+      "url": "https://github.com/sfumato-ai/tela",
+      "repo": "sfumato-ai/tela",
+      "license": "unknown",
+      "stars": 631,
+      "language": "C++",
+      "created": "2026-11-29",
+      "updated": "2026-12-06",
+      "forks": 66,
+      "open_issues": 9,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 27022,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの速度・VRAM・品質の数値は作者側が示すベンチマーク結果で、独立した再測定はしていない。利用可能なREADME本文がQuickstartの手順部分を含まないため、最短手順の詳細は確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/linlin454136/status/2129085510438236583"
+      ],
+      "fetched_at": "2026-12-06T05:33:55.360207+00:00",
+      "path": "entries/video-gen/sfumato-ai-tela.md",
+      "summary": "公式READMEによると、telaはMiniMax-H3系モデル向けのC++20/CUDA推論エンジンで、動画・音声・静止画の生成を扱う。CLI（tela render、tela serve、tela doctor、tela quantize）、永続HTTPサーバー、Agent Skillを備えると説明されている。"
+    },
+    {
       "repo": "andyhuo520/vibe-knowledge",
       "name": "vibe-knowledge",
       "genre": "video-gen",
@@ -73004,6 +73035,37 @@
       "summary": "置換音声に合わせて動画の発話動作を編集する、音声駆動の動画吹き替えシステム。READMEでは、人物の外見・動き・シーンを保ちながら発話を置き換える設計、2ステップ推論、長尺動画向けの重複窓処理を説明している。"
     },
     {
+      "name": "mmh3",
+      "genre": "video-gen",
+      "url": "https://github.com/mmh3-org/mmh3",
+      "repo": "mmh3-org/mmh3",
+      "license": "MIT",
+      "stars": 56,
+      "language": "Rust",
+      "created": "2026-09-13",
+      "updated": "2026-11-22",
+      "forks": 20,
+      "open_issues": 0,
+      "commits_30d": 34,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 20696,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値はREADME記載のもので、独立した実測ではない。READMEの既定動画例はDGX Sparkで1344×768・124フレームを80秒、投稿の同条件の主張と一致する。必要なバックエンド前提条件の詳細はREADME冒頭からリンクされた各セットアップ文書をここでは確認していない。モデル重みはリポジトリに含まれず、別ライセンス。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/linlin454136/status/2129085510438236583"
+      ],
+      "fetched_at": "2026-12-06T05:34:36.695301+00:00",
+      "path": "entries/video-gen/mmh3-org-mmh3.md",
+      "summary": "公式READMEでは、MiniMax H3による動画と音声付き動画の生成、画像の生成・編集に対応するRust推論エンジンと説明されている。動画の既定例は4ステップのFastH3を使い、サンプルプロンプトからout.mp4を生成する。README記載のベンチマークは、DGX Spark上のCUDAで1344×768・12"
+    },
+    {
       "repo": "mo-akkakk/ComfyUI-MiniMaxH3-TemporalWindow-SpatialTiles",
       "name": "MiniMax H3 Temporal Window & Spatial Tiles",
       "genre": "video-gen",
@@ -73474,6 +73536,37 @@
       "fetched_at": "2026-11-28T21:33:19.514686+00:00",
       "path": "entries/video-gen/mylxsw-cinematic-video-skill.md",
       "summary": "Claude Code向けスキルと実行可能なプロジェクト雛形を提供する。READMEでは、動画の brief から調査、ストーリー、シーン、音楽、レイアウト検査、レンダリング、納品までを扱い、Remotionによる1080p MP4、720p共有用コピー、出典付きタイムライン文書の生成を説明している。"
+    },
+    {
+      "name": "h3-metal",
+      "genre": "video-gen",
+      "url": "https://github.com/zuiho-kai/h3-metal",
+      "repo": "zuiho-kai/h3-metal",
+      "license": "MIT",
+      "stars": 20,
+      "language": "C",
+      "created": "2026-10-27",
+      "updated": "2026-10-28",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 7738,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/linlin454136/status/2129085510438236583"
+      ],
+      "fetched_at": "2026-12-06T05:33:51.517139+00:00",
+      "path": "entries/video-gen/zuiho-kai-h3-metal.md",
+      "summary": "READMEによると、Apple GPU上でFastH3（4-step distilled MiniMax-H3）および元の20-step H3を実行する、Metalネイティブのテキストから動画・音声を生成するエンジン。README記載の性能値は作者側の計測報告であり、独立した実測ではない。"
     },
     {
       "name": "motion-lab",
