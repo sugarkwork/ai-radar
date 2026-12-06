@@ -1,5 +1,5 @@
 {
-  "count": 2541,
+  "count": 2545,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13340,6 +13340,24 @@
       "path": "articles/2026-11-06-author-asia-stocks-crumble-after-ai-rout-hits-us-markets.md"
     },
     {
+      "name": "Atomic Chat: Qwen 4 35B Uncensoredをローカルで動かす手順",
+      "genre": "article",
+      "url": "https://atomic.chat/blog/guides/how-to-run-qwen-4-35b-uncensored-locally",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の性能・拒否率・品質比較はAtomic Chatによる報告であり、独立検証ではない。特に「品質が15〜20%向上」という元投稿の主張はこの記事で裏付けられていない。記事は編集済みモデルの画像入力も未テストとしている。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2129108823323644062"
+      ],
+      "fetched_at": "2026-12-06T01:36:22.583364+00:00",
+      "path": "articles/2026-12-04-author-atomic-chat-qwen-4-35b-uncensored.md"
+    },
+    {
       "name": "Atto: Rethinking Compact Embedding Models",
       "genre": "article",
       "url": "https://huggingface.co/blog/neuml/introducing-atto",
@@ -16975,6 +16993,24 @@
       ],
       "fetched_at": "2026-12-04T10:35:24.904783+00:00",
       "path": "articles/2026-11-08-author-shizuku-duplex-full-duplex.md"
+    },
+    {
+      "name": "Skill Engineering + Hooks: Why Claude Ignores Your CLAUDE.md and the Fix It Can't Skip",
+      "genre": "article",
+      "url": "https://x.com/i/article/2126345494188171264",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事URLは閲覧ツールで直接取得できず、検索で確認できた作者記事のミラーを参照した。記事内のコードおよび作者が報告する21日間の集計値は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/stretchcloud/status/2129362181443801503"
+      ],
+      "fetched_at": "2026-12-06T01:42:03.218268+00:00",
+      "path": "articles/2026-11-27-author-skill-engineering-hooks-why-claude-ignores-your-claude.md-and-the-fix-it-can-t-s.md"
     },
     {
       "name": "Spaghetti Splatting：3D Gaussian Splattingを曲線表現へ拡張する研究",
@@ -27680,6 +27716,37 @@
       "summary": "フロントエンド向けAIコーディングエージェント。CLI、VS Code拡張、デスクトップアプリ、stdio MCPサーバーを提供し、ReactやTypeScriptなどのWeb UIコード生成・リファクタリング、リポジトリ検索、ブラウザーを使った検証を支援するとREADMEは説明している。"
     },
     {
+      "name": "Campfire",
+      "genre": "coding-agent",
+      "url": "https://github.com/stretchcloud/campfire",
+      "repo": "stretchcloud/campfire",
+      "license": "MIT",
+      "stars": 120,
+      "language": "TypeScript",
+      "created": "2026-02-23",
+      "updated": "2026-07-08",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4594,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/stretchcloud/status/2129362181443801503"
+      ],
+      "fetched_at": "2026-12-06T01:40:41.874530+00:00",
+      "path": "entries/coding-agent/stretchcloud-campfire.md",
+      "summary": "公式READMEはCampfireをAIコーディングエージェント向けの共同Webプラットフォームと説明しています。複数エージェントのセッション、リアルタイム共同作業、マルチエージェント・オーケストレーション、権限投票、セッション再生、スケジュールタスク、30以上の連携機能を挙げています。"
+    },
+    {
       "name": "JevGrep",
       "genre": "coding-agent",
       "url": "https://github.com/nassim-arifette/jevgrep",
@@ -36432,6 +36499,25 @@
       "last_release_at": "",
       "path": "entries/link-inspiration/du8866-nice-awesome-ai-drama.md",
       "summary": "按剧本、分镜、角色与场景资产、视频生成、配音口型、剪辑和发布等环节，整理 AI 短剧与漫剧相关工具；README 还提供零代码、一站式平台、全本地和 Agent 工作流示例。"
+    },
+    {
+      "name": "Agent Skills",
+      "genre": "link-inspiration",
+      "url": "https://agentskills.io/",
+      "pricing": "unknown",
+      "pricing_detail": "Agent Skills形式自体の料金は公式ページに記載なし。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/stretchcloud/status/2129362181443801503"
+      ],
+      "fetched_at": "2026-12-06T01:40:30Z",
+      "path": "links/link-inspiration/agentskills.io-agent-skills.md",
+      "summary": "AIエージェントに専門知識や作業手順を追加するための、軽量なオープン形式。公式仕様では、スキルは最低限SKILL.mdを含むディレクトリとして定義されている。"
     },
     {
       "name": "Any Video Into A Magazine",
