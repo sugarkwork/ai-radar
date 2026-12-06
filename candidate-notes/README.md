@@ -34,6 +34,7 @@
 - [X: shitunote の投稿](https://x.com/shitunote/status/2120741245664518549)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2120791204661215674)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: renproton の投稿](https://x.com/renproton/status/2129273503337877746)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/FFmpeg/FFmpeg>。
@@ -71,6 +72,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: c0tanpoTesh1ta の投稿](https://x.com/c0tanpoTesh1ta/status/2120759211626016893)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120790953128497539)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120789454000468099)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -119,6 +122,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2129310087428833610)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120792463367418246)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120754714358796673)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2120762606998680009)
@@ -159,6 +164,8 @@
 - [X: Akanezora05 の投稿](https://x.com/Akanezora05/status/2129360936867962882)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120793693280174523)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120766047821381653)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120766046152073533)
