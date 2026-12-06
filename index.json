@@ -1,5 +1,5 @@
 {
-  "count": 2623,
+  "count": 2625,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16811,6 +16811,24 @@
       ],
       "fetched_at": "2026-12-04T14:20:30.729805+00:00",
       "path": "articles/2026-11-11-author-muse-meta-ai.md"
+    },
+    {
+      "name": "Museの構成図を比べ、自分の環境との差分から次の改善点を見つける記事",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2120841555460428206",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の構成・利用例・効果は著者や引用投稿者の報告。独立した動作検証や再現性は未確認。記事のLINE連携手順セットと調査レポートは有料部分にあり、今回確認できた公開本文では全内容を確認できない。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/tetumemo/status/2120841555460428206"
+      ],
+      "fetched_at": "2026-12-06T23:43:45.511144+00:00",
+      "path": "articles/2026-11-11-author-muse-1b3f3bb9b56fbd12.md"
     },
     {
       "name": "Muse活用事例69件の調査レポートと、Beeper経由でLINEをMuseに読み取り専用接続する手順",
@@ -43726,6 +43744,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/model-serving/turbo-tan-tqllm.md",
       "summary": "Qwen系モデルとTurboQuant GGUF重みをNVIDIA GPU（CUDA）およびApple Silicon（Metal）で推論し、OpenAI互換HTTPサーバーとして提供する。READMEは、対応モデルの一覧、ローカル実行、複数GPU・複数マシン利用、リクエスト状況を表示するモニターを案内している。"
+    },
+    {
+      "name": "DMTP: A Better First Token for Block Drafting via MTP",
+      "genre": "model-serving",
+      "url": "https://github.com/Sylvan820/sglang-dmtp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「約600MB・0.36Bパラメータ追加」「単一GPU・単一並行で最大2.5倍高速化」は添付READMEでは確認できません。READMEは推論性能を引き続き最適化中と記載しており、これらの数値は未確認です。",
+      "repo": "Sylvan820/sglang-dmtp",
+      "stars": 105,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 348722,
+      "language": "Python",
+      "created": "2026-07-02",
+      "updated": "2026-12-04",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/OLDPANN/status/2129507781174870164"
+      ],
+      "fetched_at": "2026-12-06T23:36:17.887781+00:00",
+      "path": "entries/model-serving/sylvan820-sglang-dmtp.md",
+      "summary": "READMEによると、DMTPはネイティブMTPで最初の候補トークンT1を出し、その予測と予測表現を使ってDFlash2が後続トークンを並列ドラフトし、ターゲットモデルが候補を検証する方式です。Qwen4-35B-A3BではHC/QSA推論に対応すると記載されています。"
     },
     {
       "name": "Step 5 Preview",
