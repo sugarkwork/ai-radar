@@ -1,5 +1,5 @@
 {
-  "count": 2579,
+  "count": 2581,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30561,6 +30561,37 @@
       "summary": "既存リポジトリのマージ済みPR、コミット履歴、セキュリティ勧告、関数、端末記録などをもとに、コーディングエージェントの学習・評価向けタスク環境を生成する。READMEは24種類の生成器とHarbor形式への出力を説明している。"
     },
     {
+      "name": "PrevisWorld",
+      "genre": "eval",
+      "url": "https://github.com/PrevisWorld/PrevisWorld",
+      "repo": "PrevisWorld/PrevisWorld",
+      "license": "unknown",
+      "stars": 187,
+      "language": "Python",
+      "created": "2026-12-01",
+      "updated": "2026-12-02",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 116887,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではライセンスが確認できず、測定値もunknown。利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/CY160909/status/2129104310906638828"
+      ],
+      "fetched_at": "2026-12-06T09:35:27.381725+00:00",
+      "path": "entries/eval/previsworld-previsworld.md",
+      "summary": "公式READMEによると、テキスト・画像・動画のbriefからBlenderシーンを作るエージェントを、3段階の抽象度で評価するベンチマーク。3Dプロキシの構築、プロキシを参照した動画生成、完成動画の評価器を含む。"
+    },
+    {
       "name": "Deletion Tuning: LLM post-training by deleting weights",
       "genre": "eval",
       "url": "https://github.com/agentic-learning-ai-lab/deleting-weights",
@@ -31774,6 +31805,37 @@
       "fetched_at": "2026-11-23T12:25:18.362597+00:00",
       "path": "entries/finance-quant/openbyteinc-quantdinger.md",
       "summary": "READMEによると、AIを用いた市場調査、PythonインジケーターとStrategy API V2による戦略開発、サーバー側バックテスト、実験ワークフローを提供します。暗号資産取引所や従来型ブローカーでのペーパートレードとライブ実行、Web・モバイルH5・API・Agent Gateway・MCPからの利用、監視機"
+    },
+    {
+      "name": "NOFX",
+      "genre": "finance-quant",
+      "url": "https://github.com/NoFxAiOS/nofx",
+      "repo": "NoFxAiOS/nofx",
+      "license": "AGPL-3.0",
+      "stars": 13389,
+      "language": "Go",
+      "created": "2025-10-28",
+      "updated": "2026-11-04",
+      "forks": 3073,
+      "open_issues": 522,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 55,
+      "size_kb": 72072,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "取引判断の有効性や収益性は確認していない。Autopilotは稼働中に注文を出せる。利用にはモデル・取引所アカウントの設定が必要で、Claw402利用時はAI手数料ウォレットへのBase上USDC入金が必要とREADMEに記載されている。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/dextune/status/2120803800722387049"
+      ],
+      "fetched_at": "2026-12-06T09:45:03.771092+00:00",
+      "path": "entries/finance-quant/nofxaios-nofx.md",
+      "summary": "NOFXはローカルで動かすオープンソースの取引システム。READMEによると、Frontierでは市場を選び、成行・指値・ラダー・TWAPのプランを比較し、注文内容を確認して明示的に承認する。プラン生成だけでは注文は送信されない。Autopilotはモデル、取引所アカウント、戦略を設定して継続実行でき、稼働中に注文を出"
     },
     {
       "repo": "TA-Lib/ta-lib-python",
