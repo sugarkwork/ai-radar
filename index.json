@@ -1,5 +1,5 @@
 {
-  "count": 2581,
+  "count": 2583,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4260,6 +4260,37 @@
       "type": "repo",
       "path": "entries/3d-motion/curiocrafter-curiomesh.md",
       "summary": "Blender の**自動リトポロジー**アドオン。高密度メッシュやフォトグラメトリのスキャンを、**オールクワッド**のメッシュに変換する。"
+    },
+    {
+      "name": "Blender Procedural Animation Skill",
+      "genre": "3d-motion",
+      "url": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+      "repo": "remi-kailli/blender-procedural-animation-skill",
+      "license": "unknown",
+      "stars": 70,
+      "language": "Python",
+      "created": "2026-12-03",
+      "updated": "2026-12-03",
+      "forks": 8,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 13742,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub API上でunknown。作者報告の制作時間・品質・作例の再現性は独立検証されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/CY160909/status/2129336009062007276"
+      ],
+      "fetched_at": "2026-12-06T10:34:29.510175+00:00",
+      "path": "entries/3d-motion/remi-kailli-blender-procedural-animation-skill.md",
+      "summary": "Markdownのエージェントスキル群により、BlenderをPythonで操作して、キャラクターや背景の構築、リギング、動作、カメラ、リップシンク、レビュー、編集・納品までの短編3Dアニメーション制作を支援する。READMEは、Octet作例でSDF風の形状ブレンド、ポーズ間補間、数値的なポーズ探索、接触距離の測定、"
     },
     {
       "type": "repo",
@@ -56447,6 +56478,37 @@
       "fetched_at": "2026-11-17T00:13:30.162964+00:00",
       "path": "entries/other/shuaiplus-inkstone.md",
       "summary": "ブラウザー上でMarkdownノートを作成・整理・同期・バックアップする自己ホスト型アプリ。ライブプレビュー、全文検索と任意のセマンティック検索、双方向リンク、オフライン編集、複数端末同期、AIアクセス、公開共有、オフサイトバックアップなどを提供するとREADMEに記載されています。出典: https://github"
+    },
+    {
+      "name": "Editkin",
+      "genre": "other",
+      "url": "https://github.com/Hao0321/Editkin",
+      "repo": "Hao0321/Editkin",
+      "license": "GPL-3.0",
+      "stars": 1121,
+      "language": "TypeScript",
+      "created": "2026-09-23",
+      "updated": "2026-12-05",
+      "forks": 149,
+      "open_issues": 55,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 31,
+      "size_kb": 56375,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は「完全無料・永久商用」と主張するが、READMEによれば0.15.0-preview.20261029までのソースはGPLで、0.16.0以降はプロプライエタリソフトウェア。投稿の利用条件はREADMEで確認できない。 投稿の「完全無料・永久商用」は、このREADMEでは確認できません。READMEによれば、このリポジトリのソースは0.15.0-preview.20261029まででGPL提供、0.16.0以降はプロプライエタリソフトウェアです。リリース版の利用条件は当該版の資料で確認してください。自動編集の品質は実素材で要確認です。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/awe0_io/status/2129034930885906886"
+      ],
+      "fetched_at": "2026-12-06T10:34:17.104903+00:00",
+      "path": "entries/other/hao0321-editkin.md",
+      "summary": "ローカル優先の動画編集アプリで、編集可能なタイムライン、共有EditGraph、AIツール向けの構造化コマンドを備えます。Video Autopilot Kitをエージェントが読み、素材を確認して編集可能なv4プランを準備・監査・適用し、レンダリングする構成です。編集上の判断はエージェントが行い、Editkinは編集エ"
     },
     {
       "name": "Hack Club Sprig",
