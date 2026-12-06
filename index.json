@@ -1,5 +1,5 @@
 {
-  "count": 2589,
+  "count": 2590,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -57538,6 +57538,37 @@
       "last_release_at": "2026-10-26",
       "path": "entries/other/bkingfilm-lapian-notes.md",
       "summary": "映画から1秒間隔でフレームを抽出し、字幕とともにAI分析用のZIPを作成できる。AIの分析結果を読み込むと、剧情泳道时间轴・構造ツリー・観客の感情曲線を生成し、段落ノートを編集してMarkdownなどに出力できる。作者のREADMEによる機能説明。出典: https://github.com/bkingfilm/lap"
+    },
+    {
+      "name": "DOOM Retro",
+      "genre": "other",
+      "url": "https://github.com/bradharding/doomretro",
+      "repo": "bradharding/doomretro",
+      "license": "GPL-3.0",
+      "stars": 785,
+      "language": "C",
+      "created": "2013-12-21",
+      "updated": "2026-12-06",
+      "forks": 95,
+      "open_issues": 107,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 269754,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/dextune/status/2120808821157511513"
+      ],
+      "fetched_at": "2026-12-06T11:50:23.439066+00:00",
+      "path": "entries/other/bradharding-doomretro.md",
+      "summary": "公式READMEは、DOOM RetroをWindows PC向けのクラシックDOOMのsource portと説明している。作者は暗く粗いピクセル表現を特徴とし、懐かしいDOOM体験を大切にする方針を述べている。"
     },
     {
       "name": "frax",
