@@ -10,6 +10,9 @@
 
 - [X: yuzokoshiro の投稿](https://x.com/yuzokoshiro/status/2120744871632015413)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2120811439527170393)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120811427758027203)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120811354722615471)
@@ -25,6 +28,8 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120806601754022028)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/kenn/status/2120094467906748862>。
+- [X: tarat_211 の投稿](https://x.com/tarat_211/status/2129207051725189410)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: surlymochan の投稿](https://x.com/surlymochan/status/2129364237042786520)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: support_huihui の投稿](https://x.com/support_huihui/status/2120751958860685639)
@@ -71,6 +76,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Tiiny/OpenFrogNano-4B>。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2129228550595387707)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/MubitLabs/Mubit-Qwen4-35B-A3B-NGram-Memory-512>。
+- [X: plasm0 の投稿](https://x.com/plasm0/status/2129269883255091273)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2120801541338878188)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2120801530660237653)
@@ -135,6 +142,9 @@
 - [X: c0tanpoTesh1ta の投稿](https://x.com/c0tanpoTesh1ta/status/2120759211626016893)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120790953128497539)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2120815704371073357)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120804617948672460)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -205,6 +215,8 @@
 - [X: SD_Tutorial の投稿](https://x.com/SD_Tutorial/status/2129127147864572256)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120815112332481022)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120801134700880364)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120792463367418246)
@@ -222,6 +234,8 @@
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2129108823323644062)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120811475023671554)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120806423928189080)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120796303273890087)
@@ -278,6 +292,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: EveryDevAi の投稿](https://x.com/EveryDevAi/status/2119966269688643687)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Ethanm876 の投稿](https://x.com/Ethanm876/status/2129523109011341326)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: EianLu の投稿](https://x.com/EianLu/status/2120739487554957633)
   - 元画像を確認できず、画像内の内容は未検証です。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
@@ -332,6 +348,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Bingeljell/image-to-3dlab>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: 27_bishal の投稿](https://x.com/27_bishal/status/2129197820666417428)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/lopi999/Wan2.2-I2V_General-NSFW-LoRA>。
 - [X: 0xluffy_eth の投稿](https://x.com/0xluffy_eth/status/2120803388292251783)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 ## 2026-12-05（日本時間）
