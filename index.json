@@ -1,5 +1,5 @@
 {
-  "count": 2613,
+  "count": 2616,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14589,6 +14589,24 @@
       "path": "articles/2026-11-25-author-dfly2-turbocharging-long-context-speculative-decoding-by-sharing-the-target-s-sp.md"
     },
     {
+      "name": "DMTP：让预训练 MTP 为并行 Draft 开个好头",
+      "genre": "article",
+      "url": "https://sylvan820.github.io/D-MTP/",
+      "published": "2026-10-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に掲載された性能値・評価結果は著者による報告で、独立した再現・実用性の確認ではありません。記事の主な評価はQwen3.6-35B-A3BおよびQwen3.6-27Bを対象とし、投稿文のQwen4-35B-A3Bで最大2.5倍という主張をこの記事の評価結果として確認できません。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2129501679947239709"
+      ],
+      "fetched_at": "2026-12-06T19:36:00.584518+00:00",
+      "path": "articles/2026-10-30-author-dmtp-mtp-draft.md"
+    },
+    {
       "name": "DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding",
       "genre": "article",
       "url": "https://www.alphaxiv.org/pdf/2611.21925",
@@ -17194,6 +17212,24 @@
       ],
       "fetched_at": "2026-11-27T12:21:06.902181+00:00",
       "path": "articles/2026-09-30-author-qa-llm.md"
+    },
+    {
+      "name": "Qwen 4 Is Looped! — Qwen4-35B-A3Bのrecurrent-depth手法と利用手順",
+      "genre": "article",
+      "url": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値・ベンチマーク結果・記事中の手順は著者の報告であり、独立した再現や実機動作は未確認。記事によればsushi v1.9.1ではvLLMベンチマークと同じ完全なv4 delta_rms_matchの再現にはならず、その対応はmlx/default_t3側とされる。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2129501679947239709"
+      ],
+      "fetched_at": "2026-12-06T19:38:15.111448+00:00",
+      "path": "articles/2026-12-04-author-qwen-4-is-looped-qwen4-35b-a3b-recurrent-depth.md"
     },
     {
       "name": "Qwen3.8-Flash-Nextをローカル実行する方法とUnsloth Dynamic V3.1 GGUFの評価",
@@ -34610,6 +34646,37 @@
       "fetched_at": "2026-11-22T16:05:18.582927+00:00",
       "path": "entries/image-gen/realzachi-shotluma.md",
       "summary": "READMEによると、ブラウザーでiOS App Store用の複数画面のスクリーンショットをデザインし、PNG形式で一括ZIP出力できます。AIエージェントはエディター操作を通じて要素を配置するため、テキスト、図形、グラデーション、端末モックアップなどを個別に選択・編集できると説明されています。手動編集、単一画面のA"
+    },
+    {
+      "name": "Game Assets Maker",
+      "genre": "image-gen",
+      "url": "https://github.com/hyhy111/game-assets-maker",
+      "repo": "hyhy111/game-assets-maker",
+      "license": "MIT",
+      "stars": 153,
+      "language": "Python",
+      "created": "2026-09-26",
+      "updated": "2026-12-04",
+      "forks": 20,
+      "open_issues": 0,
+      "commits_30d": 58,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 6818,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記載された手順・機能の実用性と再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/dextune/status/2120828953653072162"
+      ],
+      "fetched_at": "2026-12-06T19:41:11.128668+00:00",
+      "path": "entries/image-gen/hyhy111-game-assets-maker.md",
+      "summary": "公式READMEによると、動画から透明PNGアニメーションフレームを作成し、背景除去、後処理、フレーム整列、共通サイズまたはフレームごとのタイトなトリミングを行えます。タイトなトリミングではオフセットJSONを保存すると説明されています。"
     },
     {
       "name": "@xprite/pixelate",
