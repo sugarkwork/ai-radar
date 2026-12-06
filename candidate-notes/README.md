@@ -10,6 +10,8 @@
 
 - [X: yuzokoshiro の投稿](https://x.com/yuzokoshiro/status/2120744871632015413)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2120811427758027203)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120811354722615471)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
@@ -55,6 +57,9 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: shitunote の投稿](https://x.com/shitunote/status/2120741245664518549)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2129093158336143388)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches>。
 - [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2120791204661215674)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -108,6 +113,9 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: fhwofjow51260 の投稿](https://x.com/fhwofjow51260/status/2120774522123296842)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: eluchocha の投稿](https://x.com/eluchocha/status/2129525200978907497)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: duange6099 の投稿](https://x.com/duange6099/status/2120743674321797537)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2120771006835093543)
@@ -119,6 +127,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: crazyMLguy の投稿](https://x.com/crazyMLguy/status/2129071860096921943)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata>。
+- [X: crazyMLguy の投稿](https://x.com/crazyMLguy/status/2120030649595859235)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/Arete-27B-GGUF>。
 - [X: chasen_liao の投稿](https://x.com/chasen_liao/status/2120789395616010477)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
