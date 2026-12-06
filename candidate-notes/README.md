@@ -62,6 +62,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: raspy135 の投稿](https://x.com/raspy135/status/2129447779777015836)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2129438181925830735)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/NoMusic/LSLM-1>。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2120816253820633355)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: ichardrv の投稿](https://x.com/ichardrv/status/2120832786076774792)
@@ -97,6 +99,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ccore/Qwen3-1.7B-GLB-3D-Coder>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120820405451489784)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_funss の投稿](https://x.com/ai_funss/status/2129159265239838799)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://x.com/skirano/status/2128907172826288167>。
 - [X: _avichawla の投稿](https://x.com/_avichawla/status/2129154745386602642)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B>。
 - [X: Yoshanai_Vrc の投稿](https://x.com/Yoshanai_Vrc/status/2120039207595053169)
