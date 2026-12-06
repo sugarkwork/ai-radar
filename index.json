@@ -1,5 +1,5 @@
 {
-  "count": 2556,
+  "count": 2563,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17734,6 +17734,22 @@
       ],
       "fetched_at": "2026-11-13T22:11:10.607938+00:00",
       "path": "articles/2026-11-04-author-using-chatgpt-at-work-your-boss-may-trust-you-less-new-study-finds.md"
+    },
+    {
+      "name": "VFX DESK: ReelNode Recast — 演者差し替え・合成とカメラのBlender再構成",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/reelnode-recast",
+      "published": "2026-11-04",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2119984102011228290"
+      ],
+      "fetched_at": "2026-12-06T05:41:57.352785+00:00",
+      "path": "articles/2026-11-04-author-vfx-desk-reelnode-recast-blender.md"
     },
     {
       "name": "VINO: Revisiting 3D Representation Learning with Volume Transformers",
@@ -39938,6 +39954,38 @@
       "summary": "READMEによると、X、Discord、Slack、Instagram、Reddit、LinkedInなどの自分のアカウントで、DM・グループチャット・返信・通知を読み、返信案を作成できます。承認後のメッセージ送信、返信、いいね、フォロー、リアクション、音声メッセージにも対応すると説明されています。Claude Co"
     },
     {
+      "name": "Gemini Desktop Commander MCP 認証プロキシ",
+      "genre": "mcp-server",
+      "url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
+      "repo": "kuraneko1/gemini-desktop-commander-mcp",
+      "license": "MIT",
+      "flags": [
+        "prompt-injection",
+        "unverified"
+      ],
+      "risk_notes": "READMEはAIエージェントにFOR_AI.mdを先に読み、手順に「正確に従う」よう指示している。外部資料内のAI向け指示として記録。 実用時の動作と再現性は独立に確認していない。投稿者はLinuxのみ実機確認したと述べ、READMEはLinux・macOS・WindowsをCI検証済みと記載している。",
+      "stars": 90,
+      "forks": 6,
+      "open_issues": 2,
+      "size_kb": 345,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "archived": false,
+      "commits_30d": 27,
+      "commits_90d": 27,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/_ryu15_/status/2129376342928212327"
+      ],
+      "fetched_at": "2026-12-06T05:37:29.171178+00:00",
+      "path": "entries/mcp-server/kuraneko1-gemini-desktop-commander-mcp.md",
+      "summary": "READMEによると、自宅マシン上のDesktop CommanderをGeminiのカスタムMCPアプリとして接続する。Desktop Commanderはファイル操作・ターミナル実行を提供し、Python標準ライブラリのみを使うOAuthプロキシを介して接続する構成。投稿者は、自宅PCをGeminiのWeb版・アプ"
+    },
+    {
       "name": "Oxylabs Web API — MCP Server",
       "genre": "mcp-server",
       "url": "https://github.com/oxylabs/web-api-mcp",
@@ -53639,6 +53687,37 @@
       "summary": "ローカル Web 作業台でタスクを作成・キューイング・停止・再開・削除できる。Node.js の fetch による状態照会と、必要に応じたブラウザフォーム操作または原本資料のアップロードを行う。資料を生成・変更せず、インタラクティブな本人確認はユーザーが行う。出典: https://github.com/Jenkin"
     },
     {
+      "name": "img2css",
+      "genre": "other",
+      "url": "https://github.com/javierbyte/img2css",
+      "repo": "javierbyte/img2css",
+      "license": "BSD-3-Clause",
+      "stars": 2510,
+      "language": "JavaScript",
+      "created": "2015-10-16",
+      "updated": "2026-10-30",
+      "forks": 188,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 6840,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/dextune/status/2120793721188859907"
+      ],
+      "fetched_at": "2026-12-06T05:44:12.571259+00:00",
+      "path": "entries/other/javierbyte-img2css.md",
+      "summary": "画像を、単一の1ピクセル div の box-shadow として表現する純粋なCSS、または画像ファイルをbase64で埋め込んだ <img> タグに変換します。CSS出力では img タグや background-image は不要です。"
+    },
+    {
       "repo": "Autumn-27/ScopeSentry",
       "name": "ScopeSentry",
       "genre": "other",
@@ -55980,6 +56059,37 @@
       "last_release_at": "",
       "path": "entries/other/anthropics-flashprove.md",
       "summary": "モデルの重みを公開せず、応答が特定の重みに対応するモデルの出力であることを証明する。READMEによると、プロバイダーが重みに結び付いた commitment ID を公開し、GPUで応答ごとの証明を生成する。第三者は重みなしで、通常のCPUから cp_verify で検証できる。READMEにある保存済み例は合成重み"
+    },
+    {
+      "name": "Sysinternals Process Explorer for Mac",
+      "genre": "other",
+      "url": "https://github.com/microsoft/Procexp-Mac",
+      "repo": "microsoft/Procexp-Mac",
+      "license": "unknown",
+      "stars": 1091,
+      "language": "Swift",
+      "created": "2026-07-06",
+      "updated": "2026-11-23",
+      "forks": 35,
+      "open_issues": 10,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 2263,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでライセンスの記載を確認できず、API利用条件なども不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/awe0_io/status/2120795157263999142"
+      ],
+      "fetched_at": "2026-12-06T05:44:22.528585+00:00",
+      "path": "entries/other/microsoft-procexp-mac.md",
+      "summary": "READMEによると、ライブプロセスツリー、DLL・イメージ・ハンドル・スレッドの一覧、プロセス詳細、TCP/IP情報、署名情報、VirusTotal連携、システム情報と各種性能グラフを備える。Apple Siliconでは性能コアと効率コアを表示・色分けする。これらはREADMEに記載された機能であり、独立した実機検"
     },
     {
       "repo": "anishfn/shapeshift",
@@ -73004,6 +73114,37 @@
       "summary": "動画をショットに分割し、各ショットについて内容・映像制作方法・カメラワークをVLMで記述し、VIDEO.md形式のレポート、構造化JSON、ショット別の動画生成プロンプト、要約、キーフレームを出力します。READMEによれば、カメラのパンやズーム等はOpenCVのオプティカルフローで計測します。記述の品質は使用するVL"
     },
     {
+      "name": "CodecOPSD",
+      "genre": "video-gen",
+      "url": "https://github.com/Kiteretsu77/CodecOPSD",
+      "repo": "Kiteretsu77/CodecOPSD",
+      "license": "unknown",
+      "stars": 68,
+      "language": "Python",
+      "created": "2026-11-22",
+      "updated": "2026-12-05",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 30,
+      "size_kb": 81799,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるComfyUIの2ノード置換、RTX別の実行時間、Sol-Attn対応は添付READMEの確認できた範囲で裏付けを確認できない。性能値は投稿者の報告であり独立実測ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/superfang119/status/2129267036069282154"
+      ],
+      "fetched_at": "2026-12-06T05:35:48.840862+00:00",
+      "path": "entries/video-gen/kiteretsu77-codecopsd.md",
+      "summary": "動画生成や画像生成で参照素材を条件として使う際、動画コーデックによる冗長な条件トークンの削減と、保持したトークンを使ったLoRA蒸留を行う手法。READMEはMiniMax-H3 Ref2VAで平均70%の条件トークンを削減し、画質をほぼ維持しながらdenoisingが1.9倍、条件数の多い場合は最大8.4倍高速と説明"
+    },
+    {
       "name": "VidDub",
       "genre": "video-gen",
       "url": "https://github.com/LAW1223/VidDub",
@@ -73538,6 +73679,37 @@
       "summary": "Claude Code向けスキルと実行可能なプロジェクト雛形を提供する。READMEでは、動画の brief から調査、ストーリー、シーン、音楽、レイアウト検査、レンダリング、納品までを扱い、Remotionによる1080p MP4、720p共有用コピー、出典付きタイムライン文書の生成を説明している。"
     },
     {
+      "name": "h3-hip.c",
+      "genre": "video-gen",
+      "url": "https://github.com/alexhegit/h3-hip.c",
+      "repo": "alexhegit/h3-hip.c",
+      "license": "MIT",
+      "stars": 21,
+      "language": "C",
+      "created": "2026-08-17",
+      "updated": "2026-11-26",
+      "forks": 2,
+      "open_issues": 8,
+      "commits_30d": 71,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 44132,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にはStrix Halo、R9700、MI300Xでの実測を含むが、提示されたREADMEではそれらすべての検証条件や個別結果を確認できない。READMEに記載された機能・性能値は作者側の報告であり、独立した実測ではない。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/linlin454136/status/2129085510438236583"
+      ],
+      "fetched_at": "2026-12-06T05:34:35.882176+00:00",
+      "path": "entries/video-gen/alexhegit-h3-hip.c.md",
+      "summary": "MiniMax-H3の推論エンジンをAMD GPU向けにHIPで実装。READMEはStrix Halo（gfx1151）、Radeon AI PRO R9700（gfx1201）、MI210（gfx90a）、MI300X（gfx942）を対応製品として挙げ、MI250/MI250Xはgfx90aを使うが性能計測対象外"
+    },
+    {
       "name": "h3-metal",
       "genre": "video-gen",
       "url": "https://github.com/zuiho-kai/h3-metal",
@@ -73819,6 +73991,37 @@
       "fetched_at": "2026-11-23T14:30:03.573113+00:00",
       "path": "entries/video-gen/sepiablue-ai-comfyui-h3-audiofirst-x2-stream.md",
       "summary": "ComfyUIでMiniMax H3の音声付き動画を生成するワークフローです。音声のみを先に生成して固定し、その後に映像を生成します。READMEでは標準設定とLBHを使う高速設定を説明し、さらに低解像度の初段処理と最終段のDiTブロック省略を組み合わせたspeed modeも紹介しています。速度と画質の数値はREAD"
+    },
+    {
+      "name": "h3-spark.c",
+      "genre": "video-gen",
+      "url": "https://github.com/alexhegit/h3-spark.c",
+      "repo": "alexhegit/h3-spark.c",
+      "license": "MIT",
+      "stars": 5,
+      "language": "C",
+      "created": "2026-08-17",
+      "updated": "2026-11-08",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 18,
+      "size_kb": 14988,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された速度・品質の数値や生成例は作者側の報告であり、独立した実測としては確認していません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/linlin454136/status/2129085510438236583"
+      ],
+      "fetched_at": "2026-12-06T05:35:33.437234+00:00",
+      "path": "entries/video-gen/alexhegit-h3-spark.c.md",
+      "summary": "READMEは、NVIDIA DGX Spark（GB10）向けCUDAポートでMiniMax-H3の推論を行い、テキストから動画・音声を生成するT2VA、最初・最後のフレームを指定するFL2VA、参照画像・動画を使うRef2VAを機能として挙げています。これはREADMEに記載された機能説明で、独立した動作検証ではあ"
     },
     {
       "name": "Video Understanding Kit",
