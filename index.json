@@ -1,5 +1,5 @@
 {
-  "count": 2601,
+  "count": 2604,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16602,6 +16602,24 @@
       ],
       "fetched_at": "2026-12-04T14:20:30.729805+00:00",
       "path": "articles/2026-11-11-author-muse-meta-ai.md"
+    },
+    {
+      "name": "Muse活用事例69件の調査レポートと、Beeper経由でLINEをMuseに読み取り専用接続する手順",
+      "genre": "article",
+      "url": "https://tetumemo.m-newsletter.com/posts/7d38ccbc84e72def",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "LINE接続の構成、トークンの扱い、有効期限、自宅PCとBeeperの稼働条件は著者の記事の説明です。接続後の要約や調査件数を独立に再現・検証したものではありません。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/tetumemo/status/2120819226462302448"
+      ],
+      "fetched_at": "2026-12-06T16:50:27.320763+00:00",
+      "path": "articles/2026-11-11-author-muse-69-beeper-line-muse.md"
     },
     {
       "name": "My YouTube tier list, six years later",
@@ -58252,6 +58270,37 @@
       "summary": "READMEによると、Portal / Portal 2のクライアント、サーバー、共有ゲームプレイコード、Sourceエンジンの描画・ネットワーク・音声・パーティクル・スクリプト関連コード、Hammerエディターのソース、VPCスクリプト、開発ツール、プリコンパイル済みライブラリを含むアーカイブ。ほかのプロジェクトのデ"
     },
     {
+      "name": "失业了咋办？Andy 给你保姆级攻略",
+      "genre": "other",
+      "url": "https://github.com/AIPMAndy/how-to-survive-unemployment",
+      "repo": "AIPMAndy/how-to-survive-unemployment",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "政策の正確性・最新性、各地域での個別適用、計算結果の実用性や再現性は独立確認していない。README記載の政策核验日は北京・上海が2026-10-08、広州が2026-10-30。資格・金額・手続きは実際の申請時の公式情報と個人状況で確認が必要。",
+      "stars": 637,
+      "forks": 45,
+      "open_issues": 1,
+      "size_kb": 1608,
+      "language": "HTML",
+      "created": "2026-10-09",
+      "updated": "2026-11-27",
+      "archived": false,
+      "commits_30d": 6,
+      "commits_90d": 46,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/Ryrenz/status/2120820148848238643"
+      ],
+      "fetched_at": "2026-12-06T16:54:53.398013+00:00",
+      "path": "entries/other/aipmandy-how-to-survive-unemployment.md",
+      "summary": "失業前、失業後7日、3か月、6か月、1年の段階別に、補償、失業金、医療保険・社会保険、住宅積立金、求職、家計の資金繰りに関する行動項目を案内する。READMEは、53項目のタスクリスト、北京・上海・広州の政策資料、キャッシュフロー計算器、13週資金繰り表、N/2Nの算術試算、HRとの会話テンプレートを掲載すると説明して"
+    },
+    {
       "repo": "aa1143/NamiAgent",
       "name": "NamiAgent",
       "genre": "other",
@@ -61639,6 +61688,37 @@
       "fetched_at": "2026-11-26T20:14:23.750922+00:00",
       "path": "entries/other/baranwang-metrix-bar.md",
       "summary": "READMEでは、Komariダッシュボードは複数サーバーの状態、リアルタイム帯域、通信量上限、負荷とpingの履歴を表示すると説明されています。TokensダッシュボードはAIコーディングのトークン使用量と日次支出、アカウント接続、3サイズのデスクトップウィジェット、共有可能な日次明細、複数デバイスからの投稿を掲げて"
+    },
+    {
+      "name": "kototok（AsymScript-BPE）",
+      "genre": "other",
+      "url": "https://github.com/sahenjp/kototok",
+      "repo": "sahenjp/kototok",
+      "license": "Apache-2.0",
+      "stars": 18,
+      "language": "Rust",
+      "created": "2026-11-22",
+      "updated": "2026-11-29",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 54,
+      "size_kb": 76962,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「MIT / Apache-2.0」と速度56.2 MB/s・177.3 MB/sは、確認できた情報と一致しない。リポジトリAPIのライセンス表示はApache-2.0で、READMEの速度記載はモデル・条件により約65 MB/s、または15.17 MB/s（比較対象はCustom Global 264,498、3.35 MB/s）である。投稿のライセンスと速度条件は確認できない。ベンチマークや品質値はREADME記載の開発者側の評価であり、独立検証ではない。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/sahenjpn/status/2129224881749508262"
+      ],
+      "fetched_at": "2026-12-06T17:00:59.418605+00:00",
+      "path": "entries/other/sahenjp-kototok.md",
+      "summary": "READMEによると、日本語・英語・多言語・コード・数式が混在する入力向けのRust製サブワードトークナイザー。.ktok、kototok JSON、Hugging Face tokenizer.json／ディレクトリ、OpenAI .tiktoken、GPT-2形式を読み書きできる。strict／compressのモ"
     },
     {
       "name": "FossFLOW",
