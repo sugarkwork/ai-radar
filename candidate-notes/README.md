@@ -10,6 +10,9 @@
 
 - [X: yuzokoshiro の投稿](https://x.com/yuzokoshiro/status/2120744871632015413)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2120806601754022028)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/kenn/status/2120094467906748862>。
 - [X: surlymochan の投稿](https://x.com/surlymochan/status/2129364237042786520)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: support_huihui の投稿](https://x.com/support_huihui/status/2120751958860685639)
@@ -37,6 +40,9 @@
   - 公開に必須の根拠がそろっていません。
 - [X: snapwith の投稿](https://x.com/snapwith/status/2120773146446082213)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: showheyohtaki の投稿](https://x.com/showheyohtaki/status/2129479918765453417)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: shitunote の投稿](https://x.com/shitunote/status/2120741245664518549)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2120791204661215674)
@@ -48,6 +54,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2129282405655879767)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Tiiny/OpenFrogNano-4B>。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2129228550595387707)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/MubitLabs/Mubit-Qwen4-35B-A3B-NGram-Memory-512>。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2120801541338878188)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2120801530660237653)
@@ -181,6 +189,8 @@
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2129108823323644062)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120806423928189080)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120796303273890087)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120796296139374924)
@@ -199,6 +209,8 @@
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120745695770739193)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2120805254858150341)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2120802472994509202)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -224,6 +236,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: GaoShanZkk の投稿](https://x.com/GaoShanZkk/status/2129196099558867213)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata>。
+- [X: GOROman の投稿](https://x.com/GOROman/status/2120805651551338510)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: FiuuYutkx の投稿](https://x.com/FiuuYutkx/status/2129241876016574833)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: EveryDevAi の投稿](https://x.com/EveryDevAi/status/2129426102963904655)
