@@ -131,6 +131,8 @@
 - [X: GoogleAIStudio の投稿](https://x.com/GoogleAIStudio/status/2128941754313269431)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Dstudio_ai の投稿](https://x.com/Dstudio_ai/status/2129579807193350314)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: DeepTechTR の投稿](https://x.com/DeepTechTR/status/2129095681524498577)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Catnologix の投稿](https://x.com/Catnologix/status/2128970582276428251)
