@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2594 件 — リポジトリ 1918, リンク集 147, 記事 460, モデル 55, プロンプト 14 / ⚑ 要確認 2195 件
+収録 2597 件 — リポジトリ 1920, リンク集 148, 記事 460, モデル 55, プロンプト 14 / ⚑ 要確認 2197 件
 
-## リポジトリ（1918）
+## リポジトリ（1920）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（570）
+### その他（572）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -293,6 +293,7 @@
 | [Tremor](entries/other/tremorlabs-tremor.md) ⚑ | 3,716 | 200 | 停滞 | 0 | 2025-10-10 | 2026-11-24 | 2026-12-06 | Apache-2.0 |
 | [Demucs](entries/other/adefossez-demucs.md) ⚑ | 3,596 | 333 | 月次 | 1 | 2026-10-26 | 2026-11-23 | 2026-12-06 | MIT |
 | [three-mesh-bvh](entries/other/gkjohnson-three-mesh-bvh.md) ⚑ | 3,576 | 352 | 毎日 | 100+ | 2026-11-18 | 2026-11-18 | 2026-12-06 | MIT |
+| [Fusion Pixel Font（缝合像素字体）](entries/other/takwolf-fusion-pixel-font.md) ⚑ | 3,570 | 71 | 週次 | 10 | 2026-12-05 | 2026-12-06 | 2026-12-06 | MIT |
 | [TweenJS](entries/other/createjs-tweenjs.md) ⚑ | 3,568 | 940 | 停滞 | 0 | 2023-12-18 | 2026-11-16 | 2026-12-06 | MIT |
 | [LYGIA Shader Library](entries/other/patriciogonzalezvivo-lygia.md) ⚑ | 3,505 | 226 | 月次 | 1 | 2026-10-24 | 2026-11-22 | 2026-12-06 | unknown |
 | [shodan-python](entries/other/achillean-shodan-python.md) ⚑ | 3,497 | 790 | 停滞 | 0 | 2024-08-05 | 2026-11-23 | 2026-12-06 | unknown |
@@ -386,6 +387,7 @@
 | [Cataclysm: Bright Nights](entries/other/cataclysmbn-cataclysm-bn.md) ⚑ | 1,316 | 519 | 毎日 | 100+ | 2026-11-25 | 2026-11-25 | 2026-12-06 | unknown |
 | [HentaiPark](entries/other/twobirdsfly-hentai-park.md) | 1,310 | 118 | 毎日 | 78 | 2026-11-20 | 2026-11-28 | 2026-12-06 | AGPL-3.0 |
 | [pg-jev](entries/other/realzachi-pg-jev.md) ⚑ | 1,303 | 109 | 月次 | 0 | 2026-10-06 | 2026-11-10 | 2026-12-06 | unknown |
+| [GLSL Studies](entries/other/gokayfem-glsl-studies.md) | 1,299 | 130 | 毎日 | 77 | 2026-11-30 | 2026-12-06 | 2026-12-06 | MIT |
 | [M PLUS Fonts](entries/other/coz-m-mplus_fonts.md) ⚑ | 1,291 | 70 | 毎日 | 55 | 2026-11-24 | 2026-11-24 | 2026-12-06 | OFL-1.1 |
 | [Inochi Creator](entries/other/inochi2d-inochi-creator.md) ⚑ | 1,281 | 100 | 停滞 | 0 | 2025-06-16 | 2026-12-06 | 2026-12-06 | BSD-2-Clause |
 | [TerraForge3D](entries/other/jaysmito101-terraforge3d.md) ⚑ | 1,271 | 117 | 月次 | 0 | 2026-10-12 | 2026-11-28 | 2026-12-06 | MIT |
@@ -2073,7 +2075,7 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（147）
+## リンク集（148）
 
 ### リンク（サービス・ツール）（35）
 
@@ -2148,7 +2150,7 @@
 - **[treg REA growth](links/link-service/treg.to-treg-rea-growth.md)** ⚑  freemium / superdesigndev（Superdesign Dev Pty Ltd）
   - treg.to は「エージェント向けツールの OpenRouter」を名乗る従量課金の API ゲートウェイ。1 つのトークンで 126 プロバイダ・4,100+ のツール（SEO/SERP、被リンク、SNS 投稿、人物・企業情報、広告ライブラリ、スクレイピング、画像/動画/音声生成）を、プロバイダごとの契約なしで呼べ
 
-### リンク（作例・インスピレーション）（25）
+### リンク（作例・インスピレーション）（26）
 
 - **[Agent Skills](links/link-inspiration/agentskills.io-agent-skills.md)**
   - AIエージェントに専門知識や作業手順を追加するための、軽量なオープン形式。公式仕様では、スキルは最低限SKILL.mdを含むディレクトリとして定義されている。
@@ -2166,6 +2168,8 @@
   - 製品にある小さな遊び心・イースターエッグ・動きの事例集。
 - **[Detail — UIの小さな設計判断集](links/link-inspiration/detail.design.md)** ⚑  Detail — UIの小さな設計判断集
   - UIの細部を設計・操作・動き・文章・アクセシビリティの観点から調べる。
+- **[Font In Logo](links/link-inspiration/fontinlogo.com-font-in-logo.md)** ⚑  freemium
+  - 有名ブランドなどのロゴに使われている書体を探すためのオンラインディレクトリ。
 - **[Greg1（@greg13e）— 実在の群集映像にAIキャラを1体だけ合成するTikTokアカウント](links/link-inspiration/tiktok.com-greg1-greg13e-ai-1-tiktok.md)** ⚑  free / TikTok @greg13e（紹介したX投稿は @Y0urDumble）
   - 実在の場所・実在の群集が写る映像に、AIで作ったキャラクターを1体だけ合成し、その場に居合わせたように見せるショート動画フォーマットの実例。生成モデルの手順書ではなく、完成して回っている運用アカウントを観察するための参照先として使う。
 - **[Inspora](links/link-inspiration/inspora-design.md)**  Inspora
@@ -4209,6 +4213,7 @@
 - [Design Details — Webデザイン参考ライブラリ](links/link-inspiration/designdetails.io.md) — unverified / 投稿の業界17分類という件数は今回は全分類を数えていない。AIへの参考利用と元サイトの素材・ブランドの複製許可は別。 当方では導入・生成・操作の実行検証をしていない。
 - [Design Spells](links/link-inspiration/designspells.com.md) — unverified / 通番は今回確認した表示であり、全件の重複排除済み件数ではない。収録製品の映像やUIを自由転載できる意味ではない。 当方では導入・生成・操作の実行検証をしていない。
 - [Detail — UIの小さな設計判断集](links/link-inspiration/detail.design.md) — unverified / 見た目だけでなく操作性・アクセシビリティの参考資料。公開閲覧可能であることは無条件の転載許諾を意味しない。 当方では導入・生成・操作の実行検証をしていない。
+- [Font In Logo](links/link-inspiration/fontinlogo.com-font-in-logo.md) — unverified / サイト記載のロゴ書体情報や検証表示を独立には確認していない。無料プレビューは透かし付きで、透かしなしのPNG・SVG・PDF出力には有料プランが必要とされる。
 - [Greg1（@greg13e）— 実在の群集映像にAIキャラを1体だけ合成するTikTokアカウント](links/link-inspiration/tiktok.com-greg1-greg13e-ai-1-tiktok.md) — unverified / 【主張と実測の差】投稿の「13本で19M再生／最大13.2M／フォロワー19.3K／いいね1.6M」は、作者が添付したTikTokプロフィールのスクリーンショットが唯一の出所。アカウント自体は実在し（creator oembed 200、プロフィール200、表示名 Greg1・bio一致）、2026-11-08実測は50.2Kフォロワー／5.8Mいいね／88本。だが実際に取得できた直近6本の再生数は8.8M・5.3M・193.9K・189.3K・90.7K・48.6K（合計14.62M）で、13.2Mの動画も「5本で19M」も再現できていない（88本分の再生数一覧はTikTokのAPIが返さず未取得）。「Gregは13本だけ」は現在の総本数88本と食い違うが、複数キャラを回す運用の説明とは矛盾しない（内訳は未確認）。【収益】$5,700は著者自身の「$0.30/1,000再生 × 19M」の掛け算で、支払額の実測ではない。【zero humans on camera】画面に写る群集は実在の人物で、この表現は不正確。【制作】生成モデル・編集手順・使用ツールは投稿にもアカウントにも書かれていない。三面図は1200x1200・文字/透かし/EXIFなしで、角度間でシャツ柄のスケール・ウォレットチェーン・紫の差し色が一致せず生成物と判断。動画は720x1280/27.79秒で、抜き出したフレームには接地影の欠落・脚の二重化・靴の半透明・頭部の紫ハロー・前景だけ照明と解像感が合わない等の合成痕があり、AI生成表示の有無は未確認。【権利】実在の人物が写る群集映像を切り抜いて使っており、写り込んだ人・撮影者・場所の利用許諾は不明。
 - [Kurage フォロワーポータル](links/link-inspiration/exbridge.jp-kurage.md) — unverified / 検索流入やAI回答への引用増加が実際に得られるかは未確認。
 - [Land-book](links/link-inspiration/https-land-book.com.md) — unverified / 一覧にあることをAI機能の存在や商用コピーの許諾に読み替えない。現行料金・有料機能・転載条件は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -4657,6 +4662,7 @@
 - [Tremor](entries/other/tremorlabs-tremor.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Demucs](entries/other/adefossez-demucs.md) — unverified / READMEではMUSDB HQテストセットでのSDR値を報告しています。これはREADME上の報告であり、この候補についての独立した実測ではありません。実験的な6音源モデルのピアノ分離には漏れやアーティファクトが多いとREADMEに記載されています。
 - [three-mesh-bvh](entries/other/gkjohnson-three-mesh-bvh.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [Fusion Pixel Font（缝合像素字体）](entries/other/takwolf-fusion-pixel-font.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [TweenJS](entries/other/createjs-tweenjs.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [LYGIA Shader Library](entries/other/patriciogonzalezvivo-lygia.md) — unverified / GitHub APIではlicenseがunknown。READMEにライセンス条件の記載は提示資料内で確認できない。 GitHub APIでライセンスを確認できていません。
 - [shodan-python](entries/other/achillean-shodan-python.md) — unverified / READMEにはライセンス情報がなく、ライセンスは確認できていない。利用にはShodan APIキーが必要。 GitHub APIでライセンスを確認できていません。

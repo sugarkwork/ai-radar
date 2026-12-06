@@ -1,5 +1,5 @@
 {
-  "count": 2594,
+  "count": 2597,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37445,6 +37445,27 @@
       "summary": "UIの細部を設計・操作・動き・文章・アクセシビリティの観点から調べる。"
     },
     {
+      "name": "Font In Logo",
+      "genre": "link-inspiration",
+      "url": "https://fontinlogo.com",
+      "pricing": "freemium",
+      "pricing_detail": "プレビューとスタイリングは無料・登録不要。透かしなしのPNG/SVG/PDF出力はPro。公式料金ページ記載: 月額$9、年額$29、買い切り$99。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サイト記載のロゴ書体情報や検証表示を独立には確認していない。無料プレビューは透かし付きで、透かしなしのPNG・SVG・PDF出力には有料プランが必要とされる。",
+      "type": "link",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/awe0_io/status/2120815704371073357"
+      ],
+      "fetched_at": "2026-12-06T00:00:00Z",
+      "path": "links/link-inspiration/fontinlogo.com-font-in-logo.md",
+      "summary": "有名ブランドなどのロゴに使われている書体を探すためのオンラインディレクトリ。"
+    },
+    {
       "type": "link",
       "name": "Greg1（@greg13e）— 実在の群集映像にAIキャラを1体だけ合成するTikTokアカウント",
       "genre": "link-inspiration",
@@ -53426,6 +53447,37 @@
       "summary": "three.jsのメッシュでBounding Volume Hierarchy（BVH）を使い、レイキャストを高速化し、空間クエリを実行する。READMEにはポイント、ライン、スキンメッシュ、シーン全体のBVH、シリアライズ、非同期生成などの例がある。READMEの例では、80,000ポリゴンのモデルに500本のレイを"
     },
     {
+      "name": "Fusion Pixel Font（缝合像素字体）",
+      "genre": "other",
+      "url": "https://github.com/TakWolf/fusion-pixel-font",
+      "repo": "TakWolf/fusion-pixel-font",
+      "license": "MIT",
+      "stars": 3570,
+      "forks": 71,
+      "open_issues": 23,
+      "size_kb": 82838,
+      "language": "Python",
+      "created": "2022-03-15",
+      "updated": "2026-12-05",
+      "archived": false,
+      "commits_30d": 10,
+      "commits_90d": 99,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/dextune/status/2120813853927727144"
+      ],
+      "fetched_at": "2026-12-06T13:55:08.074301+00:00",
+      "path": "entries/other/takwolf-fusion-pixel-font.md",
+      "summary": "公式READMEによると、泛ラテン・泛中日韩のピクセルフォントを8、10、12ピクセルで提供する。等幅モードは半幅または全幅で文字を配置し、厳密な整列に向く。比例モードは字形に応じて幅を配分し、字間・行高をより自然にし、字偶距調整に対応する。オンラインのプレイグラウンドで表示を確認できる。"
+    },
+    {
       "name": "TweenJS",
       "genre": "other",
       "url": "https://github.com/CreateJS/TweenJS",
@@ -56339,6 +56391,35 @@
       "fetched_at": "2026-11-10T12:34:37+00:00",
       "path": "entries/other/realzachi-pg-jev.md",
       "summary": "jev()をWHERE句に置いて自然言語条件で行を絞り込む。jev_prob()で確率順に並べ、jev_choice()で指定した選択肢に分類できる。"
+    },
+    {
+      "name": "GLSL Studies",
+      "genre": "other",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "repo": "gokayfem/glsl-studies",
+      "license": "MIT",
+      "stars": 1299,
+      "language": "GLSL",
+      "created": "2026-11-27",
+      "updated": "2026-11-30",
+      "forks": 130,
+      "open_issues": 0,
+      "commits_30d": 77,
+      "commit_cadence": "daily",
+      "commits_90d": 77,
+      "size_kb": 115851,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/TiagerBao/status/2129098441217511824"
+      ],
+      "fetched_at": "2026-12-06T13:58:22.467736+00:00",
+      "path": "entries/other/gokayfem-glsl-studies.md",
+      "summary": "GLSL ES 3.00とWebGL2向けの454件のプロシージャルグラフィックス事例を収録。公式READMEでは、各コレクションのシェーダーソースと描画プレビューが案内されている。"
     },
     {
       "name": "M PLUS Fonts",
