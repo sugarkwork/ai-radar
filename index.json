@@ -1,5 +1,5 @@
 {
-  "count": 2587,
+  "count": 2589,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -27444,6 +27444,37 @@
       "summary": "Claude CodeまたはCodexを実行エージェントとして、Issueに記した成果・受け入れ条件・優先度に沿う作業をキューで進める。計画、実装、検証、引き継ぎを管理し、ブラウザーやスマートフォンから会話、ターミナル、ファイル、Git変更、承認、実行概要を確認できる。中断後の復旧、プロジェクト方針に沿ったコミット・プ"
     },
     {
+      "name": "Muse Agent Operations Kit",
+      "genre": "coding-agent",
+      "url": "https://github.com/Chisiki1/muse-agent-operations-kit",
+      "repo": "Chisiki1/muse-agent-operations-kit",
+      "license": "MIT",
+      "stars": 288,
+      "language": "unknown",
+      "created": "2026-11-11",
+      "updated": "2026-12-05",
+      "forks": 33,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 1098,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/lbang_2580/status/2129533063910805675"
+      ],
+      "fetched_at": "2026-12-06T11:39:08.711213+00:00",
+      "path": "entries/coding-agent/chisiki1-muse-agent-operations-kit.md",
+      "summary": "READMEによると、個人用AIエージェントの継続運用に向け、自己改善ループ、検証の規律、仕組みの効果とコストの定期評価、定期実行の設計、外部コンテンツへのセキュリティ境界を設計・手順としてまとめています。既存コードの潜在不具合を見つけ、修正と最終検証へ進める4工程のスキル文書も収録しています。これらはREADMEに記"
+    },
+    {
       "name": "music-skill",
       "genre": "coding-agent",
       "url": "https://github.com/owoevan-dev/music-skill",
@@ -40375,6 +40406,37 @@
       "last_release_at": "",
       "path": "entries/mcp-server/faixiang-moodle-mcp.md",
       "summary": "MoodleのWeb Service APIから、登録コース、最近の更新、未提出課題と期限、クイズの受験状態、コース内ファイル情報を取得するMCPツールを提供する。週次ダイジェストも生成できる。READMEでは10個の読み取り系ツールを説明し、別途、moodle_download_weekによる週単位のファイル保存機能"
+    },
+    {
+      "name": "x-post-reader",
+      "genre": "mcp-server",
+      "url": "https://github.com/escape9th/x-post-reader",
+      "repo": "escape9th/x-post-reader",
+      "license": "MIT",
+      "stars": 179,
+      "language": "Python",
+      "created": "2026-10-09",
+      "updated": "2026-10-18",
+      "forks": 17,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 31,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開ミラーAPIの可用性・取得結果、記載された機能や制限の実用性は独立確認していない。READMEの説明は作者の記述として扱う。日本語対応はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/lbang_2580/status/2129533063910805675"
+      ],
+      "fetched_at": "2026-12-06T11:39:49.817023+00:00",
+      "path": "entries/mcp-server/escape9th-x-post-reader.md",
+      "summary": "公式READMEによると、公開X投稿の本文（長文を含む）、メディア、閲覧数、返信、スレッド、ユーザーの最近の投稿、メディア付き投稿、プロフィール、フォロワー・フォロー、トレンド、投稿・ユーザー検索、複数URLの一括読み取りに対応する。Agent Skill、MCP server、CLIとして利用する構成が記載されている"
     },
     {
       "name": "Godot MCP Toolkit",
