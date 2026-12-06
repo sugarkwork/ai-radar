@@ -1,5 +1,5 @@
 {
-  "count": 2563,
+  "count": 2577,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -906,6 +906,37 @@
       "summary": "単一画像から3Dモデルを再構成する公式コードベース。READMEでは、run.pyによる推論結果の保存、複数画像の入力、--bake-textureによるテクスチャ出力、--texture-resolutionによる解像度指定、およびGradioアプリを案内している。README記載ではNVIDIA A100で0.5秒"
     },
     {
+      "name": "Instant Meshes",
+      "genre": "3d-motion",
+      "url": "https://github.com/wjakob/instant-meshes",
+      "repo": "wjakob/instant-meshes",
+      "license": "unknown",
+      "stars": 6331,
+      "language": "C++",
+      "created": "2015-09-14",
+      "updated": "2022-01-03",
+      "forks": 714,
+      "open_issues": 99,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3026,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README documents the workflow and build requirements; independent runtime behavior was not verified. The README does not state a license, so licensing is unknown. GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2129146258573140098"
+      ],
+      "fetched_at": "2026-12-06T06:46:09.877754+00:00",
+      "path": "entries/3d-motion/wjakob-instant-meshes.md",
+      "summary": "READMEは、本リポジトリに論文「Instant Field-Aligned Meshes」に基づく対話型メッシングソフトウェアが含まれると説明しています。標準的な操作は、向き場を解き、続いて位置場を解いた後にメッシュを書き出す流れです。"
+    },
+    {
       "name": "gsplat",
       "genre": "3d-motion",
       "url": "https://github.com/nerfstudio-project/gsplat",
@@ -1236,6 +1267,37 @@
       "type": "repo",
       "path": "entries/3d-motion/wy51ai-floorplan-3d.md",
       "summary": "ブラウザだけで動く間取り・リフォーム設計ツール。2D 平面図に家具を置き、壁を撤去し、寸法を測り、そのまま Three.js の3Dシーンに切り替えて確認できる。アプリ全体が index.html 1枚で、ビルド不要。"
+    },
+    {
+      "name": "Mesh2Motion",
+      "genre": "3d-motion",
+      "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+      "repo": "Mesh2Motion/mesh2motion-app",
+      "license": "unknown",
+      "stars": 3876,
+      "language": "TypeScript",
+      "created": "2023-12-07",
+      "updated": "2026-11-29",
+      "forks": 419,
+      "open_issues": 37,
+      "commits_30d": 32,
+      "commit_cadence": "daily",
+      "commits_90d": 70,
+      "size_kb": 153966,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2128836737036329216"
+      ],
+      "fetched_at": "2026-12-06T06:37:57.829452+00:00",
+      "path": "entries/3d-motion/mesh2motion-mesh2motion-app.md",
+      "summary": "公式READMEでは、3Dモデルを読み込み、スケルトンを割り当ててモデルに合わせて調整し、アニメーションを試して選択後にエクスポートするWebアプリとして説明されている。README記載の対応形式は、読み込み・出力ともGLB/GLTF。"
     },
     {
       "type": "repo",
@@ -2559,6 +2621,37 @@
       "summary": "完成したモーショングラフィックス広告と、その元になったラフ草案（HyperFrames の下書き）を上下に同期再生し、「どう作られたか」をフレーム単位で追える。"
     },
     {
+      "name": "AssetFurnace",
+      "genre": "3d-motion",
+      "url": "https://github.com/Bingeljell/image-to-3dlab",
+      "repo": "Bingeljell/image-to-3dlab",
+      "stars": 1375,
+      "forks": 149,
+      "open_issues": 11,
+      "size_kb": 14018,
+      "language": "Python",
+      "created": "2026-08-02",
+      "updated": "2026-12-05",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2128836737036329216"
+      ],
+      "fetched_at": "2026-12-06T06:35:53.741297+00:00",
+      "path": "entries/3d-motion/bingeljell-image-to-3dlab.md",
+      "summary": "公式READMEによると、文章や画像から3Dモデルを作成し、ゲーム向けの調整、骨格と動作の追加を行い、GLBとして出力できる。既存モデルを持ち込んでリグ付けする手順も説明されている。これらはREADMEに記載された機能説明であり、独立した実機検証ではない。"
+    },
+    {
       "name": "three.quarks",
       "genre": "3d-motion",
       "url": "https://github.com/Alchemist0823/three.quarks",
@@ -2781,6 +2874,37 @@
       "fetched_at": "2026-11-23T21:29:06Z",
       "path": "entries/3d-motion/scenario-labs-blender-plugin.md",
       "summary": "公式READMEによると、MaterialsでPBRテクスチャセットを生成・保存し、選んだメッシュのマテリアルスロットに適用できる。画像、動画、3Dメッシュ、音声の生成機能もある。"
+    },
+    {
+      "name": "QuadriFlow",
+      "genre": "3d-motion",
+      "url": "https://github.com/hjwdzh/QuadriFlow",
+      "repo": "hjwdzh/QuadriFlow",
+      "license": "unknown",
+      "stars": 900,
+      "forks": 108,
+      "open_issues": 21,
+      "size_kb": 16838,
+      "language": "C++",
+      "created": "2017-12-17",
+      "updated": "2019-12-07",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2129146258573140098"
+      ],
+      "fetched_at": "2026-12-06T06:45:45.548334+00:00",
+      "path": "entries/3d-motion/hjwdzh-quadriflow.md",
+      "summary": "三角形メッシュを四角形メッシュへ変換するソフトウェア。出力する面数は指定した解像度に応じて線形に増えるとREADMEに記載されている。鋭いエッジの保持やSATによる反転除去などのオプションも説明されている。"
     },
     {
       "name": "3D Gen Studio",
@@ -3039,6 +3163,37 @@
       "summary": "three.js（WebGL2）向けのリアルタイム海レンダラ。FFT による波、岸の砕波、泡、スワッシュ、コースティクス、水中表現、浮力、島のデモシーンをまとめて実装。"
     },
     {
+      "name": "Magic UV",
+      "genre": "3d-motion",
+      "url": "https://github.com/nutti/Magic-UV",
+      "repo": "nutti/Magic-UV",
+      "license": "unknown",
+      "stars": 658,
+      "language": "Python",
+      "created": "2013-12-29",
+      "updated": "2024-09-03",
+      "forks": 44,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1881,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2129146258573140098"
+      ],
+      "fetched_at": "2026-12-06T06:47:16.960740+00:00",
+      "path": "entries/3d-motion/nutti-magic-uv.md",
+      "summary": "公式READMEによると、Blenderに不足する複数のUV操作機能を提供するアドオンです。具体的な機能一覧はREADMEから確認できません。"
+    },
+    {
       "type": "repo",
       "name": "patch-gg/anymove",
       "genre": "3d-motion",
@@ -3148,6 +3303,68 @@
       "summary": "自然言語の指示を受けたエージェントが、構築ガイドや作例を参照し、JSONプランと既存のツールを使ってLDraw形式のLEGOモデルを作成する。レンダリング画像を確認して配置や見た目を反復調整し、LDrawのMPDモデル、各段階の時間情報、X線ボードや複数視点の画像を出力する。追加形式のエクスポートや動画は要求時のみ作成"
     },
     {
+      "name": "Robust Weight Transfer for Blender",
+      "genre": "3d-motion",
+      "url": "https://github.com/sentfromspacevr/robust-weight-transfer",
+      "repo": "sentfromspacevr/robust-weight-transfer",
+      "license": "GPL-3.0",
+      "stars": 510,
+      "language": "Python",
+      "created": "2024-05-27",
+      "updated": "2026-03-27",
+      "forks": 35,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 59,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2129146258573140098"
+      ],
+      "fetched_at": "2026-12-06T06:46:04.382195+00:00",
+      "path": "entries/3d-motion/sentfromspacevr-robust-weight-transfer.md",
+      "summary": "公式READMEは、Blenderアドオンが体からウェイトを転送し、脚の間・胸部・脇などの問題箇所で追加のウェイトペイントによる平滑化作業をせずに滑らかな結果を得られると説明しています。これはREADMEに記載された機能・効果で、独立した実機検証ではありません。"
+    },
+    {
+      "name": "Make-It-Animatable",
+      "genre": "3d-motion",
+      "url": "https://github.com/jasongzy/Make-It-Animatable",
+      "repo": "jasongzy/Make-It-Animatable",
+      "license": "MIT",
+      "stars": 498,
+      "language": "Python",
+      "created": "2024-11-25",
+      "updated": "2026-11-25",
+      "forks": 36,
+      "open_issues": 6,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 108470,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順や機能は独立に検証していません。MIA v2はREADMEによるとメッシュ入力のみ対応です。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2128836737036329216"
+      ],
+      "fetched_at": "2026-12-06T06:37:29.584037+00:00",
+      "path": "entries/3d-motion/jasongzy-make-it-animatable.md",
+      "summary": "READMEでは、3Dキャラクターのメッシュから関節、スキニングウェイト、ポーズを予測し、アニメーション可能なキャラクターを作成する枠組みとして説明されています。v2はHunyuan3D 2.1 ShapeVAEを基盤とし、メッシュ入力のみ対応すると記載されています。"
+    },
+    {
       "name": "Procedura",
       "genre": "3d-motion",
       "url": "https://github.com/SpatiaOS/Procedura",
@@ -3177,6 +3394,37 @@
       "fetched_at": "2026-11-23T19:16:24.773362+00:00",
       "path": "entries/3d-motion/spatiaos-procedura.md",
       "summary": "テキストまたは参照画像をもとに、編集可能な3Dモデルを作成する。READMEによると、パーツごとに形状を作り、形状の確認・改善とマテリアル設定を行い、可動部用ファイルも出力する。出力例はOpenSCADソース、OBJメッシュ、マテリアル付きモデル、プレビュー画像、USD・URDFファイル。"
+    },
+    {
+      "name": "Mixamo LLM Mocap",
+      "genre": "3d-motion",
+      "url": "https://github.com/squall01337/mixamo-llm-mocap",
+      "repo": "squall01337/mixamo-llm-mocap",
+      "license": "unknown",
+      "stars": 481,
+      "language": "Python",
+      "created": "2026-08-17",
+      "updated": "2026-09-26",
+      "forks": 94,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 11649,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・品質の説明は作者の主張で、独立した動作確認や実用性の確認はしていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2128836737036329216"
+      ],
+      "fetched_at": "2026-12-06T06:38:28.462842+00:00",
+      "path": "entries/3d-motion/squall01337-mixamo-llm-mocap.md",
+      "summary": "READMEによると、ロックカメラで撮影または生成した動画からポーズを推定し、Mixamoキャラクター向けのFKアニメーションを作成する。既定の経路ではGVHMRのSMPL-X関節回転をMixamoリグへリターゲットし、Blenderをヘッドレス実行してアクションを保存またはレンダリングする。READMEには二人の動作"
     },
     {
       "repo": "Moh4696/open-3d-skills",
@@ -3396,6 +3644,37 @@
       "last_release_at": "2025-03-02",
       "path": "entries/3d-motion/pmndrs-react-three-csg.md",
       "summary": "Reactのコンポーネントでthree.jsのBufferGeometryに対するCSG操作を構成する。Baseを形状の基礎にし、Addition（追加）、Subtraction（減算）、ReverseSubtraction（逆減算）、Intersection（共通部分）、Difference（負の共通部分）を順に適用"
+    },
+    {
+      "name": "ComfyUI-Tripo",
+      "genre": "3d-motion",
+      "url": "https://github.com/Tripo-Developer/ComfyUI-Tripo",
+      "repo": "Tripo-Developer/ComfyUI-Tripo",
+      "license": "MIT",
+      "stars": 372,
+      "language": "Python",
+      "created": "2024-04-16",
+      "updated": "2026-11-30",
+      "forks": 44,
+      "open_issues": 1,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 13627,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Tripo APIの料金、利用上限、APIキー取得に必要なアカウントや支払い条件は、添付READMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2129146258573140098"
+      ],
+      "fetched_at": "2026-12-06T06:44:18.594064+00:00",
+      "path": "entries/3d-motion/tripo-developer-comfyui-tripo.md",
+      "summary": "公式READMEによると、テキストまたは画像からの3Dモデル生成、URLからのモデル取り込み、メッシュ分割・補完、Smart low poly、Smart UV、アニメーション、形式変換、リトポロジーに対応します。Smart UVの入力はequivalent trianglesで80,000以下が必要で、READMEは"
     },
     {
       "type": "repo",
@@ -3690,6 +3969,37 @@
       "fetched_at": "2026-11-28T21:34:22.087276+00:00",
       "path": "entries/3d-motion/leonxlnx-escapement.md",
       "summary": "READMEによると、ギアや車、渓谷、寺院などの3DシーンをPythonスクリプトで生成し、Blenderでレンダリングして、映像編集・カラーグレーディング・音声ミックスを行う36秒の短編映像プロジェクト。レンダリング用のGPUロック、レンダーキュー、露出チェック、編集・ミックス用ツールも含む。README記載の制作例"
+    },
+    {
+      "name": "Bone Widget",
+      "genre": "3d-motion",
+      "url": "https://github.com/waylow/boneWidget",
+      "repo": "waylow/boneWidget",
+      "license": "unknown",
+      "stars": 210,
+      "forks": 14,
+      "open_issues": 3,
+      "size_kb": 4227,
+      "language": "Python",
+      "created": "2024-05-22",
+      "updated": "2026-11-08",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2129146258573140098"
+      ],
+      "fetched_at": "2026-12-06T06:46:54.446655+00:00",
+      "path": "entries/3d-motion/waylow-bonewidget.md",
+      "summary": "Blender用アドオン。カスタムボーン形状のライブラリを使ってリグに形状を適用し、ボーンカラーを管理できる。メッシュからライブラリ項目を追加し、サムネイルを自動生成・画像指定・プレースホルダーから選べる。"
     },
     {
       "repo": "RobLe3/cc-blender-skill",
@@ -39799,6 +40109,37 @@
       "summary": "URL を取得し、本文抽出した Markdown もしくは JSON（links / images / metadata / スキーマ抽出）で返す"
     },
     {
+      "name": "Tripo MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/Tripo-Developer/tripo-mcp",
+      "repo": "Tripo-Developer/tripo-mcp",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2025-03-21",
+      "updated": "2025-04-14",
+      "forks": 32,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 123,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはプロジェクトをalphaとし、現時点の対応をTripo Blender Addon連携としている。手順の実用性・再現性は未確認。",
+      "stars": 245,
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2129146258573140098"
+      ],
+      "fetched_at": "2026-12-06T06:44:08.088854+00:00",
+      "path": "entries/mcp-server/tripo-developer-tripo-mcp.md",
+      "summary": "公式READMEによると、TripoのAPIをMCP経由でAIアシスタントにつなぎ、自然言語から3Dアセットを生成してBlenderに取り込める。READMEはClaudeなどMCP対応アシスタントとの互換性を記載している。"
+    },
+    {
       "name": "Moodle-MCP",
       "genre": "mcp-server",
       "url": "https://github.com/Faixiang/Moodle-MCP",
@@ -40017,6 +40358,37 @@
       "last_release_at": "2026-11-19",
       "path": "entries/mcp-server/oxylabs-web-api-mcp.md",
       "summary": "Oxylabs Web APIへのMCP接続を提供します。READMEによると、searchはライブWebの検索結果を返し、scrapeはURLをMarkdownまたは指定したJSON形式で取得します。list_scrapersで利用可能な専用スクレイパーとパラメーターを確認でき、run_scraperで実行できます。"
+    },
+    {
+      "name": "Tripo Studio MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/Tripo-Developer/Tripo-Studio-MCP",
+      "repo": "Tripo-Developer/Tripo-Studio-MCP",
+      "license": "unknown",
+      "stars": 46,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-12-03",
+      "forks": 4,
+      "open_issues": 6,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 30,
+      "size_kb": 193,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成・編集はTripo Studioアカウントの権限と利用可能なクレジットに依存する。ライセンスは取得した資料で確認できず不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2129146258573140098"
+      ],
+      "fetched_at": "2026-12-06T06:43:59.174444+00:00",
+      "path": "entries/mcp-server/tripo-developer-tripo-studio-mcp.md",
+      "summary": "公式READMEによると、Tripo Studio MCPはCodex、Claude Code、CursorなどのMCP対応クライアントからTripo Studioを利用するための接続先。テキストプロンプト、単一画像、複数視点からの3Dモデル生成、テクスチャやUV展開、リメッシュ、部品編集、リギング、モーション適用、プ"
     },
     {
       "name": "BlendRelay MCP",
@@ -42707,6 +43079,37 @@
       "commits_90d": 100,
       "path": "entries/model-serving/tuan3w-qwen-warp.md",
       "summary": "RTX 3090 1枚で Qwen3.8-27B の INT4 チェックポイントを動かし、OpenAI 互換の HTTP API を :8000 に公開する。中身は vLLM 0.30.0 の OpenAI フロントエンドで、モデル名は swift、ルートは /health・/v1/models・/v1/chat/co"
+    },
+    {
+      "name": "SonicBoom",
+      "genre": "model-serving",
+      "url": "https://github.com/hardenedlinux/SonicBoom",
+      "repo": "hardenedlinux/SonicBoom",
+      "license": "GPL-3.0",
+      "stars": 41,
+      "language": "C++",
+      "created": "2026-09-28",
+      "updated": "2026-12-05",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 23414,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2129074284098355228"
+      ],
+      "fetched_at": "2026-12-06T06:35:06.865416+00:00",
+      "path": "entries/model-serving/hardenedlinux-sonicboom.md",
+      "summary": "C++/CUDA製のネイティブ推論ランタイム。READMEはRTX 3050 8GBでのコード編集ベンチマークと、ホストメモリからエキスパートをストリーミングしてQwen3.6-35B-A3Bを動かす機能を説明している。性能値は作者による報告。"
     },
     {
       "name": "strata-5090-4070",
@@ -55561,6 +55964,37 @@
       "fetched_at": "2026-11-24T09:33:45.179008+00:00",
       "path": "entries/other/coz-m-mplus_fonts.md",
       "summary": "M PLUS 1、M PLUS 2、M PLUS 3、M PLUS U、M PLUS 1 Code、M PLUS Code Latinのフォントをビルドできます。全ファミリーの一括ビルドのほか、ファミリー別のビルドも用意されています。"
+    },
+    {
+      "name": "Inochi Creator",
+      "genre": "other",
+      "url": "https://github.com/Inochi2D/inochi-creator",
+      "repo": "Inochi2D/inochi-creator",
+      "license": "BSD-2-Clause",
+      "stars": 1281,
+      "forks": 100,
+      "open_issues": 146,
+      "size_kb": 31033,
+      "language": "D",
+      "created": "2020-11-19",
+      "updated": "2025-06-16",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2128836737036329216"
+      ],
+      "fetched_at": "2026-12-06T06:39:06.692058+00:00",
+      "path": "entries/other/inochi2d-inochi-creator.md",
+      "summary": "Inochi2D形式のパペットを作成・リギングするオープンソースエディター。READMEによると、レイヤー化された2Dテクスチャをリアルタイムに変形・変換して奥行き感を表現でき、ゲームやVTuberなどのリアルタイム用途を想定している。"
     },
     {
       "name": "TerraForge3D",
