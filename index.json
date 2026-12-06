@@ -1,5 +1,5 @@
 {
-  "count": 2551,
+  "count": 2553,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16899,6 +16899,24 @@
       "path": "articles/2026-11-10-author-retiring-advanced-and-standard-voice-in-chatgpt.md"
     },
     {
+      "name": "Riley Brown「Claude Fable 5.2でBlender映像を制作した事例」",
+      "genre": "article",
+      "url": "https://x.com/rileybrown/status/2119902109709537708",
+      "published": "2026-11-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿に具体的なプロンプト全文、環境設定、再現手順は含まれていない。映像の制作時間・GPU数・費用・生成内容は投稿者の報告であり、独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2120793694790094905"
+      ],
+      "fetched_at": "2026-12-06T04:44:04.553631+00:00",
+      "path": "articles/2026-11-09-author-riley-brown-claude-fable-5.2-blender.md"
+    },
+    {
       "name": "Robotics Special: Xiaomi’s humanoid robots clock in for a full 8-hour factory shift",
       "genre": "article",
       "url": "https://www.superhuman.ai/p/robotics-special-xiaomi-s-humanoid-robots-clock-in-for-a-full-8-hour-factory-shift",
@@ -27887,6 +27905,37 @@
       "fetched_at": "2026-11-23T01:13:58.894192+00:00",
       "path": "entries/coding-agent/shi3z-mightycode.md",
       "summary": "Apple Silicon上のローカルMLXモデルをClaude Codeから利用する。READMEによると、Anthropic Messages API形式をOpenAI互換APIへ変換するプロキシがストリーミングとツール呼び出しに対応し、EoCCによる会話の圧縮とGuardによるツール呼び出しの検査を行う。画像入力"
+    },
+    {
+      "name": "ReelCue",
+      "genre": "coding-agent",
+      "url": "https://github.com/bmz404/ReelCue",
+      "repo": "bmz404/ReelCue",
+      "license": "MIT",
+      "stars": 115,
+      "language": "Python",
+      "created": "2026-12-03",
+      "updated": "2026-12-03",
+      "forks": 19,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 204395,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「免版权」や「一键」について、READMEはサンプルごとに利用条件の確認が必要とし、ワンクリックでの完成を保証していない。例は以前の開発時のもので、現行リリースのテストではない。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/leaf_sanren/status/2129085860159299610"
+      ],
+      "fetched_at": "2026-12-06T04:39:19.017062+00:00",
+      "path": "entries/coding-agent/bmz404-reelcue.md",
+      "summary": "AIアシスタントが音楽の参考動画と対象動画を別々に分析し、重要な出来事に印を付け、新しい編集に合わせた作曲スクリプトを作成する。楽曲、効果音、会話音声を含む出力や、楽曲のみの出力を作る構成がREADMEに記載されている。スクリプト単独では作曲しない。"
     },
     {
       "name": "Xing4.0-29B-A4B",
