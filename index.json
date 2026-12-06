@@ -1,5 +1,5 @@
 {
-  "count": 2537,
+  "count": 2538,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -50860,6 +50860,37 @@
       "fetched_at": "2026-11-26T21:13:19.771621+00:00",
       "path": "entries/other/scriptscat-scriptcat.md",
       "summary": "READMEでは、Tampermonkeyスクリプトとの互換性、スクリプトのクラウド同期と購読、バックグラウンド実行や定期実行、拡張API、コードエディターとデバッグ機能を案内している。隔離環境や権限管理も備えると配布者は説明している。これらはREADMEの記述であり、独立した動作検証ではない。"
+    },
+    {
+      "name": "PokéRogue",
+      "genre": "other",
+      "url": "https://github.com/pagefaultgames/pokerogue",
+      "repo": "pagefaultgames/pokerogue",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ローカル実行の具体的な手順、依存関係、実行条件は添付READMEでは確認できない。READMEは手順の掲載先としてCONTRIBUTING.mdを案内している。",
+      "stars": 5964,
+      "forks": 2442,
+      "open_issues": 527,
+      "size_kb": 5111388,
+      "language": "TypeScript",
+      "created": "2023-03-28",
+      "updated": "2026-12-04",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 48,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/dextune/status/2120783654901231959"
+      ],
+      "fetched_at": "2026-12-06T00:19:03.291505+00:00",
+      "path": "entries/other/pagefaultgames-pokerogue.md",
+      "summary": "公式READMEでは、ローグライトに着想を得たブラウザー向けポケモンファンゲームと説明されている。アイテムを集めて効果を重ね、複数のバイオームを探索し、トレーナーやボスと戦いながらバトルを続けるゲーム。"
     },
     {
       "name": "Sodium",
