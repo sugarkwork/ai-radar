@@ -50,6 +50,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: liyue_ai の投稿](https://x.com/liyue_ai/status/2120758499009311063)
   - 公開に必須の根拠がそろっていません。
+- [X: linlin454136 の投稿](https://x.com/linlin454136/status/2129085510438236583)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/antirez/h3.c>。
 - [X: likka_ailive の投稿](https://x.com/likka_ailive/status/2120747664581238946)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2120789955207385502)
