@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2597 件 — リポジトリ 1920, リンク集 148, 記事 460, モデル 55, プロンプト 14 / ⚑ 要確認 2197 件
+収録 2601 件 — リポジトリ 1922, リンク集 148, 記事 462, モデル 55, プロンプト 14 / ⚑ 要確認 2201 件
 
-## リポジトリ（1920）
+## リポジトリ（1922）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（572）
+### その他（573）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -422,6 +422,7 @@
 | [Manufacturing WeChat Mini Program Starter](entries/other/changhaoting1998-star-manufacturing-wechat-miniapp-starter.md) ⚑ | 897 | 62 | 月次 | 3 | 2026-10-27 | 2026-11-16 | 2026-12-06 | MIT |
 | [loaders.gl](entries/other/visgl-loaders.gl.md) ⚑ | 863 | 231 | 毎日 | 100+ | 2026-12-02 | 2026-12-02 | 2026-12-06 | unknown |
 | [Pibooth](entries/other/pibooth-pibooth.md) ⚑ | 845 | 205 | 月次 | 0 | 2026-11-19 | 2026-11-23 | 2026-12-06 | MIT |
+| [vintageJS](entries/other/rendro-vintagejs.md) ⚑ | 845 | 111 | 週次 | 6 | 2026-11-07 | 2026-12-06 | 2026-12-06 | MIT |
 | [TrenTorch](entries/other/trentorch-trentorch.md) ⚑ | 842 | 88 | 毎日 | 100+ | 2026-11-14 | 2026-11-14 | 2026-12-06 | unknown |
 | [Rubber Band Library](entries/other/breakfastquay-rubberband.md) ⚑ | 819 | 134 | 停滞 | 0 | 2025-03-03 | 2026-11-30 | 2026-12-06 | GPL-2.0 |
 | [DSH 破甲ワークフロー（dsh-jailbreak-workflow）](entries/other/minglink-dsh-jailbreak-workflow.md) ⚑ | 816 | 284 | 週次 | 18 | 2026-11-05 | 2026-11-09 | 2026-12-06 | 未確認（API は NOASSERTION、標準ライセンスファイル無し） |
@@ -1114,7 +1115,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-06 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-06 | MIT |
 
-### 動画生成パイプライン（170）
+### 動画生成パイプライン（171）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1129,6 +1130,7 @@
 | [Remotion](entries/video-gen/remotion-dev-remotion.md) ⚑ | 72,099 | 6,003 | 毎日 | 100+ | 2026-11-10 | 2026-11-10 | 2026-12-06 | unknown |
 | [DavidHDev/react-bits](entries/video-gen/davidhdev-react-bits.md) ⚑ | 51,591 | 2,584 | 毎日 | 36 | 2026-11-08 | 2026-11-09 | 2026-12-06 | NOASSERTION |
 | [ManimCommunity/manim](entries/video-gen/manimcommunity-manim.md) ⚑ | 42,376 | 3,310 | 週次 | 17 | 2026-11-09 | 2026-11-09 | 2026-12-06 | MIT |
+| [Open Generative AI](entries/video-gen/anil-matcha-open-generative-ai.md) ⚑ | 37,950 | 7,270 | 毎日 | 60 | 2026-12-06 | 2026-12-06 | 2026-12-06 | MIT |
 | [airbnb/lottie-web](entries/video-gen/airbnb-lottie-web.md) ⚑ | 32,390 | 2,962 | 停滞 | 0 | 2025-09-01 | 2026-11-09 | 2026-12-06 | MIT |
 | [video-use](entries/video-gen/browser-use-video-use.md) ⚑ | 30,840 | 3,574 | 月次 | 0 | 2026-10-08 | 2026-11-10 | 2026-12-06 | MIT |
 | [Pixelle-Video](entries/video-gen/ath-maas-pixelle-video.md) | 29,926 | 4,339 | 停滞 | 0 | 2026-06-14 | 2026-11-09 | 2026-12-06 | Apache-2.0 |
@@ -2560,9 +2562,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（460）
+## 記事（462）
 
-### 記事（387）
+### 記事（389）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2638,6 +2640,7 @@
 - **[Claude Opus 5.5公式プロンプトガイドの要点](articles/2026-10-28-author-claude-opus-5.5.md)**
 - **[Claude Whiteboards・Sheets・Dataの紹介](articles/2026-11-10-author-claude-whiteboards-sheets-data.md)** ⚑
 - **[ClaudeでSolidWorksの部品を作成したという投稿](articles/2026-11-06-author-claude-solidworks.md)** ⚑
+- **[ClaudeとBlenderで作った自作PCシミュレーターの紹介](articles/2026-11-10-author-claude-blender-pc.md)** ⚑
 - **[Claudeは「夢」を見て記憶を直す。Anthropicがエージェント記憶の部品を公開、35万ファイルのwiki化で正答材料は13％から48％へ](articles/2026-11-07-author-claude-anthropic-35-wiki-13-48.md)**
 - **[Cloud CISO Perspectives: Our security forecast for 2027](articles/2026-11-09-author-cloud-ciso-perspectives-our-security-forecast-for-2027.md)** ⚑
 - **[Cloudflare Agents SDKのAgent Skillsをファイルから読み込む機能](articles/2026-10-29-author-cloudflare-agents-sdk-agent-skills.md)**
@@ -2883,6 +2886,7 @@
 - **[アマゾン、新AI買い物アシスタント「Alexa for Shopping」を日本展開](articles/2026-11-12-author-ai-alexa-for-shopping.md)**
 - **[インフルエンザの学級閉鎖が増える冬の換気｜CO2モニターで「換気が足りているか」を数字で見る](articles/2026-11-19-author-co2.md)** ⚑
 - **[ウォーレン・バフェットの言葉を20個紹介するX記事](articles/2026-12-01-author-20-x.md)** ⚑
+- **[エージェント記憶をイベントログ検索で構成する設計とベンチマーク報告](articles/2026-12-02-author-25ccf90f.md)** ⚑
 - **[オリジナリティとは“奇をてらう”ことにあらず。インディーゲーム開発者のαPop氏が説く「面白さ」の神髄とは【IDC2026】](articles/2026-12-02-author-pop-idc2026.md)** ⚑
 - **[カスケード型音声対話で宿泊予約の電話応対デモを作る 〜投機的実行で待ち時間を減らす〜](articles/2026-10-20-author-49209eef.md)**
 - **[カブアンドと大和コネクト証券｜「キックバックは1円もない」は本当か。仕組みを作ってもらったことは、見返りを受けたのと同じではないかを目論見書から考える](articles/2026-11-26-author-1.md)** ⚑
@@ -3457,6 +3461,7 @@
 - [Claude Motion と Claude Dashboards の使い方](articles/2026-10-14-ruben-hassid-claude-motion-claude-dashboards.md) — unverified / 記事中の「Pro・MaxでMotionとDashboardsが使える」という記述は、AnthropicのMotion公式ヘルプではMotionはTeam・Enterprise向けとされており一致しない。Claude Codeからの公開手順や著者の作成時間・分析値は独立検証されていない。
 - [Claude Whiteboards・Sheets・Dataの紹介](articles/2026-11-10-author-claude-whiteboards-sheets-data.md) — unverified / Claudeの機能・提供条件についての説明はAnthropicの公開資料に基づきます。独立した実機検証は行っていません。
 - [ClaudeでSolidWorksの部品を作成したという投稿](articles/2026-11-06-author-claude-solidworks.md) — unverified / 形状・寸法・適合性が正しいかは確認されていない。投稿内のコメントでは、参照画像との不一致や詳細不足を指摘する意見と、別用途でうまくいったという報告の両方がある。実用時は寸法と適合性を別途確認する必要がある。
+- [ClaudeとBlenderで作った自作PCシミュレーターの紹介](articles/2026-11-10-author-claude-blender-pc.md) — unverified / 部品数、部品交換時の更新、サイズ警告、性能スコア・消費電力の表示、および1回の指示で作成したという説明は投稿者の主張で、独立確認されていない。投稿に再現手順、使用設定、配布物へのリンクはない。
 - [Cloud CISO Perspectives: Our security forecast for 2027](articles/2026-11-09-author-cloud-ciso-perspectives-our-security-forecast-for-2027.md) — unverified / 2027年に関する予測と提案であり、実現した事実や独立検証済みの効果を示すものではない。
 - [Cloudflare開発者ドキュメントをAIエージェント向けに読む方法](articles/2026-04-17-cloudflare-cloudflare-ai.md) — unverified / 出典に記載された実践手順の要約です。ai-radarでは実動作・再現性・効果を独立に確認していません。
 - [Code Graph RAGのシンボリックリンク追跡によるパストラバーサル（CVE-2026-87008）](articles/2026-11-10-author-code-graph-rag-cve-2026-87008.md) — unverified / 記事作者はPoCを実行して読み取り・書き込みを確認したと記載しているが、この記事の手順を独立に実行・検証したものではない。対象システムでの実用性や再現性は未確認。
@@ -3655,6 +3660,7 @@
 - [お名前.com デスクトップクラウド不正アクセスと能動的サイバー防御要請を考察する記事](articles/2026-10-24-author-com.md) — unverified / 全VPS共通の管理アカウントやRDPドライブ共有などの設計上の指摘は、記事内でも攻撃者を名乗る者の主張として扱われており、GMOの公表資料で確認された原因ではない。記事の能動的サイバー防御に関する制度解釈は著者の見解であり、参議院資料は質疑の開催を確認する資料であって、記事中の引用答弁全文の照合には至っていない。
 - [インフルエンザの学級閉鎖が増える冬の換気｜CO2モニターで「換気が足りているか」を数字で見る](articles/2026-11-19-author-co2.md) — unverified / 記事URLは移転案内を表示しており、記事本文は一次資料の検索結果に残る内容で確認した。記事中の製品仕様と名古屋市の学級閉鎖件数は独立確認していない。
 - [ウォーレン・バフェットの言葉を20個紹介するX記事](articles/2026-12-01-author-20-x.md) — unverified / 「28歳で億に到達した」という体験談や、紹介された言葉がバフェット本人の発言であることは独立に確認していない。記事は一部の言葉について出典不明と説明している。個別の投資判断や成果を裏付ける資料ではない。
+- [エージェント記憶をイベントログ検索で構成する設計とベンチマーク報告](articles/2026-12-02-author-25ccf90f.md) — unverified / 実験結果はHatcheryの著者による報告で、独立した再現確認はない。記事は比較対象の一部が自己申告値であることを明記しており、提案する階層型メモリ設計の実装・性能評価は今後の課題としている。
 - [オリジナリティとは“奇をてらう”ことにあらず。インディーゲーム開発者のαPop氏が説く「面白さ」の神髄とは【IDC2026】](articles/2026-12-02-author-pop-idc2026.md) — unverified / 講演者の考えと事例を記事が紹介したもので、手法の効果を独立に検証した資料ではありません。
 - [カブアンドと大和コネクト証券｜「キックバックは1円もない」は本当か。仕組みを作ってもらったことは、見返りを受けたのと同じではないかを目論見書から考える](articles/2026-11-26-author-1.md) — unverified / 仕組みの構築費用を誰がどれだけ負担したかは記事中でも公表情報から確認できないとしている。「費用を払わずに済むことは受け取ったお金と同じ働きをする」という評価や、恩恵が株主に届くという説明は著者の推論で、独立に確認された金銭的利益を示すものではない。
 - [カブアンドのデメリット｜株引換券はポイントより発行側の負担が大きい](articles/2026-11-27-author-4e8ea388.md) — unverified / 記事は、ARIGATOBANKとの決済にかかる手数料や買い戻し代金の支払方法は公開資料で確認できなかったと明記している。費用の実額や最終的な負担者についての著者の見解は、独立した確認済み事実ではない。
@@ -4782,6 +4788,7 @@
 - [Manufacturing WeChat Mini Program Starter](entries/other/changhaoting1998-star-manufacturing-wechat-miniapp-starter.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [loaders.gl](entries/other/visgl-loaders.gl.md) — unverified / GitHub API 的 license 字段为 unknown；README 声明项目使用 MIT 许可，并提示部分模块及数据内容有各自的许可条款。 GitHub APIでライセンスを確認できていません。
 - [Pibooth](entries/other/pibooth-pibooth.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
+- [vintageJS](entries/other/rendro-vintagejs.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [TrenTorch](entries/other/trentorch-trentorch.md) — unverified / READMEではPolyForm Noncommercial 1.0.0と記載されています。商用利用の可否やその他の利用条件はライセンス本文を確認してください。 GitHub APIでライセンスを確認できていません。
 - [Rubber Band Library](entries/other/breakfastquay-rubberband.md) — unverified / GPL（GPL-2.0以降）で配布され、別ライセンスで利用するには商用ライセンスが必要とREADMEに記載。依存ライブラリはビルド設定により異なる。
 - [DSH 破甲ワークフロー（dsh-jailbreak-workflow）](entries/other/minglink-dsh-jailbreak-workflow.md) — prompt-injection / モデルの拒否応答を回避する『破甲（jailbreak）』プロンプトを自動生成するためのワークフロー。各サービスの利用規約違反になり得る。記録のみで、実行・生成した内容の利用はしない。
@@ -5114,6 +5121,7 @@
 - [Remotion](entries/video-gen/remotion-dev-remotion.md) — unverified / ローカルでのレンダリング、出力品質、制作時間・費用の削減効果、発見投稿にある特定モデルでの再現性は未検証。最新リリースのタグは確認済みだが、タイムゾーン付きの公開日時は未確認。 GitHub APIでライセンスを確認できていません。
 - [DavidHDev/react-bits](entries/video-gen/davidhdev-react-bits.md) — unverified / 原チェックはMIT＋Commons Clause v1.0でAPIはNOASSERTION。標準MITとだけ記載せず、販売制限を含む条件を確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [ManimCommunity/manim](entries/video-gen/manimcommunity-manim.md) — unverified / MIT表記。数学説明の正しさや動画の完成度・制作費削減はコード作者の責任で独立検証なし。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [Open Generative AI](entries/video-gen/anil-matcha-open-generative-ai.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は800以上のモデルを主張するが、公式READMEは600以上と記載している。 投稿は800以上のモデルとローカル実行を主張していますが、添付READMEは600以上と記載し、ローカル実行の条件を確認できません。投稿のこれらの主張は未確認です。
 - [airbnb/lottie-web](entries/video-gen/airbnb-lottie-web.md) — unverified / 一覧の6000ドルの制作費を代替という表現は費用効果の実証ではない。MITはコードのみで各アニメ素材の権利は別。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [video-use](entries/video-gen/browser-use-video-use.md) — unverified / 最新リリース、ElevenLabsと利用エージェントの料金・契約条件は未確認。トークン比較は作者の試算で、入力削減量、カット品質、ノイズ低減、再レンダリングの検出精度は独立に実測していない。
 - [Generative Models by Stability AI](entries/video-gen/stability-ai-generative-models.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。

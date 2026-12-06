@@ -1,5 +1,5 @@
 {
-  "count": 2597,
+  "count": 2601,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14275,6 +14275,24 @@
       "path": "articles/2026-11-06-author-claude-solidworks.md"
     },
     {
+      "name": "ClaudeとBlenderで作った自作PCシミュレーターの紹介",
+      "genre": "article",
+      "url": "https://x.com/genel_ai/status/2120033713123680594",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "部品数、部品交換時の更新、サイズ警告、性能スコア・消費電力の表示、および1回の指示で作成したという説明は投稿者の主張で、独立確認されていない。投稿に再現手順、使用設定、配布物へのリンクはない。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/genel_ai/status/2120033713123680594"
+      ],
+      "fetched_at": "2026-12-06T16:34:33.736538+00:00",
+      "path": "articles/2026-11-10-author-claude-blender-pc.md"
+    },
+    {
       "name": "Claudeは「夢」を見て記憶を直す。Anthropicがエージェント記憶の部品を公開、35万ファイルのwiki化で正答材料は13％から48％へ",
       "genre": "article",
       "url": "https://itpostjp.com/ai/anthropic-components-agent-memory-dreaming/",
@@ -18645,6 +18663,24 @@
       ],
       "fetched_at": "2026-12-02T15:45:27.500381+00:00",
       "path": "articles/2026-12-01-author-20-x.md"
+    },
+    {
+      "name": "エージェント記憶をイベントログ検索で構成する設計とベンチマーク報告",
+      "genre": "article",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "published": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験結果はHatcheryの著者による報告で、独立した再現確認はない。記事は比較対象の一部が自己申告値であることを明記しており、提案する階層型メモリ設計の実装・性能評価は今後の課題としている。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/_TK_YM_/status/2129517289200611332"
+      ],
+      "fetched_at": "2026-12-06T16:46:35.623460+00:00",
+      "path": "articles/2026-12-02-author-25ccf90f.md"
     },
     {
       "name": "オリジナリティとは“奇をてらう”ことにあらず。インディーゲーム開発者のαPop氏が説く「面白さ」の神髄とは【IDC2026】",
@@ -57489,6 +57525,37 @@
       "summary": "Raspberry Pi向けのフォトブースアプリです。1〜4枚の写真撮影と最終画像への連結、対応カメラからの撮影、GPIOのボタン・ランプ操作、キーボード・マウス・タッチスクリーンでの操作、撮影画像の保存、CUPS経由の印刷に対応するとREADMEに記載されています。最終画像への文字・背景・オーバーレイ追加や、プラグイ"
     },
     {
+      "name": "vintageJS",
+      "genre": "other",
+      "url": "https://github.com/rendro/vintageJS",
+      "repo": "rendro/vintageJS",
+      "license": "MIT",
+      "stars": 845,
+      "language": "TypeScript",
+      "created": "2011-03-07",
+      "updated": "2026-11-07",
+      "forks": 111,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 4339,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/dextune/status/2120818903316402522"
+      ],
+      "fetched_at": "2026-12-06T16:41:30.830458+00:00",
+      "path": "entries/other/rendro-vintagejs.md",
+      "summary": "HTML5 canvasを使って画像にレトロ／ビンテージ風エフェクトを適用するTypeScriptライブラリ。READMEではbrightness、contrast、saturation、vignette、lighten、sepia、gray、grain、lightLeakなどの設定を説明している。READMEによると"
+    },
+    {
       "name": "TrenTorch",
       "genre": "other",
       "url": "https://github.com/TrenTorch/TrenTorch",
@@ -69935,6 +70002,37 @@
       "last_release_at": "2026-10-27",
       "path": "entries/video-gen/manimcommunity-manim.md",
       "summary": "数式や図形等のアニメーションをコードで記述するManim Community。"
+    },
+    {
+      "name": "Open Generative AI",
+      "genre": "video-gen",
+      "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+      "repo": "Anil-matcha/Open-Generative-AI",
+      "license": "MIT",
+      "stars": 37950,
+      "language": "JavaScript",
+      "created": "2023-05-09",
+      "updated": "2026-12-06",
+      "forks": 7270,
+      "open_issues": 39,
+      "commits_30d": 60,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 116207,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は800以上のモデルを主張するが、公式READMEは600以上と記載している。 投稿は800以上のモデルとローカル実行を主張していますが、添付READMEは600以上と記載し、ローカル実行の条件を確認できません。投稿のこれらの主張は未確認です。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/Israfilv2/status/2129193216155197788"
+      ],
+      "fetched_at": "2026-12-06T16:44:31.651517+00:00",
+      "path": "entries/video-gen/anil-matcha-open-generative-ai.md",
+      "summary": "READMEは、14のスタジオで600以上のモデルを使った画像・動画生成を案内しています。また、ブラウザーで使えるホスト版と、macOS・Windows・Linux向けのデスクトップ版を記載しています。"
     },
     {
       "type": "repo",
