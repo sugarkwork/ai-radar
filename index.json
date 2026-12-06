@@ -1,5 +1,5 @@
 {
-  "count": 2590,
+  "count": 2594,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -24714,6 +24714,37 @@
       "summary": "iPhoneで部屋を撮影し、形状と写真を使ってAIコーディングエージェントと編集可能なThree.jsシーンを作成します。リポジトリにはiPhoneアプリ、Three.jsビューアー、scan-to-threejsエージェントスキル、オフィスのデモが含まれます。READMEは、これは反復的な再構成ワークフローであり、ワ"
     },
     {
+      "name": "Freehand",
+      "genre": "coding-agent",
+      "url": "https://github.com/microsoft/FreeHand",
+      "repo": "microsoft/FreeHand",
+      "license": "MIT",
+      "stars": 2986,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-12-06",
+      "forks": 224,
+      "open_issues": 77,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11282,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「テレメトリなし」はREADMEで確認できないため未確認。READMEはFreehandをアルファ版でサンドボックスなしと説明し、モデルのコマンドは利用者の権限で実行され、実行前の確認はないとしている。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/yulmu_coffee/status/2129207944806052032"
+      ],
+      "fetched_at": "2026-12-06T13:38:32.459271+00:00",
+      "path": "entries/coding-agent/microsoft-freehand.md",
+      "summary": "公式READMEでは、フロンティアモデルに約200語のランタイム説明とbashツールを与え、コマンドごとのタイムアウト設定やジョブの分離実行、コンテキストの管理をモデルに委ねるエージェントハーネスと説明されている。自動コンテキスト圧縮は任意機能で、既定では無効。READMEに記載されたベンチマーク結果は作者側の報告であ"
+    },
+    {
       "name": "Mantis",
       "genre": "coding-agent",
       "url": "https://github.com/google/mantis",
@@ -25293,6 +25324,37 @@
       "fetched_at": "2026-12-06T00:22:00.642856+00:00",
       "path": "entries/coding-agent/vshulcz-deja-vu.md",
       "summary": "READMEは、ディスク上のcoding agent履歴をローカルで検索し、エージェント間でgoalや判断、作業中の内容を引き継ぐCLIとして説明している。deja restore <file>で記録された編集範囲を復元し、deja blame <file>:<line>で行を書いた、または置き換えたセッションを調べる"
+    },
+    {
+      "name": "line-art-animation",
+      "genre": "coding-agent",
+      "url": "https://github.com/JDhruv14/line-art-animation",
+      "repo": "JDhruv14/line-art-animation",
+      "license": "MIT",
+      "stars": 1544,
+      "forks": 208,
+      "open_issues": 1,
+      "size_kb": 7327,
+      "language": "TypeScript",
+      "created": "2026-11-10",
+      "updated": "2026-11-28",
+      "archived": false,
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/eluchocha/status/2129525200978907497"
+      ],
+      "fetched_at": "2026-12-06T13:42:01.851868+00:00",
+      "path": "entries/coding-agent/jdhruv14-line-art-animation.md",
+      "summary": "公式READMEによると、SVGで線画の人物や場面を描画し、歩行・走行、ばねや振り子、風、時間帯による配色などを組み合わせられます。エージェント用スキルとMCPサーバー、歩行者と村の作例、参照動画の分析スクリプト、動画キャプチャ手順も含まれます。"
     },
     {
       "name": "OpenHarness",
@@ -51281,6 +51343,37 @@
       "summary": "READMEによると、LibreGetはWindows、macOS、Linux向けのデスクトップアプリです。URLやtorrentから動画・音声・コースなどをダウンロードし、保存したメディアの再生、PDF閲覧、音声文字起こし、変換、管理を行う機能を備えると説明されています。yt-dlpやFFmpegはアプリ内で導入・更"
     },
     {
+      "name": "nvdriver",
+      "genre": "other",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "repo": "nvdriver/nvdriver",
+      "license": "MIT",
+      "stars": 7209,
+      "language": "Rust",
+      "created": "2026-11-27",
+      "updated": "2026-12-06",
+      "forks": 924,
+      "open_issues": 129,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 73364,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの対応範囲や性能・互換性の記述は独立検証していない。個々のGPU、Linuxカーネル、ユーザー空間ドライバ構成での実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/cha0tik/status/2129016784141607199"
+      ],
+      "fetched_at": "2026-12-06T13:40:04.933999+00:00",
+      "path": "entries/other/nvdriver-nvdriver.md",
+      "summary": "Linux向けのRust製NVIDIAカーネルドライバとして、READMEはCUDA計算やPyTorch等の既存ユーザー空間ソフトとの互換、Vulkan/OpenGL、Wayland/X11/KMSによる画面出力、GPUテレメトリなどを説明している。Tesla V100のHBM2クロック調整など、GPU別の機能も記載さ"
+    },
+    {
       "name": "BackstopJS",
       "genre": "other",
       "url": "https://github.com/garris/BackstopJS",
@@ -55935,6 +56028,37 @@
       "fetched_at": "2026-11-23T06:16:35.882797+00:00",
       "path": "entries/other/amandaghassaei-gpu-io.md",
       "summary": "WebGLを使ったGPU計算ワークフローを構成し、物理シミュレーション、粒子・エージェントベースシミュレーション、セルオートマトン、画像処理、汎用GPU計算などに利用できます。WebGLキャンバスへの直接描画や、操作性を高める機能も備えるとREADMEは説明しています。"
+    },
+    {
+      "name": "Sakuga VFX",
+      "genre": "other",
+      "url": "https://github.com/finktheartist/sakuga-vfx",
+      "repo": "finktheartist/sakuga-vfx",
+      "license": "MIT",
+      "stars": 1481,
+      "language": "HTML",
+      "created": "2026-11-15",
+      "updated": "2026-11-28",
+      "forks": 148,
+      "open_issues": 5,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 3198,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者はheadless Chromiumでの確認を報告していますが、Safari・Firefox・実機スマートフォン・スクリーンリーダーでは未確認と記載しています。エフェクト用canvasは最前面に表示され、モーダルやsticky headerに重なる場合があります。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/eluchocha/status/2129525200978907497"
+      ],
+      "fetched_at": "2026-12-06T13:41:19.126920+00:00",
+      "path": "entries/other/finktheartist-sakuga-vfx.md",
+      "summary": "作者のREADMEによると、クリックや入力などに反応してスプリング動作と描画エフェクトを表示する12種類のカスタム要素を提供します。ボタン、トグル、スライダー、チェックボックス、ラジオ、入力欄、タブ、進捗表示、評価、トースト、ツールチップなどが含まれます。各部品は単一ファイルで、ページ上のcanvasにエフェクトを描画"
     },
     {
       "repo": "echris6/motion-video-kit",
