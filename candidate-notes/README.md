@@ -15,6 +15,8 @@
 - [X: support_huihui の投稿](https://x.com/support_huihui/status/2120751958860685639)
   - 提案された種別と配布先を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
+- [X: superfang119 の投稿](https://x.com/superfang119/status/2129229532045643851)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2120789124357742693)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/thsottiaux/status/2120410006273380750>。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2120788096795226371)
@@ -52,8 +54,15 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2120789955207385502)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: leaf_sanren の投稿](https://x.com/leaf_sanren/status/2129085860159299610)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: huangcheng943 の投稿](https://x.com/huangcheng943/status/2119966076469719054)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2129133007969853594)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend>。
+- [X: heygalatea の投稿](https://x.com/heygalatea/status/2129428473319989435)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: h_okumura の投稿](https://x.com/h_okumura/status/2120752614061252618)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: fhwofjow51260 の投稿](https://x.com/fhwofjow51260/status/2120774522123296842)
@@ -122,6 +131,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2129310087428833610)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: SD_Tutorial の投稿](https://x.com/SD_Tutorial/status/2129127147864572256)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120792463367418246)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120754714358796673)
@@ -148,6 +160,8 @@
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2120774492121440652)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: LabubuNoBB の投稿](https://x.com/LabubuNoBB/status/2119983661403849170)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: FiuuYutkx の投稿](https://x.com/FiuuYutkx/status/2129241876016574833)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: EveryDevAi の投稿](https://x.com/EveryDevAi/status/2119966269688643687)
@@ -164,6 +178,21 @@
 - [X: Akanezora05 の投稿](https://x.com/Akanezora05/status/2129360936867962882)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120793705561071802)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120793703304630642)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120793701064843633)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120793698871226772)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120793696950251631)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120793694790094905)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120793693280174523)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2120766047821381653)
