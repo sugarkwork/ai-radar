@@ -1,5 +1,5 @@
 {
-  "count": 2583,
+  "count": 2587,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18993,6 +18993,24 @@
       "path": "articles/2026-10-12-bernat-vadell-d5322e77.md"
     },
     {
+      "name": "ユナイテッド航空、外部のAIアシスタントによる航空券の予約などを禁止へ",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2611/12/2000003127/",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事によると、対象となるエージェントの具体例と制限の適用開始時期は発表時点で明らかにされていない。",
+      "type": "article",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/GOROman/status/2120805651551338510"
+      ],
+      "fetched_at": "2026-12-06T10:41:31.228275+00:00",
+      "path": "articles/2026-11-12-author-ai.md"
+    },
+    {
       "name": "ローカルAI推論で速度が次の課題になるという論考",
       "genre": "article",
       "url": "https://x.com/bernvadell/status/2105611485439312367",
@@ -23425,6 +23443,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/zseven-w-openpencil.md",
       "summary": "Rust/WASMキャンバス、MCPサーバ、並列エージェント等を備えるベクターデザインツールOpenPencil。"
+    },
+    {
+      "name": "Autoresearch",
+      "genre": "coding-agent",
+      "url": "https://github.com/uditgoenka/autoresearch",
+      "repo": "uditgoenka/autoresearch",
+      "license": "MIT",
+      "stars": 6907,
+      "language": "Shell",
+      "created": "2026-03-13",
+      "updated": "2026-12-01",
+      "forks": 493,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 1110,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・対応範囲の独立検証は未実施。実用性と再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/ruyi3699/status/2120806556040110564"
+      ],
+      "fetched_at": "2026-12-06T10:42:44.314998+00:00",
+      "path": "entries/coding-agent/uditgoenka-autoresearch.md",
+      "summary": "READMEは、目標と機械的な指標を設定し、エージェントが反復的に変更・検証する仕組みとして説明している。各反復で1つの変更を行い、検証結果が改善すれば保持し、悪化すればgit revertする。結果はTSV形式で記録するとしている。README上の対応先はClaude Code、OpenCode、OpenAI Cod"
     },
     {
       "name": "Hermes Workspace",
@@ -34635,6 +34684,37 @@
       "summary": "Pixel Art Lighter v3.5.22から適応したXprite向け法線マップエンジン。npm @xprite/lighterの配布につながる。"
     },
     {
+      "name": "vlm-judged-pen-trace",
+      "genre": "image-gen",
+      "url": "https://github.com/nekomimianko/vlm-judged-pen-trace",
+      "repo": "nekomimianko/vlm-judged-pen-trace",
+      "license": "MIT",
+      "stars": 28,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-06",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 1784,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の動作・比較・処理時間・品質評価は独立検証していない。作者は Claude Fable/Opus と Gemini Neon で試験したと記載している。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/rurirrru/status/2129387867713712587"
+      ],
+      "fetched_at": "2026-12-06T10:36:18.365379+00:00",
+      "path": "entries/image-gen/nekomimianko-vlm-judged-pen-trace.md",
+      "summary": "マンガ風画像から、滑らかなスプラインを使ったベクターストロークを生成する。決定的トレーサが線やベタを処理し、VLMは線の統合可否・トーン境界・質感のまとまりなどを判断して選択式のops.jsonを作る。JSONとCLIP STUDIO PAINT用.clipを出力する。"
+    },
+    {
       "name": "fishgen",
       "genre": "image-gen",
       "url": "https://github.com/JacobKulberg/fish-gen",
@@ -35963,6 +36043,37 @@
       "fetched_at": "2026-11-26T01:11:28.187601+00:00",
       "path": "entries/link-asset/codeman008-financial_freedom.md",
       "summary": "READMEは投資・資産管理に関する書籍を初級・中級・上級に分類して紹介し、複数の書籍PDFへのリンクを掲載しています。"
+    },
+    {
+      "name": "Shadowrocket 使用手册",
+      "genre": "link-asset",
+      "url": "https://github.com/LOWERTOP/Shadowrocket",
+      "repo": "LOWERTOP/Shadowrocket",
+      "license": "unknown",
+      "stars": 5645,
+      "language": "HTML",
+      "created": "2024-09-24",
+      "updated": "2026-12-01",
+      "forks": 440,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 21,
+      "size_kb": 1176,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "非公式の第三者プロジェクト。READMEは正式版・TestFlight版の大部分の機能を扱うと説明し、機能は版により変わるため実際のバージョンを参照するよう記載している。実用性・再現性は未確認。ライセンスは確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120805800788799586"
+      ],
+      "fetched_at": "2026-12-06T10:41:45.170072+00:00",
+      "path": "entries/link-asset/lowertop-shadowrocket.md",
+      "summary": "Shadowrocketの使用手引き。READMEには、ノードの追加・更新、プロキシ規則、ルーティング、DNS、プロキシグループ、スクリプト、モジュール、設定の編集やトラブルシューティングなどが目次と説明として記載されている。"
     },
     {
       "name": "Learning English",
