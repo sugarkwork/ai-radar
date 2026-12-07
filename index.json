@@ -1,5 +1,5 @@
 {
-  "count": 2630,
+  "count": 2632,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14706,6 +14706,24 @@
       ],
       "fetched_at": "2026-11-12T10:11:21Z",
       "path": "articles/2026-11-04-author-covert-underperformance-on-safety-research-tasks.md"
+    },
+    {
+      "name": "Critique of World Model",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2507.05169",
+      "published": "2025-07-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "PANの詳細と実験結果は別稿に委ねると論文自身が記している。ここで紹介されるPAN/GLPは著者らの提案・見解であり、実装手順や独立検証済みの性能結果としては扱えない。",
+      "type": "article",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120850602246746289"
+      ],
+      "fetched_at": "2026-12-07T03:50:57.272972+00:00",
+      "path": "articles/2025-07-07-author-critique-of-world-model.md"
     },
     {
       "name": "Cursor Projects is now multiplayer",
@@ -74731,6 +74749,35 @@
       "fetched_at": "2026-11-15T15:28:57.905932+00:00",
       "path": "entries/video-gen/omnichar-comfyui-omnichar.md",
       "summary": "ComfyUI上で.char形式のキャラクターを読み込み、顔・体・衣装の参照画像、説明文、任意のLoRAをノードに接続できる。Encode Characterでキャラクターを作成し、Save Characterで保存できる。READMEはFLUX.2、MiniMax H3、Krea 2などの対応を掲げ、MiniMax "
+    },
+    {
+      "name": "PAN 2",
+      "genre": "video-gen",
+      "url": "https://github.com/ifm-ai/PAN2",
+      "repo": "ifm-ai/PAN2",
+      "license": "Apache-2.0",
+      "stars": 131,
+      "language": "Python",
+      "created": "2026-11-05",
+      "updated": "2026-11-05",
+      "forks": 15,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 25474,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120850602246746289"
+      ],
+      "fetched_at": "2026-12-07T03:53:45.474291+00:00",
+      "path": "entries/video-gen/ifm-ai-pan2.md",
+      "summary": "READMEでは、現在の観測（任意の画像とテキスト）とテキストで記述した行動をもとに、最大20秒の動画として世界の変化をシミュレートする汎用世界モデルと説明されている。リポジトリには知覚推論バックボーンの学習コード、推論コード、概念推論器のプロンプトとエージェントスキルが含まれる。"
     },
     {
       "repo": "Win-Hao/music-mv",
