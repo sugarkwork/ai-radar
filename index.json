@@ -1,5 +1,5 @@
 {
-  "count": 2667,
+  "count": 2671,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12865,6 +12865,37 @@
       "last_release_at": "",
       "path": "entries/agent-framework/anil-matcha-ai.md",
       "summary": "Node.jsやNext.js、React、Svelte、Vue、AngularなどでAIアプリやエージェントを構築するためのTypeScriptツールキット。複数のモデルプロバイダーを統一APIまたは各プロバイダーのSDK経由で利用でき、テキスト生成、構造化データ生成、ツールを使うエージェント、チャットUIを実装でき"
+    },
+    {
+      "name": "Paper Demo Agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/wshuai190/PaperDemoAgent",
+      "repo": "wshuai190/PaperDemoAgent",
+      "license": "MIT",
+      "stars": 18,
+      "language": "Python",
+      "created": "2026-03-01",
+      "updated": "2026-03-21",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 8694,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・品質に関する説明は作者の記述であり、独立した動作・実用性の確認はない。API利用料金、利用上限、アカウントやカードの要件はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/awe0_io/status/2120876951300940035"
+      ],
+      "fetched_at": "2026-12-07T14:30:18.988390+00:00",
+      "path": "entries/agent-framework/wshuai190-paperdemoagent.md",
+      "summary": "公式READMEでは、論文を解析し、Gradio／Streamlitアプリ、HTMLスライド・PowerPoint・LaTeX、プロジェクトページ・README・ブログ、Mermaid・Cytoscape.js・Graphviz図などを生成すると説明されています。arXiv、URL、ローカルPDF、テキストを入力として"
     },
     {
       "name": "Angelo",
@@ -30529,6 +30560,37 @@
       "fetched_at": "2026-11-22T13:22:12.134225+00:00",
       "path": "entries/coding-agent/zseven-w-dsh-browser.md",
       "summary": "DeepSeek Harness向けに、Chrome／Edge／Chromiumの分離コンテキストを起動し、ページの意味的な要素を観測して、クリック・入力・キー押下・移動・スクロール・選択・ホバーを実行する。コンソールとネットワークのメタデータも制限付きで取得できる。READMEでは、操作結果の「confirmed」は"
+    },
+    {
+      "name": "OpenStitch",
+      "genre": "coding-agent",
+      "url": "https://github.com/heldernoid/openstitch",
+      "repo": "heldernoid/openstitch",
+      "license": "MIT",
+      "stars": 7,
+      "language": "TypeScript",
+      "created": "2026-04-04",
+      "updated": "2026-11-06",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 13529,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、アプリに認証がなく、ローカルまたはプライベートネットワークでの利用を想定し、ポート3000・7001をインターネットに公開しないよう注意しています。モデルの「テスト済み」等は作者の記述であり、独立検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/awe0_io/status/2120874630949081172"
+      ],
+      "fetched_at": "2026-12-07T14:23:55.322989+00:00",
+      "path": "entries/coding-agent/heldernoid-openstitch.md",
+      "summary": "公式READMEによると、自然言語の説明・スクリーンショット・スケッチからHTML画面コードを生成し、生成後に追加指示で調整できます。複数画面をキャンバス上に配置して遷移を設定し、Play Modeでクリック操作を試せます。エクスポートでは画面ごとのHTMLとDESIGN.mdをZIPでダウンロードできます。Play "
     },
     {
       "name": "BRAIN",
@@ -74908,6 +74970,37 @@
       "summary": "ComfyUIのカスタムノードとワークフローを通じて、pi-H3、AsymFlow、pi-Flow系モデルの画像・動画生成を行う。READMEはpi-H3を2〜4ステップ生成、AsymFlowをピクセル空間での画像生成、pi-Flowを少ステップ生成として紹介している。"
     },
     {
+      "name": "DataMagic",
+      "genre": "video-gen",
+      "url": "https://github.com/HKUSTDial/DataMagic",
+      "repo": "HKUSTDial/DataMagic",
+      "license": "MIT",
+      "stars": 475,
+      "language": "TypeScript",
+      "created": "2026-06-20",
+      "updated": "2026-12-04",
+      "forks": 11,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 16,
+      "size_kb": 217481,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "使用するプログラミングエージェントの種類や実行環境は、このREADMEでは特定されていない。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/awe0_io/status/2120875949030097212"
+      ],
+      "fetched_at": "2026-12-07T14:25:28.085005+00:00",
+      "path": "entries/video-gen/hkustdial-datamagic.md",
+      "summary": "公式READMEは、139枚の動的配方カードを提供し、各カードにアニメーションプレビュー、編集可能なソースコード、サンプルデータがあると説明している。配方を選び、その実装指示と自分のデータをプログラミングエージェントに渡して動画を作る。"
+    },
+    {
       "name": "ComfyUI MiniMax H3 首尾帧视频工作流",
       "genre": "video-gen",
       "url": "https://github.com/pixelaigc/ComfyUI-MiniMax-H3-Workflow",
@@ -76776,6 +76869,37 @@
       "fetched_at": "2026-11-17T06:23:21.679357+00:00",
       "path": "entries/video-gen/doublesq97-ui-su-card-to-video.md",
       "summary": "HTML/CSSで16:9の図カードを作成し、HyperFrames/GSAPまたは他のWebレンダリング方式で簡単な動きを付け、FFmpegで映像と音声を合成してMP4動画を作成する。音声ファイルがない場合は無音の仮音声で手順を試せる。"
+    },
+    {
+      "name": "Remotion Render Server Template",
+      "genre": "video-gen",
+      "url": "https://github.com/remotion-dev/template-render-server",
+      "repo": "remotion-dev/template-render-server",
+      "license": "unknown",
+      "stars": 16,
+      "language": "TypeScript",
+      "created": "2025-04-23",
+      "updated": "2026-11-24",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 16,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はAIエージェントが完全な動画制作スタジオになると述べるが、READMEが説明するのはレンダリングジョブを開始・追跡・キャンセルするExpress.jsサーバーテンプレートであり、そのスタジオ機能は記載されていない。 READMEには「一部の事業体には会社ライセンスが必要」とあるが、適用条件や料金はこの資料だけでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2120876696286937499"
+      ],
+      "fetched_at": "2026-12-07T14:29:53.053138+00:00",
+      "path": "entries/video-gen/remotion-dev-template-render-server.md",
+      "summary": "Express.jsサーバーでレンダリングジョブを開始し、進捗を取得し、実行中のジョブをキャンセルできる。エンドポイントは POST /renders、GET /renders/:id、DELETE /renders/:id。"
     },
     {
       "type": "repo",
