@@ -3444,6 +3444,20 @@
       "stars": 5500,
       "updated": "2026-12-04"
     },
+    "bryceyuuu/run": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 7,
+      "commits_90d": 12,
+      "fetched_at": "2026-12-07T16:08:40Z",
+      "forks": 366,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 7,
+      "size_kb": 386,
+      "stars": 5240,
+      "updated": "2026-12-04"
+    },
     "buaacyw/meshanything": {
       "archived": false,
       "commit_cadence": "stale",
@@ -7462,6 +7476,20 @@
       "stars": 195,
       "updated": "2026-12-03"
     },
+    "flaxengine/flaxengine": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-07T16:08:42Z",
+      "forks": 739,
+      "last_release": "1.13.7014.1",
+      "last_release_at": "2026-11-04",
+      "open_issues": 819,
+      "size_kb": 85094,
+      "stars": 7148,
+      "updated": "2026-12-06"
+    },
     "fletcherholt/3dmodel-skill": {
       "archived": false,
       "commit_cadence": "stale",
@@ -9604,6 +9632,20 @@
       "stars": 40181,
       "updated": "2026-12-04"
     },
+    "heldernoid/openstitch": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-07T16:08:45Z",
+      "forks": 1,
+      "last_release": "v0.0.1",
+      "last_release_at": "2026-06-04",
+      "open_issues": 0,
+      "size_kb": 13529,
+      "stars": 7,
+      "updated": "2026-11-06"
+    },
     "herdrdev/herdr": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -9869,6 +9911,20 @@
       "size_kb": 104453,
       "stars": 39766,
       "updated": "2026-12-06"
+    },
+    "hkustdial/datamagic": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 0,
+      "commits_90d": 16,
+      "fetched_at": "2026-12-07T16:08:48Z",
+      "forks": 11,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 4,
+      "size_kb": 217481,
+      "stars": 475,
+      "updated": "2026-12-04"
     },
     "holyarrs/holyarrs": {
       "archived": false,
@@ -13318,14 +13374,14 @@
       "archived": false,
       "commit_cadence": "daily",
       "commits_30d": 25,
-      "commits_90d": 71,
-      "fetched_at": "2026-12-06T15:38:10Z",
-      "forks": 403,
+      "commits_90d": 70,
+      "fetched_at": "2026-12-07T16:08:17Z",
+      "forks": 404,
       "last_release": "v0.50.0",
       "last_release_at": "2026-11-11",
-      "open_issues": 169,
+      "open_issues": 174,
       "size_kb": 26285,
-      "stars": 4249,
+      "stars": 4250,
       "updated": "2026-12-04"
     },
     "liquid4all/cookbook": {
@@ -16632,6 +16688,20 @@
       "stars": 268871,
       "updated": "2026-12-07"
     },
+    "novusgfx/retro-design-system": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "fetched_at": "2026-12-07T16:08:50Z",
+      "forks": 3,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 1,
+      "size_kb": 7684,
+      "stars": 82,
+      "updated": "2026-10-29"
+    },
     "nowhitestar/second-brain-template": {
       "archived": false,
       "commit_cadence": "stale",
@@ -17124,10 +17194,10 @@
     },
     "oguzeldereli/ttf-conversion": {
       "archived": false,
-      "commit_cadence": "daily",
-      "commits_30d": 26,
+      "commit_cadence": "weekly",
+      "commits_30d": 19,
       "commits_90d": 49,
-      "fetched_at": "2026-12-06T15:38:20Z",
+      "fetched_at": "2026-12-07T16:08:20Z",
       "forks": 4,
       "last_release": "v0.3.0",
       "last_release_at": "2026-11-09",
@@ -17139,9 +17209,9 @@
     "oguzeldereli/ttf-home": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 100,
+      "commits_30d": 96,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T15:38:23Z",
+      "fetched_at": "2026-12-07T16:08:23Z",
       "forks": 4,
       "last_release": "v0.1.0",
       "last_release_at": "2026-11-09",
@@ -17155,11 +17225,11 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T15:38:26Z",
+      "fetched_at": "2026-12-07T16:08:26Z",
       "forks": 6,
       "last_release": "v0.3.0",
       "last_release_at": "2026-11-09",
-      "open_issues": 0,
+      "open_issues": 1,
       "size_kb": 78425,
       "stars": 53,
       "updated": "2026-12-05"
@@ -17183,13 +17253,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T15:38:31Z",
-      "forks": 670,
+      "fetched_at": "2026-12-07T16:08:30Z",
+      "forks": 671,
       "last_release": "v1.9.0",
       "last_release_at": "2026-12-03",
       "open_issues": 39,
       "size_kb": 25577,
-      "stars": 6546,
+      "stars": 6557,
       "updated": "2026-12-05"
     },
     "oil-oil/oil-motion": {
@@ -17209,16 +17279,16 @@
     "oil-oil/oil-ui": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 31,
+      "commits_30d": 34,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T15:38:37Z",
-      "forks": 256,
-      "last_release": "v0.34.11",
-      "last_release_at": "2026-12-03",
-      "open_issues": 2,
-      "size_kb": 5725,
-      "stars": 4308,
-      "updated": "2026-12-05"
+      "fetched_at": "2026-12-07T16:08:33Z",
+      "forks": 259,
+      "last_release": "v0.35.2",
+      "last_release_at": "2026-12-07",
+      "open_issues": 3,
+      "size_kb": 5775,
+      "stars": 4386,
+      "updated": "2026-12-07"
     },
     "ojowwalker77/bonsai": {
       "archived": false,
@@ -18535,6 +18605,48 @@
       "size_kb": 1137725,
       "stars": 8029,
       "updated": "2026-11-06"
+    },
+    "permitzip/mutinybim": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-07T16:08:53Z",
+      "forks": 45,
+      "last_release": "v0.2.202",
+      "last_release_at": "2026-12-07",
+      "open_issues": 143,
+      "size_kb": 23544,
+      "stars": 164,
+      "updated": "2026-12-07"
+    },
+    "perplexityai/bumblebee": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 5,
+      "commits_90d": 14,
+      "fetched_at": "2026-12-07T16:08:57Z",
+      "forks": 473,
+      "last_release": "v0.2.0",
+      "last_release_at": "2026-12-03",
+      "open_issues": 57,
+      "size_kb": 163,
+      "stars": 5188,
+      "updated": "2026-12-03"
+    },
+    "peterl1n/robustvideomatting": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-07T16:08:59Z",
+      "forks": 1202,
+      "last_release": "v1.0.0",
+      "last_release_at": "2021-09-17",
+      "open_issues": 127,
+      "size_kb": 9193,
+      "stars": 9693,
+      "updated": "2024-04-02"
     }
   },
   "version": 1
