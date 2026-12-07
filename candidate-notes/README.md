@@ -8,6 +8,8 @@
 
 ## 2026-12-07（日本時間）
 
+- [X: yangleiocx3 の投稿](https://x.com/yangleiocx3/status/2120856574453281002)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2129430894322794936)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF>。
@@ -97,21 +99,29 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: raspy135 の投稿](https://x.com/raspy135/status/2129447779777015836)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: rammcodes の投稿](https://x.com/rammcodes/status/2129520608933564474)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2129669959508779424)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Fata-Labs/Atimbang1.0>。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2129438181925830735)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/NoMusic/LSLM-1>。
+- [X: nakai_kento_ai の投稿](https://x.com/nakai_kento_ai/status/2129803096897548444)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2120839305455423834)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2120816253820633355)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: mhelcig の投稿](https://x.com/mhelcig/status/2129493071955972108)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2120081561987219499)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2120041747539714441)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: kenonews の投稿](https://x.com/kenonews/status/2129367743317069850)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: jackluos3lpo の投稿](https://x.com/jackluos3lpo/status/2129540769031802918)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Minglink/dsh-jailbreak-workflow>。
 - [X: ichardrv の投稿](https://x.com/ichardrv/status/2120832786076774792)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: gethrbr の投稿](https://x.com/gethrbr/status/2129497402470191188)
@@ -120,8 +130,16 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: fukusara_ai の投稿](https://x.com/fukusara_ai/status/2120080902659461608)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: fhwofjow51260 の投稿](https://x.com/fhwofjow51260/status/2120857567773839559)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: fhwofjow51260 の投稿](https://x.com/fhwofjow51260/status/2120856954340098346)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: fhwofjow51260 の投稿](https://x.com/fhwofjow51260/status/2120854131195957612)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: eternityspring の投稿](https://x.com/eternityspring/status/2129544355312709885)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
+- [X: dextune の投稿](https://x.com/dextune/status/2120854119770685696)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2120848905508356228)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2120844054283903300)
@@ -133,6 +151,8 @@
 - [X: dextune の投稿](https://x.com/dextune/status/2120823921289073089)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: danexpo の投稿](https://x.com/danexpo/status/2129649945871618244)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/danexpo/chinook>。
 - [X: cashinmyhouse の投稿](https://x.com/cashinmyhouse/status/2129191808811053466)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
@@ -181,6 +201,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_funss の投稿](https://x.com/ai_funss/status/2129159265239838799)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://x.com/skirano/status/2128907172826288167>。
+- [X: afterfolkgame の投稿](https://x.com/afterfolkgame/status/2120856253081755874)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: _avichawla の投稿](https://x.com/_avichawla/status/2129154745386602642)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B>。
 - [X: Yoshanai_Vrc の投稿](https://x.com/Yoshanai_Vrc/status/2120039207595053169)
@@ -235,6 +257,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 元画像を確認できず、画像内の内容は未検証です。 確認できた対象種別: プロンプト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: KalshiAI の投稿](https://x.com/KalshiAI/status/2129602015533597027)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: JohnSmith6a6i7 の投稿](https://x.com/JohnSmith6a6i7/status/2129804504241733943)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: GothicOrnate の投稿](https://x.com/GothicOrnate/status/2120078151820956053)
