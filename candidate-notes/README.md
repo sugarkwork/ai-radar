@@ -33,6 +33,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/nexu-io/open-design>。
 - [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2129750239166988702)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: TONGYI_SpeechAI の投稿](https://x.com/TONGYI_SpeechAI/status/2129837738463760657)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: SD_Tutorial の投稿](https://x.com/SD_Tutorial/status/2129648717477405001)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: Ryrenz の投稿](https://x.com/Ryrenz/status/2120881552196333686)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/storytold/wordcraft>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120883060136968641)
