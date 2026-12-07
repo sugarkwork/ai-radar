@@ -1,5 +1,5 @@
 {
-  "count": 2684,
+  "count": 2688,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14340,6 +14340,22 @@
       "path": "articles/2026-11-19-author-ancient-cemetery-discovered-in-northern-egypt.md"
     },
     {
+      "name": "Android XR Extensions for Unity のパフォーマンス設定ガイド",
+      "genre": "article",
+      "url": "https://developer.android.com/develop/xr/unity/performance/androidxr-extension-settings?hl=ja",
+      "published": "2026-05-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tokufxug/status/2120898771953598697"
+      ],
+      "fetched_at": "2026-12-07T20:38:03.376306+00:00",
+      "path": "articles/2026-05-19-author-android-xr-extensions-for-unity-9e1badbed2.md"
+    },
+    {
       "name": "Anthropic’s IPO Is Said to Be Multiple Times Oversubscribed",
       "genre": "article",
       "url": "https://www.bloomberg.com/news/articles/2026-11-11/anthropic-s-mega-ipo-is-said-to-be-multiple-times-oversubscribed",
@@ -18921,6 +18937,24 @@
       ],
       "fetched_at": "2026-11-14T22:11:05.313244+00:00",
       "path": "articles/2023-11-12-author-ultralytics-yolo26-sahi.md"
+    },
+    {
+      "name": "Unity OpenXR Plugin: Application SpaceWarpを有効化して使うワークフロー",
+      "genre": "article",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.openxr@1.16/manual/features/spacewarp/spacewarp-workflow.html",
+      "published": "2025-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と機能説明はUnity公式マニュアルの記載。実機での動作や性能効果は独立検証していない。必要条件や動作はXRデバイスの仕様に依存する。",
+      "type": "article",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/tokufxug/status/2120898621529071698"
+      ],
+      "fetched_at": "2026-12-07T20:37:21.317317+00:00",
+      "path": "articles/2025-12-10-author-unity-openxr-plugin-application-spacewarp.md"
     },
     {
       "name": "UnrealIRCd 6.2.7.1 released & hot-patch to fix 9 security issues, including one CRITICAL (CVE-2026-114713)",
@@ -36354,6 +36388,37 @@
       "fetched_at": "2026-12-01T01:34:52.482744+00:00",
       "path": "entries/image-gen/generation3dx-multi-lora-regional-node.md",
       "summary": "ComfyUIでMOSS-ImageまたはKrea 2を使う際、複数のキャラクターLoRAをそれぞれのバウンディングボックス内に適用する。READMEによると、各LoRAの寄与を実行時に加え、ボックスから作ったマスクで制限し、モデル重みはパッチしない。Krea 2では位置指定は左・中央・右などの粗い表現となる。"
+    },
+    {
+      "name": "Dream Brush",
+      "genre": "image-gen",
+      "url": "https://github.com/chuanqisun/dream-brush",
+      "repo": "chuanqisun/dream-brush",
+      "license": "unknown",
+      "stars": 2,
+      "language": "TypeScript",
+      "created": "2026-05-09",
+      "updated": "2026-06-30",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 96054,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは不明。公開READMEにはセットアップ手順や実用・再現性の検証条件が記載されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/awe0_io/status/2120900267365585402"
+      ],
+      "fetched_at": "2026-12-07T20:40:56.780426+00:00",
+      "path": "entries/image-gen/chuanqisun-dream-brush.md",
+      "summary": "公式READMEによると、実物のキャンバスに水筆で書いた漢字を認識し、文字と筆跡の位置・大きさ・向きに応じて、漢字を含む構図の中国伝統絵画を生成するインタラクティブ作品。筆跡が薄れる間に画像と音が応答し、複数人で共同制作する用途も説明されている。これらはREADMEの説明であり、独立した動作検証ではない。"
     },
     {
       "name": "P-H3-Image ComfyUI sample workflows",
@@ -62514,6 +62579,37 @@
       "fetched_at": "2026-11-14T11:13:11.272114+00:00",
       "path": "entries/other/monoradio102-myradio.md",
       "summary": "台本JSONと音声をリポジトリに置き、GitHub Pagesでキャラクター付きのHTML番組を公開する。音声に合わせてスライド・字幕・キャラクター・リンクカードを動かし、見出し移動、記事リンク、台本の閲覧に対応する。天気表示、SNS共有カード、埋め込み、コメント欄の機能もREADMEに記載されている。"
+    },
+    {
+      "name": "OHRRPGCE (Official Hamster Republic RPG Construction Engine)",
+      "genre": "other",
+      "url": "https://github.com/ohrrpgce/ohrrpgce",
+      "repo": "ohrrpgce/ohrrpgce",
+      "license": "unknown",
+      "language": "FreeBASIC",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「Web・Androidビルド」「クロスプラットフォーム」の説明はREADMEで確認できる一方、実機での動作や投稿記載の試験状況は独立確認していない。READMEのWeb記述はEmscriptenとEmscripten対応FreeBASICのforkを要求する。 GitHub APIでライセンスを確認できていません。",
+      "stars": 105,
+      "forks": 23,
+      "open_issues": 335,
+      "size_kb": 146816,
+      "created": "2019-07-09",
+      "updated": "2026-12-05",
+      "commits_30d": 11,
+      "commits_90d": 18,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/dextune/status/2120901936228536522"
+      ],
+      "fetched_at": "2026-12-07T20:40:59.282670+00:00",
+      "path": "entries/other/ohrrpgce-ohrrpgce.md",
+      "summary": "RPG制作エンジン。READMEによると、作成した.RPGファイルは自由に配布でき、ゲームの著作権は制作者が保持する。READMEはWin32、GNU/Linux、OSX、Android向けのx86、x86_64、ARMをテスト済みと記載している。Web向けのビルド要件も記載されている。"
     },
     {
       "name": "pixi-ease",
