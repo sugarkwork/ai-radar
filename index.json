@@ -1,5 +1,5 @@
 {
-  "count": 2682,
+  "count": 2684,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -45184,6 +45184,37 @@
       "summary": "小型VLM（LFM3-VL 2B / Qwen3.5 4B・9B / Qwen3.8 27B / Gemma 4 E4B・12B・31B）を1枚のNVIDIA GPUでローカル推論する。"
     },
     {
+      "name": "Lux（PHOTON-R）",
+      "genre": "model-serving",
+      "url": "https://github.com/Altena-Works/Lux",
+      "license": "unknown",
+      "repo": "Altena-Works/Lux",
+      "stars": 30,
+      "forks": 8,
+      "open_issues": 0,
+      "size_kb": 15670,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "archived": false,
+      "commits_30d": 24,
+      "commits_90d": 24,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/4ltena/status/2129838178899206555"
+      ],
+      "fetched_at": "2026-12-07T19:38:15.039656+00:00",
+      "path": "entries/model-serving/altena-works-lux.md",
+      "summary": "READMEによると、学習済みTransformerやGGUFモデルのベース重みを凍結したまま、階層型KV圧縮、動的Raw復元、CUDAGraphデコードを行う推論エンジンです。GGUFおよび分割HF Safetensorsからの推論、GGUF解析・変換、HuggingFaceモデルへの可逆アタッチなどを説明しています"
+    },
+    {
       "name": "ttf-home",
       "genre": "model-serving",
       "url": "https://github.com/oguzeldereli/ttf-home",
@@ -56620,6 +56651,37 @@
       "fetched_at": "2026-11-26T09:22:23.614427+00:00",
       "path": "entries/other/baturyilmaz-wordpecker-app.md",
       "summary": "自分で集めた語彙リストを使い、選択式や穴埋めなど5種類の問題、クイズ、語彙を含む読解文の生成に取り組める。テーマと難易度を指定して新しい語彙を提案させたり、画像の説明から文脈に合う語彙を提案させたりする機能もREADMEに記載されている。単語の例文・翻訳・用法メモの生成や、LLM音声エージェントとの会話練習にも対応する"
+    },
+    {
+      "name": "TEdit (Terraria Map Editor)",
+      "genre": "other",
+      "url": "https://github.com/TEdit/Terraria-Map-Editor",
+      "repo": "TEdit/Terraria-Map-Editor",
+      "license": "unknown",
+      "stars": 2289,
+      "language": "C#",
+      "created": "2011-05-24",
+      "updated": "2026-12-07",
+      "forks": 367,
+      "open_issues": 8,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 126590,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEから実行条件、依存関係、ライセンスの詳細、および対応言語は確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/dextune/status/2120894132826845209"
+      ],
+      "fetched_at": "2026-12-07T19:39:13.415369+00:00",
+      "path": "entries/other/tedit-terraria-map-editor.md",
+      "summary": "Terrariaのマップを編集する単体型のオープンソースエディターです。公式READMEは、ペイントに近い操作感でマップを編集できると説明しています。"
     },
     {
       "name": "HaxeFlixel",
