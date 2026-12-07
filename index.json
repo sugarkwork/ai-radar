@@ -1,5 +1,5 @@
 {
-  "count": 2652,
+  "count": 2660,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1269,6 +1269,37 @@
       "summary": "READMEによると、THREE.jsの描画パイプラインに統合し、スプラットとメッシュを組み合わせて描画できます。PLY、SPZ、SPLAT、KSPLAT、SOGなど主要形式の読込み、複数スプラットのソート描画、複数視点の同時描画、スプラットの変形・編集・アニメーション、色編集や変位、スケルタルアニメーション、GPU上"
     },
     {
+      "name": "PyVista",
+      "genre": "3d-motion",
+      "url": "https://github.com/pyvista/pyvista",
+      "repo": "pyvista/pyvista",
+      "license": "MIT",
+      "stars": 3902,
+      "language": "Python",
+      "created": "2017-05-31",
+      "updated": "2026-12-05",
+      "forks": 687,
+      "open_issues": 529,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 377797,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は鎧を部品化する用途を述べているが、READMEではその用途向けの手順や効果を確認できない。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/0xKense1/status/2129585502839812117"
+      ],
+      "fetched_at": "2026-12-07T09:39:25.131823+00:00",
+      "path": "entries/3d-motion/pyvista-pyvista.md",
+      "summary": "公式READMEでは、NumPyを使った3D可視化・メッシュ解析、点群・表面・体積メッシュ向けのデータ構造とフィルター、統一されたプロット機能を提供すると説明されている。フィルターには clipping や slicing などが含まれる。投稿者は平面や箱でメッシュをスライスして鎧を部品化する用途を挙げているが、その具"
+    },
+    {
       "repo": "wy51ai/floorplan-3d",
       "name": "floorplan-3d",
       "genre": "3d-motion",
@@ -2145,6 +2176,37 @@
       "last_release_at": "2026-11-06",
       "path": "entries/3d-motion/sandflow-ai-sand3d.md",
       "summary": "Pythonライブラリとして、Blenderのbpy上でプロファイル、立体、編集、フレーム、関節、アセンブリを記述できる。GLB、URDF、USD、IFC、OBJ、STLへ出力する。READMEでは、GLBはメッシュ・マテリアル・関節情報、URDFはリンク・関節と制限、USDAはOpenUSDのツリーとマテリアルを含む"
+    },
+    {
+      "name": "Motion2MixamoRig",
+      "genre": "3d-motion",
+      "url": "https://github.com/MaxLiu22/Motion2MixamoRig",
+      "repo": "MaxLiu22/Motion2MixamoRig",
+      "license": "Apache-2.0",
+      "stars": 2244,
+      "language": "Python",
+      "created": "2026-08-29",
+      "updated": "2026-10-24",
+      "forks": 300,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 48,
+      "size_kb": 38947,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験段階（README記載）。READMEではmacOS（Apple Silicon）でのテストを記載していますが、他環境での実用性・再現性は未確認です。入力は全身が映る1人の動画または写真が必要で、SMPL-XモデルとMixamoキャラクターを別途用意します。初回実行時に約5 GBの推論ウェイトを取得し、指検出では追加で約2.7 GBのHaMeRウェイトが必要です。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/0xKense1/status/2129585502839812117"
+      ],
+      "fetched_at": "2026-12-07T09:41:41.133282+00:00",
+      "path": "entries/3d-motion/maxliu22-motion2mixamorig.md",
+      "summary": "公式READMEによると、動画の人物動作または静止画のポーズを、Adobe Mixamoでリグ付けされた3Dキャラクターへ移す実験的なツールです。プレビュー動画と、BlenderやUnityに読み込めるスキン付きGLBを出力すると説明されています。記事の機能説明はREADME記載に基づき、独立した実機検証ではありません"
     },
     {
       "repo": "VAST-AI-Research/UniRig",
@@ -16805,6 +16867,24 @@
       "path": "articles/2025-03-19-author-mcp-api.md"
     },
     {
+      "name": "MY GROK BOT CREATES VIRAL X POSTS FOR ME (FREE TOOL)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2100215736375373824",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は投稿の表示数や作業時間などの成果を述べているが、独立した実測としては確認していない。公式READMEではwatchlistを約15〜30アカウントとしており、記事関連投稿の「18アカウント」とは粒度が異なる。公開ボードはデモ／例示用と説明されているため、実運用の証明とは扱わない。",
+      "type": "article",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2120859404450832437"
+      ],
+      "fetched_at": "2026-12-07T09:45:38.232218+00:00",
+      "path": "articles/2026-11-12-author-my-grok-bot-creates-viral-x-posts-for-me-free-tool.md"
+    },
+    {
       "name": "Machine-Readable Training Preference Signal",
       "genre": "article",
       "url": "https://datatracker.ietf.org/doc/html/draft-kelley-aipref-training-preference-signal-00",
@@ -18314,6 +18394,24 @@
       ],
       "fetched_at": "2026-12-04T10:28:36.254525+00:00",
       "path": "articles/2026-01-08-author-the-dolphin-man-the-phenomenon-of-jacques-mayol.md"
+    },
+    {
+      "name": "The Fable 5.2 Motion Playbook: One Prompt, One Film",
+      "genre": "article",
+      "url": "https://x.com/i/article/2120190721084862464",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順・設定・費用や比較結果は著者の説明として掲載。実用性と再現性は独立に確認していない。記事中のAnthropic資料や他者の実験結果についても、ここでは個別の一次資料との照合をしていない。",
+      "type": "article",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/flxrnc/status/2120861754875953438"
+      ],
+      "fetched_at": "2026-12-07T09:47:55.323899+00:00",
+      "path": "articles/2026-11-10-author-the-fable-5.2-motion-playbook-one-prompt-one-film.md"
     },
     {
       "name": "The Johnson brothers — AIキャラを「家族」に増やす成長プレイブック",
@@ -28150,6 +28248,37 @@
       "fetched_at": "2026-12-01T11:47:37.715824+00:00",
       "path": "entries/coding-agent/lcoutodemos-chums.md",
       "summary": "Apple WatchとiPhoneから、Mac上のClaude CodeまたはCodexを操作する。Watchでは音声で指示し、エージェントの状態やツール呼び出しを見たり、権限要求を承認・拒否したりできる。短い音声応答、スクリーンショット等の画像受信、複数エージェントの切り替えにも対応するとREADMEに記載。iPh"
+    },
+    {
+      "name": "Claude Blender Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/mromidev/claude-blender-skills",
+      "repo": "mromidev/claude-blender-skills",
+      "license": "MIT",
+      "stars": 317,
+      "language": "Python",
+      "created": "2026-10-25",
+      "updated": "2026-10-25",
+      "forks": 52,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 825,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/0xKense1/status/2129585502839812117"
+      ],
+      "fetched_at": "2026-12-07T09:35:32.664772+00:00",
+      "path": "entries/coding-agent/mromidev-claude-blender-skills.md",
+      "summary": "READMEによると、Claude向けの3つのBlenderスキルが含まれ、ストーリーボード作成、シーン構築、ライティング、アニメーション、レンダリングを支援します。例として、夜のFPVドローン映像、森林を走る車の環境、雪の夜の短編映像のワークフローが紹介されています。これらの機能・制作時間・画質に関する説明はREAD"
     },
     {
       "name": "P&ID to Knowledge Graph",
@@ -41378,6 +41507,37 @@
       "summary": "Windows Sandbox上に毎回新しいWindows環境を作り、Windowsアプリの展開、UI Automationによる操作、依存関係の診断、プロセス状態・終了コード・クラッシュイベント・レポートなどの証拠保存を行う。CLI単独で利用でき、必要に応じてMCPアダプターを設定できる。ネットワークはオフ、ファイア"
     },
     {
+      "name": "rust-blender-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "repo": "EL4CTEO/rust-blender-mcp",
+      "license": "Apache-2.0",
+      "stars": 360,
+      "language": "Rust",
+      "created": "2026-12-03",
+      "updated": "2026-12-05",
+      "forks": 19,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 5202,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べる「3Dモデルを20パーツに分割し、リギングして槍を握らせる」効果は、添付READMEでは確認できない。READMEの速度比較は同README記載の特定環境での測定。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/0xKense1/status/2129585502839812117"
+      ],
+      "fetched_at": "2026-12-07T09:35:16.848523+00:00",
+      "path": "entries/mcp-server/el4cteo-rust-blender-mcp.md",
+      "summary": "公式READMEによると、モデリング、マテリアル、UV、ベイク、アニメーション、レンダリング、エクスポートなどの26種の型付きツールを提供する。シーン変更をトランザクションとして扱い、応答に差分を含め、失敗時にロールバックすると説明している。シーンやビューポート等の画像取得にも対応する。これらはREADMEに記載された"
+    },
+    {
       "repo": "alla2001/material-painter",
       "name": "Material Painter",
       "genre": "mcp-server",
@@ -50060,6 +50220,37 @@
       "summary": "ブラウザー上の音楽アプリ向けに、シンセサイザーやエフェクト、サンプル再生、AudioContext時間に沿ったイベントのスケジューリングを提供する。Transportを使ってイベントやパートを同期できる。"
     },
     {
+      "name": "Open3D",
+      "genre": "other",
+      "url": "https://github.com/isl-org/Open3D",
+      "repo": "isl-org/Open3D",
+      "license": "unknown",
+      "stars": 14299,
+      "language": "C++",
+      "created": "2016-12-02",
+      "updated": "2026-12-02",
+      "forks": 2665,
+      "open_issues": 1390,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 615660,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は「load, cut, clean and measure a 3d model」と説明していますが、添付READMEで確認できたのは3Dデータ処理アルゴリズムやメッシュ操作の概要、および球メッシュの作成・表示例です。モデルの切断・清掃・計測手順は未確認です。READMEのライセンス記載も確認できず、測定値はunknownです。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/0xKense1/status/2129585502839812117"
+      ],
+      "fetched_at": "2026-12-07T09:37:10.334258+00:00",
+      "path": "entries/other/isl-org-open3d.md",
+      "summary": "公式READMEによると、Open3Dは3Dデータを扱うソフトウェア向けのライブラリで、3Dデータ構造、処理アルゴリズム、シーン再構成、表面位置合わせ、可視化、PBRレンダリング、PyTorchおよびTensorFlowによる3D機械学習支援、コア操作のGPUアクセラレーションを備え、C++とPythonから利用できま"
+    },
+    {
       "name": "Satori",
       "genre": "other",
       "url": "https://github.com/vercel/satori",
@@ -52907,6 +53098,37 @@
       "fetched_at": "2026-11-25T10:18:08.208620+00:00",
       "path": "entries/other/ros2-ros2.md",
       "summary": "ロボットアプリケーションを構築するためのソフトウェアライブラリとツールを提供する。READMEでは、ドライバーからアルゴリズム、開発者向けツールまでを挙げている。"
+    },
+    {
+      "name": "CadQuery",
+      "genre": "other",
+      "url": "https://github.com/CadQuery/cadquery",
+      "repo": "CadQuery/cadquery",
+      "license": "unknown",
+      "stars": 6227,
+      "language": "Python",
+      "created": "2018-10-28",
+      "updated": "2026-12-04",
+      "forks": 578,
+      "open_issues": 487,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 21,
+      "size_kb": 14751,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「モデルを切り分ける」「鎧の部品化」「リギング」やゲーム用戦士モデルへの適用は、添付READMEでは確認できない。READMEが説明するのはパラメトリックCADモデルの作成・出力であり、これらの機能やゲーム用途は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/0xKense1/status/2129585502839812117"
+      ],
+      "fetched_at": "2026-12-07T09:39:37.342470+00:00",
+      "path": "entries/other/cadquery-cadquery.md",
+      "summary": "公式READMEによると、CadQueryはPythonからパラメトリックな3D CADモデルを作成するライブラリ。STEP、DXF、STL、VRML、AMF、3MFなどへの出力、フィレットやロフトなどのモデリング、部品やアセンブリの構築に対応すると説明されている。"
     },
     {
       "name": "Blockbench",
