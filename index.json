@@ -1,5 +1,5 @@
 {
-  "count": 2660,
+  "count": 2662,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18894,6 +18894,24 @@
       "path": "articles/2026-11-04-author-vino-revisiting-3d-representation-learning-with-volume-transformers.md"
     },
     {
+      "name": "Vercel AI GatewayでTinsel Alphaをstealth previewとして利用する手順",
+      "genre": "article",
+      "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料提供はstealth期間中とされるが、その期間や利用上限、APIキー取得に必要なアカウント・カード条件は記事で確認できない。記事の手順による実用性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/f3rn4ndoluiz/status/2129894524906561789"
+      ],
+      "fetched_at": "2026-12-07T11:28:57.756288+00:00",
+      "path": "articles/2026-12-04-author-vercel-ai-gateway-tinsel-alpha-stealth-preview.md"
+    },
+    {
       "name": "Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2609.11638",
@@ -37534,6 +37552,35 @@
       "fetched_at": "2026-12-01T12:24:27.391860+00:00",
       "path": "entries/link-asset/pwnedlabs-ai-security-labs.md",
       "summary": "LLMアプリケーション、RAGパイプライン、エージェントのセキュリティを学ぶためのハンズオンラボ、レッドチーム用ツール、参考資料、講座をまとめています。READMEは、直接・間接プロンプトインジェクション、ツール悪用、RAG関連の攻撃や防御などを扱うリソースを紹介しています。"
+    },
+    {
+      "name": "Retro Design System",
+      "genre": "link-asset",
+      "url": "https://github.com/NovusGFX/retro-design-system",
+      "repo": "NovusGFX/retro-design-system",
+      "stars": 81,
+      "forks": 3,
+      "open_issues": 1,
+      "size_kb": 7684,
+      "language": "HTML",
+      "created": "2026-04-23",
+      "updated": "2026-10-29",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2120864196610932915"
+      ],
+      "fetched_at": "2026-12-07T11:34:13.413223+00:00",
+      "path": "entries/link-asset/novusgfx-retro-design-system.md",
+      "summary": "公式READMEによると、Windows 95、CRT、Mac OS X Aqua、GeoCitiesなどを含む53種のレトロUIテーマを収録。各テーマはHTML/CSSで、デザイントークン、コンポーネント、パターンを含むと説明されている。READMEは、配色・境界線・影・タイポグラフィの再利用や、AIコーディングエー"
     },
     {
       "type": "link",
