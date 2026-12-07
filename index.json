@@ -1,5 +1,5 @@
 {
-  "count": 2679,
+  "count": 2682,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11278,6 +11278,37 @@
       "summary": "DSHのブラウザ操作を補助するdsh-browser。10選ではPlaywrightより高速と紹介。"
     },
     {
+      "name": "Swamp",
+      "genre": "agent-framework",
+      "url": "https://github.com/swamp-club/swamp",
+      "repo": "swamp-club/swamp",
+      "license": "unknown",
+      "stars": 1041,
+      "language": "TypeScript",
+      "created": "2026-01-28",
+      "updated": "2026-12-07",
+      "forks": 83,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 85569,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/akshay_pachaar/status/2129935558189498429"
+      ],
+      "fetched_at": "2026-12-07T18:36:13.622312+00:00",
+      "path": "entries/agent-framework/swamp-club-swamp.md",
+      "summary": "READMEによると、SwampはCLIで、AIエージェントが問題を再利用可能なbehaviorsに分解し、それらをreview・共有・再実行できるworkflowに接続する。workflowはbehaviorsを順に実行し、依存関係や条件に応じてジョブを実行する。vaultから必要時に認証情報を注入して出力をreda"
+    },
+    {
       "name": "browse",
       "genre": "agent-framework",
       "url": "https://github.com/anomalyco/browse",
@@ -12383,6 +12414,37 @@
       "fetched_at": "2026-11-22T13:21:20.647401+00:00",
       "path": "entries/agent-framework/zseven-w-dsh-noema.md",
       "summary": "DeepSeek HarnessにNoemaを接続し、セッションをまたいで保持するエージェント用メモリを提供する。READMEによると、メモリはMarkdownファイルとして保存され、セッション開始時の想起、全文検索、カタログ閲覧、関連メモリの探索、記憶の追加・レビュー・削除に対応する。また、CodexやClaude "
+    },
+    {
+      "name": "Tencent UI-Mate",
+      "genre": "agent-framework",
+      "url": "https://github.com/Tencent/UI-Mate",
+      "repo": "Tencent/UI-Mate",
+      "license": "unknown",
+      "stars": 141,
+      "language": "JavaScript",
+      "created": "2026-08-14",
+      "updated": "2026-09-01",
+      "forks": 13,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 20396,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録。実用性・再現性は独立に確認していない。ライセンスはGitHub APIでunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/awe0_io/status/2120891685672792292"
+      ],
+      "fetched_at": "2026-12-07T18:38:49.510555+00:00",
+      "path": "entries/agent-framework/tencent-ui-mate.md",
+      "summary": "公式READMEによると、UI-Mateは画面の状態を観察し、キーボード・マウスでデスクトップを操作するGUIエージェント。通常の自然言語指示での利用に加え、関連する作業の実演を再利用可能なワークフローにまとめ、新しいタスクで手引きとして使う専用モデルも提供する。READMEは、実演を固定スクリプトとして扱わず、画面の"
     },
     {
       "repo": "qkal/canny",
@@ -14450,6 +14512,24 @@
       ],
       "fetched_at": "2026-11-14T06:16:30.337664+00:00",
       "path": "articles/2026-11-06-author-bernat-vadell.md"
+    },
+    {
+      "name": "BleepingComputer: Hackers use AntiFox AI agents in AWS credential-theft attacks",
+      "genre": "article",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks/",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "攻撃事例とAPI要求数は記事がArctic Wolfの研究者に帰属させた観測であり、独立した再現・実測ではない。記事の更新でAmazonはAWSサービスは侵害されておらず、顧客の侵害されたアプリケーションから取得された認証情報でAWSアカウントにアクセスしたと説明している。",
+      "type": "article",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/mingzi206/status/2120889929148604756"
+      ],
+      "fetched_at": "2026-12-07T18:39:11+00:00",
+      "path": "articles/2026-11-11-author-bleepingcomputer-hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks.md"
     },
     {
       "name": "Bring Agentic Coding On-Device with Foundry Local",
