@@ -191,6 +191,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF>。
 - [X: bebuu_ai の投稿](https://x.com/bebuu_ai/status/2129579521322164621)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2120862583226081497)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2120815704371073357)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2120049261660590543)
