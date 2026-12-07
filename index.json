@@ -1,5 +1,5 @@
 {
-  "count": 2646,
+  "count": 2648,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -38910,6 +38910,37 @@
       "summary": "オープンライセンスの画像、音声などを検索する。READMEでは、公開検索エンジンと、フロントエンドからデータベースを検索するDjango REST APIを説明している。"
     },
     {
+      "name": "MHub",
+      "genre": "link-service",
+      "url": "https://github.com/jizizr/mhub",
+      "repo": "jizizr/mhub",
+      "license": "AGPL-3.0",
+      "stars": 230,
+      "language": "Rust",
+      "created": "2026-10-22",
+      "updated": "2026-11-28",
+      "forks": 43,
+      "open_issues": 0,
+      "commits_30d": 41,
+      "commit_cadence": "daily",
+      "commits_90d": 82,
+      "size_kb": 5231,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用可能な機能は各プラットフォームのアカウント、地域、上流APIに依存する。Apple Music再生には利用者自身によるアカウントとwrapperサービスの設定が必要。音楽API自体にユーザー認証はなく、共有アカウントを設定したサービスを匿名で公開しないようREADMEが注意している。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2120854131195957612"
+      ],
+      "fetched_at": "2026-12-07T07:40:52.098483+00:00",
+      "path": "entries/link-service/jizizr-mhub.md",
+      "summary": "Apple Music、网易云音乐、QQ音乐など複数サービスの検索、プレイリスト取り込み、曲の照合をまとめたセルフホスト型プレーヤー。READMEには、ALACのブラウザ内WASM再生、逐字歌詞、オフライン用キャッシュ、PWA、任意のアカウント同期などが記載されている。利用できる機能は各サービスのアカウント、地域、上流"
+    },
+    {
       "name": "AlternativeTo",
       "genre": "link-service",
       "url": "https://alternativeto.net/",
@@ -45033,6 +45064,37 @@
       "fetched_at": "2026-11-23T01:38:17.309621+00:00",
       "path": "entries/model-serving/suayptalha-qwen3_5-assembly.md",
       "summary": "Qwen3.5-0.8Bのテキスト推論をLinux x86-64 CPUで実行する。トークナイザー、Unicode正規化、チャットテンプレート、モデルのforward pass、サンプリング、テキスト復号をx86-64アセンブリで実装。対話モードと単発プロンプトを利用できる。画像入力には対応しない。"
+    },
+    {
+      "name": "Chinook",
+      "genre": "model-serving",
+      "url": "https://github.com/danexpo/chinook",
+      "repo": "danexpo/chinook",
+      "license": "MIT",
+      "stars": 9,
+      "language": "C++",
+      "created": "2026-12-05",
+      "updated": "2026-12-07",
+      "forks": 4,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 30839,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はv0.2.0の性能を主張していますが、添付READMEはv0.3.0を示しており、対象版が異なります。性能値はREADMEに記載された作者の測定報告で、独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/danexpo/status/2129649945871618244"
+      ],
+      "fetched_at": "2026-12-07T07:37:56.005682+00:00",
+      "path": "entries/model-serving/danexpo-chinook.md",
+      "summary": "READMEは、標準GGUFモデル向けのllama-server代替として、OpenAIおよびAnthropic API、Jinjaツール呼び出し、複数スロットサービングを挙げています。Qwen、Gemma、Inkling、GLM、Lingなどの対応モデルと、CUDA sm_70、ROCm HIP gfx1030を記載"
     },
     {
       "name": "SwiftPulse",
