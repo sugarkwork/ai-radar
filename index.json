@@ -1,5 +1,5 @@
 {
-  "count": 2629,
+  "count": 2630,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3772,6 +3772,37 @@
       "commits_90d": 14,
       "path": "entries/3d-motion/cvg-flexglue.md",
       "summary": "2枚の画像の対応点を求める。キーポイントあり（双方向連結 or 相互最近傍）／片方のみ／キーポイントなし（密グリッドからサンプリング）の4モード"
+    },
+    {
+      "name": "Kiln",
+      "genre": "3d-motion",
+      "url": "https://github.com/instruktlabs/kiln",
+      "repo": "instruktlabs/kiln",
+      "license": "MIT",
+      "stars": 364,
+      "language": "JavaScript",
+      "created": "2026-06-23",
+      "updated": "2026-12-01",
+      "forks": 48,
+      "open_issues": 7,
+      "commits_30d": 97,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 190987,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/dextune/status/2120848892690567521"
+      ],
+      "fetched_at": "2026-12-07T03:49:18.769152+00:00",
+      "path": "entries/3d-motion/instruktlabs-kiln.md",
+      "summary": "コーディングエージェントがKilnのジオメトリ・マテリアル用ヘルパーを使ってJavaScriptで3Dアセットを作成・修正する。Kilnはプログラムを実行し、レンダリング表示と構造チェックを返して、GLBを書き出す。編集可能なソースを保持して後から改良できる。READMEは、形状作成、パラメーターによるバリエーション、"
     },
     {
       "repo": "lovisdotio/motion2code",
