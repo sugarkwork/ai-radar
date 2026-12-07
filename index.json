@@ -1,5 +1,5 @@
 {
-  "count": 2632,
+  "count": 2634,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11254,6 +11254,37 @@
       "fetched_at": "2026-11-22T14:07:20.547905+00:00",
       "path": "entries/agent-framework/42-evey-hermes-plugins.md",
       "summary": "Hermes Agent向けのプラグインとスキルを提供する。READMEでは、自律的な計画・振り返り・目標管理、委任、出力検証や安全対策、記憶・RAG、テレメトリや状態監視、GitHub・Web調査・Telegramなどとの連携が挙げられている。プラグインは設定済みのプロバイダーやモデルを通じてLLMを呼び出す。"
+    },
+    {
+      "name": "wechat-ilink-muse-bridge",
+      "genre": "agent-framework",
+      "url": "https://github.com/gfydfhcf/wechat-ilink-muse-bridge",
+      "repo": "gfydfhcf/wechat-ilink-muse-bridge",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-10-20",
+      "updated": "2026-11-23",
+      "forks": 87,
+      "open_issues": 6,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 73,
+      "size_kb": 1364,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・運用上の効果はリポジトリ作者の説明であり、この審査では独立に動作確認していない。README記載のMuse hookの「本番利用」や実測結果も作者の報告として扱う。投稿文の「腾讯官方 iLink 协议」等はREADMEにもあるが、外部の腾讯公式資料との照合はしていない。",
+      "stars": 537,
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2120852143544369242"
+      ],
+      "fetched_at": "2026-12-07T05:40:06.809154+00:00",
+      "path": "entries/agent-framework/gfydfhcf-wechat-ilink-muse-bridge.md",
+      "summary": "公式READMEによると、Museを微信に接続し、iLink経由でメッセージを送受信するクライアントと長輪詢ドライバーを提供する。連続メッセージを送信前に再確認してまとめる処理、画像・ファイル・動画の送受信、入力中表示、主动推送、メディアのRange再開ダウンロード、送受信重複の抑制、送信者の白名单管理などを説明してい"
     },
     {
       "name": "Super Hermes",
@@ -37757,6 +37788,37 @@
       "last_release_at": "",
       "path": "entries/link-inspiration/yvoronoy-awesome-english.md",
       "summary": "READMEでは、英語学習向けのリソースを、学習方法、リスニング、スピーキング、動画視聴、読解、ライティング、AI活用、文法、語彙、ツール、練習問題などの項目に分けて紹介している。"
+    },
+    {
+      "name": "Awesome RSI",
+      "genre": "link-inspiration",
+      "url": "https://github.com/lobehub/awesome-rsi",
+      "repo": "lobehub/awesome-rsi",
+      "license": "CC0-1.0",
+      "language": "unknown",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "依存関係および実行条件はREADMEに記載がなく不明。",
+      "stars": 1194,
+      "forks": 104,
+      "open_issues": 5,
+      "size_kb": 2469,
+      "created": "2026-08-11",
+      "updated": "2026-11-26",
+      "commits_30d": 60,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/Ryrenz/status/2120851353480094105"
+      ],
+      "fetched_at": "2026-12-07T05:40:15.725168+00:00",
+      "path": "entries/link-inspiration/lobehub-awesome-rsi.md",
+      "summary": "RSIに関する論文、システム、評価資料を、モデル層、エージェントのハーネス層、マルチエージェント、コーディング、AI研究開発、身体性などの分野別にたどれる。READMEは自己改善を、現在の出力を改善するself-refinement、次のラウンドにも残る変更を伴うpersistent self-improvement、"
     },
     {
       "name": "InstaLanding.ai",
