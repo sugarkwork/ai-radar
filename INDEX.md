@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2628 件 — リポジトリ 1940, リンク集 148, 記事 471, モデル 55, プロンプト 14 / ⚑ 要確認 2228 件
+収録 2629 件 — リポジトリ 1941, リンク集 148, 記事 471, モデル 55, プロンプト 14 / ⚑ 要確認 2229 件
 
-## リポジトリ（1940）
+## リポジトリ（1941）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（577）
+### その他（578）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -282,6 +282,7 @@
 | [MedSAM](entries/other/bowang-lab-medsam.md) ⚑ | 4,461 | 608 | 停滞 | 0 | 2025-05-07 | 2026-11-30 | 2026-12-07 | Apache-2.0 |
 | [EmulatorJS](entries/other/emulatorjs-emulatorjs.md) ⚑ | 4,351 | 1,037 | 週次 | 5 | 2026-10-21 | 2026-11-17 | 2026-12-07 | GPL-3.0 |
 | [NX2navi](entries/other/tangerineturtle1-nx2navi.md) ⚑ | 4,351 | 352 | 毎日 | 100+ | 2026-11-16 | 2026-11-23 | 2026-12-07 | MIT |
+| [Yogurt](entries/other/frigadehq-yogurt.md) ⚑ | 4,279 | 410 | 毎日 | 100+ | 2026-12-06 | 2026-12-07 | 2026-12-07 | MIT |
 | [resvg](entries/other/linebender-resvg.md) ⚑ | 4,231 | 400 | 毎日 | 41 | 2026-11-27 | 2026-11-29 | 2026-12-07 | Apache-2.0 |
 | [TwitchDownloader](entries/other/lay295-twitchdownloader.md) ⚑ | 4,132 | 371 | 停滞 | 0 | 2026-11-15 | 2026-11-23 | 2026-12-07 | MIT |
 | [Anthropic SDK for Python](entries/other/anthropics-anthropic-sdk-python.md) ⚑ | 4,124 | 923 | 毎日 | 100+ | 2026-11-24 | 2026-11-30 | 2026-12-07 | Apache-2.0 |
@@ -4704,6 +4705,7 @@
 - [MedSAM](entries/other/bowang-lab-medsam.md) — unverified / 一次資料で未確認: 実行条件。
 - [EmulatorJS](entries/other/emulatorjs-emulatorjs.md) — unverified / 一次資料で未確認: 依存関係。
 - [NX2navi](entries/other/tangerineturtle1-nx2navi.md) — unverified / NX2naviは現行プロジェクトではなく、READMEはTriforceへの移行を案内している。GitHub APIのlicense値はMITだが、READMEでは追加・変更部分をall rights reservedとし、MITはベースのインポートに適用すると説明している。リポジトリ全体の利用条件はREADME記載を確認すること。
+- [Yogurt](entries/other/frigadehq-yogurt.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は話者識別がMacのみと述べるが、READMEはZoom・Teams・Meetの話者識別をMac・Windows・Linuxで提供すると記載。READMEの記載に従い、投稿のOS制限の主張は採用しない。 投稿者はREADMEのみを確認し、実際には実行していないと述べている。投稿者による「Windows版は未署名」「話者識別はMacのみ」という記述はREADMEと異なる。READMEではWindowsを含むMac・Windows・Linuxの話者識別を記載している。通信内容の独立検証は未実施。
 - [resvg](entries/other/linebender-resvg.md) — unverified / SVG 2対応は作業中。SVG Tiny 1.2、アニメーション、スクリプトなど動的機能は対象外。
 - [TwitchDownloader](entries/other/lay295-twitchdownloader.md) — unverified / 一次資料で未確認: 有効性。
 - [Anthropic SDK for Python](entries/other/anthropics-anthropic-sdk-python.md) — unverified / 一次資料で未確認: 依存関係。

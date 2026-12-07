@@ -1,5 +1,5 @@
 {
-  "count": 2628,
+  "count": 2629,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -53654,6 +53654,37 @@
       "fetched_at": "2026-11-23T21:17:46.187473+00:00",
       "path": "entries/other/tangerineturtle1-nx2navi.md",
       "summary": "READMEによると、Ocarina of TimeをWindows向けx86-64ネイティブアプリとしてビルドし、Vulkanレンダラーで動かすプロジェクト。最大240 fpsや無制限のフレームレート、ワイド画面、高解像度、DLSS/FSR、HDR、フレーム生成、入力リマップ、ゲームパッドのジャイロなどを記載している"
+    },
+    {
+      "name": "Yogurt",
+      "genre": "other",
+      "url": "https://github.com/FrigadeHQ/yogurt",
+      "repo": "FrigadeHQ/yogurt",
+      "license": "MIT",
+      "language": "TypeScript",
+      "created": "2026-11-10",
+      "updated": "2026-12-06",
+      "forks": 410,
+      "open_issues": 99,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 33101,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は話者識別がMacのみと述べるが、READMEはZoom・Teams・Meetの話者識別をMac・Windows・Linuxで提供すると記載。READMEの記載に従い、投稿のOS制限の主張は採用しない。 投稿者はREADMEのみを確認し、実際には実行していないと述べている。投稿者による「Windows版は未署名」「話者識別はMacのみ」という記述はREADMEと異なる。READMEではWindowsを含むMac・Windows・Linuxの話者識別を記載している。通信内容の独立検証は未実施。",
+      "stars": 4279,
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/neuronxwhite/status/2120845505202983136"
+      ],
+      "fetched_at": "2026-12-07T01:50:35.153295+00:00",
+      "path": "entries/other/frigadehq-yogurt.md",
+      "summary": "会議のマイク音声とPC上で再生される通話音声を録音し、文字起こしと要約をローカルで処理する。会議をまたいだ質問、フォルダー・検索、Markdownへの書き出しに対応。ローカルMCPサーバーを有効にすると、接続したアプリから会議メモ、文字起こし、保存音声、会議のカレンダー情報を参照できる。これらはREADMEの説明であり"
     },
     {
       "name": "resvg",
