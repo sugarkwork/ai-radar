@@ -1,5 +1,5 @@
 {
-  "count": 2671,
+  "count": 2673,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17396,6 +17396,24 @@
       ],
       "fetched_at": "2026-12-04T10:33:53.935147+00:00",
       "path": "articles/2026-11-08-author-nvidia-ai-day-seoul-highlights-korea-s-advances-in-sovereign-agentic-and-physica.md"
+    },
+    {
+      "name": "NVIDIA Announces CEO Transition",
+      "genre": "article",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "この発表は2026-11-23付のNVIDIA公式発表で更新され、Jensen HuangはCEOに復帰した。辞任は当時の発表内容として扱い、現在の状況と混同しないこと。",
+      "type": "article",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2120878621229506638"
+      ],
+      "fetched_at": "2026-12-07T15:39:53.341792+00:00",
+      "path": "articles/2026-11-12-author-nvidia-announces-ceo-transition.md"
     },
     {
       "name": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
@@ -41113,6 +41131,37 @@
       "fetched_at": "2026-12-04T21:18:02.951870+00:00",
       "path": "entries/mcp-server/govijr-terminal-mac.md",
       "summary": "Apple Virtualizationで実macOSのゲストを動かし、ターミナルから画面を見て操作するツール。MCPサーバーはスクリーンショット、クリック、ドラッグ、スクロール、文字入力、キー入力、状態確認の機能を提供する。READMEによると、操作対象はゲスト内のヘルパーで、ホスト側のポインターやクリップボードは操"
+    },
+    {
+      "name": "Tavily MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/tavily-ai/tavily-mcp",
+      "repo": "tavily-ai/tavily-mcp",
+      "license": "MIT",
+      "language": "TypeScript",
+      "created": "2025-01-27",
+      "updated": "2026-11-18",
+      "forks": 319,
+      "open_issues": 64,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 37,
+      "size_kb": 58150,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の接続手順・機能説明は独立検証していない。APIキー認証またはOAuth認証が必要で、APIキーの取得条件や料金・利用上限はこのREADMEでは確認できない。",
+      "stars": 2513,
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/tingshuonilaig2/status/2129956674010255843"
+      ],
+      "fetched_at": "2026-12-07T15:35:36.869962+00:00",
+      "path": "entries/mcp-server/tavily-ai-tavily-mcp.md",
+      "summary": "公式READMEは、Tavily MCP Serverが検索、ウェブページからの情報抽出、ウェブサイトの構造化マップ作成、サイトのクロール用ツールを提供すると説明している。検索ツールはリアルタイムのウェブ検索に対応すると記載されている。"
     },
     {
       "name": "Doop",
