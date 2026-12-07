@@ -1512,6 +1512,20 @@
       "stars": 1,
       "updated": "2026-11-08"
     },
+    "andrewngcanton-gif/mcp-superassistant-g": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 75,
+      "commits_90d": 75,
+      "fetched_at": "2026-12-07T07:38:35Z",
+      "forks": 61,
+      "last_release": "v0.2.8",
+      "last_release_at": "2026-12-07",
+      "open_issues": 1,
+      "size_kb": 4123,
+      "stars": 571,
+      "updated": "2026-12-07"
+    },
     "andyhuo520/vibe-knowledge": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -2155,6 +2169,20 @@
       "size_kb": 729,
       "stars": 5878,
       "updated": "2026-11-06"
+    },
+    "arminando/gamerig": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-07T07:38:38Z",
+      "forks": 33,
+      "last_release": "v2.1",
+      "last_release_at": "2025-11-21",
+      "open_issues": 5,
+      "size_kb": 1422,
+      "stars": 380,
+      "updated": "2026-02-26"
     },
     "artemnovitckii/claude-animation-skills": {
       "archived": false,
@@ -2931,13 +2959,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T07:08:21Z",
-      "forks": 149,
+      "fetched_at": "2026-12-07T07:38:12Z",
+      "forks": 150,
       "last_release": "v0.7.0",
       "last_release_at": "2026-12-03",
       "open_issues": 11,
       "size_kb": 14018,
-      "stars": 1375,
+      "stars": 1381,
       "updated": "2026-12-05"
     },
     "bitwize-music-studio/claude-ai-music-skills": {
@@ -4199,6 +4227,20 @@
       "size_kb": 17,
       "stars": 391,
       "updated": "2026-07-11"
+    },
+    "ckopoer/bilisail": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-07T07:38:40Z",
+      "forks": 59,
+      "last_release": "v1.3.2+7",
+      "last_release_at": "2026-12-06",
+      "open_issues": 5,
+      "size_kb": 62361,
+      "stars": 1086,
+      "updated": "2026-12-07"
     },
     "claesbackman/ai-research-feedback": {
       "archived": false,
@@ -9315,13 +9357,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T07:08:24Z",
+      "fetched_at": "2026-12-07T07:38:15Z",
       "forks": 3,
       "last_release": "v0.1.0",
       "last_release_at": "2026-12-04",
       "open_issues": 1,
       "size_kb": 23414,
-      "stars": 41,
+      "stars": 42,
       "updated": "2026-12-05"
     },
     "harness/harness-antigravity": {
@@ -10374,6 +10416,20 @@
       "stars": 3446,
       "updated": "2026-12-01"
     },
+    "incldue/cineflow": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 71,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-07T07:38:44Z",
+      "forks": 71,
+      "last_release": "V4.0.2",
+      "last_release_at": "2026-12-02",
+      "open_issues": 3,
+      "size_kb": 4864,
+      "stars": 612,
+      "updated": "2026-12-05"
+    },
     "index-tts/index-tts": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -10485,6 +10541,20 @@
       "size_kb": 47309,
       "stars": 410,
       "updated": "2026-09-05"
+    },
+    "isabella98liu/riganything": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-07T07:38:47Z",
+      "forks": 15,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 3,
+      "size_kb": 4528,
+      "stars": 179,
+      "updated": "2025-10-23"
     },
     "isadorasophia/murder": {
       "archived": false,
@@ -10673,13 +10743,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T07:08:18Z",
+      "fetched_at": "2026-12-07T07:38:08Z",
       "forks": 58,
       "last_release": "v0.6.2",
       "last_release_at": "2026-11-30",
       "open_issues": 11,
       "size_kb": 69660,
-      "stars": 463,
+      "stars": 477,
       "updated": "2026-12-05"
     },
     "jakeatx/llamampere": {
@@ -10757,14 +10827,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T07:38:07Z",
-      "forks": 505,
+      "fetched_at": "2026-12-07T07:38:33Z",
+      "forks": 507,
       "last_release": "plugin-v0.2.1",
       "last_release_at": "2026-11-23",
-      "open_issues": 78,
-      "size_kb": 29812,
-      "stars": 3875,
-      "updated": "2026-12-02"
+      "open_issues": 79,
+      "size_kb": 29853,
+      "stars": 3904,
+      "updated": "2026-12-06"
     },
     "jammaru/sakutto": {
       "archived": false,
@@ -11339,6 +11409,20 @@
       "size_kb": 143432,
       "stars": 2478,
       "updated": "2026-12-06"
+    },
+    "jpbouza/blenrig": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 1,
+      "commits_90d": 3,
+      "fetched_at": "2026-12-07T07:38:49Z",
+      "forks": 17,
+      "last_release": "6_v5_0_0",
+      "last_release_at": "2026-09-14",
+      "open_issues": 8,
+      "size_kb": 400137,
+      "stars": 195,
+      "updated": "2026-11-16"
     },
     "jrouwe/joltphysics": {
       "archived": false,
@@ -14395,15 +14479,15 @@
     "mesh2motion/mesh2motion-app": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 32,
+      "commits_30d": 31,
       "commits_90d": 70,
-      "fetched_at": "2026-12-06T07:08:33Z",
-      "forks": 419,
+      "fetched_at": "2026-12-07T07:38:19Z",
+      "forks": 418,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 37,
       "size_kb": 153966,
-      "stars": 3877,
+      "stars": 3881,
       "updated": "2026-11-29"
     },
     "meta/astryx": {
@@ -15652,6 +15736,20 @@
       "stars": 3774,
       "updated": "2026-12-06"
     },
+    "mwni/blender-animation-retargeting": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-07T07:38:51Z",
+      "forks": 74,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 14,
+      "size_kb": 64,
+      "stars": 751,
+      "updated": "2026-08-09"
+    },
     "mylxsw/cinematic-video-skill": {
       "archived": false,
       "commit_cadence": "stale",
@@ -15749,6 +15847,20 @@
       "size_kb": 118093,
       "stars": 986,
       "updated": "2026-12-07"
+    },
+    "naelstrof/blender-jiggle-physics": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-07T07:38:53Z",
+      "forks": 10,
+      "last_release": "v4.5.3",
+      "last_release_at": "2026-08-16",
+      "open_issues": 28,
+      "size_kb": 2683,
+      "stars": 128,
+      "updated": "2026-08-16"
     },
     "nanaism/yomiyasu": {
       "archived": false,
@@ -16119,27 +16231,27 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T07:08:36Z",
-      "forks": 1881,
+      "fetched_at": "2026-12-07T07:38:22Z",
+      "forks": 1892,
       "last_release": "v0.2.1",
       "last_release_at": "2026-11-21",
-      "open_issues": 162,
-      "size_kb": 1001020,
-      "stars": 18909,
-      "updated": "2026-12-06"
+      "open_issues": 165,
+      "size_kb": 1003400,
+      "stars": 19009,
+      "updated": "2026-12-07"
     },
     "ngxson/wllama": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 58,
-      "commits_90d": 68,
-      "fetched_at": "2026-12-06T07:08:39Z",
+      "commits_30d": 61,
+      "commits_90d": 71,
+      "fetched_at": "2026-12-07T07:38:25Z",
       "forks": 143,
       "last_release": "4.0.0",
       "last_release_at": "2026-11-22",
-      "open_issues": 51,
-      "size_kb": 60002,
-      "stars": 1434,
+      "open_issues": 50,
+      "size_kb": 59770,
+      "stars": 1436,
       "updated": "2026-12-06"
     },
     "niazmorshed2007/reanimate": {
