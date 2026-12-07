@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2691 件 — リポジトリ 1991, リンク集 148, 記事 483, モデル 55, プロンプト 14 / ⚑ 要確認 2287 件
+収録 2693 件 — リポジトリ 1993, リンク集 148, 記事 483, モデル 55, プロンプト 14 / ⚑ 要確認 2289 件
 
-## リポジトリ（1991）
+## リポジトリ（1993）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（592）
+### その他（593）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -151,6 +151,7 @@
 | [Konva](entries/other/konvajs-konva.md) ⚑ | 14,961 | 1,074 | 毎日 | 26 | 2026-11-10 | 2026-11-15 | 2026-12-07 | unknown |
 | [Tone.js](entries/other/tonejs-tone.js.md) ⚑ | 14,918 | 1,094 | 毎日 | 38 | 2026-11-15 | 2026-11-16 | 2026-12-07 | MIT |
 | [Open3D](entries/other/isl-org-open3d.md) ⚑ | 14,299 | 2,665 | 月次 | 1 | 2026-12-02 | 2026-12-07 | 2026-12-07 | unknown |
+| [Aerial](entries/other/pengchujin-aerial-tv.md) ⚑ | 14,248 | 1,243 | 毎日 | 100+ | 2026-12-06 | 2026-12-07 | 2026-12-07 | MIT |
 | [Satori](entries/other/vercel-satori.md) ⚑ | 14,195 | 404 | 週次 | 5 | 2026-11-12 | 2026-11-17 | 2026-12-07 | MPL-2.0 |
 | [Luanti](entries/other/luanti-org-luanti.md) ⚑ | 13,871 | 2,531 | 毎日 | 84 | 2026-11-16 | 2026-11-17 | 2026-12-07 | unknown |
 | [Video Subtitle Remover (VSR)](entries/other/yaofanguk-video-subtitle-remover.md) ⚑ | 13,798 | 1,713 | 停滞 | 0 | 2026-06-30 | 2026-11-18 | 2026-12-07 | Apache-2.0 |
@@ -2044,7 +2045,7 @@
 | [AI Security Training: Hands-On Labs, Tools and Courses for LLM and Agent Security](entries/link-asset/pwnedlabs-ai-security-labs.md) ⚑ | 117 | 22 | 月次 | 0 | 2026-10-30 | 2026-12-01 | 2026-12-07 | CC-BY-4.0 |
 | [Retro Design System](entries/link-asset/novusgfx-retro-design-system.md) | 81 | 3 | 停滞 | 0 | 2026-10-29 | 2026-12-07 | 2026-12-07 | MIT |
 
-### リンク（作例・インスピレーション）（10）
+### リンク（作例・インスピレーション）（11）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2057,6 +2058,7 @@
 | [Awesome English](entries/link-inspiration/yvoronoy-awesome-english.md) ⚑ | 4,899 | 507 | 月次 | 0 | 2026-11-10 | 2026-11-23 | 2026-12-07 | CC0-1.0 |
 | [Awesome RSI](entries/link-inspiration/lobehub-awesome-rsi.md) ⚑ | 1,194 | 104 | 毎日 | 60 | 2026-11-26 | 2026-12-07 | 2026-12-07 | CC0-1.0 |
 | [InstaLanding.ai](entries/link-inspiration/rayvelez27-instalanding.ai.md) ⚑ | 232 | 24 | 毎日 | 27 | 2026-11-23 | 2026-11-24 | 2026-12-07 | MIT |
+| [MitchIvin XP](entries/link-inspiration/mitchivin-mitchivin-xp.md) ⚑ | 183 | 10 | 月次 | 0 | 2026-10-24 | 2026-12-07 | 2026-12-07 | unknown |
 | [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) ⚑ | 27 | 7 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-07 | CC0-1.0 |
 
 ### リンク（サービス・ツール）（7）
@@ -4352,6 +4354,7 @@
 - [Awesome English](entries/link-inspiration/yvoronoy-awesome-english.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Awesome RSI](entries/link-inspiration/lobehub-awesome-rsi.md) — unverified / 依存関係および実行条件はREADMEに記載がなく不明。
 - [InstaLanding.ai](entries/link-inspiration/rayvelez27-instalanding.ai.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [MitchIvin XP](entries/link-inspiration/mitchivin-mitchivin-xp.md) — unverified / ライセンスはGitHub APIの取得値でunknownです。READMEにもライセンス情報は見当たりません。 GitHub APIでライセンスを確認できていません。
 - [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) — unverified / 目录中的项目能力、维护状态及“真正能用”等评价是 README 的整理说明，未在本次审查中逐项核验；README 引用的行业数据也未独立确认。
 - [Any Video Into A Magazine](links/link-inspiration/x.ai-any-video-into-a-magazine.md) — unverified / 料金と日本語対応は公式ページで確認できず不明。投稿者は3時間のポッドキャストが10分で読めると述べているが、独立検証された効果ではない。
 - [Claude Code に Blender のシーンをコードで書かせて voxel キャラを踊らせる手順（投稿）](links/link-inspiration/x.com-claude-code-blender-voxel.md) — unverified / 投稿内の `blender -b -P https://t.co/ueDlwhvcq2` のリンク先 scene.py は DNS 解決不可（HTTP 000、Wayback スナップショットも 0 件）で、投稿が想定したスクリプト／記事の実体を確認できない。X の引用元は Article 2109318233866006528 でログイン必須のため本文未取得。「Opus 5.5 が無料で1000倍良い」は投稿者の主張で、比較測定は無い。動画は 3D ビューポートそのものではなく UI オーバーレイ付きの演出済みデモ（ログ表示は擬似 UI）であり、719 voxels / 12 joints / 16 秒 / 120bpm は投稿者と動画の自己申告値。実際の再現には Blender 5.2 系と Claude Code、上記2スキルが必要。
@@ -4691,6 +4694,7 @@
 - [Konva](entries/other/konvajs-konva.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Tone.js](entries/other/tonejs-tone.js.md) — unverified / 一次資料で未確認: 依存関係。
 - [Open3D](entries/other/isl-org-open3d.md) — unverified / 投稿者は「load, cut, clean and measure a 3d model」と説明していますが、添付READMEで確認できたのは3Dデータ処理アルゴリズムやメッシュ操作の概要、および球メッシュの作成・表示例です。モデルの切断・清掃・計測手順は未確認です。READMEのライセンス記載も確認できず、測定値はunknownです。 GitHub APIでライセンスを確認できていません。
+- [Aerial](entries/other/pengchujin-aerial-tv.md) — unverified / 投稿の「4K航拍视频支持」はREADMEではテレビが対応する場合の機能とされています。Android 4.0–4.4向けLiteはテスト版で、実機の4.xテレビでは未検証とREADMEに記載されています。
 - [Satori](entries/other/vercel-satori.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [Luanti](entries/other/luanti-org-luanti.md) — unverified / GitHub API上のlicense値はunknown。READMEのバッジはLGPLv2.1+と表示しているが、ライセンスのAPI値とREADMEの表示に差がある。 GitHub APIでライセンスを確認できていません。
 - [Video Subtitle Remover (VSR)](entries/other/yaofanguk-video-subtitle-remover.md) — unverified / READMEが示す機能・アルゴリズム別の効果は作者の説明であり、独立した実測結果は確認していない。

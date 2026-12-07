@@ -1,5 +1,5 @@
 {
-  "count": 2691,
+  "count": 2693,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -38664,6 +38664,37 @@
       "summary": "READMEによると、CSS・JavaScript・SVG・画像を1つのHTMLファイルに含むランディングページを閲覧・コピー・改変できます。ページごとにAIビルダーやコーディングエージェント向けの「one-shot prompt」があり、ページ由来のデザイントークンやコンポーネントをまとめたデザインシステム、単一HT"
     },
     {
+      "name": "MitchIvin XP",
+      "genre": "link-inspiration",
+      "url": "https://github.com/mitchivin/mitchIvin-xp",
+      "repo": "mitchivin/mitchIvin-xp",
+      "license": "unknown",
+      "stars": 183,
+      "language": "unknown",
+      "created": "2025-09-27",
+      "updated": "2026-10-24",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 5658,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub APIの取得値でunknownです。READMEにもライセンス情報は見当たりません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/dextune/status/2120909489121702372"
+      ],
+      "fetched_at": "2026-12-07T22:29:27.540560+00:00",
+      "path": "entries/link-inspiration/mitchivin-mitchivin-xp.md",
+      "summary": "ブラウザーでWindows XP風のデスクトップを操作し、作者のプロジェクト、経歴、履歴書、連絡先を確認できます。音楽プレーヤー、ゲーム、Live Messenger、Paint、Notepadも掲載されています。ウィンドウ移動、ショートカット配置、CRT効果の切り替えができます。"
+    },
+    {
       "name": "Awesome AI Drama",
       "genre": "link-inspiration",
       "url": "https://github.com/DU8866-nice/awesome-ai-drama",
@@ -50730,6 +50761,37 @@
       "fetched_at": "2026-12-07T09:37:10.334258+00:00",
       "path": "entries/other/isl-org-open3d.md",
       "summary": "公式READMEによると、Open3Dは3Dデータを扱うソフトウェア向けのライブラリで、3Dデータ構造、処理アルゴリズム、シーン再構成、表面位置合わせ、可視化、PBRレンダリング、PyTorchおよびTensorFlowによる3D機械学習支援、コア操作のGPUアクセラレーションを備え、C++とPythonから利用できま"
+    },
+    {
+      "name": "Aerial",
+      "genre": "other",
+      "url": "https://github.com/pengchujin/aerial-tv",
+      "repo": "pengchujin/aerial-tv",
+      "license": "MIT",
+      "language": "Kotlin",
+      "created": "2026-10-20",
+      "updated": "2026-12-06",
+      "forks": 1243,
+      "open_issues": 415,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 16491,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「4K航拍视频支持」はREADMEではテレビが対応する場合の機能とされています。Android 4.0–4.4向けLiteはテスト版で、実機の4.xテレビでは未検証とREADMEに記載されています。",
+      "stars": 14248,
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120910994507452516"
+      ],
+      "fetched_at": "2026-12-07T22:30:39.167328+00:00",
+      "path": "entries/other/pengchujin-aerial-tv.md",
+      "summary": "公式READMEによると、Android TV向けのホーム画面としてアプリ一覧、壁紙、航拍スクリーンセーバーを提供します。アプリの並べ替えやフォルダー分け、HDMIなどの信号源の登録、スマートフォンからの整理にも対応すると説明されています。テレビが対応する場合は4Kまたは4K Dolby Visionの航拍動画を再生で"
     },
     {
       "name": "Satori",
