@@ -1,5 +1,5 @@
 {
-  "count": 2693,
+  "count": 2695,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14265,6 +14265,24 @@
       ],
       "fetched_at": "2026-12-04T10:33:56.933408+00:00",
       "path": "articles/2026-11-04-author-agents-are-software-introducing-the-next-chapter-of-redis-iris.md"
+    },
+    {
+      "name": "Alice Huang’s Companies Invested in DeepSeek, Promising Nvidia Chips",
+      "genre": "article",
+      "url": "https://www.theinformation.com/articles/alice-huangs-companies-invested-deepseek-promising-nvidia-chips",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の主要な説明は取材源の証言に基づく報道で、独立した実測・検証ではない。記事中で確認できる会社記録や取材先の説明と、証言に基づく主張を区別して読むこと。",
+      "type": "article",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2120918073322746225"
+      ],
+      "fetched_at": "2026-12-07T23:42:37.443141+00:00",
+      "path": "articles/2026-11-12-author-alice-huang-s-companies-invested-in-deepseek-promising-nvidia-chips.md"
     },
     {
       "name": "Almost no one uses AI agents to book their Uber, company says",
@@ -46510,6 +46528,37 @@
       "fetched_at": "2026-11-10T16:22:18.748508+00:00",
       "path": "entries/other/microsoft-markitdown.md",
       "summary": "PDF、PowerPoint、Word、Excel、画像、音声、HTML、CSV・JSON・XML、ZIP、YouTube URL、EPUBなどをMarkdownへ変換します。READMEでは、見出し・リスト・表・リンクなどの文書構造をMarkdownとして保持することを重視すると説明しています。"
+    },
+    {
+      "name": "scrcpy",
+      "genre": "other",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "repo": "Genymobile/scrcpy",
+      "license": "Apache-2.0",
+      "stars": 156812,
+      "language": "C",
+      "created": "2017-11-21",
+      "updated": "2026-12-06",
+      "forks": 14367,
+      "open_issues": 2967,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 63,
+      "size_kb": 9423,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「ロック画面後も操作可能」は、READMEの「Android device screen offでのミラーリング」より広い表現。ロック状態での動作範囲はREADMEだけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/awe0_io/status/2120917353429152192"
+      ],
+      "fetched_at": "2026-12-07T23:41:40.269747+00:00",
+      "path": "entries/other/genymobile-scrcpy.md",
+      "summary": "公式READMEによると、USBまたはTCP/IPで接続したAndroid端末の映像・音声をPCにミラーリングし、PCのキーボードとマウスで操作できる。root権限や端末へのアプリのインストールは不要。画面消灯中のミラーリング、録画、コピー＆ペーストなども機能として挙げられている。READMEは性能の目安として端末によ"
     },
     {
       "name": "free-for.dev",
