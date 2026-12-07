@@ -1,5 +1,5 @@
 {
-  "count": 2648,
+  "count": 2651,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9796,6 +9796,37 @@
       "summary": "READMEでは、LLMを使う専門エージェントが文献レビュー、研究計画、実験、レポート作成を支援するエンドツーエンドの研究ワークフローとして説明されている。AgentRxivを通じた研究のアップロード、取得、蓄積も紹介されている。"
     },
     {
+      "name": "Auto-Empirical Research Skills (AERS)",
+      "genre": "agent-framework",
+      "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+      "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
+      "license": "unknown",
+      "stars": 5500,
+      "language": "Stata",
+      "created": "2026-04-03",
+      "updated": "2026-12-04",
+      "forks": 610,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 46,
+      "size_kb": 74876,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの概要は78合集・1,151 skillsとする一方、投稿は23,000以上のAgent技能とする。READMEの記載に従い、投稿の規模主張は確認済みの事実として扱わない。論文作成の品質、全工程の自動実行、実用性は独立検証していない。READMEはCC BY-SA 4.0バッジを掲示するが、配布物ごとのライセンス条件は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/ggboy16888/status/2129508650708308195"
+      ],
+      "fetched_at": "2026-12-07T08:43:46.132838+00:00",
+      "path": "entries/agent-framework/brycewang-stanford-auto-empirical-research-skills.md",
+      "summary": "READMEによると、実証社会科学向けのAIエージェント技能集で、選題、文献レビュー、データ取得、識別戦略、推定、頑健性検査、表・図、論文執筆、査読対応、投稿などを扱う。概要では78合集・1,151 skillsと記載。READMEは旗艦ワークフローについて19件の数値ベンチマークと行動評価を挙げる一方、それらは必要条"
+    },
+    {
       "type": "repo",
       "name": "bowenliang123/dsh-context",
       "genre": "agent-framework",
@@ -17290,6 +17321,24 @@
       ],
       "fetched_at": "2026-11-13T11:15:04.196952+00:00",
       "path": "articles/2026-11-05-author-nemotron-3.5-bolt-e4b-on-jetson-orin-nano-super-at-27.7-tok-s.md"
+    },
+    {
+      "name": "Neural Deformable Optimizer (NeDO)",
+      "genre": "article",
+      "url": "https://zhoujingyu.com/nedo.pdf",
+      "published": "2026-12-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・汎化・貫通のないシミュレーション等は論文著者による報告で、独立実測ではない。公式プロジェクトページのコードリンクは確認したが、コードや実行環境の利用条件・実用上の再現性はこの確認では調べていない。",
+      "type": "article",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/AIWarper/status/2129593740797030665"
+      ],
+      "fetched_at": "2026-12-07T08:39:42.227725+00:00",
+      "path": "articles/2026-12-06-author-neural-deformable-optimizer-nedo.md"
     },
     {
       "name": "Neurons as an Interpretable Basis",
@@ -61825,6 +61874,37 @@
       "fetched_at": "2026-11-28T01:13:09.527811+00:00",
       "path": "entries/other/kevinraymond-fosfora.md",
       "summary": "再生中の音楽に同期するビジュアルを作成し、ライブ演奏に利用できる。READMEによると、エフェクト、最大8レイヤーの合成、MIDI・OSC・スマートフォンのブラウザーからの操作、ウェブカメラ入力、NDI・Spout・Syphon・仮想カメラへの出力、録画機能がある。"
+    },
+    {
+      "name": "morphin",
+      "genre": "other",
+      "url": "https://github.com/javierbyte/morphin",
+      "repo": "javierbyte/morphin",
+      "stars": 89,
+      "forks": 10,
+      "open_issues": 0,
+      "size_kb": 7378,
+      "language": "JavaScript",
+      "created": "2016-03-24",
+      "updated": "2026-10-30",
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/dextune/status/2120859152373125192"
+      ],
+      "fetched_at": "2026-12-07T08:47:01.147689+00:00",
+      "path": "entries/other/javierbyte-morphin.md",
+      "summary": "スプライトからアニメーションCSSトランジションを作成し、サイトに貼り付けられるコードを用意する。"
     },
     {
       "name": "Godot RPG Creator",
