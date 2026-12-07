@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2662 件 — リポジトリ 1969, リンク集 148, 記事 476, モデル 55, プロンプト 14 / ⚑ 要確認 2259 件
+収録 2665 件 — リポジトリ 1970, リンク集 148, 記事 478, モデル 55, プロンプト 14 / ⚑ 要確認 2262 件
 
-## リポジトリ（1969）
+## リポジトリ（1970）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（583）
+### その他（584）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -264,6 +264,7 @@
 | [Planck.js](entries/other/piqnt-planck.js.md) ⚑ | 5,326 | 262 | 月次 | 2 | 2026-11-14 | 2026-11-30 | 2026-12-07 | MIT |
 | [Atoll](entries/other/ebullioscopic-atoll.md) ⚑ | 5,291 | 389 | 毎日 | 33 | 2026-11-17 | 2026-11-17 | 2026-12-07 | GPL-3.0 |
 | [PKHeX](entries/other/kwsch-pkhex.md) ⚑ | 5,284 | 980 | 毎日 | 26 | 2026-11-16 | 2026-11-19 | 2026-12-07 | unknown |
+| [RUN · 润](entries/other/bryceyuuu-run.md) ⚑ | 5,239 | 366 | 週次 | 7 | 2026-12-04 | 2026-12-07 | 2026-12-07 | CC-BY-SA-4.0 |
 | [Bumblebee](entries/other/perplexityai-bumblebee.md) ⚑ | 5,148 | 464 | 月次 | 0 | 2026-11-10 | 2026-11-12 | 2026-12-07 | Apache-2.0 |
 | [F3D](entries/other/f3d-app-f3d.md) ⚑ | 5,136 | 496 | 毎日 | 68 | 2026-12-04 | 2026-12-04 | 2026-12-07 | BSD-3-Clause |
 | [Arduino CLI](entries/other/arduino-arduino-cli.md) ⚑ | 5,105 | 508 | 週次 | 8 | 2026-11-27 | 2026-11-29 | 2026-12-07 | GPL-3.0 |
@@ -2609,9 +2610,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（476）
+## 記事（478）
 
-### 記事（401）
+### 記事（403）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2628,6 +2629,7 @@
 - **[AI is dramatically accelerating AI research right now](articles/2026-11-06-author-ai-is-dramatically-accelerating-ai-research-right-now.md)** ⚑
 - **[AI text-to-speech programs could one day unlearn](articles/2025-07-15-author-ai-text-to-speech-programs-could-one-day-unlearn.md)**
 - **[AI text-to-speech programs could “unlearn” how to imitate certain people](articles/2025-07-15-author-ai-text-to-speech-programs-could-unlearn-how-to-imitate-certain-people.md)** ⚑
+- **[AIが“ダチ”になった。Meta「Muse」と過ごした2週間](articles/2026-11-12-author-ai-meta-muse-2.md)** ⚑
 - **[AIで仕事がなくなると抵抗する前に——AI導入の提案に行くたびに感じる「人間が社会の足をひっぱっている」という話](articles/2026-11-17-author-ai-ai.md)** ⚑
 - **[AIで業務自動化するには「AIシステム基盤」が要る](articles/2026-11-28-author-ai-ai-2d369de5b86823e7.md)**
 - **[AIで業務自動化するには「AIシステム基盤」が要る](articles/2026-11-28-author-ai-ai.md)** ⚑
@@ -2912,6 +2914,7 @@
 - **[Using ChatGPT at work? Your boss may trust you less, new study finds](articles/2026-11-04-author-using-chatgpt-at-work-your-boss-may-trust-you-less-new-study-finds.md)** ⚑
 - **[VFX DESK: ReelNode Recast — 演者差し替え・合成とカメラのBlender再構成](articles/2026-11-04-author-vfx-desk-reelnode-recast-blender.md)**
 - **[VINO: Revisiting 3D Representation Learning with Volume Transformers](articles/2026-11-04-author-vino-revisiting-3d-representation-learning-with-volume-transformers.md)**
+- **[Vercel AI GatewayでFish Audio S3 Pro／Transcribe 2 Proを試す](articles/2026-12-02-author-vercel-ai-gateway-fish-audio-s3-pro-transcribe-2-pro.md)** ⚑
 - **[Vercel AI GatewayでTinsel Alphaをstealth previewとして利用する手順](articles/2026-12-04-author-vercel-ai-gateway-tinsel-alpha-stealth-preview.md)** ⚑
 - **[Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation](articles/2026-09-10-author-vidu-s2-real-time-interactive-editable-and-spatial-video-generation.md)** ⚑
 - **[We Benchmarked Coding Agent Harnesses. Thinking Harder Beat All of Them.](articles/2026-11-11-author-we-benchmarked-coding-agent-harnesses.-thinking-harder-beat-all-of-them.md)** ⚑
@@ -3494,6 +3497,7 @@
 - [AEGEAN — Three.jsで描く海辺の3D体験](articles/2026-09-30-chetan-ankola-aegean-three.js-3d.md) — unverified / 制作に使ったモデルの正式名称と操作性は未確認。
 - [AI is dramatically accelerating AI research right now](articles/2026-11-06-author-ai-is-dramatically-accelerating-ai-research-right-now.md) — unverified / 「1年以内に極端な超知能に至る」という見通しは、著者による加速が滑らかに複利で続く場合の素朴な外挿で、METRが実証した予測ではない。METRはAECIの加速推定に幅があり、重要な根拠の多くが非公開で、広範な能力への当てはまりやボトルネック評価にも不確実性があると述べている。
 - [AI text-to-speech programs could “unlearn” how to imitate certain people](articles/2025-07-15-author-ai-text-to-speech-programs-could-unlearn-how-to-imitate-certain-people.md) — unverified / 効果の記述は研究チームの論文・デモに基づくもので、独立した再現確認ではない。評価は研究で使用したモデル・データセットの条件に限られる。
+- [AIが“ダチ”になった。Meta「Muse」と過ごした2週間](articles/2026-11-12-author-ai-meta-muse-2.md) — unverified / 記事に記された利用手順・機能・効果は筆者の利用報告であり、独立した動作確認や再現性の検証は未実施。利用条件や機能の現状も別途確認していない。
 - [AIで仕事がなくなると抵抗する前に——AI導入の提案に行くたびに感じる「人間が社会の足をひっぱっている」という話](articles/2026-11-17-author-ai-ai.md) — unverified / AI導入の障壁や効果、筆者の会社での作業量に関する記述は筆者の経験・見解として述べられており、記事内で独立した調査や実測条件は示されていない。
 - [AIで業務自動化するには「AIシステム基盤」が要る](articles/2026-11-28-author-ai-ai.md) — unverified / 約40システムを120時間で開発した実績や、自社業務をAIと運用しているという記述は記事著者の報告であり、独立した検証は確認していない。
 - [AIを使ったSEOと動画サイトの収益報告](articles/2026-10-23-jarvis11x-ai-seo.md) — unverified / 収益は自己申告。決済原票、施策の詳細と因果関係は未確認。
@@ -3726,6 +3730,7 @@
 - [UnrealIRCd 6.2.7.1 released & hot-patch to fix 9 security issues, including one CRITICAL (CVE-2026-114713)](articles/2026-11-07-author-unrealircd-6.2.7.1-released-hot-patch-to-fix-9-security-issues-including-one-cri-2b2a5fd876.md) — unverified / 脆弱性の影響や悪用状況、修正内容は投稿者の告知に基づく。独立した検証結果ではない。
 - [Unslothで独自のDecision Modelを学習するガイド](articles/2026-10-07-author-unsloth-decision-model.md) — unverified / 精度・VRAM・学習時間はUnslothが示すベンチマーク値で、独立した再現結果は確認していない。
 - [Using ChatGPT at work? Your boss may trust you less, new study finds](articles/2026-11-04-author-using-chatgpt-at-work-your-boss-may-trust-you-less-new-study-finds.md) — unverified / 68%対24%は特定の実験で上司役の参加者が従業員を信頼した割合で、職場全般での発生率や実際の昇進結果を示すものではありません。記事の研究紹介は、出版社掲載の論文要旨と大学の研究記録の範囲で確認しました。
+- [Vercel AI GatewayでFish Audio S3 Pro／Transcribe 2 Proを試す](articles/2026-12-02-author-vercel-ai-gateway-fish-audio-s3-pro-transcribe-2-pro.md) — unverified / 無料提供は告知上2026年12月31日まで。Playgroundの操作にはVercelへのサインインが必要か、アカウント/APIキー/カードが必要か、無料枠の上限・適用条件は告知に記載がなく不明。公式モデルページは利用がチームにAPI料金で請求される場合があることと、未課金ユーザーには30日ごとに5ドル分のクレジットがあることを表示しており、告知の期限付き無料提供との適用関係は確認できない。投稿者が述べた速度評価・一括制作向けとの評価は独立検証されていない。
 - [Vercel AI GatewayでTinsel Alphaをstealth previewとして利用する手順](articles/2026-12-04-author-vercel-ai-gateway-tinsel-alpha-stealth-preview.md) — unverified / 無料提供はstealth期間中とされるが、その期間や利用上限、APIキー取得に必要なアカウント・カード条件は記事で確認できない。記事の手順による実用性や再現性は未確認。
 - [Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation](articles/2026-09-10-author-vidu-s2-real-time-interactive-editable-and-spatial-video-generation.md) — unverified / 投稿文のOpenSplineやローカルでのサム・アルトマンのアバター事例は、この論文ページでは裏付けられないため、本記事の内容に含めない。論文の実験結果は独立に再現確認していない。
 - [We Benchmarked Coding Agent Harnesses. Thinking Harder Beat All of Them.](articles/2026-11-11-author-we-benchmarked-coding-agent-harnesses.-thinking-harder-beat-all-of-them.md) — unverified / 比較結果はSurge AIによる報告で、Opus 5.5・記事記載の設定・sudo L7のタスク分布に基づく。異なるモデル、作業、予算条件でも同じ効果が得られるかは未確認。
@@ -4748,6 +4753,7 @@
 - [Planck.js](entries/other/piqnt-planck.js.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Atoll](entries/other/ebullioscopic-atoll.md) — unverified / 一次資料で未確認: 依存関係。
 - [PKHeX](entries/other/kwsch-pkhex.md) — unverified / READMEは、暗号化されていないセーブデータを入力として想定すると説明している。実際の対応範囲はゲーム世代やファイル形式に依存する。 GitHub APIでライセンスを確認できていません。
+- [RUN · 润](entries/other/bryceyuuu-run.md) — unverified / 各国の制度、費用、申請条件などの記載は独立に照合していない。最新の条件は各国の公式情報で確認すること。READMEが挙げる情報源380件の内容も個別には確認していない。
 - [Bumblebee](entries/other/perplexityai-bumblebee.md) — unverified / 一次資料で未確認: 技術背景・有効性・実行条件。
 - [F3D](entries/other/f3d-app-f3d.md) — unverified / READMEには対応する自然言語の記載がなく、日本語対応は不明。
 - [Arduino CLI](entries/other/arduino-arduino-cli.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。

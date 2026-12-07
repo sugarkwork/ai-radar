@@ -1,5 +1,5 @@
 {
-  "count": 2662,
+  "count": 2665,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13816,6 +13816,24 @@
       "path": "articles/2025-07-15-author-ai-text-to-speech-programs-could-unlearn-how-to-imitate-certain-people.md"
     },
     {
+      "name": "AIが“ダチ”になった。Meta「Muse」と過ごした2週間",
+      "genre": "article",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2155692.html",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記された利用手順・機能・効果は筆者の利用報告であり、独立した動作確認や再現性の検証は未実施。利用条件や機能の現状も別途確認していない。",
+      "type": "article",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/pc_watch/status/2120864210486014308"
+      ],
+      "fetched_at": "2026-12-07T13:30:33.771916+00:00",
+      "path": "articles/2026-11-12-author-ai-meta-muse-2.md"
+    },
+    {
       "name": "AIで仕事がなくなると抵抗する前に——AI導入の提案に行くたびに感じる「人間が社会の足をひっぱっている」という話",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-17-ai-shigoto-nakunaru-ningen-ashi-wo-hipparu.html",
@@ -18892,6 +18910,24 @@
       ],
       "fetched_at": "2026-11-14T21:12:35.480816+00:00",
       "path": "articles/2026-11-04-author-vino-revisiting-3d-representation-learning-with-volume-transformers.md"
+    },
+    {
+      "name": "Vercel AI GatewayでFish Audio S3 Pro／Transcribe 2 Proを試す",
+      "genre": "article",
+      "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+      "published": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料提供は告知上2026年12月31日まで。Playgroundの操作にはVercelへのサインインが必要か、アカウント/APIキー/カードが必要か、無料枠の上限・適用条件は告知に記載がなく不明。公式モデルページは利用がチームにAPI料金で請求される場合があることと、未課金ユーザーには30日ごとに5ドル分のクレジットがあることを表示しており、告知の期限付き無料提供との適用関係は確認できない。投稿者が述べた速度評価・一括制作向けとの評価は独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/soxiumeter82143/status/2129893703472808101"
+      ],
+      "fetched_at": "2026-12-07T13:28:49.197654+00:00",
+      "path": "articles/2026-12-02-author-vercel-ai-gateway-fish-audio-s3-pro-transcribe-2-pro.md"
     },
     {
       "name": "Vercel AI GatewayでTinsel Alphaをstealth previewとして利用する手順",
@@ -53864,6 +53900,37 @@
       "fetched_at": "2026-11-19T18:09:53.623961+00:00",
       "path": "entries/other/kwsch-pkhex.md",
       "summary": "ポケモン本編シリーズのセーブエディター。READMEによると、セーブデータや個体ファイル、ふしぎなおくりものファイルなどを扱い、表示したデータを編集して保存できる。世代間転送時の形式変換、Pokémon ShowdownのセットやQRコードのインポート／エクスポートにも対応する。"
+    },
+    {
+      "name": "RUN · 润",
+      "genre": "other",
+      "url": "https://github.com/BryceYuuu/RUN",
+      "repo": "BryceYuuu/RUN",
+      "license": "CC-BY-SA-4.0",
+      "stars": 5239,
+      "language": "Python",
+      "created": "2026-10-29",
+      "updated": "2026-12-04",
+      "forks": 366,
+      "open_issues": 7,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 386,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各国の制度、費用、申請条件などの記載は独立に照合していない。最新の条件は各国の公式情報で確認すること。READMEが挙げる情報源380件の内容も個別には確認していない。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120865193097830430"
+      ],
+      "fetched_at": "2026-12-07T13:34:11.162202+00:00",
+      "path": "entries/other/bryceyuuu-run.md",
+      "summary": "READMEでは、欧州36か国を含む地域別の移住情報、移住ルートの比較、ルート選択ガイド、書類準備ガイドを案内している。デジタルノマド、技術職、留学後の就労、起業・自営業、受動所得、投資などの経路を扱うとしている。"
     },
     {
       "name": "Bumblebee",
