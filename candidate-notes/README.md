@@ -12,6 +12,9 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tuturetom の投稿](https://x.com/tuturetom/status/2129898389055922396)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2120906411974795703)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2120898771953598697)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 公開に必須の根拠がそろっていません。
@@ -24,10 +27,15 @@
   - 提案された種別と配布先を確認できませんでした。
 - [X: theparuchh の投稿](https://x.com/theparuchh/status/2129607548315779077)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2120902689601294738)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2120898016437825867)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2120894379099656267)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2129819444457128310)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF>。
 - [X: ozcancelik の投稿](https://x.com/ozcancelik/status/2129578936707289509)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/PramaLLC/BEN3>。
 - [X: motion_so の投稿](https://x.com/motion_so/status/2129860470224175303)
@@ -39,6 +47,8 @@
 - [X: kei31 の投稿](https://x.com/kei31/status/2129923709637190092)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: itsawful911 の投稿](https://x.com/itsawful911/status/2129826929595535815)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized>。
 - [X: heppoco の投稿](https://x.com/heppoco/status/2120883228986974487)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: dyfwsammy の投稿](https://x.com/dyfwsammy/status/2129926357119320204)
@@ -49,6 +59,8 @@
 - [X: dextune の投稿](https://x.com/dextune/status/2120879290866901019)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: crazyMLguy の投稿](https://x.com/crazyMLguy/status/2129824913162912149)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB>。
 - [X: cookie_sns の投稿](https://x.com/cookie_sns/status/2120105317581377687)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120895140537507860)
@@ -73,6 +85,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: Ryrenz の投稿](https://x.com/Ryrenz/status/2120881552196333686)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/storytold/wordcraft>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120905710112547297)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/TauricResearch/TradingAgents>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120891946986025397)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120883060136968641)
@@ -82,6 +96,8 @@
 - [X: Rivonn の投稿](https://x.com/Rivonn/status/2129812330980819157)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2120906897326735490)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120899959994409344)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120888977037418812)
