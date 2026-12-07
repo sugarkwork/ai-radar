@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2688 件 — リポジトリ 1988, リンク集 148, 記事 483, モデル 55, プロンプト 14 / ⚑ 要確認 2284 件
+収録 2691 件 — リポジトリ 1991, リンク集 148, 記事 483, モデル 55, プロンプト 14 / ⚑ 要確認 2287 件
 
-## リポジトリ（1988）
+## リポジトリ（1991）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（590）
+### その他（592）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -59,6 +59,7 @@
 | [cobalt](entries/other/imputnet-cobalt.md) ⚑ | 46,984 | 4,214 | 停滞 | 0 | 2026-04-06 | 2026-11-23 | 2026-12-07 | AGPL-3.0 |
 | [Leaflet](entries/other/leaflet-leaflet.md) ⚑ | 46,003 | 6,332 | 毎日 | 100+ | 2026-11-25 | 2026-11-27 | 2026-12-07 | BSD-2-Clause |
 | [LosslessCut](entries/other/mifi-lossless-cut.md) ⚑ | 45,884 | 2,317 | 毎日 | 100+ | 2026-11-09 | 2026-11-10 | 2026-12-07 | GPL-2.0 |
+| [Puter](entries/other/heyputer-puter.md) ⚑ | 44,330 | 4,173 | 毎日 | 100+ | 2026-12-07 | 2026-12-07 | 2026-12-07 | AGPL-3.0 |
 | [DuckDB](entries/other/duckdb-duckdb.md) | 43,113 | 4,212 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-07 | MIT |
 | [daisyUI 5](entries/other/saadeghi-daisyui.md) ⚑ | 42,964 | 1,727 | 週次 | 16 | 2026-11-20 | 2026-11-24 | 2026-12-07 | MIT |
 | [Postiz](entries/other/gitroomhq-postiz-app.md) ⚑ | 41,750 | 7,973 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-07 | AGPL-3.0 |
@@ -570,6 +571,7 @@
 | [jevframe](entries/other/ktaletsk-jevframe.md) ⚑ | 21 | 3 | 月次 | 0 | 2026-09-24 | 2026-11-10 | 2026-12-07 | MIT |
 | [SoPDF](entries/other/somarkai-sopdf.md) ⚑ | 20 | 3 | 停滞 | 0 | 2026-04-14 | 2026-11-19 | 2026-12-07 | unknown |
 | [Metrix.Bar Dashboards](entries/other/baranwang-metrix-bar.md) ⚑ | 19 | 0 | 週次 | 7 | 2026-11-13 | 2026-11-26 | 2026-12-07 | unknown |
+| [ProMatte](entries/other/scornik-promatte.md) ⚑ | 18 | 6 | 週次 | 7 | 2026-11-28 | 2026-12-07 | 2026-12-07 | GPL-2.0 |
 | [kototok（AsymScript-BPE）](entries/other/sahenjp-kototok.md) ⚑ | 18 | 1 | 毎日 | 54 | 2026-11-29 | 2026-12-06 | 2026-12-07 | Apache-2.0 |
 | [FossFLOW](entries/other/grujowmi-fossflow.md) ⚑ | 15 | 3 | 停滞 | 0 | 2026-05-22 | 2026-11-16 | 2026-12-07 | MIT |
 | [PlayBridge](entries/other/ramalhoboss-playbridge.md) ⚑ | 15 | 1 | 週次 | 17 | 2026-11-06 | 2026-11-11 | 2026-12-07 | GPL-3.0 |
@@ -1329,7 +1331,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-07 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-07 | unknown |
 
-### 3D・モーション（162）
+### 3D・モーション（163）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1424,6 +1426,7 @@
 | [HairDeck（1枚の画像からアニメ調ヘアカードと揺れボーンを作る）](entries/3d-motion/hyz317-hairdeck.md) | 1,216 | 96 | 週次 | 11 | 2026-11-13 | 2026-11-23 | 2026-12-07 | Apache-2.0 |
 | [Idol (image-to-3D Gaussian splat SDK)](entries/3d-motion/speridlabs-idol-sdk.md) | 1,200 | 119 | 週次 | 5 | 2026-11-09 | 2026-11-23 | 2026-12-07 | Apache-2.0 |
 | [barehands](entries/3d-motion/jaredrhod-barehands.md) ⚑ | 1,137 | 262 | 停滞 | 0 | 2026-08-30 | 2026-11-28 | 2026-12-07 | AGPL-3.0 |
+| [BlendArMocap](entries/3d-motion/cgtinker-blendarmocap.md) ⚑ | 1,105 | 149 | 停滞 | 0 | 2025-12-01 | 2026-12-07 | 2026-12-07 | GPL-3.0 |
 | [Scenario for Blender](entries/3d-motion/scenario-labs-blender-plugin.md) ⚑ | 1,072 | 116 | 毎日 | 36 | 2026-11-20 | 2026-11-23 | 2026-12-07 | GPL-3.0 |
 | [QuadriFlow](entries/3d-motion/hjwdzh-quadriflow.md) ⚑ | 900 | 108 | 停滞 | 0 | 2019-12-07 | 2026-12-06 | 2026-12-07 | unknown |
 | [3D Gen Studio](entries/3d-motion/visualbruno-3dgenstudio.md) ⚑ | 817 | 113 | 毎日 | 32 | 2026-11-23 | 2026-11-24 | 2026-12-07 | unknown |
@@ -3240,6 +3243,7 @@
 - [Forma](entries/3d-motion/wrong-nebula-forma.md) — unverified / 速度・品質・トークン削減などのベンチマーク値はREADMEの記載で、測定資料や結果の独立確認はできていません。STEP出力は解析曲面を含まず、平面ポリゴン面のソリッドと説明されています。
 - [SMPLer-X](entries/3d-motion/motrixlab-smpler-x.md) — unverified / READMEにライセンスの記載が確認できず、利用・再配布条件は不明です。表中のMPEとFPSはREADME記載の値で、独立に検証した結果ではありません。 GitHub APIでライセンスを確認できていません。
 - [barehands](entries/3d-motion/jaredrhod-barehands.md) — unverified / 一次資料で未確認: 実行条件。
+- [BlendArMocap](entries/3d-motion/cgtinker-blendarmocap.md) — unverified / 公式READMEは積極的な保守が終了したと記載しています。MediaPipe検出にはアドオン設定から昇格権限でインストールする外部依存関係が必要です。投稿にある52種類の顔の動き、音声同期、手作業のキーフレーム削減については、このREADMEでは確認できません。
 - [Scenario for Blender](entries/3d-motion/scenario-labs-blender-plugin.md) — unverified / インストール、MCP接続、生成品質、処理時間、実消費CUは未実測。発見投稿の羊牧場デモにおける本拡張の寄与と所要時間、生成物の利用条件は未確認。
 - [QuadriFlow](entries/3d-motion/hjwdzh-quadriflow.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [3D Gen Studio](entries/3d-motion/visualbruno-3dgenstudio.md) — unverified / ライセンスはGitHub API上でunknown。READMEから対応する自然言語は確認できません。 GitHub APIでライセンスを確認できていません。
@@ -4603,6 +4607,7 @@
 - [cobalt](entries/other/imputnet-cobalt.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Leaflet](entries/other/leaflet-leaflet.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [LosslessCut](entries/other/mifi-lossless-cut.md) — unverified / 実ファイルでの処理速度、カット位置、CLIとHTTP APIの動作は未実測。公開リリースページで最新タグは確認したが、公開日時の年とタイムゾーンは未確認。
+- [Puter](entries/other/heyputer-puter.md) — unverified / README記載の機能と手順を掲載。実環境での起動・動作および再現性は未確認（unverified）。
 - [daisyUI 5](entries/other/saadeghi-daisyui.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Postiz](entries/other/gitroomhq-postiz-app.md) — unverified / README記載のAGPL-3.0以外の利用条件や、セルフホストに必要な具体的な設定・環境条件は確認していない。
 - [Vuetify](entries/other/vuetifyjs-vuetify.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -5068,6 +5073,7 @@
 - [jevframe](entries/other/ktaletsk-jevframe.md) — unverified / READMEと公開パッケージ情報を確認した。実行による精度、処理速度、費用削減の検証は行っていない。TypeSafe APIの現行単価とデータ保持条件、およびGitHubの最新リリースは未確認。
 - [SoPDF](entries/other/somarkai-sopdf.md) — unverified / README記載の性能値と精度比較は配布者による報告で、独立した実測ではない。GitHub APIでライセンスはunknownと確認した一方、READMEはApache 2.0と記載しているため、ライセンスファイルの内容は未確認。 GitHub APIでライセンスを確認できていません。
 - [Metrix.Bar Dashboards](entries/other/baranwang-metrix-bar.md) — unverified / READMEの記載に基づく説明で、各ダッシュボードの実機動作や外部サービス接続は独立確認していない。 GitHub APIでライセンスを確認できていません。
+- [ProMatte](entries/other/scornik-promatte.md) — unverified / READMEにはWindows版の実機検証、Linux/macOS版のテスト結果も記載されているが、ここでは独立検証していない。対象OS・OBS版の要件はパッケージ版に依存する。
 - [kototok（AsymScript-BPE）](entries/other/sahenjp-kototok.md) — unverified / 投稿の「MIT / Apache-2.0」と速度56.2 MB/s・177.3 MB/sは、確認できた情報と一致しない。リポジトリAPIのライセンス表示はApache-2.0で、READMEの速度記載はモデル・条件により約65 MB/s、または15.17 MB/s（比較対象はCustom Global 264,498、3.35 MB/s）である。投稿のライセンスと速度条件は確認できない。ベンチマークや品質値はREADME記載の開発者側の評価であり、独立検証ではない。
 - [FossFLOW](entries/other/grujowmi-fossflow.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [PlayBridge](entries/other/ramalhoboss-playbridge.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。

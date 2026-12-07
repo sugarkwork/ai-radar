@@ -1,5 +1,5 @@
 {
-  "count": 2688,
+  "count": 2691,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -2994,6 +2994,37 @@
       "fetched_at": "2026-11-28T11:28:01.217020+00:00",
       "path": "entries/3d-motion/jaredrhod-barehands.md",
       "summary": "READMEによると、Webカメラで手を追跡し、画面上のノート、画像、3Dモデルをカードとしてジェスチャー操作する。ピンチで開閉・移動、両手で拡大縮小、フリックで投げる、2本指のドラッグで3Dモデルの分解表示を操作する。AIを接続すると、状態表示やカード提示を連携できる。"
+    },
+    {
+      "name": "BlendArMocap",
+      "genre": "3d-motion",
+      "url": "https://github.com/cgtinker/BlendArMocap",
+      "repo": "cgtinker/BlendArMocap",
+      "license": "GPL-3.0",
+      "stars": 1105,
+      "language": "Python",
+      "created": "2021-11-30",
+      "updated": "2025-12-01",
+      "forks": 149,
+      "open_issues": 57,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6333,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEは積極的な保守が終了したと記載しています。MediaPipe検出にはアドオン設定から昇格権限でインストールする外部依存関係が必要です。投稿にある52種類の顔の動き、音声同期、手作業のキーフレーム削減については、このREADMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2120902689601294738"
+      ],
+      "fetched_at": "2026-12-07T21:43:50.711940+00:00",
+      "path": "entries/3d-motion/cgtinker-blendarmocap.md",
+      "summary": "Blender内でMediaPipeの姿勢・手・顔・全身の検出結果を扱い、検出結果から回転データを計算してリグを駆動します。また、FreeMoCapのMediaPipeセッションデータを読み込み、検出結果をリグへ転送できます。公式READMEによると、転送用のプリセットは生成したRigify人型リグに対応しています。"
     },
     {
       "repo": "scenario-labs/blender-plugin",
@@ -47834,6 +47865,37 @@
       "summary": "動画・音声の区間抽出、トラックの取り出し、同一コーデックの素材の結合、MKVからMP4などへのコンテナ変換に対応する。"
     },
     {
+      "name": "Puter",
+      "genre": "other",
+      "url": "https://github.com/HeyPuter/puter",
+      "repo": "HeyPuter/puter",
+      "license": "AGPL-3.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能と手順を掲載。実環境での起動・動作および再現性は未確認（unverified）。",
+      "stars": 44330,
+      "forks": 4173,
+      "open_issues": 35,
+      "size_kb": 76707,
+      "language": "TypeScript",
+      "created": "2024-03-03",
+      "updated": "2026-12-07",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/awe0_io/status/2120906678598271072"
+      ],
+      "fetched_at": "2026-12-07T21:48:38.807148+00:00",
+      "path": "entries/other/heyputer-puter.md",
+      "summary": "公式READMEは、Puterをオープンソースでセルフホスト可能なインターネットコンピューターと説明し、利用者向けにNotepad、Office Suite、AI Builderなどを紹介している。投稿者はファイル管理、アプリのウィンドウ、メモ帳、表計算、アプリストアを備えると述べている。"
+    },
+    {
       "repo": "duckdb/duckdb",
       "name": "DuckDB",
       "genre": "other",
@@ -63760,6 +63822,37 @@
       "fetched_at": "2026-11-26T20:14:23.750922+00:00",
       "path": "entries/other/baranwang-metrix-bar.md",
       "summary": "READMEでは、Komariダッシュボードは複数サーバーの状態、リアルタイム帯域、通信量上限、負荷とpingの履歴を表示すると説明されています。TokensダッシュボードはAIコーディングのトークン使用量と日次支出、アカウント接続、3サイズのデスクトップウィジェット、共有可能な日次明細、複数デバイスからの投稿を掲げて"
+    },
+    {
+      "name": "ProMatte",
+      "genre": "other",
+      "url": "https://github.com/scornik/ProMatte",
+      "repo": "scornik/ProMatte",
+      "license": "GPL-2.0",
+      "stars": 18,
+      "language": "C++",
+      "created": "2026-09-08",
+      "updated": "2026-11-28",
+      "forks": 6,
+      "open_issues": 1,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 116246,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはWindows版の実機検証、Linux/macOS版のテスト結果も記載されているが、ここでは独立検証していない。対象OS・OBS版の要件はパッケージ版に依存する。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/awe0_io/status/2120903059337576752"
+      ],
+      "fetched_at": "2026-12-07T21:46:01.841996+00:00",
+      "path": "entries/other/scornik-promatte.md",
+      "summary": "公式READMEでは、OBS Studio向けのリアルタイムAI背景除去フィルターとして説明されている。カメラ映像の背景を透明化、ぼかし、色・画像・動画・別のOBSソースへの置換、または減光できる。READMEの説明では処理はローカルで行われ、GPUアクセラレーションとCPUフォールバックに対応する。"
     },
     {
       "name": "kototok（AsymScript-BPE）",
