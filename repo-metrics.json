@@ -2539,14 +2539,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T03:38:31Z",
-      "forks": 11981,
+      "fetched_at": "2026-12-07T04:08:07Z",
+      "forks": 11988,
       "last_release": "v20230903",
       "last_release_at": "2023-09-03",
-      "open_issues": 173,
-      "size_kb": 1542,
-      "stars": 80676,
-      "updated": "2026-12-05"
+      "open_issues": 174,
+      "size_kb": 1622,
+      "stars": 80693,
+      "updated": "2026-12-06"
     },
     "aws/aws-emulator": {
       "archived": false,
@@ -2565,9 +2565,9 @@
     "ayanoby/hexanima": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 66,
+      "commits_30d": 63,
       "commits_90d": 69,
-      "fetched_at": "2026-12-06T03:38:34Z",
+      "fetched_at": "2026-12-07T04:08:10Z",
       "forks": 8,
       "last_release": "v1.8.3",
       "last_release_at": "2026-11-18",
@@ -2791,14 +2791,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T03:38:37Z",
+      "fetched_at": "2026-12-07T04:08:15Z",
       "forks": 58,
       "last_release": "v3.10.1-mac",
       "last_release_at": "2026-12-03",
-      "open_issues": 9,
-      "size_kb": 130429,
-      "stars": 609,
-      "updated": "2026-12-04"
+      "open_issues": 6,
+      "size_kb": 131253,
+      "stars": 610,
+      "updated": "2026-12-06"
     },
     "benjitaylor/skills": {
       "archived": false,
@@ -2945,13 +2945,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T03:38:40Z",
+      "fetched_at": "2026-12-07T04:08:19Z",
       "forks": 156,
       "last_release": "v0.105.1",
       "last_release_at": "2026-11-20",
       "open_issues": 6,
       "size_kb": 13481,
-      "stars": 743,
+      "stars": 747,
       "updated": "2026-12-03"
     },
     "bkingfilm/lapian-notes": {
@@ -3085,13 +3085,13 @@
       "commit_cadence": "daily",
       "commits_30d": 29,
       "commits_90d": 43,
-      "fetched_at": "2026-12-06T03:38:43Z",
+      "fetched_at": "2026-12-07T04:08:25Z",
       "forks": 3079,
       "last_release": "v0.1.48.1796459290",
       "last_release_at": "2026-12-05",
-      "open_issues": 472,
+      "open_issues": 471,
       "size_kb": 104781,
-      "stars": 28916,
+      "stars": 28925,
       "updated": "2026-12-05"
     },
     "blue-b/whispersubtranslate": {
@@ -10248,6 +10248,20 @@
       "stars": 47551,
       "updated": "2026-12-01"
     },
+    "ifm-ai/pan2": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "fetched_at": "2026-12-07T04:08:35Z",
+      "forks": 15,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 1,
+      "size_kb": 25474,
+      "stars": 131,
+      "updated": "2026-11-05"
+    },
     "imageoptim/gifski": {
       "archived": false,
       "commit_cadence": "stale",
@@ -10415,6 +10429,20 @@
       "size_kb": 4425,
       "stars": 1895,
       "updated": "2026-11-25"
+    },
+    "instruktlabs/kiln": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 97,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-07T04:08:37Z",
+      "forks": 48,
+      "last_release": "v1.10.1",
+      "last_release_at": "2026-11-29",
+      "open_issues": 7,
+      "size_kb": 190987,
+      "stars": 364,
+      "updated": "2026-12-01"
     },
     "iofficeai/officecli": {
       "archived": false,
@@ -15405,14 +15433,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-06T03:38:54Z",
-      "forks": 37171,
+      "fetched_at": "2026-12-07T04:08:31Z",
+      "forks": 37180,
       "last_release": "r187",
       "last_release_at": "2026-10-30",
-      "open_issues": 408,
-      "size_kb": 1709873,
-      "stars": 120415,
-      "updated": "2026-12-05"
+      "open_issues": 414,
+      "size_kb": 1712593,
+      "stars": 120528,
+      "updated": "2026-12-06"
     },
     "mrexodia/ida-pro-mcp": {
       "archived": false,
@@ -16365,6 +16393,20 @@
       "size_kb": 145718,
       "stars": 966,
       "updated": "2026-12-06"
+    },
+    "nullmoth/daisy": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-07T04:08:44Z",
+      "forks": 50,
+      "last_release": "v1.2",
+      "last_release_at": "2026-12-03",
+      "open_issues": 42,
+      "size_kb": 5023,
+      "stars": 943,
+      "updated": "2026-12-03"
     },
     "numpy/numpy": {
       "archived": false,
@@ -17849,6 +17891,34 @@
       "size_kb": 1152,
       "stars": 106,
       "updated": "2026-12-04"
+    },
+    "oxylabs/web-api-skills": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 34,
+      "commits_90d": 47,
+      "fetched_at": "2026-12-07T04:08:47Z",
+      "forks": 2,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 1,
+      "size_kb": 992,
+      "stars": 17,
+      "updated": "2026-12-04"
+    },
+    "p-e-w/heretic": {
+      "archived": true,
+      "commit_cadence": "weekly",
+      "commits_30d": 8,
+      "commits_90d": 43,
+      "fetched_at": "2026-12-07T04:08:51Z",
+      "forks": 8979,
+      "last_release": "v2.1.0",
+      "last_release_at": "2026-11-08",
+      "open_issues": 72,
+      "size_kb": 1651,
+      "stars": 46089,
+      "updated": "2026-11-28"
     }
   },
   "version": 1
