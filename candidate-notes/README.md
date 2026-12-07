@@ -93,6 +93,8 @@
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2129452828515246373)
   - 提案された種別と配布先を確認できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2120852860866822232)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: raspy135 の投稿](https://x.com/raspy135/status/2129447779777015836)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2129669959508779424)
@@ -108,12 +110,18 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2120041747539714441)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: kenonews の投稿](https://x.com/kenonews/status/2129367743317069850)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: ichardrv の投稿](https://x.com/ichardrv/status/2120832786076774792)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: gethrbr の投稿](https://x.com/gethrbr/status/2129497402470191188)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: genel_ai の投稿](https://x.com/genel_ai/status/2120033713123680594)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: fukusara_ai の投稿](https://x.com/fukusara_ai/status/2120080902659461608)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: eternityspring の投稿](https://x.com/eternityspring/status/2129544355312709885)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
 - [X: dextune の投稿](https://x.com/dextune/status/2120848905508356228)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2120844054283903300)
@@ -181,6 +189,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ScarletKc の投稿](https://x.com/ScarletKc/status/2129255807204352433)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120852862192238594)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120845311245721754)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120837761607340202)
