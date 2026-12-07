@@ -1,5 +1,5 @@
 {
-  "count": 2651,
+  "count": 2652,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -22213,6 +22213,37 @@
       "fetched_at": "2026-11-28T23:36:17.549013+00:00",
       "path": "entries/coding-agent/continuedev-continue.md",
       "summary": "READMEでは、ContinueをCLI、VS Code拡張機能、JetBrainsプラグインとして利用できるコーディングエージェントと説明しています。VS Code Marketplace、OpenVSX、npm、GitHub Releasesへの配布リンクと、各コンポーネントのソースディレクトリへのリンクがありま"
+    },
+    {
+      "name": "CloakBrowser",
+      "genre": "coding-agent",
+      "url": "https://github.com/CloakHQ/CloakBrowser",
+      "repo": "CloakHQ/CloakBrowser",
+      "license": "MIT",
+      "stars": 35591,
+      "language": "Python",
+      "created": "2026-02-22",
+      "updated": "2026-12-05",
+      "forks": 3049,
+      "open_issues": 178,
+      "commits_30d": 32,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8087,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "検出サイトを通過するという効果はREADMEおよび投稿者の主張で、独立検証は未確認。起動ごとにライセンスキーが必要で、無料キーの取得にはメールが必要とREADMEに記載。 .NETクライアントはコミュニティ保守とされており、公式ラッパーと同等の保守状況は確認できない。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/QQTeng/status/2129535779798204856"
+      ],
+      "fetched_at": "2026-12-07T09:34:04.803785+00:00",
+      "path": "entries/coding-agent/cloakhq-cloakbrowser.md",
+      "summary": "公式READMEによると、ChromiumのC++ソースに指紋関連のパッチを適用し、PythonおよびJavaScriptからPlaywright互換のAPIで起動できます。Puppeteer向けの読み込み方法も記載されています。マウス・キーボード・スクロールの操作を人間らしくするhumanize=True、プロキシ、"
     },
     {
       "repo": "vercel-labs/agent-skills",
