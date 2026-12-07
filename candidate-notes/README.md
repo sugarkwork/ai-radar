@@ -24,6 +24,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2120859404450832437)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2120873783963836769)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2120863069220020232)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -177,6 +179,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: eternityspring の投稿](https://x.com/eternityspring/status/2129544355312709885)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
+- [X: e_opore の投稿](https://x.com/e_opore/status/2129893288932974678)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: dextune の投稿](https://x.com/dextune/status/2120871739278393655)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2120864197349163319)
@@ -286,6 +290,8 @@
 - [X: RingoDontpanic の投稿](https://x.com/RingoDontpanic/status/2120821145335447881)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2120876696286937499)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2120836999984583113)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RajeevSinghUK の投稿](https://x.com/RajeevSinghUK/status/2129852159546339653)
