@@ -23,8 +23,12 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: cookie_sns の投稿](https://x.com/cookie_sns/status/2120105317581377687)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: bbkirstry の投稿](https://x.com/bbkirstry/status/2120893769713336802)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2120888336680431789)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/jd-opensource/JoyAI-Video-Edit>。
+- [X: akshay_pachaar の投稿](https://x.com/akshay_pachaar/status/2129935558189498429)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Yarad_ai の投稿](https://x.com/Yarad_ai/status/2129590547727720482)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Y0urDumble の投稿](https://x.com/Y0urDumble/status/2120882634196652385)
@@ -39,6 +43,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: Ryrenz の投稿](https://x.com/Ryrenz/status/2120881552196333686)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/storytold/wordcraft>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120891946986025397)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120883060136968641)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120878621229506638)
