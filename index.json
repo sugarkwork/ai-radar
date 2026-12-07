@@ -1,5 +1,5 @@
 {
-  "count": 2625,
+  "count": 2628,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3033,6 +3033,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/dominikscholz-open-bot-avatar.md",
       "summary": "エージェント用アバターのJSON仕様とレンダラーを提供する。定義はSVGパスと目の位置で構成され、validateAvatarで定義を検証できる。renderAvatarSvgで静止SVGを生成し、mountAvatarでブラウザー要素に表示できる。色、表情、視線、奥行き、動きの設定に対応する。README記載。"
+    },
+    {
+      "name": "Nova3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/RareSense/Nova3D",
+      "repo": "RareSense/Nova3D",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEの末尾が途中で切れており、インストール手順、依存関係、実行条件は確認できません。機能やシミュレーション例の独立した動作確認はありません。",
+      "stars": 775,
+      "forks": 71,
+      "open_issues": 3,
+      "size_kb": 249994,
+      "language": "Python",
+      "created": "2026-05-06",
+      "updated": "2026-10-23",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 24,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/dextune/status/2120844053604417738"
+      ],
+      "fetched_at": "2026-12-07T01:39:58.421716+00:00",
+      "path": "entries/3d-motion/raresense-nova3d.md",
+      "summary": "作者のREADMEによると、3Dアセットや環境を検査・編集・再構築可能なプログラムとして表現し、寸法、形状、材質、物理特性、動きをパラメータで制御できます。変更するパラメータと固定するパラメータを指定したバリエーション作成、構成要素の再利用、幾何形状や動きの検査、CAD・3Dアプリ・ロボットシミュレータ向けの出力を説明"
     },
     {
       "repo": "islandmed/SculptForge",
@@ -29433,6 +29464,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/jev-engineering-cookbook.md",
       "summary": "Jev の System One に状態と型付き質問を渡し、Choice（選択）、Noul（命題判定）、Score（ルーブリック評価）、Box（画像内の対象位置）などの構造化回答を得るノートブック教材。README では50/100レシピが公開済みと説明されています。"
+    },
+    {
+      "name": "MOKI Library for DSH",
+      "genre": "coding-agent",
+      "url": "https://github.com/JKZeng-cell/moki-library-for-dsh",
+      "repo": "JKZeng-cell/moki-library-for-dsh",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではWindows上のDSH Desktop 0.2.2-rc.1でテスト済み、互換範囲は>=0.2.2-rc.1 <0.3.0とされている。他のOSやデスクトップ版は追加確認が必要。投稿にある全形式のプレビュー等の詳細はREADME本文だけではすべて確認できない。",
+      "stars": 35,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 20767,
+      "language": "JavaScript",
+      "created": "2026-11-11",
+      "updated": "2026-11-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 26,
+      "commits_90d": 26,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2120843589685240283"
+      ],
+      "fetched_at": "2026-12-07T01:39:28.937502+00:00",
+      "path": "entries/coding-agent/jkzeng-cell-moki-library-for-dsh.md",
+      "summary": "公式READMEによると、ローカルファイル・フォルダ・リンクの整理、複数形式のプレビュー、Word・Excel・PowerPointの草稿編集、選択箇所をDSHの会話に渡す機能を提供する。対応形式や一部機能には変換要件・制限がある。"
     },
     {
       "name": "Blockout 2 Real",
@@ -57882,6 +57944,37 @@
       "fetched_at": "2026-11-19T16:15:53.505371+00:00",
       "path": "entries/other/githubvpn007-clashx.md",
       "summary": "READMEでは、ClashXをmacOS上で動作するルールベースのプロキシツールとして紹介しています。対応プロトコルとしてVmess、Shadowsocks、Snell、SOCKS5を挙げ、プロキシモードやノードの切り替え、ノードの遅延テスト、托管リンクによる設定、ルール判定の分析、ログ出力を説明しています。"
+    },
+    {
+      "name": "DAISY",
+      "genre": "other",
+      "url": "https://github.com/nullmoth/daisy",
+      "repo": "nullmoth/daisy",
+      "license": "unknown",
+      "stars": 927,
+      "language": "C",
+      "created": "2026-11-28",
+      "updated": "2026-12-03",
+      "forks": 50,
+      "open_issues": 42,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5023,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "変換後の各種アプリ・プラグインの動作や互換性は独立に検証していない。対応範囲と効果は公式READMEの説明であり、実用性・再現性は未確認。リポジトリのLICENSEはPolyForm Noncommercial 1.0.0とREADMEに記載されている。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/realfxw/status/2129380310307778875"
+      ],
+      "fetched_at": "2026-12-07T01:40:58.556501+00:00",
+      "path": "entries/other/nullmoth-daisy.md",
+      "summary": "公式READMEは、Windowsの64-bitおよび32-bitプログラムと、現行macOSで開けない32-bit Macアプリを、コードを事前に書き換えてMacアプリにすると説明している。Windows側の機能として、64-bitではDirect3D 9/11/12、DirectSound、XAudio2、XInp"
     },
     {
       "name": "Manufacturing WeChat Mini Program Starter",
