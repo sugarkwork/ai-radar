@@ -1,5 +1,5 @@
 {
-  "count": 2634,
+  "count": 2646,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1136,6 +1136,35 @@
       "last_release_at": "",
       "path": "entries/3d-motion/mromidev-claude-animated-shorts.md",
       "summary": "Claude Code 用のスキル一式。55〜70秒の縦型アニメ短編（3D世界の中の2Dキャラクター、インク輪郭、塗り絵のような街、レンズブラー、滑走するカメラ、行進曲と効果音）を、three.js + Remotion でローカルにレンダリングして作る。**AI 動画生成モデルは使わない**。"
+    },
+    {
+      "name": "InstantMesh",
+      "genre": "3d-motion",
+      "url": "https://github.com/TencentARC/InstantMesh",
+      "repo": "TencentARC/InstantMesh",
+      "stars": 4638,
+      "forks": 517,
+      "open_issues": 123,
+      "size_kb": 34356,
+      "language": "Python",
+      "created": "2024-04-10",
+      "updated": "2025-01-03",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/kenonews/status/2129367743317069850"
+      ],
+      "fetched_at": "2026-12-07T06:35:11.124804+00:00",
+      "path": "entries/3d-motion/tencentarc-instantmesh.md",
+      "summary": "公式READMEは、単一画像から3Dメッシュを生成する公式実装と説明している。既定では頂点カラー付きOBJを出力し、--export_texmap を指定するとテクスチャマップ付きメッシュを出力する。READMEはゲーム向けのリギングや、生成物がゲームでそのまま利用できることまでは説明していない。"
     },
     {
       "type": "repo",
@@ -2311,6 +2340,37 @@
       "summary": "ブラウザーで対話型グラフィックスを作成するJavaScriptツール群です。READMEでは3D/WebGLとデータ可視化向けに最適化されていると説明されています。シーン全体を管理するTroika Frameworkと、同フレームワークに依存しないThree.js向けツールがあります。"
     },
     {
+      "name": "Stable Fast 3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/Stability-AI/stable-fast-3d",
+      "repo": "Stability-AI/stable-fast-3d",
+      "license": "unknown",
+      "stars": 1983,
+      "language": "Python",
+      "created": "2024-07-17",
+      "updated": "2025-01-22",
+      "forks": 242,
+      "open_issues": 50,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 24886,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEはWindowsおよびMPS対応を実験的としており、Linuxと同等の性能・品質を保証していない。モデル利用にはHugging Faceでのアクセス申請と認証が必要。README記載の手順は実機で未検証。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/kenonews/status/2129367743317069850"
+      ],
+      "fetched_at": "2026-12-07T06:35:16.178746+00:00",
+      "path": "entries/3d-motion/stability-ai-stable-fast-3d.md",
+      "summary": "公式READMEによると、Stable Fast 3Dは単一画像から3Dメッシュを再構成し、UV展開されたテクスチャを含むGLBを出力する。テクスチャ解像度やリメッシュ方法（None、Triangle、Quad）を指定できる。投稿者は13個のGitHubプロジェクトを組み合わせてゲームキャラクターを動かす構想を述べてい"
+    },
+    {
       "name": "Inochi2D",
       "genre": "3d-motion",
       "url": "https://github.com/Inochi2D/inochi2d",
@@ -3097,6 +3157,37 @@
       "summary": "無料・オープンソースのデジタル彫刻ツール。Linux / macOS / Windows で動作し、アカウント不要・テレメトリなし・アプリ内課金なし。v0.10.11 で README とアプリ内の表記から他社製品名を外し、「Classic sculpting keys」「Classic layout」などの自社名に統"
     },
     {
+      "name": "Blender Animation Retargeting",
+      "genre": "3d-motion",
+      "url": "https://github.com/Mwni/blender-animation-retargeting",
+      "repo": "Mwni/blender-animation-retargeting",
+      "license": "unknown",
+      "stars": 751,
+      "language": "Python",
+      "created": "2020-02-27",
+      "updated": "2026-08-09",
+      "forks": 74,
+      "open_issues": 14,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 64,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは確認できていません。README記載の操作手順と機能説明は、実用性・再現性を独立検証していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/kenonews/status/2129367743317069850"
+      ],
+      "fetched_at": "2026-12-07T06:37:38.810431+00:00",
+      "path": "entries/3d-motion/mwni-blender-animation-retargeting.md",
+      "summary": "公式READMEによると、このBlenderアドオンは一方のアーマチュアから別のアーマチュアへアニメーションやポーズを転送します。ボーン対応付けとレストポーズの調整を行い、必要に応じて足・手の位置補正やアニメーションのベイクを設定できます。"
+    },
+    {
       "name": "Athenaion",
       "genre": "3d-motion",
       "url": "https://github.com/Leonxlnx/athenaion",
@@ -3675,6 +3766,37 @@
       "summary": "THREE.Lineの代替として、ビルボード状の三角形ストリップを使った線メッシュを作成できます。点列を渡して線を描画し、点ごとの幅、色、テクスチャ、透明度、破線などを設定できます。必要に応じてraycastを割り当てられ、react-three-fiberで宣言的にも利用できます。"
     },
     {
+      "name": "GameRig",
+      "genre": "3d-motion",
+      "url": "https://github.com/Arminando/GameRig",
+      "repo": "Arminando/GameRig",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、開発対象はBlender 4.5.4 LTSおよび5.0で、他バージョンとの互換性は未確認です。",
+      "stars": 380,
+      "forks": 33,
+      "open_issues": 5,
+      "size_kb": 1422,
+      "language": "Python",
+      "created": "2021-03-14",
+      "updated": "2026-02-26",
+      "archived": false,
+      "license": "GPL-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/kenonews/status/2129367743317069850"
+      ],
+      "fetched_at": "2026-12-07T06:36:36.819640+00:00",
+      "path": "entries/3d-motion/arminando-gamerig.md",
+      "summary": "Blender用のゲーム向け自動リギングアドオン。Rigifyを基盤に、変形ボーンを単一の階層にまとめ、変形ボーンのスケーリングを既定で無効にし、Bendy Bonesを使わないリグを作るとREADMEで説明されています。これらは作者による機能説明です。"
+    },
+    {
       "name": "react-three-csg",
       "genre": "3d-motion",
       "url": "https://github.com/pmndrs/react-three-csg",
@@ -4095,6 +4217,37 @@
       "summary": "Blender用アドオン。カスタムボーン形状のライブラリを使ってリグに形状を適用し、ボーンカラーを管理できる。メッシュからライブラリ項目を追加し、サムネイルを自動生成・画像指定・プレースホルダーから選べる。"
     },
     {
+      "name": "BlenRig",
+      "genre": "3d-motion",
+      "url": "https://github.com/jpbouza/BlenRig",
+      "repo": "jpbouza/BlenRig",
+      "license": "GPL-3.0",
+      "stars": 195,
+      "language": "Python",
+      "created": "2021-12-06",
+      "updated": "2026-11-16",
+      "forks": 17,
+      "open_issues": 8,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 400137,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README冒頭はBlenRig 6 BetaをBlender 5.0+向けとする一方、説明文はBlender 3.1+のファミリーと記載し、v5.0.0でBlender 5+対応、v4.0.0でBlender 3以前は非対応としている。対応バージョンの正確な範囲はREADME内で確定できない。実用・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/kenonews/status/2129367743317069850"
+      ],
+      "fetched_at": "2026-12-07T06:37:12.899083+00:00",
+      "path": "entries/3d-motion/jpbouza-blenrig.md",
+      "summary": "公式READMEでは、Blender向けにキャラクターの自動リギングとスキニングを行うシステムと説明されている。BlenRig armature、Mesh Deform cageとLattices、キャラクターの自動ウェイト付け用に既にリギングされたWeight Transfer Meshesを作成する。READMEの"
+    },
+    {
       "repo": "RobLe3/cc-blender-skill",
       "name": "cc-blender-skill",
       "genre": "3d-motion",
@@ -4155,6 +4308,68 @@
       "type": "repo",
       "path": "entries/3d-motion/kanaworksai-hue-effekseer-vfx-skill.md",
       "summary": "コーディングエージェント（Claude Code / Codex / Cursor / Gemini CLI / Copilot / OpenCode など Agent Skills 対応ホスト）に、ゲーム用のリアルタイム VFX を作らせるスキル2本組。"
+    },
+    {
+      "name": "RigAnything",
+      "genre": "3d-motion",
+      "url": "https://github.com/Isabella98Liu/RigAnything",
+      "repo": "Isabella98Liu/RigAnything",
+      "license": "unknown",
+      "stars": 179,
+      "language": "Python",
+      "created": "2025-10-18",
+      "updated": "2025-10-23",
+      "forks": 15,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4528,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順は独立に実行・再現確認していない。ライセンスはGitHub APIでunknownとされ、READMEにも記載がないため未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/kenonews/status/2129367743317069850"
+      ],
+      "fetched_at": "2026-12-07T06:37:16.089360+00:00",
+      "path": "entries/3d-motion/isabella98liu-riganything.md",
+      "summary": "READMEは、固定テンプレートを使わず多様な3Dアセットのスケルトンとスキニングを予測し、.glbまたは.objのメッシュからリギング済みGLBを出力する推論スクリプトを提供すると説明している。OBJはテクスチャなしで内部的にGLBへ変換される。機能の説明はREADMEに基づくもので、独立した性能評価ではない。"
+    },
+    {
+      "name": "Jiggle Physics",
+      "genre": "3d-motion",
+      "url": "https://github.com/naelstrof/blender-jiggle-physics",
+      "repo": "naelstrof/blender-jiggle-physics",
+      "license": "GPL-3.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・手順について、実用上の効果や再現性は独立に確認していない。",
+      "stars": 128,
+      "forks": 10,
+      "open_issues": 28,
+      "size_kb": 2683,
+      "language": "Python",
+      "created": "2025-05-28",
+      "updated": "2026-08-16",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/kenonews/status/2129367743317069850"
+      ],
+      "fetched_at": "2026-12-07T06:38:54.055232+00:00",
+      "path": "entries/3d-motion/naelstrof-blender-jiggle-physics.md",
+      "summary": "公式READMEでは、Blender上でアニメーション再生中に調整できるジグル物理、Verlet積分によるシミュレーション、ボーンのスクワッシュ・ストレッチ、スケールしたEmptyとの衝突および限定的なメッシュ衝突、シミュレーションと静止ポーズのオーバーレイ表示を挙げている。READMEによると、メッシュ衝突は限定的で"
     },
     {
       "name": "Blender GameRig",
@@ -4290,6 +4505,37 @@
       "fetched_at": "2026-11-26T10:21:52.284873+00:00",
       "path": "entries/3d-motion/master-cai-cola3d.md",
       "summary": "READMEによると、単一画像から3Dシーンを生成し、シーンを共有座標系上の個別オブジェクトメッシュに分解します。Free、Point、Maskの各プロンプトでデモを実行でき、生成メッシュは outputs/demo/<mode>/image/geometry/post_standard/ に保存されます。"
+    },
+    {
+      "name": "Tripo3D Python SDK",
+      "genre": "3d-motion",
+      "url": "https://github.com/Tripo-Developer/tripo-python-sdk",
+      "repo": "Tripo-Developer/tripo-python-sdk",
+      "license": "MIT",
+      "stars": 75,
+      "language": "Python",
+      "created": "2025-03-31",
+      "updated": "2026-11-30",
+      "forks": 22,
+      "open_issues": 2,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 261,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/kenonews/status/2129367743317069850"
+      ],
+      "fetched_at": "2026-12-07T06:35:17.862264+00:00",
+      "path": "entries/3d-motion/tripo-developer-tripo-python-sdk.md",
+      "summary": "公式READMEでは、Tripo 3D Generation APIのPythonクライアントとして、テキスト・画像・複数視点からの3Dモデル生成、リギング、モデル変換などを機能として列挙している。画像からのモデル生成例では、画像ファイルを指定してタスクを作成し、完了を待ってモデルファイルをダウンロードする。"
     },
     {
       "name": "Globes",
@@ -38602,6 +38848,37 @@
       "summary": "イラスト、中英語の語義、例文、英米発音を使った雅思向け語彙学習アプリ。看義選択、画像の文補完、音声識別、綴り練習、FSRSによる復習、学習進捗の星図表示、ローカル進捗の書き出し・復元に対応するとREADMEに記載。語彙データはJSON/CSVで提供される。"
     },
     {
+      "name": "BiliSail（哔帆）",
+      "genre": "link-service",
+      "url": "https://github.com/CKopoer/BiliSail",
+      "repo": "CKopoer/BiliSail",
+      "license": "GPL-3.0",
+      "stars": 1086,
+      "language": "Dart",
+      "created": "2026-10-06",
+      "updated": "2026-12-07",
+      "forks": 59,
+      "open_issues": 5,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 62361,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載はプロジェクト側の説明であり、実用性や各プラットフォームでの動作を独立に検証したものではない。README上でもAndroid実機での実行・再生・ダウンロード・更新、macOSとiOSの実機起動・再生・署名等は未確認とされている。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2120852942333055374"
+      ],
+      "fetched_at": "2026-12-07T06:45:04.700961+00:00",
+      "path": "entries/link-service/ckopoer-bilisail.md",
+      "summary": "READMEは動画・映画・ライブ・講座の再生、複数タブ閲覧、弾幕、クラウド視聴履歴とローカル再開、ダウンロードとオフライン再生を機能として挙げる。動画カードのホバー時のミュートプレビュー、再生速度調整、DLNA投影も記載されている。DLNAは実機テレビとの互換性が未確認と明記されている。"
+    },
+    {
       "name": "Openverse",
       "genre": "link-service",
       "url": "https://github.com/WordPress/openverse",
@@ -40895,6 +41172,37 @@
       "commits_90d": 100,
       "path": "entries/mcp-server/graphicle-ai-graphicle.md",
       "summary": "リポジトリを**コードグラフ**に変換し、あわせてドキュメント・設計判断・過去のエージェントセッションを**記憶**として保持する。エージェントはその両方から、ファイル名と行番号付きの抜粋だけを受け取る"
+    },
+    {
+      "name": "MCP SuperAssistant G",
+      "genre": "mcp-server",
+      "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+      "repo": "andrewngcanton-gif/MCP-SuperAssistant-G",
+      "license": "GPL-3.0",
+      "stars": 563,
+      "language": "TypeScript",
+      "created": "2026-11-25",
+      "updated": "2026-12-07",
+      "forks": 61,
+      "open_issues": 1,
+      "commits_30d": 75,
+      "commit_cadence": "daily",
+      "commits_90d": 75,
+      "size_kb": 4123,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上で説明されている機能・効果は作者の記述であり、独立した実機検証は確認していない。WebCodex利用時はWebCodex DesktopまたはサービスとRunnerの起動、ログイン、対象プロジェクトの追加が前提とREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/777iiikk/status/2129460665521705418"
+      ],
+      "fetched_at": "2026-12-07T06:40:39.832955+00:00",
+      "path": "entries/mcp-server/andrewngcanton-gif-mcp-superassistant-g.md",
+      "summary": "公式READMEによると、Geminiウェブ版またはGoogle AI StudioとMCPサーバーを接続するChrome拡張。MCPサーバーのツール呼び出しをウェブ上のAIとの会話に組み込み、作者は複数回のツール利用を通じた読み取り・編集・ビルド・テストの一連の作業に対応すると説明している。WebCodexを接続する"
     },
     {
       "name": "Godot MCP - Full Control",
@@ -58972,6 +59280,37 @@
       "summary": "失業前、失業後7日、3か月、6か月、1年の段階別に、補償、失業金、医療保険・社会保険、住宅積立金、求職、家計の資金繰りに関する行動項目を案内する。READMEは、53項目のタスクリスト、北京・上海・広州の政策資料、キャッシュフロー計算器、13週資金繰り表、N/2Nの算術試算、HRとの会話テンプレートを掲載すると説明して"
     },
     {
+      "name": "CineFlow",
+      "genre": "other",
+      "url": "https://github.com/incldue/CineFlow",
+      "repo": "incldue/CineFlow",
+      "license": "MIT",
+      "stars": 612,
+      "language": "JavaScript",
+      "created": "2026-07-06",
+      "updated": "2026-12-05",
+      "forks": 71,
+      "open_issues": 3,
+      "commits_30d": 71,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4864,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2120853451584225282"
+      ],
+      "fetched_at": "2026-12-07T06:44:57.479050+00:00",
+      "path": "entries/other/incldue-cineflow.md",
+      "summary": "READMEでは、TVBox設定やJSON配列などから片源を取り込み、設定済みの複数片源を横断して検索する機能を説明している。映画・番組の推薦や自然言語検索、アプリ内再生、再生履歴・続きからの再生、片源の手動測速、局域網機器への投屏なども記載されている。これらはREADMEに記載された機能であり、独立した実機検証結果で"
+    },
+    {
       "repo": "aa1143/NamiAgent",
       "name": "NamiAgent",
       "genre": "other",
@@ -60127,6 +60466,37 @@
       "fetched_at": "2026-12-02T05:16:09.205132+00:00",
       "path": "entries/other/nyanshiba-muse-tan.md",
       "summary": "READMEによると、custom.x_threadとx_post_fetchは、ブラウザ・ログイン・APIキーなしで公開X投稿、スレッド、返信、引用、ノート、記事全文を読むためのコネクタとスキルです。Python標準ライブラリのみの単一ファイルとしてCLIでも利用できます。別のcustom.instagram_med"
+    },
+    {
+      "name": "pixora-icons",
+      "genre": "other",
+      "url": "https://github.com/tsora1603/pixora-icons",
+      "repo": "tsora1603/pixora-icons",
+      "license": "CC-BY-4.0",
+      "stars": 278,
+      "language": "Python",
+      "created": "2026-02-17",
+      "updated": "2026-12-03",
+      "forks": 17,
+      "open_issues": 12,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 15536,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Pixora Accentについて、作者はvibe-codedであり、エラーや視覚的な不整合が生じる可能性があると記載しています。他のレンダラーでは選択したアクセントカラーではなくベージュのフォールバックが表示される場合があります。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/dextune/status/2120854119418409473"
+      ],
+      "fetched_at": "2026-12-07T06:45:06.089608+00:00",
+      "path": "entries/other/tsora1603-pixora-icons.md",
+      "summary": "Linuxデスクトップ向けのピクセル風アイコンテーマです。Pixoraは固定色、Pixora Darkは同じアートワークにダークテーマ向けフォールバックを使います。Pixora Accentはフォルダーの本体部分をKDEのアクセントカラーに合わせ、グリフは形状と細部を保ちながらその色の暗い色合いで表示するとREADME"
     },
     {
       "name": "Signls",

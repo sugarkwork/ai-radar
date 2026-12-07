@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2634 件 — リポジトリ 1945, リンク集 148, 記事 472, モデル 55, プロンプト 14 / ⚑ 要確認 2233 件
+収録 2646 件 — リポジトリ 1957, リンク集 148, 記事 472, モデル 55, プロンプト 14 / ⚑ 要確認 2244 件
 
-## リポジトリ（1945）
+## リポジトリ（1957）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（578）
+### その他（580）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -448,6 +448,7 @@
 | [Enterprise System Design](entries/other/drhazemali-enterprise-system-design.md) ⚑ | 660 | 135 | 月次 | 0 | 2026-11-12 | 2026-11-16 | 2026-12-07 | unknown |
 | [Portal 2 Source](entries/other/3kh0-portal-2.md) ⚑ | 639 | 291 | 月次 | 2 | 2026-11-30 | 2026-12-06 | 2026-12-07 | unknown |
 | [失业了咋办？Andy 给你保姆级攻略](entries/other/aipmandy-how-to-survive-unemployment.md) ⚑ | 637 | 45 | 週次 | 6 | 2026-11-27 | 2026-12-06 | 2026-12-07 | MIT |
+| [CineFlow](entries/other/incldue-cineflow.md) ⚑ | 612 | 71 | 毎日 | 71 | 2026-12-05 | 2026-12-07 | 2026-12-07 | MIT |
 | [NamiAgent](entries/other/aa1143-namiagent.md) ⚑ | 602 | 64 | 毎日 | 20 | 2026-10-30 | 2026-11-23 | 2026-12-07 | MIT |
 | [KIKUmap](entries/other/tang1693-kikumap.md) ⚑ | 580 | 21 | 毎日 | 94 | 2026-11-22 | 2026-11-23 | 2026-12-07 | MIT |
 | [chrome-capture](entries/other/paulirish-chrome-capture.md) ⚑ | 569 | 13 | 毎日 | 56 | 2026-11-17 | 2026-11-27 | 2026-12-07 | Apache-2.0 |
@@ -485,6 +486,7 @@
 | [openhouse](entries/other/yusufozmen01-openhouse.md) | 294 | 28 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-07 | MIT |
 | [墨观 Inkstone](entries/other/konata9-inkstone.md) ⚑ | 293 | 18 | 週次 | 17 | 2026-11-16 | 2026-12-06 | 2026-12-07 | MIT |
 | [muse-tan](entries/other/nyanshiba-muse-tan.md) ⚑ | 292 | 39 | 毎日 | 21 | 2026-11-29 | 2026-12-02 | 2026-12-07 | MIT |
+| [pixora-icons](entries/other/tsora1603-pixora-icons.md) ⚑ | 278 | 17 | 週次 | 9 | 2026-12-03 | 2026-12-07 | 2026-12-07 | CC-BY-4.0 |
 | [Signls](entries/other/emprcl-signls.md) | 276 | 8 | 停滞 | 0 | 2026-08-07 | 2026-11-27 | 2026-12-07 | MIT |
 | [豆包工作蓝皮书（DoubaoWork Guide）](entries/other/alephaitech-doubaoworkguide.md) ⚑ | 272 | 34 | 月次 | 1 | 2026-11-15 | 2026-11-23 | 2026-12-07 | MIT |
 | [Sakutto](entries/other/jammaru-sakutto.md) ⚑ | 271 | 30 | 毎日 | 100+ | 2026-11-18 | 2026-11-18 | 2026-12-07 | MIT |
@@ -1305,7 +1307,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-07 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-07 | unknown |
 
-### 3D・モーション（152）
+### 3D・モーション（160）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1344,6 +1346,7 @@
 | [Tweakpane](entries/3d-motion/cocopon-tweakpane.md) ⚑ | 4,763 | 145 | 停滞 | 0 | 2026-03-15 | 2026-11-23 | 2026-12-07 | MIT |
 | [Blender Skills（94 specialist Blender skills）](entries/3d-motion/arjun988-blender-skills.md) ⚑ | 4,738 | 430 | 月次 | 1 | 2026-11-06 | 2026-11-23 | 2026-12-07 | MIT |
 | [Claude Animated Shorts](entries/3d-motion/mromidev-claude-animated-shorts.md) ⚑ | 4,691 | 978 | 月次 | 2 | 2026-11-01 | 2026-11-23 | 2026-12-07 | MIT |
+| [InstantMesh](entries/3d-motion/tencentarc-instantmesh.md) | 4,638 | 517 | 停滞 | 0 | 2025-01-03 | 2026-12-07 | 2026-12-07 | Apache-2.0 |
 | [Kimodo](entries/3d-motion/nv-tlabs-kimodo.md) ⚑ | 4,351 | 479 | 月次 | 0 | 2026-10-15 | 2026-11-23 | 2026-12-07 | Apache-2.0 |
 | [teardown](entries/3d-motion/elvarofficial-teardown.md) | 4,080 | 605 | 月次 | 2 | 2026-10-31 | 2026-11-23 | 2026-12-07 | MIT |
 | [Spark](entries/3d-motion/sparkjsdev-spark.md) ⚑ | 3,949 | 597 | 週次 | 8 | 2026-11-19 | 2026-11-23 | 2026-12-07 | MIT |
@@ -1379,6 +1382,7 @@
 | [three-gpu-pathtracer](entries/3d-motion/gkjohnson-three-gpu-pathtracer.md) ⚑ | 2,065 | 202 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-07 | MIT |
 | [XR Animator](entries/3d-motion/butzyung-systemanimatoronline.md) ⚑ | 2,034 | 188 | 月次 | 2 | 2026-11-22 | 2026-12-02 | 2026-12-07 | unknown |
 | [Troika JS](entries/3d-motion/protectwise-troika.md) ⚑ | 1,995 | 161 | 週次 | 4 | 2026-11-02 | 2026-11-23 | 2026-12-07 | MIT |
+| [Stable Fast 3D](entries/3d-motion/stability-ai-stable-fast-3d.md) ⚑ | 1,983 | 242 | 停滞 | 0 | 2025-01-22 | 2026-12-07 | 2026-12-07 | unknown |
 | [Inochi2D](entries/3d-motion/inochi2d-inochi2d.md) ⚑ | 1,886 | 76 | 週次 | 4 | 2026-11-20 | 2026-11-23 | 2026-12-07 | BSD-2-Clause |
 | [motionmaxxing](entries/3d-motion/tejashmakwana-motionmaxxing.md) ⚑ | 1,786 | 181 | 停滞 | 0 | 2026-10-06 | 2026-11-23 | 2026-12-07 | Apache-2.0 |
 | [nanocle/Charakuru](entries/3d-motion/nanocle-charakuru.md) ⚑ | 1,768 | 149 | 月次 | 0 | 2026-11-02 | 2026-11-23 | 2026-12-07 | NOASSERTION |
@@ -1403,6 +1407,7 @@
 | [open-bot-avatar](entries/3d-motion/dominikscholz-open-bot-avatar.md) ⚑ | 787 | 71 | 毎日 | 25 | 2026-11-23 | 2026-11-23 | 2026-12-07 | MIT |
 | [Nova3D](entries/3d-motion/raresense-nova3d.md) ⚑ | 775 | 71 | 月次 | 0 | 2026-10-23 | 2026-12-07 | 2026-12-07 | MIT |
 | [SculptForge](entries/3d-motion/islandmed-sculptforge.md) | 770 | 95 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-07 | GPL-3.0 |
+| [Blender Animation Retargeting](entries/3d-motion/mwni-blender-animation-retargeting.md) ⚑ | 751 | 74 | 停滞 | 0 | 2026-08-09 | 2026-12-07 | 2026-12-07 | unknown |
 | [Athenaion](entries/3d-motion/leonxlnx-athenaion.md) ⚑ | 734 | 92 | 停滞 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-07 | MIT |
 | [MPFB2](entries/3d-motion/makehumancommunity-mpfb2.md) ⚑ | 730 | 113 | 週次 | 5 | 2026-11-22 | 2026-11-23 | 2026-12-07 | unknown |
 | [SkinTokens（TokenRig）](entries/3d-motion/vast-ai-research-skintokens.md) | 689 | 87 | 停滞 | 0 | 2026-05-12 | 2026-11-23 | 2026-12-07 | MIT |
@@ -1421,6 +1426,7 @@
 | [MaterialCraft](entries/3d-motion/storytold-materialcraft.md) ⚑ | 433 | 220 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-07 | Apache-2.0 |
 | [Geometry Script](entries/3d-motion/carson-katri-geometry-script.md) ⚑ | 390 | 33 | 月次 | 0 | 2026-11-23 | 2026-11-23 | 2026-12-07 | GPL-3.0 |
 | [MeshLine](entries/3d-motion/pmndrs-meshline.md) | 385 | 34 | 停滞 | 0 | 2024-06-03 | 2026-11-23 | 2026-12-07 | MIT |
+| [GameRig](entries/3d-motion/arminando-gamerig.md) ⚑ | 380 | 33 | 停滞 | 0 | 2026-02-26 | 2026-12-07 | 2026-12-07 | GPL-2.0 |
 | [react-three-csg](entries/3d-motion/pmndrs-react-three-csg.md) ⚑ | 374 | 17 | 停滞 | 0 | 2025-03-02 | 2026-11-23 | 2026-12-07 | MIT |
 | [ComfyUI-Tripo](entries/3d-motion/tripo-developer-comfyui-tripo.md) ⚑ | 372 | 44 | 月次 | 3 | 2026-11-30 | 2026-12-06 | 2026-12-07 | MIT |
 | [FlexGlue](entries/3d-motion/cvg-flexglue.md) | 369 | 19 | 週次 | 14 | 2026-11-10 | 2026-11-23 | 2026-12-07 | MIT |
@@ -1434,12 +1440,16 @@
 | [ComfyUI-mesh2motion](entries/3d-motion/jtydhr88-comfyui-mesh2motion.md) ⚑ | 261 | 25 | 停滞 | 0 | 2026-05-08 | 2026-12-01 | 2026-12-07 | unknown |
 | [ESCAPEMENT — BlenderをPythonで駆動して制作した36秒の短編映像と再現用ツール群](entries/3d-motion/leonxlnx-escapement.md) ⚑ | 213 | 28 | 月次 | 1 | 2026-11-08 | 2026-11-28 | 2026-12-07 | MIT |
 | [Bone Widget](entries/3d-motion/waylow-bonewidget.md) ⚑ | 210 | 14 | 停滞 | 0 | 2026-11-08 | 2026-12-06 | 2026-12-07 | unknown |
+| [BlenRig](entries/3d-motion/jpbouza-blenrig.md) ⚑ | 195 | 17 | 月次 | 1 | 2026-11-16 | 2026-12-07 | 2026-12-07 | GPL-3.0 |
 | [cc-blender-skill](entries/3d-motion/roble3-cc-blender-skill.md) ⚑ | 183 | 21 | 月次 | 0 | 2026-10-12 | 2026-11-23 | 2026-12-07 | MIT |
 | [effekseer-vfx-skill](entries/3d-motion/kanaworksai-hue-effekseer-vfx-skill.md) | 183 | 13 | 月次 | 3 | 2026-10-29 | 2026-11-23 | 2026-12-07 | MIT |
+| [RigAnything](entries/3d-motion/isabella98liu-riganything.md) ⚑ | 179 | 15 | 停滞 | 0 | 2025-10-23 | 2026-12-07 | 2026-12-07 | unknown |
+| [Jiggle Physics](entries/3d-motion/naelstrof-blender-jiggle-physics.md) ⚑ | 128 | 10 | 停滞 | 0 | 2026-08-16 | 2026-12-07 | 2026-12-07 | GPL-3.0 |
 | [Blender GameRig](entries/3d-motion/sam-tak-blendergamerig.md) ⚑ | 114 | 15 | 週次 | 9 | 2026-11-27 | 2026-11-30 | 2026-12-07 | GPL-3.0 |
 | [Toyxyz Blender Retargeter](entries/3d-motion/toyxyz-toyxyz-blender-retargeter.md) ⚑ | 92 | 6 | 週次 | 9 | 2026-11-29 | 2026-12-05 | 2026-12-07 | GPL-3.0 |
 | [Lida-V/3DCharaMakeSkills-Lida](entries/3d-motion/lida-v-3dcharamakeskills-lida.md) ⚑ | 83 | 5 | 週次 | 7 | 2026-11-18 | 2026-11-23 | 2026-12-07 | NOASSERTION |
 | [CoLa3D: Composable Latent 3D Decomposition](entries/3d-motion/master-cai-cola3d.md) ⚑ | 79 | 11 | 月次 | 1 | 2026-11-04 | 2026-11-26 | 2026-12-07 | MIT |
+| [Tripo3D Python SDK](entries/3d-motion/tripo-developer-tripo-python-sdk.md) ⚑ | 75 | 22 | 週次 | 4 | 2026-11-30 | 2026-12-07 | 2026-12-07 | MIT |
 | [Globes](entries/3d-motion/willwaltz-globes.md) ⚑ | 73 | 11 | 停滞 | 0 | 2026-10-20 | 2026-11-30 | 2026-12-07 | MIT |
 | [CurioMesh](entries/3d-motion/curiocrafter-curiomesh.md) | 71 | 8 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-07 | GPL-3.0 |
 | [Blender Procedural Animation Skill](entries/3d-motion/remi-kailli-blender-procedural-animation-skill.md) ⚑ | 70 | 8 | 週次 | 5 | 2026-12-03 | 2026-12-06 | 2026-12-07 | unknown |
@@ -1561,7 +1571,7 @@
 | [octoling](entries/model-serving/mikan-919-octoling.md) ⚑ | 3 | 0 | 毎日 | 55 | 2026-11-24 | 2026-11-25 | 2026-12-07 | MIT |
 | [NInfer](entries/model-serving/andrewleech-ninfer-v100.md) ⚑ | 1 | 0 | 月次 | 1 | 2026-11-08 | 2026-11-23 | 2026-12-07 | Apache-2.0 |
 
-### MCPサーバー（74）
+### MCPサーバー（75）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1612,6 +1622,7 @@
 | [Secure MCP Tunnel client](entries/mcp-server/openai-tunnel-client.md) ⚑ | 670 | 148 | 毎日 | 31 | 2026-12-02 | 2026-12-02 | 2026-12-07 | Apache-2.0 |
 | [TouchDesigner MCP](entries/mcp-server/8beeeaaat-touchdesigner-mcp.md) ⚑ | 642 | 63 | 週次 | 6 | 2026-11-28 | 2026-11-28 | 2026-12-07 | MIT |
 | [Graphicle（コードグラフと記憶を1つのMCPサーバでエージェントに渡すRust製ツール）](entries/mcp-server/graphicle-ai-graphicle.md) | 624 | 46 | 毎日 | 100+ | 2026-11-21 | 2026-11-23 | 2026-12-07 | Apache-2.0 |
+| [MCP SuperAssistant G](entries/mcp-server/andrewngcanton-gif-mcp-superassistant-g.md) ⚑ | 563 | 61 | 毎日 | 75 | 2026-12-07 | 2026-12-07 | 2026-12-07 | GPL-3.0 |
 | [Godot MCP - Full Control](entries/mcp-server/tugcantopaloglu-godot-mcp.md) ⚑ | 545 | 78 | 月次 | 3 | 2026-11-28 | 2026-11-30 | 2026-12-07 | MIT |
 | [sandbox-mcp](entries/mcp-server/shanselman-sandbox-mcp.md) ⚑ | 495 | 25 | 毎日 | 61 | 2026-11-15 | 2026-11-22 | 2026-12-07 | MIT |
 | [Material Painter](entries/mcp-server/alla2001-material-painter.md) ⚑ | 349 | 34 | 毎日 | 48 | 2026-11-18 | 2026-11-23 | 2026-12-07 | GPL-3.0 |
@@ -2015,7 +2026,7 @@
 | [InstaLanding.ai](entries/link-inspiration/rayvelez27-instalanding.ai.md) ⚑ | 232 | 24 | 毎日 | 27 | 2026-11-23 | 2026-11-24 | 2026-12-07 | MIT |
 | [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) ⚑ | 27 | 7 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-07 | CC0-1.0 |
 
-### リンク（サービス・ツール）（5）
+### リンク（サービス・ツール）（6）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2023,6 +2034,7 @@
 | [Cal.diy](entries/link-service/calcom-cal.diy.md) ⚑ | 50,455 | 15,786 | 週次 | 12 | 2026-11-13 | 2026-11-28 | 2026-12-07 | MIT |
 | [TelegramGroup](entries/link-service/azec4-telegramgroup.md) ⚑ | 24,269 | 1,586 | 月次 | 3 | 2026-11-01 | 2026-11-24 | 2026-12-07 | unknown |
 | [词光 · Word Atlas](entries/link-service/designfuchen-word-atlas.md) ⚑ | 5,649 | 1,207 | 週次 | 11 | 2026-11-28 | 2026-12-04 | 2026-12-07 | MIT |
+| [BiliSail（哔帆）](entries/link-service/ckopoer-bilisail.md) ⚑ | 1,086 | 59 | 毎日 | 100+ | 2026-12-07 | 2026-12-07 | 2026-12-07 | GPL-3.0 |
 | [Openverse](entries/link-service/wordpress-openverse.md) ⚑ | 765 | 351 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-07 | MIT |
 
 ### agent（3）
@@ -3170,6 +3182,7 @@
 - [three-gpu-pathtracer](entries/3d-motion/gkjohnson-three-gpu-pathtracer.md) — unverified / ['GitHub の最新リリースは未確認。依存関係と導入手順は main ブランチの公開資料に基づく。', '描画速度、収束時間、画質、端末別の互換性、特定のAIモデルとの連携は実測していない。']
 - [XR Animator](entries/3d-motion/butzyung-systemanimatoronline.md) — unverified / READMEにはコードが古く、整理されていない箇所があるとの作者の説明があります。ライセンスはGitHub APIでunknownと確認されており、利用・改変条件はREADMEから確認できません。 GitHub APIでライセンスを確認できていません。
 - [Troika JS](entries/3d-motion/protectwise-troika.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [Stable Fast 3D](entries/3d-motion/stability-ai-stable-fast-3d.md) — unverified / 公式READMEはWindowsおよびMPS対応を実験的としており、Linuxと同等の性能・品質を保証していない。モデル利用にはHugging Faceでのアクセス申請と認証が必要。README記載の手順は実機で未検証。 GitHub APIでライセンスを確認できていません。
 - [Inochi2D](entries/3d-motion/inochi2d-inochi2d.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [motionmaxxing](entries/3d-motion/tejashmakwana-motionmaxxing.md) — unverified / 現行版の生成品質、実行互換性、レンダリング性能は独立検証していない。作者のブラインド比較は旧版を対象とした単一評価者の結果で、作例の映像品質も評価していない。紹介投稿の冒頭にある参照動画の再現能力は、このリポジトリについて確認できていない。
 - [nanocle/Charakuru](entries/3d-motion/nanocle-charakuru.md) — unverified / 独自Charakuru Source-Available License and Terms of UseでOSI承認OSSではない。商用・再配布条件、Tripo/API料金を別途確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -3189,6 +3202,7 @@
 - [three-bmfont-text](entries/3d-motion/experience-monks-three-bmfont-text.md) — unverified / READMEでは安定性バッジが「unstable」とされ、README記載の最新3.xはThree.js r109以降向け。リポジトリ情報では最終更新が2022-03-22のため、現在のThree.jsとの互換性は未確認。
 - [open-bot-avatar](entries/3d-motion/dominikscholz-open-bot-avatar.md) — unverified / 一次資料で未確認: 依存関係。
 - [Nova3D](entries/3d-motion/raresense-nova3d.md) — unverified / 添付READMEの末尾が途中で切れており、インストール手順、依存関係、実行条件は確認できません。機能やシミュレーション例の独立した動作確認はありません。
+- [Blender Animation Retargeting](entries/3d-motion/mwni-blender-animation-retargeting.md) — unverified / ライセンスは確認できていません。README記載の操作手順と機能説明は、実用性・再現性を独立検証していません。 GitHub APIでライセンスを確認できていません。
 - [Athenaion](entries/3d-motion/leonxlnx-athenaion.md) — unverified / READMEには依存パッケージのバージョン、対応環境、必要なハードウェアの詳細が記載されていない。
 - [MPFB2](entries/3d-motion/makehumancommunity-mpfb2.md) — unverified / 公式資料に基づく確認。Blenderでの動作、Python経由の自動化、外部モーションキャプチャとの互換性、制作時間や工程全体の費用は未検証。GitHubの最新タグは確認したが、公開日時の年とタイムゾーンは確認できていない。 GitHub APIでライセンスを確認できていません。
 - [Magic UV](entries/3d-motion/nutti-magic-uv.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -3202,6 +3216,7 @@
 - [InstantHMR](entries/3d-motion/naturalpad-studio-instanthmr.md) — unverified / モデルの利用条件は種類により異なります。READMEではnano/tiny/small/mediumはSAM License・非商用、medium-commercialはSAM Licenseとされていますが、ライセンスの詳細条件はREADMEに記載されていません。
 - [MaterialCraft](entries/3d-motion/storytold-materialcraft.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [Geometry Script](entries/3d-motion/carson-katri-geometry-script.md) — unverified / 理由未記入
+- [GameRig](entries/3d-motion/arminando-gamerig.md) — unverified / READMEによると、開発対象はBlender 4.5.4 LTSおよび5.0で、他バージョンとの互換性は未確認です。
 - [react-three-csg](entries/3d-motion/pmndrs-react-three-csg.md) — unverified / 一次資料で未確認: 実行条件。
 - [ComfyUI-Tripo](entries/3d-motion/tripo-developer-comfyui-tripo.md) — unverified / Tripo APIの料金、利用上限、APIキー取得に必要なアカウントや支払い条件は、添付READMEでは確認できません。
 - [Kiln](entries/3d-motion/instruktlabs-kiln.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
@@ -3213,11 +3228,15 @@
 - [ComfyUI-mesh2motion](entries/3d-motion/jtydhr88-comfyui-mesh2motion.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [ESCAPEMENT — BlenderをPythonで駆動して制作した36秒の短編映像と再現用ツール群](entries/3d-motion/leonxlnx-escapement.md) — unverified / 再現にはWindows、Blender 5.2、PATH上のffmpegが必要。音源ファイルは同梱されず、指定音源の取得が必要。READMEによると特定のノートPC向けに調整され、iGPUではレンダリングに何時間もかかる場合がある。READMEはClaude Code (Opus 5.5) と記載しているが、そのモデル名や性能は独立確認していない。
 - [Bone Widget](entries/3d-motion/waylow-bonewidget.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [BlenRig](entries/3d-motion/jpbouza-blenrig.md) — unverified / README冒頭はBlenRig 6 BetaをBlender 5.0+向けとする一方、説明文はBlender 3.1+のファミリーと記載し、v5.0.0でBlender 5+対応、v4.0.0でBlender 3以前は非対応としている。対応バージョンの正確な範囲はREADME内で確定できない。実用・再現性は未確認。
 - [cc-blender-skill](entries/3d-motion/roble3-cc-blender-skill.md) — unverified / 動作と生成品質は独立に検証していない。作者資料でもClaude Codeでのスキル検出・振り分け、Blender 5.1.1以外の実機動作、Unrealへのインポートは検証範囲が限られる。発見投稿の参照動画からの編集可能プロジェクト再現は、本リポジトリの機能として確認できていない。
+- [RigAnything](entries/3d-motion/isabella98liu-riganything.md) — unverified / README記載の手順は独立に実行・再現確認していない。ライセンスはGitHub APIでunknownとされ、READMEにも記載がないため未確認。 GitHub APIでライセンスを確認できていません。
+- [Jiggle Physics](entries/3d-motion/naelstrof-blender-jiggle-physics.md) — unverified / README記載の機能・手順について、実用上の効果や再現性は独立に確認していない。
 - [Blender GameRig](entries/3d-motion/sam-tak-blendergamerig.md) — unverified / READMEのUnity向けFBX設定例はBlender 2.80とUnity 2019.1の組み合わせについての記述です。現在のバージョンで同じ結果になるかは資料から確認できません。
 - [Toyxyz Blender Retargeter](entries/3d-motion/toyxyz-toyxyz-blender-retargeter.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Lida-V/3DCharaMakeSkills-Lida](entries/3d-motion/lida-v-3dcharamakeskills-lida.md) — unverified / Lida Attribution License1.0は商用・改変・組込み・再配布を許すが再配布時は出典保持。制作物へのクレジットは不要という原チェック記録。外部API費用は別。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [CoLa3D: Composable Latent 3D Decomposition](entries/3d-motion/master-cai-cola3d.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Tripo3D Python SDK](entries/3d-motion/tripo-developer-tripo-python-sdk.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [Globes](entries/3d-motion/willwaltz-globes.md) — unverified / README記載の性能値・描画効果は作者の説明であり、独立した実測ではない。
 - [Blender Procedural Animation Skill](entries/3d-motion/remi-kailli-blender-procedural-animation-skill.md) — unverified / ライセンスはGitHub API上でunknown。作者報告の制作時間・品質・作例の再現性は独立検証されていない。 GitHub APIでライセンスを確認できていません。
 - [ComfyUI-InstantHMR — 写真・動画・ライブ人物モーション推定](entries/3d-motion/jtydhr88-comfyui-instanthmr.md) — unverified / コードはApache-2.0だが重みはSAM License。nano/tiny/small/mediumは追加で非商用限定。商用用途はmedium_commercialを選びSAM条件を確認する。投稿の約2.5ms/人・40fps超は作者の報告で測定条件やエンドツーエンド性能を当方は再現していない。 当方でインストール・動作・性能の実行検証はしていない。
@@ -4291,6 +4310,7 @@
 - [Cal.diy](entries/link-service/calcom-cal.diy.md) — unverified / READMEは個人・非本番利用を強く推奨し、サーバー管理、データベース管理、機密データの保護に関する知識が必要としている。商用・エンタープライズ用途への適合性はREADMEで推奨されていない。
 - [TelegramGroup](entries/link-service/azec4-telegramgroup.md) — unverified / 掲載されたボットやリンクの現在の稼働状況、一覧の網羅性は未確認。READMEには共有API ID/API hashと第三者サービスへの紹介リンクが含まれるため、利用前に公式情報と安全性を確認すること。 GitHub APIでライセンスを確認できていません。
 - [词光 · Word Atlas](entries/link-service/designfuchen-word-atlas.md) — unverified / READMEによると、語彙・例文・イラスト・録音は生成され、個別の人手確認は未実施のため誤りが含まれる可能性がある。公式オンライン版はリポジトリ版と独立して更新され、機能が異なる。
+- [BiliSail（哔帆）](entries/link-service/ckopoer-bilisail.md) — unverified / READMEの記載はプロジェクト側の説明であり、実用性や各プラットフォームでの動作を独立に検証したものではない。README上でもAndroid実機での実行・再生・ダウンロード・更新、macOSとiOSの実機起動・再生・署名等は未確認とされている。
 - [Openverse](entries/link-service/wordpress-openverse.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [Aura](links/link-service/aura.build-aura.md) — unverified / 未確認: (1) MCPのツール一覧・レート制限・1操作あたりのプロンプト消費量は、Auraアカウントなしではtools/listを取得できず未確認（未認証は401のみ確認）。(2) 公開REST API/CLIの有無は公式文書で確認できず、api.aura.build はサイトと同じHTMLを返すだけ。(3) テンプレート/コンポーネント/アセット数はページ間で記述が食い違う（料金ページFAQ: 5,000+テンプレート・2,800+コンポーネント・30,000+アセット、learn/introduction: 1000+テンプレート・1400+コンポーネント・20,000+アセット）ため数値は採用しない。(4) 月払い価格は料金ページのプラン設定（配信JSバンドル）から取得し、年払い額はページ表示のプロモ価格。年払い50%オフは期間限定表示で終了時期は不明。(5) MCPエンドポイントは初回probeで401を確認したが、再試行時に25秒タイムアウトした（一時的な可能性）。生成品質・出力の再現性は実生成していないため未評価。
 - [BT4G](links/link-service/bt4gprx.com-bt4g.md) — low-quality, unverified / 公式DMCA案内のTakedownページは、BT4GがDHT上のトレントを自動で索引し、索引対象を確認しないと説明している。検索結果に不適切または悪意ある内容が含まれる可能性がある。 公式ページによれば索引作成は自動で、掲載内容を事前確認しない。検索結果やリンク先の安全性・権利状態は保証されない。
@@ -4349,6 +4369,7 @@
 - [comfyui-mcp](entries/mcp-server/artokun-comfyui-mcp.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [Secure MCP Tunnel client](entries/mcp-server/openai-tunnel-client.md) — unverified / 一次資料で未確認: 技術背景。
 - [TouchDesigner MCP](entries/mcp-server/8beeeaaat-touchdesigner-mcp.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [MCP SuperAssistant G](entries/mcp-server/andrewngcanton-gif-mcp-superassistant-g.md) — unverified / README上で説明されている機能・効果は作者の記述であり、独立した実機検証は確認していない。WebCodex利用時はWebCodex DesktopまたはサービスとRunnerの起動、ログイン、対象プロジェクトの追加が前提とREADMEに記載。
 - [Godot MCP - Full Control](entries/mcp-server/tugcantopaloglu-godot-mcp.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [sandbox-mcp](entries/mcp-server/shanselman-sandbox-mcp.md) — unverified / 一次資料で未確認: 技術背景。
 - [Material Painter](entries/mcp-server/alla2001-material-painter.md) — unverified / 早期アクセス。アプリとMCPの動作は未検証。
@@ -4871,6 +4892,7 @@
 - [Enterprise System Design](entries/other/drhazemali-enterprise-system-design.md) — unverified / READMEにライセンス条件の記載がなく、ライセンスは確認できていません。 GitHub APIでライセンスを確認できていません。
 - [Portal 2 Source](entries/other/3kh0-portal-2.md) — unverified / READMEの管理者は、アーカイブが完全に正規のものかは確定できず、ビルドも完全性も検証していないと説明している。ライセンス欄は不明で、READMEはコードとアセットの権利がValveおよび各作者に属すると記載している。 GitHub APIでライセンスを確認できていません。
 - [失业了咋办？Andy 给你保姆级攻略](entries/other/aipmandy-how-to-survive-unemployment.md) — unverified / 政策の正確性・最新性、各地域での個別適用、計算結果の実用性や再現性は独立確認していない。README記載の政策核验日は北京・上海が2026-10-08、広州が2026-10-30。資格・金額・手続きは実際の申請時の公式情報と個人状況で確認が必要。
+- [CineFlow](entries/other/incldue-cineflow.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [NamiAgent](entries/other/aa1143-namiagent.md) — unverified / 最新リリース、テストの成功、デモと実モデルの動作、権限機構の実効性、モデルAPIの料金は未確認。著者は、権限機構で意図的な攻撃を防げないと明記している。
 - [KIKUmap](entries/other/tang1693-kikumap.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [chrome-capture](entries/other/paulirish-chrome-capture.md) — unverified / 性能・画質の数値と環境別のfpsはREADME内の作者によるベンチマーク・報告で、独立した実測ではありません。
@@ -4904,6 +4926,7 @@
 - [Image 2 Sculpt](entries/other/gokayfem-image-to-sculpt.md) — unverified / README gives a typical case cost of about $2; actual cost may vary with calls and the per-case budget. A fal API key is required for masks, depth, normals, and generated views; the README also describes a front-only path using a cut-out PNG and user-provided views.
 - [墨观 Inkstone](entries/other/konata9-inkstone.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [muse-tan](entries/other/nyanshiba-muse-tan.md) — unverified / Xの取得先は非公式・未文書化で、予告なく変更・廃止される可能性があります。Instagramの画像取得は公開埋め込みページを利用し、READMEはInstagramの規約が自動収集を禁じていると記載しています。Xの一括取得・ポーリング・取得内容の再配布もREADMEで禁止されています。
+- [pixora-icons](entries/other/tsora1603-pixora-icons.md) — unverified / Pixora Accentについて、作者はvibe-codedであり、エラーや視覚的な不整合が生じる可能性があると記載しています。他のレンダラーでは選択したアクセントカラーではなくベージュのフォールバックが表示される場合があります。
 - [豆包工作蓝皮书（DoubaoWork Guide）](entries/other/alephaitech-doubaoworkguide.md) — unverified / 製品の機能・画面・価格・権限・利用範囲は変更される可能性があり、READMEも具体的な操作では製品の現行版と公式説明を参照するよう案内している。
 - [Sakutto](entries/other/jammaru-sakutto.md) — unverified / 一次資料で未確認: 実行条件。
 - [Hyra Results](entries/other/tencent-hunyuan-hyra-results.md) — unverified / READMEでライセンス情報を確認できず、API上のライセンス値もunknown。利用・再配布条件は不明。各成果の独立再現や記載結果の妥当性は、このREADMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。
