@@ -1,5 +1,5 @@
 {
-  "count": 2673,
+  "count": 2676,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -49260,6 +49260,37 @@
       "summary": "READMEでは、Windows / macOS / Linux向けのリソースダウンロードツールとして紹介されています。動画、音声、画像、m3u8、ライブストリームなどを扱い、プロキシ経由でリソースを取得できます。対応プラットフォームとして微信视频号、小程序、抖音、快手、小红书、酷狗音乐、QQ音乐が挙げられています。出"
     },
     {
+      "name": "紫微斗数 · 开源排盘引擎",
+      "genre": "other",
+      "url": "https://github.com/Renhuai123/ziwei-doushu",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文はデータセットを「完整开源」と表現しているが、READMEではコードはMIT、データセットはCC BY 4.0、倪海厦の原話は非商用利用に限定と区別している。データセットの利用時は各ライセンス条件を確認すること。",
+      "repo": "Renhuai123/ziwei-doushu",
+      "stars": 20956,
+      "forks": 4080,
+      "open_issues": 4,
+      "size_kb": 58645,
+      "language": "TypeScript",
+      "created": "2026-05-01",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 79,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120881047055523920"
+      ],
+      "fetched_at": "2026-12-07T16:39:17.066197+00:00",
+      "path": "entries/other/renhuai123-ziwei-doushu.md",
+      "summary": "READMEによると、倪海厦《天纪》の教学体系に基づく紫微斗数の排盤システムで、排盤アルゴリズム、四化システム、格局知識庫、古籍原文データを含む。README記載のv4.0解読データセットは674,976命盤、8,774,688段、解凍後56.6 GBで、対象年は1950～2026年。これらはREADME上の説明であり"
+    },
+    {
       "name": "Filament",
       "genre": "other",
       "url": "https://github.com/google/filament",
@@ -57673,6 +57704,37 @@
       "fetched_at": "2026-11-17T23:19:26.106033+00:00",
       "path": "entries/other/requests-cache-requests-cache.md",
       "summary": "requestsのSessionに近い使い方でHTTP応答をキャッシュし、SQLite、Redis、MongoDB、DynamoDBなどの保存先に対応するとREADMEは説明しています。Cache-Controlヘッダーや独自の有効期限を設定できます。キャッシュ済み応答の速度はREADMEで「sub-milliseco"
+    },
+    {
+      "name": "Bonfire",
+      "genre": "other",
+      "url": "https://github.com/RafaelBarbosatec/bonfire",
+      "repo": "RafaelBarbosatec/bonfire",
+      "license": "MIT",
+      "stars": 1495,
+      "language": "Dart",
+      "created": "2020-03-13",
+      "updated": "2026-11-29",
+      "forks": 196,
+      "open_issues": 6,
+      "commits_30d": 81,
+      "commit_cadence": "daily",
+      "commits_90d": 81,
+      "size_kb": 352457,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/dextune/status/2120879290493673902"
+      ],
+      "fetched_at": "2026-12-07T16:35:55.558333+00:00",
+      "path": "entries/other/rafaelbarbosatec-bonfire.md",
+      "summary": "READMEによると、Flame上でRPG形式などのゲームを構築するためのライブラリ。GameComponentと小さなmixinを組み合わせ、Player、Enemy、Ally、Npc、装飾などを構成できる。Tiledマップ、複数マップの世界、衝突とポータル、ジョイスティック・キーボード・マウス入力、近接・遠距離攻撃"
     },
     {
       "name": "gpu-io",
@@ -73509,6 +73571,37 @@
       "fetched_at": "2026-11-12T11:15:34.259153+00:00",
       "path": "entries/video-gen/midrender-revideo.md",
       "summary": "TypeScriptでシーンを記述し、動画ファイルにレンダリングする。READMEには、プログラムから利用するヘッドレスレンダリングAPI、Reactプレイヤーでのブラウザプレビュー、動画・音声コンポーネント、音声出力とフレーム単位の同期が記載されている。"
+    },
+    {
+      "name": "Bang Motion",
+      "genre": "video-gen",
+      "url": "https://github.com/bangtutorial/bang-motion",
+      "repo": "bangtutorial/bang-motion",
+      "license": "MIT",
+      "stars": 3576,
+      "language": "HTML",
+      "created": "2026-09-05",
+      "updated": "2026-09-15",
+      "forks": 438,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1925,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが説明する機能・出力形式・対応エージェントは独立に動作確認していない。READMEに記載のない実用性や再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2120882634196652385"
+      ],
+      "fetched_at": "2026-12-07T16:46:14.305801+00:00",
+      "path": "entries/video-gen/bangtutorial-bang-motion.md",
+      "summary": "READMEでは、プロモーション動画、製品デモ、キネティックタイポグラフィ、解説動画などを、動画のように再生する単一のindex.htmlとして作成できると説明。任意のフレームからMP4を書き出す機能も記載されている。これらはREADMEの説明であり、独立した実動作確認はしていない。"
     },
     {
       "repo": "0xsline/OpenChatCut",
