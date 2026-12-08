@@ -1,5 +1,5 @@
 {
-  "count": 2744,
+  "count": 2751,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8009,6 +8009,37 @@
       "type": "repo",
       "path": "entries/agent-framework/vercel-labs-agent-desktop.md",
       "summary": "デスクトップアプリを AI エージェントから操作するための CLI / C ライブラリ。スクリーンショットも画像の位置合わせも使わず、OS のアクセシビリティツリーを読んで「操作できる要素」を ref 付きの JSON で返す。"
+    },
+    {
+      "name": "Stagehand",
+      "genre": "agent-framework",
+      "url": "https://github.com/browserbase/stagehand",
+      "repo": "browserbase/stagehand",
+      "license": "MIT",
+      "stars": 26287,
+      "language": "TypeScript",
+      "created": "2024-03-24",
+      "updated": "2026-12-08",
+      "forks": 1860,
+      "open_issues": 498,
+      "commits_30d": 84,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 208018,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はStagehandをウェブサイトのフロー・UX・アクセシビリティ・性能問題の検出に使えると述べているが、添付READMEではテスト機能やアクセシビリティ・性能検査の手順を確認できない。これらの用途と効果は未確認。READMEの使用例も実機での動作は未確認。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121011405646381129"
+      ],
+      "fetched_at": "2026-12-08T17:46:12.768076+00:00",
+      "path": "entries/agent-framework/browserbase-stagehand.md",
+      "summary": "READMEはStagehandをブラウザーエージェント向けSDKと説明し、observe()による要素の観察、act()による操作、extract()によるスキーマ検証付きデータ抽出の例を掲載している。ログイン後に請求ページを開き、請求書データを抽出する例もある。元投稿にあるウェブサイトのテスト、アクセシビリティ検査"
     },
     {
       "name": "Activepieces",
@@ -19216,6 +19247,24 @@
       "path": "articles/2026-10-13-tokenspeed-team-tokenspeed-qwen3.8-flash-next.md"
     },
     {
+      "name": "Top Chinese Frontier AI Models Carry the Fingerprint of Export-Controlled NVIDIA Blackwell GPUs",
+      "genre": "article",
+      "url": "https://unemploymentlabs.com/checkpoint-forensics",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Blackwellの初期化指紋は、同じGPUで学習したことを支持するが、それ自体では学習に使われたGPU、設置場所、輸出規制違反を証明しない。記事はAMD構成などの代替可能性と、推定に必要な仮定も記載している。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121006978038411448"
+      ],
+      "fetched_at": "2026-12-08T17:42:52.880040+00:00",
+      "path": "articles/2026-11-12-author-top-chinese-frontier-ai-models-carry-the-fingerprint-of-export-controlled-nvidia.md"
+    },
+    {
       "name": "Towards Foundation Decision Models: Drex",
       "genre": "article",
       "url": "https://arxiv.org/pdf/2611.07854",
@@ -22141,6 +22190,37 @@
       "type": "repo",
       "path": "entries/coding-agent/colbymchenry-codegraph.md",
       "summary": "コードベースを「事前索引化した知識グラフ」にして、MCP サーバー経由でエージェントに渡す。シンボル・呼び出しエッジ・依存関係を1回の問い合わせで返すため、エージェントはファイルを総当たりで読まなくて済む。"
+    },
+    {
+      "name": "Free Claude Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "repo": "Alishahryar1/free-claude-code",
+      "license": "unknown",
+      "stars": 78180,
+      "language": "Python",
+      "created": "2026-01-28",
+      "updated": "2026-12-07",
+      "forks": 12189,
+      "open_issues": 476,
+      "commits_30d": 74,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 19919,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料枠の提供状況と利用上限はプロバイダーが管理し、変更される。特定のモデルの恒常的な無料利用や、無料利用の条件はREADMEからは確定できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121003856280657921"
+      ],
+      "fetched_at": "2026-12-08T17:42:58.527580+00:00",
+      "path": "entries/coding-agent/alishahryar1-free-claude-code.md",
+      "summary": "READMEによると、複数のコーディングエージェントを複数のモデルプロバイダーへ接続し、Claude Code、Codexなどから利用できる。対応ハーネスは12種類、プロバイダーは61種類と記載されている。"
     },
     {
       "name": "AI Job Search",
@@ -31981,6 +32061,35 @@
       "summary": "AIアプリのLLM呼び出し、検索、埋め込み、エージェントの動作などをトレースし、ログやユーザーセッションを調査・デバッグできる。プロンプトの管理・バージョン管理、LLM-as-a-judgeやコード評価などの評価、データセットと実験、メトリクス・ダッシュボード・アラート、モデルプロバイダー向けAI Gatewayを提供"
     },
     {
+      "name": "Lighthouse",
+      "genre": "eval",
+      "url": "https://github.com/GoogleChrome/lighthouse",
+      "repo": "GoogleChrome/lighthouse",
+      "license": "Apache-2.0",
+      "stars": 31338,
+      "language": "JavaScript",
+      "created": "2016-03-08",
+      "updated": "2026-12-08",
+      "forks": 9816,
+      "open_issues": 424,
+      "commits_30d": 84,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 374602,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121011405646381129"
+      ],
+      "fetched_at": "2026-12-08T17:46:56.393086+00:00",
+      "path": "entries/eval/googlechrome-lighthouse.md",
+      "summary": "公式READMEによると、Lighthouseはウェブアプリやウェブページを分析し、パフォーマンス指標と開発上のベストプラクティスに関する情報を収集します。CLIではperformance、accessibility、best-practices、SEOカテゴリの監査を指定できます。"
+    },
+    {
       "repo": "promptfoo/promptfoo",
       "name": "promptfoo",
       "genre": "eval",
@@ -32079,6 +32188,37 @@
       "type": "repo",
       "path": "entries/eval/nvidia-garak.md",
       "summary": "LLM を対象に、ハルシネーション、データ漏洩、プロンプトインジェクション、誤情報、有害出力、ジェイルブレイクなどの弱点をプローブ（検査プロンプト群）で試し、検出器の判定と失敗率をレポートする CLI。"
+    },
+    {
+      "name": "axe-core",
+      "genre": "eval",
+      "url": "https://github.com/dequelabs/axe-core",
+      "repo": "dequelabs/axe-core",
+      "license": "MPL-2.0",
+      "stars": 7994,
+      "language": "HTML",
+      "created": "2015-06-10",
+      "updated": "2026-12-08",
+      "forks": 1026,
+      "open_issues": 510,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 92,
+      "size_kb": 23860,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121011405646381129"
+      ],
+      "fetched_at": "2026-12-08T17:46:31.629454+00:00",
+      "path": "entries/eval/dequelabs-axe-core.md",
+      "summary": "公式READMEでは、axe-coreはWebサイトやHTMLベースのUIのアクセシビリティ検査エンジンと説明されている。テストでUIが表示・公開された時点にaxe.run()を呼び出し、violationsがあればエラーにする例が掲載されている。READMEによると、WCAG 2.0、2.1、2.2のルールとベストプ"
     },
     {
       "repo": "Tencent/AI-Infra-Guard",
@@ -72597,6 +72737,27 @@
       "summary": "Irodori-TTS-v4.1-Small、Irodori-TTS-v4-Largeと各公式量子化版を使い、ComfyUIから日本語音声を生成します。テキストのみ、キャプション、参照音声、Speaker Inversionを組み合わせる6モードに対応。複数の参照音声の選択・順序指定、学習済みLoRAの適用、長文の分割"
     },
     {
+      "name": "ACE Music",
+      "genre": "tts-audio",
+      "url": "https://acemusic.ai/",
+      "pricing": "freemium",
+      "pricing_detail": "公式料金ページではFree $0（1日4曲、ダウンロード不可、商用利用権なし）、Creatorは年払い時の月額換算$7.90、Artistは年払い時の月額換算$16.58。ACE Music v1は通常1回4クレジットで2曲。ACE-Step v1.5は無制限生成・MP3ダウンロード可と記載。年払い表示の月額換算で、年額請求。2026-12-08確認。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が紹介したACE Music v1の重み公開時期「数週間以内」は、確認した公式ページでは裏付けられない。公式ページは別モデルのACE Music v1 Flashを2026年後半に公開予定としている。ランキングは公式説明上、AA-Music-Vocal v1.1のブラインド聴取評価であり、全ジャンル・全機能の優位を示すものではない。",
+      "type": "link",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/_ryu15_/status/2121011443214762479"
+      ],
+      "fetched_at": "2026-12-08T17:49:04Z",
+      "path": "links/tts-audio/acemusic.ai-ace-music.md",
+      "summary": "テキストの説明、歌詞、録音したメロディや演奏した音などをもとに楽曲を生成するWebサービス。"
+    },
+    {
       "name": "ComfyUI MultiTrack Audio",
       "genre": "tts-audio",
       "url": "https://github.com/supermind-poster/ComfyUI-MultiTrackAudio",
@@ -74580,6 +74741,37 @@
       "fetched_at": "2026-12-03T23:16:56.471308+00:00",
       "path": "entries/video-gen/mutonby-openshorts.md",
       "summary": "READMEによると、YouTubeリンクまたは動画ファイルから、場面選択、9:16への再構成、字幕、フック文、スコア、各プラットフォーム向けタイトルを含むクリップを生成する。クリップ編集、AIアクターを使うUGC動画生成、YouTube向けタイトル・サムネイル・説明文の作成機能も記載されている。機能説明は配布者の記述"
+    },
+    {
+      "name": "NVlabs/Sana — SANA-Video 2.5",
+      "genre": "video-gen",
+      "url": "https://github.com/NVlabs/Sana",
+      "repo": "NVlabs/Sana",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "created": "2024-10-11",
+      "updated": "2026-12-07",
+      "forks": 824,
+      "open_issues": 137,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 25,
+      "size_kb": 185426,
+      "archived": false,
+      "stars": 10000,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/eternityspring/status/2130119482773545019"
+      ],
+      "fetched_at": "2026-12-08T17:35:19.967232+00:00",
+      "path": "entries/video-gen/nvlabs-sana.md",
+      "summary": "公式READMEによると、SANA-Video 2.5はテキストから768pの動画を同期ステレオ音声付きで生成する。READMEには学習・推論コード、基盤モデル、4/8ステップモデルが公開されたとある。"
     },
     {
       "name": "Robust Video Matting (RVM)",
