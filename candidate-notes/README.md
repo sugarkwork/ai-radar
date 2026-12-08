@@ -98,6 +98,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2130057112781025505)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2129835527386112358)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: lufei1997hb の投稿](https://x.com/lufei1997hb/status/2129878511452369288)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: lotar_vk の投稿](https://x.com/lotar_vk/status/2129693836557353210)
@@ -129,6 +131,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: dotey の投稿](https://x.com/dotey/status/2120961974519398535)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/scottbolinger/status/2120897438001283512>。
+- [X: dextune の投稿](https://x.com/dextune/status/2129999380279112114)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/nirholas/three.ws>。
 - [X: dextune の投稿](https://x.com/dextune/status/2120920809120428254)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -153,6 +157,8 @@
 - [X: blackright0 の投稿](https://x.com/blackright0/status/2130133659688878503)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/FFmpeg/FFmpeg>。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120971392002777553)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120925590886736115)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120895140537507860)
@@ -203,6 +209,8 @@
 - [X: VIDRAFT_ai の投稿](https://x.com/VIDRAFT_ai/status/2120971016017150291)
   - 元リンクと提案された掲載種別が一致しません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Untethered_X の投稿](https://x.com/Untethered_X/status/2130193264666124330)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2129750239166988702)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: TONGYI_SpeechAI の投稿](https://x.com/TONGYI_SpeechAI/status/2129837738463760657)
@@ -213,6 +221,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: Ryrenz の投稿](https://x.com/Ryrenz/status/2120881552196333686)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/storytold/wordcraft>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120973657107579257)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120966107091943760)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120951007588778221)
@@ -236,6 +246,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2120906897326735490)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: PopCrave の投稿](https://x.com/PopCrave/status/2120973454866543042)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2130031441115533465)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: PawelHuryn の投稿](https://x.com/PawelHuryn/status/2129898380646027420)
@@ -285,6 +297,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: LenaGhio の投稿](https://x.com/LenaGhio/status/2130039726962802807)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: ItsmeAjayKV の投稿](https://x.com/ItsmeAjayKV/status/2130055458203537613)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2129797303674548510)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HowToPrompt__ の投稿](https://x.com/HowToPrompt__/status/2129928449519419426)
@@ -340,9 +354,13 @@
 - [X: 1yoursashh の投稿](https://x.com/1yoursashh/status/2120107612549312680)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: 0xnoonez の投稿](https://x.com/0xnoonez/status/2120131699031908712)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: 0xclayo の投稿](https://x.com/0xclayo/status/2120129460254933035)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/gokayfem/shader-skills>。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
+- [X: 0x_rody の投稿](https://x.com/0x_rody/status/2130025491423691228)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: 0x0SojalSec の投稿](https://x.com/0x0SojalSec/status/2129947826549604672)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Synchopate/DeepSeek-V4-Flash-0731-MaxQ-v4-64GB-CPU-GGUF>。
 ## 2026-12-07（日本時間）
