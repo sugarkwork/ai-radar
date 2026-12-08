@@ -1,5 +1,5 @@
 {
-  "count": 2741,
+  "count": 2744,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -54711,6 +54711,37 @@
       "summary": "READMEでは、Kdenliveを動画編集ソフトと説明し、シンプルな動画から複雑なプロジェクトまでの編集に使えるとしている。機能の詳細やチュートリアルは公式サイトを案内している。"
     },
     {
+      "name": "Asspp",
+      "genre": "other",
+      "url": "https://github.com/Lakr233/Asspp",
+      "repo": "Lakr233/Asspp",
+      "license": "MIT",
+      "stars": 6138,
+      "language": "Swift",
+      "created": "2024-07-12",
+      "updated": "2026-10-20",
+      "forks": 684,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 10838,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は、GUIDを機密情報として扱い、主要なApple IDを使わないよう注意している。アカウント停止やActivation Lockの可能性についてREADMEは未確認と明記しており、プロトコルの将来の有効性も保証されていない。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121002345899438551"
+      ],
+      "fetched_at": "2026-12-08T16:42:08.692565+00:00",
+      "path": "entries/other/lakr233-asspp.md",
+      "summary": "公式READMEは、複数地域のApp Storeを閲覧・検索し、複数Apple IDを管理し、IPAをダウンロードして管理し、アプリの過去バージョンを取得できると説明している。作者の説明する機能であり、独立した動作確認ではない。"
+    },
+    {
       "type": "repo",
       "name": "Sandstorm（アイドル状態のエージェントsandboxをスナップショットして1台に数千個載せる）",
       "genre": "other",
@@ -56517,6 +56548,37 @@
       "last_release_at": "2022-07-09",
       "path": "entries/other/achillean-shodan-python.md",
       "summary": "READMEは、Shodanの検索、IP情報の高速・一括照会、リアルタイムのストリーミングAPI、ネットワークアラート管理、Exploit検索API、データの一括ダウンロード、Shodan DNS DBのドメイン情報参照、およびコマンドラインインターフェースを機能として挙げている。これらはREADMEの説明であり、独立"
+    },
+    {
+      "name": "StikDebug",
+      "genre": "other",
+      "url": "https://github.com/StikDebug/StikDebug",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿が述べる脱獄・TrollStore不要の位置変更手順、およびiOS 17.4以降向け自署ツールとの組み合わせは、このREADMEでは確認できない。位置シミュレーターの実用性・再現性も未確認。",
+      "repo": "StikDebug/StikDebug",
+      "stars": 3444,
+      "forks": 349,
+      "open_issues": 5,
+      "size_kb": 308959,
+      "language": "Swift",
+      "created": "2025-03-27",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 11,
+      "commits_90d": 60,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121000584778232177"
+      ],
+      "fetched_at": "2026-12-08T16:40:20.685109+00:00",
+      "path": "entries/other/stikdebug-stikdebug.md",
+      "summary": "公式READMEは、端末のGPS位置をシミュレートする「Location Simulator」を機能として挙げている。READMEには位置変更の具体的な操作手順はない。"
     },
     {
       "name": "gputaskman",
@@ -61474,6 +61536,37 @@
       "last_release_at": "",
       "path": "entries/other/amirmushichge-pixel-plays.md",
       "summary": "ボッチャ、橋からの飛び込み、洗濯物入れ、テニス、スケートボードの5本を収録。READMEには公開プレイ先が掲載されている。"
+    },
+    {
+      "name": "ProxyPin WLOC 响应重写脚本",
+      "genre": "other",
+      "url": "https://github.com/FFF686868/proxypin-wloc-spoofer",
+      "repo": "FFF686868/proxypin-wloc-spoofer",
+      "license": "MIT",
+      "stars": 549,
+      "language": "JavaScript",
+      "created": "2026-06-20",
+      "updated": "2026-07-14",
+      "forks": 89,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2004,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は勤怠等での利用を述べるが、READMEはサービスの欺瞞や本番環境での位置偽装を禁止している。スクリプトの実用性・再現性は独立に確認していない。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121000584778232177"
+      ],
+      "fetched_at": "2026-12-08T16:40:22.762028+00:00",
+      "path": "entries/other/fff686868-proxypin-wloc-spoofer.md",
+      "summary": "READMEによると、ProxyPinでAppleのWLOC応答を捕捉し、元のバイナリ応答内の経緯度フィールドを書き換えるJavaScriptスクリプト。gzip応答に対応し、デバッグ情報をレスポンスヘッダーに出力する。GPSハードウェアの読み取り値を直接変更するものではなく、GPS信号が強い場合はiOSが実際のGPS"
     },
     {
       "name": "追客 · Trackr",
