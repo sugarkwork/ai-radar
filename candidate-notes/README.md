@@ -46,6 +46,8 @@
 - [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2129974866900320510)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
+- [X: fawnunwrap の投稿](https://x.com/fawnunwrap/status/2129946536142688380)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: eternityspring の投稿](https://x.com/eternityspring/status/2130119482773545019)
   - 元リンクと提案された掲載種別が一致しません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -67,6 +69,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED>。
 - [X: _ryu15_ の投稿](https://x.com/_ryu15_/status/2121011443214762479)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ViC305 の投稿](https://x.com/ViC305/status/2130048453971726773)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Tono_Ken3 の投稿](https://x.com/Tono_Ken3/status/2129916577198076382)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121018956077056225)
@@ -74,6 +78,8 @@
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120991498493943950)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/joshmillgate/status/2120001344237097184>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/joshmillgate/status/2120001344237097184>。
+- [X: OrcaRouter の投稿](https://x.com/OrcaRouter/status/2129817976018964660)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated>。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120999672869523457)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/thinkingmachines/Inkling-2-Small>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/thinkingmachines/Inkling-2-Small>。
