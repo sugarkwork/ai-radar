@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2722 件 — リポジトリ 2008, リンク集 149, 記事 496, モデル 55, プロンプト 14 / ⚑ 要確認 2316 件
+収録 2724 件 — リポジトリ 2010, リンク集 149, 記事 496, モデル 55, プロンプト 14 / ⚑ 要確認 2318 件
 
-## リポジトリ（2008）
+## リポジトリ（2010）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1157,7 +1157,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-08 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-08 | MIT |
 
-### 動画生成パイプライン（181）
+### 動画生成パイプライン（182）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1266,6 +1266,7 @@
 | [tela](entries/video-gen/sfumato-ai-tela.md) ⚑ | 631 | 66 | 毎日 | 100+ | 2026-12-06 | 2026-12-06 | 2026-12-08 | unknown |
 | [Hy-Nomas](entries/video-gen/tencent-hunyuan-hy-nomas.md) ⚑ | 627 | 61 | 月次 | 1 | 2026-11-12 | 2026-12-07 | 2026-12-08 | unknown |
 | [vibe-knowledge](entries/video-gen/andyhuo520-vibe-knowledge.md) ⚑ | 613 | 92 | 月次 | 3 | 2026-10-28 | 2026-11-10 | 2026-12-08 | MIT |
+| [Vidu S3](entries/video-gen/shengshu-ai-vidu-s3.md) ⚑ | 565 | 78 | 週次 | 6 | 2026-12-07 | 2026-12-08 | 2026-12-08 | unknown |
 | [ai-video-marker](entries/video-gen/lanqiao-luca-ai-video-marker.md) ⚑ | 551 | 13 | 毎日 | 49 | 2026-12-01 | 2026-12-02 | 2026-12-08 | MIT |
 | [Vidu S](entries/video-gen/shengshu-ai-vidu-s.md) ⚑ | 523 | 15 | 月次 | 0 | 2026-09-20 | 2026-11-22 | 2026-12-08 | unknown |
 | [ComfyUI-piFlow](entries/video-gen/lakonik-comfyui-piflow.md) ⚑ | 511 | 42 | 週次 | 14 | 2026-11-23 | 2026-11-28 | 2026-12-08 | Apache-2.0 |
@@ -1511,7 +1512,7 @@
 | [Lida-V/LidaAngelToon](entries/3d-motion/lida-v-lidaangeltoon.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-08 | NOASSERTION |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-08 | Apache-2.0 |
 
-### モデル推論・配信（97）
+### モデル推論・配信（98）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1593,6 +1594,7 @@
 | [D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding](entries/model-serving/fudan-generative-vision-d3d.md) ⚑ | 29 | 2 | 毎日 | 20 | 2026-11-08 | 2026-11-23 | 2026-12-08 | MIT |
 | [Shifter](entries/model-serving/yufenghuang-shifter.md) ⚑ | 27 | 3 | 月次 | 2 | 2026-11-28 | 2026-11-30 | 2026-12-08 | Apache-2.0 |
 | [Solv3R demo](entries/model-serving/filliptm-solv3r-demo.md) ⚑ | 25 | 1 | 月次 | 1 | 2026-11-09 | 2026-11-23 | 2026-12-08 | Apache-2.0 |
+| [Qwen4-35B-A3B MTP](entries/model-serving/sudoingx-qwen4-35b-mtp.md) ⚑ | 22 | 6 | 週次 | 4 | 2026-12-06 | 2026-12-08 | 2026-12-08 | Apache-2.0 |
 | [finetune-inkling-2-mini](entries/model-serving/drost-ai-finetune-inkling-2-mini.md) ⚑ | 22 | 1 | 月次 | 1 | 2026-11-30 | 2026-12-01 | 2026-12-08 | MIT |
 | [ModelScope GPU Guide](entries/model-serving/mingzi206-gh-modelscope-gpu-guide.md) ⚑ | 20 | 3 | 月次 | 2 | 2026-11-10 | 2026-11-27 | 2026-12-08 | MIT |
 | [LexiSuite](entries/model-serving/w61k3r-lexisuite-releases.md) ⚑ | 17 | 0 | 毎日 | 47 | 2026-11-24 | 2026-11-24 | 2026-12-08 | unknown |
@@ -4583,6 +4585,7 @@
 - [D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding](entries/model-serving/fudan-generative-vision-d3d.md) — unverified / ベンチマーク表の性能値はREADME記載の条件下での報告であり、独立検証はしていない。GPUやモデルの必要容量など、README抜粋で確認できない実行条件は不明。
 - [Shifter](entries/model-serving/yufenghuang-shifter.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Solv3R demo](entries/model-serving/filliptm-solv3r-demo.md) — unverified / モデルの利用条件はデモコードのApache-2.0ライセンスと異なります。READMEによると、Solv3Rの重みは非商用の研究・評価用途のみ、SHARPのチェックポイントは研究用途のみです。
+- [Qwen4-35B-A3B MTP](entries/model-serving/sudoingx-qwen4-35b-mtp.md) — unverified / 元投稿にある多言語の串語種・乱码を直すLoRA補丁と、MTPとの併用効果は、このリポジトリのREADMEでは確認できないため、本記事の確認済み情報に含めない。
 - [finetune-inkling-2-mini](entries/model-serving/drost-ai-finetune-inkling-2-mini.md) — unverified / 性能・速度・コストの数値はREADME記載の作者報告であり、独立検証は未確認。
 - [ModelScope GPU Guide](entries/model-serving/mingzi206-gh-modelscope-gpu-guide.md) — unverified / 無料 GPU の提供条件・実際の GPU は利用時に確認が必要。Cloudflare Quick Tunnel は公式資料上 SSE 非対応で、ストリーミングには SSE 対応の HTTPS 入口が必要。README に記載の過去の成功は再現を保証しない。
 - [LexiSuite](entries/model-serving/w61k3r-lexisuite-releases.md) — unverified / GitHub APIのライセンス情報はunknownです。READMEには個人利用無料・商用$100/年との記載がありますが、ライセンス条件の詳細は確認できていません。README内の性能値や動作報告は配布者の記述で、独立した実測ではありません。 GitHub APIでライセンスを確認できていません。
@@ -5415,6 +5418,7 @@
 - [tela](entries/video-gen/sfumato-ai-tela.md) — unverified / READMEの速度・VRAM・品質の数値は作者側が示すベンチマーク結果で、独立した再測定はしていない。利用可能なREADME本文がQuickstartの手順部分を含まないため、最短手順の詳細は確認できていない。 GitHub APIでライセンスを確認できていません。
 - [Hy-Nomas](entries/video-gen/tencent-hunyuan-hy-nomas.md) — unverified / README記載の性能・動作条件は独立実測していない。投稿が述べる生成品質や探索体験の実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [vibe-knowledge](entries/video-gen/andyhuo520-vibe-knowledge.md) — unverified / READMEと公開リリースの記載を確認。コードの実行、サンプルの視聴、出典の正確性、画質、処理時間、質検の検出精度、OS別の動作、外部サービスの現行料金は未検証。公開リリースの一覧で最新版タグを確認し、正確な公開日時は未確認。
+- [Vidu S3](entries/video-gen/shengshu-ai-vidu-s3.md) — unverified / 投稿者は重みとコードをすべて公開したと述べているが、READMEでは重みの利用にHugging Faceアカウント、重みへのアクセス権、T5Gemmaの利用条件への同意が必要とされる。投稿者が述べるライブ配信の具体的な操作や品質は独立に確認していない。 GitHub APIでライセンスを確認できていません。
 - [ai-video-marker](entries/video-gen/lanqiao-luca-ai-video-marker.md) — unverified / Windows/Linuxでの実行は未実測とREADMEに記載。画像・音声生成、音声、画像から動画への変換、剪映の機能は利用者の助手やローカル環境に依存する。
 - [Vidu S](entries/video-gen/shengshu-ai-vidu-s.md) — unverified / ライセンスはGitHub APIの取得値でunknownです。 GitHub APIでライセンスを確認できていません。
 - [ComfyUI-piFlow](entries/video-gen/lakonik-comfyui-piflow.md) — unverified / READMEはモデル自体のライセンスが各モデル固有であると説明しているが、各モデルの利用条件はここでは確認していない。

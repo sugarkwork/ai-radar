@@ -1,5 +1,5 @@
 {
-  "count": 2722,
+  "count": 2724,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -45811,6 +45811,37 @@
       "summary": "Solv3RモデルをGPUで実行し、ソルバーの進行に伴うカメラ移動、点群の収束、状態変化を表示します。画像・動画・Webカメラを入力でき、点群やカメラ情報のダウンロード、Gaussian splatsの生成、学習に使わない視点でのスコア表示にも対応するとREADMEに記載されています。"
     },
     {
+      "name": "Qwen4-35B-A3B MTP",
+      "genre": "model-serving",
+      "url": "https://github.com/sudoingX/qwen4-35b-mtp",
+      "repo": "sudoingX/qwen4-35b-mtp",
+      "license": "Apache-2.0",
+      "stars": 22,
+      "language": "Shell",
+      "created": "2026-12-06",
+      "updated": "2026-12-06",
+      "forks": 6,
+      "open_issues": 4,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 26,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿にある多言語の串語種・乱码を直すLoRA補丁と、MTPとの併用効果は、このリポジトリのREADMEでは確認できないため、本記事の確認済み情報に含めない。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/xiangxiang103/status/2129914303017038022"
+      ],
+      "fetched_at": "2026-12-08T10:43:24.589076+00:00",
+      "path": "entries/model-serving/sudoingx-qwen4-35b-mtp.md",
+      "summary": "UnslothのQwen4-35B-A3B GGUFに含まれるMTP予測ヘッドを、llama.cppの起動フラグで有効化する手順を紹介する。READMEにはRTX 3090とRTX 5090 laptopでの比較結果があるが、これは作者による報告。"
+    },
+    {
       "name": "finetune-inkling-2-mini",
       "genre": "model-serving",
       "url": "https://github.com/drost-ai/finetune-inkling-2-mini",
@@ -76077,6 +76108,37 @@
       "fetched_at": "2026-11-10T10:56:31+00:00",
       "path": "entries/video-gen/andyhuo520-vibe-knowledge.md",
       "summary": "題材の調査、出典表と台本の作成、ナレーション、コードによる1080p60の逐次フレーム描画、品質チェック、公開用素材の準備を対話で進める。READMEはOCRによる照合、音量、フレームの静止、BGMの検査を記載している。"
+    },
+    {
+      "name": "Vidu S3",
+      "genre": "video-gen",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "repo": "shengshu-ai/Vidu-S3",
+      "license": "unknown",
+      "stars": 565,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "forks": 78,
+      "open_issues": 1,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 43253,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は重みとコードをすべて公開したと述べているが、READMEでは重みの利用にHugging Faceアカウント、重みへのアクセス権、T5Gemmaの利用条件への同意が必要とされる。投稿者が述べるライブ配信の具体的な操作や品質は独立に確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/jackchen1919/status/2129950852349858040"
+      ],
+      "fetched_at": "2026-12-08T10:42:45.012597+00:00",
+      "path": "entries/video-gen/shengshu-ai-vidu-s3.md",
+      "summary": "公式READMEによると、Avatarは肖像を口の動きや身体の動きと合わせてアニメーション化し、話しかけたり小道具を持つよう指示したりできます。Editingはテキストや参照画像を使い、カメラ映像または録画映像の外見・小道具・周囲をリアルタイムに編集します。ProとMiniのバックボーンおよびタスク別Refinerが記"
     },
     {
       "name": "ai-video-marker",
