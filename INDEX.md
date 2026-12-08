@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2751 件 — リポジトリ 2031, リンク集 151, 記事 500, モデル 55, プロンプト 14 / ⚑ 要確認 2343 件
+収録 2752 件 — リポジトリ 2032, リンク集 151, 記事 500, モデル 55, プロンプト 14 / ⚑ 要確認 2344 件
 
-## リポジトリ（2031）
+## リポジトリ（2032）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（605）
+### その他（606）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -73,6 +73,7 @@
 | [SearXNG](entries/other/searxng-searxng.md) ⚑ | 40,099 | 3,657 | 毎日 | 69 | 2026-12-01 | 2026-12-02 | 2026-12-08 | AGPL-3.0 |
 | [LangExtract](entries/other/google-langextract.md) ⚑ | 39,451 | 2,774 | 毎日 | 27 | 2026-12-01 | 2026-12-03 | 2026-12-08 | Apache-2.0 |
 | [PDFMathTranslate](entries/other/pdfmathtranslate-pdfmathtranslate.md) ⚑ | 38,342 | 3,433 | 毎日 | 100+ | 2026-11-10 | 2026-11-10 | 2026-12-08 | AGPL-3.0 |
+| [CasaOS](entries/other/icewhaletech-casaos.md) ⚑ | 37,823 | 2,233 | 月次 | 1 | 2026-11-17 | 2026-12-08 | 2026-12-08 | Apache-2.0 |
 | [MediaPipe](entries/other/google-ai-edge-mediapipe.md) ⚑ | 37,785 | 6,243 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-08 | Apache-2.0 |
 | [Recordly](entries/other/webadderallorg-recordly.md) ⚑ | 37,435 | 3,103 | 毎日 | 100+ | 2026-11-24 | 2026-11-25 | 2026-12-08 | AGPL-3.0 |
 | [TimesFM](entries/other/google-research-timesfm.md) ⚑ | 35,716 | 3,513 | 毎日 | 50 | 2026-11-13 | 2026-11-27 | 2026-12-08 | Apache-2.0 |
@@ -4717,6 +4718,7 @@
 - [SearXNG](entries/other/searxng-searxng.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [LangExtract](entries/other/google-langextract.md) — unverified / 提示されたREADMEでは、日本語を含む対応言語の範囲は確認できない。
 - [PDFMathTranslate](entries/other/pdfmathtranslate-pdfmathtranslate.md) — unverified / 翻訳精度、レイアウトの保持度、実行速度、実験的OCRの品質、CLIとMCPの動作は独立検証していない。mainブランチの記載と配布版の機能差、最新リリースのタグと公開日時、翻訳サービスごとの料金とデータ取扱条件は未確認。
+- [CasaOS](entries/other/icewhaletech-casaos.md) — unverified / 投稿にある「30分で構築」「月42ドルの節約」や、Netflix・Google Photos・Dropbox・1Passwordの代替としての効果はREADMEで確認できない。ImmichとVaultwardenの掲載もREADMEでは確認できない。
 - [MediaPipe](entries/other/google-ai-edge-mediapipe.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Recordly](entries/other/webadderallorg-recordly.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [TimesFM](entries/other/google-research-timesfm.md) — unverified / TimesFM 3.0のダウンロード済み重みは非商用・非本番利用に限定される。商用・本番利用は、認可されたGoogle Cloudサービス経由で許可されるとREADMEに記載。コードと2.5までの重みはApache-2.0。

@@ -1,5 +1,5 @@
 {
-  "count": 2751,
+  "count": 2752,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -49256,6 +49256,37 @@
       "fetched_at": "2026-11-10T11:46:50+00:00",
       "path": "entries/other/pdfmathtranslate-pdfmathtranslate.md",
       "summary": "科学論文などのPDFを翻訳する。公式READMEでは数式、図表、目次、注釈を保持する設計としており、翻訳先のサービスにはGoogle、DeepL、Ollama、OpenAIなどを選べる。"
+    },
+    {
+      "name": "CasaOS",
+      "genre": "other",
+      "url": "https://github.com/IceWhaleTech/CasaOS",
+      "repo": "IceWhaleTech/CasaOS",
+      "license": "Apache-2.0",
+      "stars": 37823,
+      "language": "Go",
+      "created": "2021-09-26",
+      "updated": "2026-11-17",
+      "forks": 2233,
+      "open_issues": 849,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 181044,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「30分で構築」「月42ドルの節約」や、Netflix・Google Photos・Dropbox・1Passwordの代替としての効果はREADMEで確認できない。ImmichとVaultwardenの掲載もREADMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121015936274571588"
+      ],
+      "fetched_at": "2026-12-08T18:40:08.149721+00:00",
+      "path": "entries/other/icewhaletech-casaos.md",
+      "summary": "公式READMEは、ホーム向けUI、アプリストアからのワンクリックインストール、Dockerアプリの導入、ドライブ・ファイル管理などを機能として挙げている。例としてNextcloud、HomeAssistant、AdGuard、Jellyfinを記載し、Dockerエコシステムから多数のアプリを導入できるとしている。出"
     },
     {
       "name": "MediaPipe",
