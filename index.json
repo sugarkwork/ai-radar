@@ -1,5 +1,5 @@
 {
-  "count": 2734,
+  "count": 2737,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -33808,6 +33808,37 @@
       "summary": "READMEによると、11個のClaudeスキルで株価チャートのスキャン、ニュース監視、エントリーと決済の計画、過去データを使った取引シミュレーション、予算・リスク確認、承認後の注文処理、価格アラート、決算情報や議員の株取引開示の確認を行います。注文処理は利用者の承認を前提とし、ペーパートレードが初期設定です。"
     },
     {
+      "name": "stock",
+      "genre": "finance-quant",
+      "url": "https://github.com/Rockyzsu/stock",
+      "repo": "Rockyzsu/stock",
+      "license": "BSD-3-Clause",
+      "stars": 9228,
+      "language": "Python",
+      "created": "2016-04-04",
+      "updated": "2026-04-17",
+      "forks": 1699,
+      "open_issues": 22,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 11334,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは2022-12-08時点でコードを再構築中と説明しており、ディレクトリ構成が記載と異なる可能性がある。券商APIの利用条件・手数料・入金額や、実取引での成績はREADMEの記述を独立確認していない。投稿文の「30日で習得」や2026年の更新状況は、READMEでは確認できない。README記載のコードや戦略の実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/Meigance/status/2130287780676743537"
+      ],
+      "fetched_at": "2026-12-08T13:52:04.519244+00:00",
+      "path": "entries/finance-quant/rockyzsu-stock.md",
+      "summary": "READMEには、株式・基金データの収集と分析、K線パターン認識、機械学習予測、選株、ニュース情報の保存、戦略検証、模擬取引記録、相場監視などのコードが紹介されています。券商の自動注文インターフェースについても案内がありますが、利用条件や記載された費用はREADME上の説明です。"
+    },
+    {
       "name": "Jesse",
       "genre": "finance-quant",
       "url": "https://github.com/jesse-ai/jesse",
@@ -38406,6 +38437,28 @@
       "first_seen": "2026-11-08",
       "path": "links/link-asset/x.com-edmond-ai.md",
       "summary": "AIで作った人物を毎回同じ見た目でショート動画に出すための、参照画像（キャラクターシート）の実例。1枚の中に全身の向きと顔の寄りを揃えてあり、画像生成・動画生成モデルに「この人物」を渡すときの入力として使う。"
+    },
+    {
+      "name": "FMHY (freemediaheckyeah)",
+      "genre": "link-asset",
+      "url": "https://fmhy.net/",
+      "pricing": "free",
+      "pricing_detail": "FMHYのナビゲーションサイト自体について、公式トップページに料金の記載は確認できず、無料リソースの案内サイトとして紹介されている。案内先ごとの料金は異なりうる。",
+      "signup_required": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "トップページは各種ストリーミング、ダウンロード、torrent等の案内を含むと明記し、初心者向けガイドも広告や偽ダウンロードボタン、悪意ある遷移への注意を促している。個別リンクの内容や安全性は本確認では検証していない。 掲載先ごとの提供内容・利用条件・安全性・権利関係はFMHY上の案内だけでは一律に確認できず、項目ごとの確認が必要。",
+      "type": "link",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120986994709012544"
+      ],
+      "fetched_at": "2026-12-08T13:56:43Z",
+      "path": "links/link-asset/fmhy.net-fmhy-freemediaheckyeah.md",
+      "summary": "幅広いオンラインリソースやツールをカテゴリ別に探すためのナビゲーションサイト。"
     },
     {
       "name": "Freesound",
@@ -61902,6 +61955,37 @@
       "fetched_at": "2026-11-30T05:40:54.076605+00:00",
       "path": "entries/other/omoolab-bioxelnodes.md",
       "summary": "作者はBioxel Nodesを、科学的なボリュームデータを可視化するBlenderアドオンと説明しています。Geometry NodesとCyclesを使った処理・レンダリング、EEVEE NEXT、4Dボリュームデータ、複数形式（.dcm、.jpg、.tif、.nii、.nrrd、.ome、.mrcなど）、各種カッ"
+    },
+    {
+      "name": "cadmpeg",
+      "genre": "other",
+      "url": "https://github.com/cadmpeg/cadmpeg",
+      "repo": "cadmpeg/cadmpeg",
+      "license": "Apache-2.0",
+      "stars": 391,
+      "language": "Rust",
+      "created": "2026-07-10",
+      "updated": "2026-12-08",
+      "forks": 76,
+      "open_issues": 232,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 324840,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README掲載の機能・手順・形式別対応度は公式リポジトリの記載に基づくもので、実用性と再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/dextune/status/2120984988908982670"
+      ],
+      "fetched_at": "2026-12-08T13:55:24.485687+00:00",
+      "path": "entries/other/cadmpeg-cadmpeg.md",
+      "summary": "公式READMEは、CLIとRustライブラリとしてCADファイルの検査・計測・変換を行うツールと説明している。例として、inspectによる形式・方言とファイル単位の対応状況の確認、Fusion 360ファイルからSTEPへの変換、STEPの単一面または円筒面の計測、2ファイル間の形状比較を掲載している。形式ごとに対"
     },
     {
       "name": "fonteditor-core",
