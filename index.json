@@ -1,5 +1,5 @@
 {
-  "count": 2756,
+  "count": 2758,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15261,6 +15261,24 @@
       ],
       "fetched_at": "2026-11-28T21:38:13.260138+00:00",
       "path": "articles/2026-10-28-author-claude-opus-5.5.md"
+    },
+    {
+      "name": "Claude Second Brain & Folder Workflow: The Complete Guide",
+      "genre": "article",
+      "url": "https://x.com/i/article/2078778232250183680",
+      "published": "2026-07-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Xの記事本文はWeb取得で直接開けなかったため、本文の確認には記事の複製ページを参照した。手順の実用性・再現性は未確認。記事が説明する運用上の効果も独立検証していない。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121026518776160383"
+      ],
+      "fetched_at": "2026-12-08T21:39:35.127210+00:00",
+      "path": "articles/2026-07-19-author-claude-second-brain-folder-workflow-the-complete-guide.md"
     },
     {
       "name": "Claude Whiteboards・Sheets・Dataの紹介",
@@ -61160,6 +61178,37 @@
       "fetched_at": "2026-11-22T16:35:04.562415+00:00",
       "path": "entries/other/stanfordasl-frax.md",
       "summary": "JAXを用いたロボットの運動学・動力学計算ライブラリです。質量行列、リンクやフレームの変換、ヤコビアン、重力・遠心力・コリオリ力などを扱えます。逆運動学やリターゲティング用のfrax.ik、Manipulator・Humanoid・Quadruped向けの補助機能もREADMEで案内されています。"
+    },
+    {
+      "name": "PyTube Downloader",
+      "genre": "other",
+      "url": "https://github.com/thisal-d/pytube-downloader",
+      "repo": "thisal-d/pytube-downloader",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2024-03-27",
+      "updated": "2026-12-03",
+      "forks": 109,
+      "open_issues": 6,
+      "commit_cadence": "weekly",
+      "size_kb": 239227,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・導入手順は独立検証していない。画質、同時ダウンロードなどの実用性・再現性は未確認。READMEは利用者向けUIの対応言語として英語、中国語、シンハラ語、タミル語、ロシア語を列挙しており、日本語対応は記載されていない（非対応かどうかは不明）。",
+      "stars": 783,
+      "commits_30d": 4,
+      "commits_90d": 13,
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121031286881911265"
+      ],
+      "fetched_at": "2026-12-08T21:48:35.331184+00:00",
+      "path": "entries/other/thisal-d-pytube-downloader.md",
+      "summary": "公式READMEによると、YouTubeの単体動画またはプレイリストのダウンロードを行うデスクトップアプリ。複数形式（MP4、MP3など）と144p〜8Kの画質選択、進捗表示、同時ダウンロード、設定に基づく自動ダウンロード、保存ファイルのフォルダ整理を機能として挙げている。これらはREADMEの説明であり、独立した動作"
     },
     {
       "name": "Moect",
