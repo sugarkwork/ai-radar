@@ -8,6 +8,8 @@
 
 ## 2026-12-08（日本時間）
 
+- [X: yusuke_kizuna の投稿](https://x.com/yusuke_kizuna/status/2129963900208816340)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/kizuna-intelligence/sarashina2.2-3b-onepass-judge-ja>。
 - [X: vtuberkaibou の投稿](https://x.com/vtuberkaibou/status/2129769661738958849)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tuturetom の投稿](https://x.com/tuturetom/status/2129898389055922396)
@@ -38,10 +40,15 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2129936034653950111)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2120918709145567417)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2120918522788561398)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: rammcodes の投稿](https://x.com/rammcodes/status/2129885602502021191)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2129819444457128310)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF>。
 - [X: ozcancelik の投稿](https://x.com/ozcancelik/status/2129578936707289509)
@@ -86,6 +93,10 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120895140537507860)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: bernvadell の投稿](https://x.com/bernvadell/status/2120920476956442647)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: bernvadell の投稿](https://x.com/bernvadell/status/2120920475085816163)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: bbkirstry の投稿](https://x.com/bbkirstry/status/2120893769713336802)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bartek_makos の投稿](https://x.com/bartek_makos/status/2130041867224195521)
@@ -124,6 +135,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2120906897326735490)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2129710258537091475)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120918067572355466)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120912791859302497)
@@ -143,8 +156,22 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HowToPrompt__ の投稿](https://x.com/HowToPrompt__/status/2129928449519419426)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2120918754096038015)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: CXP1080 の投稿](https://x.com/CXP1080/status/2129905884272689284)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: Blackfrost_AI の投稿](https://x.com/Blackfrost_AI/status/2129991675598831897)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B-FP8>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B-NVFP4>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Blackfrost-AI/Dark-Frost-35B>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Blackfrost-AI/Dark-Frost-35B-FP8>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Blackfrost-AI/Dark-Frost-35B-GGUF>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Blackfrost-AI/Dark-Frost-35B-NVFP4>。
+- [X: AKhomssi の投稿](https://x.com/AKhomssi/status/2130040755163123956)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: AIiswonder の投稿](https://x.com/AIiswonder/status/2129920732511756397)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: 8co28 の投稿](https://x.com/8co28/status/2129875693920284902)
@@ -152,6 +179,7 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: 1yoursashh の投稿](https://x.com/1yoursashh/status/2120107612549312680)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: 0x0SojalSec の投稿](https://x.com/0x0SojalSec/status/2129947826549604672)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Synchopate/DeepSeek-V4-Flash-0731-MaxQ-v4-64GB-CPU-GGUF>。
 ## 2026-12-07（日本時間）
