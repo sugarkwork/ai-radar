@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2698 件 — リポジトリ 1996, リンク集 148, 記事 485, モデル 55, プロンプト 14 / ⚑ 要確認 2294 件
+収録 2700 件 — リポジトリ 1997, リンク集 148, 記事 486, モデル 55, プロンプト 14 / ⚑ 要確認 2296 件
 
-## リポジトリ（1996）
+## リポジトリ（1997）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（594）
+### その他（595）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -116,6 +116,7 @@
 | [紫微斗数 · 开源排盘引擎](entries/other/renhuai123-ziwei-doushu.md) ⚑ | 20,956 | 4,080 | 毎日 | 79 | 2026-12-07 | 2026-12-07 | 2026-12-08 | MIT |
 | [Filament](entries/other/google-filament.md) | 20,820 | 2,325 | 毎日 | 100+ | 2026-11-30 | 2026-11-30 | 2026-12-08 | Apache-2.0 |
 | [bettercap](entries/other/bettercap-bettercap.md) ⚑ | 20,407 | 1,753 | 毎日 | 100+ | 2026-12-04 | 2026-12-05 | 2026-12-08 | unknown |
+| [Lively Wallpaper](entries/other/lively-community-lively.md) ⚑ | 20,375 | 1,444 | 月次 | 3 | 2026-12-02 | 2026-12-08 | 2026-12-08 | GPL-3.0 |
 | [Cutter](entries/other/rizinorg-cutter.md) | 20,288 | 1,560 | 週次 | 7 | 2026-11-27 | 2026-11-30 | 2026-12-08 | GPL-3.0 |
 | [V2rayU](entries/other/yanue-v2rayu.md) ⚑ | 20,196 | 2,961 | 停滞 | 0 | 2026-11-08 | 2026-11-19 | 2026-12-08 | unknown |
 | [SAM 2](entries/other/facebookresearch-sam2.md) | 20,166 | 2,596 | 停滞 | 0 | 2026-05-30 | 2026-11-16 | 2026-12-08 | Apache-2.0 |
@@ -2636,7 +2637,7 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（485）
+## 記事（486）
 
 ### 記事（410）
 
@@ -3051,7 +3052,7 @@
 - **[魔搭社区「魔粒体系」正式上线！](articles/2026-08-10-author-831fe7ae.md)** ⚑
 - **[세무사 수석 ‘AI 부정’ 자백…인력공단, 국가자격시험 전수조사 [종합]](articles/2026-11-15-author-ai.md)** ⚑
 
-### 動画生成パイプライン（19）
+### 動画生成パイプライン（20）
 
 - **[AIアニメ動画を「作って終わり」にしない。0→1で作品を作り、最初の売上につなげる完全ロードマップ](articles/2026-10-23-8fa0ce29-ai-0-1-ac6dbbe07b.md)** ⚑  paid / おかぴ
 - **[AIインフルエンサー量産術：Higgsfield AI Influencer＋Genjutsuで作る架空キャラ](articles/2026-10-11-y0urdumble-ai-higgsfield-ai-influencer-genjutsu.md)** ⚑  @Y0urDumble
@@ -3070,6 +3071,7 @@
 - **[larryvrh Turbo v4 EMAの比較結果（正規配布ID未確認）](articles/2026-11-09-topic-larryvrh-h3-turbo-v4-ema.md)** ⚑  @mapte_fireball
 - **[《神瞰众生》先導編](articles/2026-10-22-jarvis11x-0be72166.md)** ⚑  @jarvis11x
 - **[実写→1980s OVA調スタイルLoRAの学習レシピ（MiniMax H3 / AI Toolkit）](articles/2026-11-07-julienaiart-1980s-ova-lora.md)** ⚑  @JulienAIArt
+- **[生成AI研究室(165) NVIDIAの4ステップ——AnyFlow 2.0のH3向けLoRAと、telaが4日でv0.4.2→v0.5.6](articles/2026-12-08-author-ai-165-nvidia-4-anyflow-2.0-h3-lora-tela-4-v0.4.2-v0.5.6.md)** ⚑
 - **[錬金学総論(62) 走る女性の顔クローズアップ](articles/2026-11-08-author-62.md)** ⚑
 - **[錬金学総論58 MiniMax H3のLoRA一覧](articles/2026-11-09-topic-phantom_202601-h3-lora-list-58.md)** ⚑  @Phantom_202601
 
@@ -4669,6 +4671,7 @@
 - [res-downloader](entries/other/putyy-res-downloader.md) — unverified / README says setup requires allowing certificate installation and network access. It also notes that the system proxy may need to be turned off manually after closing the app.
 - [紫微斗数 · 开源排盘引擎](entries/other/renhuai123-ziwei-doushu.md) — unverified / 投稿文はデータセットを「完整开源」と表現しているが、READMEではコードはMIT、データセットはCC BY 4.0、倪海厦の原話は非商用利用に限定と区別している。データセットの利用時は各ライセンス条件を確認すること。
 - [bettercap](entries/other/bettercap-bettercap.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [Lively Wallpaper](entries/other/lively-community-lively.md) — unverified / 投稿者が述べる「完全無料・有料機能なし」はREADMEの「free」「no features behind paywall」と一致します。Windows 10の必要バージョンは配布元によって異なり、Microsoft Storeは1809以上、インストーラーは1903以上です。
 - [V2rayU](entries/other/yanue-v2rayu.md) — unverified / 対応するmacOSのバージョン範囲と、各機能が利用できる具体的な環境条件は確認できていない。 GitHub APIでライセンスを確認できていません。
 - [json-render](entries/other/vercel-labs-json-render.md) — unverified / 一次資料で未確認: 実行条件。
 - [olmOCR](entries/other/allenai-olmocr.md) — unverified / ローカルGPU実行には最近のNVIDIA GPUと少なくとも12 GBのGPU RAM、30 GBの空きディスクが必要とREADMEに記載。費用や処理性能の記述はREADME上の説明であり、独立検証していない。
@@ -5468,5 +5471,6 @@
 - [web-reels](entries/video-gen/rabin-a-web-reels.md) — unverified / ElevenLabsの音声利用にはAPIキーが必要で、有料とREADMEに記載。API料金の詳細は不明。ライセンス欄はGitHub APIでunknownだが、READMEはMITと記載している。 GitHub APIでライセンスを確認できていません。
 - [《神瞰众生》先導編](articles/2026-10-22-jarvis11x-0be72166.md) — unverified / 生成過程、素材の権利と二次利用条件は未確認。
 - [実写→1980s OVA調スタイルLoRAの学習レシピ（MiniMax H3 / AI Toolkit）](articles/2026-11-07-julienaiart-1980s-ova-lora.md) — unverified / 数値・手法はすべて本人申告で第三者検証なし。LoRAの重み・データセットは未公開で、次週Adobe MAX（Dellブース 11/10-11）での解説予告のみ。RTX PRO 6000（24GB超VRAM）で約30時間・4,000stepの条件は、A4000 16GBでは同条件の再現が非現実的。lossは1,000stepで頭打ちだが品質は2,500stepまで改善、4,000stepで過学習という報告も本人計測。
+- [生成AI研究室(165) NVIDIAの4ステップ——AnyFlow 2.0のH3向けLoRAと、telaが4日でv0.4.2→v0.5.6](articles/2026-12-08-author-ai-165-nvidia-4-anyflow-2.0-h3-lora-tela-4-v0.4.2-v0.5.6.md) — unverified / RTX 4090の生成時間・速度比較は記事およびtela READMEに掲載された報告値で、独立した実測結果ではありません。記事も著者自身の実測ではないと明記しています。
 - [錬金学総論(62) 走る女性の顔クローズアップ](articles/2026-11-08-author-62.md) — unverified / 映像の見え方は記事中の制作者評価に基づく。固定した1シードで表情・首・参照の指定を同時に変更しており、個別の効果や別シード・別キャラクターへの再現性は未検証。
 - [錬金学総論58 MiniMax H3のLoRA一覧](articles/2026-11-09-topic-phantom_202601-h3-lora-list-58.md) — unverified / 記事の一覧を各LoRAの独立試験とは扱わない。コード・重み・素材の権利と作者のベンチを分ける。 当方でインストール・推論・生成・ベンチ再現はしていない。
