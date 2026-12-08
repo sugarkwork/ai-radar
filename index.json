@@ -1,5 +1,5 @@
 {
-  "count": 2737,
+  "count": 2739,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18307,6 +18307,24 @@
       ],
       "fetched_at": "2026-11-29T09:23:55.075212+00:00",
       "path": "articles/2026-11-04-author-qwen3.8-flash-next-unsloth-dynamic-v3.1-gguf.md"
+    },
+    {
+      "name": "RTX 4060 Ti 8GBでのQwen4-35B-A3B実行報告とRustingStrata・llama.cpp比較",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1ye9m29/rtx_4060_ti_8gb_32gb_ddr5_win11_qwen435ba3b_udiq4/",
+      "published": "2026-12-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載の構成・性能・長文脈時の挙動は投稿者の報告であり、独立に再現確認されていない。A/BではKV/cache設定やGPUメモリ割当が異なるため、数値をエンジン単体の性能差として扱えない。投稿者は64Kコンテキスト設定で動作したと述べる一方、提示された独立負荷試験の入力は最大49K tokensで、重負荷時の空きRAMは0.65GiBまで低下したと報告している。64K入力を実証した結果とは区別が必要。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/OLDPANN/status/2129904245260628319"
+      ],
+      "fetched_at": "2026-12-08T15:33:15.530518+00:00",
+      "path": "articles/2026-12-06-author-rtx-4060-ti-8gb-qwen4-35b-a3b-rustingstrata-llama.cpp.md"
     },
     {
       "name": "Railway公式セキュリティ告知：環境変数に保存したAPIキーへの対応",
@@ -45711,6 +45729,37 @@
       "fetched_at": "2026-12-08T06:41:13.210012+00:00",
       "path": "entries/model-serving/leapquant-leapquant.md",
       "summary": "公式READMEによると、LeapQuantはQwen系・Kimi系・GLM系の線形注意機構モデルについて、recurrent stateを量子化する手法・実装。per-window quantization、Compensator Tokens、residual smoothingの3手法を説明し、vLLMプラグイン"
+    },
+    {
+      "name": "qwen4_fast",
+      "genre": "model-serving",
+      "url": "https://github.com/chenwainuo/qwen4_fast",
+      "repo": "chenwainuo/qwen4_fast",
+      "license": "unknown",
+      "stars": 53,
+      "language": "Cuda",
+      "created": "2026-12-06",
+      "updated": "2026-12-08",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 45,
+      "commit_cadence": "daily",
+      "commits_90d": 45,
+      "size_kb": 23495,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマーク値・比較・精度は作者による報告で、独立した再現確認はしていない。ライセンスはAPI測定値でunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/ChenWainuo/status/2130020823109148778"
+      ],
+      "fetched_at": "2026-12-08T15:33:30.755723+00:00",
+      "path": "entries/model-serving/chenwainuo-qwen4_fast.md",
+      "summary": "Qwen4-35B-A3BとDFlash2向けのネイティブC++17/CUDA・Metal 3.1推論エンジン。作者は、GGUF量子化（Q8_0まで）、NVFP4/MXFP6、OpenAI互換API（/v1）、ブラウザチャットUI、最大1MコンテキストをREADMEに記載している。速度・精度は作者の測定報告であり、GP"
     },
     {
       "name": "Colab T4 Local OpenAI API Replication Package",
