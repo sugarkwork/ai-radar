@@ -1,5 +1,5 @@
 {
-  "count": 2726,
+  "count": 2734,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -875,6 +875,37 @@
       "summary": "<model-viewer> Webコンポーネントを中心に、関連するPostProcessingプラグイン、ドキュメントサイト、描画忠実度のテストツール、共有アセット、エディタを含むプロジェクト群。"
     },
     {
+      "name": "SAM 3D Objects",
+      "genre": "3d-motion",
+      "url": "https://github.com/facebookresearch/sam-3d-objects",
+      "repo": "facebookresearch/sam-3d-objects",
+      "license": "unknown",
+      "stars": 7822,
+      "language": "Python",
+      "created": "2025-09-29",
+      "updated": "2026-06-02",
+      "forks": 929,
+      "open_issues": 115,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 274473,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはコードとチェックポイントをSAM Licenseで提供すると記載していますが、添付資料にライセンス本文はなく、具体的な利用条件は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/0x_rody/status/2130025491423691228"
+      ],
+      "fetched_at": "2026-12-08T13:37:14.572717+00:00",
+      "path": "entries/3d-motion/facebookresearch-sam-3d-objects.md",
+      "summary": "公式READMEによると、SAM 3D Objectsは単一画像から3D形状・テクスチャ・レイアウトを再構成するモデルです。画像内のマスク対象物を、ポーズ・形状・テクスチャ・レイアウトを含む3Dモデルに変換できます。READMEは、遮蔽や小さな物体を含む自然画像への対応を説明しています。"
+    },
+    {
       "name": "TripoSR",
       "genre": "3d-motion",
       "url": "https://github.com/VAST-AI-Research/TripoSR",
@@ -1267,6 +1298,37 @@
       "last_release_at": "2026-10-20",
       "path": "entries/3d-motion/sparkjsdev-spark.md",
       "summary": "READMEによると、THREE.jsの描画パイプラインに統合し、スプラットとメッシュを組み合わせて描画できます。PLY、SPZ、SPLAT、KSPLAT、SOGなど主要形式の読込み、複数スプラットのソート描画、複数視点の同時描画、スプラットの変形・編集・アニメーション、色編集や変位、スケルタルアニメーション、GPU上"
+    },
+    {
+      "name": "ComfyUI-3D-Pack",
+      "genre": "3d-motion",
+      "url": "https://github.com/MrForExample/ComfyUI-3D-Pack",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく情報で、個別の手順や生成結果の実用性・再現性は未確認。READMEで前提条件が示されているのはWindows向けpre-buildsの環境（Windows 10/11、Python 3.12、CUDA 12.4、torch 2.5.1+cu124）など一部であり、全機能に共通する実行条件は不明。",
+      "repo": "MrForExample/ComfyUI-3D-Pack",
+      "stars": 3944,
+      "forks": 382,
+      "open_issues": 25,
+      "size_kb": 844909,
+      "language": "Python",
+      "created": "2024-01-05",
+      "updated": "2025-12-29",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/0x_rody/status/2130025491423691228"
+      ],
+      "fetched_at": "2026-12-08T13:39:01.171223+00:00",
+      "path": "entries/3d-motion/mrforexample-comfyui-3d-pack.md",
+      "summary": "ComfyUIに3D入力（メッシュやUVテクスチャなど）を扱うノード群を追加する。READMEには、単一画像からの3Dメッシュ生成、画像とメッシュを使ったテクスチャ生成、複数視点画像の生成、PartCrafterによるパーツ分割付き生成などが記載されている。これらはREADMEに記載された機能説明であり、独立した性能評"
     },
     {
       "name": "PyVista",
@@ -2965,6 +3027,37 @@
       "summary": "1枚の画像（写真・レンダリング画像・生成画像）から3D Gaussian Splattingを生成し、標準的な3DGS .plyとして保存する"
     },
     {
+      "name": "Crucible (旧称 67js)",
+      "genre": "3d-motion",
+      "url": "https://github.com/codepawl/crucible",
+      "repo": "codepawl/crucible",
+      "license": "MIT",
+      "stars": 1156,
+      "language": "JavaScript",
+      "created": "2026-10-08",
+      "updated": "2026-12-08",
+      "forks": 114,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 343737,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「23 MCP tools」という数は、添付READMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2120973657107579257"
+      ],
+      "fetched_at": "2026-12-08T13:48:45.581581+00:00",
+      "path": "entries/3d-motion/codepawl-crucible.md",
+      "summary": "公式READMEによると、Web向けのリアルタイム3Dエンジンで、WebGL2ラスタライザー、パストレーサー、地形・植生・キャラクター・液体・車両・メディア出力のアドオン、MCPサーバーを備えます。エージェントはMCPサーバーを通じてJSON形式のシーンレシピ、ライト、フォグ、GLBアセット、モーションを扱い、PNGプ"
+    },
+    {
       "name": "barehands",
       "genre": "3d-motion",
       "url": "https://github.com/jaredrhod/barehands",
@@ -3058,6 +3151,37 @@
       "fetched_at": "2026-11-23T21:29:06Z",
       "path": "entries/3d-motion/scenario-labs-blender-plugin.md",
       "summary": "公式READMEによると、MaterialsでPBRテクスチャセットを生成・保存し、選んだメッシュのマテリアルスロットに適用できる。画像、動画、3Dメッシュ、音声の生成機能もある。"
+    },
+    {
+      "name": "MeshAnything V2",
+      "genre": "3d-motion",
+      "url": "https://github.com/buaacyw/MeshAnythingV2",
+      "repo": "buaacyw/MeshAnythingV2",
+      "license": "unknown",
+      "stars": 1069,
+      "language": "Python",
+      "created": "2024-08-05",
+      "updated": "2025-04-28",
+      "forks": 76,
+      "open_issues": 19,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 16932,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub APIの取得値でunknown。READMEはUbuntu 22・CUDA 11.8・A800で環境をテストしたと記載し、A6000では生成に約8GB・45秒とするが、実用性能は入力メッシュや面数に依存する。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/0x_rody/status/2130025491423691228"
+      ],
+      "fetched_at": "2026-12-08T13:36:47.626869+00:00",
+      "path": "entries/3d-motion/buaacyw-meshanythingv2.md",
+      "summary": "公式READMEはMeshAnything V2を、Artist-Created Mesh生成と隣接メッシュのトークン化を行う実装として説明する。Rodin等で得た高密度メッシュを入力する手順、OBJメッシュまたは法線付き点群から推論するCLI例、ローカルGradioデモを記載。入力は単位バウンディングボックスに正規化"
     },
     {
       "name": "QuadriFlow",
@@ -35352,6 +35476,37 @@
       "summary": "244 種のピクセルアート・エフェクト集。火・爆発・魔法・天気・UI・拾い物・生物など。すべて「小さなコード」として実装されている。"
     },
     {
+      "name": "Dream Textures",
+      "genre": "image-gen",
+      "url": "https://github.com/carson-katri/dream-textures",
+      "repo": "carson-katri/dream-textures",
+      "license": "GPL-3.0",
+      "stars": 8293,
+      "language": "Python",
+      "created": "2022-09-08",
+      "updated": "2026-09-17",
+      "forks": 440,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 41079,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/0x_rody/status/2130025491423691228"
+      ],
+      "fetched_at": "2026-12-08T13:38:28.184964+00:00",
+      "path": "entries/image-gen/carson-katri-dream-textures.md",
+      "summary": "公式READMEは、テキストプロンプトによるテクスチャ・コンセプトアート・背景素材の作成、シームレステクスチャ生成、深度情報を用いたシーンのテクスチャ投影、Cyclesレンダーパスを用いたアニメーションの再スタイル、ローカルでのモデル実行を案内している。README記載の機能説明であり、個別環境での動作や品質は確認して"
+    },
+    {
       "repo": "anhao/ai-pose-gallery-zh",
       "name": "AI 角色参考与合成工作台 · 中文版（3合1）",
       "genre": "image-gen",
@@ -42367,6 +42522,37 @@
       "summary": "URL を取得し、本文抽出した Markdown もしくは JSON（links / images / metadata / スキーマ抽出）で返す"
     },
     {
+      "name": "three.ws",
+      "genre": "mcp-server",
+      "url": "https://github.com/nirholas/three.ws",
+      "repo": "nirholas/three.ws",
+      "license": "Apache-2.0",
+      "stars": 304,
+      "language": "JavaScript",
+      "created": "2026-01-08",
+      "updated": "2026-12-08",
+      "forks": 85,
+      "open_issues": 19,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3051948,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・無料枠・対応クライアントは提供者の説明で、独立した動作確認はしていない。READMEではモデル生成・リギングに無料アカウントが必要とされる。投稿記載の「16 tools」はREADMEの「21 tools」と一致しないため、ツール数はREADMEに基づき21とした。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/dextune/status/2129999380279112114"
+      ],
+      "fetched_at": "2026-12-08T13:40:19.842901+00:00",
+      "path": "entries/mcp-server/nirholas-three.ws.md",
+      "summary": "ブラウザー上で動作する3D AIエージェント基盤。READMEによるとForgeはテキスト・画像・スケッチから3Dモデルを生成し、GLBの読み込みやリギング済みアバター、talking personasにも対応する。MCPサーバーはモデル生成やリギング等のツールを提供すると説明されている。"
+    },
+    {
       "name": "Tripo MCP Server",
       "genre": "mcp-server",
       "url": "https://github.com/Tripo-Developer/tripo-mcp",
@@ -44408,6 +44594,37 @@
       "summary": "画像とテキストクエリから対象領域を検索・参照し、位置特定、物体インスタンスの区別、複数対象の推論、該当対象がない場合の拒否を行うことを目指す細粒度視覚認識VLM。座標列を直接生成する代わりに、候補領域を領域トークンとして扱い、対応領域を選択する方式を説明している。README記載の性能向上や誤検出抑制は作者の説明であり"
     },
     {
+      "name": "MFlashKV",
+      "genre": "model-serving",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "repo": "MiniMax-AI/MFlashKV",
+      "license": "MIT",
+      "stars": 2173,
+      "language": "C++",
+      "created": "2026-12-05",
+      "updated": "2026-12-06",
+      "forks": 178,
+      "open_issues": 4,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 2097,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/ItsmeAjayKV/status/2129789864501776800"
+      ],
+      "fetched_at": "2026-12-08T13:40:18.277537+00:00",
+      "path": "entries/model-serving/minimax-ai-mflashkv.md",
+      "summary": "アクセラレータカーネルからNVMe SSD上の4 KiBブロックを読み書きするライブラリです。CUDAではGPU warpがDOCA GPUNetIO経由でRoCEv2 RCキューペアを駆動し、Ascend 950 AIVではUDMAキューを使います。アプリケーションがペイロードメモリを管理し、リクエストごとにリンクを"
+    },
+    {
       "name": "USB-Uncensored-LLM",
       "genre": "model-serving",
       "url": "https://github.com/techjarves/USB-Uncensored-LLM",
@@ -44880,6 +45097,37 @@
       "type": "repo",
       "path": "entries/model-serving/prefrontal-ai-latent-sparse-attention.md",
       "summary": "**超長文脈のための疎な注意機構**。キーを学習された潜在空間で階層的にクラスタリングし、各クエリは個々のキーではなく**クラスタの重心**を採点して、選んだ長距離キーだけを見る。FAISS を使ったクラスタベースのベクトル検索を attention の内側でやるイメージ。"
+    },
+    {
+      "name": "MiniMax Sparse Attention (MSA / MSA2)",
+      "genre": "model-serving",
+      "url": "https://github.com/MiniMax-AI/MSA",
+      "repo": "MiniMax-AI/MSA",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「KVキャッシュ1/4」「解码8倍」「全68層に配備」などの具体的な数値・配備範囲は、提示されたREADME本文では確認できません。README記載の機能・手順を根拠に登録し、投稿者の性能主張とは区別してください。",
+      "stars": 472,
+      "forks": 79,
+      "open_issues": 17,
+      "size_kb": 23361,
+      "language": "Python",
+      "created": "2026-06-11",
+      "updated": "2026-12-07",
+      "archived": false,
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2129994041165295950"
+      ],
+      "fetched_at": "2026-12-08T13:34:54.581674+00:00",
+      "path": "entries/model-serving/minimax-ai-msa.md",
+      "summary": "READMEによると、MSA2はMiniMax-M4の長文脈学習・推論で使われるブロックスパース注意機構です。クエリヘッド間でトークンごとのkey/valueベクトルを共有し、マルチヘッドインデクサーでブロックを順位付けします。リポジトリには、SM100向けのdense FMHA、sparse top-k選択、ブロック"
     },
     {
       "name": "XeStrata",
