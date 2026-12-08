@@ -31,6 +31,9 @@
   - 提案された種別と配布先を確認できませんでした。
 - [X: theparuchh の投稿](https://x.com/theparuchh/status/2129607548315779077)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2120948742962716829)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2120902689601294738)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
@@ -189,6 +192,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: Ryrenz の投稿](https://x.com/Ryrenz/status/2120881552196333686)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/storytold/wordcraft>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120951007588778221)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/orcarouter/LFM3-1.7B-abliterated>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120920808759447598)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120905710112547297)
@@ -215,6 +220,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2129710258537091475)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120953343224995912)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120942738736918900)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120940182178599040)
