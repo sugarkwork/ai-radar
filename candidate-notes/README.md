@@ -19,6 +19,10 @@
 - [X: itsawful911 の投稿](https://x.com/itsawful911/status/2129946360111898900)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF>。
+- [X: eternityspring の投稿](https://x.com/eternityspring/status/2130119482773545019)
+  - 元リンクと提案された掲載種別が一致しません。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: crazyMLguy の投稿](https://x.com/crazyMLguy/status/2129823903673647140)
   - 元リンクと提案された掲載種別が一致しません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/sgl-project/sglang>。
@@ -28,6 +32,10 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: alexkehr の投稿](https://x.com/alexkehr/status/2120990263485317374)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: _ryu15_ の投稿](https://x.com/_ryu15_/status/2121011443214762479)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Tono_Ken3 の投稿](https://x.com/Tono_Ken3/status/2129916577198076382)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120991498493943950)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/joshmillgate/status/2120001344237097184>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/joshmillgate/status/2120001344237097184>。
@@ -40,6 +48,10 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120971568813859322)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121003352410689977)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/lucidml/gta>。
+- [X: IntCyberDigest の投稿](https://x.com/IntCyberDigest/status/2121011154050859489)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2129880350231019752)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: DataChaz の投稿](https://x.com/DataChaz/status/2129969313356366276)
