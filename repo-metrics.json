@@ -1302,6 +1302,20 @@
       "stars": 3405,
       "updated": "2026-10-05"
     },
+    "alishahryar1/free-claude-code": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 74,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-08T18:39:13Z",
+      "forks": 12191,
+      "last_release": "v6.19.72",
+      "last_release_at": "2026-12-07",
+      "open_issues": 476,
+      "size_kb": 19919,
+      "stars": 78193,
+      "updated": "2026-12-07"
+    },
     "alla2001/material-painter": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -2595,13 +2609,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T18:38:45Z",
-      "forks": 555,
+      "fetched_at": "2026-12-08T18:39:08Z",
+      "forks": 589,
       "last_release": "v1.0.1111",
       "last_release_at": "2026-12-07",
-      "open_issues": 642,
+      "open_issues": 644,
       "size_kb": 1889274,
-      "stars": 10530,
+      "stars": 10715,
       "updated": "2026-12-07"
     },
     "ayanoby/hexanima": {
@@ -3472,6 +3486,20 @@
       "stars": 31920,
       "updated": "2026-10-08"
     },
+    "browserbase/stagehand": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 84,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-08T18:39:18Z",
+      "forks": 1860,
+      "last_release": "@browserbasehq/stagehand@3.7.4",
+      "last_release_at": "2026-11-18",
+      "open_issues": 498,
+      "size_kb": 208018,
+      "stars": 26287,
+      "updated": "2026-12-08"
+    },
     "brycewang-stanford/auto-empirical-research-skills": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -3512,6 +3540,20 @@
       "open_issues": 22,
       "size_kb": 83635,
       "stars": 2332,
+      "updated": "2025-04-28"
+    },
+    "buaacyw/meshanythingv2": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-08T18:39:21Z",
+      "forks": 76,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 19,
+      "size_kb": 16932,
+      "stars": 1069,
       "updated": "2025-04-28"
     },
     "bubblebrainbb/bb-video": {
@@ -3653,6 +3695,20 @@
       "size_kb": 5001,
       "stars": 15237,
       "updated": "2026-11-29"
+    },
+    "cadmpeg/cadmpeg": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-08T18:39:23Z",
+      "forks": 76,
+      "last_release": "v0.7.0",
+      "last_release_at": "2026-12-05",
+      "open_issues": 204,
+      "size_kb": 326053,
+      "stars": 392,
+      "updated": "2026-12-08"
     },
     "cadquery/cadquery": {
       "archived": false,
@@ -3849,6 +3905,20 @@
       "size_kb": 200331,
       "stars": 166,
       "updated": "2026-12-02"
+    },
+    "carson-katri/dream-textures": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "fetched_at": "2026-12-08T18:39:27Z",
+      "forks": 440,
+      "last_release": "0.4.1",
+      "last_release_at": "2024-08-26",
+      "open_issues": 15,
+      "size_kb": 41079,
+      "stars": 8293,
+      "updated": "2026-09-17"
     },
     "carson-katri/geometry-script": {
       "archived": false,
@@ -4171,6 +4241,20 @@
       "size_kb": 5165,
       "stars": 75,
       "updated": "2026-11-13"
+    },
+    "chenwainuo/qwen4_fast": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 59,
+      "commits_90d": 59,
+      "fetched_at": "2026-12-08T18:39:29Z",
+      "forks": 5,
+      "last_release": "v0.2.0",
+      "last_release_at": "2026-12-08",
+      "open_issues": 2,
+      "size_kb": 25789,
+      "stars": 63,
+      "updated": "2026-12-08"
     },
     "chisiki1/muse-agent-operations-kit": {
       "archived": false,
@@ -5871,13 +5955,13 @@
       "commit_cadence": "daily",
       "commits_30d": 23,
       "commits_90d": 36,
-      "fetched_at": "2026-12-07T18:38:37Z",
-      "forks": 87,
+      "fetched_at": "2026-12-08T18:39:01Z",
+      "forks": 88,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 5,
       "size_kb": 18557,
-      "stars": 998,
+      "stars": 1008,
       "updated": "2026-11-26"
     },
     "donchitos/claude-code-game-studios": {
@@ -5897,15 +5981,15 @@
     "dongbumlee/ontosmith": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 77,
+      "commits_30d": 68,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T18:38:40Z",
+      "fetched_at": "2026-12-08T18:39:05Z",
       "forks": 34,
       "last_release": "v0.2.2",
       "last_release_at": "2026-11-20",
       "open_issues": 2,
       "size_kb": 35668,
-      "stars": 312,
+      "stars": 313,
       "updated": "2026-11-30"
     },
     "donmccurdy/gltf-transform": {
@@ -17729,13 +17813,13 @@
       "commit_cadence": "daily",
       "commits_30d": 37,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T18:08:56Z",
-      "forks": 329,
+      "fetched_at": "2026-12-08T18:38:47Z",
+      "forks": 331,
       "last_release": "",
       "last_release_at": "",
-      "open_issues": 25,
+      "open_issues": 26,
       "size_kb": 16579,
-      "stars": 2773,
+      "stars": 2805,
       "updated": "2026-12-07"
     },
     "op7418/dsh-guizang-design": {
@@ -18989,28 +19073,28 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T18:09:07Z",
-      "forks": 114,
-      "last_release": "v1.31.0",
-      "last_release_at": "2026-12-07",
+      "fetched_at": "2026-12-08T18:38:50Z",
+      "forks": 117,
+      "last_release": "v1.37.0",
+      "last_release_at": "2026-12-08",
       "open_issues": 0,
-      "size_kb": 9386,
-      "stars": 981,
-      "updated": "2026-12-07"
+      "size_kb": 10354,
+      "stars": 992,
+      "updated": "2026-12-08"
     },
     "physicsdolphin/nv-uefi-unlocker": {
       "archived": false,
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T18:09:11Z",
-      "forks": 293,
+      "fetched_at": "2026-12-08T18:38:55Z",
+      "forks": 295,
       "last_release": "v2.2.1",
       "last_release_at": "2026-12-07",
-      "open_issues": 24,
-      "size_kb": 40391,
-      "stars": 3170,
-      "updated": "2026-12-07"
+      "open_issues": 22,
+      "size_kb": 40844,
+      "stars": 3186,
+      "updated": "2026-12-08"
     },
     "pibooth/pibooth": {
       "archived": false,
