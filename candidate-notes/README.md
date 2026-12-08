@@ -36,6 +36,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: tazmannner の投稿](https://x.com/tazmannner/status/2129935394628378992)
   - 提案された種別と配布先を確認できませんでした。
+- [X: swarogan の投稿](https://x.com/swarogan/status/2129915845958594746)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2129959115766014172)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2120898016437825867)
