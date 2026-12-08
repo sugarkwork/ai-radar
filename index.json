@@ -1,5 +1,5 @@
 {
-  "count": 2739,
+  "count": 2741,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5546,6 +5546,22 @@
       "fetched_at": "2026-11-09T13:18:50Z",
       "path": "links/3d-motion/blender.org-blender.md",
       "summary": "投稿の BUILD / LIGHT / RENDER 工程。ガラス瓶、液体、金キャップ、ロゴのモデリング、マテリアル、ライティング、EEVEE/Cycles レンダーを担う実行ツール。"
+    },
+    {
+      "name": "BlenderとClaude Opus 5.5でスタイライズドキャラクターを作成・アニメーションする手順",
+      "genre": "3d-motion",
+      "url": "https://x.com/sorenxet/status/2120987265392599290",
+      "published": "2026-11-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/sorenxet/status/2120987265392599290"
+      ],
+      "fetched_at": "2026-12-08T15:36:41.045641+00:00",
+      "path": "articles/2026-11-12-author-blender-claude-opus-5.5.md"
     },
     {
       "type": "article",
@@ -39433,6 +39449,24 @@
       ],
       "path": "links/link-inspiration/detail.design.md",
       "summary": "UIの細部を設計・操作・動き・文章・アクセシビリティの観点から調べる。"
+    },
+    {
+      "name": "Duoamp：Winamp風スキンを切り替えるiPhone Duoアプリの紹介",
+      "genre": "link-inspiration",
+      "url": "https://x.com/alexkehr/status/2120990263485317374",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は別の返信で、App Storeの承認後にリンクを公開する予定で、Spotify対応にも取り組むと述べている。今回、短縮URLの転送先や公開配布物は確認できず、アプリの入手可能性とSpotify対応状況は不明。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/alexkehr/status/2120990263485317374"
+      ],
+      "fetched_at": "2026-12-08T15:39:24.037537+00:00",
+      "path": "articles/2026-11-12-author-duoamp-winamp-iphone-duo.md"
     },
     {
       "name": "Font In Logo",

@@ -124,7 +124,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 2739 件** — リポジトリ 2023, プロンプト 14, リンク集 150, モデル 55, 記事 497
+**収録 2741 件** — リポジトリ 2023, プロンプト 14, リンク集 150, モデル 55, 記事 499
 
 | 種類 | 件数 |
 |---|---:|
@@ -132,7 +132,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | プロンプト | 14 |
 | リンク集 | 150 |
 | モデル | 55 |
-| 記事 | 497 |
+| 記事 | 499 |
 
 | ジャンル | 件数 |
 |---|---:|
@@ -141,7 +141,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | コーディングエージェント | 335 |
 | エージェント基盤・スキル集 | 227 |
 | 動画生成パイプライン | 225 |
-| 3D・モーション | 195 |
+| 3D・モーション | 196 |
 | モデル推論・配信 | 112 |
 | MCPサーバー | 87 |
 | 音声・TTS | 80 |
@@ -151,14 +151,14 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | RAG・検索 | 49 |
 | リンク（サービス・ツール） | 44 |
 | リンク（素材・アイコン・3D） | 40 |
-| リンク（作例・インスピレーション） | 38 |
+| リンク（作例・インスピレーション） | 39 |
 | 評価・ベンチマーク | 26 |
 | プロンプト（その他） | 9 |
 | agent | 6 |
 | image-generation | 4 |
 | productivity | 1 |
 
-⚑ 要確認 2333 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 2334 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。
