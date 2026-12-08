@@ -1,5 +1,5 @@
 {
-  "count": 2700,
+  "count": 2703,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5382,6 +5382,24 @@
       "fetched_at": "2026-11-07T12:38:04Z",
       "path": "links/3d-motion/4danyone.github.io-4danyone.md",
       "summary": "スマートフォンなどで撮った1本の手持ち動画から、カメラ内部・外部パラメータや撮影リグなしで多視点動画を生成し、そのまま 4D Gaussian Splatting (4DGS) の再構成に渡せるようにする研究プロジェクト（SIGGRAPH Asia 2026、Zhejiang University / Ant Grou"
+    },
+    {
+      "name": "Animatica Marionette – 手足をドラッグするだけで全身のポーズを調整！Blender・Maya用アニメーション編集ツール",
+      "genre": "3d-motion",
+      "url": "https://modelinghappy.com/archives/72275",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の7分20秒対1分18秒は、公式製品ページが操作回数と各操作の割当時間から算出した推定値で、独立した実作業時間の測定ではない。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/happy_modeling/status/2129900145777254543"
+      ],
+      "fetched_at": "2026-12-08T03:37:59.590556+00:00",
+      "path": "articles/2026-12-07-author-animatica-marionette-blender-maya.md"
     },
     {
       "name": "Blender",
@@ -15233,6 +15251,24 @@
       ],
       "fetched_at": "2026-11-10T06:17:57.030Z",
       "path": "articles/2026-11-05-apiiro-coding-agents-copy-your-secrets-to-a-hidden-file.-thousands-are-on-github.md"
+    },
+    {
+      "name": "Cohere Transcribe 2を使ったライブ文字起こしWebアプリ",
+      "genre": "article",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事にはMacBook Proで動作させたとの作者報告があるが、必要なOS・ハードウェア仕様、依存関係、再現手順の詳細はこの記事だけでは確認できない。サロン業務での利用や費用削減効果も確認されていない。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/minervacosmetic/status/2130136958303351272"
+      ],
+      "fetched_at": "2026-12-08T03:40:05.213706+00:00",
+      "path": "articles/2026-12-07-author-cohere-transcribe-2-web.md"
     },
     {
       "name": "Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription",
@@ -63175,6 +63211,35 @@
       "fetched_at": "2026-11-25T11:24:30.466107+00:00",
       "path": "entries/other/tencent-hunyuan-hy-mt3.md",
       "summary": "READMEによると、Hy-MT3は1.8B、7B、30B-A3B（MoE）の翻訳モデル群で、翻訳指示への追従やゲームのローカライズ、画像翻訳を想定した機能を説明している。既定翻訳、用語指定、文体指定、ユーザー設定、区切り文字の保持、構造化データの翻訳についてプロンプト例がある。モデル配布先としてHugging Fac"
+    },
+    {
+      "name": "Varda VJ",
+      "genre": "other",
+      "url": "https://github.com/im-knots/varda",
+      "repo": "im-knots/varda",
+      "license": "MIT",
+      "stars": 66,
+      "language": "Rust",
+      "created": "2026-05-01",
+      "updated": "2026-12-07",
+      "forks": 7,
+      "open_issues": 3,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 89308,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2120932135225672018"
+      ],
+      "fetched_at": "2026-12-08T03:44:53.536229+00:00",
+      "path": "entries/other/im-knots-varda.md",
+      "summary": "READMEでは、映像・カメラ・シェーダー・ストリーム・画像などのソースをデッキ、チャンネル、サーフェス経由で出力へルーティングできると説明されています。Performance modeではライブミキサー操作、Arrangement modeでは同じシーンのタイムライン編集に対応するとしています。投影マッピング用のステ"
     },
     {
       "name": "Noxe Pixel Engine",
