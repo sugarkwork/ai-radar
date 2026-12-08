@@ -54,6 +54,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: lxd87257936 の投稿](https://x.com/lxd87257936/status/2129847422981689700)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: liquidtrading の投稿](https://x.com/liquidtrading/status/2129965452554068195)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: laozhang1982 の投稿](https://x.com/laozhang1982/status/2129967537903604097)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: kodam の投稿](https://x.com/kodam/status/2120998822793081305)
@@ -128,6 +130,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/empero-ai/Quark-150M-1M-RL>。
 - [X: DataChaz の投稿](https://x.com/DataChaz/status/2129969313356366276)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ComfyUI の投稿](https://x.com/ComfyUI/status/2130108060194808021)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2121026518776160383)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Blackwellboy の投稿](https://x.com/Blackwellboy/status/2130118020366471208)
@@ -136,6 +140,10 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Alinsees の投稿](https://x.com/Alinsees/status/2120144191497900541)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: AgentSparko の投稿](https://x.com/AgentSparko/status/2129978564858536132)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121031549726728561)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121031548103487926)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121031543229677574)
