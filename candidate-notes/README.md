@@ -74,6 +74,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/p1atdev/Irodori-TTS-v4.1-Small-Sref-GGUF>。
 - [X: ozcancelik の投稿](https://x.com/ozcancelik/status/2129578936707289509)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/PramaLLC/BEN3>。
+- [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2120983335925400058)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: noisyb0y1 の投稿](https://x.com/noisyb0y1/status/2120906932311531832)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -157,6 +159,8 @@
 - [X: blackright0 の投稿](https://x.com/blackright0/status/2130133659688878503)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/FFmpeg/FFmpeg>。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120986994709012544)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120971392002777553)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120925590886736115)
@@ -221,6 +225,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: Ryrenz の投稿](https://x.com/Ryrenz/status/2120881552196333686)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/storytold/wordcraft>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120981206666006863)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120973657107579257)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120966107091943760)
@@ -260,6 +266,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2129710258537091475)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120980248179470832)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120953343224995912)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120942738736918900)
@@ -299,6 +307,7 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: ItsmeAjayKV の投稿](https://x.com/ItsmeAjayKV/status/2130055458203537613)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2129797303674548510)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HowToPrompt__ の投稿](https://x.com/HowToPrompt__/status/2129928449519419426)
