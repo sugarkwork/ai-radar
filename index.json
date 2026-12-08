@@ -1,5 +1,5 @@
 {
-  "count": 2724,
+  "count": 2726,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37718,6 +37718,37 @@
       "summary": "READMEでは、The Economist、The New Yorker、The Atlantic、Wiredの雑誌号を分類して掲載しています。The EconomistとThe New Yorkerについては最新号へのリンクが示されています。"
     },
     {
+      "name": "Free TV (Free-TV/IPTV)",
+      "genre": "link-asset",
+      "url": "https://github.com/Free-TV/IPTV",
+      "repo": "Free-TV/IPTV",
+      "license": "unknown",
+      "stars": 22536,
+      "language": "Python",
+      "created": "2021-04-13",
+      "updated": "2026-12-07",
+      "forks": 3247,
+      "open_issues": 31,
+      "commits_30d": 70,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 113401,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：プレイリストの各配信先の動作、チャンネルの網羅性、実用性・再現性は未確認。READMEでは利用するIPTVプレイヤーの条件やチャンネルごとの利用可否は確認できない。投稿者はオープンソース・無料と述べているが、添付READMEだけではライセンスを確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/ruyi3699/status/2120970133627961614"
+      ],
+      "fetched_at": "2026-12-08T10:55:02.742923+00:00",
+      "path": "entries/link-asset/free-tv-iptv.md",
+      "summary": "世界各地の無料テレビ局のM3Uプレイリストを提供する。READMEは、放送を無料で受信できる地域別リストを案内し、インターネット上の無料配信先としてPlex TV、Pluto TV、Redbox Live TV、Roku TV、Samsung TV Plus、YouTubeのライブチャンネルを挙げている。"
+    },
+    {
       "name": "IPTV 直播源分享与自动扫描项目",
       "genre": "link-asset",
       "url": "https://github.com/vbskycn/iptv",
@@ -52623,6 +52654,37 @@
       "fetched_at": "2026-11-10T12:26:43+00:00",
       "path": "entries/other/open-slide-open-slide.md",
       "summary": "コーディングエージェントでスライドを下書きし、ブラウザーで確認できる。公式READMEには静的HTML・PDF・編集可能なPPTXへの書き出しと、発表者ノート・タイマー付きの発表モードが記載されている。"
+    },
+    {
+      "name": "Xberg",
+      "genre": "other",
+      "url": "https://github.com/xberg-io/xberg",
+      "repo": "xberg-io/xberg",
+      "language": "Rust",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は107文書形式・371プログラミング言語とするが、公式READMEは112文書形式・426コード言語と記載。 投稿文は対応文書形式を107、コード言語を371と記載するが、添付READMEは112形式・426言語としている。READMEの数値を掲載した。機能説明は公式READMEの記載であり、独立した実機検証ではない。添付READMEにはインストールや実行の具体的手順が含まれていない。",
+      "stars": 9672,
+      "forks": 630,
+      "open_issues": 144,
+      "size_kb": 1119903,
+      "created": "2025-01-31",
+      "updated": "2026-12-08",
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/dextune/status/2120966107163185358"
+      ],
+      "fetched_at": "2026-12-08T10:54:16.716952+00:00",
+      "path": "entries/other/xberg-io-xberg.md",
+      "summary": "公式READMEは、PDFやOffice文書、画像、HTML、メール、電子書籍、科学出版物、構造化データなど112形式（146拡張子）の抽出、OCR、音声・動画の文字起こし、アーカイブの再帰的な展開、426プログラミング言語のコード構造抽出、埋め込み生成などを機能として挙げている。出力形式はプレーンテキスト、Markd"
     },
     {
       "repo": "elder-plinius/OBLITERATUS",
