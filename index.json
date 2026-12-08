@@ -1,5 +1,5 @@
 {
-  "count": 2707,
+  "count": 2714,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13837,6 +13837,24 @@
       "path": "articles/2026-10-12-author-96gb-m5-ultra-qwen-3.8-flash-next-sushi.md"
     },
     {
+      "name": "A Visual Guide to Agent Harnesses",
+      "genre": "article",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "published": "2026-11-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が述べる実装・動作の説明は独立に再現・検証していない。記事記載のスナップショットはTinyAgent v0.1.1、Pi v1.2.0、OpenCode v2.0.29、Hermes 0e427d7、OpenClaw v2026.10.3。現行版での一致や実用性は未確認。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/xiaomovps/status/2129926785496416745"
+      ],
+      "fetched_at": "2026-12-08T06:37:25.395451+00:00",
+      "path": "articles/2026-11-30-author-a-visual-guide-to-agent-harnesses.md"
+    },
+    {
       "name": "A proof of the Aaronson-Ambainis conjecture",
       "genre": "article",
       "url": "https://psi.inc/research/aaronson-ambainis/",
@@ -16561,6 +16579,24 @@
       "path": "articles/2026-11-06-author-introducing-arete-27b-qwen3.8-27b-post-trained-to-reinforce-western-values.md"
     },
     {
+      "name": "Introducing Audio Effects in ElevenCreative",
+      "genre": "article",
+      "url": "https://elevenlabs.io/blog/introducing-audio-effects",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能と利点の説明はElevenLabsの公式記事によるもので、独立した実機検証ではない。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/tunakan_lab/status/2130135163552018689"
+      ],
+      "fetched_at": "2026-12-08T06:39:02.229619+00:00",
+      "path": "articles/2026-12-07-author-introducing-audio-effects-in-elevencreative.md"
+    },
+    {
       "name": "Introducing Grok Bot 1.0",
       "genre": "article",
       "url": "https://x.ai/news/grok-bot-1-0",
@@ -17010,6 +17046,24 @@
       ],
       "fetched_at": "2026-11-19T23:09:22.683766+00:00",
       "path": "articles/2026-11-05-author-lawyer-with-too-many-gpus-part-4-deepseek-v4.1-flash-on-eight-v100s.md"
+    },
+    {
+      "name": "LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2609.38166",
+      "published": "2026-09-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文著者らの実験報告であり、独立再現ではない。論文の手法・評価をナレッジ記事として掲載するもので、特定の配布物の動作や実用上の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2120940182178599040"
+      ],
+      "fetched_at": "2026-12-08T06:40:40.525498+00:00",
+      "path": "articles/2026-09-29-author-leapquant-efficient-linear-attention-with-accurate-recurrent-state-quantization.md"
     },
     {
       "name": "Limits.",
@@ -26812,6 +26866,37 @@
       "summary": "Claude向けのエージェントスキルとしてRemotionの動画・モーショングラフィックス制作を支援する。READMEは、スプリングやベジェ曲線、段階的なアニメーション、カラーグレーディング、字幕、効果音設計などのルールを示し、ReactとTypeScriptによる動画制作を説明している。"
     },
     {
+      "name": "Mini-Coding-Agent",
+      "genre": "coding-agent",
+      "url": "https://github.com/rasbt/mini-coding-agent",
+      "repo": "rasbt/mini-coding-agent",
+      "license": "Apache-2.0",
+      "stars": 1267,
+      "language": "Python",
+      "created": "2026-04-02",
+      "updated": "2026-04-07",
+      "forks": 245,
+      "open_issues": 10,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 65,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/xiaomovps/status/2129926785496416745"
+      ],
+      "fetched_at": "2026-12-08T06:37:35.256637+00:00",
+      "path": "entries/coding-agent/rasbt-mini-coding-agent.md",
+      "summary": "READMEでは、ローカルのコーディングエージェントとして、作業領域の情報収集、構造化ツールと承認制御、長い出力や会話履歴の整理、会話の保存・再開、制限付きサブエージェントへの委任を挙げている。"
+    },
+    {
       "name": "Kubai Icons",
       "genre": "coding-agent",
       "url": "https://github.com/kubai087/kubai-icons",
@@ -31556,6 +31641,24 @@
       ],
       "fetched_at": "2026-11-10T06:30:15+00:00",
       "path": "articles/2026-10-31-andrej-karpathy-hackertube.md"
+    },
+    {
+      "name": "How to Master Fable 5.2 (Builder's Guide)",
+      "genre": "coding-agent",
+      "url": "https://x.com/i/article/2120126838165147649",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文と作者表示の日付はTeapawt上のミラーで確認。指定されたX記事URLは今回開けず、X上の原文との完全な一致は未確認。本文中の性能・費用・成功率などの数値や効果は著者の記述であり、独立した実測として確認していない。手順の実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/Av1dlive/status/2120943322709840362"
+      ],
+      "fetched_at": "2026-12-08T06:42:37.659440+00:00",
+      "path": "articles/2026-11-10-author-how-to-master-fable-5.2-builder-s-guide.md"
     },
     {
       "name": "Jev Skill Typeahead",
@@ -45162,6 +45265,37 @@
       "type": "repo",
       "path": "entries/model-serving/midagedev-bloomery.md",
       "summary": "GPU に載りきらない MoE モデルを、GPU とホスト RAM に分割して推論するサーバー。**使用頻度の高いエキスパートを実行中に GPU へ移す**ため、全エキスパートを VRAM に置く必要がない。"
+    },
+    {
+      "name": "LeapQuant",
+      "genre": "model-serving",
+      "url": "https://github.com/leapquant/LeapQuant",
+      "repo": "leapquant/LeapQuant",
+      "license": "Apache-2.0",
+      "stars": 70,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-11-16",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1370,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・精度の数値はREADME記載の結果で、独立に確認していない。手順の実用性・再現性も未確認。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2120940182178599040"
+      ],
+      "fetched_at": "2026-12-08T06:41:13.210012+00:00",
+      "path": "entries/model-serving/leapquant-leapquant.md",
+      "summary": "公式READMEによると、LeapQuantはQwen系・Kimi系・GLM系の線形注意機構モデルについて、recurrent stateを量子化する手法・実装。per-window quantization、Compensator Tokens、residual smoothingの3手法を説明し、vLLMプラグイン"
     },
     {
       "name": "Colab T4 Local OpenAI API Replication Package",
@@ -61034,6 +61168,37 @@
       "last_release_at": "2026-11-13",
       "path": "entries/other/evex-dev-linejs.md",
       "summary": "LINE SelfBotを作成するJavaScriptライブラリ。READMEでは、Client、BaseClient、通話制御・メディア補助、Thrift読み書き、ストレージ、型定義などのパッケージを案内している。"
+    },
+    {
+      "name": "GeoJS",
+      "genre": "other",
+      "url": "https://github.com/OpenGeoscience/geojs",
+      "repo": "OpenGeoscience/geojs",
+      "license": "Apache-2.0",
+      "stars": 472,
+      "language": "JavaScript",
+      "created": "2013-09-19",
+      "updated": "2026-12-07",
+      "forks": 77,
+      "open_issues": 45,
+      "commits_30d": 37,
+      "commit_cadence": "daily",
+      "commits_90d": 52,
+      "size_kb": 130073,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/dextune/status/2120943458139648138"
+      ],
+      "fetched_at": "2026-12-08T06:42:35.589839+00:00",
+      "path": "entries/other/opengeoscience-geojs.md",
+      "summary": "公式READMEによると、GeoJSはGIS・科学可視化・情報可視化をつなぐJavaScriptライブラリ。GeoJSONファイルおよびWMSサーバーのデータを読み込んで描画し、点・線・ポリゴンのほか、ピクセルマップ、等値線、ヒートマップ、コロプレスを扱う。注釈、凡例、アニメーション遷移、ウィジェットも備える。READ"
     },
     {
       "name": "QuantumOrb",
