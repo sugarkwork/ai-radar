@@ -200,6 +200,9 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/nexu-io/open-design>。
+- [X: VIDRAFT_ai の投稿](https://x.com/VIDRAFT_ai/status/2120971016017150291)
+  - 元リンクと提案された掲載種別が一致しません。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2129750239166988702)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: TONGYI_SpeechAI の投稿](https://x.com/TONGYI_SpeechAI/status/2129837738463760657)
@@ -210,6 +213,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: Ryrenz の投稿](https://x.com/Ryrenz/status/2120881552196333686)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/storytold/wordcraft>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120966107091943760)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120951007588778221)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/orcarouter/LFM3-1.7B-abliterated>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120920808759447598)
