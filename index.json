@@ -1,5 +1,5 @@
 {
-  "count": 2695,
+  "count": 2696,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14249,6 +14249,24 @@
       ],
       "fetched_at": "2026-11-15T05:32:52.369861+00:00",
       "path": "articles/2026-11-06-author-after-courting-trump-corporate-america-faces-a-democratic-reckoning.md"
+    },
+    {
+      "name": "Agentes para pentest de caja negra: experiencia con Strix",
+      "genre": "article",
+      "url": "https://x.com/bernvadell/status/2120920473319960648",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Strixの機能は公式READMEで確認できたが、投稿者のモデル比較・検出結果・速度・費用の主張は独立に検証されていない。投稿者自身も第三者の専門監査の補完と位置付けている。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/bernvadell/status/2120920473319960648"
+      ],
+      "fetched_at": "2026-12-08T00:48:50.063392+00:00",
+      "path": "articles/2026-11-12-author-agentes-para-pentest-de-caja-negra-experiencia-con-strix.md"
     },
     {
       "name": "Agents Are Software: Introducing the Next Chapter of Redis Iris",
