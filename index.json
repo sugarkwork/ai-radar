@@ -1,5 +1,5 @@
 {
-  "count": 2703,
+  "count": 2707,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18363,6 +18363,24 @@
       "path": "articles/2026-12-02-author-salesforce-openai-chatgptforce.md"
     },
     {
+      "name": "Scaling Git at OpenAI",
+      "genre": "article",
+      "url": "https://openai.com/index/scaling-git-at-openai/",
+      "published": "2026-11-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値、信頼性、導入結果はOpenAIによる自社環境での報告で、独立した検証ではない。記事はPandoの汎用配布手順や外部組織での再現性を示していない。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/DevKazu42/status/2120123199752954233"
+      ],
+      "fetched_at": "2026-12-08T04:40:39.002677+00:00",
+      "path": "articles/2026-11-02-author-scaling-git-at-openai.md"
+    },
+    {
       "name": "See's Candies 1972→1998——$25Mが$60Mを生んだ理由を、バフェットがMBA学生に語った",
       "genre": "article",
       "url": "https://www.youtube.com/watch?v=7Z6x-Ov1smU",
@@ -18698,6 +18716,22 @@
       ],
       "fetched_at": "2026-11-08T06:51:00+00:00",
       "path": "articles/2026-10-16-y0urdumble-dumble-the-johnson-brothers-ai.md"
+    },
+    {
+      "name": "The RiftbreakerのCryo Fieldsで注意すべき敵：HibernusとSpikodon",
+      "genre": "article",
+      "url": "https://x.com/EXORStudios/status/2120932462020727191",
+      "published": "2026-11-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/EXORStudios/status/2120932462020727191"
+      ],
+      "fetched_at": "2026-12-08T04:43:38.706356+00:00",
+      "path": "articles/2026-11-12-author-the-riftbreaker-cryo-fields-hibernus-spikodon.md"
     },
     {
       "name": "The Sky This Week from November 20 to 27: Uranus at opposition",
@@ -19212,6 +19246,24 @@
       ],
       "fetched_at": "2026-12-07T11:28:57.756288+00:00",
       "path": "articles/2026-12-04-author-vercel-ai-gateway-tinsel-alpha-stealth-preview.md"
+    },
+    {
+      "name": "Vercel Schedules is now in public beta",
+      "genre": "article",
+      "url": "https://vercel.com/changelog/vercel-schedules-is-now-in-public-beta",
+      "published": "2026-11-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はPublic Betaとしての告知。記載内容の実用性・再現性は独立検証していない。料金は記事記載時点の内容。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/DevKazu42/status/2120123199752954233"
+      ],
+      "fetched_at": "2026-12-08T04:41:44.014356+00:00",
+      "path": "articles/2026-11-05-author-vercel-schedules-is-now-in-public-beta.md"
     },
     {
       "name": "Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation",
@@ -46551,6 +46603,37 @@
       "fetched_at": "2026-11-10T11:39:07+00:00",
       "path": "entries/other/yt-dlp-yt-dlp.md",
       "summary": "対応サイトの動画から、配信元が提供する字幕や自動生成字幕をファイルに保存できる。--skip-download で動画本体の保存を省ける。"
+    },
+    {
+      "name": "Microsoft Activation Scripts (MAS)",
+      "genre": "other",
+      "url": "https://github.com/massgravel/Microsoft-Activation-Scripts",
+      "repo": "massgravel/Microsoft-Activation-Scripts",
+      "license": "GPL-3.0",
+      "stars": 202454,
+      "language": "Batchfile",
+      "created": "2020-01-12",
+      "updated": "2026-11-11",
+      "forks": 19051,
+      "open_issues": 4,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 13825,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある全製品・全方式の対応、永久利用、価格比較、料金改定の主張は、添付READMEでは確認できません。実際のアクティベーション結果、利用条件および法的適合性も未確認です。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/ruyi3699/status/2120939431464993185"
+      ],
+      "fetched_at": "2026-12-08T04:45:18.663897+00:00",
+      "path": "entries/other/massgravel-microsoft-activation-scripts.md",
+      "summary": "公式READMEは、WindowsおよびOffice向けのアクティベーションスクリプトと、HWID、Ohook、TSforge、Online KMSの各方式、トラブルシューティングを紹介しています。READMEの説明に基づく記載であり、実機での動作や投稿にある対応製品・永続性の主張は確認していません。"
     },
     {
       "name": "MarkItDown",
