@@ -1,5 +1,5 @@
 {
-  "count": 2718,
+  "count": 2722,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -33809,6 +33809,37 @@
       "summary": "リターン系列から**ポートフォリオの成績とリスク指標**を一括で計算する。シャープ、ソルティノ、最大ドローダウン、勝率、ボラティリティ、月次リターンなど。"
     },
     {
+      "name": "UZI-Skill（游资 Skills）",
+      "genre": "finance-quant",
+      "url": "https://github.com/wbh604/UZI-Skill",
+      "repo": "wbh604/UZI-Skill",
+      "license": "MIT",
+      "stars": 7791,
+      "language": "Python",
+      "created": "2026-04-16",
+      "updated": "2026-11-23",
+      "forks": 1091,
+      "open_issues": 2,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 10780,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価団の有効性、分析の精度、投資成果、データ源の現在の可用性は独立に確認していない。READMEに記載されたオフラインテストの報告は実銘柄での動作・投資効果の検証ではない。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/ruyi3699/status/2120955034590388279"
+      ],
+      "fetched_at": "2026-12-08T09:48:25.824517+00:00",
+      "path": "entries/finance-quant/wbh604-uzi-skill.md",
+      "summary": "公式READMEは、A株・香港株・米国株の個別株深度分析エンジンと説明し、量化初筛、複数の投資流派による評価、22次元データ、HTMLレポート等を紹介している。これらはREADME記載の機能・構成であり、分析精度や投資効果の独立検証ではない。READMEは全無料データ源・APIキー不要とも述べるが、実際のデータ源の可用"
+    },
+    {
       "name": "AI Quantitative Trading Bot",
       "genre": "finance-quant",
       "url": "https://github.com/charliedream1/ai_quant_trade",
@@ -40241,6 +40272,27 @@
       "fetched_at": "2026-11-30T14:37:39Z",
       "path": "links/link-service/platform.minimax.io-minimax-h3-image-api.md",
       "summary": "MiniMax-H3-Image APIでテキストから画像を生成し、または参照画像をもとに編集する方法を確認するための公式ガイド。"
+    },
+    {
+      "name": "Muapi HappyWan API",
+      "genre": "link-service",
+      "url": "https://muapi.ai/happywan",
+      "pricing": "paid",
+      "pricing_detail": "従量課金。標準HappyWan: 480p $0.05/秒、720p $0.10/秒、1080p $0.20/秒。HappyWan Prime: 480p $0.075/秒、720p $0.15/秒、1080p $0.30/秒。動画編集・延長・動画参照では入力動画の秒数も課金対象。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MuapiのページではAPI利用にAPIキーが必要で、標準HappyWanは480p/720p/1080pでそれぞれ$0.05/$0.10/$0.20毎秒、Primeは$0.075/$0.15/$0.30毎秒とされる。投稿文の「無料・オープンソース・無制限」やGitHub stars数は対象ページで確認できず、Muapi経由の条件としては確認できない。",
+      "type": "link",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/matchaman11/status/2129985249635676606"
+      ],
+      "fetched_at": "2026-12-08T00:00:00Z",
+      "path": "links/link-service/muapi.ai-muapi-happywan-api.md",
+      "summary": "Muapi上でHappyWan動画生成APIを利用するためのサービス案内。"
     },
     {
       "name": "NaN",
@@ -61724,6 +61776,37 @@
       "summary": "READMEによると、COLRv1、COLRv0、SVG、sbix、CBDT形式のカラーフォントをビルドできます。既存フォントにカラーテーブルを追加するmaximum_color機能も記載されていますが、READMEでは開発中でバグが多い可能性があるとされています。"
     },
     {
+      "name": "Skiff",
+      "genre": "other",
+      "url": "https://github.com/DrizzleTime/Skiff",
+      "repo": "DrizzleTime/Skiff",
+      "license": "MIT",
+      "stars": 319,
+      "language": "Rust",
+      "created": "2026-06-07",
+      "updated": "2026-06-29",
+      "forks": 16,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 507,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は重要データが誤削除されないと述べるが、READMEはキャッシュ内容の削除やパッケージアンインストールを説明し、Flatpakアプリデータ削除を高リスクとしている。投稿の危険度表示もREADMEでは確認できない。 投稿者は各項目の高危険度・低危険度表示と、重要データが誤削除されない旨を述べているが、READMEではその表示や安全性は確認できない。READMEはFlatpakアプリデータの削除を高リスクとし、キャッシュ内容の削除やパッケージアンインストール等の実操作を説明している。macOS・Windows向け配布物は署名されていない。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2120955034255192226"
+      ],
+      "fetched_at": "2026-12-08T09:47:24.782175+00:00",
+      "path": "entries/other/drizzletime-skiff.md",
+      "summary": "ホームディレクトリのディスク使用状況、定義済みキャッシュ、大容量ファイル、重複ファイル、アプリケーションを調査できます。選択した大容量・重複ファイルは確認後にシステムのゴミ箱へ移動し、アプリは各OSの登録済みアンインストール手段を使って削除します。CLIからJSON出力もできます。"
+    },
+    {
       "name": "p5.capture",
       "genre": "other",
       "url": "https://github.com/tapioca24/p5.capture",
@@ -78593,6 +78676,24 @@
       "source_post": "https://x.com/kof97ai/status/2118995660712374462",
       "amplifiers": [],
       "path": "articles/2026-11-08-kof97ai-codex-seedance-keyframe.md"
+    },
+    {
+      "name": "DWD UltraFrame——MiniMax H3のVideo VAEを省くRef2VA蒸留アダプタの紹介と比較",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/08/genai-lab-163-dwd-ultraframe-zero-vae-minimax-h3-ref2va-distilled-3-step-2-plus-1-1080p-2k-direct-pixel-decode-saves-10gb-vram-rtx-3090-24gb-multi-ref-r2v-speckle-minus-96-100-pct-vs-pi-h3-relic-studi/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "VRAM削減量、生成速度、斑点の減少率、画質比較などの数値は記事が配布ページ由来と記す主張で、記事著者による実測ではなく第三者による再現も未確認。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2130031441115533465"
+      ],
+      "fetched_at": "2026-12-08T09:38:09.341694+00:00",
+      "path": "articles/2026-12-08-author-dwd-ultraframe-minimax-h3-video-vae-ref2va.md"
     },
     {
       "name": "FFmpeg",
