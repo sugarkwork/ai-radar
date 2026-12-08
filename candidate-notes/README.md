@@ -99,6 +99,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: itsawful911 の投稿](https://x.com/itsawful911/status/2129826929595535815)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized>。
+- [X: imaginaldomain の投稿](https://x.com/imaginaldomain/status/2129860419947057384)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 記事。
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: heppoco の投稿](https://x.com/heppoco/status/2120883228986974487)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: happy_modeling の投稿](https://x.com/happy_modeling/status/2129900145777254543)
@@ -137,6 +140,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120895140537507860)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: bernvadell の投稿](https://x.com/bernvadell/status/2120946051901513999)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bernvadell の投稿](https://x.com/bernvadell/status/2120920490114265422)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: bernvadell の投稿](https://x.com/bernvadell/status/2120920479829831867)
@@ -145,11 +150,16 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bernvadell の投稿](https://x.com/bernvadell/status/2120920475085816163)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: benchmark_lb900 の投稿](https://x.com/benchmark_lb900/status/2120946627670319294)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: bbkirstry の投稿](https://x.com/bbkirstry/status/2120893769713336802)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bartek_makos の投稿](https://x.com/bartek_makos/status/2130041867224195521)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: ayousanz の投稿](https://x.com/ayousanz/status/2129824523210142100)
+  - 提案された種別と配布先を確認できませんでした。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2120888336680431789)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/jd-opensource/JoyAI-Video-Edit>。
 - [X: alpha404ai の投稿](https://x.com/alpha404ai/status/2120912001186799646)
@@ -161,6 +171,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Efficient-Large-Model/Open-H3-Regenerate-2K-IC>。
 - [X: akshay_pachaar の投稿](https://x.com/akshay_pachaar/status/2129935558189498429)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: acemusicAI の投稿](https://x.com/acemusicAI/status/2120945723005166053)
+  - 公開に必須の根拠がそろっていません。
 - [X: Yarad_ai の投稿](https://x.com/Yarad_ai/status/2129590547727720482)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Y0urDumble の投稿](https://x.com/Y0urDumble/status/2120882634196652385)
@@ -190,10 +202,15 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RezAIT00 の投稿](https://x.com/RezAIT00/status/2129582921811918914)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2120945595154112742)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2120906897326735490)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: PawelHuryn の投稿](https://x.com/PawelHuryn/status/2129898380646027420)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: NainaC5 の投稿](https://x.com/NainaC5/status/2130192093440245831)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2129710258537091475)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120942738736918900)
@@ -231,6 +248,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HowToPrompt__ の投稿](https://x.com/HowToPrompt__/status/2129928449519419426)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: HappyWanAI の投稿](https://x.com/HappyWanAI/status/2129968179116113926)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: DevKazu42 の投稿](https://x.com/DevKazu42/status/2120123199752954233)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -259,6 +278,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: AIiswonder の投稿](https://x.com/AIiswonder/status/2129920732511756397)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: AIWarper の投稿](https://x.com/AIWarper/status/2120946044376875197)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: AIWarper の投稿](https://x.com/AIWarper/status/2120939056645448182)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
