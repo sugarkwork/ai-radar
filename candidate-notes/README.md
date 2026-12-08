@@ -91,6 +91,9 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: minervacosmetic の投稿](https://x.com/minervacosmetic/status/2130136958303351272)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: matchaman11 の投稿](https://x.com/matchaman11/status/2129985249635676606)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2130057112781025505)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: lufei1997hb の投稿](https://x.com/lufei1997hb/status/2129878511452369288)
@@ -101,6 +104,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: jun1228909 の投稿](https://x.com/jun1228909/status/2129971957664002494)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: jiahaovodf の投稿](https://x.com/jiahaovodf/status/2120125840004403646)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: itsawful911 の投稿](https://x.com/itsawful911/status/2129826929595535815)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized>。
@@ -120,6 +125,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: dyfwsammy の投稿](https://x.com/dyfwsammy/status/2129926357119320204)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: dotey の投稿](https://x.com/dotey/status/2120961974519398535)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/scottbolinger/status/2120897438001283512>。
 - [X: dextune の投稿](https://x.com/dextune/status/2120920809120428254)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -141,6 +148,9 @@
   - 公開に必須の根拠がそろっていません。
 - [X: chatgptricks の投稿](https://x.com/chatgptricks/status/2129881384353484942)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: blackright0 の投稿](https://x.com/blackright0/status/2130133659688878503)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/FFmpeg/FFmpeg>。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120925590886736115)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120895140537507860)
@@ -156,6 +166,8 @@
 - [X: bernvadell の投稿](https://x.com/bernvadell/status/2120920475085816163)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: benchmark_lb900 の投稿](https://x.com/benchmark_lb900/status/2120946627670319294)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: bebuu_ai の投稿](https://x.com/bebuu_ai/status/2129966533640331374)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: bbkirstry の投稿](https://x.com/bbkirstry/status/2120893769713336802)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -176,6 +188,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Efficient-Large-Model/Open-H3-Regenerate-2K-IC>。
 - [X: akshay_pachaar の投稿](https://x.com/akshay_pachaar/status/2129935558189498429)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2129816210040926529)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: acemusicAI の投稿](https://x.com/acemusicAI/status/2120945723005166053)
   - 公開に必須の根拠がそろっていません。
 - [X: Yarad_ai の投稿](https://x.com/Yarad_ai/status/2129590547727720482)
@@ -213,6 +227,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2120906897326735490)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2130031441115533465)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: PawelHuryn の投稿](https://x.com/PawelHuryn/status/2129898380646027420)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NainaC5 の投稿](https://x.com/NainaC5/status/2130192093440245831)
@@ -269,6 +285,9 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: CXP1080 の投稿](https://x.com/CXP1080/status/2129905884272689284)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2120961675142517149)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Blackfrost_AI の投稿](https://x.com/Blackfrost_AI/status/2129991675598831897)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B>。
