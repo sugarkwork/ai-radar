@@ -13,13 +13,25 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2120988913225683391)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: kodam の投稿](https://x.com/kodam/status/2120998822793081305)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: itsawful911 の投稿](https://x.com/itsawful911/status/2129946360111898900)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF>。
+- [X: crazyMLguy の投稿](https://x.com/crazyMLguy/status/2129823903673647140)
+  - 元リンクと提案された掲載種別が一致しません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/sgl-project/sglang>。
 - [X: costconotco の投稿](https://x.com/costconotco/status/2130287310306529785)
   - 公開に必須の根拠がそろっていません。
+- [X: bebuu_ai の投稿](https://x.com/bebuu_ai/status/2129980610014032143)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: alexkehr の投稿](https://x.com/alexkehr/status/2120990263485317374)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120991498493943950)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/joshmillgate/status/2120001344237097184>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/joshmillgate/status/2120001344237097184>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120994959843373273)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120988268070363521)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120971568813859322)
