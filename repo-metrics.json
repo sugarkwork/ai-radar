@@ -6947,29 +6947,29 @@
     "espressif/arduino-esp32": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 68,
+      "commits_30d": 74,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T20:38:26Z",
-      "forks": 7968,
+      "fetched_at": "2026-12-08T20:38:51Z",
+      "forks": 7967,
       "last_release": "4.0.0",
       "last_release_at": "2026-11-19",
-      "open_issues": 85,
-      "size_kb": 2336526,
-      "stars": 17878,
-      "updated": "2026-12-07"
+      "open_issues": 84,
+      "size_kb": 2328129,
+      "stars": 17902,
+      "updated": "2026-12-08"
     },
     "eternity4719/howtolivebetter": {
       "archived": false,
-      "commit_cadence": "daily",
-      "commits_30d": 44,
+      "commit_cadence": "weekly",
+      "commits_30d": 18,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T20:38:29Z",
-      "forks": 6973,
+      "fetched_at": "2026-12-08T20:38:55Z",
+      "forks": 6985,
       "last_release": "epub-latest",
       "last_release_at": "2026-09-18",
       "open_issues": 19,
       "size_kb": 24123,
-      "stars": 78699,
+      "stars": 78795,
       "updated": "2026-11-30"
     },
     "eternityspring/shuohao-skills": {
@@ -7003,15 +7003,15 @@
     "eugeniughelbur/obsidian-second-brain": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 77,
+      "commits_30d": 73,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T20:38:32Z",
-      "forks": 677,
+      "fetched_at": "2026-12-08T20:38:58Z",
+      "forks": 678,
       "last_release": "v0.21.0",
       "last_release_at": "2026-12-05",
       "open_issues": 3,
       "size_kb": 36311,
-      "stars": 5599,
+      "stars": 5612,
       "updated": "2026-12-06"
     },
     "eukosh/youtube-kit": {
@@ -9170,6 +9170,20 @@
       "stars": 17156,
       "updated": "2026-12-07"
     },
+    "googlechrome/lighthouse": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 84,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-08T20:39:01Z",
+      "forks": 9816,
+      "last_release": "v13.7.0",
+      "last_release_at": "2026-12-02",
+      "open_issues": 422,
+      "size_kb": 374602,
+      "stars": 31338,
+      "updated": "2026-12-08"
+    },
     "googlechrome/modern-web-guidance": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -10653,6 +10667,20 @@
       "size_kb": 361618,
       "stars": 27466,
       "updated": "2026-12-01"
+    },
+    "icewhaletech/casaos": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "fetched_at": "2026-12-08T20:39:04Z",
+      "forks": 2233,
+      "last_release": "v0.4.15",
+      "last_release_at": "2024-12-19",
+      "open_issues": 849,
+      "size_kb": 181044,
+      "stars": 37825,
+      "updated": "2026-11-17"
     },
     "icgma/slide-skill": {
       "archived": false,
@@ -13061,6 +13089,20 @@
       "size_kb": 12228,
       "stars": 557,
       "updated": "2026-12-03"
+    },
+    "lakr233/asspp": {
+      "archived": true,
+      "commit_cadence": "monthly",
+      "commits_30d": 0,
+      "commits_90d": 8,
+      "fetched_at": "2026-12-08T20:39:06Z",
+      "forks": 684,
+      "last_release": "4.2.2",
+      "last_release_at": "2026-10-20",
+      "open_issues": 1,
+      "size_kb": 10838,
+      "stars": 6138,
+      "updated": "2026-10-20"
     },
     "lakr233/vphone-cli": {
       "archived": false,
@@ -15582,6 +15624,20 @@
       "stars": 761,
       "updated": "2026-11-11"
     },
+    "minimax-ai/mflashkv": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "fetched_at": "2026-12-08T20:39:09Z",
+      "forks": 198,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 7,
+      "size_kb": 2097,
+      "stars": 2318,
+      "updated": "2026-12-06"
+    },
     "minimax-ai/minimax-h3-image": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -15609,6 +15665,20 @@
       "size_kb": 15245,
       "stars": 1024,
       "updated": "2026-12-04"
+    },
+    "minimax-ai/msa": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "fetched_at": "2026-12-08T20:39:11Z",
+      "forks": 80,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 19,
+      "size_kb": 23381,
+      "stars": 475,
+      "updated": "2026-12-08"
     },
     "minireel/hghub": {
       "archived": false,
@@ -16155,6 +16225,20 @@
       "size_kb": 2456,
       "stars": 13701,
       "updated": "2026-12-02"
+    },
+    "mrforexample/comfyui-3d-pack": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-08T20:39:14Z",
+      "forks": 381,
+      "last_release": "v0.1.6",
+      "last_release_at": "2025-08-07",
+      "open_issues": 25,
+      "size_kb": 844909,
+      "stars": 3944,
+      "updated": "2025-12-29"
     },
     "mromidev/claude-animated-shorts": {
       "archived": false,
@@ -17009,6 +17093,20 @@
       "size_kb": 272359,
       "stars": 25220,
       "updated": "2026-11-24"
+    },
+    "nirholas/three.ws": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-08T20:39:16Z",
+      "forks": 85,
+      "last_release": "v2026.11.30",
+      "last_release_at": "2026-11-30",
+      "open_issues": 20,
+      "size_kb": 3119189,
+      "stars": 305,
+      "updated": "2026-12-08"
     },
     "nofxaios/nofx": {
       "archived": false,
@@ -17967,42 +18065,42 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T20:08:49Z",
-      "forks": 23285,
-      "last_release": "v0.13.5",
-      "last_release_at": "2026-11-25",
-      "open_issues": 183,
-      "size_kb": 938162,
-      "stars": 160473,
-      "updated": "2026-12-07"
+      "fetched_at": "2026-12-08T20:38:33Z",
+      "forks": 23295,
+      "last_release": "v0.14.0",
+      "last_release_at": "2026-12-07",
+      "open_issues": 221,
+      "size_kb": 934803,
+      "stars": 160546,
+      "updated": "2026-12-08"
     },
     "openai/codex": {
       "archived": false,
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T20:08:55Z",
-      "forks": 21780,
+      "fetched_at": "2026-12-08T20:38:36Z",
+      "forks": 21781,
       "last_release": "rust-v0.174.0",
       "last_release_at": "2026-12-04",
-      "open_issues": 29725,
-      "size_kb": 798509,
-      "stars": 137541,
-      "updated": "2026-12-07"
+      "open_issues": 29870,
+      "size_kb": 811992,
+      "stars": 137656,
+      "updated": "2026-12-08"
     },
     "openai/codex-security": {
       "archived": false,
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T20:09:01Z",
-      "forks": 1170,
+      "fetched_at": "2026-12-08T20:38:40Z",
+      "forks": 1173,
       "last_release": "npm-v0.12.1",
       "last_release_at": "2026-12-03",
-      "open_issues": 294,
-      "size_kb": 105468,
-      "stars": 14607,
-      "updated": "2026-12-07"
+      "open_issues": 293,
+      "size_kb": 106248,
+      "stars": 14624,
+      "updated": "2026-12-08"
     },
     "openai/mcp-extensions": {
       "archived": false,
@@ -18037,28 +18135,28 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T20:09:05Z",
-      "forks": 1039,
+      "fetched_at": "2026-12-08T20:38:44Z",
+      "forks": 1038,
       "last_release": "@openai/agents-extensions@0.23.1",
       "last_release_at": "2026-12-01",
-      "open_issues": 14,
-      "size_kb": 42691,
-      "stars": 4071,
-      "updated": "2026-12-07"
+      "open_issues": 10,
+      "size_kb": 42753,
+      "stars": 4075,
+      "updated": "2026-12-08"
     },
     "openai/openai-cli": {
       "archived": false,
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T20:38:18Z",
-      "forks": 97,
-      "last_release": "v1.63.0",
+      "fetched_at": "2026-12-08T20:38:48Z",
+      "forks": 98,
+      "last_release": "v1.63.1",
       "last_release_at": "2026-12-07",
-      "open_issues": 15,
-      "size_kb": 20417,
-      "stars": 1197,
-      "updated": "2026-12-07"
+      "open_issues": 10,
+      "size_kb": 19371,
+      "stars": 1200,
+      "updated": "2026-12-08"
     },
     "openai/openai-cookbook": {
       "archived": false,
