@@ -4385,15 +4385,15 @@
     "cloakhq/cloakbrowser": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 32,
+      "commits_30d": 31,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T10:08:50Z",
-      "forks": 3050,
+      "fetched_at": "2026-12-08T10:38:43Z",
+      "forks": 3061,
       "last_release": "chromium-v158.0.8127.36.1-pro",
       "last_release_at": "2026-11-30",
       "open_issues": 178,
       "size_kb": 8087,
-      "stars": 35594,
+      "stars": 35680,
       "updated": "2026-12-05"
     },
     "cloudai-x/threejs-skills": {
@@ -6061,6 +6061,20 @@
       "size_kb": 51837,
       "stars": 665,
       "updated": "2026-11-12"
+    },
+    "drizzletime/skiff": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-08T10:38:47Z",
+      "forks": 16,
+      "last_release": "v1.0.0.beta.2",
+      "last_release_at": "2026-06-27",
+      "open_issues": 1,
+      "size_kb": 507,
+      "stars": 319,
+      "updated": "2026-06-29"
     },
     "droidrun/mobilerun": {
       "archived": false,
@@ -11863,13 +11877,13 @@
       "commit_cadence": "daily",
       "commits_30d": 65,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T10:08:19Z",
+      "fetched_at": "2026-12-08T10:38:11Z",
       "forks": 251,
       "last_release": "v1.8.3",
       "last_release_at": "2026-12-07",
       "open_issues": 10,
       "size_kb": 27282,
-      "stars": 2185,
+      "stars": 2209,
       "updated": "2026-12-07"
     },
     "jundot/omlx": {
@@ -11877,14 +11891,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T10:08:22Z",
-      "forks": 2476,
+      "fetched_at": "2026-12-08T10:38:14Z",
+      "forks": 2590,
       "last_release": "v0.8.6rc1",
       "last_release_at": "2026-12-07",
-      "open_issues": 502,
-      "size_kb": 104925,
-      "stars": 24878,
-      "updated": "2026-12-07"
+      "open_issues": 535,
+      "size_kb": 106778,
+      "stars": 25099,
+      "updated": "2026-12-08"
     },
     "juneyaooo/rea-toon": {
       "archived": false,
@@ -11905,21 +11919,21 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T10:08:25Z",
-      "forks": 2428,
+      "fetched_at": "2026-12-08T10:38:18Z",
+      "forks": 2455,
       "last_release": "v0.1.0",
       "last_release_at": "2026-11-11",
       "open_issues": 5,
-      "size_kb": 75545,
-      "stars": 16878,
-      "updated": "2026-12-07"
+      "size_kb": 75731,
+      "stars": 17116,
+      "updated": "2026-12-08"
     },
     "justinhe16/trade-jev": {
       "archived": false,
       "commit_cadence": "daily",
       "commits_30d": 26,
       "commits_90d": 42,
-      "fetched_at": "2026-12-07T10:08:28Z",
+      "fetched_at": "2026-12-08T10:38:20Z",
       "forks": 4,
       "last_release": "",
       "last_release_at": "",
@@ -12017,13 +12031,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T10:08:31Z",
+      "fetched_at": "2026-12-08T10:38:23Z",
       "forks": 31,
       "last_release": "v2.4.0",
       "last_release_at": "2026-12-05",
       "open_issues": 2,
       "size_kb": 20494,
-      "stars": 232,
+      "stars": 233,
       "updated": "2026-12-06"
     },
     "kajisho5/ffmpeg-skill": {
@@ -12031,13 +12045,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T10:08:34Z",
-      "forks": 1149,
+      "fetched_at": "2026-12-08T10:38:27Z",
+      "forks": 1152,
       "last_release": "v4.40.11",
       "last_release_at": "2026-12-07",
-      "open_issues": 13,
+      "open_issues": 14,
       "size_kb": 136540,
-      "stars": 14863,
+      "stars": 15101,
       "updated": "2026-12-07"
     },
     "kajisho5/remotion-ffmpeg-skill": {
@@ -12045,13 +12059,13 @@
       "commit_cadence": "daily",
       "commits_30d": 39,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T10:08:37Z",
+      "fetched_at": "2026-12-08T10:38:33Z",
       "forks": 2,
       "last_release": "v0.21.1",
       "last_release_at": "2026-11-30",
       "open_issues": 3,
       "size_kb": 9288,
-      "stars": 15,
+      "stars": 16,
       "updated": "2026-12-06"
     },
     "kanapitsas/source-recomp": {
@@ -12059,14 +12073,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T10:08:42Z",
-      "forks": 28,
+      "fetched_at": "2026-12-08T10:38:38Z",
+      "forks": 29,
       "last_release": "v0.4.0",
       "last_release_at": "2026-11-18",
-      "open_issues": 8,
-      "size_kb": 7505,
-      "stars": 164,
-      "updated": "2026-12-03"
+      "open_issues": 7,
+      "size_kb": 7512,
+      "stars": 165,
+      "updated": "2026-12-07"
     },
     "kanaworksai-hue/effekseer-vfx-skill": {
       "archived": false,
@@ -19361,6 +19375,20 @@
       "size_kb": 31655,
       "stars": 34208,
       "updated": "2026-12-06"
+    },
+    "pmndrs/react-three-rapier": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-08T10:38:50Z",
+      "forks": 185,
+      "last_release": "@react-three/rapier@2.2.0",
+      "last_release_at": "2025-11-03",
+      "open_issues": 55,
+      "size_kb": 2355,
+      "stars": 2142,
+      "updated": "2026-10-12"
     }
   },
   "version": 1
