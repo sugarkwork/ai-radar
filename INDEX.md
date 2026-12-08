@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2753 件 — リポジトリ 2032, リンク集 151, 記事 501, モデル 55, プロンプト 14 / ⚑ 要確認 2345 件
+収録 2755 件 — リポジトリ 2032, リンク集 151, 記事 503, モデル 55, プロンプト 14 / ⚑ 要確認 2347 件
 
 ## リポジトリ（2032）
 
@@ -2678,9 +2678,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（501）
+## 記事（503）
 
-### 記事（419）
+### 記事（420）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2786,6 +2786,7 @@
 - **[Decoding Looped Transformers Better for (Almost) Free](articles/2026-10-01-author-decoding-looped-transformers-better-for-almost-free.md)**
 - **[Deep Learning with PyTorch: A 60 Minute Blitz](articles/2017-03-24-author-deep-learning-with-pytorch-a-60-minute-blitz.md)**
 - **[DeepL、音声AI翻訳モデル「Aure v2」を発表](articles/2026-11-26-author-deepl-ai-aure-v2.md)** ⚑
+- **[DeepSeek-V4.1-Flash on Vera Rubin NVL72: 58x Throughput vs. GB300 NVL72 at 387 tokens/s](articles/2026-11-12-author-deepseek-v4.1-flash-on-vera-rubin-nvl72-58x-throughput-vs.-gb300-nvl72-at-387-to.md)** ⚑
 - **[DeepSeek-V4.1-Flash-1017をローカル実行するガイド](articles/2026-10-19-author-deepseek-v4.1-flash-1017.md)** ⚑
 - **[Design the Muse App, Just for You](articles/2026-11-06-author-design-the-muse-app-just-for-you.md)** ⚑
 - **[Draft in Parallel, Condition Through Depth: Adjacent Causal Injection for Speculative Decoding](articles/2026-09-28-author-draft-in-parallel-condition-through-depth-adjacent-causal-injection-for-speculat.md)** ⚑
@@ -3154,6 +3155,15 @@
 - **[成人向けSEライブラリの分類・検索UI制作事例](articles/2026-11-09-https-x.com-de_nier_ai-status-2119342412611068332.md)** ⚑  @memuringo7544
 - **[音声を短文分割生成し接合部を調整する運用メモ](articles/2026-11-09-topic-ai_1610-audio-segment-join.md)** ⚑  @ai_1610
 
+### コーディングエージェント（6）
+
+- **[ApiiroによるClaude Code settings.local.json資格情報漏洩調査](articles/2026-11-09-https-x.com-yoppy0123-status-2119219945179603110.md)** ⚑  @yoppy0123
+- **[Claude Code v2.1.283 の設定監査 /doctor prompt-audit](articles/2026-09-25-anthropic-claude-code-v2.1.283-doctor-prompt-audit.md)** ⚑  Anthropic
+- **[Claude Code サブエージェントを1ファイルで定義し、報告を短く縛る](articles/2026-10-22-0xbobaaa-sumika45379-claude-code-1.md)** ⚑  @0xbobaaa（元投稿）/ @sumika45379（紹介）
+- **[Claude Codeミートアップ札幌 LT：使い捨てガントチャートでタスクを一括更新](articles/2026-11-12-author-claude-code-lt.md)** ⚑
+- **[HackerTube](articles/2026-10-31-andrej-karpathy-hackertube.md)** ⚑  Andrej Karpathy
+- **[How to Master Fable 5.2 (Builder's Guide)](articles/2026-11-10-author-how-to-master-fable-5.2-builder-s-guide.md)** ⚑
+
 ### 画像生成・編集（6）
 
 - **[ChatGPT Images 2.6 GIFと参照画像登録の解説](articles/2026-11-09-https-x.com-midori_tatsuta-status-2119030202315743254.md)** ⚑  @midori_tatsuta
@@ -3162,14 +3172,6 @@
 - **[MiniMax-H3-ImageをRTX 4070 12GBで解像度別に生成した時間の記録](articles/2026-11-14-author-minimax-h3-image-rtx-4070-12gb.md)** ⚑
 - **[P-H3の成人向け利用レポート（18+）](articles/2026-11-08-taki_auto-p-h3-adult-report.md)** ⚑  @taki_auto
 - **[totaku_originalのビジュアル完成度を高める制作手順](articles/2026-11-09-https-x.com-i-article-2118242706573135872.md)** ⚑  @shun_cmdouga
-
-### コーディングエージェント（5）
-
-- **[ApiiroによるClaude Code settings.local.json資格情報漏洩調査](articles/2026-11-09-https-x.com-yoppy0123-status-2119219945179603110.md)** ⚑  @yoppy0123
-- **[Claude Code v2.1.283 の設定監査 /doctor prompt-audit](articles/2026-09-25-anthropic-claude-code-v2.1.283-doctor-prompt-audit.md)** ⚑  Anthropic
-- **[Claude Code サブエージェントを1ファイルで定義し、報告を短く縛る](articles/2026-10-22-0xbobaaa-sumika45379-claude-code-1.md)** ⚑  @0xbobaaa（元投稿）/ @sumika45379（紹介）
-- **[HackerTube](articles/2026-10-31-andrej-karpathy-hackertube.md)** ⚑  Andrej Karpathy
-- **[How to Master Fable 5.2 (Builder's Guide)](articles/2026-11-10-author-how-to-master-fable-5.2-builder-s-guide.md)** ⚑
 
 ### プロンプト（デザイン/UI）（5）
 
@@ -3669,6 +3671,7 @@
 - [DatalabのIndra OCR初回公開](articles/2026-10-13-vik-paruchuri-datalab-indra-ocr.md) — unverified / 性能は提供元の測定。モデル重みとコードのライセンス条件は異なる。
 - [DeNA AI Link「管理職のための『自分の分身AI』構築ワークショップ」追加開催告知](articles/2026-09-14-author-dena-ai-link-ai.md) — unverified / 投稿および記事の案内では各回の開催時間を18:00〜20:00としている一方、実際の構築時間は90分と説明している。現在の申込可否は確認していない。
 - [DeepL、音声AI翻訳モデル「Aure v2」を発表](articles/2026-11-26-author-deepl-ai-aure-v2.md) — unverified / 翻訳遅延50％削減や競合システムとの品質比較はDeepL社内ベンチマークの報告であり、実際の会話では結果が異なる可能性がある。
+- [DeepSeek-V4.1-Flash on Vera Rubin NVL72: 58x Throughput vs. GB300 NVL72 at 387 tokens/s](articles/2026-11-12-author-deepseek-v4.1-flash-on-vera-rubin-nvl72-58x-throughput-vs.-gb300-nvl72-at-387-to.md) — unverified / ベンチマーク値と最適化効果はInferact/vLLM著者らの報告であり、独立検証は未確認。記事の説明はVera Rubin NVL72上の特定構成に関するもので、MooncakeのHBMプールは著者らも実験的と記している。
 - [DeepSeek-V4.1-Flash-1017をローカル実行するガイド](articles/2026-10-19-author-deepseek-v4.1-flash-1017.md) — unverified / 記事内のGGUFベンチマークはUnslothによる報告で、独立検証ではない。UD-IQ1_Mの88.2%はlong17kでのtop-1一致率であり、総合的な「精度」やあらゆる用途での性能を示す値ではない。記事は、少なくとも128GB RAM（64GBでは低速）とSSDオフロードを案内している。
 - [Design the Muse App, Just for You](articles/2026-11-06-author-design-the-muse-app-just-for-you.md) — unverified / 実機での動作、対応する外部アプリと必要な権限、料金・利用条件、Metaのモデル評価の独立再現は未確認。
 - [Draft in Parallel, Condition Through Depth: Adjacent Causal Injection for Speculative Decoding](articles/2026-09-28-author-draft-in-parallel-condition-through-depth-adjacent-causal-injection-for-speculat.md) — unverified / スループットと受理長の数値は論文著者による実験結果の報告であり、独立した再現確認はしていない。
@@ -4239,6 +4242,7 @@
 - [Claude Code コミット前検証スキル verify（テスト→差分レビュー→差し戻し）](prompts/coding-agent/claude-code-verify-6df7a29de9.md) — unverified / 同梱の /verify とコミット前実行の仕様は code.claude.com の公式ドキュメントで確認できた。一方、Voxyz_ai が配布する SKILL.md の実ファイル（GitHub / gist）は発見できず、画像は SKILL.md 本文そのものではなく手順を図解したインフォグラフィック。そのため frontmatter や実行コマンドの具体、原文の正確な文言は未確認（unverified）。「OpenAI のレビュー基準」は OpenAI の公式文書ではなく、レビュー観点の通称とみられる。スキルはモデルへの指示であり、実行を強制するものではない。
 - [Claude Code サブエージェントを1ファイルで定義し、報告を短く縛る](articles/2026-10-22-0xbobaaa-sumika45379-claude-code-1.md) — unverified, dead-link / 元ポスト（@0xbobaaa, https://x.com/0xbobaaa/status/2107892817292939588）は 2026-11-08 時点で HTTP 404、Wayback のスナップショットもなく、原文の定義ファイルと実測値は確認できない。「3体で合計32万7千トークン」「親に戻ったのは報告3本」は紹介投稿による要約で、独立した検証はない。「返事は5行まで」の縛りが出力をどれだけ減らすかも未測定。一方、定義ファイルの書式・別コンテキストでの実行・利用上限への計上は公式ドキュメントで確認済み。候補に添付されていた画像（HWWvkhaa4AAPVqD.jpg）は stageshow スキルの紹介画像で本件とは無関係。
 - [Claude Code ダイナミックワークフロー（Dynamic workflows）](links/coding-agent/code.claude.com-claude-code-dynamic-workflows.md) — unverified / 投稿の主張のうち、ワークフロー機能そのもの（JSスクリプトで多数のサブエージェントを編成、`claude --effort ultracode`、`/deep-research`、`/workflows`、ステージごとのモデル指定、isolated copy での並列編集）は一次情報で確認できる。一方、(1)「Haiku 5.5 が全ファイルをスキャンし Sonnet 5.5 が修正する」という固定の役割分担はページに記載がなく、投稿者のレシピ。モデル名（Opus 5.5 / Sonnet 5.5 / Haiku 5.5）自体は Claude Code の model-config に存在するが、この分担は既定動作ではない。(2)「JEV がミリ秒でマイクロ分岐をルーティングする」は当該ページにも docs 索引にも一切登場せず、ワークフロー機能の一部ではない（JEV は外部解説では TypeSafe の意思決定モデルと説明される別製品で、Anthropic の機能ではない。TypeSafe 一次ページは JS 主体で本文確認できず、この帰属は第三者解説に基づく）。「Anthropic が共有した」という帰属と、JEV を機能の一部のように説明する点は誤り。(3) 動画のみで静止画像はなく、フレーム単位の照合はしていない。コスト面はページが「トークンが大幅に増える」「利用上限に早く達する」と明記しており、投稿の「Opus トークンを節約」は主観で、ページの警告とは方向が異なる。
+- [Claude Codeミートアップ札幌 LT：使い捨てガントチャートでタスクを一括更新](articles/2026-11-12-author-claude-code-lt.md) — unverified / 掲載手順の実用性と再現性は独立に確認していない。トークン消費の削減やハルシネーション抑制などの効果は著者の説明であり、独立した測定結果ではない。
 - [HackerTube](articles/2026-10-31-andrej-karpathy-hackertube.md) — unverified / 所要時間とデプロイ時のセキュリティ対策は著者の報告に基づく。推薦の選別精度、Mediumと他の設定の比較、実際の費用、エクスポートデータの再利用条件は未確認。
 - [How to Master Fable 5.2 (Builder's Guide)](articles/2026-11-10-author-how-to-master-fable-5.2-builder-s-guide.md) — unverified / 記事本文と作者表示の日付はTeapawt上のミラーで確認。指定されたX記事URLは今回開けず、X上の原文との完全な一致は未確認。本文中の性能・費用・成功率などの数値や効果は著者の記述であり、独立した実測として確認していない。手順の実用性・再現性も未確認。
 - [Jev Skill Typeahead](links/coding-agent/aitmpl.com-jev-skill-typeahead.md) — unverified / 投稿の「確率つきで出る」は半分正確。停止後に出る『Jev decided』行の % はバックエンド(Jev)が返す probability だが、入力中に即時表示される % は名前・説明と下書きの語の重なり（IDF 重み付き被覆率。policy.ts では 100*raw/total/1.6 を丸めた値）であって確率ではない。builtin プロバイダでは確率が返らず「—」表示になる。予測精度の実測値・ベンチマークは README になく、効果は著者の主張のみ。README 自身が「ライブのタイピング経路はエンジンの型を読んで確認しただけで、セッションに打ち込んでは検証していない」と明記している。Jev キーを設定すると下書き本文と全候補の名前・説明が停止ごとに外部(api.typesafe.ai 等)へ送信されるため、機密プロンプトでは keywords か builtin を選ぶ必要がある。Claude Code 2.1.287 以降が必須。

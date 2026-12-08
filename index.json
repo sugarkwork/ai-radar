@@ -1,5 +1,5 @@
 {
-  "count": 2753,
+  "count": 2755,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15724,6 +15724,24 @@
       ],
       "fetched_at": "2026-11-27T12:17:26.526617+00:00",
       "path": "articles/2026-11-26-author-deepl-ai-aure-v2.md"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash on Vera Rubin NVL72: 58x Throughput vs. GB300 NVL72 at 387 tokens/s",
+      "genre": "article",
+      "url": "https://vllm.ai/blog/2026-11-12-deepseek-v41-flash-vera-rubin",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値と最適化効果はInferact/vLLM著者らの報告であり、独立検証は未確認。記事の説明はVera Rubin NVL72上の特定構成に関するもので、MooncakeのHBMプールは著者らも実験的と記している。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121022568408944815"
+      ],
+      "fetched_at": "2026-12-08T19:40:58.303414+00:00",
+      "path": "articles/2026-11-12-author-deepseek-v4.1-flash-on-vera-rubin-nvl72-58x-throughput-vs.-gb300-nvl72-at-387-to.md"
     },
     {
       "name": "DeepSeek-V4.1-Flash-1017をローカル実行するガイド",
@@ -31860,6 +31878,24 @@
       "fetched_at": "2026-11-09T12:08:41Z",
       "path": "links/coding-agent/code.claude.com-claude-code-dynamic-workflows.md",
       "summary": "1つの会話では捌ききれない規模の作業（コードベース全体のバグ掃討、500ファイルの移行、出典を突き合わせる調査）を、JavaScript のワークフロースクリプトに計画として持たせて実行するための Claude Code の機能。"
+    },
+    {
+      "name": "Claude Codeミートアップ札幌 LT：使い捨てガントチャートでタスクを一括更新",
+      "genre": "coding-agent",
+      "url": "https://speakerdeck.com/tohgeyukihiro/2026-11-12-lt-5min-claudecode",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載手順の実用性と再現性は独立に確認していない。トークン消費の削減やハルシネーション抑制などの効果は著者の説明であり、独立した測定結果ではない。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/tohge05/status/2121023849231945798"
+      ],
+      "fetched_at": "2026-12-08T19:44:32.378789+00:00",
+      "path": "articles/2026-11-12-author-claude-code-lt.md"
     },
     {
       "name": "HackerTube",
