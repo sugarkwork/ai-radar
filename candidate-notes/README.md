@@ -98,6 +98,7 @@
 - [X: happy_modeling の投稿](https://x.com/happy_modeling/status/2129900145777254543)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: flxrnc の投稿](https://x.com/flxrnc/status/2120939766527226292)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/OpenMontageInc/OpenMontage>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/heygen-com/hyperframes>。
 - [X: fahedbasra の投稿](https://x.com/fahedbasra/status/2130136859174903991)
