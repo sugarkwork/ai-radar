@@ -1,5 +1,5 @@
 {
-  "count": 2696,
+  "count": 2698,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -76678,6 +76678,37 @@
       "summary": "キャラクター参照画像からの動画生成、または開始・終了フレームを使った動画生成に対応します。背景除去や色キー、フレーム選択・位置調整・安定化を行い、透過フレーム、スプライトシート、アトラスJSON、アニメーションマニフェストを出力できます。"
     },
     {
+      "name": "ComfyUI-ReCaVSR",
+      "genre": "video-gen",
+      "url": "https://github.com/PedroMarinhoDev/ComfyUI-ReCaVSR",
+      "repo": "PedroMarinhoDev/ComfyUI-ReCaVSR",
+      "license": "GPL-3.0",
+      "stars": 101,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-10",
+      "forks": 12,
+      "open_issues": 6,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 28775,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・VRAM・画質の数値はREADME作者が記載した特定のGPU、ソフトウェア構成、動画での測定結果であり、独立には検証していない。長さに対してメモリ使用量が増えないという説明もREADMEの記載。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/dextune/status/2120920808742912304"
+      ],
+      "fetched_at": "2026-12-08T01:44:25.491666+00:00",
+      "path": "entries/video-gen/pedromarinhodev-comfyui-recavsr.md",
+      "summary": "ComfyUI上でReCaVSRを使い、動画をブロック単位で4倍アップスケールする。READMEによると、生成したブロックを順次フレームにデコードし、動画出力へエンコードする。FlashDecoderとWan 2.2 VAEを選択できる。"
+    },
+    {
       "repo": "zysen1/batch-video-plugin",
       "name": "batch-video-plugin",
       "genre": "video-gen",
@@ -76893,6 +76924,37 @@
       "fetched_at": "2026-11-12T03:50:04.466784+00:00",
       "path": "entries/video-gen/law1223-viddub.md",
       "summary": "置換音声に合わせて動画の発話動作を編集する、音声駆動の動画吹き替えシステム。READMEでは、人物の外見・動き・シーンを保ちながら発話を置き換える設計、2ステップ推論、長尺動画向けの重複窓処理を説明している。"
+    },
+    {
+      "name": "ComfyUI Open-H3-Regenerate-2K-IC",
+      "genre": "video-gen",
+      "url": "https://github.com/slmonker/ComfyUI-OpenH3Regenerate2KIC",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "顔・口の動き・文字などの保持や、従来方式よりドリフトが少ないという効果はREADMEで独立した比較条件や実測値を確認できない。4KはREADMEで32 GB GPUでも通常は実用的でないとされている。READMEは本リポジトリをコミュニティ実装と説明している。",
+      "repo": "slmonker/ComfyUI-OpenH3Regenerate2KIC",
+      "stars": 60,
+      "forks": 5,
+      "open_issues": 1,
+      "size_kb": 296,
+      "language": "Python",
+      "created": "2026-11-09",
+      "updated": "2026-11-09",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 9,
+      "commits_90d": 9,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/alacheng/status/2120110469801185767"
+      ],
+      "fetched_at": "2026-12-08T01:43:21.964087+00:00",
+      "path": "entries/video-gen/slmonker-comfyui-openh3regenerate2kic.md",
+      "summary": "README記載のワークフローでは、既存の768P動画をRef2VAの条件入力として使い、H3 VAEと公式3D latent upscaler、HyperFlow・LMS Sharp・IC LoRAを通して2560×1440へ再生成する。T2VA例ではテキストから768P動画を作成してからICで2Kへ精細化する。"
     },
     {
       "name": "mmh3",
