@@ -1,5 +1,5 @@
 {
-  "count": 2755,
+  "count": 2756,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -20390,6 +20390,24 @@
       "risk_notes": "PC等の1/2以内・上限10万円は原チェック時の公式確認。誰でも単体PCを先に買えば補助される制度ではなく、現行公募要領と対象者を確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-08-17",
       "path": "articles/2026-11-09-https-x.com-makeai_ceo-status-2089261252120051821.md"
+    },
+    {
+      "name": "ノートPC上のQwen4 35B・NVFP4＋DFlash 2の速度報告",
+      "genre": "article",
+      "url": "https://x.com/fawnunwrap/status/2129946536142688380",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "327 tok/s持続・378 tok/sピークは投稿者の報告で、独立測定ではない。ベンチマーク方法、測定条件、実用上の再現性は投稿から確認できない。投稿中の短縮リンクの遷移先は今回取得できず、その追加資料も未確認。",
+      "type": "article",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/fawnunwrap/status/2129946536142688380"
+      ],
+      "fetched_at": "2026-12-08T21:33:29.567671+00:00",
+      "path": "articles/2026-12-07-author-pc-qwen4-35b-nvfp4-dflash-2.md"
     },
     {
       "name": "フロン排出抑制法の見直しと冷媒回収・点検工具の紹介",
