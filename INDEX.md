@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2715 件 — リポジトリ 2003, リンク集 148, 記事 495, モデル 55, プロンプト 14 / ⚑ 要確認 2309 件
+収録 2717 件 — リポジトリ 2005, リンク集 148, 記事 495, モデル 55, プロンプト 14 / ⚑ 要確認 2311 件
 
-## リポジトリ（2003）
+## リポジトリ（2005）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1155,7 +1155,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-08 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-08 | MIT |
 
-### 動画生成パイプライン（180）
+### 動画生成パイプライン（181）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1279,6 +1279,7 @@
 | [saas-motion-kit](entries/video-gen/tugrawork-creator-saas-motion-kit.md) ⚑ | 315 | 28 | 月次 | 0 | 2026-10-04 | 2026-11-28 | 2026-12-08 | unknown |
 | [Infinite Creation（Agent无限创作）](entries/video-gen/swotatmk-infinite-creation.md) | 295 | 69 | 毎日 | 100+ | 2026-11-09 | 2026-11-09 | 2026-12-08 | MIT |
 | [comfyui-obvpm-timeline](entries/video-gen/chanon-comfyui-obvpm-timeline.md) | 270 | 34 | 週次 | 5 | 2026-10-23 | 2026-11-09 | 2026-12-08 | GPL-3.0 |
+| [ComfyUI-MiniMaxH3-PrefixStream](entries/video-gen/knoic-comfyui-minimaxh3-prefixstream.md) ⚑ | 260 | 36 | 月次 | 1 | 2026-11-09 | 2026-12-08 | 2026-12-08 | MIT |
 | [BB Video](entries/video-gen/bubblebrainbb-bb-video.md) ⚑ | 244 | 50 | 週次 | 14 | 2026-11-28 | 2026-12-03 | 2026-12-08 | MIT |
 | [cinematic-shot](entries/video-gen/1weiho-skills.md) ⚑ | 240 | 8 | 週次 | 19 | 2026-10-29 | 2026-11-10 | 2026-12-08 | MIT |
 | [Otopilot](entries/video-gen/wj-sidiss-otopilot.md) ⚑ | 230 | 42 | 毎日 | 63 | 2026-11-08 | 2026-11-10 | 2026-12-08 | MIT |
@@ -1610,7 +1611,7 @@
 | [octoling](entries/model-serving/mikan-919-octoling.md) ⚑ | 3 | 0 | 毎日 | 55 | 2026-11-24 | 2026-11-25 | 2026-12-08 | MIT |
 | [NInfer](entries/model-serving/andrewleech-ninfer-v100.md) ⚑ | 1 | 0 | 月次 | 1 | 2026-11-08 | 2026-11-23 | 2026-12-08 | Apache-2.0 |
 
-### MCPサーバー（77）
+### MCPサーバー（78）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1673,6 +1674,7 @@
 | [Moodle-MCP](entries/mcp-server/faixiang-moodle-mcp.md) ⚑ | 209 | 0 | 毎日 | 20 | 2026-11-01 | 2026-11-23 | 2026-12-08 | MIT |
 | [x-post-reader](entries/mcp-server/escape9th-x-post-reader.md) ⚑ | 179 | 17 | 月次 | 0 | 2026-10-18 | 2026-12-06 | 2026-12-08 | MIT |
 | [Godot MCP Toolkit](entries/mcp-server/npgamedev-godot-mcp-toolkit.md) ⚑ | 161 | 15 | 毎日 | 100+ | 2026-11-22 | 2026-11-30 | 2026-12-08 | unknown |
+| [MifBlender](entries/mcp-server/mifsopo1-mifblender.md) ⚑ | 157 | 16 | 毎日 | 36 | 2026-12-07 | 2026-12-08 | 2026-12-08 | unknown |
 | [MutinyBIM](entries/mcp-server/permitzip-mutinybim.md) ⚑ | 154 | 36 | 毎日 | 100+ | 2026-12-03 | 2026-12-03 | 2026-12-08 | Apache-2.0 |
 | [LokalBot](entries/mcp-server/stevyhacker-lokalbot.md) ⚑ | 132 | 20 | 毎日 | 100+ | 2026-12-01 | 2026-12-01 | 2026-12-08 | GPL-3.0 |
 | [log](entries/mcp-server/matthewdonsemail-lab-log.md) | 103 | 12 | 毎日 | 100+ | 2026-11-29 | 2026-11-30 | 2026-12-08 | MIT |
@@ -4484,6 +4486,7 @@
 - [Moodle-MCP](entries/mcp-server/faixiang-moodle-mcp.md) — unverified / 利用にはWeb ServicesとREST protocolが有効なMoodle 3.x/4.xサイト、およびwebservice/rest:use capabilityを持つアカウントが必要。ファイルのローカル保存機能を使う場合は保存先を指定する。
 - [x-post-reader](entries/mcp-server/escape9th-x-post-reader.md) — unverified / 公開ミラーAPIの可用性・取得結果、記載された機能や制限の実用性は独立確認していない。READMEの説明は作者の記述として扱う。日本語対応はREADMEから確認できない。
 - [Godot MCP Toolkit](entries/mcp-server/npgamedev-godot-mcp-toolkit.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [MifBlender](entries/mcp-server/mifsopo1-mifblender.md) — unverified / GitHub APIではライセンスがunknownです。READMEは無料・商用利用可と説明していますが、ライセンス条件を確認できません。 GitHub APIでライセンスを確認できていません。
 - [MutinyBIM](entries/mcp-server/permitzip-mutinybim.md) — unverified / READMEで未提供とされる機能がある。ホストアプリのデータを必要とする保存設定、事務所部品ライブラリ、設計制限、保存図面、Revit連携、コードスタディ、ファイル保存、組み込みエージェントは未実装。
 - [LokalBot](entries/mcp-server/stevyhacker-lokalbot.md) — unverified / Windows 10/11 x64とLinux x86_64はREADMEでalphaとされています。組み込みAIをオフラインで使うにはモデルのダウンロードが必要です。
 - [Gemini Desktop Commander MCP 認証プロキシ](entries/mcp-server/kuraneko1-gemini-desktop-commander-mcp.md) — prompt-injection, unverified / READMEはAIエージェントにFOR_AI.mdを先に読み、手順に「正確に従う」よう指示している。外部資料内のAI向け指示として記録。 実用時の動作と再現性は独立に確認していない。投稿者はLinuxのみ実機確認したと述べ、READMEはLinux・macOS・WindowsをCI検証済みと記載している。
@@ -5415,6 +5418,7 @@
 - [HyperFrames Motion Library](entries/video-gen/nutllwhy-hyperframes-motion-library.md) — unverified / 一次資料で未確認: 有効性。
 - [RelayVSR](entries/video-gen/kopperx-relayvsr.md) — unverified / GPUメモリ要件と実行速度はREADMEに記載がありません。
 - [saas-motion-kit](entries/video-gen/tugrawork-creator-saas-motion-kit.md) — unverified / ライセンスはGitHub APIでunknown。利用・再配布の条件は確認できない。 GitHub APIでライセンスを確認できていません。
+- [ComfyUI-MiniMaxH3-PrefixStream](entries/video-gen/knoic-comfyui-minimaxh3-prefixstream.md) — unverified / 長尺動画への接続や音声継続の品質はREADME上の説明であり、実際の生成結果・聴感は未確認です。READMEはNative Masked AVの既定設定や対応フレーム長を説明していますが、再現性は独立確認されていません。
 - [BB Video](entries/video-gen/bubblebrainbb-bb-video.md) — unverified / READMEでは中国語と英語をfully tunedとし、その他の言語はedge-ttsの音声で動作すると説明しているが、具体的な対応言語や日本語での動作条件は確認できない。
 - [cinematic-shot](entries/video-gen/1weiho-skills.md) — unverified / 作者のデモ映像の画質・再現性、対応エージェントごとの導入とレンダリング、実行時間や費用は未検証。GitHubの公開リリース一覧には掲載なし。
 - [Otopilot](entries/video-gen/wj-sidiss-otopilot.md) — unverified / 機能は公式READMEとリリースノートで確認した。動画の生成、品質、処理時間、素材サービスの稼働、ライセンスフィルターの判定精度は実測していない。READMEはGitHubのraw配信で確認した。公開リリースページで最新版のタグを確認したが、公開日時の年とタイムゾーンは確認できていない。

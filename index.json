@@ -1,5 +1,5 @@
 {
-  "count": 2715,
+  "count": 2717,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42410,6 +42410,37 @@
       "summary": "Godotエディタ内でMCPサーバーを動かし、AIコーディングアシスタントからシーン作成、スクリプト編集、ノード確認、プレイテスト実行と結果の読み取りなどを行える。READMEは150以上の操作を説明し、Godotのバージョンによって利用可能な操作が異なるとしている。"
     },
     {
+      "name": "MifBlender",
+      "genre": "mcp-server",
+      "url": "https://github.com/mifsopo1/MifBlender",
+      "repo": "mifsopo1/MifBlender",
+      "license": "unknown",
+      "stars": 157,
+      "language": "Python",
+      "created": "2026-11-09",
+      "updated": "2026-12-07",
+      "forks": 16,
+      "open_issues": 3,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 36,
+      "size_kb": 57657,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIではライセンスがunknownです。READMEは無料・商用利用可と説明していますが、ライセンス条件を確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/CY160909/status/2130061539646292479"
+      ],
+      "fetched_at": "2026-12-08T08:33:48.790028+00:00",
+      "path": "entries/mcp-server/mifsopo1-mifblender.md",
+      "summary": "READMEによると、MifBlenderは実行中のBlender内でAIアシスタントが作業するためのMCPサーバーとアドオンです。737個の型付き・検査付きツールを掲げ、ツール呼び出しの前に検査し、変更を読み戻して1段階のUndoとして扱うと説明しています。READMEはこれらの機能を説明していますが、独立した動作確"
+    },
+    {
       "name": "MutinyBIM",
       "genre": "mcp-server",
       "url": "https://github.com/permitzip/mutinybim",
@@ -76395,6 +76426,37 @@
       "type": "repo",
       "path": "entries/video-gen/chanon-comfyui-obvpm-timeline.md",
       "summary": "**MiniMax H3 用の「タイムライン付きクリップ編集」ノード群**。生成したクリップをタイムラインに並べ、切る・繋ぐ・延ばす・間を埋めるを1つのUIで行う。タイムラインは簡易動画エディタとして動く。"
+    },
+    {
+      "name": "ComfyUI-MiniMaxH3-PrefixStream",
+      "genre": "video-gen",
+      "url": "https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream",
+      "repo": "knoic/ComfyUI-MiniMaxH3-PrefixStream",
+      "license": "MIT",
+      "stars": 260,
+      "language": "Python",
+      "created": "2026-09-07",
+      "updated": "2026-11-09",
+      "forks": 36,
+      "open_issues": 3,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 854,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "長尺動画への接続や音声継続の品質はREADME上の説明であり、実際の生成結果・聴感は未確認です。READMEはNative Masked AVの既定設定や対応フレーム長を説明していますが、再現性は独立確認されていません。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/PixelAigc/status/2129963818218557735"
+      ],
+      "fetched_at": "2026-12-08T08:33:23.354450+00:00",
+      "path": "entries/video-gen/knoic-comfyui-minimaxh3-prefixstream.md",
+      "summary": "MiniMax H3向けComfyUIノード群。READMEは、過去クリップのlatentを選択して次の区間の文脈として引き継ぐ長尺動画生成フロー、動画・音声の遮罩による保護、クリップの保存・選択、重複部分の裁切と結合を説明しています。機能・効果はREADMEの記載に基づき、生成品質は確認していません。"
     },
     {
       "name": "BB Video",
