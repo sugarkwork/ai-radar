@@ -1,5 +1,5 @@
 {
-  "count": 2717,
+  "count": 2718,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -51980,6 +51980,37 @@
       "fetched_at": "2026-11-10T11:50:52+00:00",
       "path": "entries/other/karpathy-minbpe.md",
       "summary": "手持ちのテキストから語彙とマージ規則を学習し、文字列をトークンID列へ変換して復号できる。BasicTokenizerとRegexTokenizerで事前分割の影響を比較できる。"
+    },
+    {
+      "name": "Caire",
+      "genre": "other",
+      "url": "https://github.com/esimov/caire",
+      "repo": "esimov/caire",
+      "license": "MIT",
+      "stars": 10936,
+      "language": "Go",
+      "created": "2018-01-08",
+      "updated": "2026-12-07",
+      "forks": 402,
+      "open_issues": 0,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 85,
+      "size_kb": 92397,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではテキスト検出に誤検出があり得ると説明している。画像ごとの調整が必要。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/dextune/status/2120954791253991526"
+      ],
+      "fetched_at": "2026-12-08T08:40:35.637043+00:00",
+      "path": "entries/other/esimov-caire.md",
+      "summary": "画像の重要度が低い部分をシームとして検出し、縦または横方向に縮小・拡大するGo製の画像リサイズライブラリ。比例縮小、正方形出力、顔・テキスト検出、保護マスク・除去マスク、複数形式への出力、標準入出力パイプ、ディレクトリの再帰・並行処理に対応するとREADMEに記載されている。"
     },
     {
       "name": "ytDownloader",
