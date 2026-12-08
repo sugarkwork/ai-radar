@@ -19,6 +19,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2120988913225683391)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: lxd87257936 の投稿](https://x.com/lxd87257936/status/2129847422981689700)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: laozhang1982 の投稿](https://x.com/laozhang1982/status/2129967537903604097)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: kodam の投稿](https://x.com/kodam/status/2120998822793081305)
@@ -27,6 +29,9 @@
 - [X: itsawful911 の投稿](https://x.com/itsawful911/status/2129946360111898900)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF>。
+- [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2129974866900320510)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
 - [X: eternityspring の投稿](https://x.com/eternityspring/status/2130119482773545019)
   - 元リンクと提案された掲載種別が一致しません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
