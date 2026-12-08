@@ -2581,14 +2581,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T04:08:07Z",
-      "forks": 11988,
+      "fetched_at": "2026-12-08T04:38:07Z",
+      "forks": 11991,
       "last_release": "v20230903",
       "last_release_at": "2023-09-03",
-      "open_issues": 174,
-      "size_kb": 1622,
-      "stars": 80693,
-      "updated": "2026-12-06"
+      "open_issues": 133,
+      "size_kb": 1623,
+      "stars": 80722,
+      "updated": "2026-12-07"
     },
     "aws/aws-emulator": {
       "archived": false,
@@ -2607,9 +2607,9 @@
     "ayanoby/hexanima": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 63,
+      "commits_30d": 61,
       "commits_90d": 69,
-      "fetched_at": "2026-12-07T04:08:10Z",
+      "fetched_at": "2026-12-08T04:38:10Z",
       "forks": 8,
       "last_release": "v1.8.3",
       "last_release_at": "2026-11-18",
@@ -2847,14 +2847,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T04:08:15Z",
+      "fetched_at": "2026-12-08T04:38:13Z",
       "forks": 58,
-      "last_release": "v3.10.1-mac",
-      "last_release_at": "2026-12-03",
-      "open_issues": 6,
-      "size_kb": 131253,
-      "stars": 610,
-      "updated": "2026-12-06"
+      "last_release": "v3.11.0-mac",
+      "last_release_at": "2026-12-07",
+      "open_issues": 4,
+      "size_kb": 131214,
+      "stars": 612,
+      "updated": "2026-12-07"
     },
     "benjitaylor/skills": {
       "archived": false,
@@ -3001,14 +3001,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T04:08:19Z",
+      "fetched_at": "2026-12-08T04:38:16Z",
       "forks": 156,
       "last_release": "v0.105.1",
       "last_release_at": "2026-11-20",
-      "open_issues": 6,
+      "open_issues": 4,
       "size_kb": 13481,
-      "stars": 747,
-      "updated": "2026-12-03"
+      "stars": 748,
+      "updated": "2026-12-08"
     },
     "bkingfilm/lapian-notes": {
       "archived": false,
@@ -3141,13 +3141,13 @@
       "commit_cadence": "daily",
       "commits_30d": 29,
       "commits_90d": 43,
-      "fetched_at": "2026-12-07T04:08:25Z",
-      "forks": 3079,
+      "fetched_at": "2026-12-08T04:38:21Z",
+      "forks": 3083,
       "last_release": "v0.1.48.1796459290",
       "last_release_at": "2026-12-05",
-      "open_issues": 471,
+      "open_issues": 472,
       "size_kb": 104781,
-      "stars": 28925,
+      "stars": 28938,
       "updated": "2026-12-05"
     },
     "blue-b/whispersubtranslate": {
@@ -3169,14 +3169,14 @@
       "commit_cadence": "daily",
       "commits_30d": 30,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T04:38:07Z",
+      "fetched_at": "2026-12-08T04:38:40Z",
       "forks": 257,
       "last_release": "v5.30",
       "last_release_at": "2026-12-02",
-      "open_issues": 20,
-      "size_kb": 8022,
+      "open_issues": 22,
+      "size_kb": 8494,
       "stars": 2880,
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     "bmoscon/cryptofeed": {
       "archived": false,
@@ -10542,6 +10542,20 @@
       "stars": 131,
       "updated": "2026-11-05"
     },
+    "im-knots/varda": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 20,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-08T04:38:43Z",
+      "forks": 7,
+      "last_release": "v0.10.0",
+      "last_release_at": "2026-11-08",
+      "open_issues": 3,
+      "size_kb": 89308,
+      "stars": 66,
+      "updated": "2026-12-07"
+    },
     "imageoptim/gifski": {
       "archived": false,
       "commit_cadence": "stale",
@@ -10727,9 +10741,9 @@
     "instruktlabs/kiln": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 97,
+      "commits_30d": 83,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T04:08:37Z",
+      "fetched_at": "2026-12-08T04:38:30Z",
       "forks": 48,
       "last_release": "v1.10.1",
       "last_release_at": "2026-11-29",
@@ -15867,14 +15881,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T04:08:31Z",
-      "forks": 37180,
+      "fetched_at": "2026-12-08T04:38:27Z",
+      "forks": 37188,
       "last_release": "r187",
       "last_release_at": "2026-10-30",
       "open_issues": 414,
-      "size_kb": 1712593,
-      "stars": 120528,
-      "updated": "2026-12-06"
+      "size_kb": 1716720,
+      "stars": 120629,
+      "updated": "2026-12-07"
     },
     "mrexodia/ida-pro-mcp": {
       "archived": false,
@@ -16889,13 +16903,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-07T04:08:44Z",
-      "forks": 50,
+      "fetched_at": "2026-12-08T04:38:34Z",
+      "forks": 59,
       "last_release": "v1.2",
       "last_release_at": "2026-12-03",
-      "open_issues": 42,
+      "open_issues": 47,
       "size_kb": 5023,
-      "stars": 943,
+      "stars": 1036,
       "updated": "2026-12-03"
     },
     "numpy/numpy": {
@@ -18399,16 +18413,16 @@
     "oxylabs/web-api-skills": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 34,
-      "commits_90d": 47,
-      "fetched_at": "2026-12-07T04:08:47Z",
+      "commits_30d": 42,
+      "commits_90d": 55,
+      "fetched_at": "2026-12-08T04:38:37Z",
       "forks": 2,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 1,
-      "size_kb": 992,
-      "stars": 17,
-      "updated": "2026-12-04"
+      "size_kb": 965,
+      "stars": 18,
+      "updated": "2026-12-07"
     },
     "p-e-w/heretic": {
       "archived": true,
@@ -19123,6 +19137,48 @@
       "size_kb": 2190800,
       "stars": 18405,
       "updated": "2026-12-08"
+    },
+    "pmndrs/cannon-es": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "fetched_at": "2026-12-08T04:38:46Z",
+      "forks": 160,
+      "last_release": "v0.20.0",
+      "last_release_at": "2022-08-12",
+      "open_issues": 63,
+      "size_kb": 11426,
+      "stars": 2098,
+      "updated": "2024-01-06"
+    },
+    "pmndrs/drei": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 6,
+      "commits_90d": 13,
+      "fetched_at": "2026-12-08T04:38:48Z",
+      "forks": 891,
+      "last_release": "v10.7.9",
+      "last_release_at": "2026-09-25",
+      "open_issues": 57,
+      "size_kb": 56331,
+      "stars": 10244,
+      "updated": "2026-12-07"
+    },
+    "pmndrs/math": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 20,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-08T04:38:50Z",
+      "forks": 51,
+      "last_release": "math@0.1.0",
+      "last_release_at": "2026-09-11",
+      "open_issues": 12,
+      "size_kb": 21812,
+      "stars": 1358,
+      "updated": "2026-12-03"
     }
   },
   "version": 1
