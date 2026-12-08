@@ -1,5 +1,5 @@
 {
-  "count": 2714,
+  "count": 2715,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -71355,6 +71355,37 @@
       "fetched_at": "2026-11-22T14:30:46.102950+00:00",
       "path": "entries/tts-audio/manimcommunity-manim-voiceover.md",
       "summary": "Manim動画にPythonからナレーションを加え、動画編集ソフトを使わずに音声とアニメーションをまとめられます。レンダリング中のマイク録音、Gemini Text to Speech・Azure Text to Speech・gTTS・pyttsx3による音声合成に対応するとREADMEは説明しています。音声の単語単"
+    },
+    {
+      "name": "piper-plus",
+      "genre": "tts-audio",
+      "url": "https://github.com/ayutaz/piper-plus",
+      "repo": "ayutaz/piper-plus",
+      "license": "MIT",
+      "stars": 248,
+      "language": "Python",
+      "created": "2025-03-22",
+      "updated": "2026-12-08",
+      "forks": 30,
+      "open_issues": 138,
+      "commits_30d": 48,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 770749,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではRaspberry Pi実機で日本語発話を確認したという投稿者の紹介があるが、対象機種・手順・条件はこの資料では確認できない。投稿者の紹介として扱い、独立した実機検証とはみなさない。READMEのベンチマーク値も記載された測定条件下の値であり、一般環境での性能を保証しない。",
+      "type": "repo",
+      "added": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "https://x.com/ayousanz/status/2129824523210142100"
+      ],
+      "fetched_at": "2026-12-08T07:38:13.901458+00:00",
+      "path": "entries/tts-audio/ayutaz-piper-plus.md",
+      "summary": "READMEは、VITSベースのニューラルTTS、8言語のG2P・音素化（日本語・英語・中国語・スペイン語・フランス語・ポルトガル語・スウェーデン語・韓国語）、現行の学習済みモデル6言語による合成を説明している。日本語向け機能としてOpenJTalk統合や韻律情報などを挙げる。Python、Rust、Go、C#、WAS"
     },
     {
       "name": "Mirli (旧 Soundbox)",
