@@ -75,6 +75,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2120880661620019330)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: minervacosmetic の投稿](https://x.com/minervacosmetic/status/2130136958303351272)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2130057112781025505)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: lufei1997hb の投稿](https://x.com/lufei1997hb/status/2129878511452369288)
@@ -88,6 +90,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized>。
 - [X: heppoco の投稿](https://x.com/heppoco/status/2120883228986974487)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: happy_modeling の投稿](https://x.com/happy_modeling/status/2129900145777254543)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: dyfwsammy の投稿](https://x.com/dyfwsammy/status/2129926357119320204)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2120920809120428254)
@@ -107,6 +111,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB>。
 - [X: cookie_sns の投稿](https://x.com/cookie_sns/status/2120105317581377687)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: comback_nao6 の投稿](https://x.com/comback_nao6/status/2130044687297749092)
+  - 公開に必須の根拠がそろっていません。
 - [X: chatgptricks の投稿](https://x.com/chatgptricks/status/2129881384353484942)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2120925590886736115)
@@ -130,6 +136,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/jd-opensource/JoyAI-Video-Edit>。
 - [X: alpha404ai の投稿](https://x.com/alpha404ai/status/2120912001186799646)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: alexandr_wang の投稿](https://x.com/alexandr_wang/status/2120930586827391350)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: alacheng の投稿](https://x.com/alacheng/status/2120110469801185767)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Efficient-Large-Model/Open-H3-Regenerate-2K-IC>。
@@ -162,10 +170,16 @@
 - [X: Rivonn の投稿](https://x.com/Rivonn/status/2129812330980819157)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RezAIT00 の投稿](https://x.com/RezAIT00/status/2129582921811918914)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2120906897326735490)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2129710258537091475)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120931676952162316)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120918067572355466)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120912791859302497)
@@ -188,6 +202,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: LenaGhio の投稿](https://x.com/LenaGhio/status/2130039726962802807)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2129797303674548510)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HowToPrompt__ の投稿](https://x.com/HowToPrompt__/status/2129928449519419426)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: CrazyKaomei の投稿](https://x.com/CrazyKaomei/status/2129874052408037619)
