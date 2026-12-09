@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2793 件 — リポジトリ 2059, リンク集 151, 記事 513, モデル 55, プロンプト 15 / ⚑ 要確認 2384 件
+収録 2796 件 — リポジトリ 2061, リンク集 151, 記事 514, モデル 55, プロンプト 15 / ⚑ 要確認 2387 件
 
-## リポジトリ（2059）
+## リポジトリ（2061）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（614）
+### その他（615）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -402,6 +402,7 @@
 | [Bonfire](entries/other/rafaelbarbosatec-bonfire.md) ⚑ | 1,495 | 196 | 毎日 | 81 | 2026-11-29 | 2026-12-07 | 2026-12-09 | MIT |
 | [gpu-io](entries/other/amandaghassaei-gpu-io.md) | 1,493 | 60 | 停滞 | 0 | 2024-01-31 | 2026-11-23 | 2026-12-09 | MIT |
 | [Sakuga VFX](entries/other/finktheartist-sakuga-vfx.md) ⚑ | 1,481 | 148 | 週次 | 4 | 2026-11-28 | 2026-12-06 | 2026-12-09 | MIT |
+| [OpenTESArena](entries/other/afritz1-opentesarena.md) ⚑ | 1,473 | 94 | 毎日 | 65 | 2026-12-09 | 2026-12-09 | 2026-12-09 | MIT |
 | [Motion Video Kit](entries/other/echris6-motion-video-kit.md) ⚑ | 1,413 | 126 | 月次 | 0 | 2026-10-14 | 2026-11-16 | 2026-12-09 | MIT |
 | [LocalThings](entries/other/mbillow-localthings.md) ⚑ | 1,383 | 141 | 毎日 | 100+ | 2026-11-15 | 2026-11-17 | 2026-12-09 | MIT |
 | [Hydrogen](entries/other/hydrogen-music-hydrogen.md) ⚑ | 1,364 | 187 | 月次 | 0 | 2026-11-27 | 2026-11-28 | 2026-12-09 | GPL-2.0 |
@@ -1178,7 +1179,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-09 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-09 | MIT |
 
-### 動画生成パイプライン（187）
+### 動画生成パイプライン（188）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1258,6 +1259,7 @@
 | [Code2Video](entries/video-gen/showlab-code2video.md) ⚑ | 2,429 | 305 | 月次 | 1 | 2026-11-17 | 2026-11-22 | 2026-12-09 | MIT |
 | [Helios](entries/video-gen/pku-yuangroup-helios.md) ⚑ | 2,276 | 203 | 月次 | 1 | 2026-11-01 | 2026-11-24 | 2026-12-09 | Apache-2.0 |
 | [JoyAI-Video-Edit](entries/video-gen/jd-opensource-joyai-video-edit.md) ⚑ | 2,250 | 166 | 週次 | 12 | 2026-12-03 | 2026-12-07 | 2026-12-09 | Apache-2.0 |
+| [pixelcore](entries/video-gen/xikhar-pixelcore.md) ⚑ | 2,249 | 191 | 月次 | 2 | 2026-12-05 | 2026-12-09 | 2026-12-09 | MIT |
 | [gl-transitions/gl-transitions](entries/video-gen/gl-transitions-gl-transitions.md) ⚑ | 2,240 | 329 | 毎日 | 100+ | 2026-11-09 | 2026-11-09 | 2026-12-09 | NOASSERTION |
 | [LingBot-World-V2](entries/video-gen/robbyant-lingbot-world-v2.md) ⚑ | 1,922 | 151 | 月次 | 0 | 2026-09-10 | 2026-11-24 | 2026-12-09 | unknown |
 | [sarpstar/cinecode](entries/video-gen/sarpstar-cinecode.md) ⚑ | 1,900 | 336 | 週次 | 7 | 2026-11-03 | 2026-11-09 | 2026-12-09 | MIT |
@@ -2707,9 +2709,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（513）
+## 記事（514）
 
-### 記事（428）
+### 記事（429）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2757,6 +2759,7 @@
 - **[Anthropic’s IPO Is Said to Be Multiple Times Oversubscribed](articles/2026-11-11-author-anthropic-s-ipo-is-said-to-be-multiple-times-oversubscribed.md)** ⚑
 - **[AnthropicのCoworkが想像以上に革命的だった話。エージェントに仕事を渡す形の変化](articles/2026-01-12-author-anthropic-cowork.md)** ⚑
 - **[AnthropicのIPO想定評価額、AI株売りで1.1兆〜1.3兆ドルに低下か](articles/2026-11-06-author-anthropic-ipo-ai-1.1-1.3.md)** ⚑
+- **[AnthropicのIPO目論見書（2026年11月10日付 preliminary prospectus）](articles/2026-11-10-author-anthropic-ipo-2026-11-10-preliminary-prospectus.md)** ⚑
 - **[Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic](articles/2026-12-07-author-anydev-auto-a-self-improving-system-for-ai-inference-from-human-in-the-loop-to-f.md)** ⚑
 - **[Appleの未公開Macアプリ「Harbor」に関する報道](articles/2026-11-10-author-apple-mac-harbor.md)** ⚑
 - **[Asia stocks crumble after AI rout hits US markets](articles/2026-11-06-author-asia-stocks-crumble-after-ai-rout-hits-us-markets.md)**
@@ -3665,6 +3668,7 @@
 - [Anthropic’s IPO Is Said to Be Multiple Times Oversubscribed](articles/2026-11-11-author-anthropic-s-ipo-is-said-to-be-multiple-times-oversubscribed.md) — unverified / IPO需要の記述は、情報が公表されていないとして匿名の関係者に帰属されており、記事中の独立検証済みデータとしては確認できない。
 - [AnthropicのCoworkが想像以上に革命的だった話。エージェントに仕事を渡す形の変化](articles/2026-01-12-author-anthropic-cowork.md) — unverified / 「革命的」という評価や例示された用途での成果は投稿者の主張であり、独立した効果検証は確認していない。Anthropic自身も、指示次第でファイル削除などの破壊的操作が起こり得ること、プロンプトインジェクション対策は開発中であることを説明している。
 - [AnthropicのIPO想定評価額、AI株売りで1.1兆〜1.3兆ドルに低下か](articles/2026-11-06-author-anthropic-ipo-ai-1.1-1.3.md) — unverified / 評価額は関係者の話として報じられた投資家側の見通しで、会社が確定した価格や正式な評価額ではない。記事本文への直接アクセスはrobots.txtで制限されたため、確認できた範囲はBloombergの検索結果表示に基づく。
+- [AnthropicのIPO目論見書（2026年11月10日付 preliminary prospectus）](articles/2026-11-10-author-anthropic-ipo-2026-11-10-preliminary-prospectus.md) — unverified / 投稿にある「2026年前9か月の封禁アカウント收入占比5〜7%」は目論見書内で確認できず、独立した根拠も今回確認できていない。目論見書はFortune 500の50%超、Global 2000の30%超について、2026年9月30日時点でTTM収入10万ドル以上の顧客であると記載しており、投稿の「頭部客户中の割合」という表現とは母集団・条件が異なる。
 - [Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic](articles/2026-12-07-author-anydev-auto-a-self-improving-system-for-ai-inference-from-human-in-the-loop-to-f.md) — unverified / 速度向上や評価結果は論文著者の報告であり、独立に再現・検証していない。LingBot-VAとJetson AGX Thorでの測定条件は論文本文に依存する。
 - [Appleの未公開Macアプリ「Harbor」に関する報道](articles/2026-11-10-author-apple-mac-harbor.md) — unverified / 記事はHarborをClarisブランドでprivate preview中と報じるが、一般公開の有無、対応Mac・macOS、利用条件や料金、プライバシー説明の実装は確認できていない。一般公開が近いとの記述は記事の見通し。
 - [Atomic Chat: Qwen 4 35B Uncensoredをローカルで動かす手順](articles/2026-12-04-author-atomic-chat-qwen-4-35b-uncensored.md) — unverified / 記事中の性能・拒否率・品質比較はAtomic Chatによる報告であり、独立検証ではない。特に「品質が15〜20%向上」という元投稿の主張はこの記事で裏付けられていない。記事は編集済みモデルの画像入力も未テストとしている。
@@ -5085,6 +5089,7 @@
 - [requests-cache](entries/other/requests-cache-requests-cache.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [Bonfire](entries/other/rafaelbarbosatec-bonfire.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [Sakuga VFX](entries/other/finktheartist-sakuga-vfx.md) — unverified / 作者はheadless Chromiumでの確認を報告していますが、Safari・Firefox・実機スマートフォン・スクリーンリーダーでは未確認と記載しています。エフェクト用canvasは最前面に表示され、モーダルやsticky headerに重なる場合があります。
+- [OpenTESArena](entries/other/afritz1-opentesarena.md) — unverified / 公式READMEの記載に基づくナレッジ記事。実用性や手順の再現性は独立確認していない。ゲーム本編のアセットは配布されず、別途入手が必要。
 - [Motion Video Kit](entries/other/echris6-motion-video-kit.md) — unverified / スター1366・フォーク121に対し、コミットは90日で7件（作成2026-09-27、最終push 2026-10-14）で、X投稿経由の注目が先行した可能性がある。作例3本の動画・レンダー結果はリポジトリに含まれず（git tree に mp4 等なし）、成果物品質は第三者が確認できない。効果測定・ベンチマークはなく、効果は作者の自己申告の範囲。HyperFrames でのレンダリング（component-lab.html の npx 手順）は当方では未実行。
 - [LocalThings](entries/other/mbillow-localthings.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [Hydrogen](entries/other/hydrogen-music-hydrogen.md) — unverified / 一次資料で未確認: 依存関係。
@@ -5526,6 +5531,7 @@
 - [Code2Video](entries/video-gen/showlab-code2video.md) — unverified / LLM APIが必要で、READMEはPlannerとCoderに必要と説明しています。API利用料金はREADMEの提示範囲で確認できません。
 - [Helios](entries/video-gen/pku-yuangroup-helios.md) — unverified / 提示されたREADME抜粋では、完全な依存パッケージ一覧と詳細な実行手順を確認できません。性能はREADME記載の報告であり、独立実測ではありません。
 - [JoyAI-Video-Edit](entries/video-gen/jd-opensource-joyai-video-edit.md) — unverified / 30 FPS at 720 × 1248 はREADMEに記載された作者側のdeployment benchmarkです。独立した実測値ではなく、手元環境での再現性は未確認です。
+- [pixelcore](entries/video-gen/xikhar-pixelcore.md) — unverified / 投稿者が比較したNeonとDeepSeek-V4.1-Flash-1017の動画生成品質、および配信での有用性は独立検証されていません。
 - [gl-transitions/gl-transitions](entries/video-gen/gl-transitions-gl-transitions.md) — unverified / 原チェックでMIT本文を確認したがAPIはNOASSERTION。入力映像と個々の素材・構成要素の条件を確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [LingBot-World-V2](entries/video-gen/robbyant-lingbot-world-v2.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [sarpstar/cinecode](entries/video-gen/sarpstar-cinecode.md) — unverified / 無料なのはMITのキットで、エージェント契約や任意TTS/APIは別料金。Opus5.5が必須との一次根拠はなく、当方のレンダリング確認はない。 当方でインストール・推論・生成・ベンチ再現はしていない。

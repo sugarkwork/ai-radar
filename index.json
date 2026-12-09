@@ -1,5 +1,5 @@
 {
-  "count": 2793,
+  "count": 2796,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14745,6 +14745,24 @@
       ],
       "fetched_at": "2026-11-19T04:14:04.593919+00:00",
       "path": "articles/2026-11-06-author-anthropic-ipo-ai-1.1-1.3.md"
+    },
+    {
+      "name": "AnthropicのIPO目論見書（2026年11月10日付 preliminary prospectus）",
+      "genre": "article",
+      "url": "https://ipo.anthropic.com/documents/us/prospectus.pdf",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「2026年前9か月の封禁アカウント收入占比5〜7%」は目論見書内で確認できず、独立した根拠も今回確認できていない。目論見書はFortune 500の50%超、Global 2000の30%超について、2026年9月30日時点でTTM収入10万ドル以上の顧客であると記載しており、投稿の「頭部客户中の割合」という表現とは母集団・条件が異なる。",
+      "type": "article",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/jarvis11x/status/2121099118152167600"
+      ],
+      "fetched_at": "2026-12-09T22:43:00.286568+00:00",
+      "path": "articles/2026-11-10-author-anthropic-ipo-2026-11-10-preliminary-prospectus.md"
     },
     {
       "name": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
@@ -60120,6 +60138,37 @@
       "summary": "作者のREADMEによると、クリックや入力などに反応してスプリング動作と描画エフェクトを表示する12種類のカスタム要素を提供します。ボタン、トグル、スライダー、チェックボックス、ラジオ、入力欄、タブ、進捗表示、評価、トースト、ツールチップなどが含まれます。各部品は単一ファイルで、ページ上のcanvasにエフェクトを描画"
     },
     {
+      "name": "OpenTESArena",
+      "genre": "other",
+      "url": "https://github.com/afritz1/OpenTESArena",
+      "repo": "afritz1/OpenTESArena",
+      "license": "MIT",
+      "stars": 1473,
+      "language": "C++",
+      "created": "2016-01-29",
+      "updated": "2026-12-09",
+      "forks": 94,
+      "open_issues": 19,
+      "commits_30d": 65,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 23156,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEの記載に基づくナレッジ記事。実用性や手順の再現性は独立確認していない。ゲーム本編のアセットは配布されず、別途入手が必要。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/dextune/status/2121098479430688961"
+      ],
+      "fetched_at": "2026-12-09T22:42:07.125279+00:00",
+      "path": "entries/other/afritz1-opentesarena.md",
+      "summary": "READMEによると、敵との戦闘、アイテムの取得・装備・ドロップ、商人との売買や宿泊、住民との会話、ワールドマップ上のファストトラベル、キャラクター作成（クラス生成の質問を除く）が実装されている。ポーション・使用アイテム、クエスト、魔法、セーブ・ロードは未実装。READMEは、1994年のDOSゲーム『The Elde"
+    },
+    {
       "repo": "echris6/motion-video-kit",
       "name": "Motion Video Kit",
       "genre": "other",
@@ -76842,6 +76891,37 @@
       "fetched_at": "2026-12-07T17:41:16.059134+00:00",
       "path": "entries/video-gen/jd-opensource-joyai-video-edit.md",
       "summary": "公式READMEは、ライブカメラ映像またはアップロード動画を、自然言語の編集指示に従ってフレーム到着に合わせて編集するシステムと説明しています。被写体や局所領域の編集、背景変更、スタイル・動きの変更、参照画像を使った編集を挙げています。README記載の30 FPS・720 × 1248は作者側のdeployment "
+    },
+    {
+      "name": "pixelcore",
+      "genre": "video-gen",
+      "url": "https://github.com/xikhar/pixelcore",
+      "repo": "xikhar/pixelcore",
+      "license": "MIT",
+      "stars": 2249,
+      "language": "JavaScript",
+      "created": "2026-12-04",
+      "updated": "2026-12-05",
+      "forks": 191,
+      "open_issues": 5,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 12572,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が比較したNeonとDeepSeek-V4.1-Flash-1017の動画生成品質、および配信での有用性は独立検証されていません。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/gosrum/status/2130499807416611101"
+      ],
+      "fetched_at": "2026-12-09T22:36:07.285264+00:00",
+      "path": "entries/video-gen/xikhar-pixelcore.md",
+      "summary": "READMEによると、pixelcoreはピクセルアートの静止画、ゲーム、映像、シームレスループ、ポスター、UI画面、アニメーションキャラクターの作成を支援するAgent Skillです。文章や写真、絵、ラフスケッチ、ゲーム画面、動画クリップなどを入力として挙げています。同梱のWebGL2エンジンはフレームを計算してパ"
     },
     {
       "type": "repo",
