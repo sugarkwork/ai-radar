@@ -87,6 +87,8 @@
 - [X: itsawful911 の投稿](https://x.com/itsawful911/status/2129946360111898900)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF>。
+- [X: isaacbratzel の投稿](https://x.com/isaacbratzel/status/2125695485021450732)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2129974866900320510)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
@@ -113,6 +115,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: cgnot996 の投稿](https://x.com/cgnot996/status/2121036655465472141)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121039339539075583)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121016690410664121)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -129,6 +133,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Tono_Ken3 の投稿](https://x.com/Tono_Ken3/status/2129916577198076382)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Te_te_krub の投稿](https://x.com/Te_te_krub/status/2130453455743717806)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121018956077056225)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120991498493943950)
@@ -136,6 +142,12 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/joshmillgate/status/2120001344237097184>。
 - [X: OrcaRouter の投稿](https://x.com/OrcaRouter/status/2129817976018964660)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2130047996608081932)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/RubenTorney/tarkh>。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/atomic_chat_hq/status/2130041532032102627>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-Mobile-GGUF>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/RubenTorney/status/2129529425431548003>。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120999672869523457)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/thinkingmachines/Inkling-2-Small>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/thinkingmachines/Inkling-2-Small>。
