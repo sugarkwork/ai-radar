@@ -1,5 +1,5 @@
 {
-  "count": 2758,
+  "count": 2760,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -68754,6 +68754,24 @@
       "summary": "バイラル狙いの縦動画用に、1フレームで認識できるオリジナルキャラクターを5案出させる発想用プロンプト。記事の「手作業ルート」の最初の工程。"
     },
     {
+      "name": "AIエージェントに機能追加を急がせず、設計上の懸念があれば止める指示",
+      "genre": "prompt-design",
+      "url": "https://x.com/atmoio/status/2119525790723494116",
+      "published": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性・再現性は独立に検証していない。作者はOpus 5.5での自身の使用感を述べているが、停止頻度や品質向上は作者の報告であり、独立した実測ではない。",
+      "type": "article",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/tetumemo/status/2121037865266356698"
+      ],
+      "fetched_at": "2026-12-09T00:39:39.662830+00:00",
+      "path": "articles/2026-11-08-author-ai.md"
+    },
+    {
       "type": "prompt",
       "name": "Claude Code 向け UI 設計ルール19条",
       "genre": "prompt-design",
@@ -69042,6 +69060,27 @@
       "previous_prompt_sha1": "4acce17224c6073b83044ab62c35572af30f06f7",
       "path": "prompts/prompt-design/jackchen1919-character-sheet.md",
       "summary": "1人のキャラクターについて、左にアップ、右に全身の前・横・後ろを並べた**キャラクターデザインシート**を1枚で生成する。"
+    },
+    {
+      "name": "子どものクレヨン画と大人の鉛筆注釈を並べる画像生成プロンプト",
+      "genre": "prompt-design",
+      "url": "https://x.com/daaihq/status/2121037119946944899",
+      "target": "写真を上下二分し、上半分を元写真として保持し、下半分を子どものクレヨン画と大人の鉛筆注釈で表す画像生成",
+      "transcribed_from": "image",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：プロンプトの生成結果や実用性・再現性は独立検証していない。投稿者が示す効果や適用例も独立した動作証明ではない。",
+      "prompt_sha1": "f1fb3aa1613758a151965f9f8a40bb34e01d9b99",
+      "type": "prompt",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/daaihq/status/2121037119946944899"
+      ],
+      "fetched_at": "2026-12-09T00:35:17.944773+00:00",
+      "path": "prompts/prompt-design/fe49d53b-f1fb3aa161.md",
+      "summary": "写真の主題を、同じ紙面上の子どものクレヨン画と大人の鉛筆注釈で表現する画像生成。"
     },
     {
       "type": "article",
