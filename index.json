@@ -1,5 +1,5 @@
 {
-  "count": 2784,
+  "count": 2785,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42461,6 +42461,37 @@
       "fetched_at": "2026-12-06T02:44:34.351869+00:00",
       "path": "entries/mcp-server/openai-mcpfs.md",
       "summary": "公式READMEによると、MCPサーバーを読み取り専用ファイルシステムとして公開する。リソースやスキルを通常のUnixツールで読み、マウントしたツールを名前付きオプションまたはJSON入力でシェルコマンドとして実行できる。Linux FUSEでローカルにマウントする方式と、vhost-user virtio-fs経由で"
+    },
+    {
+      "name": "Zword",
+      "genre": "mcp-server",
+      "url": "https://github.com/sai2fast/zword",
+      "repo": "sai2fast/zword",
+      "license": "Apache-2.0",
+      "stars": 1737,
+      "language": "Rust",
+      "created": "2026-12-07",
+      "updated": "2026-12-09",
+      "forks": 208,
+      "open_issues": 25,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 35044,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・品質・正確性に関する数値はREADMEに記載されたプロジェクト側の報告です。独立した再測定や再現性は確認していません。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/TiagerBao/status/2130117100656324929"
+      ],
+      "fetched_at": "2026-12-09T17:36:22.577588+00:00",
+      "path": "entries/mcp-server/sai2fast-zword.md",
+      "summary": "READMEによると、Zwordは実行ファイル、ライブラリ、ファームウェア、アプリパッケージを解析し、関数の検索・逆コンパイル、参照追跡を行います。MCPサーバーを介してエージェントから利用でき、擬似コードは元の命令を参照できると説明されています。README掲載のベンチマークでは、12,247関数のPython 3."
     },
     {
       "name": "MCP PHP SDK",
