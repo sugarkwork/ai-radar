@@ -6,6 +6,10 @@
 一次資料の不足や対象・配布先の照合結果は「確認結果（注記）」として元投稿に添えます。
 元投稿の主張・配布物の同一性・動作・安全性を保証しません。本文・画像・内部データは転載していません。
 
+## 2026-12-10（日本時間）
+
+- [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2130063472771891308)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA>。
 ## 2026-12-09（日本時間）
 
 - [X: xsmryze の投稿](https://x.com/xsmryze/status/2120990383094038583)
