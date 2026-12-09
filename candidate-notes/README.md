@@ -17,6 +17,12 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: uzuki_aoba の投稿](https://x.com/uzuki_aoba/status/2130110424817483998)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121064245274284521)
+  - 公開に必須の根拠がそろっていません。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121064120955101196)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121061821021126976)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121061561544606191)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121059322772000902)
@@ -97,6 +103,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/snakajima/status/2120498188486693305>。
 - [X: tamanekokoro の投稿](https://x.com/tamanekokoro/status/2130185460446335216)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF>。
+- [X: superfang119 の投稿](https://x.com/superfang119/status/2130162683853083033)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2129916332573638954)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -116,6 +124,9 @@
 - [X: rya_nooo の投稿](https://x.com/rya_nooo/status/2129915739645890846)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: redStapler_twit の投稿](https://x.com/redStapler_twit/status/2129881317806342282)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: outsource_ の投稿](https://x.com/outsource_/status/2130178625932595490)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121021308947583355)
@@ -170,6 +181,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121037127408660750)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: crazyMLguy の投稿](https://x.com/crazyMLguy/status/2130529390744510581)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: crazyMLguy の投稿](https://x.com/crazyMLguy/status/2129823903673647140)
   - 元リンクと提案された掲載種別が一致しません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/sgl-project/sglang>。
@@ -216,6 +229,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Sogni_Protocol の投稿](https://x.com/Sogni_Protocol/status/2129892398931017903)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121064253834887300)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121041604563583304)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121018956077056225)
@@ -242,6 +257,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Multi_Serio_Ai の投稿](https://x.com/Multi_Serio_Ai/status/2130141421055426778)
   - 公開に必須の根拠がそろっていません。
+- [X: Mrzxy91 の投稿](https://x.com/Mrzxy91/status/2129836964958589051)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: MorrisSHYang の投稿](https://x.com/MorrisSHYang/status/2130530737111904282)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: MarkBaii の投稿](https://x.com/MarkBaii/status/2129730105211805865)
