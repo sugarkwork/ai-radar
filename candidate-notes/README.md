@@ -64,6 +64,9 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: situking の投稿](https://x.com/situking/status/2121085951648903357)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: shofa_shimada の投稿](https://x.com/shofa_shimada/status/2124100149131763932)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: sa38_aojiru100 の投稿](https://x.com/sa38_aojiru100/status/2130190115347853611)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-GGUF>。
 - [X: rna4219 の投稿](https://x.com/rna4219/status/2130298064380530836)
