@@ -127,6 +127,10 @@
 - [X: redStapler_twit の投稿](https://x.com/redStapler_twit/status/2129881317806342282)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2129907021227172170)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/mradermacher/Mubit-Qwen3-8B-Swarm-Base-GGUF>。
+- [X: pentacoxian_dev の投稿](https://x.com/pentacoxian_dev/status/2129913373303390502)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/pentacoxian-dev/Qwen4-35B-A3B-LangCohesive-v3.7>。
 - [X: outsource_ の投稿](https://x.com/outsource_/status/2130178625932595490)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121021308947583355)
@@ -136,6 +140,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: o81morimori の投稿](https://x.com/o81morimori/status/2130141300305559935)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/o81morimori/status/2128789310396907738>。
+- [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121066725991121220)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121052178441961781)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: momotomo1 の投稿](https://x.com/momotomo1/status/2129982508976734455)
@@ -174,6 +180,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
+- [X: egao_dene の投稿](https://x.com/egao_dene/status/2129932702891790683)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: dextune の投稿](https://x.com/dextune/status/2121059472273514661)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/marcgardent/openclare>。
 - [X: danielhanchen の投稿](https://x.com/danielhanchen/status/2129947240072724692)
@@ -262,6 +270,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: MorrisSHYang の投稿](https://x.com/MorrisSHYang/status/2130530737111904282)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: MiguelMaestroIA の投稿](https://x.com/MiguelMaestroIA/status/2130029648255877554)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: MarkBaii の投稿](https://x.com/MarkBaii/status/2129730105211805865)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。
@@ -308,6 +318,12 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AgentSparko の投稿](https://x.com/AgentSparko/status/2129978564858536132)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121064768870183329)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121064767192514903)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121064765418299887)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121064763652489727)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121031549726728561)
