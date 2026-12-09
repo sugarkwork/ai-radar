@@ -10,6 +10,28 @@
 
 - [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2130063472771891308)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA>。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121069077179568506)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121068997009707116)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121067959649247512)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121067871623364877)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: summerAI_O の投稿](https://x.com/summerAI_O/status/2130148066976252243)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/summerAIO/Suzume-1Bv0-SFT>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/summerAIO/Suzume-1Bv0-SFT>。
+- [X: sa38_aojiru100 の投稿](https://x.com/sa38_aojiru100/status/2130190115347853611)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-GGUF>。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2130251926956900582)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: lightweb_3 の投稿](https://x.com/lightweb_3/status/2130666041248526508)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: daaihq の投稿](https://x.com/daaihq/status/2121067277097545812)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121070293611430183)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Chlience/yt-dlp-tauri>。
 ## 2026-12-09（日本時間）
 
 - [X: xsmryze の投稿](https://x.com/xsmryze/status/2120990383094038583)
