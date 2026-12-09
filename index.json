@@ -1,5 +1,5 @@
 {
-  "count": 2764,
+  "count": 2765,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -54549,6 +54549,37 @@
       "fetched_at": "2026-12-01T13:16:29.585878+00:00",
       "path": "entries/other/antvis-infographic.md",
       "summary": "READMEでは、宣言的な構文からインフォグラフィックを生成・描画するフレームワークと説明されています。約200の組み込みテンプレート、テーマやレイアウトのカスタマイズ、編集可能なエディター、SVGでの描画を紹介しています。また、AIのストリーミング出力を受け取り、内容が届くたびに再描画する例があります。これらはREA"
+    },
+    {
+      "name": "SandDance",
+      "genre": "other",
+      "url": "https://github.com/microsoft/SandDance",
+      "repo": "microsoft/SandDance",
+      "license": "MIT",
+      "stars": 7167,
+      "language": "TypeScript",
+      "created": "2018-11-05",
+      "updated": "2026-12-05",
+      "forks": 581,
+      "open_issues": 99,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 27,
+      "size_kb": 72435,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/dextune/status/2121048399386464635"
+      ],
+      "fetched_at": "2026-12-09T03:44:26.400621+00:00",
+      "path": "entries/other/microsoft-sanddance.md",
+      "summary": "データベースの各行を画面上のマークに対応させるユニット可視化で、データを視覚的に探索・提示する。ビュー間の滑らかなアニメーション遷移により、操作中も文脈を保ちやすいとREADMEは説明している。WebアプリやAzure Data Studio、VS Codeなどで利用でき、独自のJavaScriptアプリ向けに可視化キ"
     },
     {
       "name": "Flax Engine",
