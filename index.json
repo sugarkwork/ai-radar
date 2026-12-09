@@ -1,5 +1,5 @@
 {
-  "count": 2760,
+  "count": 2762,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -44847,6 +44847,37 @@
       "summary": "モデルをGPUで動かしOpenAI互換APIで提供する。"
     },
     {
+      "name": "Atomic Chat",
+      "genre": "model-serving",
+      "url": "https://github.com/AtomicBot-ai/Atomic-Chat",
+      "repo": "AtomicBot-ai/Atomic-Chat",
+      "license": "unknown",
+      "stars": 2502,
+      "language": "TypeScript",
+      "created": "2026-03-31",
+      "updated": "2026-12-08",
+      "forks": 303,
+      "open_issues": 118,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1598396,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の速度・精度・他GPUとの比較は独立検証されていない。READMEでQwen 4 35B-A3Bの対応や投稿の具体的なベンチマーク条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130047996608081932"
+      ],
+      "fetched_at": "2026-12-09T01:31:42.489039+00:00",
+      "path": "entries/model-serving/atomicbot-ai-atomic-chat.md",
+      "summary": "公式READMEによると、Hugging FaceのオープンウェイトLLMをローカルで実行でき、llama.cppやatomic-engineなど複数の推論エンジンを利用できる。OpenAI互換のローカルAPIも提供する。"
+    },
+    {
       "name": "TensorFold",
       "genre": "model-serving",
       "url": "https://github.com/ashhart/TensorFold",
@@ -45852,6 +45883,37 @@
       "fetched_at": "2026-12-06T23:36:17.887781+00:00",
       "path": "entries/model-serving/sylvan820-sglang-dmtp.md",
       "summary": "READMEによると、DMTPはネイティブMTPで最初の候補トークンT1を出し、その予測と予測表現を使ってDFlash2が後続トークンを並列ドラフトし、ターゲットモデルが候補を検証する方式です。Qwen4-35B-A3BではHC/QSA推論に対応すると記載されています。"
+    },
+    {
+      "name": "Tarkh",
+      "genre": "model-serving",
+      "url": "https://github.com/RubenTorney/tarkh",
+      "repo": "RubenTorney/tarkh",
+      "license": "unknown",
+      "stars": 104,
+      "language": "C++",
+      "created": "2026-12-01",
+      "updated": "2026-12-08",
+      "forks": 12,
+      "open_issues": 1,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 20,
+      "size_kb": 10362,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるAtomic Chatの手順およびRTX 4060 Tiでの速度・比較・精度の主張と、対象リポジトリTarkhとの関連はREADMEで確認できない。これらの投稿者の主張は独立検証済みではない。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130047996608081932"
+      ],
+      "fetched_at": "2026-12-09T01:33:32.516221+00:00",
+      "path": "entries/model-serving/rubentorney-tarkh.md",
+      "summary": "READMEはTarkhを、Android向けのオフライン主体のモバイルLLMランタイム兼ワークスペースアプリとして説明し、Qwen4-35B-A3B、MiniCPM5-15B-A2.5B、Inkling-2-Miniの3種類のMoEアーキテクチャを挙げています。画像入力用mmprojの切替やローカルHTTP API機"
     },
     {
       "name": "Step 5 Preview",
