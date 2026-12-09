@@ -1,5 +1,5 @@
 {
-  "count": 2773,
+  "count": 2775,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -419,6 +419,38 @@
       "last_release_at": "2022-04-24",
       "path": "entries/3d-motion/bulletphysics-bullet3.md",
       "summary": "READMEでは、Bullet Physics SDKをリアルタイム衝突検出およびマルチフィジックスシミュレーション用のC++ソースコードとして説明し、VR、ゲーム、視覚効果、ロボティクス、機械学習などを用途に挙げています。PyBulletのPythonバインディングについては、ロボティクス、強化学習、VRでの利用を推"
+    },
+    {
+      "name": "Sculta",
+      "genre": "3d-motion",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "flags": [
+        "prompt-injection",
+        "unverified"
+      ],
+      "risk_notes": "READMEに、エージェントへcurlで別資料を取得して設定を実行するよう指示する文があります。これは外部資料中の指示として扱い、実行していません。 確認結果（公式READMEとの相違）: 投稿は「Blenderより300倍小さい」と述べる一方、READMEはバイナリのフットプリントをBlender比で約530倍小さいと記載している。比較対象・測定条件の同一性は確認できない。 投稿はBlenderより300倍小さいと述べていますが、READMEはバイナリのフットプリントを約530倍小さいと記載しており、数値の対象・比較条件は一致するか確認できません。README記載の性能・サイズ比較は独立検証されていません。実用性と手順の再現性も未確認です。",
+      "repo": "wrong-nebula/sculta",
+      "stars": 14379,
+      "forks": 1182,
+      "open_issues": 140,
+      "size_kb": 21359,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/yousefrol/status/2129881095957090735"
+      ],
+      "fetched_at": "2026-12-09T07:40:51.729243+00:00",
+      "path": "entries/3d-motion/wrong-nebula-sculta.md",
+      "summary": "READMEによると、ScultaはAIエージェント向けのRust製ヘッドレス3Dポリゴンモデリングエンジンです。宣言型のSculta-Pipe言語、メッシュのブーリアン演算、ゼロGPUのプレビュー描画、GLB・OBJ・STLなどの入出力を備えると説明されています。CLI、WASM、MCPサーバーで利用する構成が記載さ"
     },
     {
       "name": "TRELLIS.2",
@@ -45244,6 +45276,37 @@
       "last_release_at": "2026-11-03",
       "path": "entries/model-serving/dsx-ai-factory-nvke.md",
       "summary": "NVKE管理プレーンを自前のNVIDIA GPU基盤に導入し、NICo経由で顧客向けの独立したKubernetesワークロードクラスターを作成・運用できます。ノードプールの作成・スケール・削除、Kubernetesのアップグレード、ノードの置換を扱います。ノードはTPMを使ってSPIFFE/SPIREでアテステーション"
+    },
+    {
+      "name": "InferSSD",
+      "genre": "model-serving",
+      "url": "https://github.com/wici-ai/inferssd",
+      "repo": "wici-ai/inferssd",
+      "license": "Apache-2.0",
+      "stars": 1228,
+      "language": "C++",
+      "created": "2026-10-22",
+      "updated": "2026-12-09",
+      "forks": 136,
+      "open_issues": 61,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 51873,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は特定のMacBook ProとDGX Sparkでの速度を報告しているが、添付READMEで該当する測定条件・結果を確認できていないため未確認。モデルの実用性・再現性も未確認。README記載の対応状況は、macOSがMetal、Windows 10/11がCUDA（Vulkan・ROCmは開発中）、LinuxがCUDA（ROCm・Vulkanは開発中）。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121060985129550116"
+      ],
+      "fetched_at": "2026-12-09T07:44:16.105665+00:00",
+      "path": "entries/model-serving/wici-ai-inferssd.md",
+      "summary": "公式READMEは、InferSSDが標準GGUFファイルをSSDから読み込んで大規模なMoEモデルを実行し、ブラウザチャットとOpenAI互換APIを提供すると説明している。READMEにはDeepSeek-V4.1-Flash-1017、Muse-Spark-Open、Qwen系列、Gemma4 E4Bなどのモデル"
     },
     {
       "name": "Confucius4-R2T2",
