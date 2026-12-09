@@ -308,6 +308,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AgentSparko の投稿](https://x.com/AgentSparko/status/2129978564858536132)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121064763652489727)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121031549726728561)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121031548103487926)
