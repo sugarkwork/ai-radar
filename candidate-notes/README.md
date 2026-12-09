@@ -64,6 +64,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: situking の投稿](https://x.com/situking/status/2121085951648903357)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: shofa_shimada の投稿](https://x.com/shofa_shimada/status/2130272531127108084)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: shofa_shimada の投稿](https://x.com/shofa_shimada/status/2124100149131763932)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -88,6 +90,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: murabitonana の投稿](https://x.com/murabitonana/status/2130394931055497408)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121100082099675393)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121087780445126666)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2130251926956900582)
@@ -96,6 +100,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: lightweb_3 の投稿](https://x.com/lightweb_3/status/2130666041248526508)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: jarvis11x の投稿](https://x.com/jarvis11x/status/2121099118152167600)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。
 - [X: egao_dene の投稿](https://x.com/egao_dene/status/2130100294910361973)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: ddny09 の投稿](https://x.com/ddny09/status/2121090641589612581)
@@ -114,6 +120,8 @@
 - [X: amiaoapp の投稿](https://x.com/amiaoapp/status/2130189263266553959)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121094452760711298)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121086902967144470)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121073617219813786)
@@ -130,6 +138,12 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121084889701441963)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/SyzygyResearch/Mach-Boom>。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121093455481041332)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Leviwoyun/status/2121092797277294861>。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121093368583496062)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 照合済み参照先: <https://x.com/Leviwoyun/status/2121092797277294861>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121092797277294861)
   - GitHub APIで元のリポジトリを確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Leviwoyun/status/2121074178245984307>。
