@@ -10,6 +10,8 @@
 
 - [X: zer0point_eth の投稿](https://x.com/zer0point_eth/status/2130293776975274169)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: x_sanjin の投稿](https://x.com/x_sanjin/status/2130120180420542627)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2130063472771891308)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA>。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121069077179568506)
@@ -70,6 +72,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: naka_1717 の投稿](https://x.com/naka_1717/status/2121087612882702407)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: murabitonana の投稿](https://x.com/murabitonana/status/2130394931055497408)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121087780445126666)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2130251926956900582)
