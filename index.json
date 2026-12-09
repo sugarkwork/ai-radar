@@ -1,5 +1,5 @@
 {
-  "count": 2785,
+  "count": 2787,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17822,6 +17822,24 @@
       "path": "articles/2026-10-26-jarvis11x-muse-seedance.md"
     },
     {
+      "name": "Museのサイドチャットで別作業を頼む手順",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2116072864302469483",
+      "published": "2026-10-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "操作手順と「メインチャットに埋もれず、別作業を確実に任せられる」という効果は投稿者の説明で、こちらでは実用性・再現性を独立確認していない。画面や操作方法は変更されている可能性がある。",
+      "type": "article",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/tetumemo/status/2121080877258338492"
+      ],
+      "fetched_at": "2026-12-09T18:43:09.313991+00:00",
+      "path": "articles/2026-10-30-author-muse.md"
+    },
+    {
       "name": "MuseのシステムファイルをZIPにまとめ、AIと内容を確認する",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2119217457470836938",
@@ -19293,6 +19311,24 @@
       ],
       "fetched_at": "2026-12-04T11:34:31.992175+00:00",
       "path": "articles/2026-09-24-author-the-ultimate-guide-to-multi-harness-rl.md"
+    },
+    {
+      "name": "Theta: A Foundation Model of Neural Networks",
+      "genre": "article",
+      "url": "https://weightspacelabs.ai/theta/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事とREADMEに記載された性能値・機能の実用性と再現性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/WeightSpaceLabs/status/2130286280332505465"
+      ],
+      "fetched_at": "2026-12-09T18:38:17.129492+00:00",
+      "path": "articles/2026-12-08-author-theta-a-foundation-model-of-neural-networks.md"
     },
     {
       "name": "Things That Go Beep in the Night: Agentic AI Joins the Search for Extraterrestrial Signals",
