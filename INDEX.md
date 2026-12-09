@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2796 件 — リポジトリ 2061, リンク集 151, 記事 514, モデル 55, プロンプト 15 / ⚑ 要確認 2387 件
+収録 2803 件 — リポジトリ 2067, リンク集 151, 記事 515, モデル 55, プロンプト 15 / ⚑ 要確認 2394 件
 
-## リポジトリ（2061）
+## リポジトリ（2067）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1545,7 +1545,7 @@
 | [Lida-V/LidaAngelToon](entries/3d-motion/lida-v-lidaangeltoon.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-09 | NOASSERTION |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-09 | Apache-2.0 |
 
-### モデル推論・配信（106）
+### モデル推論・配信（112）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1604,6 +1604,7 @@
 | [MiniMax Sparse Attention (MSA / MSA2)](entries/model-serving/minimax-ai-msa.md) ⚑ | 472 | 79 | 週次 | 8 | 2026-12-07 | 2026-12-08 | 2026-12-09 | MIT |
 | [XeStrata](entries/model-serving/mistvvk-xestrata.md) ⚑ | 449 | 33 | 毎日 | 100+ | 2026-12-05 | 2026-12-06 | 2026-12-09 | LGPL-3.0 |
 | [llamAmpere](entries/model-serving/jakeatx-llamampere.md) | 414 | 51 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-09 | MIT |
+| [Qwen4-35B-A3B on a single RTX 3060 8GB](entries/model-serving/wiseaser-qwen4-35b-on-8gb-vram-80toks.md) ⚑ | 307 | 5 | 週次 | 6 | 2026-12-08 | 2026-12-09 | 2026-12-09 | unknown |
 | [awesome-free-ai-coding](entries/model-serving/mvalentsev-awesome-free-ai-coding.md) ⚑ | 296 | 41 | 毎日 | 100+ | 2026-12-01 | 2026-12-01 | 2026-12-09 | MIT |
 | [SenseNova-Loop-9B](entries/model-serving/opensensenova-sensenova-loop.md) ⚑ | 290 | 23 | 毎日 | 46 | 2026-11-18 | 2026-11-23 | 2026-12-09 | Apache-2.0 |
 | [Tencent/DSpine](entries/model-serving/tencent-dspine.md) ⚑ | 282 | 19 | 毎日 | 23 | 2026-11-23 | 2026-11-23 | 2026-12-09 | NOASSERTION |
@@ -1623,10 +1624,12 @@
 | [qwen4_fast](entries/model-serving/chenwainuo-qwen4_fast.md) ⚑ | 53 | 5 | 毎日 | 45 | 2026-12-08 | 2026-12-08 | 2026-12-09 | unknown |
 | [Colab T4 Local OpenAI API Replication Package](entries/model-serving/mingzi206-gh-colab-t4-local-api.md) ⚑ | 51 | 16 | 月次 | 2 | 2026-11-08 | 2026-11-23 | 2026-12-09 | unknown |
 | [qwen-warp](entries/model-serving/tuan3w-qwen-warp.md) ⚑ | 50 | 6 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-09 | MIT |
+| [Qwen4-35B-A3B 在 Mac 上的推理配方与实测](entries/model-serving/anionex-qwen4-mac-recipes.md) ⚑ | 46 | 6 | 毎日 | 38 | 2026-12-07 | 2026-12-09 | 2026-12-09 | Apache-2.0 |
 | [SonicBoom](entries/model-serving/hardenedlinux-sonicboom.md) ⚑ | 41 | 3 | 毎日 | 100+ | 2026-12-05 | 2026-12-06 | 2026-12-09 | GPL-3.0 |
 | [strata-5090-4070](entries/model-serving/extv-strata-5090-4070.md) ⚑ | 39 | 5 | 週次 | 5 | 2026-11-11 | 2026-12-04 | 2026-12-09 | unknown |
 | [Volta sPLIt: DeepSeek-V4.1-Flash-1017 on eight V100-SXM2 32 GB cards](entries/model-serving/proprietarylegal-volta-split-deepseek-v4.1-flash-1017-8xv100-sxm2-pp2xtp4.md) ⚑ | 37 | 4 | 週次 | 14 | 2026-11-19 | 2026-11-23 | 2026-12-09 | Apache-2.0 |
 | [GLM-5.3-Flash 2×RTX PRO 6000 配備レシピ（TensorFold）](entries/model-serving/miaai-lab-glm-5.3-flash-2x-rtx-pro-6000.md) ⚑ | 34 | 4 | 毎日 | 38 | 2026-11-21 | 2026-11-23 | 2026-12-09 | Apache-2.0 |
+| [Qwen4Local](entries/model-serving/cnzhihao-qwen4local.md) ⚑ | 34 | 2 | 月次 | 2 | 2026-12-05 | 2026-12-09 | 2026-12-09 | MIT |
 | [nf12](entries/model-serving/dphnai-nf12.md) ⚑ | 34 | 3 | 週次 | 12 | 2026-11-14 | 2026-11-23 | 2026-12-09 | Apache-2.0 |
 | [Tokenomos](entries/model-serving/kohakublueleaf-tokenomos.md) | 31 | 0 | 毎日 | 20 | 2026-11-05 | 2026-11-23 | 2026-12-09 | Apache-2.0 |
 | [Lux（PHOTON-R）](entries/model-serving/altena-works-lux.md) ⚑ | 30 | 8 | 毎日 | 24 | 2026-12-07 | 2026-12-07 | 2026-12-09 | unknown |
@@ -1638,6 +1641,7 @@
 | [Qwen4-35B-A3B MTP](entries/model-serving/sudoingx-qwen4-35b-mtp.md) ⚑ | 22 | 6 | 週次 | 4 | 2026-12-06 | 2026-12-08 | 2026-12-09 | Apache-2.0 |
 | [finetune-inkling-2-mini](entries/model-serving/drost-ai-finetune-inkling-2-mini.md) ⚑ | 22 | 1 | 月次 | 1 | 2026-11-30 | 2026-12-01 | 2026-12-09 | MIT |
 | [ModelScope GPU Guide](entries/model-serving/mingzi206-gh-modelscope-gpu-guide.md) ⚑ | 20 | 3 | 月次 | 2 | 2026-11-10 | 2026-11-27 | 2026-12-09 | MIT |
+| [qwen4-rs](entries/model-serving/tyrchen-qwen4-rs.md) ⚑ | 19 | 3 | 毎日 | 37 | 2026-12-09 | 2026-12-09 | 2026-12-09 | MIT |
 | [LexiSuite](entries/model-serving/w61k3r-lexisuite-releases.md) ⚑ | 17 | 0 | 毎日 | 47 | 2026-11-24 | 2026-11-24 | 2026-12-09 | unknown |
 | [kaiLLM](entries/model-serving/the-kaitchup-kaillm.md) ⚑ | 15 | 1 | 週次 | 13 | 2026-11-27 | 2026-11-28 | 2026-12-09 | Apache-2.0 |
 | [ttf-conversion](entries/model-serving/oguzeldereli-ttf-conversion.md) ⚑ | 14 | 4 | 毎日 | 24 | 2026-12-05 | 2026-12-05 | 2026-12-09 | unknown |
@@ -1647,6 +1651,8 @@
 | [Qwen3.5-0.8B in x86-64 assembly](entries/model-serving/suayptalha-qwen3_5-assembly.md) | 11 | 0 | 月次 | 1 | 2026-11-08 | 2026-11-23 | 2026-12-09 | Apache-2.0 |
 | [Chinook](entries/model-serving/danexpo-chinook.md) ⚑ | 9 | 4 | 毎日 | 100+ | 2026-12-07 | 2026-12-07 | 2026-12-09 | MIT |
 | [SwiftPulse](entries/model-serving/sineld-swiftpulse.md) ⚑ | 6 | 0 | 週次 | 4 | 2026-11-07 | 2026-11-23 | 2026-12-09 | MIT |
+| [Qwen4 Strata Studio](entries/model-serving/a-z-i-z-z-qwen4-strata-studio.md) ⚑ | 5 | 0 | 週次 | 4 | 2026-12-07 | 2026-12-09 | 2026-12-09 | MIT |
+| [Qwen4-35B-A3B 8GB VRAM tuning](entries/model-serving/hslion111-qwen4-35b-8gb-vram-tuning.md) ⚑ | 5 | 0 | 週次 | 6 | 2026-12-08 | 2026-12-09 | 2026-12-09 | MIT |
 | [Shura](entries/model-serving/hikkian-shura.md) ⚑ | 5 | 0 | 週次 | 4 | 2026-11-17 | 2026-11-23 | 2026-12-09 | MIT |
 | [Kintsugi for Inkling 2 Mini](entries/model-serving/professorpalmer-kintsugi-inkling-2-mini.md) ⚑ | 4 | 0 | 週次 | 7 | 2026-11-23 | 2026-11-23 | 2026-12-09 | Apache-2.0 |
 | [Qwen3.8 Weight-Space Programming (Calmer V2)](entries/model-serving/xananthium-qwen3.8-weight-space-programming.md) ⚑ | 4 | 0 | 月次 | 3 | 2026-11-07 | 2026-11-23 | 2026-12-09 | Apache-2.0 |
@@ -2141,7 +2147,7 @@
 | [Openverse](entries/link-service/wordpress-openverse.md) ⚑ | 765 | 351 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-09 | MIT |
 | [MHub](entries/link-service/jizizr-mhub.md) ⚑ | 230 | 43 | 毎日 | 41 | 2026-11-28 | 2026-12-07 | 2026-12-09 | AGPL-3.0 |
 
-### agent（3）
+### AIエージェント（3）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2162,13 +2168,13 @@
 |---|---:|---:|---|---:|---|---|---|---|
 | [System Design 101](entries/article/bytebytegohq-system-design-101.md) ⚑ | 91,447 | 10,194 | 停滞 | 0 | 2025-04-04 | 2026-11-28 | 2026-12-09 | unknown |
 
-### image-generation（1）
+### 画像生成（1）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
 | [Fumika — ローカル漫画・画像・LoRA学習スタジオ](entries/image-generation/7err4-fumika.md) ⚑ | 6 | 3 | 月次 | 1 | 2026-10-25 | 2026-11-23 | 2026-12-09 | NOASSERTION |
 
-### productivity（1）
+### 作業効率化（1）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2699,7 +2705,7 @@
 - **[kakaocorp/kanana-2-v-decide-3b-2611](models/eval/kakaocorp-kanana-2-v-decide-3b-2611.md)** ⚑  free / kakaocorp
   - 文章/JSON/チャットと最大10画像を受け、選択肢・yes/no・スコアの確率分布を返す3.67Bの判定モデル。長文テキストを生成するものではない。
 
-### image-generation（1）
+### 画像生成（1）
 
 - **[Juggernaut Moss V1](models/image-generation/juggernaut-moss-v1.md)** ⚑
   - ポートレート・シネマティックシーンの生成
@@ -2709,9 +2715,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（514）
+## 記事（515）
 
-### 記事（429）
+### 記事（430）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2898,6 +2904,7 @@
 - **[Kimi-K3.1-Proの翻訳をQwen3.8-27Bに蒸留し、ラオ語を学習させる方法](articles/2026-11-26-author-kimi-k3.1-pro-qwen3.8-27b.md)** ⚑
 - **[Kiroの転売をめぐる書簡画像の投稿](articles/2026-10-23-lniosytest-kiro.md)** ⚑  @Lniosytest
 - **[Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA](articles/2026-11-08-author-korea-s-ai-ecosystem-advances-and-secures-agentic-ai-with-nvidia.md)** ⚑
+- **[LINE経由でMuseを呼び出す中継構成](articles/2026-11-10-author-line-muse.md)** ⚑
 - **[LLM Wiki](articles/2026-04-04-andrej-karpathy-llm-wiki.md)** ⚑  Andrej Karpathy
 - **[Laddersによる履歴書PDFの抽出評価](articles/2026-11-07-marc-cenedella-ladders-pdf.md)** ⚑  Marc Cenedella
 - **[LangChain、3億ドルのシリーズCを調達し、企業価値30億ドルに](articles/2026-11-13-author-langchain-3-c-30.md)** ⚑
@@ -3223,7 +3230,7 @@
 - **[MiniMax H3の参照動画で走る女性のふくらはぎを柔らかく描くプロンプト調整](articles/2026-11-07-author-minimax-h3.md)** ⚑
 - **[落合陽一の公開制作をもとにした二次AIデザイン指針](articles/2026-11-09-https-x.com-kimuai08-article-2079212341250724250.md)** ⚑  @kimuai08
 
-### agent（3）
+### AIエージェント（3）
 
 - **[Claude Code × Blender：ゲーム向け3D制作手順](articles/agent/2026-11-08-rektwild-blender-game-pipeline.md)** ⚑
 - **[Claude Skills 67選：開発向けスキル紹介](articles/agent/2026-04-17-claude-skills-67.md)** ⚑
@@ -3258,7 +3265,7 @@
 - **[GameFeelとQwen-4-Flash-Early比較評価の読み方](articles/2026-11-09-https-x.com-follistatindev-status-2119220233751671186.md)** ⚑  @mirai_yuki_tech
 - **[Inkling 2 Mini: GGUF evals!](articles/2026-11-28-author-inkling-2-mini-gguf-evals.md)** ⚑
 
-### image-generation（2）
+### 画像生成（2）
 
 - **[Glada's MOSS Image Workflow v2](articles/image-generation/gladas-moss-image-workflow-v2.md)** ⚑  aiaicreate（紹介）
 - **[Z-Image-Turbo：低VRAM向けComfyUI制作記事](articles/image-generation/2026-11-09-zzuurn-z-image-low-vram.md)** ⚑
@@ -3789,6 +3796,7 @@
 - [Kimi-K3.1-Proの翻訳をQwen3.8-27Bに蒸留し、ラオ語を学習させる方法](articles/2026-11-26-author-kimi-k3.1-pro-qwen3.8-27b.md) — unverified / 数値と効果はTogether AIが記事内で報告した評価結果で、独立検証は未確認。評価は主に英語からラオ語・タイ語への翻訳であり、他の入力言語や日本語対応を示すものではない。
 - [Kiroの転売をめぐる書簡画像の投稿](articles/2026-10-23-lniosytest-kiro.md) — unverified / 公開日はJST。書簡の真正性、宛先と送達は未確認。
 - [Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA](articles/2026-11-08-author-korea-s-ai-ecosystem-advances-and-secures-agentic-ai-with-nvidia.md) — unverified / Hyundai Motor Groupの記述は検討中、AIM Intelligenceは統合中であり、記事は導入完了や独立評価による効果を示していない。
+- [LINE経由でMuseを呼び出す中継構成](articles/2026-11-10-author-line-muse.md) — unverified / この構成の実用性や再現性は独立確認していない。Googleカレンダー連携などの具体的な動作、設定手順や必要条件は投稿の記載だけでは確認できない。
 - [LLM Wiki](articles/2026-04-04-andrej-karpathy-llm-wiki.md) — unverified / 導入時間、任意のPDFの取り込み、回答精度、規模拡大時の性能は未検証。Gist本文では再配布ライセンスと実装時の費用を確認できなかった。
 - [Laddersによる履歴書PDFの抽出評価](articles/2026-11-07-marc-cenedella-ladders-pdf.md) — unverified / 試験条件と再現性は未確認。
 - [LangChain、3億ドルのシリーズCを調達し、企業価値30億ドルに](articles/2026-11-13-author-langchain-3-c-30.md) — unverified / 導入組織数や顧客事例、製品の機能・効果はLangChainの発表内容であり、独立検証された結果ではない。
@@ -4675,6 +4683,7 @@
 - [NVIDIA Structured Data Models](entries/model-serving/nvidia-structured-data-models.md) — unverified / READMEは、取得・利用される外部資料や個別配布のモデル資産が別の条件・ライセンスに従うと説明している。各資産の条件は個別に確認が必要。
 - [MiniMax Sparse Attention (MSA / MSA2)](entries/model-serving/minimax-ai-msa.md) — unverified / 投稿の「KVキャッシュ1/4」「解码8倍」「全68層に配備」などの具体的な数値・配備範囲は、提示されたREADME本文では確認できません。README記載の機能・手順を根拠に登録し、投稿者の性能主張とは区別してください。
 - [XeStrata](entries/model-serving/mistvvk-xestrata.md) — unverified / 投稿にある「言語混在をほぼ防ぐ」「性能面のデメリットはほぼない」という効果は、READMEでは確認できない。
+- [Qwen4-35B-A3B on a single RTX 3060 8GB](entries/model-serving/wiseaser-qwen4-35b-on-8gb-vram-80toks.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文はStrata 0.1.75.1での構成として述べるが、READMEのテスト環境およびパラメータ表は0.1.74を指定。READMEには0.1.75.1の比較結果もあるものの、投稿文の測定構成全体が0.1.75.1だったかは食い違いが残る。 投稿文はStrata 0.1.75.1での構成としている一方、READMEのテスト環境と主要パラメータ表は0.1.74。READMEには0.1.75.1の比較値もありますが、投稿文の構成全体が同版で測定されたかは確認できません。記載の速度・実用性は作者報告で、独立した再現確認はありません。 GitHub APIでライセンスを確認できていません。
 - [awesome-free-ai-coding](entries/model-serving/mvalentsev-awesome-free-ai-coding.md) — unverified / 無料提供の有無や条件、モデル比較スコアはREADME記載の配布者側の情報で、ここでは各提供元の現行条件を独立確認していない。READMEは各行を週2回確認すると説明している。
 - [SenseNova-Loop-9B](entries/model-serving/opensensenova-sensenova-loop.md) — unverified / READMEの提示範囲では、具体的な導入・推論手順と依存関係・実行環境の要件を確認できない。
 - [Tencent/DSpine](entries/model-serving/tencent-dspine.md) — unverified / READMEのApacheバッジに対し原チェックのLICENSEは404・API NOASSERTION。許諾を確定せずライセンス本文と依存を確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -4691,10 +4700,12 @@
 - [qwen4_fast](entries/model-serving/chenwainuo-qwen4_fast.md) — unverified / README記載のベンチマーク値・比較・精度は作者による報告で、独立した再現確認はしていない。ライセンスはAPI測定値でunknown。 GitHub APIでライセンスを確認できていません。
 - [Colab T4 Local OpenAI API Replication Package](entries/model-serving/mingzi206-gh-colab-t4-local-api.md) — unverified / ライセンスはGitHub API上でunknownで、READMEもプロジェクトのLICENSEは未選定と記載。Colabの利用条件・リソースは変化し、無料利用、長時間稼働、中断なしの復旧は保証されない。128Kコンテキストは設定値で、T4上で任意の長さを処理できる保証はない。 GitHub APIでライセンスを確認できていません。
 - [qwen-warp](entries/model-serving/tuan3w-qwen-warp.md) — unverified / 元投稿が解説する「SpecPilot」(W12・ツリー検証・自律エージェント探索・4.46x→10.87x)は別リポジトリ StargazerX0/SpecPilot の内容で、本リポジトリは返信スレッドに別リンクとして挙がっているだけ。本リポジトリの速度・品質数値は作者が RTX 3090 1枚で自己計測したもので第三者検証はない(stars 3/forks 1、作成から5日)。RTX 3090(sm_86)専用で他の GPU は未テスト、同時1リクエストのみ、logprobs/structured output/bad_words は HTTP 400、モデル重みは別ライセンス(swift-open-license-1.0, gated)でリポジトリの MIT 対象外、エージェント多ターンの成功率は未計測と README に明記。
+- [Qwen4-35B-A3B 在 Mac 上的推理配方与实测](entries/model-serving/anionex-qwen4-mac-recipes.md) — unverified / README記載の性能値や機能はリポジトリ作者の報告で、独立した実機検証は未確認。利用者の環境での実用性・再現性も未確認。
 - [SonicBoom](entries/model-serving/hardenedlinux-sonicboom.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [strata-5090-4070](entries/model-serving/extv-strata-5090-4070.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Volta sPLIt: DeepSeek-V4.1-Flash-1017 on eight V100-SXM2 32 GB cards](entries/model-serving/proprietarylegal-volta-split-deepseek-v4.1-flash-1017-8xv100-sxm2-pp2xtp4.md) — unverified / READMEの速度・遅延・品質に関する結果は作者が記載した測定値で、独立検証は確認できていません。公開ツリーは1スロット構成と説明されており、3チャットスロットの実装は公開ツリーに含まれないとREADMEにあります。
 - [GLM-5.3-Flash 2×RTX PRO 6000 配備レシピ（TensorFold）](entries/model-serving/miaai-lab-glm-5.3-flash-2x-rtx-pro-6000.md) — unverified / 2×96GBのRTX PRO 6000（Blackwell sm_120）が必須。チェックポイント約164GiB、Dockerイメージ約40GiB。TensorFold（ashhart/TensorFold、Zig/CUDA）をDockerでビルドし、GLM-5.3-FlashのEXL3 4bpw量子化を配備する。既定のdrafterはCC BY-NC-ND 4.0（非商用）で、商用はDRAFTER=mtp/noneに切り替える。投稿のKV 973K→1.05M、再起動後約1秒で会話復元、thinking off時の出力短縮、誤ネット設定の自動修正はREADMEと方向性が一致するが数値は自己申告で未検証。当方でビルド・実行は未実施。
+- [Qwen4Local](entries/model-serving/cnzhihao-qwen4local.md) — unverified / 元投稿の抜粋は複数の別セットアップの性能値を紹介しており、このリポジトリでの性能を裏付けない。README記載の機能・手順は作者の説明で、独立実測ではない。
 - [nf12](entries/model-serving/dphnai-nf12.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Lux（PHOTON-R）](entries/model-serving/altena-works-lux.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [qwen4-35B-lang-output](entries/model-serving/burntgogi-qwen4-35b-lang-output.md) — unverified / README掲載の性能値と漏出抑制率は作者の報告で、独立した再現確認はありません。
@@ -4705,6 +4716,7 @@
 - [Qwen4-35B-A3B MTP](entries/model-serving/sudoingx-qwen4-35b-mtp.md) — unverified / 元投稿にある多言語の串語種・乱码を直すLoRA補丁と、MTPとの併用効果は、このリポジトリのREADMEでは確認できないため、本記事の確認済み情報に含めない。
 - [finetune-inkling-2-mini](entries/model-serving/drost-ai-finetune-inkling-2-mini.md) — unverified / 性能・速度・コストの数値はREADME記載の作者報告であり、独立検証は未確認。
 - [ModelScope GPU Guide](entries/model-serving/mingzi206-gh-modelscope-gpu-guide.md) — unverified / 無料 GPU の提供条件・実際の GPU は利用時に確認が必要。Cloudflare Quick Tunnel は公式資料上 SSE 非対応で、ストリーミングには SSE 対応の HTTPS 入口が必要。README に記載の過去の成功は再現を保証しない。
+- [qwen4-rs](entries/model-serving/tyrchen-qwen4-rs.md) — unverified / 性能値はREADMEに記載された作者側の報告で、独立検証は未実施です。記載された測定環境はApple M5 Pro、統合メモリ64 GB、macOS 27.0.1です。
 - [LexiSuite](entries/model-serving/w61k3r-lexisuite-releases.md) — unverified / GitHub APIのライセンス情報はunknownです。READMEには個人利用無料・商用$100/年との記載がありますが、ライセンス条件の詳細は確認できていません。README内の性能値や動作報告は配布者の記述で、独立した実測ではありません。 GitHub APIでライセンスを確認できていません。
 - [kaiLLM](entries/model-serving/the-kaitchup-kaillm.md) — unverified / 実行時の動作は独立検証していない。性能値はREADME記載の特定チェックポイント、GPU、バッチ、ビルドでの測定値であり、他の条件での性能を示すものではない。READMEの提示部分からは自然言語の対応範囲を確認できない。
 - [ttf-conversion](entries/model-serving/oguzeldereli-ttf-conversion.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -4713,6 +4725,8 @@
 - [OrcaRouter Ternary Bonsai 2.5 27B Uncensored](entries/model-serving/continuum-ai-corp-orcabonsai2.5-27b-uncensored.md) — malicious, unverified / 拒否応答を弱めることを目的としたアブレーションを提供し、READMEは有害プロンプトの拒否率低下を評価結果として掲載している。安全機構の回避に利用できる機能。 README掲載のベンチマーク値や効果は独立検証していない。licenseはAPIでunknown。 GitHub APIでライセンスを確認できていません。
 - [Chinook](entries/model-serving/danexpo-chinook.md) — unverified / 投稿はv0.2.0の性能を主張していますが、添付READMEはv0.3.0を示しており、対象版が異なります。性能値はREADMEに記載された作者の測定報告で、独立検証していません。
 - [SwiftPulse](entries/model-serving/sineld-swiftpulse.md) — unverified / 一次資料で未確認: 有効性。
+- [Qwen4 Strata Studio](entries/model-serving/a-z-i-z-z-qwen4-strata-studio.md) — unverified / README記載のベンチマーク値・動作・再現性は独立に確認していません。特に262K全体を埋めた状態でのデコード性能は未計測とREADMEに記載されています。
+- [Qwen4-35B-A3B 8GB VRAM tuning](entries/model-serving/hslion111-qwen4-35b-8gb-vram-tuning.md) — unverified / 記載された性能値と手順の実用性・再現性は独立に確認していない。性能は作者のRTX 4060 Laptop、Ryzen 9 7945HX、64GB環境での報告であり、他の構成で同じ結果になるかは不明。
 - [Shura](entries/model-serving/hikkian-shura.md) — unverified / README記載の多くの性能・動作値は単一構成の作業ビルドでの測定であり、公開mainに未反映の機能を含む。他の構成での結果はREADMEから確認できない。
 - [Kintsugi for Inkling 2 Mini](entries/model-serving/professorpalmer-kintsugi-inkling-2-mini.md) — unverified / READMEはRTX 50のWindows版やH200での実行確認をしていないと記載。対応モデルではないGPUも列挙されているため、利用GPUの対応状況を確認すること。
 - [Qwen3.8 Weight-Space Programming (Calmer V2)](entries/model-serving/xananthium-qwen3.8-weight-space-programming.md) — unverified / 一次資料で未確認: 技術背景。

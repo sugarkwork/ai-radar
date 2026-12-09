@@ -1,5 +1,5 @@
 {
-  "count": 2796,
+  "count": 2803,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17245,6 +17245,24 @@
       ],
       "fetched_at": "2026-12-04T11:26:31.469892+00:00",
       "path": "articles/2026-11-08-author-korea-s-ai-ecosystem-advances-and-secures-agentic-ai-with-nvidia.md"
+    },
+    {
+      "name": "LINE経由でMuseを呼び出す中継構成",
+      "genre": "article",
+      "url": "https://x.com/ash_djshu/status/2120078644131561800",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "この構成の実用性や再現性は独立確認していない。Googleカレンダー連携などの具体的な動作、設定手順や必要条件は投稿の記載だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/tetumemo/status/2121105847518671323"
+      ],
+      "fetched_at": "2026-12-09T23:40:53.715349+00:00",
+      "path": "articles/2026-11-10-author-line-muse.md"
     },
     {
       "name": "LLM Wiki",
@@ -45975,6 +45993,37 @@
       "summary": "**Ampere 世代の NVIDIA GPU（RTX 3090 / 3090 Ti など）向けに最適化した llama.cpp のフォーク**。"
     },
     {
+      "name": "Qwen4-35B-A3B on a single RTX 3060 8GB",
+      "genre": "model-serving",
+      "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
+      "repo": "wiseaser/qwen4-35b-on-8gb-vram-80toks",
+      "license": "unknown",
+      "stars": 307,
+      "language": "unknown",
+      "created": "2026-12-05",
+      "updated": "2026-12-08",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 25,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はStrata 0.1.75.1での構成として述べるが、READMEのテスト環境およびパラメータ表は0.1.74を指定。READMEには0.1.75.1の比較結果もあるものの、投稿文の測定構成全体が0.1.75.1だったかは食い違いが残る。 投稿文はStrata 0.1.75.1での構成としている一方、READMEのテスト環境と主要パラメータ表は0.1.74。READMEには0.1.75.1の比較値もありますが、投稿文の構成全体が同版で測定されたかは確認できません。記載の速度・実用性は作者報告で、独立した再現確認はありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/xiangxiang103/status/2130266004458774883"
+      ],
+      "fetched_at": "2026-12-09T23:35:07.940507+00:00",
+      "path": "entries/model-serving/wiseaser-qwen4-35b-on-8gb-vram-80toks.md",
+      "summary": "README作者は、Windows上でRTX 3060 8 GB、RAM 32 GBの環境にQwen4-35B-A3BのUnsloth UD-IQ4_XS GGUFを配置し、Strataで推論する構成を記載しています。READMEの測定環境はStrata 0.1.74、CUDA 13版です。作者報告値は自然文のコーディ"
+    },
+    {
       "name": "awesome-free-ai-coding",
       "genre": "model-serving",
       "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
@@ -46603,6 +46652,37 @@
       "summary": "RTX 3090 1枚で Qwen3.8-27B の INT4 チェックポイントを動かし、OpenAI 互換の HTTP API を :8000 に公開する。中身は vLLM 0.30.0 の OpenAI フロントエンドで、モデル名は swift、ルートは /health・/v1/models・/v1/chat/co"
     },
     {
+      "name": "Qwen4-35B-A3B 在 Mac 上的推理配方与实测",
+      "genre": "model-serving",
+      "url": "https://github.com/Anionex/qwen4-mac-recipes",
+      "repo": "Anionex/qwen4-mac-recipes",
+      "license": "Apache-2.0",
+      "stars": 46,
+      "language": "Metal",
+      "created": "2026-12-04",
+      "updated": "2026-12-07",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 38,
+      "commit_cadence": "daily",
+      "commits_90d": 38,
+      "size_kb": 7146,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値や機能はリポジトリ作者の報告で、独立した実機検証は未確認。利用者の環境での実用性・再現性も未確認。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/xiangxiang103/status/2130266004458774883"
+      ],
+      "fetched_at": "2026-12-09T23:38:16.595779+00:00",
+      "path": "entries/model-serving/anionex-qwen4-mac-recipes.md",
+      "summary": "READMEによると、AppleシリコンMacでQwen4-35B-A3Bを実行し、テキストと画像を扱うローカルAPIを構成できます。既定構成はIncoAI Splash 1.7.7とINT8 KVです。性能値や対応機能はREADMEに記載された作者の報告です。"
+    },
+    {
       "name": "SonicBoom",
       "genre": "model-serving",
       "url": "https://github.com/hardenedlinux/SonicBoom",
@@ -46740,6 +46820,37 @@
       "last_release_at": "",
       "path": "entries/model-serving/miaai-lab-glm-5.3-flash-2x-rtx-pro-6000.md",
       "summary": "GLM-5.3-Flash（基底モデル zai-org/GLM-5.3-Flash、MIT）を、2枚の RTX PRO 6000（96GB×2、Blackwell sm_120）で動かすための配備レシピ。"
+    },
+    {
+      "name": "Qwen4Local",
+      "genre": "model-serving",
+      "url": "https://github.com/cnzhihao/Qwen4Local",
+      "repo": "cnzhihao/Qwen4Local",
+      "license": "MIT",
+      "stars": 34,
+      "language": "Swift",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 153,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の抜粋は複数の別セットアップの性能値を紹介しており、このリポジトリでの性能を裏付けない。README記載の機能・手順は作者の説明で、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/xiangxiang103/status/2130266004458774883"
+      ],
+      "fetched_at": "2026-12-09T23:37:22.028899+00:00",
+      "path": "entries/model-serving/cnzhihao-qwen4local.md",
+      "summary": "READMEによると、Apple Silicon MacにQwen4-35B-A3B-GGUFを展開し、OpenAI互換APIを提供するmacOSメニューバーアプリ。ハードウェアに応じた量子化版の推奨、ModelScopeミラーからのダウンロード、主・子サービスの起動、コンテキスト長などの設定に対応すると作者は説明して"
     },
     {
       "name": "nf12",
@@ -47090,6 +47201,37 @@
       "summary": "ModelScope Notebook の GPU 上に選択した GGUF モデルと Ollama をデプロイし、Bearer 認証付きの OpenAI Chat Completions 互換 /v1 API として公開する。接続情報をローカルへ取り込み、付属クライアントまたは互換クライアントから利用できる。Magpi"
     },
     {
+      "name": "qwen4-rs",
+      "genre": "model-serving",
+      "url": "https://github.com/tyrchen/qwen4-rs",
+      "repo": "tyrchen/qwen4-rs",
+      "license": "MIT",
+      "stars": 19,
+      "language": "Rust",
+      "created": "2026-12-07",
+      "updated": "2026-12-09",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 37,
+      "commit_cadence": "daily",
+      "commits_90d": 37,
+      "size_kb": 1438,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値はREADMEに記載された作者側の報告で、独立検証は未実施です。記載された測定環境はApple M5 Pro、統合メモリ64 GB、macOS 27.0.1です。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/xiangxiang103/status/2130266004458774883"
+      ],
+      "fetched_at": "2026-12-09T23:36:32.400836+00:00",
+      "path": "entries/model-serving/tyrchen-qwen4-rs.md",
+      "summary": "公式READMEによると、Apple Silicon上でQwen4-35B-A3Bをローカル推論し、HTTP/SSEサーバーとWeb UIを利用できます。OpenAIおよびAnthropic形式のAPIを提供すると説明されています。"
+    },
+    {
       "name": "LexiSuite",
       "genre": "model-serving",
       "url": "https://github.com/W61k3r/LexiSuite-Releases",
@@ -47376,6 +47518,68 @@
       "last_release_at": "2026-11-07",
       "path": "entries/model-serving/sineld-swiftpulse.md",
       "summary": "サーバーのライブメトリクスをダッシュボードに表示し、SSHターミナル、SFTPファイルブラウザー、ポート転送、Dockerパネル、再利用可能なスニペットを提供する。AIエージェント向けMCPサーバーも含み、変更ごとに利用者の承認を求めるとREADMEに記載されている。"
+    },
+    {
+      "name": "Qwen4 Strata Studio",
+      "genre": "model-serving",
+      "url": "https://github.com/A-z-i-z-z/qwen4-strata-studio",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマーク値・動作・再現性は独立に確認していません。特に262K全体を埋めた状態でのデコード性能は未計測とREADMEに記載されています。",
+      "repo": "A-z-i-z-z/qwen4-strata-studio",
+      "stars": 5,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1580,
+      "language": "JavaScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/xiangxiang103/status/2130266004458774883"
+      ],
+      "fetched_at": "2026-12-09T23:35:42.612562+00:00",
+      "path": "entries/model-serving/a-z-i-z-z-qwen4-strata-studio.md",
+      "summary": "READMEは、RTX 4060 8 GB VRAM・32 GB RAM環境でQwen4-35B-A3BをStrata経由で実行する構成を説明しています。GSQ-RCO IQ3_XXSの専門家プールをシステムRAMに置き、Q8_0 EngramをNVMeから読み込み、MTP-Q4とCPUビジョン処理を組み合わせる構成で"
+    },
+    {
+      "name": "Qwen4-35B-A3B 8GB VRAM tuning",
+      "genre": "model-serving",
+      "url": "https://github.com/hslion111/qwen4-35b-8gb-vram-tuning",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された性能値と手順の実用性・再現性は独立に確認していない。性能は作者のRTX 4060 Laptop、Ryzen 9 7945HX、64GB環境での報告であり、他の構成で同じ結果になるかは不明。",
+      "repo": "hslion111/qwen4-35b-8gb-vram-tuning",
+      "stars": 5,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 2975,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/xiangxiang103/status/2130266004458774883"
+      ],
+      "fetched_at": "2026-12-09T23:36:15.939786+00:00",
+      "path": "entries/model-serving/hslion111-qwen4-35b-8gb-vram-tuning.md",
+      "summary": "作者は、Strataの動的ホットエキスパートキャッシュ、CPUでのコールドエキスパート処理、外置きPLEなどを使い、Qwen4-35B-A3Bを8GB VRAM環境で動かす設定例を掲載している。128K構成と32K＋MTP構成、256Kへの変更例がある。速度や安定性の数値はREADMEに記載された作者の報告。"
     },
     {
       "name": "Shura",
