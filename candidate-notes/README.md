@@ -11,6 +11,8 @@
 - [X: xsmryze の投稿](https://x.com/xsmryze/status/2120990383094038583)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: wenwen11703261 の投稿](https://x.com/wenwen11703261/status/2121051999970177088)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: uzuki_aoba の投稿](https://x.com/uzuki_aoba/status/2130110424817483998)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: tohge05 の投稿](https://x.com/tohge05/status/2121023849231945798)
@@ -18,6 +20,10 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: tmiyatake1 の投稿](https://x.com/tmiyatake1/status/2130453371450781746)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121052995551121719)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121052936134643951)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121037865266356698)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/atmoio/status/2119525790723494116>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121037853560111604)
@@ -77,6 +83,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121021306795921821)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121052178441961781)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: momotomo1 の投稿](https://x.com/momotomo1/status/2129982508976734455)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2130147644219724261)
@@ -110,6 +118,7 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
 - [X: danielhanchen の投稿](https://x.com/danielhanchen/status/2129947240072724692)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121037127408660750)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: crazyMLguy の投稿](https://x.com/crazyMLguy/status/2129823903673647140)
@@ -174,6 +183,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2120971568813859322)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Multi_Serio_Ai の投稿](https://x.com/Multi_Serio_Ai/status/2130141421055426778)
+  - 公開に必須の根拠がそろっていません。
 - [X: MarkBaii の投稿](https://x.com/MarkBaii/status/2129730105211805865)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。
@@ -184,12 +195,19 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/lucidml/gta>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121049242898964907)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: KOF97AI の投稿](https://x.com/KOF97AI/status/2130453358540673158)
+  - 公開に必須の根拠がそろっていません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/CohereLabs/cohere-transcribe-2.0>。
 - [X: IntCyberDigest の投稿](https://x.com/IntCyberDigest/status/2121011154050859489)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2129880350231019752)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2129835051886252053)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: HigurashiAI の投稿](https://x.com/HigurashiAI/status/2121052314773717386)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 元画像を確認できず、画像内の内容は未検証です。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/higurashi-ai/Haru-4B>。
 - [X: GOROman の投稿](https://x.com/GOROman/status/2121027554660479441)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: EmperoAI の投稿](https://x.com/EmperoAI/status/2130082812791341504)
