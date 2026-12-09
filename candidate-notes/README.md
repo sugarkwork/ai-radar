@@ -135,6 +135,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Te_te_krub の投稿](https://x.com/Te_te_krub/status/2130453455743717806)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121041604563583304)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121018956077056225)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2120991498493943950)
@@ -160,6 +162,9 @@
 - [X: MarkBaii の投稿](https://x.com/MarkBaii/status/2129730105211805865)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。
+- [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121047140965429624)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/thedeoxen/MOSS-Image-pose-controlnet>。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121003352410689977)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/lucidml/gta>。
 - [X: IntCyberDigest の投稿](https://x.com/IntCyberDigest/status/2121011154050859489)
@@ -183,6 +188,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: BaliTechID の投稿](https://x.com/BaliTechID/status/2130453881863709172)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: BadDuckTeam の投稿](https://x.com/BadDuckTeam/status/2121044956274122949)
+  - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121016706642669755)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Alinsees の投稿](https://x.com/Alinsees/status/2120144191497900541)
