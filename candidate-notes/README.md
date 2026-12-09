@@ -11,6 +11,7 @@
 - [X: zer0point_eth の投稿](https://x.com/zer0point_eth/status/2130293776975274169)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: x_sanjin の投稿](https://x.com/x_sanjin/status/2130120180420542627)
+  - 元画像を確認できず、画像内の内容は未検証です。 確認できた対象種別: 外部サイト。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2130063472771891308)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA>。
@@ -23,6 +24,11 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121067871623364877)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121090765287985221)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121090705816949014)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121090504909787335)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/yugen_matuni/status/2121010938811978011>。
@@ -60,10 +66,15 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: sa38_aojiru100 の投稿](https://x.com/sa38_aojiru100/status/2130190115347853611)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-GGUF>。
+- [X: rna4219 の投稿](https://x.com/rna4219/status/2130298064380530836)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: pipixvi の投稿](https://x.com/pipixvi/status/2121074013544092141)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 短縮リンクの転送先を公開の参照先として確認できませんでした。
+- [X: nodenodenode1 の投稿](https://x.com/nodenodenode1/status/2121091694376489351)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121088541359030621)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121088532685246603)
@@ -84,6 +95,9 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: egao_dene の投稿](https://x.com/egao_dene/status/2130100294910361973)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: ddny09 の投稿](https://x.com/ddny09/status/2121090641589612581)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/ddny09/status/2100939963483541751>。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121088077368357209)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121067277097545812)
@@ -108,8 +122,14 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Niko1221/Strata>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Pi-LoRA>。
+- [X: Multi_Serio_Ai の投稿](https://x.com/Multi_Serio_Ai/status/2129681538501722582)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121084889701441963)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/SyzygyResearch/Mach-Boom>。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121092797277294861)
+  - GitHub APIで元のリポジトリを確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Leviwoyun/status/2121074178245984307>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121074178245984307)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Iamwonderingif の投稿](https://x.com/Iamwonderingif/status/2130388427439026558)
