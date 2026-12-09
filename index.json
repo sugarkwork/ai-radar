@@ -1,5 +1,5 @@
 {
-  "count": 2789,
+  "count": 2793,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -28450,6 +28450,37 @@
       "summary": "READMEによると、このSkillはUIを生成するのではなく、デザインルールの適用と診断を行う。技術スタックを確認し、デスクトップとモバイルの幅でページを表示して、階層・間隔・タイポグラフィ・色・深度・画像・仕上げの順に走査し、ルール番号付きで重大度順の指摘を返すとしている。デザインシステム作成では、token JS"
     },
     {
+      "name": "歸藏 Game Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/op7418/guizang-game-skill",
+      "repo": "op7418/guizang-game-skill",
+      "license": "AGPL-3.0",
+      "stars": 570,
+      "language": "JavaScript",
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "forks": 88,
+      "open_issues": 3,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 95749,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は、このSkillを一つのプロジェクトで完全に実施したと説明し、完成品質は保証しないとしている。README記載の制作時間・トークン数・デモ機能は作者の報告であり、独立検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121091943664926867"
+      ],
+      "fetched_at": "2026-12-09T21:42:32.220380+00:00",
+      "path": "entries/coding-agent/op7418-guizang-game-skill.md",
+      "summary": "READMEでは、Claude CodeやCodexなどのAIコーディング支援ツールに導入して、ブラウザーで遊べる3Dアクションゲームの制作を支援するSkillと説明されている。計画、素材、アニメーション、戦闘の手触り、音声、パッケージ化の工程や、制作中の画面確認に関する手順を含む。"
+    },
+    {
       "name": "simcraft",
       "genre": "coding-agent",
       "url": "https://github.com/dotslashsimran/simcraft",
@@ -30245,6 +30276,37 @@
       "summary": "コードの動作を自然言語で質問すると、関連するソースコードの抜粋をファイルパス・行番号・スコアとともに返す。ターミナルから利用でき、Claude Code、CodexなどのMCPクライアントにも追加できる。READMEによると、検索対象の抜粋を外部へ送る前にリポジトリの利用者が許可し、送信対象を確認できる。"
     },
     {
+      "name": "mekiki",
+      "genre": "coding-agent",
+      "url": "https://github.com/sahenjp/mekiki",
+      "repo": "sahenjp/mekiki",
+      "license": "MIT",
+      "stars": 116,
+      "language": "Rust",
+      "created": "2026-12-04",
+      "updated": "2026-12-09",
+      "forks": 4,
+      "open_issues": 2,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 36,
+      "size_kb": 806,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある最大8並列、Stars・License・Release・Downloads・Transitive Deps・CVEs・OpenSSF Scorecardによる比較、ツリー・マニフェスト・changelog・issueの確認、古い・重い・archivedなライブラリの検索については、添付READMEでは確認できません。READMEに記載がないことは反証ではなく、これらの詳細や実用性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/sahenjpn/status/2130286902020620667"
+      ],
+      "fetched_at": "2026-12-09T21:39:19.636125+00:00",
+      "path": "entries/coding-agent/sahenjp-mekiki.md",
+      "summary": "公式READMEは、AIエージェントがパッケージをインストールする前の確認、候補リポジトリの比較、Cargo.lockの依存監査を例示しています。また npm install lodahs をmekikiのhookがブロックする例を示しています。これらはREADMEに記載された機能・例であり、独立した動作確認ではありま"
+    },
+    {
       "name": "mightyCode",
       "genre": "coding-agent",
       "url": "https://github.com/shi3z/mightyCode",
@@ -31123,6 +31185,37 @@
       "fetched_at": "2026-11-30T08:35:32.326939+00:00",
       "path": "entries/coding-agent/minorun365-minorun-blog-skill.md",
       "summary": "技術ブログの構成、文章、図の作り方をAIエージェントに伝えるスキルを提供します。記事の構成や語り口、AIらしく見える表現の修正、図の設計・検査に関する資料と、記事・図を検査するスクリプト、見本の記事や図が含まれます。記事向けの検査はPython 3で動作するとREADMEに記載されています。"
+    },
+    {
+      "name": "Anything Frontend Product Design",
+      "genre": "coding-agent",
+      "url": "https://github.com/RNA4219/anything-frontend-product-design",
+      "repo": "RNA4219/anything-frontend-product-design",
+      "license": "MIT",
+      "stars": 18,
+      "language": "HTML",
+      "created": "2026-11-23",
+      "updated": "2026-12-08",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 9342,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。README記載の手順や投稿者によるChromeでの測定結果は、独立した環境での動作・再現性を確認していません。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/rna4219/status/2130298064380530836"
+      ],
+      "fetched_at": "2026-12-09T21:38:16.659797+00:00",
+      "path": "entries/coding-agent/rna4219-anything-frontend-product-design.md",
+      "summary": "利用者の用事を一つ決め、完了条件を明示して画面を点検するためのスキルです。READMEでは、画面幅や入力方法、操作数、最後に表示された内容を記録する手順を案内しています。製品評価チェックリストや用件別の実サイト観察記録を参照できます。投稿者は、源内AIの非公式リデザイン作例で検索・カテゴリ絞り込み、狭幅表示、キーボード"
     },
     {
       "name": "Slide Skill",
@@ -46725,6 +46818,37 @@
       "fetched_at": "2026-12-07T19:38:15.039656+00:00",
       "path": "entries/model-serving/altena-works-lux.md",
       "summary": "READMEによると、学習済みTransformerやGGUFモデルのベース重みを凍結したまま、階層型KV圧縮、動的Raw復元、CUDAGraphデコードを行う推論エンジンです。GGUFおよび分割HF Safetensorsからの推論、GGUF解析・変換、HuggingFaceモデルへの可逆アタッチなどを説明しています"
+    },
+    {
+      "name": "qwen4-35B-lang-output",
+      "genre": "model-serving",
+      "url": "https://github.com/Burntgogi/qwen4-35B-lang-output",
+      "repo": "Burntgogi/qwen4-35B-lang-output",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README掲載の性能値と漏出抑制率は作者の報告で、独立した再現確認はありません。",
+      "stars": 30,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 3282,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 12,
+      "commits_90d": 12,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/Multi_Serio_Ai/status/2129681538501722582"
+      ],
+      "fetched_at": "2026-12-09T21:36:21.812619+00:00",
+      "path": "entries/model-serving/burntgogi-qwen4-35b-lang-output.md",
+      "summary": "READMEによると、Qwen4-35B-A3BをStrata 0.1.75.1–0.1.77で使う際、16の言語プロファイルで異なる文字体系の混入を制御するアドオンです。重みの変更なしで動作し、Strataのツール呼び出し出力を通過させる設計も説明されています。これらはREADMEの機能説明です。"
     },
     {
       "name": "ttf-home",
