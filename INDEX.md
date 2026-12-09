@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2787 件 — リポジトリ 2053, リンク集 151, 記事 513, モデル 55, プロンプト 15 / ⚑ 要確認 2378 件
+収録 2789 件 — リポジトリ 2055, リンク集 151, 記事 513, モデル 55, プロンプト 15 / ⚑ 要確認 2380 件
 
-## リポジトリ（2053）
+## リポジトリ（2055）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -955,7 +955,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-09 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-09 | unknown |
 
-### エージェント基盤・スキル集（214）
+### エージェント基盤・スキル集（215）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -989,6 +989,7 @@
 | [CLI-Anything](entries/agent-framework/hkuds-cli-anything.md) | 63,519 | 5,772 | 月次 | 0 | 2026-11-20 | 2026-11-23 | 2026-12-09 | Apache-2.0 |
 | [CrewAI](entries/agent-framework/crewaiinc-crewai.md) ⚑ | 61,205 | 9,258 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-09 | MIT |
 | [Flowise](entries/agent-framework/flowiseai-flowise.md) ⚑ | 55,593 | 25,099 | 停滞 | 0 | 2026-08-13 | 2026-11-23 | 2026-12-09 | unknown |
+| [AIRI](entries/agent-framework/moeru-ai-airi.md) ⚑ | 52,210 | 5,276 | 毎日 | 100+ | 2026-12-09 | 2026-12-09 | 2026-12-09 | MIT |
 | [agentic-awesome-skills（AAS）](entries/agent-framework/sickn33-agentic-awesome-skills.md) | 50,206 | 7,286 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-09 | MIT |
 | [claude-plugins-official](entries/agent-framework/anthropics-claude-plugins-official.md) | 48,059 | 5,007 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-09 | Apache-2.0 |
 | [iFixAi](entries/agent-framework/ifixai-ai-ifixai.md) ⚑ | 47,595 | 1,831 | 毎日 | 47 | 2026-12-01 | 2026-12-03 | 2026-12-09 | Apache-2.0 |
@@ -1174,7 +1175,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-09 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-09 | MIT |
 
-### 動画生成パイプライン（186）
+### 動画生成パイプライン（187）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1329,6 +1330,7 @@
 | [Video-Coder](entries/video-gen/cywang735-video-coder.md) ⚑ | 97 | 3 | 毎日 | 86 | 2026-11-13 | 2026-11-26 | 2026-12-09 | unknown |
 | [WeVisCut（記事を数分の編集済み動画に変える9Bツールエージェント）](entries/video-gen/tencent-weviscut.md) | 86 | 11 | 週次 | 10 | 2026-10-30 | 2026-11-09 | 2026-12-09 | Apache-2.0（GitHub API は NOASSERTION） |
 | [VFX.LAB](entries/video-gen/spellbound-labs-vfx.lab.md) ⚑ | 81 | 15 | 月次 | 2 | 2026-11-24 | 2026-11-30 | 2026-12-09 | MIT |
+| [H3 AutoVideo Skillpack](entries/video-gen/loverain1997-h3-autovideo-skillpack.md) ⚑ | 75 | 7 | 毎日 | 100+ | 2026-12-09 | 2026-12-09 | 2026-12-09 | unknown |
 | [ComfyUI-ReaVideoBreakdown](entries/video-gen/benjiyaya-comfyui-reavideobreakdown.md) ⚑ | 73 | 4 | 週次 | 4 | 2026-11-22 | 2026-11-23 | 2026-12-09 | MIT |
 | [CodecOPSD](entries/video-gen/kiteretsu77-codecopsd.md) ⚑ | 68 | 1 | 毎日 | 30 | 2026-12-05 | 2026-12-06 | 2026-12-09 | unknown |
 | [VidDub](entries/video-gen/law1223-viddub.md) ⚑ | 64 | 0 | 週次 | 8 | 2026-11-10 | 2026-11-12 | 2026-12-09 | unknown |
@@ -3457,6 +3459,7 @@
 - [Mem0](entries/agent-framework/mem0ai-mem0.md) — unverified / ベンチマーク値はMem0の管理プラットフォームでの結果で、READMEはオープンソース版では同一の数値にならないと説明している。
 - [CrewAI](entries/agent-framework/crewaiinc-crewai.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Flowise](entries/agent-framework/flowiseai-flowise.md) — unverified / READMEにリポジトリがアーカイブ済みと明記されています。GitHub APIのライセンス値はunknownですが、READMEはApache License Version 2.0と記載しています。 GitHub APIでライセンスを確認できていません。
+- [AIRI](entries/agent-framework/moeru-ai-airi.md) — unverified / 投稿にあるFactorio・Kerbal Space Programの対応、音声入力・音声合成やLLMプロバイダーの詳細は、提供されたREADME抜粋では確認できません。READMEが案内するWindows・macOSの導入コマンドは記載されていますが、ここでは実行や動作を検証していません。
 - [iFixAi](entries/agent-framework/ifixai-ai-ifixai.md) — unverified / 一次資料で未確認: 依存関係。
 - [OpenMAIC](entries/agent-framework/thu-maic-openmaic.md) — unverified / このREADMEの提示範囲では、導入手順、実行条件、依存関係の詳細は確認できない。機能説明は配布者の説明であり、独立した動作検証ではない。
 - [OpenHuman](entries/agent-framework/tinyhumansai-openhuman.md) — unverified / READMEではearly betaと明記されている。性能・費用・大規模実行に関する数値は配布者の説明で、独立検証は未確認。
@@ -5573,6 +5576,7 @@
 - [ComfyUI-ReCaVSR](entries/video-gen/pedromarinhodev-comfyui-recavsr.md) — unverified / 速度・VRAM・画質の数値はREADME作者が記載した特定のGPU、ソフトウェア構成、動画での測定結果であり、独立には検証していない。長さに対してメモリ使用量が増えないという説明もREADMEの記載。
 - [Video-Coder](entries/video-gen/cywang735-video-coder.md) — unverified / ライセンスはGitHubメタデータで unknown。READMEからライセンス条件は確認できない。 GitHub APIでライセンスを確認できていません。
 - [VFX.LAB](entries/video-gen/spellbound-labs-vfx.lab.md) — unverified / 一次資料で未確認: 有効性。
+- [H3 AutoVideo Skillpack](entries/video-gen/loverain1997-h3-autovideo-skillpack.md) — unverified / 投稿にある「動画生成速度が大幅に向上」「Qwen4-35B-A3Bで良好な作品を生成」という効果は、添付READMEでは確認できません。READMEは8GB VRAM向けの量子化重みを案内していますが、その条件での実用性・再現性は未確認です。 GitHub APIでライセンスを確認できていません。
 - [ComfyUI-ReaVideoBreakdown](entries/video-gen/benjiyaya-comfyui-reavideobreakdown.md) — unverified / 一次資料で未確認: 技術背景。
 - [CodecOPSD](entries/video-gen/kiteretsu77-codecopsd.md) — unverified / 投稿にあるComfyUIの2ノード置換、RTX別の実行時間、Sol-Attn対応は添付READMEの確認できた範囲で裏付けを確認できない。性能値は投稿者の報告であり独立実測ではない。 GitHub APIでライセンスを確認できていません。
 - [VidDub](entries/video-gen/law1223-viddub.md) — unverified / リポジトリAPI上のライセンスはunknown。READMEのライセンス表示だけでは具体的な利用条件を確認できない。 GitHub APIでライセンスを確認できていません。

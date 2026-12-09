@@ -1,5 +1,5 @@
 {
-  "count": 2787,
+  "count": 2789,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7323,6 +7323,37 @@
       "last_release_at": "2026-07-29",
       "path": "entries/agent-framework/flowiseai-flowise.md",
       "summary": "視覚的にAIエージェントを構築する。READMEにはNode.jsでの起動方法とDockerでの起動方法が記載されています。"
+    },
+    {
+      "name": "AIRI",
+      "genre": "agent-framework",
+      "url": "https://github.com/moeru-ai/airi",
+      "repo": "moeru-ai/airi",
+      "license": "MIT",
+      "stars": 52210,
+      "language": "TypeScript",
+      "created": "2024-12-01",
+      "updated": "2026-12-09",
+      "forks": 5276,
+      "open_issues": 330,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 653771,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるFactorio・Kerbal Space Programの対応、音声入力・音声合成やLLMプロバイダーの詳細は、提供されたREADME抜粋では確認できません。READMEが案内するWindows・macOSの導入コマンドは記載されていますが、ここでは実行や動作を検証していません。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/dextune/status/2121087406371987920"
+      ],
+      "fetched_at": "2026-12-09T19:42:45.417717+00:00",
+      "path": "entries/agent-framework/moeru-ai-airi.md",
+      "summary": "公式READMEはAIRIを、AIキャラクターを現実世界に連れてくるためのプロジェクトと説明し、ブラウザーで試せるリンクとWindows・macOS・Linux向けリリース、モバイル向けリンクを案内しています。投稿者はブラウザー、デスクトップ、スマートフォンで使えるデジタルコンパニオンと説明していますが、投稿に挙げられ"
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
@@ -79093,6 +79124,37 @@
       "fetched_at": "2026-11-30T15:26:00.865858+00:00",
       "path": "entries/video-gen/spellbound-labs-vfx.lab.md",
       "summary": "ブラウザー上で3Dパスに沿うパーティクル、リボン、シェーダーメッシュなどのエフェクトを作成できます。レイヤーをタイムラインに並べ、カーブや尺を編集できます。スターターエフェクト26種、見た目16種、配色パレット10種がREADMEに記載されています。画像・動画を背景やスプライトとして取り込めるほか、動画、スプライトシー"
+    },
+    {
+      "name": "H3 AutoVideo Skillpack",
+      "genre": "video-gen",
+      "url": "https://github.com/LoveRain1997/H3-AutoVideo-Skillpack",
+      "repo": "LoveRain1997/H3-AutoVideo-Skillpack",
+      "license": "unknown",
+      "stars": 75,
+      "language": "Python",
+      "created": "2026-12-02",
+      "updated": "2026-12-09",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 41188,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「動画生成速度が大幅に向上」「Qwen4-35B-A3Bで良好な作品を生成」という効果は、添付READMEでは確認できません。READMEは8GB VRAM向けの量子化重みを案内していますが、その条件での実用性・再現性は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/LoveUolanda/status/2130361798436294689"
+      ],
+      "fetched_at": "2026-12-09T19:37:16.628881+00:00",
+      "path": "entries/video-gen/loverain1997-h3-autovideo-skillpack.md",
+      "summary": "MiniMax H3向けの制作支援スキルパック。Dance MV、短劇、動作移行、Galgameの制作フローを扱い、創作設計やプロンプト作成からComfyUIまたはTelaへの生成依頼、監視、成果物の取得までをまとめています。READMEによれば、推論はComfyUIまたはTelaが担当し、このパック自体は推論エンジン"
     },
     {
       "name": "ComfyUI-ReaVideoBreakdown",
