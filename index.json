@@ -1,5 +1,5 @@
 {
-  "count": 2775,
+  "count": 2776,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14714,6 +14714,24 @@
       ],
       "fetched_at": "2026-11-19T04:14:04.593919+00:00",
       "path": "articles/2026-11-06-author-anthropic-ipo-ai-1.1-1.3.md"
+    },
+    {
+      "name": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.10445",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度向上や評価結果は論文著者の報告であり、独立に再現・検証していない。LingBot-VAとJetson AGX Thorでの測定条件は論文本文に依存する。",
+      "type": "article",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2130529390744510581"
+      ],
+      "fetched_at": "2026-12-09T13:28:05.713636+00:00",
+      "path": "articles/2026-12-07-author-anydev-auto-a-self-improving-system-for-ai-inference-from-human-in-the-loop-to-f.md"
     },
     {
       "name": "Appleの未公開Macアプリ「Harbor」に関する報道",
