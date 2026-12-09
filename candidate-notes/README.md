@@ -168,6 +168,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ANAg2bGOD の投稿](https://x.com/ANAg2bGOD/status/2130215209948348827)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: 27_bishal の投稿](https://x.com/27_bishal/status/2130307405129101329)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF>。
 - [X: 0xBakeer の投稿](https://x.com/0xBakeer/status/2130297846486471167)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 ## 2026-12-09（日本時間）
