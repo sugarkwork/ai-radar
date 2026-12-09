@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2780 件 — リポジトリ 2048, リンク集 151, 記事 511, モデル 55, プロンプト 15 / ⚑ 要確認 2372 件
+収録 2782 件 — リポジトリ 2050, リンク集 151, 記事 511, モデル 55, プロンプト 15 / ⚑ 要確認 2373 件
 
-## リポジトリ（2048）
+## リポジトリ（2050）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（613）
+### その他（614）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -493,6 +493,7 @@
 | [QuantumOrb](entries/other/quantumorb-quantorb.md) ⚑ | 442 | 130 | 週次 | 7 | 2026-11-05 | 2026-12-02 | 2026-12-09 | unknown |
 | [canvas-record](entries/other/dmnsgn-canvas-record.md) ⚑ | 434 | 25 | 週次 | 4 | 2026-11-13 | 2026-11-19 | 2026-12-09 | MIT |
 | [jev-voice-browser](entries/other/moritzkremb-jev-voice-browser.md) ⚑ | 431 | 71 | 停滞 | 0 | 2026-09-21 | 2026-11-10 | 2026-12-09 | MIT |
+| [yt-dlp-tauri](entries/other/chlience-yt-dlp-tauri.md) ⚑ | 427 | 28 | 月次 | 1 | 2026-12-07 | 2026-12-09 | 2026-12-09 | GPL-3.0 |
 | [Rewind for X](entries/other/yetone-rewind-for-x.md) ⚑ | 426 | 16 | 週次 | 12 | 2026-11-10 | 2026-11-28 | 2026-12-09 | MIT |
 | [Hishel](entries/other/karpetrosyan-hishel.md) ⚑ | 422 | 57 | 週次 | 14 | 2026-11-10 | 2026-11-17 | 2026-12-09 | BSD-3-Clause |
 | [ResumeForge](entries/other/magicapple123-resumeforge.md) ⚑ | 417 | 19 | 毎日 | 100+ | 2026-11-10 | 2026-11-11 | 2026-12-09 | Apache-2.0 |
@@ -626,7 +627,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-09 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-09 | MIT |
 
-### コーディングエージェント（322）
+### コーディングエージェント（323）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -921,6 +922,7 @@
 | [It](entries/coding-agent/aaryan-kapoor-it.md) ⚑ | 37 | 4 | 毎日 | 100+ | 2026-11-18 | 2026-11-24 | 2026-12-09 | unknown |
 | [Jev Cookbook](entries/coding-agent/jev-engineering-cookbook.md) ⚑ | 37 | 6 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-09 | MIT |
 | [MOKI Library for DSH](entries/coding-agent/jkzeng-cell-moki-library-for-dsh.md) ⚑ | 35 | 1 | 毎日 | 26 | 2026-11-15 | 2026-12-07 | 2026-12-09 | MIT |
+| [Diorama](entries/coding-agent/leduardo99-diorama.md) | 32 | 5 | 月次 | 0 | 2026-11-13 | 2026-12-09 | 2026-12-09 | MIT |
 | [Blockout 2 Real](entries/coding-agent/gokayfem-blockout-to-real.md) ⚑ | 29 | 0 | 月次 | 3 | 2026-11-11 | 2026-12-03 | 2026-12-09 | MIT |
 | [minigame-skills](entries/coding-agent/threeaus-minigame-skills.md) ⚑ | 25 | 6 | 月次 | 1 | 2026-11-28 | 2026-11-29 | 2026-12-09 | unknown |
 | [Teddarific/skills](entries/coding-agent/teddarific-skills.md) ⚑ | 20 | 1 | 週次 | 16 | 2026-11-23 | 2026-11-23 | 2026-12-09 | unknown |
@@ -5150,6 +5152,7 @@
 - [QuantumOrb](entries/other/quantumorb-quantorb.md) — unverified / GitHub APIの確認値ではライセンスはunknownです。READMEの機能説明は配布者の記述であり、実機での動作や効果は独立検証していません。 GitHub APIでライセンスを確認できていません。
 - [canvas-record](entries/other/dmnsgn-canvas-record.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [jev-voice-browser](entries/other/moritzkremb-jev-voice-browser.md) — unverified / 性能と費用はREADMEに記載された作者環境での報告で、独立再現、現行のAPI料金・利用条件、確認機構の実効性は未検証。GitHubの公開リリース一覧にはリリースが表示されていない。
+- [yt-dlp-tauri](entries/other/chlience-yt-dlp-tauri.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は複数OS対応と述べるが、公式READMEは「A minimal Windows desktop downloader」とし、現行の対応ツール対象をwin-x64と記載している。 投稿では複数OS対応と最高画質での既定ダウンロードを述べているが、READMEでは現行の対象OSはWindows x64とされ、既定の画質設定は確認できない。
 - [Rewind for X](entries/other/yetone-rewind-for-x.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Hishel](entries/other/karpetrosyan-hishel.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [ResumeForge](entries/other/magicapple123-resumeforge.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。

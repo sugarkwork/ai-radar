@@ -1,5 +1,5 @@
 {
-  "count": 2780,
+  "count": 2782,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30901,6 +30901,35 @@
       "fetched_at": "2026-12-07T01:39:28.937502+00:00",
       "path": "entries/coding-agent/jkzeng-cell-moki-library-for-dsh.md",
       "summary": "公式READMEによると、ローカルファイル・フォルダ・リンクの整理、複数形式のプレビュー、Word・Excel・PowerPointの草稿編集、選択箇所をDSHの会話に渡す機能を提供する。対応形式や一部機能には変換要件・制限がある。"
+    },
+    {
+      "name": "Diorama",
+      "genre": "coding-agent",
+      "url": "https://github.com/leduardo99/diorama",
+      "repo": "leduardo99/diorama",
+      "license": "MIT",
+      "stars": 32,
+      "language": "TypeScript",
+      "created": "2026-10-22",
+      "updated": "2026-11-13",
+      "forks": 5,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 56,
+      "size_kb": 18082,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2121070042142183629"
+      ],
+      "fetched_at": "2026-12-09T15:41:34.454881+00:00",
+      "path": "entries/coding-agent/leduardo99-diorama.md",
+      "summary": "公式READMEによると、TypeScriptで小道具、景色、エフェクト、リグ付きキャラクター、アイコン、HUD部品を作り、共通のカメラとライトでレンダリングして、PNGまたはJPEGのスプライトシートとatlas JSONに出力する。キャラクターのアニメーションにはイベント、ソケット、root motionを含められ"
     },
     {
       "name": "Blockout 2 Real",
@@ -62726,6 +62755,37 @@
       "fetched_at": "2026-11-10T12:33:06Z",
       "path": "entries/other/moritzkremb-jev-voice-browser.md",
       "summary": "音声やテキストでページ移動、検索、クリック、入力、スクロール、タブ切り替えを指示できる。READMEによると、対象要素の候補は最大100件で、iframe内の要素は対象外。"
+    },
+    {
+      "name": "yt-dlp-tauri",
+      "genre": "other",
+      "url": "https://github.com/Chlience/yt-dlp-tauri",
+      "repo": "Chlience/yt-dlp-tauri",
+      "license": "GPL-3.0",
+      "language": "JavaScript",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は複数OS対応と述べるが、公式READMEは「A minimal Windows desktop downloader」とし、現行の対応ツール対象をwin-x64と記載している。 投稿では複数OS対応と最高画質での既定ダウンロードを述べているが、READMEでは現行の対象OSはWindows x64とされ、既定の画質設定は確認できない。",
+      "stars": 427,
+      "forks": 28,
+      "open_issues": 8,
+      "size_kb": 2309,
+      "created": "2026-05-26",
+      "updated": "2026-12-07",
+      "commits_30d": 1,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121070293611430183"
+      ],
+      "fetched_at": "2026-12-09T15:42:29.967005+00:00",
+      "path": "entries/other/chlience-yt-dlp-tauri.md",
+      "summary": "yt-dlpで動画のメタデータを取得してタイトルや画質候補を表示し、画質を選んでダウンロードするWindowsデスクトップアプリ。Cookieファイル（Netscape形式のcookies.txtまたは1行形式のブラウザーCookieヘッダー）を使った認証サイトへの対応をREADMEに記載。"
     },
     {
       "name": "Rewind for X",
