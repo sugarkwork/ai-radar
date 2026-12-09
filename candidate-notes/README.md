@@ -17,6 +17,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: uzuki_aoba の投稿](https://x.com/uzuki_aoba/status/2130110424817483998)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121061561544606191)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121059322772000902)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -41,6 +43,11 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: tmiyatake1 の投稿](https://x.com/tmiyatake1/status/2130453371450781746)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121060526763708515)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/bioshok3/status/2119005921242443876>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121060502847865178)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121052995551121719)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121052936134643951)
@@ -88,6 +95,8 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121022734105030877)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/snakajima/status/2120498188486693305>。
+- [X: tamanekokoro の投稿](https://x.com/tamanekokoro/status/2130185460446335216)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF>。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2129916332573638954)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -114,6 +123,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121021306795921821)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: o81morimori の投稿](https://x.com/o81morimori/status/2130141300305559935)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/o81morimori/status/2128789310396907738>。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121052178441961781)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: momotomo1 の投稿](https://x.com/momotomo1/status/2129982508976734455)
@@ -129,6 +140,8 @@
 - [X: kodam の投稿](https://x.com/kodam/status/2120998822793081305)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: josesilesdata の投稿](https://x.com/josesilesdata/status/2129863645622382714)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: itsawful911 の投稿](https://x.com/itsawful911/status/2129946360111898900)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF>。
