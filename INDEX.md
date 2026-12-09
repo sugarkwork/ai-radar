@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2765 件 — リポジトリ 2038, リンク集 151, 記事 506, モデル 55, プロンプト 15 / ⚑ 要確認 2357 件
+収録 2772 件 — リポジトリ 2041, リンク集 151, 記事 510, モデル 55, プロンプト 15 / ⚑ 要確認 2364 件
 
-## リポジトリ（2038）
+## リポジトリ（2041）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1169,7 +1169,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-09 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-09 | MIT |
 
-### 動画生成パイプライン（183）
+### 動画生成パイプライン（184）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1350,6 +1350,7 @@
 | [utillayer/youtube-agent-skill](entries/video-gen/utillayer-youtube-agent-skill.md) ⚑ | 14 | 2 | 週次 | 16 | 2026-10-29 | 2026-11-09 | 2026-12-09 | MIT |
 | [Householder Motion Embedding (NoiseControl)](entries/video-gen/coldsilence507-householdermotionembedding-release.md) ⚑ | 10 | 1 | 週次 | 14 | 2026-11-06 | 2026-11-16 | 2026-12-09 | Apache-2.0 |
 | [remotion-ffmpeg-skill](entries/video-gen/kajisho5-remotion-ffmpeg-skill.md) ⚑ | 8 | 0 | 毎日 | 77 | 2026-11-14 | 2026-11-17 | 2026-12-09 | MIT |
+| [ComfyUI-H3-Context-Chain](entries/video-gen/javawock7618-comfyui-h3-context-chain.md) ⚑ | 6 | 1 | 週次 | 12 | 2026-12-08 | 2026-12-09 | 2026-12-09 | unknown |
 | [YUZU Creator Studio](entries/video-gen/animede-h3-creator-studio.md) ⚑ | 6 | 2 | 毎日 | 54 | 2026-11-26 | 2026-11-26 | 2026-12-09 | Apache-2.0 |
 | [ComfyUI H3 AudioFirst X2 Stream](entries/video-gen/sepiablue-ai-comfyui-h3-audiofirst-x2-stream.md) | 5 | 1 | 月次 | 0 | 2026-10-22 | 2026-11-23 | 2026-12-09 | GPL-3.0 |
 | [h3-spark.c](entries/video-gen/alexhegit-h3-spark.c.md) ⚑ | 5 | 2 | 月次 | 3 | 2026-11-08 | 2026-12-06 | 2026-12-09 | MIT |
@@ -1529,7 +1530,7 @@
 | [Lida-V/LidaAngelToon](entries/3d-motion/lida-v-lidaangeltoon.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-09 | NOASSERTION |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-09 | Apache-2.0 |
 
-### モデル推論・配信（103）
+### モデル推論・配信（104）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1602,6 +1603,7 @@
 | [BasinKV](entries/model-serving/zellige-ai-basinkv.md) ⚑ | 89 | 4 | 週次 | 15 | 2026-12-02 | 2026-12-02 | 2026-12-09 | unknown |
 | [bloomery](entries/model-serving/midagedev-bloomery.md) | 77 | 7 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-09 | MIT |
 | [LeapQuant](entries/model-serving/leapquant-leapquant.md) ⚑ | 70 | 7 | 月次 | 3 | 2026-11-16 | 2026-12-08 | 2026-12-09 | Apache-2.0 |
+| [Qwen4-35B-A3B NVIDIA GPU one-click install](entries/model-serving/miaai-lab-qwen4-35b-nvidia-gpus-one-click-install.md) ⚑ | 69 | 5 | 月次 | 3 | 2026-12-07 | 2026-12-09 | 2026-12-09 | MIT |
 | [qwen4_fast](entries/model-serving/chenwainuo-qwen4_fast.md) ⚑ | 53 | 5 | 毎日 | 45 | 2026-12-08 | 2026-12-08 | 2026-12-09 | unknown |
 | [Colab T4 Local OpenAI API Replication Package](entries/model-serving/mingzi206-gh-colab-t4-local-api.md) ⚑ | 51 | 16 | 月次 | 2 | 2026-11-08 | 2026-11-23 | 2026-12-09 | unknown |
 | [qwen-warp](entries/model-serving/tuan3w-qwen-warp.md) ⚑ | 50 | 6 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-09 | MIT |
@@ -1801,7 +1803,7 @@
 | [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-11-23 | 2026-11-23 | 2026-12-09 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-09 | MIT |
 
-### 音声・TTS（63）
+### 音声・TTS（64）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1846,6 +1848,7 @@
 | [Qwen2-Audio](entries/tts-audio/qwenlm-qwen2-audio.md) ⚑ | 2,104 | 174 | 停滞 | 0 | 2025-04-21 | 2026-11-17 | 2026-12-09 | unknown |
 | [知了 Cicada](entries/tts-audio/wquguru-cicada.md) ⚑ | 2,104 | 366 | 毎日 | 100+ | 2026-11-10 | 2026-11-10 | 2026-12-09 | Apache-2.0 |
 | [Irodori-TTS](entries/tts-audio/aratako-irodori-tts.md) ⚑ | 1,586 | 188 | 週次 | 18 | 2026-11-09 | 2026-11-11 | 2026-12-09 | MIT |
+| [Haru](entries/tts-audio/higurashi-ai-haru.md) ⚑ | 1,310 | 121 | 週次 | 11 | 2026-12-08 | 2026-12-09 | 2026-12-09 | Apache-2.0 |
 | [WhisperSubTranslate](entries/tts-audio/blue-b-whispersubtranslate.md) ⚑ | 853 | 68 | 月次 | 0 | 2026-11-18 | 2026-11-22 | 2026-12-09 | unknown |
 | [ElevenLabs Skills](entries/tts-audio/elevenlabs-skills.md) ⚑ | 547 | 94 | 週次 | 13 | 2026-11-04 | 2026-11-10 | 2026-12-09 | MIT |
 | [OpenSpline](entries/tts-audio/openspline-openspline.md) ⚑ | 433 | 54 | 週次 | 10 | 2026-11-14 | 2026-11-22 | 2026-12-09 | MIT |
@@ -2686,9 +2689,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（506）
+## 記事（510）
 
-### 記事（422）
+### 記事（425）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2839,6 +2842,7 @@
 - **[H3 Imageの高解像度生成と縮小手順](articles/2026-11-12-aiwarper-h3-image.md)** ⚑  AIWarper
 - **[Harness adapters: Safe RL for efficient agentic development](articles/2026-11-06-author-harness-adapters-safe-rl-for-efficient-agentic-development.md)** ⚑
 - **[Harness design for long-running application development](articles/2026-03-24-author-harness-design-for-long-running-application-development.md)** ⚑
+- **[Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル](articles/2026-11-13-author-haru-4b.md)** ⚑
 - **[How Uber Evals 1 Million Agent Skill Invocations a Month](articles/2026-11-23-author-how-uber-evals-1-million-agent-skill-invocations-a-month.md)** ⚑
 - **[How a deepfake of Marco Rubio exposed the alarming ease of AI voice scams](articles/2025-07-10-author-how-a-deepfake-of-marco-rubio-exposed-the-alarming-ease-of-ai-voice-scams.md)** ⚑
 - **[How the Claude Code team thinks about verification](articles/2026-11-16-author-how-the-claude-code-team-thinks-about-verification.md)** ⚑
@@ -2943,6 +2947,7 @@
 - **[QA領域でのLLM活用　確認を楽にする工夫と利用データの活かし方](articles/2026-09-30-author-qa-llm.md)**
 - **[Qwen 4 Is Looped! — Qwen4-35B-A3Bのrecurrent-depth手法と利用手順](articles/2026-12-04-author-qwen-4-is-looped-qwen4-35b-a3b-recurrent-depth.md)** ⚑
 - **[Qwen3.8-Flash-Nextをローカル実行する方法とUnsloth Dynamic V3.1 GGUFの評価](articles/2026-11-04-author-qwen3.8-flash-next-unsloth-dynamic-v3.1-gguf.md)** ⚑
+- **[Qwen4 35BのMTP更新を勧める投稿](articles/2026-12-09-author-qwen4-35b-mtp.md)** ⚑
 - **[RTX 4060 Ti 8GBでのQwen4-35B-A3B実行報告とRustingStrata・llama.cpp比較](articles/2026-12-06-author-rtx-4060-ti-8gb-qwen4-35b-a3b-rustingstrata-llama.cpp.md)** ⚑
 - **[Railway公式セキュリティ告知：環境変数に保存したAPIキーへの対応](articles/2026-10-21-jacob-cooper-railway-railway-api.md)** ⚑  Jacob Cooper（Railway）
 - **[Raster to Pixel | 画像をピクセルアートに変換！グリッド自動検出や減色＆輪郭補修にも対応した無料＆オープンソースツール！](articles/2026-11-12-author-raster-to-pixel.md)**
@@ -3001,6 +3006,7 @@
 - **[Unity OpenXR Plugin: Application SpaceWarpを有効化して使うワークフロー](articles/2025-12-10-author-unity-openxr-plugin-application-spacewarp.md)** ⚑
 - **[UnrealIRCd 6.2.7.1 released & hot-patch to fix 9 security issues, including one CRITICAL (CVE-2026-114713)](articles/2026-11-07-author-unrealircd-6.2.7.1-released-hot-patch-to-fix-9-security-issues-including-one-cri-2b2a5fd876.md)** ⚑
 - **[Unslothで独自のDecision Modelを学習するガイド](articles/2026-10-07-author-unsloth-decision-model.md)** ⚑
+- **[UnslothによるQwen4-35B-A3BのMTP更新報告](articles/2026-12-09-author-unsloth-qwen4-35b-a3b-mtp.md)** ⚑
 - **[Upcoming deprecation of selected GitHub Copilot models in December](articles/2026-11-13-author-upcoming-deprecation-of-selected-github-copilot-models-in-december.md)**
 - **[Upcoming: New age rating content descriptors in App Store Connect](articles/2026-11-02-author-upcoming-new-age-rating-content-descriptors-in-app-store-connect-533ca96fb6.md)**
 - **[Using ChatGPT at work? Your boss may trust you less, new study finds](articles/2026-11-04-author-using-chatgpt-at-work-your-boss-may-trust-you-less-new-study-finds.md)** ⚑
@@ -3154,8 +3160,9 @@
 - **[Solvaix MEP・Claude間取り図からの設計事例](articles/2026-11-09-https-x.com-taziku_co-status-2119267211206635743.md)** ⚑  @taziku_co
 - **[白素体とプロンプトの同時変更による3方向比較（記事54）](articles/2026-11-09-https-make-profit.net-2026-11-06-genai-lab-54-blender-mixamo-h3-soft-body-mannequin-three-angles-regenerated.md)** ⚑  @Phantom_202601
 
-### 音声・TTS（8）
+### 音声・TTS（9）
 
+- **[Cohere Transcribe 2 公式発表と音声文字起こし手順](articles/2026-12-07-author-cohere-transcribe-2.md)** ⚑
 - **[Introducing Chariot-1-TTS-Multilingual](articles/2026-11-12-author-introducing-chariot-1-tts-multilingual.md)** ⚑
 - **[Museで既存動画へ声を付ける制作メモ（18+注意）](articles/2026-11-09-memuringo7544-muse-video-voiceover.md)** ⚑  @memuringo7544
 - **[Muse・無料GPUによるYuE2実行手順（本文未取得）](articles/2026-11-09-https-x.com-i-article-2118941631386996736.md)** ⚑  @Eris_Create_Lab
@@ -3723,6 +3730,7 @@
 - [H3 Imageの高解像度生成と縮小手順](articles/2026-11-12-aiwarper-h3-image.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [Harness adapters: Safe RL for efficient agentic development](articles/2026-11-06-author-harness-adapters-safe-rl-for-efficient-agentic-development.md) — unverified / ツール呼び出しの削減や評価精度、安全性に関する効果は記事の著者らによる報告で、独立した実測としては確認していません。記事ではheld-out評価やsmoke runなどの条件が説明されています。
 - [Harness design for long-running application development](articles/2026-03-24-author-harness-design-for-long-running-application-development.md) — unverified / 生成アプリの独立再現、構成要素ごとの寄与、別タスクへの一般化、実験用ハーネスのコード配布・再利用条件は未確認。
+- [Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル](articles/2026-11-13-author-haru-4b.md) — unverified / 記事に記載された遅延、学習規模、対話品質などは著者の説明・報告であり、この確認では独立検証していない。実用時の再現性も未確認。記事には読者がモデルを動かすための一通りの手順や実行条件は示されていない。
 - [How Uber Evals 1 Million Agent Skill Invocations a Month](articles/2026-11-23-author-how-uber-evals-1-million-agent-skill-invocations-a-month.md) — unverified / 利用回数やコスト削減率などの数値はUberによる社内計測の報告。記事には独立検証の詳細や各比較の全条件が示されていない。
 - [How a deepfake of Marco Rubio exposed the alarming ease of AI voice scams](articles/2025-07-10-author-how-a-deepfake-of-marco-rubio-exposed-the-alarming-ease-of-ai-voice-scams.md) — unverified / 対策の有効性は記事内で紹介された専門家の説明で、個別の対策の実測結果や適用条件はこの記事では検証されていない。
 - [How the Claude Code team thinks about verification](articles/2026-11-16-author-how-the-claude-code-team-thinks-about-verification.md) — unverified / 約90%のコードをClaudeが書いてレビューする、独立graderで成功率が最大10ポイント向上したという数値は著者によるチーム内の説明で、記事内に評価方法の詳細はない。独立した実測結果とは扱わない。
@@ -3808,6 +3816,7 @@
 - [Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All](articles/2026-11-10-author-q3.5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027.md) — unverified / 記事の2027年予測やMETR報告の解釈は著者らの見積もりであり、独立した実測結果ではない。著者らは、Anthropicの非公開データに依存する推定があること、モデル上の誤りや手法上の不確実性があることも記している。
 - [Qwen 4 Is Looped! — Qwen4-35B-A3Bのrecurrent-depth手法と利用手順](articles/2026-12-04-author-qwen-4-is-looped-qwen4-35b-a3b-recurrent-depth.md) — unverified / 性能値・ベンチマーク結果・記事中の手順は著者の報告であり、独立した再現や実機動作は未確認。記事によればsushi v1.9.1ではvLLMベンチマークと同じ完全なv4 delta_rms_matchの再現にはならず、その対応はmlx/default_t3側とされる。
 - [Qwen3.8-Flash-Nextをローカル実行する方法とUnsloth Dynamic V3.1 GGUFの評価](articles/2026-11-04-author-qwen3.8-flash-next-unsloth-dynamic-v3.1-gguf.md) — unverified / 記事は32GB以上のRAMで実行可能と述べる一方、配布元のGGUF一覧では最小サイズが約66GB。必要メモリは量子化形式や実行条件で異なる可能性があり、32GB環境での実行可否は確認できていない。
+- [Qwen4 35BのMTP更新を勧める投稿](articles/2026-12-09-author-qwen4-35b-mtp.md) — unverified / 「更新でさらに速くなる」は投稿者の主張。Qwen公式資料は生成速度改善を説明しているが、この投稿者の環境での独立実測は確認できていない。UnslothのMTP更新手順は別資料に掲載されている。
 - [RTX 4060 Ti 8GBでのQwen4-35B-A3B実行報告とRustingStrata・llama.cpp比較](articles/2026-12-06-author-rtx-4060-ti-8gb-qwen4-35b-a3b-rustingstrata-llama.cpp.md) — unverified / 記載の構成・性能・長文脈時の挙動は投稿者の報告であり、独立に再現確認されていない。A/BではKV/cache設定やGPUメモリ割当が異なるため、数値をエンジン単体の性能差として扱えない。投稿者は64Kコンテキスト設定で動作したと述べる一方、提示された独立負荷試験の入力は最大49K tokensで、重負荷時の空きRAMは0.65GiBまで低下したと報告している。64K入力を実証した結果とは区別が必要。
 - [Railway公式セキュリティ告知：環境変数に保存したAPIキーへの対応](articles/2026-10-21-jacob-cooper-railway-railway-api.md) — unverified / 影響範囲と個別のキーの悪用有無は独立検証していない。候補投稿の引用先であるX記事の本文は未確認。
 - [Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement](articles/2026-11-22-author-recursive-self-editing-llms-program-their-own-weight-edits-for-self-improvement.md) — unverified / 著者が報告する結果はQwen3.8-27Bを用いたDAPO-Mathの実験に基づく。別モデル・タスクへの一般化や再現性は、この資料だけでは確認できない。arXivの投稿論文であり、査読済みとは確認できない。
@@ -3857,6 +3866,7 @@
 - [Unity OpenXR Plugin: Application SpaceWarpを有効化して使うワークフロー](articles/2025-12-10-author-unity-openxr-plugin-application-spacewarp.md) — unverified / 手順と機能説明はUnity公式マニュアルの記載。実機での動作や性能効果は独立検証していない。必要条件や動作はXRデバイスの仕様に依存する。
 - [UnrealIRCd 6.2.7.1 released & hot-patch to fix 9 security issues, including one CRITICAL (CVE-2026-114713)](articles/2026-11-07-author-unrealircd-6.2.7.1-released-hot-patch-to-fix-9-security-issues-including-one-cri-2b2a5fd876.md) — unverified / 脆弱性の影響や悪用状況、修正内容は投稿者の告知に基づく。独立した検証結果ではない。
 - [Unslothで独自のDecision Modelを学習するガイド](articles/2026-10-07-author-unsloth-decision-model.md) — unverified / 精度・VRAM・学習時間はUnslothが示すベンチマーク値で、独立した再現結果は確認していない。
+- [UnslothによるQwen4-35B-A3BのMTP更新報告](articles/2026-12-09-author-unsloth-qwen4-35b-a3b-mtp.md) — unverified / ベンチマーク値はUnslothの投稿者による報告で、独立実測ではない。Discussionではgraftスクリプトの修正報告があり、huggingface_hubの新しい版との互換性に関する指摘もある。投稿中の速度向上が他の環境でも再現するかは未確認。
 - [Using ChatGPT at work? Your boss may trust you less, new study finds](articles/2026-11-04-author-using-chatgpt-at-work-your-boss-may-trust-you-less-new-study-finds.md) — unverified / 68%対24%は特定の実験で上司役の参加者が従業員を信頼した割合で、職場全般での発生率や実際の昇進結果を示すものではありません。記事の研究紹介は、出版社掲載の論文要旨と大学の研究記録の範囲で確認しました。
 - [Vercel AI GatewayでFish Audio S3 Pro／Transcribe 2 Proを試す](articles/2026-12-02-author-vercel-ai-gateway-fish-audio-s3-pro-transcribe-2-pro.md) — unverified / 無料提供は告知上2026年12月31日まで。Playgroundの操作にはVercelへのサインインが必要か、アカウント/APIキー/カードが必要か、無料枠の上限・適用条件は告知に記載がなく不明。公式モデルページは利用がチームにAPI料金で請求される場合があることと、未課金ユーザーには30日ごとに5ドル分のクレジットがあることを表示しており、告知の期限付き無料提供との適用関係は確認できない。投稿者が述べた速度評価・一括制作向けとの評価は独立検証されていない。
 - [Vercel AI GatewayでTinsel Alphaをstealth previewとして利用する手順](articles/2026-12-04-author-vercel-ai-gateway-tinsel-alpha-stealth-preview.md) — unverified / 無料提供はstealth期間中とされるが、その期間や利用上限、APIキー取得に必要なアカウント・カード条件は記事で確認できない。記事の手順による実用性や再現性は未確認。
@@ -4640,6 +4650,7 @@
 - [Step 5 Preview](entries/model-serving/stepfun-ai-step-5-preview.md) — unverified / READMEではライセンスが明記されておらず、measuredでもunknown。 GitHub APIでライセンスを確認できていません。
 - [BasinKV](entries/model-serving/zellige-ai-basinkv.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [LeapQuant](entries/model-serving/leapquant-leapquant.md) — unverified / 速度・精度の数値はREADME記載の結果で、独立に確認していない。手順の実用性・再現性も未確認。
+- [Qwen4-35B-A3B NVIDIA GPU one-click install](entries/model-serving/miaai-lab-qwen4-35b-nvidia-gpus-one-click-install.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [qwen4_fast](entries/model-serving/chenwainuo-qwen4_fast.md) — unverified / README記載のベンチマーク値・比較・精度は作者による報告で、独立した再現確認はしていない。ライセンスはAPI測定値でunknown。 GitHub APIでライセンスを確認できていません。
 - [Colab T4 Local OpenAI API Replication Package](entries/model-serving/mingzi206-gh-colab-t4-local-api.md) — unverified / ライセンスはGitHub API上でunknownで、READMEもプロジェクトのLICENSEは未選定と記載。Colabの利用条件・リソースは変化し、無料利用、長時間稼働、中断なしの復旧は保証されない。128Kコンテキストは設定値で、T4上で任意の長さを処理できる保証はない。 GitHub APIでライセンスを確認できていません。
 - [qwen-warp](entries/model-serving/tuan3w-qwen-warp.md) — unverified / 元投稿が解説する「SpecPilot」(W12・ツリー検証・自律エージェント探索・4.46x→10.87x)は別リポジトリ StargazerX0/SpecPilot の内容で、本リポジトリは返信スレッドに別リンクとして挙がっているだけ。本リポジトリの速度・品質数値は作者が RTX 3090 1枚で自己計測したもので第三者検証はない(stars 3/forks 1、作成から5日)。RTX 3090(sm_86)専用で他の GPU は未テスト、同時1リクエストのみ、logprobs/structured output/bad_words は HTTP 400、モデル重みは別ライセンス(swift-open-license-1.0, gated)でリポジトリの MIT 対象外、エージェント多ターンの成功率は未計測と README に明記。
@@ -5385,6 +5396,7 @@
 - [Qwen2-Audio](entries/tts-audio/qwenlm-qwen2-audio.md) — unverified / READMEから依存関係、実行条件、ライセンスの詳細は確認できません。 GitHub APIでライセンスを確認できていません。
 - [知了 Cicada](entries/tts-audio/wquguru-cicada.md) — unverified / 公開資料の確認のみ。認識・翻訳精度、遅延、話者識別、共有時の機密情報検出、実際の外部送信先は未検証。Lingの現行料金と無料枠の適用条件は提供元で未確認。
 - [Irodori-TTS](entries/tts-audio/aratako-irodori-tts.md) — unverified / READMEは、単一の長時間録音を使う形式は評価されておらず、複数の短い同一話者クリップで測定した結果と異なる場合があると記載している。必要なGPU・VRAMなどの具体的な実行条件は、提示されたREADME部分から確認できない。
+- [Haru](entries/tts-audio/higurashi-ai-haru.md) — unverified / 全二重動作の品質・低遅延性や、記載手順の実用性・再現性は独立検証していない。
 - [WhisperSubTranslate](entries/tts-audio/blue-b-whispersubtranslate.md) — unverified / ライセンスはGitHub APIでunknown。Windows x64 ZIPは約2.15 GBで、音声認識・翻訳モデルは別途ダウンロードが必要。README記載の機能・条件は独立した実機検証ではない。 GitHub APIでライセンスを確認できていません。
 - [ElevenLabs Skills](entries/tts-audio/elevenlabs-skills.md) — unverified / 最新リリースのタグと公開日時は確認できなかった。スキルの起動、生成音の品質・所要時間、個別API機能の課金条件と生成物の商用利用条件は未検証。
 - [OpenSpline](entries/tts-audio/openspline-openspline.md) — unverified / セルフホストではLinux/WSL2とNVIDIA GPUが必要とREADMEに記載。BlackwellおよびAmpere以前のGPUでは推論のハードウェア検証が必要とも記載されています。
@@ -5406,6 +5418,7 @@
 - [Voxarium](entries/tts-audio/ahmadmansy-voxarium.md) — unverified / LinuxとmacOSはCIで未検証。PythonモデルはWindowsでもKokoro、Supertonic、Piper以外がエンドツーエンド未検証とREADMEに記載。
 - [ComfyUI-IrodoriTTS](entries/tts-audio/hybskgks28275-comfyui-irodoritts.md) — unverified / READMEによるとFP8の実生成は未検証です。LargeをVRAM 8 GB環境で使う場合の最低システムRAM容量も未検証です。
 - [ACE Music](links/tts-audio/acemusic.ai-ace-music.md) — unverified / 投稿者が紹介したACE Music v1の重み公開時期「数週間以内」は、確認した公式ページでは裏付けられない。公式ページは別モデルのACE Music v1 Flashを2026年後半に公開予定としている。ランキングは公式説明上、AA-Music-Vocal v1.1のブラインド聴取評価であり、全ジャンル・全機能の優位を示すものではない。
+- [Cohere Transcribe 2 公式発表と音声文字起こし手順](articles/2026-12-07-author-cohere-transcribe-2.md) — unverified / 記事に記載されたベンチマークや性能・機能の主張はCohereによる報告で、独立に検証していない。API例およびローカル実行手順の実用性・再現性も未確認。OpenRouterの秒単価は記事公開時の記載であり、現在の料金とは限らない。
 - [ComfyUI MultiTrack Audio](entries/tts-audio/supermind-poster-comfyui-multitrackaudio.md) — unverified / 話者検出にはpyannote.audioとHugging Face上のモデル利用条件への同意、アクセストークンによるモデル取得が必要。READMEに記載された機能説明であり、独立した動作確認はしていない。
 - [Introducing Chariot-1-TTS-Multilingual](articles/2026-11-12-author-introducing-chariot-1-tts-multilingual.md) — unverified / 評価順位と数値はChariotが2026-11-11の評価で比較対象とした構成に限る。音声品質の値は自動評価器NISQAによる予測値であり、独立検証結果ではない。
 - [Museで既存動画へ声を付ける制作メモ（18+注意）](articles/2026-11-09-memuringo7544-muse-video-voiceover.md) — unverified / 18+ / NSFW。成人向けを含む動画への音声付与に関する投稿。原音除去/重ね合わせの説明と口パク一致の限界を区別。画像内のAI回答は動作証拠ではなく、ユーザーの成功談も独立追試していない。
@@ -5558,6 +5571,7 @@
 - [utillayer/youtube-agent-skill](entries/video-gen/utillayer-youtube-agent-skill.md) — unverified / 原チェックはファイル構成を確認した段階で機能実行なし。対象動画の権利・プラットフォームの規約と情報取得の現行可否は別。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Householder Motion Embedding (NoiseControl)](entries/video-gen/coldsilence507-householdermotionembedding-release.md) — unverified / 一次資料で未確認: 技術背景・有効性・実行条件。
 - [remotion-ffmpeg-skill](entries/video-gen/kajisho5-remotion-ffmpeg-skill.md) — unverified / 一次資料で未確認: 有効性。
+- [ComfyUI-H3-Context-Chain](entries/video-gen/javawock7618-comfyui-h3-context-chain.md) — unverified / READMEに記載された長尺生成、画質、速度、VRAM使用量などの効果は作者の説明であり、独立した実機検証は未確認です。ライセンスは不明です。 GitHub APIでライセンスを確認できていません。
 - [YUZU Creator Studio](entries/video-gen/animede-h3-creator-studio.md) — unverified / VRAM 6GBからの動作や生成速度などの性能記述はREADME上の作者説明。独立した実測としては確認していない。生成機能で利用できる自然言語と、日本語入力・出力の対応範囲はREADMEから確認できない。
 - [h3-spark.c](entries/video-gen/alexhegit-h3-spark.c.md) — unverified / READMEに記載された速度・品質の数値や生成例は作者側の報告であり、独立した実測としては確認していません。
 - [Video Understanding Kit](entries/video-gen/yangjili6-video-understanding-kit.md) — unverified / 採取フレームやショット境界、重複除去はナビゲーションと表示量の削減を目的とし、動画内容の網羅を保証しない。硬字幕のテキスト化は自動では行われず、画像帯にも誤検出・見落としの可能性がある。

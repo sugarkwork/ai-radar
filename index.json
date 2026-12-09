@@ -1,5 +1,5 @@
 {
-  "count": 2765,
+  "count": 2772,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16537,6 +16537,24 @@
       "path": "articles/2026-03-24-author-harness-design-for-long-running-application-development.md"
     },
     {
+      "name": "Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル",
+      "genre": "article",
+      "url": "https://blog.higurashi.ai/melte/haru4b/",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された遅延、学習規模、対話品質などは著者の説明・報告であり、この確認では独立検証していない。実用時の再現性も未確認。記事には読者がモデルを動かすための一通りの手順や実行条件は示されていない。",
+      "type": "article",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/HigurashiAI/status/2121052314773717386"
+      ],
+      "fetched_at": "2026-12-09T04:00:03.583757+00:00",
+      "path": "articles/2026-11-13-author-haru-4b.md"
+    },
+    {
       "name": "How Uber Evals 1 Million Agent Skill Invocations a Month",
       "genre": "article",
       "url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/",
@@ -18392,6 +18410,24 @@
       "path": "articles/2026-11-04-author-qwen3.8-flash-next-unsloth-dynamic-v3.1-gguf.md"
     },
     {
+      "name": "Qwen4 35BのMTP更新を勧める投稿",
+      "genre": "article",
+      "url": "https://x.com/Multi_Serio_Ai/status/2130141421055426778",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「更新でさらに速くなる」は投稿者の主張。Qwen公式資料は生成速度改善を説明しているが、この投稿者の環境での独立実測は確認できていない。UnslothのMTP更新手順は別資料に掲載されている。",
+      "type": "article",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/Multi_Serio_Ai/status/2130141421055426778"
+      ],
+      "fetched_at": "2026-12-09T03:51:17.286221+00:00",
+      "path": "articles/2026-12-09-author-qwen4-35b-mtp.md"
+    },
+    {
       "name": "RTX 4060 Ti 8GBでのQwen4-35B-A3B実行報告とRustingStrata・llama.cpp比較",
       "genre": "article",
       "url": "https://www.reddit.com/r/LocalLLM/comments/1ye9m29/rtx_4060_ti_8gb_32gb_ddr5_win11_qwen435ba3b_udiq4/",
@@ -19425,6 +19461,24 @@
       ],
       "fetched_at": "2026-11-29T03:40:48.593312+00:00",
       "path": "articles/2026-10-07-author-unsloth-decision-model.md"
+    },
+    {
+      "name": "UnslothによるQwen4-35B-A3BのMTP更新報告",
+      "genre": "article",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/66",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値はUnslothの投稿者による報告で、独立実測ではない。Discussionではgraftスクリプトの修正報告があり、huggingface_hubの新しい版との互換性に関する指摘もある。投稿中の速度向上が他の環境でも再現するかは未確認。",
+      "type": "article",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/danielhanchen/status/2129947240072724692"
+      ],
+      "fetched_at": "2026-12-09T03:49:33.739386+00:00",
+      "path": "articles/2026-12-09-author-unsloth-qwen4-35b-a3b-mtp.md"
     },
     {
       "name": "Upcoming deprecation of selected GitHub Copilot models in December",
@@ -46039,6 +46093,37 @@
       "summary": "公式READMEによると、LeapQuantはQwen系・Kimi系・GLM系の線形注意機構モデルについて、recurrent stateを量子化する手法・実装。per-window quantization、Compensator Tokens、residual smoothingの3手法を説明し、vLLMプラグイン"
     },
     {
+      "name": "Qwen4-35B-A3B NVIDIA GPU one-click install",
+      "genre": "model-serving",
+      "url": "https://github.com/MiaAI-Lab/Qwen4-35B-NVIDIA-GPUs-one-click-install",
+      "repo": "MiaAI-Lab/Qwen4-35B-NVIDIA-GPUs-one-click-install",
+      "license": "MIT",
+      "stars": 69,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-07",
+      "forks": 5,
+      "open_issues": 2,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 730,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/MiaAI_lab/status/2129960891395219953"
+      ],
+      "fetched_at": "2026-12-09T03:54:04.802222+00:00",
+      "path": "entries/model-serving/miaai-lab-qwen4-35b-nvidia-gpus-one-click-install.md",
+      "summary": "READMEによると、Qwen/Qwen4-35B-A3BのEXL3量子化モデルを単一のNVIDIA GPUで提供するキット。GPUのVRAMに合わせて量子化モデルを選び、OpenAI互換エンドポイントとチャットUIを起動する構成。Windows/Linux対応と記載されている。"
+    },
+    {
       "name": "qwen4_fast",
       "genre": "model-serving",
       "url": "https://github.com/chenwainuo/qwen4_fast",
@@ -72387,6 +72472,37 @@
       "summary": "Flow MatchingベースのTTSの学習・推論コード。READMEでは、参照音声からのゼロショット音声クローニング、v4-Smallでのテキスト・参照音声・captionによる音声設計、複数参照クリップの連結、対応チェックポイントでの絵文字による話し方制御、CLI・Gradio推論、PEFT/LoRA微調整、Sp"
     },
     {
+      "name": "Haru",
+      "genre": "tts-audio",
+      "url": "https://github.com/higurashi-ai/Haru",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "全二重動作の品質・低遅延性や、記載手順の実用性・再現性は独立検証していない。",
+      "repo": "higurashi-ai/Haru",
+      "stars": 1310,
+      "forks": 121,
+      "open_issues": 17,
+      "size_kb": 1083,
+      "language": "Python",
+      "created": "2026-11-12",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/HigurashiAI/status/2121052314773717386"
+      ],
+      "fetched_at": "2026-12-09T03:59:38.627860+00:00",
+      "path": "entries/tts-audio/higurashi-ai-haru.md",
+      "summary": "公式READMEでは、Haru-4Bを低遅延の多言語全二重音声対話モデルと説明している。ユーザーの音声を聞きながら音声とテキストを生成し、133 msごとのフレームで処理する。キャラクターカードで性格を設定し、音声リファレンスで声を指定できる。"
+    },
+    {
       "name": "WhisperSubTranslate",
       "genre": "tts-audio",
       "url": "https://github.com/Blue-B/WhisperSubTranslate",
@@ -73084,6 +73200,24 @@
       "fetched_at": "2026-12-08T17:49:04Z",
       "path": "links/tts-audio/acemusic.ai-ace-music.md",
       "summary": "テキストの説明、歌詞、録音したメロディや演奏した音などをもとに楽曲を生成するWebサービス。"
+    },
+    {
+      "name": "Cohere Transcribe 2 公式発表と音声文字起こし手順",
+      "genre": "tts-audio",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載されたベンチマークや性能・機能の主張はCohereによる報告で、独立に検証していない。API例およびローカル実行手順の実用性・再現性も未確認。OpenRouterの秒単価は記事公開時の記載であり、現在の料金とは限らない。",
+      "type": "article",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/KOF97AI/status/2130453358540673158"
+      ],
+      "fetched_at": "2026-12-09T03:57:13.373911+00:00",
+      "path": "articles/2026-12-07-author-cohere-transcribe-2.md"
     },
     {
       "name": "ComfyUI MultiTrack Audio",
@@ -79446,6 +79580,37 @@
       "fetched_at": "2026-11-17T01:12:21.940383+00:00",
       "path": "entries/video-gen/kajisho5-remotion-ffmpeg-skill.md",
       "summary": "READMEによると、実映像の長さ・fps・サイズ、無音区間、シーン切り替わり、音声ピークなどをffmpeg-skillで測定し、Remotionの既成Compositionで字幕、ジャンプカット、音声ピーク連動グラフィック、章カード、ハイライト、ビートモンタージュ、カラオケ字幕などを作成できます。レンダー後はフレーム"
+    },
+    {
+      "name": "ComfyUI-H3-Context-Chain",
+      "genre": "video-gen",
+      "url": "https://github.com/javawock7618/ComfyUI-H3-Context-Chain",
+      "repo": "javawock7618/ComfyUI-H3-Context-Chain",
+      "license": "unknown",
+      "stars": 6,
+      "language": "JavaScript",
+      "created": "2026-12-03",
+      "updated": "2026-12-08",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 192,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された長尺生成、画質、速度、VRAM使用量などの効果は作者の説明であり、独立した実機検証は未確認です。ライセンスは不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/javawock7618/status/2130149587960877168"
+      ],
+      "fetched_at": "2026-12-09T03:55:05.535460+00:00",
+      "path": "entries/video-gen/javawock7618-comfyui-h3-context-chain.md",
+      "summary": "公式READMEは、ComfyUI向けMiniMax-H3 Ref2VAカスタムノードとして、連鎖型Context Windows、Pass 2のLatent Upscale分割、音声駆動生成、CPU LRUキャッシュを備えると説明しています。単体ノードと、ネイティブContext Windowsの代替として使うSta"
     },
     {
       "name": "YUZU Creator Studio",
