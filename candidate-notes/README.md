@@ -15,6 +15,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: uzuki_aoba の投稿](https://x.com/uzuki_aoba/status/2130110424817483998)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121054860401676363)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tohge05 の投稿](https://x.com/tohge05/status/2121023849231945798)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -67,6 +69,11 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121022734105030877)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/snakajima/status/2120498188486693305>。
+- [X: superfang119 の投稿](https://x.com/superfang119/status/2129916332573638954)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: signaloftheeye の投稿](https://x.com/signaloftheeye/status/2130530999133978783)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121012776412074057)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -78,6 +85,8 @@
 - [X: sa38_aojiru100 の投稿](https://x.com/sa38_aojiru100/status/2129862524447387863)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Heretic-v2-AikimiHead-JA-LPFja-x3.5-GGUF>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Heretic-v2-AikimiHead-JA-LPFja-x3.5-GGUF>。
+- [X: outsource_ の投稿](https://x.com/outsource_/status/2130178625932595490)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121021308947583355)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -103,6 +112,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF>。
 - [X: isaacbratzel の投稿](https://x.com/isaacbratzel/status/2125695485021450732)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: iecbearli の投稿](https://x.com/iecbearli/status/2130125007057801612)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/GensPI/Vidu-S3>。
 - [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2129974866900320510)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
@@ -158,6 +170,8 @@
 - [X: Tono_Ken3 の投稿](https://x.com/Tono_Ken3/status/2129916577198076382)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Te_te_krub の投稿](https://x.com/Te_te_krub/status/2130453455743717806)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Sogni_Protocol の投稿](https://x.com/Sogni_Protocol/status/2129892398931017903)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121041604563583304)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
