@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2772 件 — リポジトリ 2041, リンク集 151, 記事 510, モデル 55, プロンプト 15 / ⚑ 要確認 2364 件
+収録 2773 件 — リポジトリ 2042, リンク集 151, 記事 510, モデル 55, プロンプト 15 / ⚑ 要確認 2365 件
 
-## リポジトリ（2041）
+## リポジトリ（2042）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（610）
+### その他（611）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -357,6 +357,7 @@
 | [Address](entries/other/daimon3332-address.md) ⚑ | 2,325 | 348 | 週次 | 13 | 2026-11-22 | 2026-11-25 | 2026-12-09 | MIT |
 | [WordPecker App](entries/other/baturyilmaz-wordpecker-app.md) ⚑ | 2,294 | 235 | 停滞 | 0 | 2025-08-08 | 2026-11-26 | 2026-12-09 | MIT |
 | [TEdit (Terraria Map Editor)](entries/other/tedit-terraria-map-editor.md) ⚑ | 2,289 | 367 | 毎日 | 100+ | 2026-12-07 | 2026-12-07 | 2026-12-09 | unknown |
+| [eSIM Tools](entries/other/silentely-esim-tools.md) ⚑ | 2,248 | 245 | 週次 | 6 | 2026-12-06 | 2026-12-09 | 2026-12-09 | MIT |
 | [HaxeFlixel](entries/other/haxeflixel-flixel.md) | 2,243 | 540 | 週次 | 17 | 2026-11-11 | 2026-11-19 | 2026-12-09 | MIT |
 | [nv-uefi-unlocker](entries/other/physicsdolphin-nv-uefi-unlocker.md) ⚑ | 2,223 | 202 | 毎日 | 100+ | 2026-11-10 | 2026-11-10 | 2026-12-09 | GPL-2.0 |
 | [人情世故指南](entries/other/kkk-bot-howtogetalong.md) ⚑ | 2,215 | 159 | 月次 | 0 | 2026-10-25 | 2026-12-04 | 2026-12-09 | unknown |
@@ -5010,6 +5011,7 @@
 - [Address](entries/other/daimon3332-address.md) — unverified / README記載の機能・対応地域・必要条件は配布者の説明であり、独立した動作検証はしていない。
 - [WordPecker App](entries/other/baturyilmaz-wordpecker-app.md) — unverified / 一次資料で未確認: 有効性。
 - [TEdit (Terraria Map Editor)](entries/other/tedit-terraria-map-editor.md) — unverified / READMEから実行条件、依存関係、ライセンスの詳細、および対応言語は確認できません。 GitHub APIでライセンスを確認できていません。
+- [eSIM Tools](entries/other/silentely-esim-tools.md) — unverified / README記載の機能・対応条件は作者の説明。実用性や再現性、アカウント認証情報の扱いを独立検証していない。READMEはローカル実行にNode.js 18以上、pnpm 10以上、対応ブラウザを要求する一方、README上部にはオンライン利用も案内されている。
 - [nv-uefi-unlocker](entries/other/physicsdolphin-nv-uefi-unlocker.md) — unverified / 性能と互換性は開発元の報告に基づき、独立した実機試験は未実施。投稿にあるv2.1.9-diag.3のCSM環境向け復旧処理とUSBへのログ書き込みの保証は未確認。最新安定版のタグは確認したが、公開日時は未確認。
 - [人情世故指南](entries/other/kkk-bot-howtogetalong.md) — unverified / 指南的具体建议未逐条经过系统访谈、行为测试或研究验证；其效果需结合具体关系与环境判断。许可证为作者自定义的个人非商业学习使用许可，商业使用及公开转载、收录或改编发布需另行取得作者明确书面同意。 GitHub APIでライセンスを確認できていません。
 - [audiowaveform](entries/other/bbc-audiowaveform.md) — unverified / READMEによると、継続開発は https://codeberg.org/chrisn/audiowaveform に移っています。この候補の対象URLは指定どおりGitHubリポジトリです。

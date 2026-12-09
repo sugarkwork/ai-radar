@@ -1,5 +1,5 @@
 {
-  "count": 2772,
+  "count": 2773,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -58327,6 +58327,37 @@
       "fetched_at": "2026-12-07T19:39:13.415369+00:00",
       "path": "entries/other/tedit-terraria-map-editor.md",
       "summary": "Terrariaのマップを編集する単体型のオープンソースエディターです。公式READMEは、ペイントに近い操作感でマップを編集できると説明しています。"
+    },
+    {
+      "name": "eSIM Tools",
+      "genre": "other",
+      "url": "https://github.com/Silentely/eSIM-Tools",
+      "repo": "Silentely/eSIM-Tools",
+      "license": "MIT",
+      "stars": 2248,
+      "language": "JavaScript",
+      "created": "2025-08-01",
+      "updated": "2026-12-06",
+      "forks": 245,
+      "open_issues": 1,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 48,
+      "size_kb": 26546,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・対応条件は作者の説明。実用性や再現性、アカウント認証情報の扱いを独立検証していない。READMEはローカル実行にNode.js 18以上、pnpm 10以上、対応ブラウザを要求する一方、README上部にはオンライン利用も案内されている。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121054942257422558"
+      ],
+      "fetched_at": "2026-12-09T06:35:18.000870+00:00",
+      "path": "entries/other/silentely-esim-tools.md",
+      "summary": "作者は、既存のGiffgaffまたはSimyo契約者向けに、物理SIMからeSIMへの切替、端末変更時のeSIM移行、QRコードとLPA文字列の生成に対応すると説明している。GiffgaffはSMS認証による有効化、または公式アプリで£10を支払済みの場合のeSIM取得、Simyoはアカウントログイン後の端末変更または"
     },
     {
       "name": "HaxeFlixel",
