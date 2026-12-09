@@ -1,5 +1,5 @@
 {
-  "count": 2776,
+  "count": 2780,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -39321,6 +39321,37 @@
       "summary": "公式READMEでは、500件超のAIエージェント事例を、LangGraph、CrewAI、AutoGen、Agnoなどのフレームワーク別や、医療・金融・教育・サイバーセキュリティなどの業界別にまとめたコレクションと説明しています。READMEには個別事例の説明とコードへのリンク、フレームワーク比較表もあります。"
     },
     {
+      "name": "A Programmer’s Guide to Longevity · HowToLiveLonger",
+      "genre": "link-inspiration",
+      "url": "https://github.com/geekan/HowToLiveLonger",
+      "license": "Unlicense",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "寿命や健康への効果はREADMEの説明であり、独立した医学的評価や実用性の確認はしていない。個々の要約や原研究の内容・適用条件は各資料で確認が必要。",
+      "repo": "geekan/HowToLiveLonger",
+      "stars": 36379,
+      "forks": 2431,
+      "open_issues": 46,
+      "size_kb": 6380,
+      "language": "HTML",
+      "created": "2022-04-16",
+      "updated": "2026-10-22",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/awe0_io/status/2121066098623951311"
+      ],
+      "fetched_at": "2026-12-09T14:46:45.691534+00:00",
+      "path": "entries/link-inspiration/geekan-howtolivelonger.md",
+      "summary": "公式READMEによると、食事・運動・睡眠・日常習慣に関する64件の研究要約を閲覧でき、実践上の要点と原研究へのリンクが掲載されている。"
+    },
+    {
       "name": "Awesome DeepSeek Harness (DSH) Plugin",
       "genre": "link-inspiration",
       "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
@@ -39478,6 +39509,37 @@
       "fetched_at": "2026-12-07T05:40:15.725168+00:00",
       "path": "entries/link-inspiration/lobehub-awesome-rsi.md",
       "summary": "RSIに関する論文、システム、評価資料を、モデル層、エージェントのハーネス層、マルチエージェント、コーディング、AI研究開発、身体性などの分野別にたどれる。READMEは自己改善を、現在の出力を改善するself-refinement、次のラウンドにも残る変更を伴うpersistent self-improvement、"
+    },
+    {
+      "name": "轻松学理财",
+      "genre": "link-inspiration",
+      "url": "https://github.com/zhangxiangliang/personal-financial-planning",
+      "repo": "zhangxiangliang/personal-financial-planning",
+      "license": "CC-BY-SA-4.0",
+      "stars": 544,
+      "language": "unknown",
+      "created": "2019-05-24",
+      "updated": "2025-07-20",
+      "forks": 38,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 86,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは投資助言を含み得るとし、投資結果のリスクを負わない旨を明記している。個々の記事の内容、情報の正確性、投資判断への有効性はこのREADMEだけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/awe0_io/status/2121066178479280425"
+      ],
+      "fetched_at": "2026-12-09T14:47:29.423807+00:00",
+      "path": "entries/link-inspiration/zhangxiangliang-personal-financial-planning.md",
+      "summary": "理財の基礎知識や基金に関する学習記事を掲載。READMEの目次には基金の分類、貨幣基金・債券基金・株式基金・指数基金の解説、指数評価、投資方法、定期積立戦略、資産配分が挙げられている。"
     },
     {
       "name": "InstaLanding.ai",
@@ -48425,6 +48487,37 @@
       "summary": "READMEによると、健康、法律・財産、社会保障、仕事、住居、育児などを扱う772件の提案を、費用・得られるもの・証拠の強さとともに参照できる。オンライン検索ページではキーワード、章、証拠等級、費用・時間・継続の要否で絞り込める。Claude CodeとCodex向けのskillも同梱され、関連する本文を検索して節・項"
     },
     {
+      "name": "人生进阶指南",
+      "genre": "other",
+      "url": "https://github.com/byoungd/up",
+      "repo": "byoungd/up",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿は英語学習ガイドとして紹介していますが、現在のREADMEは中英語の『人生进阶指南』を案内しています。READMEによれば本プロジェクトは2017年に『离谱的英语学习指南』として始まり、その後に展開したものです。 GitHub APIでライセンスを確認できていません。",
+      "stars": 71322,
+      "forks": 7072,
+      "open_issues": 21,
+      "size_kb": 175221,
+      "language": "JavaScript",
+      "created": "2017-05-30",
+      "updated": "2026-11-25",
+      "archived": false,
+      "commits_30d": 12,
+      "commits_90d": 39,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/awe0_io/status/2121066262424138208"
+      ],
+      "fetched_at": "2026-12-09T14:48:02.374369+00:00",
+      "path": "entries/other/byoungd-up.md",
+      "summary": "英語を具体的な訓練題材として、学習状態の記録、AIを使った課題の分解、成果物の作成、章ごとの再テストや定期レビューへ進む方法を案内します。READMEは、AIの提案を使う場合も本人が出典を確認して判断するよう勧めています。"
+    },
+    {
       "repo": "NanmiCoder/MediaCrawler",
       "name": "MediaCrawler",
       "genre": "other",
@@ -51800,6 +51893,37 @@
       "fetched_at": "2026-11-11T20:08:46.525455+00:00",
       "path": "entries/other/playcanvas-engine.md",
       "summary": "WebGL2とWebGPUを基盤とするゲームエンジン。ブラウザーで動くインタラクティブな3Dアプリ、ゲーム、ビジュアライゼーションを作成できる。READMEにはグラフィックス、Gaussian Splatting、WebXR、物理演算、アニメーション、入力、音声、アセット配信、JavaScript/TypeScript"
+    },
+    {
+      "name": "A Programmer's Guide to English",
+      "genre": "other",
+      "url": "https://github.com/yujiangshui/A-Programmers-Guide-to-English",
+      "repo": "yujiangshui/A-Programmers-Guide-to-English",
+      "license": "unknown",
+      "stars": 17160,
+      "language": "unknown",
+      "created": "2018-07-20",
+      "updated": "2023-01-28",
+      "forks": 1579,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 46792,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上でライセンスを確認できず、測定データでもライセンスは不明。利用条件は要確認。作者の学習成果や推奨方法は本人の記述であり、独立検証された効果ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/awe0_io/status/2121066262424138208"
+      ],
+      "fetched_at": "2026-12-09T14:48:13.217790+00:00",
+      "path": "entries/other/yujiangshui-a-programmers-guide-to-english.md",
+      "summary": "英語学習の考え方、英語を認識するプログラムの構築、作者の訓練方法、FAQ、資料・ツールの案内をまとめた学習ガイド。"
     },
     {
       "name": "vphone-cli",
