@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2762 件 — リポジトリ 2035, リンク集 151, 記事 506, モデル 55, プロンプト 15 / ⚑ 要確認 2354 件
+収録 2764 件 — リポジトリ 2037, リンク集 151, 記事 506, モデル 55, プロンプト 15 / ⚑ 要確認 2356 件
 
-## リポジトリ（2035）
+## リポジトリ（2037）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（607）
+### その他（609）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -286,6 +286,7 @@
 | [Aliens Eye](entries/other/arxhr007-aliens_eye.md) | 4,836 | 573 | 週次 | 19 | 2026-11-15 | 2026-11-17 | 2026-12-09 | MIT |
 | [BewlyCat](entries/other/keleus-bewlycat.md) ⚑ | 4,738 | 185 | 毎日 | 100+ | 2026-11-21 | 2026-11-22 | 2026-12-09 | unknown |
 | [Internet Pi](entries/other/geerlingguy-internet-pi.md) ⚑ | 4,722 | 486 | 月次 | 2 | 2026-11-22 | 2026-11-23 | 2026-12-09 | MIT |
+| [油桃 TV（utao）](entries/other/vonchange-utao.md) ⚑ | 4,715 | 345 | 停滞 | 0 | 2026-08-21 | 2026-12-09 | 2026-12-09 | GPL-3.0 |
 | [Screenbox](entries/other/huynhsontung-screenbox.md) ⚑ | 4,704 | 222 | 毎日 | 20 | 2026-11-16 | 2026-11-16 | 2026-12-09 | GPL-3.0 |
 | [terminal-browser](entries/other/zenbu-labs-terminal-browser.md) | 4,690 | 243 | 毎日 | 96 | 2026-11-16 | 2026-11-16 | 2026-12-09 | MIT |
 | [DashPlayer](entries/other/solidspoon-dashplayer.md) ⚑ | 4,685 | 347 | 毎日 | 77 | 2026-11-22 | 2026-11-24 | 2026-12-09 | AGPL-3.0 |
@@ -483,6 +484,7 @@
 | [Introduction to Statistical Learning with Python — Study Journey](entries/other/0xhadyy-isl-python.md) ⚑ | 479 | 43 | 停滞 | 0 | 2026-02-14 | 2026-11-23 | 2026-12-09 | unknown |
 | [Life Destiny K-Line（人生 K 线）](entries/other/miounet11-life-kline.md) ⚑ | 479 | 132 | 停滞 | 0 | 2025-12-22 | 2026-11-16 | 2026-12-09 | Apache-2.0 |
 | [LINEJS](entries/other/evex-dev-linejs.md) ⚑ | 477 | 106 | 毎日 | 24 | 2026-11-13 | 2026-11-16 | 2026-12-09 | MIT |
+| [FluentYTDL](entries/other/sakuraforgot-fluentytdl.md) ⚑ | 473 | 20 | 月次 | 0 | 2026-11-09 | 2026-12-09 | 2026-12-09 | GPL-3.0 |
 | [GeoJS](entries/other/opengeoscience-geojs.md) ⚑ | 472 | 77 | 毎日 | 37 | 2026-12-07 | 2026-12-08 | 2026-12-09 | Apache-2.0 |
 | [QuantumOrb](entries/other/quantumorb-quantorb.md) ⚑ | 442 | 130 | 週次 | 7 | 2026-11-05 | 2026-12-02 | 2026-12-09 | unknown |
 | [canvas-record](entries/other/dmnsgn-canvas-record.md) ⚑ | 434 | 25 | 週次 | 4 | 2026-11-13 | 2026-11-19 | 2026-12-09 | MIT |
@@ -4928,6 +4930,7 @@
 - [Mocreak](entries/other/odysseusyuan-mocreak.md) — unverified / WindowsやOfficeを変更・削除する操作の具体的な影響や、配布物の安全性はREADMEの記述だけでは独立確認できていない。 GitHub APIでライセンスを確認できていません。
 - [BewlyCat](entries/other/keleus-bewlycat.md) — unverified / READMEは中国語で、掲載されている手順と機能説明も中国語。日本語を機能としてサポートする範囲はREADMEから確認できない。ライセンスはGitHub API上でunknown。READMEはMITライセンスの原プロジェクトを基に開発し、作者から許可を得たと述べているが、このリポジトリ自体のライセンスは確認できない。 GitHub APIでライセンスを確認できていません。
 - [Internet Pi](entries/other/geerlingguy-internet-pi.md) — unverified / READMEによると、インターネット監視は毎日かなりのデータをダウンロードするため、従量制接続では速度テスト頻度の調整または監視の無効化が必要。Ubuntu for PiとArch Linuxは動作する可能性があるとされるが、テスト済みではない。
+- [油桃 TV（utao）](entries/other/vonchange-utao.md) — unverified / 動画プラットフォームでの再生、画質、会員プラン上の制限回避などの効果はREADMEにある作者の説明で、独立した動作確認はしていない。実用性・再現性は未確認。作者は性能の低い端末での遅延や、Android 4系での互換性問題も記載している。
 - [Screenbox](entries/other/huynhsontung-screenbox.md) — unverified / 一次資料で未確認: 実行条件。
 - [DashPlayer](entries/other/solidspoon-dashplayer.md) — unverified / AI機能（字幕翻訳、単語検索、整句学習）にはOpenAI APIの設定が必要。作者は字幕生成にParakeet v3のローカルモデルを使用すると説明しているが、READMEには対応言語の範囲が示されていない。
 - [Create](entries/other/creators-of-create-create.md) — unverified / READMEには対応するMinecraftやmodローダーのバージョン、具体的な導入条件が記載されていない。 GitHub APIでライセンスを確認できていません。
@@ -5113,6 +5116,7 @@
 - [Introduction to Statistical Learning with Python — Study Journey](entries/other/0xhadyy-isl-python.md) — unverified / READMEではライセンス、必要な依存関係、実行条件は確認できません。 GitHub APIでライセンスを確認できていません。
 - [Life Destiny K-Line（人生 K 线）](entries/other/miounet11-life-kline.md) — unverified / README describes fortune and prediction features but does not establish their accuracy. Its feature and effect claims are author-provided, not independently verified.
 - [LINEJS](entries/other/evex-dev-linejs.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [FluentYTDL](entries/other/sakuraforgot-fluentytdl.md) — unverified / yt-dlp等の上流変更、サイトやアカウント・地域制限により取得・ダウンロードへ影響する場合がある。READMEは公式配布をGitHub Releasesに限定すると記載。
 - [GeoJS](entries/other/opengeoscience-geojs.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [QuantumOrb](entries/other/quantumorb-quantorb.md) — unverified / GitHub APIの確認値ではライセンスはunknownです。READMEの機能説明は配布者の記述であり、実機での動作や効果は独立検証していません。 GitHub APIでライセンスを確認できていません。
 - [canvas-record](entries/other/dmnsgn-canvas-record.md) — unverified / 一次資料で未確認: 有効性・実行条件。

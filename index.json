@@ -1,5 +1,5 @@
 {
-  "count": 2762,
+  "count": 2764,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -56012,6 +56012,37 @@
       "summary": "PrometheusとGrafana、Speedtest.netの速度テストやHTTPテスト用コンテナを構成し、稼働時間、ping、速度テスト結果を時系列で監視する。Pi-holeによるネットワーク全体の広告ブロックとローカルDNSも構成できる。任意機能としてShelly Plug、AirGradient DIY、St"
     },
     {
+      "name": "油桃 TV（utao）",
+      "genre": "other",
+      "url": "https://github.com/VonChange/utao",
+      "repo": "VonChange/utao",
+      "license": "GPL-3.0",
+      "stars": 4715,
+      "language": "JavaScript",
+      "created": "2024-12-12",
+      "updated": "2026-08-21",
+      "forks": 345,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6338,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画プラットフォームでの再生、画質、会員プラン上の制限回避などの効果はREADMEにある作者の説明で、独立した動作確認はしていない。実用性・再現性は未確認。作者は性能の低い端末での遅延や、Android 4系での互換性問題も記載している。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121039339539075583"
+      ],
+      "fetched_at": "2026-12-09T01:34:33.034298+00:00",
+      "path": "entries/other/vonchange-utao.md",
+      "summary": "READMEでは、油桃 TVをテレビやプロジェクター向けのブラウザーとして説明し、動画サイトの閲覧、テレビ局のライブ配信、方向キーなどでの操作、全画面再生を挙げている。作者は、対応サイトでの再生や会員プラン上の制限回避を説明しているが、これらは作者の主張であり独立検証はない。動画サイトの利用には「土拨鼠遥控」のブラウザ"
+    },
+    {
       "name": "Screenbox",
       "genre": "other",
       "url": "https://github.com/huynhsontung/Screenbox",
@@ -62188,6 +62219,37 @@
       "last_release_at": "2026-11-13",
       "path": "entries/other/evex-dev-linejs.md",
       "summary": "LINE SelfBotを作成するJavaScriptライブラリ。READMEでは、Client、BaseClient、通話制御・メディア補助、Thrift読み書き、ストレージ、型定義などのパッケージを案内している。"
+    },
+    {
+      "name": "FluentYTDL",
+      "genre": "other",
+      "url": "https://github.com/SakuraForgot/FluentYTDL",
+      "repo": "SakuraForgot/FluentYTDL",
+      "license": "GPL-3.0",
+      "stars": 473,
+      "language": "Python",
+      "created": "2025-12-29",
+      "updated": "2026-11-09",
+      "forks": 20,
+      "open_issues": 19,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 50,
+      "size_kb": 28497,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "yt-dlp等の上流変更、サイトやアカウント・地域制限により取得・ダウンロードへ影響する場合がある。READMEは公式配布をGitHub Releasesに限定すると記載。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121047392719892765"
+      ],
+      "fetched_at": "2026-12-09T01:39:04.364873+00:00",
+      "path": "entries/other/sakuraforgot-fluentytdl.md",
+      "summary": "yt-dlpとFFmpegを連携するWindows向けデスクトップアプリ。READMEによると、YouTubeの動画・Shorts・ライブ/動画URL・プレイリスト・チャンネル、字幕、カバー画像、VRワークフロー、およびXの個別投稿URLに対応する。解像度・コンテナ・コーデック・音声言語の選択、タスクキュー、字幕とカバ"
     },
     {
       "name": "GeoJS",
