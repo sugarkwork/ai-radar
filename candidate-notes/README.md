@@ -11,9 +11,13 @@
 - [X: xsmryze の投稿](https://x.com/xsmryze/status/2120990383094038583)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: uzuki_aoba の投稿](https://x.com/uzuki_aoba/status/2130110424817483998)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: tohge05 の投稿](https://x.com/tohge05/status/2121023849231945798)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: tmiyatake1 の投稿](https://x.com/tmiyatake1/status/2130453371450781746)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121037865266356698)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/atmoio/status/2119525790723494116>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121037853560111604)
@@ -75,6 +79,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: momotomo1 の投稿](https://x.com/momotomo1/status/2129982508976734455)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2130147644219724261)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: lxd87257936 の投稿](https://x.com/lxd87257936/status/2129847422981689700)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: liquidtrading の投稿](https://x.com/liquidtrading/status/2129965452554068195)
@@ -102,6 +108,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HikariDawn/CodecOPSD-H3-Ref2VA>。
+- [X: danielhanchen の投稿](https://x.com/danielhanchen/status/2129947240072724692)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121037127408660750)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: crazyMLguy の投稿](https://x.com/crazyMLguy/status/2129823903673647140)
@@ -114,6 +122,8 @@
 - [X: clemmygames の投稿](https://x.com/clemmygames/status/2121030472515928208)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: cgnot996 の投稿](https://x.com/cgnot996/status/2121036655465472141)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: brendenvonhouse の投稿](https://x.com/brendenvonhouse/status/2121047902273339840)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121039339539075583)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -129,6 +139,11 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED>。
 - [X: _ryu15_ の投稿](https://x.com/_ryu15_/status/2121011443214762479)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ViduAI_official の投稿](https://x.com/ViduAI_official/status/2129940341440786600)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/GensPI/Vidu-S3>。
 - [X: ViC305 の投稿](https://x.com/ViC305/status/2130048453971726773)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Tono_Ken3 の投稿](https://x.com/Tono_Ken3/status/2129916577198076382)
@@ -167,6 +182,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/thedeoxen/MOSS-Image-pose-controlnet>。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121003352410689977)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/lucidml/gta>。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121049242898964907)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: IntCyberDigest の投稿](https://x.com/IntCyberDigest/status/2121011154050859489)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2129880350231019752)
@@ -202,6 +219,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121031543229677574)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: 0xmomonifty の投稿](https://x.com/0xmomonifty/status/2129946225042653547)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 ## 2026-12-08（日本時間）
 
 - [X: yusuke_kizuna の投稿](https://x.com/yusuke_kizuna/status/2129963900208816340)
