@@ -13,6 +13,8 @@
 - [X: x_sanjin の投稿](https://x.com/x_sanjin/status/2130120180420542627)
   - 元画像を確認できず、画像内の内容は未検証です。 確認できた対象種別: 外部サイト。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: wngjngln149046 の投稿](https://x.com/wngjngln149046/status/2130665879436141044)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2130063472771891308)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA>。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121069077179568506)
@@ -24,6 +26,13 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121067871623364877)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121105847518671323)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/ash_djshu/status/2120078644131561800>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/ash_djshu/status/2120078644131561800>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121105835674026034)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Muse/status/2119919277692383330>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121105811460239568)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121090765287985221)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121090705816949014)
@@ -69,6 +78,8 @@
 - [X: shofa_shimada の投稿](https://x.com/shofa_shimada/status/2124100149131763932)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2130282419664437614)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: sa38_aojiru100 の投稿](https://x.com/sa38_aojiru100/status/2130190115347853611)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-GGUF>。
 - [X: rna4219 の投稿](https://x.com/rna4219/status/2130298064380530836)
@@ -120,6 +131,8 @@
 - [X: amiaoapp の投稿](https://x.com/amiaoapp/status/2130189263266553959)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121102002415435869)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121094452760711298)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121086902967144470)
