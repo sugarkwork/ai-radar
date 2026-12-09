@@ -1,5 +1,5 @@
 {
-  "count": 2782,
+  "count": 2784,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -75810,6 +75810,37 @@
       "summary": "音声条件付き潜在拡散モデルで音声と映像の対応を学習し、映像のリップシンクを生成する。READMEはLatentSync 1.5の推論に最低8 GB、1.6に最低18 GBのVRAMが必要と記載している。"
     },
     {
+      "name": "FreeVideo",
+      "genre": "video-gen",
+      "url": "https://github.com/FlashML-org/FreeVideo",
+      "repo": "FlashML-org/FreeVideo",
+      "license": "Apache-2.0",
+      "stars": 6138,
+      "language": "Python",
+      "created": "2026-09-13",
+      "updated": "2026-12-08",
+      "forks": 871,
+      "open_issues": 1109,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 77240,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるWindows実行ファイルのサイズ（105.8MB）は添付READMEで確認できない。8GB VRAM・16GB RAMでの動作条件は、READMEではNVIDIA compute capability 8.0以上という条件付きで説明されている。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/superfang119/status/2130310500278006030"
+      ],
+      "fetched_at": "2026-12-09T16:38:02.852114+00:00",
+      "path": "entries/video-gen/flashml-org-freevideo.md",
+      "summary": "公式READMEでは、MiniMax H3のローカル動画生成、テキスト・始終フレーム・画像・動画・音声を使った入力、コミュニティLoRA、ComfyUI内の創作ワークスペースとノード表示、二段階サンプリング、バッチ生成、生成履歴を説明している。作者の説明では、対応NVIDIA GPUでVRAM・システムメモリ・ディスク"
+    },
+    {
       "type": "repo",
       "name": "short-video-factory（AI Short Video Factory / 短视频工厂）",
       "genre": "video-gen",
@@ -78312,6 +78343,37 @@
       "fetched_at": "2026-11-19T09:13:36.975378+00:00",
       "path": "entries/video-gen/designfuchen-worldforge.md",
       "summary": "READMEによると、Colab上のGPUで画像・動画・3D世界の生成を行い、MacのSwiftUI/AppKitアプリまたはWeb UIから操作する制作環境です。画像生成、NVIDIA Lyra 2.0を使った動画・3D世界生成、Diffusers対応モデルの利用、生成物のローカル取得や後処理機能が記載されています。"
+    },
+    {
+      "name": "ComfyUI-Steppe",
+      "genre": "video-gen",
+      "url": "https://github.com/tensorforger/ComfyUI-Steppe",
+      "repo": "tensorforger/ComfyUI-Steppe",
+      "license": "MIT",
+      "stars": 214,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-12-08",
+      "forks": 17,
+      "open_issues": 0,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 203,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "https://x.com/dextune/status/2129946535177707792"
+      ],
+      "fetched_at": "2026-12-09T16:36:33.428969+00:00",
+      "path": "entries/video-gen/tensorforger-comfyui-steppe.md",
+      "summary": "VAEの潜在表現に対して専用の生成型アップスケーラーを適用し、2倍の解像度化を行う。Wan 2.1 VAE系では画像・動画、FLUX.2 VAE系では画像、MiniMax-H3動画VAEでは解像度とフレームレートの2倍化に対応するとREADMEに記載されている。動画では潜在フレーム補間による2倍フレームレート化も可能。"
     },
     {
       "name": "HyperFrames Motion Reel Skill",
