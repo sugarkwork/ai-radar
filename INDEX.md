@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2856 件 — リポジトリ 2099, リンク集 153, 記事 534, モデル 55, プロンプト 15 / ⚑ 要確認 2446 件
+収録 2858 件 — リポジトリ 2100, リンク集 153, 記事 535, モデル 55, プロンプト 15 / ⚑ 要確認 2448 件
 
-## リポジトリ（2099）
+## リポジトリ（2100）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1686,7 +1686,7 @@
 | [octoling](entries/model-serving/mikan-919-octoling.md) ⚑ | 3 | 0 | 毎日 | 55 | 2026-11-24 | 2026-11-25 | 2026-12-10 | MIT |
 | [NInfer](entries/model-serving/andrewleech-ninfer-v100.md) ⚑ | 1 | 0 | 月次 | 1 | 2026-11-08 | 2026-11-23 | 2026-12-10 | Apache-2.0 |
 
-### MCPサーバー（81）
+### MCPサーバー（82）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1726,6 +1726,7 @@
 | [Tavily MCP Server](entries/mcp-server/tavily-ai-tavily-mcp.md) ⚑ | 2,513 | 319 | 週次 | 6 | 2026-11-18 | 2026-12-07 | 2026-12-10 | MIT |
 | [Doop](entries/mcp-server/kgoedecke-doop.md) ⚑ | 2,277 | 292 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-10 | AGPL-3.0 |
 | [New Term Radar](entries/mcp-server/zhuyansen-new-term-radar.md) ⚑ | 2,216 | 654 | 週次 | 19 | 2026-11-22 | 2026-11-23 | 2026-12-10 | MIT |
+| [MatrixMedia（矩媒）](entries/mcp-server/hanliang97-matrixmedia.md) ⚑ | 1,975 | 302 | 毎日 | 60 | 2026-12-10 | 2026-12-10 | 2026-12-10 | GPL-2.0 |
 | [mcpfs](entries/mcp-server/openai-mcpfs.md) ⚑ | 1,770 | 88 | 月次 | 1 | 2026-12-01 | 2026-12-06 | 2026-12-10 | Apache-2.0 |
 | [Zword](entries/mcp-server/sai2fast-zword.md) ⚑ | 1,737 | 208 | 週次 | 6 | 2026-12-09 | 2026-12-09 | 2026-12-10 | Apache-2.0 |
 | [MCP PHP SDK](entries/mcp-server/modelcontextprotocol-php-sdk.md) ⚑ | 1,693 | 215 | 毎日 | 85 | 2026-11-27 | 2026-12-03 | 2026-12-10 | unknown |
@@ -2751,9 +2752,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（534）
+## 記事（535）
 
-### 記事（449）
+### 記事（450）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2893,6 +2894,7 @@
 - **[GPTでアバターを複数の作品風スタイルに展開する](articles/2026-10-28-aiwarper-gpt.md)** ⚑  AIWarper
 - **[GPUを持たないMuseに、無料GPUを与えて最強にする](articles/2026-11-05-author-gpu-muse-gpu.md)** ⚑
 - **[GPU不要！SLM・BERTによる音声対話向け高速ターン検出モデル](articles/2026-09-30-author-gpu-slm-bert.md)** ⚑
+- **[Gaming’s Next Origin Stories](articles/2026-11-12-author-gaming-s-next-origin-stories.md)** ⚑
 - **[GarminのAI活用とTrainingPeaks買収をCOOに聞く](articles/2026-11-07-author-garmin-ai-trainingpeaks-coo.md)**
 - **[Garry Tanの個人向けAIエージェント運用事例](articles/2026-11-02-author-garry-tan-ai.md)** ⚑
 - **[Gemini Notebook API Quickstart: コーディングエージェントでノートブックとソースを追加](articles/2026-11-19-author-gemini-notebook-api-quickstart.md)** ⚑
@@ -3815,6 +3817,7 @@
 - [GPTでアバターを複数の作品風スタイルに展開する](articles/2026-10-28-aiwarper-gpt.md) — unverified / 投稿者の実践メモです。効果・原因・再現条件は独立した資料では未確認です。
 - [GPUを持たないMuseに、無料GPUを与えて最強にする](articles/2026-11-05-author-gpu-muse-gpu.md) — unverified / 記事の詳しい手順・プロンプト本文と、記載された料金や無料枠の現行状況は未確認。
 - [GPU不要！SLM・BERTによる音声対話向け高速ターン検出モデル](articles/2026-09-30-author-gpu-slm-bert.md) — unverified / 精度・処理時間の数値は資料内で報告された評価結果であり、独立に再測定したものではない。CPU時間は記載の評価環境・条件に基づくモデル計算時間で、通信や応答生成は含まれない。
+- [Gaming’s Next Origin Stories](articles/2026-11-12-author-gaming-s-next-origin-stories.md) — unverified / 記事は見通しや事例を述べる論考で、挙げられた開発事例やAIの効果は独立に検証していない。
 - [Garry Tanの個人向けAIエージェント運用事例](articles/2026-11-02-author-garry-tan-ai.md) — unverified / 支出は本人の概算。番組公式ページで該当回の掲載を確認したが、発言はTechCrunchの引用に基づく。使用モデル、データ連携時の権限設定、データ保持条件、作業効果の実測値は未確認。
 - [Gemini Notebook API Quickstart: コーディングエージェントでノートブックとソースを追加](articles/2026-11-19-author-gemini-notebook-api-quickstart.md) — unverified / 投稿者の例にある3つのウェブページとYouTube動画をまとめて追加する流れは、Quickstartの実例では確認できない。Quickstartが実演する追加例は1つのウェブページ。MCP接続や7つのツールは別の公式資料に記載されており、このQuickstart自体の記載として扱わない。投稿者は未実行と明記している。
 - [Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips](articles/2026-11-05-author-gemini-omni-1.2-flash-fast-and-cost-effective-with-longer-clips.md) — unverified / Google Vidsの「毎月無料で3本」およびGeminiアプリの「全Google AI契約者が多輪編集可能」という条件は、確認した公式記事では裏付けられません。利用条件・無料枠は本文の根拠として採用していません。
@@ -4684,6 +4687,7 @@
 - [Tavily MCP Server](entries/mcp-server/tavily-ai-tavily-mcp.md) — unverified / README記載の接続手順・機能説明は独立検証していない。APIキー認証またはOAuth認証が必要で、APIキーの取得条件や料金・利用上限はこのREADMEでは確認できない。
 - [Doop](entries/mcp-server/kgoedecke-doop.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [New Term Radar](entries/mcp-server/zhuyansen-new-term-radar.md) — unverified / 理由未記入
+- [MatrixMedia（矩媒）](entries/mcp-server/hanliang97-matrixmedia.md) — unverified / 投稿はHTTP API、MCP Server、CLIの利用を紹介しているが、READMEではHTTP APIはGUI起動後に利用する説明で、MCP Serverは別途ビルド・設定が必要。投稿記載の各機能・対応範囲は独立実測していない。
 - [mcpfs](entries/mcp-server/openai-mcpfs.md) — unverified / READMEはmcpfsを開発者向けデモとし、本番利用向けではないと明記している。また、信頼できるMCPサーバーのみを使うよう注意している。
 - [Zword](entries/mcp-server/sai2fast-zword.md) — unverified / 速度・品質・正確性に関する数値はREADMEに記載されたプロジェクト側の報告です。独立した再測定や再現性は確認していません。
 - [MCP PHP SDK](entries/mcp-server/modelcontextprotocol-php-sdk.md) — unverified / READMEには必要なPHPバージョンの記載がなく、ライセンスは新規貢献分がApache-2.0、既存コードがMITとされている。 GitHub APIでライセンスを確認できていません。

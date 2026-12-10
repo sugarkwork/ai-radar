@@ -1,5 +1,5 @@
 {
-  "count": 2856,
+  "count": 2858,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16587,6 +16587,24 @@
       ],
       "fetched_at": "2026-11-27T12:20:04.219441+00:00",
       "path": "articles/2026-09-30-author-gpu-slm-bert.md"
+    },
+    {
+      "name": "Gaming’s Next Origin Stories",
+      "genre": "article",
+      "url": "https://a16z.news/p/gamings-next-origin-stories",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は見通しや事例を述べる論考で、挙げられた開発事例やAIの効果は独立に検証していない。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/tetumemo/status/2121173751173927348"
+      ],
+      "fetched_at": "2026-12-10T14:20:12.970303+00:00",
+      "path": "articles/2026-11-12-author-gaming-s-next-origin-stories.md"
     },
     {
       "name": "GarminのAI活用とTrainingPeaks買収をCOOに聞く",
@@ -43568,6 +43586,37 @@
       "last_release_at": "2026-11-22",
       "path": "entries/mcp-server/zhuyansen-new-term-radar.md",
       "summary": "X、Hugging Face、GitHub、サイトマップから新しい名称の候補を集め、検索語候補を含むレポートを生成する。MCPでは保存済み候補の参照、指定した名称の検索語調査、収集処理の起動ができる。"
+    },
+    {
+      "name": "MatrixMedia（矩媒）",
+      "genre": "mcp-server",
+      "url": "https://github.com/hanliang97/MatrixMedia",
+      "repo": "hanliang97/MatrixMedia",
+      "license": "GPL-2.0",
+      "stars": 1975,
+      "language": "JavaScript",
+      "created": "2026-03-21",
+      "updated": "2026-12-10",
+      "forks": 302,
+      "open_issues": 18,
+      "commits_30d": 60,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 12447,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はHTTP API、MCP Server、CLIの利用を紹介しているが、READMEではHTTP APIはGUI起動後に利用する説明で、MCP Serverは別途ビルド・設定が必要。投稿記載の各機能・対応範囲は独立実測していない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121173725114671502"
+      ],
+      "fetched_at": "2026-12-10T14:19:47.706266+00:00",
+      "path": "entries/mcp-server/hanliang97-matrixmedia.md",
+      "summary": "公式READMEによると、ElectronのGUIとCLIで動画を複数プラットフォームへ公開でき、CLI公開は抖音、快手、百家号、哔哩哔哩、头条、视频号、小红书、番茄视频の8プラットフォームに対応。HTTP APIとMCP Serverも案内されている。READMEにはMCP ServerをビルドしてMCP対応ツールか"
     },
     {
       "name": "mcpfs",
