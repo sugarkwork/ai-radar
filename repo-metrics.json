@@ -336,6 +336,20 @@
       "stars": 438,
       "updated": "2026-11-12"
     },
+    "a-z-i-z-z/qwen4-strata-studio": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "fetched_at": "2026-12-10T11:08:44Z",
+      "forks": 0,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 1580,
+      "stars": 6,
+      "updated": "2026-12-07"
+    },
     "a8chann/dsh-pet-live2d": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -727,6 +741,20 @@
       "size_kb": 64984,
       "stars": 319987,
       "updated": "2026-12-07"
+    },
+    "afritz1/opentesarena": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 65,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-10T11:08:46Z",
+      "forks": 94,
+      "last_release": "opentesarena-0.18.0",
+      "last_release_at": "2026-08-13",
+      "open_issues": 19,
+      "size_kb": 23156,
+      "stars": 1473,
+      "updated": "2026-12-09"
     },
     "agalwood/motrix": {
       "archived": false,
@@ -1651,6 +1679,20 @@
       "size_kb": 32188,
       "stars": 300,
       "updated": "2026-12-08"
+    },
+    "anionex/qwen4-mac-recipes": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 38,
+      "commits_90d": 38,
+      "fetched_at": "2026-12-10T11:08:50Z",
+      "forks": 6,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 7146,
+      "stars": 46,
+      "updated": "2026-12-07"
     },
     "anishfn/shapeshift": {
       "archived": false,
@@ -16901,16 +16943,16 @@
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 65,
+      "commits_30d": 66,
       "commits_90d": 100,
-      "fetched_at": "2026-12-09T08:09:16Z",
-      "forks": 16956,
+      "fetched_at": "2026-12-10T11:08:29Z",
+      "forks": 17007,
       "last_release": "v2.15.0",
       "last_release_at": "2026-08-13",
       "open_issues": 91,
-      "size_kb": 9340,
-      "stars": 161368,
-      "updated": "2026-12-09"
+      "size_kb": 9385,
+      "stars": 161966,
+      "updated": "2026-12-10"
     },
     "nexu-io/codex-slides": {
       "archived": false,
