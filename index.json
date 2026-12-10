@@ -1,5 +1,5 @@
 {
-  "count": 2845,
+  "count": 2851,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12886,6 +12886,38 @@
       "fetched_at": "2026-11-23T21:35:46Z",
       "path": "entries/agent-framework/qkal-canny.md",
       "summary": "Claude Code と Codex CLI のフックとして動き、コード編集の後にテスト・ビルド・lint・型チェックが一度も exit 0 で通っていない状態でエージェントが「完了」と報告すると、Stop をブロックして理由（変更ファイル、最後のコマンドと終了コード、何がチェックに数えるか）を返す。"
+    },
+    {
+      "name": "System One for Apple Foundation Models",
+      "genre": "agent-framework",
+      "url": "https://github.com/peterfriese/system-one-foundation-models",
+      "repo": "peterfriese/system-one-foundation-models",
+      "license": "Apache-2.0",
+      "stars": 132,
+      "language": "Swift",
+      "created": "2026-09-21",
+      "updated": "2026-11-29",
+      "forks": 4,
+      "open_issues": 3,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 36,
+      "size_kb": 7652,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "READMEは「zero hallucinations」「zero output token billing」など強い効果・料金の主張をしていますが、今回確認できた資料はREADMEのみで、裏付けは確認できません。これらはREADME記載の主張として扱います。 READMEに記載された対応バックエンド、モデル名、API、料金、レイテンシ、効果は独立に確認していません。利用前に対象のAPI・モデル・料金・利用条件を確認してください。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130656319111671880"
+      ],
+      "fetched_at": "2026-12-10T12:27:47.365551+00:00",
+      "path": "entries/agent-framework/peterfriese-system-one-foundation-models.md",
+      "summary": "READMEによると、Swift 6でApple Foundation ModelsのLanguageModel、LanguageModelExecutor、@GenerableとSystem One decision modelsをつなぐブリッジです。READMEはオンデバイスCore ML、セルフホストHTTP、C"
     },
     {
       "name": "Ablagent",
@@ -30605,6 +30637,37 @@
       "summary": "READMEによると、エージェントが小さな変更を行うたびに指定コマンドでスコアを測定し、テスト・型検査・lintなどのガードも実行します。スコアが改善し、ガードがすべて通れば変更を個別コミットし、それ以外は作業ツリーをリセットします。チェック対象ファイルをロックして変更を拒否する機能、進捗ログ、複数リポジトリへの対応も"
     },
     {
+      "name": "Jev Showcase — TypeSafe System One, not chat",
+      "genre": "coding-agent",
+      "url": "https://github.com/cobusgreyling/Jev",
+      "repo": "cobusgreyling/Jev",
+      "license": "MIT",
+      "stars": 144,
+      "language": "Python",
+      "created": "2026-09-19",
+      "updated": "2026-12-06",
+      "forks": 31,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 376,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の価格・遅延・性能比較は独立確認していません。API利用条件、無料枠、利用上限、アカウント・キー・カード要件はこの資料では確認できません。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130656319111671880"
+      ],
+      "fetched_at": "2026-12-10T12:28:13.324900+00:00",
+      "path": "entries/coding-agent/cobusgreyling-jev.md",
+      "summary": "READMEによると、TypeSafe JevのChoice・Score・Noulを使った構造化判断と複数質問の並列実行を示すラボ、サンプル、エージェント向けスキル、TypeScriptハーネスCLIを提供します。READMEはJevをチャットモデルではなく関数呼び出しとして説明し、自由文生成や画像・音声・動画入力には"
+    },
+    {
       "name": "Motion AI Kit",
       "genre": "coding-agent",
       "url": "https://github.com/motiondivision/ai-kit",
@@ -33564,6 +33627,37 @@
       "fetched_at": "2026-12-06T09:35:27.381725+00:00",
       "path": "entries/eval/previsworld-previsworld.md",
       "summary": "公式READMEによると、テキスト・画像・動画のbriefからBlenderシーンを作るエージェントを、3段階の抽象度で評価するベンチマーク。3Dプロキシの構築、プロキシを参照した動画生成、完成動画の評価器を含む。"
+    },
+    {
+      "name": "Supercov",
+      "genre": "eval",
+      "url": "https://github.com/supercorp-ai/supercov",
+      "repo": "supercorp-ai/supercov",
+      "license": "MIT",
+      "stars": 182,
+      "language": "Rust",
+      "created": "2026-08-23",
+      "updated": "2026-12-10",
+      "forks": 8,
+      "open_issues": 9,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 44188,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "品質スコアとセキュリティ確認はTypeSafe AIのAPIキーを使う。README記載の料金目安はソース1MBあたり約1セントだが、実際の費用や結果は個別に確認されていない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130656319111671880"
+      ],
+      "fetched_at": "2026-12-10T12:26:44.468476+00:00",
+      "path": "entries/eval/supercorp-ai-supercov.md",
+      "summary": "既存のテストコマンドを実行し、行・分岐などのカバレッジと未解決のカバレッジ箇所を確認する。任意で、TypeSafe AIのJevを使ったコード品質スコア、セキュリティ確認、アサーションカバレッジ、ミューテーションテストも実行できる。READMEは、未カバー箇所を小さなテスト課題にし、変更前後の結果を比較するエージェント"
     },
     {
       "name": "Deletion Tuning: LLM post-training by deleting weights",
@@ -47282,6 +47376,37 @@
       "fetched_at": "2026-12-03T08:18:21.746464+00:00",
       "path": "entries/model-serving/stepfun-ai-step-5-preview.md",
       "summary": "Step 5 Preview は、テキストと画像を入力し、テキストを出力するモデルとして記載されている。長いコンテキストを使った推論やツール利用、コードベースをまたぐソフトウェア開発、文書・図表・画像・動画の分析などがREADMEで説明されている。動画入力は紹介文に記載がある一方、仕様表の入力欄にはテキストと画像のみ記"
+    },
+    {
+      "name": "Jevstiller",
+      "genre": "model-serving",
+      "url": "https://github.com/tomerglick57/Jevstiller",
+      "repo": "tomerglick57/Jevstiller",
+      "license": "Apache-2.0",
+      "stars": 91,
+      "language": "Python",
+      "created": "2026-09-21",
+      "updated": "2026-12-01",
+      "forks": 14,
+      "open_issues": 10,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 7419,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130656319111671880"
+      ],
+      "fetched_at": "2026-12-10T12:25:42.418814+00:00",
+      "path": "entries/model-serving/tomerglick57-jevstiller.md",
+      "summary": "Jevへの分類リクエストから得た回答を使ってタスクごとの小型ローカルモデルを学習し、設定した一致率目標を満たすと、多くのリクエストをローカルで応答する。信頼度の低い入力や新規入力、ランダム監査分はJevへ転送する。READMEはローカル応答の遅延やベンチマーク結果も示しているが、これらは作者による報告。Jevとの一致は"
     },
     {
       "name": "BasinKV",
@@ -66095,6 +66220,37 @@
       "summary": "READMEによると、Hugging Face TRLとDeepSpeedを使い、SFT、DPO、GRPO、OPD、SDFTの学習を実行できます。YAMLまたはCLIで設定し、DDPやDeepSpeed ZeRO-1/3を使った複数GPU実行例もあります。チェックポイントごとのベンチマークをInspectで行い、W&B"
     },
     {
+      "name": "Advocaat",
+      "genre": "other",
+      "url": "https://github.com/pithings/advocaat",
+      "repo": "pithings/advocaat",
+      "license": "MIT",
+      "stars": 108,
+      "language": "TypeScript",
+      "created": "2026-09-16",
+      "updated": "2026-12-07",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 35,
+      "size_kb": 1869,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果の精度や実用性は独立検証していない。READMEは画像・Box機能を実験的とし、形式・回答・制限がリリース間で変わり得ること、Jev 1.13以降（Boxは1.14）が必要でAI Gateway非対応と記載している。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2130656319111671880"
+      ],
+      "fetched_at": "2026-12-10T12:26:49.178286+00:00",
+      "path": "entries/other/pithings-advocaat.md",
+      "summary": "TypeSafe Jevを利用する型安全なTypeScriptクライアント。READMEの例では、同じデータへの分類、はい・いいえ判定、深刻度評価を1回のask呼び出しでまとめ、choice、boolean、chance、score、boxなどの回答を取得する。"
+    },
+    {
       "name": "muse-grok-x-search",
       "genre": "other",
       "url": "https://github.com/kgmkm/muse-grok-x-search",
@@ -81260,6 +81416,37 @@
       "fetched_at": "2026-11-28T21:33:19.514686+00:00",
       "path": "entries/video-gen/mylxsw-cinematic-video-skill.md",
       "summary": "Claude Code向けスキルと実行可能なプロジェクト雛形を提供する。READMEでは、動画の brief から調査、ストーリー、シーン、音楽、レイアウト検査、レンダリング、納品までを扱い、Remotionによる1080p MP4、720p共有用コピー、出典付きタイムライン文書の生成を説明している。"
+    },
+    {
+      "name": "ComfyUI-DWD-UltraFrame",
+      "genre": "video-gen",
+      "url": "https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame",
+      "repo": "Relic-Studios/ComfyUI-DWD-UltraFrame",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性と再現性は未確認（unverified）。投稿者およびREADMEは高速化や画質改善を述べているが、記載値の独立検証はしていない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 21,
+      "forks": 3,
+      "open_issues": 1,
+      "size_kb": 23503,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-09",
+      "archived": false,
+      "commits_30d": 26,
+      "commits_90d": 26,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2130936940904247586"
+      ],
+      "fetched_at": "2026-12-10T12:25:34.788870+00:00",
+      "path": "entries/video-gen/relic-studios-comfyui-dwd-ultraframe.md",
+      "summary": "公式READMEは、MiniMax H3 Ref2VA向けの2.55 GiBアダプターとComfyUIノードパックとして、音声付き動画の生成に対応すると説明しています。対応ワークフローとしてT2V、I2V、F2L、1〜9枚の画像を使うR2Vを挙げています。これらの機能説明と画質・速度に関する主張はREADMEの記述であ"
     },
     {
       "name": "h3-hip.c",
