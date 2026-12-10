@@ -1,5 +1,5 @@
 {
-  "count": 2822,
+  "count": 2824,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10568,6 +10568,37 @@
       "fetched_at": "2026-11-28T14:43:29.762149+00:00",
       "path": "entries/agent-framework/zju-real-easel.md",
       "summary": "READMEによると、アカウントの画像や好みを踏まえて、トレンド発見、企画、文章・画像・音声・動画の制作、プラットフォーム別の調整、投稿前チェック、投稿、投稿後の分析まで行うコンテンツ作業台です。複数のSNS向けに素材を展開し、プロジェクト単位で成果物を保存できます。これらはREADME記載の機能説明であり、独立した実"
+    },
+    {
+      "name": "gzh-design-skill",
+      "genre": "agent-framework",
+      "url": "https://github.com/isjiamu/gzh-design-skill",
+      "repo": "isjiamu/gzh-design-skill",
+      "license": "unknown",
+      "stars": 4603,
+      "language": "HTML",
+      "created": "2026-07-01",
+      "updated": "2026-10-21",
+      "forks": 512,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 233,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・効果は作者側の説明で、実用性や再現性は独立確認していない。ライセンスはREADMEのAGPL-3.0バッジに基づく。取得済みメタデータではunknownのため、LICENSE本文との照合は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121126413432439045"
+      ],
+      "fetched_at": "2026-12-10T04:28:08.096653+00:00",
+      "path": "entries/agent-framework/isjiamu-gzh-design-skill.md",
+      "summary": "READMEは、Markdownを公众号編集器に貼り付ける用途のHTMLへ整形するAgent Skillと説明しています。6種類のテーマ、テーマ生成、コードブロック・画像・GIFへの対応、章番号やキーワードの装飾、HTML検証スクリプトを挙げています。これらはREADMEに記載された機能・効果です。"
     },
     {
       "name": "HarnessRouter",
@@ -40922,6 +40953,37 @@
       "fetched_at": "2026-12-04T22:18:53.897872+00:00",
       "path": "entries/link-service/designfuchen-word-atlas.md",
       "summary": "イラスト、中英語の語義、例文、英米発音を使った雅思向け語彙学習アプリ。看義選択、画像の文補完、音声識別、綴り練習、FSRSによる復習、学習進捗の星図表示、ローカル進捗の書き出し・復元に対応するとREADMEに記載。語彙データはJSON/CSVで提供される。"
+    },
+    {
+      "name": "AssppWeb",
+      "genre": "link-service",
+      "url": "https://github.com/Lakr233/AssppWeb",
+      "repo": "Lakr233/AssppWeb",
+      "license": "MIT",
+      "stars": 4145,
+      "language": "TypeScript",
+      "created": "2026-02-08",
+      "updated": "2026-10-20",
+      "forks": 715,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 2079,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開インスタンスに公式提供はなく、改変されたフロントエンドが認証情報を取得する危険があるとREADMEが明記している。利用するインスタンスの信頼性、IPA取得・インストールの実用性、各アプリでの動作は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121122890162544720"
+      ],
+      "fetched_at": "2026-12-10T04:25:14.519156+00:00",
+      "path": "entries/link-service/lakr233-assppweb.md",
+      "summary": "READMEは、Apple IDで認証してアプリを検索し、ライセンスを取得し、IPAをiOS端末へ直接インストールするWebツールと説明している。READMEによれば、AppleとのAPI通信はブラウザー内で行い、サーバーはWispプロトコルのTCPリレーと公開CDNからのIPAコンパイルを担う。これらはREADMEの"
     },
     {
       "name": "BiliSail（哔帆）",
