@@ -14,10 +14,15 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121181354100764974)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: superfang119 の投稿](https://x.com/superfang119/status/2121184974024118546)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2121176356373602472)
   - 公開に必須の根拠がそろっていません。
 - [X: oddhatch の投稿](https://x.com/oddhatch/status/2121179500457443762)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121184876879888686)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121176895496880431)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: kei_gameAI の投稿](https://x.com/kei_gameAI/status/2121178350328873295)
@@ -28,6 +33,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121178753208570162)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121185050855395817)
+  - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121177501275656443)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121177042087760217)
