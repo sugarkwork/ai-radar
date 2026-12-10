@@ -1,5 +1,5 @@
 {
-  "count": 2869,
+  "count": 2871,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -53917,6 +53917,37 @@
       "summary": "動画コードやNFOファイルからメタデータを取得し、タイトル、出演者、スタジオ、カバー画像を補完します。ローカル、SMB、マウントしたクラウドストレージ、PikPakのライブラリをまとめて閲覧でき、再生履歴、字幕、タグ、重複、バージョンなどを管理できます。動画コードで検索したり、マグネットリンクを115、PikPak、q"
     },
     {
+      "name": "Kopia",
+      "genre": "other",
+      "url": "https://github.com/kopia/kopia",
+      "repo": "kopia/kopia",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるWindows・Mac・Linux対応と自動増分バックアップは、添付READMEでは確認できない。READMEはインストールと手順の案内先として公式ドキュメントを示しているが、その内容は今回確認していない。",
+      "stars": 15129,
+      "forks": 846,
+      "open_issues": 967,
+      "size_kb": 34593,
+      "language": "Go",
+      "created": "2015-12-19",
+      "updated": "2026-12-09",
+      "archived": false,
+      "commits_30d": 87,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/awe0_io/status/2121190973489512459"
+      ],
+      "fetched_at": "2026-12-10T19:16:53.245855+00:00",
+      "path": "entries/other/kopia-kopia.md",
+      "summary": "ファイルやディレクトリのスナップショットを作成し、バックアップと復元に使える。READMEは、暗号化、圧縮、重複排除、エラー訂正を機能として挙げている。保存先はローカル、ネットワークストレージ、各種クラウドに対応すると説明している。"
+    },
+    {
       "name": "Subtitle Edit",
       "genre": "other",
       "url": "https://github.com/SubtitleEdit/subtitleedit",
@@ -54533,6 +54564,37 @@
       "fetched_at": "2026-11-20T03:09:45.829480+00:00",
       "path": "entries/other/vinzent03-obsidian-git.md",
       "summary": "Obsidian内でGitの自動コミット・pull・push、起動時の自動pull、変更のステージングとコミット、履歴・差分の確認、競合解決ができる。デスクトップではエディター上の変更箇所表示とsubmodule管理にも対応する。"
+    },
+    {
+      "name": "Kavita",
+      "genre": "other",
+      "url": "https://github.com/Kareadita/Kavita",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はMOBI対応、書庫の自動スキャン・シリーズ認識、表紙やメタデータの自動取得、読書進捗の記録を述べているが、添付READMEでは確認できない。投稿者の説明として扱い、ここでは独立確認済みの機能として扱わない。",
+      "repo": "Kareadita/Kavita",
+      "stars": 12274,
+      "forks": 717,
+      "open_issues": 159,
+      "size_kb": 346224,
+      "language": "C#",
+      "created": "2020-12-12",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 21,
+      "commits_90d": 81,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121189328126943437"
+      ],
+      "fetched_at": "2026-12-10T19:16:54.792814+00:00",
+      "path": "entries/other/kareadita-kavita.md",
+      "summary": "公式READMEによると、Kavitaは漫画・ウェブトゥーン・コミック（CBR、CBZ、ZIP、RAR、RAR5、7zip、画像ファイル）と書籍（EPUB、PDF）を配信する読書サーバー。スマートフォン、タブレット、デスクトップに対応するレスポンシブな読書画面や複数のネイティブアプリ、検索・フィルターを含むメタデータ機"
     },
     {
       "name": "Presenton",
