@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2820 件 — リポジトリ 2070, リンク集 152, 記事 528, モデル 55, プロンプト 15 / ⚑ 要確認 2411 件
+収録 2822 件 — リポジトリ 2072, リンク集 152, 記事 528, モデル 55, プロンプト 15 / ⚑ 要確認 2413 件
 
-## リポジトリ（2070）
+## リポジトリ（2072）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（616）
+### その他（617）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -438,6 +438,7 @@
 | [Visual Pinball](entries/other/vpinball-vpinball.md) ⚑ | 1,077 | 189 | 毎日 | 100+ | 2026-11-18 | 2026-11-19 | 2026-12-10 | unknown |
 | [MiniCPM-OCR](entries/other/openbmb-minicpm-ocr.md) ⚑ | 1,071 | 84 | 毎日 | 46 | 2026-11-19 | 2026-11-28 | 2026-12-10 | Apache-2.0 |
 | [JavRanking 浏览器扩展](entries/other/javranking-javranking-extension.md) ⚑ | 1,054 | 70 | 週次 | 4 | 2026-10-27 | 2026-11-16 | 2026-12-10 | MIT |
+| [Sumatra PDF Plus](entries/other/dengxibo-sumatrapdf-plus.md) ⚑ | 1,049 | 51 | 毎日 | 100+ | 2026-12-09 | 2026-12-10 | 2026-12-10 | GPL-3.0 |
 | [歸藏设计 · dsh-guizang-design](entries/other/op7418-dsh-guizang-design.md) ⚑ | 1,024 | 57 | 週次 | 16 | 2026-11-05 | 2026-11-22 | 2026-12-10 | AGPL-3.0 |
 | [Whisper Flow](entries/other/dimastatz-whisper-flow.md) ⚑ | 1,012 | 139 | 週次 | 18 | 2026-11-15 | 2026-11-16 | 2026-12-10 | MIT |
 | [VidStab](entries/other/georgmartius-vid.stab.md) ⚑ | 996 | 126 | 停滞 | 0 | 2026-08-14 | 2026-11-16 | 2026-12-10 | unknown |
@@ -1375,7 +1376,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-10 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-10 | unknown |
 
-### 3D・モーション（168）
+### 3D・モーション（169）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1413,6 +1414,7 @@
 | [gsplat](entries/3d-motion/nerfstudio-project-gsplat.md) ⚑ | 5,945 | 1,023 | 月次 | 0 | 2026-09-19 | 2026-11-23 | 2026-12-10 | Apache-2.0 |
 | [Text-to-Lottie](entries/3d-motion/diffusionstudio-lottie.md) ⚑ | 5,808 | 305 | 停滞 | 0 | 2026-07-25 | 2026-11-23 | 2026-12-10 | MIT |
 | [regl](entries/3d-motion/regl-project-regl.md) ⚑ | 5,609 | 335 | 停滞 | 0 | 2026-10-17 | 2026-11-30 | 2026-12-10 | MIT |
+| [Kaolin](entries/3d-motion/nvidiagameworks-kaolin.md) ⚑ | 5,204 | 628 | 週次 | 6 | 2026-12-09 | 2026-12-10 | 2026-12-10 | Apache-2.0 |
 | [Tweakpane](entries/3d-motion/cocopon-tweakpane.md) ⚑ | 4,763 | 145 | 停滞 | 0 | 2026-03-15 | 2026-11-23 | 2026-12-10 | MIT |
 | [Blender Skills（94 specialist Blender skills）](entries/3d-motion/arjun988-blender-skills.md) ⚑ | 4,738 | 430 | 月次 | 1 | 2026-11-06 | 2026-11-23 | 2026-12-10 | MIT |
 | [Claude Animated Shorts](entries/3d-motion/mromidev-claude-animated-shorts.md) ⚑ | 4,691 | 978 | 月次 | 2 | 2026-11-01 | 2026-11-23 | 2026-12-10 | MIT |
@@ -3332,6 +3334,7 @@
 - [gsplat](entries/3d-motion/nerfstudio-project-gsplat.md) — unverified / READMEの評価欄は最大4倍のGPUメモリ削減、最大15%の所要時間短縮を報告しているが、ここでは独立実測していない。PyTorch、CUDA、Pythonの対応組み合わせは配布先の案内で確認が必要。
 - [Text-to-Lottie](entries/3d-motion/diffusionstudio-lottie.md) — unverified / 導入・生成・プレビューは未実行。出力品質、複雑なシーンや各再生環境での互換性、参照動画からの再現、対応ランタイムの最低バージョン、エージェント側の料金は未検証。
 - [regl](entries/3d-motion/regl-project-regl.md) — unverified / READMEの性能・テスト数・カバレッジ等の説明は配布者の記載であり、この確認では独立検証していない。
+- [Kaolin](entries/3d-motion/nvidiagameworks-kaolin.md) — unverified / 日本語の入出力対応と、利用環境ごとの完全なPyTorch/CUDA互換条件は添付READMEから確認できない。
 - [Tweakpane](entries/3d-motion/cocopon-tweakpane.md) — unverified / 機能と手順は公式の記述とサンプルで確認した。実行検証、制作時間への効果、特定の描画ライブラリとの互換性、最新リリースの公開日時は未確認。
 - [Blender Skills（94 specialist Blender skills）](entries/3d-motion/arjun988-blender-skills.md) — unverified / 効果の定量評価・ベンチマークは無く、README の設計方針と投稿者のデモ動画だけが根拠。README は「Marketplace listing is currently under review by Anthropic」と記載しており、Claude Code プラグインマーケット未登録（GitHub から手動コピー）。30日コミットは1件で開発は低頻度（最終コミット 2026-11-06）。MCP 方式のため投稿が書く `blender -b -P script.py` の完全ヘッドレス実行とは前提が異なり、Blender を起動してアドオンから接続する必要がある。
 - [Claude Animated Shorts](entries/3d-motion/mromidev-claude-animated-shorts.md) — unverified / 今回の紹介はREADMEと一致したが、新たな実行検証ではない。 今回の動作・推論・生成・性能は未検証。
@@ -5170,6 +5173,7 @@
 - [Visual Pinball](entries/other/vpinball-vpinball.md) — unverified / READMEによるとドキュメントはまだ少なく、ビルド手順はmakeディレクトリのREADMEを参照する必要があります。 GitHub APIでライセンスを確認できていません。
 - [MiniCPM-OCR](entries/other/openbmb-minicpm-ocr.md) — unverified / ベンチマーク値や処理効率の向上はREADMEに記載された作者側の主張であり、この確認では独立再現していない。
 - [JavRanking 浏览器扩展](entries/other/javranking-javranking-extension.md) — unverified / Chrome/Edge installation uses a manually loaded unpacked extension and updates are manual. Firefox is only available for temporary development loading; persistent installation requires a Mozilla-signed XPI, which is not yet available.
+- [Sumatra PDF Plus](entries/other/dengxibo-sumatrapdf-plus.md) — unverified / READMEの機能・動作説明は配布者による記述で、独立した動作確認はしていない。OCRにはMicrosoft Visual C++ 2015–2022 Redistributable（x64）が必要とREADMEに記載。
 - [歸藏设计 · dsh-guizang-design](entries/other/op7418-dsh-guizang-design.md) — unverified / READMEでは利用者が入力・出力に使える自然言語の範囲や、日本語での対応を明記していない。
 - [Whisper Flow](entries/other/dimastatz-whisper-flow.md) — unverified / The README reports benchmark results of latency below 500 ms and a word error rate around 7% on an M1 MacBook Air with 16 GB RAM; these are author-reported results, not independent measurements. The attached README ends during the development setup instructions, so later setup details are unavailable.
 - [VidStab](entries/other/georgmartius-vid.stab.md) — unverified / 補正量・画質・処理速度は実測していない。READMEはmasterの仕様を含むため、最新公開リリースv1.1.2や各FFmpeg配布ビルドでの機能差は未確認。公開日の年は取得した表示から確定できなかった。ライセンス欄は親工程のAPI値を保持し、利用条件は対象バージョンのライセンス文書で確認する。 GitHub APIでライセンスを確認できていません。

@@ -1,5 +1,5 @@
 {
-  "count": 2820,
+  "count": 2822,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1095,6 +1095,37 @@
       "fetched_at": "2026-11-30T07:43:21.711331+00:00",
       "path": "entries/3d-motion/regl-project-regl.md",
       "summary": "WebGLの共有状態を減らし、GPUリソースと描画コマンドを使って描画処理を記述するJavaScriptライブラリ。READMEでは、シェーダー、属性、uniform、頂点数を指定した三角形描画例を示している。"
+    },
+    {
+      "name": "Kaolin",
+      "genre": "3d-motion",
+      "url": "https://github.com/NVIDIAGameWorks/kaolin",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語の入出力対応と、利用環境ごとの完全なPyTorch/CUDA互換条件は添付READMEから確認できない。",
+      "repo": "NVIDIAGameWorks/kaolin",
+      "stars": 5204,
+      "forks": 628,
+      "open_issues": 19,
+      "size_kb": 147969,
+      "language": "Python",
+      "created": "2019-11-14",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 6,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/dextune/status/2121114585642287135"
+      ],
+      "fetched_at": "2026-12-10T01:46:42.410156+00:00",
+      "path": "entries/3d-motion/nvidiagameworks-kaolin.md",
+      "summary": "公式READMEでは、KaolinをNVIDIAのPyTorch向け3D深層学習研究ライブラリと説明している。Simplicitsによるメッシュ・スプラット・点群の表現形式に依存しない物理シミュレーション、微分可能レンダリング、3D Gaussian splatのPLY/USD入出力とdensification、gsp"
     },
     {
       "repo": "cocopon/tweakpane",
@@ -61780,6 +61811,37 @@
       "last_release_at": "2026-09-13",
       "path": "entries/other/javranking-javranking-extension.md",
       "summary": "用户主动点击浏览器工具栏图标后，扩展会识别当前页面中的影片番号，并展示可对应的 JavRanking 榜单资料。README 还说明，扩展读取 JavRanking 已发布的静态搜索索引来查找匹配项。"
+    },
+    {
+      "name": "Sumatra PDF Plus",
+      "genre": "other",
+      "url": "https://github.com/dengxibo/sumatrapdf-plus",
+      "repo": "dengxibo/sumatrapdf-plus",
+      "license": "GPL-3.0",
+      "stars": 1049,
+      "language": "C",
+      "created": "2026-06-20",
+      "updated": "2026-12-09",
+      "forks": 51,
+      "open_issues": 42,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 359771,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・動作説明は配布者による記述で、独立した動作確認はしていない。OCRにはMicrosoft Visual C++ 2015–2022 Redistributable（x64）が必要とREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121110810378350991"
+      ],
+      "fetched_at": "2026-12-10T01:43:34.891899+00:00",
+      "path": "entries/other/dengxibo-sumatrapdf-plus.md",
+      "summary": "READMEによると、SumatraPDFを基にしたWindows向け文書リーダー。PDF、EPUB、MOBI、Markdown、Word文書などの閲覧、ローカルOCR、PDFページの回転・裁切・並べ替え・抽出、注釈、辞書検索、読み上げに対応すると説明されている。PPTXはテキスト抽出で読む方式で、元のスライド表示やア"
     },
     {
       "name": "歸藏设计 · dsh-guizang-design",
