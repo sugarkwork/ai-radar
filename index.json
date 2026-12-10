@@ -1,5 +1,5 @@
 {
-  "count": 2844,
+  "count": 2845,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -45722,6 +45722,37 @@
       "amplifiers": [],
       "path": "entries/model-serving/fareedkhan-dev-kimi-k3-in-c.md",
       "summary": "Kimi K3（2.78兆パラメータ）の推論を C99 だけで実装したエンジン。BLAS・推論フレームワーク・GPU を一切使わない。エンジン本体は 176KB。"
+    },
+    {
+      "name": "Edge0",
+      "genre": "model-serving",
+      "url": "https://github.com/Edge0-AI/Edge0",
+      "repo": "Edge0-AI/Edge0",
+      "license": "Apache-2.0",
+      "stars": 11907,
+      "language": "C++",
+      "created": "2026-09-08",
+      "updated": "2026-12-01",
+      "forks": 1871,
+      "open_issues": 14,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 55880,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるピーク約29GB、80 token/s超、256Kコンテキスト、GPQA-Diamond 90.4、アカウント不要・利用制限なしという条件は、提供されたREADMEでは確認できない。README記載の145Bモデルの性能値はRTX 5090 Dでの121.2 tok/sで、測定条件が異なる可能性がある。投稿のEdge0 App配布手順もREADMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121162400586244358"
+      ],
+      "fetched_at": "2026-12-10T11:19:51.343434+00:00",
+      "path": "entries/model-serving/edge0-ai-edge0.md",
+      "summary": "Edge0は、一般向けハードウェアで大規模な疎モデルをローカル実行するためのオープンソース推論フレームワーク。145B・120Bモデルはedge0-infer serveでサーバーとして、edge0-infer chatでチャットとして実行する構成がREADMEに記載されている。READMEは145B Q3_Kについて"
     },
     {
       "name": "Magnitude",
