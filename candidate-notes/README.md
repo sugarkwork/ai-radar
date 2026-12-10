@@ -176,6 +176,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/echo-loop/Echo-Loop>。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121070293611430183)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Chlience/yt-dlp-tauri>。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2121160449488298373)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2121160390788907108)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121118760430174577)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121082216579322175)
@@ -236,6 +240,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121084889701441963)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/SyzygyResearch/Mach-Boom>。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121164367324696924)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121157493917352156)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 元画像を確認できず、画像内の内容は未検証です。
@@ -256,6 +262,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Leviwoyun/status/2121074178245984307>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121074178245984307)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: LeviTurk の投稿](https://x.com/LeviTurk/status/2130935489293336974)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Iamwonderingif の投稿](https://x.com/Iamwonderingif/status/2130388427439026558)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -292,6 +300,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ANAg2bGOD の投稿](https://x.com/ANAg2bGOD/status/2130215209948348827)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121160194847834121)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121125915233337359)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: 27_bishal の投稿](https://x.com/27_bishal/status/2130307405129101329)
