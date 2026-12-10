@@ -19,6 +19,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2130063472771891308)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA>。
+- [X: tonnyzhou の投稿](https://x.com/tonnyzhou/status/2130815582605848646)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121069077179568506)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121068997009707116)
