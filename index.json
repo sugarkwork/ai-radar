@@ -1,5 +1,5 @@
 {
-  "count": 2809,
+  "count": 2820,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14259,6 +14259,42 @@
       "path": "articles/2026-11-12-author-ai-meta-muse-2.md"
     },
     {
+      "name": "AIが操作する、タスク管理できるWebメーラー｜MCPサーバーとClaude Skillsに対応した Kurage AI Mail",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-07-mcp-server-claude-skills-ai-mail-kurage-ai-mail.html",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された機能、導入条件、送信確認の挙動は著者の説明です。独立した実機検証や再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2130815662516056489"
+      ],
+      "fetched_at": "2026-12-10T01:23:01.321237+00:00",
+      "path": "articles/2026-12-07-author-ai-web-mcp-claude-skills-kurage-ai-mail.md"
+    },
+    {
+      "name": "AIだけが仕事する会社｜通販サイトの運営・システム開発・販売管理・マーケティング・財務会計・総務を、チャットでAIに指示するだけにした業務自動化の事例",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-06-ai-dake-ga-shigoto-suru-kaisha.html",
+      "published": "2026-12-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された全業務の自動化や効果は著者の報告であり、独立した実機検証は未確認。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2130815662516056489"
+      ],
+      "fetched_at": "2026-12-10T01:24:34.479851+00:00",
+      "path": "articles/2026-12-06-author-ai-ai.md"
+    },
+    {
       "name": "AIで仕事がなくなると抵抗する前に——AI導入の提案に行くたびに感じる「人間が社会の足をひっぱっている」という話",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-17-ai-shigoto-nakunaru-ningen-ashi-wo-hipparu.html",
@@ -14328,6 +14364,24 @@
       "path": "articles/2026-10-23-opensourcelab9-ai-pydantic-ai.md"
     },
     {
+      "name": "AIへの指示を手順書にする｜Kurage AI Mail の手順書",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-07-ai-tejunsho-mail-kurage-ai-mail.html",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事で説明されている機能・デモの動作は著者による説明で、独立した実用性・再現性の確認はしていない。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2130815662516056489"
+      ],
+      "fetched_at": "2026-12-10T01:22:24.050413+00:00",
+      "path": "articles/2026-12-07-author-ai-kurage-ai-mail.md"
+    },
+    {
       "name": "AIを使ったSEOと動画サイトの収益報告",
       "genre": "article",
       "url": "https://x.com/jarvis11x/status/2113421059089105023",
@@ -14382,6 +14436,24 @@
       ],
       "fetched_at": "2026-11-18T14:24:02.745406+00:00",
       "path": "articles/2026-11-01-author-ai.md"
+    },
+    {
+      "name": "AIコンサルタントとシステムコンサルの違い｜経営コンサルにも開発会社にも届かないところを、経営コンサルAIエンジニアがやる",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-07-ai-consultant-system-consul-chigai.html",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事に記載された手順・運用例・実績について、独立した実用性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2130815662516056489"
+      ],
+      "fetched_at": "2026-12-10T01:23:45.521321+00:00",
+      "path": "articles/2026-12-07-author-ai-ai.md"
     },
     {
       "type": "article",
@@ -14444,6 +14516,24 @@
       ],
       "fetched_at": "2026-11-10T03:33:05Z",
       "path": "articles/2026-10-23-jarvis11x-ai.md"
+    },
+    {
+      "name": "AI駆動メールとは｜メール・タスク管理・AI をひとつに。メールで来た仕事を、手順書どおりに AI が進める Kurage AI Mail",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-08-ai-kudo-mail-kurage-ai-mail.html",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の販売ページ案内や利用条件の記述はあるが、価格など本記事に記載されていない導入条件は不明。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2130815662516056489"
+      ],
+      "fetched_at": "2026-12-10T01:20:15.147514+00:00",
+      "path": "articles/2026-12-08-author-ai-ai-ai-kurage-ai-mail.md"
     },
     {
       "name": "AP Voter Pollで読み解く2026年中間選挙での共和党敗北",
@@ -15286,6 +15376,24 @@
       "path": "articles/2026-03-22-michael-livshits-claude-code.md"
     },
     {
+      "name": "Claude Codeをスマホから音声入力で使う｜メーラー内に「AIに頼む」画面を作った Kurage AI Mail",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-07-claude-code-smartphone-onsei-kurage-ai-mail.html",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の説明および画面例に基づく情報で、独立した実用・再現性確認は行っていない（unverified）。実機での挙動、対応ブラウザ・端末、導入条件の詳細は記事だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2130815662516056489"
+      ],
+      "fetched_at": "2026-12-10T01:21:58.577635+00:00",
+      "path": "articles/2026-12-07-author-claude-code-ai-kurage-ai-mail.md"
+    },
+    {
       "name": "Claude Connectors：Claudeを外部アプリに接続する方法",
       "genre": "article",
       "url": "https://ruben.substack.com/p/claude-connectors",
@@ -15643,6 +15751,24 @@
       ],
       "fetched_at": "2026-11-10T00:42:48Z",
       "path": "articles/2026-11-09-openai-control-room.md"
+    },
+    {
+      "name": "Copilotが使えないと感じたら｜契約しただけでは業務効率化にならない理由と、次に入れるもの（AIシステム基盤とClaude Code）",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-07-copilot-tsukaenai-gyomu-koritsuka-tsugi.html",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の導入順序や業務効率化への効果は著者の提案・説明であり、独立した実証は確認していない。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2130815662516056489"
+      ],
+      "fetched_at": "2026-12-10T01:23:19.406840+00:00",
+      "path": "articles/2026-12-07-author-copilot-ai-claude-code.md"
     },
     {
       "name": "Covert underperformance on safety research tasks",
@@ -20756,6 +20882,24 @@
       "path": "articles/2026-11-04-author-ai-c-claude-code-codex-dots-muse-grok-bot.md"
     },
     {
+      "name": "メール共有システム比較｜DragApp にない「手順書」。AI を会社のやり方どおりに進めさせる Kurage AI Mail",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-08-mail-kyoyu-system-hikaku-dragapp-kurage-ai-mail.html",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Kurage AI Mailの機能・利用例は記事著者の説明であり、独立した動作確認はしていない。DragAppとの比較は記事が参照した公式情報の2026-12-08時点の内容で、現行仕様は変わっている可能性がある。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2130815662516056489"
+      ],
+      "fetched_at": "2026-12-10T01:21:44.733057+00:00",
+      "path": "articles/2026-12-08-author-dragapp-ai-kurage-ai-mail.md"
+    },
+    {
       "name": "モデルの能力とハーネスの適合を考える",
       "genre": "article",
       "url": "https://x.com/bernvadell/status/2109579207743304001",
@@ -21540,6 +21684,24 @@
       "path": "articles/2026-11-01-author-1-150-pr-tla.md"
     },
     {
+      "name": "経営者とAIだけが仕事する会社 エクスブリッジ｜AIでシステム開発の仕事はなくなるのか。4か月で業務システム約40個を作って分かった、これから増える仕事",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-07-keieisha-to-ai-dake-ga-shigoto-suru-kaisha.html",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "4か月・約120時間で約40個を作ったという経験値、導入効果、事業運営上の利点は著者の報告で、独立した実測・検証として確認したものではない。仕事の増減に関する記述は著者の予測・見解。記事は再現可能な実装手順を示していないため、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2130815662516056489"
+      ],
+      "fetched_at": "2026-12-10T01:24:12.681880+00:00",
+      "path": "articles/2026-12-07-author-ai-ai-4-40.md"
+    },
+    {
       "name": "自主制作AIドラマ《最后的巨魔》",
       "genre": "article",
       "url": "https://x.com/JiuYueAIGC/status/2113170993099526390",
@@ -21575,6 +21737,42 @@
       ],
       "fetched_at": "2026-11-27T13:23:54.986009+00:00",
       "path": "articles/2026-10-19-author-knowledge-tracing.md"
+    },
+    {
+      "name": "見積管理システムを2日で作る｜見積から出荷まで「いま誰待ちか」が分かる Kurage Order Desk、AIがメールから記録",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-03-mitsumori-kanri-system-2days-kurage-order-desk.html",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能、日々の利用実績、2日間での構築可能性、MITライセンス等は記事内の作者・提供者の説明として掲載。独立した実機検証や再現性の確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2130815662516056489"
+      ],
+      "fetched_at": "2026-12-10T01:24:59.328126+00:00",
+      "path": "articles/2026-12-03-author-2-kurage-order-desk-ai.md"
+    },
+    {
+      "name": "設備点検アプリをQRコードで｜紙の点検表をスマホの記録に変える Kurage 点検（デモあり）",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-08-setsubi-tenken-app-qr-kurage-tenken.html",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の公開日は2026-12-08。機能・保存先・データ送信等は著者の記述であり、独立確認していない。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2130815662516056489"
+      ],
+      "fetched_at": "2026-12-10T01:20:17.056823+00:00",
+      "path": "articles/2026-12-08-author-qr-kurage.md"
     },
     {
       "name": "販路拡大をメーカー・問屋がAIで進める方法｜初期費用なしでX-Directに出品し、価格表と商品データはAIの業務システムで整える",
