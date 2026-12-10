@@ -1,5 +1,5 @@
 {
-  "count": 2872,
+  "count": 2884,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15001,6 +15001,24 @@
       "path": "articles/2026-05-19-author-android-xr-extensions-for-unity-9e1badbed2.md"
     },
     {
+      "name": "Angelo 2.3 の新機能と Blender 5.3.0 比較ベンチマーク",
+      "genre": "article",
+      "url": "https://angelo.studio/whats-new",
+      "published": "2026-12-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載された性能値は作者が記事および関連ベンチマーク資料で報告したもので、独立検証ではない。記事記載の比較条件はApple M4 Pro、macOS 26.3、Angelo 2.3.0とStock Blender 5.3.0などに限られる。製品の実用性や他環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/juminoz/status/2130657242244661588"
+      ],
+      "fetched_at": "2026-12-10T23:34:47.087121+00:00",
+      "path": "articles/2026-12-06-author-angelo-2.3-blender-5.3.0.md"
+    },
+    {
       "name": "Anthropic’s IPO Is Said to Be Multiple Times Oversubscribed",
       "genre": "article",
       "url": "https://www.bloomberg.com/news/articles/2026-11-11/anthropic-s-mega-ipo-is-said-to-be-multiple-times-oversubscribed",
@@ -15279,6 +15297,24 @@
       ],
       "fetched_at": "2026-11-13T16:11:55.484636+00:00",
       "path": "articles/2026-11-12-author-build-once-run-on-any-agent-a-practical-guide-to-agent-skills.md"
+    },
+    {
+      "name": "Building World Model Agents for Onchain Games",
+      "genre": "article",
+      "url": "https://book.dojoengine.org/blog/building-world-model-agents",
+      "published": "2026-02-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は掲載コードを「foundation, not a finished product」と説明している。コードの実用性・再現性は未確認であり、記事の説明や例示を独立した実測結果として扱わないこと。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2130997238910595211"
+      ],
+      "fetched_at": "2026-12-10T23:36:52.200444+00:00",
+      "path": "articles/2026-02-21-author-building-world-model-agents-for-onchain-games.md"
     },
     {
       "name": "CNCF、OpenShellをSandboxプロジェクトとして迎え、AIエージェントのランタイム管理を紹介",
@@ -24987,6 +25023,37 @@
       "summary": "大規模なコーディング作業を複数段階に分けて計画・実行し、多数のファイルにまたがる変更を扱う。READMEは最大200万トークンのコンテキスト、tree-sitterによるプロジェクトマップ生成、変更をプロジェクトファイルから分離してレビューする累積diffサンドボックス、コマンド実行の制御、自動デバッグ、複数モデル提供"
     },
     {
+      "name": "Rust Anything",
+      "genre": "coding-agent",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "repo": "erkamyaman/rust-anything",
+      "license": "MIT",
+      "language": "Rust",
+      "created": "2026-11-16",
+      "updated": "2026-12-10",
+      "forks": 1361,
+      "open_issues": 8,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 345369,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文は別のRust向けツール群を紹介しており、Rust Anythingの説明とは一致しません。READMEの比較結果・性能値は作者が掲載した報告で、独立検証はしていません。",
+      "stars": 15927,
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/meow2149/status/2130928527495311397"
+      ],
+      "fetched_at": "2026-12-10T23:46:09.526400+00:00",
+      "path": "entries/coding-agent/erkamyaman-rust-anything.md",
+      "summary": "公式READMEによると、元プログラムの実行結果を記録し、Rust移植版を同じケースで照合します。gateは記録済みケースの一致に加え、fmt、clippy、cargo test、unsafeチェックなどを確認します。READMEは、この照合が実行したケースでの一致確認であり、プログラム全体の証明ではないと説明していま"
+    },
+    {
       "repo": "ConardLi/garden-skills",
       "name": "Garden Skills",
       "genre": "coding-agent",
@@ -27682,6 +27749,37 @@
       "summary": "READMEによると、BOSS直聘向けに求職者の求人検索、福利厚生条件による絞り込み、候補求人の整理、AIによる求人票・履歴書関連の支援、応募者と採用者のワークフローを提供する。CLI、JSON、MCP、Python APIから利用できる。"
     },
     {
+      "name": "Beautiful Rust",
+      "genre": "coding-agent",
+      "url": "https://github.com/morganlinton/BeautifulRust",
+      "repo": "morganlinton/BeautifulRust",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある評価結果（スキルあり29/30、なし24/30、およびClaude Codeのチェック通過率85%から94%への向上）は作者側の報告で、独立した再現・検証は確認していない。",
+      "stars": 2271,
+      "forks": 110,
+      "open_issues": 10,
+      "size_kb": 3006,
+      "language": "Python",
+      "created": "2026-10-23",
+      "updated": "2026-11-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 31,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/meow2149/status/2130928527495311397"
+      ],
+      "fetched_at": "2026-12-10T23:43:09.407274+00:00",
+      "path": "entries/coding-agent/morganlinton-beautifulrust.md",
+      "summary": "READMEによると、Rustコードの作成・変更時に使うrust-best-practices、既存コードを優先度付きでレビューするrust-review、C/C++/Python/Go/JavaScriptからRustへの移植を支援するrust-portの3つのAgent Skillsと、CI向けClippy設定を提"
+    },
+    {
       "name": "Antigravity Skill Vault",
       "genre": "coding-agent",
       "url": "https://github.com/rmyndharis/antigravity-skills",
@@ -27840,6 +27938,37 @@
       "summary": "READMEによると、Nezhaは複数プロジェクトのClaude Code／Codexセッション管理、タスク通知、会話内容の閲覧とResume、Git操作、Git Worktree、コード・Markdown編集、Skill管理を一つの画面にまとめるデスクトップIDE。これらはREADMEの説明であり、個別機能の実機動作"
     },
     {
+      "name": "Kache",
+      "genre": "coding-agent",
+      "url": "https://github.com/kunobi-ninja/kache",
+      "repo": "kunobi-ninja/kache",
+      "license": "Apache-2.0",
+      "stars": 1899,
+      "language": "Rust",
+      "created": "2026-02-15",
+      "updated": "2026-12-10",
+      "forks": 102,
+      "open_issues": 63,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 32828,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "キャッシュ対象は適格なコンパイル処理に限られ、再利用には入力・ツールチェーン・ビルド設定の一致が必要。README記載の性能値は特定のベンチマーク条件（Firefox 151、Kache 0.7.0、macOS/APFS）に基づく。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/meow2149/status/2130928527495311397"
+      ],
+      "fetched_at": "2026-12-10T23:45:43.308893+00:00",
+      "path": "entries/coding-agent/kunobi-ninja-kache.md",
+      "summary": "Rust、C/C++、CUDAのコンパイルキャッシュ。worktreeやCI間で一致するコンパイラ出力を復元し、ローカルキャッシュに加えてS3互換ストレージ、Google Cloud Storage、共有ファイルシステム、OCIレジストリで作業を共有できる。READMEによると、対応するビルド処理の自動キャッシュ、同じ"
+    },
+    {
       "name": "deja-vu",
       "genre": "coding-agent",
       "url": "https://github.com/vshulcz/deja-vu",
@@ -27869,6 +27998,37 @@
       "fetched_at": "2026-12-06T00:22:00.642856+00:00",
       "path": "entries/coding-agent/vshulcz-deja-vu.md",
       "summary": "READMEは、ディスク上のcoding agent履歴をローカルで検索し、エージェント間でgoalや判断、作業中の内容を引き継ぐCLIとして説明している。deja restore <file>で記録された編集範囲を復元し、deja blame <file>:<line>で行を書いた、または置き換えたセッションを調べる"
+    },
+    {
+      "name": "Rust Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/actionbook/rust-skills",
+      "repo": "actionbook/rust-skills",
+      "license": "unknown",
+      "stars": 1717,
+      "language": "Shell",
+      "created": "2026-01-17",
+      "updated": "2026-08-23",
+      "forks": 123,
+      "open_issues": 22,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 454,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはClaude Codeのプラグインモードとskills-onlyモードを区別しています。skills-onlyモードではhooksによる自動起動はなく、手動呼び出しが必要です。投稿にある効果は独立検証されていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/meow2149/status/2130928527495311397"
+      ],
+      "fetched_at": "2026-12-10T23:43:16.043582+00:00",
+      "path": "entries/coding-agent/actionbook-rust-skills.md",
+      "summary": "公式READMEはRust開発向けのClaude Codeプラグインとして、Domain → Design → Mechanicsの3層メタ認知フレームワーク、Cargo.tomlの依存関係からの動的なSkills生成、Rustの最新バージョンやcrate情報の取得、FinTech・ML・Cloud-Native・Io"
     },
     {
       "name": "line-art-animation",
@@ -32015,6 +32175,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/teddarific-skills.md",
       "summary": "Claude Code、OpenCode、Codex、Antigravity向けのエージェントスキルを提供します。掲載スキル「anatomy-asset」は、ランディングページや製品サイト向けのアイソメトリックSVGイラストを作るものと説明されています。"
+    },
+    {
+      "name": "React Components for Claude Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/davekrugman/react-components-for-claude-code",
+      "repo": "davekrugman/react-components-for-claude-code",
+      "license": "unknown",
+      "stars": 19,
+      "language": "unknown",
+      "created": "2026-03-06",
+      "updated": "2026-03-06",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 23,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/awe0_io/status/2121200657931862151"
+      ],
+      "fetched_at": "2026-12-10T23:38:27.211717+00:00",
+      "path": "entries/coding-agent/davekrugman-react-components-for-claude-code.md",
+      "summary": "READMEによると、12ライブラリにまたがる590以上のReact UIコンポーネントをキーワード・カテゴリ・ライブラリ別に検索できます。Claude Codeのskillとして、コンポーネントの提案やプロジェクトへの取り込みを支援する構成です。"
     },
     {
       "name": "minorun-blog-skill",
@@ -44533,6 +44724,38 @@
       "summary": "公式READMEによると、公開X投稿の本文（長文を含む）、メディア、閲覧数、返信、スレッド、ユーザーの最近の投稿、メディア付き投稿、プロフィール、フォロワー・フォロー、トレンド、投稿・ユーザー検索、複数URLの一括読み取りに対応する。Agent Skill、MCP server、CLIとして利用する構成が記載されている"
     },
     {
+      "name": "rust-docs-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/snowmead/rust-docs-mcp",
+      "repo": "snowmead/rust-docs-mcp",
+      "license": "MIT",
+      "stars": 164,
+      "language": "Rust",
+      "created": "2025-06-13",
+      "updated": "2026-11-18",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 3962,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "公式READMEが、人間の監督なしにLLMで作成した実験プロジェクトと明記している。 作者は本プロジェクトを「entirely vibe coded」「created as an experiment」と説明している。READMEでNightlyツールチェーンが必要という記述は確認できず、必要なツールチェーンとOS別の実行条件は不明。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/meow2149/status/2130928527495311397"
+      ],
+      "fetched_at": "2026-12-10T23:44:35.623616+00:00",
+      "path": "entries/mcp-server/snowmead-rust-docs-mcp.md",
+      "summary": "公式READMEによると、crates.io・GitHubリポジトリ・ローカルパスのcrateをキャッシュし、ドキュメント検索、項目の署名や詳細・ソース取得、依存関係分析、モジュール構造の表示に使うMCPサーバー。キャッシュ後のオフライン利用もREADMEに記載されている。これらはREADME上の説明であり、独立した動"
+    },
+    {
       "name": "Godot MCP Toolkit",
       "genre": "mcp-server",
       "url": "https://github.com/NPGameDev/godot-mcp-toolkit",
@@ -44655,6 +44878,37 @@
       "fetched_at": "2026-12-01T18:17:08.086441+00:00",
       "path": "entries/mcp-server/stevyhacker-lokalbot.md",
       "summary": "会議の記録、文字起こし、メモなどを検索できます。READMEは、Claude Code・CodexなどのエージェントがCLIまたはstdioのMCPサーバーからライブラリを読み取れると説明しています。エージェントのアクセスは初期状態で無効で、利用者が有効化し、読み取り対象を選びます。"
+    },
+    {
+      "name": "rust-analyzer-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/zeenix/rust-analyzer-mcp",
+      "repo": "zeenix/rust-analyzer-mcp",
+      "license": "MIT",
+      "stars": 116,
+      "language": "Rust",
+      "created": "2025-08-24",
+      "updated": "2026-10-30",
+      "forks": 23,
+      "open_issues": 20,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 369,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/meow2149/status/2130928527495311397"
+      ],
+      "fetched_at": "2026-12-10T23:44:10.802339+00:00",
+      "path": "entries/mcp-server/zeenix-rust-analyzer-mcp.md",
+      "summary": "公式READMEでは、rust-analyzerと連携するMCPサーバーとして、シンボル一覧、定義・参照検索、ホバー情報、補完、フォーマット、コードアクション、ファイルまたはワークスペースの診断、リネーム、ワークスペース切り替えを提供すると説明されています。診断では新たに cargo check を実行すると記載されて"
     },
     {
       "name": "log",
@@ -44811,6 +45065,37 @@
       "last_release_at": "2026-11-21",
       "path": "entries/mcp-server/shefq-blendrelay-mcp.md",
       "summary": "Blenderの開いているシーンをAIエージェントから確認・更新する。シーンやオブジェクトの生成、選択オブジェクトやEdit Modeで選択したメッシュ要素の編集、参照画像・ビューポートのスケッチ・対象領域の指定、マテリアルやライティング、カメラ、モディファイア、Geometry Nodes、アニメーション、レンダーの"
+    },
+    {
+      "name": "cratesio-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/joshrotenberg/cratesio-mcp",
+      "repo": "joshrotenberg/cratesio-mcp",
+      "license": "Apache-2.0",
+      "stars": 27,
+      "language": "Rust",
+      "created": "2026-02-22",
+      "updated": "2026-12-04",
+      "forks": 5,
+      "open_issues": 2,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 33,
+      "size_kb": 1102,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある公開ホストの稼働状況や、各ツールの実用性・監査結果の網羅性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/meow2149/status/2130928527495311397"
+      ],
+      "fetched_at": "2026-12-10T23:45:16.160449+00:00",
+      "path": "entries/mcp-server/joshrotenberg-cratesio-mcp.md",
+      "summary": "crates.io向けのMCPサーバー。READMEはcrate検索、crate・バージョン情報、README・docs参照、Featureと依存関係の確認、逆依存、OSV.devデータベースを使った依存監査、ダウンロード統計など29ツールを掲載している。また、約46エンドポイントを扱う依存の軽いcrates.io A"
     },
     {
       "name": "PixelDraw",
@@ -52389,6 +52674,37 @@
       "fetched_at": "2026-11-22T14:20:03.673062+00:00",
       "path": "entries/other/capsoftware-cap.md",
       "summary": "画面・カメラ・マイクを録画し、編集、共有、エクスポートできる。Instant Modeは録画中にアップロードして停止後に共有リンクを作成し、Studio Modeはローカル録画後に編集する。字幕・文字起こし、タイトル・要約・チャプター生成、コメントや視聴分析、チームワークスペースにも対応するとREADMEに記載。"
+    },
+    {
+      "name": "Ghost Downloader 3",
+      "genre": "other",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるクリップボード監視・ダウンロードキューは、確認したREADMEでは記載を確認できなかった。READMEの記載がないことは非対応を意味しない。高速化やアンチボット検知に関する説明はプロジェクト側の主張で、独立検証は未確認。",
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "stars": 25349,
+      "forks": 1668,
+      "open_issues": 116,
+      "size_kb": 115076,
+      "language": "Python",
+      "created": "2023-08-16",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121205434098778151"
+      ],
+      "fetched_at": "2026-12-10T23:42:03.777492+00:00",
+      "path": "entries/other/xiaoyouchr-ghost-downloader-3.md",
+      "summary": "公式READMEはHTTP、Magnet/BT、FTP、M3U8、MPEG-DASH、eD2k、YouTube、Bilibili、GitHub、HuggingFaceからのダウンロード機能を列挙し、ダウンロード中のURL・ヘッダー・プロキシ変更と進捗保持を説明している。READMEでは「aria2」互換RPC APIに"
     },
     {
       "name": "SpiderFoot",
@@ -64618,6 +64934,37 @@
       "last_release_at": "2026-10-06",
       "path": "entries/other/goodseafly-how-to-make-work-pay.md",
       "summary": "READMEによると、職場の採用、契約、賃金、休暇、社会保険、労災、退職、解雇などについて、576件の提案を検索・閲覧できます。オンライン検索ページにはキーワード、章、証拠レベル、コストによる絞り込みがあり、オフライン版も案内されています。"
+    },
+    {
+      "name": "Dojo",
+      "genre": "other",
+      "url": "https://github.com/dojoengine/dojo",
+      "repo": "dojoengine/dojo",
+      "license": "Apache-2.0",
+      "stars": 481,
+      "language": "Rust",
+      "created": "2023-01-11",
+      "updated": "2026-12-08",
+      "forks": 201,
+      "open_issues": 19,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 394105,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるAI Agentの採集・製造・店舗運営、ToriiやControllerを組み合わせた構成、および世界モデルによるシミュレーションは、添付READMEでは確認できないため、READMEに基づく説明としては扱わない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2130997238910595211"
+      ],
+      "fetched_at": "2026-12-10T23:36:48.773310+00:00",
+      "path": "entries/other/dojoengine-dojo.md",
+      "summary": "公式READMEは、Dojoを証明可能なゲーム、Autonomous Worlds、その他のアプリケーションを構築するためのフレームワークと説明している。ブロックチェーンにデプロイして検証する証明可能なアプリケーションの開発を支援し、構築・移行・デプロイ・証明・決済のツールチェーンを提供するとしている。"
     },
     {
       "name": "Introduction to Statistical Learning with Python — Study Journey",
