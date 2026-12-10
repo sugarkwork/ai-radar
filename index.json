@@ -1,5 +1,5 @@
 {
-  "count": 2834,
+  "count": 2837,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19965,6 +19965,24 @@
       "path": "articles/2026-11-04-author-using-chatgpt-at-work-your-boss-may-trust-you-less-new-study-finds.md"
     },
     {
+      "name": "Using voltage glitching to unleash the A100 in my mining card",
+      "genre": "article",
+      "url": "https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順、必要な改造、成功率・所要時間、機能解放と性能の記述は著者の記事に基づく。独立した実機検証は未確認で、実用性・再現性は未確認。NVJPG、NVDEC、MIGの解放は著者自身も未テストと記載。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/neuronxwhite/status/2121148213948453294"
+      ],
+      "fetched_at": "2026-12-10T08:36:51.008855+00:00",
+      "path": "articles/2026-11-10-author-using-voltage-glitching-to-unleash-the-a100-in-my-mining-card.md"
+    },
+    {
       "name": "VFX DESK: ReelNode Recast — 演者差し替え・合成とカメラのBlender再構成",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/reelnode-recast",
@@ -22003,6 +22021,24 @@
       ],
       "fetched_at": "2026-12-04T10:25:18.299326+00:00",
       "path": "articles/2026-08-10-author-831fe7ae.md"
+    },
+    {
+      "name": "黄仁勋掌舵 33 年突然卸任：一个做 3D 游戏显卡的人，给「一人开发时代」留下了什么？",
+      "genre": "article",
+      "url": "https://x.com/i/article/2121073975614988289",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本文中の歴史説明、開発環境や作業時間の例、NVIDIAの今後の算力価格に関する見通しは著者の記述・予測。独立した事実確認や実用性・再現性の検証は行っていない。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/FiniYang/status/2121146197062951311"
+      ],
+      "fetched_at": "2026-12-10T08:35:17.265623+00:00",
+      "path": "articles/2026-11-13-author-33-3d.md"
     },
     {
       "name": "세무사 수석 ‘AI 부정’ 자백…인력공단, 국가자격시험 전수조사 [종합]",
@@ -46209,6 +46245,37 @@
       "last_release_at": "2026-11-03",
       "path": "entries/model-serving/dsx-ai-factory-nvke.md",
       "summary": "NVKE管理プレーンを自前のNVIDIA GPU基盤に導入し、NICo経由で顧客向けの独立したKubernetesワークロードクラスターを作成・運用できます。ノードプールの作成・スケール・削除、Kubernetesのアップグレード、ノードの置換を扱います。ノードはTPMを使ってSPIFFE/SPIREでアテステーション"
+    },
+    {
+      "name": "smolmaxxing",
+      "genre": "model-serving",
+      "url": "https://github.com/hyperionaidev/smolmaxxing",
+      "repo": "hyperionaidev/smolmaxxing",
+      "license": "MIT",
+      "stars": 1236,
+      "language": "C",
+      "created": "2026-11-04",
+      "updated": "2026-12-06",
+      "forks": 90,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 10262,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載ベンチマークの一部は投稿者やコントリビューターの報告で、各端末での再現条件や独立検証は未確認。READMEの提示範囲ではTVボックスガイドの具体的なコマンド、必要なモデルファイルの入手先・サイズ、iPad手順の詳細は確認できない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121147301460951368"
+      ],
+      "fetched_at": "2026-12-10T08:36:12.529358+00:00",
+      "path": "entries/model-serving/hyperionaidev-smolmaxxing.md",
+      "summary": "公式READMEによると、smolmaxxingはllama.cppのパッチ版で、チップ向けカーネル、メモリ使用量の調整、重みのストレージ読み込みを組み合わせ、小容量RAMの端末で大きな言語モデルを動かす構成を扱う。Mixture-of-Expertsでは一部のexpertをRAMに置き、他を必要に応じてフラッシュから"
     },
     {
       "name": "InferSSD",
