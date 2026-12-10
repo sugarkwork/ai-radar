@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2858 件 — リポジトリ 2100, リンク集 153, 記事 535, モデル 55, プロンプト 15 / ⚑ 要確認 2448 件
+収録 2862 件 — リポジトリ 2103, リンク集 153, 記事 536, モデル 55, プロンプト 15 / ⚑ 要確認 2451 件
 
-## リポジトリ（2100）
+## リポジトリ（2103）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（623）
+### その他（626）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -31,6 +31,7 @@
 | [OpenCV](entries/other/opencv-opencv.md) ⚑ | 91,687 | 57,111 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-10 | Apache-2.0 |
 | [Mermaid](entries/other/mermaid-js-mermaid.md) ⚑ | 91,193 | 9,519 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-10 | MIT |
 | [Syncthing](entries/other/syncthing-syncthing.md) ⚑ | 90,615 | 5,616 | 週次 | 8 | 2026-11-20 | 2026-11-20 | 2026-12-10 | MPL-2.0 |
+| [MinerU](entries/other/opendatalab-mineru.md) ⚑ | 85,029 | 6,999 | 毎日 | 100+ | 2026-12-10 | 2026-12-10 | 2026-12-10 | unknown |
 | [career-ops](entries/other/career-ops-hq-career-ops.md) | 83,084 | 15,257 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-10 | MIT |
 | [PPT Master](entries/other/hugohe3-ppt-master.md) ⚑ | 81,601 | 6,344 | 毎日 | 86 | 2026-12-01 | 2026-12-01 | 2026-12-10 | MIT |
 | [AI Engineering from Scratch](entries/other/rohitg00-ai-engineering-from-scratch.md) ⚑ | 80,082 | 14,313 | 毎日 | 95 | 2026-11-18 | 2026-11-25 | 2026-12-10 | MIT |
@@ -66,6 +67,7 @@
 | [DuckDB](entries/other/duckdb-duckdb.md) | 43,113 | 4,212 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-10 | MIT |
 | [daisyUI 5](entries/other/saadeghi-daisyui.md) ⚑ | 42,964 | 1,727 | 週次 | 16 | 2026-11-20 | 2026-11-24 | 2026-12-10 | MIT |
 | [Postiz](entries/other/gitroomhq-postiz-app.md) ⚑ | 41,750 | 7,973 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-10 | AGPL-3.0 |
+| [Marker](entries/other/datalab-to-marker.md) ⚑ | 41,230 | 2,996 | 毎日 | 47 | 2026-12-08 | 2026-12-10 | 2026-12-10 | Apache-2.0 |
 | [Vuetify](entries/other/vuetifyjs-vuetify.md) ⚑ | 41,043 | 7,100 | 毎日 | 100+ | 2026-11-18 | 2026-11-18 | 2026-12-10 | unknown |
 | [croc](entries/other/schollz-croc.md) ⚑ | 40,930 | 1,655 | 毎日 | 74 | 2026-11-13 | 2026-11-14 | 2026-12-10 | MIT |
 | [Maigret](entries/other/soxoj-maigret.md) ⚑ | 40,599 | 3,269 | 毎日 | 58 | 2026-11-13 | 2026-11-13 | 2026-12-10 | MIT |
@@ -78,6 +80,7 @@
 | [MediaPipe](entries/other/google-ai-edge-mediapipe.md) ⚑ | 37,785 | 6,243 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-10 | Apache-2.0 |
 | [Recordly](entries/other/webadderallorg-recordly.md) ⚑ | 37,435 | 3,103 | 毎日 | 100+ | 2026-11-24 | 2026-11-25 | 2026-12-10 | AGPL-3.0 |
 | [TimesFM](entries/other/google-research-timesfm.md) ⚑ | 35,716 | 3,513 | 毎日 | 50 | 2026-11-13 | 2026-11-27 | 2026-12-10 | Apache-2.0 |
+| [OCRmyPDF](entries/other/ocrmypdf-ocrmypdf.md) | 35,539 | 2,491 | 毎日 | 55 | 2026-12-06 | 2026-12-10 | 2026-12-10 | MPL-2.0 |
 | [Czkawka / Krokiet](entries/other/qarmin-czkawka.md) ⚑ | 35,149 | 1,261 | 週次 | 19 | 2026-11-10 | 2026-11-14 | 2026-12-10 | unknown |
 | [OfficeCLI](entries/other/iofficeai-officecli.md) | 33,352 | 2,276 | 毎日 | 89 | 2026-11-16 | 2026-11-16 | 2026-12-10 | Apache-2.0 |
 | [NumPy](entries/other/numpy-numpy.md) ⚑ | 33,343 | 13,099 | 毎日 | 100+ | 2026-11-12 | 2026-11-12 | 2026-12-10 | unknown |
@@ -2752,7 +2755,7 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（535）
+## 記事（536）
 
 ### 記事（450）
 
@@ -3207,7 +3210,7 @@
 - **[黄仁勋掌舵 33 年突然卸任：一个做 3D 游戏显卡的人，给「一人开发时代」留下了什么？](articles/2026-11-13-author-33-3d.md)** ⚑
 - **[세무사 수석 ‘AI 부정’ 자백…인력공단, 국가자격시험 전수조사 [종합]](articles/2026-11-15-author-ai.md)** ⚑
 
-### 動画生成パイプライン（22）
+### 動画生成パイプライン（23）
 
 - **[AIアニメ動画を「作って終わり」にしない。0→1で作品を作り、最初の売上につなげる完全ロードマップ](articles/2026-10-23-8fa0ce29-ai-0-1-ac6dbbe07b.md)** ⚑  paid / おかぴ
 - **[AIインフルエンサー量産術：Higgsfield AI Influencer＋Genjutsuで作る架空キャラ](articles/2026-10-11-y0urdumble-ai-higgsfield-ai-influencer-genjutsu.md)** ⚑  @Y0urDumble
@@ -3225,6 +3228,7 @@
 - **[MiniMax H3系のボイスLoRA／キャプション運用メモ](articles/2026-11-07-ai_1610-h3-voice-lora-memo.md)** ⚑  @ai_1610
 - **[Muse Videoで参照画像から予告編を作る事例](articles/2026-10-22-jarvis11x-muse-video.md)** ⚑  @jarvis11x
 - **[Museに外部の無料GPU（Modal／Kaggle／Colab）を割り当てる手順](articles/2026-11-07-taki_auto-muse-free-gpu.md)** ⚑  @taki_auto
+- **[Settling an argument about MiniMax H3 quants with a number](articles/2026-09-17-author-settling-an-argument-about-minimax-h3-quants-with-a-number.md)** ⚑
 - **[larryvrh Turbo v4 EMAの比較結果（正規配布ID未確認）](articles/2026-11-09-topic-larryvrh-h3-turbo-v4-ema.md)** ⚑  @mapte_fireball
 - **[《神瞰众生》先導編](articles/2026-10-22-jarvis11x-0be72166.md)** ⚑  @jarvis11x
 - **[実写→1980s OVA調スタイルLoRAの学習レシピ（MiniMax H3 / AI Toolkit）](articles/2026-11-07-julienaiart-1980s-ova-lora.md)** ⚑  @JulienAIArt
@@ -4864,6 +4868,7 @@
 - [OpenCV](entries/other/opencv-opencv.md) — unverified / The README does not specify supported input/output languages, dependencies, or runtime requirements. The X post and shortened URL target were not verified.
 - [Mermaid](entries/other/mermaid-js-mermaid.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Syncthing](entries/other/syncthing-syncthing.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [MinerU](entries/other/opendatalab-mineru.md) — unverified / 投稿には複雑なPDFやスキャン資料の処理に関する説明がありますが、添付されたREADMEの範囲では、その効果を独立に確認できません。READMEに記載された機能・手順も実環境での動作は未確認です。 GitHub APIでライセンスを確認できていません。
 - [PPT Master](entries/other/hugohe3-ppt-master.md) — unverified / 一次資料で未確認: 依存関係。
 - [AI Engineering from Scratch](entries/other/rohitg00-ai-engineering-from-scratch.md) — unverified / 学習内容としてREADMEに挙げられた範囲とレッスン数は配布者の説明で、各教材の内容や記載された学習効果は独立確認していない。
 - [OBS Studio](entries/other/obsproject-obs-studio.md) — unverified / 最新リリースの年とタイムゾーンを含む公開日時は未確認。収録品質・負荷、エージェント経由の接続と録画、発見投稿で言及されたOpus 5.5との連携は未検証。90日コミット数は100件以上を表す。
@@ -4896,6 +4901,7 @@
 - [Puter](entries/other/heyputer-puter.md) — unverified / README記載の機能と手順を掲載。実環境での起動・動作および再現性は未確認（unverified）。
 - [daisyUI 5](entries/other/saadeghi-daisyui.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Postiz](entries/other/gitroomhq-postiz-app.md) — unverified / README記載のAGPL-3.0以外の利用条件や、セルフホストに必要な具体的な設定・環境条件は確認していない。
+- [Marker](entries/other/datalab-to-marker.md) — unverified / READMEに記載されたベンチマーク値・比較結果は独立に検証していない。
 - [Vuetify](entries/other/vuetifyjs-vuetify.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [croc](entries/other/schollz-croc.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Maigret](entries/other/soxoj-maigret.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -5777,6 +5783,7 @@
 - [RelayVSR（ComfyUI 向け 2x/4x 動画アップスケーラ）](models/video-gen/comfy-org-relayvsr.md) — unverified / 速度・画質の比較数値は投稿者（RTX 5090）の計測で、モデルカードに計測条件の記載がない。第三者追試は未確認。
 - [Runway](links/video-gen/https-runway.com.md) — unverified / 旧モデルの試用説明を現行の無料条件に読み替えない。現行価格と実際の動画品質は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [SadTalker商用サイト（OSS本体とは別）](links/video-gen/https-sadtalker.ai.md) — unverified / OSSのライセンスや無料性をこのサイトへ移して説明できない。運営関係、料金、音声・画像の送信先と利用条件は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [Settling an argument about MiniMax H3 quants with a number](articles/2026-09-17-author-settling-an-argument-about-minimax-h3-quants-with-a-number.md) — unverified / 記事のベンチマークと結論は著者の報告で、第三者による再現は未確認。記事の手順は掲載するが、別環境での実用性・再現性は未確認。
 - [TaoLiveAIGC/TaoMate-HD-preview](models/video-gen/taoliveaigc-taomate-hd-preview.md) — unverified / MiniMax H3 Community Licenseの地域・商用条件を継承。previewのみで最終モデル・学習データは未公開、品質・速度は未再現。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [UntMods/FaceSwap_MiniMaxH3_REF2VA](models/video-gen/untmods-faceswap_minimaxh3_ref2va.md) — unverified / HFカードのApache表記は基底H3の独自条件まで解除しない。顔が大きくなる等の作例上の欠点、肖像権・同意・誤認防止に注意。品質は未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [VideoRebirthAI/hyperflow-h3-flash](models/video-gen/videorebirthai-hyperflow-h3-flash.md) — unverified / 公式の24/32GB GPU実測に対し16GBは未計測。重みはMiniMax H3 Community Licenseで地域・売上規模・表示・出力学習利用に条件。コードのApacheとは別。 当方でインストール・推論・生成・ベンチ再現はしていない。

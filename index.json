@@ -1,5 +1,5 @@
 {
-  "count": 2858,
+  "count": 2862,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -49887,6 +49887,37 @@
       "summary": "2台以上のコンピューター間でファイルを継続的に同期するソフトウェアです。"
     },
     {
+      "name": "MinerU",
+      "genre": "other",
+      "url": "https://github.com/opendatalab/MinerU",
+      "repo": "opendatalab/MinerU",
+      "license": "unknown",
+      "stars": 85029,
+      "language": "Python",
+      "created": "2024-02-29",
+      "updated": "2026-12-10",
+      "forks": 6999,
+      "open_issues": 13,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 202041,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿には複雑なPDFやスキャン資料の処理に関する説明がありますが、添付されたREADMEの範囲では、その効果を独立に確認できません。READMEに記載された機能・手順も実環境での動作は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/naka_1717/status/2121175122924986374"
+      ],
+      "fetched_at": "2026-12-10T15:22:24.583388+00:00",
+      "path": "entries/other/opendatalab-mineru.md",
+      "summary": "公式READMEでは、PDFのほか、スキャン・撮影画像、Word、PowerPoint、Excelなどを解析対象として挙げています。CLIでPDFをMarkdownに出力する例として mineru-kit parse document.pdf -o document.md --tier standard が掲載されてい"
+    },
+    {
       "repo": "career-ops-hq/career-ops",
       "name": "career-ops",
       "genre": "other",
@@ -50993,6 +51024,37 @@
       "summary": "ソーシャルメディア投稿の予約、自動化、分析を行う。チームでの共同作業やコメント、投稿の交換・購入にも対応するとREADMEに記載。N8N、Make.com、Zapierなどを使ったAPI経由の自動化を想定している。"
     },
     {
+      "name": "Marker",
+      "genre": "other",
+      "url": "https://github.com/datalab-to/marker",
+      "repo": "datalab-to/marker",
+      "license": "Apache-2.0",
+      "stars": 41230,
+      "language": "Python",
+      "created": "2023-10-30",
+      "updated": "2026-12-08",
+      "forks": 2996,
+      "open_issues": 103,
+      "commits_30d": 47,
+      "commit_cadence": "daily",
+      "commits_90d": 60,
+      "size_kb": 24130,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載されたベンチマーク値・比較結果は独立に検証していない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/naka_1717/status/2121175122924986374"
+      ],
+      "fetched_at": "2026-12-10T15:23:06.285721+00:00",
+      "path": "entries/other/datalab-to-marker.md",
+      "summary": "公式READMEによると、PDF、画像、PPTX、DOCX、XLSX、HTML、EPUBをMarkdown、JSON、chunks、HTMLに変換する。表、フォーム、数式、リンク、参照、コードブロックを整形し、画像の抽出・保存やヘッダー／フッターなどの除去にも対応すると説明されている。GPU、CPU、MPSで動作し、L"
+    },
+    {
       "name": "Vuetify",
       "genre": "other",
       "url": "https://github.com/vuetifyjs/vuetify",
@@ -51361,6 +51423,35 @@
       "fetched_at": "2026-11-27T05:33:20.394207+00:00",
       "path": "entries/other/google-research-timesfm.md",
       "summary": "時系列データの予測を行う基盤モデル。READMEのTimesFM 3.0利用例では、異なる長さの単変量系列をまとめて予測し、点予測と分位点を取得する方法を示している。READMEは3.0について、多変量予測と過去のみ・過去および未来の共変量への対応も説明している。ベンチマーク順位や性能の記述はREADMEによる報告で、"
+    },
+    {
+      "name": "OCRmyPDF",
+      "genre": "other",
+      "url": "https://github.com/ocrmypdf/OCRmyPDF",
+      "repo": "ocrmypdf/OCRmyPDF",
+      "license": "MPL-2.0",
+      "stars": 35539,
+      "language": "Python",
+      "created": "2013-12-20",
+      "updated": "2026-12-06",
+      "forks": 2491,
+      "open_issues": 83,
+      "commits_30d": 55,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 72701,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/naka_1717/status/2121175122924986374"
+      ],
+      "fetched_at": "2026-12-10T15:23:31.199691+00:00",
+      "path": "entries/other/ocrmypdf-ocrmypdf.md",
+      "summary": "スキャンPDFにOCRテキスト層を加え、検索やコピー＆ペーストができるPDFを生成する。画像ファイルを1ページPDFに変換する例もREADMEにある。"
     },
     {
       "name": "Czkawka / Krokiet",
@@ -82891,6 +82982,24 @@
       "signup_required": "unknown",
       "path": "links/video-gen/https-sadtalker.ai.md",
       "summary": "写真等から発話映像を作ると紹介されたsadtalker.aiの商用サイト。"
+    },
+    {
+      "name": "Settling an argument about MiniMax H3 quants with a number",
+      "genre": "video-gen",
+      "url": "https://www.gavmor.com/regular-labs/2026-09-17-h3-quant-conditioning-fidelity.html",
+      "published": "2026-09-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事のベンチマークと結論は著者の報告で、第三者による再現は未確認。記事の手順は掲載するが、別環境での実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/superfang119/status/2121176356373602472"
+      ],
+      "fetched_at": "2026-12-10T15:24:22.571175+00:00",
+      "path": "articles/2026-09-17-author-settling-an-argument-about-minimax-h3-quants-with-a-number.md"
     },
     {
       "type": "model",
