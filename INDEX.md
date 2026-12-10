@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2862 件 — リポジトリ 2103, リンク集 153, 記事 536, モデル 55, プロンプト 15 / ⚑ 要確認 2451 件
+収録 2867 件 — リポジトリ 2108, リンク集 153, 記事 536, モデル 55, プロンプト 15 / ⚑ 要確認 2456 件
 
-## リポジトリ（2103）
+## リポジトリ（2108）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（626）
+### その他（628）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -466,6 +466,7 @@
 | [Awesome Chinese Secondhand Slang（中国二手暗语全书与避坑合规指南）](entries/other/domainsun-awesome-chinese-secondhand-slang.md) ⚑ | 798 | 51 | 週次 | 4 | 2026-10-19 | 2026-11-16 | 2026-12-10 | MIT |
 | [vt-py](entries/other/virustotal-vt-py.md) ⚑ | 798 | 171 | 停滞 | 0 | 2026-11-10 | 2026-11-16 | 2026-12-10 | Apache-2.0 |
 | [拉片笔记（Lapian Notes）](entries/other/bkingfilm-lapian-notes.md) ⚑ | 798 | 74 | 週次 | 7 | 2026-10-26 | 2026-11-16 | 2026-12-10 | MIT |
+| [XBOX CLI](entries/other/xbox-cli.md) ⚑ | 790 | 40 | 週次 | 7 | 2026-12-09 | 2026-12-10 | 2026-12-10 | MIT |
 | [DOOM Retro](entries/other/bradharding-doomretro.md) ⚑ | 785 | 95 | 毎日 | 100+ | 2026-12-06 | 2026-12-06 | 2026-12-10 | GPL-3.0 |
 | [frax](entries/other/stanfordasl-frax.md) ⚑ | 785 | 55 | 毎日 | 100+ | 2026-11-21 | 2026-11-22 | 2026-12-10 | MIT |
 | [PyTube Downloader](entries/other/thisal-d-pytube-downloader.md) ⚑ | 783 | 109 | 週次 | 4 | 2026-12-03 | 2026-12-08 | 2026-12-10 | MIT |
@@ -503,6 +504,7 @@
 | [QuantumOrb](entries/other/quantumorb-quantorb.md) ⚑ | 442 | 130 | 週次 | 7 | 2026-11-05 | 2026-12-02 | 2026-12-10 | unknown |
 | [canvas-record](entries/other/dmnsgn-canvas-record.md) ⚑ | 434 | 25 | 週次 | 4 | 2026-11-13 | 2026-11-19 | 2026-12-10 | MIT |
 | [jev-voice-browser](entries/other/moritzkremb-jev-voice-browser.md) ⚑ | 431 | 71 | 停滞 | 0 | 2026-09-21 | 2026-11-10 | 2026-12-10 | MIT |
+| [Save Garage](entries/other/nothgm-save-garage.md) ⚑ | 430 | 55 | 毎日 | 100+ | 2026-12-09 | 2026-12-10 | 2026-12-10 | GPL-3.0 |
 | [yt-dlp-tauri](entries/other/chlience-yt-dlp-tauri.md) ⚑ | 427 | 28 | 月次 | 1 | 2026-12-07 | 2026-12-09 | 2026-12-10 | GPL-3.0 |
 | [Rewind for X](entries/other/yetone-rewind-for-x.md) ⚑ | 426 | 16 | 週次 | 12 | 2026-11-10 | 2026-11-28 | 2026-12-10 | MIT |
 | [Hishel](entries/other/karpetrosyan-hishel.md) ⚑ | 422 | 57 | 週次 | 14 | 2026-11-10 | 2026-11-17 | 2026-12-10 | BSD-3-Clause |
@@ -639,7 +641,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-10 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-10 | MIT |
 
-### コーディングエージェント（332）
+### コーディングエージェント（334）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -760,10 +762,12 @@
 | [ZSeven-W/openpencil](entries/coding-agent/zseven-w-openpencil.md) ⚑ | 7,337 | 637 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-10 | MIT |
 | [Autoresearch](entries/coding-agent/uditgoenka-autoresearch.md) ⚑ | 6,907 | 493 | 週次 | 4 | 2026-12-01 | 2026-12-06 | 2026-12-10 | MIT |
 | [Hermes Workspace](entries/coding-agent/outsourc-e-hermes-workspace.md) ⚑ | 6,839 | 1,058 | 停滞 | 0 | 2026-11-05 | 2026-11-22 | 2026-12-10 | MIT |
+| [OpenGame](entries/coding-agent/nexu-io-opengame.md) ⚑ | 6,574 | 995 | 毎日 | 100+ | 2026-12-10 | 2026-12-10 | 2026-12-10 | Apache-2.0 |
 | [Google Agents CLI](entries/coding-agent/google-agents-cli.md) ⚑ | 6,482 | 746 | 週次 | 6 | 2026-12-02 | 2026-12-03 | 2026-12-10 | Apache-2.0 |
 | [Phone Harness](entries/coding-agent/phone-harness-phone-harness.md) ⚑ | 6,333 | 670 | 週次 | 16 | 2026-11-28 | 2026-11-28 | 2026-12-10 | MIT |
 | [dsh-purge](entries/coding-agent/mmparko-dsh-purge.md) ⚑ | 6,206 | 5,199 | 月次 | 0 | 2026-10-13 | 2026-11-29 | 2026-12-10 | MIT |
 | [Skill Recorder](entries/coding-agent/microsoft-skill-recorder.md) ⚑ | 5,901 | 665 | 週次 | 12 | 2026-11-23 | 2026-11-23 | 2026-12-10 | MIT |
+| [Game-Anything](entries/coding-agent/hkuds-game-anything.md) ⚑ | 5,666 | 522 | 毎日 | 81 | 2026-12-10 | 2026-12-10 | 2026-12-10 | MIT |
 | [Obsidian Mind](entries/coding-agent/breferrari-obsidian-mind.md) ⚑ | 5,560 | 619 | 月次 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-10 | MIT |
 | [chinese-novelist skill](entries/coding-agent/penglonghuang-chinese-novelist-skill.md) ⚑ | 5,510 | 767 | 週次 | 16 | 2026-11-15 | 2026-11-23 | 2026-12-10 | MIT |
 | [obsidian-second-brain](entries/coding-agent/eugeniughelbur-obsidian-second-brain.md) ⚑ | 5,443 | 661 | 毎日 | 51 | 2026-11-22 | 2026-11-23 | 2026-12-10 | MIT |
@@ -1926,7 +1930,7 @@
 | [ComfyUI-IrodoriTTS](entries/tts-audio/hybskgks28275-comfyui-irodoritts.md) ⚑ | 4 | 1 | 週次 | 10 | 2026-11-23 | 2026-11-30 | 2026-12-10 | MIT |
 | [ComfyUI MultiTrack Audio](entries/tts-audio/supermind-poster-comfyui-multitrackaudio.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-22 | 2026-11-23 | 2026-12-10 | MIT |
 
-### 画像生成・編集（58）
+### 画像生成・編集（59）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1958,6 +1962,7 @@
 | [MiniMax-H3-Image](entries/image-gen/minimax-ai-minimax-h3-image.md) ⚑ | 456 | 27 | 週次 | 5 | 2026-11-11 | 2026-11-23 | 2026-12-10 | unknown |
 | [ComfyUI AICG3D PoseSwap](entries/image-gen/jgrfw-comfyui-pose-swap.md) | 427 | 71 | 週次 | 7 | 2026-11-01 | 2026-11-23 | 2026-12-10 | MIT |
 | [gifenc](entries/image-gen/mattdesl-gifenc.md) ⚑ | 379 | 35 | 停滞 | 0 | 2024-09-19 | 2026-11-23 | 2026-12-10 | MIT |
+| [Game Asset Studio](entries/image-gen/jayspiffy-gameassetstudio.md) ⚑ | 287 | 38 | 週次 | 19 | 2026-12-10 | 2026-12-10 | 2026-12-10 | unknown |
 | [Anima Reference Adapter for ComfyUI](entries/image-gen/arcanima-comfyui-anima-ref-adapter.md) ⚑ | 248 | 14 | 週次 | 19 | 2026-11-11 | 2026-11-23 | 2026-12-10 | Apache-2.0 |
 | [trompe](entries/image-gen/patch-gg-trompe.md) ⚑ | 228 | 21 | 月次 | 3 | 2026-11-13 | 2026-11-25 | 2026-12-10 | Apache-2.0 |
 | [MonoPix](entries/image-gen/handsupmin-mono-pix.md) ⚑ | 163 | 8 | 停滞 | 0 | 2026-10-12 | 2026-11-23 | 2026-12-10 | unknown |
@@ -4191,10 +4196,12 @@
 - [ZSeven-W/openpencil](entries/coding-agent/zseven-w-openpencil.md) — unverified / 「普通模式」という機能名は原チェックで裏付けなし。宣伝動画制作に使ったRenoise MCPは外部有料サービスで本体の無料機能ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Autoresearch](entries/coding-agent/uditgoenka-autoresearch.md) — unverified / READMEに記載された機能・対応範囲の独立検証は未実施。実用性と再現性は未確認。
 - [Hermes Workspace](entries/coding-agent/outsourc-e-hermes-workspace.md) — unverified / 機能や効果の説明はREADMEの記載に基づき、独立した動作確認はしていません。Conductorのダッシュボード連携機能は、利用可能なAPIに依存します。
+- [OpenGame](entries/coding-agent/nexu-io-opengame.md) — unverified / READMEの説明にあるゲーム生成・公開・収益化機能の実用性や再現性は独立検証していない。
 - [Google Agents CLI](entries/coding-agent/google-agents-cli.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Phone Harness](entries/coding-agent/phone-harness-phone-harness.md) — unverified / READMEの取得内容がクラウド予約の説明途中で切れているため、料金・予約条件の詳細は確認できていない。
 - [dsh-purge](entries/coding-agent/mmparko-dsh-purge.md) — unverified / READMEには保守停止中とあり、新しいDeepSeek Harnessのバージョンでは動作が保証されない。README記載の許可されたホスト・オフライン対象・書面で承認された演習の範囲で利用すること。
 - [Skill Recorder](entries/coding-agent/microsoft-skill-recorder.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Game-Anything](entries/coding-agent/hkuds-game-anything.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Obsidian Mind](entries/coding-agent/breferrari-obsidian-mind.md) — unverified / READMEの例は作者による記載。振り分けの精度、検索品質、クライアント間の機能差、音声入力の動作は独立に検証していない。
 - [chinese-novelist skill](entries/coding-agent/penglonghuang-chinese-novelist-skill.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [obsidian-second-brain](entries/coding-agent/eugeniughelbur-obsidian-second-brain.md) — unverified / README に基づく文書確認。最新版リリース、実環境での導入・各 CLI の動作、検索精度、外部サービスの料金は未確認。
@@ -4511,6 +4518,7 @@
 - [ray-sticker-shop](entries/image-gen/imraywang-ray-sticker-shop.md) — unverified / README указывает ориентировочную стоимость около $0.7 для 8 стикеров и 5 дополнительных материалов по официальным тарифам OpenAI; фактическая стоимость зависит от повторной генерации. Прохождение модерации и доход не гарантируются.
 - [MiniMax-H3-Image](entries/image-gen/minimax-ai-minimax-h3-image.md) — unverified / READMEはライセンスを示すバッジとLICENSEへのリンクを掲載していますが、ライセンス名や利用条件は確認できません。 GitHub APIでライセンスを確認できていません。
 - [gifenc](entries/image-gen/mattdesl-gifenc.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Game Asset Studio](entries/image-gen/jayspiffy-gameassetstudio.md) — unverified / 機能・互換性・必要リソース・ライセンスに関する記載はREADME上の説明であり、実用性や再現性は独立確認していない。READMEの「MIT license」と測定値のlicense=unknownは一致しないため、ライセンス条件は要確認。 GitHub APIでライセンスを確認できていません。
 - [Anima Reference Adapter for ComfyUI](entries/image-gen/arcanima-comfyui-anima-ref-adapter.md) — unverified / アダプターの重みはCircleStone Non-Commercialライセンス。READMEではコードのライセンスをApache-2.0としている。
 - [trompe](entries/image-gen/patch-gg-trompe.md) — unverified / 費用・所要時間はREADME記載の目安で、独立した実測ではない。
 - [MonoPix](entries/image-gen/handsupmin-mono-pix.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -5267,6 +5275,7 @@
 - [Awesome Chinese Secondhand Slang（中国二手暗语全书与避坑合规指南）](entries/other/domainsun-awesome-chinese-secondhand-slang.md) — malicious, low-quality, unverified / READMEは、平台の敏感語検出を避けるための代替語・暗語や、文案の排雷・転译を売り手向け用途として記載している。これは規制・モデレーション回避を助けうる。収録件数と分類数にもREADME内の不一致がある。 README内で収録規模が一致しない（本文は4,569+変異形・114分類、バッジは5,082,569+変異形・149分類）。記載された語句の意味や存活状態、平台ルールへの適合性は独立確認されていない。
 - [vt-py](entries/other/virustotal-vt-py.md) — unverified / READMEには依存パッケージと実行条件の記載がないため未確認。
 - [拉片笔记（Lapian Notes）](entries/other/bkingfilm-lapian-notes.md) — unverified / AI分析の品質は利用するAIに依存し、READMEは無料AIが大量の画像を処理できず分析を省略する場合があると説明している。
+- [XBOX CLI](entries/other/xbox-cli.md) — unverified / 技術プレビューのため、コマンドと出力はリリース間で変わる可能性がある。README記載の手順・機能は独立実測していない。
 - [DOOM Retro](entries/other/bradharding-doomretro.md) — unverified / 一次資料で未確認: 依存関係。
 - [frax](entries/other/stanfordasl-frax.md) — unverified / README記載の性能値は作者の説明であり、独立実測ではありません。CPUでの計算時間は約25〜100 kHzなどとされていますが、処理内容やバッチサイズなどに依存します。
 - [PyTube Downloader](entries/other/thisal-d-pytube-downloader.md) — unverified / README記載の機能・導入手順は独立検証していない。画質、同時ダウンロードなどの実用性・再現性は未確認。READMEは利用者向けUIの対応言語として英語、中国語、シンハラ語、タミル語、ロシア語を列挙しており、日本語対応は記載されていない（非対応かどうかは不明）。
@@ -5303,6 +5312,7 @@
 - [QuantumOrb](entries/other/quantumorb-quantorb.md) — unverified / GitHub APIの確認値ではライセンスはunknownです。READMEの機能説明は配布者の記述であり、実機での動作や効果は独立検証していません。 GitHub APIでライセンスを確認できていません。
 - [canvas-record](entries/other/dmnsgn-canvas-record.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [jev-voice-browser](entries/other/moritzkremb-jev-voice-browser.md) — unverified / 性能と費用はREADMEに記載された作者環境での報告で、独立再現、現行のAPI料金・利用条件、確認機構の実効性は未検証。GitHubの公開リリース一覧にはリリースが表示されていない。
+- [Save Garage](entries/other/nothgm-save-garage.md) — unverified / Xboxへの書き戻しはREADMEでexperimentalとされ、作者側ではなくプレイヤーによる動作報告として記載されている。新機能の一部はPS5未テスト。README添付文面は途中で切れており、依存関係や詳細な実行条件は確認できない。
 - [yt-dlp-tauri](entries/other/chlience-yt-dlp-tauri.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は複数OS対応と述べるが、公式READMEは「A minimal Windows desktop downloader」とし、現行の対応ツール対象をwin-x64と記載している。 投稿では複数OS対応と最高画質での既定ダウンロードを述べているが、READMEでは現行の対象OSはWindows x64とされ、既定の画質設定は確認できない。
 - [Rewind for X](entries/other/yetone-rewind-for-x.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Hishel](entries/other/karpetrosyan-hishel.md) — unverified / 一次資料で未確認: 有効性・実行条件。
