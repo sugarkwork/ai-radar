@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2837 件 — リポジトリ 2085, リンク集 152, 記事 530, モデル 55, プロンプト 15 / ⚑ 要確認 2428 件
+収録 2841 件 — リポジトリ 2089, リンク集 152, 記事 530, モデル 55, プロンプト 15 / ⚑ 要確認 2432 件
 
-## リポジトリ（2085）
+## リポジトリ（2089）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -633,7 +633,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-10 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-10 | MIT |
 
-### コーディングエージェント（330）
+### コーディングエージェント（331）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -835,6 +835,7 @@
 | [Open Artifact](entries/coding-agent/jimliu-open-artifact.md) ⚑ | 859 | 85 | 毎日 | 100+ | 2026-12-01 | 2026-12-01 | 2026-12-10 | Apache-2.0 |
 | [DSH Game Studio](entries/coding-agent/zseven-w-dsh-game-studio.md) ⚑ | 852 | 103 | 週次 | 17 | 2026-11-21 | 2026-11-23 | 2026-12-10 | MIT |
 | [editonny](entries/coding-agent/soumatheusgomes-editonny.md) | 840 | 102 | 月次 | 0 | 2026-10-21 | 2026-11-23 | 2026-12-10 | MIT |
+| [Video Explainer](entries/coding-agent/petergyang-video-explainer.md) ⚑ | 833 | 98 | 週次 | 7 | 2026-11-25 | 2026-12-10 | 2026-12-10 | MIT |
 | [yuwen-publish-precheck｜发布前审](entries/coding-agent/yuwen-cool-yuwen-publish-precheck.md) ⚑ | 820 | 78 | 月次 | 0 | 2026-10-08 | 2026-11-23 | 2026-12-10 | MIT |
 | [Boring Marketing Skills](entries/coding-agent/boringmarketer-boring-marketing-skills.md) ⚑ | 814 | 282 | 週次 | 7 | 2026-11-17 | 2026-11-23 | 2026-12-10 | MIT |
 | [Motion Graphics Skill Pack](entries/coding-agent/charlie947-motion-graphics-skills.md) ⚑ | 793 | 103 | 月次 | 0 | 2026-10-11 | 2026-11-23 | 2026-12-10 | MIT |
@@ -2111,7 +2112,7 @@
 | [ComfyUI Quantization Bench community kit](entries/eval/lsdjesus-comfyui-quant-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-10 | 2026-12-06 | 2026-12-10 | unknown |
 | [llm-psicotest](entries/eval/msalsas-llm-psicotest.md) ⚑ | 0 | 0 | 毎日 | 31 | 2026-11-10 | 2026-11-26 | 2026-12-10 | MIT |
 
-### リンク（素材・アイコン・3D）（18）
+### リンク（素材・アイコン・3D）（20）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2120,12 +2121,14 @@
 | [Awesome Public Datasets](entries/link-asset/awesomedata-awesome-public-datasets.md) ⚑ | 80,329 | 11,949 | 毎日 | 100+ | 2026-11-23 | 2026-11-24 | 2026-12-10 | MIT |
 | [经济学人、纽约客等英语外刊杂志下载](entries/link-asset/hehonghui-awesome-english-ebooks.md) ⚑ | 40,043 | 3,335 | 週次 | 8 | 2026-11-27 | 2026-11-30 | 2026-12-10 | unknown |
 | [Free TV (Free-TV/IPTV)](entries/link-asset/free-tv-iptv.md) ⚑ | 22,536 | 3,247 | 毎日 | 70 | 2026-12-07 | 2026-12-08 | 2026-12-10 | unknown |
+| [IBM Plex](entries/link-asset/ibm-plex.md) ⚑ | 11,836 | 626 | 月次 | 3 | 2026-12-03 | 2026-12-10 | 2026-12-10 | OFL-1.1 |
 | [IPTV 直播源分享与自动扫描项目](entries/link-asset/vbskycn-iptv.md) ⚑ | 10,765 | 1,533 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-10 | GPL-3.0 |
 | [Financial Freedom](entries/link-asset/codeman008-financial_freedom.md) ⚑ | 8,588 | 1,059 | 停滞 | 0 | 2026-08-06 | 2026-11-26 | 2026-12-10 | unknown |
 | [Shadowrocket 使用手册](entries/link-asset/lowertop-shadowrocket.md) ⚑ | 5,645 | 440 | 週次 | 4 | 2026-12-01 | 2026-12-06 | 2026-12-10 | unknown |
 | [Learning English](entries/link-asset/knowledgefxg-learning-english.md) ⚑ | 5,070 | 510 | 週次 | 7 | 2026-10-27 | 2026-11-23 | 2026-12-10 | unknown |
 | [方舟像素字体 / Ark Pixel Font](entries/link-asset/takwolf-ark-pixel-font.md) ⚑ | 5,004 | 104 | 毎日 | 28 | 2026-11-23 | 2026-11-23 | 2026-12-10 | MIT |
 | [PokéAPI Sprites](entries/link-asset/pokeapi-sprites.md) ⚑ | 2,010 | 409 | 週次 | 4 | 2026-11-13 | 2026-11-23 | 2026-12-10 | unknown |
+| [Radix Colors](entries/link-asset/radix-ui-colors.md) ⚑ | 1,771 | 93 | 停滞 | 0 | 2025-12-17 | 2026-12-10 | 2026-12-10 | MIT |
 | [Awesome Cloudflare Self-Hosted](entries/link-asset/theoephraim-awesome-cloudflare-selfhosted.md) ⚑ | 1,376 | 84 | 月次 | 1 | 2026-12-01 | 2026-12-02 | 2026-12-10 | MIT |
 | [AI 娘设定图集](entries/link-asset/lmy414-ai-chan-sheets.md) ⚑ | 985 | 77 | 週次 | 12 | 2026-12-02 | 2026-12-03 | 2026-12-10 | unknown |
 | [lucas-martinic/polyfork-catalog](entries/link-asset/lucas-martinic-polyfork-catalog.md) ⚑ | 863 | 101 | 毎日 | 22 | 2026-11-23 | 2026-11-23 | 2026-12-10 | NOASSERTION |
@@ -2134,7 +2137,7 @@
 | [AI Security Training: Hands-On Labs, Tools and Courses for LLM and Agent Security](entries/link-asset/pwnedlabs-ai-security-labs.md) ⚑ | 117 | 22 | 月次 | 0 | 2026-10-30 | 2026-12-01 | 2026-12-10 | CC-BY-4.0 |
 | [Retro Design System](entries/link-asset/novusgfx-retro-design-system.md) | 81 | 3 | 停滞 | 0 | 2026-10-29 | 2026-12-07 | 2026-12-10 | MIT |
 
-### リンク（作例・インスピレーション）（13）
+### リンク（作例・インスピレーション）（14）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2145,6 +2148,7 @@
 | [Awesome DeepSeek Harness (DSH) Plugin](entries/link-inspiration/awesome-dsh-plugin-awesome-dsh-plugin.md) ⚑ | 25,503 | 9,533 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-10 | CC0-1.0 |
 | [Chronicles of the Realm · 江山时序](entries/link-inspiration/deanchensj-jiangshan-map.md) ⚑ | 9,673 | 1,200 | 毎日 | 100+ | 2026-11-30 | 2026-11-30 | 2026-12-10 | GPL-3.0 |
 | [AI副業赚钱资讯合集](entries/link-inspiration/xiaomingx-ai-money-maker-handbook.md) ⚑ | 7,712 | 719 | 毎日 | 30 | 2026-11-24 | 2026-11-24 | 2026-12-10 | Apache-2.0 |
+| [The Book of Shaders](entries/link-inspiration/patriciogonzalezvivo-thebookofshaders.md) ⚑ | 7,098 | 763 | 停滞 | 0 | 2026-02-28 | 2026-12-10 | 2026-12-10 | unknown |
 | [Awesome English](entries/link-inspiration/yvoronoy-awesome-english.md) ⚑ | 4,899 | 507 | 月次 | 0 | 2026-11-10 | 2026-11-23 | 2026-12-10 | CC0-1.0 |
 | [Awesome RSI](entries/link-inspiration/lobehub-awesome-rsi.md) ⚑ | 1,194 | 104 | 毎日 | 60 | 2026-11-26 | 2026-12-07 | 2026-12-10 | CC0-1.0 |
 | [轻松学理财](entries/link-inspiration/zhangxiangliang-personal-financial-planning.md) ⚑ | 544 | 38 | 停滞 | 0 | 2025-07-20 | 2026-12-09 | 2026-12-10 | CC-BY-SA-4.0 |
@@ -4232,6 +4236,7 @@
 - [claude-motion-design](entries/coding-agent/howseen-ai-claude-motion-design.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Open Artifact](entries/coding-agent/jimliu-open-artifact.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [DSH Game Studio](entries/coding-agent/zseven-w-dsh-game-studio.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Video Explainer](entries/coding-agent/petergyang-video-explainer.md) — unverified / 一次資料で未確認: 依存関係。
 - [yuwen-publish-precheck｜发布前审](entries/coding-agent/yuwen-cool-yuwen-publish-precheck.md) — unverified / 検出精度やプラットフォームでの審査結果に関する説明はREADME内の作者の記述・例であり、独立した検証結果ではない。README自身も審査通過を保証せず、最終判断はプラットフォーム側に依存するとしている。
 - [Boring Marketing Skills](entries/coding-agent/boringmarketer-boring-marketing-skills.md) — unverified / 作者は実キャンペーン由来の知見や効果を述べていますが、READMEだけでは独立した検証を確認できません。
 - [Motion Graphics Skill Pack](entries/coding-agent/charlie947-motion-graphics-skills.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -4532,12 +4537,14 @@
 - [Awesome Public Datasets](entries/link-asset/awesomedata-awesome-public-datasets.md) — unverified / READMEによると掲載データセットの多くは無料だが、一部は有料。個々のデータセットの料金や利用条件は各配布元で確認が必要。
 - [经济学人、纽约客等英语外刊杂志下载](entries/link-asset/hehonghui-awesome-english-ebooks.md) — unverified / 掲載されている雑誌号の配布許諾や権利関係はREADMEから確認できず、リポジトリのライセンスも不明です。 GitHub APIでライセンスを確認できていません。
 - [Free TV (Free-TV/IPTV)](entries/link-asset/free-tv-iptv.md) — unverified / unverified：プレイリストの各配信先の動作、チャンネルの網羅性、実用性・再現性は未確認。READMEでは利用するIPTVプレイヤーの条件やチャンネルごとの利用可否は確認できない。投稿者はオープンソース・無料と述べているが、添付READMEだけではライセンスを確認できない。 GitHub APIでライセンスを確認できていません。
+- [IBM Plex](entries/link-asset/ibm-plex.md) — unverified / READMEにはOS別のインストール手順や実機での利用確認は記載されていない。
 - [IPTV 直播源分享与自动扫描项目](entries/link-asset/vbskycn-iptv.md) — unverified / 配信元は第三者で、README自身が可用性・安定性・合法性を保証しないと明記。IPv6ソースは大部分が停止中との記載がある。ライブソースや再生の現状は独立確認していない。
 - [Financial Freedom](entries/link-asset/codeman008-financial_freedom.md) — unverified / README内の書籍紹介や評価の記述は独立確認していません。PDFの配布権限・ライセンスは確認できず、GitHub API上のライセンスもunknownです。 GitHub APIでライセンスを確認できていません。
 - [Shadowrocket 使用手册](entries/link-asset/lowertop-shadowrocket.md) — unverified / 非公式の第三者プロジェクト。READMEは正式版・TestFlight版の大部分の機能を扱うと説明し、機能は版により変わるため実際のバージョンを参照するよう記載している。実用性・再現性は未確認。ライセンスは確認できていない。 GitHub APIでライセンスを確認できていません。
 - [Learning English](entries/link-asset/knowledgefxg-learning-english.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [方舟像素字体 / Ark Pixel Font](entries/link-asset/takwolf-ark-pixel-font.md) — unverified / READMEは文字が大量に不足していると説明しています。16pxサイズは廃止済みです。
 - [PokéAPI Sprites](entries/link-asset/pokeapi-sprites.md) — unverified / ライセンスはAPI計測値でunknown。利用条件は確認できないため、利用前に確認が必要。 GitHub APIでライセンスを確認できていません。
+- [Radix Colors](entries/link-asset/radix-ui-colors.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Awesome Cloudflare Self-Hosted](entries/link-asset/theoephraim-awesome-cloudflare-selfhosted.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [AI 娘设定图集](entries/link-asset/lmy414-ai-chan-sheets.md) — unverified / READMEは補完部分にCC BY-NC-SA 4.0を掲げていますが、GitHub API上のlicenseはunknownです。READMEによれば、原始立绘とキャラクターの権利は原作者に帰属します。各素材へのライセンス適用範囲はREADMEの説明を確認してください。 GitHub APIでライセンスを確認できていません。
 - [lucas-martinic/polyfork-catalog](entries/link-asset/lucas-martinic-polyfork-catalog.md) — unverified / LICENSE.mdはindexのみ。各メッシュやmjsを同条件で再配布できない。投稿の2791件は原チェック時3077件より古い。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -4568,6 +4575,7 @@
 - [Awesome DeepSeek Harness (DSH) Plugin](entries/link-inspiration/awesome-dsh-plugin-awesome-dsh-plugin.md) — unverified / 掲載はセキュリティ審査を意味しません。READMEは、導入した第三者プラグインが利用者権限で動作し、ファイル・認証情報・ネットワークにアクセスしうると明記しています。
 - [Chronicles of the Realm · 江山时序](entries/link-inspiration/deanchensj-jiangshan-map.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [AI副業赚钱资讯合集](entries/link-inspiration/xiaomingx-ai-money-maker-handbook.md) — unverified / 「已验证的技术赚钱方案」などの収益化に関する記述はREADME上の説明で、成果や再現性の根拠は確認できない。
+- [The Book of Shaders](entries/link-inspiration/patriciogonzalezvivo-thebookofshaders.md) — unverified / READMEの記載に基づく紹介。LICENSE欄は「All rights reserved」と記載されており、再利用条件の詳細は不明。 GitHub APIでライセンスを確認できていません。
 - [Awesome English](entries/link-inspiration/yvoronoy-awesome-english.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Awesome RSI](entries/link-inspiration/lobehub-awesome-rsi.md) — unverified / 依存関係および実行条件はREADMEに記載がなく不明。
 - [轻松学理财](entries/link-inspiration/zhangxiangliang-personal-financial-planning.md) — unverified / READMEは投資助言を含み得るとし、投資結果のリスクを負わない旨を明記している。個々の記事の内容、情報の正確性、投資判断への有効性はこのREADMEだけでは確認できない。

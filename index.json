@@ -1,5 +1,5 @@
 {
-  "count": 2837,
+  "count": 2841,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -28452,6 +28452,37 @@
       "summary": "Claude CodeとCodex向けの動画編集スキル。自然言語で指示し、無音やミスのカット、字幕追加、音声調整、画角変更、発話内容に合わせたモーションシーン作成を依頼できる。READMEによると、文字起こしとレンダリングはローカルで行う。"
     },
     {
+      "name": "Video Explainer",
+      "genre": "coding-agent",
+      "url": "https://github.com/petergyang/video-explainer",
+      "repo": "petergyang/video-explainer",
+      "license": "MIT",
+      "stars": 833,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-11-25",
+      "forks": 98,
+      "open_issues": 1,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 1067,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130922933086228634"
+      ],
+      "fetched_at": "2026-12-10T09:23:51.452399+00:00",
+      "path": "entries/coding-agent/petergyang-video-explainer.md",
+      "summary": "公式READMEによると、トピック、文書、コードベース、URLから短い解説動画を作成するエージェントスキル。Motion（2Dキネティックグラフィックス）、Illustrated（手描き風イラスト）、3D（Three.jsのカメラ移動）の3スタイルがあり、字幕、Webメディアや引用、任意のナレーション、音楽・効果音を追"
+    },
+    {
       "name": "yuwen-publish-precheck｜发布前审",
       "genre": "coding-agent",
       "url": "https://github.com/yuwen-cool/yuwen-publish-precheck",
@@ -39091,6 +39122,37 @@
       "summary": "世界各地の無料テレビ局のM3Uプレイリストを提供する。READMEは、放送を無料で受信できる地域別リストを案内し、インターネット上の無料配信先としてPlex TV、Pluto TV、Redbox Live TV、Roku TV、Samsung TV Plus、YouTubeのライブチャンネルを挙げている。"
     },
     {
+      "name": "IBM Plex",
+      "genre": "link-asset",
+      "url": "https://github.com/IBM/plex",
+      "repo": "IBM/plex",
+      "license": "OFL-1.1",
+      "stars": 11836,
+      "language": "CSS",
+      "created": "2017-10-03",
+      "updated": "2026-12-03",
+      "forks": 626,
+      "open_issues": 90,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 2467299,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはOS別のインストール手順や実機での利用確認は記載されていない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130922933086228634"
+      ],
+      "fetched_at": "2026-12-10T09:21:46.216084+00:00",
+      "path": "entries/link-asset/ibm-plex.md",
+      "summary": "IBM PlexはSans、Serif、Mono、Sans Condensedを含む書体ファミリーで、UIなどの用途向けに設計されています。IBM Plex Mathも提供されています。"
+    },
+    {
       "name": "IPTV 直播源分享与自动扫描项目",
       "genre": "link-asset",
       "url": "https://github.com/vbskycn/iptv",
@@ -39281,6 +39343,37 @@
       "last_release_at": "2026-10-04",
       "path": "entries/link-asset/pokeapi-sprites.md",
       "summary": "ポケモン、アイテム、タイプの画像素材を提供する。READMEにはSVG、PNG、GIF、WebPの画像や、世代・ゲーム別の画像、前面・背面・色違いなどのバリエーションが記載されている。"
+    },
+    {
+      "name": "Radix Colors",
+      "genre": "link-asset",
+      "url": "https://github.com/radix-ui/colors",
+      "repo": "radix-ui/colors",
+      "license": "MIT",
+      "stars": 1771,
+      "language": "TypeScript",
+      "created": "2021-01-04",
+      "updated": "2025-12-17",
+      "forks": 93,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 457,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130922933086228634"
+      ],
+      "fetched_at": "2026-12-10T09:20:18.997252+00:00",
+      "path": "entries/link-asset/radix-ui-colors.md",
+      "summary": "READMEはRadix Colorsを「A gorgeous, accessible color system」と説明している。投稿者はライト／ダーク向けの配色パレットを用意できると紹介している。"
     },
     {
       "name": "Awesome Cloudflare Self-Hosted",
@@ -40251,6 +40344,37 @@
       "fetched_at": "2026-11-24T08:27:57.639000+00:00",
       "path": "entries/link-inspiration/xiaomingx-ai-money-maker-handbook.md",
       "summary": "AIを使った副業の考え方や企画例を一覧できる。動画・画像・文案・音声などのコンテンツ制作案、SaaSやAPI関連の事業案、関連記事やリソースへのリンクが掲載されている。"
+    },
+    {
+      "name": "The Book of Shaders",
+      "genre": "link-inspiration",
+      "url": "https://github.com/patriciogonzalezvivo/thebookofshaders",
+      "repo": "patriciogonzalezvivo/thebookofshaders",
+      "license": "unknown",
+      "stars": 7098,
+      "language": "GLSL",
+      "created": "2015-03-15",
+      "updated": "2026-02-28",
+      "forks": 763,
+      "open_issues": 73,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 135003,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく紹介。LICENSE欄は「All rights reserved」と記載されており、再利用条件の詳細は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2130922933086228634"
+      ],
+      "fetched_at": "2026-12-10T09:23:34.932691+00:00",
+      "path": "entries/link-inspiration/patriciogonzalezvivo-thebookofshaders.md",
+      "summary": "READMEでは、フラグメントシェーダーを段階的に学ぶ書籍として、基礎、アルゴリズム描画、ジェネレーティブデザイン、画像処理、シミュレーション、3Dグラフィックスを扱うと案内されています。例のギャラリーと用語集もあります。"
     },
     {
       "name": "Awesome English",
