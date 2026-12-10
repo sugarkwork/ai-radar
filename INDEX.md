@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2854 件 — リポジトリ 2097, リンク集 153, 記事 534, モデル 55, プロンプト 15 / ⚑ 要確認 2444 件
+収録 2856 件 — リポジトリ 2099, リンク集 153, 記事 534, モデル 55, プロンプト 15 / ⚑ 要確認 2446 件
 
-## リポジトリ（2097）
+## リポジトリ（2099）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（622）
+### その他（623）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -303,6 +303,7 @@
 | [NX2navi](entries/other/tangerineturtle1-nx2navi.md) ⚑ | 4,351 | 352 | 毎日 | 100+ | 2026-11-16 | 2026-11-23 | 2026-12-10 | MIT |
 | [Yogurt](entries/other/frigadehq-yogurt.md) ⚑ | 4,279 | 410 | 毎日 | 100+ | 2026-12-06 | 2026-12-07 | 2026-12-10 | MIT |
 | [resvg](entries/other/linebender-resvg.md) ⚑ | 4,231 | 400 | 毎日 | 41 | 2026-11-27 | 2026-11-29 | 2026-12-10 | Apache-2.0 |
+| [Fred TV (formerly Open TV)](entries/other/fredolx-open-tv.md) ⚑ | 4,216 | 265 | 停滞 | 0 | 2026-06-14 | 2026-12-10 | 2026-12-10 | GPL-2.0 |
 | [TwitchDownloader](entries/other/lay295-twitchdownloader.md) ⚑ | 4,132 | 371 | 停滞 | 0 | 2026-11-15 | 2026-11-23 | 2026-12-10 | MIT |
 | [Anthropic SDK for Python](entries/other/anthropics-anthropic-sdk-python.md) ⚑ | 4,124 | 923 | 毎日 | 100+ | 2026-11-24 | 2026-11-30 | 2026-12-10 | Apache-2.0 |
 | [hairline](entries/other/lucasmarkes-hairline.md) ⚑ | 4,103 | 250 | 月次 | 3 | 2026-11-13 | 2026-11-26 | 2026-12-10 | MIT |
@@ -1685,7 +1686,7 @@
 | [octoling](entries/model-serving/mikan-919-octoling.md) ⚑ | 3 | 0 | 毎日 | 55 | 2026-11-24 | 2026-11-25 | 2026-12-10 | MIT |
 | [NInfer](entries/model-serving/andrewleech-ninfer-v100.md) ⚑ | 1 | 0 | 月次 | 1 | 2026-11-08 | 2026-11-23 | 2026-12-10 | Apache-2.0 |
 
-### MCPサーバー（80）
+### MCPサーバー（81）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1741,6 +1742,7 @@
 | [MCP SuperAssistant G](entries/mcp-server/andrewngcanton-gif-mcp-superassistant-g.md) ⚑ | 563 | 61 | 毎日 | 75 | 2026-12-07 | 2026-12-07 | 2026-12-10 | GPL-3.0 |
 | [Godot MCP - Full Control](entries/mcp-server/tugcantopaloglu-godot-mcp.md) ⚑ | 545 | 78 | 月次 | 3 | 2026-11-28 | 2026-11-30 | 2026-12-10 | MIT |
 | [sandbox-mcp](entries/mcp-server/shanselman-sandbox-mcp.md) ⚑ | 495 | 25 | 毎日 | 61 | 2026-11-15 | 2026-11-22 | 2026-12-10 | MIT |
+| [3d-asset-server](entries/mcp-server/arielshad-3d-asset-server.md) ⚑ | 360 | 33 | 毎日 | 92 | 2026-12-09 | 2026-12-10 | 2026-12-10 | Apache-2.0 |
 | [rust-blender-mcp](entries/mcp-server/el4cteo-rust-blender-mcp.md) ⚑ | 360 | 19 | 週次 | 15 | 2026-12-05 | 2026-12-07 | 2026-12-10 | Apache-2.0 |
 | [Material Painter](entries/mcp-server/alla2001-material-painter.md) ⚑ | 349 | 34 | 毎日 | 48 | 2026-11-18 | 2026-11-23 | 2026-12-10 | GPL-3.0 |
 | [DeepScrape](entries/mcp-server/stretchcloud-deepscrape.md) ⚑ | 339 | 29 | 停滞 | 0 | 2026-08-21 | 2026-11-23 | 2026-12-10 | MIT |
@@ -4695,6 +4697,7 @@
 - [MCP SuperAssistant G](entries/mcp-server/andrewngcanton-gif-mcp-superassistant-g.md) — unverified / README上で説明されている機能・効果は作者の記述であり、独立した実機検証は確認していない。WebCodex利用時はWebCodex DesktopまたはサービスとRunnerの起動、ログイン、対象プロジェクトの追加が前提とREADMEに記載。
 - [Godot MCP - Full Control](entries/mcp-server/tugcantopaloglu-godot-mcp.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [sandbox-mcp](entries/mcp-server/shanselman-sandbox-mcp.md) — unverified / 一次資料で未確認: 技術背景。
+- [3d-asset-server](entries/mcp-server/arielshad-3d-asset-server.md) — unverified / READMEの記載内容と手順は独立に動作確認していない。検索・取得の可否は各配布元の制限やサイト変更の影響を受ける。
 - [rust-blender-mcp](entries/mcp-server/el4cteo-rust-blender-mcp.md) — unverified / 投稿者が述べる「3Dモデルを20パーツに分割し、リギングして槍を握らせる」効果は、添付READMEでは確認できない。READMEの速度比較は同README記載の特定環境での測定。
 - [Material Painter](entries/mcp-server/alla2001-material-painter.md) — unverified / 早期アクセス。アプリとMCPの動作は未検証。
 - [DeepScrape](entries/mcp-server/stretchcloud-deepscrape.md) — unverified / READMEに記載された機能と手順を確認した。実行時の動作、サイト変更後の復旧率、破損PDFの解析精度、モデル利用料の具体額は未確認。GitHubの最新版リンクはリリース一覧に遷移し、取得した一覧にはリリースが表示されていなかったため、最新リリースのタグと公開日時は未確認。
@@ -5103,6 +5106,7 @@
 - [NX2navi](entries/other/tangerineturtle1-nx2navi.md) — unverified / NX2naviは現行プロジェクトではなく、READMEはTriforceへの移行を案内している。GitHub APIのlicense値はMITだが、READMEでは追加・変更部分をall rights reservedとし、MITはベースのインポートに適用すると説明している。リポジトリ全体の利用条件はREADME記載を確認すること。
 - [Yogurt](entries/other/frigadehq-yogurt.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は話者識別がMacのみと述べるが、READMEはZoom・Teams・Meetの話者識別をMac・Windows・Linuxで提供すると記載。READMEの記載に従い、投稿のOS制限の主張は採用しない。 投稿者はREADMEのみを確認し、実際には実行していないと述べている。投稿者による「Windows版は未署名」「話者識別はMacのみ」という記述はREADMEと異なる。READMEではWindowsを含むMac・Windows・Linuxの話者識別を記載している。通信内容の独立検証は未実施。
 - [resvg](entries/other/linebender-resvg.md) — unverified / SVG 2対応は作業中。SVG Tiny 1.2、アニメーション、スクリプトなど動的機能は対象外。
+- [Fred TV (formerly Open TV)](entries/other/fredolx-open-tv.md) — unverified / READMEはmacOSや複数のLinux環境でmpv・ffmpeg・yt-dlpが必要と説明し、Windowsビルドにはmpv同梱と記載している。Flatpak on Linuxは前提条件をスキップできるとしているが、各配布版の実用性や記載機能の動作は独立確認していない。
 - [TwitchDownloader](entries/other/lay295-twitchdownloader.md) — unverified / 一次資料で未確認: 有効性。
 - [Anthropic SDK for Python](entries/other/anthropics-anthropic-sdk-python.md) — unverified / 一次資料で未確認: 依存関係。
 - [hairline](entries/other/lucasmarkes-hairline.md) — unverified / 一次資料で未確認: 有効性。

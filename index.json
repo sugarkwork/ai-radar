@@ -1,5 +1,5 @@
 {
-  "count": 2854,
+  "count": 2856,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -44072,6 +44072,37 @@
       "summary": "Windows Sandbox上に毎回新しいWindows環境を作り、Windowsアプリの展開、UI Automationによる操作、依存関係の診断、プロセス状態・終了コード・クラッシュイベント・レポートなどの証拠保存を行う。CLI単独で利用でき、必要に応じてMCPアダプターを設定できる。ネットワークはオフ、ファイア"
     },
     {
+      "name": "3d-asset-server",
+      "genre": "mcp-server",
+      "url": "https://github.com/arielshad/3d-asset-server",
+      "repo": "arielshad/3d-asset-server",
+      "license": "Apache-2.0",
+      "stars": 360,
+      "language": "TypeScript",
+      "created": "2026-10-04",
+      "updated": "2026-12-09",
+      "forks": 33,
+      "open_issues": 2,
+      "commits_30d": 92,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2318,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載内容と手順は独立に動作確認していない。検索・取得の可否は各配布元の制限やサイト変更の影響を受ける。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/hsianghui/status/2130975982786130175"
+      ],
+      "fetched_at": "2026-12-10T13:21:57.950149+00:00",
+      "path": "entries/mcp-server/arielshad-3d-asset-server.md",
+      "summary": "公式READMEによると、28の3Dアセットサイトをまとめて検索し、モデル、PBRテクスチャ、HDRIなどを探せる。ブラウザー、REST API、CLI、MCPから利用できる。検索結果にはライセンス情報が示され、ソースによってはファイルを直接ダウンロードできる。"
+    },
+    {
       "name": "rust-blender-mcp",
       "genre": "mcp-server",
       "url": "https://github.com/EL4CTEO/rust-blender-mcp",
@@ -58273,6 +58304,37 @@
       "fetched_at": "2026-11-29T02:41:31.911684+00:00",
       "path": "entries/other/linebender-resvg.md",
       "summary": "静的SVGファイルをレンダリングするRustライブラリで、CライブラリおよびCLIとしても利用できます。READMEではSVG 1.1のエッジケースを含む対応を目指し、約1,600件のSVGからPNGへの回帰テストを備えると説明しています。SVG 2対応は作業中です。"
+    },
+    {
+      "name": "Fred TV (formerly Open TV)",
+      "genre": "other",
+      "url": "https://github.com/Fredolx/open-tv",
+      "repo": "Fredolx/open-tv",
+      "license": "GPL-2.0",
+      "stars": 4216,
+      "language": "Rust",
+      "created": "2022-03-13",
+      "updated": "2026-06-14",
+      "forks": 265,
+      "open_issues": 117,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 28398,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはmacOSや複数のLinux環境でmpv・ffmpeg・yt-dlpが必要と説明し、Windowsビルドにはmpv同梱と記載している。Flatpak on Linuxは前提条件をスキップできるとしているが、各配布版の実用性や記載機能の動作は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121168692532941110"
+      ],
+      "fetched_at": "2026-12-10T13:29:40.762974+00:00",
+      "path": "entries/other/fredolx-open-tv.md",
+      "summary": "公式READMEには、M3Uファイル・M3Uリンク・Xtreamからのチャンネル読み込み、視聴中の録画、複数のIPTVソース管理、チャンネル検索・お気に入り登録、カスタムチャンネルの作成・共有、他の端末や友人への再配信が記載されている。TVリモコンでのUI操作にも対応すると説明されている。READMEは「非常に低いRA"
     },
     {
       "name": "TwitchDownloader",
