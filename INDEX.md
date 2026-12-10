@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2871 件 — リポジトリ 2112, リンク集 153, 記事 536, モデル 55, プロンプト 15 / ⚑ 要確認 2460 件
+収録 2872 件 — リポジトリ 2112, リンク集 153, 記事 536, モデル 55, プロンプト 16 / ⚑ 要確認 2461 件
 
 ## リポジトリ（2112）
 
@@ -2225,14 +2225,16 @@
 |---|---:|---:|---|---:|---|---|---|---|
 | [OverlaySubs — PC音声のリアルタイム翻訳オーバーレイ字幕](entries/productivity/sp-yduck-overlaysubs.md) ⚑ | 51 | 5 | 毎日 | 60 | 2026-11-09 | 2026-11-09 | 2026-12-10 | MIT |
 
-## プロンプト（15）
+## プロンプト（16）
 
-### プロンプト（デザイン/UI）（8）
+### プロンプト（デザイン/UI）（9）
 
 - **[AGENTS.md 6節テンプレート（Claude Code / Codex 共用）](prompts/prompt-design/agents.md-6-claude-code-codex-ce272fe27c.md)** ⚑  Claude Code / OpenAI Codex（AGENTS.md を読むコーディングエージェント） / @simplifyinAI（Simplifying AI）/ 画像投稿 @sumika45379
   - Claude Code と Codex の両方が読む AGENTS.md に、計画・最小変更・分担・バグ・確認・記録の6節を短い箇条書きで固定した雛形。1行ごとにエージェントの行動を変えることを狙い、長い説明ではなく実行可能な指示だけを並べる。
 - **[AIインフルエンサー用キャラクター発想プロンプト](prompts/prompt-design/ai-9b790178fb.md)**  ChatGPT などのテキスト/画像生成LLM、および Kling Motion Control 等の image-to-video
   - バイラル狙いの縦動画用に、1フレームで認識できるオリジナルキャラクターを5案出させる発想用プロンプト。記事の「手作業ルート」の最初の工程。
+- **[API COST CO. — 出荷前のAPI費用見積もりプロンプト](prompts/prompt-design/api-cost-co.-api-f18dc40cd9.md)** ⚑  機能・技術スタック・想定利用者数から出荷前の月次API関連費用を見積もるLLM
+  - 機能を出荷する前に、モデル呼び出しや周辺サービスの費用を項目別に見積もる。
 - **[Claude Code 向け UI 設計ルール19条](prompts/prompt-design/claude-code-ui-design-rules.md)**  Claude Code / @Av1dlive
   - 生成 AI が作る UI が「同じ見た目・同じ質感」に寄る問題に対して、数値と制約で縛るためのプロンプト。色の役割、セマンティックトークン、タップ領域の実寸、既定値の選び方、応答時間のしきい値、画面ごとのレビュー観点を19条にまとめている。
 - **[CodeGraph を Codex に接続する導入プロンプト](prompts/prompt-design/codegraph-codex-setup.md)**  Codex / @goan999999
@@ -5507,6 +5509,7 @@
 - [ComfyUI Lighting Prompt Palette](entries/prompt-design/palealloy2999-prog-comfyui-lighting-prompt-palette.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [AGENTS.md 6節テンプレート（Claude Code / Codex 共用）](prompts/prompt-design/agents.md-6-claude-code-codex-ce272fe27c.md) — unverified / 配布元の同定が部分的。@simplifyinAI が 2026-10-02 に同内容の AGENTS.md テンプレートを投稿していることは確認したが、その投稿の添付画像そのものは取得できておらず、本画像との同一性は未確認。本画像は VS Code のスクリーンショットで、ワークスペース名 token-demo、ステータスバー landon-art であり、オリジナルの作者・リポジトリは特定できていない。同じ33行は @Voxyz_ai 名義の文字起こし（copybook、2026-09-30）にも一致し、初出は不明。ライセンス表記なし。Claude Code 側の AGENTS.md 対応は v2.1.277 以降に限られ、CLAUDE.md があると既定では読まれない点は利用前に確認が必要。
 - [AIエージェントに機能追加を急がせず、設計上の懸念があれば止める指示](articles/2026-11-08-author-ai.md) — unverified / 実用性・再現性は独立に検証していない。作者はOpus 5.5での自身の使用感を述べているが、停止頻度や品質向上は作者の報告であり、独立した実測ではない。
+- [API COST CO. — 出荷前のAPI費用見積もりプロンプト](prompts/prompt-design/api-cost-co.-api-f18dc40cd9.md) — unverified / 投稿者が述べる「請求額を30%削減する3案」の効果は独立に確認されていない。
 - [CodexのWebデザインslop除去プロンプトと承認・検証フロー](articles/2026-11-09-https-x.com-codex_lab_-status-2119117120554557668.md) — unverified / 承認前停止は指示でありファイル書込ロックではないと本人も注記。完全な原文をここでは取得していないためpromptを創作せず記事として残す。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Grok 6ボットで回すAIペルソナ農場（Persona Farm）構築プロンプト](prompts/prompt-design/grok-6-ai-persona-farm-0eee1982d3.md) — unverified / 投稿の数値（16,286フォロワー/45本/391返信/$1,386）は本人のデモ動画（day 11/14・15,201フォロワー・40本・3/5トークン・$1,050・画面に illustrative）とも一致せず第三者検証なし。5体のペルソナ実アカウントと $GUS/$OTIS/$LARS のペルソナ由来トークンは未確認（同名の無関係トークンと Otis 株のみ）。自動投稿・大量返信・トークン発行を指示する内容で、各SNSの規約と暗号資産規制に触れ得る。
 - [Grok Bot の4ボット記憶設計——raw 原本と rules で第二の脳を組むプロンプト](articles/2026-10-24-bober_smart-grok-bot-4-raw-rules.md) — unverified / 【主張】投稿は「Grok のボットチームでリークがあった」として、Grok Bot 用の記憶アーキテクチャのシステムプロンプト（second-brain.xml、15セクション）を動画末尾に全文掲載している。【確認できた】①投稿と動画の実体（2026-10-24T12:35:02Z、26.05秒、最終フレームに15セクション全文が判読可能）②プロンプトの設計内容（4ボット／raw/・wiki/・rules.md の3層／conflict_rules 6条／毎時 attention list／夜間チェック等）③Grok Bot 側の前提機能（Bot ごとのメモリ、グループチャット、routine、共有コンピュータ上のファイル）は xAI 公式ドキュメントで確認。【未確認・誤り】①リーク主張は裏付けなし。xAI 公式（x.ai/news、docs.x.ai/grok-bot）にも報道にも「ボットチームのリーク」の発表は見つからない。動画の文面は xAI の内部プロンプトではなく、ユーザーが Grok Bot に与える指示文（"You are my chief of staff and memory architect." で始まる）。同名で実在する Grok Bot 製品プロンプト（asgeirtj/system_prompts_leaks、2026-10-24 更新、211,184 bytes、"You are Grok Bot, a warm, concise desktop assistant."）とは別物で、同日更新のため混同しやすい。②動画は実画面の録画ではなくモック UI。SOURCES 230／PAGES 126→150／UNSOURCED 0→1／STATUS BUILT→CHECK→LIVE とフレーム間で数値が変わり、グループチャットのログも演出。画面の数字は実測値ではない。③投稿の「証拠が無ければ即座に記憶から破棄」はプロンプト本文と不一致。本文は UNSOURCED として人間に確認し、対象外は "skipped" に移して「削除しない」と指示しており、投稿の要約のほうが過激。④技術的妥当性は「製品機能の範囲で組める」まで。指示文に強制力はなく、ボットが raw/ を書き換えない保証も出典照合の実行保証もない。公式ドキュメント自身が「メモリは権威ある情報源の代替ではない」「変わる数値は取り直せ」と警告している。⑤毎時の受信箱・Slack・カレンダー走査と夜間の全 wiki 走査の負荷・トークン消費は未測定。Telegram への1日1通は公式の接続先として確認できず未確認。⑥エンゲージメント設計が強い。「insanely dangerous」「leak」のフック、プロンプトを動画最後に置く構成、"Bookmark this post"、引用先はログインウォールの X 記事（307 でログイン画面へ、本文到達不可）。同アカウントは 2026-10-26 にも "It is becoming f*cking dangerous … $16,400" と同型の投稿をしており、返信欄にも「露出＝公式リークではない」「アフィリエイト投稿」との批判がある。プロンプト自体にアフィリエイトリンクは無い。

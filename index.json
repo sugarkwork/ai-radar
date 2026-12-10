@@ -1,5 +1,5 @@
 {
-  "count": 2871,
+  "count": 2872,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -71514,6 +71514,27 @@
       ],
       "fetched_at": "2026-12-09T00:39:39.662830+00:00",
       "path": "articles/2026-11-08-author-ai.md"
+    },
+    {
+      "name": "API COST CO. — 出荷前のAPI費用見積もりプロンプト",
+      "genre": "prompt-design",
+      "url": "https://x.com/RealMarvelX/status/2121196301572329949",
+      "prompt_sha1": "f18dc40cd9602833f9d06a0da62f6f7fa6c6ea8d",
+      "target": "機能・技術スタック・想定利用者数から出荷前の月次API関連費用を見積もるLLM",
+      "transcribed_from": "image",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べる「請求額を30%削減する3案」の効果は独立に確認されていない。",
+      "type": "prompt",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121196301572329949"
+      ],
+      "fetched_at": "2026-12-10T20:19:28.873987+00:00",
+      "path": "prompts/prompt-design/api-cost-co.-api-f18dc40cd9.md",
+      "summary": "機能を出荷する前に、モデル呼び出しや周辺サービスの費用を項目別に見積もる。"
     },
     {
       "type": "prompt",
