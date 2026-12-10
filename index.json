@@ -1,5 +1,5 @@
 {
-  "count": 2824,
+  "count": 2834,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9015,6 +9015,37 @@
       "summary": "READMEによると、VAD・音声認識・LLM・音声合成をつなぐ音声エージェントのパイプラインを提供し、各段階のバックエンドを交換できます。OpenAI RealtimeプロトコルをWebSocketとWebRTCで提供します。READMEは、既定の構成をSilero VAD、Parakeet TDT、Qwen3.5-"
     },
     {
+      "name": "CubeSandbox",
+      "genre": "agent-framework",
+      "url": "https://github.com/TencentCloud/CubeSandbox",
+      "repo": "TencentCloud/CubeSandbox",
+      "license": "unknown",
+      "stars": 13599,
+      "language": "Go",
+      "created": "2026-04-10",
+      "updated": "2026-12-10",
+      "forks": 1276,
+      "open_issues": 220,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 86694,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある、失敗時に同一ノードで再起動する設定、JuiceFSのRedis・MySQL・TiKV対応、スケジューリング戦略のテストベンチ、TCPポートマッピング、E2B SDK 2.51.0対応は、添付READMEでは個別に確認できていない。READMEのライセンスバッジはApache 2.0を示すが、LICENSE本文は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/TencentAI_News/status/2121134891668742177"
+      ],
+      "fetched_at": "2026-12-10T08:26:54.358793+00:00",
+      "path": "entries/agent-framework/tencentcloud-cubesandbox.md",
+      "summary": "READMEによると、CubeSandboxはRustVMMとKVMを基盤にしたAIエージェント向けサンドボックスサービスで、単一ノード展開と複数ノードクラスターへの拡張、E2B SDK互換をうたう。READMEのv0.8紹介にはJuiceFSストレージバックエンド（preview）、スケジューラープラグイン、サンドボ"
+    },
+    {
       "type": "repo",
       "name": "dsh-market/dsh-market",
       "genre": "agent-framework",
@@ -11540,6 +11571,37 @@
       "last_release_at": "2026-11-17",
       "path": "entries/agent-framework/ysr666-dsh-vision-router.md",
       "summary": "DSHから画像入力に対応するモデルへ処理を振り分ける補助として紹介されたdsh-vision-router。"
+    },
+    {
+      "name": "App Sandbox",
+      "genre": "agent-framework",
+      "url": "https://github.com/jamesstringer90/appsandbox",
+      "repo": "jamesstringer90/appsandbox",
+      "license": "MIT",
+      "stars": 1136,
+      "language": "C",
+      "created": "2026-03-16",
+      "updated": "2026-12-10",
+      "forks": 132,
+      "open_issues": 58,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 258005,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPU機能や複数VMの実用性能は、ホスト環境や構成ごとの独立検証をしていない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121138241789149439"
+      ],
+      "fetched_at": "2026-12-10T08:27:39.418057+00:00",
+      "path": "entries/agent-framework/jamesstringer90-appsandbox.md",
+      "summary": "Windows 11 Home/ProではWindows 11またはUbuntu 26.04 LTSのVM、MacではmacOSまたはWindows 11 ARMのVMに対応するとREADMEに記載。WindowsのGPU-PVはDirectX、OpenGL、Vulkan、CUDA、OpenCLなどをサポートし、Mac"
     },
     {
       "name": "Rerun",
@@ -23744,6 +23806,37 @@
       "summary": "コーディングエージェントを使ってHTMLプレゼンテーションを一から作成したり、PowerPointをWebスライドに変換したりするためのスキル。スタイルのプレビューを比較して選び、選択したデザインでプレゼンテーションを作る手順が示されている。PowerPoint変換では、テキスト・画像・ノートを抽出して内容を確認してか"
     },
     {
+      "name": "OpenCLI",
+      "genre": "coding-agent",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "repo": "jackwener/OpenCLI",
+      "license": "Apache-2.0",
+      "stars": 33058,
+      "language": "JavaScript",
+      "created": "2026-03-14",
+      "updated": "2026-12-09",
+      "forks": 3318,
+      "open_issues": 372,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 22170,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/wuyi_ai/status/2130932528609722378"
+      ],
+      "fetched_at": "2026-12-10T08:32:27.533644+00:00",
+      "path": "entries/coding-agent/jackwener-opencli.md",
+      "summary": "公式READMEは、OpenCLIをAIエージェント向けのブラウザー自動化CLIと説明しています。ログイン済みChromeを通じてページを移動し、内容を調べ、クリック、入力、抽出、スクリーンショットを行うブラウザー操作機能があります。組み込みアダプターによるサイト別コマンドも提供すると記載されています。"
+    },
+    {
       "type": "repo",
       "name": "meta/astryx",
       "genre": "coding-agent",
@@ -24285,6 +24378,37 @@
       "fetched_at": "2026-11-22T13:38:13.765753+00:00",
       "path": "entries/coding-agent/slopus-happy.md",
       "summary": "READMEでは、Claude CodeとCodexをHappy CLIから起動し、作業セッションをスマートフォンで続けられると説明されている。モバイルアプリ、元のCLI、暗号化同期用リレーサーバーを含む。マルチモデル対応やチーム共有はデスクトップアプリとHappy Harnessの説明で、このリポジトリの配布物とは区"
+    },
+    {
+      "name": "Humanizer-zh",
+      "genre": "coding-agent",
+      "url": "https://github.com/op7418/Humanizer-zh",
+      "repo": "op7418/Humanizer-zh",
+      "license": "MIT",
+      "stars": 24711,
+      "language": "Python",
+      "created": "2026-01-19",
+      "updated": "2026-09-23",
+      "forks": 1516,
+      "open_issues": 34,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 27,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "これはAgent向けの編集指針で、独立した検出プログラムではない。作者自身も、著者の特定やAI検出器の通過を保証しないと説明している。記載された例・検証は限定的で、実用上の効果や再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/wuyi_ai/status/2130932528609722378"
+      ],
+      "fetched_at": "2026-12-10T08:34:01.145281+00:00",
+      "path": "entries/coding-agent/op7418-humanizer-zh.md",
+      "summary": "既存の文章・コメント・文書にある空話、重複、定型的な表現を編集し、事実、確実性、作者の文体を保つことを目的とするAgent向け編集指針。入力は文章またはファイルで、既定では最終稿を出力し、問題のない文は変更しなくてもよい。著者の特定やAI検出器の通過は保証しない。"
     },
     {
       "name": "Prime Agent",
@@ -25506,6 +25630,38 @@
       "last_release_at": "",
       "path": "entries/coding-agent/tamaratran-fast-jev-compaction.md",
       "summary": "Claude Code の /compact と自動圧縮を、要約ではなく「元のメッセージ列から不要なツール呼び出しと結果だけを削除した履歴」に置き換える。"
+    },
+    {
+      "name": "NotebookLM Claude Code Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/PleasePrompto/notebooklm-skill",
+      "repo": "PleasePrompto/notebooklm-skill",
+      "license": "MIT",
+      "stars": 7810,
+      "language": "Python",
+      "created": "2025-10-19",
+      "updated": "2026-09-10",
+      "forks": 916,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 161,
+      "archived": true,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "READMEに「This project is no longer maintained」とあり、2026年9月にアーカイブされたと記載されています。 READMEによると2026年9月時点でリポジトリはアーカイブ済みで、保守・不具合修正・サポートはなく、上流サービスの変更で動作しなくなる可能性があります。手順の実用性・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/wuyi_ai/status/2130932528609722378"
+      ],
+      "fetched_at": "2026-12-10T08:32:34.466373+00:00",
+      "path": "entries/coding-agent/pleaseprompto-notebooklm-skill.md",
+      "summary": "READMEは、このClaude Code SkillからNotebookLMのノートブックに質問し、アップロード済み資料をもとに回答を得る機能を説明しています。ノートブックのリンクをライブラリに保存し、質問に応じて選択する機能も記載されています。これらはREADMEの説明で、独立した動作確認ではありません。"
     },
     {
       "repo": "Louis-CFM/coucou",
@@ -37236,6 +37392,37 @@
       "fetched_at": "2026-12-02T15:42:52.452600+00:00",
       "path": "entries/image-gen/pramallc-ben3.md",
       "summary": "画像から前景と8-bitアルファマスクを生成し、単一画像またはバッチで推論できる。動画はバッチ処理し、透明WebMまたは背景合成済みMP4として出力する。READMEでは背景置換も用途として挙げている。"
+    },
+    {
+      "name": "Image2.6 视觉玩法库",
+      "genre": "image-gen",
+      "url": "https://github.com/nima2qisi2/image2.6-playground-public",
+      "repo": "nima2qisi2/image2.6-playground-public",
+      "license": "unknown",
+      "stars": 66,
+      "language": "Python",
+      "created": "2026-11-13",
+      "updated": "2026-12-04",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 30,
+      "size_kb": 399414,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはAPI上 unknown。各Skillや素材の個別の利用条件は、このREADMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/nima2qisi2/status/2121129574591603077"
+      ],
+      "fetched_at": "2026-12-10T08:23:11.558964+00:00",
+      "path": "entries/image-gen/nima2qisi2-image2.6-playground-public.md",
+      "summary": "READMEは、横長バナーを左から右へ20枚の画像に切り分ける「横向き二十連图」を紹介している。連続して等分する方法と、表示レイアウトに合わせて間隔を補正する方法を挙げ、PNG切片とZIPを成果物として説明。リポジトリには作例と制作・書き出し用Skillへのリンクがある。間隔補正の見え方は実際のクライアント配置によると"
     },
     {
       "name": "pixelmon",
@@ -56906,6 +57093,37 @@
       "summary": "READMEでは、欧州36か国を含む地域別の移住情報、移住ルートの比較、ルート選択ガイド、書類準備ガイドを案内している。デジタルノマド、技術職、留学後の就労、起業・自営業、受動所得、投資などの経路を扱うとしている。"
     },
     {
+      "name": "Echo Loop",
+      "genre": "other",
+      "url": "https://github.com/echo-loop/Echo-Loop",
+      "repo": "echo-loop/Echo-Loop",
+      "license": "unknown",
+      "stars": 5150,
+      "language": "Dart",
+      "created": "2026-05-07",
+      "updated": "2026-12-09",
+      "forks": 531,
+      "open_issues": 48,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 49125,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは取得済み情報でunknown。READMEの「开源项目」という投稿者の説明を確認できるライセンス情報で裏付けられないため、利用条件は不明。学習効果は独立検証されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121142519438426352"
+      ],
+      "fetched_at": "2026-12-10T08:30:53.421214+00:00",
+      "path": "entries/other/echo-loop-echo-loop.md",
+      "summary": "公式READMEは、英語音声の精聴、追読、盲聴、復述、間隔復習をアプリ内の学習フローとして説明している。機能として、長文の意群分割、難句・単語の保存と復習、AI翻訳・解析、学習進捗の記録、音声・動画・字幕の取り込みや編集、音声認識による追読評価などを挙げている。これらはREADMEに記載された機能説明であり、独立した動"
+    },
+    {
       "name": "Bumblebee",
       "genre": "other",
       "url": "https://github.com/perplexityai/bumblebee",
@@ -58620,6 +58838,37 @@
       "fetched_at": "2026-11-30T07:43:45.929609+00:00",
       "path": "entries/other/ashima-webgl-noise.md",
       "summary": "Simplex noise、classic noise、cellular noise、psrdnoiseの関数を提供する。READMEによると、関数は外部データに依存せず自己完結している。"
+    },
+    {
+      "name": "Anneal",
+      "genre": "other",
+      "url": "https://github.com/google/anneal",
+      "repo": "google/anneal",
+      "license": "Apache-2.0",
+      "stars": 3020,
+      "language": "Lean",
+      "created": "2026-11-24",
+      "updated": "2026-12-10",
+      "forks": 77,
+      "open_issues": 536,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 317171,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Alpha品質で急速に開発中。READMEは、仕様が現在は外部Leanモジュールに置かれること、FFIとインラインアセンブリなどRust Abstract Machine外のコードは未検証で公理化が必要なこと、正しさの保証はTCB監査ログと仮定の正しさ、エラーなしの実行環境に条件付けられることを説明している。投稿文の「最後のunsafeも完全に封じる」という表現は無条件の保証ではない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/mingzi206/status/2130644364418240777"
+      ],
+      "fetched_at": "2026-12-10T08:24:36.122745+00:00",
+      "path": "entries/other/google-anneal.md",
+      "summary": "Rustプログラム、意図する動作の仕様、仕様に適合することの証明を検証し、何が証明済みか、何が仮定か、何が適合しないかを示す人間可読なreceiptを生成する。READMEは、検証済みコードが未定義動作を起こさず仕様に従うという保証を、TCB監査ログ、仮定、検証環境などの条件付きで説明している。"
     },
     {
       "name": "gl-react",
@@ -64473,6 +64722,37 @@
       "fetched_at": "2026-11-27T08:14:12.394459+00:00",
       "path": "entries/other/emprcl-signls.md",
       "summary": "作曲やライブ演奏向けの、ターミナルで動作する非線形の生成 MIDI シーケンサーです。グリッド上のノードを操作し、再生・停止、ミュート、テンポや音階の変更などができます。キー割り当てや配色テーマを変更でき、バンクファイルにグリッドを保存できます。"
+    },
+    {
+      "name": "Tachyon",
+      "genre": "other",
+      "url": "https://github.com/marselnenaj/tachyon",
+      "repo": "marselnenaj/tachyon",
+      "license": "MIT",
+      "stars": 273,
+      "language": "Rust",
+      "created": "2026-12-09",
+      "updated": "2026-12-10",
+      "forks": 19,
+      "open_issues": 0,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 27,
+      "size_kb": 6597,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・精度の優位性と低メモリでの動作はREADME上の作者報告。独立した再現・検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/0xMarsel/status/2130647747149660193"
+      ],
+      "fetched_at": "2026-12-10T08:20:25.154345+00:00",
+      "path": "entries/other/marselnenaj-tachyon.md",
+      "summary": "READMEでは、OpenStreetMapの地名・住所検索エンジンとして、タイプ中の住所・番地・道路・都市・POI検索、曖昧な入力や略記への対応、逆ジオコーディング、構造化住所検索を説明している。Photon互換のHTTP APIを提供し、国別の読み取り専用インデックスファイルを使用する。日本語の住所例として「丸の内"
     },
     {
       "name": "豆包工作蓝皮书（DoubaoWork Guide）",
@@ -74052,6 +74332,37 @@
       "fetched_at": "2026-12-04T08:31:15.657343+00:00",
       "path": "entries/tts-audio/sh-lee-prml-wavegen.md",
       "summary": "テキストから音声を生成するTTSモデル。READMEは、WaveGenを波形生成まで一貫して行うモデルとして紹介し、WaveGen V-Specを推奨モデル、WaveGen-Flashを4ステップ推論モデルとして案内している。公開チェックポイントはSafetensors形式。README掲載のSeed-TTS評価値はE"
+    },
+    {
+      "name": "ListenHub CLI",
+      "genre": "tts-audio",
+      "url": "https://github.com/marswaveai/listenhub-cli",
+      "repo": "marswaveai/listenhub-cli",
+      "license": "MIT",
+      "stars": 66,
+      "language": "HTML",
+      "created": "2026-04-04",
+      "updated": "2026-12-02",
+      "forks": 5,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 551,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ListenHubのAPI利用料金、利用上限、アカウント要件の詳細は添付READMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/wuyi_ai/status/2130932528609722378"
+      ],
+      "fetched_at": "2026-12-10T08:33:19.082324+00:00",
+      "path": "entries/tts-audio/marswaveai-listenhub-cli.md",
+      "summary": "ListenHubのCLIとして、ポッドキャスト、テキスト読み上げ、解説動画、スライド、画像、音楽、動画などの作成や、作成物の一覧・取得を提供するとREADMEに記載されています。これはREADMEの機能説明であり、個別の生成品質や実行結果を独立に確認したものではありません。"
     },
     {
       "type": "repo",
