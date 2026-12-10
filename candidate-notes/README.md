@@ -21,6 +21,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA>。
 - [X: tonnyzhou の投稿](https://x.com/tonnyzhou/status/2130815582605848646)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121121700981150179)
+  - 公開に必須の根拠がそろっていません。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121121609109106957)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121069077179568506)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121068997009707116)
@@ -105,6 +109,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121088532685246603)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: naka_1717 の投稿](https://x.com/naka_1717/status/2121121458080666105)
+  - 公開に必須の根拠がそろっていません。
 - [X: naka_1717 の投稿](https://x.com/naka_1717/status/2121121081453064384)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: naka_1717 の投稿](https://x.com/naka_1717/status/2121087811948630063)
@@ -125,6 +131,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: lightweb_3 の投稿](https://x.com/lightweb_3/status/2130666041248526508)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: liaoblove520 の投稿](https://x.com/liaoblove520/status/2130874022422553014)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: jarvis11x の投稿](https://x.com/jarvis11x/status/2121099118152167600)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。
 - [X: egao_dene の投稿](https://x.com/egao_dene/status/2130100294910361973)
@@ -206,6 +214,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Botan_cr の投稿](https://x.com/Botan_cr/status/2130145108477767737)
   - 公開に必須の根拠がそろっていません。 照合済み参照先: <https://x.com/Ubaste_the_cat/status/2128209529158713463>。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121123507048517740)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121108283268456714)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121090459795902840)
@@ -217,6 +229,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ANAg2bGOD の投稿](https://x.com/ANAg2bGOD/status/2130215209948348827)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121125915233337359)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: 27_bishal の投稿](https://x.com/27_bishal/status/2130307405129101329)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF>。
 - [X: 0xBakeer の投稿](https://x.com/0xBakeer/status/2130297846486471167)
