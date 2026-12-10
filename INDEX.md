@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2841 件 — リポジトリ 2089, リンク集 152, 記事 530, モデル 55, プロンプト 15 / ⚑ 要確認 2432 件
+収録 2844 件 — リポジトリ 2090, リンク集 152, 記事 532, モデル 55, プロンプト 15 / ⚑ 要確認 2434 件
 
-## リポジトリ（2089）
+## リポジトリ（2090）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（620）
+### その他（621）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -406,6 +406,7 @@
 | [gpu-io](entries/other/amandaghassaei-gpu-io.md) | 1,493 | 60 | 停滞 | 0 | 2024-01-31 | 2026-11-23 | 2026-12-10 | MIT |
 | [Sakuga VFX](entries/other/finktheartist-sakuga-vfx.md) ⚑ | 1,481 | 148 | 週次 | 4 | 2026-11-28 | 2026-12-06 | 2026-12-10 | MIT |
 | [OpenTESArena](entries/other/afritz1-opentesarena.md) ⚑ | 1,473 | 94 | 毎日 | 65 | 2026-12-09 | 2026-12-09 | 2026-12-10 | MIT |
+| [MacTools](entries/other/mactools-app-mactools.md) ⚑ | 1,465 | 86 | 毎日 | 37 | 2026-12-07 | 2026-12-10 | 2026-12-10 | GPL-3.0 |
 | [Motion Video Kit](entries/other/echris6-motion-video-kit.md) ⚑ | 1,413 | 126 | 月次 | 0 | 2026-10-14 | 2026-11-16 | 2026-12-10 | MIT |
 | [LocalThings](entries/other/mbillow-localthings.md) ⚑ | 1,383 | 141 | 毎日 | 100+ | 2026-11-15 | 2026-11-17 | 2026-12-10 | MIT |
 | [Hydrogen](entries/other/hydrogen-music-hydrogen.md) ⚑ | 1,364 | 187 | 月次 | 0 | 2026-11-27 | 2026-11-28 | 2026-12-10 | GPL-2.0 |
@@ -2739,9 +2740,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（530）
+## 記事（532）
 
-### 記事（445）
+### 記事（447）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -3121,6 +3122,7 @@
 - **[カブアンドは赤字？決算を目論見書で読む｜第2期は13.5億円の赤字、第3期の中間期は営業黒字4.1億円に](articles/2026-11-26-author-2-13.5-3-4.1.md)** ⚑
 - **[クマムシの生存能力になぞらえたAIスキル紹介投稿](articles/2026-11-11-author-ai.md)** ⚑
 - **[ゲームNPCに会話・記憶・音声を加えるための8つのオープンソースプロジェクト](articles/2026-11-07-author-npc-8.md)**
+- **[コーディングエージェントを信頼するための7つの手順](articles/2026-11-13-author-7.md)** ⚑
 - **[ジェンスン・フアンがCNNで語ったAIを使った学習と回答の比較](articles/2025-07-13-cnn-cnn-ai.md)** ⚑  CNN
 - **[スマホ操作をLLMに任せよう：LLMに「押させる」前に決めたこと](articles/2026-09-30-author-llm-llm.md)** ⚑
 - **[タマホームの保険金不正請求——火災保険の写真の使い回し・水増しの手口と、「第二のビッグモーター事件」といわれる理由](articles/2026-11-13-author-3e53a65d.md)** ⚑
@@ -3158,6 +3160,7 @@
 - **[富士通、Fujitsu Kozuchi PHOTONとフルスクラッチLLMを発表](articles/2026-12-04-author-fujitsu-kozuchi-photon-llm.md)** ⚑
 - **[情報漏洩対策は「兆候」を見張ることから——不正アクセス対策と、Zabbixで当社が監視していること](articles/2026-11-13-author-zabbix.md)** ⚑
 - **[数学の勉強のKnowledge Tracingと個人別ロードマップの検証](articles/2026-10-22-author-knowledge-tracing.md)** ⚑
+- **[敵対的なAIコードレビューより実証的検証と形式検証を重視するというLauren Tanの見解](articles/2026-11-03-author-ai-lauren-tan.md)**
 - **[文字起こしAI「Haas-ja-v1.0」とは——使い方と弱点](articles/2026-11-03-author-ai-haas-ja-v1.0.md)** ⚑
 - **[業務エージェントの共通基盤と用途別テンプレート](articles/2026-11-07-mike-gannotti-5de4a7af.md)** ⚑  Mike Gannotti
 - **[業務手順の構築と運用でエージェントの役割を分ける提案](articles/2026-10-09-bernat-vadell-b4c1fb04.md)** ⚑  Bernat Vadell
@@ -3995,6 +3998,7 @@
 - [カブアンドの証券口座はなぜ大和コネクト証券だけなのか｜100万口座を広告で集めたらいくらか、カブアンドへの見返りは何かを考える](articles/2026-11-07-author-100.md) — unverified / 100万口座に対する広告費換算は一般的な獲得単価を当てはめた概算で、実際の口座獲得費用や契約上の対価を示すものではない。両社間の費用負担・手数料・対価は、確認した資料では不明。
 - [カブアンドは赤字？決算を目論見書で読む｜第2期は13.5億円の赤字、第3期の中間期は営業黒字4.1億円に](articles/2026-11-26-author-2-13.5-3-4.1.md) — unverified / 記事の「広告宣伝費や外注費の見直しによって改善」という説明は会社資料の記載に沿うが、会社自身の説明であり独立した因果検証ではない。第3期中間期は半年分で、通期の黒字は未確定。半年実績を年換算した売上の見通しは記事筆者の推測。
 - [クマムシの生存能力になぞらえたAIスキル紹介投稿](articles/2026-11-11-author-ai.md) — unverified / 「2027年までに多くの仕事が消える」という予測、AIスキルが雇用を守るという含意、各ツールの成果は投稿内の主張であり、確認した一次資料では裏付けられない。Google Workspace CLIについても、投稿の「Google Workspace CLI」という名称とREADMEの当該CLIの位置づけには変更があり、READMEはコミュニティ製CLIと説明し、Google公式CLIへの移行案内を掲示している。
+- [コーディングエージェントを信頼するための7つの手順](articles/2026-11-13-author-7.md) — unverified / 手順の有効性、実用性、再現性は独立に検証されていない。月約11,000件のPRと差し戻し率約0.5%は紹介元がLauren Tan側の報告として伝えた数値であり、独立実測ではない。
 - [ジェンスン・フアンがCNNで語ったAIを使った学習と回答の比較](articles/2025-07-13-cnn-cnn-ai.md) — unverified / 認知能力の向上は本人の自己評価。学習効果、複数のAIによる相互批評の精度向上、引用投稿が述べる認知能力の低下や格差拡大は、この資料では実証されていない。
 - [スマホ操作をLLMに任せよう：LLMに「押させる」前に決めたこと](articles/2026-09-30-author-llm-llm.md) — unverified / 工数削減率や所要時間、検出数などの数値は登壇資料に記載された社内記録であり、独立した検証結果ではない。資料中でも一部の記録は請求明細と未照合、または下限値と説明されている。
 - [タマホームの保険金不正請求——火災保険の写真の使い回し・水増しの手口と、「第二のビッグモーター事件」といわれる理由](articles/2026-11-13-author-3e53a65d.md) — unverified / 記事公開時点でタマホームは調査中で、個別の不正内容を公表していない。件数・金額・他支店への広がりは報道に基づく疑いであり、確定した全容ではない。筆者の「写真の重複を調べる仕組みがあれば早く気づけた可能性」は筆者の見解。タマホームは2026年11月14日付の公表で全国調査と保険代理業の廃業に向けた申し入れを説明し、11月26日には特別調査委員会を設置した。
@@ -5178,6 +5182,7 @@
 - [Bonfire](entries/other/rafaelbarbosatec-bonfire.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [Sakuga VFX](entries/other/finktheartist-sakuga-vfx.md) — unverified / 作者はheadless Chromiumでの確認を報告していますが、Safari・Firefox・実機スマートフォン・スクリーンリーダーでは未確認と記載しています。エフェクト用canvasは最前面に表示され、モーダルやsticky headerに重なる場合があります。
 - [OpenTESArena](entries/other/afritz1-opentesarena.md) — unverified / 公式READMEの記載に基づくナレッジ記事。実用性や手順の再現性は独立確認していない。ゲーム本編のアセットは配布されず、別途入手が必要。
+- [MacTools](entries/other/mactools-app-mactools.md) — unverified / 投稿にある「SwiftUI + AppKitで開発」「数十項目」という記述は、添付READMEでは確認できない。READMEのリポジトリ本文と、そこに記載されたリリース・ダウンロード先の所有者表記も異なる（mactools-app / ggbond268）。対象版との関係は添付情報だけでは確定できない。
 - [Motion Video Kit](entries/other/echris6-motion-video-kit.md) — unverified / スター1366・フォーク121に対し、コミットは90日で7件（作成2026-09-27、最終push 2026-10-14）で、X投稿経由の注目が先行した可能性がある。作例3本の動画・レンダー結果はリポジトリに含まれず（git tree に mp4 等なし）、成果物品質は第三者が確認できない。効果測定・ベンチマークはなく、効果は作者の自己申告の範囲。HyperFrames でのレンダリング（component-lab.html の npx 手順）は当方では未実行。
 - [LocalThings](entries/other/mbillow-localthings.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [Hydrogen](entries/other/hydrogen-music-hydrogen.md) — unverified / 一次資料で未確認: 依存関係。
