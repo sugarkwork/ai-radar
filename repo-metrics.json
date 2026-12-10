@@ -11620,6 +11620,20 @@
       "stars": 3976,
       "updated": "2026-12-09"
     },
+    "jamesstringer90/appsandbox": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-10T12:08:06Z",
+      "forks": 132,
+      "last_release": "v0.1.15",
+      "last_release_at": "2026-12-05",
+      "open_issues": 58,
+      "size_kb": 258005,
+      "stars": 1136,
+      "updated": "2026-12-10"
+    },
     "jammaru/sakutto": {
       "archived": false,
       "commit_cadence": "daily",
@@ -11759,6 +11773,20 @@
       "size_kb": 34477,
       "stars": 30,
       "updated": "2026-12-07"
+    },
+    "javawock7618/comfyui-h3-context-chain": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 12,
+      "commits_90d": 12,
+      "fetched_at": "2026-12-10T12:08:10Z",
+      "forks": 1,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 192,
+      "stars": 6,
+      "updated": "2026-12-08"
     },
     "javierbyte/img2css": {
       "archived": false,
@@ -13412,6 +13440,20 @@
       "stars": 6138,
       "updated": "2026-10-20"
     },
+    "lakr233/assppweb": {
+      "archived": true,
+      "commit_cadence": "monthly",
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "fetched_at": "2026-12-10T12:08:13Z",
+      "forks": 715,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 3,
+      "size_kb": 2079,
+      "stars": 4145,
+      "updated": "2026-10-20"
+    },
     "lakr233/vphone-cli": {
       "archived": false,
       "commit_cadence": "daily",
@@ -13719,6 +13761,20 @@
       "size_kb": 152498,
       "stars": 9766,
       "updated": "2026-12-09"
+    },
+    "leduardo99/diorama": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 8,
+      "commits_90d": 64,
+      "fetched_at": "2026-12-10T12:08:16Z",
+      "forks": 6,
+      "last_release": "v0.2.0",
+      "last_release_at": "2026-10-26",
+      "open_issues": 16,
+      "size_kb": 18773,
+      "stars": 32,
+      "updated": "2026-12-10"
     },
     "lee-xeo/claude-cage": {
       "archived": false,
@@ -14084,6 +14140,20 @@
       "stars": 4259,
       "updated": "2026-12-08"
     },
+    "lingjingmaster/shadowrocket-rules": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 1,
+      "commits_90d": 24,
+      "fetched_at": "2026-12-10T12:08:19Z",
+      "forks": 180,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 47,
+      "stars": 1608,
+      "updated": "2026-11-18"
+    },
     "liquid4all/cookbook": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -14349,6 +14419,20 @@
       "size_kb": 60904,
       "stars": 32911,
       "updated": "2026-12-07"
+    },
+    "loverain1997/h3-autovideo-skillpack": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-10T12:08:21Z",
+      "forks": 8,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 38713,
+      "stars": 82,
+      "updated": "2026-12-10"
     },
     "lovisdotio/motion2code": {
       "archived": false,
@@ -14714,6 +14798,20 @@
       "stars": 8829,
       "updated": "2026-07-05"
     },
+    "mactools-app/mactools": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 37,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-10T12:08:24Z",
+      "forks": 86,
+      "last_release": "v2.2.5",
+      "last_release_at": "2026-12-07",
+      "open_issues": 44,
+      "size_kb": 80148,
+      "stars": 1465,
+      "updated": "2026-12-07"
+    },
     "magicapple123/resumeforge": {
       "archived": false,
       "commit_cadence": "daily",
@@ -14979,6 +15077,34 @@
       "size_kb": 14801,
       "stars": 3963,
       "updated": "2026-09-08"
+    },
+    "marselnenaj/tachyon": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 33,
+      "commits_90d": 33,
+      "fetched_at": "2026-12-10T12:08:27Z",
+      "forks": 20,
+      "last_release": "v0.1.10",
+      "last_release_at": "2026-12-10",
+      "open_issues": 3,
+      "size_kb": 6656,
+      "stars": 305,
+      "updated": "2026-12-10"
+    },
+    "marswaveai/listenhub-cli": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "fetched_at": "2026-12-10T12:08:30Z",
+      "forks": 5,
+      "last_release": "v0.0.14",
+      "last_release_at": "2026-06-30",
+      "open_issues": 2,
+      "size_kb": 551,
+      "stars": 66,
+      "updated": "2026-12-02"
     },
     "masonmosen/muse-video-prompt-skill": {
       "archived": false,
@@ -15456,6 +15582,20 @@
       "stars": 194,
       "updated": "2026-11-21"
     },
+    "miaai-lab/qwen4-35b-nvidia-gpus-one-click-install": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "fetched_at": "2026-12-10T12:08:32Z",
+      "forks": 5,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 3,
+      "size_kb": 730,
+      "stars": 72,
+      "updated": "2026-12-07"
+    },
     "mic-dkfz/nnunet": {
       "archived": false,
       "commit_cadence": "daily",
@@ -15497,6 +15637,20 @@
       "size_kb": 11121,
       "stars": 5428,
       "updated": "2026-12-10"
+    },
+    "michaelheina/threejs-cinematic-skill-for-agents": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "fetched_at": "2026-12-10T12:08:34Z",
+      "forks": 28,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 1,
+      "size_kb": 5037,
+      "stars": 239,
+      "updated": "2026-12-04"
     },
     "micropython/micropython": {
       "archived": false,
@@ -15693,6 +15847,20 @@
       "size_kb": 69381,
       "stars": 15636,
       "updated": "2026-10-21"
+    },
+    "microsoft/sanddance": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 17,
+      "commits_90d": 28,
+      "fetched_at": "2026-12-10T12:08:37Z",
+      "forks": 582,
+      "last_release": "v3",
+      "last_release_at": "2022-08-03",
+      "open_issues": 98,
+      "size_kb": 72462,
+      "stars": 7167,
+      "updated": "2026-12-09"
     },
     "microsoft/skill-recorder": {
       "archived": false,
@@ -16281,6 +16449,20 @@
       "size_kb": 1155054,
       "stars": 30271,
       "updated": "2026-12-09"
+    },
+    "moeru-ai/airi": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-10T12:08:40Z",
+      "forks": 5279,
+      "last_release": "v0.16.0",
+      "last_release_at": "2026-12-04",
+      "open_issues": 339,
+      "size_kb": 654406,
+      "stars": 52229,
+      "updated": "2026-12-10"
     },
     "mofan6/moect": {
       "archived": false,
@@ -17374,6 +17556,20 @@
       "stars": 58498,
       "updated": "2026-12-08"
     },
+    "nima2qisi2/image2.6-playground-public": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 30,
+      "commits_90d": 30,
+      "fetched_at": "2026-12-10T12:08:44Z",
+      "forks": 12,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 399414,
+      "stars": 66,
+      "updated": "2026-12-04"
+    },
     "nirdiamant/agents-towards-production": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -17764,6 +17960,20 @@
       "open_issues": 73,
       "size_kb": 64469,
       "stars": 565,
+      "updated": "2026-12-09"
+    },
+    "nvidiagameworks/kaolin": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 6,
+      "commits_90d": 8,
+      "fetched_at": "2026-12-10T12:08:47Z",
+      "forks": 628,
+      "last_release": "v0.18.0",
+      "last_release_at": "2025-08-08",
+      "open_issues": 19,
+      "size_kb": 147969,
+      "stars": 5204,
       "updated": "2026-12-09"
     },
     "nvlabs/longlive": {
@@ -18311,6 +18521,20 @@
       "size_kb": 6521,
       "stars": 1214,
       "updated": "2026-11-30"
+    },
+    "op7418/guizang-game-skill": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "fetched_at": "2026-12-10T12:08:49Z",
+      "forks": 89,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 3,
+      "size_kb": 95749,
+      "stars": 575,
+      "updated": "2026-11-11"
     },
     "op7418/guizang-ppt-skill": {
       "archived": false,
