@@ -138,6 +138,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121070293611430183)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Chlience/yt-dlp-tauri>。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2121118760430174577)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121082216579322175)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121077421961294061)
@@ -145,6 +147,8 @@
 - [X: amiaoapp の投稿](https://x.com/amiaoapp/status/2130189263266553959)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121117102065013096)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121109552368402432)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121102002415435869)
@@ -164,11 +168,15 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Niko1221/Strata>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Pi-LoRA>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121118735662735847)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 記事。
 - [X: Multi_Serio_Ai の投稿](https://x.com/Multi_Serio_Ai/status/2129681538501722582)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121084889701441963)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/SyzygyResearch/Mach-Boom>。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121119584745136253)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Leviwoyun/status/2121092797277294861>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121093455481041332)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Leviwoyun/status/2121092797277294861>。
@@ -186,6 +194,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/pentacoxian-dev/drama3-expressive-medium-GGUF>。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2130401283232403800)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: EianLu の投稿](https://x.com/EianLu/status/2121120443260424268)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/EianLu/status/2120739487554957633>。
 - [X: CEO_Vlad の投稿](https://x.com/CEO_Vlad/status/2130278748117520591)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Botan_cr の投稿](https://x.com/Botan_cr/status/2130145108477767737)
