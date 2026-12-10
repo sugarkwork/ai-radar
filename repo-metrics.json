@@ -3654,6 +3654,20 @@
       "stars": 14941,
       "updated": "2026-10-09"
     },
+    "burntgogi/qwen4-35b-lang-output": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 12,
+      "commits_90d": 12,
+      "fetched_at": "2026-12-10T11:38:06Z",
+      "forks": 5,
+      "last_release": "v0.3.0",
+      "last_release_at": "2026-12-09",
+      "open_issues": 0,
+      "size_kb": 3282,
+      "stars": 30,
+      "updated": "2026-12-09"
+    },
     "butzyung/systemanimatoronline": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -3681,6 +3695,20 @@
       "size_kb": 288,
       "stars": 0,
       "updated": "2026-10-24"
+    },
+    "byoungd/up": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 12,
+      "commits_90d": 39,
+      "fetched_at": "2026-12-10T11:38:09Z",
+      "forks": 7071,
+      "last_release": "v1.1.0",
+      "last_release_at": "2026-11-25",
+      "open_issues": 21,
+      "size_kb": 175221,
+      "stars": 71351,
+      "updated": "2026-11-25"
     },
     "bytebytegohq/system-design-101": {
       "archived": false,
@@ -4340,6 +4368,20 @@
       "stars": 288,
       "updated": "2026-12-05"
     },
+    "chlience/yt-dlp-tauri": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 1,
+      "commits_90d": 2,
+      "fetched_at": "2026-12-10T11:38:11Z",
+      "forks": 28,
+      "last_release": "v0.1.13",
+      "last_release_at": "2026-07-14",
+      "open_issues": 8,
+      "size_kb": 2309,
+      "stars": 427,
+      "updated": "2026-12-07"
+    },
     "chrishkai/chrishkai-video": {
       "archived": false,
       "commit_cadence": "daily",
@@ -4633,6 +4675,20 @@
       "size_kb": 107,
       "stars": 1,
       "updated": "2026-11-18"
+    },
+    "cnzhihao/qwen4local": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "fetched_at": "2026-12-10T11:38:13Z",
+      "forks": 2,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 153,
+      "stars": 34,
+      "updated": "2026-12-05"
     },
     "cocoon-ai/architecture-diagram-generator": {
       "archived": false,
@@ -5670,6 +5726,20 @@
       "stars": 25141,
       "updated": "2026-11-03"
     },
+    "dengxibo/sumatrapdf-plus": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-10T11:38:16Z",
+      "forks": 51,
+      "last_release": "3.7.147",
+      "last_release_at": "2026-12-10",
+      "open_issues": 44,
+      "size_kb": 361211,
+      "stars": 1052,
+      "updated": "2026-12-10"
+    },
     "depthanything/depth-anything-v2": {
       "archived": false,
       "commit_cadence": "stale",
@@ -5739,6 +5809,20 @@
       "size_kb": 12479,
       "stars": 2550,
       "updated": "2026-12-09"
+    },
+    "devlikemasta/bureau-des-agents": {
+      "archived": false,
+      "commit_cadence": "stale",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "fetched_at": "2026-12-10T11:38:20Z",
+      "forks": 35,
+      "last_release": "v0.1.0",
+      "last_release_at": "2026-10-14",
+      "open_issues": 7,
+      "size_kb": 19224,
+      "stars": 77,
+      "updated": "2026-10-14"
     },
     "devvmhq/devvm": {
       "archived": false,
@@ -6510,6 +6594,20 @@
       "stars": 5454,
       "updated": "2026-12-09"
     },
+    "echo-loop/echo-loop": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-10T11:38:22Z",
+      "forks": 531,
+      "last_release": "v1.0.49",
+      "last_release_at": "2026-11-21",
+      "open_issues": 48,
+      "size_kb": 49125,
+      "stars": 5152,
+      "updated": "2026-12-10"
+    },
     "echris6/motion-video-kit": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -6523,6 +6621,20 @@
       "size_kb": 68,
       "stars": 1493,
       "updated": "2026-10-14"
+    },
+    "edge0-ai/edge0": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-10T11:38:25Z",
+      "forks": 1871,
+      "last_release": "v0.3.2",
+      "last_release_at": "2026-11-28",
+      "open_issues": 14,
+      "size_kb": 55880,
+      "stars": 11907,
+      "updated": "2026-12-01"
     },
     "edgesentry/ontographia": {
       "archived": false,
@@ -7798,6 +7910,20 @@
       "stars": 195,
       "updated": "2026-12-03"
     },
+    "flashml-org/freevideo": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-10T11:38:28Z",
+      "forks": 878,
+      "last_release": "v0.6.25",
+      "last_release_at": "2026-12-08",
+      "open_issues": 1117,
+      "size_kb": 77240,
+      "stars": 6166,
+      "updated": "2026-12-08"
+    },
     "flaxengine/flaxengine": {
       "archived": false,
       "commit_cadence": "daily",
@@ -8357,6 +8483,20 @@
       "size_kb": 138,
       "stars": 2,
       "updated": "2026-11-07"
+    },
+    "geekan/howtolivelonger": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "fetched_at": "2026-12-10T11:38:31Z",
+      "forks": 2433,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 46,
+      "size_kb": 6380,
+      "stars": 36385,
+      "updated": "2026-10-22"
     },
     "geerlingguy/internet-pi": {
       "archived": false,
@@ -9113,6 +9253,20 @@
       "size_kb": 14549,
       "stars": 6492,
       "updated": "2026-12-02"
+    },
+    "google/anneal": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-10T11:38:34Z",
+      "forks": 87,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 533,
+      "size_kb": 317200,
+      "stars": 3168,
+      "updated": "2026-12-10"
     },
     "google/artemis": {
       "archived": false,
@@ -10178,6 +10332,20 @@
       "stars": 9005,
       "updated": "2026-12-09"
     },
+    "higurashi-ai/haru": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "fetched_at": "2026-12-10T11:38:37Z",
+      "forks": 123,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 17,
+      "size_kb": 1083,
+      "stars": 1337,
+      "updated": "2026-12-08"
+    },
     "hikkian/shura": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -10387,6 +10555,20 @@
       "size_kb": 4219,
       "stars": 928,
       "updated": "2026-10-04"
+    },
+    "hslion111/qwen4-35b-8gb-vram-tuning": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 10,
+      "commits_90d": 10,
+      "fetched_at": "2026-12-10T11:38:39Z",
+      "forks": 0,
+      "last_release": "v1.5",
+      "last_release_at": "2026-12-10",
+      "open_issues": 0,
+      "size_kb": 7571,
+      "stars": 5,
+      "updated": "2026-12-10"
     },
     "huami1314/gestaltx": {
       "archived": false,
@@ -10626,6 +10808,20 @@
       "stars": 162,
       "updated": "2026-12-04"
     },
+    "hyperionaidev/smolmaxxing": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-10T11:38:42Z",
+      "forks": 90,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 2,
+      "size_kb": 10262,
+      "stars": 1236,
+      "updated": "2026-12-06"
+    },
     "hypit-ai/hypit": {
       "archived": false,
       "commit_cadence": "weekly",
@@ -10723,6 +10919,20 @@
       "size_kb": 3198,
       "stars": 12018,
       "updated": "2026-12-07"
+    },
+    "ibm/plex": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 3,
+      "commits_90d": 8,
+      "fetched_at": "2026-12-10T11:38:45Z",
+      "forks": 626,
+      "last_release": "@ibm/plex-sans@1.3.6",
+      "last_release_at": "2026-11-18",
+      "open_issues": 90,
+      "size_kb": 2467299,
+      "stars": 11838,
+      "updated": "2026-12-03"
     },
     "ibotpeaches/apktool": {
       "archived": false,
@@ -11116,6 +11326,20 @@
       "stars": 265,
       "updated": "2026-11-24"
     },
+    "isjiamu/gzh-design-skill": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "fetched_at": "2026-12-10T11:38:47Z",
+      "forks": 512,
+      "last_release": "v1.0.0",
+      "last_release_at": "2026-07-06",
+      "open_issues": 15,
+      "size_kb": 233,
+      "stars": 4607,
+      "updated": "2026-10-21"
+    },
     "isl-org/open3d": {
       "archived": false,
       "commit_cadence": "monthly",
@@ -11255,6 +11479,20 @@
       "size_kb": 28699,
       "stars": 549,
       "updated": "2026-12-04"
+    },
+    "jackwener/opencli": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 29,
+      "commits_90d": 100,
+      "fetched_at": "2026-12-10T11:38:49Z",
+      "forks": 3319,
+      "last_release": "v2.1.0",
+      "last_release_at": "2026-12-09",
+      "open_issues": 374,
+      "size_kb": 22170,
+      "stars": 33066,
+      "updated": "2026-12-09"
     },
     "jackyzha0/quartz": {
       "archived": false,
