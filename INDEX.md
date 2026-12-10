@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2867 件 — リポジトリ 2108, リンク集 153, 記事 536, モデル 55, プロンプト 15 / ⚑ 要確認 2456 件
+収録 2869 件 — リポジトリ 2110, リンク集 153, 記事 536, モデル 55, プロンプト 15 / ⚑ 要確認 2458 件
 
-## リポジトリ（2108）
+## リポジトリ（2110）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（628）
+### その他（629）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -330,6 +330,7 @@
 | [Kernarium](entries/other/imxieyi-kernarium.md) ⚑ | 3,396 | 363 | 毎日 | 100+ | 2026-12-01 | 2026-12-05 | 2026-12-10 | GPL-2.0 |
 | [HolyArrs](entries/other/holyarrs-holyarrs.md) ⚑ | 3,380 | 228 | 毎日 | 100+ | 2026-12-05 | 2026-12-05 | 2026-12-10 | AGPL-3.0 |
 | [Murder Engine](entries/other/isadorasophia-murder.md) ⚑ | 3,354 | 97 | 毎日 | 35 | 2026-11-22 | 2026-11-22 | 2026-12-10 | MIT |
+| [Apex Neural Rendering (ANR)](entries/other/apex-compute-anr.md) ⚑ | 3,351 | 82 | 週次 | 18 | 2026-11-19 | 2026-12-10 | 2026-12-10 | unknown |
 | [videofetch（videodl）](entries/other/charlespikachu-videodl.md) ⚑ | 3,345 | 540 | 毎日 | 29 | 2026-12-03 | 2026-12-04 | 2026-12-10 | unknown |
 | [Zrythm](entries/other/zrythm-zrythm.md) ⚑ | 3,230 | 157 | 毎日 | 100+ | 2026-12-03 | 2026-12-04 | 2026-12-10 | unknown |
 | [TotalSegmentator](entries/other/wasserth-totalsegmentator.md) ⚑ | 3,202 | 515 | 週次 | 6 | 2026-11-25 | 2026-11-30 | 2026-12-10 | Apache-2.0 |
@@ -980,7 +981,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-10 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-10 | unknown |
 
-### エージェント基盤・スキル集（220）
+### エージェント基盤・スキル集（221）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1086,6 +1087,7 @@
 | [CyberStrikeAI](entries/agent-framework/aipentest-cyberstrikeai.md) ⚑ | 8,964 | 2,059 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-10 | Apache-2.0 |
 | [MiroThinker](entries/agent-framework/miromindai-mirothinker.md) ⚑ | 8,457 | 648 | 停滞 | 0 | 2026-07-06 | 2026-11-26 | 2026-12-10 | Apache-2.0 |
 | [Codex plugin examples](entries/agent-framework/openai-plugins.md) ⚑ | 8,424 | 1,125 | 週次 | 4 | 2026-11-18 | 2026-11-28 | 2026-12-10 | unknown |
+| [Robin](entries/agent-framework/apurvsinghgautam-robin.md) ⚑ | 8,314 | 1,556 | 月次 | 0 | 2026-10-03 | 2026-12-10 | 2026-12-10 | MIT |
 | [ccch1mneyyy/dsh-TUI](entries/agent-framework/ccch1mneyyy-dsh-tui.md) ⚑ | 8,156 | 387 | 毎日 | 63 | 2026-11-23 | 2026-11-23 | 2026-12-10 | MIT |
 | [HKUDS/AgentPilot](entries/agent-framework/hkuds-agentpilot.md) ⚑ | 8,132 | 953 | 週次 | 4 | 2026-11-12 | 2026-11-23 | 2026-12-10 | MIT |
 | [Rune](entries/agent-framework/anomalyco-rune.md) ⚑ | 7,875 | 339 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-10 | MIT |
@@ -3597,6 +3599,7 @@
 - [CyberStrikeAI](entries/agent-framework/aipentest-cyberstrikeai.md) — unverified / 認可前提: README と security-model.md が「所有または明示的に許可されたシステムにのみ使用」と明記する高権限ツール。WebShell 管理・内蔵 C2（リスナー、暗号化ビーコン、セッション、ペイロード生成）・Metasploit / mimikatz / responder などのポストエクスプロイト系レシピを含み、認可なき標的への実行は違法行為になり得る。実装上の注意として、security-model.md は「c2.enabled: false unless required」を本番基準とする一方、リポジトリ同梱の config.example.yaml は `c2: enabled: true`（省略時も既定で有効とのコメント付き）であり、既定値の解釈が文書間で一致しない。HTTP API はトークンをクエリ文字列でも受け付けるため、ログ経由の漏えいに注意。プロンプトインジェクションは標的側の応答がエージェントのツール選択に影響し得る脅威として security-model.md 自身が挙げている。未検証範囲: 有効性（検出率・成功率）の第三者実測は無く、README の網羅性主張とベンチマーク非公開のまま。実運用での誤検知率、C2/WebShell の検知回避性能、マルチエージェント編成の品質は未確認。
 - [MiroThinker](entries/agent-framework/miromindai-mirothinker.md) — unverified / Benchmark scores and capability claims are reported by the project README; they have not been independently verified. The supplied README excerpt does not include the Quick Start instructions, so setup steps and runtime requirements could not be confirmed.
 - [Codex plugin examples](entries/agent-framework/openai-plugins.md) — unverified / ライセンスはGitHub API上でunknown。 GitHub APIでライセンスを確認できていません。
+- [Robin](entries/agent-framework/apurvsinghgautam-robin.md) — unverified / READMEの記述を根拠に登録。実際の環境での動作、調査の精度・実用性・再現性は確認していません。Docker起動後に開くUIのアドレスは、提供されたREADME本文では確認できません。
 - [ccch1mneyyy/dsh-TUI](entries/agent-framework/ccch1mneyyy-dsh-tui.md) — unverified / 「DSH公式推薦」は投稿の主張で公式根拠未確認。DeepSeek公式配布と断定せず、CLI操作は未実行。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [HKUDS/AgentPilot](entries/agent-framework/hkuds-agentpilot.md) — unverified / Terminal-Bench 63.8%・AIME改善はREADMEの自己報告。9B戦略モデルの重みの取得方法は原チェックで確認できていない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Rune](entries/agent-framework/anomalyco-rune.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -5147,6 +5150,7 @@
 - [Kernarium](entries/other/imxieyi-kernarium.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文はAndroidシミュレーターがTestFlightで公開中と述べるが、READMEではAndariumはApp Storeから削除され、現在App Storeで入手できないと記載。 投稿文の「AndroidシミュレーターがTestFlightで公開中」という記述は、READMEの「App Storeから削除され、現在ダウンロードできない」という説明と食い違う。READMEではAltStoreまたはSideStoreによるサイドロード手順を案内している。Docker、Linuxデスクトップ、Wine/Proton、Androidなどの動作・速度は作者の説明であり、独立した実機検証結果ではない。汎用Linuxアプリは開発初期で、リリース可能な状態ではないとREADMEに記載。
 - [HolyArrs](entries/other/holyarrs-holyarrs.md) — unverified / 容量・メモリの比較値はREADME記載の作者測定で、独立確認していない。投稿では約15 MB・約140 MBとされるが、READMEの記載はダウンロード約16.1 MB、アイドル時約95 MiB（別の比較表では約140 MiB）で、測定条件・版も異なる。実用時の動作や再現性は未確認。
 - [Murder Engine](entries/other/isadorasophia-murder.md) — unverified / 開発中のエンジンで大きな変更や破壊的変更が予想されるとREADMEに記載。コンソール対応は進行中で、Web・モバイルの公式サポート予定はないとされる。
+- [Apex Neural Rendering (ANR)](entries/other/apex-compute-anr.md) — unverified / ANR FGはREADMEでベータ版とされている。性能や画質の独立検証はしていない。ソースコードは「coming soon」と記載され、ライセンスは確認できない。 GitHub APIでライセンスを確認できていません。
 - [videofetch（videodl）](entries/other/charlespikachu-videodl.md) — unverified / READMEは商用利用禁止と説明している。ライセンスバッジはPolyForm Noncommercial 1.0.0だが、測定値のGitHub API licenseはunknown。配布ライセンスの適用条件はLICENSE本文で未確認。対応プラットフォームやAPIは版により変更される。 GitHub APIでライセンスを確認できていません。
 - [Zrythm](entries/other/zrythm-zrythm.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [TotalSegmentator](entries/other/wasserth-totalsegmentator.md) — unverified / 一次資料で未確認: 有効性・依存関係。

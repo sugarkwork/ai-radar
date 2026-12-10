@@ -1,5 +1,5 @@
 {
-  "count": 2867,
+  "count": 2869,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9733,6 +9733,37 @@
       "fetched_at": "2026-11-28T12:16:42.277370+00:00",
       "path": "entries/agent-framework/openai-plugins.md",
       "summary": "Codexのプラグイン構成例を参照できます。READMEでは、Figma連携、Notionでの計画・調査・会議・知識整理、iOS/macOS/Web開発、Expo、Netlify、Remotion、Google Slides向けの例を紹介しています。"
+    },
+    {
+      "name": "Robin",
+      "genre": "agent-framework",
+      "url": "https://github.com/apurvsinghgautam/robin",
+      "repo": "apurvsinghgautam/robin",
+      "license": "MIT",
+      "stars": 8314,
+      "language": "Python",
+      "created": "2025-04-08",
+      "updated": "2026-10-03",
+      "forks": 1556,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 31175,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記述を根拠に登録。実際の環境での動作、調査の精度・実用性・再現性は確認していません。Docker起動後に開くUIのアドレスは、提供されたREADME本文では確認できません。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121184043391672507"
+      ],
+      "fetched_at": "2026-12-10T17:20:27.557797+00:00",
+      "path": "entries/agent-framework/apurvsinghgautam-robin.md",
+      "summary": "公式READMEは、LLMで検索クエリを改善し、ダークウェブ検索エンジンの検索結果を絞り込み、調査概要を作成するツールと説明しています。StreamlitのWeb UI、MCP経由の利用、調査内容に基づく追加質問、提案された検索語での追加調査も記載されています。これらはREADMEの説明であり、調査精度や効果を独立に確"
     },
     {
       "type": "repo",
@@ -59289,6 +59320,37 @@
       "fetched_at": "2026-11-22T14:08:46.827448+00:00",
       "path": "entries/other/isadorasophia-murder.md",
       "summary": "FNAベースのピクセルアート向けECSゲームエンジン。Linux、macOS、Windows向けのゲームを対象にでき、Steam DeckもLinuxに含むとREADMEは説明しています。"
+    },
+    {
+      "name": "Apex Neural Rendering (ANR)",
+      "genre": "other",
+      "url": "https://github.com/apex-compute/ANR",
+      "repo": "apex-compute/ANR",
+      "license": "unknown",
+      "stars": 3351,
+      "language": "C++",
+      "created": "2026-11-11",
+      "updated": "2026-11-19",
+      "forks": 82,
+      "open_issues": 54,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 814,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ANR FGはREADMEでベータ版とされている。性能や画質の独立検証はしていない。ソースコードは「coming soon」と記載され、ライセンスは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121182540534874418"
+      ],
+      "fetched_at": "2026-12-10T17:20:03.542889+00:00",
+      "path": "entries/other/apex-compute-anr.md",
+      "summary": "ANR FGはゲームにフレーム生成を追加するベータ版コンポーネント。READMEによると、NVIDIA GeForce RTX 20～50シリーズ、GTX 16シリーズ、AMD Radeon RX 5000～9000シリーズ、Steam Deck、Intel Arc A/Bシリーズに対応し、Windows 10/11お"
     },
     {
       "name": "videofetch（videodl）",
