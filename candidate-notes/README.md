@@ -37,6 +37,13 @@
 - [X: threejs の投稿](https://x.com/threejs/status/2130184534595621218)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/korodesign/status/2130183293438243168>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121158673347305562)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/trq212/status/2117670540148347273>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/trq212/status/2117670540148347273>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121158661628399671)
+  - 公開に必須の根拠がそろっていません。 照合済み参照先: <https://x.com/poteto/status/2117437607940681849>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121158649884406254)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121151115240898713)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121105847518671323)
@@ -229,6 +236,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121084889701441963)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/SyzygyResearch/Mach-Boom>。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121157493917352156)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 元画像を確認できず、画像内の内容は未検証です。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121155639200350270)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121120745661374616)
