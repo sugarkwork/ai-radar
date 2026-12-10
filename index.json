@@ -1,5 +1,5 @@
 {
-  "count": 2851,
+  "count": 2854,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18464,6 +18464,24 @@
       "path": "articles/2026-10-26-author-node2shell-brotli-flaw-triggers-patching-across-microsoft-node.js-python-package.md"
     },
     {
+      "name": "NotionのFireworks AIインシデントに関するセキュリティ告知",
+      "genre": "article",
+      "url": "https://www.notion.com/en-gb/security/advisories/security-incident-involving-a-third-party-ai-vendor",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある日建設計の確認や顧客連絡先氏名の流出は、この告知では確認できない。告知によると、影響データにはNotion AIのInsights機能で使われたチャット記録が含まれ、その大半は投稿者やワークスペースを特定できない状態だった。告知はNotionの説明であり、個別の顧客への影響は告知だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/awe0_io/status/2121166807767687667"
+      ],
+      "fetched_at": "2026-12-10T12:40:21.344668+00:00",
+      "path": "articles/2026-11-12-author-notion-fireworks-ai.md"
+    },
+    {
       "name": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
       "genre": "article",
       "url": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/",
@@ -19323,6 +19341,24 @@
       ],
       "fetched_at": "2026-12-04T11:30:11.703682+00:00",
       "path": "articles/2026-11-21-author-speech-emotion-recognition-across-languages-prosodic-patterns-and-self-supervise.md"
+    },
+    {
+      "name": "Stop Picking Models and Spend Less with Viktor (Full Guide)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2121163751709626368",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "月30ドルの節約と作業時間の短縮は著者の自己申告で、独立検証された結果ではありません。記事はViktorとの有料パートナーシップです。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/gippp69/status/2121165729084961042"
+      ],
+      "fetched_at": "2026-12-10T12:35:10.561175+00:00",
+      "path": "articles/2026-11-13-author-stop-picking-models-and-spend-less-with-viktor-full-guide.md"
     },
     {
       "name": "Stop using your own Claude at work.",
@@ -42111,6 +42147,27 @@
       "risk_notes": "",
       "path": "links/link-service/paperanimation-ai.md",
       "summary": "画像1枚から紙風のアニメーションクリップを作る Web ツール。ショート動画のフック用素材（新聞の切り抜き風、紙の折り畳み等）を短時間で作ることを狙う。投稿の説明（paper-style animations）と一致する。"
+    },
+    {
+      "name": "QwenCloud Token Plan",
+      "genre": "link-service",
+      "url": "https://qwencloud.com/pricing/token-plan",
+      "pricing": "paid",
+      "pricing_detail": "個人向け月額はLite $6、Essential $10、Standard $18、Pro $43。新規ユーザー向け期間限定価格はLite $3、Essential $5（公式資料記載、2026-12-10確認）。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金・モデル一覧は変わる場合があり、契約前に公式ページで確認が必要。Token Planはシンガポールリージョン限定で、個人プランは対話型のプログラミング・エージェントツール内利用に限られ、自動化スクリプトやアプリのバックエンド利用は禁止と公式規約に記載。",
+      "type": "link",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/tetumemo/status/2121166434009321761"
+      ],
+      "fetched_at": "2026-12-10T12:35:52Z",
+      "path": "links/link-service/qwencloud.com-qwencloud-token-plan.md",
+      "summary": "QwenCloudのAIモデルをCredits制の月額プランで、対応するAIコーディング・エージェントツールから利用するサービス。"
     },
     {
       "name": "Raphael AI",
