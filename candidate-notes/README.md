@@ -89,8 +89,16 @@
 - [X: shofa_shimada の投稿](https://x.com/shofa_shimada/status/2124100149131763932)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: shinshin86 の投稿](https://x.com/shinshin86/status/2130868859338903756)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2130282419664437614)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2121141005793837412)
+  - 提案された種別と配布先を確認できませんでした。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2121140085890678981)
+  - 対象と掲載種別を確定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: sa38_aojiru100 の投稿](https://x.com/sa38_aojiru100/status/2130190115347853611)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-GGUF>。
 - [X: s21walker の投稿](https://x.com/s21walker/status/2130073318938366436)
@@ -104,6 +112,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 短縮リンクの転送先を公開の参照先として確認できませんでした。
 - [X: nodenodenode1 の投稿](https://x.com/nodenodenode1/status/2121091694376489351)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: nima2qisi2 の投稿](https://x.com/nima2qisi2/status/2121129574591603077)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121088541359030621)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
@@ -146,6 +156,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121067277097545812)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121142519438426352)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/echo-loop/Echo-Loop>。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121070293611430183)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Chlience/yt-dlp-tauri>。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121118760430174577)
@@ -157,8 +169,18 @@
 - [X: amiaoapp の投稿](https://x.com/amiaoapp/status/2130189263266553959)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: U3Uk7LfPKD51005 の投稿](https://x.com/U3Uk7LfPKD51005/status/2121130754478620946)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: TencentAI_News の投稿](https://x.com/TencentAI_News/status/2121134891668742177)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: SympathyLabs の投稿](https://x.com/SympathyLabs/status/2130815013975687633)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: SarvamForDevs の投稿](https://x.com/SarvamForDevs/status/2130868056427810940)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121129586154959099)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121117102065013096)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121109552368402432)
@@ -169,6 +191,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121086902967144470)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121137914968932434)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121115327962444226)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121073617219813786)
@@ -176,10 +200,15 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121072955148902619)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: NousResearch の投稿](https://x.com/NousResearch/status/2130395444509323555)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2130368371510456418)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Niko1221/Strata>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Pi-LoRA>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121135964534005941)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121118735662735847)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 記事。
 - [X: Multi_Serio_Ai の投稿](https://x.com/Multi_Serio_Ai/status/2129681538501722582)
@@ -208,12 +237,21 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/pentacoxian-dev/drama3-expressive-medium-GGUF>。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2130401283232403800)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: GOROman の投稿](https://x.com/GOROman/status/2121127742104314215)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: FiniYang の投稿](https://x.com/FiniYang/status/2121146197062951311)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: EianLu の投稿](https://x.com/EianLu/status/2121120443260424268)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/EianLu/status/2120739487554957633>。
+- [X: CcuiCanHold の投稿](https://x.com/CcuiCanHold/status/2130867521926709676)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: CEO_Vlad の投稿](https://x.com/CEO_Vlad/status/2130278748117520591)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Botan_cr の投稿](https://x.com/Botan_cr/status/2130145108477767737)
   - 公開に必須の根拠がそろっていません。 照合済み参照先: <https://x.com/Ubaste_the_cat/status/2128209529158713463>。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121142119725519086)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121123507048517740)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
