@@ -1,5 +1,5 @@
 {
-  "count": 2803,
+  "count": 2807,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12923,6 +12923,37 @@
       "summary": "7つのポータブルなMarkdownスキルで、研究課題の設定、根拠と主張の対応付け、競合仮説と検証方法の設計、検索・計算・実験の実行、結論の確認、証拠と不確実性の統合を支援する。任意のPythonスクリプトは記録の構造や参照、終了条件を検査する。READMEは、科学的真偽や情報源の信頼性、文章の忠実性を判定するものではな"
     },
     {
+      "name": "Le Bureau des agents (The Agents' Office)",
+      "genre": "agent-framework",
+      "url": "https://github.com/devlikemasta/bureau-des-agents",
+      "repo": "devlikemasta/bureau-des-agents",
+      "license": "MIT",
+      "stars": 77,
+      "language": "TypeScript",
+      "created": "2026-10-14",
+      "updated": "2026-10-14",
+      "forks": 35,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 19224,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではmacOSでテスト済み、Windows・Linuxは動作する見込みと記載。Windows・Linuxでの動作は未確認。利用者向けインターフェースはREADMEによると現在フランス語。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/dextune/status/2121106029316354462"
+      ],
+      "fetched_at": "2026-12-10T00:33:52.796890+00:00",
+      "path": "entries/agent-framework/devlikemasta-bureau-des-agents.md",
+      "summary": "Claude Codeの実際のサブエージェントが作業する様子を、ピクセルアートのオフィス内で表示する。READMEによると、Maxが依頼を読み、専門エージェントを呼び出し、エージェントごとの作業内容や報告を確認できる。作成したウェブサイトの表示やコード確認、過去のミッションの再生、画面撮影用のカメラ操作にも対応する。"
+    },
+    {
       "name": "Spring AI TypeSafe",
       "genre": "agent-framework",
       "url": "https://github.com/spring-ai-community/spring-ai-typesafe",
@@ -20943,6 +20974,24 @@
       ],
       "fetched_at": "2026-11-10T12:05:03+09:00",
       "path": "articles/2026-10-14-jarvis11x-2dae9ce2.md"
+    },
+    {
+      "name": "動画・画像生成ツールの更新と試行手順",
+      "genre": "article",
+      "url": "https://x.com/S1MP23503787/status/2130815722980790747",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "FLUX 3.1 Videoの機能はBlack Forest Labsの公式記事で確認。Ideogram 4.6 Devの機能・量子化版のGPU要件は公式ページで確認できるが、投稿の「最高4096×4096」は同ページの解像度表記と一致する一方、複数画像参照や編集の個別条件は投稿の説明どおりに独立確認していない。FastPAN2テンプレート、IV Studio、HyperFramesの記述はこの記事の報告として扱い、記載された手順・効果の実用性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/S1MP23503787/status/2130815722980790747"
+      ],
+      "fetched_at": "2026-12-10T00:33:24.657972+00:00",
+      "path": "articles/2026-12-10-author-16c96002.md"
     },
     {
       "name": "北海道大学、電子線照射で単純立方構造の銀結晶を観察",
@@ -29726,6 +29775,37 @@
       "fetched_at": "2026-11-26T07:21:30.842905+00:00",
       "path": "entries/coding-agent/bradautomates-second-brain.md",
       "summary": "READMEによると、Claude Code上で自然言語の入力をタスク・プロジェクト・人物・アイデアに分類してObsidian vaultへ記録し、日次計画や日次レビューを生成する。Slackや会議記録をMCP経由で読むコンテキストファーマー、別ターミナルでClaude Codeに作業を委任する機能も説明されている。"
+    },
+    {
+      "name": "Three.js Cinematic Skill for Agents",
+      "genre": "coding-agent",
+      "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+      "repo": "michaelheina/threejs-cinematic-skill-for-agents",
+      "license": "MIT",
+      "stars": 224,
+      "language": "JavaScript",
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "forks": 27,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 5037,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "デモの動作、実用性、再現性は独立に確認していない。4Kレンダリングや各種映像効果の説明はREADMEにある作者の記述で、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/s21walker/status/2130073318938366436"
+      ],
+      "fetched_at": "2026-12-10T00:32:28.915520+00:00",
+      "path": "entries/coding-agent/michaelheina-threejs-cinematic-skill-for-agents.md",
+      "summary": "READMEによると、画像を参照してthree.jsのシネマティックなシーンを作るコーディングエージェント向けスキル。レンズ風の後処理、雲・光線・地形・素材表現、カメラ、音楽に合わせたショット編集、テスト、フレーム単位の4Kオフラインレンダリングなどの技法を扱う。作者は同梱デモをブラウザーでリアルタイム再生できる64秒"
     },
     {
       "name": "open-source-hands",
@@ -59968,6 +60048,37 @@
       "fetched_at": "2026-11-28T00:16:38.479282+00:00",
       "path": "entries/other/kritishmohapatra-100_days_100_iot_projects.md",
       "summary": "ESP32、ESP8266、Raspberry Pi Picoなどを使ったIoT・組み込みプロジェクトの例を参照できます。READMEの一覧には、センサー計測、GPIO・ADC・PWM、Wi-Fi Webサーバー、Bluetooth、データ記録・可視化などを扱うプロジェクトが記載されています。"
+    },
+    {
+      "name": "Shadowrocket Config（小火箭分流规则配置）",
+      "genre": "other",
+      "url": "https://github.com/LingJingMaster/Shadowrocket-Rules",
+      "repo": "LingJingMaster/Shadowrocket-Rules",
+      "license": "MIT",
+      "stars": 1604,
+      "language": "unknown",
+      "created": "2026-02-26",
+      "updated": "2026-11-18",
+      "forks": 180,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 24,
+      "size_kb": 47,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・振り分け内容は作者の説明であり、実機での動作や接続先ごとの実用性は確認していない。利用にはShadowrocketと利用者自身のノードまたはサブスクリプションが必要とREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121107539215732771"
+      ],
+      "fetched_at": "2026-12-10T00:34:19.592373+00:00",
+      "path": "entries/other/lingjingmaster-shadowrocket-rules.md",
+      "summary": "作者のREADMEによると、Shadowrocket用の設定ファイルで、DNS漏えい防止ルールやメール、Google、AI、YouTube、銀行・証券、Apple、国内外の通信などをサービス別に振り分ける。既定ポリシーの変更も可能と説明されている。動作や各サービスへの接続結果は未確認。"
     },
     {
       "name": "Gazebo Sim",
