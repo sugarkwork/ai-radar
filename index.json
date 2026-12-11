@@ -1,5 +1,5 @@
 {
-  "count": 2913,
+  "count": 2915,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41434,6 +41434,37 @@
       "summary": "理財の基礎知識や基金に関する学習記事を掲載。READMEの目次には基金の分類、貨幣基金・債券基金・株式基金・指数基金の解説、指数評価、投資方法、定期積立戦略、資産配分が挙げられている。"
     },
     {
+      "name": "awesome-jev-tools",
+      "genre": "link-inspiration",
+      "url": "https://github.com/v-modal/awesome-jev-tools",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく未検証の案内。個々の掲載プロジェクトについて、コンパイル、テスト、公開数値の再現性、ライセンス上の利用可否は確認されていない。README上のライセンス情報は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "v-modal/awesome-jev-tools",
+      "stars": 537,
+      "forks": 66,
+      "open_issues": 5,
+      "size_kb": 1998,
+      "language": "unknown",
+      "created": "2026-09-19",
+      "updated": "2026-12-04",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 6,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121243947393564910"
+      ],
+      "fetched_at": "2026-12-11T16:14:06.444300+00:00",
+      "path": "entries/link-inspiration/v-modal-awesome-jev-tools.md",
+      "summary": "Jevを利用する公開プロジェクトや開発パターンを、分類・ルーティング、検証・ガードレール、エージェント判断、SDK・統合などのカテゴリから探せる。READMEはJevを、非構造化状態と型付きの質問を受け、選択・スコア・真偽値などの型付き判断と信頼度を返すものと説明している。"
+    },
+    {
       "name": "InstaLanding.ai",
       "genre": "link-inspiration",
       "url": "https://github.com/RayVelez27/instalanding.ai",
@@ -74453,6 +74484,35 @@
       "fetched_at": "2026-11-27T02:16:32.929150+00:00",
       "path": "entries/rag/zleap-ai-sag-wiki.md",
       "summary": "ローカルフォルダー内の文書・ノート・コードを索引化して検索できる。索引作成と検索にLLM呼び出しを使わず、回答時には根拠となる箇所を追跡できるとREADMEは説明する。PDF、Office、EPUBの変換に対応し、画像認識や音声・動画の文字起こしは任意コンポーネント。CLIとエージェント向けSkillも提供される。"
+    },
+    {
+      "name": "claude-second-brain",
+      "genre": "rag",
+      "url": "https://github.com/jessepinkman9900/claude-second-brain",
+      "repo": "jessepinkman9900/claude-second-brain",
+      "license": "MIT",
+      "stars": 196,
+      "language": "JavaScript",
+      "created": "2026-04-11",
+      "updated": "2026-12-03",
+      "forks": 29,
+      "open_issues": 4,
+      "commits_30d": 72,
+      "commit_cadence": "daily",
+      "commits_90d": 72,
+      "size_kb": 49583,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121245447939301425"
+      ],
+      "fetched_at": "2026-12-11T16:15:28.008648+00:00",
+      "path": "entries/rag/jessepinkman9900-claude-second-brain.md",
+      "summary": "記事、PDF、メモなどをAIエージェントが読み込み、要約・トピックページ・相互リンク・矛盾の指摘を含むwikiに整理する。qmdによるローカル検索と、wikiページを引用して質問に回答する機能をREADMEが説明している。"
     },
     {
       "name": "OVP2 — grounded knowledge for your Obsidian vault",
