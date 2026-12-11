@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2920 件 — リポジトリ 2151, リンク集 153, 記事 545, モデル 55, プロンプト 16 / ⚑ 要確認 2506 件
+収録 2922 件 — リポジトリ 2152, リンク集 153, 記事 546, モデル 55, プロンプト 16 / ⚑ 要確認 2508 件
 
-## リポジトリ（2151）
+## リポジトリ（2152）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1965,7 +1965,7 @@
 | [ComfyUI-IrodoriTTS](entries/tts-audio/hybskgks28275-comfyui-irodoritts.md) ⚑ | 4 | 1 | 週次 | 10 | 2026-11-23 | 2026-11-30 | 2026-12-11 | MIT |
 | [ComfyUI MultiTrack Audio](entries/tts-audio/supermind-poster-comfyui-multitrackaudio.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-22 | 2026-11-23 | 2026-12-11 | MIT |
 
-### 画像生成・編集（61）
+### 画像生成・編集（62）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1985,6 +1985,7 @@
 | [AI 角色参考与合成工作台 · 中文版（3合1）](entries/image-gen/anhao-ai-pose-gallery-zh.md) ⚑ | 7,942 | 2,068 | 毎日 | 89 | 2026-11-18 | 2026-11-23 | 2026-12-11 | unknown |
 | [VTracer](entries/image-gen/visioncortex-vtracer.md) ⚑ | 7,631 | 526 | 週次 | 13 | 2026-11-27 | 2026-11-29 | 2026-12-11 | MIT |
 | [Agent Sprite Forge](entries/image-gen/0x0funky-agent-sprite-forge.md) ⚑ | 5,943 | 579 | 週次 | 19 | 2026-11-13 | 2026-11-23 | 2026-12-11 | MIT |
+| [Hunyuan3D-2.1](entries/image-gen/tencent-hunyuan-hunyuan3d-2.1.md) ⚑ | 4,710 | 682 | 停滞 | 0 | 2025-10-17 | 2026-12-11 | 2026-12-11 | unknown |
 | [qwen21-nsfw-pose](entries/image-gen/arekejoker-qwen21-nsfw-pose-skill.md) ⚑ | 4,697 | 802 | 月次 | 0 | 2026-10-26 | 2026-11-28 | 2026-12-11 | Apache-2.0 |
 | [sprite-gen](entries/image-gen/aldegad-sprite-gen.md) | 4,257 | 450 | 毎日 | 100+ | 2026-11-21 | 2026-11-25 | 2026-12-11 | Apache-2.0 |
 | [拍片哥女装 · AI服装参考图集](entries/image-gen/paipiange-nvzhuang.md) ⚑ | 3,081 | 735 | 毎日 | 31 | 2026-11-25 | 2026-11-28 | 2026-12-11 | MIT |
@@ -2805,9 +2806,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（545）
+## 記事（546）
 
-### 記事（459）
+### 記事（460）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2977,6 +2978,7 @@
 - **[How a deepfake of Marco Rubio exposed the alarming ease of AI voice scams](articles/2025-07-10-author-how-a-deepfake-of-marco-rubio-exposed-the-alarming-ease-of-ai-voice-scams.md)** ⚑
 - **[How the Claude Code team thinks about verification](articles/2026-11-16-author-how-the-claude-code-team-thinks-about-verification.md)** ⚑
 - **[How to Hand Your Entire Content Routine to Grok Bot and Stop Paying for It (Full Guide)](articles/2026-11-06-author-how-to-hand-your-entire-content-routine-to-grok-bot-and-stop-paying-for-it-full.md)** ⚑
+- **[How to build a 2.5D motion studio with Opus 5.5 (Full Course)](articles/2026-10-27-author-how-to-build-a-2.5d-motion-studio-with-opus-5.5-full-course.md)** ⚑
 - **[How to set up Claude](articles/2026-09-30-author-how-to-set-up-claude.md)** ⚑
 - **[How we’re training a Figma-fluent editing model](articles/2026-10-29-author-how-we-re-training-a-figma-fluent-editing-model.md)** ⚑
 - **[Hundreds of Mundane AI Apps Are Hiding Sexually Abusive Deepfake Features](articles/2026-11-02-author-hundreds-of-mundane-ai-apps-are-hiding-sexually-abusive-deepfake-features.md)**
@@ -3914,6 +3916,7 @@
 - [How a deepfake of Marco Rubio exposed the alarming ease of AI voice scams](articles/2025-07-10-author-how-a-deepfake-of-marco-rubio-exposed-the-alarming-ease-of-ai-voice-scams.md) — unverified / 対策の有効性は記事内で紹介された専門家の説明で、個別の対策の実測結果や適用条件はこの記事では検証されていない。
 - [How the Claude Code team thinks about verification](articles/2026-11-16-author-how-the-claude-code-team-thinks-about-verification.md) — unverified / 約90%のコードをClaudeが書いてレビューする、独立graderで成功率が最大10ポイント向上したという数値は著者によるチーム内の説明で、記事内に評価方法の詳細はない。独立した実測結果とは扱わない。
 - [How to Hand Your Entire Content Routine to Grok Bot and Stop Paying for It (Full Guide)](articles/2026-11-06-author-how-to-hand-your-entire-content-routine-to-grok-bot-and-stop-paying-for-it-full.md) — unverified / 時間短縮や費用に関する数値は著者による報告・仮定に基づく説明で、独立した実測や一般的な成果としては確認できていません。記事は一部の計算を例示・試算と明記しています。
+- [How to build a 2.5D motion studio with Opus 5.5 (Full Course)](articles/2026-10-27-author-how-to-build-a-2.5d-motion-studio-with-opus-5.5-full-course.md) — unverified / 記事に記載された手順の実用性・再現性や、著者が述べる制作結果・閲覧数は独立検証していない。記事は元動画の実際の制作パイプラインを把握していない旨も明記している。
 - [How to set up Claude](articles/2026-09-30-author-how-to-set-up-claude.md) — low-quality, unverified / 公式ヘルプセンターはTeamプランに最低5人を要すると説明しているが、記事は2人と記載。また、個人アカウントよりTeamが安全という主張を裏付ける一次資料は確認できなかった。 Teamプランは最低5人必要で、個人利用向けではないというAnthropicの案内があり、記事中の「2人以上」という説明と異なる。また、記事の「Teamプランの方が安全」という評価や、機能・価格・モデル情報の一部は公式資料で確認できていないため、最新条件を公式ページで確認する必要がある。
 - [How we’re training a Figma-fluent editing model](articles/2026-10-29-author-how-we-re-training-a-figma-fluent-editing-model.md) — unverified / 比較結果はFigmaの社内評価で、独立した再現性は未確認。学習データに含まれる顧客コンテンツの具体的な範囲と利用条件、学習済みモデルやデータの入手・再利用条件、モデル単体の速度と費用は未確認。
 - [Hyra 2.0: The Next Step for Auto Research](articles/2026-11-02-author-hyra-2.0-the-next-step-for-auto-research.md) — unverified / 性能や成果の数値はTencent側の説明・成果リポジトリに基づくもので、この確認では独立した再現・検証をしていない。各成果の適用範囲や比較条件は個別の技術資料を参照すること。
@@ -4587,6 +4590,7 @@
 - [AI 角色参考与合成工作台 · 中文版（3合1）](entries/image-gen/anhao-ai-pose-gallery-zh.md) — unverified / README に基づく。デモと各生成連携の動作、生成品質、クラウド API の料金、素材ごとの許諾、最新リリースは未確認。 GitHub APIでライセンスを確認できていません。
 - [VTracer](entries/image-gen/visioncortex-vtracer.md) — unverified / 一次資料で未確認: 依存関係。
 - [Agent Sprite Forge](entries/image-gen/0x0funky-agent-sprite-forge.md) — unverified / 元ポストは「ゲームエンジンへの取り込みは未確認」と留保するが、README は Godot/Aseprite/Tiled/LDtk 書き出しを検証済みと明記。実機検証は未実施。
+- [Hunyuan3D-2.1](entries/image-gen/tencent-hunyuan-hunyuan3d-2.1.md) — unverified / ライセンスの値はGitHub APIでunknown。READMEの依存関係、実行条件、手順は掲載内容に基づくもので、ここでは実機での動作を確認していない。READMEの性能評価は作者による報告。 GitHub APIでライセンスを確認できていません。
 - [qwen21-nsfw-pose](entries/image-gen/arekejoker-qwen21-nsfw-pose-skill.md) — unverified / 生成例の再現や性能の一部は作者・コミュニティの報告であり、独立検証ではない。Apple Siliconの速度・互換性は保守者未検証。NSFW LoRA、モデル、第三者素材には各配布元の利用条件が適用され、Apache-2.0の対象外。
 - [拍片哥女装 · AI服装参考图集](entries/image-gen/paipiange-nvzhuang.md) — unverified / AI試着の品質やモデル別の効果は独立検証されていない。READMEが述べる商用利用可能の範囲は、コードと画像・各素材で異なる可能性があり、個別素材の権利条件は添付READMEだけでは確認できない。
 - [GIF 工厂](entries/image-gen/woyun520-gif-factory.md) — unverified / 具体生成所用模型、依赖、运行条件、费用及完整最短操作步骤未能从所附 README 确认。

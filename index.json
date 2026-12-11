@@ -1,5 +1,5 @@
 {
-  "count": 2920,
+  "count": 2922,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17313,6 +17313,24 @@
       ],
       "fetched_at": "2026-12-06T18:39:59.768603+00:00",
       "path": "articles/2026-11-06-author-how-to-hand-your-entire-content-routine-to-grok-bot-and-stop-paying-for-it-full.md"
+    },
+    {
+      "name": "How to build a 2.5D motion studio with Opus 5.5 (Full Course)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2115149367057256448",
+      "published": "2026-10-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された手順の実用性・再現性や、著者が述べる制作結果・閲覧数は独立検証していない。記事は元動画の実際の制作パイプラインを把握していない旨も明記している。",
+      "type": "article",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2121261800507289778"
+      ],
+      "fetched_at": "2026-12-11T19:29:36.061531+00:00",
+      "path": "articles/2026-10-27-author-how-to-build-a-2.5d-motion-studio-with-opus-5.5-full-course.md"
     },
     {
       "name": "How to set up Claude",
@@ -37630,6 +37648,37 @@
       "type": "repo",
       "path": "entries/image-gen/0x0funky-agent-sprite-forge.md",
       "summary": "承認した1枚のマスター画像から、キャラクターの全アクション（idle / walk / run / attack / jump / hurt）をゲーム投入可能な形で作る。アクションごとに画像→動画のクリップを1本生成し、決定論的な Python ツールでキーイング・位置合わせ・ループ判定・リタイム・仕上げ・パッケージま"
+    },
+    {
+      "name": "Hunyuan3D-2.1",
+      "genre": "image-gen",
+      "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+      "repo": "Tencent-Hunyuan/Hunyuan3D-2.1",
+      "license": "unknown",
+      "stars": 4710,
+      "language": "Python",
+      "created": "2025-06-13",
+      "updated": "2025-10-17",
+      "forks": 682,
+      "open_issues": 168,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 152296,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスの値はGitHub APIでunknown。READMEの依存関係、実行条件、手順は掲載内容に基づくもので、ここでは実機での動作を確認していない。READMEの性能評価は作者による報告。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2121262560775483695"
+      ],
+      "fetched_at": "2026-12-11T19:31:46.763700+00:00",
+      "path": "entries/image-gen/tencent-hunyuan-hunyuan3d-2.1.md",
+      "summary": "画像を入力して3D形状を生成し、別のパイプラインでテクスチャを合成する。READMEはテクスチャ生成をPBRと説明している。"
     },
     {
       "name": "qwen21-nsfw-pose",
