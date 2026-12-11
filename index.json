@@ -1,5 +1,5 @@
 {
-  "count": 2928,
+  "count": 2931,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16716,6 +16716,24 @@
       ],
       "fetched_at": "2026-11-10T20:06:17Z",
       "path": "articles/2026-11-03-author-flowtranslator-training-free-in-image-machine-translation-with-flow-based-editin.md"
+    },
+    {
+      "name": "GCSA：ロボット製品の脆弱性と実機での最高権限取得を報告",
+      "genre": "article",
+      "url": "https://media.gcsa.com/news-3731000?channel=gcsa",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "メーカー名、製品・型番、脆弱性の仕組みと悪用方法はGCSAが非公開としている。GCSAはメーカーが脆弱性を暫定確認し、修正と影響範囲の調査を開始したと述べるが、その回答や修正状況は独立確認できていない。影響範囲や現在の危険性は不明。",
+      "type": "article",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/wquguru/status/2121279106335866913"
+      ],
+      "fetched_at": "2026-12-11T21:19:03.167396+00:00",
+      "path": "articles/2026-11-13-author-gcsa-1156589e1d.md"
     },
     {
       "name": "GDG OAUのAgent Skillsワークショップ報告",
@@ -44524,6 +44542,37 @@
       "summary": "公式READMEは、Tavily MCP Serverが検索、ウェブページからの情報抽出、ウェブサイトの構造化マップ作成、サイトのクロール用ツールを提供すると説明している。検索ツールはリアルタイムのウェブ検索に対応すると記載されている。"
     },
     {
+      "name": "OpenAI Apps SDK Examples Gallery",
+      "genre": "mcp-server",
+      "url": "https://github.com/openai/openai-apps-sdk-examples",
+      "repo": "openai/openai-apps-sdk-examples",
+      "license": "MIT",
+      "stars": 2414,
+      "language": "TypeScript",
+      "created": "2025-10-06",
+      "updated": "2026-04-15",
+      "forks": 537,
+      "open_issues": 163,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 13286,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Chrome 142ではウィジェットUIを表示するため、README記載のとおり chrome://flags/#local-network-access-check を Disabled にしてChromeを再起動する必要があります。README記載の手順は独立した環境での再現確認をしていません。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/awe0_io/status/2121275746006229213"
+      ],
+      "fetched_at": "2026-12-11T21:18:19.927130+00:00",
+      "path": "entries/mcp-server/openai-openai-apps-sdk-examples.md",
+      "summary": "Apps SDKで使うUIコンポーネントと、それらをツールとして公開するMCPサーバーの実例を提供します。READMEには、リスト・カルーセル・地図・ショッピングとチェックアウトのUI、3D太陽系、認証付きツール、ウィジェット状態の共有、別のMCPツール呼び出しやホストAPI利用の例が記載されています。これらはリポジト"
+    },
+    {
       "name": "Doop",
       "genre": "mcp-server",
       "url": "https://github.com/kgoedecke/doop",
@@ -69964,6 +70013,37 @@
       "fetched_at": "2026-11-11T07:05:39.215402+00:00",
       "path": "entries/other/tuyetloanpham08-png-jianfang.md",
       "summary": "READMEによると、剪坊はローカルで動作するmacOS動画編集アプリ。素材の取り込み、最大2本の動画トラックと4本の音声トラックでのタイムライン編集、字幕の追加・編集とSRTの読み書き、配楽の音量調整・フェード、プロジェクト保存・復元、H.264/AAC MP4のプレビューと書き出しに対応する。対応素材はSDR H."
+    },
+    {
+      "name": "Little Adventure",
+      "genre": "other",
+      "url": "https://github.com/imikado/dupotLittleAdventure",
+      "repo": "imikado/dupotLittleAdventure",
+      "license": "LGPL-2.1",
+      "stars": 6,
+      "language": "GDScript",
+      "created": "2022-06-12",
+      "updated": "2026-11-07",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 149962,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/dextune/status/2121271875577749631"
+      ],
+      "fetched_at": "2026-12-11T21:17:07.390094+00:00",
+      "path": "entries/other/imikado-dupotlittleadventure.md",
+      "summary": "村の住人と話し、地図を使って探索し、商人から剣・ポーション・道具を購入できます。村の外のクモやカニなどと戦い、木・クマ・カニの村を訪れて井戸の部品を集めるゲームです。ゲームパッドに対応し、Androidでは仮想ジョイスティックとアクションボタンによるタッチ操作が使えます。"
     },
     {
       "name": "Aurora Farm",
