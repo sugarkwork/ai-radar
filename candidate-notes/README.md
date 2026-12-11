@@ -10,6 +10,8 @@
 
 - [X: yashiro_ld の投稿](https://x.com/yashiro_ld/status/2121244180353892360)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2121262560775483695)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tana_ash の投稿](https://x.com/tana_ash/status/2121256261287309329)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2121249648841314471)
@@ -25,6 +27,11 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: cassie_author の投稿](https://x.com/cassie_author/status/2120193268256235673)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121263100053594520)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121263862179913990)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121258433521569931)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121243366990176525)
