@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2890 件 — リポジトリ 2125, リンク集 153, 記事 541, モデル 55, プロンプト 16 / ⚑ 要確認 2479 件
+収録 2894 件 — リポジトリ 2129, リンク集 153, 記事 541, モデル 55, プロンプト 16 / ⚑ 要確認 2483 件
 
-## リポジトリ（2125）
+## リポジトリ（2129）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（635）
+### その他（637）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -397,6 +397,7 @@
 | [Google Pro Helper](entries/other/mmdoctor-google-pro-helper.md) ⚑ | 1,724 | 584 | 週次 | 9 | 2026-11-05 | 2026-11-11 | 2026-12-11 | unknown |
 | [RPGJS](entries/other/rsamaium-rpg-js.md) ⚑ | 1,721 | 254 | 毎日 | 100+ | 2026-11-27 | 2026-11-27 | 2026-12-11 | MIT |
 | [whapa](entries/other/b16f00t-whapa.md) ⚑ | 1,713 | 361 | 停滞 | 0 | 2026-08-02 | 2026-11-25 | 2026-12-11 | unknown |
+| [Decker](entries/other/johnearnest-decker.md) ⚑ | 1,699 | 102 | 週次 | 9 | 2026-12-05 | 2026-12-11 | 2026-12-11 | MIT |
 | [Scweet](entries/other/altimis-scweet.md) ⚑ | 1,675 | 291 | 週次 | 13 | 2026-12-02 | 2026-12-05 | 2026-12-11 | MIT |
 | [Youwee](entries/other/vanloctech-youwee.md) ⚑ | 1,639 | 236 | 週次 | 17 | 2026-11-12 | 2026-11-13 | 2026-12-11 | MIT |
 | [自媒体工作台 (DSH Media Desk)](entries/other/woniuniuniu-dsh-media-desk.md) ⚑ | 1,637 | 192 | 毎日 | 43 | 2026-11-18 | 2026-11-22 | 2026-12-11 | MIT |
@@ -587,6 +588,7 @@
 | [URLhaus](entries/other/abusech-urlhaus.md) ⚑ | 77 | 12 | 停滞 | 0 | 2024-11-09 | 2026-11-23 | 2026-12-11 | unknown |
 | [Free LLM Intel](entries/other/rockbenben-free-llm-intel.md) ⚑ | 70 | 9 | 毎日 | 100+ | 2026-11-30 | 2026-11-30 | 2026-12-11 | MIT |
 | [Tencent Hy-MT3](entries/other/tencent-hunyuan-hy-mt3.md) ⚑ | 70 | 4 | 週次 | 17 | 2026-11-24 | 2026-11-25 | 2026-12-11 | unknown |
+| [Stellarc](entries/other/beichen-cn-stellarc.md) ⚑ | 68 | 2 | 月次 | 1 | 2026-12-04 | 2026-12-11 | 2026-12-11 | MIT |
 | [Varda VJ](entries/other/im-knots-varda.md) | 66 | 7 | 毎日 | 20 | 2026-12-07 | 2026-12-08 | 2026-12-11 | MIT |
 | [Noxe Pixel Engine](entries/other/danieljan-design-noxe-pixel-engine.md) ⚑ | 63 | 9 | 週次 | 8 | 2026-11-08 | 2026-11-22 | 2026-12-11 | MIT |
 | [skia-pathops](entries/other/fonttools-skia-pathops.md) ⚑ | 62 | 17 | 停滞 | 0 | 2026-02-16 | 2026-11-29 | 2026-12-11 | BSD-3-Clause |
@@ -648,7 +650,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-11 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-11 | MIT |
 
-### コーディングエージェント（339）
+### コーディングエージェント（340）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -846,6 +848,7 @@
 | [Ix](entries/coding-agent/ix-infrastructure-ix.md) ⚑ | 1,159 | 99 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-11 | Apache-2.0 |
 | [Claude animation skills](entries/coding-agent/artemnovitckii-claude-animation-skills.md) ⚑ | 1,140 | 164 | 週次 | 5 | 2026-11-17 | 2026-11-23 | 2026-12-11 | unknown |
 | [Visualize](entries/coding-agent/aaryan1524-visualize.md) ⚑ | 1,112 | 129 | 毎日 | 100+ | 2026-12-06 | 2026-12-06 | 2026-12-11 | MIT |
+| [Apps SDK UI](entries/coding-agent/openai-apps-sdk-ui.md) ⚑ | 1,100 | 147 | 停滞 | 0 | 2026-05-20 | 2026-12-11 | 2026-12-11 | MIT |
 | [Codex Slides](entries/coding-agent/nexu-io-codex-slides.md) ⚑ | 1,001 | 88 | 停滞 | 0 | 2026-07-21 | 2026-12-01 | 2026-12-11 | MIT |
 | [antialgorithm](entries/coding-agent/mankidev-antialgorithm.md) ⚑ | 975 | 62 | 毎日 | 84 | 2026-11-26 | 2026-11-29 | 2026-12-11 | MIT |
 | [公文 Skills · dyz-gongwen-skills](entries/coding-agent/duyunzhoudyz-dyz-gongwen-skills.md) ⚑ | 964 | 43 | 毎日 | 26 | 2026-11-22 | 2026-11-23 | 2026-12-11 | unknown |
@@ -2192,7 +2195,7 @@
 | [MitchIvin XP](entries/link-inspiration/mitchivin-mitchivin-xp.md) ⚑ | 183 | 10 | 月次 | 0 | 2026-10-24 | 2026-12-07 | 2026-12-11 | unknown |
 | [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) ⚑ | 27 | 7 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-11 | CC0-1.0 |
 
-### リンク（サービス・ツール）（8）
+### リンク（サービス・ツール）（9）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2204,6 +2207,7 @@
 | [BiliSail（哔帆）](entries/link-service/ckopoer-bilisail.md) ⚑ | 1,086 | 59 | 毎日 | 100+ | 2026-12-07 | 2026-12-07 | 2026-12-11 | GPL-3.0 |
 | [Openverse](entries/link-service/wordpress-openverse.md) ⚑ | 765 | 351 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-11 | MIT |
 | [MHub](entries/link-service/jizizr-mhub.md) ⚑ | 230 | 43 | 毎日 | 41 | 2026-11-28 | 2026-12-07 | 2026-12-11 | AGPL-3.0 |
+| [吟诗](entries/link-service/ttnan-yinshi.md) ⚑ | 95 | 20 | 週次 | 13 | 2026-12-05 | 2026-12-11 | 2026-12-11 | unknown |
 
 ### AIエージェント（3）
 
@@ -4296,6 +4300,7 @@
 - [Ix](entries/coding-agent/ix-infrastructure-ix.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Claude animation skills](entries/coding-agent/artemnovitckii-claude-animation-skills.md) — unverified / READMEではgit cloneの手順をエンドツーエンドでテストしたと述べているが、独立した動作確認はしていない。MITライセンスの記載はREADMEにある一方、GitHub API上のlicenseはunknown。 GitHub APIでライセンスを確認できていません。
 - [Visualize](entries/coding-agent/aaryan1524-visualize.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はTCP handshakeを含む題材を3D可視化の例に含めるが、READMEはprotocolsを2D Tactile Conceptual Studioの対象に挙げる。投稿の3D対応の一般化をREADMEに合わせて訂正。 投稿はTCP handshakeを含む例を3D生成の対象として挙げているが、READMEではプロトコル等は2Dエンジンの対象とされている。投稿にある3D対応の一般化は確認できないため、本文では2D/3Dの対象をREADMEに沿って記載。README記載の生成・検証効果は作者の説明であり、独立検証ではない。
+- [Apps SDK UI](entries/coding-agent/openai-apps-sdk-ui.md) — unverified / 一次資料で未確認: 実行条件。
 - [Codex Slides](entries/coding-agent/nexu-io-codex-slides.md) — unverified / README記載の「10枚以上を約4〜5分で生成」は配布者の主張で、独立した実測は確認していません。
 - [antialgorithm](entries/coding-agent/mankidev-antialgorithm.md) — unverified / 機能の対応言語はREADMEに記載がありません。READMEの翻訳は機能の言語対応を示す根拠ではありません。
 - [公文 Skills · dyz-gongwen-skills](entries/coding-agent/duyunzhoudyz-dyz-gongwen-skills.md) — unverified / GitHub APIのlicense値はunknownですが、READMEのバッジはPolyForm NC 1.0を示しています。ライセンス本文の条件はこの資料では確認できません。 GitHub APIでライセンスを確認できていません。
@@ -4683,6 +4688,7 @@
 - [BiliSail（哔帆）](entries/link-service/ckopoer-bilisail.md) — unverified / READMEの記載はプロジェクト側の説明であり、実用性や各プラットフォームでの動作を独立に検証したものではない。README上でもAndroid実機での実行・再生・ダウンロード・更新、macOSとiOSの実機起動・再生・署名等は未確認とされている。
 - [Openverse](entries/link-service/wordpress-openverse.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [MHub](entries/link-service/jizizr-mhub.md) — unverified / 利用可能な機能は各プラットフォームのアカウント、地域、上流APIに依存する。Apple Music再生には利用者自身によるアカウントとwrapperサービスの設定が必要。音楽API自体にユーザー認証はなく、共有アカウントを設定したサービスを匿名で公開しないようREADMEが注意している。
+- [吟诗](entries/link-service/ttnan-yinshi.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Aura](links/link-service/aura.build-aura.md) — unverified / 未確認: (1) MCPのツール一覧・レート制限・1操作あたりのプロンプト消費量は、Auraアカウントなしではtools/listを取得できず未確認（未認証は401のみ確認）。(2) 公開REST API/CLIの有無は公式文書で確認できず、api.aura.build はサイトと同じHTMLを返すだけ。(3) テンプレート/コンポーネント/アセット数はページ間で記述が食い違う（料金ページFAQ: 5,000+テンプレート・2,800+コンポーネント・30,000+アセット、learn/introduction: 1000+テンプレート・1400+コンポーネント・20,000+アセット）ため数値は採用しない。(4) 月払い価格は料金ページのプラン設定（配信JSバンドル）から取得し、年払い額はページ表示のプロモ価格。年払い50%オフは期間限定表示で終了時期は不明。(5) MCPエンドポイントは初回probeで401を確認したが、再試行時に25秒タイムアウトした（一時的な可能性）。生成品質・出力の再現性は実生成していないため未評価。
 - [BT4G](links/link-service/bt4gprx.com-bt4g.md) — low-quality, unverified / 公式DMCA案内のTakedownページは、BT4GがDHT上のトレントを自動で索引し、索引対象を確認しないと説明している。検索結果に不適切または悪意ある内容が含まれる可能性がある。 公式ページによれば索引作成は自動で、掲載内容を事前確認しない。検索結果やリンク先の安全性・権利状態は保証されない。
 - [CompShare（優云智算）](links/link-service/compshare.cn-compshare.md) — unverified / GPU の無料枠・トライアルの有無、本人確認（実名認証）の要否、表示価格の税込/税抜は未確認。対象URLには referral_code と ytag のアフィリエイト用パラメータが付いており、エントリでは正規URL（https://www.compshare.cn/）を使う。コミュニティイメージは作成者が乌兰察布(cn-wlcb-01)の RTX4090 のみで検証済みと明記。210GB のイメージ取得とストレージ課金が別途発生する。
@@ -5250,6 +5256,7 @@
 - [Google Pro Helper](entries/other/mmdoctor-google-pro-helper.md) — malicious, unverified / README describes bulk account tasks, automated sign-in using passwords and 2FA, payment-card enrollment, and attempts to obtain extended subscription benefits through stacked offers. These are abuse-enabling activities; do not treat the author’s reported results as independently verified. The README documents account farming and attempts to stack Google AI Pro offer periods. It does not establish that the offers, pricing, or resulting benefits will work as described; actual charges and eligibility are unverified. The workflow handles account credentials, 2FA secrets, payment details, and browser data. GitHub APIでライセンスを確認できていません。
 - [RPGJS](entries/other/rsamaium-rpg-js.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [whapa](entries/other/b16f00t-whapa.md) — unverified / ライセンスはGitHub API上でunknown。利用・再配布条件は確認できていない。 GitHub APIでライセンスを確認できていません。
+- [Decker](entries/other/johnearnest-decker.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Scweet](entries/other/altimis-scweet.md) — unverified / READMEには「without the official API」とあるが、X側の利用条件との適合性、記載の各機能・上限の現行動作、実用性は独立確認していない。自ホスト実行ではXアカウントと認証トークンが必要。ホスト版の料金・利用条件はREADMEだけでは詳細不明。
 - [Youwee](entries/other/vanloctech-youwee.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [自媒体工作台 (DSH Media Desk)](entries/other/woniuniuniu-dsh-media-desk.md) — unverified / 日本語での生成対応はREADMEで確認できないため不明。作者の説明に基づく機能紹介で、独立した実機検証はしていない。
@@ -5425,6 +5432,7 @@
 - [URLhaus](entries/other/abusech-urlhaus.md) — unverified / READMEに記載された無料のAuth-Key取得には登録が必要です。リポジトリのライセンスは取得済みメタデータでunknownです。 GitHub APIでライセンスを確認できていません。
 - [Free LLM Intel](entries/other/rockbenben-free-llm-intel.md) — unverified / README says free policies can change, including expiry, rate limits, and model availability. Verify current terms and limits through each provider’s official link before registering or using a service.
 - [Tencent Hy-MT3](entries/other/tencent-hunyuan-hy-mt3.md) — unverified / READMEは対応言語数を102とするが、言語の全リストと日本語の対応可否は提示部分で確認できない。比較性能の記述は作者による報告で、独立検証は未確認。ライセンスはGitHub APIでunknown。 GitHub APIでライセンスを確認できていません。
+- [Stellarc](entries/other/beichen-cn-stellarc.md) — unverified / オフライン動作とデータがローカルに保存されるという説明はREADMEの記載。独立した動作確認はしていない。
 - [Noxe Pixel Engine](entries/other/danieljan-design-noxe-pixel-engine.md) — unverified / 記載された機能・条件はREADME上の説明。実機での動作や書き出し品質は独立確認していない。READMEの末尾が途中で切れているため、そこで説明が続く内容は確認対象外。
 - [skia-pathops](entries/other/fonttools-skia-pathops.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [Lit — Godot 4向け2Dライティングプラグイン](entries/other/shawndeprey-lit.md) — unverified / 一次資料で未確認: 依存関係・実行条件。

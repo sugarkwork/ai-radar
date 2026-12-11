@@ -1,5 +1,5 @@
 {
-  "count": 2890,
+  "count": 2894,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -28590,6 +28590,37 @@
       "summary": "公式READMEによると、物理的な機械・装置向けの3Dカットアウェイと、アルゴリズム、データ構造、プロトコル、分散システム等向けの2Dインタラクティブ表示を生成するエージェントスキル。READMEは単独で開けるオフラインHTML、音声ガイド、テーマ切替、調整スライダー、理解度確認チャレンジ等を機能として説明している。こ"
     },
     {
+      "name": "Apps SDK UI",
+      "genre": "coding-agent",
+      "url": "https://github.com/openai/apps-sdk-ui",
+      "repo": "openai/apps-sdk-ui",
+      "license": "MIT",
+      "stars": 1100,
+      "language": "TypeScript",
+      "created": "2025-10-31",
+      "updated": "2026-05-20",
+      "forks": 147,
+      "open_issues": 38,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3278,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/awe0_io/status/2121216728403427675"
+      ],
+      "fetched_at": "2026-12-11T05:56:47.655769+00:00",
+      "path": "entries/coding-agent/openai-apps-sdk-ui.md",
+      "summary": "ChatGPT apps 向けの軽量なデザインシステム。React コンポーネント、Tailwind 4 用のデザイントークン、ダークモード・レスポンシブレイアウト用ユーティリティを提供するとREADMEに記載されています。"
+    },
+    {
       "name": "Codex Slides",
       "genre": "coding-agent",
       "url": "https://github.com/nexu-io/codex-slides",
@@ -42006,6 +42037,37 @@
       "fetched_at": "2026-12-07T07:40:52.098483+00:00",
       "path": "entries/link-service/jizizr-mhub.md",
       "summary": "Apple Music、网易云音乐、QQ音乐など複数サービスの検索、プレイリスト取り込み、曲の照合をまとめたセルフホスト型プレーヤー。READMEには、ALACのブラウザ内WASM再生、逐字歌詞、オフライン用キャッシュ、PWA、任意のアカウント同期などが記載されている。利用できる機能は各サービスのアカウント、地域、上流"
+    },
+    {
+      "name": "吟诗",
+      "genre": "link-service",
+      "url": "https://github.com/TTNAN/yinshi",
+      "repo": "TTNAN/yinshi",
+      "license": "unknown",
+      "stars": 95,
+      "language": "Python",
+      "created": "2026-10-29",
+      "updated": "2026-12-05",
+      "forks": 20,
+      "open_issues": 1,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 33,
+      "size_kb": 12627,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2121219286488478138"
+      ],
+      "fetched_at": "2026-12-11T06:02:46.224890+00:00",
+      "path": "entries/link-service/ttnan-yinshi.md",
+      "summary": "READMEによると、詩の各字に声調付きピンインを表示し、横排・縦排・田字格を切り替えられます。遮字暗唱、選択または手書きの默写、システム音声による朗読、飛花令、詩詞接龍、復習リマインダーなどを備えます。READMEでは、統編教材の読みを既定とし、吟誦の旧読への切り替えや、字ごとの読みの変更にも対応すると説明しています"
     },
     {
       "name": "AlternativeTo",
@@ -61794,6 +61856,37 @@
       "summary": "WhatsAppのAndroid・iOSデータベースを解析し、暗号化バックアップの復号、Google Drive/iCloudバックアップの抽出、チャットのマージやエクスポート済みチャットの解析を行うツール群。検索条件を指定したレポート、印刷用レポート、CSVを出力でき、添付メディアをレポートにリンクまたはコピーできる"
     },
     {
+      "name": "Decker",
+      "genre": "other",
+      "url": "https://github.com/JohnEarnest/Decker",
+      "repo": "JohnEarnest/Decker",
+      "license": "MIT",
+      "stars": 1699,
+      "language": "C",
+      "created": "2022-10-28",
+      "updated": "2026-12-05",
+      "forks": 102,
+      "open_issues": 18,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 73,
+      "size_kb": 7727,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/dextune/status/2121219023811534853"
+      ],
+      "fetched_at": "2026-12-11T06:02:22.512895+00:00",
+      "path": "entries/other/johnearnest-decker.md",
+      "summary": "音声、画像、ハイパーテキスト、スクリプトによる動作を含むインタラクティブ文書を作成・共有できる。Web版は単体のHTMLファイルとして配布される。Liltはデッキの作成・検査・変更や、Web-Deckerで実行できるHTML文書へのパッケージ化に使える。"
+    },
+    {
       "name": "Scweet",
       "genre": "other",
       "url": "https://github.com/Altimis/Scweet",
@@ -67717,6 +67810,37 @@
       "fetched_at": "2026-11-25T11:24:30.466107+00:00",
       "path": "entries/other/tencent-hunyuan-hy-mt3.md",
       "summary": "READMEによると、Hy-MT3は1.8B、7B、30B-A3B（MoE）の翻訳モデル群で、翻訳指示への追従やゲームのローカライズ、画像翻訳を想定した機能を説明している。既定翻訳、用語指定、文体指定、ユーザー設定、区切り文字の保持、構造化データの翻訳についてプロンプト例がある。モデル配布先としてHugging Fac"
+    },
+    {
+      "name": "Stellarc",
+      "genre": "other",
+      "url": "https://github.com/BeiChen-CN/Stellarc",
+      "repo": "BeiChen-CN/Stellarc",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "オフライン動作とデータがローカルに保存されるという説明はREADMEの記載。独立した動作確認はしていない。",
+      "stars": 68,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 2158,
+      "language": "TypeScript",
+      "created": "2026-02-13",
+      "updated": "2026-12-04",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2121216728042701161"
+      ],
+      "fetched_at": "2026-12-11T05:56:37.086442+00:00",
+      "path": "entries/other/beichen-cn-stellarc.md",
+      "summary": "公式READMEによると、加重ランダム抽選、冷却による連続抽選の抑制、単独・複数人の抽選、ランダムグループ分けに対応する。沉浸模式では画面を悬浮球に縮小し、抽選結果を上部の灵动岛に表示すると説明されている。複数クラスの管理、学生情報・写真・重みの編集、抽選履歴や統計の表示、CSV・授業レポートの出力も記載されている。こ"
     },
     {
       "name": "Varda VJ",
