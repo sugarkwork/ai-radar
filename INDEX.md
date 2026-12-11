@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2903 件 — リポジトリ 2136, リンク集 153, 記事 543, モデル 55, プロンプト 16 / ⚑ 要確認 2491 件
+収録 2909 件 — リポジトリ 2141, リンク集 153, 記事 544, モデル 55, プロンプト 16 / ⚑ 要確認 2497 件
 
-## リポジトリ（2136）
+## リポジトリ（2141）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（639）
+### その他（641）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -387,6 +387,7 @@
 | [ESP3D 3.1](entries/other/luc-github-esp3d.md) ⚑ | 2,015 | 503 | 週次 | 12 | 2026-12-01 | 2026-12-02 | 2026-12-11 | GPL-3.0 |
 | [awesome-reverse-engineering](entries/other/morluto-awesome-reverse-engineering.md) | 1,991 | 440 | 毎日 | 99 | 2026-11-09 | 2026-11-09 | 2026-12-11 | CC0-1.0 |
 | [Snippai](entries/other/xytom-snippai.md) ⚑ | 1,959 | 134 | 停滞 | 0 | 2026-11-21 | 2026-11-28 | 2026-12-11 | AGPL-3.0 |
+| [Universal Installer](entries/other/pass-with-high-score-universal-installer.md) ⚑ | 1,952 | 105 | 毎日 | 67 | 2026-12-10 | 2026-12-11 | 2026-12-11 | GPL-3.0 |
 | [Pencil2D Animation](entries/other/pencil2d-pencil.md) ⚑ | 1,935 | 344 | 週次 | 7 | 2026-11-23 | 2026-11-30 | 2026-12-11 | GPL-2.0 |
 | [GridSound DAW](entries/other/gridsound-daw.md) ⚑ | 1,903 | 154 | 月次 | 0 | 2026-10-31 | 2026-12-02 | 2026-12-11 | AGPL-3.0 |
 | [Ola](entries/other/franciscop-ola.md) ⚑ | 1,856 | 40 | 月次 | 3 | 2026-10-24 | 2026-11-16 | 2026-12-11 | MIT |
@@ -574,6 +575,7 @@
 | [OpenWorld RPG](entries/other/sihanxu-openworld.md) ⚑ | 131 | 13 | 毎日 | 100+ | 2026-11-19 | 2026-11-20 | 2026-12-11 | unknown |
 | [英语刷题机](entries/other/wssfk12138-english-multiple-choice-practice-machine.md) ⚑ | 130 | 18 | 月次 | 1 | 2026-12-03 | 2026-12-05 | 2026-12-11 | GPL-3.0 |
 | [VictorLoad](entries/other/victor-go-victorload.md) ⚑ | 125 | 8 | 週次 | 13 | 2026-11-28 | 2026-11-28 | 2026-12-11 | MIT |
+| [jevmeter](entries/other/chetaslua-jevmeter.md) ⚑ | 119 | 14 | 月次 | 0 | 2026-09-17 | 2026-12-11 | 2026-12-11 | MIT |
 | [DNA Factory](entries/other/dnotitia-dna-factory.md) ⚑ | 118 | 19 | 毎日 | 52 | 2026-11-19 | 2026-12-02 | 2026-12-11 | Apache-2.0 |
 | [Advocaat](entries/other/pithings-advocaat.md) ⚑ | 108 | 6 | 週次 | 6 | 2026-12-07 | 2026-12-10 | 2026-12-11 | MIT |
 | [muse-grok-x-search](entries/other/kgmkm-muse-grok-x-search.md) ⚑ | 108 | 17 | 月次 | 2 | 2026-11-03 | 2026-11-15 | 2026-12-11 | MIT |
@@ -652,7 +654,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-11 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-11 | MIT |
 
-### コーディングエージェント（341）
+### コーディングエージェント（342）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -923,6 +925,7 @@
 | [open-source-hands](entries/coding-agent/abouchedidxcode-open-source-hands.md) ⚑ | 222 | 31 | 月次 | 1 | 2026-11-03 | 2026-11-23 | 2026-12-11 | MIT |
 | [Claude Repurpose](entries/coding-agent/agricidaniel-claude-repurpose.md) | 177 | 34 | 停滞 | 0 | 2026-04-10 | 2026-11-23 | 2026-12-11 | MIT |
 | [Local Code](entries/coding-agent/drawthingsai-local-code-community.md) ⚑ | 177 | 13 | 毎日 | 100+ | 2026-11-25 | 2026-11-25 | 2026-12-11 | GPL-3.0 |
+| [Building with Jev](entries/coding-agent/dbreunig-building-with-jev-skill.md) ⚑ | 171 | 12 | 月次 | 0 | 2026-10-29 | 2026-12-11 | 2026-12-11 | unknown |
 | [Vera](entries/coding-agent/veratools-vera.md) ⚑ | 159 | 20 | 週次 | 8 | 2026-11-18 | 2026-12-04 | 2026-12-11 | MIT |
 | [Dual-Brain — 設計とコードの二視点レビュー用スキル](entries/coding-agent/sleeplesshan-dual-brain.md) ⚑ | 157 | 11 | 月次 | 3 | 2026-11-06 | 2026-11-23 | 2026-12-11 | MIT |
 | [BonsAI](entries/coding-agent/ojowwalker77-bonsai.md) ⚑ | 149 | 13 | 週次 | 4 | 2026-11-17 | 2026-11-22 | 2026-12-11 | unknown |
@@ -998,7 +1001,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-11 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-11 | unknown |
 
-### エージェント基盤・スキル集（221）
+### エージェント基盤・スキル集（223）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1191,6 +1194,7 @@
 | [DSH OpenPencil](entries/agent-framework/zseven-w-dsh-openpencil.md) ⚑ | 263 | 15 | 週次 | 4 | 2026-11-10 | 2026-11-22 | 2026-12-11 | MIT |
 | [Agentero × DeepSeek Harness](entries/agent-framework/poco-ai-agentero-dsh-plugin.md) ⚑ | 249 | 12 | 毎日 | 95 | 2026-11-20 | 2026-11-22 | 2026-12-11 | unknown |
 | [DSH Crew](entries/agent-framework/zseven-w-dsh-crew.md) ⚑ | 220 | 21 | 月次 | 2 | 2026-11-10 | 2026-11-22 | 2026-12-11 | MIT |
+| [deepseek-harness-jev](entries/agent-framework/luobosibing2-dsh-jev-plugin.md) ⚑ | 218 | 21 | 毎日 | 20 | 2026-11-27 | 2026-12-11 | 2026-12-11 | MIT |
 | [Hermes Dojo](entries/agent-framework/yonkoo11-hermes-dojo.md) ⚑ | 198 | 18 | 停滞 | 0 | 2026-06-06 | 2026-11-22 | 2026-12-11 | MIT |
 | [neo4jev — Graph Navigation Demo (TypeSafe Jev + Neo4j)](entries/agent-framework/jexp-neo4jev.md) ⚑ | 189 | 27 | 月次 | 0 | 2026-09-18 | 2026-11-23 | 2026-12-11 | MIT |
 | [CoworkOS](entries/agent-framework/ruc-nlpir-coworkos.md) | 181 | 20 | 週次 | 17 | 2026-11-03 | 2026-11-23 | 2026-12-11 | MIT |
@@ -1199,6 +1203,7 @@
 | [BANK OF AI Skills](entries/agent-framework/bofai-skills.md) | 167 | 24 | 週次 | 15 | 2026-11-19 | 2026-11-23 | 2026-12-11 | MIT |
 | [DSH Noema](entries/agent-framework/zseven-w-dsh-noema.md) ⚑ | 150 | 10 | 月次 | 0 | 2026-10-06 | 2026-11-22 | 2026-12-11 | MIT |
 | [Tencent UI-Mate](entries/agent-framework/tencent-ui-mate.md) ⚑ | 141 | 13 | 停滞 | 0 | 2026-09-01 | 2026-12-07 | 2026-12-11 | unknown |
+| [jev-browser](entries/agent-framework/ying-kai-liao-jev-browser.md) ⚑ | 139 | 26 | 月次 | 0 | 2026-11-30 | 2026-12-11 | 2026-12-11 | MIT |
 | [Canny](entries/agent-framework/qkal-canny.md) ⚑ | 135 | 18 | 週次 | 8 | 2026-11-13 | 2026-11-23 | 2026-12-11 | MIT |
 | [System One for Apple Foundation Models](entries/agent-framework/peterfriese-system-one-foundation-models.md) ⚑ | 132 | 4 | 週次 | 4 | 2026-11-29 | 2026-12-10 | 2026-12-11 | Apache-2.0 |
 | [Ablagent](entries/agent-framework/blackfrost-ai-ablagent.md) ⚑ | 121 | 37 | 毎日 | 23 | 2026-11-28 | 2026-11-28 | 2026-12-11 | Apache-2.0 |
@@ -2790,9 +2795,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（543）
+## 記事（544）
 
-### 記事（457）
+### 記事（458）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -3199,6 +3204,7 @@
 - **[ローカルLLM利用のクリニックを受診してみた　PCマニアの院長が自力で構築、その導入効果は？](articles/2026-11-09-author-llm-pc.md)** ⚑
 - **[一个人、零预算，如何完成海外 SaaS 的从 0 到 1 推广？](articles/2026-11-12-author-saas-0-1.md)** ⚑
 - **[中国移动 RegService：采集内容、检查与停用方法](articles/2026-11-19-author-regservice.md)** ⚑
+- **[从「读完」到「用上」：把 UI 设计书做成随叫随到的 Skill](articles/2026-11-13-author-ui-skill.md)** ⚑
 - **[仕様書インスペクションの Agent 試作と評価の仕組み](articles/2026-10-23-author-agent.md)** ⚑
 - **[価格.comのAI駆動による全面刷新の現在地と振り返り](articles/2026-11-27-author-com-ai.md)** ⚑
 - **[公式MCP Ruby SDKがTier 1に到達](articles/2026-10-30-author-mcp-ruby-sdk-tier-1.md)** ⚑
@@ -3711,11 +3717,13 @@
 - [DSH OpenPencil](entries/agent-framework/zseven-w-dsh-openpencil.md) — unverified / READMEにあるプレビュー、編集、トランザクション安全性などの説明は配布者の記述であり、独立した動作確認ではない。利用者向け機能の対応言語はREADMEから確認できない。
 - [Agentero × DeepSeek Harness](entries/agent-framework/poco-ai-agentero-dsh-plugin.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [DSH Crew](entries/agent-framework/zseven-w-dsh-crew.md) — unverified / READMEの記載に基づく機能説明。独立した動作検証はしていない。README記載の現行プラグイン版は0.1.0-rc.11、テスト対象DSH版は0.1.1-rc.1。
+- [deepseek-harness-jev](entries/agent-framework/luobosibing2-dsh-jev-plugin.md) — unverified / unverified。実用性および再現性は未確認。READMEは初期段階のプラグインであり、APIとモデル判断は正しさを保証しないと説明している。一般的な判断精度やタスク上の安定した効果は確認されていない。
 - [Hermes Dojo](entries/agent-framework/yonkoo11-hermes-dojo.md) — unverified / 改善効果や、実際の環境で自動修正・自己進化が期待どおり機能するかは独立確認されていません。
 - [neo4jev — Graph Navigation Demo (TypeSafe Jev + Neo4j)](entries/agent-framework/jexp-neo4jev.md) — unverified / TypeSafe APIの利用にはTYPESAFE_API_KEYが必要。READMEによると、既定のベクトル埋め込みは決定論的なハッシュ由来のプレースホルダーで、意味的な検索にはならない。
 - [OmniAiLab AI 影视导演](entries/agent-framework/tomatoparkdao-omniailab-ai-director.md) — unverified / READMEの機能説明・対応環境・利用方法は配布者の記述であり、実用性や再現性は独立確認していない。
 - [DSH Noema](entries/agent-framework/zseven-w-dsh-noema.md) — unverified / 一次資料で未確認: 実行条件。
 - [Tencent UI-Mate](entries/agent-framework/tencent-ui-mate.md) — unverified / READMEの説明に基づく登録。実用性・再現性は独立に確認していない。ライセンスはGitHub APIでunknown。 GitHub APIでライセンスを確認できていません。
+- [jev-browser](entries/agent-framework/ying-kai-liao-jev-browser.md) — unverified / README記載の速度、タスク成功数、誤完了数、トークン削減量、対応サイト機能は作者の報告であり、独立した実測として確認していない。実利用にはTypeSafeまたはOpenRouterのAPIキーが必要。ページ内容は設定したAPI提供者に送信される。
 - [Canny](entries/agent-framework/qkal-canny.md) — unverified / 投稿は「Jev repos」の一つとして紹介するが、Canny は TypeSafe 製ではなく qkal 個人のプロジェクトで、Jev は任意の判定器（キー未設定でも決定論的ゲートは動く）。確認できたこと: 実装は実在し src/*.ts 約81KB・test 約97KB、CI（Node 22/24/26 + macOS + smoke + CodeQL）が直近成功、手元で 246 tests passed、Stop の block→allow→replay も実測で再現。確認できなかったこと: star 134 の真正性は API からは検証不能（未確認）。注意すべき事実: 23コミット全てが 2026-09-17〜22 の6日間に1名で入り、以後 48日コミットなし（30日コミット0、contributors は qkal 1名のみ、AI ボット名義のコミットは無く web-flow は GitHub のマージコミッター）。134 stars / 18 forks に対し watchers 0、外部PRは 2026-10-01 と 10-21 から未マージ。README 自身がプロジェクト全体の効果は未測定と明記し、bench も成果差なし（両アーム全通過、25ペアで 1.6±3.4 秒差）。未回答のセキュリティ指摘 issue #26（Jev 判断の乗っ取り JPDH、2026-10-14、コメントなし）が open。既知の実装制限: Windows のパス正規表現（#24）、python3 -m unittest 等の検出漏れ（#27/#28）、シェル経由の書き込み検出は一部記法のみ（find -exec、xargs、python -c 等は不可）。dist/ プリビルト同梱・npm 未配布のため供給網は作者1名に依存。キー設定時は編集差分（4,000字上限）と最終メッセージが TypeSafe に送信される。
 - [System One for Apple Foundation Models](entries/agent-framework/peterfriese-system-one-foundation-models.md) — low-quality, unverified / READMEは「zero hallucinations」「zero output token billing」など強い効果・料金の主張をしていますが、今回確認できた資料はREADMEのみで、裏付けは確認できません。これらはREADME記載の主張として扱います。 READMEに記載された対応バックエンド、モデル名、API、料金、レイテンシ、効果は独立に確認していません。利用前に対象のAPI・モデル・料金・利用条件を確認してください。
 - [Ablagent](entries/agent-framework/blackfrost-ai-ablagent.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
@@ -4089,6 +4097,7 @@
 - [ローカルLLM利用のクリニックを受診してみた　PCマニアの院長が自力で構築、その導入効果は？](articles/2026-11-09-author-llm-pc.md) — unverified / 「事務員1人分くらい」の効果や患者数増加への寄与は院長の説明で、記事も効果の定量化は難しく季節要因もあるとしている。独立した効果測定の結果ではない。
 - [一个人、零预算，如何完成海外 SaaS 的从 0 到 1 推广？](articles/2026-11-12-author-saas-0-1.md) — unverified / X記事の本文を直接取得できず、著者本人の投稿を転載する外部ページで内容を確認。手順の有効性や成果は独立検証していない。記事の公開日は著者記事の紹介表示で2026-11-12と確認した。
 - [中国移动 RegService：采集内容、检查与停用方法](articles/2026-11-19-author-regservice.md) — unverified / unverified：記事に記載された端末調査、設定、コマンドの実用性と再現性は独立確認していない。中国移動の規範原文は公開されておらず、規範に関する記述は記事が引用する2017年の適配指南に基づく。データ収集の実態に関する記述には、特定のファームウェアや端末での著者・報告者の解析結果が含まれ、全機種・全設定での動作を示すものではない。停止によるAPN・VoLTE等への影響は一部利用者の報告として記載されている。
+- [从「读完」到「用上」：把 UI 设计书做成随叫随到的 Skill](articles/2026-11-13-author-ui-skill.md) — unverified / 步骤来自作者对其制作过程的叙述，本文未独立验证其实际效果、实用性或可复现性；X 原文页面无法直接读取，发布日期依据可读转载页显示的 Nov 13，年份按该页面对应文章资料记为 2026。
 - [仕様書インスペクションの Agent 試作と評価の仕組み](articles/2026-10-23-author-agent.md) — unverified / 評価結果（例: フィードバックありで必要率100%、ノイズ率15.2%）は記事の著者による報告。PRD 5本を各3回実行した条件での結果であり、独立した再現・実測ではない。
 - [価格.comのAI駆動による全面刷新の現在地と振り返り](articles/2026-11-27-author-com-ai.md) — unverified / 資料では、比較対象は同じ対象を各1回実施したものとされ、別の規模・種類の対象にも同じ結果が当てはまるか、外部評価の精度が十分かは未確認と説明されている。
 - [公式MCP Ruby SDKがTier 1に到達](articles/2026-10-30-author-mcp-ruby-sdk-tier-1.md) — unverified / 適合性やTier 1要件の達成は公式ブログおよび評価資料の記載に基づく。個別環境での実機動作や独立した再測定は確認していない。記事は非実装のlegacy SSE transportを挙げる一方、Ruby SDK READMEはStreamable HTTP（including SSE）をサポートすると記載しており、両者は別のSSE対応を指す。
@@ -4382,6 +4391,7 @@
 - [Three.js Cinematic Skill for Agents](entries/coding-agent/michaelheina-threejs-cinematic-skill-for-agents.md) — unverified / デモの動作、実用性、再現性は独立に確認していない。4Kレンダリングや各種映像効果の説明はREADMEにある作者の記述で、独立実測ではない。
 - [open-source-hands](entries/coding-agent/abouchedidxcode-open-source-hands.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Local Code](entries/coding-agent/drawthingsai-local-code-community.md) — unverified / READMEに記載されたモデル性能や機能は独立検証していない。対応する自然言語の範囲はREADMEで確認できず不明。
+- [Building with Jev](entries/coding-agent/dbreunig-building-with-jev-skill.md) — unverified / ライセンスは確認できていない。READMEでは画像およびBox形式の質問をTypeSafe API上の実験的機能としている。実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [Vera](entries/coding-agent/veratools-vera.md) — unverified / README記載の性能値は作者側の測定報告で、独立検証ではない。対応する自然言語はREADMEから確認できない。
 - [Dual-Brain — 設計とコードの二視点レビュー用スキル](entries/coding-agent/sleeplesshan-dual-brain.md) — unverified / MIT。投稿のMS関連社内ハッカソンでAI審査員から満点という説明は作者の自己申告で、公式採点記録・Microsoftの推薦や認証を確認したものではない。READMEは旧5事例ベンチの比較条件・トークン二重計上に問題があり旧総数を撤回と明記。普遍的な性能改善や低遅延は保証しない。 当方でインストール・動作・性能の実行検証はしていない。
 - [BonsAI](entries/coding-agent/ojowwalker77-bonsai.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -5261,6 +5271,7 @@
 - [Ultimate English Vocabulary Vault](entries/other/lilinji-english.md) — unverified / 収録語彙の件数や品質、各ファイルの内容は独立確認していない。READMEには960冊以上などの配布者による説明がある。リポジトリのlicenseは取得済みメタデータ上unknownで、README内にはCC BY-NC-SA 4.0の表示があるため、利用前にライセンス適用範囲を確認すること。 GitHub APIでライセンスを確認できていません。
 - [ESP3D 3.1](entries/other/luc-github-esp3d.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [Snippai](entries/other/xytom-snippai.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
+- [Universal Installer](entries/other/pass-with-high-score-universal-installer.md) — unverified / 一次資料で未確認: 有効性。
 - [Pencil2D Animation](entries/other/pencil2d-pencil.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [GridSound DAW](entries/other/gridsound-daw.md) — unverified / READMEではアプリをwork-in-progressと説明しています。日本語対応、依存関係の詳細、利用条件はREADMEから確認できません。
 - [Ola](entries/other/franciscop-ola.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -5434,6 +5445,7 @@
 - [OpenWorld RPG](entries/other/sihanxu-openworld.md) — unverified / READMEにライセンスの説明はあるものの、取得済みの情報ではライセンスを確認できない。 GitHub APIでライセンスを確認できていません。
 - [英语刷题机](entries/other/wssfk12138-english-multiple-choice-practice-machine.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文は対象ソフトがWindowsとAndroidの両方にあると主張するが、このリポジトリのREADMEはWindowsアプリとして説明し、Android版は別リポジトリに案内している。 投稿文はWindowsとAndroidの両対応を述べていますが、このリポジトリのREADMEが案内する対象はWindows 10/11で、Android版は別リポジトリへのリンクです。このリポジトリ自体のAndroid対応は確認できません。記載された機能・効果はREADMEの説明に基づき、独立した実機検証ではありません。
 - [VictorLoad](entries/other/victor-go-victorload.md) — unverified / 一次資料で未確認: 依存関係。
+- [jevmeter](entries/other/chetaslua-jevmeter.md) — unverified / 採点値はJevの確率であり、発言の事実確認を示すものではない。プリセットの精度や実行コストはREADME記載の作者報告で、独立した検証ではない。
 - [DNA Factory](entries/other/dnotitia-dna-factory.md) — unverified / 一次資料で未確認: 有効性。
 - [Advocaat](entries/other/pithings-advocaat.md) — unverified / 結果の精度や実用性は独立検証していない。READMEは画像・Box機能を実験的とし、形式・回答・制限がリリース間で変わり得ること、Jev 1.13以降（Boxは1.14）が必要でAI Gateway非対応と記載している。
 - [muse-grok-x-search](entries/other/kgmkm-muse-grok-x-search.md) — unverified / Grok Buildはベータ版で、利用可能なプランは変更される可能性がある。必要なプランや利用条件はセットアップ時に公式情報で確認すること。

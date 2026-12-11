@@ -1,5 +1,5 @@
 {
-  "count": 2903,
+  "count": 2909,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12695,6 +12695,37 @@
       "summary": "Claude Code、Codex、Antigravity、GrokからDSHエージェントへ作業を振り分け、ホスト側ではネイティブなサブエージェントとして進捗を表示する。MCPツールでワーカーを起動し、flash/pro tier、effort、tier policy、失敗時の昇格再試行を設定できる。DSHハブ経由また"
     },
     {
+      "name": "deepseek-harness-jev",
+      "genre": "agent-framework",
+      "url": "https://github.com/luobosibing2/dsh-jev-plugin",
+      "repo": "luobosibing2/dsh-jev-plugin",
+      "license": "MIT",
+      "stars": 218,
+      "language": "JavaScript",
+      "created": "2026-09-27",
+      "updated": "2026-11-27",
+      "forks": 21,
+      "open_issues": 2,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 92,
+      "size_kb": 3122,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性および再現性は未確認。READMEは初期段階のプラグインであり、APIとモデル判断は正しさを保証しないと説明している。一般的な判断精度やタスク上の安定した効果は確認されていない。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121234250112389441"
+      ],
+      "fetched_at": "2026-12-11T13:21:04.615675+00:00",
+      "path": "entries/agent-framework/luobosibing2-dsh-jev-plugin.md",
+      "summary": "DeepSeek Harness（DSH）にJevまたはLuna Decisionsを判断モデルとして接続し、スキル選択、ファイル順位付け、進捗・完了確認、Goal監督、指示のリマインダー、共有情報の訂正、ログの取捨選択、ワークスペース承認補助、記録済み段階のナビゲーションなどを行う。12機能は個別に設定でき、すべて初"
+    },
+    {
       "name": "Hermes Dojo",
       "genre": "agent-framework",
       "url": "https://github.com/Yonkoo11/hermes-dojo",
@@ -12945,6 +12976,37 @@
       "fetched_at": "2026-12-07T18:38:49.510555+00:00",
       "path": "entries/agent-framework/tencent-ui-mate.md",
       "summary": "公式READMEによると、UI-Mateは画面の状態を観察し、キーボード・マウスでデスクトップを操作するGUIエージェント。通常の自然言語指示での利用に加え、関連する作業の実演を再利用可能なワークフローにまとめ、新しいタスクで手引きとして使う専用モデルも提供する。READMEは、実演を固定スクリプトとして扱わず、画面の"
+    },
+    {
+      "name": "jev-browser",
+      "genre": "agent-framework",
+      "url": "https://github.com/Ying-Kai-Liao/jev-browser",
+      "repo": "Ying-Kai-Liao/jev-browser",
+      "license": "MIT",
+      "stars": 139,
+      "language": "JavaScript",
+      "created": "2026-09-16",
+      "updated": "2026-11-30",
+      "forks": 26,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 62,
+      "size_kb": 215,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度、タスク成功数、誤完了数、トークン削減量、対応サイト機能は作者の報告であり、独立した実測として確認していない。実利用にはTypeSafeまたはOpenRouterのAPIキーが必要。ページ内容は設定したAPI提供者に送信される。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121234250112389441"
+      ],
+      "fetched_at": "2026-12-11T13:21:29.737852+00:00",
+      "path": "entries/agent-framework/ying-kai-liao-jev-browser.md",
+      "summary": "Claudeなどの呼び出し元から一つずつ目標を受け取り、ページ状態をコードで記述してJevに対象要素・操作・値・完了やエラー等を質問し、Playwrightで操作する。スナップショット取得、直接操作、ページ内容の読み取り、スクリーンショット、WebMCPツールの列挙・呼び出しも提供する。READMEは最新実行で42タス"
     },
     {
       "repo": "qkal/canny",
@@ -21455,6 +21517,24 @@
       ],
       "fetched_at": "2026-12-05T09:41:03.400062+00:00",
       "path": "articles/2026-11-19-author-regservice.md"
+    },
+    {
+      "name": "从「读完」到「用上」：把 UI 设计书做成随叫随到的 Skill",
+      "genre": "article",
+      "url": "https://x.com/i/article/2121217207862771712",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "步骤来自作者对其制作过程的叙述，本文未独立验证其实际效果、实用性或可复现性；X 原文页面无法直接读取，发布日期依据可读转载页显示的 Nov 13，年份按该页面对应文章资料记为 2026。",
+      "type": "article",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/longhaiqwe123/status/2121235282133729365"
+      ],
+      "fetched_at": "2026-12-11T13:23:18.908387+00:00",
+      "path": "articles/2026-11-13-author-ui-skill.md"
     },
     {
       "name": "仕様書インスペクションの Agent 試作と評価の仕組み",
@@ -30989,6 +31069,37 @@
       "fetched_at": "2026-11-25T09:13:30.126436+00:00",
       "path": "entries/coding-agent/drawthingsai-local-code-community.md",
       "summary": "READMEでは、Apple Silicon向けのLLM推論、モデルごとに調整したコーディング用ハーネス、Python・Node.js・シェル等を含むエージェント実行環境をひとつのアプリにまとめていると説明されています。選んだファイルを対象に、データ分析、グラフ作成、文書やスライドの作成、ソフトウェア開発などのタスクを"
+    },
+    {
+      "name": "Building with Jev",
+      "genre": "coding-agent",
+      "url": "https://github.com/dbreunig/building-with-jev-skill",
+      "repo": "dbreunig/building-with-jev-skill",
+      "license": "unknown",
+      "stars": 171,
+      "language": "unknown",
+      "created": "2026-09-17",
+      "updated": "2026-10-29",
+      "forks": 12,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 15,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは確認できていない。READMEでは画像およびBox形式の質問をTypeSafe API上の実験的機能としている。実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121234250112389441"
+      ],
+      "fetched_at": "2026-12-11T13:21:03.395542+00:00",
+      "path": "entries/coding-agent/dbreunig-building-with-jev-skill.md",
+      "summary": "Jevを呼び出すプログラムのためのエージェントスキル。Choice、Score、Noul、Box形式の質問設計、画像を含む状態構造、コード内での回答の組み立て、信頼度しきい値、誤答や低信頼度となる質問の診断を扱う。対象はjev-1.14およびjev-1.13。READMEは画像とBox形式の質問をTypeSafe AP"
     },
     {
       "name": "Vera",
@@ -61732,6 +61843,37 @@
       "summary": "画面上の範囲をキャプチャし、画像内の数式をLaTeX、文字をテキスト、表をMarkdownに変換する。画像の内容分析・説明、画像内の問題解決、コード片の説明、主要な色の検出、画像内テキストの翻訳にも対応するとREADMEで説明されている。機能の精度や出力品質は独立に確認していない。"
     },
     {
+      "name": "Universal Installer",
+      "genre": "other",
+      "url": "https://github.com/pass-with-high-score/universal-installer",
+      "repo": "pass-with-high-score/universal-installer",
+      "license": "GPL-3.0",
+      "stars": 1952,
+      "language": "Kotlin",
+      "created": "2025-07-28",
+      "updated": "2026-12-10",
+      "forks": 105,
+      "open_issues": 31,
+      "commits_30d": 67,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 29422,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121236640140042480"
+      ],
+      "fetched_at": "2026-12-11T13:24:50.968090+00:00",
+      "path": "entries/other/pass-with-high-score-universal-installer.md",
+      "summary": "公式READMEによると、APK・分割APK（.apks、.xapk、.apkm、.apk+）を扱い、複数の個別APKを一つのインストールセッションにまとめられる。Phone/Tablet、Android TV、Wear OS向けのアプリがある。インストール方式は標準システムインストーラー、Shizuku、Root（l"
+    },
+    {
       "name": "Pencil2D Animation",
       "genre": "other",
       "url": "https://github.com/pencil2d/pencil",
@@ -67563,6 +67705,37 @@
       "fetched_at": "2026-11-28T18:37:19.217459+00:00",
       "path": "entries/other/victor-go-victorload.md",
       "summary": "Chrome拡張機能として、YouTube・X（Twitter）・Bilibili上の動画を検出し、品質を選んで保存する。YouTubeは最大1080pで音声と映像を1つのMP4にできると説明されている。Xでは投稿動画の各品質、GIF、画像を扱い、Bilibiliでは利用可能なMP4品質を選べる。ほかのサイトでは再生中"
+    },
+    {
+      "name": "jevmeter",
+      "genre": "other",
+      "url": "https://github.com/ChetasLua/jevmeter",
+      "repo": "ChetasLua/jevmeter",
+      "license": "MIT",
+      "stars": 119,
+      "language": "Python",
+      "created": "2026-09-17",
+      "updated": "2026-09-17",
+      "forks": 14,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 6205,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "採点値はJevの確率であり、発言の事実確認を示すものではない。プリセットの精度や実行コストはREADME記載の作者報告で、独立した検証ではない。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121234250112389441"
+      ],
+      "fetched_at": "2026-12-11T13:23:04.026847+00:00",
+      "path": "entries/other/chetaslua-jevmeter.md",
+      "summary": "動画の音声を文字起こしし、各文をJevに問い合わせて採点する。ハイライト抽出と全編メーター表示の編集モードがあり、字幕・スコア表示・話者に合わせたカメラ演出・スコアボードを含む動画を書き出す。READMEは、表示されるメーターがJevの確率でありファクトチェックではないと明記している。"
     },
     {
       "name": "DNA Factory",
