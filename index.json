@@ -1,5 +1,5 @@
 {
-  "count": 2899,
+  "count": 2901,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18274,6 +18274,24 @@
       ],
       "fetched_at": "2026-12-04T11:38:40.762394+00:00",
       "path": "articles/2026-11-08-author-minimax-h3.md"
+    },
+    {
+      "name": "MiniMax-H3-Imageで線画化・着色する手順",
+      "genre": "article",
+      "url": "https://x.com/studiomasakaki/status/2121226474871259288",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事で実演・報告された手順や生成結果は著者の説明であり、独立した再現確認はしていない。投稿にある背景透過、ベクター線画化、鉛筆ブラシ化、色トレスの具体的な操作は、確認した記事本文からは確認できない。",
+      "type": "article",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/studiomasakaki/status/2121226474871259288"
+      ],
+      "fetched_at": "2026-12-11T10:44:49.333898+00:00",
+      "path": "articles/2026-11-13-author-minimax-h3-image.md"
     },
     {
       "name": "Mistral Multimodal Embed（Clipstral）",
@@ -40308,6 +40326,35 @@
       "fetched_at": "2026-12-07T11:34:13.413223+00:00",
       "path": "entries/link-asset/novusgfx-retro-design-system.md",
       "summary": "公式READMEによると、Windows 95、CRT、Mac OS X Aqua、GeoCitiesなどを含む53種のレトロUIテーマを収録。各テーマはHTML/CSSで、デザイントークン、コンポーネント、パターンを含むと説明されている。READMEは、配色・境界線・影・タイポグラフィの再利用や、AIコーディングエー"
+    },
+    {
+      "name": "Pepicons",
+      "genre": "link-asset",
+      "url": "https://github.com/CyCraft/pepicons",
+      "repo": "CyCraft/pepicons",
+      "license": "CC-BY-4.0",
+      "stars": 60,
+      "language": "TypeScript",
+      "created": "2020-06-23",
+      "updated": "2026-12-10",
+      "forks": 6,
+      "open_issues": 61,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 29,
+      "size_kb": 20932,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2121226587752288381"
+      ],
+      "fetched_at": "2026-12-11T10:45:17.212917+00:00",
+      "path": "entries/link-asset/cycraft-pepicons.md",
+      "summary": "公式READMEによると、80年代に着想を得た約500種（増加中）のアイコンを提供し、各アイコンに「Pop!」と「Print」の2種類のバリエーションがあります。TypeScript・SVG向けの「pepicons」パッケージと、Vue 3向けの「@pepicons/vue」パッケージが案内されています。"
     },
     {
       "type": "link",
