@@ -15,6 +15,10 @@
 - [X: totekiapp の投稿](https://x.com/totekiapp/status/2121217454890438884)
   - 提案された種別と配布先を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2121222043794379013)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121222806025494562)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121215318878228596)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -72,6 +76,9 @@
   - 公開に必須の根拠がそろっていません。
 - [X: starmexxx の投稿](https://x.com/starmexxx/status/2121206488886546806)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: rapidmlx の投稿](https://x.com/rapidmlx/status/2131098294743150899)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/rapid-mlx/Adaptive-Looped-Qwen4-35B-A3B>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/rapid-mlx/Adaptive-Looped-Qwen4-35B-A3B-4bit-MLX>。
 - [X: rapidmlx の投稿](https://x.com/rapidmlx/status/2120959464912429131)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: rapidmlx の投稿](https://x.com/rapidmlx/status/2120959463251407158)
@@ -104,6 +111,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: naka_1717 の投稿](https://x.com/naka_1717/status/2121195655649734730)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: momoai_daily の投稿](https://x.com/momoai_daily/status/2121220533714882840)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121204595842277694)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121176895496880431)
@@ -180,6 +189,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: diamai_ の投稿](https://x.com/diamai_/status/2131006012337340799)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8>。
+- [X: defimeron の投稿](https://x.com/defimeron/status/2131149331616911527)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: de_nier_ai の投稿](https://x.com/de_nier_ai/status/2130995990618644892)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 照合済み参照先: <https://x.com/de_nier_ai/status/2130830093920698611>。
@@ -198,10 +209,18 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121178753208570162)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: auauo_0 の投稿](https://x.com/auauo_0/status/2131282996120682741)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: anshpay の投稿](https://x.com/anshpay/status/2131126582819582349)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: alpha404ai の投稿](https://x.com/alpha404ai/status/2121194864616624348)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: ai_super_niko の投稿](https://x.com/ai_super_niko/status/2131285107088429487)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ZoomTV の投稿](https://x.com/ZoomTV/status/2120166179734224930)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121222799784325329)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121215249076330830)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121207699912142860)
@@ -212,6 +231,8 @@
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121177501275656443)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121222745342005344)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: ParakeetIncCom の投稿](https://x.com/ParakeetIncCom/status/2130938303344238611)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Parakeet-Inc/kanaria>。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121197691099329001)
@@ -223,8 +244,14 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/dojoengine/torii>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121188276476522519)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: JasperDai999 の投稿](https://x.com/JasperDai999/status/2131282839983493368)
+  - 公開に必須の根拠がそろっていません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/googlecolab/google-colab-cli>。
 - [X: FiniYang の投稿](https://x.com/FiniYang/status/2121212247515287740)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: EianLu の投稿](https://x.com/EianLu/status/2121219503988113557)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: BeyondTheBoxCN の投稿](https://x.com/BeyondTheBoxCN/status/2130950651727512048)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: BeyondTheBoxCN の投稿](https://x.com/BeyondTheBoxCN/status/2130875156545630619)
