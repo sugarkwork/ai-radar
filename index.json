@@ -1,5 +1,5 @@
 {
-  "count": 2922,
+  "count": 2924,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15472,6 +15472,24 @@
       ],
       "fetched_at": "2026-11-15T05:29:45.184985+00:00",
       "path": "articles/2026-11-05-author-build-live-apps-in-cursor.md"
+    },
+    {
+      "name": "Build a Chatbot",
+      "genre": "article",
+      "url": "https://api-docs.deepseek.com/guides/build_a_chatbot/",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順は公式ドキュメントの記載に基づくもので、独立した実機検証はしていません。デモは公式記事でデモ用途と説明されています。料金の具体額は記事内の料金表画像から確認できていません。",
+      "type": "article",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121263862179913990"
+      ],
+      "fetched_at": "2026-12-11T19:34:45.333536+00:00",
+      "path": "articles/2026-11-13-author-build-a-chatbot.md"
     },
     {
       "name": "Build once, run on any agent: A practical guide to agent skills",
@@ -34417,6 +34435,37 @@
       "fetched_at": "2026-12-02T05:26:29.306253+00:00",
       "path": "entries/eval/agentic-learning-ai-lab-deleting-weights.md",
       "summary": "GRPO、教師ありファインチューニング（SFT）、オンポリシー自己蒸留（SDFT）でDeletion Tuningを学習し、学習したマスクを保存・評価できます。マスクをベースモデルへ適用し、TransformersまたはvLLMで読み込める標準モデルとして保存する手順も示されています。READMEは論文の報告として、三"
+    },
+    {
+      "name": "BVB: Benchmarking Agentic Video Understanding via Programmatic Reconstruction in Blender",
+      "genre": "eval",
+      "url": "https://github.com/yoloytang/BVB",
+      "repo": "yoloytang/BVB",
+      "license": "MIT",
+      "stars": 130,
+      "language": "Python",
+      "created": "2026-03-17",
+      "updated": "2026-11-20",
+      "forks": 9,
+      "open_issues": 3,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 65,
+      "size_kb": 1449606,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/dextune/status/2121264326388678664"
+      ],
+      "fetched_at": "2026-12-11T19:35:02.132618+00:00",
+      "path": "entries/eval/yoloytang-bvb.md",
+      "summary": "実世界の動画をアニメーション付きBlenderシーンとして再構成するエージェントを評価します。再構成結果は再度開いて編集・アニメーション・レンダリングできるBlenderプログラムとシーンです。288本の屋内動画、5,130件の時空間質問、51種類のエージェント構成を使用し、動画QAの回答保持と、固定された動画埋め込み"
     },
     {
       "name": "DeepSeek-V4.1 Looped Reasoning R5-A@300 — Loop Eval Kit",
