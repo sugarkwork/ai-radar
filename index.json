@@ -1,5 +1,5 @@
 {
-  "count": 2886,
+  "count": 2890,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -20611,6 +20611,24 @@
       "path": "articles/2026-11-07-author-zml-llmd-a-fast-and-universal-inference-server.md"
     },
     {
+      "name": "「Qwen-SVG」発表。画像・動画・文字に音声まで、1つのコードで生成",
+      "genre": "article",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2163822.html",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル重みは記事執筆時点で未公開と記事に記載。記事の機能説明はQwenの説明に基づき、独立した動作確認ではない。",
+      "type": "article",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/pc_watch/status/2130983132019228966"
+      ],
+      "fetched_at": "2026-12-11T05:42:28.033518+00:00",
+      "path": "articles/2026-12-10-author-qwen-svg-1.md"
+    },
+    {
       "name": "「どのAIに何を入れたっけ？」をもう探さない。原本1つの自分のSkillsを、Grok Bot・dots・ChatGPT・Claudeから自在に呼び出す方法",
       "genre": "article",
       "url": "https://x.com/i/article/2119227796903940096",
@@ -22042,6 +22060,24 @@
       ],
       "fetched_at": "2026-11-11T01:21:05Z",
       "path": "articles/2026-11-09-author-1-3d-idol-16gb-gpu-1-37-26-blender-5.3.md"
+    },
+    {
+      "name": "米情報機関はAlice Huangの中国スパイ活動を確認できていないとCNN報道",
+      "genre": "article",
+      "url": "https://www.cnn.com/2026/11/12/politics/alice-huang-us-intel-jensen-huang-nvidia",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の捜査・情報機関に関する記述の多くは匿名の関係者に基づき、Alice Huangが中国のスパイだったと確認した報道ではない。CNN本体のURLは取得できず、CNN Newsource記事を転載する放送局の掲載本文で照合した。",
+      "type": "article",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121212847111958531"
+      ],
+      "fetched_at": "2026-12-11T05:39:10.672472+00:00",
+      "path": "articles/2026-11-12-author-alice-huang-cnn.md"
     },
     {
       "name": "約1,150件のPRとTLA+で作ったゲームの開発記録",
@@ -61571,6 +61607,37 @@
       "summary": "READMEでは、ローカルでゲームを起動し、ボットと対戦できると案内している。開発サーバーで変更を試し、ビルドしたファイルを本番環境で起動する手順も記載されている。"
     },
     {
+      "name": "Qwen-SVG",
+      "genre": "other",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "repo": "QwenLM/Qwen-SVG",
+      "license": "unknown",
+      "language": "unknown",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではライセンスとモデルの実行条件が確認できません。掲載されたサンプル手順はSVGをブラウザーで開くもので、モデルによる生成手順や実用性は確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 1784,
+      "forks": 63,
+      "open_issues": 0,
+      "size_kb": 496101,
+      "created": "2026-12-08",
+      "updated": "2026-12-11",
+      "commits_30d": 18,
+      "commits_90d": 18,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/Alibaba_Qwen/status/2130971078004724007"
+      ],
+      "fetched_at": "2026-12-11T05:41:49.463762+00:00",
+      "path": "entries/other/qwenlm-qwen-svg.md",
+      "summary": "READMEによると、Qwen-SVGは画像・動画・言語・音声をコードで表現する構想です。画像や動画はSVGの<path>、グラデーション、<animateTransform>などで表現し、テキストは<text>または文字の<path>で表現します。音声は<cosine>係数と<band>の情報をJavaScriptデ"
+    },
+    {
       "name": "Splitting.js",
       "genre": "other",
       "url": "https://github.com/shshaw/Splitting",
@@ -64729,6 +64796,37 @@
       "fetched_at": "2026-12-05T23:21:35.208452+00:00",
       "path": "entries/other/luobinger-perkradar.md",
       "summary": "固定された公開ソースから特典情報を取得し、タイトル・原文リンク・短い要約をSQLiteに保存してウェブ看板に表示します。タイトル検索、ソース・分類による絞り込み、並べ替え、保存、受取済みの印付けができます。外部通知はアプリ自体では送信しません。"
+    },
+    {
+      "name": "AI 通识课 · AI Essentials",
+      "genre": "other",
+      "url": "https://github.com/buynao/aipath",
+      "repo": "buynao/aipath",
+      "license": "unknown",
+      "stars": 553,
+      "language": "JavaScript",
+      "created": "2026-06-12",
+      "updated": "2026-07-02",
+      "forks": 64,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 9581,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明と作者による検証報告を記載。独立した動作確認は未実施。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121213746714390579"
+      ],
+      "fetched_at": "2026-12-11T05:39:37.863109+00:00",
+      "path": "entries/other/buynao-aipath.md",
+      "summary": "AIの基礎から大規模言語モデル、RAG、Function Calling、Agentまでを扱う6段階・30レッスンの講座。READMEによると、各レッスンに概念説明、対話型デモ、よくある誤解、練習問題があり、最終段階ではLLM APIの利用、Ollamaでのローカル実行、RAG構築を扱う。"
     },
     {
       "repo": "amirmushichge/pixel-plays",
