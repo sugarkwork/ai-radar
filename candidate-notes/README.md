@@ -25,16 +25,25 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: subarna253 の投稿](https://x.com/subarna253/status/2131325911962353680)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
+- [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2121285512040480861)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2121271369186853053)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/arxhr007/Aliens_eye>。
 - [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2121244944782577731)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ostrisai の投稿](https://x.com/ostrisai/status/2121285661898715519)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: dextune の投稿](https://x.com/dextune/status/2121279422493827581)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: devtoolboxnews の投稿](https://x.com/devtoolboxnews/status/2131325556906201308)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: cassie_author の投稿](https://x.com/cassie_author/status/2120193268256235673)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121264866401157577)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121283196470132752)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121275647410483291)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121268097126396061)
