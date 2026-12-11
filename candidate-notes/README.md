@@ -122,6 +122,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: oddhatch の投稿](https://x.com/oddhatch/status/2121179500457443762)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121235526586146860)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121184876879888686)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: naka_1717 の投稿](https://x.com/naka_1717/status/2121195821786136890)
@@ -282,6 +284,8 @@
 - [X: JasperDai999 の投稿](https://x.com/JasperDai999/status/2131282839983493368)
   - 公開に必須の根拠がそろっていません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/googlecolab/google-colab-cli>。
+- [X: GitTrend0x の投稿](https://x.com/GitTrend0x/status/2121234250112389441)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/kevinbadi/jev-voice>。
 - [X: FiniYang の投稿](https://x.com/FiniYang/status/2121212247515287740)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: EveryDevAi の投稿](https://x.com/EveryDevAi/status/2120177182995878045)
