@@ -1,5 +1,5 @@
 {
-  "count": 2911,
+  "count": 2913,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15418,6 +15418,24 @@
       ],
       "fetched_at": "2026-12-07T18:39:11+00:00",
       "path": "articles/2026-11-11-author-bleepingcomputer-hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks.md"
+    },
+    {
+      "name": "Blender AI Filmmaking Experiments!",
+      "genre": "article",
+      "url": "https://aimarketingforstorytellers.substack.com/p/blender-ai-filmmaking-experiments",
+      "published": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は有料購読者向けで、確認できた公開部分には具体的なプロンプトや操作手順、結果の詳細がない。記載された効果や実用性、再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/cassie_author/status/2120193268256235673"
+      ],
+      "fetched_at": "2026-12-11T15:15:37.733591+00:00",
+      "path": "articles/2026-11-08-author-blender-ai-filmmaking-experiments.md"
     },
     {
       "name": "Bring Agentic Coding On-Device with Foundry Local",
@@ -38540,6 +38558,37 @@
       "fetched_at": "2026-11-27T01:13:55.605435+00:00",
       "path": "entries/image-gen/ayanoby-hexanima.md",
       "summary": "スマートフォン上でAnima系モデルなどを使った画像生成、Qwen-ImageやMage-Flowによる写真編集、MOSS-ImageやQwen-Imageでの画像生成、LTX-2.5による短い動画生成に対応するとREADMEに記載されています。モデルのダウンロード・再開・SHA-256検証、LoRA利用、生成履歴、画"
+    },
+    {
+      "name": "Sprite Sage",
+      "genre": "image-gen",
+      "url": "https://github.com/keystoneintelligence/spritesage",
+      "repo": "keystoneintelligence/spritesage",
+      "license": "GPL-3.0",
+      "stars": 34,
+      "language": "Python",
+      "created": "2025-06-03",
+      "updated": "2026-10-12",
+      "forks": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 13063,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・手順の記載を確認。実機での動作および再現性は未確認。",
+      "open_issues": 0,
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/dextune/status/2121241688190419151"
+      ],
+      "fetched_at": "2026-12-11T15:17:01.341539+00:00",
+      "path": "entries/image-gen/keystoneintelligence-spritesage.md",
+      "summary": "2Dゲームアートの作成、既存画像の取り込み、アニメーションのフレーム順・個別時間・再生方法の編集、Godot 4向けのPNGスプライトシート・シーン・アニメーションリソースへの書き出しに対応するとREADMEに記載されています。OpenAI、Google、ローカル画像モデルで生成・編集でき、AIプロバイダーなしでも取り"
     },
     {
       "type": "repo",
