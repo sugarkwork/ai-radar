@@ -1,5 +1,5 @@
 {
-  "count": 2894,
+  "count": 2899,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -2492,6 +2492,37 @@
       "fetched_at": "2026-12-02T05:50:55.215989+00:00",
       "path": "entries/3d-motion/butzyung-systemanimatoronline.md",
       "summary": "READMEによると、Google MediaPipeを使い、Webカメラまたは画像・動画から3D姿勢を検出して、VRM/MMDアバターを身体の動きで操作します。顔・全身・手のトラッキングを選べ、顔トラッキングではARKit互換の52ブレンドシェイプに対応。モーションの記録とVMD/BVH/glTF形式への書き出し、V"
+    },
+    {
+      "name": "VRM4U",
+      "genre": "3d-motion",
+      "url": "https://github.com/ruyo/VRM4U",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるChiffonのUE5.9対応は、このリポジトリのREADMEでは確認していない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ruyo/VRM4U",
+      "stars": 2028,
+      "forks": 245,
+      "open_issues": 376,
+      "size_kb": 113176,
+      "language": "C++",
+      "created": "2018-10-06",
+      "updated": "2026-12-11",
+      "archived": false,
+      "commits_30d": 9,
+      "commits_90d": 20,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/ruyo_h/status/2131114833907229080"
+      ],
+      "fetched_at": "2026-12-11T10:24:45.658057+00:00",
+      "path": "entries/3d-motion/ruyo-vrm4u.md",
+      "summary": "READMEによると、Unreal EngineにVRMファイルをインポートできる。骨、MorphTarget・BlendShapeGroup、揺れ骨・コリジョンを生成し、Humanoid用Rigも生成する。MToonを再現するマテリアルを備える。"
     },
     {
       "name": "Troika JS",
@@ -19278,6 +19309,24 @@
       "path": "articles/2026-12-02-author-salesforce-openai-chatgptforce.md"
     },
     {
+      "name": "Saranagati teaser: ISKCON founder’s life to be presented on screen in a hybrid AI format",
+      "genre": "article",
+      "url": "https://indianexpress.com/article/entertainment/saranagati-teaser-film-on-iskcon-founder-swami-prabhupada-life-hybrid-ai-format-10957673/",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIモーションキャプチャの具体的な手順、使用ツール、性能や効果は記事に記載されておらず、制作者の説明を独立に検証したものではない。",
+      "type": "article",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/LCPrompt/status/2120172679470690474"
+      ],
+      "fetched_at": "2026-12-11T10:29:31.461511+00:00",
+      "path": "articles/2026-11-10-author-saranagati-teaser-iskcon-founder-s-life-to-be-presented-on-screen-in-a-hybrid-ai.md"
+    },
+    {
       "name": "Scaling Git at OpenAI",
       "genre": "article",
       "url": "https://openai.com/index/scaling-git-at-openai/",
@@ -23951,6 +24000,37 @@
       "fetched_at": "2026-11-28T23:36:17.549013+00:00",
       "path": "entries/coding-agent/continuedev-continue.md",
       "summary": "READMEでは、ContinueをCLI、VS Code拡張機能、JetBrainsプラグインとして利用できるコーディングエージェントと説明しています。VS Code Marketplace、OpenVSX、npm、GitHub Releasesへの配布リンクと、各コンポーネントのソースディレクトリへのリンクがありま"
+    },
+    {
+      "name": "Codex plugin for Claude Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/openai/codex-plugin-cc",
+      "repo": "openai/codex-plugin-cc",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された手順の実用性と再現性は未確認です。",
+      "stars": 35861,
+      "forks": 2523,
+      "open_issues": 555,
+      "size_kb": 158,
+      "language": "JavaScript",
+      "created": "2026-03-30",
+      "updated": "2026-07-08",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121221037379498309"
+      ],
+      "fetched_at": "2026-12-11T10:28:03.146933+00:00",
+      "path": "entries/coding-agent/openai-codex-plugin-cc.md",
+      "summary": "READMEによると、Claude Code内からCodexを使い、通常のコードレビューや、論点を指定できるレビューを実行できます。タスクの委任、バックグラウンドジョブの状態確認・結果取得・キャンセル、Claude CodeのセッションをCodexへ引き継ぐ機能も説明されています。これらはREADMEに記載された機能で"
     },
     {
       "name": "CloakBrowser",
@@ -52637,6 +52717,37 @@
       "summary": "HTML構造・CSSスタイル・変数を扱うWeb Builder Framework。READMEではCMS内で動的テンプレートの作成を速める用途を挙げ、ブロック、Style Manager、Layer Manager、Code Viewer、Asset Manager、ローカル／リモートストレージ、組み込みコマンドを紹"
     },
     {
+      "name": "openGym",
+      "genre": "other",
+      "url": "https://github.com/DuarteSantos8/openGym",
+      "repo": "DuarteSantos8/openGym",
+      "license": "AGPL-3.0",
+      "stars": 26273,
+      "language": "JavaScript",
+      "created": "2026-07-18",
+      "updated": "2026-12-11",
+      "forks": 3594,
+      "open_issues": 577,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 417656,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2121220820815196618"
+      ],
+      "fetched_at": "2026-12-11T10:27:07.320860+00:00",
+      "path": "entries/other/duartesantos8-opengym.md",
+      "summary": "公式READMEによると、5,600超のエクササイズを筋肉部位や器具で検索・絞り込みでき、動的デモを閲覧できます。Push/Pull/Legsや5×5などの計画、トレーニング記録、進捗管理、FitNotes・Strong・Hevyなどからのインポートに対応すると説明されています。iPhone・iPad・Androidア"
+    },
+    {
       "name": "{fmt}",
       "genre": "other",
       "url": "https://github.com/fmtlib/fmt",
@@ -65612,6 +65723,37 @@
       "fetched_at": "2026-11-11T18:05:38.246995+00:00",
       "path": "entries/other/magicapple123-resumeforge.md",
       "summary": "READMEでは、求人情報の整理・解析、プロフィールとの適合分析、履歴書の作成とPDF出力、応募状況の追跡、模擬面接と振り返りを扱うと説明されています。プロフィールの事実と生成文を分け、登録内容との不一致や未入力マーカーを警告する機能も記載されています。これらは作者の説明であり、独立した動作確認ではありません。"
+    },
+    {
+      "name": "StreamTube",
+      "genre": "other",
+      "url": "https://github.com/shreyas-bangera/streamtube",
+      "repo": "shreyas-bangera/streamtube",
+      "license": "MIT",
+      "stars": 397,
+      "language": "Java",
+      "created": "2026-11-07",
+      "updated": "2026-12-06",
+      "forks": 23,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 46766,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・効果の説明はリポジトリ作者のREADMEに基づくもので、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2121221180007030838"
+      ],
+      "fetched_at": "2026-12-11T10:28:42.918234+00:00",
+      "path": "entries/other/shreyas-bangera-streamtube.md",
+      "summary": "READMEでは、動画再生、SponsorBlock、バックグラウンド再生、ミニプレーヤー、Shorts、音楽再生、ダウンロード、テレビへのキャストなどを機能として挙げている。これは作者の説明で、独立した動作確認ではない。"
     },
     {
       "name": "NijiGPen",
