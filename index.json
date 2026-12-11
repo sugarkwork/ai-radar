@@ -1,5 +1,5 @@
 {
-  "count": 2884,
+  "count": 2886,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -2589,6 +2589,37 @@
       "last_release_at": "2024-10-02",
       "path": "entries/3d-motion/inochi2d-inochi2d.md",
       "summary": "レイヤーアートから作成した2Dメッシュを実行時にパラメータに応じて変形し、2Dアートに奥行きや動きを見せるリアルタイム2Dパペットアニメーション用ライブラリ。Inochi2D Puppet標準のリファレンス実装。SDKはD言語のほか、C FFIを通じて他言語から利用でき、Godot向けGDExtensionとWebAs"
+    },
+    {
+      "name": "LangCore Live2D Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではコードのライセンスをAGPL-3.0、アセットのライセンスをCC BY-NC-ND 4.0として別々に案内している。キャラクター画像などの利用時はアセット側の条件を確認すること。実用性や再現性は独立検証していない。",
+      "repo": "Misakago/langcore-live2d-studio",
+      "stars": 1786,
+      "forks": 164,
+      "open_issues": 12,
+      "size_kb": 34051,
+      "language": "TypeScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/bei351009016/status/2130710743255220453"
+      ],
+      "fetched_at": "2026-12-11T02:41:59.287922+00:00",
+      "path": "entries/3d-motion/misakago-langcore-live2d-studio.md",
+      "summary": "READMEによると、1枚のキャラクターシートを47個のRGBAレイヤーに分解し、Live2Dリグを作成するブラウザー向けスタジオ。Nano Banana 3、WebGL2、カスタムFFD、Physics3、MediaPipeによるARKit 52顔追跡を使う構成を掲げている。これらはREADMEに記載された機能説明で"
     },
     {
       "name": "motionmaxxing",
@@ -14949,6 +14980,24 @@
       ],
       "fetched_at": "2026-12-04T11:28:31.453508+00:00",
       "path": "articles/2026-11-17-author-ambient-llms-data-efficient-supervised-fine-tuning-via-temperature-matching.md"
+    },
+    {
+      "name": "An AI Scientist on a Mac: Auto Research with DeepScientist and Rapid-MLX, Fully Local",
+      "genre": "article",
+      "url": "https://rapidmlx.com/blog/local-ai-scientist-deepscientist-mac",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された実行結果や再現性は独立に検証していない。記事自身も、再現性メモに誤ったPythonインタープリターが記載されたと述べている。",
+      "type": "article",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/rapidmlx/status/2120701890061369781"
+      ],
+      "fetched_at": "2026-12-11T02:46:26.578061+00:00",
+      "path": "articles/2026-11-11-author-an-ai-scientist-on-a-mac-auto-research-with-deepscientist-and-rapid-mlx-fully-lo.md"
     },
     {
       "name": "An update on our recent security incident",
