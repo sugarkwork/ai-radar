@@ -1,5 +1,5 @@
 {
-  "count": 2901,
+  "count": 2902,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -45277,6 +45277,37 @@
       "last_release_at": "2026-11-19",
       "path": "entries/mcp-server/oxylabs-web-api-mcp.md",
       "summary": "Oxylabs Web APIへのMCP接続を提供します。READMEによると、searchはライブWebの検索結果を返し、scrapeはURLをMarkdownまたは指定したJSON形式で取得します。list_scrapersで利用可能な専用スクレイパーとパラメーターを確認でき、run_scraperで実行できます。"
+    },
+    {
+      "name": "SearchWala",
+      "genre": "mcp-server",
+      "url": "https://github.com/SandeepAi369/SearchWala",
+      "repo": "SandeepAi369/SearchWala",
+      "license": "Apache-2.0",
+      "stars": 55,
+      "language": "Rust",
+      "created": "2026-03-24",
+      "updated": "2026-12-11",
+      "forks": 10,
+      "open_issues": 6,
+      "commits_30d": 41,
+      "commit_cadence": "daily",
+      "commits_90d": 65,
+      "size_kb": 7435,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載のv8.4.0、21MB、SearXNG JSON互換モード、wreq TLSスタック統合および8,600行削減は、添付READMEでは確認できない。READMEの説明と手順は実機で未検証。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/Sandeep_3_6_9/status/2131326546929758535"
+      ],
+      "fetched_at": "2026-12-11T11:23:44.498946+00:00",
+      "path": "entries/mcp-server/sandeepai369-searchwala.md",
+      "summary": "READMEはSearchWalaをRust製のメタ検索、ウェブページ抽出、MCPサーバーとして説明している。複数エンジンの検索結果をまとめ、ページを読み、引用付き回答を作る機能を記載。README記載ではMCPをClaude、Cursor、VS Code、Antigravity、Gemini CLI、Codexに接続"
     },
     {
       "name": "Tripo Studio MCP",
