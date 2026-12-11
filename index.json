@@ -1,5 +1,5 @@
 {
-  "count": 2902,
+  "count": 2903,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -40194,6 +40194,37 @@
       "last_release_at": "",
       "path": "entries/link-asset/lucas-martinic-polyfork-catalog.md",
       "summary": "Polyforkの3D素材を探す公開カタログリポジトリ。サイトのGLB/ESモジュールとCLIにつながる索引。"
+    },
+    {
+      "name": "C64 Keyboard",
+      "genre": "link-asset",
+      "url": "https://github.com/szabadkai/c64-keyboard-font",
+      "repo": "szabadkai/c64-keyboard-font",
+      "license": "CC0-1.0",
+      "created": "2026-10-05",
+      "updated": "2026-11-28",
+      "language": "Python",
+      "archived": false,
+      "open_issues": 0,
+      "commit_cadence": "monthly",
+      "size_kb": 14234,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の説明では、文字形状はキーボード写真を参考に再構成され、PETSCIIの線幅・曲線・印刷比率は写真から推定されている。写真の厳密なトレースではない。収録フォントやプレビューの実動作は独立検証していない。CC0の対象は作者が権利を持つリポジトリ内の貢献物で、歴史的なキーキャップデザインや商標に関する第三者の権利は含まれない。",
+      "stars": 659,
+      "forks": 11,
+      "commits_30d": 1,
+      "commits_90d": 27,
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/dextune/status/2121234126132986025"
+      ],
+      "fetched_at": "2026-12-11T12:23:13.047376+00:00",
+      "path": "entries/link-asset/szabadkai-c64-keyboard-font.md",
+      "summary": "Commodore 64のキーキャップの文字を写真から再構成したフォント。大文字、数字、句読点、矢印、£、π、一部のアクセント付き文字、f1〜f12のラベル、63種類のPETSCII前面グラフィックを収録。小文字入力は大文字として表示される。TTF/OTF、Webフォント、編集可能なアウトライン、プレビューを含む。"
     },
     {
       "repo": "wquguru/shisei",
