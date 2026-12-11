@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2917 件 — リポジトリ 2148, リンク集 153, 記事 545, モデル 55, プロンプト 16 / ⚑ 要確認 2504 件
+収録 2920 件 — リポジトリ 2151, リンク集 153, 記事 545, モデル 55, プロンプト 16 / ⚑ 要確認 2506 件
 
-## リポジトリ（2148）
+## リポジトリ（2151）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（643）
+### その他（644）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -520,6 +520,7 @@
 | [yt-dlp-tauri](entries/other/chlience-yt-dlp-tauri.md) ⚑ | 427 | 28 | 月次 | 1 | 2026-12-07 | 2026-12-09 | 2026-12-11 | GPL-3.0 |
 | [Rewind for X](entries/other/yetone-rewind-for-x.md) ⚑ | 426 | 16 | 週次 | 12 | 2026-11-10 | 2026-11-28 | 2026-12-11 | MIT |
 | [Hishel](entries/other/karpetrosyan-hishel.md) ⚑ | 422 | 57 | 週次 | 14 | 2026-11-10 | 2026-11-17 | 2026-12-11 | BSD-3-Clause |
+| [Baalda](entries/other/naveedharri-baalda.md) ⚑ | 417 | 79 | 毎日 | 100+ | 2026-12-11 | 2026-12-11 | 2026-12-11 | Apache-2.0 |
 | [ResumeForge](entries/other/magicapple123-resumeforge.md) ⚑ | 417 | 19 | 毎日 | 100+ | 2026-11-10 | 2026-11-11 | 2026-12-11 | Apache-2.0 |
 | [StreamTube](entries/other/shreyas-bangera-streamtube.md) ⚑ | 397 | 23 | 毎日 | 100+ | 2026-12-06 | 2026-12-11 | 2026-12-11 | MIT |
 | [NijiGPen](entries/other/chsh2-nijigpen.md) ⚑ | 392 | 18 | 月次 | 2 | 2026-11-07 | 2026-11-29 | 2026-12-11 | GPL-3.0 |
@@ -1964,7 +1965,7 @@
 | [ComfyUI-IrodoriTTS](entries/tts-audio/hybskgks28275-comfyui-irodoritts.md) ⚑ | 4 | 1 | 週次 | 10 | 2026-11-23 | 2026-11-30 | 2026-12-11 | MIT |
 | [ComfyUI MultiTrack Audio](entries/tts-audio/supermind-poster-comfyui-multitrackaudio.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-22 | 2026-11-23 | 2026-12-11 | MIT |
 
-### 画像生成・編集（60）
+### 画像生成・編集（61）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2023,13 +2024,14 @@
 | [F3K Fashion Atelier](entries/image-gen/rimor-dev-f3k_fashion_atelier.md) ⚑ | 4 | 0 | 週次 | 11 | 2026-11-18 | 2026-11-24 | 2026-12-11 | MIT |
 | [MossRef (Anime-TextRef v1)](entries/image-gen/neon3579-mossref.md) ⚑ | 4 | 0 | 週次 | 8 | 2026-11-23 | 2026-11-24 | 2026-12-11 | Apache-2.0 |
 | [PixelForge](entries/image-gen/starcloud530-pixelforge-ai.md) ⚑ | 4 | 0 | 毎日 | 35 | 2026-11-30 | 2026-11-30 | 2026-12-11 | unknown |
+| [pixellab-game-art](entries/image-gen/lexingel-pixellab-game-art.md) ⚑ | 4 | 1 | 月次 | 0 | 2026-10-20 | 2026-12-11 | 2026-12-11 | MIT |
 | [ComfyUI Prompt Atelier](entries/image-gen/renz1998-comfyui-prompt-atelier.md) | 3 | 0 | 毎日 | 72 | 2026-11-11 | 2026-11-23 | 2026-12-11 | GPL-3.0 |
 | [Multi LoRA Regional Node](entries/image-gen/generation3dx-multi-lora-regional-node.md) | 3 | 1 | 週次 | 14 | 2026-11-29 | 2026-12-01 | 2026-12-11 | MIT |
 | [Dream Brush](entries/image-gen/chuanqisun-dream-brush.md) ⚑ | 2 | 0 | 停滞 | 0 | 2026-06-30 | 2026-12-07 | 2026-12-11 | unknown |
 | [P-H3-Image ComfyUI sample workflows](entries/image-gen/tori29umai0123-p-h3-image_workflows.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-06 | 2026-11-23 | 2026-12-11 | unknown |
 | [GrabTag](entries/image-gen/blackll7-moss-image-edit-grabtag.md) | 0 | 0 | 毎日 | 43 | 2026-11-09 | 2026-11-23 | 2026-12-11 | MIT |
 
-### プロンプト（デザイン/UI）（53）
+### プロンプト（デザイン/UI）（54）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2063,6 +2065,7 @@
 | [Nothing Design Skill](entries/prompt-design/dominikmartn-nothing-design-skill.md) | 2,908 | 169 | 月次 | 2 | 2026-11-10 | 2026-11-30 | 2026-12-11 | MIT |
 | [Gorden Super PPT Skills](entries/prompt-design/gordensun-gordensuperpptskills.md) ⚑ | 2,339 | 197 | 停滞 | 0 | 2026-06-07 | 2026-12-01 | 2026-12-11 | unknown |
 | [GitReverse](entries/prompt-design/filiksyos-gitreverse.md) ⚑ | 2,081 | 337 | 週次 | 8 | 2026-11-10 | 2026-11-11 | 2026-12-11 | MIT |
+| [Female Portrait Prompt Director Skill](entries/prompt-design/liyue-aigc-female-portrait-director.md) | 1,834 | 232 | 停滞 | 0 | 2026-07-15 | 2026-12-11 | 2026-12-11 | MIT |
 | [Gemini DemoLab](entries/prompt-design/google-gemini-demolab.md) ⚑ | 1,813 | 93 | 週次 | 5 | 2026-11-27 | 2026-11-29 | 2026-12-11 | Apache-2.0 |
 | [video-spec-builder](entries/prompt-design/feicaiclub-video-spec-builder.md) | 1,078 | 128 | 停滞 | 0 | 2026-05-18 | 2026-11-19 | 2026-12-11 | MIT |
 | [Casting-Workflow](entries/prompt-design/dama-cyber-casting-workflow.md) ⚑ | 710 | 136 | 停滞 | 0 | 2026-08-07 | 2026-11-14 | 2026-12-11 | unknown |
@@ -4617,6 +4620,7 @@
 - [F3K Fashion Atelier](entries/image-gen/rimor-dev-f3k_fashion_atelier.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [MossRef (Anime-TextRef v1)](entries/image-gen/neon3579-mossref.md) — unverified / README記載の生成例・評価値・効果は独立に検証されていません。
 - [PixelForge](entries/image-gen/starcloud530-pixelforge-ai.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [pixellab-game-art](entries/image-gen/lexingel-pixellab-game-art.md) — unverified / READMEに記載された機能・効果や手順は独立に検証していません。PixelLabの料金・プラン条件、生成結果や品質、各AIアシスタントでの実用性・再現性は未確認です。
 - [Dream Brush](entries/image-gen/chuanqisun-dream-brush.md) — unverified / ライセンスは不明。公開READMEにはセットアップ手順や実用・再現性の検証条件が記載されていない。 GitHub APIでライセンスを確認できていません。
 - [P-H3-Image ComfyUI sample workflows](entries/image-gen/tori29umai0123-p-h3-image_workflows.md) — unverified / ライセンスは確認できていないため、利用・再配布条件は不明。 GitHub APIでライセンスを確認できていません。
 - [Cactus-Compute/mirage](models/image-gen/cactus-compute-mirage.md) — unverified / 22MBは量子化cactのサイズで全形式ではない。GalaxyS26 NPU74ms/CPU107msはベンダー測定で、日本語対応やブラウザ動作の独立試験なし。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -5411,6 +5415,7 @@
 - [yt-dlp-tauri](entries/other/chlience-yt-dlp-tauri.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は複数OS対応と述べるが、公式READMEは「A minimal Windows desktop downloader」とし、現行の対応ツール対象をwin-x64と記載している。 投稿では複数OS対応と最高画質での既定ダウンロードを述べているが、READMEでは現行の対象OSはWindows x64とされ、既定の画質設定は確認できない。
 - [Rewind for X](entries/other/yetone-rewind-for-x.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Hishel](entries/other/karpetrosyan-hishel.md) — unverified / 一次資料で未確認: 有効性・実行条件。
+- [Baalda](entries/other/naveedharri-baalda.md) — unverified / 一次資料で未確認: 有効性。
 - [ResumeForge](entries/other/magicapple123-resumeforge.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [StreamTube](entries/other/shreyas-bangera-streamtube.md) — unverified / 機能・効果の説明はリポジトリ作者のREADMEに基づくもので、独立した動作確認はしていない。
 - [NijiGPen](entries/other/chsh2-nijigpen.md) — unverified / 一次資料で未確認: 技術背景。

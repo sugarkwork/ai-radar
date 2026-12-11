@@ -1,5 +1,5 @@
 {
-  "count": 2917,
+  "count": 2920,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -38895,6 +38895,37 @@
       "summary": "READMEでは、AIエージェントやスクリプトからインデックス付きピクセルグリッドに描画し、レイヤーやアニメーションフレームを編集して、スプライトシートとアトラスJSONを出力できると説明されています。CLIから新規プロジェクト作成、プレビュー、再生を行う例も掲載されています。"
     },
     {
+      "name": "pixellab-game-art",
+      "genre": "image-gen",
+      "url": "https://github.com/lexingel/pixellab-game-art",
+      "repo": "lexingel/pixellab-game-art",
+      "license": "MIT",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-10-14",
+      "updated": "2026-10-20",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 17,
+      "size_kb": 2616,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・効果や手順は独立に検証していません。PixelLabの料金・プラン条件、生成結果や品質、各AIアシスタントでの実用性・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/dextune/status/2121256520989974562"
+      ],
+      "fetched_at": "2026-12-11T18:23:09.546245+00:00",
+      "path": "entries/image-gen/lexingel-pixellab-game-art.md",
+      "summary": "READMEでは、PixelLabを使ってゲーム向けのスプライト、背景、建物、アイコン、攻撃アニメーション、エフェクトなどを作るAIアシスタント用スキルと説明されています。呼び出し前に各ジョブのコストを表示し、結果を自動確認して問題を平易な言葉で説明すること、プロジェクトごとに複数のアートスタイルを記憶して承認済みの絵"
+    },
+    {
       "repo": "Renz1998/ComfyUI-Prompt-Atelier",
       "name": "ComfyUI Prompt Atelier",
       "genre": "image-gen",
@@ -66149,6 +66180,37 @@
       "summary": "PythonでHTTPキャッシュを追加するライブラリ。READMEによるとHTTPX、HTTPX2、Requests、ASGIアプリケーションに少ないコード変更で統合でき、FastAPIにも対応。RFC 9111に従うモード、SQLite・Redisまたは独自ストレージ、同期・非同期処理、TTL・TTI・サイズ制限、リ"
     },
     {
+      "name": "Baalda",
+      "genre": "other",
+      "url": "https://github.com/naveedharri/baalda",
+      "repo": "naveedharri/baalda",
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "created": "2026-07-14",
+      "updated": "2026-12-11",
+      "forks": 79,
+      "open_issues": 14,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 67402,
+      "archived": false,
+      "stars": 417,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121260548406788184"
+      ],
+      "fetched_at": "2026-12-11T18:24:09.655746+00:00",
+      "path": "entries/other/naveedharri-baalda.md",
+      "summary": "公式READMEによると、Baaldaはチーム向けのノート用デスクトップアプリ。ノートをローカルフォルダー内のMarkdownファイルとして保存し、複数人でリアルタイムに共同編集できると説明されている。Claude CodeやCodexなどのローカルエージェントはファイルを直接編集でき、クラウドエージェントはMCPで接"
+    },
+    {
       "name": "ResumeForge",
       "genre": "other",
       "url": "https://github.com/magicapple123/ResumeForge",
@@ -72006,6 +72068,35 @@
       "fetched_at": "2026-11-11T22:14:14.260367+00:00",
       "path": "entries/prompt-design/filiksyos-gitreverse.md",
       "summary": "公開GitHubリポジトリのメタデータ、ルートのファイルツリー（深さ1）、READMEを使い、Cursor、Claude Code、Codexなどに入力する想定の短い会話調プロンプトを1つ生成する。READMEでは、GitHub URLまたはowner/repo形式をホーム画面に入力する方法と、/owner/repo形"
+    },
+    {
+      "name": "Female Portrait Prompt Director Skill",
+      "genre": "prompt-design",
+      "url": "https://github.com/liyue-aigc/female-portrait-director",
+      "repo": "liyue-aigc/female-portrait-director",
+      "license": "MIT",
+      "stars": 1834,
+      "language": "unknown",
+      "created": "2026-05-30",
+      "updated": "2026-07-15",
+      "forks": 232,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 28030,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121252242884088244"
+      ],
+      "fetched_at": "2026-12-11T18:22:23.859324+00:00",
+      "path": "entries/prompt-design/liyue-aigc-female-portrait-director.md",
+      "summary": "READMEは、指定した肖像のスタイルや場面などを、被写体・動作・服装・カメラ・照明を含む一貫した撮影場面のプロンプトへ展開すると説明している。指定条件の固定、スタイルルートの選択、モジュール分析、最終プロンプトとネガティブ制約の出力に対応すると記載。画像の直接生成は接続先で画像生成が利用できる場合に対応する。これらは"
     },
     {
       "name": "Gemini DemoLab",
