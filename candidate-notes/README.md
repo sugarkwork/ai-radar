@@ -290,6 +290,8 @@
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2121204420717486244)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: Antonio_RodriIA の投稿](https://x.com/Antonio_RodriIA/status/2120179714002145775)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/OpenMontageInc/OpenMontage>。
 - [X: AnnatarXBT の投稿](https://x.com/AnnatarXBT/status/2120165331100463529)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AndroxPixelArt の投稿](https://x.com/AndroxPixelArt/status/2121218971986768261)
