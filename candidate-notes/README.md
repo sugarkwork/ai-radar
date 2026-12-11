@@ -27,6 +27,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: cassie_author の投稿](https://x.com/cassie_author/status/2120193268256235673)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2121264866401157577)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121263100053594520)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121263862179913990)
