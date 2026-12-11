@@ -258,6 +258,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: ParakeetIncCom の投稿](https://x.com/ParakeetIncCom/status/2130938303344238611)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Parakeet-Inc/kanaria>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121231616190173592)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121197691099329001)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/deepseek-ai/deepseek-harness>。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121177042087760217)
@@ -267,6 +269,8 @@
 - [X: Maxdkhye の投稿](https://x.com/Maxdkhye/status/2130997238910595211)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/dojoengine/torii>。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121231831660110083)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121229090606944366)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121188276476522519)
@@ -282,6 +286,8 @@
 - [X: EianLu の投稿](https://x.com/EianLu/status/2121219503988113557)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: CodeMyGod1 の投稿](https://x.com/CodeMyGod1/status/2121232411232964949)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: BeyondTheBoxCN の投稿](https://x.com/BeyondTheBoxCN/status/2130950651727512048)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: BeyondTheBoxCN の投稿](https://x.com/BeyondTheBoxCN/status/2130875156545630619)
@@ -291,6 +297,7 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Antonio_RodriIA の投稿](https://x.com/Antonio_RodriIA/status/2120179714002145775)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/OpenMontageInc/OpenMontage>。
 - [X: AnnatarXBT の投稿](https://x.com/AnnatarXBT/status/2120165331100463529)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
