@@ -45,6 +45,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tegnike の投稿](https://x.com/tegnike/status/2121189628812382655)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: takuya_solovate の投稿](https://x.com/takuya_solovate/status/2131165130855727231)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2121197421787238421)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -55,6 +57,16 @@
   - 公開に必須の根拠がそろっていません。
 - [X: starmexxx の投稿](https://x.com/starmexxx/status/2121206488886546806)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: rapidmlx の投稿](https://x.com/rapidmlx/status/2120701737292218720)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: rapidmlx の投稿](https://x.com/rapidmlx/status/2120364045341749275)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: rapidmlx の投稿](https://x.com/rapidmlx/status/2120246169385447912)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: rapidmlx の投稿](https://x.com/rapidmlx/status/2120025468112089120)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: rapidmlx の投稿](https://x.com/rapidmlx/status/2119927326213537811)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: orangepixunlong の投稿](https://x.com/orangepixunlong/status/2121190360332517583)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: oddhatch の投稿](https://x.com/oddhatch/status/2121179500457443762)
@@ -79,7 +91,9 @@
 - [X: kei_gameAI の投稿](https://x.com/kei_gameAI/status/2121178350328873295)
   - 提案された種別と配布先を確認できませんでした。
 - [X: jun1228909 の投稿](https://x.com/jun1228909/status/2131039863537553760)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 提案された種別と配布先を確認できませんでした。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/FINAL-Bench/Darwin-35B-ZTC-ColdWeight>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Amazon-FMR/Ergo>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Aratako/Irodori-TTS-v5-Small>。
@@ -87,15 +101,18 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/InfiX-ai/InfiX-V1-base>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/LumineResearch/Lumine2>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Nanbeige/Nanbeige4.3-3B>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Qwen/Qwen4-35B-A3B>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/RecursiveSI/flint-v1.1>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/allenai/DR-Tulu2-4B>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/baidu/Unlimited-SVG>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/black-forest-labs/flung-8b>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/google/cellgemma-e4b>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/iapp/OpenThai2.1-Nemotron-3.5-Bolt-74B-A9B-FP8>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ideogram-ai/Ideogram-4.6-dev>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/inclusionAI/Ling-3.2-flash>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/inclusionAI/SingVL_S1_27B>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/internlm/Sage-Evolve-35B>。
