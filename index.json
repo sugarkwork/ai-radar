@@ -1,5 +1,5 @@
 {
-  "count": 2931,
+  "count": 2932,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -62004,6 +62004,37 @@
       "fetched_at": "2026-11-19T05:13:41.073089+00:00",
       "path": "entries/other/pythonarcade-arcade.md",
       "summary": "Pythonで2Dビデオゲームを作成するためのライブラリ。READMEでは、学びやすく、複雑なフレームワークを学ばずに2Dゲームを作りたいプログラマーに適すると説明されています。"
+    },
+    {
+      "name": "8bitcn/ui",
+      "genre": "other",
+      "url": "https://github.com/TheOrcDev/8bitcn-ui",
+      "repo": "TheOrcDev/8bitcn-ui",
+      "license": "MIT",
+      "language": "TypeScript",
+      "created": "2025-03-27",
+      "updated": "2026-12-07",
+      "forks": 123,
+      "open_issues": 22,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 21,
+      "size_kb": 59692,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アクセシビリティの実用性や各コンポーネントの動作は独立検証していない。READMEに記載のない対応環境・追加の依存条件は不明。",
+      "stars": 2099,
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/dextune/status/2121279421751398693"
+      ],
+      "fetched_at": "2026-12-11T21:20:00.634463+00:00",
+      "path": "entries/other/theorcdev-8bitcn-ui.md",
+      "summary": "shadcn/uiを基盤とする、コピーしてアプリに追加できるレトロ調UIコンポーネントを提供する。READMEではコンポーネントをアクセシブルと説明している。"
     },
     {
       "name": "Effekseer",
