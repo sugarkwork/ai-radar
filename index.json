@@ -1,5 +1,5 @@
 {
-  "count": 2915,
+  "count": 2917,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -45563,6 +45563,37 @@
       "summary": "READMEはSearchWalaをRust製のメタ検索、ウェブページ抽出、MCPサーバーとして説明している。複数エンジンの検索結果をまとめ、ページを読み、引用付き回答を作る機能を記載。README記載ではMCPをClaude、Cursor、VS Code、Antigravity、Gemini CLI、Codexに接続"
     },
     {
+      "name": "Aseprite MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/MalloyTheDev/aseprite-mcp",
+      "repo": "MalloyTheDev/aseprite-mcp",
+      "license": "MIT",
+      "stars": 47,
+      "language": "Python",
+      "created": "2026-06-12",
+      "updated": "2026-12-11",
+      "forks": 4,
+      "open_issues": 33,
+      "commits_30d": 58,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5940,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・動作説明は作者による記述。独立した実機検証は行っていない。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/dextune/status/2121249228035125332"
+      ],
+      "fetched_at": "2026-12-11T17:20:57.083393+00:00",
+      "path": "entries/mcp-server/malloythedev-aseprite-mcp.md",
+      "summary": "READMEによると、MCPクライアントからAsepriteのスプライトを作成・編集し、描画、パレット・レイヤー・フレーム・アニメーションタグ管理、PNG/GIF/スプライトシート等への書き出しを行う。全165ツールを掲げ、ランプに沿ったシェーディング、孤立ピクセルや斜線の測定、ループ検証、単一のAsepriteプロセ"
+    },
+    {
       "name": "Tripo Studio MCP",
       "genre": "mcp-server",
       "url": "https://github.com/Tripo-Developer/Tripo-Studio-MCP",
@@ -57176,6 +57207,37 @@
       "fetched_at": "2026-11-27T23:13:46.922641+00:00",
       "path": "entries/other/tidain-yunx-desktop.md",
       "summary": "粘贴网盘分享链接、视频作品链接或 P2P 链接，解析内容并浏览、预览或下载。README 列出的网盘包括夸克、UC、迅雷、百度、139、123、115、光鸭和蓝奏云；视频平台包括抖音、快手、微博、小红书、哔哩哔哩、AcFun 和 Pixiv。还列有 GitHub 浏览与下载、浏览器下载接管、并发分片与断点续传等功能。以"
+    },
+    {
+      "name": "Cult UI",
+      "genre": "other",
+      "url": "https://github.com/nolly-studio/cult-ui",
+      "repo": "nolly-studio/cult-ui",
+      "stars": 7980,
+      "forks": 436,
+      "open_issues": 16,
+      "size_kb": 221991,
+      "language": "TypeScript",
+      "created": "2024-05-28",
+      "updated": "2026-10-29",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 24,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/awe0_io/status/2121247763459658218"
+      ],
+      "fetched_at": "2026-12-11T17:20:53.151339+00:00",
+      "path": "entries/other/nolly-studio-cult-ui.md",
+      "summary": "公式READMEはCult UIを、shadcn/uiプロジェクトに追加できる150以上のアニメーションコンポーネント集と説明しています。例としてGlobe、Kanban board、Mac screenなどが掲載されています。"
     },
     {
       "name": "SVGEdit",
