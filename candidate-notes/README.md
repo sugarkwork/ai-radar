@@ -10,6 +10,10 @@
 
 - [X: yashiro_ld の投稿](https://x.com/yashiro_ld/status/2121244180353892360)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: wquguru の投稿](https://x.com/wquguru/status/2121279106335866913)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 元画像を確認できず、画像内の内容は未検証です。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2121262560775483695)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tana_ash の投稿](https://x.com/tana_ash/status/2121256261287309329)
@@ -31,8 +35,12 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121264866401157577)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121275647410483291)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121268097126396061)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121271451537879157)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121263100053594520)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121268627873919010)
