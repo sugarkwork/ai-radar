@@ -1,5 +1,5 @@
 {
-  "count": 2924,
+  "count": 2928,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -25693,6 +25693,37 @@
       "last_release_at": "2026-06-22",
       "path": "entries/coding-agent/ibelick-ui-skills.md",
       "summary": "create-canvasは、既存コンポーネントを使った操作可能な画面案を、プロジェクト内のキャンバスに並べるための実装指示を提供する。別案を頼まれた場合は元の案を残し、別案に新しいID、固有の名前、独立した状態を持たせるよう定めている。"
+    },
+    {
+      "name": "BrowserSkill",
+      "genre": "coding-agent",
+      "url": "https://github.com/Tencent/BrowserSkill",
+      "repo": "Tencent/BrowserSkill",
+      "license": "MIT",
+      "stars": 11052,
+      "language": "TypeScript",
+      "created": "2026-06-22",
+      "updated": "2026-12-11",
+      "forks": 824,
+      "open_issues": 140,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 25277,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/awe0_io/status/2121270910925844911"
+      ],
+      "fetched_at": "2026-12-11T20:26:12.671267+00:00",
+      "path": "entries/coding-agent/tencent-browserskill.md",
+      "summary": "公式READMEによると、BrowserSkillはAIエージェントを既存のChromeまたはMicrosoft Edgeに接続し、ブラウザーのログイン状態を使ってページの閲覧、クリック、入力、フォーム操作、タブ管理などを行う。作業は専用のAgent Windowに表示され、利用者が操作を引き継げる。既存タブは明示的に"
     },
     {
       "name": "Dashi PPT Skill",
@@ -52366,6 +52397,37 @@
       "summary": "SearXNGはメタ検索エンジンです。利用者を追跡・プロファイリングしないとREADMEで説明しています。"
     },
     {
+      "name": "人人都能用英语（リポジトリ内の書籍資料）",
+      "genre": "other",
+      "url": "https://github.com/ZuodaoTech/everyone-can-use-english",
+      "repo": "ZuodaoTech/everyone-can-use-english",
+      "license": "GPL-3.0",
+      "stars": 40050,
+      "language": "TypeScript",
+      "created": "2019-03-15",
+      "updated": "2026-06-29",
+      "forks": 5398,
+      "open_issues": 133,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 277724,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は李笑来の過去の著作で無料入手可能と述べていますが、添付READMEでは著者と無料提供の条件を確認できません。READMEには依存関係と実行条件の記載もありません。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121268349078495478"
+      ],
+      "fetched_at": "2026-12-11T20:25:16.934934+00:00",
+      "path": "entries/other/zuodaotech-everyone-can-use-english.md",
+      "summary": "READMEには、Enjoy英語学習アプリのウェブ版と、YouTube・Netflixに対応するブラウザー拡張が案内されています。また、リポジトリ内の書籍「人人都能用英语」の简介、全8章、後记へのリンクが掲載されています。"
+    },
+    {
       "name": "LangExtract",
       "genre": "other",
       "url": "https://github.com/google/langextract",
@@ -57088,6 +57150,37 @@
       "fetched_at": "2026-11-10T09:51:59+00:00",
       "path": "entries/other/librosa-librosa.md",
       "summary": "音源からテンポと拍位置を推定し、拍位置を秒単位で取り出せる。映像編集では、その時刻をカット候補として使える。 [公式リズム解析チュートリアル](https://librosa.org/doc/latest/auto_tutorials/01-intro/06-rhythm.html)"
+    },
+    {
+      "name": "深入理解 AI Infra：量化分析与系统设计",
+      "genre": "other",
+      "url": "https://github.com/bojieli/ai-infra-book",
+      "repo": "bojieli/ai-infra-book",
+      "license": "Apache-2.0",
+      "stars": 8742,
+      "language": "Python",
+      "created": "2026-08-22",
+      "updated": "2026-12-04",
+      "forks": 743,
+      "open_issues": 2,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1910928,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "书稿仍是初稿并持续修订。README 所述估算与实验结果未在本次审查中独立复现；使用时需核对书稿版本、模型、硬件及输入参数。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121266858128978220"
+      ],
+      "fetched_at": "2026-12-11T20:23:15.686706+00:00",
+      "path": "entries/other/bojieli-ai-infra-book.md",
+      "summary": "AI Infra の量化分析とシステム設計を扱う書籍。README によれば、全12章でモデル構造、推論・訓練負荷、アクセラレータ、演算子・ランタイム、ネットワーク、推論最適化、分散推論、訓練システム、端・エッジ・クラウド連携を取り上げる。配套計算ツールでモデルと入力条件を指定し、資源需要を見積もれる。"
     },
     {
       "name": "Two.js",
@@ -74735,6 +74828,37 @@
       "fetched_at": "2026-11-27T02:16:32.929150+00:00",
       "path": "entries/rag/zleap-ai-sag-wiki.md",
       "summary": "ローカルフォルダー内の文書・ノート・コードを索引化して検索できる。索引作成と検索にLLM呼び出しを使わず、回答時には根拠となる箇所を追跡できるとREADMEは説明する。PDF、Office、EPUBの変換に対応し、画像認識や音声・動画の文字起こしは任意コンポーネント。CLIとエージェント向けSkillも提供される。"
+    },
+    {
+      "name": "WeChat Radar",
+      "genre": "rag",
+      "url": "https://github.com/huangserva/wechat-radar",
+      "repo": "huangserva/wechat-radar",
+      "stars": 200,
+      "forks": 38,
+      "open_issues": 1,
+      "size_kb": 2683,
+      "language": "TypeScript",
+      "created": "2026-05-26",
+      "updated": "2026-11-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121265329527464004"
+      ],
+      "fetched_at": "2026-12-11T20:23:11.047093+00:00",
+      "path": "entries/rag/huangserva-wechat-radar.md",
+      "summary": "READMEによると、ローカルのWeChatグループ・個人チャット記録を、情報ダッシュボード、話題レーダー、リンク情報庫、承諾事項追跡、知識庫として整理できます。SQLite FTS5による全文検索や、任意のOpenAI互換LLMを使った分析機能も説明されています。READMEは70万件超のメッセージ量を想定した設計と"
     },
     {
       "name": "claude-second-brain",
