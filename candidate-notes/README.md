@@ -79,12 +79,32 @@
 - [X: kei_gameAI の投稿](https://x.com/kei_gameAI/status/2121178350328873295)
   - 提案された種別と配布先を確認できませんでした。
 - [X: jun1228909 の投稿](https://x.com/jun1228909/status/2131039863537553760)
+  - 提案された種別と配布先を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Amazon-FMR/Ergo>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Aratako/Irodori-TTS-v5-Small>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/CohereLabs/cohere-transcribe-2.0>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/InfiX-ai/InfiX-V1-base>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/LumineResearch/Lumine2>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Qwen/Qwen4-35B-A3B>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/RecursiveSI/flint-v1.1>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/allenai/DR-Tulu2-4B>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/baidu/Unlimited-SVG>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/black-forest-labs/flung-8b>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/google/cellgemma-e4b>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/iapp/OpenThai2.1-Nemotron-3.5-Bolt-74B-A9B-FP8>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/inclusionAI/Ling-3.2-flash>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/inclusionAI/SingVL_S1_27B>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/internlm/Sage-Evolve-35B>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/microsoft/Sico-GUI-4B>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/mradermacher/StreamAPD-9B-GGUF>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/nex-agi/Nex-N3-266B-Base>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/openeurollm/prelude-base>。
 - [X: juminoz の投稿](https://x.com/juminoz/status/2130657242244661588)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
