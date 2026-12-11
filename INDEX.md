@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2909 件 — リポジトリ 2141, リンク集 153, 記事 544, モデル 55, プロンプト 16 / ⚑ 要確認 2497 件
+収録 2911 件 — リポジトリ 2143, リンク集 153, 記事 544, モデル 55, プロンプト 16 / ⚑ 要確認 2499 件
 
-## リポジトリ（2141）
+## リポジトリ（2143）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（641）
+### その他（642）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -276,6 +276,7 @@
 | [Sodium](entries/other/caffeinemc-sodium.md) ⚑ | 5,850 | 991 | 週次 | 16 | 2026-11-14 | 2026-11-19 | 2026-12-11 | unknown |
 | [Auto-Editor](entries/other/wyattblue-auto-editor.md) ⚑ | 5,824 | 725 | 毎日 | 100+ | 2026-11-08 | 2026-11-09 | 2026-12-11 | Unlicense |
 | [tModLoader](entries/other/tmodloader-tmodloader.md) ⚑ | 5,797 | 2,200 | 毎日 | 100+ | 2026-11-17 | 2026-11-19 | 2026-12-11 | MIT |
+| [DeepSeek chat-demo](entries/other/deepseek-ai-chat-demo.md) ⚑ | 5,746 | 1,416 | 週次 | 14 | 2026-11-24 | 2026-12-11 | 2026-12-11 | MIT |
 | [gifski](entries/other/imageoptim-gifski.md) ⚑ | 5,711 | 183 | 停滞 | 0 | 2026-06-17 | 2026-11-16 | 2026-12-11 | unknown |
 | [软件屏蔽器（Malware-Patch）](entries/other/the1812-malware-patch.md) ⚑ | 5,644 | 333 | 停滞 | 0 | 2026-05-27 | 2026-11-14 | 2026-12-11 | MIT |
 | [Obsidian Web Clipper](entries/other/obsidianmd-obsidian-clipper.md) | 5,620 | 795 | 毎日 | 25 | 2026-11-20 | 2026-11-20 | 2026-12-11 | MIT |
@@ -1001,7 +1002,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-11 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-11 | unknown |
 
-### エージェント基盤・スキル集（223）
+### エージェント基盤・スキル集（224）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1066,6 +1067,7 @@
 | [google/skills](entries/agent-framework/google-skills.md) ⚑ | 24,580 | 2,040 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-11 | Apache-2.0 |
 | [dsh-superagent (prototype)](entries/agent-framework/deepseek-ai-dsh-superagent-prototype.md) | 24,352 | 3,046 | 月次 | 1 | 2026-11-03 | 2026-11-23 | 2026-12-11 | MIT |
 | [PandasAI](entries/agent-framework/sinaptik-ai-pandas-ai.md) ⚑ | 23,969 | 2,349 | 停滞 | 0 | 2025-10-28 | 2026-11-30 | 2026-12-11 | unknown |
+| [Skyvern](entries/agent-framework/skyvern-ai-skyvern.md) ⚑ | 23,660 | 2,277 | 毎日 | 100+ | 2026-12-11 | 2026-12-11 | 2026-12-11 | AGPL-3.0 |
 | [Agent Development Kit (ADK) 2.0](entries/agent-framework/google-adk-python.md) ⚑ | 22,496 | 4,490 | 毎日 | 100+ | 2026-12-03 | 2026-12-03 | 2026-12-11 | Apache-2.0 |
 | [Elephant-Goldfish Model (EGM)](entries/agent-framework/google-elephant-goldfish-model.md) ⚑ | 22,402 | 1,652 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-11 | Apache-2.0 |
 | [Agents Towards Production](entries/agent-framework/nirdiamant-agents-towards-production.md) ⚑ | 21,966 | 2,900 | 週次 | 7 | 2026-11-15 | 2026-11-29 | 2026-12-11 | unknown |
@@ -3608,6 +3610,7 @@
 - [Jev Ultrafast](entries/agent-framework/browser-use-jev-ultrafast.md) — unverified / ['最新リリースのタグと公開日時、外部APIの現行料金・利用条件は未確認。', '性能値は開発元の報告。独立した再実行は行っておらず、別サイトや別環境での性能は未確認。']
 - [google/skills](entries/agent-framework/google-skills.md) — unverified / skill追加だけで対象クラウド契約・API課金が無料になるわけではない。日次stars増分と効果は未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [PandasAI](entries/agent-framework/sinaptik-ai-pandas-ai.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [Skyvern](entries/agent-framework/skyvern-ai-skyvern.md) — unverified / 投稿は画面を視覚的に認識しDOM解析やXPathに依存しないと説明しているが、READMEではVision LLMによる操作と記載されており、「DOM parsingを使わない」とまでは確認できない。 pip導入ではPython 3.11〜3.13が必要。WindowsではRust、VS CodeのC++開発ツール、Windows SDKもREADMEに記載。
 - [Agent Development Kit (ADK) 2.0](entries/agent-framework/google-adk-python.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [Elephant-Goldfish Model (EGM)](entries/agent-framework/google-elephant-goldfish-model.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Agents Towards Production](entries/agent-framework/nirdiamant-agents-towards-production.md) — unverified / ライセンスは取得済みの情報で unknown。チュートリアルごとの依存関係と実行条件は、提示されたREADMEの範囲では確認できない。 GitHub APIでライセンスを確認できていません。
@@ -5168,6 +5171,7 @@
 - [Sodium](entries/other/caffeinemc-sodium.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Auto-Editor](entries/other/wyattblue-auto-editor.md) — unverified / commits_30d/90d は GitHub API の per_page=100 上限に達しており、実数は100件超（30日窓で返った最古のコミットが 2026-10-19）。効果の測定は合成素材1本（10秒・320x240）で行ったもので、実収録でのカット精度や話し言葉の語尾保持は独立検証していない。PyPI 版は 29.3.1（2025-11-04）で更新が止まっており pip 導入は非推奨。24時間超の素材、字幕・データストリームのみの入力は非対応。
 - [tModLoader](entries/other/tmodloader-tmodloader.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
+- [DeepSeek chat-demo](entries/other/deepseek-ai-chat-demo.md) — unverified / APIキーはブラウザーのlocalStorageに保存され、会話と元の添付ファイルはIndexedDBに保存されます。メッセージ、添付ファイル、音声機能で扱う内容は設定したAPIサービスへ送信されます。
 - [gifski](entries/other/imageoptim-gifski.md) — unverified / GitHub APIのライセンス値はunknown。READMEにはAGPL 3 or laterと記載されているが、商用ライセンスの条件・料金は確認できない。 GitHub APIでライセンスを確認できていません。
 - [软件屏蔽器（Malware-Patch）](entries/other/the1812-malware-patch.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Raspberry Pi firmware](entries/other/raspberrypi-firmware.md) — unverified / リポジトリ内の各配布物でライセンスが異なる。READMEは一部のライセンスの場所を案内しているが、配布物ごとの適用条件は該当ディレクトリの資料で確認が必要。 GitHub APIでライセンスを確認できていません。

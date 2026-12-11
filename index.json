@@ -1,5 +1,5 @@
 {
-  "count": 2909,
+  "count": 2911,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8435,6 +8435,37 @@
       "fetched_at": "2026-11-30T08:52:28.382401+00:00",
       "path": "entries/agent-framework/sinaptik-ai-pandas-ai.md",
       "summary": "READMEでは、自然言語でデータに質問し、DataFrameの内容について回答を得る機能を説明しています。複数のDataFrameを使った質問や、質問文からチャートを生成する例も掲載されています。"
+    },
+    {
+      "name": "Skyvern",
+      "genre": "agent-framework",
+      "url": "https://github.com/Skyvern-AI/skyvern",
+      "repo": "Skyvern-AI/skyvern",
+      "license": "AGPL-3.0",
+      "stars": 23660,
+      "language": "Python",
+      "created": "2024-02-28",
+      "updated": "2026-12-11",
+      "forks": 2277,
+      "open_issues": 327,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 701945,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は画面を視覚的に認識しDOM解析やXPathに依存しないと説明しているが、READMEではVision LLMによる操作と記載されており、「DOM parsingを使わない」とまでは確認できない。 pip導入ではPython 3.11〜3.13が必要。WindowsではRust、VS CodeのC++開発ツール、Windows SDKもREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121237898431283689"
+      ],
+      "fetched_at": "2026-12-11T14:19:00.753581+00:00",
+      "path": "entries/agent-framework/skyvern-ai-skyvern.md",
+      "summary": "公式READMEによると、SkyvernはLLMとコンピュータビジョンでブラウザー上のワークフローを自動化する。Playwright互換SDKはPlaywrightにAI機能を追加し、自然言語での操作、データ抽出、ページ状態の検証、複数段階タスクの実行に対応する。ノーコードのワークフロービルダーも提供する。README"
     },
     {
       "name": "Agent Development Kit (ADK) 2.0",
@@ -58370,6 +58401,37 @@
       "fetched_at": "2026-11-19T16:18:33.484999+00:00",
       "path": "entries/other/tmodloader-tmodloader.md",
       "summary": "TerrariaのMODを作成してプレイできます。単独または複数のMODで遊べ、友人と一緒に遊ぶこともできます。"
+    },
+    {
+      "name": "DeepSeek chat-demo",
+      "genre": "other",
+      "url": "https://github.com/deepseek-ai/chat-demo",
+      "repo": "deepseek-ai/chat-demo",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "APIキーはブラウザーのlocalStorageに保存され、会話と元の添付ファイルはIndexedDBに保存されます。メッセージ、添付ファイル、音声機能で扱う内容は設定したAPIサービスへ送信されます。",
+      "stars": 5746,
+      "forks": 1416,
+      "open_issues": 1,
+      "size_kb": 279,
+      "language": "TypeScript",
+      "created": "2026-11-12",
+      "updated": "2026-11-24",
+      "archived": false,
+      "commits_30d": 14,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "https://x.com/awe0_io/status/2121237183889842673"
+      ],
+      "fetched_at": "2026-12-11T14:18:00.509785+00:00",
+      "path": "entries/other/deepseek-ai-chat-demo.md",
+      "summary": "DeepSeek APIを使う静的チャットデモです。会話管理、ストリーミング応答、深い思考、スマート検索、リンク読み取り、出典表示、添付ファイル、音声入力と読み上げ、Markdown・数式・Mermaid表示などを備えるとREADMEに記載されています。"
     },
     {
       "name": "gifski",
