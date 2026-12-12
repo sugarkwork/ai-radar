@@ -103,6 +103,11 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: anuragdotdev の投稿](https://x.com/anuragdotdev/status/2120219761913253977)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121348637447893359)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/unsloth/Qwen3.8-27B-GGUF>。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121348636328022298)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121348389568651401)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121348388146786617)
@@ -120,6 +125,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: SeraAndroid の投稿](https://x.com/SeraAndroid/status/2131285939301531674)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/kevin_t_ngo/status/2131041299927339474>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121351144555557256)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/PostHog/posthog>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121343594363760777)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121328494797787428)
