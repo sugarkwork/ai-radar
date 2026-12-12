@@ -12,6 +12,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: yashiro_ld の投稿](https://x.com/yashiro_ld/status/2121244180353892360)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: xsmryze の投稿](https://x.com/xsmryze/status/2121344659163095163)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2121287579685544261)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/vista8/status/2121252971363402103>。
@@ -70,8 +72,12 @@
   - 公開に必須の根拠がそろっていません。
 - [X: eruna01 の投稿](https://x.com/eruna01/status/2120236774601732463)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2121347653938344194)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2121296924351607110)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: eltc9584 の投稿](https://x.com/eltc9584/status/2120236796286316978)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: dextune の投稿](https://x.com/dextune/status/2121332271282262058)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2121294525788197142)
@@ -108,6 +114,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: SeraAndroid の投稿](https://x.com/SeraAndroid/status/2131285939301531674)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/kevin_t_ngo/status/2131041299927339474>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121343594363760777)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121328494797787428)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/perplexity_ai/status/2121294533879267683>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121326552482730089)
@@ -136,6 +144,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121263100053594520)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RafaRPM_ の投稿](https://x.com/RafaRPM_/status/2121347372211142703)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Oluwaphilemon1 の投稿](https://x.com/Oluwaphilemon1/status/2131562787570630850)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Naritaasah1 の投稿](https://x.com/Naritaasah1/status/2131405145342980480)
@@ -145,6 +155,8 @@
 - [X: NVIDIAAI の投稿](https://x.com/NVIDIAAI/status/2121338187872338405)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121346806668050677)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121335056514068713)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121315359525617857)
