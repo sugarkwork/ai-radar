@@ -1,5 +1,5 @@
 {
-  "count": 2990,
+  "count": 2991,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -32138,6 +32138,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/ethanplusai-astro-conversion-kit.md",
       "summary": "Agent SkillsとNodeスクリプトで、公開サイトの内容を取得し、Astroサイトへ移行する。READMEは、ページ・メディア・リダイレクト・SEO情報の保持、検証ゲート、複数幅での画面比較、PRとステージング用成果物の作成を説明している。結果の数値は作者による報告であり、独立実測ではない。"
+    },
+    {
+      "name": "Clauddy",
+      "genre": "coding-agent",
+      "url": "https://github.com/renatoaug/claude-usage-monitor",
+      "repo": "renatoaug/claude-usage-monitor",
+      "license": "MIT",
+      "stars": 134,
+      "language": "Rust",
+      "created": "2026-06-18",
+      "updated": "2026-11-27",
+      "forks": 20,
+      "open_issues": 4,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 48,
+      "size_kb": 32255,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく登録です。実機での動作および使用率表示の再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121388893392007401"
+      ],
+      "fetched_at": "2026-12-12T20:22:42.950959+00:00",
+      "path": "entries/coding-agent/renatoaug-claude-usage-monitor.md",
+      "summary": "ピクセルアートのデスクトップペットとしてClaude Codeのアカウント使用率（セッション・週間）とローカルログのトークン数を表示します。READMEによると、使用状況に応じてペットが動作・睡眠・発火し、CodexとCursorも任意で追跡できます。"
     },
     {
       "name": "Awesome Motion Design Agent Skills",
