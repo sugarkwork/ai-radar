@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2994 件 — リポジトリ 2209, リンク集 156, 記事 558, モデル 55, プロンプト 16 / ⚑ 要確認 2574 件
+収録 2997 件 — リポジトリ 2212, リンク集 156, 記事 558, モデル 55, プロンプト 16 / ⚑ 要確認 2577 件
 
-## リポジトリ（2209）
+## リポジトリ（2212）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（662）
+### その他（664）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -161,6 +161,7 @@
 | [social-auto-upload](entries/other/dreammis-social-auto-upload.md) ⚑ | 16,605 | 2,814 | 週次 | 16 | 2026-10-22 | 2026-11-16 | 2026-12-12 | MIT |
 | [ArduPilot](entries/other/ardupilot-ardupilot.md) ⚑ | 16,428 | 21,872 | 毎日 | 100+ | 2026-11-25 | 2026-11-25 | 2026-12-12 | GPL-3.0 |
 | [Shotcut](entries/other/mltframework-shotcut.md) ⚑ | 15,654 | 1,565 | 毎日 | 51 | 2026-11-11 | 2026-11-11 | 2026-12-12 | GPL-3.0 |
+| [Openship](entries/other/oblien-openship.md) ⚑ | 15,557 | 1,425 | 毎日 | 100+ | 2026-12-12 | 2026-12-12 | 2026-12-12 | Apache-2.0 |
 | [Peach](entries/other/peach-mitao-peach.md) ⚑ | 15,438 | 1,806 | 毎日 | 100+ | 2026-11-28 | 2026-11-28 | 2026-12-12 | AGPL-3.0 |
 | [Kopia](entries/other/kopia-kopia.md) ⚑ | 15,129 | 846 | 毎日 | 87 | 2026-12-09 | 2026-12-10 | 2026-12-12 | Apache-2.0 |
 | [Subtitle Edit](entries/other/subtitleedit-subtitleedit.md) ⚑ | 15,102 | 1,394 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-12 | MIT |
@@ -476,6 +477,7 @@
 | [unfake.js](entries/other/jenissimo-unfake.js.md) | 996 | 70 | 月次 | 0 | 2026-09-29 | 2026-11-25 | 2026-12-12 | MIT |
 | [three-bvh-csg](entries/other/gkjohnson-three-bvh-csg.md) ⚑ | 971 | 91 | 週次 | 7 | 2026-11-24 | 2026-12-12 | 2026-12-12 | MIT |
 | [MAVSDK](entries/other/mavlink-mavsdk.md) ⚑ | 966 | 665 | 毎日 | 37 | 2026-11-24 | 2026-11-25 | 2026-12-12 | BSD-3-Clause |
+| [KiCad Routing Tools](entries/other/drandyhaas-kicadroutingtools.md) ⚑ | 958 | 148 | 毎日 | 100+ | 2026-12-12 | 2026-12-12 | 2026-12-12 | MIT |
 | [NSGo](entries/other/nsgo-dev-nsgo.md) ⚑ | 942 | 66 | 毎日 | 100+ | 2026-12-03 | 2026-12-03 | 2026-12-12 | unknown |
 | [ClashX macOS 代理配置与使用教程](entries/other/githubvpn007-clashx.md) ⚑ | 936 | 112 | 停滞 | 0 | 2025-09-10 | 2026-11-19 | 2026-12-12 | unknown |
 | [DAISY](entries/other/nullmoth-daisy.md) ⚑ | 927 | 50 | 毎日 | 100+ | 2026-12-03 | 2026-12-07 | 2026-12-12 | unknown |
@@ -675,7 +677,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-12 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-12 | MIT |
 
-### コーディングエージェント（348）
+### コーディングエージェント（349）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -773,6 +775,7 @@
 | [CloudCLI (Claude Code UI)](entries/coding-agent/siteboon-claudecodeui.md) ⚑ | 14,719 | 2,154 | 毎日 | 58 | 2026-11-19 | 2026-11-22 | 2026-12-12 | AGPL-3.0 |
 | [Codex Security](entries/coding-agent/openai-codex-security.md) ⚑ | 14,530 | 1,164 | 毎日 | 100+ | 2026-12-01 | 2026-12-02 | 2026-12-12 | Apache-2.0 |
 | [中国专利.skill](entries/coding-agent/handsomestwei-patent-disclosure-skill.md) ⚑ | 13,781 | 1,487 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-12 | MIT |
+| [Modern Web Guidance (Source)](entries/coding-agent/googlechrome-modern-web-guidance-src.md) ⚑ | 12,889 | 771 | 毎日 | 100+ | 2026-12-12 | 2026-12-12 | 2026-12-12 | Apache-2.0 |
 | [Stitch Design Skills](entries/coding-agent/google-labs-code-stitch-skills.md) ⚑ | 12,235 | 1,511 | 週次 | 18 | 2026-11-23 | 2026-11-23 | 2026-12-12 | Apache-2.0 |
 | [improve](entries/coding-agent/shadcn-improve.md) ⚑ | 12,152 | 493 | 停滞 | 0 | 2026-09-12 | 2026-11-23 | 2026-12-12 | MIT |
 | [GEO-SEO Claude Code Skill](entries/coding-agent/zubair-trabzada-geo-seo-claude.md) ⚑ | 12,001 | 1,794 | 月次 | 0 | 2026-11-29 | 2026-11-30 | 2026-12-12 | MIT |
@@ -4347,6 +4350,7 @@
 - [CloudCLI (Claude Code UI)](entries/coding-agent/siteboon-claudecodeui.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [Codex Security](entries/coding-agent/openai-codex-security.md) — unverified / GitHub Actionsの例ではスキャンごとの推定上限を5ドルとしているが、処理中のリクエストで上限を超える場合がある。
 - [中国专利.skill](entries/coding-agent/handsomestwei-patent-disclosure-skill.md) — unverified / 一次資料で未確認: 依存関係。
+- [Modern Web Guidance (Source)](entries/coding-agent/googlechrome-modern-web-guidance-src.md) — unverified / 一次資料で未確認: 有効性。
 - [Stitch Design Skills](entries/coding-agent/google-labs-code-stitch-skills.md) — unverified / 一次資料で未確認: 実行条件。
 - [improve](entries/coding-agent/shadcn-improve.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [GEO-SEO Claude Code Skill](entries/coding-agent/zubair-trabzada-geo-seo-claude.md) — unverified / READMEが説明するGEOスコアやAI検索での可視性向上の効果は独立に確認していない。記載の市場統計・相関値もREADME上の主張として扱う。
@@ -5205,6 +5209,7 @@
 - [social-auto-upload](entries/other/dreammis-social-auto-upload.md) — unverified / 対応表は開発元の記載。実アカウントでのログイン、投稿成功率、定時公開、処理時間、各サービスの規約適合性は未検証。最新リリースのタグは確認済みだが、公開年とタイムゾーンを含む日時は未確認。
 - [ArduPilot](entries/other/ardupilot-ardupilot.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Shotcut](entries/other/mltframework-shotcut.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Openship](entries/other/oblien-openship.md) — unverified / 投稿にあるNode.js・Python・Go・Rust等の自動判別や、データベース・CDN・メール・バックアップ・ログ監視の内蔵は、提供されたREADME部分では確認できない。READMEによると、同一サーバーでアプリをホストするComposeモードはLinuxかつDockerがある場合の既定で、それ以外はSSH先またはCloudへのデプロイを行うbareモード。
 - [Peach](entries/other/peach-mitao-peach.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Kopia](entries/other/kopia-kopia.md) — unverified / 投稿にあるWindows・Mac・Linux対応と自動増分バックアップは、添付READMEでは確認できない。READMEはインストールと手順の案内先として公式ドキュメントを示しているが、その内容は今回確認していない。
 - [Subtitle Edit](entries/other/subtitleedit-subtitleedit.md) — unverified / 一次資料で未確認: 技術背景・有効性。
@@ -5494,6 +5499,7 @@
 - [VidStab](entries/other/georgmartius-vid.stab.md) — unverified / 補正量・画質・処理速度は実測していない。READMEはmasterの仕様を含むため、最新公開リリースv1.1.2や各FFmpeg配布ビルドでの機能差は未確認。公開日の年は取得した表示から確定できなかった。ライセンス欄は親工程のAPI値を保持し、利用条件は対象バージョンのライセンス文書で確認する。 GitHub APIでライセンスを確認できていません。
 - [three-bvh-csg](entries/other/gkjohnson-three-bvh-csg.md) — unverified / READMEは本ライブラリをexperimental, in progressとし、数値精度や例外ケースにより出力形状が完全なtwo-manifoldにならない場合があると記載しています。入力Brushの形状にはtwo-manifold（水密で三角形の貫通がないこと）が必要です。性能・品質の独立検証は未確認です。
 - [MAVSDK](entries/other/mavlink-mavsdk.md) — unverified / 一次資料で未確認: 技術背景。
+- [KiCad Routing Tools](entries/other/drandyhaas-kicadroutingtools.md) — unverified / X投稿にある「KiCad公式Plugin and Content Manager repositoryでtesting扱い」という掲載状況は、添付READMEでは確認できていません。
 - [NSGo](entries/other/nsgo-dev-nsgo.md) — unverified / 初期段階でAPIは安定していないとREADMEに記載。 GitHub APIでライセンスを確認できていません。
 - [ClashX macOS 代理配置与使用教程](entries/other/githubvpn007-clashx.md) — low-quality, unverified / READMEは「未知の開発者」からのアプリを許可する手順を案内し、配布ファイルをこのリポジトリのReleaseから提供しています。配布物の安全性は確認できません。 READMEはmacOS 10.5以降と記載していますが、現行macOSでの動作は確認できていません。配布ファイルの安全性とライセンスもREADMEからは確認できません。 GitHub APIでライセンスを確認できていません。
 - [DAISY](entries/other/nullmoth-daisy.md) — unverified / 変換後の各種アプリ・プラグインの動作や互換性は独立に検証していない。対応範囲と効果は公式READMEの説明であり、実用性・再現性は未確認。リポジトリのLICENSEはPolyForm Noncommercial 1.0.0とREADMEに記載されている。 GitHub APIでライセンスを確認できていません。

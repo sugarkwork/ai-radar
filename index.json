@@ -1,5 +1,5 @@
 {
-  "count": 2994,
+  "count": 2997,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26158,6 +26158,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/handsomestwei-patent-disclosure-skill.md",
       "summary": "READMEによると、複数の子スキルを通じて、特許交底書や出願書類の作成、特許の解説とObsidianへの整理、特許検索・地図作成、審査応答の補助などを行う。"
+    },
+    {
+      "name": "Modern Web Guidance (Source)",
+      "genre": "coding-agent",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "license": "Apache-2.0",
+      "stars": 12889,
+      "language": "TypeScript",
+      "created": "2026-01-27",
+      "updated": "2026-12-12",
+      "forks": 771,
+      "open_issues": 392,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 182267,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121400241928695832"
+      ],
+      "fetched_at": "2026-12-12T22:19:00.708699+00:00",
+      "path": "entries/coding-agent/googlechrome-modern-web-guidance-src.md",
+      "summary": "READMEによると、Webプラットフォームの知識、ベストプラクティス、ブラウザー互換性データをスキルとしてコーディングエージェントに提供します。CLIでガイドを検索・取得し、コードベースの古いパターンをスキャンできます。効果の説明はプロジェクトREADMEの記述です。"
     },
     {
       "name": "Stitch Design Skills",
@@ -56227,6 +56258,37 @@
       "summary": "クロスプラットフォームの動画編集ソフトです。READMEには、バイナリの配布先として https://www.shotcut.org/download/ が記載されています。"
     },
     {
+      "name": "Openship",
+      "genre": "other",
+      "url": "https://github.com/oblien/openship",
+      "repo": "oblien/openship",
+      "license": "Apache-2.0",
+      "stars": 15557,
+      "language": "TypeScript",
+      "created": "2026-03-05",
+      "updated": "2026-12-12",
+      "forks": 1425,
+      "open_issues": 168,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 233982,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるNode.js・Python・Go・Rust等の自動判別や、データベース・CDN・メール・バックアップ・ログ監視の内蔵は、提供されたREADME部分では確認できない。READMEによると、同一サーバーでアプリをホストするComposeモードはLinuxかつDockerがある場合の既定で、それ以外はSSH先またはCloudへのデプロイを行うbareモード。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121401979234816439"
+      ],
+      "fetched_at": "2026-12-12T22:21:19.431156+00:00",
+      "path": "entries/other/oblien-openship.md",
+      "summary": "公式READMEは、CI/CDを内蔵したオープンソースのセルフホスト型デプロイ基盤と説明している。リポジトリを指定してビルド・配信・ルーティング・TLS終端を行い、デスクトップアプリ、Webダッシュボード、CLIから操作できる。LinuxでDockerを使うComposeモードは、Postgres、Redis、API、"
+    },
+    {
       "name": "Peach",
       "genre": "other",
       "url": "https://github.com/peach-mitao/peach",
@@ -66033,6 +66095,37 @@
       "fetched_at": "2026-11-25T10:18:42.159638+00:00",
       "path": "entries/other/mavlink-mavsdk.md",
       "summary": "MAVLink向けの高水準APIを提供するライブラリ群です。READMEでは、同期・非同期API、Linux・macOS・Windows・iOS・Androidへの対応、C++コアとC・Python・Kotlinバインディングを説明しています。Pythonには同期APIとasyncio APIがあります。"
+    },
+    {
+      "name": "KiCad Routing Tools",
+      "genre": "other",
+      "url": "https://github.com/drandyhaas/KiCadRoutingTools",
+      "repo": "drandyhaas/KiCadRoutingTools",
+      "license": "MIT",
+      "stars": 958,
+      "language": "Python",
+      "created": "2025-12-13",
+      "updated": "2026-12-12",
+      "forks": 148,
+      "open_issues": 104,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 107380,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X投稿にある「KiCad公式Plugin and Content Manager repositoryでtesting扱い」という掲載状況は、添付READMEでは確認できていません。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/dextune/status/2121399965897372043"
+      ],
+      "fetched_at": "2026-12-12T22:18:58.016418+00:00",
+      "path": "entries/other/drandyhaas-kicadroutingtools.md",
+      "summary": "KiCad 9およびKiCad 10向けのRust高速化A*自動配線ツール。READMEでは、GUIプラグインとCLIの両方を提供し、複数レイヤーの配線、自動ビア挿入、バッチ配線、差動ペア配線、長さ合わせ、配線後の検査機能などを説明しています。これらはREADMEに記された機能であり、ここでは独立した動作確認をしていま"
     },
     {
       "name": "NSGo",
