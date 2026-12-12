@@ -1,5 +1,5 @@
 {
-  "count": 2955,
+  "count": 2966,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1126,6 +1126,37 @@
       "fetched_at": "2026-11-30T07:43:21.711331+00:00",
       "path": "entries/3d-motion/regl-project-regl.md",
       "summary": "WebGLの共有状態を減らし、GPUリソースと描画コマンドを使って描画処理を記述するJavaScriptライブラリ。READMEでは、シェーダー、属性、uniform、頂点数を指定した三角形描画例を示している。"
+    },
+    {
+      "name": "glslViewer",
+      "genre": "3d-motion",
+      "url": "https://github.com/patriciogonzalezvivo/glslViewer",
+      "repo": "patriciogonzalezvivo/glslViewer",
+      "license": "BSD-3-Clause",
+      "stars": 5369,
+      "language": "C++",
+      "created": "2014-11-25",
+      "updated": "2026-12-08",
+      "forks": 377,
+      "open_issues": 69,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 20,
+      "size_kb": 254006,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の取得済み抜粋にはFable用スキルの紹介があり、glslViewerとの関連は確認できない。READMEの記載は公式説明であり、ここで実機動作を確認したものではない。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2120854293003542658"
+      ],
+      "fetched_at": "2026-12-12T09:46:37.835470+00:00",
+      "path": "entries/3d-motion/patriciogonzalezvivo-glslviewer.md",
+      "summary": "公式READMEによると、glslViewerはUIなしで2D/3DのGLSLシェーダーを表示するコンソールベースのOpenGLサンドボックス。シェーダーの#include依存解決、PNG・BMP・JPG・TGA・HDR・GIF・MP4・MOVなどのテクスチャ読み込み、LST・PLY・OBJ・GLTFモデルの読み込み、"
     },
     {
       "name": "Kaolin",
@@ -5096,6 +5127,37 @@
       "fetched_at": "2026-12-06T10:34:29.510175+00:00",
       "path": "entries/3d-motion/remi-kailli-blender-procedural-animation-skill.md",
       "summary": "Markdownのエージェントスキル群により、BlenderをPythonで操作して、キャラクターや背景の構築、リギング、動作、カメラ、リップシンク、レビュー、編集・納品までの短編3Dアニメーション制作を支援する。READMEは、Octet作例でSDF風の形状ブレンド、ポーズ間補間、数値的なポーズ探索、接触距離の測定、"
+    },
+    {
+      "name": "3d-animator-skill",
+      "genre": "3d-motion",
+      "url": "https://github.com/studioigor/3d-animator-skill",
+      "repo": "studioigor/3d-animator-skill",
+      "license": "MIT",
+      "stars": 60,
+      "language": "Python",
+      "created": "2026-10-14",
+      "updated": "2026-10-14",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 5283,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの数値例や機能説明は作者の記載に基づき、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2120854293003542658"
+      ],
+      "fetched_at": "2026-12-12T09:43:04.006551+00:00",
+      "path": "entries/3d-motion/studioigor-3d-animator-skill.md",
+      "summary": "キャラクターのリギング、モーション選定・計測、ロコモーション、顔のアニメーションとリップシンク、Unity向け統合、レビューを支援するClaude Code向けスキル。READMEでは、bvh_probe.pyによるモーションの速度・ケイデンス・接地の計測、lipsync.pyによる音声と台詞からの60 fps ARK"
     },
     {
       "type": "repo",
@@ -14473,6 +14535,37 @@
       "fetched_at": "2026-11-28T15:37:09.279221+00:00",
       "path": "entries/article/bytebytegohq-system-design-101.md",
       "summary": "システム設計の複雑な概念を図と簡単な言葉で説明する資料集です。READMEの目次には、API/Web開発、実世界のシステム事例などが掲載されています。"
+    },
+    {
+      "name": "Agent 记忆系统图解学习指南",
+      "genre": "article",
+      "url": "https://github.com/MakiLoop/hello-agent-memory",
+      "repo": "MakiLoop/hello-agent-memory",
+      "license": "unknown",
+      "stars": 24,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-11",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 21,
+      "size_kb": 36082,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "仓库未标注明确开源许可证；商用复用权限不明。实验的实际运行与复现情况未独立验证。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/DavidAlexlvw/status/2131290638373257672"
+      ],
+      "fetched_at": "2026-12-12T09:37:47.007013+00:00",
+      "path": "entries/article/makiloop-hello-agent-memory.md",
+      "summary": "以认知科学与工程实践为主线介绍 Agent Memory：梳理工作记忆、情景记忆、语义记忆、程序性记忆，以及记忆系统的写入器、存储与索引、管理器、检索器四个组件和输入、维护、输出三条数据流。还讨论 RAG 与 Agent Memory 的关系、代表性系统设计、评测基准和设计原则。仓库列有五个配套实验，涵盖上下文管理、记"
     },
     {
       "name": "$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）",
@@ -29202,6 +29295,37 @@
       "summary": "ChatGPT apps 向けの軽量なデザインシステム。React コンポーネント、Tailwind 4 用のデザイントークン、ダークモード・レスポンシブレイアウト用ユーティリティを提供するとREADMEに記載されています。"
     },
     {
+      "name": "Rossark Motion Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/rossark0/rossark-motion-skill",
+      "repo": "rossark0/rossark-motion-skill",
+      "license": "MIT",
+      "stars": 1042,
+      "language": "Swift",
+      "created": "2026-10-22",
+      "updated": "2026-10-22",
+      "forks": 89,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 15507,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2120854293003542658"
+      ],
+      "fetched_at": "2026-12-12T09:42:47.295416+00:00",
+      "path": "entries/coding-agent/rossark0-rossark-motion-skill.md",
+      "summary": "READMEは、描画したキャラクターや場面などに動きを付けるためのエージェント向けスキルとして説明している。全体を共有する時計、実際の支点を中心とした動き、遅れて追従する部位、止まらないアイドル動作、キーポーズ間の滑らかな動きなどの原則を挙げている。React NativeとSwiftUI向けのエンジンおよび顔パーツの"
+    },
+    {
       "name": "Codex Slides",
       "genre": "coding-agent",
       "url": "https://github.com/nexu-io/codex-slides",
@@ -33346,6 +33470,37 @@
       "fetched_at": "2026-12-07T14:23:55.322989+00:00",
       "path": "entries/coding-agent/heldernoid-openstitch.md",
       "summary": "公式READMEによると、自然言語の説明・スクリーンショット・スケッチからHTML画面コードを生成し、生成後に追加指示で調整できます。複数画面をキャンバス上に配置して遷移を設定し、Play Modeでクリック操作を試せます。エクスポートでは画面ごとのHTMLとDESIGN.mdをZIPでダウンロードできます。Play "
+    },
+    {
+      "name": "claude-html-animation-skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/drewharvey/claude-html-animation-skill",
+      "repo": "drewharvey/claude-html-animation-skill",
+      "license": "MIT",
+      "stars": 5,
+      "language": "JavaScript",
+      "created": "2026-05-01",
+      "updated": "2026-10-21",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 486,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのインストール・利用手順を掲載。記載された動作や動画出力の実用性・再現性は未確認（unverified）。READMEではmacOS/LinuxとPOSIX shellを前提とし、WindowsではWSLまたはPowerShell相当のコマンドを案内。h2vの導入条件・利用条件の詳細はこのREADME抜粋からは確認できない。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2120854293003542658"
+      ],
+      "fetched_at": "2026-12-12T09:42:17.443158+00:00",
+      "path": "entries/coding-agent/drewharvey-claude-html-animation-skill.md",
+      "summary": "READMEによると、Claude CodeにHTML/CSS/JavaScriptによる自己完結型アニメーションの作成を指示するスキル。生成物は単一HTMLファイルで、色のCSSカスタムプロパティ、アニメーションのタイミング、操作バーなどの設計指針を含む。動画書き出しは別のhtml-to-video CLI（h2v）"
     },
     {
       "name": "BRAIN",
@@ -56185,6 +56340,37 @@
       "summary": "Web上で対話型・カスタマイズ可能なベクターマップを表示するJavaScriptライブラリ。Mapbox Style Specificationに準拠したスタイルとMapbox Vector Tile Specificationに準拠したベクタータイルを扱い、WebGLで描画する。"
     },
     {
+      "name": "Sonic Pi",
+      "genre": "other",
+      "url": "https://github.com/sonic-pi-net/sonic-pi",
+      "repo": "sonic-pi-net/sonic-pi",
+      "license": "unknown",
+      "stars": 12327,
+      "language": "C++",
+      "created": "2013-04-29",
+      "updated": "2026-12-11",
+      "forks": 1010,
+      "open_issues": 48,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 472062,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の内容と対象リポジトリの関連は確認できない。READMEには対応OSや実行条件の詳細、ライセンスの具体的な識別子は記載されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2120854293003542658"
+      ],
+      "fetched_at": "2026-12-12T09:47:17.460359+00:00",
+      "path": "entries/other/sonic-pi-net-sonic-pi.md",
+      "summary": "コードをライブ実行して音楽を作るオープンソースのプログラミング環境。READMEでは、教育用途に加えて、プロのアーティストやDJ向けのライブコーディング楽器としても説明されている。"
+    },
+    {
       "name": "Git Plugin for Obsidian",
       "genre": "other",
       "url": "https://github.com/Vinzent03/obsidian-git",
@@ -58974,6 +59160,35 @@
       "fetched_at": "2026-12-08T16:42:08.692565+00:00",
       "path": "entries/other/lakr233-asspp.md",
       "summary": "公式READMEは、複数地域のApp Storeを閲覧・検索し、複数Apple IDを管理し、IPAをダウンロードして管理し、アプリの過去バージョンを取得できると説明している。作者の説明する機能であり、独立した動作確認ではない。"
+    },
+    {
+      "name": "Newton",
+      "genre": "other",
+      "url": "https://github.com/newton-physics/newton",
+      "repo": "newton-physics/newton",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "created": "2025-04-22",
+      "updated": "2026-12-12",
+      "forks": 838,
+      "open_issues": 564,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 239671,
+      "archived": false,
+      "stars": 6116,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xclayo/status/2120854293003542658"
+      ],
+      "fetched_at": "2026-12-12T09:45:56.055162+00:00",
+      "path": "entries/other/newton-physics-newton.md",
+      "summary": "公式READMEによると、Newtonはロボティクスやシミュレーション研究向けのオープンソース物理シミュレーションエンジンで、GPU加速とNVIDIA Warpを基盤とする。MuJoCo、Kamino、Steel、VBD、Implicit MPM、Style3D、Featherstone、XPBD、Semi-Impli"
     },
     {
       "type": "repo",
@@ -63663,6 +63878,37 @@
       "summary": "READMEによると、CSS3D、WebGL、またはその組み合わせで、リッチでインタラクティブな2D・3Dアプリケーションを作成できる。lume本体のほか、HTML要素を定義する@lume/element、要素に機能を追加するelement-behaviors、開発中（WIP）のAssemblyScript製WebGL"
     },
     {
+      "name": "Csound",
+      "genre": "other",
+      "url": "https://github.com/csound/csound",
+      "repo": "csound/csound",
+      "license": "LGPL-2.1",
+      "stars": 1537,
+      "language": "C",
+      "created": "2014-03-24",
+      "updated": "2026-12-12",
+      "forks": 220,
+      "open_issues": 56,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 148894,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2120854293003542658"
+      ],
+      "fetched_at": "2026-12-12T09:47:20.408624+00:00",
+      "path": "entries/other/csound-csound.md",
+      "summary": "サウンド・音楽コンピューティングシステム。公式READMEによると、リポジトリにはCsoundコアライブラリとコマンドラインフロントエンドが含まれ、組み込み・モバイル・Webプラットフォーム向けのコードもある。"
+    },
+    {
       "name": "CUPS Web",
       "genre": "other",
       "url": "https://github.com/hanxi/cups-web",
@@ -65347,6 +65593,37 @@
       "fetched_at": "2026-12-02T12:15:52.275331+00:00",
       "path": "entries/other/visgl-loaders.gl.md",
       "summary": "为可视化应用加载和写入多种数据格式。README列出的模块涵盖地理空间、3D、影像、点云、表格、科学数据、地图瓦片和追踪数据等；具体格式、编码及协议见各模块文档。"
+    },
+    {
+      "name": "Wick Editor",
+      "genre": "other",
+      "url": "https://github.com/Wicklets/wick-editor",
+      "repo": "Wicklets/wick-editor",
+      "license": "GPL-3.0",
+      "stars": 862,
+      "language": "JavaScript",
+      "created": "2018-10-17",
+      "updated": "2023-03-06",
+      "forks": 192,
+      "open_issues": 187,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 131020,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの開発手順はMacOS/Linux向けで、Windows向け手順はないと記載。必要条件はnpmとだけ記され、具体的なバージョン等は不明。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2120854293003542658"
+      ],
+      "fetched_at": "2026-12-12T09:40:35.285121+00:00",
+      "path": "entries/other/wicklets-wick-editor.md",
+      "summary": "公式READMEは、Wick Editorをゲームやアニメーションなどのマルチメディア作品をWeb上で作成するための、無料・オープンソースのツールと説明している。"
     },
     {
       "name": "Pibooth",
@@ -68560,6 +68837,35 @@
       "fetched_at": "2026-11-30T01:43:15.032645+00:00",
       "path": "entries/other/carlesrojas-ha-diorama.md",
       "summary": "Home Assistantのカード内で家の間取りを描き、家具やデバイスを表す要素を配置して、Home Assistantのエンティティに紐付けられます。READMEでは、照明状態の表示とクリックによる操作、部屋ごとの照明、時間に応じた太陽の移動、3Dビュー横または単独で使えるデバイスウィジェットを紹介しています。"
+    },
+    {
+      "name": "py5",
+      "genre": "other",
+      "url": "https://github.com/py5coding/py5",
+      "repo": "py5coding/py5",
+      "license": "LGPL-2.1",
+      "stars": 160,
+      "language": "Python",
+      "created": "2020-09-29",
+      "updated": "2026-10-13",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 50201,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xclayo/status/2120854293003542658"
+      ],
+      "fetched_at": "2026-12-12T09:44:16.318685+00:00",
+      "path": "entries/other/py5coding-py5.md",
+      "summary": "PythonからProcessingの機能を使ってスケッチや静止画を作成できるライブラリ。READMEには、setup/draw関数で図形を描き、マウスクリック時に色を変える基本例がある。module、class、imported、static、processingの各モードを説明している。"
     },
     {
       "name": "DeepSearch",
@@ -81321,6 +81627,37 @@
       "last_release_at": "2026-11-09",
       "path": "entries/video-gen/gl-transitions-gl-transitions.md",
       "summary": "GLSLの映像/画像トランジションを共有するgl-transitions。"
+    },
+    {
+      "name": "Friction",
+      "genre": "video-gen",
+      "url": "https://github.com/friction2d/friction",
+      "repo": "friction2d/friction",
+      "license": "GPL-3.0",
+      "stars": 2169,
+      "language": "C++",
+      "created": "2023-03-02",
+      "updated": "2026-12-05",
+      "forks": 116,
+      "open_issues": 177,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 40,
+      "size_kb": 113392,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2120854293003542658"
+      ],
+      "fetched_at": "2026-12-12T09:42:39.853116+00:00",
+      "path": "entries/video-gen/friction2d-friction.md",
+      "summary": "公式READMEは、FrictionをWeb・動画向けのベクターおよびラスターアニメーションを作成するモーショングラフィックスアプリケーションと説明している。"
     },
     {
       "name": "LingBot-World-V2",
