@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2944 件 — リポジトリ 2170, リンク集 154, 記事 549, モデル 55, プロンプト 16 / ⚑ 要確認 2530 件
+収録 2946 件 — リポジトリ 2170, リンク集 154, 記事 551, モデル 55, プロンプト 16 / ⚑ 要確認 2531 件
 
 ## リポジトリ（2170）
 
@@ -2826,9 +2826,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（549）
+## 記事（551）
 
-### 記事（463）
+### 記事（465）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -2961,6 +2961,7 @@
 - **[EmbeddingGemma 2を使ったオンデバイス英語文字起こし](articles/2026-10-12-shahir-embeddinggemma-2.md)** ⚑  Shahir
 - **[Evidence of red blood cells seen in dinosaur fossil from Brazil](articles/2026-11-02-author-evidence-of-red-blood-cells-seen-in-dinosaur-fossil-from-brazil.md)**
 - **[Evolving Infra: Agent-Adaptive LLM Serving at Scale](articles/2026-11-09-author-evolving-infra-agent-adaptive-llm-serving-at-scale.md)** ⚑
+- **[Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation](articles/2026-12-09-author-expert-tiering-on-unified-memory-running-a-188-gb-mixture-of-experts-model-on-a.md)**
 - **[Fable 5.2 从建模到 FPS 游戏完整教程](articles/2026-11-11-author-fable-5.2-fps.md)** ⚑
 - **[Fine-tuning Inkling 2 Mini Guide](articles/2026-11-20-author-fine-tuning-inkling-2-mini-guide.md)** ⚑
 - **[FireFlash: An Open Recipe for Long-Horizon Agentic RL Achieving the Performance-Cost Pareto Frontier](articles/2026-11-02-author-fireflash-an-open-recipe-for-long-horizon-agentic-rl-achieving-the-performance-c.md)** ⚑
@@ -3190,6 +3191,7 @@
 - **[WorkBuddyでデータ可視化ダッシュボードを試作する手順](articles/2026-11-07-f4b10bfe-workbuddy.md)** ⚑  马佳彬
 - **[WorldFoundry: Towards Unified Infrastructure for World Intelligence](articles/2026-11-07-author-worldfoundry-towards-unified-infrastructure-for-world-intelligence-910aae2237d99053.md)** ⚑
 - **[WorldFoundry: Towards Unified Infrastructure for World Intelligence](articles/2026-11-07-author-worldfoundry-towards-unified-infrastructure-for-world-intelligence.md)** ⚑
+- **[Xでフォローしてくれた企業の紹介ページを作ります——「Kurage フォロワーポータル」を始めた理由と、企業公式サイトにとってのメリット](articles/2026-10-26-author-x-kurage.md)** ⚑
 - **[Xのアカウントデータを使った自己点検の提案](articles/2026-10-23-jarvis11x-x.md)** ⚑  @jarvis11x
 - **[You can edit your videos with AI on Instagram’s new desktop Edits app](articles/2026-11-05-author-you-can-edit-your-videos-with-ai-on-instagram-s-new-desktop-edits-app.md)**
 - **[e-means: outperforming k-means (in one-tenth the epochs)](articles/2026-11-06-author-e-means-outperforming-k-means-in-one-tenth-the-epochs.md)** ⚑
@@ -4099,6 +4101,7 @@
 - [WorkBuddyでデータ可視化ダッシュボードを試作する手順](articles/2026-11-07-f4b10bfe-workbuddy.md) — unverified / 出典に記載された実践手順の要約です。ai-radarでは実動作・再現性・効果を独立に確認していません。
 - [WorldFoundry: Towards Unified Infrastructure for World Intelligence](articles/2026-11-07-author-worldfoundry-towards-unified-infrastructure-for-world-intelligence-910aae2237d99053.md) — unverified / 機能やカタログ数は論文の記載に基づく。独立した実機検証や性能比較の裏付けとしては扱わない。
 - [WorldFoundry: Towards Unified Infrastructure for World Intelligence](articles/2026-11-07-author-worldfoundry-towards-unified-infrastructure-for-world-intelligence.md) — unverified / 論文の抽象部は再現可能な比較や「測定可能な世界知能」への前進を主張しているが、それらの有効性を独立に検証したものではない。リポジトリの推論にはLinux・NVIDIA CUDA GPU等が推奨・要求され、モデルごとにチェックポイント、依存環境、VRAM等の条件が異なる。
+- [Xでフォローしてくれた企業の紹介ページを作ります——「Kurage フォロワーポータル」を始めた理由と、企業公式サイトにとってのメリット](articles/2026-10-26-author-x-kurage.md) — unverified / 被リンクによる検索順位への影響、社名検索の流入、AI検索での引用されやすさは記事著者の説明・診断結果であり、独立した効果検証は確認できていない。著者自身も被リンク1本で検索順位が大きく変わるものではないとしている。
 - [Xのアカウントデータを使った自己点検の提案](articles/2026-10-23-jarvis11x-x.md) — unverified / 凍結防止と投稿の拡散効果は未検証。アーカイブには個人情報が含まれる。
 - [e-means: outperforming k-means (in one-tenth the epochs)](articles/2026-11-06-author-e-means-outperforming-k-means-in-one-tenth-the-epochs.md) — unverified / 性能値は論文著者らの実験報告であり、独立検証ではない。比較は論文記載のデータセット、設定、評価条件に基づく。
 - [iPhone『削除済み写真173,521件』主張の検証（PhotoData/Thumbnails）](articles/2026-10-25-bober_smart-iphone-173-521-photodata-thumbnails.md) — unverified, low-quality / 投稿単体では裏取り不能。同一本文内で183,000超と173,521が矛盾し、ほぼ同文の投稿が他アカウントから145,763/147,863/152,000件など異なる数字で出回る（AI-generated engagement baitとのコミュニティノートあり）。PhotoData/Thumbnailsの存在とサムネイル残存は文献で確認できるが、原寸オリジナル4年分という記述と『Spotlight索引』という説明は不正確。『19アプリが自由に読めた』はAppleのサンドボックス仕様および返信者の検証画像（permission denied）と矛盾。引用X記事はログイン壁、添付動画はフレームの文字が判読不能で、手順・プロンプト・実測値はいずれも未確認。

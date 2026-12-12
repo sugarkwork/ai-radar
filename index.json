@@ -1,5 +1,5 @@
 {
-  "count": 2944,
+  "count": 2946,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16710,6 +16710,22 @@
       "path": "articles/2026-11-09-author-evolving-infra-agent-adaptive-llm-serving-at-scale.md"
     },
     {
+      "name": "Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.15161",
+      "published": "2026-12-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/philomyu/status/2131282337497514449"
+      ],
+      "fetched_at": "2026-12-12T05:40:06.071336+00:00",
+      "path": "articles/2026-12-09-author-expert-tiering-on-unified-memory-running-a-188-gb-mixture-of-experts-model-on-a.md"
+    },
+    {
       "name": "Fable 5.2 从建模到 FPS 游戏完整教程",
       "genre": "article",
       "url": "https://x.com/i/article/2120373697840316416",
@@ -20796,6 +20812,24 @@
       ],
       "fetched_at": "2026-12-01T05:40:36.706336+00:00",
       "path": "articles/2026-11-07-author-worldfoundry-towards-unified-infrastructure-for-world-intelligence.md"
+    },
+    {
+      "name": "Xでフォローしてくれた企業の紹介ページを作ります——「Kurage フォロワーポータル」を始めた理由と、企業公式サイトにとってのメリット",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-10-26-kfollowers-kigyo-shokai-portal.html",
+      "published": "2026-10-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "被リンクによる検索順位への影響、社名検索の流入、AI検索での引用されやすさは記事著者の説明・診断結果であり、独立した効果検証は確認できていない。著者自身も被リンク1本で検索順位が大きく変わるものではないとしている。",
+      "type": "article",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2114421098523885689"
+      ],
+      "fetched_at": "2026-12-12T05:47:57.943995+00:00",
+      "path": "articles/2026-10-26-author-x-kurage.md"
     },
     {
       "name": "Xのアカウントデータを使った自己点検の提案",
