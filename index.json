@@ -1,5 +1,5 @@
 {
-  "count": 2968,
+  "count": 2971,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -54320,6 +54320,35 @@
       "summary": "READMEでは、デザインエンジニア向けのUIライブラリと説明されています。機能や収録コンポーネントの詳細は、READMEからリンクされた公式ドキュメントを参照してください。"
     },
     {
+      "name": "ChartDB",
+      "genre": "other",
+      "url": "https://github.com/chartdb/chartdb",
+      "repo": "chartdb/chartdb",
+      "license": "AGPL-3.0",
+      "stars": 23230,
+      "language": "TypeScript",
+      "created": "2024-08-05",
+      "updated": "2026-12-06",
+      "forks": 1540,
+      "open_issues": 167,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 22,
+      "size_kb": 68539,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2121332270904819935"
+      ],
+      "fetched_at": "2026-12-12T11:40:31.987547+00:00",
+      "path": "entries/other/chartdb-chartdb.md",
+      "summary": "公式READMEによると、対応データベースのスキーマをクエリでJSONとして取得し、ChartDBで図として表示・編集・注釈付けできます。図から選択した方言のDDLを生成するAI機能も説明されています。README記載の対応DBはPostgreSQL（Supabase、Timescaleを含む）、MySQL、SQL S"
+    },
+    {
       "repo": "citrolabs/ego-lite",
       "name": "ego lite",
       "genre": "other",
@@ -77693,6 +77722,37 @@
       "summary": "動画内の音声からwhisper.cppで字幕を生成し、SRTとして出力する。埋め込み字幕トラックの抽出や画面内文字のOCRは行わない。翻訳は、モデルを初回ダウンロードした後にオフラインで使うHy-MT2、またはMyMemory、DeepL、OpenAI、Gemini、Claude、OpenAI互換プロバイダーに対応する"
     },
     {
+      "name": "ACE Music V1 Flash",
+      "genre": "tts-audio",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "repo": "ACE-Music/ACE-Music-V1-Flash",
+      "license": "Apache-2.0",
+      "stars": 738,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-12",
+      "forks": 47,
+      "open_issues": 15,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 4829,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはApple silicon/Linux x86-64向けシェル導入、Windows向けPowerShell導入を案内している。8 GB GPUメモリ等のハードウェア条件やベンチマーク結果はREADMEの記述であり、独立した実機検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/acemusicAI/status/2131437607804391816"
+      ],
+      "fetched_at": "2026-12-12T11:34:55.667915+00:00",
+      "path": "entries/tts-audio/ace-music-ace-music-v1-flash.md",
+      "summary": "READMEでは、テキストの説明と任意の歌詞から、最大10分・48 kHzステレオの歌唱曲またはインストゥルメンタルを生成すると説明している。30言語での歌唱、ABC記譜による旋律・コードの編集、既存曲のカバーにも対応するとしている。これらの機能説明と品質・速度の評価はプロジェクト側の記述。"
+    },
+    {
       "repo": "elevenlabs/skills",
       "name": "ElevenLabs Skills",
       "genre": "tts-audio",
@@ -82262,6 +82322,37 @@
       "fetched_at": "2026-11-11T20:10:03.104881+00:00",
       "path": "entries/video-gen/doxas-twigl.md",
       "summary": "twigl.appはOne tweet shader向けのオンラインエディターです。READMEではGIF、WebM、JPEG、PNGの生成、サウンドシェーダー、ライブコーディングに対応すると説明しています。GLSL ES 3.0とMRTにも対応し、サウンドシェーダーが生成する音声データをグラフィックス用シェーダーでu"
+    },
+    {
+      "name": "Timeline Studio",
+      "genre": "video-gen",
+      "url": "https://github.com/MartinDelophy/ai-video-editor",
+      "repo": "MartinDelophy/ai-video-editor",
+      "license": "MIT",
+      "stars": 1055,
+      "language": "JavaScript",
+      "created": "2026-07-09",
+      "updated": "2026-12-11",
+      "forks": 145,
+      "open_issues": 3,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 66543,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは一般版のローカル実行とAnna版のクラウド保存が併記されている。投稿の「ローカル実行」「オフライン書き出し」がどの機能・実行形態を指すかは、添付READMEだけでは細部を確認できない。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121331766413930587"
+      ],
+      "fetched_at": "2026-12-12T11:39:08.864510+00:00",
+      "path": "entries/video-gen/martindelophy-ai-video-editor.md",
+      "summary": "公式READMEは、ブラウザーで動くローカル優先の動画編集ツールとして、複数トラックのタイムライン、AI音声、手動字幕、MP4書き出しを説明する。AI機能として、音声合成、音楽生成、自動字幕、スマートフレーミング、トーキングアバター生成などを列挙している。Anna版では、メタデータをもとに編集案を作り、対応するクリップ"
     },
     {
       "name": "ChatCut AI Video Editor",
