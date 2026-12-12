@@ -1,5 +1,5 @@
 {
-  "count": 2934,
+  "count": 2937,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42778,6 +42778,27 @@
       "summary": "Browserbaseの公開技術資料を探す。"
     },
     {
+      "name": "Cal.com",
+      "genre": "link-service",
+      "url": "https://cal.com/",
+      "pricing": "freemium",
+      "pricing_detail": "公式料金ページではIndividualsは無料（永久）、Teamsは年払い月額$12/ユーザーまたは月払い$16、Organizationsは年払い月額$28/ユーザーまたは月払い$37、Enterpriseは個別見積もり。TeamsとOrganizationsには14日間の無料トライアルが記載されている。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿に記載されたn8n、Twenty、Chatwoot、LangGraph等を組み合わせたリード獲得・自動応答・予約誘導の構成は、Cal.com公式資料では手順や一体動作を確認できない。",
+      "type": "link",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121290746393493744"
+      ],
+      "fetched_at": "2026-12-12T00:00:00Z",
+      "path": "links/link-service/cal.com-cal.com.md",
+      "summary": "個人・チーム向けの予約スケジューリングサービス。投稿者は、複数のツールを組み合わせてリードを取得し、フォローアップして予約へ案内するシステムを提案している。"
+    },
+    {
       "name": "Claude Duet",
       "genre": "link-service",
       "url": "https://claude.com/product/claude-duet",
@@ -51666,6 +51687,37 @@
       "summary": "READMEによると、プリインストールアプリの削除、テレメトリや診断データ・ターゲット広告の無効化、CopilotやRecallなどのAI機能の無効化、スタートメニュー・タスクバー・エクスプローラー等の設定変更に対応する。変更は元に戻せるとREADMEは説明している。"
     },
     {
+      "name": "Twenty",
+      "genre": "other",
+      "url": "https://github.com/twentyhq/twenty",
+      "repo": "twentyhq/twenty",
+      "license": "unknown",
+      "stars": 62161,
+      "language": "TypeScript",
+      "created": "2022-12-01",
+      "updated": "2026-12-12",
+      "forks": 10398,
+      "open_issues": 133,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3837665,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿にあるn8nなどとの連携や、新規リードへの自動フォローアップの構成・効果は、添付READMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121290746393493744"
+      ],
+      "fetched_at": "2026-12-12T00:26:24.901188+00:00",
+      "path": "entries/other/twentyhq-twenty.md",
+      "summary": "READMEはTwentyを、技術チームが複雑な業務ニーズに合わせてカスタマイズできるCRMと説明し、オブジェクト、ビュー、ワークフロー、エージェントを機能として挙げている。"
+    },
+    {
       "repo": "karpathy/nanochat",
       "name": "nanochat",
       "genre": "other",
@@ -52260,6 +52312,37 @@
       "last_release_at": "2026-11-13",
       "path": "entries/other/gitroomhq-postiz-app.md",
       "summary": "ソーシャルメディア投稿の予約、自動化、分析を行う。チームでの共同作業やコメント、投稿の交換・購入にも対応するとREADMEに記載。N8N、Make.com、Zapierなどを使ったAPI経由の自動化を想定している。"
+    },
+    {
+      "name": "Chatwoot",
+      "genre": "other",
+      "url": "https://github.com/chatwoot/chatwoot",
+      "repo": "chatwoot/chatwoot",
+      "license": "unknown",
+      "stars": 41311,
+      "language": "Ruby",
+      "created": "2019-08-14",
+      "updated": "2026-12-11",
+      "forks": 10091,
+      "open_issues": 1711,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 316900,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿に並ぶn8n、Twenty、LangGraphなどとChatwootを連携させる具体的な設定・手順は、添付READMEでは確認できない。投稿の構成全体や効果は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121290746393493744"
+      ],
+      "fetched_at": "2026-12-12T00:27:40.324196+00:00",
+      "path": "entries/other/chatwoot-chatwoot.md",
+      "summary": "公式READMEは、Chatwootを顧客との会話を一つの受信箱にまとめる顧客サポート基盤と説明している。ウェブサイトのライブチャット、メール、SNS、メッセージングなどのチャネルに対応し、連絡先管理、キャンペーン、チームや自動化の機能も記載している。"
     },
     {
       "name": "Marker",
