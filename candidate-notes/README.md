@@ -53,6 +53,9 @@
 - [X: octopusaia の投稿](https://x.com/octopusaia/status/2131536653986787614)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ner0__chan の投稿](https://x.com/ner0__chan/status/2131578221137375512)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121313692868591893)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121306361560760489)
@@ -71,6 +74,8 @@
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: devtoolboxnews の投稿](https://x.com/devtoolboxnews/status/2131325556906201308)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: danielkempe の投稿](https://x.com/danielkempe/status/2120222100816371840)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: cassie_author の投稿](https://x.com/cassie_author/status/2120193268256235673)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121316163569291308)
@@ -88,6 +93,8 @@
 - [X: TrustOnionApp の投稿](https://x.com/TrustOnionApp/status/2120221712021111141)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: SeraAndroid の投稿](https://x.com/SeraAndroid/status/2131285939301531674)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/kevin_t_ngo/status/2131041299927339474>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121320945432359410)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/calcom/cal.diy>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -150,6 +157,8 @@
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2131349474320564290)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: HowToPrompt__ の投稿](https://x.com/HowToPrompt__/status/2131288777243165014)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Cherry836717548 の投稿](https://x.com/Cherry836717548/status/2131532570034872410)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2121314768145281140)
@@ -162,6 +171,15 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AgentSparko の投稿](https://x.com/AgentSparko/status/2131334133200691679)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: 0xclayo の投稿](https://x.com/0xclayo/status/2121219222617399615)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/FFmpeg/FFmpeg>。
+- [X: 0xclayo の投稿](https://x.com/0xclayo/status/2120854293003542658)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/PixarAnimationStudios/OpenUSD>。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/aubio/aubio>。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/elalish/manifold>。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/google-ai-edge/mediapipe>。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/vapoursynth/vapoursynth>。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: 0xclayo の投稿](https://x.com/0xclayo/status/2120617036317372495)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/OpenMontageInc/OpenMontage>。
