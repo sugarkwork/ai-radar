@@ -8,6 +8,8 @@
 
 ## 2026-12-13（日本時間）
 
+- [X: wildmindai の投稿](https://x.com/wildmindai/status/2121373897991847985)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Felldude/MiniMaxImage_hdr_diffusers_vae>。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121373341303046441)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121356285207797771)
@@ -16,6 +18,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: lxd87257936 の投稿](https://x.com/lxd87257936/status/2131695511816298567)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121378575530221681)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121364733744034042)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121363480850625010)
@@ -30,6 +34,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121358693875019798)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121378540553949244)
+  - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121362383897792680)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121362377941909700)
