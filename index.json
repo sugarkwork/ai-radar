@@ -1,5 +1,5 @@
 {
-  "count": 2937,
+  "count": 2939,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5445,6 +5445,37 @@
       "fetched_at": "2026-12-01T03:42:48.098874+00:00",
       "path": "entries/3d-motion/spaitial-ai-spaitial-capture-prototype.md",
       "summary": "ARKitで空間をスキャンし、姿勢情報と撮影時刻を持つJPEGキーフレーム、フレームごとのカメラ姿勢とキャリブレーションを含むEcho-3用capture bundleを作成します。保存したスキャンを契約形式に照らして検証し、共有シートまたはFilesアプリ経由でZIPとして書き出せます。Core構成はテキスト案内と壁"
+    },
+    {
+      "name": "Asset Forge",
+      "genre": "3d-motion",
+      "url": "https://github.com/jackdamnielzz/asset-forge",
+      "repo": "jackdamnielzz/asset-forge",
+      "license": "unknown",
+      "stars": 13,
+      "language": "JavaScript",
+      "created": "2026-10-23",
+      "updated": "2026-10-23",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 16,
+      "size_kb": 1519,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHubの取得情報で確認できず不明。README記載の機能・Godot 4.6でのテスト状況は作者の説明であり、独立した実測ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/dextune/status/2121294525066838389"
+      ],
+      "fetched_at": "2026-12-12T01:19:10.047797+00:00",
+      "path": "entries/3d-motion/jackdamnielzz-asset-forge.md",
+      "summary": "READMEによると、AIから呼び出せる107個のコマンドを備え、ゲーム向けの小物・キャラクター・レベル素材などを作成する。3Dモデルから4方向または8方向のピクセルアート用スプライトシートを生成でき、Godot 4向けに衝突形状やアニメーション、SpriteFrames、TileSetsを出力するほか、.glb、.p"
     },
     {
       "name": "ComfyUI-TP-Mldepthpro2",
@@ -16019,6 +16050,24 @@
       ],
       "fetched_at": "2026-11-17T02:14:48.876952+00:00",
       "path": "articles/2026-11-07-author-claude-anthropic-35-wiki-13-48.md"
+    },
+    {
+      "name": "Claudeを管理役、DeepSeekを実装役にした動画制作の報告",
+      "genre": "article",
+      "url": "https://x.com/Iampuranthapa/status/2120210216457543974",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "費用・トークン量・成果物の品質は投稿者の報告であり、独立検証されていない。費用はDeepSeek側が投稿者の設定した料金による推定値とされている。",
+      "type": "article",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/Iampuranthapa/status/2120210216457543974"
+      ],
+      "fetched_at": "2026-12-12T01:18:49.960045+00:00",
+      "path": "articles/2026-11-10-author-claude-deepseek.md"
     },
     {
       "name": "Cloud CISO Perspectives: Our security forecast for 2027",
