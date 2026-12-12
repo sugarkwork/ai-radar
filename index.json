@@ -1,5 +1,5 @@
 {
-  "count": 2985,
+  "count": 2987,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16250,6 +16250,24 @@
       ],
       "fetched_at": "2026-11-18T21:12:08.719567+00:00",
       "path": "articles/2026-04-22-author-claude-design.md"
+    },
+    {
+      "name": "Claude Fable 5.2でMS Paintに絵を描かせた事例",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xvghd1/fable_52_painting_in_ms_paint/",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性と再現性は未確認。投稿者によると、Claude Desktopのcomputer useでMS Paintを操作し、スクリプトでマウス移動を実行、各スクリプトの後にスクリーンショットを確認して次の描画を計画した。利用モデルの厳密な識別、設定、スクリプト、プロンプト全文は確認できず、約2.5時間・API料金約45ドルも投稿者の概算。",
+      "type": "article",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121373793599869213"
+      ],
+      "fetched_at": "2026-12-12T17:27:43.871308+00:00",
+      "path": "articles/2026-11-13-author-claude-fable-5.2-ms-paint.md"
     },
     {
       "name": "Claude For Dummies",
@@ -44091,6 +44109,27 @@
       "risk_notes": "性能・価格優位の数値（467x cheaper 等）はベンダー自身の掲載で、独立した比較検証は確認していない",
       "path": "links/link-service/scaledown-ai.md",
       "summary": "分類・抽出・要約・圧縮という単機能に絞った小型モデル（SLM）を API で提供するサービス。フロンティアモデルに頼らず、決まった処理を大量に安く流す用途を狙う。"
+    },
+    {
+      "name": "Trendshift",
+      "genre": "link-service",
+      "url": "https://trendshift.io/",
+      "pricing": "freemium",
+      "pricing_detail": "基本サイトの利用料金は確認できず。Signal APIはStarterプラン月額$9。APIキーが必要で、APIの生データ再配布・再販売は禁止。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿ではAPIが利用可能と述べているが、公式APIはSignalプラン（月額$9）の購読とAPIトークンを必要とする。APIデータの再配布・再販売は禁止と公式ページに記載。投稿の「どのプロジェクトもいち早く察知できる」という効果は投稿者の主張であり、網羅性や検知精度は独立確認していない。",
+      "type": "link",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121366998940537186"
+      ],
+      "fetched_at": "2026-12-12T17:26:15Z",
+      "path": "links/link-service/trendshift.io-trendshift.md",
+      "summary": "GitHubリポジトリのトレンドや活動の変化を探し、関連するSNS上の言及を確認するサービス。"
     },
     {
       "name": "Tripo AI",
