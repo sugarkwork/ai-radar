@@ -8,6 +8,8 @@
 
 ## 2026-12-12（日本時間）
 
+- [X: zhanglin0829 の投稿](https://x.com/zhanglin0829/status/2131636595405279554)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: yashiro_ld の投稿](https://x.com/yashiro_ld/status/2121244180353892360)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2121287579685544261)
@@ -55,6 +57,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121306361560760489)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2131221792656388281)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: kwinkich の投稿](https://x.com/kwinkich/status/2120213202973737348)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2121296924351607110)
@@ -77,6 +81,12 @@
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121264866401157577)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: anuragdotdev の投稿](https://x.com/anuragdotdev/status/2120219761913253977)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Yokohara_h の投稿](https://x.com/Yokohara_h/status/2131285536212234241)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: TrustOnionApp の投稿](https://x.com/TrustOnionApp/status/2120221712021111141)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121320945432359410)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/calcom/cal.diy>。
@@ -137,6 +147,9 @@
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121288732963709323)
   - 提案された種別と配布先を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/PrunaAI/P-Q-Image-2.1-Remove-Object-Comfy>。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2131349474320564290)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Cherry836717548 の投稿](https://x.com/Cherry836717548/status/2131532570034872410)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2121314768145281140)
@@ -149,6 +162,16 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AgentSparko の投稿](https://x.com/AgentSparko/status/2131334133200691679)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: 0xclayo の投稿](https://x.com/0xclayo/status/2120617036317372495)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/OpenMontageInc/OpenMontage>。
+- [X: 0xclayo の投稿](https://x.com/0xclayo/status/2120503029275263291)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: 0xclayo の投稿](https://x.com/0xclayo/status/2120503025907187714)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: 0xclayo の投稿](https://x.com/0xclayo/status/2119392561903145444)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/AcademySoftwareFoundation/OpenColorIO>。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Zulko/moviepy>。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: 0xMovez の投稿](https://x.com/0xMovez/status/2131492985753960513)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: 0xKense1 の投稿](https://x.com/0xKense1/status/2121251454740578381)
