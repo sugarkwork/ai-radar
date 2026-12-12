@@ -12,12 +12,30 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: naka_1717 の投稿](https://x.com/naka_1717/status/2121351944447132143)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: lxd87257936 の投稿](https://x.com/lxd87257936/status/2131695511816298567)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121364733744034042)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121363480850625010)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121363479789486344)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121363227330113603)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121363226168373359)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121358693875019798)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121362383897792680)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121362377941909700)
   - 公開に必須の根拠がそろっていません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121354397456458167)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121365740393570812)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/lvladikov/LTX-2.5-Stage1-Distill-2step-LoRA>。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121365531987186043)
+  - 公開に必須の根拠がそろっていません。
 ## 2026-12-12（日本時間）
 
 - [X: zhanglin0829 の投稿](https://x.com/zhanglin0829/status/2131636595405279554)
