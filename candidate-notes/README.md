@@ -95,6 +95,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: SeraAndroid の投稿](https://x.com/SeraAndroid/status/2131285939301531674)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/kevin_t_ngo/status/2131041299927339474>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121328494797787428)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/perplexity_ai/status/2121294533879267683>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121326552482730089)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121320945432359410)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/calcom/cal.diy>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
