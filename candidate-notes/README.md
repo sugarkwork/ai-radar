@@ -178,6 +178,7 @@
 - [X: 0xclayo の投稿](https://x.com/0xclayo/status/2121219222617399615)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/FFmpeg/FFmpeg>。
 - [X: 0xclayo の投稿](https://x.com/0xclayo/status/2120854293003542658)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/DLR-RM/BlenderProc>。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/PixarAnimationStudios/OpenUSD>。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/aubio/aubio>。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/elalish/manifold>。
