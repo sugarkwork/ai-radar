@@ -1,5 +1,5 @@
 {
-  "count": 2966,
+  "count": 2968,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -80828,6 +80828,37 @@
       "summary": "YouTube URL（または file:// / ローカルパス）を渡すと、縦型 mp4 を N 本出力。各クリップに 0-100 のバイラルスコア、冒頭フック文、選定理由の一文が付く"
     },
     {
+      "name": "Natron",
+      "genre": "video-gen",
+      "url": "https://github.com/NatronGitHub/Natron",
+      "repo": "NatronGitHub/Natron",
+      "license": "GPL-2.0",
+      "stars": 5829,
+      "language": "C++",
+      "created": "2018-01-10",
+      "updated": "2026-12-12",
+      "forks": 470,
+      "open_issues": 287,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 179010,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2121219222617399615"
+      ],
+      "fetched_at": "2026-12-12T09:49:46.631542+00:00",
+      "path": "entries/video-gen/natrongithub-natron.md",
+      "summary": "公式READMEは、NatronをAdobe After Effects、Foundry Nuke、Blackmagic Fusionに類する無料のオープンソース動画コンポジターと説明している。32-bit浮動小数点のリニアカラー処理、OpenColorIOによる色管理、OpenImageIOとFFmpeg経由の各種動"
+    },
+    {
       "repo": "mifi/editly",
       "name": "editly",
       "genre": "video-gen",
@@ -83108,6 +83139,37 @@
       "type": "repo",
       "path": "entries/video-gen/swotatmk-infinite-creation.md",
       "summary": "小説・脚本を入力すると、Agent がストーリー分解 → 人物設定 → シーン素材 → 絵コンテ（分镜）まで自動生成する。"
+    },
+    {
+      "name": "Duo",
+      "genre": "video-gen",
+      "url": "https://github.com/inclusionAI/Duo",
+      "repo": "inclusionAI/Duo",
+      "license": "Apache-2.0",
+      "stars": 276,
+      "language": "Python",
+      "created": "2026-11-06",
+      "updated": "2026-12-03",
+      "forks": 26,
+      "open_issues": 2,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 23804,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順・機能について独立した実機検証は未実施。README自身を手順の出典とする未検証のナレッジ記事。実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2121327991569420697"
+      ],
+      "fetched_at": "2026-12-12T09:54:14.682585+00:00",
+      "path": "entries/video-gen/inclusionai-duo.md",
+      "summary": "Duo v1は、音声・映像の会話を扱う研究者向けプレビュー版。READMEによると、オフラインパイプラインではユーザーの録画映像とASRテキストをIntentに入力し、その状態をRealizationに渡して応答メディアを生成する。READMEは、リアルタイムのオンライン配信には別途vLLM-OmniまたはSGLang"
     },
     {
       "repo": "chanon/comfyui-obvpm-timeline",
