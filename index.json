@@ -1,5 +1,5 @@
 {
-  "count": 2988,
+  "count": 2990,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17020,6 +17020,24 @@
       ],
       "fetched_at": "2026-11-10T13:09:00+09:00",
       "path": "articles/2026-10-12-shahir-embeddinggemma-2.md"
+    },
+    {
+      "name": "End-to-End 4-Bit Training",
+      "genre": "article",
+      "url": "https://thinkingmachines.ai/blog/end-to-end-4-bit-training/",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の説明と速度向上の数値は著者側の報告で、独立検証は未確認。再現に必要な実装の詳細も記事だけでは揃わず、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/NVIDIAAI/status/2121382664720863533"
+      ],
+      "fetched_at": "2026-12-12T19:23:19.007673+00:00",
+      "path": "articles/2026-11-13-author-end-to-end-4-bit-training.md"
     },
     {
       "name": "Evidence of red blood cells seen in dinosaur fossil from Brazil",
@@ -59148,6 +59166,37 @@
       "fetched_at": "2026-11-09T21:41:20Z",
       "path": "entries/other/nuxt-ui.md",
       "summary": "Reka UI・Tailwind CSS・Tailwind Variants の上に作られた、型付きでアクセシブルな Vue コンポーネント集。Nuxt ではモジュールとして、素の Vue アプリでは Vite プラグインとして動く（README 冒頭）。"
+    },
+    {
+      "name": "MangoDisk",
+      "genre": "other",
+      "url": "https://github.com/harry0703/MangoDisk",
+      "repo": "harry0703/MangoDisk",
+      "license": "GPL-3.0",
+      "stars": 6987,
+      "language": "Rust",
+      "created": "2026-08-01",
+      "updated": "2026-12-10",
+      "forks": 494,
+      "open_issues": 13,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 10823,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README本文が途中で切れているため、インストール手順、依存関係、実行条件、料金・利用条件の詳細は確認できない。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121382601575539131"
+      ],
+      "fetched_at": "2026-12-12T19:23:01.206517+00:00",
+      "path": "entries/other/harry0703-mangodisk.md",
+      "summary": "公式READMEによると、macOS・Windows・Linuxでストレージを解析・整理するオープンソースツール。システム／アプリ／ブラウザーのキャッシュ、ログ、一時ファイル、Xcodeや開発ツールのキャッシュ、Docker等の再生成可能なビルドキャッシュ、Node.js・Rust・Gradle・Swift・Pytho"
     },
     {
       "name": "flubber",
