@@ -18,6 +18,10 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: lxd87257936 の投稿](https://x.com/lxd87257936/status/2131695511816298567)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: kxpkx9 の投稿](https://x.com/kxpkx9/status/2121383753226559684)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121386376641818998)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121378575530221681)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121364733744034042)
@@ -30,10 +34,14 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121363226168373359)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121381343234027560)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121373793599869213)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121358693875019798)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: NVIDIAAI の投稿](https://x.com/NVIDIAAI/status/2121382667015090517)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/thinkingmachines/Inkling-2-Small>。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121378540553949244)
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121362383897792680)
