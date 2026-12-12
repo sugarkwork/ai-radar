@@ -1,5 +1,5 @@
 {
-  "count": 2942,
+  "count": 2944,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9042,6 +9042,37 @@
       "fetched_at": "2026-11-23T21:33:59Z",
       "path": "entries/agent-framework/livekit-agents.md",
       "summary": "音声エージェントの骨格を Agent（指示とツールを持つ振る舞い）、AgentSession（対話の管理）、entrypoint（セッション開始点）、AgentServer（ジョブ配分と起動）の4要素で組み立てられる。"
+    },
+    {
+      "name": "OpenBot",
+      "genre": "agent-framework",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "repo": "CopilotKit/OpenBot",
+      "license": "MIT",
+      "stars": 15282,
+      "language": "TypeScript",
+      "created": "2026-08-17",
+      "updated": "2026-12-12",
+      "forks": 1941,
+      "open_issues": 396,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 209933,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・対応環境・手順は記載内容として整理したもので、実用性や再現性は独立検証していない。投稿の「無料」「アプリやワークフローに合わせて調整」「AIモデルと連携を設定してタスクを自動化」という説明のうち、無料で使える範囲や具体的な設定・自動化手順は、提供されたREADME本文からは確認できない。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121313395387605260"
+      ],
+      "fetched_at": "2026-12-12T04:19:50.836327+00:00",
+      "path": "entries/agent-framework/copilotkit-openbot.md",
+      "summary": "CopilotKitのREADMEはOpenBotをセルフホスト可能なAIワークスペースと説明し、モデルの選択、組み込みBotやAG-UI経由の既存エージェント接続、MCPツールの利用を案内している。チーム向け機能として会社のサインイン、権限、承認、監査も記載されている。これらはREADMEに記載された機能説明であり、"
     },
     {
       "name": "AX",
@@ -25339,6 +25370,37 @@
       "first_seen": "2026-10-12",
       "path": "entries/coding-agent/cursor-plugins.md",
       "summary": "/poteto-mode に作業内容を渡すと、23のプレイブック（investigation、bug fix、perf、hillclimb、refactoring、feature、prototype、visual parity、eval、babysit、shipping、autonomous run、orchestra"
+    },
+    {
+      "name": "Plannotator",
+      "genre": "coding-agent",
+      "url": "https://github.com/backnotprop/plannotator",
+      "repo": "backnotprop/plannotator",
+      "license": "Apache-2.0",
+      "stars": 17214,
+      "language": "TypeScript",
+      "created": "2025-12-28",
+      "updated": "2026-12-12",
+      "forks": 1405,
+      "open_issues": 183,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 498846,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「11月10日から13日に四つのバージョンを公開」という更新頻度の主張は、添付READMEでは確認できない。READMEには対応エージェントの列挙やコマンド例があるが、実用性・再現性は独立確認されていない。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121312163948077514"
+      ],
+      "fetched_at": "2026-12-12T04:18:50.565669+00:00",
+      "path": "entries/coding-agent/backnotprop-plannotator.md",
+      "summary": "公式READMEによると、PlannotatorはAI coding agent向けのローカル・ブラウザー型レビュー画面。計画、仕様書、Markdown、メッセージ、HTMLなどに注釈を付け、フィードバックをagentへ送れる。ローカル変更やGitHub/GitLabのPRのdiffレビューにも対応し、Git、GitB"
     },
     {
       "name": "ai-memory",
