@@ -1,5 +1,5 @@
 {
-  "count": 2987,
+  "count": 2988,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -63518,6 +63518,37 @@
       "fetched_at": "2026-11-28T20:36:41.646379+00:00",
       "path": "entries/other/xytom-snippai.md",
       "summary": "画面上の範囲をキャプチャし、画像内の数式をLaTeX、文字をテキスト、表をMarkdownに変換する。画像の内容分析・説明、画像内の問題解決、コード片の説明、主要な色の検出、画像内テキストの翻訳にも対応するとREADMEで説明されている。機能の精度や出力品質は独立に確認していない。"
+    },
+    {
+      "name": "Ac-Wiki",
+      "genre": "other",
+      "url": "https://github.com/Ac-Wiki/Ac-Wiki",
+      "repo": "Ac-Wiki/Ac-Wiki",
+      "license": "MIT",
+      "stars": 1953,
+      "language": "HTML",
+      "created": "2024-10-19",
+      "updated": "2026-10-28",
+      "forks": 110,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 54685,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README节选未包含完整文档，具体内容准确性、网站功能及隐私声明未独立核实。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121378575530221681"
+      ],
+      "fetched_at": "2026-12-12T18:19:55.619792+00:00",
+      "path": "entries/other/ac-wiki-ac-wiki.md",
+      "summary": "README称平台面向大学生，覆盖校园生活、学术技能与学术资源。列出的主题包括学生优惠、奖助学金、勤工俭学、转专业、学术检索与写作、效率工具和网络安全。README还称站点基于MkDocs和Material主题构建，提供深色模式、全文搜索、即时导航和博客功能。"
     },
     {
       "name": "Universal Installer",
