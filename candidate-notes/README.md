@@ -22,6 +22,8 @@
 - [X: tothot_btc の投稿](https://x.com/tothot_btc/status/2131531589809320352)
   - GitHub APIで元のリポジトリを確認できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: thesupermannx の投稿](https://x.com/thesupermannx/status/2131419874903867401)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2121313143838085386)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2121262560775483695)
@@ -64,8 +66,12 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: kwinkich の投稿](https://x.com/kwinkich/status/2120213202973737348)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: inworld の投稿](https://x.com/inworld/status/2120227527792775457)
+  - 公開に必須の根拠がそろっていません。
 - [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2121296924351607110)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: dextune の投稿](https://x.com/dextune/status/2121332271282262058)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2121294525788197142)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2121286975013704045)
@@ -87,12 +93,17 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: anuragdotdev の投稿](https://x.com/anuragdotdev/status/2120219761913253977)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: acemusicAI の投稿](https://x.com/acemusicAI/status/2131437607804391816)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ACE-Music/ACE-Music-V1-Flash>。
 - [X: Yokohara_h の投稿](https://x.com/Yokohara_h/status/2131285536212234241)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: TrustOnionApp の投稿](https://x.com/TrustOnionApp/status/2120221712021111141)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: TencentAI_News の投稿](https://x.com/TencentAI_News/status/2121330894271365339)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: SeraAndroid の投稿](https://x.com/SeraAndroid/status/2131285939301531674)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/kevin_t_ngo/status/2131041299927339474>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121328494797787428)
@@ -163,6 +174,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: HowToPrompt__ の投稿](https://x.com/HowToPrompt__/status/2131288777243165014)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ClaudeCode_love の投稿](https://x.com/ClaudeCode_love/status/2131596907051200828)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Cherry836717548 の投稿](https://x.com/Cherry836717548/status/2131532570034872410)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2121314768145281140)
