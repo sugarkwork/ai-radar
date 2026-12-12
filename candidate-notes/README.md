@@ -10,6 +10,11 @@
 
 - [X: wildmindai の投稿](https://x.com/wildmindai/status/2121373897991847985)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Felldude/MiniMaxImage_hdr_diffusers_vae>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121407832247681192)
+  - 元画像を確認できず、画像内の内容は未検証です。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/tetumemo/status/2117904765430694102>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121407808008831293)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121395082402377782)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121395056007586139)
@@ -61,6 +66,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121363226168373359)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121403992760570028)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/base/status/2121349892148990066>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121381343234027560)
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121373793599869213)
@@ -83,6 +90,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121365531987186043)
   - 公開に必須の根拠がそろっていません。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121402501102813357)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121402499483754822)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121402490956714455)
