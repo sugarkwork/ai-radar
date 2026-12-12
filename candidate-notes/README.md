@@ -163,6 +163,7 @@
 - [X: AgentSparko の投稿](https://x.com/AgentSparko/status/2131334133200691679)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: 0xclayo の投稿](https://x.com/0xclayo/status/2120617036317372495)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/OpenMontageInc/OpenMontage>。
 - [X: 0xclayo の投稿](https://x.com/0xclayo/status/2120503029275263291)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
