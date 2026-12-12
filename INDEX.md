@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2997 件 — リポジトリ 2212, リンク集 156, 記事 558, モデル 55, プロンプト 16 / ⚑ 要確認 2577 件
+収録 2998 件 — リポジトリ 2213, リンク集 156, 記事 558, モデル 55, プロンプト 16 / ⚑ 要確認 2578 件
 
-## リポジトリ（2212）
+## リポジトリ（2213）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（664）
+### その他（665）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -509,6 +509,7 @@
 | [PyBreaker](entries/other/danielfm-pybreaker.md) ⚑ | 702 | 97 | 停滞 | 0 | 2026-09-25 | 2026-11-17 | 2026-12-12 | BSD-3-Clause |
 | [MapAdKiller](entries/other/ldxm666-mapadkiller.md) ⚑ | 683 | 25 | 毎日 | 31 | 2026-12-01 | 2026-12-04 | 2026-12-12 | GPL-3.0 |
 | [Enterprise System Design](entries/other/drhazemali-enterprise-system-design.md) ⚑ | 660 | 135 | 月次 | 0 | 2026-11-12 | 2026-11-16 | 2026-12-12 | unknown |
+| [VoxCity](entries/other/kunifujiwara-voxcity.md) ⚑ | 644 | 77 | 月次 | 3 | 2026-11-26 | 2026-12-12 | 2026-12-12 | MIT |
 | [Portal 2 Source](entries/other/3kh0-portal-2.md) ⚑ | 639 | 291 | 月次 | 2 | 2026-11-30 | 2026-12-06 | 2026-12-12 | unknown |
 | [失业了咋办？Andy 给你保姆级攻略](entries/other/aipmandy-how-to-survive-unemployment.md) ⚑ | 637 | 45 | 週次 | 6 | 2026-11-27 | 2026-12-06 | 2026-12-12 | MIT |
 | [CineFlow](entries/other/incldue-cineflow.md) ⚑ | 612 | 71 | 毎日 | 71 | 2026-12-05 | 2026-12-07 | 2026-12-12 | MIT |
@@ -5531,6 +5532,7 @@
 - [PyBreaker](entries/other/danielfm-pybreaker.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [MapAdKiller](entries/other/ldxm666-mapadkiller.md) — unverified / READMEの主な説明はバージョン2.3.8（2026-12-02）。地図の他バージョンでは適合を保証せず、内蔵版はAndroid 9.0以上かつ宿主要件以上、モジュール版はAndroid 8.0以上とAPI 102対応フレームワークが必要。既知の制限として、百度の一部推薦表示経路、高德のブランド起動画面スキップ、端末連携などに未解決・未検証事項が記載されている。READMEは広告除去等を説明しているが、提示資料のみでは対象投稿の個別主張や各機種での効果を独立確認できない。
 - [Enterprise System Design](entries/other/drhazemali-enterprise-system-design.md) — unverified / READMEにライセンス条件の記載がなく、ライセンスは確認できていません。 GitHub APIでライセンスを確認できていません。
+- [VoxCity](entries/other/kunifujiwara-voxcity.md) — unverified / READMEの機能・データソース説明はプロジェクトの記載に基づき、独立した実機検証ではない。READMEの提供内容はQuick StartのpipインストールとPython例の途中までで、依存関係・実行条件・ライセンス等に関するREADME本文の照合はこの入力範囲では未完了。
 - [Portal 2 Source](entries/other/3kh0-portal-2.md) — unverified / READMEの管理者は、アーカイブが完全に正規のものかは確定できず、ビルドも完全性も検証していないと説明している。ライセンス欄は不明で、READMEはコードとアセットの権利がValveおよび各作者に属すると記載している。 GitHub APIでライセンスを確認できていません。
 - [失业了咋办？Andy 给你保姆级攻略](entries/other/aipmandy-how-to-survive-unemployment.md) — unverified / 政策の正確性・最新性、各地域での個別適用、計算結果の実用性や再現性は独立確認していない。README記載の政策核验日は北京・上海が2026-10-08、広州が2026-10-30。資格・金額・手続きは実際の申請時の公式情報と個人状況で確認が必要。
 - [CineFlow](entries/other/incldue-cineflow.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。

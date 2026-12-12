@@ -1,5 +1,5 @@
 {
-  "count": 2997,
+  "count": 2998,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -67104,6 +67104,37 @@
       "last_release_at": "",
       "path": "entries/other/drhazemali-enterprise-system-design.md",
       "summary": "READMEでは、Azure上の分散システム設計コース兼技術リファレンスと説明されています。基礎から本番AIワークロードまでを扱い、信頼性、セキュリティ、運用、検索、モデル提供などの設計を学べます。"
+    },
+    {
+      "name": "VoxCity",
+      "genre": "other",
+      "url": "https://github.com/kunifujiwara/VoxCity",
+      "repo": "kunifujiwara/VoxCity",
+      "license": "MIT",
+      "stars": 644,
+      "language": "Python",
+      "created": "2024-08-24",
+      "updated": "2026-11-26",
+      "forks": 77,
+      "open_issues": 2,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 83,
+      "size_kb": 176276,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・データソース説明はプロジェクトの記載に基づき、独立した実機検証ではない。READMEの提供内容はQuick StartのpipインストールとPython例の途中までで、依存関係・実行条件・ライセンス等に関するREADME本文の照合はこの入力範囲では未完了。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/dextune/status/2121408019573674199"
+      ],
+      "fetched_at": "2026-12-12T23:21:02.618837+00:00",
+      "path": "entries/other/kunifujiwara-voxcity.md",
+      "summary": "公式READMEは、オープンな地理空間データから建物・樹木・土地被覆・地形を統合した3Dボクセル都市モデルを生成すると説明している。日射、天空・緑視率、ランドマーク可視性などの解析と、ENVI-met、PALM、OBJ等への出力を案内している。これらはREADME記載の機能説明であり、個別環境での動作確認を示すものでは"
     },
     {
       "name": "Portal 2 Source",
