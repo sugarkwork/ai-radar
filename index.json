@@ -1,5 +1,5 @@
 {
-  "count": 2947,
+  "count": 2955,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -353,6 +353,37 @@
       "fetched_at": "2026-11-29T00:36:28.669218+00:00",
       "path": "entries/3d-motion/img2threejs-img2threejs.md",
       "summary": "参照画像1枚から、プリミティブ、プロシージャルシェーダー、生成ジオメトリを使って対象物を再構成するTypeScript製のThree.js THREE.Group factoryを作る。READMEは、生成モデルにピボット、ソケット、コライダーを含む実行時階層を持たせ、アニメーションに使える構成にすると説明している。"
+    },
+    {
+      "name": "Popmotion",
+      "genre": "3d-motion",
+      "url": "https://github.com/Popmotion/popmotion",
+      "repo": "Popmotion/popmotion",
+      "license": "unknown",
+      "stars": 20170,
+      "language": "JavaScript",
+      "created": "2014-08-17",
+      "updated": "2024-03-12",
+      "forks": 664,
+      "open_issues": 50,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 50094,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEからは対応OSと必要な実行環境のバージョンを確認できない。ライセンスも提供データでは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2119392561903145444"
+      ],
+      "fetched_at": "2026-12-12T07:40:39.425760+00:00",
+      "path": "entries/3d-motion/popmotion-popmotion.md",
+      "summary": "数値や文字列をキーフレームまたはスプリングでアニメーションさせるJavaScriptライブラリ。READMEでは色や複雑な文字列も扱えると説明されている。"
     },
     {
       "repo": "Tencent-Hunyuan/Hunyuan3D-2",
@@ -1600,6 +1631,37 @@
       "summary": "READMEによると、Send to UnrealはBlenderからUnreal Engineへアセットを送るワンクリックの手段を提供します。UE to Rigifyはノードベースのリターゲットシステムで、Rigify向けのアニメーションのリターゲットや作成に使うと説明されています。"
     },
     {
+      "name": "Threlte",
+      "genre": "3d-motion",
+      "url": "https://github.com/threlte/threlte",
+      "repo": "threlte/threlte",
+      "license": "MIT",
+      "stars": 3378,
+      "language": "Svelte",
+      "created": "2022-01-15",
+      "updated": "2026-12-11",
+      "forks": 173,
+      "open_issues": 64,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 75,
+      "size_kb": 661825,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された公式ドキュメントの機能説明を掲載。X投稿にある「Opus 5.5向けスキル」としての利用、および無料であることはこのREADMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2119392561903145444"
+      ],
+      "fetched_at": "2026-12-12T07:43:14.853446+00:00",
+      "path": "entries/3d-motion/threlte-threlte.md",
+      "summary": "SvelteでWeb向け3Dアプリを作るためのライブラリ。Three.jsのオブジェクトを宣言的に扱うAPI、フック、プラグイン、イベント、3Dオブジェクトへのインタラクション機能を提供する。READMEでは、物理演算にRapier、アニメーションにTheatre.jsを利用できるほか、GLTFアセットを宣言的な再利用"
+    },
+    {
       "name": "ozz-animation",
       "genre": "3d-motion",
       "url": "https://github.com/guillaumeblanc/ozz-animation",
@@ -1685,6 +1747,37 @@
       "last_release_at": "2026-11-20",
       "path": "entries/3d-motion/toyxyz-toyxyz_rgbmocap.md",
       "summary": "動画からExMR・FlowHMR・GVHMR等で動作を取り、足接地補正・人体リターゲットを経てFBX/BVH/VMDやBlenderへ出すWindowsアプリ。"
+    },
+    {
+      "name": "Mitsuba Renderer 3",
+      "genre": "3d-motion",
+      "url": "https://github.com/mitsuba-renderer/mitsuba3",
+      "repo": "mitsuba-renderer/mitsuba3",
+      "license": "unknown",
+      "stars": 3026,
+      "language": "C++",
+      "created": "2021-04-28",
+      "updated": "2026-12-08",
+      "forks": 386,
+      "open_issues": 154,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 87,
+      "size_kb": 30349,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得済みの測定データでunknown。READMEだけではライセンスを確認できない。投稿にあるOpus 5.5向けスキルとしての提供形態も確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2119392561903145444"
+      ],
+      "fetched_at": "2026-12-12T07:44:01.990390+00:00",
+      "path": "entries/3d-motion/mitsuba-renderer-mitsuba3.md",
+      "summary": "Mitsuba 3は、前方・逆方向の光輸送シミュレーションを行う研究向けレンダリングシステム。材質や光源、レンダリングアルゴリズムなどの機能をプラグインで提供する。READMEによると、RGB・スペクトル・偏光のレンダリングや、入力パラメーターに対する微分計算に対応する。"
     },
     {
       "name": "Oil Motion",
@@ -2206,6 +2299,37 @@
       "last_release_at": "2026-07-09",
       "path": "entries/3d-motion/pixiv-three-vrm.md",
       "summary": "Three.jsのGLTFLoaderへVRMLoaderPluginを登録しVRMを読み込むpixivのライブラリ。"
+    },
+    {
+      "name": "glslCanvas",
+      "genre": "3d-motion",
+      "url": "https://github.com/patriciogonzalezvivo/glslCanvas",
+      "repo": "patriciogonzalezvivo/glslCanvas",
+      "license": "MIT",
+      "stars": 2297,
+      "language": "JavaScript",
+      "created": "2015-07-13",
+      "updated": "2023-07-19",
+      "forks": 206,
+      "open_issues": 44,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2494,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2119392561903145444"
+      ],
+      "fetched_at": "2026-12-12T07:43:34.804460+00:00",
+      "path": "entries/3d-motion/patriciogonzalezvivo-glslcanvas.md",
+      "summary": "公式READMEによると、GLSLフラグメントシェーダーと頂点シェーダーをHTML canvasに読み込み、WebGLコンテキストでコンパイルしてアニメーション表示できます。シェーダーはHTML属性で指定する方法とJavaScript APIから読み込む方法があります。"
     },
     {
       "name": "DSH × Blender",
@@ -40347,6 +40471,35 @@
       "summary": "READMEでは、The Economist、The New Yorker、The Atlantic、Wiredの雑誌号を分類して掲載しています。The EconomistとThe New Yorkerについては最新号へのリンクが示されています。"
     },
     {
+      "name": "Fabric.js",
+      "genre": "link-asset",
+      "url": "https://github.com/fabricjs/fabric.js",
+      "repo": "fabricjs/fabric.js",
+      "license": "MIT",
+      "stars": 31583,
+      "language": "TypeScript",
+      "created": "2010-06-09",
+      "updated": "2026-12-11",
+      "forks": 3655,
+      "open_issues": 314,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 262329,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xclayo/status/2119392561903145444"
+      ],
+      "fetched_at": "2026-12-12T07:41:58.753538+00:00",
+      "path": "entries/link-asset/fabricjs-fabric.js.md",
+      "summary": "公式READMEでは、HTML5 canvas向けのJavaScriptライブラリと説明されている。拡大縮小、移動、回転、傾斜、グループ化などの操作、図形、コントロール、アニメーション、画像フィルター、グラデーション、パターン、ブラシを備え、JPG、PNG、JSON、SVGの入出力に対応すると記載されている。"
+    },
+    {
       "name": "TVAPP：Android TVアプリ・TVBoxソース集",
       "genre": "link-asset",
       "url": "https://github.com/youhunwl/TVAPP",
@@ -64976,6 +65129,37 @@
       "summary": "ピクセルアート向けに、拡大画像からのピクセルサイズ検出、縮小、グリッド整列、色数削減、ノイズやジャギーの除去、アルファ処理を行う。PNG/JPGなどのラスター画像をSVGへ変換する機能もある。ブラウザツールでは設定調整、処理前後の比較、パレット編集、PNG/SVGのダウンロードやコピーができる。"
     },
     {
+      "name": "three-bvh-csg",
+      "genre": "other",
+      "url": "https://github.com/gkjohnson/three-bvh-csg",
+      "repo": "gkjohnson/three-bvh-csg",
+      "license": "MIT",
+      "stars": 971,
+      "language": "JavaScript",
+      "created": "2022-05-18",
+      "updated": "2026-11-24",
+      "forks": 91,
+      "open_issues": 50,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 1327,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは本ライブラリをexperimental, in progressとし、数値精度や例外ケースにより出力形状が完全なtwo-manifoldにならない場合があると記載しています。入力Brushの形状にはtwo-manifold（水密で三角形の貫通がないこと）が必要です。性能・品質の独立検証は未確認です。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2119392561903145444"
+      ],
+      "fetched_at": "2026-12-12T07:43:56.359520+00:00",
+      "path": "entries/other/gkjohnson-three-bvh-csg.md",
+      "summary": "three.js上でConstructive Solid Geometry（CSG）演算を行うライブラリです。加算、減算、逆減算、差分、交差、および非ソリッドのHOLLOW演算を提供します。READMEは複雑なケースで他のBSPベースthree.js CSGライブラリより100倍以上高速と主張していますが、独立した性能"
+    },
+    {
       "name": "MAVSDK",
       "genre": "other",
       "url": "https://github.com/mavlink/MAVSDK",
@@ -76318,6 +76502,37 @@
       "summary": "音声生成・処理の研究用 PyTorch ライブラリ。EnCodec（ニューラル音声圧縮／トークナイザ）と MusicGen（テキスト／メロディ条件付き音楽生成 LM）を同梱する。"
     },
     {
+      "name": "sherpa-onnx",
+      "genre": "tts-audio",
+      "url": "https://github.com/k2-fsa/sherpa-onnx",
+      "repo": "k2-fsa/sherpa-onnx",
+      "license": "Apache-2.0",
+      "language": "C++",
+      "created": "2022-09-01",
+      "updated": "2026-12-12",
+      "forks": 2003,
+      "open_issues": 686,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 21095,
+      "archived": false,
+      "stars": 16584,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2119392561903145444"
+      ],
+      "fetched_at": "2026-12-12T07:45:34.063618+00:00",
+      "path": "entries/tts-audio/k2-fsa-sherpa-onnx.md",
+      "summary": "公式READMEによると、ローカルで音声認識（ストリーミング・非ストリーミング）、音声合成、話者ダイアライゼーション・識別・検証、音声言語識別、音声タグ付け、VAD、音声強調、キーワードスポッティング、音源分離、強制アラインメントを実行できる。READMEにはLinux、macOS、Windows、Android、iO"
+    },
+    {
       "repo": "k2-fsa/OmniVoice",
       "name": "OmniVoice",
       "genre": "tts-audio",
@@ -79965,6 +80180,37 @@
       "fetched_at": "2026-12-06T20:40:08.894517+00:00",
       "path": "entries/video-gen/arcreel-arcreel.md",
       "summary": "公式READMEによると、ArcReelは小説・完成脚本・商品素材を短編動画にする自ホスト型AI動画制作ワークスペースです。旁白・解説、ストーリー演出、広告・短編に対応し、生成素材を確認・編集・再生成して、動画または剪映用ドラフトとして出力できます。"
+    },
+    {
+      "name": "MuseTalk",
+      "genre": "video-gen",
+      "url": "https://github.com/TMElyralab/MuseTalk",
+      "repo": "TMElyralab/MuseTalk",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2024-03-26",
+      "updated": "2026-11-30",
+      "forks": 1059,
+      "open_issues": 182,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 26272,
+      "archived": false,
+      "stars": 7204,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/0xclayo/status/2119392561903145444"
+      ],
+      "fetched_at": "2026-12-12T07:45:15.831316+00:00",
+      "path": "entries/video-gen/tmelyralab-musetalk.md",
+      "summary": "公式READMEはMuseTalkを音声駆動のリップシンクモデルと説明している。入力音声に合わせて顔領域（256×256）を編集し、中国語・英語・日本語などの音声に対応すると記載。Tesla V100で30fps超のリアルタイム推論をサポートするとREADMEは述べている。これらはREADME上の説明であり、ここでは独"
     },
     {
       "name": "Jellyfish",
