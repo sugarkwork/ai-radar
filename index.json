@@ -1,5 +1,5 @@
 {
-  "count": 2977,
+  "count": 2979,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37585,6 +37585,37 @@
       "summary": "チャート、インジケーター、アラート、定量リサーチとバックテスト、ポートフォリオ配分、マーケットデータ管理、AIエージェントをまとめて扱う金融端末。エージェントはデータ取得、チャート作成、インジケーター作成、バックテストを行い、設定した権限に応じて実行前に確認する。外部AIツールとのMCP接続にも対応するとREADMEは"
     },
     {
+      "name": "Awesome Grok Bot Trading",
+      "genre": "finance-quant",
+      "url": "https://github.com/51bodila/awesome-grokbot-trading",
+      "repo": "51bodila/awesome-grokbot-trading",
+      "license": "unknown",
+      "stars": 45,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-11",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 520,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはデスクをペーパートレード専用とし、組み込みシミュレーターまたはAlpacaのpaper accountに接続すると説明している。実口座での取引は確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/CryptoXY_BNB/status/2131695422175383953"
+      ],
+      "fetched_at": "2026-12-12T14:18:49.020661+00:00",
+      "path": "entries/finance-quant/51bodila-awesome-grokbot-trading.md",
+      "summary": "公式READMEは、量的取引の学習コースとツールキットとして、学習マップ、44の戦略解説、13の実行可能なPythonバックテスト、Grok Bot向けのプロンプトや調査ワークフロー、7エージェントのペーパートレードデスクを挙げている。これらはREADMEに記載された機能・内容であり、独立した性能評価ではない。"
+    },
+    {
       "repo": "justinhe16/trade-jev",
       "name": "trade-jev",
       "genre": "finance-quant",
@@ -49795,6 +49826,37 @@
       "fetched_at": "2026-12-04T21:24:43.257954+00:00",
       "path": "entries/model-serving/extv-strata-5090-4070.md",
       "summary": "Strata v0.2.1に8つのパッチと専用設定を適用し、Qwen3.8-Flash-Nextをローカルで配信する構成です。READMEではOpenAI互換のchat completionsとAnthropic互換のmessages、画像入力、ツール呼び出しを説明しています。性能・品質の数値は作者による2026-11"
+    },
+    {
+      "name": "inferencekit",
+      "genre": "model-serving",
+      "url": "https://github.com/KittenML/inferencekit",
+      "repo": "KittenML/inferencekit",
+      "license": "Apache-2.0",
+      "stars": 38,
+      "language": "Python",
+      "created": "2026-11-04",
+      "updated": "2026-12-07",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 45,
+      "size_kb": 3077,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのShowcaseにある性能値は作者側のテスト構成に関する報告であり、独立した再現確認ではない。各値は記載されたハードウェア、ベースライン、品質条件に依存する。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121348389568651401"
+      ],
+      "fetched_at": "2026-12-12T14:19:35.519100+00:00",
+      "path": "entries/model-serving/kittenml-inferencekit.md",
+      "summary": "公式READMEによると、Claude Code、Codex、OpenCode向けプラグインで、再利用可能なCLIおよびMCPツールを備える。モデル、ハードウェア、目標を入力として、ワークロードに適合する推論エンジンを探し、ベンチマークと調整を行う。対象はテキスト、画像、音声、動画モデル。モデルの対応範囲はランタイムと"
     },
     {
       "name": "Volta sPLIt: DeepSeek-V4.1-Flash-1017 on eight V100-SXM2 32 GB cards",

@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2977 件 — リポジトリ 2199, リンク集 155, 記事 552, モデル 55, プロンプト 16 / ⚑ 要確認 2558 件
+収録 2979 件 — リポジトリ 2201, リンク集 155, 記事 552, モデル 55, プロンプト 16 / ⚑ 要確認 2560 件
 
-## リポジトリ（2199）
+## リポジトリ（2201）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1637,7 +1637,7 @@
 | [Lida-V/LidaAngelToon](entries/3d-motion/lida-v-lidaangeltoon.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-12 | NOASSERTION |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-12 | Apache-2.0 |
 
-### モデル推論・配信（116）
+### モデル推論・配信（117）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1723,6 +1723,7 @@
 | [Qwen4-35B-A3B 在 Mac 上的推理配方与实测](entries/model-serving/anionex-qwen4-mac-recipes.md) ⚑ | 46 | 6 | 毎日 | 38 | 2026-12-07 | 2026-12-09 | 2026-12-12 | Apache-2.0 |
 | [SonicBoom](entries/model-serving/hardenedlinux-sonicboom.md) ⚑ | 41 | 3 | 毎日 | 100+ | 2026-12-05 | 2026-12-06 | 2026-12-12 | GPL-3.0 |
 | [strata-5090-4070](entries/model-serving/extv-strata-5090-4070.md) ⚑ | 39 | 5 | 週次 | 5 | 2026-11-11 | 2026-12-04 | 2026-12-12 | unknown |
+| [inferencekit](entries/model-serving/kittenml-inferencekit.md) ⚑ | 38 | 2 | 毎日 | 30 | 2026-12-07 | 2026-12-12 | 2026-12-12 | Apache-2.0 |
 | [Volta sPLIt: DeepSeek-V4.1-Flash-1017 on eight V100-SXM2 32 GB cards](entries/model-serving/proprietarylegal-volta-split-deepseek-v4.1-flash-1017-8xv100-sxm2-pp2xtp4.md) ⚑ | 37 | 4 | 週次 | 14 | 2026-11-19 | 2026-11-23 | 2026-12-12 | Apache-2.0 |
 | [GLM-5.3-Flash 2×RTX PRO 6000 配備レシピ（TensorFold）](entries/model-serving/miaai-lab-glm-5.3-flash-2x-rtx-pro-6000.md) ⚑ | 34 | 4 | 毎日 | 38 | 2026-11-21 | 2026-11-23 | 2026-12-12 | Apache-2.0 |
 | [Qwen4Local](entries/model-serving/cnzhihao-qwen4local.md) ⚑ | 34 | 2 | 月次 | 2 | 2026-12-05 | 2026-12-09 | 2026-12-12 | MIT |
@@ -1851,7 +1852,7 @@
 | [YC GraphQL MCP](entries/mcp-server/arthurcolle-yc-graphql-mcp.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-12-01 | 2026-12-04 | 2026-12-12 | unknown |
 | [gmail-browser-mcp](entries/mcp-server/sparsh101sparsh-gmail-browser-mcp.md) ⚑ | 0 | 0 | 毎日 | 88 | 2026-11-13 | 2026-11-23 | 2026-12-12 | unknown |
 
-### 金融・クオンツ（75）
+### 金融・クオンツ（76）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1926,6 +1927,7 @@
 | [Crypto Trading Desk](entries/finance-quant/hugoguerrap-crypto-claude-desk.md) ⚑ | 123 | 32 | 停滞 | 0 | 2026-08-23 | 2026-11-22 | 2026-12-12 | MIT |
 | [kline-structure-chart](entries/finance-quant/xiongcp-stock-skill.md) ⚑ | 122 | 2 | 毎日 | 67 | 2026-11-18 | 2026-11-23 | 2026-12-12 | Apache-2.0 |
 | [TalyxTerminal](entries/finance-quant/talyxterminal-talyxterminal.md) ⚑ | 48 | 6 | 週次 | 4 | 2026-11-25 | 2026-11-28 | 2026-12-12 | Apache-2.0 |
+| [Awesome Grok Bot Trading](entries/finance-quant/51bodila-awesome-grokbot-trading.md) ⚑ | 45 | 10 | 月次 | 2 | 2026-12-11 | 2026-12-12 | 2026-12-12 | unknown |
 | [trade-jev](entries/finance-quant/justinhe16-trade-jev.md) ⚑ | 14 | 3 | 毎日 | 21 | 2026-11-18 | 2026-11-23 | 2026-12-12 | MIT |
 | [Jev Paper Trader](entries/finance-quant/mojoai-king-jev-paper-trader.md) ⚑ | 3 | 1 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-12 | unknown |
 | [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-11-23 | 2026-11-23 | 2026-12-12 | MIT |
@@ -4652,6 +4654,7 @@
 - [Crypto Trading Desk](entries/finance-quant/hugoguerrap-crypto-claude-desk.md) — low-quality, unverified / README内でツール数の説明が83と95で一致せず、ソース導入手順のclone先も対象リポジトリURLと異なります。 README冒頭は「83 real-time tools」と記載する一方、機能一覧は9サーバー合計95 MCP toolsとしています。また、対象URLのリポジトリ名はcrypto-claude-deskですが、READMEのソース導入手順はcrypto-trading-deskをcloneするよう記載しています。どちらが正しいかはREADMEだけでは確認できません。
 - [kline-structure-chart](entries/finance-quant/xiongcp-stock-skill.md) — unverified / 一次資料で未確認: 依存関係。
 - [TalyxTerminal](entries/finance-quant/talyxterminal-talyxterminal.md) — unverified / 米国株バックテストの無料データでは上場廃止銘柄が漏れ、米国・香港株の過去期間にも現在の業種分類を使う。空売り可能株の履歴がないため、空売り対象を借りられる前提で計算する。市場データ元ごとの利用規約を確認すること。
+- [Awesome Grok Bot Trading](entries/finance-quant/51bodila-awesome-grokbot-trading.md) — unverified / READMEはデスクをペーパートレード専用とし、組み込みシミュレーターまたはAlpacaのpaper accountに接続すると説明している。実口座での取引は確認していない。 GitHub APIでライセンスを確認できていません。
 - [trade-jev](entries/finance-quant/justinhe16-trade-jev.md) — unverified / コードの実行と損益の独立再計算は未実施。別期間での成績、実約定での損益、現行のAPI・市場データ料金、最新リリースは未確認。
 - [Jev Paper Trader](entries/finance-quant/mojoai-king-jev-paper-trader.md) — unverified / GitHub上の表示版READMEを確認。現在の成績、動作の再現性、外部サービスの現行料金、最新リリースは未確認。コードの再配布・改変を許諾するライセンスは確認できていない。 GitHub APIでライセンスを確認できていません。
 - [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) — unverified / 公開READMEとリリース記述を確認した。CLIの動作、収益性、判断精度、配信から模擬約定までの遅延、外部サービスの現行料金と利用条件は未検証。
@@ -4996,6 +4999,7 @@
 - [Qwen4-35B-A3B 在 Mac 上的推理配方与实测](entries/model-serving/anionex-qwen4-mac-recipes.md) — unverified / README記載の性能値や機能はリポジトリ作者の報告で、独立した実機検証は未確認。利用者の環境での実用性・再現性も未確認。
 - [SonicBoom](entries/model-serving/hardenedlinux-sonicboom.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [strata-5090-4070](entries/model-serving/extv-strata-5090-4070.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [inferencekit](entries/model-serving/kittenml-inferencekit.md) — unverified / READMEのShowcaseにある性能値は作者側のテスト構成に関する報告であり、独立した再現確認ではない。各値は記載されたハードウェア、ベースライン、品質条件に依存する。
 - [Volta sPLIt: DeepSeek-V4.1-Flash-1017 on eight V100-SXM2 32 GB cards](entries/model-serving/proprietarylegal-volta-split-deepseek-v4.1-flash-1017-8xv100-sxm2-pp2xtp4.md) — unverified / READMEの速度・遅延・品質に関する結果は作者が記載した測定値で、独立検証は確認できていません。公開ツリーは1スロット構成と説明されており、3チャットスロットの実装は公開ツリーに含まれないとREADMEにあります。
 - [GLM-5.3-Flash 2×RTX PRO 6000 配備レシピ（TensorFold）](entries/model-serving/miaai-lab-glm-5.3-flash-2x-rtx-pro-6000.md) — unverified / 2×96GBのRTX PRO 6000（Blackwell sm_120）が必須。チェックポイント約164GiB、Dockerイメージ約40GiB。TensorFold（ashhart/TensorFold、Zig/CUDA）をDockerでビルドし、GLM-5.3-FlashのEXL3 4bpw量子化を配備する。既定のdrafterはCC BY-NC-ND 4.0（非商用）で、商用はDRAFTER=mtp/noneに切り替える。投稿のKV 973K→1.05M、再起動後約1秒で会話復元、thinking off時の出力短縮、誤ネット設定の自動修正はREADMEと方向性が一致するが数値は自己申告で未検証。当方でビルド・実行は未実施。
 - [Qwen4Local](entries/model-serving/cnzhihao-qwen4local.md) — unverified / 元投稿の抜粋は複数の別セットアップの性能値を紹介しており、このリポジトリでの性能を裏付けない。README記載の機能・手順は作者の説明で、独立実測ではない。
