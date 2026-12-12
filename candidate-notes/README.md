@@ -10,6 +10,16 @@
 
 - [X: wildmindai の投稿](https://x.com/wildmindai/status/2121373897991847985)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Felldude/MiniMaxImage_hdr_diffusers_vae>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121392699337293896)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/tetumemo/status/2118866547133632560>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121392687190565252)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121388960052298057)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121388900140937546)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Substack/status/2120933917779972296>。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121373341303046441)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121356285207797771)
