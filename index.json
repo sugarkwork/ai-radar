@@ -1,5 +1,5 @@
 {
-  "count": 2971,
+  "count": 2973,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14535,6 +14535,37 @@
       "fetched_at": "2026-11-28T15:37:09.279221+00:00",
       "path": "entries/article/bytebytegohq-system-design-101.md",
       "summary": "システム設計の複雑な概念を図と簡単な言葉で説明する資料集です。READMEの目次には、API/Web開発、実世界のシステム事例などが掲載されています。"
+    },
+    {
+      "name": "dg-ai-notes — Pi-Agent源码解读与二次开发实战",
+      "genre": "article",
+      "url": "https://github.com/buchidonggua/dg-ai-notes",
+      "repo": "buchidonggua/dg-ai-notes",
+      "license": "MIT",
+      "stars": 3850,
+      "language": "MDX",
+      "created": "2026-07-05",
+      "updated": "2026-08-23",
+      "forks": 319,
+      "open_issues": 22,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2008,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "教程の実用性、記載手順の再現性、投稿者が述べる他製品とのアーキテクチャ対応関係は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121336548054716505"
+      ],
+      "fetched_at": "2026-12-12T12:21:47.884170+00:00",
+      "path": "entries/article/buchidonggua-dg-ai-notes.md",
+      "summary": "リポジトリのREADMEによると、Pi-Agent SDKを題材に、三層アーキテクチャ、Agent Loop、ツールシステム、コンテキスト、セッション管理などを10章で解説。TypeScript版とPython版を掲載し、Agent Loop実験用ノートブックも案内している。別に、DataAgentを題材とした7章の実"
     },
     {
       "name": "Agent 记忆系统图解学习指南",
@@ -37602,6 +37633,27 @@
       "last_release_at": "2026-10-22",
       "path": "entries/finance-quant/valuecodes-jev-on-air.md",
       "summary": "YouTube配信を文字起こしし、Alpacaから取得した価格データと合わせてJevに渡す。著者のREADMEによれば、判断と模擬約定は標準出力とJSONL台帳に記録される。"
+    },
+    {
+      "name": "Supertake",
+      "genre": "finance-quant",
+      "url": "https://supertake.com/",
+      "pricing": "free",
+      "pricing_detail": "公式FAQでは現在無料で、投資アイデア・ポートフォリオ機能に購読料、手数料、その他の報酬を課していないと説明。将来変更時は規約を更新するとしている。",
+      "signup_required": "waitlistまたは招待制。公式FAQは、資金のある証券口座を接続して待機列をスキップする方法も案内。利用には登録が必要な機能がある。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実際の利用・再現性・運用実績は独立確認していない。公式FAQによれば利用可能な機能は接続先、口座、商品、地域により異なる。Practice Modeの成績は仮想で、実際の執行、手数料、税、流動性等を反映しない場合がある。投資には元本損失のリスクがあり、AI出力は誤る可能性がある。",
+      "type": "link",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/Adrian_XBT/status/2131701249196368233"
+      ],
+      "fetched_at": "2026-12-12T12:20:10Z",
+      "path": "links/finance-quant/supertake.com-supertake.md",
+      "summary": "自然言語で表した市場についての考え（take）を、AIエージェントが投資戦略に変換し、利用者がアイデア単位で投資・共有できるようにするサービス。招待制ベータとして案内されている。"
     },
     {
       "repo": "truongxxxx/jev-polymarket-test",
