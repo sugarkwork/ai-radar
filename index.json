@@ -1,5 +1,5 @@
 {
-  "count": 2939,
+  "count": 2941,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -40472,6 +40472,37 @@
       "summary": "泛拉丁文字と泛中日韩文字に対応する、黑体風のピクセルフォントです。10px・12pxの等幅／比例モードがあり、言語別字形としてlatin、zh-Hans、zh-Hant、zh-HK、zh-TW、ja、koを用意しています。READMEは比例モードについて、字形に応じた文字幅、より自然な字間と行高、字偶距調整に対応すると"
     },
     {
+      "name": "awesome-free-ai-apis",
+      "genre": "link-asset",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "repo": "RitOnchain/awesome-free-ai-apis",
+      "license": "unknown",
+      "stars": 2013,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "forks": 258,
+      "open_issues": 8,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 554,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは89プロバイダー、458モデルルート、無料枠の区分・上限や登録条件を記載しているが、これらは作者の集計・確認に基づく説明。各プロバイダーの公式料金/API資料との照合や、API呼び出しによる再確認は未実施。無料枠・モデル提供状況は変更される可能性がある。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/RitOnchain/status/2131081938748477836"
+      ],
+      "fetched_at": "2026-12-12T02:24:30.572104+00:00",
+      "path": "entries/link-asset/ritonchain-awesome-free-ai-apis.md",
+      "summary": "無料利用可能とされるAI APIプロバイダーとモデルの一覧を参照し、各プロバイダーの無料条件・制限・登録条件、APIのベースURLやモデルID、curl/Pythonの例を確認できる。READMEはClaude Code、Cursor、Codexなどの設定案内、複数プロバイダー間のフェイルオーバー資料も案内している。こ"
+    },
+    {
       "name": "PokéAPI Sprites",
       "genre": "link-asset",
       "url": "https://github.com/PokeAPI/sprites",
@@ -61314,6 +61345,37 @@
       "fetched_at": "2026-12-03T08:18:12.705838+00:00",
       "path": "entries/other/88lin-workbuddy-auto-signin.md",
       "summary": "READMEによると、WorkBuddy のサインイン報酬と、活動資格のある Qoder アカウントのデイリー Credits を取得する、別々の Python スクリプトを提供する。WorkBuddy では成長センターのタスクや報酬処理も説明されている。定期実行は WorkBuddy の自動化機能を使う方法と、Win"
+    },
+    {
+      "name": "GodSVG",
+      "genre": "other",
+      "url": "https://github.com/MewPurPur/GodSVG",
+      "repo": "MewPurPur/GodSVG",
+      "license": "MIT",
+      "stars": 2823,
+      "language": "GDScript",
+      "created": "2023-06-17",
+      "updated": "2026-12-08",
+      "forks": 130,
+      "open_issues": 61,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 33,
+      "size_kb": 16500,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/dextune/status/2121302078043963821"
+      ],
+      "fetched_at": "2026-12-12T02:27:49.222018+00:00",
+      "path": "entries/other/mewpurpur-godsvg.md",
+      "summary": "GodSVGはSVG要素をインターフェース上で編集し、操作内容をSVGコードへリアルタイムに反映する構造化エディター。コードを直接編集でき、READMEは生成コードにメタデータを加えず、人が読みやすい形式にすると説明している。最適化オプションも備える。README記載の手順では「+ Add new element」また"
     },
     {
       "name": "mubeng",
