@@ -36,6 +36,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: dextune の投稿](https://x.com/dextune/status/2121392920226119778)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: daaihq の投稿](https://x.com/daaihq/status/2121399932569714920)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121399927402328140)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121394177837527169)
@@ -81,6 +83,14 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121365531987186043)
   - 公開に必須の根拠がそろっていません。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121402499483754822)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121402490956714455)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121402489127981134)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121402487425192052)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 ## 2026-12-12（日本時間）
 
 - [X: zhanglin0829 の投稿](https://x.com/zhanglin0829/status/2131636595405279554)
