@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 2941 件 — リポジトリ 2167, リンク集 154, 記事 549, モデル 55, プロンプト 16 / ⚑ 要確認 2527 件
+収録 2942 件 — リポジトリ 2168, リンク集 154, 記事 549, モデル 55, プロンプト 16 / ⚑ 要確認 2528 件
 
-## リポジトリ（2167）
+## リポジトリ（2168）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -2185,7 +2185,7 @@
 | [ComfyUI Quantization Bench community kit](entries/eval/lsdjesus-comfyui-quant-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-10 | 2026-12-06 | 2026-12-12 | unknown |
 | [llm-psicotest](entries/eval/msalsas-llm-psicotest.md) ⚑ | 0 | 0 | 毎日 | 31 | 2026-11-10 | 2026-11-26 | 2026-12-12 | MIT |
 
-### リンク（素材・アイコン・3D）（23）
+### リンク（素材・アイコン・3D）（24）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2193,6 +2193,7 @@
 | [Awesome-Selfhosted](entries/link-asset/awesome-selfhosted-awesome-selfhosted.md) ⚑ | 339,838 | 15,919 | 週次 | 15 | 2026-11-22 | 2026-11-23 | 2026-12-12 | unknown |
 | [Awesome Public Datasets](entries/link-asset/awesomedata-awesome-public-datasets.md) ⚑ | 80,329 | 11,949 | 毎日 | 100+ | 2026-11-23 | 2026-11-24 | 2026-12-12 | MIT |
 | [经济学人、纽约客等英语外刊杂志下载](entries/link-asset/hehonghui-awesome-english-ebooks.md) ⚑ | 40,043 | 3,335 | 週次 | 8 | 2026-11-27 | 2026-11-30 | 2026-12-12 | unknown |
+| [TVAPP：Android TVアプリ・TVBoxソース集](entries/link-asset/youhunwl-tvapp.md) ⚑ | 30,877 | 3,997 | 毎日 | 53 | 2026-12-10 | 2026-12-12 | 2026-12-12 | Apache-2.0 |
 | [Free TV (Free-TV/IPTV)](entries/link-asset/free-tv-iptv.md) ⚑ | 22,536 | 3,247 | 毎日 | 70 | 2026-12-07 | 2026-12-08 | 2026-12-12 | unknown |
 | [IBM Plex](entries/link-asset/ibm-plex.md) ⚑ | 11,836 | 626 | 月次 | 3 | 2026-12-03 | 2026-12-10 | 2026-12-12 | OFL-1.1 |
 | [IPTV 直播源分享与自动扫描项目](entries/link-asset/vbskycn-iptv.md) ⚑ | 10,765 | 1,533 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-12 | GPL-3.0 |
@@ -4683,6 +4684,7 @@
 - [Awesome-Selfhosted](entries/link-asset/awesome-selfhosted-awesome-selfhosted.md) — unverified / README describes the list as Free Software, with non-free software listed separately. Repository license is unknown in the supplied measured data; individual entries have their own listed licenses and deployment technologies. GitHub APIでライセンスを確認できていません。
 - [Awesome Public Datasets](entries/link-asset/awesomedata-awesome-public-datasets.md) — unverified / READMEによると掲載データセットの多くは無料だが、一部は有料。個々のデータセットの料金や利用条件は各配布元で確認が必要。
 - [经济学人、纽约客等英语外刊杂志下载](entries/link-asset/hehonghui-awesome-english-ebooks.md) — unverified / 掲載されている雑誌号の配布許諾や権利関係はREADMEから確認できず、リポジトリのライセンスも不明です。 GitHub APIでライセンスを確認できていません。
+- [TVAPP：Android TVアプリ・TVBoxソース集](entries/link-asset/youhunwl-tvapp.md) — unverified / READMEは収録物を第三者からの共有と説明し、個人学習用・商用禁止としている。各配布物の権利、出所、記載された互換性・動作状態は独立確認していない。READMEにあるアプリ機能や再生品質等の説明も掲載者の記述であり、利用前に確認が必要。
 - [Free TV (Free-TV/IPTV)](entries/link-asset/free-tv-iptv.md) — unverified / unverified：プレイリストの各配信先の動作、チャンネルの網羅性、実用性・再現性は未確認。READMEでは利用するIPTVプレイヤーの条件やチャンネルごとの利用可否は確認できない。投稿者はオープンソース・無料と述べているが、添付READMEだけではライセンスを確認できない。 GitHub APIでライセンスを確認できていません。
 - [IBM Plex](entries/link-asset/ibm-plex.md) — unverified / READMEにはOS別のインストール手順や実機での利用確認は記載されていない。
 - [IPTV 直播源分享与自动扫描项目](entries/link-asset/vbskycn-iptv.md) — unverified / 配信元は第三者で、README自身が可用性・安定性・合法性を保証しないと明記。IPv6ソースは大部分が停止中との記載がある。ライブソースや再生の現状は独立確認していない。

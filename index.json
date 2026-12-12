@@ -1,5 +1,5 @@
 {
-  "count": 2941,
+  "count": 2942,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -40249,6 +40249,37 @@
       "fetched_at": "2026-11-30T13:37:07.634627+00:00",
       "path": "entries/link-asset/hehonghui-awesome-english-ebooks.md",
       "summary": "READMEでは、The Economist、The New Yorker、The Atlantic、Wiredの雑誌号を分類して掲載しています。The EconomistとThe New Yorkerについては最新号へのリンクが示されています。"
+    },
+    {
+      "name": "TVAPP：Android TVアプリ・TVBoxソース集",
+      "genre": "link-asset",
+      "url": "https://github.com/youhunwl/TVAPP",
+      "repo": "youhunwl/TVAPP",
+      "license": "Apache-2.0",
+      "stars": 30877,
+      "language": "JavaScript",
+      "created": "2025-03-11",
+      "updated": "2026-12-10",
+      "forks": 3997,
+      "open_issues": 0,
+      "commits_30d": 53,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 36969217,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは収録物を第三者からの共有と説明し、個人学習用・商用禁止としている。各配布物の権利、出所、記載された互換性・動作状態は独立確認していない。READMEにあるアプリ機能や再生品質等の説明も掲載者の記述であり、利用前に確認が必要。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121306097508319618"
+      ],
+      "fetched_at": "2026-12-12T03:19:57.902079+00:00",
+      "path": "entries/link-asset/youhunwl-tvapp.md",
+      "summary": "READMEは、TV向けアプリを映像、ゲーム、K歌、ツールなどに分類して収集し、一覧にバージョン、配布先、状態、備考を記載しています。TVBox、影视仓、FongMi、OK影视などの掲載に加え、TVBox用インターフェース源とライブ配信源もまとめています。"
     },
     {
       "name": "Free TV (Free-TV/IPTV)",
