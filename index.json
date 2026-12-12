@@ -1,5 +1,5 @@
 {
-  "count": 2991,
+  "count": 2994,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18614,6 +18614,42 @@
       ],
       "fetched_at": "2026-11-14T09:09:58.828025+00:00",
       "path": "articles/2026-04-14-author-lyra-2.0-explorable-generative-3d-worlds.md"
+    },
+    {
+      "name": "MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.10649",
+      "published": "2026-11-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・品質の数値は論文著者の実験報告であり、独立に再現・検証していない。",
+      "type": "article",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121393437375181031"
+      ],
+      "fetched_at": "2026-12-12T21:22:21+00:00",
+      "path": "articles/2026-11-07-author-macaq-fast-model-agnostic-calibrated-quantization-for-low-precision-weights-and-043bf932b6c3a89f.md"
+    },
+    {
+      "name": "MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations",
+      "genre": "article",
+      "url": "https://arxiv.org/pdf/2611.10649",
+      "published": "2026-11-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文中の実験結果・速度・品質・メモリ使用量は著者らの報告であり、ここでは独立再現していない。",
+      "type": "article",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121393437375181031"
+      ],
+      "fetched_at": "2026-12-12T21:21:30.073611+00:00",
+      "path": "articles/2026-11-07-author-macaq-fast-model-agnostic-calibrated-quantization-for-low-precision-weights-and.md"
     },
     {
       "name": "MCPHallu: Benchmarking Reasoning, Execution, and Memory Hallucinations in MCP Agents",
@@ -49165,6 +49201,37 @@
       "fetched_at": "2026-12-06T02:35:45.668835+00:00",
       "path": "entries/model-serving/mistvvk-xestrata.md",
       "summary": "単一PC上でチャット、コーディングエージェントAPI、画像生成・編集、動画処理、翻訳、LoRA学習などを提供するローカルAIプラットフォーム。READMEはQwen4-35B-A3BとローカルGGUFの利用に対応すると記載している。"
+    },
+    {
+      "name": "MACaQ",
+      "genre": "model-serving",
+      "url": "https://github.com/huawei-csl/MACaQ",
+      "repo": "huawei-csl/MACaQ",
+      "license": "Apache-2.0",
+      "stars": 443,
+      "language": "C++",
+      "created": "2026-11-10",
+      "updated": "2026-12-12",
+      "forks": 30,
+      "open_issues": 8,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 31,
+      "size_kb": 17367,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121393437375181031"
+      ],
+      "fetched_at": "2026-12-12T21:22:39.701724+00:00",
+      "path": "entries/model-serving/huawei-csl-macaq.md",
+      "summary": "公式READMEでは、Diffusers、llama.cpp、vLLM、PyTorch向けに、テキスト・画像・動画・音声モデルを量子化して実行するプロジェクトと説明されています。MACaQ-Rでは既存の量子化GGUFを元モデル等に基づいて精錬し、標準 llama.cpp で実行できる形式を保つとしています。性能や品質に"
     },
     {
       "repo": "JakeATX/llamAmpere",
