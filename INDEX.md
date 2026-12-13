@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3048 件 — リポジトリ 2252, リンク集 157, 記事 568, モデル 55, プロンプト 16 / ⚑ 要確認 2623 件
+収録 3050 件 — リポジトリ 2253, リンク集 157, 記事 569, モデル 55, プロンプト 16 / ⚑ 要確認 2625 件
 
-## リポジトリ（2252）
+## リポジトリ（2253）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（679）
+### その他（680）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -602,6 +602,7 @@
 | [py5](entries/other/py5coding-py5.md) | 160 | 12 | 停滞 | 0 | 2026-10-13 | 2026-12-12 | 2026-12-13 | LGPL-2.1 |
 | [DeepSearch](entries/other/techenthusiast167-deepsearch.md) ⚑ | 156 | 24 | 停滞 | 0 | 2025-12-24 | 2026-11-19 | 2026-12-13 | unknown |
 | [source-recomp](entries/other/kanapitsas-source-recomp.md) ⚑ | 151 | 25 | 毎日 | 100+ | 2026-11-26 | 2026-11-30 | 2026-12-13 | GPL-3.0 |
+| [Konado](entries/other/godothub-konado.md) ⚑ | 150 | 22 | 週次 | 4 | 2026-11-24 | 2026-12-13 | 2026-12-13 | MIT |
 | [jev-guard](entries/other/leepokai-jev-guard.md) ⚑ | 150 | 24 | 月次 | 0 | 2026-10-02 | 2026-11-09 | 2026-12-13 | MIT |
 | [Roboflow Re-ID](entries/other/roboflow-re-id.md) | 146 | 14 | 週次 | 4 | 2026-11-30 | 2026-12-01 | 2026-12-13 | Apache-2.0 |
 | [Procedural Terrain Generator](entries/other/aidan-clyens-terraingenerator.md) | 143 | 20 | 停滞 | 0 | 2026-10-10 | 2026-11-30 | 2026-12-13 | GPL-3.0 |
@@ -2917,9 +2918,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（568）
+## 記事（569）
 
-### 記事（481）
+### 記事（482）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -3177,6 +3178,7 @@
 - **[Museのトークン消費が気になるので、画像と動画の生成はMeta AIに投げてみた](articles/2026-11-11-author-muse-meta-ai.md)** ⚑
 - **[Museのメモリを毎晩点検し、週1回の承認制で整理する運用例](articles/2026-11-13-author-muse-1.md)** ⚑
 - **[Museの構成図を比べ、自分の環境との差分から次の改善点を見つける記事](articles/2026-11-11-author-muse-1b3f3bb9b56fbd12.md)** ⚑
+- **[Muse活用事例445件を調査し、69件を用途別に整理した記事とLINE連携手順](articles/2026-11-11-author-muse-445-69-line.md)** ⚑
 - **[Muse活用事例69件の調査レポートと、Beeper経由でLINEをMuseに読み取り専用接続する手順](articles/2026-11-11-author-muse-69-beeper-line-muse.md)** ⚑
 - **[My YouTube tier list, six years later](articles/2026-11-01-author-my-youtube-tier-list-six-years-later.md)**
 - **[NVIDIA AI Day Seoul Highlights Korea’s Advances in Sovereign, Agentic and Physical AI — Live Updates](articles/2026-11-08-author-nvidia-ai-day-seoul-highlights-korea-s-advances-in-sovereign-agentic-and-physica.md)**
@@ -4141,6 +4143,7 @@
 - [Museのトークン消費が気になるので、画像と動画の生成はMeta AIに投げてみた](articles/2026-11-11-author-muse-meta-ai.md) — unverified / 記事本文はWebから取得できず、図解の手順やMuseとMeta AIで同じ生成モデルを使うという主張は未確認。Meta公式資料では画像生成の無料利用は案内されているが、動画生成の無料条件や利用上限は確認できない。
 - [Museのメモリを毎晩点検し、週1回の承認制で整理する運用例](articles/2026-11-13-author-muse-1.md) — unverified / 投稿者による設定・運用の報告です。第三者による実用性や再現性の確認はありません。記載された頻度や機能が他の環境でも同様に動作するかは未確認です。
 - [Museの構成図を比べ、自分の環境との差分から次の改善点を見つける記事](articles/2026-11-11-author-muse-1b3f3bb9b56fbd12.md) — unverified / 記事中の構成・利用例・効果は著者や引用投稿者の報告。独立した動作検証や再現性は未確認。記事のLINE連携手順セットと調査レポートは有料部分にあり、今回確認できた公開本文では全内容を確認できない。
+- [Muse活用事例445件を調査し、69件を用途別に整理した記事とLINE連携手順](articles/2026-11-11-author-muse-445-69-line.md) — unverified / 445件・69件の集計とLINE連携の設定・効果は著者の報告であり、独立した再現・実測は確認していません。
 - [Muse活用事例69件の調査レポートと、Beeper経由でLINEをMuseに読み取り専用接続する手順](articles/2026-11-11-author-muse-69-beeper-line-muse.md) — unverified / LINE接続の構成、トークンの扱い、有効期限、自宅PCとBeeperの稼働条件は著者の記事の説明です。接続後の要約や調査件数を独立に再現・検証したものではありません。
 - [NVIDIA Announces CEO Transition](articles/2026-11-12-author-nvidia-announces-ceo-transition.md) — unverified / この発表は2026-11-23付のNVIDIA公式発表で更新され、Jensen HuangはCEOに復帰した。辞任は当時の発表内容として扱い、現在の状況と混同しないこと。
 - [NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](articles/2026-12-01-author-nvidia-s-justin-boitano-building-the-technology-foundation-for-safe-secure-agent.md) — unverified / 安全性や規制産業での適用に関する効果はNVIDIAおよび登壇者の説明であり、この記事では独立した評価結果や実環境での検証方法を示していない。
@@ -5692,6 +5695,7 @@
 - [Diorama](entries/other/carlesrojas-ha-diorama.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [DeepSearch](entries/other/techenthusiast167-deepsearch.md) — unverified / READMEから確認できるのは検索URLの生成・保存とブラウザー起動機能です。広範な情報収集やリスク発見などの効果は独立に確認されていません。スクリプトの配布先はREADME記載のGistで、今回その内容は確認していません。 GitHub APIでライセンスを確認できていません。
 - [source-recomp](entries/other/kanapitsas-source-recomp.md) — unverified / README記載の動作状況はプロジェクト側の報告であり、独立した実機検証ではない。
+- [Konado](entries/other/godothub-konado.md) — unverified / 確認結果（公式READMEとの相違）: 取得済みリポジトリ情報のライセンスはMITだが、公式READMEのライセンスバッジはBSD 3-Clauseを示している。対象版で適用されるライセンスを確定できない。 READMEの説明に基づく登録。実用性・再現性は未確認。READMEのライセンスバッジはBSD 3-Clauseを示す一方、取得済みのリポジトリ情報はMITとしているため、適用ライセンスは不確定。
 - [jev-guard](entries/other/leepokai-jev-guard.md) — unverified / 料金『1,000チェックあたり約4セント』は README の想定（1コール約1kトークン）と Vercel AI Gateway の $0.042/1M input 単価からの試算で、実測の請求額ではない。APIキーは必須（キー未設定時は明示的にエラー）だが、無料枠の有無は一次情報で確認できない。有効性は開発者自身の計測（662スキル走査、ライブAPIでのClaude Code/OpenCode検証）のみで、第三者評価は無い。既定は fail-open（API不達なら許可）で、フックを通らない経路や設定ミスでは回避され得る。README 自身が『guardrail, not a sandbox』と明記している。
 - [Jev Plays Pokémon Red](entries/other/christianmat-jev-pokemon.md) — unverified / クリア結果、所要時間、費用は作者の報告。独立再現、現行の Gateway 料金、別環境での動作は未確認。GitHub の公開 Releases ページにリリースは掲載されていなかった。
 - [OpenWorld RPG](entries/other/sihanxu-openworld.md) — unverified / READMEにライセンスの説明はあるものの、取得済みの情報ではライセンスを確認できない。 GitHub APIでライセンスを確認できていません。

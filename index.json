@@ -1,5 +1,5 @@
 {
-  "count": 3048,
+  "count": 3050,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19440,6 +19440,24 @@
       ],
       "fetched_at": "2026-12-06T23:43:45.511144+00:00",
       "path": "articles/2026-11-11-author-muse-1b3f3bb9b56fbd12.md"
+    },
+    {
+      "name": "Muse活用事例445件を調査し、69件を用途別に整理した記事とLINE連携手順",
+      "genre": "article",
+      "url": "https://x.com/i/article/2120841079075295232",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "445件・69件の集計とLINE連携の設定・効果は著者の報告であり、独立した再現・実測は確認していません。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/tetumemo/status/2121468178085892219"
+      ],
+      "fetched_at": "2026-12-13T18:19:06+00:00",
+      "path": "articles/2026-11-11-author-muse-445-69-line.md"
     },
     {
       "name": "Muse活用事例69件の調査レポートと、Beeper経由でLINEをMuseに読み取り専用接続する手順",
@@ -70724,6 +70742,37 @@
       "fetched_at": "2026-11-30T16:19:57.550845+00:00",
       "path": "entries/other/kanapitsas-source-recomp.md",
       "summary": "Portal 2、Half-Life 2（Episode One、Episode Two、Lost Coastを含む）、PortalのLinux版x86コードをCに変換し、Apple silicon向けにコンパイルしてMac・iPhoneアプリを構築する。READMEではPortal 2はMacとiPhoneでプレイ可"
+    },
+    {
+      "name": "Konado",
+      "genre": "other",
+      "url": "https://github.com/godothub/konado",
+      "repo": "godothub/konado",
+      "license": "MIT",
+      "stars": 150,
+      "language": "GDScript",
+      "created": "2025-04-13",
+      "updated": "2026-11-24",
+      "forks": 22,
+      "open_issues": 18,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 219542,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 取得済みリポジトリ情報のライセンスはMITだが、公式READMEのライセンスバッジはBSD 3-Clauseを示している。対象版で適用されるライセンスを確定できない。 READMEの説明に基づく登録。実用性・再現性は未確認。READMEのライセンスバッジはBSD 3-Clauseを示す一方、取得済みのリポジトリ情報はMITとしているため、適用ライセンスは不確定。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/dextune/status/2121468167814045766"
+      ],
+      "fetched_at": "2026-12-13T18:18:24.285687+00:00",
+      "path": "entries/other/godothub-konado.md",
+      "summary": "公式READMEでは、Godot Engine向けの対話作成ツールキットとして紹介されている。テンプレートと対話マネージャーを使い、ビジュアルノベル、Galゲーム、RPGなどのストーリー主導型プロジェクトを作る用途を説明している。"
     },
     {
       "repo": "leepokai/jev-guard",
