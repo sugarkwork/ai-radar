@@ -1,5 +1,5 @@
 {
-  "count": 3024,
+  "count": 3025,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14963,6 +14963,24 @@
       ],
       "fetched_at": "2026-11-10T13:03:01+09:00",
       "path": "articles/2026-09-30-chetan-ankola-aegean-three.js-3d.md"
+    },
+    {
+      "name": "AI Fall Detection with Temporal Computer Vision",
+      "genre": "article",
+      "url": "https://huseyntech.medium.com/ai-fall-detection-with-temporal-computer-vision-d65e18bc12f0",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は設計の概略を説明しているが、モデルや依存関係の版、閾値、実装コード、評価データ・精度などは記載されておらず、実用性・再現性は確認できない。動画デモがLinkedInにあるとの記載はあるが、この確認では内容を検証していない。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/tokufxug/status/2121434375678255416"
+      ],
+      "fetched_at": "2026-12-13T09:17:35.458300+00:00",
+      "path": "articles/2026-11-10-author-ai-fall-detection-with-temporal-computer-vision.md"
     },
     {
       "name": "AI is dramatically accelerating AI research right now",
