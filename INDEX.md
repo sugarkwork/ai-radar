@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3009 件 — リポジトリ 2222, リンク集 156, 記事 560, モデル 55, プロンプト 16 / ⚑ 要確認 2588 件
+収録 3017 件 — リポジトリ 2227, リンク集 157, 記事 562, モデル 55, プロンプト 16 / ⚑ 要確認 2595 件
 
-## リポジトリ（2222）
+## リポジトリ（2227）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（668）
+### その他（669）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -96,6 +96,7 @@
 | [Actual Budget](entries/other/actualbudget-actual.md) ⚑ | 30,422 | 3,375 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | MIT |
 | [Claude Code Skills & Plugins](entries/other/alirezarezvani-claude-skills.md) ⚑ | 30,354 | 4,200 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | MIT |
 | [Machine Learning Systems](entries/other/harvard-edge-cs249r_book.md) ⚑ | 30,312 | 3,736 | 毎日 | 100+ | 2026-11-26 | 2026-11-26 | 2026-12-13 | unknown |
+| [MLX](entries/other/ml-explore-mlx.md) ⚑ | 29,486 | 2,538 | 毎日 | 100+ | 2026-12-12 | 2026-12-13 | 2026-12-13 | MIT |
 | [react-spring](entries/other/pmndrs-react-spring.md) ⚑ | 29,279 | 1,236 | 毎日 | 23 | 2026-11-01 | 2026-11-14 | 2026-12-13 | MIT |
 | [Celery](entries/other/celery-celery.md) ⚑ | 29,219 | 5,265 | 毎日 | 76 | 2026-11-17 | 2026-11-17 | 2026-12-13 | unknown |
 | [System Design Interview — An Insider’s Guide (Vol 1 and 2) notes](entries/other/liquidslr-system-design-notes.md) ⚑ | 28,391 | 5,337 | 停滞 | 0 | 2026-08-12 | 2026-11-15 | 2026-12-13 | unknown |
@@ -681,7 +682,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-13 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-13 | MIT |
 
-### コーディングエージェント（349）
+### コーディングエージェント（350）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -771,6 +772,7 @@
 | [pstack（Lauren Tan / poteto）](entries/coding-agent/cursor-plugins.md) ⚑ | 18,771 | 2,040 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | MIT |
 | [Plannotator](entries/coding-agent/backnotprop-plannotator.md) ⚑ | 17,214 | 1,405 | 毎日 | 100+ | 2026-12-12 | 2026-12-12 | 2026-12-13 | Apache-2.0 |
 | [ai-memory](entries/coding-agent/akitaonrails-ai-memory.md) ⚑ | 16,300 | 1,236 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | MIT |
+| [Awesome Claude Skills](entries/coding-agent/travisvn-awesome-claude-skills.md) ⚑ | 16,084 | 2,277 | 停滞 | 0 | 2026-04-28 | 2026-12-13 | 2026-12-13 | unknown |
 | [Claudian](entries/coding-agent/yishentu-claudian.md) ⚑ | 16,060 | 1,103 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | MIT |
 | [Plandex](entries/coding-agent/plandex-ai-plandex.md) ⚑ | 15,932 | 1,190 | 停滞 | 0 | 2025-10-03 | 2026-11-28 | 2026-12-13 | MIT |
 | [Rust Anything](entries/coding-agent/erkamyaman-rust-anything.md) ⚑ | 15,927 | 1,361 | 毎日 | 100+ | 2026-12-10 | 2026-12-10 | 2026-12-13 | MIT |
@@ -1035,7 +1037,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-13 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-13 | unknown |
 
-### エージェント基盤・スキル集（227）
+### エージェント基盤・スキル集（228）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1087,6 +1089,7 @@
 | [Composio](entries/agent-framework/composiohq-composio.md) ⚑ | 31,270 | 4,975 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | MIT |
 | [TencentDB Agent Memory（チームで共有するエージェント記憶ハブ）](entries/agent-framework/tencentcloud-tencentdb-agent-memory.md) | 31,120 | 3,051 | 週次 | 12 | 2026-11-19 | 2026-11-23 | 2026-12-13 | MIT（GitHub API は NOASSERTION） |
 | [GPT Researcher](entries/agent-framework/assafelovic-gpt-researcher.md) ⚑ | 30,878 | 4,258 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | Apache-2.0 |
+| [smolagents](entries/agent-framework/huggingface-smolagents.md) ⚑ | 30,794 | 3,335 | 毎日 | 33 | 2026-12-11 | 2026-12-13 | 2026-12-13 | Apache-2.0 |
 | [ccch1mneyyy/dsh-Go](entries/agent-framework/ccch1mneyyy-dsh-go.md) ⚑ | 30,735 | 1,478 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | AGPL-3.0 |
 | [12-Factor Agents](entries/agent-framework/humanlayer-12-factor-agents.md) ⚑ | 27,486 | 2,075 | 停滞 | 0 | 2025-09-21 | 2026-11-29 | 2026-12-13 | unknown |
 | [milind-soni/OpenMausBot](entries/agent-framework/milind-soni-openmausbot.md) ⚑ | 27,158 | 3,869 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | Apache-2.0 |
@@ -1650,7 +1653,7 @@
 | [Lida-V/LidaAngelToon](entries/3d-motion/lida-v-lidaangeltoon.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-13 | NOASSERTION |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-13 | Apache-2.0 |
 
-### モデル推論・配信（119）
+### モデル推論・配信（120）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1660,6 +1663,7 @@
 | [vLLM](entries/model-serving/vllm-project-vllm.md) ⚑ | 97,419 | 25,187 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | Apache-2.0 |
 | [OmniRoute](entries/model-serving/cheaper-inference-omniroute.md) | 89,858 | 13,938 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | MIT |
 | [Unsloth](entries/model-serving/unslothai-unsloth.md) ⚑ | 79,970 | 7,441 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-13 | Apache-2.0 |
+| [LlamaFactory](entries/model-serving/hiyouga-llamafactory.md) ⚑ | 76,532 | 9,649 | 毎日 | 22 | 2026-12-11 | 2026-12-13 | 2026-12-13 | Apache-2.0 |
 | [LiteLLM](entries/model-serving/berriai-litellm.md) ⚑ | 63,777 | 13,499 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | unknown |
 | [FreeLLMAPI](entries/model-serving/tashfeenahmed-freellmapi.md) ⚑ | 56,832 | 8,111 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-13 | MIT |
 | [LocalAI](entries/model-serving/mudler-localai.md) ⚑ | 50,511 | 4,636 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | MIT |
@@ -2234,7 +2238,7 @@
 | [ComfyUI Quantization Bench community kit](entries/eval/lsdjesus-comfyui-quant-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-10 | 2026-12-06 | 2026-12-13 | unknown |
 | [llm-psicotest](entries/eval/msalsas-llm-psicotest.md) ⚑ | 0 | 0 | 毎日 | 31 | 2026-11-10 | 2026-11-26 | 2026-12-13 | MIT |
 
-### リンク（素材・アイコン・3D）（25）
+### リンク（素材・アイコン・3D）（26）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2251,6 +2255,7 @@
 | [Shadowrocket 使用手册](entries/link-asset/lowertop-shadowrocket.md) ⚑ | 5,645 | 440 | 週次 | 4 | 2026-12-01 | 2026-12-06 | 2026-12-13 | unknown |
 | [Learning English](entries/link-asset/knowledgefxg-learning-english.md) ⚑ | 5,070 | 510 | 週次 | 7 | 2026-10-27 | 2026-11-23 | 2026-12-13 | unknown |
 | [方舟像素字体 / Ark Pixel Font](entries/link-asset/takwolf-ark-pixel-font.md) ⚑ | 5,004 | 104 | 毎日 | 28 | 2026-11-23 | 2026-11-23 | 2026-12-13 | MIT |
+| [Awesome Claude Video Skills](entries/link-asset/zhuyansen-awesome-claude-video-skills.md) ⚑ | 3,788 | 370 | 毎日 | 28 | 2026-12-12 | 2026-12-13 | 2026-12-13 | unknown |
 | [awesome-free-ai-apis](entries/link-asset/ritonchain-awesome-free-ai-apis.md) ⚑ | 2,013 | 258 | 月次 | 1 | 2026-12-10 | 2026-12-12 | 2026-12-13 | unknown |
 | [PokéAPI Sprites](entries/link-asset/pokeapi-sprites.md) ⚑ | 2,010 | 409 | 週次 | 4 | 2026-11-13 | 2026-11-23 | 2026-12-13 | unknown |
 | [Radix Colors](entries/link-asset/radix-ui-colors.md) ⚑ | 1,771 | 93 | 停滞 | 0 | 2025-12-17 | 2026-12-10 | 2026-12-13 | MIT |
@@ -2381,9 +2386,9 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（156）
+## リンク集（157）
 
-### リンク（サービス・ツール）（40）
+### リンク（サービス・ツール）（41）
 
 - **[AlternativeTo](links/link-service/alternativeto.net-alternativeto.md)**  free
   - 利用者の推薦をもとに、既知のソフトウェアやサービスに代わる選択肢を見つけるためのサイトです。
@@ -2441,6 +2446,8 @@
   - チーム内の資料や過去の会話を参照し、新メンバーが業務上の質問を確認するためのGrok Bot。
 - **[Paper Animation](links/link-service/paperanimation-ai.md)**  freemium / Paper Animation
   - 画像1枚から紙風のアニメーションクリップを作る Web ツール。ショート動画のフック用素材（新聞の切り抜き風、紙の折り畳み等）を短時間で作ることを狙う。投稿の説明（paper-style animations）と一致する。
+- **[Qdrant](links/link-service/qdrant.tech-qdrant.md)**  freemium
+  - ベクトル類似検索とベクトルデータベースを提供するサービス。埋め込みベクトルとペイロードを保存・検索・管理できる。公式リポジトリはセマンティック検索や類似検索などの用途を挙げている。
 - **[QwenCloud Token Plan](links/link-service/qwencloud.com-qwencloud-token-plan.md)** ⚑  paid
   - QwenCloudのAIモデルをCredits制の月額プランで、対応するAIコーディング・エージェントツールから利用するサービス。
 - **[Raphael AI](links/link-service/raphael.app-raphael-ai.md)** ⚑  freemium
@@ -2885,9 +2892,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（560）
+## 記事（562）
 
-### 記事（473）
+### 記事（475）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -3139,6 +3146,7 @@
 - **[Museのサイドチャットで別作業を頼む手順](articles/2026-10-30-author-muse.md)** ⚑
 - **[MuseのシステムファイルをZIPにまとめ、AIと内容を確認する](articles/2026-11-07-author-muse-zip-ai.md)** ⚑
 - **[Museのトークン消費が気になるので、画像と動画の生成はMeta AIに投げてみた](articles/2026-11-11-author-muse-meta-ai.md)** ⚑
+- **[Museのメモリを毎晩点検し、週1回の承認制で整理する運用例](articles/2026-11-13-author-muse-1.md)** ⚑
 - **[Museの構成図を比べ、自分の環境との差分から次の改善点を見つける記事](articles/2026-11-11-author-muse-1b3f3bb9b56fbd12.md)** ⚑
 - **[Muse活用事例69件の調査レポートと、Beeper経由でLINEをMuseに読み取り専用接続する手順](articles/2026-11-11-author-muse-69-beeper-line-muse.md)** ⚑
 - **[My YouTube tier list, six years later](articles/2026-11-01-author-my-youtube-tier-list-six-years-later.md)**
@@ -3252,6 +3260,7 @@
 - **[Weight-space programming: editing Qwen3.5 into a top Pac-Man decision model](articles/2026-11-06-mattias-lundell-weight-space-programming-editing-qwen3.5-into-a-top-pac-man-decision-model.md)** ⚑  Mattias Lundell
 - **[What Caused the Microsoft 365 Outage of November 12, 2026](articles/2026-11-13-author-what-caused-the-microsoft-365-outage-of-november-12-2026.md)** ⚑
 - **[What are vector embeddings? An interactive guide](articles/2026-10-14-author-what-are-vector-embeddings-an-interactive-guide.md)**
+- **[When to Use Fable 5.2 vs Opus 5.5 in Claude Code (Full Tutorial)](articles/2026-11-11-author-when-to-use-fable-5.2-vs-opus-5.5-in-claude-code-full-tutorial.md)** ⚑
 - **[Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku](articles/2026-11-09-author-which-claude-model-should-you-build-with-fable-opus-sonnet-or-haiku.md)**
 - **[WhiteMatter: All-to-All Cross-Layer Connections via KV Source Mixing](articles/2026-08-19-author-whitematter-all-to-all-cross-layer-connections-via-kv-source-mixing.md)** ⚑
 - **[WordPressの脆弱性は1日36件の更新——AIでサイトを作れる今、新しくWordPressを選ぶ理由はあるのか](articles/2026-11-08-author-wordpress-1-36-ai-wordpress.md)** ⚑
@@ -3710,6 +3719,7 @@
 - [ARTEX](entries/agent-framework/baarai-artex.md) — unverified / 投稿者が述べるCookie/Tokenの同期、反射シェルによる再検証、並行スキャンの速度は、添付READMEの範囲では確認できない。機能としての記載と独立した動作確認は区別すること。
 - [Composio](entries/agent-framework/composiohq-composio.md) — unverified / 利用にはCOMPOSIO_API_KEYが必要とREADMEに記載。README記載の機能や規模について独立した検証はしていない。
 - [GPT Researcher](entries/agent-framework/assafelovic-gpt-researcher.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [smolagents](entries/agent-framework/huggingface-smolagents.md) — unverified / READMEの例は動作を独立検証していない。利用するモデルや推論プロバイダーによってAPIキー等の設定が必要な例がある。
 - [ccch1mneyyy/dsh-Go](entries/agent-framework/ccch1mneyyy-dsh-go.md) — unverified / 匿名使用統計は既定ONで停止可能。スマホ操作の画面内容がモデル提供元へ送られ得る。ローカル起動でもモデル通信・課金は別。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [12-Factor Agents](entries/agent-framework/humanlayer-12-factor-agents.md) — unverified / ライセンス欄は取得済みGitHub APIデータでunknown。READMEはコードをApache 2.0、コンテンツをCC BY-SA 4.0と記載しており、対象物ごとの適用範囲は利用前に確認が必要。READMEで説明される効果は作者の主張で、独立した実測ではない。 GitHub APIでライセンスを確認できていません。
 - [milind-soni/OpenMausBot](entries/agent-framework/milind-soni-openmausbot.md) — unverified / Apache-2.0は一般部分でenterprise配下は別条件。機能の無料性とモデル・クラウド利用料は別。権限・資格情報と外部操作の承認を確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -4092,6 +4102,7 @@
 - [Museのサイドチャットで別作業を頼む手順](articles/2026-10-30-author-muse.md) — unverified / 操作手順と「メインチャットに埋もれず、別作業を確実に任せられる」という効果は投稿者の説明で、こちらでは実用性・再現性を独立確認していない。画面や操作方法は変更されている可能性がある。
 - [MuseのシステムファイルをZIPにまとめ、AIと内容を確認する](articles/2026-11-07-author-muse-zip-ai.md) — unverified / ZIPに含まれるファイルの具体的な範囲や、別環境への移行・再利用の可否は確認できていません。記載内容は投稿者の報告で、独立した動作確認ではありません。
 - [Museのトークン消費が気になるので、画像と動画の生成はMeta AIに投げてみた](articles/2026-11-11-author-muse-meta-ai.md) — unverified / 記事本文はWebから取得できず、図解の手順やMuseとMeta AIで同じ生成モデルを使うという主張は未確認。Meta公式資料では画像生成の無料利用は案内されているが、動画生成の無料条件や利用上限は確認できない。
+- [Museのメモリを毎晩点検し、週1回の承認制で整理する運用例](articles/2026-11-13-author-muse-1.md) — unverified / 投稿者による設定・運用の報告です。第三者による実用性や再現性の確認はありません。記載された頻度や機能が他の環境でも同様に動作するかは未確認です。
 - [Museの構成図を比べ、自分の環境との差分から次の改善点を見つける記事](articles/2026-11-11-author-muse-1b3f3bb9b56fbd12.md) — unverified / 記事中の構成・利用例・効果は著者や引用投稿者の報告。独立した動作検証や再現性は未確認。記事のLINE連携手順セットと調査レポートは有料部分にあり、今回確認できた公開本文では全内容を確認できない。
 - [Muse活用事例69件の調査レポートと、Beeper経由でLINEをMuseに読み取り専用接続する手順](articles/2026-11-11-author-muse-69-beeper-line-muse.md) — unverified / LINE接続の構成、トークンの扱い、有効期限、自宅PCとBeeperの稼働条件は著者の記事の説明です。接続後の要約や調査件数を独立に再現・検証したものではありません。
 - [NVIDIA Announces CEO Transition](articles/2026-11-12-author-nvidia-announces-ceo-transition.md) — unverified / この発表は2026-11-23付のNVIDIA公式発表で更新され、Jensen HuangはCEOに復帰した。辞任は当時の発表内容として扱い、現在の状況と混同しないこと。
@@ -4182,6 +4193,7 @@
 - [WeLM-Image: A Unified Image Generation Model towards Visual Intelligence](articles/2026-11-05-author-welm-image-a-unified-image-generation-model-towards-visual-intelligence.md) — unverified / 性能順位や処理時間は論文著者による報告で、独立検証は未確認。論文はWeLM-Imageの単一GPU運用を説明しているが、一般利用者向けの配布物や実行手順は確認できない。
 - [Weight-space programming: editing Qwen3.5 into a top Pac-Man decision model](articles/2026-11-06-mattias-lundell-weight-space-programming-editing-qwen3.5-into-a-top-pac-man-decision-model.md) — unverified / スコア、実験結果、約50ドルのGPU費用などは記事著者の報告であり、今回独立に再現・検証していない。
 - [What Caused the Microsoft 365 Outage of November 12, 2026](articles/2026-11-13-author-what-caused-the-microsoft-365-outage-of-november-12-2026.md) — unverified / Microsoftは初期のサーバー障害を引き起こした原因をまだ公表していないと記事は説明しています。
+- [When to Use Fable 5.2 vs Opus 5.5 in Claude Code (Full Tutorial)](articles/2026-11-11-author-when-to-use-fable-5.2-vs-opus-5.5-in-claude-code-full-tutorial.md) — unverified / 記事はAnthropicのスポンサー付き。本文中のモデル評価や利用例の効果はPeter Yangの説明・経験であり、独立検証ではない。公開ガイドの詳細手順は有料購読者向けで、動画と説明文の全手順の再現性は未確認。
 - [WhiteMatter: All-to-All Cross-Layer Connections via KV Source Mixing](articles/2026-08-19-author-whitematter-all-to-all-cross-layer-connections-via-kv-source-mixing.md) — unverified / 著者らは最大約1.3Bパラメータの実験で性能やメモリ等の結果を報告しているが、独立した再現性や実用環境での効果は未確認。
 - [WordPressの脆弱性は1日36件の更新——AIでサイトを作れる今、新しくWordPressを選ぶ理由はあるのか](articles/2026-11-08-author-wordpress-1-36-ai-wordpress.md) — unverified / 脆弱性更新件数の根拠として記事が挙げる株式会社mgnの2026年11月8日情報は、今回その配布元の原ページを直接確認できなかった。中小企業21社の診断内容も記事著者による報告で、独立検証ではない。
 - [WorkBuddyでデータ可視化ダッシュボードを試作する手順](articles/2026-11-07-f4b10bfe-workbuddy.md) — unverified / 出典に記載された実践手順の要約です。ai-radarでは実動作・再現性・効果を独立に確認していません。
@@ -4356,6 +4368,7 @@
 - [pstack（Lauren Tan / poteto）](entries/coding-agent/cursor-plugins.md) — unverified / 【投稿の主張と実体】投稿は『SpaceXAI の Lauren Tan が /loop と /goal を使って80以上の GrokBot エージェントを動かし、85%のエンジニアが10以上を並列運用、Chief of Staff agent が全体を管理』と引用するが、この引用は一次情報で確認できなかった。添付動画（実測 55分47秒 / 1920x1078 / 30fps）を取得し7点のフレームを確認したところ、話者カードは『Lauren Tan / Software engineer | SpaceXAI』で本人の講演だが、内容は trust ladder・検証スキル・pstack・社内フレームワーク Dune の説明で、確認した範囲に『80+ agents』『/loop』『/goal』『Chief of Staff』『85%』は出てこない。同一講演の公開版（@poteto 本人投稿、38:02、『how i shipped 2,500 PRs last month』）の書き起こしにも該当発言はなく、『80%』は別の再アップロードの書き起こしでは『仕事の8割は1ディレクトリに閉じる』という局所性の文脈で出ており、エージェント数の主張とは無関係。同じ講演を再アップロードしたYouTubeチャンネル複数が『20+』『15+』『80+ agents』『85%』『1%』と互いに矛盾する煽り文を説明欄に付けており、投稿の引用はこの種の二次的な煽り文と一致する。よって引用は出典不明（本人発言として未確認）。/loop と /goal は Cursor Agent（および Grok Build）のスラッシュコマンドで、Grok Bot のコマンドではない（pstack README も『cursor's /loop command』と明記）。『85%のエンジニアが10+』は一次情報なし。Lauren Tan の所属自体は本物で、元 Meta（React Compiler）→ Cursor → SpaceXAI の Grok Bot 担当（動画の話者カード、GitHub、本人投稿で一致）。【指標の注意】pstack は cursor/plugins モノレポ内のサブディレクトリで単独リポジトリは存在しない。stars/forks/open_issues は親リポジトリ全体の値（15,813 / 1,653 / 641）。size_kb は pstack 配下の blob 合計 6,295,660 bytes の KB 換算（6,148KB）で、親リポジトリ全体は 18,538KB。commits は path=pstack で絞った実測（30日69、90日99）。親リポジトリ直下にライセンスはないが pstack/LICENSE は MIT。投稿の引用元X記事2件（2091522676426694656 等）は非ログインでログイン画面へリダイレクトされ本文を読めないことを実際に確認しており、内容は推測していない。
 - [Plannotator](entries/coding-agent/backnotprop-plannotator.md) — unverified / 投稿の「11月10日から13日に四つのバージョンを公開」という更新頻度の主張は、添付READMEでは確認できない。READMEには対応エージェントの列挙やコマンド例があるが、実用性・再現性は独立確認されていない。
 - [ai-memory](entries/coding-agent/akitaonrails-ai-memory.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
+- [Awesome Claude Skills](entries/coding-agent/travisvn-awesome-claude-skills.md) — unverified / ライセンスは確認できず不明。READMEではSkillsがClaudeの環境で任意のコードを実行できると注意喚起している。 GitHub APIでライセンスを確認できていません。
 - [Claudian](entries/coding-agent/yishentu-claudian.md) — unverified / 一次資料で未確認: 依存関係。
 - [Plandex](entries/coding-agent/plandex-ai-plandex.md) — unverified / READMEではPlandex Cloudは2025-10-03時点で終了に向けて移行中で新規利用者を受け付けていないと記載。ローカル／セルフホスト利用にはDockerとモデル提供元のAPIキー等が必要とされるが、詳細な対応条件は各リンク先資料で確認が必要。
 - [Rust Anything](entries/coding-agent/erkamyaman-rust-anything.md) — unverified / 投稿文は別のRust向けツール群を紹介しており、Rust Anythingの説明とは一致しません。READMEの比較結果・性能値は作者が掲載した報告で、独立検証はしていません。
@@ -4795,6 +4808,7 @@
 - [Shadowrocket 使用手册](entries/link-asset/lowertop-shadowrocket.md) — unverified / 非公式の第三者プロジェクト。READMEは正式版・TestFlight版の大部分の機能を扱うと説明し、機能は版により変わるため実際のバージョンを参照するよう記載している。実用性・再現性は未確認。ライセンスは確認できていない。 GitHub APIでライセンスを確認できていません。
 - [Learning English](entries/link-asset/knowledgefxg-learning-english.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [方舟像素字体 / Ark Pixel Font](entries/link-asset/takwolf-ark-pixel-font.md) — unverified / READMEは文字が大量に不足していると説明しています。16pxサイズは廃止済みです。
+- [Awesome Claude Video Skills](entries/link-asset/zhuyansen-awesome-claude-video-skills.md) — unverified / README記載の16件のエンドツーエンド試験は、投稿者による2026-10-11時点の特定条件下の報告であり、独立検証ではない。投稿文の「180件」に対してREADMEは664 reposと記載しており、件数が一致しない。ライセンスはAPI上で不明。 GitHub APIでライセンスを確認できていません。
 - [awesome-free-ai-apis](entries/link-asset/ritonchain-awesome-free-ai-apis.md) — unverified / READMEは89プロバイダー、458モデルルート、無料枠の区分・上限や登録条件を記載しているが、これらは作者の集計・確認に基づく説明。各プロバイダーの公式料金/API資料との照合や、API呼び出しによる再確認は未実施。無料枠・モデル提供状況は変更される可能性がある。 GitHub APIでライセンスを確認できていません。
 - [PokéAPI Sprites](entries/link-asset/pokeapi-sprites.md) — unverified / ライセンスはAPI計測値でunknown。利用条件は確認できないため、利用前に確認が必要。 GitHub APIでライセンスを確認できていません。
 - [Radix Colors](entries/link-asset/radix-ui-colors.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
@@ -4978,6 +4992,7 @@
 - [llama.cpp](entries/model-serving/ggml-org-llama.cpp.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [vLLM](entries/model-serving/vllm-project-vllm.md) — unverified / READMEには、必要なGPU・CPUの最低要件や対応するソフトウェアのバージョン条件が記載されていません。
 - [Unsloth](entries/model-serving/unslothai-unsloth.md) — unverified / READMEの機能・対応ハードウェアに関する説明は配布者の記載。実機での動作は確認していない。機能ごとの自然言語対応はREADMEから確認できない。
+- [LlamaFactory](entries/model-serving/hiyouga-llamafactory.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [LiteLLM](entries/model-serving/berriai-litellm.md) — unverified / GitHub APIの取得データではライセンスがunknownです。ライセンス条件は確認できていません。 GitHub APIでライセンスを確認できていません。
 - [FreeLLMAPI](entries/model-serving/tashfeenahmed-freellmapi.md) — unverified / 月間トークン量、プロバイダー数、モデル数、無料枠の実効性はREADMEの説明であり、独立した確認はしていない。
 - [LocalAI](entries/model-serving/mudler-localai.md) — unverified / チーム共有やアドオンなどREADMEでdevelopment buildsとされる機能は、通常の最新リリースでは利用できるか不明。README記載の版情報は取得時点の独立確認ではない。
@@ -5167,6 +5182,7 @@
 - [Actual Budget](entries/other/actualbudget-actual.md) — unverified / 定期支出の検出精度、発見投稿のiPhone向けGrok Botの構成と節約額、独自のAI連携手順の動作は未検証。GitHubのリリース表示と公式ノートの日付が異なるため、公開日時は記載していない。
 - [Claude Code Skills & Plugins](entries/other/alirezarezvani-claude-skills.md) — unverified / メンテナーの検証はClaude Codeでのスキル読み込みを対象とする。生成物の品質や作業時間への効果、CodexやCursorでの挙動、個別スクリプトの実行条件は独立に検証していない。
 - [Machine Learning Systems](entries/other/harvard-edge-cs249r_book.md) — unverified / ライセンスはリポジトリ全体で一律ではなく、READMEはコンポーネントごとと説明している。個別の書籍・教材の利用条件はそれぞれ確認が必要。READMEにある中国語・日本語・韓国語の翻訳は、以前の版に基づくと記載されている。 GitHub APIでライセンスを確認できていません。
+- [MLX](entries/other/ml-explore-mlx.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [react-spring](entries/other/pmndrs-react-spring.md) — unverified / READMEでは対応先と導入例を確認できるが、詳細な依存関係や各環境の利用条件は示されていない。
 - [Celery](entries/other/celery-celery.md) — unverified / README上の最新版5.7.xの実行条件はPython 3.11+またはPyPy 3.11+（v8+）。Windowsはサポート対象外と記載。API計測ではlicenseがunknownのため、ライセンスはREADME本文から確認できず。 GitHub APIでライセンスを確認できていません。
 - [System Design Interview — An Insider’s Guide (Vol 1 and 2) notes](entries/other/liquidslr-system-design-notes.md) — unverified / README says the notes are a work in progress. License is unknown in the supplied repository data. GitHub APIでライセンスを確認できていません。

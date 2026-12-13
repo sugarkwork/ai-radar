@@ -1,5 +1,5 @@
 {
-  "count": 3009,
+  "count": 3017,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8203,6 +8203,37 @@
       "last_release_at": "2026-11-09",
       "path": "entries/agent-framework/assafelovic-gpt-researcher.md",
       "summary": "Webとローカル文書を使った調査レポートの作成、情報源の要約と記録、調査結果の集約を行うとREADMEに記載されています。画像の取得・選別、JavaScript対応スクレイピング、PDFやWordなどへの出力、MCP連携も記載されています。"
+    },
+    {
+      "name": "smolagents",
+      "genre": "agent-framework",
+      "url": "https://github.com/huggingface/smolagents",
+      "repo": "huggingface/smolagents",
+      "license": "Apache-2.0",
+      "stars": 30794,
+      "language": "Python",
+      "created": "2024-12-05",
+      "updated": "2026-12-11",
+      "forks": 3335,
+      "open_issues": 672,
+      "commits_30d": 33,
+      "commit_cadence": "daily",
+      "commits_90d": 38,
+      "size_kb": 7569,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの例は動作を独立検証していない。利用するモデルや推論プロバイダーによってAPIキー等の設定が必要な例がある。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/hey_SpencerAI/status/2120249184079208732"
+      ],
+      "fetched_at": "2026-12-13T03:40:59.987255+00:00",
+      "path": "entries/agent-framework/huggingface-smolagents.md",
+      "summary": "公式READMEでは、少ないコードでエージェントを実行するライブラリとして説明されている。CodeAgentは行動をコードとして記述し、Blaxel、E2B、Modal、Dockerのサンドボックス環境で実行できると記載。Hub連携、各種LLM、MCPサーバー等のツール、テキスト・画像・動画・音声入力への対応も説明され"
     },
     {
       "type": "repo",
@@ -19183,6 +19214,24 @@
       "path": "articles/2026-11-11-author-muse-meta-ai.md"
     },
     {
+      "name": "Museのメモリを毎晩点検し、週1回の承認制で整理する運用例",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2121381349856870787",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者による設定・運用の報告です。第三者による実用性や再現性の確認はありません。記載された頻度や機能が他の環境でも同様に動作するかは未確認です。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/tetumemo/status/2121420133784863074"
+      ],
+      "fetched_at": "2026-12-13T03:44:44.022496+00:00",
+      "path": "articles/2026-11-13-author-muse-1.md"
+    },
+    {
       "name": "Museの構成図を比べ、自分の環境との差分から次の改善点を見つける記事",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2120841555460428206",
@@ -21187,6 +21236,24 @@
       ],
       "fetched_at": "2026-11-13T01:14:12.517595+00:00",
       "path": "articles/2026-10-14-author-what-are-vector-embeddings-an-interactive-guide.md"
+    },
+    {
+      "name": "When to Use Fable 5.2 vs Opus 5.5 in Claude Code (Full Tutorial)",
+      "genre": "article",
+      "url": "https://youtu.be/fAkm3YQg73s",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はAnthropicのスポンサー付き。本文中のモデル評価や利用例の効果はPeter Yangの説明・経験であり、独立検証ではない。公開ガイドの詳細手順は有料購読者向けで、動画と説明文の全手順の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121422897466015877"
+      ],
+      "fetched_at": "2026-12-13T03:47:07.326512+00:00",
+      "path": "articles/2026-11-11-author-when-to-use-fable-5.2-vs-opus-5.5-in-claude-code-full-tutorial.md"
     },
     {
       "name": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku",
@@ -25951,6 +26018,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/coding-agent/akitaonrails-ai-memory.md",
       "summary": "複数のコーディングエージェント、プロジェクト、マシンで共有する長期メモリを提供する。READMEによると、ライフサイクルフックで観測内容を取り込み、セッション終了時にMarkdownページへまとめ、次のセッションに要約を渡す。検索は全文、エンティティ、リンクを使い、ベクトル検索は任意。引き継ぎには担当者を持つ型付きプロ"
+    },
+    {
+      "name": "Awesome Claude Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/travisvn/awesome-claude-skills",
+      "repo": "travisvn/awesome-claude-skills",
+      "license": "unknown",
+      "stars": 16084,
+      "language": "unknown",
+      "created": "2025-10-16",
+      "updated": "2026-04-28",
+      "forks": 2277,
+      "open_issues": 1037,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 41,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは確認できず不明。READMEではSkillsがClaudeの環境で任意のコードを実行できると注意喚起している。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/yulan666/status/2131948525395329369"
+      ],
+      "fetched_at": "2026-12-13T03:35:46.447076+00:00",
+      "path": "entries/coding-agent/travisvn-awesome-claude-skills.md",
+      "summary": "Claude Skillsの一覧や作成方法、Claude.ai・Claude Code CLI・Claude APIでの利用方法を案内するリポジトリ。READMEは、Skillsを指示・スクリプト・リソースを含むフォルダーとして説明し、Claudeが関連タスクに応じて読み込むとしている。"
     },
     {
       "name": "Claudian",
@@ -41411,6 +41509,37 @@
       "summary": "泛拉丁文字と泛中日韩文字に対応する、黑体風のピクセルフォントです。10px・12pxの等幅／比例モードがあり、言語別字形としてlatin、zh-Hans、zh-Hant、zh-HK、zh-TW、ja、koを用意しています。READMEは比例モードについて、字形に応じた文字幅、より自然な字間と行高、字偶距調整に対応すると"
     },
     {
+      "name": "Awesome Claude Video Skills",
+      "genre": "link-asset",
+      "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+      "repo": "zhuyansen/awesome-claude-video-skills",
+      "license": "unknown",
+      "stars": 3788,
+      "language": "unknown",
+      "created": "2026-09-27",
+      "updated": "2026-12-12",
+      "forks": 370,
+      "open_issues": 56,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 84,
+      "size_kb": 51536,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の16件のエンドツーエンド試験は、投稿者による2026-10-11時点の特定条件下の報告であり、独立検証ではない。投稿文の「180件」に対してREADMEは664 reposと記載しており、件数が一致しない。ライセンスはAPI上で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/yulan666/status/2131948525395329369"
+      ],
+      "fetched_at": "2026-12-13T03:35:52.965686+00:00",
+      "path": "entries/link-asset/zhuyansen-awesome-claude-video-skills.md",
+      "summary": "Claude Code、Codexなどのコーディングエージェント向けに、動画制作・編集やモーショングラフィックスのスキルとツールキットを収集する一覧。READMEはカテゴリ別の一覧とフィルター付きページを案内している。"
+    },
+    {
       "name": "awesome-free-ai-apis",
       "genre": "link-asset",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
@@ -44287,6 +44416,25 @@
       "risk_notes": "",
       "path": "links/link-service/paperanimation-ai.md",
       "summary": "画像1枚から紙風のアニメーションクリップを作る Web ツール。ショート動画のフック用素材（新聞の切り抜き風、紙の折り畳み等）を短時間で作ることを狙う。投稿の説明（paper-style animations）と一致する。"
+    },
+    {
+      "name": "Qdrant",
+      "genre": "link-service",
+      "url": "https://qdrant.tech/",
+      "pricing": "freemium",
+      "pricing_detail": "オープンソース版はApache License 2.0。Qdrant Cloudには恒常的なFree Tierがあり、単一ノード、0.5 vCPU、RAM 1 GB、ディスク4 GB。無料クラスターは1週間未使用で停止し、再有効化されない場合は4週間後に削除される。Standardは使用量ベース、Premiumは年間最低利用額を伴う契約。確認日: 2026-12-13。",
+      "signup_required": "Qdrant Cloudの利用にはアカウントが必要。公式ガイドではFreeクラスターにカード不要と記載。ローカル版はDocker等で起動でき、アカウント登録は不要。",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hey_SpencerAI/status/2120249184079208732"
+      ],
+      "fetched_at": "2026-12-13T03:41:32Z",
+      "path": "links/link-service/qdrant.tech-qdrant.md",
+      "summary": "ベクトル類似検索とベクトルデータベースを提供するサービス。埋め込みベクトルとペイロードを保存・検索・管理できる。公式リポジトリはセマンティック検索や類似検索などの用途を挙げている。"
     },
     {
       "name": "QwenCloud Token Plan",
@@ -47724,6 +47872,37 @@
       "fetched_at": "2026-11-22T15:53:43.614186+00:00",
       "path": "entries/model-serving/unslothai-unsloth.md",
       "summary": "配布者のREADMEによると、Unsloth Desktop、Studio、CoreからLLM、拡散、音声、埋め込みなどのモデルを実行・学習できる。Claude CodeやCodexなどのエージェントとの連携、OpenAI互換APIでのモデル提供、LANやCloudflare経由のリモートアクセスも案内されている。"
+    },
+    {
+      "name": "LlamaFactory",
+      "genre": "model-serving",
+      "url": "https://github.com/hiyouga/LlamaFactory",
+      "repo": "hiyouga/LlamaFactory",
+      "license": "Apache-2.0",
+      "stars": 76532,
+      "language": "Python",
+      "created": "2023-05-28",
+      "updated": "2026-12-11",
+      "forks": 9649,
+      "open_issues": 1337,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 44,
+      "size_kb": 14450,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/hey_SpencerAI/status/2120249184079208732"
+      ],
+      "fetched_at": "2026-12-13T03:41:45.037360+00:00",
+      "path": "entries/model-serving/hiyouga-llamafactory.md",
+      "summary": "公式READMEによると、100以上の大規模言語モデルのファインチューニングに対応し、継続事前学習、教師ありファインチューニング、報酬モデリング、PPO、DPO、KTO、ORPOなどの手法を統合しています。16-bit full-tuning、freeze-tuning、LoRA、複数方式のQLoRAを利用できます。推"
     },
     {
       "name": "LiteLLM",
@@ -54378,6 +54557,37 @@
       "fetched_at": "2026-11-26T03:13:13.537746+00:00",
       "path": "entries/other/harvard-edge-cs249r_book.md",
       "summary": "機械学習システムがどのように作られ、なぜその設計になるのかを学べるオープン教科書シリーズ。READMEは、教科書に加えて構築・計測・教育用の関連教材やツールを案内している。"
+    },
+    {
+      "name": "MLX",
+      "genre": "other",
+      "url": "https://github.com/ml-explore/mlx",
+      "repo": "ml-explore/mlx",
+      "license": "MIT",
+      "stars": 29486,
+      "language": "C++",
+      "created": "2023-11-28",
+      "updated": "2026-12-12",
+      "forks": 2538,
+      "open_issues": 104,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 72552,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/hey_SpencerAI/status/2120249184079208732"
+      ],
+      "fetched_at": "2026-12-13T03:42:16.516017+00:00",
+      "path": "entries/other/ml-explore-mlx.md",
+      "summary": "Apple silicon向けの機械学習用配列フレームワークです。READMEではPython APIのほか、C++、C、Swift API、関数変換、自動微分、自動ベクトル化、遅延計算、動的な計算グラフ、CPU/GPUでの実行、共有メモリを使ったデバイス間の配列利用を挙げています。関連例としてTransformer言"
     },
     {
       "name": "react-spring",
