@@ -10,8 +10,18 @@
 
 - [X: zazzy_stardust の投稿](https://x.com/zazzy_stardust/status/2120252232960794861)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: xiaoyu_Online の投稿](https://x.com/xiaoyu_Online/status/2132007396134564139)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/HyunSeob/droidpod>。
 - [X: wildmindai の投稿](https://x.com/wildmindai/status/2121373897991847985)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Felldude/MiniMaxImage_hdr_diffusers_vae>。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121430466205274239)
+  - 公開に必須の根拠がそろっていません。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121430351847583963)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121428547671887914)
+  - 公開に必須の根拠がそろっていません。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121428476393828739)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121423074293960791)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121422868500361437)
@@ -67,6 +77,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121356285207797771)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2121428151612157963)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: pingfengjj の投稿](https://x.com/pingfengjj/status/2131947799197687882)
   - 公開に必須の根拠がそろっていません。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121422656004300962)
@@ -95,6 +107,10 @@
   - 提案された種別と配布先を確認できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: gustavrlo の投稿](https://x.com/gustavrlo/status/2131754604471980175)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Comfy-Org/Direct3D-v3>。
+- [X: foxhound5533 の投稿](https://x.com/foxhound5533/status/2121429004209250357)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: dextune の投稿](https://x.com/dextune/status/2121392920226119778)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121399932569714920)
@@ -160,6 +176,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121358693875019798)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: OzanTRAI の投稿](https://x.com/OzanTRAI/status/2120258823789089182)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NVIDIAAI の投稿](https://x.com/NVIDIAAI/status/2121382667015090517)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/thinkingmachines/Inkling-2-Small>。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121378540553949244)
