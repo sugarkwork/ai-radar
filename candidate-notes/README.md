@@ -20,6 +20,8 @@
   - 公開に必須の根拠がそろっていません。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121419886069157890)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: thecsguy の投稿](https://x.com/thecsguy/status/2131947970052718985)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121422941116379467)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/tetumemo/status/2118621935974465829>。
@@ -57,6 +59,10 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121388900140937546)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Substack/status/2120933917779972296>。
+- [X: support_huihui の投稿](https://x.com/support_huihui/status/2121423909832847513)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF>。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121373341303046441)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121356285207797771)
@@ -79,6 +85,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF>。
 - [X: kxpkx9 の投稿](https://x.com/kxpkx9/status/2121383753226559684)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: julian_inada の投稿](https://x.com/julian_inada/status/2120255951051903010)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: inoino65536 の投稿](https://x.com/inoino65536/status/2131676769984155760)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: hey_SpencerAI の投稿](https://x.com/hey_SpencerAI/status/2120249184079208732)
@@ -104,6 +112,13 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121364733744034042)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121424381465268323)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121424131857981487)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-NVFP4-8xV100-SXM2-PP2xTP4>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4>。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121424130113192281)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121410802678698426)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121410801562984780)
