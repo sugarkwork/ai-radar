@@ -45,6 +45,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121456840664105242)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121469279786910080)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2120275059457814953)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2121466625476157917)
