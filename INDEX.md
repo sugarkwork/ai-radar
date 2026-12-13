@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3023 件 — リポジトリ 2232, リンク集 157, 記事 563, モデル 55, プロンプト 16 / ⚑ 要確認 2600 件
+収録 3024 件 — リポジトリ 2233, リンク集 157, 記事 563, モデル 55, プロンプト 16 / ⚑ 要確認 2601 件
 
-## リポジトリ（2232）
+## リポジトリ（2233）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（672）
+### その他（673）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -137,6 +137,7 @@
 | [olmOCR](entries/other/allenai-olmocr.md) ⚑ | 19,842 | 1,658 | 停滞 | 0 | 2026-03-25 | 2026-11-23 | 2026-12-13 | Apache-2.0 |
 | [ActivityWatch](entries/other/activitywatch-activitywatch.md) ⚑ | 19,796 | 1,099 | 毎日 | 20 | 2026-11-22 | 2026-11-23 | 2026-12-13 | MPL-2.0 |
 | [KTransformers](entries/other/kvcache-ai-ktransformers.md) ⚑ | 19,771 | 1,624 | 週次 | 11 | 2026-12-10 | 2026-12-13 | 2026-12-13 | Apache-2.0 |
+| [自学是门手艺（The Craft of Selfteaching）](entries/other/xiaolai-the-craft-of-selfteaching.md) ⚑ | 19,634 | 18,136 | 停滞 | 0 | 2026-05-20 | 2026-12-13 | 2026-12-13 | unknown |
 | [Radix Primitives](entries/other/radix-ui-primitives.md) ⚑ | 19,556 | 1,332 | 月次 | 0 | 2026-10-14 | 2026-11-24 | 2026-12-13 | MIT |
 | [Kap](entries/other/wulkano-kap.md) ⚑ | 19,432 | 901 | 停滞 | 0 | 2024-11-12 | 2026-11-22 | 2026-12-13 | MIT |
 | [ai-goofish-monitor](entries/other/usagi-org-ai-goofish-monitor.md) ⚑ | 19,101 | 3,116 | 月次 | 0 | 2026-10-10 | 2026-11-10 | 2026-12-13 | MIT |
@@ -5226,6 +5227,7 @@
 - [olmOCR](entries/other/allenai-olmocr.md) — unverified / ローカルGPU実行には最近のNVIDIA GPUと少なくとも12 GBのGPU RAM、30 GBの空きディスクが必要とREADMEに記載。費用や処理性能の記述はREADME上の説明であり、独立検証していない。
 - [ActivityWatch](entries/other/activitywatch-activitywatch.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [KTransformers](entries/other/kvcache-ai-ktransformers.md) — unverified / 投稿にある671Bモデルを10GB VRAMで学習する条件と4–16.1倍のスループットは、提示されたREADMEで確認できず、再現条件も不明。
+- [自学是门手艺（The Craft of Selfteaching）](entries/other/xiaolai-the-craft-of-selfteaching.md) — unverified / READMEが案内するJupyterLabの具体的な導入手順はリンク先ノートブックにあり、この確認では未確認。READMEにはCC-BY-NC-ND 3.0の記載がある一方、GitHub APIのライセンス値はunknown。実用性や学習効果は独立検証していない。 GitHub APIでライセンスを確認できていません。
 - [Radix Primitives](entries/other/radix-ui-primitives.md) — unverified / 一次資料で未確認: 実行条件。
 - [Kap](entries/other/wulkano-kap.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [ai-goofish-monitor](entries/other/usagi-org-ai-goofish-monitor.md) — unverified / 判定精度、通知遅延、現行の闲鱼環境での動作、モデルAPIの実利用料金、最新リリースの公開日時は未確認。プラットフォームの利用条件への適合性は利用形態に依存する。
