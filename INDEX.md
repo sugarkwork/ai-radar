@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3045 件 — リポジトリ 2249, リンク集 157, 記事 568, モデル 55, プロンプト 16 / ⚑ 要確認 2620 件
+収録 3047 件 — リポジトリ 2251, リンク集 157, 記事 568, モデル 55, プロンプト 16 / ⚑ 要確認 2622 件
 
-## リポジトリ（2249）
+## リポジトリ（2251）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（678）
+### その他（679）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -394,6 +394,7 @@
 | [人情世故指南](entries/other/kkk-bot-howtogetalong.md) ⚑ | 2,215 | 159 | 月次 | 0 | 2026-10-25 | 2026-12-04 | 2026-12-13 | unknown |
 | [audiowaveform](entries/other/bbc-audiowaveform.md) ⚑ | 2,171 | 253 | 停滞 | 0 | 2025-08-24 | 2026-11-18 | 2026-12-13 | GPL-3.0 |
 | [DIAMOND](entries/other/eloialonso-diamond.md) | 2,132 | 170 | 停滞 | 0 | 2024-12-06 | 2026-11-24 | 2026-12-13 | MIT |
+| [Mimik](entries/other/westpoint-io-mimik.md) ⚑ | 2,114 | 250 | 毎日 | 41 | 2026-12-11 | 2026-12-13 | 2026-12-13 | MIT |
 | [Arcade](entries/other/pythonarcade-arcade.md) ⚑ | 2,109 | 388 | 週次 | 8 | 2026-10-30 | 2026-11-19 | 2026-12-13 | unknown |
 | [8bitcn/ui](entries/other/theorcdev-8bitcn-ui.md) ⚑ | 2,099 | 123 | 週次 | 12 | 2026-12-07 | 2026-12-11 | 2026-12-13 | MIT |
 | [Effekseer](entries/other/effekseer-effekseer.md) ⚑ | 2,094 | 337 | 週次 | 17 | 2026-10-30 | 2026-11-16 | 2026-12-13 | MIT |
@@ -2291,7 +2292,7 @@
 | [Retro Design System](entries/link-asset/novusgfx-retro-design-system.md) | 81 | 3 | 停滞 | 0 | 2026-10-29 | 2026-12-07 | 2026-12-13 | MIT |
 | [Pepicons](entries/link-asset/cycraft-pepicons.md) | 60 | 6 | 月次 | 2 | 2026-12-10 | 2026-12-11 | 2026-12-13 | CC-BY-4.0 |
 
-### リンク（作例・インスピレーション）（16）
+### リンク（作例・インスピレーション）（17）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2305,6 +2306,7 @@
 | [AI副業赚钱资讯合集](entries/link-inspiration/xiaomingx-ai-money-maker-handbook.md) ⚑ | 7,712 | 719 | 毎日 | 30 | 2026-11-24 | 2026-11-24 | 2026-12-13 | Apache-2.0 |
 | [The Book of Shaders](entries/link-inspiration/patriciogonzalezvivo-thebookofshaders.md) ⚑ | 7,098 | 763 | 停滞 | 0 | 2026-02-28 | 2026-12-10 | 2026-12-13 | unknown |
 | [Awesome English](entries/link-inspiration/yvoronoy-awesome-english.md) ⚑ | 4,899 | 507 | 月次 | 0 | 2026-11-10 | 2026-11-23 | 2026-12-13 | CC0-1.0 |
+| [Awesome Web Desktops](entries/link-inspiration/syxanash-awesome-web-desktops.md) ⚑ | 2,173 | 125 | 週次 | 17 | 2026-12-12 | 2026-12-13 | 2026-12-13 | CC0-1.0 |
 | [Awesome RSI](entries/link-inspiration/lobehub-awesome-rsi.md) ⚑ | 1,194 | 104 | 毎日 | 60 | 2026-11-26 | 2026-12-07 | 2026-12-13 | CC0-1.0 |
 | [轻松学理财](entries/link-inspiration/zhangxiangliang-personal-financial-planning.md) ⚑ | 544 | 38 | 停滞 | 0 | 2025-07-20 | 2026-12-09 | 2026-12-13 | CC-BY-SA-4.0 |
 | [awesome-jev-tools](entries/link-inspiration/v-modal-awesome-jev-tools.md) ⚑ | 537 | 66 | 週次 | 6 | 2026-12-04 | 2026-12-11 | 2026-12-13 | unknown |
@@ -4884,6 +4886,7 @@
 - [AI副業赚钱资讯合集](entries/link-inspiration/xiaomingx-ai-money-maker-handbook.md) — unverified / 「已验证的技术赚钱方案」などの収益化に関する記述はREADME上の説明で、成果や再現性の根拠は確認できない。
 - [The Book of Shaders](entries/link-inspiration/patriciogonzalezvivo-thebookofshaders.md) — unverified / READMEの記載に基づく紹介。LICENSE欄は「All rights reserved」と記載されており、再利用条件の詳細は不明。 GitHub APIでライセンスを確認できていません。
 - [Awesome English](entries/link-inspiration/yvoronoy-awesome-english.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Awesome Web Desktops](entries/link-inspiration/syxanash-awesome-web-desktops.md) — unverified / 個々の掲載サイトの現在の稼働状況や安全性は未確認。掲載先には点滅するアニメーション、政治・思想・暗号資産関連の内容が含まれる場合があるとREADMEが注意している。
 - [Awesome RSI](entries/link-inspiration/lobehub-awesome-rsi.md) — unverified / 依存関係および実行条件はREADMEに記載がなく不明。
 - [轻松学理财](entries/link-inspiration/zhangxiangliang-personal-financial-planning.md) — unverified / READMEは投資助言を含み得るとし、投資結果のリスクを負わない旨を明記している。個々の記事の内容、情報の正確性、投資判断への有効性はこのREADMEだけでは確認できない。
 - [awesome-jev-tools](entries/link-inspiration/v-modal-awesome-jev-tools.md) — unverified / READMEの記載に基づく未検証の案内。個々の掲載プロジェクトについて、コンパイル、テスト、公開数値の再現性、ライセンス上の利用可否は確認されていない。README上のライセンス情報は不明。 GitHub APIでライセンスを確認できていません。
@@ -5493,6 +5496,7 @@
 - [nv-uefi-unlocker](entries/other/physicsdolphin-nv-uefi-unlocker.md) — unverified / 性能と互換性は開発元の報告に基づき、独立した実機試験は未実施。投稿にあるv2.1.9-diag.3のCSM環境向け復旧処理とUSBへのログ書き込みの保証は未確認。最新安定版のタグは確認したが、公開日時は未確認。
 - [人情世故指南](entries/other/kkk-bot-howtogetalong.md) — unverified / 指南的具体建议未逐条经过系统访谈、行为测试或研究验证；其效果需结合具体关系与环境判断。许可证为作者自定义的个人非商业学习使用许可，商业使用及公开转载、收录或改编发布需另行取得作者明确书面同意。 GitHub APIでライセンスを確認できていません。
 - [audiowaveform](entries/other/bbc-audiowaveform.md) — unverified / READMEによると、継続開発は https://codeberg.org/chrisn/audiowaveform に移っています。この候補の対象URLは指定どおりGitHubリポジトリです。
+- [Mimik](entries/other/westpoint-io-mimik.md) — unverified / Smart blurはトップフレームのテキストノードと入力値を対象とし、iframe、Shadow DOM、画像内文字などは対象外。記録前のスクリーンショットには遡及適用されない。README記載のプライバシー・機能説明は作者の説明であり、独立検証していない。
 - [Arcade](entries/other/pythonarcade-arcade.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [8bitcn/ui](entries/other/theorcdev-8bitcn-ui.md) — unverified / アクセシビリティの実用性や各コンポーネントの動作は独立検証していない。READMEに記載のない対応環境・追加の依存条件は不明。
 - [Effekseer](entries/other/effekseer-effekseer.md) — unverified / READMEには、対応プラットフォームでの再生にはランタイムやプラグインの組み込みが必要とある。具体的な導入手順・依存関係・利用条件はこのREADMEだけでは確認できない。

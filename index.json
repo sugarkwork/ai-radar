@@ -1,5 +1,5 @@
 {
-  "count": 3045,
+  "count": 3047,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -43050,6 +43050,37 @@
       "summary": "READMEでは、英語学習向けのリソースを、学習方法、リスニング、スピーキング、動画視聴、読解、ライティング、AI活用、文法、語彙、ツール、練習問題などの項目に分けて紹介している。"
     },
     {
+      "name": "Awesome Web Desktops",
+      "genre": "link-inspiration",
+      "url": "https://github.com/syxanash/awesome-web-desktops",
+      "repo": "syxanash/awesome-web-desktops",
+      "license": "CC0-1.0",
+      "stars": 2173,
+      "language": "Ruby",
+      "created": "2019-10-08",
+      "updated": "2026-12-12",
+      "forks": 125,
+      "open_issues": 0,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 37,
+      "size_kb": 2499,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "個々の掲載サイトの現在の稼働状況や安全性は未確認。掲載先には点滅するアニメーション、政治・思想・暗号資産関連の内容が含まれる場合があるとREADMEが注意している。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/dextune/status/2121460617441587711"
+      ],
+      "fetched_at": "2026-12-13T16:34:09.493233+00:00",
+      "path": "entries/link-inspiration/syxanash-awesome-web-desktops.md",
+      "summary": "デスクトップOSの外観や機能を模したウェブサイト、アプリ、ポートフォリオ、実験を集めたディレクトリ。READMEでは掲載項目を「Websites」と「Archived」に分けている。掲載サイトの動作確認や品質評価はこの資料からは確認できない。"
+    },
+    {
       "name": "Awesome RSI",
       "genre": "link-inspiration",
       "url": "https://github.com/lobehub/awesome-rsi",
@@ -64179,6 +64210,37 @@
       "fetched_at": "2026-11-24T00:31:01.731872+00:00",
       "path": "entries/other/eloialonso-diamond.md",
       "summary": "READMEによると、DIAMONDは拡散モデルの世界モデル内で強化学習エージェントを学習する仕組みです。Atariの事前学習済み世界モデルと方策を試せます。また、CSGOの世界モデルを試す手順も記載されています。"
+    },
+    {
+      "name": "Mimik",
+      "genre": "other",
+      "url": "https://github.com/westpoint-io/mimik",
+      "repo": "westpoint-io/mimik",
+      "license": "MIT",
+      "language": "TypeScript",
+      "created": "2026-03-20",
+      "updated": "2026-12-11",
+      "forks": 250,
+      "open_issues": 5,
+      "commit_cadence": "daily",
+      "size_kb": 29365,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Smart blurはトップフレームのテキストノードと入力値を対象とし、iframe、Shadow DOM、画像内文字などは対象外。記録前のスクリーンショットには遡及適用されない。README記載のプライバシー・機能説明は作者の説明であり、独立検証していない。",
+      "stars": 2114,
+      "commits_30d": 41,
+      "commits_90d": 100,
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121458854244540425"
+      ],
+      "fetched_at": "2026-12-13T16:33:12.320303+00:00",
+      "path": "entries/other/westpoint-io-mimik.md",
+      "summary": "ブラウザー拡張機能はタブ、デスクトップアプリは画面上のアプリを記録し、クリック、入力、ショートカット、クリップボード操作、ドラッグ、ページ遷移などをステップ化。各ステップに対象を強調・拡大したスクリーンショットを付け、ガイドを編集、再生、書き出しできる。拡張機能限定のSmart blurはメールアドレス、電話番号、SS"
     },
     {
       "name": "Arcade",
