@@ -26,6 +26,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2121459538767589408)
   - 公開に必須の根拠がそろっていません。
+- [X: daaihq の投稿](https://x.com/daaihq/status/2121475884179997040)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121456840462725425)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -43,8 +45,12 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Google/status/2120583966272983331>。
 - [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2131766026056372301)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121471940330193281)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121456840664105242)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121469352302219439)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/Leviwoyun/status/2121469279786910080>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121469279786910080)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2120275059457814953)
