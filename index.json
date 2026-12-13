@@ -1,5 +1,5 @@
 {
-  "count": 3047,
+  "count": 3048,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8745,6 +8745,37 @@
       "fetched_at": "2026-12-03T01:15:50.334129+00:00",
       "path": "entries/agent-framework/google-adk-python.md",
       "summary": "AIエージェントの作成、評価、デプロイを支援するPythonフレームワーク。グラフ型ワークフロー、エージェント間のタスク委譲、複数エージェントの構成、関数・OpenAPI・MCPツールの統合などをREADMEで案内している。Gemini向けに最適化されているが、モデルやデプロイ先に依存しない設計として説明されている。"
+    },
+    {
+      "name": "OpenShell",
+      "genre": "agent-framework",
+      "url": "https://github.com/ai-openshell/openshell",
+      "repo": "ai-openshell/openshell",
+      "license": "Apache-2.0",
+      "stars": 22436,
+      "language": "Rust",
+      "created": "2026-02-24",
+      "updated": "2026-12-13",
+      "forks": 2206,
+      "open_issues": 933,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 120071,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121464390503321832"
+      ],
+      "fetched_at": "2026-12-13T17:23:35.519822+00:00",
+      "path": "entries/agent-framework/ai-openshell-openshell.md",
+      "summary": "公式READMEは、OpenShellを自律型AIエージェント向けのランタイムとして説明しています。READMEによると、各エージェントを隔離サンドボックスで実行し、ファイルアクセス・システムコール・ネットワーク接続をポリシーで制御します。また、実資格情報をエージェントに見せず、承認済みエンドポイント宛てのリクエストに"
     },
     {
       "name": "Elephant-Goldfish Model (EGM)",
