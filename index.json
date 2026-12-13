@@ -1,5 +1,5 @@
 {
-  "count": 3050,
+  "count": 3053,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14914,6 +14914,24 @@
       ],
       "fetched_at": "2026-12-05T14:17:45.496394+00:00",
       "path": "articles/2026-11-09-author-2026-11-9-kintone-documentation-mcp.md"
+    },
+    {
+      "name": "4x R9700とEXL3のハードウェア／ソフトウェア調整記録",
+      "genre": "article",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1xv2jst/4xr9700_exl3_hwsw_tips_ds41f_225bpw_pp_61k_c1",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値および改善効果は投稿者の記述で、独立した実測として確認したものではない。投稿者はテスト、プロファイリング、コーディングをOpusが行ったと記している。結果は記載された4x R9700、EPYC 7302P、512 GBメモリ等の構成に関するもので、他の環境での再現性は未確認。記事本文は更新されており、性能値は更新時点によって異なる。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121468676838670448"
+      ],
+      "fetched_at": "2026-12-13T18:21:32.544446+00:00",
+      "path": "articles/2026-11-13-author-4x-r9700-exl3.md"
     },
     {
       "name": "4台のRaspberry Pi 5でStartlux 4B/9B Instantを動かした報告",
@@ -39716,6 +39734,37 @@
       "summary": "公式READMEによると、動画から透明PNGアニメーションフレームを作成し、背景除去、後処理、フレーム整列、共通サイズまたはフレームごとのタイトなトリミングを行えます。タイトなトリミングではオフセットJSONを保存すると説明されています。"
     },
     {
+      "name": "Gradient Descent for a Face",
+      "genre": "image-gen",
+      "url": "https://github.com/sirioberati/gradient-descent-for-a-face",
+      "repo": "sirioberati/gradient-descent-for-a-face",
+      "license": "unknown",
+      "stars": 117,
+      "language": "HTML",
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "forks": 32,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 69918,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、CUDA経路は未テストです。学習はM3 Proで構築・テストされ、フル実行は約1時間と報告されていますが、独立した実行確認はありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121468923405046105"
+      ],
+      "fetched_at": "2026-12-13T18:22:58.898663+00:00",
+      "path": "entries/image-gen/sirioberati-gradient-descent-for-a-face.md",
+      "summary": "READMEでは、1枚の写真を目標に、位置・大きさ・角度・色・強さを持つブロブを描画し、誤差が小さくなるよう勾配降下法で調整する仕組みを説明しています。学習済みの記録をWebGLページで再生できます。3D回転表示の深度はブロブから学習したものではなく、単一写真からDepth Anything V2 Smallが推定する"
+    },
+    {
       "name": "H3 Image MLX",
       "genre": "image-gen",
       "url": "https://github.com/Anionex/h3-image-mlx",
@@ -51603,6 +51652,37 @@
       "fetched_at": "2026-11-23T01:38:17.309621+00:00",
       "path": "entries/model-serving/suayptalha-qwen3_5-assembly.md",
       "summary": "Qwen3.5-0.8Bのテキスト推論をLinux x86-64 CPUで実行する。トークナイザー、Unicode正規化、チャットテンプレート、モデルのforward pass、サンプリング、テキスト復号をx86-64アセンブリで実装。対話モードと単発プロンプトを利用できる。画像入力には対応しない。"
+    },
+    {
+      "name": "Radeon AI PRO R9700向けDeepSeek V4.1 Flash／Qwen Flash-Nextローカル推論構成",
+      "genre": "model-serving",
+      "url": "https://github.com/mikoskinen/r9700-exact-serving",
+      "repo": "mikoskinen/r9700-exact-serving",
+      "license": "Apache-2.0",
+      "stars": 10,
+      "language": "Shell",
+      "created": "2026-11-13",
+      "updated": "2026-12-07",
+      "forks": 0,
+      "open_issues": 2,
+      "commits_30d": 59,
+      "commit_cadence": "daily",
+      "commits_90d": 78,
+      "size_kb": 73754,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに掲載された性能値やバッチ間の出力一致はリポジトリ作者の報告であり、独立した実測としては確認していません。利用には記載のAMD GPU構成、モデルファイル、コンテナイメージ等が必要です。添付READMEはDeepSeekの起動例の途中で終わっているため、手順全体は確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121468676838670448"
+      ],
+      "fetched_at": "2026-12-13T18:21:19.831595+00:00",
+      "path": "entries/model-serving/mikoskinen-r9700-exact-serving.md",
+      "summary": "READMEは、DeepSeek V4.1 FlashおよびQwen Flash-NextをAMD Radeon AI PRO R9700上でローカル推論サーバーとして動かす構成を説明しています。4枚構成のQwen、4枚または2ノード8枚構成のDeepSeekに対応する構成例が記載されています。性能値と出力一致の記述は"
     },
     {
       "name": "Chinook",
