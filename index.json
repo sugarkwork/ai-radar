@@ -1,5 +1,5 @@
 {
-  "count": 3059,
+  "count": 3060,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -69683,6 +69683,37 @@
       "fetched_at": "2026-12-04T00:27:14.241662+00:00",
       "path": "entries/other/minimax-ai-minimax-m4.md",
       "summary": "READMEは、長期コーディングやエージェントタスクで競争力のある性能を示したとする評価結果を紹介しています。また、Ascend 950DT上の推論効率について、GB300上で動く複数のより小規模なオープンウェイトモデルとの比較を述べています。これはREADME記載の評価であり、独立した実測ではありません。"
+    },
+    {
+      "name": "SpookyGhost",
+      "genre": "other",
+      "url": "https://github.com/SpookyGhost2D/SpookyGhost",
+      "repo": "SpookyGhost2D/SpookyGhost",
+      "stars": 351,
+      "forks": 15,
+      "open_issues": 0,
+      "size_kb": 396,
+      "language": "C++",
+      "created": "2021-05-23",
+      "updated": "2026-10-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/dextune/status/2121483768393560258"
+      ],
+      "fetched_at": "2026-12-13T21:18:34.990649+00:00",
+      "path": "entries/other/spookyghost2d-spookyghost.md",
+      "summary": "READMEでは、SpookyGhostを手続き型のスプライトアニメーションツールと説明している。"
     },
     {
       "name": "Captae",
