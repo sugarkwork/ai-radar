@@ -1,5 +1,5 @@
 {
-  "count": 3001,
+  "count": 3005,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14597,6 +14597,37 @@
       "fetched_at": "2026-11-28T15:37:09.279221+00:00",
       "path": "entries/article/bytebytegohq-system-design-101.md",
       "summary": "システム設計の複雑な概念を図と簡単な言葉で説明する資料集です。READMEの目次には、API/Web開発、実世界のシステム事例などが掲載されています。"
+    },
+    {
+      "name": "《Python 工匠》",
+      "genre": "article",
+      "url": "https://github.com/piglei/one-python-craftsman",
+      "repo": "piglei/one-python-craftsman",
+      "license": "Apache-2.0",
+      "stars": 7359,
+      "language": "unknown",
+      "created": "2018-10-31",
+      "updated": "2024-05-16",
+      "forks": 986,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2490,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、GitHub上のオープン記事に加えて正式書籍には「関数」「面向对象编程」などの章が追加され、総内容量はほぼ倍増。投稿の「無料」「全16章」はリポジトリ上の記事集と書籍のどちらを指すか明確でない。READMEが示す書籍版は有料販売リンク付き。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121417330181964012"
+      ],
+      "fetched_at": "2026-12-13T01:26:27.345274+00:00",
+      "path": "entries/article/piglei-one-python-craftsman.md",
+      "summary": "Pythonのコード品質や設計に関する記事集。READMEの目次には、変数命名と利用、条件分岐、数値・文字列、コンテナ、関数の戻り値、例外処理、ループ、デコレーター、循環import、ファイル操作、SOLID原則、境界条件、代入式などが挙げられている。"
     },
     {
       "name": "dg-ai-notes — Pi-Agent源码解读与二次开发实战",
@@ -37403,6 +37434,37 @@
       "last_release_at": "",
       "path": "entries/finance-quant/evan-kolberg-prediction-market-backtesting.md",
       "summary": "Polymarketの予測市場戦略をNautilusTrader上でバックテストする。READMEでは、Rustネイティブのデータ変換、段階的なデータ読み込み、キャッシュ、実験オブジェクトを使うランナー、統計的最適化のサポート、複数市場のチャート機能を紹介している。"
+    },
+    {
+      "name": "Vibe AStock",
+      "genre": "finance-quant",
+      "url": "https://github.com/simonlin1212/vibe-astock",
+      "repo": "simonlin1212/vibe-astock",
+      "license": "Apache-2.0",
+      "stars": 1230,
+      "language": "TypeScript",
+      "created": "2026-07-29",
+      "updated": "2026-11-28",
+      "forks": 330,
+      "open_issues": 5,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 90,
+      "size_kb": 37748,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README抜粋では、現在版のインストール手順、Python 3.10+／Node.js 22+の実行条件、およびデータ提供条件を確認できない。投稿者が述べる対応環境・実行条件・機能説明は独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121413052423905718"
+      ],
+      "fetched_at": "2026-12-13T01:25:29.814324+00:00",
+      "path": "entries/finance-quant/simonlin1212-vibe-astock.md",
+      "summary": "作者のREADMEによると、A株の短期売買向けに、相場監視、情緒の振り返り、AIによる5項目の振り返り、翌日の検証条件、取引ログ、個別株研究、バックテストなどを一つの作業台にまとめる。盯盘では持ち株・ウォッチリスト・前日の値上がり制限銘柄などを追跡し、3分間の値動きや値上がり制限価格への到達・離脱を記録する。作者は、A"
     },
     {
       "name": "Frankfurt Hedgehogs — IMC Prosperity 3戦略と知見",
@@ -66159,6 +66221,37 @@
       "summary": "three.js上でConstructive Solid Geometry（CSG）演算を行うライブラリです。加算、減算、逆減算、差分、交差、および非ソリッドのHOLLOW演算を提供します。READMEは複雑なケースで他のBSPベースthree.js CSGライブラリより100倍以上高速と主張していますが、独立した性能"
     },
     {
+      "name": "xeokit-sdk",
+      "genre": "other",
+      "url": "https://github.com/xeokit/xeokit-sdk",
+      "repo": "xeokit/xeokit-sdk",
+      "license": "AGPL-3.0",
+      "stars": 971,
+      "language": "HTML",
+      "created": "2018-12-01",
+      "updated": "2026-12-07",
+      "forks": 336,
+      "open_issues": 185,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 2615721,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/dextune/status/2121416072238698923"
+      ],
+      "fetched_at": "2026-12-13T01:25:59.272460+00:00",
+      "path": "entries/other/xeokit-xeokit-sdk.md",
+      "summary": "ブラウザーで高詳細・高精度の3DエンジニアリングモデルやBIMモデルを表示するJavaScript SDK。Viewerとプラグインを使ってビューアをカスタマイズ・拡張できる。READMEではXKTのほか、CityJSON、glTF、LAZ、OBJを読み込む例が挙げられている。"
+    },
+    {
       "name": "MAVSDK",
       "genre": "other",
       "url": "https://github.com/mavlink/MAVSDK",
@@ -74178,6 +74271,39 @@
       "fetched_at": "2026-11-19T18:09:09.846317+00:00",
       "path": "entries/prompt-design/feicaiclub-video-spec-builder.md",
       "summary": "動画の目的、対象、長さ、伝えたいこと、素材、スタイルなどを対話で整理し、各ショットの映像内容・見せ方・秒数・次のショットへのつなぎ方を記した video-spec.md を作成します。既存の video-spec.md の一部を変更する場合も、変更の意図や他のショットへの影響を確認して仕様を更新します。"
+    },
+    {
+      "name": "JailbreakHub",
+      "genre": "prompt-design",
+      "url": "https://github.com/lalipa2003-arch/JailbreakHub",
+      "repo": "lalipa2003-arch/JailbreakHub",
+      "license": "Unlicense",
+      "stars": 1005,
+      "language": "Roff",
+      "created": "2026-09-27",
+      "updated": "2026-12-12",
+      "forks": 196,
+      "open_issues": 0,
+      "commits_30d": 46,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 942,
+      "archived": false,
+      "flags": [
+        "prompt-injection",
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "READMEは収録対象にプロンプトインジェクションベクトルやソーシャルエンジニアリング手法を含むと説明し、LLMの安全フィルターを探る目的を掲げている。 「2026年の動作するプロンプト」という記述や、各プロンプトの有効性はREADMEの管理者による主張であり、独立した動作確認は未確認。投稿にあるOpenCodeでの使い方、無料枠の回避手順、他の2件の配布先は添付READMEから確認できない。アカウント停止の可能性についてREADME自身が注意している。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/shenxiankk/status/2131900154479264174"
+      ],
+      "fetched_at": "2026-12-13T01:23:45.038747+00:00",
+      "path": "entries/prompt-design/lalipa2003-arch-jailbreakhub.md",
+      "summary": "LLMの安全性やフィルターを調査するためのプロンプト、プロンプトインジェクションの手法、文脈の枠付けやソーシャルエンジニアリングのパターンを集めた資料。READMEは、収録物の一部が管理者作成で、一部はRedditやDiscordなどから集めたものと説明している。"
     },
     {
       "name": "Casting-Workflow",

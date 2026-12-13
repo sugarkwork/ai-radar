@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3001 件 — リポジトリ 2216, リンク集 156, 記事 558, モデル 55, プロンプト 16 / ⚑ 要確認 2581 件
+収録 3005 件 — リポジトリ 2220, リンク集 156, 記事 558, モデル 55, プロンプト 16 / ⚑ 要確認 2585 件
 
-## リポジトリ（2216）
+## リポジトリ（2220）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（666）
+### その他（667）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -477,6 +477,7 @@
 | [VidStab](entries/other/georgmartius-vid.stab.md) ⚑ | 996 | 126 | 停滞 | 0 | 2026-08-14 | 2026-11-16 | 2026-12-13 | unknown |
 | [unfake.js](entries/other/jenissimo-unfake.js.md) | 996 | 70 | 月次 | 0 | 2026-09-29 | 2026-11-25 | 2026-12-13 | MIT |
 | [three-bvh-csg](entries/other/gkjohnson-three-bvh-csg.md) ⚑ | 971 | 91 | 週次 | 7 | 2026-11-24 | 2026-12-12 | 2026-12-13 | MIT |
+| [xeokit-sdk](entries/other/xeokit-xeokit-sdk.md) ⚑ | 971 | 336 | 週次 | 6 | 2026-12-07 | 2026-12-13 | 2026-12-13 | AGPL-3.0 |
 | [MAVSDK](entries/other/mavlink-mavsdk.md) ⚑ | 966 | 665 | 毎日 | 37 | 2026-11-24 | 2026-11-25 | 2026-12-13 | BSD-3-Clause |
 | [KiCad Routing Tools](entries/other/drandyhaas-kicadroutingtools.md) ⚑ | 958 | 148 | 毎日 | 100+ | 2026-12-12 | 2026-12-12 | 2026-12-13 | MIT |
 | [NSGo](entries/other/nsgo-dev-nsgo.md) ⚑ | 942 | 66 | 毎日 | 100+ | 2026-12-03 | 2026-12-03 | 2026-12-13 | unknown |
@@ -1864,7 +1865,7 @@
 | [YC GraphQL MCP](entries/mcp-server/arthurcolle-yc-graphql-mcp.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-12-01 | 2026-12-04 | 2026-12-13 | unknown |
 | [gmail-browser-mcp](entries/mcp-server/sparsh101sparsh-gmail-browser-mcp.md) ⚑ | 0 | 0 | 毎日 | 88 | 2026-11-13 | 2026-11-23 | 2026-12-13 | unknown |
 
-### 金融・クオンツ（76）
+### 金融・クオンツ（77）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1926,6 +1927,7 @@
 | [基估宝-实时基金估值](entries/finance-quant/hzm0321-real-time-fund.md) ⚑ | 1,800 | 511 | 週次 | 8 | 2026-12-03 | 2026-12-03 | 2026-12-13 | AGPL-3.0 |
 | [TradingView Screener API (tvscreener)](entries/finance-quant/deepentropy-tvscreener.md) ⚑ | 1,775 | 251 | 月次 | 2 | 2026-11-01 | 2026-11-23 | 2026-12-13 | Apache-2.0 |
 | [prediction-market-backtesting](entries/finance-quant/evan-kolberg-prediction-market-backtesting.md) ⚑ | 1,272 | 206 | 停滞 | 0 | 2026-05-16 | 2026-11-23 | 2026-12-13 | unknown |
+| [Vibe AStock](entries/finance-quant/simonlin1212-vibe-astock.md) ⚑ | 1,230 | 330 | 月次 | 2 | 2026-11-28 | 2026-12-13 | 2026-12-13 | Apache-2.0 |
 | [Frankfurt Hedgehogs — IMC Prosperity 3戦略と知見](entries/finance-quant/timodiehm-imc-prosperity-3.md) ⚑ | 610 | 96 | 停滞 | 0 | 2025-06-23 | 2026-11-29 | 2026-12-13 | unknown |
 | [HyperGrok Trading Desk](entries/finance-quant/galleonlabs-hypergrok-trading-desk.md) ⚑ | 596 | 134 | 毎日 | 29 | 2026-11-22 | 2026-11-23 | 2026-12-13 | MIT |
 | [serenity-stock-choke](entries/finance-quant/fadewalk-serenity-stock-choke.md) | 537 | 56 | 月次 | 0 | 2026-10-06 | 2026-11-23 | 2026-12-13 | MIT |
@@ -2087,7 +2089,7 @@
 | [P-H3-Image ComfyUI sample workflows](entries/image-gen/tori29umai0123-p-h3-image_workflows.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-06 | 2026-11-23 | 2026-12-13 | unknown |
 | [GrabTag](entries/image-gen/blackll7-moss-image-edit-grabtag.md) | 0 | 0 | 毎日 | 43 | 2026-11-09 | 2026-11-23 | 2026-12-13 | MIT |
 
-### プロンプト（デザイン/UI）（54）
+### プロンプト（デザイン/UI）（55）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2124,6 +2126,7 @@
 | [Female Portrait Prompt Director Skill](entries/prompt-design/liyue-aigc-female-portrait-director.md) | 1,834 | 232 | 停滞 | 0 | 2026-07-15 | 2026-12-11 | 2026-12-13 | MIT |
 | [Gemini DemoLab](entries/prompt-design/google-gemini-demolab.md) ⚑ | 1,813 | 93 | 週次 | 5 | 2026-11-27 | 2026-11-29 | 2026-12-13 | Apache-2.0 |
 | [video-spec-builder](entries/prompt-design/feicaiclub-video-spec-builder.md) | 1,078 | 128 | 停滞 | 0 | 2026-05-18 | 2026-11-19 | 2026-12-13 | MIT |
+| [JailbreakHub](entries/prompt-design/lalipa2003-arch-jailbreakhub.md) ⚑ | 1,005 | 196 | 毎日 | 46 | 2026-12-12 | 2026-12-13 | 2026-12-13 | Unlicense |
 | [Casting-Workflow](entries/prompt-design/dama-cyber-casting-workflow.md) ⚑ | 710 | 136 | 停滞 | 0 | 2026-08-07 | 2026-11-14 | 2026-12-13 | unknown |
 | [AI 漫剧 Skills](entries/prompt-design/zhanghao123vip-ai-manju-skills.md) ⚑ | 695 | 124 | 月次 | 2 | 2026-11-01 | 2026-11-10 | 2026-12-13 | MIT |
 | [awesome-aiart-pics-prompts](entries/prompt-design/jermic-awesome-aiart-pics-prompts.md) ⚑ | 618 | 57 | 停滞 | 0 | 2026-08-11 | 2026-11-23 | 2026-12-13 | unknown |
@@ -2294,6 +2297,15 @@
 | [MHub](entries/link-service/jizizr-mhub.md) ⚑ | 230 | 43 | 毎日 | 41 | 2026-11-28 | 2026-12-07 | 2026-12-13 | AGPL-3.0 |
 | [吟诗](entries/link-service/ttnan-yinshi.md) ⚑ | 95 | 20 | 週次 | 13 | 2026-12-05 | 2026-12-11 | 2026-12-13 | unknown |
 
+### 記事（4）
+
+| 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
+|---|---:|---:|---|---:|---|---|---|---|
+| [System Design 101](entries/article/bytebytegohq-system-design-101.md) ⚑ | 91,447 | 10,194 | 停滞 | 0 | 2025-04-04 | 2026-11-28 | 2026-12-13 | unknown |
+| [《Python 工匠》](entries/article/piglei-one-python-craftsman.md) ⚑ | 7,359 | 986 | 停滞 | 0 | 2024-05-16 | 2026-12-13 | 2026-12-13 | Apache-2.0 |
+| [dg-ai-notes — Pi-Agent源码解读与二次开发实战](entries/article/buchidonggua-dg-ai-notes.md) ⚑ | 3,850 | 319 | 停滞 | 0 | 2026-08-23 | 2026-12-12 | 2026-12-13 | MIT |
+| [Agent 记忆系统图解学习指南](entries/article/makiloop-hello-agent-memory.md) ⚑ | 24 | 6 | 毎日 | 21 | 2026-12-11 | 2026-12-12 | 2026-12-13 | unknown |
+
 ### AIエージェント（3）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
@@ -2301,14 +2313,6 @@
 | [agent-browser](entries/agent/vercel-labs-agent-browser.md) ⚑ | 53,601 | 3,757 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-13 | Apache-2.0 |
 | [niubigeo](entries/agent/albert-weasker-niubigeo.md) ⚑ | 10,080 | 817 | 週次 | 7 | 2026-11-20 | 2026-11-23 | 2026-12-13 | Apache-2.0 |
 | [ontosmith](entries/agent/dongbumlee-ontosmith.md) ⚑ | 299 | 31 | 毎日 | 100+ | 2026-11-20 | 2026-11-23 | 2026-12-13 | MIT |
-
-### 記事（3）
-
-| 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
-|---|---:|---:|---|---:|---|---|---|---|
-| [System Design 101](entries/article/bytebytegohq-system-design-101.md) ⚑ | 91,447 | 10,194 | 停滞 | 0 | 2025-04-04 | 2026-11-28 | 2026-12-13 | unknown |
-| [dg-ai-notes — Pi-Agent源码解读与二次开发实战](entries/article/buchidonggua-dg-ai-notes.md) ⚑ | 3,850 | 319 | 停滞 | 0 | 2026-08-23 | 2026-12-12 | 2026-12-13 | MIT |
-| [Agent 记忆系统图解学习指南](entries/article/makiloop-hello-agent-memory.md) ⚑ | 24 | 6 | 毎日 | 21 | 2026-12-11 | 2026-12-12 | 2026-12-13 | unknown |
 
 ### プロンプト（その他）（2）
 
@@ -3868,6 +3872,7 @@
 - [Saver Bot](links/agent-framework/https-x.ai-bot-hwu-tfxaev_zha7hpkg57.md) — unverified / コスト推定・ループ検知・節約効果は未検証。Grok Botの契約・使用履歴の読み取り権限と現行料金の確認が必要。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [WhatsApper](links/agent-framework/https-x.ai-bot-lr1qqk4csgtz127njppq2.md) — unverified / 送信前承認は第三者ボット作者の説明で実効性は未試験。私信・相手の個人情報と接続権限に注意。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [System Design 101](entries/article/bytebytegohq-system-design-101.md) — unverified / ライセンスはGitHub APIでunknown。READMEに並ぶ内容の一部は外部サイトの記事へのリンクで、リポジトリ内に各記事本文が含まれるかは確認できていません。 GitHub APIでライセンスを確認できていません。
+- [《Python 工匠》](entries/article/piglei-one-python-craftsman.md) — unverified / READMEによると、GitHub上のオープン記事に加えて正式書籍には「関数」「面向对象编程」などの章が追加され、総内容量はほぼ倍増。投稿の「無料」「全16章」はリポジトリ上の記事集と書籍のどちらを指すか明確でない。READMEが示す書籍版は有料販売リンク付き。
 - [dg-ai-notes — Pi-Agent源码解读与二次开发实战](entries/article/buchidonggua-dg-ai-notes.md) — unverified / 教程の実用性、記載手順の再現性、投稿者が述べる他製品とのアーキテクチャ対応関係は独立確認していない。
 - [Agent 记忆系统图解学习指南](entries/article/makiloop-hello-agent-memory.md) — unverified / 仓库未标注明确开源许可证；商用复用权限不明。实验的实际运行与复现情况未独立验证。 GitHub APIでライセンスを確認できていません。
 - [$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md) — unverified / 主張の核（$0構成・月$80,000・40クリニック・450件収集・月180件）は全て投稿本文の自己申告で、一次資料の裏付けは無い。確認できたのは次の3点。(1) 投稿本文とメタデータをX APIで実測（2026-10-22T12:37:57Z投稿、likes 189 / views 12,274 / bookmarks 155、投稿内に外部URLは0件）。(2) 動画は実取得でき（HTTP 200、22.5MB、25.05秒、1080x1350/60fps）、フレームには「BOBER / OPUS 5.5」「GRAPH chief-night-01」と表示する演出過多のダッシュボード風UIが写り、都市Austin・目標$50k/mo・240件→25件→提案1件・価格欄blank→$0、最後に$2,000入力で$50,000、送信0件、下部に `~/bober $ run goal.md --public-only --no-send` の行がある。(3) 引用ツイート(2078784709253841039)のt.coはX Article 2078778232250183680 に解決し、記事タイトルは「Claude Second Brain & Folder Workflow: The Complete Guide」で、本文に chief / Seattle / clinic / 80,000 は0回。つまり「下に置いた full setup structure」と称する配布物は本投稿の内容（参謀長エージェントの構成）と対応していない。確認できなかったのは、X Article本文（未ログインだと /i/jf/onboarding/web?redirect_after_login=...&mode=login へリダイレクトされ取得不可。article ID直指定の取得も not_found）、実装コード・配布物・利用条件・料金、収益や契約の実績、動画内UIが実在の実行記録かどうか。動画の数値（Austin 240→25→$50,000）は投稿本文の数値（Seattle 450→40→$80,000）と一致せず、動画は本文に合わせて作られたモック/演出とみられる。著者プロフィールに配布先URLは無く、GitHubの Bobersmart（bio「X content creator and AI developer」、公開6リポジトリ）にも本件の構成物は無い。同名の agent-bober は別所有者のコーディング用ハーネスで本件とは無関係。したがって本項目は「主張の記録」としてのみ扱い、実測値・再現手順として引用しないこと。
@@ -4675,6 +4680,7 @@
 - [基估宝-实时基金估值](entries/finance-quant/hzm0321-real-time-fund.md) — unverified / READMEの記述に基づく機能説明であり、推定値の正確性や外部データ源の可用性は独立確認していない。
 - [TradingView Screener API (tvscreener)](entries/finance-quant/deepentropy-tvscreener.md) — unverified / READMEはTradingViewの利用規約に従う必要があると記載しています。実際のデータ取得可否や利用条件はここでは検証していません。
 - [prediction-market-backtesting](entries/finance-quant/evan-kolberg-prediction-market-backtesting.md) — unverified / READMEには開発中とある。Limitless.exchangeとOpinion.tradeは今後の予定で、Kalshiは公開実行可能なバックテスト経路ではないと記載。ライセンスはAPI上unknownだが、READMEのバッジはMIT + LGPL-3.0-or-laterを示すため、適用範囲は確認が必要。README抜粋にある情報のみを記載。 GitHub APIでライセンスを確認できていません。
+- [Vibe AStock](entries/finance-quant/simonlin1212-vibe-astock.md) — unverified / README抜粋では、現在版のインストール手順、Python 3.10+／Node.js 22+の実行条件、およびデータ提供条件を確認できない。投稿者が述べる対応環境・実行条件・機能説明は独立検証されていない。
 - [Frankfurt Hedgehogs — IMC Prosperity 3戦略と知見](entries/finance-quant/timodiehm-imc-prosperity-3.md) — unverified / ライセンス情報はGitHub APIでunknown。利用・再配布条件は確認できていない。 GitHub APIでライセンスを確認できていません。
 - [HyperGrok Trading Desk](entries/finance-quant/galleonlabs-hypergrok-trading-desk.md) — unverified / 独立した動作検証は未実施。各環境の導入・権限設定、注文承認の強制と迂回耐性、取引成績、ホスト環境と取引所の料金は未確認。v1.7.1のリリースノートによると、公開Grok Botテンプレートは当時v1.7.0を配布しており、v1.7.1への更新状況は未確認。
 - [Finance Quant Skills](entries/finance-quant/lzwme-finance-quant-skills.md) — unverified / READMEには取引下单に対応するMiniQMTや各データ接続の利用条件が記載されていますが、対象バージョンごとの条件や実用・再現性は未確認です。ライセンスはREADMEがMITと記載する一方、取得済みのGitHub測定値ではunknownです。回测・分析は将来の利益を示すものではありません。 GitHub APIでライセンスを確認できていません。
@@ -5505,6 +5511,7 @@
 - [Whisper Flow](entries/other/dimastatz-whisper-flow.md) — unverified / The README reports benchmark results of latency below 500 ms and a word error rate around 7% on an M1 MacBook Air with 16 GB RAM; these are author-reported results, not independent measurements. The attached README ends during the development setup instructions, so later setup details are unavailable.
 - [VidStab](entries/other/georgmartius-vid.stab.md) — unverified / 補正量・画質・処理速度は実測していない。READMEはmasterの仕様を含むため、最新公開リリースv1.1.2や各FFmpeg配布ビルドでの機能差は未確認。公開日の年は取得した表示から確定できなかった。ライセンス欄は親工程のAPI値を保持し、利用条件は対象バージョンのライセンス文書で確認する。 GitHub APIでライセンスを確認できていません。
 - [three-bvh-csg](entries/other/gkjohnson-three-bvh-csg.md) — unverified / READMEは本ライブラリをexperimental, in progressとし、数値精度や例外ケースにより出力形状が完全なtwo-manifoldにならない場合があると記載しています。入力Brushの形状にはtwo-manifold（水密で三角形の貫通がないこと）が必要です。性能・品質の独立検証は未確認です。
+- [xeokit-sdk](entries/other/xeokit-xeokit-sdk.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [MAVSDK](entries/other/mavlink-mavsdk.md) — unverified / 一次資料で未確認: 技術背景。
 - [KiCad Routing Tools](entries/other/drandyhaas-kicadroutingtools.md) — unverified / X投稿にある「KiCad公式Plugin and Content Manager repositoryでtesting扱い」という掲載状況は、添付READMEでは確認できていません。
 - [NSGo](entries/other/nsgo-dev-nsgo.md) — unverified / 初期段階でAPIは安定していないとREADMEに記載。 GitHub APIでライセンスを確認できていません。
@@ -5733,6 +5740,7 @@
 - [Gorden Super PPT Skills](entries/prompt-design/gordensun-gordensuperpptskills.md) — unverified / README声称转换结果“完全可编辑”，并称转换一张图片约消耗Plus订阅5小时额度的10%；这些效果和额度数据未独立验证。 GitHub APIでライセンスを確認できていません。
 - [GitReverse](entries/prompt-design/filiksyos-gitreverse.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Gemini DemoLab](entries/prompt-design/google-gemini-demolab.md) — unverified / READMEの性能評価は作者側の報告で、独立した評価結果は確認していない。
+- [JailbreakHub](entries/prompt-design/lalipa2003-arch-jailbreakhub.md) — prompt-injection, malicious, unverified / READMEは収録対象にプロンプトインジェクションベクトルやソーシャルエンジニアリング手法を含むと説明し、LLMの安全フィルターを探る目的を掲げている。 「2026年の動作するプロンプト」という記述や、各プロンプトの有効性はREADMEの管理者による主張であり、独立した動作確認は未確認。投稿にあるOpenCodeでの使い方、無料枠の回避手順、他の2件の配布先は添付READMEから確認できない。アカウント停止の可能性についてREADME自身が注意している。
 - [Casting-Workflow](entries/prompt-design/dama-cyber-casting-workflow.md) — unverified / 内容の独創性や朱雀検出への効果はREADME内の作者の説明であり、独立検証は確認できません。READMEはMITと記載していますが、測定データ上のライセンス情報はunknownです。 GitHub APIでライセンスを確認できていません。
 - [AI 漫剧 Skills](entries/prompt-design/zhanghao123vip-ai-manju-skills.md) — unverified / 最新リリースは未確認。動作検証はREADMEの作者報告に基づく。残りの題材の個別動作、各対応環境での再現性、生成物の品質は今回独立に検証していない。
 - [awesome-aiart-pics-prompts](entries/prompt-design/jermic-awesome-aiart-pics-prompts.md) — unverified / リポジトリのREADMEは約9.49 MBでWeb上に内容が表示されず、プロンプト本文・写真関連の実件数・利用条件を直接確認できていない。GitHub API上のライセンスも不明。投稿者が述べた「主体を入れ替えて使える」という手軽さや生成結果の品質は独立に確認していない。 GitHub APIでライセンスを確認できていません。
