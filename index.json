@@ -1,5 +1,5 @@
 {
-  "count": 2998,
+  "count": 3001,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -39042,6 +39042,37 @@
       "summary": "プレイヤーが立てる場所などからカメラ位置を計画し、各視点の画像を画像モデルで描画して、レベルのUVテクスチャに投影・ベイクする。テクスチャまたはテクスチャ付きglTFを出力できる。READMEは、現実的な建物を数メートル以上離れて見る三人称・トップダウンのゲーム、トレーラー、大きな背景などを用途として挙げる。様式化され"
     },
     {
+      "name": "Open Vision Banana",
+      "genre": "image-gen",
+      "url": "https://github.com/OpenVisionBanana/OpenVisionBanana",
+      "repo": "OpenVisionBanana/OpenVisionBanana",
+      "license": "unknown",
+      "stars": 221,
+      "language": "Python",
+      "created": "2026-08-12",
+      "updated": "2026-11-21",
+      "forks": 15,
+      "open_issues": 2,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 9717,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "APIで確認されたライセンスは unknown です。READMEにはベースモデルとの組み合わせが記載されていますが、利用条件を確定できるライセンス情報はこの資料では確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2121409528965287937"
+      ],
+      "fetched_at": "2026-12-13T00:25:12.332448+00:00",
+      "path": "entries/image-gen/openvisionbanana-openvisionbanana.md",
+      "summary": "公式READMEによると、FLUX.2 [klein]を微調整したモデルで、プロンプトによりセマンティック・インスタンス・参照セグメンテーション、深度・表面法線推定、画像編集、テキストからの画像生成を行います。READMEはベンチマーク上の性能も報告していますが、ここでは著者らの報告として扱います。"
+    },
+    {
       "name": "MonoPix",
       "genre": "image-gen",
       "url": "https://github.com/handsupmin/mono-pix",
@@ -39166,6 +39197,37 @@
       "fetched_at": "2026-12-06T19:41:11.128668+00:00",
       "path": "entries/image-gen/hyhy111-game-assets-maker.md",
       "summary": "公式READMEによると、動画から透明PNGアニメーションフレームを作成し、背景除去、後処理、フレーム整列、共通サイズまたはフレームごとのタイトなトリミングを行えます。タイトなトリミングではオフセットJSONを保存すると説明されています。"
+    },
+    {
+      "name": "H3 Image MLX",
+      "genre": "image-gen",
+      "url": "https://github.com/Anionex/h3-image-mlx",
+      "repo": "Anionex/h3-image-mlx",
+      "stars": 104,
+      "forks": 11,
+      "open_issues": 4,
+      "size_kb": 26773,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 21,
+      "commits_90d": 50,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121410802678698426"
+      ],
+      "fetched_at": "2026-12-13T00:26:29.118895+00:00",
+      "path": "entries/image-gen/anionex-h3-image-mlx.md",
+      "summary": "公式READMEは、Apple Silicon Mac上でMiniMax H3 Imageを使ったローカルのテキスト画像生成と複数画像編集に対応し、CLIとPython APIから利用できると説明している。W8A8量子化、Metalによる高速化、段階実行、重みのオンデマンド読み込み、先読みと非同期処理によるメモリ使用量"
     },
     {
       "name": "@xprite/pixelate",
@@ -64784,6 +64846,37 @@
       "fetched_at": "2026-12-10T10:27:03.019099+00:00",
       "path": "entries/other/mactools-app-mactools.md",
       "summary": "READMEでは、macOSメニューバーから使うネイティブアプリとして、プラグインの選択、カスタムパネル、ワークフロー、アクション検索を説明しています。機能一覧には、ディスプレイ調整、ファン管理、システム監視、クリップボード履歴、カレンダーなどが挙げられています。"
+    },
+    {
+      "name": "ZigZag",
+      "genre": "other",
+      "url": "https://github.com/simpsoka/zigzag",
+      "repo": "simpsoka/zigzag",
+      "license": "Apache-2.0",
+      "stars": 1435,
+      "language": "Rust",
+      "created": "2026-10-30",
+      "updated": "2026-12-12",
+      "forks": 131,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 33522,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X投稿の11種類のステッチ、素材別プリセット、重なり除去やジャンプステッチ処理の詳細、およびBrother Skitchでの実機テストは、提示されたREADME抜粋では確認できない。READMEにはSkitchへのBluetooth送信対応は記載されている。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121408424940282117"
+      ],
+      "fetched_at": "2026-12-13T00:24:07.108255+00:00",
+      "path": "entries/other/simpsoka-zigzag.md",
+      "summary": "公式READMEによると、SVG作品を刺繍ステッチに変換してエディターで調整し、PES、DST、EXP、JEF、VP3形式で書き出せる。Brother Skitch (PP1)へBluetoothで、BrotherまたはBaby Lockの無線LAN対応機へネットワーク経由で送信する機能も説明されている。Rust製のC"
     },
     {
       "repo": "echris6/motion-video-kit",
