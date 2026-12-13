@@ -1,5 +1,5 @@
 {
-  "count": 3063,
+  "count": 3074,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10354,6 +10354,37 @@
       "summary": "13本のスキルで構成: outlier-post-finder / transcript-intelligence / comment-mining / competitor-social-research / ad-library-teardown / trend-discovery / influencer-pro"
     },
     {
+      "name": "Suparagent",
+      "genre": "agent-framework",
+      "url": "https://github.com/Anil-matcha/suparagent",
+      "repo": "Anil-matcha/suparagent",
+      "license": "Apache-2.0",
+      "stars": 7312,
+      "language": "Python",
+      "created": "2023-05-25",
+      "updated": "2026-12-11",
+      "forks": 967,
+      "open_issues": 16,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9322,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは本プロジェクトを開発中とし、デスクトップリリースやセルフホスト等は実験的で進化中と説明しています。インストーラーは実験的かつ未署名で、リリース間の更新経路はエンドツーエンドで未検証です。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121488401471852564"
+      ],
+      "fetched_at": "2026-12-13T22:24:38.620807+00:00",
+      "path": "entries/agent-framework/anil-matcha-suparagent.md",
+      "summary": "公式READMEによると、名前・役割・エンジン・ワークスペース・メモリー・承認設定を持つエージェントを作成できます。リード役が専門エージェントに作業を委任したり、共有ルームで調整したりできます。会話やメモリーの検索、定期・Webhook・手動実行のルーティン、承認付きのツール利用なども説明されています。利用可能な機能は"
+    },
+    {
       "name": "Follow Builders, Not Influencers",
       "genre": "agent-framework",
       "url": "https://github.com/zarazhangrui/follow-builders",
@@ -13065,6 +13096,37 @@
       "fetched_at": "2026-11-22T13:15:22.748066+00:00",
       "path": "entries/agent-framework/poco-ai-agentero-dsh-plugin.md",
       "summary": "Agenteroの文献庫、ノート、PDF閲覧機能をDeepSeek Harness（dsh）内で利用するプラグイン。文献の検索・タグ付け・インポート、PDFの閲覧・検索・ハイライト・注釈、選択箇所の翻訳や対話への追加ができる。dshで設定したDeepSeekモデルを使う全文翻訳、Agentによる文献・ノートの検索やノー"
+    },
+    {
+      "name": "Outsourcerer",
+      "genre": "agent-framework",
+      "url": "https://github.com/alexgreensh/outsourcerer",
+      "repo": "alexgreensh/outsourcerer",
+      "license": "unknown",
+      "stars": 223,
+      "language": "Shell",
+      "created": "2026-07-10",
+      "updated": "2026-12-11",
+      "forks": 19,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 39558,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121488401471852564"
+      ],
+      "fetched_at": "2026-12-13T22:25:40.508133+00:00",
+      "path": "entries/agent-framework/alexgreensh-outsourcerer.md",
+      "summary": "公式READMEは、Claude CodeまたはCodexのセッションから他のAIツールへ作業を委任し、並列実行や進行状況の監督、結果確認を行うツールとして説明している。作者は、複数モデルによるレビュー、エージェントの並列実行、役割定義のフォルダーを使ったfanoutも可能としている。これらはREADMEに記載された機"
     },
     {
       "name": "DSH Crew",
@@ -17892,6 +17954,24 @@
       ],
       "fetched_at": "2026-12-01T21:17:55.707856+00:00",
       "path": "articles/2026-11-08-author-gradient-free-weight-editing-reduces-overthinking-in-qwen3.8-27b.md"
+    },
+    {
+      "name": "Grok Bot’s Second Brain: How to Run a Business Through It",
+      "genre": "article",
+      "url": "https://x.com/i/article/2094332443113242625",
+      "published": "2026-08-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事のコマンド例と実用性は独立検証・再現未確認。Stripe sandbox作成例の starter リポジトリは example のプレースホルダーで、実際に使うリポジトリや各コマンドの前提条件は記事から確認できない。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121488401471852564"
+      ],
+      "fetched_at": "2026-12-13T22:28:08.986439+00:00",
+      "path": "articles/2026-08-31-author-grok-bot-s-second-brain-how-to-run-a-business-through-it.md"
     },
     {
       "name": "Grok BotとChatCutを使ったスマートフォンでの文旅紹介動画制作",
@@ -27482,6 +27562,37 @@
       "summary": "READMEは、このClaude Code SkillからNotebookLMのノートブックに質問し、アップロード済み資料をもとに回答を得る機能を説明しています。ノートブックのリンクをライブラリに保存し、質問に応じて選択する機能も記載されています。これらはREADMEの説明で、独立した動作確認ではありません。"
     },
     {
+      "name": "Forge",
+      "genre": "coding-agent",
+      "url": "https://github.com/tailcallhq/forgecode",
+      "repo": "tailcallhq/forgecode",
+      "license": "Apache-2.0",
+      "stars": 7643,
+      "language": "Rust",
+      "created": "2024-12-08",
+      "updated": "2026-12-13",
+      "forks": 1449,
+      "open_issues": 41,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 20479,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明と手順は作者の記載に基づき、独立した動作検証はありません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121488401471852564"
+      ],
+      "fetched_at": "2026-12-13T22:26:30.852034+00:00",
+      "path": "entries/coding-agent/tailcallhq-forgecode.md",
+      "summary": "公式READMEはForgeをAI機能を開発環境に統合するターミナル向けコーディングエージェントと説明しています。対話型TUIでのコード理解、機能実装支援、デバッグ支援、コードレビュー、学習支援、リファクタリング支援などを例示しています。これらはREADMEに記載された機能・利用例です。"
+    },
+    {
       "repo": "Louis-CFM/coucou",
       "name": "Coucou",
       "genre": "coding-agent",
@@ -32118,6 +32229,37 @@
       "fetched_at": "2026-11-30T00:11:17.989892+00:00",
       "path": "entries/coding-agent/ycc-lover-research-starter-skills.md",
       "summary": "科研の選題・文献検索と読解・論文執筆・审稿対応・実験図表の確認・編集可能な研究発表資料の作成などを支援する、総入口1つと専門モジュール6つのCodex向けスキルを提供する。READMEでは、材料の整理、根拠に沿った文章作成、PPTXや講稿の作成などを挙げている。"
+    },
+    {
+      "name": "Nova / Supercode",
+      "genre": "coding-agent",
+      "url": "https://github.com/yashdev9274/supercli",
+      "repo": "yashdev9274/supercli",
+      "license": "MIT",
+      "stars": 265,
+      "language": "TypeScript",
+      "created": "2026-01-04",
+      "updated": "2026-12-13",
+      "forks": 51,
+      "open_issues": 6,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 71218,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのクイックスタートはGit、Bun 1.2+、ローカルDB用Docker Desktopを前提とし、環境変数設定とPostgreSQL起動を含む。個別環境での実用性・再現性は未確認。READMEには機能の説明があるが、独立した性能評価は確認していない。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121488401471852564"
+      ],
+      "fetched_at": "2026-12-13T22:25:09.538294+00:00",
+      "path": "entries/coding-agent/yashdev9274-supercli.md",
+      "summary": "公式READMEはNovaをAIエンジニアリングワークスペースと説明し、コーディングエージェントCLI、リポジトリの調査・変更、差分やプルリクエストのレビュー、接続アプリの利用を挙げている。機能の説明はREADME記載に基づき、独立した評価ではない。"
     },
     {
       "name": "AI Second Brain",
@@ -42342,6 +42484,37 @@
       "summary": "4シリーズの計280ポーズから参照画像を選べる。正面・斜め・側面・上・下の5方向を扱い、品質審査で除外されたビューなどには欠番がある。名称とカテゴリは日・中・英・韓の4言語。"
     },
     {
+      "name": "awesome-grokbot",
+      "genre": "link-asset",
+      "url": "https://github.com/kydlikebtc/awesome-grokbot",
+      "repo": "kydlikebtc/awesome-grokbot",
+      "license": "unknown",
+      "stars": 528,
+      "language": "Python",
+      "created": "2026-09-01",
+      "updated": "2026-11-16",
+      "forks": 62,
+      "open_issues": 13,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 44,
+      "size_kb": 10795,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文は15個のプロジェクトを紹介するが、このリポジトリはREADMEによるとx.ai上の公開Grok Bot設定の索引であり、15プロジェクトの一覧ではない。README記載の利用手順は、Mac・Windows・iPhoneでGrok Botを導入し、共有リンクの公開プレビューを確認してから「Add to Grok Bot」を押すというもの。共有設定は第三者提供で信頼できないものとして扱うこと、同一アカウント上のボットが単一コンピューターを共有することもREADMEに記載されている。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121488401471852564"
+      ],
+      "fetched_at": "2026-12-13T22:28:11.930315+00:00",
+      "path": "entries/link-asset/kydlikebtc-awesome-grokbot.md",
+      "summary": "READMEによると、Grok Botの公開設定を検索・閲覧するための索引で、サイト上で検索とカテゴリ絞り込みができる。リポジトリ自体はGrok Botやインストーラー、ソースコードではない。"
+    },
+    {
       "type": "repo",
       "name": "idlerunner00/procedural-pixel-creatures",
       "genre": "link-asset",
@@ -43416,6 +43589,37 @@
       "fetched_at": "2026-12-11T16:14:06.444300+00:00",
       "path": "entries/link-inspiration/v-modal-awesome-jev-tools.md",
       "summary": "Jevを利用する公開プロジェクトや開発パターンを、分類・ルーティング、検証・ガードレール、エージェント判断、SDK・統合などのカテゴリから探せる。READMEはJevを、非構造化状態と型付きの質問を受け、選択・スコア・真偽値などの型付き判断と信頼度を返すものと説明している。"
+    },
+    {
+      "name": "Awesome Grok Bot",
+      "genre": "link-inspiration",
+      "url": "https://github.com/RongleCat/awesome-grok-bot",
+      "repo": "RongleCat/awesome-grok-bot",
+      "license": "unknown",
+      "stars": 534,
+      "language": "Python",
+      "created": "2026-08-19",
+      "updated": "2026-10-10",
+      "forks": 91,
+      "open_issues": 31,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 75,
+      "size_kb": 91535,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはこの一覧をxAIやCursorと無関係の非公式コミュニティ一覧と説明している。掲載項目の現状や内容は個別に確認されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121488401471852564"
+      ],
+      "fetched_at": "2026-12-13T22:27:05.351836+00:00",
+      "path": "entries/link-inspiration/ronglecat-awesome-grok-bot.md",
+      "summary": "READMEは、Grok Botに関する公式リソース、チュートリアルとガイド、利用事例、Skills・Plugins・MCP、レビューと比較、オープンソース代替、コミュニティ情報、関連リストをまとめています。個別資料やプロジェクトを探すための索引として利用できます。"
     },
     {
       "name": "InstaLanding.ai",
@@ -49089,6 +49293,37 @@
       "fetched_at": "2026-11-25T17:30:26.474088+00:00",
       "path": "entries/model-serving/magnitudedev-magnitude.md",
       "summary": "オープンモデルをGPU・システムRAM・SSDに分散して実行する推論エンジン。READMEによると、Apple Silicon、NVIDIA、AMD、Intel GPUおよびCPUに対応し、Pi、OpenCode、Hermes、Codexなどのエージェントへ接続できる。その他のエージェントはOpenAI互換API経由で"
+    },
+    {
+      "name": "Grok2API",
+      "genre": "model-serving",
+      "url": "https://github.com/chenyme/grok2api",
+      "repo": "chenyme/grok2api",
+      "license": "MIT",
+      "stars": 7930,
+      "language": "Go",
+      "created": "2025-10-10",
+      "updated": "2026-12-12",
+      "forks": 2333,
+      "open_issues": 7,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 57,
+      "size_kb": 12521,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは技術調査・学習目的とし、Grokの利用規約と現地法令の遵守を求めている。Grokの公式規約との適合性や実際の動作は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121488401471852564"
+      ],
+      "fetched_at": "2026-12-13T22:26:07.450526+00:00",
+      "path": "entries/model-serving/chenyme-grok2api.md",
+      "summary": "READMEによると、Grok Build・Grok Web・Grok Consoleのアカウントプールを管理し、OpenAI互換およびAnthropic互換のAPIを提供するGo製ゲートウェイ。READMEはResponses、Chat Completions、Anthropic Messages、画像、非同期動画A"
     },
     {
       "name": "Shimmy",
@@ -62076,6 +62311,37 @@
       "summary": "Minecraftに、建築・装飾・見た目を重視した自動化のためのツールとブロックを追加する。アニメーションする部品を組み合わせた装置を、さまざまな構成で作れる。ゲーム内のビジュアルドキュメント「Ponder」が追加された仕組みや装置を案内する。出典: https://github.com/Creators-of-Cre"
     },
     {
+      "name": "My IELTS",
+      "genre": "other",
+      "url": "https://github.com/hefengxian/my-ielts",
+      "repo": "hefengxian/my-ielts",
+      "license": "unknown",
+      "stars": 4585,
+      "language": "Vue",
+      "created": "2023-07-15",
+      "updated": "2026-08-17",
+      "forks": 504,
+      "open_issues": 17,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 752943,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上のライセンスはunknown。READMEは商用目的での利用を禁止している。掲載資料の権利関係や、学習効果は独立に確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121488297956356579"
+      ],
+      "fetched_at": "2026-12-13T22:22:23.030881+00:00",
+      "path": "entries/other/hefengxian-my-ielts.md",
+      "summary": "READMEによると、IELTS向けの語彙・文法・リスニング・リーディング・ライティング資料を掲載。語彙には一覧と練習モード、打字練習、原書音声があり、文法には動画・講義資料・マインドマップ、リスニングには基本概念や試験のコツ、179の頻出語、リーディングには538の頻出語同義置換、ライティングには100文翻訳練習が記"
+    },
+    {
       "name": "AutoSubs",
       "genre": "other",
       "url": "https://github.com/tmoroney/auto-subs",
@@ -64085,6 +64351,37 @@
       "fetched_at": "2026-11-14T07:18:40.305548+00:00",
       "path": "entries/other/synfig-synfig.md",
       "summary": "ベクターおよびビットマップのアートワークを使った2Dアニメーションを制作する。READMEでは、フレームごとにアニメーションを作成する必要をなくし、より少ない人員と資源で高品質なアニメーションを制作できると説明している。"
+    },
+    {
+      "name": "Navop",
+      "genre": "other",
+      "url": "https://github.com/feigeCode/navop",
+      "repo": "feigeCode/navop",
+      "license": "unknown",
+      "stars": 2407,
+      "language": "Rust",
+      "created": "2026-07-10",
+      "updated": "2026-12-13",
+      "forks": 247,
+      "open_issues": 56,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 102466,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンス表示は Apache-2.0 と追加条項の併記です。提供されたREADME本文では追加条項の内容を確認できないため、利用条件の詳細は不明です。機能の実用性・再現性は独立確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121489556625363444"
+      ],
+      "fetched_at": "2026-12-13T22:28:21.007765+00:00",
+      "path": "entries/other/feigecode-navop.md",
+      "summary": "公式READMEは、データベース、Redis、MongoDB、SSH・ターミナル、ファイル転送、リモートデスクトップ、AI・自動化を一つのデスクトップ作業環境にまとめると説明しています。SQL生成・分析、ターミナル支援も機能として挙げています。投稿にあるサーバー監視については、提供されたREADME本文で明確な記載を確"
     },
     {
       "name": "Ram-Altman",
@@ -71184,6 +71481,37 @@
       "fetched_at": "2026-11-30T00:13:40.346173+00:00",
       "path": "entries/other/aidan-clyens-terraingenerator.md",
       "summary": "READMEによると、ランダムノイズを使った地形メッシュと水面メッシュの生成、シーン内へのオブジェクトのランダム配置ができる。地形設定のランダム化、生成した地形の保存・読み込みにも対応する。"
+    },
+    {
+      "name": "Crivo",
+      "genre": "other",
+      "url": "https://github.com/ravelroot/Pixel-Art-Matrix-Editor",
+      "repo": "ravelroot/Pixel-Art-Matrix-Editor",
+      "license": "unknown",
+      "stars": 137,
+      "language": "JavaScript",
+      "created": "2026-10-21",
+      "updated": "2026-12-12",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 45602,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「12種類の用意済み動作」、作成・アラーム・衝突イベントの具体例、および.onion skinの説明は、提供されたREADME本文では確認できない。投稿者の記述として扱い、READMEでの裏付けは未確認。ライセンスはGitHub APIでunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/dextune/status/2121490814904005094"
+      ],
+      "fetched_at": "2026-12-13T22:29:11.596190+00:00",
+      "path": "entries/other/ravelroot-pixel-art-matrix-editor.md",
+      "summary": "ブラウザーで動くピクセルアートエディター。READMEでは、23種類の描画ツール、レイヤーやグループ、アニメーション、PNG・GIF・スプライトシート・.aseなどへの書き出しを説明している。ゲーム制作機能では、タイルを使ったシーンやキャラクター、敵、アイテム、ルール、音楽などを組み合わせ、完成したゲームをHTMLペー"
     },
     {
       "repo": "christianmat/jev-pokemon",
