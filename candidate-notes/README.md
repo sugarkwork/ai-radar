@@ -124,6 +124,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Comfy-Org/Direct3D-v3>。
 - [X: foxhound5533 の投稿](https://x.com/foxhound5533/status/2121429004209250357)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: dextune の投稿](https://x.com/dextune/status/2121445768330727908)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: dextune の投稿](https://x.com/dextune/status/2121437715061416105)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2121437714704990337)
@@ -147,6 +149,9 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121364733744034042)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: benshandebiao の投稿](https://x.com/benshandebiao/status/2121442979999297863)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: automatool_app の投稿](https://x.com/automatool_app/status/2120260327837179907)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121439482868076985)
@@ -196,6 +201,8 @@
 - [X: TuyetloanP81840 の投稿](https://x.com/TuyetloanP81840/status/2121412158617764111)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121441741790421061)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121426642233073938)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121419092020302328)
