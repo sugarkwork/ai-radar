@@ -1,5 +1,5 @@
 {
-  "count": 3029,
+  "count": 3032,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -38901,6 +38901,37 @@
       "summary": "テキスト→画像、単一参照画像の編集、複数参照画像の編集を1つのモデルで扱う（全バリアント共通）"
     },
     {
+      "name": "gowall",
+      "genre": "image-gen",
+      "url": "https://github.com/Achno/gowall",
+      "repo": "Achno/gowall",
+      "license": "MIT",
+      "stars": 2331,
+      "language": "Go",
+      "created": "2024-07-22",
+      "updated": "2026-12-06",
+      "forks": 39,
+      "open_issues": 18,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 22,
+      "size_kb": 8666,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明と手順は公式READMEの記載に基づきます。画像処理の品質や各機能の実用性は独立に確認していません。READMEは、ドキュメントが最新リリースの機能・コマンドを示すと説明しています。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/dextune/status/2121453072643719488"
+      ],
+      "fetched_at": "2026-12-13T12:29:45.681831+00:00",
+      "path": "entries/image-gen/achno-gowall.md",
+      "summary": "公式READMEは、壁紙などの画像をテーマの配色に変換するほか、画像圧縮、画像・PDFからのOCR、AI画像アップスケーリング、アイコンのテーマ変換、ピクセルアート化、色の置換、GIF作成、色パレット抽出、形式変換、背景除去などを機能として列挙しています。OCRについては、従来型OCR、視覚言語モデル、ハイブリッド方式"
+    },
+    {
       "type": "repo",
       "name": "Qwen-Image-2.1",
       "genre": "image-gen",
@@ -49816,6 +49847,37 @@
       "commits_90d": 3,
       "path": "entries/model-serving/stargazerx0-specpilot.md",
       "summary": "投機的デコーディング構成6通り（Qwen3.8-27B BF16 + DFlash2 / + DSpark を H100 と RTX PRO 6000 で、Qwen3.8-27B FP8 の batching 2通り、Muse-Glimmer-30B + DFlash2）について、最適化済みエンジン（settings/"
+    },
+    {
+      "name": "YASAKANI",
+      "genre": "model-serving",
+      "url": "https://github.com/yasakani-dev/yasakani",
+      "repo": "yasakani-dev/yasakani",
+      "license": "Apache-2.0",
+      "stars": 208,
+      "language": "Python",
+      "created": "2026-11-12",
+      "updated": "2026-12-12",
+      "forks": 39,
+      "open_issues": 13,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 22523,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はWindows・RTX 5090・Qwen3.8-27Bのみ対応と述べるが、READMEはWindowsまたはLinux、Qwen3.8-27BとQwen4-35B-A3Bを記載し、Inkling-2 MiniとGemma 4 31Bも実験的対応としている。 投稿はWindows・RTX 5090・Qwen3.8-27Bのみ対応と説明しているが、提供された公式READMEはWindowsまたはLinux、Qwen3.8-27BとQwen4-35B-A3B（ほか実験的モデル）を記載している。投稿にある529対290 tokens/s、12.37GB、v0.1.1のツール呼び出しについては、提供されたREADME部分では確認できない。README記載の性能・機能は作者の説明であり、独立した実機検証はしていない。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/neuronxwhite/status/2121451762859323696"
+      ],
+      "fetched_at": "2026-12-13T12:24:50.825579+00:00",
+      "path": "entries/model-serving/yasakani-dev-yasakani.md",
+      "summary": "ローカル環境でQwen3.8-27BとQwen4-35B-A3Bを推論するエンジン。ブラウザー上でチャット、会話の分岐、診断、ファイル添付、コード編集を行えるとREADMEは説明している。OpenAI互換API経由でCursor、Cline、Roo Code、Claude Code、Continueなどのツールにも接続"
     },
     {
       "type": "repo",
@@ -79813,6 +79875,37 @@
       "last_release_at": "",
       "path": "entries/tts-audio/lowkeytea-scyllasband.md",
       "summary": "Scylla's Bandの音声・歌唱モデルをC API、Python、iPhone/Android等から利用するランタイム。"
+    },
+    {
+      "name": "React AI Voice Avatar",
+      "genre": "tts-audio",
+      "url": "https://github.com/927tanmay/react-ai-voice-avatar",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではベータ版とされ、Safari、Firefox、実機のiOS・Android、長時間利用などは未テストと記載。対応ブラウザや実用時の性能は利用環境で未確認。Whisper・Kokoro等のブラウザ実行や応答性能に関する説明は作者の記述であり、独立実測ではない。",
+      "repo": "927tanmay/react-ai-voice-avatar",
+      "stars": 24,
+      "forks": 5,
+      "open_issues": 8,
+      "size_kb": 21123,
+      "language": "TypeScript",
+      "created": "2026-08-03",
+      "updated": "2026-11-05",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/DesertCamelX/status/2132043096112382084"
+      ],
+      "fetched_at": "2026-12-13T12:22:48.821117+00:00",
+      "path": "entries/tts-audio/927tanmay-react-ai-voice-avatar.md",
+      "summary": "READMEによると、Reactアプリに音声入力、発話終了検出、応答のストリーミング音声合成、応答中の割り込みを追加できる。任意でリップシンク対応の3Dアバターも利用できる。作者はWhisperとKokoroをブラウザ内で動かせる構成も説明している。これらの機能・性能説明はREADMEの記述であり、独立実測ではない。"
     },
     {
       "name": "MaAI-Synth",
