@@ -1,5 +1,5 @@
 {
-  "count": 3053,
+  "count": 3057,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -24840,6 +24840,37 @@
       "summary": "READMEによると、APK、バイナリ、フロントエンドJavaScriptの暗号化、CTF、ペネトレーションテストなどの作業を、適切な方法論や利用可能なツールの確認を通じてシナリオ別に案内する。対応例としてAndroid/iOS、各種バイナリ、.NET、JavaScript解析、マルウェア解析、ペネトレーションテスト、"
     },
     {
+      "name": "skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/vercel-labs/skills",
+      "repo": "vercel-labs/skills",
+      "license": "MIT",
+      "stars": 43529,
+      "language": "TypeScript",
+      "created": "2026-01-14",
+      "updated": "2026-12-11",
+      "forks": 3899,
+      "open_issues": 824,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3159,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121469583353585687"
+      ],
+      "fetched_at": "2026-12-13T19:25:14.732872+00:00",
+      "path": "entries/coding-agent/vercel-labs-skills.md",
+      "summary": "READMEによると、コーディングエージェント向けの再利用可能な指示（skills）を検索、導入、一覧表示、更新、同期、削除できるCLI。複数のエージェントに対応すると記載されている。"
+    },
+    {
       "repo": "wshobson/agents",
       "name": "wshobson/agents",
       "genre": "coding-agent",
@@ -26536,6 +26567,37 @@
       "fetched_at": "2026-12-02T05:56:50.186088+00:00",
       "path": "entries/coding-agent/openai-codex-security.md",
       "summary": "READMEによると、リポジトリ、指定パス、Git変更をスキャンし、候補の検証、パッチ生成、修正確認を行える。スキャン結果の保存・閲覧、重大度評価、担当者候補の提案、SARIF・JSON・CSVへの出力や外部サービス連携にも対応する。"
+    },
+    {
+      "name": "ccstatusline",
+      "genre": "coding-agent",
+      "url": "https://github.com/sirmalloc/ccstatusline",
+      "repo": "sirmalloc/ccstatusline",
+      "license": "MIT",
+      "stars": 13784,
+      "language": "TypeScript",
+      "created": "2025-08-08",
+      "updated": "2026-12-07",
+      "forks": 629,
+      "open_issues": 157,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 15268,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121469583353585687"
+      ],
+      "fetched_at": "2026-12-13T19:23:54.266202+00:00",
+      "path": "entries/coding-agent/sirmalloc-ccstatusline.md",
+      "summary": "Claude Code CLIのステータスラインをカスタマイズして、モデル情報、Gitブランチ、トークン使用量などをターミナルに表示する。設定TUIから複数のステータスライン、ウィジェットの追加・削除・並べ替え、色、カスタムテキスト、リアルタイムプレビューなどを設定できる。"
     },
     {
       "name": "中国专利.skill",
@@ -62145,6 +62207,37 @@
       "summary": "会議のマイク音声とPC上で再生される通話音声を録音し、文字起こしと要約をローカルで処理する。会議をまたいだ質問、フォルダー・検索、Markdownへの書き出しに対応。ローカルMCPサーバーを有効にすると、接続したアプリから会議メモ、文字起こし、保存音声、会議のカレンダー情報を参照できる。これらはREADMEの説明であり"
     },
     {
+      "name": "Agentic Design Patterns — 学習用PDF・Notebook",
+      "genre": "other",
+      "url": "https://github.com/evoiz/Agentic-Design-Patterns",
+      "repo": "evoiz/Agentic-Design-Patterns",
+      "license": "unknown",
+      "stars": 4253,
+      "language": "Jupyter Notebook",
+      "created": "2025-09-21",
+      "updated": "2026-07-24",
+      "forks": 655,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3365,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは書籍本文を著作権者の許諾なく再配布しないよう求めている。また、コード例はMIT Licenseと記載されているが、LICENSE本文は今回の資料に含まれず、各ファイルへの適用範囲は確認できない。掲載された手順の実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121474205476630747"
+      ],
+      "fetched_at": "2026-12-13T19:26:26.924002+00:00",
+      "path": "entries/other/evoiz-agentic-design-patterns.md",
+      "summary": "READMEによると、本書の全章PDFと章別Jupyter Notebookを使い、プロンプト連鎖、ルーティング、並列処理、リフレクション、ツール利用、計画、マルチエージェント、メモリ管理、RAG、ガードレールなどの設計パターンを学べる。"
+    },
+    {
       "name": "resvg",
       "genre": "other",
       "url": "https://github.com/linebender/resvg",
@@ -66051,6 +66144,37 @@
       "fetched_at": "2026-11-18T14:12:40.205749+00:00",
       "path": "entries/other/pmndrs-math.md",
       "summary": "ベクトル・クォータニオン・行列、図形と空間クエリ、幾何アルゴリズム、アニメーション用のイージングとスプリング、シード付き乱数、ノイズ、色変換、逆運動学のAPIを提供する。READMEでは、呼び出し側が用意した配列に結果を書き込むデータ指向の関数として説明されている。"
+    },
+    {
+      "name": "OpenFic",
+      "genre": "other",
+      "url": "https://github.com/syrizelink/OpenFic",
+      "repo": "syrizelink/OpenFic",
+      "license": "Apache-2.0",
+      "stars": 1332,
+      "language": "Python",
+      "created": "2026-06-28",
+      "updated": "2026-12-11",
+      "forks": 151,
+      "open_issues": 46,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 91,
+      "size_kb": 82038,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・効果は公式READMEの説明であり、独立した動作確認や実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121472695174860931"
+      ],
+      "fetched_at": "2026-12-13T19:26:21.916543+00:00",
+      "path": "entries/other/syrizelink-openfic.md",
+      "summary": "公式READMEでは、小説向けのAI統合型執筆ツールとして、設定・キャラクター・ワークフローの構築、Agentとの協調執筆、ベクトル検索を使った過去情報の検索などを説明している。これらはREADMEに記載された機能説明で、独立検証はしていない。"
     },
     {
       "name": "Cataclysm: Bright Nights",
