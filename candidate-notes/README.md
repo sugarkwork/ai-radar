@@ -10,6 +10,14 @@
 
 - [X: wildmindai の投稿](https://x.com/wildmindai/status/2121373897991847985)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Felldude/MiniMaxImage_hdr_diffusers_vae>。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121419982131298813)
+  - 公開に必須の根拠がそろっていません。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121419886069157890)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121419560427614535)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121419557978116547)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/super_bonochin/status/2121258716175757449>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121407844016947544)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/azed_ai/status/2114310517619921351>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/azed_ai/status/2114310517619921351>。
@@ -44,6 +52,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: naka_1717 の投稿](https://x.com/naka_1717/status/2121351944447132143)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mealreplacer の投稿](https://x.com/mealreplacer/status/2131899595563356236)
+  - 元画像を確認できず、画像内の内容は未検証です。
 - [X: lxd87257936 の投稿](https://x.com/lxd87257936/status/2131695511816298567)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: lxd87257936 の投稿](https://x.com/lxd87257936/status/2131631105703051532)
@@ -87,6 +97,8 @@
 - [X: TuyetloanP81840 の投稿](https://x.com/TuyetloanP81840/status/2121412158617764111)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121419092020302328)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121411542285505013)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121403992760570028)
@@ -115,6 +127,11 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121365531987186043)
   - 公開に必須の根拠がそろっていません。
+- [X: AudioAndSpeech の投稿](https://x.com/AudioAndSpeech/status/2120245349918908691)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121419671186620807)
+  - 元リンクと提案された掲載種別が一致しません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/LoveRain1997/h3-prompt-journal>。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121402501102813357)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121402499483754822)
