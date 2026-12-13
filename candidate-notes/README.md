@@ -24,8 +24,14 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: rapidmlx の投稿](https://x.com/rapidmlx/status/2121461981085601823)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121478462322147370)
+  - 公開に必須の根拠がそろっていません。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121478152560247031)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2121459538767589408)
   - 公開に必須の根拠がそろっていません。
+- [X: daaihq の投稿](https://x.com/daaihq/status/2121475889192116334)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121475884179997040)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121456840462725425)
@@ -48,6 +54,8 @@
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121471940330193281)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121456840664105242)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121479406862655650)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121469352302219439)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/Leviwoyun/status/2121469279786910080>。
