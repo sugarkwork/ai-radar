@@ -1,5 +1,5 @@
 {
-  "count": 3042,
+  "count": 3045,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16616,6 +16616,24 @@
       "path": "articles/2026-11-10-author-claude-deepseek.md"
     },
     {
+      "name": "Claude账号封禁后的中文申诉经历",
+      "genre": "article",
+      "url": "https://x.com/awe0_io/status/2121456826382418049",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "申诉内容、解封结果及“解封后账号权重分很高”均为投稿者陈述，未获独立确认。作者建议优先使用美签的说法也未经证实。Anthropic现行支持地区政策说明，支持范围还取决于使用者所在地区及实体注册地、总部和控制关系；申诉或解封不代表获得政策豁免。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/awe0_io/status/2121456826382418049"
+      ],
+      "fetched_at": "2026-12-13T15:25:23.452791+00:00",
+      "path": "articles/2026-11-14-author-claude.md"
+    },
+    {
       "name": "Cloud CISO Perspectives: Our security forecast for 2027",
       "genre": "article",
       "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-our-security-forecast-2027",
@@ -20334,6 +20352,24 @@
       ],
       "fetched_at": "2026-11-09T10:10:34Z",
       "path": "articles/1998-10-15-warren-buffett-see-s-candies-1972-1998-25m-60m-mba-12d8279960.md"
+    },
+    {
+      "name": "SelfIE: Self-Interpretation of Large Language Model Embeddings",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2403.10949v2",
+      "published": "2024-03-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文に記載された実験結果・効果は著者らの報告であり、独立した実測として確認したものではない。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121456595821367691"
+      ],
+      "fetched_at": "2026-12-13T15:23:36.591891+00:00",
+      "path": "articles/2024-03-16-author-selfie-self-interpretation-of-large-language-model-embeddings.md"
     },
     {
       "name": "Shifter Quantization: Compact Representations for Native Integer Computation",
@@ -71683,6 +71719,37 @@
       "fetched_at": "2026-11-29T02:34:53.769875+00:00",
       "path": "entries/other/spikesix-32-ui-design-styles.md",
       "summary": "READMEによると、32種類のスタイルプロファイルと各スタイル2種の配色、切替可能な単体HTML例、検索ギャラリー、94ページ分のハンドブック参照資料を収録。CLIではプロファイル一覧・表示、CSS/JSONデザイントークンの出力、HTML例の生成、色のコントラスト確認ができる。"
+    },
+    {
+      "name": "Theodolite",
+      "genre": "other",
+      "url": "https://github.com/whp199/theodolite",
+      "repo": "whp199/theodolite",
+      "stars": 41,
+      "forks": 5,
+      "open_issues": 2,
+      "size_kb": 122522,
+      "language": "Python",
+      "created": "2026-10-16",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121456595821367691"
+      ],
+      "fetched_at": "2026-12-13T15:23:14.905587+00:00",
+      "path": "entries/other/whp199-theodolite.md",
+      "summary": "公式READMEでは、Gemma-4-31B-it向けのインタラクティブな解釈可能性ワークベンチとして説明されている。ニューロンを調べるAtlasとCensus、モデルの重みを編集するLevelling、トークンごとの生成過程を調べるMind Padを備えると記載。Levellingでは検証した編集をllama.cpp"
     },
     {
       "name": "Ontographia",
