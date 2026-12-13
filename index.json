@@ -1,5 +1,5 @@
 {
-  "count": 3057,
+  "count": 3059,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8714,6 +8714,37 @@
       "fetched_at": "2026-12-11T14:19:00.753581+00:00",
       "path": "entries/agent-framework/skyvern-ai-skyvern.md",
       "summary": "公式READMEによると、SkyvernはLLMとコンピュータビジョンでブラウザー上のワークフローを自動化する。Playwright互換SDKはPlaywrightにAI機能を追加し、自然言語での操作、データ抽出、ページ状態の検証、複数段階タスクの実行に対応する。ノーコードのワークフロービルダーも提供する。README"
+    },
+    {
+      "name": "OpenWorker",
+      "genre": "agent-framework",
+      "url": "https://github.com/andrewyng/openworker",
+      "repo": "andrewyng/openworker",
+      "license": "MIT",
+      "stars": 23451,
+      "language": "Python",
+      "created": "2026-07-20",
+      "updated": "2026-12-13",
+      "forks": 3384,
+      "open_issues": 505,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 51288,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・安全性の説明は作者側の記述であり、実用性や再現性は独立に確認していない。投稿の18.6K starsは提供された測定値23,451と異なるが、時点の違いか誤記かは確認できない。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121479489930572070"
+      ],
+      "fetched_at": "2026-12-13T20:25:21.015275+00:00",
+      "path": "entries/agent-framework/andrewyng-openworker.md",
+      "summary": "OpenWorker Desktop Appは、調査、文書作成、コードレビューなど、デスクトップ上の作業を行うAIエージェントアプリとしてREADMEに説明されている。READMEは、会議メモから要点・未解決事項・次の手順をまとめたbriefを作成する例や、コード・依存関係のスキャン、クラウド設定のレビュー、インシデン"
     },
     {
       "name": "Agent Development Kit (ADK) 2.0",
@@ -72158,6 +72189,37 @@
       "fetched_at": "2026-11-23T23:14:27.266730+00:00",
       "path": "entries/other/bradmcnally-bitmap16dx.md",
       "summary": "8×8・16×16・32×32のキャンバスでピクセルアートを作成できます。描画、消去、塗りつぶし、移動、16段階のUndo/Redo、作品の保存・複製・プレビュー、PNG出力に対応します。4〜16色のLospec .hex パレットを取り込めます。"
+    },
+    {
+      "name": "Map Art Maker for Minecraft",
+      "genre": "other",
+      "url": "https://github.com/gd-codes/mc-pixelart-maker",
+      "repo": "gd-codes/mc-pixelart-maker",
+      "license": "MIT",
+      "stars": 37,
+      "language": "JavaScript",
+      "created": "2020-11-17",
+      "updated": "2026-10-16",
+      "forks": 12,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 21817,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/dextune/status/2121475966900089106"
+      ],
+      "fetched_at": "2026-12-13T20:22:02.451856+00:00",
+      "path": "entries/other/gd-codes-mc-pixelart-maker.md",
+      "summary": "Minecraft Bedrock向けのアドオンを作成するクライアント側Webアプリ。パソコン上の画像をゲームに取り込む用途としてREADMEが紹介しています。"
     },
     {
       "name": "Voice Workshop (Officina della voce)",
