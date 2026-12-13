@@ -1,5 +1,5 @@
 {
-  "count": 3026,
+  "count": 3029,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -62983,6 +62983,37 @@
       "summary": "READMEによると、WorkBuddy のサインイン報酬と、活動資格のある Qoder アカウントのデイリー Credits を取得する、別々の Python スクリプトを提供する。WorkBuddy では成長センターのタスクや報酬処理も説明されている。定期実行は WorkBuddy の自動化機能を使う方法と、Win"
     },
     {
+      "name": "WeChatBridge（微信流）",
+      "genre": "other",
+      "url": "https://github.com/freestylefly/WeChatBridge",
+      "repo": "freestylefly/WeChatBridge",
+      "license": "MIT",
+      "stars": 2824,
+      "language": "Kotlin",
+      "created": "2026-09-21",
+      "updated": "2026-12-08",
+      "forks": 624,
+      "open_issues": 26,
+      "commits_30d": 32,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 44802,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はmacOS 14以上を必要条件としている一方、公式READMEは構築にXcode 16（Xcode 16自体はmacOS 14.5以上）を挙げつつ、構築したアプリはmacOS 13以上で実行可能としています。 対象OSの記述に食い違いがあります。投稿文はmacOS 14以上としていますが、公式READMEはmacOS 13以上で実行可能と記載しています。WeChat 4.1.13以上が必要との記述はREADMEにもあります。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121443503217451065"
+      ],
+      "fetched_at": "2026-12-13T11:17:51.451124+00:00",
+      "path": "entries/other/freestylefly-wechatbridge.md",
+      "summary": "公式READMEによると、WeChatで合併転送したチャット記録をCodex、ClaudeなどのAIアプリへ送り、チャット記録を貼り付けるほか、Obsidianや指定フォルダーへMarkdownと元の添付ファイルを保存できます。クリップボードへのコピーや任意アプリへの送信にも対応すると説明されています。これらはREAD"
+    },
+    {
       "name": "GodSVG",
       "genre": "other",
       "url": "https://github.com/MewPurPur/GodSVG",
@@ -67455,6 +67486,37 @@
       "last_release_at": "",
       "path": "entries/other/awesome-ai-pedia-awesome-ai-pedia.md",
       "summary": "AI ツールの使用ガイド、ベストプラクティス、実践例をまとめる。README では Claude Code、Cursor、MCP、Agent、Skills、Prompt 工程などを扱い、全文検索と暗色テーマを備えると説明されている。"
+    },
+    {
+      "name": "nurb",
+      "genre": "other",
+      "url": "https://github.com/Shpigford/nurb",
+      "repo": "Shpigford/nurb",
+      "license": "unknown",
+      "stars": 717,
+      "language": "Python",
+      "created": "2026-07-25",
+      "updated": "2026-12-13",
+      "forks": 79,
+      "open_issues": 5,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 55106,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、Windows/Linuxではモデルコードがユーザーアカウントのファイル・ネットワーク権限で実行される。macOSではネットワーク等を制限した環境で実行される。README記載の機能・性能は独立に実測していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/dextune/status/2121445767944835163"
+      ],
+      "fetched_at": "2026-12-13T11:18:05.506962+00:00",
+      "path": "entries/other/shpigford-nurb.md",
+      "summary": "READMEでは、自然言語で3Dプリント部品を記述してCADを生成し、ライブビューアーで確認しながらスライダーやテキスト入力で調整できると説明されている。3MF、STLなどへの出力、プリント可能性チェック、複数部品のプロジェクトや組立の管理にも対応すると記載。これらはREADMEの製品説明であり、独立実測ではない。"
     },
     {
       "name": "PlayCanvas Model Viewer",
@@ -78574,6 +78636,37 @@
       "last_release_at": "",
       "path": "entries/tts-audio/hexgrad-kokoro.md",
       "summary": "テキストから 24kHz モノラルの音声を生成する。KPipeline(lang_code=...) は (書記素, 音素, 音声) のタプルを順に返すジェネレータなので、長文は split_pattern で分割しながら逐次書き出せる"
+    },
+    {
+      "name": "Luna Translator",
+      "genre": "tts-audio",
+      "url": "https://github.com/VUILabsAI/Luna-Translator",
+      "repo": "VUILabsAI/Luna-Translator",
+      "license": "Apache-2.0",
+      "stars": 7758,
+      "language": "TypeScript",
+      "created": "2026-10-28",
+      "updated": "2026-12-13",
+      "forks": 85,
+      "open_issues": 24,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11734,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/luanbuilds/status/2132043774968946799"
+      ],
+      "fetched_at": "2026-12-13T11:15:42.952782+00:00",
+      "path": "entries/tts-audio/vuilabsai-luna-translator.md",
+      "summary": "公式READMEは、音声の同時文字起こし、翻訳字幕、翻訳音声のリアルタイム出力を機能として説明している。Web、iOS、macOS、Android向けクライアントと、OBS向け字幕オーバーレイも記載されている。これらはREADMEに記載された機能であり、ここでは独立した実機検証結果として扱わない。"
     },
     {
       "name": "MeloTTS",

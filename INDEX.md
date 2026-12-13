@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3026 件 — リポジトリ 2234, リンク集 157, 記事 564, モデル 55, プロンプト 16 / ⚑ 要確認 2603 件
+収録 3029 件 — リポジトリ 2237, リンク集 157, 記事 564, モデル 55, プロンプト 16 / ⚑ 要確認 2606 件
 
-## リポジトリ（2234）
+## リポジトリ（2237）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（673）
+### その他（675）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -365,6 +365,7 @@
 | [Vexa](entries/other/vexa-ai-vexa.md) ⚑ | 2,965 | 544 | 週次 | 4 | 2026-11-09 | 2026-11-10 | 2026-12-13 | Apache-2.0 |
 | [BlueMap](entries/other/bluemap-minecraft-bluemap.md) ⚑ | 2,868 | 257 | 週次 | 18 | 2026-11-22 | 2026-11-22 | 2026-12-13 | MIT |
 | [workbuddy-auto-signin — WorkBuddy・Qoder 自動サインインスクリプト](entries/other/88lin-workbuddy-auto-signin.md) ⚑ | 2,856 | 240 | 毎日 | 25 | 2026-12-02 | 2026-12-03 | 2026-12-13 | MIT |
+| [WeChatBridge（微信流）](entries/other/freestylefly-wechatbridge.md) ⚑ | 2,824 | 624 | 毎日 | 32 | 2026-12-08 | 2026-12-13 | 2026-12-13 | MIT |
 | [GodSVG](entries/other/mewpurpur-godsvg.md) ⚑ | 2,823 | 130 | 週次 | 12 | 2026-12-08 | 2026-12-12 | 2026-12-13 | MIT |
 | [mubeng](entries/other/mubeng-mubeng.md) ⚑ | 2,809 | 281 | 停滞 | 0 | 2026-09-10 | 2026-11-23 | 2026-12-13 | Apache-2.0 |
 | [Liquid AI Cookbook](entries/other/liquid4all-cookbook.md) ⚑ | 2,799 | 432 | 月次 | 2 | 2026-11-17 | 2026-11-29 | 2026-12-13 | unknown |
@@ -508,6 +509,7 @@
 | [replicad](entries/other/sgenoud-replicad.md) ⚑ | 734 | 90 | 月次 | 2 | 2026-12-09 | 2026-12-13 | 2026-12-13 | MIT |
 | [Orfeo](entries/other/squarebow-orfeo.md) ⚑ | 723 | 58 | 毎日 | 100+ | 2026-11-13 | 2026-11-13 | 2026-12-13 | GPL-3.0 |
 | [Awesome AI Pedia](entries/other/awesome-ai-pedia-awesome-ai-pedia.md) ⚑ | 721 | 70 | 週次 | 14 | 2026-11-12 | 2026-11-16 | 2026-12-13 | MIT |
+| [nurb](entries/other/shpigford-nurb.md) ⚑ | 717 | 79 | 毎日 | 100+ | 2026-12-13 | 2026-12-13 | 2026-12-13 | unknown |
 | [PlayCanvas Model Viewer](entries/other/playcanvas-model-viewer.md) ⚑ | 714 | 121 | 月次 | 1 | 2026-11-06 | 2026-12-02 | 2026-12-13 | MIT |
 | [TorchLens](entries/other/johnmarktaylor91-torchlens.md) ⚑ | 714 | 35 | 毎日 | 100+ | 2026-11-26 | 2026-11-27 | 2026-12-13 | Apache-2.0 |
 | [monitor](entries/other/monitor-probe-monitor.md) ⚑ | 714 | 87 | 毎日 | 68 | 2026-11-30 | 2026-12-05 | 2026-12-13 | MIT |
@@ -1958,7 +1960,7 @@
 | [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-11-23 | 2026-11-23 | 2026-12-13 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-13 | MIT |
 
-### 音声・TTS（68）
+### 音声・TTS（69）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1988,6 +1990,7 @@
 | [edge-tts](entries/tts-audio/rany2-edge-tts.md) ⚑ | 12,499 | 1,179 | 週次 | 8 | 2026-10-14 | 2026-11-10 | 2026-12-13 | unknown |
 | [Demucs](entries/tts-audio/facebookresearch-demucs.md) | 10,406 | 1,674 | 停滞 | 0 | 2024-04-24 | 2026-11-09 | 2026-12-13 | MIT |
 | [Kokoro](entries/tts-audio/hexgrad-kokoro.md) | 10,016 | 1,121 | 停滞 | 0 | 2025-08-06 | 2026-11-09 | 2026-12-13 | Apache-2.0 |
+| [Luna Translator](entries/tts-audio/vuilabsai-luna-translator.md) ⚑ | 7,758 | 85 | 毎日 | 100+ | 2026-12-13 | 2026-12-13 | 2026-12-13 | Apache-2.0 |
 | [MeloTTS](entries/tts-audio/myshell-ai-melotts.md) ⚑ | 7,736 | 1,081 | 停滞 | 0 | 2024-12-24 | 2026-11-30 | 2026-12-13 | MIT |
 | [Podcastfy](entries/tts-audio/souzatharsis-podcastfy.md) | 6,795 | 790 | 停滞 | 0 | 2026-05-04 | 2026-11-09 | 2026-12-13 | Apache-2.0 |
 | [Piper](entries/tts-audio/ohf-voice-piper1-gpl.md) | 6,358 | 643 | 毎日 | 89 | 2026-11-21 | 2026-11-23 | 2026-12-13 | GPL-3.0 |
@@ -5439,6 +5442,7 @@
 - [Vexa](entries/other/vexa-ai-vexa.md) — unverified / 会議への参加、文字起こしの精度・遅延、話者割り当て、Macでの起動、MCP接続は独立実測なし。Jitsiのライブ検証はREADME上で保留。最新リリースの公開日時は年とタイムゾーンまで確認できなかった。
 - [BlueMap](entries/other/bluemap-minecraft-bluemap.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [workbuddy-auto-signin — WorkBuddy・Qoder 自動サインインスクリプト](entries/other/88lin-workbuddy-auto-signin.md) — unverified / Qoder の利用には対象バージョンのデスクトップアプリへのログインとキャンペーン資格が必要。WorkBuddy の API はデスクトップ版からのリバースエンジニアリングとREADMEに記載されており、仕様変更で動作しなくなる可能性がある。
+- [WeChatBridge（微信流）](entries/other/freestylefly-wechatbridge.md) — unverified / 確認結果（公式READMEとの相違）: 元投稿はmacOS 14以上を必要条件としている一方、公式READMEは構築にXcode 16（Xcode 16自体はmacOS 14.5以上）を挙げつつ、構築したアプリはmacOS 13以上で実行可能としています。 対象OSの記述に食い違いがあります。投稿文はmacOS 14以上としていますが、公式READMEはmacOS 13以上で実行可能と記載しています。WeChat 4.1.13以上が必要との記述はREADMEにもあります。
 - [GodSVG](entries/other/mewpurpur-godsvg.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [mubeng](entries/other/mubeng-mubeng.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [Liquid AI Cookbook](entries/other/liquid4all-cookbook.md) — unverified / API上のlicenseはunknown。個々の例で必要な依存関係や実行条件はREADMEの記載範囲では一律に確認できない。 GitHub APIでライセンスを確認できていません。
@@ -5573,6 +5577,7 @@
 - [replicad](entries/other/sgenoud-replicad.md) — unverified / 投稿の「TypeScriptが主言語」という記述は、添付READMEでは確認できません。
 - [Orfeo](entries/other/squarebow-orfeo.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Awesome AI Pedia](entries/other/awesome-ai-pedia-awesome-ai-pedia.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [nurb](entries/other/shpigford-nurb.md) — unverified / READMEによると、Windows/Linuxではモデルコードがユーザーアカウントのファイル・ネットワーク権限で実行される。macOSではネットワーク等を制限した環境で実行される。README記載の機能・性能は独立に実測していない。 GitHub APIでライセンスを確認できていません。
 - [PlayCanvas Model Viewer](entries/other/playcanvas-model-viewer.md) — unverified / 一次資料で未確認: 技術背景。
 - [TorchLens](entries/other/johnmarktaylor91-torchlens.md) — unverified / 一次資料で未確認: 実行条件。
 - [monitor](entries/other/monitor-probe-monitor.md) — unverified / 投稿にあるメモリ使用量、agentがポートを待ち受けないこと・指令を実行しないこと、公開ページでIPやホスト名を出力しないこと、ファイルを書き込まないことは、添付READMEでは確認できない。
@@ -5874,6 +5879,7 @@
 - [Open-LLM-VTuber](entries/tts-audio/open-llm-vtuber-open-llm-vtuber.md) — unverified / オフライン動作、応答遅延、各OSでのデスクトップ機能、MCP呼び出しは未実測。GitHubの公開一覧では v1.2.1 に Latest 表示があるが、リリース日時は未確定。APIのライセンス値は unknown。フロントエンドと各素材・モデルの利用条件は個別確認が必要。 GitHub APIでライセンスを確認できていません。
 - [multimodal-art-projection/YuE](entries/tts-audio/multimodal-art-projection-yue.md) — unverified / コードのApache-2.0をYuE2重みへ適用しない。YuE2重みはCC BY-NC4.0。世代違いの要件・評価を混入しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [edge-tts](entries/tts-audio/rany2-edge-tts.md) — unverified / 音声合成は実行しておらず、現時点での接続可否、音声品質、字幕の同期精度と単語単位での出力条件は未検証。サービスの料金・利用上限・生成音声の商用利用条件、最新リリースの公開年を含む正確な日時は未確認。 GitHub APIでライセンスを確認できていません。
+- [Luna Translator](entries/tts-audio/vuilabsai-luna-translator.md) — unverified / 一次資料で未確認: 技術背景。
 - [MeloTTS](entries/tts-audio/myshell-ai-melotts.md) — unverified / READMEの抜粋では依存パッケージ、必要なPythonのバージョン、モデル取得条件の詳細は確認できない。CPUでリアルタイム推論できるという記載は作者の説明で、独立した実測ではない。
 - [LuxTTS](entries/tts-audio/ysharma3501-luxtts.md) — unverified / READMEに記載された速度・音質・VRAM使用量は作者の説明であり、独立した実測結果ではありません。CPU/GPU/MPSでの利用例は示されていますが、実行環境や依存関係の詳細はREADMEだけでは確認できません。
 - [ACE-Step UI](entries/tts-audio/fspecii-ace-step-ui.md) — unverified / READMEは「100% local」「無料」「商用利用に制限なし」などを主張していますが、利用条件や第三者モデルのライセンスを含め、ここでは独立確認していません。 GitHub APIでライセンスを確認できていません。
