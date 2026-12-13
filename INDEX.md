@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3007 件 — リポジトリ 2221, リンク集 156, 記事 559, モデル 55, プロンプト 16 / ⚑ 要確認 2586 件
+収録 3009 件 — リポジトリ 2222, リンク集 156, 記事 560, モデル 55, プロンプト 16 / ⚑ 要確認 2588 件
 
-## リポジトリ（2221）
+## リポジトリ（2222）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（667）
+### その他（668）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -135,6 +135,7 @@
 | [json-render](entries/other/vercel-labs-json-render.md) ⚑ | 19,871 | 1,064 | 毎日 | 23 | 2026-11-23 | 2026-11-27 | 2026-12-13 | Apache-2.0 |
 | [olmOCR](entries/other/allenai-olmocr.md) ⚑ | 19,842 | 1,658 | 停滞 | 0 | 2026-03-25 | 2026-11-23 | 2026-12-13 | Apache-2.0 |
 | [ActivityWatch](entries/other/activitywatch-activitywatch.md) ⚑ | 19,796 | 1,099 | 毎日 | 20 | 2026-11-22 | 2026-11-23 | 2026-12-13 | MPL-2.0 |
+| [KTransformers](entries/other/kvcache-ai-ktransformers.md) ⚑ | 19,771 | 1,624 | 週次 | 11 | 2026-12-10 | 2026-12-13 | 2026-12-13 | Apache-2.0 |
 | [Radix Primitives](entries/other/radix-ui-primitives.md) ⚑ | 19,556 | 1,332 | 月次 | 0 | 2026-10-14 | 2026-11-24 | 2026-12-13 | MIT |
 | [Kap](entries/other/wulkano-kap.md) ⚑ | 19,432 | 901 | 停滞 | 0 | 2024-11-12 | 2026-11-22 | 2026-12-13 | MIT |
 | [ai-goofish-monitor](entries/other/usagi-org-ai-goofish-monitor.md) ⚑ | 19,101 | 3,116 | 月次 | 0 | 2026-10-10 | 2026-11-10 | 2026-12-13 | MIT |
@@ -2884,9 +2885,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（559）
+## 記事（560）
 
-### 記事（472）
+### 記事（473）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -3088,6 +3089,7 @@
 - **[Introducing System One Models & Jev](articles/2026-09-15-diogo-almeida-typesafe-ai-introducing-system-one-models-jev.md)** ⚑  Diogo Almeida（TypeSafe AI）
 - **[Introducing Telos-Live-1](articles/2026-11-16-author-introducing-telos-live-1.md)** ⚑
 - **[Jetpack Compose for XR 1.0.0-beta02 リリースノート](articles/2026-10-21-author-jetpack-compose-for-xr-1.0.0-beta02-d5c3bbee7c.md)** ⚑
+- **[KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning](articles/2026-08-11-author-ktransformers-finetune-beyond-offload-with-layout-aware-and-schedule-optimized-h.md)** ⚑
 - **[KV Cache Quantization for Diffusion Language Models](articles/2026-10-29-author-kv-cache-quantization-for-diffusion-language-models.md)** ⚑
 - **[Kev 0.8Bによる複数ラベル文書分類の試行](articles/2026-09-30-bernat-vadell-kev-0.8b.md)** ⚑  Bernat Vadell
 - **[Kevによる文書分類と処理経路判定の第2回実験](articles/2026-10-02-bernat-vadell-kev-2.md)** ⚑  Bernat Vadell
@@ -4048,6 +4050,7 @@
 - [Introducing System One Models & Jev](articles/2026-09-15-diogo-almeida-typesafe-ai-introducing-system-one-models-jev.md) — unverified / 速度・精度・確率の較正は独立に実測していない。候補投稿のPokémon Red以外のデモ、現行の利用条件およびモデル重みの配布条件は未確認。
 - [Introducing Telos-Live-1](articles/2026-11-16-author-introducing-telos-live-1.md) — unverified / 記事本文の取得ができず、詳細な技術説明や各機能の条件は確認できていない。投稿者MiaAI_labの紹介投稿は有料提携と表示されている。
 - [Jetpack Compose for XR 1.0.0-beta02 リリースノート](articles/2026-10-21-author-jetpack-compose-for-xr-1.0.0-beta02-d5c3bbee7c.md) — unverified / このバージョンはandroidx.xr.scenecore:1.0.0-rc01に既知のメモリリークを含む依存関係があり、公式資料はSceneCore 1.0.0への明示的な上書きを回避策として示しています。XREAL AURAとの互換性や、投稿にあるエラーの原因はこのページから確認できません。
+- [KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning](articles/2026-08-11-author-ktransformers-finetune-beyond-offload-with-layout-aware-and-schedule-optimized-h.md) — unverified / 著者らはDeepSeek 671BをBF16・2Kコンテキスト・GPU VRAM 10 GBで扱えると報告している。一方、論文の評価条件には2枚のRTX 4090を使った実験や、消費者向け環境でDeepSeekをInt8量子化したとの記述もあり、10 GB・BF16の実験条件や再現に必要な構成の詳細は本文から確定できない。
 - [KV Cache Quantization for Diffusion Language Models](articles/2026-10-29-author-kv-cache-quantization-for-diffusion-language-models.md) — unverified / ベンチマーク結果は著者報告で、独立再現は未実施。実装コードの公開状況と利用条件、実環境での速度・メモリ削減量は未確認。
 - [Kev 0.8Bによる複数ラベル文書分類の試行](articles/2026-09-30-bernat-vadell-kev-0.8b.md) — unverified / 公開日はUTC。精度・速度は自己申告。評価データと再現性は未確認。
 - [Kevによる文書分類と処理経路判定の第2回実験](articles/2026-10-02-bernat-vadell-kev-2.md) — unverified / 公開日はUTC。実験条件と再現性は未確認。
@@ -5198,6 +5201,7 @@
 - [json-render](entries/other/vercel-labs-json-render.md) — unverified / 一次資料で未確認: 実行条件。
 - [olmOCR](entries/other/allenai-olmocr.md) — unverified / ローカルGPU実行には最近のNVIDIA GPUと少なくとも12 GBのGPU RAM、30 GBの空きディスクが必要とREADMEに記載。費用や処理性能の記述はREADME上の説明であり、独立検証していない。
 - [ActivityWatch](entries/other/activitywatch-activitywatch.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [KTransformers](entries/other/kvcache-ai-ktransformers.md) — unverified / 投稿にある671Bモデルを10GB VRAMで学習する条件と4–16.1倍のスループットは、提示されたREADMEで確認できず、再現条件も不明。
 - [Radix Primitives](entries/other/radix-ui-primitives.md) — unverified / 一次資料で未確認: 実行条件。
 - [Kap](entries/other/wulkano-kap.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [ai-goofish-monitor](entries/other/usagi-org-ai-goofish-monitor.md) — unverified / 判定精度、通知遅延、現行の闲鱼環境での動作、モデルAPIの実利用料金、最新リリースの公開日時は未確認。プラットフォームの利用条件への適合性は利用形態に依存する。

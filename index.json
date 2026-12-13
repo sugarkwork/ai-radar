@@ -1,5 +1,5 @@
 {
-  "count": 3007,
+  "count": 3009,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18286,6 +18286,24 @@
       ],
       "fetched_at": "2026-11-11T22:16:31Z",
       "path": "articles/2026-10-21-author-jetpack-compose-for-xr-1.0.0-beta02-d5c3bbee7c.md"
+    },
+    {
+      "name": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.13730",
+      "published": "2026-08-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者らはDeepSeek 671BをBF16・2Kコンテキスト・GPU VRAM 10 GBで扱えると報告している。一方、論文の評価条件には2枚のRTX 4090を使った実験や、消費者向け環境でDeepSeekをInt8量子化したとの記述もあり、10 GB・BF16の実験条件や再現に必要な構成の詳細は本文から確定できない。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2131620590478147957"
+      ],
+      "fetched_at": "2026-12-13T03:33:32.201474+00:00",
+      "path": "articles/2026-08-11-author-ktransformers-finetune-beyond-offload-with-layout-aware-and-schedule-optimized-h.md"
     },
     {
       "name": "KV Cache Quantization for Diffusion Language Models",
@@ -55567,6 +55585,37 @@
       "last_release_at": "2026-11-15",
       "path": "entries/other/activitywatch-activitywatch.md",
       "summary": "アクティブなアプリケーションとウィンドウタイトル、ブラウザーのアクティブなタブとタイトル・URL、キーボードとマウスの活動を記録できます。記録データをローカル端末に保存し、活動を表示します。出典: https://github.com/ActivityWatch/activitywatch"
+    },
+    {
+      "name": "KTransformers",
+      "genre": "other",
+      "url": "https://github.com/kvcache-ai/ktransformers",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある671Bモデルを10GB VRAMで学習する条件と4–16.1倍のスループットは、提示されたREADMEで確認できず、再現条件も不明。",
+      "repo": "kvcache-ai/ktransformers",
+      "stars": 19771,
+      "forks": 1624,
+      "open_issues": 576,
+      "size_kb": 75107,
+      "language": "Python",
+      "created": "2024-07-26",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 11,
+      "commits_90d": 34,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2131620590478147957"
+      ],
+      "fetched_at": "2026-12-13T03:33:22.377794+00:00",
+      "path": "entries/other/kvcache-ai-ktransformers.md",
+      "summary": "公式READMEは、CPU-GPU異種計算を用いた大規模言語モデルの効率的な推論とファインチューニングを研究対象として説明している。また、LlamaFactoryと連携するSFT機能と、ハードウェア確認、インストール、設定、LoRAおよびフルファインチューニングを扱うCookbookを案内している。"
     },
     {
       "name": "Radix Primitives",
