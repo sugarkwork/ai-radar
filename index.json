@@ -1,5 +1,5 @@
 {
-  "count": 3017,
+  "count": 3019,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -50794,6 +50794,37 @@
       "summary": "量子化された言語モデルをローカルGPUで推論し、OpenAI互換のチャットAPIとして提供する。READMEでは、対応するShifter GGUFチェックポイントをHugging Face IDまたはローカルGGUFパスで指定してテキスト生成を行うとしている。README記載の性能値は作者側の報告であり、ベンチマーク条"
     },
     {
+      "name": "Volta Max uPLIft: DeepSeek-V4.1-Flash-1017 on 8×V100-SXM2",
+      "genre": "model-serving",
+      "url": "https://github.com/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-NVFP4-8xV100-SXM2-PP2xTP4",
+      "repo": "ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-NVFP4-8xV100-SXM2-PP2xTP4",
+      "license": "Apache-2.0",
+      "stars": 27,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-19",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 10303,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・品質の測定値はREADMEに記載された作者側の報告であり、独立検証はしていない。READMEが案内する配布パッケージの内容・取得条件、および記載構成の第三者環境での再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121424131857981487"
+      ],
+      "fetched_at": "2026-12-13T05:25:40.469977+00:00",
+      "path": "entries/model-serving/proprietarylegal-volta-max-uplift-fp4-deepseek-v4.1-flash-1017-nvfp4-8xv100-sxm2.md",
+      "summary": "READMEによると、この構成は8枚のV100-SXM2 32 GBを2段のパイプラインに分け、各段で4-way tensor parallelを使い、DeepSeek-V4.1-Flash-1017のルーティング済みexpertをNVFP4または圧縮表現でGPUメモリに載せて推論する。README記載の既定構成は15"
+    },
+    {
       "name": "Solv3R demo",
       "genre": "model-serving",
       "url": "https://github.com/filliptm/solv3r-demo",
@@ -67233,6 +67264,37 @@
       "fetched_at": "2026-11-17T19:13:02.988532+00:00",
       "path": "entries/other/mofan6-moect.md",
       "summary": "Windows上で微信の好友・群聊、朋友圈、收藏表情、微信收藏を整理してエクスポートする。HTML、JSON、JSONL、TXT、CSV、Markdown、Excel形式に対応し、HTMLはオフラインで閲覧・検索・時間指定ができる。ZIPとAES-256による暗号化も選べる。READMEによると、メディアの保存可否はロ"
+    },
+    {
+      "name": "replicad",
+      "genre": "other",
+      "url": "https://github.com/sgenoud/replicad",
+      "repo": "sgenoud/replicad",
+      "license": "MIT",
+      "stars": 734,
+      "language": "TypeScript",
+      "created": "2021-11-01",
+      "updated": "2026-12-09",
+      "forks": 90,
+      "open_issues": 37,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 17,
+      "size_kb": 359106,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「TypeScriptが主言語」という記述は、添付READMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/dextune/status/2121423622078177285"
+      ],
+      "fetched_at": "2026-12-13T05:22:00.073872+00:00",
+      "path": "entries/other/sgenoud-replicad.md",
+      "summary": "コードでブラウザー向けの3Dモデルを作るライブラリです。READMEでは、Webアプリへのモデリング機能の統合にも使えると説明されています。"
     },
     {
       "name": "Orfeo",
