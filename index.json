@@ -1,5 +1,5 @@
 {
-  "count": 3060,
+  "count": 3063,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16165,6 +16165,22 @@
       "path": "articles/2026-02-21-author-building-world-model-agents-for-onchain-games.md"
     },
     {
+      "name": "CERT/CC VU#944667：ComfyUI-Easy-Useの未認証パストラバーサル脆弱性",
+      "genre": "article",
+      "url": "https://www.kb.cert.org/vuls/id/944667",
+      "published": "2026-11-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2121486093204050158"
+      ],
+      "fetched_at": "2026-12-13T21:19:50.395520+00:00",
+      "path": "articles/2026-11-12-author-cert-cc-vu-944667-comfyui-easy-use.md"
+    },
+    {
       "name": "CNCF、OpenShellをSandboxプロジェクトとして迎え、AIエージェントのランタイム管理を紹介",
       "genre": "article",
       "url": "https://www.cncf.io/announcements/2026/11/10/cncf-hits-major-milestones-with-global-community-growth-record-industry-investment-and-a-new-generation-of-projects-to-build-ai-systems-in-production/",
@@ -16839,6 +16855,24 @@
       ],
       "fetched_at": "2026-12-08T03:40:05.213706+00:00",
       "path": "articles/2026-12-07-author-cohere-transcribe-2-web.md"
+    },
+    {
+      "name": "ComfyUI-Easy-Useの脆弱性と対処法",
+      "genre": "article",
+      "url": "https://ascii.jp/elem/000/004/451/4451352/",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026年11月13日公開。CERT/CCはバージョン1.4.1以前が影響を受けるとし、拡張機能の削除または信頼できる利用者のみにネットワークアクセスを制限することを案内している。修正はmainブランチのcommit 8a0f2fc412として示されている。READMEのv1.4.2変更履歴には関連するプレビュー経路の修正が記載されているが、CERT/CC資料が修正版として指定するのはcommitであり、記事は公開下書きの別資料ではない。脆弱性の実機再現や対処の動作確認はしていない。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2121486396754182353"
+      ],
+      "fetched_at": "2026-12-13T21:20:17.534848+00:00",
+      "path": "articles/2026-11-13-author-comfyui-easy-use.md"
     },
     {
       "name": "Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription",
@@ -19272,6 +19306,25 @@
       ],
       "fetched_at": "2026-11-16T08:24:30.212100+00:00",
       "path": "articles/2026-11-10-author-microsoft-s-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194.md"
+    },
+    {
+      "name": "MiniMax H3 Character Swap Preprocessor Map Fro 0.99 の使い方",
+      "genre": "article",
+      "url": "https://huggingface.co/Alissonerdx/Minimax-H3-ComfyUI/blob/main/docs/character-swap-preprocessor-map.md",
+      "published": "2026-11-10",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "記事は結果のばらつきと、低解像度例では細部や顔などがぼやけることを明記しています。 作者は実験的なLoRAと説明しており、掲載例は低解像度プレビューで、結果は動画・参照画像・マーク・生成設定により変わるとしています。実用性と再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/Alissonerdx/status/2121486050803474681"
+      ],
+      "fetched_at": "2026-12-13T21:19:21.621964+00:00",
+      "path": "articles/2026-11-10-author-minimax-h3-character-swap-preprocessor-map-fro-0.99.md"
     },
     {
       "name": "MiniMax H3の脹脛表現を調整する中間調プロンプトと見下ろしカメラの検証",
