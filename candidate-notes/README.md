@@ -8,14 +8,27 @@
 
 ## 2026-12-13（日本時間）
 
+- [X: zazzy_stardust の投稿](https://x.com/zazzy_stardust/status/2120252232960794861)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: wildmindai の投稿](https://x.com/wildmindai/status/2121373897991847985)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Felldude/MiniMaxImage_hdr_diffusers_vae>。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121423074293960791)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121422868500361437)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121419982131298813)
   - 公開に必須の根拠がそろっていません。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121419886069157890)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121422941116379467)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/tetumemo/status/2118621935974465829>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/tetumemo/status/2118621935974465829>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121422929187799357)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/tetumemo/status/2115726599203258418>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121422904302993668)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121420133784863074)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/tetumemo/status/2121381349856870787>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121419560427614535)
