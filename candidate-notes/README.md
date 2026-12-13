@@ -10,10 +10,14 @@
 
 - [X: wildmindai の投稿](https://x.com/wildmindai/status/2121373897991847985)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Felldude/MiniMaxImage_hdr_diffusers_vae>。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121422868500361437)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121419982131298813)
   - 公開に必須の根拠がそろっていません。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121419886069157890)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121420133784863074)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/tetumemo/status/2121381349856870787>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121419560427614535)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121419557978116547)
@@ -44,6 +48,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121356285207797771)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121422656004300962)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121408209210822999)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: noshipu の投稿](https://x.com/noshipu/status/2121412656271863832)
@@ -62,6 +68,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: inoino65536 の投稿](https://x.com/inoino65536/status/2131676769984155760)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: hey_SpencerAI の投稿](https://x.com/hey_SpencerAI/status/2120249184079208732)
+  - 提案された種別と配布先を確認できませんでした。
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: dextune の投稿](https://x.com/dextune/status/2121392920226119778)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121399932569714920)
@@ -129,6 +139,9 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: HeLi8866 の投稿](https://x.com/HeLi8866/status/2131749404059041867)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: GitTrend0x の投稿](https://x.com/GitTrend0x/status/2121422897466015877)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/kimmonismus/status/2121280764562067474>。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121369679851815264)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121365531987186043)
