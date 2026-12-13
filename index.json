@@ -1,5 +1,5 @@
 {
-  "count": 3025,
+  "count": 3026,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -79388,6 +79388,37 @@
       "fetched_at": "2026-11-22T16:19:38.433409+00:00",
       "path": "entries/tts-audio/hamsanders-soundbox.md",
       "summary": "音響効果・環境音、インストゥルメンタル、歌詞付きの歌、音声、ボイスクローン、音声変換を生成する。タイムライン上で複数トラックを編集し、MIDIやミックスダウンも扱える。MCPサーバーには24個のツールがあるとREADMEに記載。"
+    },
+    {
+      "name": "irodori-cpu",
+      "genre": "tts-audio",
+      "url": "https://github.com/nyosegawa/irodori-cpu",
+      "repo": "nyosegawa/irodori-cpu",
+      "license": "Apache-2.0",
+      "stars": 110,
+      "language": "C++",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 30,
+      "size_kb": 1580,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、本人の同意なく他人の声をまねること、および人をだます音声の作成を禁止しています。モデルの利用前に各モデルカードの倫理上の制限を確認してください。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/mohritaroh/status/2132047856970166672"
+      ],
+      "fetched_at": "2026-12-13T10:22:23.602305+00:00",
+      "path": "entries/tts-audio/nyosegawa-irodori-cpu.md",
+      "summary": "READMEによると、irodori-cpuはIrodori-TTS v5-Smallとv5-Small-MFをCPUで動かし、参照音声の声や文章で指定した声でテキストを読み上げてWAVEファイルに出力します。sayで音声生成、voiceで参照音声からvoice file作成、workerでJSON Lines形式のリ"
     },
     {
       "name": "Persian ASR: Nemotron streaming, fine-tuned for Persian (Farsi)",
