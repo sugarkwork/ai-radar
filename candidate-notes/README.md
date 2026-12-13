@@ -16,6 +16,11 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2121457462897467402)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121498398360801676)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/AkinoSora_Sky/status/2121217635115520474>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121490856142397700)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121490844406649187)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 照合済み参照先: <https://x.com/tetumemo/status/2118161393795141927>。
@@ -27,6 +32,8 @@
   - 公開に必須の根拠がそろっていません。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121486093204050158)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2121492374476202166)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。
 - [X: rapidmlx の投稿](https://x.com/rapidmlx/status/2121463114722103518)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: rapidmlx の投稿](https://x.com/rapidmlx/status/2121461981085601823)
@@ -60,6 +67,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Google/status/2120583966272983331>。
 - [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2131766026056372301)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121494589458858367)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121471940330193281)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121456840664105242)
@@ -76,6 +85,9 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2120275059457814953)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2121498329251225657)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2121466625476157917)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121481758898348183)
