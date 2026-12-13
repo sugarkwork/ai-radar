@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3019 件 — リポジトリ 2229, リンク集 157, 記事 562, モデル 55, プロンプト 16 / ⚑ 要確認 2597 件
+収録 3022 件 — リポジトリ 2231, リンク集 157, 記事 563, モデル 55, プロンプト 16 / ⚑ 要確認 2599 件
 
-## リポジトリ（2229）
+## リポジトリ（2231）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（670）
+### その他（671）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -381,6 +381,7 @@
 | [Ram-Altman](entries/other/iainkay-ram-altman.md) ⚑ | 2,387 | 72 | 月次 | 2 | 2026-11-06 | 2026-11-24 | 2026-12-13 | Unlicense |
 | [Henge](entries/other/leviidev-henge.md) ⚑ | 2,368 | 208 | 毎日 | 100+ | 2026-11-15 | 2026-11-16 | 2026-12-13 | GPL-2.0 |
 | [SideInstaller](entries/other/frizzlem-sideinstaller.md) ⚑ | 2,355 | 193 | 毎日 | 97 | 2026-11-28 | 2026-11-28 | 2026-12-13 | unknown |
+| [claude-usage](entries/other/phuryn-claude-usage.md) | 2,354 | 417 | 毎日 | 72 | 2026-12-01 | 2026-12-13 | 2026-12-13 | MIT |
 | [JIZURA 字面](entries/other/852wa-jizura.md) ⚑ | 2,340 | 311 | 週次 | 9 | 2026-11-10 | 2026-11-23 | 2026-12-13 | MIT |
 | [Address](entries/other/daimon3332-address.md) ⚑ | 2,325 | 348 | 週次 | 13 | 2026-11-22 | 2026-11-25 | 2026-12-13 | MIT |
 | [WordPecker App](entries/other/baturyilmaz-wordpecker-app.md) ⚑ | 2,294 | 235 | 停滞 | 0 | 2025-08-08 | 2026-11-26 | 2026-12-13 | MIT |
@@ -2157,7 +2158,7 @@
 | [ComfyUI Lighting Prompt Palette](entries/prompt-design/palealloy2999-prog-comfyui-lighting-prompt-palette.md) ⚑ | 1 | 0 | 月次 | 0 | 2026-10-23 | 2026-11-24 | 2026-12-13 | MIT |
 | [P-H3-Image Workflows](entries/prompt-design/sepiablue-ai-p-h3-image-workflows.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-07 | 2026-11-17 | 2026-12-13 | unknown |
 
-### RAG・検索（47）
+### RAG・検索（48）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2205,6 +2206,7 @@
 | [llm-wiki](entries/rag/mehmetgoekce-llm-wiki.md) ⚑ | 164 | 29 | 毎日 | 33 | 2026-11-07 | 2026-11-10 | 2026-12-13 | MIT |
 | [LLM_Wiki_SecondBrain](entries/rag/dimitrislianos-llm_wiki_secondbrain.md) ⚑ | 18 | 3 | 停滞 | 0 | 2026-04-17 | 2026-11-10 | 2026-12-13 | MIT |
 | [Fulcra Agent Skills](entries/rag/fulcradynamics-agent-skills.md) ⚑ | 16 | 11 | 週次 | 10 | 2026-11-06 | 2026-11-09 | 2026-12-13 | unknown |
+| [ComfyUI-EmbeddingQuery](entries/rag/nynxz-comfyui-embeddingquery.md) ⚑ | 9 | 0 | 週次 | 13 | 2026-11-13 | 2026-12-13 | 2026-12-13 | Apache-2.0 |
 | [Memorilla for Gemma 4 on a Strix Halo](entries/rag/databassgit-memorilla-gemma4-strixhalo.md) ⚑ | 7 | 0 | 週次 | 12 | 2026-11-24 | 2026-12-05 | 2026-12-13 | unknown |
 | [Second Brain Template](entries/rag/nowhitestar-second-brain-template.md) ⚑ | 1 | 0 | 停滞 | 0 | 2026-04-09 | 2026-11-26 | 2026-12-13 | MIT |
 | [Second Brain Kit](entries/rag/flamingpanda101-second-brain-kit.md) | 0 | 2 | 停滞 | 0 | 2026-10-26 | 2026-11-26 | 2026-12-13 | MIT |
@@ -2894,9 +2896,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（562）
+## 記事（563）
 
-### 記事（475）
+### 記事（476）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -3069,6 +3071,7 @@
 - **[Harness adapters: Safe RL for efficient agentic development](articles/2026-11-06-author-harness-adapters-safe-rl-for-efficient-agentic-development.md)** ⚑
 - **[Harness design for long-running application development](articles/2026-03-24-author-harness-design-for-long-running-application-development.md)** ⚑
 - **[Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル](articles/2026-11-13-author-haru-4b.md)** ⚑
+- **[How Anthropic's engineers turn ideas into AI agents](articles/2026-12-07-author-how-anthropic-s-engineers-turn-ideas-into-ai-agents.md)** ⚑
 - **[How Uber Evals 1 Million Agent Skill Invocations a Month](articles/2026-11-23-author-how-uber-evals-1-million-agent-skill-invocations-a-month.md)** ⚑
 - **[How a deepfake of Marco Rubio exposed the alarming ease of AI voice scams](articles/2025-07-10-author-how-a-deepfake-of-marco-rubio-exposed-the-alarming-ease-of-ai-voice-scams.md)** ⚑
 - **[How the Claude Code team thinks about verification](articles/2026-11-16-author-how-the-claude-code-team-thinks-about-verification.md)** ⚑
@@ -4036,6 +4039,7 @@
 - [Harness adapters: Safe RL for efficient agentic development](articles/2026-11-06-author-harness-adapters-safe-rl-for-efficient-agentic-development.md) — unverified / ツール呼び出しの削減や評価精度、安全性に関する効果は記事の著者らによる報告で、独立した実測としては確認していません。記事ではheld-out評価やsmoke runなどの条件が説明されています。
 - [Harness design for long-running application development](articles/2026-03-24-author-harness-design-for-long-running-application-development.md) — unverified / 生成アプリの独立再現、構成要素ごとの寄与、別タスクへの一般化、実験用ハーネスのコード配布・再利用条件は未確認。
 - [Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル](articles/2026-11-13-author-haru-4b.md) — unverified / 記事に記載された遅延、学習規模、対話品質などは著者の説明・報告であり、この確認では独立検証していない。実用時の再現性も未確認。記事には読者がモデルを動かすための一通りの手順や実行条件は示されていない。
+- [How Anthropic's engineers turn ideas into AI agents](articles/2026-12-07-author-how-anthropic-s-engineers-turn-ideas-into-ai-agents.md) — unverified / 記事はAnthropicのFDEチームが顧客と行う手法の説明で、記事記載の効果や経験談は著者側の説明。独立した実用性・再現性の確認は行っていない。
 - [How Uber Evals 1 Million Agent Skill Invocations a Month](articles/2026-11-23-author-how-uber-evals-1-million-agent-skill-invocations-a-month.md) — unverified / 利用回数やコスト削減率などの数値はUberによる社内計測の報告。記事には独立検証の詳細や各比較の全条件が示されていない。
 - [How a deepfake of Marco Rubio exposed the alarming ease of AI voice scams](articles/2025-07-10-author-how-a-deepfake-of-marco-rubio-exposed-the-alarming-ease-of-ai-voice-scams.md) — unverified / 対策の有効性は記事内で紹介された専門家の説明で、個別の対策の実測結果や適用条件はこの記事では検証されていない。
 - [How the Claude Code team thinks about verification](articles/2026-11-16-author-how-the-claude-code-team-thinks-about-verification.md) — unverified / 約90%のコードをClaudeが書いてレビューする、独立graderで成功率が最大10ポイント向上したという数値は著者によるチーム内の説明で、記事内に評価方法の詳細はない。独立した実測結果とは扱わない。
@@ -5842,6 +5846,7 @@
 - [llm-wiki](entries/rag/mehmetgoekce-llm-wiki.md) — unverified / 取り込み精度、全主張の事実検証、トークン削減量、実環境での動作は未検証。公開リリース一覧ではv1.8.1にLatest表示がある一方、取得した最新リリースページはv1.7.1に転送されたため、最新タグと公開日時は未確定。
 - [LLM_Wiki_SecondBrain](entries/rag/dimitrislianos-llm_wiki_secondbrain.md) — unverified / 最新リリースの確認先は取得時にタイムアウトした。ページ生成数は著者報告。回答の正確性、全主張の検証機能、処理速度、メモリ使用量、オフライン動作は独立に確認していない。
 - [Fulcra Agent Skills](entries/rag/fulcradynamics-agent-skills.md) — unverified / 未確認・要注意: (1) ライセンス。GitHub API の license は null（リポジトリ直下に LICENSE ファイルが無く、/license も404）だが、README 末尾と全 SKILL.md の frontmatter は MIT と明記している。APIのSPDXが未検出のため frontmatter は unknown とし、MIT を正式な許諾条件として断定しない。(2) 投稿が書く「1フォルダだけ読み取り専用で渡す」は、共有コマンド（share create の --data-type / --file / --user-id / --group-id、permissions[].allowed_fulcra_userid）と、受信側が file download で読む運用までは確認したが、フォルダ単位の読み取り専用ACLを1コマンドで付ける仕様は一次情報で確認できていない。(3) `npx skills add fulcradynamics/agent-skills` は未実行（README記載のコマンドをそのまま転記）。(4) 効果に定量データは無く、README・公式サイトの説明はベンダー自身の主張。(5) 20本のスキルのうち fulcra-memory / fulcra-workspaces / fulcra-prefs / fulcra-connect / fulcra-get-started / connect-our-agents / fulcra-agent-groups / fulcra-situational-awareness のみ本文を読み、残りはREADME要約とファイル一覧までの確認。
+- [ComfyUI-EmbeddingQuery](entries/rag/nynxz-comfyui-embeddingquery.md) — unverified / 機能・性能の説明と動作条件はリポジトリ作者の記述に基づき、独立した実機確認はありません。記載されたComfyUI v0.41.0でのテストや速度・パリティの数値も独立検証されていません。
 - [Memorilla for Gemma 4 on a Strix Halo](entries/rag/databassgit-memorilla-gemma4-strixhalo.md) — unverified / READMEの実験結果は作者による報告で、独立実測ではない。学習済みチェックポイントの最終エポックをStanfordの評価手順に沿って評価したと説明されているが、記載された実行環境での再現性は未確認。ライセンスはAPI情報でunknown。READMEの提供内容が途中で切れているため、依存関係・詳細な実行条件・最短の学習手順はこの資料から確認できない。 GitHub APIでライセンスを確認できていません。
 - [Second Brain Template](entries/rag/nowhitestar-second-brain-template.md) — unverified / 一次資料で未確認: 依存関係。
 - [Phind](links/rag/https-www.phind.com.md) — unverified / 当時の取得失敗だけでサービス自体の消滅は断定しない。現行ページ・料金・利用可否は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。

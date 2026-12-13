@@ -1,5 +1,5 @@
 {
-  "count": 3019,
+  "count": 3022,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17799,6 +17799,24 @@
       ],
       "fetched_at": "2026-12-09T04:00:03.583757+00:00",
       "path": "articles/2026-11-13-author-haru-4b.md"
+    },
+    {
+      "name": "How Anthropic's engineers turn ideas into AI agents",
+      "genre": "article",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はAnthropicのFDEチームが顧客と行う手法の説明で、記事記載の効果や経験談は著者側の説明。独立した実用性・再現性の確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/pingfengjj/status/2131947799197687882"
+      ],
+      "fetched_at": "2026-12-13T06:24:44.078654+00:00",
+      "path": "articles/2026-12-07-author-how-anthropic-s-engineers-turn-ideas-into-ai-agents.md"
     },
     {
       "name": "How Uber Evals 1 Million Agent Skill Invocations a Month",
@@ -63460,6 +63478,35 @@
       "summary": "SideInstallerはiPhone上でSideStoreやLiveContainerを導入するiOSアプリです。READMEでは、ペアリング、プロビジョニング、インストールを端末上で行うと説明されています。ショートカットからの位置情報設定やIPAインストールなどの機能も記載されています。"
     },
     {
+      "name": "claude-usage",
+      "genre": "other",
+      "url": "https://github.com/phuryn/claude-usage",
+      "repo": "phuryn/claude-usage",
+      "stars": 2354,
+      "forks": 417,
+      "open_issues": 20,
+      "size_kb": 8071,
+      "language": "Python",
+      "created": "2026-04-07",
+      "updated": "2026-12-01",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 72,
+      "commits_90d": 77,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/awe0_io/status/2121427031246422429"
+      ],
+      "fetched_at": "2026-12-13T06:32:19.766911+00:00",
+      "path": "entries/other/phuryn-claude-usage.md",
+      "summary": "Claude CodeとOpenAI Codexのローカル利用ログから、トークン数、モデル、セッション、プロジェクト、推定API費用をダッシュボードまたはターミナルに表示する。WebアプリとVS Code拡張を提供。Claude CodeのCLI・VS Code拡張・Claude Code経由のDispatched C"
+    },
+    {
       "name": "JIZURA 字面",
       "genre": "other",
       "url": "https://github.com/852wa/JIZURA",
@@ -77354,6 +77401,37 @@
       "fetched_at": "2026-11-09T21:42:11Z",
       "path": "entries/rag/fulcradynamics-agent-skills.md",
       "summary": "エージェントの記憶をFulcraのファイルストアに書き出す。1エージェントごとに agent/<agent-name>/ を作り、index.md（目次）、log.md（更新履歴）、progress.md（直近の作業と次にやること）、role.md（役割・手順）、session/（セッション要約）、task/（複数セッ"
+    },
+    {
+      "name": "ComfyUI-EmbeddingQuery",
+      "genre": "rag",
+      "url": "https://github.com/Nynxz/ComfyUI-EmbeddingQuery",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・性能の説明と動作条件はリポジトリ作者の記述に基づき、独立した実機確認はありません。記載されたComfyUI v0.41.0でのテストや速度・パリティの数値も独立検証されていません。",
+      "repo": "Nynxz/ComfyUI-EmbeddingQuery",
+      "stars": 9,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 869,
+      "language": "Python",
+      "created": "2026-11-13",
+      "updated": "2026-11-13",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 13,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/toyxyz3/status/2121424721380323688"
+      ],
+      "fetched_at": "2026-12-13T06:28:57.997995+00:00",
+      "path": "entries/rag/nynxz-comfyui-embeddingquery.md",
+      "summary": "ComfyUIのinput/・output/以下のフォルダを索引化し、画像とテキストを検索するEmbedding Searchノードです。READMEでは、テキストから画像、画像から画像、テキスト、画像とテキストを組み合わせた検索に対応すると説明しています。結果をノード出力にしたり、画像結果をLoad Imageノード"
     },
     {
       "name": "Memorilla for Gemma 4 on a Strix Halo",
