@@ -1,5 +1,5 @@
 {
-  "count": 3032,
+  "count": 3042,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13639,6 +13639,37 @@
       "summary": "JavaクライアントでTypeSafe AIのSystem One API（jev）を利用し、状態と型付き質問を渡して構造化された回答を取得できる。READMEによると、Spring AI連携にはModel-as-a-judge、guardrail、RAGの後処理、tool indexが含まれる。"
     },
     {
+      "name": "hermes-x-bookmarks",
+      "genre": "agent-framework",
+      "url": "https://github.com/winchxyz/hermes-x-bookmarks",
+      "repo": "winchxyz/hermes-x-bookmarks",
+      "license": "MIT",
+      "stars": 66,
+      "language": "Python",
+      "created": "2026-11-08",
+      "updated": "2026-11-09",
+      "forks": 6,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 27,
+      "size_kb": 1889,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実際のX API接続、料金、各エクスポート先での動作は確認していない。X API利用には利用者自身のXアプリと従量課金が必要とREADMEに記載されている。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121453100183523426"
+      ],
+      "fetched_at": "2026-12-13T13:31:08.502823+00:00",
+      "path": "entries/agent-framework/winchxyz-hermes-x-bookmarks.md",
+      "summary": "公式READMEでは、Hermes AgentプラグインとしてXブックマークを同期し、利用者のHermesモデルで分類して、デスクトップ看板、Obsidian、Notion、Google Docsへ出力すると説明されている。週次ダイジェストの作成・チャットへの配信、項目をタスク化する機能、投稿からHermesスキルの下"
+    },
+    {
       "name": "vouch",
       "genre": "agent-framework",
       "url": "https://github.com/vouchdev/vouch",
@@ -13830,6 +13861,35 @@
       "summary": "ウォッチリスト（15〜30アカウント、フォロワー5万くらいまでが目安）の前日オリジナル投稿を views 床で抽出する。既定は5,000 views 以上、10,000 以上に星。返信は除外。自引用は数字には含めるがバッジ付きで区別する。"
     },
     {
+      "name": "michaelboeding/skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/michaelboeding/skills",
+      "repo": "michaelboeding/skills",
+      "license": "MIT",
+      "stars": 33,
+      "language": "Python",
+      "created": "2025-12-30",
+      "updated": "2026-10-14",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 16151,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/edosan_ai/status/2132083125325037834"
+      ],
+      "fetched_at": "2026-12-13T13:29:03.086386+00:00",
+      "path": "entries/agent-framework/michaelboeding-skills.md",
+      "summary": "READMEでは、単一目的のエージェントスキルと、複数のスキルやサブエージェントを組み合わせる上位のエージェントスキルを紹介している。画像・動画・音声・音楽の生成、チャートやスライドの作成、メディア処理などが例として挙げられている。"
+    },
+    {
       "name": "jevwire",
       "genre": "agent-framework",
       "url": "https://github.com/Brainwires/jevwire",
@@ -13924,6 +13984,37 @@
       "last_release_at": "",
       "path": "entries/agent-framework/anil-matcha-ai.md",
       "summary": "Node.jsやNext.js、React、Svelte、Vue、AngularなどでAIアプリやエージェントを構築するためのTypeScriptツールキット。複数のモデルプロバイダーを統一APIまたは各プロバイダーのSDK経由で利用でき、テキスト生成、構造化データ生成、ツールを使うエージェント、チャットUIを実装でき"
+    },
+    {
+      "name": "Salt's Secrets",
+      "genre": "agent-framework",
+      "url": "https://github.com/dotv-7/salts-secrets-plugin",
+      "repo": "dotv-7/salts-secrets-plugin",
+      "license": "MIT",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-11-08",
+      "updated": "2026-11-11",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 26,
+      "size_kb": 1692,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "セキュリティ上の隔離性能や実運用での再現性は独立検証していない。導入前にREADMEの制限事項と設定要件を確認すること。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121453100183523426"
+      ],
+      "fetched_at": "2026-12-13T13:31:29.637121+00:00",
+      "path": "entries/agent-framework/dotv-7-salts-secrets-plugin.md",
+      "summary": "READMEによると、Hermes Agentで送信者ごとにオーナー用プロフィールと公開用プロフィールを使い分け、公開プロフィールに共有する情報やツールを設定するプラグイン。READMEは、公開側に専用のSOUL.mdと状態領域を用意し、公開対象として選んだ情報だけを投影する構成を説明している。これらはREADMEに記"
     },
     {
       "name": "Paper Demo Agent",
@@ -15291,6 +15382,22 @@
       "risk_notes": "18+ / NSFWに関連。露骨な例・本文は転載しない。具体的手法、売上効果、教材内容・価格は未確認で成功例として断定しない。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-07",
       "path": "articles/2026-11-09-https-x.com-i-article-2118611825109729280.md"
+    },
+    {
+      "name": "AI検索時代のサービスページに具体的に記載する項目",
+      "genre": "article",
+      "url": "https://x.com/Mieruca_kun/status/2120817431572840855",
+      "published": "2026-11-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2121453079442977110"
+      ],
+      "fetched_at": "2026-12-13T13:30:25.617808+00:00",
+      "path": "articles/2026-11-12-author-ai-9cdf71a067003e4c.md"
     },
     {
       "name": "AI生成コードと障害対応をめぐる逸話",
@@ -20190,6 +20297,24 @@
       ],
       "fetched_at": "2026-12-08T04:40:39.002677+00:00",
       "path": "articles/2026-11-02-author-scaling-git-at-openai.md"
+    },
+    {
+      "name": "Search Consoleの正規表現で長い検索クエリを確認する方法",
+      "genre": "article",
+      "url": "https://x.com/motoharusumi/status/2117566623666352247",
+      "published": "2026-11-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。投稿で紹介された抽出結果や、長いクエリがAI検索で狙うべき語になるという見方は独立検証されていない。投稿者は後続返信で日本語文字数の説明を14文字以上に訂正しているが、返信の正規表現そのものは今回確認できていない。",
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/tetumemo/status/2121453103706988711"
+      ],
+      "fetched_at": "2026-12-13T13:33:10.893120+00:00",
+      "path": "articles/2026-11-03-author-search-console.md"
     },
     {
       "name": "See's Candies 1972→1998——$25Mが$60Mを生んだ理由を、バフェットがMBA学生に語った",
@@ -33367,6 +33492,37 @@
       "summary": "公式READMEによると、ローカルファイル・フォルダ・リンクの整理、複数形式のプレビュー、Word・Excel・PowerPointの草稿編集、選択箇所をDSHの会話に渡す機能を提供する。対応形式や一部機能には変換要件・制限がある。"
     },
     {
+      "name": "Conductor",
+      "genre": "coding-agent",
+      "url": "https://github.com/capthvnsen/hermes-conductor",
+      "repo": "capthvnsen/hermes-conductor",
+      "license": "MIT",
+      "stars": 33,
+      "language": "Python",
+      "created": "2026-11-05",
+      "updated": "2026-11-12",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 1556,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明と動作例は作者の記述。独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121453100183523426"
+      ],
+      "fetched_at": "2026-12-13T13:31:23.539239+00:00",
+      "path": "entries/coding-agent/capthvnsen-hermes-conductor.md",
+      "summary": "Hermesを介して複数のコーディングエージェントを起動し、各実行を待機・監視して完了時に通知する。READMEではClaude Code、Codex、Hermes、Grok、Cursor、OpenCodeなどの端末エージェントに対応すると説明されている。各起動・操作はHermesの承認プロンプトを通り、承認回避フラグ"
+    },
+    {
       "name": "Diorama",
       "genre": "coding-agent",
       "url": "https://github.com/leduardo99/diorama",
@@ -33737,6 +33893,37 @@
       "fetched_at": "2026-12-01T19:18:09.119261+00:00",
       "path": "entries/coding-agent/egorvasile-beecode.md",
       "summary": "自然言語でタスクを指示し、エージェントにファイルの確認・編集、プロジェクト内検索、コマンド実行をさせられる。ツール権限は設定可能。OpenAI互換プロバイダーまたは組み込みプロバイダーを選べる。スキル、プラグイン、MCPサーバーで拡張できる。デスクトップ版はプロジェクトごとにチャットやサブエージェントをまとめ、ツール呼"
+    },
+    {
+      "name": "renky1025/agent-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/renky1025/agent-skills",
+      "repo": "renky1025/agent-skills",
+      "license": "MIT",
+      "stars": 15,
+      "language": "Python",
+      "created": "2026-03-04",
+      "updated": "2026-12-06",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 2618,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「Museへ導入すれば動画制作の全工程が一本につながる」「稼げる」という効果はREADMEで確認できず、未確認。READMEはvideo-dubbingの機能概要を示すが、実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/edosan_ai/status/2132083125325037834"
+      ],
+      "fetched_at": "2026-12-13T13:28:22.111831+00:00",
+      "path": "entries/coding-agent/renky1025-agent-skills.md",
+      "summary": "公式READMEは、このリポジトリをClaude Code、Codex、Cursorなど向けのAgent Skills集と説明し、動画関連Skillsとしてvideo-dubbingを挙げている。READMEの説明では、動画翻訳、AI音声クローン、吹き替え、字幕焼き込みを扱う。投稿は複数のSkillsで動画制作工程をつ"
     },
     {
       "name": "Agent Harness Kit",
@@ -71405,6 +71592,37 @@
       "summary": "Unity EditorのScene viewで、地形の高さ、地面、壁、縁、階段をペイントできます。ペイント結果は通常のUnityメッシュとマテリアルを使うprefabにベイクできます。"
     },
     {
+      "name": "agent-caption",
+      "genre": "other",
+      "url": "https://github.com/ahkamboh/agent-caption",
+      "repo": "ahkamboh/agent-caption",
+      "license": "MIT",
+      "stars": 44,
+      "language": "Python",
+      "created": "2026-06-23",
+      "updated": "2026-10-26",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 13731,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/edosan_ai/status/2132083125325037834"
+      ],
+      "fetched_at": "2026-12-13T13:28:03.579612+00:00",
+      "path": "entries/other/ahkamboh-agent-caption.md",
+      "summary": "READMEでは、動画・音声ファイルから音声を文字起こしし、単語単位でタイミングを合わせて字幕を動画に重ねるほか、SRT/VTT出力、字幕スタイル指定、楽曲のボーカル分離を案内している。これらはREADMEの説明で、独立した動作確認ではない。"
+    },
+    {
       "name": "LingBot-Navi",
       "genre": "other",
       "url": "https://github.com/Robbyant/lingbot-navi",
@@ -72084,6 +72302,37 @@
       "fetched_at": "2026-12-06T17:00:59.418605+00:00",
       "path": "entries/other/sahenjp-kototok.md",
       "summary": "READMEによると、日本語・英語・多言語・コード・数式が混在する入力向けのRust製サブワードトークナイザー。.ktok、kototok JSON、Hugging Face tokenizer.json／ディレクトリ、OpenAI .tiktoken、GPT-2形式を読み書きできる。strict／compressのモ"
+    },
+    {
+      "name": "Google Workspace for Hermes",
+      "genre": "other",
+      "url": "https://github.com/francoleff/Hermes-x-Google",
+      "repo": "francoleff/Hermes-x-Google",
+      "license": "MIT",
+      "stars": 16,
+      "language": "Python",
+      "created": "2026-11-07",
+      "updated": "2026-11-09",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 28,
+      "size_kb": 112401,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、RSVPはGoogleアカウントで未実行、サイドバー操作はHermes Desktop上で未実行です。作者が記載したテスト・実アカウント確認の範囲はREADME記載のとおりで、独立検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121453100183523426"
+      ],
+      "fetched_at": "2026-12-13T13:33:02.785499+00:00",
+      "path": "entries/other/francoleff-hermes-x-google.md",
+      "summary": "READMEでは、Gmail、Calendar、Drive、Docs、Sheets、Contactsのサイドバーと、Gmail・Calendar・Driveをまたぐ検索を説明しています。Hermesから同じサービス群を操作する40個のツールも記載されています。添付・ダウンロードなど未実装の機能もREADMEに列挙されて"
     },
     {
       "name": "FossFLOW",
@@ -86259,6 +86508,37 @@
       "fetched_at": "2026-11-28T15:31:51.471535+00:00",
       "path": "entries/video-gen/nihui-h3-ncnn-vulkan.md",
       "summary": "MiniMax-H3をncnnで実行し、テキスト、最初と最後のフレーム、または画像・動画・音声の参照から動画とステレオ音声を生成する実装。READMEには動的な解像度・フレーム数、中間キーフレーム、LoRA、WebMおよびMatroska出力も記載されている。"
+    },
+    {
+      "name": "Continuo",
+      "genre": "video-gen",
+      "url": "https://github.com/realartsbro/continuo",
+      "repo": "realartsbro/continuo",
+      "license": "MIT",
+      "stars": 39,
+      "language": "JavaScript",
+      "created": "2026-11-09",
+      "updated": "2026-12-10",
+      "forks": 7,
+      "open_issues": 2,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 23,
+      "size_kb": 57025,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121453100183523426"
+      ],
+      "fetched_at": "2026-12-13T13:33:10.516116+00:00",
+      "path": "entries/video-gen/realartsbro-continuo.md",
+      "summary": "Hermes内で脚本、カット編集、音声分析、映像の書き出しを行う映画制作プラグイン。READMEによると、編集結果はMP4またはProRes形式のMOVに書き出せ、字幕やFCPXML、OpenTimelineIOなどの編集用形式も出力できる。ComfyUIを設定すると画像や動画などの生成機能も使える。"
     },
     {
       "name": "H3MD Director",
