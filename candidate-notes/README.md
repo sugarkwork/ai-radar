@@ -14,6 +14,8 @@
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/HyunSeob/droidpod>。
 - [X: wildmindai の投稿](https://x.com/wildmindai/status/2121373897991847985)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Felldude/MiniMaxImage_hdr_diffusers_vae>。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121434060937662831)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121430466205274239)
   - 公開に必須の根拠がそろっていません。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121430351847583963)
@@ -206,6 +208,8 @@
 - [X: GitTrend0x の投稿](https://x.com/GitTrend0x/status/2121422897466015877)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/kimmonismus/status/2121280764562067474>。
+- [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2121434192412102741)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121369679851815264)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121365531987186043)
