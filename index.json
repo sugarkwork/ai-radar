@@ -1,5 +1,5 @@
 {
-  "count": 3005,
+  "count": 3007,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -79490,6 +79490,22 @@
       "path": "articles/2026-11-12-author-introducing-chariot-1-tts-multilingual.md"
     },
     {
+      "name": "M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction",
+      "genre": "tts-audio",
+      "url": "https://arxiv.org/abs/2611.10162",
+      "published": "2026-11-06",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AudioAndSpeech/status/2120245349918908691"
+      ],
+      "fetched_at": "2026-12-13T02:20:55.640535+00:00",
+      "path": "articles/2026-11-06-author-m5-tts-a-mini-scale-multilingual-and-multi-dialect-text-to-speech-language-model.md"
+    },
+    {
       "type": "article",
       "name": "Museで既存動画へ声を付ける制作メモ（18+注意）",
       "genre": "tts-audio",
@@ -83711,6 +83727,37 @@
       "fetched_at": "2026-11-10T10:56:31+00:00",
       "path": "entries/video-gen/andyhuo520-vibe-knowledge.md",
       "summary": "題材の調査、出典表と台本の作成、ナレーション、コードによる1080p60の逐次フレーム描画、品質チェック、公開用素材の準備を対話で進める。READMEはOCRによる照合、音量、フレームの静止、BGMの検査を記載している。"
+    },
+    {
+      "name": "H3 Prompt Journal：MiniMax H3舞蹈動作チェーンと動画プロンプト事例集",
+      "genre": "video-gen",
+      "url": "https://github.com/LoveRain1997/h3-prompt-journal",
+      "repo": "LoveRain1997/h3-prompt-journal",
+      "license": "MIT",
+      "stars": 608,
+      "language": "HTML",
+      "created": "2026-08-18",
+      "updated": "2026-12-07",
+      "forks": 110,
+      "open_issues": 0,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 70,
+      "size_kb": 307946,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提示されたREADMEの範囲では、ライブラリに含まれる動作チェーンの再現性や投稿者の「実測」主張を独立確認できない。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2121419671186620807"
+      ],
+      "fetched_at": "2026-12-13T02:24:23.826001+00:00",
+      "path": "entries/video-gen/loverain1997-h3-prompt-journal.md",
+      "summary": "READMEによると、MiniMax H3向けの動画・ダンス用プロンプト事例と、舞蹈動链ライブラリを掲載する。ライブラリは、各チェーンを2〜8拍の単位として、入態・出態と相対拍を付け、英語の動作記述をH3に貼り付けられる形で整理していると説明されている。README記載の利用手順は、使用ルールの十要素と時間窓容量表を確"
     },
     {
       "name": "Vidu S3",

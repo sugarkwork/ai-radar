@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3005 件 — リポジトリ 2220, リンク集 156, 記事 558, モデル 55, プロンプト 16 / ⚑ 要確認 2585 件
+収録 3007 件 — リポジトリ 2221, リンク集 156, 記事 559, モデル 55, プロンプト 16 / ⚑ 要確認 2586 件
 
-## リポジトリ（2220）
+## リポジトリ（2221）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1266,7 +1266,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-13 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-13 | MIT |
 
-### 動画生成パイプライン（194）
+### 動画生成パイプライン（195）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1382,6 +1382,7 @@
 | [tela](entries/video-gen/sfumato-ai-tela.md) ⚑ | 631 | 66 | 毎日 | 100+ | 2026-12-06 | 2026-12-06 | 2026-12-13 | unknown |
 | [Hy-Nomas](entries/video-gen/tencent-hunyuan-hy-nomas.md) ⚑ | 627 | 61 | 月次 | 1 | 2026-11-12 | 2026-12-07 | 2026-12-13 | unknown |
 | [vibe-knowledge](entries/video-gen/andyhuo520-vibe-knowledge.md) ⚑ | 613 | 92 | 月次 | 3 | 2026-10-28 | 2026-11-10 | 2026-12-13 | MIT |
+| [H3 Prompt Journal：MiniMax H3舞蹈動作チェーンと動画プロンプト事例集](entries/video-gen/loverain1997-h3-prompt-journal.md) ⚑ | 608 | 110 | 毎日 | 22 | 2026-12-07 | 2026-12-13 | 2026-12-13 | MIT |
 | [Vidu S3](entries/video-gen/shengshu-ai-vidu-s3.md) ⚑ | 565 | 78 | 週次 | 6 | 2026-12-07 | 2026-12-08 | 2026-12-13 | unknown |
 | [ai-video-marker](entries/video-gen/lanqiao-luca-ai-video-marker.md) ⚑ | 551 | 13 | 毎日 | 49 | 2026-12-01 | 2026-12-02 | 2026-12-13 | MIT |
 | [Vidu S](entries/video-gen/shengshu-ai-vidu-s.md) ⚑ | 523 | 15 | 月次 | 0 | 2026-09-20 | 2026-11-22 | 2026-12-13 | unknown |
@@ -2883,7 +2884,7 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（558）
+## 記事（559）
 
 ### 記事（472）
 
@@ -3402,10 +3403,11 @@
 - **[Solvaix MEP・Claude間取り図からの設計事例](articles/2026-11-09-https-x.com-taziku_co-status-2119267211206635743.md)** ⚑  @taziku_co
 - **[白素体とプロンプトの同時変更による3方向比較（記事54）](articles/2026-11-09-https-make-profit.net-2026-11-06-genai-lab-54-blender-mixamo-h3-soft-body-mannequin-three-angles-regenerated.md)** ⚑  @Phantom_202601
 
-### 音声・TTS（9）
+### 音声・TTS（10）
 
 - **[Cohere Transcribe 2 公式発表と音声文字起こし手順](articles/2026-12-07-author-cohere-transcribe-2.md)** ⚑
 - **[Introducing Chariot-1-TTS-Multilingual](articles/2026-11-12-author-introducing-chariot-1-tts-multilingual.md)** ⚑
+- **[M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction](articles/2026-11-06-author-m5-tts-a-mini-scale-multilingual-and-multi-dialect-text-to-speech-language-model.md)**
 - **[Museで既存動画へ声を付ける制作メモ（18+注意）](articles/2026-11-09-memuringo7544-muse-video-voiceover.md)** ⚑  @memuringo7544
 - **[Muse・無料GPUによるYuE2実行手順（本文未取得）](articles/2026-11-09-https-x.com-i-article-2118941631386996736.md)** ⚑  @Eris_Create_Lab
 - **[Muse内Irodori音声ライブラリ制作事例](articles/2026-11-09-https-x.com-memuringo7544-status-2118972621866012726.md)** ⚑  @memuringo7544
@@ -5971,6 +5973,7 @@
 - [tela](entries/video-gen/sfumato-ai-tela.md) — unverified / READMEの速度・VRAM・品質の数値は作者側が示すベンチマーク結果で、独立した再測定はしていない。利用可能なREADME本文がQuickstartの手順部分を含まないため、最短手順の詳細は確認できていない。 GitHub APIでライセンスを確認できていません。
 - [Hy-Nomas](entries/video-gen/tencent-hunyuan-hy-nomas.md) — unverified / README記載の性能・動作条件は独立実測していない。投稿が述べる生成品質や探索体験の実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [vibe-knowledge](entries/video-gen/andyhuo520-vibe-knowledge.md) — unverified / READMEと公開リリースの記載を確認。コードの実行、サンプルの視聴、出典の正確性、画質、処理時間、質検の検出精度、OS別の動作、外部サービスの現行料金は未検証。公開リリースの一覧で最新版タグを確認し、正確な公開日時は未確認。
+- [H3 Prompt Journal：MiniMax H3舞蹈動作チェーンと動画プロンプト事例集](entries/video-gen/loverain1997-h3-prompt-journal.md) — unverified / 提示されたREADMEの範囲では、ライブラリに含まれる動作チェーンの再現性や投稿者の「実測」主張を独立確認できない。
 - [Vidu S3](entries/video-gen/shengshu-ai-vidu-s3.md) — unverified / 投稿者は重みとコードをすべて公開したと述べているが、READMEでは重みの利用にHugging Faceアカウント、重みへのアクセス権、T5Gemmaの利用条件への同意が必要とされる。投稿者が述べるライブ配信の具体的な操作や品質は独立に確認していない。 GitHub APIでライセンスを確認できていません。
 - [ai-video-marker](entries/video-gen/lanqiao-luca-ai-video-marker.md) — unverified / Windows/Linuxでの実行は未実測とREADMEに記載。画像・音声生成、音声、画像から動画への変換、剪映の機能は利用者の助手やローカル環境に依存する。
 - [Vidu S](entries/video-gen/shengshu-ai-vidu-s.md) — unverified / ライセンスはGitHub APIの取得値でunknownです。 GitHub APIでライセンスを確認できていません。
