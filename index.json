@@ -1,5 +1,5 @@
 {
-  "count": 3022,
+  "count": 3023,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -67815,6 +67815,37 @@
       "last_release_at": "",
       "path": "entries/other/aa1143-namiagent.md",
       "summary": "第1〜11課のコードを比較し、ツール、権限、コンテキスト管理、Skills、MCP、子エージェント、計画、記憶を段階的に学べる。第12〜18課は既存エージェントの解説記事。"
+    },
+    {
+      "name": "PartCAD",
+      "genre": "other",
+      "url": "https://github.com/partcad/partcad",
+      "repo": "partcad/partcad",
+      "license": "Apache-2.0",
+      "stars": 592,
+      "language": "Python",
+      "created": "2023-08-17",
+      "updated": "2026-12-13",
+      "forks": 52,
+      "open_issues": 15,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 42674,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/dextune/status/2121430668483936483"
+      ],
+      "fetched_at": "2026-12-13T08:19:06.965803+00:00",
+      "path": "entries/other/partcad-partcad.md",
+      "summary": "公式READMEによると、partcad.yamlで部品、アセンブリ、材料、要件を宣言したGitリポジトリをパッケージとして扱い、設計のレンダリング、テスト、シミュレーション、解析、文書化を行う。部品表、調達情報、組立手順書を同じソースから生成できる。入出力形式や解析・シミュレーション機能には対応状況の差があり、詳細は"
     },
     {
       "name": "KIKUmap",
