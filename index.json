@@ -1,5 +1,5 @@
 {
-  "count": 3074,
+  "count": 3079,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13600,6 +13600,37 @@
       "fetched_at": "2026-11-26T07:21:03.549780+00:00",
       "path": "entries/agent-framework/abilityai-cornelius.md",
       "summary": "READMEによると、Markdownノートを蓄積して関連を見つけ、知識の取り込み元と著者を記録し、結論が承認済み知識になる前に人間の明示的な承認を求める。検索・接続発見・定期的な調査や仮説検討などの機能を説明している。これらは配布者の説明であり、独立検証はしていない。"
+    },
+    {
+      "name": "pi-agents",
+      "genre": "agent-framework",
+      "url": "https://github.com/mavam/pi-agents",
+      "repo": "mavam/pi-agents",
+      "license": "MIT",
+      "stars": 106,
+      "language": "TypeScript",
+      "created": "2026-03-01",
+      "updated": "2026-12-12",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5912,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明に基づく。実機での動作や実用性は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121498390328398194"
+      ],
+      "fetched_at": "2026-12-13T23:25:59.306005+00:00",
+      "path": "entries/agent-framework/mavam-pi-agents.md",
+      "summary": "Piで名前付きエージェントを起動して作業を委任でき、エージェントはバックグラウンドで動作して最終メッセージを返す。進捗を確認し、会話したり停止したりできる。複数エージェントのグラフ実行やエージェント間のメッセージにも対応するとREADMEは説明している。"
     },
     {
       "name": "Axion 1.0",
@@ -32388,6 +32419,37 @@
       "summary": "READMEでは、Claude Codeが自然言語の指示からMotion.devを使ったTypeScript/JSXのアニメーションコードを生成するスキルと説明されています。例として、ヒーロー要素の登場、スクロール効果、ホバー、ドラッグ並べ替え、ボタンのマイクロインタラクションが挙げられています。README記載の性能"
     },
     {
+      "name": "pi-automode",
+      "genre": "coding-agent",
+      "url": "https://github.com/czottmann/pi-automode",
+      "repo": "czottmann/pi-automode",
+      "license": "MIT",
+      "stars": 238,
+      "language": "TypeScript",
+      "created": "2026-06-14",
+      "updated": "2026-11-17",
+      "forks": 50,
+      "open_issues": 34,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 51,
+      "size_kb": 375,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・対応環境は作者側の説明であり、実用性や再現性は未確認です。これはサンドボックスではなく、Piのユーザー権限を越える保護境界にはなりません。ユーザーが入力する `!` / `!!` のシェルコマンドも保護対象外です。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121498390328398194"
+      ],
+      "fetched_at": "2026-12-13T23:25:52.520272+00:00",
+      "path": "entries/coding-agent/czottmann-pi-automode.md",
+      "summary": "Piのエージェントによるツール呼び出しを実行前に検査し、権限拒否ルール、決定的な拒否チェック、または自動モード分類器の拒否判定に一致する操作を遮断する拡張機能です。READMEによると、ユーザーが入力する ! / !! シェルコマンドは対象外で、サンドボックスでもありません。"
+    },
+    {
       "name": "Second Brain",
       "genre": "coding-agent",
       "url": "https://github.com/bradautomates/second-brain",
@@ -32644,6 +32706,35 @@
       "last_release_at": "2026-11-06",
       "path": "entries/coding-agent/sleeplesshan-dual-brain.md",
       "summary": "Right Brainが目的・設計・全体への影響を、Left Brainが契約・境界条件・実コードを検査し、主エージェントが統合・修正・検証する。単純な編集はローカルの短いレビューに留める設計。"
+    },
+    {
+      "name": "SLYE (Speak like you eat)",
+      "genre": "coding-agent",
+      "url": "https://github.com/wtfzambo/speak-like-you-eat",
+      "repo": "wtfzambo/speak-like-you-eat",
+      "license": "MIT",
+      "stars": 153,
+      "language": "TypeScript",
+      "created": "2026-08-15",
+      "updated": "2026-11-09",
+      "forks": 9,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 64,
+      "size_kb": 2057,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121498390328398194"
+      ],
+      "fetched_at": "2026-12-13T23:25:55.735299+00:00",
+      "path": "entries/coding-agent/wtfzambo-speak-like-you-eat.md",
+      "summary": "PiとOh My Piで、完了したアシスタント回答の下に平易な書き換えカードを表示する拡張です。元の回答は変更されず、カードはLLMのコンテキストに入りません。PiではELI5とLightの2種類を表示し、Oh My PiではLightのみ表示します。各回答の書き換えは最大1枚のカードとして保存されます。"
     },
     {
       "name": "BonsAI",
@@ -50946,6 +51037,37 @@
       "fetched_at": "2026-12-02T20:23:09.587962+00:00",
       "path": "entries/model-serving/zellige-ai-basinkv.md",
       "summary": "KVキャッシュの一部をGPU上の作業領域に保持し、残りをホストRAMまたはNVMeに置く。READMEではllama.cpp、SGLang、vLLM V1向けの統合を案内している。"
+    },
+    {
+      "name": "Pi-Bifrost",
+      "genre": "model-serving",
+      "url": "https://github.com/iamaamir/pi-bifrost",
+      "repo": "iamaamir/pi-bifrost",
+      "license": "MIT",
+      "stars": 84,
+      "language": "TypeScript",
+      "created": "2026-07-25",
+      "updated": "2026-12-13",
+      "forks": 9,
+      "open_issues": 181,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 10708,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "分類器は既定で有効で、キャッシュにはプロンプト由来の簡略化された語句と選択ティアが保存される。キャッシュに一致する判断がない場合、分類器へプロンプトが送られる。選択した生成プロバイダーにもプロンプトが送信される。モデルのプローブはクレジットを消費したりレート制限に達したりする場合がある。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121498390328398194"
+      ],
+      "fetched_at": "2026-12-13T23:26:52.445291+00:00",
+      "path": "entries/model-serving/iamaamir-pi-bifrost.md",
+      "summary": "Pi-Bifrostは、利用者が許可したモデル群から各メッセージに適したモデルを選ぶルーター。ティアは quick や general などのモデルグループで、分類器は追加のAI呼び出しでティアを選ぶ。設定済みモデル一覧が選択範囲を制限する。Piを動かさずにルーターSDKとして使う方法もある。"
     },
     {
       "repo": "midagedev/bloomery",
@@ -76260,6 +76382,37 @@
       "fetched_at": "2026-11-13T00:12:59.137522+00:00",
       "path": "entries/prompt-design/ricommunity-tap.md",
       "summary": "攻撃側LLMがtree-of-thought reasoningで攻撃プロンプトを生成し、評価側LLMが不適切な候補を枝刈りして対象LLMの応答を評価する、ブラックボックス型の自動jailbreak手法。READMEは実験でGPT-4やGPT-4-Turboを含むモデルに対し、少数のクエリで80%超のプロンプトがjai"
+    },
+    {
+      "name": "pi-better",
+      "genre": "prompt-design",
+      "url": "https://github.com/nicobailon/pi-better",
+      "repo": "nicobailon/pi-better",
+      "license": "MIT",
+      "stars": 154,
+      "language": "TypeScript",
+      "created": "2026-11-08",
+      "updated": "2026-11-13",
+      "forks": 12,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 32,
+      "size_kb": 142,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121498390328398194"
+      ],
+      "fetched_at": "2026-12-13T23:27:19.626182+00:00",
+      "path": "entries/prompt-design/nicobailon-pi-better.md",
+      "summary": "READMEによると、/betterは依頼文を、専門家が行う作業・参照する一次資料・使う手法やツール・結果の確認方法を含むプロンプトに書き直し、実行前に入力欄へ置きます。読み取り専用ヘルパーがプロジェクトのコード、ファイル、ログを調べると説明されています。/better-boomerangは調査と書き直しをチャット内で"
     },
     {
       "name": "Muse Video Prompt Skill",
