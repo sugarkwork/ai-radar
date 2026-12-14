@@ -1,5 +1,5 @@
 {
-  "count": 3157,
+  "count": 3163,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5251,6 +5251,37 @@
       "fetched_at": "2026-12-06T10:34:29.510175+00:00",
       "path": "entries/3d-motion/remi-kailli-blender-procedural-animation-skill.md",
       "summary": "Markdownのエージェントスキル群により、BlenderをPythonで操作して、キャラクターや背景の構築、リギング、動作、カメラ、リップシンク、レビュー、編集・納品までの短編3Dアニメーション制作を支援する。READMEは、Octet作例でSDF風の形状ブレンド、ポーズ間補間、数値的なポーズ探索、接触距離の測定、"
+    },
+    {
+      "name": "Toyxyz Motion AI Tool",
+      "genre": "3d-motion",
+      "url": "https://github.com/toyxyz/toyxyz-motion-ai-tool",
+      "repo": "toyxyz/toyxyz-motion-ai-tool",
+      "license": "GPL-3.0",
+      "language": "Python",
+      "created": "2026-11-12",
+      "updated": "2026-11-14",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 16,
+      "size_kb": 46699,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と機能説明は公式READMEに基づく。こちらでは実機での動作・再現性を確認していない。",
+      "stars": 63,
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/toyxyz3/status/2121559962572976465"
+      ],
+      "fetched_at": "2026-12-14T20:40:54.845677+00:00",
+      "path": "entries/3d-motion/toyxyz-toyxyz-motion-ai-tool.md",
+      "summary": "BlenderでSOMAキャラクターのモーションを生成・編集し、完成したアニメーションをFBXとして書き出せる。公式READMEはKimodo、ARDY、MotionBricksを使用し、モーションブロック、ポーズキー、パス、コントロールレイヤーで編集すると説明している。Windows Companionがモデルをロー"
     },
     {
       "name": "3d-animator-skill",
@@ -11655,6 +11686,37 @@
       "summary": "人と複数のAIエージェントが、会話、ファイル、実行中のタスク、アプリを共有するリアルタイム作業空間を提供する。READMEでは、過去の会話やファイル、アプリ実行結果、タスクを@で参照する機能や、エージェント間の作業連携を説明している。オープンソース版とTutti · VM版があり、グループ作業や同時編集などの機能はVM"
     },
     {
+      "name": "PenguinHarness",
+      "genre": "agent-framework",
+      "url": "https://github.com/Prism-Shadow/penguin-harness",
+      "repo": "Prism-Shadow/penguin-harness",
+      "license": "Apache-2.0",
+      "stars": 3895,
+      "language": "TypeScript",
+      "created": "2026-07-19",
+      "updated": "2026-12-14",
+      "forks": 393,
+      "open_issues": 167,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 128502,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「20+ RSI algorithms」「under US$2」「dozens of times cheaper」などの性能・費用に関する記述は、作者側の主張であり、この確認では独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/Shoumya23/status/2132011866390171784"
+      ],
+      "fetched_at": "2026-12-14T20:39:03.183777+00:00",
+      "path": "entries/agent-framework/prism-shadow-penguin-harness.md",
+      "summary": "公式READMEによると、複数のエージェントアプリを共通基盤上で管理し、モデルのトークンとAgent Memoryを共有できます。ブラウザー操作、デスクトップアプリの操作、アプリの生成と変更、プラグイン管理、ベンチマークによる自己進化、目標に沿った反復実行、スケジュール実行、HTTP Agent API、SDKとCLI"
+    },
+    {
       "repo": "FireRedTeam/FireRed-OpenStoryline",
       "name": "FireRed-OpenStoryline",
       "genre": "agent-framework",
@@ -11893,6 +11955,37 @@
       "last_release_at": "",
       "path": "entries/agent-framework/langchain-ai-social-media-agent.md",
       "summary": "generate_post グラフに URL を渡すと、FireCrawl で本文を取得 → 自社コンテキストとの関連性を判定 → X 用と LinkedIn 用の投稿文を別々に生成する"
+    },
+    {
+      "name": "SkillClaw",
+      "genre": "agent-framework",
+      "url": "https://github.com/AMAP-ML/SkillClaw",
+      "repo": "AMAP-ML/SkillClaw",
+      "license": "MIT",
+      "stars": 2825,
+      "language": "Python",
+      "created": "2026-04-10",
+      "updated": "2026-10-21",
+      "forks": 292,
+      "open_issues": 37,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 22,
+      "size_kb": 2959,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スキルの自動改善、重複排除、複数エージェント・端末・利用者間での共有効果はREADMEに記載された作者側の説明であり、独立した実用性や再現性は未確認。READMEの提示範囲には、各環境での詳細な導入手順や依存関係の記載がない。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/Shoumya23/status/2132011866390171784"
+      ],
+      "fetched_at": "2026-12-14T20:38:23.191897+00:00",
+      "path": "entries/agent-framework/amap-ml-skillclaw.md",
+      "summary": "公式READMEは、SkillClawをエージェントのセッションデータから再利用スキルを進化させる仕組みと説明している。ローカルAPIプロキシがエージェントのリクエストを仲介し、セッション記録とローカルのスキルライブラリを管理する。複数エージェントや端末、利用者のスキル共有、重複排除、改善、検証もREADMEに挙げられ"
     },
     {
       "name": "karpathy-llm-wiki",
@@ -12740,6 +12833,37 @@
       "last_release_at": "2026-11-08",
       "path": "entries/agent-framework/firstintent-ccteam.md",
       "summary": "READMEによると、Claude Code、Codex、Grok、Kimi、Deepseek Harnessなどのコーディングエージェントをまとめ、セッションの作成・振り分け・結果収集を行う。Telegram、Lark、Slack、Webコンソールから操作でき、APIとJavaScriptで記述するFlowも提供する"
+    },
+    {
+      "name": "AutoSkill",
+      "genre": "agent-framework",
+      "url": "https://github.com/ECNU-ICALK/AutoSkill",
+      "repo": "ECNU-ICALK/AutoSkill",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンスバッジはMITを示していますが、取得済みGitHubメタデータではライセンスがunknownです。ライセンス条件は確定できません。READMEは実行手順を詳細に示さず、個別コンポーネントのREADMEを案内しています。 GitHub APIでライセンスを確認できていません。",
+      "stars": 638,
+      "forks": 64,
+      "open_issues": 4,
+      "size_kb": 287488,
+      "language": "Python",
+      "created": "2026-02-04",
+      "updated": "2026-05-10",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/Shoumya23/status/2132011866390171784"
+      ],
+      "fetched_at": "2026-12-14T20:37:52.778883+00:00",
+      "path": "entries/agent-framework/ecnu-icalk-autoskill.md",
+      "summary": "READMEによると、AutoSkillはユーザーとの対話やエージェントの軌跡から再利用可能なSkillを抽出し、既存Skillを統合・更新してバージョン管理します。SkillはAgent Skill形式のSKILL.mdとして保存され、読み直しや手動編集が可能と説明されています。READMEはほかに、文書からのSki"
     },
     {
       "name": "Hermes Gadget",
@@ -14036,6 +14160,37 @@
       "last_release_at": "2026-11-09",
       "path": "entries/agent-framework/alexshpunt-pi-agent-computer-use.md",
       "summary": "Pi coding agentからWindowsアプリやブラウザーのウィンドウを読み取り、クリック、入力、ドラッグなどを行い、操作後の状態を再確認するための拡張です。UI Automationのツリーとスクリーンショット、変更箇所の表示、PlaywrightによるWebページ操作をREADMEが説明しています。"
+    },
+    {
+      "name": "CoEvoSkills",
+      "genre": "agent-framework",
+      "url": "https://github.com/Zhang-Henry/CoEvoSkills",
+      "repo": "Zhang-Henry/CoEvoSkills",
+      "stars": 100,
+      "forks": 12,
+      "open_issues": 4,
+      "size_kb": 426011,
+      "language": "PDDL",
+      "created": "2026-04-11",
+      "updated": "2026-09-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/Shoumya23/status/2132011866390171784"
+      ],
+      "fetched_at": "2026-12-14T20:38:39.893313+00:00",
+      "path": "entries/agent-framework/zhang-henry-coevoskills.md",
+      "summary": "READMEによると、Skill Generatorが複数ファイル構成のAgent Skillを作成・改訂し、Surrogate Verifierが実行可能なチェックと診断フィードバックを返す、generate → verify → refine の反復枠組みです。新しいground-truth AgentがSkill"
     },
     {
       "name": "Research Loop Skills",
@@ -20910,6 +21065,24 @@
       ],
       "fetched_at": "2026-12-05T07:40:54.985328+00:00",
       "path": "articles/2026-11-12-author-raster-to-pixel.md"
+    },
+    {
+      "name": "Rebuilding the global town square from scratch",
+      "genre": "article",
+      "url": "https://blog.x.com/en/engineering/rebuilding-the-global-town-square-from-scratch",
+      "published": "2026-11-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順・構成・効果は記事の著者による説明。第三者による独立検証や、別環境での再現性は未確認。記事中の性能値は記載された測定条件に基づく。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/wquguru/status/2121562685909389568"
+      ],
+      "fetched_at": "2026-12-14T20:44:35.476076+00:00",
+      "path": "articles/2026-11-04-author-rebuilding-the-global-town-square-from-scratch.md"
     },
     {
       "name": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
