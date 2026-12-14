@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3164 件 — リポジトリ 2343, リンク集 158, 記事 592, モデル 55, プロンプト 16 / ⚑ 要確認 2733 件
+収録 3169 件 — リポジトリ 2346, リンク集 158, 記事 594, モデル 55, プロンプト 16 / ⚑ 要確認 2738 件
 
-## リポジトリ（2343）
+## リポジトリ（2346）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（706）
+### その他（707）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -544,6 +544,7 @@
 | [NamiAgent](entries/other/aa1143-namiagent.md) ⚑ | 602 | 64 | 毎日 | 20 | 2026-10-30 | 2026-11-23 | 2026-12-14 | MIT |
 | [PartCAD](entries/other/partcad-partcad.md) ⚑ | 592 | 52 | 毎日 | 100+ | 2026-12-13 | 2026-12-13 | 2026-12-14 | Apache-2.0 |
 | [KIKUmap](entries/other/tang1693-kikumap.md) ⚑ | 580 | 21 | 毎日 | 94 | 2026-11-22 | 2026-11-23 | 2026-12-14 | MIT |
+| [SuperLevels](entries/other/levelsio-superlevels.md) ⚑ | 579 | 68 | 月次 | 2 | 2026-11-24 | 2026-12-14 | 2026-12-14 | MIT |
 | [chrome-capture](entries/other/paulirish-chrome-capture.md) ⚑ | 569 | 13 | 毎日 | 56 | 2026-11-17 | 2026-11-27 | 2026-12-14 | Apache-2.0 |
 | [PerkRadar](entries/other/luobinger-perkradar.md) ⚑ | 558 | 128 | 毎日 | 100+ | 2026-12-05 | 2026-12-05 | 2026-12-14 | MIT |
 | [AI 通识课 · AI Essentials](entries/other/buynao-aipath.md) ⚑ | 553 | 64 | 停滞 | 0 | 2026-07-02 | 2026-12-11 | 2026-12-14 | unknown |
@@ -719,7 +720,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-14 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-14 | MIT |
 
-### コーディングエージェント（362）
+### コーディングエージェント（363）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -770,6 +771,7 @@
 | [Craft Anything](entries/coding-agent/storytold-craft-anything.md) | 42,057 | 8,322 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-14 | Apache-2.0 |
 | [Codewhale](entries/coding-agent/codewhale-hq-codewhale.md) ⚑ | 41,199 | 3,577 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-14 | MIT |
 | [Claude Code Game Studios](entries/coding-agent/donchitos-claude-code-game-studios.md) ⚑ | 40,716 | 5,344 | 月次 | 1 | 2026-11-09 | 2026-11-23 | 2026-12-14 | MIT |
+| [Context Mode](entries/coding-agent/mksglu-context-mode.md) ⚑ | 40,262 | 2,723 | 毎日 | 100+ | 2026-12-14 | 2026-12-14 | 2026-12-14 | unknown |
 | [oh-my-pi](entries/coding-agent/can1357-oh-my-pi.md) ⚑ | 39,738 | 4,592 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-14 | MIT |
 | [Obscura](entries/coding-agent/h4ckf0r0day-obscura.md) ⚑ | 38,464 | 3,091 | 毎日 | 100+ | 2026-11-30 | 2026-12-01 | 2026-12-14 | Apache-2.0 |
 | [Awesome Agent Skills](entries/coding-agent/voltagent-awesome-agent-skills.md) ⚑ | 37,481 | 4,206 | 毎日 | 100+ | 2026-11-15 | 2026-11-23 | 2026-12-14 | MIT |
@@ -2312,13 +2314,14 @@
 | [Second Brain Template](entries/rag/nowhitestar-second-brain-template.md) ⚑ | 1 | 0 | 停滞 | 0 | 2026-04-09 | 2026-11-26 | 2026-12-14 | MIT |
 | [Second Brain Kit](entries/rag/flamingpanda101-second-brain-kit.md) | 0 | 2 | 停滞 | 0 | 2026-10-26 | 2026-11-26 | 2026-12-14 | MIT |
 
-### 評価・ベンチマーク（31）
+### 評価・ベンチマーク（32）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
 | [Langfuse](entries/eval/langfuse-langfuse.md) ⚑ | 37,758 | 4,303 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-14 | unknown |
 | [Lighthouse](entries/eval/googlechrome-lighthouse.md) | 31,338 | 9,816 | 毎日 | 84 | 2026-12-08 | 2026-12-08 | 2026-12-14 | Apache-2.0 |
 | [promptfoo](entries/eval/promptfoo-promptfoo.md) ⚑ | 27,591 | 2,826 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-14 | MIT |
+| [OpenAI Evals](entries/eval/openai-evals.md) ⚑ | 19,914 | 3,145 | 停滞 | 0 | 2026-04-14 | 2026-12-14 | 2026-12-14 | unknown |
 | [Arize Phoenix](entries/eval/arize-ai-phoenix.md) ⚑ | 12,387 | 1,324 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-14 | unknown |
 | [garak (Generative AI Red-teaming and Assessment Kit)](entries/eval/nvidia-garak.md) ⚑ | 10,143 | 1,508 | 毎日 | 67 | 2026-11-23 | 2026-11-23 | 2026-12-14 | Apache-2.0 |
 | [axe-core](entries/eval/dequelabs-axe-core.md) ⚑ | 7,994 | 1,026 | 週次 | 18 | 2026-12-08 | 2026-12-08 | 2026-12-14 | MPL-2.0 |
@@ -3010,9 +3013,9 @@
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
 
-## 記事（592）
+## 記事（594）
 
-### 記事（503）
+### 記事（505）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -3319,6 +3322,7 @@
 - **[P²-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors](articles/2026-11-02-author-p-mopd-accelerating-multi-teacher-on-policy-distillation-via-parameter-priors.md)** ⚑
 - **[Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All](articles/2026-11-10-author-q3.5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027.md)** ⚑
 - **[QA領域でのLLM活用　確認を楽にする工夫と利用データの活かし方](articles/2026-09-30-author-qa-llm.md)**
+- **[QUASAR: Lowering the Loss Floor of Quantization-Aware Training with Loss-Aware Reconstruction](articles/2026-08-14-author-quasar-lowering-the-loss-floor-of-quantization-aware-training-with-loss-aware-re.md)** ⚑
 - **[Qwen 4 Is Looped! — Qwen4-35B-A3Bのrecurrent-depth手法と利用手順](articles/2026-12-04-author-qwen-4-is-looped-qwen4-35b-a3b-recurrent-depth.md)** ⚑
 - **[Qwen3.8-Flash-Nextをローカル実行する方法とUnsloth Dynamic V3.1 GGUFの評価](articles/2026-11-04-author-qwen3.8-flash-next-unsloth-dynamic-v3.1-gguf.md)** ⚑
 - **[Qwen4 35BのMTP更新を勧める投稿](articles/2026-12-09-author-qwen4-35b-mtp.md)** ⚑
@@ -3353,6 +3357,7 @@
 - **[Speech Emotion Recognition Across Languages: Prosodic Patterns and Self-Supervised Learning](articles/2026-11-21-author-speech-emotion-recognition-across-languages-prosodic-patterns-and-self-supervise.md)** ⚑
 - **[Stop Picking Models and Spend Less with Viktor (Full Guide)](articles/2026-11-13-author-stop-picking-models-and-spend-less-with-viktor-full-guide.md)** ⚑
 - **[Stop using your own Claude at work.](articles/2026-06-10-author-stop-using-your-own-claude-at-work.md)** ⚑
+- **[Surecraft Lab：ローカルLLM・AI研究開発の技術ノート](articles/2026-12-08-author-surecraft-lab-llm-ai.md)** ⚑
 - **[TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research](articles/2026-11-05-author-tcsexam-evaluating-frontier-llms-on-the-full-range-of-tcs-research.md)**
 - **[Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve](articles/2024-03-04-author-taming-throughput-latency-tradeoff-in-llm-inference-with-sarathi-serve.md)** ⚑
 - **[Teaching AI to build scientific models](articles/2026-11-06-author-teaching-ai-to-build-scientific-models.md)**
@@ -4316,6 +4321,7 @@
 - [Pruning and Distilling Mixture-of-Experts into Dense Language Models](articles/2026-05-27-author-pruning-and-distilling-mixture-of-experts-into-dense-language-models.md) — unverified / 論文の性能値は著者らの評価結果であり、独立した実測ではない。投稿にあるRaon-1 nanoのモデル仕様や韓国語・英語対応、配布条件はこの論文の記載からは確認していない。
 - [P²-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors](articles/2026-11-02-author-p-mopd-accelerating-multi-teacher-on-policy-distillation-via-parameter-priors.md) — unverified / 投稿文にあるStep-5 Previewの92層構成、Sparse GQA、100万トークン対応、508 TFLOPS、Opus比コスト、短板領域の32%から88%への改善は、この論文では確認できない。論文が報告する94.7%対80.9%は1.7Bモデルの平均回復率であり、投稿文のモデル・指標と同一とは確認できない。
 - [Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All](articles/2026-11-10-author-q3.5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027.md) — unverified / 記事の2027年予測やMETR報告の解釈は著者らの見積もりであり、独立した実測結果ではない。著者らは、Anthropicの非公開データに依存する推定があること、モデル上の誤りや手法上の不確実性があることも記している。
+- [QUASAR: Lowering the Loss Floor of Quantization-Aware Training with Loss-Aware Reconstruction](articles/2026-08-14-author-quasar-lowering-the-loss-floor-of-quantization-aware-training-with-loss-aware-re.md) — unverified / 投稿文のQwen4-35B-A3B GGUFに関する個別ベンチマーク値、ファイルサイズ、GPUメモリ要件は論文本文で確認できていないため、論文の結果として扱わない。論文の評価結果も著者らの報告であり、独立再現は確認していない。
 - [Qwen 4 Is Looped! — Qwen4-35B-A3Bのrecurrent-depth手法と利用手順](articles/2026-12-04-author-qwen-4-is-looped-qwen4-35b-a3b-recurrent-depth.md) — unverified / 性能値・ベンチマーク結果・記事中の手順は著者の報告であり、独立した再現や実機動作は未確認。記事によればsushi v1.9.1ではvLLMベンチマークと同じ完全なv4 delta_rms_matchの再現にはならず、その対応はmlx/default_t3側とされる。
 - [Qwen3.8-Flash-Nextをローカル実行する方法とUnsloth Dynamic V3.1 GGUFの評価](articles/2026-11-04-author-qwen3.8-flash-next-unsloth-dynamic-v3.1-gguf.md) — unverified / 記事は32GB以上のRAMで実行可能と述べる一方、配布元のGGUF一覧では最小サイズが約66GB。必要メモリは量子化形式や実行条件で異なる可能性があり、32GB環境での実行可否は確認できていない。
 - [Qwen4 35BのMTP更新を勧める投稿](articles/2026-12-09-author-qwen4-35b-mtp.md) — unverified / 「更新でさらに速くなる」は投稿者の主張。Qwen公式資料は生成速度改善を説明しているが、この投稿者の環境での独立実測は確認できていない。UnslothのMTP更新手順は別資料に掲載されている。
@@ -4348,6 +4354,7 @@
 - [Speech Emotion Recognition Across Languages: Prosodic Patterns and Self-Supervised Learning](articles/2026-11-21-author-speech-emotion-recognition-across-languages-prosodic-patterns-and-self-supervise.md) — unverified / 論文要旨は、クロスリンガルSERでモデルが人間に近い性能を達成すると述べるが、要旨だけでは比較設定や結果の限界を検証できない。実験結果の詳細は論文本文を参照すること。
 - [Stop Picking Models and Spend Less with Viktor (Full Guide)](articles/2026-11-13-author-stop-picking-models-and-spend-less-with-viktor-full-guide.md) — unverified / 月30ドルの節約と作業時間の短縮は著者の自己申告で、独立検証された結果ではありません。記事はViktorとの有料パートナーシップです。
 - [Stop using your own Claude at work.](articles/2026-06-10-author-stop-using-your-own-claude-at-work.md) — unverified / Samsungでの事例、法的責任や訴訟に関する説明、各社のデータ保持・設定に関する全記述は独立に確認していない。実際の扱いはサービス、プラン、設定、勤務先の規則や適用法によって異なる。
+- [Surecraft Lab：ローカルLLM・AI研究開発の技術ノート](articles/2026-12-08-author-surecraft-lab-llm-ai.md) — unverified / 手法と性能・速度の数値は記事著者の報告です。独立した再現・実用検証は未確認です。
 - [Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve](articles/2024-03-04-author-taming-throughput-latency-tradeoff-in-llm-inference-with-sarathi-serve.md) — unverified / 投稿の段階的な学習手順は投稿者の提案であり、この論文自体がその全手順を提示・検証したものではない。性能向上の数値は論文著者の評価結果で、独立した再測定ではない。手順の実用性・再現性は未確認（unverified）。
 - [Telegram Bot API 10.4：メッセージ内HTMLウィジェット](articles/2026-11-09-author-telegram-bot-api-10.4-html.md) — unverified / 投稿が述べる「4 KBで即時ダウンロード」の条件や適用範囲は、確認した開発者資料では特定できない。
 - [The Dolphin Man – the phenomenon of Jacques Mayol](articles/2026-01-08-author-the-dolphin-man-the-phenomenon-of-jacques-mayol.md) — unverified / 記録や生理学的説明は記事中の著者の叙述・紹介として記載されている。引用された研究の詳細な検証条件は記事だけでは確認できない。
@@ -4530,6 +4537,7 @@
 - [Lightpanda Browser](entries/coding-agent/lightpanda-io-browser.md) — unverified / Linuxのnightlyバイナリはglibc依存で、必要なバージョンはx86_64が2.35、arm64が2.38。musl系LinuxやAndroid/Termuxでは動作せず、WindowsはWSL経由です。ベンチマークの速度・メモリー比較はREADME記載の作者側測定条件による報告です。
 - [Codewhale](entries/coding-agent/codewhale-hq-codewhale.md) — unverified / ['開発元のデモはスクリプト化したテストモデルを使用。実タスクでの成功率、モデル間の性能差、OS別の動作は未検証。', '既定の編集承認設定は公式文書間で記述が異なるため、利用する版とセッションの権限を確認する。リリースのタイムゾーン付き公開日時は未確認。']
 - [Claude Code Game Studios](entries/coding-agent/donchitos-claude-code-game-studios.md) — unverified / ブラウザ試作とフックは独立実行していない。作者が報告した比較は3企画に限られ、完成した試作品の評価は同等だった。Godot・Unity・Unreal経路と設計文書による掘り下げは、作者の同等の比較評価が未実施。最新リリースのタグと日時は未確認。Claude Codeの利用料金は未確認。
+- [Context Mode](entries/coding-agent/mksglu-context-mode.md) — unverified / README記載のベンチマーク値や機能効果は独立検証されておらず、実用性・再現性は未確認。自然言語の対応範囲もREADMEの提示内容からは確認できない。 GitHub APIでライセンスを確認できていません。
 - [oh-my-pi](entries/coding-agent/can1357-oh-my-pi.md) — unverified / インストール、モデル接続、LSP連携は未実行。開発元が掲載した編集性能の比較値は、測定条件と再現性を未確認。最新リリースのタグと公開日時、各モデル提供元の料金と利用条件は未確認。コミット件数の100は集計上限で、各期間100件以上を示す。
 - [Obscura](entries/coding-agent/h4ckf0r0day-obscura.md) — unverified / ブラウザー機能の対応範囲はビルドにより異なるとREADMEに記載。WebGLはLinux x86-64向けプレビューのみで、bubblewrapと非特権ユーザー名前空間が必要。実機での動作は未検証。
 - [Awesome Agent Skills](entries/coding-agent/voltagent-awesome-agent-skills.md) — unverified / 最新リリースの有無・日時、掲載スキル個別の動作・効果・依存関係・利用条件は未確認。READMEの対応表は掲載元による案内で、互換性の独立検証は行っていない。
@@ -4838,6 +4846,7 @@
 - [grok-x](entries/coding-agent/stat-guy-grok-x.md) — unverified / READMEはGrok-nativeとClaude Codeの両方を記載していますが、利用できる機能は実行環境や指定ツールに依存します。 GitHub APIでライセンスを確認できていません。
 - [Langfuse](entries/eval/langfuse-langfuse.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [promptfoo](entries/eval/promptfoo-promptfoo.md) — unverified / 有効性の数値（README の「10M+ users」等）はベンダー自己申告で、独立検証や本環境での再現はしていない。導入・eval・redteam の実行も未実施。Community の red teaming は月10k probes 上限で、SonarQube 出力・チーム共有・カスタムプラグイン・RBAC/SSO・監視は Enterprise 限定（公開価格なし、Custom 見積り）。LLM 採点の assertion は確率的で、しきい値・grader・--repeat の調整が必要。red team の検出結果は誤検知を含む前提で人間が triage する必要がある。README は OpenAI 傘下であることを明記しており、今後のライセンスや提供形態の変更リスクは残る。redteam は有害出力を誘発しうるため、管理下のアプリ以外には使わない。
+- [OpenAI Evals](entries/eval/openai-evals.md) — unverified / READMEによると利用にはOpenAI APIキーが必要で、API利用料が発生する場合がある。既存の評価セット取得にはGit LFSが必要。README記載の最低Pythonバージョンは3.9。実機での動作は未確認。 GitHub APIでライセンスを確認できていません。
 - [Arize Phoenix](entries/eval/arize-ai-phoenix.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [garak (Generative AI Red-teaming and Assessment Kit)](entries/eval/nvidia-garak.md) — unverified / 検出精度・誤検知率の定量値は一次情報に記載がなく未検証。判定はキーワードまたは分類器ベースの検出器に依存し、スコアは正規化されていないためプローブ間の比較はできない。プローブの網羅性は保証されず、ペネトレーションテストの代替にはならない。実行は許可された対象に限る。
 - [axe-core](entries/eval/dequelabs-axe-core.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
@@ -5836,6 +5845,7 @@
 - [NamiAgent](entries/other/aa1143-namiagent.md) — unverified / 最新リリース、テストの成功、デモと実モデルの動作、権限機構の実効性、モデルAPIの料金は未確認。著者は、権限機構で意図的な攻撃を防げないと明記している。
 - [PartCAD](entries/other/partcad-partcad.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [KIKUmap](entries/other/tang1693-kikumap.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
+- [SuperLevels](entries/other/levelsio-superlevels.md) — unverified / データがローカルに留まるというREADMEの説明には、Music Recognizerが利用者の操作とAPIキー提供時に音声の短いクリップをACRCloudへ送信する例外がある。音楽認識にはACRCloudの無料アカウント登録と利用者自身のAPIキーが必要。記載されたプライバシーや機能の実用性は独立に検証していない。
 - [chrome-capture](entries/other/paulirish-chrome-capture.md) — unverified / 性能・画質の数値と環境別のfpsはREADME内の作者によるベンチマーク・報告で、独立した実測ではありません。
 - [PerkRadar](entries/other/luobinger-perkradar.md) — unverified / READMEによると取得元は固定の7件で、分類はタイトル規則による推定です。掲載項目の特典の実在性、期限、受取資格は検証されず、Epic以外の活動期限もアプリでは確認できません。原文および公式の活動案内で確認してください。
 - [AI 通识课 · AI Essentials](entries/other/buynao-aipath.md) — unverified / READMEの説明と作者による検証報告を記載。独立した動作確認は未実施。ライセンスは不明。 GitHub APIでライセンスを確認できていません。

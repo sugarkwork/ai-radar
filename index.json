@@ -1,5 +1,5 @@
 {
-  "count": 3164,
+  "count": 3169,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -20960,6 +20960,24 @@
       "path": "articles/2026-09-30-author-qa-llm.md"
     },
     {
+      "name": "QUASAR: Lowering the Loss Floor of Quantization-Aware Training with Loss-Aware Reconstruction",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2608.13966",
+      "published": "2026-08-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文のQwen4-35B-A3B GGUFに関する個別ベンチマーク値、ファイルサイズ、GPUメモリ要件は論文本文で確認できていないため、論文の結果として扱わない。論文の評価結果も著者らの報告であり、独立再現は確認していない。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/LOREbeginning/status/2132262343585526116"
+      ],
+      "fetched_at": "2026-12-14T22:40:22.433840+00:00",
+      "path": "articles/2026-08-14-author-quasar-lowering-the-loss-floor-of-quantization-aware-training-with-loss-aware-re.md"
+    },
+    {
       "name": "Qwen 4 Is Looped! — Qwen4-35B-A3Bのrecurrent-depth手法と利用手順",
       "genre": "article",
       "url": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
@@ -21569,6 +21587,24 @@
       ],
       "fetched_at": "2026-11-18T21:17:11.081811+00:00",
       "path": "articles/2026-06-10-author-stop-using-your-own-claude-at-work.md"
+    },
+    {
+      "name": "Surecraft Lab：ローカルLLM・AI研究開発の技術ノート",
+      "genre": "article",
+      "url": "https://surecraft.jp/lab/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法と性能・速度の数値は記事著者の報告です。独立した再現・実用検証は未確認です。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/genki_st2/status/2131573000923447791"
+      ],
+      "fetched_at": "2026-12-14T22:45:55.569678+00:00",
+      "path": "articles/2026-12-08-author-surecraft-lab-llm-ai.md"
     },
     {
       "name": "TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research",
@@ -26038,6 +26074,37 @@
       "last_release_at": "2026-11-09",
       "path": "entries/coding-agent/donchitos-claude-code-game-studios.md",
       "summary": "Claude Codeにゲーム案を渡すと、ジャンルに応じた質問から短い企画書を作り、ブラウザで遊べる試作品の作成へ進む。"
+    },
+    {
+      "name": "Context Mode",
+      "genre": "coding-agent",
+      "url": "https://github.com/mksglu/context-mode",
+      "repo": "mksglu/context-mode",
+      "license": "unknown",
+      "stars": 40262,
+      "language": "JavaScript",
+      "created": "2026-02-23",
+      "updated": "2026-12-14",
+      "forks": 2723,
+      "open_issues": 34,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 70516,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマーク値や機能効果は独立検証されておらず、実用性・再現性は未確認。自然言語の対応範囲もREADMEの提示内容からは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/Shoumya23/status/2132310339119419476"
+      ],
+      "fetched_at": "2026-12-14T22:43:42.294427+00:00",
+      "path": "entries/coding-agent/mksglu-context-mode.md",
+      "summary": "READMEによると、ローカルで動くコーディングエージェント用プラグイン。ツール出力をローカルのSQLiteインデックスに保持し、エージェントが要求した部分を返す設計。著者は、データをマシン内に保持し、インストール後はオフラインで動作すると説明している。"
     },
     {
       "repo": "can1357/oh-my-pi",
@@ -36519,6 +36586,37 @@
       "fetched_at": "2026-11-23T21:45:37Z",
       "path": "entries/eval/promptfoo-promptfoo.md",
       "summary": "プロンプト・モデル/プロバイダ・テストケースを YAML のマトリクスで宣言し、1コマンドで全組み合わせを評価する。結果はローカル Web UI（promptfoo view）で横並び比較できる。"
+    },
+    {
+      "name": "OpenAI Evals",
+      "genre": "eval",
+      "url": "https://github.com/openai/evals",
+      "repo": "openai/evals",
+      "license": "unknown",
+      "stars": 19914,
+      "language": "Python",
+      "created": "2023-01-23",
+      "updated": "2026-04-14",
+      "forks": 3145,
+      "open_issues": 360,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6684,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると利用にはOpenAI APIキーが必要で、API利用料が発生する場合がある。既存の評価セット取得にはGit LFSが必要。README記載の最低Pythonバージョンは3.9。実機での動作は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/Shoumya23/status/2132310339119419476"
+      ],
+      "fetched_at": "2026-12-14T22:42:32.643397+00:00",
+      "path": "entries/eval/openai-evals.md",
+      "summary": "LLMまたはLLMを利用するシステムを評価するフレームワーク。複数の側面を試す既存評価レジストリと、用途に合わせたカスタム評価を提供する。結果をSnowflakeデータベースへ記録する選択肢もある。"
     },
     {
       "name": "Arize Phoenix",
@@ -71135,6 +71233,37 @@
       "fetched_at": "2026-11-23T15:20:59.857614+00:00",
       "path": "entries/other/tang1693-kikumap.md",
       "summary": "ClaudeとChatGPTのデスクトップアプリにピン留めしたチャットとClaude Codeのセッションをトピック別に整理するマインドマップ型アプリ。メニューバーに実行中・完了・対応待ちの状態を表示し、チャットの検索、タグ付け、タイムライン表示、Claudeチャットのファイル書き出し・取り込み、PDF出力、バックアッ"
+    },
+    {
+      "name": "SuperLevels",
+      "genre": "other",
+      "url": "https://github.com/levelsio/superlevels",
+      "repo": "levelsio/superlevels",
+      "license": "MIT",
+      "stars": 579,
+      "language": "JavaScript",
+      "created": "2026-04-23",
+      "updated": "2026-11-24",
+      "forks": 68,
+      "open_issues": 10,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 2032,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "データがローカルに留まるというREADMEの説明には、Music Recognizerが利用者の操作とAPIキー提供時に音声の短いクリップをACRCloudへ送信する例外がある。音楽認識にはACRCloudの無料アカウント登録と利用者自身のAPIキーが必要。記載されたプライバシーや機能の実用性は独立に検証していない。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121570087207588333"
+      ],
+      "fetched_at": "2026-12-14T22:49:33.648461+00:00",
+      "path": "entries/other/levelsio-superlevels.md",
+      "summary": "公式READMEは、タブの自動整理、サイト別ダークモード、Xの表示テーマとボットブロック、JavaScript切替、Cookie同意バナーの非表示、サイト別CSS編集、YouTubeの推薦表示の抑制、Cookie編集、リダイレクト履歴、ピクチャーインピクチャー、JSON整形、Google検索・画像向け機能などを掲載して"
     },
     {
       "name": "chrome-capture",
