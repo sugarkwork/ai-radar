@@ -1,5 +1,5 @@
 {
-  "count": 3137,
+  "count": 3138,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -36552,6 +36552,37 @@
       "last_release_at": "2026-11-10",
       "path": "entries/eval/huggingface-repo2rlenv.md",
       "summary": "既存リポジトリのマージ済みPR、コミット履歴、セキュリティ勧告、関数、端末記録などをもとに、コーディングエージェントの学習・評価向けタスク環境を生成する。READMEは24種類の生成器とHarbor形式への出力を説明している。"
+    },
+    {
+      "name": "SWE-sweep",
+      "genre": "eval",
+      "url": "https://github.com/facebookresearch/swe-sweep",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスの種類は確認できていません。READMEはLICENSEファイルを参照していますが、そのライセンス条件自体は提示資料から確認できません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "facebookresearch/swe-sweep",
+      "stars": 275,
+      "forks": 32,
+      "open_issues": 48,
+      "size_kb": 12810,
+      "language": "Python",
+      "created": "2026-10-01",
+      "updated": "2026-12-06",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 19,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121529198737002784"
+      ],
+      "fetched_at": "2026-12-14T11:08:27.059122+00:00",
+      "path": "entries/eval/facebookresearch-swe-sweep.md",
+      "summary": "実リポジトリを対象に、エージェントがバグを見つけて修正した数を評価するベンチマークです。タスクごとの評価と、複数タスクの最終スコア集計を行えます。"
     },
     {
       "name": "PrevisWorld",
