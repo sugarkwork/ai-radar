@@ -10097,16 +10097,16 @@
     "hajimehoshi/ebiten": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 52,
+      "commits_30d": 53,
       "commits_90d": 100,
-      "fetched_at": "2026-12-13T15:38:13Z",
-      "forks": 820,
+      "fetched_at": "2026-12-14T16:38:22Z",
+      "forks": 821,
       "last_release": "v2.10.7",
       "last_release_at": "2026-12-08",
-      "open_issues": 293,
+      "open_issues": 294,
       "size_kb": 116309,
-      "stars": 13710,
-      "updated": "2026-12-12"
+      "stars": 13715,
+      "updated": "2026-12-14"
     },
     "hamsanders/soundbox": {
       "archived": false,
@@ -10281,14 +10281,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-13T15:38:16Z",
-      "forks": 521,
+      "fetched_at": "2026-12-14T16:38:25Z",
+      "forks": 524,
       "last_release": "v0.44.7",
       "last_release_at": "2026-12-12",
-      "open_issues": 28,
-      "size_kb": 65101,
-      "stars": 4678,
-      "updated": "2026-12-13"
+      "open_issues": 30,
+      "size_kb": 67541,
+      "stars": 4681,
+      "updated": "2026-12-14"
     },
     "harry0703/moneyprinterturbo": {
       "archived": false,
@@ -10309,14 +10309,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-13T15:38:21Z",
-      "forks": 3734,
+      "fetched_at": "2026-12-14T16:38:29Z",
+      "forks": 3735,
       "last_release": "slides-latest",
       "last_release_at": "2026-05-11",
       "open_issues": 2,
-      "size_kb": 5207284,
-      "stars": 30463,
-      "updated": "2026-12-13"
+      "size_kb": 5207289,
+      "stars": 30475,
+      "updated": "2026-12-14"
     },
     "hasaneyldrm/exercises-dataset": {
       "archived": false,
@@ -10379,14 +10379,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-13T15:38:27Z",
-      "forks": 6492,
+      "fetched_at": "2026-12-14T16:38:33Z",
+      "forks": 6497,
       "last_release": "v0.46.0",
       "last_release_at": "2026-12-09",
-      "open_issues": 341,
-      "size_kb": 115552,
-      "stars": 82016,
-      "updated": "2026-12-13"
+      "open_issues": 346,
+      "size_kb": 115382,
+      "stars": 82066,
+      "updated": "2026-12-14"
     },
     "heartleo/zlib": {
       "archived": false,
@@ -10573,16 +10573,16 @@
     "hi-godot/godot-ai": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 84,
+      "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-13T15:38:32Z",
-      "forks": 222,
-      "last_release": "v4.5.3",
-      "last_release_at": "2026-12-07",
-      "open_issues": 28,
-      "size_kb": 38654,
-      "stars": 4085,
-      "updated": "2026-12-13"
+      "fetched_at": "2026-12-14T16:38:38Z",
+      "forks": 223,
+      "last_release": "v4.6.1",
+      "last_release_at": "2026-12-14",
+      "open_issues": 22,
+      "size_kb": 51416,
+      "stars": 4110,
+      "updated": "2026-12-14"
     },
     "hieunc229/mailflare": {
       "archived": false,
@@ -10715,14 +10715,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-13T15:38:40Z",
-      "forks": 6499,
+      "fetched_at": "2026-12-14T16:38:43Z",
+      "forks": 6504,
       "last_release": "v0.1.20",
       "last_release_at": "2026-12-02",
-      "open_issues": 29,
-      "size_kb": 108602,
-      "stars": 40021,
-      "updated": "2026-12-13"
+      "open_issues": 30,
+      "size_kb": 112115,
+      "stars": 40063,
+      "updated": "2026-12-14"
     },
     "hkustdial/datamagic": {
       "archived": false,
@@ -19967,15 +19967,15 @@
     "penglonghuang/chinese-novelist-skill": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 32,
+      "commits_30d": 24,
       "commits_90d": 54,
-      "fetched_at": "2026-12-13T15:38:10Z",
-      "forks": 856,
+      "fetched_at": "2026-12-14T16:38:19Z",
+      "forks": 862,
       "last_release": "v2.4.0",
       "last_release_at": "2026-11-24",
       "open_issues": 10,
       "size_kb": 1818,
-      "stars": 6309,
+      "stars": 6348,
       "updated": "2026-12-04"
     },
     "penpot/penpot": {
