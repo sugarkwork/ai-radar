@@ -1,5 +1,5 @@
 {
-  "count": 3146,
+  "count": 3147,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4991,6 +4991,37 @@
       "fetched_at": "2026-11-30T10:34:25.251018+00:00",
       "path": "entries/3d-motion/sam-tak-blendergamerig.md",
       "summary": "Blender向けのゲーム／リアルタイムコンテンツ用リギングフレームワークです。READMEによると、元のボーン名を変えず、元のボーン階層に変形ボーンを追加したりボーンを挿入したりせずにリグを生成します。IK/FKブレンディング、複数の顔を扱うリグ、制約付きメタボーンの結果と独自の結果とのブレンドに対応すると説明されて"
+    },
+    {
+      "name": "MOV2RIG",
+      "genre": "3d-motion",
+      "url": "https://github.com/dextune/mov2rig",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はAstra 6.3で一連の処理を行ったと述べているが、その実演と効果は独立検証されていない。READMEは4人のデモの検証録画が非公開とし、深度や隠れた関節は単眼映像からの推定としている。",
+      "repo": "dextune/mov2rig",
+      "stars": 100,
+      "forks": 18,
+      "open_issues": 1,
+      "size_kb": 1147,
+      "language": "Python",
+      "created": "2026-12-13",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/dextune/status/2132030262678634696"
+      ],
+      "fetched_at": "2026-12-14T16:32:30.834521+00:00",
+      "path": "entries/3d-motion/dextune-mov2rig.md",
+      "summary": "公式READMEによると、1〜4人の動きを追跡し、動きをロボットまたはカスタムキャラクターへ移して、同期したMP4またはオフラインHTMLビューアーを出力する。READMEは、補正候補の確認や、書き出し前の品質確認機能も説明している。"
     },
     {
       "name": "Toyxyz Blender Retargeter",
