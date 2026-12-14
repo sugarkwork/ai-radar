@@ -1,5 +1,5 @@
 {
-  "count": 3079,
+  "count": 3085,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7471,6 +7471,37 @@
       "last_release_at": "2026-11-22",
       "path": "entries/agent-framework/mvanhorn-last30days-skill.md",
       "summary": "READMEの説明では、Reddit、Hacker News、GitHubなど複数の情報源を検索し、エンゲージメント指標を使って結果を評価し、AIエージェントが要約します。利用できる情報源や認証条件はソースごとに異なります。"
+    },
+    {
+      "name": "Hindsight",
+      "genre": "agent-framework",
+      "url": "https://github.com/hindsightai/hindsight",
+      "repo": "hindsightai/hindsight",
+      "license": "MIT",
+      "stars": 72560,
+      "language": "Python",
+      "created": "2025-10-30",
+      "updated": "2026-12-13",
+      "forks": 9096,
+      "open_issues": 241,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 878839,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの手順と機能説明は公式リポジトリの記載に基づく。手元での実行・再現性は未確認。READMEは「RAGやナレッジグラフ等の代替手法の短所を解消し、長期メモリ課題で最先端の性能」と主張しているが、これはREADME上の説明であり、ここでは独立に検証していない。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/triggerkkk/status/2132256935097643413"
+      ],
+      "fetched_at": "2026-12-14T00:27:51.664185+00:00",
+      "path": "entries/agent-framework/hindsightai-hindsight.md",
+      "summary": "公式READMEはHindsightを、エージェントが時間とともに学習するためのメモリシステムと説明している。READMEに記載された主な操作は、情報を保存するretain、記憶を検索するrecall、応答を生成するreflect。これらはREADME上の機能説明であり、実行結果は独立に確認していない。"
     },
     {
       "name": "MetaGPT",
@@ -15265,6 +15296,24 @@
       "path": "articles/2026-11-06-author-ai-is-dramatically-accelerating-ai-research-right-now.md"
     },
     {
+      "name": "AI news, Sunday, December 13, 2026 — OpenAIの拡張リーマン予想証明案とLean検査",
+      "genre": "article",
+      "url": "https://www.ryanhan.ai/news/2026-12-13",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Lean検査の独立確認について、記事が示す裏付けはThe DecoderとHacker News上の検証ログへの言及まで。原稿の主張とLean上の形式化の一致や、数学的内容の妥当性はこの記事だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/triggerkkk/status/2132256935097643413"
+      ],
+      "fetched_at": "2026-12-14T00:26:31.758130+00:00",
+      "path": "articles/2026-12-13-author-ai-news-sunday-december-13-2026-openai-lean.md"
+    },
+    {
       "name": "AI text-to-speech programs could one day unlearn",
       "genre": "article",
       "url": "https://www.technologyreview.com/2025/07/15/1120094/ai-text-to-speech-programs-could-one-day-unlearn/",
@@ -16168,6 +16217,24 @@
       ],
       "fetched_at": "2026-12-11T15:15:37.733591+00:00",
       "path": "articles/2026-11-08-author-blender-ai-filmmaking-experiments.md"
+    },
+    {
+      "name": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+      "genre": "article",
+      "url": "https://huggingface.co/blog/qvac/botpsy",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値とモデルの効果は記事著者による報告で、今回独立に再現・実測していない。記事は英語を推奨し、中国語・フランス語・ヒンディー語・イタリア語・ポルトガル語・ロシア語・スペイン語で評価したと記載。日本語の対応は記事で確認できない。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121501642046546368"
+      ],
+      "fetched_at": "2026-12-14T00:33:17.491709+00:00",
+      "path": "articles/2026-11-11-author-botpsy-on-device-personal-assistant-with-a-sub-billion-parameter-agentic-languag.md"
     },
     {
       "name": "Bring Agentic Coding On-Device with Foundry Local",
@@ -21749,6 +21816,24 @@
       "path": "articles/2026-08-19-author-whitematter-all-to-all-cross-layer-connections-via-kv-source-mixing.md"
     },
     {
+      "name": "Will You Need an ID to Download AI Models? The TRACE Act and SAFE AI Act, Explained",
+      "genre": "article",
+      "url": "https://openagents.org/blog/posts/2026-12-13-open-weight-ai-bills-trace-safe-act",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "未検証。法案の条文や議会での状況については記事の説明として掲載。独立した法的評価や、その後の状況は確認していない。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/triggerkkk/status/2132256935097643413"
+      ],
+      "fetched_at": "2026-12-14T00:26:20.661974+00:00",
+      "path": "articles/2026-12-13-author-will-you-need-an-id-to-download-ai-models-the-trace-act-and-safe-ai-act-explaine.md"
+    },
+    {
       "name": "WordPressの脆弱性は1日36件の更新——AIでサイトを作れる今、新しくWordPressを選ぶ理由はあるのか",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-08-wordpress-zeijakusei-ai-jidai-erabu-riyu.html",
@@ -23153,6 +23238,24 @@
       ],
       "fetched_at": "2026-12-04T11:17:22.126097+00:00",
       "path": "articles/2026-11-03-author-ai-haas-ja-v1.0.md"
+    },
+    {
+      "name": "暗号研究者がAnthropicとOpenAIに暗号解析制限の見直しを求める",
+      "genre": "article",
+      "url": "https://anonhaven.com/en/news/cryptographers-letter-anthropic-openai-cryptanalysis-restrictions/",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。この記事は暗号解析の利用制限をめぐる主張と公開書簡を伝えるもので、手順の実用性・再現性を確認する内容ではない。研究者数などの記述は記事および書簡側の報告として扱い、独立実測とは区別する。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/triggerkkk/status/2132256935097643413"
+      ],
+      "fetched_at": "2026-12-14T00:26:21.334245+00:00",
+      "path": "articles/2026-12-13-author-anthropic-openai.md"
     },
     {
       "name": "業務エージェントの共通基盤と用途別テンプレート",
@@ -74091,6 +74194,37 @@
       "last_release_at": "",
       "path": "entries/other/ahmardchain-pay-small-check.md",
       "summary": "READMEでは、XまたはInstagramのハンドルを入力すると、有料の読み取り結果をもとにSafe／Caution／Riskyと理由・根拠投稿を返すと説明されている。Xは6種類の読み取り、Instagramは5種類と、投稿ショートコードがある場合のコメント読み取りを記載。Facebookはcoming soonで、"
+    },
+    {
+      "name": "Subgraph Navigator",
+      "genre": "other",
+      "url": "https://github.com/pixelpainter/comfyui-SubgraphNavigator",
+      "repo": "pixelpainter/comfyui-SubgraphNavigator",
+      "license": "MIT",
+      "stars": 1,
+      "language": "JavaScript",
+      "created": "2026-11-03",
+      "updated": "2026-11-04",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 453,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2120275319005519993"
+      ],
+      "fetched_at": "2026-12-14T00:25:37.988055+00:00",
+      "path": "entries/other/pixelpainter-comfyui-subgraphnavigator.md",
+      "summary": "ComfyUIのサイドバーから開くフローティングパネル。ワークフロー内の全Subgraphを深さに関係なくツリー表示し、選択したSubgraphへキャンバスを移動する。キャンバス上のグラフを実際の位置・サイズ・色で示すマップがあり、ドラッグでパン、スクロールでズーム、ノードのクリックで中央に移動できる。ノードのピン留め"
     },
     {
       "name": "TypeSafe Use Case Lab",
