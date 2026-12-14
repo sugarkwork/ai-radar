@@ -1,5 +1,5 @@
 {
-  "count": 3163,
+  "count": 3164,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -73651,6 +73651,37 @@
       "fetched_at": "2026-11-09T21:41:09Z",
       "path": "entries/other/leepokai-jev-guard.md",
       "summary": "ツール実行前に Jev へ risk / approval / user_requested / from_untrusted の型付き質問を投げ、deny・ask・allow を判定する。判定は src/guard.js の閾値で決まり、risk 2.5 以上で拒否、1.5 以上または承認確率 0.75 以上で承認要"
+    },
+    {
+      "name": "OpenHouse 3D",
+      "genre": "other",
+      "url": "https://github.com/yunfanye/openhouse-3d",
+      "repo": "yunfanye/openhouse-3d",
+      "license": "MIT",
+      "stars": 146,
+      "language": "Python",
+      "created": "2026-09-26",
+      "updated": "2026-09-26",
+      "forks": 19,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 46896,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/dextune/status/2121566317744443893"
+      ],
+      "fetched_at": "2026-12-14T21:36:39.268226+00:00",
+      "path": "entries/other/yunfanye-openhouse-3d.md",
+      "summary": "公式READMEによると、不動産掲載写真をもとにBlenderで住宅・敷地・周辺道路の手続き的な3Dモデルを構築し、写真ごとのカメラからのレンダー、連続ウォークスルー動画、元写真とレンダーを並べた比較動画を作成できます。カメラ解決、建築形状、家具・景観、レンダリング、動画出力の機能が説明されています。"
     },
     {
       "name": "Roboflow Re-ID",
