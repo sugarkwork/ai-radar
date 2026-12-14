@@ -1,5 +1,5 @@
 {
-  "count": 3152,
+  "count": 3154,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -48934,6 +48934,37 @@
       "summary": "Oxylabs Web APIへのMCP接続を提供します。READMEによると、searchはライブWebの検索結果を返し、scrapeはURLをMarkdownまたは指定したJSON形式で取得します。list_scrapersで利用可能な専用スクレイパーとパラメーターを確認でき、run_scraperで実行できます。"
     },
     {
+      "name": "figma-mcp-free",
+      "genre": "mcp-server",
+      "url": "https://github.com/superdoccimo/figma-mcp-free",
+      "repo": "superdoccimo/figma-mcp-free",
+      "license": "MIT",
+      "stars": 67,
+      "language": "TypeScript",
+      "created": "2025-09-15",
+      "updated": "2026-11-10",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 544,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はローカルプラグインブリッジについて、リリース前に実際のFigma Desktopでのスモークテストが必要と述べています。READMEでも開発用ワークフローとされています。実用性・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/dextune/status/2121551215549149695"
+      ],
+      "fetched_at": "2026-12-14T18:39:31.465453+00:00",
+      "path": "entries/mcp-server/superdoccimo-figma-mcp-free.md",
+      "summary": "公式READMEによると、Figma REST APIまたはFigma Desktopのローカル開発プラグインブリッジから選択範囲などを読み取り、選択内容を調査してReact、Vue、Svelte、HTML向けのスターターコードを生成できます。REST経由ではファイル、ノード、コンポーネント、トークンを扱い、ローカルブ"
+    },
+    {
       "name": "SearchWala",
       "genre": "mcp-server",
       "url": "https://github.com/SandeepAi369/SearchWala",
@@ -71530,6 +71561,37 @@
       "fetched_at": "2026-12-10T16:23:19.486886+00:00",
       "path": "entries/other/nothgm-save-garage.md",
       "summary": "READMEによると、GTA VIストーリーモードのセーブデータで、所持金、弾薬、消耗品、武器、ステータス、レベル、100%チェックリストなどを編集できる。PS5ではコンソールへのインストールや脱獄なしで、PS5のData Transfer機能を使ってPCへセーブを送り、編集後に同じ方法で戻す。WindowsではXbo"
+    },
+    {
+      "name": "opengametools",
+      "genre": "other",
+      "url": "https://github.com/jpaver/opengametools",
+      "repo": "jpaver/opengametools",
+      "license": "MIT",
+      "language": "C++",
+      "created": "2019-10-29",
+      "updated": "2026-10-06",
+      "forks": 43,
+      "open_issues": 20,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 312,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの対応形式は主要なMagicaVoxelチャンクに限られ、rOBJは未対応。MATL/MATTはマージされず、古いMagicaVoxel版が書いたMATLの解析精度にも制限がある。",
+      "stars": 430,
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/dextune/status/2121558772619575430"
+      ],
+      "fetched_at": "2026-12-14T18:41:32.904065+00:00",
+      "path": "entries/other/jpaver-opengametools.md",
+      "summary": "READMEによると、ogt_vox.hはMagicaVoxelの.voxシーンを読み込み、書き出し、マージするC++ライブラリ。モデル、配置、変換、パレット、マテリアル、レイヤー、グループ、表示状態、アニメーションのキーフレームなどを扱う。異なるパレットのマージでは最近傍色を使って元の色を保つよう試みる。また、ogt"
     },
     {
       "name": "yt-dlp-tauri",
