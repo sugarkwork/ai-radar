@@ -1,5 +1,5 @@
 {
-  "count": 3147,
+  "count": 3150,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15244,6 +15244,37 @@
       "fetched_at": "2026-12-12T12:21:47.884170+00:00",
       "path": "entries/article/buchidonggua-dg-ai-notes.md",
       "summary": "リポジトリのREADMEによると、Pi-Agent SDKを題材に、三層アーキテクチャ、Agent Loop、ツールシステム、コンテキスト、セッション管理などを10章で解説。TypeScript版とPython版を掲載し、Agent Loop実験用ノートブックも案内している。別に、DataAgentを題材とした7章の実"
+    },
+    {
+      "name": "Agentic System Course",
+      "genre": "article",
+      "url": "https://github.com/bryanyzhu/agentic-ai-system-course",
+      "repo": "bryanyzhu/agentic-ai-system-course",
+      "license": "MIT",
+      "stars": 804,
+      "language": "JavaScript",
+      "created": "2026-05-23",
+      "updated": "2026-06-22",
+      "forks": 114,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 664,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの最終行は「See LICENSE. The course」で途切れており、コース内容へのライセンス適用範囲はこの資料から確認できない。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121544925330162056"
+      ],
+      "fetched_at": "2026-12-14T16:40:21.261002+00:00",
+      "path": "entries/article/bryanyzhu-agentic-ai-system-course.md",
+      "summary": "本番向けAIエージェントの設計・構築・運用に関する22章のコース。記憶と状態、計画、複数エージェントへの委任、MCP等の外部接続、バックエンド、可観測性、コスト・遅延、安全性、運用、自己進化などの設計テーマとトレードオフを扱う。READMEによると、組み込みの agentic-system-reviewer skill"
     },
     {
       "name": "Agent 记忆系统图解学习指南",
@@ -48251,6 +48282,37 @@
       "summary": "Windows Sandbox上に毎回新しいWindows環境を作り、Windowsアプリの展開、UI Automationによる操作、依存関係の診断、プロセス状態・終了コード・クラッシュイベント・レポートなどの証拠保存を行う。CLI単独で利用でき、必要に応じてMCPアダプターを設定できる。ネットワークはオフ、ファイア"
     },
     {
+      "name": "3D New Era AI",
+      "genre": "mcp-server",
+      "url": "https://github.com/3dneweraai/3d-new-era-ai",
+      "repo": "3dneweraai/3d-new-era-ai",
+      "license": "Apache-2.0",
+      "stars": 397,
+      "language": "Rust",
+      "created": "2026-09-13",
+      "updated": "2026-12-14",
+      "forks": 59,
+      "open_issues": 82,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 49775,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: READMEのライセンスバッジは「MIT OR Apache-2.0」と表示しますが、取得済みGitHub API情報はApache-2.0です。README抜粋でLICENSE本文を確認できず、適用ライセンスは確定できません。 READMEのライセンスバッジは「MIT OR Apache-2.0」ですが、取得済みのGitHub API情報はApache-2.0です。README抜粋でLICENSE本文を確認できず、適用ライセンスは不明です。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/dextune/status/2121543671011242180"
+      ],
+      "fetched_at": "2026-12-14T16:35:01.689624+00:00",
+      "path": "entries/mcp-server/3dneweraai-3d-new-era-ai.md",
+      "summary": "公式READMEでは、間取りの作成、家具配置、特注家具設計、照明や動線・車椅子アクセスの確認、レンダリング、配線・配管計画、買い物リスト作成、PDF・SVG・PNG・DXF・GLB・OBJなどへの出力を説明しています。Sweet Home 3Dプロジェクトを開けるとも記載されています。アプリ内蔵のMCPサーバーを通じて"
+    },
+    {
       "name": "3d-asset-server",
       "genre": "mcp-server",
       "url": "https://github.com/arielshad/3d-asset-server",
@@ -62200,6 +62262,37 @@
       "fetched_at": "2026-12-01T13:16:29.585878+00:00",
       "path": "entries/other/antvis-infographic.md",
       "summary": "READMEでは、宣言的な構文からインフォグラフィックを生成・描画するフレームワークと説明されています。約200の組み込みテンプレート、テーマやレイアウトのカスタマイズ、編集可能なエディター、SVGでの描画を紹介しています。また、AIのストリーミング出力を受け取り、内容が届くたびに再描画する例があります。これらはREA"
+    },
+    {
+      "name": "Motion Primitives",
+      "genre": "other",
+      "url": "https://github.com/ibelick/motion-primitives",
+      "repo": "ibelick/motion-primitives",
+      "license": "MIT",
+      "stars": 7198,
+      "language": "TypeScript",
+      "created": "2024-07-03",
+      "updated": "2026-09-28",
+      "forks": 332,
+      "open_issues": 35,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 1570,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとベータ版で、今後コンポーネントの追加や大幅な更新が予定されています。投稿にあるReact対応、CLI、掲載コンポーネントの詳細は添付READMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/awe0_io/status/2121545077290110996"
+      ],
+      "fetched_at": "2026-12-14T16:41:16.665845+00:00",
+      "path": "entries/other/ibelick-motion-primitives.md",
+      "summary": "公式READMEは、MotionとTailwind CSSで作られたモーションコンポーネント集と説明しています。コンポーネントの種類やReact対応、CLIの有無は添付READMEからは確認できません。"
     },
     {
       "name": "SandDance",
