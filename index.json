@@ -1,5 +1,5 @@
 {
-  "count": 3138,
+  "count": 3141,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9573,6 +9573,35 @@
       "summary": "READMEによると、VAD・音声認識・LLM・音声合成をつなぐ音声エージェントのパイプラインを提供し、各段階のバックエンドを交換できます。OpenAI RealtimeプロトコルをWebSocketとWebRTCで提供します。READMEは、既定の構成をSilero VAD、Parakeet TDT、Qwen3.5-"
     },
     {
+      "name": "assistant-ui",
+      "genre": "agent-framework",
+      "url": "https://github.com/assistant-ui/assistant-ui",
+      "repo": "assistant-ui/assistant-ui",
+      "license": "MIT",
+      "stars": 13640,
+      "language": "TypeScript",
+      "created": "2023-11-22",
+      "updated": "2026-12-14",
+      "forks": 1402,
+      "open_issues": 17,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 286274,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/awe0_io/status/2121531136224727396"
+      ],
+      "fetched_at": "2026-12-14T12:34:22.532168+00:00",
+      "path": "entries/agent-framework/assistant-ui-assistant-ui.md",
+      "summary": "READMEによると、Reactアプリ向けにチャット画面を構成するTypeScriptライブラリ。ストリーミング、添付、Markdown、コードハイライト、音声入力、キーボード操作、アクセシビリティを備えると説明されている。ツール呼び出しやJSONのReactコンポーネント表示、ユーザー承認UIにも対応すると記載。"
+    },
+    {
       "name": "CubeSandbox",
       "genre": "agent-framework",
       "url": "https://github.com/TencentCloud/CubeSandbox",
@@ -18143,6 +18172,24 @@
       ],
       "fetched_at": "2026-11-27T12:20:04.219441+00:00",
       "path": "articles/2026-09-30-author-gpu-slm-bert.md"
+    },
+    {
+      "name": "GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.08539",
+      "published": "2026-12-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク一式とReconEvolve-rsiのコードは、著者の公式リポジトリで整理・公開準備中とされ、今回利用できることは確認できていない。論文の実験結果・改善幅は著者らの報告であり、独立した再現確認ではない。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2132098901939462318"
+      ],
+      "fetched_at": "2026-12-14T12:31:54.628621+00:00",
+      "path": "articles/2026-12-05-author-gamerecon-benchmarking-and-advancing-interactive-world-reconstruction-through-re.md"
     },
     {
       "name": "Gaming’s Next Origin Stories",
@@ -36908,6 +36955,37 @@
       "last_release_at": "",
       "path": "entries/eval/usail-hkust-jevlight.md",
       "summary": "SUMO内で交差点の次の信号フェーズを選ぶモデルを、交通シナリオと実験設定を指定して比較できる。"
+    },
+    {
+      "name": "GameRecon",
+      "genre": "eval",
+      "url": "https://github.com/learnmorezhan/GameRecon",
+      "repo": "learnmorezhan/GameRecon",
+      "license": "Apache-2.0",
+      "stars": 10,
+      "language": "unknown",
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 2104,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークハーネス、タスク一式、自己改善コードは整理・公開準備中で、現時点では利用できない。数値はREADMEに記載された著者側の研究報告であり、独立検証は未確認。READMEではApache-2.0で公開予定としているが、現時点のLICENSEファイル内容はこの資料から確認できない。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2132098901939462318"
+      ],
+      "fetched_at": "2026-12-14T12:32:12.147915+00:00",
+      "path": "entries/eval/learnmorezhan-gamerecon.md",
+      "summary": "READMEによると、GameRecon-BenchはNative Web、Three.js、Godot 4の32ゲームを対象に、エージェントがソースコードを見ずに観察・操作してゲームを再構成するベンチマーク。評価はゲーム固有の意味木を用いてIntrinsic Logic（IL）とExternal Rendering（"
     },
     {
       "name": "FM-Pochi-32B IMO26 proof harness",
