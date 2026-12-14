@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3120 件 — リポジトリ 2304, リンク集 157, 記事 588, モデル 55, プロンプト 16 / ⚑ 要確認 2690 件
+収録 3125 件 — リポジトリ 2309, リンク集 157, 記事 588, モデル 55, プロンプト 16 / ⚑ 要確認 2695 件
 
-## リポジトリ（2304）
+## リポジトリ（2309）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（696）
+### その他（701）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -54,9 +54,11 @@
 | [Jellyfin Server](entries/other/jellyfin-jellyfin.md) ⚑ | 59,334 | 5,810 | 毎日 | 60 | 2026-11-13 | 2026-11-14 | 2026-12-14 | GPL-2.0 |
 | [Zustand](entries/other/pmndrs-zustand.md) ⚑ | 59,193 | 2,913 | 月次 | 3 | 2026-12-07 | 2026-12-14 | 2026-12-14 | MIT |
 | [Motrix](entries/other/agalwood-motrix.md) ⚑ | 58,742 | 5,176 | 毎日 | 69 | 2026-11-23 | 2026-11-23 | 2026-12-14 | unknown |
+| [ImHex](entries/other/werwolv-imhex.md) ⚑ | 56,314 | 2,668 | 毎日 | 99 | 2026-12-14 | 2026-12-14 | 2026-12-14 | GPL-2.0 |
 | [whisper.cpp](entries/other/ggml-org-whisper.cpp.md) ⚑ | 55,259 | 6,315 | 毎日 | 100+ | 2026-11-16 | 2026-11-17 | 2026-12-14 | MIT |
 | [JADX](entries/other/skylot-jadx.md) ⚑ | 51,735 | 5,928 | 毎日 | 28 | 2026-11-08 | 2026-11-10 | 2026-12-14 | Apache-2.0 |
 | [Ruff](entries/other/astral-sh-ruff.md) ⚑ | 51,255 | 2,724 | 毎日 | 100+ | 2026-11-16 | 2026-11-17 | 2026-12-14 | MIT |
+| [x64dbg](entries/other/x64dbg-x64dbg.md) ⚑ | 50,590 | 3,002 | 毎日 | 59 | 2026-12-06 | 2026-12-14 | 2026-12-14 | unknown |
 | [Slidev](entries/other/slidevjs-slidev.md) ⚑ | 49,597 | 2,283 | 毎日 | 26 | 2026-11-05 | 2026-11-22 | 2026-12-14 | MIT |
 | [PixiJS](entries/other/pixijs-pixijs.md) ⚑ | 48,675 | 5,143 | 毎日 | 37 | 2026-11-11 | 2026-11-12 | 2026-12-14 | MIT |
 | [Paperless-ngx](entries/other/paperless-ngx-paperless-ngx.md) ⚑ | 47,969 | 3,372 | 毎日 | 100+ | 2026-11-10 | 2026-11-10 | 2026-12-14 | GPL-3.0 |
@@ -197,6 +199,7 @@
 | [SVG.js](entries/other/svgdotjs-svg.js.md) ⚑ | 11,956 | 1,102 | 停滞 | 0 | 2026-08-04 | 2026-11-23 | 2026-12-14 | unknown |
 | [CodeBurn](entries/other/getagentseal-codeburn.md) ⚑ | 11,883 | 912 | 毎日 | 100+ | 2026-11-20 | 2026-11-22 | 2026-12-14 | MIT |
 | [Betaflight](entries/other/betaflight-betaflight.md) ⚑ | 11,799 | 4,172 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-14 | GPL-3.0 |
+| [dnSpyEx](entries/other/dnspyex-dnspy.md) ⚑ | 11,656 | 816 | 毎日 | 26 | 2026-12-12 | 2026-12-14 | 2026-12-14 | GPL-3.0 |
 | [Material Web](entries/other/material-components-material-web.md) ⚑ | 11,474 | 1,174 | 毎日 | 29 | 2026-11-24 | 2026-11-25 | 2026-12-14 | Apache-2.0 |
 | [HGhub](entries/other/minireel-hghub.md) ⚑ | 11,410 | 9,022 | 毎日 | 33 | 2026-11-20 | 2026-11-22 | 2026-12-14 | unknown |
 | [ReClip](entries/other/averygan-reclip.md) ⚑ | 11,272 | 1,662 | 停滞 | 0 | 2026-07-09 | 2026-11-27 | 2026-12-14 | MIT |
@@ -226,6 +229,7 @@
 | [Xberg](entries/other/xberg-io-xberg.md) ⚑ | 9,672 | 630 | 毎日 | 100+ | 2026-12-08 | 2026-12-08 | 2026-12-14 | MIT |
 | [OBLITERATUS](entries/other/elder-plinius-obliteratus.md) | 9,541 | 1,736 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-14 | AGPL-3.0 |
 | [Hex](entries/other/anomalyco-hex.md) ⚑ | 9,518 | 672 | 毎日 | 100+ | 2026-12-03 | 2026-12-03 | 2026-12-14 | MIT |
+| [angr](entries/other/angr-angr.md) ⚑ | 9,505 | 1,289 | 毎日 | 100+ | 2026-12-14 | 2026-12-14 | 2026-12-14 | BSD-2-Clause |
 | [GB Studio](entries/other/chrismaltby-gb-studio.md) | 9,479 | 588 | 週次 | 9 | 2026-12-03 | 2026-12-05 | 2026-12-14 | MIT |
 | [Obsidian Dataview](entries/other/blacksmithgu-obsidian-dataview.md) ⚑ | 9,446 | 582 | 停滞 | 0 | 2025-11-17 | 2026-11-20 | 2026-12-14 | MIT |
 | [《这本书能让你连接互联网》](entries/other/hoochanlon-fq-book.md) ⚑ | 9,340 | 1,838 | 毎日 | 31 | 2026-11-29 | 2026-11-30 | 2026-12-14 | unknown |
@@ -328,6 +332,7 @@
 | [MedSAM](entries/other/bowang-lab-medsam.md) ⚑ | 4,461 | 608 | 停滞 | 0 | 2025-05-07 | 2026-11-30 | 2026-12-14 | Apache-2.0 |
 | [EmulatorJS](entries/other/emulatorjs-emulatorjs.md) ⚑ | 4,351 | 1,037 | 週次 | 5 | 2026-10-21 | 2026-11-17 | 2026-12-14 | GPL-3.0 |
 | [NX2navi](entries/other/tangerineturtle1-nx2navi.md) ⚑ | 4,351 | 352 | 毎日 | 100+ | 2026-11-16 | 2026-11-23 | 2026-12-14 | MIT |
+| [Rizin](entries/other/rizinorg-rizin.md) ⚑ | 4,309 | 780 | 毎日 | 100+ | 2026-12-14 | 2026-12-14 | 2026-12-14 | LGPL-3.0 |
 | [Yogurt](entries/other/frigadehq-yogurt.md) ⚑ | 4,279 | 410 | 毎日 | 100+ | 2026-12-06 | 2026-12-07 | 2026-12-14 | MIT |
 | [Agentic Design Patterns — 学習用PDF・Notebook](entries/other/evoiz-agentic-design-patterns.md) ⚑ | 4,253 | 655 | 停滞 | 0 | 2026-07-24 | 2026-12-13 | 2026-12-14 | unknown |
 | [resvg](entries/other/linebender-resvg.md) ⚑ | 4,231 | 400 | 毎日 | 41 | 2026-11-27 | 2026-11-29 | 2026-12-14 | Apache-2.0 |
@@ -5307,9 +5312,11 @@
 - [Jellyfin Server](entries/other/jellyfin-jellyfin.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Zustand](entries/other/pmndrs-zustand.md) — unverified / 一次資料で未確認: 実行条件。
 - [Motrix](entries/other/agalwood-motrix.md) — unverified / READMEには更新前に既存プロフィールとダウンロードのバックアップが必要と記載されています。v2エンジンはSQLiteをschema 6へ更新し、旧エンジンではschema 6を開けないため、ダウングレードの可能性がある場合は更新前バックアップを保持してください。 GitHub APIでライセンスを確認できていません。
+- [ImHex](entries/other/werwolv-imhex.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [whisper.cpp](entries/other/ggml-org-whisper.cpp.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [JADX](entries/other/skylot-jadx.md) — unverified / 最新版のタグと公開日時は未確認。READMEの機能記載を確認した範囲で、逆コンパイルの精度、実行環境ごとの動作、AIによる要約の品質は実測していない。READMEは逆コンパイル時にエラーが生じうると明記している。
 - [Ruff](entries/other/astral-sh-ruff.md) — unverified / READMEには依存関係の明示がありません。
+- [x64dbg](entries/other/x64dbg-x64dbg.md) — unverified / ライセンスはGitHub APIの取得値でunknown。READMEから利用条件の詳細は確認できない。 GitHub APIでライセンスを確認できていません。
 - [Slidev](entries/other/slidevjs-slidev.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [PixiJS](entries/other/pixijs-pixijs.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Paperless-ngx](entries/other/paperless-ngx-paperless-ngx.md) — unverified / OCR精度、検索性能、外部AIからの接続は実機で未検証。最新リリースのタグと公開日時は /releases/latest で未確認。コミット数は両期間とも取得上限のため100件以上。
@@ -5439,6 +5446,7 @@
 - [SVG.js](entries/other/svgdotjs-svg.js.md) — unverified / READMEはMIT Licenseと記載していますが、提供されたGitHub APIのlicense値はunknownです。ライセンス情報に食い違いがあります。 GitHub APIでライセンスを確認できていません。
 - [CodeBurn](entries/other/getagentseal-codeburn.md) — unverified / 一次資料で未確認: 実行条件。
 - [Betaflight](entries/other/betaflight-betaflight.md) — unverified / 一次資料で未確認: 依存関係。
+- [dnSpyEx](entries/other/dnspyex-dnspy.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [Material Web](entries/other/material-components-material-web.md) — unverified / README は maintenance mode で、新しいメンテナーが決まるまで保守中と説明している。
 - [HGhub](entries/other/minireel-hghub.md) — unverified / 插件版处于早期开发阶段，README称当前重点完善 Windows 与 Android，其他平台仍在适配和验证。内容、账号、评论及互动能力取决于安装的插件；第三方内容可用性由相应来源决定。仓库许可证字段为 unknown；README称采用 PolyForm Noncommercial 1.0.0，并禁止商业用途。 GitHub APIでライセンスを確認できていません。
 - [ReClip](entries/other/averygan-reclip.md) — unverified / READMEに記載された対応サイト数・サイト対応状況は配布者の説明であり、個別サイトでの動作は未確認。利用時は著作権法と各サービスの利用規約に従う必要がある。
@@ -5466,6 +5474,7 @@
 - [open-slide](entries/other/open-slide-open-slide.md) — unverified / 公開リリース一覧では @open-slide/core@2.3.2 が Latest と表示された一方、取得した /releases/latest はキャッシュから @open-slide/core@2.0.1 に転送されたため、最新タグと公開日時は未確定。CLIやエージェントは実行しておらず、制作時間の短縮、PPTXの再現性・編集互換性、エージェント側の契約・料金は未検証。
 - [Xberg](entries/other/xberg-io-xberg.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文は107文書形式・371プログラミング言語とするが、公式READMEは112文書形式・426コード言語と記載。 投稿文は対応文書形式を107、コード言語を371と記載するが、添付READMEは112形式・426言語としている。READMEの数値を掲載した。機能説明は公式READMEの記載であり、独立した実機検証ではない。添付READMEにはインストールや実行の具体的手順が含まれていない。
 - [Hex](entries/other/anomalyco-hex.md) — unverified / 日本語を含む対応言語は音声認識モデルごとに異なります。READMEではSenseVoice Smallが日本語に対応すると記載されていますが、各モデルの対応条件や実機での動作は確認していません。
+- [angr](entries/other/angr-angr.md) — unverified / 一次資料で未確認: 技術背景。
 - [Obsidian Dataview](entries/other/blacksmithgu-obsidian-dataview.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [《这本书能让你连接互联网》](entries/other/hoochanlon-fq-book.md) — unverified / GitHub APIのlicense値はunknownですが、READMEにはCC BY-NC 4.0の表示と「禁止商用」の記述があります。ライセンスの適用範囲は確認できていません。README中のDNS変更による証明書エラー解決の説明も独立検証されていません。 GitHub APIでライセンスを確認できていません。
 - [Webstudio](entries/other/webstudio-is-webstudio.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -5554,6 +5563,7 @@
 - [MedSAM](entries/other/bowang-lab-medsam.md) — unverified / 一次資料で未確認: 実行条件。
 - [EmulatorJS](entries/other/emulatorjs-emulatorjs.md) — unverified / 一次資料で未確認: 依存関係。
 - [NX2navi](entries/other/tangerineturtle1-nx2navi.md) — unverified / NX2naviは現行プロジェクトではなく、READMEはTriforceへの移行を案内している。GitHub APIのlicense値はMITだが、READMEでは追加・変更部分をall rights reservedとし、MITはベースのインポートに適用すると説明している。リポジトリ全体の利用条件はREADME記載を確認すること。
+- [Rizin](entries/other/rizinorg-rizin.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Yogurt](entries/other/frigadehq-yogurt.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は話者識別がMacのみと述べるが、READMEはZoom・Teams・Meetの話者識別をMac・Windows・Linuxで提供すると記載。READMEの記載に従い、投稿のOS制限の主張は採用しない。 投稿者はREADMEのみを確認し、実際には実行していないと述べている。投稿者による「Windows版は未署名」「話者識別はMacのみ」という記述はREADMEと異なる。READMEではWindowsを含むMac・Windows・Linuxの話者識別を記載している。通信内容の独立検証は未実施。
 - [Agentic Design Patterns — 学習用PDF・Notebook](entries/other/evoiz-agentic-design-patterns.md) — unverified / READMEでは書籍本文を著作権者の許諾なく再配布しないよう求めている。また、コード例はMIT Licenseと記載されているが、LICENSE本文は今回の資料に含まれず、各ファイルへの適用範囲は確認できない。掲載された手順の実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [resvg](entries/other/linebender-resvg.md) — unverified / SVG 2対応は作業中。SVG Tiny 1.2、アニメーション、スクリプトなど動的機能は対象外。

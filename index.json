@@ -1,5 +1,5 @@
 {
-  "count": 3120,
+  "count": 3125,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -54947,6 +54947,37 @@
       "summary": "HTTP・FTP・BitTorrent・magnetリンクなどのダウンロードを管理するデスクトップアプリです。READMEには、ファイル単位の選択、トラッカー管理、速度制限、再起動後のダウンロード復元、ブラウザー拡張からのダウンロード引き渡し、ヘッドレスサーバー、URL Resolverプラグインなどが記載されています"
     },
     {
+      "name": "ImHex",
+      "genre": "other",
+      "url": "https://github.com/WerWolv/ImHex",
+      "repo": "WerWolv/ImHex",
+      "license": "GPL-2.0",
+      "stars": 56314,
+      "language": "C++",
+      "created": "2020-11-10",
+      "updated": "2026-12-14",
+      "forks": 2668,
+      "open_issues": 405,
+      "commits_30d": 99,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 55959,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/0xluffy_eth/status/2131728291124179002"
+      ],
+      "fetched_at": "2026-12-14T10:46:58.255546+00:00",
+      "path": "entries/other/werwolv-imhex.md",
+      "summary": "作者のREADMEによると、バイト編集・パッチ管理・検索・各種数値や文字列としての表示に対応する16進ビュー、ファイル内容を解析・可視化するC++風パターン言語、データ検査、ノード式の前処理機能がある。ローカルファイル、raw disk、GDB Server、UDP、プロセスメモリ、SSH/SFTP上のファイルなどをデ"
+    },
+    {
       "name": "whisper.cpp",
       "genre": "other",
       "url": "https://github.com/ggml-org/whisper.cpp",
@@ -55038,6 +55069,37 @@
       "fetched_at": "2026-11-17T00:12:23.640229+00:00",
       "path": "entries/other/astral-sh-ruff.md",
       "summary": "Pythonコードのlintとフォーマットを行います。READMEでは、900以上の組み込みルール、自動修正、キャッシュ、Flake8・isort・Blackとの機能互換を説明しています。READMEは既存ツールより10〜100倍速いと主張していますが、これは独立した実測として確認した値ではありません。"
+    },
+    {
+      "name": "x64dbg",
+      "genre": "other",
+      "url": "https://github.com/x64dbg/x64dbg",
+      "repo": "x64dbg/x64dbg",
+      "license": "unknown",
+      "stars": 50590,
+      "language": "C++",
+      "created": "2015-04-11",
+      "updated": "2026-12-06",
+      "forks": 3002,
+      "open_issues": 581,
+      "commits_30d": 59,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 65966,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub APIの取得値でunknown。READMEから利用条件の詳細は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/0xluffy_eth/status/2131728291124179002"
+      ],
+      "fetched_at": "2026-12-14T10:46:57.203225+00:00",
+      "path": "entries/other/x64dbg-x64dbg.md",
+      "summary": "READMEは、x64dbgをソースコードのない実行ファイルのマルウェア解析やリバースエンジニアリングを目的とするWindows用バイナリデバッガーと説明している。プラグインシステムも備えると記載されている。"
     },
     {
       "name": "Slidev",
@@ -59392,6 +59454,37 @@
       "summary": "ドローン向けフライトコントローラーファームウェアです。READMEは、モータープロトコル、Blackbox飛行記録、受信機接続とフェイルセーフ、テレメトリ、OSD、PID・フィルター調整などを機能として挙げています。出典: https://github.com/betaflight/betaflight"
     },
     {
+      "name": "dnSpyEx",
+      "genre": "other",
+      "url": "https://github.com/dnSpyEx/dnSpy",
+      "repo": "dnSpyEx/dnSpy",
+      "license": "GPL-3.0",
+      "stars": 11656,
+      "language": "C#",
+      "created": "2021-05-27",
+      "updated": "2026-12-12",
+      "forks": 816,
+      "open_issues": 144,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 31,
+      "size_kb": 43546,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/0xluffy_eth/status/2131728291124179002"
+      ],
+      "fetched_at": "2026-12-14T10:48:29.060795+00:00",
+      "path": "entries/other/dnspyex-dnspy.md",
+      "summary": "公式READMEは、ソースコードがなくても.NETおよびUnityアセンブリをデバッグ・編集できると説明しています。デバッガではブレークポイント、ステップ実行、変数表示、複数プロセスのデバッグなどを提供し、アセンブリエディタではC#またはVisual Basicでの編集やIL編集を案内しています。"
+    },
+    {
       "name": "Material Web",
       "genre": "other",
       "url": "https://github.com/material-components/material-web",
@@ -60292,6 +60385,37 @@
       "fetched_at": "2026-12-03T13:16:40.340249+00:00",
       "path": "entries/other/anomalyco-hex.md",
       "summary": "音声を端末上で文字起こしし、カーソル位置へ貼り付けるデスクトップアプリです。音声認識モデルの選択、アプリやサイトごとに設定できる文字列置換・整形などの出力処理、7日間を既定とする履歴、会議録音と文字起こし、CLI、録音済み会議を扱う読み取り専用のローカルMCPサーバーを備えるとREADMEに記載されています。モデルの初"
+    },
+    {
+      "name": "angr",
+      "genre": "other",
+      "url": "https://github.com/angr/angr",
+      "repo": "angr/angr",
+      "license": "BSD-2-Clause",
+      "stars": 9505,
+      "language": "Python",
+      "created": "2015-08-06",
+      "updated": "2026-12-14",
+      "forks": 1289,
+      "open_issues": 874,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 99737,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/0xluffy_eth/status/2131728291124179002"
+      ],
+      "fetched_at": "2026-12-14T10:47:11.046427+00:00",
+      "path": "entries/other/angr-angr.md",
+      "summary": "公式READMEでは、バイナリの逆アセンブルと中間表現への変換、プログラム計装、シンボリック実行、制御フロー解析、データ依存解析、値集合解析、逆コンパイルを挙げている。これらはプロジェクトの説明であり、個別バイナリでの精度や実用性は確認していない。"
     },
     {
       "name": "GB Studio",
@@ -63452,6 +63576,37 @@
       "fetched_at": "2026-11-23T21:17:46.187473+00:00",
       "path": "entries/other/tangerineturtle1-nx2navi.md",
       "summary": "READMEによると、Ocarina of TimeをWindows向けx86-64ネイティブアプリとしてビルドし、Vulkanレンダラーで動かすプロジェクト。最大240 fpsや無制限のフレームレート、ワイド画面、高解像度、DLSS/FSR、HDR、フレーム生成、入力リマップ、ゲームパッドのジャイロなどを記載している"
+    },
+    {
+      "name": "Rizin",
+      "genre": "other",
+      "url": "https://github.com/rizinorg/rizin",
+      "repo": "rizinorg/rizin",
+      "license": "LGPL-3.0",
+      "stars": 4309,
+      "language": "C",
+      "created": "2020-09-30",
+      "updated": "2026-12-14",
+      "forks": 780,
+      "open_issues": 790,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 173343,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/0xluffy_eth/status/2131728291124179002"
+      ],
+      "fetched_at": "2026-12-14T10:47:54.594187+00:00",
+      "path": "entries/other/rizinorg-rizin.md",
+      "summary": "公式READMEによると、Rizinはバイナリ解析、コードの逆アセンブル、プログラムのデバッグ、フォレンジック、ディスクファイルを開けるスクリプト可能なコマンドライン16進エディタなどに使えるリバースエンジニアリングフレームワーク。rz-bin、rz-asm、rz-diff、rz-hash、rz-findなど用途別ツー"
     },
     {
       "name": "Yogurt",
