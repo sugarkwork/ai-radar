@@ -10,6 +10,11 @@
 
 - [X: wquguru の投稿](https://x.com/wquguru/status/2121562681069211693)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121570118195187858)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121570094077895014)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/ClaudeDevs/status/2121375309287301360>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121562594800713982)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121562583044182091)
@@ -76,6 +81,11 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: gosrum の投稿](https://x.com/gosrum/status/2131973184509632995)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: genki_st2 の投稿](https://x.com/genki_st2/status/2131573000923447791)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/satost112/Qwen4-35B-A3B-ja-clean-GGUF>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/satost112/Qwen4-28B-A3B-ja-clean-GGUF>。
 - [X: gamespark の投稿](https://x.com/gamespark/status/2121543692062515292)
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: dextune の投稿](https://x.com/dextune/status/2121566318457430447)
@@ -131,6 +141,10 @@
 - [X: N1n3VASthR33H の投稿](https://x.com/N1n3VASthR33H/status/2132067793671721435)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: LOREbeginning の投稿](https://x.com/LOREbeginning/status/2132262343585526116)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF>。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2132192083545059723)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HeLi8866 の投稿](https://x.com/HeLi8866/status/2132144611489706061)
@@ -140,6 +154,8 @@
 - [X: BasetaTube の投稿](https://x.com/BasetaTube/status/2132094691239714854)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED>。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/1721404940676211151)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2121562580162678939)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2121562382397067521)
