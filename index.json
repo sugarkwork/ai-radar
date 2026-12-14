@@ -1,5 +1,5 @@
 {
-  "count": 3091,
+  "count": 3093,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -43940,6 +43940,37 @@
       "summary": "ブラウザーでWindows XP風のデスクトップを操作し、作者のプロジェクト、経歴、履歴書、連絡先を確認できます。音楽プレーヤー、ゲーム、Live Messenger、Paint、Notepadも掲載されています。ウィンドウ移動、ショートカット配置、CRT効果の切り替えができます。"
     },
     {
+      "name": "Awesome GPT‑6.3 Astra",
+      "genre": "link-inspiration",
+      "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは2,908件の作品と46件のリソースとしていますが、X投稿の1,063件とは記載時点が異なります。READMEは作品数を2026-12-12〜13にXから読み取ったと説明しています。個々の作品の制作方法や効果は投稿者等の記述であり、このリポジトリが独立検証したものではありません。",
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "stars": 180,
+      "forks": 15,
+      "open_issues": 0,
+      "size_kb": 4660,
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "CC0-1.0",
+      "commits_30d": 12,
+      "commits_90d": 12,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/kabumaru555/status/2132088002763764108"
+      ],
+      "fetched_at": "2026-12-14T02:40:10.439827+00:00",
+      "path": "entries/link-inspiration/flowith-ai-awesome-gpt-6.3-astra.md",
+      "summary": "GPT‑6.3 Astraを使った作品と制作向けリソースを一覧し、作品カードから元投稿、MP4、コードまたはデモ（ある場合）へ移動できます。カテゴリ別の作品一覧とResourcesも用意されています。"
+    },
+    {
       "name": "Awesome AI Drama",
       "genre": "link-inspiration",
       "url": "https://github.com/DU8866-nice/awesome-ai-drama",
@@ -49980,6 +50011,37 @@
       "fetched_at": "2026-11-22T16:13:15.086834+00:00",
       "path": "entries/model-serving/om-ai-lab-vlx-seek.md",
       "summary": "画像とテキストクエリから対象領域を検索・参照し、位置特定、物体インスタンスの区別、複数対象の推論、該当対象がない場合の拒否を行うことを目指す細粒度視覚認識VLM。座標列を直接生成する代わりに、候補領域を領域トークンとして扱い、対応領域を選択する方式を説明している。README記載の性能向上や誤検出抑制は作者の説明であり"
+    },
+    {
+      "name": "MuScriptor",
+      "genre": "model-serving",
+      "url": "https://github.com/muscriptor/muscriptor",
+      "repo": "muscriptor/muscriptor",
+      "license": "MIT",
+      "stars": 2231,
+      "language": "Python",
+      "created": "2026-07-02",
+      "updated": "2026-11-29",
+      "forks": 256,
+      "open_issues": 54,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 7106,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・精度に関する説明はプロジェクト側の記述。実用上の性能や再現性は独立に確認していない。モデル重みの利用にはCC BY-NC 4.0の条件が適用される。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/darwin_univ/status/2131694354456813628"
+      ],
+      "fetched_at": "2026-12-14T02:41:25.753466+00:00",
+      "path": "entries/model-serving/muscriptor-muscriptor.md",
+      "summary": "公式READMEによると、録音からMIDIおよび楽譜を生成する複数楽器対応の音楽採譜モデル。CLIではMIDIまたはMuseScore 4以降を別途導入してMusicXMLやPDFの楽譜を出力できる。READMEは「最も正確なオープンソース採譜モデル」と述べているが、これはプロジェクト側の主張。"
     },
     {
       "name": "MFlashKV",

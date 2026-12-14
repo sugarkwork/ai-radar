@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3091 件 — リポジトリ 2285, リンク集 157, 記事 578, モデル 55, プロンプト 16 / ⚑ 要確認 2664 件
+収録 3093 件 — リポジトリ 2287, リンク集 157, 記事 578, モデル 55, プロンプト 16 / ⚑ 要確認 2666 件
 
-## リポジトリ（2285）
+## リポジトリ（2287）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1696,7 +1696,7 @@
 | [Lida-V/LidaAngelToon](entries/3d-motion/lida-v-lidaangeltoon.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-14 | NOASSERTION |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-14 | Apache-2.0 |
 
-### モデル推論・配信（125）
+### モデル推論・配信（126）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1738,6 +1738,7 @@
 | [Atomic Chat](entries/model-serving/atomicbot-ai-atomic-chat.md) ⚑ | 2,502 | 303 | 毎日 | 100+ | 2026-12-08 | 2026-12-09 | 2026-12-14 | unknown |
 | [TensorFold](entries/model-serving/ashhart-tensorfold.md) ⚑ | 2,386 | 554 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-14 | Apache-2.0 |
 | [VLX-Seek](entries/model-serving/om-ai-lab-vlx-seek.md) ⚑ | 2,332 | 346 | 月次 | 3 | 2026-11-14 | 2026-11-22 | 2026-12-14 | unknown |
+| [MuScriptor](entries/model-serving/muscriptor-muscriptor.md) ⚑ | 2,231 | 256 | 週次 | 5 | 2026-11-29 | 2026-12-14 | 2026-12-14 | MIT |
 | [MFlashKV](entries/model-serving/minimax-ai-mflashkv.md) ⚑ | 2,173 | 178 | 週次 | 5 | 2026-12-06 | 2026-12-08 | 2026-12-14 | MIT |
 | [USB-Uncensored-LLM](entries/model-serving/techjarves-usb-uncensored-llm.md) ⚑ | 2,135 | 534 | 月次 | 1 | 2026-11-14 | 2026-11-30 | 2026-12-14 | unknown |
 | [Llama](entries/model-serving/ggml-org-llama-macos.md) ⚑ | 1,885 | 160 | 毎日 | 33 | 2026-11-27 | 2026-11-28 | 2026-12-14 | MIT |
@@ -2325,7 +2326,7 @@
 | [ComfyUI Quantization Bench community kit](entries/eval/lsdjesus-comfyui-quant-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-10 | 2026-12-06 | 2026-12-14 | unknown |
 | [llm-psicotest](entries/eval/msalsas-llm-psicotest.md) ⚑ | 0 | 0 | 毎日 | 31 | 2026-11-10 | 2026-11-26 | 2026-12-14 | MIT |
 
-### リンク（作例・インスピレーション）（18）
+### リンク（作例・インスピレーション）（19）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2346,6 +2347,7 @@
 | [Awesome Grok Bot](entries/link-inspiration/ronglecat-awesome-grok-bot.md) ⚑ | 534 | 91 | 月次 | 0 | 2026-10-10 | 2026-12-13 | 2026-12-14 | unknown |
 | [InstaLanding.ai](entries/link-inspiration/rayvelez27-instalanding.ai.md) ⚑ | 232 | 24 | 毎日 | 27 | 2026-11-23 | 2026-11-24 | 2026-12-14 | MIT |
 | [MitchIvin XP](entries/link-inspiration/mitchivin-mitchivin-xp.md) ⚑ | 183 | 10 | 月次 | 0 | 2026-10-24 | 2026-12-07 | 2026-12-14 | unknown |
+| [Awesome GPT‑6.3 Astra](entries/link-inspiration/flowith-ai-awesome-gpt-6.3-astra.md) ⚑ | 180 | 15 | 週次 | 12 | 2026-12-13 | 2026-12-14 | 2026-12-14 | CC0-1.0 |
 | [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) ⚑ | 27 | 7 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-14 | CC0-1.0 |
 
 ### リンク（サービス・ツール）（9）
@@ -4961,6 +4963,7 @@
 - [Awesome Grok Bot](entries/link-inspiration/ronglecat-awesome-grok-bot.md) — unverified / READMEはこの一覧をxAIやCursorと無関係の非公式コミュニティ一覧と説明している。掲載項目の現状や内容は個別に確認されていない。 GitHub APIでライセンスを確認できていません。
 - [InstaLanding.ai](entries/link-inspiration/rayvelez27-instalanding.ai.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [MitchIvin XP](entries/link-inspiration/mitchivin-mitchivin-xp.md) — unverified / ライセンスはGitHub APIの取得値でunknownです。READMEにもライセンス情報は見当たりません。 GitHub APIでライセンスを確認できていません。
+- [Awesome GPT‑6.3 Astra](entries/link-inspiration/flowith-ai-awesome-gpt-6.3-astra.md) — unverified / READMEでは2,908件の作品と46件のリソースとしていますが、X投稿の1,063件とは記載時点が異なります。READMEは作品数を2026-12-12〜13にXから読み取ったと説明しています。個々の作品の制作方法や効果は投稿者等の記述であり、このリポジトリが独立検証したものではありません。
 - [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) — unverified / 目录中的项目能力、维护状态及“真正能用”等评价是 README 的整理说明，未在本次审查中逐项核验；README 引用的行业数据也未独立确认。
 - [Any Video Into A Magazine](links/link-inspiration/x.ai-any-video-into-a-magazine.md) — unverified / 料金と日本語対応は公式ページで確認できず不明。投稿者は3時間のポッドキャストが10分で読めると述べているが、独立検証された効果ではない。
 - [Claude Code に Blender のシーンをコードで書かせて voxel キャラを踊らせる手順（投稿）](links/link-inspiration/x.com-claude-code-blender-voxel.md) — unverified / 投稿内の `blender -b -P https://t.co/ueDlwhvcq2` のリンク先 scene.py は DNS 解決不可（HTTP 000、Wayback スナップショットも 0 件）で、投稿が想定したスクリプト／記事の実体を確認できない。X の引用元は Article 2109318233866006528 でログイン必須のため本文未取得。「Opus 5.5 が無料で1000倍良い」は投稿者の主張で、比較測定は無い。動画は 3D ビューポートそのものではなく UI オーバーレイ付きの演出済みデモ（ログ表示は擬似 UI）であり、719 voxels / 12 joints / 16 秒 / 120bpm は投稿者と動画の自己申告値。実際の再現には Blender 5.2 系と Claude Code、上記2スキルが必要。
@@ -5132,6 +5135,7 @@
 - [Atomic Chat](entries/model-serving/atomicbot-ai-atomic-chat.md) — unverified / 投稿者の速度・精度・他GPUとの比較は独立検証されていない。READMEでQwen 4 35B-A3Bの対応や投稿の具体的なベンチマーク条件は確認できない。 GitHub APIでライセンスを確認できていません。
 - [TensorFold](entries/model-serving/ashhart-tensorfold.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [VLX-Seek](entries/model-serving/om-ai-lab-vlx-seek.md) — unverified / README says the checkpoint is hosted on Hugging Face and first-run inference downloads weights, but checkpoint access conditions and license are not established in the supplied README. Repository license is reported as unknown by the supplied GitHub metadata. GitHub APIでライセンスを確認できていません。
+- [MuScriptor](entries/model-serving/muscriptor-muscriptor.md) — unverified / README記載の機能・精度に関する説明はプロジェクト側の記述。実用上の性能や再現性は独立に確認していない。モデル重みの利用にはCC BY-NC 4.0の条件が適用される。
 - [MFlashKV](entries/model-serving/minimax-ai-mflashkv.md) — unverified / 一次資料で未確認: 実行条件。
 - [USB-Uncensored-LLM](entries/model-serving/techjarves-usb-uncensored-llm.md) — unverified / READMEによると本リポジトリは非推奨で、開発・機能追加・修正はUncensored-Local-Studioへ移行済み。ライセンスはGitHub APIでunknown。モデルの性能・安全性に関するREADME上の評価は独立検証していない。 GitHub APIでライセンスを確認できていません。
 - [Llama](entries/model-serving/ggml-org-llama-macos.md) — unverified / READMEでは「データがMacから出ない」と説明されているが、この主張は独立に検証していない。ネットワークアクセスを「This network」にすると認証なしで同一ネットワークから到達できるとREADMEに記載されているため、信頼できるネットワークでのみ使うこと。自然言語の対応範囲はREADMEに記載がなく不明。
