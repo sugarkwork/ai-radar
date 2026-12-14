@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3144 件 — リポジトリ 2325, リンク集 157, 記事 591, モデル 55, プロンプト 16 / ⚑ 要確認 2713 件
+収録 3145 件 — リポジトリ 2326, リンク集 157, 記事 591, モデル 55, プロンプト 16 / ⚑ 要確認 2714 件
 
-## リポジトリ（2325）
+## リポジトリ（2326）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（701）
+### その他（702）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -28,6 +28,7 @@
 | [RuView](entries/other/ruvnet-ruview.md) ⚑ | 105,144 | 13,641 | 毎日 | 71 | 2026-11-25 | 2026-11-25 | 2026-12-14 | MIT |
 | [Ghidra](entries/other/nationalsecurityagency-ghidra.md) ⚑ | 100,613 | 11,442 | 毎日 | 100+ | 2026-11-18 | 2026-11-19 | 2026-12-14 | Apache-2.0 |
 | [OpenCut](entries/other/opencut-app-opencut.md) ⚑ | 98,341 | 9,823 | 停滞 | 0 | 2026-09-24 | 2026-11-14 | 2026-12-14 | MIT |
+| [World Monitor](entries/other/koala73-worldmonitor.md) ⚑ | 94,665 | 15,017 | 毎日 | 100+ | 2026-12-14 | 2026-12-14 | 2026-12-14 | AGPL-3.0 |
 | [OpenCV](entries/other/opencv-opencv.md) ⚑ | 91,687 | 57,111 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-14 | Apache-2.0 |
 | [Mermaid](entries/other/mermaid-js-mermaid.md) ⚑ | 91,193 | 9,519 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-14 | MIT |
 | [Syncthing](entries/other/syncthing-syncthing.md) ⚑ | 90,615 | 5,616 | 週次 | 8 | 2026-11-20 | 2026-11-20 | 2026-12-14 | MPL-2.0 |
@@ -5324,6 +5325,7 @@
 - [RuView](entries/other/ruvnet-ruview.md) — unverified / 統合RFワールドモデルの精度は、実データでの検証まで合成データによるものとREADMEに記載されています。その他のセンシング効果もREADMEの説明であり、独立した実測結果は確認していません。
 - [Ghidra](entries/other/nationalsecurityagency-ghidra.md) — unverified / READMEは特定バージョンに既知のセキュリティ脆弱性があると告知している。利用前にSecurity Advisoriesで影響を確認する必要がある。
 - [OpenCut](entries/other/opencut-app-opencut.md) — unverified / このリポジトリの改修版が利用可能になる時期や、記載された開発手順が現在も動作するかはREADMEから確認できません。
+- [World Monitor](entries/other/koala73-worldmonitor.md) — unverified / 投稿本文と対象リポジトリの関連は確認できない。READMEに記載された機能や運用状況は独立検証していない。
 - [OpenCV](entries/other/opencv-opencv.md) — unverified / The README does not specify supported input/output languages, dependencies, or runtime requirements. The X post and shortened URL target were not verified.
 - [Mermaid](entries/other/mermaid-js-mermaid.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Syncthing](entries/other/syncthing-syncthing.md) — unverified / 一次資料で未確認: 依存関係・実行条件。

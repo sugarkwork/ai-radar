@@ -1,5 +1,5 @@
 {
-  "count": 3144,
+  "count": 3145,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -54639,6 +54639,37 @@
       "fetched_at": "2026-11-14T14:08:32.163072+00:00",
       "path": "entries/other/opencut-app-opencut.md",
       "summary": "Web・デスクトップ・モバイル向けの無料オープンソース動画編集ソフトウェアとして説明されています。READMEでは現行リポジトリを全面改修中とし、Editor API、プラグイン、MCPサーバー、ヘッドレスモードなどは「今後予定」として記載しています。出典: https://github.com/OpenCut-app"
+    },
+    {
+      "name": "World Monitor",
+      "genre": "other",
+      "url": "https://github.com/koala73/worldmonitor",
+      "repo": "koala73/worldmonitor",
+      "license": "AGPL-3.0",
+      "stars": 94665,
+      "language": "TypeScript",
+      "created": "2026-01-08",
+      "updated": "2026-12-14",
+      "forks": 15017,
+      "open_issues": 377,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 442061,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文と対象リポジトリの関連は確認できない。READMEに記載された機能や運用状況は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/Future2030728/status/2132462560872136764"
+      ],
+      "fetched_at": "2026-12-14T14:35:24.468500+00:00",
+      "path": "entries/other/koala73-worldmonitor.md",
+      "summary": "公式READMEは、ニュース集約、地政学的監視、インフラ追跡をまとめたダッシュボードとして説明している。地域別ニュースの要約、地球儀・平面地図、金融情報、各種監視パネル、複数のサイトバリアント、デスクトップアプリ、ターミナル画面、SDK、MCPサーバーなどを掲載している。機能の実用性や精度は独立検証していない。"
     },
     {
       "name": "OpenCV",
