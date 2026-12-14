@@ -50,6 +50,8 @@
 - [X: superdoccimo の投稿](https://x.com/superdoccimo/status/2120277495077368149)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121520994498277590)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121520837539065969)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/sep_is_heim/status/2119997236042207674>。
@@ -86,6 +88,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/dimforge/rapier.js>。
 - [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2121459538767589408)
   - 公開に必須の根拠がそろっていません。
+- [X: juminoz の投稿](https://x.com/juminoz/status/2132077269476901133)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: izutorishima の投稿](https://x.com/izutorishima/status/2131900060426539370)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -98,6 +104,9 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121475884179997040)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: crazyMLguy の投稿](https://x.com/crazyMLguy/status/2131896182184272298)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/fieldsmodelorg/FM-Pochi-32B-IMO26>。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121520006731071494)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121456840462725425)
@@ -155,6 +164,8 @@
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121456840664105242)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121522548525465676)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121505059276038263)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121488401471852564)
@@ -177,12 +188,17 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/Leviwoyun/status/2121469279786910080>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121469279786910080)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: JackyPengcnm の投稿](https://x.com/JackyPengcnm/status/2132372174451163232)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: HuggingPapers の投稿](https://x.com/HuggingPapers/status/2132151958857285875)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/microsoft/moge-2-vitl>。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2120282608752087131)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2120275059457814953)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: GonnabeNikhil の投稿](https://x.com/GonnabeNikhil/status/2132083480960118906)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2121498329251225657)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
