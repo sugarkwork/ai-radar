@@ -170,11 +170,15 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121456863652815013)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Google/status/2120583966272983331>。
+- [X: aburacadabra_ の投稿](https://x.com/aburacadabra_/status/2121533258097946996)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ZryMiller の投稿](https://x.com/ZryMiller/status/2131990160741138893)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Tono_Ken3 の投稿](https://x.com/Tono_Ken3/status/2131903344348414280)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2131766026056372301)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121532338710659274)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121502139143037249)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/backnotprop/plannotator>。
