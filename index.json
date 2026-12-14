@@ -1,5 +1,5 @@
 {
-  "count": 3104,
+  "count": 3105,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13189,6 +13189,37 @@
       "fetched_at": "2026-11-22T13:20:30.174218+00:00",
       "path": "entries/agent-framework/zseven-w-dsh-openpencil.md",
       "summary": "READMEでは、DeepSeek Harness（DSH）内からOpenPencilの実際の.opドキュメントをプレビュー、確認、編集するプラグインと説明されています。複数フレームのプレビュー、キャンバスのパン・ズーム・フィット、編集可能なエディター、キャンバス生成・確認・修正などのAgent用ツールを備えるとしてい"
+    },
+    {
+      "name": "SuperARIS",
+      "genre": "agent-framework",
+      "url": "https://github.com/wanshuiyin/SuperARIS",
+      "repo": "wanshuiyin/SuperARIS",
+      "license": "MIT",
+      "stars": 259,
+      "language": "Python",
+      "created": "2026-11-08",
+      "updated": "2026-12-03",
+      "forks": 17,
+      "open_issues": 0,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 91,
+      "size_kb": 18669,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121520579304206443"
+      ],
+      "fetched_at": "2026-12-14T05:56:09.250735+00:00",
+      "path": "entries/agent-framework/wanshuiyin-superaris.md",
+      "summary": "研究目標を主エージェントと相談し、持続するエージェントチームを作って作業を分担できます。主エージェントが結果を確認し、次に行う作業を記録します。利用者は各メンバーのセッションに参加して議論や下書きを進められます。READMEでは、Codexが実験実装や証拠の確認を、Geminiが議論や論文執筆を担う例を説明しています。"
     },
     {
       "name": "Agentero × DeepSeek Harness",
