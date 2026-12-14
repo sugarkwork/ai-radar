@@ -1,5 +1,5 @@
 {
-  "count": 3105,
+  "count": 3119,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17588,6 +17588,22 @@
       "path": "articles/2026-09-14-xsmryze-eddie-woo-1-589eee2ad8.md"
     },
     {
+      "name": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2309.06180",
+      "published": "2023-09-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GonnabeNikhil/status/2132083480960118906"
+      ],
+      "fetched_at": "2026-12-14T07:38:19.891643+00:00",
+      "path": "articles/2023-09-12-author-efficient-memory-management-for-large-language-model-serving-with-pagedattention.md"
+    },
+    {
       "name": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
       "genre": "article",
       "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
@@ -17693,6 +17709,24 @@
       "path": "articles/2026-12-09-author-expert-tiering-on-unified-memory-running-a-188-gb-mixture-of-experts-model-on-a.md"
     },
     {
+      "name": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.17241",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "IMO 2026で21/42点、IMO 2025で28/42点という結果と専門家による採点は論文著者らの報告。独立した再現・実機検証は確認していないため、結果の再現性や実用性能は未確認。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2131896182184272298"
+      ],
+      "fetched_at": "2026-12-14T07:43:18.843889+00:00",
+      "path": "articles/2026-12-10-author-fm-pochi-32b-beyond-open-weights-with-a-fully-open-imo-medalist-llm-to-study-eme.md"
+    },
+    {
       "name": "Fable 5.2 从建模到 FPS 游戏完整教程",
       "genre": "article",
       "url": "https://x.com/i/article/2120373697840316416",
@@ -17709,6 +17743,24 @@
       ],
       "fetched_at": "2026-12-02T17:46:48.867851+00:00",
       "path": "articles/2026-11-11-author-fable-5.2-fps.md"
+    },
+    {
+      "name": "Fast Inference from Transformers via Speculative Decoding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2211.17192",
+      "published": "2022-11-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文記載の実験結果は著者らの報告であり、ここでは独立に再現・実測していない。実験条件はT5-XXL（11B）とT5-small（77M）など、バッチサイズ1・単一TPU-v4での評価であり、他のモデルや環境で同じ速度向上が得られるかは未確認。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/GonnabeNikhil/status/2132083480960118906"
+      ],
+      "fetched_at": "2026-12-14T07:39:24.150342+00:00",
+      "path": "articles/2022-11-30-author-fast-inference-from-transformers-via-speculative-decoding.md"
     },
     {
       "name": "Fine-tuning Inkling 2 Mini Guide",
@@ -17745,6 +17797,42 @@
       ],
       "fetched_at": "2026-11-20T05:09:40.918666+00:00",
       "path": "articles/2026-11-02-author-fireflash-an-open-recipe-for-long-horizon-agentic-rl-achieving-the-performance-c.md"
+    },
+    {
+      "name": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2307.08691",
+      "published": "2023-07-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の実測値はA100上の評価およびGPT形式モデルの学習に関する報告。個別のLLM推論サーバーで同等の効果が得られるかは、この資料からは確認できない。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/GonnabeNikhil/status/2132083480960118906"
+      ],
+      "fetched_at": "2026-12-14T07:38:52.207719+00:00",
+      "path": "articles/2023-07-17-author-flashattention-2-faster-attention-with-better-parallelism-and-work-partitioning.md"
+    },
+    {
+      "name": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2205.14135",
+      "published": "2022-05-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・品質の数値は論文著者らが記載した評価結果であり、今回独立に再測定していない。実用環境での効果は条件により異なる。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/GonnabeNikhil/status/2132083480960118906"
+      ],
+      "fetched_at": "2026-12-14T07:38:21.844887+00:00",
+      "path": "articles/2022-05-27-author-flashattention-fast-and-memory-efficient-exact-attention-with-io-awareness.md"
     },
     {
       "name": "FlashRelight: Portrait Video Relighting with Dynamic Lighting",
@@ -19701,6 +19789,24 @@
       "path": "articles/2026-11-30-author-mistral-multimodal-embed-clipstral.md"
     },
     {
+      "name": "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2407.00079",
+      "published": "2024-06-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。論文の性能評価は、実際のユーザー内容を含まない実トラフィックのリプレイとLLaMA2-70B相当のダミーモデルを使ったものと著者が説明している。数値は著者らの報告であり、実環境での効果や再現性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/GonnabeNikhil/status/2132083480960118906"
+      ],
+      "fetched_at": "2026-12-14T07:40:54.960900+00:00",
+      "path": "articles/2024-06-24-author-mooncake-a-kvcache-centric-disaggregated-architecture-for-llm-serving.md"
+    },
+    {
       "name": "Moonshot Rents Nvidia’s Top AI Chips in China, Documents Show",
       "genre": "article",
       "url": "https://www.bloomberg.com/news/articles/2026-11-10/moonshot-rents-nvidia-s-top-ai-chips-in-china-documents-show",
@@ -21055,6 +21161,24 @@
       ],
       "fetched_at": "2026-12-04T11:27:28.301391+00:00",
       "path": "articles/2026-11-05-author-tcsexam-evaluating-frontier-llms-on-the-full-range-of-tcs-research.md"
+    },
+    {
+      "name": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2403.02310",
+      "published": "2024-03-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の段階的な学習手順は投稿者の提案であり、この論文自体がその全手順を提示・検証したものではない。性能向上の数値は論文著者の評価結果で、独立した再測定ではない。手順の実用性・再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/GonnabeNikhil/status/2132083480960118906"
+      ],
+      "fetched_at": "2026-12-14T07:37:24.554626+00:00",
+      "path": "articles/2024-03-04-author-taming-throughput-latency-tradeoff-in-llm-inference-with-sarathi-serve.md"
     },
     {
       "name": "Teaching AI to build scientific models",
@@ -36613,6 +36737,37 @@
       "summary": "SUMO内で交差点の次の信号フェーズを選ぶモデルを、交通シナリオと実験設定を指定して比較できる。"
     },
     {
+      "name": "FM-Pochi-32B IMO26 proof harness",
+      "genre": "eval",
+      "url": "https://github.com/fieldsmodelorg/pochi-imo26",
+      "repo": "fieldsmodelorg/pochi-imo26",
+      "license": "unknown",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-07-13",
+      "updated": "2026-11-10",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 16742,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは評価ハーネスの使い方を説明していますが、投稿にあるIMO 2025/2026の得点、人手採点、重み公開時期、学習データや中間チェックポイント等の公開状況を裏付ける資料ではありません。ライセンスは確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2131896182184272298"
+      ],
+      "fetched_at": "2026-12-14T07:43:56.657334+00:00",
+      "path": "entries/eval/fieldsmodelorg-pochi-imo26.md",
+      "summary": "公式READMEによると、generate-verify-refine方式の証明探索ハーネスをDockerイメージとして提供し、IMO-2026問題を実行して submission.csv を出力します。実行時に外部採点器は呼び出しません。"
+    },
+    {
       "type": "link",
       "name": "Add-and-Preserve benchmark dataset",
       "genre": "eval",
@@ -51315,6 +51470,37 @@
       "summary": "Qwen系モデルとTurboQuant GGUF重みをNVIDIA GPU（CUDA）およびApple Silicon（Metal）で推論し、OpenAI互換HTTPサーバーとして提供する。READMEは、対応モデルの一覧、ローカル実行、複数GPU・複数マシン利用、リクエスト状況を表示するモニターを案内している。"
     },
     {
+      "name": "PageServe",
+      "genre": "model-serving",
+      "url": "https://github.com/TryingtobeingNikhil/vLLM_Inference_Engine",
+      "repo": "TryingtobeingNikhil/vLLM_Inference_Engine",
+      "license": "unknown",
+      "stars": 133,
+      "language": "Python",
+      "created": "2026-06-22",
+      "updated": "2026-10-04",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 16,
+      "size_kb": 1742,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある計測項目（TTFT、ITL/TPOT、スループット）や学習上の効果は投稿者の提案・説明です。独立した実用性や再現性は未確認です。README記載の対応環境・機能も、この確認では実機検証していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/GonnabeNikhil/status/2132083480960118906"
+      ],
+      "fetched_at": "2026-12-14T07:37:36.131146+00:00",
+      "path": "entries/model-serving/tryingtobeingnikhil-vllm_inference_engine.md",
+      "summary": "READMEはPageServeをPyTorch製LLM推論エンジンとして説明し、連続バッチ処理、ページ化KVキャッシュ、チャンク化prefill、prefix caching、preemption、speculative decoding、ストリーミングAPIを機能として挙げています。READMEによるとAPIはネイ"
+    },
+    {
       "name": "DMTP: A Better First Token for Block Drafting via MTP",
       "genre": "model-serving",
       "url": "https://github.com/Sylvan820/sglang-dmtp",
@@ -52997,6 +53183,22 @@
       "summary": "単一のNVIDIA GeForce RTX 5090またはTesla V100上で、明示的に登録されたQwenチェックポイントを推論するC++/CUDAエンジン。テキスト・画像・動画を含むプロンプトに対応し、ローカルCLIまたはOpenAI/Anthropic互換HTTP APIから利用できる。ランタイムは単一GPU・"
     },
     {
+      "name": "DistServe: LLM推論のprefillとdecodeを分離するサービング方式",
+      "genre": "model-serving",
+      "url": "https://arxiv.org/abs/2401.09670",
+      "published": "2024-01-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GonnabeNikhil/status/2132083480960118906"
+      ],
+      "fetched_at": "2026-12-14T07:39:44.188520+00:00",
+      "path": "articles/2024-01-18-author-distserve-llm-prefill-decode.md"
+    },
+    {
       "name": "Hugging Face Spaces ZeroGPU 公式ドキュメント",
       "genre": "model-serving",
       "url": "https://huggingface.co/docs/hub/en/spaces-zerogpu",
@@ -53053,6 +53255,24 @@
       "signup_required": false,
       "path": "models/model-serving/ista-daslab-qwen3.8-flash-next-gsq-rco-gguf.md",
       "summary": "Qwen3.8-Flash-NextにGSQ-RCOを適用したGGUF量子化配布。体験記事の旧構成IQ3_Sは2分割で約77.9GiB。"
+    },
+    {
+      "name": "LLM推論システムを段階的に自作して学ぶ手順",
+      "genre": "model-serving",
+      "url": "https://x.com/GonnabeNikhil/status/2132083480960118906",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の提案に沿った実装の実用性・再現性は未確認。リンク先のPageServeリポジトリは別資料としてREADMEを確認したが、投稿の学習手順自体の検証には用いていない。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/GonnabeNikhil/status/2132083480960118906"
+      ],
+      "fetched_at": "2026-12-14T07:41:18.359651+00:00",
+      "path": "articles/2026-12-13-author-llm.md"
     },
     {
       "name": "LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers",
@@ -55717,6 +55937,37 @@
       "fetched_at": "2026-11-14T00:17:03.905386+00:00",
       "path": "entries/other/qarmin-czkawka.md",
       "summary": "不要ファイルの削除を支援するマルチプラットフォームのアプリ群。重複ファイル、空フォルダー・空ファイル、一時ファイル、大きなファイル、類似画像・動画、類似音楽、無効なシンボリックリンク、破損ファイル、不正な拡張子や名前を検出する機能がREADMEに記載されている。Exif除去や動画最適化にも対応。CLI、再利用可能なCo"
+    },
+    {
+      "name": "Meetily",
+      "genre": "other",
+      "url": "https://github.com/Zackriya-Solutions/meetily",
+      "repo": "Zackriya-Solutions/meetily",
+      "license": "MIT",
+      "stars": 33488,
+      "language": "Rust",
+      "created": "2024-12-26",
+      "updated": "2026-12-08",
+      "forks": 3742,
+      "open_issues": 446,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 79,
+      "size_kb": 47284,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/JackyPengcnm/status/2132372174451163232"
+      ],
+      "fetched_at": "2026-12-14T07:47:09.027514+00:00",
+      "path": "entries/other/zackriya-solutions-meetily.md",
+      "summary": "会議をリアルタイムで文字起こしし、AIで要約を作成する会議アシスタント。READMEによると、文字起こしにはWhisperまたはParakeetを使え、要約には既定でローカルモデルを使う。Claude、Groq、OpenRouter、OpenAI互換エンドポイントも選択できる。クラウドAIを選んだ場合、READMEでは"
     },
     {
       "repo": "iOfficeAI/OfficeCLI",
@@ -59697,6 +59948,37 @@
       "fetched_at": "2026-11-26T02:12:49.582327+00:00",
       "path": "entries/other/kepano-defuddle.md",
       "summary": "WebページのURLまたはHTMLから主要コンテンツを抽出し、HTMLまたはMarkdownとして返す。コメント、サイドバー、ヘッダー、フッターなどを除去し、タイトル、著者、説明、公開日、画像、言語、schema.orgデータなどのメタデータも取得する。"
+    },
+    {
+      "name": "anarlog",
+      "genre": "other",
+      "url": "https://github.com/fastrepl/anarlog",
+      "repo": "fastrepl/anarlog",
+      "license": "MIT",
+      "stars": 10138,
+      "language": "Rust",
+      "created": "2024-12-09",
+      "updated": "2026-12-14",
+      "forks": 865,
+      "open_issues": 34,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 944481,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "WindowsおよびLinux版はREADMEでベータと記載。実用性や再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/JackyPengcnm/status/2132372174451163232"
+      ],
+      "fetched_at": "2026-12-14T07:47:32.257766+00:00",
+      "path": "entries/other/fastrepl-anarlog.md",
+      "summary": "READMEでは、会議ボットを参加させずに端末音声を取り込み、文字起こしを行い、ノートと文字起こしをローカルSQLiteに保存すると説明されています。録音はローカルファイルで、Markdownへのエクスポートにも対応すると記載されています。文字起こしは対応端末上の内蔵モデル、ローカルサーバー、選択したプロバイダー、また"
     },
     {
       "name": "YARA",
@@ -73278,6 +73560,37 @@
       "fetched_at": "2026-11-23T12:18:54.113112+00:00",
       "path": "entries/other/edgesentry-ontographia.md",
       "summary": "オントロジー定義とIntent JSONからCypher 25とパラメータを生成します。READMEによると、LLMまたは人がIntentを作成し、Rustコアがオントロジーに対して検証した後、クエリを出力します。Cypherをモデルに直接書かせる設計ではありません。"
+    },
+    {
+      "name": "Unreal Engine 5.9 — Low-Spec Mobile & Unreal-as-a-Library Fork",
+      "genre": "other",
+      "url": "https://github.com/call-me-sensei-app/unreal-engine",
+      "repo": "call-me-sensei-app/unreal-engine",
+      "license": "unknown",
+      "stars": 39,
+      "language": "C++",
+      "created": "2026-12-13",
+      "updated": "2026-12-14",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 601833,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機ベンチマークや動作確認の数値はREADMEおよび投稿者の報告で、独立検証は未確認です。ライセンス欄は取得済みリポジトリ情報でunknownです。READMEはUnreal Engineソースコードと変更部分がUnreal Engine EULAに従い、利用形態によりロイヤリティまたはシート料金が発生し得ると記載しています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/juminoz/status/2132077269476901133"
+      ],
+      "fetched_at": "2026-12-14T07:42:31.283527+00:00",
+      "path": "entries/other/call-me-sensei-app-unreal-engine.md",
+      "summary": "READMEによると、UE 5.9を既存のAndroid、iOS、React Native、Expoアプリに組み込み、Android向けAARまたはiOS向けXCFrameworkとしてビルドするUEAL機能を追加しています。また、低スペックAndroid向けのTrimProfile、描画設定、メモリ警告処理、端末プロ"
     },
     {
       "name": "BitMap16 DX",
