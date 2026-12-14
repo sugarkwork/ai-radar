@@ -1,5 +1,5 @@
 {
-  "count": 3142,
+  "count": 3144,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17370,6 +17370,24 @@
       ],
       "fetched_at": "2026-12-07T03:50:57.272972+00:00",
       "path": "articles/2025-07-07-author-critique-of-world-model.md"
+    },
+    {
+      "name": "Cursor Computer Useでローカルのデスクトップアプリを操作する手順と利用例",
+      "genre": "article",
+      "url": "https://alphasignal.ai/news/cursor-s-computer-use-lets-its-coding-agent-click-through-desktop-apps",
+      "published": "2026-10-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事が説明するローカルIDEでのComputer Useの提供状況、動作、再現性、料金変更の有無は独立に確認していない。Cursor公式ブログで確認できたのはクラウドエージェントが隔離VM上でソフトウェアを操作する説明であり、記事が述べるローカルIDE機能の裏付けとは区別する。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/tetumemo/status/2121536157540593858"
+      ],
+      "fetched_at": "2026-12-14T13:42:16.253421+00:00",
+      "path": "articles/2026-10-23-author-cursor-computer-use.md"
     },
     {
       "name": "Cursor Projects is now multiplayer",
@@ -43509,6 +43527,37 @@
       "fetched_at": "2026-12-07T11:34:13.413223+00:00",
       "path": "entries/link-asset/novusgfx-retro-design-system.md",
       "summary": "公式READMEによると、Windows 95、CRT、Mac OS X Aqua、GeoCitiesなどを含む53種のレトロUIテーマを収録。各テーマはHTML/CSSで、デザイントークン、コンポーネント、パターンを含むと説明されている。READMEは、配色・境界線・影・タイポグラフィの再利用や、AIコーディングエー"
+    },
+    {
+      "name": "Pixel Atlas",
+      "genre": "link-asset",
+      "url": "https://github.com/polang233/pixel-atlas",
+      "repo": "polang233/pixel-atlas",
+      "license": "MPL-2.0",
+      "stars": 61,
+      "language": "TypeScript",
+      "created": "2026-11-10",
+      "updated": "2026-11-17",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 28,
+      "size_kb": 10665,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開READMEには作業中と記載。実行時にはリポジトリに含まれない約340 MBのアトラスを生成する必要がある。スプライトの利用時は、READMEが説明するKrea 2のライセンス・利用規約と既存キャラクター等への類似に留意。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/dextune/status/2121536114129531258"
+      ],
+      "fetched_at": "2026-12-14T13:41:07.389650+00:00",
+      "path": "entries/link-asset/polang233-pixel-atlas.md",
+      "summary": "公式READMEによると、1,409,404点の16×16ピクセルアートを色別の8地域に配置したズーム可能な地図を閲覧でき、英語・中国語の題材名や色名・HEX値で検索できる。ワークショップでは色数削減、ライティング、輪郭、パレット変更、Scale2x拡大、RotSprite回転、ヒットエフェクトを適用し、PNGで保存で"
     },
     {
       "name": "Pepicons",
