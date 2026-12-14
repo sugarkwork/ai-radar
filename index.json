@@ -1,5 +1,5 @@
 {
-  "count": 3097,
+  "count": 3104,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -969,6 +969,37 @@
       "summary": "公式READMEによると、SAM 3D Objectsは単一画像から3D形状・テクスチャ・レイアウトを再構成するモデルです。画像内のマスク対象物を、ポーズ・形状・テクスチャ・レイアウトを含む3Dモデルに変換できます。READMEは、遮蔽や小さな物体を含む自然画像への対応を説明しています。"
     },
     {
+      "name": "Colyseus",
+      "genre": "3d-motion",
+      "url": "https://github.com/colyseus/colyseus",
+      "repo": "colyseus/colyseus",
+      "license": "MIT",
+      "stars": 7655,
+      "language": "TypeScript",
+      "created": "2015-11-22",
+      "updated": "2026-12-12",
+      "forks": 695,
+      "open_issues": 21,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 14672,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/m4lkxx/status/2132148668354441530"
+      ],
+      "fetched_at": "2026-12-14T05:47:44.636614+00:00",
+      "path": "entries/3d-motion/colyseus-colyseus.md",
+      "summary": "Node.js向けの権威型マルチプレイヤーフレームワーク。サーバー定義の状態同期、マッチメイキング、リアルタイム／ターン制ゲーム向けのデータ構造を提供するとREADMEに記載されています。"
+    },
+    {
       "name": "TripoSR",
       "genre": "3d-motion",
       "url": "https://github.com/VAST-AI-Research/TripoSR",
@@ -1691,6 +1722,37 @@
       "fetched_at": "2026-12-12T07:43:14.853446+00:00",
       "path": "entries/3d-motion/threlte-threlte.md",
       "summary": "SvelteでWeb向け3Dアプリを作るためのライブラリ。Three.jsのオブジェクトを宣言的に扱うAPI、フック、プラグイン、イベント、3Dオブジェクトへのインタラクション機能を提供する。READMEでは、物理演算にRapier、アニメーションにTheatre.jsを利用できるほか、GLTFアセットを宣言的な再利用"
+    },
+    {
+      "name": "uikit",
+      "genre": "3d-motion",
+      "url": "https://github.com/pmndrs/uikit",
+      "repo": "pmndrs/uikit",
+      "license": "unknown",
+      "stars": 3280,
+      "language": "TypeScript",
+      "created": "2024-02-15",
+      "updated": "2026-12-11",
+      "forks": 183,
+      "open_issues": 47,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 15,
+      "size_kb": 179536,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/m4lkxx/status/2132148668354441530"
+      ],
+      "fetched_at": "2026-12-14T05:47:01.749314+00:00",
+      "path": "entries/3d-motion/pmndrs-uikit.md",
+      "summary": "three.js向けの3Dユーザーインターフェースを構築するライブラリ。READMEはゲーム、XR（VR/AR）、WebベースのSpatial Computingアプリを用途として挙げ、コンテナの配置やホバー時の表示変更を行うReact Three Fiberのコード例を掲載している。"
     },
     {
       "name": "ozz-animation",
@@ -17777,6 +17839,24 @@
       ],
       "fetched_at": "2026-12-04T11:20:42.173143+00:00",
       "path": "articles/2026-11-02-author-gmo-.com.md"
+    },
+    {
+      "name": "GPT-6.3 Astraでローンチ動画を制作した手順",
+      "genre": "article",
+      "url": "https://x.com/i/article/2131467358212325377",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記された制作結果・機能説明は著者の報告であり、独立した動作確認や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/oragnes/status/2131968550659367300"
+      ],
+      "fetched_at": "2026-12-14T05:39:22.556133+00:00",
+      "path": "articles/2026-12-11-author-gpt-6.3-astra.md"
     },
     {
       "name": "GPT‑6 Cyber の公式発表",
@@ -54521,6 +54601,37 @@
       "summary": "メディアを管理し、専用サーバーから複数のアプリを使うエンドユーザー端末へストリーミングするFree Softwareのメディアシステムです。READMEでは、Jellyfin Serverリポジトリはバックエンドサーバーのコードを含むと説明しています。"
     },
     {
+      "name": "Zustand",
+      "genre": "other",
+      "url": "https://github.com/pmndrs/zustand",
+      "repo": "pmndrs/zustand",
+      "license": "MIT",
+      "stars": 59193,
+      "language": "TypeScript",
+      "created": "2019-04-09",
+      "updated": "2026-12-07",
+      "forks": 2913,
+      "open_issues": 3,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 15,
+      "size_kb": 8187,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/m4lkxx/status/2132148668354441530"
+      ],
+      "fetched_at": "2026-12-14T05:49:07.658875+00:00",
+      "path": "entries/other/pmndrs-zustand.md",
+      "summary": "React向けの状態管理ストアを作成し、コンポーネントからフックで状態を選択して利用できます。READMEでは、React依存なしのコア利用方法も紹介されています。"
+    },
+    {
       "name": "Motrix",
       "genre": "other",
       "url": "https://github.com/agalwood/Motrix",
@@ -55114,6 +55225,37 @@
       "fetched_at": "2026-11-18T16:11:55.741984+00:00",
       "path": "entries/other/vuetifyjs-vuetify.md",
       "summary": "Vueアプリケーション向けに、handcrafted Vueコンポーネントを提供するUIライブラリ。READMEは、SASS/SCSS・デフォルト設定・Blueprintsによるカスタマイズ、レスポンシブなコンポーネント、テーマシステム、Viteでの自動tree-shaking、42以上の対応言語を挙げている。"
+    },
+    {
+      "name": "Phaser",
+      "genre": "other",
+      "url": "https://github.com/phaserjs/phaser",
+      "repo": "phaserjs/phaser",
+      "license": "MIT",
+      "stars": 41041,
+      "language": "JavaScript",
+      "created": "2013-04-12",
+      "updated": "2026-12-10",
+      "forks": 7218,
+      "open_issues": 9,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 487577,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが説明する機能・効果の独立した実用検証は未確認。World3DはWebGLのみで、README自身がフル機能の3Dエンジンではないと説明している。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/m4lkxx/status/2132148668354441530"
+      ],
+      "fetched_at": "2026-12-14T05:45:57.993325+00:00",
+      "path": "entries/other/phaserjs-phaser.md",
+      "summary": "Phaserは、デスクトップおよびモバイルのWebブラウザー向けにWebGLとCanvas描画を提供するHTML5ゲームフレームワーク。JavaScriptまたはTypeScriptで開発でき、ReactやVueなどのフロントエンドフレームワークにも対応するとREADMEに記載されている。World3Dはゲーム内に配置"
     },
     {
       "name": "croc",
@@ -75505,6 +75647,37 @@
       "summary": "AIチャットモデル向けのプロンプトを収集・閲覧できます。READMEにはCSV、Markdown、Hugging Face Dataset形式での公開、セルフホスト、CLI、Claude Codeプラグイン、MCPサーバーの案内があります。"
     },
     {
+      "name": "Agency Agents",
+      "genre": "prompt-design",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "repo": "msitarzewski/agency-agents",
+      "license": "MIT",
+      "stars": 175179,
+      "language": "Shell",
+      "created": "2025-10-13",
+      "updated": "2026-12-03",
+      "forks": 28661,
+      "open_issues": 307,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 5396,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「140以上の役割」「回答品質が高い」という主張は、添付READMEでは確認できない。投稿にあるClaude CodeやCursorへ説明文を貼り付ける手順もREADMEの記載とは一致を確認できず、再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/haoge6699/status/2131867438988025955"
+      ],
+      "fetched_at": "2026-12-14T05:36:50.563968+00:00",
+      "path": "entries/prompt-design/msitarzewski-agency-agents.md",
+      "summary": "専門分野や役割ごとのAIエージェント定義を参照し、必要なものを選んで使ったり、コピーして調整したりできる。READMEにはClaude Codeなど複数ツール向けのインストール手段が記載されている。"
+    },
+    {
       "repo": "VoltAgent/awesome-design-md",
       "name": "Awesome DESIGN.md",
       "genre": "prompt-design",
@@ -81030,6 +81203,35 @@
       "fetched_at": "2026-11-22T13:34:42.392232+00:00",
       "path": "entries/tts-audio/blue-b-whispersubtranslate.md",
       "summary": "動画内の音声からwhisper.cppで字幕を生成し、SRTとして出力する。埋め込み字幕トラックの抽出や画面内文字のOCRは行わない。翻訳は、モデルを初回ダウンロードした後にオフラインで使うHy-MT2、またはMyMemory、DeepL、OpenAI、Gemini、Claude、OpenAI互換プロバイダーに対応する"
+    },
+    {
+      "name": "ZzFX",
+      "genre": "tts-audio",
+      "url": "https://github.com/KilledByAPixel/ZzFX",
+      "repo": "KilledByAPixel/ZzFX",
+      "license": "MIT",
+      "stars": 833,
+      "language": "JavaScript",
+      "created": "2019-04-01",
+      "updated": "2026-11-03",
+      "forks": 54,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 1544,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/m4lkxx/status/2132148668354441530"
+      ],
+      "fetched_at": "2026-12-14T05:48:31.552719+00:00",
+      "path": "entries/tts-audio/killedbyapixel-zzfx.md",
+      "summary": "JavaScriptからパラメーターを指定して効果音を生成し、再生できます。READMEではゲームや試作、Webアプリ向けのコード駆動の効果音生成器と説明され、効果音の保存・再利用、音のデザイン用Webアプリも案内されています。"
     },
     {
       "name": "ACE Music V1 Flash",
