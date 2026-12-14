@@ -63,6 +63,11 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121462837768073593)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121501896699473995)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF>。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121501895168573580)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121501642046546368)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/qvac/BotPsy-0.8B-GGUFs>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -83,6 +88,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Google/status/2120583966272983331>。
 - [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2131766026056372301)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121502139143037249)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/backnotprop/plannotator>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121494589458858367)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121471940330193281)
@@ -91,6 +98,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121488401471852564)
   - GitHub APIで元のリポジトリを確認できませんでした。
+- [X: PERFECTNONAME の投稿](https://x.com/PERFECTNONAME/status/2132208123062669443)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121487649433366565)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121479406862655650)
@@ -106,6 +115,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2121466625476157917)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121502377660608750)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121481758898348183)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 ## 2026-12-13（日本時間）
