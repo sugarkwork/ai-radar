@@ -1,5 +1,5 @@
 {
-  "count": 3145,
+  "count": 3146,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37004,6 +37004,37 @@
       "fetched_at": "2026-12-14T12:32:12.147915+00:00",
       "path": "entries/eval/learnmorezhan-gamerecon.md",
       "summary": "READMEによると、GameRecon-BenchはNative Web、Three.js、Godot 4の32ゲームを対象に、エージェントがソースコードを見ずに観察・操作してゲームを再構成するベンチマーク。評価はゲーム固有の意味木を用いてIntrinsic Logic（IL）とExternal Rendering（"
+    },
+    {
+      "name": "Swift-Qwen4-35B-A3B evaluation logs",
+      "genre": "eval",
+      "url": "https://github.com/UkisAI/Swift-Qwen4-35B-A3B-evals",
+      "repo": "UkisAI/Swift-Qwen4-35B-A3B-evals",
+      "license": "unknown",
+      "stars": 10,
+      "language": "unknown",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 318921,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEだけでは評価ログの内容や再現性を独立に確認できません。投稿にある性能比較・思考トークン削減の数値は、開発者側の評価として紹介された主張であり、ここでは確認していません。ライセンスも確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/OLDPANN/status/2131965128505720946"
+      ],
+      "fetched_at": "2026-12-14T15:39:38.830598+00:00",
+      "path": "entries/eval/ukisai-swift-qwen4-35b-a3b-evals.md",
+      "summary": "READMEによると、Qwen4-35B-A3B BF16ベースモデルとSwift-Qwen4-35B-A3Bの評価について、サンプルごとの回答、スコア、設定、実行ログを参照できます。GPQA-Diamond、MMLU-Pro、C-Eval、IFBench、AIME 2026、LiveCodeBench、Termina"
     },
     {
       "name": "FM-Pochi-32B IMO26 proof harness",
