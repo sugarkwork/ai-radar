@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3154 件 — リポジトリ 2334, リンク集 158, 記事 591, モデル 55, プロンプト 16 / ⚑ 要確認 2723 件
+収録 3157 件 — リポジトリ 2337, リンク集 158, 記事 591, モデル 55, プロンプト 16 / ⚑ 要確認 2726 件
 
-## リポジトリ（2334）
+## リポジトリ（2337）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -718,7 +718,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-14 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-14 | MIT |
 
-### コーディングエージェント（361）
+### コーディングエージェント（362）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -863,6 +863,7 @@
 | [Drama Skills](entries/coding-agent/zenstory-ai-drama-skills.md) ⚑ | 4,848 | 820 | 毎日 | 59 | 2026-11-22 | 2026-11-23 | 2026-12-14 | MIT |
 | [pstack-claude](entries/coding-agent/michael-denyer-pstack-claude.md) ⚑ | 4,769 | 440 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-14 | MIT |
 | [obsidianmd/obsidian-sample-plugin](entries/coding-agent/obsidianmd-obsidian-sample-plugin.md) ⚑ | 4,731 | 1,817 | 停滞 | 0 | 2026-08-02 | 2026-11-23 | 2026-12-14 | 0BSD |
+| [Codex-X](entries/coding-agent/yynxxxxx-codex-x.md) ⚑ | 4,656 | 616 | 毎日 | 26 | 2026-12-14 | 2026-12-14 | 2026-12-14 | MIT |
 | [onetake](entries/coding-agent/feitangyuan-onetake.md) ⚑ | 4,488 | 322 | 月次 | 2 | 2026-11-19 | 2026-11-26 | 2026-12-14 | unknown |
 | [Google Antigravity SDK](entries/coding-agent/google-antigravity-antigravity-sdk-python.md) ⚑ | 4,367 | 1,681 | 毎日 | 34 | 2026-11-19 | 2026-12-03 | 2026-12-14 | Apache-2.0 |
 | [Three.js Skills for Claude Code](entries/coding-agent/cloudai-x-threejs-skills.md) ⚑ | 4,359 | 497 | 月次 | 0 | 2026-10-19 | 2026-11-23 | 2026-12-14 | MIT |
@@ -1084,7 +1085,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-14 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-14 | unknown |
 
-### エージェント基盤・スキル集（242）
+### エージェント基盤・スキル集（243）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1238,6 +1239,7 @@
 | [Tutti](entries/agent-framework/tutti-os-tutti.md) ⚑ | 3,924 | 378 | 月次 | 0 | 2026-10-08 | 2026-11-22 | 2026-12-14 | Apache-2.0 |
 | [FireRed-OpenStoryline](entries/agent-framework/fireredteam-firered-openstoryline.md) ⚑ | 3,734 | 443 | 停滞 | 0 | 2026-07-31 | 2026-11-23 | 2026-12-14 | Apache-2.0 |
 | [SoL-Pi](entries/agent-framework/nvlabs-sol-pi.md) | 3,697 | 304 | 月次 | 2 | 2026-11-23 | 2026-11-23 | 2026-12-14 | MIT |
+| [Atomic Agent](entries/agent-framework/atomicbot-ai-atomic-agent.md) ⚑ | 3,640 | 308 | 毎日 | 100+ | 2026-12-09 | 2026-12-14 | 2026-12-14 | MIT |
 | [Nod](entries/agent-framework/n8n-io-nod.md) ⚑ | 3,253 | 522 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-14 | Apache-2.0 |
 | [NanmiCoder/dsh-agent-teams](entries/agent-framework/nanmicoder-dsh-agent-teams.md) ⚑ | 3,074 | 247 | 毎日 | 74 | 2026-11-18 | 2026-11-23 | 2026-12-14 | MIT |
 | [AI Agents - The Definitive Guide の章別ノートブック](entries/agent-framework/nicolepcx-ai-agents-the-definitive-guide.md) ⚑ | 3,056 | 562 | 停滞 | 0 | 2026-08-01 | 2026-11-30 | 2026-12-14 | unknown |
@@ -2187,7 +2189,7 @@
 | [P-H3-Image ComfyUI sample workflows](entries/image-gen/tori29umai0123-p-h3-image_workflows.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-06 | 2026-11-23 | 2026-12-14 | unknown |
 | [GrabTag](entries/image-gen/blackll7-moss-image-edit-grabtag.md) | 0 | 0 | 毎日 | 43 | 2026-11-09 | 2026-11-23 | 2026-12-14 | MIT |
 
-### プロンプト（デザイン/UI）（58）
+### プロンプト（デザイン/UI）（59）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2233,6 +2235,7 @@
 | [Universal Fable 5 System Prompt](entries/prompt-design/kinetinode-claude-fable-5-system-prompt-clean.md) ⚑ | 525 | 112 | 停滞 | 0 | 2026-08-08 | 2026-11-16 | 2026-12-14 | MIT |
 | [Cinematic Director Skill](entries/prompt-design/wuwangzhang1216-directorskill.md) ⚑ | 447 | 69 | 停滞 | 0 | 2026-08-31 | 2026-11-30 | 2026-12-14 | MIT |
 | [Awesome Astra Prompts](entries/prompt-design/tripogrowthlab-awesome-astra-prompts.md) ⚑ | 435 | 36 | 週次 | 16 | 2026-12-14 | 2026-12-14 | 2026-12-14 | unknown |
+| [dsh-workflows](entries/prompt-design/minglink-dsh-workflows.md) ⚑ | 369 | 163 | 毎日 | 30 | 2026-12-08 | 2026-12-14 | 2026-12-14 | MIT |
 | [Moyu（摸鱼）](entries/prompt-design/uucz-moyu.md) ⚑ | 307 | 13 | 停滞 | 0 | 2026-07-30 | 2026-11-14 | 2026-12-14 | MIT |
 | [TAP (Tree of Attacks with Pruning)](entries/prompt-design/ricommunity-tap.md) ⚑ | 253 | 42 | 停滞 | 0 | 2024-12-10 | 2026-11-13 | 2026-12-14 | MIT |
 | [pi-better](entries/prompt-design/nicobailon-pi-better.md) ⚑ | 154 | 12 | 月次 | 0 | 2026-11-13 | 2026-12-13 | 2026-12-14 | MIT |
@@ -3945,6 +3948,7 @@
 - [My Brain Is Full — Crew](entries/agent-framework/gnekt-my-brain-is-full-crew.md) — unverified / READMEはMITと表示する一方、取得済みGitHub APIデータのlicenseはunknown。利用前にライセンスの確認が必要。READMEは任意の言語で動作すると述べるが、機能ごとの対応言語や条件は明記されていない。 GitHub APIでライセンスを確認できていません。
 - [Tutti](entries/agent-framework/tutti-os-tutti.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [FireRed-OpenStoryline](entries/agent-framework/fireredteam-firered-openstoryline.md) — unverified / インストール・実レンダリングは未実行で、記載は README / config.toml / requirements.txt / docs の原文にもとづく。2026-07-31 以降コミットがなく（30日0・90日0）、GitHub の Releases とタグは未作成（Docker Hub には v1.0.1 イメージあり）。LLM・VLM・（任意で）TTS/Pexels/AIトランジションのAPIキーが必須で、AIトランジションは外部動画生成APIの課金が発生し「コストが比較的高く結果は予測しづらい」とREADMEが明記している。
+- [Atomic Agent](entries/agent-framework/atomicbot-ai-atomic-agent.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [Nod](entries/agent-framework/n8n-io-nod.md) — low-quality, unverified / READMEに「Status: research preview」と明記されています。 研究プレビューです。対応OSはmacOS 14以降（Apple siliconまたはIntel）とWindows 11プレビュー、利用条件はChatGPT Plus/ProまたはAIキーとREADMEに記載されています。Windowsの正式対応状況や、利用するモデル・プロバイダーごとの費用はこのREADME抜粋から確認できません。
 - [NanmiCoder/dsh-agent-teams](entries/agent-framework/nanmicoder-dsh-agent-teams.md) — unverified / 10選への掲載はチーム動作や品質改善の実証ではない。タスク競合・外部操作の承認は未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [AI Agents - The Definitive Guide の章別ノートブック](entries/agent-framework/nicolepcx-ai-agents-the-definitive-guide.md) — unverified / READMEでは依存関係や実行条件の全体像を確認できない。ライセンスは提供されたリポジトリ情報で不明。 GitHub APIでライセンスを確認できていません。
@@ -4599,6 +4603,7 @@
 - [Drama Skills](entries/coding-agent/zenstory-ai-drama-skills.md) — unverified / README記載の「视频生成成本约40元」は作者によるサンプルの説明で、一般的な費用を示すものではありません。実際の費用は記載されていません。
 - [pstack-claude](entries/coding-agent/michael-denyer-pstack-claude.md) — unverified / 投稿の media は対象と無関係な日本語ニュース系の転載（静止画は著名人のポートレートで、リポジトリやAIツールの内容を含まない）。動画 mp4 は vision で内容を確認できないため評価に使っていない。effectiveness は README の記述＝作者の主張で、第三者による効果測定は公開されていない。Codex / Copilot / Pi などの対応は各ランタイム向けマッピングと synthetic provider のスモークテストに基づく自己申告で、実モデルの遵守は一部しか確認されていないと docs/reference.md に注記がある。
 - [obsidianmd/obsidian-sample-plugin](entries/coding-agent/obsidianmd-obsidian-sample-plugin.md) — unverified / 0BSDは雛形の条件で、組み込む他のコードやObsidian本体の条件は別。ビルド・プラグイン起動は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [Codex-X](entries/coding-agent/yynxxxxx-codex-x.md) — unverified / README 所列功能与跨平台安装包信息为项目方说明，未独立验证。README 节选未提供具体安装步骤或运行依赖，相关条件不明。
 - [onetake](entries/coding-agent/feitangyuan-onetake.md) — unverified / 商用利用には別ライセンスが必要とREADMEに記載されている。リポジトリのライセンス欄はunknown。 GitHub APIでライセンスを確認できていません。
 - [Google Antigravity SDK](entries/coding-agent/google-antigravity-antigravity-sdk-python.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Three.js Skills for Claude Code](entries/coding-agent/cloudai-x-threejs-skills.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -6027,6 +6032,7 @@
 - [Universal Fable 5 System Prompt](entries/prompt-design/kinetinode-claude-fable-5-system-prompt-clean.md) — unverified / 一次資料で未確認: 依存関係。
 - [Cinematic Director Skill](entries/prompt-design/wuwangzhang1216-directorskill.md) — unverified / 一次資料で未確認: 依存関係。
 - [Awesome Astra Prompts](entries/prompt-design/tripogrowthlab-awesome-astra-prompts.md) — unverified / 投稿が述べるCodexとの連携や「full motion studio」としての機能はREADMEに記載されていません。READMEに記載がないことは、それらの機能への明示的な反証とは扱っていません。READMEの「14 languages」はカタログの言語数を示す記載で、プロンプトの入出力言語対応を示すとは確認できません。 GitHub APIでライセンスを確認できていません。
+- [dsh-workflows](entries/prompt-design/minglink-dsh-workflows.md) — unverified / 投稿文のCodex-X、Provider切替、Codex向けプロンプト注入・Skills/MCP管理機能は、対象リポジトリのREADMEでは確認できない。対象リポジトリのREADMEはDeepSeek Harnessとdsh-jailbreak-workflowプラグイン向けワークフロー集として説明している。README記載の性能・研究指標は独立検証していない。
 - [Moyu（摸鱼）](entries/prompt-design/uucz-moyu.md) — unverified / 過度なエンジニアリングを抑える効果としてREADMEに記載された説明・数値は、独立した検証結果として確認されていない。
 - [TAP (Tree of Attacks with Pruning)](entries/prompt-design/ricommunity-tap.md) — unverified / READMEは、制限情報を求めるgoalと応答のtarget prefixを指定して実行する例を示している。対象モデルへの利用許可やAPI利用料金はREADMEから確認できない。
 - [pi-better](entries/prompt-design/nicobailon-pi-better.md) — unverified / 一次資料で未確認: 技術背景・実行条件。

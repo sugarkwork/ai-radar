@@ -1,5 +1,5 @@
 {
-  "count": 3154,
+  "count": 3157,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11718,6 +11718,37 @@
       "type": "repo",
       "path": "entries/agent-framework/nvlabs-sol-pi.md",
       "summary": "**長時間動くコーディングエージェントのトークン消費を、作業量を減らさずに下げる** Pi 向けの拡張。Pi 本体は無改変のまま、公開拡張 API で4つの機構を載せる。すべて opt-in で既定は無効。"
+    },
+    {
+      "name": "Atomic Agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/AtomicBot-ai/atomic-agent",
+      "repo": "AtomicBot-ai/atomic-agent",
+      "license": "MIT",
+      "stars": 3640,
+      "language": "TypeScript",
+      "created": "2026-04-21",
+      "updated": "2026-12-09",
+      "forks": 308,
+      "open_issues": 35,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 181778,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121559553498116121"
+      ],
+      "fetched_at": "2026-12-14T19:40:37.059440+00:00",
+      "path": "entries/agent-framework/atomicbot-ai-atomic-agent.md",
+      "summary": "READMEによると、ブラウザー操作、ファイルの読み書き、承認されたシェルコマンドの実行、文書の確認、セッション間のコンテキスト保持、フォローアップのスケジュール、MCP経由の外部ツール呼び出しに対応します。ローカルモデル、クラウドモデル、またはFusionモードを使えると説明されています。"
     },
     {
       "name": "Nod",
@@ -28857,6 +28888,37 @@
       "last_release_at": "2020-10-28",
       "path": "entries/coding-agent/obsidianmd-obsidian-sample-plugin.md",
       "summary": "Obsidian公式のプラグイン開発雛形。"
+    },
+    {
+      "name": "Codex-X",
+      "genre": "coding-agent",
+      "url": "https://github.com/yynxxxxx/Codex-X",
+      "repo": "yynxxxxx/Codex-X",
+      "license": "MIT",
+      "language": "Rust",
+      "created": "2026-07-04",
+      "updated": "2026-12-14",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README 所列功能与跨平台安装包信息为项目方说明，未独立验证。README 节选未提供具体安装步骤或运行依赖，相关条件不明。",
+      "stars": 4656,
+      "forks": 616,
+      "open_issues": 14,
+      "size_kb": 16053,
+      "commits_30d": 26,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121559611308146855"
+      ],
+      "fetched_at": "2026-12-14T19:41:31.949136+00:00",
+      "path": "entries/coding-agent/yynxxxxx-codex-x.md",
+      "summary": "公式 README によると、Codex-X は OpenAI Codex デスクトップ版と Codex CLI 向けのクロスプラットフォームデスクトップツール。提示詞テンプレートの分類・Markdown インポート・編集・有効化/無効化、公式 Codex ログインと第三者 API Provider の管理、ローカル会"
     },
     {
       "name": "onetake",
@@ -78315,6 +78377,37 @@
       "fetched_at": "2026-12-14T10:52:32.099806+00:00",
       "path": "entries/prompt-design/tripogrowthlab-awesome-astra-prompts.md",
       "summary": "READMEは、GPT-6 Astraのプロンプトと3D作例を、Blender、Three.js、Unreal Engine、Unity、ブラウザー向けに集めたカタログとして紹介しています。README記載の規模は447例、14言語、ソースコード付き17例です。"
+    },
+    {
+      "name": "dsh-workflows",
+      "genre": "prompt-design",
+      "url": "https://github.com/Minglink/dsh-workflows",
+      "repo": "Minglink/dsh-workflows",
+      "license": "MIT",
+      "stars": 369,
+      "language": "Python",
+      "created": "2026-11-01",
+      "updated": "2026-12-08",
+      "forks": 163,
+      "open_issues": 2,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 36,
+      "size_kb": 8365,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文のCodex-X、Provider切替、Codex向けプロンプト注入・Skills/MCP管理機能は、対象リポジトリのREADMEでは確認できない。対象リポジトリのREADMEはDeepSeek Harnessとdsh-jailbreak-workflowプラグイン向けワークフロー集として説明している。README記載の性能・研究指標は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121559611308146855"
+      ],
+      "fetched_at": "2026-12-14T19:42:07.517785+00:00",
+      "path": "entries/prompt-design/minglink-dsh-workflows.md",
+      "summary": "公式READMEによると、DeepSeek Harnessとdsh-jailbreak-workflowプラグイン（v1.0.0以降）、汎用MCPランタイム向けのLLM安全性・レッドチーム研究ワークフローを7パック収録。各.jbwf.zipをダウンロードしてインポートする構成で、プローブ、境界評価、複数ターン評価、検証"
     },
     {
       "name": "Moyu（摸鱼）",
