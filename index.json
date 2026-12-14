@@ -1,5 +1,5 @@
 {
-  "count": 3125,
+  "count": 3137,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -647,6 +647,37 @@
       "last_release_at": "2026-11-14",
       "path": "entries/3d-motion/jrouwe-joltphysics.md",
       "summary": "球や箱などの剛体の衝突、関節でつないだラグドール、布などの軟体をシミュレートできる。"
+    },
+    {
+      "name": "Shap-E",
+      "genre": "3d-motion",
+      "url": "https://github.com/openai/shap-e",
+      "repo": "openai/shap-e",
+      "license": "MIT",
+      "stars": 12280,
+      "language": "Python",
+      "created": "2023-04-19",
+      "updated": "2024-06-22",
+      "forks": 1077,
+      "open_issues": 110,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 11987,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順や生成例は、この精査では実機での動作・再現性を確認していない。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/seeconvm/status/2132098269362741530"
+      ],
+      "fetched_at": "2026-12-14T10:52:51.210247+00:00",
+      "path": "entries/3d-motion/openai-shap-e.md",
+      "summary": "公式READMEは、テキスト条件付きモデルによる3Dモデル生成を紹介し、テキストから生成したサンプルを掲載している。画像条件付き生成や、3Dモデルのエンコードと再描画を行う例も案内している。"
     },
     {
       "name": "Nerfstudio",
@@ -12940,6 +12971,37 @@
       "summary": "2D・3Dの画像や映像、キャラクター、地図、図表、背景、アニメーション、動画編集、音声制作などに使うエージェント向けスキルを提供する。READMEには、3D制作にBlender、Three.js、67jsを使う手順や、2D制作に無料ツールを使う手順などが記載されている。"
     },
     {
+      "name": "muse-xkit",
+      "genre": "agent-framework",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "repo": "Jonnyhlkw/muse-xkit",
+      "license": "MIT",
+      "stars": 354,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-14",
+      "forks": 39,
+      "open_issues": 0,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 40,
+      "size_kb": 506,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能、対応チャネル、性能、テスト結果は独立検証していません。外部サービスや公開インスタンスへの依存があり、利用時点での利用可否・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/linfeng733/status/2132418481287258526"
+      ],
+      "fetched_at": "2026-12-14T11:01:46.210436+00:00",
+      "path": "entries/agent-framework/jonnyhlkw-muse-xkit.md",
+      "summary": "公式READMEによると、Xの投稿・コメント閲覧、アカウントのタイムライン取得、キーワード検索、トレンドや中国語圏プラットフォームのホットリスト取得などをCLIから利用できます。チャネルの状態確認用 status コマンドや、MCP形態も説明されています。各機能は複数の公開・外部チャネルを順に試す構成とされています。こ"
+    },
+    {
       "name": "dsh-plugin-bundle",
       "genre": "agent-framework",
       "url": "https://github.com/lili-luo/dsh-plugin-bundle",
@@ -13344,6 +13406,37 @@
       "fetched_at": "2026-12-11T13:21:04.615675+00:00",
       "path": "entries/agent-framework/luobosibing2-dsh-jev-plugin.md",
       "summary": "DeepSeek Harness（DSH）にJevまたはLuna Decisionsを判断モデルとして接続し、スキル選択、ファイル順位付け、進捗・完了確認、Goal監督、指示のリマインダー、共有情報の訂正、ログの取捨選択、ワークスペース承認補助、記録済み段階のナビゲーションなどを行う。12機能は個別に設定でき、すべて初"
+    },
+    {
+      "name": "GCPU",
+      "genre": "agent-framework",
+      "url": "https://github.com/Generated-Computers/GCPU",
+      "repo": "Generated-Computers/GCPU",
+      "license": "Apache-2.0",
+      "stars": 199,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-14",
+      "forks": 22,
+      "open_issues": 0,
+      "commits_30d": 44,
+      "commit_cadence": "daily",
+      "commits_90d": 44,
+      "size_kb": 4368,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能・セキュリティ数値は作者の報告で、独立した再現確認はしていない。比較条件や検証手順の詳細はREADMEの該当記載だけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/linfeng733/status/2132418481287258526"
+      ],
+      "fetched_at": "2026-12-14T11:02:46.479082+00:00",
+      "path": "entries/agent-framework/generated-computers-gcpu.md",
+      "summary": "公式READMEでは、エージェントのスケジューラ、メモリ、ファイル、シェル、ツールをGPU上に置く構成を説明している。GPUメモリ上のワークスペースで bash、git、python3、sqlite3 を使う例や、コーディングエージェント、並列パッチ探索、機密データ向けエージェントなどの利用例を掲載。性能・暗号化に関す"
     },
     {
       "name": "Hermes Dojo",
@@ -21977,6 +22070,24 @@
       "path": "articles/2026-11-05-author-welm-image-a-unified-image-generation-model-towards-visual-intelligence.md"
     },
     {
+      "name": "Weight-Space Programming Doesn’t Need Transformers",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.22055",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "arXiv上のプレプリント（Work in progress）。精度・速度などの結果は論文中の著者らの実験報告であり、ここでは独立に再現・検証していない。",
+      "type": "article",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/callmejie6/status/2132070778627858670"
+      ],
+      "fetched_at": "2026-12-14T10:58:26.086578+00:00",
+      "path": "articles/2026-11-17-author-weight-space-programming-doesn-t-need-transformers.md"
+    },
+    {
       "name": "Weight-space programming: editing Qwen3.5 into a top Pac-Man decision model",
       "genre": "article",
       "url": "https://opper.ai/blog/jevlar-weight-space-programming",
@@ -30232,6 +30343,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/wilwaldon-claude-code-frontend-design-toolkit.md",
       "summary": "UIのデザイン方針、配色・タイポグラフィ、アニメーション、アクセシビリティ、Figma連携など、作業に応じてClaude Code向けのスキルやMCPサーバーを探せる。READMEは各ツールへの索引として使う。"
+    },
+    {
+      "name": "sleepytoken",
+      "genre": "coding-agent",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "repo": "erkamyaman/sleepytoken",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・手順の実用性と再現性は未確認。",
+      "stars": 1341,
+      "forks": 128,
+      "open_issues": 23,
+      "size_kb": 9532,
+      "language": "Rust",
+      "created": "2026-12-08",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/linfeng733/status/2132418481287258526"
+      ],
+      "fetched_at": "2026-12-14T11:00:25.431110+00:00",
+      "path": "entries/coding-agent/erkamyaman-sleepytoken.md",
+      "summary": "READMEは、Claude Code、Codex、Gemini CLIなどインストール済みのエージェントを使い、ノートやエージェントセッションから作業候補を集めて優先順位を付け、選んだ作業を実行するツールと説明している。作者の説明では、作業結果はレポートとして保存され、投稿や送信は自動で行わない。これらはREADME"
     },
     {
       "name": "EvoSkill",
@@ -38779,6 +38921,37 @@
       "fetched_at": "2026-12-13T01:25:29.814324+00:00",
       "path": "entries/finance-quant/simonlin1212-vibe-astock.md",
       "summary": "作者のREADMEによると、A株の短期売買向けに、相場監視、情緒の振り返り、AIによる5項目の振り返り、翌日の検証条件、取引ログ、個別株研究、バックテストなどを一つの作業台にまとめる。盯盘では持ち株・ウォッチリスト・前日の値上がり制限銘柄などを追跡し、3分間の値動きや値上がり制限価格への到達・離脱を記録する。作者は、A"
+    },
+    {
+      "name": "Awesome ChatGPT Trading",
+      "genre": "finance-quant",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "repo": "51bodila/awesome-chatgpt-trading",
+      "license": "unknown",
+      "stars": 1022,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-12",
+      "forks": 119,
+      "open_issues": 3,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 6767,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはバックテストに look-ahead がなく、実コストとホールドアウトを含むと説明しているが、検証期間・手数料の条件・実績の独立検証はこの資料から確認できない。実取引を有効にする条件は別資料（desk/LIVE.md）に委ねられており、ここでは確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/linfeng733/status/2132418481287258526"
+      ],
+      "fetched_at": "2026-12-14T11:01:07.119524+00:00",
+      "path": "entries/finance-quant/51bodila-awesome-chatgpt-trading.md",
+      "summary": "公式READMEは、量的取引を学ぶコース兼ツールキットとして、学習マップ、30日計画、44の取引戦略、13件の実行可能なPythonバックテスト、ChatGPT/Codex向け資料などを案内している。また、別経路として取引エージェントを用いるデスクを掲載し、READMEの説明では調査とペーパートレードが既定で、実取引は"
     },
     {
       "name": "Frankfurt Hedgehogs — IMC Prosperity 3戦略と知見",
@@ -48082,6 +48255,37 @@
       "summary": "公式READMEによると、TripoのAPIをMCP経由でAIアシスタントにつなぎ、自然言語から3Dアセットを生成してBlenderに取り込める。READMEはClaudeなどMCP対応アシスタントとの互換性を記載している。"
     },
     {
+      "name": "DroidPod",
+      "genre": "mcp-server",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "repo": "HyunSeob/droidpod",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると早期リリースで、端末テストはAndroid 17搭載のPOCO X3 Pro 1台のみです。他の端末での動作や再現性は未確認です。",
+      "stars": 221,
+      "forks": 40,
+      "open_issues": 9,
+      "size_kb": 4164,
+      "language": "Java",
+      "created": "2026-12-10",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 66,
+      "commits_90d": 66,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/linfeng733/status/2132418481287258526"
+      ],
+      "fetched_at": "2026-12-14T11:03:04.066965+00:00",
+      "path": "entries/mcp-server/hyunseob-droidpod.md",
+      "summary": "公式READMEでは、予備のAndroid端末をリモートMCPサーバーにし、エージェントからネイティブアプリを開く、画面を読む、通知に返信する、といった操作を行う用途が説明されています。通知Webhookで選択したアプリの通知を指定先へ転送する機能も記載されています。これらはREADMEの説明であり、独立した動作確認で"
+    },
+    {
       "name": "Moodle-MCP",
       "genre": "mcp-server",
       "url": "https://github.com/Faixiang/Moodle-MCP",
@@ -49972,6 +50176,37 @@
       "summary": "READMEによると、Grok Build・Grok Web・Grok Consoleのアカウントプールを管理し、OpenAI互換およびAnthropic互換のAPIを提供するGo製ゲートウェイ。READMEはResponses、Chat Completions、Anthropic Messages、画像、非同期動画A"
     },
     {
+      "name": "all-uncensored-ai",
+      "genre": "model-serving",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "repo": "51bodila/all-uncensored-ai",
+      "license": "MIT",
+      "stars": 6484,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-14",
+      "forks": 664,
+      "open_issues": 40,
+      "commits_30d": 47,
+      "commit_cadence": "daily",
+      "commits_90d": 47,
+      "size_kb": 5160,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者記載のRTX 3060・Windows 11での測定例はあるが、独立した動作・性能検証は未実施。macOS、Linux、スマートフォンでの測定もREADMEでは未実施とされる。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/linfeng733/status/2132418481287258526"
+      ],
+      "fetched_at": "2026-12-14T11:00:02.819325+00:00",
+      "path": "entries/model-serving/51bodila-all-uncensored-ai.md",
+      "summary": "READMEによると、PCのGPU・メモリ・空きディスクを確認し、適合するモデル候補を提示して、Ollamaとモデルを導入し、メモリに応じたコンテキスト長に調整する。利用者が選んだモデルの適合確認にも対応すると説明されている。これらはREADMEの説明であり、独立検証はしていない。"
+    },
+    {
       "name": "Shimmy",
       "genre": "model-serving",
       "url": "https://github.com/Michael-A-Kuykendall/shimmy",
@@ -51094,6 +51329,37 @@
       "summary": "**Ampere 世代の NVIDIA GPU（RTX 3090 / 3090 Ti など）向けに最適化した llama.cpp のフォーク**。"
     },
     {
+      "name": "TensorFold for iPhone",
+      "genre": "model-serving",
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+      "repo": "ThinkOffApp/tensorfold-iphone",
+      "license": "AGPL-3.0",
+      "stars": 397,
+      "language": "Swift",
+      "created": "2026-12-08",
+      "updated": "2026-12-11",
+      "forks": 52,
+      "open_issues": 16,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 13990,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではiPhone 16 Pro Maxのみを実機で試したと記載。1536 MBのエキスパートキャッシュでビルド・実行するには、Apple Developerの有料アカウントと increased-memory-limit entitlement が必要とされる。対応する他のiPhone、記載以外の設定での動作は不明。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/linfeng733/status/2132418481287258526"
+      ],
+      "fetched_at": "2026-12-14T11:01:23.355549+00:00",
+      "path": "entries/model-serving/thinkoffapp-tensorfold-iphone.md",
+      "summary": "公式READMEによると、Qwen4-35B-A3B-NVFP4をiPhone上で動かすオフライン音声・テキストチャットアプリ。音声認識にはAppleのオンデバイスSFSpeechRecognizer、音声応答にはAVSpeechSynthesizerを使い、回答の読み上げ後に自動でマイクを再開する会話機能を記載してい"
+    },
+    {
       "name": "Qwen4-35B-A3B on a single RTX 3060 8GB",
       "genre": "model-serving",
       "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
@@ -51225,6 +51491,68 @@
       "last_release_at": "",
       "path": "entries/model-serving/tencent-dspine.md",
       "summary": "DSpineの投機的デコード実装。Qwen3.8-27B等のドラフト重みと対応する。"
+    },
+    {
+      "name": "jailbreak-ai",
+      "genre": "model-serving",
+      "url": "https://github.com/51bodila/jailbreak-ai",
+      "repo": "51bodila/jailbreak-ai",
+      "license": "AGPL-3.0",
+      "stars": 264,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-11",
+      "forks": 45,
+      "open_issues": 0,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 2988,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性や再現性は独立に確認していません。README記載のWindows 11 + RTX 3060での実行結果は作者の報告です。README後半の記載は入力で省略されているため、追加の仕様は確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/linfeng733/status/2132418481287258526"
+      ],
+      "fetched_at": "2026-12-14T11:02:03.030913+00:00",
+      "path": "entries/model-serving/51bodila-jailbreak-ai.md",
+      "summary": "公式READMEによると、オープンウェイトモデルの重みをローカルで変更し、GGUFへ変換してOllamaモデルを作成するCLIです。NVIDIA CUDA、Apple Silicon上のMLX、または無料Google Colab経由に対応するとREADMEは説明しています。組み込みプリセットには拒否応答、定型的な表現、"
+    },
+    {
+      "name": "local-llm-chat-ui",
+      "genre": "model-serving",
+      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "repo": "MANMAY01-bug/local-llm-chat-ui",
+      "license": "MIT",
+      "stars": 224,
+      "language": "CMake",
+      "created": "2026-12-11",
+      "updated": "2026-12-12",
+      "forks": 51,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 1396,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの変更履歴にはv1.1.0の日付として2026-12-15が記載されており、確認日（2026-12-14）より後です。README記載のベンチマークは作者によるローカルテストの報告で、独立検証は確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/linfeng733/status/2132418481287258526"
+      ],
+      "fetched_at": "2026-12-14T11:02:34.575121+00:00",
+      "path": "entries/model-serving/manmay01-bug-local-llm-chat-ui.md",
+      "summary": "公式READMEによると、Windows上でGGUFモデルを読み込み、ブラウザーから操作するローカルAIエージェントです。複数段階の指示やブラウザー内のツール実行、Temperature・Top-P・Top-K・Context・Seedの調整、システムプロンプト設定、生成速度とレイテンシの表示を説明しています。これらは"
     },
     {
       "type": "repo",
@@ -77467,6 +77795,37 @@
       "fetched_at": "2026-11-30T11:44:35.507238+00:00",
       "path": "entries/prompt-design/wuwangzhang1216-directorskill.md",
       "summary": "READMEによると、このClaude Code／Claude Agent向けスキルは、脚本、散文、または単一のキーフレームから、ビート、演出ノート、ブロッキング、カバレッジ付きショットリスト、キーフレーム用プロンプト、画像から動画への動きのプロンプト、音響計画、編集タイムライン、連続性資料、コード化された品質確認・修"
+    },
+    {
+      "name": "Awesome Astra Prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/TripoGrowthLab/awesome-astra-prompts",
+      "repo": "TripoGrowthLab/awesome-astra-prompts",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べるCodexとの連携や「full motion studio」としての機能はREADMEに記載されていません。READMEに記載がないことは、それらの機能への明示的な反証とは扱っていません。READMEの「14 languages」はカタログの言語数を示す記載で、プロンプトの入出力言語対応を示すとは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 435,
+      "forks": 36,
+      "open_issues": 2,
+      "size_kb": 83331,
+      "language": "JavaScript",
+      "created": "2026-09-05",
+      "updated": "2026-12-14",
+      "archived": false,
+      "commits_30d": 16,
+      "commits_90d": 74,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/seeconvm/status/2132098269362741530"
+      ],
+      "fetched_at": "2026-12-14T10:52:32.099806+00:00",
+      "path": "entries/prompt-design/tripogrowthlab-awesome-astra-prompts.md",
+      "summary": "READMEは、GPT-6 Astraのプロンプトと3D作例を、Blender、Three.js、Unreal Engine、Unity、ブラウザー向けに集めたカタログとして紹介しています。README記載の規模は447例、14言語、ソースコード付き17例です。"
     },
     {
       "name": "Moyu（摸鱼）",
