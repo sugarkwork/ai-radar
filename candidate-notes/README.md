@@ -6,6 +6,28 @@
 一次資料の不足や対象・配布先の照合結果は「確認結果（注記）」として元投稿に添えます。
 元投稿の主張・配布物の同一性・動作・安全性を保証しません。本文・画像・内部データは転載していません。
 
+## 2026-12-15（日本時間）
+
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121539952563650572)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121539893398757681)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2132237670613205073)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-Latent-Encoder>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-Latent-Encoder>。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121542127515574564)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/unsloth/Qwen3.8-27B-GGUF>。
+- [X: Xuanmusen の投稿](https://x.com/Xuanmusen/status/2132462272937386161)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
+- [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2131965128505720946)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B>。
+- [X: CY160909 の投稿](https://x.com/CY160909/status/2132117432223375649)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: BasetaTube の投稿](https://x.com/BasetaTube/status/2132094691239714854)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED>。
 ## 2026-12-14（日本時間）
 
 - [X: zxcvbnm762981 の投稿](https://x.com/zxcvbnm762981/status/2132068571324785068)
