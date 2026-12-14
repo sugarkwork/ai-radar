@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3169 件 — リポジトリ 2346, リンク集 158, 記事 594, モデル 55, プロンプト 16 / ⚑ 要確認 2738 件
+収録 3170 件 — リポジトリ 2347, リンク集 158, 記事 594, モデル 55, プロンプト 16 / ⚑ 要確認 2738 件
 
-## リポジトリ（2346）
+## リポジトリ（2347）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（707）
+### その他（708）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -485,6 +485,7 @@
 | [Web Interface Guidelines](entries/other/vercel-labs-web-interface-guidelines.md) ⚑ | 1,200 | 80 | 停滞 | 0 | 2026-10-05 | 2026-11-17 | 2026-12-14 | MIT |
 | [VFX-JS](entries/other/fand-vfx-js.md) ⚑ | 1,193 | 40 | 毎日 | 55 | 2026-11-14 | 2026-11-16 | 2026-12-14 | MIT |
 | [Inkstone](entries/other/shuaiplus-inkstone.md) ⚑ | 1,188 | 1,095 | 月次 | 0 | 2026-10-07 | 2026-11-17 | 2026-12-14 | unknown |
+| [Aholo Viewer](entries/other/manycoretech-aholo-viewer.md) | 1,181 | 123 | 毎日 | 52 | 2026-12-10 | 2026-12-14 | 2026-12-14 | MIT |
 | [Editkin](entries/other/hao0321-editkin.md) ⚑ | 1,121 | 149 | 月次 | 0 | 2026-12-05 | 2026-12-06 | 2026-12-14 | GPL-3.0 |
 | [Hack Club Sprig](entries/other/hackclub-sprig.md) ⚑ | 1,119 | 1,938 | 毎日 | 24 | 2026-11-17 | 2026-11-18 | 2026-12-14 | MIT |
 | [WeVisOne-VL](entries/other/tencent-wevisone-vl.md) | 1,111 | 95 | 月次 | 3 | 2026-10-25 | 2026-11-09 | 2026-12-14 | Apache-2.0（Tencent 著作部分） |

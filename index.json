@@ -1,5 +1,5 @@
 {
-  "count": 3169,
+  "count": 3170,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -69377,6 +69377,35 @@
       "fetched_at": "2026-11-17T00:13:30.162964+00:00",
       "path": "entries/other/shuaiplus-inkstone.md",
       "summary": "ブラウザー上でMarkdownノートを作成・整理・同期・バックアップする自己ホスト型アプリ。ライブプレビュー、全文検索と任意のセマンティック検索、双方向リンク、オフライン編集、複数端末同期、AIアクセス、公開共有、オフサイトバックアップなどを提供するとREADMEに記載されています。出典: https://github"
+    },
+    {
+      "name": "Aholo Viewer",
+      "genre": "other",
+      "url": "https://github.com/manycoretech/aholo-viewer",
+      "repo": "manycoretech/aholo-viewer",
+      "license": "MIT",
+      "stars": 1181,
+      "forks": 123,
+      "open_issues": 0,
+      "size_kb": 97190,
+      "language": "C++",
+      "created": "2026-05-12",
+      "updated": "2026-12-10",
+      "archived": false,
+      "commits_30d": 52,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2121574114033058170"
+      ],
+      "fetched_at": "2026-12-14T22:53:55.940043+00:00",
+      "path": "entries/other/manycoretech-aholo-viewer.md",
+      "summary": "公式READMEによると、3D Gaussian Splatting（3DGS）とMeshを描画するレンダラーです。巨大な3DGSを扱うためChunked Streaming LOD方式を使うと説明されています。アセット変換、ESZ chunk LOD、voxel colliderについては別のREADMEやマニュアル"
     },
     {
       "name": "Editkin",
