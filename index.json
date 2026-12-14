@@ -1,5 +1,5 @@
 {
-  "count": 3119,
+  "count": 3120,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -51808,6 +51808,37 @@
       "fetched_at": "2026-12-09T03:54:04.802222+00:00",
       "path": "entries/model-serving/miaai-lab-qwen4-35b-nvidia-gpus-one-click-install.md",
       "summary": "READMEによると、Qwen/Qwen4-35B-A3BのEXL3量子化モデルを単一のNVIDIA GPUで提供するキット。GPUのVRAMに合わせて量子化モデルを選び、OpenAI互換エンドポイントとチャットUIを起動する構成。Windows/Linux対応と記載されている。"
+    },
+    {
+      "name": "Awesome Uncensored AI APIs",
+      "genre": "model-serving",
+      "url": "https://github.com/RitOnchain/awesome-uncensored-ai-apis",
+      "repo": "RitOnchain/awesome-uncensored-ai-apis",
+      "license": "unknown",
+      "stars": 54,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 810,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料枠、モデルの提供状況、互換性、利用条件などの個別記載は、添付READMEの記述として確認したもので、各提供元の一次資料との照合や実利用は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/RitOnchain/status/2132162729951777237"
+      ],
+      "fetched_at": "2026-12-14T09:38:12.304586+00:00",
+      "path": "entries/model-serving/ritonchain-awesome-uncensored-ai-apis.md",
+      "summary": "無料API、モデル、Hugging Face Spaces、チャット用プレイグラウンド、ローカル実行ツールの一覧を掲載しています。READMEによると、AI HordeはOpenAI互換エンドポイントを提供します。"
     },
     {
       "name": "qwen4_fast",

@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3119 件 — リポジトリ 2303, リンク集 157, 記事 588, モデル 55, プロンプト 16 / ⚑ 要確認 2689 件
+収録 3120 件 — リポジトリ 2304, リンク集 157, 記事 588, モデル 55, プロンプト 16 / ⚑ 要確認 2690 件
 
-## リポジトリ（2303）
+## リポジトリ（2304）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1706,7 +1706,7 @@
 | [Lida-V/LidaAngelToon](entries/3d-motion/lida-v-lidaangeltoon.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-14 | NOASSERTION |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-14 | Apache-2.0 |
 
-### モデル推論・配信（127）
+### モデル推論・配信（128）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1793,6 +1793,7 @@
 | [LeapQuant](entries/model-serving/leapquant-leapquant.md) ⚑ | 70 | 7 | 月次 | 3 | 2026-11-16 | 2026-12-08 | 2026-12-14 | Apache-2.0 |
 | [FlashTopK](entries/model-serving/tencent-hunyuan-flashtopk.md) ⚑ | 69 | 14 | 週次 | 5 | 2026-12-11 | 2026-12-12 | 2026-12-14 | Apache-2.0 |
 | [Qwen4-35B-A3B NVIDIA GPU one-click install](entries/model-serving/miaai-lab-qwen4-35b-nvidia-gpus-one-click-install.md) ⚑ | 69 | 5 | 月次 | 3 | 2026-12-07 | 2026-12-09 | 2026-12-14 | MIT |
+| [Awesome Uncensored AI APIs](entries/model-serving/ritonchain-awesome-uncensored-ai-apis.md) ⚑ | 54 | 9 | 月次 | 1 | 2026-12-13 | 2026-12-14 | 2026-12-14 | unknown |
 | [qwen4_fast](entries/model-serving/chenwainuo-qwen4_fast.md) ⚑ | 53 | 5 | 毎日 | 45 | 2026-12-08 | 2026-12-08 | 2026-12-14 | unknown |
 | [Colab T4 Local OpenAI API Replication Package](entries/model-serving/mingzi206-gh-colab-t4-local-api.md) ⚑ | 51 | 16 | 月次 | 2 | 2026-11-08 | 2026-11-23 | 2026-12-14 | unknown |
 | [qwen-warp](entries/model-serving/tuan3w-qwen-warp.md) ⚑ | 50 | 6 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-14 | MIT |
@@ -5213,6 +5214,7 @@
 - [LeapQuant](entries/model-serving/leapquant-leapquant.md) — unverified / 速度・精度の数値はREADME記載の結果で、独立に確認していない。手順の実用性・再現性も未確認。
 - [FlashTopK](entries/model-serving/tencent-hunyuan-flashtopk.md) — unverified / READMEの性能値（学習済みindexerで1.7～3.3倍、未学習で1.2～2.0倍）は作者の報告であり、ここでは独立検証していない。投稿の「1Mで5.32秒から1.62秒」という値は、添付READMEでは確認できない。対応GPUはNVIDIA Hopper（SM90）、SM100、SM103。
 - [Qwen4-35B-A3B NVIDIA GPU one-click install](entries/model-serving/miaai-lab-qwen4-35b-nvidia-gpus-one-click-install.md) — unverified / 一次資料で未確認: 技術背景・有効性。
+- [Awesome Uncensored AI APIs](entries/model-serving/ritonchain-awesome-uncensored-ai-apis.md) — unverified / 無料枠、モデルの提供状況、互換性、利用条件などの個別記載は、添付READMEの記述として確認したもので、各提供元の一次資料との照合や実利用は未確認です。 GitHub APIでライセンスを確認できていません。
 - [qwen4_fast](entries/model-serving/chenwainuo-qwen4_fast.md) — unverified / README記載のベンチマーク値・比較・精度は作者による報告で、独立した再現確認はしていない。ライセンスはAPI測定値でunknown。 GitHub APIでライセンスを確認できていません。
 - [Colab T4 Local OpenAI API Replication Package](entries/model-serving/mingzi206-gh-colab-t4-local-api.md) — unverified / ライセンスはGitHub API上でunknownで、READMEもプロジェクトのLICENSEは未選定と記載。Colabの利用条件・リソースは変化し、無料利用、長時間稼働、中断なしの復旧は保証されない。128Kコンテキストは設定値で、T4上で任意の長さを処理できる保証はない。 GitHub APIでライセンスを確認できていません。
 - [qwen-warp](entries/model-serving/tuan3w-qwen-warp.md) — unverified / 元投稿が解説する「SpecPilot」(W12・ツリー検証・自律エージェント探索・4.46x→10.87x)は別リポジトリ StargazerX0/SpecPilot の内容で、本リポジトリは返信スレッドに別リンクとして挙がっているだけ。本リポジトリの速度・品質数値は作者が RTX 3090 1枚で自己計測したもので第三者検証はない(stars 3/forks 1、作成から5日)。RTX 3090(sm_86)専用で他の GPU は未テスト、同時1リクエストのみ、logprobs/structured output/bad_words は HTTP 400、モデル重みは別ライセンス(swift-open-license-1.0, gated)でリポジトリの MIT 対象外、エージェント多ターンの成功率は未計測と README に明記。
