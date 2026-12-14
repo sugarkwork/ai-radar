@@ -18,11 +18,18 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-Latent-Encoder>。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121542127515574564)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/unsloth/Qwen3.8-27B-GGUF>。
+- [X: gamespark の投稿](https://x.com/gamespark/status/2121543692062515292)
+  - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
+- [X: autedev_com の投稿](https://x.com/autedev_com/status/2132152833856467318)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Xuanmusen の投稿](https://x.com/Xuanmusen/status/2132462272937386161)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2131965128505720946)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B>。
+- [X: HeLi8866 の投稿](https://x.com/HeLi8866/status/2132144611489706061)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF>。
 - [X: CY160909 の投稿](https://x.com/CY160909/status/2132117432223375649)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: BasetaTube の投稿](https://x.com/BasetaTube/status/2132094691239714854)
