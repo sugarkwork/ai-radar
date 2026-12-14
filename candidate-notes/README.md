@@ -78,6 +78,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: gamespark の投稿](https://x.com/gamespark/status/2121543692062515292)
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
+- [X: dextune の投稿](https://x.com/dextune/status/2121566318457430447)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121567318958371148)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121551214517108948)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: bencongyyds の投稿](https://x.com/bencongyyds/status/2132067508123316589)
