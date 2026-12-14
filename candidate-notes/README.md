@@ -8,6 +8,15 @@
 
 ## 2026-12-15（日本時間）
 
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121543747288883363)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 元画像を確認できず、画像内の内容は未検証です。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121543735607710136)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Muse/status/2119919277692383330>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121543723276538112)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/beavers_hive/status/2121197098435842509>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121539952563650572)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121539893398757681)
@@ -20,6 +29,8 @@
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/unsloth/Qwen3.8-27B-GGUF>。
 - [X: gamespark の投稿](https://x.com/gamespark/status/2121543692062515292)
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2121545077290110996)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/ibelick/motion-primitives>。
 - [X: autedev_com の投稿](https://x.com/autedev_com/status/2132152833856467318)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -28,6 +39,9 @@
 - [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2131965128505720946)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121544909362766175)
+  - GitHub APIで元のリポジトリを確認できませんでした。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: HeLi8866 の投稿](https://x.com/HeLi8866/status/2132144611489706061)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF>。
 - [X: CY160909 の投稿](https://x.com/CY160909/status/2132117432223375649)
