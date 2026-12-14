@@ -58,6 +58,10 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: rapidmlx の投稿](https://x.com/rapidmlx/status/2121461981085601823)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: puglet_dev の投稿](https://x.com/puglet_dev/status/2121511228581286158)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: preangelleo の投稿](https://x.com/preangelleo/status/2132307617502654638)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121510298968355030)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121478462322147370)
@@ -66,6 +70,9 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2121459538767589408)
   - 公開に必須の根拠がそろっていません。
+- [X: izutorishima の投稿](https://x.com/izutorishima/status/2131900060426539370)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: darwin_univ の投稿](https://x.com/darwin_univ/status/2131694354456813628)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/MireloAI/status/2131395793211060395>。
@@ -80,6 +87,15 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121462837768073593)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121514232185290910)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/DAGroup-PKU/G-star>。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121514230813712790)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121513970611769446)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121513969311502739)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121501896699473995)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF>。
@@ -130,6 +146,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/Leviwoyun/status/2121469279786910080>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121469279786910080)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: HuggingPapers の投稿](https://x.com/HuggingPapers/status/2132151958857285875)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/microsoft/moge-2-vitl>。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2120275059457814953)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2121498329251225657)
