@@ -50,6 +50,8 @@
 - [X: superdoccimo の投稿](https://x.com/superdoccimo/status/2120277495077368149)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121516134407225524)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121486093204050158)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2121492374476202166)
@@ -62,17 +64,30 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: preangelleo の投稿](https://x.com/preangelleo/status/2132307617502654638)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: oragnes の投稿](https://x.com/oragnes/status/2131968550659367300)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121510298968355030)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121516084591251606)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121478462322147370)
   - 公開に必須の根拠がそろっていません。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121478152560247031)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2120283126664757614)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: m4lkxx の投稿](https://x.com/m4lkxx/status/2132148668354441530)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/openai/skills>。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/pmndrs/drei>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/dimforge/rapier.js>。
 - [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2121459538767589408)
   - 公開に必須の根拠がそろっていません。
 - [X: izutorishima の投稿](https://x.com/izutorishima/status/2131900060426539370)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: dielanoRdinG の投稿](https://x.com/dielanoRdinG/status/2132306386197295128)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: darwin_univ の投稿](https://x.com/darwin_univ/status/2131694354456813628)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/MireloAI/status/2131395793211060395>。
@@ -83,6 +98,8 @@
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121456840462725425)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: bencongyyds の投稿](https://x.com/bencongyyds/status/2131986638834180129)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: bebuu_ai の投稿](https://x.com/bebuu_ai/status/2132126201401544839)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121462837768073593)
@@ -119,6 +136,10 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121456863652815013)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Google/status/2120583966272983331>。
+- [X: ZryMiller の投稿](https://x.com/ZryMiller/status/2131990160741138893)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Tono_Ken3 の投稿](https://x.com/Tono_Ken3/status/2131903344348414280)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2131766026056372301)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121502139143037249)
@@ -135,6 +156,8 @@
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: PERFECTNONAME の投稿](https://x.com/PERFECTNONAME/status/2132208123062669443)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: ORSNAnczaJ93130 の投稿](https://x.com/ORSNAnczaJ93130/status/2132305566022369730)
+  - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121487649433366565)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121479406862655650)
@@ -148,6 +171,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: HuggingPapers の投稿](https://x.com/HuggingPapers/status/2132151958857285875)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/microsoft/moge-2-vitl>。
+- [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2120282608752087131)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HuggingModels の投稿](https://x.com/HuggingModels/status/2120275059457814953)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2121498329251225657)
