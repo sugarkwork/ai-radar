@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3141 件 — リポジトリ 2323, リンク集 157, 記事 590, モデル 55, プロンプト 16 / ⚑ 要確認 2710 件
+収録 3142 件 — リポジトリ 2324, リンク集 157, 記事 590, モデル 55, プロンプト 16 / ⚑ 要確認 2711 件
 
-## リポジトリ（2323）
+## リポジトリ（2324）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1853,7 +1853,7 @@
 | [NInfer](entries/model-serving/andrewleech-ninfer-v100.md) ⚑ | 1 | 0 | 月次 | 1 | 2026-11-08 | 2026-11-23 | 2026-12-14 | Apache-2.0 |
 | [inferencekit-engines](entries/model-serving/kittenml-inferencekit-engines.md) ⚑ | 0 | 1 | 月次 | 2 | 2026-11-24 | 2026-12-12 | 2026-12-14 | Apache-2.0 |
 
-### MCPサーバー（89）
+### MCPサーバー（90）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1943,6 +1943,7 @@
 | [Kosh](entries/mcp-server/sachinyadavaug20-kosh.md) ⚑ | 5 | 0 | 毎日 | 76 | 2026-11-15 | 2026-11-23 | 2026-12-14 | Apache-2.0 |
 | [pixelduet](entries/mcp-server/kimjungminn24-pixel-duet.md) | 4 | 1 | 週次 | 13 | 2026-11-06 | 2026-11-25 | 2026-12-14 | MIT |
 | [watch-mcp](entries/mcp-server/takinggg-watch-mcp.md) ⚑ | 4 | 0 | 月次 | 0 | 2026-10-18 | 2026-11-23 | 2026-12-14 | MIT |
+| [PixelHand](entries/mcp-server/sirlichdevcraft-pixelhand.md) ⚑ | 3 | 0 | 月次 | 0 | 2026-10-20 | 2026-12-14 | 2026-12-14 | MIT |
 | [Open CRM](entries/mcp-server/housewithbricks-open-crm.md) ⚑ | 1 | 1 | 毎日 | 23 | 2026-11-10 | 2026-11-28 | 2026-12-14 | MIT |
 | [YC GraphQL MCP](entries/mcp-server/arthurcolle-yc-graphql-mcp.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-12-01 | 2026-12-04 | 2026-12-14 | unknown |
 | [gmail-browser-mcp](entries/mcp-server/sparsh101sparsh-gmail-browser-mcp.md) ⚑ | 0 | 0 | 毎日 | 88 | 2026-11-13 | 2026-11-23 | 2026-12-14 | unknown |
@@ -5163,6 +5164,7 @@
 - [youtube-kit](entries/mcp-server/eukosh-youtube-kit.md) — unverified / 一次資料で未確認: 依存関係。
 - [Kosh](entries/mcp-server/sachinyadavaug20-kosh.md) — unverified / ['実機での起動、クライアントとの接続、GLBの生成品質や処理時間、最新リリース、M8ven評価は未確認。README内でBlenderの対応版とツール数の記述に幅があり、実際の対応範囲は未確認。Gemini APIの利用料金は未確認。']
 - [watch-mcp](entries/mcp-server/takinggg-watch-mcp.md) — unverified / 文字起こしのlanguage指定例はありますが、対応言語の完全な一覧と日本語対応はREADMEから確認できません。
+- [PixelHand](entries/mcp-server/sirlichdevcraft-pixelhand.md) — unverified / READMEでは、ローカル/APIモデルによるライブのアート品質評価は未完了とされている。
 - [Open CRM](entries/mcp-server/housewithbricks-open-crm.md) — unverified / READMEで機能と手順は確認できるが、実機での動作は未検証。MCP利用先のURLなど一部の接続例は提示資料で省略されている。対応言語はREADMEから確認できない。
 - [60fps.design MCP](links/mcp-server/https-60fps.design-mcp.md) — unverified / 月29ドル/四半期69ドル・1席は原チェック時。PROプランにMCPは含まれない。SwiftUIのコンパイル確認は提供側の説明で本調査では未実行。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [AIエージェントがあなたのデータを求めている、第2回](articles/2026-11-08-author-ai-2.md) — unverified / 記事の技術的な説明と推奨事項はOracleブログの記述に基づきます。記事で示される構成や効果の独立した実機検証は行っていません。

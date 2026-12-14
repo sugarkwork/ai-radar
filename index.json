@@ -1,5 +1,5 @@
 {
-  "count": 3141,
+  "count": 3142,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -49147,6 +49147,37 @@
       "fetched_at": "2026-11-23T12:17:06.187398+00:00",
       "path": "entries/mcp-server/takinggg-watch-mcp.md",
       "summary": "READMEによると、動画ファイルから変化に応じて選んだキーフレームをラベル付きストーリーボードにまとめ、Whisperによるタイムスタンプ付き文字起こしを提供します。zoomで短い区間の連続フレームを確認し、frameで指定時刻の高解像度静止画や切り抜きを取得できます。MCPツールとしてwatch_video、zoo"
+    },
+    {
+      "name": "PixelHand",
+      "genre": "mcp-server",
+      "url": "https://github.com/SirLichDevCraft/PixelHand",
+      "repo": "SirLichDevCraft/PixelHand",
+      "license": "MIT",
+      "stars": 3,
+      "language": "JavaScript",
+      "created": "2026-10-19",
+      "updated": "2026-10-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 3178,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、ローカル/APIモデルによるライブのアート品質評価は未完了とされている。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/alexokita/status/2121532014977507827"
+      ],
+      "fetched_at": "2026-12-14T12:36:37.745108+00:00",
+      "path": "entries/mcp-server/sirlichdevcraft-pixelhand.md",
+      "summary": "READMEによると、PixelHandはMCP、CLI、JavaScriptからスプライト、アニメーション、ゲームアートを作成するエンジン。名前付きピクセルマップ、形状・塗り・輪郭・マスク編集、パレットやスタイル設定、方向別アニメーション、タイル・環境構成、ネイティブサイズのレンダーや差分などのレビュー機能を提供する"
     },
     {
       "name": "Open CRM",
