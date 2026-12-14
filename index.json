@@ -1,5 +1,5 @@
 {
-  "count": 3085,
+  "count": 3091,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9669,6 +9669,37 @@
       "last_release_at": "2026-11-09",
       "path": "entries/agent-framework/memtensor-memos.md",
       "summary": "LLM・AIエージェント向けの長期記憶を管理するシステムです。READMEでは、単一APIによる記憶の追加・検索・編集・削除、テキスト・画像・ツール履歴・ペルソナの統合記憶、複数の知識ベース管理、非同期取り込み、自然言語での記憶修正を機能として挙げています。Cloud API、セルフホスト、MemOS Cloud Pl"
+    },
+    {
+      "name": "Decepticon",
+      "genre": "agent-framework",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "license": "Apache-2.0",
+      "stars": 11960,
+      "language": "Python",
+      "created": "2025-06-06",
+      "updated": "2026-12-13",
+      "forks": 2103,
+      "open_issues": 14,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 333972,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "XBOW 98.08%はREADME掲載のプロジェクト自身によるベンチマーク報告であり、独立検証ではない。READMEは全体をRustへ移植中と説明し、CLIの一部操作について現行mainの未リリース変更と明記しているため、説明とインストール済みリリースの挙動が一致するとは限らない。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/yxl44/status/2132030939870224412"
+      ],
+      "fetched_at": "2026-12-14T01:38:53.544586+00:00",
+      "path": "entries/agent-framework/bittersecurity-decepticon.md",
+      "summary": "公式READMEによると、Decepticonは自律型レッドチームエージェントとして紹介され、ターミナル、ブラウザー、Ghidra、BloodHoundを利用するWebワークスペースを備える。専門ワークロードのBloodHound CE、Sliver C2、REA/Ghidraはオンデマンドで起動する。READMEはX"
     },
     {
       "name": "dsh-purge Community",
@@ -31632,6 +31663,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/joeseesun-qiaomu-seo.md",
       "summary": "Google、Bing、AI Search向けのSEO Agent Skill。READMEでは、技術SEO監査、自然検索の診断、キーワードとページの対応付け、サイト移行計画、明示的な許可を得たコード修正などを用途として挙げている。結論は直接観察・推論・証拠不足を区別し、ランキングや掲載を保証しない。出典: https"
+    },
+    {
+      "name": "GPT-code-video-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "repo": "zhenbai123/GPT-code-video-skills",
+      "license": "MIT",
+      "stars": 449,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "forks": 57,
+      "open_issues": 3,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 302,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画解析・生成機能、662件の収録数、対応プラットフォーム、実測ベンチマークはREADME上の作者の説明です。独立した動作確認やベンチマークの検証はしていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/guochen622/status/2131927585131204769"
+      ],
+      "fetched_at": "2026-12-14T01:38:40.583936+00:00",
+      "path": "entries/coding-agent/zhenbai123-gpt-code-video-skills.md",
+      "summary": "作者は、本リポジトリを主技能名 video-code-studio のAgent Skillとして説明しています。READMEによると、参考動画からメタデータ、カット、フレーム、音声を調べてストーリーボードと VIDEO.md の骨組みを作る機能、動画スキルのカタログ検索、コードによる動画制作の手順を含みます。これらの"
     },
     {
       "name": "craft",
@@ -65695,6 +65757,37 @@
       "summary": "READMEによると、Qwen-SVGは画像・動画・言語・音声をコードで表現する構想です。画像や動画はSVGの<path>、グラデーション、<animateTransform>などで表現し、テキストは<text>または文字の<path>で表現します。音声は<cosine>係数と<band>の情報をJavaScriptデ"
     },
     {
+      "name": "WordsFunny",
+      "genre": "other",
+      "url": "https://github.com/SteveSuv/remix-words-funny",
+      "repo": "SteveSuv/remix-words-funny",
+      "license": "unknown",
+      "stars": 1770,
+      "language": "TypeScript",
+      "created": "2024-12-23",
+      "updated": "2026-10-13",
+      "forks": 228,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 2049,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは投稿でMITと述べられているが、取得したREADMEには記載がなく、API計測でも不明。配布語彙データの出所・利用条件はREADMEから確認できないため、商用利用条件も不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121504907786363021"
+      ],
+      "fetched_at": "2026-12-14T01:46:31.714251+00:00",
+      "path": "entries/other/stevesuv-remix-words-funny.md",
+      "summary": "単語帳を軸に単語一覧と詳細を閲覧でき、詳細には音標、発音、記憶のヒント、释义、短语、例句、同义词、同根词をまとめて表示する。全体検索、単語帳のお気に入り、掌握状態による絞り込みに対応。ログインすると学習進度を記録し、学習カレンダーを確認できる。アカウント、コメント、いいね、テーマ切替、デスクトップ・モバイル表示もREA"
+    },
+    {
       "name": "Splitting.js",
       "genre": "other",
       "url": "https://github.com/shshaw/Splitting",
@@ -66781,6 +66874,37 @@
       "fetched_at": "2026-12-13T19:26:21.916543+00:00",
       "path": "entries/other/syrizelink-openfic.md",
       "summary": "公式READMEでは、小説向けのAI統合型執筆ツールとして、設定・キャラクター・ワークフローの構築、Agentとの協調執筆、ベクトル検索を使った過去情報の検索などを説明している。これらはREADMEに記載された機能説明で、独立検証はしていない。"
+    },
+    {
+      "name": "流氓软件克星（RogueCleaner）",
+      "genre": "other",
+      "url": "https://github.com/aakk007/RogueCleaner",
+      "repo": "aakk007/RogueCleaner",
+      "license": "MIT",
+      "stars": 1329,
+      "language": "C#",
+      "created": "2026-07-20",
+      "updated": "2026-08-13",
+      "forks": 75,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 473,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121503900792483960"
+      ],
+      "fetched_at": "2026-12-14T01:46:01.757113+00:00",
+      "path": "entries/other/aakk007-roguecleaner.md",
+      "summary": "READMEによると、右クリックメニュー、スタートアップ、サービス、タスクスケジューラ、ブラウザー拡張、ファイル関連付けなどをスキャンして管理するWindows向けツール。スキャン結果の表示、レポート出力、清理前のバックアップ、復元センターからのロールバックについても説明されています。これらはREADMEに記載された機"
     },
     {
       "name": "Cataclysm: Bright Nights",
@@ -83442,6 +83566,37 @@
       "summary": "コードで作る「映画のスタイル」66種のツールボックス。各スタイルは「スタイルプロンプト＋そのスタイルで実際に作った短編デモ」の組で、動画生成モデルを使わず Canvas 描画とコードで映像を作る。"
     },
     {
+      "name": "CogVideo & CogVideoX",
+      "genre": "video-gen",
+      "url": "https://github.com/zai-org/CogVideo",
+      "repo": "zai-org/CogVideo",
+      "license": "Apache-2.0",
+      "stars": 13335,
+      "language": "Python",
+      "created": "2022-05-29",
+      "updated": "2025-11-04",
+      "forks": 1422,
+      "open_issues": 120,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 182687,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「完全無料」という主張はREADMEから確認できず、利用料金は不明。READMEはCogVideoX-2BのApache 2.0ライセンス変更を記載しているが、他モデルのライセンス条件はこの資料だけでは確定できない。記載された環境での実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/guozi_ai/status/2132061052385046982"
+      ],
+      "fetched_at": "2026-12-14T01:39:46.719146+00:00",
+      "path": "entries/video-gen/zai-org-cogvideo.md",
+      "summary": "公式READMEではCogVideoXのテキストからの動画生成、動画の続きを生成する機能、画像を入力に使う動画生成が紹介されている。CogVideoX-5B-I2Vは画像とプロンプトを使う画像から動画への生成に対応すると説明されている。"
+    },
+    {
       "repo": "deepbeepmeep/WanGP",
       "name": "WanGP",
       "genre": "video-gen",
@@ -86623,6 +86778,37 @@
       "fetched_at": "2026-12-09T16:36:33.428969+00:00",
       "path": "entries/video-gen/tensorforger-comfyui-steppe.md",
       "summary": "VAEの潜在表現に対して専用の生成型アップスケーラーを適用し、2倍の解像度化を行う。Wan 2.1 VAE系では画像・動画、FLUX.2 VAE系では画像、MiniMax-H3動画VAEでは解像度とフレームレートの2倍化に対応するとREADMEに記載されている。動画では潜在フレーム補間による2倍フレームレート化も可能。"
+    },
+    {
+      "name": "LocAvatar",
+      "genre": "video-gen",
+      "url": "https://github.com/locraftapp/locavatar",
+      "repo": "locraftapp/locavatar",
+      "license": "unknown",
+      "stars": 198,
+      "language": "C++",
+      "created": "2026-12-09",
+      "updated": "2026-12-14",
+      "forks": 41,
+      "open_issues": 0,
+      "commits_30d": 62,
+      "commit_cadence": "daily",
+      "commits_90d": 62,
+      "size_kb": 18491,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが示す対応環境はLinux（CUDA）。投稿にあるWindows統合パッケージはこのリポジトリの手順として確認できない。利用条件を含むライセンスの詳細は添付READMEから確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "https://x.com/BaiZhongzh20198/status/2132083862905995706"
+      ],
+      "fetched_at": "2026-12-14T01:41:08.521054+00:00",
+      "path": "entries/video-gen/locraftapp-locavatar.md",
+      "summary": "LocAvatarはVidu S3を含むリアルタイム対話型アバターのローカル実行を目指すプロジェクト。READMEは、画像・音声を入力にした動画生成、音声認識、音声合成などを単一のNVIDIA GPU上で実行できると説明している。性能値はプロジェクト記載のベンチマークで、独立した実測ではない。"
     },
     {
       "name": "HyperFrames Motion Reel Skill",
