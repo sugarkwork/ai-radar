@@ -3743,14 +3743,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T22:38:35Z",
+      "fetched_at": "2026-12-15T23:38:37Z",
       "forks": 95,
       "last_release": "v6.3",
       "last_release_at": "2026-08-08",
       "open_issues": 107,
-      "size_kb": 266110,
+      "size_kb": 266157,
       "stars": 786,
-      "updated": "2026-12-14"
+      "updated": "2026-12-15"
     },
     "bradmcnally/bitmap16dx": {
       "archived": false,
@@ -13487,14 +13487,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T22:08:59Z",
+      "fetched_at": "2026-12-15T23:38:22Z",
       "forks": 0,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 0,
-      "size_kb": 4839,
+      "size_kb": 5391,
       "stars": 0,
-      "updated": "2026-12-14"
+      "updated": "2026-12-15"
     },
     "knowledgefxg/learning-english": {
       "archived": false,
@@ -13529,13 +13529,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T22:09:02Z",
+      "fetched_at": "2026-12-15T23:38:25Z",
       "forks": 0,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 0,
       "size_kb": 3548,
-      "stars": 20,
+      "stars": 21,
       "updated": "2026-12-14"
     },
     "kohakublueleaf/tokenomos": {
@@ -13583,15 +13583,15 @@
     "konvajs/konva": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 42,
+      "commits_30d": 41,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T22:09:05Z",
-      "forks": 1113,
+      "fetched_at": "2026-12-15T23:38:28Z",
+      "forks": 1119,
       "last_release": "10.14.0",
       "last_release_at": "2026-12-09",
       "open_issues": 9,
       "size_kb": 23533,
-      "stars": 15200,
+      "stars": 15248,
       "updated": "2026-12-09"
     },
     "kopperx/relayvsr": {
@@ -13611,16 +13611,16 @@
     "krillinai/opencreator": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 46,
+      "commits_30d": 59,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T22:38:32Z",
-      "forks": 1729,
-      "last_release": "v3.3.5",
-      "last_release_at": "2026-12-07",
-      "open_issues": 52,
-      "size_kb": 402630,
-      "stars": 15081,
-      "updated": "2026-12-11"
+      "fetched_at": "2026-12-15T23:38:34Z",
+      "forks": 1730,
+      "last_release": "v3.3.6",
+      "last_release_at": "2026-12-15",
+      "open_issues": 53,
+      "size_kb": 403769,
+      "stars": 15099,
+      "updated": "2026-12-15"
     },
     "kritishmohapatra/100_days_100_iot_projects": {
       "archived": false,
