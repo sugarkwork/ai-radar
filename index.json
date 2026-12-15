@@ -1,5 +1,5 @@
 {
-  "count": 3170,
+  "count": 3172,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -21607,6 +21607,24 @@
       "path": "articles/2026-12-08-author-surecraft-lab-llm-ai.md"
     },
     {
+      "name": "Swift Qwen4-35B-A3B 公開投稿",
+      "genre": "article",
+      "url": "https://x.com/jovan_kis/status/2131473449088393430/video/1",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度、トークン削減率、ベンチマーク精度の主張は作者の報告。測定条件の詳細と独立した再現結果は、この投稿から確認できないため unverified。",
+      "type": "article",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/lemonDefi1/status/2132262498669674778"
+      ],
+      "fetched_at": "2026-12-15T00:41:09.434004+00:00",
+      "path": "articles/2026-12-11-author-swift-qwen4-35b-a3b.md"
+    },
+    {
       "name": "TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.07962",
@@ -31467,6 +31485,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/howseen-ai-claude-motion-design.md",
       "summary": "Claude Code向けスキルとして、HTMLとPlaywrightで映像フレームを生成し、ffmpegでエンコードする手順を案内する。READMEは、映像を時間tから決まるseek(t)関数で描画し、サブフレームを合成してモーションブラーを加え、ビートマップに沿ってシーンや効果音を配置する構成を説明している。"
+    },
+    {
+      "name": "vpngate-home：日韩家宽技能包",
+      "genre": "coding-agent",
+      "url": "https://github.com/erick-hj010/vpngate-auto-sub",
+      "repo": "erick-hj010/vpngate-auto-sub",
+      "license": "MIT",
+      "stars": 869,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-14",
+      "forks": 123,
+      "open_issues": 1,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 31,
+      "size_kb": 199,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "出口を志願者ノード経由にするため、READMEは重要アカウント・パスワード・決済情報を通さないよう案内している。各形態の実用性や再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/Lann330/status/2132629209172660430"
+      ],
+      "fetched_at": "2026-12-15T00:42:58.908951+00:00",
+      "path": "entries/coding-agent/erick-hj010-vpngate-auto-sub.md",
+      "summary": "VPN Gateの公開ボランティアノードから日本・韓国の出口候補を選別し、ノードの実測生存確認、定期的な入れ替え、国別の入口管理を行うためのスクリプトとテンプレートを提供する。READMEは、空港サブスクリプションとの統合、小型サーバーを使うゲートウェイ、海外からの直結、Cloudflare Worker前置き、Doc"
     },
     {
       "name": "Open Artifact",
