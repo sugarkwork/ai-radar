@@ -93,6 +93,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/summerAIO/Suzume-1Bv0-SFT>。
 - [X: studiomasakaki の投稿](https://x.com/studiomasakaki/status/2132352344553619562)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2132638732948025586)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: softpoo の投稿](https://x.com/softpoo/status/2132014677224030323)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2132309854522098079)
@@ -111,6 +113,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted-preview-GGUF>。
 - [X: realfxw の投稿](https://x.com/realfxw/status/2124639067786895815)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/f23gg/Krea-2-NSFW-V5>。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2132600932290695618)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2132237670613205073)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-Latent-Encoder>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-Latent-Encoder>。
@@ -144,6 +148,8 @@
 - [X: lemonDefi1 の投稿](https://x.com/lemonDefi1/status/2132256020567068816)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/fawnunwrap/status/2131388148773204276>。
+- [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2121594553803403430)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: kalobrien の投稿](https://x.com/kalobrien/status/2121573078530420985)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: jun1228909 の投稿](https://x.com/jun1228909/status/2131039863537553760)
@@ -211,6 +217,16 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: balaena01 の投稿](https://x.com/balaena01/status/2126555053725294975)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2121594851116613710)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2121594448899645527)
+  - 元画像を確認できず、画像内の内容は未検証です。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2121594126449910226)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2121593490555699325)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121545077290110996)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/ibelick/motion-primitives>。
 - [X: autedev_com の投稿](https://x.com/autedev_com/status/2132152833856467318)
@@ -288,6 +304,8 @@
 - [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2131965128505720946)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B>。
+- [X: NkaNkOMG の投稿](https://x.com/NkaNkOMG/status/2132715741489348650)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/OpenMOSS/MOSS-TTS-Nano>。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121588824564523026)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121544909362766175)
