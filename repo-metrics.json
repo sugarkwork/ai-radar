@@ -322,6 +322,20 @@
       "stars": 48,
       "updated": "2026-12-11"
     },
+    "51bodila/jailbreak-ai": {
+      "archived": false,
+      "commit_cadence": "daily",
+      "commits_30d": 22,
+      "commits_90d": 22,
+      "fetched_at": "2026-12-15T18:38:43Z",
+      "forks": 46,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 0,
+      "size_kb": 2988,
+      "stars": 291,
+      "updated": "2026-12-11"
+    },
     "7err4/fumika": {
       "archived": false,
       "commit_cadence": "stale",
@@ -1162,6 +1176,20 @@
       "stars": 143,
       "updated": "2026-10-10"
     },
+    "aidenzhao/quadloom": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "fetched_at": "2026-12-15T18:38:46Z",
+      "forks": 6,
+      "last_release": "v0.1.0",
+      "last_release_at": "2026-12-06",
+      "open_issues": 1,
+      "size_kb": 10848,
+      "stars": 92,
+      "updated": "2026-12-08"
+    },
     "aider-ai/aider": {
       "archived": false,
       "commit_cadence": "stale",
@@ -1217,6 +1245,20 @@
       "size_kb": 358131,
       "stars": 32787,
       "updated": "2025-09-01"
+    },
+    "airhunter/onlytranslate": {
+      "archived": false,
+      "commit_cadence": "weekly",
+      "commits_30d": 18,
+      "commits_90d": 57,
+      "fetched_at": "2026-12-15T18:38:48Z",
+      "forks": 21,
+      "last_release": "v1.17.0",
+      "last_release_at": "2026-12-09",
+      "open_issues": 8,
+      "size_kb": 160960,
+      "stars": 260,
+      "updated": "2026-12-13"
     },
     "airsuphq/machine-skill": {
       "archived": false,
@@ -1693,6 +1735,20 @@
       "size_kb": 24605,
       "stars": 1494,
       "updated": "2024-01-31"
+    },
+    "amap-ml/skillclaw": {
+      "archived": false,
+      "commit_cadence": "monthly",
+      "commits_30d": 0,
+      "commits_90d": 22,
+      "fetched_at": "2026-12-15T18:38:51Z",
+      "forks": 292,
+      "last_release": "",
+      "last_release_at": "",
+      "open_issues": 37,
+      "size_kb": 2959,
+      "stars": 2825,
+      "updated": "2026-10-21"
     },
     "amiaoapp/piclite": {
       "archived": false,
@@ -11721,9 +11777,9 @@
     "ix-infrastructure/ix": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 60,
+      "commits_30d": 51,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T18:08:59Z",
+      "fetched_at": "2026-12-15T18:38:33Z",
       "forks": 116,
       "last_release": "v0.15.0",
       "last_release_at": "2026-12-08",
@@ -11835,14 +11891,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T18:09:08Z",
-      "forks": 69,
+      "fetched_at": "2026-12-15T18:38:40Z",
+      "forks": 70,
       "last_release": "v0.6.2",
       "last_release_at": "2026-11-30",
-      "open_issues": 12,
-      "size_kb": 77754,
-      "stars": 549,
-      "updated": "2026-12-14"
+      "open_issues": 10,
+      "size_kb": 78449,
+      "stars": 561,
+      "updated": "2026-12-15"
     },
     "jakeatx/llamampere": {
       "archived": false,
@@ -14313,7 +14369,7 @@
       "commit_cadence": "daily",
       "commits_30d": 42,
       "commits_90d": 90,
-      "fetched_at": "2026-12-14T18:09:03Z",
+      "fetched_at": "2026-12-15T18:38:36Z",
       "forks": 5,
       "last_release": "v1.16.0",
       "last_release_at": "2026-12-06",
@@ -17701,14 +17757,14 @@
       "commit_cadence": "daily",
       "commits_30d": 34,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T18:08:53Z",
-      "forks": 12602,
+      "fetched_at": "2026-12-15T18:38:28Z",
+      "forks": 12611,
       "last_release": "open-design-v0.27.4",
       "last_release_at": "2026-12-09",
-      "open_issues": 1608,
-      "size_kb": 3663194,
-      "stars": 112229,
-      "updated": "2026-12-14"
+      "open_issues": 1613,
+      "size_kb": 3663420,
+      "stars": 112331,
+      "updated": "2026-12-15"
     },
     "nexu-io/openmotion": {
       "archived": false,
@@ -21047,28 +21103,28 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T18:08:27Z",
-      "forks": 2916,
-      "last_release": "v1.20.3",
-      "last_release_at": "2026-12-01",
-      "open_issues": 959,
-      "size_kb": 80700,
-      "stars": 36044,
-      "updated": "2026-12-14"
+      "fetched_at": "2026-12-15T18:38:09Z",
+      "forks": 2922,
+      "last_release": "v1.20.4",
+      "last_release_at": "2026-12-15",
+      "open_issues": 964,
+      "size_kb": 81265,
+      "stars": 36050,
+      "updated": "2026-12-15"
     },
     "qingyuna/answer-me-with-html": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 62,
+      "commits_30d": 59,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T18:08:31Z",
-      "forks": 477,
+      "fetched_at": "2026-12-15T18:38:13Z",
+      "forks": 479,
       "last_release": "v0.6.4",
       "last_release_at": "2026-11-24",
-      "open_issues": 9,
-      "size_kb": 26746,
-      "stars": 6962,
-      "updated": "2026-12-14"
+      "open_issues": 7,
+      "size_kb": 26532,
+      "stars": 6976,
+      "updated": "2026-12-15"
     },
     "qiye45/wechatvideodownload": {
       "archived": false,
@@ -21115,16 +21171,16 @@
     "quantconnect/lean": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 52,
+      "commits_30d": 53,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T18:08:35Z",
-      "forks": 5524,
+      "fetched_at": "2026-12-15T18:38:17Z",
+      "forks": 5525,
       "last_release": "v2.4.0.1",
       "last_release_at": "2017-08-08",
-      "open_issues": 379,
-      "size_kb": 590225,
-      "stars": 23024,
-      "updated": "2026-12-14"
+      "open_issues": 387,
+      "size_kb": 590258,
+      "stars": 23041,
+      "updated": "2026-12-15"
     },
     "quantopian/zipline": {
       "archived": false,
@@ -21143,16 +21199,16 @@
     "quantskills/quantskills": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 47,
+      "commits_30d": 49,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T18:08:38Z",
+      "fetched_at": "2026-12-15T18:38:21Z",
       "forks": 337,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 2,
-      "size_kb": 68626,
-      "stars": 3119,
-      "updated": "2026-12-14"
+      "size_kb": 68678,
+      "stars": 2883,
+      "updated": "2026-12-15"
     },
     "quantumorb/quantorb": {
       "archived": false,
@@ -21187,14 +21243,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T18:08:42Z",
-      "forks": 3639,
-      "last_release": "sdk-typescript-v0.1.52",
-      "last_release_at": "2026-12-13",
-      "open_issues": 2675,
-      "size_kb": 1971107,
-      "stars": 31378,
-      "updated": "2026-12-14"
+      "fetched_at": "2026-12-15T18:38:24Z",
+      "forks": 3645,
+      "last_release": "sdk-typescript-v0.1.54",
+      "last_release_at": "2026-12-15",
+      "open_issues": 2660,
+      "size_kb": 2009602,
+      "stars": 31398,
+      "updated": "2026-12-15"
     },
     "qwenlm/qwen-image-2.1": {
       "archived": false,
