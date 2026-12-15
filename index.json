@@ -1,5 +1,5 @@
 {
-  "count": 3336,
+  "count": 3363,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -36841,6 +36841,30 @@
       "summary": "Recursiveの説明では、コードベースの調査、バグ修正、機能実装、テスト作成を想定したテキスト入出力モデル。複数ターンのツール利用に対応するとしている。"
     },
     {
+      "name": "Flint（Unsloth GGUF）",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/unsloth/flint-GGUF",
+      "model": "unsloth/flint-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "24GB RAMでの動作や投稿にあるMac 125 tokens/s・RTX Spark 150 tokens/sは投稿者側の主張で、この対象リポジトリでの独立した実機確認は未確認。公式ガイドの一部手順・性能記載はflint-v1.1-GGUFを対象としているため、ここでは対象リポジトリ自身に記載された手順と混同していない。",
+      "downloads": 101880,
+      "likes": 369,
+      "created": "2026-10-20",
+      "updated": "2026-10-21",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/UnslothAI/status/2113046042908541083"
+      ],
+      "fetched_at": "2026-12-15T08:23:51Z",
+      "path": "models/coding-agent/unsloth-flint-gguf.md",
+      "summary": "配布ページは、Flintをコードベースの調査、バグ修正、機能実装、テスト作成を想定するMoE言語モデルと説明している。テキスト入出力、reasoning、複数ターンのツール利用をサポートすると記載。これらはモデルカードの説明であり、この登録での独立動作確認ではない。"
+    },
+    {
       "name": "HackerTube",
       "genre": "coding-agent",
       "url": "https://karpathy.bearblog.dev/hacker-tube/",
@@ -37022,6 +37046,54 @@
       "fetched_at": "2026-12-15T06:54:28.677249+00:00",
       "path": "models/coding-agent/ukisai-swift-qwen4-35b-a3b.md",
       "summary": "Qwen4-35B-A3Bを基にした推論効率化モデル。作者のモデルカードでは、Terminal-Bench 2.1、DeepSWE v1.1、LiveCodeBench、AIME 2026などの評価結果と、評価時の思考トークン数を掲載しています。これらは作者による評価値で、独立実測を示すものではありません。"
+    },
+    {
+      "name": "Tess-4.5-26B-A3B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/migtissera/Tess-4.5-26B-A3B",
+      "model": "migtissera/Tess-4.5-26B-A3B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載された性能値や必要VRAM・メモリ量は作者のモデルカードに記載された報告で、こちらで独立再現していない。",
+      "downloads": 1749,
+      "likes": 111,
+      "created": "2026-11-27",
+      "updated": "2026-11-27",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/migtissera/status/2126349424406503712"
+      ],
+      "fetched_at": "2026-12-15T08:28:43.439689+00:00",
+      "path": "models/coding-agent/migtissera-tess-4.5-26b-a3b.md",
+      "summary": "ソフトウェア開発とエージェント型コーディング向けに調整されたInkling 2 Miniベースのモデル。モデルカードでは、ツール定義を渡すとツール呼び出しを行い、定義がなければテキストで応答すると説明されている。作者の評価報告はSWE-Bench Pro v2 Hardで82.4%（42/51）、LongBench v"
+    },
+    {
+      "name": "Tess-4.5-26B-A3B-GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/migtissera/Tess-4.5-26B-A3B-GGUF",
+      "model": "migtissera/Tess-4.5-26B-A3B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 17844,
+      "likes": 45,
+      "created": "2026-11-27",
+      "updated": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "SWE-Bench Pro v2 Hard 82.4%とLongBench v2 67.2%は、カードの注記ではGGUF自体の独立評価ではなく、マージ済みチェックポイントでの測定値です。ベンチマーク手法と個別の結果はリンク先のモデルカード参照とされており、この確認では詳細条件や独立再現を確認していません。性能値は作者・配布者の報告として扱ってください。実用上の性能と再現性は未確認です。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/migtissera/status/2126349424406503712"
+      ],
+      "fetched_at": "2026-12-15T08:28:20.753696+00:00",
+      "path": "models/coding-agent/migtissera-tess-4.5-26b-a3b-gguf.md",
+      "summary": "公式モデルカードは、本モデルをllama.cpp向けのNVFP4 GGUFとして掲載し、コーディングエージェント用途、画像入力用vision projector、推測デコード用DSpark draftを説明しています。ツール定義を与えたエージェントループで利用でき、ツールがなければテキストで応答すると記載されています。"
     },
     {
       "name": "Turn Inspector",
@@ -38210,6 +38282,30 @@
       "path": "articles/2026-11-09-https-x.com-follistatindev-status-2119220233751671186.md"
     },
     {
+      "name": "Inkling 2 Mini dondon GGUF",
+      "genre": "eval",
+      "url": "https://huggingface.co/kaitchup/Inkling-2-Mini-dondon-GGUF",
+      "model": "kaitchup/Inkling-2-Mini-dondon-GGUF",
+      "license": "apache-2.0",
+      "downloads": 11512,
+      "likes": 15,
+      "created": "2026-11-23",
+      "updated": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値は配布者本人による測定で、独立した再現は未確認。モデルカードはGPQAの多くの差が実行間のばらつきの範囲内と記載しており、同カードの比較結果でもdondon Q2_K_XSのGPQA値はBF16を上回ることが示されていない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/bnjmn_marie/status/2126371842541965727"
+      ],
+      "fetched_at": "2026-12-15T08:30:34Z",
+      "path": "models/eval/kaitchup-inkling-2-mini-dondon-gguf.md",
+      "summary": "Inkling 2 Miniを低ビット量子化したGGUFチェックポイントを提供する。作者はkaiLLMでの評価として、held-outデータのEAR@10、KL@10、GPQA Diamondの値を掲載している。これらは作者による報告値で、独立実測ではない。"
+    },
+    {
       "name": "Inkling 2 Mini: GGUF evals!",
       "genre": "eval",
       "url": "https://x.com/bnjmn_marie/status/2126371842541965727",
@@ -38226,6 +38322,30 @@
       ],
       "fetched_at": "2026-11-28T11:26:02.763087+00:00",
       "path": "articles/2026-11-28-author-inkling-2-mini-gguf-evals.md"
+    },
+    {
+      "name": "Inkling-2-Mini-chimachima-kaiPTQ",
+      "genre": "eval",
+      "url": "https://huggingface.co/kaitchup/Inkling-2-Mini-chimachima-kaiPTQ",
+      "model": "kaitchup/Inkling-2-Mini-chimachima-kaiPTQ",
+      "license": "apache-2.0",
+      "downloads": 12507,
+      "likes": 14,
+      "created": "2026-11-23",
+      "updated": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値はモデル作者による報告で、独立評価ではない。GPQA Diamondは各質問2回、EvalScope 1.15.0・seed 42などページ記載の条件による結果で、作者自身が多くの差は実行間のばらつきの範囲と注記している。実用時の性能は利用環境で未確認。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/bnjmn_marie/status/2126371842541965727"
+      ],
+      "fetched_at": "2026-12-15T08:31:25.597054+00:00",
+      "path": "models/eval/kaitchup-inkling-2-mini-chimachima-kaiptq.md",
+      "summary": "Thinking MachinesのInkling 2 Miniを低ビット量子化した複数のチェックポイントを提供する。モデル作者は、自然文・コードの評価で19個の他社量子化チェックポイントとBF16を比較したほか、別途GPQA Diamondの結果も掲載している。ページ記載の評価結果であり、独立評価ではない。"
     },
     {
       "type": "model",
@@ -43556,6 +43676,30 @@
       "signup_required": "unknown",
       "path": "links/image-gen/https-www.napkin.ai.md",
       "summary": "テキストから図解を作るNapkin AI。"
+    },
+    {
+      "name": "Nemotron-Labs-Image-30B-A3B",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "model": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "license": "other",
+      "downloads": 5380,
+      "likes": 637,
+      "created": "2026-09-24",
+      "updated": "2026-12-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは非商用の研究・評価に限定される。例示環境はLinux、Python 3.12、CUDA 13.0対応NVIDIAドライバおよびH100 80GB GPU 4基を前提とする。trust_remote_code=Trueでリポジトリ内コードをロードし、生成結果には誤りや偏りがあり得るとカードに記載。モデルの実機動作は独立検証していない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NVIDIAAI/status/2127086633287840172"
+      ],
+      "fetched_at": "2026-12-15T08:19:03Z",
+      "path": "models/image-gen/nvidia-nemotron-labs-image-30b-a3b.md",
+      "summary": "Hugging Faceの公式モデルカードは、この配布物をテキストからラスター画像を生成する自己回帰モデルと説明し、同梱のNemotron-Labs-Image-Tokenizerで視覚トークンを画像へ復号するとしている。モデル単体の対象は画像生成。VisualCreation harnessは別コンポーネントとして案"
     },
     {
       "name": "P-H3の成人向け利用レポート（18+）",
@@ -55793,6 +55937,30 @@
       "summary": "Hugging Face Spacesで共有GPUを必要時に割り当て、利用後に解放するZeroGPUの仕組みと、利用・ホスト方法を説明する公式ドキュメント。"
     },
     {
+      "name": "Huihui DeepSeek V4.1 Flash 1017 Abliterated GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
+      "model": "huihui-ai/Huihui-DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "llama.cpp公式リリースb11870の記載から確認できるのはDeepSeek-V4.1-Flashアーキテクチャの追加までで、この配布物およびStrata/Unsloth各パッチを最新llama.cppで動作確認した記録は確認できない。配布者はStrata patchについて対象となるCoder版IQ2_XXSにユーザー自身で適用するよう記載している。モデルの実用性・再現性は未確認。",
+      "downloads": 253810,
+      "likes": 342,
+      "created": "2026-10-25",
+      "updated": "2026-11-08",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/support_huihui/status/2115853356933796183"
+      ],
+      "fetched_at": "2026-12-15T08:20:46.594390+00:00",
+      "path": "models/model-serving/huihui-ai-huihui-deepseek-v4.1-flash-1017-abliterated-gguf.md",
+      "summary": "配布者は、このモデルをDeepSeek-V4.1-Flash-1017をabliterationした「uncensored」版と説明している。これは配布者による説明であり、出力傾向や安全性を独立評価した結果ではない。GGUFの量子化ファイルを含み、モデルカードにはllama.cppでローカル実行する例がある。"
+    },
+    {
       "name": "Hyperflare MoE Offload Predictors",
       "genre": "model-serving",
       "url": "https://huggingface.co/local-inference-lab/hyperflare-offload-predictors",
@@ -55854,6 +56022,54 @@
       "signup_required": false,
       "path": "models/model-serving/ista-daslab-qwen3.8-flash-next-gsq-rco-gguf.md",
       "summary": "Qwen3.8-Flash-NextにGSQ-RCOを適用したGGUF量子化配布。体験記事の旧構成IQ3_Sは2分割で約77.9GiB。"
+    },
+    {
+      "name": "Inkblot-2-mini",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Ex0bit/Inkblot-2-mini",
+      "model": "Ex0bit/Inkblot-2-mini",
+      "license": "apache-2.0",
+      "downloads": 1941,
+      "likes": 82,
+      "created": "2026-11-26",
+      "updated": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークは配布者が記載した固定公開スライス（n=32〜300）での結果で、独立した第三者による再現は未実施とREADMEに記載。大規模な一般性能を示すものではない。モデルロード例は記載されているが、この確認では実行・実用性を検証していない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2126205331336540188"
+      ],
+      "fetched_at": "2026-12-15T08:32:38.993264+00:00",
+      "path": "models/model-serving/ex0bit-inkblot-2-mini.md",
+      "summary": "Hugging Faceモデルカードは、Inkblot-2-miniをThinking MachinesのInkling-2-Miniを編集したチェックポイントと説明し、Transformersでのテキスト生成・画像入力例と、vLLM/SGLangでサーバーとして起動する例を掲載しています。配布者のベンチマーク報告では"
+    },
+    {
+      "name": "Inkling-2-Mini GSQ-RCO GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "model": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "license": "apache-2.0",
+      "downloads": 445495,
+      "likes": 1181,
+      "created": "2026-11-26",
+      "updated": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の学習速度1.8〜3.1倍、VRAM約50%削減、精度低下なしという主張は、指定されたGGUFの推論性能を示すものではない。モデルカードが報告するIQ3_Sのベンチマークはreasoning effort xhighで測定された配布者の評価結果であり、独立検証ではない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/0x0SojalSec/status/2126481478288892402"
+      ],
+      "fetched_at": "2026-12-15T08:30:51Z",
+      "path": "models/model-serving/ista-daslab-inkling-2-mini-gsq-rco-gguf.md",
+      "summary": "Inkling-2-MiniをGSQとRCOでテンソルごとに異なる精度へ量子化した、標準GGUF形式のモデルをllama.cppで推論に利用できる。カード掲載のIQ3_Sは3.50 bpw、合計11.43 GB。配布者の評価では、AIME25・GPQA-Diamond・LiveCodeBench v6のタスク平均でベー"
     },
     {
       "name": "LLM推論システムを段階的に自作して学ぶ手順",
@@ -55987,6 +56203,30 @@
       "summary": "公式モデルカードによると、画面を観察し、キーボード・マウス操作を出力するゲームエージェント。Qwen3.5-9Bを基盤とし、720pの画面を毎秒5回入力、200ミリ秒ごとに操作を出力する構成と説明されている。Adaptive Thinking（必要に応じて推論）とInstant（操作のみ）の2モードを備える。ゲームを長"
     },
     {
+      "name": "MiniMax-M3.1-Flash-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/unsloth/MiniMax-M3.1-Flash-GGUF",
+      "model": "unsloth/MiniMax-M3.1-Flash-GGUF",
+      "license": "other",
+      "downloads": 50581,
+      "likes": 70,
+      "created": "2026-10-23",
+      "updated": "2026-10-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は2-bit版のサイズを143.9GB、評価でのtop-1 token agreementを91.5%と述べているが、モデルカード本文ではこの数値を確認できなかった。数値と実用上の効果は投稿者の主張として扱い、独立した再現結果とはみなさない。モデルカードの実行手順も実機では未検証。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/MiniMax_AI/status/2114815625310933277"
+      ],
+      "fetched_at": "2026-12-15T08:22:37.558126+00:00",
+      "path": "models/model-serving/unsloth-minimax-m3.1-flash-gguf.md",
+      "summary": "MiniMaxのM3.1-FlashをGGUF形式で量子化したモデル。モデルカードは、テキスト・画像・動画を入力しテキストを出力するマルチモーダルMoEモデルと説明している。llama.cppでローカルのOpenAI互換サーバーを起動する手順も掲載されている。"
+    },
+    {
       "name": "Mubit-Qwen4-35B-A3B-NGram-Memory-512",
       "genre": "model-serving",
       "url": "https://huggingface.co/MubitLabs/Mubit-Qwen4-35B-A3B-NGram-Memory-512",
@@ -56009,6 +56249,30 @@
       "fetched_at": "2026-12-15T07:51:31.286953+00:00",
       "path": "models/model-serving/mubitlabs-mubit-qwen4-35b-a3b-ngram-memory-512.md",
       "summary": "Qwen/Qwen4-35B-A3Bをベースに、512件の事実想起を目的としたチェックポイントと9.74 MBの疎なn-gramパッチを配布。配布者は512件の正規質問で想起率100%、未見の言い換え質問で90.5%、一般能力保持テスト6/6、50件の選択的消去に0.25 msと報告している。100%想起の評価はn-g"
+    },
+    {
+      "name": "Muse-Spark-Open-816B-A42B-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/unsloth/Muse-Spark-Open-816B-A42B-GGUF",
+      "model": "unsloth/Muse-Spark-Open-816B-A42B-GGUF",
+      "license": "other",
+      "downloads": 11411,
+      "likes": 79,
+      "created": "2026-09-19",
+      "updated": "2026-10-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者ガイドは2-bit版が256GBのRAM/VRAM/ユニファイドメモリで動くと説明する一方、同ページの必要メモリ表では2-bitが250–316GBとしている。量子化形式・モデルファイルごとの実使用量や実行条件は一律には確定できない。投稿の「Mac Studioで動作」は投稿者の主張であり、この候補の独立した動作確認としては扱っていない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/UnslothAI/status/2110789209867112779"
+      ],
+      "fetched_at": "2026-12-15T08:24:23.321575+00:00",
+      "path": "models/model-serving/unsloth-muse-spark-open-816b-a42b-gguf.md",
+      "summary": "Unslothのモデルカードは、816B総パラメータ・約42BアクティブのMoEモデルで、テキスト・画像・動画・音声を入力しテキストを出力、最大1Mトークンのコンテキストに対応すると説明している。カードはローカルでのllama.cpp、Transformers、vLLM、SGLang等の利用手順を掲載している。"
     },
     {
       "type": "link",
@@ -56037,6 +56301,78 @@
       "signup_required": "unknown",
       "path": "links/model-serving/https-build.nvidia.com.md",
       "summary": "NVIDIA API Catalogで公開モデルのホスト推論エンドポイントを探す案内。原チェックはKimi K3.1 Pro、DeepSeek V4.1 Flash、GLM-5.3-FlashのFree Endpoint表示を確認。"
+    },
+    {
+      "name": "NVIDIA Nemotron 3.5 Bolt 74B-A9B GGUF（Unsloth量子化版）",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF",
+      "model": "unsloth/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での動作・性能は独立検証していない。投稿者は24GB RAMで動くと述べるが、UnslothのガイドはIQ2_XXSの重みサイズ22GB、短いコンテキストでRAMまたはユニファイドメモリ約32GB（24～32GB）を目安とし、コンテキストやランタイムにより変動すると説明している。必要メモリは実行環境・設定に依存する。",
+      "downloads": 63334,
+      "likes": 108,
+      "created": "2026-10-14",
+      "updated": "2026-10-16",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/UnslothAI/status/2110753351545843811"
+      ],
+      "fetched_at": "2026-12-15T08:24:43.910631+00:00",
+      "path": "models/model-serving/unsloth-nvidia-nemotron-3.5-bolt-74b-a9b-gguf.md",
+      "summary": "配布ページは74B総パラメータ・9Bアクティブの視覚言語モデルとして紹介し、テキスト・画像・動画入力とテキスト出力、ツール呼び出しを記載している。Unslothのガイドにはllama.cppでGGUFを使い、テキスト、画像、動画を扱う手順がある。これらは提供者の説明であり、独立した性能測定ではない。"
+    },
+    {
+      "name": "NVIDIA Nemotron 3.5 Bolt E4B GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+      "model": "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+      "license": "other",
+      "downloads": 655690,
+      "likes": 260,
+      "created": "2026-10-23",
+      "updated": "2026-10-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は「6GB RAM」と表現しているが、UnslothのガイドではE4Bは約6GBのシステムRAMまたは約4GB VRAMの目安とし、Q4_K_Mの重みファイルは6.18GBと記載。実際の必要メモリはコンテキスト長と実行環境で変わる。これらは資料上の説明であり、実用性・再現性は未確認。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/UnslothAI/status/2113658964365971681"
+      ],
+      "fetched_at": "2026-12-15T08:23:06Z",
+      "path": "models/model-serving/unsloth-nvidia-nemotron-3.5-bolt-e4b-gguf.md",
+      "summary": "GGUF形式のNemotron 3.5 Bolt E4Bをローカル推論に利用できる。Hugging Faceのモデルカードにはllama.cppでのローカルサーバー起動とCLI推論の手順があり、Unslothは画像入力、マルチターンのツール呼び出し、設定可能な推論モード、最大64Kコンテキストを説明している。これらの機"
+    },
+    {
+      "name": "NVIDIA Nemotron 3.5 Super VL 120B A12B GGUF (Unsloth quantizations)",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF",
+      "model": "unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF",
+      "license": "other",
+      "downloads": 45556,
+      "likes": 80,
+      "created": "2026-10-14",
+      "updated": "2026-10-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「82GB RAMで実行可能」という条件は、確認した公式モデルカード・配布ページでは検証できません。ページ掲載の量子化ファイルは種類により約46.1～132GBで、追加のメモリ要件や実行環境を含む具体的な条件は不明です。投稿の「top-tier performance」も投稿者の評価で、独立測定としては確認していません。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/UnslothAI/status/2110753351545843811"
+      ],
+      "fetched_at": "2026-12-15T08:25:06.578438+00:00",
+      "path": "models/model-serving/unsloth-nvidia-nemotron-3.5-super-vl-120b-a12b-gguf.md",
+      "summary": "NVIDIAのモデルカードでは、テキスト・画像・動画を入力しテキストを出力する視覚言語モデルとして説明されています。文書理解、推論、コーディング、ツール利用、動画理解などの用途が記載されています。合計120B、活性パラメータ12Bで、コンテキスト長は最大1Mトークンとされています。これらはモデル提供者による説明です。"
     },
     {
       "name": "NVIDIA Nemotron-3.5-Bolt-E4B-4GB",
@@ -56109,6 +56445,30 @@
       "fetched_at": "2026-12-15T07:51:32.439426+00:00",
       "path": "models/model-serving/nex-agi-nex-n2.6.md",
       "summary": "Nex-AGIは、Nex-N2.6をGLM-5.3-Flashを基にしたマルチモーダルなエージェント向けモデルと説明しており、コンピューター操作、コーディング、ツールを使う長いタスク向けとしている。ページ記載のOSWorldなどのスコアや内部評価は提供者の報告値であり、独立実測ではない。"
+    },
+    {
+      "name": "NousResearch Arete-27B GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/bartowski/NousResearch_Arete-27B-GGUF",
+      "model": "bartowski/NousResearch_Arete-27B-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "RTX 3060での158Kコンテキスト、KVキャッシュ設定、速度の投稿記載は、この配布リポジトリや元モデルの公式カードでは確認できず、未検証。作者の評価値は作者自身の評価条件による報告で、独立評価としては扱わない。",
+      "downloads": 45634,
+      "likes": 59,
+      "created": "2026-11-06",
+      "updated": "2026-11-06",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120079722675593675"
+      ],
+      "fetched_at": "2026-12-15T08:33:25Z",
+      "path": "models/model-serving/bartowski-nousresearch_arete-27b-gguf.md",
+      "summary": "Arete-27BのGGUF量子化ファイルを配布するリポジトリ。READMEにはllama.cppやOllamaなどを使う例がある。モデルの用途と評価はNous Researchの元モデルカードに記載されている作者側の説明・報告。"
     },
     {
       "name": "Obit Mallard 1.0-27B",
@@ -56205,6 +56565,30 @@
       "fetched_at": "2026-12-15T08:08:05.346594+00:00",
       "path": "models/model-serving/conceptcountry-qwen-concept-27b.md",
       "summary": "作者のモデルカードは、Qwen3.8-27Bの9個のdown-projectionをweight-space programmingで編集した27Bパラメータモデルと説明している。作者の報告では、未編集モデルとの比較でGPQA Diamondが+4.3点、LiveCodeBench v6が+13.0点となり、think"
+    },
+    {
+      "name": "Qwen-Fixed-Chat-Templates",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/froggeric/Qwen-Fixed-Chat-Templates",
+      "model": "froggeric/Qwen-Fixed-Chat-Templates",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 1907,
+      "created": "2026-04-23",
+      "updated": "2026-09-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "互換性や不具合修正の効果は配布者の説明に基づき、独立した動作確認ではありません。対象モデルと推論エンジンの組み合わせごとの実用性・再現性は未確認です。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2120095634166333945"
+      ],
+      "fetched_at": "2026-12-15T08:32:49Z",
+      "path": "models/model-serving/froggeric-qwen-fixed-chat-templates.md",
+      "summary": "Qwen 3.5、3.6、3.8向けのJinjaチャットテンプレートを提供する。配布者は、複数の推論エンジンで利用でき、テンプレート描画、KVキャッシュ、ツール呼び出しなどに関する問題を修正すると説明している。これらの効果は独立検証されていない。"
     },
     {
       "name": "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
@@ -56786,6 +57170,28 @@
       "fetched_at": "2026-12-15T06:57:40.066489+00:00",
       "path": "models/model-serving/unsloth-gemma-4-e2b-it-qat-gguf.md",
       "summary": "Gemma 4 E2B instruction-tunedモデルのQAT GGUFを配布。モデルカードはGemma 4をテキスト・画像入力（E2Bでは音声入力も対応）とテキスト出力に対応するマルチモーダルモデルと説明している。これは配布者による説明であり、この候補の実機動作や個別性能の独立測定ではない。"
+    },
+    {
+      "name": "Unsloth Mistral Large 4 1T-A52B GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/unsloth/Mistral-Large-4-1T-A52B-GGUF",
+      "model": "unsloth/Mistral-Large-4-1T-A52B-GGUF",
+      "license": "other",
+      "downloads": 9746,
+      "likes": 57,
+      "created": "2026-10-29",
+      "updated": "2026-10-29",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/UnslothAI/status/2115812784189620265"
+      ],
+      "fetched_at": "2026-12-15T08:22:05Z",
+      "path": "models/model-serving/unsloth-mistral-large-4-1t-a52b-gguf.md",
+      "summary": "Unslothの説明では、Mistral Large 4のGGUF量子化モデルをローカルで実行でき、llama.cppでローカルのOpenAI互換サーバーを起動したり、ターミナルから推論したりできます。Unslothは、最小のUD-IQ1_Sを約233 GB、UD-IQ1_Mを約260 GBと記載しています。"
     },
     {
       "name": "Unsloth Qwen3.8-27B GGUF",
@@ -79458,6 +79864,30 @@
       "summary": "配布者の説明では、FLUNG 8Bは文章を128トークンのブロック単位で並列に更新しながら生成する、チャット向け言語フローモデル。配布者は既定設定で1回のforward passあたり4.8トークン、32ステップと早期停止を組み合わせた設定で最大6.5トークンと報告している。これは配布者の評価値であり、独立実測ではない"
     },
     {
+      "name": "GigaChat4-37B-A4B-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/AtomicChat/GigaChat4-37B-A4B-GGUF",
+      "model": "AtomicChat/GigaChat4-37B-A4B-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語対応の範囲は一次資料で確認できず不明。モデルカードは多言語会話を説明し、タグにはRussianとEnglishがあるが、日本語対応の明記は確認できない。GGUF配布ページに記載の利用条件は個人向け非商用ライセンス。実用・再現性は独立検証していない。",
+      "downloads": 9416,
+      "likes": 8,
+      "created": "2026-11-26",
+      "updated": "2026-11-27",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2126662392025170423"
+      ],
+      "fetched_at": "2026-12-15T08:28:39Z",
+      "path": "models/other/atomicchat-gigachat4-37b-a4b-gguf.md",
+      "summary": "GGUF形式のGigaChat 4 37B-A4Bをローカルで推論するための配布物。配布者はQ4_K_M、Q6_K、Q8_0のGGUFを掲載し、Q4_K_Mは23.25 GBと記載。公式モデルカードによると、37B総パラメータ・1トークンあたり4BアクティブのMoEモデルで、最大1,048,576トークンのコンテキスト"
+    },
+    {
       "name": "HauhauCS Gemma4-12B QAT Uncensored Balanced",
       "genre": "other",
       "url": "https://huggingface.co/HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced",
@@ -79480,6 +79910,30 @@
       "fetched_at": "2026-12-15T07:07:23.147078+00:00",
       "path": "models/other/hauhaucs-gemma4-12b-qat-uncensored-hauhaucs-balanced.md",
       "summary": "配布者は本モデルをGoogle Gemma 4 12Bを基にしたQAT・GGUF形式の調整モデルと説明し、テキスト生成に加えてmmprojファイルを併用した画像入力に対応すると記載。llama.cpp、vLLMなどでの利用例がある。配布者は拒否ベンチマーク結果や速度向上を報告しているが、独立した実測結果ではない。"
+    },
+    {
+      "name": "Huihui-GLM-5.3-abliterated-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/huihui-ai/Huihui-GLM-5.3-abliterated-GGUF",
+      "model": "huihui-ai/Huihui-GLM-5.3-abliterated-GGUF",
+      "license": "mit",
+      "downloads": 60075,
+      "likes": 101,
+      "created": "2026-10-29",
+      "updated": "2026-11-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードは安全性フィルタが大幅に低減され、機微または不適切な出力が生じうると説明している。出力の適切性は用途に応じて確認が必要。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/support_huihui/status/2116719947061809452"
+      ],
+      "fetched_at": "2026-12-15T08:20:55Z",
+      "path": "models/other/huihui-ai-huihui-glm-5.3-abliterated-gguf.md",
+      "summary": "配布者は、zai-org/GLM-5.3をabliterationしたGGUFモデルと、Unsloth版GGUFへ適用するパッチを掲載しています。モデルカードには、入力モデルに応じた重みの選択、対象レイヤーの範囲（--start-layer、--end-layer）とexpert ablation（--ablate-e"
     },
     {
       "name": "Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
@@ -79842,6 +80296,28 @@
       "fetched_at": "2026-12-15T07:18:08.082136+00:00",
       "path": "models/other/nex-agi-nex-n3-266b-base.md",
       "summary": "公式モデルカードによると、265.4B総パラメータ、トークンあたり13.8B活性化パラメータのMoEベースモデルで、最大1,048,576トークンのコンテキスト長に対応する。指示調整済みの会話モデルではなく、カードは後段のSFT/RLや評価用途を挙げている。"
+    },
+    {
+      "name": "Ornith-1.5-122B-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/unsloth/Ornith-1.5-122B-GGUF",
+      "model": "unsloth/Ornith-1.5-122B-GGUF",
+      "license": "mit",
+      "downloads": 1287835,
+      "likes": 119,
+      "created": "2026-10-20",
+      "updated": "2026-10-21",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ornith_/status/2112625802613547361"
+      ],
+      "fetched_at": "2026-12-15T08:24:19Z",
+      "path": "models/other/unsloth-ornith-1.5-122b-gguf.md",
+      "summary": "Ornith-1.5-122BのGGUF量子化モデル。配布ページには、llama.cppやOllamaなどでの実行例、およびOpenAI互換サーバーを通じた利用例が掲載されています。モデルカードは、ツール呼び出しや最大262,144トークンのコンテキストを説明しています。これらは配布元の説明であり、この候補についての独"
     },
     {
       "name": "Ornith-1.5-9B-uncensored-GGUF",
@@ -80260,6 +80736,28 @@
       "summary": "Qwen3.8-27Bの長名のGGUF配布。紹介の11.67GBはIQ2_Mファイルに一致し、他に複数の高ビット量子とmmprojがある。"
     },
     {
+      "name": "Qwen3.8-27B-QSA-Heretic-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/Kiyo1130/Qwen3.8-27B-QSA-Heretic-GGUF",
+      "model": "Kiyo1130/Qwen3.8-27B-QSA-Heretic-GGUF",
+      "license": "apache-2.0",
+      "downloads": 5111,
+      "likes": 5,
+      "created": "2026-11-24",
+      "updated": "2026-11-28",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Naritaasah1/status/2126546506975257081"
+      ],
+      "fetched_at": "2026-12-15T08:27:02Z",
+      "path": "models/other/kiyo1130-qwen3.8-27b-qsa-heretic-gguf.md",
+      "summary": "Qwen3.8-27B-QSAをHereticで処理したモデルのGGUF量子化版。モデルカードの説明ではHereticは拒否挙動を対象としており、同じ入力でも親モデルと異なる応答を返すことがある。v2はTrial #100のBF16チェックポイントから独立に量子化した版で、Q6_K、Q4_K_M、IQ4_XS、NVFP"
+    },
+    {
       "name": "Qwen4-35B-A3B GSQ-RCO GGUF",
       "genre": "other",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -80469,6 +80967,30 @@
       "summary": "配布者のモデルカードによると、Qwen3.5-27Bを基にしたマルチモーダル意思決定モデル。テキストまたはJSONと最大4枚の画像について名前付き質問に回答する。choiceは候補ごとの確率、noulはyes/no命題が真である確率を返し、scoreは低から高に並べた2〜10段階について各段階の確率と期待値を返す。"
     },
     {
+      "name": "Tencent Hy-MT3-30B-A3B-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF",
+      "model": "tencent/Hy-MT3-30B-A3B-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "必要な実行メモリ、推奨ハードウェア条件、実用速度は確認した資料に明記されていない。Tencentが報告する比較・効果は独立実測ではない。投稿の「普通のPCで高速動作」は裏付けを確認できない。",
+      "downloads": 159527,
+      "likes": 694,
+      "created": "2026-11-17",
+      "updated": "2026-11-27",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2126304659891687514"
+      ],
+      "fetched_at": "2026-12-15T08:30:53Z",
+      "path": "models/other/tencent-hy-mt3-30b-a3b-gguf.md",
+      "summary": "TencentのREADMEはHy-MT3を多言語テキスト翻訳モデルと説明し、用語や文体を指定する翻訳例、プレースホルダー等を含むゲーム翻訳の評価項目、OCRを介した画像翻訳への適用を紹介しています。GGUF配布READMEにはllama.cppのサーバーおよびCLIで使う手順があります。画像翻訳への言及はOCRを介す"
+    },
+    {
       "name": "Weekly CEO Letter by Avid",
       "genre": "other",
       "url": "https://x.ai/bot/Y973DvqudqHrT9ZNEFyTy",
@@ -80550,6 +81072,30 @@
       "fetched_at": "2026-11-26T07:21:04.661114+00:00",
       "path": "entries/other/bwhdx-brain-starter.md",
       "summary": "Markdownファイルを中心に、日次ノート、受信箱、原子的ノート、マップ、決定記録、任意の人間関係・プロジェクト管理を行うための構成を提供する。READMEによると、Obsidianの設定、テンプレート、Basesビュー、Claude Code向けスキルも含む。"
+    },
+    {
+      "name": "gemma-3-270m-it-heretic",
+      "genre": "other",
+      "url": "https://huggingface.co/AJ-Gonzalez/gemma-3-270m-it-heretic",
+      "model": "AJ-Gonzalez/gemma-3-270m-it-heretic",
+      "license": "gemma",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "拒否率とKL divergenceの数値は配布者が記載した評価結果で、独立検証は未確認。評価は指定データセットと設定に基づく。モデルカードは270Mパラメータゆえの一貫性・推論能力の制限と、拒否機能を安全フィルターとして利用できないことを記載している。",
+      "downloads": 1555,
+      "likes": 3,
+      "created": "2026-11-02",
+      "updated": "2026-11-02",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/27_bishal/status/2126619658203853287"
+      ],
+      "fetched_at": "2026-12-15T08:27:10.019543+00:00",
+      "path": "models/other/aj-gonzalez-gemma-3-270m-it-heretic.md",
+      "summary": "Gemma 3 270M ITを元に拒否動作を変更したテキスト生成モデル。モデルカードによると、Heretic 2.xのArbitrary-Rank AblationとTPEハイパーパラメータ探索で変更した。"
     },
     {
       "type": "model",
@@ -84968,6 +85514,30 @@
       "fetched_at": "2026-11-26T07:20:41.366937+00:00",
       "path": "entries/rag/flamingpanda101-second-brain-kit.md",
       "summary": "Claude Code の過去セッション、Obsidian の保管庫、任意の Gmail をローカルの SQLite 知識ベースに取り込み、キーワード検索で過去の作業やノートを探す。回答時に元の情報源へリンクする設計。Obsidian のノートはMarkdownファイルとして保管し、AIの書き込み先を 90 Agent"
+    },
+    {
+      "name": "Unsloth EmbeddingGemma 2 GGUF",
+      "genre": "rag",
+      "url": "https://huggingface.co/unsloth/embeddinggemma-2-GGUF",
+      "model": "unsloth/embeddinggemma-2-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「0.5GB RAM」は対象モデルの条件として一次資料で確認できない。UnslothガイドはGGUFの例で176 MBのファイルサイズを示すが、実行時RAM要件は確認できない。本文のコマンドや性能は実機で再現確認していない。",
+      "downloads": 76866,
+      "likes": 378,
+      "created": "2026-10-06",
+      "updated": "2026-10-07",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/UnslothAI/status/2107505698531868941"
+      ],
+      "fetched_at": "2026-12-15T08:25:37.931260+00:00",
+      "path": "models/rag/unsloth-embeddinggemma-2-gguf.md",
+      "summary": "Google DeepMindのEmbeddingGemma 2をGGUF形式で利用できる。モデルカードはテキスト（コードを含む）、画像、動画、音声を768次元の共通ベクトル空間に埋め込むモデルと説明し、検索、RAG、分類、クラスタリングなどを用途例に挙げている。これらはモデルカードの説明であり、この登録での独立評価で"
     },
     {
       "type": "article",
@@ -95244,6 +95814,30 @@
       "summary": "LTX-2.5 distilledのStage 1に適用し、テキストからの動画生成・画像からの動画生成で映像と音声を含む初段を8ステップから2ステップにするLoRA。Stage 1専用で、refinerには適用しない。配布者は実験的で、素早いプレビュー向けと説明している。"
     },
     {
+      "name": "MAGI-2-preview-NVFP4",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/colinb83/MAGI-2-preview-NVFP4",
+      "model": "colinb83/MAGI-2-preview-NVFP4",
+      "license": "apache-2.0",
+      "downloads": 183491,
+      "likes": 94,
+      "created": "2026-11-26",
+      "updated": "2026-11-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値と画質比較は配布者のREADME記載で、独立検証ではありません。記載の測定条件はRTX PRO 6000 Blackwell等に限られ、他の構成での動作・速度・画質は未確認です。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/LUMOSNET/status/2126770516119986621"
+      ],
+      "fetched_at": "2026-12-15T08:26:50.975695+00:00",
+      "path": "models/video-gen/colinb83-magi-2-preview-nvfp4.md",
+      "summary": "MAGI-2-previewの動画生成モデルをNVFP4形式の重みで利用できます。READMEによるとComfyUI用ファイルがあり、テキストからの動画生成、画像を使った動画生成、音声・動画の個別ガイダンスに対応するワークフローがノードパック側に用意されています。モデル作者はRTX PRO 6000 Blackwell"
+    },
+    {
       "name": "MiniMax H3 Temporal Upscaler 4x V2",
       "genre": "video-gen",
       "url": "https://huggingface.co/BobMcoy/MinimaxH3_Temporal_Upscaler4x",
@@ -95266,6 +95860,30 @@
       "fetched_at": "2026-12-15T06:52:55Z",
       "path": "models/video-gen/bobmcoy-minimaxh3_temporal_upscaler4x.md",
       "summary": "MiniMax H3向けの時間方向4倍潜在アップスケーラ。配布者は、17フレーム区画ごとに潜在空間で動きを評価し、静かな区画は1倍、動きに応じて2～4倍へ拡張すると説明している。V2には残像軽減用のDeGhostTemporalBridgeを追加したとの記載がある。これらは配布者の説明であり、独立した画質検証結果ではな"
+    },
+    {
+      "name": "MiniMax H3 Tri-PRISM TurboFusion",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
+      "model": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "マージ・量子化の数値や画質に関する記述はモデル作者の報告で、独立した実測ではありません。ファイルごとに必要なComfyUI版や対応ハードウェアが異なります。利用条件はMiniMax H3 Community Licenseと上流モデル等のライセンスを継承するとされています。",
+      "downloads": 0,
+      "likes": 272,
+      "created": "2026-11-24",
+      "updated": "2026-12-14",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/SlipperyGem/status/2126173342231331211"
+      ],
+      "fetched_at": "2026-12-15T08:33:58Z",
+      "path": "models/video-gen/oliviarossi-minimax-h3-sulphur3-10erosmax-singularityv2-triprism-turbofusion.md",
+      "summary": "作者のモデルカードでは、Sulphur-3、10Eros-Max 8stepTurbo、Singularity V2 (ref2va) の3-way mergeを基に、LightX2V Turbo-Fusion 8-stepとMMH3 Realism Sliderを組み込んだComfyUI用のMiniMax H3モデル"
     },
     {
       "name": "MiniMax H3 for ncnn Vulkan",
@@ -95704,6 +96322,30 @@
       ],
       "fetched_at": "2026-12-10T15:24:22.571175+00:00",
       "path": "articles/2026-09-17-author-settling-an-argument-about-minimax-h3-quants-with-a-number.md"
+    },
+    {
+      "name": "TE-PK-Minimax-H3（MiniMax H3向けテキストエンコーダー投影・LoRA群）",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Alissonerdx/TE-PK-Minimax-H3",
+      "model": "Alissonerdx/TE-PK-Minimax-H3",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "重みの実用性・再現性は独立に確認していない。類似度・R²・検証結果は配布者の報告。投稿にあるQwen/Gemma各モデルの対応範囲は、配布ページの現行一覧と版・重みごとに照合が必要。",
+      "downloads": 40795,
+      "likes": 181,
+      "created": "2026-11-26",
+      "updated": "2026-12-07",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/SD_Tutorial/status/2126239954049413246"
+      ],
+      "fetched_at": "2026-12-15T08:26:15Z",
+      "path": "models/video-gen/alissonerdx-te-pk-minimax-h3.md",
+      "summary": "配布ページは、Qwen系などのテキストエンコーダー出力をMiniMax H3向けに利用する投影・LoRA重みを掲載している。重みの種類や対象エンコーダーによって構成が異なり、テキスト専用とVision LoRA付きの別がある。類似度やR²などの値、および検証結果は配布者による報告で、独立に確認した性能ではない。"
     },
     {
       "type": "model",
