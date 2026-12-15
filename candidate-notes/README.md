@@ -12,6 +12,13 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2121562681069211693)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2121580706954653927)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/StarpowerTechnology/WVY-Blender-5m>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121580974672945441)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121580971980210397)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121579201669308659)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121577679606739450)
@@ -67,6 +74,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/sep_is_heim/status/2131951470862065938>。
+- [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2121581160103108799)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: roupiks の投稿](https://x.com/roupiks/status/2121547497571332434)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2132237670613205073)
@@ -102,6 +111,7 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2132656893885591652)
   - GitHub APIで元のリポジトリを確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/BobMcoy/MinimaxH3_Temporal_Upscaler4x>。
 - [X: gosrum の投稿](https://x.com/gosrum/status/2131973184509632995)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: genki_st2 の投稿](https://x.com/genki_st2/status/2131573000923447791)
@@ -116,8 +126,12 @@
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: freeman1266 の投稿](https://x.com/freeman1266/status/2132628271171002475)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: fhwofjow51260 の投稿](https://x.com/fhwofjow51260/status/2121581642456469596)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: double_burger_2 の投稿](https://x.com/double_burger_2/status/2121579381319729234)
   - 元画像を確認できず、画像内の内容は未検証です。
+- [X: dextune の投稿](https://x.com/dextune/status/2121581416488034493)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/armory3d/armory>。
 - [X: dextune の投稿](https://x.com/dextune/status/2121566318457430447)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121567318958371148)
