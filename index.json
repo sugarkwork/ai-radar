@@ -1,5 +1,5 @@
 {
-  "count": 3403,
+  "count": 3405,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5022,6 +5022,37 @@
       "fetched_at": "2026-12-07T06:37:16.089360+00:00",
       "path": "entries/3d-motion/isabella98liu-riganything.md",
       "summary": "READMEは、固定テンプレートを使わず多様な3Dアセットのスケルトンとスキニングを予測し、.glbまたは.objのメッシュからリギング済みGLBを出力する推論スクリプトを提供すると説明している。OBJはテクスチャなしで内部的にGLBへ変換される。機能の説明はREADMEに基づくもので、独立した性能評価ではない。"
+    },
+    {
+      "name": "vkgs",
+      "genre": "3d-motion",
+      "url": "https://github.com/jaesung-cs/vkgs",
+      "repo": "jaesung-cs/vkgs",
+      "license": "MIT",
+      "stars": 165,
+      "language": "C++",
+      "created": "2024-03-17",
+      "updated": "2026-11-07",
+      "forks": 21,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 4751,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値（RTX 4090で350+ FPS、Apple M2 Proで50+ FPS）はREADME記載の作者報告で、独立した実測結果ではない。READMEはプロジェクトを積極的には保守していないと記載。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/dextune/status/2121618908725620880"
+      ],
+      "fetched_at": "2026-12-15T18:21:21.128346+00:00",
+      "path": "entries/3d-motion/jaesung-cs-vkgs.md",
+      "summary": "事前学習済みのvanilla 3D Gaussian Splattingモデルを表示するVulkanビューア。可視点のみのソート・描画、深度バッファを使った不透明オブジェクトとの描画をREADMEが説明している。READMEには1600×900でRTX 4090 350+ FPS、Apple M2 Pro 50+ FP"
     },
     {
       "name": "Jiggle Physics",
@@ -30282,6 +30313,37 @@
       "last_release_at": "2026-11-20",
       "path": "entries/coding-agent/asymptote-labs-agent-beacon.md",
       "summary": "Claude Code、Codex、Cursor、OpenCodeなどの作業履歴を共通のイベント形式に正規化し、ローカルのJSONLに記録する。レビュー済みの知識はMCPやAgent Skillsを通じて後続のエージェントが参照できる。"
+    },
+    {
+      "name": "Spotify Portal AI Plugins",
+      "genre": "coding-agent",
+      "url": "https://github.com/spotify/portal-ai-plugins",
+      "repo": "spotify/portal-ai-plugins",
+      "license": "Apache-2.0",
+      "stars": 3581,
+      "language": "TypeScript",
+      "created": "2026-07-23",
+      "updated": "2026-12-15",
+      "forks": 285,
+      "open_issues": 13,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 56,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X投稿の「トークン費用を90%削減」という効果はREADMEで確認できず、独立した実測結果も確認していない。READMEはshuntをClaude Code限定と記載しているが、具体的な設定、対応するワーカーモデル、削減効果の測定条件はこの資料からは不明。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121615385766330843"
+      ],
+      "fetched_at": "2026-12-15T18:20:08.949661+00:00",
+      "path": "entries/coding-agent/spotify-portal-ai-plugins.md",
+      "summary": "公式READMEによると、Spotify PortalのClaude Code、Codex、Cursor、pi向けプラグイン。カタログや技術文書の検索、サービス概要の作成、Portal actionsの確認・実行などのワークフローを提供する。任意のshuntプラグインは、Claude Code向けに、I/O負荷の高い作"
     },
     {
       "name": "anything2explainer",
