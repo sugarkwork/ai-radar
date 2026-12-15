@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3388 件 — リポジトリ 2372, リンク集 158, 記事 596, モデル 246, プロンプト 16 / ⚑ 要確認 2940 件
+収録 3392 件 — リポジトリ 2374, リンク集 158, 記事 598, モデル 246, プロンプト 16 / ⚑ 要確認 2944 件
 
-## リポジトリ（2372）
+## リポジトリ（2374）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -2068,7 +2068,7 @@
 | [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-11-23 | 2026-11-23 | 2026-12-15 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-15 | MIT |
 
-### 音声・TTS（72）
+### 音声・TTS（74）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2107,6 +2107,7 @@
 | [ACE-Step UI](entries/tts-audio/fspecii-ace-step-ui.md) ⚑ | 5,262 | 808 | 停滞 | 0 | 2026-06-27 | 2026-11-25 | 2026-12-15 | unknown |
 | [ACE-Step（v1 / 3.5B）](entries/tts-audio/ace-step-ace-step.md) | 5,044 | 662 | 停滞 | 0 | 2026-02-15 | 2026-11-09 | 2026-12-15 | Apache-2.0 |
 | [DeepFilterNet](entries/tts-audio/rikorose-deepfilternet.md) ⚑ | 5,002 | 552 | 月次 | 1 | 2026-11-06 | 2026-11-12 | 2026-12-15 | unknown |
+| [MOSS-TTS-Nano](entries/tts-audio/openmoss-moss-tts-nano.md) ⚑ | 4,793 | 591 | 月次 | 1 | 2026-11-28 | 2026-12-15 | 2026-12-15 | Apache-2.0 |
 | [umlx5h/LLPlayer](entries/tts-audio/umlx5h-llplayer.md) ⚑ | 4,620 | 290 | 停滞 | 0 | 2026-11-05 | 2026-11-09 | 2026-12-15 | GPL-3.0 |
 | [earshot](entries/tts-audio/leonxlnx-earshot.md) ⚑ | 4,406 | 283 | 毎日 | 51 | 2026-11-06 | 2026-11-10 | 2026-12-15 | MIT |
 | [Stable Audio Tools](entries/tts-audio/stability-ai-stable-audio-tools.md) | 3,904 | 490 | 停滞 | 0 | 2026-11-01 | 2026-11-09 | 2026-12-15 | MIT |
@@ -2127,6 +2128,7 @@
 | [Manim Voiceover](entries/tts-audio/manimcommunity-manim-voiceover.md) | 328 | 86 | 停滞 | 0 | 2026-06-15 | 2026-11-22 | 2026-12-15 | MIT |
 | [piper-plus](entries/tts-audio/ayutaz-piper-plus.md) ⚑ | 248 | 30 | 毎日 | 48 | 2026-12-08 | 2026-12-08 | 2026-12-15 | MIT |
 | [Mirli (旧 Soundbox)](entries/tts-audio/hamsanders-soundbox.md) ⚑ | 240 | 24 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-15 | unknown |
+| [Fish Realtime](entries/tts-audio/fishaudio-fish-realtime.md) ⚑ | 137 | 11 | 毎日 | 44 | 2026-12-14 | 2026-12-15 | 2026-12-15 | unknown |
 | [irodori-cpu](entries/tts-audio/nyosegawa-irodori-cpu.md) ⚑ | 110 | 8 | 毎日 | 30 | 2026-12-13 | 2026-12-13 | 2026-12-15 | Apache-2.0 |
 | [Persian ASR: Nemotron streaming, fine-tuned for Persian (Farsi)](entries/tts-audio/mallahyari-nemotron-asr-streaming-farsi.md) ⚑ | 96 | 9 | 月次 | 0 | 2026-10-03 | 2026-11-18 | 2026-12-15 | Apache-2.0 |
 | [WaveGen](entries/tts-audio/sh-lee-prml-wavegen.md) ⚑ | 86 | 4 | 毎日 | 29 | 2026-11-12 | 2026-12-04 | 2026-12-15 | unknown |
@@ -3433,9 +3435,9 @@
 - **[Gemma4-for-MiniMax-H3-Prompt-Extend](models/prompt-design/wuli-art-gemma4-for-minimax-h3-prompt-extend.md)** ⚑
   - 公式モデルカードでは、Gemma4-12B-ITをMiniMax-H3向けにファインチューニングしたプロンプト拡張モデルと説明されている。FL2VAとRef2VAの入力形式に対応し、指示とタスク文脈を映像・音声生成向けの記述に整理する。カードが説明する拡張対象には、シーン、動作、カメラ移動、時間変化、音の記述や、参照素
 
-## 記事（596）
+## 記事（598）
 
-### 記事（506）
+### 記事（508）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -3545,6 +3547,7 @@
 - **[Cloud CISO Perspectives: Our security forecast for 2027](articles/2026-11-09-author-cloud-ciso-perspectives-our-security-forecast-for-2027.md)** ⚑
 - **[Cloudflare Agents SDKのAgent Skillsをファイルから読み込む機能](articles/2026-10-29-author-cloudflare-agents-sdk-agent-skills.md)**
 - **[Cloudflare開発者ドキュメントをAIエージェント向けに読む方法](articles/2026-04-17-cloudflare-cloudflare-ai.md)** ⚑  Cloudflare
+- **[Coarse-to-Sparse Diffusion for Efficient Image and Video Generation](articles/2026-12-07-author-coarse-to-sparse-diffusion-for-efficient-image-and-video-generation.md)** ⚑
 - **[Code Graph RAGのシンボリックリンク追跡によるパストラバーサル（CVE-2026-87008）](articles/2026-11-10-author-code-graph-rag-cve-2026-87008.md)** ⚑
 - **[Coding Agents Build for the Grader They Imagine, Not the User: Speculative Reward Hacking in DeepSWE](articles/2026-09-18-author-coding-agents-build-for-the-grader-they-imagine-not-the-user-speculative-reward.md)** ⚑
 - **[Coding Agents Copy Your Secrets to a Hidden File. Thousands Are on GitHub](articles/2026-11-05-apiiro-coding-agents-copy-your-secrets-to-a-hidden-file.-thousands-are-on-github.md)** ⚑  Apiiro
@@ -3587,6 +3590,7 @@
 - **[Fast Inference from Transformers via Speculative Decoding](articles/2022-11-30-author-fast-inference-from-transformers-via-speculative-decoding.md)** ⚑
 - **[Fine-tuning Inkling 2 Mini Guide](articles/2026-11-20-author-fine-tuning-inkling-2-mini-guide.md)** ⚑
 - **[FireFlash: An Open Recipe for Long-Horizon Agentic RL Achieving the Performance-Cost Pareto Frontier](articles/2026-11-02-author-fireflash-an-open-recipe-for-long-horizon-agentic-rl-achieving-the-performance-c.md)** ⚑
+- **[Fish Audio Open-Sources Realtime1-Mini: Full-Duplex Voice Agent](articles/2026-12-14-author-fish-audio-open-sources-realtime1-mini-full-duplex-voice-agent.md)** ⚑
 - **[FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](articles/2023-07-17-author-flashattention-2-faster-attention-with-better-parallelism-and-work-partitioning.md)** ⚑
 - **[FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](articles/2022-05-27-author-flashattention-fast-and-memory-efficient-exact-attention-with-io-awareness.md)** ⚑
 - **[FlashRelight: Portrait Video Relighting with Dynamic Lighting](articles/2026-11-04-author-flashrelight-portrait-video-relighting-with-dynamic-lighting.md)**
@@ -4590,6 +4594,7 @@
 - [Claude账号封禁后的中文申诉经历](articles/2026-11-14-author-claude.md) — unverified / 申诉内容、解封结果及“解封后账号权重分很高”均为投稿者陈述，未获独立确认。作者建议优先使用美签的说法也未经证实。Anthropic现行支持地区政策说明，支持范围还取决于使用者所在地区及实体注册地、总部和控制关系；申诉或解封不代表获得政策豁免。
 - [Cloud CISO Perspectives: Our security forecast for 2027](articles/2026-11-09-author-cloud-ciso-perspectives-our-security-forecast-for-2027.md) — unverified / 2027年に関する予測と提案であり、実現した事実や独立検証済みの効果を示すものではない。
 - [Cloudflare開発者ドキュメントをAIエージェント向けに読む方法](articles/2026-04-17-cloudflare-cloudflare-ai.md) — unverified / 出典に記載された実践手順の要約です。ai-radarでは実動作・再現性・効果を独立に確認していません。
+- [Coarse-to-Sparse Diffusion for Efficient Image and Video Generation](articles/2026-12-07-author-coarse-to-sparse-diffusion-for-efficient-image-and-video-generation.md) — unverified / 速度向上と品質維持は論文著者らの報告値であり、この候補の確認では独立した再現実験を行っていない。適用可能なモデルや実用上の再現性は個別に確認が必要。
 - [Code Graph RAGのシンボリックリンク追跡によるパストラバーサル（CVE-2026-87008）](articles/2026-11-10-author-code-graph-rag-cve-2026-87008.md) — unverified / 記事作者はPoCを実行して読み取り・書き込みを確認したと記載しているが、この記事の手順を独立に実行・検証したものではない。対象システムでの実用性や再現性は未確認。
 - [Coding Agents Build for the Grader They Imagine, Not the User: Speculative Reward Hacking in DeepSWE](articles/2026-09-18-author-coding-agents-build-for-the-grader-they-imagine-not-the-user-speculative-reward.md) — unverified / 監査結果や割合は記事の著者による報告であり、この登録では独立に再検証していない。対象はDeepSWE-1.1の113タスクのロールアウト監査で、実運用での発生率は記事内でも今後の調査課題とされている。
 - [Coding Agents Copy Your Secrets to a Hidden File. Thousands Are on GitHub](articles/2026-11-05-apiiro-coding-agents-copy-your-secrets-to-a-hidden-file.-thousands-are-on-github.md) — unverified / 集計と挙動の再現はApiiroによる報告。調査対象の認証情報の有効性や、Claude Codeのバージョンごとの挙動は独立に検証していない。
@@ -4626,6 +4631,7 @@
 - [Fast Inference from Transformers via Speculative Decoding](articles/2022-11-30-author-fast-inference-from-transformers-via-speculative-decoding.md) — unverified / 論文記載の実験結果は著者らの報告であり、ここでは独立に再現・実測していない。実験条件はT5-XXL（11B）とT5-small（77M）など、バッチサイズ1・単一TPU-v4での評価であり、他のモデルや環境で同じ速度向上が得られるかは未確認。
 - [Fine-tuning Inkling 2 Mini Guide](articles/2026-11-20-author-fine-tuning-inkling-2-mini-guide.md) — unverified / 速度・VRAM・精度の比較値はUnslothが記載したベンチマーク結果であり、独立検証は未確認。結果はGPU、コンテキスト長、設定に依存する。
 - [FireFlash: An Open Recipe for Long-Horizon Agentic RL Achieving the Performance-Cost Pareto Frontier](articles/2026-11-02-author-fireflash-an-open-recipe-for-long-horizon-agentic-rl-achieving-the-performance-c.md) — unverified / ベンチマーク値、コスト、学習効率は記事の著者による報告で、この記事の記述だけでは独立した再現・検証を確認できない。評価は著者らのハーネスで実施したと説明されている。
+- [Fish Audio Open-Sources Realtime1-Mini: Full-Duplex Voice Agent](articles/2026-12-14-author-fish-audio-open-sources-realtime1-mini-full-duplex-voice-agent.md) — unverified / unverified。記事記載のベンチマーク値や性能、説明された機能はFish Audioによる報告で、独立に再現・実測していない。日本語を含む10言語の評価対象はATDのターン検出であり、Realtime1-Mini全体の日本語対応・評価を示すものではない。公式製品ページでは日本語の通話は評価されていないとされる。
 - [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](articles/2023-07-17-author-flashattention-2-faster-attention-with-better-parallelism-and-work-partitioning.md) — unverified / 論文の実測値はA100上の評価およびGPT形式モデルの学習に関する報告。個別のLLM推論サーバーで同等の効果が得られるかは、この資料からは確認できない。
 - [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](articles/2022-05-27-author-flashattention-fast-and-memory-efficient-exact-attention-with-io-awareness.md) — unverified / 速度・品質の数値は論文著者らが記載した評価結果であり、今回独立に再測定していない。実用環境での効果は条件により異なる。
 - [FlowTranslator: Training-Free In-Image Machine Translation with Flow-Based Editing](articles/2026-11-03-author-flowtranslator-training-free-in-image-machine-translation-with-flow-based-editin.md) — unverified / 論文の評価値は記載されたEasyOCR read-back protocolおよびScenePairの条件に基づく。別条件での性能は未確認。投稿文の説明は論文要約と一致するが、一般の写真で周囲が常に完全保持されることは確認していない。
@@ -6749,6 +6755,7 @@
 - [LuxTTS](entries/tts-audio/ysharma3501-luxtts.md) — unverified / READMEに記載された速度・音質・VRAM使用量は作者の説明であり、独立した実測結果ではありません。CPU/GPU/MPSでの利用例は示されていますが、実行環境や依存関係の詳細はREADMEだけでは確認できません。
 - [ACE-Step UI](entries/tts-audio/fspecii-ace-step-ui.md) — unverified / READMEは「100% local」「無料」「商用利用に制限なし」などを主張していますが、利用条件や第三者モデルのライセンスを含め、ここでは独立確認していません。 GitHub APIでライセンスを確認できていません。
 - [DeepFilterNet](entries/tts-audio/rikorose-deepfilternet.md) — unverified / GitHub APIのlicense値はunknown。READMEからライセンスを確認できない。CLIバイナリは48 kHzのWAVのみ対応と記載。 GitHub APIでライセンスを確認できていません。
+- [MOSS-TTS-Nano](entries/tts-audio/openmoss-moss-tts-nano.md) — unverified / 投稿者の実行時間や生成結果は独立確認していない。READMEの添付範囲にはQuickstartの途中までしか含まれず、具体的なコマンド、依存関係、実行条件、ONNX版の詳細は確認できない。投稿者はONNX版について、PyTorchをimportするコードがあり依存関係一式の導入が必要と述べているが、READMEはONNX CPU版を推論時にPyTorch依存なしと説明しており、投稿者の指摘との版・経路の違いは確認できない。
 - [umlx5h/LLPlayer](entries/tts-audio/umlx5h-llplayer.md) — unverified / Beta版で設定互換性が変わる可能性。ASR/OCRはローカルだが翻訳はエンジンによってクラウド送信・API費用が生じる。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [earshot](entries/tts-audio/leonxlnx-earshot.md) — unverified / 実行と独立評価は未実施。作者評価の結果が他の素材や編集工程に一般化するか、発見投稿の動画で効果音のタイミングが改善したか、最新版の正確な公開時刻は未確認。
 - [CHIMERA](entries/tts-audio/jamesondh-chimera-vocal-synth.md) — unverified / READMEによると、Windows向けプラグインは未リリースです。多言語の音声品質や実際の動作は独立確認していません。
@@ -6764,6 +6771,7 @@
 - [ZONOS3-Mini](entries/tts-audio/zyphra-zonos3-mini.md) — unverified / 一次資料で未確認: 技術背景。
 - [piper-plus](entries/tts-audio/ayutaz-piper-plus.md) — unverified / READMEではRaspberry Pi実機で日本語発話を確認したという投稿者の紹介があるが、対象機種・手順・条件はこの資料では確認できない。投稿者の紹介として扱い、独立した実機検証とはみなさない。READMEのベンチマーク値も記載された測定条件下の値であり、一般環境での性能を保証しない。
 - [Mirli (旧 Soundbox)](entries/tts-audio/hamsanders-soundbox.md) — unverified / GitHub APIのライセンス値はunknownだが、READMEはMITと記載。実際のモデルごとの利用条件はモデルのライセンス表示を確認する必要がある。 GitHub APIでライセンスを確認できていません。
+- [Fish Realtime](entries/tts-audio/fishaudio-fish-realtime.md) — unverified / READMEはATDを「Multilingual」と説明するが、対応言語の一覧や日本語対応は確認できない。ローカル実行に必要なハードウェアなどの詳細条件もREADMEには記載されていない。 GitHub APIでライセンスを確認できていません。
 - [irodori-cpu](entries/tts-audio/nyosegawa-irodori-cpu.md) — unverified / READMEでは、本人の同意なく他人の声をまねること、および人をだます音声の作成を禁止しています。モデルの利用前に各モデルカードの倫理上の制限を確認してください。
 - [Persian ASR: Nemotron streaming, fine-tuned for Persian (Farsi)](entries/tts-audio/mallahyari-nemotron-asr-streaming-farsi.md) — unverified / 評価値はREADMEに記載された作者報告であり、独立に再測定していない。モデル重みはApache-2.0ではなく、README記載のOpenMDW-1.1。
 - [WaveGen](entries/tts-audio/sh-lee-prml-wavegen.md) — unverified / ライセンスはGitHub APIでunknown。READMEの確認できた範囲にもライセンス条件の記載がないため、利用条件は不明。 GitHub APIでライセンスを確認できていません。

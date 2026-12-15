@@ -1,5 +1,5 @@
 {
-  "count": 3388,
+  "count": 3392,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17878,6 +17878,24 @@
       "path": "articles/2026-04-17-cloudflare-cloudflare-ai.md"
     },
     {
+      "name": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.10446",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度向上と品質維持は論文著者らの報告値であり、この候補の確認では独立した再現実験を行っていない。適用可能なモデルや実用上の再現性は個別に確認が必要。",
+      "type": "article",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2132638732948025586"
+      ],
+      "fetched_at": "2026-12-15T11:40:05.698998+00:00",
+      "path": "articles/2026-12-07-author-coarse-to-sparse-diffusion-for-efficient-image-and-video-generation.md"
+    },
+    {
       "name": "Code Graph RAGのシンボリックリンク追跡によるパストラバーサル（CVE-2026-87008）",
       "genre": "article",
       "url": "https://dailycve.com/code-graph-rag-path-traversal-cve-2026-87008-high-dc-nov2026-4311/",
@@ -18625,6 +18643,24 @@
       ],
       "fetched_at": "2026-11-20T05:09:40.918666+00:00",
       "path": "articles/2026-11-02-author-fireflash-an-open-recipe-for-long-horizon-agentic-rl-achieving-the-performance-c.md"
+    },
+    {
+      "name": "Fish Audio Open-Sources Realtime1-Mini: Full-Duplex Voice Agent",
+      "genre": "article",
+      "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事記載のベンチマーク値や性能、説明された機能はFish Audioによる報告で、独立に再現・実測していない。日本語を含む10言語の評価対象はATDのターン検出であり、Realtime1-Mini全体の日本語対応・評価を示すものではない。公式製品ページでは日本語の通話は評価されていないとされる。",
+      "type": "article",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132600932290695618"
+      ],
+      "fetched_at": "2026-12-15T11:41:48.201961+00:00",
+      "path": "articles/2026-12-14-author-fish-audio-open-sources-realtime1-mini-full-duplex-voice-agent.md"
     },
     {
       "name": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
@@ -87306,6 +87342,37 @@
       "summary": "DeepFilterNetは、48 kHzフルバンド音声向けの音声強調フレームワーク。READMEは、ノイズのあるWAVファイルを処理するCLI、Python API、学習・評価・可視化機能、およびリアルタイムのノイズ抑制に使うLADSPAプラグインを案内している。CLIで対応する入力はサンプリングレート48 kHzの"
     },
     {
+      "name": "MOSS-TTS-Nano",
+      "genre": "tts-audio",
+      "url": "https://github.com/OpenMOSS/MOSS-TTS-Nano",
+      "repo": "OpenMOSS/MOSS-TTS-Nano",
+      "license": "Apache-2.0",
+      "stars": 4793,
+      "language": "Python",
+      "created": "2026-04-10",
+      "updated": "2026-11-28",
+      "forks": 591,
+      "open_issues": 32,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 59670,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の実行時間や生成結果は独立確認していない。READMEの添付範囲にはQuickstartの途中までしか含まれず、具体的なコマンド、依存関係、実行条件、ONNX版の詳細は確認できない。投稿者はONNX版について、PyTorchをimportするコードがあり依存関係一式の導入が必要と述べているが、READMEはONNX CPU版を推論時にPyTorch依存なしと説明しており、投稿者の指摘との版・経路の違いは確認できない。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NkaNkOMG/status/2132715741489348650"
+      ],
+      "fetched_at": "2026-12-15T11:42:56.205400+00:00",
+      "path": "entries/tts-audio/openmoss-moss-tts-nano.md",
+      "summary": "公式READMEは、MOSS-TTS-Nanoを0.1Bパラメータの多言語音声生成モデルと説明し、音声クローニング、ストリーミング生成、48 kHz・2チャンネル出力を機能として挙げています。CPUでの利用とローカルデモにも対応するとしています。"
+    },
+    {
       "type": "repo",
       "name": "umlx5h/LLPlayer",
       "genre": "tts-audio",
@@ -87932,6 +87999,37 @@
       "fetched_at": "2026-11-22T16:19:38.433409+00:00",
       "path": "entries/tts-audio/hamsanders-soundbox.md",
       "summary": "音響効果・環境音、インストゥルメンタル、歌詞付きの歌、音声、ボイスクローン、音声変換を生成する。タイムライン上で複数トラックを編集し、MIDIやミックスダウンも扱える。MCPサーバーには24個のツールがあるとREADMEに記載。"
+    },
+    {
+      "name": "Fish Realtime",
+      "genre": "tts-audio",
+      "url": "https://github.com/fishaudio/fish-realtime",
+      "repo": "fishaudio/fish-realtime",
+      "license": "unknown",
+      "stars": 137,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "forks": 11,
+      "open_issues": 2,
+      "commits_30d": 44,
+      "commit_cadence": "daily",
+      "commits_90d": 44,
+      "size_kb": 3417,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはATDを「Multilingual」と説明するが、対応言語の一覧や日本語対応は確認できない。ローカル実行に必要なハードウェアなどの詳細条件もREADMEには記載されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132600932290695618"
+      ],
+      "fetched_at": "2026-12-15T11:42:10.948672+00:00",
+      "path": "entries/tts-audio/fishaudio-fish-realtime.md",
+      "summary": "READMEによると、Realtime1-Mini-Thinkerは音声を中間のASR文字起こしなしで逐次処理し、応答文やツール呼び出しを出力する。ATDは320 msごとに会話ターンの状態を判定する。READMEは、これらを用いる小規模な全二重音声エージェントの参照実装をrealtime/に案内している。"
     },
     {
       "name": "irodori-cpu",
