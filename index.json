@@ -1,5 +1,5 @@
 {
-  "count": 3214,
+  "count": 3237,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42667,6 +42667,30 @@
       "summary": "キャラクター画像とポーズ参照画像を使い、参照画像2のポーズ・表情・構図をキャラクター画像1に適用するワークフローを提供する。手持ちオブジェクトの配置や手との接触を移す版、キャラクターのポーズと構図を保って衣装を適用する版もある。README記載の説明であり、出力はseed・モデル・参照画像によって変わる。"
     },
     {
+      "name": "AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
+      "model": "AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
+      "license": "apache-2.0",
+      "downloads": 535107,
+      "likes": 952,
+      "created": "2026-10-09",
+      "updated": "2026-10-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用・再現性は未確認。拒否率や画像評価値は配布者AtomicChatの自己報告で、独立検証ではない。配布者自身も、画像プロンプト45件・1シードで変更前後の出力に差がなかったと説明しており、「画像生成の無検閲効果」は確認されていない。入力画像編集時の視覚特徴経路には編集が及ばず、ComfyUI、Mac、非Turboデノイザーでは未実行との記載がある。指定リポジトリのカードはApache-2.0を掲げるが、組み合わせるTurboデノイザーはQwen Research Licenseであり、別コンポーネントのライセンス条件を混同しないこと。投稿本文の「無料・カード不要」はこのローカル配布物の利用条件として確認できず、API提供とも区別が必要。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121315359525617857"
+      ],
+      "fetched_at": "2026-12-15T07:08:29.424560+00:00",
+      "path": "models/image-gen/atomicchat-qwen-image-2.1-turbo-uncensored-gguf.md",
+      "summary": "Qwen-Image-2.1-Turbo向けのQwen3-VL-8B-InstructテキストエンコーダーをGGUF形式で配布。モデルカードはstable-diffusion.cppでのローカル画像生成と、llama.cppでエンコーダーをチャットモデルとして使う方法を掲載している。作者によれば変更したのはエンコーダー"
+    },
+    {
       "type": "model",
       "name": "Cactus-Compute/mirage",
       "genre": "image-gen",
@@ -43121,6 +43145,30 @@
       "path": "articles/2026-11-14-author-minimax-h3-image-rtx-4070-12gb.md"
     },
     {
+      "name": "MiniMaxImage_hdr_diffusers_vae",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Felldude/MiniMaxImage_hdr_diffusers_vae",
+      "model": "Felldude/MiniMaxImage_hdr_diffusers_vae",
+      "license": "bigscience-openrail-m",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード掲載の比較結果（PSNR、SSIM、色差、勾配エネルギー等）と画質向上の説明は配布者の報告であり、評価条件や実用上の再現性は独立に確認されていない。掲載のDiffusers例がこのVAEをMiniMax-H3の再構成にどう組み込むかは明確でない。",
+      "downloads": 970,
+      "likes": 24,
+      "created": "2026-11-10",
+      "updated": "2026-11-10",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/wildmindai/status/2121373897991847985"
+      ],
+      "fetched_at": "2026-12-15T07:04:15Z",
+      "path": "models/image-gen/felldude-minimaximage_hdr_diffusers_vae.md",
+      "summary": "MiniMax-H3の画像再構成・強調向けHDR VAEとして配布されている。モデルカードは、ベースVAEとの比較で勾配エネルギーや高周波成分の保持が増えたと説明する一方、画素誤差や色差はベースVAEの方が小さいと報告している。これらは配布者掲載の評価結果であり、独立検証済みの効果ではない。"
+    },
+    {
       "type": "link",
       "name": "Napkin AI",
       "genre": "image-gen",
@@ -43174,6 +43222,30 @@
       "source_post": "https://x.com/taki_auto/status/2119361830271512581",
       "amplifiers": [],
       "path": "articles/2026-11-08-taki_auto-p-h3-adult-report.md"
+    },
+    {
+      "name": "P-Q-Image-2.1-Remove-Object-Comfy",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/PrunaAI/P-Q-Image-2.1-Remove-Object-Comfy",
+      "model": "PrunaAI/P-Q-Image-2.1-Remove-Object-Comfy",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。配布者が説明する効果や手順の実用性・再現性は独立検証していない。Qwen RESEARCH LICENSE AGREEMENTの利用制限が適用され、6/8ステップ版には別途PrunaAIの蒸留LoRAも必要で、その条件も確認すること。",
+      "downloads": 0,
+      "likes": 22,
+      "created": "2026-11-10",
+      "updated": "2026-12-14",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2121288732963709323"
+      ],
+      "fetched_at": "2026-12-15T07:13:49Z",
+      "path": "models/image-gen/prunaai-p-q-image-2.1-remove-object-comfy.md",
+      "summary": "Qwen-Image-2.1用の物体除去LoRAとComfyUIワークフローを収録。配布者の説明では、マスクまたは指示文で指定した物体を除去し、背後を補完する用途。6または8ステップ版では対応する蒸留LoRAと組み合わせて使用する。記載された効果は配布者の説明であり、独立検証していない。"
     },
     {
       "type": "link",
@@ -54779,6 +54851,54 @@
       "summary": "単一のNVIDIA GeForce RTX 5090またはTesla V100上で、明示的に登録されたQwenチェックポイントを推論するC++/CUDAエンジン。テキスト・画像・動画を含むプロンプトに対応し、ローカルCLIまたはOpenAI/Anthropic互換HTTP APIから利用できる。ランタイムは単一GPU・"
     },
     {
+      "name": "Adaptive-Looped-Qwen4-35B-A3B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/rapid-mlx/Adaptive-Looped-Qwen4-35B-A3B",
+      "model": "rapid-mlx/Adaptive-Looped-Qwen4-35B-A3B",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 48,
+      "created": "2026-12-09",
+      "updated": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・メモリ使用量・互換性などの数値はモデルカード上の配布者の報告で、独立した再現確認は未確認。利用者側の環境での実用性も未確認。READMEに対応自然言語の明記がなく、日本語対応は不明。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/rapidmlx/status/2131098294743150899"
+      ],
+      "fetched_at": "2026-12-15T07:13:42Z",
+      "path": "models/model-serving/rapid-mlx-adaptive-looped-qwen4-35b-a3b.md",
+      "summary": "公式モデルカードは、Qwen4-35B-A3Bの中央16層を複数回通すtest-time latent depth scalingを説明している。Adaptive Fast Gearではトークンごとに1～3回のパスを選び、Max-Depth Gearでは3パスを実行すると記載。vLLM、SGLang、Transform"
+    },
+    {
+      "name": "Adaptive-Looped-Qwen4-35B-A3B-4bit-MLX",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/rapid-mlx/Adaptive-Looped-Qwen4-35B-A3B-4bit-MLX",
+      "model": "rapid-mlx/Adaptive-Looped-Qwen4-35B-A3B-4bit-MLX",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード記載のベンチマーク、性能・メモリ値、動作条件は独立に検証していない。実用時の再現性は未確認。",
+      "downloads": 974,
+      "likes": 11,
+      "created": "2026-12-09",
+      "updated": "2026-12-13",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/rapidmlx/status/2131098294743150899"
+      ],
+      "fetched_at": "2026-12-15T07:13:43Z",
+      "path": "models/model-serving/rapid-mlx-adaptive-looped-qwen4-35b-a3b-4bit-mlx.md",
+      "summary": "配布者の説明では、Apple Silicon向け4-bit MLXモデルにループアダプターを組み合わせ、トークンごとに計算深度を調整する推論を提供する。モデルカードはAdaptive Fast Gear、最大深度の実行、ループなしの比較実行を案内している。性能向上やメモリ使用量の数値は配布者のベンチマーク報告であり、独"
+    },
+    {
       "name": "Boole-32B-A2.5B-Preview-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/precision-numerics/Boole-32B-A2.5B-Preview-GGUF",
@@ -54887,6 +55007,30 @@
       "fetched_at": "2026-12-15T07:00:40Z",
       "path": "models/model-serving/edge0-edge0-145b-q3k.md",
       "summary": "配布ページと公式READMEによると、Edge0-145B Q3_Kはedge0-strataエンジン上でローカル推論でき、edge0-inferのserveコマンドでローカルAPIサーバー、chatコマンドで対話を起動できます。配布者はRTX 5090 D 24 GBでの速度値とベンチマーク結果を掲載しています。"
+    },
+    {
+      "name": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
+      "model": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
+      "license": "gemma",
+      "downloads": 624235,
+      "likes": 1722,
+      "created": "2026-04-02",
+      "updated": "2026-04-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「0/465 Refusals」は配布者の自己申告で、評価条件や独立検証は確認できない。ページ本文は4B parametersと記す一方、Hugging Faceのモデル情報表示は8B paramsとしており、パラメータ数の表示に食い違いがある。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121315359525617857"
+      ],
+      "fetched_at": "2026-12-15T07:09:31.292563+00:00",
+      "path": "models/model-serving/hauhaucs-gemma-4-e4b-uncensored-hauhaucs-aggressive.md",
+      "summary": "Gemma 4 E4B-ITを基にしたGGUF形式のモデルとして配布され、複数の量子化ファイルが掲載されている。配布者は拒否応答を抑えた「Aggressive」版と説明し、「0/465 Refusals」と記載しているが、これは配布者の報告であり、独立した性能確認ではない。"
     },
     {
       "name": "Hugging Face Spaces ZeroGPU 公式ドキュメント",
@@ -55143,6 +55287,52 @@
       "summary": "配布元は、Qwen/Qwen4-35B-A3Bを基にした、拒否応答を除去したゼロLoRA改変モデルとして説明している。Hugging FaceのモデルカードにはTransformers、llama.cpp、vLLM、SGLang、Ollamaなどを使うロード・推論手順がある。"
     },
     {
+      "name": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
+      "model": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
+      "license": "apache-2.0",
+      "downloads": 3540045,
+      "likes": 1103,
+      "created": "2026-10-02",
+      "updated": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「完全無料」「登録・カード不要」はこのモデルカードでは確認できない。モデルカードは拒否方向を除去し、信頼できる組み込みガードレールがなく有害・違法・危険な要求に応じる可能性があると説明している。挙動確認は配布者による小規模なスポットチェックのみで、大規模評価ではない。性能値もStrata上のデュアルGPU構成による配布者の報告で、llama.cpp等の性能を示すものではない。実用・再現性は未確認。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121315359525617857"
+      ],
+      "fetched_at": "2026-12-15T07:11:52Z",
+      "path": "models/model-serving/sc117-qwen3.8-flash-next-gsq-rco-abliterated-gguf.md",
+      "summary": "Qwen3.8-Flash-Nextを基にした、abliteration済みGGUF量子化モデル。モデルカードによると、拒否方向を除去した重みを既存のGSQ-RCO量子化へ移植したもので、IQ3_S、IQ3_XXS、IQ2_XS、Q2_0の各ティアを収録。配布者は、内蔵の安全ガードレールが信頼できず危険な要求に応じる可"
+    },
+    {
+      "name": "Sage-Evolve-35B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/internlm/Sage-Evolve-35B",
+      "model": "internlm/Sage-Evolve-35B",
+      "license": "mit",
+      "downloads": 10629,
+      "likes": 49,
+      "created": "2026-12-03",
+      "updated": "2026-12-08",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:17:15Z",
+      "path": "models/model-serving/internlm-sage-evolve-35b.md",
+      "summary": "InternLMのモデルカードは、Sage-Evolve-35BをSage Evolve 1.0の自動ポストトレーニング自己進化フレームワークで開発された35BパラメータのMoE言語モデルと説明しています。配布元のデプロイガイドには、LMDeploy、vLLM、SGLangを使った推論サーバーの起動例とOpenAI互換"
+    },
+    {
       "type": "article",
       "name": "Strata実験的control vectorの対象と制限",
       "genre": "model-serving",
@@ -55191,6 +55381,28 @@
       "summary": "Swift-Qwen4-35B-A3Bを基にした、QUASAR-QATによるGGUF量子化モデル。モデルカードでは1-bitから8-bitまで12種類の量子化を案内し、Vision用mmprojとMTPドラフトヘッドについても記載している。配布者の評価では、Q4_K_M（21.54 GB）はAIME 2025 avg@"
     },
     {
+      "name": "ThinkingCap-Qwen4-35B-A3B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+      "model": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+      "license": "apache-2.0",
+      "downloads": 720,
+      "likes": 111,
+      "created": "2026-12-09",
+      "updated": "2026-12-14",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:15:32Z",
+      "path": "models/model-serving/bottlecapai-thinkingcap-qwen4-35b-a3b.md",
+      "summary": "配布者は、ベースモデルのQwen4-35B-A3Bと比べて、推論の出力トークンを平均約29%削減し、平均正解率76.7%を維持したと報告しています。報告された評価では、ベースモデルの平均正解率は77.9%。ベンチマークごとの値には差があり、DeepSWEでは本モデルの正解率がベースより低い結果も示されています。画像・テ"
+    },
+    {
       "name": "Unsloth Gemma 4 E2B IT QAT GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF",
@@ -55213,6 +55425,30 @@
       "fetched_at": "2026-12-15T06:57:40.066489+00:00",
       "path": "models/model-serving/unsloth-gemma-4-e2b-it-qat-gguf.md",
       "summary": "Gemma 4 E2B instruction-tunedモデルのQAT GGUFを配布。モデルカードはGemma 4をテキスト・画像入力（E2Bでは音声入力も対応）とテキスト出力に対応するマルチモーダルモデルと説明している。これは配布者による説明であり、この候補の実機動作や個別性能の独立測定ではない。"
+    },
+    {
+      "name": "Unsloth Qwen3.8-27B GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
+      "model": "unsloth/Qwen3.8-27B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 9461757,
+      "likes": 6229,
+      "created": "2026-08-13",
+      "updated": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121348637447893359"
+      ],
+      "fetched_at": "2026-12-15T07:06:31Z",
+      "path": "models/model-serving/unsloth-qwen3.8-27b-gguf.md",
+      "summary": "Qwen3.8-27BをGGUF形式で配布するモデルリポジトリ。READMEは画像・動画理解、thinking制御、長いコンテキストへの対応を説明している。これらは配布者の説明で、独立した性能検証を示すものではない。"
     },
     {
       "name": "Volta Max uPLIft · DeepSeek-V4.1-Flash-1017 on 8× V100-SXM2",
@@ -77566,6 +77802,30 @@
       "summary": "会議、Slackスレッド、文書にある意思決定を記録し、後から判断の経緯を確認するための第三者作成Grok Bot。"
     },
     {
+      "name": "DeepSeek V4.1 Flash 1017 Uncensored GSQ-RCO GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
+      "model": "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
+      "license": "mit",
+      "downloads": 239415,
+      "likes": 744,
+      "created": "2026-10-28",
+      "updated": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載されたベンチマーク、単一12 GB GPUでの実行条件、実用性は独立検証していない。実行にはモデル本体のほか、配布者が案内する約110 GBの共有Engramファイルが必要。元投稿の「完全無料・カード不要」は別サービスについての主張で、このモデルの配布ページからは確認できない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121315359525617857"
+      ],
+      "fetched_at": "2026-12-15T07:06:15.608703+00:00",
+      "path": "models/other/atomicchat-deepseek-v4.1-flash-1017-uncensored-gsq-rco-gguf.md",
+      "summary": "配布者の説明では、DeepSeek V4.1 Flash 1017を基にしたGGUF量子化モデルで、元モデルの拒否応答を減らす編集が施されている。配布者は変更箇所をattention output、shared-expert FFN-down、Engram valueの各テンソルと説明し、routed-expert層は"
+    },
+    {
       "type": "model",
       "model": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
       "name": "DeepSeek-V4-Pro-Qwen3.5-9B UNCENSORED（Heretic ARA）",
@@ -77647,6 +77907,54 @@
       "summary": "DeepSeekは、長時間のエージェントタスク、並列ツール呼び出し、コンピューター操作、コーディング、動画からの3Dシーン再構成などの能力向上を説明している。これらは提供者の説明・評価であり、独立実測ではない。"
     },
     {
+      "name": "HauhauCS Gemma4-12B QAT Uncensored Balanced",
+      "genre": "other",
+      "url": "https://huggingface.co/HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced",
+      "model": "HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced",
+      "license": "gemma",
+      "downloads": 819226,
+      "likes": 666,
+      "created": "2026-06-22",
+      "updated": "2026-06-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「拒否0/465」、約60%高速化、品質への影響なし等は配布者の報告であり、独立検証されていない。Q4_K_Mの単体実行には約6.9 GBのモデルファイルが掲載されているが、必要な実機性能・メモリ条件は明記なし。READMEの対応言語メタデータは英語のみだが、それだけでは日本語の可否を確定できない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121315359525617857"
+      ],
+      "fetched_at": "2026-12-15T07:07:23.147078+00:00",
+      "path": "models/other/hauhaucs-gemma4-12b-qat-uncensored-hauhaucs-balanced.md",
+      "summary": "配布者は本モデルをGoogle Gemma 4 12Bを基にしたQAT・GGUF形式の調整モデルと説明し、テキスト生成に加えてmmprojファイルを併用した画像入力に対応すると記載。llama.cpp、vLLMなどでの利用例がある。配布者は拒否ベンチマーク結果や速度向上を報告しているが、独立した実測結果ではない。"
+    },
+    {
+      "name": "Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
+      "model": "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
+      "license": "apache-2.0",
+      "downloads": 647375,
+      "likes": 174,
+      "created": "2026-05-19",
+      "updated": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「完全無料・登録不要」や「FP8量化」はモデルカードでは確認できない。カードに掲載されたGGUF量化例はQ2_K、Q6_K、Q8_0、F16。拒否抑制や性能は配布者の説明であり、独立した実測ではない。配布者は安全フィルタリングが大きく低減され、不適切な出力の可能性があると注意している。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121315359525617857"
+      ],
+      "fetched_at": "2026-12-15T07:11:58Z",
+      "path": "models/other/huihui-ai-huihui-qwen3.6-35b-a3b-abliterated-mtp-gguf.md",
+      "summary": "配布者は、Qwen/Qwen3.6-35B-A3Bを基にabliterationで拒否応答を減らしたモデルと説明している。GGUF版があり、モデルカードにはllama.cppを使った実行例と、Q2_K、Q6_K、Q8_0、F16のファイルサイズが掲載されている。拒否抑制の程度や生成品質は独立に測定されていない。"
+    },
+    {
       "name": "Huihui-Qwen3.8-27B-abliterated-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
@@ -77669,6 +77977,30 @@
       "fetched_at": "2026-12-15T07:03:16Z",
       "path": "models/other/huihui-ai-huihui-qwen3.8-27b-abliterated-gguf.md",
       "summary": "Qwen/Qwen3.8-27Bをベースに配布者がabliterationを適用したGGUFモデル。モデルカードは画像・テキスト入力のタスク情報を掲載し、安全フィルタリングが低減されたモデルとして説明している。これは配布者の説明であり、効果を独立検証した結果ではない。"
+    },
+    {
+      "name": "Inkling 2 Small (NVFP4)",
+      "genre": "other",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+      "model": "thinkingmachines/Inkling-2-Small",
+      "license": "apache-2.0",
+      "downloads": 240551,
+      "likes": 746,
+      "created": "2026-11-04",
+      "updated": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードはNVFP4版の実行に合計500GB以上のGPU VRAMを要すると記載しています。Transformers公式ドキュメントでは現時点でMXFP8版のみ対応とされているため、実行環境を選ぶ際は各フレームワークの対応状況を確認してください。実機での動作は未検証です。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NVIDIAAI/status/2121382667015090517"
+      ],
+      "fetched_at": "2026-12-15T07:04:23Z",
+      "path": "models/other/thinkingmachines-inkling-2-small.md",
+      "summary": "公式モデルカードによると、テキストと画像を入力し、テキストを出力するマルチモーダルモデルです。会話、指示追従、コーディング支援、エージェントやRAGを含むアプリケーション向けとして紹介されています。これらは配布者による説明です。"
     },
     {
       "name": "KAGAMI · 鏡",
@@ -77700,6 +78032,30 @@
       "fetched_at": "2026-11-24T22:14:31.218619+00:00",
       "path": "entries/other/florencvv-kagami.md",
       "summary": "three.js（r160、WebGL2）でシーンを描き、独自の複数パス描画でセル画風の線や絵具風背景、鏡面反射、光や粒子などを表現するアニメ短編を制作・再生できる。READMEは84秒、2016フレーム、24 fps、40ショットの作品と説明する。再生用のdist/kagami.htmlは単一ファイルで、オフライン動"
+    },
+    {
+      "name": "Kanaria v1.0",
+      "genre": "other",
+      "url": "https://huggingface.co/Parakeet-Inc/kanaria",
+      "model": "Parakeet-Inc/kanaria",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度・速度の評価値は作者が記載したベンチマーク結果で、独立した再測定はしていない。CPU速度はCore i9-12900KのPコア4基など、記事・モデルカード記載の条件に依存する。",
+      "downloads": 0,
+      "likes": 18,
+      "created": "2026-12-09",
+      "updated": "2026-12-10",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/ParakeetIncCom/status/2130938303344238611"
+      ],
+      "fetched_at": "2026-12-15T07:15:24Z",
+      "path": "models/other/parakeet-inc-kanaria.md",
+      "summary": "日本語音声を文字起こしする約262MパラメータのRNN-T ONNXモデル。公式モデルカードでは、約0.09〜60秒の単一発話をCPU上で認識するPython例を掲載している。作者の記事の評価では、asr-ja-benchの5データセットにおける加重平均strict CERは貪欲法で6.19%、幅4のビームサーチで6."
     },
     {
       "name": "Knowlective",
@@ -77791,6 +78147,54 @@
       "fetched_at": "2026-11-06T08:38:08Z",
       "path": "models/other/mradermacher-lunar-trace-31b-i1-gguf.md",
       "summary": "Gemma-4-31B-it を土台に4モデルをマージした31Bモデルを、量子化してローカルで動かせる(チャット・ロールプレイ・創作・長編ストーリー)"
+    },
+    {
+      "name": "Nex-N3-266B-Base",
+      "genre": "other",
+      "url": "https://huggingface.co/nex-agi/Nex-N3-266B-Base",
+      "model": "nex-agi/Nex-N3-266B-Base",
+      "license": "apache-2.0",
+      "downloads": 765,
+      "likes": 29,
+      "created": "2026-12-06",
+      "updated": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式GitHub READMEのRelease欄はモデルを「Coming soon」と記載する一方、指定されたHugging Faceページではモデルファイルと利用手順を確認できる。公開状況に資料間の食い違いがある。モデルは未調整のベースモデルで、直接の会話利用やエンドユーザー向け配備には不適とモデルカードが説明している。実行に必要なハードウェア要件は確認できなかった。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:18:08.082136+00:00",
+      "path": "models/other/nex-agi-nex-n3-266b-base.md",
+      "summary": "公式モデルカードによると、265.4B総パラメータ、トークンあたり13.8B活性化パラメータのMoEベースモデルで、最大1,048,576トークンのコンテキスト長に対応する。指示調整済みの会話モデルではなく、カードは後段のSFT/RLや評価用途を挙げている。"
+    },
+    {
+      "name": "Ornith-1.5-9B-uncensored-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/mradermacher/Ornith-1.5-9B-uncensored-GGUF",
+      "model": "mradermacher/Ornith-1.5-9B-uncensored-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「uncensored」は配布者による名称・説明であり、拒否動作や性能は独立検証していない。投稿にある「完全無料」「カード不要」「無審査」について、このモデル配布ページは確認根拠にならない。投稿のFP8説明も対象配布物の量子化一覧と一致せず、同一覧はQ2_K〜Q8_0、F16を掲載。料金、カード要否、実運用上の性能は不明。",
+      "downloads": 2332311,
+      "likes": 310,
+      "created": "2026-08-20",
+      "updated": "2026-11-04",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121315359525617857"
+      ],
+      "fetched_at": "2026-12-15T07:09:00.471901+00:00",
+      "path": "models/other/mradermacher-ornith-1.5-9b-uncensored-gguf.md",
+      "summary": "Ornith-1.5-9Bを基にした9B GGUF量子化モデル。対象のHugging Faceページには複数の量子化形式と、llama.cpp、Ollama、Docker Model Runner、Lemonadeを使う実行手順が掲載されている。配布ページはモデル名に「uncensored」を含むが、拒否動作や特定内容"
     },
     {
       "name": "PDF skill (anthropics/skills)",
@@ -77997,6 +78401,30 @@
       "summary": "Qwen3.5-4Bの前にコンパイラが計算した13層を足し、x86-64整数命令と小型メモリを重み内で表現する研究モデル。"
     },
     {
+      "name": "Qwen3-VL-8B-Instruct-abliterated-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/mradermacher/Qwen3-VL-8B-Instruct-abliterated-GGUF",
+      "model": "mradermacher/Qwen3-VL-8B-Instruct-abliterated-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "必要なハードウェア条件や実機での動作は確認されていない。投稿にある「無審查」の程度やモデルの応答特性も独立検証されていない。",
+      "downloads": 130367,
+      "likes": 32,
+      "created": "2025-11-03",
+      "updated": "2026-10-22",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121315359525617857"
+      ],
+      "fetched_at": "2026-12-15T07:08:24.327873+00:00",
+      "path": "models/other/mradermacher-qwen3-vl-8b-instruct-abliterated-gguf.md",
+      "summary": "Qwen3-VL-8B-Instructを元にしたabliterated版の静的GGUF量子化モデルとして配布されています。配布ページにはllama.cppでローカルサーバーまたはCLIから実行する例があり、Q2_KからF16まで複数の量子化版が掲載されています。配布者はQ4_K_SとQ4_K_Mを「fast, rec"
+    },
+    {
       "name": "Qwen3.5-0.8B",
       "genre": "other",
       "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B",
@@ -78047,6 +78475,30 @@
       "signup_required": false,
       "path": "models/other/ml-intern-lab-qwen3-5-0-8b-weight-space-programming.md",
       "summary": "**学習せずに重みを直接編集して、モデルの病的な挙動を直したチェックポイント**。Qwen3.5-0.8B が数学問題でトークン上限までループする症状を、勾配降下も微調整も使わずに修正している。"
+    },
+    {
+      "name": "Qwen3.5-9B The Defiant Fable Uncensored Heretic NEO IMATRIX MAX MTP GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+      "model": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+      "license": "apache-2.0",
+      "downloads": 1934702,
+      "likes": 1967,
+      "created": "2026-07-19",
+      "updated": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク、量子化による精度・速度、応答性に関する説明は作者の報告で、独立検証は確認していません。速度はGPU、アプリ、OS、ハードウェアによって変わるとモデルカードに記載されています。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121315359525617857"
+      ],
+      "fetched_at": "2026-12-15T07:11:51Z",
+      "path": "models/other/davidau-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-gguf.md",
+      "summary": "GGUF形式のQwen3.5-9B派生モデル。モデルカードは画像入力に対応すると説明し、画像利用にはGGUFと同じフォルダにmmprojファイルを1つ置くよう案内しています。ベンチマークや量子化版の性能は作者による報告です。"
     },
     {
       "type": "model",
@@ -84946,6 +85398,52 @@
       "fetched_at": "2026-12-08T17:49:04Z",
       "path": "links/tts-audio/acemusic.ai-ace-music.md",
       "summary": "テキストの説明、歌詞、録音したメロディや演奏した音などをもとに楽曲を生成するWebサービス。"
+    },
+    {
+      "name": "ACE Music V1 Flash",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "model": "ACE-Music/ACE-Music-V1-Flash",
+      "license": "other",
+      "downloads": 5367,
+      "likes": 756,
+      "created": "2026-12-11",
+      "updated": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードとREADMEの説明・ベンチマーク値は作者側の記述で、独立した実機検証は行っていない。重みのライセンスはApache-2.0ではなくACE Music v1 Flash Community License Agreement。商用利用は条件付きで、年間売上50万米ドル超では通知と別途ライセンスが必要となる場合があり、音楽生成を主目的とするサービスの提供には売上にかかわらず別途書面ライセンスが必要。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/acemusicAI/status/2131437607804391816"
+      ],
+      "fetched_at": "2026-12-15T07:06:08Z",
+      "path": "models/tts-audio/ace-music-ace-music-v1-flash.md",
+      "summary": "説明文と任意の歌詞から、最大10分・48 kHzステレオの楽曲を生成するモデルとして紹介されている。歌唱またはインストゥルメンタルに対応し、ABC記譜による旋律・コードの作成や、既存曲のカバー機能もREADMEに記載。"
+    },
+    {
+      "name": "Cohere Transcribe 2 Nano",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "model": "CohereLabs/cohere-transcribe-2.0-nano",
+      "license": "apache-2.0",
+      "downloads": 22559,
+      "likes": 572,
+      "created": "2026-12-04",
+      "updated": "2026-12-14",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:19:04Z",
+      "path": "models/tts-audio/coherelabs-cohere-transcribe-2.0-nano.md",
+      "summary": "Cohere Labsのモデルカードによると、450Mパラメータの音声認識モデルで、音声の文字起こし、言語の自動検出または指定、逐語（フィラーや繰り返しを保持）・整文モード、単語単位のタイムスタンプ、既存テキストの強制アラインメントに対応する。音声はファイル、URL、16 kHzモノラル配列で入力でき、長さが35秒を超"
     },
     {
       "name": "Cohere Transcribe 2 公式発表と音声文字起こし手順",
@@ -92452,6 +92950,31 @@
       "summary": "1枚の静止画キャラクターに、参照動画の動き・表情・カメラを移植する motion control 機能。Higgsfield を使わない代替ルートとして記事の Step 4 が挙げている。"
     },
     {
+      "name": "LTX Video-2.5 Extreme Uncensored Turbo v1.1 (Eros10 NSFW & 4-step LoRA baked-in)",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8",
+      "model": "ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8",
+      "license": "unknown",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "Hugging Faceが配布元ページを「Not-For-All-Audiences」かつセンシティブな可能性ありと表示。 README上のlicenseはunknownで、投稿の「$0」から利用許諾や費用条件は確認できない。ローカル実行に必要なVRAM・対応GPU等の具体的条件もREADMEに記載がなく、利用可能なPC環境は不明。",
+      "downloads": 188768,
+      "likes": 340,
+      "created": "2026-08-11",
+      "updated": "2026-10-15",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/diamai_/status/2131006012337340799"
+      ],
+      "fetched_at": "2026-12-15T07:15:12Z",
+      "path": "models/video-gen/chriscoletech-ltx-2.5-uncensored-v1.1-fp8.md",
+      "summary": "配布者のREADMEは、テキストからの動画生成、画像からの動画生成、動画・音声関連モードを挙げ、音声付き作例と画像動画生成の作例を掲載している。READMEでは、複数のLoRAを統合したモデルと説明し、最大1280×720、24 fpsの設定を推奨している。これらは配布者の説明・設定値であり、独立した性能測定ではない。"
+    },
+    {
       "name": "LTX-2.5",
       "genre": "video-gen",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
@@ -92474,6 +92997,30 @@
       "fetched_at": "2026-11-18T09:57:39Z",
       "path": "models/video-gen/lightricks-ltx-2.5.md",
       "summary": "公式モデルカードはLTX-2.5を動画・音声・世界シミュレーション向けとして説明し、テキストからの動画生成、画像からの動画生成、動画・音声を含む複数の入出力形式を掲載しています。カード内の手順にはテキスト動画生成、画像動画生成、空間アップスケーリングの例があります。"
+    },
+    {
+      "name": "LTX-2.5 Stage 1 2-Step Distillation LoRA",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/lvladikov/LTX-2.5-Stage1-Distill-2step-LoRA",
+      "model": "lvladikov/LTX-2.5-Stage1-Distill-2step-LoRA",
+      "license": "other",
+      "downloads": 2992,
+      "likes": 18,
+      "created": "2026-11-09",
+      "updated": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者は実験的で本番動画向けではなく、素早いプレビュー向けと説明している。2ステップ生成の品質・速度は独立検証していない。Diffusersの掲載例はLTX-2.5を読み込みLoRAを適用して動画を書き出すが、モデルカードの標準引数例自体ではステップ数や第2段の構成を指定していない。掲載されたComfyUIワークフローの動作条件は各ワークフロー記載に依存する。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2121365740393570812"
+      ],
+      "fetched_at": "2026-12-15T07:04:49.805530+00:00",
+      "path": "models/video-gen/lvladikov-ltx-2.5-stage1-distill-2step-lora.md",
+      "summary": "LTX-2.5 distilledのStage 1に適用し、テキストからの動画生成・画像からの動画生成で映像と音声を含む初段を8ステップから2ステップにするLoRA。Stage 1専用で、refinerには適用しない。配布者は実験的で、素早いプレビュー向けと説明している。"
     },
     {
       "name": "MiniMax H3 Temporal Upscaler 4x V2",
