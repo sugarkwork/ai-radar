@@ -198,6 +198,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121545184064225382)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121393437375181031)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/huawei-csl/Qwen3.6-35B-A3B-MACaQ-R-GGUF>。
 - [X: YinsenW_ の投稿](https://x.com/YinsenW_/status/2120344250533752927)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Xuanmusen の投稿](https://x.com/Xuanmusen/status/2132462272937386161)
