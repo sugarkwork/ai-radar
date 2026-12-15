@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3363 件 — リポジトリ 2365, リンク集 158, 記事 596, モデル 228, プロンプト 16 / ⚑ 要確認 2916 件
+収録 3382 件 — リポジトリ 2367, リンク集 158, 記事 596, モデル 245, プロンプト 16 / ⚑ 要確認 2934 件
 
-## リポジトリ（2365）
+## リポジトリ（2367）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1554,7 +1554,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-15 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-15 | unknown |
 
-### 3D・モーション（185）
+### 3D・モーション（186）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1680,6 +1680,7 @@
 | [Ultra Water](entries/3d-motion/humpalumps-ultra-water.md) | 684 | 103 | 毎日 | 20 | 2026-11-02 | 2026-11-23 | 2026-12-15 | MIT |
 | [Magic UV](entries/3d-motion/nutti-magic-uv.md) ⚑ | 658 | 44 | 停滞 | 0 | 2024-09-03 | 2026-12-06 | 2026-12-15 | unknown |
 | [patch-gg/anymove](entries/3d-motion/patch-gg-anymove.md) ⚑ | 657 | 72 | 週次 | 12 | 2026-11-13 | 2026-11-23 | 2026-12-15 | Apache-2.0 |
+| [TreeGen Studio](entries/3d-motion/samg-coder-procthreetree.md) ⚑ | 651 | 103 | 毎日 | 100+ | 2026-12-15 | 2026-12-15 | 2026-12-15 | MIT |
 | [prompt2rig — プロンプトから3Dキャラクター動作を生成](entries/3d-motion/blendi-remade-prompt2rig.md) ⚑ | 622 | 91 | 月次 | 1 | 2026-11-09 | 2026-11-23 | 2026-12-15 | Apache-2.0 |
 | [ldraw-nova](entries/3d-motion/anteloc-ldraw-nova.md) ⚑ | 574 | 56 | 毎日 | 27 | 2026-11-22 | 2026-11-30 | 2026-12-15 | AGPL-3.0 |
 | [Robust Weight Transfer for Blender](entries/3d-motion/sentfromspacevr-robust-weight-transfer.md) ⚑ | 510 | 35 | 停滞 | 0 | 2026-03-27 | 2026-12-06 | 2026-12-15 | GPL-3.0 |
@@ -2426,7 +2427,7 @@
 | [Awesome GPT‑6.3 Astra](entries/link-inspiration/flowith-ai-awesome-gpt-6.3-astra.md) ⚑ | 180 | 15 | 週次 | 12 | 2026-12-13 | 2026-12-14 | 2026-12-15 | CC0-1.0 |
 | [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) ⚑ | 27 | 7 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-15 | CC0-1.0 |
 
-### リンク（サービス・ツール）（9）
+### リンク（サービス・ツール）（10）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2437,6 +2438,7 @@
 | [AssppWeb](entries/link-service/lakr233-assppweb.md) ⚑ | 4,145 | 715 | 月次 | 0 | 2026-10-20 | 2026-12-10 | 2026-12-15 | MIT |
 | [BiliSail（哔帆）](entries/link-service/ckopoer-bilisail.md) ⚑ | 1,086 | 59 | 毎日 | 100+ | 2026-12-07 | 2026-12-07 | 2026-12-15 | GPL-3.0 |
 | [Openverse](entries/link-service/wordpress-openverse.md) ⚑ | 765 | 351 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-15 | MIT |
+| [OnlyTranslate（只译）](entries/link-service/airhunter-onlytranslate.md) ⚑ | 260 | 21 | 週次 | 18 | 2026-12-13 | 2026-12-15 | 2026-12-15 | unknown |
 | [MHub](entries/link-service/jizizr-mhub.md) ⚑ | 230 | 43 | 毎日 | 41 | 2026-11-28 | 2026-12-07 | 2026-12-15 | AGPL-3.0 |
 | [吟诗](entries/link-service/ttnan-yinshi.md) ⚑ | 95 | 20 | 週次 | 13 | 2026-12-05 | 2026-12-11 | 2026-12-15 | unknown |
 
@@ -2893,9 +2895,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（228）
+## モデル（245）
 
-### モデル推論・配信（74）
+### モデル推論・配信（81）
 
 - **[Abiray Qwen4-35B-A3B Uncensored Abliterated i1 GGUF](models/model-serving/abiray-qwen4-35b-a3b-uncensored-abliterated-i1-gguf.md)** ⚑
   - Qwen4-35B-A3B由来の視覚入力対応GGUF量子化モデル。モデルカードには画像入力用BF16 mmprojファイルとMTP投機デコード用設定の記載がある。作者の説明では、この版はOpenUncensoredモデルを基にimatrix校正して量子化したもの。
@@ -2909,6 +2911,8 @@
   - Nous ResearchのArete-27BをGGUF形式で利用できる。配布者の説明では、Q4_K_Mは16.8 GBでBF16基準とのtop-1 agreementが95.89%、Q8_0は28.6 GBで98.87%。画像入力には量子化ファイルとは別にvision projectorが必要。これらの数値は配布者に
 - **[AtomicChat Qwen4-35B-A3B Uncensored GGUF](models/model-serving/atomicchat-qwen4-35b-a3b-uncensored-gguf.md)** ⚑
   - Qwen4-35B-A3Bをベースにした、編集済み重みを含むGGUFモデル。複数の量子化形式があり、モデルカードはllama.cppまたはAtomic Chatでのローカル実行を案内している。カード掲載の拒否テストと比較結果は配布者による報告で、一般的な安全性や性能の保証ではない。
+- **[Axion 1.0-35B — Reproduction](models/model-serving/axion1-0-axion-1.0-35b.md)** ⚑
+  - モデルカードは、科学的推論、情報探索、ツールを用いた問題解決向けのモデルと説明している。モデルカード記載のベンチマーク比較では、Axion 1.0-35Bの reproduction checkpoint の結果としてHLE 52.8、BMB 35.3、SEAL-0 60.4、HiPhO 45.9、FS Olympia
 - **[Blackfrost-AI/Cyber-Frost-35B](models/model-serving/blackfrost-ai-cyber-frost-35b.md)** ⚑
   - Qwen4-35B-A3Bをベースにした画像・テキスト入力対応のモデルとして公開され、Transformers、vLLM、SGLangから利用する例がある。配布者はサイバーセキュリティ研究・防御エンジニアリング等を用途に挙げる。性能や用途適性の記述は配布者の説明。
 - **[Boole-32B-A2.5B-Preview-GGUF](models/model-serving/precision-numerics-boole-32b-a2.5b-preview-gguf.md)** ⚑
@@ -2935,6 +2939,8 @@
   - 配布者は、GLM-5.3-Flashを手動でテンソル別に量子化したGGUFとして、AJ-IQ2_XXS（87.35 GB、2.23 bpw）とAJ-IQ3_XXS（112.40 GB、2.80 bpw）を掲載しています。READMEでは、テキスト生成モデルとしての実行例とllama.cpp等からの利用方法を案内していま
 - **[GameDecider v0.1 (Ettin-400M)](models/model-serving/holdoutlabs-gamedecider.md)** ⚑
   - ゲームの場面と質問、選択肢を入力し、各選択肢の確率を返すエンコーダ型モデルです。文章生成はせず、確信度がしきい値に達しない場合は回答を棄権できます。用途例として、NPCの意図・気分・クエスト進行の判定や、選択肢の絞り込みをモデルカードが挙げています。
+- **[Gemma 4 31B it uncensored GGUF (ressl)](models/model-serving/ressl-gemma-4-31b-it-uncensored-gguf.md)** ⚑
+  - Gemma 4 31B instructをabliterationしたテキスト専用GGUFモデル。配布ページは量子化版をq8_0からq2_kまで掲載し、llama.cpp、Ollama、LM Studioでの利用を案内している。配布者は拒答テストの結果を報告しているが、独立実測として確認した値ではない。
 - **[HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive](models/model-serving/hauhaucs-gemma-4-e4b-uncensored-hauhaucs-aggressive.md)** ⚑
   - Gemma 4 E4B-ITを基にしたGGUF形式のモデルとして配布され、複数の量子化ファイルが掲載されている。配布者は拒否応答を抑えた「Aggressive」版と説明し、「0/465 Refusals」と記載しているが、これは配布者の報告であり、独立した性能確認ではない。
 - **[Huihui DeepSeek V4.1 Flash 1017 Abliterated GGUF](models/model-serving/huihui-ai-huihui-deepseek-v4.1-flash-1017-abliterated-gguf.md)** ⚑
@@ -2947,14 +2953,20 @@
   - Hugging Faceモデルカードは、Inkblot-2-miniをThinking MachinesのInkling-2-Miniを編集したチェックポイントと説明し、Transformersでのテキスト生成・画像入力例と、vLLM/SGLangでサーバーとして起動する例を掲載しています。配布者のベンチマーク報告では
 - **[Inkling-2-Mini GSQ-RCO GGUF](models/model-serving/ista-daslab-inkling-2-mini-gsq-rco-gguf.md)** ⚑
   - Inkling-2-MiniをGSQとRCOでテンソルごとに異なる精度へ量子化した、標準GGUF形式のモデルをllama.cppで推論に利用できる。カード掲載のIQ3_Sは3.50 bpw、合計11.43 GB。配布者の評価では、AIME25・GPQA-Diamond・LiveCodeBench v6のタスク平均でベー
+- **[Inkling-2-Mini-GGUF (AtomicChat)](models/model-serving/atomicchat-inkling-2-mini-gguf.md)** ⚑
+  - AtomicChatが配布するInkling-2-MiniのGGUF量子化モデル群。モデルカードでは26.4Bパラメータ（3.4B active）のMoEモデルで、128 experts中8 expertsがactive、24層の中央12層を3回実行するlooped coreと説明されている。テキストと画像を入力でき、
 - **[Ling-3.2-air-GGUF](models/model-serving/bartowski-ling-3.2-air-gguf.md)** ⚑
   - Ling-3.2-airをGGUF形式で利用できる。配布ページはテキスト・画像入力（画像入力にはmmprojファイルが必要）とMTPによる投機的デコードを説明している。元モデルカードの用途説明として、ワークフロー自動化、専門文書の推論、定量データ分析などを紹介している。これらは配布ページ上の説明であり、独立した性能検証
 - **[Ling-3.2-flash](models/model-serving/inclusionai-ling-3.2-flash.md)** ⚑
   - 配布者によると、テキスト・画像・動画を入力できるネイティブマルチモーダルMoEモデルで、総パラメータ数560B、トークンあたりの有効パラメータ数25B、コンテキスト長は最大1Mトークン。配布者はコーディング、科学ワークフロー、文書処理のベンチマーク結果も報告しているが、独立実測としては確認していない。
+- **[LongCat-2.5-W4A4](models/model-serving/meituan-longcat-longcat-2.5-w4a4.md)** ⚑
+  - 配布元READMEは本モデルを、視覚理解とエージェント型コーディングを組み合わせたネイティブマルチモーダルMoEとして説明し、複雑なコードベース開発、プロジェクト構築、クリエイティブデザイン、3Dタスクを用途例に挙げる。LongCat-2.5-W4A4ではエキスパート重みと活性値にW4A4量子化を適用し、国内AIアクセ
 - **[Looped-Qwen4-35B-A3B v2.2](models/model-serving/sliderforthewin-looped-qwen4-35b-a3b.md)** ⚑
   - Qwen4-35B-A3Bの中間層を複数回通すためのloop adapter。モデルカードによると、v2.2は12.8Mパラメータで、ベースモデルの重みを凍結したまま利用する。Apple Silicon向けMLX、Sushi、vLLM/Strata向けなど複数形式が掲載されている。
 - **[Lumine 2](models/model-serving/lumineresearch-lumine2.md)**
   - 公式モデルカードによると、画面を観察し、キーボード・マウス操作を出力するゲームエージェント。Qwen3.5-9Bを基盤とし、720pの画面を毎秒5回入力、200ミリ秒ごとに操作を出力する構成と説明されている。Adaptive Thinking（必要に応じて推論）とInstant（操作のみ）の2モードを備える。ゲームを長
+- **[MemT-1.0-Pro](models/model-serving/memtensor-memt-1.0-pro.md)** ⚑
+  - モデルカードによると、MemT-1.0-Proはバックボーンの注意機構と並行して動くネイティブメモリ機構を備え、対話履歴をメモリ状態に保持して後続の応答に使う。カードには、履歴をメモリに保存して平文の会話コンテキストを消去する例、メモリ状態を保存・復元する例、通常の平文コンテキストで生成する例がある。これらの機能説明と
 - **[MiniMax-M3.1-Flash-GGUF](models/model-serving/unsloth-minimax-m3.1-flash-gguf.md)** ⚑
   - MiniMaxのM3.1-FlashをGGUF形式で量子化したモデル。モデルカードは、テキスト・画像・動画を入力しテキストを出力するマルチモーダルMoEモデルと説明している。llama.cppでローカルのOpenAI互換サーバーを起動する手順も掲載されている。
 - **[Mubit-Qwen4-35B-A3B-NGram-Memory-512](models/model-serving/mubitlabs-mubit-qwen4-35b-a3b-ngram-memory-512.md)** ⚑
@@ -3019,6 +3031,8 @@
   - Qwen3.8-Flash-Nextを基にした、abliteration済みGGUF量子化モデル。モデルカードによると、拒否方向を除去した重みを既存のGSQ-RCO量子化へ移植したもので、IQ3_S、IQ3_XXS、IQ2_XS、Q2_0の各ティアを収録。配布者は、内蔵の安全ガードレールが信頼できず危険な要求に応じる可
 - **[Sage-Evolve-35B](models/model-serving/internlm-sage-evolve-35b.md)**
   - InternLMのモデルカードは、Sage-Evolve-35BをSage Evolve 1.0の自動ポストトレーニング自己進化フレームワークで開発された35BパラメータのMoE言語モデルと説明しています。配布元のデプロイガイドには、LMDeploy、vLLM、SGLangを使った推論サーバーの起動例とOpenAI互換
+- **[SenseNova-Loop-9B-abliterated-GGUF](models/model-serving/satellitedown-sensenova-loop-9b-abliterated-gguf.md)** ⚑
+  - SenseNova-Loop-9Bを基に拒否応答を減らすよう編集したGGUFモデル。配布者は83件の未見の有害要求に対し、4-bit版・thinking onで60件を実行したと報告している。これは配布者による評価で、独立検証済みの性能を示すものではない。テキスト専用でvision towerは含まれない。
 - **[Sico-GUI-4B](models/model-serving/microsoft-sico-gui-4b.md)** ⚑
   - 公式モデルカードは、Sico-GUI-4Bをスクリーンショットと自然言語の指示を入力し、タップ・入力・スクロール・画面遷移などの構造化アクションを出力するAndroid向けマルチモーダルGUIエージェントと説明している。出力座標はスクリーンショットに対し0〜1000に正規化される。
 - **[Step 5 Preview](models/model-serving/stepfun-ai-step-5-preview.md)** ⚑
@@ -3039,6 +3053,8 @@
   - inclusionAI/Ring-mini-2.0の中間層を2回通すループ型のテキスト生成モデル。作者の技術レポートによると、層5〜14を2パスで実行し、1パス目の内部状態を2パス目へ渡す。追加学習した10.53Mパラメータ以外のベース重みは凍結したと説明されている。
 - **[pentacoxian-dev/Qwen3.8-Flash-Next-IQ3E-Q8D-MTP-GGUF](models/model-serving/pentacoxian-dev-qwen3.8-flash-next-iq3e-q8d-mtp-gguf.md)** ⚑  free / pentacoxian-dev
   - Qwen3.8-Flash-NextのIQ3E/Q8D/MTP向けGGUF派生。
+- **[primitive-ai/Ling-3.2-air-NVFP4A16](models/model-serving/primitive-ai-ling-3.2-air-nvfp4a16.md)** ⚑
+  - Ling-3.2-airを基に、MoE層のルーティング対象エキスパート重みをNVFP4、活性値をBF16とし、その他の記載対象テンソルをBF16にしたモデル。公式モデルカードは、vLLM OpenAI互換サーバーでの起動例を掲載している。
 - **[sakamakismile/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-NVFP4](models/model-serving/sakamakismile-deepseek-v4-pro-qwen3.5-9b-uncensored-heretic-nvfp4.md)** ⚑  free / sakamakismile
   - xtools-atの9B Heretic重みをNVFP4 E2M1/FP8ブロックスケールへweight-only量子化した派生。
 - **[tencent/Qwen3.8-27B-DSpine-b16](models/model-serving/tencent-qwen3.8-27b-dspine-b16.md)** ⚑  free / tencent
@@ -3046,10 +3062,12 @@
 - **[unsloth/Qwen3.8-Flash-Next-GGUF](models/model-serving/unsloth-qwen3.8-flash-next-gguf.md)** ⚑  free / unsloth
   - Qwen3.8-Flash-NextのUnsloth配布GGUF量子化群。紹介対象のUD-IQ2_XSは3分割で約70.6GiB。
 
-### その他（52）
+### その他（56）
 
 - **[169Pi/Alpie_seed](models/other/169pi-alpie_seed.md)** ⚑  free / 169Pi
   - Qwen3.5-9Bを基にしたAlpie_seed。OllamaとGGUF配布があり、紹介はSWE-Bench Verifiedのコーディング評価。
+- **[Apex-35B-V1.0](models/other/apexintelligence-ai-apex-35b-v1.0.md)** ⚑
+  - 公式モデルカードは、35B総パラメータ・約3B活性化のMoEモデルとして、コーディング、質問応答、検索、ツール利用、およびAI・計算科学・ロボティクスシミュレーションの研究用途を挙げている。長さ262,144トークンのコンテキスト（入力と出力の合計）と動的なthinking modeも記載されている。これらの機能・性能
 - **[Arete-27B](models/other/nousresearch-arete-27b.md)** ⚑
   - Nous Researchは、Arete-27Bを一般的なアシスタント用途やエージェント作業、および追加学習による価値観・振る舞いの変化を調べる研究向けと説明している。Qwen3.8-27Bをベースに、自由な表現、国家イデオロギー、国家と市場、教育、プライバシーと監視、民主主義、環境政策の7カテゴリを対象に教師あり微調
 - **[BEN3（Background Erase Network）](models/other/pramallc-ben3.md)** ⚑
@@ -3096,8 +3114,14 @@
   - 日本語音声を文字起こしする約262MパラメータのRNN-T ONNXモデル。公式モデルカードでは、約0.09〜60秒の単一発話をCPU上で認識するPython例を掲載している。作者の記事の評価では、asr-ja-benchの5データセットにおける加重平均strict CERは貪欲法で6.19%、幅4のビームサーチで6.
 - **[LFM3-1.7B-abliterated](models/other/orcarouter-lfm3-1.7b-abliterated.md)** ⚑
   - 配布者は、LiquidAI/LFM3-1.7Bを基に拒否方向を除去した1.7Bパラメータのテキスト生成モデルと説明しています。モデルカード掲載の評価では、有害プロンプトへの拒否率がベースモデルより低く、通常の能力評価ではGSM8KとCMMLUはほぼ同等、MMLUは低下したと報告されています。これは配布者の評価報告であり
+- **[LingBot-Navi](models/other/robbyant-lingbot-navi.md)** ⚑
+  - 公式モデルカードでは、Navigation Transformerが視覚的グラウンディング、画像位置推定、座標ナビゲーション、探索を扱い、Local Plannerが局所実行を担うと説明している。公式READMEには空間メモリ構築、物体グラウンディング、画像位置推定、座標ナビゲーション、予測経路の実行、フロンティア探索
+- **[LongCat-2.5](models/other/meituan-longcat-longcat-2.5.md)** ⚑
+  - 配布者のモデルカードは、視覚理解とエージェント型コーディングを統合したネイティブマルチモーダルMoEモデルと説明し、複雑なコードベース開発、プロジェクト構築、創作デザイン、3Dタスクを用途として挙げている。これらは提供者の説明であり、個別用途の品質を独立に確認したものではない。
 - **[Lunar-Trace-31B (i1 GGUF)](models/other/mradermacher-lunar-trace-31b-i1-gguf.md)**  free / mradermacher
   - Gemma-4-31B-it を土台に4モデルをマージした31Bモデルを、量子化してローカルで動かせる(チャット・ロールプレイ・創作・長編ストーリー)
+- **[NVIDIA Kumo Tabular](models/other/nvidia-kumo-tabular.md)** ⚑
+  - NVIDIAの説明では、分類ではクラス確率、回帰では999個の分位点を予測する表形式データ向けモデル。数値・カテゴリ特徴量を持つ単一テーブルのラベル付き行をコンテキストとして、同じテーブルの未ラベル行を推論する。タスク固有の学習や調整なしに予測する方式とされる。
 - **[NVIDIA Nemotron 3.5 Bolt E2B 2GB](models/other/nvidia-nvidia-nemotron-3.5-bolt-e2b-2gb.md)** ⚑
   - NVIDIAの説明では、Gemma-4-E2B-itを追加事後学習したテキスト入出力モデルで、複数ターンのツール利用、指示追従、入力へのグラウンディングを強化し、ローカルの音声・デバイスアシスタントや組み込み用途を想定しています。これは提供者による説明で、独立した性能確認ではありません。
 - **[Nex-N3-266B-Base](models/other/nex-agi-nex-n3-266b-base.md)** ⚑
@@ -3153,7 +3177,7 @@
 - **[mradermacher/gemma-4-31B-it-ARA-heretic-GGUF](models/other/mradermacher-gemma-4-31b-it-ara-heretic-gguf.md)** ⚑  free / mradermacher
   - gemma-4-31B-it-ARA-hereticのmradermacherによるGGUF配布。Sophon記事の引用にあるが別のテキストモデル。
 
-### 動画生成パイプライン（29）
+### 動画生成パイプライン（30）
 
 - **[10Eros-Max v1.0 Ref2VA Orthfix](models/video-gen/tenstrip-10eros-max.md)** ⚑
   - モデルカードでは、v1.0を複数画像参照、または単一画像の開始・終了フレーム入力を主な用途とする動画生成モデルとして説明している。音声を参照して声質を扱うオプションにも言及がある。複数参照画像の反映精度向上とキャラクター間の衣装混在抑制は投稿者の告知内容であり、独立した比較結果は確認できていない。
@@ -3193,6 +3217,8 @@
   - 作者の説明では、MiniMax H3 Ref2VA用LoRAが、移動・拡大縮小・削除などを加えた粗編集動画を入力として、空いた領域を周囲に合う背景や映像内容で補い、編集後のクリップを再生成する。入力は、被写体を新しい位置に置き、空白をRGB 128の灰色で塗った粗編集動画と、塗り直す領域および境界のブレンド帯を示すピク
 - **[RelayVSR（ComfyUI 向け 2x/4x 動画アップスケーラ）](models/video-gen/comfy-org-relayvsr.md)** ⚑  Comfy-Org
   - **AI 動画向けの 2倍 / 4倍アップスケーラ**。ComfyUI で使えるように再パッケージされたモデルファイル一式。
+- **[Sulphur-3](models/video-gen/sulphurai-sulphur-3.md)** ⚑
+  - 公式READMEはSulphur 3をMiniMax H3ベースの動画生成モデルと説明している。投稿者はNSFW向けの全量微調整モデルで、特定の表現を改善したと述べているが、その効果は独立に確認していない。
 - **[TE-PK-Minimax-H3（MiniMax H3向けテキストエンコーダー投影・LoRA群）](models/video-gen/alissonerdx-te-pk-minimax-h3.md)** ⚑
   - 配布ページは、Qwen系などのテキストエンコーダー出力をMiniMax H3向けに利用する投影・LoRA重みを掲載している。重みの種類や対象エンコーダーによって構成が異なり、テキスト専用とVision LoRA付きの別がある。類似度やR²などの値、および検証結果は配布者による報告で、独立に確認した性能ではない。
 - **[TaoLiveAIGC/TaoMate-HD-preview](models/video-gen/taoliveaigc-taomate-hd-preview.md)** ⚑  free / TaoLiveAIGC
@@ -3257,7 +3283,7 @@
 - **[sensenova/SenseNova-U1.5-8B-MoT-TailSteer](models/image-gen/sensenova-sensenova-u1.5-8b-mot-tailsteer.md)** ⚑  free / sensenova
   - SenseNova-U1.5-8B-MoTにTailSteerを適用した画像編集重み。
 
-### 音声・TTS（18）
+### 音声・TTS（19）
 
 - **[ACE Music V1 Flash](models/tts-audio/ace-music-ace-music-v1-flash.md)** ⚑
   - 説明文と任意の歌詞から、最大10分・48 kHzステレオの楽曲を生成するモデルとして紹介されている。歌唱またはインストゥルメンタルに対応し、ABC記譜による旋律・コードの作成や、既存曲のカバー機能もREADMEに記載。
@@ -3271,6 +3297,8 @@
   - 作者の説明では、音声を聞きながら音声とテキストを同時に出力する全二重の音声対話モデル。約133ミリ秒ごとのフレームで入力音声を処理し、応答音声とテキストを生成する。公式READMEは英語、スペイン語、ポルトガル語、ドイツ語、フランス語、中国語、日本語、ロシア語、韓国語を挙げている。これは作者の説明であり、独立した品質評
 - **[Haru-4B](models/tts-audio/higurashi-ai-haru-4b.md)** ⚑
   - 音声を聞きながら音声とテキストを同時に生成する全二重の音声対話モデル。公式モデルカードは7.5 Hz（約133 msごと）の処理、連続音声表現、キャラクターカードと参照音声による制御を説明している。作者は低遅延・多言語対応を掲げている。
+- **[LARA-Gen](models/tts-audio/lsm571-lara-gen.md)** ⚑
+  - モデルカードは、arousal（覚醒度）とvalence（感情価）を1〜9の連続値で指定して音楽を生成するモデルとして説明している。入力値は(arousal, valence)の順で、(x-5)/4により正規化される。カード記載の実行例はarousal 7.4、valence 5.8。著者らの論文も連続valence–
 - **[Mach Boom](models/tts-audio/syzygyresearch-mach-boom.md)** ⚑
   - 英語テキストから音声を合成するTTSモデル。作者のモデルカードでは、Mach BoomをPhonon 31mを3.5 bits per weightで圧縮したモデルと説明し、18.2 MB、単一CPUコアで実時間の8〜10倍の合成速度を掲げています。モデルカード内の比較試験では、250件の英語テスト文に対する単語誤り率
 - **[Mithi v1 Flash](models/tts-audio/oomni-mithi-v1-flash.md)** ⚑
@@ -3295,6 +3323,33 @@
   - VoxCPM2の重み配布。文章で声を設計し、参照音声の声質と話し方を制御する2Bの多言語TTS。
 - **[spybyscript/scyllasband](models/tts-audio/spybyscript-scyllasband.md)** ⚑  free / spybyscript
   - 発話と歌唱をdelivery_modeで切り替えるScylla's Bandの音声重み。14声と発話の多言語・歌唱の英語対応を案内。
+
+### 3D・モーション（12）
+
+- **[Apple Depth Pro 2 H+ (DepthPro2-H)](models/3d-motion/apple-depthpro2-h.md)** ⚑
+  - Appleのモデルカードは、通常のカメラ画像や動画から各ピクセルのメートル単位の深度を推定するモデルと説明している。H+は872Mパラメータ。シャープな物体境界や動画フレーム間の一貫性も説明されているが、これは提供元の説明であり、投稿者の「すごく良い」という評価も独立した比較結果ではない。
+- **[CCORE GLB-3D-Coder 1.7B](models/3d-motion/ccore-qwen3-1.7b-glb-3d-coder.md)** ⚑
+  - 作者の説明では、自然言語で3Dアセットを指定すると、インタラクティブなプレビューとGLB書き出しボタンを含むThree.jsのHTMLを生成する。生成したGLBをGodotなどの3Dエディタに取り込む用途。出力品質やエディタ上での利用可能性は独立検証していない。
+- **[ComfyUI-InstantHMR 用 InstantHMR 重量](models/3d-motion/jtydhr88-comfyui-instanthmr.md)** ⚑
+  - 配布者の説明では、画像・動画中の人物についてポーズ、体形、2D/3Dの70キーポイント、MHRボディメッシュを推定するComfyUI向け重み。ノードREADMEでは、出力をComfyUI標準のSAM 3D Body系ノードで平滑化・描画・アニメーション書き出しに利用できるとしている。これらは配布者・ノード作者の説明であ
+- **[Direct3D-v3](models/3d-motion/comfy-org-direct3d-v3.md)** ⚑
+  - ComfyUI向けに再パッケージされたDirect3D-v3モデル。ページはImage-to-3Dモデルとして分類している。
+- **[Idol](models/3d-motion/speridlabs-idol.md)**  free / speridlabs
+  - 物体が写った1枚の画像 (写真・レンダリング・生成画像) から、最大 1,048,576 個の 3D Gaussian を生成し、標準的な 3DGS の .ply として出力する
+- **[Inkling 2 Mini-3D-Coder](models/3d-motion/ccore-inkling-2-mini-3d-coder.md)**
+  - 配布者は、文章からThree.jsのインタラクティブなシーンを生成し、ブラウザーで開ける単体HTMLを出力するモデルと説明している。LoRAとベースモデルの比較では、19シーン・75組の同一プロンプト/seedで平均34.7%の生成トークン削減を報告している。これは配布者の評価結果であり、シーンごとに差があり、プロンプ
+- **[InstantHMR](models/3d-motion/momolesang-instanthmr.md)**
+  - 単一画像から人物の3D姿勢・形状を推定し、70個の2D/3DキーポイントやMHRパラメータを出力するモデル。モデルカードはONNXグラフがMHRパラメータ等を返し、別のmhr-body.onnxが70個の3Dキーポイントと18,439頂点のメッシュを生成すると説明している。
+- **[MetricTrail 1.0 (DINO-DPVO チェックポイント)](models/3d-motion/nvidia-metrictrail.md)**  free / NVIDIA
+  - 時系列 RGB 画像列からカメラ軌跡 (c2w / w2c, [N,4,4]) とフレーム毎のメートル深度を推定する。視覚オドメトリ (VO) と 3D 再構成の研究向け。
+- **[MoGe-2 ViT-L](models/3d-motion/microsoft-moge-2-vitl.md)** ⚑
+  - 単眼のオープンドメイン画像から、メートルスケールの3D point mapとdepth map、カメラ内部パラメータを推定する。公式READMEではMoGe-2 ViT-Lを326Mパラメータとして掲載。投稿者は単一画像からpoint map・depth・カメラFOVを1回のforward passで推定すると紹介して
+- **[Shot Reader v2](models/3d-motion/voyager-so-shot-reader-v2.md)** ⚑
+  - 1本の連続した動画ショットを解析し、カメラの高さ・角度・レンズ・移動、手持ち撮影かどうか、人物等の位置や動き、背景セットをJSONのショットシートとして出力する。キャプション、検索タグ、信頼度も含む。モデルカードはBlender等で再構築可能な形式と説明しているが、再構築の品質を保証するものではない。
+- **[UniMate チェックポイント](models/3d-motion/linzhan-unimate.md)**  free / Linzhan Mou ほか（Princeton / UC Berkeley / MIT / NTU）
+  - [UniMate](https://github.com/Friedrich-M/UniMate)（任意骨格向けテキスト→モーション）の**学習済みチェックポイント配布**。設定 JSON・正規化統計（.npy）・各ステップの .pt が入る。
+- **[facebook/sam-3d-body-dinov3](models/3d-motion/facebook-sam-3d-body-dinov3.md)** ⚑  free / facebook
+  - SAM3D BodyのDINOv3系重み。単画像の体・足・手を含む人体メッシュ推定に用いる。
 
 ### コーディングエージェント（12）
 
@@ -3323,28 +3378,7 @@
 - **[webAI TwIL-8B](models/coding-agent/webai-official-twil-8b.md)** ⚑
   - 配布元のモデルカードは、数学、コード、指示追従向けの8.8Bテキスト生成・推論モデルと説明している。balancedとverboseの2種類があり、balancedは短めの推論、verboseは難しい問題で長めに推論する用途として案内されている。性能値は配布元の評価であり、GGUF版は評価に使われたbf16重みと小さな
 
-### 3D・モーション（9）
-
-- **[CCORE GLB-3D-Coder 1.7B](models/3d-motion/ccore-qwen3-1.7b-glb-3d-coder.md)** ⚑
-  - 作者の説明では、自然言語で3Dアセットを指定すると、インタラクティブなプレビューとGLB書き出しボタンを含むThree.jsのHTMLを生成する。生成したGLBをGodotなどの3Dエディタに取り込む用途。出力品質やエディタ上での利用可能性は独立検証していない。
-- **[ComfyUI-InstantHMR 用 InstantHMR 重量](models/3d-motion/jtydhr88-comfyui-instanthmr.md)** ⚑
-  - 配布者の説明では、画像・動画中の人物についてポーズ、体形、2D/3Dの70キーポイント、MHRボディメッシュを推定するComfyUI向け重み。ノードREADMEでは、出力をComfyUI標準のSAM 3D Body系ノードで平滑化・描画・アニメーション書き出しに利用できるとしている。これらは配布者・ノード作者の説明であ
-- **[Direct3D-v3](models/3d-motion/comfy-org-direct3d-v3.md)** ⚑
-  - ComfyUI向けに再パッケージされたDirect3D-v3モデル。ページはImage-to-3Dモデルとして分類している。
-- **[Idol](models/3d-motion/speridlabs-idol.md)**  free / speridlabs
-  - 物体が写った1枚の画像 (写真・レンダリング・生成画像) から、最大 1,048,576 個の 3D Gaussian を生成し、標準的な 3DGS の .ply として出力する
-- **[Inkling 2 Mini-3D-Coder](models/3d-motion/ccore-inkling-2-mini-3d-coder.md)**
-  - 配布者は、文章からThree.jsのインタラクティブなシーンを生成し、ブラウザーで開ける単体HTMLを出力するモデルと説明している。LoRAとベースモデルの比較では、19シーン・75組の同一プロンプト/seedで平均34.7%の生成トークン削減を報告している。これは配布者の評価結果であり、シーンごとに差があり、プロンプ
-- **[MetricTrail 1.0 (DINO-DPVO チェックポイント)](models/3d-motion/nvidia-metrictrail.md)**  free / NVIDIA
-  - 時系列 RGB 画像列からカメラ軌跡 (c2w / w2c, [N,4,4]) とフレーム毎のメートル深度を推定する。視覚オドメトリ (VO) と 3D 再構成の研究向け。
-- **[MoGe-2 ViT-L](models/3d-motion/microsoft-moge-2-vitl.md)** ⚑
-  - 単眼のオープンドメイン画像から、メートルスケールの3D point mapとdepth map、カメラ内部パラメータを推定する。公式READMEではMoGe-2 ViT-Lを326Mパラメータとして掲載。投稿者は単一画像からpoint map・depth・カメラFOVを1回のforward passで推定すると紹介して
-- **[UniMate チェックポイント](models/3d-motion/linzhan-unimate.md)**  free / Linzhan Mou ほか（Princeton / UC Berkeley / MIT / NTU）
-  - [UniMate](https://github.com/Friedrich-M/UniMate)（任意骨格向けテキスト→モーション）の**学習済みチェックポイント配布**。設定 JSON・正規化統計（.npy）・各ステップの .pt が入る。
-- **[facebook/sam-3d-body-dinov3](models/3d-motion/facebook-sam-3d-body-dinov3.md)** ⚑  free / facebook
-  - SAM3D BodyのDINOv3系重み。単画像の体・足・手を含む人体メッシュ推定に用いる。
-
-### RAG・検索（5）
+### RAG・検索（6）
 
 - **[AtomicChat Mistral Multimodal Embed 1B (Clipstral) GGUF](models/rag/atomicchat-mistral-multimodal-embed-1b-gguf.md)** ⚑
   - 配布者の説明では、テキスト・画像・動画を正規化された1,024次元ベクトルにし、内積でテキストと画像・動画の類似度を計算する。配布者が示す評価では、Q3_KはFlickr30kのtext→image R@1が80.14%、MSR-VTTのtext→video R@1が63.67%。これは配布者の評価結果であり、独立実測
@@ -3354,6 +3388,8 @@
   - 作者の説明では、約253Mパラメータの言語モデルが、ディスク上の知識パックを検索し、取得した文章を根拠に回答・引用する設計。知識パックを差し替えて回答対象を変更できるとしている。公式モデルページの評価表では、298問の環境内評価でLSLM-1は70%、単体では0%。パック内の値を変更した場合に変更後の値を回答した割合は
 - **[MiniCPM-V 4.7（1B・オンデバイス VLM）](models/rag/openbmb-minicpm-v-4-7-1b.md)**  free / OpenBMB（清華大学 THUNLP / ModelBest）
   - 画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。
+- **[OmniEVIE-4B](models/rag/tencent-omnievie-4b.md)** ⚑
+  - Tencentのモデルカードでは、テキスト、自然画像、視覚文書、動画などを対象とするマルチモーダル検索モデルと説明されています。検索結果から文書ページ内の位置や動画の時間区間を取得する機能も記載されています。
 - **[Unsloth EmbeddingGemma 2 GGUF](models/rag/unsloth-embeddinggemma-2-gguf.md)** ⚑
   - Google DeepMindのEmbeddingGemma 2をGGUF形式で利用できる。モデルカードはテキスト（コードを含む）、画像、動画、音声を768次元の共通ベクトル空間に埋め込むモデルと説明し、検索、RAG、分類、クラスタリングなどを用途例に挙げている。これらはモデルカードの説明であり、この登録での独立評価で
 
@@ -4143,6 +4179,7 @@
 - [MPFB2](entries/3d-motion/makehumancommunity-mpfb2.md) — unverified / 公式資料に基づく確認。Blenderでの動作、Python経由の自動化、外部モーションキャプチャとの互換性、制作時間や工程全体の費用は未検証。GitHubの最新タグは確認したが、公開日時の年とタイムゾーンは確認できていない。 GitHub APIでライセンスを確認できていません。
 - [Magic UV](entries/3d-motion/nutti-magic-uv.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [patch-gg/anymove](entries/3d-motion/patch-gg-anymove.md) — unverified / 5秒2カメラ0.26ドルだけでなく実用1動作約3ドル・合格率58%等も作者説明。8本脚・寝姿・翼・尻尾等は不可。クラウド版なし、速度・精度は未追試。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [TreeGen Studio](entries/3d-motion/samg-coder-procthreetree.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はv2.9.0および1,441 assets、1,362 plant presetsと述べるが、添付READMEはv2.15.0および1,365 plant presetsを示す。READMEでは投稿のv2.9.0と1,441 assetsを確認できない。 投稿ではv2.9.0と1,441 assets、1,362 plant presetsと述べていますが、添付READMEはv2.15.0を示し、1,365 plant presetsと記載しています。投稿の数値はREADMEで確認できません。READMEにある機能・手順も独立実測ではなく、実用性や再現性は未確認です。
 - [prompt2rig — プロンプトから3Dキャラクター動作を生成](entries/3d-motion/blendi-remade-prompt2rig.md) — unverified / コードはApache-2.0だが、HQパスの依存関係が商用を制限。GVHMR=教育・研究・非営利のみ。SMPL-X=非商用（商用はMeshcapadeから別途）。WiLoR=CC-BY-NC-ND。MANO=非商用。Ultralytics YOLO=AGPL-3.0（コピーレフト、エンタープライズライセンス別途）。MediaPipe・three.jsは商用可。Webアプリ・ライブプレビュー・動画生成は商用可能。HQパスを商用で使うには依存関係の置き換えまたは別途ライセンスが必要。動画モデル（FLUX 3 Max/H3 Max Turbo）はfalおよびモデル提供元の条件に従う。当方未実行。 当方でインストール・動作・性能の実行検証はしていない。
 - [ldraw-nova](entries/3d-motion/anteloc-ldraw-nova.md) — unverified / READMEでは、生成モデルは正しいとみなせる水準に達していない場合があったと作者が述べている。TypeSafe APIキーがない場合は再ランキング検索が使えず、全文検索に切り替わり、作者の見立てではモデル品質が下がる可能性がある。Webアプリにはログイン機能がないため、信頼できるネットワークでのみ実行するようREADMEが案内している。
 - [Robust Weight Transfer for Blender](entries/3d-motion/sentfromspacevr-robust-weight-transfer.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
@@ -4200,6 +4237,7 @@
 - [1枚絵からローカル3D空間を生成するデモ（LUCIAN）](links/3d-motion/lucianlamp-1image-3d-demo.md) — unverified, low-quality / 投稿はデモ動画と主張のみで、コード・重み・手順・配布リンクが無い。『Claude Opus 5.5 と gptimage だけで1枚の画像から歩ける3D空間をローカル生成、LOD/ストリーミング対応、外部アセット・生成3Dモデルなし』は本人の説明で、第三者の再現・検証は無い。投稿を引用した cat_SI1 の称賛のみで、一次情報は追加されていない。カタログの再現可能な配布物には該当しないため、情報としてのみ収録。
 - [4DAnyone](links/3d-motion/4danyone.github.io-4danyone.md) — unverified / 投稿は Faltwerk という4DGS圧縮・配信ツール（1.4GB→5〜7MB、Quest 3 で25〜40Mbps配信、AIアバターへの影付け）を名乗るが、対象ページに Faltwerk の記載は一切なく、実体は別プロジェクト 4DAnyone（SIGGRAPH Asia 2026）。投稿の圧縮率・配信帯域・実演は一次情報で確認できず本項目には採用していない。James C. Kane はページ内で 4DGS プレイヤー作者として謝辞に出るのみ。リポジトリは Apache-2.0 だが third_party（GVHMR 等）は別ライセンスで、パイプライン全体の商用利用は要確認。推論には 22GB 級 VRAM の GPU が必要。
 - [Animatica Marionette – 手足をドラッグするだけで全身のポーズを調整！Blender・Maya用アニメーション編集ツール](articles/2026-12-07-author-animatica-marionette-blender-maya.md) — unverified / 記事の7分20秒対1分18秒は、公式製品ページが操作回数と各操作の割当時間から算出した推定値で、独立した実作業時間の測定ではない。
+- [Apple Depth Pro 2 H+ (DepthPro2-H)](models/3d-motion/apple-depthpro2-h.md) — unverified / 投稿者の品質評価は独立に検証されていない。H+は872Mパラメータで、配布重みは3.49 GB。公式モデルカードはApple Machine Learning Research Model Licenseに基づく非商用の科学研究・学術開発用途と説明している。実用時の性能はハードウェアや入力条件に依存する。
 - [Astraでキャラクター動画からゲーム用アニメーションを作る手順](articles/2026-12-13-author-astra.md) — unverified / 投稿者はAstraが全工程を実行できると述べているが、Astra・H3・AnyMoveを組み合わせた動作、必要なGPU条件、ゲームへの取り込み結果は独立確認していない。
 - [Blender](links/3d-motion/blender.org-blender.md) — unverified / Blender 自体は GPL の無料ソフトで、モデリング/レンダー/Python API は公式で確認済み。ただし投稿の『瓶・液体・金キャップ・ロゴを全部コードから』は投稿の主張で、.blend も生成スクリプトも配布されていないため再現性は未検証。動画は 1440x1800 の1フォーマットで、16:9/9:16/1:1 の3形式は UI 上は終盤 6/6 で完了表示になるが、実ファイルは確認できない。『GPU from 2016』は画面内の GTX 1050 Ti 表記で、実測ではない。投稿の $1,500–5,000 も未検証。
 - [CCORE GLB-3D-Coder 1.7B](models/3d-motion/ccore-qwen3-1.7b-glb-3d-coder.md) — unverified / Reddit投稿ではearly test checkpointで一部プロンプトの再試行が必要と作者が述べているが、現在のモデルカードはfinal checkpointと記載している。投稿後に更新されたチェックポイントを対象とする。モデルの出力品質やGLBの実用性は独立検証していない。
@@ -4219,6 +4257,7 @@
 - [RoMo Hands](links/3d-motion/romodataset.github.io-romo-hands.md) — unverified / データはCC BY-NC 4.0で非商用研究利用に限定。データファイルへのアクセスにはHugging Faceでの認証と条件への同意が必要。3D手モデルの再構成には別ライセンスのMANOモデルが必要。データの料金は公式資料で明記を確認できず。
 - [SAM 3.1・SAM 3D Bodyの複数人モーション制作例](articles/2026-11-09-https-x.com-l_arch_01-status-2119383964167409667.md) — unverified / 配布元の独自SAM Licenseと手動承認ゲート、元映像の人物の同意・プライバシーに注意。UI比較映像は精度・一貫性の独立測定ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [SHOT OF THE DEAD — ブラウザ3Dプリビズ](links/3d-motion/shotofthedead.com-shot-of-the-dead.md) — unverified / macOS/WindowsのChrome対象。Safari/Firefox非対応、他Chromiumは未検証。最終AI動画は外部モデルで生成する。投稿の12月10日までのPro特典、25ドル割引・コードLOOPYは投稿者の案内で、今回有効性を確認していない。 当方では導入・生成・操作の実行検証をしていない。
+- [Shot Reader v2](models/3d-motion/voyager-so-shot-reader-v2.md) — unverified / 精度の数値はモデル提供者が記載した評価で、独立検証ではない。カード記載の比較は正解が既知の合成テストショット等を使った条件であり、実写のレンズズームには正解データがないと説明されている。位置は単眼推定で通常数メートルの誤差があり、入力は連続した1ショット単位。
 - [SlimeVRのヘッドセット不要モーションキャプチャモード紹介](articles/2026-11-06-author-slimevr.md) — unverified / 汎用性や制約の少なさ、スタジオ級の品質は投稿者側の説明で、独立検証された性能としては確認できない。試用にはSlimeVRトラッカーとDiscordのベータチャンネルへのアクセスが必要と投稿に記載されている。
 - [Solvaix MEP・Claude間取り図からの設計事例](articles/2026-11-09-https-x.com-taziku_co-status-2119267211206635743.md) — unverified / 件数はSolvaixの自己申告で独立検証なし。建築・設備の法令/構造/安全審査をAIや案数だけで代替できない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [TailorRig](links/3d-motion/xxxx0601.github.io-tailorrig.md) — unverified / 論文・デモと研究用データセットは公開。記載されたGitHubコードURLは404、推論コード・重みは未確認。データセットカードは学術研究のみ・商用や製品利用不可とし、LICENSE原文は対象をソフト・重みと記載しているため、対象範囲や第三者素材の権利は配布元に確認。性能は論文の評価で実行未検証。
@@ -5531,6 +5570,7 @@
 - [AssppWeb](entries/link-service/lakr233-assppweb.md) — unverified / 公開インスタンスに公式提供はなく、改変されたフロントエンドが認証情報を取得する危険があるとREADMEが明記している。利用するインスタンスの信頼性、IPA取得・インストールの実用性、各アプリでの動作は独立確認していない。
 - [BiliSail（哔帆）](entries/link-service/ckopoer-bilisail.md) — unverified / READMEの記載はプロジェクト側の説明であり、実用性や各プラットフォームでの動作を独立に検証したものではない。README上でもAndroid実機での実行・再生・ダウンロード・更新、macOSとiOSの実機起動・再生・署名等は未確認とされている。
 - [Openverse](entries/link-service/wordpress-openverse.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
+- [OnlyTranslate（只译）](entries/link-service/airhunter-onlytranslate.md) — unverified / 各翻訳サービスの料金、API利用上限、アカウントや支払い方法の要否はこのREADMEではサービス別に確認できない。利用条件は各サービス提供元で要確認。 GitHub APIでライセンスを確認できていません。
 - [MHub](entries/link-service/jizizr-mhub.md) — unverified / 利用可能な機能は各プラットフォームのアカウント、地域、上流APIに依存する。Apple Music再生には利用者自身によるアカウントとwrapperサービスの設定が必要。音楽API自体にユーザー認証はなく、共有アカウントを設定したサービスを匿名で公開しないようREADMEが注意している。
 - [吟诗](entries/link-service/ttnan-yinshi.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Aura](links/link-service/aura.build-aura.md) — unverified / 未確認: (1) MCPのツール一覧・レート制限・1操作あたりのプロンプト消費量は、Auraアカウントなしではtools/listを取得できず未確認（未認証は401のみ確認）。(2) 公開REST API/CLIの有無は公式文書で確認できず、api.aura.build はサイトと同じHTMLを返すだけ。(3) テンプレート/コンポーネント/アセット数はページ間で記述が食い違う（料金ページFAQ: 5,000+テンプレート・2,800+コンポーネント・30,000+アセット、learn/introduction: 1000+テンプレート・1400+コンポーネント・20,000+アセット）ため数値は採用しない。(4) 月払い価格は料金ページのプラン設定（配信JSバンドル）から取得し、年払い額はページ表示のプロモ価格。年払い50%オフは期間限定表示で終了時期は不明。(5) MCPエンドポイントは初回probeで401を確認したが、再試行時に25秒タイムアウトした（一時的な可能性）。生成品質・出力の再現性は実生成していないため未評価。
@@ -5771,6 +5811,7 @@
 - [Adaptive-Looped-Qwen4-35B-A3B-4bit-MLX](models/model-serving/rapid-mlx-adaptive-looped-qwen4-35b-a3b-4bit-mlx.md) — unverified / モデルカード記載のベンチマーク、性能・メモリ値、動作条件は独立に検証していない。実用時の再現性は未確認。
 - [AtomicChat Arete-27B GGUF](models/model-serving/atomicchat-arete-27b-gguf.md) — unverified / unverified。量子化の一致率・ファイルサイズなどの数値は配布者AtomicChatによる測定報告で、独立実測ではない。実用時の性能や手元の環境での再現性は未確認。必要メモリはコンテキスト長などでも変わる。
 - [AtomicChat Qwen4-35B-A3B Uncensored GGUF](models/model-serving/atomicchat-qwen4-35b-a3b-uncensored-gguf.md) — malicious, unverified / 配布者は有害な合成要求に対する回答例を掲載し、違法薬物の合成経路、開始物質、試薬を含む回答を報告している。拒否挙動を変えたモデルとして説明されている。 v6とRepair LoRAの比較は配布者による2,400組の比較。出力トークン数と完了時間の差は報告されているが、精度差の95%区間は全形式でゼロを含む。vision品質は編集済み重みで未検証。投稿にあるStrata Loopの15〜20%向上は、この配布物の効果として確認できない。
+- [Axion 1.0-35B — Reproduction](models/model-serving/axion1-0-axion-1.0-35b.md) — unverified / カード記載のベンチマーク値と機能説明は配布者・論文著者による報告であり、独立に再測定した結果ではない。8 GPUの例が示されているが、必要なGPUメモリなど実行環境の詳細は利用環境に依存する。
 - [Blackfrost-AI/Cyber-Frost-35B](models/model-serving/blackfrost-ai-cyber-frost-35b.md) — unverified / 評価値・速度・更新の性能効果は配布者の報告であり、独立検証していない。
 - [Boole-32B-A2.5B-Preview-GGUF](models/model-serving/precision-numerics-boole-32b-a2.5b-preview-gguf.md) — unverified / RTX 5090での評価・速度は配布者Precision Numericsの報告で、独立した再測定ではありません。実機での動作および実用性・再現性は未確認です。公式カードは専用フォークとboole-demoを使うCUDA GPU環境を必要条件とし、stock llama.cppでは未対応と記載。一方、カード上部の自動生成利用案内は標準llama.cppやvLLMなども提示しており、モデル固有のQuick Startとの適用範囲が一致しないため、記載した導入手順は専用フォークを使うQuick Startに限定しています。必要VRAMは明記されていません。
 - [BotPsy-0.8B](models/model-serving/qvac-botpsy-0.8b.md) — unverified / 作者は研究・教育用途を掲げ、高リスク用途や金銭・個人情報・健康などを扱う用途を意図していないと記載。言語評価とベンチマーク結果は作者報告で、日本語の対応は明記されていない。利用時はモデルカードと同梱ライセンス条件を確認すること。
@@ -5783,17 +5824,21 @@
 - [Edge0-145B · Q3_K](models/model-serving/edge0-edge0-145b-q3k.md) — unverified / 速度・ベンチマーク値は配布者の報告です。ライセンスの適用範囲と商用利用条件は、Edge0およびQwen由来部分それぞれのライセンス本文で確認してください。
 - [GLM-5.3-Flash hand-mixed GGUF（AJ-IQ2_XXS／AJ-IQ3_XXS）](models/model-serving/aj9o9-glm-5.3-flash-gguf.md) — unverified / README記載の速度・品質評価は配布者による測定・主張で、独立検証は未確認。AJ-IQ3_XXSは配布者もベンチマーク未実施としている。READMEの言語メタデータは英語・中国語だが、日本語対応の有無は記載から確認できない。
 - [GameDecider v0.1 (Ettin-400M)](models/model-serving/holdoutlabs-gamedecider.md) — unverified / 性能、精度、レイテンシ、評価値は作者による報告で、独立実測ではありません。評価セットは非公開と記載されています。実用時の精度やしきい値の適合性は利用者側の質問で確認されていません。
+- [Gemma 4 31B it uncensored GGUF (ressl)](models/model-serving/ressl-gemma-4-31b-it-uncensored-gguf.md) — unverified / Q2_Kはページ上で約12 GBのファイルとされるが、12 GBのVRAMで動作する保証は確認できない。ページの拒答率・品質・性能値は配布者Robert Resslの報告で、独立検証ではない。GGUF版はテキスト専用で、画像入力を含むマルチモーダル対応は確認できない。
 - [HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive](models/model-serving/hauhaucs-gemma-4-e4b-uncensored-hauhaucs-aggressive.md) — unverified / 「0/465 Refusals」は配布者の自己申告で、評価条件や独立検証は確認できない。ページ本文は4B parametersと記す一方、Hugging Faceのモデル情報表示は8B paramsとしており、パラメータ数の表示に食い違いがある。
 - [Huihui DeepSeek V4.1 Flash 1017 Abliterated GGUF](models/model-serving/huihui-ai-huihui-deepseek-v4.1-flash-1017-abliterated-gguf.md) — unverified / llama.cpp公式リリースb11870の記載から確認できるのはDeepSeek-V4.1-Flashアーキテクチャの追加までで、この配布物およびStrata/Unsloth各パッチを最新llama.cppで動作確認した記録は確認できない。配布者はStrata patchについて対象となるCoder版IQ2_XXSにユーザー自身で適用するよう記載している。モデルの実用性・再現性は未確認。
 - [Hyperflare MoE Offload Predictors](models/model-serving/local-inference-lab-hyperflare-offload-predictors.md) — unverified / 性能値と完全常駐実行との数値的同等性は配布者の記載であり、独立した再現確認はしていない。対応条件は対象モデル・GPU世代・量子化形式ごとに限定される。
 - [ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF](models/model-serving/ista-daslab-qwen3.8-flash-next-gsq-rco-gguf.md) — unverified / Unsloth版との性能比較は個人の感想で独立測定なし。量子化方式と条件の違いをファイルサイズだけで評価しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Inkblot-2-mini](models/model-serving/ex0bit-inkblot-2-mini.md) — unverified / ベンチマークは配布者が記載した固定公開スライス（n=32〜300）での結果で、独立した第三者による再現は未実施とREADMEに記載。大規模な一般性能を示すものではない。モデルロード例は記載されているが、この確認では実行・実用性を検証していない。
 - [Inkling-2-Mini GSQ-RCO GGUF](models/model-serving/ista-daslab-inkling-2-mini-gsq-rco-gguf.md) — unverified / 投稿の学習速度1.8〜3.1倍、VRAM約50%削減、精度低下なしという主張は、指定されたGGUFの推論性能を示すものではない。モデルカードが報告するIQ3_Sのベンチマークはreasoning effort xhighで測定された配布者の評価結果であり、独立検証ではない。
+- [Inkling-2-Mini-GGUF (AtomicChat)](models/model-serving/atomicchat-inkling-2-mini-gguf.md) — unverified / 投稿者の「M5 Maxで122 tok/s対llama.cppで40 tok/s」「SSDからのMoE expert streamingでRAM 50%削減」という主張は、このモデルカードでは対象構成・測定条件・比較結果を確認できない。モデルカード記載のA100比較測定は別構成の測定で、投稿の性能主張を裏付けるものではない。
 - [LLM推論システムを段階的に自作して学ぶ手順](articles/2026-12-13-author-llm.md) — unverified / 投稿の提案に沿った実装の実用性・再現性は未確認。リンク先のPageServeリポジトリは別資料としてREADMEを確認したが、投稿の学習手順自体の検証には用いていない。
 - [Ling-3.2-air-GGUF](models/model-serving/bartowski-ling-3.2-air-gguf.md) — unverified / 投稿の「64GiBあれば運用可能」は配布ページで確認できず、IQ3_XXSのファイルサイズ55.67GBだけではKVキャッシュ等を含む実行時の必要メモリは確定しない。投稿の「124B-A5.5B」と異なり、配布ページ記載の元チェックポイントのパラメータ数は128B。
 - [Ling-3.2-flash](models/model-serving/inclusionai-ling-3.2-flash.md) — unverified / ベンチマーク値と性能評価は配布者のモデルカード記載。独立した再現性・実用性能は未確認。1Mトークン構成の推奨環境として大容量GPU複数枚が示されている。
+- [LongCat-2.5-W4A4](models/model-serving/meituan-longcat-longcat-2.5-w4a4.md) — unverified / 利用例はOpenAI Pythonクライアントとmodel_nameを受け取るコードを示すが、接続先やクライアント初期化、必要なサーバー設定・ハードウェア条件はこのREADMEの利用例だけでは特定できない。READMEはNPU展開先としてSGLang-FluentLLMを案内しているが、その手順はここでは確認していない。
 - [LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers](articles/2026-11-03-minsoo-cheong-sungjoo-yoo-loopvq-sub-1-bit-kv-cache-quantization-for-looped-transformers.md) — unverified / 評価値は著者の報告。独立再現、評価対象外のモデルや実行環境への一般化、依存コンポーネントとモデル重みの個別利用条件は未検証。
 - [Looped-Qwen4-35B-A3B v2.2](models/model-serving/sliderforthewin-looped-qwen4-35b-a3b.md) — unverified / 投稿にあるDMTPモデル、600MB、推論速度2.5倍という説明はこの対象モデルの情報ではない。対象モデルカードではv2.2の通常設定におけるstock xhighとの総合精度は統計的に同等と報告され、初期v1.0の単一seedでの大幅向上は分散と出力上限の影響だったと訂正されている。カード掲載の評価値・実行例は作者側の報告であり、この審査では独立に再現していない。
+- [MemT-1.0-Pro](models/model-serving/memtensor-memt-1.0-pro.md) — unverified / ベンチマーク値および長い履歴を扱う効果は、モデルカードと技術レポートに記載された提供者側の報告であり、独立実測ではない。実用時の性能や再現性は未確認。Proの検証済み環境として記載された依存バージョンはあるが、必要GPU容量などの具体的な実行資源条件はモデルカードに明記されていない。
 - [MiniMax-M3.1-Flash-GGUF](models/model-serving/unsloth-minimax-m3.1-flash-gguf.md) — unverified / 投稿者は2-bit版のサイズを143.9GB、評価でのtop-1 token agreementを91.5%と述べているが、モデルカード本文ではこの数値を確認できなかった。数値と実用上の効果は投稿者の主張として扱い、独立した再現結果とはみなさない。モデルカードの実行手順も実機では未検証。
 - [Mubit-Qwen4-35B-A3B-NGram-Memory-512](models/model-serving/mubitlabs-mubit-qwen4-35b-a3b-ngram-memory-512.md) — unverified / 評価値は配布者のモデルカードに記載された報告で、独立した再現・検証は未確認。公開された評価データと全条件の詳細も確認できていない。
 - [Muse-Spark-Open-816B-A42B-GGUF](models/model-serving/unsloth-muse-spark-open-816b-a42b-gguf.md) — unverified / 作者ガイドは2-bit版が256GBのRAM/VRAM/ユニファイドメモリで動くと説明する一方、同ページの必要メモリ表では2-bitが250–316GBとしている。量子化形式・モデルファイルごとの実使用量や実行条件は一律には確定できない。投稿の「Mac Studioで動作」は投稿者の主張であり、この候補の独立した動作確認としては扱っていない。
@@ -5826,6 +5871,7 @@
 - [RadixArk DaisyRose-27B-GGUF](models/model-serving/radixark-daisyrose-27b-gguf.md) — unverified / 投稿の「48GB」区分は投稿者の推奨。公式カードではQ8_0ファイルは29.0 GBと確認できるが、必要VRAMや48GB環境での実行可否は明記されていない。投稿のTerminal-Bench 4.1の5.6から12.0への改善、長時間Agentタスクでの学習効果はこのGGUF READMEでは確認できず、独立検証も未確認。
 - [SC117 Qwen4-35B-A3B Abliterated Strata](models/model-serving/sc117-qwen4-35b-a3b-abliterated-strata.md) — unverified / 実行結果や効果は独立検証していない。モデルカードはBalanced-v3の一部チェックを少数サンプルでの自己報告として示し、Vision・MTP・Loopはv3上でエンドツーエンド再検証していないと明記している。VRAM目安は長文脈の保証ではない。カードの英語・中国語タグだけでは日本語の対応可否は確認できない。
 - [SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF](models/model-serving/sc117-qwen3.8-flash-next-gsq-rco-abliterated-gguf.md) — unverified / 投稿文の「完全無料」「登録・カード不要」はこのモデルカードでは確認できない。モデルカードは拒否方向を除去し、信頼できる組み込みガードレールがなく有害・違法・危険な要求に応じる可能性があると説明している。挙動確認は配布者による小規模なスポットチェックのみで、大規模評価ではない。性能値もStrata上のデュアルGPU構成による配布者の報告で、llama.cpp等の性能を示すものではない。実用・再現性は未確認。
+- [SenseNova-Loop-9B-abliterated-GGUF](models/model-serving/satellitedown-sensenova-loop-9b-abliterated-gguf.md) — unverified / 投稿の「58/83」は派生元のフル精度版の結果であり、対象GGUFの4-bit版・thinking onについては配布者が60/83と報告している。いずれも独立検証ではない。投稿の「10k downloads」は投稿時点の主張として扱う。
 - [Sico-GUI-4B](models/model-serving/microsoft-sico-gui-4b.md) — unverified / 公式モデルカードによると評価はAndroidWorldのみで、他のアプリや実機での動作はベンチマークされていない。複数ステップの操作では誤りが累積し、画面の誤読や完了誤判定が起こりうる。モデルカード記載の評価値は著者報告で、独立実測ではない。
 - [Step 5 Preview](models/model-serving/stepfun-ai-step-5-preview.md) — unverified / 投稿の「Opusの1/6〜1/8のコスト」「P²-MOPD」「半分の学習ステップで回復率95%」および注意機構の詳細は、確認した公式モデルカードでは裏付けを確認できなかった。性能値はモデル提供者の評価記載で、独立実測ではない。TransformersのBF16・2ノード手順は、モデルカード自身がフルモデルの一連の変換・生成手順を未検証と記載している。
 - [Strata実験的control vectorの対象と制限](articles/2026-11-09-topic-strata-experimental-speed-projection.md) — unverified / すべてのモデルへ一般化できない。速度・品質への効果と指定以外のモデルでの互換性は未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -5836,6 +5882,7 @@
 - [WebBrain-RingLoop-16B-A1.4B](models/model-serving/webbrain-one-webbrain-ringloop-16b-a1.4b.md) — unverified / 性能・速度・VRAM値は配布者の報告であり、独立した再現・実機検証は未確認。BF16版はtrust_remote_code=Trueを要する。
 - [inferencekit-engines](entries/model-serving/kittenml-inferencekit-engines.md) — unverified / 速度・品質に関する数値はREADME記載の報告であり、ここでは独立に再現確認していない。手順の実用性・再現性も未確認。個別エンジンごとに必要条件が異なるため、選択したフォルダのrequirementsとREADMEを確認すること。
 - [pentacoxian-dev/Qwen3.8-Flash-Next-IQ3E-Q8D-MTP-GGUF](models/model-serving/pentacoxian-dev-qwen3.8-flash-next-iq3e-q8d-mtp-gguf.md) — unverified / v4/v5は回帰で撤回と明記。一般的なllama.cppや他GPUでそのまま動くとは限らず、速度・control vectorとの組合せは未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [primitive-ai/Ling-3.2-air-NVFP4A16](models/model-serving/primitive-ai-ling-3.2-air-nvfp4a16.md) — unverified / 投稿の速度値について、vLLMの版、測定方法、入力・出力条件などの詳細は投稿と公式モデルカードから確認できず、再現性は未確認。公式モデルカードが示す単一RTX PRO 6000 Blackwellでの測定値は別環境の参考値であり、投稿の値を裏付けるものではない。
 - [sakamakismile/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-NVFP4](models/model-serving/sakamakismile-deepseek-v4-pro-qwen3.5-9b-uncensored-heretic-nvfp4.md) — unverified / 画像説明の検証はBF16展開でありNVFP4 vision配信の確認ではない。ロード9.65GiB・29.35tok/s等はRTX PRO2000 Blackwellでの作者試験。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [tencent/Qwen3.8-27B-DSpine-b16](models/model-serving/tencent-qwen3.8-27b-dspine-b16.md) — unverified / AR比2.71〜3.84倍はカード測定。DFlash2も2.33〜3.17倍で、全条件で圧倒するとは言えない。速度・受入長は未追試。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [unsloth/Qwen3.8-Flash-Next-GGUF](models/model-serving/unsloth-qwen3.8-flash-next-gguf.md) — unverified / サイズが小さいことは性能同等の証明ではない。原チェックのlicenseはotherで、基底モデルと量子化配布の条件を確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -6490,6 +6537,7 @@
 - [TypeSafe Use Case Lab](entries/other/chaitanya-y-typesafe-jev-workflows.md) — unverified / GitHub APIでライセンスはunknownと確認されています。利用・再配布条件はREADMEから確認できません。 GitHub APIでライセンスを確認できていません。
 - [somark-py](entries/other/somarkai-somark-py.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [169Pi/Alpie_seed](models/other/169pi-alpie_seed.md) — unverified / 61.20はMini-SWE-agent・thinking有効・再試行なし・temperature0のモデルカード自己報告。latestタグだけで画像入力可能とは判断しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [Apex-35B-V1.0](models/other/apexintelligence-ai-apex-35b-v1.0.md) — unverified / ベンチマーク値や説明された機能・効果は配布者の報告であり、独立検証は未確認。BF16版は約72 GBで、全コンテキスト長の実行条件として配布者は141 GB以上の単一GPU等を記載している。
 - [Arete-27B](models/other/nousresearch-arete-27b.md) — unverified / 効果の評価値はNous Researchが設計した803問の評価と同社の判定手順に基づく報告。モデル間の一部比較ではデコード設定が異なるため、一般の利用場面で同じ効果が得られるかは未確認。
 - [BEN3（Background Erase Network）](models/other/pramallc-ben3.md) — unverified / 投稿者が報告した誤差、髪の毛の仕上がり、速度の比較は独立検証されていない。投稿内でも解像度が異なる比較（SAM2+MatAnyoneは1600×900、BEN3は1024×1024）と説明されている。配布元は公開版に商用版のfusion networkが含まれないと明記している。
 - [CellGemma E4B](models/other/google-cellgemma-e4b.md) — unverified / README掲載のベンチマーク値は提供者による報告で、独立評価ではない。臨床診断・患者ケア・医療判断には使用せず、生物学的仮説や候補標的は実験室で独立検証するよう公式カードが注意している。
@@ -6515,6 +6563,9 @@
 - [Kanaria v1.0](models/other/parakeet-inc-kanaria.md) — unverified / 精度・速度の評価値は作者が記載したベンチマーク結果で、独立した再測定はしていない。CPU速度はCore i9-12900KのPコア4基など、記事・モデルカード記載の条件に依存する。
 - [LFM3-1.7B-abliterated](models/other/orcarouter-lfm3-1.7b-abliterated.md) — unverified / 評価結果は配布者が記載したもので、独立検証ではありません。拒否率評価はルールベースの冒頭表現分類器によるものとモデルカードに記載されています。MMLU-Proは出力の一部を解析できなかったため測定値ではなく下限値とされています。長文脈、エージェント／ツール利用、多言語性能（CMMLU以外）は未測定です。
 - [LapDraw](entries/other/sachinyadavaug20-lapdraw.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [LingBot-Navi](models/other/robbyant-lingbot-navi.md) — unverified / 公式モデルページでは「Downloads are not tracked for this model」とされており、0は実ダウンロード数を示さない。
+- [LongCat-2.5](models/other/meituan-longcat-longcat-2.5.md) — unverified / ローカル推論に必要な具体的ハードウェア仕様、完全な実行環境と依存バージョンはモデルカードから確定できない。評価値はカード記載の提供者による結果であり、独立検証ではない。
+- [NVIDIA Kumo Tabular](models/other/nvidia-kumo-tabular.md) — unverified / 投稿の「8つの主要ベンチマークで1位」「TabArenaでLimiX-2より最大36倍高速」は今回確認した公式資料で裏付けを確認できない。ベンチマーク比較の条件・結果は未確認。
 - [NVIDIA Nemotron 3.5 Bolt E2B 2GB](models/other/nvidia-nvidia-nemotron-3.5-bolt-e2b-2gb.md) — unverified / リポジトリ名は「2GB」だが、カードのファイル情報ではQ4_K_M GGUFが4.09 GB。投稿の「軽量な2GB版」は実ファイルサイズとしては確認できず、本文では訂正して扱う。カードの利用手順は出典に基づく記載であり、実用・再現性は未確認。
 - [Nex-N3-266B-Base](models/other/nex-agi-nex-n3-266b-base.md) — unverified / 公式GitHub READMEのRelease欄はモデルを「Coming soon」と記載する一方、指定されたHugging Faceページではモデルファイルと利用手順を確認できる。公開状況に資料間の食い違いがある。モデルは未調整のベースモデルで、直接の会話利用やエンドユーザー向け配備には不適とモデルカードが説明している。実行に必要なハードウェア要件は確認できなかった。
 - [Ornith-1.5-9B-uncensored-GGUF](models/other/mradermacher-ornith-1.5-9b-uncensored-gguf.md) — unverified / 「uncensored」は配布者による名称・説明であり、拒否動作や性能は独立検証していない。投稿にある「完全無料」「カード不要」「無審査」について、このモデル配布ページは確認根拠にならない。投稿のFP8説明も対象配布物の量子化一覧と一致せず、同一覧はQ2_K〜Q8_0、F16を掲載。料金、カード要否、実運用上の性能は不明。
@@ -6659,6 +6710,7 @@
 - [AtomicChat Mistral Multimodal Embed 1B (Clipstral) GGUF](models/rag/atomicchat-mistral-multimodal-embed-1b-gguf.md) — unverified / 投稿者は0.5 GB RAMでの実行と、EmbeddingGemma 2より写真で誤りが1.5倍少ないことを述べているが、配布ページで確認できるのはQ3_Kの重みファイル569.3 MBと、Flickr30k／MSR-VTTでの検索評価。必要RAMや投稿の比較条件・指標は確認できない。配布ページ自身もこの独自構造のGGUFについてllama.cppとAtomic Chatでの推論を未確認としている。
 - [DR-Tulu2-4B](models/rag/allenai-dr-tulu2-4b.md) — unverified / モデルカードの対応言語は英語。日本語対応は確認できない。ベンチマーク値は著者による報告で、実機での独立検証はしていない。公式カードは研究・教育用途を示し、利用時はAi2 Responsible Use Guidelinesに従うとしている。
 - [LSLM-1](models/rag/nomusic-lslm-1.md) — unverified / 298問の評価について、評価セットの詳細や再現条件を独立に確認していない。約360 tokens/sも作者の記載で、記載された実行環境での独立測定は未確認。
+- [OmniEVIE-4B](models/rag/tencent-omnievie-4b.md) — unverified / MMEB-V3のスコア、索引サイズ、検索時間はモデルカード記載の作者側の報告で、独立実測は未確認です。投稿記載のVRAM 16GB目安は確認した一次資料に記載がありません。入力・出力に対応する自然言語、日本語対応、実用環境での必要メモリは不明です。
 - [Phind](links/rag/https-www.phind.com.md) — unverified / 当時の取得失敗だけでサービス自体の消滅は断定しない。現行ページ・料金・利用可否は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [SAG2: Embedding-Free Multi-Hop Retrieval with BM25 and Decision Models](articles/2026-10-15-author-sag2-embedding-free-multi-hop-retrieval-with-bm25-and-decision-models.md) — unverified / Recall値や費用比較は論文著者らが記載した実験結果であり、独立に再現確認していない。評価はMuSiQue、2WikiMultiHopQA、HotpotQAの各1,000問サブセット等に基づく。投稿元Xの投稿本文は今回確認できていない。
 - [Unsloth EmbeddingGemma 2 GGUF](models/rag/unsloth-embeddinggemma-2-gguf.md) — unverified / 投稿の「0.5GB RAM」は対象モデルの条件として一次資料で確認できない。UnslothガイドはGGUFの例で176 MBのファイルサイズを示すが、実行時RAM要件は確認できない。本文のコマンドや性能は実機で再現確認していない。
@@ -6723,6 +6775,7 @@
 - [Haru-122B-A10B-Preview](models/tts-audio/higurashi-ai-haru-122b-a10b-preview.md) — unverified / 研究用プレビュー。作者は事実情報源として信頼できず、アシスタントのような指示追従をしないこと、会話によって無応答になることがあると記載。キャラクターカードや参照音声で挙動が変わる。実機での速度・品質・再現性は独立確認していない。参照音声は利用権のあるものに限る。
 - [Haru-4B](models/tts-audio/higurashi-ai-haru-4b.md) — unverified / 実機での動作・性能は独立検証していない。遅延や自然な会話などの性能説明は作者の記載であり、環境や設定による再現性は未確認。モデルは事前学習済みベースモデルで、事実の信頼性や指示追従を保証しないと作者が説明している。
 - [Introducing Chariot-1-TTS-Multilingual](articles/2026-11-12-author-introducing-chariot-1-tts-multilingual.md) — unverified / 評価順位と数値はChariotが2026-11-11の評価で比較対象とした構成に限る。音声品質の値は自動評価器NISQAによる予測値であり、独立検証結果ではない。
+- [LARA-Gen](models/tts-audio/lsm571-lara-gen.md) — unverified / 実機での生成・再現性は未確認。モデルカードは本体重み2ファイルに加えてT5-baseとEnCodecの固定版依存物を初回に取得すると説明している。投稿では「instrumental」としているが、モデルカードの生成手順は楽器のみの出力を保証する条件を示していない。
 - [Mach Boom](models/tts-audio/syzygyresearch-mach-boom.md) — unverified / 公式モデルカードのベンチマーク手順と環境は記載されていますが、独立した再現確認はしていません。
 - [Mithi v1 Flash](models/tts-audio/oomni-mithi-v1-flash.md) — unverified / モデルカードによると自動評価スコアおよび人手の聴取評価（MOS）は未公開。速度の数値は作者によるCPU測定値で、独立検証ではない。
 - [Museで既存動画へ声を付ける制作メモ（18+注意）](articles/2026-11-09-memuringo7544-muse-video-voiceover.md) — unverified / 18+ / NSFW。成人向けを含む動画への音声付与に関する投稿。原音除去/重ね合わせの説明と口パク一致の限界を区別。画像内のAI回答は動作証拠ではなく、ユーザーの成功談も独立追試していない。
@@ -6941,6 +6994,7 @@
 - [Runway](links/video-gen/https-runway.com.md) — unverified / 旧モデルの試用説明を現行の無料条件に読み替えない。現行価格と実際の動画品質は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [SadTalker商用サイト（OSS本体とは別）](links/video-gen/https-sadtalker.ai.md) — unverified / OSSのライセンスや無料性をこのサイトへ移して説明できない。運営関係、料金、音声・画像の送信先と利用条件は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Settling an argument about MiniMax H3 quants with a number](articles/2026-09-17-author-settling-an-argument-about-minimax-h3-quants-with-a-number.md) — unverified / 記事のベンチマークと結論は著者の報告で、第三者による再現は未確認。記事の手順は掲載するが、別環境での実用性・再現性は未確認。
+- [Sulphur-3](models/video-gen/sulphurai-sulphur-3.md) — unverified / 投稿者は16GB VRAMとComfyUIでの実行を述べているが、公式READMEはVRAM要件やその条件での動作を明記していない。モデルページ上ではearly accessに関するアクセス承認待ちの報告があり、利用可能性は確認できていない。ライセンスはMiniMax H3 Community Licenseで、利用条件の確認が必要。
 - [TE-PK-Minimax-H3（MiniMax H3向けテキストエンコーダー投影・LoRA群）](models/video-gen/alissonerdx-te-pk-minimax-h3.md) — unverified / 重みの実用性・再現性は独立に確認していない。類似度・R²・検証結果は配布者の報告。投稿にあるQwen/Gemma各モデルの対応範囲は、配布ページの現行一覧と版・重みごとに照合が必要。
 - [TaoLiveAIGC/TaoMate-HD-preview](models/video-gen/taoliveaigc-taomate-hd-preview.md) — unverified / MiniMax H3 Community Licenseの地域・商用条件を継承。previewのみで最終モデル・学習データは未公開、品質・速度は未再現。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [UntMods/FaceSwap_MiniMaxH3_REF2VA](models/video-gen/untmods-faceswap_minimaxh3_ref2va.md) — unverified / HFカードのApache表記は基底H3の独自条件まで解除しない。顔が大きくなる等の作例上の欠点、肖像権・同意・誤認防止に注意。品質は未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。

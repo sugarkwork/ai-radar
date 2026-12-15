@@ -1,5 +1,5 @@
 {
-  "count": 3363,
+  "count": 3382,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3977,6 +3977,37 @@
       "summary": "正面/側面のAI生成クリップから四足・ドラゴン・蜘蛛等のモーションをメッシュへ移すAnyMove。"
     },
     {
+      "name": "TreeGen Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/SamG-Coder/ProcThreeTree",
+      "repo": "SamG-Coder/ProcThreeTree",
+      "license": "MIT",
+      "language": "JavaScript",
+      "created": "2026-12-11",
+      "updated": "2026-12-15",
+      "forks": 103,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 143831,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はv2.9.0および1,441 assets、1,362 plant presetsと述べるが、添付READMEはv2.15.0および1,365 plant presetsを示す。READMEでは投稿のv2.9.0と1,441 assetsを確認できない。 投稿ではv2.9.0と1,441 assets、1,362 plant presetsと述べていますが、添付READMEはv2.15.0を示し、1,365 plant presetsと記載しています。投稿の数値はREADMEで確認できません。READMEにある機能・手順も独立実測ではなく、実用性や再現性は未確認です。",
+      "stars": 651,
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/SamGCoder/status/2132325565394997337"
+      ],
+      "fetched_at": "2026-12-15T08:48:27.689885+00:00",
+      "path": "entries/3d-motion/samg-coder-procthreetree.md",
+      "summary": "READMEによると、TreeGen StudioはWebGL2対応ブラウザー内で樹木のジオメトリとテクスチャをローカル生成します。樹木の形状・シェーダーグラフを編集し、LOD、風データ、各種モデル形式を出力できます。README記載の対応先はUnity、Unreal Engine、Godot、Blender、Thre"
+    },
+    {
       "type": "repo",
       "repo": "blendi-remade/prompt2rig",
       "name": "prompt2rig — プロンプトから3Dキャラクター動作を生成",
@@ -6085,6 +6116,30 @@
       "path": "articles/2026-12-07-author-animatica-marionette-blender-maya.md"
     },
     {
+      "name": "Apple Depth Pro 2 H+ (DepthPro2-H)",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/apple/DepthPro2-H",
+      "model": "apple/DepthPro2-H",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の品質評価は独立に検証されていない。H+は872Mパラメータで、配布重みは3.49 GB。公式モデルカードはApple Machine Learning Research Model Licenseに基づく非商用の科学研究・学術開発用途と説明している。実用時の性能はハードウェアや入力条件に依存する。",
+      "downloads": 6301,
+      "likes": 43,
+      "created": "2026-11-05",
+      "updated": "2026-11-20",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/SlipperyGem/status/2124449655899754923"
+      ],
+      "fetched_at": "2026-12-15T08:40:08Z",
+      "path": "models/3d-motion/apple-depthpro2-h.md",
+      "summary": "Appleのモデルカードは、通常のカメラ画像や動画から各ピクセルのメートル単位の深度を推定するモデルと説明している。H+は872Mパラメータ。シャープな物体境界や動画フレーム間の一貫性も説明されているが、これは提供元の説明であり、投稿者の「すごく良い」という評価も独立した比較結果ではない。"
+    },
+    {
       "name": "Astraでキャラクター動画からゲーム用アニメーションを作る手順",
       "genre": "3d-motion",
       "url": "https://x.com/pwnies/status/2132017162223251689",
@@ -6426,6 +6481,28 @@
       "summary": "配布者は、文章からThree.jsのインタラクティブなシーンを生成し、ブラウザーで開ける単体HTMLを出力するモデルと説明している。LoRAとベースモデルの比較では、19シーン・75組の同一プロンプト/seedで平均34.7%の生成トークン削減を報告している。これは配布者の評価結果であり、シーンごとに差があり、プロンプ"
     },
     {
+      "name": "InstantHMR",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/momolesang/InstantHMR",
+      "model": "momolesang/InstantHMR",
+      "license": "other",
+      "downloads": 0,
+      "likes": 22,
+      "created": "2026-04-29",
+      "updated": "2026-11-10",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tokufxug/status/2119971060745752998"
+      ],
+      "fetched_at": "2026-12-15T08:34:56Z",
+      "path": "models/3d-motion/momolesang-instanthmr.md",
+      "summary": "単一画像から人物の3D姿勢・形状を推定し、70個の2D/3DキーポイントやMHRパラメータを出力するモデル。モデルカードはONNXグラフがMHRパラメータ等を返し、別のmhr-body.onnxが70個の3Dキーポイントと18,439頂点のメッシュを生成すると説明している。"
+    },
+    {
       "name": "InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image",
       "genre": "3d-motion",
       "url": "https://coolho1129.github.io/InstantHand-page/",
@@ -6659,6 +6736,30 @@
       "fetched_at": "2026-11-07T10:59:19Z",
       "path": "links/3d-motion/sandflow.ai-sand3d-sand3d.md",
       "summary": "3D 形状を「部品ごとの短い Python プログラム」として記述するためのライブラリ。座標を手計算せず、名前付きの部品・辺・面を操作するので、LLM が数百トークンで物体を書き、人間がそのまま読める。"
+    },
+    {
+      "name": "Shot Reader v2",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/voyager-so/shot-reader-v2",
+      "model": "voyager-so/shot-reader-v2",
+      "license": "apache-2.0",
+      "downloads": 377,
+      "likes": 12,
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度の数値はモデル提供者が記載した評価で、独立検証ではない。カード記載の比較は正解が既知の合成テストショット等を使った条件であり、実写のレンズズームには正解データがないと説明されている。位置は単眼推定で通常数メートルの誤差があり、入力は連続した1ショット単位。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2124951870032798187"
+      ],
+      "fetched_at": "2026-12-15T08:42:29Z",
+      "path": "models/3d-motion/voyager-so-shot-reader-v2.md",
+      "summary": "1本の連続した動画ショットを解析し、カメラの高さ・角度・レンズ・移動、手持ち撮影かどうか、人物等の位置や動き、背景セットをJSONのショットシートとして出力する。キャプション、検索タグ、信頼度も含む。モデルカードはBlender等で再構築可能な形式と説明しているが、再構築の品質を保証するものではない。"
     },
     {
       "name": "SlimeVRのヘッドセット不要モーションキャプチャモード紹介",
@@ -47065,6 +47166,37 @@
       "summary": "オープンライセンスの画像、音声などを検索する。READMEでは、公開検索エンジンと、フロントエンドからデータベースを検索するDjango REST APIを説明している。"
     },
     {
+      "name": "OnlyTranslate（只译）",
+      "genre": "link-service",
+      "url": "https://github.com/airhunter/OnlyTranslate",
+      "repo": "airhunter/OnlyTranslate",
+      "license": "unknown",
+      "stars": 260,
+      "language": "TypeScript",
+      "created": "2026-04-01",
+      "updated": "2026-12-13",
+      "forks": 21,
+      "open_issues": 8,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 57,
+      "size_kb": 160960,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各翻訳サービスの料金、API利用上限、アカウントや支払い方法の要否はこのREADMEではサービス別に確認できない。利用条件は各サービス提供元で要確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2121585388254842952"
+      ],
+      "fetched_at": "2026-12-15T08:47:25.051694+00:00",
+      "path": "entries/link-service/airhunter-onlytranslate.md",
+      "summary": "Chrome・Edge・Firefox向けのブラウザー拡張。ウェブページの原文と訳文の対照表示、動画の原字幕を使った二言語字幕、ローカルEPUB、ローカルまたはアクセス可能なオンラインPDFの翻訳読書機能をREADMEで案内している。動画字幕翻訳には読み取り可能な原字幕が必要。EPUBはDRMなしのものが対象で、スキャ"
+    },
+    {
       "name": "MHub",
       "genre": "link-service",
       "url": "https://github.com/jizizr/mhub",
@@ -55568,6 +55700,30 @@
       "summary": "Qwen4-35B-A3Bをベースにした、編集済み重みを含むGGUFモデル。複数の量子化形式があり、モデルカードはllama.cppまたはAtomic Chatでのローカル実行を案内している。カード掲載の拒否テストと比較結果は配布者による報告で、一般的な安全性や性能の保証ではない。"
     },
     {
+      "name": "Axion 1.0-35B — Reproduction",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Axion1-0/Axion-1.0-35B",
+      "model": "Axion1-0/Axion-1.0-35B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "カード記載のベンチマーク値と機能説明は配布者・論文著者による報告であり、独立に再測定した結果ではない。8 GPUの例が示されているが、必要なGPUメモリなど実行環境の詳細は利用環境に依存する。",
+      "downloads": 851,
+      "likes": 78,
+      "created": "2026-10-16",
+      "updated": "2026-11-04",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2119702113357861034"
+      ],
+      "fetched_at": "2026-12-15T08:43:22Z",
+      "path": "models/model-serving/axion1-0-axion-1.0-35b.md",
+      "summary": "モデルカードは、科学的推論、情報探索、ツールを用いた問題解決向けのモデルと説明している。モデルカード記載のベンチマーク比較では、Axion 1.0-35Bの reproduction checkpoint の結果としてHLE 52.8、BMB 35.3、SEAL-0 60.4、HiPhO 45.9、FS Olympia"
+    },
+    {
       "name": "Blackfrost-AI/Cyber-Frost-35B",
       "genre": "model-serving",
       "url": "https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B",
@@ -55894,6 +56050,30 @@
       "summary": "ゲームの場面と質問、選択肢を入力し、各選択肢の確率を返すエンコーダ型モデルです。文章生成はせず、確信度がしきい値に達しない場合は回答を棄権できます。用途例として、NPCの意図・気分・クエスト進行の判定や、選択肢の絞り込みをモデルカードが挙げています。"
     },
     {
+      "name": "Gemma 4 31B it uncensored GGUF (ressl)",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/ressl/gemma-4-31B-it-uncensored-GGUF",
+      "model": "ressl/gemma-4-31B-it-uncensored-GGUF",
+      "license": "apache-2.0",
+      "downloads": 6689,
+      "likes": 10,
+      "created": "2026-07-08",
+      "updated": "2026-07-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Q2_Kはページ上で約12 GBのファイルとされるが、12 GBのVRAMで動作する保証は確認できない。ページの拒答率・品質・性能値は配布者Robert Resslの報告で、独立検証ではない。GGUF版はテキスト専用で、画像入力を含むマルチモーダル対応は確認できない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2119849487313281410"
+      ],
+      "fetched_at": "2026-12-15T08:36:00.769705+00:00",
+      "path": "models/model-serving/ressl-gemma-4-31b-it-uncensored-gguf.md",
+      "summary": "Gemma 4 31B instructをabliterationしたテキスト専用GGUFモデル。配布ページは量子化版をq8_0からq2_kまで掲載し、llama.cpp、Ollama、LM Studioでの利用を案内している。配布者は拒答テストの結果を報告しているが、独立実測として確認した値ではない。"
+    },
+    {
       "name": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
       "genre": "model-serving",
       "url": "https://huggingface.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
@@ -56072,6 +56252,30 @@
       "summary": "Inkling-2-MiniをGSQとRCOでテンソルごとに異なる精度へ量子化した、標準GGUF形式のモデルをllama.cppで推論に利用できる。カード掲載のIQ3_Sは3.50 bpw、合計11.43 GB。配布者の評価では、AIME25・GPQA-Diamond・LiveCodeBench v6のタスク平均でベー"
     },
     {
+      "name": "Inkling-2-Mini-GGUF (AtomicChat)",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-GGUF",
+      "model": "AtomicChat/Inkling-2-Mini-GGUF",
+      "license": "apache-2.0",
+      "downloads": 431864,
+      "likes": 118,
+      "created": "2026-11-20",
+      "updated": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の「M5 Maxで122 tok/s対llama.cppで40 tok/s」「SSDからのMoE expert streamingでRAM 50%削減」という主張は、このモデルカードでは対象構成・測定条件・比較結果を確認できない。モデルカード記載のA100比較測定は別構成の測定で、投稿の性能主張を裏付けるものではない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/atomic_chat_hq/status/2124953436055564594"
+      ],
+      "fetched_at": "2026-12-15T08:42:28Z",
+      "path": "models/model-serving/atomicchat-inkling-2-mini-gguf.md",
+      "summary": "AtomicChatが配布するInkling-2-MiniのGGUF量子化モデル群。モデルカードでは26.4Bパラメータ（3.4B active）のMoEモデルで、128 experts中8 expertsがactive、24層の中央12層を3回実行するlooped coreと説明されている。テキストと画像を入力でき、"
+    },
+    {
       "name": "LLM推論システムを段階的に自作して学ぶ手順",
       "genre": "model-serving",
       "url": "https://x.com/GonnabeNikhil/status/2132083480960118906",
@@ -56138,6 +56342,30 @@
       "summary": "配布者によると、テキスト・画像・動画を入力できるネイティブマルチモーダルMoEモデルで、総パラメータ数560B、トークンあたりの有効パラメータ数25B、コンテキスト長は最大1Mトークン。配布者はコーディング、科学ワークフロー、文書処理のベンチマーク結果も報告しているが、独立実測としては確認していない。"
     },
     {
+      "name": "LongCat-2.5-W4A4",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/meituan-longcat/LongCat-2.5-W4A4",
+      "model": "meituan-longcat/LongCat-2.5-W4A4",
+      "license": "mit",
+      "downloads": 936,
+      "likes": 3,
+      "created": "2026-11-04",
+      "updated": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用例はOpenAI Pythonクライアントとmodel_nameを受け取るコードを示すが、接続先やクライアント初期化、必要なサーバー設定・ハードウェア条件はこのREADMEの利用例だけでは特定できない。READMEはNPU展開先としてSGLang-FluentLLMを案内しているが、その手順はここでは確認していない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2119810010415018299"
+      ],
+      "fetched_at": "2026-12-15T08:37:29Z",
+      "path": "models/model-serving/meituan-longcat-longcat-2.5-w4a4.md",
+      "summary": "配布元READMEは本モデルを、視覚理解とエージェント型コーディングを組み合わせたネイティブマルチモーダルMoEとして説明し、複雑なコードベース開発、プロジェクト構築、クリエイティブデザイン、3Dタスクを用途例に挙げる。LongCat-2.5-W4A4ではエキスパート重みと活性値にW4A4量子化を適用し、国内AIアクセ"
+    },
+    {
       "name": "LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers",
       "genre": "model-serving",
       "url": "https://arxiv.org/abs/2611.05304",
@@ -56201,6 +56429,30 @@
       "fetched_at": "2026-12-15T07:24:26.483029+00:00",
       "path": "models/model-serving/lumineresearch-lumine2.md",
       "summary": "公式モデルカードによると、画面を観察し、キーボード・マウス操作を出力するゲームエージェント。Qwen3.5-9Bを基盤とし、720pの画面を毎秒5回入力、200ミリ秒ごとに操作を出力する構成と説明されている。Adaptive Thinking（必要に応じて推論）とInstant（操作のみ）の2モードを備える。ゲームを長"
+    },
+    {
+      "name": "MemT-1.0-Pro",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/MemTensor/MemT-1.0-Pro",
+      "model": "MemTensor/MemT-1.0-Pro",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値および長い履歴を扱う効果は、モデルカードと技術レポートに記載された提供者側の報告であり、独立実測ではない。実用時の性能や再現性は未確認。Proの検証済み環境として記載された依存バージョンはあるが、必要GPU容量などの具体的な実行資源条件はモデルカードに明記されていない。",
+      "downloads": 4109,
+      "likes": 131,
+      "created": "2026-11-20",
+      "updated": "2026-11-21",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/MemOS_dev/status/2124623963087126562"
+      ],
+      "fetched_at": "2026-12-15T08:44:11.718816+00:00",
+      "path": "models/model-serving/memtensor-memt-1.0-pro.md",
+      "summary": "モデルカードによると、MemT-1.0-Proはバックボーンの注意機構と並行して動くネイティブメモリ機構を備え、対話履歴をメモリ状態に保持して後続の応答に使う。カードには、履歴をメモリに保存して平文の会話コンテキストを消去する例、メモリ状態を保存・復元する例、通常の平文コンテキストで生成する例がある。これらの機能説明と"
     },
     {
       "name": "MiniMax-M3.1-Flash-GGUF",
@@ -57030,6 +57282,30 @@
       "summary": "InternLMのモデルカードは、Sage-Evolve-35BをSage Evolve 1.0の自動ポストトレーニング自己進化フレームワークで開発された35BパラメータのMoE言語モデルと説明しています。配布元のデプロイガイドには、LMDeploy、vLLM、SGLangを使った推論サーバーの起動例とOpenAI互換"
     },
     {
+      "name": "SenseNova-Loop-9B-abliterated-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/satellitedown/SenseNova-Loop-9B-abliterated-GGUF",
+      "model": "satellitedown/SenseNova-Loop-9B-abliterated-GGUF",
+      "license": "apache-2.0",
+      "downloads": 29570,
+      "likes": 16,
+      "created": "2026-11-18",
+      "updated": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「58/83」は派生元のフル精度版の結果であり、対象GGUFの4-bit版・thinking onについては配布者が60/83と報告している。いずれも独立検証ではない。投稿の「10k downloads」は投稿時点の主張として扱う。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/nahid_pro09/status/2124549125698195783"
+      ],
+      "fetched_at": "2026-12-15T08:44:44Z",
+      "path": "models/model-serving/satellitedown-sensenova-loop-9b-abliterated-gguf.md",
+      "summary": "SenseNova-Loop-9Bを基に拒否応答を減らすよう編集したGGUFモデル。配布者は83件の未見の有害要求に対し、4-bit版・thinking onで60件を実行したと報告している。これは配布者による評価で、独立検証済みの性能を示すものではない。テキスト専用でvision towerは含まれない。"
+    },
+    {
       "name": "Sico-GUI-4B",
       "genre": "model-serving",
       "url": "https://huggingface.co/microsoft/Sico-GUI-4B",
@@ -57335,6 +57611,30 @@
       "license_name": "qwen-community-1.0",
       "path": "models/model-serving/pentacoxian-dev-qwen3.8-flash-next-iq3e-q8d-mtp-gguf.md",
       "summary": "Qwen3.8-Flash-NextのIQ3E/Q8D/MTP向けGGUF派生。"
+    },
+    {
+      "name": "primitive-ai/Ling-3.2-air-NVFP4A16",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/primitive-ai/Ling-3.2-air-NVFP4A16",
+      "model": "primitive-ai/Ling-3.2-air-NVFP4A16",
+      "license": "mit",
+      "downloads": 611,
+      "likes": 5,
+      "created": "2026-11-23",
+      "updated": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の速度値について、vLLMの版、測定方法、入力・出力条件などの詳細は投稿と公式モデルカードから確認できず、再現性は未確認。公式モデルカードが示す単一RTX PRO 6000 Blackwellでの測定値は別環境の参考値であり、投稿の値を裏付けるものではない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/Tono_Ken3/status/2125010074125091219"
+      ],
+      "fetched_at": "2026-12-15T08:40:24.036473+00:00",
+      "path": "models/model-serving/primitive-ai-ling-3.2-air-nvfp4a16.md",
+      "summary": "Ling-3.2-airを基に、MoE層のルーティング対象エキスパート重みをNVFP4、活性値をBF16とし、その他の記載対象テンソルをBF16にしたモデル。公式モデルカードは、vLLM OpenAI互換サーバーでの起動例を掲載している。"
     },
     {
       "type": "model",
@@ -79512,6 +79812,30 @@
       "summary": "Qwen3.5-9Bを基にしたAlpie_seed。OllamaとGGUF配布があり、紹介はSWE-Bench Verifiedのコーディング評価。"
     },
     {
+      "name": "Apex-35B-V1.0",
+      "genre": "other",
+      "url": "https://huggingface.co/Apexintelligence-AI/Apex-35B-V1.0",
+      "model": "Apexintelligence-AI/Apex-35B-V1.0",
+      "license": "apache-2.0",
+      "downloads": 1590,
+      "likes": 110,
+      "created": "2026-10-28",
+      "updated": "2026-10-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値や説明された機能・効果は配布者の報告であり、独立検証は未確認。BF16版は約72 GBで、全コンテキスト長の実行条件として配布者は141 GB以上の単一GPU等を記載している。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2119702113357861034"
+      ],
+      "fetched_at": "2026-12-15T08:42:59.968842+00:00",
+      "path": "models/other/apexintelligence-ai-apex-35b-v1.0.md",
+      "summary": "公式モデルカードは、35B総パラメータ・約3B活性化のMoEモデルとして、コーディング、質問応答、検索、ツール利用、およびAI・計算科学・ロボティクスシミュレーションの研究用途を挙げている。長さ262,144トークンのコンテキスト（入力と出力の合計）と動的なthinking modeも記載されている。これらの機能・性能"
+    },
+    {
       "name": "Arete-27B",
       "genre": "other",
       "url": "https://huggingface.co/NousResearch/Arete-27B",
@@ -80219,6 +80543,54 @@
       "summary": "READMEによると、ウェブページ上の描画・ハイライト・レビュー用スタンプ、URL単位のノート、無限キャンバス、シーケンス図・UMLクラス図・ERDの作成に対応する。QuickShapeは450ms静止時に線や図形を整形すると説明されている。"
     },
     {
+      "name": "LingBot-Navi",
+      "genre": "other",
+      "url": "https://huggingface.co/robbyant/lingbot-navi",
+      "model": "robbyant/lingbot-navi",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 14,
+      "created": "2026-11-25",
+      "updated": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルページでは「Downloads are not tracked for this model」とされており、0は実ダウンロード数を示さない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/rosclaw_io/status/2126162810115657757"
+      ],
+      "fetched_at": "2026-12-15T08:34:56Z",
+      "path": "models/other/robbyant-lingbot-navi.md",
+      "summary": "公式モデルカードでは、Navigation Transformerが視覚的グラウンディング、画像位置推定、座標ナビゲーション、探索を扱い、Local Plannerが局所実行を担うと説明している。公式READMEには空間メモリ構築、物体グラウンディング、画像位置推定、座標ナビゲーション、予測経路の実行、フロンティア探索"
+    },
+    {
+      "name": "LongCat-2.5",
+      "genre": "other",
+      "url": "https://huggingface.co/meituan-longcat/LongCat-2.5",
+      "model": "meituan-longcat/LongCat-2.5",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ローカル推論に必要な具体的ハードウェア仕様、完全な実行環境と依存バージョンはモデルカードから確定できない。評価値はカード記載の提供者による結果であり、独立検証ではない。",
+      "downloads": 4942,
+      "likes": 142,
+      "created": "2026-11-04",
+      "updated": "2026-11-10",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2119810010415018299"
+      ],
+      "fetched_at": "2026-12-15T08:38:17Z",
+      "path": "models/other/meituan-longcat-longcat-2.5.md",
+      "summary": "配布者のモデルカードは、視覚理解とエージェント型コーディングを統合したネイティブマルチモーダルMoEモデルと説明し、複雑なコードベース開発、プロジェクト構築、創作デザイン、3Dタスクを用途として挙げている。これらは提供者の説明であり、個別用途の品質を独立に確認したものではない。"
+    },
+    {
       "type": "model",
       "name": "Lunar-Trace-31B (i1 GGUF)",
       "genre": "other",
@@ -80248,6 +80620,30 @@
       "fetched_at": "2026-11-06T08:38:08Z",
       "path": "models/other/mradermacher-lunar-trace-31b-i1-gguf.md",
       "summary": "Gemma-4-31B-it を土台に4モデルをマージした31Bモデルを、量子化してローカルで動かせる(チャット・ロールプレイ・創作・長編ストーリー)"
+    },
+    {
+      "name": "NVIDIA Kumo Tabular",
+      "genre": "other",
+      "url": "https://huggingface.co/nvidia/Kumo-Tabular",
+      "model": "nvidia/Kumo-Tabular",
+      "license": "openmdw-1.1",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「8つの主要ベンチマークで1位」「TabArenaでLimiX-2より最大36倍高速」は今回確認した公式資料で裏付けを確認できない。ベンチマーク比較の条件・結果は未確認。",
+      "downloads": 856991,
+      "likes": 244,
+      "created": "2026-09-01",
+      "updated": "2026-10-14",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2124736078242607294"
+      ],
+      "fetched_at": "2026-12-15T08:40:28Z",
+      "path": "models/other/nvidia-kumo-tabular.md",
+      "summary": "NVIDIAの説明では、分類ではクラス確率、回帰では999個の分位点を予測する表形式データ向けモデル。数値・カテゴリ特徴量を持つ単一テーブルのラベル付き行をコンテキストとして、同じテーブルの未ラベル行を推論する。タスク固有の学習や調整なしに予測する方式とされる。"
     },
     {
       "name": "NVIDIA Nemotron 3.5 Bolt E2B 2GB",
@@ -85437,6 +85833,30 @@
       "summary": "画像・複数画像・動画を読む VLM の 1B 版。単体の GPU やスマートフォンの上で動くことを狙った設計。"
     },
     {
+      "name": "OmniEVIE-4B",
+      "genre": "rag",
+      "url": "https://huggingface.co/tencent/OmniEVIE-4B",
+      "model": "tencent/OmniEVIE-4B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MMEB-V3のスコア、索引サイズ、検索時間はモデルカード記載の作者側の報告で、独立実測は未確認です。投稿記載のVRAM 16GB目安は確認した一次資料に記載がありません。入力・出力に対応する自然言語、日本語対応、実用環境での必要メモリは不明です。",
+      "downloads": 4102,
+      "likes": 133,
+      "created": "2026-11-24",
+      "updated": "2026-12-01",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2125181189778784705"
+      ],
+      "fetched_at": "2026-12-15T08:38:52Z",
+      "path": "models/rag/tencent-omnievie-4b.md",
+      "summary": "Tencentのモデルカードでは、テキスト、自然画像、視覚文書、動画などを対象とするマルチモーダル検索モデルと説明されています。検索結果から文書ページ内の位置や動画の時間区間を取得する機能も記載されています。"
+    },
+    {
       "type": "link",
       "name": "Phind",
       "genre": "rag",
@@ -88092,6 +88512,30 @@
       ],
       "fetched_at": "2026-11-13T07:18:37.679303+00:00",
       "path": "articles/2026-11-12-author-introducing-chariot-1-tts-multilingual.md"
+    },
+    {
+      "name": "LARA-Gen",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/LSM571/LARA-Gen",
+      "model": "LSM571/LARA-Gen",
+      "license": "cc-by-nc-4.0",
+      "downloads": 0,
+      "likes": 0,
+      "created": "2026-11-08",
+      "updated": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での生成・再現性は未確認。モデルカードは本体重み2ファイルに加えてT5-baseとEnCodecの固定版依存物を初回に取得すると説明している。投稿では「instrumental」としているが、モデルカードの生成手順は楽器のみの出力を保証する条件を示していない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2119997726129828269"
+      ],
+      "fetched_at": "2026-12-15T08:35:08Z",
+      "path": "models/tts-audio/lsm571-lara-gen.md",
+      "summary": "モデルカードは、arousal（覚醒度）とvalence（感情価）を1〜9の連続値で指定して音楽を生成するモデルとして説明している。入力値は(arousal, valence)の順で、(x-5)/4により正規化される。カード記載の実行例はarousal 7.4、valence 5.8。著者らの論文も連続valence–"
     },
     {
       "name": "M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction",
@@ -96322,6 +96766,30 @@
       ],
       "fetched_at": "2026-12-10T15:24:22.571175+00:00",
       "path": "articles/2026-09-17-author-settling-an-argument-about-minimax-h3-quants-with-a-number.md"
+    },
+    {
+      "name": "Sulphur-3",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "model": "SulphurAI/Sulphur-3",
+      "license": "other",
+      "downloads": 1514535,
+      "likes": 1630,
+      "created": "2026-10-31",
+      "updated": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は16GB VRAMとComfyUIでの実行を述べているが、公式READMEはVRAM要件やその条件での動作を明記していない。モデルページ上ではearly accessに関するアクセス承認待ちの報告があり、利用可能性は確認できていない。ライセンスはMiniMax H3 Community Licenseで、利用条件の確認が必要。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/servasyy/status/2125216407449387469"
+      ],
+      "fetched_at": "2026-12-15T08:38:43Z",
+      "path": "models/video-gen/sulphurai-sulphur-3.md",
+      "summary": "公式READMEはSulphur 3をMiniMax H3ベースの動画生成モデルと説明している。投稿者はNSFW向けの全量微調整モデルで、特定の表現を改善したと述べているが、その効果は独立に確認していない。"
     },
     {
       "name": "TE-PK-Minimax-H3（MiniMax H3向けテキストエンコーダー投影・LoRA群）",
