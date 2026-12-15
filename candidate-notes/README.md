@@ -66,6 +66,8 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121539893398757681)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: superfang119 の投稿](https://x.com/superfang119/status/2132414027724902723)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/CQdesign/LTX-2.5-CQ-Video-and-Image-Enhancer-LoRAs>。
 - [X: studiomasakaki の投稿](https://x.com/studiomasakaki/status/2132352344553619562)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: softpoo の投稿](https://x.com/softpoo/status/2132014677224030323)
@@ -112,6 +114,8 @@
 - [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2132656893885591652)
   - GitHub APIで元のリポジトリを確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/BobMcoy/MinimaxH3_Temporal_Upscaler4x>。
+- [X: gosrum の投稿](https://x.com/gosrum/status/2132458694243991975)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214>。
 - [X: gosrum の投稿](https://x.com/gosrum/status/2131973184509632995)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: genki_st2 の投稿](https://x.com/genki_st2/status/2131573000923447791)
@@ -126,6 +130,8 @@
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: freeman1266 の投稿](https://x.com/freeman1266/status/2132628271171002475)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: fngly343149 の投稿](https://x.com/fngly343149/status/2132655756508114984)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: fhwofjow51260 の投稿](https://x.com/fhwofjow51260/status/2121581642456469596)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: double_burger_2 の投稿](https://x.com/double_burger_2/status/2121579381319729234)
