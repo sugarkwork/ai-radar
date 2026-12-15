@@ -18107,14 +18107,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T19:38:51Z",
+      "fetched_at": "2026-12-15T20:38:12Z",
       "forks": 84,
       "last_release": "v0.6.0",
       "last_release_at": "2026-12-10",
-      "open_issues": 109,
-      "size_kb": 161164,
-      "stars": 1085,
-      "updated": "2026-12-14"
+      "open_issues": 48,
+      "size_kb": 166319,
+      "stars": 1090,
+      "updated": "2026-12-15"
     },
     "nullmoth/daisy": {
       "archived": false,
