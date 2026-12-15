@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3396 件 — リポジトリ 2376, リンク集 158, 記事 598, モデル 248, プロンプト 16 / ⚑ 要確認 2947 件
+収録 3398 件 — リポジトリ 2378, リンク集 158, 記事 598, モデル 248, プロンプト 16 / ⚑ 要確認 2949 件
 
-## リポジトリ（2376）
+## リポジトリ（2378）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -729,7 +729,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-15 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-15 | MIT |
 
-### コーディングエージェント（367）
+### コーディングエージェント（368）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -998,6 +998,7 @@
 | [xAI Plugin Marketplace](entries/coding-agent/xai-org-plugin-marketplace.md) ⚑ | 345 | 1,354 | 毎日 | 24 | 2026-11-23 | 2026-11-23 | 2026-12-15 | unknown |
 | [Chums](entries/coding-agent/lcoutodemos-chums.md) ⚑ | 327 | 46 | 月次 | 0 | 2026-10-13 | 2026-12-01 | 2026-12-15 | Apache-2.0 |
 | [Claude Blender Skills](entries/coding-agent/mromidev-claude-blender-skills.md) ⚑ | 317 | 52 | 停滞 | 0 | 2026-10-25 | 2026-12-07 | 2026-12-15 | MIT |
+| [Astra-Ares](entries/coding-agent/miuuyy-astra-ares.md) ⚑ | 315 | 27 | 月次 | 0 | 2026-11-12 | 2026-12-15 | 2026-12-15 | MIT |
 | [P&ID to Knowledge Graph](entries/coding-agent/scottduncanai-pid-to-knowledge-graph.md) ⚑ | 314 | 67 | 月次 | 3 | 2026-11-08 | 2026-11-23 | 2026-12-15 | MIT |
 | [Compose Skill (Compose Kit)](entries/coding-agent/meet-miyani-compose-skill.md) ⚑ | 305 | 25 | 月次 | 2 | 2026-11-08 | 2026-11-26 | 2026-12-15 | MIT |
 | [lencx-skills](entries/coding-agent/lencx-skills.md) ⚑ | 301 | 24 | 停滞 | 0 | 2026-08-21 | 2026-11-29 | 2026-12-15 | MIT |
@@ -1101,7 +1102,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-15 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-15 | unknown |
 
-### エージェント基盤・スキル集（250）
+### エージェント基盤・スキル集（251）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1312,6 +1313,7 @@
 | [DSH OpenPencil](entries/agent-framework/zseven-w-dsh-openpencil.md) ⚑ | 263 | 15 | 週次 | 4 | 2026-11-10 | 2026-11-22 | 2026-12-15 | MIT |
 | [SuperARIS](entries/agent-framework/wanshuiyin-superaris.md) ⚑ | 259 | 17 | 毎日 | 40 | 2026-12-03 | 2026-12-14 | 2026-12-15 | MIT |
 | [Agentero × DeepSeek Harness](entries/agent-framework/poco-ai-agentero-dsh-plugin.md) ⚑ | 249 | 12 | 毎日 | 95 | 2026-11-20 | 2026-11-22 | 2026-12-15 | unknown |
+| [Jev-Interaction](entries/agent-framework/native-bond-lab-jev-interaction.md) ⚑ | 238 | 14 | 毎日 | 100+ | 2026-12-15 | 2026-12-15 | 2026-12-15 | Apache-2.0 |
 | [Outsourcerer](entries/agent-framework/alexgreensh-outsourcerer.md) ⚑ | 223 | 19 | 毎日 | 100+ | 2026-12-11 | 2026-12-13 | 2026-12-15 | unknown |
 | [DSH Crew](entries/agent-framework/zseven-w-dsh-crew.md) ⚑ | 220 | 21 | 月次 | 2 | 2026-11-10 | 2026-11-22 | 2026-12-15 | MIT |
 | [deepseek-harness-jev](entries/agent-framework/luobosibing2-dsh-jev-plugin.md) ⚑ | 218 | 21 | 毎日 | 20 | 2026-11-27 | 2026-12-11 | 2026-12-15 | MIT |
@@ -4455,6 +4457,7 @@
 - [DSH OpenPencil](entries/agent-framework/zseven-w-dsh-openpencil.md) — unverified / READMEにあるプレビュー、編集、トランザクション安全性などの説明は配布者の記述であり、独立した動作確認ではない。利用者向け機能の対応言語はREADMEから確認できない。
 - [SuperARIS](entries/agent-framework/wanshuiyin-superaris.md) — unverified / 一次資料で未確認: 依存関係。
 - [Agentero × DeepSeek Harness](entries/agent-framework/poco-ai-agentero-dsh-plugin.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [Jev-Interaction](entries/agent-framework/native-bond-lab-jev-interaction.md) — unverified / READMEでは利用者が選べる音声認識・合成プロバイダーや言語モデルに触れているが、対応する自然言語の範囲は明記されていない。
 - [Outsourcerer](entries/agent-framework/alexgreensh-outsourcerer.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [DSH Crew](entries/agent-framework/zseven-w-dsh-crew.md) — unverified / READMEの記載に基づく機能説明。独立した動作検証はしていない。README記載の現行プラグイン版は0.1.0-rc.11、テスト対象DSH版は0.1.1-rc.1。
 - [deepseek-harness-jev](entries/agent-framework/luobosibing2-dsh-jev-plugin.md) — unverified / unverified。実用性および再現性は未確認。READMEは初期段階のプラグインであり、APIとモデル判断は正しさを保証しないと説明している。一般的な判断精度やタスク上の安定した効果は確認されていない。
@@ -5189,6 +5192,7 @@
 - [xAI Plugin Marketplace](entries/coding-agent/xai-org-plugin-marketplace.md) — unverified / ['最新リリースのタグと公開日は未確認。プラグインの導入・実行、個別機能の有効性や安全性、料金、ライセンスおよび利用条件は未検証。README は公開 raw URL で確認した。'] GitHub APIでライセンスを確認できていません。
 - [Chums](entries/coding-agent/lcoutodemos-chums.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Claude Blender Skills](entries/coding-agent/mromidev-claude-blender-skills.md) — unverified / 一次資料で未確認: 有効性・依存関係。
+- [Astra-Ares](entries/coding-agent/miuuyy-astra-ares.md) — unverified / 実験的な参照実装で、別途パッチ適用したCodex CLIをビルドして使う必要がある。READMEは日常開発向けの完成度ではないと説明している。README掲載の検証情報は提供された抜粋に含まれず、実用性・再現性は未確認。作者の機能・効果の説明は独立した実測ではない。
 - [P&ID to Knowledge Graph](entries/coding-agent/scottduncanai-pid-to-knowledge-graph.md) — unverified / Python 3.13以降ではOCRによる照合と自動ページ方向調整が利用できない。抽出品質は図面の判読性に依存し、制御説明文や原因・結果分析にのみあるロジックは抽出対象外とREADMEに記載されている。
 - [Compose Skill (Compose Kit)](entries/coding-agent/meet-miyani-compose-skill.md) — unverified / README記載のスコアや評価結果は作者が報告したもので、この確認では評価データや独立した再現結果を確認していない。READMEはDeepSeekの追加評価モデル群と他モデル群の比較には注意が必要としている。
 - [lencx-skills](entries/coding-agent/lencx-skills.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。

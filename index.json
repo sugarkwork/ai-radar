@@ -1,5 +1,5 @@
 {
-  "count": 3396,
+  "count": 3398,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13918,6 +13918,37 @@
       "fetched_at": "2026-11-22T13:15:22.748066+00:00",
       "path": "entries/agent-framework/poco-ai-agentero-dsh-plugin.md",
       "summary": "Agenteroの文献庫、ノート、PDF閲覧機能をDeepSeek Harness（dsh）内で利用するプラグイン。文献の検索・タグ付け・インポート、PDFの閲覧・検索・ハイライト・注釈、選択箇所の翻訳や対話への追加ができる。dshで設定したDeepSeekモデルを使う全文翻訳、Agentによる文献・ノートの検索やノー"
+    },
+    {
+      "name": "Jev-Interaction",
+      "genre": "agent-framework",
+      "url": "https://github.com/native-bond-lab/Jev-Interaction",
+      "repo": "native-bond-lab/Jev-Interaction",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは利用者が選べる音声認識・合成プロバイダーや言語モデルに触れているが、対応する自然言語の範囲は明記されていない。",
+      "stars": 238,
+      "forks": 14,
+      "open_issues": 2,
+      "size_kb": 6339,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121596592134160816"
+      ],
+      "fetched_at": "2026-12-15T15:35:28.316596+00:00",
+      "path": "entries/agent-framework/native-bond-lab-jev-interaction.md",
+      "summary": "READMEは、Claude CodeとDeepSeek Harness向けに、作業中に音声で話しかけられる全二重音声機能を説明している。Jevが発話の順番や割り込みを判断し、音声認識・言語モデル・音声合成を組み合わせる構成。これらはREADMEの説明であり、独立した動作確認ではない。"
     },
     {
       "name": "Outsourcerer",
@@ -33593,6 +33624,37 @@
       "fetched_at": "2026-12-07T09:35:32.664772+00:00",
       "path": "entries/coding-agent/mromidev-claude-blender-skills.md",
       "summary": "READMEによると、Claude向けの3つのBlenderスキルが含まれ、ストーリーボード作成、シーン構築、ライティング、アニメーション、レンダリングを支援します。例として、夜のFPVドローン映像、森林を走る車の環境、雪の夜の短編映像のワークフローが紹介されています。これらの機能・制作時間・画質に関する説明はREAD"
+    },
+    {
+      "name": "Astra-Ares",
+      "genre": "coding-agent",
+      "url": "https://github.com/miuuyy/Astra-Ares",
+      "repo": "miuuyy/Astra-Ares",
+      "license": "MIT",
+      "stars": 315,
+      "language": "JavaScript",
+      "created": "2026-09-22",
+      "updated": "2026-11-12",
+      "forks": 27,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 761,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験的な参照実装で、別途パッチ適用したCodex CLIをビルドして使う必要がある。READMEは日常開発向けの完成度ではないと説明している。README掲載の検証情報は提供された抜粋に含まれず、実用性・再現性は未確認。作者の機能・効果の説明は独立した実測ではない。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121596592134160816"
+      ],
+      "fetched_at": "2026-12-15T15:34:47.249210+00:00",
+      "path": "entries/coding-agent/miuuyy-astra-ares.md",
+      "summary": "READMEによると、Codexタスク実行中にJevがタスク文脈を読み、GPT-6 Astra、Sol、Lunaの次の生成に使う推論 effort と、その設定を維持する生成数を選ぶ。選択モデルは固定され、Codexが設定を反映する。作者は、次の処理に合わせて推論の深さを調整しトークン使用量を減らすことを目的としている"
     },
     {
       "name": "P&ID to Knowledge Graph",
