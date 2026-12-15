@@ -20,17 +20,35 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121596519812063582)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: swarogan の投稿](https://x.com/swarogan/status/2132642457846169905)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 記事。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: stevefoaur の投稿](https://x.com/stevefoaur/status/2132754789914251638)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: soyaakinohara6 の投稿](https://x.com/soyaakinohara6/status/2132630915855876178)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/soyaakinohara/Qwen4-35BA3B-Uncensored-Deepseek-distilled-enpitsu-ja-v2>。
+- [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121603884808540435)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: nyaa_toraneko の投稿](https://x.com/nyaa_toraneko/status/2121606182918082941)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121600951450755482)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/mingzi206/status/2121547497441255759>。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2120389986608636224)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: k_matsumaru の投稿](https://x.com/k_matsumaru/status/2132644985396932926)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: fanxing001_btc の投稿](https://x.com/fanxing001_btc/status/2132764888078627230)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2121596332280549774)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: dannywayli の投稿](https://x.com/dannywayli/status/2132413656243581123)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121599027485806751)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121598648572338381)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/nebulucia/status/2121282676737147207>。
 - [X: alisharjeel の投稿](https://x.com/alisharjeel/status/2132712099843633253)
@@ -42,6 +60,13 @@
   - 公開に必須の根拠がそろっていません。
 - [X: PixelAigc の投稿](https://x.com/PixelAigc/status/2132617761222451696)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121598827182383125)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/meta/astryx>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2121601663924412867)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Adewalwar の投稿](https://x.com/Adewalwar/status/2120424122672988325)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 ## 2026-12-15（日本時間）
 
 - [X: zzuurn の投稿](https://x.com/zzuurn/status/2132645987269378421)
