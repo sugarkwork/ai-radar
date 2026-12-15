@@ -1,5 +1,5 @@
 {
-  "count": 3406,
+  "count": 3408,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -69530,6 +69530,37 @@
       "summary": "公式READMEによると、紅果・西饭・河马の検索、カテゴリやランキング表示、共有リンク・ID解析、オンライン／ローカル再生、再生位置の保存、自動連続再生、倍速、画中画、選択した話の一括ダウンロード、失敗時の再試行、複数話のMP4結合に対応する。視聴記録・お気に入り・ダウンロード記録はローカルに保存すると説明されている。"
     },
     {
+      "name": "文译（Wenyi）",
+      "genre": "other",
+      "url": "https://github.com/BigDawnGhost/wenyi",
+      "repo": "BigDawnGhost/wenyi",
+      "license": "GPL-3.0",
+      "stars": 3051,
+      "language": "Python",
+      "created": "2026-06-14",
+      "updated": "2026-12-15",
+      "forks": 242,
+      "open_issues": 30,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 16941,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "翻訳品質は選択したモデルに依存し、重要な箇所は利用者が確認するようREADMEに記載。PDFは変換方法により追加のAPIキーが必要。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121631240340005316"
+      ],
+      "fetched_at": "2026-12-15T20:22:07.356062+00:00",
+      "path": "entries/other/bigdawnghost-wenyi.md",
+      "summary": "書籍や長文を翻訳するデスクトップアプリ、CLI、セルフホストWebワークスペースを提供。EPUB、DOCX、HTML、FB2、TXT、Markdownなどを扱い、翻訳、推敲、全体の校正、各種形式へのエクスポートを行う。EPUBは元のスタイル、画像、目次、リンクを可能な範囲で保持するとREADMEに記載。"
+    },
+    {
       "name": "twscrape",
       "genre": "other",
       "url": "https://github.com/vladkens/twscrape",
@@ -70124,6 +70155,35 @@
       "fetched_at": "2026-11-13T16:15:34.105623+00:00",
       "path": "entries/other/jenkinwoo-sheeridverify.md",
       "summary": "ローカル Web 作業台でタスクを作成・キューイング・停止・再開・削除できる。Node.js の fetch による状態照会と、必要に応じたブラウザフォーム操作または原本資料のアップロードを行う。資料を生成・変更せず、インタラクティブな本人確認はユーザーが行う。出典: https://github.com/Jenkin"
+    },
+    {
+      "name": "AnimXYZ",
+      "genre": "other",
+      "url": "https://github.com/ingram-projects/animxyz",
+      "repo": "ingram-projects/animxyz",
+      "license": "MIT",
+      "stars": 2510,
+      "language": "CSS",
+      "created": "2020-05-03",
+      "updated": "2026-11-20",
+      "forks": 61,
+      "open_issues": 42,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 5936,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xclayo/status/2121631245037682817"
+      ],
+      "fetched_at": "2026-12-15T20:26:12.921908+00:00",
+      "path": "entries/other/ingram-projects-animxyz.md",
+      "summary": "公式READMEは、CSS変数を使ってWebサイト向けのアニメーションを作成・カスタマイズ・組み合わせられると説明しています。例として、xyz-inとxyz=\"fade up big\"を使ったフェードインと縮小の指定、およびxyz-outによる逆方向のアニメーションを掲載しています。"
     },
     {
       "name": "img2css",

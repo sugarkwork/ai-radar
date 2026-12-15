@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3406 件 — リポジトリ 2383, リンク集 158, 記事 601, モデル 248, プロンプト 16 / ⚑ 要確認 2957 件
+収録 3408 件 — リポジトリ 2385, リンク集 158, 記事 601, モデル 248, プロンプト 16 / ⚑ 要確認 2958 件
 
-## リポジトリ（2383）
+## リポジトリ（2385）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（717）
+### その他（719）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -377,6 +377,7 @@
 | [tscircuit](entries/other/tscircuit-tscircuit.md) ⚑ | 3,126 | 365 | 毎日 | 100+ | 2026-12-02 | 2026-12-04 | 2026-12-15 | MIT |
 | [Dungeon Crawl Stone Soup](entries/other/crawl-crawl.md) ⚑ | 3,081 | 1,763 | 毎日 | 100+ | 2026-11-19 | 2026-11-19 | 2026-12-15 | unknown |
 | [红果短剧 · 桌面版（hongguo-drama）](entries/other/jackotom-hongguo-drama.md) ⚑ | 3,077 | 520 | 毎日 | 100+ | 2026-12-05 | 2026-12-05 | 2026-12-15 | GPL-3.0 |
+| [文译（Wenyi）](entries/other/bigdawnghost-wenyi.md) ⚑ | 3,051 | 242 | 毎日 | 100+ | 2026-12-15 | 2026-12-15 | 2026-12-15 | GPL-3.0 |
 | [twscrape](entries/other/vladkens-twscrape.md) ⚑ | 3,028 | 358 | 毎日 | 20 | 2026-12-01 | 2026-12-05 | 2026-12-15 | MIT |
 | [webgl-noise](entries/other/ashima-webgl-noise.md) ⚑ | 3,023 | 303 | 停滞 | 0 | 2024-11-15 | 2026-11-30 | 2026-12-15 | MIT |
 | [Anneal](entries/other/google-anneal.md) ⚑ | 3,020 | 77 | 毎日 | 100+ | 2026-12-10 | 2026-12-10 | 2026-12-15 | Apache-2.0 |
@@ -396,6 +397,7 @@
 | [KUTE.js](entries/other/thednp-kute.js.md) ⚑ | 2,651 | 173 | 停滞 | 0 | 2026-03-26 | 2026-11-14 | 2026-12-15 | MIT |
 | [Proton](entries/other/drawcall-proton.md) ⚑ | 2,521 | 288 | 停滞 | 0 | 2026-03-06 | 2026-11-16 | 2026-12-15 | MIT |
 | [sheeridVerify](entries/other/jenkinwoo-sheeridverify.md) ⚑ | 2,515 | 1,310 | 月次 | 1 | 2026-11-06 | 2026-11-13 | 2026-12-15 | ISC |
+| [AnimXYZ](entries/other/ingram-projects-animxyz.md) | 2,510 | 61 | 停滞 | 0 | 2026-11-20 | 2026-12-15 | 2026-12-15 | MIT |
 | [img2css](entries/other/javierbyte-img2css.md) ⚑ | 2,510 | 188 | 停滞 | 0 | 2026-10-30 | 2026-12-06 | 2026-12-15 | BSD-3-Clause |
 | [ScopeSentry](entries/other/autumn-27-scopesentry.md) ⚑ | 2,441 | 598 | 月次 | 0 | 2026-10-11 | 2026-11-16 | 2026-12-15 | unknown |
 | [Twitter Archive Parser](entries/other/timhutton-twitter-archive-parser.md) ⚑ | 2,434 | 108 | 停滞 | 0 | 2022-11-29 | 2026-12-05 | 2026-12-15 | GPL-3.0 |
@@ -6262,6 +6264,7 @@
 - [tscircuit](entries/other/tscircuit-tscircuit.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [Dungeon Crawl Stone Soup](entries/other/crawl-crawl.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [红果短剧 · 桌面版（hongguo-drama）](entries/other/jackotom-hongguo-drama.md) — unverified / README記載の機能・対応環境・手順は作者側の説明であり、独立した実機検証ではない。配信元によって視聴・ダウンロード可能な作品や画質が異なり、全作品・全話の利用は保証されない。v8.6のmacOS版は未署名・未公証、Windows版EXEは未署名とREADMEに記載されている。
+- [文译（Wenyi）](entries/other/bigdawnghost-wenyi.md) — unverified / 翻訳品質は選択したモデルに依存し、重要な箇所は利用者が確認するようREADMEに記載。PDFは変換方法により追加のAPIキーが必要。
 - [twscrape](entries/other/vladkens-twscrape.md) — unverified / READMEは、複数アカウントの利用はX/Twitterの利用規約が推奨していないと記載し、責任をもって利用するよう注意している。実用性・再現性は独立検証されていない。
 - [webgl-noise](entries/other/ashima-webgl-noise.md) — unverified / READMEでは2024年時点で保守中と述べる一方、今後の保守継続は保証していない。
 - [Anneal](entries/other/google-anneal.md) — unverified / Alpha品質で急速に開発中。READMEは、仕様が現在は外部Leanモジュールに置かれること、FFIとインラインアセンブリなどRust Abstract Machine外のコードは未検証で公理化が必要なこと、正しさの保証はTCB監査ログと仮定の正しさ、エラーなしの実行環境に条件付けられることを説明している。投稿文の「最後のunsafeも完全に封じる」という表現は無条件の保証ではない。
