@@ -79,6 +79,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2132414027724902723)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/CQdesign/LTX-2.5-CQ-Video-and-Image-Enhancer-LoRAs>。
+- [X: summerAI_O の投稿](https://x.com/summerAI_O/status/2130148066976252243)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/summerAIO/Suzume-1Bv0-SFT>。
 - [X: studiomasakaki の投稿](https://x.com/studiomasakaki/status/2132352344553619562)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: softpoo の投稿](https://x.com/softpoo/status/2132014677224030323)
@@ -123,6 +125,8 @@
 - [X: jun1228909 の投稿](https://x.com/jun1228909/status/2131039863537553760)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Nanbeige/Nanbeige4.3-3B>。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ideogram-ai/Ideogram-4.6-dev>。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/iapp/OpenThai2.1-Nemotron-3.5-Bolt-74B-A9B-FP8>。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/mradermacher/StreamAPD-9B-GGUF>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Aratako/Irodori-TTS-v5-Small>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0>。
 - [X: itsawful911 の投稿](https://x.com/itsawful911/status/2131984748834959560)
@@ -132,6 +136,8 @@
 - [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2132656893885591652)
   - GitHub APIで元のリポジトリを確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/BobMcoy/MinimaxH3_Temporal_Upscaler4x>。
+- [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2130936940904247586)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Relic-Studios/DWD-UltraFrame>。
 - [X: gosrum の投稿](https://x.com/gosrum/status/2132458694243991975)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214>。
 - [X: gosrum の投稿](https://x.com/gosrum/status/2131973184509632995)
