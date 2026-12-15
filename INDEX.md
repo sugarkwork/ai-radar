@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3178 件 — リポジトリ 2353, リンク集 158, 記事 596, モデル 55, プロンプト 16 / ⚑ 要確認 2746 件
+収録 3179 件 — リポジトリ 2354, リンク集 158, 記事 596, モデル 55, プロンプト 16 / ⚑ 要確認 2747 件
 
-## リポジトリ（2353）
+## リポジトリ（2354）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1547,7 +1547,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-15 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-15 | unknown |
 
-### 3D・モーション（184）
+### 3D・モーション（185）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1700,6 +1700,7 @@
 | [ComfyUI-mesh2motion](entries/3d-motion/jtydhr88-comfyui-mesh2motion.md) ⚑ | 261 | 25 | 停滞 | 0 | 2026-05-08 | 2026-12-01 | 2026-12-15 | unknown |
 | [ESCAPEMENT — BlenderをPythonで駆動して制作した36秒の短編映像と再現用ツール群](entries/3d-motion/leonxlnx-escapement.md) ⚑ | 213 | 28 | 月次 | 1 | 2026-11-08 | 2026-11-28 | 2026-12-15 | MIT |
 | [Bone Widget](entries/3d-motion/waylow-bonewidget.md) ⚑ | 210 | 14 | 停滞 | 0 | 2026-11-08 | 2026-12-06 | 2026-12-15 | unknown |
+| [foil](entries/3d-motion/codepawl-foil.md) ⚑ | 199 | 20 | 週次 | 7 | 2026-12-11 | 2026-12-15 | 2026-12-15 | MIT |
 | [BlenRig](entries/3d-motion/jpbouza-blenrig.md) ⚑ | 195 | 17 | 月次 | 1 | 2026-11-16 | 2026-12-07 | 2026-12-15 | GPL-3.0 |
 | [cc-blender-skill](entries/3d-motion/roble3-cc-blender-skill.md) ⚑ | 183 | 21 | 月次 | 0 | 2026-10-12 | 2026-11-23 | 2026-12-15 | MIT |
 | [effekseer-vfx-skill](entries/3d-motion/kanaworksai-hue-effekseer-vfx-skill.md) | 183 | 13 | 月次 | 3 | 2026-10-29 | 2026-11-23 | 2026-12-15 | MIT |
@@ -3795,6 +3796,7 @@
 - [ComfyUI-mesh2motion](entries/3d-motion/jtydhr88-comfyui-mesh2motion.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [ESCAPEMENT — BlenderをPythonで駆動して制作した36秒の短編映像と再現用ツール群](entries/3d-motion/leonxlnx-escapement.md) — unverified / 再現にはWindows、Blender 5.2、PATH上のffmpegが必要。音源ファイルは同梱されず、指定音源の取得が必要。READMEによると特定のノートPC向けに調整され、iGPUではレンダリングに何時間もかかる場合がある。READMEはClaude Code (Opus 5.5) と記載しているが、そのモデル名や性能は独立確認していない。
 - [Bone Widget](entries/3d-motion/waylow-bonewidget.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [foil](entries/3d-motion/codepawl-foil.md) — unverified / READMEの機能説明、使用手順、比較値は作者による記述。動作と実用性は独立に確認していない。READMEのベンチマークは12メッシュでの結果とされるが、検証条件や再現性は未確認。
 - [BlenRig](entries/3d-motion/jpbouza-blenrig.md) — unverified / README冒頭はBlenRig 6 BetaをBlender 5.0+向けとする一方、説明文はBlender 3.1+のファミリーと記載し、v5.0.0でBlender 5+対応、v4.0.0でBlender 3以前は非対応としている。対応バージョンの正確な範囲はREADME内で確定できない。実用・再現性は未確認。
 - [cc-blender-skill](entries/3d-motion/roble3-cc-blender-skill.md) — unverified / 動作と生成品質は独立に検証していない。作者資料でもClaude Codeでのスキル検出・振り分け、Blender 5.1.1以外の実機動作、Unrealへのインポートは検証範囲が限られる。発見投稿の参照動画からの編集可能プロジェクト再現は、本リポジトリの機能として確認できていない。
 - [RigAnything](entries/3d-motion/isabella98liu-riganything.md) — unverified / README記載の手順は独立に実行・再現確認していない。ライセンスはGitHub APIでunknownとされ、READMEにも記載がないため未確認。 GitHub APIでライセンスを確認できていません。

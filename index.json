@@ -1,5 +1,5 @@
 {
-  "count": 3178,
+  "count": 3179,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4836,6 +4836,37 @@
       "fetched_at": "2026-12-06T06:46:54.446655+00:00",
       "path": "entries/3d-motion/waylow-bonewidget.md",
       "summary": "Blender用アドオン。カスタムボーン形状のライブラリを使ってリグに形状を適用し、ボーンカラーを管理できる。メッシュからライブラリ項目を追加し、サムネイルを自動生成・画像指定・プレースホルダーから選べる。"
+    },
+    {
+      "name": "foil",
+      "genre": "3d-motion",
+      "url": "https://github.com/codepawl/foil",
+      "repo": "codepawl/foil",
+      "license": "MIT",
+      "stars": 199,
+      "language": "Rust",
+      "created": "2026-12-07",
+      "updated": "2026-12-11",
+      "forks": 20,
+      "open_issues": 1,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 4236,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明、使用手順、比較値は作者による記述。動作と実用性は独立に確認していない。READMEのベンチマークは12メッシュでの結果とされるが、検証条件や再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/dextune/status/2132279410849894599"
+      ],
+      "fetched_at": "2026-12-15T03:34:08.643383+00:00",
+      "path": "entries/3d-motion/codepawl-foil.md",
+      "summary": "3DメッシュをUVアトラスに展開するRust製ツール。READMEによると、三角形だけのメッシュ、非多様体エッジ、ピンチ頂点を含むメッシュを扱い、エッジの切れ目を選んでチャートを平坦化し、正方形のテクスチャ領域にパッキングする。指定したシームを保持し、同じ位置にある頂点を結合する。ポリゴンIDを三角形ごとに渡せば、ポリ"
     },
     {
       "name": "BlenRig",
