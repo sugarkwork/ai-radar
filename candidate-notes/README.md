@@ -22,6 +22,11 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/StarpowerTechnology/WVY-Blender-5m>。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2121583425203163350)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121586392946106833)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/GOROman/status/2121456879717241115>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121585254649724954)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121585194394329538)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/ClaudeDevs/status/2121392666244186327>。
@@ -99,6 +104,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: ren_ai_coach の投稿](https://x.com/ren_ai_coach/status/2127581620395811261)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted-preview-GGUF>。
+- [X: realfxw の投稿](https://x.com/realfxw/status/2124639067786895815)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/f23gg/Krea-2-NSFW-V5>。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2132237670613205073)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-Latent-Encoder>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-Latent-Encoder>。
@@ -121,6 +128,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121542127515574564)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/unsloth/Qwen3.8-27B-GGUF>。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2132458610865385873)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2132249046274511252)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: luxiya0102 の投稿](https://x.com/luxiya0102/status/2131979442855837782)
@@ -240,6 +249,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2132015163674952060)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: SamGCoder の投稿](https://x.com/SamGCoder/status/2132325565394997337)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121554987428036869)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121547438486094081)
@@ -255,9 +267,13 @@
 - [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2131965128505720946)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121588824564523026)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121544909362766175)
   - GitHub APIで元のリポジトリを確認できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2119689846696653289)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF>。
 - [X: N1n3VASthR33H の投稿](https://x.com/N1n3VASthR33H/status/2132067793671721435)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
