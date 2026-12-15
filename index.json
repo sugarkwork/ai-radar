@@ -1,5 +1,5 @@
 {
-  "count": 3402,
+  "count": 3403,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -47431,6 +47431,37 @@
       "fetched_at": "2026-11-23T05:13:46.833259+00:00",
       "path": "entries/link-service/wordpress-openverse.md",
       "summary": "オープンライセンスの画像、音声などを検索する。READMEでは、公開検索エンジンと、フロントエンドからデータベースを検索するDjango REST APIを説明している。"
+    },
+    {
+      "name": "K7",
+      "genre": "link-service",
+      "url": "https://github.com/kaybi-gh/K7",
+      "repo": "kaybi-gh/K7",
+      "license": "AGPL-3.0",
+      "stars": 365,
+      "language": "C#",
+      "created": "2026-07-05",
+      "updated": "2026-12-14",
+      "forks": 22,
+      "open_issues": 12,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 93126,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MacとiOSは未テスト、Linuxクライアントは実験的とREADMEに記載。投稿にある「FFmpegトランスコード」はREADMEの本文で確認できたが、ハードウェアアクセラレーションの対応条件は不明。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121611862769037348"
+      ],
+      "fetched_at": "2026-12-15T17:29:06.655281+00:00",
+      "path": "entries/link-service/kaybi-gh-k7.md",
+      "summary": "映画・シリーズ・音楽のライブラリを管理するセルフホスト型メディアサーバー。公式READMEは、友人のサーバーと連携して相手のライブラリを閲覧・ストリーミングできること、Docker ComposeまたはHelmで導入できること、再生時のトランスコードや各種クライアントを挙げている。"
     },
     {
       "name": "OnlyTranslate（只译）",
