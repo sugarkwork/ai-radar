@@ -1,5 +1,5 @@
 {
-  "count": 3184,
+  "count": 3192,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8405,6 +8405,37 @@
       "summary": "1000以上の事前認証済みツールキット、ユーザー単位のセッション、認証、トリガー、サンドボックスをAIエージェントに提供する。TypeScript・Python SDK、CLI、およびOpenAI Agents、Claude Agent SDK、Vercel AI SDK、LangChainなどのプロバイダーアダプター"
     },
     {
+      "name": "OpenAI Agents SDK",
+      "genre": "agent-framework",
+      "url": "https://github.com/openai/openai-agents-python",
+      "repo": "openai/openai-agents-python",
+      "license": "MIT",
+      "stars": 31255,
+      "language": "Python",
+      "created": "2025-03-11",
+      "updated": "2026-12-15",
+      "forks": 5246,
+      "open_issues": 23,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 166415,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/zodchiii/status/2132162330683453734"
+      ],
+      "fetched_at": "2026-12-15T06:41:02.932776+00:00",
+      "path": "entries/agent-framework/openai-openai-agents-python.md",
+      "summary": "OpenAI Agents SDKは、エージェント、ツール、ガードレール、ハンドオフを組み合わせたマルチエージェントワークフローを構築するPythonフレームワーク。READMEはResponses API、Chat Completions API、および100以上の他のLLMをサポートすると説明している。サンドボック"
+    },
+    {
       "type": "repo",
       "name": "TencentDB Agent Memory（チームで共有するエージェント記憶ハブ）",
       "genre": "agent-framework",
@@ -10770,6 +10801,37 @@
       "type": "repo",
       "path": "entries/agent-framework/anil-matcha-open-duet.md",
       "summary": "名前・役割・エンジン・ワークスペース・メモリ・承認設定を持つ**AI 同僚（named agent）**を作り、チームとして動かす。リードが専門エージェントに作業を委任でき、共有ルームで協調もできる。"
+    },
+    {
+      "name": "Realtime API Agents Demo",
+      "genre": "agent-framework",
+      "url": "https://github.com/openai/openai-realtime-agents",
+      "repo": "openai/openai-realtime-agents",
+      "license": "MIT",
+      "stars": 7037,
+      "language": "TypeScript",
+      "created": "2025-01-16",
+      "updated": "2026-01-07",
+      "forks": 1119,
+      "open_issues": 39,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2432,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "遅延、費用、性能に関する説明はREADMEの記述であり、独立した実測結果として確認したものではない。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/zodchiii/status/2132162330683453734"
+      ],
+      "fetched_at": "2026-12-15T06:42:05.927883+00:00",
+      "path": "entries/agent-framework/openai-openai-realtime-agents.md",
+      "summary": "OpenAI Realtime APIとOpenAI Agents SDKを使った音声エージェントのデモ。READMEでは、Realtimeエージェントが基本的な会話を担い、テキストベースのsupervisorがツール呼び出しや複雑な応答を担当する「Chat-Supervisor」と、専門エージェント間で利用者を順次引"
     },
     {
       "name": "Genkit",
@@ -15479,6 +15541,37 @@
       "fetched_at": "2026-12-13T01:26:27.345274+00:00",
       "path": "entries/article/piglei-one-python-craftsman.md",
       "summary": "Pythonのコード品質や設計に関する記事集。READMEの目次には、変数命名と利用、条件分岐、数値・文字列、コンテナ、関数の戻り値、例外処理、ループ、デコレーター、循環import、ファイル操作、SOLID原則、境界条件、代入式などが挙げられている。"
+    },
+    {
+      "name": "Summarize",
+      "genre": "article",
+      "url": "https://github.com/steipete/summarize",
+      "repo": "steipete/summarize",
+      "license": "MIT",
+      "stars": 6907,
+      "language": "TypeScript",
+      "created": "2025-12-17",
+      "updated": "2026-12-12",
+      "forks": 477,
+      "open_issues": 9,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 74,
+      "size_kb": 58785,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はOpenRouterキーと summarize refresh-free による無料モデル利用を説明しているが、添付READMEではこの手順や無料利用の条件を確認できない。無料枠・上限・キー等の条件は未確認。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121585186932674930"
+      ],
+      "fetched_at": "2026-12-15T06:49:41.026909+00:00",
+      "path": "entries/article/steipete-summarize.md",
+      "summary": "READMEによると、Webページ、PDF・画像・テキストファイル、YouTube、ポッドキャスト、その他の音声・動画から本文を抽出し、モデルによる要約を作成するNode.js CLI。Chrome Side PanelとFirefox Sidebarも提供され、Chrome拡張ではアクティブなタブの要約や内容への質問"
     },
     {
       "name": "dg-ai-notes — Pi-Agent源码解读与二次开发实战",
@@ -42492,6 +42585,30 @@
       "path": "articles/2026-11-09-https-x.com-midori_tatsuta-status-2119030202315743254.md"
     },
     {
+      "name": "ChatR Labs Uncensored Omni — Quantized",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+      "model": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "4.47 GBはQ4_K_M変換器ファイルのサイズであり、モデル一式の容量ではない。テキストエンコーダー、プロセッサー、VAEは含まれず、ベースリポジトリから別途用意する必要がある。利用料金、アクセス条件、動作条件は構成に依存するため、投稿の「制限なし」「費用不要」は一般条件として確認できない。配布元記載の利用許諾はQwen Research License Agreementで、別途許諾がない限り非商用の研究・評価用途に限定。",
+      "downloads": 1423375,
+      "likes": 1729,
+      "created": "2026-11-03",
+      "updated": "2026-12-04",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/SolhawkGo/status/2132149225861554498"
+      ],
+      "fetched_at": "2026-12-15T06:39:18Z",
+      "path": "models/image-gen/chatrlabs-qwen-image-2.1-uncensored-omni-quantized.md",
+      "summary": "配布元は、Qwen-Image-2.1をベースにしたコミュニティ改変版として、テキストからの画像生成と画像編集に対応すると説明。GGUF、FP8、INT8、NF4などの量子化ビルドを掲載し、ComfyUIとDiffusersでの利用例を示している。"
+    },
+    {
       "type": "link",
       "name": "Clipdrop",
       "genre": "image-gen",
@@ -47456,6 +47573,37 @@
       "last_release_at": "2026-11-19",
       "path": "entries/mcp-server/dgtlmoon-changedetection.io.md",
       "summary": "公開ページの価格表示や在庫表示、JSON APIの値を監視し、差分を履歴に残す。CSS、XPath、JSONPath、jqで監視範囲を絞り、変更時はApprise経由で通知できる。"
+    },
+    {
+      "name": "GitHub MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/github/github-mcp-server",
+      "repo": "github/github-mcp-server",
+      "license": "MIT",
+      "stars": 35286,
+      "language": "Go",
+      "created": "2025-03-04",
+      "updated": "2026-12-14",
+      "forks": 5556,
+      "open_issues": 532,
+      "commits_30d": 47,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 58591,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/zodchiii/status/2132162330683453734"
+      ],
+      "fetched_at": "2026-12-15T06:44:35.879122+00:00",
+      "path": "entries/mcp-server/github-github-mcp-server.md",
+      "summary": "READMEによると、AIツールからGitHubに接続し、リポジトリやコードの参照、issue・pull requestの管理、コード分析、GitHub Actionsの実行状況や失敗の調査などを行えます。これらはREADMEに記載された機能説明であり、独立した実機検証ではありません。"
     },
     {
       "repo": "every-app/open-seo",
@@ -54661,6 +54809,30 @@
       "path": "articles/2026-11-09-https-x.com-sasasin_net-status-2118729264149491929.md"
     },
     {
+      "name": "Qwen4-35B-A3B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "model": "Qwen/Qwen4-35B-A3B",
+      "license": "apache-2.0",
+      "downloads": 313071,
+      "likes": 9682,
+      "created": "2026-12-03",
+      "updated": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある4GB・6GB・8GB VRAMでの動作は公式モデルカードで確認できず、必要VRAMは量子化形式、コンテキスト長、推論エンジン等に依存するため不明。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/analogalok/status/2128683859537748230"
+      ],
+      "fetched_at": "2026-12-15T06:47:57.503930+00:00",
+      "path": "models/model-serving/qwen-qwen4-35b-a3b.md",
+      "summary": "Qwen公式モデルカードによると、画像エンコーダーを備えた因果言語モデルで、総35BパラメータのMoE（3B活性化）に加え、20Bのn-gram埋め込みと2BのMTPを含む。ネイティブコンテキスト長は1,048,576トークン。Transformers、vLLM、SGLang、TokenSpeed等での利用方法が案内さ"
+    },
+    {
       "type": "article",
       "name": "Strata実験的control vectorの対象と制限",
       "genre": "model-serving",
@@ -57466,6 +57638,37 @@
       "summary": "READMEでは、CRONジョブを使うTwitterボットとYouTube Shorts自動化、AmazonとTwitterでのアフィリエイト、地域事業者の検索と営業支援を機能として挙げています。これらはREADMEの記載で、実際の動作や成果は独立確認していません。"
     },
     {
+      "name": "OpenAI Python API library",
+      "genre": "other",
+      "url": "https://github.com/openai/openai-python",
+      "repo": "openai/openai-python",
+      "license": "Apache-2.0",
+      "stars": 32371,
+      "language": "Python",
+      "created": "2020-10-25",
+      "updated": "2026-12-15",
+      "forks": 5627,
+      "open_issues": 62,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 35856,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/zodchiii/status/2132162330683453734"
+      ],
+      "fetched_at": "2026-12-15T06:43:05.733281+00:00",
+      "path": "entries/other/openai-openai-python.md",
+      "summary": "OpenAI REST APIをPythonアプリケーションから利用するためのSDKです。同期・非同期クライアントを備え、Responses APIによるテキスト生成や画像入力のコード例がREADMEに掲載されています。"
+    },
+    {
       "type": "repo",
       "repo": "googleworkspace/cli",
       "name": "Google Workspace CLI (gws)",
@@ -58894,6 +59097,37 @@
       "last_release_at": "2026-03-12",
       "path": "entries/other/allenai-olmocr.md",
       "summary": "PDF・PNG・JPEG形式の文書をMarkdownに変換する。READMEでは、数式・表・手書き・複雑な書式、図や複数段組みを含む場合の自然な読み順、ヘッダーとフッターの自動除去を機能として挙げている。"
+    },
+    {
+      "name": "tiktoken",
+      "genre": "other",
+      "url": "https://github.com/openai/tiktoken",
+      "repo": "openai/tiktoken",
+      "license": "MIT",
+      "stars": 19842,
+      "language": "Python",
+      "created": "2022-12-01",
+      "updated": "2026-11-08",
+      "forks": 1729,
+      "open_issues": 181,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 122,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには対応OS、必要なPythonのバージョン、実行環境の詳細な条件は記載されていない。性能比較はREADME記載の特定条件での測定結果であり、他の環境での性能を示すものではない。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/zodchiii/status/2132162330683453734"
+      ],
+      "fetched_at": "2026-12-15T06:42:48.820367+00:00",
+      "path": "entries/other/openai-tiktoken.md",
+      "summary": "OpenAIモデル向けのBPEトークナイザー。READMEには、エンコーディングの取得、テキストのトークン化と復元、モデル名に対応するエンコーディングの取得が例示されている。また、独自のEncodingオブジェクトを作成したり、プラグイン機構で独自エンコーディングを登録したりする手順がある。"
     },
     {
       "name": "ActivityWatch",
