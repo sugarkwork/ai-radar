@@ -1,5 +1,5 @@
 {
-  "count": 3237,
+  "count": 3260,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15386,6 +15386,30 @@
       "signup_required": "unknown",
       "path": "links/agent-framework/https-x.ai-bot-zqcy7u_vocpgnszowpfnz.md",
       "summary": "2026-11-09取得の第三者ボット配布ページの説明: 接続したGmail/OutlookやX/Slack等から新規営業リードを拾い、分類して追跡連絡の下書きを渡すと配布ページに記載。"
+    },
+    {
+      "name": "MiniCPM5-15B-A2.5B",
+      "genre": "agent-framework",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "model": "openbmb/MiniCPM5-15B-A2.5B",
+      "license": "apache-2.0",
+      "downloads": 55167,
+      "likes": 1370,
+      "created": "2026-11-18",
+      "updated": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "端末上での動作やエージェント・数学推論の実用性は独立検証していない。必要なメモリ・GPUなどの具体的なハードウェア要件は、確認したREADME箇所に明記がない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:22:54.334277+00:00",
+      "path": "models/agent-framework/openbmb-minicpm5-15b-a2.5b.md",
+      "summary": "公式モデルカードでは、総パラメータ15B・活性化パラメータ2.5Bの疎MoE型テキスト生成モデルと説明され、ローカル端末での一般作業、コーディング、ツール利用、複雑な推論を用途として挙げています。ハイブリッド思考モード、長文脈、単一ターンでの並列複数ツール呼び出し、複数ターンのエージェント作業にも対応すると開発者は説明"
     },
     {
       "type": "article",
@@ -36381,6 +36405,30 @@
       "summary": "Éclair CMS 2.0.x向けの200個のAgent Skillsを収録。エージェントがサイトや機能の開発時に参照する診断手順、手順、セキュリティ上の不変条件、受け入れ基準を提供する。Commerce、LMS、SEO、セキュリティなど18の分野を扱う。READMEでは、SkillsはPHP拡張そのものではなく、エ"
     },
     {
+      "name": "Amazon Ergo",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "model": "Amazon-FMR/Ergo",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MXFP4版の配布サイズは626 GB。READMEはSGLangとvLLMの対応を案内しているが、自前環境の具体的な最低ハードウェア要件は示していない。ベンチマーク値はAmazon FMRの報告で、独立実測とは限らない。カードは英語を言語タグに挙げているが、それだけでは利用可能な自然言語を確定できず、日本語対応範囲は不明。",
+      "downloads": 54345,
+      "likes": 3175,
+      "created": "2026-11-23",
+      "updated": "2026-12-04",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:29:35Z",
+      "path": "models/coding-agent/amazon-fmr-ergo.md",
+      "summary": "Amazon FMRはErgoをソフトウェア開発とエージェント型ワークフロー向けのオープンウェイト言語モデルと説明している。総パラメータ1.1兆、トークンあたり有効パラメータ550億のMoEで、コンテキスト長は1,048,576トークン、最大出力は131,072トークン。モデルカードには、画像・スクリーンショット・図表"
+    },
+    {
       "type": "article",
       "name": "ApiiroによるClaude Code settings.local.json資格情報漏洩調査",
       "genre": "coding-agent",
@@ -36399,6 +36447,30 @@
       "risk_notes": "global gitignore追加だけでは既追跡や後からrepo化したケースを守れない。漏洩時は履歴削除だけでなくまず鍵を失効・ローテーション。実資格情報は転載しない。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-08",
       "path": "articles/2026-11-09-https-x.com-yoppy0123-status-2119219945179603110.md"
+    },
+    {
+      "name": "AtomicChat Qwen4-35B-A3B Pi-LoRA",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
+      "model": "AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能評価はAtomic Chatによる報告であり、独立検証は未確認。カード記載のSWE-bench Pro Open Library 4件では合計出力トークンが129,936から125,843へ約3.2%減で、投稿の「同一タスクのトークン用量1.8倍減」は、カード記載のこの評価結果からは確認できない。",
+      "downloads": 652664,
+      "likes": 64,
+      "created": "2026-12-06",
+      "updated": "2026-12-14",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2130368371510456418"
+      ],
+      "fetched_at": "2026-12-15T07:30:43.393355+00:00",
+      "path": "models/coding-agent/atomicchat-qwen4-35b-a3b-pi-lora.md",
+      "summary": "Qwen4-35B-A3BをPiコーディングエージェント用に調整したLoRAと、アダプターを統合済みのGGUFを提供する。モデルカード記載のUltraTerminal評価では、32タスクを3シードずつ実行し、アダプター版が96試行中85件、ベースモデルが79件を解決した。SWE-bench ProのOpen Libra"
     },
     {
       "name": "ChrisHKAI-Video",
@@ -36649,6 +36721,30 @@
       "fetched_at": "2026-12-15T07:01:46Z",
       "path": "models/coding-agent/recursivesi-flint.md",
       "summary": "Recursiveのモデルカードは、Flintをコードベースの調査、バグ修正、機能実装、テスト作成を想定した混合専門家言語モデルと説明している。テキスト入出力、推論、複数ターンのツール利用に対応すると記載。モデルカード掲載の評価値は開発者による報告を含む。"
+    },
+    {
+      "name": "Flint 1.1",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "model": "RecursiveSI/flint-v1.1",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードのGetting startedでは、SGLangキットで1レプリカあたりB300またはH200 GPUが必要とされ、重みは約80 GBと記載。一方、カード上部の一般的なvLLM実行例もあり、両者の対応条件は記載だけでは確定できない。性能値は作者による評価報告で、独立実測ではない。",
+      "downloads": 7096,
+      "likes": 447,
+      "created": "2026-12-02",
+      "updated": "2026-12-02",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:25:10.211623+00:00",
+      "path": "models/coding-agent/recursivesi-flint-v1.1.md",
+      "summary": "Recursiveの説明では、コードベースの調査、バグ修正、機能実装、テスト作成を想定したテキスト入出力モデル。複数ターンのツール利用に対応するとしている。"
     },
     {
       "name": "HackerTube",
@@ -43311,6 +43407,30 @@
       "signup_required": "unknown",
       "path": "links/image-gen/https-raphael.app.md",
       "summary": "テキストから画像を生成するRaphael AI。一覧では無料・無制限として紹介された。"
+    },
+    {
+      "name": "Unlimited-SVG",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "model": "baidu/Unlimited-SVG",
+      "license": "mit",
+      "downloads": 41802,
+      "likes": 3308,
+      "created": "2026-11-25",
+      "updated": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:25:34.351599+00:00",
+      "path": "models/image-gen/baidu-unlimited-svg.md",
+      "summary": "画像を構造化された編集可能なSVGとして生成するマルチモーダルモデル。公式資料は2048×2048の画像をタイル分割せずに処理する推論例を示しています。細部の再現性や生成品質は入力画像や設定に左右され、ここでは独立に検証していません。"
     },
     {
       "type": "link",
@@ -54969,6 +55089,30 @@
       "summary": "BotPsy-0.8BをGGUF形式で利用できる。配布者は関数呼び出しや複数段階のエージェント作業向けとして説明し、カレンダー、メール、メッセージ、検索などのツール連携例を挙げている。モデルがツールを実行するには、アプリ側でツールを定義して呼び出しを処理する必要がある。"
     },
     {
+      "name": "DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+      "model": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+      "license": "apache-2.0",
+      "downloads": 674223,
+      "likes": 518,
+      "created": "2026-11-12",
+      "updated": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるPocketPal AIでの検索・ダウンロード手順、スマートフォンでの動作、オフライン利用はこのモデルカードで確認できず、未検証。必要なメモリや対応端末も不明。作者のモデルカードはこの配布物を「static quants」と記載し、モデルツリーではQwen3.5-4B系を基にした系譜を示している。投稿の「DeepSeek V4 Pro 4B」という呼び方だけでは元のDeepSeek V4 Proそのものとは確認できない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/27_bishal/status/2130307405129101329"
+      ],
+      "fetched_at": "2026-12-15T07:29:01.905004+00:00",
+      "path": "models/model-serving/mradermacher-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic-gguf.md",
+      "summary": "GGUF形式の量子化モデルをローカル推論に使う手順がモデルカードに掲載されている。llama.cppではローカルサーバー起動またはCLI推論の例があり、Ollama用の実行例もある。これらはカードに記載された利用方法であり、実機での動作確認結果ではない。"
+    },
+    {
       "name": "DistServe: LLM推論のprefillとdecodeを分離するサービング方式",
       "genre": "model-serving",
       "url": "https://arxiv.org/abs/2401.09670",
@@ -55109,6 +55253,30 @@
       "path": "articles/2026-12-13-author-llm.md"
     },
     {
+      "name": "Ling-3.2-flash",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "model": "inclusionAI/Ling-3.2-flash",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値と性能評価は配布者のモデルカード記載。独立した再現性・実用性能は未確認。1Mトークン構成の推奨環境として大容量GPU複数枚が示されている。",
+      "downloads": 4777,
+      "likes": 337,
+      "created": "2026-12-07",
+      "updated": "2026-12-08",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:19:55Z",
+      "path": "models/model-serving/inclusionai-ling-3.2-flash.md",
+      "summary": "配布者によると、テキスト・画像・動画を入力できるネイティブマルチモーダルMoEモデルで、総パラメータ数560B、トークンあたりの有効パラメータ数25B、コンテキスト長は最大1Mトークン。配布者はコーディング、科学ワークフロー、文書処理のベンチマーク結果も報告しているが、独立実測としては確認していない。"
+    },
+    {
       "name": "LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers",
       "genre": "model-serving",
       "url": "https://arxiv.org/abs/2611.05304",
@@ -55126,6 +55294,28 @@
       ],
       "fetched_at": "2026-11-10T05:56:35Z",
       "path": "articles/2026-11-03-minsoo-cheong-sungjoo-yoo-loopvq-sub-1-bit-kv-cache-quantization-for-looped-transformers.md"
+    },
+    {
+      "name": "Lumine 2",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "model": "LumineResearch/Lumine2",
+      "license": "apache-2.0",
+      "downloads": 13549,
+      "likes": 965,
+      "created": "2026-12-02",
+      "updated": "2026-12-02",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:24:26.483029+00:00",
+      "path": "models/model-serving/lumineresearch-lumine2.md",
+      "summary": "公式モデルカードによると、画面を観察し、キーボード・マウス操作を出力するゲームエージェント。Qwen3.5-9Bを基盤とし、720pの画面を毎秒5回入力、200ミリ秒ごとに操作を出力する構成と説明されている。Adaptive Thinking（必要に応じて推論）とInstant（操作のみ）の2モードを備える。ゲームを長"
     },
     {
       "type": "link",
@@ -55263,6 +55453,54 @@
       "summary": "Qwen公式モデルカードによると、画像エンコーダーを備えた因果言語モデルで、総35BパラメータのMoE（3B活性化）に加え、20Bのn-gram埋め込みと2BのMTPを含む。ネイティブコンテキスト長は1,048,576トークン。Transformers、vLLM、SGLang、TokenSpeed等での利用方法が案内さ"
     },
     {
+      "name": "Qwen4-35B-A3B-Enpitsu-JA-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-GGUF",
+      "model": "yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-GGUF",
+      "license": "apache-2.0",
+      "downloads": 50178,
+      "likes": 39,
+      "created": "2026-12-08",
+      "updated": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者による評価はllama.cpp・思考なし・RTX 5090での参考値で、混入抑制は完全ではない。長文脈、画像理解、日本語・英語以外の言語は十分に測定されていない。再現性・実用上の効果は独立確認されていない。モデルカードは最新版として別リポジトリのv2を案内しているが、本候補の説明は指定された元リポジトリの記載に限定した。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/sa38_aojiru100/status/2130190115347853611"
+      ],
+      "fetched_at": "2026-12-15T07:32:16Z",
+      "path": "models/model-serving/yasono-enpitsu-qwen4-35b-a3b-enpitsu-ja-gguf.md",
+      "summary": "Qwen4-35B-A3Bを基に、日本語回答で英語・中国語などが混ざりにくく、拒否しにくくなるよう改造したUD-Q4_K_XL GGUFモデル。画像用mmproj-BF16.ggufも任意ファイルとして掲載されている。混入抑制や拒否傾向の説明はモデル作者の記述であり、モデルカード記載の評価も作者自身による参考値。"
+    },
+    {
+      "name": "Qwen4-35B-A3B-LangCohesive-v3.7",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/pentacoxian-dev/Qwen4-35B-A3B-LangCohesive-v3.7",
+      "model": "pentacoxian-dev/Qwen4-35B-A3B-LangCohesive-v3.7",
+      "license": "apache-2.0",
+      "downloads": 116,
+      "likes": 2,
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "カード記載の評価・改善結果は作者の報告で、独立した再現確認はしていない。長い英語のシステムプロンプトでは内部の<think>が英語になる場合があり、英単語を含む短い入力では回答言語が不安定になり得るとカードに記載。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/pentacoxian_dev/status/2129913373303390502"
+      ],
+      "fetched_at": "2026-12-15T07:33:20Z",
+      "path": "models/model-serving/pentacoxian-dev-qwen4-35b-a3b-langcohesive-v3.7.md",
+      "summary": "言語混在の抑制を目的として、Qwen4-35B-A3Bの重みを編集した派生モデル。モデルカードは、入力言語に沿った回答や長い多ターン会話での言語一貫性を狙った変更と説明している。改善値や評価結果はカードに記載された作者の報告。"
+    },
+    {
       "name": "Qwen4-35B-A3B-OBLITERATED",
       "genre": "model-serving",
       "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
@@ -55331,6 +55569,30 @@
       "fetched_at": "2026-12-15T07:17:15Z",
       "path": "models/model-serving/internlm-sage-evolve-35b.md",
       "summary": "InternLMのモデルカードは、Sage-Evolve-35BをSage Evolve 1.0の自動ポストトレーニング自己進化フレームワークで開発された35BパラメータのMoE言語モデルと説明しています。配布元のデプロイガイドには、LMDeploy、vLLM、SGLangを使った推論サーバーの起動例とOpenAI互換"
+    },
+    {
+      "name": "Sico-GUI-4B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/microsoft/Sico-GUI-4B",
+      "model": "microsoft/Sico-GUI-4B",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードによると評価はAndroidWorldのみで、他のアプリや実機での動作はベンチマークされていない。複数ステップの操作では誤りが累積し、画面の誤読や完了誤判定が起こりうる。モデルカード記載の評価値は著者報告で、独立実測ではない。",
+      "downloads": 2807,
+      "likes": 85,
+      "created": "2026-12-04",
+      "updated": "2026-12-07",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:21:37.326056+00:00",
+      "path": "models/model-serving/microsoft-sico-gui-4b.md",
+      "summary": "公式モデルカードは、Sico-GUI-4Bをスクリーンショットと自然言語の指示を入力し、タップ・入力・スクロール・画面遷移などの構造化アクションを出力するAndroid向けマルチモーダルGUIエージェントと説明している。出力座標はスクリーンショットに対し0〜1000に正規化される。"
     },
     {
       "type": "article",
@@ -77745,6 +78007,30 @@
       "summary": "Nous Researchは、Arete-27Bを一般的なアシスタント用途やエージェント作業、および追加学習による価値観・振る舞いの変化を調べる研究向けと説明している。Qwen3.8-27Bをベースに、自由な表現、国家イデオロギー、国家と市場、教育、プライバシーと監視、民主主義、環境政策の7カテゴリを対象に教師あり微調"
     },
     {
+      "name": "CellGemma E4B",
+      "genre": "other",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "model": "google/cellgemma-e4b",
+      "license": "apache-2.0",
+      "downloads": 26741,
+      "likes": 983,
+      "created": "2026-09-27",
+      "updated": "2026-12-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README掲載のベンチマーク値は提供者による報告で、独立評価ではない。臨床診断・患者ケア・医療判断には使用せず、生物学的仮説や候補標的は実験室で独立検証するよう公式カードが注意している。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:27:04Z",
+      "path": "models/other/google-cellgemma-e4b.md",
+      "summary": "公式モデルカードによると、CellGemmaは基準となる細胞の遺伝子発現と摂動条件を入力し、平均シフトを基準とした残差の差次的発現遺伝子を順位付きで予測する。小分子薬、単一・組み合わせCRISPR摂動、サイトカイン、臨床研究データを含む10の公開摂動データセットで調整したと説明されている。連続的な発現量やlog-fol"
+    },
+    {
       "type": "model",
       "model": "Diffuspace/Clover-35B-A3B-Preview",
       "name": "Clover 35B-A3B（拡散型 MoE）",
@@ -77779,6 +78065,28 @@
       "risk_notes": "tok/s 比較は投稿者環境の一例で、モデルカードに計測条件の記載がない。",
       "path": "models/other/diffuspace-clover-35b-a3b-preview.md",
       "summary": "**自己回帰ではなくブロック拡散で書く**テキスト生成モデル。1トークンずつ左から伸ばす代わりに、ブロック単位でマスクを置き、確信度の高い位置から並列に埋めて確定させる。"
+    },
+    {
+      "name": "Cohere Transcribe 2",
+      "genre": "other",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "model": "CohereLabs/cohere-transcribe-2.0",
+      "license": "apache-2.0",
+      "downloads": 29947,
+      "likes": 1043,
+      "created": "2026-12-04",
+      "updated": "2026-12-14",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:20:10Z",
+      "path": "models/other/coherelabs-cohere-transcribe-2.0.md",
+      "summary": "Cohereの公式モデルカードによると、2Bパラメータの音声認識モデル。音声から文字起こしし、発話言語の自動検出、単語単位のタイムスタンプ、既存の文字起こしへの強制アラインメントに対応する。verbatimではフィラーや繰り返しを残し、cleanでは省略する。"
     },
     {
       "name": "Decision Logger by Avid",
@@ -77907,6 +78215,30 @@
       "summary": "DeepSeekは、長時間のエージェントタスク、並列ツール呼び出し、コンピューター操作、コーディング、動画からの3Dシーン再構成などの能力向上を説明している。これらは提供者の説明・評価であり、独立実測ではない。"
     },
     {
+      "name": "FLUNG 8B",
+      "genre": "other",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "model": "black-forest-labs/flung-8b",
+      "license": "cc-by-nc-4.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードは商用利用および本番運用を想定しない研究用成果物と明記し、ライセンスをCC BY-NC 4.0としている。実際の利用・再現性は独立確認していない。",
+      "downloads": 6858,
+      "likes": 643,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:21:42.338029+00:00",
+      "path": "models/other/black-forest-labs-flung-8b.md",
+      "summary": "配布者の説明では、FLUNG 8Bは文章を128トークンのブロック単位で並列に更新しながら生成する、チャット向け言語フローモデル。配布者は既定設定で1回のforward passあたり4.8トークン、32ステップと早期停止を組み合わせた設定で最大6.5トークンと報告している。これは配布者の評価値であり、独立実測ではない"
+    },
+    {
       "name": "HauhauCS Gemma4-12B QAT Uncensored Balanced",
       "genre": "other",
       "url": "https://huggingface.co/HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced",
@@ -77977,6 +78309,30 @@
       "fetched_at": "2026-12-15T07:03:16Z",
       "path": "models/other/huihui-ai-huihui-qwen3.8-27b-abliterated-gguf.md",
       "summary": "Qwen/Qwen3.8-27Bをベースに配布者がabliterationを適用したGGUFモデル。モデルカードは画像・テキスト入力のタスク情報を掲載し、安全フィルタリングが低減されたモデルとして説明している。これは配布者の説明であり、効果を独立検証した結果ではない。"
+    },
+    {
+      "name": "InfiX-V1-base",
+      "genre": "other",
+      "url": "https://huggingface.co/InfiX-ai/InfiX-V1-base",
+      "model": "InfiX-ai/InfiX-V1-base",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード記載の利用手順や性能・効率の主張は独立に再現・実測していない。実用性、再現性、および提示された評価結果の妥当性は未確認。総パラメータ約209Bのモデルであり、実行に必要な具体的なハードウェア要件はモデルカードに明記されていない。",
+      "downloads": 6184,
+      "likes": 1077,
+      "created": "2026-11-20",
+      "updated": "2026-12-10",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:27:57.319056+00:00",
+      "path": "models/other/infix-ai-infix-v1-base.md",
+      "summary": "InfiX公式モデルカードは、本モデルをInfiX-V1の事前学習済みベースモデルと説明し、継続事前学習、ドメイン適応、事後学習の研究用途を挙げています。Transformers、vLLM、SGLangを使うロードまたはサービング手順が掲載されています。"
     },
     {
       "name": "Inkling 2 Small (NVFP4)",
@@ -78149,6 +78505,30 @@
       "summary": "Gemma-4-31B-it を土台に4モデルをマージした31Bモデルを、量子化してローカルで動かせる(チャット・ロールプレイ・創作・長編ストーリー)"
     },
     {
+      "name": "NVIDIA Nemotron 3.5 Bolt E2B 2GB",
+      "genre": "other",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリ名は「2GB」だが、カードのファイル情報ではQ4_K_M GGUFが4.09 GB。投稿の「軽量な2GB版」は実ファイルサイズとしては確認できず、本文では訂正して扱う。カードの利用手順は出典に基づく記載であり、実用・再現性は未確認。",
+      "downloads": 48052,
+      "likes": 117,
+      "created": "2026-11-18",
+      "updated": "2026-12-04",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:22:25Z",
+      "path": "models/other/nvidia-nvidia-nemotron-3.5-bolt-e2b-2gb.md",
+      "summary": "NVIDIAの説明では、Gemma-4-E2B-itを追加事後学習したテキスト入出力モデルで、複数ターンのツール利用、指示追従、入力へのグラウンディングを強化し、ローカルの音声・デバイスアシスタントや組み込み用途を想定しています。これは提供者による説明で、独立した性能確認ではありません。"
+    },
+    {
       "name": "Nex-N3-266B-Base",
       "genre": "other",
       "url": "https://huggingface.co/nex-agi/Nex-N3-266B-Base",
@@ -78316,6 +78696,30 @@
       "fetched_at": "2026-12-02T15:52:51.072721+00:00",
       "path": "entries/other/lostintangent-pixels.md",
       "summary": "ブラウザー上でピクセルアートの編集やスクリーンショットへの注釈を行う。Display P3画像の色と書き出し時の色を保つ、拡大してもピクセルを鮮明に表示する、矩形や矢印を後から移動・サイズ変更・スタイル変更する機能がREADMEに記載されている。マウス、ペン、指で描画でき、ピンチ操作で拡大できる。"
+    },
+    {
+      "name": "Prelude 9B Base",
+      "genre": "other",
+      "url": "https://huggingface.co/openeurollm/prelude-base",
+      "model": "openeurollm/prelude-base",
+      "license": "apache-2.0",
+      "downloads": 8297,
+      "likes": 266,
+      "created": "2026-07-20",
+      "updated": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードは日本語を対応言語として列挙していないが、これだけでは日本語非対応とは判断できない。対応範囲は不明。公式カード記載の評価は提供者による報告で、独立評価ではない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:23:59.510261+00:00",
+      "path": "models/other/openeurollm-prelude-base.md",
+      "summary": "OpenEuroLLMの公式モデルカードによると、Preludeはテキスト専用の密な自己回帰型ベースモデルで、基本的なテキスト生成に使える。カードにはTransformers、vLLM、SGLangでの利用例がある。モデルは未調整の次トークン予測モデルであり、指示追従型の会話機能を備えるとの記載はない。"
     },
     {
       "type": "model",
@@ -78652,6 +79056,30 @@
       "signup_required": false,
       "path": "models/other/sargedev-arete-27b-uncensored-gguf.md",
       "summary": "SargeDev/Arete-27B-UncensoredのGGUF変換配布。Q2_K約10.1GiB、Q4_K_M約15.7GiB、Q8_0約27GiB等を案内。"
+    },
+    {
+      "name": "SingVL S1 27B",
+      "genre": "other",
+      "url": "https://huggingface.co/inclusionAI/SingVL_S1_27B",
+      "model": "inclusionAI/SingVL_S1_27B",
+      "license": "apache-2.0",
+      "created": "2026-12-01",
+      "updated": "2026-12-10",
+      "downloads": 1834,
+      "likes": 5,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:27:15Z",
+      "path": "models/other/inclusionai-singvl_s1_27b.md",
+      "summary": "配布者のモデルカードによると、Qwen3.5-27Bを基にしたマルチモーダル意思決定モデル。テキストまたはJSONと最大4枚の画像について名前付き質問に回答する。choiceは候補ごとの確率、noulはyes/no命題が真である確率を返し、scoreは低から高に並べた2〜10段階について各段階の確率と期待値を返す。"
     },
     {
       "name": "Weekly CEO Letter by Avid",
@@ -82949,6 +83377,30 @@
       "summary": "ObsidianのPARA構成にInbox、Projects、Areas、Resources、Archivesを配置し、Wikiにエンティティ・概念・分析・概要を整理する知識管理テンプレート。READMEによると、Claude CodeがWikiやResourcesをたどって関連知識を検索し、素材からWikiページを作"
     },
     {
+      "name": "DR-Tulu2-4B",
+      "genre": "rag",
+      "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+      "model": "allenai/DR-Tulu2-4B",
+      "license": "apache-2.0",
+      "downloads": 7869,
+      "likes": 96,
+      "created": "2026-11-30",
+      "updated": "2026-12-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードの対応言語は英語。日本語対応は確認できない。ベンチマーク値は著者による報告で、実機での独立検証はしていない。公式カードは研究・教育用途を示し、利用時はAi2 Responsible Use Guidelinesに従うとしている。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:26:42.380313+00:00",
+      "path": "models/rag/allenai-dr-tulu2-4b.md",
+      "summary": "4BパラメータのDeep Researchモデル。公式モデルカードによると、検索とweb terminalなどのツールを利用し、複数ターンにわたり情報を探し、文書を読み、最終回答またはレポートを生成する。モデル単体ではなく、検索環境またはWeb検索APIと適切なツールを組み合わせて使う設計。モデルカードは対応言語を英語"
+    },
+    {
       "type": "model",
       "model": "openbmb/MiniCPM-V-4.7-1B",
       "name": "MiniCPM-V 4.7（1B・オンデバイス VLM）",
@@ -85523,6 +85975,30 @@
       "summary": "**日本語音声認識（ASR）モデル**。NVIDIA Parakeet-TDT 系の構成（FastConformer エンコーダ＋ TDT デコーダ）で、予測ネットワークの LSTM を **Kimi Delta Attention（KDA）** に置き換えている。"
     },
     {
+      "name": "Haru-122B-A10B-Preview",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview",
+      "model": "higurashi-ai/Haru-122B-A10B-Preview",
+      "license": "apache-2.0",
+      "downloads": 1306,
+      "likes": 497,
+      "created": "2026-11-25",
+      "updated": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "研究用プレビュー。作者は事実情報源として信頼できず、アシスタントのような指示追従をしないこと、会話によって無応答になることがあると記載。キャラクターカードや参照音声で挙動が変わる。実機での速度・品質・再現性は独立確認していない。参照音声は利用権のあるものに限る。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/jun1228909/status/2131039863537553760"
+      ],
+      "fetched_at": "2026-12-15T07:24:33Z",
+      "path": "models/tts-audio/higurashi-ai-haru-122b-a10b-preview.md",
+      "summary": "作者の説明では、音声を聞きながら音声とテキストを同時に出力する全二重の音声対話モデル。約133ミリ秒ごとのフレームで入力音声を処理し、応答音声とテキストを生成する。公式READMEは英語、スペイン語、ポルトガル語、ドイツ語、フランス語、中国語、日本語、ロシア語、韓国語を挙げている。これは作者の説明であり、独立した品質評"
+    },
+    {
       "name": "Introducing Chariot-1-TTS-Multilingual",
       "genre": "tts-audio",
       "url": "https://chariot.in/news/introducing-chariot-1-tts-multilingual/",
@@ -85555,6 +86031,30 @@
       ],
       "fetched_at": "2026-12-13T02:20:55.640535+00:00",
       "path": "articles/2026-11-06-author-m5-tts-a-mini-scale-multilingual-and-multi-dialect-text-to-speech-language-model.md"
+    },
+    {
+      "name": "Mach Boom",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/SyzygyResearch/Mach-Boom",
+      "model": "SyzygyResearch/Mach-Boom",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 28,
+      "created": "2026-11-10",
+      "updated": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードのベンチマーク手順と環境は記載されていますが、独立した再現確認はしていません。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2121084889701441963"
+      ],
+      "fetched_at": "2026-12-15T07:30:05.827682+00:00",
+      "path": "models/tts-audio/syzygyresearch-mach-boom.md",
+      "summary": "英語テキストから音声を合成するTTSモデル。作者のモデルカードでは、Mach BoomをPhonon 31mを3.5 bits per weightで圧縮したモデルと説明し、18.2 MB、単一CPUコアで実時間の8〜10倍の合成速度を掲げています。モデルカード内の比較試験では、250件の英語テスト文に対する単語誤り率"
     },
     {
       "type": "article",
@@ -85805,6 +86305,30 @@
       "signup_required": false,
       "path": "models/tts-audio/adventists-ai-sophon-realtime-32b-tag.md",
       "summary": "Sophon-Realtimeの32B-Tag重み。共通32B brainと表情豊かな別音声モデルを組み合わせる版。"
+    },
+    {
+      "name": "drama3-expressive-medium-GGUF",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/pentacoxian-dev/drama3-expressive-medium-GGUF",
+      "model": "pentacoxian-dev/drama3-expressive-medium-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はこのモデルで動画ナレーションを生成したと述べているが、その動画での使用実績はモデルカードから確認できない。投稿内のWSPに関する説明・効果も、このモデルカードでは裏付けられていない。",
+      "downloads": 600,
+      "likes": 2,
+      "created": "2026-10-26",
+      "updated": "2026-10-26",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/Iamwonderingif/status/2130388427439026558"
+      ],
+      "fetched_at": "2026-12-15T07:30:34.047968+00:00",
+      "path": "models/tts-audio/pentacoxian-dev-drama3-expressive-medium-gguf.md",
+      "summary": "モデルカードでは、日本語・英語の音声合成、約10〜30秒の参照音声によるゼロショット音声クローニング、参照音声なしでの音声生成を案内している。行頭および文中に角括弧で演技指示を置く形式を説明し、日本語の文章でも指示文は英語で書くよう案内している。これらはモデルカード上の説明であり、動作を独立に検証した結果ではない。"
     },
     {
       "type": "link",
@@ -93273,6 +93797,30 @@
       "risk_notes": "123秒という値は投稿者測定。HyperFlow等の別モデルと解像度やサンプラをそろえず速度優位を一般化しない。 今回の動作・推論・生成・性能は未検証。",
       "path": "models/video-gen/pika-labs-pika-h3-flex-turbo-lora.md",
       "summary": "Pika のオープンウェイト動画モデル **Pika H3 Flex** に、数ステップ蒸留を合成した LoRA。**2ステップ下書き → 4ステップ本番 → 8ステップ高画質**を、それぞれ単体ファイルで提供する。"
+    },
+    {
+      "name": "ReFrameVideo H3 LoRA",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA",
+      "model": "VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA",
+      "license": "other",
+      "downloads": 3590,
+      "likes": 61,
+      "created": "2026-11-18",
+      "updated": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "LoRAはMiniMax H3 Community License Agreementの派生物で、カード記載ではEU・英国・韓国・米国が適用地域から除外されている。利用前に対象地域およびライセンス原文を確認すること。RTX 4090で約5秒の動画を4〜5分とする値は作者の記載で、独立測定値ではない。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/toyxyz3/status/2130063472771891308"
+      ],
+      "fetched_at": "2026-12-15T07:33:09Z",
+      "path": "models/video-gen/voideclipseai-minimax-h3-reframe-videoinpainting-lora.md",
+      "summary": "作者の説明では、MiniMax H3 Ref2VA用LoRAが、移動・拡大縮小・削除などを加えた粗編集動画を入力として、空いた領域を周囲に合う背景や映像内容で補い、編集後のクリップを再生成する。入力は、被写体を新しい位置に置き、空白をRGB 128の灰色で塗った粗編集動画と、塗り直す領域および境界のブレンド帯を示すピク"
     },
     {
       "type": "model",
