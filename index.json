@@ -1,5 +1,5 @@
 {
-  "count": 3181,
+  "count": 3184,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -60484,6 +60484,38 @@
       "summary": "Web上で対話型・カスタマイズ可能なベクターマップを表示するJavaScriptライブラリ。Mapbox Style Specificationに準拠したスタイルとMapbox Vector Tile Specificationに準拠したベクタータイルを扱い、WebGLで描画する。"
     },
     {
+      "name": "ApkStart",
+      "genre": "other",
+      "url": "https://github.com/RoutineMiku/apkstart",
+      "repo": "RoutineMiku/apkstart",
+      "license": "MIT",
+      "stars": 12386,
+      "language": "JavaScript",
+      "created": "2026-10-29",
+      "updated": "2026-12-01",
+      "forks": 1140,
+      "open_issues": 174,
+      "commits_30d": 97,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 16681,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "公式READMEが早期版であり、現時点ではあまり使いやすくないと作者自身が述べている。 投稿の「APKをダブルクリックしてインストール」は、READMEでは事前に.apkのファイル関連付けが必要とされている。初回に実行環境を導入する軽量版はランタイム等のダウンロードが必要。作者自身が早期版で「暂时也不是很好用」と記載しており、実用性・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2121585092766376169"
+      ],
+      "fetched_at": "2026-12-15T04:39:27.055119+00:00",
+      "path": "entries/other/routinemiku-apkstart.md",
+      "summary": "公式READMEによると、Windows上でAndroidアプリを実行し、アプリごとのデスクトップ・スタートメニュー用ショートカットや独立ウィンドウを作成する。APKからアイコンを抽出し、共有フォルダーを介してWindowsとAndroid間でファイルを同期する機能も説明されている。これらはREADMEに記載された機能"
+    },
+    {
       "name": "Sonic Pi",
       "genre": "other",
       "url": "https://github.com/sonic-pi-net/sonic-pi",
@@ -68609,6 +68641,37 @@
       "fetched_at": "2026-11-17T23:19:26.106033+00:00",
       "path": "entries/other/requests-cache-requests-cache.md",
       "summary": "requestsのSessionに近い使い方でHTTP応答をキャッシュし、SQLite、Redis、MongoDB、DynamoDBなどの保存先に対応するとREADMEは説明しています。Cache-Controlヘッダーや独自の有効期限を設定できます。キャッシュ済み応答の速度はREADMEで「sub-milliseco"
+    },
+    {
+      "name": "WrapPin",
+      "genre": "other",
+      "url": "https://github.com/suversal/WrapPin",
+      "repo": "suversal/WrapPin",
+      "license": "unknown",
+      "stars": 1496,
+      "language": "Swift",
+      "created": "2026-09-14",
+      "updated": "2026-11-30",
+      "forks": 184,
+      "open_issues": 8,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 26973,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、すべての第三者アプリがシミュレーション位置を受け入れるとは限らないと説明しています。長時間のロック画面での維持は追加テストが必要で、安定性は保証されていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2121582713719185816"
+      ],
+      "fetched_at": "2026-12-15T04:36:13.753522+00:00",
+      "path": "entries/other/suversal-wrappin.md",
+      "summary": "公式READMEによると、Appleマップで場所を検索するか、座標を入力するか、地図上で選択して、iPhoneがシステムに報告する位置を設定・移動できます。固定位置、歩行・運転ルートのプレビュー、歩行中の一時停止・再開・目的地変更、地点の保存、セッション終了時の位置復元に対応すると説明されています。すべての第三者アプリ"
     },
     {
       "name": "Bonfire",
@@ -78197,6 +78260,37 @@
       "fetched_at": "2026-11-10T14:10:51.867000+00:00",
       "path": "entries/prompt-design/oso95-scroll-world.md",
       "summary": "業界やブランド向けに、スクロール位置でカメラ飛行を制御し、場面を途切れなくつなぐランディングページを生成する。シーン画像、場面内への移動動画、場面間の接続動画と、設定駆動のスクロールエンジンを用意する。"
+    },
+    {
+      "name": "狗头军师（Goutoujunshi）",
+      "genre": "prompt-design",
+      "url": "https://github.com/shengjidaguai-china/goutoujunshi",
+      "repo": "shengjidaguai-china/goutoujunshi",
+      "license": "MIT",
+      "stars": 10811,
+      "language": "Python",
+      "created": "2026-07-20",
+      "updated": "2026-09-20",
+      "forks": 1084,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 13393,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上の機能・効果は作者の説明。実用性と再現性は未確認。ChatLabを使ったチャット分析には別途ChatLabと利用者自身が取得したチャット書き出しファイルが必要。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121583424750449112"
+      ],
+      "fetched_at": "2026-12-15T04:37:50.358437+00:00",
+      "path": "entries/prompt-design/shengjidaguai-china-goutoujunshi.md",
+      "summary": "作者は、恋愛相談において感情を整理し、関係やチャット記録を分析して次の行動を提案するCodex Skillと説明している。会話文の提案、誘い方、対話演習、チャットスクリーンショットや書き出しテキストの分析にも対応するとREADMEに記載。機能と効果は作者の説明で、独立検証はない。"
     },
     {
       "name": "Jane Street Agent Skills — Socratic Tutor",
