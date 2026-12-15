@@ -1,5 +1,5 @@
 {
-  "count": 3414,
+  "count": 3415,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -43963,6 +43963,28 @@
       "license_name": "qwen-research",
       "path": "models/image-gen/lyricccco-qwen-image-2.1-tailsteer.md",
       "summary": "Qwen-Image-2.1にTailSteerを適用した反復画像編集重み。"
+    },
+    {
+      "name": "MOSS AnyPaint",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/yijunwang2/moss-anypaint",
+      "model": "yijunwang2/moss-anypaint",
+      "license": "apache-2.0",
+      "downloads": 3482,
+      "likes": 23,
+      "created": "2026-11-13",
+      "updated": "2026-11-14",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2121651120666021977"
+      ],
+      "fetched_at": "2026-12-15T23:31:32Z",
+      "path": "models/image-gen/yijunwang2-moss-anypaint.md",
+      "summary": "モデルカードでは、MOSS-Image-Base向けの任意形状マスクによる画像内編集、キャンバス拡張、離れた複数領域や細い・曲がった領域の編集を説明している。白いマスク領域を生成・編集し、黒い領域を保持する仕様。カード記載の制限として、生成領域が大きい場合に無関係な内容が加わることがある、細いマスクの形状や小物の位置・"
     },
     {
       "type": "model",
