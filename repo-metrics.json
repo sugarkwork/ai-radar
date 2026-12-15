@@ -15571,16 +15571,16 @@
     "maxzyma/berth": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 26,
+      "commits_30d": 31,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T06:08:06Z",
+      "fetched_at": "2026-12-15T07:08:18Z",
       "forks": 0,
-      "last_release": "v0.5.4",
-      "last_release_at": "2026-12-09",
+      "last_release": "v0.6.0",
+      "last_release_at": "2026-12-14",
       "open_issues": 0,
-      "size_kb": 3975,
+      "size_kb": 4326,
       "stars": 1,
-      "updated": "2026-12-09"
+      "updated": "2026-12-14"
     },
     "mbillow/localthings": {
       "archived": false,
