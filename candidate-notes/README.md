@@ -8,6 +8,12 @@
 
 ## 2026-12-15（日本時間）
 
+- [X: zzuurn の投稿](https://x.com/zzuurn/status/2132645987269378421)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: zodchiii の投稿](https://x.com/zodchiii/status/2132162330683453734)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: zer0point_eth の投稿](https://x.com/zer0point_eth/status/2132125211768053930)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2121562681069211693)
@@ -16,6 +22,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/StarpowerTechnology/WVY-Blender-5m>。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2121583425203163350)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121585194394329538)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/ClaudeDevs/status/2121392666244186327>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121580974672945441)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121580971980210397)
@@ -92,6 +101,8 @@
 - [X: onofumi_AI の投稿](https://x.com/onofumi_AI/status/2131894163415421082)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: nodenodenode1 の投稿](https://x.com/nodenodenode1/status/2121574875747717416)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mosesbabychrist の投稿](https://x.com/mosesbabychrist/status/2132149382094975151)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121547497441255759)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
