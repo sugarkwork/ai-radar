@@ -234,6 +234,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Xuanmusen の投稿](https://x.com/Xuanmusen/status/2132462272937386161)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
+- [X: UnslothAI の投稿](https://x.com/UnslothAI/status/2117266365929365525)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF>。
 - [X: Touno_Yuzuru の投稿](https://x.com/Touno_Yuzuru/status/2132372224309174285)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2132015163674952060)
