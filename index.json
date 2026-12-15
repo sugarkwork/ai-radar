@@ -1,5 +1,5 @@
 {
-  "count": 3384,
+  "count": 3388,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -38480,6 +38480,30 @@
       "summary": "Thinking MachinesのInkling 2 Miniを低ビット量子化した複数のチェックポイントを提供する。モデル作者は、自然文・コードの評価で19個の他社量子化チェックポイントとBF16を比較したほか、別途GPQA Diamondの結果も掲載している。ページ記載の評価結果であり、独立評価ではない。"
     },
     {
+      "name": "Perplexity Decider v1.3 (pplx-decider-v1.3)",
+      "genre": "eval",
+      "url": "https://huggingface.co/perplexity-ai/pplx-decider-v1.3",
+      "model": "perplexity-ai/pplx-decider-v1.3",
+      "license": "apache-2.0",
+      "downloads": 5587,
+      "likes": 92,
+      "created": "2026-11-09",
+      "updated": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Perplexityによる性能評価・改善の説明は同社の報告であり、利用者のタスクでの性能を保証しません。利用者向け自然言語の対応範囲と日本語対応は、確認した一次資料では明記されていません。",
+      "type": "model",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121589914328334822"
+      ],
+      "fetched_at": "2026-12-15T10:40:12Z",
+      "path": "models/eval/perplexity-ai-pplx-decider-v1.3.md",
+      "summary": "公式モデルカードは、choice（選択肢分類）、noul（二択判定）、score（段階評価）、locate（stateからのテキストスパン抽出）を説明しています。locateは該当テキスト、文字位置、confidence scoreを返す機能として記載されています。モデルカードが説明する機能であり、個別タスクでの性能を"
+    },
+    {
       "type": "model",
       "name": "kakaocorp/kanana-2-v-decide-3b-2611",
       "genre": "eval",
@@ -65197,6 +65221,37 @@
       "summary": "AI Infra の量化分析とシステム設計を扱う書籍。README によれば、全12章でモデル構造、推論・訓練負荷、アクセラレータ、演算子・ランタイム、ネットワーク、推論最適化、分散推論、訓練システム、端・エッジ・クラウド連携を取り上げる。配套計算ツールでモデルと入力条件を指定し、資源需要を見積もれる。"
     },
     {
+      "name": "Recast Navigation",
+      "genre": "other",
+      "url": "https://github.com/recastnavigation/recastnavigation",
+      "repo": "recastnavigation/recastnavigation",
+      "license": "Zlib",
+      "stars": 8741,
+      "language": "C++",
+      "created": "2013-09-15",
+      "updated": "2026-02-27",
+      "forks": 1927,
+      "open_issues": 139,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 28903,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「壁で詰まる問題を完全に解消」や大作級の品質・効果はREADMEで確認できず、保証されません。Zlibライセンスは確認しましたが、商用利用の具体的な条件は添付READMEの記載だけでは確認していません。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/JakerJoe1/status/2132336033291530468"
+      ],
+      "fetched_at": "2026-12-15T10:37:30.763567+00:00",
+      "path": "entries/other/recastnavigation-recastnavigation.md",
+      "summary": "公式READMEによると、Recastはレベル形状からナビメッシュを生成し、Detourはナビメッシュの実行時読み込み、経路探索、クエリを担います。DetourCrowdにはエージェント移動、衝突回避、群衆シミュレーションがあります。大規模レベル向けのナビメッシュストリーミングはDetourTileCacheが担当しま"
+    },
+    {
       "name": "Two.js",
       "genre": "other",
       "url": "https://github.com/jonobr1/two.js",
@@ -67893,6 +67948,37 @@
       "fetched_at": "2026-11-30T05:41:42.334625+00:00",
       "path": "entries/other/bowang-lab-medsam.md",
       "summary": "医用画像内の対象をバウンディングボックスで指定し、セグメンテーションを実行する。コマンドライン、Jupyter Notebook、GUIの利用方法を案内している。"
+    },
+    {
+      "name": "Voxel Tools for Godot",
+      "genre": "other",
+      "url": "https://github.com/Zylann/godot_voxel",
+      "repo": "Zylann/godot_voxel",
+      "license": "MIT",
+      "stars": 4401,
+      "language": "C++",
+      "created": "2016-05-01",
+      "updated": "2026-12-11",
+      "forks": 424,
+      "open_issues": 260,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 31,
+      "size_kb": 81585,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は「地下洞窟の読み込み」などを紹介しているが、添付READMEではその個別の挙動や実用性を確認できない。READMEはGDExtensionを作業中の関心領域として挙げているため、利用形態や実行条件はREADME記載の範囲で確認すること。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/JakerJoe1/status/2132336033291530468"
+      ],
+      "fetched_at": "2026-12-15T10:37:06.068327+00:00",
+      "path": "entries/other/zylann-godot_voxel.md",
+      "summary": "公式READMEによると、Godot Engine 4向けのC++モジュール／拡張で、ゲーム内で編集可能な3Dボクセル地形を作成できます。オーバーハングやトンネル、ユーザーによる地形の生成・破壊に対応し、チャンク化したメッシュで描画します。チャンクを読み込み・解放する無限地形、ブロック状地形、Transvoxelを使う"
     },
     {
       "name": "EmulatorJS",
@@ -82789,6 +82875,37 @@
       "fetched_at": "2026-11-29T00:31:47.589213+00:00",
       "path": "entries/prompt-design/google-gemini-demolab.md",
       "summary": "Geminiチームが作成・テストしたエージェントスキルを提供する。複数のサブエージェントで調査し、一次資料を検証して引用付きレポートをまとめる deep-research と、依頼に合わせてWebサイトやWebアプリを設計・構築する gemini-frontend-design が含まれる。"
+    },
+    {
+      "name": "STE80 Humanizer",
+      "genre": "prompt-design",
+      "url": "https://github.com/Dodaios/ste80-humanizer",
+      "repo": "Dodaios/ste80-humanizer",
+      "license": "MIT",
+      "stars": 1400,
+      "language": "Python",
+      "created": "2026-11-09",
+      "updated": "2026-11-24",
+      "forks": 98,
+      "open_issues": 2,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 722,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "読みやすさや事実保持の効果はREADMEの説明に基づくもので、独立した実用・再現性の確認はない。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121592736872849587"
+      ],
+      "fetched_at": "2026-12-15T10:43:34.393510+00:00",
+      "path": "entries/prompt-design/dodaios-ste80-humanizer.md",
+      "summary": "公式READMEによると、Wikipediaの「Signs of AI writing」にある26の特徴を取り除く処理と、文をASD-STE100の「80%」相当に組み直す処理を組み合わせ、文章を読みやすく整える。既定のHumanize、Light、Strict STEのモードがある。READMEは、AI検出器を回避す"
     },
     {
       "name": "video-spec-builder",
