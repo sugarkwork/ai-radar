@@ -12,6 +12,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2121562681069211693)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121579201669308659)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121577679606739450)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121577667711697124)
@@ -57,6 +59,8 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121539893398757681)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: studiomasakaki の投稿](https://x.com/studiomasakaki/status/2132352344553619562)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: softpoo の投稿](https://x.com/softpoo/status/2132014677224030323)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2132309854522098079)
@@ -108,6 +112,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/geesehowardt7/status/2120176657667608885>。
 - [X: gamespark の投稿](https://x.com/gamespark/status/2121543692062515292)
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
+- [X: freeman1266 の投稿](https://x.com/freeman1266/status/2132628271171002475)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: double_burger_2 の投稿](https://x.com/double_burger_2/status/2121579381319729234)
+  - 元画像を確認できず、画像内の内容は未検証です。
 - [X: dextune の投稿](https://x.com/dextune/status/2121566318457430447)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121567318958371148)
@@ -158,6 +166,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121547438486094081)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121579604750238043)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121579446096289973)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121557840422633712)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2131965128505720946)
@@ -169,6 +181,9 @@
 - [X: N1n3VASthR33H の投稿](https://x.com/N1n3VASthR33H/status/2132067793671721435)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: Maxdkhye の投稿](https://x.com/Maxdkhye/status/2132362821312934397)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121572106744025542)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: LOREbeginning の投稿](https://x.com/LOREbeginning/status/2132262343585526116)
