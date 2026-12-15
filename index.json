@@ -1,5 +1,5 @@
 {
-  "count": 3409,
+  "count": 3414,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5115,6 +5115,37 @@
       "fetched_at": "2026-11-30T10:34:25.251018+00:00",
       "path": "entries/3d-motion/sam-tak-blendergamerig.md",
       "summary": "Blender向けのゲーム／リアルタイムコンテンツ用リギングフレームワークです。READMEによると、元のボーン名を変えず、元のボーン階層に変形ボーンを追加したりボーンを挿入したりせずにリグを生成します。IK/FKブレンディング、複数の顔を扱うリグ、制約付きメタボーンの結果と独自の結果とのブレンドに対応すると説明されて"
+    },
+    {
+      "name": "FBT Pods",
+      "genre": "3d-motion",
+      "url": "https://github.com/IROHAuwu/FBTPods",
+      "repo": "IROHAuwu/FBTPods",
+      "license": "Apache-2.0",
+      "stars": 112,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-16",
+      "forks": 14,
+      "open_issues": 2,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 12656,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は試作品と説明し、この用途のためにAirPodsを購入することを勧めていません。READMEでは機種ごとの対応状況に差があり、AirPods Pro 2／Pro 3は全身トラッキング未試行、AirPods 4は実験的で未テストとされています。README記載の機能・手順は独立した実機検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/bruh_who_/status/2121646930032009343"
+      ],
+      "fetched_at": "2026-12-15T22:44:23.600209+00:00",
+      "path": "entries/3d-motion/irohauwu-fbtpods.md",
+      "summary": "READMEによると、AirPodsをBluetoothアダプター経由で接続し、各イヤホンのモーションセンサーからSteamVR向けの仮想トラッカーを作ります。内蔵ソルバーではヘッドセットとイヤホンから腰・膝・足を推定し、VMTを通じてSteamVRへ送ります。AirPodsは1組で1トラッカーです。2組では両すねに装"
     },
     {
       "name": "MOV2RIG",
@@ -17475,6 +17506,22 @@
       "path": "articles/2026-11-15-author-chatgpt.md"
     },
     {
+      "name": "Classical Energies Learn to Reason 1,000× Faster than Looped Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.17309v1",
+      "published": "2026-11-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121647269472792958"
+      ],
+      "fetched_at": "2026-12-15T22:45:49.624735+00:00",
+      "path": "articles/2026-11-12-author-classical-energies-learn-to-reason-1-000-faster-than-looped-models.md"
+    },
+    {
       "name": "Claude Code に Blender シーンを Python で書かせ、ヘッドレスで回す6段階",
       "genre": "article",
       "url": "https://x.com/Y0urDumble/status/2113374545302200732",
@@ -21650,6 +21697,24 @@
       ],
       "fetched_at": "2026-12-05T07:40:54.985328+00:00",
       "path": "articles/2026-11-12-author-raster-to-pixel.md"
+    },
+    {
+      "name": "Reasoning at Hyperspeed: Classical Energies Learn to Reason 1,000x Faster than Looped Models",
+      "genre": "article",
+      "url": "https://prefrontal.ai/news/cram/",
+      "published": "2026-11-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値やベンチマーク結果は記事および著者の論文での報告であり、独立に再現・検証した結果ではない。記事はCRAMを一般的な推論モデルとはしておらず、評価対象は制約パズル。",
+      "type": "article",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121647269472792958"
+      ],
+      "fetched_at": "2026-12-15T22:45:57.422641+00:00",
+      "path": "articles/2026-11-01-author-reasoning-at-hyperspeed-classical-energies-learn-to-reason-1-000x-faster-than-lo.md"
     },
     {
       "name": "Rebuilding the global town square from scratch",
@@ -45983,6 +46048,27 @@
       "risk_notes": "",
       "path": "links/link-asset/wonderlist-design.md",
       "summary": "Figma 形式の Web サイトデザイン集を買い切りで販売する。デザイナー／開発者が一から設計せずにサイトを立ち上げるための素材。"
+    },
+    {
+      "name": "live.zhi35.com IPTV 播放源・EPG・FM 配布ページ",
+      "genre": "link-asset",
+      "url": "https://live.zhi35.com/",
+      "pricing": "unknown",
+      "pricing_detail": "ページ上に料金の記載は確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ページは配信内容が無関係な第三者由来であるとし、利用者自身で判断するよう記載している。配信権の有無や各URLの現時点での再生可否は確認していない。",
+      "type": "link",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121646842647884132"
+      ],
+      "fetched_at": "2026-12-15T22:44:04Z",
+      "path": "links/link-asset/live.zhi35.com-live.zhi35.com-iptv-epg-fm.md",
+      "summary": "IPTVライブ配信リスト、番組表（EPG）、FMラジオ配信リストのURLを案内するページ。"
     },
     {
       "type": "link",
@@ -75720,6 +75806,37 @@
       "fetched_at": "2026-12-08T06:42:35.589839+00:00",
       "path": "entries/other/opengeoscience-geojs.md",
       "summary": "公式READMEによると、GeoJSはGIS・科学可視化・情報可視化をつなぐJavaScriptライブラリ。GeoJSONファイルおよびWMSサーバーのデータを読み込んで描画し、点・線・ポリゴンのほか、ピクセルマップ、等値線、ヒートマップ、コロプレスを扱う。注釈、凡例、アニメーション遷移、ウィジェットも備える。READ"
+    },
+    {
+      "name": "CVEDeck",
+      "genre": "other",
+      "url": "https://github.com/HACKER2025998/cvedeck",
+      "repo": "HACKER2025998/cvedeck",
+      "license": "MIT",
+      "stars": 449,
+      "language": "Rust",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "forks": 106,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 2858,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: README冒頭のプラットフォーム表示はLinuxのみだが、Install節ではWindows 10/11向け手順・インストーラーも記載されており、対応OSの説明が不一致。 READMEではWindows 10/11にも対応すると記載されていますが、ヘッダーのプラットフォーム表示はLinuxのみです。対象OSの実際の対応状況はREADME内で一貫して確認できません。初回起動時のデータ取得量・所要時間はREADME記載値で、独立確認されていません。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/Dinosn/status/2132373948775932058"
+      ],
+      "fetched_at": "2026-12-15T22:37:22.683371+00:00",
+      "path": "entries/other/hacker2025998-cvedeck.md",
+      "summary": "READMEによると、NVD、OSV/GitHub Advisory Database、CISA KEV、EPSS、Exploit-DB、Metasploit、nuclei、GitHub上のPoCなどの情報をローカルSQLiteデータベースに取り込み、脆弱性、影響する製品・バージョン、悪用情報、修正情報、関連ツールや練"
     },
     {
       "name": "QuantumOrb",
