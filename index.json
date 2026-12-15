@@ -1,5 +1,5 @@
 {
-  "count": 3398,
+  "count": 3402,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -21818,6 +21818,24 @@
       "path": "articles/2026-11-17-author-sagittarius-season-2026-sun-enters-sagittarius-nov.-22.md"
     },
     {
+      "name": "Sakana Code と Fugu Max v2：進化するエージェントのループを閉じる",
+      "genre": "article",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性・再現性は未確認（unverified）。ベンチマーク値、費用、比較結果はSakana AIの報告であり、記事記載の条件では他モデルの比較値は各提供元の評価に基づく。独立した再測定ではない。",
+      "type": "article",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2132653434994331760"
+      ],
+      "fetched_at": "2026-12-15T15:49:28.068956+00:00",
+      "path": "articles/2026-12-15-author-sakana-code-fugu-max-v2.md"
+    },
+    {
       "name": "SalesforceとOpenAI、ChatGPTforceを発表",
       "genre": "article",
       "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-and-OpenAI-Introduce-ChatGPTforce-Bringing-the-Power-of-the-1-AI-CRM-into-ChatGPT/default.aspx",
@@ -22709,6 +22727,42 @@
       ],
       "fetched_at": "2026-11-14T22:11:05.313244+00:00",
       "path": "articles/2023-11-12-author-ultralytics-yolo26-sahi.md"
+    },
+    {
+      "name": "Unbundling Multimodal Vision Encoding",
+      "genre": "article",
+      "url": "https://unbundling.github.io/",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果は著者らが報告した実験に基づくもので、独立した再現確認はしていない。公式ページの「約3倍の計算量」は1.7B〜6.4BのバックボーンでVQA平均を一致させる比較についての記述であり、一般的なモデル設計にそのまま適用できるとは限らない。",
+      "type": "article",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121598827182383125"
+      ],
+      "fetched_at": "2026-12-15T15:53:07.454533+00:00",
+      "path": "articles/2026-11-12-author-unbundling-multimodal-vision-encoding-a1575a97a18626bf.md"
+    },
+    {
+      "name": "Unbundling Multimodal Vision Encoding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.17334",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "以下の効果は論文著者らが報告する統制実験の結果であり、独立した再現確認ではない。実利用時の効果は対象モデルや学習条件に依存する。投稿文の「0.6Bから6.4B」は論文要旨で確認できず、プロジェクトページは1.7Bから6.4Bとしているため、本文では規模の範囲を断定しない。",
+      "type": "article",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121598827182383125"
+      ],
+      "fetched_at": "2026-12-15T15:53:07.458552+00:00",
+      "path": "articles/2026-11-12-author-unbundling-multimodal-vision-encoding.md"
     },
     {
       "name": "Unity OpenXR Plugin: Application SpaceWarpを有効化して使うワークフロー",
@@ -74538,6 +74592,37 @@
       "fetched_at": "2026-11-16T22:01:05Z",
       "path": "entries/other/hahnec-color-matcher.md",
       "summary": "参照画像の色分布を入力画像に転写する。CLI では単一画像のほか、入力ディレクトリを指定した一括処理もできる。"
+    },
+    {
+      "name": "Voxelize",
+      "genre": "other",
+      "url": "https://github.com/voxelize/voxelize",
+      "repo": "voxelize/voxelize",
+      "license": "MIT",
+      "stars": 705,
+      "language": "TypeScript",
+      "created": "2022-02-03",
+      "updated": "2026-12-15",
+      "forks": 114,
+      "open_issues": 6,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 161982,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/dextune/status/2121604072897724832"
+      ],
+      "fetched_at": "2026-12-15T15:59:07.342447+00:00",
+      "path": "entries/other/voxelize-voxelize.md",
+      "summary": "現代的なブラウザーで動くマルチプレイヤー・ボクセルエンジン。公式READMEによると、サーバー側でチャンク生成・物理・エンティティ・イベントを扱い、クライアント側でThree.jsにより描画する。任意形状・サイズ・材質のブロックや独自エンティティ、複数ワールドを扱える。ヘッドレスエージェントと、ワールドに参加せず空撮す"
     },
     {
       "name": "PyBreaker",
