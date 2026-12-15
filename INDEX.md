@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3392 件 — リポジトリ 2374, リンク集 158, 記事 598, モデル 246, プロンプト 16 / ⚑ 要確認 2944 件
+収録 3396 件 — リポジトリ 2376, リンク集 158, 記事 598, モデル 248, プロンプト 16 / ⚑ 要確認 2947 件
 
-## リポジトリ（2374）
+## リポジトリ（2376）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -729,7 +729,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-15 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-15 | MIT |
 
-### コーディングエージェント（366）
+### コーディングエージェント（367）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1045,6 +1045,7 @@
 | [givemotion](entries/coding-agent/givemotion-givemotion.md) ⚑ | 104 | 12 | 毎日 | 76 | 2026-11-27 | 2026-11-28 | 2026-12-15 | MIT |
 | [Anything Frontend Art Direction](entries/coding-agent/rna4219-anything-frontend-art-direction.md) ⚑ | 103 | 3 | 週次 | 6 | 2026-11-23 | 2026-11-23 | 2026-12-15 | MIT |
 | [Claude Code Agent Skills by shokai](entries/coding-agent/shokai-agent-skills.md) ⚑ | 94 | 5 | 毎日 | 39 | 2026-11-23 | 2026-11-23 | 2026-12-15 | MIT |
+| [QuadLoom](entries/coding-agent/aidenzhao-quadloom.md) ⚑ | 92 | 6 | 週次 | 5 | 2026-12-08 | 2026-12-15 | 2026-12-15 | MIT |
 | [wobnimo](entries/coding-agent/pouryaak-wobnimo.md) ⚑ | 86 | 10 | 月次 | 3 | 2026-11-07 | 2026-11-25 | 2026-12-15 | MIT |
 | [Terminal-RSI](entries/coding-agent/jyyang26-terminal-rsi.md) ⚑ | 82 | 18 | 月次 | 1 | 2026-10-25 | 2026-11-23 | 2026-12-15 | Apache-2.0 |
 | [Talking Explainer](entries/coding-agent/brewed-ops-talking-explainer.md) ⚑ | 78 | 20 | 月次 | 2 | 2026-11-02 | 2026-11-22 | 2026-12-15 | unknown |
@@ -1100,7 +1101,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-15 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-15 | unknown |
 
-### エージェント基盤・スキル集（249）
+### エージェント基盤・スキル集（250）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1296,6 +1297,7 @@
 | [blender-ai-copilot-lab](entries/agent-framework/precygtrucqui1981-blender-ai-copilot-lab.md) ⚑ | 506 | 13 | 週次 | 5 | 2026-11-15 | 2026-11-23 | 2026-12-15 | MIT |
 | [Nexus](entries/agent-framework/ysunyang4-nexus.md) ⚑ | 496 | 89 | 毎日 | 36 | 2026-11-22 | 2026-11-23 | 2026-12-15 | AGPL-3.0 |
 | [Dodaios](entries/agent-framework/dodaios-dodaios.md) ⚑ | 462 | 168 | 毎日 | 100+ | 2026-11-27 | 2026-11-27 | 2026-12-15 | Apache-2.0 |
+| [jev-job-search](entries/agent-framework/qbeka-jev-job-search.md) | 418 | 79 | 毎日 | 24 | 2026-12-07 | 2026-12-15 | 2026-12-15 | MIT |
 | [LLM Consortium](entries/agent-framework/irthomasthomas-llm-consortium.md) ⚑ | 410 | 42 | 停滞 | 0 | 2026-09-05 | 2026-11-27 | 2026-12-15 | Apache-2.0 |
 | [DYZ MedPaper](entries/agent-framework/duyunzhoudyz-dyz-med-paper-skills.md) ⚑ | 376 | 4 | 週次 | 11 | 2026-11-22 | 2026-11-23 | 2026-12-15 | unknown |
 | [creator-generalist](entries/agent-framework/codepawl-creator-generalist.md) ⚑ | 362 | 35 | 毎日 | 65 | 2026-11-23 | 2026-11-23 | 2026-12-15 | MIT |
@@ -2902,9 +2904,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（246）
+## モデル（248）
 
-### モデル推論・配信（81）
+### モデル推論・配信（82）
 
 - **[Abiray Qwen4-35B-A3B Uncensored Abliterated i1 GGUF](models/model-serving/abiray-qwen4-35b-a3b-uncensored-abliterated-i1-gguf.md)** ⚑
   - Qwen4-35B-A3B由来の視覚入力対応GGUF量子化モデル。モデルカードには画像入力用BF16 mmprojファイルとMTP投機デコード用設定の記載がある。作者の説明では、この版はOpenUncensoredモデルを基にimatrix校正して量子化したもの。
@@ -2936,6 +2938,8 @@
   - 配布者の説明では、Qwen4-35B-A3Bを基にした実験的なGGUF量子化モデルで、テキストと画像入力に対応します。llama.cppを使ったローカル推論の手順が掲載されています。
 - **[Dark-Frost-35B-NVFP4](models/model-serving/blackfrost-ai-dark-frost-35b-nvfp4.md)** ⚑
   - Qwen4-35B-A3BをベースにしたNVFP4量子化モデルとして公開されており、画像・テキスト入力を扱うモデルとしてHugging Face上で分類されています。作者は実験的なLayer-1 PLE調整版と説明しています。
+- **[DeepSeek V4.1 Flash 1214 Uncensored GSQ-RCO GGUF](models/model-serving/atomicchat-deepseek-v4.1-flash-1214-uncensored-gsq-rco-gguf.md)** ⚑
+  - DeepSeek V4.1 Flash 1214を基にした、編集済みGGUFモデルをローカル推論に使うための配布物。配布ページでは6種類のビルドを案内し、1ビルドにつき対応する7シャードを揃えて先頭シャードを開くよう説明している。
 - **[DeepSeek-V4-Flash-0731-MaxQ-v4-64GB-CPU-GGUF](models/model-serving/synchopate-deepseek-v4-flash-0731-maxq-v4-64gb-cpu-gguf.md)** ⚑
   - DeepSeek-V4-Flash-0731を基にしたGGUF形式の量子化モデル。モデルカードにはllama-modchip v3.1.1を使う導入手順、ローカルサーバー起動例、対話実行例がある。作者はApple Metal、NVIDIA CUDA、Vulkan、ARM64 NEON、x86-64 AVX2/AVX-5
 - **[DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF](models/model-serving/mradermacher-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic-gguf.md)** ⚑
@@ -3069,7 +3073,7 @@
 - **[unsloth/Qwen3.8-Flash-Next-GGUF](models/model-serving/unsloth-qwen3.8-flash-next-gguf.md)** ⚑  free / unsloth
   - Qwen3.8-Flash-NextのUnsloth配布GGUF量子化群。紹介対象のUD-IQ2_XSは3分割で約70.6GiB。
 
-### その他（56）
+### その他（57）
 
 - **[169Pi/Alpie_seed](models/other/169pi-alpie_seed.md)** ⚑  free / 169Pi
   - Qwen3.5-9Bを基にしたAlpie_seed。OllamaとGGUF配布があり、紹介はSWE-Bench Verifiedのコーディング評価。
@@ -3163,6 +3167,8 @@
   - Qwen3.8-27B-QSAをHereticで処理したモデルのGGUF量子化版。モデルカードの説明ではHereticは拒否挙動を対象としており、同じ入力でも親モデルと異なる応答を返すことがある。v2はTrial #100のBF16チェックポイントから独立に量子化した版で、Q6_K、Q4_K_M、IQ4_XS、NVFP
 - **[Qwen4-35B-A3B GSQ-RCO GGUF](models/other/ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.md)** ⚑
   - Qwen4-35B-A3Bの非一様量子化GGUFを4種類（IQ2_S、Q2_K_XL、IQ3_XXS、IQ3_S）提供する。配布元の説明では、IQ3_XXSは平均3.25 bit/weight、IQ3_Sは3.50 bit/weight。モデルカードには画像入力用のvision projectorも案内されている。
+- **[Qwen4-35B-A3B Uncensored DeepSeek-distilled Enpitsu JA v2](models/other/soyaakinohara-qwen4-35ba3b-uncensored-deepseek-distilled-enpitsu-ja-v2.md)** ⚑
+  - モデルカードは、日本語の中国語文字混入や翻訳調、助詞の誤りを減らす目的で調整したモデルと説明しています。Thinking ON/OFFの両モードやツール呼び出しに対応すると作者は述べています。50件の日本語プロンプトを用いた内部評価では、推奨設定と組み合わせた条件の中国語混入が2/50、総合評価が7.42/10と報告さ
 - **[Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF](models/other/soyaakinohara-qwen4-35b-a3b-uncensored-ja-fixed-mxfp4-gguf.md)** ⚑
   - 配布者は、本モデルを日本語回答とツール呼び出し向けに調整したQwen4-35B-A3BベースのGGUFと説明しています。画像入力用のmmprojファイルも別途配布され、llama.cppでの画像入力例が記載されています。配布者による小規模なツール形式テストは6/6通過との報告ですが、一般的なベンチマークではありません。
 - **[Raon-1 nano](models/other/krafton-raon-1-nano.md)** ⚑
@@ -5227,6 +5233,7 @@
 - [givemotion](entries/coding-agent/givemotion-givemotion.md) — unverified / README記載の再現性、部分再レンダリングの速度・同一性、チェック機能の有効性、各エージェントでの互換性は独立検証していない。対応する自然言語はREADMEから確認できない。
 - [Anything Frontend Art Direction](entries/coding-agent/rna4219-anything-frontend-art-direction.md) — unverified / 一次資料で未確認: 依存関係。
 - [Claude Code Agent Skills by shokai](entries/coding-agent/shokai-agent-skills.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [QuadLoom](entries/coding-agent/aidenzhao-quadloom.md) — unverified / 投稿文の「Blenderがあればよい」という説明だけでは実行条件が不足。公式READMEではBlender 3.6以上、Python 3.10以上、Claude CodeまたはCodexが必要とされている。実用・再現性は独立確認していない。
 - [wobnimo](entries/coding-agent/pouryaak-wobnimo.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Terminal-RSI](entries/coding-agent/jyyang26-terminal-rsi.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [Talking Explainer](entries/coding-agent/brewed-ops-talking-explainer.md) — unverified / READMEは「任意の言語を指定できる」と述べていますが、対応言語の個別確認や日本語での動作確認は示されていません。ライセンスは取得済みのリポジトリ情報で不明です。 GitHub APIでライセンスを確認できていません。
@@ -5834,6 +5841,7 @@
 - [Dark-Frost-35B-FP8](models/model-serving/blackfrost-ai-dark-frost-35b-fp8.md) — unverified / モデルカードでは実験的なリリースとされている。掲載するベンチマーク、性能、拒否率、推論速度に関する説明は配布者の報告であり、独立検証していない。記載された手順の実用性・再現性も未確認。公式資料では1Mコンテキスト運用に2基のGPUを使う設定例があるが、GPU機種別の実際の要件・性能は未確認。
 - [Dark-Frost-35B-GGUF (UD-IQ4_XS)](models/model-serving/blackfrost-ai-dark-frost-35b-gguf.md) — unverified / モデルカードは本リリースを実験的と明記しています。VRAM使用量などの動作・性能値は配布者による報告で、独立検証は未確認です。投稿者が述べるQwenの更新内容も、この対象リポジトリの記載だけではQwen側の一次資料と照合できていません。
 - [Dark-Frost-35B-NVFP4](models/model-serving/blackfrost-ai-dark-frost-35b-nvfp4.md) — unverified / 性能・ベンチマーク結果および2026-12-07のMTP更新による効果は配布者の記述であり、独立した再現確認はしていない。配布者はモデルを実験的と明記している。
+- [DeepSeek V4.1 Flash 1214 Uncensored GSQ-RCO GGUF](models/model-serving/atomicchat-deepseek-v4.1-flash-1214-uncensored-gsq-rco-gguf.md) — unverified / 投稿の「12 GB GPUで実行可能」という主張は、対象の1214版について確認できない。配布者のガイドでは12 GB GPU向けを1017版とし、1214版のGGUFは約223〜304 GBと記載。対象リポジトリでは配布者がIQ2_XXS版の生成をA100 80 GB＋CPUオフロードで試したと報告し、他の5ビルドはこのリビジョンで生成テストなしとしている。これらは配布者の報告であり、独立した実機検証ではない。
 - [DeepSeek-V4-Flash-0731-MaxQ-v4-64GB-CPU-GGUF](models/model-serving/synchopate-deepseek-v4-flash-0731-maxq-v4-64gb-cpu-gguf.md) — unverified / 作者はZen 5 16コア・GPUなしの速度を報告しているが、独立した実機検証ではない。モデルカードはCPU実行に空きRAM 61 GiB以上を目安として記し、60 GiB制限下ではページ再読込が発生すると説明している。
 - [DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF](models/model-serving/mradermacher-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic-gguf.md) — unverified / 投稿にあるPocketPal AIでの検索・ダウンロード手順、スマートフォンでの動作、オフライン利用はこのモデルカードで確認できず、未検証。必要なメモリや対応端末も不明。作者のモデルカードはこの配布物を「static quants」と記載し、モデルツリーではQwen3.5-4B系を基にした系譜を示している。投稿の「DeepSeek V4 Pro 4B」という呼び方だけでは元のDeepSeek V4 Proそのものとは確認できない。
 - [Edge0-145B · Q3_K](models/model-serving/edge0-edge0-145b-q3k.md) — unverified / 速度・ベンチマーク値は配布者の報告です。ライセンスの適用範囲と商用利用条件は、Edge0およびQwen由来部分それぞれのライセンス本文で確認してください。
@@ -6598,6 +6606,7 @@
 - [Qwen3.5-9B The Defiant Fable Uncensored Heretic NEO IMATRIX MAX MTP GGUF](models/other/davidau-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-gguf.md) — unverified / ベンチマーク、量子化による精度・速度、応答性に関する説明は作者の報告で、独立検証は確認していません。速度はGPU、アプリ、OS、ハードウェアによって変わるとモデルカードに記載されています。
 - [Qwen3.8-27B TURBO Fable Cold Fusion Heretic NEO-CODER-MAX MTP GGUF](models/other/davidau-qwen3.8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-neo-coder-max-mtp-gguf.md) — unverified / 11.67GBを27B原本のサイズとしない。拒否0/100はカードに根拠を見つけられず未確認。256Kコンテキスト表記は実用メモリを保証しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Qwen4-35B-A3B GSQ-RCO GGUF](models/other/ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.md) — unverified / 性能値は配布者によるベンチマーク報告で、ここでは独立に再現・検証していない。対応言語、日本語対応、無検閲性は確認できない。
+- [Qwen4-35B-A3B Uncensored DeepSeek-distilled Enpitsu JA v2](models/other/soyaakinohara-qwen4-35ba3b-uncensored-deepseek-distilled-enpitsu-ja-v2.md) — unverified / 日本語品質や長文ループ抑制の効果は、モデルカード記載の作者による内部評価に基づき、独立した人手評価・外部ベンチマークで確認されていません。カード自身も50プロンプトのLLM評価を相対比較と説明しています。
 - [Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF](models/other/soyaakinohara-qwen4-35b-a3b-uncensored-ja-fixed-mxfp4-gguf.md) — unverified / 投稿の「8GB GPUで30–40+ tokens/s」という主張は配布ページで確認できず、実機性能も未確認。モデル本体は約33.0 GB、画像用mmprojは別途約902.8 MBで、8GB GPUでの利用可否は環境依存。配布者の説明では商用利用は禁止され、学習データの一部には異なるライセンス条件がある。
 - [Raon-1 nano](models/other/krafton-raon-1-nano.md) — unverified / Transformersの例はPython 3.12、PyTorch 2.13.0/CUDA 13.0、Transformers 5.16.1、Accelerate 1.15.0を記載。vLLMの例はNVIDIA B300 1基を対象とする。必要メモリなど、これら以外の環境での実用性は未確認。カード中の比較ベンチマークには非公開の社内評価が含まれる。
 - [Ripple-65B Preview](models/other/ricursiveai-ripple-65b-preview.md) — unverified / ベンチマーク（TerminalBench 2.1 で 80.52、米国 open-weight SOTA 等）はすべて配布元の自己申告で第三者検証がない。モデルカードにローカル推論手順の記載はなく、実行手順はリポジトリ内 inference/server/README.md（2xB200 + SGLang 0.5.19 前提）のみで、DGX Spark 単機で動くという記述の実測裏付けはない。独自アーキテクチャ（custom_code、model_type=ricursive）のため transformers での自前ロードは未検証。OpenRouter の提供元は GMICloud 1 社のみで、2026-11-06T12:17Z 時点の status は -5・直近30分の uptime は 0（一時的な可能性あり）。発見源の X 投稿本文は Tokenomos（vLLM のスケジューラ／KV キャッシュ最適化）の公開告知で Ripple に言及がなく、対象との対応は投稿内リンクの展開に依存している。
