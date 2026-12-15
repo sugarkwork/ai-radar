@@ -104,6 +104,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-Latent-Encoder>。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2129669959508779424)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2127070833130737723)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/jaykwok/MOSS-Transcribe-Diarize-JA-NSFW>。
 - [X: pwnies の投稿](https://x.com/pwnies/status/2132017162223251689)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: plotarmordev の投稿](https://x.com/plotarmordev/status/2132083362009354474)
@@ -227,6 +229,7 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/oguzeldereli/ttf-Qwen3.8-27B-GGUF>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120458270921851079)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/TheDrummer/Orion-26B-A4B-v1>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/TheDrummer/Orion-26B-A4B-v1.1>。
 - [X: YinsenW_ の投稿](https://x.com/YinsenW_/status/2120344250533752927)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Xuanmusen の投稿](https://x.com/Xuanmusen/status/2132462272937386161)
@@ -245,6 +248,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121557840422633712)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: OrcaRouter の投稿](https://x.com/OrcaRouter/status/2127091623939162402)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF>。
 - [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2131965128505720946)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B>。
