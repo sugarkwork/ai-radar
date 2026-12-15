@@ -1,5 +1,5 @@
 {
-  "count": 3172,
+  "count": 3175,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4590,6 +4590,37 @@
       "summary": "AIエージェントからAITuberアプリを始めるサイトと、Vite/React/TypeScriptのテンプレートを持つaituber-onair。"
     },
     {
+      "name": "video2rig",
+      "genre": "3d-motion",
+      "url": "https://github.com/canitcode/video2rig",
+      "repo": "canitcode/video2rig",
+      "license": "AGPL-3.0",
+      "stars": 350,
+      "language": "Python",
+      "created": "2026-10-23",
+      "updated": "2026-11-03",
+      "forks": 70,
+      "open_issues": 10,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 742,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの手順と性能・動作例は作者の説明です。独立した実用性・再現性の確認はありません。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/AnthonyCReyes/status/2132022964166242625"
+      ],
+      "fetched_at": "2026-12-15T01:39:19.958768+00:00",
+      "path": "entries/3d-motion/canitcode-video2rig.md",
+      "summary": "公式READMEによると、Blender上の自分の3Dモデルとリグを使い、開始画像から生成した動画の動きを骨格へ再構成します。結果は編集・リタイミング・書き出しができるBlender Actionです。小道具の追跡や、自動リグ作成にも対応すると説明されています。これらはREADMEに記載された機能説明で、独立検証済みの"
+    },
+    {
       "name": "Rigby2D",
       "genre": "3d-motion",
       "url": "https://github.com/jaisurya-dev-art/rigby2d",
@@ -6021,6 +6052,24 @@
       ],
       "fetched_at": "2026-12-08T03:37:59.590556+00:00",
       "path": "articles/2026-12-07-author-animatica-marionette-blender-maya.md"
+    },
+    {
+      "name": "Astraでキャラクター動画からゲーム用アニメーションを作る手順",
+      "genre": "3d-motion",
+      "url": "https://x.com/pwnies/status/2132017162223251689",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はAstraが全工程を実行できると述べているが、Astra・H3・AnyMoveを組み合わせた動作、必要なGPU条件、ゲームへの取り込み結果は独立確認していない。",
+      "type": "article",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/pwnies/status/2132017162223251689"
+      ],
+      "fetched_at": "2026-12-15T01:38:26.443422+00:00",
+      "path": "articles/2026-12-13-author-astra.md"
     },
     {
       "name": "Blender",
@@ -64031,6 +64080,37 @@
       "fetched_at": "2026-12-07T13:34:11.162202+00:00",
       "path": "entries/other/bryceyuuu-run.md",
       "summary": "READMEでは、欧州36か国を含む地域別の移住情報、移住ルートの比較、ルート選択ガイド、書類準備ガイドを案内している。デジタルノマド、技術職、留学後の就労、起業・自営業、受動所得、投資などの経路を扱うとしている。"
+    },
+    {
+      "name": "TailRemote",
+      "genre": "other",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "repo": "LewisOrton/tailremote",
+      "license": "AGPL-3.0",
+      "stars": 5156,
+      "language": "C",
+      "created": "2026-12-02",
+      "updated": "2026-12-14",
+      "forks": 410,
+      "open_issues": 30,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2816,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが述べる低遅延・最大120fpsなどの性能は独立に確認していない。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/geekbb/status/2132140236377579818"
+      ],
+      "fetched_at": "2026-12-15T01:40:05.267834+00:00",
+      "path": "entries/other/lewisorton-tailremote.md",
+      "summary": "公式READMEは、macOS・Windows・Omarchy（Arch Linux・Hyprland）をホストとし、ブラウザーからTailscaleまたはLAN経由で接続するリモートデスクトップとして説明しています。最大120fpsのハードウェアHEVC、仮想ディスプレイ、リモートアンロックなどもREADMEに記載さ"
     },
     {
       "name": "Echo Loop",
