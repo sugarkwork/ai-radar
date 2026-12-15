@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3180 件 — リポジトリ 2355, リンク集 158, 記事 596, モデル 55, プロンプト 16 / ⚑ 要確認 2748 件
+収録 3181 件 — リポジトリ 2356, リンク集 158, 記事 596, モデル 55, プロンプト 16 / ⚑ 要確認 2749 件
 
-## リポジトリ（2355）
+## リポジトリ（2356）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1738,7 +1738,7 @@
 | [Lida-V/LidaAngelToon](entries/3d-motion/lida-v-lidaangeltoon.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-15 | NOASSERTION |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-15 | Apache-2.0 |
 
-### モデル推論・配信（132）
+### モデル推論・配信（133）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1826,6 +1826,7 @@
 | [BasinKV](entries/model-serving/zellige-ai-basinkv.md) ⚑ | 89 | 4 | 週次 | 15 | 2026-12-02 | 2026-12-02 | 2026-12-15 | unknown |
 | [Pi-Bifrost](entries/model-serving/iamaamir-pi-bifrost.md) ⚑ | 84 | 9 | 毎日 | 100+ | 2026-12-13 | 2026-12-13 | 2026-12-15 | MIT |
 | [bloomery](entries/model-serving/midagedev-bloomery.md) | 77 | 7 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-15 | MIT |
+| [RedRSI-Serve](entries/model-serving/redai-studio-redrsi-serve.md) ⚑ | 73 | 14 | 月次 | 3 | 2026-12-14 | 2026-12-15 | 2026-12-15 | unknown |
 | [LeapQuant](entries/model-serving/leapquant-leapquant.md) ⚑ | 70 | 7 | 月次 | 3 | 2026-11-16 | 2026-12-08 | 2026-12-15 | Apache-2.0 |
 | [FlashTopK](entries/model-serving/tencent-hunyuan-flashtopk.md) ⚑ | 69 | 14 | 週次 | 5 | 2026-12-11 | 2026-12-12 | 2026-12-15 | Apache-2.0 |
 | [Qwen4-35B-A3B NVIDIA GPU one-click install](entries/model-serving/miaai-lab-qwen4-35b-nvidia-gpus-one-click-install.md) ⚑ | 69 | 5 | 月次 | 3 | 2026-12-07 | 2026-12-09 | 2026-12-15 | MIT |
@@ -5314,6 +5315,7 @@
 - [Jevstiller](entries/model-serving/tomerglick57-jevstiller.md) — unverified / 一次資料で未確認: 有効性。
 - [BasinKV](entries/model-serving/zellige-ai-basinkv.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Pi-Bifrost](entries/model-serving/iamaamir-pi-bifrost.md) — unverified / 分類器は既定で有効で、キャッシュにはプロンプト由来の簡略化された語句と選択ティアが保存される。キャッシュに一致する判断がない場合、分類器へプロンプトが送られる。選択した生成プロバイダーにもプロンプトが送信される。モデルのプローブはクレジットを消費したりレート制限に達したりする場合がある。
+- [RedRSI-Serve](entries/model-serving/redai-studio-redrsi-serve.md) — prompt-injection, unverified / READMEのAIコーディングエージェント向け手順は、リポジトリのクローンとコマンド実行を指示しています。外部資料内の指示として扱い、実行していません。 READMEの性能値は作者側の報告で、独立検証していません。READMEは検証レイテンシを約90%削減したとしていますが、投稿の「最適化と検証時間を約90%削減」と同一の指標かは確認できません。GitHub API上のライセンス情報はunknownですが、READMEにはApache 2.0のバッジがあります。ライセンス条件は取得済み資料だけでは確定できません。 GitHub APIでライセンスを確認できていません。
 - [LeapQuant](entries/model-serving/leapquant-leapquant.md) — unverified / 速度・精度の数値はREADME記載の結果で、独立に確認していない。手順の実用性・再現性も未確認。
 - [FlashTopK](entries/model-serving/tencent-hunyuan-flashtopk.md) — unverified / READMEの性能値（学習済みindexerで1.7～3.3倍、未学習で1.2～2.0倍）は作者の報告であり、ここでは独立検証していない。投稿の「1Mで5.32秒から1.62秒」という値は、添付READMEでは確認できない。対応GPUはNVIDIA Hopper（SM90）、SM100、SM103。
 - [Qwen4-35B-A3B NVIDIA GPU one-click install](entries/model-serving/miaai-lab-qwen4-35b-nvidia-gpus-one-click-install.md) — unverified / 一次資料で未確認: 技術背景・有効性。
