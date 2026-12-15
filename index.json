@@ -1,5 +1,5 @@
 {
-  "count": 3415,
+  "count": 3418,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -59786,6 +59786,37 @@
       "summary": "Pythonコードのlintとフォーマットを行います。READMEでは、900以上の組み込みルール、自動修正、キャッシュ、Flake8・isort・Blackとの機能互換を説明しています。READMEは既存ツールより10〜100倍速いと主張していますが、これは独立した実測として確認した値ではありません。"
     },
     {
+      "name": "Metabase",
+      "genre": "other",
+      "url": "https://github.com/metabase/metabase",
+      "repo": "metabase/metabase",
+      "license": "unknown",
+      "stars": 50956,
+      "language": "Clojure",
+      "created": "2015-02-02",
+      "updated": "2026-12-15",
+      "forks": 7142,
+      "open_issues": 4620,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2659546,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはMetabaseをデータ分析・BIツールとして説明しているが、提示されたgenreの選択肢にBI・データ分析の分類がないため、許可された値の「other」を使用。営業通話から勝因・失注理由を分析する機能や、投稿に挙げられた他ツールとの連携手順は、対象リポジトリのREADMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121660683788144658"
+      ],
+      "fetched_at": "2026-12-15T23:38:05.010150+00:00",
+      "path": "entries/other/metabase-metabase.md",
+      "summary": "データへの質問、SQLエディタでのクエリ、インタラクティブなダッシュボード作成、データのアラートやダッシュボード配信などを提供する。READMEでは、SQLを知らないチームメンバーも質問できるとしている。"
+    },
+    {
       "name": "x64dbg",
       "genre": "other",
       "url": "https://github.com/x64dbg/x64dbg",
@@ -64509,6 +64540,37 @@
       "fetched_at": "2026-12-08T08:40:35.637043+00:00",
       "path": "entries/other/esimov-caire.md",
       "summary": "画像の重要度が低い部分をシームとして検出し、縦または横方向に縮小・拡大するGo製の画像リサイズライブラリ。比例縮小、正方形出力、顔・テキスト検出、保護マスク・除去マスク、複数形式への出力、標準入出力パイプ、ディレクトリの再帰・並行処理に対応するとREADMEに記載されている。"
+    },
+    {
+      "name": "pyannote.audio",
+      "genre": "other",
+      "url": "https://github.com/pyannote/pyannote-audio",
+      "repo": "pyannote/pyannote-audio",
+      "license": "MIT",
+      "stars": 10911,
+      "language": "Jupyter Notebook",
+      "created": "2016-03-07",
+      "updated": "2026-12-03",
+      "forks": 1156,
+      "open_issues": 49,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 277172,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121660683788144658"
+      ],
+      "fetched_at": "2026-12-15T23:36:12.501426+00:00",
+      "path": "entries/other/pyannote-pyannote-audio.md",
+      "summary": "話者ダイアライゼーションを行うPythonツールキット。事前学習済みパイプラインを使い、音声中の話者ごとの発話区間を出力できる。README記載のベンチマークや性能評価はプロジェクト側の報告であり、ここで独立検証したものではない。"
     },
     {
       "name": "ytDownloader",
@@ -73970,6 +74032,37 @@
       "fetched_at": "2026-12-12T22:18:58.016418+00:00",
       "path": "entries/other/drandyhaas-kicadroutingtools.md",
       "summary": "KiCad 9およびKiCad 10向けのRust高速化A*自動配線ツール。READMEでは、GUIプラグインとCLIの両方を提供し、複数レイヤーの配線、自動ビア挿入、バッチ配線、差動ペア配線、長さ合わせ、配線後の検査機能などを説明しています。これらはREADMEに記された機能であり、ここでは独立した動作確認をしていま"
+    },
+    {
+      "name": "MacCheck 验机宝",
+      "genre": "other",
+      "url": "https://github.com/andyhuo520/MacCheck",
+      "repo": "andyhuo520/MacCheck",
+      "license": "unknown",
+      "stars": 956,
+      "language": "Swift",
+      "created": "2026-07-14",
+      "updated": "2026-10-27",
+      "forks": 89,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 1696,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、アクティベーションロックや保証状態などAppleサーバーに依存する情報はApple公式サイトでの確認が必要。検査は補助用途であり、実機・独立した動作確認は未実施。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121660432352227485"
+      ],
+      "fetched_at": "2026-12-15T23:34:18.233158+00:00",
+      "path": "entries/other/andyhuo520-maccheck.md",
+      "summary": "公式READMEでは、Macの機種・チップ・メモリ・macOSバージョンなどの自動検出、バッテリー・ストレージ・ネットワーク・MDM・Apple ID／アクティベーションロック関連の確認、キーボードや画面などの対話式テスト、PDF／PNGレポート出力を説明している。アクティベーションロックや保証状態などAppleサーバ"
     },
     {
       "name": "NSGo",
