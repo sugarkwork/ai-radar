@@ -89,12 +89,16 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/sep_is_heim/status/2131951470862065938>。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2129093158336143388)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches>。
 - [X: sa38_aojiru100 の投稿](https://x.com/sa38_aojiru100/status/2129862524447387863)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Heretic-v2-AikimiHead-JA-LPFja-x3.5-GGUF>。
 - [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2121581160103108799)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: roupiks の投稿](https://x.com/roupiks/status/2121547497571332434)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ren_ai_coach の投稿](https://x.com/ren_ai_coach/status/2127581620395811261)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted-preview-GGUF>。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2132237670613205073)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-Latent-Encoder>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-Latent-Encoder>。
@@ -186,6 +190,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bebuu_ai の投稿](https://x.com/bebuu_ai/status/2132045893298008362)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: balaena01 の投稿](https://x.com/balaena01/status/2126555053725294975)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121545077290110996)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/ibelick/motion-primitives>。
 - [X: autedev_com の投稿](https://x.com/autedev_com/status/2132152833856467318)
@@ -217,6 +223,10 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121393437375181031)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/huawei-csl/Qwen3.6-35B-A3B-MACaQ-R-GGUF>。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120760006257615321)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/oguzeldereli/ttf-Qwen3.8-27B-GGUF>。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2120458270921851079)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/TheDrummer/Orion-26B-A4B-v1>。
 - [X: YinsenW_ の投稿](https://x.com/YinsenW_/status/2120344250533752927)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Xuanmusen の投稿](https://x.com/Xuanmusen/status/2132462272937386161)
@@ -254,6 +264,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2120926345039368484)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/akhaliq/minimax-h3-image-pdmd-2step>。
+- [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2120563957228359947)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/PedroMarinhoDev/ReCaVSR-ComfyUI>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121572106744025542)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: LOREbeginning の投稿](https://x.com/LOREbeginning/status/2132262343585526116)
