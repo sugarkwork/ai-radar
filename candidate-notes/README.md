@@ -45,6 +45,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: nyaa_toraneko の投稿](https://x.com/nyaa_toraneko/status/2121606182918082941)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: mizu_3255 の投稿](https://x.com/mizu_3255/status/2121655624975135130)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121600951450755482)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/mingzi206/status/2121547497441255759>。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2120389986608636224)
@@ -104,6 +106,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: PixelAigc の投稿](https://x.com/PixelAigc/status/2132617761222451696)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121651658728083722)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121647269472792958)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -119,8 +123,13 @@
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121598827182383125)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/meta/astryx>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121651120666021977)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/yijunwang2/moss-anypaint>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121616476746760681)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: FishAudio の投稿](https://x.com/FishAudio/status/2132520998893129946)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2121642629486305681)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - GitHub APIで元のリポジトリを確認できませんでした。
