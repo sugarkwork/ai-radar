@@ -1,5 +1,5 @@
 {
-  "count": 3408,
+  "count": 3409,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -50539,6 +50539,37 @@
       "fetched_at": "2026-12-06T06:44:08.088854+00:00",
       "path": "entries/mcp-server/tripo-developer-tripo-mcp.md",
       "summary": "公式READMEによると、TripoのAPIをMCP経由でAIアシスタントにつなぎ、自然言語から3Dアセットを生成してBlenderに取り込める。READMEはClaudeなどMCP対応アシスタントとの互換性を記載している。"
+    },
+    {
+      "name": "Magic UI MCP server",
+      "genre": "mcp-server",
+      "url": "https://github.com/magicuidesign/mcp",
+      "repo": "magicuidesign/mcp",
+      "license": "MIT",
+      "stars": 236,
+      "language": "TypeScript",
+      "created": "2025-04-16",
+      "updated": "2026-11-27",
+      "forks": 40,
+      "open_issues": 5,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 362,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動作は独立検証していない。READMEによると、MCPクライアントには呼び出せるツール数の制限がある場合があり、広義のカテゴリ（widgets、media、devicesなど）はAPI上で第一級カテゴリとして扱われない。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/awe0_io/status/2121634877909172604"
+      ],
+      "fetched_at": "2026-12-15T21:21:44.397638+00:00",
+      "path": "entries/mcp-server/magicuidesign-mcp.md",
+      "summary": "Magic UIのMCPサーバー。READMEによると、レジストリ項目の一覧（名前・説明）を取得し、個別項目の詳細としてインストール手順や任意でソース、関連項目、使用例を取得できる。READMEの使用例はロゴのマーキー、ぼかして消えるテキストアニメーション、グリッド背景。"
     },
     {
       "name": "DroidPod",
