@@ -78,10 +78,14 @@
 - [X: SakanaAILabs の投稿](https://x.com/SakanaAILabs/status/2132653434994331760)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121638034978357664)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121614096223064446)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: PixelAigc の投稿](https://x.com/PixelAigc/status/2132617761222451696)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121642910630478022)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121632966774501679)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/ggml-org/llama.cpp>。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -93,10 +97,16 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121616476746760681)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2121642629486305681)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - GitHub APIで元のリポジトリを確認できませんでした。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2121601663924412867)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: BeyondTheBoxCN の投稿](https://x.com/BeyondTheBoxCN/status/2121618908729999660)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2121643623376941103)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AndroxPixelArt の投稿](https://x.com/AndroxPixelArt/status/2121615347757318489)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Adewalwar の投稿](https://x.com/Adewalwar/status/2120424122672988325)
