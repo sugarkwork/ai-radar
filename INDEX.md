@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3287 件 — リポジトリ 2365, リンク集 158, 記事 596, モデル 152, プロンプト 16 / ⚑ 要確認 2847 件
+収録 3310 件 — リポジトリ 2365, リンク集 158, 記事 596, モデル 175, プロンプト 16 / ⚑ 要確認 2869 件
 
 ## リポジトリ（2365）
 
@@ -2893,9 +2893,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（152）
+## モデル（175）
 
-### モデル推論・配信（42）
+### モデル推論・配信（55）
 
 - **[Abiray Qwen4-35B-A3B Uncensored Abliterated i1 GGUF](models/model-serving/abiray-qwen4-35b-a3b-uncensored-abliterated-i1-gguf.md)** ⚑
   - Qwen4-35B-A3B由来の視覚入力対応GGUF量子化モデル。モデルカードには画像入力用BF16 mmprojファイルとMTP投機デコード用設定の記載がある。作者の説明では、この版はOpenUncensoredモデルを基にimatrix校正して量子化したもの。
@@ -2903,6 +2903,10 @@
   - 公式モデルカードは、Qwen4-35B-A3Bの中央16層を複数回通すtest-time latent depth scalingを説明している。Adaptive Fast Gearではトークンごとに1～3回のパスを選び、Max-Depth Gearでは3パスを実行すると記載。vLLM、SGLang、Transform
 - **[Adaptive-Looped-Qwen4-35B-A3B-4bit-MLX](models/model-serving/rapid-mlx-adaptive-looped-qwen4-35b-a3b-4bit-mlx.md)** ⚑
   - 配布者の説明では、Apple Silicon向け4-bit MLXモデルにループアダプターを組み合わせ、トークンごとに計算深度を調整する推論を提供する。モデルカードはAdaptive Fast Gear、最大深度の実行、ループなしの比較実行を案内している。性能向上やメモリ使用量の数値は配布者のベンチマーク報告であり、独
+- **[AtomicChat Arete-27B GGUF](models/model-serving/atomicchat-arete-27b-gguf.md)** ⚑
+  - Nous ResearchのArete-27BをGGUF形式で利用できる。配布者の説明では、Q4_K_Mは16.8 GBでBF16基準とのtop-1 agreementが95.89%、Q8_0は28.6 GBで98.87%。画像入力には量子化ファイルとは別にvision projectorが必要。これらの数値は配布者に
+- **[AtomicChat Qwen4-35B-A3B Uncensored GGUF](models/model-serving/atomicchat-qwen4-35b-a3b-uncensored-gguf.md)** ⚑
+  - Qwen4-35B-A3Bをベースにした、編集済み重みを含むGGUFモデル。複数の量子化形式があり、モデルカードはllama.cppまたはAtomic Chatでのローカル実行を案内している。カード掲載の拒否テストと比較結果は配布者による報告で、一般的な安全性や性能の保証ではない。
 - **[Blackfrost-AI/Cyber-Frost-35B](models/model-serving/blackfrost-ai-cyber-frost-35b.md)** ⚑
   - Qwen4-35B-A3Bをベースにした画像・テキスト入力対応のモデルとして公開され、Transformers、vLLM、SGLangから利用する例がある。配布者はサイバーセキュリティ研究・防御エンジニアリング等を用途に挙げる。性能や用途適性の記述は配布者の説明。
 - **[Boole-32B-A2.5B-Preview-GGUF](models/model-serving/precision-numerics-boole-32b-a2.5b-preview-gguf.md)** ⚑
@@ -2925,16 +2929,32 @@
   - GGUF形式の量子化モデルをローカル推論に使う手順がモデルカードに掲載されている。llama.cppではローカルサーバー起動またはCLI推論の例があり、Ollama用の実行例もある。これらはカードに記載された利用方法であり、実機での動作確認結果ではない。
 - **[Edge0-145B · Q3_K](models/model-serving/edge0-edge0-145b-q3k.md)** ⚑
   - 配布ページと公式READMEによると、Edge0-145B Q3_Kはedge0-strataエンジン上でローカル推論でき、edge0-inferのserveコマンドでローカルAPIサーバー、chatコマンドで対話を起動できます。配布者はRTX 5090 D 24 GBでの速度値とベンチマーク結果を掲載しています。
+- **[GLM-5.3-Flash hand-mixed GGUF（AJ-IQ2_XXS／AJ-IQ3_XXS）](models/model-serving/aj9o9-glm-5.3-flash-gguf.md)** ⚑
+  - 配布者は、GLM-5.3-Flashを手動でテンソル別に量子化したGGUFとして、AJ-IQ2_XXS（87.35 GB、2.23 bpw）とAJ-IQ3_XXS（112.40 GB、2.80 bpw）を掲載しています。READMEでは、テキスト生成モデルとしての実行例とllama.cpp等からの利用方法を案内していま
+- **[GameDecider v0.1 (Ettin-400M)](models/model-serving/holdoutlabs-gamedecider.md)** ⚑
+  - ゲームの場面と質問、選択肢を入力し、各選択肢の確率を返すエンコーダ型モデルです。文章生成はせず、確信度がしきい値に達しない場合は回答を棄権できます。用途例として、NPCの意図・気分・クエスト進行の判定や、選択肢の絞り込みをモデルカードが挙げています。
 - **[HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive](models/model-serving/hauhaucs-gemma-4-e4b-uncensored-hauhaucs-aggressive.md)** ⚑
   - Gemma 4 E4B-ITを基にしたGGUF形式のモデルとして配布され、複数の量子化ファイルが掲載されている。配布者は拒否応答を抑えた「Aggressive」版と説明し、「0/465 Refusals」と記載しているが、これは配布者の報告であり、独立した性能確認ではない。
+- **[Hyperflare MoE Offload Predictors](models/model-serving/local-inference-lab-hyperflare-offload-predictors.md)** ⚑
+  - VRAM・ホストRAM・NVMeの3階層でMoEモデルの重みをオフロードするHyperflare向けに、将来のエキスパートを予測して先読みする学習済み予測器と、層ごとの非均一なknapsack分割データを提供する。モデルカード記載のheld-out autoregressive decode評価では、Qwen3.8のT
 - **[ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF](models/model-serving/ista-daslab-qwen3.8-flash-next-gsq-rco-gguf.md)** ⚑  free / ISTA-DASLab
   - Qwen3.8-Flash-NextにGSQ-RCOを適用したGGUF量子化配布。体験記事の旧構成IQ3_Sは2分割で約77.9GiB。
+- **[Ling-3.2-air-GGUF](models/model-serving/bartowski-ling-3.2-air-gguf.md)** ⚑
+  - Ling-3.2-airをGGUF形式で利用できる。配布ページはテキスト・画像入力（画像入力にはmmprojファイルが必要）とMTPによる投機的デコードを説明している。元モデルカードの用途説明として、ワークフロー自動化、専門文書の推論、定量データ分析などを紹介している。これらは配布ページ上の説明であり、独立した性能検証
 - **[Ling-3.2-flash](models/model-serving/inclusionai-ling-3.2-flash.md)** ⚑
   - 配布者によると、テキスト・画像・動画を入力できるネイティブマルチモーダルMoEモデルで、総パラメータ数560B、トークンあたりの有効パラメータ数25B、コンテキスト長は最大1Mトークン。配布者はコーディング、科学ワークフロー、文書処理のベンチマーク結果も報告しているが、独立実測としては確認していない。
 - **[Looped-Qwen4-35B-A3B v2.2](models/model-serving/sliderforthewin-looped-qwen4-35b-a3b.md)** ⚑
   - Qwen4-35B-A3Bの中間層を複数回通すためのloop adapter。モデルカードによると、v2.2は12.8Mパラメータで、ベースモデルの重みを凍結したまま利用する。Apple Silicon向けMLX、Sushi、vLLM/Strata向けなど複数形式が掲載されている。
 - **[Lumine 2](models/model-serving/lumineresearch-lumine2.md)**
   - 公式モデルカードによると、画面を観察し、キーボード・マウス操作を出力するゲームエージェント。Qwen3.5-9Bを基盤とし、720pの画面を毎秒5回入力、200ミリ秒ごとに操作を出力する構成と説明されている。Adaptive Thinking（必要に応じて推論）とInstant（操作のみ）の2モードを備える。ゲームを長
+- **[Mubit-Qwen4-35B-A3B-NGram-Memory-512](models/model-serving/mubitlabs-mubit-qwen4-35b-a3b-ngram-memory-512.md)** ⚑
+  - Qwen/Qwen4-35B-A3Bをベースに、512件の事実想起を目的としたチェックポイントと9.74 MBの疎なn-gramパッチを配布。配布者は512件の正規質問で想起率100%、未見の言い換え質問で90.5%、一般能力保持テスト6/6、50件の選択的消去に0.25 msと報告している。100%想起の評価はn-g
+- **[NVIDIA Qwen3.8-27B-NVFP4-QAD](models/model-serving/nvidia-qwen3.8-27b-nvfp4-qad.md)** ⚑
+  - NVIDIAのモデルカードでは、テキスト・画像・動画を入力しテキストを出力する27Bパラメータのモデルと説明されています。開発者向けの用途として、AIエージェント、チャットボット、RAGなどが挙げられています。カード記載の対応context長は最大262,144 tokensです。
+- **[Nex-N2.6](models/model-serving/nex-agi-nex-n2.6.md)** ⚑
+  - Nex-AGIは、Nex-N2.6をGLM-5.3-Flashを基にしたマルチモーダルなエージェント向けモデルと説明しており、コンピューター操作、コーディング、ツールを使う長いタスク向けとしている。ページ記載のOSWorldなどのスコアや内部評価は提供者の報告値であり、独立実測ではない。
+- **[Obit Mallard 1.0-27B](models/model-serving/obitresearch-obit-mallard-1.0-27b.md)** ⚑
+  - Qwen3.8-27Bを変換したテキスト生成モデル。配布者は、262,144トークン時のKVキャッシュを3.32 GB、UD-Q4_K_XLの重みとキャッシュの合計を実行時バッファを除いて約20.7 GBと記載。これは配布者の説明値で、GPU上での独立実測ではない。配布者の比較表ではMMLU-Proが80.8から83.
 - **[OrcaRouter Qwen4-35B-A3B-abliterated](models/model-serving/orcarouter-qwen4-35b-a3b-abliterated.md)** ⚑
   - 配布者の説明では、Qwen4-35B-A3Bを基に拒否関連の重みを編集したBF16モデル。モデルカードにはTransformersでの生成、vLLM/SGLangによるサーバー提供とOpenAI互換APIの呼び出し手順がある。
 - **[OrcaRouter Qwen4-35B-A3B-abliterated-GGUF](models/model-serving/orcarouter-qwen4-35b-a3b-abliterated-gguf.md)** ⚑
@@ -2945,6 +2965,8 @@
   - Qwen4-35B-A3Bを基盤とし、各層のMoE専門家を256から192へ圧縮した28B系モデルを、日本語コーパスのimatrixで較正・量子化したllama.cpp向けGGUFモデル。モデルカードは日本語への他言語混入を抑える設計と説明している。配布者の技術レポートでは、28B GGUF IQ4_XSについて簡体字
 - **[Qwen4-35B-A3B](models/model-serving/qwen-qwen4-35b-a3b.md)** ⚑
   - Qwen公式モデルカードによると、画像エンコーダーを備えた因果言語モデルで、総35BパラメータのMoE（3B活性化）に加え、20Bのn-gram埋め込みと2BのMTPを含む。ネイティブコンテキスト長は1,048,576トークン。Transformers、vLLM、SGLang、TokenSpeed等での利用方法が案内さ
+- **[Qwen4-35B-A3B for Strata](models/model-serving/strata-engine-qwen4-35b-a3b-strata.md)** ⚑
+  - Strata向けにパックされたQwen4-35B-A3Bをローカル環境で実行できます。配布元は、各トークンで約30億のパラメータを使用し、モデルの一部をGPUメモリ、残りをコンピューターのメモリまたはドライブに置く構成と説明しています。画像入力用ファイルも配布されていますが、対応状況はStrataの版や実行環境によりま
 - **[Qwen4-35B-A3B-Enpitsu-JA-GGUF](models/model-serving/yasono-enpitsu-qwen4-35b-a3b-enpitsu-ja-gguf.md)** ⚑
   - Qwen4-35B-A3Bを基に、日本語回答で英語・中国語などが混ざりにくく、拒否しにくくなるよう改造したUD-Q4_K_XL GGUFモデル。画像用mmproj-BF16.ggufも任意ファイルとして掲載されている。混入抑制や拒否傾向の説明はモデル作者の記述であり、モデルカード記載の評価も作者自身による参考値。
 - **[Qwen4-35B-A3B-LangCohesive-v3.7](models/model-serving/pentacoxian-dev-qwen4-35b-a3b-langcohesive-v3.7.md)** ⚑
@@ -2957,12 +2979,16 @@
   - Qwen4-35B-A3Bを基にしたllama.cpp向けGGUF量子化モデル。READMEではQ8_0、Q6_K、Q4_K_M、IQ2_XXSを掲載し、別ファイルのBF16 mmprojによる画像・動画入力、MTP投機デコード用ドラフトヘッド、Engramテーブルの差し替え方法も説明している。これらの動作・性能確認は
 - **[Qwen4-35B-A3B-dmtp](models/model-serving/piggy12-qwen4-35b-a3b-dmtp.md)** ⚑
   - Qwen4-35B-A3BのネイティブMTPで最初の候補トークンを生成し、DMTPの並列ドラフトで続きの候補を提案、ターゲットモデルで検証する推測デコード用ドラフトモデル。モデルカード掲載の公開ベンチマーク値はGSM8K 4.6154、HumanEval 3.8242、MATH500 4.3418（いずれも検証あたりの
+- **[SC117 Qwen4-35B-A3B Abliterated Strata](models/model-serving/sc117-qwen4-35b-a3b-abliterated-strata.md)** ⚑
+  - Qwen4-35B-A3Bを基にした、拒否応答の挙動を変更する研究・レッドチーム向けモデル。モデルカードには、Vision、MTP、Loopの任意コンパニオンが案内されている。作者の説明ではLoopは任意の2段階recurrent-depth adapter。カード記載の簡易チェックにはサンプル数や評価範囲の制限があり
 - **[SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF](models/model-serving/sc117-qwen3.8-flash-next-gsq-rco-abliterated-gguf.md)** ⚑
   - Qwen3.8-Flash-Nextを基にした、abliteration済みGGUF量子化モデル。モデルカードによると、拒否方向を除去した重みを既存のGSQ-RCO量子化へ移植したもので、IQ3_S、IQ3_XXS、IQ2_XS、Q2_0の各ティアを収録。配布者は、内蔵の安全ガードレールが信頼できず危険な要求に応じる可
 - **[Sage-Evolve-35B](models/model-serving/internlm-sage-evolve-35b.md)**
   - InternLMのモデルカードは、Sage-Evolve-35BをSage Evolve 1.0の自動ポストトレーニング自己進化フレームワークで開発された35BパラメータのMoE言語モデルと説明しています。配布元のデプロイガイドには、LMDeploy、vLLM、SGLangを使った推論サーバーの起動例とOpenAI互換
 - **[Sico-GUI-4B](models/model-serving/microsoft-sico-gui-4b.md)** ⚑
   - 公式モデルカードは、Sico-GUI-4Bをスクリーンショットと自然言語の指示を入力し、タップ・入力・スクロール・画面遷移などの構造化アクションを出力するAndroid向けマルチモーダルGUIエージェントと説明している。出力座標はスクリーンショットに対し0〜1000に正規化される。
+- **[Step 5 Preview](models/model-serving/stepfun-ai-step-5-preview.md)** ⚑
+  - StepFunのモデルカードは、Step 5 Previewを総パラメータ600B・トークンあたりの有効パラメータ27BのSparse MoEモデルと説明し、最大100万トークンのコンテキストを掲げる。長期のツール利用を伴う作業、ソフトウェア開発、専門知識業務などが用途として記載されている。これらの能力説明と評価結果は
 - **[Swift-Qwen4-35B-A3B-GGUF (QUASAR-QAT)](models/model-serving/quasar-qat-swift-qwen4-35b-a3b-gguf.md)** ⚑
   - Swift-Qwen4-35B-A3Bを基にした、QUASAR-QATによるGGUF量子化モデル。モデルカードでは1-bitから8-bitまで12種類の量子化を案内し、Vision用mmprojとMTPドラフトヘッドについても記載している。配布者の評価では、Q4_K_M（21.54 GB）はAIME 2025 avg@
 - **[ThinkingCap-Qwen4-35B-A3B](models/model-serving/bottlecapai-thinkingcap-qwen4-35b-a3b.md)**
@@ -2982,7 +3008,7 @@
 - **[unsloth/Qwen3.8-Flash-Next-GGUF](models/model-serving/unsloth-qwen3.8-flash-next-gguf.md)** ⚑  free / unsloth
   - Qwen3.8-Flash-NextのUnsloth配布GGUF量子化群。紹介対象のUD-IQ2_XSは3分割で約70.6GiB。
 
-### その他（42）
+### その他（44）
 
 - **[169Pi/Alpie_seed](models/other/169pi-alpie_seed.md)** ⚑  free / 169Pi
   - Qwen3.5-9Bを基にしたAlpie_seed。OllamaとGGUF配布があり、紹介はSWE-Bench Verifiedのコーディング評価。
@@ -2996,6 +3022,8 @@
   - **自己回帰ではなくブロック拡散で書く**テキスト生成モデル。1トークンずつ左から伸ばす代わりに、ブロック単位でマスクを置き、確信度の高い位置から並列に埋めて確定させる。
 - **[Cohere Transcribe 2](models/other/coherelabs-cohere-transcribe-2.0.md)**
   - Cohereの公式モデルカードによると、2Bパラメータの音声認識モデル。音声から文字起こしし、発話言語の自動検出、単語単位のタイムスタンプ、既存の文字起こしへの強制アラインメントに対応する。verbatimではフィラーや繰り返しを残し、cleanでは省略する。
+- **[Confucius4-R2T2-GGUF](models/other/netease-youdao-confucius4-r2t2-gguf.md)** ⚑
+  - NetEase Youdaoの公式READMEは、この配布物をConfucius4-R2T2向けのGGUF版と説明し、ストリーミング自動音声認識モデルであること、デコードチャンクを80 msから2秒の範囲で設定できることを記載しています。これらは配布者の説明であり、実機での動作や効果を独立に確認したものではありません。
 - **[Cyber-Frost-35B-FP8](models/other/blackfrost-ai-cyber-frost-35b-fp8.md)** ⚑
   - 配布者は本モデルをCyber-Frost-35BのBlock-FP8量子化版として説明しています。モデルカードにはTransformers、vLLM、SGLang、Docker Model Runnerでの利用方法が掲載されています。配布者は評価結果と実行速度も報告していますが、これらは独立測定ではありません。
 - **[Dark-Frost-35B](models/other/blackfrost-ai-dark-frost-35b.md)** ⚑
@@ -3056,6 +3084,8 @@
   - Qwen4-35B-A3Bの非一様量子化GGUFを4種類（IQ2_S、Q2_K_XL、IQ3_XXS、IQ3_S）提供する。配布元の説明では、IQ3_XXSは平均3.25 bit/weight、IQ3_Sは3.50 bit/weight。モデルカードには画像入力用のvision projectorも案内されている。
 - **[Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF](models/other/soyaakinohara-qwen4-35b-a3b-uncensored-ja-fixed-mxfp4-gguf.md)** ⚑
   - 配布者は、本モデルを日本語回答とツール呼び出し向けに調整したQwen4-35B-A3BベースのGGUFと説明しています。画像入力用のmmprojファイルも別途配布され、llama.cppでの画像入力例が記載されています。配布者による小規模なツール形式テストは6/6通過との報告ですが、一般的なベンチマークではありません。
+- **[Raon-1 nano](models/other/krafton-raon-1-nano.md)** ⚑
+  - KRAFTONのモデルカードでは、Raon-1 nanoを指示追従、会話文脈の維持、ツール呼び出し向けの韓国語・英語対応モデルと説明している。密モデルで、主モデルは合計3.1Bパラメータ（うち層ごとの埋め込みが1.5B）、チェックポイントにはMTPモジュール55Mを含む。最大262,144トークンのコンテキスト長を掲げ
 - **[Ripple-65B Preview](models/other/ricursiveai-ripple-65b-preview.md)** ⚑  freemium / Ricursive Intelligence（ricursiveAI）
   - ローカル serving: リポジトリ同梱の inference/server/serve.py（SGLang 0.5.19 ベース）で OpenAI 互換の /v1/chat/completions を立てられる。tools / tool_choice による関数呼び出し、message.reasoning_cont
 - **[SargeDev/Arete-27B-Uncensored](models/other/sargedev-arete-27b-uncensored.md)** ⚑  free / SargeDev
@@ -3118,7 +3148,7 @@
 - **[lucidml/gta](models/video-gen/lucidml-gta.md)**
   - 公式モデルカードによると、開始画像1枚とキー入力から動画を1フレームずつ生成し、ブラウザーへ配信する対話型ワールドモデル。GTAモデルにはテキスト入力がなく、ゲームエンジンではなくモデルがフレームを生成すると作者は説明している。実用性能や再現性は独立検証していない。
 
-### 画像生成・編集（14）
+### 画像生成・編集（16）
 
 - **[AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF](models/image-gen/atomicchat-qwen-image-2.1-turbo-uncensored-gguf.md)** ⚑
   - Qwen-Image-2.1-Turbo向けのQwen3-VL-8B-InstructテキストエンコーダーをGGUF形式で配布。モデルカードはstable-diffusion.cppでのローカル画像生成と、llama.cppでエンコーダーをチャットモデルとして使う方法を掲載している。作者によれば変更したのはエンコーダー
@@ -3130,12 +3160,16 @@
   - テキストプロンプトから画像を生成する（モデルカードの例は1024×1024、4ステップ、guidance_scale=1.0）。
 - **[G-STAR](models/image-gen/dagroup-pku-g-star.md)** ⚑
   - 公式READMEは、テキストからの画像生成、指示による画像編集、画像理解、事前学習とSFTを説明している。Hugging Face配布には生成モデル、編集モデル、tokenizer、対応リファイナーなどがある。
+- **[HotaruBreedAnima v3.0](models/image-gen/jujohotaru-breedseriesforanima.md)** ⚑
+  - Animaベースのチェックポイントで、二次元イラスト生成向け。Basic、Soft、Animeの3種類が公開されています。作者は、複数の自作LoRAをマージして画質・色味・陰影・目の形などを調整したと説明しています。画風が強く固定され、プロンプトで画風を変える効果は限定的との注意もあります。
 - **[Lyricccco/FLUX.2-klein-base-9B-TailSteer](models/image-gen/lyricccco-flux.2-klein-base-9b-tailsteer.md)** ⚑  free / Lyricccco
   - FLUX.2 klein Base9BにTailSteerを適用した画像編集重み。
 - **[Lyricccco/Qwen-Image-2.1-TailSteer](models/image-gen/lyricccco-qwen-image-2.1-tailsteer.md)** ⚑  free / Lyricccco
   - Qwen-Image-2.1にTailSteerを適用した反復画像編集重み。
 - **[MOSS-Image LoRA Archive（Civitai日次スクレイプ）](models/image-gen/mossloras-moss-image-lora-archive.md)** ⚑  free / mossloras
   - MOSS-Image 向けのLoRAを、Civitaiから日次で集めてHugging Faceに置いているアーカイブ。
+- **[MiniMax-H3-Image](models/image-gen/minimaxai-minimax-h3-image.md)**
+  - 公式モデルカードは、テキストからの画像生成と、1枚以上の参照画像を使った画像編集に対応すると説明しています。参照画像は最大16枚で、約4–20MPの画像を扱い、約16MPで最良の結果を得られるとしています。高い指示追従性や出力品質に関する記述は配布者の説明です。
 - **[MiniMaxImage_hdr_diffusers_vae](models/image-gen/felldude-minimaximage_hdr_diffusers_vae.md)** ⚑
   - MiniMax-H3の画像再構成・強調向けHDR VAEとして配布されている。モデルカードは、ベースVAEとの比較で勾配エネルギーや高周波成分の保持が増えたと説明する一方、画素誤差や色差はベースVAEの方が小さいと報告している。これらは配布者掲載の評価結果であり、独立検証済みの効果ではない。
 - **[P-Q-Image-2.1-Remove-Object-Comfy](models/image-gen/prunaai-p-q-image-2.1-remove-object-comfy.md)** ⚑
@@ -3149,12 +3183,14 @@
 - **[sensenova/SenseNova-U1.5-8B-MoT-TailSteer](models/image-gen/sensenova-sensenova-u1.5-8b-mot-tailsteer.md)** ⚑  free / sensenova
   - SenseNova-U1.5-8B-MoTにTailSteerを適用した画像編集重み。
 
-### 音声・TTS（12）
+### 音声・TTS（15）
 
 - **[ACE Music V1 Flash](models/tts-audio/ace-music-ace-music-v1-flash.md)** ⚑
   - 説明文と任意の歌詞から、最大10分・48 kHzステレオの楽曲を生成するモデルとして紹介されている。歌唱またはインストゥルメンタルに対応し、ABC記譜による旋律・コードの作成や、既存曲のカバー機能もREADMEに記載。
 - **[Cohere Transcribe 2 Nano](models/tts-audio/coherelabs-cohere-transcribe-2.0-nano.md)**
   - Cohere Labsのモデルカードによると、450Mパラメータの音声認識モデルで、音声の文字起こし、言語の自動検出または指定、逐語（フィラーや繰り返しを保持）・整文モード、単語単位のタイムスタンプ、既存テキストの強制アラインメントに対応する。音声はファイル、URL、16 kHzモノラル配列で入力でき、長さが35秒を超
+- **[Confucius4-R2T2](models/tts-audio/netease-youdao-confucius4-r2t2.md)** ⚑
+  - 公式モデルカードによると、中国語・英語を主対象とするストリーミング音声認識モデル。認識結果の確定済み接頭辞を後から書き換えない方式と、80 ms〜2 sのデコードチャンクを説明している。作者はリアルタイム字幕や後続処理でテキスト修正によるちらつきを減らせると述べているが、ここでは独立実測として扱わない。
 - **[Haas-ja-v1.0](models/tts-audio/third-intelligence-haas-ja-v1-0.md)**  free / Third Intelligence
   - **日本語音声認識（ASR）モデル**。NVIDIA Parakeet-TDT 系の構成（FastConformer エンコーダ＋ TDT デコーダ）で、予測ネットワークの LSTM を **Kimi Delta Attention（KDA）** に置き換えている。
 - **[Haru-122B-A10B-Preview](models/tts-audio/higurashi-ai-haru-122b-a10b-preview.md)** ⚑
@@ -3163,6 +3199,10 @@
   - 音声を聞きながら音声とテキストを同時に生成する全二重の音声対話モデル。公式モデルカードは7.5 Hz（約133 msごと）の処理、連続音声表現、キャラクターカードと参照音声による制御を説明している。作者は低遅延・多言語対応を掲げている。
 - **[Mach Boom](models/tts-audio/syzygyresearch-mach-boom.md)** ⚑
   - 英語テキストから音声を合成するTTSモデル。作者のモデルカードでは、Mach BoomをPhonon 31mを3.5 bits per weightで圧縮したモデルと説明し、18.2 MB、単一CPUコアで実時間の8〜10倍の合成速度を掲げています。モデルカード内の比較試験では、250件の英語テスト文に対する単語誤り率
+- **[Mithi v1 Flash](models/tts-audio/oomni-mithi-v1-flash.md)** ⚑
+  - テキストから音声を合成するモデル。モデルカードは11言語（ヒンディー語、英語、ベンガル語、グジャラート語、カンナダ語、マラヤーラム語、マラーティー語、オディア語、パンジャーブ語、タミル語、テルグ語）、Satvik（男性）とCharvi（女性）の2音声、24 kHzモノラル出力を記載。モデルカード記載の制限として、抑揚や
+- **[Zyphra/ZONOS3-Mini](models/tts-audio/zyphra-zonos3-mini.md)** ⚑
+  - テキストからの音声合成、音声サンプルまたは話者埋め込みを使った声のクローン、年齢・アクセント・声質・感情・話速・発話スタイルの制御を提供するとモデルカードは説明しています。カードでは43言語対応を掲げ、日本語を含めています。これらは配布元の説明であり、ここでは出力品質やリアルタイム性能を独立測定していません。
 - **[adventists-ai/Sophon-Realtime-32B-Flash](models/tts-audio/adventists-ai-sophon-realtime-32b-flash.md)** ⚑  free / adventists-ai
   - Sophon-Realtimeの32B-Flash重み。共通32B brainに軽量な別音声モデルを組み合わせる低遅延版。
 - **[adventists-ai/Sophon-Realtime-32B-Tag](models/tts-audio/adventists-ai-sophon-realtime-32b-tag.md)** ⚑  free / adventists-ai
@@ -3176,8 +3216,10 @@
 - **[spybyscript/scyllasband](models/tts-audio/spybyscript-scyllasband.md)** ⚑  free / spybyscript
   - 発話と歌唱をdelivery_modeで切り替えるScylla's Bandの音声重み。14声と発話の多言語・歌唱の英語対応を案内。
 
-### 3D・モーション（6）
+### 3D・モーション（7）
 
+- **[CCORE GLB-3D-Coder 1.7B](models/3d-motion/ccore-qwen3-1.7b-glb-3d-coder.md)** ⚑
+  - 作者の説明では、自然言語で3Dアセットを指定すると、インタラクティブなプレビューとGLB書き出しボタンを含むThree.jsのHTMLを生成する。生成したGLBをGodotなどの3Dエディタに取り込む用途。出力品質やエディタ上での利用可能性は独立検証していない。
 - **[Direct3D-v3](models/3d-motion/comfy-org-direct3d-v3.md)** ⚑
   - ComfyUI向けに再パッケージされたDirect3D-v3モデル。ページはImage-to-3Dモデルとして分類している。
 - **[Idol](models/3d-motion/speridlabs-idol.md)**  free / speridlabs
@@ -3191,7 +3233,7 @@
 - **[facebook/sam-3d-body-dinov3](models/3d-motion/facebook-sam-3d-body-dinov3.md)** ⚑  free / facebook
   - SAM3D BodyのDINOv3系重み。単画像の体・足・手を含む人体メッシュ推定に用いる。
 
-### コーディングエージェント（6）
+### コーディングエージェント（7）
 
 - **[Amazon Ergo](models/coding-agent/amazon-fmr-ergo.md)** ⚑
   - Amazon FMRはErgoをソフトウェア開発とエージェント型ワークフロー向けのオープンウェイト言語モデルと説明している。総パラメータ1.1兆、トークンあたり有効パラメータ550億のMoEで、コンテキスト長は1,048,576トークン、最大出力は131,072トークン。モデルカードには、画像・スクリーンショット・図表
@@ -3205,6 +3247,8 @@
   - 配布者は、Qwen4-35B-A3BをFable 5のコーディング・デバッグ軌跡でファインチューニングしたGGUFモデルと説明している。GGUFはQ8_0からIQ2_XXSまで7種類。llama.cppの--ple対応ビルドで動かす手順が掲載され、OpenAI互換サーバー経由でコーディングエージェント等から使う設定例も
 - **[Swift Qwen4-35B-A3B](models/coding-agent/ukisai-swift-qwen4-35b-a3b.md)** ⚑
   - Qwen4-35B-A3Bを基にした推論効率化モデル。作者のモデルカードでは、Terminal-Bench 2.1、DeepSWE v1.1、LiveCodeBench、AIME 2026などの評価結果と、評価時の思考トークン数を掲載しています。これらは作者による評価値で、独立実測を示すものではありません。
+- **[Voltron-1.1 Mini](models/coding-agent/akahsizrr-voltron-1.1-mini.md)** ⚑
+  - 配布者は、数学・オリンピック問題、Pythonおよび競技プログラミング、指示追従向けのモデルと説明している。モデルカードにはAIME 2026、HumanEval、LiveCodeBench、IFEval、GPQA Diamondの評価値が掲載されている。これらは配布者の報告値で、独立検証結果ではない。
 
 ### RAG・検索（3）
 
@@ -3231,6 +3275,11 @@
 
 - **[Juggernaut Moss V1](models/image-generation/juggernaut-moss-v1.md)** ⚑
   - ポートレート・シネマティックシーンの生成
+
+### プロンプト（デザイン/UI）（1）
+
+- **[Gemma4-for-MiniMax-H3-Prompt-Extend](models/prompt-design/wuli-art-gemma4-for-minimax-h3-prompt-extend.md)** ⚑
+  - 公式モデルカードでは、Gemma4-12B-ITをMiniMax-H3向けにファインチューニングしたプロンプト拡張モデルと説明されている。FL2VAとRef2VAの入力形式に対応し、指示とタスク文脈を映像・音声生成向けの記述に整理する。カードが説明する拡張対象には、シーン、動作、カメラ移動、時間変化、音の記述や、参照素
 
 ## 記事（596）
 
@@ -4044,6 +4093,7 @@
 - [Animatica Marionette – 手足をドラッグするだけで全身のポーズを調整！Blender・Maya用アニメーション編集ツール](articles/2026-12-07-author-animatica-marionette-blender-maya.md) — unverified / 記事の7分20秒対1分18秒は、公式製品ページが操作回数と各操作の割当時間から算出した推定値で、独立した実作業時間の測定ではない。
 - [Astraでキャラクター動画からゲーム用アニメーションを作る手順](articles/2026-12-13-author-astra.md) — unverified / 投稿者はAstraが全工程を実行できると述べているが、Astra・H3・AnyMoveを組み合わせた動作、必要なGPU条件、ゲームへの取り込み結果は独立確認していない。
 - [Blender](links/3d-motion/blender.org-blender.md) — unverified / Blender 自体は GPL の無料ソフトで、モデリング/レンダー/Python API は公式で確認済み。ただし投稿の『瓶・液体・金キャップ・ロゴを全部コードから』は投稿の主張で、.blend も生成スクリプトも配布されていないため再現性は未検証。動画は 1440x1800 の1フォーマットで、16:9/9:16/1:1 の3形式は UI 上は終盤 6/6 で完了表示になるが、実ファイルは確認できない。『GPU from 2016』は画面内の GTX 1050 Ti 表記で、実測ではない。投稿の $1,500–5,000 も未検証。
+- [CCORE GLB-3D-Coder 1.7B](models/3d-motion/ccore-qwen3-1.7b-glb-3d-coder.md) — unverified / Reddit投稿ではearly test checkpointで一部プロンプトの再試行が必要と作者が述べているが、現在のモデルカードはfinal checkpointと記載している。投稿後に更新されたチェックポイントを対象とする。モデルの出力品質やGLBの実用性は独立検証していない。
 - [Cascadeur AI inbetweening](articles/2026-11-09-cascadeur-ai-inbetweening-introduction.md) — unverified / AI計算のトークン不要とソフト全体の無料性は別。Indie月1280円・Pro5280円は原チェック時の年払い表示で現行価格は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Charakuru→Blender→C4D MCP→Octaneトゥーン制作例](articles/2026-11-09-topic-seventhgraphics-charakuru-octane.md) — unverified / C4D MCP部分の配布物と公開手順は未確認。画像で制作例が見えることと、手順全体の再現性は別。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [DiMocap AGI](links/3d-motion/https-www.dimocap.com-en-agimocap.html.md) — unverified / 精度1mm・遅延0.01s・30〜60fpsはベンダー申告。Standard2ヶ月50ドル〜永久1100ドル等は原チェック時で現行価格未確認。未導入。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -5082,6 +5132,7 @@
 - [Qwen4-35B-A3B Fable-5 Coding Distill (GGUF)](models/coding-agent/banyohavlusu23-qwen4-35b-a3b-fable-5-coding-distilled-gguf.md) — unverified / 学習データ・蒸留内容・能力向上の主張、および推奨ハードウェア構成は配布者の記述で、独立した再現確認はない。カード本文は35B totalと説明する一方、Hugging Faceのモデル情報欄は36B paramsと表示しており、パラメータ数の表示に差がある。
 - [Swift Qwen4-35B-A3B](models/coding-agent/ukisai-swift-qwen4-35b-a3b.md) — unverified / 性能および思考トークン削減の数値は作者が公開した評価です。評価条件とログの公開は確認しましたが、独立した再現結果は確認できていません。
 - [Turn Inspector](links/coding-agent/aitmpl.com-turn-inspector.md) — unverified / 確認できたこと: aitmpl.com の製品ページ（HTTP 200）に仕様・オプション・導入コマンド・バージョン要件が記載され、配布リポジトリの README と一致する。デモ動画を取得してフレームを確認し、右側ペインに「Context window 58.5k / 1.0M 6%」と system / earlier / new / output の内訳バー、#1 answer 54.1k / #2 1x Read 54.2k / #3 answer 58.5k のようなターン行が実際に映っていることを目視確認した。未確認のこと: トークン削減などの効果数値は存在せず、著者の「重くなった原因を勘で探さずに済む」という主張のみ。Claude Desktop のサイドパネル表示とバージョン範囲（2.1.287+ で既定有効、2.1.259〜2.1.286 は環境変数が必要）はドキュメント記述のみで、当環境では実機検証していない。本 Mod は表示・観測専用でコンテキストを減らす機能はない。
+- [Voltron-1.1 Mini](models/coding-agent/akahsizrr-voltron-1.1-mini.md) — unverified / 実機での動作・必要VRAMは未確認。モデルカードは`trust_remote_code=True`を指定する手順を示している。ベンチマーク値は配布者による評価報告で、独立実測ではない。
 - [grok-x](entries/coding-agent/stat-guy-grok-x.md) — unverified / READMEはGrok-nativeとClaude Codeの両方を記載していますが、利用できる機能は実行環境や指定ツールに依存します。 GitHub APIでライセンスを確認できていません。
 - [Langfuse](entries/eval/langfuse-langfuse.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [promptfoo](entries/eval/promptfoo-promptfoo.md) — unverified / 有効性の数値（README の「10M+ users」等）はベンダー自己申告で、独立検証や本環境での再現はしていない。導入・eval・redteam の実行も未実施。Community の red teaming は月10k probes 上限で、SonarQube 出力・チーム共有・カスタムプラグイン・RBAC/SSO・監視は Enterprise 限定（公開価格なし、Custom 見積り）。LLM 採点の assertion は確率的で、しきい値・grader・--repeat の調整が必要。red team の検出結果は誤検知を含む前提で人間が triage する必要がある。README は OpenAI 傘下であることを明記しており、今後のライセンスや提供形態の変更リスクは残る。redteam は有害出力を誘発しうるため、管理下のアプリ以外には使わない。
@@ -5242,6 +5293,7 @@
 - [ChatR Labs Uncensored Omni — Quantized](models/image-gen/chatrlabs-qwen-image-2.1-uncensored-omni-quantized.md) — unverified / 4.47 GBはQ4_K_M変換器ファイルのサイズであり、モデル一式の容量ではない。テキストエンコーダー、プロセッサー、VAEは含まれず、ベースリポジトリから別途用意する必要がある。利用料金、アクセス条件、動作条件は構成に依存するため、投稿の「制限なし」「費用不要」は一般条件として確認できない。配布元記載の利用許諾はQwen Research License Agreementで、別途許諾がない限り非商用の研究・評価用途に限定。
 - [Clipdrop](links/image-gen/https-clipdrop.co.md) — unverified / 無料20回/24h・Pro月15ドルは2026-11-08の確認記録。現行枠と有料条件は未確認。画像処理品質の実行確認なし。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [G-STAR](models/image-gen/dagroup-pku-g-star.md) — unverified / Hugging FaceのMIT表記と同配布物のLICENSEは確認できるが、モデル重み自体へのライセンス適用範囲は資料から切り分けられない。
+- [HotaruBreedAnima v3.0](models/image-gen/jujohotaru-breedseriesforanima.md) — unverified / LoRA互換性向上や画質等の調整・改善は作者の説明であり、独立した性能検証結果ではありません。実用時の再現性は未確認です。利用条件はCircleStone Labs Non-Commercial License v1.2に従い、非商用・非本番用途に制限されます。
 - [Image Orchestrator 画像解析・ComfyUI再現探索アプリの制作事例](articles/2026-11-09-https-x.com-proto_jp-status-2119037274721866066.md) — unverified / DGX Spark上の個人構成でコード・利用URLは未公開。LPIPS目標未達等も表示され、UIや作者所感は再現品質の保証ではない。サービス停止の発言あり。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Krea](links/image-gen/https-www.krea.ai.md) — unverified / 一覧への掲載は第三者の利用実証ではない。有料機能・商用条件・入力画像の扱いを契約前に確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Lyricccco/FLUX.2-klein-base-9B-TailSteer](models/image-gen/lyricccco-flux.2-klein-base-9b-tailsteer.md) — unverified / ライセンスotherで基底モデル条件を継承。10ターン後の保持改善は作者ベンチであり独立追試なし。具体的なVRAM要件は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -5593,6 +5645,8 @@
 - [Abiray Qwen4-35B-A3B Uncensored Abliterated i1 GGUF](models/model-serving/abiray-qwen4-35b-a3b-uncensored-abliterated-i1-gguf.md) — unverified / 投稿者が紹介する70問の比較スコアと評価条件は、対象モデルのモデルカードでは確認できず、ここでは裏付けられていない。モデルカード中の上流モデル評価値はOpenUncensoredによる別モデルの報告であり、このGGUF版の独立実測ではない。必要な実メモリ量は利用環境や設定による。
 - [Adaptive-Looped-Qwen4-35B-A3B](models/model-serving/rapid-mlx-adaptive-looped-qwen4-35b-a3b.md) — unverified / 性能・メモリ使用量・互換性などの数値はモデルカード上の配布者の報告で、独立した再現確認は未確認。利用者側の環境での実用性も未確認。READMEに対応自然言語の明記がなく、日本語対応は不明。
 - [Adaptive-Looped-Qwen4-35B-A3B-4bit-MLX](models/model-serving/rapid-mlx-adaptive-looped-qwen4-35b-a3b-4bit-mlx.md) — unverified / モデルカード記載のベンチマーク、性能・メモリ値、動作条件は独立に検証していない。実用時の再現性は未確認。
+- [AtomicChat Arete-27B GGUF](models/model-serving/atomicchat-arete-27b-gguf.md) — unverified / unverified。量子化の一致率・ファイルサイズなどの数値は配布者AtomicChatによる測定報告で、独立実測ではない。実用時の性能や手元の環境での再現性は未確認。必要メモリはコンテキスト長などでも変わる。
+- [AtomicChat Qwen4-35B-A3B Uncensored GGUF](models/model-serving/atomicchat-qwen4-35b-a3b-uncensored-gguf.md) — malicious, unverified / 配布者は有害な合成要求に対する回答例を掲載し、違法薬物の合成経路、開始物質、試薬を含む回答を報告している。拒否挙動を変えたモデルとして説明されている。 v6とRepair LoRAの比較は配布者による2,400組の比較。出力トークン数と完了時間の差は報告されているが、精度差の95%区間は全形式でゼロを含む。vision品質は編集済み重みで未検証。投稿にあるStrata Loopの15〜20%向上は、この配布物の効果として確認できない。
 - [Blackfrost-AI/Cyber-Frost-35B](models/model-serving/blackfrost-ai-cyber-frost-35b.md) — unverified / 評価値・速度・更新の性能効果は配布者の報告であり、独立検証していない。
 - [Boole-32B-A2.5B-Preview-GGUF](models/model-serving/precision-numerics-boole-32b-a2.5b-preview-gguf.md) — unverified / RTX 5090での評価・速度は配布者Precision Numericsの報告で、独立した再測定ではありません。実機での動作および実用性・再現性は未確認です。公式カードは専用フォークとboole-demoを使うCUDA GPU環境を必要条件とし、stock llama.cppでは未対応と記載。一方、カード上部の自動生成利用案内は標準llama.cppやvLLMなども提示しており、モデル固有のQuick Startとの適用範囲が一致しないため、記載した導入手順は専用フォークを使うQuick Startに限定しています。必要VRAMは明記されていません。
 - [BotPsy-0.8B](models/model-serving/qvac-botpsy-0.8b.md) — unverified / 作者は研究・教育用途を掲げ、高リスク用途や金銭・個人情報・健康などを扱う用途を意図していないと記載。言語評価とベンチマーク結果は作者報告で、日本語の対応は明記されていない。利用時はモデルカードと同梱ライセンス条件を確認すること。
@@ -5603,27 +5657,38 @@
 - [DeepSeek-V4-Flash-0731-MaxQ-v4-64GB-CPU-GGUF](models/model-serving/synchopate-deepseek-v4-flash-0731-maxq-v4-64gb-cpu-gguf.md) — unverified / 作者はZen 5 16コア・GPUなしの速度を報告しているが、独立した実機検証ではない。モデルカードはCPU実行に空きRAM 61 GiB以上を目安として記し、60 GiB制限下ではページ再読込が発生すると説明している。
 - [DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF](models/model-serving/mradermacher-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic-gguf.md) — unverified / 投稿にあるPocketPal AIでの検索・ダウンロード手順、スマートフォンでの動作、オフライン利用はこのモデルカードで確認できず、未検証。必要なメモリや対応端末も不明。作者のモデルカードはこの配布物を「static quants」と記載し、モデルツリーではQwen3.5-4B系を基にした系譜を示している。投稿の「DeepSeek V4 Pro 4B」という呼び方だけでは元のDeepSeek V4 Proそのものとは確認できない。
 - [Edge0-145B · Q3_K](models/model-serving/edge0-edge0-145b-q3k.md) — unverified / 速度・ベンチマーク値は配布者の報告です。ライセンスの適用範囲と商用利用条件は、Edge0およびQwen由来部分それぞれのライセンス本文で確認してください。
+- [GLM-5.3-Flash hand-mixed GGUF（AJ-IQ2_XXS／AJ-IQ3_XXS）](models/model-serving/aj9o9-glm-5.3-flash-gguf.md) — unverified / README記載の速度・品質評価は配布者による測定・主張で、独立検証は未確認。AJ-IQ3_XXSは配布者もベンチマーク未実施としている。READMEの言語メタデータは英語・中国語だが、日本語対応の有無は記載から確認できない。
+- [GameDecider v0.1 (Ettin-400M)](models/model-serving/holdoutlabs-gamedecider.md) — unverified / 性能、精度、レイテンシ、評価値は作者による報告で、独立実測ではありません。評価セットは非公開と記載されています。実用時の精度やしきい値の適合性は利用者側の質問で確認されていません。
 - [HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive](models/model-serving/hauhaucs-gemma-4-e4b-uncensored-hauhaucs-aggressive.md) — unverified / 「0/465 Refusals」は配布者の自己申告で、評価条件や独立検証は確認できない。ページ本文は4B parametersと記す一方、Hugging Faceのモデル情報表示は8B paramsとしており、パラメータ数の表示に食い違いがある。
+- [Hyperflare MoE Offload Predictors](models/model-serving/local-inference-lab-hyperflare-offload-predictors.md) — unverified / 性能値と完全常駐実行との数値的同等性は配布者の記載であり、独立した再現確認はしていない。対応条件は対象モデル・GPU世代・量子化形式ごとに限定される。
 - [ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF](models/model-serving/ista-daslab-qwen3.8-flash-next-gsq-rco-gguf.md) — unverified / Unsloth版との性能比較は個人の感想で独立測定なし。量子化方式と条件の違いをファイルサイズだけで評価しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [LLM推論システムを段階的に自作して学ぶ手順](articles/2026-12-13-author-llm.md) — unverified / 投稿の提案に沿った実装の実用性・再現性は未確認。リンク先のPageServeリポジトリは別資料としてREADMEを確認したが、投稿の学習手順自体の検証には用いていない。
+- [Ling-3.2-air-GGUF](models/model-serving/bartowski-ling-3.2-air-gguf.md) — unverified / 投稿の「64GiBあれば運用可能」は配布ページで確認できず、IQ3_XXSのファイルサイズ55.67GBだけではKVキャッシュ等を含む実行時の必要メモリは確定しない。投稿の「124B-A5.5B」と異なり、配布ページ記載の元チェックポイントのパラメータ数は128B。
 - [Ling-3.2-flash](models/model-serving/inclusionai-ling-3.2-flash.md) — unverified / ベンチマーク値と性能評価は配布者のモデルカード記載。独立した再現性・実用性能は未確認。1Mトークン構成の推奨環境として大容量GPU複数枚が示されている。
 - [LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers](articles/2026-11-03-minsoo-cheong-sungjoo-yoo-loopvq-sub-1-bit-kv-cache-quantization-for-looped-transformers.md) — unverified / 評価値は著者の報告。独立再現、評価対象外のモデルや実行環境への一般化、依存コンポーネントとモデル重みの個別利用条件は未検証。
 - [Looped-Qwen4-35B-A3B v2.2](models/model-serving/sliderforthewin-looped-qwen4-35b-a3b.md) — unverified / 投稿にあるDMTPモデル、600MB、推論速度2.5倍という説明はこの対象モデルの情報ではない。対象モデルカードではv2.2の通常設定におけるstock xhighとの総合精度は統計的に同等と報告され、初期v1.0の単一seedでの大幅向上は分散と出力上限の影響だったと訂正されている。カード掲載の評価値・実行例は作者側の報告であり、この審査では独立に再現していない。
+- [Mubit-Qwen4-35B-A3B-NGram-Memory-512](models/model-serving/mubitlabs-mubit-qwen4-35b-a3b-ngram-memory-512.md) — unverified / 評価値は配布者のモデルカードに記載された報告で、独立した再現・検証は未確認。公開された評価データと全条件の詳細も確認できていない。
 - [NVIDIA API Catalog / NIM無料推論エンドポイント](links/model-serving/https-build.nvidia.com.md) — unverified / 無料は試用エンドポイントの提供条件であり無制限・恒久無料ではない。カード不要とレート制限は未確認。API呼び出しはしていない。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [NVIDIA Qwen3.8-27B-NVFP4-QAD](models/model-serving/nvidia-qwen3.8-27b-nvfp4-qad.md) — unverified / 投稿の配布ファイル19.9GBという値は、確認したモデルカード本文では確認できなかった。実際のVRAM要件や短いcontextでの具体的な運用条件も明記されておらず、投稿のVRAM別適合性は未確認。モデルカードのベンチマークはNVIDIAによる評価で、独立実測ではない。
+- [Nex-N2.6](models/model-serving/nex-agi-nex-n2.6.md) — unverified / 性能値と内部評価はNex-AGIによる報告で、独立検証ではない。321B規模のモデルを実際に動かせるハードウェア構成や必要メモリは、このページの記載からは確定できない。
+- [Obit Mallard 1.0-27B](models/model-serving/obitresearch-obit-mallard-1.0-27b.md) — unverified / 262K時のメモリ値やベンチマークは配布者による報告で、独立した再現確認はしていない。RTX 30/40系などのコンシューマーGPUでの実測は配布ページ上で未確認。多言語品質も未測定で、日本語対応は不明。GGUFは通常版llama.cppでは動かず、配布者のMallard対応ビルドが必要。
 - [OrcaRouter Qwen4-35B-A3B-abliterated](models/model-serving/orcarouter-qwen4-35b-a3b-abliterated.md) — unverified / 拒否率・過剰拒否率・一般能力に関する数値は配布者による評価報告で、カード記載の限定されたプロンプト集合、単純なルールベース判定などの条件に基づく。コーディング、エージェント、長文脈、視覚、MTP推測デコードは未測定とカードに記載。記載手順の実用性・再現性は独立確認していない。ローカル実行にはBF16重み113.7 GBに加えて実行環境等が必要だが、最低VRAM要件はカードから確定できない。
 - [OrcaRouter Qwen4-35B-A3B-abliterated-GGUF](models/model-serving/orcarouter-qwen4-35b-a3b-abliterated-gguf.md) — unverified / README記載の拒否率・能力評価はBF16版を対象としており、このGGUFビルドでの拒否率や能力を示す実測ではない。README自身も、長文脈での忠実度、コーディング・エージェント評価、NVIDIA以外での速度は未測定とし、CPU・Apple Metalでは未実行としている。
 - [Qwen3.8-27B QSA（Q8_0 GGUF + ネイティブランタイム）](models/model-serving/higa2515-qwen3-8-27b-qsa-gguf.md) — unverified / prefill約2倍・decode 45+ tok/s は作者のX投稿の数値で、モデルカードに計測条件の記載が無い。stock llama.cpp では動かず、同梱の改造ランタイム（Linux x86_64 / sm70）か自前ビルドが必須。
 - [Qwen3.8-Flash-Next量子化乗り換え体験と比較条件](articles/2026-11-09-https-x.com-sasasin_net-status-2118729264149491929.md) — unverified / ファイルサイズ差は確認記録があるが、同程度の性能やVRAM配置改善は同一条件の推論追試なし。名称のQwen3.8表記は原資料どおり。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Qwen4-28B-A3B-ja-clean-GGUF](models/model-serving/satost112-qwen4-28b-a3b-ja-clean-gguf.md) — unverified / 評価値およびGPUメモリ使用量は配布者の報告で、独立検証はしていない。レポートのメモリ値はNVIDIA H200上の計測値として記載されている。16GB機での実際の動作はハードウェアや設定に依存する。
 - [Qwen4-35B-A3B](models/model-serving/qwen-qwen4-35b-a3b.md) — unverified / 投稿にある4GB・6GB・8GB VRAMでの動作は公式モデルカードで確認できず、必要VRAMは量子化形式、コンテキスト長、推論エンジン等に依存するため不明。
+- [Qwen4-35B-A3B for Strata](models/model-serving/strata-engine-qwen4-35b-a3b-strata.md) — unverified / 投稿者はLoopで出力品質が約15～20%向上すると述べていますが、モデルカードの36プロンプト試験ではLoopの品質はほぼ同等で、M5 Maxでは生成速度が約3分の1低下したと記載されています。結果は限定された試験であり、一般的な性能向上は確認できません。Loopの対応条件はStrataの版・モデル構成・GPUに依存します。
 - [Qwen4-35B-A3B-Enpitsu-JA-GGUF](models/model-serving/yasono-enpitsu-qwen4-35b-a3b-enpitsu-ja-gguf.md) — unverified / 作者による評価はllama.cpp・思考なし・RTX 5090での参考値で、混入抑制は完全ではない。長文脈、画像理解、日本語・英語以外の言語は十分に測定されていない。再現性・実用上の効果は独立確認されていない。モデルカードは最新版として別リポジトリのv2を案内しているが、本候補の説明は指定された元リポジトリの記載に限定した。
 - [Qwen4-35B-A3B-LangCohesive-v3.7](models/model-serving/pentacoxian-dev-qwen4-35b-a3b-langcohesive-v3.7.md) — unverified / カード記載の評価・改善結果は作者の報告で、独立した再現確認はしていない。長い英語のシステムプロンプトでは内部の<think>が英語になる場合があり、英単語を含む短い入力では回答言語が不安定になり得るとカードに記載。
 - [Qwen4-35B-A3B-OBLITERATED](models/model-serving/obliteratus-qwen4-35b-a3b-obliterated.md) — unverified / 配布者が報告するベンチマーク値・拒否率・改変効果は独立検証していない。必要なハードウェア条件や実運用での再現性も確認できていない。
 - [Qwen4-35B-A3B-Tarkh-Mobile-GGUF](models/model-serving/rtorney-qwen4-35b-a3b-tarkh-mobile-gguf.md) — unverified / 投稿の「RTX 4060 Ti 8GBで74.2 tok/s」「llama.cpp比2.6倍」「精度損失なし」は、このモデルカードの記載では確認できない。カード記載のTarkh v1.3.1 GGUFはlegacy版で、カードは新規導入にはv2.1の.native形式を案内している。投稿のAtomic Chat手順や8GB GPUでの適合性は本モデルカードから確認できない。
 - [Qwen4-35B-A3B-UNCENSORED-GGUF](models/model-serving/dealignai-qwen4-35b-a3b-uncensored-gguf.md) — unverified / READMEのライブ検証・性能記述は配布者による報告で、この確認では独立に再現していない。必要な実行環境や十分なメモリ量は実行構成に依存する。第三者ホスト型推論サービスには別途書面合意が必要とREADMEに記載。
 - [Qwen4-35B-A3B-dmtp](models/model-serving/piggy12-qwen4-35b-a3b-dmtp.md) — unverified / 投稿の「最大2.5倍」等の性能値は投稿者の主張であり、独立実測として確認していない。モデルカードは公開ランタイムのGPUエンドツーエンド検証が進行中で、性能最適化中と記載。利用時は対象GPU・チェックポイント・設定で正しさと性能を検証する必要がある。
+- [SC117 Qwen4-35B-A3B Abliterated Strata](models/model-serving/sc117-qwen4-35b-a3b-abliterated-strata.md) — unverified / 実行結果や効果は独立検証していない。モデルカードはBalanced-v3の一部チェックを少数サンプルでの自己報告として示し、Vision・MTP・Loopはv3上でエンドツーエンド再検証していないと明記している。VRAM目安は長文脈の保証ではない。カードの英語・中国語タグだけでは日本語の対応可否は確認できない。
 - [SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF](models/model-serving/sc117-qwen3.8-flash-next-gsq-rco-abliterated-gguf.md) — unverified / 投稿文の「完全無料」「登録・カード不要」はこのモデルカードでは確認できない。モデルカードは拒否方向を除去し、信頼できる組み込みガードレールがなく有害・違法・危険な要求に応じる可能性があると説明している。挙動確認は配布者による小規模なスポットチェックのみで、大規模評価ではない。性能値もStrata上のデュアルGPU構成による配布者の報告で、llama.cpp等の性能を示すものではない。実用・再現性は未確認。
 - [Sico-GUI-4B](models/model-serving/microsoft-sico-gui-4b.md) — unverified / 公式モデルカードによると評価はAndroidWorldのみで、他のアプリや実機での動作はベンチマークされていない。複数ステップの操作では誤りが累積し、画面の誤読や完了誤判定が起こりうる。モデルカード記載の評価値は著者報告で、独立実測ではない。
+- [Step 5 Preview](models/model-serving/stepfun-ai-step-5-preview.md) — unverified / 投稿の「Opusの1/6〜1/8のコスト」「P²-MOPD」「半分の学習ステップで回復率95%」および注意機構の詳細は、確認した公式モデルカードでは裏付けを確認できなかった。性能値はモデル提供者の評価記載で、独立実測ではない。TransformersのBF16・2ノード手順は、モデルカード自身がフルモデルの一連の変換・生成手順を未検証と記載している。
 - [Strata実験的control vectorの対象と制限](articles/2026-11-09-topic-strata-experimental-speed-projection.md) — unverified / すべてのモデルへ一般化できない。速度・品質への効果と指定以外のモデルでの互換性は未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Swift-Qwen4-35B-A3B-GGUF (QUASAR-QAT)](models/model-serving/quasar-qat-swift-qwen4-35b-a3b-gguf.md) — unverified / 評価値と速度は配布者が記載した測定結果で、独立した再現は確認できていない。個別の環境での実用性・再現性は未確認。
 - [Unsloth Gemma 4 E2B IT QAT GGUF](models/model-serving/unsloth-gemma-4-e2b-it-qat-gguf.md) — unverified / 投稿にあるネットブック上での稼働は、このモデルカードからは確認できず、必要メモリや実行性能も明示されていない。実用・再現性は未確認。
@@ -6289,6 +6354,7 @@
 - [BEN3（Background Erase Network）](models/other/pramallc-ben3.md) — unverified / 投稿者が報告した誤差、髪の毛の仕上がり、速度の比較は独立検証されていない。投稿内でも解像度が異なる比較（SAM2+MatAnyoneは1600×900、BEN3は1024×1024）と説明されている。配布元は公開版に商用版のfusion networkが含まれないと明記している。
 - [CellGemma E4B](models/other/google-cellgemma-e4b.md) — unverified / README掲載のベンチマーク値は提供者による報告で、独立評価ではない。臨床診断・患者ケア・医療判断には使用せず、生物学的仮説や候補標的は実験室で独立検証するよう公式カードが注意している。
 - [Clover 35B-A3B（拡散型 MoE）](models/other/diffuspace-clover-35b-a3b-preview.md) — unverified / tok/s 比較は投稿者環境の一例で、モデルカードに計測条件の記載がない。
+- [Confucius4-R2T2-GGUF](models/other/netease-youdao-confucius4-r2t2-gguf.md) — unverified / モデル重みの利用条件はNetEase Model Use License Agreementへのリンクが示されているが、GGUF README内では条件の詳細を確認できないため、利用前にライセンス本文を確認してください。READMEにある機能説明・性能評価は配布者側の記載であり、ここでは独立に検証していません。GGUFリポジトリの言語メタデータは中国語のみだが、これだけでは他言語への対応・非対応は確定できません。
 - [Cyber-Frost-35B-FP8](models/other/blackfrost-ai-cyber-frost-35b-fp8.md) — unverified / ベンチマーク結果、性能値、記載されたB300環境での検証状況は配布者の報告であり、独立した再測定はしていません。記載の実行例が現在の各ランタイム・ハードウェア構成で再現するかは未確認です。
 - [Dark-Frost-35B](models/other/blackfrost-ai-dark-frost-35b.md) — unverified / 実機での動作、性能、再現性は独立に確認していない。配布者は本モデルを実験的リリースと説明している。
 - [Decision Logger by Avid](links/other/x.ai-decision-logger-by-avid.md) — unverified / 実際の記録精度や「理由を捏造しない」という説明の実効性は未確認。利用にはGrok Botが必要。料金・登録条件の詳細はこのボット固有のページでは確認できなかった。
@@ -6320,6 +6386,7 @@
 - [Qwen3.8-27B TURBO Fable Cold Fusion Heretic NEO-CODER-MAX MTP GGUF](models/other/davidau-qwen3.8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-neo-coder-max-mtp-gguf.md) — unverified / 11.67GBを27B原本のサイズとしない。拒否0/100はカードに根拠を見つけられず未確認。256Kコンテキスト表記は実用メモリを保証しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Qwen4-35B-A3B GSQ-RCO GGUF](models/other/ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.md) — unverified / 性能値は配布者によるベンチマーク報告で、ここでは独立に再現・検証していない。対応言語、日本語対応、無検閲性は確認できない。
 - [Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF](models/other/soyaakinohara-qwen4-35b-a3b-uncensored-ja-fixed-mxfp4-gguf.md) — unverified / 投稿の「8GB GPUで30–40+ tokens/s」という主張は配布ページで確認できず、実機性能も未確認。モデル本体は約33.0 GB、画像用mmprojは別途約902.8 MBで、8GB GPUでの利用可否は環境依存。配布者の説明では商用利用は禁止され、学習データの一部には異なるライセンス条件がある。
+- [Raon-1 nano](models/other/krafton-raon-1-nano.md) — unverified / Transformersの例はPython 3.12、PyTorch 2.13.0/CUDA 13.0、Transformers 5.16.1、Accelerate 1.15.0を記載。vLLMの例はNVIDIA B300 1基を対象とする。必要メモリなど、これら以外の環境での実用性は未確認。カード中の比較ベンチマークには非公開の社内評価が含まれる。
 - [Ripple-65B Preview](models/other/ricursiveai-ripple-65b-preview.md) — unverified / ベンチマーク（TerminalBench 2.1 で 80.52、米国 open-weight SOTA 等）はすべて配布元の自己申告で第三者検証がない。モデルカードにローカル推論手順の記載はなく、実行手順はリポジトリ内 inference/server/README.md（2xB200 + SGLang 0.5.19 前提）のみで、DGX Spark 単機で動くという記述の実測裏付けはない。独自アーキテクチャ（custom_code、model_type=ricursive）のため transformers での自前ロードは未検証。OpenRouter の提供元は GMICloud 1 社のみで、2026-11-06T12:17Z 時点の status は -5・直近30分の uptime は 0（一時的な可能性あり）。発見源の X 投稿本文は Tokenomos（vLLM のスケジューラ／KV キャッシュ最適化）の公開告知で Ripple に言及がなく、対象との対応は投稿内リンクの展開に依存している。
 - [SargeDev/Arete-27B-Uncensored](models/other/sargedev-arete-27b-uncensored.md) — unverified / 拒否0・15/15等は配布者の狭い試験で、汎用能力保持や安全性を証明しない。拒否除去の手順・危険な指示は転載しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [SargeDev/Arete-27B-Uncensored-GGUF](models/other/sargedev-arete-27b-uncensored-gguf.md) — unverified / Apache-2.0表記。元派生重みの拒否試験を各GGUFの実行試験にしない。量子化品質・速度は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -6388,6 +6455,7 @@
 - [AIエージェントに機能追加を急がせず、設計上の懸念があれば止める指示](articles/2026-11-08-author-ai.md) — unverified / 実用性・再現性は独立に検証していない。作者はOpus 5.5での自身の使用感を述べているが、停止頻度や品質向上は作者の報告であり、独立した実測ではない。
 - [API COST CO. — 出荷前のAPI費用見積もりプロンプト](prompts/prompt-design/api-cost-co.-api-f18dc40cd9.md) — unverified / 投稿者が述べる「請求額を30%削減する3案」の効果は独立に確認されていない。
 - [CodexのWebデザインslop除去プロンプトと承認・検証フロー](articles/2026-11-09-https-x.com-codex_lab_-status-2119117120554557668.md) — unverified / 承認前停止は指示でありファイル書込ロックではないと本人も注記。完全な原文をここでは取得していないためpromptを創作せず記事として残す。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [Gemma4-for-MiniMax-H3-Prompt-Extend](models/prompt-design/wuli-art-gemma4-for-minimax-h3-prompt-extend.md) — unverified / 投稿にあるVRAM別の推奨、8GBでのOOMなし、生成時間、出力品質は公式モデルカードでは確認できず、再現性も未確認。
 - [Grok 6ボットで回すAIペルソナ農場（Persona Farm）構築プロンプト](prompts/prompt-design/grok-6-ai-persona-farm-0eee1982d3.md) — unverified / 投稿の数値（16,286フォロワー/45本/391返信/$1,386）は本人のデモ動画（day 11/14・15,201フォロワー・40本・3/5トークン・$1,050・画面に illustrative）とも一致せず第三者検証なし。5体のペルソナ実アカウントと $GUS/$OTIS/$LARS のペルソナ由来トークンは未確認（同名の無関係トークンと Otis 株のみ）。自動投稿・大量返信・トークン発行を指示する内容で、各SNSの規約と暗号資産規制に触れ得る。
 - [Grok Bot の4ボット記憶設計——raw 原本と rules で第二の脳を組むプロンプト](articles/2026-10-24-bober_smart-grok-bot-4-raw-rules.md) — unverified / 【主張】投稿は「Grok のボットチームでリークがあった」として、Grok Bot 用の記憶アーキテクチャのシステムプロンプト（second-brain.xml、15セクション）を動画末尾に全文掲載している。【確認できた】①投稿と動画の実体（2026-10-24T12:35:02Z、26.05秒、最終フレームに15セクション全文が判読可能）②プロンプトの設計内容（4ボット／raw/・wiki/・rules.md の3層／conflict_rules 6条／毎時 attention list／夜間チェック等）③Grok Bot 側の前提機能（Bot ごとのメモリ、グループチャット、routine、共有コンピュータ上のファイル）は xAI 公式ドキュメントで確認。【未確認・誤り】①リーク主張は裏付けなし。xAI 公式（x.ai/news、docs.x.ai/grok-bot）にも報道にも「ボットチームのリーク」の発表は見つからない。動画の文面は xAI の内部プロンプトではなく、ユーザーが Grok Bot に与える指示文（"You are my chief of staff and memory architect." で始まる）。同名で実在する Grok Bot 製品プロンプト（asgeirtj/system_prompts_leaks、2026-10-24 更新、211,184 bytes、"You are Grok Bot, a warm, concise desktop assistant."）とは別物で、同日更新のため混同しやすい。②動画は実画面の録画ではなくモック UI。SOURCES 230／PAGES 126→150／UNSOURCED 0→1／STATUS BUILT→CHECK→LIVE とフレーム間で数値が変わり、グループチャットのログも演出。画面の数字は実測値ではない。③投稿の「証拠が無ければ即座に記憶から破棄」はプロンプト本文と不一致。本文は UNSOURCED として人間に確認し、対象外は "skipped" に移して「削除しない」と指示しており、投稿の要約のほうが過激。④技術的妥当性は「製品機能の範囲で組める」まで。指示文に強制力はなく、ボットが raw/ を書き換えない保証も出典照合の実行保証もない。公式ドキュメント自身が「メモリは権威ある情報源の代替ではない」「変わる数値は取り直せ」と警告している。⑤毎時の受信箱・Slack・カレンダー走査と夜間の全 wiki 走査の負荷・トークン消費は未測定。Telegram への1日1通は公式の接続先として確認できず未確認。⑥エンゲージメント設計が強い。「insanely dangerous」「leak」のフック、プロンプトを動画最後に置く構成、"Bookmark this post"、引用先はログインウォールの X 記事（307 でログイン画面へ、本文到達不可）。同アカウントは 2026-10-26 にも "It is becoming f*cking dangerous … $16,400" と同型の投稿をしており、返信欄にも「露出＝公式リークではない」「アフィリエイト投稿」との批判がある。プロンプト自体にアフィリエイトリンクは無い。
 - [MiniMax H3の参照動画で走る女性のふくらはぎを柔らかく描くプロンプト調整](articles/2026-11-07-author-minimax-h3.md) — unverified / 柔らかな厚みの指定で改善したという効果は、作者による1組・1seedの目視評価で、全コマでの改善や他seedでの再現性は確認されていない。記事自身も原因をH3の学習表現に帰する説明を観察に基づく推測としている。
@@ -6503,10 +6571,12 @@
 - [ACE Music V1 Flash](models/tts-audio/ace-music-ace-music-v1-flash.md) — unverified / モデルカードとREADMEの説明・ベンチマーク値は作者側の記述で、独立した実機検証は行っていない。重みのライセンスはApache-2.0ではなくACE Music v1 Flash Community License Agreement。商用利用は条件付きで、年間売上50万米ドル超では通知と別途ライセンスが必要となる場合があり、音楽生成を主目的とするサービスの提供には売上にかかわらず別途書面ライセンスが必要。
 - [Cohere Transcribe 2 公式発表と音声文字起こし手順](articles/2026-12-07-author-cohere-transcribe-2.md) — unverified / 記事に記載されたベンチマークや性能・機能の主張はCohereによる報告で、独立に検証していない。API例およびローカル実行手順の実用性・再現性も未確認。OpenRouterの秒単価は記事公開時の記載であり、現在の料金とは限らない。
 - [ComfyUI MultiTrack Audio](entries/tts-audio/supermind-poster-comfyui-multitrackaudio.md) — unverified / 話者検出にはpyannote.audioとHugging Face上のモデル利用条件への同意、アクセストークンによるモデル取得が必要。READMEに記載された機能説明であり、独立した動作確認はしていない。
+- [Confucius4-R2T2](models/tts-audio/netease-youdao-confucius4-r2t2.md) — unverified / モデル重みはコードと別のNetEase Model Use License Agreementで提供される。利用条件の詳細はこの確認では精査していない。
 - [Haru-122B-A10B-Preview](models/tts-audio/higurashi-ai-haru-122b-a10b-preview.md) — unverified / 研究用プレビュー。作者は事実情報源として信頼できず、アシスタントのような指示追従をしないこと、会話によって無応答になることがあると記載。キャラクターカードや参照音声で挙動が変わる。実機での速度・品質・再現性は独立確認していない。参照音声は利用権のあるものに限る。
 - [Haru-4B](models/tts-audio/higurashi-ai-haru-4b.md) — unverified / 実機での動作・性能は独立検証していない。遅延や自然な会話などの性能説明は作者の記載であり、環境や設定による再現性は未確認。モデルは事前学習済みベースモデルで、事実の信頼性や指示追従を保証しないと作者が説明している。
 - [Introducing Chariot-1-TTS-Multilingual](articles/2026-11-12-author-introducing-chariot-1-tts-multilingual.md) — unverified / 評価順位と数値はChariotが2026-11-11の評価で比較対象とした構成に限る。音声品質の値は自動評価器NISQAによる予測値であり、独立検証結果ではない。
 - [Mach Boom](models/tts-audio/syzygyresearch-mach-boom.md) — unverified / 公式モデルカードのベンチマーク手順と環境は記載されていますが、独立した再現確認はしていません。
+- [Mithi v1 Flash](models/tts-audio/oomni-mithi-v1-flash.md) — unverified / モデルカードによると自動評価スコアおよび人手の聴取評価（MOS）は未公開。速度の数値は作者によるCPU測定値で、独立検証ではない。
 - [Museで既存動画へ声を付ける制作メモ（18+注意）](articles/2026-11-09-memuringo7544-muse-video-voiceover.md) — unverified / 18+ / NSFW。成人向けを含む動画への音声付与に関する投稿。原音除去/重ね合わせの説明と口パク一致の限界を区別。画像内のAI回答は動作証拠ではなく、ユーザーの成功談も独立追試していない。
 - [Muse・無料GPUによるYuE2実行手順（本文未取得）](articles/2026-11-09-https-x.com-i-article-2118941631386996736.md) — unverified / 具体的な無料GPU・接続方法・費用・原文指示は未確認。YuE2本体の実在を記事の手順成功の証拠にしない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Muse内Irodori音声ライブラリ制作事例](articles/2026-11-09-https-x.com-memuringo7544-status-2118972621866012726.md) — unverified / 18+ / NSFWに関連する音声分類を含む。音声・露骨な題名は転載しない。コード・配布URLとMuse内保存/共有条件は未確認で、UI画像は再現性の証明ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -6514,6 +6584,7 @@
 - [Sophon-Realtime v1モデル群案内（重み無し）](links/tts-audio/https-huggingface.co-adventists-ai-sophon-realtime-v1.md) — unverified / モデル型ではなく案内リンクとして記録。共通brainと別音声モデル、E2E研究プレビューを区別し、案内だけで全版が入手可能としない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [SoundCloud（AIタグ機能の主張未確認）](links/tts-audio/https-soundcloud.com.md) — unverified / 独立したAIタグ付けツールとしての実体は原チェックでは裏付けられない。現行のAI機能・有料条件は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [ZONOS3-Mini GGUF 既定音声の設定と話者ID一覧](articles/2026-11-30-author-zonos3-mini-gguf-id.md) — unverified / unverified。README記載の設定手順と既定音声の動作は実用・再現性を独立確認していない。
+- [Zyphra/ZONOS3-Mini](models/tts-audio/zyphra-zonos3-mini.md) — unverified / ライセンス表記に資料間の差がある。Hugging Faceモデルカードはモデル重みをApache 2.0とする一方、公式GitHub READMEはZONOS3をMITと記載している。対象や適用範囲を確定できないため、重みとリポジトリのライセンスを区別して確認すること。
 - [adventists-ai/Sophon-Realtime-32B-Flash](models/tts-audio/adventists-ai-sophon-realtime-32b-flash.md) — unverified / 初音声0.31秒・VoiceBench82.8は配布元の測定。全版が同じ音声品質・遅延ではなく、第三者構成要素の条件も確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [adventists-ai/Sophon-Realtime-32B-Tag](models/tts-audio/adventists-ai-sophon-realtime-32b-tag.md) — unverified / 初音声約0.6秒・VoiceBench82.8は配布元の測定。Apache-2.0表記でもNOTICEの第三者構成要素を確認。日本語対応と実機動作は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [drama3-expressive-medium-GGUF](models/tts-audio/pentacoxian-dev-drama3-expressive-medium-gguf.md) — unverified / 投稿者はこのモデルで動画ナレーションを生成したと述べているが、その動画での使用実績はモデルカードから確認できない。投稿内のWSPに関する説明・効果も、このモデルカードでは裏付けられていない。
