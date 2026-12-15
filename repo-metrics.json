@@ -843,16 +843,16 @@
     "afritz1/opentesarena": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 77,
+      "commits_30d": 82,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T16:38:57Z",
+      "fetched_at": "2026-12-15T17:08:58Z",
       "forks": 93,
       "last_release": "opentesarena-0.18.0",
       "last_release_at": "2026-08-13",
       "open_issues": 19,
-      "size_kb": 23010,
-      "stars": 1473,
-      "updated": "2026-12-11"
+      "size_kb": 23023,
+      "stars": 1472,
+      "updated": "2026-12-15"
     },
     "agalwood/motrix": {
       "archived": false,
@@ -1881,13 +1881,13 @@
       "commit_cadence": "daily",
       "commits_30d": 38,
       "commits_90d": 38,
-      "fetched_at": "2026-12-14T16:39:01Z",
+      "fetched_at": "2026-12-15T17:09:01Z",
       "forks": 6,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 0,
       "size_kb": 7146,
-      "stars": 50,
+      "stars": 51,
       "updated": "2026-12-07"
     },
     "anishfn/shapeshift": {
@@ -10097,16 +10097,16 @@
     "hajimehoshi/ebiten": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 53,
+      "commits_30d": 49,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T16:38:22Z",
+      "fetched_at": "2026-12-15T17:08:21Z",
       "forks": 821,
       "last_release": "v2.10.7",
       "last_release_at": "2026-12-08",
-      "open_issues": 294,
-      "size_kb": 116309,
-      "stars": 13715,
-      "updated": "2026-12-14"
+      "open_issues": 291,
+      "size_kb": 116358,
+      "stars": 13718,
+      "updated": "2026-12-15"
     },
     "hamsanders/soundbox": {
       "archived": false,
@@ -10281,14 +10281,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T16:38:25Z",
-      "forks": 524,
-      "last_release": "v0.44.7",
-      "last_release_at": "2026-12-12",
-      "open_issues": 30,
-      "size_kb": 67541,
-      "stars": 4681,
-      "updated": "2026-12-14"
+      "fetched_at": "2026-12-15T17:08:25Z",
+      "forks": 523,
+      "last_release": "v0.45.2",
+      "last_release_at": "2026-12-15",
+      "open_issues": 25,
+      "size_kb": 77977,
+      "stars": 4684,
+      "updated": "2026-12-15"
     },
     "harry0703/moneyprinterturbo": {
       "archived": false,
@@ -10309,14 +10309,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T16:38:29Z",
-      "forks": 3735,
+      "fetched_at": "2026-12-15T17:08:29Z",
+      "forks": 3718,
       "last_release": "slides-latest",
       "last_release_at": "2026-05-11",
-      "open_issues": 2,
-      "size_kb": 5207289,
-      "stars": 30475,
-      "updated": "2026-12-14"
+      "open_issues": 3,
+      "size_kb": 5207294,
+      "stars": 30484,
+      "updated": "2026-12-15"
     },
     "hasaneyldrm/exercises-dataset": {
       "archived": false,
@@ -10379,14 +10379,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T16:38:33Z",
-      "forks": 6497,
+      "fetched_at": "2026-12-15T17:08:34Z",
+      "forks": 6504,
       "last_release": "v0.46.0",
       "last_release_at": "2026-12-09",
-      "open_issues": 346,
-      "size_kb": 115382,
-      "stars": 82066,
-      "updated": "2026-12-14"
+      "open_issues": 354,
+      "size_kb": 116072,
+      "stars": 82113,
+      "updated": "2026-12-15"
     },
     "heartleo/zlib": {
       "archived": false,
@@ -10575,14 +10575,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T16:38:38Z",
-      "forks": 223,
+      "fetched_at": "2026-12-15T17:08:39Z",
+      "forks": 224,
       "last_release": "v4.6.1",
       "last_release_at": "2026-12-14",
-      "open_issues": 22,
-      "size_kb": 51416,
-      "stars": 4110,
-      "updated": "2026-12-14"
+      "open_issues": 15,
+      "size_kb": 52025,
+      "stars": 4133,
+      "updated": "2026-12-15"
     },
     "hieunc229/mailflare": {
       "archived": false,
@@ -10715,14 +10715,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T16:38:43Z",
-      "forks": 6504,
+      "fetched_at": "2026-12-15T17:08:43Z",
+      "forks": 6505,
       "last_release": "v0.1.20",
       "last_release_at": "2026-12-02",
       "open_issues": 30,
-      "size_kb": 112115,
-      "stars": 40063,
-      "updated": "2026-12-14"
+      "size_kb": 110401,
+      "stars": 40094,
+      "updated": "2026-12-15"
     },
     "hkustdial/datamagic": {
       "archived": false,
@@ -10771,14 +10771,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T16:38:47Z",
-      "forks": 502,
+      "fetched_at": "2026-12-15T17:08:47Z",
+      "forks": 504,
       "last_release": "v9.5.0",
       "last_release_at": "2026-12-10",
-      "open_issues": 24,
-      "size_kb": 78297,
-      "stars": 8438,
-      "updated": "2026-12-14"
+      "open_issues": 23,
+      "size_kb": 78856,
+      "stars": 8448,
+      "updated": "2026-12-15"
     },
     "hoochanlon/fq-book": {
       "archived": false,
@@ -14353,16 +14353,16 @@
     "lili-luo/dsh-plugin-bundle": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 25,
-      "commits_90d": 41,
-      "fetched_at": "2026-12-14T16:38:51Z",
-      "forks": 42,
+      "commits_30d": 27,
+      "commits_90d": 43,
+      "fetched_at": "2026-12-15T17:08:50Z",
+      "forks": 43,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 0,
-      "size_kb": 1488,
-      "stars": 370,
-      "updated": "2026-12-14"
+      "size_kb": 1631,
+      "stars": 371,
+      "updated": "2026-12-15"
     },
     "lilinji/english": {
       "archived": false,
@@ -17629,16 +17629,16 @@
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 68,
+      "commits_30d": 70,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T16:38:54Z",
-      "forks": 17185,
+      "fetched_at": "2026-12-15T17:08:54Z",
+      "forks": 17221,
       "last_release": "v2.15.0",
       "last_release_at": "2026-08-13",
-      "open_issues": 90,
-      "size_kb": 9320,
-      "stars": 163664,
-      "updated": "2026-12-13"
+      "open_issues": 96,
+      "size_kb": 9393,
+      "stars": 164054,
+      "updated": "2026-12-15"
     },
     "nexu-io/codex-slides": {
       "archived": false,
@@ -19967,15 +19967,15 @@
     "penglonghuang/chinese-novelist-skill": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 24,
+      "commits_30d": 20,
       "commits_90d": 54,
-      "fetched_at": "2026-12-14T16:38:19Z",
-      "forks": 862,
+      "fetched_at": "2026-12-15T17:08:19Z",
+      "forks": 868,
       "last_release": "v2.4.0",
       "last_release_at": "2026-11-24",
-      "open_issues": 10,
+      "open_issues": 9,
       "size_kb": 1818,
-      "stars": 6348,
+      "stars": 6390,
       "updated": "2026-12-04"
     },
     "penpot/penpot": {
