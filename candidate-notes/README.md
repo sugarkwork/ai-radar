@@ -42,6 +42,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/mingzi206/status/2121547497441255759>。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2120389986608636224)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: manaimovie の投稿](https://x.com/manaimovie/status/2132791365281120381)
+  - 元画像を確認できず、画像内の内容は未検証です。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: k_matsumaru の投稿](https://x.com/k_matsumaru/status/2132644985396932926)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: fanxing001_btc の投稿](https://x.com/fanxing001_btc/status/2132764888078627230)
@@ -73,6 +76,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: ZeFrost の投稿](https://x.com/ZeFrost/status/2121626345570546002)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: WalidBou07 の投稿](https://x.com/WalidBou07/status/2132636600739778992)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/walidboulanouar/freefall>。
 - [X: Sofilyzia_1 の投稿](https://x.com/Sofilyzia_1/status/2132482939594420612)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: SakanaAILabs の投稿](https://x.com/SakanaAILabs/status/2132653434994331760)
