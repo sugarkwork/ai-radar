@@ -1,5 +1,5 @@
 {
-  "count": 3175,
+  "count": 3178,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -29387,6 +29387,37 @@
       "summary": "MCP対応のコーディングエージェント向けCLI/MCPサーバーです。エージェントごとに独立したコンテナ環境とGitブランチを使い、複数エージェントの作業を分ける機能、コマンド履歴・ログの確認、エージェント環境への介入、Gitでの成果確認をREADMEで説明しています。"
     },
     {
+      "name": "Claude Code Hooks Mastery",
+      "genre": "coding-agent",
+      "url": "https://github.com/disler/claude-code-hooks-mastery",
+      "repo": "disler/claude-code-hooks-mastery",
+      "license": "unknown",
+      "stars": 4003,
+      "language": "Python",
+      "created": "2025-07-05",
+      "updated": "2026-03-04",
+      "forks": 638,
+      "open_issues": 42,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4478,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは13イベント中11イベントを自動テストで検証したと記載されている。残る2イベントの検証状況や、環境ごとの実用性はREADMEの提示範囲からは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/awe0_io/status/2121580260638765321"
+      ],
+      "fetched_at": "2026-12-15T02:43:13.157040+00:00",
+      "path": "entries/coding-agent/disler-claude-code-hooks-mastery.md",
+      "summary": "READMEでは、Claude Codeの13種類のフックイベントを扱うデモとして、プロンプト検証、ツール実行前の危険なコマンドや機密ファイルアクセスのブロック、イベントのJSON記録、セッショントランスクリプトの変換などを説明している。これらはREADMEに記載された機能説明であり、独立した実機検証結果ではない。"
+    },
+    {
       "name": "Scenario Agent Skills",
       "genre": "coding-agent",
       "url": "https://github.com/scenario-labs/skills",
@@ -44956,6 +44987,37 @@
       "last_release_at": "",
       "path": "entries/link-inspiration/yvoronoy-awesome-english.md",
       "summary": "READMEでは、英語学習向けのリソースを、学習方法、リスニング、スピーキング、動画視聴、読解、ライティング、AI活用、文法、語彙、ツール、練習問題などの項目に分けて紹介している。"
+    },
+    {
+      "name": "Awesome Fable 5.2",
+      "genre": "link-inspiration",
+      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+      "repo": "fengyiqicoder/awesome-fable-5.2",
+      "license": "CC0-1.0",
+      "stars": 2566,
+      "language": "unknown",
+      "created": "2026-11-10",
+      "updated": "2026-12-12",
+      "forks": 160,
+      "open_issues": 13,
+      "commits_30d": 51,
+      "commit_cadence": "daily",
+      "commits_90d": 76,
+      "size_kb": 115023,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "309件の公開作品、179件の動画デモ、リンク確認日などの件数・状態はREADME記載の管理者による説明。個々のリンクの現在の稼働状況は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121579604750238043"
+      ],
+      "fetched_at": "2026-12-15T02:41:40.020669+00:00",
+      "path": "entries/link-inspiration/fengyiqicoder-awesome-fable-5.2.md",
+      "summary": "READMEは、Claude Fable 5.2で作られたブラウザーゲーム、3Dワールド、Webページ・ツール、アニメーション作品などを一覧化しています。Web版は検索可能で、作品ごとのページがあると案内されています。これはリポジトリの説明であり、掲載作品の機能や品質を独立に検証した結果ではありません。"
     },
     {
       "name": "Awesome Web Desktops",
@@ -82059,6 +82121,37 @@
       "type": "repo",
       "path": "entries/tts-audio/svc-develop-team-so-vits-svc.md",
       "summary": "歌声変換（Singing Voice Conversion）。SoftVC + VITS 構成で、声質だけを差し替える。"
+    },
+    {
+      "name": "Ultimate Vocal Remover 6",
+      "genre": "tts-audio",
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "repo": "Anjok07/ultimatevocalremovergui",
+      "license": "unknown",
+      "stars": 27921,
+      "language": "Python",
+      "created": "2020-07-20",
+      "updated": "2026-12-14",
+      "forks": 2158,
+      "open_issues": 1621,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 569762,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、MITライセンスが適用されるのはUVRのコードのみで、同梱・利用するライブラリやモデル等には個別のライセンスがあります。Download Centerの各モデルの利用条件は個別に確認してください。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/ogshiner/status/2132295316447924428"
+      ],
+      "fetched_at": "2026-12-15T02:38:00.821039+00:00",
+      "path": "entries/tts-audio/anjok07-ultimatevocalremovergui.md",
+      "summary": "曲をボーカル、インストゥルメンタル、ドラム、ベースなどのパートに分離します。処理はPC上で実行され、結果の各ステムを聴いたり、ミックスして保存したりできます。利用できるモデルや出力はモデルによって異なります。"
     },
     {
       "repo": "resemble-ai/chatterbox",
