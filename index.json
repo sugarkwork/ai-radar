@@ -1,5 +1,5 @@
 {
-  "count": 3382,
+  "count": 3384,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -32697,6 +32697,37 @@
       "fetched_at": "2026-12-09T21:42:32.220380+00:00",
       "path": "entries/coding-agent/op7418-guizang-game-skill.md",
       "summary": "READMEでは、Claude CodeやCodexなどのAIコーディング支援ツールに導入して、ブラウザーで遊べる3Dアクションゲームの制作を支援するSkillと説明されている。計画、素材、アニメーション、戦闘の手触り、音声、パッケージ化の工程や、制作中の画面確認に関する手順を含む。"
+    },
+    {
+      "name": "萝卜 PPT",
+      "genre": "coding-agent",
+      "url": "https://github.com/zhouwei713/luobo-ppt",
+      "repo": "zhouwei713/luobo-ppt",
+      "license": "MIT",
+      "stars": 559,
+      "language": "Python",
+      "created": "2026-10-08",
+      "updated": "2026-10-22",
+      "forks": 101,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 32,
+      "size_kb": 10916,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・効果は作者の説明であり、独立した実用性・再現性は未確認。日本語の入出力対応はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2121587964451213715"
+      ],
+      "fetched_at": "2026-12-15T08:49:59.147235+00:00",
+      "path": "entries/coding-agent/zhouwei713-luobo-ppt.md",
+      "summary": "作者のREADMEによると、文章・題目・大綱からPPTを生成したり、既存のPPTを参考画像に合わせて美化したり、会社の.pptx/.potxテンプレート上に出稿したりできるAgent Skill。出力は編集可能な.pptxで、テキスト、表、PowerPointネイティブのグラフとして組み立てると説明されている。美化では"
     },
     {
       "name": "simcraft",
@@ -70868,6 +70899,37 @@
       "fetched_at": "2026-11-18T08:15:17.897075+00:00",
       "path": "entries/other/keldaancommunity-pokemonautochess.md",
       "summary": "READMEでは、ローカルでゲームを起動し、ボットと対戦できると案内している。開発サーバーで変更を試し、ビルドしたファイルを本番環境で起動する手順も記載されている。"
+    },
+    {
+      "name": "Butano",
+      "genre": "other",
+      "url": "https://github.com/GValiente/butano",
+      "repo": "GValiente/butano",
+      "license": "Zlib",
+      "stars": 1851,
+      "language": "C++",
+      "created": "2020-01-03",
+      "updated": "2026-12-11",
+      "forks": 149,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 24,
+      "size_kb": 194201,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/dextune/status/2121588970614370477"
+      ],
+      "fetched_at": "2026-12-15T08:51:44.183679+00:00",
+      "path": "entries/other/gvaliente-butano.md",
+      "summary": "Game Boy Advance向けの高水準エンジン。C++コードでスプライト、背景、テキスト、ラスタ効果などを作成・表示できる。独自アセットの取り込みに対応し、アサーション、エミュレーターのログ出力、コードプロファイリング用の開発ツールも備える。READMEは、これらの機能とサンプル・ドキュメントの提供を説明している"
     },
     {
       "name": "Qwen-SVG",
