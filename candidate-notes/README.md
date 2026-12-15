@@ -27,6 +27,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: soyaakinohara6 の投稿](https://x.com/soyaakinohara6/status/2132630915855876178)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/soyaakinohara/Qwen4-35BA3B-Uncensored-Deepseek-distilled-enpitsu-ja-v2>。
+- [X: souhiro_meem_ch の投稿](https://x.com/souhiro_meem_ch/status/2121624190080139352)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121616351739687268)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121603884808540435)
@@ -45,6 +47,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2121596332280549774)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: dextune の投稿](https://x.com/dextune/status/2121626713746780383)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: dannywayli の投稿](https://x.com/dannywayli/status/2132413656243581123)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
@@ -60,6 +65,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/nebulucia/status/2121282676737147207>。
 - [X: alisharjeel の投稿](https://x.com/alisharjeel/status/2132712099843633253)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: ZeFrost の投稿](https://x.com/ZeFrost/status/2121626345570546002)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Sofilyzia_1 の投稿](https://x.com/Sofilyzia_1/status/2132482939594420612)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: SakanaAILabs の投稿](https://x.com/SakanaAILabs/status/2132653434994331760)
@@ -85,6 +92,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Adewalwar の投稿](https://x.com/Adewalwar/status/2120424122672988325)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: AIWarper の投稿](https://x.com/AIWarper/status/2121623142183604424)
+  - 元画像を確認できず、画像内の内容は未検証です。
 ## 2026-12-15（日本時間）
 
 - [X: zzuurn の投稿](https://x.com/zzuurn/status/2132645987269378421)
