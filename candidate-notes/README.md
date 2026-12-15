@@ -120,6 +120,11 @@
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/fawnunwrap/status/2131388148773204276>。
 - [X: kalobrien の投稿](https://x.com/kalobrien/status/2121573078530420985)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: jun1228909 の投稿](https://x.com/jun1228909/status/2131039863537553760)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Nanbeige/Nanbeige4.3-3B>。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ideogram-ai/Ideogram-4.6-dev>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Aratako/Irodori-TTS-v5-Small>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0>。
 - [X: itsawful911 の投稿](https://x.com/itsawful911/status/2131984748834959560)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: iamrichfree の投稿](https://x.com/iamrichfree/status/2131993993072287751)
