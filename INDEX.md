@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3179 件 — リポジトリ 2354, リンク集 158, 記事 596, モデル 55, プロンプト 16 / ⚑ 要確認 2747 件
+収録 3180 件 — リポジトリ 2355, リンク集 158, 記事 596, モデル 55, プロンプト 16 / ⚑ 要確認 2748 件
 
-## リポジトリ（2354）
+## リポジトリ（2355）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1344,7 +1344,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-15 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-15 | MIT |
 
-### 動画生成パイプライン（198）
+### 動画生成パイプライン（199）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1531,6 +1531,7 @@
 | [cinematic-video](entries/video-gen/mylxsw-cinematic-video-skill.md) ⚑ | 22 | 3 | 停滞 | 0 | 2026-09-28 | 2026-11-28 | 2026-12-15 | MIT |
 | [ComfyUI-DWD-UltraFrame](entries/video-gen/relic-studios-comfyui-dwd-ultraframe.md) ⚑ | 21 | 3 | 毎日 | 26 | 2026-12-09 | 2026-12-10 | 2026-12-15 | unknown |
 | [h3-hip.c](entries/video-gen/alexhegit-h3-hip.c.md) ⚑ | 21 | 2 | 毎日 | 71 | 2026-11-26 | 2026-12-06 | 2026-12-15 | MIT |
+| [MiniMax H3 Temporal Upscaler](entries/video-gen/hyro34-minimax-h3-temporal-latent-upscaler.md) ⚑ | 20 | 0 | 週次 | 9 | 2026-12-14 | 2026-12-15 | 2026-12-15 | unknown |
 | [h3-metal](entries/video-gen/zuiho-kai-h3-metal.md) ⚑ | 20 | 3 | 月次 | 0 | 2026-10-28 | 2026-12-06 | 2026-12-15 | MIT |
 | [motion-lab](entries/video-gen/berlinify-motion-lab.md) ⚑ | 18 | 5 | 月次 | 0 | 2026-10-25 | 2026-11-28 | 2026-12-15 | unknown |
 | [video-motion-craft](entries/video-gen/vibegameengine-video-motion-craft.md) ⚑ | 18 | 4 | 月次 | 0 | 2026-09-07 | 2026-11-28 | 2026-12-15 | MIT |
@@ -6363,6 +6364,7 @@
 - [cinematic-video](entries/video-gen/mylxsw-cinematic-video-skill.md) — unverified / READMEは、Remotionのライセンスについて個人・小規模チームは無料、大企業は会社ライセンスが必要と記載。商用利用前に条件を確認すること。
 - [ComfyUI-DWD-UltraFrame](entries/video-gen/relic-studios-comfyui-dwd-ultraframe.md) — unverified / 実用性と再現性は未確認（unverified）。投稿者およびREADMEは高速化や画質改善を述べているが、記載値の独立検証はしていない。 GitHub APIでライセンスを確認できていません。
 - [h3-hip.c](entries/video-gen/alexhegit-h3-hip.c.md) — unverified / 投稿にはStrix Halo、R9700、MI300Xでの実測を含むが、提示されたREADMEではそれらすべての検証条件や個別結果を確認できない。READMEに記載された機能・性能値は作者側の報告であり、独立した実測ではない。
+- [MiniMax H3 Temporal Upscaler](entries/video-gen/hyro34-minimax-h3-temporal-latent-upscaler.md) — unverified / READMEに記載された画質改善、処理時間、VRAM使用量などの性能値は独立検証していない。ライセンスは確認できていない。 GitHub APIでライセンスを確認できていません。
 - [h3-metal](entries/video-gen/zuiho-kai-h3-metal.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [motion-lab](entries/video-gen/berlinify-motion-lab.md) — unverified / READMEの文字起こし説明は途中で切れており、対応言語の全容は確認できない。ライセンスはGitHub API上でunknown。 GitHub APIでライセンスを確認できていません。
 - [video-motion-craft](entries/video-gen/vibegameengine-video-motion-craft.md) — unverified / 一次資料で未確認: 技術背景・有効性。

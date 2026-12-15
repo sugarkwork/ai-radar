@@ -1,5 +1,5 @@
 {
-  "count": 3179,
+  "count": 3180,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -90686,6 +90686,37 @@
       "fetched_at": "2026-12-06T05:34:35.882176+00:00",
       "path": "entries/video-gen/alexhegit-h3-hip.c.md",
       "summary": "MiniMax-H3の推論エンジンをAMD GPU向けにHIPで実装。READMEはStrix Halo（gfx1151）、Radeon AI PRO R9700（gfx1201）、MI210（gfx90a）、MI300X（gfx942）を対応製品として挙げ、MI250/MI250Xはgfx90aを使うが性能計測対象外"
+    },
+    {
+      "name": "MiniMax H3 Temporal Upscaler",
+      "genre": "video-gen",
+      "url": "https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler",
+      "repo": "HyRo34/Minimax-H3-Temporal-Latent-Upscaler",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された画質改善、処理時間、VRAM使用量などの性能値は独立検証していない。ライセンスは確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 20,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 14744,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-12-14",
+      "archived": false,
+      "commits_30d": 9,
+      "commits_90d": 9,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2132656893885591652"
+      ],
+      "fetched_at": "2026-12-15T03:36:56.322561+00:00",
+      "path": "entries/video-gen/hyro34-minimax-h3-temporal-latent-upscaler.md",
+      "summary": "READMEによると、MiniMax H3向けにlatent上で時間方向の拡大・動きの検出と補正を行うComfyUIノード群です。静かな区間を1x、高速動作区間を最大4xに適応処理する機能や、動作区間を切り出してPass 2で修復するワークフローが説明されています。これらの機能・効果はREADMEの記述であり、独立した"
     },
     {
       "name": "h3-metal",
