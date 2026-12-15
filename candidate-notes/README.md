@@ -89,6 +89,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/sep_is_heim/status/2131951470862065938>。
+- [X: sa38_aojiru100 の投稿](https://x.com/sa38_aojiru100/status/2129862524447387863)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Heretic-v2-AikimiHead-JA-LPFja-x3.5-GGUF>。
 - [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2121581160103108799)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: roupiks の投稿](https://x.com/roupiks/status/2121547497571332434)
@@ -96,6 +98,8 @@
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2132237670613205073)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-Latent-Encoder>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-Latent-Encoder>。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2129669959508779424)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: pwnies の投稿](https://x.com/pwnies/status/2132017162223251689)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: plotarmordev の投稿](https://x.com/plotarmordev/status/2132083362009354474)
@@ -131,6 +135,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0>。
 - [X: itsawful911 の投稿](https://x.com/itsawful911/status/2131984748834959560)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: itsawful911 の投稿](https://x.com/itsawful911/status/2129946360111898900)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized>。
 - [X: iamrichfree の投稿](https://x.com/iamrichfree/status/2131993993072287751)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2132656893885591652)
@@ -244,6 +250,10 @@
 - [X: Maxdkhye の投稿](https://x.com/Maxdkhye/status/2132362821312934397)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121047140965429624)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2120926345039368484)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/akhaliq/minimax-h3-image-pdmd-2step>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121572106744025542)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: LOREbeginning の投稿](https://x.com/LOREbeginning/status/2132262343585526116)
