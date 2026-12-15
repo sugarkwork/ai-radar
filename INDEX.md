@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3405 件 — リポジトリ 2382, リンク集 158, 記事 601, モデル 248, プロンプト 16 / ⚑ 要確認 2956 件
+収録 3406 件 — リポジトリ 2383, リンク集 158, 記事 601, モデル 248, プロンプト 16 / ⚑ 要確認 2957 件
 
-## リポジトリ（2382）
+## リポジトリ（2383）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -2441,7 +2441,7 @@
 | [Awesome GPT‑6.3 Astra](entries/link-inspiration/flowith-ai-awesome-gpt-6.3-astra.md) ⚑ | 180 | 15 | 週次 | 12 | 2026-12-13 | 2026-12-14 | 2026-12-15 | CC0-1.0 |
 | [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) ⚑ | 27 | 7 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-15 | CC0-1.0 |
 
-### リンク（サービス・ツール）（11）
+### リンク（サービス・ツール）（12）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2452,6 +2452,7 @@
 | [AssppWeb](entries/link-service/lakr233-assppweb.md) ⚑ | 4,145 | 715 | 月次 | 0 | 2026-10-20 | 2026-12-10 | 2026-12-15 | MIT |
 | [BiliSail（哔帆）](entries/link-service/ckopoer-bilisail.md) ⚑ | 1,086 | 59 | 毎日 | 100+ | 2026-12-07 | 2026-12-07 | 2026-12-15 | GPL-3.0 |
 | [Openverse](entries/link-service/wordpress-openverse.md) ⚑ | 765 | 351 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-15 | MIT |
+| [Brown Dust 2 L2D Viewer](entries/link-service/jelosus2-bd2-l2d-viewer.md) ⚑ | 708 | 116 | 毎日 | 30 | 2026-12-06 | 2026-12-15 | 2026-12-15 | MIT |
 | [K7](entries/link-service/kaybi-gh-k7.md) ⚑ | 365 | 22 | 毎日 | 100+ | 2026-12-14 | 2026-12-15 | 2026-12-15 | AGPL-3.0 |
 | [OnlyTranslate（只译）](entries/link-service/airhunter-onlytranslate.md) ⚑ | 260 | 21 | 週次 | 18 | 2026-12-13 | 2026-12-15 | 2026-12-15 | unknown |
 | [MHub](entries/link-service/jizizr-mhub.md) ⚑ | 230 | 43 | 毎日 | 41 | 2026-11-28 | 2026-12-07 | 2026-12-15 | AGPL-3.0 |
@@ -5608,6 +5609,7 @@
 - [AssppWeb](entries/link-service/lakr233-assppweb.md) — unverified / 公開インスタンスに公式提供はなく、改変されたフロントエンドが認証情報を取得する危険があるとREADMEが明記している。利用するインスタンスの信頼性、IPA取得・インストールの実用性、各アプリでの動作は独立確認していない。
 - [BiliSail（哔帆）](entries/link-service/ckopoer-bilisail.md) — unverified / READMEの記載はプロジェクト側の説明であり、実用性や各プラットフォームでの動作を独立に検証したものではない。README上でもAndroid実機での実行・再生・ダウンロード・更新、macOSとiOSの実機起動・再生・署名等は未確認とされている。
 - [Openverse](entries/link-service/wordpress-openverse.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
+- [Brown Dust 2 L2D Viewer](entries/link-service/jelosus2-bd2-l2d-viewer.md) — unverified / READMEでは対応するアニメーション形式、利用手順、実行条件の詳細は確認できない。投稿者はLive2DとSpineに対応すると述べているが、READMEでの確認はない。
 - [K7](entries/link-service/kaybi-gh-k7.md) — unverified / MacとiOSは未テスト、Linuxクライアントは実験的とREADMEに記載。投稿にある「FFmpegトランスコード」はREADMEの本文で確認できたが、ハードウェアアクセラレーションの対応条件は不明。
 - [OnlyTranslate（只译）](entries/link-service/airhunter-onlytranslate.md) — unverified / 各翻訳サービスの料金、API利用上限、アカウントや支払い方法の要否はこのREADMEではサービス別に確認できない。利用条件は各サービス提供元で要確認。 GitHub APIでライセンスを確認できていません。
 - [MHub](entries/link-service/jizizr-mhub.md) — unverified / 利用可能な機能は各プラットフォームのアカウント、地域、上流APIに依存する。Apple Music再生には利用者自身によるアカウントとwrapperサービスの設定が必要。音楽API自体にユーザー認証はなく、共有アカウントを設定したサービスを匿名で公開しないようREADMEが注意している。
