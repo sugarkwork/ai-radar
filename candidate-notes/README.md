@@ -27,6 +27,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: soyaakinohara6 の投稿](https://x.com/soyaakinohara6/status/2132630915855876178)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/soyaakinohara/Qwen4-35BA3B-Uncensored-Deepseek-distilled-enpitsu-ja-v2>。
+- [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121616351739687268)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121603884808540435)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: nyaa_toraneko の投稿](https://x.com/nyaa_toraneko/status/2121606182918082941)
@@ -67,11 +69,18 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: PixelAigc の投稿](https://x.com/PixelAigc/status/2132617761222451696)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121616583110115341)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121598827182383125)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/meta/astryx>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121616476746760681)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2121601663924412867)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: BeyondTheBoxCN の投稿](https://x.com/BeyondTheBoxCN/status/2121618908729999660)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: AndroxPixelArt の投稿](https://x.com/AndroxPixelArt/status/2121615347757318489)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Adewalwar の投稿](https://x.com/Adewalwar/status/2120424122672988325)
