@@ -6,6 +6,31 @@
 一次資料の不足や対象・配布先の照合結果は「確認結果（注記）」として元投稿に添えます。
 元投稿の主張・配布物の同一性・動作・安全性を保証しません。本文・画像・内部データは転載していません。
 
+## 2026-12-16（日本時間）
+
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121596556071903315)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121596519812063582)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: soyaakinohara6 の投稿](https://x.com/soyaakinohara6/status/2132630915855876178)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/soyaakinohara/Qwen4-35BA3B-Uncensored-Deepseek-distilled-enpitsu-ja-v2>。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2120389986608636224)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: k_matsumaru の投稿](https://x.com/k_matsumaru/status/2132644985396932926)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2121596332280549774)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: dannywayli の投稿](https://x.com/dannywayli/status/2132413656243581123)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: alisharjeel の投稿](https://x.com/alisharjeel/status/2132712099843633253)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: Sofilyzia_1 の投稿](https://x.com/Sofilyzia_1/status/2132482939594420612)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: PixelAigc の投稿](https://x.com/PixelAigc/status/2132617761222451696)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF>。
 ## 2026-12-15（日本時間）
 
 - [X: zzuurn の投稿](https://x.com/zzuurn/status/2132645987269378421)
