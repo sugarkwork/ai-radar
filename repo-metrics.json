@@ -1823,16 +1823,16 @@
     "anil-matcha/open-generative-ai": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 59,
+      "commits_30d": 60,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T02:38:37Z",
-      "forks": 7469,
+      "fetched_at": "2026-12-15T03:38:28Z",
+      "forks": 7488,
       "last_release": "v2.1.0",
       "last_release_at": "2026-12-01",
-      "open_issues": 34,
-      "size_kb": 116229,
-      "stars": 38850,
-      "updated": "2026-12-13"
+      "open_issues": 32,
+      "size_kb": 116217,
+      "stars": 38971,
+      "updated": "2026-12-14"
     },
     "anil-matcha/suparagent": {
       "archived": false,
@@ -10126,15 +10126,15 @@
       "archived": false,
       "commit_cadence": "daily",
       "commits_30d": 26,
-      "commits_90d": 60,
-      "fetched_at": "2026-12-14T02:38:49Z",
-      "forks": 1541,
+      "commits_90d": 56,
+      "fetched_at": "2026-12-15T03:38:38Z",
+      "forks": 1546,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 20,
       "size_kb": 10773,
-      "stars": 14291,
-      "updated": "2026-12-13"
+      "stars": 14339,
+      "updated": "2026-12-14"
     },
     "handsupmin/mono-pix": {
       "archived": false,
@@ -18625,14 +18625,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T02:38:39Z",
-      "forks": 19592,
+      "fetched_at": "2026-12-15T03:38:31Z",
+      "forks": 19615,
       "last_release": "v0.40.22",
       "last_release_at": "2026-12-05",
-      "open_issues": 5134,
-      "size_kb": 101197,
-      "stars": 190132,
-      "updated": "2026-12-13"
+      "open_issues": 5161,
+      "size_kb": 103067,
+      "stars": 190185,
+      "updated": "2026-12-15"
     },
     "ollaya-dev/ollaya": {
       "archived": false,
@@ -18667,13 +18667,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T02:38:43Z",
-      "forks": 562,
+      "fetched_at": "2026-12-15T03:38:35Z",
+      "forks": 566,
       "last_release": "v0.35.1",
       "last_release_at": "2026-12-13",
-      "open_issues": 193,
+      "open_issues": 204,
       "size_kb": 34038,
-      "stars": 5480,
+      "stars": 5490,
       "updated": "2026-12-13"
     },
     "omdsh-dev/dsh-browser": {
@@ -18737,14 +18737,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T02:38:52Z",
-      "forks": 841,
+      "fetched_at": "2026-12-15T03:38:41Z",
+      "forks": 846,
       "last_release": "android-app-0.2.9",
       "last_release_at": "2026-12-11",
       "open_issues": 33,
-      "size_kb": 25177,
-      "stars": 6149,
-      "updated": "2026-12-13"
+      "size_kb": 25219,
+      "stars": 6170,
+      "updated": "2026-12-14"
     },
     "onlook-dev/onlook": {
       "archived": false,
