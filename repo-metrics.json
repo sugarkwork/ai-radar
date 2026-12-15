@@ -8613,16 +8613,16 @@
     "gamedev-skills/awesome-gamedev-agent-skills": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 99,
+      "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T07:08:29Z",
-      "forks": 1601,
-      "last_release": "v2.0.0",
-      "last_release_at": "2026-11-11",
+      "fetched_at": "2026-12-15T07:38:57Z",
+      "forks": 1622,
+      "last_release": "v3.0.1",
+      "last_release_at": "2026-12-14",
       "open_issues": 19,
-      "size_kb": 10995,
-      "stars": 15149,
-      "updated": "2026-12-13"
+      "size_kb": 17445,
+      "stars": 15355,
+      "updated": "2026-12-15"
     },
     "gargpratyush/jev-router": {
       "archived": false,
@@ -10547,14 +10547,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T06:38:36Z",
-      "forks": 4174,
+      "fetched_at": "2026-12-15T07:38:38Z",
+      "forks": 4172,
       "last_release": "26.11",
       "last_release_at": "2026-11-02",
-      "open_issues": 20,
-      "size_kb": 79257,
-      "stars": 44378,
-      "updated": "2026-12-14"
+      "open_issues": 22,
+      "size_kb": 79455,
+      "stars": 44381,
+      "updated": "2026-12-15"
     },
     "hhpetra/pixeldraw": {
       "archived": false,
@@ -20262,15 +20262,15 @@
       "archived": false,
       "commit_cadence": "daily",
       "commits_30d": 25,
-      "commits_90d": 100,
-      "fetched_at": "2026-12-14T06:38:41Z",
+      "commits_90d": 90,
+      "fetched_at": "2026-12-15T07:38:42Z",
       "forks": 5220,
       "last_release": "v8.23.0",
       "last_release_at": "2026-11-11",
-      "open_issues": 519,
-      "size_kb": 138923,
-      "stars": 49113,
-      "updated": "2026-12-13"
+      "open_issues": 527,
+      "size_kb": 138763,
+      "stars": 49130,
+      "updated": "2026-12-14"
     },
     "pixiv/three-vrm": {
       "archived": false,
@@ -20333,14 +20333,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-14T06:38:46Z",
-      "forks": 2093,
+      "fetched_at": "2026-12-15T07:38:47Z",
+      "forks": 2096,
       "last_release": "v2.24.4",
       "last_release_at": "2026-12-09",
-      "open_issues": 531,
-      "size_kb": 730840,
-      "stars": 17494,
-      "updated": "2026-12-14"
+      "open_issues": 532,
+      "size_kb": 731592,
+      "stars": 17501,
+      "updated": "2026-12-15"
     },
     "playcanvas/model-viewer": {
       "archived": false,
@@ -20513,16 +20513,16 @@
     "pmndrs/react-three-fiber": {
       "archived": false,
       "commit_cadence": "weekly",
-      "commits_30d": 15,
+      "commits_30d": 12,
       "commits_90d": 61,
-      "fetched_at": "2026-12-08T06:38:53Z",
-      "forks": 2172,
+      "fetched_at": "2026-12-15T07:38:54Z",
+      "forks": 2196,
       "last_release": "v9.8.2",
       "last_release_at": "2026-10-15",
-      "open_issues": 10,
-      "size_kb": 31655,
-      "stars": 34208,
-      "updated": "2026-12-06"
+      "open_issues": 22,
+      "size_kb": 31695,
+      "stars": 34391,
+      "updated": "2026-12-08"
     },
     "pmndrs/react-three-rapier": {
       "archived": false,
