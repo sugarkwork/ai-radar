@@ -1,5 +1,5 @@
 {
-  "count": 3451,
+  "count": 3452,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9010,6 +9010,37 @@
       "last_release_at": "2026-11-20",
       "path": "entries/agent-framework/ccch1mneyyy-dsh-go.md",
       "summary": "Android内にUbuntu・Node.js・DSHを用意する非公式DSHクライアント。既定PRootでroot/Termux不要、PCへSSH接続も可能。"
+    },
+    {
+      "name": "Beads (bd)",
+      "genre": "agent-framework",
+      "url": "https://github.com/gastownhall/beads",
+      "repo": "gastownhall/beads",
+      "license": "MIT",
+      "stars": 29673,
+      "language": "Go",
+      "created": "2025-10-12",
+      "updated": "2026-12-16",
+      "forks": 2001,
+      "open_issues": 1871,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 232203,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「Fable 5.2」との互換性や、紹介された一連の効果はREADMEでは確認できません。実用性・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/eng_khairallah1/status/2121703811492491709"
+      ],
+      "fetched_at": "2026-12-16T07:47:15.920006+00:00",
+      "path": "entries/agent-framework/gastownhall-beads.md",
+      "summary": "AIエージェント向けの永続的で構造化された記憶として、依存関係を持つタスクグラフを管理します。READMEには、ブロッカーのない作業の一覧表示、タスクの作成・取得・担当設定・完了、タスク間の依存関係設定、複数マシンやエージェント間の同期が記載されています。"
     },
     {
       "name": "12-Factor Agents",
