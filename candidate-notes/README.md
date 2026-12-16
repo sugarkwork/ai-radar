@@ -32,6 +32,8 @@
 - [X: swarogan の投稿](https://x.com/swarogan/status/2132642457846169905)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 記事。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: superfang119 の投稿](https://x.com/superfang119/status/2132851539849232523)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/rdg0409/ideogram-4.6-dev-skin-texture-lora>。
 - [X: stevefoaur の投稿](https://x.com/stevefoaur/status/2132754789914251638)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: soyaakinohara6 の投稿](https://x.com/soyaakinohara6/status/2132630915855876178)
@@ -122,6 +124,8 @@
 - [X: SakanaAILabs の投稿](https://x.com/SakanaAILabs/status/2132653434994331760)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121683333432140025)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/supabase/supabase>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121638034978357664)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121648710438228466)
@@ -130,8 +134,14 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: PixelAigc の投稿](https://x.com/PixelAigc/status/2132617761222451696)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF>。
+- [X: OhChadol の投稿](https://x.com/OhChadol/status/2132836095272587647)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: NVIDIAAI の投稿](https://x.com/NVIDIAAI/status/2121662775701410278)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: NO8D_2026 の投稿](https://x.com/NO8D_2026/status/2120433199948214302)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121685764446867561)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121670557695664603)
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121665626754445819)
@@ -172,6 +182,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2121643623376941103)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Atomic0111 の投稿](https://x.com/Atomic0111/status/2132579894446248359)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: AndroxPixelArt の投稿](https://x.com/AndroxPixelArt/status/2121615347757318489)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Adewalwar の投稿](https://x.com/Adewalwar/status/2120424122672988325)
