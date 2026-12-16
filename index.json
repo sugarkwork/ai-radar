@@ -1,5 +1,5 @@
 {
-  "count": 3433,
+  "count": 3442,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -21420,6 +21420,24 @@
       ],
       "fetched_at": "2026-11-15T01:21:59.620333+00:00",
       "path": "articles/2026-11-13-author-openai.md"
+    },
+    {
+      "name": "OpenAIによるSkydiveのChatGPT向け告知",
+      "genre": "article",
+      "url": "https://x.com/OpenAI/status/2132557293476823050",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "未確認：実機での動作、速度・精度、実用性と再現性。10倍超の速度はOpenAIの説明であり、独立した実測ではありません。告知時点の提供条件は、今後変更される可能性があります。",
+      "type": "article",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/OpenAI/status/2132557293476823050"
+      ],
+      "fetched_at": "2026-12-16T03:40:24.276953+00:00",
+      "path": "articles/2026-12-14-author-openai-skydive-chatgpt.md"
     },
     {
       "name": "OpenUIで表データの取得をUI生成と分ける",
@@ -45503,6 +45521,37 @@
       "summary": "READMEはRadix Colorsを「A gorgeous, accessible color system」と説明している。投稿者はライト／ダーク向けの配色パレットを用意できると紹介している。"
     },
     {
+      "name": "AI Game DevTools (AI-GDT)",
+      "genre": "link-asset",
+      "url": "https://github.com/Yuan-ManX/ai-game-devtools",
+      "repo": "Yuan-ManX/ai-game-devtools",
+      "license": "MIT",
+      "stars": 1430,
+      "language": "JavaScript",
+      "created": "2023-03-21",
+      "updated": "2026-12-08",
+      "forks": 179,
+      "open_issues": 45,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 7378,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/unicodef1wn/status/2132701206975795264"
+      ],
+      "fetched_at": "2026-12-16T03:46:42.210694+00:00",
+      "path": "entries/link-asset/yuan-manx-ai-game-devtools.md",
+      "summary": "READMEは、LLM、VLM、ゲーム用World Model・Agent、コード、画像、テクスチャ、シェーダー、3Dモデル、アニメーション、動画、音声、音楽、歌声、音声処理、分析のカテゴリに関連ツールや資料を掲載しています。"
+    },
+    {
       "name": "Awesome Cloudflare Self-Hosted",
       "genre": "link-asset",
       "url": "https://github.com/theoephraim/awesome-cloudflare-selfhosted",
@@ -45532,6 +45581,37 @@
       "fetched_at": "2026-12-02T05:28:19.246702+00:00",
       "path": "entries/link-asset/theoephraim-awesome-cloudflare-selfhosted.md",
       "summary": "Cloudflareアカウント上で動かす、SaaSの代替となるオープンソースアプリを用途別に探せる一覧です。READMEには分析、認証、ブログ、業務、チャット、開発者ツール、メール、ファイル共有などの分類があります。"
+    },
+    {
+      "name": "3D Resources: Software, Assets, Tutorials & Tools for 3D Artists",
+      "genre": "link-asset",
+      "url": "https://github.com/devanshutak25/3d-resources",
+      "repo": "devanshutak25/3d-resources",
+      "license": "CC0-1.0",
+      "stars": 1064,
+      "language": "JavaScript",
+      "created": "2025-08-20",
+      "updated": "2026-12-13",
+      "forks": 114,
+      "open_issues": 1,
+      "commits_30d": 73,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11324,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはリンク切れ、ライセンスや価格の変化があり得ると明記しています。個々の掲載リンク、価格、ライセンスの現状は未確認です。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/unicodef1wn/status/2132701206975795264"
+      ],
+      "fetched_at": "2026-12-16T03:47:38.627582+00:00",
+      "path": "entries/link-asset/devanshutak25-3d-resources.md",
+      "summary": "3D制作向けのソフトウェア、アセット、テクスチャ、HDRI、チュートリアル、プラグイン、学習資料をまとめたカタログです。READMEによれば、Blender、Houdini、Cinema 4D、Maya、ZBrush、Unreal Engineを含むツール向けの資料を扱います。公式サイトではライセンス、プラットフォーム"
     },
     {
       "name": "AI 娘设定图集",
@@ -46604,6 +46684,37 @@
       "last_release_at": "",
       "path": "entries/link-inspiration/awesome-dsh-plugin-awesome-dsh-plugin.md",
       "summary": "DeepSeek Harness用プラグインをカテゴリ別に掲載し、説明や導入コマンドから候補を探せます。READMEによると、dsh 0.2.1以降ではプラグイン一覧をインデックスソースとして追加でき、Discoverタブとplugin_marketエージェントツールから同じエントリーを検索できます。出典: https"
+    },
+    {
+      "name": "magictools",
+      "genre": "link-inspiration",
+      "url": "https://github.com/ellisonleao/magictools",
+      "repo": "ellisonleao/magictools",
+      "license": "MIT",
+      "stars": 18044,
+      "language": "Markdown",
+      "created": "2014-07-17",
+      "updated": "2026-12-11",
+      "forks": 1453,
+      "open_issues": 36,
+      "commits_30d": 77,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1430,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は「GPT 6.3 Astraをゲームスタジオ級にする20リポジトリ」と紹介していますが、READMEが説明するのはゲーム開発リソースのキュレーションです。GPT向けの構成や効果はREADMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/unicodef1wn/status/2132701206975795264"
+      ],
+      "fetched_at": "2026-12-16T03:46:40.890842+00:00",
+      "path": "entries/link-inspiration/ellisonleao-magictools.md",
+      "summary": "ゲーム開発向けの素材、制作ツール、ゲームエンジンやフレームワーク、学習資料などをカテゴリ別に探せるリソース集です。"
     },
     {
       "name": "Chronicles of the Realm · 江山时序",
@@ -49771,6 +49882,37 @@
       "fetched_at": "2026-12-01T11:40:55.889917+00:00",
       "path": "entries/mcp-server/firecrawl-firecrawl-mcp-server.md",
       "summary": "MCPクライアントからFirecrawlの機能を利用できます。READMEではWeb検索、URLのMarkdown化、PDFや文書の解析、サイトのクロールとURL探索、ブラウザでのページ操作、複数ソースを使うAgentジョブ、ページ変更の監視、利用クレジットの確認などを案内しています。利用できるツールは接続方式や設定に"
+    },
+    {
+      "name": "Godot MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/Coding-Solo/godot-mcp",
+      "repo": "Coding-Solo/godot-mcp",
+      "license": "MIT",
+      "stars": 7098,
+      "language": "JavaScript",
+      "created": "2025-02-26",
+      "updated": "2026-04-16",
+      "forks": 576,
+      "open_issues": 75,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 109,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/unicodef1wn/status/2132701206975795264"
+      ],
+      "fetched_at": "2026-12-16T03:42:50.594324+00:00",
+      "path": "entries/mcp-server/coding-solo-godot-mcp.md",
+      "summary": "Godotエディターの起動、プロジェクトの実行と停止、デバッグ出力の取得、Godotバージョンやプロジェクト情報の取得、シーン管理、Godot 4.4以降のUID管理に対応するとREADMEに記載されている。"
     },
     {
       "name": "21st MCP compatibility proxy (formerly Magic MCP)",
@@ -64097,6 +64239,37 @@
       "summary": "Reactのコマンドメニューを作成でき、アクセシブルなコンボボックスとしても使えます。項目のフィルタリングと並べ替え、カスタムフィルター、検索無効化、項目のグループ化や空状態表示に対応します。Radix UIのDialogを組み合わせたダイアログ表示もできます。"
     },
     {
+      "name": "Tiled",
+      "genre": "other",
+      "url": "https://github.com/mapeditor/tiled",
+      "repo": "mapeditor/tiled",
+      "license": "unknown",
+      "stars": 13163,
+      "language": "C++",
+      "created": "2011-02-27",
+      "updated": "2026-12-15",
+      "forks": 2017,
+      "open_issues": 867,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 39,
+      "size_kb": 105434,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/unicodef1wn/status/2132701206975795264"
+      ],
+      "fetched_at": "2026-12-16T03:45:33.362670+00:00",
+      "path": "entries/other/mapeditor-tiled.md",
+      "summary": "公式READMEによると、TiledはRPG、プラットフォーマー、Breakoutクローンなど、タイルベースのゲーム向けの汎用マップエディターです。マップのサイズ、タイルサイズ、レイヤー数、タイル数に制限はなく、マップ・レイヤー・タイル・オブジェクトに任意のプロパティを設定できます。独自のTMXマップ形式は複数のタイル"
+    },
+    {
       "repo": "Thysrael/Horizon",
       "name": "Horizon",
       "genre": "other",
@@ -68098,6 +68271,37 @@
       "summary": "READMEでは、欧州36か国を含む地域別の移住情報、移住ルートの比較、ルート選択ガイド、書類準備ガイドを案内している。デジタルノマド、技術職、留学後の就労、起業・自営業、受動所得、投資などの経路を扱うとしている。"
     },
     {
+      "name": "LDtk (Level Designer Toolkit)",
+      "genre": "other",
+      "url": "https://github.com/deepnight/ldtk",
+      "repo": "deepnight/ldtk",
+      "license": "MIT",
+      "stars": 5174,
+      "language": "Haxe",
+      "created": "2020-05-29",
+      "updated": "2026-11-24",
+      "forks": 342,
+      "open_issues": 395,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 154067,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPT 6.3 Astraとの連携や、ゲーム制作の品質・効果は添付READMEでは確認できていません。投稿者の説明に基づく主張であり、独立した動作確認や効果測定は未実施です。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/unicodef1wn/status/2132701206975795264"
+      ],
+      "fetched_at": "2026-12-16T03:46:34.142278+00:00",
+      "path": "entries/other/deepnight-ldtk.md",
+      "summary": "公式READMEはLDtkを、使いやすさを重視したオープンソースの2Dレベルエディターと説明しています。Electronアプリとして実行でき、Hideのエディタープラグインとしての組み込みや、NW.jsでの実行方法も記載されています。"
+    },
+    {
       "name": "TailRemote",
       "genre": "other",
       "url": "https://github.com/LewisOrton/tailremote",
@@ -70623,6 +70827,37 @@
       "fetched_at": "2026-11-14T07:16:28.594729+00:00",
       "path": "entries/other/thednp-kute.js.md",
       "summary": "Web向けのJavaScriptアニメーションエンジン。READMEでは、CSSプロパティ、HTML属性、SVGのtransform・stroke描画・path morphing、テキストや数値のアニメーションなどのコンポーネントを説明している。全18コンポーネントのうち、すべてが標準配布パッケージに含まれるわけではな"
+    },
+    {
+      "name": "Ursina",
+      "genre": "other",
+      "url": "https://github.com/pokepetter/ursina",
+      "repo": "pokepetter/ursina",
+      "license": "MIT",
+      "stars": 2627,
+      "language": "Python",
+      "created": "2017-07-19",
+      "updated": "2026-12-08",
+      "forks": 362,
+      "open_issues": 48,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 57,
+      "size_kb": 31768,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/dextune/status/2121687108133831076"
+      ],
+      "fetched_at": "2026-12-16T03:49:47.058212+00:00",
+      "path": "entries/other/pokepetter-ursina.md",
+      "summary": "Pythonで2D・3Dゲームを作るためのエンジン／フレームワーク。READMEには3Dレベルエディター、Cylinder・Quad・Terrainなどのプロシージャルモデル、Draggable・Slider・SpriteなどのPrefab、Minecraft Cloneなどのサンプルが記載されています。"
     },
     {
       "name": "Proton",
@@ -76029,6 +76264,38 @@
       "fetched_at": "2026-11-18T14:08:46.124089+00:00",
       "path": "entries/other/d3-d3-interpolate.md",
       "summary": "2つの値の間を補間する。READMEには、数値、色、文字列、配列、入れ子状のオブジェクトが扱えるとある。"
+    },
+    {
+      "name": "jsfxr",
+      "genre": "other",
+      "url": "https://github.com/chr15m/jsfxr",
+      "repo": "chr15m/jsfxr",
+      "license": "Unlicense",
+      "stars": 498,
+      "language": "JavaScript",
+      "created": "2015-07-27",
+      "updated": "2026-05-05",
+      "forks": 61,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 564,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "README内のJSON風サウンド定義例でp_base_freqの値が「0.2612<F2>6191208337196」となっており、数値として不正です。 READMEのシリアライズ済み音声データ例には「0.2612<F2>6191208337196」という壊れた数値表記があります。この例はそのまま実行できる状態ではありません。READMEには他のAPI例もありますが、実用性と再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/unicodef1wn/status/2132701206975795264"
+      ],
+      "fetched_at": "2026-12-16T03:48:21.337523+00:00",
+      "path": "entries/other/chr15m-jsfxr.md",
+      "summary": "公式READMEによると、JavaScriptで効果音を生成・再生でき、プリセットの利用、音声データからの再生、バッファやWAVデータURIの取得、短縮形式とJSONの相互変換ができます。READMEは、サウンド定義を変異させる低レベルAPIにも触れています。"
     },
     {
       "name": "高性价比职场指南",
