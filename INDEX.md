@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3442 件 — リポジトリ 2411, リンク集 159, 記事 607, モデル 249, プロンプト 16 / ⚑ 要確認 2989 件
+収録 3443 件 — リポジトリ 2411, リンク集 159, 記事 608, モデル 249, プロンプト 16 / ⚑ 要確認 2990 件
 
 ## リポジトリ（2411）
 
@@ -3480,9 +3480,9 @@
 - **[Gemma4-for-MiniMax-H3-Prompt-Extend](models/prompt-design/wuli-art-gemma4-for-minimax-h3-prompt-extend.md)** ⚑
   - 公式モデルカードでは、Gemma4-12B-ITをMiniMax-H3向けにファインチューニングしたプロンプト拡張モデルと説明されている。FL2VAとRef2VAの入力形式に対応し、指示とタスク文脈を映像・音声生成向けの記述に整理する。カードが説明する拡張対象には、シーン、動作、カメラ移動、時間変化、音の記述や、参照素
 
-## 記事（607）
+## 記事（608）
 
-### 記事（516）
+### 記事（517）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -3574,6 +3574,7 @@
 - **[Claude Codeで最近使っているTips【2026/11】](articles/2026-11-10-author-claude-code-tips-2026-11.md)** ⚑
 - **[Claude Codeで最近使っているTips【2026/11】— HTMLレポートとスマホでの閲覧](articles/2026-11-10-author-claude-code-tips-2026-11-html.md)** ⚑
 - **[Claude Codeの利用量とAPI料金換算の個人報告](articles/2026-10-25-bernat-vadell-claude-code-api.md)** ⚑  Bernat Vadell
+- **[Claude Codeの実験的Code Modeを有効にする手順](articles/2026-11-14-author-claude-code-code-mode.md)** ⚑
 - **[Claude Codeの補足情報と実行時の権限制御](articles/2026-03-22-michael-livshits-claude-code.md)** ⚑  Michael Livshits
 - **[Claude Codeをスマホから音声入力で使う｜メーラー内に「AIに頼む」画面を作った Kurage AI Mail](articles/2026-12-07-author-claude-code-ai-kurage-ai-mail.md)** ⚑
 - **[Claude Connectors：Claudeを外部アプリに接続する方法](articles/2026-05-13-author-claude-connectors-claude.md)** ⚑
@@ -4641,6 +4642,7 @@
 - [Claude Codeで最近使っているTips【2026/11】](articles/2026-11-10-author-claude-code-tips-2026-11.md) — unverified / prompt-railなどの使用感や作業効率に関する効果は著者の報告であり、独立した実測ではない。Remote Controlの利用条件はプランや組織設定に依存し、Agent Teamsは実験的機能である。
 - [Claude Codeで最近使っているTips【2026/11】— HTMLレポートとスマホでの閲覧](articles/2026-11-10-author-claude-code-tips-2026-11-html.md) — unverified / 記事内の手順・機能説明は著者の記述に基づき、この記事の記載内容や実用性を独立検証したものではない。Artifactsからのスマホ閲覧や各機能の動作条件は、利用するサービス・環境・バージョンに依存する場合がある。
 - [Claude Codeの利用量とAPI料金換算の個人報告](articles/2026-10-25-bernat-vadell-claude-code-api.md) — unverified / 自己申告。モデルやキャッシュの有効期間が不明で換算額は再現できない。
+- [Claude Codeの実験的Code Modeを有効にする手順](articles/2026-11-14-author-claude-code-code-mode.md) — unverified / 「ワークフローが3.1倍速くなった」は投稿者の主張で、独立した測定結果として確認できていない。Code Modeは実験的機能であり、利用可能なモデルや実行条件がある。
 - [Claude Codeの補足情報と実行時の権限制御](articles/2026-03-22-michael-livshits-claude-code.md) — unverified / リマインダーの効果は実測していない。実行権限は実行基盤で判定する。
 - [Claude Codeをスマホから音声入力で使う｜メーラー内に「AIに頼む」画面を作った Kurage AI Mail](articles/2026-12-07-author-claude-code-ai-kurage-ai-mail.md) — unverified / 記事の説明および画面例に基づく情報で、独立した実用・再現性確認は行っていない（unverified）。実機での挙動、対応ブラウザ・端末、導入条件の詳細は記事だけでは確認できない。
 - [Claude Connectors：Claudeを外部アプリに接続する方法](articles/2026-05-13-author-claude-connectors-claude.md) — unverified / 記事中の「200以上」というコネクター数、個別アプリの利用例や効果、独自コネクターの構築所要時間は記事の記述であり、独立確認していません。利用できるコネクターやプラン条件は変わる可能性があります。Anthropicの案内では、リモートコネクターは有料プラン向けで、カスタムコネクターはAnthropic未検証のサービスにも接続できるため、接続先と権限の確認が必要です。

@@ -1,5 +1,5 @@
 {
-  "count": 3442,
+  "count": 3443,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17796,6 +17796,24 @@
       ],
       "fetched_at": "2026-11-10T04:18:49Z",
       "path": "articles/2026-10-25-bernat-vadell-claude-code-api.md"
+    },
+    {
+      "name": "Claude Codeの実験的Code Modeを有効にする手順",
+      "genre": "article",
+      "url": "https://x.com/Av1dlive/status/2121643623376941103",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「ワークフローが3.1倍速くなった」は投稿者の主張で、独立した測定結果として確認できていない。Code Modeは実験的機能であり、利用可能なモデルや実行条件がある。",
+      "type": "article",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/Av1dlive/status/2121687525601456355"
+      ],
+      "fetched_at": "2026-12-16T03:50:33.237995+00:00",
+      "path": "articles/2026-11-14-author-claude-code-code-mode.md"
     },
     {
       "name": "Claude Codeの補足情報と実行時の権限制御",
