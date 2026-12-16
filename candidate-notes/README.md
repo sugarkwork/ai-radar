@@ -22,6 +22,8 @@
 - [X: unicodef1wn の投稿](https://x.com/unicodef1wn/status/2132701206975795264)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Calinou/awesome-gamedev>。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/bevyengine/bevy>。
+- [X: undefinedKi の投稿](https://x.com/undefinedKi/status/2121706023950090340)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: umerdarazkha の投稿](https://x.com/umerdarazkha/status/2120403101790392531)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/gamedev-skills/awesome-gamedev-agent-skills>。
@@ -96,6 +98,7 @@
 - [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2121703811492491709)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/crewAIInc/crewAI>。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/firecrawl/firecrawl>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2121596332280549774)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: dextune の投稿](https://x.com/dextune/status/2121664466723180883)
@@ -173,6 +176,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NO8D_2026 の投稿](https://x.com/NO8D_2026/status/2120433199948214302)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121706250174132386)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121700976524669093)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121697968093082085)
@@ -215,6 +220,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/yijunwang2/moss-anypaint>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121616476746760681)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: IamKhanPhD の投稿](https://x.com/IamKhanPhD/status/2121706802928861442)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: FishAudio の投稿](https://x.com/FishAudio/status/2132520998893129946)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
