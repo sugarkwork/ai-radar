@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3523 件 — リポジトリ 2475, リンク集 162, 記事 612, モデル 258, プロンプト 16 / ⚑ 要確認 3066 件
+収録 3525 件 — リポジトリ 2476, リンク集 162, 記事 612, モデル 259, プロンプト 16 / ⚑ 要確認 3068 件
 
-## リポジトリ（2475）
+## リポジトリ（2476）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（747）
+### その他（748）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -515,6 +515,7 @@
 | [pixi-viewport](entries/other/pixijs-userland-pixi-viewport.md) ⚑ | 1,222 | 184 | 毎日 | 27 | 2026-11-14 | 2026-11-18 | 2026-12-16 | MIT |
 | [It's giving](entries/other/gazijarin-itsgiving.md) ⚑ | 1,220 | 155 | 月次 | 0 | 2026-09-08 | 2026-12-01 | 2026-12-16 | MIT |
 | [CSAPP 中文 Markdown 学习资料](entries/other/sunnymaria-csapp-zh-markdown.md) ⚑ | 1,205 | 166 | 月次 | 0 | 2026-10-09 | 2026-11-30 | 2026-12-16 | unknown |
+| [Capptivo](entries/other/sechak-ag-capptivo.md) ⚑ | 1,205 | 117 | 月次 | 0 | 2026-10-13 | 2026-12-16 | 2026-12-16 | MIT |
 | [Web Interface Guidelines](entries/other/vercel-labs-web-interface-guidelines.md) ⚑ | 1,200 | 80 | 停滞 | 0 | 2026-10-05 | 2026-11-17 | 2026-12-16 | MIT |
 | [VFX-JS](entries/other/fand-vfx-js.md) ⚑ | 1,193 | 40 | 毎日 | 55 | 2026-11-14 | 2026-11-16 | 2026-12-16 | MIT |
 | [Inkstone](entries/other/shuaiplus-inkstone.md) ⚑ | 1,188 | 1,095 | 月次 | 0 | 2026-10-07 | 2026-11-17 | 2026-12-16 | unknown |
@@ -3011,7 +3012,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（258）
+## モデル（259）
 
 ### モデル推論・配信（86）
 
@@ -3374,7 +3375,7 @@
 - **[lucidml/gta](models/video-gen/lucidml-gta.md)**
   - 公式モデルカードによると、開始画像1枚とキー入力から動画を1フレームずつ生成し、ブラウザーへ配信する対話型ワールドモデル。GTAモデルにはテキスト入力がなく、ゲームエンジンではなくモデルがフレームを生成すると作者は説明している。実用性能や再現性は独立検証していない。
 
-### 画像生成・編集（21）
+### 画像生成・編集（22）
 
 - **[AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF](models/image-gen/atomicchat-qwen-image-2.1-turbo-uncensored-gguf.md)** ⚑
   - Qwen-Image-2.1-Turbo向けのQwen3-VL-8B-InstructテキストエンコーダーをGGUF形式で配布。モデルカードはstable-diffusion.cppでのローカル画像生成と、llama.cppでエンコーダーをチャットモデルとして使う方法を掲載している。作者によれば変更したのはエンコーダー
@@ -3402,6 +3403,8 @@
   - ComfyUI向けのMiniMax H3 Imageモデルファイル一式。モデルカードはText-to-Imageモデルとして分類し、Image Edit、Text to Image、Character Swapのワークフローを掲載している。
 - **[MiniMax-H3-Image](models/image-gen/minimaxai-minimax-h3-image.md)**
   - 公式モデルカードは、テキストからの画像生成と、1枚以上の参照画像を使った画像編集に対応すると説明しています。参照画像は最大16枚で、約4–20MPの画像を扱い、約16MPで最良の結果を得られるとしています。高い指示追従性や出力品質に関する記述は配布者の説明です。
+- **[MiniMax-H3-Image Character Swap](models/image-gen/akhaliq-minimax-h3-image-character-swap.md)** ⚑
+  - 公開者の説明では、シーン画像を<Picture 1>、キャラクター参照画像を<Picture 2>として対象人物を指定し、背景・照明・他の人物・ポーズを保ちながらキャラクターを差し替える画像編集モデル。公開者はアニメ・イラストから実写シーンへの差し替えも説明している。これらの効果は公開者の主張であり、独立検証は未確認。
 - **[MiniMaxImage_hdr_diffusers_vae](models/image-gen/felldude-minimaximage_hdr_diffusers_vae.md)** ⚑
   - MiniMax-H3の画像再構成・強調向けHDR VAEとして配布されている。モデルカードは、ベースVAEとの比較で勾配エネルギーや高周波成分の保持が増えたと説明する一方、画素誤差や色差はベースVAEの方が小さいと報告している。これらは配布者掲載の評価結果であり、独立検証済みの効果ではない。
 - **[Nemotron-Labs-Image-30B-A3B](models/image-gen/nvidia-nemotron-labs-image-30b-a3b.md)** ⚑
@@ -5685,6 +5688,7 @@
 - [MOSS-Image-Baseの二段階ComfyUIワークフロー](articles/2026-11-05-ciclosporin-moss-image-base-comfyui.md) — unverified / 生成は実行しておらず、画質、再現性、必要VRAM、処理時間、配布JSONのライセンスと再配布条件は未確認。作例の枚数、seed、選別の有無は作者の報告。
 - [Magnific](links/image-gen/https-www.magnific.com.md) — unverified / Premium月14.50ドル相当の年払い表示は2026-11-08の記録。現行価格、API料金、素材の権利条件は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [MiniMax H3 Image（Comfy-Org再パッケージ）](models/image-gen/comfy-org-minimax-h3-image.md) — unverified / Comfy-Org版READMEはComfyUIへのファイル配置先を示すが、必要なComfyUIのバージョン、ハードウェア要件、実行手順全体は明記していない。独立した動作確認は未実施。利用前にライセンス条件を確認すること。年間売上が100万米ドルを超える場合、または第三者向けホステッドサービスを提供する場合は、MiniMaxの事前の書面許可が必要と記載されている。
+- [MiniMax-H3-Image Character Swap](models/image-gen/akhaliq-minimax-h3-image-character-swap.md) — unverified / カードの機能説明と比較結果は公開者による報告で、独立検証は未確認。Diffusersでの実行にはdiffusers==0.43.0と約140 GBのVRAMが必要と記載されている。ComfyUI手順にはComfyUI 0.45.0以上とtemplate pack 0.11.104以上が必要。ライセンスはMiniMax-H3-Image Community License Agreementと記載され、米国・EU・英国・韓国を除く地域で商用利用可能とのカード要約があるが、適用地域や利用条件はライセンス本文で確認すること。
 - [MiniMax-H3-ImageをRTX 4070 12GBで解像度別に生成した時間の記録](articles/2026-11-14-author-minimax-h3-image-rtx-4070-12gb.md) — unverified / 生成時間は投稿者の環境での計測。記事によると各条件は1回ずつで、初回読み込みの有無が混在している。独立した再計測ではない。
 - [MiniMaxImage_hdr_diffusers_vae](models/image-gen/felldude-minimaximage_hdr_diffusers_vae.md) — unverified / モデルカード掲載の比較結果（PSNR、SSIM、色差、勾配エネルギー等）と画質向上の説明は配布者の報告であり、評価条件や実用上の再現性は独立に確認されていない。掲載のDiffusers例がこのVAEをMiniMax-H3の再構成にどう組み込むかは明確でない。
 - [Napkin AI](links/image-gen/https-www.napkin.ai.md) — unverified / 無料500クレジット/週・Plus月9ドル・Pro月22ドルは2026-11-08の記録。現行価格とエクスポート・商用条件は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -6595,6 +6599,7 @@
 - [pixi-viewport](entries/other/pixijs-userland-pixi-viewport.md) — unverified / READMEによると、2026年10月以降、Claudeがコード編集を支援し、メンテナーが各変更をリリース前にレビューしている。
 - [It's giving](entries/other/gazijarin-itsgiving.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [CSAPP 中文 Markdown 学习资料](entries/other/sunnymaria-csapp-zh-markdown.md) — unverified / README说明正文整理所用OCR源文件来自 Hansimov/csapp；仓库的许可证状态由已提供的GitHub数据标记为unknown，资料的再利用授权范围未确认。 GitHub APIでライセンスを確認できていません。
+- [Capptivo](entries/other/sechak-ag-capptivo.md) — unverified / 一次資料で未確認: 依存関係。
 - [Web Interface Guidelines](entries/other/vercel-labs-web-interface-guidelines.md) — unverified / 添付READMEは「Locale」で途切れており、続きの内容は確認できていません。提示部分には依存関係と実行条件の記載がありません。
 - [VFX-JS](entries/other/fand-vfx-js.md) — unverified / 一次資料で未確認: 有効性。
 - [Inkstone](entries/other/shuaiplus-inkstone.md) — unverified / GitHub APIでライセンスを確認できていません。

@@ -1,5 +1,5 @@
 {
-  "count": 3523,
+  "count": 3525,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -45604,6 +45604,30 @@
       "summary": "公式モデルカードは、テキストからの画像生成と、1枚以上の参照画像を使った画像編集に対応すると説明しています。参照画像は最大16枚で、約4–20MPの画像を扱い、約16MPで最良の結果を得られるとしています。高い指示追従性や出力品質に関する記述は配布者の説明です。"
     },
     {
+      "name": "MiniMax-H3-Image Character Swap",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/akhaliq/MiniMax-H3-Image-Character-Swap",
+      "model": "akhaliq/MiniMax-H3-Image-Character-Swap",
+      "license": "other",
+      "downloads": 355,
+      "likes": 103,
+      "created": "2026-11-14",
+      "updated": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "カードの機能説明と比較結果は公開者による報告で、独立検証は未確認。Diffusersでの実行にはdiffusers==0.43.0と約140 GBのVRAMが必要と記載されている。ComfyUI手順にはComfyUI 0.45.0以上とtemplate pack 0.11.104以上が必要。ライセンスはMiniMax-H3-Image Community License Agreementと記載され、米国・EU・英国・韓国を除く地域で商用利用可能とのカード要約があるが、適用地域や利用条件はライセンス本文で確認すること。",
+      "type": "model",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2121771916839018663"
+      ],
+      "fetched_at": "2026-12-16T19:55:14Z",
+      "path": "models/image-gen/akhaliq-minimax-h3-image-character-swap.md",
+      "summary": "公開者の説明では、シーン画像を<Picture 1>、キャラクター参照画像を<Picture 2>として対象人物を指定し、背景・照明・他の人物・ポーズを保ちながらキャラクターを差し替える画像編集モデル。公開者はアニメ・イラストから実写シーンへの差し替えも説明している。これらの効果は公開者の主張であり、独立検証は未確認。"
+    },
+    {
       "name": "MiniMax-H3-ImageをRTX 4070 12GBで解像度別に生成した時間の記録",
       "genre": "image-gen",
       "url": "https://x.com/sep_is_heim/status/2120668479351325040",
@@ -75941,6 +75965,37 @@
       "fetched_at": "2026-11-30T13:37:01.553281+00:00",
       "path": "entries/other/sunnymaria-csapp-zh-markdown.md",
       "summary": "CSAPP第3版の中文正文を章別に読み進め、练习题と原书提供的答案を確認できます。八个配套实验也有中文说明，并附有官方自学实验包的获取入口。在线阅读网站据README介绍提供章节导航、全文搜索、前后页跳转和深色模式；也可在仓库中阅读Markdown或下载ZIP离线阅读。"
+    },
+    {
+      "name": "Capptivo",
+      "genre": "other",
+      "url": "https://github.com/SECHAK-AG/capptivo",
+      "repo": "SECHAK-AG/capptivo",
+      "license": "MIT",
+      "stars": 1205,
+      "language": "TypeScript",
+      "created": "2026-07-28",
+      "updated": "2026-10-13",
+      "forks": 117,
+      "open_issues": 43,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 28,
+      "size_kb": 469721,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121772168556036402"
+      ],
+      "fetched_at": "2026-12-16T19:57:10.754198+00:00",
+      "path": "entries/other/sechak-ag-capptivo.md",
+      "summary": "macOS、Windows、Linux向けの画面録画ツール。ディスプレイ・ウィンドウ・範囲の録画、カメラ映像、マイク・システム音声の収録、注釈、カーソル追従やクリックに基づくズーム、字幕機能をREADMEで案内している。Linuxでは範囲選択に未対応で、編集時にクロップする。"
     },
     {
       "name": "Web Interface Guidelines",
