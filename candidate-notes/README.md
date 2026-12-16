@@ -43,6 +43,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/rdg0409/ideogram-4.6-dev-skin-texture-lora>。
 - [X: stevefoaur の投稿](https://x.com/stevefoaur/status/2132754789914251638)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: starlight_jazz の投稿](https://x.com/starlight_jazz/status/2133066489343455629)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。
 - [X: soyaakinohara6 の投稿](https://x.com/soyaakinohara6/status/2132630915855876178)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/soyaakinohara/Qwen4-35BA3B-Uncensored-Deepseek-distilled-enpitsu-ja-v2>。
 - [X: souhiro_meem_ch の投稿](https://x.com/souhiro_meem_ch/status/2121624190080139352)
@@ -100,6 +102,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: cookie_sns の投稿](https://x.com/cookie_sns/status/2120427422315356654)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: chasen_liao の投稿](https://x.com/chasen_liao/status/2132664636352958535)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bruh_who_ の投稿](https://x.com/bruh_who_/status/2121646930032009343)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -139,6 +144,8 @@
 - [X: SakanaAILabs の投稿](https://x.com/SakanaAILabs/status/2132653434994331760)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121698432603881596)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121683333432140025)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/supabase/supabase>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121638034978357664)
@@ -154,6 +161,10 @@
 - [X: NVIDIAAI の投稿](https://x.com/NVIDIAAI/status/2121662775701410278)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NO8D_2026 の投稿](https://x.com/NO8D_2026/status/2120433199948214302)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121700976524669093)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121697968093082085)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121689959010845074)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -224,6 +235,10 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: AIKSK9527 の投稿](https://x.com/AIKSK9527/status/2120442684339003856)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: 0xsmerkzz の投稿](https://x.com/0xsmerkzz/status/2121701987091722736)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。
 - [X: 0xclayo の投稿](https://x.com/0xclayo/status/2121631245037682817)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/blender/blender>。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/synfig/synfig>。
