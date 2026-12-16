@@ -1,5 +1,5 @@
 {
-  "count": 3504,
+  "count": 3507,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -47975,6 +47975,37 @@
       "summary": "READMEでは、英語学習向けのリソースを、学習方法、リスニング、スピーキング、動画視聴、読解、ライティング、AI活用、文法、語彙、ツール、練習問題などの項目に分けて紹介している。"
     },
     {
+      "name": "Awesome Gamedev",
+      "genre": "link-inspiration",
+      "url": "https://github.com/Calinou/awesome-gamedev",
+      "repo": "Calinou/awesome-gamedev",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はClaude Code向けスキル、Unity/Godot/Blender MCP、Phaser、three.js、ComfyUI、TRELLIS.2などが並ぶと述べているが、提供されたREADME抜粋では該当項目を照合できない。リスト全体の内容、各リンクの現在の状態および各項目の利用条件はこの確認では不明。",
+      "stars": 3275,
+      "forks": 261,
+      "open_issues": 75,
+      "size_kb": 255,
+      "language": "unknown",
+      "created": "2015-08-20",
+      "updated": "2026-08-25",
+      "archived": false,
+      "license": "CC-BY-SA-4.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/unjeon_auto/status/2133043015346446601"
+      ],
+      "fetched_at": "2026-12-16T16:45:36.088980+00:00",
+      "path": "entries/link-inspiration/calinou-awesome-gamedev.md",
+      "summary": "READMEはゲーム開発に関連するソフトウェア、素材、学習資料などをまとめたリストと説明している。READMEに掲載された例にはゲームエンジン、音声編集ソフト、素材集、コミュニティがある。個々の項目の現状や利用条件は各リンク先で確認する必要がある。"
+    },
+    {
       "name": "Awesome Fable 5.2",
       "genre": "link-inspiration",
       "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
@@ -58169,6 +58200,30 @@
       "fetched_at": "2026-12-15T07:29:01.905004+00:00",
       "path": "models/model-serving/mradermacher-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic-gguf.md",
       "summary": "GGUF形式の量子化モデルをローカル推論に使う手順がモデルカードに掲載されている。llama.cppではローカルサーバー起動またはCLI推論の例があり、Ollama用の実行例もある。これらはカードに記載された利用方法であり、実機での動作確認結果ではない。"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-Obliterated",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
+      "model": "0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
+      "license": "mit",
+      "downloads": 608,
+      "likes": 73,
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "拒否率などの評価結果は配布者の自己報告で、独立検証は未確認。作者は安全性拒否が大幅に低下したとして、認可されたレッドチーム、解釈可能性研究、管理されたローカル環境向けとしている。記載された編集環境はRTX PRO 6000 Blackwell 4基で、他構成での必要資源や再現性は不明。",
+      "type": "model",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/0xSero/status/2132735090253807955"
+      ],
+      "fetched_at": "2026-12-16T16:48:40Z",
+      "path": "models/model-serving/0xsero-deepseek-v4.1-flash-1214-obliterated.md",
+      "summary": "配布者は、DeepSeek-V4.1-Flash-1214の拒否方向を除去したモデルと説明している。モデルカードの自己評価では、thinking=Falseの有害プロンプト50件で拒否が45/50（90%）から4/50（8%）に低下し、thinking=Trueでは12/50（24%）が拒否したと報告されている。独立検"
     },
     {
       "name": "DistServe: LLM推論のprefillとdecodeを分離するサービング方式",
@@ -96657,6 +96712,37 @@
       "fetched_at": "2026-11-12T06:13:54.236477+00:00",
       "path": "entries/video-gen/abubakrchan-product-launch-motion.md",
       "summary": "READMEでは、WebサイトのURLを入力として、Claude Codeが構成を作り、HTMLベースの動画を制作・レンダリングするスキルと説明されている。作者は音楽・効果音を同期させた60 fpsのMP4を出力すると述べている。これはREADME上の説明であり、独立した動作確認ではない。出典: https://git"
+    },
+    {
+      "name": "SenseNova-Realita",
+      "genre": "video-gen",
+      "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "repo": "OpenSenseNova/SenseNova-Realita",
+      "license": "Apache-2.0",
+      "stars": 429,
+      "language": "Python",
+      "created": "2026-12-02",
+      "updated": "2026-12-11",
+      "forks": 40,
+      "open_issues": 0,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 21,
+      "size_kb": 50074,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "0.71秒ごとの切替や最長24時間の連続生成、リアルタイム性能はREADMEの説明・デモに基づく。独立した再現確認は未実施。リアルタイム性能の記載はRTX 5090複数GPUを用いたオフラインベンチマーク条件に限られる。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2132924403377938692"
+      ],
+      "fetched_at": "2026-12-16T16:46:34.012237+00:00",
+      "path": "entries/video-gen/opensensenova-sensenova-realita.md",
+      "summary": "公式READMEでは、参照画像とグローバルプロンプトでキャラクター・場面を設定し、音声またはテキストを用いて音声と映像を連続チャンクで生成するデジタルヒューマンモデルとして説明されている。区間ごとのモーションプロンプトは17フレーム（24 fpsで約0.71秒）ごとに更新できるとされる。作者は、キャラクターを開始時に設"
     },
     {
       "name": "comfyui-SelfLift",

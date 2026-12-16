@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3504 件 — リポジトリ 2462, リンク集 162, 記事 612, モデル 252, プロンプト 16 / ⚑ 要確認 3047 件
+収録 3507 件 — リポジトリ 2464, リンク集 162, 記事 612, モデル 253, プロンプト 16 / ⚑ 要確認 3050 件
 
-## リポジトリ（2462）
+## リポジトリ（2464）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1404,7 +1404,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-16 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-16 | MIT |
 
-### 動画生成パイプライン（201）
+### 動画生成パイプライン（202）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1530,6 +1530,7 @@
 | [DataMagic](entries/video-gen/hkustdial-datamagic.md) ⚑ | 475 | 11 | 月次 | 0 | 2026-12-04 | 2026-12-07 | 2026-12-16 | MIT |
 | [ComfyUI MiniMax H3 首尾帧视频工作流](entries/video-gen/pixelaigc-comfyui-minimax-h3-workflow.md) ⚑ | 469 | 78 | 停滞 | 0 | 2026-09-10 | 2026-11-15 | 2026-12-16 | unknown |
 | [Product Launch Motion](entries/video-gen/abubakrchan-product-launch-motion.md) ⚑ | 452 | 59 | 毎日 | 33 | 2026-10-21 | 2026-11-12 | 2026-12-16 | MIT |
+| [SenseNova-Realita](entries/video-gen/opensensenova-sensenova-realita.md) ⚑ | 429 | 40 | 毎日 | 21 | 2026-12-11 | 2026-12-16 | 2026-12-16 | Apache-2.0 |
 | [comfyui-SelfLift](entries/video-gen/facok-comfyui-selflift.md) ⚑ | 418 | 26 | 月次 | 0 | 2026-09-18 | 2026-11-12 | 2026-12-16 | unknown |
 | [AI アニメ単元劇（AI Anime Series）](entries/video-gen/10291124jcjc-dotcom-ai-anime-series.md) ⚑ | 393 | 82 | 月次 | 3 | 2026-10-28 | 2026-11-18 | 2026-12-16 | unknown |
 | [WorldFoundry](entries/video-gen/openenvision-worldfoundry.md) ⚑ | 378 | 34 | 週次 | 9 | 2026-11-25 | 2026-12-01 | 2026-12-16 | Apache-2.0 |
@@ -2494,7 +2495,7 @@
 | [Pixel Atlas](entries/link-asset/polang233-pixel-atlas.md) ⚑ | 61 | 6 | 週次 | 7 | 2026-11-17 | 2026-12-14 | 2026-12-16 | MPL-2.0 |
 | [Pepicons](entries/link-asset/cycraft-pepicons.md) | 60 | 6 | 月次 | 2 | 2026-12-10 | 2026-12-11 | 2026-12-16 | CC-BY-4.0 |
 
-### リンク（作例・インスピレーション）（21）
+### リンク（作例・インスピレーション）（22）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2509,6 +2510,7 @@
 | [AI副業赚钱资讯合集](entries/link-inspiration/xiaomingx-ai-money-maker-handbook.md) ⚑ | 7,712 | 719 | 毎日 | 30 | 2026-11-24 | 2026-11-24 | 2026-12-16 | Apache-2.0 |
 | [The Book of Shaders](entries/link-inspiration/patriciogonzalezvivo-thebookofshaders.md) ⚑ | 7,098 | 763 | 停滞 | 0 | 2026-02-28 | 2026-12-10 | 2026-12-16 | unknown |
 | [Awesome English](entries/link-inspiration/yvoronoy-awesome-english.md) ⚑ | 4,899 | 507 | 月次 | 0 | 2026-11-10 | 2026-11-23 | 2026-12-16 | CC0-1.0 |
+| [Awesome Gamedev](entries/link-inspiration/calinou-awesome-gamedev.md) ⚑ | 3,275 | 261 | 停滞 | 0 | 2026-08-25 | 2026-12-16 | 2026-12-16 | CC-BY-SA-4.0 |
 | [Awesome Fable 5.2](entries/link-inspiration/fengyiqicoder-awesome-fable-5.2.md) ⚑ | 2,566 | 160 | 毎日 | 51 | 2026-12-12 | 2026-12-15 | 2026-12-16 | CC0-1.0 |
 | [Awesome Web Desktops](entries/link-inspiration/syxanash-awesome-web-desktops.md) ⚑ | 2,173 | 125 | 週次 | 17 | 2026-12-12 | 2026-12-13 | 2026-12-16 | CC0-1.0 |
 | [Awesome RSI](entries/link-inspiration/lobehub-awesome-rsi.md) ⚑ | 1,194 | 104 | 毎日 | 60 | 2026-11-26 | 2026-12-07 | 2026-12-16 | CC0-1.0 |
@@ -2998,9 +3000,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（252）
+## モデル（253）
 
-### モデル推論・配信（83）
+### モデル推論・配信（84）
 
 - **[Abiray Qwen4-35B-A3B Uncensored Abliterated i1 GGUF](models/model-serving/abiray-qwen4-35b-a3b-uncensored-abliterated-i1-gguf.md)** ⚑
   - Qwen4-35B-A3B由来の視覚入力対応GGUF量子化モデル。モデルカードには画像入力用BF16 mmprojファイルとMTP投機デコード用設定の記載がある。作者の説明では、この版はOpenUncensoredモデルを基にimatrix校正して量子化したもの。
@@ -3038,6 +3040,8 @@
   - DeepSeek-V4-Flash-0731を基にしたGGUF形式の量子化モデル。モデルカードにはllama-modchip v3.1.1を使う導入手順、ローカルサーバー起動例、対話実行例がある。作者はApple Metal、NVIDIA CUDA、Vulkan、ARM64 NEON、x86-64 AVX2/AVX-5
 - **[DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF](models/model-serving/mradermacher-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic-gguf.md)** ⚑
   - GGUF形式の量子化モデルをローカル推論に使う手順がモデルカードに掲載されている。llama.cppではローカルサーバー起動またはCLI推論の例があり、Ollama用の実行例もある。これらはカードに記載された利用方法であり、実機での動作確認結果ではない。
+- **[DeepSeek-V4.1-Flash-1214-Obliterated](models/model-serving/0xsero-deepseek-v4.1-flash-1214-obliterated.md)** ⚑
+  - 配布者は、DeepSeek-V4.1-Flash-1214の拒否方向を除去したモデルと説明している。モデルカードの自己評価では、thinking=Falseの有害プロンプト50件で拒否が45/50（90%）から4/50（8%）に低下し、thinking=Trueでは12/50（24%）が拒否したと報告されている。独立検
 - **[Edge0-145B · Q3_K](models/model-serving/edge0-edge0-145b-q3k.md)** ⚑
   - 配布ページと公式READMEによると、Edge0-145B Q3_Kはedge0-strataエンジン上でローカル推論でき、edge0-inferのserveコマンドでローカルAPIサーバー、chatコマンドで対話を起動できます。配布者はRTX 5090 D 24 GBでの速度値とベンチマーク結果を掲載しています。
 - **[GLM-5.3-Flash hand-mixed GGUF（AJ-IQ2_XXS／AJ-IQ3_XXS）](models/model-serving/aj9o9-glm-5.3-flash-gguf.md)** ⚑
@@ -5735,6 +5739,7 @@
 - [AI副業赚钱资讯合集](entries/link-inspiration/xiaomingx-ai-money-maker-handbook.md) — unverified / 「已验证的技术赚钱方案」などの収益化に関する記述はREADME上の説明で、成果や再現性の根拠は確認できない。
 - [The Book of Shaders](entries/link-inspiration/patriciogonzalezvivo-thebookofshaders.md) — unverified / READMEの記載に基づく紹介。LICENSE欄は「All rights reserved」と記載されており、再利用条件の詳細は不明。 GitHub APIでライセンスを確認できていません。
 - [Awesome English](entries/link-inspiration/yvoronoy-awesome-english.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Awesome Gamedev](entries/link-inspiration/calinou-awesome-gamedev.md) — unverified / 投稿者はClaude Code向けスキル、Unity/Godot/Blender MCP、Phaser、three.js、ComfyUI、TRELLIS.2などが並ぶと述べているが、提供されたREADME抜粋では該当項目を照合できない。リスト全体の内容、各リンクの現在の状態および各項目の利用条件はこの確認では不明。
 - [Awesome Fable 5.2](entries/link-inspiration/fengyiqicoder-awesome-fable-5.2.md) — unverified / 309件の公開作品、179件の動画デモ、リンク確認日などの件数・状態はREADME記載の管理者による説明。個々のリンクの現在の稼働状況は独立確認していない。
 - [Awesome Web Desktops](entries/link-inspiration/syxanash-awesome-web-desktops.md) — unverified / 個々の掲載サイトの現在の稼働状況や安全性は未確認。掲載先には点滅するアニメーション、政治・思想・暗号資産関連の内容が含まれる場合があるとREADMEが注意している。
 - [Awesome RSI](entries/link-inspiration/lobehub-awesome-rsi.md) — unverified / 依存関係および実行条件はREADMEに記載がなく不明。
@@ -6031,6 +6036,7 @@
 - [DeepSeek V4.1 Flash 1214 Uncensored GSQ-RCO GGUF](models/model-serving/atomicchat-deepseek-v4.1-flash-1214-uncensored-gsq-rco-gguf.md) — unverified / 投稿の「12 GB GPUで実行可能」という主張は、対象の1214版について確認できない。配布者のガイドでは12 GB GPU向けを1017版とし、1214版のGGUFは約223〜304 GBと記載。対象リポジトリでは配布者がIQ2_XXS版の生成をA100 80 GB＋CPUオフロードで試したと報告し、他の5ビルドはこのリビジョンで生成テストなしとしている。これらは配布者の報告であり、独立した実機検証ではない。
 - [DeepSeek-V4-Flash-0731-MaxQ-v4-64GB-CPU-GGUF](models/model-serving/synchopate-deepseek-v4-flash-0731-maxq-v4-64gb-cpu-gguf.md) — unverified / 作者はZen 5 16コア・GPUなしの速度を報告しているが、独立した実機検証ではない。モデルカードはCPU実行に空きRAM 61 GiB以上を目安として記し、60 GiB制限下ではページ再読込が発生すると説明している。
 - [DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF](models/model-serving/mradermacher-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic-gguf.md) — unverified / 投稿にあるPocketPal AIでの検索・ダウンロード手順、スマートフォンでの動作、オフライン利用はこのモデルカードで確認できず、未検証。必要なメモリや対応端末も不明。作者のモデルカードはこの配布物を「static quants」と記載し、モデルツリーではQwen3.5-4B系を基にした系譜を示している。投稿の「DeepSeek V4 Pro 4B」という呼び方だけでは元のDeepSeek V4 Proそのものとは確認できない。
+- [DeepSeek-V4.1-Flash-1214-Obliterated](models/model-serving/0xsero-deepseek-v4.1-flash-1214-obliterated.md) — unverified / 拒否率などの評価結果は配布者の自己報告で、独立検証は未確認。作者は安全性拒否が大幅に低下したとして、認可されたレッドチーム、解釈可能性研究、管理されたローカル環境向けとしている。記載された編集環境はRTX PRO 6000 Blackwell 4基で、他構成での必要資源や再現性は不明。
 - [Edge0-145B · Q3_K](models/model-serving/edge0-edge0-145b-q3k.md) — unverified / 速度・ベンチマーク値は配布者の報告です。ライセンスの適用範囲と商用利用条件は、Edge0およびQwen由来部分それぞれのライセンス本文で確認してください。
 - [GLM-5.3-Flash hand-mixed GGUF（AJ-IQ2_XXS／AJ-IQ3_XXS）](models/model-serving/aj9o9-glm-5.3-flash-gguf.md) — unverified / README記載の速度・品質評価は配布者による測定・主張で、独立検証は未確認。AJ-IQ3_XXSは配布者もベンチマーク未実施としている。READMEの言語メタデータは英語・中国語だが、日本語対応の有無は記載から確認できない。
 - [GameDecider v0.1 (Ettin-400M)](models/model-serving/holdoutlabs-gamedecider.md) — unverified / 性能、精度、レイテンシ、評価値は作者による報告で、独立実測ではありません。評価セットは非公開と記載されています。実用時の精度やしきい値の適合性は利用者側の質問で確認されていません。
@@ -7137,6 +7143,7 @@
 - [DataMagic](entries/video-gen/hkustdial-datamagic.md) — unverified / 使用するプログラミングエージェントの種類や実行環境は、このREADMEでは特定されていない。
 - [ComfyUI MiniMax H3 首尾帧视频工作流](entries/video-gen/pixelaigc-comfyui-minimax-h3-workflow.md) — unverified / READMEではワークフローのライセンスは作者が別途指定するとされていますが、この資料内にライセンス名はありません。 GitHub APIでライセンスを確認できていません。
 - [Product Launch Motion](entries/video-gen/abubakrchan-product-launch-motion.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [SenseNova-Realita](entries/video-gen/opensensenova-sensenova-realita.md) — unverified / 0.71秒ごとの切替や最長24時間の連続生成、リアルタイム性能はREADMEの説明・デモに基づく。独立した再現確認は未実施。リアルタイム性能の記載はRTX 5090複数GPUを用いたオフラインベンチマーク条件に限られる。
 - [comfyui-SelfLift](entries/video-gen/facok-comfyui-selflift.md) — unverified / H3の画質に関する記述はREADME記載の単一シードでの結果で、独立した検証ではありません。H3向け機能は実験的とされています。 GitHub APIでライセンスを確認できていません。
 - [AI アニメ単元劇（AI Anime Series）](entries/video-gen/10291124jcjc-dotcom-ai-anime-series.md) — unverified / ライセンス欄のAPI取得値はunknown。READMEはscripts/をMIT、その他をCC BY-NC 4.0と記載しているため、利用対象のファイルごとにLICENSEを確認すること。 GitHub APIでライセンスを確認できていません。
 - [WorldFoundry](entries/video-gen/openenvision-worldfoundry.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
