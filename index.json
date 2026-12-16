@@ -1,5 +1,5 @@
 {
-  "count": 3510,
+  "count": 3521,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11361,6 +11361,37 @@
       "summary": "OpenAI Realtime APIとOpenAI Agents SDKを使った音声エージェントのデモ。READMEでは、Realtimeエージェントが基本的な会話を担い、テキストベースのsupervisorがツール呼び出しや複雑な応答を担当する「Chat-Supervisor」と、専門エージェント間で利用者を順次引"
     },
     {
+      "name": "LoopForge",
+      "genre": "agent-framework",
+      "url": "https://github.com/Tencent/LoopForge",
+      "repo": "Tencent/LoopForge",
+      "license": "unknown",
+      "stars": 6760,
+      "language": "Go",
+      "created": "2026-07-28",
+      "updated": "2026-12-16",
+      "forks": 966,
+      "open_issues": 655,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 142220,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121762627445473534"
+      ],
+      "fetched_at": "2026-12-16T18:47:57.389017+00:00",
+      "path": "entries/agent-framework/tencent-loopforge.md",
+      "summary": "公式READMEによると、LoopForgeはセルフホスト型のコーディングエージェント用ワークスペースです。チャット経由でMain Botに依頼する方法と、Agent・Script・Human-gate・sub-LOOPのノードを順に実行する再利用可能なLOOPの方法があります。READMEは、Dockerサンドボック"
+    },
+    {
       "name": "Genkit",
       "genre": "agent-framework",
       "url": "https://github.com/genkit-ai/genkit",
@@ -16331,6 +16362,37 @@
       "fetched_at": "2026-11-28T15:37:09.279221+00:00",
       "path": "entries/article/bytebytegohq-system-design-101.md",
       "summary": "システム設計の複雑な概念を図と簡単な言葉で説明する資料集です。READMEの目次には、API/Web開発、実世界のシステム事例などが掲載されています。"
+    },
+    {
+      "name": "深入理解 AI Agent：设计原理与工程实践",
+      "genre": "article",
+      "url": "https://github.com/bojieli/ai-agent-book",
+      "repo": "bojieli/ai-agent-book",
+      "license": "Apache-2.0",
+      "stars": 61615,
+      "language": "Python",
+      "created": "2025-09-09",
+      "updated": "2026-12-16",
+      "forks": 7277,
+      "open_issues": 22,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 847430,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験コードの実用性・再現性は未確認。READMEの章別案内は111個の配套实验としている一方、冒頭の本文説明は111個、README内の更新履歴は3.0版について技術事実・実験記録を再確認したと説明しており、個々の実験環境や結果までは確認していない。投稿者の「完全無料」という説明は、README上のApache-2.0ライセンスと無料電子書籍の案内に照らして記録したが、各外部サービス等の費用条件は不明。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121758075791249458"
+      ],
+      "fetched_at": "2026-12-16T18:45:11.799151+00:00",
+      "path": "entries/article/bojieli-ai-agent-book.md",
+      "summary": "『深入理解 AI Agent：设计原理与工程实践』は、Agentの設計原理とエンジニアリング実践を10章で解説する書籍。READMEは全書本文・図版と111個の関連実験を公開していると説明する。章の案内には、コンテキスト工学、ユーザーメモリとRAG、MCP、Coding Agent、評価、モデルの後学習などが含まれる。"
     },
     {
       "name": "《Python 工匠》",
@@ -38312,6 +38374,30 @@
       "summary": "Claude CodeやCodexのターン終了時に変更差分を調べ、修正閾値を超えた新規違反のルールをエージェントに返す。stdio MCPからも差分を検査できる。"
     },
     {
+      "name": "MiniMax-M2.7-GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/unsloth/MiniMax-M2.7-GGUF",
+      "model": "unsloth/MiniMax-M2.7-GGUF",
+      "license": "other",
+      "downloads": 13026,
+      "likes": 224,
+      "created": "2026-04-11",
+      "updated": "2026-04-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードはライセンスをmodified-mitと表示する一方、提供されたAPIメタデータではlicense=other。LICENSEの条件を照合できず、利用条件は確定できない。Coding Agent能力やベンチマークは提供元の報告で、量子化版の独立評価ではない。投稿にある8K運用は未確認。",
+      "type": "model",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2132962692574982226"
+      ],
+      "fetched_at": "2026-12-16T18:43:02Z",
+      "path": "models/coding-agent/unsloth-minimax-m2.7-gguf.md",
+      "summary": "MiniMax-M2.7をGGUF形式で量子化したモデル。配布ページにはモデル規模229Bパラメータと記載。モデル提供元はMiniMax-M2.7のCoding Agent能力やベンチマーク結果を説明しているが、これらは提供元の報告であり、この量子化版での独立した性能確認ではない。"
+    },
+    {
       "name": "Qwen3-Coder-Next-GGUF",
       "genre": "coding-agent",
       "url": "https://huggingface.co/Qwen/Qwen3-Coder-Next-GGUF",
@@ -59856,6 +59942,30 @@
       "summary": "作者のREADMEによると、DeepSeek-V4.1-Flash-1017を8枚のV100-SXM2 32GBで動かすvLLM系サービング構成。PP2×TP4で、ルーティング対象の専門家をカードメモリに置き、標準の2スロット設定では一部をNVFP4、残りをIQ2クラスの圧縮記録で扱う。vLLMのOpenAI互換API"
     },
     {
+      "name": "Vultr Qwen3.5-122B-A10B GGUF（IQ3_S）",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/vultr/Qwen3.5-122B-A10B-GGUF",
+      "model": "vultr/Qwen3.5-122B-A10B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 2501,
+      "likes": 0,
+      "created": "2026-10-28",
+      "updated": "2026-10-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "64GBでの動作可否、8Kコンテキスト時の必要メモリ、UMA環境でのOS使用領域は確認できていない。投稿者はこれらを推算としている。",
+      "type": "model",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2132962692574982226"
+      ],
+      "fetched_at": "2026-12-16T18:42:13Z",
+      "path": "models/model-serving/vultr-qwen3.5-122b-a10b-gguf.md",
+      "summary": "Qwen3.5-122B-A10Bを基にVultrが作成したGGUF量子化モデル。配布ページでは全122Bパラメーター、10B active、MoE構成、262Kトークンのコンテキスト長と説明されている。IQ3_S版のファイルサイズは58.40 GB。画像入力用のvision encoderも配布ページに記載されている"
+    },
+    {
       "name": "WebBrain-RingLoop-16B-A1.4B",
       "genre": "model-serving",
       "url": "https://huggingface.co/webbrain-one/WebBrain-RingLoop-16B-A1.4B",
@@ -60614,6 +60724,37 @@
       "fetched_at": "2026-11-14T14:08:32.163072+00:00",
       "path": "entries/other/opencut-app-opencut.md",
       "summary": "Web・デスクトップ・モバイル向けの無料オープンソース動画編集ソフトウェアとして説明されています。READMEでは現行リポジトリを全面改修中とし、Editor API、プラグイン、MCPサーバー、ヘッドレスモードなどは「今後予定」として記載しています。出典: https://github.com/OpenCut-app"
+    },
+    {
+      "name": "Uptime Kuma",
+      "genre": "other",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "repo": "louislam/uptime-kuma",
+      "license": "MIT",
+      "stars": 95632,
+      "language": "JavaScript",
+      "created": "2021-07-03",
+      "updated": "2026-12-16",
+      "forks": 8967,
+      "open_issues": 888,
+      "commits_30d": 90,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 40612,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は最短20秒間隔と説明しているが、READMEの「20-second intervals」は設定可能範囲や全監視方式への適用範囲を示していない。READMEはファイルシステムとしてNFSを非対応と明記している。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121762627445473534"
+      ],
+      "fetched_at": "2026-12-16T18:46:34.867636+00:00",
+      "path": "entries/other/louislam-uptime-kuma.md",
+      "summary": "公式READMEは、HTTP(S)、TCP、HTTP(S)キーワード、HTTP(S) JSON Query、WebSocket、Ping、DNSレコード、Push、Steamゲームサーバー、Dockerコンテナの稼働監視を機能として挙げる。Telegram、Discord、Gotify、Slack、Pushover、S"
     },
     {
       "name": "World Monitor",
@@ -62769,6 +62910,37 @@
       "fetched_at": "2026-11-29T02:41:17.415540+00:00",
       "path": "entries/other/lovell-sharp.md",
       "summary": "一般的な画像形式をJPEG、PNG、WebP、GIF、AVIFなどへ変換し、サイズ変更できます。回転、領域の切り抜き、画像合成、ガンマ補正にも対応するとREADMEに記載されています。READMEの例では、入力画像を幅320・高さ240にリサイズしてWebPファイルへ出力しています。"
+    },
+    {
+      "name": "Univer Office SDK",
+      "genre": "other",
+      "url": "https://github.com/dream-num/univer",
+      "repo": "dream-num/univer",
+      "license": "Apache-2.0",
+      "stars": 32665,
+      "language": "TypeScript",
+      "created": "2022-09-29",
+      "updated": "2026-12-16",
+      "forks": 2850,
+      "open_issues": 182,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 186762,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はオープンソース部分に「文書編集」も含むと述べているが、READMEではリポジトリのApache-2.0対象としてSheetsとDocsの編集能力を確認できる一方、Server SDK、商用Web SDKプラグイン、商用AI SDK拡張は別配布・別ライセンスとされる。投稿にある星数と「一日で495星増加」は取得済みメトリクスおよびREADMEから確認できないため、本文の裏付け済み情報として扱わない。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121762627445473534"
+      ],
+      "fetched_at": "2026-12-16T18:46:27.243445+00:00",
+      "path": "entries/other/dream-num-univer.md",
+      "summary": "Univerは、自社製品にOffice機能を組み込むためのSDK。公式READMEによると、このリポジトリにはWeb SDKのコア実装として、コンテンツモデル、プラグインと依存関係の管理、コマンドシステム、数式・描画エンジン、Facade API、UI基盤、SheetsとDocsの編集機能が含まれる。Sheetsにはセ"
     },
     {
       "name": "MoneyPrinter V2",
@@ -68515,6 +68687,38 @@
       "fetched_at": "2026-11-25T18:15:56.800838+00:00",
       "path": "entries/other/openselena-libreget.md",
       "summary": "READMEによると、LibreGetはWindows、macOS、Linux向けのデスクトップアプリです。URLやtorrentから動画・音声・コースなどをダウンロードし、保存したメディアの再生、PDF閲覧、音声文字起こし、変換、管理を行う機能を備えると説明されています。yt-dlpやFFmpegはアプリ内で導入・更"
+    },
+    {
+      "name": "Veyra",
+      "genre": "other",
+      "url": "https://github.com/Likely7/Veyra-NRVideo",
+      "repo": "Likely7/Veyra-NRVideo",
+      "license": "GPL-3.0",
+      "stars": 7220,
+      "language": "C++",
+      "created": "2026-09-09",
+      "updated": "2026-12-13",
+      "forks": 551,
+      "open_issues": 208,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 151521,
+      "archived": false,
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "公式READMEのセキュリティ警告によると、veyra-nrv[.]comはVeyraを偽装し、同サイトからダウンロードした起動器にトロイの木馬が含まれていたとの報告がある。READMEは公式GitHub Releasesから取得し、実行前に同一ReleaseのSHA256SUMS.txtで照合するよう案内している。対象リポジトリ自体の悪意ある動作を示す根拠ではない。 READMEに記載された機能・対応範囲は作者側の説明で、独立した実機検証ではありません。利用前に公式Releaseの同梱SHA256SUMS.txtとダウンロードファイルのSHA-256を照合してください。READMEは偽装サイトから取得した起動器にトロイの木馬が含まれていたとの報告を掲載しています。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121762627445473534"
+      ],
+      "fetched_at": "2026-12-16T18:47:05.441925+00:00",
+      "path": "entries/other/likely7-veyra-nrvideo.md",
+      "summary": "公式READMEでは、Windows上でローカル動画、キャプチャカード、PS5・Xbox・PCストリーミングの映像に対し、超解像、ノイズ除去、HDR、フレーム生成を行うリアルタイムGPU動画処理パイプラインと説明されています。NVIDIA・AMD対応の記載があります。これらはREADME上の機能説明で、ここでは独立検証"
     },
     {
       "name": "nvdriver",
@@ -83628,6 +83832,30 @@
       "summary": "Qwen/Qwen3.8-27Bをベースに配布者がabliterationを適用したGGUFモデル。モデルカードは画像・テキスト入力のタスク情報を掲載し、安全フィルタリングが低減されたモデルとして説明している。これは配布者の説明であり、効果を独立検証した結果ではない。"
     },
     {
+      "name": "Hy-MT3-30B-A3B GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/Xylolabs/Hy-MT3-30B-A3B-GGUF",
+      "model": "Xylolabs/Hy-MT3-30B-A3B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 15638,
+      "likes": 1,
+      "created": "2026-11-26",
+      "updated": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "48GBで16Kコンテキストを運用できるという投稿の見積もりは、配布元資料では確認できず、実測も未確認。",
+      "type": "model",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2132962692574982226"
+      ],
+      "fetched_at": "2026-12-16T18:41:13Z",
+      "path": "models/other/xylolabs-hy-mt3-30b-a3b-gguf.md",
+      "summary": "Tencent Hy-MT3-30B-A3BをGGUF形式で量子化したファイルを、CUDA・Metal・CPU向けのllama.cppで利用できる。配布者のページには複数の量子化版とファイルサイズが掲載されている。"
+    },
+    {
       "name": "InfiX-V1-base",
       "genre": "other",
       "url": "https://huggingface.co/InfiX-ai/InfiX-V1-base",
@@ -83940,6 +84168,30 @@
       "fetched_at": "2026-11-06T08:38:08Z",
       "path": "models/other/mradermacher-lunar-trace-31b-i1-gguf.md",
       "summary": "Gemma-4-31B-it を土台に4モデルをマージした31Bモデルを、量子化してローカルで動かせる(チャット・ロールプレイ・創作・長編ストーリー)"
+    },
+    {
+      "name": "Molmo3-4B-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/mu2solutions/Molmo3-4B-GGUF",
+      "model": "mu2solutions/Molmo3-4B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 3008,
+      "likes": 0,
+      "created": "2026-12-06",
+      "updated": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "8GBでの実用可否は未確認。配布ページの測定はCPU（-ngl 0）で行われたと記載されており、投稿の8GB目安は独立に検証されていない。",
+      "type": "model",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2132962692574982226"
+      ],
+      "fetched_at": "2026-12-16T18:39:56Z",
+      "path": "models/other/mu2solutions-molmo3-4b-gguf.md",
+      "summary": "配布者は、llama.cpp向けGGUF変換版として、画像の指示対象の指示、セグメンテーション、深度・3Dボックス・カメラ視野・表面法線などの出力、複数画像・複数ターン・動画入力に対応すると説明しています。動画は実験的機能とされています。量子化別の10例評価ではQ6_Kはpointingで8/10、Q4_K_Mは4/1"
     },
     {
       "name": "NVIDIA Kumo Tabular",
@@ -91056,6 +91308,37 @@
       "summary": "READMEでは、テキストの説明と任意の歌詞から、最大10分・48 kHzステレオの歌唱曲またはインストゥルメンタルを生成すると説明している。30言語での歌唱、ABC記譜による旋律・コードの編集、既存曲のカバーにも対応するとしている。これらの機能説明と品質・速度の評価はプロジェクト側の記述。"
     },
     {
+      "name": "free-voice-clone",
+      "genre": "tts-audio",
+      "url": "https://github.com/0xSojalSec/free-voice-clone",
+      "repo": "0xSojalSec/free-voice-clone",
+      "license": "unknown",
+      "stars": 666,
+      "language": "unknown",
+      "created": "2026-04-04",
+      "updated": "2026-04-09",
+      "forks": 97,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 57,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のモデル情報や性能・機能の主張は、リンク先の各一次資料との照合や実用・再現性の確認をしていない。リポジトリのライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121764366987207074"
+      ],
+      "fetched_at": "2026-12-16T18:48:19.719110+00:00",
+      "path": "entries/tts-audio/0xsojalsec-free-voice-clone.md",
+      "summary": "READMEは、音声クローニングとテキスト読み上げ（TTS）、音楽生成、音声関連ツールを一覧化しています。目次には「Anything to Audio」「Audio Restoration & Enhancement」「Speech Recognition (ASR)」もあります。個別モデルの機能や対応言語などの記載は"
+    },
+    {
       "repo": "elevenlabs/skills",
       "name": "ElevenLabs Skills",
       "genre": "tts-audio",
@@ -97766,6 +98049,37 @@
       "fetched_at": "2026-12-07T03:53:45.474291+00:00",
       "path": "entries/video-gen/ifm-ai-pan2.md",
       "summary": "READMEでは、現在の観測（任意の画像とテキスト）とテキストで記述した行動をもとに、最大20秒の動画として世界の変化をシミュレートする汎用世界モデルと説明されている。リポジトリには知覚推論バックボーンの学習コード、推論コード、概念推論器のプロンプトとエージェントスキルが含まれる。"
+    },
+    {
+      "name": "RuiC Pixel Explainer",
+      "genre": "video-gen",
+      "url": "https://github.com/HRuiCcc/RuiC-pixel-explainer",
+      "repo": "HRuiCcc/RuiC-pixel-explainer",
+      "license": "unknown",
+      "stars": 125,
+      "language": "JavaScript",
+      "created": "2026-10-09",
+      "updated": "2026-11-01",
+      "forks": 14,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 21,
+      "size_kb": 27159,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub APIでunknown。利用条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/dextune/status/2121762607245766965"
+      ],
+      "fetched_at": "2026-12-16T18:46:10.202066+00:00",
+      "path": "entries/video-gen/hruiccc-ruic-pixel-explainer.md",
+      "summary": "公式READMEでは、口播文案（一句一行）から、配音付きの20秒級MP4（1920×1080、30fps）、編集可能な工程、キーフレームを生成するパイプラインとして説明されている。コード描画ルートでは、Canvas上でシーンや字幕を時間に応じて描き、逐フレームで出力する。画像生成ルートでは、参照画像からキャラクター素材"
     },
     {
       "repo": "Win-Hao/music-mv",
