@@ -10,9 +10,13 @@
 
 - [X: ymt3d の投稿](https://x.com/ymt3d/status/2132816468719075646)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: xenovacom の投稿](https://x.com/xenovacom/status/2132896217134682610)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: wccftech の投稿](https://x.com/wccftech/status/2121598770286874756)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
+- [X: unjeon_auto の投稿](https://x.com/unjeon_auto/status/2132748828268986778)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: unjeon_auto の投稿](https://x.com/unjeon_auto/status/2132607689985519805)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Atomic0111/status/2132008759522447574>。
 - [X: unicodef1wn の投稿](https://x.com/unicodef1wn/status/2132701206975795264)
@@ -49,6 +53,8 @@
 - [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2121648764494705035)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2121697425895334164)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: ruleaker の投稿](https://x.com/ruleaker/status/2132990124745224496)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
@@ -113,6 +119,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121598648572338381)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/nebulucia/status/2121282676737147207>。
+- [X: arvindpani の投稿](https://x.com/arvindpani/status/2133066695006986658)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: alisharjeel の投稿](https://x.com/alisharjeel/status/2132712099843633253)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: aiquant_team の投稿](https://x.com/aiquant_team/status/2132987160970293449)
@@ -175,6 +183,12 @@
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121598827182383125)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/meta/astryx>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: N01ennn の投稿](https://x.com/N01ennn/status/2121695892738629808)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/paperjs/paper.js>。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/tsparticles/tsparticles>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Maxdkhye の投稿](https://x.com/Maxdkhye/status/2132840197641629723)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2121651120666021977)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/yijunwang2/moss-anypaint>。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121616476746760681)
@@ -206,6 +220,8 @@
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: AIWarper の投稿](https://x.com/AIWarper/status/2121623142183604424)
   - 元画像を確認できず、画像内の内容は未検証です。
+- [X: AIKSK9527 の投稿](https://x.com/AIKSK9527/status/2120443303036682706)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: AIKSK9527 の投稿](https://x.com/AIKSK9527/status/2120442684339003856)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: 0xclayo の投稿](https://x.com/0xclayo/status/2121631245037682817)
