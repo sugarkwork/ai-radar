@@ -1,5 +1,5 @@
 {
-  "count": 3507,
+  "count": 3510,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -35492,6 +35492,37 @@
       "summary": "リポジトリ全体や大量ファイルに「このファイルは認証まわりを実装しているか」等の yes/no 判定を一括実行し、該当ファイルだけを確信度付きで返す（qs filter）。"
     },
     {
+      "name": "Open Space",
+      "genre": "coding-agent",
+      "url": "https://github.com/Fantomiald/open-space",
+      "repo": "Fantomiald/open-space",
+      "license": "MIT",
+      "stars": 141,
+      "language": "TypeScript",
+      "created": "2026-10-17",
+      "updated": "2026-12-16",
+      "forks": 15,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 31506,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEの範囲ではインストール手順の詳細を確認できないため、具体的な導入コマンドや再現手順は記載していない。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/dextune/status/2121755307999416597"
+      ],
+      "fetched_at": "2026-12-16T16:59:57.046755+00:00",
+      "path": "entries/coding-agent/fantomiald-open-space.md",
+      "summary": "複数のClaude Codeセッションをピクセルアートのオフィス画面で管理する。セッションの状態や待機時間を一覧し、会話を開いて応答できる。通知、複数会話の並列表示、セッションごとのGitブランチとworktreeによる分離などを備える。これらはREADMEに記載された機能であり、独立した実機検証結果ではない。"
+    },
+    {
       "name": "Pixelbolt",
       "genre": "coding-agent",
       "url": "https://github.com/skulitom/Pixelbolt",
@@ -58314,6 +58345,30 @@
       "summary": "ゲームの場面と質問、選択肢を入力し、各選択肢の確率を返すエンコーダ型モデルです。文章生成はせず、確信度がしきい値に達しない場合は回答を棄権できます。用途例として、NPCの意図・気分・クエスト進行の判定や、選択肢の絞り込みをモデルカードが挙げています。"
     },
     {
+      "name": "Garlic LLM for PS4",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/garlic-llm/garlic-llm-ps4",
+      "model": "garlic-llm/garlic-llm-ps4",
+      "license": "other",
+      "downloads": 0,
+      "likes": 31,
+      "created": "2026-11-11",
+      "updated": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能、性能、対応ファームウェアは配布者の説明・報告に基づく。独立した実機検証は確認していない。1.19版は旧リリースとして掲載され、現行カードは1.22版を案内しているため、版による違いに注意。",
+      "type": "model",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121755822128599484"
+      ],
+      "fetched_at": "2026-12-16T17:03:52Z",
+      "path": "models/model-serving/garlic-llm-garlic-llm-ps4.md",
+      "summary": "配布者の説明では、PS4本体のGPUでQwen3.5-9BまたはTernary Bonsai 2.5 27Bを使うオフラインのテキストチャットを提供します。9B版は音声会話と生成したMicroPythonの実行に対応し、27B版は音声入力に対応します。Webチャット、OpenAI互換API、思考モードも説明されています"
+    },
+    {
       "name": "Gemma 4 31B it uncensored GGUF (ressl)",
       "genre": "model-serving",
       "url": "https://huggingface.co/ressl/gemma-4-31B-it-uncensored-GGUF",
@@ -78541,6 +78596,37 @@
       "fetched_at": "2026-11-17T23:18:17.509830+00:00",
       "path": "entries/other/karpetrosyan-hishel.md",
       "summary": "PythonでHTTPキャッシュを追加するライブラリ。READMEによるとHTTPX、HTTPX2、Requests、ASGIアプリケーションに少ないコード変更で統合でき、FastAPIにも対応。RFC 9111に従うモード、SQLite・Redisまたは独自ストレージ、同期・非同期処理、TTL・TTI・サイズ制限、リ"
+    },
+    {
+      "name": "Garlic LLM",
+      "genre": "other",
+      "url": "https://github.com/leonardo-alegria/garlic-llm",
+      "repo": "leonardo-alegria/garlic-llm",
+      "license": "GPL-3.0",
+      "stars": 418,
+      "language": "C",
+      "created": "2026-11-11",
+      "updated": "2026-12-06",
+      "forks": 57,
+      "open_issues": 35,
+      "commits_30d": 61,
+      "commit_cadence": "daily",
+      "commits_90d": 68,
+      "size_kb": 24683,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはバージョン1.22の説明だが、取得済み投稿本文が指す配布パッケージの版・サイズはこの資料では確認できない。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121755822128599484"
+      ],
+      "fetched_at": "2026-12-16T17:03:29.346418+00:00",
+      "path": "entries/other/leonardo-alegria-garlic-llm.md",
+      "summary": "READMEは、PS4上でQwen3.5-9BまたはTernary Bonsai 2.5 27Bをオフライン実行するホームブリューアプリと説明している。テキストチャット、音声会話、音声入力、Webチャット、Python実行などを列挙している。性能値や機能説明はREADMEの記載であり、ここでは独立に実測していない。"
     },
     {
       "name": "Baalda",
