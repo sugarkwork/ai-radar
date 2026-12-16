@@ -1,5 +1,5 @@
 {
-  "count": 3443,
+  "count": 3448,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -384,6 +384,37 @@
       "fetched_at": "2026-12-12T07:40:39.425760+00:00",
       "path": "entries/3d-motion/popmotion-popmotion.md",
       "summary": "数値や文字列をキーフレームまたはスプリングでアニメーションさせるJavaScriptライブラリ。READMEでは色や複雑な文字列も扱えると説明されている。"
+    },
+    {
+      "name": "Lenis",
+      "genre": "3d-motion",
+      "url": "https://github.com/darkroomengineering/lenis",
+      "repo": "darkroomengineering/lenis",
+      "license": "MIT",
+      "stars": 17837,
+      "language": "TypeScript",
+      "created": "2022-02-21",
+      "updated": "2026-12-14",
+      "forks": 845,
+      "open_issues": 15,
+      "commits_30d": 47,
+      "commit_cadence": "daily",
+      "commits_90d": 81,
+      "size_kb": 10881,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/N01ennn/status/2121695892738629808"
+      ],
+      "fetched_at": "2026-12-16T05:47:00.494738+00:00",
+      "path": "entries/3d-motion/darkroomengineering-lenis.md",
+      "summary": "公式READMEでは、ブラウザー標準のスクロールを使う軽量なスムーススクロールライブラリと説明されている。縦・横・入れ子のスクロールに対応し、WebGLスクロール連携、パララックス、GSAP ScrollTriggerとの同期などを機能として挙げている。これらはREADMEの説明であり、独立した実測結果ではない。"
     },
     {
       "repo": "Tencent-Hunyuan/Hunyuan3D-2",
@@ -3584,6 +3615,37 @@
       "fetched_at": "2026-12-08T13:36:47.626869+00:00",
       "path": "entries/3d-motion/buaacyw-meshanythingv2.md",
       "summary": "公式READMEはMeshAnything V2を、Artist-Created Mesh生成と隣接メッシュのトークン化を行う実装として説明する。Rodin等で得た高密度メッシュを入力する手順、OBJメッシュまたは法線付き点群から推論するCLI例、ローカルGradioデモを記載。入力は単位バウンディングボックスに正規化"
+    },
+    {
+      "name": "Rive Web",
+      "genre": "3d-motion",
+      "url": "https://github.com/rive-app/rive-wasm",
+      "repo": "rive-app/rive-wasm",
+      "license": "MIT",
+      "stars": 1069,
+      "language": "TypeScript",
+      "created": "2020-08-17",
+      "updated": "2026-12-16",
+      "forks": 104,
+      "open_issues": 63,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 31012,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「モーションデザインスタジオ全体を置き換える」という主張は、このREADMEでは裏付けられていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/N01ennn/status/2121695892738629808"
+      ],
+      "fetched_at": "2026-12-16T05:42:42.816905+00:00",
+      "path": "entries/3d-motion/rive-app-rive-wasm.md",
+      "summary": "Riveファイルを扱うJavaScript/TypeScriptおよびWebAssemblyランタイム。高水準APIでインタラクションやアニメーションを操作でき、低水準APIでは複数のアートボード、アニメーション、ステートマシンを1つのキャンバスで扱う独自のレンダーループを構成できます。"
     },
     {
       "name": "QuadriFlow",
@@ -45192,6 +45254,37 @@
       "summary": "世界各地の無料テレビ局のM3Uプレイリストを提供する。READMEは、放送を無料で受信できる地域別リストを案内し、インターネット上の無料配信先としてPlex TV、Pluto TV、Redbox Live TV、Roku TV、Samsung TV Plus、YouTubeのライブチャンネルを挙げている。"
     },
     {
+      "name": "Typed.js",
+      "genre": "link-asset",
+      "url": "https://github.com/mattboldt/typed.js",
+      "repo": "mattboldt/typed.js",
+      "license": "unknown",
+      "stars": 16284,
+      "language": "JavaScript",
+      "created": "2013-05-25",
+      "updated": "2026-01-25",
+      "forks": 1733,
+      "open_issues": 24,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5939,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/N01ennn/status/2121695892738629808"
+      ],
+      "fetched_at": "2026-12-16T05:47:01.288770+00:00",
+      "path": "entries/link-asset/mattboldt-typed.js.md",
+      "summary": "公式READMEによると、任意の文字列を設定速度で入力表示し、入力済み文字列を消去して次の文を表示するJavaScriptライブラリ。文字列の一時停止、共通部分を残すsmartBackspace、ループ、カーソル表示などを設定できる。READMEにはESM、React、CDNでの導入例がある。"
+    },
+    {
       "name": "City Map Poster Generator",
       "genre": "link-asset",
       "url": "https://github.com/originalankur/maptoposter",
@@ -62237,6 +62330,37 @@
       "summary": "READMEによると、1,324件のエクササイズについて、カテゴリ、部位、器具、対象筋・筋群、10言語の手順、各件のGIFアニメーションと180×180サムネイルを提供します。付属のブラウザーでは検索・フィルター・詳細表示ができ、開発者向けページにはデータベース取り込みやAPI連携の例があります。"
     },
     {
+      "name": "SafeLine",
+      "genre": "other",
+      "url": "https://github.com/chaitin/SafeLine",
+      "repo": "chaitin/SafeLine",
+      "license": "GPL-3.0",
+      "language": "Go",
+      "created": "2023-04-12",
+      "updated": "2026-11-23",
+      "forks": 1651,
+      "open_issues": 58,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 28,
+      "size_kb": 80160,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはインストール・設定手順を別の公式ガイドに案内しており、この資料だけでは具体的な導入条件を確認できない。効果評価の数値や導入規模はREADME上の作者側記載で、独立検証は未確認。",
+      "stars": 23631,
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121694154690289991"
+      ],
+      "fetched_at": "2026-12-16T05:40:39.547872+00:00",
+      "path": "entries/other/chaitin-safeline.md",
+      "summary": "公式READMEはSafeLineをセルフホスト型のWebアプリケーションファイアウォール（WAF）と説明している。Webアプリの前段にリバースプロキシとして置き、HTTP/S通信をフィルタリング、監視、遮断する設計。READMEではSQLインジェクション、XSS、コード注入、ブルートフォース、HTTPフラッド、ボット"
+    },
+    {
       "name": "Magic UI",
       "genre": "other",
       "url": "https://github.com/magicuidesign/magicui",
@@ -66643,6 +66767,37 @@
       "fetched_at": "2026-11-12T13:16:09.480330+00:00",
       "path": "entries/other/sysadminsmedia-homebox.md",
       "summary": "家庭内の品目をカテゴリ・場所・タグで整理し、カスタム項目を追加できる。検索、品目画像のアップロード、書類・保証の記録、購入日・価格・保守予定の管理に対応するとREADMEに記載されている。"
+    },
+    {
+      "name": "Airgorah",
+      "genre": "other",
+      "url": "https://github.com/martin-olivier/airgorah",
+      "repo": "martin-olivier/airgorah",
+      "license": "MIT",
+      "stars": 7819,
+      "language": "Rust",
+      "created": "2022-09-30",
+      "updated": "2026-12-14",
+      "forks": 1174,
+      "open_issues": 18,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 38,
+      "size_kb": 3127,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは所有するネットワークのテストを目的としており、所有していないネットワークへの攻撃は多くの国で違法と説明している。具体的なインストール・使用手順はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121690882818658710"
+      ],
+      "fetched_at": "2026-12-16T05:40:09.307575+00:00",
+      "path": "entries/other/martin-olivier-airgorah.md",
+      "summary": "公式READMEは、近隣WiFi通信のキャプチャ、アクセスポイントに接続中のクライアントの検出、deauthentication攻撃、ハンドシェイクとPMKIDの取得、アクセスポイントのパスワード解析を機能として挙げています。READMEの記述であり、独立した実測結果ではありません。"
     },
     {
       "repo": "agronholm/apscheduler",

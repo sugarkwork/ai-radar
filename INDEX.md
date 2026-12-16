@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3443 件 — リポジトリ 2411, リンク集 159, 記事 608, モデル 249, プロンプト 16 / ⚑ 要確認 2990 件
+収録 3448 件 — リポジトリ 2416, リンク集 159, 記事 608, モデル 249, プロンプト 16 / ⚑ 要確認 2995 件
 
-## リポジトリ（2411）
+## リポジトリ（2416）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（730）
+### その他（732）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -124,6 +124,7 @@
 | [SpiderFoot](entries/other/smicallef-spiderfoot.md) ⚑ | 24,564 | 4,081 | 停滞 | 0 | 2026-04-13 | 2026-11-13 | 2026-12-16 | MIT |
 | [Prefect](entries/other/prefecthq-prefect.md) ⚑ | 24,173 | 2,667 | 毎日 | 100+ | 2026-11-17 | 2026-11-17 | 2026-12-16 | Apache-2.0 |
 | [Exercises Dataset](entries/other/hasaneyldrm-exercises-dataset.md) ⚑ | 23,847 | 3,072 | 停滞 | 0 | 2026-07-16 | 2026-11-18 | 2026-12-16 | unknown |
+| [SafeLine](entries/other/chaitin-safeline.md) ⚑ | 23,631 | 1,651 | 月次 | 0 | 2026-11-23 | 2026-12-16 | 2026-12-16 | GPL-3.0 |
 | [Magic UI](entries/other/magicuidesign-magicui.md) ⚑ | 23,456 | 1,277 | 毎日 | 31 | 2026-11-17 | 2026-11-23 | 2026-12-16 | MIT |
 | [ChartDB](entries/other/chartdb-chartdb.md) | 23,230 | 1,540 | 月次 | 0 | 2026-12-06 | 2026-12-12 | 2026-12-16 | AGPL-3.0 |
 | [ego lite](entries/other/citrolabs-ego-lite.md) ⚑ | 23,149 | 1,308 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-16 | MIT |
@@ -266,6 +267,7 @@
 | [SVGEdit](entries/other/svg-edit-svgedit.md) ⚑ | 7,907 | 1,762 | 停滞 | 0 | 2026-08-05 | 2026-11-29 | 2026-12-16 | MIT |
 | [tchMaterial-parser](entries/other/happycola233-tchmaterial-parser.md) ⚑ | 7,884 | 1,008 | 月次 | 0 | 2026-10-16 | 2026-11-23 | 2026-12-16 | MIT |
 | [HomeBox](entries/other/sysadminsmedia-homebox.md) ⚑ | 7,842 | 620 | 毎日 | 22 | 2026-11-07 | 2026-11-12 | 2026-12-16 | AGPL-3.0 |
+| [Airgorah](entries/other/martin-olivier-airgorah.md) ⚑ | 7,819 | 1,174 | 週次 | 16 | 2026-12-14 | 2026-12-16 | 2026-12-16 | MIT |
 | [APScheduler](entries/other/agronholm-apscheduler.md) | 7,721 | 837 | 月次 | 2 | 2026-11-21 | 2026-11-23 | 2026-12-16 | MIT |
 | [Cheat on Content](entries/other/xbuilderlab-cheat-on-content.md) ⚑ | 7,687 | 992 | 週次 | 4 | 2026-11-30 | 2026-12-05 | 2026-12-16 | MIT |
 | [Mediabunny](entries/other/vanilagy-mediabunny.md) | 7,543 | 353 | 毎日 | 100+ | 2026-11-19 | 2026-11-23 | 2026-12-16 | MPL-2.0 |
@@ -1582,7 +1584,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-16 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-16 | unknown |
 
-### 3D・モーション（191）
+### 3D・モーション（193）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1598,6 +1600,7 @@
 | [Blender](entries/3d-motion/blender-blender.md) ⚑ | 22,385 | 3,659 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-16 | unknown |
 | [img2threejs](entries/3d-motion/img2threejs-img2threejs.md) | 22,067 | 1,874 | 週次 | 9 | 2026-11-28 | 2026-11-29 | 2026-12-16 | Apache-2.0 |
 | [Popmotion](entries/3d-motion/popmotion-popmotion.md) ⚑ | 20,170 | 664 | 停滞 | 0 | 2024-03-12 | 2026-12-12 | 2026-12-16 | unknown |
+| [Lenis](entries/3d-motion/darkroomengineering-lenis.md) ⚑ | 17,837 | 845 | 毎日 | 47 | 2026-12-14 | 2026-12-16 | 2026-12-16 | MIT |
 | [Hunyuan3D-2](entries/3d-motion/tencent-hunyuan-hunyuan3d-2.md) ⚑ | 15,534 | 1,618 | 停滞 | 0 | 2025-10-28 | 2026-11-23 | 2026-12-16 | unknown |
 | [Bullet Physics SDK](entries/3d-motion/bulletphysics-bullet3.md) ⚑ | 14,893 | 3,122 | 月次 | 0 | 2026-10-09 | 2026-11-23 | 2026-12-16 | unknown |
 | [Sculta](entries/3d-motion/wrong-nebula-sculta.md) ⚑ | 14,379 | 1,182 | 毎日 | 100+ | 2026-12-09 | 2026-12-09 | 2026-12-16 | GPL-3.0 |
@@ -1696,6 +1699,7 @@
 | [BlendArMocap](entries/3d-motion/cgtinker-blendarmocap.md) ⚑ | 1,105 | 149 | 停滞 | 0 | 2025-12-01 | 2026-12-07 | 2026-12-16 | GPL-3.0 |
 | [Scenario for Blender](entries/3d-motion/scenario-labs-blender-plugin.md) ⚑ | 1,072 | 116 | 毎日 | 36 | 2026-11-20 | 2026-11-23 | 2026-12-16 | GPL-3.0 |
 | [MeshAnything V2](entries/3d-motion/buaacyw-meshanythingv2.md) ⚑ | 1,069 | 76 | 停滞 | 0 | 2025-04-28 | 2026-12-08 | 2026-12-16 | unknown |
+| [Rive Web](entries/3d-motion/rive-app-rive-wasm.md) ⚑ | 1,069 | 104 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-16 | MIT |
 | [QuadriFlow](entries/3d-motion/hjwdzh-quadriflow.md) ⚑ | 900 | 108 | 停滞 | 0 | 2019-12-07 | 2026-12-06 | 2026-12-16 | unknown |
 | [3D Gen Studio](entries/3d-motion/visualbruno-3dgenstudio.md) ⚑ | 817 | 113 | 毎日 | 32 | 2026-11-23 | 2026-11-24 | 2026-12-16 | unknown |
 | [three-bmfont-text](entries/3d-motion/experience-monks-three-bmfont-text.md) ⚑ | 803 | 173 | 停滞 | 0 | 2022-03-22 | 2026-11-23 | 2026-12-16 | MIT |
@@ -2407,7 +2411,7 @@
 | [ComfyUI Quantization Bench community kit](entries/eval/lsdjesus-comfyui-quant-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-10 | 2026-12-06 | 2026-12-16 | unknown |
 | [llm-psicotest](entries/eval/msalsas-llm-psicotest.md) ⚑ | 0 | 0 | 毎日 | 31 | 2026-11-10 | 2026-11-26 | 2026-12-16 | MIT |
 
-### リンク（素材・アイコン・3D）（31）
+### リンク（素材・アイコン・3D）（32）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2418,6 +2422,7 @@
 | [Fabric.js](entries/link-asset/fabricjs-fabric.js.md) | 31,583 | 3,655 | 毎日 | 31 | 2026-12-11 | 2026-12-12 | 2026-12-16 | MIT |
 | [TVAPP：Android TVアプリ・TVBoxソース集](entries/link-asset/youhunwl-tvapp.md) ⚑ | 30,877 | 3,997 | 毎日 | 53 | 2026-12-10 | 2026-12-12 | 2026-12-16 | Apache-2.0 |
 | [Free TV (Free-TV/IPTV)](entries/link-asset/free-tv-iptv.md) ⚑ | 22,536 | 3,247 | 毎日 | 70 | 2026-12-07 | 2026-12-08 | 2026-12-16 | unknown |
+| [Typed.js](entries/link-asset/mattboldt-typed.js.md) ⚑ | 16,284 | 1,733 | 停滞 | 0 | 2026-01-25 | 2026-12-16 | 2026-12-16 | unknown |
 | [City Map Poster Generator](entries/link-asset/originalankur-maptoposter.md) ⚑ | 14,390 | 1,255 | 停滞 | 0 | 2026-08-06 | 2026-12-16 | 2026-12-16 | MIT |
 | [IBM Plex](entries/link-asset/ibm-plex.md) ⚑ | 11,836 | 626 | 月次 | 3 | 2026-12-03 | 2026-12-10 | 2026-12-16 | OFL-1.1 |
 | [IPTV 直播源分享与自动扫描项目](entries/link-asset/vbskycn-iptv.md) ⚑ | 10,765 | 1,533 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-16 | GPL-3.0 |
@@ -4155,6 +4160,7 @@
 - [3D Gaussian Splatting for Real-Time Radiance Field Rendering](entries/3d-motion/graphdeco-inria-gaussian-splatting.md) — unverified / GitHub APIでライセンスを確認できず、READMEにもライセンスの記載がない。 GitHub APIでライセンスを確認できていません。
 - [Blender](entries/3d-motion/blender-blender.md) — unverified / GitHubミラーの最新リリース、発見投稿のClaudeによる全工程自動化、外部MCPとの接続、総費用、制作結果は未確認。レンダリング速度や画質の独立実測は行っていない。 GitHub APIでライセンスを確認できていません。
 - [Popmotion](entries/3d-motion/popmotion-popmotion.md) — unverified / READMEからは対応OSと必要な実行環境のバージョンを確認できない。ライセンスも提供データでは不明。 GitHub APIでライセンスを確認できていません。
+- [Lenis](entries/3d-motion/darkroomengineering-lenis.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [Hunyuan3D-2](entries/3d-motion/tencent-hunyuan-hunyuan3d-2.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Bullet Physics SDK](entries/3d-motion/bulletphysics-bullet3.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Sculta](entries/3d-motion/wrong-nebula-sculta.md) — prompt-injection, unverified / READMEに、エージェントへcurlで別資料を取得して設定を実行するよう指示する文があります。これは外部資料中の指示として扱い、実行していません。 確認結果（公式READMEとの相違）: 投稿は「Blenderより300倍小さい」と述べる一方、READMEはバイナリのフットプリントをBlender比で約530倍小さいと記載している。比較対象・測定条件の同一性は確認できない。 投稿はBlenderより300倍小さいと述べていますが、READMEはバイナリのフットプリントを約530倍小さいと記載しており、数値の対象・比較条件は一致するか確認できません。README記載の性能・サイズ比較は独立検証されていません。実用性と手順の再現性も未確認です。
@@ -4238,6 +4244,7 @@
 - [BlendArMocap](entries/3d-motion/cgtinker-blendarmocap.md) — unverified / 公式READMEは積極的な保守が終了したと記載しています。MediaPipe検出にはアドオン設定から昇格権限でインストールする外部依存関係が必要です。投稿にある52種類の顔の動き、音声同期、手作業のキーフレーム削減については、このREADMEでは確認できません。
 - [Scenario for Blender](entries/3d-motion/scenario-labs-blender-plugin.md) — unverified / インストール、MCP接続、生成品質、処理時間、実消費CUは未実測。発見投稿の羊牧場デモにおける本拡張の寄与と所要時間、生成物の利用条件は未確認。
 - [MeshAnything V2](entries/3d-motion/buaacyw-meshanythingv2.md) — unverified / ライセンスはGitHub APIの取得値でunknown。READMEはUbuntu 22・CUDA 11.8・A800で環境をテストしたと記載し、A6000では生成に約8GB・45秒とするが、実用性能は入力メッシュや面数に依存する。 GitHub APIでライセンスを確認できていません。
+- [Rive Web](entries/3d-motion/rive-app-rive-wasm.md) — unverified / 元投稿の「モーションデザインスタジオ全体を置き換える」という主張は、このREADMEでは裏付けられていません。
 - [QuadriFlow](entries/3d-motion/hjwdzh-quadriflow.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [3D Gen Studio](entries/3d-motion/visualbruno-3dgenstudio.md) — unverified / ライセンスはGitHub API上でunknown。READMEから対応する自然言語は確認できません。 GitHub APIでライセンスを確認できていません。
 - [three-bmfont-text](entries/3d-motion/experience-monks-three-bmfont-text.md) — unverified / READMEでは安定性バッジが「unstable」とされ、README記載の最新3.xはThree.js r109以降向け。リポジトリ情報では最終更新が2022-03-22のため、現在のThree.jsとの互換性は未確認。
@@ -5579,6 +5586,7 @@
 - [经济学人、纽约客等英语外刊杂志下载](entries/link-asset/hehonghui-awesome-english-ebooks.md) — unverified / 掲載されている雑誌号の配布許諾や権利関係はREADMEから確認できず、リポジトリのライセンスも不明です。 GitHub APIでライセンスを確認できていません。
 - [TVAPP：Android TVアプリ・TVBoxソース集](entries/link-asset/youhunwl-tvapp.md) — unverified / READMEは収録物を第三者からの共有と説明し、個人学習用・商用禁止としている。各配布物の権利、出所、記載された互換性・動作状態は独立確認していない。READMEにあるアプリ機能や再生品質等の説明も掲載者の記述であり、利用前に確認が必要。
 - [Free TV (Free-TV/IPTV)](entries/link-asset/free-tv-iptv.md) — unverified / unverified：プレイリストの各配信先の動作、チャンネルの網羅性、実用性・再現性は未確認。READMEでは利用するIPTVプレイヤーの条件やチャンネルごとの利用可否は確認できない。投稿者はオープンソース・無料と述べているが、添付READMEだけではライセンスを確認できない。 GitHub APIでライセンスを確認できていません。
+- [Typed.js](entries/link-asset/mattboldt-typed.js.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [City Map Poster Generator](entries/link-asset/originalankur-maptoposter.md) — unverified / READMEの提示部分では、外部データ取得元や追加の利用条件は確認できない。
 - [IBM Plex](entries/link-asset/ibm-plex.md) — unverified / READMEにはOS別のインストール手順や実機での利用確認は記載されていない。
 - [IPTV 直播源分享与自动扫描项目](entries/link-asset/vbskycn-iptv.md) — unverified / 配信元は第三者で、README自身が可用性・安定性・合法性を保証しないと明記。IPv6ソースは大部分が停止中との記載がある。ライブソースや再生の現状は独立確認していない。
@@ -6094,6 +6102,7 @@
 - [SpiderFoot](entries/other/smicallef-spiderfoot.md) — unverified / モジュールごとのAPIキー要件や料金の詳細はREADMEだけでは特定できない。
 - [Prefect](entries/other/prefecthq-prefect.md) — unverified / 一次資料で未確認: 依存関係。
 - [Exercises Dataset](entries/other/hasaneyldrm-exercises-dataset.md) — unverified / READMEはコード・データをMIT、メディアを別条件として記載していますが、メディアの具体的な利用条件は確認できていません。 GitHub APIでライセンスを確認できていません。
+- [SafeLine](entries/other/chaitin-safeline.md) — unverified / READMEはインストール・設定手順を別の公式ガイドに案内しており、この資料だけでは具体的な導入条件を確認できない。効果評価の数値や導入規模はREADME上の作者側記載で、独立検証は未確認。
 - [Magic UI](entries/other/magicuidesign-magicui.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [ego lite](entries/other/citrolabs-ego-lite.md) — unverified / 公式リリース一覧ではv2.1.0がLatestと表示された。最新リリースへの直接アクセスはタイムアウトし、公開日時は未確認。作者ベンチマークの再現性、ブラウザデータの取り扱い、Spaces間の分離の実効性は未検証。
 - [Yjs](entries/other/yjs-yjs.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -6224,6 +6233,7 @@
 - [SVGEdit](entries/other/svg-edit-svgedit.md) — unverified / 一次資料で未確認: 依存関係。
 - [tchMaterial-parser](entries/other/happycola233-tchmaterial-parser.md) — unverified / Access Tokenなしでの取得方法は長期有効ではないとREADMEに記載。Tokenの取得にはプラットフォームへのログインが必要で、Tokenには有効期限がある。
 - [HomeBox](entries/other/sysadminsmedia-homebox.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Airgorah](entries/other/martin-olivier-airgorah.md) — unverified / READMEは所有するネットワークのテストを目的としており、所有していないネットワークへの攻撃は多くの国で違法と説明している。具体的なインストール・使用手順はREADMEから確認できない。
 - [Cheat on Content](entries/other/xbuilderlab-cheat-on-content.md) — unverified / READMEに記載された機能・効果や精度向上の主張は作者による説明で、独立した動作・効果検証は確認していない。
 - [OpenAuth](entries/other/anomalyco-openauth.md) — unverified / READMEではベータ版とされている。投稿にあるストレージ実装の選択肢や各実行環境での具体的な条件は、添付READMEの範囲では詳細を確認できない。
 - [Mailflare](entries/other/hieunc229-mailflare.md) — unverified / メール送信の到達性に関するREADMEの主張は独立に確認していません。
