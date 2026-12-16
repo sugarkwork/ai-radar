@@ -60,6 +60,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: cluckworksgames の投稿](https://x.com/cluckworksgames/status/2121740651033403745)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121772168556036402)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121748764343828595)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121726618469007377)
@@ -119,6 +121,8 @@
 - [X: IndiewithDave の投稿](https://x.com/IndiewithDave/status/2132873136953512369)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: HeartsJamie の投稿](https://x.com/HeartsJamie/status/2121771197662941550)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/godotengine/godot>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/BabylonJS/Babylon.js>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/juliangarnier/anime>。
 - [X: GoogleAIStudio の投稿](https://x.com/GoogleAIStudio/status/2132899664890343450)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
