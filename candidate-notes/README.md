@@ -29,6 +29,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121731524353761413)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ren_ai_coach の投稿](https://x.com/ren_ai_coach/status/2132962692574982226)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion-GGUF>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/nota-ai/Nemotron-3.5-Lightning-30B-A3B-NVFP4-Global-Pruned-15>。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121755510160703493)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121740288247078982)
@@ -40,6 +44,9 @@
 - [X: nana_ai_diary の投稿](https://x.com/nana_ai_diary/status/2132830535768560055)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: mhelcig の投稿](https://x.com/mhelcig/status/2132935101671420193)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: metapreston の投稿](https://x.com/metapreston/status/2132962129892475372)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: cluckworksgames の投稿](https://x.com/cluckworksgames/status/2121740651033403745)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -84,6 +91,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121721081891566001)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: NishideMika の投稿](https://x.com/NishideMika/status/2121758845630320923)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121722977981206676)
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121717414509588803)
@@ -92,6 +101,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: KobinFlow の投稿](https://x.com/KobinFlow/status/2132708753959272637)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: IndiewithDave の投稿](https://x.com/IndiewithDave/status/2132873136953512369)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: AkadexCrypto の投稿](https://x.com/AkadexCrypto/status/2120494205201949135)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: AKhomssi の投稿](https://x.com/AKhomssi/status/2132721818696032572)
