@@ -19715,16 +19715,16 @@
     "oxylabs/web-api-skills": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 41,
-      "commits_90d": 62,
-      "fetched_at": "2026-12-15T14:38:36Z",
-      "forks": 2,
+      "commits_30d": 44,
+      "commits_90d": 65,
+      "fetched_at": "2026-12-16T15:09:06Z",
+      "forks": 3,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 0,
-      "size_kb": 994,
-      "stars": 19,
-      "updated": "2026-12-11"
+      "size_kb": 1016,
+      "stars": 20,
+      "updated": "2026-12-16"
     },
     "p-e-w/heretic": {
       "archived": true,
