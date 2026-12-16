@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3454 件 — リポジトリ 2422, リンク集 159, 記事 608, モデル 249, プロンプト 16 / ⚑ 要確認 3001 件
+収録 3459 件 — リポジトリ 2426, リンク集 159, 記事 608, モデル 250, プロンプト 16 / ⚑ 要確認 3006 件
 
-## リポジトリ（2422）
+## リポジトリ（2426）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（733）
+### その他（735）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -129,6 +129,7 @@
 | [ChartDB](entries/other/chartdb-chartdb.md) | 23,230 | 1,540 | 月次 | 0 | 2026-12-06 | 2026-12-12 | 2026-12-16 | AGPL-3.0 |
 | [ego lite](entries/other/citrolabs-ego-lite.md) ⚑ | 23,149 | 1,308 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-16 | MIT |
 | [Yjs](entries/other/yjs-yjs.md) ⚑ | 23,074 | 819 | 週次 | 16 | 2026-11-16 | 2026-11-17 | 2026-12-16 | unknown |
+| [GPUI Kit](entries/other/longbridge-gpui-kit.md) ⚑ | 23,052 | 1,444 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-16 | unknown |
 | [SVGO](entries/other/svg-svgo.md) | 22,845 | 1,505 | 月次 | 1 | 2026-11-08 | 2026-11-29 | 2026-12-16 | MIT |
 | [Frida](entries/other/frida-frida.md) ⚑ | 22,842 | 2,351 | 毎日 | 54 | 2026-11-18 | 2026-11-19 | 2026-12-16 | unknown |
 | [Tabler Icons](entries/other/tabler-tabler-icons.md) ⚑ | 22,779 | 1,288 | 毎日 | 62 | 2026-11-23 | 2026-11-24 | 2026-12-16 | MIT |
@@ -417,6 +418,7 @@
 | [SideInstaller](entries/other/frizzlem-sideinstaller.md) ⚑ | 2,355 | 193 | 毎日 | 97 | 2026-11-28 | 2026-11-28 | 2026-12-16 | unknown |
 | [claude-usage](entries/other/phuryn-claude-usage.md) | 2,354 | 417 | 毎日 | 72 | 2026-12-01 | 2026-12-13 | 2026-12-16 | MIT |
 | [JIZURA 字面](entries/other/852wa-jizura.md) ⚑ | 2,340 | 311 | 週次 | 9 | 2026-11-10 | 2026-11-23 | 2026-12-16 | MIT |
+| [Rusty Teams](entries/other/danieldaeschle-rusty-teams.md) ⚑ | 2,339 | 270 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-16 | MIT |
 | [Address](entries/other/daimon3332-address.md) ⚑ | 2,325 | 348 | 週次 | 13 | 2026-11-22 | 2026-11-25 | 2026-12-16 | MIT |
 | [WordPecker App](entries/other/baturyilmaz-wordpecker-app.md) ⚑ | 2,294 | 235 | 停滞 | 0 | 2025-08-08 | 2026-11-26 | 2026-12-16 | MIT |
 | [TEdit (Terraria Map Editor)](entries/other/tedit-terraria-map-editor.md) ⚑ | 2,289 | 367 | 毎日 | 100+ | 2026-12-07 | 2026-12-07 | 2026-12-16 | unknown |
@@ -746,7 +748,7 @@
 | [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) ⚑ | 0 | 0 | 毎日 | 20 | 2026-11-18 | 2026-11-22 | 2026-12-16 | MIT |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-16 | MIT |
 
-### コーディングエージェント（372）
+### コーディングエージェント（373）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1070,6 +1072,7 @@
 | [QuadLoom](entries/coding-agent/aidenzhao-quadloom.md) ⚑ | 92 | 6 | 週次 | 5 | 2026-12-08 | 2026-12-15 | 2026-12-16 | MIT |
 | [wobnimo](entries/coding-agent/pouryaak-wobnimo.md) ⚑ | 86 | 10 | 月次 | 3 | 2026-11-07 | 2026-11-25 | 2026-12-16 | MIT |
 | [Terminal-RSI](entries/coding-agent/jyyang26-terminal-rsi.md) ⚑ | 82 | 18 | 月次 | 1 | 2026-10-25 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
+| [loom-skills](entries/coding-agent/loom-fun-loom-skills.md) ⚑ | 80 | 17 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-16 | MIT |
 | [Talking Explainer](entries/coding-agent/brewed-ops-talking-explainer.md) ⚑ | 78 | 20 | 月次 | 2 | 2026-11-02 | 2026-11-22 | 2026-12-16 | unknown |
 | [animated-svg](entries/coding-agent/omkamal-animated-diagrams-skill.md) ⚑ | 72 | 15 | 停滞 | 0 | 2026-06-12 | 2026-11-28 | 2026-12-16 | Apache-2.0 |
 | [Opencodex](entries/coding-agent/matonhp5108-opencodex.md) ⚑ | 70 | 14 | 停滞 | 0 | 2026-08-29 | 2026-12-01 | 2026-12-16 | MIT |
@@ -1788,7 +1791,7 @@
 | [Lida-V/LidaAngelToon](entries/3d-motion/lida-v-lidaangeltoon.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-16 | NOASSERTION |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-16 | Apache-2.0 |
 
-### モデル推論・配信（133）
+### モデル推論・配信（134）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1860,6 +1863,7 @@
 | [SenseNova-Loop-9B](entries/model-serving/opensensenova-sensenova-loop.md) ⚑ | 290 | 23 | 毎日 | 46 | 2026-11-18 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
 | [Tencent/DSpine](entries/model-serving/tencent-dspine.md) ⚑ | 282 | 19 | 毎日 | 23 | 2026-11-23 | 2026-11-23 | 2026-12-16 | NOASSERTION |
 | [jailbreak-ai](entries/model-serving/51bodila-jailbreak-ai.md) ⚑ | 264 | 45 | 毎日 | 22 | 2026-12-11 | 2026-12-14 | 2026-12-16 | AGPL-3.0 |
+| [HRX System / Loom](entries/model-serving/rocm-hrx-system.md) ⚑ | 227 | 64 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-16 | Apache-2.0 |
 | [local-llm-chat-ui](entries/model-serving/manmay01-bug-local-llm-chat-ui.md) ⚑ | 224 | 51 | 週次 | 12 | 2026-12-12 | 2026-12-14 | 2026-12-16 | MIT |
 | [SpecPilot](entries/model-serving/stargazerx0-specpilot.md) | 214 | 12 | 月次 | 3 | 2026-11-16 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
 | [YASAKANI](entries/model-serving/yasakani-dev-yasakani.md) ⚑ | 208 | 39 | 毎日 | 100+ | 2026-12-12 | 2026-12-13 | 2026-12-16 | Apache-2.0 |
@@ -2952,7 +2956,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（249）
+## モデル（250）
 
 ### モデル推論・配信（82）
 
@@ -3476,6 +3480,13 @@
 - **[laiaric-open](models/agent-framework/xeditai-laiaric-open.md)** ⚑
   - モデルカードでは、テキストとJSON Schemaを入力し、指定された形式のJSONを生成するモデルと説明されている。入力に値がなければnullを出力する設計で、画像入力には対応しないと記載。作者は、抽出値を原文に基づかせ、各フィールドに根拠となる原文を出力すると説明している。
 
+### プロンプト（デザイン/UI）（2）
+
+- **[Gemma4-for-MiniMax-H3-Prompt-Extend](models/prompt-design/wuli-art-gemma4-for-minimax-h3-prompt-extend.md)** ⚑
+  - 公式モデルカードでは、Gemma4-12B-ITをMiniMax-H3向けにファインチューニングしたプロンプト拡張モデルと説明されている。FL2VAとRef2VAの入力形式に対応し、指示とタスク文脈を映像・音声生成向けの記述に整理する。カードが説明する拡張対象には、シーン、動作、カメラ移動、時間変化、音の記述や、参照素
+- **[MiniMax H3 Image Prompt Enhancer Heretic NVFP4 for ComfyUI](models/prompt-design/tuanlai001-h3-image-pe-heretic-nvfp4-comfyui.md)** ⚑
+  - 短いユーザープロンプトを、画像生成向けの長く構造化された説明文へ書き換えるMiniMax-H3-ImageのPrompt Enhancerを、ComfyUIで読み込むための単一NVFP4チェックポイント。カードの説明では拒否動作を弱める処理を施した版とされる。作者の評価ではテスト100件中10件が拒否された。
+
 ### 画像生成（1）
 
 - **[Juggernaut Moss V1](models/image-generation/juggernaut-moss-v1.md)** ⚑
@@ -3485,11 +3496,6 @@
 
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
-
-### プロンプト（デザイン/UI）（1）
-
-- **[Gemma4-for-MiniMax-H3-Prompt-Extend](models/prompt-design/wuli-art-gemma4-for-minimax-h3-prompt-extend.md)** ⚑
-  - 公式モデルカードでは、Gemma4-12B-ITをMiniMax-H3向けにファインチューニングしたプロンプト拡張モデルと説明されている。FL2VAとRef2VAの入力形式に対応し、指示とタスク文脈を映像・音声生成向けの記述に整理する。カードが説明する拡張対象には、シーン、動作、カメラ移動、時間変化、音の記述や、参照素
 
 ## 記事（608）
 
@@ -5324,6 +5330,7 @@
 - [QuadLoom](entries/coding-agent/aidenzhao-quadloom.md) — unverified / 投稿文の「Blenderがあればよい」という説明だけでは実行条件が不足。公式READMEではBlender 3.6以上、Python 3.10以上、Claude CodeまたはCodexが必要とされている。実用・再現性は独立確認していない。
 - [wobnimo](entries/coding-agent/pouryaak-wobnimo.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Terminal-RSI](entries/coding-agent/jyyang26-terminal-rsi.md) — unverified / 一次資料で未確認: 技術背景・有効性。
+- [loom-skills](entries/coding-agent/loom-fun-loom-skills.md) — unverified / READMEは50超のモデルカードがllama.cppのベースラインを改善したと述べていますが、その性能主張は独立に確認していません。記載の手順の実用性・再現性も未確認です。
 - [Talking Explainer](entries/coding-agent/brewed-ops-talking-explainer.md) — unverified / READMEは「任意の言語を指定できる」と述べていますが、対応言語の個別確認や日本語での動作確認は示されていません。ライセンスは取得済みのリポジトリ情報で不明です。 GitHub APIでライセンスを確認できていません。
 - [animated-svg](entries/coding-agent/omkamal-animated-diagrams-skill.md) — unverified / 一次資料で未確認: 技術背景・有効性・実行条件。
 - [Opencodex](entries/coding-agent/matonhp5108-opencodex.md) — unverified / READMEの確認範囲では、利用者が入力・出力に使える自然言語と日本語対応は確認できない。
@@ -5867,6 +5874,7 @@
 - [SenseNova-Loop-9B](entries/model-serving/opensensenova-sensenova-loop.md) — unverified / READMEの提示範囲では、具体的な導入・推論手順と依存関係・実行環境の要件を確認できない。
 - [Tencent/DSpine](entries/model-serving/tencent-dspine.md) — unverified / READMEのApacheバッジに対し原チェックのLICENSEは404・API NOASSERTION。許諾を確定せずライセンス本文と依存を確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [jailbreak-ai](entries/model-serving/51bodila-jailbreak-ai.md) — unverified / 実用性や再現性は独立に確認していません。README記載のWindows 11 + RTX 3060での実行結果は作者の報告です。README後半の記載は入力で省略されているため、追加の仕様は確認できていません。
+- [HRX System / Loom](entries/model-serving/rocm-hrx-system.md) — unverified / READMEによるとtech previewで、インターフェースと対応ターゲットは変更中です。現行の対応ターゲットおよびインストール手順は公式ドキュメントで確認してください。実用性・再現性は未確認です。
 - [local-llm-chat-ui](entries/model-serving/manmay01-bug-local-llm-chat-ui.md) — unverified / READMEの変更履歴にはv1.1.0の日付として2026-12-15が記載されており、確認日（2026-12-14）より後です。README記載のベンチマークは作者によるローカルテストの報告で、独立検証は確認できていません。
 - [YASAKANI](entries/model-serving/yasakani-dev-yasakani.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はWindows・RTX 5090・Qwen3.8-27Bのみ対応と述べるが、READMEはWindowsまたはLinux、Qwen3.8-27BとQwen4-35B-A3Bを記載し、Inkling-2 MiniとGemma 4 31Bも実験的対応としている。 投稿はWindows・RTX 5090・Qwen3.8-27Bのみ対応と説明しているが、提供された公式READMEはWindowsまたはLinux、Qwen3.8-27BとQwen4-35B-A3B（ほか実験的モデル）を記載している。投稿にある529対290 tokens/s、12.37GB、v0.1.1のツール呼び出しについては、提供されたREADME部分では確認できない。README記載の性能・機能は作者の説明であり、独立した実機検証はしていない。
 - [Magnvs7/Promethevs](entries/model-serving/magnvs7-promethevs.md) — unverified / 最良7.4tok/sと一致率98.33%は限定した作者試験。原本完全一致デコードは別の約2.14tok/s。エンジンApacheと報告・図表CC BYを区別する。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -6117,6 +6125,7 @@
 - [Magic UI](entries/other/magicuidesign-magicui.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [ego lite](entries/other/citrolabs-ego-lite.md) — unverified / 公式リリース一覧ではv2.1.0がLatestと表示された。最新リリースへの直接アクセスはタイムアウトし、公開日時は未確認。作者ベンチマークの再現性、ブラウザデータの取り扱い、Spaces間の分離の実効性は未検証。
 - [Yjs](entries/other/yjs-yjs.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [GPUI Kit](entries/other/longbridge-gpui-kit.md) — unverified / ライセンスは取得済みのリポジトリ情報で不明。 GitHub APIでライセンスを確認できていません。
 - [Frida](entries/other/frida-frida.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Tabler Icons](entries/other/tabler-tabler-icons.md) — unverified / 一次資料で未確認: 技術背景。
 - [MicroPython](entries/other/micropython-micropython.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -6380,6 +6389,7 @@
 - [Henge](entries/other/leviidev-henge.md) — unverified / iPadでの実機動作は未確認。iOS 17–26での外部ディスプレイ出力も実機未確認。Apple Accountへのサインインは失敗すると記載。
 - [SideInstaller](entries/other/frizzlem-sideinstaller.md) — unverified / READMEの説明に基づく記載。アプリの実機動作や説明された効果は独立検証していない。 GitHub APIでライセンスを確認できていません。
 - [JIZURA 字面](entries/other/852wa-jizura.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Rusty Teams](entries/other/danieldaeschle-rusty-teams.md) — unverified / 非公式クライアントで、TeamsのWeb API変更により動作が変わる可能性がある。通話・会議機能は不安定とREADMEに記載。機能の実機動作や実用性は独立に確認していない。
 - [Address](entries/other/daimon3332-address.md) — unverified / README記載の機能・対応地域・必要条件は配布者の説明であり、独立した動作検証はしていない。
 - [WordPecker App](entries/other/baturyilmaz-wordpecker-app.md) — unverified / 一次資料で未確認: 有効性。
 - [TEdit (Terraria Map Editor)](entries/other/tedit-terraria-map-editor.md) — unverified / READMEから実行条件、依存関係、ライセンスの詳細、および対応言語は確認できません。 GitHub APIでライセンスを確認できていません。
@@ -6798,6 +6808,7 @@
 - [Gemma4-for-MiniMax-H3-Prompt-Extend](models/prompt-design/wuli-art-gemma4-for-minimax-h3-prompt-extend.md) — unverified / 投稿にあるVRAM別の推奨、8GBでのOOMなし、生成時間、出力品質は公式モデルカードでは確認できず、再現性も未確認。
 - [Grok 6ボットで回すAIペルソナ農場（Persona Farm）構築プロンプト](prompts/prompt-design/grok-6-ai-persona-farm-0eee1982d3.md) — unverified / 投稿の数値（16,286フォロワー/45本/391返信/$1,386）は本人のデモ動画（day 11/14・15,201フォロワー・40本・3/5トークン・$1,050・画面に illustrative）とも一致せず第三者検証なし。5体のペルソナ実アカウントと $GUS/$OTIS/$LARS のペルソナ由来トークンは未確認（同名の無関係トークンと Otis 株のみ）。自動投稿・大量返信・トークン発行を指示する内容で、各SNSの規約と暗号資産規制に触れ得る。
 - [Grok Bot の4ボット記憶設計——raw 原本と rules で第二の脳を組むプロンプト](articles/2026-10-24-bober_smart-grok-bot-4-raw-rules.md) — unverified / 【主張】投稿は「Grok のボットチームでリークがあった」として、Grok Bot 用の記憶アーキテクチャのシステムプロンプト（second-brain.xml、15セクション）を動画末尾に全文掲載している。【確認できた】①投稿と動画の実体（2026-10-24T12:35:02Z、26.05秒、最終フレームに15セクション全文が判読可能）②プロンプトの設計内容（4ボット／raw/・wiki/・rules.md の3層／conflict_rules 6条／毎時 attention list／夜間チェック等）③Grok Bot 側の前提機能（Bot ごとのメモリ、グループチャット、routine、共有コンピュータ上のファイル）は xAI 公式ドキュメントで確認。【未確認・誤り】①リーク主張は裏付けなし。xAI 公式（x.ai/news、docs.x.ai/grok-bot）にも報道にも「ボットチームのリーク」の発表は見つからない。動画の文面は xAI の内部プロンプトではなく、ユーザーが Grok Bot に与える指示文（"You are my chief of staff and memory architect." で始まる）。同名で実在する Grok Bot 製品プロンプト（asgeirtj/system_prompts_leaks、2026-10-24 更新、211,184 bytes、"You are Grok Bot, a warm, concise desktop assistant."）とは別物で、同日更新のため混同しやすい。②動画は実画面の録画ではなくモック UI。SOURCES 230／PAGES 126→150／UNSOURCED 0→1／STATUS BUILT→CHECK→LIVE とフレーム間で数値が変わり、グループチャットのログも演出。画面の数字は実測値ではない。③投稿の「証拠が無ければ即座に記憶から破棄」はプロンプト本文と不一致。本文は UNSOURCED として人間に確認し、対象外は "skipped" に移して「削除しない」と指示しており、投稿の要約のほうが過激。④技術的妥当性は「製品機能の範囲で組める」まで。指示文に強制力はなく、ボットが raw/ を書き換えない保証も出典照合の実行保証もない。公式ドキュメント自身が「メモリは権威ある情報源の代替ではない」「変わる数値は取り直せ」と警告している。⑤毎時の受信箱・Slack・カレンダー走査と夜間の全 wiki 走査の負荷・トークン消費は未測定。Telegram への1日1通は公式の接続先として確認できず未確認。⑥エンゲージメント設計が強い。「insanely dangerous」「leak」のフック、プロンプトを動画最後に置く構成、"Bookmark this post"、引用先はログインウォールの X 記事（307 でログイン画面へ、本文到達不可）。同アカウントは 2026-10-26 にも "It is becoming f*cking dangerous … $16,400" と同型の投稿をしており、返信欄にも「露出＝公式リークではない」「アフィリエイト投稿」との批判がある。プロンプト自体にアフィリエイトリンクは無い。
+- [MiniMax H3 Image Prompt Enhancer Heretic NVFP4 for ComfyUI](models/prompt-design/tuanlai001-h3-image-pe-heretic-nvfp4-comfyui.md) — unverified / ライセンスはMiniMax-H3-Image Community License Agreement。利用許諾はEU、英国、韓国、米国を除く地域に限定され、商用売上が年100万米ドルを超える場合やHosted Serviceの提供にはMiniMaxの事前の書面承認が必要。作者は拒否が約100件中10件残ると報告しており、拒否がなくなるわけではない。
 - [MiniMax H3の参照動画で走る女性のふくらはぎを柔らかく描くプロンプト調整](articles/2026-11-07-author-minimax-h3.md) — unverified / 柔らかな厚みの指定で改善したという効果は、作者による1組・1seedの目視評価で、全コマでの改善や他seedでの再現性は確認されていない。記事自身も原因をH3の学習表現に帰する説明を観察に基づく推測としている。
 - [P-H3-Image Workflows](entries/prompt-design/sepiablue-ai-p-h3-image-workflows.md) — unverified / ライセンスは確認できていません。README記載の生成結果は少数の手動試行に基づく定性的観察で、制御された評価や再現保証ではありません。ビーチ用プロンプトの改訂版は未評価です。 GitHub APIでライセンスを確認できていません。
 - [PanPrompts](links/prompt-design/panprompts.com-panprompts.md) — unverified / 無料アカウントなしで利用できる範囲は検索・コピーまでで、全リスト、コレクション、タグ、アートスタイル、ツールには無料アカウントが必要と公式ページに記載。プロンプトの効果は独立検証していない。
