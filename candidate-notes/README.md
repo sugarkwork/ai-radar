@@ -55,6 +55,8 @@
 - [X: metapreston の投稿](https://x.com/metapreston/status/2132962129892475372)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: kohya_tech の投稿](https://x.com/kohya_tech/status/2121781040360608076)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: fixedseed の投稿](https://x.com/fixedseed/status/2121770748545216989)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -76,6 +78,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/awe0_io/status/2121615035999093044>。
 - [X: ajeetkrup401 の投稿](https://x.com/ajeetkrup401/status/2133187925261287615)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121773186425487804)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121773184831590597)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121755822128599484)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/leonardo-alegria/garlic-llm>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121755820727714198)
@@ -95,6 +101,8 @@
 - [X: TuyetloanP81840 の投稿](https://x.com/TuyetloanP81840/status/2133187887227183402)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121773930767606167)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/andreysuperior/status/2121353793577369670>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121766380517064781)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/ThePeterMick/status/2121610856794411128>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121736181729677352)
@@ -126,6 +134,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/juliangarnier/anime>。
 - [X: GoogleAIStudio の投稿](https://x.com/GoogleAIStudio/status/2132899664890343450)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
+- [X: ChatGPT の投稿](https://x.com/ChatGPT/status/2130424188087533570)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: AkadexCrypto の投稿](https://x.com/AkadexCrypto/status/2120494205201949135)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: AKhomssi の投稿](https://x.com/AKhomssi/status/2132721818696032572)
