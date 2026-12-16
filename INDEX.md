@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3521 件 — リポジトリ 2473, リンク集 162, 記事 612, モデル 258, プロンプト 16 / ⚑ 要確認 3064 件
+収録 3523 件 — リポジトリ 2475, リンク集 162, 記事 612, モデル 258, プロンプト 16 / ⚑ 要確認 3066 件
 
-## リポジトリ（2473）
+## リポジトリ（2475）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1144,7 +1144,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-16 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-16 | unknown |
 
-### エージェント基盤・スキル集（261）
+### エージェント基盤・スキル集（262）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1310,6 +1310,7 @@
 | [NanmiCoder/dsh-agent-teams](entries/agent-framework/nanmicoder-dsh-agent-teams.md) ⚑ | 3,074 | 247 | 毎日 | 74 | 2026-11-18 | 2026-11-23 | 2026-12-16 | MIT |
 | [AI Agents - The Definitive Guide の章別ノートブック](entries/agent-framework/nicolepcx-ai-agents-the-definitive-guide.md) ⚑ | 3,056 | 562 | 停滞 | 0 | 2026-08-01 | 2026-11-30 | 2026-12-16 | unknown |
 | [Social Media Agent（LangChain）](entries/agent-framework/langchain-ai-social-media-agent.md) | 3,054 | 554 | 週次 | 15 | 2026-11-23 | 2026-11-23 | 2026-12-16 | MIT |
+| [Kitesurf](entries/agent-framework/cloudflare-kitesurf.md) ⚑ | 2,883 | 183 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-16 | Apache-2.0 |
 | [SkillClaw](entries/agent-framework/amap-ml-skillclaw.md) ⚑ | 2,825 | 292 | 月次 | 0 | 2026-10-21 | 2026-12-14 | 2026-12-16 | MIT |
 | [karpathy-llm-wiki](entries/agent-framework/astro-han-karpathy-llm-wiki.md) ⚑ | 2,796 | 319 | 停滞 | 0 | 2026-07-23 | 2026-11-23 | 2026-12-16 | MIT |
 | [Pinky](entries/agent-framework/diygod-pinky.md) ⚑ | 2,715 | 282 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
@@ -2142,7 +2143,7 @@
 | [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-11-23 | 2026-11-23 | 2026-12-16 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-16 | MIT |
 
-### 画像生成・編集（79）
+### 画像生成・編集（80）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2195,6 +2196,7 @@
 | [Pixel Character Generator](entries/image-gen/agamiko-pixel_character_generator.md) ⚑ | 154 | 14 | 停滞 | 0 | 2026-11-03 | 2026-12-11 | 2026-12-16 | unknown |
 | [Game Assets Maker](entries/image-gen/hyhy111-game-assets-maker.md) ⚑ | 153 | 20 | 毎日 | 58 | 2026-12-04 | 2026-12-06 | 2026-12-16 | MIT |
 | [Gradient Descent for a Face](entries/image-gen/sirioberati-gradient-descent-for-a-face.md) ⚑ | 117 | 32 | 月次 | 0 | 2026-11-11 | 2026-12-13 | 2026-12-16 | unknown |
+| [SpriteBrew](entries/image-gen/galbanese09-spritebrew.md) ⚑ | 107 | 10 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-16 | AGPL-3.0 |
 | [Diffusers.js](entries/image-gen/huggingface-diffusers.js.md) ⚑ | 104 | 12 | 月次 | 1 | 2026-12-15 | 2026-12-16 | 2026-12-16 | Apache-2.0 |
 | [H3 Image MLX](entries/image-gen/anionex-h3-image-mlx.md) ⚑ | 104 | 11 | 毎日 | 21 | 2026-12-08 | 2026-12-13 | 2026-12-16 | Apache-2.0 |
 | [@xprite/pixelate](entries/image-gen/rhinoc-xprite-pixelate.md) ⚑ | 102 | 6 | 毎日 | 23 | 2026-12-01 | 2026-12-01 | 2026-12-16 | MIT |
@@ -4562,6 +4564,7 @@
 - [Nod](entries/agent-framework/n8n-io-nod.md) — low-quality, unverified / READMEに「Status: research preview」と明記されています。 研究プレビューです。対応OSはmacOS 14以降（Apple siliconまたはIntel）とWindows 11プレビュー、利用条件はChatGPT Plus/ProまたはAIキーとREADMEに記載されています。Windowsの正式対応状況や、利用するモデル・プロバイダーごとの費用はこのREADME抜粋から確認できません。
 - [NanmiCoder/dsh-agent-teams](entries/agent-framework/nanmicoder-dsh-agent-teams.md) — unverified / 10選への掲載はチーム動作や品質改善の実証ではない。タスク競合・外部操作の承認は未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [AI Agents - The Definitive Guide の章別ノートブック](entries/agent-framework/nicolepcx-ai-agents-the-definitive-guide.md) — unverified / READMEでは依存関係や実行条件の全体像を確認できない。ライセンスは提供されたリポジトリ情報で不明。 GitHub APIでライセンスを確認できていません。
+- [Kitesurf](entries/agent-framework/cloudflare-kitesurf.md) — unverified / Cloudflare上での実行にはWorkers PaidプランのDynamic Workersが必要。ローカル実行やDockerイメージは認証を備えず、READMEは未信頼サイトを開かないよう警告している。
 - [SkillClaw](entries/agent-framework/amap-ml-skillclaw.md) — unverified / スキルの自動改善、重複排除、複数エージェント・端末・利用者間での共有効果はREADMEに記載された作者側の説明であり、独立した実用性や再現性は未確認。READMEの提示範囲には、各環境での詳細な導入手順や依存関係の記載がない。
 - [karpathy-llm-wiki](entries/agent-framework/astro-han-karpathy-llm-wiki.md) — unverified / READMEに記載された利用統計や運用実績はREADME上の説明であり、独立検証していない。インストール方法としてnpx add-skillが記載されているが、実行条件や追加依存関係はREADMEだけでは確認できない。
 - [Pinky](entries/agent-framework/diygod-pinky.md) — unverified / 一次資料で未確認: 実行条件。
@@ -5640,6 +5643,7 @@
 - [Pixel Character Generator](entries/image-gen/agamiko-pixel_character_generator.md) — unverified / READMEでは2020年のプロジェクトで、2026年の更新は図、README、requirements.txt、ノートブックの一部修正に限られ、データセットとモデルは変更されていないと説明されています。実際の再現性は未確認です。 GitHub APIでライセンスを確認できていません。
 - [Game Assets Maker](entries/image-gen/hyhy111-game-assets-maker.md) — unverified / unverified。記載された手順・機能の実用性と再現性は未確認。
 - [Gradient Descent for a Face](entries/image-gen/sirioberati-gradient-descent-for-a-face.md) — unverified / READMEによると、CUDA経路は未テストです。学習はM3 Proで構築・テストされ、フル実行は約1時間と報告されていますが、独立した実行確認はありません。 GitHub APIでライセンスを確認できていません。
+- [SpriteBrew](entries/image-gen/galbanese09-spritebrew.md) — unverified / 公開投稿はブラウザー上での利用、既存画像の見た目を保つアニメーション、書き出し形式としてUnity・Godot・GameMaker・RPG Maker向け対応を述べている。READMEでは、生成には無料アカウントとトークンが必要で、Unityは書き出しページのクイックセットアップとして説明されている。公開サービスでの利用条件や投稿記載の全機能・対応範囲は独立確認していない。
 - [Diffusers.js](entries/image-gen/huggingface-diffusers.js.md) — unverified / 投稿者が述べるDreamLiteおよびFLUX.3 Kleinの速度比較、モデル重みの容量、初回実行後のキャッシュ挙動、プライバシー・オフライン利用に関する効果は、添付の公式READMEでは確認できていない。ブラウザーでの利用にはHTTPSまたはlocalhost、WebGPU対応ブラウザーが必要で、初回に数GBの重みをダウンロードする場合がある。
 - [H3 Image MLX](entries/image-gen/anionex-h3-image-mlx.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [@xprite/pixelate](entries/image-gen/rhinoc-xprite-pixelate.md) — unverified / 提示されたREADME本文が途中で切れているため、具体的なインストールコマンドとAPI使用例は確認できていない。

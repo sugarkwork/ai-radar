@@ -1,5 +1,5 @@
 {
-  "count": 3521,
+  "count": 3523,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12655,6 +12655,37 @@
       "last_release_at": "",
       "path": "entries/agent-framework/langchain-ai-social-media-agent.md",
       "summary": "generate_post グラフに URL を渡すと、FireCrawl で本文を取得 → 自社コンテキストとの関連性を判定 → X 用と LinkedIn 用の投稿文を別々に生成する"
+    },
+    {
+      "name": "Kitesurf",
+      "genre": "agent-framework",
+      "url": "https://github.com/cloudflare/kitesurf",
+      "repo": "cloudflare/kitesurf",
+      "license": "Apache-2.0",
+      "stars": 2883,
+      "language": "TypeScript",
+      "created": "2026-09-30",
+      "updated": "2026-12-16",
+      "forks": 183,
+      "open_issues": 39,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 56702,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Cloudflare上での実行にはWorkers PaidプランのDynamic Workersが必要。ローカル実行やDockerイメージは認証を備えず、READMEは未信頼サイトを開かないよう警告している。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121770540473946474"
+      ],
+      "fetched_at": "2026-12-16T19:40:33.730780+00:00",
+      "path": "entries/agent-framework/cloudflare-kitesurf.md",
+      "summary": "Cloudflare公式READMEによると、KitesurfはCloudflare Workers上で動く実験的なブラウザーエンジンです。HTMLを解析し、CSSを適用し、ページJavaScriptを実行してスクリーンショットを生成します。Chromeやブラウザーコンテナを使わず、Chrome DevTools Pr"
     },
     {
       "name": "SkillClaw",
@@ -44026,6 +44057,37 @@
       "fetched_at": "2026-12-13T18:22:58.898663+00:00",
       "path": "entries/image-gen/sirioberati-gradient-descent-for-a-face.md",
       "summary": "READMEでは、1枚の写真を目標に、位置・大きさ・角度・色・強さを持つブロブを描画し、誤差が小さくなるよう勾配降下法で調整する仕組みを説明しています。学習済みの記録をWebGLページで再生できます。3D回転表示の深度はブロブから学習したものではなく、単一写真からDepth Anything V2 Smallが推定する"
+    },
+    {
+      "name": "SpriteBrew",
+      "genre": "image-gen",
+      "url": "https://github.com/GAlbanese09/spritebrew",
+      "repo": "GAlbanese09/spritebrew",
+      "license": "AGPL-3.0",
+      "stars": 107,
+      "language": "TypeScript",
+      "created": "2026-04-03",
+      "updated": "2026-12-16",
+      "forks": 10,
+      "open_issues": 6,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9330,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開投稿はブラウザー上での利用、既存画像の見た目を保つアニメーション、書き出し形式としてUnity・Godot・GameMaker・RPG Maker向け対応を述べている。READMEでは、生成には無料アカウントとトークンが必要で、Unityは書き出しページのクイックセットアップとして説明されている。公開サービスでの利用条件や投稿記載の全機能・対応範囲は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/dextune/status/2121770156158222746"
+      ],
+      "fetched_at": "2026-12-16T19:40:23.641414+00:00",
+      "path": "entries/image-gen/galbanese09-spritebrew.md",
+      "summary": "公式READMEによると、説明文から静止スプライトやアニメーション付きスプライトシートを生成でき、既存のピクセルキャラクターをアップロードして歩行・待機・攻撃などのアニメーションを作成できます。スプライトシートのグリッド分割またはスプライト検出による分割、フレーム編集、アニメーションプレビュー、背景を選んだ動作確認、ピ"
     },
     {
       "name": "Diffusers.js",
