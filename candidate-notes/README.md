@@ -15,6 +15,12 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: vtuberkaibou の投稿](https://x.com/vtuberkaibou/status/2133014214700880279)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: unjeon_auto の投稿](https://x.com/unjeon_auto/status/2133043015346446601)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/bevyengine/bevy>。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/deepnight/ldtk>。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/mapeditor/tiled>。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Comfy-Org/ComfyUI>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/phaserjs/phaser>。
 - [X: smitezy の投稿](https://x.com/smitezy/status/2121717653656011055)
   - 元画像を確認できず、画像内の内容は未検証です。
 - [X: sermakarevich の投稿](https://x.com/sermakarevich/status/2120492642232389927)
@@ -42,6 +48,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bebuu_ai の投稿](https://x.com/bebuu_ai/status/2132855454506352667)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2121748768521695359)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/awe0_io/status/2121615035999093044>。
 - [X: ajeetkrup401 の投稿](https://x.com/ajeetkrup401/status/2133187925261287615)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121742980012736671)
@@ -79,6 +87,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: AKhomssi の投稿](https://x.com/AKhomssi/status/2132721818696032572)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: 0xSero の投稿](https://x.com/0xSero/status/2132735090253807955)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated>。
 - [X: 0xRhinoX の投稿](https://x.com/0xRhinoX/status/2132897817500786699)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
