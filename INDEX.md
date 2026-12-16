@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3459 件 — リポジトリ 2426, リンク集 159, 記事 608, モデル 250, プロンプト 16 / ⚑ 要確認 3006 件
+収録 3470 件 — リポジトリ 2436, リンク集 160, 記事 608, モデル 250, プロンプト 16 / ⚑ 要確認 3017 件
 
-## リポジトリ（2426）
+## リポジトリ（2436）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（735）
+### その他（737）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -29,6 +29,7 @@
 | [Ghidra](entries/other/nationalsecurityagency-ghidra.md) ⚑ | 100,613 | 11,442 | 毎日 | 100+ | 2026-11-18 | 2026-11-19 | 2026-12-16 | Apache-2.0 |
 | [OpenCut](entries/other/opencut-app-opencut.md) ⚑ | 98,341 | 9,823 | 停滞 | 0 | 2026-09-24 | 2026-11-14 | 2026-12-16 | MIT |
 | [World Monitor](entries/other/koala73-worldmonitor.md) ⚑ | 94,665 | 15,017 | 毎日 | 100+ | 2026-12-14 | 2026-12-14 | 2026-12-16 | AGPL-3.0 |
+| [PaddleOCR](entries/other/paddlepaddle-paddleocr.md) ⚑ | 94,549 | 11,829 | 月次 | 1 | 2026-12-03 | 2026-12-16 | 2026-12-16 | Apache-2.0 |
 | [OpenCV](entries/other/opencv-opencv.md) ⚑ | 91,687 | 57,111 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
 | [Mermaid](entries/other/mermaid-js-mermaid.md) ⚑ | 91,193 | 9,519 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-16 | MIT |
 | [Syncthing](entries/other/syncthing-syncthing.md) ⚑ | 90,615 | 5,616 | 週次 | 8 | 2026-11-20 | 2026-11-20 | 2026-12-16 | MPL-2.0 |
@@ -202,6 +203,7 @@
 | [Sonic Pi](entries/other/sonic-pi-net-sonic-pi.md) ⚑ | 12,327 | 1,010 | 毎日 | 100+ | 2026-12-11 | 2026-12-12 | 2026-12-16 | unknown |
 | [Git Plugin for Obsidian](entries/other/vinzent03-obsidian-git.md) ⚑ | 12,302 | 678 | 週次 | 16 | 2026-11-19 | 2026-11-20 | 2026-12-16 | MIT |
 | [Kavita](entries/other/kareadita-kavita.md) ⚑ | 12,274 | 717 | 毎日 | 21 | 2026-12-10 | 2026-12-10 | 2026-12-16 | GPL-3.0 |
+| [OpenRefine](entries/other/openrefine-openrefine.md) ⚑ | 12,234 | 2,237 | 毎日 | 37 | 2026-12-15 | 2026-12-16 | 2026-12-16 | BSD-3-Clause |
 | [Presenton](entries/other/presenton-presenton.md) ⚑ | 12,104 | 1,818 | 毎日 | 34 | 2026-11-23 | 2026-12-01 | 2026-12-16 | Apache-2.0 |
 | [Streamlink](entries/other/streamlink-streamlink.md) ⚑ | 11,989 | 1,217 | 毎日 | 35 | 2026-11-18 | 2026-11-23 | 2026-12-16 | BSD-2-Clause |
 | [SVG.js](entries/other/svgdotjs-svg.js.md) ⚑ | 11,956 | 1,102 | 停滞 | 0 | 2026-08-04 | 2026-11-23 | 2026-12-16 | unknown |
@@ -2113,7 +2115,87 @@
 | [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-11-23 | 2026-11-23 | 2026-12-16 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-16 | MIT |
 
-### 音声・TTS（74）
+### 画像生成・編集（75）
+
+| 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
+|---|---:|---:|---|---:|---|---|---|---|
+| [AUTOMATIC1111/stable-diffusion-webui](entries/image-gen/automatic1111-stable-diffusion-webui.md) ⚑ | 165,427 | 30,758 | 停滞 | 0 | 2026-03-02 | 2026-12-16 | 2026-12-16 | AGPL-3.0 |
+| [ComfyUI](entries/image-gen/comfy-org-comfyui.md) ⚑ | 148,288 | 17,662 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-16 | GPL-3.0 |
+| [Upscayl](entries/image-gen/upscayl-upscayl.md) ⚑ | 53,119 | 2,806 | 停滞 | 0 | 2026-11-20 | 2026-11-23 | 2026-12-16 | AGPL-3.0 |
+| [ArtCraft](entries/image-gen/storytold-artcraft.md) ⚑ | 42,747 | 6,558 | 毎日 | 43 | 2026-11-30 | 2026-11-30 | 2026-12-16 | Apache-2.0 |
+| [Real-ESRGAN](entries/image-gen/xinntao-real-esrgan.md) ⚑ | 37,625 | 4,557 | 停滞 | 0 | 2024-08-06 | 2026-11-23 | 2026-12-16 | BSD-3-Clause |
+| [InvokeAI](entries/image-gen/invoke-ai-invokeai.md) ⚑ | 29,363 | 3,167 | 毎日 | 100+ | 2026-12-15 | 2026-12-16 | 2026-12-16 | Apache-2.0 |
+| [FLUX](entries/image-gen/black-forest-labs-flux.md) ⚑ | 26,110 | 1,942 | 停滞 | 0 | 2025-07-31 | 2026-12-16 | 2026-12-16 | Apache-2.0 |
+| [rembg](entries/image-gen/danielgatis-rembg.md) ⚑ | 25,651 | 2,511 | 週次 | 5 | 2026-11-06 | 2026-11-23 | 2026-12-16 | MIT |
+| [ControlNet for Stable Diffusion WebUI](entries/image-gen/mikubill-sd-webui-controlnet.md) ⚑ | 17,770 | 1,990 | 停滞 | 0 | 2024-08-12 | 2026-12-16 | 2026-12-16 | GPL-3.0 |
+| [waoowaoo](entries/image-gen/waooai-waoowaoo.md) ⚑ | 15,012 | 3,242 | 月次 | 0 | 2026-09-21 | 2026-11-29 | 2026-12-16 | unknown |
+| [TRELLIS](entries/image-gen/microsoft-trellis.md) ⚑ | 14,420 | 1,439 | 停滞 | 0 | 2026-10-27 | 2026-11-27 | 2026-12-16 | MIT |
+| [Primitive Pictures](entries/image-gen/fogleman-primitive.md) ⚑ | 13,612 | 672 | 停滞 | 0 | 2024-07-22 | 2026-11-23 | 2026-12-16 | MIT |
+| [Stable Diffusion WebUI Forge](entries/image-gen/lllyasviel-stable-diffusion-webui-forge.md) ⚑ | 13,211 | 1,694 | 停滞 | 0 | 2025-07-31 | 2026-12-16 | 2026-12-16 | AGPL-3.0 |
+| [ostris/ai-toolkit](entries/image-gen/ostris-ai-toolkit.md) ⚑ | 12,699 | 1,627 | 週次 | 19 | 2026-11-18 | 2026-11-23 | 2026-12-16 | MIT |
+| [facebookresearch/sam3](entries/image-gen/facebookresearch-sam3.md) ⚑ | 12,383 | 1,885 | 月次 | 3 | 2026-11-17 | 2026-11-23 | 2026-12-16 | NOASSERTION |
+| [Pixelorama](entries/image-gen/orama-interactive-pixelorama.md) ⚑ | 11,186 | 622 | 毎日 | 30 | 2026-11-23 | 2026-11-23 | 2026-12-16 | MIT |
+| [PhotoMaker](entries/image-gen/tencentarc-photomaker.md) ⚑ | 10,082 | 802 | 停滞 | 0 | 2024-10-31 | 2026-12-16 | 2026-12-16 | unknown |
+| [pixelfx](entries/image-gen/patch-gg-pixelfx.md) | 8,875 | 1,163 | 週次 | 10 | 2026-11-13 | 2026-11-23 | 2026-12-16 | MIT |
+| [Dream Textures](entries/image-gen/carson-katri-dream-textures.md) ⚑ | 8,293 | 440 | 停滞 | 0 | 2026-09-17 | 2026-12-08 | 2026-12-16 | GPL-3.0 |
+| [AI 角色参考与合成工作台 · 中文版（3合1）](entries/image-gen/anhao-ai-pose-gallery-zh.md) ⚑ | 7,942 | 2,068 | 毎日 | 89 | 2026-11-18 | 2026-11-23 | 2026-12-16 | unknown |
+| [VTracer](entries/image-gen/visioncortex-vtracer.md) ⚑ | 7,631 | 526 | 週次 | 13 | 2026-11-27 | 2026-11-29 | 2026-12-16 | MIT |
+| [Agent Sprite Forge](entries/image-gen/0x0funky-agent-sprite-forge.md) ⚑ | 5,943 | 579 | 週次 | 19 | 2026-11-13 | 2026-11-23 | 2026-12-16 | MIT |
+| [Hunyuan3D-2.1](entries/image-gen/tencent-hunyuan-hunyuan3d-2.1.md) ⚑ | 4,710 | 682 | 停滞 | 0 | 2025-10-17 | 2026-12-11 | 2026-12-16 | unknown |
+| [qwen21-nsfw-pose](entries/image-gen/arekejoker-qwen21-nsfw-pose-skill.md) ⚑ | 4,697 | 802 | 月次 | 0 | 2026-10-26 | 2026-11-28 | 2026-12-16 | Apache-2.0 |
+| [sprite-gen](entries/image-gen/aldegad-sprite-gen.md) | 4,257 | 450 | 毎日 | 100+ | 2026-11-21 | 2026-11-25 | 2026-12-16 | Apache-2.0 |
+| [PuLID](entries/image-gen/tothebeginning-pulid.md) ⚑ | 3,564 | 275 | 停滞 | 0 | 2025-07-31 | 2026-12-16 | 2026-12-16 | Apache-2.0 |
+| [拍片哥女装 · AI服装参考图集](entries/image-gen/paipiange-nvzhuang.md) ⚑ | 3,081 | 735 | 毎日 | 31 | 2026-11-25 | 2026-11-28 | 2026-12-16 | MIT |
+| [FLUX.2](entries/image-gen/black-forest-labs-flux2.md) | 2,892 | 228 | 停滞 | 0 | 2026-03-12 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
+| [gowall](entries/image-gen/achno-gowall.md) ⚑ | 2,331 | 39 | 月次 | 3 | 2026-12-06 | 2026-12-13 | 2026-12-16 | MIT |
+| [Qwen-Image-2.1](entries/image-gen/qwenlm-qwen-image-2.1.md) | 2,269 | 167 | 月次 | 0 | 2026-10-14 | 2026-11-23 | 2026-12-16 | NOASSERTION |
+| [GIF 工厂](entries/image-gen/woyun520-gif-factory.md) ⚑ | 2,102 | 238 | 毎日 | 52 | 2026-11-20 | 2026-11-23 | 2026-12-16 | MIT |
+| [anidoodle](entries/image-gen/alexgreensh-anidoodle.md) ⚑ | 1,985 | 172 | 毎日 | 34 | 2026-11-05 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
+| [ComfyArt](entries/image-gen/jtydhr88-comfyart.md) ⚑ | 620 | 104 | 毎日 | 30 | 2026-11-20 | 2026-11-23 | 2026-12-16 | MIT |
+| [ray-sticker-shop](entries/image-gen/imraywang-ray-sticker-shop.md) ⚑ | 529 | 62 | 月次 | 1 | 2026-11-05 | 2026-11-23 | 2026-12-16 | MIT |
+| [MiniMax-H3-Image](entries/image-gen/minimax-ai-minimax-h3-image.md) ⚑ | 456 | 27 | 週次 | 5 | 2026-11-11 | 2026-11-23 | 2026-12-16 | unknown |
+| [ComfyUI AICG3D PoseSwap](entries/image-gen/jgrfw-comfyui-pose-swap.md) | 427 | 71 | 週次 | 7 | 2026-11-01 | 2026-11-23 | 2026-12-16 | MIT |
+| [gifenc](entries/image-gen/mattdesl-gifenc.md) ⚑ | 379 | 35 | 停滞 | 0 | 2024-09-19 | 2026-11-23 | 2026-12-16 | MIT |
+| [Game Asset Studio](entries/image-gen/jayspiffy-gameassetstudio.md) ⚑ | 287 | 38 | 週次 | 19 | 2026-12-10 | 2026-12-10 | 2026-12-16 | unknown |
+| [Anima Reference Adapter for ComfyUI](entries/image-gen/arcanima-comfyui-anima-ref-adapter.md) ⚑ | 248 | 14 | 週次 | 19 | 2026-11-11 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
+| [trompe](entries/image-gen/patch-gg-trompe.md) ⚑ | 228 | 21 | 月次 | 3 | 2026-11-13 | 2026-11-25 | 2026-12-16 | Apache-2.0 |
+| [Open Vision Banana](entries/image-gen/openvisionbanana-openvisionbanana.md) ⚑ | 221 | 15 | 週次 | 4 | 2026-11-21 | 2026-12-13 | 2026-12-16 | unknown |
+| [MonoPix](entries/image-gen/handsupmin-mono-pix.md) ⚑ | 163 | 8 | 停滞 | 0 | 2026-10-12 | 2026-11-23 | 2026-12-16 | unknown |
+| [Shotluma](entries/image-gen/realzachi-shotluma.md) ⚑ | 158 | 31 | 月次 | 0 | 2026-10-19 | 2026-11-22 | 2026-12-16 | MIT |
+| [Pixel Character Generator](entries/image-gen/agamiko-pixel_character_generator.md) ⚑ | 154 | 14 | 停滞 | 0 | 2026-11-03 | 2026-12-11 | 2026-12-16 | unknown |
+| [Game Assets Maker](entries/image-gen/hyhy111-game-assets-maker.md) ⚑ | 153 | 20 | 毎日 | 58 | 2026-12-04 | 2026-12-06 | 2026-12-16 | MIT |
+| [Gradient Descent for a Face](entries/image-gen/sirioberati-gradient-descent-for-a-face.md) ⚑ | 117 | 32 | 月次 | 0 | 2026-11-11 | 2026-12-13 | 2026-12-16 | unknown |
+| [H3 Image MLX](entries/image-gen/anionex-h3-image-mlx.md) ⚑ | 104 | 11 | 毎日 | 21 | 2026-12-08 | 2026-12-13 | 2026-12-16 | Apache-2.0 |
+| [@xprite/pixelate](entries/image-gen/rhinoc-xprite-pixelate.md) ⚑ | 102 | 6 | 毎日 | 23 | 2026-12-01 | 2026-12-01 | 2026-12-16 | MIT |
+| [ComfyUI-PhotoDeblur](entries/image-gen/porfeng-comfyui-photodeblur.md) ⚑ | 94 | 5 | 週次 | 13 | 2026-11-07 | 2026-11-23 | 2026-12-16 | MIT |
+| [Tost AI - Sprite Sheet Studio](entries/image-gen/camenduru-tostai-sprite-sheet-studio.md) ⚑ | 89 | 6 | 月次 | 0 | 2026-10-02 | 2026-11-23 | 2026-12-16 | unknown |
+| [BEN3: Background Erase Network](entries/image-gen/pramallc-ben3.md) ⚑ | 80 | 3 | 週次 | 5 | 2026-12-01 | 2026-12-02 | 2026-12-16 | unknown |
+| [Image2.6 视觉玩法库](entries/image-gen/nima2qisi2-image2.6-playground-public.md) ⚑ | 66 | 12 | 毎日 | 30 | 2026-12-04 | 2026-12-10 | 2026-12-16 | unknown |
+| [pixelmon](entries/image-gen/grymmjack-pixelmon.md) ⚑ | 66 | 3 | 週次 | 15 | 2026-11-04 | 2026-11-24 | 2026-12-16 | MIT |
+| [Lyricccco/tailsteer](entries/image-gen/lyricccco-tailsteer.md) ⚑ | 63 | 2 | 週次 | 12 | 2026-11-11 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
+| [Iris-3B Metal](entries/image-gen/tky-27-iris-3b-metal.md) | 58 | 2 | 月次 | 0 | 2026-11-22 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
+| [ComfyUI-MossPanelDataset](entries/image-gen/sepiablue-ai-comfyui-mosspaneldataset.md) | 43 | 6 | 週次 | 18 | 2026-11-05 | 2026-11-23 | 2026-12-16 | MIT |
+| [PixelDoll](entries/image-gen/shilo-pixeldoll.md) ⚑ | 38 | 4 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-16 | MIT |
+| [HexAnima](entries/image-gen/ayanoby-hexanima.md) ⚑ | 37 | 6 | 毎日 | 69 | 2026-11-18 | 2026-11-27 | 2026-12-16 | unknown |
+| [G-STAR](entries/image-gen/dagroup-pku-g-star.md) ⚑ | 34 | 1 | 週次 | 8 | 2026-11-24 | 2026-12-14 | 2026-12-16 | MIT |
+| [Sprite Sage](entries/image-gen/keystoneintelligence-spritesage.md) ⚑ | 34 | 4 | 月次 | 0 | 2026-10-12 | 2026-12-11 | 2026-12-16 | GPL-3.0 |
+| [rhinoc/xprite-lighter](entries/image-gen/rhinoc-xprite-lighter.md) ⚑ | 33 | 1 | 毎日 | 91 | 2026-11-08 | 2026-11-23 | 2026-12-16 | MIT |
+| [vlm-judged-pen-trace](entries/image-gen/nekomimianko-vlm-judged-pen-trace.md) ⚑ | 28 | 0 | 週次 | 15 | 2026-12-06 | 2026-12-06 | 2026-12-16 | MIT |
+| [fishgen](entries/image-gen/jacobkulberg-fish-gen.md) ⚑ | 15 | 3 | 月次 | 0 | 2026-10-18 | 2026-11-23 | 2026-12-16 | MIT |
+| [sepiablue-ai/ComfyUI-PH3-Manga](entries/image-gen/sepiablue-ai-comfyui-ph3-manga.md) ⚑ | 14 | 2 | 週次 | 10 | 2026-11-07 | 2026-11-23 | 2026-12-16 | MIT |
+| [ComfyUI-BEN3](entries/image-gen/yebisu0529-ship-it-comfyui-ben3.md) ⚑ | 9 | 0 | 月次 | 3 | 2026-12-02 | 2026-12-02 | 2026-12-16 | unknown |
+| [Snow Meme](entries/image-gen/andrew-liu-snow-meme.md) ⚑ | 6 | 1 | 月次 | 3 | 2026-11-27 | 2026-12-02 | 2026-12-16 | MIT |
+| [F3K Fashion Atelier](entries/image-gen/rimor-dev-f3k_fashion_atelier.md) ⚑ | 4 | 0 | 週次 | 11 | 2026-11-18 | 2026-11-24 | 2026-12-16 | MIT |
+| [MossRef (Anime-TextRef v1)](entries/image-gen/neon3579-mossref.md) ⚑ | 4 | 0 | 週次 | 8 | 2026-11-23 | 2026-11-24 | 2026-12-16 | Apache-2.0 |
+| [PixelForge](entries/image-gen/starcloud530-pixelforge-ai.md) ⚑ | 4 | 0 | 毎日 | 35 | 2026-11-30 | 2026-11-30 | 2026-12-16 | unknown |
+| [pixellab-game-art](entries/image-gen/lexingel-pixellab-game-art.md) ⚑ | 4 | 1 | 月次 | 0 | 2026-10-20 | 2026-12-11 | 2026-12-16 | MIT |
+| [ComfyUI Prompt Atelier](entries/image-gen/renz1998-comfyui-prompt-atelier.md) | 3 | 0 | 毎日 | 72 | 2026-11-11 | 2026-11-23 | 2026-12-16 | GPL-3.0 |
+| [Multi LoRA Regional Node](entries/image-gen/generation3dx-multi-lora-regional-node.md) | 3 | 1 | 週次 | 14 | 2026-11-29 | 2026-12-01 | 2026-12-16 | MIT |
+| [Dream Brush](entries/image-gen/chuanqisun-dream-brush.md) ⚑ | 2 | 0 | 停滞 | 0 | 2026-06-30 | 2026-12-07 | 2026-12-16 | unknown |
+| [P-H3-Image ComfyUI sample workflows](entries/image-gen/tori29umai0123-p-h3-image_workflows.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-06 | 2026-11-23 | 2026-12-16 | unknown |
+| [GrabTag](entries/image-gen/blackll7-moss-image-edit-grabtag.md) | 0 | 0 | 毎日 | 43 | 2026-11-09 | 2026-11-23 | 2026-12-16 | MIT |
+
+### 音声・TTS（75）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2136,6 +2218,7 @@
 | [AudioCraft / MusicGen](entries/tts-audio/facebookresearch-audiocraft.md) | 23,835 | 2,713 | 停滞 | 0 | 2026-03-03 | 2026-11-09 | 2026-12-16 | MIT |
 | [sherpa-onnx](entries/tts-audio/k2-fsa-sherpa-onnx.md) ⚑ | 16,584 | 2,003 | 毎日 | 100+ | 2026-12-12 | 2026-12-12 | 2026-12-16 | Apache-2.0 |
 | [OmniVoice](entries/tts-audio/k2-fsa-omnivoice.md) | 16,433 | 2,410 | 停滞 | 0 | 2026-11-02 | 2026-11-09 | 2026-12-16 | Apache-2.0 |
+| [ACE-Step 1.5](entries/tts-audio/ace-music-ace-step-1.5.md) ⚑ | 16,096 | 2,145 | 月次 | 1 | 2026-12-14 | 2026-12-16 | 2026-12-16 | MIT |
 | [F5-TTS](entries/tts-audio/swivid-f5-tts.md) ⚑ | 15,588 | 2,280 | 月次 | 3 | 2026-11-03 | 2026-11-15 | 2026-12-16 | MIT |
 | [Qwen3-TTS](entries/tts-audio/qwenlm-qwen3-tts.md) | 14,722 | 1,887 | 停滞 | 0 | 2026-03-17 | 2026-11-28 | 2026-12-16 | Apache-2.0 |
 | [Open-LLM-VTuber](entries/tts-audio/open-llm-vtuber-open-llm-vtuber.md) ⚑ | 14,666 | 1,761 | 停滞 | 0 | 2026-05-15 | 2026-11-10 | 2026-12-16 | unknown |
@@ -2191,79 +2274,6 @@
 | [Voxarium](entries/tts-audio/ahmadmansy-voxarium.md) ⚑ | 7 | 0 | 毎日 | 40 | 2026-11-08 | 2026-11-13 | 2026-12-16 | AGPL-3.0 |
 | [ComfyUI-IrodoriTTS](entries/tts-audio/hybskgks28275-comfyui-irodoritts.md) ⚑ | 4 | 1 | 週次 | 10 | 2026-11-23 | 2026-11-30 | 2026-12-16 | MIT |
 | [ComfyUI MultiTrack Audio](entries/tts-audio/supermind-poster-comfyui-multitrackaudio.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-22 | 2026-11-23 | 2026-12-16 | MIT |
-
-### 画像生成・編集（68）
-
-| 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
-|---|---:|---:|---|---:|---|---|---|---|
-| [ComfyUI](entries/image-gen/comfy-org-comfyui.md) ⚑ | 148,288 | 17,662 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-16 | GPL-3.0 |
-| [Upscayl](entries/image-gen/upscayl-upscayl.md) ⚑ | 53,119 | 2,806 | 停滞 | 0 | 2026-11-20 | 2026-11-23 | 2026-12-16 | AGPL-3.0 |
-| [ArtCraft](entries/image-gen/storytold-artcraft.md) ⚑ | 42,747 | 6,558 | 毎日 | 43 | 2026-11-30 | 2026-11-30 | 2026-12-16 | Apache-2.0 |
-| [Real-ESRGAN](entries/image-gen/xinntao-real-esrgan.md) ⚑ | 37,625 | 4,557 | 停滞 | 0 | 2024-08-06 | 2026-11-23 | 2026-12-16 | BSD-3-Clause |
-| [rembg](entries/image-gen/danielgatis-rembg.md) ⚑ | 25,651 | 2,511 | 週次 | 5 | 2026-11-06 | 2026-11-23 | 2026-12-16 | MIT |
-| [waoowaoo](entries/image-gen/waooai-waoowaoo.md) ⚑ | 15,012 | 3,242 | 月次 | 0 | 2026-09-21 | 2026-11-29 | 2026-12-16 | unknown |
-| [TRELLIS](entries/image-gen/microsoft-trellis.md) ⚑ | 14,420 | 1,439 | 停滞 | 0 | 2026-10-27 | 2026-11-27 | 2026-12-16 | MIT |
-| [Primitive Pictures](entries/image-gen/fogleman-primitive.md) ⚑ | 13,612 | 672 | 停滞 | 0 | 2024-07-22 | 2026-11-23 | 2026-12-16 | MIT |
-| [ostris/ai-toolkit](entries/image-gen/ostris-ai-toolkit.md) ⚑ | 12,699 | 1,627 | 週次 | 19 | 2026-11-18 | 2026-11-23 | 2026-12-16 | MIT |
-| [facebookresearch/sam3](entries/image-gen/facebookresearch-sam3.md) ⚑ | 12,383 | 1,885 | 月次 | 3 | 2026-11-17 | 2026-11-23 | 2026-12-16 | NOASSERTION |
-| [Pixelorama](entries/image-gen/orama-interactive-pixelorama.md) ⚑ | 11,186 | 622 | 毎日 | 30 | 2026-11-23 | 2026-11-23 | 2026-12-16 | MIT |
-| [pixelfx](entries/image-gen/patch-gg-pixelfx.md) | 8,875 | 1,163 | 週次 | 10 | 2026-11-13 | 2026-11-23 | 2026-12-16 | MIT |
-| [Dream Textures](entries/image-gen/carson-katri-dream-textures.md) ⚑ | 8,293 | 440 | 停滞 | 0 | 2026-09-17 | 2026-12-08 | 2026-12-16 | GPL-3.0 |
-| [AI 角色参考与合成工作台 · 中文版（3合1）](entries/image-gen/anhao-ai-pose-gallery-zh.md) ⚑ | 7,942 | 2,068 | 毎日 | 89 | 2026-11-18 | 2026-11-23 | 2026-12-16 | unknown |
-| [VTracer](entries/image-gen/visioncortex-vtracer.md) ⚑ | 7,631 | 526 | 週次 | 13 | 2026-11-27 | 2026-11-29 | 2026-12-16 | MIT |
-| [Agent Sprite Forge](entries/image-gen/0x0funky-agent-sprite-forge.md) ⚑ | 5,943 | 579 | 週次 | 19 | 2026-11-13 | 2026-11-23 | 2026-12-16 | MIT |
-| [Hunyuan3D-2.1](entries/image-gen/tencent-hunyuan-hunyuan3d-2.1.md) ⚑ | 4,710 | 682 | 停滞 | 0 | 2025-10-17 | 2026-12-11 | 2026-12-16 | unknown |
-| [qwen21-nsfw-pose](entries/image-gen/arekejoker-qwen21-nsfw-pose-skill.md) ⚑ | 4,697 | 802 | 月次 | 0 | 2026-10-26 | 2026-11-28 | 2026-12-16 | Apache-2.0 |
-| [sprite-gen](entries/image-gen/aldegad-sprite-gen.md) | 4,257 | 450 | 毎日 | 100+ | 2026-11-21 | 2026-11-25 | 2026-12-16 | Apache-2.0 |
-| [拍片哥女装 · AI服装参考图集](entries/image-gen/paipiange-nvzhuang.md) ⚑ | 3,081 | 735 | 毎日 | 31 | 2026-11-25 | 2026-11-28 | 2026-12-16 | MIT |
-| [FLUX.2](entries/image-gen/black-forest-labs-flux2.md) | 2,892 | 228 | 停滞 | 0 | 2026-03-12 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
-| [gowall](entries/image-gen/achno-gowall.md) ⚑ | 2,331 | 39 | 月次 | 3 | 2026-12-06 | 2026-12-13 | 2026-12-16 | MIT |
-| [Qwen-Image-2.1](entries/image-gen/qwenlm-qwen-image-2.1.md) | 2,269 | 167 | 月次 | 0 | 2026-10-14 | 2026-11-23 | 2026-12-16 | NOASSERTION |
-| [GIF 工厂](entries/image-gen/woyun520-gif-factory.md) ⚑ | 2,102 | 238 | 毎日 | 52 | 2026-11-20 | 2026-11-23 | 2026-12-16 | MIT |
-| [anidoodle](entries/image-gen/alexgreensh-anidoodle.md) ⚑ | 1,985 | 172 | 毎日 | 34 | 2026-11-05 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
-| [ComfyArt](entries/image-gen/jtydhr88-comfyart.md) ⚑ | 620 | 104 | 毎日 | 30 | 2026-11-20 | 2026-11-23 | 2026-12-16 | MIT |
-| [ray-sticker-shop](entries/image-gen/imraywang-ray-sticker-shop.md) ⚑ | 529 | 62 | 月次 | 1 | 2026-11-05 | 2026-11-23 | 2026-12-16 | MIT |
-| [MiniMax-H3-Image](entries/image-gen/minimax-ai-minimax-h3-image.md) ⚑ | 456 | 27 | 週次 | 5 | 2026-11-11 | 2026-11-23 | 2026-12-16 | unknown |
-| [ComfyUI AICG3D PoseSwap](entries/image-gen/jgrfw-comfyui-pose-swap.md) | 427 | 71 | 週次 | 7 | 2026-11-01 | 2026-11-23 | 2026-12-16 | MIT |
-| [gifenc](entries/image-gen/mattdesl-gifenc.md) ⚑ | 379 | 35 | 停滞 | 0 | 2024-09-19 | 2026-11-23 | 2026-12-16 | MIT |
-| [Game Asset Studio](entries/image-gen/jayspiffy-gameassetstudio.md) ⚑ | 287 | 38 | 週次 | 19 | 2026-12-10 | 2026-12-10 | 2026-12-16 | unknown |
-| [Anima Reference Adapter for ComfyUI](entries/image-gen/arcanima-comfyui-anima-ref-adapter.md) ⚑ | 248 | 14 | 週次 | 19 | 2026-11-11 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
-| [trompe](entries/image-gen/patch-gg-trompe.md) ⚑ | 228 | 21 | 月次 | 3 | 2026-11-13 | 2026-11-25 | 2026-12-16 | Apache-2.0 |
-| [Open Vision Banana](entries/image-gen/openvisionbanana-openvisionbanana.md) ⚑ | 221 | 15 | 週次 | 4 | 2026-11-21 | 2026-12-13 | 2026-12-16 | unknown |
-| [MonoPix](entries/image-gen/handsupmin-mono-pix.md) ⚑ | 163 | 8 | 停滞 | 0 | 2026-10-12 | 2026-11-23 | 2026-12-16 | unknown |
-| [Shotluma](entries/image-gen/realzachi-shotluma.md) ⚑ | 158 | 31 | 月次 | 0 | 2026-10-19 | 2026-11-22 | 2026-12-16 | MIT |
-| [Pixel Character Generator](entries/image-gen/agamiko-pixel_character_generator.md) ⚑ | 154 | 14 | 停滞 | 0 | 2026-11-03 | 2026-12-11 | 2026-12-16 | unknown |
-| [Game Assets Maker](entries/image-gen/hyhy111-game-assets-maker.md) ⚑ | 153 | 20 | 毎日 | 58 | 2026-12-04 | 2026-12-06 | 2026-12-16 | MIT |
-| [Gradient Descent for a Face](entries/image-gen/sirioberati-gradient-descent-for-a-face.md) ⚑ | 117 | 32 | 月次 | 0 | 2026-11-11 | 2026-12-13 | 2026-12-16 | unknown |
-| [H3 Image MLX](entries/image-gen/anionex-h3-image-mlx.md) ⚑ | 104 | 11 | 毎日 | 21 | 2026-12-08 | 2026-12-13 | 2026-12-16 | Apache-2.0 |
-| [@xprite/pixelate](entries/image-gen/rhinoc-xprite-pixelate.md) ⚑ | 102 | 6 | 毎日 | 23 | 2026-12-01 | 2026-12-01 | 2026-12-16 | MIT |
-| [ComfyUI-PhotoDeblur](entries/image-gen/porfeng-comfyui-photodeblur.md) ⚑ | 94 | 5 | 週次 | 13 | 2026-11-07 | 2026-11-23 | 2026-12-16 | MIT |
-| [Tost AI - Sprite Sheet Studio](entries/image-gen/camenduru-tostai-sprite-sheet-studio.md) ⚑ | 89 | 6 | 月次 | 0 | 2026-10-02 | 2026-11-23 | 2026-12-16 | unknown |
-| [BEN3: Background Erase Network](entries/image-gen/pramallc-ben3.md) ⚑ | 80 | 3 | 週次 | 5 | 2026-12-01 | 2026-12-02 | 2026-12-16 | unknown |
-| [Image2.6 视觉玩法库](entries/image-gen/nima2qisi2-image2.6-playground-public.md) ⚑ | 66 | 12 | 毎日 | 30 | 2026-12-04 | 2026-12-10 | 2026-12-16 | unknown |
-| [pixelmon](entries/image-gen/grymmjack-pixelmon.md) ⚑ | 66 | 3 | 週次 | 15 | 2026-11-04 | 2026-11-24 | 2026-12-16 | MIT |
-| [Lyricccco/tailsteer](entries/image-gen/lyricccco-tailsteer.md) ⚑ | 63 | 2 | 週次 | 12 | 2026-11-11 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
-| [Iris-3B Metal](entries/image-gen/tky-27-iris-3b-metal.md) | 58 | 2 | 月次 | 0 | 2026-11-22 | 2026-11-23 | 2026-12-16 | Apache-2.0 |
-| [ComfyUI-MossPanelDataset](entries/image-gen/sepiablue-ai-comfyui-mosspaneldataset.md) | 43 | 6 | 週次 | 18 | 2026-11-05 | 2026-11-23 | 2026-12-16 | MIT |
-| [PixelDoll](entries/image-gen/shilo-pixeldoll.md) ⚑ | 38 | 4 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-16 | MIT |
-| [HexAnima](entries/image-gen/ayanoby-hexanima.md) ⚑ | 37 | 6 | 毎日 | 69 | 2026-11-18 | 2026-11-27 | 2026-12-16 | unknown |
-| [G-STAR](entries/image-gen/dagroup-pku-g-star.md) ⚑ | 34 | 1 | 週次 | 8 | 2026-11-24 | 2026-12-14 | 2026-12-16 | MIT |
-| [Sprite Sage](entries/image-gen/keystoneintelligence-spritesage.md) ⚑ | 34 | 4 | 月次 | 0 | 2026-10-12 | 2026-12-11 | 2026-12-16 | GPL-3.0 |
-| [rhinoc/xprite-lighter](entries/image-gen/rhinoc-xprite-lighter.md) ⚑ | 33 | 1 | 毎日 | 91 | 2026-11-08 | 2026-11-23 | 2026-12-16 | MIT |
-| [vlm-judged-pen-trace](entries/image-gen/nekomimianko-vlm-judged-pen-trace.md) ⚑ | 28 | 0 | 週次 | 15 | 2026-12-06 | 2026-12-06 | 2026-12-16 | MIT |
-| [fishgen](entries/image-gen/jacobkulberg-fish-gen.md) ⚑ | 15 | 3 | 月次 | 0 | 2026-10-18 | 2026-11-23 | 2026-12-16 | MIT |
-| [sepiablue-ai/ComfyUI-PH3-Manga](entries/image-gen/sepiablue-ai-comfyui-ph3-manga.md) ⚑ | 14 | 2 | 週次 | 10 | 2026-11-07 | 2026-11-23 | 2026-12-16 | MIT |
-| [ComfyUI-BEN3](entries/image-gen/yebisu0529-ship-it-comfyui-ben3.md) ⚑ | 9 | 0 | 月次 | 3 | 2026-12-02 | 2026-12-02 | 2026-12-16 | unknown |
-| [Snow Meme](entries/image-gen/andrew-liu-snow-meme.md) ⚑ | 6 | 1 | 月次 | 3 | 2026-11-27 | 2026-12-02 | 2026-12-16 | MIT |
-| [F3K Fashion Atelier](entries/image-gen/rimor-dev-f3k_fashion_atelier.md) ⚑ | 4 | 0 | 週次 | 11 | 2026-11-18 | 2026-11-24 | 2026-12-16 | MIT |
-| [MossRef (Anime-TextRef v1)](entries/image-gen/neon3579-mossref.md) ⚑ | 4 | 0 | 週次 | 8 | 2026-11-23 | 2026-11-24 | 2026-12-16 | Apache-2.0 |
-| [PixelForge](entries/image-gen/starcloud530-pixelforge-ai.md) ⚑ | 4 | 0 | 毎日 | 35 | 2026-11-30 | 2026-11-30 | 2026-12-16 | unknown |
-| [pixellab-game-art](entries/image-gen/lexingel-pixellab-game-art.md) ⚑ | 4 | 1 | 月次 | 0 | 2026-10-20 | 2026-12-11 | 2026-12-16 | MIT |
-| [ComfyUI Prompt Atelier](entries/image-gen/renz1998-comfyui-prompt-atelier.md) | 3 | 0 | 毎日 | 72 | 2026-11-11 | 2026-11-23 | 2026-12-16 | GPL-3.0 |
-| [Multi LoRA Regional Node](entries/image-gen/generation3dx-multi-lora-regional-node.md) | 3 | 1 | 週次 | 14 | 2026-11-29 | 2026-12-01 | 2026-12-16 | MIT |
-| [Dream Brush](entries/image-gen/chuanqisun-dream-brush.md) ⚑ | 2 | 0 | 停滞 | 0 | 2026-06-30 | 2026-12-07 | 2026-12-16 | unknown |
-| [P-H3-Image ComfyUI sample workflows](entries/image-gen/tori29umai0123-p-h3-image_workflows.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-06 | 2026-11-23 | 2026-12-16 | unknown |
-| [GrabTag](entries/image-gen/blackll7-moss-image-edit-grabtag.md) | 0 | 0 | 毎日 | 43 | 2026-11-09 | 2026-11-23 | 2026-12-16 | MIT |
 
 ### プロンプト（デザイン/UI）（61）
 
@@ -2585,9 +2595,9 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（159）
+## リンク集（160）
 
-### リンク（サービス・ツール）（41）
+### リンク（サービス・ツール）（42）
 
 - **[AlternativeTo](links/link-service/alternativeto.net-alternativeto.md)**  free
   - 利用者の推薦をもとに、既知のソフトウェアやサービスに代わる選択肢を見つけるためのサイトです。
@@ -2639,6 +2649,8 @@
   - MiniMax-H3-Image APIでテキストから画像を生成し、または参照画像をもとに編集する方法を確認するための公式ガイド。
 - **[Muapi HappyWan API](links/link-service/muapi.ai-muapi-happywan-api.md)** ⚑  paid
   - Muapi上でHappyWan動画生成APIを利用するためのサービス案内。
+- **[Muse from Meta（Windows版）](links/link-service/apps.microsoft.com-muse-from-meta-windows.md)** ⚑  freemium
+  - MetaのパーソナルAIエージェントMuseをWindowsから利用するためのMicrosoft Store配布ページ。
 - **[NaN](links/link-service/nan.builders-nan.md)** ⚑  paid / NaN
   - 共有GPUでオープンモデルの推論を利用する。
 - **[New Hire Buddy](links/link-service/x.ai-new-hire-buddy.md)** ⚑  paid
@@ -5504,23 +5516,30 @@
 - [Supertake](links/finance-quant/supertake.com-supertake.md) — unverified / 実際の利用・再現性・運用実績は独立確認していない。公式FAQによれば利用可能な機能は接続先、口座、商品、地域により異なる。Practice Modeの成績は仮想で、実際の執行、手数料、税、流動性等を反映しない場合がある。投資には元本損失のリスクがあり、AI出力は誤る可能性がある。
 - [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) — unverified / 理由未記入
 - [摩根大通の2027年中国株トップ10と5つの投資テーマに関する投稿](articles/2026-12-15-author-2027-10-5.md) — unverified / J.P. Morgan公式サイトの免責事項では、掲載コメントは同社のセールス・トレーディング部門の担当者が作成し、リサーチ部門の調査レポートではない場合があるとしている。今回確認できた掲載資料は投稿の主な内容を裏付けるが、全文や全テーマの各数値・銘柄、予測の前提は確認できていない。数値や見通しは記事が紹介するブローカーの予測であり、独立した実績確認ではない。
+- [AUTOMATIC1111/stable-diffusion-webui](entries/image-gen/automatic1111-stable-diffusion-webui.md) — unverified / 手順は公式READMEの記載に基づく。実機での動作、現在の環境での再現性、投稿者が述べる速度・安定性の評価は未確認。READMEはPython 3.10.6を案内し、新しいPythonはtorchをサポートしないと記載しているため、実行条件は対象環境と依存関係の案内を確認すること。
 - [ComfyUI](entries/image-gen/comfy-org-comfyui.md) — unverified / FP8とDynamic VRAMの速度改善幅、P-H3-Imageのモデル系譜と重みの利用条件、各機能の必要VRAMと出力品質、最新リリースの公開日時の年とタイムゾーンは未確認。導入と推論の実行検証は行っていない。
 - [Upscayl](entries/image-gen/upscayl-upscayl.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [ArtCraft](entries/image-gen/storytold-artcraft.md) — unverified / READMEの提示範囲では対応言語、日本語対応、料金、各機能のモデル・利用条件を確認できない。
 - [Real-ESRGAN](entries/image-gen/xinntao-real-esrgan.md) — unverified / 最新リリースのタグはGitHubの公開ページで確認した。公開日時、現在の依存バージョンでの互換性、実行速度、VRAM使用量、動画フレーム間の一貫性、配布重み固有の利用条件は未確認。画質の記述は著者の報告に基づき、独立した実行・測定は行っていない。
+- [InvokeAI](entries/image-gen/invoke-ai-invokeai.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [FLUX](entries/image-gen/black-forest-labs-flux.md) — unverified / モデルごとにライセンスが異なる。FLUX.1 [dev]系は非商用ライセンスと記載され、商用利用には別途ライセンス条件の確認が必要。READMEに記載の導入・実行条件の実用性は独立検証していない。
 - [rembg](entries/image-gen/danielgatis-rembg.md) — unverified / READMEに説明されている機能・効果の記載であり、個別環境での動作や出力品質は確認していない。GPU利用には対応する実行環境とバックエンドの追加設定が必要。クラウドモデルは外部APIのキーと課金条件に依存する。
+- [ControlNet for Stable Diffusion WebUI](entries/image-gen/mikubill-sd-webui-controlnet.md) — unverified / 更新状況の測定値では最終更新日は2024-08-12、直近30日・90日のコミット数は各0件です。
 - [waoowaoo](entries/image-gen/waooai-waoowaoo.md) — unverified / プレビュー版で、READMEは不具合や未完成部分が残ると説明している。利用可能なモデルと料金はプロバイダーに依存する。音楽・ナレーション機能はプレビューに含まれない。現在のライセンス情報はAPIでunknown。 GitHub APIでライセンスを確認できていません。
 - [TRELLIS](entries/image-gen/microsoft-trellis.md) — unverified / 利用者が入力・出力に使える自然言語、とくに日本語への対応はREADMEから確認できません。
 - [Primitive Pictures](entries/image-gen/fogleman-primitive.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Stable Diffusion WebUI Forge](entries/image-gen/lllyasviel-stable-diffusion-webui-forge.md) — unverified / READMEの機能状況表は作者による手動確認の記録で、記載された最終確認日は2024年7〜9月。現行環境での動作や性能は確認していない。
 - [ostris/ai-toolkit](entries/image-gen/ostris-ai-toolkit.md) — unverified / MITはツールのコードに関する条件で、学習元重み・画像・生成物の条件とは別。学習速度・VRAM・成果は未再現。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [facebookresearch/sam3](entries/image-gen/facebookresearch-sam3.md) — unverified / 独自SAM Licenseで標準MIT/Apacheではない。重みのmanual gateや利用条件を確認し、複数人モーションのデモを本体の実行試験としない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Pixelorama](entries/image-gen/orama-interactive-pixelorama.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [PhotoMaker](entries/image-gen/tencentarc-photomaker.md) — unverified / API情報ではライセンスがunknown。README抜粋からライセンス条件と日本語を含む対応言語は確認できない。README記載の機能・効果は作者の説明であり、独立した実測結果ではない。 GitHub APIでライセンスを確認できていません。
 - [Dream Textures](entries/image-gen/carson-katri-dream-textures.md) — unverified / 一次資料で未確認: 実行条件。
 - [AI 角色参考与合成工作台 · 中文版（3合1）](entries/image-gen/anhao-ai-pose-gallery-zh.md) — unverified / README に基づく。デモと各生成連携の動作、生成品質、クラウド API の料金、素材ごとの許諾、最新リリースは未確認。 GitHub APIでライセンスを確認できていません。
 - [VTracer](entries/image-gen/visioncortex-vtracer.md) — unverified / 一次資料で未確認: 依存関係。
 - [Agent Sprite Forge](entries/image-gen/0x0funky-agent-sprite-forge.md) — unverified / 元ポストは「ゲームエンジンへの取り込みは未確認」と留保するが、README は Godot/Aseprite/Tiled/LDtk 書き出しを検証済みと明記。実機検証は未実施。
 - [Hunyuan3D-2.1](entries/image-gen/tencent-hunyuan-hunyuan3d-2.1.md) — unverified / ライセンスの値はGitHub APIでunknown。READMEの依存関係、実行条件、手順は掲載内容に基づくもので、ここでは実機での動作を確認していない。READMEの性能評価は作者による報告。 GitHub APIでライセンスを確認できていません。
 - [qwen21-nsfw-pose](entries/image-gen/arekejoker-qwen21-nsfw-pose-skill.md) — unverified / 生成例の再現や性能の一部は作者・コミュニティの報告であり、独立検証ではない。Apple Siliconの速度・互換性は保守者未検証。NSFW LoRA、モデル、第三者素材には各配布元の利用条件が適用され、Apache-2.0の対象外。
+- [PuLID](entries/image-gen/tothebeginning-pulid.md) — unverified / READMEの機能・品質に関する説明は作者による記述で、独立した実機検証ではありません。実用性や再現性は未確認です。
 - [拍片哥女装 · AI服装参考图集](entries/image-gen/paipiange-nvzhuang.md) — unverified / AI試着の品質やモデル別の効果は独立検証されていない。READMEが述べる商用利用可能の範囲は、コードと画像・各素材で異なる可能性があり、個別素材の権利条件は添付READMEだけでは確認できない。
 - [gowall](entries/image-gen/achno-gowall.md) — unverified / 機能説明と手順は公式READMEの記載に基づきます。画像処理の品質や各機能の実用性は独立に確認していません。READMEは、ドキュメントが最新リリースの機能・コマンドを示すと説明しています。
 - [GIF 工厂](entries/image-gen/woyun520-gif-factory.md) — unverified / 具体生成所用模型、依赖、运行条件、费用及完整最短操作步骤未能从所附 README 确认。
@@ -5712,6 +5731,7 @@
 - [LLM Router](links/link-service/llm-router.org-llm-router.md) — unverified / 投稿にあるTelegram経由の登録と10 million無料トークン配布は、確認した公式資料では裏付けられなかった。公式サイトにはアカウント作成後に最低3ドルをチャージする案内がある。
 - [Mako UI](links/link-service/mako-engine-mako-ui.md) — unverified / 現時点で公式はウェイトリストを案内しており、一般提供や料金を確認できない。コンソール版はNDA等の条件あり。実装や性能は未検証。
 - [Muapi HappyWan API](links/link-service/muapi.ai-muapi-happywan-api.md) — unverified / MuapiのページではAPI利用にAPIキーが必要で、標準HappyWanは480p/720p/1080pでそれぞれ$0.05/$0.10/$0.20毎秒、Primeは$0.075/$0.15/$0.30毎秒とされる。投稿文の「無料・オープンソース・無制限」やGitHub stars数は対象ページで確認できず、Muapi経由の条件としては確認できない。
+- [Muse from Meta（Windows版）](links/link-service/apps.microsoft.com-muse-from-meta-windows.md) — unverified / 料金とサインアップ条件はMetaのMuse全体に関する公式説明に基づく。Windows版固有の利用条件は確認できていない。
 - [NaN](links/link-service/nan.builders-nan.md) — unverified / モデルごとの利用枠がある。APIの実動作と速度は未検証。
 - [New Hire Buddy](links/link-service/x.ai-new-hire-buddy.md) — unverified / 個別ボットの料金は確認できず。公式料金資料ではGrok BotはPremium、Super、Ultraに含まれ、Plusには含まれない。ページ記載の機能が実際の利用環境でどこまで動作するかは未検証。
 - [QwenCloud Token Plan](links/link-service/qwencloud.com-qwencloud-token-plan.md) — unverified / 料金・モデル一覧は変わる場合があり、契約前に公式ページで確認が必要。Token Planはシンガポールリージョン限定で、個人プランは対話型のプログラミング・エージェントツール内利用に限られ、自動化スクリプトやアプリのバックエンド利用は禁止と公式規約に記載。
@@ -6032,6 +6052,7 @@
 - [Ghidra](entries/other/nationalsecurityagency-ghidra.md) — unverified / READMEは特定バージョンに既知のセキュリティ脆弱性があると告知している。利用前にSecurity Advisoriesで影響を確認する必要がある。
 - [OpenCut](entries/other/opencut-app-opencut.md) — unverified / このリポジトリの改修版が利用可能になる時期や、記載された開発手順が現在も動作するかはREADMEから確認できません。
 - [World Monitor](entries/other/koala73-worldmonitor.md) — unverified / 投稿本文と対象リポジトリの関連は確認できない。READMEに記載された機能や運用状況は独立検証していない。
+- [PaddleOCR](entries/other/paddlepaddle-paddleocr.md) — unverified / 投稿にある5ツール構成の具体的な連携手順、請求書フィールド抽出や会計ワークフローへの送信は独立資料で確認できていない。投稿者が示した構成案として扱うこと。
 - [OpenCV](entries/other/opencv-opencv.md) — unverified / The README does not specify supported input/output languages, dependencies, or runtime requirements. The X post and shortened URL target were not verified.
 - [Mermaid](entries/other/mermaid-js-mermaid.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Syncthing](entries/other/syncthing-syncthing.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
@@ -6192,6 +6213,7 @@
 - [Sonic Pi](entries/other/sonic-pi-net-sonic-pi.md) — unverified / 元投稿の内容と対象リポジトリの関連は確認できない。READMEには対応OSや実行条件の詳細、ライセンスの具体的な識別子は記載されていない。 GitHub APIでライセンスを確認できていません。
 - [Git Plugin for Obsidian](entries/other/vinzent03-obsidian-git.md) — unverified / READMEはモバイル版を「very unstable」とし、クラッシュ、バッファーオーバーフロー、処理が終わらない場合があると説明している。モバイルではSSH認証、rebase、submoduleに制限があり、リポジトリサイズにも制約がある。LinuxのSnapは非対応、Flatpakは非推奨。
 - [Kavita](entries/other/kareadita-kavita.md) — unverified / 投稿者はMOBI対応、書庫の自動スキャン・シリーズ認識、表紙やメタデータの自動取得、読書進捗の記録を述べているが、添付READMEでは確認できない。投稿者の説明として扱い、ここでは独立確認済みの機能として扱わない。
+- [OpenRefine](entries/other/openrefine-openrefine.md) — unverified / 請求書の項目抽出や会計ワークフローへの連携がこの構成で実現できるかは、READMEでは確認できない。
 - [Presenton](entries/other/presenton-presenton.md) — unverified / 一次資料で未確認: 有効性。
 - [Streamlink](entries/other/streamlink-streamlink.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [SVG.js](entries/other/svgdotjs-svg.js.md) — unverified / READMEはMIT Licenseと記載していますが、提供されたGitHub APIのlicense値はunknownです。ライセンス情報に食い違いがあります。 GitHub APIでライセンスを確認できていません。
@@ -6881,6 +6903,7 @@
 - [WhisperX](entries/tts-audio/m-bain-whisperx.md) — unverified / 最新版のタグと公開日時、対象音声での速度・単語境界の精度、投稿で紹介された動画制作工程との統合は未確認。
 - [CosyVoice](entries/tts-audio/qwenaudio-cosyvoice.md) — unverified / GitHubの最新リリースタグと公開日時、ローカルでの推論・APIの動作、必要VRAMと実行速度、日本語の合成品質は未確認。掲載の評価値は開発元の報告。
 - [sherpa-onnx](entries/tts-audio/k2-fsa-sherpa-onnx.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [ACE-Step 1.5](entries/tts-audio/ace-music-ace-step-1.5.md) — unverified / READMEでは50以上の言語の歌詞に対応すると説明しているが、日本語が対応言語に含まれるかは記載から確認できない。性能・品質に関する数値や比較もREADME上のプロジェクト説明であり、独立した実測としては確認していない。
 - [F5-TTS](entries/tts-audio/swivid-f5-tts.md) — unverified / READMEのベンチマーク値は単一のL20 GPU、26組の入力、16 NFEという条件での報告です。別環境での性能は確認できません。
 - [Open-LLM-VTuber](entries/tts-audio/open-llm-vtuber-open-llm-vtuber.md) — unverified / オフライン動作、応答遅延、各OSでのデスクトップ機能、MCP呼び出しは未実測。GitHubの公開一覧では v1.2.1 に Latest 表示があるが、リリース日時は未確定。APIのライセンス値は unknown。フロントエンドと各素材・モデルの利用条件は個別確認が必要。 GitHub APIでライセンスを確認できていません。
 - [multimodal-art-projection/YuE](entries/tts-audio/multimodal-art-projection-yue.md) — unverified / コードのApache-2.0をYuE2重みへ適用しない。YuE2重みはCC BY-NC4.0。世代違いの要件・評価を混入しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
