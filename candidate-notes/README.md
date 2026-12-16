@@ -8,6 +8,10 @@
 
 ## 2026-12-17（日本時間）
 
+- [X: yuichiroDesign の投稿](https://x.com/yuichiroDesign/status/2121771196564058518)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/BabylonJS/Babylon.js>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/CreateJS/TweenJS>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/blender/blender>。
 - [X: xsmryze の投稿](https://x.com/xsmryze/status/2121738107267481862)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: xhirakuma の投稿](https://x.com/xhirakuma/status/2121754252364452014)
@@ -43,11 +47,17 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: nana_ai_diary の投稿](https://x.com/nana_ai_diary/status/2132830535768560055)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: naklecha の投稿](https://x.com/naklecha/status/2133038098212684116)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: mhelcig の投稿](https://x.com/mhelcig/status/2132935101671420193)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: metapreston の投稿](https://x.com/metapreston/status/2132962129892475372)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: fixedseed の投稿](https://x.com/fixedseed/status/2121770748545216989)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: cluckworksgames の投稿](https://x.com/cluckworksgames/status/2121740651033403745)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121748764343828595)
@@ -83,6 +93,8 @@
 - [X: TuyetloanP81840 の投稿](https://x.com/TuyetloanP81840/status/2133187887227183402)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121766380517064781)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/ThePeterMick/status/2121610856794411128>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121736181729677352)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121728631752028298)
@@ -90,6 +102,9 @@
   - GitHub APIで元のリポジトリを確認できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121721081891566001)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: OpenKodo の投稿](https://x.com/OpenKodo/status/2133010970050232803)
+  - 元画像を確認できず、画像内の内容は未検証です。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NishideMika の投稿](https://x.com/NishideMika/status/2121758845630320923)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
@@ -103,6 +118,10 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: IndiewithDave の投稿](https://x.com/IndiewithDave/status/2132873136953512369)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: HeartsJamie の投稿](https://x.com/HeartsJamie/status/2121771197662941550)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/juliangarnier/anime>。
+- [X: GoogleAIStudio の投稿](https://x.com/GoogleAIStudio/status/2132899664890343450)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: AkadexCrypto の投稿](https://x.com/AkadexCrypto/status/2120494205201949135)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: AKhomssi の投稿](https://x.com/AKhomssi/status/2132721818696032572)
