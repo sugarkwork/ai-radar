@@ -10,6 +10,8 @@
 
 - [X: xsmryze の投稿](https://x.com/xsmryze/status/2121738107267481862)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: xhirakuma の投稿](https://x.com/xhirakuma/status/2121754252364452014)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/drawcall/Proton>。
 - [X: waldekm の投稿](https://x.com/waldekm/status/2120491738414395753)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -27,6 +29,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2121731524353761413)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121755510160703493)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121740288247078982)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121725409725481185)
@@ -49,9 +53,14 @@
 - [X: bebuu_ai の投稿](https://x.com/bebuu_ai/status/2132855454506352667)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121748768521695359)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/awe0_io/status/2121593490555699325>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/awe0_io/status/2121615035999093044>。
 - [X: ajeetkrup401 の投稿](https://x.com/ajeetkrup401/status/2133187925261287615)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121755822128599484)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/leonardo-alegria/garlic-llm>。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121755820727714198)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121742980012736671)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121742736801804465)
