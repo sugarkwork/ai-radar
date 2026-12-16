@@ -1,5 +1,5 @@
 {
-  "count": 3430,
+  "count": 3433,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41595,6 +41595,24 @@
       "summary": "市場の質問と解決ルールだけを渡す条件と、24時間前のYes価格も渡す条件でJevを比較する。市場価格を基準にBrierスコア、対数損失、AUC、校正を評価できる。"
     },
     {
+      "name": "摩根大通の2027年中国株トップ10と5つの投資テーマに関する投稿",
+      "genre": "finance-quant",
+      "url": "https://x.com/HDchengzhu/status/2132988338621837453",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "J.P. Morgan公式サイトの免責事項では、掲載コメントは同社のセールス・トレーディング部門の担当者が作成し、リサーチ部門の調査レポートではない場合があるとしている。今回確認できた掲載資料は投稿の主な内容を裏付けるが、全文や全テーマの各数値・銘柄、予測の前提は確認できていない。数値や見通しは記事が紹介するブローカーの予測であり、独立した実績確認ではない。",
+      "type": "article",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/HDchengzhu/status/2132988338621837453"
+      ],
+      "fetched_at": "2026-12-16T02:44:28.216631+00:00",
+      "path": "articles/2026-12-15-author-2027-10-5.md"
+    },
+    {
       "repo": "Comfy-Org/ComfyUI",
       "name": "ComfyUI",
       "genre": "image-gen",
@@ -45136,6 +45154,37 @@
       "fetched_at": "2026-12-08T10:55:02.742923+00:00",
       "path": "entries/link-asset/free-tv-iptv.md",
       "summary": "世界各地の無料テレビ局のM3Uプレイリストを提供する。READMEは、放送を無料で受信できる地域別リストを案内し、インターネット上の無料配信先としてPlex TV、Pluto TV、Redbox Live TV、Roku TV、Samsung TV Plus、YouTubeのライブチャンネルを挙げている。"
+    },
+    {
+      "name": "City Map Poster Generator",
+      "genre": "link-asset",
+      "url": "https://github.com/originalankur/maptoposter",
+      "repo": "originalankur/maptoposter",
+      "license": "MIT",
+      "stars": 14390,
+      "language": "Python",
+      "created": "2026-01-08",
+      "updated": "2026-08-06",
+      "forks": 1255,
+      "open_issues": 63,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 319952,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの提示部分では、外部データ取得元や追加の利用条件は確認できない。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121678551388913951"
+      ],
+      "fetched_at": "2026-12-16T02:44:55.529308+00:00",
+      "path": "entries/link-asset/originalankur-maptoposter.md",
+      "summary": "READMEでは、都市の地図をテーマ別のミニマルなポスターとして生成できると説明されている。テーマは17種類と記載され、幅・高さ、地図の中心座標、表示する都市名・国名、フォントを指定できる。掲載されている作例には東京の日本語表示がある。これらは作者の説明と例であり、生成結果の品質や各地での再現性は独立確認していない。"
     },
     {
       "name": "IBM Plex",
@@ -69225,6 +69274,37 @@
       "fetched_at": "2026-12-04T19:24:05.737644+00:00",
       "path": "entries/other/liseami-ccbaga.md",
       "summary": "Claude CodeとClaude DesktopのローカルID状態を保存・切り替え・空のワークスペースで開始する機能、付属ブラウザーのフィンガープリント更新と再起動、地域に応じた言語・タイムゾーン設定、ブラウザーと端末の読み取り値を実際のネットワーク出口と比較する環境チェックをREADMEが説明している。投稿者も複"
+    },
+    {
+      "name": "chinese-poetry-api",
+      "genre": "other",
+      "url": "https://github.com/palemoky/chinese-poetry-api",
+      "repo": "palemoky/chinese-poetry-api",
+      "license": "GPL-3.0",
+      "stars": 3839,
+      "language": "Go",
+      "created": "2025-12-08",
+      "updated": "2026-12-01",
+      "forks": 509,
+      "open_issues": 10,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 13589,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "収録件数、検索・変換機能、性能などはREADMEの記載に基づき、独立した実測は未確認。README記載の依存条件として、SQLite FTS5検索にはsqlite_fts5ビルドタグが必要。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121682074797064269"
+      ],
+      "fetched_at": "2026-12-16T02:46:35.925960+00:00",
+      "path": "entries/other/palemoky-chinese-poetry-api.md",
+      "summary": "READMEによると、唐詩・宋詞・元曲など近40万首を収録する中国古詩詞APIサービス。REST、GraphQL、MCPを提供し、全文・タイトル・本文・作者検索、作者・朝代・体裁による分類、ランダム取得、簡体字と繁体字の切替に対応すると説明されている。意味検索はオプションで、ベクトルファイルと埋め込みAPIが必要。"
     },
     {
       "name": "Tremor",
