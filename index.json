@@ -1,5 +1,5 @@
 {
-  "count": 3418,
+  "count": 3422,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5506,6 +5506,37 @@
       "last_release_at": "2026-11-08",
       "path": "entries/3d-motion/jtydhr88-comfyui-instanthmr.md",
       "summary": "写真・動画・Webカメラ・同一LANのスマホ映像から人物ごとの3D姿勢、体形、70点の2D/3DキーポイントとMHRメッシュを推定する。MHR_POSE_DATAをComfyUI標準のSAM 3D Body平滑化・描画・アニメ書き出しノードへ渡す。ライブビューのキャラクター駆動と、先頭人物のVMC送信を備える。"
+    },
+    {
+      "name": "Dust for ComfyUI",
+      "genre": "3d-motion",
+      "url": "https://github.com/Sandflow-ai/comfyui-dust",
+      "repo": "Sandflow-ai/comfyui-dust",
+      "license": "Apache-2.0",
+      "stars": 52,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-16",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 27,
+      "size_kb": 1254,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の3DCodeBench・CADBench・Sand3D-Benchでの性能比較と「単一GPUで数千件をローカル生成」という主張は、添付READMEでは確認できない。READMEのベンチマーク記述はSandflow自身の評価であり、独立実測ではない。配布ウェイトはCC BY-NC 4.0で、コードのApache-2.0とは異なる。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ThiboNeveu/status/2132813383783141429"
+      ],
+      "fetched_at": "2026-12-16T00:43:16.380400+00:00",
+      "path": "entries/3d-motion/sandflow-ai-comfyui-dust.md",
+      "summary": "Dustを使い、短いテキストまたは同じ物体の1〜4枚の画像から、編集可能なPythonプログラム（sand3dプログラム）を生成する。ComfyUI拡張がプログラムを別プロセスで実行し、GLBを出力する。READMEによると、出力できるのは色とマテリアルを含むモデルで、画像テクスチャには対応しない。動物・人物・生物、大"
     },
     {
       "type": "repo",
@@ -18533,6 +18564,24 @@
       ],
       "fetched_at": "2026-11-14T10:09:59.398597+00:00",
       "path": "articles/2026-11-02-author-dreaming-with-a-dynamic-workflow.md"
+    },
+    {
+      "name": "Dust: Small Open Models That Write 3D Assets as Code",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.20963",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。論文記載の手順・評価は著者らの報告であり、独立した再現性や、読者環境での実用性は未確認。",
+      "type": "article",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ThiboNeveu/status/2132813383783141429"
+      ],
+      "fetched_at": "2026-12-16T00:41:50.381432+00:00",
+      "path": "articles/2026-12-13-author-dust-small-open-models-that-write-3d-assets-as-code.md"
     },
     {
       "name": "EDGE POKERにおけるエクスプロイト戦略AI実現への挑戦",
@@ -68604,6 +68653,37 @@
       "summary": "READMEによると、Ocarina of TimeをWindows向けx86-64ネイティブアプリとしてビルドし、Vulkanレンダラーで動かすプロジェクト。最大240 fpsや無制限のフレームレート、ワイド画面、高解像度、DLSS/FSR、HDR、フレーム生成、入力リマップ、ゲームパッドのジャイロなどを記載している"
     },
     {
+      "name": "HypoMux",
+      "genre": "other",
+      "url": "https://github.com/Hypostasis-Cat/HypoMux",
+      "repo": "Hypostasis-Cat/HypoMux",
+      "license": "AGPL-3.0",
+      "language": "Go",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・手順は作者側の説明であり、ここでは実機での動作や性能を独立検証していない。READMEによると、集約は複数の独立した接続を分配する方式で、単一TCP接続の速度向上は対象外。",
+      "stars": 4347,
+      "forks": 179,
+      "open_issues": 24,
+      "size_kb": 111289,
+      "created": "2026-06-11",
+      "updated": "2026-12-14",
+      "commits_30d": 2,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121662445236170938"
+      ],
+      "fetched_at": "2026-12-16T00:44:54.188259+00:00",
+      "path": "entries/other/hypostasis-cat-hypomux.md",
+      "summary": "公式READMEによると、HypoMuxはWindowsで複数の活動中ネットワークインターフェースに新しい接続を割り当てるツール。システムプロキシモードと仮想ネットワークインターフェースモードがあり、接続単位で有線、Wi-Fi、スマートフォンのテザリングなどを利用する。複数接続を使うダウンロード向けと説明されている。単"
+    },
+    {
       "name": "Rizin",
       "genre": "other",
       "url": "https://github.com/rizinorg/rizin",
@@ -77345,6 +77425,37 @@
       "fetched_at": "2026-11-20T03:23:09.213341+00:00",
       "path": "entries/other/zengkailin-parametric-topdown-pixel-architecture.md",
       "summary": "パラメータで作成した建物を、俯瞰のピクセルアート画像にレンダリングするツール。READMEでは、10種類の建築スタイルと46種類の建物タイプ、正交／透視投影、複数方向の画像やスプライトシートの出力、PNG・ZIP・配方JSONの書き出しを案内しています。ブラウザー版と、同じレンダリング機能を使うNode.jsコマンドラ"
+    },
+    {
+      "name": "Pixel Art Academy",
+      "genre": "other",
+      "url": "https://github.com/Retronator/Pixel-Art-Academy",
+      "repo": "Retronator/Pixel-Art-Academy",
+      "license": "AGPL-3.0",
+      "stars": 230,
+      "language": "CoffeeScript",
+      "created": "2015-09-19",
+      "updated": "2026-12-04",
+      "forks": 20,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 1454859,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/dextune/status/2121664466723180883"
+      ],
+      "fetched_at": "2026-12-16T00:47:34.523913+00:00",
+      "path": "entries/other/retronator-pixel-art-academy.md",
+      "summary": "READMEでは、絵の描き方を学ぶためのアドベンチャーゲームと説明されています。公開中のバージョンへのリンクも記載されています。"
     },
     {
       "name": "svg.filter.js",
