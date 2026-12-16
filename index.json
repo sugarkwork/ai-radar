@@ -1,5 +1,5 @@
 {
-  "count": 3422,
+  "count": 3430,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1607,6 +1607,35 @@
       "fetched_at": "2026-12-06T06:37:57.829452+00:00",
       "path": "entries/3d-motion/mesh2motion-mesh2motion-app.md",
       "summary": "公式READMEでは、3Dモデルを読み込み、スケルトンを割り当ててモデルに合わせて調整し、アニメーションを試して選択後にエクスポートするWebアプリとして説明されている。README記載の対応形式は、読み込み・出力ともGLB/GLTF。"
+    },
+    {
+      "name": "BlenderProc",
+      "genre": "3d-motion",
+      "url": "https://github.com/DLR-RM/BlenderProc",
+      "repo": "DLR-RM/BlenderProc",
+      "license": "GPL-3.0",
+      "stars": 3866,
+      "language": "Python",
+      "created": "2019-10-10",
+      "updated": "2026-01-20",
+      "forks": 541,
+      "open_issues": 117,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 96064,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2121676287030841805"
+      ],
+      "fetched_at": "2026-12-16T01:45:07.608911+00:00",
+      "path": "entries/3d-motion/dlr-rm-blenderproc.md",
+      "summary": "BlenderProcは、Blenderを使った手続き型のレンダリングパイプラインです。オブジェクトの読み込み、配置や物理特性の設定、マテリアル・照明・カメラの設定、RGB・ステレオ・深度・法線・セグメンテーション画像のレンダリング、HDF5・COCO・BOP形式での出力に対応するとREADMEに記載されています。"
     },
     {
       "type": "repo",
@@ -6067,6 +6096,37 @@
       "fetched_at": "2026-11-23T21:27:04Z",
       "path": "entries/3d-motion/fletcherholt-3dmodel-skill.md",
       "summary": "Blenderでのメッシュ制作とGLB出力、Three.jsでの回転・分解表示や透視表示、FusionでのパラメトリックCADを用途別に案内する。"
+    },
+    {
+      "name": "Cadra",
+      "genre": "3d-motion",
+      "url": "https://github.com/YASSERRMD/Cadra",
+      "repo": "YASSERRMD/Cadra",
+      "license": "Apache-2.0",
+      "stars": 8,
+      "language": "TypeScript",
+      "created": "2026-07-05",
+      "updated": "2026-07-13",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 7065,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能や再現性は作者の説明であり、独立した実機検証はしていない。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/AKhomssi/status/2132710745959989609"
+      ],
+      "fetched_at": "2026-12-16T01:38:53.559999+00:00",
+      "path": "entries/3d-motion/yasserrmd-cadra.md",
+      "summary": "コード、MCP経由のエージェント、ビジュアルスタジオで同じシーン記述を作成し、ブラウザ上でプレビューしたり、ヘッドレスレンダリングでMP4/WebMに出力したりする3Dアニメーションのフレームワーク・スタジオ。作者は、固定フレーム時刻やシードなし乱数を使わない設計、決定的な出力を説明している。"
     },
     {
       "type": "repo",
@@ -13761,6 +13821,37 @@
       "type": "repo",
       "path": "entries/agent-framework/antfu-skills-pack.md",
       "summary": "複数の配布元のエージェントスキルを1つの npm パッケージにまとめ、pnpm i のたびに同期する。導入は依存に @antfu/skills と skills を足し、prepare に skills experimental_sync -y を置くだけ。"
+    },
+    {
+      "name": "MotionForge",
+      "genre": "agent-framework",
+      "url": "https://github.com/aykutucesai/motionforge",
+      "repo": "aykutucesai/motionforge",
+      "license": "MIT",
+      "language": "HTML",
+      "created": "2026-11-02",
+      "updated": "2026-11-03",
+      "forks": 46,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 99166,
+      "archived": false,
+      "stars": 312,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/AKhomssi/status/2132710745959989609"
+      ],
+      "fetched_at": "2026-12-16T01:35:58.248481+00:00",
+      "path": "entries/agent-framework/aykutucesai-motionforge.md",
+      "summary": "公式READMEは、コーディングエージェントが依頼文から台本、音声タイミング、2D/3Dシーン、レンダリング、品質確認まで進め、MP4やカバー画像、字幕などを出力するワークフローを説明しています。これらはREADME上の作者の説明です。"
     },
     {
       "name": "AgentFlux",
@@ -21641,6 +21732,24 @@
       "path": "articles/2026-08-14-author-quasar-lowering-the-loss-floor-of-quantization-aware-training-with-loss-aware-re.md"
     },
     {
+      "name": "QuadLoom 0.1.0：エージェントによるBlender四角面リトポロジー",
+      "genre": "article",
+      "url": "https://3dnchu.com/archives/quadloom-0-1-0/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と効果は記事および公式資料の記載に基づく。この記事の手順による実用性・再現性は独立確認していない。記事掲載のBlender 3.6以降、Python 3.10以降、Claude CodeまたはCodexという要件、および任意ゲートウェイの説明は公式READMEと一致。READMEではWindowsの対応を確認できず、OS条件は不明。",
+      "type": "article",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ymt3d/status/2132816468719075646"
+      ],
+      "fetched_at": "2026-12-16T01:40:23.931461+00:00",
+      "path": "articles/2026-12-15-author-quadloom-0.1.0-blender.md"
+    },
+    {
       "name": "Qwen 4 Is Looped! — Qwen4-35B-A3Bのrecurrent-depth手法と利用手順",
       "genre": "article",
       "url": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
@@ -28459,6 +28568,37 @@
       "summary": "READMEによると、複数の子スキルを通じて、特許交底書や出願書類の作成、特許の解説とObsidianへの整理、特許検索・地図作成、審査応答の補助などを行う。"
     },
     {
+      "name": "Figures for Papers (figures4papers)",
+      "genre": "coding-agent",
+      "url": "https://github.com/ChenLiu-1996/figures4papers",
+      "repo": "ChenLiu-1996/figures4papers",
+      "license": "unknown",
+      "stars": 13125,
+      "language": "Python",
+      "created": "2025-04-29",
+      "updated": "2026-11-22",
+      "forks": 928,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 14,
+      "size_kb": 57200,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではライセンスが確認できず、利用条件は不明。投稿にある全図のスクリプト収録やNeurIPS掲載の主張は、提供されたREADME本文からは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121674552866472383"
+      ],
+      "fetched_at": "2026-12-16T01:42:41.246783+00:00",
+      "path": "entries/coding-agent/chenliu-1996-figures4papers.md",
+      "summary": "作者は、このリポジトリを自身の高品質な図を作るPythonスクリプト集と説明している。READMEには棒グラフ、レーダー図、折れ線図、3D球体図、トレンド図などの作例が掲載されている。また、scientific-figure-making/ にAIコーディングエージェント向けskillがあり、図の作成・更新で参照できる"
+    },
+    {
       "name": "Modern Web Guidance (Source)",
       "genre": "coding-agent",
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
@@ -34742,6 +34882,37 @@
       "last_release_at": "2026-11-12",
       "path": "entries/coding-agent/bil0000-hill-climb.md",
       "summary": "READMEによると、エージェントが小さな変更を行うたびに指定コマンドでスコアを測定し、テスト・型検査・lintなどのガードも実行します。スコアが改善し、ガードがすべて通れば変更を個別コミットし、それ以外は作業ツリーをリセットします。チェック対象ファイルをロックして変更を拒否する機能、進捗ログ、複数リポジトリへの対応も"
+    },
+    {
+      "name": "troupe",
+      "genre": "coding-agent",
+      "url": "https://github.com/hitianqi/troupe",
+      "repo": "hitianqi/troupe",
+      "license": "MIT",
+      "stars": 145,
+      "language": "TypeScript",
+      "created": "2026-10-24",
+      "updated": "2026-11-13",
+      "forks": 26,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 37037,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「零配置」「越界自动打回」「重叠范围强制串行」「评审有限轮」などの表現はREADMEで同じ仕様として確認できません。READMEに記載された内容を掲載し、投稿者の説明と区別してください。記載された手順・機能の実用性は独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121675809270419845"
+      ],
+      "fetched_at": "2026-12-16T01:42:52.132132+00:00",
+      "path": "entries/coding-agent/hitianqi-troupe.md",
+      "summary": "Claude CodeやCodexのセッションをtmux上で編成し、エージェントごとの作業状況をパネルで確認できます。計画の承認後に各役割を振り分け、役割ごとにgit worktreeとブランチを使います。依存する作業は順番に進め、ブランチのレビュー後にオーケストレーターがミッションブランチへマージします。PRの作成と"
     },
     {
       "name": "Jev Showcase — TypeSafe System One, not chat",
@@ -93119,6 +93290,37 @@
       "summary": "動画生成モデルではなく、Three.js/Canvasをheadless Chromeで描画しffmpegでMP4にするClaude Code/Cursor向け制作スキル。"
     },
     {
+      "name": "CozyClay",
+      "genre": "video-gen",
+      "url": "https://github.com/HaD0Yun/CozyClay",
+      "repo": "HaD0Yun/CozyClay",
+      "license": "AGPL-3.0",
+      "stars": 1881,
+      "language": "JavaScript",
+      "created": "2026-07-28",
+      "updated": "2026-12-16",
+      "forks": 226,
+      "open_issues": 8,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 397513,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された手順・機能・効果は独立した実機検証をしておらず、実用性と再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/AKhomssi/status/2132710745959989609"
+      ],
+      "fetched_at": "2026-12-16T01:37:14.313231+00:00",
+      "path": "entries/video-gen/had0yun-cozyclay.md",
+      "summary": "作者のREADMEでは、3Dシーンに建物・小道具・照明・人物を配置し、文章で動きを指定し、タイムラインにショットを追加してカメラ位置や動きを設定できると説明している。File › Exportから、ショットごとの動作説明を含むAI動画モデル向け参照動画とプロンプトのZIP、タイムライン全体の深度動画、MP4を書き出せる"
+    },
+    {
       "type": "repo",
       "name": "pyang5166/gbro-collage-broll",
       "genre": "video-gen",
@@ -96589,6 +96791,37 @@
       "fetched_at": "2026-12-09T03:55:05.535460+00:00",
       "path": "entries/video-gen/javawock7618-comfyui-h3-context-chain.md",
       "summary": "公式READMEは、ComfyUI向けMiniMax-H3 Ref2VAカスタムノードとして、連鎖型Context Windows、Pass 2のLatent Upscale分割、音声駆動生成、CPU LRUキャッシュを備えると説明しています。単体ノードと、ネイティブContext Windowsの代替として使うSta"
+    },
+    {
+      "name": "OpenMontage",
+      "genre": "video-gen",
+      "url": "https://github.com/viganr/openmontage",
+      "repo": "viganr/openmontage",
+      "license": "AGPL-3.0",
+      "stars": 6,
+      "language": "unknown",
+      "created": "2026-04-15",
+      "updated": "2026-04-13",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 23279,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 確認対象のURLは viganr/openmontage だが、添付READMEのclone手順は calesthio/OpenMontage を指定している。対象URLとREADME記載の配布元・版の関係は確定できない。 セットアップ手順と記載機能の実用性・再現性は未確認。添付READMEのclone先は calesthio/OpenMontage で、対象URLの viganr/openmontage と異なるため、配布元と対象版の関係は要確認。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/AKhomssi/status/2132710745959989609"
+      ],
+      "fetched_at": "2026-12-16T01:36:25.528917+00:00",
+      "path": "entries/video-gen/viganr-openmontage.md",
+      "summary": "READMEでは、AIコーディングアシスタントを用いて、調査、台本作成、素材生成、編集、最終構成までを扱う動画制作システムと説明されている。実映像素材を使う経路と、画像を使う動画制作の双方を記載している。これはREADMEの説明であり、機能・効果は独立検証していない。"
     },
     {
       "name": "YUZU Creator Studio",
