@@ -1,5 +1,5 @@
 {
-  "count": 3499,
+  "count": 3504,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23967,6 +23967,24 @@
       "path": "articles/2026-11-05-author-you-can-edit-your-videos-with-ai-on-instagram-s-new-desktop-edits-app.md"
     },
     {
+      "name": "basal-omni-2.0-mini (preview): two-way reading and 0.811 on Werdykt",
+      "genre": "article",
+      "url": "https://basal.si5.pl/en/blog/basal-omni-2-0-mini/",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載手順の実用性と再現性は独立確認していません。ベンチマーク値・性能・効果は記事著者の報告で、独立実測ではありません。対象は後日公開予定の最終版ではなく、記事で扱うプレビュー版です。",
+      "type": "article",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121742738320142819"
+      ],
+      "fetched_at": "2026-12-16T15:41:53.615577+00:00",
+      "path": "articles/2026-11-14-author-basal-omni-2.0-mini-preview-two-way-reading-and-0.811-on-werdykt.md"
+    },
+    {
       "name": "e-means: outperforming k-means (in one-tenth the epochs)",
       "genre": "article",
       "url": "https://arxiv.org/html/2611.09501v1",
@@ -37450,6 +37468,37 @@
       "fetched_at": "2026-12-03T01:19:01.649651+00:00",
       "path": "entries/coding-agent/harness-harness-antigravity.md",
       "summary": "AntigravityからHarnessのMCPサーバーに接続し、パイプライン、デプロイ、セキュリティ、フィーチャーフラグ、プラットフォーム運用向けのワークフローを利用するためのプラグイン。READMEは71件の同梱ワークフローを案内しています。"
+    },
+    {
+      "name": "Twinseat",
+      "genre": "coding-agent",
+      "url": "https://github.com/alexdmrx/twinseat",
+      "repo": "alexdmrx/twinseat",
+      "license": "MIT",
+      "stars": 3,
+      "language": "TypeScript",
+      "created": "2026-11-09",
+      "updated": "2026-12-01",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 788,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、LinuxはCIで確認されているがLinuxデスクトップでは未試行。アカウントC〜Jも実サインインでのエンドツーエンド確認は未実施。記事中の機能・検証状況はREADME記載であり、独立した実機確認ではない。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121743731267391619"
+      ],
+      "fetched_at": "2026-12-16T15:44:54.764891+00:00",
+      "path": "entries/coding-agent/alexdmrx-twinseat.md",
+      "summary": "READMEでは、VS Codeの各ウィンドウを別々のClaude Codeアカウントで動かし、プロジェクト設定で使うアカウントを固定できると説明している。アカウントごとの5時間・週間使用量とリセット時刻をパネルに表示し、会話を別アカウントへ履歴付きで移動する機能も記載されている。使用量はプール・移転されず、アカウント"
     },
     {
       "name": "headroom (Rust port)",
@@ -55415,6 +55464,37 @@
       "summary": "公式READMEによると、Qwen4-35B-A3B-NVFP4をiPhone上で動かすオフライン音声・テキストチャットアプリ。音声認識にはAppleのオンデバイスSFSpeechRecognizer、音声応答にはAVSpeechSynthesizerを使い、回答の読み上げ後に自動でマイクを再開する会話機能を記載してい"
     },
     {
+      "name": "basal",
+      "genre": "model-serving",
+      "url": "https://github.com/rkinas/basal",
+      "repo": "rkinas/basal",
+      "license": "Apache-2.0",
+      "stars": 388,
+      "language": "Python",
+      "created": "2026-09-26",
+      "updated": "2026-12-14",
+      "forks": 47,
+      "open_issues": 25,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 18326,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121742738320142819"
+      ],
+      "fetched_at": "2026-12-16T15:41:20.664432+00:00",
+      "path": "entries/model-serving/rkinas-basal.md",
+      "summary": "READMEでは、状態（文章、文書、ケースファイル、取得した文章など）と型付きの質問を入力し、選択肢ごとの確率を返す推論エンジンとして説明されている。チケットや文書の振り分け、ルール・ポリシー確認、長文への質問、RAGの判断、エージェントの次の行動選択などが用途として挙げられている。これらはREADMEの説明であり、独"
+    },
+    {
       "name": "Qwen4-35B-A3B on a single RTX 3060 8GB",
       "genre": "model-serving",
       "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
@@ -59690,6 +59770,30 @@
       "summary": "inclusionAI/Ring-mini-2.0の中間層を2回通すループ型のテキスト生成モデル。作者の技術レポートによると、層5〜14を2パスで実行し、1パス目の内部状態を2パス目へ渡す。追加学習した10.53Mパラメータ以外のベース重みは凍結したと説明されている。"
     },
     {
+      "name": "basal-omni-2.0-mini-preview",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Remek/basal-omni-2.0-mini-preview",
+      "model": "Remek/basal-omni-2.0-mini-preview",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プレビュー版で、最終版は異なる可能性がある。実用上の有効性および手順の再現性は独立に確認していない。作者報告のベンチマークは指定された評価環境・テストに限られ、長文や正確な閾値・日付の処理などに制約がある。",
+      "downloads": 324,
+      "likes": 3,
+      "created": "2026-11-14",
+      "updated": "2026-11-23",
+      "type": "model",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121742738320142819"
+      ],
+      "fetched_at": "2026-12-17T00:00:00+09:00",
+      "path": "models/model-serving/remek-basal-omni-2.0-mini-preview.md",
+      "summary": "テキストの状態（メッセージ、文書、検索結果など）について型付き質問に答え、指定された選択肢ごとの確率を返すモデル。作者の説明では、文章を生成せず選択肢の範囲内で判定する。作者報告のWerdykt v1成績はポーランド語・英語の5,000件で0.811。これは作者側の評価結果であり、独立検証ではない。"
+    },
+    {
       "name": "inferencekit-engines",
       "genre": "model-serving",
       "url": "https://github.com/KittenML/inferencekit-engines",
@@ -61252,6 +61356,37 @@
       "fetched_at": "2026-12-14T05:49:07.658875+00:00",
       "path": "entries/other/pmndrs-zustand.md",
       "summary": "React向けの状態管理ストアを作成し、コンポーネントからフックで状態を選択して利用できます。READMEでは、React依存なしのコア利用方法も紹介されています。"
+    },
+    {
+      "name": "翻墙-科学上网、翻墙工具、翻墙教程项目库",
+      "genre": "other",
+      "url": "https://github.com/bannedbook/fanqiang",
+      "repo": "bannedbook/fanqiang",
+      "license": "unknown",
+      "stars": 59144,
+      "language": "Kotlin",
+      "created": "2015-01-14",
+      "updated": "2026-12-01",
+      "forks": 8909,
+      "open_issues": 327,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 754478,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の効果やツールの動作は独立検証していない。READMEでは地域や通信事業者によって利用結果が異なり、個別環境で適したツールを試す必要があるとしている。READMEの著作権表示は再配布可・商用利用不可。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121740963207106767"
+      ],
+      "fetched_at": "2026-12-16T15:39:24.000960+00:00",
+      "path": "entries/other/bannedbook-fanqiang.md",
+      "summary": "READMEはWindows、macOS、Linux、Android、iOS、ルーター、ゲーム機向けのチュートリアルやツール案内を列挙している。ChromeGoについてはGoflyway、v2ray、Daze、SSR、Brook、Lightsocks、trojan、Lantern、Psiphonなどを含むと説明し、利用"
     },
     {
       "name": "Motrix",
