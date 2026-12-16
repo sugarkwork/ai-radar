@@ -1,5 +1,5 @@
 {
-  "count": 3448,
+  "count": 3451,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13013,6 +13013,37 @@
       "last_release_at": "2026-11-17",
       "path": "entries/agent-framework/ysr666-dsh-vision-router.md",
       "summary": "DSHから画像入力に対応するモデルへ処理を振り分ける補助として紹介されたdsh-vision-router。"
+    },
+    {
+      "name": "Opensky",
+      "genre": "agent-framework",
+      "url": "https://github.com/saadkamal/opensky",
+      "repo": "saadkamal/opensky",
+      "license": "MIT",
+      "stars": 1244,
+      "language": "JavaScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-16",
+      "forks": 227,
+      "open_issues": 33,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 78482,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・対応OS・手順は配布者の説明に基づき、この審査では実機での動作を独立検証していない。Windowsでは昇格したウィンドウを操作できないとREADMEに記載。Linuxではデスクトップ環境ごとに必要なツールや制限が異なる。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/AgentSparko/status/2132814418312380491"
+      ],
+      "fetched_at": "2026-12-16T06:41:57.008404+00:00",
+      "path": "entries/agent-framework/saadkamal-opensky.md",
+      "summary": "公式READMEは、音声またはテキストでデスクトップを操作し、アプリを開く、ボタンを指す、クリックする、スクロールする、入力する機能を説明している。ChatGPTをCodex経由で使う、Gemini Liveで画面を共有する、OllamaとWhisperでオフライン利用する接続方法も案内されている。これらはREADME"
     },
     {
       "name": "App Sandbox",
@@ -29460,6 +29491,37 @@
       "fetched_at": "2026-12-10T08:32:34.466373+00:00",
       "path": "entries/coding-agent/pleaseprompto-notebooklm-skill.md",
       "summary": "READMEは、このClaude Code SkillからNotebookLMのノートブックに質問し、アップロード済み資料をもとに回答を得る機能を説明しています。ノートブックのリンクをライブラリに保存し、質問に応じて選択する機能も記載されています。これらはREADMEの説明で、独立した動作確認ではありません。"
+    },
+    {
+      "name": "Claude Code Ultimate Guide",
+      "genre": "coding-agent",
+      "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
+      "repo": "FlorianBruniaux/claude-code-ultimate-guide",
+      "license": "CC-BY-SA-4.0",
+      "stars": 7714,
+      "language": "Python",
+      "created": "2026-01-09",
+      "updated": "2026-12-13",
+      "forks": 966,
+      "open_issues": 6,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 60936,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/0xsmerkzz/status/2121701987091722736"
+      ],
+      "fetched_at": "2026-12-16T06:46:17.500817+00:00",
+      "path": "entries/coding-agent/florianbruniaux-claude-code-ultimate-guide.md",
+      "summary": "READMEでは、Claude Codeの製品動作をエンジニアリング上の判断につなげるガイドとして、コンテキスト設計、エージェントとスキルの使い分け、生成物の検証、利用拡大時の制御を扱うと説明している。アーキテクチャ、ツール、エージェント設計、ワークフロー、セキュリティなどの資料を案内している。"
     },
     {
       "name": "Forge",
@@ -73588,6 +73650,37 @@
       "fetched_at": "2026-12-14T01:46:01.757113+00:00",
       "path": "entries/other/aakk007-roguecleaner.md",
       "summary": "READMEによると、右クリックメニュー、スタートアップ、サービス、タスクスケジューラ、ブラウザー拡張、ファイル関連付けなどをスキャンして管理するWindows向けツール。スキャン結果の表示、レポート出力、清理前のバックアップ、復元センターからのロールバックについても説明されています。これらはREADMEに記載された機"
+    },
+    {
+      "name": "Rigs of Rods",
+      "genre": "other",
+      "url": "https://github.com/RigsOfRods/rigs-of-rods",
+      "repo": "RigsOfRods/rigs-of-rods",
+      "license": "GPL-3.0",
+      "language": "C++",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コミュニティ製の車両・地形などの追加コンテンツは個別の作者が提供・ライセンスし、プロジェクト本体のライセンス対象外。READMEでは詳細な実行条件や依存関係は確認できない。",
+      "stars": 1318,
+      "forks": 240,
+      "open_issues": 250,
+      "size_kb": 236139,
+      "created": "2014-12-17",
+      "updated": "2026-12-15",
+      "archived": false,
+      "commits_30d": 48,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/dextune/status/2121702209578733619"
+      ],
+      "fetched_at": "2026-12-16T06:48:17.979657+00:00",
+      "path": "entries/other/rigsofrods-rigs-of-rods.md",
+      "summary": "公式READMEは、車・トラック・列車・船・飛行機・ヘリコプター・重機などを扱える物理サンドボックスゲームと説明しています。車両への乗降や複数車両の同時配置、キーボード・ゲームパッド・ハンドル・ペダルでの操作、ゲーム内のコミュニティコンテンツ閲覧、車両部品の交換、AngelScriptによるスクリプト作成、専用サーバー"
     },
     {
       "name": "Cataclysm: Bright Nights",
