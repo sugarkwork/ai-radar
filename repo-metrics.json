@@ -3615,16 +3615,16 @@
     "bluemap-minecraft/bluemap": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 46,
+      "commits_30d": 47,
       "commits_90d": 100,
-      "fetched_at": "2026-12-15T14:38:39Z",
+      "fetched_at": "2026-12-16T15:38:28Z",
       "forks": 259,
       "last_release": "v5.31",
       "last_release_at": "2026-12-09",
-      "open_issues": 22,
-      "size_kb": 8595,
-      "stars": 2889,
-      "updated": "2026-12-14"
+      "open_issues": 21,
+      "size_kb": 8607,
+      "stars": 2890,
+      "updated": "2026-12-15"
     },
     "bmoscon/cryptofeed": {
       "archived": false,
@@ -4093,14 +4093,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-15T14:38:42Z",
-      "forks": 12257,
+      "fetched_at": "2026-12-16T15:38:32Z",
+      "forks": 12274,
       "last_release": "v2.2.0",
       "last_release_at": "2026-11-04",
-      "open_issues": 1066,
-      "size_kb": 127393,
-      "stars": 86490,
-      "updated": "2026-12-15"
+      "open_issues": 1074,
+      "size_kb": 127060,
+      "stars": 86530,
+      "updated": "2026-12-16"
     },
     "bytedance/latentsync": {
       "archived": false,
@@ -4317,14 +4317,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-15T14:38:46Z",
-      "forks": 2600,
+      "fetched_at": "2026-12-16T15:38:36Z",
+      "forks": 2621,
       "last_release": "cap-v0.7.1",
       "last_release_at": "2026-12-13",
-      "open_issues": 935,
-      "size_kb": 1411555,
-      "stars": 26594,
-      "updated": "2026-12-15"
+      "open_issues": 970,
+      "size_kb": 1412191,
+      "stars": 26656,
+      "updated": "2026-12-16"
     },
     "career-ops-hq/career-ops": {
       "archived": false,
@@ -4415,14 +4415,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-15T14:38:49Z",
-      "forks": 527,
+      "fetched_at": "2026-12-16T15:38:39Z",
+      "forks": 528,
       "last_release": "v0.14.0",
       "last_release_at": "2026-12-15",
-      "open_issues": 913,
-      "size_kb": 7345881,
-      "stars": 1334,
-      "updated": "2026-12-15"
+      "open_issues": 918,
+      "size_kb": 7345946,
+      "stars": 1335,
+      "updated": "2026-12-16"
     },
     "cathrynlavery/diagram-design": {
       "archived": false,
@@ -4471,14 +4471,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-15T14:38:53Z",
-      "forks": 974,
+      "fetched_at": "2026-12-16T15:38:43Z",
+      "forks": 975,
       "last_release": "v20.1.3",
       "last_release_at": "2026-12-09",
-      "open_issues": 26,
-      "size_kb": 27428,
-      "stars": 19903,
-      "updated": "2026-12-15"
+      "open_issues": 28,
+      "size_kb": 27660,
+      "stars": 19916,
+      "updated": "2026-12-16"
     },
     "ccxt/ccxt": {
       "archived": false,
