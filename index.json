@@ -1,5 +1,5 @@
 {
-  "count": 3481,
+  "count": 3499,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13027,6 +13027,37 @@
       "summary": "Gymnasiumに沿ったEnv.step()またはChatAgent.run()のAPIで、採点器、マルチターンのツール利用、VLM環境、既存エージェントを扱うagentic RLの学習を構成する。READMEによると、Rayがプロセス配置と非同期キューを担い、vLLMがロールアウトを生成し、NeMo AutoMod"
     },
     {
+      "name": "Coinbase AgentKit",
+      "genre": "agent-framework",
+      "url": "https://github.com/coinbase/agentkit",
+      "repo": "coinbase/agentkit",
+      "license": "unknown",
+      "stars": 1375,
+      "language": "TypeScript",
+      "created": "2024-10-31",
+      "updated": "2026-12-07",
+      "forks": 967,
+      "open_issues": 561,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 22692,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「ウォレット監視・オンチェーン活動追跡・コントラクト確認」をAgentKitが提供するかは、添付READMEでは確認できない。READMEは、funded walletとfund-moving action providerの組み合わせにより、モデルへ取り込まれた注入テキストがオンチェーン送金につながり得ること、送金の人手承認・支出上限・宛先許可リストをSDKが強制しないことを説明している。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121728631752028298"
+      ],
+      "fetched_at": "2026-12-16T15:24:28.414565+00:00",
+      "path": "entries/agent-framework/coinbase-agentkit.md",
+      "summary": "READMEでは、AIエージェントに暗号資産ウォレットとオンチェーン操作を提供するツールキットと説明されている。Python/TypeScriptの複数パッケージ、ウォレットプロバイダー、アクションプロバイダー、フレームワーク拡張と作例を含む。添付READMEからは、投稿にあるウォレット監視やコントラクト確認の機能は確"
+    },
+    {
       "name": "Kanzo",
       "genre": "agent-framework",
       "url": "https://github.com/emanuele-em/kanzo",
@@ -13344,6 +13375,37 @@
       "last_release_at": "2026-11-17",
       "path": "entries/agent-framework/anomalyco-browse.md",
       "summary": "browse MCPサーバーとChromium拡張機能を提供する。エージェントはPlaywrightでタブを開いて操作し、スクリーンショット取得、ネットワーク通信の記録、画面録画ができる。ログイン、二要素認証、支払いなど利用者の操作が必要な場面ではタブを利用者に引き渡し、利用者がContinueを押した後に続行する。R"
+    },
+    {
+      "name": "GOAT",
+      "genre": "agent-framework",
+      "url": "https://github.com/goat-sdk/goat",
+      "repo": "goat-sdk/goat",
+      "license": "MIT",
+      "stars": 1017,
+      "language": "TypeScript",
+      "created": "2024-11-26",
+      "updated": "2026-07-02",
+      "forks": 321,
+      "open_issues": 100,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 13752,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリはアーカイブ済みで、READMEは更新・保守されない読み取り専用の履歴スナップショットと明記。Quickstartの実用性・再現性は未確認。X投稿が述べるウォレット監視、オンチェーン活動追跡、コントラクト検査はREADMEで確認できない。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121728631752028298"
+      ],
+      "fetched_at": "2026-12-16T15:27:18.239569+00:00",
+      "path": "entries/agent-framework/goat-sdk-goat.md",
+      "summary": "READMEでは、AIエージェントにウォレットを持たせ、ブロックチェーン上で支払い、商品・サービスの購入、投資戦略、資産のトークン化、金融情報の取得などを行うためのツールキットと説明されている。200以上のツールと複数のチェーン、ウォレット、エージェントフレームワークへの対応を掲げている。"
     },
     {
       "name": "RustXNG",
@@ -15330,6 +15392,37 @@
       "last_release_at": "2026-10-27",
       "path": "entries/agent-framework/monkeyteamvip-x-virality-score.md",
       "summary": "ウォッチリスト（15〜30アカウント、フォロワー5万くらいまでが目安）の前日オリジナル投稿を views 床で抽出する。既定は5,000 views 以上、10,000 以上に星。返信は除外。自引用は数字には含めるがバッジ付きで区別する。"
+    },
+    {
+      "name": "ego-decision-layer",
+      "genre": "agent-framework",
+      "url": "https://github.com/jiangkoumo/ego-decision-layer",
+      "repo": "jiangkoumo/ego-decision-layer",
+      "license": "MIT",
+      "stars": 36,
+      "language": "JavaScript",
+      "created": "2026-09-19",
+      "updated": "2026-12-10",
+      "forks": 3,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 2419,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度やタスク達成率などの数値はREADME記載の作者測定であり、独立した実測ではありません。READMEも一部の実行条件について未検証と記しています。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132830748084212010"
+      ],
+      "fetched_at": "2026-12-16T15:32:14.579850+00:00",
+      "path": "entries/agent-framework/jiangkoumo-ego-decision-layer.md",
+      "summary": "ego liteのブラウザーAgent向けの可 pluggableな意思決定層です。既定ではJev（System One）を使い、番号付き要素表を入力として、操作（クリック、テキスト入力、選択、スクロール、待機、完了、ブロック）と対象要素を一度のリクエストで返します。READMEによると、ほかに構造化抽出、アクションキ"
     },
     {
       "name": "michaelboeding/skills",
@@ -17734,6 +17827,24 @@
       ],
       "fetched_at": "2026-12-13T21:19:50.395520+00:00",
       "path": "articles/2026-11-12-author-cert-cc-vu-944667-comfyui-easy-use.md"
+    },
+    {
+      "name": "CGbox：Blenderアドオン「Lazy Path」の紹介記事",
+      "genre": "article",
+      "url": "https://cgbox.jp/2026/12/16/news-addon-lazy-path/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・対応バージョン・価格は記事および作者の商品ページの記載。実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/vtuberkaibou/status/2133014214700880279"
+      ],
+      "fetched_at": "2026-12-16T15:28:46.472889+00:00",
+      "path": "articles/2026-12-16-author-cgbox-blender-lazy-path.md"
     },
     {
       "name": "CNCF、OpenShellをSandboxプロジェクトとして迎え、AIエージェントのランタイム管理を紹介",
@@ -22718,6 +22829,24 @@
       ],
       "fetched_at": "2026-12-04T11:27:28.301391+00:00",
       "path": "articles/2026-11-05-author-tcsexam-evaluating-frontier-llms-on-the-full-range-of-tcs-research.md"
+    },
+    {
+      "name": "TTB: Test-time Baking for Efficient Rendering of Decoder-only View Synthesis Models",
+      "genre": "article",
+      "url": "https://test-time-baking.github.io/",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された手法と性能報告は独立に再現・実測していません。実用性と再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2121728128167084090"
+      ],
+      "fetched_at": "2026-12-16T15:22:31.901035+00:00",
+      "path": "articles/2026-11-12-author-ttb-test-time-baking-for-efficient-rendering-of-decoder-only-view-synthesis-mode.md"
     },
     {
       "name": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
@@ -29697,6 +29826,37 @@
       "summary": "公式READMEはForgeをAI機能を開発環境に統合するターミナル向けコーディングエージェントと説明しています。対話型TUIでのコード理解、機能実装支援、デバッグ支援、コードレビュー、学習支援、リファクタリング支援などを例示しています。これらはREADMEに記載された機能・利用例です。"
     },
     {
+      "name": "100x Engineer Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "license": "MIT",
+      "stars": 7460,
+      "language": "JavaScript",
+      "created": "2026-11-23",
+      "updated": "2026-12-16",
+      "forks": 538,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 15630,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/AKhomssi/status/2132721818696032572"
+      ],
+      "fetched_at": "2026-12-16T15:30:18.740127+00:00",
+      "path": "entries/coding-agent/deadinternetstudios-100x-engineer-skill.md",
+      "summary": "公式READMEによると、100xはコーディングエージェントに作業を計画・実装させ、機能を試し、動かなければ作業を続けさせるためのスキル。作者は、実行後に.100x/REPORT.htmlを開いて、機能、スクリーンショット、実行したチェック、レビュー内容を確認できると説明している。これらはREADMEに記載された機能・"
+    },
+    {
       "repo": "Louis-CFM/coucou",
       "name": "Coucou",
       "genre": "coding-agent",
@@ -36603,6 +36763,37 @@
       "summary": "READMEによると、minigame-makeは8段階の制作フローを進め、前段階の抜けを知らせる。minigame-qaは同じフローに沿って項目を確認し、証拠を取り直して修正リストを作る。進捗は対象ゲームプロジェクトのルートにあるGAME_PIPELINE.mdに記録する。"
     },
     {
+      "name": "jev-router",
+      "genre": "coding-agent",
+      "url": "https://github.com/dominicrico/jev-router",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "TypeSafe Jevの料金、恒常的な無料枠、利用上限、アカウントやカードの要否はREADMEで確認できない。",
+      "repo": "dominicrico/jev-router",
+      "stars": 22,
+      "forks": 3,
+      "open_issues": 1,
+      "size_kb": 7370,
+      "language": "TypeScript",
+      "created": "2026-10-09",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 37,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132830748084212010"
+      ],
+      "fetched_at": "2026-12-16T15:32:14.294309+00:00",
+      "path": "entries/coding-agent/dominicrico-jev-router.md",
+      "summary": "READMEによると、プロンプト、各ステップ、サブエージェントごとにClaudeモデル（Haiku、Sonnet、Opus、Fable）を選び、推論 effort を制限するClaude Codeプラグイン。モデル選択をプロンプト上部に表示する。作者はベンチマークで費用削減とタスク完了率を報告しているが、ここでは独立に"
+    },
+    {
       "name": "Teddarific/skills",
       "genre": "coding-agent",
       "url": "https://github.com/Teddarific/skills",
@@ -36851,6 +37042,35 @@
       "fetched_at": "2026-12-01T19:18:09.119261+00:00",
       "path": "entries/coding-agent/egorvasile-beecode.md",
       "summary": "自然言語でタスクを指示し、エージェントにファイルの確認・編集、プロジェクト内検索、コマンド実行をさせられる。ツール権限は設定可能。OpenAI互換プロバイダーまたは組み込みプロバイダーを選べる。スキル、プラグイン、MCPサーバーで拡張できる。デスクトップ版はプロジェクトごとにチャットやサブエージェントをまとめ、ツール呼"
+    },
+    {
+      "name": "jev-sentinel",
+      "genre": "coding-agent",
+      "url": "https://github.com/harshwasan/jev-sentinel",
+      "repo": "harshwasan/jev-sentinel",
+      "stars": 15,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1009,
+      "language": "TypeScript",
+      "created": "2026-09-19",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 7,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132830748084212010"
+      ],
+      "fetched_at": "2026-12-16T15:32:55.929485+00:00",
+      "path": "entries/coding-agent/harshwasan-jev-sentinel.md",
+      "summary": "READMEによると、Jevの判定を使い、エージェントのツール実行前に意図・リスク・引数中の事実主張を確認し、ツール出力に含まれるAI向け指示や返信中の有害内容・注入指示を検査する。PiとClaude Codeは必要に応じて承認を求め、Codex CLIはレビューが必要な呼び出しを拒否する。READMEは、判定が表示中"
     },
     {
       "name": "renky1025/agent-skills",
@@ -41301,6 +41521,37 @@
       "summary": "READMEによると、株式・ETF・FX・暗号資産・債券・先物・オプション・指数・経済指標などのスクリーナーを照会し、フィルター、プリセット、カレンダー、財務情報、ニュース、開示資料などを取得できます。取得結果をPandas DataFrameで扱う例や、定期取得のストリーミング例も掲載されています。"
     },
     {
+      "name": "DefiLlama Adapters",
+      "genre": "finance-quant",
+      "url": "https://github.com/DefiLlama/DefiLlama-Adapters",
+      "repo": "DefiLlama/DefiLlama-Adapters",
+      "license": "unknown",
+      "stars": 1283,
+      "language": "JavaScript",
+      "created": "2020-11-14",
+      "updated": "2026-12-16",
+      "forks": 8138,
+      "open_issues": 32,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 83630,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The README describes TVL adapter authoring, not wallet monitoring, contract checks, or integration into an AI crypto intelligence terminal. Those capabilities and integration are unverified. The repository API reports the license as unknown. GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121728631752028298"
+      ],
+      "fetched_at": "2026-12-16T15:26:03.166891+00:00",
+      "path": "entries/finance-quant/defillama-defillama-adapters.md",
+      "summary": "DefiLlama向けのTVLアダプターを作成し、提出できます。READMEは、このリポジトリがTVL用であり、volume、fees、revenue、aggregators、open-interest、active-usersなど他の指標はdimension-adaptersへ提出するよう案内しています。投稿で述べら"
+    },
+    {
       "name": "prediction-market-backtesting",
       "genre": "finance-quant",
       "url": "https://github.com/evan-kolberg/prediction-market-backtesting",
@@ -41677,6 +41928,37 @@
       "last_release_at": "",
       "path": "entries/finance-quant/calesthio-breakoutanalysis.md",
       "summary": "TradingViewのスクリーナーで市場時間中に15分ごとに米国株を走査し、Alpacaの過去データで候補を絞り込む。Gemini、GPT、またはOllamaを使った分析、ニュース、チャート画像を添えてDiscordやメールに通知する機能がREADMEに記載されている。"
+    },
+    {
+      "name": "Jev Trade",
+      "genre": "finance-quant",
+      "url": "https://github.com/aowang-ai/jev-trade",
+      "repo": "aowang-ai/jev-trade",
+      "license": "unknown",
+      "stars": 234,
+      "language": "TypeScript",
+      "created": "2026-09-17",
+      "updated": "2026-12-14",
+      "forks": 40,
+      "open_issues": 2,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 29,
+      "size_kb": 685,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実取引の成績や運用上の安全性を独立に証明するものではない。READMEによると、ライブキーをtestnetまたはmainnetで使うと実注文が送信される。まずdry runを使い、mainnet設定と鍵の扱いに注意すること。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132830748084212010"
+      ],
+      "fetched_at": "2026-12-16T15:31:59.506434+00:00",
+      "path": "entries/finance-quant/aowang-ai-jev-trade.md",
+      "summary": "公式READMEによると、Hyperliquidの板情報を各tickで読み、Jevがopen、close、holdを判断する取引ボット。BTC、ETH、SOL、DOGE、BNBをそれぞれ独立したスリーブとして扱う。エントリーにはpost-onlyの指値、決済にはIOC注文を使う構成が説明されている。READMEはライブ"
     },
     {
       "name": "Pulse",
@@ -46575,6 +46857,37 @@
       "summary": "体・手足・顔・模様・リグ・動きをコード生成するGodot製ピクセル生物ツール。9家族54サンプル、8方向歩行と最大100体の試験マップを案内。"
     },
     {
+      "name": "ScamSniffer Crypto Phishing Domain Blocklist",
+      "genre": "link-asset",
+      "url": "https://github.com/scamsniffer/scam-database",
+      "repo": "scamsniffer/scam-database",
+      "license": "GPL-3.0",
+      "stars": 274,
+      "language": "unknown",
+      "created": "2022-07-30",
+      "updated": "2026-12-16",
+      "forks": 83,
+      "open_issues": 340,
+      "commits_30d": 32,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 763638,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開リストは7日遅れで、リアルタイムデータは公開リストに含まれません。READMEによると、一覧は日次更新で、リアルタイム利用にはBlocklist APIの問い合わせが必要です。一覧の判定精度や個々のドメインの現状は独立に確認していません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121728631752028298"
+      ],
+      "fetched_at": "2026-12-16T15:27:43.453262+00:00",
+      "path": "entries/link-asset/scamsniffer-scam-database.md",
+      "summary": "READMEでは、暗号資産関連のフィッシングドメインを集めた公開ブロックリストとして説明されています。wallet drainer、偽のエアドロップ・トークン請求ページ、既存プロジェクトを装うサイトなどを対象にしています。READMEには、ホスト名を一覧と照合するシェルおよびJavaScriptの例があります。"
+    },
+    {
       "name": "AI Security Training: Hands-On Labs, Tools and Courses for LLM and Agent Security",
       "genre": "link-asset",
       "url": "https://github.com/pwnedlabs/ai-security-labs",
@@ -46740,6 +47053,27 @@
       "type": "link",
       "path": "links/link-asset/github.com-cold-email-marketingskills.md",
       "summary": "コールドメールの件名・本文・フォロー・配信ドメイン設定・LinkedIn/電話を含むマルチチャネル手順・返信分類を1つのSkillにまとめたもの。"
+    },
+    {
+      "name": "DigiLibraries",
+      "genre": "link-asset",
+      "url": "https://digilibraries.com/",
+      "pricing": "free",
+      "pricing_detail": "公式サイトは書籍を無料と案内。ダウンロード上限は公式FAQによると1日50冊。",
+      "signup_required": "不明",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式説明ではダウンロードした書籍は個人利用のみとされ、著者または出版社の明示的許可がない複製・再配布・翻訳・転載・販売は禁止。掲載書籍ごとの権利状況は一律には確認できない。",
+      "type": "link",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121726618469007377"
+      ],
+      "fetched_at": "2026-12-16T15:21:16Z",
+      "path": "links/link-asset/digilibraries.com-digilibraries.md",
+      "summary": "書籍を検索し、電子書籍を読む・ダウンロードするためのサイト。公式サイトは無料の電子書籍を提供すると説明している。"
     },
     {
       "type": "link",
@@ -53866,6 +54200,35 @@
       "fetched_at": "2026-12-13T22:26:07.450526+00:00",
       "path": "entries/model-serving/chenyme-grok2api.md",
       "summary": "READMEによると、Grok Build・Grok Web・Grok Consoleのアカウントプールを管理し、OpenAI互換およびAnthropic互換のAPIを提供するGo製ゲートウェイ。READMEはResponses、Chat Completions、Anthropic Messages、画像、非同期動画A"
+    },
+    {
+      "name": "Basalt",
+      "genre": "model-serving",
+      "url": "https://github.com/jesdga95/basalt",
+      "repo": "jesdga95/basalt",
+      "license": "MIT",
+      "stars": 7609,
+      "language": "C++",
+      "created": "2026-10-06",
+      "updated": "2026-12-16",
+      "forks": 1250,
+      "open_issues": 553,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 54629,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2132721818696032572"
+      ],
+      "fetched_at": "2026-12-16T15:30:49.751219+00:00",
+      "path": "entries/model-serving/jesdga95-basalt.md",
+      "summary": "READMEによると、複数の大規模言語モデルをNVIDIA Blackwell GPU上でローカル推論でき、OpenAIおよびAnthropic API形式のサーバーを利用できます。"
     },
     {
       "name": "all-uncensored-ai",
@@ -66453,6 +66816,37 @@
       "summary": "DiabloとHellfireの移植版。READMEによると、ゲームを動かしやすくすることを目指し、エンジン改善、バグ修正、任意の利便機能を提供します。詳細な機能と設定方法はマニュアルに案内されています。"
     },
     {
+      "name": "TelemetryCleaner",
+      "genre": "other",
+      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+      "repo": "Eynnzerr/TelemetryCleaner",
+      "license": "MIT",
+      "stars": 10007,
+      "language": "Kotlin",
+      "created": "2026-11-11",
+      "updated": "2026-12-16",
+      "forks": 605,
+      "open_issues": 10,
+      "commits_30d": 53,
+      "commit_cadence": "daily",
+      "commits_90d": 73,
+      "size_kb": 1243,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の対応端末、コンポーネントの卸载実績、動作結果は作者または利用者の報告であり、独立検証ではない。機種・OS・コンポーネントによって未検証または制限がある。アンインストールは選択した空間のコンポーネントデータを消去する。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/AKhomssi/status/2132721818696032572"
+      ],
+      "fetched_at": "2026-12-16T15:29:52.682039+00:00",
+      "path": "entries/other/eynnzerr-telemetrycleaner.md",
+      "summary": "国行Android端末にプリインストールされた通信事業者関連コンポーネントを検出し、空間ごとのインストール状態や権限を表示する。選択した空間でコンポーネントをアンインストールまたは復元でき、自動清理も設定可能。READMEでは、アンインストールすると選択した空間のコンポーネントデータが消去され、復元にはシステムに保持さ"
+    },
+    {
       "name": "中小学・高中多学科知识图谱与题库",
       "genre": "other",
       "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
@@ -68341,6 +68735,37 @@
       "summary": "Telegram Web のチャット、ストーリー、プライベートチャンネルで画像・GIF・音声・動画のダウンロード操作を追加するユーザースクリプト。ダウンロード制限が有効な場合に、画像・GIF・動画のボタンを追加するとREADMEは説明している。音声メッセージのダウンロードなど一部機能は /k/ 版のみ。ダウンロードパネ"
     },
     {
+      "name": "Slither",
+      "genre": "other",
+      "url": "https://github.com/crytic/slither",
+      "repo": "crytic/slither",
+      "license": "AGPL-3.0",
+      "stars": 6427,
+      "language": "Python",
+      "created": "2018-09-05",
+      "updated": "2026-12-11",
+      "forks": 1189,
+      "open_issues": 532,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 75781,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121728631752028298"
+      ],
+      "fetched_at": "2026-12-16T15:27:15.043411+00:00",
+      "path": "entries/other/crytic-slither.md",
+      "summary": "Solidity・Vyperの静的解析フレームワーク。脆弱性検出器、コントラクト情報の表示、Pythonでカスタム解析を作成するAPIを備える。READMEは、検出結果の誤検知が少ないことや脆弱性発見への有用性も説明しているが、個別の検出結果や効果は対象コード・条件による。"
+    },
+    {
       "name": "httpSMS",
       "genre": "other",
       "url": "https://github.com/NdoleStudio/httpsms",
@@ -69089,6 +69514,37 @@
       "summary": "Raspberry Pi のカーネルとモジュール、ユーザー空間ライブラリ、ブートローダー/GPUファームウェアのコンパイル済みバイナリを提供する。"
     },
     {
+      "name": "web3.py",
+      "genre": "other",
+      "url": "https://github.com/ApeWorX/web3.py",
+      "repo": "ApeWorX/web3.py",
+      "license": "MIT",
+      "stars": 5542,
+      "language": "Python",
+      "created": "2016-04-14",
+      "updated": "2026-12-15",
+      "forks": 1752,
+      "open_issues": 205,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 33973,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121728631752028298"
+      ],
+      "fetched_at": "2026-12-16T15:26:41.445946+00:00",
+      "path": "entries/other/apeworx-web3.py.md",
+      "summary": "PythonからEthereumブロックチェーンとスマートコントラクトを扱い、分散型アプリケーションを構築できるとREADMEは説明している。"
+    },
+    {
       "name": "fontTools",
       "genre": "other",
       "url": "https://github.com/fonttools/fonttools",
@@ -69614,6 +70070,37 @@
       "fetched_at": "2026-11-17T13:11:58.567951+00:00",
       "path": "entries/other/arxhr007-aliens_eye.md",
       "summary": "READMEでは、ユーザー名を7,700以上のプラットフォームで非同期に検索し、見つかったプロフィールの表示名・自己紹介・アバターを抽出する機能を説明しています。アバターや自己紹介などによるプロフィールの相関分析、リンク先ユーザー名の再帰検索、ドメイン確認、定期再スキャン、途中再開、JSON・CSV・HTML・Mark"
+    },
+    {
+      "name": "Blockscout",
+      "genre": "other",
+      "url": "https://github.com/blockscout/blockscout",
+      "repo": "blockscout/blockscout",
+      "license": "unknown",
+      "stars": 4798,
+      "language": "Elixir",
+      "created": "2018-01-12",
+      "updated": "2026-12-16",
+      "forks": 3241,
+      "open_issues": 164,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 211030,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べる「ウォレット監視、オンチェーン活動追跡、コントラクト確認を行うAI crypto intelligence terminal」の構築や、列挙されたツールとの連携は、このREADMEでは確認できない。READMEはBlockscoutをEVMチェーンのエクスプローラーとして説明している。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121728631752028298"
+      ],
+      "fetched_at": "2026-12-16T15:25:42.245481+00:00",
+      "path": "entries/other/blockscout-blockscout.md",
+      "summary": "公式READMEによると、BlockscoutはEVMチェーンのトランザクションを検索し、アカウントと残高を閲覧し、スマートコントラクトを検証・操作できるブロックチェーンエクスプローラー。複数のEVMチェーン、L2、サイドチェーン、テストネットなどを対象としている。"
     },
     {
       "name": "BewlyCat",
@@ -88230,6 +88717,37 @@
       "fetched_at": "2026-11-10T08:12:35+00:00",
       "path": "entries/rag/mehmetgoekce-llm-wiki.md",
       "summary": "資料を取り込んでWikiページを作成・更新し、相互リンクを張る。Claude CodeからWikiを検索でき、lintで孤立ページや壊れた参照などを点検できる。"
+    },
+    {
+      "name": "MorrowCache",
+      "genre": "rag",
+      "url": "https://github.com/kushals256/jevcache",
+      "repo": "kushals256/jevcache",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・誤ヒット率の数値はREADME記載の単一の実行結果であり、他の環境での再現性や実用上の効果は未確認。",
+      "stars": 24,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 24029,
+      "language": "TypeScript",
+      "created": "2026-09-19",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 8,
+      "commits_90d": 47,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132830748084212010"
+      ],
+      "fetched_at": "2026-12-16T15:33:42.973707+00:00",
+      "path": "entries/rag/kushals256-jevcache.md",
+      "summary": "公式READMEによると、OpenAI互換チャットAPIのローカルプロキシとして動作し、同一または言い換えられた質問への応答をキャッシュから返す。候補を選ぶ短縮リストと判定モデルを使い、判定が不確か・失敗・タイムアウトの場合は上流プロバイダーへ処理を続ける。ツール呼び出しは保存・再生せず、上流へ渡す。これらはREADM"
     },
     {
       "repo": "DimitrisLianos/LLM_Wiki_SecondBrain",
