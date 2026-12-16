@@ -1,5 +1,5 @@
 {
-  "count": 3470,
+  "count": 3481,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12723,6 +12723,37 @@
       "summary": "MCP対応エージェントからiPhoneやAndroid端末を操作でき、画面を見ながら危険な操作を承認したり、操作を引き継いだりできる。Pinkyアプリ単独で、利用者が選んだAIモデルを使ってタスクを実行する機能もREADMEに記載されている。銀行・ウォレット・パスワード管理アプリは既定でエージェントから見えず、パスワー"
     },
     {
+      "name": "Muse4AI",
+      "genre": "agent-framework",
+      "url": "https://github.com/andrew-babo/muse4ai",
+      "repo": "andrew-babo/muse4ai",
+      "license": "MIT",
+      "stars": 2693,
+      "language": "TypeScript",
+      "created": "2026-11-03",
+      "updated": "2026-12-15",
+      "forks": 151,
+      "open_issues": 10,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 57,
+      "size_kb": 45627,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると2.0はパブリックベータで、Linux版は実験的、商用利用不可。Windowsインストーラーは署名なし。実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/Yj0029/status/2132792803377938923"
+      ],
+      "fetched_at": "2026-12-16T15:12:09.678783+00:00",
+      "path": "entries/agent-framework/andrew-babo-muse4ai.md",
+      "summary": "READMEでは、Muse4AIをMuseアカウント上で動く名前付きAI従業員のプロフィール・タスク管理用デスクトップアプリと説明している。各従業員は独自のidentity、memory、skillsを持ち、MCP、REST、CLI経由でタスクを割り当てられる。思考を行うのはMuseであり、独立したAIモデルではない。"
+    },
+    {
       "repo": "Tencent-Hunyuan/Hy-Memory",
       "name": "Hy Memory",
       "genre": "agent-framework",
@@ -22328,6 +22359,24 @@
       ],
       "fetched_at": "2026-12-03T03:49:10.717204+00:00",
       "path": "articles/2026-12-02-author-salesforce-openai-chatgptforce.md"
+    },
+    {
+      "name": "Same model, different agent: what forty harnesses do between your prompt and the model, part 2",
+      "genre": "article",
+      "url": "https://x.com/i/article/2120485219958444032",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の比較、測定値、機能説明は著者の記述。独立した検証や再現性は未確認であり、実用性も未確認。",
+      "type": "article",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/sermakarevich/status/2120492642232389927"
+      ],
+      "fetched_at": "2026-12-16T15:14:15.234673+00:00",
+      "path": "articles/2026-11-11-author-same-model-different-agent-what-forty-harnesses-do-between-your-prompt-and-the-m.md"
     },
     {
       "name": "Saranagati teaser: ISKCON founder’s life to be presented on screen in a hybrid AI format",
@@ -36151,6 +36200,37 @@
       "summary": "エージェントや開発ツールを、個別のカーネルとディスクを持つ仮想マシン「box」で実行する。ホスト側で共有するフォルダと接続を許可するネットワーク先を選べる。ストレージは再起動後も保持され、boxのサービスをホストのループバックで公開することもできる。"
     },
     {
+      "name": "img2live2d-skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/youngstudent2/img2live2d-skill",
+      "repo": "youngstudent2/img2live2d-skill",
+      "license": "MIT",
+      "stars": 49,
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-15",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 21,
+      "size_kb": 428451,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "新規モデル作成にはNano Banana 3を画像編集に使えるAntigravityアカウントまたは対応APIが必要。Skill自体にモデル利用権限・APIキー・利用枠は含まれない。READMEは、CLI導入後に4種の助手の対応ディレクトリに配置されたことは確認したが、各クライアントで制作用途全体を実行したわけではないと記載。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/dextune/status/2132770136927195377"
+      ],
+      "fetched_at": "2026-12-16T15:14:21.095416+00:00",
+      "path": "entries/coding-agent/youngstudent2-img2live2d-skill.md",
+      "summary": "一枚のキャラクター立ち絵から、AI助手が画像を分解し、隠れた領域を補って、頭部の向き・まばたき・表情変化を付けるためのSkill。中断後の補画作業を再開し、承認済み素材を再利用できるとREADMEは説明している。PSD、Web Studio、VTube Studio向けの出力例が案内されている。"
+    },
+    {
       "name": "Diorama",
       "genre": "coding-agent",
       "url": "https://github.com/educlopez/diorama",
@@ -38205,6 +38285,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/eval/langfuse-langfuse.md",
       "summary": "AIアプリのLLM呼び出し、検索、埋め込み、エージェントの動作などをトレースし、ログやユーザーセッションを調査・デバッグできる。プロンプトの管理・バージョン管理、LLM-as-a-judgeやコード評価などの評価、データセットと実験、メトリクス・ダッシュボード・アラート、モデルプロバイダー向けAI Gatewayを提供"
+    },
+    {
+      "name": "CLIP",
+      "genre": "eval",
+      "url": "https://github.com/openai/CLIP",
+      "repo": "openai/CLIP",
+      "stars": 34733,
+      "forks": 4069,
+      "open_issues": 276,
+      "size_kb": 9143,
+      "language": "Jupyter Notebook",
+      "created": "2020-12-16",
+      "updated": "2026-03-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/Karloeb0/status/2132977757197905929"
+      ],
+      "fetched_at": "2026-12-16T15:07:00.965336+00:00",
+      "path": "entries/eval/openai-clip.md",
+      "summary": "公式READMEによると、CLIPは画像とテキストのペアで学習したニューラルネットワークで、画像に対して自然言語の候補文との関連度を予測する。READMEにはCIFAR-100のクラス名を候補にしたゼロショット予測例もある。READMEはImageNetのゼロショット評価で元のResNet50に匹敵したと報告しているが"
     },
     {
       "name": "Lighthouse",
@@ -41961,6 +42072,37 @@
       "summary": "画像生成・編集の処理をノードで接続し、ワークフローとして再利用できる。公式テンプレートにはP-H3-Imageで参照画像を編集する例がある。[公式編集テンプレート](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_p_h"
     },
     {
+      "name": "Segment Anything (SAM)",
+      "genre": "image-gen",
+      "url": "https://github.com/facebookresearch/segment-anything",
+      "repo": "facebookresearch/segment-anything",
+      "license": "Apache-2.0",
+      "stars": 55253,
+      "language": "Jupyter Notebook",
+      "created": "2023-03-23",
+      "updated": "2024-09-18",
+      "forks": 6420,
+      "open_issues": 608,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 18751,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/Karloeb0/status/2132977757197905929"
+      ],
+      "fetched_at": "2026-12-16T15:05:03.483625+00:00",
+      "path": "entries/image-gen/facebookresearch-segment-anything.md",
+      "summary": "画像内の対象を点や矩形などの入力プロンプトに基づいてマスク化できます。入力プロンプトなしで画像内の全対象のマスクを生成する方法や、コマンドラインから画像またはフォルダーを処理する方法もREADMEに記載されています。"
+    },
+    {
       "name": "Upscayl",
       "genre": "image-gen",
       "url": "https://github.com/upscayl/upscayl",
@@ -42025,6 +42167,37 @@
       "summary": "READMEでは、テキストからの画像生成、プロンプトやキャンバスを使った画像編集、背景除去、画像レイヤーの2D合成、背景・前景・小道具を使った3D合成、画像からの3Dメッシュ作成、キャラクターのポーズ設定、シーンのブロッキングなどを紹介している。複数の画像モデルを選べると説明している。これらはREADME上の機能説明で"
     },
     {
+      "name": "GFPGAN",
+      "genre": "image-gen",
+      "url": "https://github.com/TencentARC/GFPGAN",
+      "repo": "TencentARC/GFPGAN",
+      "license": "unknown",
+      "stars": 37728,
+      "language": "Python",
+      "created": "2021-03-19",
+      "updated": "2024-07-26",
+      "forks": 6283,
+      "open_issues": 406,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5467,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果の説明はリポジトリ作者の記述であり、独立した実測結果ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/Karloeb0/status/2132977757197905929"
+      ],
+      "fetched_at": "2026-12-16T15:06:00.183579+00:00",
+      "path": "entries/image-gen/tencentarc-gfpgan.md",
+      "summary": "公式READMEは、事前学習済み顔GANの事前情報を利用して、実世界の劣化した顔画像を復元することを目的とするアルゴリズムと説明している。また、Real-ESRGANを導入すると背景など非顔領域も強調できるとしている。これらは作者の説明で、独立した性能検証ではない。"
+    },
+    {
       "repo": "xinntao/Real-ESRGAN",
       "name": "Real-ESRGAN",
       "genre": "image-gen",
@@ -42056,6 +42229,37 @@
       "last_release_at": "2022-09-20",
       "path": "entries/image-gen/xinntao-real-esrgan.md",
       "summary": "一般画像向けの学習済みモデルで画像を4倍に拡大できる。公式リポジトリはアニメ動画向けのモデルも案内している。 [公式README](https://raw.githubusercontent.com/xinntao/Real-ESRGAN/master/README.md)"
+    },
+    {
+      "name": "ControlNet",
+      "genre": "image-gen",
+      "url": "https://github.com/lllyasviel/ControlNet",
+      "repo": "lllyasviel/ControlNet",
+      "license": "Apache-2.0",
+      "stars": 34180,
+      "language": "Python",
+      "created": "2023-02-01",
+      "updated": "2024-02-25",
+      "forks": 3006,
+      "open_issues": 462,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 125281,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/Karloeb0/status/2132977757197905929"
+      ],
+      "fetched_at": "2026-12-16T15:04:04.944872+00:00",
+      "path": "entries/image-gen/lllyasviel-controlnet.md",
+      "summary": "公式READMEはControlNetを、拡散モデルに追加条件を与えて制御するニューラルネットワーク構造として説明しています。Stable Diffusion 1.5向けの例として、Cannyエッジ、直線、HED境界、スクリブル、人物ポーズ、セマンティックセグメンテーション、深度、法線マップなどを入力条件にしたGrad"
     },
     {
       "name": "InvokeAI",
@@ -43374,6 +43578,37 @@
       "fetched_at": "2026-12-13T18:22:58.898663+00:00",
       "path": "entries/image-gen/sirioberati-gradient-descent-for-a-face.md",
       "summary": "READMEでは、1枚の写真を目標に、位置・大きさ・角度・色・強さを持つブロブを描画し、誤差が小さくなるよう勾配降下法で調整する仕組みを説明しています。学習済みの記録をWebGLページで再生できます。3D回転表示の深度はブロブから学習したものではなく、単一写真からDepth Anything V2 Smallが推定する"
+    },
+    {
+      "name": "Diffusers.js",
+      "genre": "image-gen",
+      "url": "https://github.com/huggingface/diffusers.js",
+      "repo": "huggingface/diffusers.js",
+      "license": "Apache-2.0",
+      "stars": 104,
+      "language": "TypeScript",
+      "created": "2023-05-23",
+      "updated": "2026-12-15",
+      "forks": 12,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 416,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べるDreamLiteおよびFLUX.3 Kleinの速度比較、モデル重みの容量、初回実行後のキャッシュ挙動、プライバシー・オフライン利用に関する効果は、添付の公式READMEでは確認できていない。ブラウザーでの利用にはHTTPSまたはlocalhost、WebGPU対応ブラウザーが必要で、初回に数GBの重みをダウンロードする場合がある。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ll685998568638/status/2133125520070263215"
+      ],
+      "fetched_at": "2026-12-16T15:09:28.847352+00:00",
+      "path": "entries/image-gen/huggingface-diffusers.js.md",
+      "summary": "公式READMEによると、Diffusers.jsはHugging Face DiffusersのAPIをJavaScriptで提供し、WebGPUを使ってブラウザー内で拡散モデルを実行する。対応例として、FLUX.2 Klein、DreamLite Mobile、Ideogram 4.6による画像生成、Qwen-Im"
     },
     {
       "name": "H3 Image MLX",
@@ -57873,6 +58108,25 @@
       "summary": "配布者によると、テキスト・画像・動画を入力できるネイティブマルチモーダルMoEモデルで、総パラメータ数560B、トークンあたりの有効パラメータ数25B、コンテキスト長は最大1Mトークン。配布者はコーディング、科学ワークフロー、文書処理のベンチマーク結果も報告しているが、独立実測としては確認していない。"
     },
     {
+      "name": "Llama App",
+      "genre": "model-serving",
+      "url": "https://llama.app/",
+      "pricing": "free",
+      "pricing_detail": "公式サイトはWindows 11アプリをFreeと表示。Macアプリもサイト上で無料ダウンロードとして案内。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121725874231706062"
+      ],
+      "fetched_at": "2026-12-17T00:17:37+09:00",
+      "path": "links/model-serving/llama.app-llama-app.md",
+      "summary": "llama.cppを使って、MacまたはWindows PC上でオープンモデルを実行し、ローカルでチャットや他アプリからの利用を行うデスクトップアプリ。公式ドキュメントにはLinuxまたはCLI専用向けのインストール方法もある。"
+    },
+    {
       "name": "LongCat-2.5-W4A4",
       "genre": "model-serving",
       "url": "https://huggingface.co/meituan-longcat/LongCat-2.5-W4A4",
@@ -65703,6 +65957,35 @@
       "fetched_at": "2026-12-15T23:36:12.501426+00:00",
       "path": "entries/other/pyannote-pyannote-audio.md",
       "summary": "話者ダイアライゼーションを行うPythonツールキット。事前学習済みパイプラインを使い、音声中の話者ごとの発話区間を出力できる。README記載のベンチマークや性能評価はプロジェクト側の報告であり、ここで独立検証したものではない。"
+    },
+    {
+      "name": "Grounding DINO",
+      "genre": "other",
+      "url": "https://github.com/IDEA-Research/GroundingDINO",
+      "repo": "IDEA-Research/GroundingDINO",
+      "stars": 10806,
+      "forks": 1097,
+      "open_issues": 327,
+      "size_kb": 13120,
+      "language": "Python",
+      "created": "2023-03-09",
+      "updated": "2024-08-12",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Karloeb0/status/2132977757197905929"
+      ],
+      "fetched_at": "2026-12-16T15:05:15.134983+00:00",
+      "path": "entries/other/idea-research-groundingdino.md",
+      "summary": "テキストに基づくオープンセット物体検出を行うPyTorch実装。READMEではStable Diffusionとの画像編集連携も紹介されている。"
     },
     {
       "name": "ytDownloader",
@@ -82942,6 +83225,30 @@
       "fetched_at": "2026-12-15T07:22:25Z",
       "path": "models/other/nvidia-nvidia-nemotron-3.5-bolt-e2b-2gb.md",
       "summary": "NVIDIAの説明では、Gemma-4-E2B-itを追加事後学習したテキスト入出力モデルで、複数ターンのツール利用、指示追従、入力へのグラウンディングを強化し、ローカルの音声・デバイスアシスタントや組み込み用途を想定しています。これは提供者による説明で、独立した性能確認ではありません。"
+    },
+    {
+      "name": "NVIDIA Nemotron 3.5 Decision 8B BF16",
+      "genre": "other",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "model": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "license": "openmdw-1.1",
+      "downloads": 1777,
+      "likes": 71,
+      "created": "2026-11-06",
+      "updated": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Transformers 5.23.0以降、PyTorch、CUDA GPUが必要。公式例ではBF16重みに約17 GBと推論オーバーヘッド分のGPUメモリを見込む。投稿の「128K」はモデルカードに記載された上限と一致する。スループット用の共有状態レイアウトでは予測が変わり精度が下がる場合があると公式資料が説明している。投稿にある用途・効果は投稿者の説明であり、特定ワークロードでの効果は未確認。",
+      "type": "model",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/logang2008/status/2133125072974119233"
+      ],
+      "fetched_at": "2026-12-16T15:15:48Z",
+      "path": "models/other/nvidia-nvidia-nemotron-3.5-decision-8b-bf16.md",
+      "summary": "テキストまたはJSONの状態と質問を入力し、候補選択（choice）、真偽（noul）、順序尺度のスコア（score）を返す意思決定モデル。各質問の選択肢について確率を出し、文章を生成しない。モデルカードは、分類・トリアージ、モデルやツールの選択、ゲーティングなどを用途例として挙げる。これらは用途の説明であり、個別タス"
     },
     {
       "name": "Nex-N3-266B-Base",
