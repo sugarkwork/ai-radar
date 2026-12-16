@@ -1,5 +1,5 @@
 {
-  "count": 3525,
+  "count": 3531,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23810,6 +23810,24 @@
       "path": "articles/2026-11-17-author-weight-space-programming-doesn-t-need-transformers.md"
     },
     {
+      "name": "Weight-Space Reading",
+      "genre": "article",
+      "url": "https://alphaxiv.org/abs/2611.weight-space-reading-language-models",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された精度・比較結果は論文著者の報告であり、独立した再現確認ではない。実験は限られたモデル・編集条件で行われ、著者も小規模なサンプル、実行間変動を含まない信頼区間などの制約を記載している。",
+      "type": "article",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121773186425487804"
+      ],
+      "fetched_at": "2026-12-16T21:37:47.483567+00:00",
+      "path": "articles/2026-11-13-author-weight-space-reading.md"
+    },
+    {
       "name": "Weight-space programming: editing Qwen3.5 into a top Pac-Man decision model",
       "genre": "article",
       "url": "https://opper.ai/blog/jevlar-weight-space-programming",
@@ -37310,6 +37328,37 @@
       "summary": "Claude CodeとCodexのセッション間で名前を指定してメッセージを送り、配信状態や応答を確認できる。近くのセッション一覧、応答待ち、履歴参照、セッション起動、複数マシン間の接続にも対応する。READMEによると、Claude Codeでは組み込みのクロスセッション受信経路を使い、Codexではpeer経由で起"
     },
     {
+      "name": "tvclaude",
+      "genre": "coding-agent",
+      "url": "https://github.com/runvnc/tvclaude",
+      "repo": "runvnc/tvclaude",
+      "license": "MIT",
+      "stars": 13,
+      "language": "C++",
+      "created": "2026-11-14",
+      "updated": "2026-11-28",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 37,
+      "size_kb": 1323,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121781479802036657"
+      ],
+      "fetched_at": "2026-12-16T21:41:07.116300+00:00",
+      "path": "entries/coding-agent/runvnc-tvclaude.md",
+      "summary": "Turbo Vision風のデスクトップ上でClaude CodeやAntigravity CLI（agy）のセッションを複数のウィンドウとして扱う。ウィンドウのタイル表示・カスケード表示、複数ワークスペース、セッション一覧や状態表示、テーマ変更、会話の再開に対応するとREADMEに記載されている。デスクトップの状態は"
+    },
+    {
       "repo": "davekiss/mods",
       "name": "davekiss/mods（leaks）",
       "genre": "coding-agent",
@@ -39406,6 +39455,37 @@
       "fetched_at": "2026-12-03T00:20:55.012788+00:00",
       "path": "entries/eval/jasontitus-dsv41-loop-eval.md",
       "summary": "DeepSeek-V4.1-Flash-1017向けに、ループ推論アダプターを使った推論と評価を行うキット。READMEではApple Silicon向けsushiとNVIDIA CUDA向けvLLMの2経路、およびLiveCodeBench v6の問題セットを使う評価手順を案内している。ループ推論による品質・性能向上"
+    },
+    {
+      "name": "wsr: weight-space reading and programming",
+      "genre": "eval",
+      "url": "https://github.com/suayptalha/wsr",
+      "repo": "suayptalha/wsr",
+      "stars": 55,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 325,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-11-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 2,
+      "commits_90d": 11,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121773186425487804"
+      ],
+      "fetched_at": "2026-12-16T21:37:46.253673+00:00",
+      "path": "entries/eval/suayptalha-wsr.md",
+      "summary": "READMEによると、モデルの重み編集について、編集後のモデルを実行して得た結果と、重みを読むエージェントによる効果予測を比較する評価ハーネスです。重みを直接編集するreading、writing、programの各機能も説明されています。これらはREADMEに記載された機能説明で、独立した実測結果ではありません。"
     },
     {
       "name": "Armor",
@@ -52819,6 +52899,37 @@
       "fetched_at": "2026-12-06T05:37:29.171178+00:00",
       "path": "entries/mcp-server/kuraneko1-gemini-desktop-commander-mcp.md",
       "summary": "READMEによると、自宅マシン上のDesktop CommanderをGeminiのカスタムMCPアプリとして接続する。Desktop Commanderはファイル操作・ターミナル実行を提供し、Python標準ライブラリのみを使うOAuthプロキシを介して接続する構成。投稿者は、自宅PCをGeminiのWeb版・アプ"
+    },
+    {
+      "name": "DCC Buddy for Blender",
+      "genre": "mcp-server",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-blender",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「200以上のツール」、Claude Desktop対応、独自スキルフォルダーの追加方法は、添付READMEで確認できなかった。",
+      "repo": "dcc-mcp/dcc-mcp-blender",
+      "stars": 86,
+      "forks": 18,
+      "open_issues": 14,
+      "size_kb": 27393,
+      "language": "Python",
+      "created": "2026-04-12",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 50,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/dextune/status/2133011729760039085"
+      ],
+      "fetched_at": "2026-12-16T21:36:07.592934+00:00",
+      "path": "entries/mcp-server/dcc-mcp-dcc-mcp-blender.md",
+      "summary": "公式READMEによると、Blender内で動作するアドオンを通じて、MCP対応クライアントからメッシュ編集、マテリアル設定、シーンのレンダリングを行える。READMEにはBlenderのシーンを調べるエージェントへの依頼例もある。"
     },
     {
       "name": "Oxylabs Web API — MCP Server",
@@ -76657,6 +76768,37 @@
       "summary": "ブラウザーで高詳細・高精度の3DエンジニアリングモデルやBIMモデルを表示するJavaScript SDK。Viewerとプラグインを使ってビューアをカスタマイズ・拡張できる。READMEではXKTのほか、CityJSON、glTF、LAZ、OBJを読み込む例が挙げられている。"
     },
     {
+      "name": "OpenGlobus",
+      "genre": "other",
+      "url": "https://github.com/openglobus/openglobus",
+      "repo": "openglobus/openglobus",
+      "license": "Apache-2.0",
+      "stars": 967,
+      "language": "TypeScript",
+      "created": "2013-08-16",
+      "updated": "2026-12-16",
+      "forks": 136,
+      "open_issues": 28,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 196439,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/dextune/status/2121777705469571584"
+      ],
+      "fetched_at": "2026-12-16T21:38:48.038629+00:00",
+      "path": "entries/other/openglobus-openglobus.md",
+      "summary": "公式READMEによると、OpenGlobusはWebGLを使い、惑星から蜂ほどのスケールまで対話型3D地図と地理空間データを表示するTypeScript/JavaScriptライブラリです。高解像度の地形プロバイダー、画像レイヤー、数千の3Dオブジェクトの描画、ジオメトリ計測ツールをサポートすると説明されています。"
+    },
+    {
       "name": "MAVSDK",
       "genre": "other",
       "url": "https://github.com/mavlink/MAVSDK",
@@ -79659,6 +79801,37 @@
       "fetched_at": "2026-12-02T05:16:09.205132+00:00",
       "path": "entries/other/nyanshiba-muse-tan.md",
       "summary": "READMEによると、custom.x_threadとx_post_fetchは、ブラウザ・ログイン・APIキーなしで公開X投稿、スレッド、返信、引用、ノート、記事全文を読むためのコネクタとスキルです。Python標準ライブラリのみの単一ファイルとしてCLIでも利用できます。別のcustom.instagram_med"
+    },
+    {
+      "name": "FlowPick",
+      "genre": "other",
+      "url": "https://github.com/ezwebtools/flowpick",
+      "repo": "ezwebtools/flowpick",
+      "license": "MIT",
+      "stars": 290,
+      "language": "TypeScript",
+      "created": "2026-03-30",
+      "updated": "2026-12-09",
+      "forks": 24,
+      "open_issues": 1,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 6567,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・対応ブラウザーは作者の説明であり、独立した動作確認は未実施。元投稿にあるBilibili、抖音、小紅書、微博での対応、および自動結合・MP4変換は、確認できたREADMEの範囲では確認できない。",
+      "type": "repo",
+      "added": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121779969810379169"
+      ],
+      "fetched_at": "2026-12-16T21:40:01.662182+00:00",
+      "path": "entries/other/ezwebtools-flowpick.md",
+      "summary": "公式READMEでは、Chrome・Edge・Firefox向けのブラウザー拡張機能として、ウェブページ上の動画・音声・画像・HLS/DASHなどのストリームを検出し、パネル内でプレビュー、複数項目の一括ダウンロード、URLコピーを行えると説明されている。M3U8/DASHのマニフェスト解析、フィルター、タブごとの検出"
     },
     {
       "name": "pixora-icons",
