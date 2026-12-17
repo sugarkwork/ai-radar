@@ -1458,17 +1458,17 @@
     },
     "alexhegit/h3-hip.c": {
       "archived": false,
-      "commit_cadence": "daily",
-      "commits_30d": 21,
+      "commit_cadence": "weekly",
+      "commits_30d": 19,
       "commits_90d": 100,
-      "fetched_at": "2026-12-16T17:38:18Z",
+      "fetched_at": "2026-12-17T18:38:10Z",
       "forks": 3,
       "last_release": "v0.21.0",
       "last_release_at": "2026-11-18",
       "open_issues": 8,
-      "size_kb": 44360,
+      "size_kb": 44554,
       "stars": 25,
-      "updated": "2026-12-16"
+      "updated": "2026-12-17"
     },
     "alexhegit/h3-spark.c": {
       "archived": false,
@@ -10083,16 +10083,16 @@
     "guaguastandup/zotero-pdf2zh": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 87,
+      "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-16T17:38:14Z",
+      "fetched_at": "2026-12-17T18:38:07Z",
       "forks": 318,
-      "last_release": "v4.3.3",
-      "last_release_at": "2026-12-15",
-      "open_issues": 55,
-      "size_kb": 147338,
-      "stars": 8911,
-      "updated": "2026-12-15"
+      "last_release": "v4.3.5",
+      "last_release_at": "2026-12-17",
+      "open_issues": 56,
+      "size_kb": 147722,
+      "stars": 8928,
+      "updated": "2026-12-17"
     },
     "guillaumeblanc/ozz-animation": {
       "archived": false,
@@ -10211,13 +10211,13 @@
       "commit_cadence": "daily",
       "commits_30d": 54,
       "commits_90d": 100,
-      "fetched_at": "2026-12-16T17:38:32Z",
-      "forks": 823,
+      "fetched_at": "2026-12-17T18:38:22Z",
+      "forks": 824,
       "last_release": "v2.10.7",
       "last_release_at": "2026-12-08",
       "open_issues": 299,
-      "size_kb": 116385,
-      "stars": 13722,
+      "size_kb": 116389,
+      "stars": 13724,
       "updated": "2026-12-16"
     },
     "hamsanders/soundbox": {
@@ -10393,14 +10393,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-16T17:38:35Z",
+      "fetched_at": "2026-12-17T18:38:26Z",
       "forks": 528,
       "last_release": "v0.45.3",
       "last_release_at": "2026-12-15",
       "open_issues": 58,
-      "size_kb": 66508,
-      "stars": 4688,
-      "updated": "2026-12-16"
+      "size_kb": 67174,
+      "stars": 4697,
+      "updated": "2026-12-17"
     },
     "harry0703/moneyprinterturbo": {
       "archived": false,
@@ -10421,14 +10421,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-16T17:38:39Z",
-      "forks": 3719,
+      "fetched_at": "2026-12-17T18:38:30Z",
+      "forks": 3717,
       "last_release": "slides-latest",
       "last_release_at": "2026-05-11",
       "open_issues": 4,
-      "size_kb": 5208772,
-      "stars": 30503,
-      "updated": "2026-12-16"
+      "size_kb": 5248990,
+      "stars": 30535,
+      "updated": "2026-12-17"
     },
     "hasaneyldrm/exercises-dataset": {
       "archived": false,
@@ -10491,14 +10491,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-16T17:38:43Z",
-      "forks": 6515,
+      "fetched_at": "2026-12-17T18:38:33Z",
+      "forks": 6521,
       "last_release": "v0.46.0",
       "last_release_at": "2026-12-09",
-      "open_issues": 353,
-      "size_kb": 116028,
-      "stars": 82169,
-      "updated": "2026-12-16"
+      "open_issues": 382,
+      "size_kb": 117644,
+      "stars": 82224,
+      "updated": "2026-12-17"
     },
     "heartleo/zlib": {
       "archived": false,
@@ -10687,14 +10687,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-16T17:38:49Z",
+      "fetched_at": "2026-12-17T18:38:38Z",
       "forks": 226,
       "last_release": "v4.6.2",
       "last_release_at": "2026-12-15",
       "open_issues": 24,
-      "size_kb": 52179,
-      "stars": 4158,
-      "updated": "2026-12-16"
+      "size_kb": 52182,
+      "stars": 4180,
+      "updated": "2026-12-17"
     },
     "hieunc229/mailflare": {
       "archived": false,
@@ -10827,14 +10827,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-16T18:08:13Z",
-      "forks": 6510,
+      "fetched_at": "2026-12-17T18:38:42Z",
+      "forks": 6518,
       "last_release": "v0.1.20",
       "last_release_at": "2026-12-02",
-      "open_issues": 30,
-      "size_kb": 111623,
-      "stars": 40126,
-      "updated": "2026-12-16"
+      "open_issues": 32,
+      "size_kb": 115043,
+      "stars": 40187,
+      "updated": "2026-12-17"
     },
     "hkustdial/datamagic": {
       "archived": false,
@@ -10883,14 +10883,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-16T18:08:17Z",
+      "fetched_at": "2026-12-17T18:38:46Z",
       "forks": 504,
       "last_release": "v9.5.0",
       "last_release_at": "2026-12-10",
-      "open_issues": 21,
-      "size_kb": 74566,
-      "stars": 8462,
-      "updated": "2026-12-16"
+      "open_issues": 15,
+      "size_kb": 76456,
+      "stars": 8472,
+      "updated": "2026-12-17"
     },
     "hoochanlon/fq-book": {
       "archived": false,
@@ -13417,13 +13417,13 @@
       "commit_cadence": "daily",
       "commits_30d": 39,
       "commits_90d": 39,
-      "fetched_at": "2026-12-16T17:38:21Z",
+      "fetched_at": "2026-12-17T18:38:14Z",
       "forks": 16,
       "last_release": "v0.1.1",
       "last_release_at": "2026-12-02",
       "open_issues": 2,
       "size_kb": 84912,
-      "stars": 220,
+      "stars": 224,
       "updated": "2026-12-15"
     },
     "kkk-bot/howtogetalong": {
@@ -13711,13 +13711,13 @@
       "commit_cadence": "daily",
       "commits_30d": 32,
       "commits_90d": 32,
-      "fetched_at": "2026-12-16T17:38:24Z",
+      "fetched_at": "2026-12-17T18:38:17Z",
       "forks": 18,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 0,
       "size_kb": 459,
-      "stars": 207,
+      "stars": 208,
       "updated": "2026-12-10"
     },
     "kusuriya-labs/shelf": {
@@ -14465,16 +14465,16 @@
     "lili-luo/dsh-plugin-bundle": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 27,
-      "commits_90d": 43,
-      "fetched_at": "2026-12-16T18:08:21Z",
+      "commits_30d": 41,
+      "commits_90d": 57,
+      "fetched_at": "2026-12-17T18:38:49Z",
       "forks": 43,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 0,
-      "size_kb": 1631,
-      "stars": 371,
-      "updated": "2026-12-15"
+      "size_kb": 1883,
+      "stars": 373,
+      "updated": "2026-12-17"
     },
     "lilinji/english": {
       "archived": false,
@@ -20078,16 +20078,16 @@
     },
     "penglonghuang/chinese-novelist-skill": {
       "archived": false,
-      "commit_cadence": "daily",
-      "commits_30d": 20,
+      "commit_cadence": "weekly",
+      "commits_30d": 17,
       "commits_90d": 54,
-      "fetched_at": "2026-12-16T17:38:30Z",
-      "forks": 877,
+      "fetched_at": "2026-12-17T18:38:20Z",
+      "forks": 881,
       "last_release": "v2.4.0",
       "last_release_at": "2026-11-24",
       "open_issues": 9,
       "size_kb": 1818,
-      "stars": 6445,
+      "stars": 6484,
       "updated": "2026-12-04"
     },
     "penpot/penpot": {
