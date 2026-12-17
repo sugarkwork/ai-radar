@@ -25,6 +25,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: xhirakuma の投稿](https://x.com/xhirakuma/status/2121754252364452014)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/drawcall/Proton>。
+- [X: wquguru の投稿](https://x.com/wquguru/status/2121822793604141170)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: wquguru の投稿](https://x.com/wquguru/status/2121822634208039231)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2121821237987221718)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/wquguru/status/2121802677130822108>。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2121815473033789799)
@@ -170,6 +174,8 @@
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/nerfstudio-project/nerfstudio>。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/alicevision/Meshroom>。
+- [X: jammaru_lab の投稿](https://x.com/jammaru_lab/status/2133533652281971051)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: j4kcdq の投稿](https://x.com/j4kcdq/status/2133045943285240171)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: iHamadFahad7 の投稿](https://x.com/iHamadFahad7/status/2120497992373240301)
@@ -428,6 +434,12 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: AKhomssi の投稿](https://x.com/AKhomssi/status/2132721818696032572)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121823011691200518)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121823010042859795)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121823008503542240)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: AIExplorerTim の投稿](https://x.com/AIExplorerTim/status/2121805899002179644)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
