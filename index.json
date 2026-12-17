@@ -1,5 +1,5 @@
 {
-  "count": 3610,
+  "count": 3611,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -60416,6 +60416,30 @@
       "fetched_at": "2026-12-15T08:22:37.558126+00:00",
       "path": "models/model-serving/unsloth-minimax-m3.1-flash-gguf.md",
       "summary": "MiniMaxのM3.1-FlashをGGUF形式で量子化したモデル。モデルカードは、テキスト・画像・動画を入力しテキストを出力するマルチモーダルMoEモデルと説明している。llama.cppでローカルのOpenAI互換サーバーを起動する手順も掲載されている。"
+    },
+    {
+      "name": "Mistral 5 Nano Preview (NemoChonk 95B)",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "license": "other",
+      "downloads": 0,
+      "likes": 703,
+      "created": "2026-12-16",
+      "updated": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード記載の性能・対応ハードウェア・ベンチマークは提供者の説明。独立した実行・再現性は確認していない。投稿者によるQwen4とのAttention方式およびKVキャッシュ使用量の比較は一次資料で確認できず、比較条件も不明。ライセンスはHugging Faceのメタデータで「other」、モデルカード上の名称は「Mistral 5 Ecosystem Open-Weight License」。利用条件の詳細はLICENSE.mdを確認すること。",
+      "type": "model",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/jyohukuchan/status/2133602978028544196"
+      ],
+      "fetched_at": "2026-12-17T23:18:34Z",
+      "path": "models/model-serving/mistralai-nemochonk-nano-95b-a7b-preview.md",
+      "summary": "モデルカードでは、95.2B総パラメータ・6.7BアクティブパラメータのMoEモデルで、テキストと画像を入力しテキストを出力すると説明されている。コンテキスト長は最大1Mトークン、推論 effort は low / high / max。開発元はチャット、コード生成、要約、翻訳、長文・agentic workflowな"
     },
     {
       "name": "Mubit-Qwen4-35B-A3B-NGram-Memory-512",
