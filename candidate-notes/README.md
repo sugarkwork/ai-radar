@@ -57,6 +57,14 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: theaisignal12 の投稿](https://x.com/theaisignal12/status/2133472687854870611)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121816050350358957)
+  - 元画像を確認できず、画像内の内容は未検証です。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/tetumemo/status/2118845693830041957>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121815736758993161)
+  - 元画像を確認できず、画像内の内容は未検証です。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121815734603182480)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121815500120609176)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121815488208818202)
@@ -81,6 +89,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2133169879696179546)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: sripathiteja4 の投稿](https://x.com/sripathiteja4/status/2120502538453832136)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: smitezy の投稿](https://x.com/smitezy/status/2121717653656011055)
   - 元画像を確認できず、画像内の内容は未検証です。
 - [X: sharp_maker の投稿](https://x.com/sharp_maker/status/2121799341103009895)
@@ -107,6 +117,8 @@
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121725409725481185)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: noshipu の投稿](https://x.com/noshipu/status/2121784565341798668)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: nodenodenode1 の投稿](https://x.com/nodenodenode1/status/2121816466018238569)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121806809900224973)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -291,6 +303,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121721081891566001)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: RakuennoKyouryu の投稿](https://x.com/RakuennoKyouryu/status/2121816203148791992)
+  - 元画像を確認できず、画像内の内容は未検証です。
 - [X: PigeonDeskAI の投稿](https://x.com/PigeonDeskAI/status/2133414617258856662)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: OrcaCyberHQ の投稿](https://x.com/OrcaCyberHQ/status/2133098286160445839)
@@ -366,7 +380,11 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ChatGPT の投稿](https://x.com/ChatGPT/status/2130424188087533570)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: CPMATOMACTIVITY の投稿](https://x.com/CPMATOMACTIVITY/status/2133472386309832806)
+  - 公開に必須の根拠がそろっていません。
 - [X: BrianRoemmele の投稿](https://x.com/BrianRoemmele/status/2132984373666623995)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2121816206646845552)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: AkadexCrypto の投稿](https://x.com/AkadexCrypto/status/2120494205201949135)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
