@@ -1,5 +1,5 @@
 {
-  "count": 3609,
+  "count": 3610,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -76799,6 +76799,37 @@
       "fetched_at": "2026-12-10T10:27:03.019099+00:00",
       "path": "entries/other/mactools-app-mactools.md",
       "summary": "READMEでは、macOSメニューバーから使うネイティブアプリとして、プラグインの選択、カスタムパネル、ワークフロー、アクション検索を説明しています。機能一覧には、ディスプレイ調整、ファン管理、システム監視、クリップボード履歴、カレンダーなどが挙げられています。"
+    },
+    {
+      "name": "3DWorld",
+      "genre": "other",
+      "url": "https://github.com/fegennari/3DWorld",
+      "repo": "fegennari/3DWorld",
+      "license": "GPL-3.0",
+      "stars": 1463,
+      "language": "C++",
+      "created": "2018-04-08",
+      "updated": "2026-12-17",
+      "forks": 119,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 742772,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "大容量モデルの一部はリポジトリに含まれず、参照するシーン設定が完全に動作しない場合があります。Linux向けビルドは実験的とされ、追加の調整が必要な場合があります。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/dextune/status/2121853203432284383"
+      ],
+      "fetched_at": "2026-12-17T21:12:57.481243+00:00",
+      "path": "entries/other/fegennari-3dworld.md",
+      "summary": "READMEでは、地形・植生・都市・建物の内外を含むプロシージャル生成、リアルタイム編集可能なボクセル地形、人物・車・動物のAI行動と経路探索、天候を伴う昼夜サイクルなどを機能として挙げています。FPS「smiley killer」などのゲームモードも含まれます。"
     },
     {
       "name": "ZigZag",

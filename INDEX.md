@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3609 件 — リポジトリ 2531, リンク集 166, 記事 629, モデル 267, プロンプト 16 / ⚑ 要確認 3147 件
+収録 3610 件 — リポジトリ 2532, リンク集 166, 記事 629, モデル 267, プロンプト 16 / ⚑ 要確認 3148 件
 
-## リポジトリ（2531）
+## リポジトリ（2532）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（763）
+### その他（764）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -495,6 +495,7 @@
 | [Sakuga VFX](entries/other/finktheartist-sakuga-vfx.md) ⚑ | 1,481 | 148 | 週次 | 4 | 2026-11-28 | 2026-12-06 | 2026-12-17 | MIT |
 | [OpenTESArena](entries/other/afritz1-opentesarena.md) ⚑ | 1,473 | 94 | 毎日 | 65 | 2026-12-09 | 2026-12-09 | 2026-12-17 | MIT |
 | [MacTools](entries/other/mactools-app-mactools.md) ⚑ | 1,465 | 86 | 毎日 | 37 | 2026-12-07 | 2026-12-10 | 2026-12-17 | GPL-3.0 |
+| [3DWorld](entries/other/fegennari-3dworld.md) ⚑ | 1,463 | 119 | 毎日 | 100+ | 2026-12-17 | 2026-12-17 | 2026-12-17 | GPL-3.0 |
 | [ZigZag](entries/other/simpsoka-zigzag.md) ⚑ | 1,435 | 131 | 毎日 | 100+ | 2026-12-12 | 2026-12-13 | 2026-12-17 | Apache-2.0 |
 | [Motion Video Kit](entries/other/echris6-motion-video-kit.md) ⚑ | 1,413 | 126 | 月次 | 0 | 2026-10-14 | 2026-11-16 | 2026-12-17 | MIT |
 | [LocalThings](entries/other/mbillow-localthings.md) ⚑ | 1,383 | 141 | 毎日 | 100+ | 2026-11-15 | 2026-11-17 | 2026-12-17 | MIT |
@@ -6729,6 +6730,7 @@
 - [Sakuga VFX](entries/other/finktheartist-sakuga-vfx.md) — unverified / 作者はheadless Chromiumでの確認を報告していますが、Safari・Firefox・実機スマートフォン・スクリーンリーダーでは未確認と記載しています。エフェクト用canvasは最前面に表示され、モーダルやsticky headerに重なる場合があります。
 - [OpenTESArena](entries/other/afritz1-opentesarena.md) — unverified / 公式READMEの記載に基づくナレッジ記事。実用性や手順の再現性は独立確認していない。ゲーム本編のアセットは配布されず、別途入手が必要。
 - [MacTools](entries/other/mactools-app-mactools.md) — unverified / 投稿にある「SwiftUI + AppKitで開発」「数十項目」という記述は、添付READMEでは確認できない。READMEのリポジトリ本文と、そこに記載されたリリース・ダウンロード先の所有者表記も異なる（mactools-app / ggbond268）。対象版との関係は添付情報だけでは確定できない。
+- [3DWorld](entries/other/fegennari-3dworld.md) — unverified / 大容量モデルの一部はリポジトリに含まれず、参照するシーン設定が完全に動作しない場合があります。Linux向けビルドは実験的とされ、追加の調整が必要な場合があります。
 - [ZigZag](entries/other/simpsoka-zigzag.md) — unverified / X投稿の11種類のステッチ、素材別プリセット、重なり除去やジャンプステッチ処理の詳細、およびBrother Skitchでの実機テストは、提示されたREADME抜粋では確認できない。READMEにはSkitchへのBluetooth送信対応は記載されている。
 - [Motion Video Kit](entries/other/echris6-motion-video-kit.md) — unverified / スター1366・フォーク121に対し、コミットは90日で7件（作成2026-09-27、最終push 2026-10-14）で、X投稿経由の注目が先行した可能性がある。作例3本の動画・レンダー結果はリポジトリに含まれず（git tree に mp4 等なし）、成果物品質は第三者が確認できない。効果測定・ベンチマークはなく、効果は作者の自己申告の範囲。HyperFrames でのレンダリング（component-lab.html の npx 手順）は当方では未実行。
 - [LocalThings](entries/other/mbillow-localthings.md) — unverified / 一次資料で未確認: 有効性・実行条件。
