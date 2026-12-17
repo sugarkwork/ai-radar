@@ -25,6 +25,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: xhirakuma の投稿](https://x.com/xhirakuma/status/2121754252364452014)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/drawcall/Proton>。
+- [X: wquguru の投稿](https://x.com/wquguru/status/2121821237987221718)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/wquguru/status/2121802677130822108>。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2121815473033789799)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2121809836807688454)
@@ -99,6 +101,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: smitezy の投稿](https://x.com/smitezy/status/2121717653656011055)
   - 元画像を確認できず、画像内の内容は未検証です。
+- [X: skynet_tiantian の投稿](https://x.com/skynet_tiantian/status/2133326798431863262)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: sharp_maker の投稿](https://x.com/sharp_maker/status/2121799341103009895)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -126,6 +130,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: nodenodenode1 の投稿](https://x.com/nodenodenode1/status/2121816466018238569)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: niandwo の投稿](https://x.com/niandwo/status/2133468472692850715)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121806809900224973)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: nayuengin の投稿](https://x.com/nayuengin/status/2133006857606463594)
@@ -239,6 +245,12 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ajeetkrup401 の投稿](https://x.com/ajeetkrup401/status/2133187925261287615)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121819249660272973)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121818983514968418)
+  - 提案された種別と配布先を確認できませんでした。
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/christophedevriese/Qwen3.8-27B-Hessian-Refined-GGUF>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121818982055285022)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121801868724547944)
@@ -296,6 +308,9 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: THORJUNG12 の投稿](https://x.com/THORJUNG12/status/2133026183701045297)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121819228642721856)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121811679012864159)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/elonmusk/status/2121628295234023654>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121804129299259866)
