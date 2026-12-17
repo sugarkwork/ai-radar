@@ -1,5 +1,5 @@
 {
-  "count": 3565,
+  "count": 3575,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4354,6 +4354,35 @@
       "summary": "公式READMEは、Blenderアドオンが体からウェイトを転送し、脚の間・胸部・脇などの問題箇所で追加のウェイトペイントによる平滑化作業をせずに滑らかな結果を得られると説明しています。これはREADMEに記載された機能・効果で、独立した実機検証ではありません。"
     },
     {
+      "name": "Live2D Forge",
+      "genre": "3d-motion",
+      "url": "https://github.com/pengx17/live2d-forge",
+      "repo": "pengx17/live2d-forge",
+      "license": "MIT",
+      "stars": 508,
+      "language": "JavaScript",
+      "created": "2026-12-02",
+      "updated": "2026-12-17",
+      "forks": 50,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 54918,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2132994113536495944"
+      ],
+      "fetched_at": "2026-12-17T05:27:03.724725+00:00",
+      "path": "entries/3d-motion/pengx17-live2d-forge.md",
+      "summary": "READMEによると、キャラクター画像1枚からK2D2形式のWebGPU Live2Dアバターを作成する。画像の前処理、レイヤー生成、バンドルのコンパイル、7項目の検証、WebGPUステージでの確認・公開に対応する。"
+    },
+    {
       "name": "Make-It-Animatable",
       "genre": "3d-motion",
       "url": "https://github.com/jasongzy/Make-It-Animatable",
@@ -5020,6 +5049,37 @@
       "fetched_at": "2026-11-28T19:32:14.248460+00:00",
       "path": "entries/3d-motion/arekejoker-sprite-turntable.md",
       "summary": "正面のキャラクター画像を出発点に、360°水平回転の透明PNGを72枚作り、ブラウザーでドラッグ回転・スクロール拡大できる展示ページにする構成です。README記載の完成品は、72枚を内包したオフラインHTMLと、透明PNG一式です。表示は角度に近いPNGを選んでCanvasに描画し、フレーム間の補間は行いません。水平"
+    },
+    {
+      "name": "Blender Game Skills",
+      "genre": "3d-motion",
+      "url": "https://github.com/majidmanzarpour/blender-game-skills",
+      "repo": "majidmanzarpour/blender-game-skills",
+      "license": "MIT",
+      "stars": 269,
+      "language": "Python",
+      "created": "2026-09-24",
+      "updated": "2026-12-03",
+      "forks": 35,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 76,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。手順の実用性・再現性は独立確認していない。READMEの説明と作者の提示する工程・評価方法を記載しており、独立した動作実証ではない。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/AKhomssi/status/2132994113536495944"
+      ],
+      "fetched_at": "2026-12-17T05:25:14.594292+00:00",
+      "path": "entries/3d-motion/majidmanzarpour-blender-game-skills.md",
+      "summary": "READMEによると、Claude Code、Codex、Antigravity向けのAgent Skillsを提供し、Blenderでゲーム用アセットを作成する。掲載スキル「blender-image-to-3d」は、参照画像からキャラクター、建築物、乗り物、小道具などを作り、ブリーフから書き出し・受け入れ確認まで段"
     },
     {
       "name": "ComfyUI-mesh2motion",
@@ -18686,6 +18746,24 @@
       ],
       "fetched_at": "2026-12-06T16:34:33.736538+00:00",
       "path": "articles/2026-11-10-author-claude-blender-pc.md"
+    },
+    {
+      "name": "Claudeのモバイルアプリ利用時にIP・言語・時刻設定を合わせるという投稿",
+      "genre": "article",
+      "url": "https://x.com/wquguru/status/2121802674127642752",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は設定を合わせれば「一切問題ない」と主張しているが、アカウント停止リスクが下がるという効果は独立に確認できていない。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/wquguru/status/2121802674127642752"
+      ],
+      "fetched_at": "2026-12-17T05:29:42.407794+00:00",
+      "path": "articles/2026-11-15-author-claude-ip.md"
     },
     {
       "name": "Claudeは「夢」を見て記憶を直す。Anthropicがエージェント記憶の部品を公開、35万ファイルのwiki化で正答材料は13％から48％へ",
@@ -71544,6 +71622,37 @@
       "summary": "英語学習向けのローカル動画プレイヤー。英語・中国語字幕の表示切替、字幕単位の移動やリピート、字幕翻訳、単語検索、AIによる文の解説、語彙復習用クリップの作成ができるとREADMEに記載されています。内蔵のローカル音声認識モデルで字幕を生成する機能も説明されています。"
     },
     {
+      "name": "iOS Location Spoofer",
+      "genre": "other",
+      "url": "https://github.com/mekos2772/ios-location-spoofer",
+      "repo": "mekos2772/ios-location-spoofer",
+      "license": "AGPL-3.0",
+      "stars": 4628,
+      "language": "JavaScript",
+      "created": "2026-06-30",
+      "updated": "2026-11-27",
+      "forks": 965,
+      "open_issues": 37,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 6837,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は現在も簡単に使えると主張するが、公式READMEは依存するMITM位置情報の脆弱性が塞がれ、iOS新旧を問わず使用不能で保守停止と説明。 公式READMEは、依存するMITM位置情報の脆弱性がAppleに塞がれ、iOSの新旧バージョンとも使用できず、リポジトリは保守停止と説明している。投稿の現行利用可能という説明と矛盾する。README記載の手順は歴史資料として掲載し、現在の実用性は確認できていないものとして扱う。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121804129131487709"
+      ],
+      "fetched_at": "2026-12-17T05:31:15.223630+00:00",
+      "path": "entries/other/mekos2772-ios-location-spoofer.md",
+      "summary": "READMEによると、代理ソフトのHTTPS MITM機能でApple位置情報サービスの応答を書き換え、Wi-Fi・基地局由来のネットワーク位置情報を指定座標に変更するモジュール。GPSハードウェアは変更しない。Shadowrocket、Surge、Loon、Quantumult X、Stash向けファイルを掲載。"
+    },
+    {
       "name": "Create",
       "genre": "other",
       "url": "https://github.com/Creators-of-Create/Create",
@@ -87496,6 +87605,35 @@
       "summary": "LLMの安全性やフィルターを調査するためのプロンプト、プロンプトインジェクションの手法、文脈の枠付けやソーシャルエンジニアリングのパターンを集めた資料。READMEは、収録物の一部が管理者作成で、一部はRedditやDiscordなどから集めたものと説明している。"
     },
     {
+      "name": "AI Visual Prompt Cookbook",
+      "genre": "prompt-design",
+      "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook",
+      "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
+      "license": "MIT",
+      "stars": 990,
+      "language": "HTML",
+      "created": "2026-05-11",
+      "updated": "2026-12-15",
+      "forks": 92,
+      "open_issues": 0,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 59,
+      "size_kb": 556230,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2132994113536495944"
+      ],
+      "fetched_at": "2026-12-17T05:27:46.846684+00:00",
+      "path": "entries/prompt-design/vigozhao-ai-visual-prompt-cookbook.md",
+      "summary": "画像生成用のスタイル指示をstyle.jsonとして整理したライブラリです。READMEではChatGPT、Claude、Nano Banana ProなどのLLM画像生成ワークフローで利用する方法を説明しています。"
+    },
+    {
       "name": "Casting-Workflow",
       "genre": "prompt-design",
       "url": "https://github.com/dama-cyber/Casting-Workflow",
@@ -95587,6 +95725,68 @@
       "summary": "公式READMEは、このリポジトリに動画生成モデルのPyTorch定義、事前学習済み重み、推論・サンプリングコードが含まれると説明しています。単一GPU推論、Gradioサーバー、複数GPU推論、FP8推論の項目も案内されています。"
     },
     {
+      "name": "AnimateDiff",
+      "genre": "video-gen",
+      "url": "https://github.com/guoyww/AnimateDiff",
+      "repo": "guoyww/AnimateDiff",
+      "license": "Apache-2.0",
+      "stars": 12317,
+      "language": "Python",
+      "created": "2023-06-17",
+      "updated": "2024-07-31",
+      "forks": 1117,
+      "open_issues": 320,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 61812,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「$0ですべて無料」という料金の主張はREADMEでは確認できません。実際の利用料金や必要な計算資源の費用は不明です。初回実行時にチェックポイントを自動ダウンロードするとREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/heybhumi_/status/2133034354582659127"
+      ],
+      "fetched_at": "2026-12-17T05:19:51.972609+00:00",
+      "path": "entries/video-gen/guoyww-animatediff.md",
+      "summary": "公式READMEは、AnimateDiffをコミュニティのテキスト画像生成モデルに追加学習なしで適用し、アニメーション生成に使うモジュールと説明しています。コミュニティモデルによる生成、MotionLoRAによる動きの制御、SparseCtrlによるRGB画像またはスケッチ入力での制御例を掲載しています。READMEは"
+    },
+    {
+      "name": "Open-Sora Plan",
+      "genre": "video-gen",
+      "url": "https://github.com/PKU-YuanGroup/Open-Sora-Plan",
+      "repo": "PKU-YuanGroup/Open-Sora-Plan",
+      "license": "MIT",
+      "language": "Python",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: READMEのライセンス表示はApacheだが、取得済みリポジトリ情報のlicense値はMIT。対象版のLICENSE本文を確認できず、ライセンスは確定できない。 READMEのライセンスバッジはApacheと表示されていますが、取得済みリポジトリ情報はMITです。対象版のLICENSE本文はこの資料から確認できず、ライセンスは確定できません。",
+      "stars": 12213,
+      "forks": 1074,
+      "open_issues": 268,
+      "size_kb": 13423,
+      "created": "2024-02-20",
+      "updated": "2026-11-18",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/heybhumi_/status/2133034354582659127"
+      ],
+      "fetched_at": "2026-12-17T05:20:01.954780+00:00",
+      "path": "entries/video-gen/pku-yuangroup-open-sora-plan.md",
+      "summary": "動画生成モデルの研究・再現を目指すプロジェクト。READMEはv1.5.0のテキストから動画を生成するデモを紹介し、v1.2.0の画像から動画・開始／終了フレーム指定による生成にも言及しています。性能に関する記述はREADMEのプロジェクト側の説明です。"
+    },
+    {
       "repo": "deepbeepmeep/WanGP",
       "name": "WanGP",
       "genre": "video-gen",
@@ -95893,6 +96093,37 @@
       "fetched_at": "2026-11-14T15:07:50.363346+00:00",
       "path": "entries/video-gen/openfilm-openfilm.md",
       "summary": "コーディングエージェントがHTMLページを組み合わせて動画を作成し、ローカルのブラウザー上で動くStudioで編集できます。READMEには、タイムライン編集やMP4、GIF、音声、字幕、静止画などの書き出し機能が記載されています。"
+    },
+    {
+      "name": "ComfyUI-WanVideoWrapper",
+      "genre": "video-gen",
+      "url": "https://github.com/kijai/ComfyUI-WanVideoWrapper",
+      "repo": "kijai/ComfyUI-WanVideoWrapper",
+      "license": "Apache-2.0",
+      "stars": 6868,
+      "language": "Python",
+      "created": "2025-02-25",
+      "updated": "2026-11-13",
+      "forks": 729,
+      "open_issues": 1293,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 34575,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「すべて無料」「Runwayの契約が不要」という主張は、対象リポジトリのREADMEでは確認できない。利用料金や各モデルの利用条件もこの資料からは不明。作者自身がコードはwork in progressで問題が起こりうると説明している。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/heybhumi_/status/2133034354582659127"
+      ],
+      "fetched_at": "2026-12-17T05:21:08.001522+00:00",
+      "path": "entries/video-gen/kijai-comfyui-wanvideowrapper.md",
+      "summary": "WanVideoおよび関連モデル用のComfyUIカスタムノード。READMEでは、WanAnimate、ReCamMaster、VACEなど複数の追加モデルに対応すると説明している。GGUFモデルもメインのモデルローダーで読み込める。作者は、ネイティブ機能にないモデルや機能を比較的早く試すための個人的な実験環境と位置"
     },
     {
       "repo": "remotion-dev/skills",
@@ -96579,6 +96810,37 @@
       "fetched_at": "2026-11-24T00:31:15.436369+00:00",
       "path": "entries/video-gen/nvlabs-longlive.md",
       "summary": "READMEでは、長尺動画生成、world modelおよびworld-action modeling向けの研究・実装を4つのプロジェクトとして案内している。Long-WAMはロボット方策の学習・評価、ロボット動画生成、YAM・Franka・Unitree G1へのデプロイを用途として掲げる。LongLive-Plug"
+    },
+    {
+      "name": "Explainer Video",
+      "genre": "video-gen",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "repo": "doorlessai/explainer-video",
+      "license": "MIT",
+      "stars": 2840,
+      "language": "HTML",
+      "created": "2026-12-06",
+      "updated": "2026-12-16",
+      "forks": 427,
+      "open_issues": 0,
+      "commits_30d": 45,
+      "commit_cadence": "daily",
+      "commits_90d": 45,
+      "size_kb": 204477,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「100+のYouTubeスタイル」「1080p MP4」「API費用$0」などはREADME上の作者の説明であり、独立した動作・費用の確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/AKhomssi/status/2132994113536495944"
+      ],
+      "fetched_at": "2026-12-17T05:26:10.234991+00:00",
+      "path": "entries/video-gen/doorlessai-explainer-video.md",
+      "summary": "公式READMEは、Three.js、WebGL、Canvasによる132個の決定的テンプレートを掲げ、YouTube解説動画風のスタイルやSaaSの3D紹介、CLIデモ、Shorts向けの動画を作成できると説明している。Claude Code、Codex、Google Antigravity、Cursorでローカルに"
     },
     {
       "repo": "JohnHeibel/ClaudeAnimationBase",
@@ -98702,6 +98964,37 @@
       "fetched_at": "2026-11-10T12:48:23Z",
       "path": "entries/video-gen/1weiho-skills.md",
       "summary": "製品UIの斜めからの接写、浅い被写界深度、緩やかなカメラ移動、操作に合わせたカットを、告知動画の分鏡に落とし込む。同じ画づくりをヒーロー画像やSNSカードにも応用できる。 [README](https://raw.githubusercontent.com/1weiho/skills/main/README.md)"
+    },
+    {
+      "name": "YTB Edit Kit",
+      "genre": "video-gen",
+      "url": "https://github.com/Mohcen56/ytb-edit-kit",
+      "repo": "Mohcen56/ytb-edit-kit",
+      "license": "MIT",
+      "stars": 231,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-12-12",
+      "forks": 43,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 299,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/AKhomssi/status/2132994113536495944"
+      ],
+      "fetched_at": "2026-12-17T05:26:17.904972+00:00",
+      "path": "entries/video-gen/mohcen56-ytb-edit-kit.md",
+      "summary": "READMEでは、音声ナレーションとスクリーンショットや動画素材を渡し、発話に合わせて編集するツール群として説明されている。各ショットの静止画で構成を確認・修正してからHyperFramesでレンダリングし、生成フレームと音声を確認する手順が記載されている。字幕ファイル（SRT・ASS）の生成にも対応するとREADME"
     },
     {
       "repo": "wj-sidiss/otopilot",

@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3565 件 — リポジトリ 2501, リンク集 164, 記事 621, モデル 263, プロンプト 16 / ⚑ 要確認 3106 件
+収録 3575 件 — リポジトリ 2510, リンク集 164, 記事 622, モデル 263, プロンプト 16 / ⚑ 要確認 3114 件
 
-## リポジトリ（2501）
+## リポジトリ（2510）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（755）
+### その他（756）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -350,6 +350,7 @@
 | [Screenbox](entries/other/huynhsontung-screenbox.md) ⚑ | 4,704 | 222 | 毎日 | 20 | 2026-11-16 | 2026-11-16 | 2026-12-17 | GPL-3.0 |
 | [terminal-browser](entries/other/zenbu-labs-terminal-browser.md) | 4,690 | 243 | 毎日 | 96 | 2026-11-16 | 2026-11-16 | 2026-12-17 | MIT |
 | [DashPlayer](entries/other/solidspoon-dashplayer.md) ⚑ | 4,685 | 347 | 毎日 | 77 | 2026-11-22 | 2026-11-24 | 2026-12-17 | AGPL-3.0 |
+| [iOS Location Spoofer](entries/other/mekos2772-ios-location-spoofer.md) ⚑ | 4,628 | 965 | 月次 | 2 | 2026-11-27 | 2026-12-17 | 2026-12-17 | AGPL-3.0 |
 | [Create](entries/other/creators-of-create-create.md) ⚑ | 4,621 | 1,449 | 週次 | 19 | 2026-11-15 | 2026-11-16 | 2026-12-17 | unknown |
 | [My IELTS](entries/other/hefengxian-my-ielts.md) ⚑ | 4,585 | 504 | 停滞 | 0 | 2026-08-17 | 2026-12-13 | 2026-12-17 | unknown |
 | [AutoSubs](entries/other/tmoroney-auto-subs.md) ⚑ | 4,575 | 332 | 週次 | 14 | 2026-11-11 | 2026-11-18 | 2026-12-17 | MIT |
@@ -1423,7 +1424,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-17 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-17 | MIT |
 
-### 動画生成パイプライン（206）
+### 動画生成パイプライン（211）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1469,6 +1470,8 @@
 | [Lemo-Opuscar](entries/video-gen/lemomo-ai-lemo-opuscar.md) | 14,050 | 1,690 | 毎日 | 100+ | 2026-11-08 | 2026-11-09 | 2026-12-17 | MIT (コード) / CC BY 4.0 (スタイル記述) |
 | [CogVideo & CogVideoX](entries/video-gen/zai-org-cogvideo.md) ⚑ | 13,335 | 1,422 | 停滞 | 0 | 2025-11-04 | 2026-12-14 | 2026-12-17 | Apache-2.0 |
 | [HunyuanVideo](entries/video-gen/tencent-hunyuan-hunyuanvideo.md) ⚑ | 12,925 | 1,436 | 月次 | 0 | 2026-10-08 | 2026-12-17 | 2026-12-17 | unknown |
+| [AnimateDiff](entries/video-gen/guoyww-animatediff.md) ⚑ | 12,317 | 1,117 | 停滞 | 0 | 2024-07-31 | 2026-12-17 | 2026-12-17 | Apache-2.0 |
+| [Open-Sora Plan](entries/video-gen/pku-yuangroup-open-sora-plan.md) ⚑ | 12,213 | 1,074 | 月次 | 1 | 2026-11-18 | 2026-12-17 | 2026-12-17 | MIT |
 | [WanGP](entries/video-gen/deepbeepmeep-wangp.md) | 11,549 | 1,875 | 毎日 | 66 | 2026-11-09 | 2026-11-09 | 2026-12-17 | WanGP Community License 2.0 |
 | [LTX-Video (Legacy)](entries/video-gen/lightricks-ltx-video.md) ⚑ | 11,358 | 1,230 | 月次 | 2 | 2026-11-02 | 2026-11-11 | 2026-12-17 | Apache-2.0 |
 | [OpenShorts](entries/video-gen/mutonby-openshorts.md) ⚑ | 10,225 | 2,183 | 毎日 | 100+ | 2026-12-03 | 2026-12-03 | 2026-12-17 | MIT |
@@ -1479,6 +1482,7 @@
 | [Jellyfish](entries/video-gen/forget-c-jellyfish.md) ⚑ | 7,185 | 1,237 | 停滞 | 0 | 2026-07-30 | 2026-11-14 | 2026-12-17 | Apache-2.0 |
 | [ProPainter](entries/video-gen/sczhou-propainter.md) ⚑ | 7,079 | 823 | 週次 | 5 | 2026-10-27 | 2026-11-18 | 2026-12-17 | unknown |
 | [OpenFilm](entries/video-gen/openfilm-openfilm.md) ⚑ | 6,950 | 669 | 毎日 | 100+ | 2026-11-13 | 2026-11-14 | 2026-12-17 | MIT |
+| [ComfyUI-WanVideoWrapper](entries/video-gen/kijai-comfyui-wanvideowrapper.md) ⚑ | 6,868 | 729 | 月次 | 0 | 2026-11-13 | 2026-12-17 | 2026-12-17 | Apache-2.0 |
 | [Remotion Agent Skills](entries/video-gen/remotion-dev-skills.md) | 6,707 | 728 | 週次 | 8 | 2026-11-09 | 2026-11-09 | 2026-12-17 | unknown |
 | [huashu-art-motion](entries/video-gen/alchaincyf-huashu-art-motion.md) ⚑ | 6,621 | 657 | 週次 | 7 | 2026-10-16 | 2026-11-09 | 2026-12-17 | MIT |
 | [shuohao-skills](entries/video-gen/eternityspring-shuohao-skills.md) | 6,335 | 896 | 週次 | 15 | 2026-11-09 | 2026-11-09 | 2026-12-17 | Apache-2.0 |
@@ -1500,6 +1504,7 @@
 | [Seedance 2.0 Storyboard Generator](entries/video-gen/liangdabiao-seedance2-storyboard-generator.md) ⚑ | 2,983 | 404 | 週次 | 4 | 2026-11-16 | 2026-11-30 | 2026-12-17 | unknown |
 | [Matrix-Game](entries/video-gen/skyworkai-matrix-game.md) ⚑ | 2,972 | 309 | 週次 | 7 | 2026-10-29 | 2026-11-24 | 2026-12-17 | MIT |
 | [LongLive Infra for Video Gen / World Model / World Action Model](entries/video-gen/nvlabs-longlive.md) ⚑ | 2,902 | 279 | 週次 | 10 | 2026-11-09 | 2026-11-24 | 2026-12-17 | Apache-2.0 |
+| [Explainer Video](entries/video-gen/doorlessai-explainer-video.md) ⚑ | 2,840 | 427 | 毎日 | 45 | 2026-12-16 | 2026-12-17 | 2026-12-17 | MIT |
 | [Claude Animation Base](entries/video-gen/johnheibel-claudeanimationbase.md) ⚑ | 2,827 | 266 | 月次 | 0 | 2026-09-24 | 2026-11-10 | 2026-12-17 | MIT |
 | [Claude Code Video Toolkit](entries/video-gen/digitalsamba-claude-code-video-toolkit.md) ⚑ | 2,737 | 479 | 毎日 | 100+ | 2026-11-23 | 2026-11-24 | 2026-12-17 | MIT |
 | [vox-director](entries/video-gen/alisa0808-vox-director.md) | 2,735 | 376 | 停滞 | 0 | 2026-10-05 | 2026-11-09 | 2026-12-17 | MIT |
@@ -1566,6 +1571,7 @@
 | [ComfyUI-MiniMaxH3-PrefixStream](entries/video-gen/knoic-comfyui-minimaxh3-prefixstream.md) ⚑ | 260 | 36 | 月次 | 1 | 2026-11-09 | 2026-12-08 | 2026-12-17 | MIT |
 | [BB Video](entries/video-gen/bubblebrainbb-bb-video.md) ⚑ | 244 | 50 | 週次 | 14 | 2026-11-28 | 2026-12-03 | 2026-12-17 | MIT |
 | [cinematic-shot](entries/video-gen/1weiho-skills.md) ⚑ | 240 | 8 | 週次 | 19 | 2026-10-29 | 2026-11-10 | 2026-12-17 | MIT |
+| [YTB Edit Kit](entries/video-gen/mohcen56-ytb-edit-kit.md) ⚑ | 231 | 43 | 週次 | 15 | 2026-12-12 | 2026-12-17 | 2026-12-17 | MIT |
 | [Otopilot](entries/video-gen/wj-sidiss-otopilot.md) ⚑ | 230 | 42 | 毎日 | 63 | 2026-11-08 | 2026-11-10 | 2026-12-17 | MIT |
 | [Veda Sparse Attention for ComfyUI (MiniMax-H3)](entries/video-gen/veda-sparse-veda-on-comfyui.md) | 224 | 20 | 週次 | 4 | 2026-10-11 | 2026-11-09 | 2026-12-17 | MIT |
 | [WorldForge](entries/video-gen/designfuchen-worldforge.md) ⚑ | 223 | 59 | 月次 | 3 | 2026-11-08 | 2026-11-19 | 2026-12-17 | MIT |
@@ -1634,7 +1640,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-17 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-17 | unknown |
 
-### 3D・モーション（199）
+### 3D・モーション（201）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1772,6 +1778,7 @@
 | [prompt2rig — プロンプトから3Dキャラクター動作を生成](entries/3d-motion/blendi-remade-prompt2rig.md) ⚑ | 622 | 91 | 月次 | 1 | 2026-11-09 | 2026-11-23 | 2026-12-17 | Apache-2.0 |
 | [ldraw-nova](entries/3d-motion/anteloc-ldraw-nova.md) ⚑ | 574 | 56 | 毎日 | 27 | 2026-11-22 | 2026-11-30 | 2026-12-17 | AGPL-3.0 |
 | [Robust Weight Transfer for Blender](entries/3d-motion/sentfromspacevr-robust-weight-transfer.md) ⚑ | 510 | 35 | 停滞 | 0 | 2026-03-27 | 2026-12-06 | 2026-12-17 | GPL-3.0 |
+| [Live2D Forge](entries/3d-motion/pengx17-live2d-forge.md) | 508 | 50 | 毎日 | 100+ | 2026-12-17 | 2026-12-17 | 2026-12-17 | MIT |
 | [Make-It-Animatable](entries/3d-motion/jasongzy-make-it-animatable.md) ⚑ | 498 | 36 | 月次 | 1 | 2026-11-25 | 2026-12-06 | 2026-12-17 | MIT |
 | [Procedura](entries/3d-motion/spatiaos-procedura.md) ⚑ | 487 | 32 | 月次 | 0 | 2026-10-20 | 2026-11-23 | 2026-12-17 | MIT |
 | [Mixamo LLM Mocap](entries/3d-motion/squall01337-mixamo-llm-mocap.md) ⚑ | 481 | 94 | 月次 | 0 | 2026-09-26 | 2026-12-06 | 2026-12-17 | unknown |
@@ -1793,6 +1800,7 @@
 | [nijigenerate](entries/3d-motion/nijigenerate-nijigenerate.md) ⚑ | 345 | 14 | 月次 | 0 | 2026-12-03 | 2026-12-03 | 2026-12-17 | BSD-2-Clause |
 | [live2d-add-motion-sample-web-ui](entries/3d-motion/shinshin86-live2d-add-motion-sample-web-ui.md) | 344 | 24 | 週次 | 4 | 2026-11-03 | 2026-11-23 | 2026-12-17 | MIT |
 | [Sprite Turntable](entries/3d-motion/arekejoker-sprite-turntable.md) ⚑ | 289 | 40 | 週次 | 7 | 2026-11-27 | 2026-11-28 | 2026-12-17 | MIT |
+| [Blender Game Skills](entries/3d-motion/majidmanzarpour-blender-game-skills.md) ⚑ | 269 | 35 | 月次 | 1 | 2026-12-03 | 2026-12-17 | 2026-12-17 | MIT |
 | [ComfyUI-mesh2motion](entries/3d-motion/jtydhr88-comfyui-mesh2motion.md) ⚑ | 261 | 25 | 停滞 | 0 | 2026-05-08 | 2026-12-01 | 2026-12-17 | unknown |
 | [ESCAPEMENT — BlenderをPythonで駆動して制作した36秒の短編映像と再現用ツール群](entries/3d-motion/leonxlnx-escapement.md) ⚑ | 213 | 28 | 月次 | 1 | 2026-11-08 | 2026-11-28 | 2026-12-17 | MIT |
 | [Bone Widget](entries/3d-motion/waylow-bonewidget.md) ⚑ | 210 | 14 | 停滞 | 0 | 2026-11-08 | 2026-12-06 | 2026-12-17 | unknown |
@@ -2332,7 +2340,7 @@
 | [ComfyUI-IrodoriTTS](entries/tts-audio/hybskgks28275-comfyui-irodoritts.md) ⚑ | 4 | 1 | 週次 | 10 | 2026-11-23 | 2026-11-30 | 2026-12-17 | MIT |
 | [ComfyUI MultiTrack Audio](entries/tts-audio/supermind-poster-comfyui-multitrackaudio.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-22 | 2026-11-23 | 2026-12-17 | MIT |
 
-### プロンプト（デザイン/UI）（61）
+### プロンプト（デザイン/UI）（62）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2373,6 +2381,7 @@
 | [STE80 Humanizer](entries/prompt-design/dodaios-ste80-humanizer.md) ⚑ | 1,400 | 98 | 週次 | 5 | 2026-11-24 | 2026-12-15 | 2026-12-17 | MIT |
 | [video-spec-builder](entries/prompt-design/feicaiclub-video-spec-builder.md) | 1,078 | 128 | 停滞 | 0 | 2026-05-18 | 2026-11-19 | 2026-12-17 | MIT |
 | [JailbreakHub](entries/prompt-design/lalipa2003-arch-jailbreakhub.md) ⚑ | 1,005 | 196 | 毎日 | 46 | 2026-12-12 | 2026-12-13 | 2026-12-17 | Unlicense |
+| [AI Visual Prompt Cookbook](entries/prompt-design/vigozhao-ai-visual-prompt-cookbook.md) | 990 | 92 | 週次 | 17 | 2026-12-15 | 2026-12-17 | 2026-12-17 | MIT |
 | [Casting-Workflow](entries/prompt-design/dama-cyber-casting-workflow.md) ⚑ | 710 | 136 | 停滞 | 0 | 2026-08-07 | 2026-11-14 | 2026-12-17 | unknown |
 | [AI 漫剧 Skills](entries/prompt-design/zhanghao123vip-ai-manju-skills.md) ⚑ | 695 | 124 | 月次 | 2 | 2026-11-01 | 2026-11-10 | 2026-12-17 | MIT |
 | [awesome-aiart-pics-prompts](entries/prompt-design/jermic-awesome-aiart-pics-prompts.md) ⚑ | 618 | 57 | 停滞 | 0 | 2026-08-11 | 2026-11-23 | 2026-12-17 | unknown |
@@ -3608,9 +3617,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（621）
+## 記事（622）
 
-### 記事（529）
+### 記事（530）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -3717,6 +3726,7 @@
 - **[Claude Whiteboards・Sheets・Dataの紹介](articles/2026-11-10-author-claude-whiteboards-sheets-data.md)** ⚑
 - **[ClaudeでSolidWorksの部品を作成したという投稿](articles/2026-11-06-author-claude-solidworks.md)** ⚑
 - **[ClaudeとBlenderで作った自作PCシミュレーターの紹介](articles/2026-11-10-author-claude-blender-pc.md)** ⚑
+- **[Claudeのモバイルアプリ利用時にIP・言語・時刻設定を合わせるという投稿](articles/2026-11-15-author-claude-ip.md)** ⚑
 - **[Claudeは「夢」を見て記憶を直す。Anthropicがエージェント記憶の部品を公開、35万ファイルのwiki化で正答材料は13％から48％へ](articles/2026-11-07-author-claude-anthropic-35-wiki-13-48.md)**
 - **[Claudeを管理役、DeepSeekを実装役にした動画制作の報告](articles/2026-11-10-author-claude-deepseek.md)** ⚑
 - **[Claude账号封禁后的中文申诉经历](articles/2026-11-14-author-claude.md)** ⚑
@@ -4416,6 +4426,7 @@
 - [Rigby2D](entries/3d-motion/jaisurya-dev-art-rigby2d.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [nijigenerate](entries/3d-motion/nijigenerate-nijigenerate.md) — unverified / 公式の安定版ビルドはなく、nightlyバイナリとweekly Flatpakは実験版で、予期しないクラッシュや不具合があり得るとREADMEに記載されています。
 - [Sprite Turntable](entries/3d-motion/arekejoker-sprite-turntable.md) — unverified / READMEではComfyUIとMiniMax H3ノード、Qwen-Image 2.1、SAM 2.1などを使う制作経路を説明していますが、各モデルの配布条件・料金はこの資料から確認できません。
+- [Blender Game Skills](entries/3d-motion/majidmanzarpour-blender-game-skills.md) — unverified / unverified。手順の実用性・再現性は独立確認していない。READMEの説明と作者の提示する工程・評価方法を記載しており、独立した動作実証ではない。
 - [ComfyUI-mesh2motion](entries/3d-motion/jtydhr88-comfyui-mesh2motion.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [ESCAPEMENT — BlenderをPythonで駆動して制作した36秒の短編映像と再現用ツール群](entries/3d-motion/leonxlnx-escapement.md) — unverified / 再現にはWindows、Blender 5.2、PATH上のffmpegが必要。音源ファイルは同梱されず、指定音源の取得が必要。READMEによると特定のノートPC向けに調整され、iGPUではレンダリングに何時間もかかる場合がある。READMEはClaude Code (Opus 5.5) と記載しているが、そのモデル名や性能は独立確認していない。
 - [Bone Widget](entries/3d-motion/waylow-bonewidget.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -4817,6 +4828,7 @@
 - [Claude Whiteboards・Sheets・Dataの紹介](articles/2026-11-10-author-claude-whiteboards-sheets-data.md) — unverified / Claudeの機能・提供条件についての説明はAnthropicの公開資料に基づきます。独立した実機検証は行っていません。
 - [ClaudeでSolidWorksの部品を作成したという投稿](articles/2026-11-06-author-claude-solidworks.md) — unverified / 形状・寸法・適合性が正しいかは確認されていない。投稿内のコメントでは、参照画像との不一致や詳細不足を指摘する意見と、別用途でうまくいったという報告の両方がある。実用時は寸法と適合性を別途確認する必要がある。
 - [ClaudeとBlenderで作った自作PCシミュレーターの紹介](articles/2026-11-10-author-claude-blender-pc.md) — unverified / 部品数、部品交換時の更新、サイズ警告、性能スコア・消費電力の表示、および1回の指示で作成したという説明は投稿者の主張で、独立確認されていない。投稿に再現手順、使用設定、配布物へのリンクはない。
+- [Claudeのモバイルアプリ利用時にIP・言語・時刻設定を合わせるという投稿](articles/2026-11-15-author-claude-ip.md) — unverified / 投稿者は設定を合わせれば「一切問題ない」と主張しているが、アカウント停止リスクが下がるという効果は独立に確認できていない。
 - [Claudeを管理役、DeepSeekを実装役にした動画制作の報告](articles/2026-11-10-author-claude-deepseek.md) — unverified / 費用・トークン量・成果物の品質は投稿者の報告であり、独立検証されていない。費用はDeepSeek側が投稿者の設定した料金による推定値とされている。
 - [Claude账号封禁后的中文申诉经历](articles/2026-11-14-author-claude.md) — unverified / 申诉内容、解封结果及“解封后账号权重分很高”均为投稿者陈述，未获独立确认。作者建议优先使用美签的说法也未经证实。Anthropic现行支持地区政策说明，支持范围还取决于使用者所在地区及实体注册地、总部和控制关系；申诉或解封不代表获得政策豁免。
 - [Cloud CISO Perspectives: Our security forecast for 2027](articles/2026-11-09-author-cloud-ciso-perspectives-our-security-forecast-for-2027.md) — unverified / 2027年に関する予測と提案であり、実現した事実や独立検証済みの効果を示すものではない。
@@ -6516,6 +6528,7 @@
 - [油桃 TV（utao）](entries/other/vonchange-utao.md) — unverified / 動画プラットフォームでの再生、画質、会員プラン上の制限回避などの効果はREADMEにある作者の説明で、独立した動作確認はしていない。実用性・再現性は未確認。作者は性能の低い端末での遅延や、Android 4系での互換性問題も記載している。
 - [Screenbox](entries/other/huynhsontung-screenbox.md) — unverified / 一次資料で未確認: 実行条件。
 - [DashPlayer](entries/other/solidspoon-dashplayer.md) — unverified / AI機能（字幕翻訳、単語検索、整句学習）にはOpenAI APIの設定が必要。作者は字幕生成にParakeet v3のローカルモデルを使用すると説明しているが、READMEには対応言語の範囲が示されていない。
+- [iOS Location Spoofer](entries/other/mekos2772-ios-location-spoofer.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は現在も簡単に使えると主張するが、公式READMEは依存するMITM位置情報の脆弱性が塞がれ、iOS新旧を問わず使用不能で保守停止と説明。 公式READMEは、依存するMITM位置情報の脆弱性がAppleに塞がれ、iOSの新旧バージョンとも使用できず、リポジトリは保守停止と説明している。投稿の現行利用可能という説明と矛盾する。README記載の手順は歴史資料として掲載し、現在の実用性は確認できていないものとして扱う。
 - [Create](entries/other/creators-of-create-create.md) — unverified / READMEには対応するMinecraftやmodローダーのバージョン、具体的な導入条件が記載されていない。 GitHub APIでライセンスを確認できていません。
 - [My IELTS](entries/other/hefengxian-my-ielts.md) — unverified / GitHub API上のライセンスはunknown。READMEは商用目的での利用を禁止している。掲載資料の権利関係や、学習効果は独立に確認していない。 GitHub APIでライセンスを確認できていません。
 - [AutoSubs](entries/other/tmoroney-auto-subs.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
@@ -7202,6 +7215,8 @@
 - [MoviePy](entries/video-gen/zulko-moviepy.md) — unverified / README says MoviePy is slower than using ffmpeg directly. Version 1 is no longer maintained; version 2 introduced breaking changes.
 - [CogVideo & CogVideoX](entries/video-gen/zai-org-cogvideo.md) — unverified / 投稿の「完全無料」という主張はREADMEから確認できず、利用料金は不明。READMEはCogVideoX-2BのApache 2.0ライセンス変更を記載しているが、他モデルのライセンス条件はこの資料だけでは確定できない。記載された環境での実用性・再現性は未確認。
 - [HunyuanVideo](entries/video-gen/tencent-hunyuan-hunyuanvideo.md) — unverified / 提供されたREADME本文はインストールや推論手順の項目一覧までで、具体的なコマンド・依存関係・実行条件を確認できません。ライセンスも取得済みデータでは不明です。 GitHub APIでライセンスを確認できていません。
+- [AnimateDiff](entries/video-gen/guoyww-animatediff.md) — unverified / 投稿の「$0ですべて無料」という料金の主張はREADMEでは確認できません。実際の利用料金や必要な計算資源の費用は不明です。初回実行時にチェックポイントを自動ダウンロードするとREADMEに記載されています。
+- [Open-Sora Plan](entries/video-gen/pku-yuangroup-open-sora-plan.md) — unverified / 確認結果（公式READMEとの相違）: READMEのライセンス表示はApacheだが、取得済みリポジトリ情報のlicense値はMIT。対象版のLICENSE本文を確認できず、ライセンスは確定できない。 READMEのライセンスバッジはApacheと表示されていますが、取得済みリポジトリ情報はMITです。対象版のLICENSE本文はこの資料から確認できず、ライセンスは確定できません。
 - [LTX-Video (Legacy)](entries/video-gen/lightricks-ltx-video.md) — unverified / READMEではLTX-Video v0.9.xは旧版とされ、現在は新規プロジェクトにLTX-2.5を推奨している。モデル重みの利用条件はこのREADME抜粋から確認できない。
 - [OpenShorts](entries/video-gen/mutonby-openshorts.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [NVlabs/Sana — SANA-Video 2.5](entries/video-gen/nvlabs-sana.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
@@ -7211,6 +7226,7 @@
 - [Jellyfish](entries/video-gen/forget-c-jellyfish.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [ProPainter](entries/video-gen/sczhou-propainter.md) — unverified / リポジトリのライセンス情報は取得値が unknown。README記載のGPUメモリ値は推定値で、この環境での実機検証はしていない。 GitHub APIでライセンスを確認できていません。
 - [OpenFilm](entries/video-gen/openfilm-openfilm.md) — unverified / 生成音声・音楽・画像・動画の利用には、接続サービスの利用またはOpenFilmへのサインインが必要と記載されています。各サービスの料金や利用条件はREADMEでは確認できません。
+- [ComfyUI-WanVideoWrapper](entries/video-gen/kijai-comfyui-wanvideowrapper.md) — unverified / 元投稿の「すべて無料」「Runwayの契約が不要」という主張は、対象リポジトリのREADMEでは確認できない。利用料金や各モデルの利用条件もこの資料からは不明。作者自身がコードはwork in progressで問題が起こりうると説明している。
 - [huashu-art-motion](entries/video-gen/alchaincyf-huashu-art-motion.md) — unverified / 投稿の「導入から10分で完成」「Opus 5.5 が作った」は制作者・紹介者の主張で、第三者の計測ではない。README/SKILL.md 内で画風数は「実装済み36種＋研究配方16〜17種（カード計53枚）」と数え方が揺れ、研究配方は作者自身が未検証と明記している。画風の一致度を定量評価した公開ベンチマークはない。
 - [FreeVideo](entries/video-gen/flashml-org-freevideo.md) — unverified / 投稿にあるWindows実行ファイルのサイズ（105.8MB）は添付READMEで確認できない。8GB VRAM・16GB RAMでの動作条件は、READMEではNVIDIA compute capability 8.0以上という条件付きで説明されている。
 - [Natron](entries/video-gen/natrongithub-natron.md) — unverified / 一次資料で未確認: 依存関係。
@@ -7224,6 +7240,7 @@
 - [Seedance 2.0 Storyboard Generator](entries/video-gen/liangdabiao-seedance2-storyboard-generator.md) — unverified / READMEは内容を学習・参考目的としていると述べていますが、利用許諾の範囲は確認できません。Seedance 2.0の利用条件や生成機能の説明はREADME記載に基づき、独立した動作確認はありません。 GitHub APIでライセンスを確認できていません。
 - [Matrix-Game](entries/video-gen/skyworkai-matrix-game.md) — unverified / README冒頭は4.0のライセンスをApache-2.0、旧版を含むリポジトリのライセンスをMITとしている。第三者コンポーネントとアセットは個別ライセンス。
 - [LongLive Infra for Video Gen / World Model / World Action Model](entries/video-gen/nvlabs-longlive.md) — unverified / READMEは複数プロジェクトをまとめた案内であり、個別プロジェクトの詳細な依存関係・実行条件はこの資料だけでは確認できない。掲載された性能値や効果はREADME中の主張で、独立実測ではない。
+- [Explainer Video](entries/video-gen/doorlessai-explainer-video.md) — unverified / 「100+のYouTubeスタイル」「1080p MP4」「API費用$0」などはREADME上の作者の説明であり、独立した動作・費用の確認はしていない。
 - [Claude Animation Base](entries/video-gen/johnheibel-claudeanimationbase.md) — unverified / 公開資料の読み取りで確認。コードは実行しておらず、映像の仕上がり、端末ごとの描画速度、他のエージェントでの再現性、エージェントの利用料金は未確認。発見投稿の再生数・制作時間は本キットの評価根拠に含めていない。
 - [Claude Code Video Toolkit](entries/video-gen/digitalsamba-claude-code-video-toolkit.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [video-talkcraft](entries/video-gen/vincentwei1021-video-talkcraft.md) — unverified / READMEのライセンスバッジはPolyForm Noncommercialを示していますが、ライセンス本文は今回の資料に含まれていないため、利用条件の詳細は未確認です。 GitHub APIでライセンスを確認できていません。
@@ -7280,6 +7297,7 @@
 - [ComfyUI-MiniMaxH3-PrefixStream](entries/video-gen/knoic-comfyui-minimaxh3-prefixstream.md) — unverified / 長尺動画への接続や音声継続の品質はREADME上の説明であり、実際の生成結果・聴感は未確認です。READMEはNative Masked AVの既定設定や対応フレーム長を説明していますが、再現性は独立確認されていません。
 - [BB Video](entries/video-gen/bubblebrainbb-bb-video.md) — unverified / READMEでは中国語と英語をfully tunedとし、その他の言語はedge-ttsの音声で動作すると説明しているが、具体的な対応言語や日本語での動作条件は確認できない。
 - [cinematic-shot](entries/video-gen/1weiho-skills.md) — unverified / 作者のデモ映像の画質・再現性、対応エージェントごとの導入とレンダリング、実行時間や費用は未検証。GitHubの公開リリース一覧には掲載なし。
+- [YTB Edit Kit](entries/video-gen/mohcen56-ytb-edit-kit.md) — unverified / 一次資料で未確認: 依存関係。
 - [Otopilot](entries/video-gen/wj-sidiss-otopilot.md) — unverified / 機能は公式READMEとリリースノートで確認した。動画の生成、品質、処理時間、素材サービスの稼働、ライセンスフィルターの判定精度は実測していない。READMEはGitHubのraw配信で確認した。公開リリースページで最新版のタグを確認したが、公開日時の年とタイムゾーンは確認できていない。
 - [WorldForge](entries/video-gen/designfuchen-worldforge.md) — unverified / READMEに記載された性能値や品質上の効果（例：モデル切替1.2～1.5秒、120Hz表示）は独立に確認されていません。
 - [ComfyUI-Steppe](entries/video-gen/tensorforger-comfyui-steppe.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
