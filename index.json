@@ -1,5 +1,5 @@
 {
-  "count": 3601,
+  "count": 3603,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -38398,6 +38398,37 @@
       "summary": "Hermes tool callに対して、コマンドとフラグまたは正規表現に一致する呼び出しを拒否し、設定したフォルダ外へのアクセスを制限する。ルールはプロフィールのconfig.yamlに記述し、次のセッションから適用される。拒否理由は会話に通知され、通知できなかった場合は /rules で確認できる。READMEは、"
     },
     {
+      "name": "Blip",
+      "genre": "coding-agent",
+      "url": "https://github.com/DoubleV840/blip",
+      "repo": "DoubleV840/blip",
+      "license": "MIT",
+      "stars": 5,
+      "language": "TypeScript",
+      "created": "2026-11-12",
+      "updated": "2026-11-14",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 986,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Claude CodeのプラグインAPIはREADMEでearly accessとされ、変更される可能性がある。動作確認はREADME記載の作者情報であり、ここでは独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121834327977644326"
+      ],
+      "fetched_at": "2026-12-17T17:28:12.041066+00:00",
+      "path": "entries/coding-agent/doublev840-blip.md",
+      "summary": "Claude Codeの返信をいったん保持し、プロンプト上に毎秒30フレームで1文字ずつ表示する。各文字に重ならない効果音を付け、句読点で間を取り、質問文では音程を上げるとREADMEに説明がある。音声は9種類の内蔵音声とコミュニティ音声から選べる。速度、音量、音程、効果音の有効・無効、タイプライター表示の切替、個人用"
+    },
+    {
       "name": "claude-html-animation-skill",
       "genre": "coding-agent",
       "url": "https://github.com/drewharvey/claude-html-animation-skill",
@@ -70373,6 +70404,37 @@
       "fetched_at": "2026-12-12T19:23:01.206517+00:00",
       "path": "entries/other/harry0703-mangodisk.md",
       "summary": "公式READMEによると、macOS・Windows・Linuxでストレージを解析・整理するオープンソースツール。システム／アプリ／ブラウザーのキャッシュ、ログ、一時ファイル、Xcodeや開発ツールのキャッシュ、Docker等の再生成可能なビルドキャッシュ、Node.js・Rust・Gradle・Swift・Pytho"
+    },
+    {
+      "name": "Shattered Pixel Dungeon",
+      "genre": "other",
+      "url": "https://github.com/00-Evan/shattered-pixel-dungeon",
+      "repo": "00-Evan/shattered-pixel-dungeon",
+      "license": "GPL-3.0",
+      "stars": 6977,
+      "language": "Java",
+      "created": "2014-07-31",
+      "updated": "2026-12-17",
+      "forks": 1824,
+      "open_issues": 15,
+      "commits_30d": 91,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 198420,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、このリポジトリはプルリクエストを受け付けない。独自版をストアで配布する場合はREADMEが案内する推奨変更事項を確認すること。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/songsong/status/2121832769907216483"
+      ],
+      "fetched_at": "2026-12-17T17:27:50.624723+00:00",
+      "path": "entries/other/00-evan-shattered-pixel-dungeon.md",
+      "summary": "ランダム生成の階層と敵、数百種類の収集・使用可能なアイテムを特徴とする伝統的なローグライクのダンジョンクローラーゲーム。READMEによるとAndroid、iOS、デスクトップ向けにコンパイルでき、公式リリースへのリンクがある。"
     },
     {
       "name": "flubber",
