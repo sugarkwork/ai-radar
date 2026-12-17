@@ -1,5 +1,5 @@
 {
-  "count": 3603,
+  "count": 3605,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23664,6 +23664,24 @@
       ],
       "fetched_at": "2026-11-16T00:15:15.969872+00:00",
       "path": "articles/2026-11-06-author-teaching-ai-to-build-scientific-models.md"
+    },
+    {
+      "name": "Tech Companies Are Trying to Shift the Entire Concept of Privacy (Again)",
+      "genre": "article",
+      "url": "https://www.eff.org/deeplinks/2026/11/tech-companies-are-trying-shift-entire-concept-privacy-again",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "施設がAI眼鏡や録音機器を禁止するという見通し、および販売台数がその判断を左右するという見通しは投稿者の予測で、実証された結果ではない。Google担当者の発言はEFFがCNNとの会話から引用したものとして記載し、独立確認済みとは扱わない。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/neuronxwhite/status/2121840924233789749"
+      ],
+      "fetched_at": "2026-12-17T18:18:51.975800+00:00",
+      "path": "articles/2026-11-13-author-tech-companies-are-trying-to-shift-the-entire-concept-of-privacy-again.md"
     },
     {
       "name": "Telegram Bot API 10.4：メッセージ内HTMLウィジェット",
@@ -64131,6 +64149,37 @@
       "fetched_at": "2026-11-25T18:18:56.157937+00:00",
       "path": "entries/other/webadderallorg-recordly.md",
       "summary": "画面やアプリウィンドウの録画、マイク・システム音声の取り込み、タイムライン編集、カーソルやズームの演出、Webカメラ映像の重ね合わせ、背景・フレームの調整、MP4/GIF書き出しに対応するとREADMEに記載されています。"
+    },
+    {
+      "name": "FreeCAD",
+      "genre": "other",
+      "url": "https://github.com/FreeCAD/FreeCAD",
+      "repo": "FreeCAD/FreeCAD",
+      "license": "LGPL-2.1",
+      "stars": 36659,
+      "language": "C++",
+      "created": "2012-09-09",
+      "updated": "2026-12-17",
+      "forks": 6614,
+      "open_issues": 4183,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3084452,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/dextune/status/2121838104570933671"
+      ],
+      "fetched_at": "2026-12-17T18:18:03.759511+00:00",
+      "path": "entries/other/freecad-freecad.md",
+      "summary": "FreeCADはパラメトリック3Dモデラー。モデル履歴のパラメーターを変更して設計を修正できる。拘束付き2Dスケッチを作成して立体形状の基礎にし、寸法調整や3Dモデルからの製作用図面作成も行える。READMEでは製品設計、機械工学、建築などを用途として挙げている。"
     },
     {
       "name": "TimesFM",
