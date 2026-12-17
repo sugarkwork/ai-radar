@@ -1,5 +1,5 @@
 {
-  "count": 3611,
+  "count": 3618,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6723,6 +6723,30 @@
       "fetched_at": "2026-12-15T08:40:08Z",
       "path": "models/3d-motion/apple-depthpro2-h.md",
       "summary": "Appleのモデルカードは、通常のカメラ画像や動画から各ピクセルのメートル単位の深度を推定するモデルと説明している。H+は872Mパラメータ。シャープな物体境界や動画フレーム間の一貫性も説明されているが、これは提供元の説明であり、投稿者の「すごく良い」という評価も独立した比較結果ではない。"
+    },
+    {
+      "name": "Apple FLiTo",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "model": "apple/FLiTo",
+      "license": "apple-amlr",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が報告したM3 Maxで10.17秒・882,112 splatsという結果は独立確認していない。公式READMEの速度値は別の実行環境・測定条件での記載。モデル重みのライセンス条件は、確認したREADMEのコードライセンス説明だけでは特定できない。",
+      "downloads": 0,
+      "likes": 138,
+      "created": "2026-12-14",
+      "updated": "2026-12-17",
+      "type": "model",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/calebfahlgren/status/2133614002139988278"
+      ],
+      "fetched_at": "2026-12-17T23:19:57Z",
+      "path": "models/3d-motion/apple-flito.md",
+      "summary": "投稿者はM3 Maxでアヒル画像から882,112 splatsを10.17秒で生成・保存したと報告している。この値は投稿者による報告であり、独立測定ではない。"
     },
     {
       "name": "Astraでキャラクター動画からゲーム用アニメーションを作る手順",
@@ -35800,6 +35824,37 @@
       "summary": "科研の選題・文献検索と読解・論文執筆・审稿対応・実験図表の確認・編集可能な研究発表資料の作成などを支援する、総入口1つと専門モジュール6つのCodex向けスキルを提供する。READMEでは、材料の整理、根拠に沿った文章作成、PPTXや講稿の作成などを挙げている。"
     },
     {
+      "name": "pi-agent-browser-native",
+      "genre": "coding-agent",
+      "url": "https://github.com/fitchmultz/pi-agent-browser-native",
+      "repo": "fitchmultz/pi-agent-browser-native",
+      "license": "MIT",
+      "stars": 266,
+      "language": "TypeScript",
+      "created": "2026-04-09",
+      "updated": "2026-12-17",
+      "forks": 43,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 15707,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Windows対応はbest-effort。サインインプロバイダーによっては自動ブラウザーを拒否する場合があり、Web検索は料金が発生する可能性がある。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121860813757555177"
+      ],
+      "fetched_at": "2026-12-17T23:27:33.655590+00:00",
+      "path": "entries/coding-agent/fitchmultz-pi-agent-browser-native.md",
+      "summary": "Pi から agent-browser を介して実ブラウザーを操作し、ページ確認、フォームのテスト、スクリーンショット取得を行う。ブラウザープロファイルをPi専用に保持でき、ログイン状態を再利用できる。"
+    },
+    {
       "name": "Nova / Supercode",
       "genre": "coding-agent",
       "url": "https://github.com/yashdev9274/supercli",
@@ -36628,6 +36683,37 @@
       "summary": "ピクセルアートのデスクトップペットとしてClaude Codeのアカウント使用率（セッション・週間）とローカルログのトークン数を表示します。READMEによると、使用状況に応じてペットが動作・睡眠・発火し、CodexとCursorも任意で追跡できます。"
     },
     {
+      "name": "pi-schedule-prompt",
+      "genre": "coding-agent",
+      "url": "https://github.com/tintinweb/pi-schedule-prompt",
+      "repo": "tintinweb/pi-schedule-prompt",
+      "stars": 131,
+      "forks": 37,
+      "open_issues": 9,
+      "size_kb": 5924,
+      "language": "TypeScript",
+      "created": "2026-02-13",
+      "updated": "2026-11-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 15,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121860813757555177"
+      ],
+      "fetched_at": "2026-12-17T23:28:11.392868+00:00",
+      "path": "entries/coding-agent/tintinweb-pi-schedule-prompt.md",
+      "summary": "公式READMEによると、Piエージェントに将来のプロンプトを予約する拡張。cron、間隔、相対時刻、ISO日時による予約に対応し、繰り返し・一度だけ・アイドル後の実行を設定できる。タスクごとに別モデルで実行する設定や、スケジュールの一覧・変更・削除機能も説明されている。これらはREADMEに記載された機能であり、独立"
+    },
+    {
       "name": "Awesome Motion Design Agent Skills",
       "genre": "coding-agent",
       "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
@@ -36756,6 +36842,37 @@
       "summary": "フロントエンド向けAIコーディングエージェント。CLI、VS Code拡張、デスクトップアプリ、stdio MCPサーバーを提供し、ReactやTypeScriptなどのWeb UIコード生成・リファクタリング、リポジトリ検索、ブラウザーを使った検証を支援するとREADMEは説明している。"
     },
     {
+      "name": "pi-rewind",
+      "genre": "coding-agent",
+      "url": "https://github.com/arpagon/pi-rewind",
+      "repo": "arpagon/pi-rewind",
+      "license": "MIT",
+      "stars": 125,
+      "language": "TypeScript",
+      "created": "2026-02-24",
+      "updated": "2026-12-17",
+      "forks": 13,
+      "open_issues": 6,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 189,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値はREADME記載の過去の測定報告であり、遅延を保証するものではありません。投稿の「node_modulesを削除しない」はREADMEの安全な復元に関する説明と一致しますが、投稿にある「ブランチをまたぐ復元を防止」はREADMEでは cross-branch restore をブロックすると説明されています。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121860813757555177"
+      ],
+      "fetched_at": "2026-12-17T23:28:33.125347+00:00",
+      "path": "entries/coding-agent/arpagon-pi-rewind.md",
+      "summary": "作業ツリーをGitベースでスナップショットし、/rewindでチェックポイントを選択して差分を確認してから復元できます。ファイルのみ、会話のみ、または両方を復元する選択肢があり、Esc二度押しではファイルのみを素早く巻き戻せます。復元を戻す複数段階のredoスタックも備えます。READMEによると、node_modul"
+    },
+    {
       "name": "Campfire",
       "genre": "coding-agent",
       "url": "https://github.com/stretchcloud/campfire",
@@ -36785,6 +36902,37 @@
       "fetched_at": "2026-12-06T01:40:41.874530+00:00",
       "path": "entries/coding-agent/stretchcloud-campfire.md",
       "summary": "公式READMEはCampfireをAIコーディングエージェント向けの共同Webプラットフォームと説明しています。複数エージェントのセッション、リアルタイム共同作業、マルチエージェント・オーケストレーション、権限投票、セッション再生、スケジュールタスク、30以上の連携機能を挙げています。"
+    },
+    {
+      "name": "pi-knock",
+      "genre": "coding-agent",
+      "url": "https://github.com/Asigers/pi-knock",
+      "repo": "Asigers/pi-knock",
+      "license": "MIT",
+      "stars": 120,
+      "language": "TypeScript",
+      "created": "2026-10-03",
+      "updated": "2026-12-14",
+      "forks": 10,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 61,
+      "size_kb": 2212,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Pi 0.87+、Node.js 22.19+が必要。セットアップ時に資格情報を入力するが、Piの標準入力はマスクされないため、READMEはプライベートな端末またはセッションでの入力を案内している。通知先サービス側の利用条件はこのREADMEでは確認していない。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121860813757555177"
+      ],
+      "fetched_at": "2026-12-17T23:28:36.876529+00:00",
+      "path": "entries/coding-agent/asigers-pi-knock.md",
+      "summary": "Piのタスク完了、失敗、入力・確認待ちをPushover、ntfy、Webhook経由で通知する拡張。READMEによると、完了通知は自動リトライとキュー処理が落ち着いた後に送られる。通知配信には一時的な失敗への再試行があり、ロック画面には既定でプロンプト本文を含めない。"
     },
     {
       "name": "JevGrep",
@@ -78633,6 +78781,37 @@
       "summary": "製造現場での生産完了、材料使用、品質、異常、作業時間、フォームの記録を収集し、MESへ検証済みイベントを送るための構成を示す。従業員アクセス申請と承認、勤怠、給与通知の確認、動的フォーム、冪等性を備えたMES出力の例を含む。READMEでは、効率比較は管理者の判断支援とし、配置や雇用の変更には人による確認を求めている。"
     },
     {
+      "name": "DDNet",
+      "genre": "other",
+      "url": "https://github.com/ddnet/ddnet",
+      "repo": "ddnet/ddnet",
+      "license": "unknown",
+      "stars": 874,
+      "language": "C++",
+      "created": "2014-08-11",
+      "updated": "2026-12-16",
+      "forks": 771,
+      "open_issues": 1082,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 387722,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README抜粋ではライセンスの記載を確認できず、測定値もunknown。ライセンスは不明として扱う。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/dextune/status/2121860755121213571"
+      ],
+      "fetched_at": "2026-12-17T23:26:15.873686+00:00",
+      "path": "entries/other/ddnet-ddnet.md",
+      "summary": "READMEはDDNetを「Our own flavor of DDRace, a Teeworlds mod」と説明している。ゲームのバイナリ配布先としてDDNet公式サイトとSteamを案内し、開発者向けにクライアント／サーバーのビルド手順、コードブラウザー、ソースコード文書、ビルド・デバッグガイドへのリンクを掲載"
+    },
+    {
       "name": "loaders.gl",
       "genre": "other",
       "url": "https://github.com/visgl/loaders.gl",
@@ -87064,6 +87243,37 @@
       "fetched_at": "2026-12-15T07:27:15Z",
       "path": "models/other/inclusionai-singvl_s1_27b.md",
       "summary": "配布者のモデルカードによると、Qwen3.5-27Bを基にしたマルチモーダル意思決定モデル。テキストまたはJSONと最大4枚の画像について名前付き質問に回答する。choiceは候補ごとの確率、noulはyes/no命題が真である確率を返し、scoreは低から高に並べた2〜10段階について各段階の確率と期待値を返す。"
+    },
+    {
+      "name": "Strata",
+      "genre": "other",
+      "url": "https://github.com/robertdevore/strata",
+      "repo": "robertdevore/strata",
+      "license": "MIT",
+      "stars": 0,
+      "language": "TypeScript",
+      "created": "2026-02-18",
+      "updated": "2026-12-17",
+      "forks": 0,
+      "open_issues": 2,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 2364,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はStrataを3つのagent skillsと5つのmemory modesを備えると説明していますが、確認した公式READMEはローカル優先のMarkdownノートアプリとして紹介しており、それらの機能は確認できません。投稿の説明と実用・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/deviorobert/status/2120506805914677453"
+      ],
+      "fetched_at": "2026-12-17T23:23:20.062312+00:00",
+      "path": "entries/other/robertdevore-strata.md",
+      "summary": "公式READMEによると、Markdownノートの作成・編集、検索、関連ノートとバックリンクの表示、プロジェクト整理、フォルダからのMarkdown読み込みができます。任意の複数プロバイダー対応AIアシスタントには、読み取り専用、編集前の確認、自動適用のモードがあります。ローカルCLIとAPIで自動化できます。"
     },
     {
       "name": "Tencent Hy-MT3-30B-A3B-GGUF",
