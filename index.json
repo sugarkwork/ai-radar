@@ -1,5 +1,5 @@
 {
-  "count": 3531,
+  "count": 3544,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -483,6 +483,37 @@
       "summary": "READMEでは、Bullet Physics SDKをリアルタイム衝突検出およびマルチフィジックスシミュレーション用のC++ソースコードとして説明し、VR、ゲーム、視覚効果、ロボティクス、機械学習などを用途に挙げています。PyBulletのPythonバインディングについては、ロボティクス、強化学習、VRでの利用を推"
     },
     {
+      "name": "VGGT: Visual Geometry Grounded Transformer",
+      "genre": "3d-motion",
+      "url": "https://github.com/facebookresearch/vggt",
+      "repo": "facebookresearch/vggt",
+      "license": "unknown",
+      "stars": 14783,
+      "language": "Python",
+      "created": "2025-02-18",
+      "updated": "2026-05-19",
+      "forks": 1582,
+      "open_issues": 291,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 66510,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にある「純Rust」「WebGPU」「スマートフォン動画からBlender用のwatertight meshまで」という説明は、対象リポジトリのREADMEでは確認できません。READMEはVGGTをPythonのニューラルネットワークとして説明しており、記載された手順の実用性や再現性は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/kenonews/status/2132991921714823341"
+      ],
+      "fetched_at": "2026-12-17T02:38:47.733861+00:00",
+      "path": "entries/3d-motion/facebookresearch-vggt.md",
+      "summary": "公式READMEによると、VGGTは1枚から数百枚のシーン画像を入力し、カメラの外部・内部パラメータ、点マップ、深度マップ、3D点トラックを推定するフィードフォワード型ニューラルネットワークです。READMEは推定が数秒以内と説明しています。"
+    },
+    {
       "name": "Sculta",
       "genre": "3d-motion",
       "url": "https://github.com/wrong-nebula/sculta",
@@ -513,6 +544,37 @@
       "fetched_at": "2026-12-09T07:40:51.729243+00:00",
       "path": "entries/3d-motion/wrong-nebula-sculta.md",
       "summary": "READMEによると、ScultaはAIエージェント向けのRust製ヘッドレス3Dポリゴンモデリングエンジンです。宣言型のSculta-Pipe言語、メッシュのブーリアン演算、ゼロGPUのプレビュー描画、GLB・OBJ・STLなどの入出力を備えると説明されています。CLI、WASM、MCPサーバーで利用する構成が記載さ"
+    },
+    {
+      "name": "COLMAP",
+      "genre": "3d-motion",
+      "url": "https://github.com/colmap/colmap",
+      "repo": "colmap/colmap",
+      "license": "unknown",
+      "stars": 13469,
+      "language": "C++",
+      "created": "2014-08-16",
+      "updated": "2026-12-16",
+      "forks": 2268,
+      "open_issues": 815,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 87488,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文は「Brush」をRust製3D Gaussian Splattingエンジンとして紹介していますが、確認済みの対象はCOLMAPです。COLMAPのREADMEが説明するのはSfM/MVSであり、投稿文のBrushやRust/WebGPUの主張との関係は確認できていません。README記載の手順・機能も実用性や再現性は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/kenonews/status/2132991921714823341"
+      ],
+      "fetched_at": "2026-12-17T02:39:13.436629+00:00",
+      "path": "entries/3d-motion/colmap-colmap.md",
+      "summary": "公式READMEによると、COLMAPはSfM（Structure-from-Motion）とMVS（Multi-View Stereo）の汎用パイプラインで、GUIとコマンドラインを備え、順序付き・順序なしの画像コレクションを再構成できます。"
     },
     {
       "name": "TRELLIS.2",
@@ -1093,6 +1155,37 @@
       "summary": "単一画像から3Dモデルを再構成する公式コードベース。READMEでは、run.pyによる推論結果の保存、複数画像の入力、--bake-textureによるテクスチャ出力、--texture-resolutionによる解像度指定、およびGradioアプリを案内している。README記載ではNVIDIA A100で0.5秒"
     },
     {
+      "name": "DUSt3R",
+      "genre": "3d-motion",
+      "url": "https://github.com/naver/dust3r",
+      "repo": "naver/dust3r",
+      "license": "unknown",
+      "stars": 7430,
+      "language": "Python",
+      "created": "2024-02-21",
+      "updated": "2025-09-24",
+      "forks": 772,
+      "open_issues": 151,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 654,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は対象をRust/WebGPUの3D Gaussian Splattingエンジンと説明し、動画からカメラ姿勢・スプラット・Blenderメッシュを生成すると主張する。一方、対象リポジトリのREADMEはDUSt3RのPythonによる画像ベース3D再構成を説明している。 投稿のRust/WebGPUや動画からBlenderメッシュを生成するという説明は、対象リポジトリのREADMEでは確認できず、READMEにはPython実装、画像入力、CUDAを使う環境例が記載されています。投稿の説明とDUSt3Rの機能を混同しないでください。記載手順の実機動作は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/kenonews/status/2132991921714823341"
+      ],
+      "fetched_at": "2026-12-17T02:39:37.224143+00:00",
+      "path": "entries/3d-motion/naver-dust3r.md",
+      "summary": "DUSt3Rは、同じシーンを写した複数画像から3D再構成を行う公式実装です。READMEには、画像ペアの推論、3D点の予測、複数画像のグローバルアラインメントを使う例があります。投稿にあるRust/WebGPU実装や動画からのBlenderメッシュ生成は、このリポジトリのREADMEでは確認できません。"
+    },
+    {
       "name": "Instant Meshes",
       "genre": "3d-motion",
       "url": "https://github.com/wjakob/instant-meshes",
@@ -1219,6 +1312,37 @@
       "fetched_at": "2026-11-30T07:43:21.711331+00:00",
       "path": "entries/3d-motion/regl-project-regl.md",
       "summary": "WebGLの共有状態を減らし、GPUリソースと描画コマンドを使って描画処理を記述するJavaScriptライブラリ。READMEでは、シェーダー、属性、uniform、頂点数を指定した三角形描画例を示している。"
+    },
+    {
+      "name": "Brush",
+      "genre": "3d-motion",
+      "url": "https://github.com/ArthurBrussee/brush",
+      "repo": "ArthurBrussee/brush",
+      "license": "Apache-2.0",
+      "stars": 5539,
+      "language": "Rust",
+      "created": "2024-02-23",
+      "updated": "2026-12-16",
+      "forks": 376,
+      "open_issues": 57,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 25,
+      "size_kb": 178165,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「スマートフォン動画からカメラ姿勢を推定し、Blender用の watertight mesh まで作成する」という一連の処理は、このREADMEでは確認できない。READMEが示す入力はCOLMAPデータまたはNerfstudio形式のデータセットで、出力はGaussian splat。投稿の主張とREADME記載の範囲を区別して利用すること。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/kenonews/status/2132991921714823341"
+      ],
+      "fetched_at": "2026-12-17T02:38:12.025066+00:00",
+      "path": "entries/3d-motion/arthurbrussee-brush.md",
+      "summary": "Gaussian splattingを用いる3D再構成エンジン。COLMAPデータまたはNerfstudio形式のデータセットを入力として学習し、学習中にシーンを操作して描画を確認できる。PLYやcompressed PLYの表示にも対応する。READMEでは、macOS・Windows・Linux、AMD・Nvidi"
     },
     {
       "name": "glslViewer",
@@ -1813,6 +1937,37 @@
       "fetched_at": "2026-12-12T07:43:14.853446+00:00",
       "path": "entries/3d-motion/threlte-threlte.md",
       "summary": "SvelteでWeb向け3Dアプリを作るためのライブラリ。Three.jsのオブジェクトを宣言的に扱うAPI、フック、プラグイン、イベント、3Dオブジェクトへのインタラクション機能を提供する。READMEでは、物理演算にRapier、アニメーションにTheatre.jsを利用できるほか、GLTFアセットを宣言的な再利用"
+    },
+    {
+      "name": "2D Gaussian Splatting for Geometrically Accurate Radiance Fields",
+      "genre": "3d-motion",
+      "url": "https://github.com/hbb1/2d-gaussian-splatting",
+      "repo": "hbb1/2d-gaussian-splatting",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はRust/WebGPUの3D Gaussian Splattingエンジン「Brush」とするが、対象READMEはPythonによる「2D Gaussian Splatting」の公式実装と説明している。投稿文のRust/WebGPU対応は対象READMEで確認できない。 投稿文はRust/WebGPUのBrushを説明している一方、対象リポジトリのREADMEはPythonによる2D Gaussian Splattingの公式実装を説明している。投稿文のRust/WebGPU対応や、スマートフォン動画からカメラ姿勢・メッシュまで生成する主張は、このREADMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 3373,
+      "forks": 340,
+      "open_issues": 126,
+      "size_kb": 9655,
+      "language": "Python",
+      "created": "2024-04-27",
+      "updated": "2026-08-25",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/kenonews/status/2132991921714823341"
+      ],
+      "fetched_at": "2026-12-17T02:41:28.039557+00:00",
+      "path": "entries/3d-motion/hbb1-2d-gaussian-splatting.md",
+      "summary": "READMEによると、シーンを2Dの向き付きディスク（surfel）で表現し、微分可能なラスタライズと正則化を用いて再構成する公式実装。学習済みモデルとCOLMAPデータセットから、範囲を指定したTSDFメッシュ抽出、または空間を収縮させるunbounded TSDFメッシュ抽出を行う手順がある。"
     },
     {
       "name": "uikit",
@@ -19290,6 +19445,24 @@
       "path": "articles/2026-12-10-author-fm-pochi-32b-beyond-open-weights-with-a-fully-open-imo-medalist-llm-to-study-eme.md"
     },
     {
+      "name": "Fab meets your AI agent: search and install assets through Unreal MCP",
+      "genre": "article",
+      "url": "https://epic.gm/fab-mcp-blog",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Unreal MCPはExperimentalと記事に記載されており、仕様変更の可能性がある。機能の説明はEpicの記事によるもので、独立した実機検証はしていない。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/fab/status/2132860392120701027"
+      ],
+      "fetched_at": "2026-12-17T02:42:24.228008+00:00",
+      "path": "articles/2026-12-15-author-fab-meets-your-ai-agent-search-and-install-assets-through-unreal-mcp.md"
+    },
+    {
       "name": "Fable 5.2 从建模到 FPS 游戏完整教程",
       "genre": "article",
       "url": "https://x.com/i/article/2120373697840316416",
@@ -19448,6 +19621,24 @@
       ],
       "fetched_at": "2026-11-10T20:06:17Z",
       "path": "articles/2026-11-03-author-flowtranslator-training-free-in-image-machine-translation-with-flow-based-editin.md"
+    },
+    {
+      "name": "Foil：Rust製の自動UV展開ツール紹介",
+      "genre": "article",
+      "url": "https://3dnchu.com/archives/foil/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事および公式READMEに記載された機能・比較値は、実機での動作や独立した再現性を確認していません。xatlasとの比較は開発元による12メッシュのベンチマークとして紹介されています。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/ymt3d/status/2132815323904839757"
+      ],
+      "fetched_at": "2026-12-17T02:34:34.462187+00:00",
+      "path": "articles/2026-12-15-author-foil-rust-uv.md"
     },
     {
       "name": "GCSA：ロボット製品の脆弱性と実機での最高権限取得を報告",
@@ -22547,6 +22738,24 @@
       "path": "articles/2026-12-15-author-sakana-code-fugu-max-v2.md"
     },
     {
+      "name": "Salesforce SOV-Transcribe-1 ローンチ記事",
+      "genre": "article",
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-transcribe-1",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語が機能の対応言語に含まれるかは記事およびモデルカードで確認できない。記事の性能・評価結果は著者らの報告であり、独立した再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121786525830529508"
+      ],
+      "fetched_at": "2026-12-17T02:46:50.211166+00:00",
+      "path": "articles/2026-11-12-author-salesforce-sov-transcribe-1.md"
+    },
+    {
       "name": "SalesforceとOpenAI、ChatGPTforceを発表",
       "genre": "article",
       "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-and-OpenAI-Introduce-ChatGPTforce-Bringing-the-Power-of-the-1-AI-CRM-into-ChatGPT/default.aspx",
@@ -25285,6 +25494,22 @@
       ],
       "fetched_at": "2026-11-27T15:17:05.413570+00:00",
       "path": "articles/2026-11-05-author-c33c3fe8.md"
+    },
+    {
+      "name": "宝玉：主会话与多个 Session 的任务管理方式",
+      "genre": "article",
+      "url": "https://x.com/dotey/status/2121434782433190063",
+      "published": "2026-11-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121785284333306115"
+      ],
+      "fetched_at": "2026-12-17T02:43:45.835117+00:00",
+      "path": "articles/2026-11-14-author-session.md"
     },
     {
       "name": "富士通、Fujitsu Kozuchi PHOTONとフルスクラッチLLMを発表",
@@ -59881,6 +60106,30 @@
       "summary": "Qwen3.8-Flash-Nextを基にした、abliteration済みGGUF量子化モデル。モデルカードによると、拒否方向を除去した重みを既存のGSQ-RCO量子化へ移植したもので、IQ3_S、IQ3_XXS、IQ2_XS、Q2_0の各ティアを収録。配布者は、内蔵の安全ガードレールが信頼できず危険な要求に応じる可"
     },
     {
+      "name": "SOV-Transcribe-1-DFlash",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Transcribe-1-DFlash",
+      "model": "salesforce-sovereign-intelligence/SOV-Transcribe-1-DFlash",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記載した機能・速度・実行条件は配布元の説明に基づき、独立した実機検証は未実施。速度向上はワークロードに依存し、短い音声や長時間音声では小さくなるとされる。vLLM利用時の96 GB GPUに関する記述は起動時メモリプロファイリングの条件であり、他の環境での必要メモリや実用性は未確認。主モデルの対応言語一覧に日本語は記載されていないが、日本語非対応とは確認できない。",
+      "downloads": 389,
+      "likes": 1,
+      "created": "2026-11-10",
+      "updated": "2026-11-11",
+      "type": "model",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121786525830529508"
+      ],
+      "fetched_at": "2026-12-17T02:48:17.741977+00:00",
+      "path": "models/model-serving/salesforce-sovereign-intelligence-sov-transcribe-1-dflash.md",
+      "summary": "SOV-Transcribe-1の投機的デコーディングで、主モデルが検証する複数トークンを提案するドラフトモデル。単体では音声を文字起こしできない。配布元は、精度は通常の実行ごとの変動範囲内で、逐次1リクエストの処理ではワークロードに応じて約2〜3倍の速度向上を説明している。"
+    },
+    {
       "name": "Sage-Evolve-35B",
       "genre": "model-serving",
       "url": "https://huggingface.co/internlm/Sage-Evolve-35B",
@@ -74653,6 +74902,37 @@
       "summary": "READMEによると、X（Twitter）のキーワード等による投稿検索、プロフィールの投稿一覧、投稿ID検索と返信・リポストしたアカウントの取得、フォロワー／フォロー一覧、プロフィール情報、ユーザー検索、トレンド取得に対応するとされる。取得結果の保存形式としてJSON、CSV、XLSXを挙げる機能はApifyホスト版の"
     },
     {
+      "name": "Window Sweaters",
+      "genre": "other",
+      "url": "https://github.com/saragordic/window-sweaters",
+      "repo": "saragordic/window-sweaters",
+      "license": "GPL-3.0",
+      "stars": 1653,
+      "language": "C",
+      "created": "2026-09-15",
+      "updated": "2026-11-13",
+      "forks": 51,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 56004,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者によるとmacOS 13以降のApple SiliconおよびIntel向け。macOS 26のApple Siliconでテストした一方、古いmacOSとIntel Macでは同程度の実機テストをしていない。macOSの非公開ウィンドウAPIを利用するため、OS更新が動作に影響する可能性がある。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121785762647613801"
+      ],
+      "fetched_at": "2026-12-17T02:45:15.630312+00:00",
+      "path": "entries/other/saragordic-window-sweaters.md",
+      "summary": "ウィンドウに編み目風の枠を表示し、メニューバーからスタイル、模様、枠幅、編み目サイズを調整できます。アプリ単位で適用を外したり、全アプリで無効にしてから選択したアプリだけに適用したりできます。READMEでは、37アプリ向けの手作業で選んだ配色と、ほかのアプリのアイコン色を使う模様を説明しています。"
+    },
+    {
       "name": "Youwee",
       "genre": "other",
       "url": "https://github.com/vanloctech/youwee",
@@ -80297,6 +80577,37 @@
       "fetched_at": "2026-12-16T00:47:34.523913+00:00",
       "path": "entries/other/retronator-pixel-art-academy.md",
       "summary": "READMEでは、絵の描き方を学ぶためのアドベンチャーゲームと説明されています。公開中のバージョンへのリンクも記載されています。"
+    },
+    {
+      "name": "CreaBIM",
+      "genre": "other",
+      "url": "https://github.com/chopinregis/CreaBIM",
+      "repo": "chopinregis/CreaBIM",
+      "license": "GPL-3.0",
+      "stars": 227,
+      "language": "Rust",
+      "created": "2026-11-10",
+      "updated": "2026-12-13",
+      "forks": 33,
+      "open_issues": 56,
+      "commits_30d": 59,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 253794,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はBlenderとFreeCADのファイルがソース保存時に再読み込みされると述べるが、READMEが明記するのはBlender向けglTF出力とFreeCAD文書の出力であり、保存時の再読み込みは確認できない。投稿はサブスクリプションなしと述べるが、READMEの抜粋から料金・利用条件の詳細は確認できない。 投稿は「無料・オープンソース」と述べる一方、公式READMEはGPL-3.0と明記している。READMEによればmacOS版は未署名・未公証で、初回起動時に「Open Anyway」が必要。READMEのステータス表記は「1.2。試用向けで、本番業務向けではない」。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/dextune/status/2121785261574979682"
+      ],
+      "fetched_at": "2026-12-17T02:37:26.923612+00:00",
+      "path": "entries/other/chopinregis-creabim.md",
+      "summary": "公式READMEによると、単一の建物モデルから平面・断面・立面・シート・数量表・IFCを作成し、モデルの編集を各ビューに反映する。SVG平面図、ベクターPDFシート、CSV/XLSXのスケジュールと数量表、IFC4、Blender向けglTF、FreeCAD文書の出力を案内している。投稿者は材料・アセンブリ層ごとの数量"
     },
     {
       "name": "svg.filter.js",
@@ -92809,6 +93120,30 @@
       ],
       "fetched_at": "2026-12-01T09:38:07.490863+00:00",
       "path": "articles/2026-11-27-author-quantifying-and-bridging-the-spoken-written-vocabulary-gap-in-japanese-tts-with.md"
+    },
+    {
+      "name": "SOV-Transcribe-1",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Transcribe-1",
+      "model": "salesforce-sovereign-intelligence/SOV-Transcribe-1",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "具体的なGPU要件はモデルカードの確認範囲では特定できず、実行環境の適合性は不明。",
+      "downloads": 1470,
+      "likes": 81,
+      "created": "2026-11-10",
+      "updated": "2026-11-11",
+      "type": "model",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121786525830529508"
+      ],
+      "fetched_at": "2026-12-17T02:46:41Z",
+      "path": "models/tts-audio/salesforce-sovereign-intelligence-sov-transcribe-1.md",
+      "summary": "モデルカードは、非ストリーミング音声認識（ASR）用として、音声の文字起こしに加え、自然言語の指示で逐語・整文、句読点、大文字小文字、数値表記などを制御できると説明している。名前や専門用語などの文脈情報を与える使い方も記載されている。これらは提供者の説明であり、独立した性能評価ではない。"
     },
     {
       "name": "Sophon-Realtime v1",
