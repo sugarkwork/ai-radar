@@ -1,5 +1,5 @@
 {
-  "count": 3580,
+  "count": 3581,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16906,6 +16906,24 @@
       ],
       "fetched_at": "2026-11-08T10:43:52Z",
       "path": "articles/2026-10-22-bober_smart-0-80-000-x.md"
+    },
+    {
+      "name": "15 things you can do with Grok Bot while you're busy doing something else",
+      "genre": "article",
+      "url": "https://x.com/XFreeze/status/2113510936242016555",
+      "published": "2026-10-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "15項目の機能・効果は記事著者の説明であり、すべての機能の提供状況、アカウント条件、地域差、再現性は未確認。公式規約では接続サービスへのアクセスや操作、永続クラウド環境でのデータ保持・同一ユーザーのBot間の環境共有が説明されている。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/tetumemo/status/2121804148459114996"
+      ],
+      "fetched_at": "2026-12-17T06:32:49.456047+00:00",
+      "path": "articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md"
     },
     {
       "type": "article",
