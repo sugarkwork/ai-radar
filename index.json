@@ -1,5 +1,5 @@
 {
-  "count": 3561,
+  "count": 3565,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6218,6 +6218,37 @@
       "fetched_at": "2026-12-01T03:42:48.098874+00:00",
       "path": "entries/3d-motion/spaitial-ai-spaitial-capture-prototype.md",
       "summary": "ARKitで空間をスキャンし、姿勢情報と撮影時刻を持つJPEGキーフレーム、フレームごとのカメラ姿勢とキャリブレーションを含むEcho-3用capture bundleを作成します。保存したスキャンを契約形式に照らして検証し、共有シートまたはFilesアプリ経由でZIPとして書き出せます。Core構成はテキスト案内と壁"
+    },
+    {
+      "name": "viczx-sculpt",
+      "genre": "3d-motion",
+      "url": "https://github.com/viczx1/viczx-sculpt",
+      "repo": "viczx1/viczx-sculpt",
+      "license": "GPL-3.0",
+      "stars": 14,
+      "language": "Rust",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 35,
+      "commit_cadence": "daily",
+      "commits_90d": 35,
+      "size_kb": 10839,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明・手順は対象リポジトリのREADMEに基づく。作者の説明であり、実用性・再現性は未確認（unverified）。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/CY160909/status/2132997533798441155"
+      ],
+      "fetched_at": "2026-12-17T05:16:12.202032+00:00",
+      "path": "entries/3d-motion/viczx1-viczx-sculpt.md",
+      "summary": "READMEは、テキストやスクリプトから3Dモデルを作り、手続き型テクスチャを作成・ベイクし、リギングやキーフレームアニメーションを設定してglTF/GLB、OBJ、STL、3MF、STEP、DXFなどへエクスポートできると説明しています。MCPサーバーにはeval、inspect、tx、exportの4ツールがあると"
     },
     {
       "name": "Asset Forge",
@@ -94601,6 +94632,37 @@
       "summary": "素材を棚卸しして編集案を提示し、承認後に言いよどみや無音を詰めて edit/final.mp4 に書き出す。字幕を焼き込めるほか、作業記録を project.md に残す。"
     },
     {
+      "name": "Open-Sora",
+      "genre": "video-gen",
+      "url": "https://github.com/hpcaitech/Open-Sora",
+      "repo": "hpcaitech/Open-Sora",
+      "license": "Apache-2.0",
+      "stars": 29993,
+      "language": "Python",
+      "created": "2024-02-20",
+      "updated": "2026-04-09",
+      "forks": 3120,
+      "open_issues": 16,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 34694,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「すべて無料」「Runwayのサブスクリプションは不要」という料金・利用条件は、添付READMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/heybhumi_/status/2133034354582659127"
+      ],
+      "fetched_at": "2026-12-17T05:17:55.805280+00:00",
+      "path": "entries/video-gen/hpcaitech-open-sora.md",
+      "summary": "公式READMEはOpen-Soraを動画生成プロジェクトとして紹介し、1.1でテキストからの生成、画像からの生成、動画からの生成などをサポートすると記載しています。バージョンごとに対応範囲が異なります。"
+    },
+    {
       "repo": "ATH-MaaS/Pixelle-Video",
       "name": "Pixelle-Video",
       "genre": "video-gen",
@@ -95083,6 +95145,37 @@
       "summary": "Claude Code / Codex 向けの「動画制作スキル」。製品プロモのような映像を Remotion のコードとして出力するので、生成後にタイムラインやテキストを編集できる（ mp4 を吐いて終わりではない）。"
     },
     {
+      "name": "FramePack",
+      "genre": "video-gen",
+      "url": "https://github.com/lllyasviel/FramePack",
+      "repo": "lllyasviel/FramePack",
+      "license": "Apache-2.0",
+      "stars": 17470,
+      "language": "Python",
+      "created": "2025-04-12",
+      "updated": "2025-10-16",
+      "forks": 1771,
+      "open_issues": 503,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 76,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「すべて無料」という料金条件はREADMEから確認できません。Windows版はモデルをHuggingFaceから自動取得し、30GB超のダウンロードが必要とREADMEに記載されています。性能値は作者の説明であり、独立実測ではありません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/heybhumi_/status/2133034354582659127"
+      ],
+      "fetched_at": "2026-12-17T05:19:08.506071+00:00",
+      "path": "entries/video-gen/lllyasviel-framepack.md",
+      "summary": "次フレーム（区間）予測で動画を段階的に生成するデスクトップソフトです。GUIでは画像をアップロードしてプロンプトを入力し、生成動画とプレビューを確認できます。READMEは入力コンテキストを一定長に圧縮し、動画の長さにかかわらず生成負荷が一定になると説明しています。"
+    },
+    {
       "name": "Wan2.1",
       "genre": "video-gen",
       "url": "https://github.com/Wan-Video/Wan2.1",
@@ -95461,6 +95554,37 @@
       "fetched_at": "2026-12-14T01:39:46.719146+00:00",
       "path": "entries/video-gen/zai-org-cogvideo.md",
       "summary": "公式READMEではCogVideoXのテキストからの動画生成、動画の続きを生成する機能、画像を入力に使う動画生成が紹介されている。CogVideoX-5B-I2Vは画像とプロンプトを使う画像から動画への生成に対応すると説明されている。"
+    },
+    {
+      "name": "HunyuanVideo",
+      "genre": "video-gen",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+      "repo": "Tencent-Hunyuan/HunyuanVideo",
+      "license": "unknown",
+      "stars": 12925,
+      "language": "Python",
+      "created": "2024-11-28",
+      "updated": "2026-10-08",
+      "forks": 1436,
+      "open_issues": 191,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 109277,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文はインストールや推論手順の項目一覧までで、具体的なコマンド・依存関係・実行条件を確認できません。ライセンスも取得済みデータでは不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/heybhumi_/status/2133034354582659127"
+      ],
+      "fetched_at": "2026-12-17T05:17:29.334590+00:00",
+      "path": "entries/video-gen/tencent-hunyuan-hunyuanvideo.md",
+      "summary": "公式READMEは、このリポジトリに動画生成モデルのPyTorch定義、事前学習済み重み、推論・サンプリングコードが含まれると説明しています。単一GPU推論、Gradioサーバー、複数GPU推論、FP8推論の項目も案内されています。"
     },
     {
       "repo": "deepbeepmeep/WanGP",

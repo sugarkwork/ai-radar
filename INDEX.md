@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3561 件 — リポジトリ 2497, リンク集 164, 記事 621, モデル 263, プロンプト 16 / ⚑ 要確認 3102 件
+収録 3565 件 — リポジトリ 2501, リンク集 164, 記事 621, モデル 263, プロンプト 16 / ⚑ 要確認 3106 件
 
-## リポジトリ（2497）
+## リポジトリ（2501）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1423,7 +1423,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-17 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-17 | MIT |
 
-### 動画生成パイプライン（203）
+### 動画生成パイプライン（206）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1441,6 +1441,7 @@
 | [Open Generative AI](entries/video-gen/anil-matcha-open-generative-ai.md) ⚑ | 37,950 | 7,270 | 毎日 | 60 | 2026-12-06 | 2026-12-06 | 2026-12-17 | MIT |
 | [airbnb/lottie-web](entries/video-gen/airbnb-lottie-web.md) ⚑ | 32,390 | 2,962 | 停滞 | 0 | 2025-09-01 | 2026-11-09 | 2026-12-17 | MIT |
 | [video-use](entries/video-gen/browser-use-video-use.md) ⚑ | 30,840 | 3,574 | 月次 | 0 | 2026-10-08 | 2026-11-10 | 2026-12-17 | MIT |
+| [Open-Sora](entries/video-gen/hpcaitech-open-sora.md) ⚑ | 29,993 | 3,120 | 停滞 | 0 | 2026-04-09 | 2026-12-17 | 2026-12-17 | Apache-2.0 |
 | [Pixelle-Video](entries/video-gen/ath-maas-pixelle-video.md) | 29,926 | 4,339 | 停滞 | 0 | 2026-06-14 | 2026-11-09 | 2026-12-17 | Apache-2.0 |
 | [hypit](entries/video-gen/hypit-ai-hypit.md) | 28,787 | 3,336 | 週次 | 12 | 2026-11-09 | 2026-11-09 | 2026-12-17 | Apache-2.0 改変版（追加条件あり、API上は NOASSERTION） |
 | [Generative Models by Stability AI](entries/video-gen/stability-ai-generative-models.md) ⚑ | 27,343 | 3,091 | 停滞 | 0 | 2025-12-16 | 2026-11-11 | 2026-12-17 | MIT |
@@ -1455,6 +1456,7 @@
 | [liabru/matter-js](entries/video-gen/liabru-matter-js.md) ⚑ | 18,614 | 2,001 | 月次 | 0 | 2026-09-30 | 2026-11-09 | 2026-12-17 | MIT |
 | [Wan2.2](entries/video-gen/wan-video-wan2.2.md) ⚑ | 18,508 | 2,456 | 停滞 | 0 | 2026-09-21 | 2026-11-10 | 2026-12-17 | Apache-2.0 |
 | [video-shotcraft](entries/video-gen/vincentwei1021-video-shotcraft.md) | 18,165 | 1,721 | 週次 | 14 | 2026-11-09 | 2026-11-09 | 2026-12-17 | Apache-2.0 |
+| [FramePack](entries/video-gen/lllyasviel-framepack.md) ⚑ | 17,470 | 1,771 | 停滞 | 0 | 2025-10-16 | 2026-12-17 | 2026-12-17 | Apache-2.0 |
 | [Wan2.1](entries/video-gen/wan-video-wan2.1.md) ⚑ | 17,416 | 4,041 | 停滞 | 0 | 2026-03-05 | 2026-11-11 | 2026-12-17 | Apache-2.0 |
 | [OpenMotion](entries/video-gen/nexu-io-openmotion.md) ⚑ | 17,236 | 1,725 | 毎日 | 100+ | 2026-11-28 | 2026-11-29 | 2026-12-17 | Apache-2.0 |
 | [Huobao Drama（火宝短剧）](entries/video-gen/chatfire-ai-huobao-drama.md) | 17,181 | 3,198 | 週次 | 8 | 2026-11-05 | 2026-11-09 | 2026-12-17 | CC BY-NC-SA 4.0（README のバッジ。GitHub API は NOASSERTION） |
@@ -1466,6 +1468,7 @@
 | [OpenCreator](entries/video-gen/krillinai-opencreator.md) | 14,269 | 1,590 | 毎日 | 100+ | 2026-11-09 | 2026-11-09 | 2026-12-17 | Apache-2.0 |
 | [Lemo-Opuscar](entries/video-gen/lemomo-ai-lemo-opuscar.md) | 14,050 | 1,690 | 毎日 | 100+ | 2026-11-08 | 2026-11-09 | 2026-12-17 | MIT (コード) / CC BY 4.0 (スタイル記述) |
 | [CogVideo & CogVideoX](entries/video-gen/zai-org-cogvideo.md) ⚑ | 13,335 | 1,422 | 停滞 | 0 | 2025-11-04 | 2026-12-14 | 2026-12-17 | Apache-2.0 |
+| [HunyuanVideo](entries/video-gen/tencent-hunyuan-hunyuanvideo.md) ⚑ | 12,925 | 1,436 | 月次 | 0 | 2026-10-08 | 2026-12-17 | 2026-12-17 | unknown |
 | [WanGP](entries/video-gen/deepbeepmeep-wangp.md) | 11,549 | 1,875 | 毎日 | 66 | 2026-11-09 | 2026-11-09 | 2026-12-17 | WanGP Community License 2.0 |
 | [LTX-Video (Legacy)](entries/video-gen/lightricks-ltx-video.md) ⚑ | 11,358 | 1,230 | 月次 | 2 | 2026-11-02 | 2026-11-11 | 2026-12-17 | Apache-2.0 |
 | [OpenShorts](entries/video-gen/mutonby-openshorts.md) ⚑ | 10,225 | 2,183 | 毎日 | 100+ | 2026-12-03 | 2026-12-03 | 2026-12-17 | MIT |
@@ -1631,7 +1634,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-17 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-17 | unknown |
 
-### 3D・モーション（198）
+### 3D・モーション（199）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1827,6 +1830,7 @@
 | [motion-tools-and-skills](entries/3d-motion/visualxintelligence-motion-tools-and-skills.md) ⚑ | 17 | 2 | 週次 | 16 | 2026-11-23 | 2026-11-23 | 2026-12-17 | MIT |
 | [VRMExMR](entries/3d-motion/camenduru-vrmexmr.md) ⚑ | 16 | 0 | 毎日 | 21 | 2026-11-05 | 2026-11-23 | 2026-12-17 | 未確認（API は NOASSERTION。ExMR 側の条件を確認） |
 | [Capture Prototype](entries/3d-motion/spaitial-ai-spaitial-capture-prototype.md) ⚑ | 14 | 2 | 週次 | 5 | 2026-11-10 | 2026-12-01 | 2026-12-17 | MIT-0 |
+| [viczx-sculpt](entries/3d-motion/viczx1-viczx-sculpt.md) ⚑ | 14 | 0 | 毎日 | 35 | 2026-12-14 | 2026-12-17 | 2026-12-17 | GPL-3.0 |
 | [Asset Forge](entries/3d-motion/jackdamnielzz-asset-forge.md) ⚑ | 13 | 1 | 月次 | 0 | 2026-10-23 | 2026-12-12 | 2026-12-17 | unknown |
 | [ComfyUI-TP-Mldepthpro2](entries/3d-motion/tpc2233-comfyui-tp-mldepthpro2.md) ⚑ | 12 | 0 | 週次 | 10 | 2026-11-22 | 2026-11-24 | 2026-12-17 | unknown |
 | [3dmodel](entries/3d-motion/fletcherholt-3dmodel-skill.md) ⚑ | 8 | 1 | 停滞 | 0 | 2026-06-16 | 2026-11-23 | 2026-12-17 | unknown |
@@ -4445,6 +4449,7 @@
 - [motion-tools-and-skills](entries/3d-motion/visualxintelligence-motion-tools-and-skills.md) — unverified / スキルの動作、レンダリング品質、制作時間の短縮効果、参考動画の再現精度は未検証。個別ツールの対応バージョンと外部サービスの料金も未確認。
 - [VRMExMR](entries/3d-motion/camenduru-vrmexmr.md) — unverified / ライセンス表記がなく、ExMR 側の利用条件（研究用か商用可か）を一次情報で確認できていない。商用利用の前に必ず確認する。
 - [Capture Prototype](entries/3d-motion/spaitial-ai-spaitial-capture-prototype.md) — unverified / 一次資料で未確認: 技術背景・有効性・実行条件。
+- [viczx-sculpt](entries/3d-motion/viczx1-viczx-sculpt.md) — unverified / 機能説明・手順は対象リポジトリのREADMEに基づく。作者の説明であり、実用性・再現性は未確認（unverified）。
 - [Asset Forge](entries/3d-motion/jackdamnielzz-asset-forge.md) — unverified / ライセンスはGitHubの取得情報で確認できず不明。README記載の機能・Godot 4.6でのテスト状況は作者の説明であり、独立した実測ではない。 GitHub APIでライセンスを確認できていません。
 - [ComfyUI-TP-Mldepthpro2](entries/3d-motion/tpc2233-comfyui-tp-mldepthpro2.md) — unverified / READMEはRTX 6000 ProとB200での実行・テストを述べているが、独立した動作確認ではない。GPU別のピークメモリ値もB200での記載であり、他環境での要件や再現性は未確認。ライセンスはGitHub API上でunknown。 GitHub APIでライセンスを確認できていません。
 - [3dmodel](entries/3d-motion/fletcherholt-3dmodel-skill.md) — unverified / 公開のGitHub Releasesページにリリース掲載なし。スキルの起動、生成物の品質、反復による改善幅、対応バージョン、外部生成サービスの料金と利用条件は未検証。リポジトリのライセンスはunknownで、転載・再配布の許諾は未確認。 GitHub APIでライセンスを確認できていません。
@@ -7178,6 +7183,7 @@
 - [Open Generative AI](entries/video-gen/anil-matcha-open-generative-ai.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は800以上のモデルを主張するが、公式READMEは600以上と記載している。 投稿は800以上のモデルとローカル実行を主張していますが、添付READMEは600以上と記載し、ローカル実行の条件を確認できません。投稿のこれらの主張は未確認です。
 - [airbnb/lottie-web](entries/video-gen/airbnb-lottie-web.md) — unverified / 一覧の6000ドルの制作費を代替という表現は費用効果の実証ではない。MITはコードのみで各アニメ素材の権利は別。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [video-use](entries/video-gen/browser-use-video-use.md) — unverified / 最新リリース、ElevenLabsと利用エージェントの料金・契約条件は未確認。トークン比較は作者の試算で、入力削減量、カット品質、ノイズ低減、再レンダリングの検出精度は独立に実測していない。
+- [Open-Sora](entries/video-gen/hpcaitech-open-sora.md) — unverified / 投稿の「すべて無料」「Runwayのサブスクリプションは不要」という料金・利用条件は、添付READMEでは確認できない。
 - [Generative Models by Stability AI](entries/video-gen/stability-ai-generative-models.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [processing/p5.js](entries/video-gen/processing-p5.js.md) — unverified / LGPL-2.1であり他の一覧項目と同じMITではない。配布・改変条件と入力素材の権利を確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Video2X](entries/video-gen/k4yt3x-video2x.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -7187,6 +7193,7 @@
 - [mojs/mojs](entries/video-gen/mojs-mojs.md) — unverified / MIT表記。紹介リストの費用削減を裏付ける実例試験なし。現行依存・ブラウザ互換も未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [liabru/matter-js](entries/video-gen/liabru-matter-js.md) — unverified / MIT表記。モーションの全自動制作を保証するものではない。数値安定性・性能は用途ごとの検証が必要で本調査未実行。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Wan2.2](entries/video-gen/wan-video-wan2.2.md) — unverified / READMEでは、依存関係、実行条件、最短の実行手順を確認できない。性能に関する記述はREADME上の主張であり、独立検証されていない。
+- [FramePack](entries/video-gen/lllyasviel-framepack.md) — unverified / 投稿の「すべて無料」という料金条件はREADMEから確認できません。Windows版はモデルをHuggingFaceから自動取得し、30GB超のダウンロードが必要とREADMEに記載されています。性能値は作者の説明であり、独立実測ではありません。
 - [Wan2.1](entries/video-gen/wan-video-wan2.1.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [OpenMotion](entries/video-gen/nexu-io-openmotion.md) — unverified / 一次資料で未確認: 技術背景。
 - [Concat](entries/video-gen/jub0t-concat.md) — unverified / AGPL-3.0。モデルには別ライセンスの可能性がある。オフライン動作や4K出力は当方未検証。 実行・品質は未検証。
@@ -7194,6 +7201,7 @@
 - [paperjs/paper.js](entries/video-gen/paperjs-paper.js.md) — unverified / LICENSE.txtでMIT本文を原チェック確認。実行負荷・ブラウザ互換・制作効果は未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [MoviePy](entries/video-gen/zulko-moviepy.md) — unverified / README says MoviePy is slower than using ffmpeg directly. Version 1 is no longer maintained; version 2 introduced breaking changes.
 - [CogVideo & CogVideoX](entries/video-gen/zai-org-cogvideo.md) — unverified / 投稿の「完全無料」という主張はREADMEから確認できず、利用料金は不明。READMEはCogVideoX-2BのApache 2.0ライセンス変更を記載しているが、他モデルのライセンス条件はこの資料だけでは確定できない。記載された環境での実用性・再現性は未確認。
+- [HunyuanVideo](entries/video-gen/tencent-hunyuan-hunyuanvideo.md) — unverified / 提供されたREADME本文はインストールや推論手順の項目一覧までで、具体的なコマンド・依存関係・実行条件を確認できません。ライセンスも取得済みデータでは不明です。 GitHub APIでライセンスを確認できていません。
 - [LTX-Video (Legacy)](entries/video-gen/lightricks-ltx-video.md) — unverified / READMEではLTX-Video v0.9.xは旧版とされ、現在は新規プロジェクトにLTX-2.5を推奨している。モデル重みの利用条件はこのREADME抜粋から確認できない。
 - [OpenShorts](entries/video-gen/mutonby-openshorts.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [NVlabs/Sana — SANA-Video 2.5](entries/video-gen/nvlabs-sana.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
