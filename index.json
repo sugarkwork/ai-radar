@@ -1,5 +1,5 @@
 {
-  "count": 3594,
+  "count": 3596,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18470,6 +18470,24 @@
       "path": "articles/2026-12-16-author-cgbox-blender-lazy-path.md"
     },
     {
+      "name": "CLO Virtual Fashion releases Marvelous Designer 2026.2",
+      "genre": "article",
+      "url": "https://www.cgchannel.com/2026/12/clo-virtual-fashion-releases-marvelous-designer-2026-2/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能、対応環境、価格は記事の記載内容で、独立した動作確認ではない。記事は2026.2がWindows 11、RHEL/Rocky Linux 9.5以降、macOS 15.0以降で利用可能と記載する。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/theCGchannel/status/2133138841397522723"
+      ],
+      "fetched_at": "2026-12-17T12:23:57.188762+00:00",
+      "path": "articles/2026-12-16-author-clo-virtual-fashion-releases-marvelous-designer-2026.2.md"
+    },
+    {
       "name": "CNCF、OpenShellをSandboxプロジェクトとして迎え、AIエージェントのランタイム管理を紹介",
       "genre": "article",
       "url": "https://www.cncf.io/announcements/2026/11/10/cncf-hits-major-milestones-with-global-community-growth-record-industry-investment-and-a-new-generation-of-projects-to-build-ai-systems-in-production/",
@@ -34252,6 +34270,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/sloemo01-diorama.md",
       "summary": "Three.jsで小さなジオラマシーンを制作するためのplaybookとコードキット。READMEでは、pixel、stroked toon、pixel + strokeの見た目、アセットと自作ジオメトリの選択、テンプレート、QA harness、制作例を案内している。出典: https://github.com/sl"
+    },
+    {
+      "name": "article2media",
+      "genre": "coding-agent",
+      "url": "https://github.com/threerocks/article2media",
+      "repo": "threerocks/article2media",
+      "license": "MIT",
+      "stars": 703,
+      "language": "JavaScript",
+      "created": "2026-11-08",
+      "updated": "2026-11-23",
+      "forks": 111,
+      "open_issues": 3,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 16261,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121816716191674651"
+      ],
+      "fetched_at": "2026-12-17T12:26:28.953681+00:00",
+      "path": "entries/coding-agent/threerocks-article2media.md",
+      "summary": "公式READMEでは、記事や動画から長図、小紅書向けカード、公众号の組版、縦型の口播動画などを生成するClaude Code / Codex Skillsとして紹介されている。記事取得、動画の文字起こし、改写、翻訳、画像・動画生成など10個の能力を個別または組み合わせて利用する構成。READMEは各成果物に自動チェック"
     },
     {
       "name": "Social Media Skills",
