@@ -14,6 +14,12 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: whitearajiru の投稿](https://x.com/whitearajiru/status/2121853438300713032)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121857384566116585)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121857279997989253)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2121854278285639978)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121854210748842050)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121847863911305618)
@@ -85,6 +91,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/opentoonz/opentoonz>。
 - [X: OnyxBuilds_666 の投稿](https://x.com/OnyxBuilds_666/status/2133576198399910357)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121854431595749887)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121845790868218165)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: LidaMidorin の投稿](https://x.com/LidaMidorin/status/2133550404466020353)
