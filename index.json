@@ -1,5 +1,5 @@
 {
-  "count": 3575,
+  "count": 3580,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3801,6 +3801,37 @@
       "fetched_at": "2026-12-16T05:42:42.816905+00:00",
       "path": "entries/3d-motion/rive-app-rive-wasm.md",
       "summary": "Riveファイルを扱うJavaScript/TypeScriptおよびWebAssemblyランタイム。高水準APIでインタラクションやアニメーションを操作でき、低水準APIでは複数のアートボード、アニメーション、ステートマシンを1つのキャンバスで扱う独自のレンダーループを構成できます。"
+    },
+    {
+      "name": "Humanoit",
+      "genre": "3d-motion",
+      "url": "https://github.com/azakhary/humanoit",
+      "repo": "azakhary/humanoit",
+      "license": "MIT",
+      "language": "JavaScript",
+      "stars": 958,
+      "forks": 138,
+      "open_issues": 8,
+      "size_kb": 14100,
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "archived": false,
+      "commits_30d": 35,
+      "commits_90d": 35,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/azakhary/status/2133222828396724334"
+      ],
+      "fetched_at": "2026-12-17T06:19:34.116091+00:00",
+      "path": "entries/3d-motion/azakhary-humanoit.md",
+      "summary": "公式READMEは、ブラウザー上の3Dエディターでキャラクターの体や顔の調整、髪の編集、衣服のパターン編集と布のシミュレーション、アニメーション、モデルの書き出しができると説明しています。投稿者は音声に合わせた顔のアニメーション、動的な筋肉表現、MCP対応なども紹介していますが、これらの詳細はここで提供されたREADM"
     },
     {
       "name": "QuadriFlow",
@@ -50165,6 +50196,27 @@
       "summary": "利用者の推薦をもとに、既知のソフトウェアやサービスに代わる選択肢を見つけるためのサイトです。"
     },
     {
+      "name": "Atlas Fields Studio（Heaviside-2）",
+      "genre": "link-service",
+      "url": "https://fields-studio.arenaphysica.com/",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページ・関連資料に料金の記載を確認できず。",
+      "signup_required": "Terms of ServiceとPrivacy Policyへの同意を求める画面が表示される。アカウント登録の要否は不明。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金は公式資料で確認できず不明。Terms of ServiceとPrivacy Policyへの同意を求める画面を確認したが、利用にアカウント登録やAPIキー、支払方法が必要かは不明。Heaviside-2の性能や予測精度は提供者の説明であり、独立検証していない。",
+      "type": "link",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/arenaphysica/status/2132930528122679685"
+      ],
+      "fetched_at": "2026-12-17T06:16:55Z",
+      "path": "links/link-service/fields-studio.arenaphysica.com-atlas-fields-studio-heaviside-2.md",
+      "summary": "Arena PhysicaのAtlas Fields Studioは、Heavisideを使った電磁界予測を操作して確認するインタラクティブなビューアー。提供者はHeaviside-2をアンテナおよびSerDes設計向けの電磁界モデルと説明している。"
+    },
+    {
       "name": "Atomic Chat",
       "genre": "link-service",
       "url": "https://atomic.chat/",
@@ -73339,6 +73391,37 @@
       "summary": "Google Meet・Microsoft Teams・Zoomにボットが参加し、話者付きの文字起こしをリアルタイムに取得できると開発元は説明している。発話が重なると話者欄が空になる場合がある。[公式README](https://github.com/Vexa-ai/vexa/blob/main/README.md)"
     },
     {
+      "name": "TrenchBroom",
+      "genre": "other",
+      "url": "https://github.com/TrenchBroom/TrenchBroom",
+      "repo": "TrenchBroom/TrenchBroom",
+      "license": "GPL-3.0",
+      "stars": 2950,
+      "language": "C++",
+      "created": "2012-04-12",
+      "updated": "2026-12-16",
+      "forks": 404,
+      "open_issues": 438,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 171317,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は「跨平台3D关卡编辑器」と述べて対象を一般的な3Dレベル編集と受け取れる表現ですが、対象リポジトリのREADMEはQuakeエンジン系ゲーム向けと明記しています。 投稿文の「跨平台3D关卡编辑器」は対象を一般的な3Dレベル編集と受け取れる表現ですが、READMEはQuakeエンジン系ゲーム向けと説明しています。READMEに列挙されたゲーム以外はカスタムゲーム設定で対応できる場合があるものの、個別の対応状況は確認できません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133162037664714790"
+      ],
+      "fetched_at": "2026-12-17T06:19:01.301298+00:00",
+      "path": "entries/other/trenchbroom-trenchbroom.md",
+      "summary": "3Dおよび最大3つの2Dビューでレベルを編集できます。ブラシ編集、頂点編集、クリッピング、スケーリング、シアリング、CSG操作に対応します。README記載の対応ゲームはQuake（StandardおよびValve 220形式）、Quake 2、部分対応のQuake 3（パッチとブラシプリミティブは未対応）、Hexen"
+    },
+    {
       "name": "BlueMap",
       "genre": "other",
       "url": "https://github.com/BlueMap-Minecraft/BlueMap",
@@ -77733,6 +77816,37 @@
       "fetched_at": "2026-12-07T01:40:58.556501+00:00",
       "path": "entries/other/nullmoth-daisy.md",
       "summary": "公式READMEは、Windowsの64-bitおよび32-bitプログラムと、現行macOSで開けない32-bit Macアプリを、コードを事前に書き換えてMacアプリにすると説明している。Windows側の機能として、64-bitではDirect3D 9/11/12、DirectSound、XAudio2、XInp"
+    },
+    {
+      "name": "FuncGodot",
+      "genre": "other",
+      "url": "https://github.com/func-godot/func_godot_plugin",
+      "repo": "func-godot/func_godot_plugin",
+      "license": "MIT",
+      "stars": 913,
+      "forks": 86,
+      "open_issues": 7,
+      "size_kb": 408,
+      "language": "GDScript",
+      "created": "2023-12-12",
+      "updated": "2026-12-03",
+      "archived": false,
+      "commits_30d": 2,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133162037664714790"
+      ],
+      "fetched_at": "2026-12-17T06:18:35.585266+00:00",
+      "path": "entries/other/func-godot-func_godot_plugin.md",
+      "summary": "公式READMEによると、Quake MAP形式とValve Map Format（VMF）のマップファイルからGodotシーンを生成するGodot 4プラグイン。マップ形状からメッシュや衝突形状を作成し、テクスチャ定義からマテリアルやUVを扱う。エンティティ定義、TrenchBroom連携、NetRadiant Cu"
     },
     {
       "name": "Manufacturing WeChat Mini Program Starter",
@@ -88497,6 +88611,25 @@
       "risk_notes": "承認前停止は指示でありファイル書込ロックではないと本人も注記。完全な原文をここでは取得していないためpromptを創作せず記事として残す。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-07",
       "path": "articles/2026-11-09-https-x.com-codex_lab_-status-2119117120554557668.md"
+    },
+    {
+      "name": "GPT-6.3 Astra - how to get 101% of the best OpenAI model (full prompting course)",
+      "genre": "prompt-design",
+      "url": "https://x.com/i/article/2131645813109460992",
+      "published": "2026-12-12",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "「101%」や「OpenAIが出した最高のモデル」といった宣伝的な表現、広範な性能・効果の主張がある。具体的なプロンプト例や設定手順は記事内に掲載されている。 モデルの優位性、他者の作例・利用実績、料金や利用量に関する記述は記事内の著者または引用投稿者の主張で、独立に検証していない。記事内の手順についても実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/j4kcdq/status/2133045943285240171"
+      ],
+      "fetched_at": "2026-12-17T06:16:59.249996+00:00",
+      "path": "articles/2026-12-12-author-gpt-6.3-astra-how-to-get-101-of-the-best-openai-model-full-prompting-course.md"
     },
     {
       "name": "Gemma4-for-MiniMax-H3-Prompt-Extend",
