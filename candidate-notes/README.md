@@ -32,10 +32,15 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: ptb_games の投稿](https://x.com/ptb_games/status/2133573109298905322)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+- [X: hawkymisc の投稿](https://x.com/hawkymisc/status/2121835396262756353)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: dextune の投稿](https://x.com/dextune/status/2121830558397616545)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2121830557999054849)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/mrbizarro/Phosphene>。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121835586474369404)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121827865784398074)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121831318791094376)
@@ -48,8 +53,12 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/RobertTLange/status/2121172489111843153>。
 - [X: Touma_945 の投稿](https://x.com/Touma_945/status/2133513890516615672)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121841877892624517)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121826778507354301)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121842165345038769)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121825655125938400)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/blender/blender>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/opentoonz/opentoonz>。
@@ -57,6 +66,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: LidaMidorin の投稿](https://x.com/LidaMidorin/status/2133550404466020353)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121839939948335230)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121824112641486994)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: JinYu762 の投稿](https://x.com/JinYu762/status/2133163659173990487)
