@@ -1,5 +1,5 @@
 {
-  "count": 3596,
+  "count": 3600,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -35543,6 +35543,37 @@
       "summary": "Claude CodeまたはCodexを実行エージェントとして、Issueに記した成果・受け入れ条件・優先度に沿う作業をキューで進める。計画、実装、検証、引き継ぎを管理し、ブラウザーやスマートフォンから会話、ターミナル、ファイル、Git変更、承認、実行概要を確認できる。中断後の復旧、プロジェクト方針に沿ったコミット・プ"
     },
     {
+      "name": "Fin 2x skills — incident-tools / five-whys",
+      "genre": "coding-agent",
+      "url": "https://github.com/intercom/2x-skills",
+      "repo": "intercom/2x-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は小規模なプロンプト等とのベンチマークで有用性を確認したと述べているが、READMEには比較条件や結果の詳細がなく、独立検証もしていない。手順の実用性・再現性は未確認。",
+      "stars": 288,
+      "forks": 16,
+      "open_issues": 0,
+      "size_kb": 433,
+      "language": "Shell",
+      "created": "2026-06-30",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 8,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/brian_scanlan/status/2120504366821974366"
+      ],
+      "fetched_at": "2026-12-17T13:10:44.070802+00:00",
+      "path": "entries/coding-agent/intercom-2x-skills.md",
+      "summary": "公式READMEによると、incident-toolsのfive-whysスキルは、影響から実行可能な根本原因までの因果関係を組み立て、各主張を一次資料と照合するfact-checker subagentと、因果のつながりを検証するcynic subagentを含む。"
+    },
+    {
       "name": "Muse Agent Operations Kit",
       "genre": "coding-agent",
       "url": "https://github.com/Chisiki1/muse-agent-operations-kit",
@@ -50364,6 +50395,37 @@
       "summary": "オープンライセンスの画像、音声などを検索する。READMEでは、公開検索エンジンと、フロントエンドからデータベースを検索するDjango REST APIを説明している。"
     },
     {
+      "name": "Free Proxy Airport v7",
+      "genre": "link-service",
+      "url": "https://github.com/sunmiao4458/free-proxy-airport",
+      "repo": "sunmiao4458/free-proxy-airport",
+      "license": "unknown",
+      "stars": 731,
+      "language": "Python",
+      "created": "2026-06-22",
+      "updated": "2026-12-17",
+      "forks": 118,
+      "open_issues": 0,
+      "commits_30d": 73,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2666,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料ノードの安定性・安全性は保証されず、重要アカウントや機密データでの利用には注意が必要。READMEの機能説明や購読手順は独立検証していない。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121819983730614630"
+      ],
+      "fetched_at": "2026-12-17T13:15:55.058589+00:00",
+      "path": "entries/link-service/sunmiao4458-free-proxy-airport.md",
+      "summary": "READMEによると、GitHub Actionsが30分ごとに公開ノードを集約し、遅延テストとタイムアウト・無効ノードの除外を行い、健康度順に並べた購読設定を生成する。HK / JP / US / AIのグループ、FALLBACKによる自動降格、OpenAI / ChatGPT / Claude / Anthropi"
+    },
+    {
       "name": "Brown Dust 2 L2D Viewer",
       "genre": "link-service",
       "url": "https://github.com/Jelosus2/BD2-L2D-Viewer",
@@ -50758,6 +50820,28 @@
       "fetched_at": "2026-12-01T00:00:00Z",
       "path": "links/link-service/cua.ai-cua-driver.md",
       "summary": "AIエージェントからデスクトップアプリを操作するためのツール。公式ドキュメントでは、macOS、Windows、Linuxに対応すると説明されている。"
+    },
+    {
+      "name": "Free Proxy Airport Clash订阅",
+      "genre": "link-service",
+      "url": "https://sunmiao4458.github.io/free-proxy-airport/clash.yaml",
+      "pricing": "free",
+      "pricing_detail": "READMEでは無料ノード購読として案内。料金条件は明記なし。",
+      "signup_required": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "無料プロキシの提供元・運用者を確認できず、配布設定の一部に証明書検証を無効化するskip-cert-verify: trueがある。投稿者自身も安定性・安全性の保証がないと注意している。 READMEは公開無料ノードの集約、遅延測定、異常ノード除外、地域・AI分組、サービス別分流を説明しているが、これらは作者の説明であり独立実測ではない。ノードの安全性、稼働状況、実用性は未確認。実際の設定内容にはskip-cert-verify: trueのノードも含まれているため、通信の安全性を確認できない用途では使用を避けること。",
+      "type": "link",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121819983730614630"
+      ],
+      "fetched_at": "2026-12-17T00:00:00Z",
+      "path": "links/link-service/sunmiao4458.github.io-free-proxy-airport-clash.md",
+      "summary": "Clash Verge / Mihomo向けの無料プロキシノード購読設定を提供するリンク。"
     },
     {
       "name": "FreebieBot",
@@ -86360,6 +86444,30 @@
       "fetched_at": "2026-12-15T07:11:51Z",
       "path": "models/other/davidau-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-gguf.md",
       "summary": "GGUF形式のQwen3.5-9B派生モデル。モデルカードは画像入力に対応すると説明し、画像利用にはGGUFと同じフォルダにmmprojファイルを1つ置くよう案内しています。ベンチマークや量子化版の性能は作者による報告です。"
+    },
+    {
+      "name": "Qwen3.8-27B Hessian-refined Unsloth Q4_K_XL GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/christophedevriese/Qwen3.8-27B-Hessian-Refined-GGUF",
+      "model": "christophedevriese/Qwen3.8-27B-Hessian-Refined-GGUF",
+      "license": "不明（モデルカードにライセンス表示を確認できず。上流モデルのライセンスと再配布条件の確認を促している）",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード上でライセンス表示を確認できず、再配布条件は不明。作者自身が評価を予備的とし、一般的なモデル品質の向上を示すものではないと明記している。",
+      "downloads": 344,
+      "likes": 2,
+      "created": "2026-11-12",
+      "updated": "2026-11-12",
+      "type": "model",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121818983514968418"
+      ],
+      "fetched_at": "2026-12-17T13:13:51Z",
+      "path": "models/other/christophedevriese-qwen3.8-27b-hessian-refined-gguf.md",
+      "summary": "Qwen3.8-27Bを基にしたGGUF形式のモデル。配布元カードに、llama.cppでのサーバー起動・CLI推論、Ollamaなどでの利用例が掲載されている。作者の評価では、BF16相対の短文脈KLダイバージェンスが元の量子化モデルより13.23%低下した一方、WikiText-2 validation perpl"
     },
     {
       "type": "model",

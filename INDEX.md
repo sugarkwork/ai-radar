@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3596 件 — リポジトリ 2523, リンク集 165, 記事 627, モデル 265, プロンプト 16 / ⚑ 要確認 3134 件
+収録 3600 件 — リポジトリ 2525, リンク集 166, 記事 627, モデル 266, プロンプト 16 / ⚑ 要確認 3138 件
 
-## リポジトリ（2523）
+## リポジトリ（2525）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -773,7 +773,7 @@
 | [X流量助手](entries/other/eason0086-x-views-extension.md) ⚑ | 0 | 0 | 週次 | 14 | 2026-12-17 | 2026-12-17 | 2026-12-17 | unknown |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-17 | MIT |
 
-### コーディングエージェント（384）
+### コーディングエージェント（385）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1054,6 +1054,7 @@
 | [lencx-skills](entries/coding-agent/lencx-skills.md) ⚑ | 301 | 24 | 停滞 | 0 | 2026-08-21 | 2026-11-29 | 2026-12-17 | MIT |
 | [vox-explainer](entries/coding-agent/ck42bb-vox-explainer-skill.md) ⚑ | 297 | 40 | 停滞 | 0 | 2026-07-11 | 2026-11-22 | 2026-12-17 | MIT |
 | [PandaDOS](entries/coding-agent/uniquechao-pandados.md) ⚑ | 289 | 0 | 週次 | 10 | 2026-11-17 | 2026-11-22 | 2026-12-17 | Apache-2.0 |
+| [Fin 2x skills — incident-tools / five-whys](entries/coding-agent/intercom-2x-skills.md) ⚑ | 288 | 16 | 週次 | 8 | 2026-12-12 | 2026-12-17 | 2026-12-17 | MIT |
 | [Muse Agent Operations Kit](entries/coding-agent/chisiki1-muse-agent-operations-kit.md) ⚑ | 288 | 33 | 週次 | 9 | 2026-12-05 | 2026-12-06 | 2026-12-17 | MIT |
 | [BLENDER-ANYTHING](entries/coding-agent/tielixir-blender-anything.md) ⚑ | 286 | 20 | 週次 | 6 | 2026-12-16 | 2026-12-17 | 2026-12-17 | MIT |
 | [music-skill](entries/coding-agent/owoevan-dev-music-skill.md) ⚑ | 274 | 32 | 毎日 | 48 | 2026-11-23 | 2026-11-23 | 2026-12-17 | MIT |
@@ -2579,7 +2580,7 @@
 | [Awesome GPT‑6.3 Astra](entries/link-inspiration/flowith-ai-awesome-gpt-6.3-astra.md) ⚑ | 180 | 15 | 週次 | 12 | 2026-12-13 | 2026-12-14 | 2026-12-17 | CC0-1.0 |
 | [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) ⚑ | 27 | 7 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-17 | CC0-1.0 |
 
-### リンク（サービス・ツール）（13）
+### リンク（サービス・ツール）（14）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2591,6 +2592,7 @@
 | [Prehistoric Animal Museum](entries/link-service/s010s-prehistoric-animal-museum.md) ⚑ | 1,284 | 155 | 週次 | 9 | 2026-12-01 | 2026-12-17 | 2026-12-17 | AGPL-3.0 |
 | [BiliSail（哔帆）](entries/link-service/ckopoer-bilisail.md) ⚑ | 1,086 | 59 | 毎日 | 100+ | 2026-12-07 | 2026-12-07 | 2026-12-17 | GPL-3.0 |
 | [Openverse](entries/link-service/wordpress-openverse.md) ⚑ | 765 | 351 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-17 | MIT |
+| [Free Proxy Airport v7](entries/link-service/sunmiao4458-free-proxy-airport.md) ⚑ | 731 | 118 | 毎日 | 73 | 2026-12-17 | 2026-12-17 | 2026-12-17 | unknown |
 | [Brown Dust 2 L2D Viewer](entries/link-service/jelosus2-bd2-l2d-viewer.md) ⚑ | 708 | 116 | 毎日 | 30 | 2026-12-06 | 2026-12-15 | 2026-12-17 | MIT |
 | [K7](entries/link-service/kaybi-gh-k7.md) ⚑ | 365 | 22 | 毎日 | 100+ | 2026-12-14 | 2026-12-15 | 2026-12-17 | AGPL-3.0 |
 | [OnlyTranslate（只译）](entries/link-service/airhunter-onlytranslate.md) ⚑ | 260 | 21 | 週次 | 18 | 2026-12-13 | 2026-12-15 | 2026-12-17 | unknown |
@@ -2682,9 +2684,9 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（165）
+## リンク集（166）
 
-### リンク（サービス・ツール）（44）
+### リンク（サービス・ツール）（45）
 
 - **[AlternativeTo](links/link-service/alternativeto.net-alternativeto.md)**  free
   - 利用者の推薦をもとに、既知のソフトウェアやサービスに代わる選択肢を見つけるためのサイトです。
@@ -2710,6 +2712,8 @@
   - UCloud（优刻得）系の GPU クラウド。AI の学習・推論・画像生成用に GPU インスタンスを時間・日・月単位で借りる。
 - **[Cua Driver](links/link-service/cua.ai-cua-driver.md)**  free
   - AIエージェントからデスクトップアプリを操作するためのツール。公式ドキュメントでは、macOS、Windows、Linuxに対応すると説明されている。
+- **[Free Proxy Airport Clash订阅](links/link-service/sunmiao4458.github.io-free-proxy-airport-clash.md)** ⚑  free
+  - Clash Verge / Mihomo向けの無料プロキシノード購読設定を提供するリンク。
 - **[FreebieBot](links/link-service/x.ai-freebiebot.md)** ⚑
   - 購入不要の懸賞・プレゼント企画を見つけ、応募先へのリンクを提示するGrok Botテンプレート。
 - **[Google Antigravity — Get started](links/link-service/antigravity.google-google-antigravity-get-started.md)**
@@ -3065,7 +3069,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（265）
+## モデル（266）
 
 ### モデル推論・配信（90）
 
@@ -3250,7 +3254,7 @@
 - **[unsloth/Qwen3.8-Flash-Next-GGUF](models/model-serving/unsloth-qwen3.8-flash-next-gguf.md)** ⚑  free / unsloth
   - Qwen3.8-Flash-NextのUnsloth配布GGUF量子化群。紹介対象のUD-IQ2_XSは3分割で約70.6GiB。
 
-### その他（60）
+### その他（61）
 
 - **[169Pi/Alpie_seed](models/other/169pi-alpie_seed.md)** ⚑  free / 169Pi
   - Qwen3.5-9Bを基にしたAlpie_seed。OllamaとGGUF配布があり、紹介はSWE-Bench Verifiedのコーディング評価。
@@ -3344,6 +3348,8 @@
   - **学習せずに重みを直接編集して、モデルの病的な挙動を直したチェックポイント**。Qwen3.5-0.8B が数学問題でトークン上限までループする症状を、勾配降下も微調整も使わずに修正している。
 - **[Qwen3.5-9B The Defiant Fable Uncensored Heretic NEO IMATRIX MAX MTP GGUF](models/other/davidau-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-gguf.md)** ⚑
   - GGUF形式のQwen3.5-9B派生モデル。モデルカードは画像入力に対応すると説明し、画像利用にはGGUFと同じフォルダにmmprojファイルを1つ置くよう案内しています。ベンチマークや量子化版の性能は作者による報告です。
+- **[Qwen3.8-27B Hessian-refined Unsloth Q4_K_XL GGUF](models/other/christophedevriese-qwen3.8-27b-hessian-refined-gguf.md)** ⚑
+  - Qwen3.8-27Bを基にしたGGUF形式のモデル。配布元カードに、llama.cppでのサーバー起動・CLI推論、Ollamaなどでの利用例が掲載されている。作者の評価では、BF16相対の短文脈KLダイバージェンスが元の量子化モデルより13.23%低下した一方、WikiText-2 validation perpl
 - **[Qwen3.8-27B TURBO Fable Cold Fusion Heretic NEO-CODER-MAX MTP GGUF](models/other/davidau-qwen3.8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-neo-coder-max-mtp-gguf.md)** ⚑  free / DavidAU
   - Qwen3.8-27Bの長名のGGUF配布。紹介の11.67GBはIQ2_Mファイルに一致し、他に複数の高ビット量子とmmprojがある。
 - **[Qwen3.8-27B-QSA-Heretic-GGUF](models/other/kiyo1130-qwen3.8-27b-qsa-heretic-gguf.md)**
@@ -5485,6 +5491,7 @@
 - [lencx-skills](entries/coding-agent/lencx-skills.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [vox-explainer](entries/coding-agent/ck42bb-vox-explainer-skill.md) — unverified / READMEの費用目安（60秒動画あたり約3〜8ドル）は2026年7月時点のAtlas Cloud価格に基づく記載で、現行価格や実際の生成費用は未確認。配布手順のclone URLはYOURUSERを含むため、README記載のままでは有効な導入先を示していない。
 - [PandaDOS](entries/coding-agent/uniquechao-pandados.md) — unverified / 特定の導入環境での動作や効果は独立検証していない。運用にはBun、Git、tmux、認証済みClaude CodeまたはCodex CLIが必要。
+- [Fin 2x skills — incident-tools / five-whys](entries/coding-agent/intercom-2x-skills.md) — unverified / 投稿者は小規模なプロンプト等とのベンチマークで有用性を確認したと述べているが、READMEには比較条件や結果の詳細がなく、独立検証もしていない。手順の実用性・再現性は未確認。
 - [Muse Agent Operations Kit](entries/coding-agent/chisiki1-muse-agent-operations-kit.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [BLENDER-ANYTHING](entries/coding-agent/tielixir-blender-anything.md) — unverified / 精度の数値はREADME記載の合成テスト映像での結果で、実映像での再現性は確認できていません。Claude Code以外のエージェントは未試行とREADMEに記載されています。
 - [music-skill](entries/coding-agent/owoevan-dev-music-skill.md) — unverified / READMEで参照されるInstall節の内容は確認できていないため、レンダラーや音源バンクの詳細な依存関係・導入条件は未確認です。
@@ -5923,6 +5930,7 @@
 - [Prehistoric Animal Museum](entries/link-service/s010s-prehistoric-animal-museum.md) — unverified / 投稿は18種と説明していますが、READMEは全60展示と記載しています。投稿の種数は確認できません。README上のライセンスはコードがAGPL-3.0-only、オリジナル文章・ナレーション・展示背景等がCC BY-NC-SA 4.0で、第三者素材には個別条件があります。
 - [BiliSail（哔帆）](entries/link-service/ckopoer-bilisail.md) — unverified / READMEの記載はプロジェクト側の説明であり、実用性や各プラットフォームでの動作を独立に検証したものではない。README上でもAndroid実機での実行・再生・ダウンロード・更新、macOSとiOSの実機起動・再生・署名等は未確認とされている。
 - [Openverse](entries/link-service/wordpress-openverse.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
+- [Free Proxy Airport v7](entries/link-service/sunmiao4458-free-proxy-airport.md) — unverified / 無料ノードの安定性・安全性は保証されず、重要アカウントや機密データでの利用には注意が必要。READMEの機能説明や購読手順は独立検証していない。ライセンスは不明。 GitHub APIでライセンスを確認できていません。
 - [Brown Dust 2 L2D Viewer](entries/link-service/jelosus2-bd2-l2d-viewer.md) — unverified / READMEでは対応するアニメーション形式、利用手順、実行条件の詳細は確認できない。投稿者はLive2DとSpineに対応すると述べているが、READMEでの確認はない。
 - [K7](entries/link-service/kaybi-gh-k7.md) — unverified / MacとiOSは未テスト、Linuxクライアントは実験的とREADMEに記載。投稿にある「FFmpegトランスコード」はREADMEの本文で確認できたが、ハードウェアアクセラレーションの対応条件は不明。
 - [OnlyTranslate（只译）](entries/link-service/airhunter-onlytranslate.md) — unverified / 各翻訳サービスの料金、API利用上限、アカウントや支払い方法の要否はこのREADMEではサービス別に確認できない。利用条件は各サービス提供元で要確認。 GitHub APIでライセンスを確認できていません。
@@ -5933,6 +5941,7 @@
 - [BT4G](links/link-service/bt4gprx.com-bt4g.md) — low-quality, unverified / 公式DMCA案内のTakedownページは、BT4GがDHT上のトレントを自動で索引し、索引対象を確認しないと説明している。検索結果に不適切または悪意ある内容が含まれる可能性がある。 公式ページによれば索引作成は自動で、掲載内容を事前確認しない。検索結果やリンク先の安全性・権利状態は保証されない。
 - [Cal.com](links/link-service/cal.com-cal.com.md) — unverified / 投稿に記載されたn8n、Twenty、Chatwoot、LangGraph等を組み合わせたリード獲得・自動応答・予約誘導の構成は、Cal.com公式資料では手順や一体動作を確認できない。
 - [CompShare（優云智算）](links/link-service/compshare.cn-compshare.md) — unverified / GPU の無料枠・トライアルの有無、本人確認（実名認証）の要否、表示価格の税込/税抜は未確認。対象URLには referral_code と ytag のアフィリエイト用パラメータが付いており、エントリでは正規URL（https://www.compshare.cn/）を使う。コミュニティイメージは作成者が乌兰察布(cn-wlcb-01)の RTX4090 のみで検証済みと明記。210GB のイメージ取得とストレージ課金が別途発生する。
+- [Free Proxy Airport Clash订阅](links/link-service/sunmiao4458.github.io-free-proxy-airport-clash.md) — low-quality, unverified / 無料プロキシの提供元・運用者を確認できず、配布設定の一部に証明書検証を無効化するskip-cert-verify: trueがある。投稿者自身も安定性・安全性の保証がないと注意している。 READMEは公開無料ノードの集約、遅延測定、異常ノード除外、地域・AI分組、サービス別分流を説明しているが、これらは作者の説明であり独立実測ではない。ノードの安全性、稼働状況、実用性は未確認。実際の設定内容にはskip-cert-verify: trueのノードも含まれているため、通信の安全性を確認できない用途では使用を避けること。
 - [FreebieBot](links/link-service/x.ai-freebiebot.md) — unverified / 懸賞の真正性確認の方法・網羅性、および任意のcrypto trackの内容は、確認できた一次資料だけでは不明。
 - [Grok Bot](links/link-service/docs.x.ai-grok-bot.md) — unverified / 投稿の収益主張（3か月で$315回収、Elon Musk の27Mビュー投稿の実践など）は一次情報で確認できない。同じ文面を複数アカウントが微妙に数値を変えて使い回しており（$315/$217 等）、収益誘導のテンプレートとみられる。投稿の『step-by-step breakdown』リンクはログイン必須の X 記事で本文未確認。grokbot.sh は同名の別ブログで、現在はドメイン売却ページになっており本製品とは無関係。製品仕様・料金は公式ドキュメントと料金ページで確認済み。
 - [Grok Bot Marketplace](links/link-service/x.ai-grok-bot-marketplace.md) — unverified / 「146」という総数は公式未確認（マーケットプレイスに総数の表示はなく、複数の第三者投稿がマーケット90＋ユースケース56と主張）。ボットの追加は無料だが、Grok Botの利用自体はPremium $30/月以上が必要で「完全無料」ではない。8体は第三者の出品で、品質・サポート・更新は作者依存（公式製ではない）。全ボットが1つのクラウドPCとファイル・ブラウザ・ログインを共有し、分離はユーザー単位のため、権限の広いアカウント連携は注意。投稿が引用する記事はログイン壁で本文未確認。
@@ -6998,6 +7007,7 @@
 - [Quazim0t0/Qwenx86-4B-compact](models/other/quazim0t0-qwenx86-4b-compact.md) — unverified / 完全なPCや高速な実用計算機ではない。計算一件に数十秒〜数分。GSM8K26/28等は作者測定で、ホスト側メモリ機能と重み内実行を区別する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Qwen3-VL-8B-Instruct-abliterated-GGUF](models/other/mradermacher-qwen3-vl-8b-instruct-abliterated-gguf.md) — unverified / 必要なハードウェア条件や実機での動作は確認されていない。投稿にある「無審查」の程度やモデルの応答特性も独立検証されていない。
 - [Qwen3.5-9B The Defiant Fable Uncensored Heretic NEO IMATRIX MAX MTP GGUF](models/other/davidau-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-gguf.md) — unverified / ベンチマーク、量子化による精度・速度、応答性に関する説明は作者の報告で、独立検証は確認していません。速度はGPU、アプリ、OS、ハードウェアによって変わるとモデルカードに記載されています。
+- [Qwen3.8-27B Hessian-refined Unsloth Q4_K_XL GGUF](models/other/christophedevriese-qwen3.8-27b-hessian-refined-gguf.md) — unverified / モデルカード上でライセンス表示を確認できず、再配布条件は不明。作者自身が評価を予備的とし、一般的なモデル品質の向上を示すものではないと明記している。
 - [Qwen3.8-27B TURBO Fable Cold Fusion Heretic NEO-CODER-MAX MTP GGUF](models/other/davidau-qwen3.8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-neo-coder-max-mtp-gguf.md) — unverified / 11.67GBを27B原本のサイズとしない。拒否0/100はカードに根拠を見つけられず未確認。256Kコンテキスト表記は実用メモリを保証しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Qwen4-35B-A3B GSQ-RCO GGUF](models/other/ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.md) — unverified / 性能値は配布者によるベンチマーク報告で、ここでは独立に再現・検証していない。対応言語、日本語対応、無検閲性は確認できない。
 - [Qwen4-35B-A3B Uncensored DeepSeek-distilled Enpitsu JA v2](models/other/soyaakinohara-qwen4-35ba3b-uncensored-deepseek-distilled-enpitsu-ja-v2.md) — unverified / 日本語品質や長文ループ抑制の効果は、モデルカード記載の作者による内部評価に基づき、独立した人手評価・外部ベンチマークで確認されていません。カード自身も50プロンプトのLLM評価を相対比較と説明しています。
