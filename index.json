@@ -1,5 +1,5 @@
 {
-  "count": 3551,
+  "count": 3557,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -21483,6 +21483,24 @@
       ],
       "fetched_at": "2026-11-22T04:15:27.028239+00:00",
       "path": "articles/2026-10-13-author-meta-ai-muse-wonder.md"
+    },
+    {
+      "name": "MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction",
+      "genre": "article",
+      "url": "https://research.nvidia.com/labs/sil/projects/metrictrail/",
+      "published": "2026-11-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果は著者らが論文で報告したもので、独立した再現確認ではない。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/tokufxug/status/2121790225467007453"
+      ],
+      "fetched_at": "2026-12-17T03:04:23.077874+00:00",
+      "path": "articles/2026-11-05-author-metrictrail-revisiting-the-power-of-metric-depth-and-local-optimization-for-long.md"
     },
     {
       "name": "Microsoft 365の大規模障害まとめ（2026年11月）",
@@ -49722,6 +49740,37 @@
       "summary": "READMEは、Apple IDで認証してアプリを検索し、ライセンスを取得し、IPAをiOS端末へ直接インストールするWebツールと説明している。READMEによれば、AppleとのAPI通信はブラウザー内で行い、サーバーはWispプロトコルのTCPリレーと公開CDNからのIPAコンパイルを担う。これらはREADMEの"
     },
     {
+      "name": "Prehistoric Animal Museum",
+      "genre": "link-service",
+      "url": "https://github.com/s010s/prehistoric-animal-museum",
+      "repo": "s010s/prehistoric-animal-museum",
+      "license": "AGPL-3.0",
+      "stars": 1284,
+      "language": "TypeScript",
+      "created": "2026-08-04",
+      "updated": "2026-12-01",
+      "forks": 155,
+      "open_issues": 4,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 80,
+      "size_kb": 1072195,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は18種と説明していますが、READMEは全60展示と記載しています。投稿の種数は確認できません。README上のライセンスはコードがAGPL-3.0-only、オリジナル文章・ナレーション・展示背景等がCC BY-NC-SA 4.0で、第三者素材には個別条件があります。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121795572835176553"
+      ],
+      "fetched_at": "2026-12-17T03:13:17.678643+00:00",
+      "path": "entries/link-service/s010s-prehistoric-animal-museum.md",
+      "summary": "公式READMEによると、先史時代の動物展示を英語または簡体字中国語で閲覧でき、モデルをドラッグして回転、ピンチまたはスクロールで拡大縮小できます。短いナレーションは英語・中国語で、手動再生です。保護者向けガイドには生息年代、化石の発見地域、大きさ、食性、分類、出典が含まれます。画面サイズに応じた表示、キーボード操作、"
+    },
+    {
       "name": "BiliSail（哔帆）",
       "genre": "link-service",
       "url": "https://github.com/CKopoer/BiliSail",
@@ -57611,6 +57660,37 @@
       "summary": "拡散ドラフトモデルをターゲット検証モデルと別GPUで動かし、ターゲットがドラフトを検証している間に、複数の検証結果に対応する継続候補を準備する非同期デコーディングを行う。READMEはnative D3D推論と、任意の2 GPU SGLang Hybridバックエンドを案内している。"
     },
     {
+      "name": "FLACT",
+      "genre": "model-serving",
+      "url": "https://github.com/fashffffffff/flact",
+      "repo": "fashffffffff/flact",
+      "license": "MIT",
+      "stars": 28,
+      "language": "Rust",
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "forks": 2,
+      "open_issues": 4,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 1313,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値と動作条件は作者の報告。独立した再現性確認は未実施。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133127301542138240"
+      ],
+      "fetched_at": "2026-12-17T03:09:47.331676+00:00",
+      "path": "entries/model-serving/fashffffffff-flact.md",
+      "summary": "READMEでは、疎なMixture-of-Experts（MoE）言語モデル向けの推論エンジン兼重みコンパイラと説明されている。Qwen4向けエディションは30B〜40B級でVRAMとRAMに収まるモデル、3tierエディションはRAMを超える100B〜320B以上のモデルを対象とし、後者はNVMeストリーミングに対"
+    },
+    {
       "name": "Shifter",
       "genre": "model-serving",
       "url": "https://github.com/yufenghuang/shifter",
@@ -58914,6 +58994,31 @@
       "fetched_at": "2026-12-16T16:48:40Z",
       "path": "models/model-serving/0xsero-deepseek-v4.1-flash-1214-obliterated.md",
       "summary": "配布者は、DeepSeek-V4.1-Flash-1214の拒否方向を除去したモデルと説明している。モデルカードの自己評価では、thinking=Falseの有害プロンプト50件で拒否が45/50（90%）から4/50（8%）に低下し、thinking=Trueでは12/50（24%）が拒否したと報告されている。独立検"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-abliterated MLX",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-MLX",
+      "license": "mit",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "モデルカードは、安全性調整を大幅に低減し、有害・違法な依頼にも応答し得ると説明している（https://huggingface.co/orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-MLX）。 モデルカードによると、Apple Siliconでのピークメモリ・生成速度は未測定で、このMLX版の出力品質、拒否率、画像入力も評価されていない。カード記載のベンチマーク値は量子化前のチェックポイントの結果。2-bit版は品質より搭載可能性を優先した構成で、劣化や出力のループがあり得る。安全性調整を大幅に低減した研究用途向けモデルであり、有害な依頼に応じるリスクがある。",
+      "model": "orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-MLX",
+      "downloads": 0,
+      "likes": 11,
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "type": "model",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/OrcaCyberHQ/status/2133098286160445839"
+      ],
+      "fetched_at": "2026-12-17T03:06:36.844711+00:00",
+      "path": "models/model-serving/orcarouter-deepseek-v4.1-flash-1214-abliterated-mlx.md",
+      "summary": "配布元は、DeepSeek-V4.1-Flash-1214を拒否方向の除去処理後に量子化したMLX版として公開している。2-bit、3-bit、4-bitの各版があり、テキスト生成と画像入力を扱う構成として説明されている。配布元は安全性調整が大幅に低減されているとも説明している。"
     },
     {
       "name": "DistServe: LLM推論のprefillとdecodeを分離するサービング方式",
@@ -79337,6 +79442,37 @@
       "summary": "音声やテキストでページ移動、検索、クリック、入力、スクロール、タブ切り替えを指示できる。READMEによると、対象要素の候補は最大100件で、iframe内の要素は対象外。"
     },
     {
+      "name": "PNGTuber-Remix",
+      "genre": "other",
+      "url": "https://github.com/MudkipWorld/PNGTuber-Remix",
+      "repo": "MudkipWorld/PNGTuber-Remix",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はオープンソースと述べていますが、公式READMEはCustom Licenseと記載しています。ライセンス条件を確認できていないため、オープンソースかどうかは確定できません。 READMEはライセンスをCustom Licenseと説明し、詳細確認をライセンス文書へ案内しています。ライセンス条件とOS・実行条件はREADMEだけでは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 430,
+      "forks": 68,
+      "open_issues": 43,
+      "size_kb": 118175,
+      "language": "GDScript",
+      "created": "2024-02-15",
+      "updated": "2026-12-08",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/dextune/status/2121793056328540521"
+      ],
+      "fetched_at": "2026-12-17T03:09:59.496096+00:00",
+      "path": "entries/other/mudkipworld-pngtuber-remix.md",
+      "summary": "公式READMEによると、Godot製のPNGTube（PuppeTube / PaperDoll-Tube）ソフトウェアです。リグ付きモデルの作成、UIテーマや各種設定、アイテムをドラッグして配置するLayers TreeView、モデル画像を再利用・差し替えするModel File Manager、PSDのインポー"
+    },
+    {
       "name": "Save Garage",
       "genre": "other",
       "url": "https://github.com/NotHGM/save-garage",
@@ -90376,6 +90512,24 @@
       "signup_required": "unknown",
       "path": "links/rag/https-www.phind.com.md",
       "summary": "開発者向け検索・回答サービスとして紹介されたPhind。"
+    },
+    {
+      "name": "Recall: how a skill became our company brain",
+      "genre": "rag",
+      "url": "https://x.com/i/article/2118054956880244736",
+      "published": "2026-11-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値（57問で上位5件への正解セッション出現率が23%から63%、検索時間が15.7秒から0.16秒、後に約90%、約1.1GBを約1分で処理）は著者の報告で、独立検証や再現条件は確認できていない。記事で説明される構成と、公開リポジトリの現行READMEが示すローカル索引型Recallの範囲は同一とは限らず、記事中のチーム向けホストサービスやMCP構成が公開配布物に含まれるかはREADMEから確認できない。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/iHamadFahad7/status/2120497992373240301"
+      ],
+      "fetched_at": "2026-12-17T03:10:31.661342+00:00",
+      "path": "articles/2026-11-04-author-recall-how-a-skill-became-our-company-brain.md"
     },
     {
       "name": "SAG2: Embedding-Free Multi-Hop Retrieval with BM25 and Decision Models",
