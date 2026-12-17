@@ -47,6 +47,15 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121790038593933621)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121804172102369677)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121804160274448752)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/showheyohtaki/status/2117086292022309161>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121804148459114996)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/XFreeze/status/2113510936242016555>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121804136169832455)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: smitezy の投稿](https://x.com/smitezy/status/2121717653656011055)
   - 元画像を確認できず、画像内の内容は未検証です。
 - [X: sharp_maker の投稿](https://x.com/sharp_maker/status/2121799341103009895)
@@ -199,6 +208,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: THORJUNG12 の投稿](https://x.com/THORJUNG12/status/2133026183701045297)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121804129299259866)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/SenaXBT/status/2121622090558169232>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121796579300643075)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121789029402456240)
@@ -255,6 +266,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/godotengine/godot>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/BabylonJS/Babylon.js>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/juliangarnier/anime>。
+- [X: HeLi8866 の投稿](https://x.com/HeLi8866/status/2120500709963829523)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Habibibillionzz の投稿](https://x.com/Habibibillionzz/status/2120497704996360512)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -267,6 +280,8 @@
 - [X: GameMakersJP の投稿](https://x.com/GameMakersJP/status/2132802852947214530)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: EvanKirstel の投稿](https://x.com/EvanKirstel/status/2133411881897603212)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: EianLu の投稿](https://x.com/EianLu/status/2121800366752698647)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: DeNAxAI_NEWS の投稿](https://x.com/DeNAxAI_NEWS/status/2133102326651003239)
