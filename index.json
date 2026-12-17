@@ -1,5 +1,5 @@
 {
-  "count": 3589,
+  "count": 3594,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14407,6 +14407,37 @@
       "summary": "複数モデルの応答を並列で集め、指定したarbiterモデルで評価・統合する。信頼度しきい値や最大反復回数を設定でき、semantic戦略では応答埋め込みのクラスタリングを利用する。幾何学的信頼度は応答の類似度を表し、回答の事実性を証明しない。"
     },
     {
+      "name": "Bot HQ",
+      "genre": "agent-framework",
+      "url": "https://github.com/nickvasilescu/bot-hq",
+      "repo": "nickvasilescu/bot-hq",
+      "license": "MIT",
+      "stars": 398,
+      "language": "TypeScript",
+      "created": "2026-11-11",
+      "updated": "2026-11-21",
+      "forks": 169,
+      "open_issues": 3,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 2038,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性・再現性は独立確認していない。README記載の導入にはOrgo上のLinuxコンピューター、Hermes、Node.js 22以上、Googleサインイン設定、および設定に応じたxAI・Composio等の認証情報が必要。README記載の仕様・機能は作者側の説明であり、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121815476053402023"
+      ],
+      "fetched_at": "2026-12-17T10:15:41.177652+00:00",
+      "path": "entries/agent-framework/nickvasilescu-bot-hq.md",
+      "summary": "READMEによると、Hermes Agentを使うボットチームをチャットで操作し、各ボット専用の画面を共有コンピューター上に用意して、作業の閲覧やマウス・キーボード操作を行える。ボット間メッセージ、定期タスク、音声会話、X検索、接続アプリ、タスク一覧、生成ファイルのライブラリも説明されている。接続アプリの操作は、チャ"
+    },
+    {
       "name": "DYZ MedPaper",
       "genre": "agent-framework",
       "url": "https://github.com/duyunzhoudyz/dyz-med-paper-skills",
@@ -15350,6 +15381,37 @@
       "summary": "READMEによると、Swift 6でApple Foundation ModelsのLanguageModel、LanguageModelExecutor、@GenerableとSystem One decision modelsをつなぐブリッジです。READMEはオンデバイスCore ML、セルフホストHTTP、C"
     },
     {
+      "name": "Hermes Whiteboard",
+      "genre": "agent-framework",
+      "url": "https://github.com/Adolanium/hermes-whiteboard",
+      "repo": "Adolanium/hermes-whiteboard",
+      "license": "MIT",
+      "stars": 123,
+      "language": "JavaScript",
+      "created": "2026-11-10",
+      "updated": "2026-12-16",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 29,
+      "size_kb": 2743,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・手順は独立した実機検証をしていません。導入後の実用性・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121815476053402023"
+      ],
+      "fetched_at": "2026-12-17T10:15:36.880741+00:00",
+      "path": "entries/agent-framework/adolanium-hermes-whiteboard.md",
+      "summary": "Hermes Desktop向けのエージェント型ホワイトボード。READMEによると、文章で計画を伝えるとルート・列・マップ形式で配置し、ルートを実行すると各地点の作業を最大3エージェントで進め、前段の成果を次へ渡して最後に概要を作成します。ノートのグループ化、選択項目への質問、結果のノート化、HermesチャットやK"
+    },
+    {
       "name": "Ablagent",
       "genre": "agent-framework",
       "url": "https://github.com/Blackfrost-AI/Ablagent",
@@ -16104,6 +16166,37 @@
       "fetched_at": "2026-11-25T11:25:30.493541+00:00",
       "path": "entries/agent-framework/call-me-sensei-app-angelo.md",
       "summary": "Blenderを基盤とするネイティブのAI支援3D制作アプリ。READMEによると、モデリング、リギング、アニメーション、シミュレーション、レンダリング、コンポジット、モーショントラッキング、動画編集を備え、シーン内で直接動作するエージェントを追加する。機能の詳細は[Angeloユーザーガイド](https://ang"
+    },
+    {
+      "name": "Stoa",
+      "genre": "agent-framework",
+      "url": "https://github.com/jarrett-del/hermes-stoa",
+      "repo": "jarrett-del/hermes-stoa",
+      "license": "MIT",
+      "stars": 15,
+      "language": "JavaScript",
+      "created": "2026-11-11",
+      "updated": "2026-12-17",
+      "forks": 1,
+      "open_issues": 19,
+      "commits_30d": 70,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 52402,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・効果の実用性と再現性は未確認。READMEに対応言語の記載がないため、日本語対応は不明。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121815476053402023"
+      ],
+      "fetched_at": "2026-12-17T10:16:34.322156+00:00",
+      "path": "entries/agent-framework/jarrett-del-hermes-stoa.md",
+      "summary": "公式READMEでは、StoaをHermes Agent向けの軽量CRMプラグインと説明しています。チャットやSlackなどから営業パイプラインの記録・更新、候補企業の市場マップ作成、入力リストの取り込み、承認待ちの提案、Google Sheetsとの同期などを行えるとしています。これらはREADMEに記載された機能説"
     },
     {
       "name": "OpenClaw Extension",
@@ -38176,6 +38269,35 @@
       "fetched_at": "2026-12-07T14:23:55.322989+00:00",
       "path": "entries/coding-agent/heldernoid-openstitch.md",
       "summary": "公式READMEによると、自然言語の説明・スクリーンショット・スケッチからHTML画面コードを生成し、生成後に追加指示で調整できます。複数画面をキャンバス上に配置して遷移を設定し、Play Modeでクリック操作を試せます。エクスポートでは画面ごとのHTMLとDESIGN.mdをZIPでダウンロードできます。Play "
+    },
+    {
+      "name": "Hermes House Rules",
+      "genre": "coding-agent",
+      "url": "https://github.com/AIverflow/hermes-house-rules",
+      "repo": "AIverflow/hermes-house-rules",
+      "license": "MIT",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 2771,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121815476053402023"
+      ],
+      "fetched_at": "2026-12-17T10:16:53.283537+00:00",
+      "path": "entries/coding-agent/aiverflow-hermes-house-rules.md",
+      "summary": "Hermes tool callに対して、コマンドとフラグまたは正規表現に一致する呼び出しを拒否し、設定したフォルダ外へのアクセスを制限する。ルールはプロフィールのconfig.yamlに記述し、次のセッションから適用される。拒否理由は会話に通知され、通知できなかった場合は /rules で確認できる。READMEは、"
     },
     {
       "name": "claude-html-animation-skill",
@@ -83678,6 +83800,37 @@
       "fetched_at": "2026-11-28T11:29:37.651307+00:00",
       "path": "entries/other/comficker-simplepixelart.md",
       "summary": "READMEによると、ブラシ・塗りつぶし・レイヤー・無制限の取り消し/やり直しを備えたピクセルエディターです。フレーム単位のアニメーションとGIF/スプライトシート出力、タイルセットやタイルマップ編集、画像からのピクセルアート変換に対応し、PNG・SVG・JSON・GIF・スプライトシートを書き出せます。"
+    },
+    {
+      "name": "hermes-shortcuts",
+      "genre": "other",
+      "url": "https://github.com/sergo565456/hermes-shortcuts",
+      "repo": "sergo565456/hermes-shortcuts",
+      "license": "MIT",
+      "stars": 24,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-12-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 17,
+      "size_kb": 391,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べるAndroid HTTP Shortcuts、レシート撮影、到着・アラーム停止による自動実行などの詳細は、提供されたREADME抜粋では確認できない。抜粋が途中で終わっているため、READMEの未提示部分の仕様も未確認。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121815476053402023"
+      ],
+      "fetched_at": "2026-12-17T10:16:03.958222+00:00",
+      "path": "entries/other/sergo565456-hermes-shortcuts.md",
+      "summary": "公式READMEは、Hermes Agent向けのトークン保護されたHTTPエンドポイントを追加し、iOSショートカットから共有したリンク・文章等の処理やSiriでの質問を行う機能を説明している。回答の表示先や処理内容はアクション設定により異なる。READMEは、v0.3で許可リスト登録済みショートカットの実行依頼と、"
     },
     {
       "name": "KPix",
