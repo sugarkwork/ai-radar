@@ -1,5 +1,5 @@
 {
-  "count": 3582,
+  "count": 3583,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -82663,6 +82663,37 @@
       "fetched_at": "2026-11-25T11:24:30.466107+00:00",
       "path": "entries/other/tencent-hunyuan-hy-mt3.md",
       "summary": "READMEによると、Hy-MT3は1.8B、7B、30B-A3B（MoE）の翻訳モデル群で、翻訳指示への追従やゲームのローカライズ、画像翻訳を想定した機能を説明している。既定翻訳、用語指定、文体指定、ユーザー設定、区切り文字の保持、構造化データの翻訳についてプロンプト例がある。モデル配布先としてHugging Fac"
+    },
+    {
+      "name": "Perler Beads Generator",
+      "genre": "other",
+      "url": "https://github.com/Jett-Wu/Perler_Beads_Generator",
+      "repo": "Jett-Wu/Perler_Beads_Generator",
+      "license": "MIT",
+      "stars": 69,
+      "language": "TypeScript",
+      "created": "2026-05-18",
+      "updated": "2026-10-11",
+      "forks": 27,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 14,
+      "size_kb": 15449,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/dextune/status/2121807908484600005"
+      ],
+      "fetched_at": "2026-12-17T07:36:21.585810+00:00",
+      "path": "entries/other/jett-wu-perler_beads_generator.md",
+      "summary": "画像を拼豆格ごとにサンプリングして図案に変換し、カートゥーン／写実スタイル、色数上限、許容差、背景処理を設定できる。MARD色パレット、描画・文字ツール、複数レイヤー、参照画像を使った手動トレース、色ごとの使用数と袋数の見積もり、3Dプレビューを備える。PNG／PDF図案、Excel使用量一覧、編集可能なJSON記録を"
     },
     {
       "name": "Stellarc",

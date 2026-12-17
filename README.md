@@ -124,11 +124,11 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 ## 索引
 
 <!-- INDEX:START -->
-**収録 3582 件** — リポジトリ 2514, プロンプト 16, リンク集 165, モデル 263, 記事 624
+**収録 3583 件** — リポジトリ 2515, プロンプト 16, リンク集 165, モデル 263, 記事 624
 
 | 種類 | 件数 |
 |---|---:|
-| リポジトリ | 2514 |
+| リポジトリ | 2515 |
 | プロンプト | 16 |
 | リンク集 | 165 |
 | モデル | 263 |
@@ -136,7 +136,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 
 | ジャンル | 件数 |
 |---|---:|
-| その他 | 821 |
+| その他 | 822 |
 | 記事 | 538 |
 | コーディングエージェント | 411 |
 | エージェント基盤・スキル集 | 279 |
@@ -158,7 +158,7 @@ claude mcp add --transport http ai-radar https://ai-radar.sugar-knight.com/mcp
 | 画像生成 | 4 |
 | 作業効率化 | 1 |
 
-⚑ 要確認 3121 件（理由は [INDEX.md](INDEX.md) の末尾）
+⚑ 要確認 3122 件（理由は [INDEX.md](INDEX.md) の末尾）
 
 全件の一覧は **[INDEX.md](INDEX.md)**。
 リポジトリ指標の最新観測値は **[repo-metrics.json](repo-metrics.json)**（収録・索引時の値とは更新時刻が異なります）。
