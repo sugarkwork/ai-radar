@@ -17,6 +17,8 @@
   - 公開に必須の根拠がそろっていません。
 - [X: ymt3d の投稿](https://x.com/ymt3d/status/2132815323904839757)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: yangleiocx3 の投稿](https://x.com/yangleiocx3/status/2121807255246983194)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: xsmryze の投稿](https://x.com/xsmryze/status/2121738107267481862)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: xhirakuma の投稿](https://x.com/xhirakuma/status/2121754252364452014)
@@ -81,6 +83,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: noshipu の投稿](https://x.com/noshipu/status/2121784565341798668)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121806809900224973)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: nayuengin の投稿](https://x.com/nayuengin/status/2133006857606463594)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: nana_ai_diary の投稿](https://x.com/nana_ai_diary/status/2132830535768560055)
@@ -137,6 +141,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2133087226296934611)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/feifeifeimoon/misen>。
+- [X: dextune の投稿](https://x.com/dextune/status/2121807909197590989)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121789536271581683)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2121789530869207292)
