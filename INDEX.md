@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3557 件 — リポジトリ 2495, リンク集 164, 記事 620, モデル 262, プロンプト 16 / ⚑ 要確認 3098 件
+収録 3560 件 — リポジトリ 2497, リンク集 164, 記事 621, モデル 262, プロンプト 16 / ⚑ 要確認 3101 件
 
-## リポジトリ（2495）
+## リポジトリ（2497）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（754）
+### その他（755）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -582,6 +582,7 @@
 | [CineFlow](entries/other/incldue-cineflow.md) ⚑ | 612 | 71 | 毎日 | 71 | 2026-12-05 | 2026-12-07 | 2026-12-17 | MIT |
 | [NamiAgent](entries/other/aa1143-namiagent.md) ⚑ | 602 | 64 | 毎日 | 20 | 2026-10-30 | 2026-11-23 | 2026-12-17 | MIT |
 | [PartCAD](entries/other/partcad-partcad.md) ⚑ | 592 | 52 | 毎日 | 100+ | 2026-12-13 | 2026-12-13 | 2026-12-17 | Apache-2.0 |
+| [Obsidian Developer Docs](entries/other/obsidianmd-obsidian-developer-docs.md) ⚑ | 582 | 180 | 週次 | 4 | 2026-12-10 | 2026-12-17 | 2026-12-17 | unknown |
 | [KIKUmap](entries/other/tang1693-kikumap.md) ⚑ | 580 | 21 | 毎日 | 94 | 2026-11-22 | 2026-11-23 | 2026-12-17 | MIT |
 | [SuperLevels](entries/other/levelsio-superlevels.md) ⚑ | 579 | 68 | 月次 | 2 | 2026-11-24 | 2026-12-14 | 2026-12-17 | MIT |
 | [chrome-capture](entries/other/paulirish-chrome-capture.md) ⚑ | 569 | 13 | 毎日 | 56 | 2026-11-17 | 2026-11-27 | 2026-12-17 | Apache-2.0 |
@@ -2486,7 +2487,7 @@
 | [ComfyUI Quantization Bench community kit](entries/eval/lsdjesus-comfyui-quant-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-10 | 2026-12-06 | 2026-12-17 | unknown |
 | [llm-psicotest](entries/eval/msalsas-llm-psicotest.md) ⚑ | 0 | 0 | 毎日 | 31 | 2026-11-10 | 2026-11-26 | 2026-12-17 | MIT |
 
-### リンク（素材・アイコン・3D）（33）
+### リンク（素材・アイコン・3D）（34）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2509,6 +2510,7 @@
 | [awesome-free-ai-apis](entries/link-asset/ritonchain-awesome-free-ai-apis.md) ⚑ | 2,013 | 258 | 月次 | 1 | 2026-12-10 | 2026-12-12 | 2026-12-17 | unknown |
 | [PokéAPI Sprites](entries/link-asset/pokeapi-sprites.md) ⚑ | 2,010 | 409 | 週次 | 4 | 2026-11-13 | 2026-11-23 | 2026-12-17 | unknown |
 | [Radix Colors](entries/link-asset/radix-ui-colors.md) ⚑ | 1,771 | 93 | 停滞 | 0 | 2025-12-17 | 2026-12-10 | 2026-12-17 | MIT |
+| [Clipper Templates](entries/link-asset/kepano-clipper-templates.md) ⚑ | 1,622 | 125 | 停滞 | 0 | 2026-03-13 | 2026-12-17 | 2026-12-17 | MIT |
 | [AI Game DevTools (AI-GDT)](entries/link-asset/yuan-manx-ai-game-devtools.md) ⚑ | 1,430 | 179 | 週次 | 16 | 2026-12-08 | 2026-12-16 | 2026-12-17 | MIT |
 | [Awesome Cloudflare Self-Hosted](entries/link-asset/theoephraim-awesome-cloudflare-selfhosted.md) ⚑ | 1,376 | 84 | 月次 | 1 | 2026-12-01 | 2026-12-02 | 2026-12-17 | MIT |
 | [3D Resources: Software, Assets, Tutorials & Tools for 3D Artists](entries/link-asset/devanshutak25-3d-resources.md) ⚑ | 1,064 | 114 | 毎日 | 73 | 2026-12-13 | 2026-12-16 | 2026-12-17 | CC0-1.0 |
@@ -3600,9 +3602,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（620）
+## 記事（621）
 
-### 記事（528）
+### 記事（529）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）](articles/2026-10-28-mukadeshinigami-pbr-textures.md)** ⚑  @mukadeshinigami（mukade死神）
@@ -3848,6 +3850,7 @@
 - **[LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization](articles/2026-09-29-author-leapquant-efficient-linear-attention-with-accurate-recurrent-state-quantization.md)** ⚑
 - **[Limits.](articles/2026-10-07-author-limits.md)** ⚑
 - **[LiquidCodec: High-Fidelity Audio Tokenization Optimized for Speed](articles/2026-11-12-author-liquidcodec-high-fidelity-audio-tokenization-optimized-for-speed.md)**
+- **[LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment](articles/2026-02-09-author-littlebit-2-maximizing-the-spectral-energy-gain-in-sub-1-bit-llms-via-latent-geo.md)** ⚑
 - **[Loop Engineering: Building Blocks, Adoption, and Impact](articles/2026-08-22-author-loop-engineering-building-blocks-adoption-and-impact.md)** ⚑
 - **[Looped DeepSeek-V4.1: Making a 552B Frontier Model Smarter and Faster (and Rescuing 1.75-Bit Local Macs)](articles/2026-12-02-author-looped-deepseek-v4.1-making-a-552b-frontier-model-smarter-and-faster-and-rescuin.md)** ⚑
 - **[Lyra 2.0: Explorable Generative 3D Worlds](articles/2026-04-14-author-lyra-2.0-explorable-generative-3d-worlds.md)**
@@ -4929,6 +4932,7 @@
 - [Lawyer with too many GPUs, part 4: DeepSeek-V4.1-Flash on eight V100s](articles/2026-11-05-author-lawyer-with-too-many-gpus-part-4-deepseek-v4.1-flash-on-eight-v100s.md) — unverified / 性能値、品質評価、運用結果は投稿者が自身の環境で測定したと述べる数値で、独立した再現確認はしていない。測定条件は記事内に記載されているが、別環境での再現性は不明。
 - [LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization](articles/2026-09-29-author-leapquant-efficient-linear-attention-with-accurate-recurrent-state-quantization.md) — unverified / 性能値は論文著者らの実験報告であり、独立再現ではない。論文の手法・評価をナレッジ記事として掲載するもので、特定の配布物の動作や実用上の再現性は未確認。
 - [Limits.](articles/2026-10-07-author-limits.md) — low-quality, unverified / 記事は「limitless」とうたう一方、本文でも利用上限があると説明している。また、プランの価値比較など重要な数値は記事内で独立検証できず、有料ニュースレターや講座の宣伝も含む。 プラン間の作業量比較、推奨設定による利用量の節約効果、画面や機能の利用条件は記事の主張であり、独立した裏取りはしていない。Claudeのプランや機能は変更される可能性がある。
+- [LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment](articles/2026-02-09-author-littlebit-2-maximizing-the-spectral-energy-gain-in-sub-1-bit-llms-via-latent-geo.md) — unverified / 論文は手法の初期化アルゴリズムを示し、Llama-2 7B/13BおよびLlama-3 8Bでの評価を報告しているが、家電・センサー等での実機推論や実用性を実証するものではない。効率的な推論カーネルや一般の端末での速度・メモリ実用性は確認されていない。
 - [Loop Engineering: Building Blocks, Adoption, and Impact](articles/2026-08-22-author-loop-engineering-building-blocks-adoption-and-impact.md) — unverified / 投稿文の36,487は実行証拠を調べた分析対象数（論文本文の表2）。論文要旨では探索的マイニングの対象を36,710リポジトリと記載。0.59%は特定のGitHub公開リポジトリと検出手法に基づく値で、業界全体の普及率ではない。
 - [Looped DeepSeek-V4.1: Making a 552B Frontier Model Smarter and Faster (and Rescuing 1.75-Bit Local Macs)](articles/2026-12-02-author-looped-deepseek-v4.1-making-a-552b-frontier-model-smarter-and-faster-and-rescuin.md) — unverified / 性能、ベンチマーク、必要環境、費用は記事著者の報告であり、独立に検証したものではない。記事本文の取得はWeb検索結果のインデックス経由で、指定URLを直接開けなかった。アダプター容量は投稿文の132 MBに対し、記事では約135 MB（FP32）／約71 MB（BF16）と記載されている。
 - [MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations](articles/2026-11-07-author-macaq-fast-model-agnostic-calibrated-quantization-for-low-precision-weights-and-043bf932b6c3a89f.md) — unverified / 性能・品質の数値は論文著者の実験報告であり、独立に再現・検証していない。
@@ -5780,6 +5784,7 @@
 - [awesome-free-ai-apis](entries/link-asset/ritonchain-awesome-free-ai-apis.md) — unverified / READMEは89プロバイダー、458モデルルート、無料枠の区分・上限や登録条件を記載しているが、これらは作者の集計・確認に基づく説明。各プロバイダーの公式料金/API資料との照合や、API呼び出しによる再確認は未実施。無料枠・モデル提供状況は変更される可能性がある。 GitHub APIでライセンスを確認できていません。
 - [PokéAPI Sprites](entries/link-asset/pokeapi-sprites.md) — unverified / ライセンスはAPI計測値でunknown。利用条件は確認できないため、利用前に確認が必要。 GitHub APIでライセンスを確認できていません。
 - [Radix Colors](entries/link-asset/radix-ui-colors.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [Clipper Templates](entries/link-asset/kepano-clipper-templates.md) — unverified / READMEが案内する公式ドキュメントの導入手順や、各テンプレートの現行サイトでの動作は未確認。対応サイトや抽出内容の網羅性は保証されない。
 - [AI Game DevTools (AI-GDT)](entries/link-asset/yuan-manx-ai-game-devtools.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Awesome Cloudflare Self-Hosted](entries/link-asset/theoephraim-awesome-cloudflare-selfhosted.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [3D Resources: Software, Assets, Tutorials & Tools for 3D Artists](entries/link-asset/devanshutak25-3d-resources.md) — unverified / READMEはリンク切れ、ライセンスや価格の変化があり得ると明記しています。個々の掲載リンク、価格、ライセンスの現状は未確認です。
@@ -6722,6 +6727,7 @@
 - [CineFlow](entries/other/incldue-cineflow.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [NamiAgent](entries/other/aa1143-namiagent.md) — unverified / 最新リリース、テストの成功、デモと実モデルの動作、権限機構の実効性、モデルAPIの料金は未確認。著者は、権限機構で意図的な攻撃を防げないと明記している。
 - [PartCAD](entries/other/partcad-partcad.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
+- [Obsidian Developer Docs](entries/other/obsidianmd-obsidian-developer-docs.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [KIKUmap](entries/other/tang1693-kikumap.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [SuperLevels](entries/other/levelsio-superlevels.md) — unverified / データがローカルに留まるというREADMEの説明には、Music Recognizerが利用者の操作とAPIキー提供時に音声の短いクリップをACRCloudへ送信する例外がある。音楽認識にはACRCloudの無料アカウント登録と利用者自身のAPIキーが必要。記載されたプライバシーや機能の実用性は独立に検証していない。
 - [chrome-capture](entries/other/paulirish-chrome-capture.md) — unverified / 性能・画質の数値と環境別のfpsはREADME内の作者によるベンチマーク・報告で、独立した実測ではありません。

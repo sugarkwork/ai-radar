@@ -1,5 +1,5 @@
 {
-  "count": 3557,
+  "count": 3560,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -21146,6 +21146,24 @@
       ],
       "fetched_at": "2026-12-12T16:41:31.817506+00:00",
       "path": "articles/2026-11-12-author-liquidcodec-high-fidelity-audio-tokenization-optimized-for-speed.md"
+    },
+    {
+      "name": "LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2603.00042",
+      "published": "2026-02-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文は手法の初期化アルゴリズムを示し、Llama-2 7B/13BおよびLlama-3 8Bでの評価を報告しているが、家電・センサー等での実機推論や実用性を実証するものではない。効率的な推論カーネルや一般の端末での速度・メモリ実用性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/BrianRoemmele/status/2132984373666623995"
+      ],
+      "fetched_at": "2026-12-17T04:30:12.115381+00:00",
+      "path": "articles/2026-02-09-author-littlebit-2-maximizing-the-spectral-energy-gain-in-sub-1-bit-llms-via-latent-geo.md"
     },
     {
       "name": "Loop Engineering: Building Blocks, Adoption, and Impact",
@@ -47255,6 +47273,37 @@
       "fetched_at": "2026-12-10T09:20:18.997252+00:00",
       "path": "entries/link-asset/radix-ui-colors.md",
       "summary": "READMEはRadix Colorsを「A gorgeous, accessible color system」と説明している。投稿者はライト／ダーク向けの配色パレットを用意できると紹介している。"
+    },
+    {
+      "name": "Clipper Templates",
+      "genre": "link-asset",
+      "url": "https://github.com/kepano/clipper-templates",
+      "repo": "kepano/clipper-templates",
+      "license": "MIT",
+      "stars": 1622,
+      "language": "unknown",
+      "created": "2024-09-10",
+      "updated": "2026-03-13",
+      "forks": 125,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 29,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが案内する公式ドキュメントの導入手順や、各テンプレートの現行サイトでの動作は未確認。対応サイトや抽出内容の網羅性は保証されない。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/OxShamss/status/2120499093118009736"
+      ],
+      "fetched_at": "2026-12-17T04:31:54.214454+00:00",
+      "path": "entries/link-asset/kepano-clipper-templates.md",
+      "summary": "Obsidian Web Clipper 向けに、汎用・スキーマベースのレシピ／商品テンプレートと、Arxiv、Goodreads、Google Maps、IMDb、Letterboxd、Redfin、Wikipedia、YouTubeなどのサイト別テンプレートを提供する。READMEではIMDbのreference "
     },
     {
       "name": "AI Game DevTools (AI-GDT)",
@@ -78685,6 +78734,37 @@
       "fetched_at": "2026-12-13T08:19:06.965803+00:00",
       "path": "entries/other/partcad-partcad.md",
       "summary": "公式READMEによると、partcad.yamlで部品、アセンブリ、材料、要件を宣言したGitリポジトリをパッケージとして扱い、設計のレンダリング、テスト、シミュレーション、解析、文書化を行う。部品表、調達情報、組立手順書を同じソースから生成できる。入出力形式や解析・シミュレーション機能には対応状況の差があり、詳細は"
+    },
+    {
+      "name": "Obsidian Developer Docs",
+      "genre": "other",
+      "url": "https://github.com/obsidianmd/obsidian-developer-docs",
+      "repo": "obsidianmd/obsidian-developer-docs",
+      "license": "unknown",
+      "stars": 582,
+      "language": "JavaScript",
+      "created": "2023-01-09",
+      "updated": "2026-12-10",
+      "forks": 180,
+      "open_issues": 55,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 4246,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/OxShamss/status/2120499093118009736"
+      ],
+      "fetched_at": "2026-12-17T04:32:27.483768+00:00",
+      "path": "entries/other/obsidianmd-obsidian-developer-docs.md",
+      "summary": "Obsidian開発者向けドキュメントのVaultを提供する。READMEはホスト版として https://docs.obsidian.md/ を案内している。"
     },
     {
       "name": "KIKUmap",
