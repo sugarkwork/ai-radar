@@ -1,5 +1,5 @@
 {
-  "count": 3544,
+  "count": 3551,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9196,6 +9196,37 @@
       "fetched_at": "2026-12-16T07:47:15.920006+00:00",
       "path": "entries/agent-framework/gastownhall-beads.md",
       "summary": "AIエージェント向けの永続的で構造化された記憶として、依存関係を持つタスクグラフを管理します。READMEには、ブロッカーのない作業の一覧表示、タスクの作成・取得・担当設定・完了、タスク間の依存関係設定、複数マシンやエージェント間の同期が記載されています。"
+    },
+    {
+      "name": "AiToEarn",
+      "genre": "agent-framework",
+      "url": "https://github.com/yikart/AiToEarn",
+      "repo": "yikart/AiToEarn",
+      "license": "MIT",
+      "stars": 29582,
+      "language": "TypeScript",
+      "created": "2025-02-24",
+      "updated": "2026-12-14",
+      "forks": 5119,
+      "open_issues": 4,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 74,
+      "size_kb": 377622,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるオフラインの店舗紹介による成果報酬や、実際の収益・効果はREADMEで確認できず、実用性も独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/Huahuazo/status/2132771143945794021"
+      ],
+      "fetched_at": "2026-12-17T02:52:16.504028+00:00",
+      "path": "entries/agent-framework/yikart-aitoearn.md",
+      "summary": "公式READMEでは、AiToEarnをコンテンツの収益化・配信・交流・作成を支援するAIエージェント基盤として説明している。配信先として中国国内・海外の複数プラットフォームを列挙し、14以上のプラットフォームへの一括配信とカレンダーによる予約を案内。ブラウザー拡張による自動いいね・保存・フォロー、AIコメント返信、購"
     },
     {
       "name": "12-Factor Agents",
@@ -22004,6 +22035,22 @@
       "path": "articles/2026-11-11-author-nvidia-s-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang.md"
     },
     {
+      "name": "OROCHI5 v5.3.0 一般公開と利用開始手順",
+      "genre": "article",
+      "url": "https://gamemakers.jp/article/2026_12_15_154130/",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GameMakersJP/status/2132802852947214530"
+      ],
+      "fetched_at": "2026-12-17T02:50:05.479159+00:00",
+      "path": "articles/2026-12-15-author-orochi5-v5.3.0.md"
+    },
+    {
       "name": "OpenAI Dots：複数のローカルPCをタスクごとに選択",
       "genre": "article",
       "url": "https://x.com/thsottiaux/status/2120021043876106429",
@@ -28863,6 +28910,37 @@
       "summary": "Claude Code、Codex、OpenCodeなど対応するコーディングエージェントCLIのローカル利用データを読み取り、トークン使用量とコストを日・週・月・セッション単位で表示する。エージェント別レポート、期間指定、JSON出力、モデル別内訳などもREADMEに記載されている。"
     },
     {
+      "name": "Freefall",
+      "genre": "coding-agent",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "repo": "walidboulanouar/freefall",
+      "license": "MIT",
+      "stars": 19359,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "forks": 3466,
+      "open_issues": 1330,
+      "commits_30d": 50,
+      "commit_cadence": "daily",
+      "commits_90d": 50,
+      "size_kb": 10356,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開下書きとのREADME照合では、Freefallは画面と音声を扱うmacOS向けエージェントであり、投稿抜粋にある「Codiv」の無料トークンやGemini Live Duplex 1の告知とは別の対象。README記載の機能・手順は独立した実機検証をしていない。README上、Windows/Linuxはpreviewであり、Windows MSIは未署名。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/yttySs/status/2133353558309507459"
+      ],
+      "fetched_at": "2026-12-17T02:56:16.839957+00:00",
+      "path": "entries/coding-agent/walidboulanouar-freefall.md",
+      "summary": "macOS向けの音声・画面エージェント。画面の変化したフレームと音声をモデルに送り、自然言語の依頼からマウス・キーボード操作を行う。READMEではOpenAI、Anthropic、Gemini、OpenRouter、Ollama、LM Studio、vLLMなどのモデルやOpenAI互換サーバーに対応すると説明してい"
+    },
+    {
       "repo": "greensock/gsap-skills",
       "name": "GSAP AI Skills",
       "genre": "coding-agent",
@@ -35031,6 +35109,37 @@
       "summary": "READMEによると、個人用AIエージェントの継続運用に向け、自己改善ループ、検証の規律、仕組みの効果とコストの定期評価、定期実行の設計、外部コンテンツへのセキュリティ境界を設計・手順としてまとめています。既存コードの潜在不具合を見つけ、修正と最終検証へ進める4工程のスキル文書も収録しています。これらはREADMEに記"
     },
     {
+      "name": "BLENDER-ANYTHING",
+      "genre": "coding-agent",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "repo": "TiElixir/blender-anything",
+      "license": "MIT",
+      "stars": 286,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "forks": 20,
+      "open_issues": 1,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 20053,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度の数値はREADME記載の合成テスト映像での結果で、実映像での再現性は確認できていません。Claude Code以外のエージェントは未試行とREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/yttySs/status/2133353558309507459"
+      ],
+      "fetched_at": "2026-12-17T02:56:33.121248+00:00",
+      "path": "entries/coding-agent/tielixir-blender-anything.md",
+      "summary": "READMEでは、実際の場所を撮影した動画からカメラ位置、壁・床・物体を推定し、実寸スケールのBlenderシーンを作成すると説明されています。測定・推定・推測した対象を区別し、誤差がある場合はセンチメートルで示すとの説明もあります。これらはREADMEに記載された機能説明です。"
+    },
+    {
       "name": "music-skill",
       "genre": "coding-agent",
       "url": "https://github.com/owoevan-dev/music-skill",
@@ -38287,6 +38396,27 @@
       "fetched_at": "2026-12-15T07:30:43.393355+00:00",
       "path": "models/coding-agent/atomicchat-qwen4-35b-a3b-pi-lora.md",
       "summary": "Qwen4-35B-A3BをPiコーディングエージェント用に調整したLoRAと、アダプターを統合済みのGGUFを提供する。モデルカード記載のUltraTerminal評価では、32タスクを3シードずつ実行し、アダプター版が96試行中85件、ベースモデルが79件を解決した。SWE-bench ProのOpen Libra"
+    },
+    {
+      "name": "Capy Free",
+      "genre": "coding-agent",
+      "url": "https://capy.ai/free",
+      "pricing": "freemium",
+      "pricing_detail": "無料プランは$0。3つの無制限1Mコンテキストモデル、月100レビュークレジット、カード不要。Particle-1は広告なしで全地域利用可能。DeepSeek V4.1 FlashとGLM-5.3-Flashは6か国のWeb・デスクトップアプリで広告付き無料利用。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "DeepSeek V4.1 FlashとGLM-5.3-Flashの広告付き無料利用は米国、カナダ、英国、オーストラリア、ニュージーランド、アイルランドのWeb・デスクトップアプリに限定される。3モデルともゼロデータ保持ではなく、広告付きモデルでは広告パートナーが会話データを広告照合に保持する場合がある。投稿にある「3モデルすべて広告なし・地域制限なし」と読める説明は公式ページの条件と異なる。",
+      "type": "link",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/yttySs/status/2133353558309507459"
+      ],
+      "fetched_at": "2026-12-17T02:59:10Z",
+      "path": "links/coding-agent/capy.ai-capy-free.md",
+      "summary": "Capyの無料プランと内蔵モデル、レビュー機能を紹介する公式ページ。"
     },
     {
       "name": "ChrisHKAI-Video",
@@ -50706,6 +50836,27 @@
       "source_post": "https://x.com/hey_Jessicaai/status/2118687676710998522",
       "amplifiers": [],
       "path": "articles/2026-11-07-hey_jessicaai-30-websites-list.md"
+    },
+    {
+      "name": "智谱 AutoClaw",
+      "genre": "link-service",
+      "url": "https://autoclaw.zhipuai.cn/",
+      "pricing": "freemium",
+      "pricing_detail": "公式ページは新規登録特典2億tokens（価値120元）を表示。通常の無料枠・有料プランの詳細条件は未確認。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページに新規登録で2億tokens（価値120元）と表示されているが、対象条件、特典の利用期限、提供終了日はページ上で確認できず、実際の付与も確認していない。",
+      "type": "link",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/yttySs/status/2133353558309507459"
+      ],
+      "fetched_at": "2026-12-17T00:00:00Z",
+      "path": "links/link-service/autoclaw.zhipuai.cn-autoclaw.md",
+      "summary": "智谱のAutoClaw公式サービスページ。製品情報とダウンロード先を案内する。"
     },
     {
       "repo": "morluto/rea",
@@ -85658,6 +85809,37 @@
       "fetched_at": "2026-11-22T16:27:59.769975+00:00",
       "path": "entries/other/adunis-windrunner-walkingpad.md",
       "summary": "WindowsアプリはBluetooth経由でXiaomi / KingSmith WalkingPadを操作し、速度・時間・距離・歩数の確認、開始・停止・速度調整を行う。ゲーム連携には、ゲーム入力に合わせてベルトを動かす方式、ベルトの歩行速度に合わせてゲーム内キャラクターを動かす方式、トレッドミル単独の方式がある。W"
+    },
+    {
+      "name": "X流量助手",
+      "genre": "other",
+      "url": "https://github.com/Eason0086/x-views-extension",
+      "repo": "Eason0086/x-views-extension",
+      "license": "unknown",
+      "stars": 0,
+      "language": "JavaScript",
+      "created": "2026-12-15",
+      "updated": "2026-12-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 193,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能およびインストール手順は独立に動作確認していない。AI生成・翻訳の品質、無料APIの提供条件や継続性、データ非収集の実装状況はREADMEから独立確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/yttySs/status/2133353558309507459"
+      ],
+      "fetched_at": "2026-12-17T03:00:06.819788+00:00",
+      "path": "entries/other/eason0086-x-views-extension.md",
+      "summary": "READMEによると、Xの投稿に閲覧数・時間当たりの閲覧数・投稿評価を表示し、コメント等の数値やフォロー状態を示す。また、投稿動画のダウンロード、AI返信案の生成、ページ内翻訳、Markdownコピー、絵文字選択、認証済み露出目標の進捗記録などを備える。AI返信はOpenAI互換インターフェースを使い、既定値としてOp"
     },
     {
       "name": "brain-starter",
