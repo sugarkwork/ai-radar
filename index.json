@@ -1,5 +1,5 @@
 {
-  "count": 3600,
+  "count": 3601,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26558,6 +26558,24 @@
       ],
       "fetched_at": "2026-12-02T10:19:57.417242+00:00",
       "path": "articles/2026-11-10-author-85-3000.md"
+    },
+    {
+      "name": "難しいことはMuseに丸投げ！ 無料で始めるStable Diffusion入門",
+      "genre": "article",
+      "url": "https://x.com/i/article/2121294789228584960",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPU割り当て・利用枠・速度、PixAIの無料クレジットや利用条件は変わり得る。記事中の操作や過去の検証結果は独立に再現・確認していない。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/tetumemo/status/2121830574730154264"
+      ],
+      "fetched_at": "2026-12-17T16:27:47.855521+00:00",
+      "path": "articles/2026-11-13-author-muse-stable-diffusion.md"
     },
     {
       "name": "零度博客：MiniMax H3 の h3-ncnn-vulkan ローカル導入手順",
