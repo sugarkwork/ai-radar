@@ -1,5 +1,5 @@
 {
-  "count": 3583,
+  "count": 3588,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6539,6 +6539,37 @@
       "last_release_at": "2026-10-17",
       "path": "entries/3d-motion/lida-v-lidaangeltoon.md",
       "summary": "Blenderでキャラクターをトゥーン調に仕上げるLidaAngelToonのシェーダー/アドオン。"
+    },
+    {
+      "name": "Lida Retopo & Bake",
+      "genre": "3d-motion",
+      "url": "https://github.com/Lida-V/lida-retopo-bake-Skills",
+      "repo": "Lida-V/lida-retopo-bake-Skills",
+      "license": "GPL-3.0",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-11-27",
+      "updated": "2026-11-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 1804,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べる「目の形状補正」の具体的な手順や機能はREADMEで確認できません。口周りの頂点補正は投稿上、新バージョンで実装予定とされています。README記載の動作確認は作者による記述であり、独立した実機検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/LidaMidorin/status/2133176732576584111"
+      ],
+      "fetched_at": "2026-12-17T08:20:22.165609+00:00",
+      "path": "entries/3d-motion/lida-v-lida-retopo-bake-skills.md",
+      "summary": "READMEによると、AI生成3Dキャラクターを対象に、BlenderアドオンまたはCLIでリトポロジー、UV展開、テクスチャベイクを行います。顔・目・口のリトポロジー、非顔部分の処理、部位別アトラス作成、監査レポートとプレビュー出力などが説明されています。顔形状そのものの補正と髪の100%クワッド再構築は対象外です。"
     },
     {
       "name": "PlayGen2",
@@ -18105,6 +18136,24 @@
       "path": "articles/2026-11-28-author-bi-ai-ai-kurage-bi-base.md"
     },
     {
+      "name": "Back to Pixels: Lifting Latent Video Diffusion into Pixel Space",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.17336",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・品質・操作応答に関する記述は論文著者およびプロジェクトページの報告であり、独立した実測ではない。実用性や再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2121809665453351410"
+      ],
+      "fetched_at": "2026-12-17T08:26:54.199340+00:00",
+      "path": "articles/2026-11-12-author-back-to-pixels-lifting-latent-video-diffusion-into-pixel-space.md"
+    },
+    {
       "name": "Bernat Vadellによる音声エージェント構築の実践メモ",
       "genre": "article",
       "url": "https://x.com/bernvadell/status/2118781221643641027",
@@ -18896,6 +18945,24 @@
       ],
       "fetched_at": "2026-12-13T15:25:23.452791+00:00",
       "path": "articles/2026-11-14-author-claude.md"
+    },
+    {
+      "name": "Clawbyを使った42space取引の上限設定ガイド",
+      "genre": "article",
+      "url": "https://x.com/0xdegend/status/2120501667791610040",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順、dry run、CONFIRM、鍵の保管方法、手数料条件、無料APIキー、ポイント倍率は投稿者の説明であり、公式資料との照合や独立実測は未確認。特に「ハードリミット」が実際に越えられないこと、取引コストが3%未満になる条件、1.5倍ポイントの適用条件・残数は確認できていない。取引結果や利益を保証するものではない。",
+      "type": "article",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/0xdegend/status/2120501667791610040"
+      ],
+      "fetched_at": "2026-12-17T08:24:31.989404+00:00",
+      "path": "articles/2026-11-11-author-clawby-42space.md"
     },
     {
       "name": "Cloud CISO Perspectives: Our security forecast for 2027",
@@ -46330,6 +46397,30 @@
       "summary": "MiniMax-H3の画像再構成・強調向けHDR VAEとして配布されている。モデルカードは、ベースVAEとの比較で勾配エネルギーや高周波成分の保持が増えたと説明する一方、画素誤差や色差はベースVAEの方が小さいと報告している。これらは配布者掲載の評価結果であり、独立検証済みの効果ではない。"
     },
     {
+      "name": "Moss Image NSFW Uncensored LoRA",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/axiomofmind/Moss-image-nsfw-uncensored-lora",
+      "model": "axiomofmind/Moss-image-nsfw-uncensored-lora",
+      "license": "apache-2.0",
+      "downloads": 72719,
+      "likes": 1256,
+      "created": "2026-10-18",
+      "updated": "2026-10-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「71MB」は公式カードのComfyUI用ファイル表記70.93 MiBと概ね一致する。一方、ComfyUIではLoRAの種類に合った専用ファイルとネイティブMOSS-Image対応のバージョン（カード記載ではコミットb1a247c以降）が必要で、汎用のルートファイルを直接使うとLoRAキーが読み込まれない場合がある。投稿の「ログイン不要」は今回確認した資料からは判定できない。手順・機能は配布者の説明に基づき、実用性と再現性は未確認。",
+      "type": "model",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/0xSWYAM/status/2132909958035595693"
+      ],
+      "fetched_at": "2026-12-17T08:19:27.460106+00:00",
+      "path": "models/image-gen/axiomofmind-moss-image-nsfw-uncensored-lora.md",
+      "summary": "配布者は、このLoRAをMOSS-Image-SFTまたはMOSS-Image-Baseに適用し、成人を対象とした写真風の画像生成に使うものと説明している。MOSS-Image-SFTを推奨ベースモデルとしている。機能・用途の説明は配布者によるもので、独立した生成検証は未実施。"
+    },
+    {
       "type": "link",
       "name": "Napkin AI",
       "genre": "image-gen",
@@ -58918,6 +59009,30 @@
       "fetched_at": "2026-12-15T07:13:43Z",
       "path": "models/model-serving/rapid-mlx-adaptive-looped-qwen4-35b-a3b-4bit-mlx.md",
       "summary": "配布者の説明では、Apple Silicon向け4-bit MLXモデルにループアダプターを組み合わせ、トークンごとに計算深度を調整する推論を提供する。モデルカードはAdaptive Fast Gear、最大深度の実行、ループなしの比較実行を案内している。性能向上やメモリ使用量の数値は配布者のベンチマーク報告であり、独"
+    },
+    {
+      "name": "Alpie Seed 9B GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/169Pi/Alpie_Seed_GGUF",
+      "model": "169Pi/Alpie_Seed_GGUF",
+      "license": "apache-2.0",
+      "downloads": 2693,
+      "likes": 32,
+      "created": "2026-11-04",
+      "updated": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文はiPhoneを含む各種端末で動くと述べるが、特定端末での動作条件や性能を一般化できる独立検証は確認していない。公式ページもモバイル性能はメモリ、推論バックエンド、熱制約に依存すると説明している。GGUF READMEの対応自然言語と日本語対応は確認できず、不明。",
+      "type": "model",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/169Pi_ai/status/2133214493975220466"
+      ],
+      "fetched_at": "2026-12-17T08:22:00Z",
+      "path": "models/model-serving/169pi-alpie_seed_gguf.md",
+      "summary": "169Piの配布ページでは、Alpie Seedを9BパラメータのGGUFモデルとして掲載し、Q2_K・Q3_K_M・Q4_K_MとIQ1_Mの量子化ファイルを案内している。配布者の説明では、互換性のある実行環境でローカル推論ができ、画像入力には対応するマルチモーダル実行環境とvision projectorが必要。量"
     },
     {
       "name": "AtomicChat Arete-27B GGUF",
