@@ -121,6 +121,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: lingo24 の投稿](https://x.com/lingo24/status/2133063710205698103)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: kushirosea の投稿](https://x.com/kushirosea/status/2121811457482604711)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: kohya_tech の投稿](https://x.com/kohya_tech/status/2121781040360608076)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: kiyoshi_shin の投稿](https://x.com/kiyoshi_shin/status/2121793269575434339)
@@ -141,6 +143,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: gorillax1000 の投稿](https://x.com/gorillax1000/status/2133005967596155344)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2121810335149797665)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: fixedseed の投稿](https://x.com/fixedseed/status/2121800713454153964)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -154,6 +158,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: dreamina_ai の投稿](https://x.com/dreamina_ai/status/2133059147633676353)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: double_burger_2 の投稿](https://x.com/double_burger_2/status/2121812791082496391)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2133230682906546303)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2133087226296934611)
@@ -254,6 +260,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: THORJUNG12 の投稿](https://x.com/THORJUNG12/status/2133026183701045297)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121811679012864159)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/elonmusk/status/2121628295234023654>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121804129299259866)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/SenaXBT/status/2121622090558169232>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121796579300643075)
