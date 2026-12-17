@@ -12,6 +12,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/BabylonJS/Babylon.js>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/CreateJS/TweenJS>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/blender/blender>。
+- [X: ymt3d の投稿](https://x.com/ymt3d/status/2132815323904839757)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: xsmryze の投稿](https://x.com/xsmryze/status/2121738107267481862)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: xhirakuma の投稿](https://x.com/xhirakuma/status/2121754252364452014)
@@ -101,6 +103,8 @@
 - [X: TuyetloanP81840 の投稿](https://x.com/TuyetloanP81840/status/2133187887227183402)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: TeksEdge の投稿](https://x.com/TeksEdge/status/2133034387767775310)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121773930767606167)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/andreysuperior/status/2121353793577369670>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121766380517064781)
@@ -118,6 +122,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NishideMika の投稿](https://x.com/NishideMika/status/2121758845630320923)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: NVIDIAAI の投稿](https://x.com/NVIDIAAI/status/2132869189526512018)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121722977981206676)
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121717414509588803)
