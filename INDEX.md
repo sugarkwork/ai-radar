@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3560 件 — リポジトリ 2497, リンク集 164, 記事 621, モデル 262, プロンプト 16 / ⚑ 要確認 3101 件
+収録 3561 件 — リポジトリ 2497, リンク集 164, 記事 621, モデル 263, プロンプト 16 / ⚑ 要確認 3102 件
 
 ## リポジトリ（2497）
 
@@ -3037,10 +3037,12 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（262）
+## モデル（263）
 
-### モデル推論・配信（88）
+### モデル推論・配信（89）
 
+- **[ARC-1.0](models/model-serving/rayline-ai-arc-1.0.md)** ⚑
+  - 公式モデルカードでは、ARCをAIエージェントの会話からモデル選択や推論設定の判断に使う信号を出す意思決定モデルとして説明している。成功確率やトークン使用量の予測、PII検出、リクエスト分類、質問に対する選択肢別確率の出力などを記載。アプリ側が利用可能なモデル、価格、ポリシーと組み合わせて処理を決める設計。
 - **[Abiray Qwen4-35B-A3B Uncensored Abliterated i1 GGUF](models/model-serving/abiray-qwen4-35b-a3b-uncensored-abliterated-i1-gguf.md)** ⚑
   - Qwen4-35B-A3B由来の視覚入力対応GGUF量子化モデル。モデルカードには画像入力用BF16 mmprojファイルとMTP投機デコード用設定の記載がある。作者の説明では、この版はOpenUncensoredモデルを基にimatrix校正して量子化したもの。
 - **[Abyss 1 · DeepSeek V4.1 Flash 1017 (MoonMath-ai/DeepSeek-V4.1-Flash-1017-uncensored)](models/model-serving/moonmath-ai-deepseek-v4.1-flash-1017-uncensored.md)** ⚑
@@ -6112,6 +6114,7 @@
 - [dr-triton](entries/model-serving/grawnchtoader-dr-triton.md) — unverified / READMEに記載された機能・性能は配布者の説明で、独立検証はしていません。ライセンスはGitHub API上で不明です。 GitHub APIでライセンスを確認できていません。
 - [octoling](entries/model-serving/mikan-919-octoling.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [NInfer](entries/model-serving/andrewleech-ninfer-v100.md) — unverified / READMEの実測・性能値は配布者の報告であり、独立に検証していない。
+- [ARC-1.0](models/model-serving/rayline-ai-arc-1.0.md) — unverified / 評価値はモデルカードおよびリンク先の技術レポートに記載された配布者側の評価で、独立した再現確認はしていない。実際の品質・費用は入力、利用モデル、価格、実行環境などに依存する。
 - [Abiray Qwen4-35B-A3B Uncensored Abliterated i1 GGUF](models/model-serving/abiray-qwen4-35b-a3b-uncensored-abliterated-i1-gguf.md) — unverified / 投稿者が紹介する70問の比較スコアと評価条件は、対象モデルのモデルカードでは確認できず、ここでは裏付けられていない。モデルカード中の上流モデル評価値はOpenUncensoredによる別モデルの報告であり、このGGUF版の独立実測ではない。必要な実メモリ量は利用環境や設定による。
 - [Abyss 1 · DeepSeek V4.1 Flash 1017 (MoonMath-ai/DeepSeek-V4.1-Flash-1017-uncensored)](models/model-serving/moonmath-ai-deepseek-v4.1-flash-1017-uncensored.md) — unverified / 利用手順と評価値はモデルカードに記載された内容で、こちらでの実行・独立再現は未確認。カードは認可された安全性研究向けとし、有害な要求に応じる設計であること、非公開での利用を推奨している。性能値はカード記載の同一評価ハーネスによる作者報告であり、一般の利用時の品質を保証しない。モデル規模の「763B」は配布ページ上の値。基盤モデルの公式カードは552B backbone parametersと記載しており、両者の数え方の違いは確認できていない。実行に必要なハードウェア要件は確認した資料に明記なし。
 - [Adaptive-Looped-Qwen4-35B-A3B](models/model-serving/rapid-mlx-adaptive-looped-qwen4-35b-a3b.md) — unverified / 性能・メモリ使用量・互換性などの数値はモデルカード上の配布者の報告で、独立した再現確認は未確認。利用者側の環境での実用性も未確認。READMEに対応自然言語の明記がなく、日本語対応は不明。

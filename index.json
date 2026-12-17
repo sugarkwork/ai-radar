@@ -1,5 +1,5 @@
 {
-  "count": 3560,
+  "count": 3561,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -58588,6 +58588,30 @@
       "last_release_at": "",
       "path": "entries/model-serving/andrewleech-ninfer-v100.md",
       "summary": "単一のNVIDIA GeForce RTX 5090またはTesla V100上で、明示的に登録されたQwenチェックポイントを推論するC++/CUDAエンジン。テキスト・画像・動画を含むプロンプトに対応し、ローカルCLIまたはOpenAI/Anthropic互換HTTP APIから利用できる。ランタイムは単一GPU・"
+    },
+    {
+      "name": "ARC-1.0",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/rayline-ai/ARC-1.0",
+      "model": "rayline-ai/ARC-1.0",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値はモデルカードおよびリンク先の技術レポートに記載された配布者側の評価で、独立した再現確認はしていない。実際の品質・費用は入力、利用モデル、価格、実行環境などに依存する。",
+      "downloads": 1476,
+      "likes": 48,
+      "created": "2026-11-10",
+      "updated": "2026-11-17",
+      "type": "model",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121801633709338998"
+      ],
+      "fetched_at": "2026-12-17T04:36:25.933131+00:00",
+      "path": "models/model-serving/rayline-ai-arc-1.0.md",
+      "summary": "公式モデルカードでは、ARCをAIエージェントの会話からモデル選択や推論設定の判断に使う信号を出す意思決定モデルとして説明している。成功確率やトークン使用量の予測、PII検出、リクエスト分類、質問に対する選択肢別確率の出力などを記載。アプリ側が利用可能なモデル、価格、ポリシーと組み合わせて処理を決める設計。"
     },
     {
       "name": "Abiray Qwen4-35B-A3B Uncensored Abliterated i1 GGUF",
