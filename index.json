@@ -1,5 +1,5 @@
 {
-  "count": 3588,
+  "count": 3589,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5111,6 +5111,37 @@
       "fetched_at": "2026-12-17T05:25:14.594292+00:00",
       "path": "entries/3d-motion/majidmanzarpour-blender-game-skills.md",
       "summary": "READMEによると、Claude Code、Codex、Antigravity向けのAgent Skillsを提供し、Blenderでゲーム用アセットを作成する。掲載スキル「blender-image-to-3d」は、参照画像からキャラクター、建築物、乗り物、小道具などを作り、ブリーフから書き出し・受け入れ確認まで段"
+    },
+    {
+      "name": "Code-as-Room",
+      "genre": "3d-motion",
+      "url": "https://github.com/YxuanAr/Code-as-Room",
+      "repo": "YxuanAr/Code-as-Room",
+      "license": "Apache-2.0",
+      "stars": 268,
+      "language": "Python",
+      "created": "2026-05-19",
+      "updated": "2026-10-21",
+      "forks": 28,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 8357,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "OpenAI互換APIエンドポイントとAPIキーが必要です。利用するエンドポイントの料金や利用上限はREADMEから確認できません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/dextune/status/2121815454922539277"
+      ],
+      "fetched_at": "2026-12-17T09:26:44.062588+00:00",
+      "path": "entries/3d-motion/yxuanar-code-as-room.md",
+      "summary": "公式READMEによると、単一のトップダウン室内画像から、形状・素材・照明を含む実行可能なBlenderコードを段階的に生成します。単一室の再構成が対象で、長方形またはそれに近い形状の部屋で最もよく動作するとREADMEは説明しています。テクスチャ生成と小物の詳細処理は任意です。"
     },
     {
       "name": "ComfyUI-mesh2motion",
