@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3605 件 — リポジトリ 2528, リンク集 166, 記事 629, モデル 266, プロンプト 16 / ⚑ 要確認 3143 件
+収録 3609 件 — リポジトリ 2531, リンク集 166, 記事 629, モデル 267, プロンプト 16 / ⚑ 要確認 3147 件
 
-## リポジトリ（2528）
+## リポジトリ（2531）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（762）
+### その他（763）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -460,6 +460,7 @@
 | [Universal Installer](entries/other/pass-with-high-score-universal-installer.md) ⚑ | 1,952 | 105 | 毎日 | 67 | 2026-12-10 | 2026-12-11 | 2026-12-17 | GPL-3.0 |
 | [Pencil2D Animation](entries/other/pencil2d-pencil.md) ⚑ | 1,935 | 344 | 週次 | 7 | 2026-11-23 | 2026-11-30 | 2026-12-17 | GPL-2.0 |
 | [GridSound DAW](entries/other/gridsound-daw.md) ⚑ | 1,903 | 154 | 月次 | 0 | 2026-10-31 | 2026-12-02 | 2026-12-17 | AGPL-3.0 |
+| [Arch](entries/other/genaray-arch.md) ⚑ | 1,894 | 183 | 毎日 | 22 | 2026-12-09 | 2026-12-17 | 2026-12-17 | Apache-2.0 |
 | [Ola](entries/other/franciscop-ola.md) ⚑ | 1,856 | 40 | 月次 | 3 | 2026-10-24 | 2026-11-16 | 2026-12-17 | MIT |
 | [Obsidian Importer](entries/other/obsidianmd-obsidian-importer.md) ⚑ | 1,854 | 287 | 週次 | 13 | 2026-11-12 | 2026-11-26 | 2026-12-17 | MIT |
 | [Pokemon Auto Chess](entries/other/keldaancommunity-pokemonautochess.md) ⚑ | 1,852 | 581 | 毎日 | 100+ | 2026-11-18 | 2026-11-18 | 2026-12-17 | GPL-3.0 |
@@ -1166,7 +1167,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-17 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-17 | unknown |
 
-### エージェント基盤・スキル集（266）
+### エージェント基盤・スキル集（267）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1360,6 +1361,7 @@
 | [RustXNG](entries/agent-framework/sahenjp-rustxng.md) ⚑ | 978 | 82 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-17 | AGPL-3.0 |
 | [AntiFox](entries/agent-framework/antifox-ai-antifox.md) ⚑ | 928 | 595 | 週次 | 16 | 2026-11-23 | 2026-11-28 | 2026-12-17 | AGPL-3.0 |
 | [Nakama](entries/agent-framework/ahmadrosid-nakama.md) ⚑ | 843 | 151 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-17 | MIT |
+| [Facade Code](entries/agent-framework/y5ez3g-facadecode.md) ⚑ | 785 | 58 | 毎日 | 100+ | 2026-12-14 | 2026-12-17 | 2026-12-17 | MIT |
 | [Grok Bot Field Notes](entries/agent-framework/unicodef1wn-grokbot-field-notes.md) | 728 | 104 | 月次 | 0 | 2026-09-20 | 2026-11-23 | 2026-12-17 | MIT |
 | [Phone Use](entries/agent-framework/lxe-phoneuse.md) ⚑ | 700 | 67 | 毎日 | 100+ | 2026-11-15 | 2026-11-22 | 2026-12-17 | MIT |
 | [Claude AI Music Skills](entries/agent-framework/bitwize-music-studio-claude-ai-music-skills.md) ⚑ | 687 | 153 | 毎日 | 100+ | 2026-11-21 | 2026-11-22 | 2026-12-17 | CC0-1.0 |
@@ -1863,7 +1865,7 @@
 | [Lida Retopo & Bake](entries/3d-motion/lida-v-lida-retopo-bake-skills.md) ⚑ | 6 | 0 | 週次 | 5 | 2026-11-27 | 2026-12-17 | 2026-12-17 | GPL-3.0 |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-17 | Apache-2.0 |
 
-### モデル推論・配信（137）
+### モデル推論・配信（138）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1880,6 +1882,7 @@
 | [exo](entries/model-serving/exo-explore-exo.md) ⚑ | 48,573 | 3,632 | 毎日 | 81 | 2026-11-06 | 2026-11-23 | 2026-12-17 | Apache-2.0 |
 | [Strata](entries/model-serving/niko1221-strata.md) ⚑ | 47,447 | 5,319 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-17 | MIT |
 | [Jan](entries/model-serving/janhq-jan.md) ⚑ | 46,053 | 3,245 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-17 | unknown |
+| [Claude Code Router](entries/model-serving/musistudio-claude-code-router.md) ⚑ | 38,622 | 3,272 | 週次 | 7 | 2026-11-21 | 2026-12-17 | 2026-12-17 | MIT |
 | [Unlimited OCR 2](entries/model-serving/baidu-unlimited-ocr.md) ⚑ | 32,524 | 3,505 | 週次 | 19 | 2026-11-16 | 2026-11-23 | 2026-12-17 | MIT |
 | [Modular Platform](entries/model-serving/modular-modular.md) ⚑ | 30,223 | 3,264 | 毎日 | 100+ | 2026-11-29 | 2026-11-29 | 2026-12-17 | unknown |
 | [MiniCPM-V](entries/model-serving/openbmb-minicpm-v.md) | 27,184 | 2,130 | 週次 | 5 | 2026-11-09 | 2026-11-23 | 2026-12-17 | Apache-2.0 |
@@ -3072,9 +3075,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（266）
+## モデル（267）
 
-### モデル推論・配信（90）
+### モデル推論・配信（91）
 
 - **[ARC-1.0](models/model-serving/rayline-ai-arc-1.0.md)** ⚑
   - 公式モデルカードでは、ARCをAIエージェントの会話からモデル選択や推論設定の判断に使う信号を出す意思決定モデルとして説明している。成功確率やトークン使用量の予測、PII検出、リクエスト分類、質問に対する選択肢別確率の出力などを記載。アプリ側が利用可能なモデル、価格、ポリシーと組み合わせて処理を決める設計。
@@ -3114,6 +3117,8 @@
   - DeepSeek V4.1 Flash 1214を基にした、編集済みGGUFモデルをローカル推論に使うための配布物。配布ページでは6種類のビルドを案内し、1ビルドにつき対応する7シャードを揃えて先頭シャードを開くよう説明している。
 - **[DeepSeek-V4-Flash-0731-MaxQ-v4-64GB-CPU-GGUF](models/model-serving/synchopate-deepseek-v4-flash-0731-maxq-v4-64gb-cpu-gguf.md)** ⚑
   - DeepSeek-V4-Flash-0731を基にしたGGUF形式の量子化モデル。モデルカードにはllama-modchip v3.1.1を使う導入手順、ローカルサーバー起動例、対話実行例がある。作者はApple Metal、NVIDIA CUDA、Vulkan、ARM64 NEON、x86-64 AVX2/AVX-5
+- **[DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic](models/model-serving/xtools-at-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic.md)** ⚑
+  - 配布ページでは、Jackrong/DeepSeek-V4-Pro-Qwen3.5-4BをHeretic v2.0.0で変更した実験的な4B級テキスト生成モデルと説明している。用途として数理・STEMの推論や構造化された指示への応答を挙げるが、これは配布者の説明であり、独立評価ではない。
 - **[DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF](models/model-serving/mradermacher-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic-gguf.md)** ⚑
   - GGUF形式の量子化モデルをローカル推論に使う手順がモデルカードに掲載されている。llama.cppではローカルサーバー起動またはCLI推論の例があり、Ollama用の実行例もある。これらはカードに記載された利用方法であり、実機での動作確認結果ではない。
 - **[DeepSeek-V4.1-Flash-1214-Obliterated](models/model-serving/0xsero-deepseek-v4.1-flash-1214-obliterated.md)** ⚑
@@ -4696,6 +4701,7 @@
 - [RustXNG](entries/agent-framework/sahenjp-rustxng.md) — unverified / 標準・Fullプロファイルは有効な外部検索プロバイダーへクエリを送信する。Fullには自動アクセス条件が制限的または未確認のプロバイダーが含まれる。利用するプロバイダーの条件確認が必要。
 - [AntiFox](entries/agent-framework/antifox-ai-antifox.md) — unverified / READMEの説明にある機能や効果は独立検証していません。実際の対象で利用するには、明示的なテスト許可が必要です。
 - [Nakama](entries/agent-framework/ahmadrosid-nakama.md) — unverified / READMEによると、Dockerのリセット手順はデータを破棄し、ポート4310を公開する無関係なコンテナも削除する。実行前に影響範囲を確認すること。
+- [Facade Code](entries/agent-framework/y5ez3g-facadecode.md) — unverified / メモリ使用量、100台以上での動作安定性、ダウンロード容量などの性能値はREADMEに記載された作者側の主張で、独立した測定結果ではありません。
 - [Phone Use](entries/agent-framework/lxe-phoneuse.md) — unverified / 一次資料で未確認: 技術背景・有効性・実行条件。
 - [Claude AI Music Skills](entries/agent-framework/bitwize-music-studio-claude-ai-music-skills.md) — unverified / Suno MCPを使う生成はプランのクレジットを消費し、ビジュアル機能には有料プランが必要とREADMEに記載。Codex対応は実験的で、多くのスキルがClaude Codeを前提とする。
 - [ccteam](entries/agent-framework/firstintent-ccteam.md) — unverified / README excerpt does not specify the complete dependency list or installation requirements.
@@ -6075,6 +6081,7 @@
 - [exo](entries/model-serving/exo-explore-exo.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [Strata](entries/model-serving/niko1221-strata.md) — unverified / Mac31%・Linuxほぼ3倍等はリリースノートで同じ条件の根拠がない箇所がある。control vectorは特定Qwen向け実験で既定off。 今回の動作・推論・生成・性能は未検証。
 - [Jan](entries/model-serving/janhq-jan.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [Claude Code Router](entries/model-serving/musistudio-claude-code-router.md) — unverified / README記載の手順・機能は独立した実機検証や再現性を確認していない。CLI版はNode.js 22以上が必要。
 - [Unlimited OCR 2](entries/model-serving/baidu-unlimited-ocr.md) — unverified / READMEは「文書長にかかわらず推論遅延とメモリ使用量がほぼ一定」「ベンチマークで最先端」と説明しているが、ここでは独立検証していない。
 - [Modular Platform](entries/model-serving/modular-modular.md) — unverified / MAXの一部ソースとバイナリ配布物にはMAX_LICENSEが適用され、残りのソースとMojoにはApache License 2.0 with LLVM Exceptionsが適用される。第三者ソフトウェアやライブラリのライセンス確認は利用者の責任。 GitHub APIでライセンスを確認できていません。
 - [DeepInfer](entries/model-serving/deepseek-ai-deepinfer.md) — unverified / 公開版はオフライン推論用。起動と公表性能の再現は未確認。
@@ -6204,6 +6211,7 @@
 - [Dark-Frost-35B-NVFP4](models/model-serving/blackfrost-ai-dark-frost-35b-nvfp4.md) — unverified / 性能・ベンチマーク結果および2026-12-07のMTP更新による効果は配布者の記述であり、独立した再現確認はしていない。配布者はモデルを実験的と明記している。
 - [DeepSeek V4.1 Flash 1214 Uncensored GSQ-RCO GGUF](models/model-serving/atomicchat-deepseek-v4.1-flash-1214-uncensored-gsq-rco-gguf.md) — unverified / 投稿の「12 GB GPUで実行可能」という主張は、対象の1214版について確認できない。配布者のガイドでは12 GB GPU向けを1017版とし、1214版のGGUFは約223〜304 GBと記載。対象リポジトリでは配布者がIQ2_XXS版の生成をA100 80 GB＋CPUオフロードで試したと報告し、他の5ビルドはこのリビジョンで生成テストなしとしている。これらは配布者の報告であり、独立した実機検証ではない。
 - [DeepSeek-V4-Flash-0731-MaxQ-v4-64GB-CPU-GGUF](models/model-serving/synchopate-deepseek-v4-flash-0731-maxq-v4-64gb-cpu-gguf.md) — unverified / 作者はZen 5 16コア・GPUなしの速度を報告しているが、独立した実機検証ではない。モデルカードはCPU実行に空きRAM 61 GiB以上を目安として記し、60 GiB制限下ではページ再読込が発生すると説明している。
+- [DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic](models/model-serving/xtools-at-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic.md) — unverified / 拒答数5/100、元モデル99/100、KL divergence 0.0378は配布者がモデルカードに記載した評価値で、評価手順や独立検証は確認できていない。投稿にある「2〜3GBのGGUF」「8GB GPU・MacBook・内蔵GPUで実行可能」は対象リポジトリのREADMEで確認できず、この配布物はSafetensorsと記載されている。
 - [DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF](models/model-serving/mradermacher-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic-gguf.md) — unverified / 投稿にあるPocketPal AIでの検索・ダウンロード手順、スマートフォンでの動作、オフライン利用はこのモデルカードで確認できず、未検証。必要なメモリや対応端末も不明。作者のモデルカードはこの配布物を「static quants」と記載し、モデルツリーではQwen3.5-4B系を基にした系譜を示している。投稿の「DeepSeek V4 Pro 4B」という呼び方だけでは元のDeepSeek V4 Proそのものとは確認できない。
 - [DeepSeek-V4.1-Flash-1214-Obliterated](models/model-serving/0xsero-deepseek-v4.1-flash-1214-obliterated.md) — unverified / 拒否率などの評価結果は配布者の自己報告で、独立検証は未確認。作者は安全性拒否が大幅に低下したとして、認可されたレッドチーム、解釈可能性研究、管理されたローカル環境向けとしている。記載された編集環境はRTX PRO 6000 Blackwell 4基で、他構成での必要資源や再現性は不明。
 - [DeepSeek-V4.1-Flash-1214-abliterated MLX](models/model-serving/orcarouter-deepseek-v4.1-flash-1214-abliterated-mlx.md) — malicious, unverified / モデルカードは、安全性調整を大幅に低減し、有害・違法な依頼にも応答し得ると説明している（https://huggingface.co/orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-MLX）。 モデルカードによると、Apple Siliconでのピークメモリ・生成速度は未測定で、このMLX版の出力品質、拒否率、画像入力も評価されていない。カード記載のベンチマーク値は量子化前のチェックポイントの結果。2-bit版は品質より搭載可能性を優先した構成で、劣化や出力のループがあり得る。安全性調整を大幅に低減した研究用途向けモデルであり、有害な依頼に応じるリスクがある。
@@ -6687,6 +6695,7 @@
 - [Universal Installer](entries/other/pass-with-high-score-universal-installer.md) — unverified / 一次資料で未確認: 有効性。
 - [Pencil2D Animation](entries/other/pencil2d-pencil.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [GridSound DAW](entries/other/gridsound-daw.md) — unverified / READMEではアプリをwork-in-progressと説明しています。日本語対応、依存関係の詳細、利用条件はREADMEから確認できません。
+- [Arch](entries/other/genaray-arch.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [Ola](entries/other/franciscop-ola.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Obsidian Importer](entries/other/obsidianmd-obsidian-importer.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Pokemon Auto Chess](entries/other/keldaancommunity-pokemonautochess.md) — unverified / READMEはThe Pokémon Companyの権利を明記し、同社の要請で公開終了となる可能性を述べている。外部サービスの認証情報を自分で用意する必要があり、権利者の許諾や配布継続状況はREADMEから確認できない。

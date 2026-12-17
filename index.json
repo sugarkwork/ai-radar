@@ -1,5 +1,5 @@
 {
-  "count": 3605,
+  "count": 3609,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13966,6 +13966,37 @@
       "last_release_at": "2026-11-20",
       "path": "entries/agent-framework/ahmadrosid-nakama.md",
       "summary": "チーム向けのAIエージェント基盤。ダッシュボードでエージェントとチャットでき、各エージェントは個別のプロンプトファイル、ツール、スキル、メモリを持つ。Telegram、WhatsApp、Discord、Slack、Composioとの連携をREADMEが案内している。出典: https://github.com/ahm"
+    },
+    {
+      "name": "Facade Code",
+      "genre": "agent-framework",
+      "url": "https://github.com/y5ez3g/facadecode",
+      "repo": "y5ez3g/facadecode",
+      "license": "MIT",
+      "stars": 785,
+      "language": "Rust",
+      "created": "2026-10-11",
+      "updated": "2026-12-14",
+      "forks": 58,
+      "open_issues": 11,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 108447,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "メモリ使用量、100台以上での動作安定性、ダウンロード容量などの性能値はREADMEに記載された作者側の主張で、独立した測定結果ではありません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121843372973281379"
+      ],
+      "fetched_at": "2026-12-17T19:08:29.096317+00:00",
+      "path": "entries/agent-framework/y5ez3g-facadecode.md",
+      "summary": "Rust製のエージェント協調フレームワークとIDE用エージェントパネル。Claude CodeやCodexなどのCLIを個別のPTYで実行し、エージェントやターミナルの操作機能をMCP経由で提供する。複数マシンをSSHのマルチホップ経路で接続する分散エージェントクラスター機能もREADMEで説明されている。対応CLIと"
     },
     {
       "repo": "unicodef1wn/grokbot-field-notes",
@@ -55282,6 +55313,37 @@
       "summary": "ローカルLLMのダウンロードと実行、OpenAI・Anthropicなどのクラウドモデル接続、タスク別アシスタントの作成、localhost:1337でのOpenAI互換API提供、MCP連携に対応するとREADMEに記載されています。ローカル実行は利用者が選択できます。"
     },
     {
+      "name": "Claude Code Router",
+      "genre": "model-serving",
+      "url": "https://github.com/musistudio/claude-code-router",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順・機能は独立した実機検証や再現性を確認していない。CLI版はNode.js 22以上が必要。",
+      "repo": "musistudio/claude-code-router",
+      "stars": 38622,
+      "forks": 3272,
+      "open_issues": 1182,
+      "size_kb": 49318,
+      "language": "TypeScript",
+      "created": "2025-02-25",
+      "updated": "2026-11-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 96,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/awe0_io/status/2121844999247786137"
+      ],
+      "fetched_at": "2026-12-17T19:09:59.901920+00:00",
+      "path": "entries/model-serving/musistudio-claude-code-router.md",
+      "summary": "公式READMEは、Claude Codeなどの対応エージェントや互換APIクライアントをローカルゲートウェイに接続し、プロバイダー、モデル、ルーティング規則を一元管理できると説明している。リトライ、認証情報プール、キーのローテーション、フォールバックモデル、リクエストログなども機能として挙げている。これらはREADM"
+    },
+    {
       "name": "Unlimited OCR 2",
       "genre": "model-serving",
       "url": "https://github.com/baidu/Unlimited-OCR",
@@ -59697,6 +59759,30 @@
       "fetched_at": "2026-12-15T07:45:21Z",
       "path": "models/model-serving/synchopate-deepseek-v4-flash-0731-maxq-v4-64gb-cpu-gguf.md",
       "summary": "DeepSeek-V4-Flash-0731を基にしたGGUF形式の量子化モデル。モデルカードにはllama-modchip v3.1.1を使う導入手順、ローカルサーバー起動例、対話実行例がある。作者はApple Metal、NVIDIA CUDA、Vulkan、ARM64 NEON、x86-64 AVX2/AVX-5"
+    },
+    {
+      "name": "DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
+      "model": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
+      "license": "apache-2.0",
+      "downloads": 9752,
+      "likes": 279,
+      "created": "2026-11-02",
+      "updated": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "拒答数5/100、元モデル99/100、KL divergence 0.0378は配布者がモデルカードに記載した評価値で、評価手順や独立検証は確認できていない。投稿にある「2〜3GBのGGUF」「8GB GPU・MacBook・内蔵GPUで実行可能」は対象リポジトリのREADMEで確認できず、この配布物はSafetensorsと記載されている。",
+      "type": "model",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/mingzi206/status/2121842277308043377"
+      ],
+      "fetched_at": "2026-12-17T19:08:02Z",
+      "path": "models/model-serving/xtools-at-deepseek-v4-pro-qwen3.5-4b-uncensored-heretic.md",
+      "summary": "配布ページでは、Jackrong/DeepSeek-V4-Pro-Qwen3.5-4BをHeretic v2.0.0で変更した実験的な4B級テキスト生成モデルと説明している。用途として数理・STEMの推論や構造化された指示への応答を挙げるが、これは配布者の説明であり、独立評価ではない。"
     },
     {
       "name": "DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
@@ -75625,6 +75711,37 @@
       "fetched_at": "2026-12-02T06:02:36.793662+00:00",
       "path": "entries/other/gridsound-daw.md",
       "summary": "HTML5とWebAudio APIを使ったデジタルオーディオワークステーションとして、作曲に利用できます。作品をオンライン保存し、どこからでも取り出せる機能についてREADMEに記載があります。"
+    },
+    {
+      "name": "Arch",
+      "genre": "other",
+      "url": "https://github.com/genaray/Arch",
+      "repo": "genaray/Arch",
+      "license": "Apache-2.0",
+      "stars": 1894,
+      "language": "C#",
+      "created": "2022-10-13",
+      "updated": "2026-12-09",
+      "forks": 183,
+      "open_issues": 40,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 25,
+      "size_kb": 1802,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/dextune/status/2121845656218419403"
+      ],
+      "fetched_at": "2026-12-17T19:10:20.145087+00:00",
+      "path": "entries/other/genaray-arch.md",
+      "summary": "ゲーム、シミュレーション、データ指向アプリケーション向けのC# Entity Component System（ECS）。エンティティをアーキタイプと既定16KBのチャンクに格納し、クエリ、バルク／バッチ操作、マルチスレッドクエリ、ジェネリック／非ジェネリックAPIを提供するとREADMEは説明している。AOTにも対応"
     },
     {
       "name": "Ola",
