@@ -214,6 +214,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/SpaceX/status/2121715216597827756>。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121714768356753919)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Maxdkhye の投稿](https://x.com/Maxdkhye/status/2133096544127832098)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: KobinFlow の投稿](https://x.com/KobinFlow/status/2132708753959272637)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: JungleSilicon の投稿](https://x.com/JungleSilicon/status/2121782359901212987)
