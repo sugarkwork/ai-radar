@@ -1,5 +1,5 @@
 {
-  "count": 3581,
+  "count": 3582,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6075,6 +6075,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/tori29umai0123-comfyui-sam3dbody-openpose-editor.md",
       "summary": "ComfyUIのAnalyzeノードで画像の人物姿勢を推定し、OpenPose互換のpose_keypointとbody_shape_keypointを出力する。動画フレームの解析・追跡と、参照画像に基づく人物ごとの体型比率調整にも対応するとREADMEに記載されている。RenderノードでOpenPose画像を生成で"
+    },
+    {
+      "name": "Blender Headless Harness",
+      "genre": "3d-motion",
+      "url": "https://github.com/pharrowboy/BlenderHarness",
+      "repo": "pharrowboy/BlenderHarness",
+      "license": "unknown",
+      "stars": 26,
+      "language": "Python",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 981,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub API上でunknownです。Codex経由の利用条件や利用上限は利用者のChatGPTプランに依存するとREADMEにあります。生成品質や実用性は独立検証されていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "sources": [
+        "https://x.com/dextune/status/2133230682906546303"
+      ],
+      "fetched_at": "2026-12-17T07:24:18.780167+00:00",
+      "path": "entries/3d-motion/pharrowboy-blenderharness.md",
+      "summary": "READMEによると、参照画像をもとに、画像を扱えるモデルがBlender Pythonコードを段階的に作成し、ヘッドレスBlenderで実行します。結果を複数方向からレンダリングして参照画像と比較し、その情報をモデルへ返して調整します。Web UIで生成過程を確認でき、生成後もチャットで変更を依頼できます。空間補助機"
     },
     {
       "repo": "alton47/threejs-skills",
