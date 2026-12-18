@@ -1,5 +1,5 @@
 {
-  "count": 3618,
+  "count": 3620,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23737,6 +23737,24 @@
       ],
       "fetched_at": "2026-12-17T18:18:51.975800+00:00",
       "path": "articles/2026-11-13-author-tech-companies-are-trying-to-shift-the-entire-concept-of-privacy-again.md"
+    },
+    {
+      "name": "Techmeme: Meta、Muse Realtime Voiceを開発者向けAPIで提供",
+      "genre": "article",
+      "url": "https://www.techmeme.com/261217/p49#a261217p49",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Techmeme記事本文は概要で、具体的な実装手順はMeta公式ガイドに掲載されている。料金は公式資料に音声セッション時間あたり$0.02と委譲先モデル等の別料金の記載がある。無料枠、アカウントやAPIキーの取得条件、カード要否は今回確認した資料からは不明。記事中の順位・ベンチマーク比較は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/DanteMMartin/status/2133699549831258321"
+      ],
+      "fetched_at": "2026-12-18T00:28:22.392221+00:00",
+      "path": "articles/2026-12-17-author-techmeme-meta-muse-realtime-voice-api.md"
     },
     {
       "name": "Telegram Bot API 10.4：メッセージ内HTMLウィジェット",
@@ -85220,6 +85238,37 @@
       "fetched_at": "2026-11-25T17:28:47.986539+00:00",
       "path": "entries/other/aakashg-ai-pm-job-radar.md",
       "summary": "Greenhouse、Ashby、Leverの公開求人を取得し、タイトル、給与範囲、リモート勤務などの事実をコードで処理します。Jevの判定モデルをVercel AI Gateway経由で呼び出し、PM職かどうか、AIとの関連性、シニアリティ、MLやエンジニアリングの経歴要件などを分類します。求人は4グループに分ける設"
+    },
+    {
+      "name": "Compiler Toolchain",
+      "genre": "other",
+      "url": "https://github.com/call-me-sensei-app/compiler-toolchain",
+      "repo": "call-me-sensei-app/compiler-toolchain",
+      "license": "unknown",
+      "stars": 3,
+      "language": "Shell",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 28,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はUE 5.9のNanite・Lumen・MegaLightsをスマートフォンで動作させたと述べているが、添付READMEが説明するのはコンパイラ等のツールチェーンとUE 5.9統合ガイドの案内であり、投稿記載の実機・FPS・メモリ値やスマートフォン上での描画手順は確認できない。これらの性能・対応状況は投稿者の主張で、独立検証済みではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/juminoz/status/2133402067670860251"
+      ],
+      "fetched_at": "2026-12-18T00:21:40.377508+00:00",
+      "path": "entries/other/call-me-sensei-app-compiler-toolchain.md",
+      "summary": "READMEによると、LLVM/Clang/LLD、SPIRV-Tools、SPIRV-Cross、CPythonのフォークを固定コミットからビルドし、GitHub Actionsで事前ビルド済みアーカイブを作成・配布するツールチェーン。READMEはUE 5.9統合ガイド（Android NDK overlay、Li"
     },
     {
       "name": "FatPixel",
