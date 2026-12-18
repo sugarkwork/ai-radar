@@ -10,6 +10,10 @@
 
 - [X: yangleiocx3 の投稿](https://x.com/yangleiocx3/status/2121937585178087536)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2121941361121436086)
+  - 提案された種別と配布先を確認できませんでした。
+- [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2121941359313691078)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121936577236787710)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121936517144904125)
@@ -42,6 +46,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2121910322613387394)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: fhwofjow51260 の投稿](https://x.com/fhwofjow51260/status/2121939556211773589)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121913601225023996)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: alpha404ai の投稿](https://x.com/alpha404ai/status/2121909070760456678)
@@ -58,14 +64,21 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121907566397550739)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121940025231466724)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121909825454190854)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121939276740915602)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121926938491252940)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2121935695094931781)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: KenKenMkIISR の投稿](https://x.com/KenKenMkIISR/status/2121914859029967346)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: FiniYang の投稿](https://x.com/FiniYang/status/2121939274358772058)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: EveryDevAi の投稿](https://x.com/EveryDevAi/status/2120532501332631712)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2121937192625070084)
