@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3672 件 — リポジトリ 2574, リンク集 169, 記事 637, モデル 276, プロンプト 16 / ⚑ 要確認 3208 件
+収録 3673 件 — リポジトリ 2575, リンク集 169, 記事 637, モデル 276, プロンプト 16 / ⚑ 要確認 3209 件
 
-## リポジトリ（2574）
+## リポジトリ（2575）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1466,7 +1466,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-18 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-18 | MIT |
 
-### 動画生成パイプライン（214）
+### 動画生成パイプライン（215）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1623,6 +1623,7 @@
 | [LocAvatar](entries/video-gen/locraftapp-locavatar.md) ⚑ | 198 | 41 | 毎日 | 62 | 2026-12-14 | 2026-12-14 | 2026-12-18 | unknown |
 | [HyperFrames Motion Reel Skill](entries/video-gen/sunwood-ai-labs-hyperframes-motion-reel-skill.md) ⚑ | 185 | 26 | 月次 | 0 | 2026-09-29 | 2026-11-12 | 2026-12-18 | MIT |
 | [ComfyUI Panorama Stickers](entries/video-gen/nomadoor-comfyui-panorama-stickers.md) | 182 | 17 | 毎日 | 84 | 2026-11-05 | 2026-11-09 | 2026-12-18 | MIT |
+| [SparkDiffusion / SparkStreamer](entries/video-gen/alibabaresearch-sparkdiffusion.md) ⚑ | 169 | 32 | 月次 | 3 | 2026-12-17 | 2026-12-18 | 2026-12-18 | Apache-2.0 |
 | [H3 Continuity Studio](entries/video-gen/kadobot-comfyui-h3-continuity-studio.md) | 160 | 18 | 毎日 | 100+ | 2026-11-08 | 2026-11-09 | 2026-12-18 | MIT |
 | [Video-Rebirth/hyperflow-h3-flash](entries/video-gen/video-rebirth-hyperflow-h3-flash.md) ⚑ | 160 | 8 | 週次 | 4 | 2026-11-09 | 2026-11-09 | 2026-12-18 | Apache-2.0 |
 | [video-agent-skills](entries/video-gen/melvynx-video-agent-skills.md) ⚑ | 158 | 39 | 週次 | 13 | 2026-11-06 | 2026-11-15 | 2026-12-18 | MIT |
@@ -7511,6 +7512,7 @@
 - [ComfyUI-Steppe](entries/video-gen/tensorforger-comfyui-steppe.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [LocAvatar](entries/video-gen/locraftapp-locavatar.md) — unverified / READMEが示す対応環境はLinux（CUDA）。投稿にあるWindows統合パッケージはこのリポジトリの手順として確認できない。利用条件を含むライセンスの詳細は添付READMEから確認できない。 GitHub APIでライセンスを確認できていません。
 - [HyperFrames Motion Reel Skill](entries/video-gen/sunwood-ai-labs-hyperframes-motion-reel-skill.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [SparkDiffusion / SparkStreamer](entries/video-gen/alibabaresearch-sparkdiffusion.md) — unverified / 速度向上値はREADMEに記載された作者側の主張で、独立実測ではない。SparkStreamerのH3アダプターとベースモデルはMiniMax H3 Community Licenseの条件が適用され、Apache-2.0ではない。
 - [Video-Rebirth/hyperflow-h3-flash](entries/video-gen/video-rebirth-hyperflow-h3-flash.md) — unverified / コードのApache-2.0を重みのライセンスへ拡張しない。モデルはMiniMax H3系の地域・商用条件を別途持つ。速度は未再現。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [video-agent-skills](entries/video-gen/melvynx-video-agent-skills.md) — unverified / Tregによる一部機能は有料と記載されていますが、料金はREADMEに明記された範囲に限られます。
 - [ChrisHKAI-Video](entries/video-gen/chrishkai-chrishkai-video.md) — unverified / Codexによる完全な映像制作の品質はREADME時点で未検証。

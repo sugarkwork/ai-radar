@@ -1,5 +1,5 @@
 {
-  "count": 3672,
+  "count": 3673,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -101850,6 +101850,37 @@
       "type": "repo",
       "path": "entries/video-gen/nomadoor-comfyui-panorama-stickers.md",
       "summary": "360°パノラマの中に画像・動画・3Dを配置し、任意の視点から撮影する ComfyUI ノード群。撮った一部を画像生成モデルで修正し、**元の位置に戻す**往復をワークフロー内で完結できる。"
+    },
+    {
+      "name": "SparkDiffusion / SparkStreamer",
+      "genre": "video-gen",
+      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+      "repo": "AlibabaResearch/SparkDiffusion",
+      "license": "Apache-2.0",
+      "stars": 169,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "forks": 32,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 19277,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度向上値はREADMEに記載された作者側の主張で、独立実測ではない。SparkStreamerのH3アダプターとベースモデルはMiniMax H3 Community Licenseの条件が適用され、Apache-2.0ではない。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/Lann330/status/2133936889510187504"
+      ],
+      "fetched_at": "2026-12-18T16:08:35.818449+00:00",
+      "path": "entries/video-gen/alibabaresearch-sparkdiffusion.md",
+      "summary": "Wan 2.1/2.2の動画拡散モデル向けに、RoLa疎注意機構、CrossDistill少ステップ蒸留、独自演算子を組み合わせた推論高速化を提供する。T2V/I2Vのチェックポイントを公開。別系統のSparkStreamerはMiniMax-H3 33Bを基盤に、チャンク単位の音声付き動画生成を行う。README記載"
     },
     {
       "repo": "KadoBOT/ComfyUI-H3-Continuity-Studio",
