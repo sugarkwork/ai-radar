@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3657 件 — リポジトリ 2562, リンク集 169, 記事 637, モデル 273, プロンプト 16 / ⚑ 要確認 3193 件
+収録 3658 件 — リポジトリ 2563, リンク集 169, 記事 637, モデル 273, プロンプト 16 / ⚑ 要確認 3194 件
 
-## リポジトリ（2562）
+## リポジトリ（2563）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -787,7 +787,7 @@
 | [X流量助手](entries/other/eason0086-x-views-extension.md) ⚑ | 0 | 0 | 週次 | 14 | 2026-12-17 | 2026-12-17 | 2026-12-18 | unknown |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-18 | MIT |
 
-### コーディングエージェント（394）
+### コーディングエージェント（395）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1117,6 +1117,7 @@
 | [mightyCode](entries/coding-agent/shi3z-mightycode.md) ⚑ | 116 | 8 | 週次 | 5 | 2026-11-09 | 2026-11-23 | 2026-12-18 | unknown |
 | [Local Qwen Environment](entries/coding-agent/danmoreng-local-qwen3-coder-env.md) ⚑ | 115 | 14 | 月次 | 1 | 2026-12-05 | 2026-12-18 | 2026-12-18 | MIT |
 | [ReelCue](entries/coding-agent/bmz404-reelcue.md) ⚑ | 115 | 19 | 週次 | 4 | 2026-12-03 | 2026-12-06 | 2026-12-18 | MIT |
+| [GameDev Craft](entries/coding-agent/ndragun92-gamedev-craft.md) ⚑ | 113 | 11 | 週次 | 4 | 2026-12-18 | 2026-12-18 | 2026-12-18 | MIT |
 | [Xing4.0-29B-A4B](entries/coding-agent/xingchen-agi-xing4.0-29b-a4b.md) ⚑ | 110 | 11 | 週次 | 4 | 2026-11-18 | 2026-11-23 | 2026-12-18 | Apache-2.0 |
 | [Klik Motion-Graphics System](entries/coding-agent/t3knobox-klik-anim-skill-creation.md) ⚑ | 107 | 20 | 停滞 | 0 | 2026-08-06 | 2026-11-23 | 2026-12-18 | unknown |
 | [givemotion](entries/coding-agent/givemotion-givemotion.md) ⚑ | 104 | 12 | 毎日 | 76 | 2026-11-27 | 2026-11-28 | 2026-12-18 | MIT |
@@ -5623,6 +5624,7 @@
 - [mightyCode](entries/coding-agent/shi3z-mightycode.md) — unverified / ライセンスはGitHub APIでunknown。EoCCの効果はAPIモデルで測定されたもので、ローカル9Bモデルでの効果は未検証。README記載の品質上の注意として、複雑なエージェント作業では実際のClaudeを大きく下回る。 GitHub APIでライセンスを確認できていません。
 - [Local Qwen Environment](entries/coding-agent/danmoreng-local-qwen3-coder-env.md) — unverified / 一次資料で未確認: 実行条件。
 - [ReelCue](entries/coding-agent/bmz404-reelcue.md) — unverified / 投稿の「免版权」や「一键」について、READMEはサンプルごとに利用条件の確認が必要とし、ワンクリックでの完成を保証していない。例は以前の開発時のもので、現行リリースのテストではない。
+- [GameDev Craft](entries/coding-agent/ndragun92-gamedev-craft.md) — unverified / 手順と機能説明はREADMEに基づく。インストールや各Skillの実用性・再現性は独立に確認していない。
 - [Xing4.0-29B-A4B](entries/coding-agent/xingchen-agi-xing4.0-29b-a4b.md) — unverified / READMEから最低限必要なハードウェア構成、依存パッケージのバージョン、利用料金は確認できない。評価値はREADME記載の作者側の報告で、独立実測ではない。
 - [Klik Motion-Graphics System](entries/coding-agent/t3knobox-klik-anim-skill-creation.md) — unverified / ライセンスはGitHub API上で不明。利用許諾の条件は確認できていない。 GitHub APIでライセンスを確認できていません。
 - [givemotion](entries/coding-agent/givemotion-givemotion.md) — unverified / README記載の再現性、部分再レンダリングの速度・同一性、チェック機能の有効性、各エージェントでの互換性は独立検証していない。対応する自然言語はREADMEから確認できない。

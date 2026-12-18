@@ -1,5 +1,5 @@
 {
-  "count": 3657,
+  "count": 3658,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37518,6 +37518,37 @@
       "fetched_at": "2026-12-06T04:39:19.017062+00:00",
       "path": "entries/coding-agent/bmz404-reelcue.md",
       "summary": "AIアシスタントが音楽の参考動画と対象動画を別々に分析し、重要な出来事に印を付け、新しい編集に合わせた作曲スクリプトを作成する。楽曲、効果音、会話音声を含む出力や、楽曲のみの出力を作る構成がREADMEに記載されている。スクリプト単独では作曲しない。"
+    },
+    {
+      "name": "GameDev Craft",
+      "genre": "coding-agent",
+      "url": "https://github.com/ndragun92/gamedev-craft",
+      "repo": "ndragun92/gamedev-craft",
+      "license": "MIT",
+      "stars": 113,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-18",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 2701,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と機能説明はREADMEに基づく。インストールや各Skillの実用性・再現性は独立に確認していない。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/nemanjadragun/status/2133675328417763516"
+      ],
+      "fetched_at": "2026-12-18T13:17:51.146421+00:00",
+      "path": "entries/coding-agent/ndragun92-gamedev-craft.md",
+      "summary": "READMEは、CodexとClaude Code向けの19個のAgent Skillsと、2つのブラウザーゲーム制作から得た60 lessonsを掲載している。ゲームの試作計画、問題の調査、変更のレビューなどにSkillを使う方法と、60個のレビュー質問をエージェントなしで使う方法を紹介している。"
     },
     {
       "name": "Xing4.0-29B-A4B",
