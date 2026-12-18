@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3656 件 — リポジトリ 2561, リンク集 169, 記事 637, モデル 273, プロンプト 16 / ⚑ 要確認 3192 件
+収録 3657 件 — リポジトリ 2562, リンク集 169, 記事 637, モデル 273, プロンプト 16 / ⚑ 要確認 3193 件
 
-## リポジトリ（2561）
+## リポジトリ（2562）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -787,7 +787,7 @@
 | [X流量助手](entries/other/eason0086-x-views-extension.md) ⚑ | 0 | 0 | 週次 | 14 | 2026-12-17 | 2026-12-17 | 2026-12-18 | unknown |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-18 | MIT |
 
-### コーディングエージェント（393）
+### コーディングエージェント（394）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -885,6 +885,7 @@
 | [Plandex](entries/coding-agent/plandex-ai-plandex.md) ⚑ | 15,932 | 1,190 | 停滞 | 0 | 2025-10-03 | 2026-11-28 | 2026-12-18 | MIT |
 | [Rust Anything](entries/coding-agent/erkamyaman-rust-anything.md) ⚑ | 15,927 | 1,361 | 毎日 | 100+ | 2026-12-10 | 2026-12-10 | 2026-12-18 | MIT |
 | [Garden Skills](entries/coding-agent/conardli-garden-skills.md) ⚑ | 15,703 | 1,776 | 週次 | 15 | 2026-11-19 | 2026-11-23 | 2026-12-18 | MIT |
+| [Skill Seekers](entries/coding-agent/yusufkaraaslan-skill_seekers.md) ⚑ | 15,527 | 1,606 | 毎日 | 100+ | 2026-12-16 | 2026-12-18 | 2026-12-18 | MIT |
 | [Agent Orchestrator](entries/coding-agent/orchestratorinc-agent-orchestrator.md) ⚑ | 15,059 | 2,066 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-18 | Apache-2.0 |
 | [CloudCLI (Claude Code UI)](entries/coding-agent/siteboon-claudecodeui.md) ⚑ | 14,719 | 2,154 | 毎日 | 58 | 2026-11-19 | 2026-11-22 | 2026-12-18 | AGPL-3.0 |
 | [Codex Security](entries/coding-agent/openai-codex-security.md) ⚑ | 14,530 | 1,164 | 毎日 | 100+ | 2026-12-01 | 2026-12-02 | 2026-12-18 | Apache-2.0 |
@@ -5404,6 +5405,7 @@
 - [Plandex](entries/coding-agent/plandex-ai-plandex.md) — unverified / READMEではPlandex Cloudは2025-10-03時点で終了に向けて移行中で新規利用者を受け付けていないと記載。ローカル／セルフホスト利用にはDockerとモデル提供元のAPIキー等が必要とされるが、詳細な対応条件は各リンク先資料で確認が必要。
 - [Rust Anything](entries/coding-agent/erkamyaman-rust-anything.md) — unverified / 投稿文は別のRust向けツール群を紹介しており、Rust Anythingの説明とは一致しません。READMEの比較結果・性能値は作者が掲載した報告で、独立検証はしていません。
 - [Garden Skills](entries/coding-agent/conardli-garden-skills.md) — unverified / レビューではインストールや生成を実行しておらず、出力品質、知識検索によるコンテキスト削減量、エージェント間の動作差、各スキルの追加依存と外部サービスの料金・素材の利用条件は未確認。GitHubの /releases/latest は motion-showreel v0.1.0 を表示したが、公開一覧には同スキルの v0.2.0 もあるため、リポジトリ全体の最新版と公開日時は記載していない。
+- [Skill Seekers](entries/coding-agent/yusufkaraaslan-skill_seekers.md) — unverified / READMEの機能説明と手順は独立した実機検証をしていないため、実用性と再現性は未確認です。
 - [Agent Orchestrator](entries/coding-agent/orchestratorinc-agent-orchestrator.md) — unverified / 最新リリースのタグと公開日時、クラウドと外部エージェントの料金は未確認。並列実行の性能、CIやレビュー指摘の差し戻し、モバイル通知と応答は公式文書の記載に基づき、実機では未検証。
 - [CloudCLI (Claude Code UI)](entries/coding-agent/siteboon-claudecodeui.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [Codex Security](entries/coding-agent/openai-codex-security.md) — unverified / GitHub Actionsの例ではスキャンごとの推定上限を5ドルとしているが、処理中のリクエストで上限を超える場合がある。

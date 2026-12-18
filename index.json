@@ -1,5 +1,5 @@
 {
-  "count": 3656,
+  "count": 3657,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30101,6 +30101,37 @@
       "last_release_at": "2026-11-19",
       "path": "entries/coding-agent/conardli-garden-skills.md",
       "summary": "READMEは、コードで短編動画を作る motion-showreel、Web動画・プレゼン用の web-video-presentation、Web制作の web-design-engineer、画像生成とプロンプト作成の gpt-image-2、資料を記事にする beautiful-article、ローカル知識検索"
+    },
+    {
+      "name": "Skill Seekers",
+      "genre": "coding-agent",
+      "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+      "repo": "yusufkaraaslan/Skill_Seekers",
+      "license": "MIT",
+      "stars": 15527,
+      "language": "Python",
+      "created": "2025-10-17",
+      "updated": "2026-12-16",
+      "forks": 1606,
+      "open_issues": 52,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 28603,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明と手順は独立した実機検証をしていないため、実用性と再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/awe0_io/status/2121901136496165040"
+      ],
+      "fetched_at": "2026-12-18T12:33:02.596838+00:00",
+      "path": "entries/coding-agent/yusufkaraaslan-skill_seekers.md",
+      "summary": "公式READMEは、ドキュメント、リポジトリ、ファイルからAIエージェント向けの再利用可能なスキルを作成できると説明しています。SKILL.mdを入口に、関連する例・API情報・ソース資料を参照する構成です。READMEには、複数ソースの組み合わせ、ローカルファイルの利用、検索用インデックスの作成、複数エージェント向け"
     },
     {
       "repo": "OrchestratorInc/agent-orchestrator",
