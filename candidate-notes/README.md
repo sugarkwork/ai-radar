@@ -54,6 +54,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/00-Evan/shattered-pixel-dungeon>。
 - [X: slot_asuna_ai の投稿](https://x.com/slot_asuna_ai/status/2133557607961133330)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: shigeti47 の投稿](https://x.com/shigeti47/status/2133698816495026582)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2121860775493107792)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -67,6 +70,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2121861398590300181)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/godotengine/godot>。
+- [X: lucas_r_senchal の投稿](https://x.com/lucas_r_senchal/status/2120507689738387680)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: juminoz の投稿](https://x.com/juminoz/status/2133402067670860251)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: itnavi2022 の投稿](https://x.com/itnavi2022/status/2121862399397593253)
@@ -82,6 +87,8 @@
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/mrbizarro/Phosphene>。
 - [X: calebfahlgren の投稿](https://x.com/calebfahlgren/status/2133614002139988278)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121866792033468773)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121851188929081596)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121835586474369404)
@@ -113,6 +120,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: StatsWire の投稿](https://x.com/StatsWire/status/2133495780518289795)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121864527092293832)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/chunxiangai/status/2121502422770348237>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121841877892624517)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121826778507354301)
