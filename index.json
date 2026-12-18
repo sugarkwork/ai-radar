@@ -1,5 +1,5 @@
 {
-  "count": 3624,
+  "count": 3628,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19369,6 +19369,24 @@
       "path": "articles/2026-12-07-author-cohere-transcribe-2-web.md"
     },
     {
+      "name": "Comfy Tatami: Open-weight PBR Material Estimation, Free for Commercial Use",
+      "genre": "article",
+      "url": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された機能、商用利用条件、手順はComfyの説明に基づきます。独立した動作確認や実用性・再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/alexisrolland/status/2133307244985147838"
+      ],
+      "fetched_at": "2026-12-18T03:15:10.757159+00:00",
+      "path": "articles/2026-12-16-author-comfy-tatami-open-weight-pbr-material-estimation-free-for-commercial-use.md"
+    },
+    {
       "name": "ComfyUI-Easy-Useの脆弱性と対処法",
       "genre": "article",
       "url": "https://ascii.jp/elem/000/004/451/4451352/",
@@ -22833,6 +22851,24 @@
       "fetched_at": "2026-11-06T18:28:40Z",
       "source_post": "https://x.com/preferred_jp/status/2118134261912092801",
       "path": "articles/2026-11-05-emma-eva-note-emma_and_eva-pfn-llm-plamo-3-translate-windows-mac-linux.md"
+    },
+    {
+      "name": "PLATEAUとBlenderで東京駅の静止画を作り、Museで動画化した投稿",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2119296103266783672",
+      "published": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Museがこの手順を実行できる条件や再現性、HeyGenで「1万曲取得できる」という投稿者の説明は独立確認していない。投稿者の報告として扱う。投稿者自身も動画は10秒・1本で、窓の細部はAIが補ったと記している。",
+      "type": "article",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/tetumemo/status/2121875876061286455"
+      ],
+      "fetched_at": "2026-12-18T03:16:37.358949+00:00",
+      "path": "articles/2026-11-08-author-plateau-blender-muse.md"
     },
     {
       "name": "Plato’s Key",
@@ -59237,6 +59273,37 @@
       "summary": "READMEは、標準GGUFモデル向けのllama-server代替として、OpenAIおよびAnthropic API、Jinjaツール呼び出し、複数スロットサービングを挙げています。Qwen、Gemma、Inkling、GLM、Lingなどの対応モデルと、CUDA sm_70、ROCm HIP gfx1030を記載"
     },
     {
+      "name": "MLC-LLM fork for Jetson AGX Xavier",
+      "genre": "model-serving",
+      "url": "https://github.com/cortexist/mlc-llm",
+      "repo": "cortexist/mlc-llm",
+      "license": "Apache-2.0",
+      "stars": 8,
+      "language": "Python",
+      "created": "2026-11-01",
+      "updated": "2026-11-13",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 74,
+      "size_kb": 27548,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの速度値はリポジトリ作者による測定報告です。タスク品質ベンチマークは実施されていません。投稿にあるQwen3.8の結果とUSB-C PD電源での安定稼働は、添付READMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121876364080882049"
+      ],
+      "fetched_at": "2026-12-18T03:18:34.834044+00:00",
+      "path": "entries/model-serving/cortexist-mlc-llm.md",
+      "summary": "READMEによると、このforkはJetson AGX Xavier 32GB上でJetPack 5 / CUDA 11.4を使い、NVIDIA Nemotron 3.5 Bolt E4BとGemma4 Unified 12Bを実行します。XavierのVolta GPU向けカーネルと投機的デコードを追加しています。"
+    },
+    {
       "name": "SwiftPulse",
       "genre": "model-serving",
       "url": "https://github.com/sineld/SwiftPulse",
@@ -85887,6 +85954,28 @@
       "fetched_at": "2026-12-15T07:20:10Z",
       "path": "models/other/coherelabs-cohere-transcribe-2.0.md",
       "summary": "Cohereの公式モデルカードによると、2Bパラメータの音声認識モデル。音声から文字起こしし、発話言語の自動検出、単語単位のタイムスタンプ、既存の文字起こしへの強制アラインメントに対応する。verbatimではフィラーや繰り返しを残し、cleanでは省略する。"
+    },
+    {
+      "name": "Comfy Tatami",
+      "genre": "other",
+      "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami",
+      "model": "Comfy-Org/Comfy-Tatami",
+      "license": "apache-2.0",
+      "downloads": 37553,
+      "likes": 148,
+      "created": "2026-12-07",
+      "updated": "2026-12-17",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/alexisrolland/status/2133307244985147838"
+      ],
+      "fetched_at": "2026-12-18T03:14:41.427426+00:00",
+      "path": "models/other/comfy-org-comfy-tatami.md",
+      "summary": "公式資料によると、平坦なテクスチャ画像からbase color、normal、height、roughness、ambient occlusion（AO）の5種類のPBRマップを推定する。metalnessはこのリリースでは推定しないため、金属を含む素材では別途作成が必要。作者はトップダウンのマテリアルテクスチャ向けで"
     },
     {
       "name": "Confucius4-R2T2-GGUF",
