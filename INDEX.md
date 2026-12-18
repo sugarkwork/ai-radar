@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3655 件 — リポジトリ 2560, リンク集 169, 記事 637, モデル 273, プロンプト 16 / ⚑ 要確認 3191 件
+収録 3656 件 — リポジトリ 2561, リンク集 169, 記事 637, モデル 273, プロンプト 16 / ⚑ 要確認 3192 件
 
-## リポジトリ（2560）
+## リポジトリ（2561）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1888,7 +1888,7 @@
 | [Lida Retopo & Bake](entries/3d-motion/lida-v-lida-retopo-bake-skills.md) ⚑ | 6 | 0 | 週次 | 5 | 2026-11-27 | 2026-12-17 | 2026-12-18 | GPL-3.0 |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-18 | Apache-2.0 |
 
-### モデル推論・配信（141）
+### モデル推論・配信（142）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1937,6 +1937,7 @@
 | [MFlashKV](entries/model-serving/minimax-ai-mflashkv.md) ⚑ | 2,173 | 178 | 週次 | 5 | 2026-12-06 | 2026-12-08 | 2026-12-18 | MIT |
 | [USB-Uncensored-LLM](entries/model-serving/techjarves-usb-uncensored-llm.md) ⚑ | 2,135 | 534 | 月次 | 1 | 2026-11-14 | 2026-11-30 | 2026-12-18 | unknown |
 | [Llama](entries/model-serving/ggml-org-llama-macos.md) ⚑ | 1,885 | 160 | 毎日 | 33 | 2026-11-27 | 2026-11-28 | 2026-12-18 | MIT |
+| [NVIDIA Personal AI Router (PAIR)](entries/model-serving/nvidia-personal-ai-router.md) ⚑ | 1,843 | 326 | 毎日 | 59 | 2026-12-17 | 2026-12-18 | 2026-12-18 | Apache-2.0 |
 | [MUSE2API](entries/model-serving/czg86389-hub-muse2api.md) ⚑ | 1,596 | 449 | 毎日 | 31 | 2026-11-19 | 2026-11-24 | 2026-12-18 | MIT |
 | [Ollaya](entries/model-serving/ollaya-dev-ollaya.md) ⚑ | 1,476 | 93 | 毎日 | 22 | 2026-11-21 | 2026-11-23 | 2026-12-18 | Apache-2.0 |
 | [wllama](entries/model-serving/ngxson-wllama.md) | 1,416 | 142 | 毎日 | 59 | 2026-11-23 | 2026-11-26 | 2026-12-18 | MIT |
@@ -6192,6 +6193,7 @@
 - [MFlashKV](entries/model-serving/minimax-ai-mflashkv.md) — unverified / 一次資料で未確認: 実行条件。
 - [USB-Uncensored-LLM](entries/model-serving/techjarves-usb-uncensored-llm.md) — unverified / READMEによると本リポジトリは非推奨で、開発・機能追加・修正はUncensored-Local-Studioへ移行済み。ライセンスはGitHub APIでunknown。モデルの性能・安全性に関するREADME上の評価は独立検証していない。 GitHub APIでライセンスを確認できていません。
 - [Llama](entries/model-serving/ggml-org-llama-macos.md) — unverified / READMEでは「データがMacから出ない」と説明されているが、この主張は独立に検証していない。ネットワークアクセスを「This network」にすると認証なしで同一ネットワークから到達できるとREADMEに記載されているため、信頼できるネットワークでのみ使うこと。自然言語の対応範囲はREADMEに記載がなく不明。
+- [NVIDIA Personal AI Router (PAIR)](entries/model-serving/nvidia-personal-ai-router.md) — unverified / READMEの手順・対応環境を記載。実環境での動作や再現性は未確認。READMEによれば、複数マシン間でGPUメモリや単一モデルを統合する機能はなく、各エンジンとモデルの動作条件は個別に確認が必要。
 - [MUSE2API](entries/model-serving/czg86389-hub-muse2api.md) — unverified / 该项目依赖 muse.ai 上游服务和有效账号会话；上游额度、权限及服务状态可能影响调用。README 中关于响应速度、并发和生成效果的描述是项目方陈述，未经独立验证。
 - [Ollaya](entries/model-serving/ollaya-dev-ollaya.md) — unverified / 速度・精度は開発元の公開測定で、今回の調査では再実行していない。個別ワークロードでの精度、遅延、費用削減、各モデルの利用条件は未確認。GitHubの最新版リンクはv0.18.0を返したが、mainのREADMEには0.19.0の測定への言及があり、最新リリースのタグと公開日時は確定していない。
 - [llama-modchip](entries/model-serving/synchopate-llama-modchip.md) — unverified / README記載の各種ベンチマーク値、モデル適合性、対応バックエンドの動作は独立に検証していない。

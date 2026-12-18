@@ -1,5 +1,5 @@
 {
-  "count": 3655,
+  "count": 3656,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -57079,6 +57079,37 @@
       "fetched_at": "2026-11-28T17:37:08.673548+00:00",
       "path": "entries/model-serving/ggml-org-llama-macos.md",
       "summary": "macOS上でローカルLLMを動かすメニューバーアプリ。内蔵WebUIでのチャット、他アプリからの接続、APIの直接利用に対応する。READMEによると、既存のllama.cppモデルを自動表示し、Hugging Face上のGGUFモデルをインストールできる。モデルは要求時に読み込まれ、アイドル時にアンロードされる。"
+    },
+    {
+      "name": "NVIDIA Personal AI Router (PAIR)",
+      "genre": "model-serving",
+      "url": "https://github.com/NVIDIA/Personal-AI-Router",
+      "repo": "NVIDIA/Personal-AI-Router",
+      "license": "Apache-2.0",
+      "stars": 1843,
+      "language": "Go",
+      "created": "2026-07-02",
+      "updated": "2026-12-17",
+      "forks": 326,
+      "open_issues": 84,
+      "commits_30d": 59,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 24350,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの手順・対応環境を記載。実環境での動作や再現性は未確認。READMEによれば、複数マシン間でGPUメモリや単一モデルを統合する機能はなく、各エンジンとモデルの動作条件は個別に確認が必要。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121898874574922134"
+      ],
+      "fetched_at": "2026-12-18T11:18:58.125243+00:00",
+      "path": "entries/model-serving/nvidia-personal-ai-router.md",
+      "summary": "公式READMEによると、PAIRは同一ネットワーク上の対応マシンを検出し、対応する推論エンジンを管理して、Ollama互換・OpenAI互換・Anthropic Messages APIのローカルプロキシエンドポイントを提供する。独立した各リクエストを、エンジンとモデルの利用可否や現在の負荷に応じてノードへ振り分ける"
     },
     {
       "name": "MUSE2API",
