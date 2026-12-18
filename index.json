@@ -1,5 +1,5 @@
 {
-  "count": 3628,
+  "count": 3635,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23086,6 +23086,24 @@
       "path": "articles/2026-12-09-author-qwen4-35b-mtp.md"
     },
     {
+      "name": "ROCm 10.1 on WSL2: RX 9070 XT hangs with an integrated GPU present",
+      "genre": "article",
+      "url": "https://github.com/ROCm/rocm-systems/issues/13291",
+      "published": "2026-10-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は、WindowsのデバイスマネージャーでCPU内蔵GPUを無効化し、wsl --shutdown を実行すると回避できたと報告しているが、別環境での再現性は未確認。メンテナーは2026-11-05のROCm 10.3.0a20261105ナイトリーでハングが再現しなくなったと報告している。対象環境での現行版の提供状況・適用可否は未確認。",
+      "type": "article",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121876614740881487"
+      ],
+      "fetched_at": "2026-12-18T04:12:34.245838+00:00",
+      "path": "articles/2026-10-12-author-rocm-10.1-on-wsl2-rx-9070-xt-hangs-with-an-integrated-gpu-present.md"
+    },
+    {
       "name": "RTX 4060 Ti 8GBでのQwen4-35B-A3B実行報告とRustingStrata・llama.cpp比較",
       "genre": "article",
       "url": "https://www.reddit.com/r/LocalLLM/comments/1ye9m29/rtx_4060_ti_8gb_32gb_ddr5_win11_qwen435ba3b_udiq4/",
@@ -26022,6 +26040,24 @@
       ],
       "fetched_at": "2026-12-04T10:26:57.931564+00:00",
       "path": "articles/2026-11-19-author-04e8c3b1.md"
+    },
+    {
+      "name": "双币赢（Dual Investment）の仕組みと取引所別利回りに関する投稿者の比較・考察",
+      "genre": "article",
+      "url": "https://x.com/punk2898/status/2121877266313711672",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者によるOKX・Binance・Bitget・Bybitの利回り順位、USDGとUSDTの利回り差、VIPによる条件差、各社の収益化・補助金に関する説明は独立検証されておらず、投稿時点の比較条件や数値も確認できない。現在の利回り・対象地域・利用資格は各商品の最新条件を要確認。金融商品の説明であり、利回りは利益や元本を保証しない。",
+      "type": "article",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/punk2898/status/2121877266313711672"
+      ],
+      "fetched_at": "2026-12-18T04:14:58.971422+00:00",
+      "path": "articles/2026-11-15-author-dual-investment.md"
     },
     {
       "name": "受発注システムを買い切りで｜FAX・電話の注文をWeb注文に。工具通販X-Directの運営会社が作る、月額なしの業務システム8選",
@@ -37142,6 +37178,37 @@
       "fetched_at": "2026-11-23T01:13:58.894192+00:00",
       "path": "entries/coding-agent/shi3z-mightycode.md",
       "summary": "Apple Silicon上のローカルMLXモデルをClaude Codeから利用する。READMEによると、Anthropic Messages API形式をOpenAI互換APIへ変換するプロキシがストリーミングとツール呼び出しに対応し、EoCCによる会話の圧縮とGuardによるツール呼び出しの検査を行う。画像入力"
+    },
+    {
+      "name": "Local Qwen Environment",
+      "genre": "coding-agent",
+      "url": "https://github.com/Danmoreng/local-qwen3-coder-env",
+      "repo": "Danmoreng/local-qwen3-coder-env",
+      "license": "MIT",
+      "stars": 115,
+      "language": "PowerShell",
+      "created": "2025-08-01",
+      "updated": "2026-12-05",
+      "forks": 14,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 114,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121876614740881487"
+      ],
+      "fetched_at": "2026-12-18T04:13:55.088300+00:00",
+      "path": "entries/coding-agent/danmoreng-local-qwen3-coder-env.md",
+      "summary": "READMEでは、WindowsとLinux向けのQwen用llama.cpp起動設定を提供し、GGUFモデルの選択、ローカルサーバー起動、対応するOpenAI互換API対応コーディングエージェントへの接続を案内している。Qwen3.8/Qwen3.5のビジョンモデル利用手順も記載されている。"
     },
     {
       "name": "ReelCue",
@@ -53589,6 +53656,37 @@
       "summary": "ローカルまたはプライベートネットワーク上のMCPサーバーを実行する環境のそばで動作し、OpenAIホストのMCPトンネル経由でChatGPT、Codex、Responses API、AgentKitから接続できるようにします。MCPサーバーを公開インターネットに置かずに接続する構成です。READMEには稼働状態確認用の"
     },
     {
+      "name": "Swipt",
+      "genre": "mcp-server",
+      "url": "https://github.com/swipt-automation/swipt",
+      "repo": "swipt-automation/swipt",
+      "license": "unknown",
+      "stars": 666,
+      "language": "Go",
+      "created": "2026-10-29",
+      "updated": "2026-12-13",
+      "forks": 42,
+      "open_issues": 16,
+      "commits_30d": 64,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7510,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿に記載されたiOS 27の先行対応やiOS 17.4〜26の対応範囲は、READMEでは個別に確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121877362975338509"
+      ],
+      "fetched_at": "2026-12-18T04:15:49.991248+00:00",
+      "path": "entries/mcp-server/swipt-automation-swipt.md",
+      "summary": "公式READMEによると、Swipt SDKを基盤にしたMCP互換APIからJavaScript REPLを実行し、iPhone/iPadの操作、Swipletの管理・デバッグができます。Swipt CLIはAPIより幅広い機能を提供すると説明されています。"
+    },
+    {
       "name": "TouchDesigner MCP",
       "genre": "mcp-server",
       "url": "https://github.com/8beeeaaat/touchdesigner-mcp",
@@ -59304,6 +59402,37 @@
       "summary": "READMEによると、このforkはJetson AGX Xavier 32GB上でJetPack 5 / CUDA 11.4を使い、NVIDIA Nemotron 3.5 Bolt E4BとGemma4 Unified 12Bを実行します。XavierのVolta GPU向けカーネルと投機的デコードを追加しています。"
     },
     {
+      "name": "gem16",
+      "genre": "model-serving",
+      "url": "https://github.com/Danmoreng/gem16",
+      "repo": "Danmoreng/gem16",
+      "license": "unknown",
+      "stars": 7,
+      "language": "Cuda",
+      "created": "2026-07-21",
+      "updated": "2026-11-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 54,
+      "size_kb": 37716,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIのlicense値はunknown。READMEのバッジはApache-2.0を示すが、ライセンスファイル本文は今回確認していないため、適用条件は未確定。README記載の性能値は記録された測定結果であり、独立した再測定ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121876614740881487"
+      ],
+      "fetched_at": "2026-12-18T04:13:25.942510+00:00",
+      "path": "entries/model-serving/danmoreng-gem16.md",
+      "summary": "READMEによると、Blackwell GPU向けにGemma 4 12B UnifiedとGemma 4 26B A4B Compact Visionをローカル実行する推論スタック。ローカルエージェントサーバーと任意のネイティブデスクトップアプリを備える。12Bはテキスト・画像・音声に対応し、Compact Vis"
+    },
+    {
       "name": "SwiftPulse",
       "genre": "model-serving",
       "url": "https://github.com/sineld/SwiftPulse",
@@ -59428,6 +59557,37 @@
       "fetched_at": "2026-11-23T03:17:03.783889+00:00",
       "path": "entries/model-serving/hikkian-shura.md",
       "summary": "READMEによると、Shuraは単一のゲーム用GPUを備えたPCで35BのMixture-of-Expertsコーディングモデルをローカル実行することを目指すプロジェクトです。公開mainにはCUDA向けエンジン、VRAMガード、セッション保存・復元、オンデマンド読み込みなどが記載されています。AMD向けROCm/H"
+    },
+    {
+      "name": "radiance-wsl",
+      "genre": "model-serving",
+      "url": "https://github.com/bruns20/radiance-wsl",
+      "repo": "bruns20/radiance-wsl",
+      "license": "Apache-2.0",
+      "stars": 5,
+      "language": "Shell",
+      "created": "2026-11-12",
+      "updated": "2026-11-12",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 27,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの作者報告では、試行した環境は記載された1構成のみです。他のRDNA4カードは同様に動作する見込みとされていますが未確認で、他のアーキテクチャも未テストです。実用性・再現性は利用環境で確認してください。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121876614740881487"
+      ],
+      "fetched_at": "2026-12-18T04:12:42.800412+00:00",
+      "path": "entries/model-serving/bruns20-radiance-wsl.md",
+      "summary": "READMEによると、RadianceをWindows上のWSL2でAMD GPU向けにビルドして実行し、OpenAI互換のAPIサーバーとして提供できます。ROCmランタイムの準備、GPU選択の確認、起動時のウォームアップ、設定用環境変数、既知の問題への対処手順も掲載されています。"
     },
     {
       "name": "Kintsugi for Inkling 2 Mini",
@@ -69543,6 +69703,37 @@
       "fetched_at": "2026-11-30T00:22:23.974539+00:00",
       "path": "entries/other/hoochanlon-fq-book.md",
       "summary": "READMEによると、インターネットの仕組みや情報取得の方法、関連ソフトウェアの設定例を学べます。Git・macOS端末・SSHのプロキシ設定と解除、GitHub Pagesでのオンライン公開、Docsifyを使ったローカル閲覧の手順もあります。"
+    },
+    {
+      "name": "TotK Recomp",
+      "genre": "other",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
+      "repo": "valentderah/totk-pc-recomp",
+      "license": "MIT",
+      "stars": 9254,
+      "language": "C",
+      "created": "2026-10-29",
+      "updated": "2026-12-17",
+      "forks": 736,
+      "open_issues": 540,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 12295,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された機能・動作状況・手順は公式README上の説明であり、独立した実機検証はしていない。READMEによると、利用者自身が所有するゲームのベースデータと更新データ1.1.0、1.2.1または1.4.3が必要。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121879626620301485"
+      ],
+      "fetched_at": "2026-12-18T04:17:29.627068+00:00",
+      "path": "entries/other/valentderah-totk-pc-recomp.md",
+      "summary": "公式READMEは、TotKをWindows/Linux向けx86-64ネイティブアプリへ静的再コンパイルすると説明している。エミュレーションではないネイティブコード、対応更新版1.1.0・1.2.1・1.4.3、各種解像度・アップスケーリング・HDR・ウルトラワイド表示、キーボード・マウス・ゲームパッド、MOD等を機"
     },
     {
       "name": "Depth Anything V2",
