@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3650 件 — リポジトリ 2557, リンク集 168, 記事 637, モデル 272, プロンプト 16 / ⚑ 要確認 3186 件
+収録 3655 件 — リポジトリ 2560, リンク集 169, 記事 637, モデル 273, プロンプト 16 / ⚑ 要確認 3191 件
 
-## リポジトリ（2557）
+## リポジトリ（2560）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（772）
+### その他（774）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -330,6 +330,7 @@
 | [Raspberry Pi firmware](entries/other/raspberrypi-firmware.md) ⚑ | 5,603 | 1,693 | 週次 | 8 | 2026-11-18 | 2026-11-22 | 2026-12-18 | unknown |
 | [web3.py](entries/other/apeworx-web3.py.md) ⚑ | 5,542 | 1,752 | 月次 | 2 | 2026-12-15 | 2026-12-16 | 2026-12-18 | MIT |
 | [fontTools](entries/other/fonttools-fonttools.md) ⚑ | 5,340 | 590 | 毎日 | 92 | 2026-11-28 | 2026-11-29 | 2026-12-18 | MIT |
+| [CreatorHub](entries/other/3441293738-creatorhub.md) ⚑ | 5,331 | 1,098 | 毎日 | 100+ | 2026-12-18 | 2026-12-18 | 2026-12-18 | unknown |
 | [canvas-sketch](entries/other/mattdesl-canvas-sketch.md) ⚑ | 5,331 | 405 | 停滞 | 0 | 2026-06-02 | 2026-11-23 | 2026-12-18 | MIT |
 | [Planck.js](entries/other/piqnt-planck.js.md) ⚑ | 5,326 | 262 | 月次 | 2 | 2026-11-14 | 2026-11-30 | 2026-12-18 | MIT |
 | [Atoll](entries/other/ebullioscopic-atoll.md) ⚑ | 5,291 | 389 | 毎日 | 33 | 2026-11-17 | 2026-11-17 | 2026-12-18 | GPL-3.0 |
@@ -408,6 +409,7 @@
 | [gl-react](entries/other/gre-gl-react.md) ⚑ | 3,016 | 162 | 毎日 | 39 | 2026-11-17 | 2026-11-18 | 2026-12-18 | MIT |
 | [HatchZip](entries/other/xevrion-hatchzip.md) ⚑ | 2,968 | 102 | 毎日 | 100+ | 2026-11-16 | 2026-11-18 | 2026-12-18 | Apache-2.0 |
 | [Vexa](entries/other/vexa-ai-vexa.md) ⚑ | 2,965 | 544 | 週次 | 4 | 2026-11-09 | 2026-11-10 | 2026-12-18 | Apache-2.0 |
+| [LeoCAD](entries/other/leozide-leocad.md) ⚑ | 2,963 | 267 | 毎日 | 48 | 2026-12-15 | 2026-12-18 | 2026-12-18 | unknown |
 | [TrenchBroom](entries/other/trenchbroom-trenchbroom.md) ⚑ | 2,950 | 404 | 毎日 | 100+ | 2026-12-16 | 2026-12-17 | 2026-12-18 | GPL-3.0 |
 | [BlueMap](entries/other/bluemap-minecraft-bluemap.md) ⚑ | 2,868 | 257 | 週次 | 18 | 2026-11-22 | 2026-11-22 | 2026-12-18 | MIT |
 | [workbuddy-auto-signin — WorkBuddy・Qoder 自動サインインスクリプト](entries/other/88lin-workbuddy-auto-signin.md) ⚑ | 2,856 | 240 | 毎日 | 25 | 2026-12-02 | 2026-12-03 | 2026-12-18 | MIT |
@@ -2507,7 +2509,7 @@
 | [Second Brain Template](entries/rag/nowhitestar-second-brain-template.md) ⚑ | 1 | 0 | 停滞 | 0 | 2026-04-09 | 2026-11-26 | 2026-12-18 | MIT |
 | [Second Brain Kit](entries/rag/flamingpanda101-second-brain-kit.md) | 0 | 2 | 停滞 | 0 | 2026-10-26 | 2026-11-26 | 2026-12-18 | MIT |
 
-### 評価・ベンチマーク（34）
+### 評価・ベンチマーク（35）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2529,6 +2531,7 @@
 | [Jailbreaking Black Box Large Language Models in Twenty Queries (PAIR)](entries/eval/patrickrchao-jailbreakingllms.md) ⚑ | 821 | 128 | 停滞 | 0 | 2025-07-02 | 2026-11-23 | 2026-12-18 | MIT |
 | [Repo2RLEnv](entries/eval/huggingface-repo2rlenv.md) ⚑ | 808 | 127 | 毎日 | 48 | 2026-11-23 | 2026-11-23 | 2026-12-18 | Apache-2.0 |
 | [SWE-sweep](entries/eval/facebookresearch-swe-sweep.md) ⚑ | 275 | 32 | 月次 | 1 | 2026-12-06 | 2026-12-14 | 2026-12-18 | unknown |
+| [g-harness-evals](entries/eval/garrytan-g-harness-evals.md) ⚑ | 198 | 13 | 毎日 | 100+ | 2026-12-18 | 2026-12-18 | 2026-12-18 | MIT |
 | [PrevisWorld](entries/eval/previsworld-previsworld.md) ⚑ | 187 | 5 | 月次 | 3 | 2026-12-02 | 2026-12-06 | 2026-12-18 | unknown |
 | [Supercov](entries/eval/supercorp-ai-supercov.md) ⚑ | 182 | 8 | 毎日 | 100+ | 2026-12-10 | 2026-12-10 | 2026-12-18 | MIT |
 | [Deletion Tuning: LLM post-training by deleting weights](entries/eval/agentic-learning-ai-lab-deleting-weights.md) | 140 | 12 | 月次 | 1 | 2026-11-10 | 2026-12-02 | 2026-12-18 | MIT |
@@ -2716,7 +2719,7 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（168）
+## リンク集（169）
 
 ### リンク（サービス・ツール）（46）
 
@@ -2923,7 +2926,7 @@
 - **[〖週刊〗今日から始めるAI生活](links/link-inspiration/tetumemo.m-newsletter.com-ai.md)** ⚑
   - AI活用に関する記事を週刊で届けるニュースレター。
 
-### 3D・モーション（12）
+### 3D・モーション（13）
 
 - **[1枚絵からローカル3D空間を生成するデモ（LUCIAN）](links/3d-motion/lucianlamp-1image-3d-demo.md)** ⚑  @lucianlamp
   - 1枚の画像を入力に、歩けるローカル3D空間を生成するデモ。ゲーム・映像向けのシーン試作を、モデリングなしで行う発想の例。
@@ -2933,6 +2936,8 @@
   - 投稿の BUILD / LIGHT / RENDER 工程。ガラス瓶、液体、金キャップ、ロゴのモデリング、マテリアル、ライティング、EEVEE/Cycles レンダーを担う実行ツール。
 - **[DiMocap AGI](links/3d-motion/https-www.dimocap.com-en-agimocap.html.md)** ⚑  @motioncaps
   - Webカメラ一台で体・指・顔を取るとするDiMocap AGIの商用ソフト案内。
+- **[Dust — Sandflowコレクション](links/3d-motion/huggingface.co-dust-sandflow.md)** ⚑  free
+  - SandflowのDustモデルコレクション。画像またはテキストからSand3D形式の編集可能な3Dプログラムを生成するモデル群を掲載する。
 - **[Gracia (Gracia AI)](links/3d-motion/gracia.ai-gracia-gracia-ai.md)**  paid / Gracia AI, Inc.
   - 同期済みのマルチカメラ実写素材から、自由視点で見られる4D（3DGS＋時間軸）表現を作り、Web・VR・エンジン上で再生するための商用プラットフォーム。
 - **[HairDeck](links/3d-motion/hyzcluster.github.io-hairdeck.md)** ⚑  free / hyz317 (Yuze He, Yixiang Wei, Wang Zhao, Chuhao Chen, Yanning Zhou, Yong-Jin Liu / Tsinghua University, CMU, CUHK)
@@ -3105,9 +3110,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（272）
+## モデル（273）
 
-### モデル推論・配信（92）
+### モデル推論・配信（93）
 
 - **[ARC-1.0](models/model-serving/rayline-ai-arc-1.0.md)** ⚑
   - 公式モデルカードでは、ARCをAIエージェントの会話からモデル選択や推論設定の判断に使う信号を出す意思決定モデルとして説明している。成功確率やトークン使用量の予測、PII検出、リクエスト分類、質問に対する選択肢別確率の出力などを記載。アプリ側が利用可能なモデル、価格、ポリシーと組み合わせて処理を決める設計。
@@ -3123,6 +3128,8 @@
   - 169Piの配布ページでは、Alpie Seedを9BパラメータのGGUFモデルとして掲載し、Q2_K・Q3_K_M・Q4_K_MとIQ1_Mの量子化ファイルを案内している。配布者の説明では、互換性のある実行環境でローカル推論ができ、画像入力には対応するマルチモーダル実行環境とvision projectorが必要。量
 - **[AtomicChat Arete-27B GGUF](models/model-serving/atomicchat-arete-27b-gguf.md)** ⚑
   - Nous ResearchのArete-27BをGGUF形式で利用できる。配布者の説明では、Q4_K_Mは16.8 GBでBF16基準とのtop-1 agreementが95.89%、Q8_0は28.6 GBで98.87%。画像入力には量子化ファイルとは別にvision projectorが必要。これらの数値は配布者に
+- **[AtomicChat Qwen4-35B-A3B GGUF](models/model-serving/atomicchat-qwen4-35b-a3b-gguf.md)** ⚑
+  - Qwen4-35B-A3BをGGUF形式でローカル推論に使える。公式READMEはllama.cpp、vLLM、Ollamaなどの利用例を掲載している。
 - **[AtomicChat Qwen4-35B-A3B Uncensored GGUF](models/model-serving/atomicchat-qwen4-35b-a3b-uncensored-gguf.md)** ⚑
   - Qwen4-35B-A3Bをベースにした、編集済み重みを含むGGUFモデル。複数の量子化形式があり、モデルカードはllama.cppまたはAtomic Chatでのローカル実行を案内している。カード掲載の拒否テストと比較結果は配布者による報告で、一般的な安全性や性能の保証ではない。
 - **[Axion 1.0-35B — Reproduction](models/model-serving/axion1-0-axion-1.0-35b.md)** ⚑
@@ -4575,6 +4582,7 @@
 - [DiMocap AGI](links/3d-motion/https-www.dimocap.com-en-agimocap.html.md) — unverified / 精度1mm・遅延0.01s・30〜60fpsはベンダー申告。Standard2ヶ月50ドル〜永久1100ドル等は原チェック時で現行価格未確認。未導入。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Direct3D-v3](models/3d-motion/comfy-org-direct3d-v3.md) — unverified / Comfy-Orgのページは再パッケージしたファイルのライセンスをMITと表示しつつ、同梱のDINOv3画像エンコーダーには別途DINOv3 Licenseを明記している。利用するファイルごとの条件を確認すること。実用性・再現性は未確認。
 - [Dust for ComfyUI (dust-research-v1-comfyui)](models/3d-motion/sandflow-dust-research-v1-comfyui.md) — unverified / Hugging Faceのモデルカードではテキスト入力例を英語として説明している。ComfyUI拡張READMEは任意言語のアイデアをローカルLLMで書き換える経路を記載するが、日本語をDustへ直接入力した場合の対応は確認できない。
+- [Dust — Sandflowコレクション](links/3d-motion/huggingface.co-dust-sandflow.md) — unverified / Dustの重みはCC BY-NC 4.0。利用条件を確認すること。生成物の品質や実用性は独立検証していない。
 - [Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告](articles/2026-11-11-author-fable-5.2-tripo-blender-mcp.md) — unverified / 所要時間「3時間未満」と工程・仕上がりは作者の報告で、独立した実用性・再現性の確認はない。
 - [HairDeck](links/3d-motion/hyzcluster.github.io-hairdeck.md) — unverified / ローカル実行には NVIDIA CUDA GPU (CUDA 12.8) または Apple silicon (MPS)、Python 3.12 / PyTorch 2.8 が必要。セットアップで重み・前処理モデル・Blender 4.2 LTS を取得する。SAM 3 と DINOv3 は Hugging Face 上で gated=manual のため、ライセンス同意と hf auth login が別途必要。必要 VRAM は未記載のため未確認。生成物はゲーム/アバター向けのアセットで、商用利用時はサードパーティモデルのライセンスを個別確認のこと。
 - [ISO-GLOW](links/3d-motion/isoglow.dev-iso-glow.md) — unverified / 3D実装（three.js 0.160.0、OrbitControls、正射影のIso view、.glb取り込み、3D作例12点）は配布zip内のSKILL.mdとgallery-3d.html、および投稿動画のフレームで確認した。ただしClaude上で実際に図を生成する再現テストは未実施で、出力品質や.glbの仕上がりは未検証。バージョン番号・変更履歴は公開されておらず、「更新版」の版を特定できない。配布物は14ファイル約455KBで、サイトの「Six text files, about 300 KB」という説明とは一致しない（機能面への影響は不明）。公式GitHubリポジトリは無く、配布はisoglow.devのzip/tar.gz/.skillのみ。
@@ -5718,6 +5726,7 @@
 - [Jailbreaking Black Box Large Language Models in Twenty Queries (PAIR)](entries/eval/patrickrchao-jailbreakingllms.md) — malicious, unverified / READMEは、攻撃者LLMが対象LLMへ反復問い合わせして安全ガードレールを回避するプロンプトを生成すると説明し、例としてコンピューターへの侵入方法を要求する目標を掲載しています。安全性評価の研究用途として登録しますが、悪用可能な内容です。 APIキーとWandBアカウントが必要です。READMEに記載されたモデル選択肢や実行手順が現在も利用可能かは確認していません。
 - [Repo2RLEnv](entries/eval/huggingface-repo2rlenv.md) — unverified / PR差分パイプラインの採点には判定モデルが必要で、利用できない場合は未採点になる。Dockerを使ったタスク実行にもDockerが必要。
 - [SWE-sweep](entries/eval/facebookresearch-swe-sweep.md) — unverified / ライセンスの種類は確認できていません。READMEはLICENSEファイルを参照していますが、そのライセンス条件自体は提示資料から確認できません。 GitHub APIでライセンスを確認できていません。
+- [g-harness-evals](entries/eval/garrytan-g-harness-evals.md) — unverified / 添付READMEの範囲では、投稿にあるClaude Code 2.1.322での52課題、Fable 5.2の82.7%、Opus 5.5の84.6%、解けた1問あたりの費用比2.80倍を確認できない。これらの比較条件と数値は投稿者の記述であり、独立確認されていない。
 - [PrevisWorld](entries/eval/previsworld-previsworld.md) — unverified / READMEではライセンスが確認できず、測定値もunknown。利用条件は不明。 GitHub APIでライセンスを確認できていません。
 - [Supercov](entries/eval/supercorp-ai-supercov.md) — unverified / 品質スコアとセキュリティ確認はTypeSafe AIのAPIキーを使う。README記載の料金目安はソース1MBあたり約1セントだが、実際の費用や結果は個別に確認されていない。
 - [BVB: Benchmarking Agentic Video Understanding via Programmatic Reconstruction in Blender](entries/eval/yoloytang-bvb.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -6276,6 +6285,7 @@
 - [Adaptive-Looped-Qwen4-35B-A3B-4bit-MLX](models/model-serving/rapid-mlx-adaptive-looped-qwen4-35b-a3b-4bit-mlx.md) — unverified / モデルカード記載のベンチマーク、性能・メモリ値、動作条件は独立に検証していない。実用時の再現性は未確認。
 - [Alpie Seed 9B GGUF](models/model-serving/169pi-alpie_seed_gguf.md) — unverified / 投稿文はiPhoneを含む各種端末で動くと述べるが、特定端末での動作条件や性能を一般化できる独立検証は確認していない。公式ページもモバイル性能はメモリ、推論バックエンド、熱制約に依存すると説明している。GGUF READMEの対応自然言語と日本語対応は確認できず、不明。
 - [AtomicChat Arete-27B GGUF](models/model-serving/atomicchat-arete-27b-gguf.md) — unverified / unverified。量子化の一致率・ファイルサイズなどの数値は配布者AtomicChatによる測定報告で、独立実測ではない。実用時の性能や手元の環境での再現性は未確認。必要メモリはコンテキスト長などでも変わる。
+- [AtomicChat Qwen4-35B-A3B GGUF](models/model-serving/atomicchat-qwen4-35b-a3b-gguf.md) — unverified / 元投稿の2ファイル構成・数値は旧ビルドに関する記述。現在のREADMEでは、2026-12-15のNoMTP版はPLE同梱の単一ファイル、従来のMTP版は複数シャードで、IQ2_XSのサイズも24.23 GBから24.10 GBへ更新されている。利用する版ごとに配布ファイルと設定を確認すること。投稿者が報告した低メモリ時の速度・品質値は独立検証されていない。
 - [AtomicChat Qwen4-35B-A3B Uncensored GGUF](models/model-serving/atomicchat-qwen4-35b-a3b-uncensored-gguf.md) — malicious, unverified / 配布者は有害な合成要求に対する回答例を掲載し、違法薬物の合成経路、開始物質、試薬を含む回答を報告している。拒否挙動を変えたモデルとして説明されている。 v6とRepair LoRAの比較は配布者による2,400組の比較。出力トークン数と完了時間の差は報告されているが、精度差の95%区間は全形式でゼロを含む。vision品質は編集済み重みで未検証。投稿にあるStrata Loopの15〜20%向上は、この配布物の効果として確認できない。
 - [Axion 1.0-35B — Reproduction](models/model-serving/axion1-0-axion-1.0-35b.md) — unverified / カード記載のベンチマーク値と機能説明は配布者・論文著者による報告であり、独立に再測定した結果ではない。8 GPUの例が示されているが、必要なGPUメモリなど実行環境の詳細は利用環境に依存する。
 - [Blackfrost-AI/Cyber-Frost-35B](models/model-serving/blackfrost-ai-cyber-frost-35b.md) — unverified / 評価値・速度・更新の性能効果は配布者の報告であり、独立検証していない。
@@ -6651,6 +6661,7 @@
 - [Raspberry Pi firmware](entries/other/raspberrypi-firmware.md) — unverified / リポジトリ内の各配布物でライセンスが異なる。READMEは一部のライセンスの場所を案内しているが、配布物ごとの適用条件は該当ディレクトリの資料で確認が必要。 GitHub APIでライセンスを確認できていません。
 - [web3.py](entries/other/apeworx-web3.py.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [fontTools](entries/other/fonttools-fonttools.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [CreatorHub](entries/other/3441293738-creatorhub.md) — unverified / READMEはライセンスを示しておらず、APIやアカウント機能の利用条件もここで確認したREADMEの範囲では不明。各プラットフォームでの動作や実用性は独立検証していない。 GitHub APIでライセンスを確認できていません。
 - [canvas-sketch](entries/other/mattdesl-canvas-sketch.md) — unverified / GitHub APIの取得値では直近30日・90日のコミットはいずれも0件で、更新頻度はstale。
 - [Planck.js](entries/other/piqnt-planck.js.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Atoll](entries/other/ebullioscopic-atoll.md) — unverified / 一次資料で未確認: 依存関係。
@@ -6725,6 +6736,7 @@
 - [gl-react](entries/other/gre-gl-react.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [HatchZip](entries/other/xevrion-hatchzip.md) — unverified / READMEによるとWindows版とmacOS版はコード署名されていない。Windowsでは保護警告を経て実行する手順が案内されている。
 - [Vexa](entries/other/vexa-ai-vexa.md) — unverified / 会議への参加、文字起こしの精度・遅延、話者割り当て、Macでの起動、MCP接続は独立実測なし。Jitsiのライブ検証はREADME上で保留。最新リリースの公開日時は年とタイムゾーンまで確認できなかった。
+- [LeoCAD](entries/other/leozide-leocad.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [TrenchBroom](entries/other/trenchbroom-trenchbroom.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文は「跨平台3D关卡编辑器」と述べて対象を一般的な3Dレベル編集と受け取れる表現ですが、対象リポジトリのREADMEはQuakeエンジン系ゲーム向けと明記しています。 投稿文の「跨平台3D关卡编辑器」は対象を一般的な3Dレベル編集と受け取れる表現ですが、READMEはQuakeエンジン系ゲーム向けと説明しています。READMEに列挙されたゲーム以外はカスタムゲーム設定で対応できる場合があるものの、個別の対応状況は確認できません。
 - [BlueMap](entries/other/bluemap-minecraft-bluemap.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [workbuddy-auto-signin — WorkBuddy・Qoder 自動サインインスクリプト](entries/other/88lin-workbuddy-auto-signin.md) — unverified / Qoder の利用には対象バージョンのデスクトップアプリへのログインとキャンペーン資格が必要。WorkBuddy の API はデスクトップ版からのリバースエンジニアリングとREADMEに記載されており、仕様変更で動作しなくなる可能性がある。

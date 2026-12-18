@@ -1,5 +1,5 @@
 {
-  "count": 3650,
+  "count": 3655,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7033,6 +7033,27 @@
       "fetched_at": "2026-12-18T10:18:52Z",
       "path": "models/3d-motion/sandflow-dust-research-v1-comfyui.md",
       "summary": "Sandflowのモデルカードによると、画像またはテキストから、オブジェクトを組み立てる編集可能なSand3D Pythonプログラムを生成するモデル。ComfyUI用の単一ファイル形式で、対応するノードパックからプログラムを実行してGLBを得る。モデルカードは2B・4B・9Bを掲載している。"
+    },
+    {
+      "name": "Dust — Sandflowコレクション",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/collections/Sandflow/dust",
+      "pricing": "free",
+      "pricing_detail": "コレクションのモデル重みはCC BY-NC 4.0で公開。利用条件・商用利用の可否はライセンスを確認すること。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Dustの重みはCC BY-NC 4.0。利用条件を確認すること。生成物の品質や実用性は独立検証していない。",
+      "type": "link",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/SD_Tutorial/status/2133591604221153443"
+      ],
+      "fetched_at": "2026-12-18T10:21:17Z",
+      "path": "links/3d-motion/huggingface.co-dust-sandflow.md",
+      "summary": "SandflowのDustモデルコレクション。画像またはテキストからSand3D形式の編集可能な3Dプログラムを生成するモデル群を掲載する。"
     },
     {
       "name": "Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告",
@@ -40839,6 +40860,37 @@
       "summary": "実リポジトリを対象に、エージェントがバグを見つけて修正した数を評価するベンチマークです。タスクごとの評価と、複数タスクの最終スコア集計を行えます。"
     },
     {
+      "name": "g-harness-evals",
+      "genre": "eval",
+      "url": "https://github.com/garrytan/g-harness-evals",
+      "repo": "garrytan/g-harness-evals",
+      "license": "MIT",
+      "stars": 198,
+      "language": "Python",
+      "created": "2026-11-05",
+      "updated": "2026-12-18",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 907967,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEの範囲では、投稿にあるClaude Code 2.1.322での52課題、Fable 5.2の82.7%、Opus 5.5の84.6%、解けた1問あたりの費用比2.80倍を確認できない。これらの比較条件と数値は投稿者の記述であり、独立確認されていない。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/tetumemo/status/2121898517069529596"
+      ],
+      "fetched_at": "2026-12-18T10:28:40.722404+00:00",
+      "path": "entries/eval/garrytan-g-harness-evals.md",
+      "summary": "モデルとタスクを固定したときに、エージェントの指示、ツール、メモリ、アクセス規則、スケジューリングなどのハーネス要素が、解決率・信頼性・安全性・成功あたりの時間と費用にどう影響するかを評価する。READMEには研究ノート、ベンチマーク報告、ランキングへの導線がある。"
+    },
+    {
       "name": "PrevisWorld",
       "genre": "eval",
       "url": "https://github.com/PrevisWorld/PrevisWorld",
@@ -60226,6 +60278,30 @@
       "summary": "Nous ResearchのArete-27BをGGUF形式で利用できる。配布者の説明では、Q4_K_Mは16.8 GBでBF16基準とのtop-1 agreementが95.89%、Q8_0は28.6 GBで98.87%。画像入力には量子化ファイルとは別にvision projectorが必要。これらの数値は配布者に"
     },
     {
+      "name": "AtomicChat Qwen4-35B-A3B GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF",
+      "model": "AtomicChat/Qwen4-35B-A3B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 866223,
+      "likes": 205,
+      "created": "2026-12-04",
+      "updated": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の2ファイル構成・数値は旧ビルドに関する記述。現在のREADMEでは、2026-12-15のNoMTP版はPLE同梱の単一ファイル、従来のMTP版は複数シャードで、IQ2_XSのサイズも24.23 GBから24.10 GBへ更新されている。利用する版ごとに配布ファイルと設定を確認すること。投稿者が報告した低メモリ時の速度・品質値は独立検証されていない。",
+      "type": "model",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/MagNornsX/status/2133510019975127475"
+      ],
+      "fetched_at": "2026-12-18T10:24:12.980813+00:00",
+      "path": "models/model-serving/atomicchat-qwen4-35b-a3b-gguf.md",
+      "summary": "Qwen4-35B-A3BをGGUF形式でローカル推論に使える。公式READMEはllama.cpp、vLLM、Ollamaなどの利用例を掲載している。"
+    },
+    {
       "name": "AtomicChat Qwen4-35B-A3B Uncensored GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -72433,6 +72509,37 @@
       "summary": "フォントを操作するPythonライブラリ。TTXツールでTrueType/OpenTypeフォントをXMLテキスト形式に変換し、XMLからフォントへ戻せる。TrueType、OpenType、AFMに対応し、Type 1と一部のMac固有形式も扱う。"
     },
     {
+      "name": "CreatorHub",
+      "genre": "other",
+      "url": "https://github.com/3441293738/creatorhub",
+      "repo": "3441293738/creatorhub",
+      "license": "unknown",
+      "stars": 5331,
+      "language": "Python",
+      "created": "2026-07-03",
+      "updated": "2026-12-18",
+      "forks": 1098,
+      "open_issues": 14,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 32760,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはライセンスを示しておらず、APIやアカウント機能の利用条件もここで確認したREADMEの範囲では不明。各プラットフォームでの動作や実用性は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/ruyi3699/status/2121895733250990193"
+      ],
+      "fetched_at": "2026-12-18T10:26:23.606684+00:00",
+      "path": "entries/other/3441293738-creatorhub.md",
+      "summary": "公式READMEは、CreatorHubをローカル優先の11プラットフォーム向けコンテンツ監視・収集・運用ワークベンチと説明している。機能一覧には、キーワードやおすすめフィードの収集、作品・コメント監視、動画や画像のダウンロード、複数アカウントへの投稿、コメントやメッセージの管理が挙げられている。これらはREADMEに"
+    },
+    {
       "name": "canvas-sketch",
       "genre": "other",
       "url": "https://github.com/mattdesl/canvas-sketch",
@@ -74861,6 +74968,37 @@
       "fetched_at": "2026-11-10T12:30:58+00:00",
       "path": "entries/other/vexa-ai-vexa.md",
       "summary": "Google Meet・Microsoft Teams・Zoomにボットが参加し、話者付きの文字起こしをリアルタイムに取得できると開発元は説明している。発話が重なると話者欄が空になる場合がある。[公式README](https://github.com/Vexa-ai/vexa/blob/main/README.md)"
+    },
+    {
+      "name": "LeoCAD",
+      "genre": "other",
+      "url": "https://github.com/leozide/leocad",
+      "repo": "leozide/leocad",
+      "license": "unknown",
+      "stars": 2963,
+      "language": "C++",
+      "created": "2016-09-14",
+      "updated": "2026-12-15",
+      "forks": 267,
+      "open_issues": 185,
+      "commits_30d": 48,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 30442,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/dextune/status/2121898503337349233"
+      ],
+      "fetched_at": "2026-12-18T10:27:38.599905+00:00",
+      "path": "entries/other/leozide-leocad.md",
+      "summary": "仮想LEGOモデルを作成するCADプログラム。READMEによると、OpenGLを利用してハードウェアアクセラレーションによる描画を行う。"
     },
     {
       "name": "TrenchBroom",
