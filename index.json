@@ -1,5 +1,5 @@
 {
-  "count": 3686,
+  "count": 3689,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -67770,6 +67770,37 @@
       "summary": "統計チャート、3Dグラフ、科学向けチャート、SVG・タイル地図、金融チャートなど、さまざまなデータ可視化を作成できます。"
     },
     {
+      "name": "Kiri",
+      "genre": "other",
+      "url": "https://github.com/libracoder/kiri",
+      "repo": "libracoder/kiri",
+      "license": "Apache-2.0",
+      "stars": 18373,
+      "language": "Rust",
+      "created": "2026-11-02",
+      "updated": "2026-12-18",
+      "forks": 918,
+      "open_issues": 120,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 20358,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Docker DesktopやOrbStackとの速度・軽さの比較値、Kubernetesの起動時間などはREADME上の作者の説明であり、独立した実測として確認していない。WindowsはWSL 2が必要。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121932475102544163"
+      ],
+      "fetched_at": "2026-12-18T21:12:33.166499+00:00",
+      "path": "entries/other/libracoder-kiri.md",
+      "summary": "公式READMEでは、KiriをDocker Engine APIを話すコンテナランタイムとして説明し、Docker CLI、Compose、buildxでの利用を挙げている。コンテナ、イメージ、ネットワーク、ボリューム、ビルドに加え、単一ノードKubernetes、Linuxマシン、ポート共有などの機能を列挙。作者は"
+    },
+    {
       "name": "theHarvester",
       "genre": "other",
       "url": "https://github.com/laramies/theHarvester",
@@ -83091,6 +83122,37 @@
       "summary": "READMEによると、custom.x_threadとx_post_fetchは、ブラウザ・ログイン・APIキーなしで公開X投稿、スレッド、返信、引用、ノート、記事全文を読むためのコネクタとスキルです。Python標準ライブラリのみの単一ファイルとしてCLIでも利用できます。別のcustom.instagram_med"
     },
     {
+      "name": "Box3D for Unity",
+      "genre": "other",
+      "url": "https://github.com/Suvitruf/box3d-unity",
+      "repo": "Suvitruf/box3d-unity",
+      "license": "MIT",
+      "language": "C#",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはearly (0.8.x) とし、エンジンがv0.1でAPI安定性の保証がなく、更新時に破壊的変更がありうると説明している。README記載の性能比較は独立に検証していない。",
+      "stars": 290,
+      "forks": 18,
+      "open_issues": 1,
+      "size_kb": 13768,
+      "created": "2026-07-03",
+      "updated": "2026-11-21",
+      "archived": false,
+      "commits_30d": 3,
+      "commits_90d": 16,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/dextune/status/2121936260595929092"
+      ],
+      "fetched_at": "2026-12-18T21:12:32.700742+00:00",
+      "path": "entries/other/suvitruf-box3d-unity.md",
+      "summary": "READMEによると、Box3DのネイティブC APIをUnity向けC#レイヤーから利用でき、剛体・形状・ジョイント、接触やセンサーのイベント、レイ／形状キャスト、重なり判定、独立したAABB空間インデックス、キネマティックカプセルのキャラクタームーバーを扱える。記録したシミュレーションの再生・フレーム単位のスクラブ"
+    },
+    {
       "name": "FlowPick",
       "genre": "other",
       "url": "https://github.com/ezwebtools/flowpick",
@@ -84665,6 +84727,35 @@
       "fetched_at": "2026-12-07T20:40:59.282670+00:00",
       "path": "entries/other/ohrrpgce-ohrrpgce.md",
       "summary": "RPG制作エンジン。READMEによると、作成した.RPGファイルは自由に配布でき、ゲームの著作権は制作者が保持する。READMEはWin32、GNU/Linux、OSX、Android向けのx86、x86_64、ARMをテスト済みと記載している。Web向けのビルド要件も記載されている。"
+    },
+    {
+      "name": "Pixel Art Water VFX Demo",
+      "genre": "other",
+      "url": "https://github.com/winkidney/pixel-art-water-vfx-demo",
+      "repo": "winkidney/pixel-art-water-vfx-demo",
+      "license": "MIT",
+      "stars": 105,
+      "language": "Python",
+      "created": "2026-11-01",
+      "updated": "2026-12-06",
+      "forks": 26,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 385107,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2121928702300770674"
+      ],
+      "fetched_at": "2026-12-18T21:09:46.023365+00:00",
+      "path": "entries/other/winkidney-pixel-art-water-vfx-demo.md",
+      "summary": "Godot 4で動く、昼夜のシーンを備えたピクセルアート水表現のデモ。海床の深浅表現、屈折、水中焦散、岸辺の泡、操作による波紋、キャラクターの浸没・水中の色味・反射などを含む。158項目の実行中パラメータを調整でき、名前付きプリセットとJSONのインポート・エクスポートに対応する。READMEは、これらを480×320"
     },
     {
       "name": "pixi-ease",
