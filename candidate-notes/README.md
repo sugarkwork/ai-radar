@@ -15,6 +15,8 @@
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: yuma_1_or の投稿](https://x.com/yuma_1_or/status/2133715531022971380)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: ycombinator の投稿](https://x.com/ycombinator/status/2133665646533914833)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: xiao_wang24004 の投稿](https://x.com/xiao_wang24004/status/2133849816329527555)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2129430894322794936)
@@ -27,6 +29,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: whitearajiru の投稿](https://x.com/whitearajiru/status/2121853438300713032)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: vtuberkaibou の投稿](https://x.com/vtuberkaibou/status/2133730367882547306)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: usagitsukai の投稿](https://x.com/usagitsukai/status/2133849780396708261)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: uminami24 の投稿](https://x.com/uminami24/status/2133742353878036986)
@@ -134,6 +139,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/godotengine/godot>。
 - [X: neuronxwhite の投稿](https://x.com/neuronxwhite/status/2121873941635768564)
   - 提案された種別と配布先を確認できませんでした。
+- [X: nemanjadragun の投稿](https://x.com/nemanjadragun/status/2133675328417763516)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: nauhAIJP の投稿](https://x.com/nauhAIJP/status/2133849854522912771)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: nanomena0 の投稿](https://x.com/nanomena0/status/2133470761989902596)
@@ -199,6 +206,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: anxuanng の投稿](https://x.com/anxuanng/status/2133796904740020628)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: anvisha の投稿](https://x.com/anvisha/status/2133631906994344108)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: aloneyue1988 の投稿](https://x.com/aloneyue1988/status/2133802696591434130)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: alohaleonardox の投稿](https://x.com/alohaleonardox/status/2133802430169321565)
@@ -291,6 +300,9 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121845790868218165)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: N1n3VASthR33H の投稿](https://x.com/N1n3VASthR33H/status/2133646022387830905)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/N1n3VASthR33H/status/2133590864719167788>。
 - [X: MistralAI の投稿](https://x.com/MistralAI/status/2133629913743663493)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Maxdkhye の投稿](https://x.com/Maxdkhye/status/2133592811257676099)
