@@ -1,5 +1,5 @@
 {
-  "count": 3658,
+  "count": 3662,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9165,6 +9165,37 @@
       "fetched_at": "2026-11-26T09:21:07.303193+00:00",
       "path": "entries/agent-framework/itzcrazykns-vane.md",
       "summary": "READMEの説明では、SearxNGを使ったウェブ検索、ローカルのOllamaやOpenAI・Anthropic Claude・Google Gemini・Groq等のAIプロバイダーによる回答、出典付きの回答、ウェブ・議論・学術論文の検索、画像・動画検索、PDF・テキスト・画像のアップロード質問、ドメイン指定検索、"
+    },
+    {
+      "name": "Buzz",
+      "genre": "agent-framework",
+      "url": "https://github.com/block/buzz",
+      "repo": "block/buzz",
+      "stars": 38158,
+      "forks": 4983,
+      "open_issues": 2437,
+      "size_kb": 738726,
+      "language": "Rust",
+      "created": "2026-03-06",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121902276306468961"
+      ],
+      "fetched_at": "2026-12-18T13:23:03.861072+00:00",
+      "path": "entries/agent-framework/block-buzz.md",
+      "summary": "公式READMEでは、Buzzを人とAIエージェントが同じルームを共有するセルフホスト型ワークスペースと説明しています。メッセージやワークフロー、レビュー承認、Gitイベントを署名付きイベントとして扱い、エージェントは独自の鍵・チャンネル所属・監査履歴を持つとしています。デスクトップアプリは別リポジトリ（block/b"
     },
     {
       "name": "Knowledge Work Plugins",
@@ -69500,6 +69531,37 @@
       "summary": "Raspberry Piを使ったIP-KVMを構成し、Web UIまたはVNCから対象機器を操作できます。READMEでは、映像配信、USBキーボード・マウスのエミュレーション、仮想CD/DVDやフラッシュドライブ、ATX電源制御、IPMI・Redfish・Wake-on-LAN連携などを機能として挙げています。機能は"
     },
     {
+      "name": "PocketPal AI",
+      "genre": "other",
+      "url": "https://github.com/a-ghorbani/pocketpal-ai",
+      "repo": "a-ghorbani/pocketpal-ai",
+      "license": "MIT",
+      "stars": 10490,
+      "language": "TypeScript",
+      "created": "2024-08-25",
+      "updated": "2026-12-17",
+      "forks": 1316,
+      "open_issues": 152,
+      "commits_30d": 65,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 55019,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるAndroidのソース/APKおよびQwen 2.5 3B GGUF重みの配布先・内容は、添付READMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/mingzi206/status/2121904165316411840"
+      ],
+      "fetched_at": "2026-12-18T13:24:58.384080+00:00",
+      "path": "entries/other/a-ghorbani-pocketpal-ai.md",
+      "summary": "READMEによると、PocketPal AIはスマートフォン上でGGUF形式の言語モデルを動かしてチャットできるアプリ。音声入力、音声合成、ツール利用などの機能も記載されている。プライバシーやオフライン動作に関する説明はREADME上の記述。"
+    },
+    {
       "name": "AWS Emulator",
       "genre": "other",
       "url": "https://github.com/aws/aws-emulator",
@@ -76999,6 +77061,37 @@
       "fetched_at": "2026-12-11T05:41:49.463762+00:00",
       "path": "entries/other/qwenlm-qwen-svg.md",
       "summary": "READMEによると、Qwen-SVGは画像・動画・言語・音声をコードで表現する構想です。画像や動画はSVGの<path>、グラデーション、<animateTransform>などで表現し、テキストは<text>または文字の<path>で表現します。音声は<cosine>係数と<band>の情報をJavaScriptデ"
+    },
+    {
+      "name": "IngeTrazo",
+      "genre": "other",
+      "url": "https://github.com/ingelibre/ingetrazo",
+      "repo": "ingelibre/ingetrazo",
+      "license": "GPL-3.0",
+      "language": "Python",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は地理参照サイト上での作図、ベースマップタイル、地形、測量点、写真測量メッシュの読み込みを説明しているが、提供されたREADME部分ではこれらを確認できない。実用・再現性は独立確認していない。",
+      "stars": 1771,
+      "forks": 292,
+      "open_issues": 457,
+      "size_kb": 130468,
+      "created": "2026-06-06",
+      "updated": "2026-12-18",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/dextune/status/2121906062630732166"
+      ],
+      "fetched_at": "2026-12-18T13:27:43.856405+00:00",
+      "path": "entries/other/ingelibre-ingetrazo.md",
+      "summary": "公式READMEによると、フリーフォームの3Dモデリング、押し出し・くぼみ・段差・貫通穴などのPush/Pull、ソリッド操作、IFCクラスのタグ付けとIFC数量の出力に対応する。READMEは.skpの読み込み、STL・OBJ・COLLADA・glTF/GLBの入出力も説明している。投稿者はベースマップ、地形、測量点"
     },
     {
       "name": "WordsFunny",
@@ -87867,6 +87960,30 @@
       "signup_required": false,
       "path": "models/other/quazim0t0-qwenx86-4b-compact.md",
       "summary": "Qwen3.5-4Bの前にコンパイラが計算した13層を足し、x86-64整数命令と小型メモリを重み内で表現する研究モデル。"
+    },
+    {
+      "name": "Qwen2.5-3B-Instruct-abliterated-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/mradermacher/Qwen2.5-3B-Instruct-abliterated-GGUF",
+      "model": "mradermacher/Qwen2.5-3B-Instruct-abliterated-GGUF",
+      "license": "apache-2.0",
+      "downloads": 38428,
+      "likes": 31,
+      "created": "2024-11-04",
+      "updated": "2026-10-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "model",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/mingzi206/status/2121904165316411840"
+      ],
+      "fetched_at": "2026-12-18T13:24:38Z",
+      "path": "models/other/mradermacher-qwen2.5-3b-instruct-abliterated-gguf.md",
+      "summary": "配布者のモデルカードによると、huihui-ai/Qwen2.5-3B-Instruct-abliteratedを元にした静的量子化GGUFモデル。Q2_KからQ8_0、F16まで複数の量子化形式が掲載されている。投稿者は「无甲（無制限）」モデルとして紹介しているが、この性質は投稿者の説明であり、独立に確認したものでは"
     },
     {
       "name": "Qwen3-VL-8B-Instruct-abliterated-GGUF",
