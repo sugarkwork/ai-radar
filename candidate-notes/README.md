@@ -128,6 +128,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: rotejin の投稿](https://x.com/rotejin/status/2133590854665445515)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: richardabish_ai の投稿](https://x.com/richardabish_ai/status/2133895959536906553)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ren_ai_coach の投稿](https://x.com/ren_ai_coach/status/2127208404653601021)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ptb_games の投稿](https://x.com/ptb_games/status/2133573109298905322)
@@ -147,6 +149,10 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2133787085207466202)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121904165316411840)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121903992980836499)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121894046344036766)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic>。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2120921964164567225)
@@ -333,6 +339,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/ducksays/status/2121652263928185232>。
 - [X: FiniYang の投稿](https://x.com/FiniYang/status/2121891141469831528)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: EyalToledano の投稿](https://x.com/EyalToledano/status/2133832036314235149)
+  - 公開に必須の根拠がそろっていません。
 - [X: DropMiin の投稿](https://x.com/DropMiin/status/2133625588468560184)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Da7_Tech の投稿](https://x.com/Da7_Tech/status/2133296818708414603)
