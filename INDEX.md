@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3681 件 — リポジトリ 2581, リンク集 169, 記事 638, モデル 277, プロンプト 16 / ⚑ 要確認 3216 件
+収録 3686 件 — リポジトリ 2586, リンク集 169, 記事 638, モデル 277, プロンプト 16 / ⚑ 要確認 3220 件
 
-## リポジトリ（2581）
+## リポジトリ（2586）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（779）
+### その他（780）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -640,6 +640,7 @@
 | [fonteditor-core](entries/other/kekee000-fonteditor-core.md) ⚑ | 386 | 75 | 停滞 | 0 | 2026-10-05 | 2026-11-29 | 2026-12-18 | MIT |
 | [Antigravity 社区中文本地化工具](entries/other/yiheng8023-antigravity-chinese.md) ⚑ | 360 | 21 | 毎日 | 80 | 2026-12-18 | 2026-12-18 | 2026-12-18 | MIT |
 | [英语研习室 · CET Practice](entries/other/o-sakurajimamai-o-cet-practice.md) ⚑ | 357 | 22 | 毎日 | 28 | 2026-11-13 | 2026-11-22 | 2026-12-18 | unknown |
+| [Bitty Engine](entries/other/paladin-t-bitty.md) | 353 | 26 | 月次 | 1 | 2026-12-06 | 2026-12-18 | 2026-12-18 | BSD-3-Clause |
 | [NBLM2PPTX](entries/other/laihenyi-nblm2pptx.md) ⚑ | 353 | 76 | 月次 | 2 | 2026-11-08 | 2026-12-01 | 2026-12-18 | MIT |
 | [MiniMax-M4](entries/other/minimax-ai-minimax-m4.md) ⚑ | 351 | 15 | 週次 | 8 | 2026-12-03 | 2026-12-04 | 2026-12-18 | unknown |
 | [SpookyGhost](entries/other/spookyghost2d-spookyghost.md) ⚑ | 351 | 15 | 停滞 | 0 | 2026-10-18 | 2026-12-13 | 2026-12-18 | MIT |
@@ -792,7 +793,7 @@
 | [X流量助手](entries/other/eason0086-x-views-extension.md) ⚑ | 0 | 0 | 週次 | 14 | 2026-12-17 | 2026-12-17 | 2026-12-18 | unknown |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-18 | MIT |
 
-### コーディングエージェント（395）
+### コーディングエージェント（397）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1108,6 +1109,7 @@
 | [Open Space](entries/coding-agent/fantomiald-open-space.md) ⚑ | 141 | 15 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-18 | MIT |
 | [Pixelbolt](entries/coding-agent/skulitom-pixelbolt.md) ⚑ | 138 | 10 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-18 | MIT |
 | [astro-conversion-kit](entries/coding-agent/ethanplusai-astro-conversion-kit.md) ⚑ | 138 | 26 | 月次 | 2 | 2026-10-31 | 2026-11-23 | 2026-12-18 | MIT |
+| [vstack](entries/coding-agent/hao-ai-lab-vstack.md) ⚑ | 136 | 7 | 月次 | 3 | 2026-11-25 | 2026-12-18 | 2026-12-18 | MIT |
 | [Clauddy](entries/coding-agent/renatoaug-claude-usage-monitor.md) ⚑ | 134 | 20 | 毎日 | 22 | 2026-11-27 | 2026-12-12 | 2026-12-18 | MIT |
 | [pi-schedule-prompt](entries/coding-agent/tintinweb-pi-schedule-prompt.md) ⚑ | 131 | 37 | 月次 | 0 | 2026-11-16 | 2026-12-17 | 2026-12-18 | MIT |
 | [Awesome Motion Design Agent Skills](entries/coding-agent/frankxai-awesome-motion-design-agent-skills.md) ⚑ | 129 | 43 | 週次 | 9 | 2026-11-20 | 2026-11-23 | 2026-12-18 | CC0-1.0 |
@@ -1118,6 +1120,7 @@
 | [Campfire](entries/coding-agent/stretchcloud-campfire.md) ⚑ | 120 | 9 | 停滞 | 0 | 2026-07-08 | 2026-12-06 | 2026-12-18 | MIT |
 | [pi-knock](entries/coding-agent/asigers-pi-knock.md) ⚑ | 120 | 10 | 月次 | 0 | 2026-12-14 | 2026-12-17 | 2026-12-18 | MIT |
 | [JevGrep](entries/coding-agent/nassim-arifette-jevgrep.md) ⚑ | 118 | 12 | 毎日 | 100+ | 2026-11-24 | 2026-11-25 | 2026-12-18 | MIT |
+| [Rig Hero](entries/coding-agent/enoch3712-rig-hero-skill.md) ⚑ | 116 | 20 | 週次 | 5 | 2026-12-16 | 2026-12-18 | 2026-12-18 | MIT |
 | [mekiki](entries/coding-agent/sahenjp-mekiki.md) ⚑ | 116 | 4 | 毎日 | 36 | 2026-12-09 | 2026-12-09 | 2026-12-18 | MIT |
 | [mightyCode](entries/coding-agent/shi3z-mightycode.md) ⚑ | 116 | 8 | 週次 | 5 | 2026-11-09 | 2026-11-23 | 2026-12-18 | unknown |
 | [Local Qwen Environment](entries/coding-agent/danmoreng-local-qwen3-coder-env.md) ⚑ | 115 | 14 | 月次 | 1 | 2026-12-05 | 2026-12-18 | 2026-12-18 | MIT |
@@ -1467,7 +1470,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-18 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-18 | MIT |
 
-### 動画生成パイプライン（217）
+### 動画生成パイプライン（218）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1637,6 +1640,7 @@
 | [ComfyUI Omnichar](entries/video-gen/omnichar-comfyui-omnichar.md) ⚑ | 139 | 22 | 月次 | 3 | 2026-11-15 | 2026-11-15 | 2026-12-18 | GPL-3.0 |
 | [PAN 2](entries/video-gen/ifm-ai-pan2.md) | 131 | 15 | 停滞 | 0 | 2026-11-05 | 2026-12-07 | 2026-12-18 | Apache-2.0 |
 | [RuiC Pixel Explainer](entries/video-gen/hruiccc-ruic-pixel-explainer.md) ⚑ | 125 | 14 | 月次 | 0 | 2026-11-01 | 2026-12-16 | 2026-12-18 | unknown |
+| [Chaojifeng Video Content Creator](entries/video-gen/mileson-chaojifeng-video-content-creator.md) ⚑ | 120 | 24 | 月次 | 0 | 2026-11-12 | 2026-12-18 | 2026-12-18 | MIT |
 | [music-mv](entries/video-gen/win-hao-music-mv.md) | 116 | 5 | 月次 | 3 | 2026-10-20 | 2026-11-09 | 2026-12-18 | MIT |
 | [Claude Code Video Toolkit](entries/video-gen/wilwaldon-claude-code-video-toolkit.md) ⚑ | 110 | 17 | 停滞 | 0 | 2026-02-26 | 2026-11-10 | 2026-12-18 | unknown |
 | [Screenplay](entries/video-gen/gmpetrov-agent-screenplay.md) | 105 | 4 | 毎日 | 22 | 2026-11-03 | 2026-11-09 | 2026-12-18 | MIT |
@@ -2154,7 +2158,7 @@
 | [YC GraphQL MCP](entries/mcp-server/arthurcolle-yc-graphql-mcp.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-12-01 | 2026-12-04 | 2026-12-18 | unknown |
 | [gmail-browser-mcp](entries/mcp-server/sparsh101sparsh-gmail-browser-mcp.md) ⚑ | 0 | 0 | 毎日 | 88 | 2026-11-13 | 2026-11-23 | 2026-12-18 | unknown |
 
-### 画像生成・編集（81）
+### 画像生成・編集（82）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2213,6 +2217,7 @@
 | [H3 Image MLX](entries/image-gen/anionex-h3-image-mlx.md) ⚑ | 104 | 11 | 毎日 | 21 | 2026-12-08 | 2026-12-13 | 2026-12-18 | Apache-2.0 |
 | [@xprite/pixelate](entries/image-gen/rhinoc-xprite-pixelate.md) ⚑ | 102 | 6 | 毎日 | 23 | 2026-12-01 | 2026-12-01 | 2026-12-18 | MIT |
 | [ComfyUI-PhotoDeblur](entries/image-gen/porfeng-comfyui-photodeblur.md) ⚑ | 94 | 5 | 週次 | 13 | 2026-11-07 | 2026-11-23 | 2026-12-18 | MIT |
+| [image-to-psd](entries/image-gen/link-ding-image-to-psd.md) ⚑ | 93 | 11 | 停滞 | 0 | 2026-11-10 | 2026-12-18 | 2026-12-18 | unknown |
 | [Tost AI - Sprite Sheet Studio](entries/image-gen/camenduru-tostai-sprite-sheet-studio.md) ⚑ | 89 | 6 | 月次 | 0 | 2026-10-02 | 2026-11-23 | 2026-12-18 | unknown |
 | [BEN3: Background Erase Network](entries/image-gen/pramallc-ben3.md) ⚑ | 80 | 3 | 週次 | 5 | 2026-12-01 | 2026-12-02 | 2026-12-18 | unknown |
 | [Image2.6 视觉玩法库](entries/image-gen/nima2qisi2-image2.6-playground-public.md) ⚑ | 66 | 12 | 毎日 | 30 | 2026-12-04 | 2026-12-10 | 2026-12-18 | unknown |
@@ -5642,6 +5647,7 @@
 - [Open Space](entries/coding-agent/fantomiald-open-space.md) — unverified / 添付READMEの範囲ではインストール手順の詳細を確認できないため、具体的な導入コマンドや再現手順は記載していない。
 - [Pixelbolt](entries/coding-agent/skulitom-pixelbolt.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [astro-conversion-kit](entries/coding-agent/ethanplusai-astro-conversion-kit.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [vstack](entries/coding-agent/hao-ai-lab-vstack.md) — unverified / 検証ゲートやバグ発見などの機能・効果はREADMEに記載された作者側の説明。独立した実証はこの資料では確認していない。
 - [Clauddy](entries/coding-agent/renatoaug-claude-usage-monitor.md) — unverified / READMEの記載に基づく登録です。実機での動作および使用率表示の再現性は未確認です。
 - [pi-schedule-prompt](entries/coding-agent/tintinweb-pi-schedule-prompt.md) — unverified / 一次資料で未確認: 依存関係。
 - [Awesome Motion Design Agent Skills](entries/coding-agent/frankxai-awesome-motion-design-agent-skills.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -5652,6 +5658,7 @@
 - [Campfire](entries/coding-agent/stretchcloud-campfire.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [pi-knock](entries/coding-agent/asigers-pi-knock.md) — unverified / Pi 0.87+、Node.js 22.19+が必要。セットアップ時に資格情報を入力するが、Piの標準入力はマスクされないため、READMEはプライベートな端末またはセッションでの入力を案内している。通知先サービス側の利用条件はこのREADMEでは確認していない。
 - [JevGrep](entries/coding-agent/nassim-arifette-jevgrep.md) — unverified / README記載のベンチマーク値は作者による報告で、独立検証は未確認。過去の測定値は現在の変更を反映していない場合がある。
+- [Rig Hero](entries/coding-agent/enoch3712-rig-hero-skill.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [mekiki](entries/coding-agent/sahenjp-mekiki.md) — unverified / 投稿にある最大8並列、Stars・License・Release・Downloads・Transitive Deps・CVEs・OpenSSF Scorecardによる比較、ツリー・マニフェスト・changelog・issueの確認、古い・重い・archivedなライブラリの検索については、添付READMEでは確認できません。READMEに記載がないことは反証ではなく、これらの詳細や実用性は未確認です。
 - [mightyCode](entries/coding-agent/shi3z-mightycode.md) — unverified / ライセンスはGitHub APIでunknown。EoCCの効果はAPIモデルで測定されたもので、ローカル9Bモデルでの効果は未検証。README記載の品質上の注意として、複雑なエージェント作業では実際のClaudeを大きく下回る。 GitHub APIでライセンスを確認できていません。
 - [Local Qwen Environment](entries/coding-agent/danmoreng-local-qwen3-coder-env.md) — unverified / 一次資料で未確認: 実行条件。
@@ -5901,6 +5908,7 @@
 - [H3 Image MLX](entries/image-gen/anionex-h3-image-mlx.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [@xprite/pixelate](entries/image-gen/rhinoc-xprite-pixelate.md) — unverified / 提示されたREADME本文が途中で切れているため、具体的なインストールコマンドとAPI使用例は確認できていない。
 - [ComfyUI-PhotoDeblur](entries/image-gen/porfeng-comfyui-photodeblur.md) — unverified / 一次資料で未確認: 有効性・実行条件。
+- [image-to-psd](entries/image-gen/link-ding-image-to-psd.md) — unverified / ライセンスはGitHub APIでunknown。READMEには利用条件の記載がなく、ライセンスと利用制限は確認できない。 GitHub APIでライセンスを確認できていません。
 - [Tost AI - Sprite Sheet Studio](entries/image-gen/camenduru-tostai-sprite-sheet-studio.md) — unverified / APIでライセンスがunknown。VRMBG-3.0はゲート付きで、モデル取得にHF_TOKENが必要。Docker実行にはNVIDIA GPU（最低4GB VRAM）が必要とREADMEに記載されている。 GitHub APIでライセンスを確認できていません。
 - [BEN3: Background Erase Network](entries/image-gen/pramallc-ben3.md) — unverified / README記載のベンチマーク値は公開リポジトリの単体BEN3ではなく、非公開の融合ネットワークを含むMHFNet研究フレームワークの結果。商用モデルの品質向上に関する説明も、公開モデル単体では確認できない。 GitHub APIでライセンスを確認できていません。
 - [Image2.6 视觉玩法库](entries/image-gen/nima2qisi2-image2.6-playground-public.md) — unverified / リポジトリのライセンスはAPI上 unknown。各Skillや素材の個別の利用条件は、このREADMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。
@@ -7536,6 +7544,7 @@
 - [AIEV - AI Edit Video](entries/video-gen/notivn-aievv2.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [ComfyUI Omnichar](entries/video-gen/omnichar-comfyui-omnichar.md) — unverified / Omnichar Cloudのライセンス付きキャラクターでは、実行ごとのプロバイダーへの報告と、画像・動画の出力許可条件がある。
 - [RuiC Pixel Explainer](entries/video-gen/hruiccc-ruic-pixel-explainer.md) — unverified / リポジトリのライセンスはGitHub APIでunknown。利用条件は確認できない。 GitHub APIでライセンスを確認できていません。
+- [Chaojifeng Video Content Creator](entries/video-gen/mileson-chaojifeng-video-content-creator.md) — unverified / 一次資料で未確認: 依存関係。
 - [Claude Code Video Toolkit](entries/video-gen/wilwaldon-claude-code-video-toolkit.md) — unverified / 外部ツールの導入・レンダリング、出力品質、現行バージョンでの互換性、料金は未検証。READMEにはMIT表記があるが、親のGitHub API測定ではライセンスはunknown。外部ツールや素材の利用条件は各提供元で確認する。 GitHub APIでライセンスを確認できていません。
 - [ComfyUI-ReCaVSR](entries/video-gen/pedromarinhodev-comfyui-recavsr.md) — unverified / 速度・VRAM・画質の数値はREADME作者が記載した特定のGPU、ソフトウェア構成、動画での測定結果であり、独立には検証していない。長さに対してメモリ使用量が増えないという説明もREADMEの記載。
 - [Video-Coder](entries/video-gen/cywang735-video-coder.md) — unverified / ライセンスはGitHubメタデータで unknown。READMEからライセンス条件は確認できない。 GitHub APIでライセンスを確認できていません。

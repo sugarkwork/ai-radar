@@ -1,5 +1,5 @@
 {
-  "count": 3681,
+  "count": 3686,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37224,6 +37224,37 @@
       "summary": "Agent SkillsとNodeスクリプトで、公開サイトの内容を取得し、Astroサイトへ移行する。READMEは、ページ・メディア・リダイレクト・SEO情報の保持、検証ゲート、複数幅での画面比較、PRとステージング用成果物の作成を説明している。結果の数値は作者による報告であり、独立実測ではない。"
     },
     {
+      "name": "vstack",
+      "genre": "coding-agent",
+      "url": "https://github.com/hao-ai-lab/vstack",
+      "repo": "hao-ai-lab/vstack",
+      "license": "MIT",
+      "stars": 136,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-25",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 21,
+      "size_kb": 1112,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "検証ゲートやバグ発見などの機能・効果はREADMEに記載された作者側の説明。独立した実証はこの資料では確認していない。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121928732235460756"
+      ],
+      "fetched_at": "2026-12-18T20:11:50.315490+00:00",
+      "path": "entries/coding-agent/hao-ai-lab-vstack.md",
+      "summary": "公式READMEは、コーディングエージェント向け形式検証ツールキットとして、TLA+、Apalache、TLAPS、Z3を使う検証ワークフローを説明している。作者は、仕様のハッシュ固定、独立したエージェント役割、変更の検査、過去のバグを使ったモデル検証などのゲートで、エージェントによる検証条件の弱体化を防ぐとしている。"
+    },
+    {
       "name": "Clauddy",
       "genre": "coding-agent",
       "url": "https://github.com/renatoaug/claude-usage-monitor",
@@ -37536,6 +37567,37 @@
       "fetched_at": "2026-11-25T17:27:30.332016+00:00",
       "path": "entries/coding-agent/nassim-arifette-jevgrep.md",
       "summary": "コードの動作を自然言語で質問すると、関連するソースコードの抜粋をファイルパス・行番号・スコアとともに返す。ターミナルから利用でき、Claude Code、CodexなどのMCPクライアントにも追加できる。READMEによると、検索対象の抜粋を外部へ送る前にリポジトリの利用者が許可し、送信対象を確認できる。"
+    },
+    {
+      "name": "Rig Hero",
+      "genre": "coding-agent",
+      "url": "https://github.com/enoch3712/rig-hero-skill",
+      "repo": "enoch3712/rig-hero-skill",
+      "license": "MIT",
+      "stars": 116,
+      "language": "JavaScript",
+      "created": "2026-11-11",
+      "updated": "2026-12-16",
+      "forks": 20,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 114005,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121928732235460756"
+      ],
+      "fetched_at": "2026-12-18T20:12:18.947928+00:00",
+      "path": "entries/coding-agent/enoch3712-rig-hero-skill.md",
+      "summary": "READMEでは、CodexまたはClaude Codeのエージェントを使い、キャラクターの2D骨格アニメーションを作成・編集し、動きを移行してレビューするツールとして紹介されている。画像からのリグ作成、動画や文章の動きの参照、装備の切り替え、Spine 4.2形式の編集可能なファイルの書き出しなどを説明している。これ"
     },
     {
       "name": "mekiki",
@@ -46116,6 +46178,37 @@
       "last_release_at": "",
       "path": "entries/image-gen/porfeng-comfyui-photodeblur.md",
       "summary": "ComfyUIにHI-DiffとMISCFilterの写真デブラー用ノードを追加します。元画像の解像度を保つタイル処理、タイル間のブレンド、任意のTTAに対応し、公式モデル重みのダウンロードと検証を行うノードも含みます。READMEの例では看板や建物の輪郭、夜景の光跡などを示しています。"
+    },
+    {
+      "name": "image-to-psd",
+      "genre": "image-gen",
+      "url": "https://github.com/link-ding/image-to-psd",
+      "repo": "link-ding/image-to-psd",
+      "license": "unknown",
+      "stars": 93,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-10",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 14416,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub APIでunknown。READMEには利用条件の記載がなく、ライセンスと利用制限は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121928732235460756"
+      ],
+      "fetched_at": "2026-12-18T20:10:56.756574+00:00",
+      "path": "entries/image-gen/link-ding-image-to-psd.md",
+      "summary": "READMEによると、PNG/JPG/SVGのキャラクターイラストから、19種類の標準パーツを持つレイヤーPSDを作成するAgent Skill。各レイヤーに独立したRGBAピクセルと編集可能なマスクを持たせ、髪に隠れた顔などの見えない部分は補完する。READMEは、どの部分を補完したかを納品時に伝えるとしている。ワン"
     },
     {
       "name": "Tost AI - Sprite Sheet Studio",
@@ -82506,6 +82599,35 @@
       "summary": "READMEによると、四六級と考研英語の練習問題を収録し、進捗・错題・收藏・ノートの記録、划词統計、読解文の中英切り替えに対応します。四六級は听力音声付き・音声なしの配布版があり、音声なしでも聴解問題・原文・解説を利用できます。"
     },
     {
+      "name": "Bitty Engine",
+      "genre": "other",
+      "url": "https://github.com/paladin-t/bitty",
+      "repo": "paladin-t/bitty",
+      "stars": 353,
+      "forks": 26,
+      "open_issues": 0,
+      "size_kb": 60554,
+      "language": "C++",
+      "created": "2020-10-22",
+      "updated": "2026-12-06",
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "commits_30d": 1,
+      "commits_90d": 15,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2121928703701659710"
+      ],
+      "fetched_at": "2026-12-18T20:09:19.283925+00:00",
+      "path": "entries/other/paladin-t-bitty.md",
+      "summary": "Luaで2Dゲームを作成できるオープンソースのエンジン兼フレームワーク。コード・画像・マップなどのエディターと、ブレークポイント、変数確認、ステップ実行、コールスタック確認に対応するデバッガーを内蔵。READMEでは、Windows、MacOS、Linux、HTML（WebAssembly）向けのスタンドアロンバイナリ"
+    },
+    {
       "name": "NBLM2PPTX",
       "genre": "other",
       "url": "https://github.com/laihenyi/NBLM2PPTX",
@@ -102424,6 +102546,37 @@
       "fetched_at": "2026-12-16T18:46:10.202066+00:00",
       "path": "entries/video-gen/hruiccc-ruic-pixel-explainer.md",
       "summary": "公式READMEでは、口播文案（一句一行）から、配音付きの20秒級MP4（1920×1080、30fps）、編集可能な工程、キーフレームを生成するパイプラインとして説明されている。コード描画ルートでは、Canvas上でシーンや字幕を時間に応じて描き、逐フレームで出力する。画像生成ルートでは、参照画像からキャラクター素材"
+    },
+    {
+      "name": "Chaojifeng Video Content Creator",
+      "genre": "video-gen",
+      "url": "https://github.com/mileson/chaojifeng-video-content-creator",
+      "repo": "mileson/chaojifeng-video-content-creator",
+      "license": "MIT",
+      "stars": 120,
+      "language": "HTML",
+      "created": "2026-11-12",
+      "updated": "2026-11-12",
+      "forks": 24,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 4319,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121928732235460756"
+      ],
+      "fetched_at": "2026-12-18T20:10:53.606233+00:00",
+      "path": "entries/video-gen/mileson-chaojifeng-video-content-creator.md",
+      "summary": "公式READMEによると、Agent Skills対応のコーディングAgentに導入し、企画・調査・台本・絵コンテ・素材監査・音声の文字起こしと整音・字幕・特效粗剪・公開用パッケージ作成を段階的に行うためのSkill。各段階に成果物があり、途中の段階から開始できる。READMEは148個のHTML/GSAP特效を挙げ、"
     },
     {
       "repo": "Win-Hao/music-mv",
