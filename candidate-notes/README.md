@@ -117,6 +117,8 @@
   - 提案された種別と配布先を確認できませんでした。
 - [X: nauhAIJP の投稿](https://x.com/nauhAIJP/status/2133849854522912771)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121894046344036766)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic>。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2120921964164567225)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: lucas_r_senchal の投稿](https://x.com/lucas_r_senchal/status/2120507689738387680)
