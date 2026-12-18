@@ -1,5 +1,5 @@
 {
-  "count": 3648,
+  "count": 3649,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18339,6 +18339,24 @@
       ],
       "fetched_at": "2026-12-09T22:43:00.286568+00:00",
       "path": "articles/2026-11-10-author-anthropic-ipo-2026-11-10-preliminary-prospectus.md"
+    },
+    {
+      "name": "Antigravityの場面別スラッシュコマンドまとめ",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2119007018048704541",
+      "published": "2026-11-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者による翻訳・要約と利用上の評価を含む。コマンドの公式な説明は確認できた範囲で公式資料に照合したが、投稿内の手順全体の実用性・再現性は独立確認していない。/boostを使う際の「コードを変更しない」という指示は投稿者の使い方の提案であり、動作保証ではない。",
+      "type": "article",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/tetumemo/status/2121892085628559842"
+      ],
+      "fetched_at": "2026-12-18T09:19:25.065891+00:00",
+      "path": "articles/2026-11-07-author-antigravity.md"
     },
     {
       "name": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
