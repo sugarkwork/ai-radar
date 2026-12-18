@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3689 件 — リポジトリ 2589, リンク集 169, 記事 638, モデル 277, プロンプト 16 / ⚑ 要確認 3222 件
+収録 3690 件 — リポジトリ 2590, リンク集 169, 記事 638, モデル 277, プロンプト 16 / ⚑ 要確認 3223 件
 
-## リポジトリ（2589）
+## リポジトリ（2590）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1198,7 +1198,7 @@
 | [Leash](entries/coding-agent/cmaintz-leash.md) ⚑ | 0 | 0 | 週次 | 18 | 2026-11-21 | 2026-11-23 | 2026-12-18 | MIT |
 | [grok-x](entries/coding-agent/stat-guy-grok-x.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-19 | 2026-11-23 | 2026-12-18 | unknown |
 
-### エージェント基盤・スキル集（270）
+### エージェント基盤・スキル集（271）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1395,6 +1395,7 @@
 | [AntiFox](entries/agent-framework/antifox-ai-antifox.md) ⚑ | 928 | 595 | 週次 | 16 | 2026-11-23 | 2026-11-28 | 2026-12-18 | AGPL-3.0 |
 | [OpenAmika](entries/agent-framework/zeekk0-openamika.md) ⚑ | 876 | 123 | 毎日 | 29 | 2026-12-13 | 2026-12-18 | 2026-12-18 | unknown |
 | [Nakama](entries/agent-framework/ahmadrosid-nakama.md) ⚑ | 843 | 151 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-18 | MIT |
+| [BookLeme](entries/agent-framework/bookleme-bookleme.md) ⚑ | 816 | 5 | 毎日 | 32 | 2026-11-28 | 2026-12-18 | 2026-12-18 | MIT |
 | [Facade Code](entries/agent-framework/y5ez3g-facadecode.md) ⚑ | 785 | 58 | 毎日 | 100+ | 2026-12-14 | 2026-12-17 | 2026-12-18 | MIT |
 | [Grok Bot Field Notes](entries/agent-framework/unicodef1wn-grokbot-field-notes.md) | 728 | 104 | 月次 | 0 | 2026-09-20 | 2026-11-23 | 2026-12-18 | MIT |
 | [Phone Use](entries/agent-framework/lxe-phoneuse.md) ⚑ | 700 | 67 | 毎日 | 100+ | 2026-11-15 | 2026-11-22 | 2026-12-18 | MIT |
@@ -4806,6 +4807,7 @@
 - [AntiFox](entries/agent-framework/antifox-ai-antifox.md) — unverified / READMEの説明にある機能や効果は独立検証していません。実際の対象で利用するには、明示的なテスト許可が必要です。
 - [OpenAmika](entries/agent-framework/zeekk0-openamika.md) — unverified / READMEの手順に沿った実機での導入・動作は独立に確認していません。OpenRouter利用時に何がPC外へ送信されるか、ローカルモードの通信条件、OpenRouterの料金・利用上限はこの資料の提示範囲だけでは独立に検証できません。 GitHub APIでライセンスを確認できていません。
 - [Nakama](entries/agent-framework/ahmadrosid-nakama.md) — unverified / READMEによると、Dockerのリセット手順はデータを破棄し、ポート4310を公開する無関係なコンテナも削除する。実行前に影響範囲を確認すること。
+- [BookLeme](entries/agent-framework/bookleme-bookleme.md) — unverified / 実用性や再現性は独立確認していません。README記載の273ページ中国語書籍の指標・対話回帰結果はプロジェクト側の報告であり、独立実測とは確認していません。書籍の公開配布には権利確認と追加指定が必要とREADMEに記載されています。
 - [Facade Code](entries/agent-framework/y5ez3g-facadecode.md) — unverified / メモリ使用量、100台以上での動作安定性、ダウンロード容量などの性能値はREADMEに記載された作者側の主張で、独立した測定結果ではありません。
 - [Phone Use](entries/agent-framework/lxe-phoneuse.md) — unverified / 一次資料で未確認: 技術背景・有効性・実行条件。
 - [Claude AI Music Skills](entries/agent-framework/bitwize-music-studio-claude-ai-music-skills.md) — unverified / Suno MCPを使う生成はプランのクレジットを消費し、ビジュアル機能には有料プランが必要とREADMEに記載。Codex対応は実験的で、多くのスキルがClaude Codeを前提とする。

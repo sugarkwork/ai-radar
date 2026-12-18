@@ -1,5 +1,5 @@
 {
-  "count": 3689,
+  "count": 3690,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14307,6 +14307,37 @@
       "last_release_at": "2026-11-20",
       "path": "entries/agent-framework/ahmadrosid-nakama.md",
       "summary": "チーム向けのAIエージェント基盤。ダッシュボードでエージェントとチャットでき、各エージェントは個別のプロンプトファイル、ツール、スキル、メモリを持つ。Telegram、WhatsApp、Discord、Slack、Composioとの連携をREADMEが案内している。出典: https://github.com/ahm"
+    },
+    {
+      "name": "BookLeme",
+      "genre": "agent-framework",
+      "url": "https://github.com/bookleme/bookleme",
+      "repo": "bookleme/bookleme",
+      "license": "MIT",
+      "stars": 816,
+      "language": "Python",
+      "created": "2026-11-09",
+      "updated": "2026-11-28",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 32,
+      "commit_cadence": "daily",
+      "commits_90d": 44,
+      "size_kb": 3050,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性や再現性は独立確認していません。README記載の273ページ中国語書籍の指標・対話回帰結果はプロジェクト側の報告であり、独立実測とは確認していません。書籍の公開配布には権利確認と追加指定が必要とREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121938516296740996"
+      ],
+      "fetched_at": "2026-12-18T22:16:05.055281+00:00",
+      "path": "entries/agent-framework/bookleme-bookleme.md",
+      "summary": "READMEでは、書籍等を「knowledge_pack」（構造化知識）または「behavior_skill」（手順・状態機械などを含むAgent Skill）に変換すると説明しています。PDF、EPUB、DOCX、MD、HTML、RTF、MOBIを入力形式として列挙し、Python標準ライブラリのみを使用するとしてい"
     },
     {
       "name": "Facade Code",
