@@ -1,5 +1,5 @@
 {
-  "count": 3668,
+  "count": 3672,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -86057,6 +86057,37 @@
       "summary": "ブラシ、消しゴム、塗りつぶし、スポイト、図形、選択範囲の変形などを使ったピクセルアート編集、レイヤーとフレームによるアニメーション編集、PNG・GIF・スプライトシートへの書き出しに対応。組み込みMCPサーバーとターミナルを通じてAIエージェントが編集セッションを開始し、操作をプレビューして共有のUndo履歴に変更を確"
     },
     {
+      "name": "OpenLumara Adventure Games Module",
+      "genre": "other",
+      "url": "https://github.com/Rose22/openlumara-adventure-games-module",
+      "repo": "Rose22/openlumara-adventure-games-module",
+      "license": "AGPL-3.0",
+      "stars": 9,
+      "language": "JavaScript",
+      "created": "2026-11-13",
+      "updated": "2026-11-29",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 32,
+      "size_kb": 479643,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121907567899152711"
+      ],
+      "fetched_at": "2026-12-18T15:12:39.026869+00:00",
+      "path": "entries/other/rose22-openlumara-adventure-games-module.md",
+      "summary": "READMEは、OpenLumara向けの没入型テキストアドベンチャーゲームを提供し、効果音、音楽、天候、空、シェーダーなどを含むアセットパックに対応すると説明しています。独自のアセットパックも作成できるとしています。"
+    },
+    {
       "name": "Haas Dictation",
       "genre": "other",
       "url": "https://github.com/foxn2000/haas-dictation",
@@ -95457,6 +95488,37 @@
       "summary": "Windows上のテキストを読み上げるデスクトップアプリ。直接入力したテキストの読み上げ、選択範囲の読み上げホットキー、コピー時の自動読み上げに対応するとREADMEに記載されています。オンライン音声と、Piper・Kokoroのオフライン音声を提供し、オフライン限定のプライバシーモードもあります。これらはREADME"
     },
     {
+      "name": "Tontaube",
+      "genre": "tts-audio",
+      "url": "https://github.com/craitech/tontaube",
+      "repo": "craitech/tontaube",
+      "license": "Apache-2.0",
+      "stars": 44,
+      "language": "C++",
+      "created": "2026-08-26",
+      "updated": "2026-12-09",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 32907,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのQuick startにあるAPI URLは取得資料で伏せられており、リクエスト例をそのまま実行するためのURLは確認できない。性能値はREADME記載の作者側の報告で、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121907822761750795"
+      ],
+      "fetched_at": "2026-12-18T15:14:01.673078+00:00",
+      "path": "entries/tts-audio/craitech-tontaube.md",
+      "summary": "READMEでは、Tontaube V1.1を音声合成モデルとして説明し、音声クローニング、長文音声生成、低遅延ストリーミングに対応するとしています。推論サーバーを提供し、4-bitモデルとフル精度モデルを別途配布しています。性能値はREADMEに記載された作者側の報告です。"
+    },
+    {
       "name": "Magic-Voice AI",
       "genre": "tts-audio",
       "url": "https://github.com/DjibrilM/MagicVoiceAI",
@@ -96350,6 +96412,54 @@
       "signup_required": "unknown",
       "path": "links/tts-audio/https-soundcloud.com.md",
       "summary": "SoundCloudの音楽配信プラットフォームを紹介するリンク。"
+    },
+    {
+      "name": "TontaubeV1.1",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/TontaubeAI/TontaubeV1.1",
+      "model": "TontaubeAI/TontaubeV1.1",
+      "license": "other",
+      "downloads": 242,
+      "likes": 14,
+      "created": "2026-11-10",
+      "updated": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語対応は一次資料で確認できない。ライセンスはTontaube Community Model License 1.0で、適用対象ファイルはCOVERED_FILES.mdに定められている。第三者由来のファイルには別ライセンスも適用されるため、利用前に対象ファイルと条件を確認すること。",
+      "type": "model",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121907822761750795"
+      ],
+      "fetched_at": "2026-12-18T15:14:49Z",
+      "path": "models/tts-audio/tontaubeai-tontaubev1.1.md",
+      "summary": "モデルカードは、参照音声による声のクローン、長文生成、WAV生成、MP3またはOpusのストリーミング、および話速・間・ピッチなど5項目の調整機能を記載している。これらは作者による機能説明であり、独立した性能評価ではない。カードは英語の読み上げ評価が声の類似性、全般的な音質、多言語品質、長文の連続性、ストリーミング品質"
+    },
+    {
+      "name": "TontaubeV1.1-int4",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/TontaubeAI/TontaubeV1.1-int4",
+      "model": "TontaubeAI/TontaubeV1.1-int4",
+      "license": "other",
+      "downloads": 839,
+      "likes": 52,
+      "created": "2026-11-10",
+      "updated": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは Tontaube Community Model License 1.0 で、オープンソースライセンスではない。モデルカードの手順は推論サーバー v1.4.1 を指定する一方、公式GitHub READMEは v1.0.0 のリリースを対象とし、異なる環境要件を記載している。対象リリースを混在させないこと。",
+      "type": "model",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121907822761750795"
+      ],
+      "fetched_at": "2026-12-18T15:14:43Z",
+      "path": "models/tts-audio/tontaubeai-tontaubev1.1-int4.md",
+      "summary": "配布者は表現豊かな音声合成、音声クローニング、長文生成、低遅延ストリーミング向けの多言語TTSとして説明している。4-bit版で、NVIDIA Ampere以降のbf16対応GPUまたは条件を満たすx86-64 Linux CPUでの実行を記載。生成ではテキストの欠落・反復・改変や早期／遅延終了が起こり得ると明記されて"
     },
     {
       "name": "ZONOS3-Mini GGUF 既定音声の設定と話者ID一覧",
