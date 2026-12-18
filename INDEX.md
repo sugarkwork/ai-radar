@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3690 件 — リポジトリ 2590, リンク集 169, 記事 638, モデル 277, プロンプト 16 / ⚑ 要確認 3223 件
+収録 3693 件 — リポジトリ 2593, リンク集 169, 記事 638, モデル 277, プロンプト 16 / ⚑ 要確認 3226 件
 
-## リポジトリ（2590）
+## リポジトリ（2593）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（783）
+### その他（786）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -177,6 +177,7 @@
 | [PlayCanvas Engine](entries/other/playcanvas-engine.md) ⚑ | 17,274 | 2,054 | 毎日 | 100+ | 2026-11-11 | 2026-11-11 | 2026-12-18 | MIT |
 | [A Programmer's Guide to English](entries/other/yujiangshui-a-programmers-guide-to-english.md) ⚑ | 17,160 | 1,579 | 停滞 | 0 | 2023-01-28 | 2026-12-09 | 2026-12-18 | unknown |
 | [vphone-cli](entries/other/lakr233-vphone-cli.md) | 17,117 | 2,000 | 毎日 | 100+ | 2026-11-26 | 2026-11-30 | 2026-12-18 | MIT |
+| [Cloud Mail](entries/other/maillab-cloud-mail.md) ⚑ | 17,055 | 25,086 | 週次 | 11 | 2026-12-10 | 2026-12-18 | 2026-12-18 | MIT |
 | [claude-obsidian](entries/other/agricidaniel-claude-obsidian.md) ⚑ | 16,718 | 1,637 | 月次 | 0 | 2026-10-25 | 2026-11-23 | 2026-12-18 | MIT |
 | [social-auto-upload](entries/other/dreammis-social-auto-upload.md) ⚑ | 16,605 | 2,814 | 週次 | 16 | 2026-10-22 | 2026-11-16 | 2026-12-18 | MIT |
 | [ArduPilot](entries/other/ardupilot-ardupilot.md) ⚑ | 16,428 | 21,872 | 毎日 | 100+ | 2026-11-25 | 2026-11-25 | 2026-12-18 | GPL-3.0 |
@@ -461,6 +462,7 @@
 | [Obsidian Help](entries/other/obsidianmd-obsidian-help.md) ⚑ | 2,046 | 549 | 毎日 | 51 | 2026-11-26 | 2026-11-26 | 2026-12-18 | unknown |
 | [Ultimate English Vocabulary Vault](entries/other/lilinji-english.md) ⚑ | 2,027 | 370 | 停滞 | 0 | 2026-09-23 | 2026-12-03 | 2026-12-18 | unknown |
 | [ESP3D 3.1](entries/other/luc-github-esp3d.md) ⚑ | 2,015 | 503 | 週次 | 12 | 2026-12-01 | 2026-12-02 | 2026-12-18 | GPL-3.0 |
+| [题了个题 · StudyOnTV](entries/other/chadyi-studyontv.md) ⚑ | 2,006 | 452 | 毎日 | 100+ | 2026-12-13 | 2026-12-18 | 2026-12-18 | unknown |
 | [awesome-reverse-engineering](entries/other/morluto-awesome-reverse-engineering.md) | 1,991 | 440 | 毎日 | 99 | 2026-11-09 | 2026-11-09 | 2026-12-18 | CC0-1.0 |
 | [Snippai](entries/other/xytom-snippai.md) ⚑ | 1,959 | 134 | 停滞 | 0 | 2026-11-21 | 2026-11-28 | 2026-12-18 | AGPL-3.0 |
 | [Ac-Wiki](entries/other/ac-wiki-ac-wiki.md) ⚑ | 1,953 | 110 | 月次 | 0 | 2026-10-28 | 2026-12-12 | 2026-12-18 | MIT |
@@ -473,6 +475,7 @@
 | [Pokemon Auto Chess](entries/other/keldaancommunity-pokemonautochess.md) ⚑ | 1,852 | 581 | 毎日 | 100+ | 2026-11-18 | 2026-11-18 | 2026-12-18 | GPL-3.0 |
 | [Butano](entries/other/gvaliente-butano.md) ⚑ | 1,851 | 149 | 週次 | 4 | 2026-12-11 | 2026-12-15 | 2026-12-18 | Zlib |
 | [ESP32-CAM_MJPEG2SD](entries/other/s60sc-esp32-cam_mjpeg2sd.md) ⚑ | 1,822 | 384 | 毎日 | 39 | 2026-12-16 | 2026-12-18 | 2026-12-18 | AGPL-3.0 |
+| [TVBox Desktop](entries/other/hgtuj5688-tvbox-desktop.md) ⚑ | 1,818 | 211 | 月次 | 2 | 2026-12-12 | 2026-12-18 | 2026-12-18 | MIT |
 | [Qwen-SVG](entries/other/qwenlm-qwen-svg.md) ⚑ | 1,784 | 63 | 週次 | 18 | 2026-12-11 | 2026-12-11 | 2026-12-18 | unknown |
 | [IngeTrazo](entries/other/ingelibre-ingetrazo.md) ⚑ | 1,771 | 292 | 毎日 | 100+ | 2026-12-18 | 2026-12-18 | 2026-12-18 | GPL-3.0 |
 | [WordsFunny](entries/other/stevesuv-remix-words-funny.md) ⚑ | 1,770 | 228 | 月次 | 0 | 2026-10-13 | 2026-12-14 | 2026-12-18 | unknown |
@@ -6577,6 +6580,7 @@
 - [Marlin 3D Printer Firmware](entries/other/marlinfirmware-marlin.md) — unverified / READMEではこの2.1 Bugfix Branchを「Not for production use. Use with caution!」と説明している。対象ハードウェア用の設定ファイルと互換性のあるブランチが必要。
 - [PlayCanvas Engine](entries/other/playcanvas-engine.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [A Programmer's Guide to English](entries/other/yujiangshui-a-programmers-guide-to-english.md) — unverified / README上でライセンスを確認できず、測定データでもライセンスは不明。利用条件は要確認。作者の学習成果や推奨方法は本人の記述であり、独立検証された効果ではない。 GitHub APIでライセンスを確認できていません。
+- [Cloud Mail](entries/other/maillab-cloud-mail.md) — unverified / README記載の機能・構成を確認。実際のデプロイや動作、費用、各機能の実用性は未確認。
 - [claude-obsidian](entries/other/agricidaniel-claude-obsidian.md) — unverified / 理由未記入
 - [social-auto-upload](entries/other/dreammis-social-auto-upload.md) — unverified / 対応表は開発元の記載。実アカウントでのログイン、投稿成功率、定時公開、処理時間、各サービスの規約適合性は未検証。最新リリースのタグは確認済みだが、公開年とタイムゾーンを含む日時は未確認。
 - [ArduPilot](entries/other/ardupilot-ardupilot.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
@@ -6838,6 +6842,7 @@
 - [Obsidian Help](entries/other/obsidianmd-obsidian-help.md) — unverified / ライセンスはGitHub APIの取得値でunknown。 GitHub APIでライセンスを確認できていません。
 - [Ultimate English Vocabulary Vault](entries/other/lilinji-english.md) — unverified / 収録語彙の件数や品質、各ファイルの内容は独立確認していない。READMEには960冊以上などの配布者による説明がある。リポジトリのlicenseは取得済みメタデータ上unknownで、README内にはCC BY-NC-SA 4.0の表示があるため、利用前にライセンス適用範囲を確認すること。 GitHub APIでライセンスを確認できていません。
 - [ESP3D 3.1](entries/other/luc-github-esp3d.md) — unverified / 一次資料で未確認: 有効性・依存関係。
+- [题了个题 · StudyOnTV](entries/other/chadyi-studyontv.md) — unverified / READMEのバッジは「Personal Use Only」と示すが、ライセンス本文は確認できていないため、利用・再配布条件の詳細は不明。README記載の機能や対応条件は実機で独立検証していない。 GitHub APIでライセンスを確認できていません。
 - [Snippai](entries/other/xytom-snippai.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [Ac-Wiki](entries/other/ac-wiki-ac-wiki.md) — unverified / README节选未包含完整文档，具体内容准确性、网站功能及隐私声明未独立核实。
 - [Universal Installer](entries/other/pass-with-high-score-universal-installer.md) — unverified / 一次資料で未確認: 有効性。
@@ -6849,6 +6854,7 @@
 - [Pokemon Auto Chess](entries/other/keldaancommunity-pokemonautochess.md) — unverified / READMEはThe Pokémon Companyの権利を明記し、同社の要請で公開終了となる可能性を述べている。外部サービスの認証情報を自分で用意する必要があり、権利者の許諾や配布継続状況はREADMEから確認できない。
 - [Butano](entries/other/gvaliente-butano.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [ESP32-CAM_MJPEG2SD](entries/other/s60sc-esp32-cam_mjpeg2sd.md) — unverified / READMEに記載された機能・性能・手順は作者の説明です。独立した動作確認や実用上の再現性は未確認です。
+- [TVBox Desktop](entries/other/hgtuj5688-tvbox-desktop.md) — unverified / 公開ソースの稼働状況や再生可能性、記載された動作・自検結果は独立確認していない。配布元や各ソースの継続性も未確認。
 - [Qwen-SVG](entries/other/qwenlm-qwen-svg.md) — unverified / READMEではライセンスとモデルの実行条件が確認できません。掲載されたサンプル手順はSVGをブラウザーで開くもので、モデルによる生成手順や実用性は確認できていません。 GitHub APIでライセンスを確認できていません。
 - [IngeTrazo](entries/other/ingelibre-ingetrazo.md) — unverified / 投稿者は地理参照サイト上での作図、ベースマップタイル、地形、測量点、写真測量メッシュの読み込みを説明しているが、提供されたREADME部分ではこれらを確認できない。実用・再現性は独立確認していない。
 - [WordsFunny](entries/other/stevesuv-remix-words-funny.md) — unverified / ライセンスは投稿でMITと述べられているが、取得したREADMEには記載がなく、API計測でも不明。配布語彙データの出所・利用条件はREADMEから確認できないため、商用利用条件も不明。 GitHub APIでライセンスを確認できていません。

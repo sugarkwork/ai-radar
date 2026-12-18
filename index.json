@@ -1,5 +1,5 @@
 {
-  "count": 3690,
+  "count": 3693,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -68206,6 +68206,37 @@
       "summary": "Apple Silicon Mac上で、AppleのVirtualization.frameworkとPCC research virtual machinesを使ってiOSを動かす。READMEでは、セキュリティ調査、リバースエンジニアリング、デバッグ向けとしている。"
     },
     {
+      "name": "Cloud Mail",
+      "genre": "other",
+      "url": "https://github.com/maillab/cloud-mail",
+      "repo": "maillab/cloud-mail",
+      "license": "MIT",
+      "stars": 17055,
+      "language": "JavaScript",
+      "created": "2025-04-24",
+      "updated": "2026-12-10",
+      "forks": 25086,
+      "open_issues": 131,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 77,
+      "size_kb": 32502,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・構成を確認。実際のデプロイや動作、費用、各機能の実用性は未確認。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2121939556211773589"
+      ],
+      "fetched_at": "2026-12-18T23:15:46.767997+00:00",
+      "path": "entries/other/maillab-cloud-mail.md",
+      "summary": "Cloudflare Workers上にメールサービスを構築するプロジェクト。READMEでは、メール送受信、Cloudflare EmailまたはResend経由の送信、添付ファイルのR2保存、Telegram等への受信通知、APIによるユーザー一括生成やメール検索、Workers AIによるメール内認証コードの認識"
+    },
+    {
       "repo": "AgriciDaniel/claude-obsidian",
       "name": "claude-obsidian",
       "genre": "other",
@@ -77041,6 +77072,37 @@
       "summary": "READMEでは、ESP8266/ESP8285およびESP32（original、pico、S2、S3、C3、C6）向けに、3Dプリンター、サンドテーブル、CNCで使用するファームウェアと説明されている。"
     },
     {
+      "name": "题了个题 · StudyOnTV",
+      "genre": "other",
+      "url": "https://github.com/chadyi/StudyOnTV",
+      "repo": "chadyi/StudyOnTV",
+      "license": "unknown",
+      "stars": 2006,
+      "language": "Kotlin",
+      "created": "2026-11-01",
+      "updated": "2026-12-13",
+      "forks": 452,
+      "open_issues": 14,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 32700,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのバッジは「Personal Use Only」と示すが、ライセンス本文は確認できていないため、利用・再配布条件の詳細は不明。README記載の機能や対応条件は実機で独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2121940168542466158"
+      ],
+      "fetched_at": "2026-12-18T23:16:50.212176+00:00",
+      "path": "entries/other/chadyi-studyontv.md",
+      "summary": "公式READMEによると、Android 5.0以降のテレビ・スマートフォン・タブレットで、学習問題への回答後に利用時間を解放する仕組みを提供する。TV版はリモコン操作、スマートフォン・タブレット版はタッチ・手書き・音声入力に対応すると説明されている。保護者は同一Wi-Fi内のブラウザーから問題集やルールを管理できる。"
+    },
+    {
       "repo": "morluto/awesome-reverse-engineering",
       "name": "awesome-reverse-engineering",
       "genre": "other",
@@ -77413,6 +77475,37 @@
       "fetched_at": "2026-12-18T08:17:29.983955+00:00",
       "path": "entries/other/s60sc-esp32-cam_mjpeg2sd.md",
       "summary": "公式READMEでは、ESP32/ESP32S3と対応カメラでJPEGフレームをAVIとしてSDカードに記録し、ブラウザーへMJPEGストリームとして再生するアプリと説明されています。カメラによる動体検知、PIR・レーダー・加速度センサーによる録画開始、連続録画、I2S/PDMマイクの音声記録、MQTTとHome As"
+    },
+    {
+      "name": "TVBox Desktop",
+      "genre": "other",
+      "url": "https://github.com/hgtuj5688/tvbox-desktop",
+      "repo": "hgtuj5688/tvbox-desktop",
+      "license": "MIT",
+      "stars": 1818,
+      "language": "TypeScript",
+      "created": "2026-09-27",
+      "updated": "2026-12-12",
+      "forks": 211,
+      "open_issues": 16,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 5919,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開ソースの稼働状況や再生可能性、記載された動作・自検結果は独立確認していない。配布元や各ソースの継続性も未確認。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2121940843577905398"
+      ],
+      "fetched_at": "2026-12-18T23:16:49.380693+00:00",
+      "path": "entries/other/hgtuj5688-tvbox-desktop.md",
+      "summary": "READMEでは、Windows向けのTVBox設定対応クライアントとして、設定源の管理、複数サイトの検索とカテゴリ閲覧、詳細・選集、内蔵プレーヤー、外部プレーヤー起動、m3u/txt形式のライブ配信、收藏と視聴履歴を説明している。これらはREADME記載の機能説明であり、独立した動作確認ではない。"
     },
     {
       "name": "Qwen-SVG",
