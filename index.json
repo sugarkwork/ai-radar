@@ -1,5 +1,5 @@
 {
-  "count": 3621,
+  "count": 3623,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13988,6 +13988,37 @@
       "fetched_at": "2026-11-28T00:15:50.605082+00:00",
       "path": "entries/agent-framework/antifox-ai-antifox.md",
       "summary": "READMEによると、planner・worker・mainagentによる多エージェント構成で、認可済みの対象について偵察、攻撃面の発見、利用検証、脆弱性記録、レポート作成を行います。利用時のリクエストとレスポンスを記録し、脆弱性の再現手順に関連付ける機能、MITM通信記録、HITLによる介入、知識ベース検索、簡体字"
+    },
+    {
+      "name": "OpenAmika",
+      "genre": "agent-framework",
+      "url": "https://github.com/zeekk0/OpenAmika",
+      "repo": "zeekk0/OpenAmika",
+      "license": "unknown",
+      "stars": 876,
+      "language": "Python",
+      "created": "2026-11-03",
+      "updated": "2026-12-13",
+      "forks": 123,
+      "open_issues": 2,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5054,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの手順に沿った実機での導入・動作は独立に確認していません。OpenRouter利用時に何がPC外へ送信されるか、ローカルモードの通信条件、OpenRouterの料金・利用上限はこの資料の提示範囲だけでは独立に検証できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/dextune/status/2121868301890736566"
+      ],
+      "fetched_at": "2026-12-18T01:20:42.773692+00:00",
+      "path": "entries/agent-framework/zeekk0-openamika.md",
+      "summary": "READMEはOpenAmikaを、Live2Dキャラクターとの音声・テキスト会話と長期記憶を備えるデスクトップAIコンパニオンとして説明しています。OpenRouterまたはローカルOllamaモデルを使う構成が記載されています。READMEの説明によると、OpenRouter利用時は会話の文字起こし、必要な記憶、カ"
     },
     {
       "name": "Nakama",
@@ -51662,6 +51693,25 @@
       "amplifiers": [],
       "path": "links/link-service/tripo3d-ai.md",
       "summary": "テキストまたは画像から3Dモデルを生成するオンラインサービス。ゲーム素材、EC の商品画像、3Dプリント、映像のプリビズなどを想定している。"
+    },
+    {
+      "name": "TwitterVideoDownloader.com",
+      "genre": "link-service",
+      "url": "https://twittervideodownloader.com/",
+      "pricing": "free",
+      "pricing_detail": "公式サイトは無料と記載。ダウンロード前に短い広告が表示される場合がある。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2121866792033468773"
+      ],
+      "fetched_at": "2026-12-18T00:00:00Z",
+      "path": "links/link-service/twittervideodownloader.com-twittervideodownloader.com.md",
+      "summary": "公式サイトが提供する、Twitter/Xの投稿に埋め込まれた動画・GIFを保存するウェブツール。"
     },
     {
       "name": "Wedoflow",
