@@ -1,5 +1,5 @@
 {
-  "count": 3620,
+  "count": 3621,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6464,6 +6464,37 @@
       "fetched_at": "2026-11-24T04:31:11.312769+00:00",
       "path": "entries/3d-motion/tpc2233-comfyui-tp-mldepthpro2.md",
       "summary": "Depth Pro 2を使うComfyUIノードを提供する。READMEはDepth Pro 2を、シャープで時間方向に一貫したメートル単位の単眼深度推定として説明している。モデルサイズH+は872M、Lは334Mパラメータと記載。"
+    },
+    {
+      "name": "VRM InstantHMR",
+      "genre": "3d-motion",
+      "url": "https://github.com/camenduru/VRMInstantHMR",
+      "repo": "camenduru/VRMInstantHMR",
+      "license": "unknown",
+      "stars": 10,
+      "language": "JavaScript",
+      "created": "2026-11-11",
+      "updated": "2026-11-14",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 33,
+      "size_kb": 5761,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得済みリポジトリ情報でunknown。利用条件は確認できない。READMEに記載された手順・機能の実機での動作や再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2121864278013591923"
+      ],
+      "fetched_at": "2026-12-18T01:14:57.770474+00:00",
+      "path": "entries/3d-motion/camenduru-vrminstanthmr.md",
+      "summary": "READMEでは、動画またはカメラ映像を入力し、InstantHMRによるリアルタイム3D身体再構成を使ってVRMアバターを動かす小規模な単体アプリと説明されている。ページ上で入力の選択、VRMの読み込み、動作追従、足の接地補正、複数方式のスムージングを設定できる。これらはREADMEの説明であり、独立した実機検証結果"
     },
     {
       "repo": "fletcherholt/3dmodel-skill",
