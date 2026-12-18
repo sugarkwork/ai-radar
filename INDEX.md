@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3641 件 — リポジトリ 2553, リンク集 168, 記事 634, モデル 270, プロンプト 16 / ⚑ 要確認 3177 件
+収録 3645 件 — リポジトリ 2554, リンク集 168, 記事 636, モデル 271, プロンプト 16 / ⚑ 要確認 3181 件
 
-## リポジトリ（2553）
+## リポジトリ（2554）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（770）
+### その他（771）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -467,6 +467,7 @@
 | [Obsidian Importer](entries/other/obsidianmd-obsidian-importer.md) ⚑ | 1,854 | 287 | 週次 | 13 | 2026-11-12 | 2026-11-26 | 2026-12-18 | MIT |
 | [Pokemon Auto Chess](entries/other/keldaancommunity-pokemonautochess.md) ⚑ | 1,852 | 581 | 毎日 | 100+ | 2026-11-18 | 2026-11-18 | 2026-12-18 | GPL-3.0 |
 | [Butano](entries/other/gvaliente-butano.md) ⚑ | 1,851 | 149 | 週次 | 4 | 2026-12-11 | 2026-12-15 | 2026-12-18 | Zlib |
+| [ESP32-CAM_MJPEG2SD](entries/other/s60sc-esp32-cam_mjpeg2sd.md) ⚑ | 1,822 | 384 | 毎日 | 39 | 2026-12-16 | 2026-12-18 | 2026-12-18 | AGPL-3.0 |
 | [Qwen-SVG](entries/other/qwenlm-qwen-svg.md) ⚑ | 1,784 | 63 | 週次 | 18 | 2026-12-11 | 2026-12-11 | 2026-12-18 | unknown |
 | [WordsFunny](entries/other/stevesuv-remix-words-funny.md) ⚑ | 1,770 | 228 | 月次 | 0 | 2026-10-13 | 2026-12-14 | 2026-12-18 | unknown |
 | [Splitting.js](entries/other/shshaw-splitting.md) ⚑ | 1,757 | 74 | 停滞 | 0 | 2024-06-19 | 2026-11-16 | 2026-12-18 | MIT |
@@ -3101,7 +3102,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（270）
+## モデル（271）
 
 ### モデル推論・配信（92）
 
@@ -3572,7 +3573,7 @@
 - **[spybyscript/scyllasband](models/tts-audio/spybyscript-scyllasband.md)** ⚑  free / spybyscript
   - 発話と歌唱をdelivery_modeで切り替えるScylla's Bandの音声重み。14声と発話の多言語・歌唱の英語対応を案内。
 
-### 3D・モーション（13）
+### 3D・モーション（14）
 
 - **[Apple Depth Pro 2 H+ (DepthPro2-H)](models/3d-motion/apple-depthpro2-h.md)** ⚑
   - Appleのモデルカードは、通常のカメラ画像や動画から各ピクセルのメートル単位の深度を推定するモデルと説明している。H+は872Mパラメータ。シャープな物体境界や動画フレーム間の一貫性も説明されているが、これは提供元の説明であり、投稿者の「すごく良い」という評価も独立した比較結果ではない。
@@ -3594,6 +3595,8 @@
   - 時系列 RGB 画像列からカメラ軌跡 (c2w / w2c, [N,4,4]) とフレーム毎のメートル深度を推定する。視覚オドメトリ (VO) と 3D 再構成の研究向け。
 - **[MoGe-2 ViT-L](models/3d-motion/microsoft-moge-2-vitl.md)** ⚑
   - 単眼のオープンドメイン画像から、メートルスケールの3D point mapとdepth map、カメラ内部パラメータを推定する。公式READMEではMoGe-2 ViT-Lを326Mパラメータとして掲載。投稿者は単一画像からpoint map・depth・カメラFOVを1回のforward passで推定すると紹介して
+- **[MoGe-3 ViT-G/14](models/3d-motion/microsoft-moge-3-vitg.md)** ⚑
+  - Microsoftのモデルカードと公式リポジトリは、単一画像からメトリック深度マップ、3Dポイントマップ、法線マップ、カメラ視野角を推定すると説明している。公式リポジトリでは出力にカメラ内部パラメータと有効画素マスクも含まれる。これらは公式資料の機能説明であり、本登録で実機検証した結果ではない。
 - **[Shot Reader v2](models/3d-motion/voyager-so-shot-reader-v2.md)** ⚑
   - 1本の連続した動画ショットを解析し、カメラの高さ・角度・レンズ・移動、手持ち撮影かどうか、人物等の位置や動き、背景セットをJSONのショットシートとして出力する。キャプション、検索タグ、信頼度も含む。モデルカードはBlender等で再構築可能な形式と説明しているが、再構築の品質を保証するものではない。
 - **[UniMate チェックポイント](models/3d-motion/linzhan-unimate.md)**  free / Linzhan Mou ほか（Princeton / UC Berkeley / MIT / NTU）
@@ -3682,9 +3685,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（634）
+## 記事（636）
 
-### 記事（541）
+### 記事（543）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -3759,6 +3762,7 @@
 - **[BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model](articles/2026-11-11-author-botpsy-on-device-personal-assistant-with-a-sub-billion-parameter-agentic-languag.md)** ⚑
 - **[Bring Agentic Coding On-Device with Foundry Local](articles/2026-11-05-author-bring-agentic-coding-on-device-with-foundry-local.md)** ⚑
 - **[Build Live Apps in Cursor](articles/2026-11-05-author-build-live-apps-in-cursor.md)** ⚑
+- **[Build Your Own Workflow Intelligence System With Grok Bot](articles/2026-11-14-author-build-your-own-workflow-intelligence-system-with-grok-bot.md)** ⚑
 - **[Build a Chatbot](articles/2026-11-13-author-build-a-chatbot.md)** ⚑
 - **[Build once, run on any agent: A practical guide to agent skills](articles/2026-11-12-author-build-once-run-on-any-agent-a-practical-guide-to-agent-skills.md)**
 - **[Building World Model Agents for Onchain Games](articles/2026-02-21-author-building-world-model-agents-for-onchain-games.md)** ⚑
@@ -3958,6 +3962,7 @@
 - **[MetaのAIエージェント向けフロンティアモデル「Muse Wonder」発表と公称ベンチマーク](articles/2026-10-13-author-meta-ai-muse-wonder.md)** ⚑
 - **[MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction](articles/2026-11-05-author-metrictrail-revisiting-the-power-of-metric-depth-and-local-optimization-for-long.md)** ⚑
 - **[Microsoft 365の大規模障害まとめ（2026年11月）](articles/2026-11-14-author-microsoft-365-2026-11.md)** ⚑
+- **[Microsoft 365の障害後にGrok Botで補償を申請する手順](articles/2026-11-13-author-microsoft-365-grok-bot.md)** ⚑
 - **[Microsoft confirms Windows activation failures after November updates](articles/2026-11-13-author-microsoft-confirms-windows-activation-failures-after-november-updates.md)** ⚑
 - **[Microsoft’s November 2026 Patch Tuesday addresses 1093 CVEs (CVE-2026-124194)](articles/2026-11-10-author-microsoft-s-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194.md)**
 - **[MiniMax H3 Character Swap Preprocessor Map Fro 0.99 の使い方](articles/2026-11-10-author-minimax-h3-character-swap-preprocessor-map-fro-0.99.md)** ⚑
@@ -4568,6 +4573,7 @@
 - [ISO-GLOW](links/3d-motion/isoglow.dev-iso-glow.md) — unverified / 3D実装（three.js 0.160.0、OrbitControls、正射影のIso view、.glb取り込み、3D作例12点）は配布zip内のSKILL.mdとgallery-3d.html、および投稿動画のフレームで確認した。ただしClaude上で実際に図を生成する再現テストは未実施で、出力品質や.glbの仕上がりは未検証。バージョン番号・変更履歴は公開されておらず、「更新版」の版を特定できない。配布物は14ファイル約455KBで、サイトの「Six text files, about 300 KB」という説明とは一致しない（機能面への影響は不明）。公式GitHubリポジトリは無く、配布はisoglow.devのzip/tar.gz/.skillのみ。
 - [InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image](articles/2026-11-05-author-instanthand-feed-forward-3d-gaussian-splatting-for-animatable-hand-avatar-recons.md) — unverified / 公式実装のREADMEは、改変版diff-gaussian-rasterizationと事前学習済みチェックポイントが非商用研究用途に制限されるため、リポジトリ全体も非商用研究用途のみと記載。
 - [MoGe-2 ViT-L](models/3d-motion/microsoft-moge-2-vitl.md) — unverified / 重みはCC BY-NC-SA 4.0で、非商用・表示・継承条件がある。学習に使われた一部データセットには非商用または研究目的に限る条件があり、利用者は各データセットの規約を確認する必要がある。実機での動作・精度は未確認。
+- [MoGe-3 ViT-G/14](models/3d-motion/microsoft-moge-3-vitg.md) — unverified / 重みはCC BY-NC-SA 4.0で、非商用・表示・継承の条件がある。学習データに含まれる一部データセットには個別の非商用または研究限定条件があるため、利用前に各条件を確認すること。モデルの実用性と再現性は独立確認していない。
 - [Muse×Blender×PLATEAUで作る「日本の名所」3D化リスト](articles/2026-11-07-29meat_ai-muse-blender-plateau.md) — low-quality, unverified / 新規ツール・モデルの提示ではなく、既知の Muse（Metaの個人向けAIエージェント、2026年9月発表）と Blender、国土交通省 PLATEAU を組み合わせた制作ノウハウの一覧。投稿にMuseの一次リンクはない。地名リストと『主役は手作り＋周囲は実データ』という方針は妥当だが、PLATEAUの建物詳細度・収録範囲は地域により異なる。数値・制作時間の検証は無い。引用元は自分の過去作例、会話欄は第三者の作例＋無関係な広告が中心。
 - [Muse・Blender・PLATEAUの大阪城制作実例と生成破綻](articles/2026-11-09-topic-noel_ai_lab-osaka-castle-muse-plateau.md) — unverified / 天守閣が二つに増える生成破綻が見られた。30秒という生成時間は投稿者の申告。PLATEAUデータの出典表示・加工明示が必要。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Möbius：動作理解・生成・編集の統合研究](articles/3d-motion/2026-11-03-mobius-motion-language.md) — unverified / 公式コード公開は内部審査中。プロジェクトページは事前計算した例の閲覧であり自由入力の推論ではない。論文の比較は作者評価、実行や権利条件は未確認。
@@ -4891,6 +4897,7 @@
 - [BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model](articles/2026-11-11-author-botpsy-on-device-personal-assistant-with-a-sub-billion-parameter-agentic-languag.md) — unverified / ベンチマーク値とモデルの効果は記事著者による報告で、今回独立に再現・実測していない。記事は英語を推奨し、中国語・フランス語・ヒンディー語・イタリア語・ポルトガル語・ロシア語・スペイン語で評価したと記載。日本語の対応は記事で確認できない。
 - [Bring Agentic Coding On-Device with Foundry Local](articles/2026-11-05-author-bring-agentic-coding-on-device-with-foundry-local.md) — unverified / llama.cppとの速度差とVRAM別のコンテキスト上限はMicrosoftの報告に基づく。実機での再現、Copilotアプリ全体のオフライン動作、利用プランごとの料金・条件は未確認。
 - [Build Live Apps in Cursor](articles/2026-11-05-author-build-live-apps-in-cursor.md) — unverified / 投稿にある「.env」やsource mapを含む個別の検査対象は、確認した公式記事では明記されていないため記載していない。
+- [Build Your Own Workflow Intelligence System With Grok Bot](articles/2026-11-14-author-build-your-own-workflow-intelligence-system-with-grok-bot.md) — unverified / 手順の実用性と再現性は未確認。記事本文は今回の取得環境から直接開けず、著者の公開記事一覧でタイトルと2026-11-14の掲載日を確認。詳細は入力に含まれる投稿本文と、公開一覧上の紹介に基づく。
 - [Build a Chatbot](articles/2026-11-13-author-build-a-chatbot.md) — unverified / 手順は公式ドキュメントの記載に基づくもので、独立した実機検証はしていません。デモは公式記事でデモ用途と説明されています。料金の具体額は記事内の料金表画像から確認できていません。
 - [Building World Model Agents for Onchain Games](articles/2026-02-21-author-building-world-model-agents-for-onchain-games.md) — unverified / 記事は掲載コードを「foundation, not a finished product」と説明している。コードの実用性・再現性は未確認であり、記事の説明や例示を独立した実測結果として扱わないこと。
 - [CGbox：Blenderアドオン「Lazy Path」の紹介記事](articles/2026-12-16-author-cgbox-blender-lazy-path.md) — unverified / 機能・対応バージョン・価格は記事および作者の商品ページの記載。実用性と再現性は未確認。
@@ -5064,6 +5071,7 @@
 - [MetaのAIエージェント向けフロンティアモデル「Muse Wonder」発表と公称ベンチマーク](articles/2026-10-13-author-meta-ai-muse-wonder.md) — unverified / ベンチマーク値はMetaが掲載した比較結果であり、独立した再現評価ではない。
 - [MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction](articles/2026-11-05-author-metrictrail-revisiting-the-power-of-metric-depth-and-local-optimization-for-long.md) — unverified / 評価結果は著者らが論文で報告したもので、独立した再現確認ではない。
 - [Microsoft 365の大規模障害まとめ（2026年11月）](articles/2026-11-14-author-microsoft-365-2026-11.md) — unverified / 原因の解説には記事著者による推論が含まれる。記事自身も、著者はMicrosoft関係者ではなく障害内容を独自に検証していないと明記している。Microsoftの現在の公開サービス正常性ページでは当時のインシデント詳細を確認できず、特に復旧の連鎖的な仕組みや約36時間という経過は記事内で挙げられた報道・発表の範囲で読む必要がある。
+- [Microsoft 365の障害後にGrok Botで補償を申請する手順](articles/2026-11-13-author-microsoft-365-grok-bot.md) — unverified / 補償を受けられるかは保証されません。投稿者は有料の個人向けプランを対象としており、投稿者の申告した結果や金額は独立確認されていません。実用性・再現性も未確認です。
 - [Microsoft confirms Windows activation failures after November updates](articles/2026-11-13-author-microsoft-confirms-windows-activation-failures-after-november-updates.md) — unverified / 記事は修正が数日以内に提供される見込みと報じていますが、現在の修正提供状況はこの記事から確認できません。Microsoft のサービス通知への直接リンクも記事内で確認できません。
 - [MiniMax H3 Character Swap Preprocessor Map Fro 0.99 の使い方](articles/2026-11-10-author-minimax-h3-character-swap-preprocessor-map-fro-0.99.md) — low-quality, unverified / 記事は結果のばらつきと、低解像度例では細部や顔などがぼやけることを明記しています。 作者は実験的なLoRAと説明しており、掲載例は低解像度プレビューで、結果は動画・参照画像・マーク・生成設定により変わるとしています。実用性と再現性は未確認です。
 - [MiniMax H3の脹脛表現を調整する中間調プロンプトと見下ろしカメラの検証](articles/2026-11-08-author-minimax-h3.md) — unverified / 記事は同一seedでの反復と著者の目視評価に基づく。00023では白動画、縦横比、プロンプトを同時に変更しており、各変更の寄与は分離されていない。他のseed・人物への一般化は未確認。投稿元Xは閲覧できず、記事へのリンク関係は確認できなかった。
@@ -6761,6 +6769,7 @@
 - [Obsidian Importer](entries/other/obsidianmd-obsidian-importer.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Pokemon Auto Chess](entries/other/keldaancommunity-pokemonautochess.md) — unverified / READMEはThe Pokémon Companyの権利を明記し、同社の要請で公開終了となる可能性を述べている。外部サービスの認証情報を自分で用意する必要があり、権利者の許諾や配布継続状況はREADMEから確認できない。
 - [Butano](entries/other/gvaliente-butano.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
+- [ESP32-CAM_MJPEG2SD](entries/other/s60sc-esp32-cam_mjpeg2sd.md) — unverified / READMEに記載された機能・性能・手順は作者の説明です。独立した動作確認や実用上の再現性は未確認です。
 - [Qwen-SVG](entries/other/qwenlm-qwen-svg.md) — unverified / READMEではライセンスとモデルの実行条件が確認できません。掲載されたサンプル手順はSVGをブラウザーで開くもので、モデルによる生成手順や実用性は確認できていません。 GitHub APIでライセンスを確認できていません。
 - [WordsFunny](entries/other/stevesuv-remix-words-funny.md) — unverified / ライセンスは投稿でMITと述べられているが、取得したREADMEには記載がなく、API計測でも不明。配布語彙データの出所・利用条件はREADMEから確認できないため、商用利用条件も不明。 GitHub APIでライセンスを確認できていません。
 - [Splitting.js](entries/other/shshaw-splitting.md) — unverified / 一次資料で未確認: 依存関係・実行条件。

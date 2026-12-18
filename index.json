@@ -1,5 +1,5 @@
 {
-  "count": 3641,
+  "count": 3645,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7247,6 +7247,30 @@
       "fetched_at": "2026-12-15T06:57:30Z",
       "path": "models/3d-motion/microsoft-moge-2-vitl.md",
       "summary": "単眼のオープンドメイン画像から、メートルスケールの3D point mapとdepth map、カメラ内部パラメータを推定する。公式READMEではMoGe-2 ViT-Lを326Mパラメータとして掲載。投稿者は単一画像からpoint map・depth・カメラFOVを1回のforward passで推定すると紹介して"
+    },
+    {
+      "name": "MoGe-3 ViT-G/14",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/microsoft/moge-3-vitg",
+      "model": "microsoft/moge-3-vitg",
+      "license": "cc-by-nc-sa-4.0",
+      "downloads": 0,
+      "likes": 17,
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "重みはCC BY-NC-SA 4.0で、非商用・表示・継承の条件がある。学習データに含まれる一部データセットには個別の非商用または研究限定条件があるため、利用前に各条件を確認すること。モデルの実用性と再現性は独立確認していない。",
+      "type": "model",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/HuggingPapers/status/2133707053235405007"
+      ],
+      "fetched_at": "2026-12-18T08:14:44.207175+00:00",
+      "path": "models/3d-motion/microsoft-moge-3-vitg.md",
+      "summary": "Microsoftのモデルカードと公式リポジトリは、単一画像からメトリック深度マップ、3Dポイントマップ、法線マップ、カメラ視野角を推定すると説明している。公式リポジトリでは出力にカメラ内部パラメータと有効画素マスクも含まれる。これらは公式資料の機能説明であり、本登録で実機検証した結果ではない。"
     },
     {
       "name": "Muse×Blender×PLATEAUで作る「日本の名所」3D化リスト",
@@ -18563,6 +18587,24 @@
       "path": "articles/2026-11-05-author-build-live-apps-in-cursor.md"
     },
     {
+      "name": "Build Your Own Workflow Intelligence System With Grok Bot",
+      "genre": "article",
+      "url": "https://x.com/liam_fallen/status/2121629595703087585",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順の実用性と再現性は未確認。記事本文は今回の取得環境から直接開けず、著者の公開記事一覧でタイトルと2026-11-14の掲載日を確認。詳細は入力に含まれる投稿本文と、公開一覧上の紹介に基づく。",
+      "type": "article",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121891126491656331"
+      ],
+      "fetched_at": "2026-12-18T08:17:41.479503+00:00",
+      "path": "articles/2026-11-14-author-build-your-own-workflow-intelligence-system-with-grok-bot.md"
+    },
+    {
       "name": "Build a Chatbot",
       "genre": "article",
       "url": "https://api-docs.deepseek.com/guides/build_a_chatbot/",
@@ -22132,6 +22174,24 @@
       ],
       "fetched_at": "2026-12-04T11:18:32.940002+00:00",
       "path": "articles/2026-11-14-author-microsoft-365-2026-11.md"
+    },
+    {
+      "name": "Microsoft 365の障害後にGrok Botで補償を申請する手順",
+      "genre": "article",
+      "url": "https://x.com/dabear88/status/2121389417721987568",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "補償を受けられるかは保証されません。投稿者は有料の個人向けプランを対象としており、投稿者の申告した結果や金額は独立確認されていません。実用性・再現性も未確認です。",
+      "type": "article",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121891126491656331"
+      ],
+      "fetched_at": "2026-12-18T08:18:05.179009+00:00",
+      "path": "articles/2026-11-13-author-microsoft-365-grok-bot.md"
     },
     {
       "name": "Microsoft confirms Windows activation failures after November updates",
@@ -76542,6 +76602,37 @@
       "fetched_at": "2026-12-15T08:51:44.183679+00:00",
       "path": "entries/other/gvaliente-butano.md",
       "summary": "Game Boy Advance向けの高水準エンジン。C++コードでスプライト、背景、テキスト、ラスタ効果などを作成・表示できる。独自アセットの取り込みに対応し、アサーション、エミュレーターのログ出力、コードプロファイリング用の開発ツールも備える。READMEは、これらの機能とサンプル・ドキュメントの提供を説明している"
+    },
+    {
+      "name": "ESP32-CAM_MJPEG2SD",
+      "genre": "other",
+      "url": "https://github.com/s60sc/ESP32-CAM_MJPEG2SD",
+      "repo": "s60sc/ESP32-CAM_MJPEG2SD",
+      "license": "AGPL-3.0",
+      "stars": 1822,
+      "language": "C++",
+      "created": "2020-02-06",
+      "updated": "2026-12-16",
+      "forks": 384,
+      "open_issues": 0,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 15950,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・性能・手順は作者の説明です。独立した動作確認や実用上の再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/dextune/status/2121890952164135006"
+      ],
+      "fetched_at": "2026-12-18T08:17:29.983955+00:00",
+      "path": "entries/other/s60sc-esp32-cam_mjpeg2sd.md",
+      "summary": "公式READMEでは、ESP32/ESP32S3と対応カメラでJPEGフレームをAVIとしてSDカードに記録し、ブラウザーへMJPEGストリームとして再生するアプリと説明されています。カメラによる動体検知、PIR・レーダー・加速度センサーによる録画開始、連続録画、I2S/PDMマイクの音声記録、MQTTとHome As"
     },
     {
       "name": "Qwen-SVG",
