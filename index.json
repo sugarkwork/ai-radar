@@ -1,5 +1,5 @@
 {
-  "count": 3680,
+  "count": 3681,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -81915,6 +81915,37 @@
       "fetched_at": "2026-12-02T18:46:27.941828+00:00",
       "path": "entries/other/quantumorb-quantorb.md",
       "summary": "READMEによると、Solanaトークンの上位保有者をスキャンし、実際の流通量に対する保有割合、関連ウォレットの統合表示、関連・新規・送金されたウォレットが現在の流動性に売却した場合の価格シナリオを表示します。Mint・Freeze権限、変更可能なメタデータ、Token-2022の送金手数料、流動性を引き出せる主体も"
+    },
+    {
+      "name": "TheXTech",
+      "genre": "other",
+      "url": "https://github.com/TheXTech/TheXTech",
+      "repo": "TheXTech/TheXTech",
+      "license": "GPL-3.0",
+      "stars": 436,
+      "language": "C++",
+      "created": "2020-02-12",
+      "updated": "2026-12-16",
+      "forks": 52,
+      "open_issues": 338,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 32312,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/dextune/status/2121921159511884259"
+      ],
+      "fetched_at": "2026-12-18T18:19:39.765249+00:00",
+      "path": "entries/other/thextech-thextech.md",
+      "summary": "SMBX 1.3エンジンのC++による継続・移植版として、旧コンテンツを現代のプラットフォームで動かすことを目的にしたクロスプラットフォームのゲームエンジン。READMEは、旧エンジンの互換性を保ち、必要な場合に旧来のバグを再有効化できる互換性フレームワークを説明している。作者の説明では、Moondust Editor"
     },
     {
       "name": "canvas-record",
