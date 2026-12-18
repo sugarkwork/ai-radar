@@ -1,5 +1,5 @@
 {
-  "count": 3673,
+  "count": 3676,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -47651,6 +47651,30 @@
       "signup_required": "unknown",
       "path": "links/image-gen/https-raphael.app.md",
       "summary": "テキストから画像を生成するRaphael AI。一覧では無料・無制限として紹介された。"
+    },
+    {
+      "name": "ShadeNet-5",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/singam96/ShadeNet-5-35M",
+      "model": "singam96/ShadeNet-5-35M",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価数値は作者による23枚のheld-out画像とMarigold-V2擬似ラベルでの報告で、ベンチマーク品質ではないと作者自身が記載。実利用環境での再現性・性能は未確認。",
+      "downloads": 134,
+      "likes": 33,
+      "created": "2026-11-14",
+      "updated": "2026-11-15",
+      "type": "model",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/toyxyz3/status/2121914683787739450"
+      ],
+      "fetched_at": "2026-12-18T17:15:14Z",
+      "path": "models/image-gen/singam96-shadenet-5-35m.md",
+      "summary": "作者のモデルカードによると、1枚のRGB写真からアルベド、相対深度、表面法線の3種のマップを推定する。出力は7チャンネルで、各マップの値域は[-1, 1]。シェーディング出力は含まれない。"
     },
     {
       "name": "SnapRef v2a",
@@ -100766,6 +100790,35 @@
       "summary": "参照画像とプロンプトに、キーボードやマウスの操作信号を組み合わせてゲーム環境の映像を生成する。READMEの推論例では、アクションを33フレームごとに指定し、--action-listと--action-speed-listで操作と移動量を渡す。アクション列を長くして映像を延長できると説明されている。"
     },
     {
+      "name": "OpenStory",
+      "genre": "video-gen",
+      "url": "https://github.com/openstory-so/openstory",
+      "repo": "openstory-so/openstory",
+      "license": "MIT",
+      "stars": 733,
+      "language": "TypeScript",
+      "created": "2025-08-28",
+      "updated": "2026-12-16",
+      "forks": 124,
+      "open_issues": 97,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 93823,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2121913600982053167"
+      ],
+      "fetched_at": "2026-12-18T17:12:30.643203+00:00",
+      "path": "entries/video-gen/openstory-so-openstory.md",
+      "summary": "公式READMEによると、脚本や短い概要から映画を生成し、キャラクター参照シート、シーンごとの台詞音声とリップシンク、音楽を扱います。ショットごとのモデル切り替え、静止画・動画・音声・プロンプトのバージョン保存、ブラウザー再生とファイルのダウンロードにも対応すると説明されています。"
+    },
+    {
       "name": "Yume: An Interactive World Generation Model",
       "genre": "video-gen",
       "url": "https://github.com/stdstu12/YUME",
@@ -102722,6 +102775,37 @@
       "type": "repo",
       "path": "entries/video-gen/mo-akkakk-comfyui-minimaxh3-window-tiles.md",
       "summary": "ComfyUI の MiniMax-H3 で**長尺・大画面を回すための1ノード**。モデルの外側で、時間方向と空間方向に分割してネイティブにサンプリングし、継ぎ目をブレンドする。"
+    },
+    {
+      "name": "MiniMax-H3 ComfyUI Workflows",
+      "genre": "video-gen",
+      "url": "https://github.com/sepiablue-ai/minimax_h3_workflows",
+      "repo": "sepiablue-ai/minimax_h3_workflows",
+      "license": "MIT",
+      "stars": 53,
+      "language": "unknown",
+      "created": "2026-08-20",
+      "updated": "2026-12-02",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 162,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の生成時間、VRAM使用量、品質評価は作者による報告で、独立した再現確認はしていない。必要なモデル、カスタムノード、環境の全条件はREADME抜粋から確認できない。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2121912038415008009"
+      ],
+      "fetched_at": "2026-12-18T17:11:57.000174+00:00",
+      "path": "entries/video-gen/sepiablue-ai-minimax_h3_workflows.md",
+      "summary": "MiniMax H3向けのComfyUIワークフローを掲載。READMEでは、FL2VA（最初と最後のフレームから動画生成）、Ref2VA（複数の参照画像を使った動画生成）、VideoRef（画像と動作参照動画を使った生成）、DWPoseやFun ControlNetによるポーズ制御を紹介している。FastH3 VSA"
     },
     {
       "type": "repo",
