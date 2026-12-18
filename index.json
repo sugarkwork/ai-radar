@@ -1,5 +1,5 @@
 {
-  "count": 3640,
+  "count": 3641,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -48842,6 +48842,27 @@
       "type": "link",
       "path": "links/link-asset/github.com-cold-email-marketingskills.md",
       "summary": "コールドメールの件名・本文・フォロー・配信ドメイン設定・LinkedIn/電話を含むマルチチャネル手順・返信分類を1つのSkillにまとめたもの。"
+    },
+    {
+      "name": "DesignBookmark Motion",
+      "genre": "link-asset",
+      "url": "https://designbookmark.com/motion",
+      "pricing": "freemium",
+      "pricing_detail": "プレビューと一部コンポーネントのコード・プロンプトは無料。Motion Proは年額72米ドル（表示上は月額6米ドル）で、Proコンポーネントのコードとプロンプトを提供すると記載。",
+      "signup_required": "無料プレビューの閲覧は不要。Proの利用にはGoogleでのサインインと支払いが必要と料金ページに記載。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金・提供数は公式ページ間で表記が一致しない。Motionページは無料コード付き46点、料金ページは無料45点とPro向け26点、ProページはPro向け28点と記載。閲覧時点の差異として記録し、実際の提供数は不明。",
+      "type": "link",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/tetumemo/status/2121888964688949313"
+      ],
+      "fetched_at": "2026-12-18T07:15:54Z",
+      "path": "links/link-asset/designbookmark.com-designbookmark-motion.md",
+      "summary": "Webやアプリの画面に使えるアニメーション付きUIコンポーネントを探し、プレビューやコード、エージェント向けプロンプトを利用するためのライブラリ。"
     },
     {
       "name": "DigiLibraries",
