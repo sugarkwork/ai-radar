@@ -29,6 +29,8 @@
 - [X: toshi_kaseda の投稿](https://x.com/toshi_kaseda/status/2133742759135809560)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: tomotomo9669 の投稿](https://x.com/tomotomo9669/status/2121886902848749848)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/juliangarnier/anime>。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121861335478829547)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2121861258521772502)
@@ -43,6 +45,10 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tidequestgame の投稿](https://x.com/tidequestgame/status/2121884504377671800)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121888964688949313)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121888962293993705)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121875888509989005)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -141,6 +147,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: aloneyue1988 の投稿](https://x.com/aloneyue1988/status/2133802696591434130)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: alohaleonardox の投稿](https://x.com/alohaleonardox/status/2133802430169321565)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: alexisrolland の投稿](https://x.com/alexisrolland/status/2133307244985147838)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121876613130285174)
@@ -195,6 +203,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/opentoonz/opentoonz>。
 - [X: OnyxBuilds_666 の投稿](https://x.com/OnyxBuilds_666/status/2133576198399910357)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121890536776704314)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121883210816930105)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121871539650048298)
