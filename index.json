@@ -1,5 +1,5 @@
 {
-  "count": 3623,
+  "count": 3624,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -44487,6 +44487,37 @@
       "fetched_at": "2026-12-08T13:38:28.184964+00:00",
       "path": "entries/image-gen/carson-katri-dream-textures.md",
       "summary": "公式READMEは、テキストプロンプトによるテクスチャ・コンセプトアート・背景素材の作成、シームレステクスチャ生成、深度情報を用いたシーンのテクスチャ投影、Cyclesレンダーパスを用いたアニメーションの再スタイル、ローカルでのモデル実行を案内している。README記載の機能説明であり、個別環境での動作や品質は確認して"
+    },
+    {
+      "name": "Mochi Diffusion",
+      "genre": "image-gen",
+      "url": "https://github.com/MochiDiffusion/MochiDiffusion",
+      "repo": "MochiDiffusion/MochiDiffusion",
+      "license": "GPL-3.0",
+      "stars": 7981,
+      "language": "Swift",
+      "created": "2022-12-15",
+      "updated": "2026-12-06",
+      "forks": 363,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 105401,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿ではZ-Image Turbo対応と説明されているが、READMEではZ-Image Turboはテキストからの画像生成のみ対応し、入力画像・開始画像は使えないと記載。フル精度モデルは約32 GBで、24 GB未満のRAMでは実行に失敗する場合がある。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/dextune/status/2121875854133461402"
+      ],
+      "fetched_at": "2026-12-18T02:12:51.573424+00:00",
+      "path": "entries/image-gen/mochidiffusion-mochidiffusion.md",
+      "summary": "macOS上でローカル画像生成を行うネイティブアプリ。Core ML Stable Diffusion、FLUX.2 Klein、Z-Image Turboに対応し、Draw ThingsアプリまたはgRPCサーバー上のモデルも利用できる。生成PNGには設定が保存され、AUTOMATIC1111互換ツールやCivita"
     },
     {
       "repo": "anhao/ai-pose-gallery-zh",
