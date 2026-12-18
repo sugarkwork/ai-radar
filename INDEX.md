@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3638 件 — リポジトリ 2551, リンク集 167, 記事 634, モデル 270, プロンプト 16 / ⚑ 要確認 3174 件
+収録 3640 件 — リポジトリ 2553, リンク集 167, 記事 634, モデル 270, プロンプト 16 / ⚑ 要確認 3176 件
 
-## リポジトリ（2551）
+## リポジトリ（2553）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1453,7 +1453,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-18 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-18 | MIT |
 
-### 動画生成パイプライン（211）
+### 動画生成パイプライン（212）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1637,6 +1637,7 @@
 | [MiniMax H3 Temporal Window & Spatial Tiles](entries/video-gen/mo-akkakk-comfyui-minimaxh3-window-tiles.md) | 53 | 5 | 毎日 | 30 | 2026-11-09 | 2026-11-09 | 2026-12-18 | MIT |
 | [NitroFusion2（1〜2ステップ text-to-image）](entries/video-gen/chendaryen-nitrofusion2.md) ⚑ | 50 | 7 | 週次 | 6 | 2026-11-08 | 2026-11-09 | 2026-12-18 | Apache-2.0 |
 | [绘本英语短动画 Skill](entries/video-gen/10291124jcjc-dotcom-guiji-storybook-english.md) ⚑ | 48 | 11 | 月次 | 2 | 2026-11-28 | 2026-12-01 | 2026-12-18 | unknown |
+| [ReCaVSR](entries/video-gen/kopperx-recavsr.md) ⚑ | 46 | 3 | 月次 | 1 | 2026-11-25 | 2026-12-18 | 2026-12-18 | Apache-2.0 |
 | [Meta Muse API examples](entries/video-gen/useapi-muse-api.md) ⚑ | 42 | 10 | 週次 | 10 | 2026-11-23 | 2026-11-23 | 2026-12-18 | MIT |
 | [MOGFIELD](entries/video-gen/trenchplanet-mogfield.md) ⚑ | 40 | 9 | 月次 | 0 | 2026-10-31 | 2026-12-01 | 2026-12-18 | MIT |
 | [Marketing Videos](entries/video-gen/sub-level-marketing-videos.md) ⚑ | 40 | 5 | 停滞 | 0 | 2026-10-07 | 2026-11-28 | 2026-12-18 | MIT |
@@ -1669,7 +1670,7 @@
 | [BennyDaBall930/comfyui_hyperflow_int8_nodes](entries/video-gen/bennydaball930-comfyui_hyperflow_int8_nodes.md) ⚑ | 3 | 0 | 週次 | 10 | 2026-11-09 | 2026-11-09 | 2026-12-18 | GPL-3.0 |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-18 | unknown |
 
-### 3D・モーション（206）
+### 3D・モーション（207）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1776,6 +1777,7 @@
 | [StableGen](entries/3d-motion/sakalond-stablegen.md) | 1,715 | 174 | 毎日 | 73 | 2026-11-04 | 2026-11-23 | 2026-12-18 | GPL-3.0 |
 | [vork](entries/3d-motion/voyager-so-vork.md) ⚑ | 1,703 | 147 | 週次 | 15 | 2026-11-18 | 2026-11-23 | 2026-12-18 | unknown |
 | [livliv-dev/player](entries/3d-motion/livliv-dev-player.md) ⚑ | 1,621 | 167 | 毎日 | 66 | 2026-11-23 | 2026-11-23 | 2026-12-18 | Apache-2.0 |
+| [RigNet](entries/3d-motion/zhan-xu-rignet.md) ⚑ | 1,540 | 207 | 停滞 | 0 | 2024-11-04 | 2026-12-18 | 2026-12-18 | GPL-3.0 |
 | [3Dviz Pro Max](entries/3d-motion/viettranx-3dviz-pro-max.md) ⚑ | 1,478 | 170 | 月次 | 0 | 2026-09-11 | 2026-11-23 | 2026-12-18 | MIT |
 | [NullMotion](entries/3d-motion/blixvip-nullmotion.md) | 1,426 | 138 | 毎日 | 40 | 2026-11-16 | 2026-11-16 | 2026-12-18 | MIT |
 | [AssetFurnace](entries/3d-motion/bingeljell-image-to-3dlab.md) ⚑ | 1,375 | 149 | 毎日 | 100+ | 2026-12-05 | 2026-12-06 | 2026-12-18 | Apache-2.0 |
@@ -4458,6 +4460,7 @@
 - [react-postprocessing](entries/3d-motion/pmndrs-react-postprocessing.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [vork](entries/3d-motion/voyager-so-vork.md) — unverified / READMEは「source-available」「research preview期間中は無料」と説明していますが、ライセンスの種類は確認できません。README記載の速度比較は作者による報告で、独立実測ではありません。 GitHub APIでライセンスを確認できていません。
 - [livliv-dev/player](entries/3d-motion/livliv-dev-player.md) — unverified / Apache-2.0はプレイヤーのみ。同梱21キャラは個人非商用・クレジット等の別条件で一部さらに例外。公開直後でmodel.json v4等の形式は流動的。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [RigNet](entries/3d-motion/zhan-xu-rignet.md) — unverified / 記載された環境・依存関係・手順はREADMEの説明に基づき、現在の環境での実用性と再現性は未確認。
 - [3Dviz Pro Max](entries/3d-motion/viettranx-3dviz-pro-max.md) — unverified / 描画・導入は独立に再現していない。README掲載の作者評価は各条件1件で、品質向上の一般化は未確認。作者資料でもCodexアプリへの導入とClaude Codeのマーケットプレイス経由の導入は未検証。冒頭の村の映像はスキル開発前の素材で、再配布権は確認中。
 - [AssetFurnace](entries/3d-motion/bingeljell-image-to-3dlab.md) — unverified / 一次資料で未確認: 技術背景・有効性・実行条件。
 - [three.quarks](entries/3d-motion/alchemist0823-three.quarks.md) — unverified / GitHubの最新リリースと公開日は未確認。バッチ描画による描画呼び出し削減は作者の説明に基づき、削減量やフレームレートは未計測。Three.jsの対応バージョン範囲とAIエージェントとの連携動作も未検証。
@@ -7456,6 +7459,7 @@
 - [mmh3](entries/video-gen/mmh3-org-mmh3.md) — unverified / ベンチマーク値はREADME記載のもので、独立した実測ではない。READMEの既定動画例はDGX Sparkで1344×768・124フレームを80秒、投稿の同条件の主張と一致する。必要なバックエンド前提条件の詳細はREADME冒頭からリンクされた各セットアップ文書をここでは確認していない。モデル重みはリポジトリに含まれず、別ライセンス。
 - [NitroFusion2（1〜2ステップ text-to-image）](entries/video-gen/chendaryen-nitrofusion2.md) — unverified / 発見元の投稿（x.com/Machinedelusion/...）は別プロジェクト WeVisCut の宣伝で、NitroFusion2 の説明は一切ない。本項目の根拠はリポジトリ/モデルカードの一次情報のみ。README の「1 step で sharp text」「比較画像」は著者の主張で、第三者計測や条件記載はない。必要 VRAM は README・モデルカードに記載がなく未検証（bf16 重みが約 12.3GB、Q2_K_4XS で約 2.0GB）。リリース/タグが無いため固定バージョンでの導入はできず、clone 時点の main に追従する。カタログに image-gen ジャンルが無いため、同じ扱いをしている画像系モデル（Anima RGBA 等）に合わせて video-gen に分類した（実体は text-to-image）。ライセンスは本体・重みとも Apache-2.0、土台の Tongyi-MAI/Z-Image-Turbo も apache-2.0。
 - [绘本英语短动画 Skill](entries/video-gen/10291124jcjc-dotcom-guiji-storybook-english.md) — unverified / ライセンスはGitHub API上でunknown。動画生成は複数の外部サービスや個別API設定に依存し、READMEでは使用者自身のインターフェースと認可で有料生成すると説明されている。日本語対応は確認できない。 GitHub APIでライセンスを確認できていません。
+- [ReCaVSR](entries/video-gen/kopperx-recavsr.md) — unverified / 投稿にあるComfyUI統合、INT8 ConvRot版の容量・速度、21フレーム開始後に8フレームずつ処理する設定は、提示された公式READMEでは確認できません。README記載の標準手順と区別してください。モデル重み・デモ映像のライセンスは個別条件です。
 - [Meta Muse API examples](entries/video-gen/useapi-muse-api.md) — unverified / Museの利用にはuseapi.netのAPIトークンとMuseアカウントが必要とREADMEに記載。料金はREADMEが2026年10月時点として示す情報で、現在の料金は未確認。機能別の対応自然言語、とくに画像・動画生成や音声出力の日本語対応はREADMEでは確認できない。
 - [MOGFIELD](entries/video-gen/trenchplanet-mogfield.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [Marketing Videos](entries/video-gen/sub-level-marketing-videos.md) — unverified / AI映像素材には外部プロバイダーのクレジットが必要とREADMEは述べているが、具体的な料金・必要量はプロバイダーや制作内容で変わる。Epidemic Soundの音楽はサブスクリプションが必要とされる。

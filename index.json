@@ -1,5 +1,5 @@
 {
-  "count": 3638,
+  "count": 3640,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3360,6 +3360,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/3d-motion/livliv-dev-player.md",
       "summary": "WebGL2でLivLiv/VRM/PNGtuberを共通APIで再生し、音声リップシンクやMediaPipe顔追従、OBS向けiframeを案内するプレイヤー。"
+    },
+    {
+      "name": "RigNet",
+      "genre": "3d-motion",
+      "url": "https://github.com/zhan-xu/RigNet",
+      "repo": "zhan-xu/RigNet",
+      "license": "GPL-3.0",
+      "stars": 1540,
+      "language": "Python",
+      "created": "2020-04-23",
+      "updated": "2024-11-04",
+      "forks": 207,
+      "open_issues": 28,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4212,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された環境・依存関係・手順はREADMEの説明に基づき、現在の環境での実用性と再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133592811257676099"
+      ],
+      "fetched_at": "2026-12-18T06:16:01.022465+00:00",
+      "path": "entries/3d-motion/zhan-xu-rignet.md",
+      "summary": "公式READMEによると、RigNetは三次元キャラクターの関節・骨格構造・スキニングを予測する論文「RigNet: Neural Rigging for Articulated Characters」の実装。学習済みモデルによるquick startを提供する。READMEは実行ごとに結果が多少異なる可能性があると述"
     },
     {
       "repo": "viettranx/3dviz-pro-max",
@@ -101834,6 +101865,37 @@
       "fetched_at": "2026-12-01T00:36:51.199402+00:00",
       "path": "entries/video-gen/10291124jcjc-dotcom-guiji-storybook-english.md",
       "summary": "英語の一文または生活場面から、15〜20秒程度の二次元絵本風短編アニメーションを作るCodex Skill。劇本作成、参考画像の生成、動画生成、台詞・動作・数量・キャラクターの確認、実際の音声に合わせた字幕追加の手順を含む。"
+    },
+    {
+      "name": "ReCaVSR",
+      "genre": "video-gen",
+      "url": "https://github.com/kopperx/ReCaVSR",
+      "repo": "kopperx/ReCaVSR",
+      "license": "Apache-2.0",
+      "stars": 46,
+      "language": "Python",
+      "created": "2026-09-13",
+      "updated": "2026-11-25",
+      "forks": 3,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 18,
+      "size_kb": 68377,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるComfyUI統合、INT8 ConvRot版の容量・速度、21フレーム開始後に8フレームずつ処理する設定は、提示された公式READMEでは確認できません。README記載の標準手順と区別してください。モデル重み・デモ映像のライセンスは個別条件です。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2120509348342309205"
+      ],
+      "fetched_at": "2026-12-18T06:17:08.865118+00:00",
+      "path": "entries/video-gen/kopperx-recavsr.md",
+      "summary": "公式READMEによると、ReCaVSRはWan2.2を基盤とするワンステップのストリーミング動画超解像方式で、過去ブロックの生成済み高解像度潜在表現を再利用し、低解像度入力で条件付けしたFlashDecoderで復号します。READMEは4倍出力例を掲載し、推論時に倍率を2倍または1.5倍へ変更できると記載しています"
     },
     {
       "name": "Meta Muse API examples",
