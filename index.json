@@ -1,5 +1,5 @@
 {
-  "count": 3676,
+  "count": 3680,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1091,6 +1091,37 @@
       "fetched_at": "2026-12-08T13:37:14.572717+00:00",
       "path": "entries/3d-motion/facebookresearch-sam-3d-objects.md",
       "summary": "公式READMEによると、SAM 3D Objectsは単一画像から3D形状・テクスチャ・レイアウトを再構成するモデルです。画像内のマスク対象物を、ポーズ・形状・テクスチャ・レイアウトを含む3Dモデルに変換できます。READMEは、遮蔽や小さな物体を含む自然画像への対応を説明しています。"
+    },
+    {
+      "name": "OpenUSD",
+      "genre": "3d-motion",
+      "url": "https://github.com/PixarAnimationStudios/OpenUSD",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "APIの測定値ではライセンスがunknown。利用条件は確認できていない。対応言語・日本語対応もREADMEに記載がなく不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "PixarAnimationStudios/OpenUSD",
+      "stars": 7734,
+      "forks": 1495,
+      "open_issues": 1008,
+      "size_kb": 316241,
+      "language": "C++",
+      "created": "2016-05-06",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/0xclayo/status/2121916191987929594"
+      ],
+      "fetched_at": "2026-12-18T18:14:02.717269+00:00",
+      "path": "entries/3d-motion/pixaranimationstudios-openusd.md",
+      "summary": "公式READMEによると、Universal Scene Description（USD）は、グラフィックスアプリ間で受け渡すための、時間サンプル付きシーン記述を作成・読み込み・ストリーミングするシステム。"
     },
     {
       "name": "Colyseus",
@@ -2537,6 +2568,37 @@
       "summary": "ゲームやアプリの目標スクリーンショットを生成し、実装のキャプチャとの差をAIが指摘する。エージェントはその指摘をもとに実装を修正する。"
     },
     {
+      "name": "Manifold",
+      "genre": "3d-motion",
+      "url": "https://github.com/elalish/manifold",
+      "repo": "elalish/manifold",
+      "license": "Apache-2.0",
+      "stars": 2509,
+      "language": "C++",
+      "created": "2019-02-27",
+      "updated": "2026-12-18",
+      "forks": 313,
+      "open_issues": 48,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 133921,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/0xclayo/status/2121916191987929594"
+      ],
+      "fetched_at": "2026-12-18T18:16:22.314837+00:00",
+      "path": "entries/3d-motion/elalish-manifold.md",
+      "summary": "公式READMEによると、Manifoldはmanifold triangle mesh（立体を表すメッシュ）の作成・操作を行う幾何ライブラリ。メッシュのBoolean演算、任意の頂点プロパティ、マテリアルのマッピング、メッシュの細分化・平滑化機能を提供すると説明されている。READMEは製造、CAD、構造解析、レンダ"
+    },
+    {
       "name": "camera-controls",
       "genre": "3d-motion",
       "url": "https://github.com/yomotsu/camera-controls",
@@ -2566,6 +2628,37 @@
       "fetched_at": "2026-11-23T06:14:48.075261+00:00",
       "path": "entries/3d-motion/yomotsu-camera-controls.md",
       "summary": "three.jsのPerspectiveCameraまたはOrthographicCameraを操作します。軌道回転、ドリー、パンに加え、遷移、境界、入力設定、オートローテーション、ポインターロックなどの機能例がREADMEに掲載されています。"
+    },
+    {
+      "name": "MaterialX",
+      "genre": "3d-motion",
+      "url": "https://github.com/AcademySoftwareFoundation/MaterialX",
+      "repo": "AcademySoftwareFoundation/MaterialX",
+      "license": "Apache-2.0",
+      "stars": 2334,
+      "language": "C++",
+      "created": "2017-07-05",
+      "updated": "2026-12-14",
+      "forks": 481,
+      "open_issues": 344,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 35,
+      "size_kb": 237216,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「Opus 5.5」向けの利用や、エージェント連携についてはREADMEで確認できない。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/0xclayo/status/2121916191987929594"
+      ],
+      "fetched_at": "2026-12-18T18:13:29.790252+00:00",
+      "path": "entries/3d-motion/academysoftwarefoundation-materialx.md",
+      "summary": "MaterialXは、コンピューターグラフィックスのマテリアルやルック開発の内容を、アプリケーションやレンダラー間でプラットフォームに依存せず記述・交換するためのオープン標準。READMEでは、MaterialXグラフからGLSLシェーダーを生成して結果を表示するMaterialX Viewerも説明されている。"
     },
     {
       "name": "MeshAnything",
@@ -19061,6 +19154,24 @@
       ],
       "fetched_at": "2026-12-05T04:20:30.418272+00:00",
       "path": "articles/2026-11-10-author-claude-code-tips-2026-11-html.md"
+    },
+    {
+      "name": "Claude Codeで業務状況を集約するAIエージェント手順",
+      "genre": "article",
+      "url": "https://x.com/i/article/2111413543929069568",
+      "published": "2026-11-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIエージェントによる各サービスの監視、問題検出、朝の報告の実用性・再現性は独立に確認されていない。記事は機能や効果を説明しているが、実装・接続設定の詳細や実証結果は確認できない。",
+      "type": "article",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2121919527390752794"
+      ],
+      "fetched_at": "2026-12-18T18:18:58.893065+00:00",
+      "path": "articles/2026-11-09-author-claude-code-ai.md"
     },
     {
       "name": "Claude Codeの利用量とAPI料金換算の個人報告",
