@@ -8,6 +8,11 @@
 
 ## 2026-12-19（日本時間）
 
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121928721842294970)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/tetumemo/status/2118866547133632560>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121928709515128941)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121921268144623829)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/ryoma_nakajima/status/2118610167772397581>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/tetumemo/status/2120131877420019785>。
@@ -49,6 +54,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121909825454190854)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2121926938491252940)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: KenKenMkIISR の投稿](https://x.com/KenKenMkIISR/status/2121914859029967346)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: EveryDevAi の投稿](https://x.com/EveryDevAi/status/2120532501332631712)
