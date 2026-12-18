@@ -1,5 +1,5 @@
 {
-  "count": 3645,
+  "count": 3648,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -33923,6 +33923,37 @@
       "summary": "Codex内のプロジェクトで、プロンプトやリポジトリ、ファイルをもとにスライドを作成し、アウトラインやデザインを確認・編集してPPTX/PDFに書き出すとREADMEは説明しています。スライドは全画面画像として構成され、READMEによれば、書き出したPPTXは個々のPowerPoint図形として編集できません。"
     },
     {
+      "name": "Antigravity Panel",
+      "genre": "coding-agent",
+      "url": "https://github.com/n2ns/antigravity-panel",
+      "repo": "n2ns/antigravity-panel",
+      "license": "Apache-2.0",
+      "stars": 983,
+      "language": "TypeScript",
+      "created": "2025-12-09",
+      "updated": "2026-12-09",
+      "forks": 49,
+      "open_issues": 3,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 87,
+      "size_kb": 4056,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "クォータ監視はローカルAntigravity環境が公開する内部メトリクスに依存する実験的機能で、READMEでも現状有姿での提供とされている。投稿が述べる「使い方の傾向」の表示は、提示されたREADME本文では確認できなかった。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/tetumemo/status/2121892049985425851"
+      ],
+      "fetched_at": "2026-12-18T09:17:40.292769+00:00",
+      "path": "entries/coding-agent/n2ns-antigravity-panel.md",
+      "summary": "公式READMEによると、サイドバーでモデル別クォータ残量とリセット時期、クォータ使用傾向、会話コンテキスト使用量を確認できる。残量が少ない場合のステータス表示や、キャッシュの閲覧・削除機能もある。"
+    },
+    {
       "name": "antialgorithm",
       "genre": "coding-agent",
       "url": "https://github.com/mankidev/antialgorithm",
@@ -35400,6 +35431,37 @@
       "last_release_at": "2026-11-09",
       "path": "entries/coding-agent/a-cat-with-carrots-onlyshot.md",
       "summary": "READMEによると、Claude Code Skill「ai-short-drama」は短劇の市場情報、脚本、設定、分镜、分镜图、動画生成、字幕・AI标识付き初剪までを段階的に扱う。動画生成には即梦 dreamina CLIを連携できる。出典: https://github.com/A-cat-with-carrot"
+    },
+    {
+      "name": "ParaGravity (pgrav)",
+      "genre": "coding-agent",
+      "url": "https://github.com/edison-land/paragravity",
+      "repo": "edison-land/paragravity",
+      "license": "MIT",
+      "stars": 421,
+      "language": "Python",
+      "created": "2026-09-22",
+      "updated": "2026-09-28",
+      "forks": 38,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 41,
+      "size_kb": 528,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはmacOS・Windows対応と記載があるが、Windows手順はリポジトリをcloneしてPATHを設定し `pgrav create work` を実行するもので、macOSの例にある全機能・挙動がWindowsでも同様かは確認できない。READMEはOAuthトークンがプロファイル内の平文ファイルとして保存されると説明しており、`--links full` の既定設定では実環境の `~/.ssh` や `~/.config` などがリンクされる。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/tetumemo/status/2121892049985425851"
+      ],
+      "fetched_at": "2026-12-18T09:18:43.751592+00:00",
+      "path": "entries/coding-agent/edison-land-paragravity.md",
+      "summary": "公式READMEは、Google Antigravityの複数アカウントを別々のプロファイルとウィンドウで管理するCLIツールと説明している。プロファイルの作成、一覧表示、起動・停止、ログ確認、診断、削除に加え、ホスト環境からの設定継承や既存プロファイルからの複製が記載されている。これらの機能説明はREADME上の記述"
     },
     {
       "name": "safeagents",
@@ -81755,6 +81817,37 @@
       "fetched_at": "2026-11-29T02:38:49.016023+00:00",
       "path": "entries/other/kekee000-fonteditor-core.md",
       "summary": "READMEによると、TTF、WOFF、WOFF2、EOT、SVGの読み書きと、OTFの読み込み・TTFへの変換に対応する。グリフの調整、SVGからのグリフ生成、フォントの最適化・統合・検索などの機能も記載されている。"
+    },
+    {
+      "name": "Antigravity 社区中文本地化工具",
+      "genre": "other",
+      "url": "https://github.com/yiheng8023/antigravity-chinese",
+      "repo": "yiheng8023/antigravity-chinese",
+      "license": "MIT",
+      "stars": 360,
+      "language": "JavaScript",
+      "created": "2026-08-15",
+      "updated": "2026-12-18",
+      "forks": 21,
+      "open_issues": 2,
+      "commits_30d": 80,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1829,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの現行記載では、Antigravity AppはWindows x64 2.42.0、VS Code拡張はWindows 1.14.0などに検証範囲が限られ、独立IDEには未適応とされています。macOSでは一時署名がアプリ内更新の検証に影響する可能性があり、READMEは公式DMGからの再インストールを案内しています。ほかのOS・版での適合性や実用性は記載された検証範囲を超えて確認できません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/tetumemo/status/2121892049985425851"
+      ],
+      "fetched_at": "2026-12-18T09:17:58.836103+00:00",
+      "path": "entries/other/yiheng8023-antigravity-chinese.md",
+      "summary": "READMEによると、このコミュニティプロジェクトはAntigravity AppとVS Code拡張にローカル中文パッチを適用し、バックアップと復元を行います。任意で中文の交互ルールと診断スキルを含むコミュニティプラグインも導入できます。デスクトップ版ではASAR内の界面スクリプト、VS Code拡張では清单・入口や"
     },
     {
       "name": "英语研习室 · CET Practice",
