@@ -1,5 +1,5 @@
 {
-  "count": 3649,
+  "count": 3650,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7009,6 +7009,30 @@
       "fetched_at": "2026-12-15T07:00:49Z",
       "path": "models/3d-motion/comfy-org-direct3d-v3.md",
       "summary": "ComfyUI向けに再パッケージされたDirect3D-v3モデル。ページはImage-to-3Dモデルとして分類している。"
+    },
+    {
+      "name": "Dust for ComfyUI (dust-research-v1-comfyui)",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-comfyui",
+      "model": "Sandflow/dust-research-v1-comfyui",
+      "license": "cc-by-nc-4.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hugging Faceのモデルカードではテキスト入力例を英語として説明している。ComfyUI拡張READMEは任意言語のアイデアをローカルLLMで書き換える経路を記載するが、日本語をDustへ直接入力した場合の対応は確認できない。",
+      "downloads": 0,
+      "likes": 35,
+      "created": "2026-12-11",
+      "updated": "2026-12-15",
+      "type": "model",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/SD_Tutorial/status/2133591604221153443"
+      ],
+      "fetched_at": "2026-12-18T10:18:52Z",
+      "path": "models/3d-motion/sandflow-dust-research-v1-comfyui.md",
+      "summary": "Sandflowのモデルカードによると、画像またはテキストから、オブジェクトを組み立てる編集可能なSand3D Pythonプログラムを生成するモデル。ComfyUI用の単一ファイル形式で、対応するノードパックからプログラムを実行してGLBを得る。モデルカードは2B・4B・9Bを掲載している。"
     },
     {
       "name": "Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告",
