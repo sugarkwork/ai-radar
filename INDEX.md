@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3662 件 — リポジトリ 2566, リンク集 169, 記事 637, モデル 274, プロンプト 16 / ⚑ 要確認 3198 件
+収録 3668 件 — リポジトリ 2572, リンク集 169, 記事 637, モデル 274, プロンプト 16 / ⚑ 要確認 3204 件
 
-## リポジトリ（2566）
+## リポジトリ（2572）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（776）
+### その他（777）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -301,6 +301,7 @@
 | [Faraday](entries/other/infobyte-faraday.md) ⚑ | 6,950 | 1,100 | 毎日 | 65 | 2026-11-27 | 2026-11-29 | 2026-12-18 | GPL-3.0 |
 | [Kando](entries/other/kando-menu-kando.md) ⚑ | 6,646 | 242 | 毎日 | 60 | 2026-11-12 | 2026-11-14 | 2026-12-18 | unknown |
 | [FunClip](entries/other/modelscope-funclip.md) | 6,576 | 778 | 週次 | 6 | 2026-11-01 | 2026-11-18 | 2026-12-18 | MIT |
+| [Material Maker](entries/other/rodzill4-material-maker.md) ⚑ | 6,564 | 457 | 毎日 | 21 | 2026-12-05 | 2026-12-18 | 2026-12-18 | MIT |
 | [melonJS 2](entries/other/melonjs-melonjs.md) | 6,519 | 682 | 毎日 | 100+ | 2026-11-24 | 2026-11-24 | 2026-12-18 | MIT |
 | [Pedalboard](entries/other/spotify-pedalboard.md) ⚑ | 6,475 | 376 | 週次 | 11 | 2026-11-09 | 2026-11-11 | 2026-12-18 | GPL-3.0 |
 | [Telegram Media Downloader](entries/other/neet-nestor-telegram-media-downloader.md) ⚑ | 6,450 | 637 | 週次 | 19 | 2026-10-19 | 2026-11-13 | 2026-12-18 | GPL-3.0 |
@@ -1464,7 +1465,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-18 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-18 | MIT |
 
-### 動画生成パイプライン（212）
+### 動画生成パイプライン（214）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1528,6 +1529,7 @@
 | [shuohao-skills](entries/video-gen/eternityspring-shuohao-skills.md) | 6,335 | 896 | 週次 | 15 | 2026-11-09 | 2026-11-09 | 2026-12-18 | Apache-2.0 |
 | [LatentSync](entries/video-gen/bytedance-latentsync.md) | 6,290 | 1,012 | 停滞 | 0 | 2025-06-20 | 2026-11-18 | 2026-12-18 | Apache-2.0 |
 | [FreeVideo](entries/video-gen/flashml-org-freevideo.md) ⚑ | 6,138 | 871 | 毎日 | 100+ | 2026-12-08 | 2026-12-09 | 2026-12-18 | Apache-2.0 |
+| [ToonCrafter](entries/video-gen/doubiiu-tooncrafter.md) ⚑ | 6,100 | 531 | 停滞 | 0 | 2025-03-19 | 2026-12-18 | 2026-12-18 | Apache-2.0 |
 | [short-video-factory（AI Short Video Factory / 短视频工厂）](entries/video-gen/yils-lin-short-video-factory.md) | 6,095 | 836 | 毎日 | 26 | 2026-11-09 | 2026-11-09 | 2026-12-18 | AGPL-3.0 |
 | [AI YouTube Shorts Generator](entries/video-gen/anil-matcha-ai-youtube-shorts-generator.md) | 5,867 | 1,067 | 週次 | 6 | 2026-11-09 | 2026-11-09 | 2026-12-18 | MIT |
 | [Natron](entries/video-gen/natrongithub-natron.md) ⚑ | 5,829 | 470 | 毎日 | 100+ | 2026-12-12 | 2026-12-12 | 2026-12-18 | GPL-2.0 |
@@ -1552,6 +1554,7 @@
 | [Herk Edit Kit（Nate Herk の AI 動画編集キット）](entries/video-gen/nateherkai-herk-edit-kit.md) | 2,691 | 652 | 週次 | 4 | 2026-10-14 | 2026-11-09 | 2026-12-18 | MIT（LICENSE 本文は MIT。GitHub API は NOASSERTION。ブランド素材と pipeline 部分に別条件） |
 | [huashu-motion（花叔）](entries/video-gen/alchaincyf-huashu-motion.md) | 2,567 | 257 | 週次 | 15 | 2026-10-22 | 2026-11-09 | 2026-12-18 | MIT |
 | [Code2Video](entries/video-gen/showlab-code2video.md) ⚑ | 2,429 | 305 | 月次 | 1 | 2026-11-17 | 2026-11-22 | 2026-12-18 | MIT |
+| [MMAudio](entries/video-gen/hkchengrex-mmaudio.md) ⚑ | 2,421 | 291 | 停滞 | 0 | 2026-02-23 | 2026-12-18 | 2026-12-18 | MIT |
 | [Helios](entries/video-gen/pku-yuangroup-helios.md) ⚑ | 2,276 | 203 | 月次 | 1 | 2026-11-01 | 2026-11-24 | 2026-12-18 | Apache-2.0 |
 | [JoyAI-Video-Edit](entries/video-gen/jd-opensource-joyai-video-edit.md) ⚑ | 2,250 | 166 | 週次 | 12 | 2026-12-03 | 2026-12-07 | 2026-12-18 | Apache-2.0 |
 | [pixelcore](entries/video-gen/xikhar-pixelcore.md) ⚑ | 2,249 | 191 | 月次 | 2 | 2026-12-05 | 2026-12-09 | 2026-12-18 | MIT |
@@ -2040,7 +2043,7 @@
 | [NInfer](entries/model-serving/andrewleech-ninfer-v100.md) ⚑ | 1 | 0 | 月次 | 1 | 2026-11-08 | 2026-11-23 | 2026-12-18 | Apache-2.0 |
 | [inferencekit-engines](entries/model-serving/kittenml-inferencekit-engines.md) ⚑ | 0 | 1 | 月次 | 2 | 2026-11-24 | 2026-12-12 | 2026-12-18 | Apache-2.0 |
 
-### MCPサーバー（97）
+### MCPサーバー（98）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2083,6 +2086,7 @@
 | [OpenAI Apps SDK Examples Gallery](entries/mcp-server/openai-openai-apps-sdk-examples.md) ⚑ | 2,414 | 537 | 停滞 | 0 | 2026-04-15 | 2026-12-11 | 2026-12-18 | MIT |
 | [Doop](entries/mcp-server/kgoedecke-doop.md) ⚑ | 2,277 | 292 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-18 | AGPL-3.0 |
 | [New Term Radar](entries/mcp-server/zhuyansen-new-term-radar.md) ⚑ | 2,216 | 654 | 週次 | 19 | 2026-11-22 | 2026-11-23 | 2026-12-18 | MIT |
+| [Unreal MCP](entries/mcp-server/chongdashu-unreal-mcp.md) ⚑ | 2,172 | 357 | 停滞 | 0 | 2025-04-22 | 2026-12-18 | 2026-12-18 | unknown |
 | [MatrixMedia（矩媒）](entries/mcp-server/hanliang97-matrixmedia.md) ⚑ | 1,975 | 302 | 毎日 | 60 | 2026-12-10 | 2026-12-10 | 2026-12-18 | GPL-2.0 |
 | [mcpfs](entries/mcp-server/openai-mcpfs.md) ⚑ | 1,770 | 88 | 月次 | 1 | 2026-12-01 | 2026-12-06 | 2026-12-18 | Apache-2.0 |
 | [Zword](entries/mcp-server/sai2fast-zword.md) ⚑ | 1,737 | 208 | 週次 | 6 | 2026-12-09 | 2026-12-09 | 2026-12-18 | Apache-2.0 |
@@ -2313,7 +2317,7 @@
 | [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-11-23 | 2026-11-23 | 2026-12-18 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-18 | MIT |
 
-### 音声・TTS（76）
+### 音声・TTS（77）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2351,6 +2355,7 @@
 | [Piper](entries/tts-audio/ohf-voice-piper1-gpl.md) | 6,358 | 643 | 毎日 | 89 | 2026-11-21 | 2026-11-23 | 2026-12-18 | GPL-3.0 |
 | [LuxTTS](entries/tts-audio/ysharma3501-luxtts.md) ⚑ | 5,563 | 697 | 停滞 | 0 | 2026-06-05 | 2026-11-15 | 2026-12-18 | Apache-2.0 |
 | [ACE-Step UI](entries/tts-audio/fspecii-ace-step-ui.md) ⚑ | 5,262 | 808 | 停滞 | 0 | 2026-06-27 | 2026-11-25 | 2026-12-18 | unknown |
+| [ACE-Step](entries/tts-audio/ace-music-ace-step.md) ⚑ | 5,252 | 691 | 月次 | 1 | 2026-12-14 | 2026-12-18 | 2026-12-18 | Apache-2.0 |
 | [ACE-Step（v1 / 3.5B）](entries/tts-audio/ace-step-ace-step.md) | 5,044 | 662 | 停滞 | 0 | 2026-02-15 | 2026-11-09 | 2026-12-18 | Apache-2.0 |
 | [DeepFilterNet](entries/tts-audio/rikorose-deepfilternet.md) ⚑ | 5,002 | 552 | 月次 | 1 | 2026-11-06 | 2026-11-12 | 2026-12-18 | unknown |
 | [MOSS-TTS-Nano](entries/tts-audio/openmoss-moss-tts-nano.md) ⚑ | 4,793 | 591 | 月次 | 1 | 2026-11-28 | 2026-12-15 | 2026-12-18 | Apache-2.0 |
@@ -2555,7 +2560,7 @@
 | [ComfyUI Quantization Bench community kit](entries/eval/lsdjesus-comfyui-quant-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-10 | 2026-12-06 | 2026-12-18 | unknown |
 | [llm-psicotest](entries/eval/msalsas-llm-psicotest.md) ⚑ | 0 | 0 | 毎日 | 31 | 2026-11-10 | 2026-11-26 | 2026-12-18 | MIT |
 
-### リンク（素材・アイコン・3D）（34）
+### リンク（素材・アイコン・3D）（35）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2585,6 +2590,7 @@
 | [AI 娘设定图集](entries/link-asset/lmy414-ai-chan-sheets.md) ⚑ | 985 | 77 | 週次 | 12 | 2026-12-02 | 2026-12-03 | 2026-12-18 | unknown |
 | [lucas-martinic/polyfork-catalog](entries/link-asset/lucas-martinic-polyfork-catalog.md) ⚑ | 863 | 101 | 毎日 | 22 | 2026-11-23 | 2026-11-23 | 2026-12-18 | NOASSERTION |
 | [C64 Keyboard](entries/link-asset/szabadkai-c64-keyboard-font.md) ⚑ | 659 | 11 | 月次 | 1 | 2026-11-28 | 2026-12-11 | 2026-12-18 | CC0-1.0 |
+| [Awesome Free AI Books](entries/link-asset/marcossete-awesome-free-ai-books.md) ⚑ | 626 | 57 | 月次 | 0 | 2026-11-14 | 2026-12-18 | 2026-12-18 | unknown |
 | [Shisei](entries/link-asset/wquguru-shisei.md) ⚑ | 576 | 124 | 毎日 | 100+ | 2026-11-14 | 2026-11-23 | 2026-12-18 | Apache-2.0 |
 | [awesome-grokbot](entries/link-asset/kydlikebtc-awesome-grokbot.md) ⚑ | 528 | 62 | 月次 | 1 | 2026-11-16 | 2026-12-13 | 2026-12-18 | unknown |
 | [idlerunner00/procedural-pixel-creatures](entries/link-asset/idlerunner00-procedural-pixel-creatures.md) ⚑ | 277 | 35 | 月次 | 0 | 2026-10-05 | 2026-11-23 | 2026-12-18 | MIT |
@@ -5959,6 +5965,7 @@
 - [AI 娘设定图集](entries/link-asset/lmy414-ai-chan-sheets.md) — unverified / READMEは補完部分にCC BY-NC-SA 4.0を掲げていますが、GitHub API上のlicenseはunknownです。READMEによれば、原始立绘とキャラクターの権利は原作者に帰属します。各素材へのライセンス適用範囲はREADMEの説明を確認してください。 GitHub APIでライセンスを確認できていません。
 - [lucas-martinic/polyfork-catalog](entries/link-asset/lucas-martinic-polyfork-catalog.md) — unverified / LICENSE.mdはindexのみ。各メッシュやmjsを同条件で再配布できない。投稿の2791件は原チェック時3077件より古い。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [C64 Keyboard](entries/link-asset/szabadkai-c64-keyboard-font.md) — unverified / 作者の説明では、文字形状はキーボード写真を参考に再構成され、PETSCIIの線幅・曲線・印刷比率は写真から推定されている。写真の厳密なトレースではない。収録フォントやプレビューの実動作は独立検証していない。CC0の対象は作者が権利を持つリポジトリ内の貢献物で、歴史的なキーキャップデザインや商標に関する第三者の権利は含まれない。
+- [Awesome Free AI Books](entries/link-asset/marcossete-awesome-free-ai-books.md) — unverified / 各リンク先の現行の提供状況・利用条件は個別に未確認。README末尾を含む全文は入力に含まれていないため、一覧全体の網羅性も未確認。 GitHub APIでライセンスを確認できていません。
 - [Shisei](entries/link-asset/wquguru-shisei.md) — unverified / 線画と各マップの画素整合、生成結果の一貫性、ControlNetのモデル別互換性、ZIPの中身とチェックサムは独立検証していない。リリースタグは確認済みで、公開日時は未確認。
 - [awesome-grokbot](entries/link-asset/kydlikebtc-awesome-grokbot.md) — unverified / 投稿文は15個のプロジェクトを紹介するが、このリポジトリはREADMEによるとx.ai上の公開Grok Bot設定の索引であり、15プロジェクトの一覧ではない。README記載の利用手順は、Mac・Windows・iPhoneでGrok Botを導入し、共有リンクの公開プレビューを確認してから「Add to Grok Bot」を押すというもの。共有設定は第三者提供で信頼できないものとして扱うこと、同一アカウント上のボットが単一コンピューターを共有することもREADMEに記載されている。 GitHub APIでライセンスを確認できていません。
 - [idlerunner00/procedural-pixel-creatures](entries/link-asset/idlerunner00-procedural-pixel-creatures.md) — unverified / AI画像を生成するモデルではなく手続き型生成。95%が一プロンプト由来という制作比率は作者推定。原チェック時30日commit0で実機未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -6103,6 +6110,7 @@
 - [OpenAI Apps SDK Examples Gallery](entries/mcp-server/openai-openai-apps-sdk-examples.md) — unverified / Chrome 142ではウィジェットUIを表示するため、README記載のとおり chrome://flags/#local-network-access-check を Disabled にしてChromeを再起動する必要があります。README記載の手順は独立した環境での再現確認をしていません。
 - [Doop](entries/mcp-server/kgoedecke-doop.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [New Term Radar](entries/mcp-server/zhuyansen-new-term-radar.md) — unverified / 理由未記入
+- [Unreal MCP](entries/mcp-server/chongdashu-unreal-mcp.md) — unverified / READMEではAPI・機能・実装が大きく変更される可能性、機能の未完成・不安定さ、文書の古さや不足を挙げ、本番利用を推奨していない。投稿の「actors、lights、camerasをspawn」という説明はREADME記載の機能と整合するが、投稿の「production studio」という表現はREADMEのExperimental状態・本番利用非推奨と異なる。 GitHub APIでライセンスを確認できていません。
 - [MatrixMedia（矩媒）](entries/mcp-server/hanliang97-matrixmedia.md) — unverified / 投稿はHTTP API、MCP Server、CLIの利用を紹介しているが、READMEではHTTP APIはGUI起動後に利用する説明で、MCP Serverは別途ビルド・設定が必要。投稿記載の各機能・対応範囲は独立実測していない。
 - [mcpfs](entries/mcp-server/openai-mcpfs.md) — unverified / READMEはmcpfsを開発者向けデモとし、本番利用向けではないと明記している。また、信頼できるMCPサーバーのみを使うよう注意している。
 - [Zword](entries/mcp-server/sai2fast-zword.md) — unverified / 速度・品質・正確性に関する数値はREADMEに記載されたプロジェクト側の報告です。独立した再測定や再現性は確認していません。
@@ -6648,6 +6656,7 @@
 - [flubber](entries/other/veltman-flubber.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Faraday](entries/other/infobyte-faraday.md) — unverified / 一次資料で未確認: 有効性。
 - [Kando](entries/other/kando-menu-kando.md) — unverified / API上のlicenseはunknown。READMEは無料と説明していますが、ライセンス条件はREADMEの記載だけでは確認できません。 GitHub APIでライセンスを確認できていません。
+- [Material Maker](entries/other/rodzill4-material-maker.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Pedalboard](entries/other/spotify-pedalboard.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Telegram Media Downloader](entries/other/neet-nestor-telegram-media-downloader.md) — unverified / ダウンロード制限のあるコンテンツへの適用可否や利用条件は、Telegram側の権限・規約との関係をREADMEだけでは確認できない。
 - [Slither](entries/other/crytic-slither.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
@@ -7305,6 +7314,7 @@
 - [MeloTTS](entries/tts-audio/myshell-ai-melotts.md) — unverified / READMEの抜粋では依存パッケージ、必要なPythonのバージョン、モデル取得条件の詳細は確認できない。CPUでリアルタイム推論できるという記載は作者の説明で、独立した実測ではない。
 - [LuxTTS](entries/tts-audio/ysharma3501-luxtts.md) — unverified / READMEに記載された速度・音質・VRAM使用量は作者の説明であり、独立した実測結果ではありません。CPU/GPU/MPSでの利用例は示されていますが、実行環境や依存関係の詳細はREADMEだけでは確認できません。
 - [ACE-Step UI](entries/tts-audio/fspecii-ace-step-ui.md) — unverified / READMEは「100% local」「無料」「商用利用に制限なし」などを主張していますが、利用条件や第三者モデルのライセンスを含め、ここでは独立確認していません。 GitHub APIでライセンスを確認できていません。
+- [ACE-Step](entries/tts-audio/ace-music-ace-step.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [DeepFilterNet](entries/tts-audio/rikorose-deepfilternet.md) — unverified / GitHub APIのlicense値はunknown。READMEからライセンスを確認できない。CLIバイナリは48 kHzのWAVのみ対応と記載。 GitHub APIでライセンスを確認できていません。
 - [MOSS-TTS-Nano](entries/tts-audio/openmoss-moss-tts-nano.md) — unverified / 投稿者の実行時間や生成結果は独立確認していない。READMEの添付範囲にはQuickstartの途中までしか含まれず、具体的なコマンド、依存関係、実行条件、ONNX版の詳細は確認できない。投稿者はONNX版について、PyTorchをimportするコードがあり依存関係一式の導入が必要と述べているが、READMEはONNX CPU版を推論時にPyTorch依存なしと説明しており、投稿者の指摘との版・経路の違いは確認できない。
 - [umlx5h/LLPlayer](entries/tts-audio/umlx5h-llplayer.md) — unverified / Beta版で設定互換性が変わる可能性。ASR/OCRはローカルだが翻訳はエンジンによってクラウド送信・API費用が生じる。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -7415,6 +7425,7 @@
 - [ComfyUI-WanVideoWrapper](entries/video-gen/kijai-comfyui-wanvideowrapper.md) — unverified / 元投稿の「すべて無料」「Runwayの契約が不要」という主張は、対象リポジトリのREADMEでは確認できない。利用料金や各モデルの利用条件もこの資料からは不明。作者自身がコードはwork in progressで問題が起こりうると説明している。
 - [huashu-art-motion](entries/video-gen/alchaincyf-huashu-art-motion.md) — unverified / 投稿の「導入から10分で完成」「Opus 5.5 が作った」は制作者・紹介者の主張で、第三者の計測ではない。README/SKILL.md 内で画風数は「実装済み36種＋研究配方16〜17種（カード計53枚）」と数え方が揺れ、研究配方は作者自身が未検証と明記している。画風の一致度を定量評価した公開ベンチマークはない。
 - [FreeVideo](entries/video-gen/flashml-org-freevideo.md) — unverified / 投稿にあるWindows実行ファイルのサイズ（105.8MB）は添付READMEで確認できない。8GB VRAM・16GB RAMでの動作条件は、READMEではNVIDIA compute capability 8.0以上という条件付きで説明されている。
+- [ToonCrafter](entries/video-gen/doubiiu-tooncrafter.md) — unverified / GPUメモリの目安は実装や利用方法で異なります。READMEでは公式実装で約24〜27GB、コミュニティによる削減例で約10GBとされており、同等条件での再現性は未確認です。
 - [Natron](entries/video-gen/natrongithub-natron.md) — unverified / 一次資料で未確認: 依存関係。
 - [JuneYaooo/rea-video](entries/video-gen/juneyaooo-rea-video.md) — unverified / 制作方式98.3%等の的中率はeval資料の作者評価。未知映像の制作過程を確実に特定できるとは限らず、元映像の権利も確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [OpenSelena/omniget](entries/video-gen/openselena-omniget.md) — unverified / 有料講座サイトの取得機能を含む。自分の権利または明示許諾がある資料だけに限定し、有料講座の無断取得・保護回避には使わない。原記録は無断DLの実行・配布を確認しておらず潜在用途だけでは除外しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -7431,6 +7442,7 @@
 - [Claude Code Video Toolkit](entries/video-gen/digitalsamba-claude-code-video-toolkit.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [video-talkcraft](entries/video-gen/vincentwei1021-video-talkcraft.md) — unverified / READMEのライセンスバッジはPolyForm Noncommercialを示していますが、ライセンス本文は今回の資料に含まれていないため、利用条件の詳細は未確認です。 GitHub APIでライセンスを確認できていません。
 - [Code2Video](entries/video-gen/showlab-code2video.md) — unverified / LLM APIが必要で、READMEはPlannerとCoderに必要と説明しています。API利用料金はREADMEの提示範囲で確認できません。
+- [MMAudio](entries/video-gen/hkchengrex-mmaudio.md) — unverified / 作者のREADMEではUbuntuのみでテストしたとされる。学習済みモデルの商用利用適性は保証されておらず、各学習データのライセンスにも留意が必要。README記載の性能値・生成結果は独立実測ではない。
 - [Helios](entries/video-gen/pku-yuangroup-helios.md) — unverified / 提示されたREADME抜粋では、完全な依存パッケージ一覧と詳細な実行手順を確認できません。性能はREADME記載の報告であり、独立実測ではありません。
 - [JoyAI-Video-Edit](entries/video-gen/jd-opensource-joyai-video-edit.md) — unverified / 30 FPS at 720 × 1248 はREADMEに記載された作者側のdeployment benchmarkです。独立した実測値ではなく、手元環境での再現性は未確認です。
 - [pixelcore](entries/video-gen/xikhar-pixelcore.md) — unverified / 投稿者が比較したNeonとDeepSeek-V4.1-Flash-1017の動画生成品質、および配信での有用性は独立検証されていません。

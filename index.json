@@ -1,5 +1,5 @@
 {
-  "count": 3662,
+  "count": 3668,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -48852,6 +48852,37 @@
       "summary": "Commodore 64のキーキャップの文字を写真から再構成したフォント。大文字、数字、句読点、矢印、£、π、一部のアクセント付き文字、f1〜f12のラベル、63種類のPETSCII前面グラフィックを収録。小文字入力は大文字として表示される。TTF/OTF、Webフォント、編集可能なアウトライン、プレビューを含む。"
     },
     {
+      "name": "Awesome Free AI Books",
+      "genre": "link-asset",
+      "url": "https://github.com/MarcosSete/awesome-free-ai-books",
+      "repo": "MarcosSete/awesome-free-ai-books",
+      "license": "unknown",
+      "stars": 626,
+      "language": "unknown",
+      "created": "2026-07-22",
+      "updated": "2026-11-14",
+      "forks": 57,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 87,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各リンク先の現行の提供状況・利用条件は個別に未確認。README末尾を含む全文は入力に含まれていないため、一覧全体の網羅性も未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121907318530990211"
+      ],
+      "fetched_at": "2026-12-18T14:18:32.768253+00:00",
+      "path": "entries/link-asset/marcossete-awesome-free-ai-books.md",
+      "summary": "深層学習、強化学習、確率・ベイズ、古典的機械学習・統計、NLP/LLM、数学、MLシステム、コンピュータビジョン、生成モデル、因果推論、グラフニューラルネットワーク、安全性などの分野別に、AI関連書籍と公式リンクを掲載する。READMEでは、リポジトリは書籍ファイルをホストせず、著者または出版社が無料公開している資料を"
+    },
+    {
       "repo": "wquguru/shisei",
       "name": "Shisei",
       "genre": "link-asset",
@@ -53669,6 +53700,37 @@
       "last_release_at": "2026-11-22",
       "path": "entries/mcp-server/zhuyansen-new-term-radar.md",
       "summary": "X、Hugging Face、GitHub、サイトマップから新しい名称の候補を集め、検索語候補を含むレポートを生成する。MCPでは保存済み候補の参照、指定した名称の検索語調査、収集処理の起動ができる。"
+    },
+    {
+      "name": "Unreal MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/chongdashu/unreal-mcp",
+      "repo": "chongdashu/unreal-mcp",
+      "license": "unknown",
+      "stars": 2172,
+      "language": "C++",
+      "created": "2025-03-28",
+      "updated": "2025-04-22",
+      "forks": 357,
+      "open_issues": 41,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 230,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではAPI・機能・実装が大きく変更される可能性、機能の未完成・不安定さ、文書の古さや不足を挙げ、本番利用を推奨していない。投稿の「actors、lights、camerasをspawn」という説明はREADME記載の機能と整合するが、投稿の「production studio」という表現はREADMEのExperimental状態・本番利用非推奨と異なる。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2133611052323541323"
+      ],
+      "fetched_at": "2026-12-18T14:08:44.455283+00:00",
+      "path": "entries/mcp-server/chongdashu-unreal-mcp.md",
+      "summary": "READMEによると、Unreal EngineをAIアシスタントからMCP経由で操作し、アクターの作成・削除・変形・検索、Blueprintやノードグラフの作成・編集、ビューポート操作を行うためのツールを提供する。作者は自然言語コマンドでこれらの操作ができると説明している。"
     },
     {
       "name": "MatrixMedia（矩媒）",
@@ -71730,6 +71792,37 @@
       "fetched_at": "2026-11-18T15:14:58.932641+00:00",
       "path": "entries/other/modelscope-funclip.md",
       "summary": "READMEによると、FunASRの音声認識結果からテキスト区間や話者を選んで動画を切り出せます。複数区間の切り出し、動画全体と対象区間のSRT字幕出力にも対応すると説明されています。Paraformer、SeACo-Paraformerのホットワード設定、CAM++による話者認識のほか、SenseVoiceやMOSS"
+    },
+    {
+      "name": "Material Maker",
+      "genre": "other",
+      "url": "https://github.com/RodZill4/material-maker",
+      "repo": "RodZill4/material-maker",
+      "license": "MIT",
+      "stars": 6564,
+      "language": "GDScript",
+      "created": "2018-07-22",
+      "updated": "2026-12-05",
+      "forks": 457,
+      "open_issues": 321,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 858472,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2133611052323541323"
+      ],
+      "fetched_at": "2026-12-18T14:12:34.790531+00:00",
+      "path": "entries/other/rodzill4-material-maker.md",
+      "summary": "公式READMEは、プロシージャルなテクスチャ作成と3Dモデルへのペイントに使えるツールと説明しています。UIはGodotのGraphEditベースで、テクスチャとブラシをノードとして接続して扱います。"
     },
     {
       "name": "melonJS 2",
@@ -94352,6 +94445,37 @@
       "summary": "ACE-Step 1.5と連携し、歌詞付きの楽曲やインストゥルメンタルの生成、BPM・キー・拍子・長さの調整、スタイルタグや複数候補の生成に対応するとREADMEに記載されています。音源を参照した生成、既存音源のカバーや一部区間の再生成、音声編集、ボーカル等のステム抽出、動画生成機能も紹介されています。"
     },
     {
+      "name": "ACE-Step",
+      "genre": "tts-audio",
+      "url": "https://github.com/ACE-Music/ACE-Step",
+      "repo": "ACE-Music/ACE-Step",
+      "license": "Apache-2.0",
+      "stars": 5252,
+      "language": "Python",
+      "created": "2025-04-28",
+      "updated": "2026-12-14",
+      "forks": 691,
+      "open_issues": 158,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 14347,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2133611052323541323"
+      ],
+      "fetched_at": "2026-12-18T14:13:53.188098+00:00",
+      "path": "entries/tts-audio/ace-music-ace-step.md",
+      "summary": "公式READMEでは、テキストや歌詞からの音楽生成、複数ジャンル・楽器編成、歌唱表現、リミックスや歌詞編集などを機能として説明しています。作者による性能説明では、A100上で最大4分の音楽を20秒で生成するとしていますが、これはREADME記載の主張です。READMEは19言語を挙げ、上位10言語に日本語を含めています"
+    },
+    {
       "type": "repo",
       "name": "ACE-Step（v1 / 3.5B）",
       "genre": "tts-audio",
@@ -98620,6 +98744,37 @@
       "summary": "公式READMEでは、MiniMax H3のローカル動画生成、テキスト・始終フレーム・画像・動画・音声を使った入力、コミュニティLoRA、ComfyUI内の創作ワークスペースとノード表示、二段階サンプリング、バッチ生成、生成履歴を説明している。作者の説明では、対応NVIDIA GPUでVRAM・システムメモリ・ディスク"
     },
     {
+      "name": "ToonCrafter",
+      "genre": "video-gen",
+      "url": "https://github.com/Doubiiu/ToonCrafter",
+      "repo": "Doubiiu/ToonCrafter",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPUメモリの目安は実装や利用方法で異なります。READMEでは公式実装で約24〜27GB、コミュニティによる削減例で約10GBとされており、同等条件での再現性は未確認です。",
+      "stars": 6100,
+      "forks": 531,
+      "open_issues": 58,
+      "size_kb": 70584,
+      "language": "Python",
+      "created": "2024-05-28",
+      "updated": "2025-03-19",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2133611052323541323"
+      ],
+      "fetched_at": "2026-12-18T14:10:20.078406+00:00",
+      "path": "entries/video-gen/doubiiu-tooncrafter.md",
+      "summary": "2枚のカートゥーン画像の間を、事前学習済みの画像・動画拡散モデルの事前情報を利用して補間し、動画を生成します。READMEではスケッチ補間や、参照画像を使ったスケッチの着色も応用例として紹介されています。"
+    },
+    {
       "type": "repo",
       "name": "short-video-factory（AI Short Video Factory / 短视频工厂）",
       "genre": "video-gen",
@@ -99399,6 +99554,37 @@
       "fetched_at": "2026-11-22T14:28:45.187740+00:00",
       "path": "entries/video-gen/showlab-code2video.md",
       "summary": "知識ポイントを入力として、Manimの実行可能コードを使い教育動画を生成する。Plannerがストーリーボードを展開し、Coderがコードを合成し、Criticがアンカーを使ってレイアウトを改善する構成。READMEは明瞭さ・一貫性・再現性を特徴として述べていますが、ここでは独立検証していません。"
+    },
+    {
+      "name": "MMAudio",
+      "genre": "video-gen",
+      "url": "https://github.com/hkchengrex/MMAudio",
+      "repo": "hkchengrex/MMAudio",
+      "license": "MIT",
+      "stars": 2421,
+      "language": "Python",
+      "created": "2024-12-07",
+      "updated": "2026-02-23",
+      "forks": 291,
+      "open_issues": 14,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 9456,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者のREADMEではUbuntuのみでテストしたとされる。学習済みモデルの商用利用適性は保証されておらず、各学習データのライセンスにも留意が必要。README記載の性能値・生成結果は独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2133611052323541323"
+      ],
+      "fetched_at": "2026-12-18T14:13:37.534650+00:00",
+      "path": "entries/video-gen/hkchengrex-mmaudio.md",
+      "summary": "動画とテキストを条件に音声を生成し、動画に同期させる。動画入力なしのテキストからの音声生成にも対応。READMEは実験的な画像からの音声生成についても説明しているが、学習対象ではないとしている。作者が挙げる制限として、人間の発話に似た不明瞭な音、背景音楽の生成、未知の概念への弱さがある。"
     },
     {
       "name": "Helios",
