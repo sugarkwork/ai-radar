@@ -98,6 +98,8 @@
 - [X: itnavi2022 の投稿](https://x.com/itnavi2022/status/2121862399397593253)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: ilexax の投稿](https://x.com/ilexax/status/2133742590927544659)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: hawkymisc の投稿](https://x.com/hawkymisc/status/2121835396262756353)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: dextune の投稿](https://x.com/dextune/status/2121845656629469492)
@@ -158,6 +160,10 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121826778507354301)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121878936388821282)
+  - 公開に必須の根拠がそろっていません。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121878652837085385)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121843372973281379)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121842165345038769)
