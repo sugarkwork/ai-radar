@@ -8,6 +8,8 @@
 
 ## 2026-12-19（日本時間）
 
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2121921232316805158)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121913685258166276)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: techfryerr の投稿](https://x.com/techfryerr/status/2133895907594928393)
@@ -37,8 +39,12 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121909825454190854)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
+- [X: KenKenMkIISR の投稿](https://x.com/KenKenMkIISR/status/2121914859029967346)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: EveryDevAi の投稿](https://x.com/EveryDevAi/status/2120532501332631712)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: 0xclayo の投稿](https://x.com/0xclayo/status/2121916191987929594)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/cnr-isti-vclab/meshlab>。
 ## 2026-12-18（日本時間）
 
 - [X: zuzanna_pathway の投稿](https://x.com/zuzanna_pathway/status/2133567952041697378)
