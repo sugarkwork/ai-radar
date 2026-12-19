@@ -6487,14 +6487,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-18T00:38:39Z",
-      "forks": 208,
+      "fetched_at": "2026-12-19T02:38:38Z",
+      "forks": 211,
       "last_release": "v7.2.1",
       "last_release_at": "2026-12-18",
-      "open_issues": 124,
-      "size_kb": 1261285,
-      "stars": 493,
-      "updated": "2026-12-17"
+      "open_issues": 128,
+      "size_kb": 1281850,
+      "stars": 496,
+      "updated": "2026-12-19"
     },
     "domainsun/awesome-chinese-secondhand-slang": {
       "archived": false,
