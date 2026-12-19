@@ -1,5 +1,5 @@
 {
-  "count": 3782,
+  "count": 3792,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -62015,6 +62015,30 @@
       "summary": "単一のNVIDIA GeForce RTX 5090またはTesla V100上で、明示的に登録されたQwenチェックポイントを推論するC++/CUDAエンジン。テキスト・画像・動画を含むプロンプトに対応し、ローカルCLIまたはOpenAI/Anthropic互換HTTP APIから利用できる。ランタイムは単一GPU・"
     },
     {
+      "name": "6block/GLM-5.3-Flash-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/6block/GLM-5.3-Flash-GGUF",
+      "model": "6block/GLM-5.3-Flash-GGUF",
+      "license": "mit",
+      "downloads": 1014,
+      "likes": 6,
+      "created": "2026-08-27",
+      "updated": "2026-08-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での推論・再現性は未確認。カード記載のPPL値は投稿者による測定報告で、7×H100 80GB、wikitext-2、n_ctx=512、12 chunksの条件に限られ、独立実測ではない。カードは利用可能なファイルサイズをIQ1_M 70.7 GB、IQ2_XS 92.1 GB、IQ3_XXS 121 GB、IQ4_XS 167 GBと表示しているため、投稿の「本地可跑」は使用環境により異なる。READMEの言語欄は英語・中国語だが、モデルの日本語対応可否は確認できない。",
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122078789715014060"
+      ],
+      "fetched_at": "2026-12-19T21:11:45Z",
+      "path": "models/model-serving/6block-glm-5.3-flash-gguf.md",
+      "summary": "GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。"
+    },
+    {
       "name": "ARC-1.0",
       "genre": "model-serving",
       "url": "https://huggingface.co/rayline-ai/ARC-1.0",
@@ -62542,6 +62566,30 @@
       "summary": "GGUF形式の量子化モデルをローカル推論に使う手順がモデルカードに掲載されている。llama.cppではローカルサーバー起動またはCLI推論の例があり、Ollama用の実行例もある。これらはカードに記載された利用方法であり、実機での動作確認結果ではない。"
     },
     {
+      "name": "DeepSeek-V4.1-Flash-1017 GGUF（Unsloth）",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
+      "model": "unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Unslothは小さい1-bit量子化版に128GB以上、3-bitに256GB、フル精度に320GBのRAMを推奨している。これは配布元の推奨値。個別GGUFファイルの必要メモリや、元投稿にあるEngram／専門家のSSDオフロード条件は確認できていない。「最大3倍高速」やモデルのベンチマーク・改善効果は配布者／モデル提供元の主張で、独立実測ではない。",
+      "downloads": 641428,
+      "likes": 465,
+      "created": "2026-10-17",
+      "updated": "2026-11-15",
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122078789715014060"
+      ],
+      "fetched_at": "2026-12-19T21:08:51Z",
+      "path": "models/model-serving/unsloth-deepseek-v4.1-flash-1017-gguf.md",
+      "summary": "DeepSeek-V4.1-Flash-1017のGGUF量子化モデルをローカルで推論する。配布ページにはllama.cppのローカルサーバー／CLI、Ollama、Docker Model Runnerなどの手順がある。配布元は画像入力を含むvLLMの例も掲載している。"
+    },
+    {
       "name": "DeepSeek-V4.1-Flash-1214-Obliterated",
       "genre": "model-serving",
       "url": "https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
@@ -62794,6 +62842,31 @@
       "summary": "配布者は、このモデルをDeepSeek-V4.1-Flash-1017をabliterationした「uncensored」版と説明している。これは配布者による説明であり、出力傾向や安全性を独立評価した結果ではない。GGUFの量子化ファイルを含み、モデルカードにはllama.cppでローカル実行する例がある。"
     },
     {
+      "name": "Huihui GLM-5.3-Flash Abliterated GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF",
+      "model": "huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF",
+      "license": "mit",
+      "downloads": 468470,
+      "likes": 552,
+      "created": "2026-09-26",
+      "updated": "2026-10-09",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "作者自身が「crude, proof-of-concept implementation」と説明し、安全フィルタが大幅に低減され、センシティブ・不適切な出力が生じうると警告している。 カードはllama.cppの実行例にUnslothのllama.cpp PRへの言及を残す一方、同カードの更新欄では最新llama.cppがベースモデルを公式サポートすると記載している。対象GGUFで必要な実装版・条件はカードから確定できない。必要メモリや実行性能も独立確認していない。",
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122078789715014060"
+      ],
+      "fetched_at": "2026-12-19T21:13:09+00:00",
+      "path": "models/model-serving/huihui-ai-huihui-glm-5.3-flash-abliterated-gguf.md",
+      "summary": "作者のモデルカードによると、本配布物はzai-org/GLM-5.3-FlashをabliterationしたGGUFで、拒否応答を取り除く概念実証として作成された。カードは安全フィルタの低減によるセンシティブ、物議を醸す、または不適切な出力の可能性を警告している。これらは作者の説明であり、独立した効果・品質評価ではな"
+    },
+    {
       "name": "Hyperflare MoE Offload Predictors",
       "genre": "model-serving",
       "url": "https://huggingface.co/local-inference-lab/hyperflare-offload-predictors",
@@ -62945,6 +63018,79 @@
       ],
       "fetched_at": "2026-12-14T07:41:18.359651+00:00",
       "path": "articles/2026-12-13-author-llm.md"
+    },
+    {
+      "name": "Ling-3.1-flash",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash",
+      "model": "inclusionAI/Ling-3.1-flash",
+      "license": "mit",
+      "downloads": 6344,
+      "likes": 195,
+      "created": "2026-10-13",
+      "updated": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は量子化版を案内しているが、各配布物のファイル内容やこの公式モデルとの対応関係は未確認。投稿者の「本地可跑」という表現は一般的なPCでの実行を保証しない。",
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122078789715014060"
+      ],
+      "fetched_at": "2026-12-19T21:15:13Z",
+      "path": "models/model-serving/inclusionai-ling-3.1-flash.md",
+      "summary": "公式モデルカードは、560B総パラメータ、トークンあたり25B活性化パラメータ、1Mトークンのコンテキストを持つHybrid-linear MoEの推論モデルと説明している。一般エージェント、検索、オフィス業務、ソフトウェア開発などで改善したという記述は提供者の報告であり、独立評価としては扱わない。"
+    },
+    {
+      "name": "Ling-3.1-flash-1019 (abliterated) — GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/mrfakename/Ling-3.1-flash-1019-abliterated-GGUF",
+      "model": "mrfakename/Ling-3.1-flash-1019-abliterated-GGUF",
+      "license": "mit",
+      "downloads": 9820,
+      "likes": 2,
+      "created": "2026-10-28",
+      "updated": "2026-11-29",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "モデルカードに「This model will comply with harmful requests.」と明記されている。これは作者によるモデル特性の説明であり、独立検証ではない。 作者は有害な依頼にも応答すると明記。量子化ごとの必要メモリや実際の動作・性能は独立検証していない。READMEに示されたファイル規模はQ3_K_M 272 GB、Q4_K_M 346 GB、Q6_K 470 GB、Q8_0 608 GB。",
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122078789715014060"
+      ],
+      "fetched_at": "2026-12-19T21:16:18Z",
+      "path": "models/model-serving/mrfakename-ling-3.1-flash-1019-abliterated-gguf.md",
+      "summary": "Ling-3.1-flash-1019を元に、作者が拒否に関わる方向を編集したと説明するGGUF量子化モデル。モデルカードによると合計560B、アクティブ25Bパラメータ。作者は有害な依頼にも応答すると説明している。"
+    },
+    {
+      "name": "Ling-3.1-flash-1019 GGUF（bartowski量子化）",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/bartowski/Ling-3.1-flash-1019-GGUF",
+      "model": "bartowski/Ling-3.1-flash-1019-GGUF",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Q4_K_Mは配布ページ記載で357.97GB、複数パートです。必要なメモリ・ストレージ量や対象環境での動作・性能は個別に確認してください。配布ページ記載の手順と品質評価は配布者の説明であり、独立検証ではありません。",
+      "downloads": 28958,
+      "likes": 1,
+      "created": "2026-10-28",
+      "updated": "2026-10-28",
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122078789715014060"
+      ],
+      "fetched_at": "2026-12-19T21:15:30Z",
+      "path": "models/model-serving/bartowski-ling-3.1-flash-1019-gguf.md",
+      "summary": "Ling-3.1-flash-1019を元モデルとするGGUF量子化を取得し、配布ページ記載の手順でllama.cpp、vLLM、Ollamaなどから利用できます。Q4_K_Mは357.97GBと記載されています。"
     },
     {
       "name": "Ling-3.2-air-GGUF",
@@ -63669,6 +63815,30 @@
       "summary": "配布元カードは、本モデルを画像・動画入力に対応するDense 27Bモデルと説明している。画像・動画入力には別ファイルのvision projectorが必要。カードはAggressive版について、直接回答し拒否動作をしないことを意図した版と説明し、「0/465 Refusals」と記載している。これは配布者の説明・"
     },
     {
+      "name": "Qwen3.8-Flash-Next-GGUF (bartowski量子化版)",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/bartowski/Qwen3.8-Flash-Next-GGUF",
+      "model": "bartowski/Qwen3.8-Flash-Next-GGUF",
+      "license": "other",
+      "downloads": 100897,
+      "likes": 51,
+      "created": "2026-08-28",
+      "updated": "2026-10-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Q4_K_Mは配布者のREADMEで119.60GBと記載。実行に必要なメモリ量や速度は未確認。配布ページのライセンス表記はqwen-community-1.0。利用条件はリンク先ライセンスを確認すること。",
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122078789715014060"
+      ],
+      "fetched_at": "2026-12-19T21:11:19+00:00",
+      "path": "models/model-serving/bartowski-qwen3.8-flash-next-gguf.md",
+      "summary": "Qwen3.8-Flash-NextのGGUF量子化版を配布。READMEではテキスト入力と、mmprojファイルを使う画像入力に対応すると説明している。"
+    },
+    {
       "type": "article",
       "name": "Qwen3.8-Flash-Next量子化乗り換え体験と比較条件",
       "genre": "model-serving",
@@ -64168,6 +64338,30 @@
       "summary": "配布者は、ベースモデルのQwen4-35B-A3Bと比べて、推論の出力トークンを平均約29%削減し、平均正解率76.7%を維持したと報告しています。報告された評価では、ベースモデルの平均正解率は77.9%。ベンチマークごとの値には差があり、DeepSWEでは本モデルの正解率がベースより低い結果も示されています。画像・テ"
     },
     {
+      "name": "Unsloth GLM-5.3-Flash-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF",
+      "model": "unsloth/GLM-5.3-Flash-GGUF",
+      "license": "mit",
+      "downloads": 935472,
+      "likes": 556,
+      "created": "2026-08-26",
+      "updated": "2026-10-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文は複数モデルのまとめであり、記載の「GLM-5.3-Flash（320B / 18B活性、原生多模态）」は対象ページでも320Bモデル・ネイティブマルチモーダルとして説明されるが、実用性能や投稿の「本地可跑」一般化は独立検証していない。量子化ファイルの容量が大きく、実行可能性は環境に依存する。投稿はQ4_K_Mを例示するが、対象ページに同名ファイルがあることは確認できず、ページにはUD-Q4_K_XLなど異なる表記がある。",
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122078789715014060"
+      ],
+      "fetched_at": "2026-12-19T21:10:57Z",
+      "path": "models/model-serving/unsloth-glm-5.3-flash-gguf.md",
+      "summary": "GLM-5.3-FlashのGGUF量子化モデルを配布するHugging Faceリポジトリ。モデルページは320Bパラメータと複数の量子化形式を掲載し、Unslothはネイティブマルチモーダルモデルとして紹介している。"
+    },
+    {
       "name": "Unsloth Gemma 4 E2B IT QAT GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF",
@@ -64308,6 +64502,30 @@
       "fetched_at": "2026-12-15T08:09:28Z",
       "path": "models/model-serving/webbrain-one-webbrain-ringloop-16b-a1.4b.md",
       "summary": "inclusionAI/Ring-mini-2.0の中間層を2回通すループ型のテキスト生成モデル。作者の技術レポートによると、層5〜14を2パスで実行し、1パス目の内部状態を2パス目へ渡す。追加学習した10.53Mパラメータ以外のベース重みは凍結したと説明されている。"
+    },
+    {
+      "name": "bartowski/Qwen3.8-27B-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/bartowski/Qwen3.8-27B-GGUF",
+      "model": "bartowski/Qwen3.8-27B-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード記載の機能・量子化比較は配布者の説明・測定報告であり、独立した実機検証ではない。必要メモリや利用環境での速度・品質は確認していない。投稿の「256K」文脈長は対象リポジトリのモデルカードで確認できず、ここでは確定情報として扱わない。",
+      "downloads": 285585,
+      "likes": 248,
+      "created": "2026-08-14",
+      "updated": "2026-10-13",
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122078789715014060"
+      ],
+      "fetched_at": "2026-12-19T21:09:04Z",
+      "path": "models/model-serving/bartowski-qwen3.8-27b-gguf.md",
+      "summary": "Qwen3.8-27BのGGUF量子化モデルをローカルで利用できる。モデルカードはllama.cppでのテキスト利用と、mmprojファイルを組み合わせた画像入力に対応すると説明している。"
     },
     {
       "name": "basal-omni-2.0-mini-preview",
@@ -79048,6 +79266,37 @@
       "fetched_at": "2026-12-03T09:18:39.139473+00:00",
       "path": "entries/other/lilinji-english.md",
       "summary": "試験・学習分野ごとの英語語彙集を.xlsx/.txt形式で参照・利用できるとしている。READMEではIPA発音表記や定義を含む語彙集を掲げ、Anki、Quizlet、RemNote、Eudic向けに利用可能と説明している。"
+    },
+    {
+      "name": "Skid-Homework（打滑作业平台）",
+      "genre": "other",
+      "url": "https://github.com/cubewhy/skid-homework",
+      "repo": "cubewhy/skid-homework",
+      "stars": 2023,
+      "forks": 375,
+      "open_issues": 1,
+      "size_kb": 6220,
+      "language": "TypeScript",
+      "created": "2025-09-27",
+      "updated": "2026-09-14",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122072397423784234"
+      ],
+      "fetched_at": "2026-12-19T21:05:48.974333+00:00",
+      "path": "entries/other/cubewhy-skid-homework.md",
+      "summary": "公式READMEによると、複数の画像やPDFを扱い、AIに画像を送って回答を得られる。回答スタイルのカスタマイズや、回答の書き直し依頼にも対応すると説明されている。これらはREADMEに記載された機能であり、独立した動作確認はしていない。"
     },
     {
       "name": "ESP3D 3.1",
