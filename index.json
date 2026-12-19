@@ -1,5 +1,5 @@
 {
-  "count": 3755,
+  "count": 3756,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -49737,6 +49737,37 @@
       "fetched_at": "2026-12-17T04:31:54.214454+00:00",
       "path": "entries/link-asset/kepano-clipper-templates.md",
       "summary": "Obsidian Web Clipper 向けに、汎用・スキーマベースのレシピ／商品テンプレートと、Arxiv、Goodreads、Google Maps、IMDb、Letterboxd、Redfin、Wikipedia、YouTubeなどのサイト別テンプレートを提供する。READMEではIMDbのreference "
+    },
+    {
+      "name": "Arc",
+      "genre": "link-asset",
+      "url": "https://github.com/kuratlielia/uiarc",
+      "repo": "kuratlielia/uiarc",
+      "license": "MIT",
+      "stars": 1560,
+      "language": "TypeScript",
+      "created": "2026-09-24",
+      "updated": "2026-11-01",
+      "forks": 77,
+      "open_issues": 21,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 31,
+      "size_kb": 16930,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・導入情報を整理したもので、個別コンポーネントの実用性や実行結果は独立検証していません。READMEでは一部の紹介項目をArc Proとして別扱いしており、無料リポジトリには含まれません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/awe0_io/status/2121984430957043801"
+      ],
+      "fetched_at": "2026-12-19T11:07:48.543317+00:00",
+      "path": "entries/link-asset/kuratlielia-uiarc.md",
+      "summary": "READMEによると、Arcはアニメーションを組み込んだReactコンポーネントとページブロックのライブラリです。CSS Modulesとデザイントークンを使い、Motionによるアニメーション、キーボード操作への対応、各アニメーションのreduced motion経路を備えると説明されています。無料のオープンソース部"
     },
     {
       "name": "AI Game DevTools (AI-GDT)",
