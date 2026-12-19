@@ -1,5 +1,5 @@
 {
-  "count": 3695,
+  "count": 3700,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -22571,6 +22571,22 @@
       ],
       "fetched_at": "2026-11-29T23:57:22.394898+00:00",
       "path": "articles/2026-11-10-author-moonshot-rents-nvidia-s-top-ai-chips-in-china-documents-show.md"
+    },
+    {
+      "name": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+      "genre": "article",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AIatMeta/status/2134035004175028414"
+      ],
+      "fetched_at": "2026-12-19T02:15:45.422708+00:00",
+      "path": "articles/2026-12-18-author-muse-glimmer-1.5-pushing-the-frontier-of-local-agentic-models.md"
     },
     {
       "name": "Muse×LINEで通知に埋もれた情報を拾う方法",
@@ -74039,6 +74055,37 @@
       "summary": "READMEによると、新概念英語全4冊の教材をブラウザーで利用できます。課文音声の再生、文単位の再生、中英対照字幕に対応すると説明されています。独自教材を登録する仕組みもあり、book.json、MP3、LRCを用意して接続できます。"
     },
     {
+      "name": "VCV Rack",
+      "genre": "other",
+      "url": "https://github.com/VCVRack/Rack",
+      "repo": "VCVRack/Rack",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEからは対象OS、実行条件、具体的な導入手順、ライセンス条件を確認できません。ライセンスはGitHub APIの測定値でもunknownです。 GitHub APIでライセンスを確認できていません。",
+      "stars": 4499,
+      "forks": 480,
+      "open_issues": 307,
+      "size_kb": 19710,
+      "language": "C++",
+      "created": "2016-11-14",
+      "updated": "2025-11-04",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133979103867064342"
+      ],
+      "fetched_at": "2026-12-19T02:18:31.866815+00:00",
+      "path": "entries/other/vcvrack-rack.md",
+      "summary": "公式READMEはRackを「the host application for the VCV virtual Eurorack modular synthesizer platform」と説明しています。"
+    },
+    {
       "name": "MedSAM",
       "genre": "other",
       "url": "https://github.com/bowang-lab/MedSAM",
@@ -74285,6 +74332,37 @@
       "fetched_at": "2026-12-13T19:26:26.924002+00:00",
       "path": "entries/other/evoiz-agentic-design-patterns.md",
       "summary": "READMEによると、本書の全章PDFと章別Jupyter Notebookを使い、プロンプト連鎖、ルーティング、並列処理、リフレクション、ツール利用、計画、マルチエージェント、メモリ管理、RAG、ガードレールなどの設計パターンを学べる。"
+    },
+    {
+      "name": "Surge XT",
+      "genre": "other",
+      "url": "https://github.com/surge-synthesizer/surge",
+      "repo": "surge-synthesizer/surge",
+      "stars": 4240,
+      "forks": 530,
+      "open_issues": 147,
+      "size_kb": 520338,
+      "language": "C",
+      "created": "2018-09-20",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 39,
+      "commits_90d": 91,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133979103867064342"
+      ],
+      "fetched_at": "2026-12-19T02:19:01.410670+00:00",
+      "path": "entries/other/surge-synthesizer-surge.md",
+      "summary": "READMEはSurge XTを無料・オープンソースのハイブリッドシンセサイザーと説明している。ミュージシャン向けには、ソースビルドではなく公式サイトから対応バイナリをダウンロードするよう案内している。"
     },
     {
       "name": "resvg",
@@ -76575,6 +76653,37 @@
       "fetched_at": "2026-12-07T19:39:13.415369+00:00",
       "path": "entries/other/tedit-terraria-map-editor.md",
       "summary": "Terrariaのマップを編集する単体型のオープンソースエディターです。公式READMEは、ペイントに近い操作感でマップを編集できると説明しています。"
+    },
+    {
+      "name": "Vital",
+      "genre": "other",
+      "url": "https://github.com/mtytel/vital",
+      "repo": "mtytel/vital",
+      "license": "GPL-3.0",
+      "stars": 2269,
+      "language": "C++",
+      "created": "2021-02-10",
+      "updated": "2023-05-25",
+      "forks": 254,
+      "open_issues": 43,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 31560,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「AIエージェントを音楽制作スタジオにする」という利用方法や、エージェントとの連携・実用性は公式READMEで確認できない。READMEによると、このリポジトリはバイナリリリースより遅れて更新され、ソースからビルドした配布物にもGPLv3の遵守が必要。プリセットの再配布、商標の利用、特定Webサービスへの接続にも制限がある。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133979103867064342"
+      ],
+      "fetched_at": "2026-12-19T02:19:25.856507+00:00",
+      "path": "entries/other/mtytel-vital.md",
+      "summary": "公式READMEはVitalを「spectral warping wavetable synthesizer（スペクトルワーピング方式のウェーブテーブル・シンセサイザー）」と説明している。AIエージェントへの統合や、投稿にある制作ワークフローはREADMEでは確認できない。"
     },
     {
       "name": "eSIM Tools",
@@ -95454,6 +95563,37 @@
       "fetched_at": "2026-11-11T00:15:06.933199+00:00",
       "path": "entries/tts-audio/aratako-irodori-tts.md",
       "summary": "Flow MatchingベースのTTSの学習・推論コード。READMEでは、参照音声からのゼロショット音声クローニング、v4-Smallでのテキスト・参照音声・captionによる音声設計、複数参照クリップの連結、対応チェックポイントでの絵文字による話し方制御、CLI・Gradio推論、PEFT/LoRA微調整、Sp"
+    },
+    {
+      "name": "Audio Separator",
+      "genre": "tts-audio",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator",
+      "repo": "nomadkaraoke/python-audio-separator",
+      "license": "MIT",
+      "stars": 1580,
+      "language": "Python",
+      "created": "2023-06-30",
+      "updated": "2026-12-14",
+      "forks": 226,
+      "open_issues": 41,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 159933,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133979103867064342"
+      ],
+      "fetched_at": "2026-12-19T02:18:06.356760+00:00",
+      "path": "entries/tts-audio/nomadkaraoke-python-audio-separator.md",
+      "summary": "公式READMEは、音声ファイルをボーカル、伴奏、ドラム、ベース、ピアノ、ギターなど複数のステムに分離できると説明している。ノイズ除去やエコー・リバーブ除去も可能としている。WAV、MP3、FLAC、M4Aなどの形式に対応すると記載されている。"
     },
     {
       "name": "Haru",
