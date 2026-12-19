@@ -1,5 +1,5 @@
 {
-  "count": 3769,
+  "count": 3775,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -32682,6 +32682,37 @@
       "summary": "製品ローンチ動画、予告編、機能デモ向けに、各ビートの要素が次のビートへ引き継がれる連続ショットのモーションフィルムを制作するClaude Agent Skill。READMEは、HTMLで再構築したUI、時間に対する関数として定義する約38種類の動き、180度シャッターを模したモーションブラー、映像イベントに合わせたフ"
     },
     {
+      "name": "赛博算命 Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/jinchenma94/bazi-skill",
+      "repo": "jinchenma94/bazi-skill",
+      "license": "MIT",
+      "stars": 4469,
+      "language": "Python",
+      "created": "2026-04-04",
+      "updated": "2026-12-11",
+      "forks": 668,
+      "open_issues": 14,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 35,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はClaude Code / Codexでの利用を述べていますが、対象リポジトリのREADMEが説明するのはClaude Code用Skillで、Codex対応は記載されていません。 投稿はClaude Code / Codexで使えると述べていますが、READMEが説明するのはClaude Code用Skillです。Codex対応は確認できません。命理分析の正確性や実用性は独立検証されていません。READMEは伝統文化学習・娯楽向けとし、分析結果を意思決定の根拠にしないよう記載しています。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122033641224093835"
+      ],
+      "fetched_at": "2026-12-19T17:13:18.515298+00:00",
+      "path": "entries/coding-agent/jinchenma94-bazi-skill.md",
+      "summary": "READMEによると、対話形式で氏名・生年月日・出生時刻・性別・出生地などを収集し、四柱八字を排盤して、大運・流年を計算します。日主の強弱、十神、五行、格局、大運・流年を分析し、仕事・感情・健康などについて提案すると説明されています。九冊の古典命理書を参照すると記載されています。"
+    },
+    {
       "name": "Google Antigravity SDK",
       "genre": "coding-agent",
       "url": "https://github.com/google-antigravity/antigravity-sdk-python",
@@ -33883,6 +33914,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/niazmorshed2007-reanimate.md",
       "summary": "README describes a Claude Code skill that records animation references from a live site, screen recording, MP4, GIF, or Lottie file; builds an animation in the "
+    },
+    {
+      "name": "Numerologist Skills（你的赛博命理师）",
+      "genre": "coding-agent",
+      "url": "https://github.com/FANzR-arch/Numerologist_skills",
+      "repo": "FANzR-arch/Numerologist_skills",
+      "license": "MIT",
+      "stars": 2360,
+      "language": "Python",
+      "created": "2026-03-25",
+      "updated": "2026-12-06",
+      "forks": 382,
+      "open_issues": 0,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 185,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは幻覚を減らすことを設計目的として述べているが、その効果や実用上の精度は独立検証されていない。日本語を含む機能別の対応言語、Pythonの必要バージョン、各requirementsの依存パッケージ詳細はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122033641224093835"
+      ],
+      "fetched_at": "2026-12-19T17:12:54.518839+00:00",
+      "path": "entries/coding-agent/fanzr-arch-numerologist_skills.md",
+      "summary": "READMEによると、奇門遁甲は単事判断・择時・方位、紫微斗数は本命盤構造の解釈・宮位分析・大限流年、四柱八字は日主強弱・格局・十神・大運流年を扱う。各スキルには固定計算用のPython CLIがある。幻覚を減らすことはプロジェクトの設計目的として記載されているが、効果の独立検証はREADMEに示されていない。"
     },
     {
       "name": "boss-agent-cli",
@@ -35665,6 +35727,68 @@
       "summary": "READMEによると、SNSコンテンツ戦略、投稿・スレッド・カルーセル・キャプションの作成、既存コンテンツの再構成、投稿やアカウント指標の分析、改善提案などを行うスキル群です。LinkedIn、Twitter/X、Threads、Bluesky向けのテキスト中心機能と、Facebook、Instagram、TikTok"
     },
     {
+      "name": "月老 · 姻缘测算 Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/Ming-H/yinyuan-skills",
+      "repo": "Ming-H/yinyuan-skills",
+      "license": "unknown",
+      "language": "unknown",
+      "created": "2026-04-05",
+      "updated": "2026-04-05",
+      "forks": 125,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 27,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明と「構造化知識庫により有据可依」とする説明は作者側の記述で、独立した実用性・再現性の確認はない。知識ファイルの内容や測算結果の正確性、日本語対応、ライセンスは確認できていない。READMEはClaude Code向けと記載し、投稿にあるCodex対応は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 690,
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122033641224093835"
+      ],
+      "fetched_at": "2026-12-19T17:13:35.748625+00:00",
+      "path": "entries/coding-agent/ming-h-yinyuan-skills.md",
+      "summary": "READMEによると、八字合婚、生肖配对、紫微夫妻宫、求签问姻缘、桃花运势、红线测算の6モードを提供するとされる。必要情報はモードごとに異なり、双方の生年月日・出生時刻・性別、生肖または出生年、質問内容、現在の感情状況などを指定している。機能と結果の正確性は独立確認されていない。"
+    },
+    {
+      "name": "堪舆子 · 传统风水与八字顾问",
+      "genre": "coding-agent",
+      "url": "https://github.com/voidforall/fengshui.skill",
+      "repo": "voidforall/fengshui.skill",
+      "license": "MIT",
+      "stars": 680,
+      "language": "Python",
+      "created": "2026-04-11",
+      "updated": "2026-11-24",
+      "forks": 108,
+      "open_issues": 1,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 76,
+      "size_kb": 25635,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語での入出力対応はREADMEで確認できない。記載された機能・出力例の実用性や再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122033641224093835"
+      ],
+      "fetched_at": "2026-12-19T17:14:13.037712+00:00",
+      "path": "entries/coding-agent/voidforall-fengshui.skill.md",
+      "summary": "READMEでは、玄空飛星・八宅による住宅相談、择日、八字の解釈、城市五行地图、典籍の引用付き問答を機能として説明している。盤面・地図の英語版も生成すると記載。これらはプロジェクト作者の説明であり、効果を独立検証したものではない。"
+    },
+    {
       "name": "min-skill",
       "genre": "coding-agent",
       "url": "https://github.com/limin112/min-skill",
@@ -35729,6 +35853,37 @@
       "summary": "成長施策やマーケティングのワークフローに使うAIエージェント向けスキルを、戦略、顧客調査、SEO、CRO、コンテンツ、メール、広告、ソーシャル、営業、実験などの分野別に探せる。READMEには各スキルやコレクションの説明と配布元へのリンクが掲載されている。"
     },
     {
+      "name": "Master-skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/xr843/Master-skill",
+      "repo": "xr843/Master-skill",
+      "license": "unknown",
+      "stars": 632,
+      "language": "Python",
+      "created": "2026-04-04",
+      "updated": "2026-12-14",
+      "forks": 112,
+      "open_issues": 16,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 8391,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・導入方法・評価結果はプロジェクト側の説明です。ここでは実用性や再現性を独立検証していません。READMEではv1.0未達とされ、直近の記載評価は教理87.9%（基準90%）です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122033641224093835"
+      ],
+      "fetched_at": "2026-12-19T17:13:54.460283+00:00",
+      "path": "entries/coding-agent/xr843-master-skill.md",
+      "summary": "READMEの説明では、仏教の原典を出典として示すことを目指すAI祖師ペルソナのAgentSkillフレームワークです。16人の祖師と複数の学習モードを収録し、Claude Code、Cursor、Codex CLI、OpenCode、Gemini CLI向けに提供するとしています。FoJinの検索連携、オフラインの経"
+    },
+    {
       "name": "Beluga",
       "genre": "coding-agent",
       "url": "https://github.com/beluga-labs/beluga",
@@ -35791,6 +35946,37 @@
       "last_release_at": "2026-11-19",
       "path": "entries/coding-agent/claesbackman-ai-research-feedback.md",
       "summary": "Claude Code向けスキルを提供する。論文、事前分析計画、助成金申請書、論文と分析コードの整合性などをレビューし、構造化した報告を作成する。論文の政策向け要約やスライド作成、PDFからMarkdownへの変換、論文の静的Webサイト化などのスキルも含む。"
+    },
+    {
+      "name": "塔罗手记 · Tarot Notes",
+      "genre": "coding-agent",
+      "url": "https://github.com/daman-ovo-0404/tarot-skill",
+      "repo": "daman-ovo-0404/tarot-skill",
+      "license": "MIT",
+      "stars": 572,
+      "forks": 85,
+      "open_issues": 2,
+      "size_kb": 10333,
+      "language": "JavaScript",
+      "created": "2026-03-03",
+      "updated": "2026-12-17",
+      "archived": false,
+      "commits_30d": 17,
+      "commits_90d": 18,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122033641224093835"
+      ],
+      "fetched_at": "2026-12-19T17:14:38.621229+00:00",
+      "path": "entries/coding-agent/daman-ovo-0404-tarot-skill.md",
+      "summary": "78枚のイラスト付きタロットデッキと6種類の牌阵を使い、Webブラウザー、ローカルSkill、リモートMCPから牌を引ける。手動で番号を選ぶ方法とプログラムによる抽牌があり、牌阵表示や結果の再生にも対応するとREADMEに記載されている。解釈は質問、伝統的な牌義、正逆位置、牌位、牌同士の関係を軸にする。READMEは用"
     },
     {
       "name": "Refactoring UI Skill",
