@@ -10,6 +10,8 @@
 
 - [X: yangleiocx3 の投稿](https://x.com/yangleiocx3/status/2121937585178087536)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: xueyu1125 の投稿](https://x.com/xueyu1125/status/2121964787764715575)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: unity3dvfx の投稿](https://x.com/unity3dvfx/status/2133945745115893785)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2121941361121436086)
@@ -94,6 +96,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: double_burger_2 の投稿](https://x.com/double_burger_2/status/2121951076194881690)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: dextune の投稿](https://x.com/dextune/status/2121966456367960386)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: daniildesigns の投稿](https://x.com/daniildesigns/status/2121948155499675971)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: circlekinakoboo の投稿](https://x.com/circlekinakoboo/status/2121958647118860477)
@@ -118,6 +122,7 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: aksenHQ の投稿](https://x.com/aksenHQ/status/2120549864425795706)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/remotion-dev/remotion>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121921672382996560)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2121921671640633453)
@@ -137,6 +142,10 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF>。
+- [X: Tono_Ken3 の投稿](https://x.com/Tono_Ken3/status/2134134685722968499)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121962674225328604)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121947574278197516)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121940025231466724)
