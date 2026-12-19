@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3778 件 — リポジトリ 2668, リンク集 170, 記事 644, モデル 280, プロンプト 16 / ⚑ 要確認 3305 件
+収録 3780 件 — リポジトリ 2668, リンク集 170, 記事 645, モデル 281, プロンプト 16 / ⚑ 要確認 3306 件
 
 ## リポジトリ（2668）
 
@@ -3220,7 +3220,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（280）
+## モデル（281）
 
 ### モデル推論・配信（94）
 
@@ -3542,7 +3542,7 @@
 - **[mradermacher/gemma-4-31B-it-ARA-heretic-GGUF](models/other/mradermacher-gemma-4-31b-it-ara-heretic-gguf.md)** ⚑  free / mradermacher
   - gemma-4-31B-it-ARA-hereticのmradermacherによるGGUF配布。Sophon記事の引用にあるが別のテキストモデル。
 
-### 動画生成パイプライン（30）
+### 動画生成パイプライン（31）
 
 - **[10Eros-Max v1.0 Ref2VA Orthfix](models/video-gen/tenstrip-10eros-max.md)** ⚑
   - モデルカードでは、v1.0を複数画像参照、または単一画像の開始・終了フレーム入力を主な用途とする動画生成モデルとして説明している。音声を参照して声質を扱うオプションにも言及がある。複数参照画像の反映精度向上とキャラクター間の衣装混在抑制は投稿者の告知内容であり、独立した比較結果は確認できていない。
@@ -3562,6 +3562,8 @@
   - 公式モデルカードはLTX-2.5を動画・音声・世界シミュレーション向けとして説明し、テキストからの動画生成、画像からの動画生成、動画・音声を含む複数の入出力形式を掲載しています。カード内の手順にはテキスト動画生成、画像動画生成、空間アップスケーリングの例があります。
 - **[LTX-2.5 Stage 1 2-Step Distillation LoRA](models/video-gen/lvladikov-ltx-2.5-stage1-distill-2step-lora.md)** ⚑
   - LTX-2.5 distilledのStage 1に適用し、テキストからの動画生成・画像からの動画生成で映像と音声を含む初段を8ステップから2ステップにするLoRA。Stage 1専用で、refinerには適用しない。配布者は実験的で、素早いプレビュー向けと説明している。
+- **[LongCat-Video-Avatar-1.6](models/video-gen/meituan-longcat-longcat-video-avatar-1.6.md)**
+  - Meituan LongCatのモデルカードは、音声駆動の人物動画生成を目的とし、単一人物・複数人物のアニメーションと動画継続の推論例を掲載。配布者は、リップシンク、顔・身体の動き、長尺生成時の一貫性を改善したと説明している。10分超の動画生成についても配布者の説明であり、独立した動作確認ではない。
 - **[MAGI-2-preview-NVFP4](models/video-gen/colinb83-magi-2-preview-nvfp4.md)** ⚑
   - MAGI-2-previewの動画生成モデルをNVFP4形式の重みで利用できます。READMEによるとComfyUI用ファイルがあり、テキストからの動画生成、画像を使った動画生成、音声・動画の個別ガイダンスに対応するワークフローがノードパック側に用意されています。モデル作者はRTX PRO 6000 Blackwell
 - **[MiniMax H3 Temporal Upscaler 4x V2](models/video-gen/bobmcoy-minimaxh3_temporal_upscaler4x.md)** ⚑
@@ -3821,7 +3823,7 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（644）
+## 記事（645）
 
 ### 記事（550）
 
@@ -4433,6 +4435,16 @@
 - **[成人向けSEライブラリの分類・検索UI制作事例](articles/2026-11-09-https-x.com-de_nier_ai-status-2119342412611068332.md)** ⚑  @memuringo7544
 - **[音声を短文分割生成し接合部を調整する運用メモ](articles/2026-11-09-topic-ai_1610-audio-segment-join.md)** ⚑  @ai_1610
 
+### 画像生成・編集（7）
+
+- **[ChatGPT Images 2.6 GIFと参照画像登録の解説](articles/2026-11-09-https-x.com-midori_tatsuta-status-2119030202315743254.md)** ⚑  @midori_tatsuta
+- **[H3 Image Character Swap Multiple by Color v0.1：色分けマスクで人物を置換する手順](articles/2026-11-14-author-h3-image-character-swap-multiple-by-color-v0.1.md)** ⚑
+- **[Image Orchestrator 画像解析・ComfyUI再現探索アプリの制作事例](articles/2026-11-09-https-x.com-proto_jp-status-2119037274721866066.md)** ⚑  @proto_jp
+- **[MOSS-Image-Baseの二段階ComfyUIワークフロー](articles/2026-11-05-ciclosporin-moss-image-base-comfyui.md)** ⚑  Ciclosporin
+- **[MiniMax-H3-ImageをRTX 4070 12GBで解像度別に生成した時間の記録](articles/2026-11-14-author-minimax-h3-image-rtx-4070-12gb.md)** ⚑
+- **[P-H3の成人向け利用レポート（18+）](articles/2026-11-08-taki_auto-p-h3-adult-report.md)** ⚑  @taki_auto
+- **[totaku_originalのビジュアル完成度を高める制作手順](articles/2026-11-09-https-x.com-i-article-2118242706573135872.md)** ⚑  @shun_cmdouga
+
 ### プロンプト（デザイン/UI）（7）
 
 - **[AIエージェントに機能追加を急がせず、設計上の懸念があれば止める指示](articles/2026-11-08-author-ai.md)** ⚑
@@ -4451,15 +4463,6 @@
 - **[Claude Codeミートアップ札幌 LT：使い捨てガントチャートでタスクを一括更新](articles/2026-11-12-author-claude-code-lt.md)** ⚑
 - **[HackerTube](articles/2026-10-31-andrej-karpathy-hackertube.md)** ⚑  Andrej Karpathy
 - **[How to Master Fable 5.2 (Builder's Guide)](articles/2026-11-10-author-how-to-master-fable-5.2-builder-s-guide.md)** ⚑
-
-### 画像生成・編集（6）
-
-- **[ChatGPT Images 2.6 GIFと参照画像登録の解説](articles/2026-11-09-https-x.com-midori_tatsuta-status-2119030202315743254.md)** ⚑  @midori_tatsuta
-- **[Image Orchestrator 画像解析・ComfyUI再現探索アプリの制作事例](articles/2026-11-09-https-x.com-proto_jp-status-2119037274721866066.md)** ⚑  @proto_jp
-- **[MOSS-Image-Baseの二段階ComfyUIワークフロー](articles/2026-11-05-ciclosporin-moss-image-base-comfyui.md)** ⚑  Ciclosporin
-- **[MiniMax-H3-ImageをRTX 4070 12GBで解像度別に生成した時間の記録](articles/2026-11-14-author-minimax-h3-image-rtx-4070-12gb.md)** ⚑
-- **[P-H3の成人向け利用レポート（18+）](articles/2026-11-08-taki_auto-p-h3-adult-report.md)** ⚑  @taki_auto
-- **[totaku_originalのビジュアル完成度を高める制作手順](articles/2026-11-09-https-x.com-i-article-2118242706573135872.md)** ⚑  @shun_cmdouga
 
 ### モデル推論・配信（5）
 
@@ -6070,6 +6073,7 @@
 - [ChatR Labs Uncensored Omni — Quantized](models/image-gen/chatrlabs-qwen-image-2.1-uncensored-omni-quantized.md) — unverified / 4.47 GBはQ4_K_M変換器ファイルのサイズであり、モデル一式の容量ではない。テキストエンコーダー、プロセッサー、VAEは含まれず、ベースリポジトリから別途用意する必要がある。利用料金、アクセス条件、動作条件は構成に依存するため、投稿の「制限なし」「費用不要」は一般条件として確認できない。配布元記載の利用許諾はQwen Research License Agreementで、別途許諾がない限り非商用の研究・評価用途に限定。
 - [Clipdrop](links/image-gen/https-clipdrop.co.md) — unverified / 無料20回/24h・Pro月15ドルは2026-11-08の確認記録。現行枠と有料条件は未確認。画像処理品質の実行確認なし。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [G-STAR](models/image-gen/dagroup-pku-g-star.md) — unverified / Hugging FaceのMIT表記と同配布物のLICENSEは確認できるが、モデル重み自体へのライセンス適用範囲は資料から切り分けられない。
+- [H3 Image Character Swap Multiple by Color v0.1：色分けマスクで人物を置換する手順](articles/2026-11-14-author-h3-image-character-swap-multiple-by-color-v0.1.md) — unverified / 作者の資料では実験的リリースとされ、結果は元画像・マスク・参照画像・seedにより変動する。表情・視線・頭の角度は安定して保持されず、手や服、照明、色調にも制約がある。資料記載の手順・効果は独立した実機検証をしていない。配布LoRAはMiniMax H3 Image派生物で、独立したライセンス付与はなく、基盤モデルのライセンス条件に従う。
 - [HotaruBreedAnima v3.0](models/image-gen/jujohotaru-breedseriesforanima.md) — unverified / LoRA互換性向上や画質等の調整・改善は作者の説明であり、独立した性能検証結果ではありません。実用時の再現性は未確認です。利用条件はCircleStone Labs Non-Commercial License v1.2に従い、非商用・非本番用途に制限されます。
 - [Image Orchestrator 画像解析・ComfyUI再現探索アプリの制作事例](articles/2026-11-09-https-x.com-proto_jp-status-2119037274721866066.md) — unverified / DGX Spark上の個人構成でコード・利用URLは未公開。LPIPS目標未達等も表示され、UIや作者所感は再現品質の保証ではない。サービス停止の発言あり。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Krea](links/image-gen/https-www.krea.ai.md) — unverified / 一覧への掲載は第三者の利用実証ではない。有料機能・商用条件・入力画像の扱いを契約前に確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。

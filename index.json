@@ -1,5 +1,5 @@
 {
-  "count": 3778,
+  "count": 3780,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -48427,6 +48427,24 @@
       "last_release_at": "2026-11-07",
       "path": "entries/image-gen/blackll7-moss-image-edit-grabtag.md",
       "summary": "参照画像を名前付き領域に分割し、領域IDカラーマップやlayout.jsonを生成する。READMEによると、plan/build、colormap、depth-colormap、chromaのCLIを備え、chromaはグリーンスクリーンのマッティングに使う。MOSS-Image / ComfyUI向けの入力を作成す"
+    },
+    {
+      "name": "H3 Image Character Swap Multiple by Color v0.1：色分けマスクで人物を置換する手順",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Alissonerdx/Minimax-H3-ComfyUI/blob/main/docs/character-swap-image-multiple-by-color.md",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の資料では実験的リリースとされ、結果は元画像・マスク・参照画像・seedにより変動する。表情・視線・頭の角度は安定して保持されず、手や服、照明、色調にも制約がある。資料記載の手順・効果は独立した実機検証をしていない。配布LoRAはMiniMax H3 Image派生物で、独立したライセンス付与はなく、基盤モデルのライセンス条件に従う。",
+      "type": "article",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Alissonerdx/status/2122055830690480444"
+      ],
+      "fetched_at": "2026-12-19T19:08:11.637830+00:00",
+      "path": "articles/2026-11-14-author-h3-image-character-swap-multiple-by-color-v0.1.md"
     },
     {
       "name": "HotaruBreedAnima v3.0",
@@ -107498,6 +107516,28 @@
       "fetched_at": "2026-12-15T07:04:49.805530+00:00",
       "path": "models/video-gen/lvladikov-ltx-2.5-stage1-distill-2step-lora.md",
       "summary": "LTX-2.5 distilledのStage 1に適用し、テキストからの動画生成・画像からの動画生成で映像と音声を含む初段を8ステップから2ステップにするLoRA。Stage 1専用で、refinerには適用しない。配布者は実験的で、素早いプレビュー向けと説明している。"
+    },
+    {
+      "name": "LongCat-Video-Avatar-1.6",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6",
+      "model": "meituan-longcat/LongCat-Video-Avatar-1.6",
+      "license": "mit",
+      "downloads": 12334,
+      "likes": 394,
+      "created": "2026-11-13",
+      "updated": "2026-11-13",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2122052767216775640"
+      ],
+      "fetched_at": "2026-12-19T19:05:00Z",
+      "path": "models/video-gen/meituan-longcat-longcat-video-avatar-1.6.md",
+      "summary": "Meituan LongCatのモデルカードは、音声駆動の人物動画生成を目的とし、単一人物・複数人物のアニメーションと動画継続の推論例を掲載。配布者は、リップシンク、顔・身体の動き、長尺生成時の一貫性を改善したと説明している。10分超の動画生成についても配布者の説明であり、独立した動作確認ではない。"
     },
     {
       "name": "MAGI-2-preview-NVFP4",
