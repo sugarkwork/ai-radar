@@ -1,5 +1,5 @@
 {
-  "count": 3725,
+  "count": 3742,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15594,6 +15594,37 @@
       "summary": "チュートリアル動画（YouTube のURL、またはローカルの動画ファイル）を、コーディングエージェントが繰り返し使える**手順書（Skill）**に変換する。"
     },
     {
+      "name": "Grok Bot Templates",
+      "genre": "agent-framework",
+      "url": "https://github.com/cobusgreyling/grok-bot-templates",
+      "repo": "cobusgreyling/grok-bot-templates",
+      "license": "MIT",
+      "stars": 174,
+      "language": "JavaScript",
+      "created": "2026-08-29",
+      "updated": "2026-09-24",
+      "forks": 35,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 768,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上の手順・機能説明は独立検証していない。投稿にある「146 templates」「$28,700」「700以上がGitHubで稼働」という主張は、READMEの「49 templates」等と一致する根拠を確認できず、掲載対象に含めない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:15:28.376447+00:00",
+      "path": "entries/agent-framework/cobusgreyling-grok-bot-templates.md",
+      "summary": "作者のREADMEによると、Grok Bot向けに49個のテンプレート、10チーム、47スキル、8ルーチンを提供し、プロフィールの雛形やチーム構成を選んで利用できます。Bot Readyスコアやテンプレート検証用CLIも案内されています。"
+    },
+    {
       "name": "BANK OF AI Skills",
       "genre": "agent-framework",
       "url": "https://github.com/BofAI/skills",
@@ -16036,6 +16067,37 @@
       "summary": "7つのポータブルなMarkdownスキルで、研究課題の設定、根拠と主張の対応付け、競合仮説と検証方法の設計、検索・計算・実験の実行、結論の確認、証拠と不確実性の統合を支援する。任意のPythonスクリプトは記録の構造や参照、終了条件を検査する。READMEは、科学的真偽や情報源の信頼性、文章の忠実性を判定するものではな"
     },
     {
+      "name": "Grok Factory",
+      "genre": "agent-framework",
+      "url": "https://github.com/jaredtrichard/grok-factory",
+      "repo": "jaredtrichard/grok-factory",
+      "stars": 83,
+      "forks": 21,
+      "open_issues": 0,
+      "size_kb": 165,
+      "language": "unknown",
+      "created": "2026-08-25",
+      "updated": "2026-10-05",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:16:24.695113+00:00",
+      "path": "entries/agent-framework/jaredtrichard-grok-factory.md",
+      "summary": "READMEによると、Grok Bot向けのソフトウェア開発・調査・汎用作業用パック。Firstmateが窓口となり、ソフトウェア作業ではプロジェクト別の担当 bot とレビューを経てPRを作成する。調査では銘柄スクリーニングや指定銘柄の調査を行い、調査結果やモデルをPRにまとめる構成と説明されている。これらはREAD"
+    },
+    {
       "name": "Le Bureau des agents (The Agents' Office)",
       "genre": "agent-framework",
       "url": "https://github.com/devlikemasta/bureau-des-agents",
@@ -16065,6 +16127,161 @@
       "fetched_at": "2026-12-10T00:33:52.796890+00:00",
       "path": "entries/agent-framework/devlikemasta-bureau-des-agents.md",
       "summary": "Claude Codeの実際のサブエージェントが作業する様子を、ピクセルアートのオフィス内で表示する。READMEによると、Maxが依頼を読み、専門エージェントを呼び出し、エージェントごとの作業内容や報告を確認できる。作成したウェブサイトの表示やコード確認、過去のミッションの再生、画面撮影用のカメラ操作にも対応する。"
+    },
+    {
+      "name": "Five Grok Bots, one vault",
+      "genre": "agent-framework",
+      "url": "https://github.com/mKay00/grok-bot-second-brain",
+      "repo": "mKay00/grok-bot-second-brain",
+      "license": "unknown",
+      "stars": 76,
+      "language": "TypeScript",
+      "created": "2026-08-30",
+      "updated": "2026-08-30",
+      "forks": 23,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 139,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が紹介する146テンプレート、価格、GitHubでの稼働数は添付READMEで確認できない。このリポジトリのREADMEは5ボットの個人用ナレッジ・アクションシステムの計画として説明しており、ライブシステムやインストーラーではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:15:44.105853+00:00",
+      "path": "entries/agent-framework/mkay00-grok-bot-second-brain.md",
+      "summary": "READMEの手順では、Grok Bot上にConductor、Capture、Memory、Ops、Researchの5つの役割別ボットを作成し、共有保管庫とグループチャット、回答内容に応じたルーティンを設定する。セットアップでは質問票、プロンプト作成、空の保管庫コピー、必要なコネクター設定、各ボットの作成、初回タス"
+    },
+    {
+      "name": "multiBot",
+      "genre": "agent-framework",
+      "url": "https://github.com/simo255/multiBot",
+      "repo": "simo255/multiBot",
+      "license": "MIT",
+      "stars": 73,
+      "language": "Shell",
+      "created": "2026-09-02",
+      "updated": "2026-09-02",
+      "forks": 17,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 28,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された構成・対応CLI・セットアップ手順は公式READMEの説明に基づきます。実用性や再現性は独立に確認していません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:17:02.284077+00:00",
+      "path": "entries/agent-framework/simo255-multibot.md",
+      "summary": "READMEによると、multiBotはGrokを調整役として使い、Cursor、grok-build、Antigravity、OpenAI Codex、Claude Code、OpenCodeなどのCLIを子エージェントとして起動し、作業を委任する構成です。Grok側はオーケストレーションのみを担い、推論とツール利用"
+    },
+    {
+      "name": "foreman",
+      "genre": "agent-framework",
+      "url": "https://github.com/Archive228/foreman",
+      "repo": "Archive228/foreman",
+      "license": "MIT",
+      "stars": 72,
+      "language": "TypeScript",
+      "created": "2026-08-26",
+      "updated": "2026-09-01",
+      "forks": 17,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2227,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:17:42.499524+00:00",
+      "path": "entries/agent-framework/archive228-foreman.md",
+      "summary": "READMEによると、Gitで宣言したクルーをgbot --jsonの状態と照合し、各Botの作業状況を根拠付きで表示するboard、仕様への合格判定を独立したgraderのverdictに結び付けるspec機能、宣言した権限と共有VM上のアクセスとの差を表示するexposure機能を提供する。READMEは、Grok"
+    },
+    {
+      "name": "Grok Bot Profiles",
+      "genre": "agent-framework",
+      "url": "https://github.com/HAEGONG/grok-bot-profiles",
+      "repo": "HAEGONG/grok-bot-profiles",
+      "license": "CC-BY-4.0",
+      "stars": 71,
+      "language": "unknown",
+      "created": "2026-08-25",
+      "updated": "2026-08-27",
+      "forks": 16,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 133,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「146 templates」「$28,700相当」「700超がGitHubで稼働」という主張はREADMEでは確認できない。READMEのQuick startに掲載されているプロフィールは4件。投稿者の価格・稼働数の主張は未確認。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:17:30.250104+00:00",
+      "path": "entries/agent-framework/haegong-grok-bot-profiles.md",
+      "summary": "READMEは、Grok Bot向けの役割別プロフィール集と説明している。各プロフィールには担当する仕事、成果物、権限の境界が定義される。開発用の例として、仕様作成、バグ再現、PR作成、PR検証の4プロフィールが掲載されている。"
+    },
+    {
+      "name": "Grok Bot Architecture",
+      "genre": "agent-framework",
+      "url": "https://github.com/tiagovilasboas/grok-bot-architecture",
+      "repo": "tiagovilasboas/grok-bot-architecture",
+      "license": "MIT",
+      "stars": 69,
+      "language": "JavaScript",
+      "created": "2026-09-07",
+      "updated": "2026-11-10",
+      "forks": 19,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 41,
+      "size_kb": 445,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はSpaceXAIが146個のGrok Botテンプレートを配布し、通常価格28,700ドルと主張するが、このリポジトリのREADMEは独立したMITライセンスの参照アーキテクチャで、Grok Bot製品のソースコードを含まず、xAIと非提携と説明している。 このリポジトリはGrok Bot製品のソースコードやテンプレート配布物ではなく、xAIやCursorとも非提携とREADMEに記載。README記載の手順・機能の実用性は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:15:23.543838+00:00",
+      "path": "entries/agent-framework/tiagovilasboas-grok-bot-architecture.md",
+      "summary": "AIエージェントチームを、役割ごとの責務、型付きハンドオフ、共有状態、人間の承認ゲート、MCPコネクタで構成する参照アーキテクチャ。Grok Bot向け手順には、コーディネーターと専門Botの作成、9つの役割スキルの導入、承認ポリシー設定、ウォークスルーが含まれる。汎用手順では契約データの検証や承認ライフサイクルを確認"
     },
     {
       "name": "Spring AI TypeSafe",
@@ -16226,6 +16443,37 @@
       "summary": "公式READMEはcritを、対象GPUとLLMに合わせた高性能推論エンジンの構築・最適化を支援するエージェント型ツールキットと説明している。runtime foundation、再利用可能なプラグイン、GPU向けに調整するカーネル、ハードウェアの限界との比較や品質・正確性確認を含む評価機能を提供すると記載。性能値やケ"
     },
     {
+      "name": "BOTROSTER",
+      "genre": "agent-framework",
+      "url": "https://github.com/mandarwagh9/botroster",
+      "repo": "mandarwagh9/botroster",
+      "license": "Apache-2.0",
+      "stars": 53,
+      "language": "Rust",
+      "created": "2026-08-19",
+      "updated": "2026-12-14",
+      "forks": 15,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 14,
+      "size_kb": 31234,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べる146個のGrok Botテンプレート、価格、GitHub上の稼働数と、本リポジトリとの関係はREADMEから確認できない。READMEはpre-alphaとし、ハイパーバイザー未実装で、現状のゲストはローカルマシン上のプロセスと説明している。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:18:52.697201+00:00",
+      "path": "entries/agent-framework/mandarwagh9-botroster.md",
+      "summary": "名前付きのAIエージェントが会話・メモリ・スケジュールを保持し、共有コンピューター上のブラウザー、シェル、ファイルシステムを使う。ツール実行の承認、エージェント間の引き継ぎ、グループスレッド、ルーチン、ACP対応エディターとの接続機能をREADMEが説明している。"
+    },
+    {
       "repo": "ry0narushima/bettersearch",
       "name": "BetterSearch",
       "genre": "agent-framework",
@@ -16380,6 +16628,68 @@
       "fetched_at": "2026-12-13T13:29:03.086386+00:00",
       "path": "entries/agent-framework/michaelboeding-skills.md",
       "summary": "READMEでは、単一目的のエージェントスキルと、複数のスキルやサブエージェントを組み合わせる上位のエージェントスキルを紹介している。画像・動画・音声・音楽の生成、チャートやスライドの作成、メディア処理などが例として挙げられている。"
+    },
+    {
+      "name": "gbq (grokbot-queue)",
+      "genre": "agent-framework",
+      "url": "https://github.com/ShuhangGe/grokbot-queue",
+      "repo": "ShuhangGe/grokbot-queue",
+      "license": "MIT",
+      "stars": 32,
+      "language": "Shell",
+      "created": "2026-08-29",
+      "updated": "2026-11-24",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 255,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:18:26.180633+00:00",
+      "path": "entries/agent-framework/shuhangge-grokbot-queue.md",
+      "summary": "Grok Botデスクトップアプリを介して複数のBotにタスクを並行して割り当て、結果を収集するCLIツール。gbq ask、send、run、submit、dispatch、collectなどのコマンドを提供します。READMEでは、タスクの投入・回収にSSH、Botの起動にElectron CDPを使う構成と説明さ"
+    },
+    {
+      "name": "Grok Bot Gateway",
+      "genre": "agent-framework",
+      "url": "https://github.com/dimpurr/grok-bot-gateway",
+      "repo": "dimpurr/grok-bot-gateway",
+      "license": "Apache-2.0",
+      "stars": 29,
+      "language": "Python",
+      "created": "2026-10-03",
+      "updated": "2026-11-05",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 24,
+      "size_kb": 101,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文が示すテンプレート数・価格・利用状況は、対象リポジトリのREADMEで確認できません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:18:03.183787+00:00",
+      "path": "entries/agent-framework/dimpurr-grok-bot-gateway.md",
+      "summary": "READMEによると、ゲートウェイBotの公式webhook経由でBot一覧、会話履歴のページ取得、Botへのメッセージ送信、疎通確認ができます。askは送信後に返信を待つ操作です。結果の返却経路は既定では無効で、必要に応じて設定します。"
     },
     {
       "name": "jevwire",
@@ -38030,6 +38340,37 @@
       "summary": "Claude Code向けのプラグイン／スキル集。READMEでは、依存関係更新PRのレビュー・修正・mergeの指揮、Codex CLIやsubagentへの相談、対話で決まった作業・制約の書き出しと別セッションでの読み込み、PRレビュー報告書の作成、脆弱性調査と自動修正・mergeなどを紹介している。これらはREA"
     },
     {
+      "name": "grokbot-x",
+      "genre": "coding-agent",
+      "url": "https://github.com/YannisKiefer/grokbot-x",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は146個のGrok Botテンプレートや700以上の稼働ボットを主張していますが、対象READMEはX成長エージェントとして説明し、Quickstartでは5つのSKILL.mdファイルに言及しています。テンプレート数と稼働数はREADMEで確認できません。 元投稿は「146 Grok Bot templates」「700以上がGitHubで稼働」などと述べていますが、対象リポジトリのREADMEはX成長エージェントとして説明し、Quickstartでは5つのSKILL.mdをGrok Botのスキルフォルダに配置するとしています。テンプレート数や稼働数の主張はこのREADMEでは確認できません。README記載の効果や運用上の主張は独立検証していません。",
+      "repo": "YannisKiefer/grokbot-x",
+      "stars": 93,
+      "forks": 18,
+      "open_issues": 2,
+      "size_kb": 1882,
+      "language": "Python",
+      "created": "2026-08-26",
+      "updated": "2026-11-09",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:19:11.841978+00:00",
+      "path": "entries/coding-agent/yanniskiefer-grokbot-x.md",
+      "summary": "READMEによると、Typefully API経由でオリジナル投稿を公開し、返信はTypefullyの下書きとして作成して人が確認後に公開します。投稿結果をJSONLに記録し、夜間に保留データでスキル編集を評価する構成です。READMEは編集の採否を評価ゲートで決めると説明しています。"
+    },
+    {
       "name": "QuadLoom",
       "genre": "coding-agent",
       "url": "https://github.com/AidenZhao/QuadLoom",
@@ -38059,6 +38400,37 @@
       "fetched_at": "2026-12-15T15:24:51.415047+00:00",
       "path": "entries/coding-agent/aidenzhao-quadloom.md",
       "summary": "Claude CodeまたはCodexからBlender内の高ポリゴンメッシュを四角形メッシュへリトポロジーするエージェントスキル。READMEは、目・口・関節の周囲にエッジループを配置し、領域ごとにメッシュを構築すると説明している。入力形式は.obj、.fbx、.glb、.gltf、.ply、.stl、出力はreto"
+    },
+    {
+      "name": "jev-use",
+      "genre": "coding-agent",
+      "url": "https://github.com/shitianfang/jev-use",
+      "repo": "shitianfang/jev-use",
+      "license": "MIT",
+      "stars": 89,
+      "language": "JavaScript",
+      "created": "2026-09-19",
+      "updated": "2026-09-22",
+      "forks": 14,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 11321,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのデモや性能数値は作者が示す実行結果であり、独立した実測ではない。実用時の性能・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121958989474766997"
+      ],
+      "fetched_at": "2026-12-19T06:11:35.517688+00:00",
+      "path": "entries/coding-agent/shitianfang-jev-use.md",
+      "summary": "Claude Code、Codex、piで、文章出力が不要な判断をJevに委ね、文章作成が必要な場合はLLMへ引き継ぐ。READMEには、シェルコマンドの判定ゲート、コンテキスト圧縮、方向選択などのデモが掲載されている。README上の数値は作者が示すデモ結果で、独立した測定ではない。"
     },
     {
       "name": "wobnimo",
@@ -38437,6 +38809,37 @@
       "summary": "Diorama SVG、Worlds、Pixel、Ditherの4種類のエージェントスキルを提供する。説明をもとに、インタラクティブなSVGイラスト、人物が動くミニチュアの物語、ディザ処理したピクセルアートなどを作成し、オフラインで開ける単一HTMLにする。READMEは各スキルの描画方式や出力サイズの目安も説明してい"
     },
     {
+      "name": "grokbot-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/jeremybrasher/grokbot-skills",
+      "repo": "jeremybrasher/grokbot-skills",
+      "license": "unknown",
+      "stars": 42,
+      "language": "Python",
+      "created": "2026-08-28",
+      "updated": "2026-09-15",
+      "forks": 13,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5032,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は146件の無料Grok Botテンプレートと主張するが、READMEは採用済み項目を10件列挙し、公開スキルdirectory由来のスキル集と説明している。投稿の件数・価格・チーム構成はREADMEで確認できない。 投稿は146件の無料Grok Botテンプレートをうたうが、READMEが記載する採用済み項目は10件で、公開directory由来のスキル集と説明されている。投稿の件数・価格・チーム構成の主張はREADMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:19:43.804986+00:00",
+      "path": "entries/coding-agent/jeremybrasher-grokbot-skills.md",
+      "summary": "Grok Bot向けのエージェントスキルを収録する。READMEには、採用済みスキルとスキルライブラリのコレクションが列挙されている。"
+    },
+    {
       "name": "Awesome Grok Bot",
       "genre": "coding-agent",
       "url": "https://github.com/mergisi/awesome-grokbot",
@@ -38683,6 +39086,37 @@
       "fetched_at": "2026-12-09T15:41:34.454881+00:00",
       "path": "entries/coding-agent/leduardo99-diorama.md",
       "summary": "公式READMEによると、TypeScriptで小道具、景色、エフェクト、リグ付きキャラクター、アイコン、HUD部品を作り、共通のカメラとライトでレンダリングして、PNGまたはJPEGのスプライトシートとatlas JSONに出力する。キャラクターのアニメーションにはイベント、ソケット、root motionを含められ"
+    },
+    {
+      "name": "Gatekeeper",
+      "genre": "coding-agent",
+      "url": "https://github.com/AgriciDaniel/gatekeeper",
+      "repo": "AgriciDaniel/gatekeeper",
+      "license": "MIT",
+      "stars": 30,
+      "language": "Python",
+      "created": "2026-09-23",
+      "updated": "2026-09-23",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 161,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明を根拠に登録。実用上の効果や再現性は独立に確認していない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121958989474766997"
+      ],
+      "fetched_at": "2026-12-19T06:13:19.391577+00:00",
+      "path": "entries/coding-agent/agricidaniel-gatekeeper.md",
+      "summary": "READMEでは、入力したプロンプトをルールで絞り込み、Jevの型付き判定で扱うエージェントまたはスキルを選ぶClaude Code用フックとして説明されている。結果はallow、route、suggest、confirm、escalate、blockに分類され、設定により助言やブロックを行う。別の利用方法として、Ma"
     },
     {
       "name": "Blockout 2 Real",
@@ -86074,6 +86508,37 @@
       "summary": "READMEによると、Hy-MT3は1.8B、7B、30B-A3B（MoE）の翻訳モデル群で、翻訳指示への追従やゲームのローカライズ、画像翻訳を想定した機能を説明している。既定翻訳、用語指定、文体指定、ユーザー設定、区切り文字の保持、構造化データの翻訳についてプロンプト例がある。モデル配布先としてHugging Fac"
     },
     {
+      "name": "Jeview",
+      "genre": "other",
+      "url": "https://github.com/andududu/jeview",
+      "repo": "andududu/jeview",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、APIキーはSQLiteに平文保存され、同じマシン上のプロセスは記録済み呼び出しの閲覧とキーを使った呼び出しが可能。ログイン機能がなく、公開アドレスの背後に置かないよう明記されている。",
+      "stars": 69,
+      "forks": 11,
+      "open_issues": 1,
+      "size_kb": 873,
+      "language": "JavaScript",
+      "created": "2026-09-21",
+      "updated": "2026-09-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 15,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121958989474766997"
+      ],
+      "fetched_at": "2026-12-19T06:11:45.691720+00:00",
+      "path": "entries/other/andududu-jeview.md",
+      "summary": "Jevクライアントの接続先をJeviewに向けると、リクエストをTypeSafeへ中継し、回答を返し、呼び出しをローカルSQLiteに保存してライブマップに表示する。プロジェクト名やラベルで呼び出しをグループ化でき、Jeview-Triggerヘッダーで呼び出し同士を関連付けられる。READMEでは、Jeview自体は"
+    },
+    {
       "name": "Perler Beads Generator",
       "genre": "other",
       "url": "https://github.com/Jett-Wu/Perler_Beads_Generator",
@@ -86726,6 +87191,66 @@
       "fetched_at": "2026-11-19T19:14:26.546280+00:00",
       "path": "entries/other/somarkai-somarkdown.md",
       "summary": "MarkdownソースをHTML文字列へ変換するコンパイラ。CommonMark互換をうたい、数式（KaTeX、mhchem）、SMILES化学構造（SmilesDrawer）、コードブロックの強調表示（highlight.js）、目次生成、画像表示、図表キャプションに対応するとREADMEに記載。ブラウザーとNode"
+    },
+    {
+      "name": "partway",
+      "genre": "other",
+      "url": "https://github.com/tostechbr/partway",
+      "repo": "tostechbr/partway",
+      "license": "MIT",
+      "stars": 32,
+      "language": "Swift",
+      "created": "2026-09-23",
+      "updated": "2026-09-24",
+      "forks": 4,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 38,
+      "size_kb": 623,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2121958989474766997"
+      ],
+      "fetched_at": "2026-12-19T06:12:40.920416+00:00",
+      "path": "entries/other/tostechbr-partway.md",
+      "summary": "macOSで音声からアプリ起動、新規ノート作成、ウェブサイトを開く、検索、テキスト入力を行う。READMEによると、発話途中の部分書き起こしをJevに送り、アプリ名が明確になった場合は発話途中に起動し、検索や入力などは発話の間を待つ。複数の指示を続けて話すこともできる。これらはREADME記載の説明であり、独立した実機"
+    },
+    {
+      "name": "DRAW",
+      "genre": "other",
+      "url": "https://github.com/grymmjack/DRAW",
+      "repo": "grymmjack/DRAW",
+      "license": "MIT",
+      "stars": 30,
+      "language": "QuickBASIC",
+      "created": "2022-12-26",
+      "updated": "2026-12-19",
+      "forks": 3,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 363800,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿に記載されたパレットサイクル、パネル配置、PNGへのレイヤー保持の各機能は、提示されたREADME本文では確認できず。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/dextune/status/2121958902975828337"
+      ],
+      "fetched_at": "2026-12-19T06:11:35.731406+00:00",
+      "path": "entries/other/grymmjack-draw.md",
+      "summary": "公式READMEによると、DRAWはQB64PE製のアートエディタで、画像をソースコードとして書き出せます。TEXTMODEではANSI、ASCII、PETSCIIの文字アートを編集でき、テキストアート形式の読み込み・保存、アニメーション書き出し、PETSCII画面を描画するQB64の.bas書き出しなどを備えます。画"
     },
     {
       "name": "DSH Harbor",
