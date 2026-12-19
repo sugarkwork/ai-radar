@@ -1,5 +1,5 @@
 {
-  "count": 3767,
+  "count": 3769,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7539,6 +7539,30 @@
         "https://arxiv.org/abs/2611.05279"
       ],
       "path": "articles/3d-motion/2026-11-03-mobius-motion-language.md"
+    },
+    {
+      "name": "PartLock-CMU",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/Yakimask/PartLock-CMU",
+      "model": "Yakimask/PartLock-CMU",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 3,
+      "created": "2026-11-13",
+      "updated": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リアルタイム実行にはNVIDIA GPUとCUDAが必要とモデルカードに記載されています。CMUにない動作や複数動作を一つのキャプションに混ぜた場合の生成品質、リターゲット結果、実用上の再現性は独立に確認していません。CMUデータは商用製品に含められる一方、変換後を含めデータ自体の再販売は禁止とモデルカードが説明しています。",
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2122013508795855100"
+      ],
+      "fetched_at": "2026-12-19T16:19:32+00:00",
+      "path": "models/3d-motion/yakimask-partlock-cmu.md",
+      "summary": "公式モデルカードでは、短い英語キャプションから全身の3Dモーションを継続生成し、生成中にキャプションを切り替えられると説明されています。切り替えは4フレームごとの次のステップで反映され、それまでの動きを文脈として保つ設計です。出力は30 fpsの22関節スケルトンで、キャラクターリグへのリターゲットは利用者側で行います"
     },
     {
       "name": "RoMo Hands",
@@ -84298,6 +84322,37 @@
       "fetched_at": "2026-11-11T18:05:38.246995+00:00",
       "path": "entries/other/magicapple123-resumeforge.md",
       "summary": "READMEでは、求人情報の整理・解析、プロフィールとの適合分析、履歴書の作成とPDF出力、応募状況の追跡、模擬面接と振り返りを扱うと説明されています。プロフィールの事実と生成文を分け、登録内容との不一致や未入力マーカーを警告する機能も記載されています。これらは作者の説明であり、独立した動作確認ではありません。"
+    },
+    {
+      "name": "Valkyrien Skies 2",
+      "genre": "other",
+      "url": "https://github.com/ValkyrienSkies/Valkyrien-Skies-2",
+      "repo": "ValkyrienSkies/Valkyrien-Skies-2",
+      "license": "LGPL-3.0",
+      "stars": 405,
+      "language": "Java",
+      "created": "2021-01-22",
+      "updated": "2026-12-19",
+      "forks": 210,
+      "open_issues": 377,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 9982,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明や手順は掲載内容の根拠として記録したもので、独立した実機検証はしていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/dextune/status/2122019297551913049"
+      ],
+      "fetched_at": "2026-12-19T16:22:41.608256+00:00",
+      "path": "entries/other/valkyrienskies-valkyrien-skies-2.md",
+      "summary": "READMEは、Valkyrien SkiesをMinecraft向けの物理Modとして紹介し、衝突、相互作用、互換性、パフォーマンス、物理演算を特徴として挙げています。これはREADMEの説明であり、独立した性能・互換性の検証結果ではありません。"
     },
     {
       "name": "StreamTube",
