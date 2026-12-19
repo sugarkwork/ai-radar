@@ -1,5 +1,5 @@
 {
-  "count": 3761,
+  "count": 3763,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14274,6 +14274,37 @@
       "last_release_at": "2026-11-11",
       "path": "entries/agent-framework/sahenjp-rustxng.md",
       "summary": "Rust製のセルフホスト型メタ検索エンジン。外部検索プロバイダーの結果をまとめ、JSON APIまたはMCPでAIエージェントに検索結果を提供する。MCPには検索と、検索結果URLの本文取得を行う読み取り専用ツールがある。Webスケールの検索インデックスは持たない。"
+    },
+    {
+      "name": "Hermes Official Plugins",
+      "genre": "agent-framework",
+      "url": "https://github.com/NousResearch/hermes-official-plugins",
+      "repo": "NousResearch/hermes-official-plugins",
+      "license": "MIT",
+      "stars": 971,
+      "language": "Python",
+      "created": "2026-10-10",
+      "updated": "2026-12-19",
+      "forks": 319,
+      "open_issues": 114,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 36185,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEの記載に基づく内容で、個別プラグインの実用性・再現性は未確認。Claude連携は実験的とREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/dextune/status/2122004200229929092"
+      ],
+      "fetched_at": "2026-12-19T14:16:14.228321+00:00",
+      "path": "entries/agent-framework/nousresearch-hermes-official-plugins.md",
+      "summary": "READMEでは、Home Assistantプラグインについて、イベントバス上の状態変化への反応、REST API経由のデバイス操作、Home Assistant通知での応答を説明している。また、実験的なClaude Subscription DirectSDKプラグインは、公式Claude Code CLIを介して"
     },
     {
       "name": "AntiFox",
@@ -51533,6 +51564,37 @@
       "fetched_at": "2026-12-13T22:27:05.351836+00:00",
       "path": "entries/link-inspiration/ronglecat-awesome-grok-bot.md",
       "summary": "READMEは、Grok Botに関する公式リソース、チュートリアルとガイド、利用事例、Skills・Plugins・MCP、レビューと比較、オープンソース代替、コミュニティ情報、関連リストをまとめています。個別資料やプロジェクトを探すための索引として利用できます。"
+    },
+    {
+      "name": "Awesome Claude Video",
+      "genre": "link-inspiration",
+      "url": "https://github.com/opusvideo/awesome-claude-video",
+      "repo": "opusvideo/awesome-claude-video",
+      "license": "unknown",
+      "stars": 261,
+      "language": "unknown",
+      "created": "2026-09-25",
+      "updated": "2026-10-26",
+      "forks": 19,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 825,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記述に基づくナレッジ記事として登録。個々の動画や手順の実用性・再現性は独立に確認していない。ライセンスはAPI情報でunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/jagu_builds/status/2120568644141002802"
+      ],
+      "fetched_at": "2026-12-19T14:13:32.075781+00:00",
+      "path": "entries/link-inspiration/opusvideo-awesome-claude-video.md",
+      "summary": "Claude Opus 5.5で作られた動画やアニメーションを、元投稿、プロンプト、ワークフローとともに閲覧できるキュレーション集。商品広告、モーショングラフィックス、解説、キャラクター、3D、映像制作などのカテゴリがある。READMEは、プロンプトが公開された事例の完全な実装ガイドも案内している。"
     },
     {
       "name": "InstaLanding.ai",
