@@ -20,6 +20,8 @@
   - 提案された種別と配布先を確認できませんでした。
 - [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2121941359313691078)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
+- [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2121991111648399669)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2121945561205273087)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2121982723669774504)
@@ -181,6 +183,8 @@
 - [X: Siddukharche の投稿](https://x.com/Siddukharche/status/2134192508326559959)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121992872903983214)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121962674225328604)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121947574278197516)
@@ -241,6 +245,7 @@
   - GitHub APIで元のリポジトリを確認できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2121988254300086658)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 公開に必須の根拠がそろっていません。
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2121988250382573882)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
