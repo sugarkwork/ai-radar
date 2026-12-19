@@ -88,6 +88,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/QwenAudio/CosyVoice>。
 - [X: mollicksoif9 の投稿](https://x.com/mollicksoif9/status/2120553510123323743)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2122001309700386969)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121979760259842071)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/mingzi206/status/2121306361560760489>。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121979417714913608)
@@ -109,6 +111,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/kiwi_sdv_e/status/2120853166623453495>。
 - [X: kayshen_xu の投稿](https://x.com/kayshen_xu/status/2121949319880466853)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: k_ealab_1 の投稿](https://x.com/k_ealab_1/status/2134228089244897312)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2121910322613387394)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: flxrnc の投稿](https://x.com/flxrnc/status/2121946841658908977)
@@ -197,6 +201,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121909825454190854)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2122002973110706424)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121983548487778597)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2121939276740915602)
