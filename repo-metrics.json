@@ -9189,13 +9189,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-18T11:08:17Z",
-      "forks": 367,
+      "fetched_at": "2026-12-19T12:38:26Z",
+      "forks": 371,
       "last_release": "v0.10.1",
       "last_release_at": "2026-12-09",
-      "open_issues": 105,
+      "open_issues": 106,
       "size_kb": 158789,
-      "stars": 3659,
+      "stars": 3664,
       "updated": "2026-12-16"
     },
     "gkurt/tegaki": {
