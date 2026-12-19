@@ -1,5 +1,5 @@
 {
-  "count": 3756,
+  "count": 3761,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -2630,6 +2630,37 @@
       "summary": "three.jsのPerspectiveCameraまたはOrthographicCameraを操作します。軌道回転、ドリー、パンに加え、遷移、境界、入力設定、オートローテーション、ポインターロックなどの機能例がREADMEに掲載されています。"
     },
     {
+      "name": "GVHMR",
+      "genre": "3d-motion",
+      "url": "https://github.com/zju3dv/GVHMR",
+      "repo": "zju3dv/GVHMR",
+      "license": "unknown",
+      "stars": 2408,
+      "language": "Jupyter Notebook",
+      "created": "2024-09-04",
+      "updated": "2026-12-14",
+      "forks": 268,
+      "open_issues": 37,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 5630,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得済みのリポジトリ情報でunknown。READMEにあるコマンドの実行や実用上の再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2121991111648399669"
+      ],
+      "fetched_at": "2026-12-19T12:24:59.385016+00:00",
+      "path": "entries/3d-motion/zju3dv-gvhmr.md",
+      "summary": "公式READMEはGVHMRを「World-Grounded Human Motion Recovery via Gravity-View Coordinates」と説明し、デモ用動画を処理するコマンドを掲載しています。READMEの記述は作者側の説明であり、ここでは復元品質や性能を独立に検証していません。"
+    },
+    {
       "name": "MaterialX",
       "genre": "3d-motion",
       "url": "https://github.com/AcademySoftwareFoundation/MaterialX",
@@ -4445,6 +4476,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/blendi-remade-prompt2rig.md",
       "summary": "テキストで動作を指定→動画モデルが演技→GPUで3Dボディ/指の動作を推定→Mixamo互換リグのキャラクターで再生→Blender/UnityへGLB出力。MediaPipeでブラウザ即時プレビュー、GVHMRでHQボディ、WiLoRで指。"
+    },
+    {
+      "name": "EDGE (Editable Dance Generation From Music)",
+      "genre": "3d-motion",
+      "url": "https://github.com/Stanford-TML/EDGE",
+      "repo": "Stanford-TML/EDGE",
+      "license": "MIT",
+      "stars": 593,
+      "language": "Python",
+      "created": "2023-03-28",
+      "updated": "2024-01-05",
+      "forks": 103,
+      "open_issues": 40,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5191,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X投稿が述べる「独自の3Dエディターへの統合」「ビートに合わせたカット」「動きに応じたカメラ制御」は、確認したREADMEでは裏付けられません。投稿者の説明として扱い、このリポジトリの機能としては記載しません。実用上の動作と再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2121991111648399669"
+      ],
+      "fetched_at": "2026-12-19T12:24:04.871541+00:00",
+      "path": "entries/3d-motion/stanford-tml-edge.md",
+      "summary": "音楽に合わせたダンスモーションを生成する研究用PyTorch実装です。生成モーションはFBXに変換し、Blenderに読み込んで別のリグへリターゲットできます。"
     },
     {
       "name": "ldraw-nova",
@@ -29267,6 +29329,37 @@
       "summary": "端末で対話しながらコードを編集できる。開発元は、ファイル名の変更時にLSPの workspace/willRenameFiles を使い、移動前にインポートや再エクスポートを更新する例を示している。"
     },
     {
+      "name": "Claude-BugHunter",
+      "genre": "coding-agent",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "repo": "elementalsouls/Claude-BugHunter",
+      "license": "MIT",
+      "stars": 39586,
+      "language": "Python",
+      "created": "2026-05-05",
+      "updated": "2026-12-19",
+      "forks": 3649,
+      "open_issues": 20,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8200,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は83 skills・15 slash commandsとするが、対象リポジトリの公式READMEは87 skills・17 slash commandsと記載している。 元投稿の「83 skills・15 slash commands」は公式READMEの記載と異なるため、READMEにある87 skills・17 slash commandsを採用。READMEの機能説明やデモは独立した性能・動作測定ではない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Ryrenz/status/2121991640726306969"
+      ],
+      "fetched_at": "2026-12-19T12:28:26.177850+00:00",
+      "path": "entries/coding-agent/elementalsouls-claude-bughunter.md",
+      "summary": "公式READMEは、公開済み脆弱性報告を参考にしたAgent Skills群を提供し、WebアプリやAPIの脆弱性調査、外部攻撃面の調査、クラウド設定不備の調査、報告作成などを支援すると説明している。681件の公開報告パターンを収録し、READMEによれば633件は個別に引用・監査可能。Claude CodeのほかOp"
+    },
+    {
       "name": "Obscura",
       "genre": "coding-agent",
       "url": "https://github.com/h4ckf0r0day/obscura",
@@ -46251,6 +46344,35 @@
       "last_release_at": "2026-10-31",
       "path": "entries/image-gen/alexgreensh-anidoodle.md",
       "summary": "READMEによると、コードでイラスト、描画タイムラプス、映像、解説、インタラクティブなWebアートを作成する。32種類の描画スタイルを用意し、各スタイルで完成画像と描画過程の映像を同じソースから生成すると説明している。音楽や効果音もコードで作成できるとしている。"
+    },
+    {
+      "name": "Paint3D",
+      "genre": "image-gen",
+      "url": "https://github.com/OpenTexture/Paint3D",
+      "repo": "OpenTexture/Paint3D",
+      "license": "Apache-2.0",
+      "stars": 817,
+      "language": "Python",
+      "created": "2023-11-30",
+      "updated": "2024-11-05",
+      "forks": 44,
+      "open_issues": 20,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 40140,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2121991111648399669"
+      ],
+      "fetched_at": "2026-12-19T12:25:40.267518+00:00",
+      "path": "entries/image-gen/opentexture-paint3d.md",
+      "summary": "公式READMEは、テキストまたは画像を条件に、未テクスチャの3Dメッシュ向けに高解像度のUVテクスチャマップを生成するフレームワークと説明している。粗テクスチャ生成と精細化の2段階パイプラインを記載。READMEは2K出力、照明情報を含まない多様なテクスチャを生成すると述べている。"
     },
     {
       "name": "ComfyArt",
@@ -81674,6 +81796,37 @@
       "fetched_at": "2026-12-17T06:18:35.585266+00:00",
       "path": "entries/other/func-godot-func_godot_plugin.md",
       "summary": "公式READMEによると、Quake MAP形式とValve Map Format（VMF）のマップファイルからGodotシーンを生成するGodot 4プラグイン。マップ形状からメッシュや衝突形状を作成し、テクスチャ定義からマテリアルやUVを扱う。エンティティ定義、TrenchBroom連携、NetRadiant Cu"
+    },
+    {
+      "name": "All-In-One Music Structure Analyzer",
+      "genre": "other",
+      "url": "https://github.com/mir-aidj/all-in-one",
+      "repo": "mir-aidj/all-in-one",
+      "license": "MIT",
+      "stars": 903,
+      "language": "Python",
+      "created": "2023-07-26",
+      "updated": "2024-05-09",
+      "forks": 142,
+      "open_issues": 21,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 278,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は映像編集でカットを音楽の拍に合わせる用途を述べているが、READMEが説明するのは音楽構造解析であり、映像編集やカット同期機能は確認できない。投稿者が示した用途・効果は独立に確認されていない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2121991111648399669"
+      ],
+      "fetched_at": "2026-12-19T12:24:33.155859+00:00",
+      "path": "entries/other/mir-aidj-all-in-one.md",
+      "summary": "READMEによると、音声からテンポ（BPM）、ビート、ダウンビート、機能的な区間境界、区間ラベル（intro、verse、chorus、bridge、outroなど）を推定するモデルを提供する。解析結果はJSON等で取得できる。可視化と、ビート・ダウンビート・区間境界の音を元の音声に重ねる機能も記載されている。"
     },
     {
       "name": "Manufacturing WeChat Mini Program Starter",
