@@ -1,5 +1,5 @@
 {
-  "count": 3742,
+  "count": 3746,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16536,6 +16536,37 @@
       "summary": "Claude と GPT のスタッフを従業員として選び、チャットで作業を依頼できます。チームリードによる作業分割、重要な操作の承認、変更ファイルの取り消し、完了報告、Androidアプリからの承認・チャットに対応するとREADMEに記載されています。"
     },
     {
+      "name": "Grok Bot shopping",
+      "genre": "agent-framework",
+      "url": "https://github.com/steve228uk/grok-bot-shopping",
+      "repo": "steve228uk/grok-bot-shopping",
+      "license": "unknown",
+      "stars": 38,
+      "language": "unknown",
+      "created": "2026-08-27",
+      "updated": "2026-08-27",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 51,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載を確認したもので、実用性や再現性は未確認。Shop Payの購入完了には、Shopへのサインインに加え、Grok Bot接続での支払い許可と支出上限の設定が必要。Shop CLIでの決済完了には加盟店からShop Pay決済手段が返る必要があり、利用可能な決済手段がない場合はShop上での続行手順が案内されている。Stripe Link CLIは米国限定との記載。リポジトリのライセンスは取得情報上 unknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:20:19.710651+00:00",
+      "path": "entries/agent-framework/steve228uk-grok-bot-shopping.md",
+      "summary": "READMEでは、Grok Bot向けのShopカタログ検索、Shop Pay、注文・配送追跡・返品、UCP/MCP経由の商品検索・カート・チェックアウト、Shopify Ajaxカートでの割引コード確認（チェックアウトなし）、ブラウザーでのStripe Onelink決済を案内している。Shop CLIを使う機能は "
+    },
+    {
       "repo": "monkeyteamvip/x-virality-score",
       "name": "X Virality Score",
       "genre": "agent-framework",
@@ -26974,6 +27005,24 @@
       "path": "articles/2026-11-13-author-zabbix.md"
     },
     {
+      "name": "推特被封的50天，我给一家年营收千万的教育公司做AI化转型",
+      "genre": "article",
+      "url": "https://x.com/i/article/2121928810828283905",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "文中所述业务成果、获客数据、工作流成效及题库试点均为作者自述，未独立核实；客户信息经过脱敏，实际配置与复现条件不完整。",
+      "type": "article",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2121961518841639127"
+      ],
+      "fetched_at": "2026-12-19T06:21:37.764884+00:00",
+      "path": "articles/2026-11-15-author-50-ai.md"
+    },
+    {
       "name": "数学の勉強のKnowledge Tracingと個人別ロードマップの検証",
       "genre": "article",
       "url": "https://engineering.dena.com/blog/2026/10/intern-sirus-knowledge-tracing/",
@@ -35062,6 +35111,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/charlie947-motion-graphics-skills.md",
       "summary": "READMEでは、ブランド設定、制作 brief の作成、参考動画の分析、プロモーション動画・解説動画・チャート・3Dタイトルなどの制作、リール用書き出しを行う15個のスキルを案内している。Claude Code と Codex での利用方法も記載されている。"
+    },
+    {
+      "name": "Tokenfold",
+      "genre": "coding-agent",
+      "url": "https://github.com/snchimata/tokenfold",
+      "repo": "snchimata/tokenfold",
+      "license": "Apache-2.0",
+      "stars": 790,
+      "language": "Rust",
+      "created": "2026-07-14",
+      "updated": "2026-12-17",
+      "forks": 35,
+      "open_issues": 9,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 33,
+      "size_kb": 16659,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「無損失で63.9%削減」「剪枝で最大96.3%削減」とDeepSeek Harness対応は、添付READMEでは確認できない。READMEの比較ベンチマークは別条件（Headroomとの比較）で、114件の復元結果も投稿の数値を裏付けるものではない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2121962262974054469"
+      ],
+      "fetched_at": "2026-12-19T06:21:59.601668+00:00",
+      "path": "entries/coding-agent/snchimata-tokenfold.md",
+      "summary": "公式READMEによると、TokenfoldはログやJSONなどの反復するツール出力をローカルで圧縮するRustエンジン。Claude Code/Codex向けのCLIとプロキシ、Python・Node.js・Rust向けSDK、OpenAI互換クライアント用プロキシ、MCP経由の圧縮ツールが案内されている。標準のエー"
     },
     {
       "name": "Second Brain",
@@ -87220,6 +87300,37 @@
       "fetched_at": "2026-12-19T06:12:40.920416+00:00",
       "path": "entries/other/tostechbr-partway.md",
       "summary": "macOSで音声からアプリ起動、新規ノート作成、ウェブサイトを開く、検索、テキスト入力を行う。READMEによると、発話途中の部分書き起こしをJevに送り、アプリ名が明確になった場合は発話途中に起動し、検索や入力などは発話の間を待つ。複数の指示を続けて話すこともできる。これらはREADME記載の説明であり、独立した実機"
+    },
+    {
+      "name": "Unlist",
+      "genre": "other",
+      "url": "https://github.com/shawnyeager/unlist",
+      "repo": "shawnyeager/unlist",
+      "license": "MIT",
+      "stars": 31,
+      "language": "Python",
+      "created": "2026-08-31",
+      "updated": "2026-09-01",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 24,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはBotがオプトアウトフォームを送信すると説明する一方、リポジトリのスクリプト自体はフォームを送信せず、ブラウザー操作も行わないと明記している。サイトごとの手順の現在の有効性や実用性は未確認。READMEではGrok Botの利用条件も説明されていない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Bober_smart/status/2121961401363169571"
+      ],
+      "fetched_at": "2026-12-19T06:20:49.972459+00:00",
+      "path": "entries/other/shawnyeager-unlist.md",
+      "summary": "people-searchサイトへのオプトアウト依頼を進めるための手順、サイト一覧、状態管理用スクリプトを提供する。READMEによると、Grok Botが手順に従ってフォームを送信し、送信内容を記録する。スクリプト自体はフォーム送信やサイト閲覧を行わず、手紙の生成と進捗管理を担う。"
     },
     {
       "name": "DRAW",
