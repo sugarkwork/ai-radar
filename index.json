@@ -1,5 +1,5 @@
 {
-  "count": 3764,
+  "count": 3765,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -44857,6 +44857,37 @@
       "last_release_at": "",
       "path": "entries/finance-quant/calesthio-breakoutanalysis.md",
       "summary": "TradingViewのスクリーナーで市場時間中に15分ごとに米国株を走査し、Alpacaの過去データで候補を絞り込む。Gemini、GPT、またはOllamaを使った分析、ニュース、チャート画像を添えてDiscordやメールに通知する機能がREADMEに記載されている。"
+    },
+    {
+      "name": "OpenTrade",
+      "genre": "finance-quant",
+      "url": "https://github.com/OpenTradeOSS/OpenTrade",
+      "repo": "OpenTradeOSS/OpenTrade",
+      "license": "unknown",
+      "stars": 271,
+      "language": "TypeScript",
+      "created": "2026-06-28",
+      "updated": "2026-11-26",
+      "forks": 27,
+      "open_issues": 4,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 26,
+      "size_kb": 3499,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、エージェントは実口座で注文・取消を行う可能性があり、ソフトウェアは実験的で無保証です。動作や取引結果は独立検証していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122007972578513235"
+      ],
+      "fetched_at": "2026-12-19T15:28:27.487157+00:00",
+      "path": "entries/finance-quant/opentradeoss-opentrade.md",
+      "summary": "READMEでは、macOSアプリ上でClaude CodeまたはCodexエージェントを動かし、Robinhoodの公式MCP経由で取引や市場調査を行う機能を説明しています。監視イベントやスケジュール、注文承認、エージェントごとの注文管理、バックグラウンドセッションを備えると記載されています。READMEの説明であり"
     },
     {
       "name": "Jev Trade",
