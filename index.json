@@ -1,5 +1,5 @@
 {
-  "count": 3796,
+  "count": 3797,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -104985,6 +104985,37 @@
       "fetched_at": "2026-12-08T08:33:23.354450+00:00",
       "path": "entries/video-gen/knoic-comfyui-minimaxh3-prefixstream.md",
       "summary": "MiniMax H3向けComfyUIノード群。READMEは、過去クリップのlatentを選択して次の区間の文脈として引き継ぐ長尺動画生成フロー、動画・音声の遮罩による保護、クリップの保存・選択、重複部分の裁切と結合を説明しています。機能・効果はREADMEの記載に基づき、生成品質は確認していません。"
+    },
+    {
+      "name": "Geiru Context Suite",
+      "genre": "video-gen",
+      "url": "https://github.com/roycho87/geiru_context_suite",
+      "repo": "roycho87/geiru_context_suite",
+      "license": "GPL-3.0",
+      "stars": 245,
+      "language": "Python",
+      "created": "2026-10-26",
+      "updated": "2026-12-19",
+      "forks": 16,
+      "open_issues": 0,
+      "commits_30d": 51,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 23280,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README抜粋が途中で終わっているため、後続の説明・手順は未確認。作者報告の画質維持・明るさ比較は独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2122090516196012531"
+      ],
+      "fetched_at": "2026-12-19T23:04:39.919915+00:00",
+      "path": "entries/video-gen/roycho87-geiru_context_suite.md",
+      "summary": "公式READMEによると、ComfyUI用ノードでMiniMax H3のクリップ連結や、重複ウィンドウを使った長尺レンダリングを構成できる。Geiru Contextで前クリップのフレーム・音声を保持し、Geiru Keystoneで初クリップの先頭フレームを各ショットに加える。Keystone Attention、C"
     },
     {
       "name": "BB Video",
