@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3720 件 — リポジトリ 2619, リンク集 169, 記事 639, モデル 277, プロンプト 16 / ⚑ 要確認 3251 件
+収録 3722 件 — リポジトリ 2620, リンク集 169, 記事 640, モデル 277, プロンプト 16 / ⚑ 要確認 3253 件
 
-## リポジトリ（2619）
+## リポジトリ（2620）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -2507,7 +2507,7 @@
 | [ComfyUI Lighting Prompt Palette](entries/prompt-design/palealloy2999-prog-comfyui-lighting-prompt-palette.md) ⚑ | 1 | 0 | 月次 | 0 | 2026-10-23 | 2026-11-24 | 2026-12-19 | MIT |
 | [P-H3-Image Workflows](entries/prompt-design/sepiablue-ai-p-h3-image-workflows.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-07 | 2026-11-17 | 2026-12-19 | unknown |
 
-### RAG・検索（49）
+### RAG・検索（50）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2553,6 +2553,7 @@
 | [OVP2 — grounded knowledge for your Obsidian vault](entries/rag/fakechris-obsidian_vault_pipeline.md) ⚑ | 175 | 18 | 毎日 | 21 | 2026-11-17 | 2026-11-22 | 2026-12-19 | Apache-2.0 |
 | [SAG2](entries/rag/zleap-ai-sag-benchmark.md) ⚑ | 172 | 26 | 月次 | 0 | 2026-10-19 | 2026-11-27 | 2026-12-19 | MIT |
 | [llm-wiki](entries/rag/mehmetgoekce-llm-wiki.md) ⚑ | 164 | 29 | 毎日 | 33 | 2026-11-07 | 2026-11-10 | 2026-12-19 | MIT |
+| [Engramer](entries/rag/summer110622-engramer.md) ⚑ | 53 | 2 | 週次 | 11 | 2026-12-18 | 2026-12-19 | 2026-12-19 | MIT |
 | [MorrowCache](entries/rag/kushals256-jevcache.md) ⚑ | 24 | 0 | 週次 | 8 | 2026-12-10 | 2026-12-16 | 2026-12-19 | MIT |
 | [LLM_Wiki_SecondBrain](entries/rag/dimitrislianos-llm_wiki_secondbrain.md) ⚑ | 18 | 3 | 停滞 | 0 | 2026-04-17 | 2026-11-10 | 2026-12-19 | MIT |
 | [Fulcra Agent Skills](entries/rag/fulcradynamics-agent-skills.md) ⚑ | 16 | 11 | 週次 | 10 | 2026-11-06 | 2026-11-09 | 2026-12-19 | unknown |
@@ -3764,9 +3765,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（639）
+## 記事（640）
 
-### 記事（546）
+### 記事（547）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -4116,6 +4117,7 @@
 - **[Retiring Advanced and Standard Voice in ChatGPT](articles/2026-11-10-author-retiring-advanced-and-standard-voice-in-chatgpt.md)**
 - **[Riley Brown「Claude Fable 5.2でBlender映像を制作した事例」](articles/2026-11-09-author-riley-brown-claude-fable-5.2-blender.md)** ⚑
 - **[Robotics Special: Xiaomi’s humanoid robots clock in for a full 8-hour factory shift](articles/2026-11-07-author-robotics-special-xiaomi-s-humanoid-robots-clock-in-for-a-full-8-hour-factory-shi.md)** ⚑
+- **[Run Gemma 4 faster on desktop with new LiteRT accelerators](articles/2026-12-17-author-run-gemma-4-faster-on-desktop-with-new-litert-accelerators.md)** ⚑
 - **[SCKit abuses ScreenConnect to deploy remote access and target technician sessions](articles/2026-11-13-author-sckit-abuses-screenconnect-to-deploy-remote-access-and-target-technician-session.md)** ⚑
 - **[Sagittarius Season 2026: Sun Enters Sagittarius Nov. 22](articles/2026-11-17-author-sagittarius-season-2026-sun-enters-sagittarius-nov.-22.md)** ⚑
 - **[Sakana Code と Fugu Max v2：進化するエージェントのループを閉じる](articles/2026-12-15-author-sakana-code-fugu-max-v2.md)** ⚑
@@ -5221,6 +5223,7 @@
 - [RenderのAIエージェント向けドキュメント設計](articles/2026-11-07-brenden-house-render-ai.md) — unverified / 公開日はUTC。投稿後半と導入効果は未確認。
 - [Riley Brown「Claude Fable 5.2でBlender映像を制作した事例」](articles/2026-11-09-author-riley-brown-claude-fable-5.2-blender.md) — unverified / 投稿に具体的なプロンプト全文、環境設定、再現手順は含まれていない。映像の制作時間・GPU数・費用・生成内容は投稿者の報告であり、独立検証されていない。
 - [Robotics Special: Xiaomi’s humanoid robots clock in for a full 8-hour factory shift](articles/2026-11-07-author-robotics-special-xiaomi-s-humanoid-robots-clock-in-for-a-full-8-hour-factory-shi.md) — unverified / 記事は、8時間作業、自律的な異常検知・修正、作業所の1日分の生産需要への対応をXiaomiの主張として紹介しています。稼働率や作業精度などを独立して評価できる数値は記事に示されていません。Xiaomiの投資家向け資料も8時間の安定稼働を記載していますが、同社による報告です。
+- [Run Gemma 4 faster on desktop with new LiteRT accelerators](articles/2026-12-17-author-run-gemma-4-faster-on-desktop-with-new-litert-accelerators.md) — unverified / 性能・電力値はGoogle社内ベンチマークの報告で、記載された機器・モデル・設定・比較対象に依存する。記事外での再現性や他環境での効果は未確認。
 - [SCKit abuses ScreenConnect to deploy remote access and target technician sessions](articles/2026-11-13-author-sckit-abuses-screenconnect-to-deploy-remote-access-and-target-technician-session.md) — unverified / 初期侵入経路は調査中と記事に記載されている。
 - [Sagittarius Season 2026: Sun Enters Sagittarius Nov. 22](articles/2026-11-17-author-sagittarius-season-2026-sun-enters-sagittarius-nov.-22.md) — unverified / 天体位置・日時は記事の発行元がAstronomy Engineで計算したと説明していますが、この記事では計算の独立検証は確認できていません。星座別の意味や行動提案は占星術上の解釈です。
 - [Sakana Code と Fugu Max v2：進化するエージェントのループを閉じる](articles/2026-12-15-author-sakana-code-fugu-max-v2.md) — unverified / 実用性・再現性は未確認（unverified）。ベンチマーク値、費用、比較結果はSakana AIの報告であり、記事記載の条件では他モデルの比較値は各提供元の評価に基づく。独立した再測定ではない。
@@ -7372,6 +7375,7 @@
 - [OVP2 — grounded knowledge for your Obsidian vault](entries/rag/fakechris-obsidian_vault_pipeline.md) — unverified / READMEの提供範囲が末尾で途切れているため、依存関係や実行条件の詳細は確認できません。
 - [SAG2](entries/rag/zleap-ai-sag-benchmark.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [llm-wiki](entries/rag/mehmetgoekce-llm-wiki.md) — unverified / 取り込み精度、全主張の事実検証、トークン削減量、実環境での動作は未検証。公開リリース一覧ではv1.8.1にLatest表示がある一方、取得した最新リリースページはv1.7.1に転送されたため、最新タグと公開日時は未確定。
+- [Engramer](entries/rag/summer110622-engramer.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はTransformer中間層への挿入を機能として挙げるが、READMEは内部層を変更せず出力ロジットに補正を適用すると説明している。投稿対象版とREADME記載版の違いは確定できない。 投稿は中間層への挿入を主な機能として挙げていますが、READMEは「Engramer applies corrections to output logits and leaves the Transformer's internal layers unchanged」と説明しています。中間層挿入の主張は確認できず、対象バージョンの違いを含め確定できません。投稿のベンチマーク値は独立検証されていません。
 - [MorrowCache](entries/rag/kushals256-jevcache.md) — unverified / 速度・誤ヒット率の数値はREADME記載の単一の実行結果であり、他の環境での再現性や実用上の効果は未確認。
 - [LLM_Wiki_SecondBrain](entries/rag/dimitrislianos-llm_wiki_secondbrain.md) — unverified / 最新リリースの確認先は取得時にタイムアウトした。ページ生成数は著者報告。回答の正確性、全主張の検証機能、処理速度、メモリ使用量、オフライン動作は独立に確認していない。
 - [Fulcra Agent Skills](entries/rag/fulcradynamics-agent-skills.md) — unverified / 未確認・要注意: (1) ライセンス。GitHub API の license は null（リポジトリ直下に LICENSE ファイルが無く、/license も404）だが、README 末尾と全 SKILL.md の frontmatter は MIT と明記している。APIのSPDXが未検出のため frontmatter は unknown とし、MIT を正式な許諾条件として断定しない。(2) 投稿が書く「1フォルダだけ読み取り専用で渡す」は、共有コマンド（share create の --data-type / --file / --user-id / --group-id、permissions[].allowed_fulcra_userid）と、受信側が file download で読む運用までは確認したが、フォルダ単位の読み取り専用ACLを1コマンドで付ける仕様は一次情報で確認できていない。(3) `npx skills add fulcradynamics/agent-skills` は未実行（README記載のコマンドをそのまま転記）。(4) 効果に定量データは無く、README・公式サイトの説明はベンダー自身の主張。(5) 20本のスキルのうち fulcra-memory / fulcra-workspaces / fulcra-prefs / fulcra-connect / fulcra-get-started / connect-our-agents / fulcra-agent-groups / fulcra-situational-awareness のみ本文を読み、残りはREADME要約とファイル一覧までの確認。

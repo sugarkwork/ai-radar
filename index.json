@@ -1,5 +1,5 @@
 {
-  "count": 3720,
+  "count": 3722,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23708,6 +23708,24 @@
       ],
       "fetched_at": "2026-12-04T10:35:32.490583+00:00",
       "path": "articles/2026-11-07-author-robotics-special-xiaomi-s-humanoid-robots-clock-in-for-a-full-8-hour-factory-shi.md"
+    },
+    {
+      "name": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "genre": "article",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・電力値はGoogle社内ベンチマークの報告で、記載された機器・モデル・設定・比較対象に依存する。記事外での再現性や他環境での効果は未確認。",
+      "type": "article",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/googlegemma/status/2133956601996591566"
+      ],
+      "fetched_at": "2026-12-19T03:21:55.125579+00:00",
+      "path": "articles/2026-12-17-author-run-gemma-4-faster-on-desktop-with-new-litert-accelerators.md"
     },
     {
       "name": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
@@ -94162,6 +94180,37 @@
       "fetched_at": "2026-11-10T08:12:35+00:00",
       "path": "entries/rag/mehmetgoekce-llm-wiki.md",
       "summary": "資料を取り込んでWikiページを作成・更新し、相互リンクを張る。Claude CodeからWikiを検索でき、lintで孤立ページや壊れた参照などを点検できる。"
+    },
+    {
+      "name": "Engramer",
+      "genre": "rag",
+      "url": "https://github.com/Summer110622/Engramer",
+      "repo": "Summer110622/Engramer",
+      "license": "MIT",
+      "stars": 53,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 1611,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はTransformer中間層への挿入を機能として挙げるが、READMEは内部層を変更せず出力ロジットに補正を適用すると説明している。投稿対象版とREADME記載版の違いは確定できない。 投稿は中間層への挿入を主な機能として挙げていますが、READMEは「Engramer applies corrections to output logits and leaves the Transformer's internal layers unchanged」と説明しています。中間層挿入の主張は確認できず、対象バージョンの違いを含め確定できません。投稿のベンチマーク値は独立検証されていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/summerAI_O/status/2133912529776656519"
+      ],
+      "fetched_at": "2026-12-19T03:22:43.403296+00:00",
+      "path": "entries/rag/summer110622-engramer.md",
+      "summary": "READMEでは、Engramerを疎な次トークン補正メモリとして説明しています。Hugging Face Transformersで生成時に使う方法、意味検索による言い換えプロンプトのルーティング、PEFT向けの近似LoRA出力が記載されています。READMEによれば補正は出力ロジットに適用され、Transforme"
     },
     {
       "name": "MorrowCache",
