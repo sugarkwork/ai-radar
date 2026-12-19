@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3750 件 — リポジトリ 2644, リンク集 169, 記事 643, モデル 278, プロンプト 16 / ⚑ 要確認 3280 件
+収録 3753 件 — リポジトリ 2646, リンク集 170, 記事 643, モデル 278, プロンプト 16 / ⚑ 要確認 3282 件
 
-## リポジトリ（2644）
+## リポジトリ（2646）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（811）
+### その他（812）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -628,6 +628,7 @@
 | [Pixel Plays](entries/other/amirmushichge-pixel-plays.md) ⚑ | 553 | 56 | 月次 | 2 | 2026-10-31 | 2026-11-23 | 2026-12-19 | MIT |
 | [ProxyPin WLOC 响应重写脚本](entries/other/fff686868-proxypin-wloc-spoofer.md) ⚑ | 549 | 89 | 停滞 | 0 | 2026-07-14 | 2026-12-08 | 2026-12-19 | MIT |
 | [追客 · Trackr](entries/other/5151561-trackr.md) ⚑ | 548 | 80 | 毎日 | 23 | 2026-12-04 | 2026-12-05 | 2026-12-19 | MIT |
+| [FreeSubsCheck](entries/other/kooker-freesubscheck.md) ⚑ | 537 | 65 | 毎日 | 100+ | 2026-12-19 | 2026-12-19 | 2026-12-19 | unknown |
 | [MitCad](entries/other/mitcad-mitcad.md) ⚑ | 528 | 45 | 毎日 | 40 | 2026-11-29 | 2026-11-29 | 2026-12-19 | MIT |
 | [DuoDesk](entries/other/0xcodez-duodesk.md) ⚑ | 521 | 88 | 毎日 | 100+ | 2026-10-31 | 2026-11-23 | 2026-12-19 | GPL-3.0 |
 | [VCamdroid](entries/other/darusc-vcamdroid.md) | 521 | 63 | 停滞 | 0 | 2026-01-25 | 2026-11-19 | 2026-12-19 | MIT |
@@ -824,7 +825,7 @@
 | [X流量助手](entries/other/eason0086-x-views-extension.md) ⚑ | 0 | 0 | 週次 | 14 | 2026-12-17 | 2026-12-17 | 2026-12-19 | unknown |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-19 | MIT |
 
-### コーディングエージェント（403）
+### コーディングエージェント（404）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -944,6 +945,7 @@
 | [Claude Squad](entries/coding-agent/smtg-ai-claude-squad.md) | 8,847 | 639 | 月次 | 1 | 2026-11-13 | 2026-11-22 | 2026-12-19 | AGPL-3.0 |
 | [Claude Code Usage Monitor](entries/coding-agent/maciek-roboblog-claude-code-usage-monitor.md) ⚑ | 8,814 | 460 | 停滞 | 0 | 2026-07-05 | 2026-11-22 | 2026-12-19 | MIT |
 | [The Instagram agent skill](entries/coding-agent/jakeschincariol-instagram-agent-skill.md) ⚑ | 8,607 | 1,548 | 停滞 | 0 | 2026-09-13 | 2026-11-23 | 2026-12-19 | MIT |
+| [Floorplan](entries/coding-agent/haydenschmitty-floorplan.md) | 8,494 | 802 | 月次 | 0 | 2026-11-16 | 2026-12-19 | 2026-12-19 | MIT |
 | [CCPM – The Project Manager Agent](entries/coding-agent/automazeio-ccpm.md) ⚑ | 8,462 | 839 | 週次 | 4 | 2026-11-04 | 2026-11-22 | 2026-12-19 | MIT |
 | [App Store Compliance Playbook](entries/coding-agent/mjmirza-app-store-compliance.md) ⚑ | 8,433 | 654 | 毎日 | 69 | 2026-11-28 | 2026-11-28 | 2026-12-19 | unknown |
 | [billion-context](entries/coding-agent/ranxianglei-billion-context.md) ⚑ | 8,271 | 668 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-19 | NOASSERTION |
@@ -2803,9 +2805,9 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（169）
+## リンク集（170）
 
-### リンク（サービス・ツール）（46）
+### リンク（サービス・ツール）（47）
 
 - **[AlternativeTo](links/link-service/alternativeto.net-alternativeto.md)**  free
   - 利用者の推薦をもとに、既知のソフトウェアやサービスに代わる選択肢を見つけるためのサイトです。
@@ -2831,6 +2833,8 @@
   - UCloud（优刻得）系の GPU クラウド。AI の学習・推論・画像生成用に GPU インスタンスを時間・日・月単位で借りる。
 - **[Cua Driver](links/link-service/cua.ai-cua-driver.md)**  free
   - AIエージェントからデスクトップアプリを操作するためのツール。公式ドキュメントでは、macOS、Windows、Linuxに対応すると説明されている。
+- **[ElevenLabs ElevenCreative 料金ページ](links/link-service/elevenlabs.io-elevenlabs-elevencreative.md)** ⚑  free
+  - ElevenLabs ElevenCreativeのプラン料金と各プランの機能・クレジットを確認する公式ページ。
 - **[Free Proxy Airport Clash订阅](links/link-service/sunmiao4458.github.io-free-proxy-airport-clash.md)** ⚑  free
   - Clash Verge / Mihomo向けの無料プロキシノード購読設定を提供するリンク。
 - **[FreebieBot](links/link-service/x.ai-freebiebot.md)** ⚑
@@ -6176,6 +6180,7 @@
 - [BT4G](links/link-service/bt4gprx.com-bt4g.md) — low-quality, unverified / 公式DMCA案内のTakedownページは、BT4GがDHT上のトレントを自動で索引し、索引対象を確認しないと説明している。検索結果に不適切または悪意ある内容が含まれる可能性がある。 公式ページによれば索引作成は自動で、掲載内容を事前確認しない。検索結果やリンク先の安全性・権利状態は保証されない。
 - [Cal.com](links/link-service/cal.com-cal.com.md) — unverified / 投稿に記載されたn8n、Twenty、Chatwoot、LangGraph等を組み合わせたリード獲得・自動応答・予約誘導の構成は、Cal.com公式資料では手順や一体動作を確認できない。
 - [CompShare（優云智算）](links/link-service/compshare.cn-compshare.md) — unverified / GPU の無料枠・トライアルの有無、本人確認（実名認証）の要否、表示価格の税込/税抜は未確認。対象URLには referral_code と ytag のアフィリエイト用パラメータが付いており、エントリでは正規URL（https://www.compshare.cn/）を使う。コミュニティイメージは作成者が乌兰察布(cn-wlcb-01)の RTX4090 のみで検証済みと明記。210GB のイメージ取得とストレージ課金が別途発生する。
+- [ElevenLabs ElevenCreative 料金ページ](links/link-service/elevenlabs.io-elevenlabs-elevencreative.md) — unverified / 投稿の「v3は1単語あたり1クレジット」は公式料金ページと一致しない。公式ページではウェブ版TTSは全モデル1文字あたり1クレジット、APIではv3は1クレジットと記載されている。Freeのクレジットは繰り越し対象外。投稿にある約10分という換算は公式ページにも記載されるが、実際の利用可能時間は機能や生成内容によって異なる。
 - [Free Proxy Airport Clash订阅](links/link-service/sunmiao4458.github.io-free-proxy-airport-clash.md) — low-quality, unverified / 無料プロキシの提供元・運用者を確認できず、配布設定の一部に証明書検証を無効化するskip-cert-verify: trueがある。投稿者自身も安定性・安全性の保証がないと注意している。 READMEは公開無料ノードの集約、遅延測定、異常ノード除外、地域・AI分組、サービス別分流を説明しているが、これらは作者の説明であり独立実測ではない。ノードの安全性、稼働状況、実用性は未確認。実際の設定内容にはskip-cert-verify: trueのノードも含まれているため、通信の安全性を確認できない用途では使用を避けること。
 - [FreebieBot](links/link-service/x.ai-freebiebot.md) — unverified / 懸賞の真正性確認の方法・網羅性、および任意のcrypto trackの内容は、確認できた一次資料だけでは不明。
 - [Grok Bot](links/link-service/docs.x.ai-grok-bot.md) — unverified / 投稿の収益主張（3か月で$315回収、Elon Musk の27Mビュー投稿の実践など）は一次情報で確認できない。同じ文面を複数アカウントが微妙に数値を変えて使い回しており（$315/$217 等）、収益誘導のテンプレートとみられる。投稿の『step-by-step breakdown』リンクはログイン必須の X 記事で本文未確認。grokbot.sh は同名の別ブログで、現在はドメイン売却ページになっており本製品とは無関係。製品仕様・料金は公式ドキュメントと料金ページで確認済み。
@@ -7086,6 +7091,7 @@
 - [Pixel Plays](entries/other/amirmushichge-pixel-plays.md) — unverified / ['候補投稿が言及するClaude Opus 5.5の使用は、作者投稿を取得できなかったため未確認。最新リリース、ブラウザでの動作・性能、別題材への改変結果も未確認。']
 - [ProxyPin WLOC 响应重写脚本](entries/other/fff686868-proxypin-wloc-spoofer.md) — unverified / 投稿は勤怠等での利用を述べるが、READMEはサービスの欺瞞や本番環境での位置偽装を禁止している。スクリプトの実用性・再現性は独立に確認していない。
 - [追客 · Trackr](entries/other/5151561-trackr.md) — unverified / リアルタイム公交データはアプリに含まれず、利用者がJSONルールを導入するか、Trackrデータソースプロトコル対応サービスを用意する必要があります。投稿にある車両速度・ナンバープレート表示はREADMEで確認できません。対応自然言語は不明です。
+- [FreeSubsCheck](entries/other/kooker-freesubscheck.md) — unverified / READMEは掲載リソースの安定性・有効性・安全性を保証せず、第三者ノードによる通信監査やログ記録の可能性があると注意している。投稿者の自動収集・可用性検査の説明はREADMEで確認できず、実用上の動作も未確認。 GitHub APIでライセンスを確認できていません。
 - [MitCad](entries/other/mitcad-mitcad.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [DuoDesk](entries/other/0xcodez-duodesk.md) — unverified / 最新リリースの公開日時と配布物の署名状態は未確認。対応 OS の組み合わせ別の動作、転送性能、通信の安全性は独立検証していない。Claude Code と Opus 5.5 の利用および開発規模は、候補が指す X 投稿を直接取得できず未確認。
 - [d3-interpolate](entries/other/d3-d3-interpolate.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
