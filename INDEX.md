@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3775 件 — リポジトリ 2665, リンク集 170, 記事 644, モデル 280, プロンプト 16 / ⚑ 要確認 3303 件
+収録 3778 件 — リポジトリ 2668, リンク集 170, 記事 644, モデル 280, プロンプト 16 / ⚑ 要確認 3305 件
 
-## リポジトリ（2665）
+## リポジトリ（2668）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（815）
+### その他（816）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -581,6 +581,7 @@
 | [ClashX macOS 代理配置与使用教程](entries/other/githubvpn007-clashx.md) ⚑ | 936 | 112 | 停滞 | 0 | 2025-09-10 | 2026-11-19 | 2026-12-19 | unknown |
 | [DAISY](entries/other/nullmoth-daisy.md) ⚑ | 927 | 50 | 毎日 | 100+ | 2026-12-03 | 2026-12-07 | 2026-12-19 | unknown |
 | [FuncGodot](entries/other/func-godot-func_godot_plugin.md) ⚑ | 913 | 86 | 月次 | 2 | 2026-12-03 | 2026-12-17 | 2026-12-19 | MIT |
+| [OSM2World](entries/other/tordanik-osm2world.md) | 906 | 165 | 月次 | 0 | 2026-12-14 | 2026-12-19 | 2026-12-19 | MIT |
 | [All-In-One Music Structure Analyzer](entries/other/mir-aidj-all-in-one.md) ⚑ | 903 | 142 | 停滞 | 0 | 2024-05-09 | 2026-12-19 | 2026-12-19 | MIT |
 | [Manufacturing WeChat Mini Program Starter](entries/other/changhaoting1998-star-manufacturing-wechat-miniapp-starter.md) ⚑ | 897 | 62 | 月次 | 3 | 2026-10-27 | 2026-11-16 | 2026-12-19 | MIT |
 | [DDNet](entries/other/ddnet-ddnet.md) ⚑ | 874 | 771 | 毎日 | 100+ | 2026-12-16 | 2026-12-17 | 2026-12-19 | unknown |
@@ -828,7 +829,7 @@
 | [X流量助手](entries/other/eason0086-x-views-extension.md) ⚑ | 0 | 0 | 週次 | 14 | 2026-12-17 | 2026-12-17 | 2026-12-19 | unknown |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-19 | MIT |
 
-### コーディングエージェント（411）
+### コーディングエージェント（412）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -898,6 +899,7 @@
 | [Guizang PPT Skill](entries/coding-agent/op7418-guizang-ppt-skill.md) ⚑ | 30,611 | 2,100 | 月次 | 0 | 2026-10-30 | 2026-11-30 | 2026-12-19 | AGPL-3.0 |
 | [Google Design.md](entries/coding-agent/google-labs-code-design.md.md) | 29,224 | 2,363 | 週次 | 8 | 2026-11-18 | 2026-11-30 | 2026-12-19 | Apache-2.0 |
 | [OpenAI Agent Skills](entries/coding-agent/openai-skills.md) ⚑ | 29,186 | 2,074 | 停滞 | 0 | 2026-10-28 | 2026-11-28 | 2026-12-19 | unknown |
+| [Open Lovable](entries/coding-agent/firecrawl-open-lovable.md) ⚑ | 29,083 | 5,531 | 停滞 | 0 | 2026-10-09 | 2026-12-19 | 2026-12-19 | MIT |
 | [Vibe Kanban](entries/coding-agent/bloopai-vibe-kanban.md) ⚑ | 28,782 | 3,069 | 週次 | 13 | 2026-11-15 | 2026-11-22 | 2026-12-19 | Apache-2.0 |
 | [Taskmaster](entries/coding-agent/eyaltoledano-claude-task-master.md) ⚑ | 28,521 | 2,631 | 停滞 | 0 | 2026-04-28 | 2026-11-22 | 2026-12-19 | unknown |
 | [Baoyu Skills](entries/coding-agent/jimliu-baoyu-skills.md) ⚑ | 28,106 | 3,042 | 毎日 | 20 | 2026-11-20 | 2026-12-01 | 2026-12-19 | MIT |
@@ -2312,7 +2314,7 @@
 | [P-H3-Image ComfyUI sample workflows](entries/image-gen/tori29umai0123-p-h3-image_workflows.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-06 | 2026-11-23 | 2026-12-19 | unknown |
 | [GrabTag](entries/image-gen/blackll7-moss-image-edit-grabtag.md) | 0 | 0 | 毎日 | 43 | 2026-11-09 | 2026-11-23 | 2026-12-19 | MIT |
 
-### 金融・クオンツ（81）
+### 金融・クオンツ（82）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2395,6 +2397,7 @@
 | [Awesome Grok Bot Trading](entries/finance-quant/51bodila-awesome-grokbot-trading.md) ⚑ | 45 | 10 | 月次 | 2 | 2026-12-11 | 2026-12-12 | 2026-12-19 | unknown |
 | [trade-jev](entries/finance-quant/justinhe16-trade-jev.md) ⚑ | 14 | 3 | 毎日 | 21 | 2026-11-18 | 2026-11-23 | 2026-12-19 | MIT |
 | [Jev Paper Trader](entries/finance-quant/mojoai-king-jev-paper-trader.md) ⚑ | 3 | 1 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-19 | unknown |
+| [agentic-trader](entries/finance-quant/dylanmccavitt-agentic-trader.md) ⚑ | 2 | 0 | 停滞 | 0 | 2026-06-13 | 2026-12-19 | 2026-12-19 | MIT |
 | [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-11-23 | 2026-11-23 | 2026-12-19 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-19 | MIT |
 
@@ -5531,6 +5534,7 @@
 - [Qwen Code](entries/coding-agent/qwenlm-qwen-code.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Guizang PPT Skill](entries/coding-agent/op7418-guizang-ppt-skill.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [OpenAI Agent Skills](entries/coding-agent/openai-skills.md) — unverified / READMEによると、このリポジトリはdeprecated。個別スキルのライセンスは各スキルのディレクトリ内で確認する必要があり、API情報ではリポジトリのライセンスはunknown。 GitHub APIでライセンスを確認できていません。
+- [Open Lovable](entries/coding-agent/firecrawl-open-lovable.md) — unverified / 投稿者の「任意のWebサイトを再構築できる」という説明は、READMEで範囲・精度を確認できない。実用性や再現性は未確認。
 - [Vibe Kanban](entries/coding-agent/bloopai-vibe-kanban.md) — unverified / READMEは Vibe Kanban の sunsetting を告知しているが、終了時期や現在の配布・運用状況はこの資料から確認できない。
 - [Taskmaster](entries/coding-agent/eyaltoledano-claude-task-master.md) — unverified / READMEのライセンスバッジはMIT with Commons Clauseを示す一方、取得済みGitHub APIのlicense値はunknown。ライセンス条件は一次資料で確認が必要。 GitHub APIでライセンスを確認できていません。
 - [Baoyu Skills](entries/coding-agent/jimliu-baoyu-skills.md) — unverified / 一次資料で未確認: 実行条件。
@@ -5982,6 +5986,7 @@
 - [Awesome Grok Bot Trading](entries/finance-quant/51bodila-awesome-grokbot-trading.md) — unverified / READMEはデスクをペーパートレード専用とし、組み込みシミュレーターまたはAlpacaのpaper accountに接続すると説明している。実口座での取引は確認していない。 GitHub APIでライセンスを確認できていません。
 - [trade-jev](entries/finance-quant/justinhe16-trade-jev.md) — unverified / コードの実行と損益の独立再計算は未実施。別期間での成績、実約定での損益、現行のAPI・市場データ料金、最新リリースは未確認。
 - [Jev Paper Trader](entries/finance-quant/mojoai-king-jev-paper-trader.md) — unverified / GitHub上の表示版READMEを確認。現在の成績、動作の再現性、外部サービスの現行料金、最新リリースは未確認。コードの再配布・改変を許諾するライセンスは確認できていない。 GitHub APIでライセンスを確認できていません。
+- [agentic-trader](entries/finance-quant/dylanmccavitt-agentic-trader.md) — unverified / READMEに記載された取引制御の実効性、注文ゲートを迂回できないという保証、バックテスト値は独立に検証していない。実際の運用成果・再現性は未確認。手順はmacOS、Claude Code、Robinhood公式Agentic Trading connector等を前提とする。
 - [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) — unverified / 公開READMEとリリース記述を確認した。CLIの動作、収益性、判断精度、配信から模擬約定までの遅延、外部サービスの現行料金と利用条件は未検証。
 - [Supertake](links/finance-quant/supertake.com-supertake.md) — unverified / 実際の利用・再現性・運用実績は独立確認していない。公式FAQによれば利用可能な機能は接続先、口座、商品、地域により異なる。Practice Modeの成績は仮想で、実際の執行、手数料、税、流動性等を反映しない場合がある。投資には元本損失のリスクがあり、AI出力は誤る可能性がある。
 - [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) — unverified / 理由未記入

@@ -1,5 +1,5 @@
 {
-  "count": 3775,
+  "count": 3778,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -29929,6 +29929,37 @@
       "summary": "READMEによると、Agent SkillsはAIエージェントが特定タスクを実行するための指示、スクリプト、リソースをまとめたフォルダで、Codex向けのスキルをカタログ化・配布している。"
     },
     {
+      "name": "Open Lovable",
+      "genre": "coding-agent",
+      "url": "https://github.com/firecrawl/open-lovable",
+      "repo": "firecrawl/open-lovable",
+      "license": "MIT",
+      "stars": 29083,
+      "language": "TypeScript",
+      "created": "2025-08-08",
+      "updated": "2026-10-09",
+      "forks": 5531,
+      "open_issues": 152,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 718,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の「任意のWebサイトを再構築できる」という説明は、READMEで範囲・精度を確認できない。実用性や再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2122038423082963328"
+      ],
+      "fetched_at": "2026-12-19T18:10:02.050410+00:00",
+      "path": "entries/coding-agent/firecrawl-open-lovable.md",
+      "summary": "READMEは「AIと対話してReactアプリを作る」例示アプリと説明している。投稿者はWebサイトのURLを貼ってReactアプリとして再構築できると述べているが、この機能の範囲や結果はREADMEから確認できない。"
+    },
+    {
       "name": "Vibe Kanban",
       "genre": "coding-agent",
       "url": "https://github.com/BloopAI/vibe-kanban",
@@ -45377,6 +45408,37 @@
       "last_release_at": "",
       "path": "entries/finance-quant/mojoai-king-jev-paper-trader.md",
       "summary": "PolymarketとKalshiの公開価格を読み取り、仮想資金10万ドルで模擬取引する。予測には市場価格を見せず、決着後にBrierスコアと模擬損益を集計する。"
+    },
+    {
+      "name": "agentic-trader",
+      "genre": "finance-quant",
+      "url": "https://github.com/dylanmccavitt/agentic-trader",
+      "repo": "dylanmccavitt/agentic-trader",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-06-13",
+      "updated": "2026-06-13",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 124,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された取引制御の実効性、注文ゲートを迂回できないという保証、バックテスト値は独立に検証していない。実際の運用成果・再現性は未確認。手順はmacOS、Claude Code、Robinhood公式Agentic Trading connector等を前提とする。",
+      "stars": 2,
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122045721193124019"
+      ],
+      "fetched_at": "2026-12-19T18:14:13.117265+00:00",
+      "path": "entries/finance-quant/dylanmccavitt-agentic-trader.md",
+      "summary": "READMEによると、ヘッドレスのClaude CodeセッションからRobinhood MCPを使って注文を確認・発注し、注文前に決定論的なPreToolUseフックで制御する構成。株式とオプションに別々のゲートがあり、ドライラン設定、銘柄・口座の許可リスト、注文上限、日次注文数制限、市場時間、ドローダウン停止などを"
     },
     {
       "repo": "valuecodes/jev-on-air",
@@ -82154,6 +82216,35 @@
       "fetched_at": "2026-12-17T06:18:35.585266+00:00",
       "path": "entries/other/func-godot-func_godot_plugin.md",
       "summary": "公式READMEによると、Quake MAP形式とValve Map Format（VMF）のマップファイルからGodotシーンを生成するGodot 4プラグイン。マップ形状からメッシュや衝突形状を作成し、テクスチャ定義からマテリアルやUVを扱う。エンティティ定義、TrenchBroom連携、NetRadiant Cu"
+    },
+    {
+      "name": "OSM2World",
+      "genre": "other",
+      "url": "https://github.com/tordanik/OSM2World",
+      "repo": "tordanik/OSM2World",
+      "license": "MIT",
+      "stars": 906,
+      "language": "Java",
+      "created": "2012-05-06",
+      "updated": "2026-12-14",
+      "forks": 165,
+      "open_issues": 99,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 37821,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2122049497564114968"
+      ],
+      "fetched_at": "2026-12-19T18:15:50.211313+00:00",
+      "path": "entries/other/tordanik-osm2world.md",
+      "summary": "OpenStreetMapデータから3Dモデルを作成し、glTF/glb、OBJ、POV-Ray形式で出力できる。3D Tilesの生成と、OpenGLによる画像レンダリングにも対応するとREADMEに記載されている。利用形態はコマンドラインツール、デスクトップアプリ付属のGUIビューアー、Maven/Gradle経由"
     },
     {
       "name": "All-In-One Music Structure Analyzer",
