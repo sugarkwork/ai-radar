@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3763 件 — リポジトリ 2655, リンク集 170, 記事 644, モデル 278, プロンプト 16 / ⚑ 要確認 3291 件
+収録 3764 件 — リポジトリ 2656, リンク集 170, 記事 644, モデル 278, プロンプト 16 / ⚑ 要確認 3292 件
 
-## リポジトリ（2655）
+## リポジトリ（2656）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1525,7 +1525,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-19 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-19 | MIT |
 
-### 動画生成パイプライン（218）
+### 動画生成パイプライン（219）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1593,6 +1593,7 @@
 | [short-video-factory（AI Short Video Factory / 短视频工厂）](entries/video-gen/yils-lin-short-video-factory.md) | 6,095 | 836 | 毎日 | 26 | 2026-11-09 | 2026-11-09 | 2026-12-19 | AGPL-3.0 |
 | [AI YouTube Shorts Generator](entries/video-gen/anil-matcha-ai-youtube-shorts-generator.md) | 5,867 | 1,067 | 週次 | 6 | 2026-11-09 | 2026-11-09 | 2026-12-19 | MIT |
 | [Natron](entries/video-gen/natrongithub-natron.md) ⚑ | 5,829 | 470 | 毎日 | 100+ | 2026-12-12 | 2026-12-12 | 2026-12-19 | GPL-2.0 |
+| [RIFE](entries/video-gen/hzwer-eccv2022-rife.md) ⚑ | 5,787 | 589 | 停滞 | 0 | 2025-09-10 | 2026-12-19 | 2026-12-19 | MIT |
 | [editly](entries/video-gen/mifi-editly.md) | 5,596 | 389 | 停滞 | 0 | 2025-05-12 | 2026-11-09 | 2026-12-19 | MIT |
 | [JuneYaooo/rea-video](entries/video-gen/juneyaooo-rea-video.md) ⚑ | 5,425 | 775 | 毎日 | 73 | 2026-11-09 | 2026-11-09 | 2026-12-19 | Apache-2.0 |
 | [PySceneDetect](entries/video-gen/breakthrough-pyscenedetect.md) | 5,413 | 564 | 毎日 | 43 | 2026-11-08 | 2026-11-09 | 2026-12-19 | BSD-3-Clause |
@@ -7611,6 +7612,7 @@
 - [FreeVideo](entries/video-gen/flashml-org-freevideo.md) — unverified / 投稿にあるWindows実行ファイルのサイズ（105.8MB）は添付READMEで確認できない。8GB VRAM・16GB RAMでの動作条件は、READMEではNVIDIA compute capability 8.0以上という条件付きで説明されている。
 - [ToonCrafter](entries/video-gen/doubiiu-tooncrafter.md) — unverified / GPUメモリの目安は実装や利用方法で異なります。READMEでは公式実装で約24〜27GB、コミュニティによる削減例で約10GBとされており、同等条件での再現性は未確認です。
 - [Natron](entries/video-gen/natrongithub-natron.md) — unverified / 一次資料で未確認: 依存関係。
+- [RIFE](entries/video-gen/hzwer-eccv2022-rife.md) — unverified / 一次資料で未確認: 依存関係。
 - [JuneYaooo/rea-video](entries/video-gen/juneyaooo-rea-video.md) — unverified / 制作方式98.3%等の的中率はeval資料の作者評価。未知映像の制作過程を確実に特定できるとは限らず、元映像の権利も確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [OpenSelena/omniget](entries/video-gen/openselena-omniget.md) — unverified / 有料講座サイトの取得機能を含む。自分の権利または明示許諾がある資料だけに限定し、有料講座の無断取得・保護回避には使わない。原記録は無断DLの実行・配布を確認しておらず潜在用途だけでは除外しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [魔因漫创 Moyin Creator](entries/video-gen/memecalculate-moyin-creator.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。

@@ -1,5 +1,5 @@
 {
-  "count": 3763,
+  "count": 3764,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -101544,6 +101544,37 @@
       "fetched_at": "2026-12-12T09:49:46.631542+00:00",
       "path": "entries/video-gen/natrongithub-natron.md",
       "summary": "公式READMEは、NatronをAdobe After Effects、Foundry Nuke、Blackmagic Fusionに類する無料のオープンソース動画コンポジターと説明している。32-bit浮動小数点のリニアカラー処理、OpenColorIOによる色管理、OpenImageIOとFFmpeg経由の各種動"
+    },
+    {
+      "name": "RIFE",
+      "genre": "video-gen",
+      "url": "https://github.com/hzwer/ECCV2022-RIFE",
+      "repo": "hzwer/ECCV2022-RIFE",
+      "license": "MIT",
+      "stars": 5787,
+      "language": "Python",
+      "created": "2020-11-12",
+      "updated": "2025-09-10",
+      "forks": 589,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 10991,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/shin11227/status/2134301136706539837"
+      ],
+      "fetched_at": "2026-12-19T15:13:54.101357+00:00",
+      "path": "entries/video-gen/hzwer-eccv2022-rife.md",
+      "summary": "動画または画像2枚の間に中間フレームを生成するフレーム補間プロジェクトです。READMEには動画の2倍・4倍補間、画像間の補間、任意時刻の補間が記載されています。READMEの説明では、exp=2の動画例は4倍補間、exp=2とfps=60の例はスローモーション出力で、音声は削除されます。"
     },
     {
       "repo": "mifi/editly",
