@@ -13,6 +13,8 @@
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2122038423082963328)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/magicuidesign/magicui>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2122096431586857276)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/oikon48/status/2121878116427809076>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2122087900326277212)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2122087898027905530)
@@ -81,6 +83,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/NoFxAiOS/nofx>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122023071758344424)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/mixie3D/status/2121548293834740076>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2122093477735641247)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2122078789715014060)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced>。
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/smalinin/MiniMax-M3.1-Flash-Q2_K-GGUF>。
