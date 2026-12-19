@@ -1,5 +1,5 @@
 {
-  "count": 3719,
+  "count": 3720,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -70426,6 +70426,37 @@
       "last_release_at": "",
       "path": "entries/other/antoniaci-blackbird.md",
       "summary": "READMEによると、ユーザー名またはメールアドレスを600以上のプラットフォームで検索し、結果をPDF/CSVに出力するCLI。任意のAI機能は見つかったサイト名を分析してユーザーの行動・技術プロフィールを返すと説明されている。READMEはAIへ送信するのはサイト名のみと主張している。"
+    },
+    {
+      "name": "Rattle",
+      "genre": "other",
+      "url": "https://github.com/anthropics/rattle",
+      "repo": "anthropics/rattle",
+      "license": "Apache-2.0",
+      "stars": 10215,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "forks": 535,
+      "open_issues": 65,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 151161,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Research previewで、保守されておらず、セキュリティ監査も未実施。READMEは本番用途や信頼できないコードの検証に使わないよう明記している。実用上の性能・効果は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/Layton_Gott/status/2133982297867124923"
+      ],
+      "fetched_at": "2026-12-19T03:19:37.746811+00:00",
+      "path": "entries/other/anthropics-rattle.md",
+      "summary": "Rust風の依存型付き言語で、関数のrequires/ensures契約をAnTTで記述し、MIR上の証明義務を扱う。READMEによると、検証済みバックエンドでx86 Linux実行ファイルへ変換する。README掲載のデモには、式言語コンパイラ、zlib、レイトレーサー、およびx86モデル上でのLinuxやアプリケ"
     },
     {
       "name": "Defuddle",
