@@ -20,6 +20,8 @@
 - [X: shin11227 の投稿](https://x.com/shin11227/status/2134301136706539837)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/SWivid/F5-TTS>。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2122076111630983556)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: samtagon38824 の投稿](https://x.com/samtagon38824/status/2122006263592825212)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -42,8 +44,12 @@
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/FFmpeg/FFmpeg>。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/librosa/librosa>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: chogemu_ori の投稿](https://x.com/chogemu_ori/status/2122077830326718899)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: bman_me の投稿](https://x.com/bman_me/status/2122027753520414965)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2122072397423784234)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2122056290427895979)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2122040435858170260)
@@ -53,12 +59,18 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2122013080297320810)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122075920370426070)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122060820201062902)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/vib3coded/status/2121646685319221546>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122030621203865627)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/NoFxAiOS/nofx>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122023071758344424)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/mixie3D/status/2121548293834740076>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2122078789715014060)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/smalinin/MiniMax-M3.1-Flash-Q2_K-GGUF>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash>。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2122068641621684508)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2122063935625154775)
