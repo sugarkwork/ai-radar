@@ -81,6 +81,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: nayuengin の投稿](https://x.com/nayuengin/status/2133832301901643816)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: naldzyul の投稿](https://x.com/naldzyul/status/2120563914828042414)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/FFmpeg/FFmpeg>。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/QwenAudio/CosyVoice>。
 - [X: mollicksoif9 の投稿](https://x.com/mollicksoif9/status/2120553510123323743)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2121979760259842071)
@@ -225,6 +228,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: EveryDevAi の投稿](https://x.com/EveryDevAi/status/2120532501332631712)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: EricBlock2100 の投稿](https://x.com/EricBlock2100/status/2134231121202172379)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Dav338876 の投稿](https://x.com/Dav338876/status/2120546912306942161)
   - 公開に必須の根拠がそろっていません。 照合済み参照先: <https://x.com/rileybrown/status/2119902109709537708>。
 - [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2121937192625070084)
@@ -235,6 +240,11 @@
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/function1st/PhoneZero>。
   - GitHub APIで元のリポジトリを確認できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2121988254300086658)
+  - 公開に必須の根拠がそろっていません。
+- [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2121988250382573882)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。
 - [X: AKhomssi の投稿](https://x.com/AKhomssi/status/2133979103867064342)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/musescore/MuseScore>。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Ardour/ardour>。
