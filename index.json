@@ -1,5 +1,5 @@
 {
-  "count": 3693,
+  "count": 3694,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -85128,6 +85128,37 @@
       "last_release_at": "2026-11-18",
       "path": "entries/other/a8chann-dsh-pet-live2d.md",
       "summary": "READMEによると、DSH Web GUI上にLive2Dのデスクトップペットを表示し、ドラッグ・拡大縮小、マウス追従、クリック操作、着せ替え、DSHのセッションイベントに応じた動作や表情の切り替えを行う。ペットの位置やサイズはlocalStorageに保存される。"
+    },
+    {
+      "name": "Metrocity",
+      "genre": "other",
+      "url": "https://github.com/Itz-Agasta/metrocity",
+      "repo": "Itz-Agasta/metrocity",
+      "license": "MIT",
+      "stars": 78,
+      "language": "Rust",
+      "created": "2026-06-09",
+      "updated": "2026-11-08",
+      "forks": 6,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 3260,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/dextune/status/2121943804353892687"
+      ],
+      "fetched_at": "2026-12-19T00:14:57.025573+00:00",
+      "path": "entries/other/itz-agasta-metrocity.md",
+      "summary": "公式READMEによると、Linuxのアイドル状態のシェルでアニメーション付きピクセルアートのシーンを表示する端末用スクリーンセーバー。city、cafe、meadow、sakura、harborのシーンから選択または起動ごとにランダム選択ができ、天候やテーマも設定できる。Kitty Graphics Protocol"
     },
     {
       "name": "URLhaus",
