@@ -1,5 +1,5 @@
 {
-  "count": 3765,
+  "count": 3767,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41099,6 +41099,30 @@
       "summary": "MiniMax-M2.7をGGUF形式で量子化したモデル。配布ページにはモデル規模229Bパラメータと記載。モデル提供元はMiniMax-M2.7のCoding Agent能力やベンチマーク結果を説明しているが、これらは提供元の報告であり、この量子化版での独立した性能確認ではない。"
     },
     {
+      "name": "NVIDIA Nemotron-Labs Cascade-3-30B-A3B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "model": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値はNVIDIAのモデルカードに掲載された評価結果で、独立実測ではありません。評価条件はカード記載の範囲に限られます。",
+      "downloads": 1392,
+      "likes": 191,
+      "created": "2026-12-18",
+      "updated": "2026-12-19",
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AgentSparko/status/2134188077488779472"
+      ],
+      "fetched_at": "2026-12-19T16:18:02Z",
+      "path": "models/coding-agent/nvidia-nemotron-labs-cascade-3-30b-a3b.md",
+      "summary": "NVIDIAのモデルカードは、Cascade-3をエージェント型コーディング向けの30B MoEモデル（約3B活性化パラメータ）として説明しています。カード掲載のベンチマークでは複数のコーディング・エージェント評価結果を示しています。これらはカード記載の評価結果であり、独立実測ではありません。"
+    },
+    {
       "name": "Qwen3-Coder-Next-GGUF",
       "genre": "coding-agent",
       "url": "https://huggingface.co/Qwen/Qwen3-Coder-Next-GGUF",
@@ -59570,6 +59594,37 @@
       "fetched_at": "2026-12-13T12:24:50.825579+00:00",
       "path": "entries/model-serving/yasakani-dev-yasakani.md",
       "summary": "ローカル環境でQwen3.8-27BとQwen4-35B-A3Bを推論するエンジン。ブラウザー上でチャット、会話の分岐、診断、ファイル添付、コード編集を行えるとREADMEは説明している。OpenAI互換API経由でCursor、Cline、Roo Code、Claude Code、Continueなどのツールにも接続"
+    },
+    {
+      "name": "muse-inference",
+      "genre": "model-serving",
+      "url": "https://github.com/meta-models/muse-inference",
+      "repo": "meta-models/muse-inference",
+      "license": "Apache-2.0",
+      "stars": 196,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-19",
+      "forks": 12,
+      "open_issues": 22,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 84155,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が推奨するDFlash-2との組み合わせ、および長いコンテキストでの速度向上は、添付READMEではバージョンや効果を確認できない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/gosrum/status/2134290920136913005"
+      ],
+      "fetched_at": "2026-12-19T16:15:36.773512+00:00",
+      "path": "entries/model-serving/meta-models-muse-inference.md",
+      "summary": "MetaのMuseモデル（READMEではMuse Glimmer 1.5 30Bを例示）をローカルで実行し、コマンドライン、Python、HTTP API、対応するコーディングエージェントやWeb UIから利用できる。画像対応はモデルやチェックポイントのvariantに依存する。"
     },
     {
       "type": "repo",
