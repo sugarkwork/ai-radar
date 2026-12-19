@@ -1,5 +1,5 @@
 {
-  "count": 3748,
+  "count": 3750,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -75637,6 +75637,37 @@
       "summary": "ポインターの位置や動きに反応する33種類の等角線画を表示する。例として、ポインター周辺の柱が立ち上がる「Terrain」、カードが持ち上がる「Riffle」、コミットグラフのコミットが浮き上がる「Branches」などがある。Reactコンポーネント、またはDOM要素に描画する関数として利用できる。"
     },
     {
+      "name": "NOIR",
+      "genre": "other",
+      "url": "https://github.com/Verlintas/NOIR",
+      "repo": "Verlintas/NOIR",
+      "license": "MIT",
+      "stars": 3965,
+      "language": "Kotlin",
+      "created": "2026-10-31",
+      "updated": "2026-12-12",
+      "forks": 343,
+      "open_issues": 4,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 91,
+      "size_kb": 2328,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「Free」はREADMEで確認できません。READMEでは、権限とネットワーク端点の盤点対象を「ネットワーク権限＋敏感な権限」を持つアプリと説明しています。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2121970223612137567"
+      ],
+      "fetched_at": "2026-12-19T08:10:36.581232+00:00",
+      "path": "entries/other/verlintas-noir.md",
+      "summary": "公式READMEによると、PCからADBで接続したAndroid端末を監査し、アプリの権限やAPK内のネットワーク端点を調べ、分類・リスクスコア・対処案を表示します。共有UIDやAndroidManifest.xmlの設定も調査対象です。投稿は「すべてのアプリ」と述べていますが、READMEの盤点対象は「ネットワーク権"
+    },
+    {
       "name": "Storyboarder",
       "genre": "other",
       "url": "https://github.com/wonderunit/storyboarder",
@@ -86945,6 +86976,37 @@
       "last_release_at": "2026-10-26",
       "path": "entries/other/carthageadev-strata.md",
       "summary": "Unity EditorのScene viewで、地形の高さ、地面、壁、縁、階段をペイントできます。ペイント結果は通常のUnityメッシュとマテリアルを使うprefabにベイクできます。"
+    },
+    {
+      "name": "Besprited",
+      "genre": "other",
+      "url": "https://github.com/veritaware/Besprited",
+      "repo": "veritaware/Besprited",
+      "license": "GPL-2.0",
+      "stars": 47,
+      "language": "C++",
+      "created": "2026-01-25",
+      "updated": "2026-12-18",
+      "forks": 6,
+      "open_issues": 100,
+      "commits_30d": 41,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 47526,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/dextune/status/2121973998896734397"
+      ],
+      "fetched_at": "2026-12-19T08:11:39.010715+00:00",
+      "path": "entries/other/veritaware-besprited.md",
+      "summary": "レイヤー・フレームを使った2Dスプライトの作成とアニメーション編集に対応。リアルタイムプレビュー、オニオンスキン、フレームタグ、フレームごとの表示時間を備える。安定化ペン、カスタムブラシ、対称描画、シームレスなパターンやテクスチャ向けのタイリング機能もある。Aseprite形式の読み書きに対応するが、新しいAsepri"
     },
     {
       "name": "agent-caption",

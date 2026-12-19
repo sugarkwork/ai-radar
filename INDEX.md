@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3748 件 — リポジトリ 2642, リンク集 169, 記事 643, モデル 278, プロンプト 16 / ⚑ 要確認 3278 件
+収録 3750 件 — リポジトリ 2644, リンク集 169, 記事 643, モデル 278, プロンプト 16 / ⚑ 要確認 3280 件
 
-## リポジトリ（2642）
+## リポジトリ（2644）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（809）
+### その他（811）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -390,6 +390,7 @@
 | [TwitchDownloader](entries/other/lay295-twitchdownloader.md) ⚑ | 4,132 | 371 | 停滞 | 0 | 2026-11-15 | 2026-11-23 | 2026-12-19 | MIT |
 | [Anthropic SDK for Python](entries/other/anthropics-anthropic-sdk-python.md) ⚑ | 4,124 | 923 | 毎日 | 100+ | 2026-11-24 | 2026-11-30 | 2026-12-19 | Apache-2.0 |
 | [hairline](entries/other/lucasmarkes-hairline.md) ⚑ | 4,103 | 250 | 月次 | 3 | 2026-11-13 | 2026-11-26 | 2026-12-19 | MIT |
+| [NOIR](entries/other/verlintas-noir.md) ⚑ | 3,965 | 343 | 毎日 | 26 | 2026-12-12 | 2026-12-19 | 2026-12-19 | MIT |
 | [Storyboarder](entries/other/wonderunit-storyboarder.md) ⚑ | 3,946 | 404 | 停滞 | 0 | 2024-03-17 | 2026-11-11 | 2026-12-19 | unknown |
 | [Marp CLI](entries/other/marp-team-marp-cli.md) ⚑ | 3,922 | 207 | 月次 | 0 | 2026-09-08 | 2026-11-15 | 2026-12-19 | MIT |
 | [SoMark OXR](entries/other/somarkai-oxr.md) ⚑ | 3,904 | 262 | 月次 | 3 | 2026-11-06 | 2026-11-19 | 2026-12-19 | unknown |
@@ -753,6 +754,7 @@
 | [Claude Usage Widget For Windows Taskbar](entries/other/abdosarmini-claude-usage-widget-for-windows-taskbar.md) ⚑ | 58 | 9 | 毎日 | 27 | 2026-11-17 | 2026-12-05 | 2026-12-19 | MIT |
 | [ttf-ternary](entries/other/oguzeldereli-ttf-ternary.md) ⚑ | 53 | 6 | 毎日 | 100+ | 2026-12-05 | 2026-12-05 | 2026-12-19 | unknown |
 | [Strata](entries/other/carthageadev-strata.md) ⚑ | 48 | 3 | 毎日 | 41 | 2026-11-11 | 2026-11-16 | 2026-12-19 | unknown |
+| [Besprited](entries/other/veritaware-besprited.md) ⚑ | 47 | 6 | 毎日 | 41 | 2026-12-18 | 2026-12-19 | 2026-12-19 | GPL-2.0 |
 | [agent-caption](entries/other/ahkamboh-agent-caption.md) ⚑ | 44 | 5 | 停滞 | 0 | 2026-10-26 | 2026-12-13 | 2026-12-19 | MIT |
 | [LingBot-Navi](entries/other/robbyant-lingbot-navi.md) ⚑ | 43 | 2 | 月次 | 1 | 2026-11-26 | 2026-11-27 | 2026-12-19 | Apache-2.0 |
 | [32 UI Design Styles](entries/other/spikesix-32-ui-design-styles.md) ⚑ | 41 | 2 | 月次 | 2 | 2026-11-26 | 2026-11-29 | 2026-12-19 | unknown |
@@ -6858,6 +6860,7 @@
 - [TwitchDownloader](entries/other/lay295-twitchdownloader.md) — unverified / 一次資料で未確認: 有効性。
 - [Anthropic SDK for Python](entries/other/anthropics-anthropic-sdk-python.md) — unverified / 一次資料で未確認: 依存関係。
 - [hairline](entries/other/lucasmarkes-hairline.md) — unverified / 一次資料で未確認: 有効性。
+- [NOIR](entries/other/verlintas-noir.md) — unverified / 投稿にある「Free」はREADMEで確認できません。READMEでは、権限とネットワーク端点の盤点対象を「ネットワーク権限＋敏感な権限」を持つアプリと説明しています。
 - [Storyboarder](entries/other/wonderunit-storyboarder.md) — unverified / ライセンスは確認できていません（GitHub API値: unknown）。 GitHub APIでライセンスを確認できていません。
 - [Marp CLI](entries/other/marp-team-marp-cli.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [SoMark OXR](entries/other/somarkai-oxr.md) — unverified / API上のライセンス値はunknown。README抜粋では利用条件を確認できないため、ライセンスと利用条件は要確認。ベンチマーク順位・速度・精度の記述はREADME上の作者の主張で、独立検証はしていない。 GitHub APIでライセンスを確認できていません。
@@ -7195,6 +7198,7 @@
 - [Claude Usage Widget For Windows Taskbar](entries/other/abdosarmini-claude-usage-widget-for-windows-taskbar.md) — unverified / README記載のメモリ使用量、CPU使用量、表示動作、プライバシーに関する記述は作者の説明で、独立検証していない。実行にはWindows 11と、Claudeサブスクリプションでサインイン済みのClaude Codeが必要。APIキーおよびClaudeデスクトップアプリ／claude.ai単独には対応しない。
 - [ttf-ternary](entries/other/oguzeldereli-ttf-ternary.md) — unverified / ライセンスは取得情報で不明。README記載の機能・性能・実験結果は作者による説明で、独立した実測として確認していない。 GitHub APIでライセンスを確認できていません。
 - [Strata](entries/other/carthageadev-strata.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [Besprited](entries/other/veritaware-besprited.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [agent-caption](entries/other/ahkamboh-agent-caption.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [LingBot-Navi](entries/other/robbyant-lingbot-navi.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [32 UI Design Styles](entries/other/spikesix-32-ui-design-styles.md) — unverified / READMEに掲載されたLICENSEファイルの説明は「商用利用可、再販売不可」だが、ライセンス名と条件の詳細は提示されたREADME範囲から確認できない。 GitHub APIでライセンスを確認できていません。
