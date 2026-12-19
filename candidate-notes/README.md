@@ -79,6 +79,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: lalalalarulu の投稿](https://x.com/lalalalarulu/status/2121955585713385618)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: kiwi_sdv_e の投稿](https://x.com/kiwi_sdv_e/status/2121971217704129012)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/kiwi_sdv_e/status/2120853166623453495>。
 - [X: kayshen_xu の投稿](https://x.com/kayshen_xu/status/2121949319880466853)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2121910322613387394)
@@ -107,6 +110,8 @@
 - [X: chasen_liao の投稿](https://x.com/chasen_liao/status/2121951182738661445)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: bobdoylemedia の投稿](https://x.com/bobdoylemedia/status/2120551239230349335)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121960912714109003)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121945309760692590)
@@ -114,6 +119,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2121913601225023996)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: benchmark_lb900 の投稿](https://x.com/benchmark_lb900/status/2121974190303768895)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2121944757534642677)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: antigravity の投稿](https://x.com/antigravity/status/2133990061561553301)
@@ -144,6 +151,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF>。
 - [X: Tono_Ken3 の投稿](https://x.com/Tono_Ken3/status/2134134685722968499)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Siddukharche の投稿](https://x.com/Siddukharche/status/2134192508326559959)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121962674225328604)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2121947574278197516)
