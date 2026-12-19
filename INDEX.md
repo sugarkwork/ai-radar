@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3792 件 — リポジトリ 2670, リンク集 170, 記事 646, モデル 290, プロンプト 16 / ⚑ 要確認 3318 件
+収録 3796 件 — リポジトリ 2671, リンク集 170, 記事 649, モデル 290, プロンプト 16 / ⚑ 要確認 3322 件
 
-## リポジトリ（2670）
+## リポジトリ（2671）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -831,7 +831,7 @@
 | [X流量助手](entries/other/eason0086-x-views-extension.md) ⚑ | 0 | 0 | 週次 | 14 | 2026-12-17 | 2026-12-17 | 2026-12-19 | unknown |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-19 | MIT |
 
-### コーディングエージェント（412）
+### コーディングエージェント（413）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1000,6 +1000,7 @@
 | [Claude Code Quest](entries/coding-agent/wesammustafa-claude-code-quest.md) ⚑ | 3,747 | 422 | 毎日 | 100+ | 2026-12-04 | 2026-12-05 | 2026-12-19 | unknown |
 | [twinny](entries/coding-agent/twinnydotdev-twinny.md) ⚑ | 3,712 | 247 | 毎日 | 30 | 2026-11-30 | 2026-12-01 | 2026-12-19 | MIT |
 | [zlib](entries/coding-agent/heartleo-zlib.md) ⚑ | 3,707 | 292 | 毎日 | 68 | 2026-11-20 | 2026-11-23 | 2026-12-19 | MIT |
+| [Claude Code Local](entries/coding-agent/nicedreamzapp-claude-code-local.md) ⚑ | 3,669 | 661 | 毎日 | 100+ | 2026-12-19 | 2026-12-19 | 2026-12-19 | MIT |
 | [nanoMuse — 自分のデバイスで動くオープンソースパーソナルエージェント](entries/coding-agent/nano-muse-nanomuse.md) ⚑ | 3,662 | 450 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-19 | GPL-3.0 |
 | [Godot AI](entries/coding-agent/hi-godot-godot-ai.md) ⚑ | 3,659 | 199 | 毎日 | 95 | 2026-11-22 | 2026-11-23 | 2026-12-19 | MIT |
 | [DS Harness Remote](entries/coding-agent/liguobao-ds-harness-remote.md) ⚑ | 3,637 | 258 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-19 | MIT |
@@ -3843,9 +3844,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（646）
+## 記事（649）
 
-### 記事（551）
+### 記事（554）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -3903,6 +3904,7 @@
 - **[Android XR Extensions for Unity のパフォーマンス設定ガイド](articles/2026-05-19-author-android-xr-extensions-for-unity-9e1badbed2.md)**
 - **[Angelo 2.3 の新機能と Blender 5.3.0 比較ベンチマーク](articles/2026-12-06-author-angelo-2.3-blender-5.3.0.md)** ⚑
 - **[Anthropic’s IPO Is Said to Be Multiple Times Oversubscribed](articles/2026-11-11-author-anthropic-s-ipo-is-said-to-be-multiple-times-oversubscribed.md)** ⚑
+- **[Anthropic「Risk Report: August 2026」](articles/2026-08-14-author-anthropic-risk-report-august-2026.md)** ⚑
 - **[AnthropicのCoworkが想像以上に革命的だった話。エージェントに仕事を渡す形の変化](articles/2026-01-12-author-anthropic-cowork.md)** ⚑
 - **[AnthropicのIPO想定評価額、AI株売りで1.1兆〜1.3兆ドルに低下か](articles/2026-11-06-author-anthropic-ipo-ai-1.1-1.3.md)** ⚑
 - **[AnthropicのIPO目論見書（2026年11月10日付 preliminary prospectus）](articles/2026-11-10-author-anthropic-ipo-2026-11-10-preliminary-prospectus.md)** ⚑
@@ -3925,6 +3927,7 @@
 - **[Build a Chatbot](articles/2026-11-13-author-build-a-chatbot.md)** ⚑
 - **[Build once, run on any agent: A practical guide to agent skills](articles/2026-11-12-author-build-once-run-on-any-agent-a-practical-guide-to-agent-skills.md)**
 - **[Building World Model Agents for Onchain Games](articles/2026-02-21-author-building-world-model-agents-for-onchain-games.md)** ⚑
+- **[Building always-on agents: agentic AI architecture](articles/2026-11-13-author-building-always-on-agents-agentic-ai-architecture.md)** ⚑
 - **[CERT/CC VU#944667：ComfyUI-Easy-Useの未認証パストラバーサル脆弱性](articles/2026-11-12-author-cert-cc-vu-944667-comfyui-easy-use.md)**
 - **[CGbox：Blenderアドオン「Lazy Path」の紹介記事](articles/2026-12-16-author-cgbox-blender-lazy-path.md)** ⚑
 - **[CLO Virtual Fashion releases Marvelous Designer 2026.2](articles/2026-12-16-author-clo-virtual-fashion-releases-marvelous-designer-2026.2.md)** ⚑
@@ -4032,6 +4035,7 @@
 - **[Gaming’s Next Origin Stories](articles/2026-11-12-author-gaming-s-next-origin-stories.md)** ⚑
 - **[GarminのAI活用とTrainingPeaks買収をCOOに聞く](articles/2026-11-07-author-garmin-ai-trainingpeaks-coo.md)**
 - **[Garry Tanの個人向けAIエージェント運用事例](articles/2026-11-02-author-garry-tan-ai.md)** ⚑
+- **[Gemini 3.8 FlashをCodex・Claude Codeから使う方法と検証記録](articles/2026-09-16-author-gemini-3.8-flash-codex-claude-code.md)** ⚑
 - **[Gemini Notebook API Quickstart: コーディングエージェントでノートブックとソースを追加](articles/2026-11-19-author-gemini-notebook-api-quickstart.md)** ⚑
 - **[Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips](articles/2026-11-05-author-gemini-omni-1.2-flash-fast-and-cost-effective-with-longer-clips.md)** ⚑
 - **[Genesis Agent Skillsの公開発表](articles/2026-10-15-u.s.-department-of-energy-office-of-science-genesis-agent-skills.md)** ⚑  U.S. Department of Energy Office of Science
@@ -5073,6 +5077,7 @@
 - [Ancient Cemetery Discovered in Northern Egypt](articles/2026-11-19-author-ancient-cemetery-discovered-in-northern-egypt.md) — unverified / 記事はAhram Onlineの報道を要約している。Ahram Onlineには初期ローマ時代に及ぶ可能性、数百の石棺、埋葬者の社会階層についての記述があるが、Archaeology Magazineの記事にはないため、記事の主張として扱っていない。発掘成果の独立検証は行っていない。
 - [Angelo 2.3 の新機能と Blender 5.3.0 比較ベンチマーク](articles/2026-12-06-author-angelo-2.3-blender-5.3.0.md) — unverified / 掲載された性能値は作者が記事および関連ベンチマーク資料で報告したもので、独立検証ではない。記事記載の比較条件はApple M4 Pro、macOS 26.3、Angelo 2.3.0とStock Blender 5.3.0などに限られる。製品の実用性や他環境での再現性は未確認。
 - [Anthropic’s IPO Is Said to Be Multiple Times Oversubscribed](articles/2026-11-11-author-anthropic-s-ipo-is-said-to-be-multiple-times-oversubscribed.md) — unverified / IPO需要の記述は、情報が公表されていないとして匿名の関係者に帰属されており、記事中の独立検証済みデータとしては確認できない。
+- [Anthropic「Risk Report: August 2026」](articles/2026-08-14-author-anthropic-risk-report-august-2026.md) — unverified / 投稿文にあるJacob Coxonの経歴・発言、AI生産性が3～6か月ごとに倍増するとの主張は、このレポートでは確認できない。レポートの約4倍は社内スタッフの自己申告調査であり、独立実測ではない。
 - [AnthropicのCoworkが想像以上に革命的だった話。エージェントに仕事を渡す形の変化](articles/2026-01-12-author-anthropic-cowork.md) — unverified / 「革命的」という評価や例示された用途での成果は投稿者の主張であり、独立した効果検証は確認していない。Anthropic自身も、指示次第でファイル削除などの破壊的操作が起こり得ること、プロンプトインジェクション対策は開発中であることを説明している。
 - [AnthropicのIPO想定評価額、AI株売りで1.1兆〜1.3兆ドルに低下か](articles/2026-11-06-author-anthropic-ipo-ai-1.1-1.3.md) — unverified / 評価額は関係者の話として報じられた投資家側の見通しで、会社が確定した価格や正式な評価額ではない。記事本文への直接アクセスはrobots.txtで制限されたため、確認できた範囲はBloombergの検索結果表示に基づく。
 - [AnthropicのIPO目論見書（2026年11月10日付 preliminary prospectus）](articles/2026-11-10-author-anthropic-ipo-2026-11-10-preliminary-prospectus.md) — unverified / 投稿にある「2026年前9か月の封禁アカウント收入占比5〜7%」は目論見書内で確認できず、独立した根拠も今回確認できていない。目論見書はFortune 500の50%超、Global 2000の30%超について、2026年9月30日時点でTTM収入10万ドル以上の顧客であると記載しており、投稿の「頭部客户中の割合」という表現とは母集団・条件が異なる。
@@ -5091,6 +5096,7 @@
 - [Build Your Own Workflow Intelligence System With Grok Bot](articles/2026-11-14-author-build-your-own-workflow-intelligence-system-with-grok-bot.md) — unverified / 手順の実用性と再現性は未確認。記事本文は今回の取得環境から直接開けず、著者の公開記事一覧でタイトルと2026-11-14の掲載日を確認。詳細は入力に含まれる投稿本文と、公開一覧上の紹介に基づく。
 - [Build a Chatbot](articles/2026-11-13-author-build-a-chatbot.md) — unverified / 手順は公式ドキュメントの記載に基づくもので、独立した実機検証はしていません。デモは公式記事でデモ用途と説明されています。料金の具体額は記事内の料金表画像から確認できていません。
 - [Building World Model Agents for Onchain Games](articles/2026-02-21-author-building-world-model-agents-for-onchain-games.md) — unverified / 記事は掲載コードを「foundation, not a finished product」と説明している。コードの実用性・再現性は未確認であり、記事の説明や例示を独立した実測結果として扱わないこと。
+- [Building always-on agents: agentic AI architecture](articles/2026-11-13-author-building-always-on-agents-agentic-ai-architecture.md) — unverified / 記事に記載された設計上の推奨・説明であり、個別の実装での有効性や再現性は未確認。
 - [CGbox：Blenderアドオン「Lazy Path」の紹介記事](articles/2026-12-16-author-cgbox-blender-lazy-path.md) — unverified / 機能・対応バージョン・価格は記事および作者の商品ページの記載。実用性と再現性は未確認。
 - [CLO Virtual Fashion releases Marvelous Designer 2026.2](articles/2026-12-16-author-clo-virtual-fashion-releases-marvelous-designer-2026.2.md) — unverified / 機能、対応環境、価格は記事の記載内容で、独立した動作確認ではない。記事は2026.2がWindows 11、RHEL/Rocky Linux 9.5以降、macOS 15.0以降で利用可能と記載する。
 - [CNCF、OpenShellをSandboxプロジェクトとして迎え、AIエージェントのランタイム管理を紹介](articles/2026-11-10-author-cncf-openshell-sandbox-ai.md) — unverified / ポリシー適用などの機能説明はCNCF記事の記述に基づく。実環境での安全性や有効性を独立に検証したものではない。
@@ -5184,6 +5190,7 @@
 - [GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement](articles/2026-12-05-author-gamerecon-benchmarking-and-advancing-interactive-world-reconstruction-through-re.md) — unverified / ベンチマーク一式とReconEvolve-rsiのコードは、著者の公式リポジトリで整理・公開準備中とされ、今回利用できることは確認できていない。論文の実験結果・改善幅は著者らの報告であり、独立した再現確認ではない。
 - [Gaming’s Next Origin Stories](articles/2026-11-12-author-gaming-s-next-origin-stories.md) — unverified / 記事は見通しや事例を述べる論考で、挙げられた開発事例やAIの効果は独立に検証していない。
 - [Garry Tanの個人向けAIエージェント運用事例](articles/2026-11-02-author-garry-tan-ai.md) — unverified / 支出は本人の概算。番組公式ページで該当回の掲載を確認したが、発言はTechCrunchの引用に基づく。使用モデル、データ連携時の権限設定、データ保持条件、作業効果の実測値は未確認。
+- [Gemini 3.8 FlashをCodex・Claude Codeから使う方法と検証記録](articles/2026-09-16-author-gemini-3.8-flash-codex-claude-code.md) — unverified / 記事ではGoogleログイン経由で第三者ツールからAntigravityを利用する方法を紹介しているが、記事中の説明によればGoogleの現行FAQ・利用規約はこの利用を規約違反とし、利用停止の可能性を示している。利用を検討する際は公式資料を確認すること。作者の効果・動作報告は独立した実測ではなく、実用性・再現性も未確認。
 - [Gemini Notebook API Quickstart: コーディングエージェントでノートブックとソースを追加](articles/2026-11-19-author-gemini-notebook-api-quickstart.md) — unverified / 投稿者の例にある3つのウェブページとYouTube動画をまとめて追加する流れは、Quickstartの実例では確認できない。Quickstartが実演する追加例は1つのウェブページ。MCP接続や7つのツールは別の公式資料に記載されており、このQuickstart自体の記載として扱わない。投稿者は未実行と明記している。
 - [Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips](articles/2026-11-05-author-gemini-omni-1.2-flash-fast-and-cost-effective-with-longer-clips.md) — unverified / Google Vidsの「毎月無料で3本」およびGeminiアプリの「全Google AI契約者が多輪編集可能」という条件は、確認した公式記事では裏付けられません。利用条件・無料枠は本文の根拠として採用していません。
 - [Genesis Agent Skillsの公開発表](articles/2026-10-15-u.s.-department-of-energy-office-of-science-genesis-agent-skills.md) — unverified / 元のX投稿と短縮URLの転送先は未確認。機能は発表元の説明に基づき、対応する実行環境、導入手順、性能や再現性への効果は未検証。
@@ -5650,6 +5657,7 @@
 - [Claude Code Quest](entries/coding-agent/wesammustafa-claude-code-quest.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はClaudeのサブスクリプションまたはConsoleアカウントが必要とするが、READMEのブラウザー版はClaudeをシミュレーションし、初心者コースは登録不要と説明する。投稿のコース節数もREADMEのレベル構成（各5レッスンと最終課題）と異なる。投稿のPolyForm Noncommercial表記はREADMEで確認できず、APIメタデータのライセンス値はunknown。 投稿ではClaudeのサブスクリプションまたはConsoleアカウントが必要と述べているが、READMEではブラウザー版はClaudeをシミュレーションし、初心者コースはサインアップ不要と説明されている。ローカル版ではClaude Codeが必要。投稿にあるPolyForm Noncommercialのライセンス表記は、添付READMEでは確認できず、取得メタデータ上のライセンスもunknown。投稿にあるコースの節数・所要時間等はREADMEの記載と一致しないため、READMEの内容を採用した。 GitHub APIでライセンスを確認できていません。
 - [twinny](entries/coding-agent/twinnydotdev-twinny.md) — unverified / 利用者が入力・出力に使える自然言語と日本語対応は、添付READMEでは確認できません。
 - [zlib](entries/coding-agent/heartleo-zlib.md) — unverified / 利用にはZ-Libraryアカウントが必要とREADMEに記載されています。利用可能なドメインやダウンロード条件の詳細はREADME本文では確認できません。
+- [Claude Code Local](entries/coding-agent/nicedreamzapp-claude-code-local.md) — unverified / 「約7倍速い」「何もマシンの外へ出ない」などはREADMEにある作者の説明で、独立検証は未確認。掲載手順の実用性・再現性も未確認。
 - [nanoMuse — 自分のデバイスで動くオープンソースパーソナルエージェント](entries/coding-agent/nano-muse-nanomuse.md) — unverified / Meta Platformsとは無関係の独立コミュニティプロジェクト。MuseはMetaの商標。中国大陸の携帯番号登録が必要な場合がある。デスクトップ版は未公証・未署名。当方未インストール。 当方でインストール・動作・性能の実行検証はしていない。
 - [Godot AI](entries/coding-agent/hi-godot-godot-ai.md) — unverified / 一次資料で未確認: 有効性。
 - [DS Harness Remote](entries/coding-agent/liguobao-ds-harness-remote.md) — unverified / アカウント登録には招待コードが必要とREADMEに記載。招待コードの入手条件、利用料金は資料から確認できない。

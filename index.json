@@ -1,5 +1,5 @@
 {
-  "count": 3792,
+  "count": 3796,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18945,6 +18945,24 @@
       "path": "articles/2026-11-11-author-anthropic-s-ipo-is-said-to-be-multiple-times-oversubscribed.md"
     },
     {
+      "name": "Anthropic「Risk Report: August 2026」",
+      "genre": "article",
+      "url": "https://www.anthropic.com/aug-2026-risk-report",
+      "published": "2026-08-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にあるJacob Coxonの経歴・発言、AI生産性が3～6か月ごとに倍増するとの主張は、このレポートでは確認できない。レポートの約4倍は社内スタッフの自己申告調査であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122083589760397631"
+      ],
+      "fetched_at": "2026-12-19T22:12:03.369129+00:00",
+      "path": "articles/2026-08-14-author-anthropic-risk-report-august-2026.md"
+    },
+    {
       "name": "AnthropicのCoworkが想像以上に革命的だった話。エージェントに仕事を渡す形の変化",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2010857198608662734",
@@ -19331,6 +19349,24 @@
       ],
       "fetched_at": "2026-12-10T23:36:52.200444+00:00",
       "path": "articles/2026-02-21-author-building-world-model-agents-for-onchain-games.md"
+    },
+    {
+      "name": "Building always-on agents: agentic AI architecture",
+      "genre": "article",
+      "url": "https://claude.com/resources/articles/building-always-on-agents",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された設計上の推奨・説明であり、個別の実装での有効性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/tetumemo/status/2122084453988401389"
+      ],
+      "fetched_at": "2026-12-19T22:12:22.627158+00:00",
+      "path": "articles/2026-11-13-author-building-always-on-agents-agentic-ai-architecture.md"
     },
     {
       "name": "CERT/CC VU#944667：ComfyUI-Easy-Useの未認証パストラバーサル脆弱性",
@@ -21254,6 +21290,24 @@
       ],
       "fetched_at": "2026-11-10T09:11:27Z",
       "path": "articles/2026-11-02-author-garry-tan-ai.md"
+    },
+    {
+      "name": "Gemini 3.8 FlashをCodex・Claude Codeから使う方法と検証記録",
+      "genre": "article",
+      "url": "https://x.com/i/article/2101113472213811200",
+      "published": "2026-09-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事ではGoogleログイン経由で第三者ツールからAntigravityを利用する方法を紹介しているが、記事中の説明によればGoogleの現行FAQ・利用規約はこの利用を規約違反とし、利用停止の可能性を示している。利用を検討する際は公式資料を確認すること。作者の効果・動作報告は独立した実測ではなく、実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/tetumemo/status/2122087900326277212"
+      ],
+      "fetched_at": "2026-12-19T22:16:43.800649+00:00",
+      "path": "articles/2026-09-16-author-gemini-3.8-flash-codex-claude-code.md"
     },
     {
       "name": "Gemini Notebook API Quickstart: コーディングエージェントでノートブックとソースを追加",
@@ -33109,6 +33163,37 @@
       "last_release_at": "2026-11-20",
       "path": "entries/coding-agent/heartleo-zlib.md",
       "summary": "ターミナルから書籍を検索し、結果の閲覧、ダウンロード、Kindleへの送信、WeReadへの取り込みができます。Claude CodeとCodex向けのエージェントプラグイン、およびローカルstdioのMCPサーバー連携もREADMEに記載されています。出典: https://github.com/heartleo/z"
+    },
+    {
+      "name": "Claude Code Local",
+      "genre": "coding-agent",
+      "url": "https://github.com/nicedreamzapp/claude-code-local",
+      "repo": "nicedreamzapp/claude-code-local",
+      "license": "MIT",
+      "stars": 3669,
+      "language": "Python",
+      "created": "2026-03-26",
+      "updated": "2026-12-19",
+      "forks": 661,
+      "open_issues": 5,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 6419,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「約7倍速い」「何もマシンの外へ出ない」などはREADMEにある作者の説明で、独立検証は未確認。掲載手順の実用性・再現性も未確認。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122088251884269633"
+      ],
+      "fetched_at": "2026-12-19T22:17:23.922191+00:00",
+      "path": "entries/coding-agent/nicedreamzapp-claude-code-local.md",
+      "summary": "Claude Codeからローカルモデルを使うためのPythonサーバーを提供する。READMEによると、MacではApple MLX、LinuxとWindowsではllama.cppを使い、Anthropic Messages API形式で応答する。また、直近のClaude Code会話をローカルまたは無料クラウドモ"
     },
     {
       "type": "repo",
