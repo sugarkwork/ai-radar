@@ -1,5 +1,5 @@
 {
-  "count": 3700,
+  "count": 3719,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31309,6 +31309,37 @@
       "summary": "READMEでは、Claude Codeの製品動作をエンジニアリング上の判断につなげるガイドとして、コンテキスト設計、エージェントとスキルの使い分け、生成物の検証、利用拡大時の制御を扱うと説明している。アーキテクチャ、ツール、エージェント設計、ワークフロー、セキュリティなどの資料を案内している。"
     },
     {
+      "name": "SuperDesign",
+      "genre": "coding-agent",
+      "url": "https://github.com/superdesigndev/superdesign",
+      "repo": "superdesigndev/superdesign",
+      "license": "unknown",
+      "language": "TypeScript",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "このリポジトリは積極的に保守されていないとREADMEに記載。現在の利用可否や再現性は未確認。ライセンスの種類は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 7707,
+      "forks": 795,
+      "open_issues": 74,
+      "size_kb": 1318,
+      "created": "2025-06-20",
+      "updated": "2026-06-29",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134017607212917133"
+      ],
+      "fetched_at": "2026-12-19T02:26:48.778222+00:00",
+      "path": "entries/coding-agent/superdesigndev-superdesign.md",
+      "summary": "READMEでは、自然言語のプロンプトからUIモックアップ、再利用可能なUIコンポーネント、ワイヤーフレームを作成し、デザインを複製・編集できると説明している。Cursor、Windsurf、Claude Code、VS Codeでの利用を案内している。"
+    },
+    {
       "name": "Forge",
       "genre": "coding-agent",
       "url": "https://github.com/tailcallhq/forgecode",
@@ -48640,6 +48671,37 @@
       "summary": "READMEによると、IPv4向け・IPv6向けのライブ配信ソースをTXTとM3U形式で案内し、M3UにはチャンネルロゴとEPGが含まれるとされています。配布先はそれぞれ https://live.zbds.top/tv/iptv4.txt、https://live.zbds.top/tv/iptv4.m3u、http"
     },
     {
+      "name": "Fluent Emoji",
+      "genre": "link-asset",
+      "url": "https://github.com/microsoft/fluentui-emoji",
+      "repo": "microsoft/fluentui-emoji",
+      "license": "MIT",
+      "stars": 10316,
+      "language": "Python",
+      "created": "2021-07-30",
+      "updated": "2026-08-24",
+      "forks": 582,
+      "open_issues": 113,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 135807,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134017607212917133"
+      ],
+      "fetched_at": "2026-12-19T02:29:56.126445+00:00",
+      "path": "entries/link-asset/microsoft-fluentui-emoji.md",
+      "summary": "Microsoftの公式READMEは、Fluent Emojiを親しみやすく現代的な絵文字のコレクションと説明している。"
+    },
+    {
       "name": "Financial Freedom",
       "genre": "link-asset",
       "url": "https://github.com/codeman008/Financial_freedom",
@@ -48669,6 +48731,37 @@
       "fetched_at": "2026-11-26T01:11:28.187601+00:00",
       "path": "entries/link-asset/codeman008-financial_freedom.md",
       "summary": "READMEは投資・資産管理に関する書籍を初級・中級・上級に分類して紹介し、複数の書籍PDFへのリンクを掲載しています。"
+    },
+    {
+      "name": "lucide-animated",
+      "genre": "link-asset",
+      "url": "https://github.com/pqoqubbw/icons",
+      "repo": "pqoqubbw/icons",
+      "license": "MIT",
+      "stars": 8383,
+      "language": "TypeScript",
+      "created": "2024-10-31",
+      "updated": "2026-12-14",
+      "forks": 299,
+      "open_issues": 7,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 5507,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには導入・使用手順、依存関係、実行条件の記載がありません。これらは不明です。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134017607212917133"
+      ],
+      "fetched_at": "2026-12-19T02:26:34.258341+00:00",
+      "path": "entries/link-asset/pqoqubbw-icons.md",
+      "summary": "READMEは本プロジェクトをアニメーション付きアイコンのコレクションとして紹介しています。デモとしてlucide-animated.comを案内しています。"
     },
     {
       "name": "Shadowrocket 使用手册",
@@ -48768,6 +48861,37 @@
       "summary": "泛拉丁文字と泛中日韩文字に対応する、黑体風のピクセルフォントです。10px・12pxの等幅／比例モードがあり、言語別字形としてlatin、zh-Hans、zh-Hant、zh-HK、zh-TW、ja、koを用意しています。READMEは比例モードについて、字形に応じた文字幅、より自然な字間と行高、字偶距調整に対応すると"
     },
     {
+      "name": "Recursive Sans & Mono",
+      "genre": "link-asset",
+      "url": "https://github.com/arrowtype/recursive",
+      "repo": "arrowtype/recursive",
+      "license": "OFL-1.1",
+      "stars": 3946,
+      "language": "Python",
+      "created": "2018-02-12",
+      "updated": "2025-10-02",
+      "forks": 66,
+      "open_issues": 41,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1749348,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134017607212917133"
+      ],
+      "fetched_at": "2026-12-19T02:28:26.067624+00:00",
+      "path": "entries/link-asset/arrowtype-recursive.md",
+      "summary": "Recursive Sans & Monoは、コードやUI向けに設計された可変フォントファミリーです。READMEは、SansとMonoの各スタイルで横幅が揃い、weight・slant・expressionの3軸を連続的に変えられると説明しています。投稿者はデザインの改善に役立つフォントとして紹介していますが、その効"
+    },
+    {
       "name": "Awesome Claude Video Skills",
       "genre": "link-asset",
       "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
@@ -48797,6 +48921,99 @@
       "fetched_at": "2026-12-13T03:35:52.965686+00:00",
       "path": "entries/link-asset/zhuyansen-awesome-claude-video-skills.md",
       "summary": "Claude Code、Codexなどのコーディングエージェント向けに、動画制作・編集やモーショングラフィックスのスキルとツールキットを収集する一覧。READMEはカテゴリ別の一覧とフィルター付きページを案内している。"
+    },
+    {
+      "name": "Pattern Craft",
+      "genre": "link-asset",
+      "url": "https://github.com/megh-bari/pattern-craft",
+      "repo": "megh-bari/pattern-craft",
+      "license": "MIT",
+      "stars": 3120,
+      "language": "TypeScript",
+      "created": "2025-06-06",
+      "updated": "2026-09-02",
+      "forks": 233,
+      "open_issues": 43,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 166080,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「100+」のパターンを掲げるが、実数や各スニペットの実用性・再現性は独立確認していない。READMEによると、プレーンHTMLやvanilla CSS向けのスニペットは提供しない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134017607212917133"
+      ],
+      "fetched_at": "2026-12-19T02:29:56.221464+00:00",
+      "path": "entries/link-asset/megh-bari-pattern-craft.md",
+      "summary": "READMEでは、CSS背景パターンとグラデーションのコードを集め、ライブプレビューを見てCSS/Tailwind互換スニペットをコピーできるとしている。カテゴリにはグラデーション、幾何学模様、装飾、エフェクトを挙げ、パターンの色・サイズ・位置・背景レイヤーを変更する例も掲載している。作者はスニペットをレスポンシブ、ク"
+    },
+    {
+      "name": "0xProto",
+      "genre": "link-asset",
+      "url": "https://github.com/0xType/0xProto",
+      "repo": "0xType/0xProto",
+      "license": "OFL-1.1",
+      "stars": 3003,
+      "language": "Python",
+      "created": "2023-05-07",
+      "updated": "2026-03-21",
+      "forks": 27,
+      "open_issues": 14,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 46409,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134017607212917133"
+      ],
+      "fetched_at": "2026-12-19T02:28:37.269060+00:00",
+      "path": "entries/link-asset/0xtype-0xproto.md",
+      "summary": "作者のREADMEによると、0xProtoはソースコードの判読性を重視したプログラミング用フォントです。似た字形の区別、小さいサイズでの視認性、空白の見た目のバランスを設計上の特徴として挙げています。意味や字形を大きく変えるプログラミング用合字は採用しない方針です。"
+    },
+    {
+      "name": "Its Hover",
+      "genre": "link-asset",
+      "url": "https://github.com/itshover/itshover",
+      "repo": "itshover/itshover",
+      "license": "Apache-2.0",
+      "stars": 2755,
+      "language": "TypeScript",
+      "created": "2025-12-29",
+      "updated": "2026-12-07",
+      "forks": 167,
+      "open_issues": 68,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 8848,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: Features欄はMIT licensedと記載するが、READMEのLicense欄はApache 2.0を示している。ライセンスの記述が矛盾する。 READMEのFeatures欄はMITライセンスと記載する一方、License欄はApache 2.0を示しており、記述が食い違う。ライセンス条件は確定できない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134017607212917133"
+      ],
+      "fetched_at": "2026-12-19T02:27:45.217881+00:00",
+      "path": "entries/link-asset/itshover-itshover.md",
+      "summary": "READMEでは、React向けのアニメーションアイコンライブラリとして説明されている。ホバー時に動くアイコンをReactコンポーネントとして利用でき、ソース、アニメーション、線幅、色をカスタマイズできるとしている。アイコンはUI、SNS、技術、操作、通貨、ステータスなどのカテゴリを含む。これらはREADMEの説明であ"
     },
     {
       "name": "awesome-free-ai-apis",
@@ -66082,6 +66299,37 @@
       "summary": "コードレビュー、テスト設計、プロダクト企画などの作業手順を、対応するエージェントで再利用できる。"
     },
     {
+      "name": "Maple Mono",
+      "genre": "other",
+      "url": "https://github.com/subframe7536/maple-font",
+      "repo": "subframe7536/maple-font",
+      "license": "OFL-1.1",
+      "stars": 30353,
+      "language": "Python",
+      "created": "2022-04-08",
+      "updated": "2026-12-18",
+      "forks": 1250,
+      "open_issues": 15,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 24,
+      "size_kb": 143941,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはこのブランチを未リリースのV8開発版と明記し、安定版にはv7ブランチを案内している。パッケージマネージャーで配布中の版はv7.9とされる。機能の実用性や表示品質は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134017607212917133"
+      ],
+      "fetched_at": "2026-12-19T02:28:26.582537+00:00",
+      "path": "entries/other/subframe7536-maple-font.md",
+      "summary": "READMEでは、Maple Monoをプログラミング向けのオープンソース等幅フォントとして紹介している。可変ウェイト、スマート合字、文字バリアント、OpenTypeスタイルセット、Nerd Fontアイコンを備えると説明。標準・narrow・slimの幅があり、簡体字・繁体字・日本語・韓国語のCJKグリフはラテン文字"
+    },
+    {
       "name": "Machine Learning Systems",
       "genre": "other",
       "url": "https://github.com/harvard-edge/cs249r_book",
@@ -67566,6 +67814,37 @@
       "fetched_at": "2026-11-22T14:20:12.024340+00:00",
       "path": "entries/other/wulkano-kap.md",
       "summary": "Web技術で作られたオープンソースの画面録画アプリ。録画する画面範囲を選択して録画を開始し、メニューバーアイコンから停止できる。録画中はOptionキーを押しながらアイコンをクリックすると一時停止、右クリックで追加の操作を表示できる。"
+    },
+    {
+      "name": "Audacity",
+      "genre": "other",
+      "url": "https://github.com/audacity/audacity",
+      "repo": "audacity/audacity",
+      "license": "unknown",
+      "stars": 19374,
+      "language": "C++",
+      "created": "2015-03-26",
+      "updated": "2026-12-18",
+      "forks": 2793,
+      "open_issues": 2011,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 468390,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の「AIエージェントを音楽制作スタジオにする」という説明は投稿者の主張。READMEが確認するのは音声編集・録音機能で、AIエージェント連携や投稿記載の制作機能群はREADMEでは確認できない。ライセンスはREADME上でGPLv3を基本とし、コードの多くはGPLv2以降、例外もあるとされる。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133979103867064342"
+      ],
+      "fetched_at": "2026-12-19T02:21:29.208317+00:00",
+      "path": "entries/other/audacity-audacity.md",
+      "summary": "公式READMEによると、Audacityはマルチトラック音声の編集・録音ソフト。Windows、macOS、GNU/Linuxなどに対応する。投稿者はAIエージェント向け音楽制作ツール群の一つとして挙げているが、READMEはAIエージェント連携を説明していない。"
     },
     {
       "repo": "Usagi-org/ai-goofish-monitor",
@@ -69684,6 +69963,37 @@
       "summary": "話者ダイアライゼーションを行うPythonツールキット。事前学習済みパイプラインを使い、音声中の話者ごとの発話区間を出力できる。README記載のベンチマークや性能評価はプロジェクト側の報告であり、ここで独立検証したものではない。"
     },
     {
+      "name": "LMMS",
+      "genre": "other",
+      "url": "https://github.com/LMMS/lmms",
+      "repo": "LMMS/lmms",
+      "license": "GPL-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIエージェントと連携して制作スタジオを構築できるという投稿の主張は、READMEでは確認できない。",
+      "stars": 10854,
+      "forks": 1364,
+      "open_issues": 1511,
+      "size_kb": 101772,
+      "language": "C++",
+      "created": "2014-01-09",
+      "updated": "2026-12-18",
+      "archived": false,
+      "commits_30d": 36,
+      "commits_90d": 55,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133979103867064342"
+      ],
+      "fetched_at": "2026-12-19T02:19:38.461096+00:00",
+      "path": "entries/other/lmms-lmms.md",
+      "summary": "LMMSは、作曲・編曲・ミキシング向けのクロスプラットフォームDAW。READMEには、Song Editor、Pattern Editor、Piano Roll、Mixer、付属のシンセサイザープラグイン、VST2・SoundFont2対応、MIDIファイルの読み込み・書き出しが記載されている。"
+    },
+    {
       "name": "Grounding DINO",
       "genre": "other",
       "url": "https://github.com/IDEA-Research/GroundingDINO",
@@ -69897,6 +70207,37 @@
       "fetched_at": "2026-11-13T06:23:43.862958+00:00",
       "path": "entries/other/ltaoo-wx_channels_download.md",
       "summary": "READMEによると、微信PC版で再生中の视频号動画をダウンロードできます。通常のダウンロードボタンは現在再生中の品質を選び、ドロップダウンから別の品質も選べます。"
+    },
+    {
+      "name": "wavesurfer.js",
+      "genre": "other",
+      "url": "https://github.com/katspaugh/wavesurfer.js",
+      "repo": "katspaugh/wavesurfer.js",
+      "license": "BSD-3-Clause",
+      "stars": 10506,
+      "language": "TypeScript",
+      "created": "2012-03-04",
+      "updated": "2026-12-18",
+      "forks": 1768,
+      "open_issues": 9,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 87,
+      "size_kb": 51648,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133979103867064342"
+      ],
+      "fetched_at": "2026-12-19T02:23:15.235956+00:00",
+      "path": "entries/other/katspaugh-wavesurfer.js.md",
+      "summary": "公式READMEでは、Webアプリ向けのインタラクティブな音声波形描画・音声再生ライブラリと説明されている。公式プラグインとして、音声区間の表示、タイムライン、ミニマップ、音量制御、マイク録音、スペクトログラムなどが紹介されている。"
     },
     {
       "name": "PiKVM",
@@ -70582,6 +70923,37 @@
       "summary": "READMEによると、インターネットの仕組みや情報取得の方法、関連ソフトウェアの設定例を学べます。Git・macOS端末・SSHのプロキシ設定と解除、GitHub Pagesでのオンライン公開、Docsifyを使ったローカル閲覧の手順もあります。"
     },
     {
+      "name": "JUCE",
+      "genre": "other",
+      "url": "https://github.com/juce-framework/JUCE",
+      "repo": "juce-framework/JUCE",
+      "license": "unknown",
+      "stars": 9262,
+      "language": "C++",
+      "created": "2012-03-31",
+      "updated": "2026-12-18",
+      "forks": 2268,
+      "open_issues": 318,
+      "commits_30d": 94,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 293372,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIのlicense値はunknownです。READMEはAGPLv3と商用ライセンスの両方を案内していますが、適用条件はLICENSE.mdの確認が必要です。投稿抜粋が途中で切れているため、投稿内でのJUCEの位置づけや紹介内容は確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133979103867064342"
+      ],
+      "fetched_at": "2026-12-19T02:25:44.482829+00:00",
+      "path": "entries/other/juce-framework-juce.md",
+      "summary": "JUCEは、デスクトップ・モバイルアプリ、VST、VST3、AU、AUv3、AAX、LV2のオーディオプラグインとプラグインホストを作成するためのクロスプラットフォームC++アプリケーションフレームワークです。"
+    },
+    {
       "name": "TotK Recomp",
       "genre": "other",
       "url": "https://github.com/valentderah/totk-pc-recomp",
@@ -71139,6 +71511,37 @@
       "summary": "READMEによると、脱獄済みでfull bootstrap導入済みの端末にvphone（iOS 26.1）を展開し、VNCクライアントから接続する。"
     },
     {
+      "name": "SnapDOM",
+      "genre": "other",
+      "url": "https://github.com/zumerlab/snapdom",
+      "repo": "zumerlab/snapdom",
+      "license": "MIT",
+      "stars": 8278,
+      "language": "JavaScript",
+      "created": "2025-04-27",
+      "updated": "2026-12-17",
+      "forks": 319,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 45018,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは英語と簡体字中国語へのリンクを掲載していますが、機能の日本語対応は確認できません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134017607212917133"
+      ],
+      "fetched_at": "2026-12-19T02:30:51.665694+00:00",
+      "path": "entries/other/zumerlab-snapdom.md",
+      "summary": "ブラウザーで描画済みのDOM要素をキャプチャし、PNG、SVG、canvasなどへ出力するJavaScriptライブラリです。公式プラグインにより、HTML、PDF、GIF、動画、編集可能なベクター形式、エージェント向けコンテキストなども扱えるとREADMEは説明しています。"
+    },
+    {
       "name": "OpenToonz",
       "genre": "other",
       "url": "https://github.com/opentoonz/opentoonz",
@@ -71510,6 +71913,37 @@
       "fetched_at": "2026-12-05T10:23:43.915855+00:00",
       "path": "entries/other/xbuilderlab-cheat-on-content.md",
       "summary": "READMEによると、投稿前に内容を採点して成果を予測し、公開後にデータを記録・振り返り、評価基準を更新するためのコンテンツ制作者向けスキル。作者は、投稿ごとの記録と振り返りを通じて判断基準が改善すると説明しているが、改善幅は独立に検証されていない。"
+    },
+    {
+      "name": "Mixxx",
+      "genre": "other",
+      "url": "https://github.com/mixxxdj/mixxx",
+      "repo": "mixxxdj/mixxx",
+      "license": "unknown",
+      "stars": 7548,
+      "language": "C++",
+      "created": "2013-05-17",
+      "updated": "2026-12-19",
+      "forks": 2194,
+      "open_issues": 3059,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 684196,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133979103867064342"
+      ],
+      "fetched_at": "2026-12-19T02:20:58.217979+00:00",
+      "path": "entries/other/mixxxdj-mixxx.md",
+      "summary": "公式READMEは、MixxxをライブDJミックスを行うためのフリーDJソフトウェアと説明しています。"
     },
     {
       "name": "Mediabunny",
@@ -72071,6 +72505,35 @@
       "summary": "脆弱性データを集約・正規化し、管理者や分析担当者向けの可視化を提供するとREADMEに記載されています。コンソール出力を解釈するプラグインと、XML・JSONなど既存成果物を取り込むレポートプラグインがあり、80以上のツールに対応するとREADMEは述べています。"
     },
     {
+      "name": "Pastel",
+      "genre": "other",
+      "url": "https://github.com/sharkdp/pastel",
+      "repo": "sharkdp/pastel",
+      "license": "Apache-2.0",
+      "stars": 6669,
+      "language": "Rust",
+      "created": "2019-06-02",
+      "updated": "2026-05-01",
+      "forks": 229,
+      "open_issues": 46,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 9655,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134017607212917133"
+      ],
+      "fetched_at": "2026-12-19T02:29:15.055180+00:00",
+      "path": "entries/other/sharkdp-pastel.md",
+      "summary": "色の生成、分析、変換、操作を行うコマンドラインツール。READMEには、pastel distinct 8で視覚的に区別しやすい色を生成する例や、色を別形式に変換する例が掲載されています。"
+    },
+    {
       "name": "Kando",
       "genre": "other",
       "url": "https://github.com/kando-menu/kando",
@@ -72561,6 +73024,37 @@
       "fetched_at": "2026-12-12T09:45:56.055162+00:00",
       "path": "entries/other/newton-physics-newton.md",
       "summary": "公式READMEによると、Newtonはロボティクスやシミュレーション研究向けのオープンソース物理シミュレーションエンジンで、GPU加速とNVIDIA Warpを基盤とする。MuJoCo、Kamino、Steel、VBD、Implicit MPM、Style3D、Featherstone、XPBD、Semi-Impli"
+    },
+    {
+      "name": "css-doodle",
+      "genre": "other",
+      "url": "https://github.com/css-doodle/css-doodle",
+      "repo": "css-doodle/css-doodle",
+      "stars": 6100,
+      "forks": 212,
+      "open_issues": 0,
+      "size_kb": 5414,
+      "language": "JavaScript",
+      "created": "2017-02-14",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134017607212917133"
+      ],
+      "fetched_at": "2026-12-19T02:30:14.766854+00:00",
+      "path": "entries/other/css-doodle-css-doodle.md",
+      "summary": "CSSのルールをグリッド状のセルに適用し、ランダム性や数学的な処理を組み合わせて、生成パターン、背景、アイコン、装飾を作成できる。READMEにはブラウザー上で作成・共有できるPlayground、同じ構文でSVGコードを生成するSVG playgroundも案内されている。"
     },
     {
       "type": "repo",
@@ -76809,6 +77303,37 @@
       "summary": "大学や職場での協力、頼みごと、断り方、金銭、礼節、衝突などの場面について、判断の要点、行動前の準備、具体的な対応、例文、想定される効果、代価や例外をまとめた指南を読める。公開のHTML検索ページはキーワードや条目番号で検索でき、オフラインでも利用可能。無料版はPDF、HTML、Markdown、ZIPで配布されている。"
     },
     {
+      "name": "beUI — Motion Component Library",
+      "genre": "other",
+      "url": "https://github.com/starc007/ui-components",
+      "repo": "starc007/ui-components",
+      "license": "MIT",
+      "stars": 2205,
+      "language": "TypeScript",
+      "created": "2024-01-31",
+      "updated": "2026-12-18",
+      "forks": 123,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 19270,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134017607212917133"
+      ],
+      "fetched_at": "2026-12-19T02:27:02.103454+00:00",
+      "path": "entries/other/starc007-ui-components.md",
+      "summary": "公式READMEは、React、Next.js、React Native向けに、ボタン、ナビゲーション、メニュー、チャート、AI会話UIなどのアニメーション付きコンポーネントを提供すると説明している。プレビューと利用例があり、ソースを個別に導入して変更できる。キーボード操作と動きを減らす設定への対応はコンポーネントによ"
+    },
+    {
       "name": "audiowaveform",
       "genre": "other",
       "url": "https://github.com/bbc/audiowaveform",
@@ -76838,6 +77363,37 @@
       "fetched_at": "2026-11-18T14:17:01.587116+00:00",
       "path": "entries/other/bbc-audiowaveform.md",
       "summary": "MP3、WAV、FLAC、Ogg Vorbis、Opus形式の音声から波形データを生成します。データは.datまたはJSON形式で保存でき、波形データを入力として、時間位置とズームを指定したPNG画像を描画できます。"
+    },
+    {
+      "name": "MilkyTracker",
+      "genre": "other",
+      "url": "https://github.com/milkytracker/MilkyTracker",
+      "repo": "milkytracker/MilkyTracker",
+      "license": "unknown",
+      "stars": 2158,
+      "language": "C++",
+      "created": "2013-10-20",
+      "updated": "2026-09-10",
+      "forks": 197,
+      "open_issues": 97,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 10765,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べる「AIエージェントを音楽制作スタジオにする」用途、およびMilkyTrackerのAIエージェントとの連携方法は一次資料で確認できない。READMEにライセンス、対応OSの一覧、機能の詳しい手順、対応自然言語の記載はない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133979103867064342"
+      ],
+      "fetched_at": "2026-12-19T02:20:30.979696+00:00",
+      "path": "entries/other/milkytracker-milkytracker.md",
+      "summary": "公式READMEは、.MODおよび.XM形式のモジュールファイルを作成するマルチプラットフォーム音楽アプリケーションと説明している。Fasttracker IIのモジュール再生とユーザー体験の再現を目指し、Amiga ProTracker 2/3との互換性を高める特別な再生モードもあると記載している。投稿者はAIエージ"
     },
     {
       "name": "DIAMOND",
@@ -95086,6 +95642,37 @@
       "fetched_at": "2026-11-23T06:17:26.397197+00:00",
       "path": "entries/tts-audio/ohf-voice-piper1-gpl.md",
       "summary": "READMEでは、espeak-ngを音素化に組み込んだ高速なローカルニューラル音声合成エンジンとして説明されています。CLI、Webサーバー、Python API、C/C++ API、音声の学習に関する資料へのリンクがあります。"
+    },
+    {
+      "name": "Spotify Basic Pitch",
+      "genre": "tts-audio",
+      "url": "https://github.com/spotify/basic-pitch",
+      "repo": "spotify/basic-pitch",
+      "license": "Apache-2.0",
+      "stars": 6264,
+      "language": "Python",
+      "created": "2022-05-03",
+      "updated": "2025-11-13",
+      "forks": 592,
+      "open_issues": 72,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 289341,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133979103867064342"
+      ],
+      "fetched_at": "2026-12-19T02:23:28.210535+00:00",
+      "path": "entries/tts-audio/spotify-basic-pitch.md",
+      "summary": "公式READMEによると、Basic Pitchは軽量なニューラルネットワークを使う自動音楽採譜（AMT）用Pythonライブラリ。互換性のある音声ファイルから、ピッチベンドを含むMIDIを生成する。ポリフォニック楽器に対応し、楽器を問わない設計だが、READMEは一度に1つの楽器を含む音源で最もよく動作すると説明して"
     },
     {
       "name": "LuxTTS",
