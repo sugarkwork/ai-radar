@@ -1,5 +1,5 @@
 {
-  "count": 3753,
+  "count": 3755,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -88921,6 +88921,37 @@
       "summary": "ユースケースマップをもとにした32件のローカル適応例を、入力編集、JSON表示、ワークフローコード、判断結果とともに確認できます。プレビューは作者作成の例示回答で判断コードを実行し、モデル結果や精度測定とは区別されています。Jev APIキーを設定すれば、表示中の入力をAPIに送るライブ実行もできます。"
     },
     {
+      "name": "Voxel Builder",
+      "genre": "other",
+      "url": "https://github.com/nimadez/voxel-builder",
+      "repo": "nimadez/voxel-builder",
+      "license": "GPL-3.0",
+      "stars": 1,
+      "language": "JavaScript",
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 27212,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能、実行条件、制約は添付された公式READMEの記載に基づく。実用性・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/dextune/status/2121981299564982406"
+      ],
+      "fetched_at": "2026-12-19T10:08:27.020272+00:00",
+      "path": "entries/other/nimadez-voxel-builder.md",
+      "summary": "公式READMEでは、terrain/cube/sphereなどの生成、対称描画・塗装、モデル・画像・テキストのボクセル化、GPU path tracerによるレンダリングを機能として挙げている。ボクセルを編集可能なメッシュにベイクし、書き出したGLBをボクセルへ戻す機能も記載。JSONおよびMagicaVoxel V"
+    },
+    {
       "name": "somark-py",
       "genre": "other",
       "url": "https://github.com/SoMarkAI/somark-py",
@@ -98685,6 +98716,24 @@
       "signup_required": "unknown",
       "path": "links/tts-audio/https-soundcloud.com.md",
       "summary": "SoundCloudの音楽配信プラットフォームを紹介するリンク。"
+    },
+    {
+      "name": "TTS前に小型モデルで読み上げ用テキストを整える提案",
+      "genre": "tts-audio",
+      "url": "https://x.com/MattOfMisk/status/2120556112487325950",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "具体的なモデル、プロンプト、実装手順、費用、品質への影響は投稿に記載されていません。投稿者の説明であり、独立した動作確認や効果測定はありません。",
+      "type": "article",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/MattOfMisk/status/2120556112487325950"
+      ],
+      "fetched_at": "2026-12-19T10:05:46.848719+00:00",
+      "path": "articles/2026-11-11-author-tts.md"
     },
     {
       "name": "TontaubeV1.1",
