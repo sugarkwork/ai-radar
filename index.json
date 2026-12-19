@@ -1,5 +1,5 @@
 {
-  "count": 3694,
+  "count": 3695,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -72359,6 +72359,37 @@
       "fetched_at": "2026-11-25T10:18:08.208620+00:00",
       "path": "entries/other/ros2-ros2.md",
       "summary": "ロボットアプリケーションを構築するためのソフトウェアライブラリとツールを提供する。READMEでは、ドライバーからアルゴリズム、開発者向けツールまでを挙げている。"
+    },
+    {
+      "name": "DamaiHelper",
+      "genre": "other",
+      "url": "https://github.com/Guyungy/damaihelper",
+      "repo": "Guyungy/damaihelper",
+      "license": "AGPL-3.0",
+      "stars": 6237,
+      "language": "HTML",
+      "created": "2023-05-12",
+      "updated": "2026-08-19",
+      "forks": 932,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 15138,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上の既定動作はdry-runで、実際のチケット取得成功率は保証されていない。実用性や再現性は独立に確認していない。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2121944918004494573"
+      ],
+      "fetched_at": "2026-12-19T01:10:06.528312+00:00",
+      "path": "entries/other/guyungy-damaihelper.md",
+      "summary": "READMEによると、Webコンソール、タスク編成とログ表示、CUDA検出、Ultralytics YOLO連携を備える。重みがない場合はmock動作と説明されている。READMEは実際のチケット取得成功を保証していない。"
     },
     {
       "name": "CadQuery",
