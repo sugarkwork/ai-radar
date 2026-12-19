@@ -1011,16 +1011,16 @@
     "afritz1/opentesarena": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 90,
+      "commits_30d": 84,
       "commits_90d": 100,
-      "fetched_at": "2026-12-18T20:38:29Z",
+      "fetched_at": "2026-12-19T21:08:27Z",
       "forks": 93,
       "last_release": "opentesarena-0.18.0",
       "last_release_at": "2026-08-13",
       "open_issues": 18,
-      "size_kb": 23163,
-      "stars": 1472,
-      "updated": "2026-12-18"
+      "size_kb": 23250,
+      "stars": 1473,
+      "updated": "2026-12-19"
     },
     "agalwood/motrix": {
       "archived": false,
@@ -2105,7 +2105,7 @@
       "commit_cadence": "daily",
       "commits_30d": 39,
       "commits_90d": 39,
-      "fetched_at": "2026-12-18T20:38:32Z",
+      "fetched_at": "2026-12-19T21:08:30Z",
       "forks": 6,
       "last_release": "",
       "last_release_at": "",
@@ -6207,14 +6207,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-18T20:38:34Z",
+      "fetched_at": "2026-12-19T21:08:36Z",
       "forks": 53,
-      "last_release": "3.7.166",
-      "last_release_at": "2026-12-17",
+      "last_release": "3.7.170",
+      "last_release_at": "2026-12-19",
       "open_issues": 23,
-      "size_kb": 362237,
-      "stars": 1069,
-      "updated": "2026-12-17"
+      "size_kb": 364537,
+      "stars": 1070,
+      "updated": "2026-12-19"
     },
     "depthanything/depth-anything-v2": {
       "archived": false,
@@ -7075,14 +7075,14 @@
       "commit_cadence": "daily",
       "commits_30d": 99,
       "commits_90d": 100,
-      "fetched_at": "2026-12-18T20:38:37Z",
-      "forks": 537,
+      "fetched_at": "2026-12-19T21:08:39Z",
+      "forks": 536,
       "last_release": "v1.1.2",
       "last_release_at": "2026-12-16",
       "open_issues": 49,
-      "size_kb": 51515,
-      "stars": 5215,
-      "updated": "2026-12-18"
+      "size_kb": 51530,
+      "stars": 5239,
+      "updated": "2026-12-19"
     },
     "echris6/motion-video-kit": {
       "archived": false,
@@ -7101,15 +7101,15 @@
     "edge0-ai/edge0": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 83,
+      "commits_30d": 65,
       "commits_90d": 100,
-      "fetched_at": "2026-12-18T20:38:40Z",
-      "forks": 1575,
+      "fetched_at": "2026-12-19T21:08:42Z",
+      "forks": 1496,
       "last_release": "v0.3.2",
       "last_release_at": "2026-11-28",
       "open_issues": 15,
       "size_kb": 55880,
-      "stars": 11185,
+      "stars": 11058,
       "updated": "2026-12-01"
     },
     "edgesentry/ontographia": {
@@ -8391,14 +8391,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-18T20:38:43Z",
-      "forks": 918,
-      "last_release": "v0.6.29",
-      "last_release_at": "2026-12-16",
-      "open_issues": 1170,
-      "size_kb": 99384,
-      "stars": 6402,
-      "updated": "2026-12-18"
+      "fetched_at": "2026-12-19T21:08:48Z",
+      "forks": 924,
+      "last_release": "v0.7.1",
+      "last_release_at": "2026-12-19",
+      "open_issues": 1210,
+      "size_kb": 90237,
+      "stars": 6428,
+      "updated": "2026-12-19"
     },
     "flaxengine/flaxengine": {
       "archived": false,
@@ -10799,14 +10799,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-18T20:38:08Z",
-      "forks": 227,
+      "fetched_at": "2026-12-19T21:08:07Z",
+      "forks": 228,
       "last_release": "v4.6.2",
       "last_release_at": "2026-12-15",
-      "open_issues": 24,
-      "size_kb": 52182,
-      "stars": 4194,
-      "updated": "2026-12-18"
+      "open_issues": 26,
+      "size_kb": 52259,
+      "stars": 4209,
+      "updated": "2026-12-19"
     },
     "hieunc229/mailflare": {
       "archived": false,
@@ -10939,14 +10939,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-18T20:38:13Z",
-      "forks": 6534,
+      "fetched_at": "2026-12-19T21:08:10Z",
+      "forks": 6566,
       "last_release": "v0.1.21",
       "last_release_at": "2026-12-18",
-      "open_issues": 35,
-      "size_kb": 116991,
-      "stars": 40247,
-      "updated": "2026-12-18"
+      "open_issues": 26,
+      "size_kb": 113064,
+      "stars": 40628,
+      "updated": "2026-12-19"
     },
     "hkustdial/datamagic": {
       "archived": false,
@@ -10995,14 +10995,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-18T20:38:20Z",
+      "fetched_at": "2026-12-19T21:08:15Z",
       "forks": 505,
       "last_release": "v9.5.0",
       "last_release_at": "2026-12-10",
-      "open_issues": 13,
-      "size_kb": 76003,
-      "stars": 8484,
-      "updated": "2026-12-18"
+      "open_issues": 15,
+      "size_kb": 77476,
+      "stars": 8494,
+      "updated": "2026-12-19"
     },
     "hoochanlon/fq-book": {
       "archived": false,
@@ -14577,16 +14577,16 @@
     "lili-luo/dsh-plugin-bundle": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 63,
-      "commits_90d": 79,
-      "fetched_at": "2026-12-18T20:38:23Z",
+      "commits_30d": 66,
+      "commits_90d": 82,
+      "fetched_at": "2026-12-19T21:08:18Z",
       "forks": 45,
       "last_release": "bundle-v2026.12.18.2",
       "last_release_at": "2026-12-18",
       "open_issues": 0,
-      "size_kb": 2826,
+      "size_kb": 3069,
       "stars": 373,
-      "updated": "2026-12-18"
+      "updated": "2026-12-19"
     },
     "lilinji/english": {
       "archived": false,
@@ -17853,16 +17853,16 @@
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 73,
+      "commits_30d": 75,
       "commits_90d": 100,
-      "fetched_at": "2026-12-18T20:38:26Z",
-      "forks": 17319,
+      "fetched_at": "2026-12-19T21:08:23Z",
+      "forks": 17361,
       "last_release": "v2.15.0",
       "last_release_at": "2026-08-13",
-      "open_issues": 94,
-      "size_kb": 9475,
-      "stars": 165337,
-      "updated": "2026-12-18"
+      "open_issues": 100,
+      "size_kb": 9499,
+      "stars": 165688,
+      "updated": "2026-12-19"
     },
     "nexu-io/codex-slides": {
       "archived": false,
