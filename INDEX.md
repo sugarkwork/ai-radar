@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3722 件 — リポジトリ 2620, リンク集 169, 記事 640, モデル 277, プロンプト 16 / ⚑ 要確認 3253 件
+収録 3725 件 — リポジトリ 2621, リンク集 169, 記事 641, モデル 278, プロンプト 16 / ⚑ 要確認 3256 件
 
-## リポジトリ（2620）
+## リポジトリ（2621）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（803）
+### その他（804）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -739,6 +739,7 @@
 | [dsh-pet-live2d](entries/other/a8chann-dsh-pet-live2d.md) ⚑ | 83 | 11 | 毎日 | 40 | 2026-11-18 | 2026-11-23 | 2026-12-19 | unknown |
 | [Metrocity](entries/other/itz-agasta-metrocity.md) ⚑ | 78 | 6 | 月次 | 0 | 2026-11-08 | 2026-12-19 | 2026-12-19 | MIT |
 | [URLhaus](entries/other/abusech-urlhaus.md) ⚑ | 77 | 12 | 停滞 | 0 | 2024-11-09 | 2026-11-23 | 2026-12-19 | unknown |
+| [izomapa](entries/other/adamklatovsky-izomapa.md) ⚑ | 75 | 44 | 毎日 | 100+ | 2026-12-12 | 2026-12-19 | 2026-12-19 | AGPL-3.0 |
 | [Free LLM Intel](entries/other/rockbenben-free-llm-intel.md) ⚑ | 70 | 9 | 毎日 | 100+ | 2026-11-30 | 2026-11-30 | 2026-12-19 | MIT |
 | [Tencent Hy-MT3](entries/other/tencent-hunyuan-hy-mt3.md) ⚑ | 70 | 4 | 週次 | 17 | 2026-11-24 | 2026-11-25 | 2026-12-19 | unknown |
 | [Perler Beads Generator](entries/other/jett-wu-perler_beads_generator.md) ⚑ | 69 | 27 | 月次 | 0 | 2026-10-11 | 2026-12-17 | 2026-12-19 | MIT |
@@ -3170,9 +3171,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（277）
+## モデル（278）
 
-### モデル推論・配信（93）
+### モデル推論・配信（94）
 
 - **[ARC-1.0](models/model-serving/rayline-ai-arc-1.0.md)** ⚑
   - 公式モデルカードでは、ARCをAIエージェントの会話からモデル選択や推論設定の判断に使う信号を出す意思決定モデルとして説明している。成功確率やトークン使用量の予測、PII検出、リクエスト分類、質問に対する選択肢別確率の出力などを記載。アプリ側が利用可能なモデル、価格、ポリシーと組み合わせて処理を決める設計。
@@ -3264,6 +3265,8 @@
   - モデルカードでは、95.2B総パラメータ・6.7BアクティブパラメータのMoEモデルで、テキストと画像を入力しテキストを出力すると説明されている。コンテキスト長は最大1Mトークン、推論 effort は low / high / max。開発元はチャット、コード生成、要約、翻訳、長文・agentic workflowな
 - **[Mubit-Qwen4-35B-A3B-NGram-Memory-512](models/model-serving/mubitlabs-mubit-qwen4-35b-a3b-ngram-memory-512.md)** ⚑
   - Qwen/Qwen4-35B-A3Bをベースに、512件の事実想起を目的としたチェックポイントと9.74 MBの疎なn-gramパッチを配布。配布者は512件の正規質問で想起率100%、未見の言い換え質問で90.5%、一般能力保持テスト6/6、50件の選択的消去に0.25 msと報告している。100%想起の評価はn-g
+- **[Muse Glimmer 1.5 30B GGUF（Unsloth配布）](models/model-serving/unsloth-muse-glimmer-1.5-30b-gguf.md)** ⚑
+  - Unslothのモデルカードは、Muse Glimmer 1.5をコーディングやエージェント用途向けの約30Bの視覚対応モデルと説明し、テキスト・画像・動画入力とテキスト出力を記載している。ベンチマーク値や機能説明はMetaおよび配布者の記載であり、この候補についての独立実測ではない。
 - **[Muse-Spark-Open-816B-A42B-GGUF](models/model-serving/unsloth-muse-spark-open-816b-a42b-gguf.md)** ⚑
   - Unslothのモデルカードは、816B総パラメータ・約42BアクティブのMoEモデルで、テキスト・画像・動画・音声を入力しテキストを出力、最大1Mトークンのコンテキストに対応すると説明している。カードはローカルでのllama.cpp、Transformers、vLLM、SGLang等の利用手順を掲載している。
 - **[NVIDIA Nemotron 3.5 Bolt 74B-A9B GGUF（Unsloth量子化版）](models/model-serving/unsloth-nvidia-nemotron-3.5-bolt-74b-a9b-gguf.md)** ⚑
@@ -3765,9 +3768,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（640）
+## 記事（641）
 
-### 記事（547）
+### 記事（548）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -4054,6 +4057,7 @@
 - **[Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving](articles/2024-06-24-author-mooncake-a-kvcache-centric-disaggregated-architecture-for-llm-serving.md)** ⚑
 - **[Moonshot Rents Nvidia’s Top AI Chips in China, Documents Show](articles/2026-11-10-author-moonshot-rents-nvidia-s-top-ai-chips-in-china-documents-show.md)** ⚑
 - **[Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models](articles/2026-12-18-author-muse-glimmer-1.5-pushing-the-frontier-of-local-agentic-models.md)**
+- **[Muse Glimmer 1.5をローカルで実行する方法](articles/2026-12-18-author-muse-glimmer-1.5.md)** ⚑
 - **[Muse×LINEで通知に埋もれた情報を拾う方法](articles/2026-11-07-author-muse-line.md)** ⚑
 - **[Muse「スペース」で作る日常向けツールの作例と選び方](articles/2026-11-07-author-muse.md)** ⚑
 - **[Museで試作し入力素材をSeedanceへ引き継ぐ動画制作案](articles/2026-10-26-jarvis11x-muse-seedance.md)** ⚑  @jarvis11x
@@ -5172,6 +5176,7 @@
 - [Mistral Multimodal Embed（Clipstral）](articles/2026-11-30-author-mistral-multimodal-embed-clipstral.md) — unverified / 投稿者が述べる量子化GGUFの容量、必要RAM、精度保持率、およびEmbeddingGemma 2との比較は、この記事の一次資料では確認できていない。
 - [Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving](articles/2024-06-24-author-mooncake-a-kvcache-centric-disaggregated-architecture-for-llm-serving.md) — unverified / unverified。論文の性能評価は、実際のユーザー内容を含まない実トラフィックのリプレイとLLaMA2-70B相当のダミーモデルを使ったものと著者が説明している。数値は著者らの報告であり、実環境での効果や再現性は独立に確認していない。
 - [Moonshot Rents Nvidia’s Top AI Chips in China, Documents Show](articles/2026-11-10-author-moonshot-rents-nvidia-s-top-ai-chips-in-china-documents-show.md) — unverified / Bloombergの記事本文は閲覧制限により検索結果の抜粋までしか確認できていない。32台のサーバーの契約に関する記述はBloombergの報道内容として紹介し、独立に確認した事実とは扱わない。
+- [Muse Glimmer 1.5をローカルで実行する方法](articles/2026-12-18-author-muse-glimmer-1.5.md) — unverified / 17GB以上という4-bit実行時のRAM/VRAM目安、Terminal-Bench 4.1の34.9などのベンチマーク値はガイドの記載。独立した実機検証・ベンチマーク再現は未確認。17GBはRAMとVRAMの合計目安で、実際の必要量はコンテキスト長や実行環境により変わりうる。
 - [Muse×LINEで通知に埋もれた情報を拾う方法](articles/2026-11-07-author-muse-line.md) — unverified / 投稿だけでは、具体的な設定手順やLINE連携の制約・プライバシー上の注意点を確認できない。
 - [Muse「スペース」で作る日常向けツールの作例と選び方](articles/2026-11-07-author-muse.md) — unverified / 保存、外部連携、定期更新、写真からの自動登録などの機能や作例の動作は投稿者の報告であり、独立した検証や公式資料による裏付けは確認できていない。
 - [Museで試作し入力素材をSeedanceへ引き継ぐ動画制作案](articles/2026-10-26-jarvis11x-muse-seedance.md) — unverified / 品質、費用、再現性は未計測。投稿のSeedanceバージョンは不明。
@@ -6417,6 +6422,7 @@
 - [MiniMax-M3.1-Flash-GGUF](models/model-serving/unsloth-minimax-m3.1-flash-gguf.md) — unverified / 投稿者は2-bit版のサイズを143.9GB、評価でのtop-1 token agreementを91.5%と述べているが、モデルカード本文ではこの数値を確認できなかった。数値と実用上の効果は投稿者の主張として扱い、独立した再現結果とはみなさない。モデルカードの実行手順も実機では未検証。
 - [Mistral 5 Nano Preview (NemoChonk 95B)](models/model-serving/mistralai-nemochonk-nano-95b-a7b-preview.md) — unverified / モデルカード記載の性能・対応ハードウェア・ベンチマークは提供者の説明。独立した実行・再現性は確認していない。投稿者によるQwen4とのAttention方式およびKVキャッシュ使用量の比較は一次資料で確認できず、比較条件も不明。ライセンスはHugging Faceのメタデータで「other」、モデルカード上の名称は「Mistral 5 Ecosystem Open-Weight License」。利用条件の詳細はLICENSE.mdを確認すること。
 - [Mubit-Qwen4-35B-A3B-NGram-Memory-512](models/model-serving/mubitlabs-mubit-qwen4-35b-a3b-ngram-memory-512.md) — unverified / 評価値は配布者のモデルカードに記載された報告で、独立した再現・検証は未確認。公開された評価データと全条件の詳細も確認できていない。
+- [Muse Glimmer 1.5 30B GGUF（Unsloth配布）](models/model-serving/unsloth-muse-glimmer-1.5-30b-gguf.md) — unverified / 17GBはUnslothがMuse Glimmer 1.0の短い会話を基に示した4-bitのRAM+VRAM目安で、1.5の全条件での必要量や実測値ではない。画像・動画ではmmprojとKV cache分の追加メモリが必要で、長いコンテキストもメモリを多く使う。
 - [Muse-Spark-Open-816B-A42B-GGUF](models/model-serving/unsloth-muse-spark-open-816b-a42b-gguf.md) — unverified / 作者ガイドは2-bit版が256GBのRAM/VRAM/ユニファイドメモリで動くと説明する一方、同ページの必要メモリ表では2-bitが250–316GBとしている。量子化形式・モデルファイルごとの実使用量や実行条件は一律には確定できない。投稿の「Mac Studioで動作」は投稿者の主張であり、この候補の独立した動作確認としては扱っていない。
 - [NVIDIA API Catalog / NIM無料推論エンドポイント](links/model-serving/https-build.nvidia.com.md) — unverified / 無料は試用エンドポイントの提供条件であり無制限・恒久無料ではない。カード不要とレート制限は未確認。API呼び出しはしていない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [NVIDIA Nemotron 3.5 Bolt 74B-A9B GGUF（Unsloth量子化版）](models/model-serving/unsloth-nvidia-nemotron-3.5-bolt-74b-a9b-gguf.md) — unverified / 実機での動作・性能は独立検証していない。投稿者は24GB RAMで動くと述べるが、UnslothのガイドはIQ2_XXSの重みサイズ22GB、短いコンテキストでRAMまたはユニファイドメモリ約32GB（24～32GB）を目安とし、コンテキストやランタイムにより変動すると説明している。必要メモリは実行環境・設定に依存する。
@@ -7135,6 +7141,7 @@
 - [dsh-pet-live2d](entries/other/a8chann-dsh-pet-live2d.md) — unverified / APIのlicense値はunknown。READMEのバッジにはMIT + CC BY-NC-SA 4.0とあるが、ライセンスの適用範囲は添付READMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。
 - [Metrocity](entries/other/itz-agasta-metrocity.md) — unverified / 一次資料で未確認: 依存関係。
 - [URLhaus](entries/other/abusech-urlhaus.md) — unverified / READMEに記載された無料のAuth-Key取得には登録が必要です。リポジトリのライセンスは取得済みメタデータでunknownです。 GitHub APIでライセンスを確認できていません。
+- [izomapa](entries/other/adamklatovsky-izomapa.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [Free LLM Intel](entries/other/rockbenben-free-llm-intel.md) — unverified / README says free policies can change, including expiry, rate limits, and model availability. Verify current terms and limits through each provider’s official link before registering or using a service.
 - [Tencent Hy-MT3](entries/other/tencent-hunyuan-hy-mt3.md) — unverified / READMEは対応言語数を102とするが、言語の全リストと日本語の対応可否は提示部分で確認できない。比較性能の記述は作者による報告で、独立検証は未確認。ライセンスはGitHub APIでunknown。 GitHub APIでライセンスを確認できていません。
 - [Perler Beads Generator](entries/other/jett-wu-perler_beads_generator.md) — unverified / 一次資料で未確認: 有効性・実行条件。

@@ -1,5 +1,5 @@
 {
-  "count": 3722,
+  "count": 3725,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -22587,6 +22587,24 @@
       ],
       "fetched_at": "2026-12-19T02:15:45.422708+00:00",
       "path": "articles/2026-12-18-author-muse-glimmer-1.5-pushing-the-frontier-of-local-agentic-models.md"
+    },
+    {
+      "name": "Muse Glimmer 1.5をローカルで実行する方法",
+      "genre": "article",
+      "url": "https://unsloth.ai/docs/models/muse-glimmer",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "17GB以上という4-bit実行時のRAM/VRAM目安、Terminal-Bench 4.1の34.9などのベンチマーク値はガイドの記載。独立した実機検証・ベンチマーク再現は未確認。17GBはRAMとVRAMの合計目安で、実際の必要量はコンテキスト長や実行環境により変わりうる。",
+      "type": "article",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/UnslothAI/status/2134060308536914140"
+      ],
+      "fetched_at": "2026-12-19T04:14:38.126819+00:00",
+      "path": "articles/2026-12-18-author-muse-glimmer-1.5.md"
     },
     {
       "name": "Muse×LINEで通知に埋もれた情報を拾う方法",
@@ -61990,6 +62008,30 @@
       "summary": "Qwen/Qwen4-35B-A3Bをベースに、512件の事実想起を目的としたチェックポイントと9.74 MBの疎なn-gramパッチを配布。配布者は512件の正規質問で想起率100%、未見の言い換え質問で90.5%、一般能力保持テスト6/6、50件の選択的消去に0.25 msと報告している。100%想起の評価はn-g"
     },
     {
+      "name": "Muse Glimmer 1.5 30B GGUF（Unsloth配布）",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "model": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 111,
+      "created": "2026-12-18",
+      "updated": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "17GBはUnslothがMuse Glimmer 1.0の短い会話を基に示した4-bitのRAM+VRAM目安で、1.5の全条件での必要量や実測値ではない。画像・動画ではmmprojとKV cache分の追加メモリが必要で、長いコンテキストもメモリを多く使う。",
+      "type": "model",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/UnslothAI/status/2134060308536914140"
+      ],
+      "fetched_at": "2026-12-19T04:14:03Z",
+      "path": "models/model-serving/unsloth-muse-glimmer-1.5-30b-gguf.md",
+      "summary": "Unslothのモデルカードは、Muse Glimmer 1.5をコーディングやエージェント用途向けの約30Bの視覚対応モデルと説明し、テキスト・画像・動画入力とテキスト出力を記載している。ベンチマーク値や機能説明はMetaおよび配布者の記載であり、この候補についての独立実測ではない。"
+    },
+    {
       "name": "Muse-Spark-Open-816B-A42B-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/unsloth/Muse-Spark-Open-816B-A42B-GGUF",
@@ -85937,6 +85979,37 @@
       "last_release_at": "",
       "path": "entries/other/abusech-urlhaus.md",
       "summary": "URLhausバルクAPIを使ったURLの照会、ファイルハッシュ（MD5またはSHA256）の照会、悪性URLの報告を行うPythonサンプルを提供します。ClamAVシグネチャファイルも提供し、READMEではcronで毎分更新する方法を案内しています。"
+    },
+    {
+      "name": "izomapa",
+      "genre": "other",
+      "url": "https://github.com/adamklatovsky/izomapa",
+      "repo": "adamklatovsky/izomapa",
+      "license": "AGPL-3.0",
+      "stars": 75,
+      "language": "JavaScript",
+      "created": "2026-11-03",
+      "updated": "2026-12-12",
+      "forks": 44,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4082,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "https://x.com/dextune/status/2121951349227024425"
+      ],
+      "fetched_at": "2026-12-19T04:18:23.128333+00:00",
+      "path": "entries/other/adamklatovsky-izomapa.md",
+      "summary": "READMEの説明では、OpenStreetMapやチェコのČÚZK等のオープンデータから、建物や地形、季節・天候などを含むアイソメトリックなピクセルアート地図を生成する。出力は事前レンダリングした画像タイルを表示する静的ウェブサイトで、ナビゲーションや正確な計測には向かないと明記されている。機能説明と性能値は作者の記"
     },
     {
       "name": "Free LLM Intel",
