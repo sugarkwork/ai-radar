@@ -1,5 +1,5 @@
 {
-  "count": 3859,
+  "count": 3860,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -65627,6 +65627,30 @@
       "fetched_at": "2026-12-15T08:09:28Z",
       "path": "models/model-serving/webbrain-one-webbrain-ringloop-16b-a1.4b.md",
       "summary": "inclusionAI/Ring-mini-2.0の中間層を2回通すループ型のテキスト生成モデル。作者の技術レポートによると、層5〜14を2パスで実行し、1パス目の内部状態を2パス目へ渡す。追加学習した10.53Mパラメータ以外のベース重みは凍結したと説明されている。"
+    },
+    {
+      "name": "X3Guard-150M",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/AxiomicLabs/X3Guard-150M",
+      "model": "AxiomicLabs/X3Guard-150M",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語を含む言語別の対応範囲は明記されていない。カードでは評価対象を「主に英語」と説明している。性能値は作者の記載であり、ここでは独立検証していない。",
+      "downloads": 155,
+      "likes": 21,
+      "created": "2026-11-13",
+      "updated": "2026-11-14",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122148910126784600"
+      ],
+      "fetched_at": "2026-12-20T11:17:21.436949+00:00",
+      "path": "models/model-serving/axiomiclabs-x3guard-150m.md",
+      "summary": "ユーザープロンプトを入力し、有害性スコア（harm_score）と、脱獄・プロンプトインジェクションなど敵対的な入力である可能性のスコア（adversarial_score）を別々に返す。出力には各スコアに加えてフラグ判定も含まれる。作者はカード上でベンチマーク結果を掲載しているが、これは作者による報告であり、運用環境"
     },
     {
       "name": "bartowski/Qwen3.8-27B-GGUF",

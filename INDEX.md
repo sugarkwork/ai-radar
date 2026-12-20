@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3859 件 — リポジトリ 2719, リンク集 171, 記事 654, モデル 299, プロンプト 16 / ⚑ 要確認 3380 件
+収録 3860 件 — リポジトリ 2719, リンク集 171, 記事 654, モデル 300, プロンプト 16 / ⚑ 要確認 3381 件
 
 ## リポジトリ（2719）
 
@@ -3273,9 +3273,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（299）
+## モデル（300）
 
-### モデル推論・配信（106）
+### モデル推論・配信（107）
 
 - **[6block/GLM-5.3-Flash-GGUF](models/model-serving/6block-glm-5.3-flash-gguf.md)** ⚑
   - GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。
@@ -3475,6 +3475,8 @@
   - Qwen3.5-122B-A10Bを基にVultrが作成したGGUF量子化モデル。配布ページでは全122Bパラメーター、10B active、MoE構成、262Kトークンのコンテキスト長と説明されている。IQ3_S版のファイルサイズは58.40 GB。画像入力用のvision encoderも配布ページに記載されている
 - **[WebBrain-RingLoop-16B-A1.4B](models/model-serving/webbrain-one-webbrain-ringloop-16b-a1.4b.md)** ⚑
   - inclusionAI/Ring-mini-2.0の中間層を2回通すループ型のテキスト生成モデル。作者の技術レポートによると、層5〜14を2パスで実行し、1パス目の内部状態を2パス目へ渡す。追加学習した10.53Mパラメータ以外のベース重みは凍結したと説明されている。
+- **[X3Guard-150M](models/model-serving/axiomiclabs-x3guard-150m.md)** ⚑
+  - ユーザープロンプトを入力し、有害性スコア（harm_score）と、脱獄・プロンプトインジェクションなど敵対的な入力である可能性のスコア（adversarial_score）を別々に返す。出力には各スコアに加えてフラグ判定も含まれる。作者はカード上でベンチマーク結果を掲載しているが、これは作者による報告であり、運用環境
 - **[bartowski/Qwen3.8-27B-GGUF](models/model-serving/bartowski-qwen3.8-27b-gguf.md)** ⚑
   - Qwen3.8-27BのGGUF量子化モデルをローカルで利用できる。モデルカードはllama.cppでのテキスト利用と、mmprojファイルを組み合わせた画像入力に対応すると説明している。
 - **[basal-omni-2.0-mini-preview](models/model-serving/remek-basal-omni-2.0-mini-preview.md)** ⚑
@@ -6707,6 +6709,7 @@
 - [Volta Max uPLIft · DeepSeek-V4.1-Flash-1017 on 8× V100-SXM2](models/model-serving/proprietarylegal-volta-max-uplift-fp4-deepseek-v4.1-flash-1017-hot_iq-8xv100-sxm.md) — unverified / Hugging FaceモデルカードとAPIは今回取得できず、downloads・likes・作成日・更新日は入力に含まれる取得済みメタデータを採用。READMEによれば、fast prompt readingは品質未確立で、長文処理の障害履歴と特定の長文tool-loopで最終回答が出ないケースがある。ルーティング計画に使ったtallyは非公開。実用・再現性は独立確認していない。
 - [Vultr Qwen3.5-122B-A10B GGUF（IQ3_S）](models/model-serving/vultr-qwen3.5-122b-a10b-gguf.md) — unverified / 64GBでの動作可否、8Kコンテキスト時の必要メモリ、UMA環境でのOS使用領域は確認できていない。投稿者はこれらを推算としている。
 - [WebBrain-RingLoop-16B-A1.4B](models/model-serving/webbrain-one-webbrain-ringloop-16b-a1.4b.md) — unverified / 性能・速度・VRAM値は配布者の報告であり、独立した再現・実機検証は未確認。BF16版はtrust_remote_code=Trueを要する。
+- [X3Guard-150M](models/model-serving/axiomiclabs-x3guard-150m.md) — unverified / 日本語を含む言語別の対応範囲は明記されていない。カードでは評価対象を「主に英語」と説明している。性能値は作者の記載であり、ここでは独立検証していない。
 - [bartowski/Qwen3.8-27B-GGUF](models/model-serving/bartowski-qwen3.8-27b-gguf.md) — unverified / モデルカード記載の機能・量子化比較は配布者の説明・測定報告であり、独立した実機検証ではない。必要メモリや利用環境での速度・品質は確認していない。投稿の「256K」文脈長は対象リポジトリのモデルカードで確認できず、ここでは確定情報として扱わない。
 - [basal-omni-2.0-mini-preview](models/model-serving/remek-basal-omni-2.0-mini-preview.md) — unverified / プレビュー版で、最終版は異なる可能性がある。実用上の有効性および手順の再現性は独立に確認していない。作者報告のベンチマークは指定された評価環境・テストに限られ、長文や正確な閾値・日付の処理などに制約がある。
 - [inferencekit-engines](entries/model-serving/kittenml-inferencekit-engines.md) — unverified / 速度・品質に関する数値はREADME記載の報告であり、ここでは独立に再現確認していない。手順の実用性・再現性も未確認。個別エンジンごとに必要条件が異なるため、選択したフォルダのrequirementsとREADMEを確認すること。
