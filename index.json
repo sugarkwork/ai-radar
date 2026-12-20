@@ -1,5 +1,5 @@
 {
-  "count": 3836,
+  "count": 3852,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5452,6 +5452,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/shinshin86-live2d-add-motion-sample-web-ui.md",
       "summary": "Live2Dモデルの既存パラメータ向けに、JSONでモーションを作成し、生成・検証してWeb UIで再生できる。READMEでは、生成スクリプト、独立したバリデーター、ヘッドレスブラウザーでの検証を挙げている。"
+    },
+    {
+      "name": "StandRig",
+      "genre": "3d-motion",
+      "url": "https://github.com/sayaka-aiart/StandRig",
+      "repo": "sayaka-aiart/StandRig",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「モデリング速度が2倍以上」「大規模QAが2倍以上高速化」という効果は、確認したREADMEでは裏付けられていないため未確認。",
+      "stars": 297,
+      "forks": 38,
+      "open_issues": 1,
+      "size_kb": 2223,
+      "language": "TypeScript",
+      "created": "2026-09-09",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 54,
+      "commits_90d": 74,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/sayaka_aiart/status/2134176030479012276"
+      ],
+      "fetched_at": "2026-12-20T08:33:03.833105+00:00",
+      "path": "entries/3d-motion/sayaka-aiart-standrig.md",
+      "summary": "公式READMEによると、パーツ分け済みPSDを読み込み、MCPまたはHTTP APIからメッシュ・デフォーマー・キーフォームを編集し、数値パラメータで動かせる。汎用3Dヘッドから左右40°・上下30°の25姿勢をアートメッシュへ転送する機能、身体Xの9姿勢生成、3D骨格とIKによる変形、陰影・物理演算・ワープの設定、"
     },
     {
       "name": "Sprite Turntable",
@@ -46572,6 +46603,37 @@
       "summary": "画像の背景を除去するツール。READMEではCLI、Pythonライブラリ、HTTPサーバー、Dockerコンテナとしての利用を説明。CLIは単体画像、フォルダーのバッチ処理と監視処理、HTTPサーバー、RGB24ストリームを扱える。単体画像処理ではモデル指定、マスクのみの出力、アルファマッティング、ソフトエッジの色に"
     },
     {
+      "name": "Style2Paints",
+      "genre": "image-gen",
+      "url": "https://github.com/lllyasviel/style2paints",
+      "repo": "lllyasviel/style2paints",
+      "license": "Apache-2.0",
+      "stars": 18142,
+      "language": "JavaScript",
+      "created": "2017-06-05",
+      "updated": "2023-08-01",
+      "forks": 2037,
+      "open_issues": 54,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 564896,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはV4を線画着色ツールとして説明し、Windows x64向け直接配布はV4.5と明記しています。V5は未公開のプレビュー版とのことです。V4の実行条件や、投稿で言及された版は確認できません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:22:34.442549+00:00",
+      "path": "entries/image-gen/lllyasviel-style2paints.md",
+      "summary": "公式READMEはStyle2Paints V4をAI線画着色ツールと説明しています。線画に人のヒント、色の参照画像、光源の位置や色を任意で加え、ベタ塗り、線画付き・なしの着色、色付き線画、分離レイヤーのレンダリングなどを出力できると作者は説明しています。PSDレイヤーとして制作工程に取り込めるという説明もあります。"
+    },
+    {
       "name": "ControlNet for Stable Diffusion WebUI",
       "genre": "image-gen",
       "url": "https://github.com/Mikubill/sd-webui-controlnet",
@@ -46847,6 +46909,37 @@
       "summary": "スプライト、タイル、アニメーションなどのピクセルアートを制作できます。タイムラインでのアニメーション編集、タイルマップ、レイヤー効果、パレット管理、PNG・アニメーションPNG・スプライトシート・GIF・動画などへの出力、コマンドラインでの一括エクスポートに対応するとREADMEに記載されています。"
     },
     {
+      "name": "LaMa: Resolution-robust Large Mask Inpainting with Fourier Convolutions",
+      "genre": "image-gen",
+      "url": "https://github.com/advimman/lama",
+      "repo": "advimman/lama",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではYandexの配布リンクが利用できなくなったと記載され、Google Driveからのモデル取得先を案内しています。案内先の現在の利用可否や配布物の内容は未確認です。README掲載の手順は実機で検証していません。",
+      "stars": 10462,
+      "forks": 1086,
+      "open_issues": 133,
+      "size_kb": 8938,
+      "language": "Jupyter Notebook",
+      "created": "2021-08-30",
+      "updated": "2025-02-05",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:28:52.190701+00:00",
+      "path": "entries/image-gen/advimman-lama.md",
+      "summary": "画像とマスクを使った画像補完（inpainting）の推論を実行できます。READMEは、事前学習済みモデルを取得し、画像・マスクを用意して bin/predict.py を実行する手順を案内しています。高解像度への一般化などの性能説明はREADME著者らの主張です。"
+    },
+    {
       "name": "PhotoMaker",
       "genre": "image-gen",
       "url": "https://github.com/TencentARC/PhotoMaker",
@@ -47034,6 +47127,37 @@
       "summary": "JPGやPNGなどのラスター画像をSVGへ変換します。カラー画像、写真、高解像度スキャン、ピクセルアートを扱うとREADMEに記載されています。CLIでは白黒向けプリセット、適応的しきい値、領域形成方式、曲線簡略化、固定パレットなどを指定できます。README記載の機能説明であり、個別画像での品質や速度は確認していませ"
     },
     {
+      "name": "StoryDiffusion",
+      "genre": "image-gen",
+      "url": "https://github.com/HVision-NKU/StoryDiffusion",
+      "repo": "HVision-NKU/StoryDiffusion",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは動画生成モデルのソースコードと事前学習済み重みは未公開（TODO）とされている。漫画生成コードの提供は記載されているが、動画生成機能の利用条件は確認できない。",
+      "stars": 6517,
+      "forks": 651,
+      "open_issues": 119,
+      "size_kb": 23280,
+      "language": "Jupyter Notebook",
+      "created": "2024-04-21",
+      "updated": "2024-09-26",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:25:01.526428+00:00",
+      "path": "entries/image-gen/hvision-nku-storydiffusion.md",
+      "summary": "公式READMEは、長い連続画像でキャラクターの一貫性を保つ画像生成と、条件画像間の動きを予測する動画生成を説明している。漫画生成コードとGradioデモのソースコードは公開済みと記載されている一方、動画生成モデルのソースコードと事前学習済み重みは未公開とされている。効果の説明は開発者によるもので、独立した実測結果では"
+    },
+    {
       "repo": "0x0funky/agent-sprite-forge",
       "name": "Agent Sprite Forge",
       "genre": "image-gen",
@@ -47066,6 +47190,37 @@
       "type": "repo",
       "path": "entries/image-gen/0x0funky-agent-sprite-forge.md",
       "summary": "承認した1枚のマスター画像から、キャラクターの全アクション（idle / walk / run / attack / jump / hurt）をゲーム投入可能な形で作る。アクションごとに画像→動画のクリップを1本生成し、決定論的な Python ツールでキーイング・位置合わせ・ループ判定・リタイム・仕上げ・パッケージま"
+    },
+    {
+      "name": "ailab / Real-CUGAN",
+      "genre": "image-gen",
+      "url": "https://github.com/bilibili/ailab",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはReal-CUGANの詳細を別ページへ案内しているが、その内容は今回の確認資料に含まれていない。具体的な手順、依存関係、実行条件は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "bilibili/ailab",
+      "stars": 5883,
+      "forks": 554,
+      "open_issues": 76,
+      "size_kb": 15141,
+      "language": "Python",
+      "created": "2021-05-07",
+      "updated": "2023-08-02",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:29:19.061140+00:00",
+      "path": "entries/image-gen/bilibili-ailab.md",
+      "summary": "READMEは「Real Cascade U-Nets for Anime Image Super Resolution」と説明し、Real-CUGANの詳細ページへ案内している。"
     },
     {
       "name": "Hunyuan3D-2.1",
@@ -47157,6 +47312,37 @@
       "fetched_at": "2026-11-25T08:25:45.541370+00:00",
       "path": "entries/image-gen/aldegad-sprite-gen.md",
       "summary": "READMEによると、1枚の画像から行ごとに画像生成を進め、キャラクターの同一性を保ちながら背景を透過し、各ポーズを切り出して、フレーム配置情報を含むランタイム用アトラスを作成する。動画モデルを使うループ生成、生成結果を比較・調整するキュレーション画面、画像の切り抜きやシート分割、色違いの生成、エンジン向け書き出し、既"
+    },
+    {
+      "name": "Paints-Undo",
+      "genre": "image-gen",
+      "url": "https://github.com/lllyasviel/Paints-UNDO",
+      "repo": "lllyasviel/Paints-UNDO",
+      "license": "Apache-2.0",
+      "stars": 4084,
+      "language": "Python",
+      "created": "2024-07-07",
+      "updated": "2025-08-13",
+      "forks": 393,
+      "open_issues": 71,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2151,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の説明では推論にNVIDIA GPUのVRAM 24GBでテスト済み、16GBでも動く可能性があり、8GBでは動作しない。これらの環境条件および所要時間は独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:24:45.040986+00:00",
+      "path": "entries/image-gen/lllyasviel-paints-undo.md",
+      "summary": "最終画像を入力し、描画操作の巻き戻しを模した画像列を生成する。単一フレームモデルは画像と操作ステップを受け取り1枚を出力し、マルチフレームモデルは2枚の画像から中間16フレームを生成する。READMEの説明では、既定の処理は単一フレームモデルで5〜7枚のキーフレームを推定した後、マルチフレームモデルで補間して動画にする"
     },
     {
       "name": "PuLID",
@@ -47315,6 +47501,37 @@
       "summary": "テキストからの画像生成（ネイティブ2K、既定 2048x2048 / 40 steps）"
     },
     {
+      "name": "Anime2Sketch",
+      "genre": "image-gen",
+      "url": "https://github.com/Mukosame/Anime2Sketch",
+      "repo": "Mukosame/Anime2Sketch",
+      "license": "MIT",
+      "stars": 2159,
+      "language": "Python",
+      "created": "2021-04-09",
+      "updated": "2026-10-18",
+      "forks": 172,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 17667,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のGoogle Drive上の重みの現在の入手可否は未確認です。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:24:01.999950+00:00",
+      "path": "entries/image-gen/mukosame-anime2sketch.md",
+      "summary": "公式READMEは、イラスト、アニメアート、漫画の画像からスケッチ（線画）を抽出するツールと説明しています。READMEには作例画像も掲載されていますが、ここでは作者の説明と作例の掲載を記録するもので、独立した品質評価ではありません。"
+    },
+    {
       "name": "GIF 工厂",
       "genre": "image-gen",
       "url": "https://github.com/WoYun520/gif-factory",
@@ -47381,6 +47598,37 @@
       "summary": "READMEによると、コードでイラスト、描画タイムラプス、映像、解説、インタラクティブなWebアートを作成する。32種類の描画スタイルを用意し、各スタイルで完成画像と描画過程の映像を同じソースから生成すると説明している。音楽や効果音もコードで作成できるとしている。"
     },
     {
+      "name": "DiffSensei",
+      "genre": "image-gen",
+      "url": "https://github.com/jianzongwu/DiffSensei",
+      "repo": "jianzongwu/DiffSensei",
+      "license": "unknown",
+      "stars": 934,
+      "language": "Python",
+      "created": "2024-12-03",
+      "updated": "2025-02-05",
+      "forks": 104,
+      "open_issues": 33,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 54451,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは参照学習コードについて「still in the testing phase」「cannot be guaranteed to run without adjustments」と説明している。実用性・再現性は独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:25:48.719972+00:00",
+      "path": "entries/image-gen/jianzongwu-diffsensei.md",
+      "summary": "公式READMEは、DiffSenseiについて、キャラクター画像を使ったカスタマイズや外観の変更に対応する、可変解像度（辺の長さ64〜2048）の白黒漫画パネル生成を説明している。これはREADMEに記載された機能説明であり、独立した品質評価ではない。"
+    },
+    {
       "name": "Paint3D",
       "genre": "image-gen",
       "url": "https://github.com/OpenTexture/Paint3D",
@@ -47408,6 +47656,37 @@
       "fetched_at": "2026-12-19T12:25:40.267518+00:00",
       "path": "entries/image-gen/opentexture-paint3d.md",
       "summary": "公式READMEは、テキストまたは画像を条件に、未テクスチャの3Dメッシュ向けに高解像度のUVテクスチャマップを生成するフレームワークと説明している。粗テクスチャ生成と精細化の2段階パイプラインを記載。READMEは2K出力、照明情報を含まない多様なテクスチャを生成すると述べている。"
+    },
+    {
+      "name": "MangaNinja",
+      "genre": "image-gen",
+      "url": "https://github.com/ali-vilab/MangaNinjia",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンスバッジはCC BY-NC 4.0を示していますが、GitHub API上のライセンス値はunknownです。適用されるライセンス条件は一次資料間で確認できていません。README記載の手順や効果は独立検証していません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ali-vilab/MangaNinjia",
+      "stars": 766,
+      "forks": 65,
+      "open_issues": 19,
+      "size_kb": 16744,
+      "language": "Python",
+      "created": "2024-12-23",
+      "updated": "2025-03-02",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:24:40.004826+00:00",
+      "path": "entries/image-gen/ali-vilab-manganinjia.md",
+      "summary": "作者は、参照画像を線画に自動で位置合わせして着色する手法と、点による制御を説明しています。Gradioでは参照画像と対象画像を入力し、必要に応じて対応点を指定して生成します。これらはREADMEにある作者の機能説明で、独立した実機検証結果ではありません。"
     },
     {
       "name": "ComfyArt",
@@ -68921,6 +69200,37 @@
       "summary": "HTML構造・CSSスタイル・変数を扱うWeb Builder Framework。READMEではCMS内で動的テンプレートの作成を速める用途を挙げ、ブロック、Style Manager、Layer Manager、Code Viewer、Asset Manager、ローカル／リモートストレージ、組み込みコマンドを紹"
     },
     {
+      "name": "Mihon",
+      "genre": "other",
+      "url": "https://github.com/mihonapp/mihon",
+      "repo": "mihonapp/mihon",
+      "stars": 26359,
+      "forks": 2007,
+      "open_issues": 791,
+      "size_kb": 84000,
+      "language": "Kotlin",
+      "created": "2024-01-15",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 93,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:29:56.034670+00:00",
+      "path": "entries/other/mihonapp-mihon.md",
+      "summary": "公式READMEによると、端末内コンテンツの閲覧、複数ビューア・読書方向などを設定できるリーダー、対応トラッカーとの連携、ライブラリのカテゴリ分け、更新スケジュール設定、ローカルまたは任意のクラウドサービスへのバックアップに対応します。"
+    },
+    {
       "name": "openGym",
       "genre": "other",
       "url": "https://github.com/DuarteSantos8/openGym",
@@ -69568,6 +69878,37 @@
       "fetched_at": "2026-11-17T05:33:49.647675+00:00",
       "path": "entries/other/micropython-micropython.md",
       "summary": "制約のあるプラットフォーム向けにPython 3.xの実装を提供する。READMEによると、Python 3.4構文の全体と一部の後続機能を実装し、基本的なデータ型と組み込みモジュールを備える。また、GPIO、Timers、ADC、DAC、PWM、SPI、I2C、CAN、Bluetooth、USBなど、ハードウェアや周"
+    },
+    {
+      "name": "Anime4K",
+      "genre": "other",
+      "url": "https://github.com/bloc97/Anime4K",
+      "repo": "bloc97/Anime4K",
+      "license": "MIT",
+      "stars": 21805,
+      "language": "Jupyter Notebook",
+      "created": "2019-08-13",
+      "updated": "2024-08-17",
+      "forks": 1411,
+      "open_issues": 126,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 824086,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は「マンガもAI」と述べる一方、公式READMEが説明する対象はアニメ映像のリアルタイム拡大・ノイズ除去であり、マンガ画像処理の機能はこのREADMEでは確認できない。 投稿の「マンガ」とREADMEが説明する「アニメ映像の拡大・ノイズ除去」は対象が一致するとは確認できない。READMEはネイティブ1080pのH.264・H.265・VC-1アニメ向けに最適化と説明し、低解像度や古い作品向けではないとしている。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:29:36.409646+00:00",
+      "path": "entries/other/bloc97-anime4k.md",
+      "summary": "公式READMEによると、Anime4Kはアニメ映像向けのリアルタイム拡大・ノイズ除去アルゴリズム群。READMEは、ネイティブ1080pのH.264、H.265、VC-1でエンコードされたアニメ向けに最適化され、4K画面でのリアルタイム拡大を目的としていると説明する。画質に関する評価はREADME上の説明であり、独立"
     },
     {
       "name": "Rough.js",
@@ -75900,6 +76241,35 @@
       "summary": "PythonからEthereumブロックチェーンとスマートコントラクトを扱い、分散型アプリケーションを構築できるとREADMEは説明している。"
     },
     {
+      "name": "BallonsTranslator",
+      "genre": "other",
+      "url": "https://github.com/dmMaze/BallonsTranslator",
+      "repo": "dmMaze/BallonsTranslator",
+      "license": "GPL-3.0",
+      "stars": 5399,
+      "language": "Python",
+      "created": "2022-04-09",
+      "updated": "2026-12-18",
+      "forks": 375,
+      "open_issues": 258,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 67632,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:27:51.711902+00:00",
+      "path": "entries/other/dmmaze-ballonstranslator.md",
+      "summary": "公式READMEによると、漫画の一括機械翻訳、画像のマスク編集と修復ブラシ、リッチテキスト編集に対応する。テキスト検出・OCR・消去・翻訳の各モジュールを組み合わせて翻訳し、翻訳文を原文のレイアウト推定に合わせて配置する。LLM翻訳では翻訳履歴や用語集、対応モデルでの画像コンテキスト、要約・記憶を利用できる。READM"
+    },
+    {
       "name": "fontTools",
       "genre": "other",
       "url": "https://github.com/fonttools/fonttools",
@@ -78329,6 +78699,37 @@
       "summary": "書籍や長文を翻訳するデスクトップアプリ、CLI、セルフホストWebワークスペースを提供。EPUB、DOCX、HTML、FB2、TXT、Markdownなどを扱い、翻訳、推敲、全体の校正、各種形式へのエクスポートを行う。EPUBは元のスタイル、画像、目次、リンクを可能な範囲で保持するとREADMEに記載。"
     },
     {
+      "name": "Comic Translate",
+      "genre": "other",
+      "url": "https://github.com/ogkalu2/comic-translate",
+      "repo": "ogkalu2/comic-translate",
+      "license": "Apache-2.0",
+      "stars": 3039,
+      "language": "Python",
+      "created": "2024-01-25",
+      "updated": "2026-12-18",
+      "forks": 355,
+      "open_issues": 112,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 29612,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは翻訳にGPT-4.1、Claude-4.5、Gemini-2.5を利用できるとしていますが、利用時のアカウント・APIキー・料金・利用上限の条件はREADMEから確認できません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:27:51.571785+00:00",
+      "path": "entries/other/ogkalu2-comic-translate.md",
+      "summary": "漫画などの画像からテキスト領域を検出し、OCRで読み取り、文字を消去して翻訳文を画像上に描画するツールです。READMEによると、翻訳先には記載された対応言語と「その他」も選べます。自動モードで問題がある場合は、画像をUndoしてManual Modeに切り替え、修正できます。これらはREADMEの説明であり、独立した"
+    },
+    {
       "name": "twscrape",
       "genre": "other",
       "url": "https://github.com/vladkens/twscrape",
@@ -78607,6 +79008,37 @@
       "fetched_at": "2026-11-22T15:52:29.390471+00:00",
       "path": "entries/other/bluemap-minecraft-bluemap.md",
       "summary": "Minecraftのワールドファイルを読み取り、地表の3Dモデルを含むマップを生成します。生成したマップはウェブアプリでブラウザーから閲覧できます。"
+    },
+    {
+      "name": "Manga OCR",
+      "genre": "other",
+      "url": "https://github.com/kha-white/manga-ocr",
+      "repo": "kha-white/manga-ocr",
+      "license": "Apache-2.0",
+      "stars": 2858,
+      "language": "Python",
+      "created": "2022-01-15",
+      "updated": "2026-07-19",
+      "forks": 146,
+      "open_issues": 43,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1109,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pirippi/status/2134327071568781459"
+      ],
+      "fetched_at": "2026-12-20T08:28:03.491161+00:00",
+      "path": "entries/other/kha-white-manga-ocr.md",
+      "summary": "日本語テキストを画像から認識するOCR。マンガに多い縦書き・横書き、ルビ、画像に重ねられた文字、さまざまなフォントや低品質画像への対応を目的としている。複数行を一度に処理できる。READMEでは、日本語の一般的な印刷文字にも利用できる一方、手書き文字には対応できない可能性があると説明している。"
     },
     {
       "name": "workbuddy-auto-signin — WorkBuddy・Qoder 自動サインインスクリプト",
@@ -107850,6 +108282,37 @@
       "summary": "速度場のcriticで少ステップ拡散モデルを訓練するVA-TDMとOT-ODE warm-upの学習コード。"
     },
     {
+      "name": "ComfyUI-OrbitX2V",
+      "genre": "video-gen",
+      "url": "https://github.com/OrientLuna/ComfyUI-OrbitX2V",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるMiniMax-H3の約3.6倍高速化、VRAM半減、RTX 30/40系向けキャッシュ、RTX 50系で最大1.72倍という各主張は、添付READMEでは同じ条件・対象版の根拠を確認できない。READMEはv0.9.0を示しており、投稿のv0.6.1/v0.7.0とは版が異なる。 GitHub APIでライセンスを確認できていません。",
+      "repo": "OrientLuna/ComfyUI-OrbitX2V",
+      "stars": 24,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 6858,
+      "language": "Python",
+      "created": "2026-12-01",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2134179926190256193"
+      ],
+      "fetched_at": "2026-12-20T08:21:16.314492+00:00",
+      "path": "entries/video-gen/orientluna-comfyui-orbitx2v.md",
+      "summary": "READMEは、ComfyUIで動画または音声付き動画を生成するノード群として説明している。適応型VAEデコードやAV StepCacheなども案内されている。"
+    },
+    {
       "name": "cinematic-video",
       "genre": "video-gen",
       "url": "https://github.com/mylxsw/cinematic-video-skill",
@@ -109139,6 +109602,30 @@
       "fetched_at": "2026-12-15T08:33:58Z",
       "path": "models/video-gen/oliviarossi-minimax-h3-sulphur3-10erosmax-singularityv2-triprism-turbofusion.md",
       "summary": "作者のモデルカードでは、Sulphur-3、10Eros-Max 8stepTurbo、Singularity V2 (ref2va) の3-way mergeを基に、LightX2V Turbo-Fusion 8-stepとMMH3 Realism Sliderを組み込んだComfyUI用のMiniMax H3モデル"
+    },
+    {
+      "name": "MiniMax H3 Upscaler",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/SOLRICKS/MiniMax-H3-Upscaler",
+      "model": "SOLRICKS/MiniMax-H3-Upscaler",
+      "license": "other",
+      "downloads": 10416,
+      "likes": 14,
+      "created": "2026-11-05",
+      "updated": "2026-11-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ComfyUIや依存モデルの必要バージョン、ハードウェア要件はページ上で確認できない。記載されたワークフローの実用性・再現性は未確認。ファイルごとにライセンスが異なり、INT8 refinerにはMiniMax H3 Community Licenseが適用されるため、利用前に各条件を確認すること。",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/0xSWYAM/status/2133870877276065904"
+      ],
+      "fetched_at": "2026-12-20T08:30:53.315097+00:00",
+      "path": "models/video-gen/solricks-minimax-h3-upscaler.md",
+      "summary": "モデル提供者は、既存のMiniMax H3動画をlatent upscalerで拡大し、H3 LoRAでディテールを補うComfyUI用のカスタムノードと説明している。ページ掲載の比較例では1376×768から1952×1088への拡大を示す。これらは提供者の説明・例であり、独立した品質評価ではない。"
     },
     {
       "name": "MiniMax H3 for ncnn Vulkan",
