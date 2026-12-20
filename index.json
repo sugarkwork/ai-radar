@@ -1,5 +1,5 @@
 {
-  "count": 3860,
+  "count": 3862,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -28102,6 +28102,24 @@
       ],
       "fetched_at": "2026-11-11T01:21:05Z",
       "path": "articles/2026-11-09-author-1-3d-idol-16gb-gpu-1-37-26-blender-5.3.md"
+    },
+    {
+      "name": "第三者のSkill・MCPサーバーを導入する前の確認手順",
+      "genre": "article",
+      "url": "https://x.com/surlymochan/status/2134587422646095935",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。投稿には、具体的なハッシュ方法や差分確認の実装、どの権限ルールを使うかは記載されていないため、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/surlymochan/status/2134587422646095935"
+      ],
+      "fetched_at": "2026-12-20T11:19:14.822415+00:00",
+      "path": "articles/2026-12-20-author-skill-mcp.md"
     },
     {
       "name": "米情報機関はAlice Huangの中国スパイ活動を確認できていないとCNN報道",
@@ -101313,6 +101331,24 @@
       ],
       "fetched_at": "2026-12-01T09:38:07.490863+00:00",
       "path": "articles/2026-11-27-author-quantifying-and-bridging-the-spoken-written-vocabulary-gap-in-japanese-tts-with.md"
+    },
+    {
+      "name": "Qwen3-TTSの休眠ニューロンを増幅する手法",
+      "genre": "tts-audio",
+      "url": "https://x.com/TensorSlay/status/2121598038821187935/video/1",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果と数値（417個、約0.48%、うち61個が休眠）は投稿者の報告で、独立検証は未確認。手順の詳細や再現性も確認できていない。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122149158039461957"
+      ],
+      "fetched_at": "2026-12-20T11:19:44.560910+00:00",
+      "path": "articles/2026-11-14-author-qwen3-tts.md"
     },
     {
       "name": "SOV-Transcribe-1",
