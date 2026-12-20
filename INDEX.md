@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3874 件 — リポジトリ 2724, リンク集 171, 記事 663, モデル 300, プロンプト 16 / ⚑ 要確認 3394 件
+収録 3876 件 — リポジトリ 2725, リンク集 171, 記事 664, モデル 300, プロンプト 16 / ⚑ 要確認 3396 件
 
-## リポジトリ（2724）
+## リポジトリ（2725）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -2367,7 +2367,7 @@
 | [P-H3-Image ComfyUI sample workflows](entries/image-gen/tori29umai0123-p-h3-image_workflows.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-06 | 2026-11-23 | 2026-12-20 | unknown |
 | [GrabTag](entries/image-gen/blackll7-moss-image-edit-grabtag.md) | 0 | 0 | 毎日 | 43 | 2026-11-09 | 2026-11-23 | 2026-12-20 | MIT |
 
-### 金融・クオンツ（83）
+### 金融・クオンツ（84）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2439,6 +2439,7 @@
 | [Finance Quant Skills](entries/finance-quant/lzwme-finance-quant-skills.md) ⚑ | 517 | 89 | 週次 | 7 | 2026-11-10 | 2026-12-05 | 2026-12-20 | unknown |
 | [A-Share Quant Selector](entries/finance-quant/dzy-hw-xd-a-share-quant-selector.md) | 515 | 109 | 停滞 | 0 | 2026-09-08 | 2026-11-23 | 2026-12-20 | MIT |
 | [Risk-Aware Trading Agents](entries/finance-quant/jackson-cmd-risk-aware-trading-agents.md) ⚑ | 492 | 86 | 毎日 | 63 | 2026-11-26 | 2026-11-28 | 2026-12-20 | MIT |
+| [AI Agent Lens](entries/finance-quant/roan-maverick-tradingview-indicator-for-ai-agents.md) ⚑ | 483 | 85 | 月次 | 0 | 2026-11-13 | 2026-12-20 | 2026-12-20 | MIT |
 | [Aurelio](entries/finance-quant/losalossantos-aurelio-finance.md) ⚑ | 353 | 99 | 月次 | 3 | 2026-10-30 | 2026-11-23 | 2026-12-20 | MIT |
 | [polymarket-trade-engine](entries/finance-quant/kaustubhpatange-polymarket-trade-engine.md) ⚑ | 324 | 91 | 停滞 | 0 | 2026-06-08 | 2026-11-23 | 2026-12-20 | MIT |
 | [BreakoutAnalysis](entries/finance-quant/calesthio-breakoutanalysis.md) ⚑ | 288 | 72 | 停滞 | 0 | 2026-02-23 | 2026-11-23 | 2026-12-20 | MIT |
@@ -3919,9 +3920,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（663）
+## 記事（664）
 
-### 記事（566）
+### 記事（567）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -4122,6 +4123,7 @@
 - **[Google Gemini Business Profile Tools Are Coming To Workspace](articles/2026-11-06-author-google-gemini-business-profile-tools-are-coming-to-workspace.md)** ⚑
 - **[Google Registry、.eat・.fly・.hereの新ドメインを発表](articles/2026-11-10-author-google-registry-.eat-.fly-.here.md)** ⚑
 - **[Google Rolls Out 7 Big Android Features, Including ASL-to-Text](articles/2026-12-01-author-google-rolls-out-7-big-android-features-including-asl-to-text.md)** ⚑
+- **[GoogleのLiteRT新バックエンドによるGemma 4のGPU・NPU推論高速化](articles/2026-12-20-author-google-litert-gemma-4-gpu-npu.md)** ⚑
 - **[Gradient-Free Weight Editing Reduces Overthinking in Qwen3.8-27B](articles/2026-11-08-author-gradient-free-weight-editing-reduces-overthinking-in-qwen3.8-27b.md)**
 - **[Grok Bot’s Second Brain: How to Run a Business Through It](articles/2026-08-31-author-grok-bot-s-second-brain-how-to-run-a-business-through-it.md)** ⚑
 - **[Grok BotとChatCutを使ったスマートフォンでの文旅紹介動画制作](articles/2026-11-12-author-grok-bot-chatcut.md)** ⚑
@@ -5306,6 +5308,7 @@
 - [Google Gemini Business Profile Tools Are Coming To Workspace](articles/2026-11-06-author-google-gemini-business-profile-tools-are-coming-to-workspace.md) — unverified / GoogleのSmall Business BulletinはWorkspace対応を「rolling out now」とする一方、確認したGoogleヘルプページは仕事用アカウントを対象外と記載。記事はこの不一致を指摘している。Workspaceへの提供時期や対象範囲は確定情報として扱わないこと。
 - [Google Registry、.eat・.fly・.hereの新ドメインを発表](articles/2026-11-10-author-google-registry-.eat-.fly-.here.md) — unverified / 登録料金の具体額は記事に記載されていない。記事内の利用例や各サービスの説明はGoogle Registryによる紹介であり、独立検証はしていない。
 - [Google Rolls Out 7 Big Android Features, Including ASL-to-Text](articles/2026-12-01-author-google-rolls-out-7-big-android-features-including-asl-to-text.md) — unverified / Phandroidの元記事は直接取得時に403となったため、本文と著者名は検索結果の表示で確認。Google一次資料で記事の主要な機能説明を照合したが、記事中の細部すべてを検証したわけではない。
+- [GoogleのLiteRT新バックエンドによるGemma 4のGPU・NPU推論高速化](articles/2026-12-20-author-google-litert-gemma-4-gpu-npu.md) — unverified / 性能・消費電力の数値はGoogleが公表した内部ベンチマークで、記載された機種・モデル・設定に依存する。独立した再現結果は確認していない。記事が案内する導入手順の詳細は各クイックスタートにあり、記事自体を手順書として扱うものではない。
 - [Grok Bot’s Second Brain: How to Run a Business Through It](articles/2026-08-31-author-grok-bot-s-second-brain-how-to-run-a-business-through-it.md) — unverified / 記事のコマンド例と実用性は独立検証・再現未確認。Stripe sandbox作成例の starter リポジトリは example のプレースホルダーで、実際に使うリポジトリや各コマンドの前提条件は記事から確認できない。
 - [Grok BotとChatCutを使ったスマートフォンでの文旅紹介動画制作](articles/2026-11-12-author-grok-bot-chatcut.md) — unverified / 投稿者が報告する約66秒・1080pの完成動画やスマートフォンのみでの一連の制作は独立検証されていない。投稿者自身も史料の正確性と素材の権利確認が必要としている。
 - [Grok BotはX連携で化ける！専門botを指揮者のように組み合わせて毎日ネタがたまる使い方と、そのまま貼れるプロンプト集97個を配布します](articles/2026-10-15-author-grok-bot-x-bot-97.md) — unverified / 利用料金や利用条件は記事公開時の作者の申込画面に基づく記載で、現在の価格・提供条件は確認できていません。約3分での下書き作成などの成果は作者の報告です。記事には、削除指示の誤解でホームフォルダを消した事例も記載されています。
@@ -6126,6 +6129,7 @@
 - [HyperGrok Trading Desk](entries/finance-quant/galleonlabs-hypergrok-trading-desk.md) — unverified / 独立した動作検証は未実施。各環境の導入・権限設定、注文承認の強制と迂回耐性、取引成績、ホスト環境と取引所の料金は未確認。v1.7.1のリリースノートによると、公開Grok Botテンプレートは当時v1.7.0を配布しており、v1.7.1への更新状況は未確認。
 - [Finance Quant Skills](entries/finance-quant/lzwme-finance-quant-skills.md) — unverified / READMEには取引下单に対応するMiniQMTや各データ接続の利用条件が記載されていますが、対象バージョンごとの条件や実用・再現性は未確認です。ライセンスはREADMEがMITと記載する一方、取得済みのGitHub測定値ではunknownです。回测・分析は将来の利益を示すものではありません。 GitHub APIでライセンスを確認できていません。
 - [Risk-Aware Trading Agents](entries/finance-quant/jackson-cmd-risk-aware-trading-agents.md) — unverified / バックテストは戦略の将来成績を示すものではない。READMEではニュースデータの一部は配布されず、再生には利用者が用意するニュースを使うと説明されている。
+- [AI Agent Lens](entries/finance-quant/roan-maverick-tradingview-indicator-for-ai-agents.md) — unverified / 投稿者が述べたBTC・ETH・SOLの2週間のペーパートレードで6件すべて利益という結果は自己申告で、返信では異論があった。独立検証されておらず、手数料や検証条件も確認できないため、実績としては未確認。
 - [Aurelio](entries/finance-quant/losalossantos-aurelio-finance.md) — unverified / AIの既定モデル、料金例、AI機能の利用にはREADME記載のOpenRouter設定が関係する。料金例は2026年10月のテストデータでの作者記載値で、将来の料金や実利用時の費用を保証するものではない。日本語対応はREADMEで確認できない。
 - [polymarket-trade-engine](entries/finance-quant/kaustubhpatange-polymarket-trade-engine.md) — unverified / 自動売買の成績、実運用時の条件、手数料などはREADMEから確認できない。measuredの更新日は2026-06-08で、直近30日・90日のコミットはいずれも0。
 - [BreakoutAnalysis](entries/finance-quant/calesthio-breakoutanalysis.md) — unverified / スクリーニングやAI分析が投資成果につながるかはREADMEから確認できない。Alpacaの無料IEXデータと有料SIPデータではカバレッジが異なると記載されている。
