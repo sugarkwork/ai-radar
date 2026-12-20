@@ -10,6 +10,11 @@
 
 - [X: xsmryze の投稿](https://x.com/xsmryze/status/2122102325359554623)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: xiangxiang103 の投稿](https://x.com/xiangxiang103/status/2134266024900051016)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-exl3-4.0bpw>。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Shiftedx/Muse-Glimmer-1.5-30B-QAD-INT4-Vision-MLX>。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: tomgreenwald の投稿](https://x.com/tomgreenwald/status/2134120873103897029)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2122038423082963328)
@@ -88,6 +93,8 @@
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2122024833802498119)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: balaena01 の投稿](https://x.com/balaena01/status/2134353831781933236)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2122013080297320810)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: abir35627 の投稿](https://x.com/abir35627/status/2122107163128774938)
@@ -132,6 +139,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2122052767216775640)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6>。
+- [X: HeLi8866 の投稿](https://x.com/HeLi8866/status/2134277667595895012)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2122049951576506697)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2122113058751631837)
