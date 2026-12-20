@@ -6921,13 +6921,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-19T08:08:29Z",
-      "forks": 4362,
+      "fetched_at": "2026-12-20T08:39:11Z",
+      "forks": 4367,
       "last_release": "v2.0.1",
       "last_release_at": "2026-11-20",
-      "open_issues": 1187,
+      "open_issues": 1208,
       "size_kb": 623405,
-      "stars": 44122,
+      "stars": 44162,
       "updated": "2026-12-18"
     },
     "duyunzhoudyz/dyz-gongwen-skills": {
@@ -6935,13 +6935,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-19T08:08:32Z",
+      "fetched_at": "2026-12-20T08:39:14Z",
       "forks": 58,
       "last_release": "v1.6.0",
       "last_release_at": "2026-12-14",
       "open_issues": 0,
       "size_kb": 24626,
-      "stars": 1069,
+      "stars": 1075,
       "updated": "2026-12-14"
     },
     "duyunzhoudyz/dyz-med-paper-skills": {
