@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3871 件 — リポジトリ 2722, リンク集 171, 記事 662, モデル 300, プロンプト 16 / ⚑ 要確認 3392 件
+収録 3873 件 — リポジトリ 2724, リンク集 171, 記事 662, モデル 300, プロンプト 16 / ⚑ 要確認 3394 件
 
-## リポジトリ（2722）
+## リポジトリ（2724）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1562,7 +1562,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-20 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-20 | MIT |
 
-### 3D・モーション（223）
+### 3D・モーション（224）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1764,6 +1764,7 @@
 | [Toyxyz Motion AI Tool](entries/3d-motion/toyxyz-toyxyz-motion-ai-tool.md) ⚑ | 63 | 7 | 月次 | 0 | 2026-11-14 | 2026-12-14 | 2026-12-20 | GPL-3.0 |
 | [3d-animator-skill](entries/3d-motion/studioigor-3d-animator-skill.md) ⚑ | 60 | 12 | 停滞 | 0 | 2026-10-14 | 2026-12-12 | 2026-12-20 | MIT |
 | [ComfyUI-InstantHMR — 写真・動画・ライブ人物モーション推定](entries/3d-motion/jtydhr88-comfyui-instanthmr.md) ⚑ | 59 | 10 | 週次 | 19 | 2026-11-08 | 2026-11-23 | 2026-12-20 | Apache-2.0 |
+| [OpenEmber](entries/3d-motion/opencodepers-openember.md) ⚑ | 53 | 3 | 毎日 | 100+ | 2026-12-17 | 2026-12-20 | 2026-12-20 | MIT |
 | [Dust for ComfyUI](entries/3d-motion/sandflow-ai-comfyui-dust.md) ⚑ | 52 | 5 | 毎日 | 27 | 2026-12-16 | 2026-12-16 | 2026-12-20 | Apache-2.0 |
 | [Faltwerk](entries/3d-motion/edrethardo-faltwerk.md) | 49 | 3 | 週次 | 4 | 2026-11-14 | 2026-11-23 | 2026-12-20 | MIT |
 | [AffineGS](entries/3d-motion/eldentse-affinegs.md) ⚑ | 47 | 8 | 月次 | 2 | 2026-11-14 | 2026-12-04 | 2026-12-20 | Apache-2.0 |
@@ -1790,7 +1791,7 @@
 | [Lida Retopo & Bake](entries/3d-motion/lida-v-lida-retopo-bake-skills.md) ⚑ | 6 | 0 | 週次 | 5 | 2026-11-27 | 2026-12-17 | 2026-12-20 | GPL-3.0 |
 | [PlayGen2](entries/3d-motion/majordavidzhang-playgen-2.md) ⚑ | 4 | 2 | 月次 | 1 | 2026-11-05 | 2026-11-22 | 2026-12-20 | Apache-2.0 |
 
-### 動画生成パイプライン（222）
+### 動画生成パイプライン（223）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1842,6 +1843,7 @@
 | [LTX-Video (Legacy)](entries/video-gen/lightricks-ltx-video.md) ⚑ | 11,358 | 1,230 | 月次 | 2 | 2026-11-02 | 2026-11-11 | 2026-12-20 | Apache-2.0 |
 | [OpenShorts](entries/video-gen/mutonby-openshorts.md) ⚑ | 10,225 | 2,183 | 毎日 | 100+ | 2026-12-03 | 2026-12-03 | 2026-12-20 | MIT |
 | [NVlabs/Sana — SANA-Video 2.5](entries/video-gen/nvlabs-sana.md) ⚑ | 10,000 | 824 | 週次 | 10 | 2026-12-07 | 2026-12-08 | 2026-12-20 | Apache-2.0 |
+| [LongCat-Video](entries/video-gen/meituan-longcat-longcat-video.md) ⚑ | 9,969 | 1,781 | 月次 | 0 | 2026-11-15 | 2026-12-20 | 2026-12-20 | MIT |
 | [Robust Video Matting (RVM)](entries/video-gen/peterl1n-robustvideomatting.md) ⚑ | 9,620 | 1,196 | 停滞 | 0 | 2024-04-02 | 2026-11-18 | 2026-12-20 | GPL-3.0 |
 | [ArcReel](entries/video-gen/arcreel-arcreel.md) ⚑ | 7,238 | 1,431 | 毎日 | 100+ | 2026-12-06 | 2026-12-06 | 2026-12-20 | AGPL-3.0 |
 | [MuseTalk](entries/video-gen/tmelyralab-musetalk.md) ⚑ | 7,204 | 1,059 | 月次 | 2 | 2026-11-30 | 2026-12-12 | 2026-12-20 | MIT |
@@ -4806,6 +4808,7 @@
 - [Toyxyz Motion AI Tool](entries/3d-motion/toyxyz-toyxyz-motion-ai-tool.md) — unverified / 手順と機能説明は公式READMEに基づく。こちらでは実機での動作・再現性を確認していない。
 - [3d-animator-skill](entries/3d-motion/studioigor-3d-animator-skill.md) — unverified / READMEの数値例や機能説明は作者の記載に基づき、独立した動作確認はしていない。
 - [ComfyUI-InstantHMR — 写真・動画・ライブ人物モーション推定](entries/3d-motion/jtydhr88-comfyui-instanthmr.md) — unverified / コードはApache-2.0だが重みはSAM License。nano/tiny/small/mediumは追加で非商用限定。商用用途はmedium_commercialを選びSAM条件を確認する。投稿の約2.5ms/人・40fps超は作者の報告で測定条件やエンドツーエンド性能を当方は再現していない。 当方でインストール・動作・性能の実行検証はしていない。
+- [OpenEmber](entries/3d-motion/opencodepers-openember.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [Dust for ComfyUI](entries/3d-motion/sandflow-ai-comfyui-dust.md) — unverified / 投稿の3DCodeBench・CADBench・Sand3D-Benchでの性能比較と「単一GPUで数千件をローカル生成」という主張は、添付READMEでは確認できない。READMEのベンチマーク記述はSandflow自身の評価であり、独立実測ではない。配布ウェイトはCC BY-NC 4.0で、コードのApache-2.0とは異なる。
 - [AffineGS](entries/3d-motion/eldentse-affinegs.md) — unverified / READMEではRTX 3090上の再現結果を報告している。独立した実測ではない。Depth-Anything-V2-Largeの重みはCC-BY-NC-4.0と記載されており、リポジトリ本体のApache-2.0とは別に利用条件の確認が必要。
 - [lovisdotio/video-to-texture](entries/3d-motion/lovisdotio-video-to-texture.md) — unverified / 4096²・120フレームを55.8秒等は作者申告。SfM不要でも元メッシュ・既知カメラ・有料生成が必要で、ゼロ費用ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -7826,6 +7829,7 @@
 - [LTX-Video (Legacy)](entries/video-gen/lightricks-ltx-video.md) — unverified / READMEではLTX-Video v0.9.xは旧版とされ、現在は新規プロジェクトにLTX-2.5を推奨している。モデル重みの利用条件はこのREADME抜粋から確認できない。
 - [OpenShorts](entries/video-gen/mutonby-openshorts.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [NVlabs/Sana — SANA-Video 2.5](entries/video-gen/nvlabs-sana.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [LongCat-Video](entries/video-gen/meituan-longcat-longcat-video.md) — unverified / README記載の環境構築・生成手順は実機で再現確認していない。
 - [Robust Video Matting (RVM)](entries/video-gen/peterl1n-robustvideomatting.md) — unverified / README記載の4K 76FPS・HD 104FPSはNvidia GTX 1080 Ti上での作者報告であり、独立した実測ではありません。現在の環境での性能は未確認です。
 - [ArcReel](entries/video-gen/arcreel-arcreel.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は小説を投入すれば全工程が自動で進み、人手が不要と主張する。READMEは、旁白・解説やストーリー演出では脚本計画を確認し、生成内容をレビュー・変更・再生成できると説明している。 投稿は完全自動で人手が不要と述べていますが、READMEでは制作段階の確認・修正・再生成を案内しています。README記載の機能・手順は実機で未検証です。
 - [MuseTalk](entries/video-gen/tmelyralab-musetalk.md) — unverified / 一次資料で未確認: 有効性。

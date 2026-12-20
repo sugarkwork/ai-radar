@@ -1,5 +1,5 @@
 {
-  "count": 3871,
+  "count": 3873,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6370,6 +6370,37 @@
       "last_release_at": "2026-11-08",
       "path": "entries/3d-motion/jtydhr88-comfyui-instanthmr.md",
       "summary": "写真・動画・Webカメラ・同一LANのスマホ映像から人物ごとの3D姿勢、体形、70点の2D/3DキーポイントとMHRメッシュを推定する。MHR_POSE_DATAをComfyUI標準のSAM 3D Body平滑化・描画・アニメ書き出しノードへ渡す。ライブビューのキャラクター駆動と、先頭人物のVMC送信を備える。"
+    },
+    {
+      "name": "OpenEmber",
+      "genre": "3d-motion",
+      "url": "https://github.com/opencodepers/openember",
+      "repo": "opencodepers/openember",
+      "license": "MIT",
+      "stars": 53,
+      "language": "Rust",
+      "created": "2026-12-12",
+      "updated": "2026-12-17",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 111053,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/dextune/status/2134429489509871671"
+      ],
+      "fetched_at": "2026-12-20T15:20:27.707667+00:00",
+      "path": "entries/3d-motion/opencodepers-openember.md",
+      "summary": "公式READMEは、OpenEmberをデスクトップ向けのリアルタイム煙・炎シミュレーターと説明しています。エミッター、力、マスク、コライダー、シミュレーション、レンダーなどのノードをグラフで接続し、入力中にビューポートを更新するとしています。PNG連番、フリップブック、GIF、MP4、EXR画像、VDBボリュームへの"
     },
     {
       "name": "Dust for ComfyUI",
@@ -103795,6 +103826,37 @@
       "fetched_at": "2026-12-08T17:35:19.967232+00:00",
       "path": "entries/video-gen/nvlabs-sana.md",
       "summary": "公式READMEによると、SANA-Video 2.5はテキストから768pの動画を同期ステレオ音声付きで生成する。READMEには学習・推論コード、基盤モデル、4/8ステップモデルが公開されたとある。"
+    },
+    {
+      "name": "LongCat-Video",
+      "genre": "video-gen",
+      "url": "https://github.com/meituan-longcat/LongCat-Video",
+      "repo": "meituan-longcat/LongCat-Video",
+      "license": "MIT",
+      "stars": 9969,
+      "language": "Python",
+      "created": "2025-10-25",
+      "updated": "2026-11-15",
+      "forks": 1781,
+      "open_issues": 98,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 1376808,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の環境構築・生成手順は実機で再現確認していない。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122164008639742316"
+      ],
+      "fetched_at": "2026-12-20T15:31:49.346810+00:00",
+      "path": "entries/video-gen/meituan-longcat-longcat-video.md",
+      "summary": "公式READMEはLongCat-Videoを13.6Bパラメータの動画生成モデルと説明し、テキストからの動画生成、画像からの動画生成、動画の続きの生成を挙げている。またLongCat-Video-Avatar 1.6を、音声駆動の人物動画生成向けフレームワークとして紹介している。これらはREADMEに記載された機能説"
     },
     {
       "name": "Robust Video Matting (RVM)",
