@@ -1,5 +1,5 @@
 {
-  "count": 3888,
+  "count": 3893,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6176,6 +6176,37 @@
       "fetched_at": "2026-11-26T10:21:52.284873+00:00",
       "path": "entries/3d-motion/master-cai-cola3d.md",
       "summary": "READMEによると、単一画像から3Dシーンを生成し、シーンを共有座標系上の個別オブジェクトメッシュに分解します。Free、Point、Maskの各プロンプトでデモを実行でき、生成メッシュは outputs/demo/<mode>/image/geometry/post_standard/ に保存されます。"
+    },
+    {
+      "name": "Kimodo Qwen3-0.6B Text Encoder",
+      "genre": "3d-motion",
+      "url": "https://github.com/ubaada/kimodo-qwen-adapter",
+      "repo": "ubaada/kimodo-qwen-adapter",
+      "license": "unknown",
+      "stars": 77,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 336,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README のVRAM、品質、対応キャラクターに関する数値や説明は作者の記載であり、独立検証されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/toyxyz3/status/2134665197428281597"
+      ],
+      "fetched_at": "2026-12-20T19:35:32.809016+00:00",
+      "path": "entries/3d-motion/ubaada-kimodo-qwen-adapter.md",
+      "summary": "README によると、Qwen3-Embedding-0.6B を使ったテキストエンコーダーを Kimodo に組み込み、プロンプトからモーションを生成できる。生成したモーションを既存のリグ付き GLB キャラクターへ適用してアニメーション付き GLB を出力する手順と、キャラクターを付けずにモーションデータを取得す"
     },
     {
       "name": "Tripo3D Python SDK",
@@ -58810,6 +58841,24 @@
       "path": "articles/2026-12-04-author-google-drive-mcp.md"
     },
     {
+      "name": "JustLend MCP Server（full, read + write）",
+      "genre": "mcp-server",
+      "url": "https://docs.justlend.org/ai_support/mcp_server/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事記載の手順と機能は公式ドキュメント上の説明であり、こちらでは実用性・再現性を確認していない。説明される機能には資産の供給・借入・送金など書き込み操作が含まれるため、利用時は対象ネットワーク、署名者、操作内容を個別に確認すること。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/SlimMaxOnChain/status/2120639707193237943"
+      ],
+      "fetched_at": "2026-12-20T19:41:44.396725+00:00",
+      "path": "articles/2026-12-17-author-justlend-mcp-server-full-read-write.md"
+    },
+    {
       "name": "OpenCode Browse",
       "genre": "mcp-server",
       "url": "https://opencode.ai/product/browse",
@@ -66198,6 +66247,37 @@
       "fetched_at": "2026-12-17T00:00:00+09:00",
       "path": "models/model-serving/remek-basal-omni-2.0-mini-preview.md",
       "summary": "テキストの状態（メッセージ、文書、検索結果など）について型付き質問に答え、指定された選択肢ごとの確率を返すモデル。作者の説明では、文章を生成せず選択肢の範囲内で判定する。作者報告のWerdykt v1成績はポーランド語・英語の5,000件で0.811。これは作者側の評価結果であり、独立検証ではない。"
+    },
+    {
+      "name": "hiattn (HIA for llama.cpp)",
+      "genre": "model-serving",
+      "url": "https://github.com/firelzrd/hiattn",
+      "repo": "firelzrd/hiattn",
+      "license": "MIT",
+      "stars": 0,
+      "language": "C++",
+      "created": "2026-12-18",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 428405,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・長文コンテキスト対応は配布者の報告で、独立した実機検証は未確認です。記載された設定での実用性や再現性も未確認です。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2134662607135215981"
+      ],
+      "fetched_at": "2026-12-20T19:39:14.932660+00:00",
+      "path": "entries/model-serving/firelzrd-hiattn.md",
+      "summary": "READMEによると、llama.cppのCUDAバックエンドにHIA（Hierarchical Indexed Attention）を加え、長いコンテキストの生成を高速化する構成です。古いKVキャッシュを索引化し、関連するセルを読み、それ以外は要約で代用すると説明されています。VRAMが不足する場合は古いセルをRAM"
     },
     {
       "name": "inferencekit-engines",
@@ -99595,6 +99675,37 @@
       "summary": "音声生成・処理の研究用 PyTorch ライブラリ。EnCodec（ニューラル音声圧縮／トークナイザ）と MusicGen（テキスト／メロディ条件付き音楽生成 LM）を同梱する。"
     },
     {
+      "name": "KittenTTS",
+      "genre": "tts-audio",
+      "url": "https://github.com/KittenML/KittenTTS",
+      "repo": "KittenML/KittenTTS",
+      "stars": 17313,
+      "forks": 1097,
+      "open_issues": 158,
+      "size_kb": 7896,
+      "language": "Python",
+      "created": "2025-08-05",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 20,
+      "commits_90d": 81,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2120637694594453645"
+      ],
+      "fetched_at": "2026-12-20T19:34:35.832584+00:00",
+      "path": "entries/tts-audio/kittenml-kittentts.md",
+      "summary": "テキストから音声を生成するTTSライブラリ。公式READMEはKittenTTS 2について、5〜30秒の音声による話者クローニング、115種類の内蔵音声、感情タグ・イベントタグ・強調表記による表現制御を説明している。GPUなしで動作するとも記載されている。"
+    },
+    {
       "name": "sherpa-onnx",
       "genre": "tts-audio",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
@@ -101791,6 +101902,30 @@
       ],
       "fetched_at": "2026-11-13T07:18:37.679303+00:00",
       "path": "articles/2026-11-12-author-introducing-chariot-1-tts-multilingual.md"
+    },
+    {
+      "name": "KittenTTS 2",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/KittenML/kitten-tts-2",
+      "model": "KittenML/kitten-tts-2",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。公式モデルカードの説明とコード例を確認したが、実機での動作、音質、速度、必要GPU性能は独立に検証していない。「大きなGPUなしで実行可能」という投稿の表現は性能条件が明示されていないため、実用性は環境ごとに未確認。",
+      "downloads": 163664,
+      "likes": 235,
+      "created": "2026-09-30",
+      "updated": "2026-10-23",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2120637694594453645"
+      ],
+      "fetched_at": "2026-12-20T19:34:29Z",
+      "path": "models/tts-audio/kittenml-kitten-tts-2.md",
+      "summary": "公式モデルカードは、テキストから24 kHz音声を生成する1.7Bパラメータの音声言語モデルと説明している。内蔵音声または5〜30秒の単一話者音声を参照して生成できる。感情タグ、発声イベントタグ、三重括弧による強調にも対応すると説明されている。表現制御はベータで、効果は音声と文によって異なり、保証されない。"
     },
     {
       "name": "LARA-Gen",
