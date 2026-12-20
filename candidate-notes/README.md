@@ -49,6 +49,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2122165074089636095)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: cutetoxicguy の投稿](https://x.com/cutetoxicguy/status/2134733074739192218)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: chasen_liao の投稿](https://x.com/chasen_liao/status/2122171131398594789)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2134680726805082514)
