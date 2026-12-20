@@ -1,5 +1,5 @@
 {
-  "count": 3912,
+  "count": 3919,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5361,6 +5361,37 @@
       "summary": "AIエージェントからAITuberアプリを始めるサイトと、Vite/React/TypeScriptのテンプレートを持つaituber-onair。"
     },
     {
+      "name": "CosyPose",
+      "genre": "3d-motion",
+      "url": "https://github.com/yannlabb/cosypose",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは保守終了を明記。導入例のclone先は ylabbe/cosypose で、登録対象URLと表記が異なる。対象版との一致は不明。",
+      "repo": "yannlabb/cosypose",
+      "stars": 352,
+      "forks": 96,
+      "open_issues": 32,
+      "size_kb": 47481,
+      "language": "Python",
+      "created": "2020-08-18",
+      "updated": "2022-09-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134740369564922203"
+      ],
+      "fetched_at": "2026-12-20T21:12:53.012851+00:00",
+      "path": "entries/3d-motion/yannlabb-cosypose.md",
+      "summary": "RGB画像と既知の3Dモデルを使い、物体の位置と回転を推定する。複数視点の物体候補を対応付け、シーン全体を調整するコードを提供。"
+    },
+    {
       "name": "video2rig",
       "genre": "3d-motion",
       "url": "https://github.com/canitcode/video2rig",
@@ -8157,6 +8188,22 @@
         "https://arxiv.org/abs/2611.05279"
       ],
       "path": "articles/3d-motion/2026-11-03-mobius-motion-language.md"
+    },
+    {
+      "name": "PLATEAU × Blender × Museで実在空間を映像にする。自動化の中身と応用の入口",
+      "genre": "3d-motion",
+      "url": "https://zenn.dev/nakanishitf/articles/5c563606266e0c",
+      "published": "2026-11-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ra0kley/status/2120641491005759617"
+      ],
+      "fetched_at": "2026-12-20T21:07:09.024150+00:00",
+      "path": "articles/2026-11-09-author-plateau-blender-muse.md"
     },
     {
       "name": "PartLock-CMU",
@@ -21616,6 +21663,22 @@
       ],
       "fetched_at": "2026-12-02T05:43:31.572557+00:00",
       "path": "articles/2026-11-09-author-evolving-infra-agent-adaptive-llm-serving-at-scale.md"
+    },
+    {
+      "name": "Expanding our safeguards on AI research",
+      "genre": "article",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/wthagi/status/2134453677985280379"
+      ],
+      "fetched_at": "2026-12-20T21:13:39.364710+00:00",
+      "path": "articles/2026-12-18-author-expanding-our-safeguards-on-ai-research.md"
     },
     {
       "name": "Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation",
@@ -60622,6 +60685,35 @@
       "summary": "公式READMEによると、PAIRは同一ネットワーク上の対応マシンを検出し、対応する推論エンジンを管理して、Ollama互換・OpenAI互換・Anthropic Messages APIのローカルプロキシエンドポイントを提供する。独立した各リクエストを、エンジンとモデルの利用可否や現在の負荷に応じてノードへ振り分ける"
     },
     {
+      "name": "Paddler",
+      "genre": "model-serving",
+      "url": "https://github.com/intentee/paddler",
+      "repo": "intentee/paddler",
+      "stars": 1703,
+      "forks": 98,
+      "open_issues": 30,
+      "size_kb": 17442,
+      "language": "Rust",
+      "created": "2024-04-27",
+      "updated": "2026-11-27",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 19,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134652551026950580"
+      ],
+      "fetched_at": "2026-12-20T21:17:42.164544+00:00",
+      "path": "entries/model-serving/intentee-paddler.md",
+      "summary": "llama.cppを内蔵したLLM推論、負荷分散、トークン・埋め込み生成を提供する。READMEではエージェントの動的追加、リクエストのバッファリング、モデルの動的切り替え、管理画面、可観測性メトリクスを説明している。"
+    },
+    {
       "name": "MUSE2API",
       "genre": "model-serving",
       "url": "https://github.com/czg86389-hub/muse2api",
@@ -78765,6 +78857,37 @@
       "summary": "公式READMEによると、Warzone 2100は無料のオープンソース3Dリアルタイムストラテジーゲーム。ストーリー主導のシングルプレイキャンペーン、最大10人のオンライン対戦、AIボットとのローカルスカーミッシュ、400超の技術ツリー、ユニット設計システムを備える。READMEはOpenGL、OpenGL ES、V"
     },
     {
+      "name": "GNM",
+      "genre": "other",
+      "url": "https://github.com/google/GNM",
+      "repo": "google/GNM",
+      "stars": 4040,
+      "forks": 377,
+      "open_issues": 64,
+      "size_kb": 380078,
+      "language": "Python",
+      "created": "2026-03-23",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 87,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/EeAkkzdtv/status/2134529877860618656"
+      ],
+      "fetched_at": "2026-12-20T21:15:08.164450+00:00",
+      "path": "entries/other/google-gnm.md",
+      "summary": "GNM Headは頭部・顔の3D形状を個人差、表情、頭部姿勢ごとに制御する統計モデル。眼球、歯、舌も含む。GNM PredictionはRGB画像や単眼動画から表情を持つGNM Headメッシュを推定・最適化する。"
+    },
+    {
       "name": "NOIR",
       "genre": "other",
       "url": "https://github.com/Verlintas/NOIR",
@@ -93831,6 +93954,30 @@
       "summary": "配布者は、llama.cpp向けGGUF変換版として、画像の指示対象の指示、セグメンテーション、深度・3Dボックス・カメラ視野・表面法線などの出力、複数画像・複数ターン・動画入力に対応すると説明しています。動画は実験的機能とされています。量子化別の10例評価ではQ6_Kはpointingで8/10、Q4_K_Mは4/1"
     },
     {
+      "name": "Muse-Glimmer-1.5-30B-abliterated-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/orcarouter/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+      "model": "orcarouter/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象リポジトリのモデルカード本文は Web 取得できず、Mix-18G・Mix-12G の実ファイル、94.2%・88.0% の評価指標と測定条件、OrcaRouter での提供条件は不明。実用・再現性未確認（unverified）。",
+      "downloads": 0,
+      "likes": 11,
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/OrcaCyberHQ/status/2134657616408404102"
+      ],
+      "fetched_at": "2026-12-20T21:16:29.480178+00:00",
+      "path": "models/other/orcarouter-muse-glimmer-1.5-30b-abliterated-gguf.md",
+      "summary": "投稿者は、拒否応答を抑える編集を施した GGUF 重みの配布を案内している。編集方法と効果は対象モデルについて確認できていない。"
+    },
+    {
       "name": "NVIDIA Kumo Tabular",
       "genre": "other",
       "url": "https://huggingface.co/nvidia/Kumo-Tabular",
@@ -102929,6 +103076,30 @@
       "fetched_at": "2026-12-18T15:14:43Z",
       "path": "models/tts-audio/tontaubeai-tontaubev1.1-int4.md",
       "summary": "配布者は表現豊かな音声合成、音声クローニング、長文生成、低遅延ストリーミング向けの多言語TTSとして説明している。4-bit版で、NVIDIA Ampere以降のbf16対応GPUまたは条件を満たすx86-64 Linux CPUでの実行を記載。生成ではテキストの欠落・反復・改変や早期／遅延終了が起こり得ると明記されて"
+    },
+    {
+      "name": "YuE2-RS-FTW-4.6B",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B",
+      "model": "goldhub/YuE2-RS-FTW-4.6B",
+      "license": "cc-by-nc-sa-4.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "音声品質の比較結果は作者の報告。ComfyUIでは作者が検証した版に38層対応パッチが必要で、未適用では一部の層が読み込まれないと報告されている。",
+      "downloads": 104254,
+      "likes": 425,
+      "created": "2026-11-26",
+      "updated": "2026-12-14",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/DidoofficialM/status/2134510588562731265"
+      ],
+      "fetched_at": "2026-12-20T21:16:10Z",
+      "path": "models/tts-audio/goldhub-yue2-rs-ftw-4.6b.md",
+      "summary": "歌詞とスタイル指定から楽譜、音楽トークン、音響潜在表現を生成し、VAEで音声に変換する。作者の技術資料では最大8分の楽曲と48 kHzステレオ出力を説明している。"
     },
     {
       "name": "ZONOS3-Mini GGUF 既定音声の設定と話者ID一覧",
