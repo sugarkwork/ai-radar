@@ -1,5 +1,5 @@
 {
-  "count": 3969,
+  "count": 3972,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -35721,6 +35721,37 @@
       "fetched_at": "2026-11-26T22:11:59.026858+00:00",
       "path": "entries/coding-agent/josssphzhou-poki.md",
       "summary": "READMEによると、iPhone上で画面を読み取り、実アプリ内をタップ、入力、スクロールするエージェント。チャット、Action Button、Siriから依頼でき、保存したスキルの実行や音声チャットにも対応すると説明されている。支払い、削除、Wallet操作は確認を求めるとしている。これらはREADMEの説明であり"
+    },
+    {
+      "name": "CLI Agent Orchestrator (CAO)",
+      "genre": "coding-agent",
+      "url": "https://github.com/awslabs/cli-agent-orchestrator",
+      "repo": "awslabs/cli-agent-orchestrator",
+      "license": "Apache-2.0",
+      "stars": 1996,
+      "language": "Python",
+      "created": "2025-07-29",
+      "updated": "2026-12-20",
+      "forks": 412,
+      "open_issues": 258,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 66913,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/hsianghui/status/2134629888913268952"
+      ],
+      "fetched_at": "2026-12-20T23:10:55.939184+00:00",
+      "path": "entries/coding-agent/awslabs-cli-agent-orchestrator.md",
+      "summary": "公式READMEによると、CAOは複数のAIコーディングCLIを調整し、supervisorが専門エージェントへ並列または順次に作業を委任できるようにします。ローカルのcao-serverがprovider CLIを分離された端末セッションで起動し、エージェントは各CLI本来のプロセス、認証、機能を保ちます。Web U"
     },
     {
       "name": "BAMA: Build Any Mac App",
@@ -90273,6 +90304,37 @@
       "summary": "READMEによると、画像をフューズビーズ図案に変換し、色合わせ、セル単位の色コード、盤面ガイド、材料数の算出を行う。図案はブラシ・消しゴム・スポイト・反転・回転などで編集でき、PNGの組み立てシート、編集可能なJSONプロジェクト、CSV材料リストを出力できる。変換と編集はブラウザー内で行うと説明されている。"
     },
     {
+      "name": "Xrose",
+      "genre": "other",
+      "url": "https://github.com/zuoxinyu/xrose",
+      "repo": "zuoxinyu/xrose",
+      "stars": 207,
+      "forks": 10,
+      "open_issues": 7,
+      "size_kb": 86378,
+      "language": "Rust",
+      "created": "2026-11-01",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 73,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2134631010168180999"
+      ],
+      "fetched_at": "2026-12-20T23:15:45.900984+00:00",
+      "path": "entries/other/zuoxinyu-xrose.md",
+      "summary": "公式READMEは、sing-boxとXrayの両カーネル、EasyTierとTailscaleを内蔵し、代理と異地ネットワークを同時に使えると説明しています。ルートとDNSの競合を自動処理し、ノードの可用性・遅延・安定性・速度・到達性を評価して、AIサービスやストリーミングの利用可否を検出し、評価に基づいてノードを自"
+    },
+    {
       "name": "AI 测试开发学习路线大全",
       "genre": "other",
       "url": "https://github.com/zhoujinjian/ai-testing-guide",
@@ -103127,6 +103189,37 @@
       "fetched_at": "2026-12-15T11:42:10.948672+00:00",
       "path": "entries/tts-audio/fishaudio-fish-realtime.md",
       "summary": "READMEによると、Realtime1-Mini-Thinkerは音声を中間のASR文字起こしなしで逐次処理し、応答文やツール呼び出しを出力する。ATDは320 msごとに会話ターンの状態を判定する。READMEは、これらを用いる小規模な全二重音声エージェントの参照実装をrealtime/に案内している。"
+    },
+    {
+      "name": "chibi-tts",
+      "genre": "tts-audio",
+      "url": "https://github.com/simulacra-inc/chibi-tts",
+      "repo": "simulacra-inc/chibi-tts",
+      "license": "Apache-2.0",
+      "stars": 133,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-12-20",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 2113,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べるv0.2.0での約1.5倍の高速化、CPU環境、音声が変わらないという比較は、提示されたREADMEでは確認できない。READMEのブラウザ実行は別リポジトリのchibi-runtimeに言及しており、投稿のデモやMecari検証用ボタンの詳細も確認できない。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/yomimimicf/status/2134630420113211826"
+      ],
+      "fetched_at": "2026-12-20T23:16:26.623529+00:00",
+      "path": "entries/tts-audio/simulacra-inc-chibi-tts.md",
+      "summary": "公式READMEによると、テキストを入力して24 kHzの音声を出力する日本語音声合成器。読みとアクセントの決定にはchibi-yomiを使う。READMEはブラウザで動かす場合に別リポジトリのchibi-runtimeを案内している。投稿者はランタイムv0.2.0で高速化し、手元のCPU環境で生成速度が約1.5倍、声"
     },
     {
       "name": "irodori-cpu",
