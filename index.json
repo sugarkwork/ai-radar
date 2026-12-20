@@ -1,5 +1,5 @@
 {
-  "count": 3895,
+  "count": 3898,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -72415,6 +72415,37 @@
       "summary": "Goで2Dゲームを開発するゲームエンジン。2D描画、テキスト描画、シェーダー、マウス・キーボード・ゲームパッド・タッチ入力、Ogg/Vorbis・MP3・WAV・PCM音声を扱う機能がREADMEに記載されている。Windows、macOS、Linux、FreeBSD、Android、iOS、WebAssemblyなど"
     },
     {
+      "name": "Papa Parse",
+      "genre": "other",
+      "url": "https://github.com/mholt/PapaParse",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿で述べられたローカル文書検索エンジンへの組み込みと、その用途での効果は未確認です。",
+      "repo": "mholt/PapaParse",
+      "stars": 13617,
+      "forks": 1263,
+      "open_issues": 250,
+      "size_kb": 14879,
+      "language": "JavaScript",
+      "created": "2013-10-07",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 11,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134728289944248788"
+      ],
+      "fetched_at": "2026-12-20T20:31:17.629133+00:00",
+      "path": "entries/other/mholt-papaparse.md",
+      "summary": "JavaScriptでCSVや区切りテキストを解析し、JSONデータからCSVを生成できます。READMEには、区切り文字の自動判定、ヘッダー対応、大きなファイルのストリーム処理、Worker threadsによるページ応答性の維持などが記載されています。"
+    },
+    {
       "name": "Quartz",
       "genre": "other",
       "url": "https://github.com/jackyzha0/quartz",
@@ -76161,6 +76192,37 @@
       "summary": "Android phoneをSMSゲートウェイとしてHTTP API経由でSMSを送受信する。受信SMSを指定したWebhookへ転送でき、送信レート制限やメッセージ有効期限も設定できるとREADMEは説明している。"
     },
     {
+      "name": "Mammoth.js",
+      "genre": "other",
+      "url": "https://github.com/mwilliamson/mammoth.js",
+      "repo": "mwilliamson/mammoth.js",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、入力文書のサニタイズを行わないため、信頼できないユーザー入力には特に慎重に使うよう警告しています。",
+      "stars": 6365,
+      "forks": 670,
+      "open_issues": 62,
+      "size_kb": 1436,
+      "language": "JavaScript",
+      "created": "2013-03-29",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "BSD-2-Clause",
+      "commits_30d": 8,
+      "commits_90d": 17,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134728289944248788"
+      ],
+      "fetched_at": "2026-12-20T20:31:18.675063+00:00",
+      "path": "entries/other/mwilliamson-mammoth.js.md",
+      "summary": ".docx文書をHTMLへ変換します。見出し、リスト、表、脚注・文末脚注、画像、リンクなどに対応し、文書の意味的なスタイルをHTML要素へ変換します。複雑な文書では変換が完全にならない場合があり、表の枠線などの書式は保持されません。"
+    },
+    {
       "name": "OpenReel Video",
       "genre": "other",
       "url": "https://github.com/Augani/openreel-video",
@@ -79303,6 +79365,37 @@
       "last_release_at": "",
       "path": "entries/other/faceplugin-ltd-open-source-face-recognition-sdk.md",
       "summary": "READMEによると、画像から顔を検出してバウンディングボックス、顔のランドマーク、特徴量埋め込みを取得できます。2つの埋め込みを比較し、0〜100の類似度スコアを返すAPIも説明されています。対応画像形式としてJPG、PNG、BMP、TIFFが挙げられています。"
+    },
+    {
+      "name": "fflate",
+      "genre": "other",
+      "url": "https://github.com/101arrowz/fflate",
+      "repo": "101arrowz/fflate",
+      "stars": 3140,
+      "forks": 149,
+      "open_issues": 11,
+      "size_kb": 5551,
+      "language": "TypeScript",
+      "created": "2020-08-29",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 22,
+      "commits_90d": 22,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134728289944248788"
+      ],
+      "fetched_at": "2026-12-20T20:33:49.365529+00:00",
+      "path": "entries/other/101arrowz-fflate.md",
+      "summary": "JavaScriptでDEFLATE、GZIP、Zlibの圧縮・展開とZIPアーカイブを扱うライブラリ。READMEではストリーミング、非同期処理、4GB超のファイル対応も機能として挙げている。"
     },
     {
       "name": "tscircuit",

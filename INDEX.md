@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3895 件 — リポジトリ 2741, リンク集 171, 記事 666, モデル 301, プロンプト 16 / ⚑ 要確認 3414 件
+収録 3898 件 — リポジトリ 2744, リンク集 171, 記事 666, モデル 301, プロンプト 16 / ⚑ 要確認 3417 件
 
-## リポジトリ（2741）
+## リポジトリ（2744）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（841）
+### その他（844）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -200,6 +200,7 @@
 | [Video Subtitle Remover (VSR)](entries/other/yaofanguk-video-subtitle-remover.md) ⚑ | 13,798 | 1,713 | 停滞 | 0 | 2026-06-30 | 2026-11-18 | 2026-12-20 | Apache-2.0 |
 | [optimizerDuck](entries/other/itsfatduck-optimizerduck.md) ⚑ | 13,690 | 605 | 毎日 | 43 | 2026-11-30 | 2026-12-01 | 2026-12-20 | unknown |
 | [Ebitengine (v2)](entries/other/hajimehoshi-ebiten.md) ⚑ | 13,649 | 811 | 毎日 | 100+ | 2026-11-24 | 2026-11-25 | 2026-12-20 | Apache-2.0 |
+| [Papa Parse](entries/other/mholt-papaparse.md) ⚑ | 13,617 | 1,263 | 月次 | 2 | 2026-12-14 | 2026-12-20 | 2026-12-20 | MIT |
 | [Quartz](entries/other/jackyzha0-quartz.md) ⚑ | 13,613 | 4,145 | 毎日 | 100+ | 2026-11-19 | 2026-11-20 | 2026-12-20 | MIT |
 | [Sonner](entries/other/emilkowalski-sonner.md) ⚑ | 13,263 | 477 | 停滞 | 0 | 2026-08-10 | 2026-11-24 | 2026-12-20 | MIT |
 | [cmdk (⌘K)](entries/other/dip-cmdk.md) ⚑ | 13,191 | 384 | 停滞 | 0 | 2025-10-29 | 2026-11-24 | 2026-12-20 | MIT |
@@ -321,6 +322,7 @@
 | [Telegram Media Downloader](entries/other/neet-nestor-telegram-media-downloader.md) ⚑ | 6,450 | 637 | 週次 | 19 | 2026-10-19 | 2026-11-13 | 2026-12-20 | GPL-3.0 |
 | [Slither](entries/other/crytic-slither.md) ⚑ | 6,427 | 1,189 | 週次 | 9 | 2026-12-11 | 2026-12-16 | 2026-12-20 | AGPL-3.0 |
 | [httpSMS](entries/other/ndolestudio-httpsms.md) ⚑ | 6,387 | 1,177 | 毎日 | 100+ | 2026-11-24 | 2026-11-26 | 2026-12-20 | AGPL-3.0 |
+| [Mammoth.js](entries/other/mwilliamson-mammoth.js.md) ⚑ | 6,365 | 670 | 週次 | 8 | 2026-12-13 | 2026-12-20 | 2026-12-20 | BSD-2-Clause |
 | [OpenReel Video](entries/other/augani-openreel-video.md) ⚑ | 6,362 | 955 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-20 | MIT |
 | [ROS 2](entries/other/ros2-ros2.md) ⚑ | 6,348 | 984 | 月次 | 0 | 2026-11-17 | 2026-11-25 | 2026-12-20 | unknown |
 | [DamaiHelper](entries/other/guyungy-damaihelper.md) ⚑ | 6,237 | 932 | 停滞 | 0 | 2026-08-19 | 2026-12-19 | 2026-12-20 | AGPL-3.0 |
@@ -422,6 +424,7 @@
 | [Zrythm](entries/other/zrythm-zrythm.md) ⚑ | 3,230 | 157 | 毎日 | 100+ | 2026-12-03 | 2026-12-04 | 2026-12-20 | unknown |
 | [TotalSegmentator](entries/other/wasserth-totalsegmentator.md) ⚑ | 3,202 | 515 | 週次 | 6 | 2026-11-25 | 2026-11-30 | 2026-12-20 | Apache-2.0 |
 | [Open Source Face Recognition SDK](entries/other/faceplugin-ltd-open-source-face-recognition-sdk.md) ⚑ | 3,169 | 533 | 月次 | 0 | 2026-10-02 | 2026-11-16 | 2026-12-20 | unknown |
+| [fflate](entries/other/101arrowz-fflate.md) ⚑ | 3,140 | 149 | 毎日 | 22 | 2026-12-07 | 2026-12-20 | 2026-12-20 | MIT |
 | [tscircuit](entries/other/tscircuit-tscircuit.md) ⚑ | 3,126 | 365 | 毎日 | 100+ | 2026-12-02 | 2026-12-04 | 2026-12-20 | MIT |
 | [Dungeon Crawl Stone Soup](entries/other/crawl-crawl.md) ⚑ | 3,081 | 1,763 | 毎日 | 100+ | 2026-11-19 | 2026-11-19 | 2026-12-20 | unknown |
 | [红果短剧 · 桌面版（hongguo-drama）](entries/other/jackotom-hongguo-drama.md) ⚑ | 3,077 | 520 | 毎日 | 100+ | 2026-12-05 | 2026-12-05 | 2026-12-20 | GPL-3.0 |
@@ -6952,6 +6955,7 @@
 - [Video Subtitle Remover (VSR)](entries/other/yaofanguk-video-subtitle-remover.md) — unverified / READMEが示す機能・アルゴリズム別の効果は作者の説明であり、独立した実測結果は確認していない。
 - [optimizerDuck](entries/other/itsfatduck-optimizerduck.md) — unverified / READMEの説明に基づく内容であり、性能改善の実機検証はしていない。ライセンスは取得済みGitHub API情報でunknown。README上のライセンスバッジはGPL v3を示しており、食い違いがあるため実際のライセンス条件は未確認。 GitHub APIでライセンスを確認できていません。
 - [Ebitengine (v2)](entries/other/hajimehoshi-ebiten.md) — unverified / Nintendo Switch、PlayStation 5、XboxはCgoが必要。PlayStation 5とXboxのサポートは限定され、利用できる人に制限がある。
+- [Papa Parse](entries/other/mholt-papaparse.md) — unverified / 投稿で述べられたローカル文書検索エンジンへの組み込みと、その用途での効果は未確認です。
 - [Quartz](entries/other/jackyzha0-quartz.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Sonner](entries/other/emilkowalski-sonner.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [cmdk (⌘K)](entries/other/dip-cmdk.md) — unverified / 一次資料で未確認: 依存関係。
@@ -7060,6 +7064,7 @@
 - [Telegram Media Downloader](entries/other/neet-nestor-telegram-media-downloader.md) — unverified / ダウンロード制限のあるコンテンツへの適用可否や利用条件は、Telegram側の権限・規約との関係をREADMEだけでは確認できない。
 - [Slither](entries/other/crytic-slither.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [httpSMS](entries/other/ndolestudio-httpsms.md) — unverified / 暗号化や送信機能の実機検証は未実施。READMEはAES-256によるエンドツーエンド暗号化を説明しているが、その有効性は独立確認していない。
+- [Mammoth.js](entries/other/mwilliamson-mammoth.js.md) — unverified / READMEは、入力文書のサニタイズを行わないため、信頼できないユーザー入力には特に慎重に使うよう警告しています。
 - [OpenReel Video](entries/other/augani-openreel-video.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [ROS 2](entries/other/ros2-ros2.md) — unverified / ライセンスは提供された測定値でunknown。 GitHub APIでライセンスを確認できていません。
 - [DamaiHelper](entries/other/guyungy-damaihelper.md) — unverified / README上の既定動作はdry-runで、実際のチケット取得成功率は保証されていない。実用性や再現性は独立に確認していない。
@@ -7153,6 +7158,7 @@
 - [Zrythm](entries/other/zrythm-zrythm.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [TotalSegmentator](entries/other/wasserth-totalsegmentator.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [Open Source Face Recognition SDK](entries/other/faceplugin-ltd-open-source-face-recognition-sdk.md) — low-quality, unverified / README заявляет «high accuracy», «real-time» и «completely free», но не приводит измерений точности или скорости; лицензионные условия не указаны. Эти заявления не представлены как независимо проверенные факты. README называет SDK бесплатным и открытым, но API указывает лицензию как unknown. Условия использования и лицензирования не подтверждены. GitHub APIでライセンスを確認できていません。
+- [fflate](entries/other/101arrowz-fflate.md) — unverified / 一次資料で未確認: 依存関係。
 - [tscircuit](entries/other/tscircuit-tscircuit.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [Dungeon Crawl Stone Soup](entries/other/crawl-crawl.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [红果短剧 · 桌面版（hongguo-drama）](entries/other/jackotom-hongguo-drama.md) — unverified / README記載の機能・対応環境・手順は作者側の説明であり、独立した実機検証ではない。配信元によって視聴・ダウンロード可能な作品や画質が異なり、全作品・全話の利用は保証されない。v8.6のmacOS版は未署名・未公証、Windows版EXEは未署名とREADMEに記載されている。
