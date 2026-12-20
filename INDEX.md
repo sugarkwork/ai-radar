@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3804 件 — リポジトリ 2677, リンク集 170, 記事 651, モデル 290, プロンプト 16 / ⚑ 要確認 3329 件
+収録 3805 件 — リポジトリ 2678, リンク集 170, 記事 651, モデル 290, プロンプト 16 / ⚑ 要確認 3330 件
 
-## リポジトリ（2677）
+## リポジトリ（2678）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -832,7 +832,7 @@
 | [X流量助手](entries/other/eason0086-x-views-extension.md) ⚑ | 0 | 0 | 週次 | 14 | 2026-12-17 | 2026-12-17 | 2026-12-20 | unknown |
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-20 | MIT |
 
-### コーディングエージェント（413）
+### コーディングエージェント（414）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1057,6 +1057,7 @@
 | [Claude animation skills](entries/coding-agent/artemnovitckii-claude-animation-skills.md) ⚑ | 1,140 | 164 | 週次 | 5 | 2026-11-17 | 2026-11-23 | 2026-12-20 | unknown |
 | [Visualize](entries/coding-agent/aaryan1524-visualize.md) ⚑ | 1,112 | 129 | 毎日 | 100+ | 2026-12-06 | 2026-12-06 | 2026-12-20 | MIT |
 | [Apps SDK UI](entries/coding-agent/openai-apps-sdk-ui.md) ⚑ | 1,100 | 147 | 停滞 | 0 | 2026-05-20 | 2026-12-11 | 2026-12-20 | MIT |
+| [gbro-cover-design](entries/coding-agent/pyang5166-gbro-cover-design.md) ⚑ | 1,063 | 119 | 停滞 | 0 | 2026-07-15 | 2026-12-20 | 2026-12-20 | unknown |
 | [Rossark Motion Skill](entries/coding-agent/rossark0-rossark-motion-skill.md) ⚑ | 1,042 | 89 | 月次 | 0 | 2026-10-22 | 2026-12-12 | 2026-12-20 | MIT |
 | [Codex Slides](entries/coding-agent/nexu-io-codex-slides.md) ⚑ | 1,001 | 88 | 停滞 | 0 | 2026-07-21 | 2026-12-01 | 2026-12-20 | MIT |
 | [Antigravity Panel](entries/coding-agent/n2ns-antigravity-panel.md) ⚑ | 983 | 49 | 毎日 | 20 | 2026-12-09 | 2026-12-18 | 2026-12-20 | Apache-2.0 |
@@ -5718,6 +5719,7 @@
 - [Claude animation skills](entries/coding-agent/artemnovitckii-claude-animation-skills.md) — unverified / READMEではgit cloneの手順をエンドツーエンドでテストしたと述べているが、独立した動作確認はしていない。MITライセンスの記載はREADMEにある一方、GitHub API上のlicenseはunknown。 GitHub APIでライセンスを確認できていません。
 - [Visualize](entries/coding-agent/aaryan1524-visualize.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はTCP handshakeを含む題材を3D可視化の例に含めるが、READMEはprotocolsを2D Tactile Conceptual Studioの対象に挙げる。投稿の3D対応の一般化をREADMEに合わせて訂正。 投稿はTCP handshakeを含む例を3D生成の対象として挙げているが、READMEではプロトコル等は2Dエンジンの対象とされている。投稿にある3D対応の一般化は確認できないため、本文では2D/3Dの対象をREADMEに沿って記載。README記載の生成・検証効果は作者の説明であり、独立検証ではない。
 - [Apps SDK UI](entries/coding-agent/openai-apps-sdk-ui.md) — unverified / 一次資料で未確認: 実行条件。
+- [gbro-cover-design](entries/coding-agent/pyang5166-gbro-cover-design.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Rossark Motion Skill](entries/coding-agent/rossark0-rossark-motion-skill.md) — unverified / 一次資料で未確認: 依存関係。
 - [Codex Slides](entries/coding-agent/nexu-io-codex-slides.md) — unverified / README記載の「10枚以上を約4〜5分で生成」は配布者の主張で、独立した実測は確認していません。
 - [Antigravity Panel](entries/coding-agent/n2ns-antigravity-panel.md) — unverified / クォータ監視はローカルAntigravity環境が公開する内部メトリクスに依存する実験的機能で、READMEでも現状有姿での提供とされている。投稿が述べる「使い方の傾向」の表示は、提示されたREADME本文では確認できなかった。

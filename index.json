@@ -1,5 +1,5 @@
 {
-  "count": 3804,
+  "count": 3805,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -35026,6 +35026,37 @@
       "fetched_at": "2026-12-11T05:56:47.655769+00:00",
       "path": "entries/coding-agent/openai-apps-sdk-ui.md",
       "summary": "ChatGPT apps 向けの軽量なデザインシステム。React コンポーネント、Tailwind 4 用のデザイントークン、ダークモード・レスポンシブレイアウト用ユーティリティを提供するとREADMEに記載されています。"
+    },
+    {
+      "name": "gbro-cover-design",
+      "genre": "coding-agent",
+      "url": "https://github.com/pyang5166/gbro-cover-design",
+      "repo": "pyang5166/gbro-cover-design",
+      "license": "unknown",
+      "stars": 1063,
+      "language": "unknown",
+      "created": "2026-07-15",
+      "updated": "2026-07-15",
+      "forks": 119,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2121,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122111152263934365"
+      ],
+      "fetched_at": "2026-12-20T02:10:01.331831+00:00",
+      "path": "entries/coding-agent/pyang5166-gbro-cover-design.md",
+      "summary": "READMEによると、記事内容を読み、三段階の質問で希望を確認してから、画像生成に使うカバー画像向けプロンプトを出力する。記事内容に応じたスタイルの提案、タイトル案の生成、10種類の構図スタイル、固定3:4縦長画角に対応すると説明されている。画像生成自体は行わず、プロンプトを生成する。"
     },
     {
       "name": "Rossark Motion Skill",
