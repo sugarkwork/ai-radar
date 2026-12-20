@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3893 件 — リポジトリ 2739, リンク集 171, 記事 666, モデル 301, プロンプト 16 / ⚑ 要確認 3412 件
+収録 3895 件 — リポジトリ 2741, リンク集 171, 記事 666, モデル 301, プロンプト 16 / ⚑ 要確認 3414 件
 
-## リポジトリ（2739）
+## リポジトリ（2741）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1567,7 +1567,7 @@
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-20 | unknown |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-20 | MIT |
 
-### 3D・モーション（229）
+### 3D・モーション（231）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1691,6 +1691,7 @@
 | [SMPLer-X](entries/3d-motion/motrixlab-smpler-x.md) ⚑ | 1,234 | 82 | 停滞 | 0 | 2026-02-12 | 2026-11-24 | 2026-12-20 | unknown |
 | [HairDeck（1枚の画像からアニメ調ヘアカードと揺れボーンを作る）](entries/3d-motion/hyz317-hairdeck.md) | 1,216 | 96 | 週次 | 11 | 2026-11-13 | 2026-11-23 | 2026-12-20 | Apache-2.0 |
 | [Idol (image-to-3D Gaussian splat SDK)](entries/3d-motion/speridlabs-idol-sdk.md) | 1,200 | 119 | 週次 | 5 | 2026-11-09 | 2026-11-23 | 2026-12-20 | Apache-2.0 |
+| [WHAM: Reconstructing World-grounded Humans with Accurate 3D Motion](entries/3d-motion/yohanshin-wham.md) ⚑ | 1,195 | 141 | 停滞 | 0 | 2024-04-18 | 2026-12-20 | 2026-12-20 | MIT |
 | [Crucible (旧称 67js)](entries/3d-motion/codepawl-crucible.md) ⚑ | 1,156 | 114 | 毎日 | 100+ | 2026-12-08 | 2026-12-08 | 2026-12-20 | MIT |
 | [barehands](entries/3d-motion/jaredrhod-barehands.md) ⚑ | 1,137 | 262 | 停滞 | 0 | 2026-08-30 | 2026-11-28 | 2026-12-20 | AGPL-3.0 |
 | [BlendArMocap](entries/3d-motion/cgtinker-blendarmocap.md) ⚑ | 1,105 | 149 | 停滞 | 0 | 2025-12-01 | 2026-12-07 | 2026-12-20 | GPL-3.0 |
@@ -1785,6 +1786,7 @@
 | [Three.js AI Skills](entries/3d-motion/alton47-threejs-skills.md) ⚑ | 23 | 6 | 停滞 | 0 | 2026-03-25 | 2026-11-23 | 2026-12-20 | MIT |
 | [GLB Viewer](entries/3d-motion/cullenwebber-glb-viewer.md) ⚑ | 20 | 2 | 毎日 | 23 | 2026-11-21 | 2026-11-23 | 2026-12-20 | none |
 | [Chiffon](entries/3d-motion/ruyo-chiffon.md) | 19 | 1 | 毎日 | 47 | 2026-11-30 | 2026-12-01 | 2026-12-20 | MIT |
+| [qm-video-baimo — Local 3D Sculptural White-Clay Video Pipeline](entries/3d-motion/hiwise-qm-video-baimo.md) ⚑ | 19 | 5 | 月次 | 3 | 2026-12-20 | 2026-12-20 | 2026-12-20 | unknown |
 | [VRMkimodo](entries/3d-motion/camenduru-vrmkimodo.md) ⚑ | 17 | 1 | 月次 | 3 | 2026-11-05 | 2026-11-23 | 2026-12-20 | Apache-2.0 |
 | [motion-tools-and-skills](entries/3d-motion/visualxintelligence-motion-tools-and-skills.md) ⚑ | 17 | 2 | 週次 | 16 | 2026-11-23 | 2026-11-23 | 2026-12-20 | MIT |
 | [ComfyUI-Poser3D](entries/3d-motion/thecosmiccrafter-comfyui-poser3d.md) ⚑ | 16 | 3 | 毎日 | 37 | 2026-12-20 | 2026-12-20 | 2026-12-20 | Apache-2.0 |
@@ -4762,6 +4764,7 @@
 - [three.quarks](entries/3d-motion/alchemist0823-three.quarks.md) — unverified / GitHubの最新リリースと公開日は未確認。バッチ描画による描画呼び出し削減は作者の説明に基づき、削減量やフレームレートは未計測。Three.jsの対応バージョン範囲とAIエージェントとの連携動作も未検証。
 - [Forma](entries/3d-motion/wrong-nebula-forma.md) — unverified / 速度・品質・トークン削減などのベンチマーク値はREADMEの記載で、測定資料や結果の独立確認はできていません。STEP出力は解析曲面を含まず、平面ポリゴン面のソリッドと説明されています。
 - [SMPLer-X](entries/3d-motion/motrixlab-smpler-x.md) — unverified / READMEにライセンスの記載が確認できず、利用・再配布条件は不明です。表中のMPEとFPSはREADME記載の値で、独立に検証した結果ではありません。 GitHub APIでライセンスを確認できていません。
+- [WHAM: Reconstructing World-grounded Humans with Accurate 3D Motion](entries/3d-motion/yohanshin-wham.md) — unverified / 依存関係と実行環境の詳細はREADME本文に記載されたリンク先資料を確認していないため不明です。
 - [Crucible (旧称 67js)](entries/3d-motion/codepawl-crucible.md) — unverified / 投稿の「23 MCP tools」という数は、添付READMEでは確認できません。
 - [barehands](entries/3d-motion/jaredrhod-barehands.md) — unverified / 一次資料で未確認: 実行条件。
 - [BlendArMocap](entries/3d-motion/cgtinker-blendarmocap.md) — unverified / 公式READMEは積極的な保守が終了したと記載しています。MediaPipe検出にはアドオン設定から昇格権限でインストールする外部依存関係が必要です。投稿にある52種類の顔の動き、音声同期、手作業のキーフレーム削減については、このREADMEでは確認できません。
@@ -4843,6 +4846,7 @@
 - [Polymour](entries/3d-motion/xirtus-polymour.md) — unverified / READMEにある機能・性能の説明は作者側の記述であり、独立した動作確認や性能測定は未確認。
 - [Three.js AI Skills](entries/3d-motion/alton47-threejs-skills.md) — unverified / エージェント別の導入とスキル読込、生成コードの動作、スキル有無による品質差、対応バージョンは未検証。閲覧した公開リリース一覧には掲載がなかったが、最新リリースのAPI確認は未実施。
 - [GLB Viewer](entries/3d-motion/cullenwebber-glb-viewer.md) — unverified / LICENSEファイルが404で、明示ライセンスなし（all rights reserved）。ソースは公開されているが、再配布・商用利用の許諾は不明。配布はmacOSのDMGのみ（arm64/x64、Apple公証なし→初回はOpen Anywayかxattr -cr）。Windows/Linuxのビルド手順はREADMEになく、Windows 11環境ではそのまま動かせない。16 starsの若いプロジェクトで、AI機能はない。DMG未ダウンロード・未起動（READMEとリポジトリ構成のみ確認）。
+- [qm-video-baimo — Local 3D Sculptural White-Clay Video Pipeline](entries/3d-motion/hiwise-qm-video-baimo.md) — unverified / READMEにあるRTX 5060 8GBでのローカル処理やデモの出力・所要時間に関する説明は作者による記載で、独立した実機検証は未確認。実用性・再現性も未確認。 GitHub APIでライセンスを確認できていません。
 - [VRMkimodo](entries/3d-motion/camenduru-vrmkimodo.md) — unverified / 上流 nv-tlabs/kimodo のフォークで、独自追加は kimodo/exports/vrma.py のみ（README/CHANGELOG は上流と同一、CLI・デモからは未接続）。.vrma 書き出しはコード読解のみで実行検証していない。コードは Apache-2.0 だがモデル重みは NVIDIA Open Model License。ローカル生成には約17GB VRAM が必要。
 - [motion-tools-and-skills](entries/3d-motion/visualxintelligence-motion-tools-and-skills.md) — unverified / スキルの動作、レンダリング品質、制作時間の短縮効果、参考動画の再現精度は未検証。個別ツールの対応バージョンと外部サービスの料金も未確認。
 - [ComfyUI-Poser3D](entries/3d-motion/thecosmiccrafter-comfyui-poser3d.md) — unverified / READMEではbetaとされ、記載された検証は作者によるローカル検証。独立した動作確認ではない。ワークフローテンプレートは外部モデルや第三者製ComfyUIノードに依存し、利用環境での検証が必要とREADMEに記載されている。

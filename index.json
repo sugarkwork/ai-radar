@@ -1,5 +1,5 @@
 {
-  "count": 3893,
+  "count": 3895,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3894,6 +3894,37 @@
       "summary": "1枚の画像（写真・レンダリング画像・生成画像）から3D Gaussian Splattingを生成し、標準的な3DGS .plyとして保存する"
     },
     {
+      "name": "WHAM: Reconstructing World-grounded Humans with Accurate 3D Motion",
+      "genre": "3d-motion",
+      "url": "https://github.com/yohanshin/WHAM",
+      "repo": "yohanshin/WHAM",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "依存関係と実行環境の詳細はREADME本文に記載されたリンク先資料を確認していないため不明です。",
+      "stars": 1195,
+      "forks": 141,
+      "open_issues": 83,
+      "size_kb": 221,
+      "language": "Python",
+      "created": "2023-12-08",
+      "updated": "2024-04-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134639743262450154"
+      ],
+      "fetched_at": "2026-12-20T20:14:09.124485+00:00",
+      "path": "entries/3d-motion/yohanshin-wham.md",
+      "summary": "公式READMEは、動画から人間の3D動作を再構成する公式PyTorch実装と説明しています。README記載の効果に基づく説明で、独立した実機評価ではありません。"
+    },
+    {
       "name": "Crucible (旧称 67js)",
       "genre": "3d-motion",
       "url": "https://github.com/codepawl/crucible",
@@ -6889,6 +6920,37 @@
       "fetched_at": "2026-12-01T06:35:58.137066+00:00",
       "path": "entries/3d-motion/ruyo-chiffon.md",
       "summary": "Unreal Engine上でGPUクロスシミュレーションを行い、スキンメッシュの服や髪を揺らす。固定する箇所と揺れる箇所を設定し、PhysicsAssetのカプセルや球との衝突も設定できる。READMEには手動設定とAIエージェントを利用する手順がある。"
+    },
+    {
+      "name": "qm-video-baimo — Local 3D Sculptural White-Clay Video Pipeline",
+      "genre": "3d-motion",
+      "url": "https://github.com/hiwise/qm-video-baimo",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにあるRTX 5060 8GBでのローカル処理やデモの出力・所要時間に関する説明は作者による記載で、独立した実機検証は未確認。実用性・再現性も未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "hiwise/qm-video-baimo",
+      "stars": 19,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 16068,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2134574535286411639"
+      ],
+      "fetched_at": "2026-12-20T20:13:32.842446+00:00",
+      "path": "entries/3d-motion/hiwise-qm-video-baimo.md",
+      "summary": "READMEの説明では、動画から人物検出・全身ポーズ推定とSAM 3D Body MHR抽出を行い、形状やリグを調整してBlenderで白い粘土風の人物映像をレンダリングし、FFmpegで動画にまとめるローカル向けパイプライン。白い粘土風の人物、衣服、髪、グリーンスクリーンなどを扱う。"
     },
     {
       "type": "repo",
