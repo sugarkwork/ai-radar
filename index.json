@@ -1,5 +1,5 @@
 {
-  "count": 3873,
+  "count": 3874,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26576,6 +26576,22 @@
       ],
       "fetched_at": "2026-11-15T01:24:11.240525+00:00",
       "path": "articles/2026-11-13-author-llama.cpp-v1.0.0-a-stronger-foundation-for-the-local-ai-ecosystem.md"
+    },
+    {
+      "name": "llama.cppのQ2_0向けAVX-VNNI最適化に関する報告",
+      "genre": "article",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1xx0fqn/cpuonly_boost_for_q2_0_on_avxvnni_pull_request",
+      "published": "2026-11-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122164262650908876"
+      ],
+      "fetched_at": "2026-12-20T15:34:50.607386+00:00",
+      "path": "articles/2026-11-15-author-llama.cpp-q2_0-avx-vnni.md"
     },
     {
       "name": "pi-H3: Video Generation in 2–4 Steps Without a VAE Decoder",
