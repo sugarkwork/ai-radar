@@ -1,5 +1,5 @@
 {
-  "count": 3802,
+  "count": 3804,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11097,6 +11097,37 @@
       "fetched_at": "2026-12-10T08:26:54.358793+00:00",
       "path": "entries/agent-framework/tencentcloud-cubesandbox.md",
       "summary": "READMEによると、CubeSandboxはRustVMMとKVMを基盤にしたAIエージェント向けサンドボックスサービスで、単一ノード展開と複数ノードクラスターへの拡張、E2B SDK互換をうたう。READMEのv0.8紹介にはJuiceFSストレージバックエンド（preview）、スケジューラープラグイン、サンドボ"
+    },
+    {
+      "name": "Nango",
+      "genre": "agent-framework",
+      "url": "https://github.com/NangoHQ/nango",
+      "repo": "NangoHQ/nango",
+      "license": "unknown",
+      "stars": 13503,
+      "language": "TypeScript",
+      "created": "2020-04-09",
+      "updated": "2026-12-18",
+      "forks": 1630,
+      "open_issues": 150,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 666952,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではセルフホスト版の機能は限定されるとされていますが、対象機能の詳細はこの資料から確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/abir35627/status/2122107163128774938"
+      ],
+      "fetched_at": "2026-12-20T01:15:53.497264+00:00",
+      "path": "entries/agent-framework/nangohq-nango.md",
+      "summary": "公式READMEによると、AIエージェント向けに1,800以上のAPIと27,000以上の事前構築済みツールを提供し、認証、APIプロキシ、TypeScript関数による連携処理を扱います。ツール呼び出しとMCP、データ同期、Webhook処理などの用途が記載されています。"
     },
     {
       "type": "repo",
@@ -52971,6 +53002,37 @@
       "fetched_at": "2026-11-24T08:29:00.922613+00:00",
       "path": "entries/link-service/azec4-telegramgroup.md",
       "summary": "READMEはTelegramの検索ボット、中文グループ・チャンネル索引、グループ管理ボットなどを一覧化し、クライアント設定やAPI申請に関する手順も掲載しています。記載されたリンクやサービスの現状は未確認です。"
+    },
+    {
+      "name": "Drawnix",
+      "genre": "link-service",
+      "url": "https://github.com/plait-board/drawnix",
+      "repo": "plait-board/drawnix",
+      "license": "MIT",
+      "stars": 15187,
+      "language": "TypeScript",
+      "created": "2024-06-04",
+      "updated": "2026-12-09",
+      "forks": 1338,
+      "open_issues": 42,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2150,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEから公開サービスのURLや現在の稼働状況は確認できない。投稿の「ブラウザで直接利用」「インストール不要」は独立確認できていない。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122103602839994519"
+      ],
+      "fetched_at": "2026-12-20T01:12:39.741809+00:00",
+      "path": "entries/link-service/plait-board-drawnix.md",
+      "summary": "公式READMEは、マインドマップ、フローチャート、自由描画、画像挿入、無限キャンバス、PNG・JSON（.drawnix）へのエクスポート、ブラウザーキャッシュへの自動保存を機能として挙げています。Mermaid構文からフローチャートを生成し、Markdownテキストからマインドマップを作成できるとも記載されています"
     },
     {
       "name": "词光 · Word Atlas",
