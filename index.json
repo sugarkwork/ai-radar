@@ -1,5 +1,5 @@
 {
-  "count": 3835,
+  "count": 3836,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -81226,6 +81226,37 @@
       "fetched_at": "2026-11-27T05:29:59.160420+00:00",
       "path": "entries/other/slothflowlabs-duckle.md",
       "summary": "作者のREADMEによると、Duckleはキャンバス上でソース、変換、検証、出力先をつないでETLパイプラインを作成し、生成SQLをDuckDBで実行します。PythonまたはSQLでの作成にも対応すると説明されています。READMEには441コンポーネントが利用可能との記載があります。"
+    },
+    {
+      "name": "DevOps & SRE Interview Questions",
+      "genre": "other",
+      "url": "https://github.com/litu54/DevOps-Interview-Guide",
+      "repo": "litu54/DevOps-Interview-Guide",
+      "license": "unknown",
+      "stars": 1562,
+      "language": "unknown",
+      "created": "2025-04-06",
+      "updated": "2026-09-29",
+      "forks": 1729,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 166,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは確認できていません。面接記録の正確性や、利用者の準備への効果は独立に確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122141854359531881"
+      ],
+      "fetched_at": "2026-12-20T07:35:06.716173+00:00",
+      "path": "entries/other/litu54-devops-interview-guide.md",
+      "summary": "READMEによると、DevOps、SRE、Cloud系の面接経験151件を85社分収録しています。Kubernetes、Docker、Terraform、AWS/Azure/GCP、CI/CD、Ansible、Linux、スクリプト、SREの基礎などの話題を含みます。企業名やフォルダから記録を探せます。"
     },
     {
       "repo": "undefined-ui/second-brain-os",

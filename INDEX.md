@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3835 件 — リポジトリ 2700, リンク集 171, 記事 652, モデル 296, プロンプト 16 / ⚑ 要確認 3359 件
+収録 3836 件 — リポジトリ 2701, リンク集 171, 記事 652, モデル 296, プロンプト 16 / ⚑ 要確認 3360 件
 
-## リポジトリ（2700）
+## リポジトリ（2701）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（828）
+### その他（829）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -516,6 +516,7 @@
 | [HomeTube](entries/other/egalitarianmonkey-hometube.md) ⚑ | 1,576 | 103 | 週次 | 18 | 2026-11-24 | 2026-11-25 | 2026-12-20 | AGPL-3.0 |
 | [Shifty](entries/other/jeremyckahn-shifty.md) ⚑ | 1,569 | 88 | 週次 | 8 | 2026-11-14 | 2026-11-15 | 2026-12-20 | MIT |
 | [Duckle](entries/other/slothflowlabs-duckle.md) ⚑ | 1,565 | 122 | 毎日 | 100+ | 2026-11-25 | 2026-11-27 | 2026-12-20 | Apache-2.0 |
+| [DevOps & SRE Interview Questions](entries/other/litu54-devops-interview-guide.md) ⚑ | 1,562 | 1,729 | 停滞 | 0 | 2026-09-29 | 2026-12-20 | 2026-12-20 | unknown |
 | [Second Brain OS](entries/other/undefined-ui-second-brain-os.md) ⚑ | 1,549 | 265 | 週次 | 8 | 2026-11-03 | 2026-11-10 | 2026-12-20 | MIT |
 | [Brogue CE](entries/other/tmewett-broguece.md) ⚑ | 1,540 | 209 | 週次 | 12 | 2026-11-23 | 2026-11-27 | 2026-12-20 | AGPL-3.0 |
 | [LUME](entries/other/lume-lume.md) ⚑ | 1,540 | 68 | 停滞 | 0 | 2026-09-08 | 2026-11-15 | 2026-12-20 | MIT |
@@ -7142,6 +7143,7 @@
 - [HomeTube](entries/other/egalitarianmonkey-hometube.md) — unverified / クッキー認証が品質・信頼性・アクセスを向上させるという説明はREADME上の作者の主張で、独立検証はしていない。
 - [Shifty](entries/other/jeremyckahn-shifty.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Duckle](entries/other/slothflowlabs-duckle.md) — unverified / 一次資料で未確認: 実行条件。
+- [DevOps & SRE Interview Questions](entries/other/litu54-devops-interview-guide.md) — unverified / ライセンスは確認できていません。面接記録の正確性や、利用者の準備への効果は独立に確認していません。 GitHub APIでライセンスを確認できていません。
 - [Second Brain OS](entries/other/undefined-ui-second-brain-os.md) — unverified / 検索精度や学習効果の比較実測、プラグインとスクリプトの実行互換性、Claude Codeの利用料金、最新リリースのタグと公開日は未確認。
 - [Brogue CE](entries/other/tmewett-broguece.md) — unverified / 一次資料で未確認: 技術背景。
 - [LUME](entries/other/lume-lume.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
