@@ -1,5 +1,5 @@
 {
-  "count": 3853,
+  "count": 3859,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -22196,6 +22196,24 @@
       "path": "articles/2026-11-16-author-how-the-claude-code-team-thinks-about-verification.md"
     },
     {
+      "name": "How to Get Claude to Design Without AI Slop in 40 Minutes | Nate Parrott",
+      "genre": "article",
+      "url": "https://www.youtube.com/watch?v=604T-74s3KE",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。動画で紹介される手順や効果は独立に実機検証しておらず、環境による再現性も未確認。Claudeのデザイン傾向や作業時間短縮に関する説明は、出演者Nate Parrottの見解・報告として扱う。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122147690028920982"
+      ],
+      "fetched_at": "2026-12-20T09:27:46.727654+00:00",
+      "path": "articles/2026-11-15-author-how-to-get-claude-to-design-without-ai-slop-in-40-minutes-nate-parrott-e8e4beed11.md"
+    },
+    {
       "name": "How to Hand Your Entire Content Routine to Grok Bot and Stop Paying for It (Full Guide)",
       "genre": "article",
       "url": "https://x.com/i/article/2119829434387558400",
@@ -23836,6 +23854,24 @@
       ],
       "fetched_at": "2026-12-07T15:39:53.341792+00:00",
       "path": "articles/2026-11-12-author-nvidia-announces-ceo-transition.md"
+    },
+    {
+      "name": "NVIDIA Sports Intelligence Playbooks",
+      "genre": "article",
+      "url": "https://nvidia.github.io/sports-intelligence-playbooks/latest/",
+      "published": "2026-11-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順や性能に関する記述はNVIDIAの公式ドキュメントおよびREADMEに基づく説明で、ここでは実機での動作や再現性を独立検証していません。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/tokufxug/status/2122147621410398501"
+      ],
+      "fetched_at": "2026-12-20T09:23:15.835407+00:00",
+      "path": "articles/2026-11-03-author-nvidia-sports-intelligence-playbooks.md"
     },
     {
       "name": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
@@ -61198,6 +61234,35 @@
       "summary": "READMEはTarkhを、Android向けのオフライン主体のモバイルLLMランタイム兼ワークスペースアプリとして説明し、Qwen4-35B-A3B、MiniCPM5-15B-A2.5B、Inkling-2-Miniの3種類のMoEアーキテクチャを挙げています。画像入力用mmprojの切替やローカルHTTP API機"
     },
     {
+      "name": "NVIDIA Sports Intelligence Playbooks - AVLM",
+      "genre": "model-serving",
+      "url": "https://github.com/NVIDIA/sports-intelligence-playbooks",
+      "repo": "NVIDIA/sports-intelligence-playbooks",
+      "license": "Apache-2.0",
+      "stars": 102,
+      "language": "Python",
+      "created": "2026-08-13",
+      "updated": "2026-11-03",
+      "forks": 13,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 10246,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tokufxug/status/2122147621410398501"
+      ],
+      "fetched_at": "2026-12-20T09:24:40.749225+00:00",
+      "path": "entries/model-serving/nvidia-sports-intelligence-playbooks.md",
+      "summary": "READMEでは、スポーツ映像・音声を使ったマルチモーダルモデルのデータ準備、SFT/LoRA学習、推論、評価を扱うスターターキットとして説明されています。評価にはクラス別MCQと自由回答向けLLM判定が含まれます。AutoModelとMegatron-Bridgeのレシピ、ローカルGPU向けgeneric起動例、Sl"
+    },
+    {
       "name": "Step 5 Preview",
       "genre": "model-serving",
       "url": "https://github.com/stepfun-ai/Step-5-Preview",
@@ -79386,6 +79451,35 @@
       "summary": "Pythonで2D・3Dゲームを作るためのエンジン／フレームワーク。READMEには3Dレベルエディター、Cylinder・Quad・Terrainなどのプロシージャルモデル、Draggable・Slider・SpriteなどのPrefab、Minecraft Cloneなどのサンプルが記載されています。"
     },
     {
+      "name": "raylib-go",
+      "genre": "other",
+      "url": "https://github.com/gen2brain/raylib-go",
+      "repo": "gen2brain/raylib-go",
+      "license": "Zlib",
+      "stars": 2589,
+      "language": "C",
+      "created": "2017-01-27",
+      "updated": "2026-11-17",
+      "forks": 211,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 69,
+      "size_kb": 95022,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2122147645812564220"
+      ],
+      "fetched_at": "2026-12-20T09:26:13.708872+00:00",
+      "path": "entries/other/gen2brain-raylib-go.md",
+      "summary": "Goからraylibを利用してゲームを開発するためのバインディングです。READMEには、基本ウィンドウを開いて描画するGoコード例、追加例、Android・iOS・Wasmの例への案内があります。"
+    },
+    {
       "name": "Proton",
       "genre": "other",
       "url": "https://github.com/drawcall/Proton",
@@ -92585,6 +92679,30 @@
       "fetched_at": "2026-12-16T15:15:48Z",
       "path": "models/other/nvidia-nvidia-nemotron-3.5-decision-8b-bf16.md",
       "summary": "テキストまたはJSONの状態と質問を入力し、候補選択（choice）、真偽（noul）、順序尺度のスコア（score）を返す意思決定モデル。各質問の選択肢について確率を出し、文章を生成しない。モデルカードは、分類・トリアージ、モデルやツールの選択、ゲーティングなどを用途例として挙げる。これらは用途の説明であり、個別タス"
+    },
+    {
+      "name": "NVIDIA NemotronLabs AI for Media Sports Basketball",
+      "genre": "other",
+      "url": "https://huggingface.co/nvidia/NVIDIA-NemotronLabs-AI-for-Media-Sports-Basketball",
+      "model": "nvidia/NVIDIA-NemotronLabs-AI-for-Media-Sports-Basketball",
+      "license": "other",
+      "downloads": 2665,
+      "likes": 14,
+      "created": "2026-09-17",
+      "updated": "2026-11-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "カードはBF16の最低構成をA100 80GBまたはH100 80GBとする一方、対応ハードウェア欄にはL40Sも挙げています。L40Sでの必要メモリや実行条件は明記されていないため不明です。",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/tokufxug/status/2122147621410398501"
+      ],
+      "fetched_at": "2026-12-20T09:23:21Z",
+      "path": "models/other/nvidia-nvidia-nemotronlabs-ai-for-media-sports-basketball.md",
+      "summary": "公式モデルカードは、バスケットボールのプレー映像を対象に、選手の動作、シュートの種類と結果、リバウンド、プレー構造、背番号やチームカラーの識別について、選択式・自由記述の質問応答と構造化キャプション生成を行うモデルと説明しています。入力は動画・音声・画像・テキスト、出力はテキストです。これらはカードに記載された機能であ"
     },
     {
       "name": "Nex-N3-266B-Base",
@@ -109816,6 +109934,30 @@
       "source_post": "https://x.com/taki_auto/status/2118659670256894446",
       "amplifiers": [],
       "path": "articles/2026-11-07-taki_auto-muse-free-gpu.md"
+    },
+    {
+      "name": "NVIDIA NemotronLabs AI for Media Sports Tennis",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/nvidia/NVIDIA-NemotronLabs-AI-for-Media-Sports-Tennis",
+      "model": "nvidia/NVIDIA-NemotronLabs-AI-for-Media-Sports-Tennis",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：記載された手順による実行、実用性、再現性は未確認。モデルカードは言語対応を英語のみとしている。",
+      "downloads": 2089,
+      "likes": 27,
+      "created": "2026-09-01",
+      "updated": "2026-10-30",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/tokufxug/status/2122147621410398501"
+      ],
+      "fetched_at": "2026-12-20T09:22:57+00:00",
+      "path": "models/video-gen/nvidia-nvidia-nemotronlabs-ai-for-media-sports-tennis.md",
+      "summary": "NVIDIAは、テニスのポイント映像を中心としたマルチモーダル入力に対し、ショットやコート上の位置、選手の動き、試合情報、ルール、音声の手掛かりについて、選択式または自由回答の質問応答を行うモデルと説明している。動画はMP4で最長2分、音声はWAV/MP3、画像はJPEG/PNG、テキストにも対応すると記載。モデルカー"
     },
     {
       "name": "Open-H3-Regenerate-2K-IC",
