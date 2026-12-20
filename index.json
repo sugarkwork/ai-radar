@@ -1,5 +1,5 @@
 {
-  "count": 3886,
+  "count": 3888,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26706,6 +26706,24 @@
       ],
       "fetched_at": "2026-11-16T04:26:35.769210+00:00",
       "path": "articles/2026-11-05-author-you-can-edit-your-videos-with-ai-on-instagram-s-new-desktop-edits-app.md"
+    },
+    {
+      "name": "[UE5] MaterialのCustomOutputの使い方",
+      "genre": "article",
+      "url": "https://zenn.dev/kta552/articles/ue-custom-output",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順およびサンプルが記載のUE 5.8.4環境で再現するかは独立確認していない。CustomOutputを使う場合のアウトラインやリムライトへの応用は著者の提案であり、効果を実証した記述ではない。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/ymt3d/status/2134666116157030702"
+      ],
+      "fetched_at": "2026-12-20T19:34:03.009291+00:00",
+      "path": "articles/2026-12-12-author-ue5-material-customoutput.md"
     },
     {
       "name": "basal-omni-2.0-mini (preview): two-way reading and 0.811 on Werdykt",
@@ -57019,6 +57037,37 @@
       "fetched_at": "2026-12-03T07:16:19.128766+00:00",
       "path": "entries/mcp-server/modelcontextprotocol-php-sdk.md",
       "summary": "MCPサーバーとクライアントをPHPで実装するための、フレームワーク非依存SDK。サーバー機能としてツール、リソース、プロンプト、STDIO・HTTPトランスポート、セッション、認可などを提供するとREADMEに記載されている。クライアントからサーバーへ接続し、ツール一覧取得やツール呼び出しを行う例も掲載されている。"
+    },
+    {
+      "name": "ROS MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/robotmcp/ros-mcp-server",
+      "repo": "robotmcp/ros-mcp-server",
+      "license": "Apache-2.0",
+      "stars": 1594,
+      "language": "Python",
+      "created": "2025-04-11",
+      "updated": "2026-12-20",
+      "forks": 230,
+      "open_issues": 25,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 167583,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・利用例はプロジェクト側の説明であり、独立した実機検証ではありません。個別環境での動作、再現性、詳細な導入手順は未確認です。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/hsianghui/status/2134669838383755514"
+      ],
+      "fetched_at": "2026-12-20T19:32:04.110296+00:00",
+      "path": "entries/mcp-server/robotmcp-ros-mcp-server.md",
+      "summary": "公式READMEによると、MCPクライアントからROSロボットのトピックをpublish・subscribeし、サービスやアクションを呼び出し、パラメータ設定、センサーデータ取得、状態監視を行う構成です。READMEは、利用可能なトピック・サービス・アクションと型をLLMが発見できること、既存のロボットソースコードを変"
     },
     {
       "name": "OpenAI MCP Extensions",
