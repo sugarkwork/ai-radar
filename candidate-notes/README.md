@@ -10,9 +10,17 @@
 
 - [X: xiangxiang103 の投稿](https://x.com/xiangxiang103/status/2134563382590312882)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2122170199977926755)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2122170031996129631)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: okapi_fukugyo の投稿](https://x.com/okapi_fukugyo/status/2122167764521775142)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ner0__chan の投稿](https://x.com/ner0__chan/status/2134646419856445549)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/codex_lab_/status/2134346373705421284>。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2134287071129035170)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2122169650075373779)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: hey_SpencerAI の投稿](https://x.com/hey_SpencerAI/status/2120614907712590149)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
@@ -36,6 +44,8 @@
 - [X: NVIDIAAI の投稿](https://x.com/NVIDIAAI/status/2134419454968971293)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2122168281926922270)
+  - 公開に必須の根拠がそろっていません。
 - [X: LiuGuang710820 の投稿](https://x.com/LiuGuang710820/status/2134564909220507847)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Ledgendaryani の投稿](https://x.com/Ledgendaryani/status/2122166320955580645)
