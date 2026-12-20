@@ -1,5 +1,5 @@
 {
-  "count": 3898,
+  "count": 3904,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -69026,6 +69026,37 @@
       "summary": "画面やアプリウィンドウの録画、マイク・システム音声の取り込み、タイムライン編集、カーソルやズームの演出、Webカメラ映像の重ね合わせ、背景・フレームの調整、MP4/GIF書き出しに対応するとREADMEに記載されています。"
     },
     {
+      "name": "Marked",
+      "genre": "other",
+      "url": "https://github.com/markedjs/marked",
+      "repo": "markedjs/marked",
+      "license": "unknown",
+      "stars": 37375,
+      "language": "JavaScript",
+      "created": "2011-07-24",
+      "updated": "2026-12-20",
+      "forks": 3961,
+      "open_issues": 84,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11745,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿で述べられたローカル文書検索エンジンへの組み込みや、その効果はこのリポジトリのREADMEから確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134728289944248788"
+      ],
+      "fetched_at": "2026-12-20T20:36:44.735245+00:00",
+      "path": "entries/other/markedjs-marked.md",
+      "summary": "公式READMEによると、MarkedはMarkdownを解析する低レベルのコンパイラーで、ブラウザー、サーバー、CLIで利用できます。READMEは速度と軽量さを特徴として挙げ、カスタム拡張に対応すると説明しています。"
+    },
+    {
       "name": "FreeCAD",
       "genre": "other",
       "url": "https://github.com/FreeCAD/FreeCAD",
@@ -71760,6 +71791,37 @@
       "fetched_at": "2026-11-25T01:16:54.218908+00:00",
       "path": "entries/other/marlinfirmware-marlin.md",
       "summary": "Marlinは3Dプリンター向けファームウェア。READMEでは、32-bit ARMおよび8-bit AVRボードへの対応、最大9軸の協調動作、最大8台のエクストルーダー対応を説明している。"
+    },
+    {
+      "name": "DOMPurify",
+      "genre": "other",
+      "url": "https://github.com/cure53/DOMPurify",
+      "repo": "cure53/DOMPurify",
+      "license": "Apache-2.0",
+      "stars": 17598,
+      "language": "JavaScript",
+      "created": "2014-02-17",
+      "updated": "2026-12-20",
+      "forks": 949,
+      "open_issues": 0,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 64,
+      "size_kb": 15614,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHub APIのライセンス値はApache-2.0だが、READMEのライセンスバッジはMPL-2.0 OR Apache-2.0と記載。 GitHub APIのlicense値はApache-2.0ですが、READMEのバッジはMPL-2.0 OR Apache-2.0と記載しています。適用されるライセンス条件はLICENSE本文で確認してください。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134728289944248788"
+      ],
+      "fetched_at": "2026-12-20T20:38:30.127731+00:00",
+      "path": "entries/other/cure53-dompurify.md",
+      "summary": "公式READMEはDOMPurifyをHTML、MathML、SVG向けのDOMベースのXSSサニタイザーと説明しています。HTML文字列などをsanitizeし、危険な内容を取り除いた結果を返すとしています。"
     },
     {
       "name": "PlayCanvas Engine",
@@ -78085,6 +78147,37 @@
       "summary": "医用画像内の対象をバウンディングボックスで指定し、セグメンテーションを実行する。コマンドライン、Jupyter Notebook、GUIの利用方法を案内している。"
     },
     {
+      "name": "franc",
+      "genre": "other",
+      "url": "https://github.com/wooorm/franc",
+      "repo": "wooorm/franc",
+      "license": "MIT",
+      "stars": 4428,
+      "language": "JavaScript",
+      "created": "2014-07-19",
+      "updated": "2024-06-12",
+      "forks": 180,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4613,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134728289944248788"
+      ],
+      "fetched_at": "2026-12-20T20:41:14.924175+00:00",
+      "path": "entries/other/wooorm-franc.md",
+      "summary": "テキストから最も可能性の高い言語を判定します。francAllは候補言語と距離値の配列を返し、onlyで許可言語、ignoreで除外言語、minLengthで最小入力長を指定できます。READMEは短いサンプルでは判定を誤りやすいため、大きな文書を渡すよう説明しています。"
+    },
+    {
       "name": "Voxel Tools for Godot",
       "genre": "other",
       "url": "https://github.com/Zylann/godot_voxel",
@@ -82140,6 +82233,37 @@
       "fetched_at": "2026-11-11T23:07:10.748746+00:00",
       "path": "entries/other/mmdoctor-google-pro-helper.md",
       "summary": "READMEによると、リポジトリにはChromeブラウザー拡張版とWindows向けのバッチ版コンソールがある。拡張版はブラウザーから利用する構成。バッチ版はアカウントの一括取り込み、ブラウザー操作、決済設定、購読操作を自動化する構成として説明されている。READMEは成功や無料利用を保証していない。出典: https"
+    },
+    {
+      "name": "yaml",
+      "genre": "other",
+      "url": "https://github.com/eemeli/yaml",
+      "repo": "eemeli/yaml",
+      "license": "ISC",
+      "stars": 1722,
+      "language": "TypeScript",
+      "created": "2018-01-29",
+      "updated": "2026-09-23",
+      "forks": 205,
+      "open_issues": 57,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 9618,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X投稿で紹介された文書検索エンジンにおける、このリポジトリの具体的な役割や組み合わせ方は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134728289944248788"
+      ],
+      "fetched_at": "2026-12-20T20:35:36.501135+00:00",
+      "path": "entries/other/eemeli-yaml.md",
+      "summary": "YAML 1.1/1.2の解析と生成に対応し、コメントや空行を保持した編集もできるとREADMEに記載されています。APIはParse & Stringify、Documents、Lexer/Parser/Composerの各層を提供します。"
     },
     {
       "name": "RPGJS",
@@ -89142,6 +89266,37 @@
       "fetched_at": "2026-11-28T19:33:52.925618+00:00",
       "path": "entries/other/forgeax-forgeax-engine.md",
       "summary": "READMEでは、WebGPUによる描画、ECS、物理演算、アニメーション、入力、音声、ネットワーク同期、アセット取り込み、AI向けデバッグ機能、CLIでの作成・実行・検査・パッケージ化を紹介しています。Web、WeChat Mini Game、Steam、Steam Deck、Switch、Kubeeを対象プラットフ"
+    },
+    {
+      "name": "remove-accents",
+      "genre": "other",
+      "url": "https://github.com/tyxla/remove-accents",
+      "repo": "tyxla/remove-accents",
+      "license": "MIT",
+      "stars": 170,
+      "language": "JavaScript",
+      "created": "2015-12-07",
+      "updated": "2025-07-21",
+      "forks": 34,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 48,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134728289944248788"
+      ],
+      "fetched_at": "2026-12-20T20:44:30.001969+00:00",
+      "path": "entries/other/tyxla-remove-accents.md",
+      "summary": "文字列内のアクセント付き文字を、対応するアクセントなしASCII文字に変換します。アクセント付き文字の有無を判定するhasメソッドと、変換関数の別名であるremoveメソッドもREADMEに記載されています。"
     },
     {
       "name": "Diorama",
@@ -98195,6 +98350,37 @@
       "type": "repo",
       "path": "entries/rag/arahim3-digup.md",
       "summary": "パソコンの中身を「ファイル名」ではなく**中身**で探すデスクトップ検索アプリ。写真・スクリーンショット・PDF・文書・表計算・スライド・音声・動画・コードを横断し、該当ページや再生位置まで案内する。"
+    },
+    {
+      "name": "MiniSearch",
+      "genre": "rag",
+      "url": "https://github.com/lucaong/minisearch",
+      "repo": "lucaong/minisearch",
+      "license": "MIT",
+      "stars": 6241,
+      "language": "TypeScript",
+      "created": "2018-09-17",
+      "updated": "2025-09-16",
+      "forks": 183,
+      "open_issues": 17,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5628,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134728289944248788"
+      ],
+      "fetched_at": "2026-12-20T20:44:40.633766+00:00",
+      "path": "entries/rag/lucaong-minisearch.md",
+      "summary": "JavaScript製のインメモリ全文検索エンジン。完全一致、prefix検索、fuzzy検索、フィールドのboost、検索候補の提示、検索結果のランキングに対応し、文書の追加・削除ができる。READMEではNode.jsとブラウザーで利用でき、ローカルメモリ上のインデックスによりオフライン動作とネットワーク遅延のない"
     },
     {
       "type": "repo",
