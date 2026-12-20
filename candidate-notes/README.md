@@ -53,6 +53,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: ruyi3699 の投稿](https://x.com/ruyi3699/status/2122033641224093835)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Ming-H/yinyuan-skills>。
+- [X: muj_k の投稿](https://x.com/muj_k/status/2122106014824890637)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: katabou999 の投稿](https://x.com/katabou999/status/2134107780638503327)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: gyakuse の投稿](https://x.com/gyakuse/status/2134221182270575061)
@@ -83,6 +85,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2122013080297320810)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: abir35627 の投稿](https://x.com/abir35627/status/2122107163128774938)
+  - GitHub APIで元のリポジトリを確認できませんでした。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122083469501321665)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122075920370426070)
@@ -122,6 +128,9 @@
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2122052767216775640)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6>。
 - [X: Bober_smart の投稿](https://x.com/Bober_smart/status/2122049951576506697)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Androidheadline の投稿](https://x.com/Androidheadline/status/2134436114383749136)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: AIWarper の投稿](https://x.com/AIWarper/status/2122049109913956602)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
