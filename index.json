@@ -1,5 +1,5 @@
 {
-  "count": 3941,
+  "count": 3954,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7485,6 +7485,35 @@
       "fetched_at": "2026-12-16T01:38:53.559999+00:00",
       "path": "entries/3d-motion/yasserrmd-cadra.md",
       "summary": "コード、MCP経由のエージェント、ビジュアルスタジオで同じシーン記述を作成し、ブラウザ上でプレビューしたり、ヘッドレスレンダリングでMP4/WebMに出力したりする3Dアニメーションのフレームワーク・スタジオ。作者は、固定フレーム時刻やシードなし乱数を使わない設計、決定的な出力を説明している。"
+    },
+    {
+      "name": "Glyphmotion",
+      "genre": "3d-motion",
+      "url": "https://github.com/Ashutoshpanchall/Glyphmotion",
+      "repo": "Ashutoshpanchall/Glyphmotion",
+      "stars": 8,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 13091,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 13,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2134636183280132394"
+      ],
+      "fetched_at": "2026-12-20T22:03:22.260584+00:00",
+      "path": "entries/3d-motion/ashutoshpanchall-glyphmotion.md",
+      "summary": "JSONで文字セル、テキスト、パネル、映像効果を組み合わせ、ASCII風の動画を生成する。BPM指定や音声解析によるビート同期、MP4・GIF・WebP出力に対応するとREADMEは説明している。"
     },
     {
       "type": "repo",
@@ -23293,6 +23322,24 @@
       ],
       "fetched_at": "2026-12-04T11:33:39.700747+00:00",
       "path": "articles/2026-11-16-author-introducing-telos-live-1.md"
+    },
+    {
+      "name": "Introducing job search tools for ChatGPT & Claude",
+      "genre": "article",
+      "url": "https://www.firecrawl.dev/changelog/job-tools",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。求人・人物データの網羅性、マッチング精度、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/stretchcloud/status/2120650276499542099"
+      ],
+      "fetched_at": "2026-12-20T21:53:27.989048+00:00",
+      "path": "articles/2026-11-10-author-introducing-job-search-tools-for-chatgpt-claude.md"
     },
     {
       "name": "Jetpack Compose for XR 1.0.0-beta02 リリースノート",
@@ -39491,6 +39538,35 @@
       "summary": "リポジトリ全体や大量ファイルに「このファイルは認証まわりを実装しているか」等の yes/no 判定を一括実行し、該当ファイルだけを確信度付きで返す（qs filter）。"
     },
     {
+      "name": "smol",
+      "genre": "coding-agent",
+      "url": "https://github.com/smol-env/smol",
+      "repo": "smol-env/smol",
+      "license": "Apache-2.0",
+      "stars": 143,
+      "language": "Python",
+      "created": "2026-08-01",
+      "updated": "2026-08-15",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 15,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134637201740755020"
+      ],
+      "fetched_at": "2026-12-20T21:51:38.836952+00:00",
+      "path": "entries/coding-agent/smol-env-smol.md",
+      "summary": "Python版はリトライ、コンテキスト圧縮、シェル出力の切り詰めを備える。Go、Clojure、PHPにも基本ループの実装がある。モデルが要求したコマンドはshで直接実行される。"
+    },
+    {
       "name": "Open Space",
       "genre": "coding-agent",
       "url": "https://github.com/Fantomiald/open-space",
@@ -41870,6 +41946,35 @@
       "fetched_at": "2026-12-12T09:42:17.443158+00:00",
       "path": "entries/coding-agent/drewharvey-claude-html-animation-skill.md",
       "summary": "READMEによると、Claude CodeにHTML/CSS/JavaScriptによる自己完結型アニメーションの作成を指示するスキル。生成物は単一HTMLファイルで、色のCSSカスタムプロパティ、アニメーションのタイミング、操作バーなどの設計指針を含む。動画書き出しは別のhtml-to-video CLI（h2v）"
+    },
+    {
+      "name": "Jev Browser Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/zurfyx/jev-browser-skill",
+      "repo": "zurfyx/jev-browser-skill",
+      "stars": 4,
+      "forks": 2,
+      "open_issues": 3,
+      "size_kb": 15836,
+      "language": "JavaScript",
+      "created": "2026-09-19",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 11,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134642645376893284"
+      ],
+      "fetched_at": "2026-12-20T21:54:32.542927+00:00",
+      "path": "entries/coding-agent/zurfyx-jev-browser-skill.md",
+      "summary": "Claude CodeとCodex向けのブラウザ操作スキル。ページの操作候補を作り、Jevの選択結果を検証してクリック、入力、選択などを実行する。Jevは文章を生成せず、指定された候補から選ぶ。"
     },
     {
       "name": "BRAIN",
@@ -47797,6 +47902,37 @@
       "summary": "スプライト、タイル、アニメーションなどのピクセルアートを制作できます。タイムラインでのアニメーション編集、タイルマップ、レイヤー効果、パレット管理、PNG・アニメーションPNG・スプライトシート・GIF・動画などへの出力、コマンドラインでの一括エクスポートに対応するとREADMEに記載されています。"
     },
     {
+      "name": "Manga/Image Translator",
+      "genre": "image-gen",
+      "url": "https://github.com/zyddnys/manga-image-translator",
+      "repo": "zyddnys/manga-image-translator",
+      "license": "GPL-3.0",
+      "stars": 10800,
+      "language": "Python",
+      "created": "2021-02-18",
+      "updated": "2026-12-14",
+      "forks": 1106,
+      "open_issues": 143,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 22,
+      "size_kb": 89625,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは開発初期段階で多くの欠点があると説明。掲載例は現行mainの結果を代表しない場合がある。添付READMEはインストール手順の途中で切れており、依存パッケージの詳細は不明。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134637944862556391"
+      ],
+      "fetched_at": "2026-12-20T22:02:06.666680+00:00",
+      "path": "entries/image-gen/zyddnys-manga-image-translator.md",
+      "summary": "漫画などの画像内テキストを翻訳し、文字除去による画像修復と再組版を行う。"
+    },
+    {
       "name": "LaMa: Resolution-robust Large Mask Inpainting with Fourier Convolutions",
       "genre": "image-gen",
       "url": "https://github.com/advimman/lama",
@@ -48293,6 +48429,35 @@
       "fetched_at": "2026-11-28T23:40:10.153654+00:00",
       "path": "entries/image-gen/paipiange-nvzhuang.md",
       "summary": "READMEによると、写実服装・アニメ服装・AIモデルの画像ギャラリーを切り替え、分類やキーワードで検索し、画像を拡大表示・ダウンロードできます。任意機能として、画像生成モデルを接続したAI試着、またはComfyUIを使ったローカル生成の設定例があります。効果の説明はREADME記載の範囲で、独立した動作検証はありませ"
+    },
+    {
+      "name": "MyPaint",
+      "genre": "image-gen",
+      "url": "https://github.com/mypaint/mypaint",
+      "repo": "mypaint/mypaint",
+      "stars": 3027,
+      "forks": 454,
+      "open_issues": 230,
+      "size_kb": 108106,
+      "language": "Python",
+      "created": "2014-06-11",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "GPL-2.0",
+      "commits_30d": 10,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134637944862556391"
+      ],
+      "fetched_at": "2026-12-20T22:01:56.973554+00:00",
+      "path": "entries/image-gen/mypaint-mypaint.md",
+      "summary": "無限キャンバス、調整可能なブラシ、レイヤーとレイヤーグループを利用できる。READMEによれば、ペンタブレットをサポートし、各ストロークにブラシ設定を保存する。"
     },
     {
       "type": "repo",
@@ -61285,6 +61450,37 @@
       "summary": "公式READMEは、InferSSDが標準GGUFファイルをSSDから読み込んで大規模なMoEモデルを実行し、ブラウザチャットとOpenAI互換APIを提供すると説明している。READMEにはDeepSeek-V4.1-Flash-1017、Muse-Spark-Open、Qwen系列、Gemma4 E4Bなどのモデル"
     },
     {
+      "name": "vLLM Jev",
+      "genre": "model-serving",
+      "url": "https://github.com/mode-io/vllm-jev",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "高並列・低遅延は構成依存。READMEの動画比較は単一動画・24問・各1台のA800による作者報告で、モデル読み込み時間を除く。Windows CPUは実験段階で、CUDAや画像・動画の対応を示すものではない。",
+      "repo": "mode-io/vllm-jev",
+      "stars": 955,
+      "forks": 30,
+      "open_issues": 2,
+      "size_kb": 36083,
+      "language": "Python",
+      "created": "2026-09-24",
+      "updated": "2026-12-04",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 3,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134642645376893284"
+      ],
+      "fetched_at": "2026-12-20T21:55:16.554027+00:00",
+      "path": "entries/model-serving/mode-io-vllm-jev.md",
+      "summary": "対応するJev系チェックポイントをHTTPで提供し、質問と候補回答からラベルと各候補の確率を返す。Choice、Noul、Scoreに対応。画像・短い動画の入力はモデルと実行環境による。RadixFlowは共有プレフィックス処理を調整する実験機能で、既定では無効。"
+    },
+    {
       "name": "Confucius4-R2T2",
       "genre": "model-serving",
       "url": "https://github.com/netease-youdao/Confucius4-R2T2",
@@ -68779,6 +68975,37 @@
       "summary": "データへの質問、SQLエディタでのクエリ、インタラクティブなダッシュボード作成、データのアラートやダッシュボード配信などを提供する。READMEでは、SQLを知らないチームメンバーも質問できるとしている。"
     },
     {
+      "name": "Bevy",
+      "genre": "other",
+      "url": "https://github.com/bevyengine/bevy",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると開発初期段階で、未実装の重要機能や疎なドキュメントがあり、APIの破壊的変更も定期的に発生する。移行が容易とは限らない。",
+      "repo": "bevyengine/bevy",
+      "stars": 50644,
+      "forks": 5218,
+      "open_issues": 3662,
+      "size_kb": 185062,
+      "language": "Rust",
+      "created": "2020-01-18",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134639455474442400"
+      ],
+      "fetched_at": "2026-12-20T21:56:57.429853+00:00",
+      "path": "entries/other/bevyengine-bevy.md",
+      "summary": "2D・3Dゲーム開発を目的とするRust製エンジン。ECSを用いたデータ指向設計で、必要な構成要素を選択できる。コードは原則MITまたはApache-2.0の選択制。外部由来のコードやアセットには別条件があり得る。"
+    },
+    {
       "name": "x64dbg",
       "genre": "other",
       "url": "https://github.com/x64dbg/x64dbg",
@@ -75637,6 +75864,37 @@
       "fetched_at": "2026-11-15T03:18:16.822736+00:00",
       "path": "entries/other/jonobr1-two.js.md",
       "summary": "ブラウザー向けの2D描画API。READMEによると、同じAPIからWebGL、Canvas 2D、SVGの各レンダラーで描画できます。図形やアニメーションを扱う例として、矩形を作成して更新イベントで回転させる手順が示されています。"
+    },
+    {
+      "name": "jev-chat",
+      "genre": "other",
+      "url": "https://github.com/jev-chat/jev-chat-jarvis",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は第三者アプリの利用規約に抵触し、アカウント制限や停止につながる可能性を明記している。投稿が示唆するミリ秒級の速度はREADMEでは確認できない。",
+      "repo": "jev-chat/jev-chat-jarvis",
+      "stars": 8696,
+      "forks": 1363,
+      "open_issues": 34,
+      "size_kb": 72257,
+      "language": "Kotlin",
+      "created": "2026-09-21",
+      "updated": "2026-11-05",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134642645376893284"
+      ],
+      "fetched_at": "2026-12-20T21:54:28.439652+00:00",
+      "path": "entries/other/jev-chat-jev-chat-jarvis.md",
+      "summary": "作者によると、会話から相手の意図やリスクを判断し、返信候補を生成・評価して順位付けする。選択した候補を入力欄に反映し、送信は利用者が行う。対象リポジトリにはAndroidの英語版と中国語版が含まれる。"
     },
     {
       "name": "Zotero PDF2zh",
@@ -85838,6 +86096,37 @@
       "summary": "公式READMEによると、選択テキスト翻訳、画面範囲のOCR翻訳、クリップボード翻訳、手入力翻訳に対応する。翻訳サービスとしてGoogle Translate、Bing Translate、Youdao Translate、DeepL、Baidu、OpenAI、Apple Translationなどを列挙している。Ap"
     },
     {
+      "name": "iap2loc",
+      "genre": "other",
+      "url": "https://github.com/D1ngtalk/iap2loc",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿の速度変化・転回減速の対応範囲は広く読めるが、READMEの機能表ではiOS本機版のみ対応。 確認結果（公式READMEとの相違）: 投稿のiOS 16+という条件は本機アプリの最低要件。READMEは外部クライアントから旧iOSへの接続も記載。 投稿では速度変化・転回減速を広く利用できるように読めるが、READMEでは速度揺らぎ・転回減速はiOS本機版限定。iOS 16+は本機アプリの最低要件で、外部接続先にはそれ以前のiOSも含まれる。認証成功だけではシステムによる位置の採用は保証されない。",
+      "repo": "D1ngtalk/iap2loc",
+      "stars": 898,
+      "forks": 203,
+      "open_issues": 12,
+      "size_kb": 1628,
+      "language": "Swift",
+      "created": "2026-11-11",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 6,
+      "commits_90d": 26,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2134643984190656756"
+      ],
+      "fetched_at": "2026-12-20T21:53:59.846743+00:00",
+      "path": "entries/other/d1ngtalk-iap2loc.md",
+      "summary": "READMEによると、指定座標への位置変更、地図選択、地点検索、GPX経路再生が可能。iOS本機版は手描き経路、Appleマップの道路経路、速度揺らぎ、転回減速に対応する。Windows・macOS・Android版はBluetooth経由で別のiOS端末を操作する。CLIはWindows・macOS限定。"
+    },
+    {
       "name": "Manufacturing WeChat Mini Program Starter",
       "genre": "other",
       "url": "https://github.com/changhaoting1998-star/manufacturing-wechat-miniapp-starter",
@@ -91591,6 +91880,37 @@
       "fetched_at": "2026-11-29T02:34:53.769875+00:00",
       "path": "entries/other/spikesix-32-ui-design-styles.md",
       "summary": "READMEによると、32種類のスタイルプロファイルと各スタイル2種の配色、切替可能な単体HTML例、検索ギャラリー、94ページ分のハンドブック参照資料を収録。CLIではプロファイル一覧・表示、CSS/JSONデザイントークンの出力、HTML例の生成、色のコントラスト確認ができる。"
+    },
+    {
+      "name": "Jev Radar",
+      "genre": "other",
+      "url": "https://github.com/everyinfra/jev-radar",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "収録件数や評価は README の著者報告。README は収集停止を明記しており、現在の網羅性は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "everyinfra/jev-radar",
+      "stars": 41,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 4537,
+      "language": "unknown",
+      "created": "2026-09-19",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 41,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134642645376893284"
+      ],
+      "fetched_at": "2026-12-20T21:55:14.744087+00:00",
+      "path": "entries/other/everyinfra-jev-radar.md",
+      "summary": "Jev 関連プロジェクトを CASEBOOK.md で調べ、data/projects.json の verification にある tier・method・confidence を参照できる。A は成果物の確認、B は一次資料の説明レベルでの確認を示すと README は説明している。"
     },
     {
       "name": "Theodolite",
@@ -100815,6 +101135,37 @@
       "summary": "音声ファイルを文字起こしし、区間ごとの開始・終了時刻とテキストを取得できる。単語単位の時刻も取得でき、区間の時刻とテキストを字幕データに整形できる。 [公式README](https://github.com/SYSTRAN/faster-whisper#usage)"
     },
     {
+      "name": "howler.js",
+      "genre": "tts-audio",
+      "url": "https://github.com/goldfire/howler.js",
+      "repo": "goldfire/howler.js",
+      "stars": 25496,
+      "forks": 2291,
+      "open_issues": 422,
+      "size_kb": 32239,
+      "language": "JavaScript",
+      "created": "2013-01-28",
+      "updated": "2025-11-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134639455474442400"
+      ],
+      "fetched_at": "2026-12-20T21:59:29.029603+00:00",
+      "path": "entries/tts-audio/goldfire-howler.js.md",
+      "summary": "READMEによると、Web Audio APIを優先し、HTML5 AudioへフォールバックするJavaScript音声ライブラリ。音声の再生、ループ、音量変更、フェード、音声スプライト、空間音響、ステレオパンを扱える。"
+    },
+    {
       "name": "IndexTTS",
       "genre": "tts-audio",
       "url": "https://github.com/index-tts/index-tts",
@@ -101976,6 +102327,37 @@
       "fetched_at": "2026-12-19T02:18:06.356760+00:00",
       "path": "entries/tts-audio/nomadkaraoke-python-audio-separator.md",
       "summary": "公式READMEは、音声ファイルをボーカル、伴奏、ドラム、ベース、ピアノ、ギターなど複数のステムに分離できると説明している。ノイズ除去やエコー・リバーブ除去も可能としている。WAV、MP3、FLAC、M4Aなどの形式に対応すると記載されている。"
+    },
+    {
+      "name": "dots.tts",
+      "genre": "tts-audio",
+      "url": "https://github.com/studio-dots-ai/dots.tts",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は作者の報告。日本語の合成対応とOS別の動作条件は添付範囲では不明。",
+      "repo": "studio-dots-ai/dots.tts",
+      "stars": 1461,
+      "forks": 151,
+      "open_issues": 39,
+      "size_kb": 840,
+      "language": "Python",
+      "created": "2026-06-04",
+      "updated": "2026-10-30",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 6,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/BangDropID/status/2134634931544551896"
+      ],
+      "fetched_at": "2026-12-20T22:04:49.788683+00:00",
+      "path": "entries/tts-audio/studio-dots-ai-dots.tts.md",
+      "summary": "テキストからの音声合成、参照音声を使った音声クローニング。READMEは推論・ファインチューニングコードとSGLang Omni連携を案内している。"
     },
     {
       "name": "Haru",
