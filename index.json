@@ -1,5 +1,5 @@
 {
-  "count": 3967,
+  "count": 3969,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6485,6 +6485,37 @@
       "fetched_at": "2026-12-06T10:34:29.510175+00:00",
       "path": "entries/3d-motion/remi-kailli-blender-procedural-animation-skill.md",
       "summary": "Markdownのエージェントスキル群により、BlenderをPythonで操作して、キャラクターや背景の構築、リギング、動作、カメラ、リップシンク、レビュー、編集・納品までの短編3Dアニメーション制作を支援する。READMEは、Octet作例でSDF風の形状ブレンド、ポーズ間補間、数値的なポーズ探索、接触距離の測定、"
+    },
+    {
+      "name": "Imprint GLSL",
+      "genre": "3d-motion",
+      "url": "https://github.com/gokayfem/imprint-glsl",
+      "repo": "gokayfem/imprint-glsl",
+      "license": "unknown",
+      "stars": 63,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-20",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 90301,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2134631600696807874"
+      ],
+      "fetched_at": "2026-12-20T23:03:36.771115+00:00",
+      "path": "entries/3d-motion/gokayfem-imprint-glsl.md",
+      "summary": "READMEによると、製品の未印刷映像にデザインを表面追従で投影し、動きに合わせた印刷表現をレンダリングする。例は缶、瓶、携帯ドライブ、チューブ、紙箱の5種類。独自アートワークは透明RGBA PNGで差し替えられる。"
     },
     {
       "name": "Toyxyz Motion AI Tool",
@@ -107443,6 +107474,37 @@
       "fetched_at": "2026-11-24T00:29:09.106499+00:00",
       "path": "entries/video-gen/skyworkai-matrix-game.md",
       "summary": "Matrix-Game 4.0は、実行可能なゲームエンジンでゲームプレイ・物理・プレイヤー入力を処理し、因果的な動画モデルで低ポリゴンRGBフレームから詳細な映像をストリーミング生成する。READMEは3シーン（Medieval Castle、Ancient Egypt、City Racing）のモデルを案内し、A10"
+    },
+    {
+      "name": "Openjutsu",
+      "genre": "video-gen",
+      "url": "https://github.com/D3voz/openjutsu",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提示されたREADMEはCOMFYUI_URLの説明途中で途切れているため、接続先設定を含む完全な導入・起動手順は確認できません。",
+      "repo": "D3voz/openjutsu",
+      "stars": 2942,
+      "forks": 498,
+      "open_issues": 54,
+      "size_kb": 69979,
+      "language": "TypeScript",
+      "created": "2026-10-26",
+      "updated": "2026-10-30",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 74,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GYLQ520/status/2120702434507100210"
+      ],
+      "fetched_at": "2026-12-20T23:03:56.798021+00:00",
+      "path": "entries/video-gen/d3voz-openjutsu.md",
+      "summary": "Next.jsの画面からComfyUIワークフローを使い、動画の人物を写真の人物に置き換えるほか、髪・服・物体の変更、物体の除去、背景変更を行う構成です。READMEによると、カメラ、カット、動き、音声は維持され、置換対象の領域を再生成します。これらはREADMEの機能説明であり、独立した実機検証結果ではありません。"
     },
     {
       "name": "LongLive Infra for Video Gen / World Model / World Action Model",
