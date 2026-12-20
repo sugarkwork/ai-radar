@@ -23,6 +23,8 @@
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: tomgreenwald の投稿](https://x.com/tomgreenwald/status/2134120873103897029)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2122153839616983364)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2122153755911360856)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2122149558801379787)
@@ -107,6 +109,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: muj_k の投稿](https://x.com/muj_k/status/2122106014824890637)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: michelledh の投稿](https://x.com/michelledh/status/2134586024156078268)
+  - 公開に必須の根拠がそろっていません。
 - [X: loyal の投稿](https://x.com/loyal/status/2134132554324390155)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: kozue23749 の投稿](https://x.com/kozue23749/status/2122151408208384478)
@@ -212,6 +216,8 @@
   - GitHub APIで元のリポジトリを確認できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: UnslothAI の投稿](https://x.com/UnslothAI/status/2122156142860386600)
+  - 公開に必須の根拠がそろっていません。
 - [X: TuyetloanP81840 の投稿](https://x.com/TuyetloanP81840/status/2122117988774236424)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -278,6 +284,8 @@
 - [X: Maxdkhye の投稿](https://x.com/Maxdkhye/status/2134311888687419417)
   - 掲載先URLの正常なHTTP応答を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2122158322694721967)
+  - 公開に必須の根拠がそろっていません。
 - [X: Machinedelusion の投稿](https://x.com/Machinedelusion/status/2122052767216775640)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6>。
 - [X: HermesWatcher の投稿](https://x.com/HermesWatcher/status/2120592180867997912)
