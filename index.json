@@ -1,5 +1,5 @@
 {
-  "count": 3954,
+  "count": 3967,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4788,6 +4788,37 @@
       "summary": "自然言語の指示を受けたエージェントが、構築ガイドや作例を参照し、JSONプランと既存のツールを使ってLDraw形式のLEGOモデルを作成する。レンダリング画像を確認して配置や見た目を反復調整し、LDrawのMPDモデル、各段階の時間情報、X線ボードや複数視点の画像を出力する。追加形式のエクスポートや動画は要求時のみ作成"
     },
     {
+      "name": "Roll-JEPA",
+      "genre": "3d-motion",
+      "url": "https://github.com/teee000/Roll-JEPA",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "成功率と学習時間は作者報告。実用・再現性は未検証。ライセンスは取得済み情報では不明。元投稿の真機動作・ミリ秒推論・ABPolicyは添付READMEで確認できないため除外。 GitHub APIでライセンスを確認できていません。",
+      "repo": "teee000/Roll-JEPA",
+      "stars": 526,
+      "forks": 95,
+      "open_issues": 5,
+      "size_kb": 1294,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134633020338708696"
+      ],
+      "fetched_at": "2026-12-20T22:14:29.208419+00:00",
+      "path": "entries/3d-motion/teee000-roll-jepa.md",
+      "summary": "手首カメラ画像、エンドエフェクタ姿勢、タスクIDから操作を予測する方策を学習する。LIBEROの40タスクを共同学習し、作者は最良チェックポイントで1,934/2,000回（96.70%）の成功を報告。推論経路は19.88M、学習モデル全体は23.18Mパラメータ。"
+    },
+    {
       "name": "Robust Weight Transfer for Blender",
       "genre": "3d-motion",
       "url": "https://github.com/sentfromspacevr/robust-weight-transfer",
@@ -6012,6 +6043,35 @@
       "summary": "流体シミュレーション研究向けのフレームワーク。並列化されたC++ソルバーコア、Pythonのシーン定義インターフェース、プラグインシステムを備える。流体を使った深層学習実験用のサンプルも含む。煙生成への具体的な手順はREADMEに記載されていない。"
     },
     {
+      "name": "vrm-rigify",
+      "genre": "3d-motion",
+      "url": "https://github.com/nanoskript/vrm-rigify",
+      "repo": "nanoskript/vrm-rigify",
+      "stars": 137,
+      "forks": 14,
+      "open_issues": 4,
+      "size_kb": 8629,
+      "language": "Python",
+      "created": "2022-11-21",
+      "updated": "2026-07-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2134683494697910479"
+      ],
+      "fetched_at": "2026-12-20T22:14:22.462870+00:00",
+      "path": "entries/3d-motion/nanoskript-vrm-rigify.md",
+      "summary": "VRoid Studio製またはVRoidのボーン命名規則に従うVRM 0.x／1.0モデル向けに、BlenderのRigifyアーマチュアを生成する。Rigifyの制御ボーン名と衝突するモデルは非対応で、メッシュが生成リグに追従しない。"
+    },
+    {
       "name": "Jiggle Physics",
       "genre": "3d-motion",
       "url": "https://github.com/naelstrof/blender-jiggle-physics",
@@ -6848,6 +6908,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/tori29umai0123-comfyui-sam3dbody-openpose-editor.md",
       "summary": "ComfyUIのAnalyzeノードで画像の人物姿勢を推定し、OpenPose互換のpose_keypointとbody_shape_keypointを出力する。動画フレームの解析・追跡と、参照画像に基づく人物ごとの体型比率調整にも対応するとREADMEに記載されている。RenderノードでOpenPose画像を生成で"
+    },
+    {
+      "name": "Pixel City",
+      "genre": "3d-motion",
+      "url": "https://github.com/dextune/pixel-city",
+      "repo": "dextune/pixel-city",
+      "stars": 30,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 357756,
+      "language": "JavaScript",
+      "created": "2026-12-06",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 39,
+      "commits_90d": 39,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/dextune/status/2134664873426469327"
+      ],
+      "fetched_at": "2026-12-20T22:14:44.626653+00:00",
+      "path": "entries/3d-motion/dextune-pixel-city.md",
+      "summary": "READMEによると、HTML5 Canvasで1280×720の動的なピクセルアートを手続き的に描画する。車両や野生動物の動きを追い、ランドマークの物語を読める。"
     },
     {
       "name": "Blender Headless Harness",
@@ -19331,6 +19422,25 @@
       "path": "articles/2025-07-15-author-ai-text-to-speech-programs-could-unlearn-how-to-imitate-certain-people.md"
     },
     {
+      "name": "AI usage generates a fragile codebase",
+      "genre": "article",
+      "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
+      "published": "2026-11-07",
+      "author": "Evan X. Merz",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AI利用と障害増加・復旧遅延の因果関係や一般化可能性は未確認。著者の経験と見解に基づく。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/jesterxl/status/2120663619188789697"
+      ],
+      "fetched_at": "2026-12-20T22:08:22.170468+00:00",
+      "path": "articles/2026-11-07-evan-x.-merz-ai-usage-generates-a-fragile-codebase.md"
+    },
+    {
       "name": "AIが“ダチ”になった。Meta「Muse」と過ごした2週間",
       "genre": "article",
       "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2155692.html",
@@ -22118,6 +22228,24 @@
       ],
       "fetched_at": "2026-12-17T02:34:34.462187+00:00",
       "path": "articles/2026-12-15-author-foil-rust-uv.md"
+    },
+    {
+      "name": "From better models to faster inference with Etched",
+      "genre": "article",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。性能値はOpenAIによる報告。具体的な実装コードや再現手順の詳細は記事に示されておらず、実用・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/tetumemo/status/2134661356326641821"
+      ],
+      "fetched_at": "2026-12-20T22:15:40.255116+00:00",
+      "path": "articles/2026-12-18-author-from-better-models-to-faster-inference-with-etched.md"
     },
     {
       "name": "GCSA：ロボット製品の脆弱性と実機での最高権限取得を報告",
@@ -51224,6 +51352,35 @@
       "summary": "MOSS-Image SFTをFFF_ANIMA-Alba画風でfull fine-tuneした画像モデル。LoRA・トリガーワード不要と説明。"
     },
     {
+      "name": "pixelbanana skills",
+      "genre": "image-gen",
+      "url": "https://github.com/Moulru/pixelbanana-skills",
+      "repo": "Moulru/pixelbanana-skills",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 456,
+      "language": "unknown",
+      "created": "2026-12-19",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2134710434116595963"
+      ],
+      "fetched_at": "2026-12-20T22:11:23.136702+00:00",
+      "path": "entries/image-gen/moulru-pixelbanana-skills.md",
+      "summary": "作者の説明では、チェッカーボードを使ってGeminiの生成画像を1x PNGに変換する。pixelbanana-animは参照画像からスプライトシートとGIFを生成する。pixelbanana-video-animは8方向の待機・歩行アニメーションを扱う。Codex版は実験的なpixelbananaのみ。"
+    },
+    {
       "type": "link",
       "name": "remove.bg",
       "genre": "image-gen",
@@ -62981,6 +63138,37 @@
       "commits_90d": 100,
       "path": "entries/model-serving/tuan3w-qwen-warp.md",
       "summary": "RTX 3090 1枚で Qwen3.8-27B の INT4 チェックポイントを動かし、OpenAI 互換の HTTP API を :8000 に公開する。中身は vLLM 0.30.0 の OpenAI フロントエンドで、モデル名は swift、ルートは /health・/v1/models・/v1/chat/co"
+    },
+    {
+      "name": "NeuralSplice",
+      "genre": "model-serving",
+      "url": "https://github.com/joshuaswarren/neuralsplice",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "高速化率と実機対応状況は作者の報告。独立した実測は未確認。Windowsの常駐サービスは計画段階とREADMEに記載。",
+      "repo": "joshuaswarren/neuralsplice",
+      "stars": 48,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 21772,
+      "language": "Python",
+      "created": "2026-12-13",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/JoshuaSWarren/status/2134722922992353757"
+      ],
+      "fetched_at": "2026-12-20T22:06:52.055291+00:00",
+      "path": "entries/model-serving/joshuaswarren-neuralsplice.md",
+      "summary": "READMEによると、稼働中のローカル推論エンジンを検出し、OpenAI互換の単一ポートで公開する。KVキャッシュのエンジン間共有、経路生成、応答トークンの一致検査も提供すると説明されている。"
     },
     {
       "name": "Qwen4-35B-A3B 在 Mac 上的推理配方与实测",
@@ -76951,6 +77139,37 @@
       "fetched_at": "2026-11-29T02:44:21.123017+00:00",
       "path": "entries/other/infobyte-faraday.md",
       "summary": "脆弱性データを集約・正規化し、管理者や分析担当者向けの可視化を提供するとREADMEに記載されています。コンソール出力を解釈するプラグインと、XML・JSONなど既存成果物を取り込むレポートプラグインがあり、80以上のツールに対応するとREADMEは述べています。"
+    },
+    {
+      "name": "Komga",
+      "genre": "other",
+      "url": "https://github.com/gotson/komga",
+      "repo": "gotson/komga",
+      "stars": 6946,
+      "forks": 451,
+      "open_issues": 22,
+      "size_kb": 88581,
+      "language": "Kotlin",
+      "created": "2019-08-08",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 36,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134637944862556391"
+      ],
+      "fetched_at": "2026-12-20T22:06:08.928339+00:00",
+      "path": "entries/other/gotson-komga.md",
+      "summary": "漫画・コミック・雑誌・電子書籍をWeb UIで閲覧できる。コレクションや読書リストの管理、メタデータ編集、重複検出、OPDS、Kobo・KOReader同期に対応するとREADMEに記載されている。"
     },
     {
       "name": "Pastel",
@@ -92474,6 +92693,37 @@
       "summary": "ピクセル単位の描画、塗りつぶし、図形、選択、レイヤーやグループの編集、アニメーションのプレビューやループ再生、タイルを使った作画に対応するとREADMEは説明しています。デスクトップとAndroidでRust製の編集エンジンを共有するとしています。"
     },
     {
+      "name": "Why JEPA and LeJEPA Can Fail at Every Global Optimum",
+      "genre": "other",
+      "url": "https://github.com/jsmy-CTH/why-jepa-can-fail",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はRoll-JEPAのロボット学習実装として紹介するが、対象READMEはJEPA・LeJEPAの数学的な不可能性結果と証明検査を説明している。 元投稿のRoll-JEPAロボット実装・成功率・GPU要件は対象READMEで確認できず、掲載内容から除外。ライセンスは不明。定理は特定の分布・損失・モデルクラスに限定され、一部の解析的議論は論文に依存する。再現性は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "jsmy-CTH/why-jepa-can-fail",
+      "stars": 26,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 1169,
+      "language": "Lean",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134633020338708696"
+      ],
+      "fetched_at": "2026-12-20T22:14:47.023082+00:00",
+      "path": "entries/other/jsmy-cth-why-jepa-can-fail.md",
+      "summary": "JEPA・LeJEPAの目的関数がタスク情報を失う最適解を持つ数学的な反例を調べられる。Lean 4の証明、Pythonによる数値検算、論文のLaTeXソースを収録。"
+    },
+    {
       "name": "AIPPT",
       "genre": "other",
       "url": "https://github.com/LRriver/AIPPT",
@@ -93844,6 +94094,35 @@
       "signup_required": false,
       "path": "models/other/169pi-alpie_seed.md",
       "summary": "Qwen3.5-9Bを基にしたAlpie_seed。OllamaとGGUF配布があり、紹介はSWE-Bench Verifiedのコーディング評価。"
+    },
+    {
+      "name": "2D Pixel Water Shader Kaplay",
+      "genre": "other",
+      "url": "https://github.com/zachaa2/2d-pixel-water-shader-kaplay",
+      "repo": "zachaa2/2d-pixel-water-shader-kaplay",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 35804,
+      "language": "GLSL",
+      "created": "2026-12-18",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 9,
+      "commits_90d": 9,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2134740624100450805"
+      ],
+      "fetched_at": "2026-12-20T22:10:54.506740+00:00",
+      "path": "entries/other/zachaa2-2d-pixel-water-shader-kaplay.md",
+      "summary": "Kaplay v4000のブラウザー描画向けに、ピクセル調の水シェーダーを利用できる。コースティクス2枚とノイズ4枚を同梱。簡略化されており、元のシェーダーの岸辺・泡の効果は含まれない。"
     },
     {
       "name": "AI Storage Map",
@@ -95881,6 +96160,37 @@
       "fetched_at": "2026-12-15T08:27:10.019543+00:00",
       "path": "models/other/aj-gonzalez-gemma-3-270m-it-heretic.md",
       "summary": "Gemma 3 270M ITを元に拒否動作を変更したテキスト生成モデル。モデルカードによると、Heretic 2.xのArbitrary-Rank AblationとTPEハイパーパラメータ探索で変更した。"
+    },
+    {
+      "name": "meow",
+      "genre": "other",
+      "url": "https://github.com/SachinyadavAug20/meow",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Neovimとの63/63ケース一致と127msの起動時間は作者の報告。独立実測は未確認。",
+      "repo": "SachinyadavAug20/meow",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 7274,
+      "language": "Rust",
+      "created": "2026-12-12",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 92,
+      "commits_90d": 92,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/samtagon38824/status/2134702007491657841"
+      ],
+      "fetched_at": "2026-12-20T22:16:58.890975+00:00",
+      "path": "entries/other/sachinyadavaug20-meow.md",
+      "summary": "Rust製のGPU描画GUIテキストエディタ。Vimモード、ファジーファイル検索、非同期ライブgrep、ミニマップ、テーマ変更、VS CodeのJSONテーマの読み込みを提供するとREADMEに記載。"
     },
     {
       "type": "model",
@@ -103375,6 +103685,22 @@
       "summary": "Irodori-TTS-v4.1-Small、Irodori-TTS-v4-Largeと各公式量子化版を使い、ComfyUIから日本語音声を生成します。テキストのみ、キャプション、参照音声、Speaker Inversionを組み合わせる6モードに対応。複数の参照音声の選択・順序指定、学習済みLoRAの適用、長文の分割"
     },
     {
+      "name": "26,435 numbers: how small a neural voice can get",
+      "genre": "tts-audio",
+      "url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/YTxscc4lOtBHTKy/status/2134632801068867890"
+      ],
+      "fetched_at": "2026-12-20T22:06:37.316069+00:00",
+      "path": "articles/2026-12-15-author-26-435-numbers-how-small-a-neural-voice-can-get.md"
+    },
+    {
       "name": "ACE Music",
       "genre": "tts-audio",
       "url": "https://acemusic.ai/",
@@ -103814,6 +104140,22 @@
       "risk_notes": "18+ / NSFWに関連する音声分類を含む。音声・露骨な題名は転載しない。コード・配布URLとMuse内保存/共有条件は未確認で、UI画像は再現性の証明ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-07",
       "path": "articles/2026-11-09-https-x.com-memuringo7544-status-2118972621866012726.md"
+    },
+    {
+      "name": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "genre": "tts-audio",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Fable5AINEWS/status/2134632918832300512"
+      ],
+      "fetched_at": "2026-12-20T22:15:38.958471+00:00",
+      "path": "articles/2026-12-16-author-pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live.md"
     },
     {
       "name": "Quantifying and Bridging the Spoken–Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis",
