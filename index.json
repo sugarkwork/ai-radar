@@ -1,5 +1,5 @@
 {
-  "count": 3876,
+  "count": 3886,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5981,6 +5981,37 @@
       "summary": "Blender向けのゲーム／リアルタイムコンテンツ用リギングフレームワークです。READMEによると、元のボーン名を変えず、元のボーン階層に変形ボーンを追加したりボーンを挿入したりせずにリグを生成します。IK/FKブレンディング、複数の顔を扱うリグ、制約付きメタボーンの結果と独自の結果とのブレンドに対応すると説明されて"
     },
     {
+      "name": "RIMKit",
+      "genre": "3d-motion",
+      "url": "https://github.com/tmjeong1103/RIMKit",
+      "repo": "tmjeong1103/RIMKit",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "具体的なインストール・実行手順とOS・実行環境の条件は、確認できたREADME本文では確認できません。実機での動作は未検証です。",
+      "stars": 114,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 1290380,
+      "created": "2026-08-10",
+      "updated": "2026-11-02",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 28,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/dextune/status/2122177845787230467"
+      ],
+      "fetched_at": "2026-12-20T19:13:49.627637+00:00",
+      "path": "entries/3d-motion/tmjeong1103-rimkit.md",
+      "summary": "公式READMEによると、RIMKitはSOMAの人間動作をヒューマノイド向け全身動作へ変換します。CoRe方式で接触を考慮したリターゲティングを行い、衝突の精緻化と接地を扱うと説明されています。17種類のロボットモデルに対応し、Kimodoの.npzまたはGEM-Xの.pt形式を入力できます。ブラウザー、コマンドライ"
+    },
+    {
       "name": "FBT Pods",
       "genre": "3d-motion",
       "url": "https://github.com/IROHAuwu/FBTPods",
@@ -6301,6 +6332,37 @@
       "fetched_at": "2026-12-14T20:40:54.845677+00:00",
       "path": "entries/3d-motion/toyxyz-toyxyz-motion-ai-tool.md",
       "summary": "BlenderでSOMAキャラクターのモーションを生成・編集し、完成したアニメーションをFBXとして書き出せる。公式READMEはKimodo、ARDY、MotionBricksを使用し、モーションブロック、ポーズキー、パス、コントロールレイヤーで編集すると説明している。Windows Companionがモデルをロー"
+    },
+    {
+      "name": "gvrm",
+      "genre": "3d-motion",
+      "url": "https://github.com/naruya/gvrm",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのフレームレート値は作者記載の測定結果で、独立検証はしていない。Unity・Unreal・Blender向けリーダーにはパッチが必要。Blender向けリーダーはGPL-3.0-or-laterで、リポジトリ全体のMIT表記とはライセンス範囲が異なる。",
+      "repo": "naruya/gvrm",
+      "stars": 62,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 3008,
+      "language": "TypeScript",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2134697083970191507"
+      ],
+      "fetched_at": "2026-12-20T19:19:25.655759+00:00",
+      "path": "entries/3d-motion/naruya-gvrm.md",
+      "summary": "Gaussian splatで構成したアバターを、VRM 1.0の人型スケルトンに沿って動かすための.gvrm形式とリーダー群。READMEはMixamoの.fbxまたは.vrmaモーションに対応すると説明している。three.js、Babylon.js、PlayCanvas、Unity、Unreal Engine、B"
     },
     {
       "name": "3d-animator-skill",
@@ -6666,6 +6728,37 @@
       "summary": "READMEによると、参照画像をもとに、画像を扱えるモデルがBlender Pythonコードを段階的に作成し、ヘッドレスBlenderで実行します。結果を複数方向からレンダリングして参照画像と比較し、その情報をモデルへ返して調整します。Web UIで生成過程を確認でき、生成後もチャットで変更を依頼できます。空間補助機"
     },
     {
+      "name": "Polymour",
+      "genre": "3d-motion",
+      "url": "https://github.com/xirtus/polymour",
+      "repo": "xirtus/polymour",
+      "license": "GPL-3.0",
+      "stars": 23,
+      "language": "Rust",
+      "created": "2026-11-16",
+      "updated": "2026-12-09",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 10632,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある機能・性能の説明は作者側の記述であり、独立した動作確認や性能測定は未確認。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/andreasxirtus/status/2134448336769863990"
+      ],
+      "fetched_at": "2026-12-20T19:11:11.700632+00:00",
+      "path": "entries/3d-motion/xirtus-polymour.md",
+      "summary": "公式READMEは、3Dモデリング、2D CADスケッチと押し出し・回転、リトポロジー、UV展開、PBRレイヤー塗装、プロシージャルVFX、破砕、GPUパストレーシングを機能として挙げている。また、ネイティブMCPサーバーの機能として、シーン操作、プレビュー描画、メッシュ検査、エクスポートなどのツールを列挙している。こ"
+    },
+    {
       "repo": "alton47/threejs-skills",
       "name": "Three.js AI Skills",
       "genre": "3d-motion",
@@ -6991,6 +7084,35 @@
       "fetched_at": "2026-12-12T01:19:10.047797+00:00",
       "path": "entries/3d-motion/jackdamnielzz-asset-forge.md",
       "summary": "READMEによると、AIから呼び出せる107個のコマンドを備え、ゲーム向けの小物・キャラクター・レベル素材などを作成する。3Dモデルから4方向または8方向のピクセルアート用スプライトシートを生成でき、Godot 4向けに衝突形状やアニメーション、SpriteFrames、TileSetsを出力するほか、.glb、.p"
+    },
+    {
+      "name": "NeDO Character Physics",
+      "genre": "3d-motion",
+      "url": "https://github.com/sanjiayi314/nedo-character-physics",
+      "repo": "sanjiayi314/nedo-character-physics",
+      "license": "Apache-2.0",
+      "stars": 13,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-20",
+      "forks": 1,
+      "open_issues": 8,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 16863,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2134650026341056557"
+      ],
+      "fetched_at": "2026-12-20T19:12:22.177325+00:00",
+      "path": "entries/3d-motion/sanjiayi314-nedo-character-physics.md",
+      "summary": "公式READMEによると、リグ付きキャラクターの柔らかい部位と衣服の相互作用を計算するBlenderアドオン。ソフト領域のケージと衝突用プロキシを作成し、硬さや減衰を調整できる。計算後の動きをAlembicまたはUSDで書き出す手順も記載されている。これらはREADMEの説明であり、独立した動作検証結果ではない。"
     },
     {
       "name": "ComfyUI-TP-Mldepthpro2",
@@ -14796,6 +14918,37 @@
       "summary": "READMEでは、Home Assistantプラグインについて、イベントバス上の状態変化への反応、REST API経由のデバイス操作、Home Assistant通知での応答を説明している。また、実験的なClaude Subscription DirectSDKプラグインは、公式Claude Code CLIを介して"
     },
     {
+      "name": "Hermes Voice",
+      "genre": "agent-framework",
+      "url": "https://github.com/majorminorlabs/hermes-voice",
+      "repo": "majorminorlabs/hermes-voice",
+      "license": "MIT",
+      "stars": 952,
+      "language": "Python",
+      "created": "2026-11-05",
+      "updated": "2026-12-11",
+      "forks": 74,
+      "open_issues": 21,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 48,
+      "size_kb": 808,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Echoの対応可否は型番と現在のFire OSビルドに依存します。READMEは、中古端末の更新済みファームウェアがアンロックを妨げる場合があるとして、購入前の確認を求めています。記載された構成や機能の実機での動作は独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122177873049997543"
+      ],
+      "fetched_at": "2026-12-20T19:13:35.718302+00:00",
+      "path": "entries/agent-framework/majorminorlabs-hermes-voice.md",
+      "summary": "公式READMEによると、Home Assistant Assistを介して、旧Amazon Echo上のecho-dot-assistからHermes Agentのプロフィールと音声で会話できます。Echo Showでは、認識された発話、回答の生成状況、使用中のツール、待機中のバックグラウンドタスクを画面に表示する構"
+    },
+    {
       "name": "AntiFox",
       "genre": "agent-framework",
       "url": "https://github.com/AntiFox-AI/antifox",
@@ -15767,6 +15920,37 @@
       "fetched_at": "2026-12-02T05:58:09.164291+00:00",
       "path": "entries/agent-framework/openai-openai-guardrails-python.md",
       "summary": "OpenAI Python クライアントや OpenAI Agents SDK に組み込むガードレールを提供します。READMEには、キーワード、競合他社名、モデレーション結果、URL、秘密情報、個人情報、参照資料との不一致、 jailbreak、プロンプトインジェクション、NSFWテキスト、トピック範囲外の入力、カス"
+    },
+    {
+      "name": "Parallax",
+      "genre": "agent-framework",
+      "url": "https://github.com/nickvasilescu/parallax",
+      "repo": "nickvasilescu/parallax",
+      "license": "MIT",
+      "stars": 269,
+      "language": "TypeScript",
+      "created": "2026-11-13",
+      "updated": "2026-11-19",
+      "forks": 186,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 16088,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとHermesエンジンはスタンドイン相手のエンドツーエンド試験のみで、実際のHermesエージェントでは未実行。投稿の「自分のHermesで動かせる」という紹介は、実機での動作確認済みを意味しない。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122177873049997543"
+      ],
+      "fetched_at": "2026-12-20T19:14:53.945390+00:00",
+      "path": "entries/agent-framework/nickvasilescu-parallax.md",
+      "summary": "画像・動画・音声・音楽の各スタジオ、コミュニティフィード、ライブラリ、開発者API、エージェントチャットを備えるWebアプリ。エージェントチャットはスタンドイン、組み込みエージェント、Hermesエージェントの各エンジンに対応する。Hermesエンジンでは、ParallaxがMCP経由でスタジオのツールをエージェントに"
     },
     {
       "name": "DSH OpenPencil",
@@ -40411,6 +40595,37 @@
       "summary": "公式READMEによると、TypeScriptで小道具、景色、エフェクト、リグ付きキャラクター、アイコン、HUD部品を作り、共通のカメラとライトでレンダリングして、PNGまたはJPEGのスプライトシートとatlas JSONに出力する。キャラクターのアニメーションにはイベント、ソケット、root motionを含められ"
     },
     {
+      "name": "Hermes Watch",
+      "genre": "coding-agent",
+      "url": "https://github.com/bruceleroyjr/hermes-watch",
+      "repo": "bruceleroyjr/hermes-watch",
+      "license": "MIT",
+      "stars": 32,
+      "language": "JavaScript",
+      "created": "2026-10-23",
+      "updated": "2026-10-25",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 14,
+      "size_kb": 261,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は承認後にアプリを閉じても結果がTelegramに送られると説明しているが、READMEはビルド結果のTelegram通知設定には触れる一方、承認後の動作を同じ形では説明していない。投稿のこの詳細はREADMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122177873049997543"
+      ],
+      "fetched_at": "2026-12-20T19:15:31.047831+00:00",
+      "path": "entries/coding-agent/bruceleroyjr-hermes-watch.md",
+      "summary": "READMEの説明では、Amazfit Active 2などのZepp OSウォッチから音声を録音し、PC側のWhisperで文字起こししてHermes Agentに質問する。回答は腕時計にテキストで表示され、音声読み上げを有効にすると音声でも再生される。Hermesの実行中に承認要求が発生した場合は、腕時計にAppr"
+    },
+    {
       "name": "Gatekeeper",
       "genre": "coding-agent",
       "url": "https://github.com/AgriciDaniel/gatekeeper",
@@ -51462,6 +51677,37 @@
       "fetched_at": "2026-12-19T11:07:48.543317+00:00",
       "path": "entries/link-asset/kuratlielia-uiarc.md",
       "summary": "READMEによると、Arcはアニメーションを組み込んだReactコンポーネントとページブロックのライブラリです。CSS Modulesとデザイントークンを使い、Motionによるアニメーション、キーボード操作への対応、各アニメーションのreduced motion経路を備えると説明されています。無料のオープンソース部"
+    },
+    {
+      "name": "Workout Guide",
+      "genre": "link-asset",
+      "url": "https://github.com/bryllim/workout-guide",
+      "repo": "bryllim/workout-guide",
+      "license": "MIT",
+      "stars": 1466,
+      "language": "Astro",
+      "created": "2026-08-24",
+      "updated": "2026-08-26",
+      "forks": 205,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 39859,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/Ryrenz/status/2122179105156141533"
+      ],
+      "fetched_at": "2026-12-20T19:18:43.887666+00:00",
+      "path": "entries/link-asset/bryllim-workout-guide.md",
+      "summary": "302種のエクササイズについて、一貫した3フレームのイラストを収録した、型付きでフレームワークに依存しないnpmパッケージです。READMEは、計906点の透明な512×512 SVGと、検索可能な静的ギャラリーを記載しています。getExercise、searchExercises、getAssetUrlの使用例が掲"
     },
     {
       "name": "AI Game DevTools (AI-GDT)",
@@ -90567,6 +90813,37 @@
       "summary": "Godot上でGDScriptによりピクセルエフェクトを生成し、PixelFXPlayer2Dで再生・一時停止・再開・シーク（解析型エフェクト）などを扱える。プリセット、パラメーター上書き、エディター内プレビュー、任意のキャッシュや事前生成にも対応するとREADMEに記載。CPUでピクセルを生成してテクスチャをGodo"
     },
     {
+      "name": "Pomelu",
+      "genre": "other",
+      "url": "https://github.com/ateymoori/pomelu",
+      "repo": "ateymoori/pomelu",
+      "license": "Apache-2.0",
+      "stars": 28,
+      "language": "Dart",
+      "created": "2026-10-26",
+      "updated": "2026-12-13",
+      "forks": 7,
+      "open_issues": 3,
+      "commits_30d": 61,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 77159,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122177873049997543"
+      ],
+      "fetched_at": "2026-12-20T19:15:21.941586+00:00",
+      "path": "entries/other/ateymoori-pomelu.md",
+      "summary": "Hermes Agentの各botとチャットし、回答やツールの動作状況を確認できる。質問・承認・秘密情報の入力、音声・写真・動画・ファイルの送受信に対応するとREADMEに記載。Bot Screenを使う場合はLinux gateway host側のセットアップが必要。"
+    },
+    {
       "name": "Sprite Pencil",
       "genre": "other",
       "url": "https://github.com/256Arts/Sprite-Pencil",
@@ -90778,6 +91055,37 @@
       "fetched_at": "2026-11-22T05:03:37.611458+00:00",
       "path": "entries/other/krush62-kpix.md",
       "summary": "READMEの説明によると、KPixは静止画とアニメーション向けのピクセルアートエディタです。インデックスカラーを使用し、パラメータからカラーパレットの色階調を生成します。描画ツール、色ランプに基づくシェーディング、参照・シェーディング・ディザリング・グリッド／遠近補助レイヤー、フレームごとの表示時間やオニオンスキンに"
+    },
+    {
+      "name": "Hermes Marketing Dashboard",
+      "genre": "other",
+      "url": "https://github.com/tonbistudio/hermes-marketing-dashboard",
+      "repo": "tonbistudio/hermes-marketing-dashboard",
+      "stars": 22,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 29,
+      "language": "Python",
+      "created": "2026-10-27",
+      "updated": "2026-10-27",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122177873049997543"
+      ],
+      "fetched_at": "2026-12-20T19:15:50.558912+00:00",
+      "path": "entries/other/tonbistudio-hermes-marketing-dashboard.md",
+      "summary": "作者のREADMEによると、マーケティングパッケージ内のファイルを読み、キャンペーン支出と上限、日別配信、配置・年齢・性別ごとの支出とクリック、承認状況、予算、実行ログを表示するHermesデスクトップアプリ用プラグインです。ページ上での再構築にも対応すると説明されています。READMEはデータを読み取って表示するもの"
     },
     {
       "name": "fishtanks",
