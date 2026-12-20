@@ -1,5 +1,5 @@
 {
-  "count": 3972,
+  "count": 3984,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37916,6 +37916,37 @@
       "summary": "READMEによると、AntigravityのStopイベントを監視し、最新のモデルステップの最終非空行に中断の署名があれば、問題となった語句をより安全な表現に言い換えて続行する指示を注入する。通常のタスク完了時は終了する。"
     },
     {
+      "name": "code-review-gate-skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/kyy-logs/code-review-gate-skill",
+      "repo": "kyy-logs/code-review-gate-skill",
+      "license": "MIT",
+      "stars": 528,
+      "language": "Python",
+      "created": "2026-10-29",
+      "updated": "2026-12-20",
+      "forks": 11,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 465,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文の星数は472、提供された計測値は528。取得時点の違いかは確認できないため、投稿の数値を現況として扱わない。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2120841656752590871"
+      ],
+      "fetched_at": "2026-12-20T23:21:24.659028+00:00",
+      "path": "entries/coding-agent/kyy-logs-code-review-gate-skill.md",
+      "summary": "差分、周辺ソース、テスト、プロジェクト規則を読み、behavior-review、test-coverage、repo-guard、impact-analysisの各プローブが個別のJSONを作成します。JSONからレポートとゲート判定を生成し、ソースの鮮度、必須プローブの失敗、未解決のhigh判定をマージ阻止条件にし"
+    },
+    {
       "name": "sakurai-skill",
       "genre": "coding-agent",
       "url": "https://github.com/kociden/sakurai-skill",
@@ -38431,6 +38462,35 @@
       "summary": "エージェント向けのデスクトップVMイメージを提供する。Arch Linux、XFCE、Google Chrome、ブラウザー操作用CLI、デスクトップ操作用CLI、音声環境などを含み、ブラウザー経由でデスクトップを表示できる。CIはイメージをGHCRに公開するとREADMEに記載されている。"
     },
     {
+      "name": "cracked",
+      "genre": "coding-agent",
+      "url": "https://github.com/nishant-Tiwari24/cracked",
+      "repo": "nishant-Tiwari24/cracked",
+      "license": "MIT",
+      "stars": 396,
+      "language": "TypeScript",
+      "created": "2026-11-06",
+      "updated": "2026-11-14",
+      "forks": 64,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 84,
+      "size_kb": 475,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2120841656752590871"
+      ],
+      "fetched_at": "2026-12-20T23:22:29.679923+00:00",
+      "path": "entries/coding-agent/nishant-tiwari24-cracked.md",
+      "summary": "READMEでは、Claude Code、Codex、Cursor、GitHub Copilot、Gemini CLI向けに、企業別の模擬DSA面接、隠しテストで採点するオンラインアセスメント、システム設計・HR面接、履歴書レビューとATSスコア、弱点に基づく準備計画を提供すると説明しています。これらはREADMEの機"
+    },
+    {
       "name": "Sign in with ChatGPT DevKit",
       "genre": "coding-agent",
       "url": "https://github.com/openai/sign-in-with-chatgpt-devkit",
@@ -38460,6 +38520,37 @@
       "fetched_at": "2026-11-23T12:35:21.133793+00:00",
       "path": "entries/coding-agent/openai-sign-in-with-chatgpt-devkit.md",
       "summary": "@siwc/localでローカルNode.jsプロセス上のサインイン、認証情報保存、アカウントプロフィール、モデル検出、Responsesのストリーミングを利用できる。@siwc/reactはサインイン、接続状態、ChatGPTプラン利用状況を表示するReactコンポーネントを提供する。macOS向けサンプルアプリPa"
+    },
+    {
+      "name": "better-skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/YTruman/better-skill",
+      "repo": "YTruman/better-skill",
+      "license": "MIT",
+      "stars": 379,
+      "language": "unknown",
+      "created": "2026-10-27",
+      "updated": "2026-11-04",
+      "forks": 30,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 3761,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「公式332スキルの監査」「96対85の比較」「約15分での監査」などはREADMEにある作者側の説明で、独立検証は未確認。READMEに記載のない実行条件や依存関係は不明。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2120841656752590871"
+      ],
+      "fetched_at": "2026-12-20T23:22:06.752029+00:00",
+      "path": "entries/coding-agent/ytruman-better-skill.md",
+      "summary": "READMEでは、Agent Skillの作成、監査、改善、比較を支援する標準として説明されている。監査では四層のP0/P1/P2スキャンとNot-To-Doチェックを行い、発見事項に証拠行番号と優先度を付けたレポートを作る。改善では監査レポートに紐づく対象を絞ったパッチと前後比較、比較では五つの指標による対照表を提示"
     },
     {
       "name": "v2",
@@ -44201,6 +44292,37 @@
       "fetched_at": "2026-12-03T00:20:55.012788+00:00",
       "path": "entries/eval/jasontitus-dsv41-loop-eval.md",
       "summary": "DeepSeek-V4.1-Flash-1017向けに、ループ推論アダプターを使った推論と評価を行うキット。READMEではApple Silicon向けsushiとNVIDIA CUDA向けvLLMの2経路、およびLiveCodeBench v6の問題セットを使う評価手順を案内している。ループ推論による品質・性能向上"
+    },
+    {
+      "name": "MagicQuant",
+      "genre": "eval",
+      "url": "https://github.com/magiccodingman/MagicQuant",
+      "repo": "magiccodingman/MagicQuant",
+      "license": "AGPL-3.0",
+      "stars": 55,
+      "language": "C#",
+      "created": "2025-12-02",
+      "updated": "2026-12-20",
+      "forks": 3,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5241,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとLinuxがキャンペーンでテストされたプラットフォームで、Windowsはビルド・回帰・CLIの自動チェックがある一方、Windowsでの全キャンペーンは未検証。対応状況はモデル、テンソル群マッピング、導入済みllama.cppツールチェーンに依存する。READMEは実機での本候補の動作確認を示すものではない。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2134763346738221274"
+      ],
+      "fetched_at": "2026-12-20T23:26:47.429912+00:00",
+      "path": "entries/eval/magiccodingman-magicquant.md",
+      "summary": "llama.cpp向けに、GGUF内の実際のテンソル割当を読み取り、互換性のある量子化レシピを組み合わせた混合精度候補を探索・測定する。サイズと出力分布の乖離（KLD）などの測定結果を比較し、モデルカード、測定結果、テンソルマップ、マニフェストを出力できる。README掲載の数値は既存キャンペーンの測定値であり、新たな"
     },
     {
       "name": "wsr: weight-space reading and programming",
@@ -62461,6 +62583,37 @@
       "summary": "ローカル環境でQwen3.8-27BとQwen4-35B-A3Bを推論するエンジン。ブラウザー上でチャット、会話の分岐、診断、ファイル添付、コード編集を行えるとREADMEは説明している。OpenAI互換API経由でCursor、Cline、Roo Code、Claude Code、Continueなどのツールにも接続"
     },
     {
+      "name": "MoEShift",
+      "genre": "model-serving",
+      "url": "https://github.com/davide-troiani/moeshift",
+      "repo": "davide-troiani/moeshift",
+      "license": "MIT",
+      "stars": 207,
+      "language": "C++",
+      "created": "2026-10-21",
+      "updated": "2026-12-19",
+      "forks": 15,
+      "open_issues": 13,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 65,
+      "size_kb": 45355,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマークはMoEShift 0.1.0-alpha.12、24 GB Apple M4 Proで各構成・プロンプト1回の実行。投稿本文だけでは実行環境や再現結果を独立に確認できない。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2134761635982307338"
+      ],
+      "fetched_at": "2026-12-20T23:26:53.068820+00:00",
+      "path": "entries/model-serving/davide-troiani-moeshift.md",
+      "summary": "Apple Silicon Macで、モデルのexpertを必要に応じてSSDから読み込む推論エンジン。公式READMEはQwen4-35B-A3B GSQ-RCO IQ3_XXSについて、6,071トークンのプロンプトでprefill 739.42 tok/s、decode 37.94 tok/s、ピークRAM 2."
+    },
+    {
       "name": "muse-inference",
       "genre": "model-serving",
       "url": "https://github.com/meta-models/muse-inference",
@@ -63293,6 +63446,37 @@
       "fetched_at": "2026-12-06T06:35:06.865416+00:00",
       "path": "entries/model-serving/hardenedlinux-sonicboom.md",
       "summary": "C++/CUDA製のネイティブ推論ランタイム。READMEはRTX 3050 8GBでのコード編集ベンチマークと、ホストメモリからエキスパートをストリーミングしてQwen3.6-35B-A3Bを動かす機能を説明している。性能値は作者による報告。"
+    },
+    {
+      "name": "Phollama",
+      "genre": "model-serving",
+      "url": "https://github.com/yuuichieguchi/Phollama",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "32 GB M1 Proでの速度・スワップ量は作者の報告。外部ストレージ構成やモデル形式による性能差は未確認。",
+      "repo": "yuuichieguchi/Phollama",
+      "stars": 40,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 28982,
+      "language": "C++",
+      "created": "2026-12-06",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2134770496214536339"
+      ],
+      "fetched_at": "2026-12-20T23:34:12.955497+00:00",
+      "path": "entries/model-serving/yuuichieguchi-phollama.md",
+      "summary": "C++20の単一実行ファイルでローカルLLMを実行する。ブラウザ・端末でのチャット、OpenAI・Anthropic互換API、モデル管理、永続KVキャッシュを提供する。対応形式はGGUF、対応SafeTensors、Ollama manifest、PHOTON形式。"
     },
     {
       "name": "strata-5090-4070",
@@ -64630,6 +64814,37 @@
       "last_release_at": "",
       "path": "entries/model-serving/andrewleech-ninfer-v100.md",
       "summary": "単一のNVIDIA GeForce RTX 5090またはTesla V100上で、明示的に登録されたQwenチェックポイントを推論するC++/CUDAエンジン。テキスト・画像・動画を含むプロンプトに対応し、ローカルCLIまたはOpenAI/Anthropic互換HTTP APIから利用できる。ランタイムは単一GPU・"
+    },
+    {
+      "name": "RadiSalt-MMAScout",
+      "genre": "model-serving",
+      "url": "https://github.com/matthewhale/RadiSalt-MMAScout",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "307–355 tok/s、672.6 tok/s、AIME 29/30 はREADMEの作者報告。独立した測定結果は未確認。元投稿の8エージェントという条件に対し、取得範囲ではREADMEは「8-bot race」と記載しており、同一条件かは不明。ライセンスは取得範囲からリポジトリ全体について確定できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "matthewhale/RadiSalt-MMAScout",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 86845,
+      "language": "C++",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 14,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2134759430227214370"
+      ],
+      "fetched_at": "2026-12-20T23:30:44.369072+00:00",
+      "path": "entries/model-serving/matthewhale-radisalt-mmascout.md",
+      "summary": "CUDA と AMD HIP の MoE 推論エンジンを C++20 の radisalt と Web コンソールで統合する。作者によると、NVIDIA 側では VRAM・固定ホスト RAM・NVMe に専門家重みを配置し、共有 KV キャッシュを利用する。"
     },
     {
       "name": "6block/GLM-5.3-Flash-GGUF",
@@ -74225,6 +74440,37 @@
       "summary": "配信サービスのストリームを動画プレーヤーへ渡します。READMEでは、標準の再生先としてVLCを挙げるほか、ストリームをファイルへ書き出す、ストリームのメタデータを読むといった出力方法も説明しています。"
     },
     {
+      "name": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "genre": "other",
+      "url": "https://github.com/the-shop/mitnc",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIのライセンス判定はunknown。READMEでは独自ライセンスMITNC-1.0とされ、OSI Open SourceおよびFSF Free Softwareには該当しないと説明されている。法的な有効性や適用範囲は未確認。投稿にある別リポジトリのファイアウォール機能は本リポジトリの機能として確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "the-shop/mitnc",
+      "stars": 11967,
+      "forks": 330,
+      "open_issues": 92,
+      "size_kb": 4,
+      "language": "unknown",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134731939605336418"
+      ],
+      "fetched_at": "2026-12-20T23:33:11.302183+00:00",
+      "path": "entries/other/the-shop-mitnc.md",
+      "summary": "MIT形式を基に、Anthropicとその関連組織・クローラー・学習評価パイプライン等を許諾対象から除外する独自ライセンスを自分の著作物に適用できる。READMEにはnpm、Cargo、Pythonのメタデータ設定例と、自前のサイト向けrobots.txt設定例もある。"
+    },
+    {
       "name": "SVG.js",
       "genre": "other",
       "url": "https://github.com/svgdotjs/svg.js",
@@ -78964,6 +79210,37 @@
       "fetched_at": "2026-12-16T15:25:42.245481+00:00",
       "path": "entries/other/blockscout-blockscout.md",
       "summary": "公式READMEによると、BlockscoutはEVMチェーンのトランザクションを検索し、アカウントと残高を閲覧し、スマートコントラクトを検証・操作できるブロックチェーンエクスプローラー。複数のEVMチェーン、L2、サイドチェーン、テストネットなどを対象としている。"
+    },
+    {
+      "name": "Awesome OSINT Arsenal",
+      "genre": "other",
+      "url": "https://github.com/rawfilejson/awesome-osint-arsenal",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "753以上のツールという数は作者の申告。全ツールが単一配布物に同梱されることはREADMEから確認できない。Arch・Manjaro・Fedora・RHELは部分対応、AndroidはTermux向けの一部機能とされる。",
+      "repo": "rawfilejson/awesome-osint-arsenal",
+      "stars": 4770,
+      "forks": 773,
+      "open_issues": 63,
+      "size_kb": 745,
+      "language": "Shell",
+      "created": "2026-04-12",
+      "updated": "2026-08-29",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2134728793009062017"
+      ],
+      "fetched_at": "2026-12-20T23:33:08.795879+00:00",
+      "path": "entries/other/rawfilejson-awesome-osint-arsenal.md",
+      "summary": "OSINT、脅威情報、防御、デジタルフォレンジックなどのツールと資料をカテゴリ別に参照できる。READMEは用途別の導入スクリプトを案内している。"
     },
     {
       "name": "BewlyCat",
@@ -87604,6 +87881,37 @@
       "summary": "第1〜11課のコードを比較し、ツール、権限、コンテキスト管理、Skills、MCP、子エージェント、計画、記憶を段階的に学べる。第12〜18課は既存エージェントの解説記事。"
     },
     {
+      "name": "Robotic",
+      "genre": "other",
+      "url": "https://github.com/LEXUGE/robotic",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは確認できず。既知の送信元のみが対象で、全通信の遮断は保証されない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "LEXUGE/robotic",
+      "stars": 593,
+      "forks": 41,
+      "open_issues": 3,
+      "size_kb": 0,
+      "language": "unknown",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134731939605336418"
+      ],
+      "fetched_at": "2026-12-20T23:33:02Z",
+      "path": "entries/other/lexuge-robotic.md",
+      "summary": "公開ASNとクローラー・サービスのアドレスを基にしたnftablesルールとCloudflare WAF用ルールを提供する。nftablesではホスト宛ての通信が対象で、転送通信は対象外。"
+    },
+    {
       "name": "PartCAD",
       "genre": "other",
       "url": "https://github.com/partcad/partcad",
@@ -95923,6 +96231,30 @@
       "fetched_at": "2026-12-15T08:00:00Z",
       "path": "models/other/krafton-raon-1-nano.md",
       "summary": "KRAFTONのモデルカードでは、Raon-1 nanoを指示追従、会話文脈の維持、ツール呼び出し向けの韓国語・英語対応モデルと説明している。密モデルで、主モデルは合計3.1Bパラメータ（うち層ごとの埋め込みが1.5B）、チェックポイントにはMTPモジュール55Mを含む。最大262,144トークンのコンテキスト長を掲げ"
+    },
+    {
+      "name": "Relic-Y2K-20B-Chat",
+      "genre": "other",
+      "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "model": "GeneralReasoning/Relic-Y2K-20B-Chat",
+      "license": "apache-2.0",
+      "downloads": 1697,
+      "likes": 313,
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "1999年以前のデータのみで事前学習したという説明と評価結果は配布者の報告で、独立には検証していない。利用可能な自然言語と日本語対応はモデルカードで確認できなかった。",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2134771291349815497"
+      ],
+      "fetched_at": "2026-12-20T23:24:33+00:00",
+      "path": "models/other/generalreasoning-relic-y2k-20b-chat.md",
+      "summary": "配布者は、1999年12月31日時点を知識の基準とする20Bの会話モデルと説明している。過去時点の情報を前提にした会話や予測を試せる。モデルカード掲載の評価は配布者独自の評価環境によるもので、同カードも一部の比較は公開値と直接比較できないとしている。"
     },
     {
       "type": "model",
@@ -111938,6 +112270,37 @@
       "fetched_at": "2026-11-16T23:13:20.717649+00:00",
       "path": "entries/video-gen/coldsilence507-householdermotionembedding-release.md",
       "summary": "参照動画からRAFTで光学フローを推定するか、事前計算したフロー場を入力して、FlowHouseholder変換で時間的に相関した初期ノイズを生成し、LoRAを適用したCogVideoX-5B-I2Vで動きに沿う動画を生成します。READMEの出力仕様は49フレーム、480×720、8 fpsです。"
+    },
+    {
+      "name": "AdMuse Video",
+      "genre": "video-gen",
+      "url": "https://github.com/Tencent/Admuse",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはコードをApache 2.0と表示しているが、LICENSE本文は未確認。62.3%の比較投票結果は作者の報告であり、独立検証は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Tencent/Admuse",
+      "stars": 8,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 121136,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2134756654252188121"
+      ],
+      "fetched_at": "2026-12-20T23:32:03.024407+00:00",
+      "path": "entries/video-gen/tencent-admuse.md",
+      "summary": "READMEによると、商品画像や参考広告を使い、広告動画と編集可能なプロジェクトを生成する。既存の広告を参考に商品、字幕、カット構成を変更する使い方を掲載。"
     },
     {
       "name": "remotion-ffmpeg-skill",
