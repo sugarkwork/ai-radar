@@ -1,5 +1,5 @@
 {
-  "count": 3929,
+  "count": 3941,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6620,6 +6620,35 @@
       "summary": "Dustを使い、短いテキストまたは同じ物体の1〜4枚の画像から、編集可能なPythonプログラム（sand3dプログラム）を生成する。ComfyUI拡張がプログラムを別プロセスで実行し、GLBを出力する。READMEによると、出力できるのは色とマテリアルを含むモデルで、画像テクスチャには対応しない。動物・人物・生物、大"
     },
     {
+      "name": "color-grade-ai",
+      "genre": "3d-motion",
+      "url": "https://github.com/isaacrowntree/color-grade-ai",
+      "repo": "isaacrowntree/color-grade-ai",
+      "stars": 52,
+      "forks": 5,
+      "open_issues": 1,
+      "size_kb": 8447,
+      "language": "Python",
+      "created": "2026-02-04",
+      "updated": "2026-12-05",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/FelpsCrypto/status/2120642379007057978"
+      ],
+      "fetched_at": "2026-12-20T21:38:03.929712+00:00",
+      "path": "entries/3d-motion/isaacrowntree-color-grade-ai.md",
+      "summary": "映像フレームを分析して補正用の .cube 3D LUTを生成する。参照画像に合わせたショット補正、クリップ全体のサンプリング、ブラウザでの補正プレビューとLUT書き出しにも対応すると作者は説明している。DaVinci ResolveとAdobe Premiere Proでの適用手順が掲載されている。"
+    },
+    {
       "type": "repo",
       "name": "Faltwerk",
       "genre": "3d-motion",
@@ -6850,6 +6879,37 @@
       "fetched_at": "2026-12-17T07:24:18.780167+00:00",
       "path": "entries/3d-motion/pharrowboy-blenderharness.md",
       "summary": "READMEによると、参照画像をもとに、画像を扱えるモデルがBlender Pythonコードを段階的に作成し、ヘッドレスBlenderで実行します。結果を複数方向からレンダリングして参照画像と比較し、その情報をモデルへ返して調整します。Web UIで生成過程を確認でき、生成後もチャットで変更を依頼できます。空間補助機"
+    },
+    {
+      "name": "open-fusion-mcp",
+      "genre": "3d-motion",
+      "url": "https://github.com/legionsound/open-fusion-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではmacOS（Apple Silicon）でのテストを記載。Windows対応は不明。掲載された性能値は作者による単一Macでの測定報告。投稿にあるFable 5.2、Real-ESRGAN、Depth Anything V2、RIFEとの連携はREADMEで確認できない。",
+      "repo": "legionsound/open-fusion-mcp",
+      "stars": 26,
+      "forks": 6,
+      "open_issues": 7,
+      "size_kb": 22976,
+      "language": "Python",
+      "created": "2026-09-29",
+      "updated": "2026-10-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 15,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/FelpsCrypto/status/2120642379007057978"
+      ],
+      "fetched_at": "2026-12-20T21:39:18.168369+00:00",
+      "path": "entries/3d-motion/legionsound-open-fusion-mcp.md",
+      "summary": "AIエージェントからDaVinci Resolve Fusionの編集可能なノードグラフを作成・更新し、タイトル、UIアニメーション、複数シーンを構築する。READMEによれば、シーン生成、キーフレーム操作、フレーム描画、コンタクトシート、書き込み結果の読み戻しに対応する。"
     },
     {
       "name": "Polymour",
@@ -22626,6 +22686,23 @@
       ],
       "fetched_at": "2026-11-13T00:16:57+00:00",
       "path": "articles/2026-11-12-aiwarper-h3-image.md"
+    },
+    {
+      "name": "Hackers Could Exploit MCP Server Supply Chain Weaknesses to Steal API Keys and Administrator Credentials",
+      "genre": "article",
+      "url": "https://cybersecuritynews.com/hackers-could-exploit-mcp-server/",
+      "published": "2026-11-11",
+      "author": "Tushar Subhra Dutta",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/luckyland/status/2120650876771819985"
+      ],
+      "fetched_at": "2026-12-20T21:48:08.765535+00:00",
+      "path": "articles/2026-11-11-tushar-subhra-dutta-hackers-could-exploit-mcp-server-supply-chain-weaknesses-to-steal-api-keys-and-a.md"
     },
     {
       "name": "Harness adapters: Safe RL for efficient agentic development",
@@ -58229,6 +58306,37 @@
       "summary": "公式READMEによると、公開X投稿の本文（長文を含む）、メディア、閲覧数、返信、スレッド、ユーザーの最近の投稿、メディア付き投稿、プロフィール、フォロワー・フォロー、トレンド、投稿・ユーザー検索、複数URLの一括読み取りに対応する。Agent Skill、MCP server、CLIとして利用する構成が記載されている"
     },
     {
+      "name": "TDMCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/TouchDesigner/TDMCP",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開ベータのためインターフェースは変更されうる。投稿にあるFable 5.2との連携やReal-ESRGAN等の統合はREADMEでは確認できない。Shared Use Licenseは商用利用と改変を認める一方、TDMCP自体の製品としての再配布を制限する。 GitHub APIでライセンスを確認できていません。",
+      "repo": "TouchDesigner/TDMCP",
+      "stars": 173,
+      "forks": 8,
+      "open_issues": 9,
+      "size_kb": 6945,
+      "language": "JavaScript",
+      "created": "2026-09-21",
+      "updated": "2026-12-11",
+      "archived": false,
+      "commits_30d": 7,
+      "commits_90d": 25,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/FelpsCrypto/status/2120642379007057978"
+      ],
+      "fetched_at": "2026-12-20T21:37:06.776529+00:00",
+      "path": "entries/mcp-server/touchdesigner-tdmcp.md",
+      "summary": "AIエージェントからオペレーターの作成・接続、パラメーター設定、DAT・GLSL編集、出力画像の取得、エラーやcook時間の調査ができると作者は説明する。変更はUndo履歴に入り、削除前の確認も設定できる。"
+    },
+    {
       "name": "rust-docs-mcp",
       "genre": "mcp-server",
       "url": "https://github.com/snowmead/rust-docs-mcp",
@@ -58696,6 +58804,37 @@
       "summary": "Blenderの開いているシーンをAIエージェントから確認・更新する。シーンやオブジェクトの生成、選択オブジェクトやEdit Modeで選択したメッシュ要素の編集、参照画像・ビューポートのスケッチ・対象領域の指定、マテリアルやライティング、カメラ、モディファイア、Geometry Nodes、アニメーション、レンダーの"
     },
     {
+      "name": "rive-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/ODU33104/rive-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README冒頭では改変・フォーク・再配布に著者の事前書面許可が必要とされる。LICENSE本文は未確認。機能と品質は著者の説明に基づく。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ODU33104/rive-mcp",
+      "stars": 40,
+      "forks": 7,
+      "open_issues": 41,
+      "size_kb": 48028,
+      "language": "TypeScript",
+      "created": "2026-07-17",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/FelpsCrypto/status/2120642379007057978"
+      ],
+      "fetched_at": "2026-12-20T21:37:59.527032+00:00",
+      "path": "entries/mcp-server/odu33104-rive-mcp.md",
+      "summary": "ClaudeなどのMCPクライアントから.rivファイルを生成・編集・検査・描画できる。ローカルStudioではテンプレートの色や速度の変更、状態機械の操作、プレビュー、書き出しを提供する。"
+    },
+    {
       "name": "cratesio-mcp",
       "genre": "mcp-server",
       "url": "https://github.com/joshrotenberg/cratesio-mcp",
@@ -58725,6 +58864,37 @@
       "fetched_at": "2026-12-10T23:45:16.160449+00:00",
       "path": "entries/mcp-server/joshrotenberg-cratesio-mcp.md",
       "summary": "crates.io向けのMCPサーバー。READMEはcrate検索、crate・バージョン情報、README・docs参照、Featureと依存関係の確認、逆依存、OSV.devデータベースを使った依存監査、ダウンロード統計など29ツールを掲載している。また、約46エンドポイントを扱う依存の軽いcrates.io A"
+    },
+    {
+      "name": "Kdenlive MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/AMMIROSOH/Kdenlive-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開プレビュー版。ローカルAI解析は未実装。元投稿のFable 5.2を中心とする構成と本リポジトリの連携はREADMEでは確認できない。",
+      "repo": "AMMIROSOH/Kdenlive-mcp",
+      "stars": 25,
+      "forks": 1,
+      "open_issues": 4,
+      "size_kb": 304,
+      "language": "TypeScript",
+      "created": "2026-06-21",
+      "updated": "2026-09-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/FelpsCrypto/status/2120642379007057978"
+      ],
+      "fetched_at": "2026-12-20T21:39:08.350905+00:00",
+      "path": "entries/mcp-server/ammirosoh-kdenlive-mcp.md",
+      "summary": "MCP経由でタイムライン編集、字幕・エフェクト・遷移の操作、プレビューと書き出しを管理する。出力の音声同期、音量、黒画面、静止画面などを検査する。Kdenlive 26.04.xおよびOTIO 0.18.1への編集可能なエクスポートを説明している。ローカルAI解析は予定段階。"
     },
     {
       "name": "PixelDraw",
@@ -60584,6 +60754,37 @@
       "last_release_at": "2026-10-06",
       "path": "entries/model-serving/lightseekorg-tokenspeed.md",
       "summary": "モデルをGPUで動かしOpenAI互換APIで提供する。"
+    },
+    {
+      "name": "Halo",
+      "genre": "model-serving",
+      "url": "https://github.com/whitecircle/halo",
+      "repo": "whitecircle/halo",
+      "license": "unknown",
+      "stars": 2756,
+      "language": "Python",
+      "created": "2026-08-26",
+      "updated": "2026-12-15",
+      "forks": 1421,
+      "open_issues": 55,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 72149,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のQwen3-4B追加学習時の7.9GiBという値は添付READMEでは確認できない。ライセンスの詳細は不明。最短インストール手順は添付READMEが途中で切れているため確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2134644237018804714"
+      ],
+      "fetched_at": "2026-12-20T21:49:39.237352+00:00",
+      "path": "entries/model-serving/whitecircle-halo.md",
+      "summary": "READMEによると、事前学習、SFT、選好最適化、蒸留、非同期マルチターンRLに対応する。Hugging Faceモデルに並列化を適用し、標準のSafeTensorsチェックポイントを使用する。"
     },
     {
       "name": "Atomic Chat",
@@ -92319,6 +92520,37 @@
       "summary": "READMEでは、Gmail、Calendar、Drive、Docs、Sheets、Contactsのサイドバーと、Gmail・Calendar・Driveをまたぐ検索を説明しています。Hermesから同じサービス群を操作する40個のツールも記載されています。添付・ダウンロードなど未実装の機能もREADMEに列挙されて"
     },
     {
+      "name": "VibeTextureDesigner",
+      "genre": "other",
+      "url": "https://github.com/ViniCortez/VibeTextureDesigner",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "依存パッケージの詳細と完全なインストール手順は取得範囲では確認できない。品質やチェック結果は作者の報告に基づき、独立検証は未実施。",
+      "repo": "ViniCortez/VibeTextureDesigner",
+      "stars": 16,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 45666,
+      "language": "Python",
+      "created": "2026-12-13",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 31,
+      "commits_90d": 31,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/CY160909/status/2134639634462257578"
+      ],
+      "fetched_at": "2026-12-20T21:49:12.962260+00:00",
+      "path": "entries/other/vinicortez-vibetexturedesigner.md",
+      "summary": "3Dモデルに対し、JSONレシピで素材レイヤーとマスクを指定し、ベースカラー、粗さ、金属度、16ビット高さ、OpenGL法線、ORMマップを生成する。READMEではターンテーブルGIFのプレビューも紹介している。"
+    },
+    {
       "name": "FossFLOW",
       "genre": "other",
       "url": "https://github.com/Grujowmi/FossFlow",
@@ -101961,6 +102193,35 @@
       "summary": "ポートレートと生成音声から、音声に同期したアバター動画を生成します。READMEではクラウドGPUまたは自前GPUでの利用、内蔵ビューアーやReact・Web Components、Python/Node対応を説明しています。"
     },
     {
+      "name": "Mirli",
+      "genre": "tts-audio",
+      "url": "https://github.com/mirli-ai/soundbox",
+      "repo": "mirli-ai/soundbox",
+      "stars": 427,
+      "forks": 41,
+      "open_issues": 8,
+      "size_kb": 649817,
+      "language": "TypeScript",
+      "created": "2026-10-13",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2134639995927548055"
+      ],
+      "fetched_at": "2026-12-20T21:48:47.206680+00:00",
+      "path": "entries/tts-audio/mirli-ai-soundbox.md",
+      "summary": "READMEによると、効果音・環境音をWAVで生成し、音楽生成、音声合成、声の複製、マルチトラック編集も行える。49のMCPツールを提供。保存時に無音・クリッピング・過大レベルを検査し、不良テイクは新しいシードで一度再生成する。再失敗時はラベル付きで保存する。実用性・再現性は未検証。"
+    },
+    {
       "name": "speech.cpp",
       "genre": "tts-audio",
       "url": "https://github.com/nyosegawa/speech.cpp",
@@ -102508,6 +102769,37 @@
       "summary": "Scylla's Bandの音声・歌唱モデルをC API、Python、iPhone/Android等から利用するランタイム。"
     },
     {
+      "name": "LiquidLilly-stack",
+      "genre": "tts-audio",
+      "url": "https://github.com/mahiatlinux/LiquidLilly-stack",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験段階。短い挨拶の聞き逃し、質問の繰り返し、語尾の欠落が起こり得る。自然言語の対応範囲と日本語対応はREADMEでは不明。モデルの利用条件は別途確認が必要。",
+      "repo": "mahiatlinux/LiquidLilly-stack",
+      "stars": 24,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 153,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2134644742927622309"
+      ],
+      "fetched_at": "2026-12-20T21:48:17.712147+00:00",
+      "path": "entries/tts-audio/mahiatlinux-liquidlilly-stack.md",
+      "summary": "ローカルのブラウザーで音声通話を行う。作者によれば、応答中の割り込みや同時発話に対応する。INT8版と通常版を選択できる。録音は保存せず、同時通話は1件。セットアップ後はオフライン実行できると説明されている。"
+    },
+    {
       "name": "React AI Voice Avatar",
       "genre": "tts-audio",
       "url": "https://github.com/927tanmay/react-ai-voice-avatar",
@@ -102981,6 +103273,30 @@
       "fetched_at": "2026-12-15T08:35:08Z",
       "path": "models/tts-audio/lsm571-lara-gen.md",
       "summary": "モデルカードは、arousal（覚醒度）とvalence（感情価）を1〜9の連続値で指定して音楽を生成するモデルとして説明している。入力値は(arousal, valence)の順で、(x-5)/4により正規化される。カード記載の実行例はarousal 7.4、valence 5.8。著者らの論文も連続valence–"
+    },
+    {
+      "name": "LiquidLilly1-INT8",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/mahiatlinux/LiquidLilly1-INT8",
+      "model": "mahiatlinux/LiquidLilly1-INT8",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル個別の利用規約はHugging Faceから取得できず詳細不明。対応自然言語は一次資料で確認できず不明。",
+      "downloads": 0,
+      "likes": 3,
+      "created": "2026-12-19",
+      "updated": "2026-12-20",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2134644742927622309"
+      ],
+      "fetched_at": "2026-12-20T21:48:22Z",
+      "path": "models/tts-audio/mahiatlinux-liquidlilly1-int8.md",
+      "summary": "作者のREADMEによると、音声入力と再生済み音声を80msごとに処理し、発話中の割り込みに対応する。独立した文字起こしサービスは使用しない。短い挨拶の取りこぼし、質問の反復、語尾の欠落が起こり得る。"
     },
     {
       "name": "M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction",
@@ -111639,6 +111955,30 @@
       "fetched_at": "2026-12-15T08:26:50.975695+00:00",
       "path": "models/video-gen/colinb83-magi-2-preview-nvfp4.md",
       "summary": "MAGI-2-previewの動画生成モデルをNVFP4形式の重みで利用できます。READMEによるとComfyUI用ファイルがあり、テキストからの動画生成、画像を使った動画生成、音声・動画の個別ガイダンスに対応するワークフローがノードパック側に用意されています。モデル作者はRTX PRO 6000 Blackwell"
+    },
+    {
+      "name": "MiniMax H3 Mixed NVFP4 3-Step Fused",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/EveX3X/Minimax-H3-mixed-nvfp4-3step-fused",
+      "license": "不明",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスと利用制限は確認できず不明。RTX 30/40シリーズの動作は作者の見込みで、機種別の動作保証や最低VRAM・RAMは不明。unverified（実用・再現性未確認）。",
+      "model": "EveX3X/Minimax-H3-mixed-nvfp4-3step-fused",
+      "downloads": 0,
+      "likes": 8,
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2134656682580177321"
+      ],
+      "fetched_at": "2026-12-20T21:43:28Z",
+      "path": "models/video-gen/evex3x-minimax-h3-mixed-nvfp4-3step-fused.md",
+      "summary": "作者は3ステップの混合モデルとして公開し、RTX 5050で単一パスの動画生成を行ったと報告している。"
     },
     {
       "name": "MiniMax H3 Temporal Upscaler 4x V2",
