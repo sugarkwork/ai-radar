@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3807 件 — リポジトリ 2678, リンク集 170, 記事 651, モデル 292, プロンプト 16 / ⚑ 要確認 3332 件
+収録 3813 件 — リポジトリ 2679, リンク集 171, 記事 651, モデル 296, プロンプト 16 / ⚑ 要確認 3337 件
 
-## リポジトリ（2678）
+## リポジトリ（2679）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（819）
+### その他（820）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -577,6 +577,7 @@
 | [xeokit-sdk](entries/other/xeokit-xeokit-sdk.md) ⚑ | 971 | 336 | 週次 | 6 | 2026-12-07 | 2026-12-13 | 2026-12-20 | AGPL-3.0 |
 | [OpenGlobus](entries/other/openglobus-openglobus.md) ⚑ | 967 | 136 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-20 | Apache-2.0 |
 | [MAVSDK](entries/other/mavlink-mavsdk.md) ⚑ | 966 | 665 | 毎日 | 37 | 2026-11-24 | 2026-11-25 | 2026-12-20 | BSD-3-Clause |
+| [Cling](entries/other/fuzzyideas-cling.md) ⚑ | 958 | 41 | 月次 | 0 | 2026-12-17 | 2026-12-20 | 2026-12-20 | GPL-3.0 |
 | [KiCad Routing Tools](entries/other/drandyhaas-kicadroutingtools.md) ⚑ | 958 | 148 | 毎日 | 100+ | 2026-12-12 | 2026-12-12 | 2026-12-20 | MIT |
 | [MacCheck 验机宝](entries/other/andyhuo520-maccheck.md) ⚑ | 956 | 89 | 停滞 | 0 | 2026-10-27 | 2026-12-15 | 2026-12-20 | unknown |
 | [NSGo](entries/other/nsgo-dev-nsgo.md) ⚑ | 942 | 66 | 毎日 | 100+ | 2026-12-03 | 2026-12-03 | 2026-12-20 | unknown |
@@ -2837,7 +2838,7 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（170）
+## リンク集（171）
 
 ### リンク（サービス・ツール）（47）
 
@@ -2936,12 +2937,14 @@
 - **[智谱 AutoClaw](links/link-service/autoclaw.zhipuai.cn-autoclaw.md)** ⚑  freemium
   - 智谱のAutoClaw公式サービスページ。製品情報とダウンロード先を案内する。
 
-### リンク（素材・アイコン・3D）（26）
+### リンク（素材・アイコン・3D）（27）
 
 - **[AI Camera Movements（カメラワーク46種のプロンプト）](links/link-asset/aicameramovements-com.md)**  free / aicameramovements.com
   - AI 動画の「カメラが止まって見える」問題を、動きの名前と定型プロンプトで解決する。動きの違いを並べて比較してから選べる。
 - **[Cold Email (marketingskills)](links/link-asset/github.com-cold-email-marketingskills.md)** ⚑  free / coreyhaines31
   - コールドメールの件名・本文・フォロー・配信ドメイン設定・LinkedIn/電話を含むマルチチャネル手順・返信分類を1つのSkillにまとめたもの。
+- **[DeepSeek-R1 Collection](links/link-asset/huggingface.co-deepseek-r1-collection.md)** ⚑  free
+  - DeepSeek-R1シリーズのモデルをまとめて探すためのコレクション。
 - **[DesignBookmark Motion](links/link-asset/designbookmark.com-designbookmark-motion.md)** ⚑  freemium
   - Webやアプリの画面に使えるアニメーション付きUIコンポーネントを探し、プレビューやコード、エージェント向けプロンプトを利用するためのライブラリ。
 - **[DigiLibraries](links/link-asset/digilibraries.com-digilibraries.md)** ⚑  free
@@ -3230,9 +3233,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（292）
+## モデル（296）
 
-### モデル推論・配信（105）
+### モデル推論・配信（106）
 
 - **[6block/GLM-5.3-Flash-GGUF](models/model-serving/6block-glm-5.3-flash-gguf.md)** ⚑
   - GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。
@@ -3344,6 +3347,8 @@
   - 配布者の説明では、Muse Glimmer 1.5 30Bの実行時にllama.cppから制御ベクトルを適用し、モデル重みを変更せずに残差ストリームから拒否方向を射影除去する。強度や適用レイヤー範囲を指定できる。
 - **[Muse-Spark-Open-816B-A42B-GGUF](models/model-serving/unsloth-muse-spark-open-816b-a42b-gguf.md)** ⚑
   - Unslothのモデルカードは、816B総パラメータ・約42BアクティブのMoEモデルで、テキスト・画像・動画・音声を入力しテキストを出力、最大1Mトークンのコンテキストに対応すると説明している。カードはローカルでのllama.cpp、Transformers、vLLM、SGLang等の利用手順を掲載している。
+- **[NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB GGUF](models/model-serving/nvidia-nvidia-nemotron-3.5-bolt-74b-a9b-24gb-gguf.md)**
+  - NVIDIAのモデルカードによると、テキスト・画像・動画を入力してテキストを出力する74Bパラメータ（9B active）の視覚言語モデル。ローカルのエージェント用途、ツール呼び出し、ウェブ閲覧、ターミナル操作向けと説明されている。ネイティブ2-bit量子化のGGUFで、最大コンテキスト長は最大256K tokens。
 - **[NVIDIA Nemotron 3.5 Bolt 74B-A9B GGUF（Unsloth量子化版）](models/model-serving/unsloth-nvidia-nemotron-3.5-bolt-74b-a9b-gguf.md)** ⚑
   - 配布ページは74B総パラメータ・9Bアクティブの視覚言語モデルとして紹介し、テキスト・画像・動画入力とテキスト出力、ツール呼び出しを記載している。Unslothのガイドにはllama.cppでGGUFを使い、テキスト、画像、動画を扱う手順がある。これらは提供者の説明であり、独立した性能測定ではない。
 - **[NVIDIA Nemotron 3.5 Bolt E4B GGUF](models/model-serving/unsloth-nvidia-nemotron-3.5-bolt-e4b-gguf.md)** ⚑
@@ -3445,7 +3450,7 @@
 - **[unsloth/Qwen3.8-Flash-Next-GGUF](models/model-serving/unsloth-qwen3.8-flash-next-gguf.md)** ⚑  free / unsloth
   - Qwen3.8-Flash-NextのUnsloth配布GGUF量子化群。紹介対象のUD-IQ2_XSは3分割で約70.6GiB。
 
-### その他（63）
+### その他（65）
 
 - **[169Pi/Alpie_seed](models/other/169pi-alpie_seed.md)** ⚑  free / 169Pi
   - Qwen3.5-9Bを基にしたAlpie_seed。OllamaとGGUF配布があり、紹介はSWE-Bench Verifiedのコーディング評価。
@@ -3489,6 +3494,10 @@
   - Qwen/Qwen3.8-27Bをベースに配布者がabliterationを適用したGGUFモデル。モデルカードは画像・テキスト入力のタスク情報を掲載し、安全フィルタリングが低減されたモデルとして説明している。これは配布者の説明であり、効果を独立検証した結果ではない。
 - **[Hy-MT3-30B-A3B GGUF](models/other/xylolabs-hy-mt3-30b-a3b-gguf.md)** ⚑
   - Tencent Hy-MT3-30B-A3BをGGUF形式で量子化したファイルを、CUDA・Metal・CPU向けのllama.cppで利用できる。配布者のページには複数の量子化版とファイルサイズが掲載されている。
+- **[Hy3-GGUF (AngelSlim)](models/other/angelslim-hy3-gguf.md)** ⚑
+  - TencentのHy3を低ビット量子化したGGUFモデルを配布する。モデルカードにはllama.cppでのローカル推論サーバー起動とCLI実行、vLLMでのサーバー起動例がある。配布者はMTP自己投機デコーディング対応版も収録すると説明している。
+- **[Hy4-preview-GGUF](models/other/angelslim-hy4-preview-gguf.md)** ⚑
+  - 配布者は、Tencent Hy4-previewをGGUF形式に量子化したQ4_K_M、UD-IQ1_M、STQ1_0の3種を掲載している。用途としてローカル推論を案内し、Q4_K_Mを標準的な選択肢として説明している。
 - **[InfiX-V1-base](models/other/infix-ai-infix-v1-base.md)** ⚑
   - InfiX公式モデルカードは、本モデルをInfiX-V1の事前学習済みベースモデルと説明し、継続事前学習、ドメイン適応、事後学習の研究用途を挙げています。Transformers、vLLM、SGLangを使うロードまたはサービング手順が掲載されています。
 - **[Inkling 2 Small (NVFP4)](models/other/thinkingmachines-inkling-2-small.md)** ⚑
@@ -3772,7 +3781,7 @@
 - **[facebook/sam-3d-body-dinov3](models/3d-motion/facebook-sam-3d-body-dinov3.md)** ⚑  free / facebook
   - SAM3D BodyのDINOv3系重み。単画像の体・足・手を含む人体メッシュ推定に用いる。
 
-### コーディングエージェント（14）
+### コーディングエージェント（15）
 
 - **[Amazon Ergo](models/coding-agent/amazon-fmr-ergo.md)** ⚑
   - Amazon FMRはErgoをソフトウェア開発とエージェント型ワークフロー向けのオープンウェイト言語モデルと説明している。総パラメータ1.1兆、トークンあたり有効パラメータ550億のMoEで、コンテキスト長は1,048,576トークン、最大出力は131,072トークン。モデルカードには、画像・スクリーンショット・図表
@@ -3800,6 +3809,8 @@
   - 公式モデルカードは、本モデルをllama.cpp向けのNVFP4 GGUFとして掲載し、コーディングエージェント用途、画像入力用vision projector、推測デコード用DSpark draftを説明しています。ツール定義を与えたエージェントループで利用でき、ツールがなければテキストで応答すると記載されています。
 - **[Voltron-1.1 Mini](models/coding-agent/akahsizrr-voltron-1.1-mini.md)** ⚑
   - 配布者は、数学・オリンピック問題、Pythonおよび競技プログラミング、指示追従向けのモデルと説明している。モデルカードにはAIME 2026、HumanEval、LiveCodeBench、IFEval、GPQA Diamondの評価値が掲載されている。これらは配布者の報告値で、独立検証結果ではない。
+- **[Xiaomi MiMo-V2.6-Distill-Qwen-9B](models/coding-agent/xiaomimimo-mimo-v2.6-distill-qwen-9b.md)** ⚑
+  - 公式モデルカードでは、コーディング、汎用エージェントタスク、ビジュアルコーディング、サイバーセキュリティを扱う9Bモデルと説明されている。これは配布者による説明。カード掲載の評価値も配布者が技術報告書に基づいて示したもので、独立実測として確認したものではない。
 - **[webAI TwIL-8B](models/coding-agent/webai-official-twil-8b.md)** ⚑
   - 配布元のモデルカードは、数学、コード、指示追従向けの8.8Bテキスト生成・推論モデルと説明している。balancedとverboseの2種類があり、balancedは短めの推論、verboseは難しい問題で長めに推論する用途として案内されている。性能値は配布元の評価であり、GGUF版は評価に使われたbf16重みと小さな
 
@@ -5933,6 +5944,7 @@
 - [Tess-4.5-26B-A3B-GGUF](models/coding-agent/migtissera-tess-4.5-26b-a3b-gguf.md) — unverified / SWE-Bench Pro v2 Hard 82.4%とLongBench v2 67.2%は、カードの注記ではGGUF自体の独立評価ではなく、マージ済みチェックポイントでの測定値です。ベンチマーク手法と個別の結果はリンク先のモデルカード参照とされており、この確認では詳細条件や独立再現を確認していません。性能値は作者・配布者の報告として扱ってください。実用上の性能と再現性は未確認です。
 - [Turn Inspector](links/coding-agent/aitmpl.com-turn-inspector.md) — unverified / 確認できたこと: aitmpl.com の製品ページ（HTTP 200）に仕様・オプション・導入コマンド・バージョン要件が記載され、配布リポジトリの README と一致する。デモ動画を取得してフレームを確認し、右側ペインに「Context window 58.5k / 1.0M 6%」と system / earlier / new / output の内訳バー、#1 answer 54.1k / #2 1x Read 54.2k / #3 answer 58.5k のようなターン行が実際に映っていることを目視確認した。未確認のこと: トークン削減などの効果数値は存在せず、著者の「重くなった原因を勘で探さずに済む」という主張のみ。Claude Desktop のサイドパネル表示とバージョン範囲（2.1.287+ で既定有効、2.1.259〜2.1.286 は環境変数が必要）はドキュメント記述のみで、当環境では実機検証していない。本 Mod は表示・観測専用でコンテキストを減らす機能はない。
 - [Voltron-1.1 Mini](models/coding-agent/akahsizrr-voltron-1.1-mini.md) — unverified / 実機での動作・必要VRAMは未確認。モデルカードは`trust_remote_code=True`を指定する手順を示している。ベンチマーク値は配布者による評価報告で、独立実測ではない。
+- [Xiaomi MiMo-V2.6-Distill-Qwen-9B](models/coding-agent/xiaomimimo-mimo-v2.6-distill-qwen-9b.md) — unverified / 公式モデルカードには必要なGPUメモリなどの最低ハードウェア要件と、利用者が入力・出力に使える自然言語の対応範囲が明記されていない。実用性・再現性は未確認。
 - [grok-x](entries/coding-agent/stat-guy-grok-x.md) — unverified / READMEはGrok-nativeとClaude Codeの両方を記載していますが、利用できる機能は実行環境や指定ツールに依存します。 GitHub APIでライセンスを確認できていません。
 - [webAI TwIL-8B](models/coding-agent/webai-official-twil-8b.md) — unverified / カード記載の評価は配布元によるもので、競合モデルの数値には公表値を再実行せず引用したものが含まれる。評価注記では競合比較を方向性の参考として扱うよう記載されている。カード上の言語はEnglish。
 - [Langfuse](entries/eval/langfuse-langfuse.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -6195,6 +6207,7 @@
 - [AI Security Training: Hands-On Labs, Tools and Courses for LLM and Agent Security](entries/link-asset/pwnedlabs-ai-security-labs.md) — unverified / 個々のリンク先の提供状況、現在の料金や内容はREADMEだけでは確認していません。READMEは「現在の日程と料金は各提供元で確認」と案内しています。
 - [Pixel Atlas](entries/link-asset/polang233-pixel-atlas.md) — unverified / 公開READMEには作業中と記載。実行時にはリポジトリに含まれない約340 MBのアトラスを生成する必要がある。スプライトの利用時は、READMEが説明するKrea 2のライセンス・利用規約と既存キャラクター等への類似に留意。
 - [Cold Email (marketingskills)](links/link-asset/github.com-cold-email-marketingskills.md) — unverified / 投稿は『全自動のコールドメール』と宣伝するが、SKILL.mdは文面・フォロー・配信ドメイン設定・返信分類のガイドで、送信基盤やリード抽出は含まず、Instantly等の外部ツールと別Skill（prospecting）に依存する。投稿の48 leads / 12 pitches / 1 signed / $3,000–6,000は未検証。LinkedIn自動化は各サービスの規約リスクがあるとSKILL.md自身が注記している。当方で導入・送信試験はしていない。
+- [DeepSeek-R1 Collection](links/link-asset/huggingface.co-deepseek-r1-collection.md) — unverified / コレクション一覧の掲載を確認。各モデルの実用性や利用条件は個別のモデルカードで確認が必要。
 - [DesignBookmark Motion](links/link-asset/designbookmark.com-designbookmark-motion.md) — unverified / 料金・提供数は公式ページ間で表記が一致しない。Motionページは無料コード付き46点、料金ページは無料45点とPro向け26点、ProページはPro向け28点と記載。閲覧時点の差異として記録し、実際の提供数は不明。
 - [DigiLibraries](links/link-asset/digilibraries.com-digilibraries.md) — unverified / 公式説明ではダウンロードした書籍は個人利用のみとされ、著者または出版社の明示的許可がない複製・再配布・翻訳・転載・販売は禁止。掲載書籍ごとの権利状況は一律には確認できない。
 - [Edmond キャラクター三面図（AIペルソナ用ターンアラウンド）](links/link-asset/x.com-edmond-ai.md) — unverified / 【権利】画像の再利用許諾・ライセンスは投稿にも画像にも明記が無く、閲覧はできるが転載・商用利用は許可されていないと解釈するのが妥当。自前キャラで同じレイアウトを再現するための作例として扱い、画像そのものを素材として再配布しない。【文脈】元ポストはpump.funで発行したミームコイン$EDMONDの失敗（ピーク$49.7K→$3.8K）を題材にした分析投稿で、添付画像はそのAIペルソナ「Edmond」の宣材。ポスト内の数値（フォロワー62.8K、再生25.3M、稼得約$15K、出来高$174K等）は投稿者の推計で、TikTok側・オンチェーン側とも一次確認していない（unverified）。画像内のプロフィール表示は62.9K Followers / 2.3M Likesで、ポスト本文の62.8Kとは微妙に食い違う。【未確認】生成元モデル・プロンプト・制作手順（メタデータ無し、動画は単なるキャラ動画で手順説明なし）。【リスク】実在人物風のAIキャラを他者のアカウント群に便乗させて増殖させる手法の一例であり、肖像・商標の模倣にならないよう注意。ミームコインの宣材である点も踏まえ、投資判断の材料にしない。
@@ -7149,6 +7162,7 @@
 - [xeokit-sdk](entries/other/xeokit-xeokit-sdk.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [OpenGlobus](entries/other/openglobus-openglobus.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [MAVSDK](entries/other/mavlink-mavsdk.md) — unverified / 一次資料で未確認: 技術背景。
+- [Cling](entries/other/fuzzyideas-cling.md) — low-quality, unverified / READMEに盗用を理由とする公開リポジトリへのコミット停止が記載されています。盗用の具体的な根拠は提示されたREADME本文から確認できません。 検索速度や機能の実用性は独立検証されていません。READMEは「blatant stealing」を理由にこのリポジトリへのコミットを停止し、作業は非公開で続けると記載しています。盗用の事実関係はREADMEだけでは確認できません。
 - [KiCad Routing Tools](entries/other/drandyhaas-kicadroutingtools.md) — unverified / X投稿にある「KiCad公式Plugin and Content Manager repositoryでtesting扱い」という掲載状況は、添付READMEでは確認できていません。
 - [MacCheck 验机宝](entries/other/andyhuo520-maccheck.md) — unverified / READMEによると、アクティベーションロックや保証状態などAppleサーバーに依存する情報はApple公式サイトでの確認が必要。検査は補助用途であり、実機・独立した動作確認は未実施。 GitHub APIでライセンスを確認できていません。
 - [NSGo](entries/other/nsgo-dev-nsgo.md) — unverified / 初期段階でAPIは安定していないとREADMEに記載。 GitHub APIでライセンスを確認できていません。
@@ -7395,6 +7409,8 @@
 - [Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF](models/other/huihui-ai-huihui-qwen3.6-35b-a3b-abliterated-mtp-gguf.md) — unverified / 投稿の「完全無料・登録不要」や「FP8量化」はモデルカードでは確認できない。カードに掲載されたGGUF量化例はQ2_K、Q6_K、Q8_0、F16。拒否抑制や性能は配布者の説明であり、独立した実測ではない。配布者は安全フィルタリングが大きく低減され、不適切な出力の可能性があると注意している。
 - [Huihui-Qwen3.8-27B-abliterated-GGUF](models/other/huihui-ai-huihui-qwen3.8-27b-abliterated-gguf.md) — unverified / 一部の派生系列は一部レイヤーのみをablatedした試験・検証用で、対応する実行環境も異なる。選ぶファイルの説明を確認すること。独立した性能評価・実機動作確認は未実施。
 - [Hy-MT3-30B-A3B GGUF](models/other/xylolabs-hy-mt3-30b-a3b-gguf.md) — unverified / 48GBで16Kコンテキストを運用できるという投稿の見積もりは、配布元資料では確認できず、実測も未確認。
+- [Hy3-GGUF (AngelSlim)](models/other/angelslim-hy3-gguf.md) — unverified / READMEの推奨GPU構成・メモリ量は配布者の記載であり、独立した実機検証ではない。ハードウェアやビルド条件による動作・再現性は未確認。モデルの対応自然言語も確認できる一次資料の記載が見当たらず不明。
+- [Hy4-preview-GGUF](models/other/angelslim-hy4-preview-gguf.md) — unverified / モデルカード冒頭のllama.cpp簡易起動例と本文の説明に食い違いがある。本文ではstock llama.cppは非対応で、hyv4対応パッチが必要と記載されているため、本文の手順を掲載。手順と性能値は配布者の記載で、独立検証は未確認。
 - [InfiX-V1-base](models/other/infix-ai-infix-v1-base.md) — unverified / モデルカード記載の利用手順や性能・効率の主張は独立に再現・実測していない。実用性、再現性、および提示された評価結果の妥当性は未確認。総パラメータ約209Bのモデルであり、実行に必要な具体的なハードウェア要件はモデルカードに明記されていない。
 - [Inkling 2 Small (NVFP4)](models/other/thinkingmachines-inkling-2-small.md) — unverified / モデルカードはNVFP4版の実行に合計500GB以上のGPU VRAMを要すると記載しています。Transformers公式ドキュメントでは現時点でMXFP8版のみ対応とされているため、実行環境を選ぶ際は各フレームワークの対応状況を確認してください。実機での動作は未検証です。
 - [Inkling-2-Mini Weight-Space Programming](models/other/jstarks-inkling-2-mini-weight-space-programming.md) — unverified / 30.8秒での生成時間やベンチマーク結果は配布者のREADME記載で、独立した再現確認はしていない。実用性・再現性は未確認。

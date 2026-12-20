@@ -1,5 +1,5 @@
 {
-  "count": 3807,
+  "count": 3813,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41750,6 +41750,30 @@
       "summary": "配布者は、数学・オリンピック問題、Pythonおよび競技プログラミング、指示追従向けのモデルと説明している。モデルカードにはAIME 2026、HumanEval、LiveCodeBench、IFEval、GPQA Diamondの評価値が掲載されている。これらは配布者の報告値で、独立検証結果ではない。"
     },
     {
+      "name": "Xiaomi MiMo-V2.6-Distill-Qwen-9B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B",
+      "model": "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードには必要なGPUメモリなどの最低ハードウェア要件と、利用者が入力・出力に使える自然言語の対応範囲が明記されていない。実用性・再現性は未確認。",
+      "downloads": 23537,
+      "likes": 722,
+      "created": "2026-09-21",
+      "updated": "2026-11-27",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122118210568773861"
+      ],
+      "fetched_at": "2026-12-20T03:26:57.429137+00:00",
+      "path": "models/coding-agent/xiaomimimo-mimo-v2.6-distill-qwen-9b.md",
+      "summary": "公式モデルカードでは、コーディング、汎用エージェントタスク、ビジュアルコーディング、サイバーセキュリティを扱う9Bモデルと説明されている。これは配布者による説明。カード掲載の評価値も配布者が技術報告書に基づいて示したもので、独立実測として確認したものではない。"
+    },
+    {
       "name": "grok-x",
       "genre": "coding-agent",
       "url": "https://github.com/stat-guy/grok-x",
@@ -51063,6 +51087,27 @@
       "type": "link",
       "path": "links/link-asset/github.com-cold-email-marketingskills.md",
       "summary": "コールドメールの件名・本文・フォロー・配信ドメイン設定・LinkedIn/電話を含むマルチチャネル手順・返信分類を1つのSkillにまとめたもの。"
+    },
+    {
+      "name": "DeepSeek-R1 Collection",
+      "genre": "link-asset",
+      "url": "https://huggingface.co/collections/deepseek-ai/deepseek-r1",
+      "pricing": "free",
+      "pricing_detail": "コレクションページとモデル一覧の閲覧は無料。モデル利用時の計算資源・ホスティング等の費用は利用方法による。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コレクション一覧の掲載を確認。各モデルの実用性や利用条件は個別のモデルカードで確認が必要。",
+      "type": "link",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122118210568773861"
+      ],
+      "fetched_at": "2026-12-20T00:00:00Z",
+      "path": "links/link-asset/huggingface.co-deepseek-r1-collection.md",
+      "summary": "DeepSeek-R1シリーズのモデルをまとめて探すためのコレクション。"
     },
     {
       "name": "DesignBookmark Motion",
@@ -63743,6 +63788,28 @@
       "signup_required": "unknown",
       "path": "links/model-serving/https-build.nvidia.com.md",
       "summary": "NVIDIA API Catalogで公開モデルのホスト推論エンドポイントを探す案内。原チェックはKimi K3.1 Pro、DeepSeek V4.1 Flash、GLM-5.3-FlashのFree Endpoint表示を確認。"
+    },
+    {
+      "name": "NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+      "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+      "license": "other",
+      "downloads": 178173,
+      "likes": 160,
+      "created": "2026-10-07",
+      "updated": "2026-10-15",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122118210568773861"
+      ],
+      "fetched_at": "2026-12-20T03:27:23Z",
+      "path": "models/model-serving/nvidia-nvidia-nemotron-3.5-bolt-74b-a9b-24gb-gguf.md",
+      "summary": "NVIDIAのモデルカードによると、テキスト・画像・動画を入力してテキストを出力する74Bパラメータ（9B active）の視覚言語モデル。ローカルのエージェント用途、ツール呼び出し、ウェブ閲覧、ターミナル操作向けと説明されている。ネイティブ2-bit量子化のGGUFで、最大コンテキスト長は最大256K tokens。"
     },
     {
       "name": "NVIDIA Nemotron 3.5 Bolt 74B-A9B GGUF（Unsloth量子化版）",
@@ -82669,6 +82736,38 @@
       "summary": "MAVLink向けの高水準APIを提供するライブラリ群です。READMEでは、同期・非同期API、Linux・macOS・Windows・iOS・Androidへの対応、C++コアとC・Python・Kotlinバインディングを説明しています。Pythonには同期APIとasyncio APIがあります。"
     },
     {
+      "name": "Cling",
+      "genre": "other",
+      "url": "https://github.com/FuzzyIdeas/Cling",
+      "repo": "FuzzyIdeas/Cling",
+      "license": "GPL-3.0",
+      "stars": 958,
+      "language": "Swift",
+      "created": "2025-02-15",
+      "updated": "2026-12-17",
+      "forks": 41,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 18101,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "READMEに盗用を理由とする公開リポジトリへのコミット停止が記載されています。盗用の具体的な根拠は提示されたREADME本文から確認できません。 検索速度や機能の実用性は独立検証されていません。READMEは「blatant stealing」を理由にこのリポジトリへのコミットを停止し、作業は非公開で続けると記載しています。盗用の事実関係はREADMEだけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122118953690693724"
+      ],
+      "fetched_at": "2026-12-20T03:32:26.254467+00:00",
+      "path": "entries/other/fuzzyideas-cling.md",
+      "summary": "macOS上でファイル名を曖昧検索し、検索結果への操作、最近変更されたファイルの表示、ファイル種別フィルター、検索範囲設定などを行うツールです。READMEは9百万件超のファイルを100ms未満で検索できると説明しています。これはREADME記載の性能主張で、独立測定ではありません。"
+    },
+    {
       "name": "KiCad Routing Tools",
       "genre": "other",
       "url": "https://github.com/drandyhaas/KiCadRoutingTools",
@@ -90896,6 +90995,54 @@
       "fetched_at": "2026-12-16T18:41:13Z",
       "path": "models/other/xylolabs-hy-mt3-30b-a3b-gguf.md",
       "summary": "Tencent Hy-MT3-30B-A3BをGGUF形式で量子化したファイルを、CUDA・Metal・CPU向けのllama.cppで利用できる。配布者のページには複数の量子化版とファイルサイズが掲載されている。"
+    },
+    {
+      "name": "Hy3-GGUF (AngelSlim)",
+      "genre": "other",
+      "url": "https://huggingface.co/AngelSlim/Hy3-GGUF",
+      "model": "AngelSlim/Hy3-GGUF",
+      "license": "apache-2.0",
+      "downloads": 27096,
+      "likes": 182,
+      "created": "2026-07-13",
+      "updated": "2026-07-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの推奨GPU構成・メモリ量は配布者の記載であり、独立した実機検証ではない。ハードウェアやビルド条件による動作・再現性は未確認。モデルの対応自然言語も確認できる一次資料の記載が見当たらず不明。",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122118210568773861"
+      ],
+      "fetched_at": "2026-12-20T03:28:30.965367+00:00",
+      "path": "models/other/angelslim-hy3-gguf.md",
+      "summary": "TencentのHy3を低ビット量子化したGGUFモデルを配布する。モデルカードにはllama.cppでのローカル推論サーバー起動とCLI実行、vLLMでのサーバー起動例がある。配布者はMTP自己投機デコーディング対応版も収録すると説明している。"
+    },
+    {
+      "name": "Hy4-preview-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/AngelSlim/Hy4-preview-GGUF",
+      "model": "AngelSlim/Hy4-preview-GGUF",
+      "license": "Apache-2.0 (Tencentの上流README記載)",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード冒頭のllama.cpp簡易起動例と本文の説明に食い違いがある。本文ではstock llama.cppは非対応で、hyv4対応パッチが必要と記載されているため、本文の手順を掲載。手順と性能値は配布者の記載で、独立検証は未確認。",
+      "downloads": 331884,
+      "likes": 103,
+      "created": "2026-08-28",
+      "updated": "2026-11-16",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122118210568773861"
+      ],
+      "fetched_at": "2026-12-20T03:29:09Z",
+      "path": "models/other/angelslim-hy4-preview-gguf.md",
+      "summary": "配布者は、Tencent Hy4-previewをGGUF形式に量子化したQ4_K_M、UD-IQ1_M、STQ1_0の3種を掲載している。用途としてローカル推論を案内し、Q4_K_Mを標準的な選択肢として説明している。"
     },
     {
       "name": "InfiX-V1-base",
