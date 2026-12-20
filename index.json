@@ -1,5 +1,5 @@
 {
-  "count": 3813,
+  "count": 3818,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10306,6 +10306,37 @@
       "summary": "OpenWorker Desktop Appは、調査、文書作成、コードレビューなど、デスクトップ上の作業を行うAIエージェントアプリとしてREADMEに説明されている。READMEは、会議メモから要点・未解決事項・次の手順をまとめたbriefを作成する例や、コード・依存関係のスキャン、クラウド設定のレビュー、インシデン"
     },
     {
+      "name": "AG-UI",
+      "genre": "agent-framework",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "repo": "ag-ui-protocol/ag-ui",
+      "license": "MIT",
+      "stars": 23138,
+      "language": "TypeScript",
+      "created": "2025-05-07",
+      "updated": "2026-12-20",
+      "forks": 2053,
+      "open_issues": 744,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 102135,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122125019241230486"
+      ],
+      "fetched_at": "2026-12-20T05:13:07.242203+00:00",
+      "path": "entries/agent-framework/ag-ui-protocol-ag-ui.md",
+      "summary": "公式READMEでは、AG-UIをAIエージェントとユーザー向けアプリ間の接続を標準化する、軽量なイベントベースのプロトコルと説明している。エージェントから型付きイベントをストリームし、クライアント側で表示する仕組みで、Web、モバイル、ターミナル、Slackなどのアプリを接続できるとしている。MCPはツール、A2Aは"
+    },
+    {
       "name": "Agent Development Kit (ADK) 2.0",
       "genre": "agent-framework",
       "url": "https://github.com/google/adk-python",
@@ -18624,6 +18655,24 @@
       ],
       "fetched_at": "2026-11-10T03:33:05Z",
       "path": "articles/2026-10-23-jarvis11x-ai.md"
+    },
+    {
+      "name": "AI規制・Anthropicのロビー活動をめぐる投稿",
+      "genre": "article",
+      "url": "https://x.com/CaptG2/status/2134484016875131291",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「規制捕捉」「競争相手を排除する意図」といった動機・効果の説明は投稿者の評価で、確認した資料からは立証できない。Anthropicは独立評価者の社内に近いアクセスと法制化を提唱する一方、評価者の独立性、政府による介入、報告公開などの条件も提示している。ロビー開示は対象事項を示すが、政策への影響や意図までは示さない。投稿が列挙するQ3ロビー項目の全件は、確認した一次資料では照合できなかった。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/CaptG2/status/2134484016875131291"
+      ],
+      "fetched_at": "2026-12-20T05:09:32.764354+00:00",
+      "path": "articles/2026-12-20-author-ai-anthropic.md"
     },
     {
       "name": "AI駆動メールとは｜メール・タスク管理・AI をひとつに。メールで来た仕事を、手順書どおりに AI が進める Kurage AI Mail",
@@ -68221,6 +68270,37 @@
       "summary": "機械学習システムがどのように作られ、なぜその設計になるのかを学べるオープン教科書シリーズ。READMEは、教科書に加えて構築・計測・教育用の関連教材やツールを案内している。"
     },
     {
+      "name": "GDevelop",
+      "genre": "other",
+      "url": "https://github.com/4ian/GDevelop",
+      "repo": "4ian/GDevelop",
+      "license": "unknown",
+      "stars": 30286,
+      "language": "JavaScript",
+      "created": "2014-06-29",
+      "updated": "2026-12-19",
+      "forks": 1743,
+      "open_issues": 669,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2303179,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/dextune/status/2122124994842906719"
+      ],
+      "fetched_at": "2026-12-20T05:12:06.453698+00:00",
+      "path": "entries/other/4ian-gdevelop.md",
+      "summary": "READMEによると、イベント方式とモジュラーなビヘイビアを使って、2D・3D・マルチプレイヤーゲームをiOS、Android、デスクトップ、Web向けに制作できる。AIによる制作支援も説明されている。"
+    },
+    {
       "name": "MLX",
       "genre": "other",
       "url": "https://github.com/ml-explore/mlx",
@@ -82486,6 +82566,37 @@
       "summary": "READMEによると、SumatraPDFを基にしたWindows向け文書リーダー。PDF、EPUB、MOBI、Markdown、Word文書などの閲覧、ローカルOCR、PDFページの回転・裁切・並べ替え・抽出、注釈、辞書検索、読み上げに対応すると説明されている。PPTXはテキスト抽出で読む方式で、元のスライド表示やア"
     },
     {
+      "name": "iOS-Location-Spoofer-Web",
+      "genre": "other",
+      "url": "https://github.com/akudamatata/iOS-Location-Spoofer-Web",
+      "repo": "akudamatata/iOS-Location-Spoofer-Web",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "位置偽装が実際に動作するかは独立に確認していません。READMEはiOS 27 beta 6以降について、位置情報コンポーネントの証明書ピンニングによりMITM方式が制限されると説明しています。 GitHub APIでライセンスを確認できていません。",
+      "stars": 1035,
+      "forks": 1078,
+      "open_issues": 1,
+      "size_kb": 892,
+      "language": "JavaScript",
+      "created": "2026-07-01",
+      "updated": "2026-09-02",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122125244983038100"
+      ],
+      "fetched_at": "2026-12-20T05:14:23.298919+00:00",
+      "path": "entries/other/akudamatata-ios-location-spoofer-web.md",
+      "summary": "作者は、ShadowrocketのHTTPS解読／MITMを使ってAppleの位置情報サービスが返す座標を書き換える、iOS向けGPS模擬位置情報Webパネルとして説明しています。地図上で地点を選ぶ機能、座標入力、位置のお気に入り保存、Cloudflare KVを使う個人向けセルフホスト構成をREADMEに記載していま"
+    },
+    {
       "name": "歸藏设计 · dsh-guizang-design",
       "genre": "other",
       "url": "https://github.com/op7418/dsh-guizang-design",
@@ -85952,6 +86063,37 @@
       "fetched_at": "2026-12-02T20:26:30.645873+00:00",
       "path": "entries/other/m-afham-aircursor.md",
       "summary": "AirPodsの頭部動作でMacのポインタを操作する。頭を向けて移動し、ポインタをボタンなどの上に一定時間置いてクリック、AirPodsのステム押下で左・右クリックやスクロール、うなずきで左クリック、頭を振って一時停止・再開ができる。傾きなどの動作も割り当て可能。これらはREADMEに記載された機能で、独立した実機検証"
+    },
+    {
+      "name": "Intersect Engine",
+      "genre": "other",
+      "url": "https://github.com/AscensionGameDev/Intersect-Engine",
+      "repo": "AscensionGameDev/Intersect-Engine",
+      "license": "unknown",
+      "stars": 296,
+      "forks": 398,
+      "open_issues": 9,
+      "size_kb": 42129,
+      "language": "C#",
+      "created": "2020-02-09",
+      "updated": "2026-11-08",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/dextune/status/2122132547467661555"
+      ],
+      "fetched_at": "2026-12-20T05:17:42.214932+00:00",
+      "path": "entries/other/ascensiongamedev-intersect-engine.md",
+      "summary": "公式READMEによると、Intersectはプログラミング経験や複雑なセットアップなしで2D MMORPGを作るためのゲーム開発スイートです。MonoGameを利用し、商用プロジェクトでも使えるカスタムアセットが付属すると説明されています。ビルトインのサーバーウェブサイト機能も案内されています。"
     },
     {
       "name": "Image 2 Sculpt",
