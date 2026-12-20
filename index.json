@@ -1,5 +1,5 @@
 {
-  "count": 3919,
+  "count": 3929,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5065,6 +5065,37 @@
       "summary": "ノードグラフからプロシージャル素材を作成し、2D表示と3Dモデル上で更新を確認できます。ベースカラー、ノーマル、ラフネス、メタリック、ハイト、アンビエントオクルージョンの各マップをPNG、JPEG、TGA、BMP、WEBP、EXR、HDRで出力できます。CLI、JSON制御チャネル、MCPサーバーからメニュー操作や編集"
     },
     {
+      "name": "Dune Weaver",
+      "genre": "3d-motion",
+      "url": "https://github.com/tuanchris/dune-weaver",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはGPL-3.0と商用ライセンスのデュアルライセンスを説明している。GitHub APIのライセンス識別値は不明。商用利用条件の詳細はLICENSEまたは作者への確認が必要。 GitHub APIでライセンスを確認できていません。",
+      "repo": "tuanchris/dune-weaver",
+      "stars": 409,
+      "forks": 106,
+      "open_issues": 12,
+      "size_kb": 132165,
+      "language": "Python",
+      "created": "2024-11-28",
+      "updated": "2026-11-29",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/hsianghui/status/2134650154901000610"
+      ],
+      "fetched_at": "2026-12-20T21:25:04.298099+00:00",
+      "path": "entries/3d-motion/tuanchris-dune-weaver.md",
+      "summary": "パターンの閲覧・アップロード、描画進捗の表示、プレイリスト、LED同期、静音時間の設定、複数テーブル制御、MQTT経由のHome Assistant連携をREADMEが説明している。"
+    },
+    {
       "repo": "carson-katri/geometry-script",
       "name": "Geometry Script",
       "genre": "3d-motion",
@@ -9888,6 +9919,35 @@
       "summary": "配布者の説明では、トピックや資料から授業を生成し、AI教師やAIクラスメートとの対話、スライド、クイズ、インタラクティブなシミュレーション、プロジェクト学習を提供する。"
     },
     {
+      "name": "Agno",
+      "genre": "agent-framework",
+      "url": "https://github.com/agno-agi/agno",
+      "repo": "agno-agi/agno",
+      "stars": 43560,
+      "forks": 6483,
+      "open_issues": 2156,
+      "size_kb": 352946,
+      "language": "Python",
+      "created": "2022-05-04",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134666382726033800"
+      ],
+      "fetched_at": "2026-12-20T21:31:39.836322+00:00",
+      "path": "entries/agent-framework/agno-agi-agno.md",
+      "summary": "Pythonでエージェント、チーム、ワークフローを構築し、モデルやツール、ナレッジベースを接続できる。AgentOSはAPI、MCP、Slackとの接続を案内している。Control Planeでは会話、トレース、承認を確認できる。"
+    },
+    {
       "name": "OpenHuman",
       "genre": "agent-framework",
       "url": "https://github.com/tinyhumansai/openhuman",
@@ -10410,6 +10470,37 @@
       "last_release_at": "2026-11-20",
       "path": "entries/agent-framework/ccch1mneyyy-dsh-go.md",
       "summary": "Android内にUbuntu・Node.js・DSHを用意する非公式DSHクライアント。既定PRootでroot/Termux不要、PCへSSH接続も可能。"
+    },
+    {
+      "name": "Mastra",
+      "genre": "agent-framework",
+      "url": "https://github.com/mastra-ai/mastra",
+      "license": "unknown",
+      "repo": "mastra-ai/mastra",
+      "stars": 30306,
+      "forks": 3249,
+      "open_issues": 976,
+      "size_kb": 2328699,
+      "language": "TypeScript",
+      "created": "2024-08-06",
+      "updated": "2026-12-20",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134666382726033800"
+      ],
+      "fetched_at": "2026-12-20T21:31:32.413776+00:00",
+      "path": "entries/agent-framework/mastra-ai-mastra.md",
+      "summary": "READMEによると、LLMとツールを使うエージェント、グラフベースのワークフロー、承認待ちと再開、会話履歴や検索によるコンテキスト管理を実装できる。React、Next.js、Node.jsとの統合やMCPサーバーの作成にも対応する。"
     },
     {
       "name": "Beads (bd)",
@@ -11126,6 +11217,35 @@
       "fetched_at": "2026-11-29T23:49:27.830618+00:00",
       "path": "entries/agent-framework/nirdiamant-agents-towards-production.md",
       "summary": "READMEでは、stateful workflows、vector memory、web search APIs、Docker deployment、FastAPI endpoints、security guardrails、GPU scaling、browser automation、fine-tuning、mul"
+    },
+    {
+      "name": "Pydantic AI",
+      "genre": "agent-framework",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "repo": "pydantic/pydantic-ai",
+      "stars": 21824,
+      "forks": 3520,
+      "open_issues": 2931,
+      "size_kb": 577738,
+      "language": "Python",
+      "created": "2024-06-21",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134666382726033800"
+      ],
+      "fetched_at": "2026-12-20T21:31:00.697770+00:00",
+      "path": "entries/agent-framework/pydantic-pydantic-ai.md",
+      "summary": "Pythonでエージェントを定義し、ツールの引数検証や型付き構造化出力を利用できる。READMEにはコーディングエージェントと感情分類の例がある。"
     },
     {
       "name": "Rasa Open Source",
@@ -31556,6 +31676,37 @@
       "fetched_at": "2026-12-03T18:19:14.620470+00:00",
       "path": "entries/coding-agent/wandb-openui.md",
       "summary": "READMEによると、想像したUIを記述してライブ表示し、変更を依頼できます。HTMLをReact、Svelte、Web Componentsなどに変換できます。"
+    },
+    {
+      "name": "Dyad",
+      "genre": "coding-agent",
+      "url": "https://github.com/dyad-sh/dyad",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "src/pro は Functional Source License 1.1 Apache 2.0 の対象。全コードが Apache 2.0 という扱いはできない。具体的な実行環境のバージョンと依存パッケージはREADMEに記載なし。 GitHub APIでライセンスを確認できていません。",
+      "repo": "dyad-sh/dyad",
+      "stars": 22635,
+      "forks": 2882,
+      "open_issues": 438,
+      "size_kb": 64193,
+      "language": "TypeScript",
+      "created": "2025-04-11",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 39,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134681733203116222"
+      ],
+      "fetched_at": "2026-12-20T21:20:13.390331+00:00",
+      "path": "entries/coding-agent/dyad-sh-dyad.md",
+      "summary": "ローカルでAIアプリを構築するツール。自身のAI APIキーを利用できる。READMEではMacとWindowsを対応環境として挙げている。"
     },
     {
       "name": "opcode",
@@ -61281,6 +61432,37 @@
       "summary": "公式READMEでは、Diffusers、llama.cpp、vLLM、PyTorch向けに、テキスト・画像・動画・音声モデルを量子化して実行するプロジェクトと説明されています。MACaQ-Rでは既存の量子化GGUFを元モデル等に基づいて精錬し、標準 llama.cpp で実行できる形式を保つとしています。性能や品質に"
     },
     {
+      "name": "MobiInfer · Android",
+      "genre": "model-serving",
+      "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンス表示はApache-2.0に加えてcommercial termsを示す。商用利用の具体的な契約条件は添付READMEでは確認できない。性能値は作者報告。",
+      "repo": "IPADS-SAI/Mobiinfer-Android",
+      "stars": 441,
+      "forks": 52,
+      "open_issues": 16,
+      "size_kb": 187341,
+      "language": "C++",
+      "created": "2026-10-15",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134651827127984560"
+      ],
+      "fetched_at": "2026-12-20T21:23:46.449640+00:00",
+      "path": "entries/model-serving/ipads-sai-mobiinfer-android.md",
+      "summary": "対応するSnapdragon搭載Android端末でMoEモデルをローカル推論する。Hexagon NPU、Vulkan GPU、CPUのバックエンドを掲げる。Qwen4-35B-A3Bなどの対話モデルとMOSS-Imageによる画像生成を掲載している。作者は16GB端末でゲームとの分割画面同時実行時に45.4 tok"
+    },
+    {
       "repo": "JakeATX/llamAmpere",
       "name": "llamAmpere",
       "genre": "model-serving",
@@ -65205,6 +65387,30 @@
       "summary": "配布者の説明では、Muse Glimmer 1.5 30Bの実行時にllama.cppから制御ベクトルを適用し、モデル重みを変更せずに残差ストリームから拒否方向を射影除去する。強度や適用レイヤー範囲を指定できる。"
     },
     {
+      "name": "Muse-Glimmer-1.5-30B CHiPS-Abliterated GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
+      "model": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者によるとMeta・Unslothの公式リリースではない。CHiPSの適用レシピは非公開。性能・拒否挙動の評価値は配布者の報告であり、独立実測ではない。改変後の安全性や用途別の品質は不明。",
+      "downloads": 13559,
+      "likes": 52,
+      "created": "2026-12-19",
+      "updated": "2026-12-20",
+      "type": "model",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/aiaicreate/status/2134681625019727898"
+      ],
+      "fetched_at": "2026-12-20T21:21:13Z",
+      "path": "models/model-serving/kujirachan-muse-glimmer-1.5-30b-chips-abliterated-gguf.md",
+      "summary": "Muse-Glimmer-1.5-30Bを基にしたGGUF形式の文章生成モデル。配布者はCHiPSによって拒否挙動を低減したと説明している。Q8_0での評価結果は配布者の報告。"
+    },
+    {
       "name": "Muse-Spark-Open-816B-A42B-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/unsloth/Muse-Spark-Open-816B-A42B-GGUF",
@@ -67686,6 +67892,37 @@
       "summary": "PDF、DOCX、PPTX、XLSX、HTML、画像、音声などの文書形式を解析し、Markdown、HTML、WebVTT、JSONなどへ出力する。PDFではページレイアウト、読み順、表構造、コード、数式などを扱う。OCR、音声認識、動画解析、MCPサーバー、APIサーバーもREADMEに記載されている。"
     },
     {
+      "name": "Coolify",
+      "genre": "other",
+      "url": "https://github.com/coollabsio/coolify",
+      "repo": "coollabsio/coolify",
+      "license": "Apache-2.0",
+      "stars": 68499,
+      "language": "PHP",
+      "created": "2021-01-25",
+      "updated": "2026-12-20",
+      "forks": 6316,
+      "open_issues": 32,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 137721,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134681733203116222"
+      ],
+      "fetched_at": "2026-12-20T21:29:58.023692+00:00",
+      "path": "entries/other/coollabsio-coolify.md",
+      "summary": "公式READMEによると、GitリポジトリやDockerイメージからのデプロイ、データベースの配置、HTTPS付き独自ドメイン、ログ・メトリクス監視、バックアップ、REST API・CLI・MCP連携に対応する。"
+    },
+    {
       "name": "Prometheus",
       "genre": "other",
       "url": "https://github.com/prometheus/prometheus",
@@ -69176,6 +69413,37 @@
       "fetched_at": "2026-12-08T18:40:08.149721+00:00",
       "path": "entries/other/icewhaletech-casaos.md",
       "summary": "公式READMEは、ホーム向けUI、アプリストアからのワンクリックインストール、Dockerアプリの導入、ドライブ・ファイル管理などを機能として挙げている。例としてNextcloud、HomeAssistant、AdGuard、Jellyfinを記載し、Dockerエコシステムから多数のアプリを導入できるとしている。出"
+    },
+    {
+      "name": "Medusa",
+      "genre": "other",
+      "url": "https://github.com/medusajs/medusa",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "オープンコア。GitHubのライセンス測定値はunknown。READMEではコアはMIT、RBAC・OIDC認証・監査のEnterprise Editionパッケージは商用契約が必要と記載。日本語対応は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "medusajs/medusa",
+      "stars": 37793,
+      "forks": 5649,
+      "open_issues": 128,
+      "size_kb": 961921,
+      "language": "TypeScript",
+      "created": "2020-01-18",
+      "updated": "2026-12-20",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134681733203116222"
+      ],
+      "fetched_at": "2026-12-20T21:25:46.362548+00:00",
+      "path": "entries/other/medusajs-medusa.md",
+      "summary": "商品、カート、注文、決済の機能を利用して、B2B・DTCストア、マーケットプレイス、POSなどを構築できる。管理画面、Store/Admin API、拡張用SDKを含む。"
     },
     {
       "name": "MediaPipe",
@@ -88740,6 +89008,37 @@
       "fetched_at": "2026-11-18T15:36:35.362557+00:00",
       "path": "entries/other/jammaru-sakutto.md",
       "summary": "ページ全体、選択テキスト、PDF、YouTubeやXなどの動画字幕、入力中の文章を翻訳するChrome・Firefox拡張。既定の翻訳エンジンはPLaMo 3 Translateで、WebGPUまたはCPU上で実行するとREADMEに記載されています。"
+    },
+    {
+      "name": "AI 科研入门指南",
+      "genre": "other",
+      "url": "https://github.com/Takamatsu-Hikaru/AI-Research-Guide",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはREADMEから確認できず、利用・再配布条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Takamatsu-Hikaru/AI-Research-Guide",
+      "stars": 269,
+      "forks": 15,
+      "open_issues": 1,
+      "size_kb": 70206,
+      "language": "JavaScript",
+      "created": "2026-10-05",
+      "updated": "2026-11-01",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 58,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/Ryrenz/status/2134652296189325544"
+      ],
+      "fetched_at": "2026-12-20T21:22:55.443967+00:00",
+      "path": "entries/other/takamatsu-hikaru-ai-research-guide.md",
+      "summary": "AIの10研究分野の概説、発展経路、論文カードを閲覧できる。オンライン版には全文検索と展開式Q&Aがあり、論文原文や関連プロジェクトへのリンクを参照できる。"
     },
     {
       "name": "Hyra Results",
