@@ -1,5 +1,5 @@
 {
-  "count": 3862,
+  "count": 3865,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18994,6 +18994,24 @@
       "path": "articles/2026-11-09-https-x.com-i-article-2118611825109729280.md"
     },
     {
+      "name": "AI搞钱入门：分享一条普通人也有机会参与、从0跑通的变现路径",
+      "genre": "article",
+      "url": "https://x.com/i/article/2121890527180427264",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "報酬額・参加回数・入金実績・各プラットフォームの参加者の体験談は著者の報告で、独立確認していません。募集状況、報酬、審査・決済条件は案件や時期によって異なり、記事に記載された条件が現在も有効かは未確認です。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/pamelaaaaa1218/status/2122151965207777790"
+      ],
+      "fetched_at": "2026-12-20T12:15:34.338797+00:00",
+      "path": "articles/2026-11-16-author-ai-0.md"
+    },
+    {
       "name": "AI検索時代のサービスページに具体的に記載する項目",
       "genre": "article",
       "url": "https://x.com/Mieruca_kun/status/2120817431572840855",
@@ -26617,6 +26635,24 @@
       "path": "articles/2026-11-13-author-sakana-ai-ai.md"
     },
     {
+      "name": "「荷物を待つ」から「在宅時に呼ぶ」へ。再配達削減を目指す「楽配便」、東京エリアを中心に実証実験を開始",
+      "genre": "article",
+      "url": "https://prtimes.jp/main/html/rd/p/000000005.000182727.html",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は実証の開始と検証予定を説明するもので、再配達削減の実測結果は示していない。利用可能地域・対象商品の詳細や一般利用の条件も、この記事では確認できない。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/compalyze/status/2120609020600061991"
+      ],
+      "fetched_at": "2026-12-20T12:13:57.188316+00:00",
+      "path": "articles/2026-11-11-author-8159f4ed.md"
+    },
+    {
       "name": "「見えない貢献」が数値に表れはじめた。川崎ブレイブサンダース 佐藤GM × DeNA・AIエンジニア柳辺のデータ活用",
       "genre": "article",
       "url": "https://fullswing.dena.com/archives/100215/",
@@ -27646,6 +27682,24 @@
       ],
       "fetched_at": "2026-12-04T11:20:16.783595+00:00",
       "path": "articles/2026-11-13-author-36b8036f.md"
+    },
+    {
+      "name": "太陽グループ、スペースデータと資本業務提携を締結",
+      "genre": "article",
+      "url": "https://prtimes.jp/main/html/rd/p/000000007.000150356.html",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は提携内容と今後の取り組み方針を説明するもので、シミュレーションの精度、各ソリューションの実用性、実証結果は確認できない。自治体での小規模実証は記事掲載時点で今後進める方針として記載されている。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/compalyze/status/2120609020600061991"
+      ],
+      "fetched_at": "2026-12-20T12:13:41.346744+00:00",
+      "path": "articles/2026-11-11-author-8ea2c98e.md"
     },
     {
       "name": "好用的 Skill 怎么写？从 Matt Pocock 的热门案例，写出自己的工作方法",
