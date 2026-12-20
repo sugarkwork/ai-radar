@@ -1,5 +1,5 @@
 {
-  "count": 3800,
+  "count": 3802,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23192,6 +23192,24 @@
       "path": "articles/2026-10-26-jarvis11x-muse-seedance.md"
     },
     {
+      "name": "Museに全振りしてみた",
+      "genre": "article",
+      "url": "https://x.com/Daihuku0015/status/2118347320664396269",
+      "published": "2026-11-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。構成や効果は作者の運用報告であり、独立した動作確認・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/tetumemo/status/2122098611505058017"
+      ],
+      "fetched_at": "2026-12-20T00:13:50.115007+00:00",
+      "path": "articles/2026-11-05-author-muse.md"
+    },
+    {
       "name": "Museのサイドチャットで別作業を頼む手順",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2116072864302469483",
@@ -42082,6 +42100,37 @@
       "last_release_at": "",
       "path": "entries/eval/goochbeater-spiritual-spell-red-teaming.md",
       "summary": "モデル別のレッドチーミング資料やシステムプロンプトと称する文書を集めたリポジトリ。"
+    },
+    {
+      "name": "NVIDIA SkillEvaluator",
+      "genre": "eval",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "repo": "NVIDIA/SkillEvaluator",
+      "license": "Apache-2.0",
+      "stars": 5055,
+      "language": "Python",
+      "created": "2026-06-24",
+      "updated": "2026-12-19",
+      "forks": 483,
+      "open_issues": 44,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 34634,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122098569414926751"
+      ],
+      "fetched_at": "2026-12-20T00:12:45.939643+00:00",
+      "path": "entries/eval/nvidia-skillevaluator.md",
+      "summary": "公式READMEによると、AIエージェントのスキルやプラグインを検査し、品質・セキュリティ・互換性を評価できます。Tier 1には品質、スキーマ、バージョン、PII、ライセンス、Unicode、スクリプトのlint、Harness Checkなどが含まれます。Tier 3ではスキルあり・なしのエージェント実行を比較して"
     },
     {
       "name": "PyRIT (Python Risk Identification Tool for generative AI)",
