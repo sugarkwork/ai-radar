@@ -10,6 +10,8 @@
 
 - [X: yangleiocx3 の投稿](https://x.com/yangleiocx3/status/2122148077775552667)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: xxxdemo9 の投稿](https://x.com/xxxdemo9/status/2134587361946136806)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/openbq-org/OpenBB>。
 - [X: xsmryze の投稿](https://x.com/xsmryze/status/2122102325359554623)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: xiangxiang103 の投稿](https://x.com/xiangxiang103/status/2134266024900051016)
@@ -21,6 +23,8 @@
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: tomgreenwald の投稿](https://x.com/tomgreenwald/status/2134120873103897029)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: tokufxug の投稿](https://x.com/tokufxug/status/2122153755911360856)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2122149558801379787)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2122149419575550205)
@@ -93,6 +97,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Ming-H/yinyuan-skills>。
 - [X: pirippi の投稿](https://x.com/pirippi/status/2134327071568781459)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/zyddnys/manga-image-translator>。
+- [X: pamelaaaaa1218 の投稿](https://x.com/pamelaaaaa1218/status/2122151965207777790)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ner0__chan の投稿](https://x.com/ner0__chan/status/2134114780264931357)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/studio_yebisu/status/2134098960361160877>。
 - [X: nabe_ai_dev_pt の投稿](https://x.com/nabe_ai_dev_pt/status/2134499594671366246)
@@ -124,6 +130,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: fantasygamedev の投稿](https://x.com/fantasygamedev/status/2122153212128227353)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: eric2000ai の投稿](https://x.com/eric2000ai/status/2134436496744841498)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2122054888561709226)
@@ -139,6 +147,10 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: cookie_sns の投稿](https://x.com/cookie_sns/status/2120604977710186562)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: compalyze の投稿](https://x.com/compalyze/status/2120609020600061991)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 記事。
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: codecloude の投稿](https://x.com/codecloude/status/2120596680298946864)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: clinton_xyz の投稿](https://x.com/clinton_xyz/status/2120590686747574294)
@@ -169,6 +181,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: balaena01 の投稿](https://x.com/balaena01/status/2134353831781933236)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2122152905100943657)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2122141899561803799)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -207,6 +221,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ShakhzodR93267 の投稿](https://x.com/ShakhzodR93267/status/2120594547478507668)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122151418911993979)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122143867780686268)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122136318306361798)
@@ -289,6 +305,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: BlendiByl の投稿](https://x.com/BlendiByl/status/2134358303241384348)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2122152810162892894)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2122139543067578514)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2122135366065090977)
