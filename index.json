@@ -1,5 +1,5 @@
 {
-  "count": 3984,
+  "count": 3993,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14975,6 +14975,37 @@
       "summary": "READMEでは、AIエージェントに暗号資産ウォレットとオンチェーン操作を提供するツールキットと説明されている。Python/TypeScriptの複数パッケージ、ウォレットプロバイダー、アクションプロバイダー、フレームワーク拡張と作例を含む。添付READMEからは、投稿にあるウォレット監視やコントラクト確認の機能は確"
     },
     {
+      "name": "Songe",
+      "genre": "agent-framework",
+      "url": "https://github.com/sous-labs/songe",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。READMEはLM Studio（macOS）とvLLM（Linux）を一連の動作確認済みとし、AMDの学習対応は記載されているが一連の動作確認済みには含めていない。",
+      "repo": "sous-labs/songe",
+      "stars": 1356,
+      "forks": 114,
+      "open_issues": 59,
+      "size_kb": 3251,
+      "language": "Python",
+      "created": "2026-11-20",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2134680250592149655"
+      ],
+      "fetched_at": "2026-12-20T23:40:00.164272+00:00",
+      "path": "entries/agent-framework/sous-labs-songe.md",
+      "summary": "READMEによると、エージェントとローカルモデルサーバーの間にOpenAI互換プロキシを置き、会話を記録する。Quick Dreamは好みをモデルの指示に追加し、Deep Dreamは練習場面を生成してLoRAを学習する。作者は自分の会話で比較し、改善した版のみを使用する設計と説明している。"
+    },
+    {
       "name": "Kanzo",
       "genre": "agent-framework",
       "url": "https://github.com/emanuele-em/kanzo",
@@ -22999,6 +23030,24 @@
       ],
       "fetched_at": "2026-11-19T12:10:57.475184+00:00",
       "path": "articles/2025-07-10-author-how-a-deepfake-of-marco-rubio-exposed-the-alarming-ease-of-ai-voice-scams.md"
+    },
+    {
+      "name": "How many neurons does a model use to store someone’s birthday?",
+      "genre": "article",
+      "url": "https://transformer-circuits.pub/2026/birthyears/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。結果は著者の報告に基づく。実用性・再現性は独立に未確認。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134711628205826133"
+      ],
+      "fetched_at": "2026-12-20T23:36:09.764676+00:00",
+      "path": "articles/2026-12-18-author-how-many-neurons-does-a-model-use-to-store-someone-s-birthday.md"
     },
     {
       "name": "How the Claude Code team thinks about verification",
@@ -43471,6 +43520,37 @@
       "summary": "READMEによると、Grokのx_searchでX投稿を検索し、アカウントや期間で絞り込み、投稿内の画像・動画を分析できます。web_searchとの併用、code_interpreterによる投稿頻度や反応の分析、6種類のスキーマによる構造化抽出にも対応すると説明されています。これらはREADME記載の機能説明であ"
     },
     {
+      "name": "mstack",
+      "genre": "coding-agent",
+      "url": "https://github.com/mubeda/mstack",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。Claude・ChatGPTデスクトップアプリでの一部スキルの動作は作者も未テストと記載。",
+      "repo": "mubeda/mstack",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 5511,
+      "language": "JavaScript",
+      "created": "2026-11-09",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/mauroubeda/status/2120852746236780810"
+      ],
+      "fetched_at": "2026-12-20T23:39:30.637974+00:00",
+      "path": "entries/coding-agent/mubeda-mstack.md",
+      "summary": "READMEによると、Claude Code、Codex CLI、Antigravity向けの30プラグインを収録。仕様策定、テスト先行計画、コードレビュー、根本原因調査、変更の検証などを個別スキルとして利用できる。"
+    },
+    {
       "name": "webAI TwIL-8B",
       "genre": "coding-agent",
       "url": "https://huggingface.co/webAI-Official/TwIL-8B",
@@ -55267,6 +55347,37 @@
       "summary": "READMEは、Apple IDで認証してアプリを検索し、ライセンスを取得し、IPAをiOS端末へ直接インストールするWebツールと説明している。READMEによれば、AppleとのAPI通信はブラウザー内で行い、サーバーはWispプロトコルのTCPリレーと公開CDNからのIPAコンパイルを担う。これらはREADMEの"
     },
     {
+      "name": "gamge",
+      "genre": "link-service",
+      "url": "https://github.com/yisubox/gamge",
+      "repo": "yisubox/gamge",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載サイトの稼働状況、解凍パスワードの有効性、配布物の安全性・利用条件は未確認。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "stars": 3008,
+      "forks": 179,
+      "open_issues": 1,
+      "size_kb": 13,
+      "language": "unknown",
+      "created": "2025-03-08",
+      "updated": "2025-03-08",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2134691044277022759"
+      ],
+      "fetched_at": "2026-12-20T23:37:08.017853+00:00",
+      "path": "entries/link-service/yisubox-gamge.md",
+      "summary": "Galgame・ACG・成人向けゲーム関連サイトの入口を一覧で参照できる。READMEには一部サイトの解凍パスワード、アクセス時の注意事項、資源の探し方も記載されている。"
+    },
+    {
       "name": "Prehistoric Animal Museum",
       "genre": "link-service",
       "url": "https://github.com/s010s/prehistoric-animal-museum",
@@ -57675,6 +57786,37 @@
       "fetched_at": "2026-12-04T21:18:02.951870+00:00",
       "path": "entries/mcp-server/govijr-terminal-mac.md",
       "summary": "Apple Virtualizationで実macOSのゲストを動かし、ターミナルから画面を見て操作するツール。MCPサーバーはスクリーンショット、クリック、ドラッグ、スクロール、文字入力、キー入力、状態確認の機能を提供する。READMEによると、操作対象はゲスト内のヘルパーで、ホスト側のポインターやクリップボードは操"
+    },
+    {
+      "name": "x64dbg-MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/duty1g/x64dbg-mcp-server",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは既定の待受アドレスが 0.0.0.0 とされている。トークン認証は必須と記載されているが、通信の暗号化やネットワーク公開範囲の制御は添付範囲では確認できない。",
+      "repo": "duty1g/x64dbg-mcp-server",
+      "stars": 3014,
+      "forks": 352,
+      "open_issues": 0,
+      "size_kb": 1788,
+      "language": "Zig",
+      "created": "2026-08-22",
+      "updated": "2026-11-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 15,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2134698090838065592"
+      ],
+      "fetched_at": "2026-12-20T23:36:57.063019+00:00",
+      "path": "entries/mcp-server/duty1g-x64dbg-mcp-server.md",
+      "summary": "x64dbg のネイティブプラグインを HTTP 経由で MCP クライアントに接続する。READMEによると、逆アセンブル、ステップ実行、ブレークポイント設定、レジスタ・メモリの読み取り、モジュールやスレッドの調査などに対応する。Streamable HTTP と SSE を提供する。"
     },
     {
       "name": "Tavily MCP Server",
@@ -69593,6 +69735,37 @@
       "summary": "日時の解析、検証、変更、表示、比較ができる。Moment.jsに概ね互換性のあるチェーン形式のAPIを提供する。"
     },
     {
+      "name": "LibreChat",
+      "genre": "other",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各プロバイダーの利用料金や認証条件は添付READMEでは確認できない。既存のChatGPT等の有料契約を代替できるかは不明。具体的なインストール手順とOS要件も添付範囲では未確認。",
+      "repo": "LibreChat-AI/LibreChat",
+      "stars": 48413,
+      "forks": 9990,
+      "open_issues": 1040,
+      "size_kb": 373311,
+      "language": "TypeScript",
+      "created": "2023-02-12",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/charliejhills/status/2120851537505440070"
+      ],
+      "fetched_at": "2026-12-20T23:41:16.476932+00:00",
+      "path": "entries/other/librechat-ai-librechat.md",
+      "summary": "OpenAI、Anthropic、Google、Azure OpenAI、AWS Bedrock、Vertex AIなどを選択できる。OpenAI互換APIのカスタムエンドポイントやOllamaにも対応。会話途中のモデル切り替え、ファイルを使った対話、MCPツール連携を提供する。"
+    },
+    {
       "repo": "paperless-ngx/paperless-ngx",
       "name": "Paperless-ngx",
       "genre": "other",
@@ -75244,6 +75417,37 @@
       "fetched_at": "2026-11-28T22:40:29.380844+00:00",
       "path": "entries/other/retropie-retropie-setup.md",
       "summary": "Raspberry Pi、Vero4K、ODroid-C1、Ubuntuを実行するPCに、複数のエミュレーターやゲームをセットアップし、EmulationStationをグラフィカルなフロントエンドとして利用するためのスクリプト。Raspberry Pi向けには起動可能なイメージも案内されています。"
+    },
+    {
+      "name": "Flowsint",
+      "genre": "other",
+      "url": "https://github.com/flowsint/flowsint",
+      "repo": "flowsint/flowsint",
+      "stars": 10416,
+      "forks": 1291,
+      "open_issues": 75,
+      "size_kb": 65403,
+      "language": "TypeScript",
+      "created": "2025-01-31",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 29,
+      "commits_90d": 33,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/charliejhills/status/2120851537505440070"
+      ],
+      "fetched_at": "2026-12-20T23:43:15.259431+00:00",
+      "path": "entries/other/flowsint-flowsint.md",
+      "summary": "READMEによると、エンティティ間の関係をグラフで探索し、Enricherで情報を追加できる。DNS・WHOIS、IP・ASN、Webサイト、組織、暗号資産ウォレットなどの処理が列挙されている。実用性・再現性は未確認（unverified）。"
     },
     {
       "name": "DeskBox",
@@ -99043,6 +99247,23 @@
       "summary": "画像・動画・文章向けのプロンプトを探し、作例を参考にして利用するためのオンラインライブラリ。"
     },
     {
+      "name": "SKILL.md: Все що треба знати продакт-менеджерам та як автоматизувати свою рутину",
+      "genre": "prompt-design",
+      "url": "https://dou.ua/forums/topic/63281/",
+      "published": "2026-11-12",
+      "author": "Iryna Tokarchuk",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/doucommunity/status/2120851558808043621"
+      ],
+      "fetched_at": "2026-12-20T23:37:46.647976+00:00",
+      "path": "articles/2026-11-12-iryna-tokarchuk-skill.md.md"
+    },
+    {
       "type": "link",
       "name": "SceneAI",
       "genre": "prompt-design",
@@ -107772,6 +107993,37 @@
       "fetched_at": "2026-11-12T11:15:34.259153+00:00",
       "path": "entries/video-gen/midrender-revideo.md",
       "summary": "TypeScriptでシーンを記述し、動画ファイルにレンダリングする。READMEには、プログラムから利用するヘッドレスレンダリングAPI、Reactプレイヤーでのブラウザプレビュー、動画・音声コンポーネント、音声出力とフレーム単位の同期が記載されている。"
+    },
+    {
+      "name": "漫剧老李",
+      "genre": "video-gen",
+      "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。対応プラットフォームや品質管理の機能はREADMEの説明に基づく。",
+      "repo": "lixiaoxiao9888-create/manju-laoli-skill",
+      "stars": 4008,
+      "forks": 503,
+      "open_issues": 15,
+      "size_kb": 4729,
+      "language": "Python",
+      "created": "2026-08-15",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 10,
+      "commits_90d": 42,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2134645997418725831"
+      ],
+      "fetched_at": "2026-12-20T23:43:35.792658+00:00",
+      "path": "entries/video-gen/lixiaoxiao9888-create-manju-laoli-skill.md",
+      "summary": "READMEによると、脚本、キャラクター・場面・小道具の設定、絵コンテ、Seedance向けの構造化プロンプト、素材接続表を作成する。出力にはオフラインHTML看板も含まれる。画像や完成動画は外部で生成する必要がある。"
     },
     {
       "name": "Bang Motion",
