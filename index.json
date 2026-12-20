@@ -1,5 +1,5 @@
 {
-  "count": 3865,
+  "count": 3869,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -24530,6 +24530,24 @@
       ],
       "fetched_at": "2026-12-09T03:51:17.286221+00:00",
       "path": "articles/2026-12-09-author-qwen4-35b-mtp.md"
+    },
+    {
+      "name": "Qwen4-Max: Your New Teammate Has Arrived",
+      "genre": "article",
+      "url": "https://qwen.ai/blog?id=qwen4-max",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式記事ではQwen4-27Bの公開予定、16GB RAMでの動作条件、必要な実行環境を確認できない。投稿中のこれらの主張は未確認。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/UnslothAI/status/2122156142860386600"
+      ],
+      "fetched_at": "2026-12-20T13:10:43.369743+00:00",
+      "path": "articles/2026-11-16-author-qwen4-max-your-new-teammate-has-arrived-0bcef1caf0.md"
     },
     {
       "name": "ROCm 10.1 on WSL2: RX 9070 XT hangs with an integrated GPU present",
@@ -79421,6 +79439,37 @@
       "summary": "READMEでは、3D Slicerを可視化と画像解析のためのソフトウェアパッケージと説明しています。具体的な機能や適用範囲はREADMEの記載だけでは確認できません。"
     },
     {
+      "name": "Ydisks Xianyu Helper",
+      "genre": "other",
+      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+      "repo": "Christ9038/Ydisks-Xianyu-Helper",
+      "license": "Apache-2.0",
+      "stars": 2750,
+      "language": "Go",
+      "created": "2026-07-10",
+      "updated": "2026-12-20",
+      "forks": 711,
+      "open_issues": 4,
+      "commits_30d": 96,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 28862,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは個人の技術学習・研究用の非公式ツールで、XianyuまたはAlibabaの認可を受けていないと明記している。プラットフォーム規則・アカウント権限・適用法令に従う責任は利用者にあり、リスク管理やアカウントへの影響を含め実用性・再現性は未確認。投稿にある「一部のリスク管理に対する自動認証処理」は、提示されたREADME本文では具体的な手順や範囲を確認できない。",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122155695772463546"
+      ],
+      "fetched_at": "2026-12-20T13:10:50.885880+00:00",
+      "path": "entries/other/christ9038-ydisks-xianyu-helper.md",
+      "summary": "READMEによると、Xianyuの複数アカウント、メッセージ、商品、注文、カード在庫、自動化ルール、AI返信をWebコンソールで管理するセルフホスト型システム。デジタル商品・引換コード等の自動配送、レビュー後のギフト、AI返信、アカウント・注文管理などを機能として掲げている。投稿者は販売業務の自動化や反復作業の削減を"
+    },
+    {
       "name": "OpenSurge for Mac",
       "genre": "other",
       "url": "https://github.com/YTwsy/OpenSurge-for-Mac",
@@ -84242,6 +84291,38 @@
       "fetched_at": "2026-12-19T12:24:33.155859+00:00",
       "path": "entries/other/mir-aidj-all-in-one.md",
       "summary": "READMEによると、音声からテンポ（BPM）、ビート、ダウンビート、機能的な区間境界、区間ラベル（intro、verse、chorus、bridge、outroなど）を推定するモデルを提供する。解析結果はJSON等で取得できる。可視化と、ビート・ダウンビート・区間境界の音を元の音声に重ねる機能も記載されている。"
+    },
+    {
+      "name": "MoePeek",
+      "genre": "other",
+      "url": "https://github.com/cosZone/MoePeek",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "公式READMEで、個人のAI vibe-codedプロジェクトであり、本番向けに磨かれたツールとして設計されていないこと、テキスト選択やウィンドウ処理に未対応のケースがある可能性を作者が述べている。 確認結果（公式READMEとの相違）: 元投稿はインストールサイズを約5 MBとするが、公式READMEは約7 MBと記載している。 元投稿はインストールサイズを約5 MBとするが、公式READMEは約7 MBと記載している。バックグラウンドメモリ約50 MBもREADME上の作者の記載で、独立実測値ではない。",
+      "repo": "cosZone/MoePeek",
+      "stars": 899,
+      "forks": 77,
+      "open_issues": 10,
+      "size_kb": 2946,
+      "language": "Swift",
+      "created": "2026-02-16",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 22,
+      "commits_90d": 54,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122157205600547170"
+      ],
+      "fetched_at": "2026-12-20T13:12:50.994802+00:00",
+      "path": "entries/other/coszone-moepeek.md",
+      "summary": "公式READMEによると、選択テキスト翻訳、画面範囲のOCR翻訳、クリップボード翻訳、手入力翻訳に対応する。翻訳サービスとしてGoogle Translate、Bing Translate、Youdao Translate、DeepL、Baidu、OpenAI、Apple Translationなどを列挙している。Ap"
     },
     {
       "name": "Manufacturing WeChat Mini Program Starter",
@@ -101644,6 +101725,24 @@
       ],
       "fetched_at": "2026-12-06T17:14:59.117211+00:00",
       "path": "articles/2026-11-30-author-zonos3-mini-gguf-id.md"
+    },
+    {
+      "name": "ZONOS3-Mini: 100M-Parameter TTS That Runs in a Browser",
+      "genre": "tts-audio",
+      "url": "https://softtechhub.us/2026/11/11/zonos3-mini-tts-browser/",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値や性能比較はZyphraによる評価・報告で、独立検証済みとは確認できない。記事にもハードウェアや設定の異なる比較は直接比較できないとの注意がある。",
+      "type": "article",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/softtechhub/status/2120609463962861630"
+      ],
+      "fetched_at": "2026-12-20T13:07:38.626708+00:00",
+      "path": "articles/2026-11-11-author-zonos3-mini-100m-parameter-tts-that-runs-in-a-browser.md"
     },
     {
       "name": "Zyphra/ZONOS3-Mini",
