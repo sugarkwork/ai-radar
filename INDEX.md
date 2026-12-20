@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 3852 件 — リポジトリ 2716, リンク集 171, 記事 652, モデル 297, プロンプト 16 / ⚑ 要確認 3375 件
+収録 3853 件 — リポジトリ 2717, リンク集 171, 記事 652, モデル 297, プロンプト 16 / ⚑ 要確認 3376 件
 
-## リポジトリ（2716）
+## リポジトリ（2717）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（834）
+### その他（835）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -495,6 +495,7 @@
 | [Pencil2D Animation](entries/other/pencil2d-pencil.md) ⚑ | 1,935 | 344 | 週次 | 7 | 2026-11-23 | 2026-11-30 | 2026-12-20 | GPL-2.0 |
 | [GridSound DAW](entries/other/gridsound-daw.md) ⚑ | 1,903 | 154 | 月次 | 0 | 2026-10-31 | 2026-12-02 | 2026-12-20 | AGPL-3.0 |
 | [Arch](entries/other/genaray-arch.md) ⚑ | 1,894 | 183 | 毎日 | 22 | 2026-12-09 | 2026-12-17 | 2026-12-20 | Apache-2.0 |
+| [UPBGE](entries/other/upbge-upbge.md) ⚑ | 1,893 | 241 | 毎日 | 100+ | 2026-12-19 | 2026-12-20 | 2026-12-20 | unknown |
 | [Ola](entries/other/franciscop-ola.md) ⚑ | 1,856 | 40 | 月次 | 3 | 2026-10-24 | 2026-11-16 | 2026-12-20 | MIT |
 | [Obsidian Importer](entries/other/obsidianmd-obsidian-importer.md) ⚑ | 1,854 | 287 | 週次 | 13 | 2026-11-12 | 2026-11-26 | 2026-12-20 | MIT |
 | [Pokemon Auto Chess](entries/other/keldaancommunity-pokemonautochess.md) ⚑ | 1,852 | 581 | 毎日 | 100+ | 2026-11-18 | 2026-11-18 | 2026-12-20 | GPL-3.0 |
@@ -7148,6 +7149,7 @@
 - [Pencil2D Animation](entries/other/pencil2d-pencil.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [GridSound DAW](entries/other/gridsound-daw.md) — unverified / READMEではアプリをwork-in-progressと説明しています。日本語対応、依存関係の詳細、利用条件はREADMEから確認できません。
 - [Arch](entries/other/genaray-arch.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
+- [UPBGE](entries/other/upbge-upbge.md) — unverified / 投稿者が述べるエディター内での試遊、物理システム、小規模ゲーム制作での用途は、提供されたREADMEでは確認できず、実用性・再現性も未確認。 GitHub APIでライセンスを確認できていません。
 - [Ola](entries/other/franciscop-ola.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Obsidian Importer](entries/other/obsidianmd-obsidian-importer.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Pokemon Auto Chess](entries/other/keldaancommunity-pokemonautochess.md) — unverified / READMEはThe Pokémon Companyの権利を明記し、同社の要請で公開終了となる可能性を述べている。外部サービスの認証情報を自分で用意する必要があり、権利者の許諾や配布継続状況はREADMEから確認できない。

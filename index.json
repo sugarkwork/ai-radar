@@ -1,5 +1,5 @@
 {
-  "count": 3852,
+  "count": 3853,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -80851,6 +80851,37 @@
       "fetched_at": "2026-12-17T19:10:20.145087+00:00",
       "path": "entries/other/genaray-arch.md",
       "summary": "ゲーム、シミュレーション、データ指向アプリケーション向けのC# Entity Component System（ECS）。エンティティをアーキタイプと既定16KBのチャンクに格納し、クエリ、バルク／バッチ操作、マルチスレッドクエリ、ジェネリック／非ジェネリックAPIを提供するとREADMEは説明している。AOTにも対応"
+    },
+    {
+      "name": "UPBGE",
+      "genre": "other",
+      "url": "https://github.com/UPBGE/upbge",
+      "repo": "UPBGE/upbge",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べるエディター内での試遊、物理システム、小規模ゲーム制作での用途は、提供されたREADMEでは確認できず、実用性・再現性も未確認。 GitHub APIでライセンスを確認できていません。",
+      "stars": 1893,
+      "forks": 241,
+      "open_issues": 137,
+      "size_kb": 1610444,
+      "language": "C++",
+      "created": "2015-11-24",
+      "updated": "2026-12-19",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "https://x.com/songsong/status/2122145291705209324"
+      ],
+      "fetched_at": "2026-12-20T08:37:21.573061+00:00",
+      "path": "entries/other/upbge-upbge.md",
+      "summary": "公式READMEによると、UPBGEはBlenderのforkで、開発は旧Blender Game Engineを中心に進められている。投稿者は、エディター内で試遊でき、物理システムを備え、小規模な3D謎解き、探索、インタラクティブ展示、物理玩具の制作に使えると説明している。これらの投稿者の説明は、提供されたREADM"
     },
     {
       "name": "Ola",
