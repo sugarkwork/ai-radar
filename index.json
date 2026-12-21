@@ -1,5 +1,5 @@
 {
-  "count": 4134,
+  "count": 4149,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5886,6 +5886,37 @@
       "summary": "正面のキャラクター画像を出発点に、360°水平回転の透明PNGを72枚作り、ブラウザーでドラッグ回転・スクロール拡大できる展示ページにする構成です。README記載の完成品は、72枚を内包したオフラインHTMLと、透明PNG一式です。表示は角度に近いPNGを選んでCanvasに描画し、フレーム間の補間は行いません。水平"
     },
     {
+      "name": "mote.gs",
+      "genre": "3d-motion",
+      "url": "https://github.com/3merillon/mote",
+      "repo": "3merillon/mote",
+      "stars": 289,
+      "forks": 26,
+      "open_issues": 3,
+      "size_kb": 4057,
+      "language": "TypeScript",
+      "created": "2026-12-19",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 10,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2134736342726615462"
+      ],
+      "fetched_at": "2026-12-21T03:48:43.763033+00:00",
+      "path": "entries/3d-motion/3merillon-mote.md",
+      "summary": "密度場からGaussian splatsをその場で生成し、地球規模の惑星から小石まで描画するWebGPUエンジンです。作者は、事前の撮影・学習を使わず、地面の三角形や描画時のソートも使わないと説明しています。これらの機能・性能の説明は公式READMEに記載された内容です。"
+    },
+    {
       "name": "Blender Game Skills",
       "genre": "3d-motion",
       "url": "https://github.com/majidmanzarpour/blender-game-skills",
@@ -10611,6 +10642,37 @@
       "summary": "Claude Codeのセッション内で複数のエージェントに開発タスクを分担させる。開発元は、計画、要件整理、実行、検証、修正を段階的に進める構成を説明している。"
     },
     {
+      "name": "女娲.skill · Nuwa",
+      "genre": "agent-framework",
+      "url": "https://github.com/alchaincyf/nuwa-skill",
+      "repo": "alchaincyf/nuwa-skill",
+      "license": "MIT",
+      "stars": 40898,
+      "language": "Python",
+      "created": "2026-04-05",
+      "updated": "2026-12-10",
+      "forks": 5131,
+      "open_issues": 8,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 28,
+      "size_kb": 50626,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/0xGky/status/2134581824961556484"
+      ],
+      "fetched_at": "2026-12-21T03:36:43.274049+00:00",
+      "path": "entries/agent-framework/alchaincyf-nuwa-skill.md",
+      "summary": "READMEでは、人物やテーマについて公開情報を調査・抽出・検証し、心智モデル、判断のヒューリスティクス、表現の特徴などをまとめたAgent Skillを作成するツールと説明されています。これは作者の機能説明であり、独立した動作検証ではありません。"
+    },
+    {
       "repo": "JCodesMore/ai-website-cloner-template",
       "name": "ai-website-cloner-template",
       "genre": "agent-framework",
@@ -13697,6 +13759,37 @@
       "summary": "OpenAI Realtime APIとOpenAI Agents SDKを使った音声エージェントのデモ。READMEでは、Realtimeエージェントが基本的な会話を担い、テキストベースのsupervisorがツール呼び出しや複雑な応答を担当する「Chat-Supervisor」と、専門エージェント間で利用者を順次引"
     },
     {
+      "name": "Agent Governance Toolkit",
+      "genre": "agent-framework",
+      "url": "https://github.com/microsoft/agent-governance-toolkit",
+      "repo": "microsoft/agent-governance-toolkit",
+      "license": "MIT",
+      "stars": 6782,
+      "language": "Python",
+      "created": "2026-03-02",
+      "updated": "2026-12-20",
+      "forks": 1105,
+      "open_issues": 205,
+      "commits_30d": 89,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 50168,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/hsianghui/status/2134576768778645728"
+      ],
+      "fetched_at": "2026-12-21T03:46:44.828583+00:00",
+      "path": "entries/agent-framework/microsoft-agent-governance-toolkit.md",
+      "summary": "READMEでは、AIエージェントのツール関数をポリシーで判定し、決定を監査ログに記録し、拒否時にGovernanceDeniedを発生させる方法を説明している。YAMLポリシー例には、破壊的操作の拒否とメール送信時の承認要求がある。これらはREADMEに記載された機能説明であり、独立した動作検証結果ではない。"
+    },
+    {
       "name": "LoopForge",
       "genre": "agent-framework",
       "url": "https://github.com/Tencent/LoopForge",
@@ -16714,6 +16807,37 @@
       "summary": "READMEによると、Hermes Agentを使うボットチームをチャットで操作し、各ボット専用の画面を共有コンピューター上に用意して、作業の閲覧やマウス・キーボード操作を行える。ボット間メッセージ、定期タスク、音声会話、X検索、接続アプリ、タスク一覧、生成ファイルのライブラリも説明されている。接続アプリの操作は、チャ"
     },
     {
+      "name": "OpenAgentCore",
+      "genre": "agent-framework",
+      "url": "https://github.com/MiniMax-AI/OpenAgentCore",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるv0.23.0のサブエージェント最大25件、別スレッドでの実行、MCPサーバー対応、Vault連携ヘッダーは、添付READMEでは確認できません。",
+      "repo": "MiniMax-AI/OpenAgentCore",
+      "stars": 392,
+      "forks": 52,
+      "open_issues": 28,
+      "size_kb": 46528,
+      "language": "Go",
+      "created": "2026-09-21",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 82,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/VoltableCom/status/2134579152581779802"
+      ],
+      "fetched_at": "2026-12-21T03:44:13.043376+00:00",
+      "path": "entries/agent-framework/minimax-ai-openagentcore.md",
+      "summary": "READMEは、ツールを使い長時間動作するエージェントを、各自のサンドボックス内で実行するオープンソース実装と説明しています。モデルは利用者側で接続します。投稿にあるサブエージェントやMCPの詳細は、このREADMEでは確認できません。"
+    },
+    {
       "name": "DYZ MedPaper",
       "genre": "agent-framework",
       "url": "https://github.com/duyunzhoudyz/dyz-med-paper-skills",
@@ -17151,6 +17275,37 @@
       "fetched_at": "2026-12-14T05:56:09.250735+00:00",
       "path": "entries/agent-framework/wanshuiyin-superaris.md",
       "summary": "研究目標を主エージェントと相談し、持続するエージェントチームを作って作業を分担できます。主エージェントが結果を確認し、次に行う作業を記録します。利用者は各メンバーのセッションに参加して議論や下書きを進められます。READMEでは、Codexが実験実装や証拠の確認を、Geminiが議論や論文執筆を担う例を説明しています。"
+    },
+    {
+      "name": "AI Motion Studio",
+      "genre": "agent-framework",
+      "url": "https://github.com/gmidave/ai-motion-studio",
+      "repo": "gmidave/ai-motion-studio",
+      "license": "unknown",
+      "stars": 251,
+      "language": "Shell",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "forks": 33,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 33,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2134756370985472099"
+      ],
+      "fetched_at": "2026-12-21T03:42:57.693169+00:00",
+      "path": "entries/agent-framework/gmidave-ai-motion-studio.md",
+      "summary": "READMEは、Codex・Claude Code・Cursor向けのエージェント振り分け設定、6つのスキル、プロファイル別インストーラー、スターターテンプレート、制作パイプラインのスクリプト、Blender MCP設定例を提供すると説明している。38件のツールを一括で同梱せず、用途に応じて選ぶ構成としている。"
     },
     {
       "name": "Agentero × DeepSeek Harness",
@@ -48745,6 +48900,37 @@
       "summary": "公式READMEは、量的取引を学ぶコース兼ツールキットとして、学習マップ、30日計画、44の取引戦略、13件の実行可能なPythonバックテスト、ChatGPT/Codex向け資料などを案内している。また、別経路として取引エージェントを用いるデスクを掲載し、READMEの説明では調査とペーパートレードが既定で、実取引は"
     },
     {
+      "name": "11Charts",
+      "genre": "finance-quant",
+      "url": "https://github.com/11charts/11charts-app",
+      "repo": "11charts/11charts-app",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEからライセンス条件を確認できませんでした。利用条件は不明です。 GitHub APIでライセンスを確認できていません。",
+      "stars": 1014,
+      "forks": 292,
+      "open_issues": 0,
+      "size_kb": 559,
+      "language": "unknown",
+      "created": "2026-12-12",
+      "updated": "2026-12-20",
+      "archived": false,
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2134578302220390709"
+      ],
+      "fetched_at": "2026-12-21T03:44:50.993274+00:00",
+      "path": "entries/finance-quant/11charts-11charts-app.md",
+      "summary": "公式READMEは、Footprint、delta clusters、CVD、volume profile、TPO、DOM ladder、big trades、liquidationsを挙げています。また、チャートを開いている間に受信したtickをディスクへ記録し、tick replayで再生できると説明しています。p"
+    },
+    {
       "name": "Frankfurt Hedgehogs — IMC Prosperity 3戦略と知見",
       "genre": "finance-quant",
       "url": "https://github.com/TimoDiehm/imc-prosperity-3",
@@ -57633,6 +57819,37 @@
       "summary": "Brown Dust 2のキャラクターアニメーションをブラウザーで確認するウェブサイト。投稿者はLive2DとSpineへの対応を説明している。"
     },
     {
+      "name": "awesome-free-ai",
+      "genre": "link-service",
+      "url": "https://github.com/KhairallahA/awesome-free-ai",
+      "repo": "KhairallahA/awesome-free-ai",
+      "license": "MIT",
+      "stars": 508,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "forks": 60,
+      "open_issues": 4,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 197,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "142サービス、94のLLM API、110のモデルエンドポイントという数値や各サービスの無料条件はREADMEの記載です。提供元の根拠リンクは示されていますが、この確認ではリンク先や最新の利用条件を照合していません。利用前に提供元の公式情報で確認してください。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2134598647815811287"
+      ],
+      "fetched_at": "2026-12-21T03:43:11.325654+00:00",
+      "path": "entries/link-service/khairallaha-awesome-free-ai.md",
+      "summary": "READMEは、無料AIサービスを7カテゴリに整理し、LLM API、コーディングエージェント、画像・動画・音声、検索、GPU、ローカル実行などの一覧へ案内すると説明しています。各行には無料提供の内容、制限、カード要否、提供元ページへのリンクを載せるとしています。件数や個々のサービスの条件はREADME上の説明です。"
+    },
+    {
       "name": "K7",
       "genre": "link-service",
       "url": "https://github.com/kaybi-gh/K7",
@@ -61116,6 +61333,37 @@
       "summary": "MoodleのWeb Service APIから、登録コース、最近の更新、未提出課題と期限、クイズの受験状態、コース内ファイル情報を取得するMCPツールを提供する。週次ダイジェストも生成できる。READMEでは10個の読み取り系ツールを説明し、別途、moodle_download_weekによる週単位のファイル保存機能"
     },
     {
+      "name": "qc-meteo",
+      "genre": "mcp-server",
+      "url": "https://github.com/xiaoguo123456/qc-meteo",
+      "repo": "xiaoguo123456/qc-meteo",
+      "license": "MIT",
+      "stars": 198,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-15",
+      "forks": 4,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1270,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはTokenを無料で取得できると説明しているが、利用上限や継続条件は記載されていない。サービスへの登録やAPI呼び出しは未実施。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/KOF97AI/status/2134579406857269646"
+      ],
+      "fetched_at": "2026-12-21T03:44:05.289858+00:00",
+      "path": "entries/mcp-server/xiaoguo123456-qc-meteo.md",
+      "summary": "公式READMEでは、中国の都市天気・気象警報、ECMWF IFS/AIFS・NOAA GFS・CMA GRAPESの予報、ECMWF 51メンバーの集合予報、ERA5の歴史データを扱うAPIを案内している。REST API、CLI、Agent Skill、7ツールを備えるRemote MCP Serverを提供すると"
+    },
+    {
       "name": "x-post-reader",
       "genre": "mcp-server",
       "url": "https://github.com/escape9th/x-post-reader",
@@ -62917,6 +63165,37 @@
       "last_release_at": "",
       "path": "entries/model-serving/deepseek-ai-deepinfer.md",
       "summary": "DeepSeek-V4.1-Flashをオフラインで推論し、構造化出力などを扱う。"
+    },
+    {
+      "name": "Experiential",
+      "genre": "model-serving",
+      "url": "https://github.com/experientiallabs/experiential",
+      "repo": "experientiallabs/experiential",
+      "stars": 25038,
+      "forks": 393,
+      "open_issues": 237,
+      "size_kb": 133597,
+      "language": "Python",
+      "created": "2026-06-24",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2134721747295633799"
+      ],
+      "fetched_at": "2026-12-21T03:42:20.680893+00:00",
+      "path": "entries/model-serving/experientiallabs-experiential.md",
+      "summary": "公式READMEによると、Experientialはエージェントワークフロー向けのゲートウェイ兼ルーターです。ホスト型、BYOK、ローカルのモデルをOpenAI互換API経由で利用でき、ユーザーやエージェントごとのモデル利用・用途・支出を制御する機能や、本番トラフィックを基に品質・速度・コスト向けのルーターまたはモデル"
     },
     {
       "type": "repo",
@@ -94839,6 +95118,37 @@
       "summary": "MuseからGrok Buildの組み込みx_searchを呼び出し、Xの公開投稿を検索する。READMEでは、日付・アカウント・URLとともにトレンド投稿、返信、引用を取得すると説明している。検索結果はGrokが生成する要約であり、重要な判断では元投稿をURLから確認するよう記載されている。"
     },
     {
+      "name": "Poseidon's Kiss",
+      "genre": "other",
+      "url": "https://github.com/noclipepe/poseidons-kiss",
+      "repo": "noclipepe/poseidons-kiss",
+      "license": "unknown",
+      "stars": 107,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 8,
+      "open_issues": 6,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 27548,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実物のトイレを使っておらず、投射物の経路も規定していると説明しています。ボウルの優位性はコミュニティレビューで投射物の動きにも依存すると指摘され、120組での差は p=0.093 と記載されています。結果はシミュレーション上の報告であり、実用上の効果は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/HeLi8866/status/2134656556885328331"
+      ],
+      "fetched_at": "2026-12-21T03:42:45.625508+00:00",
+      "path": "entries/other/noclipepe-poseidons-kiss.md",
+      "summary": "トイレの水はねを2次元のFLIP/PIC系流体ソルバーでシミュレーションし、ボウル形状や水面上のトイレットペーパー配置を比較する研究コードとデータを公開しています。READMEでは、試した54形状のうち新設計48種を含む比較や、紙を1枚・2枚使う条件の比較を報告しています。"
+    },
+    {
       "name": "myradio",
       "genre": "other",
       "url": "https://github.com/monoradio102/myradio",
@@ -96853,6 +97163,37 @@
       "summary": "React製のPWAでアイソメトリック図を作成できます。コンポーネントをキャンバスに配置し、ノード間を接続できます。ブラウザーセッションへのクイック保存、自動保存、JSON形式でのエクスポートとインポートに対応するとREADMEに記載されています。"
     },
     {
+      "name": "LatentFlow",
+      "genre": "other",
+      "url": "https://github.com/alisson-anjos/LatentFlow",
+      "repo": "alisson-anjos/LatentFlow",
+      "license": "MIT",
+      "stars": 15,
+      "language": "Python",
+      "created": "2026-12-03",
+      "updated": "2026-12-20",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 29395,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではearly previewとされ、マルチGPU検証表は6モデルファミリーの2×A40構成を対象としています。3～8 GPU構成とRTX 5090でのマルチGPU動作は未検証と記載されています。その他の機能・性能の説明もREADMEの記述として扱い、独立確認済みとはしていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2134777480019943769"
+      ],
+      "fetched_at": "2026-12-21T03:41:08.136838+00:00",
+      "path": "entries/other/alisson-anjos-latentflow.md",
+      "summary": "READMEによると、ノードベースの画面でAI学習パイプラインを組み立て、データセットを準備するPyTorch中心のスタジオです。LoRA/DoRA学習、ワークフローテンプレート、複数の拡散モデル系統、単一プロセスのPyTorchマルチGPU学習などを説明しています。記載された機能や検証結果はREADME上の説明です。"
+    },
+    {
       "name": "PlayBridge",
       "genre": "other",
       "url": "https://github.com/ramalhoboss/PlayBridge",
@@ -97377,6 +97718,37 @@
       "fetched_at": "2026-11-23T04:16:38.140255+00:00",
       "path": "entries/other/senzukisu-kagero.md",
       "summary": "ピクセル単位で描画し、レイヤーやパレットを編集できます。フレームごとのタイミング設定、タイムライン、アニメーションプレビュー、オニオンスキンを備え、PNG・JPEG・WebP・アニメーションGIF/WebP・JSONメタデータ付きスプライトシートに書き出せます。Luaプラグインにも対応します。"
+    },
+    {
+      "name": "Qwen 9B Shader",
+      "genre": "other",
+      "url": "https://github.com/gokayfem/qwen-9b-shader",
+      "repo": "gokayfem/qwen-9b-shader",
+      "license": "MIT",
+      "stars": 4,
+      "language": "HTML",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 2598,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コンパイル・描画の成功率や視覚評価はREADME記載の開発時チェックで、独立検証ではありません。視覚評価は主観的で、出力品質はサンプリング設定・バッチサイズ・ハードウェアにより変わるとREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2134817879782518945"
+      ],
+      "fetched_at": "2026-12-21T03:40:26.920395+00:00",
+      "path": "entries/other/gokayfem-qwen-9b-shader.md",
+      "summary": "Qwen3.5-9B向けV23 LoRAアダプターで、英語の情景説明からアニメーションするWebGL2フラグメントシェーダーのGLSLを一度の生成で作成します。生成コードは確認・編集でき、付属viewerで実行できます。"
     },
     {
       "name": "AI PM Job Radar",
@@ -110691,6 +111063,37 @@
       "summary": "LTX-Video v0.9.xは動画生成モデル。READMEでは、テキストからの動画生成に加えて、画像からの動画生成、複数キーフレームによる条件付け、キーフレームアニメーション、動画の前後への延長、動画から動画への変換をサポートすると説明している。また、音声と動画の同期生成、最大50 FPS・ネイティブ4K出力につい"
     },
     {
+      "name": "LTX-2",
+      "genre": "video-gen",
+      "url": "https://github.com/Lightricks/LTX-2",
+      "repo": "Lightricks/LTX-2",
+      "license": "Apache-2.0",
+      "stars": 10740,
+      "language": "Python",
+      "created": "2026-01-03",
+      "updated": "2026-11-24",
+      "forks": 1734,
+      "open_issues": 30,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 2691,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順と機能説明は独立に実行・検証していない。モデル重みにはコードとは別のライセンスが適用される。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2134753942672134287"
+      ],
+      "fetched_at": "2026-12-21T03:45:13.389560+00:00",
+      "path": "entries/video-gen/lightricks-ltx-2.md",
+      "summary": "公式READMEはLTX-2を、音声と映像を同期して生成するDiTベースの動画生成モデルと説明している。DistilledPipelineのQuick Startはテキストから音声付き動画を生成する手順を示す。これらはREADMEの説明であり、独立した性能評価ではない。"
+    },
+    {
       "name": "OpenShorts",
       "genre": "video-gen",
       "url": "https://github.com/mutonby/openshorts",
@@ -114964,6 +115367,37 @@
       "summary": "RemotionでのReactベースの動画制作、Manimでの数理アニメーション、Playwright MCPでの画面録画、YouTubeのクリップ・字幕処理、FFmpegでの変換・圧縮の手順を探せる。"
     },
     {
+      "name": "Surround",
+      "genre": "video-gen",
+      "url": "https://github.com/facebookresearch/surround",
+      "repo": "facebookresearch/surround",
+      "license": "unknown",
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-17",
+      "forks": 6,
+      "open_issues": 1,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 513422,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は生成動画を3Dスプラットシーンに再構築できると述べているが、添付READMEではその手順や機能を確認できない。READMEが説明するのは点群による3D条件付けと360°動画生成。 GitHub APIでライセンスを確認できていません。",
+      "stars": 110,
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2134774091479437567"
+      ],
+      "fetched_at": "2026-12-21T03:41:49.090507+00:00",
+      "path": "entries/video-gen/facebookresearch-surround.md",
+      "summary": "複数の視点画像、カメラパス、プロンプトを入力し、カメラ経路に沿った360°動画を生成する。READMEは1920×960および2880×1440の出力チェックポイントを説明している。4ステップの自己回帰型モデルと40ステップの双方向モデルがある。"
+    },
+    {
       "repo": "gmpetrov/agent-screenplay",
       "name": "Screenplay",
       "genre": "video-gen",
@@ -116930,6 +117364,24 @@
       "fetched_at": "2026-11-09T14:21:50Z",
       "path": "links/video-gen/ffmpeg.org-ffmpeg.md",
       "summary": "動画・音声の録画、変換、ストリーミングを行うクロスプラットフォームのツール群。投稿の CGI スタックでは、完成した映像を 16:9・9:16・1:1 などの納品フォーマットに変換する『DELIVER』工程を担う。"
+    },
+    {
+      "name": "GPT-6.3 Astra＋Blender＋HappyWanで一鏡到底動画を作る手順",
+      "genre": "video-gen",
+      "url": "https://x.com/TanLuAI/status/2133475248846884999",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と制作結果は作者の説明に基づく。独立した再現・実用性の確認はしていない。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/TanLuAI/status/2134580874780021233"
+      ],
+      "fetched_at": "2026-12-21T03:37:51.338077+00:00",
+      "path": "articles/2026-12-17-author-gpt-6.3-astra-blender-happywan.md"
     },
     {
       "name": "GoShortのAI短編ドラマ制作・配信構想",
