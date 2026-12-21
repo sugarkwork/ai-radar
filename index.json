@@ -1,5 +1,5 @@
 {
-  "count": 4149,
+  "count": 4161,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10863,6 +10863,37 @@
       "summary": "平文で目標を書くと、調査・開発・インフラ担当に分かれたサブエージェント群が計画を立て、nmap・Metasploit・sqlmap など20以上のツールを Docker サンドボックス内で実行してレポートを返す。"
     },
     {
+      "name": "oh-my-codex (OMX)",
+      "genre": "agent-framework",
+      "url": "https://github.com/Yeachan-Heo/oh-my-codex",
+      "repo": "Yeachan-Heo/oh-my-codex",
+      "license": "MIT",
+      "stars": 33973,
+      "language": "TypeScript",
+      "created": "2026-02-02",
+      "updated": "2026-12-21",
+      "forks": 2544,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 43754,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはmacOS/LinuxとCodex CLIを推奨し、ネイティブWindowsとCodex Appは既定の利用環境ではなく、動作が不安定になる可能性がありサポートも限定的と説明している。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134576540054687844"
+      ],
+      "fetched_at": "2026-12-21T03:58:42.291371+00:00",
+      "path": "entries/agent-framework/yeachan-heo-oh-my-codex.md",
+      "summary": "公式READMEでは、oh-my-codex (OMX) をOpenAI Codex CLI向けのワークフローレイヤーと説明している。$plan、$ultragoal、$team、$code-review、$ultraqaを個別に呼び出せ、プロジェクトのガイダンス、計画、ログ、状態を.omx/に保持すると記載されている"
+    },
+    {
       "name": "GBrain",
       "genre": "agent-framework",
       "url": "https://github.com/garrytan/gbrain",
@@ -18564,6 +18595,37 @@
       "summary": "名前付きのAIエージェントが会話・メモリ・スケジュールを保持し、共有コンピューター上のブラウザー、シェル、ファイルシステムを使う。ツール実行の承認、エージェント間の引き継ぎ、グループスレッド、ルーチン、ACP対応エディターとの接続機能をREADMEが説明している。"
     },
     {
+      "name": "multiagents",
+      "genre": "agent-framework",
+      "url": "https://github.com/zetbrush/multiagents",
+      "repo": "zetbrush/multiagents",
+      "license": "unknown",
+      "stars": 52,
+      "language": "TypeScript",
+      "created": "2026-03-25",
+      "updated": "2026-12-01",
+      "forks": 17,
+      "open_issues": 5,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 26,
+      "size_kb": 519,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得済みリポジトリ情報で unknown。READMEにもライセンス条件の記載がないため、利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134576540054687844"
+      ],
+      "fetched_at": "2026-12-21T03:58:55.935049+00:00",
+      "path": "entries/agent-framework/zetbrush-multiagents.md",
+      "summary": "公式READMEは、Claude Code、Codex CLI、Antigravity CLI（旧Gemini CLIも条件付きで対応）をMCPベースで連携し、エージェント間の発見・メッセージング、役割割り当て、ファイル調整、タスク管理、レビュー、共有知識、セッション維持を行う仕組みとして説明している。ローカルのBro"
+    },
+    {
       "repo": "ry0narushima/bettersearch",
       "name": "BetterSearch",
       "genre": "agent-framework",
@@ -19189,6 +19251,37 @@
       "last_release_at": "",
       "path": "entries/agent-framework/terrarium-sh-terrarium_examples.md",
       "summary": "Terrarium向けの設定例を参照できる。READMEでは公式例、第三者が使う非公式例、試した・調査した例の3種類に分類されている。"
+    },
+    {
+      "name": "Codex Team Orchestrator",
+      "genre": "agent-framework",
+      "url": "https://github.com/ajjucoder/codex-team-orchestrator",
+      "repo": "ajjucoder/codex-team-orchestrator",
+      "license": "MIT",
+      "language": "TypeScript",
+      "created": "2026-02-11",
+      "updated": "2026-02-13",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 698,
+      "archived": false,
+      "stars": 1,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134576540054687844"
+      ],
+      "fetched_at": "2026-12-21T03:58:51.083322+00:00",
+      "path": "entries/agent-framework/ajjucoder-codex-team-orchestrator.md",
+      "summary": "READMEによると、Codex主導の制御プレーンと専門ワーカーのチーム、共有メッセージバス、タスクボード、成果物交換、調停を備える複数エージェント調整ランタイム。fast、default、deepのYAML動作プロファイルを切り替えられ、max_threads=6の上限内で適応的にfan-outする構成を掲げている。"
     },
     {
       "type": "link",
@@ -22463,6 +22556,24 @@
       "path": "articles/2026-11-04-author-covert-underperformance-on-safety-research-tasks.md"
     },
     {
+      "name": "Critical RCE Vulnerability in mcp-remote: CVE-2025-6514 Threatens LLM Clients",
+      "genre": "article",
+      "url": "https://jfrog.com/blog/2025-6514-critical-mcp-remote-rce-vulnerability/",
+      "published": "2025-07-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Windowsでの任意コマンド実行などの実証はJFrog記事中の著者報告。独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/earnest_penfold/status/2134574851767595350"
+      ],
+      "fetched_at": "2026-12-21T03:55:34.944536+00:00",
+      "path": "articles/2025-07-09-author-critical-rce-vulnerability-in-mcp-remote-cve-2025-6514-threatens-llm-clients.md"
+    },
+    {
       "name": "Critique of World Model",
       "genre": "article",
       "url": "https://arxiv.org/abs/2507.05169",
@@ -24016,6 +24127,24 @@
       ],
       "fetched_at": "2026-12-20T09:27:46.727654+00:00",
       "path": "articles/2026-11-15-author-how-to-get-claude-to-design-without-ai-slop-in-40-minutes-nate-parrott-e8e4beed11.md"
+    },
+    {
+      "name": "How to Give Grok Bot Perfect Memory (Obsidian Setup)",
+      "genre": "article",
+      "url": "https://x.com/aiedge_/status/2130686548488405295",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：記事にある「perfect memory」や、ノートを追加すると目標・好みを理解しやすくなるという効果、個別のプロンプトの実用性・再現性は独立検証されていません。記事はObsidian Headless Syncについてベータ版かつObsidian Sync契約が必要と述べています。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134574639145705804"
+      ],
+      "fetched_at": "2026-12-21T04:00:04.700350+00:00",
+      "path": "articles/2026-12-09-author-how-to-give-grok-bot-perfect-memory-obsidian-setup.md"
     },
     {
       "name": "How to Hand Your Entire Content Routine to Grok Bot and Stop Paying for It (Full Guide)",
@@ -32412,6 +32541,37 @@
       "summary": "READMEによると、ObscuraはウェブスクレイピングとAIエージェント自動化向けのRust製ヘッドレスブラウザーエンジンです。V8でJavaScriptを実行し、Chrome DevTools Protocolエンドポイントを介してPuppeteerやPlaywrightから接続できます。スクリーンショット、ライ"
     },
     {
+      "name": "Anthropic Cybersecurity Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "license": "Apache-2.0",
+      "stars": 37902,
+      "language": "Python",
+      "created": "2026-02-25",
+      "updated": "2026-12-10",
+      "forks": 4661,
+      "open_issues": 93,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 9136,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は817個・29分野と述べるが、対象リポジトリのREADMEは818個・34分野と記載している。本文ではREADME記載の値を採用。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/shenxiankk/status/2121208202713038851"
+      ],
+      "fetched_at": "2026-12-21T03:55:03.373716+00:00",
+      "path": "entries/coding-agent/mukul975-anthropic-cybersecurity-skills.md",
+      "summary": "READMEによると、MITRE ATT&CKやNIST CSFなどの枠組みに対応づけたサイバーセキュリティ技能を、AIエージェント向けに提供する。脅威ハンティング、インシデント対応、フォレンジック、レッドチームなどを含むと説明されている。README記載の規模は818技能・34分野。これはリポジトリ作者の説明であり、"
+    },
+    {
       "repo": "VoltAgent/awesome-agent-skills",
       "name": "Awesome Agent Skills",
       "genre": "coding-agent",
@@ -35281,6 +35441,37 @@
       "fetched_at": "2026-12-03T01:16:22.533412+00:00",
       "path": "entries/coding-agent/google-agents-cli.md",
       "summary": "コーディングエージェント向けのCLIとスキルを提供し、ADKエージェントの作成、既存プロジェクトの拡張、評価、Google Cloudへのデプロイ、Geminiへの登録などを支援する。CLIはコーディングエージェントなしでも利用できる。"
+    },
+    {
+      "name": "Reverse API Engineer",
+      "genre": "coding-agent",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "repo": "kalil0321/reverse-api-engineer",
+      "license": "MIT",
+      "stars": 6476,
+      "language": "Python",
+      "created": "2025-12-23",
+      "updated": "2026-12-20",
+      "forks": 665,
+      "open_issues": 17,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 51056,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成されたクライアントの実用性・再現性は独立に確認していません。READMEに記載された機能・効果は作者側の説明です。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134577295025455185"
+      ],
+      "fetched_at": "2026-12-21T03:57:13.031651+00:00",
+      "path": "entries/coding-agent/kalil0321-reverse-api-engineer.md",
+      "summary": "Webサイトをブラウザーで操作して通信をHARファイルに記録し、その通信をもとにPython、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShellのAPIクライアントを生成するとREADMEは説明しています。生成物の実用性や動作は独立検証していません。"
     },
     {
       "name": "Phone Harness",
@@ -42685,6 +42876,37 @@
       "fetched_at": "2026-11-22T14:27:33.743355+00:00",
       "path": "entries/coding-agent/brewed-ops-talking-explainer.md",
       "summary": "Claude Codeのスキルとして、話題の調査とナレーション原稿作成、録音音声の単語単位のタイミング抽出、絵コンテ作成、場面アニメーション、プレゼンターの口の動き・ポーズ・まばたきの同期、動画のレンダリングと同期確認を行うとREADMEは説明しています。1920×1080・60fpsの動画と、依頼時の縦長版を案内して"
+    },
+    {
+      "name": "Codex Agents/Subagents Library",
+      "genre": "coding-agent",
+      "url": "https://github.com/proflead/codex-agents-library",
+      "repo": "proflead/codex-agents-library",
+      "license": "MIT",
+      "stars": 75,
+      "language": "Shell",
+      "created": "2026-06-29",
+      "updated": "2026-07-29",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3548,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134576540054687844"
+      ],
+      "fetched_at": "2026-12-21T03:57:24.358944+00:00",
+      "path": "entries/coding-agent/proflead-codex-agents-library.md",
+      "summary": "READMEによると、ソフトウェア開発、レビュー、計画、デザイン、DevOps、デバッグ、Bufferのコンテンツ運用向けに、36種類のプロジェクト単位のカスタムサブエージェントを提供する。オーケストレーション、各言語の開発、テスト、セキュリティ監査などの役割が掲載されている。"
     },
     {
       "name": "animated-svg",
@@ -52482,6 +52704,37 @@
       "fetched_at": "2026-12-02T15:42:21.377197+00:00",
       "path": "entries/image-gen/yebisu0529-ship-it-comfyui-ben3.md",
       "summary": "BEN3チェックポイントを読み込み、画像バッチや動画フレーム列の背景除去を行うComfyUIカスタムノードです。出力は透過RGBA、または黒・白・緑・指定色を合成したRGBから選べ、MASKも出力します。精度はauto/fp16/bf16/fp32、推論解像度は256〜2048、バッチサイズは1〜64に設定できます。"
+    },
+    {
+      "name": "Pixel Grove",
+      "genre": "image-gen",
+      "url": "https://github.com/laat/pixel-grove",
+      "repo": "laat/pixel-grove",
+      "license": "CC0-1.0",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 10563,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/dextune/status/2134574533353074893"
+      ],
+      "fetched_at": "2026-12-21T03:56:50.525230+00:00",
+      "path": "entries/image-gen/laat-pixel-grove.md",
+      "summary": "READMEによると、ブラウザー上でSeed・Growth・Decayを調整してピクセルアートの木を生成し、プレビュー背景と地面の影を含まない160×160の透過PNGを保存できます。Blenderシーンを開き、Growth・Decay・Seedを設定してF12でレンダリングする方法も案内されています。"
     },
     {
       "name": "Snow Meme",
@@ -65745,6 +65998,37 @@
       "fetched_at": "2026-12-02T20:23:09.587962+00:00",
       "path": "entries/model-serving/zellige-ai-basinkv.md",
       "summary": "KVキャッシュの一部をGPU上の作業領域に保持し、残りをホストRAMまたはNVMeに置く。READMEではllama.cpp、SGLang、vLLM V1向けの統合を案内している。"
+    },
+    {
+      "name": "Abyss",
+      "genre": "model-serving",
+      "url": "https://github.com/zephel01/Abyss",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Cascade-3対応、量子化ファイル容量、必要VRAM、容量不足時の動作、モデル配布物のOpenMDW-1.1ライセンスは投稿者の記載。添付READMEではこれらのCascade-3固有情報を確認できず、独立した実用・再現性確認もない。README記載のMITはAbyssリポジトリのライセンスであり、投稿者が述べるモデル配布物のライセンスとは対象が異なる。",
+      "repo": "zephel01/Abyss",
+      "stars": 87,
+      "forks": 14,
+      "open_issues": 16,
+      "size_kb": 52678,
+      "language": "Cuda",
+      "created": "2026-10-10",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/zephel01_vc/status/2134572383327682948"
+      ],
+      "fetched_at": "2026-12-21T04:00:09.832282+00:00",
+      "path": "entries/model-serving/zephel01-abyss.md",
+      "summary": "Abyssは大規模MoEモデル向けのローカル推論エンジンで、VRAM・RAM・NVMe SSDにエキスパートを分散して読み込み、ブラウザチャットとOpenAI／Anthropic互換APIを提供するとREADMEに記載されています。投稿者はv1.3.283でNemotron-Labs Cascade-3-30B-A3B"
     },
     {
       "name": "Pi-Bifrost",
@@ -92955,6 +93239,37 @@
       "summary": "動画・音声のダウンロードとローカル素材管理、字幕検索、形式変換、精密な切り抜き、字幕生成などに対応するとREADMEに記載。動画の音声をローカルで文字起こしし、文字稿とキーフレームをAI対話に渡す機能や、MCPサーバー経由でAIアシスタントからダウンロード・変換・字幕・素材検索などを操作する機能も説明されている。"
     },
     {
+      "name": "MeshXL",
+      "genre": "other",
+      "url": "https://github.com/OpenMeshLab/MeshXL",
+      "repo": "OpenMeshLab/MeshXL",
+      "license": "MIT",
+      "stars": 343,
+      "language": "Python",
+      "created": "2024-05-30",
+      "updated": "2025-04-04",
+      "forks": 14,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 20452,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134574537488691283"
+      ],
+      "fetched_at": "2026-12-21T03:56:39.896364+00:00",
+      "path": "entries/other/openmeshlab-meshxl.md",
+      "summary": "MeshXLは、Neural Coordinate Field（NeurCF）表現を用いて3Dメッシュを生成するモデル群です。READMEは無条件生成と部分メッシュ補完に対応すると説明しています。テキスト条件付き生成については、350Mモデルを使う手順も掲載されています。"
+    },
+    {
       "name": "OpenVT",
       "genre": "other",
       "url": "https://github.com/erodozer/open-vt",
@@ -97503,6 +97818,35 @@
       "fetched_at": "2026-11-24T06:31:01.818380+00:00",
       "path": "entries/other/taruma-scriptflow.md",
       "summary": "Auteur Scriptのプレーンテキスト脚本を編集・可視化・監査・書き出しできる。READMEでは、ライブ編集とソース編集、シーンの読み取り専用グラフ表示、決定的なScript Supervisor診断、ローカルの脚本ライブラリと版履歴、JSON IRの操作を説明している。任意のブラウザ内AIアシスタントも備え、B"
+    },
+    {
+      "name": "woora",
+      "genre": "other",
+      "url": "https://github.com/zaffre001/woora",
+      "repo": "zaffre001/woora",
+      "license": "MIT",
+      "stars": 7,
+      "language": "C#",
+      "created": "2026-12-17",
+      "updated": "2026-12-21",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 59,
+      "commit_cadence": "daily",
+      "commits_90d": 59,
+      "size_kb": 153116,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2134573011680604332"
+      ],
+      "fetched_at": "2026-12-21T03:58:55.823576+00:00",
+      "path": "entries/other/zaffre001-woora.md",
+      "summary": "公式READMEによると、レイヤー分けされたPSDまたはPNGフォルダーから2Dキャラクターをリグ・アニメーションし、Unity、Godot、ブラウザーで再生できる。髪や布の物理、顔の表情・向き、IK、衣装、クリップの重ね再生などを説明している。これらはREADMEに記載された機能で、個別に動作を確認した結果ではない。"
     },
     {
       "name": "剪坊",
