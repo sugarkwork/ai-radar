@@ -321,6 +321,9 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: giorgionetg の投稿](https://x.com/giorgionetg/status/2134602794938028275)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: ggboy16888 の投稿](https://x.com/ggboy16888/status/2134461283848056861)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: getpocketcore の投稿](https://x.com/getpocketcore/status/2120909484742643963)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: flxrnc の投稿](https://x.com/flxrnc/status/2134725716516262360)
@@ -645,6 +648,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2122165626240155768)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RayFernando1337 の投稿](https://x.com/RayFernando1337/status/2134667308115341751)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Rahulsinr の投稿](https://x.com/Rahulsinr/status/2120853783861469423)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: QuickMagic_cn の投稿](https://x.com/QuickMagic_cn/status/2120826348994429306)
@@ -775,6 +781,8 @@
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2134636435005448369)
   - GitHub APIで元のリポジトリを確認できませんでした。
+- [X: Manorgw の投稿](https://x.com/Manorgw/status/2134619573160661117)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2134610799561719933)
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: Manorgw の投稿](https://x.com/Manorgw/status/2134602963976909179)
