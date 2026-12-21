@@ -1,5 +1,5 @@
 {
-  "count": 3993,
+  "count": 4010,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1031,6 +1031,35 @@
       "summary": "画像から人の3D形状を再構成し、OBJ形式の結果やレンダリングを出力する。READMEでは、PIFuHDは入力にセグメンテーションマスクを必要としないと説明されている。"
     },
     {
+      "name": "Modly",
+      "genre": "3d-motion",
+      "url": "https://github.com/lightningpixel/modly",
+      "repo": "lightningpixel/modly",
+      "stars": 9104,
+      "forks": 875,
+      "open_issues": 124,
+      "size_kb": 26509,
+      "language": "TypeScript",
+      "created": "2026-03-17",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 20,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134622845435088966"
+      ],
+      "fetched_at": "2026-12-21T00:01:35.474618+00:00",
+      "path": "entries/3d-motion/lightningpixel-modly.md",
+      "summary": "写真からGPU上で3Dメッシュを生成する。外部モデル・処理拡張を追加でき、インポートしたメッシュの平滑化とポリゴン削減にも対応するとREADMEは説明している。"
+    },
+    {
       "name": "Google model-viewer",
       "genre": "3d-motion",
       "url": "https://github.com/google/model-viewer",
@@ -1246,6 +1275,37 @@
       "fetched_at": "2026-12-06T06:46:09.877754+00:00",
       "path": "entries/3d-motion/wjakob-instant-meshes.md",
       "summary": "READMEは、本リポジトリに論文「Instant Field-Aligned Meshes」に基づく対話型メッシングソフトウェアが含まれると説明しています。標準的な操作は、向き場を解き、続いて位置場を解いた後にメッシュを書き出す流れです。"
+    },
+    {
+      "name": "Git City",
+      "genre": "3d-motion",
+      "url": "https://github.com/srizzon/git-city",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README内のローカルGitHubログイン設定には、開発用ログインとOAuth設定の説明が混在している。OAuthを利用する場合の必須設定は不明。",
+      "repo": "srizzon/git-city",
+      "stars": 6026,
+      "forks": 290,
+      "open_issues": 31,
+      "size_kb": 42807,
+      "language": "TypeScript",
+      "created": "2026-02-20",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134622845435088966"
+      ],
+      "fetched_at": "2026-12-21T00:01:39.777752+00:00",
+      "path": "entries/3d-motion/srizzon-git-city.md",
+      "summary": "READMEによると、GitHubユーザーをピクセルアートの建物として表示する。都市の自由飛行、プロフィール閲覧、建物の装飾、ユーザー間の比較、共有用画像の出力を備える。"
     },
     {
       "name": "gsplat",
@@ -1608,6 +1668,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/nv-tlabs-kimodo.md",
       "summary": "テキストから人物やヒューマノイドの骨格モーションを生成し、複数の指示をつないで一連の動きにする。"
+    },
+    {
+      "name": "Human Motion Diffusion Model (MDM)",
+      "genre": "3d-motion",
+      "url": "https://github.com/GuyTevet/motion-diffusion-model",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの高速化率や精度に関する記述は著者の報告。独立した性能測定は未確認。",
+      "repo": "GuyTevet/motion-diffusion-model",
+      "stars": 4184,
+      "forks": 468,
+      "open_issues": 69,
+      "size_kb": 3536,
+      "language": "Python",
+      "created": "2022-09-29",
+      "updated": "2025-10-01",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134619830623891902"
+      ],
+      "fetched_at": "2026-12-20T23:57:07.484432+00:00",
+      "path": "entries/3d-motion/guytevet-motion-diffusion-model.md",
+      "summary": "PyTorchによる人体モーション生成の公式実装。Text to Motion、Action to Motion、Unconstrainedの学習・生成・評価を扱う。READMEには上半身編集と動作間の補間の追加も記載されている。"
     },
     {
       "repo": "elvarofficial/teardown",
@@ -6041,6 +6132,37 @@
       "fetched_at": "2026-12-20T07:27:39.811068+00:00",
       "path": "entries/3d-motion/tum-pbs-mantaflow.md",
       "summary": "流体シミュレーション研究向けのフレームワーク。並列化されたC++ソルバーコア、Pythonのシーン定義インターフェース、プラグインシステムを備える。流体を使った深層学習実験用のサンプルも含む。煙生成への具体的な手順はREADMEに記載されていない。"
+    },
+    {
+      "name": "ThreadFit",
+      "genre": "3d-motion",
+      "url": "https://github.com/ycwdjb599-hub/ThreadFit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある0.86 ms、九種類の材質、衝突・切断機能の詳細は添付READMEでは確認できないため本文に採用しない。実行条件と依存関係もREADMEに記載なし。",
+      "repo": "ycwdjb599-hub/ThreadFit",
+      "stars": 146,
+      "forks": 16,
+      "open_issues": 0,
+      "size_kb": 175574,
+      "language": "HTML",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/dycwjb5992363/status/2134526755847438392"
+      ],
+      "fetched_at": "2026-12-21T00:03:32.756699+00:00",
+      "path": "entries/3d-motion/ycwdjb599-hub-threadfit.md",
+      "summary": "READMEはリアルタイム布料シミュレーションを紹介し、オンライン裁布デモと走行・風場デモを案内している。服装接入用の資料もリンクされている。"
     },
     {
       "name": "vrm-rigify",
@@ -33070,6 +33192,37 @@
       "summary": "READMEでは、AIコーディングエージェントがPCゲームのエンジンや改造経路を調べ、コードを読み、改造を作成し、ゲーム内で検証するためのスキル、ツール、共有知識ベースを提供すると説明しています。アセット生成にはfal連携のほか、ローカルComfyUIや別サービスの利用方法も記載されています。"
     },
     {
+      "name": "HTML PPT Studio",
+      "genre": "coding-agent",
+      "url": "https://github.com/lewislulu/html-ppt-skill",
+      "repo": "lewislulu/html-ppt-skill",
+      "stars": 9485,
+      "forks": 788,
+      "open_issues": 14,
+      "size_kb": 9652,
+      "language": "HTML",
+      "created": "2026-04-15",
+      "updated": "2026-09-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134622845435088966"
+      ],
+      "fetched_at": "2026-12-21T00:01:35.852597+00:00",
+      "path": "entries/coding-agent/lewislulu-html-ppt-skill.md",
+      "summary": "READMEによると、HTML/CSS/JavaScriptでプレゼンテーションを作成するAgentSkill。36テーマ、15種類の全体テンプレート、36ページレイアウト、27種のCSSアニメーションと20種のCanvas FXを収録。Sキーで発表者ウィンドウを開き、現在・次のスライド、台本、タイマーを表示する。"
+    },
+    {
       "name": "Claude Cage",
       "genre": "coding-agent",
       "url": "https://github.com/Lee-xeo/Claude-Cage",
@@ -33540,6 +33693,37 @@
       "summary": "READMEは、このClaude Code SkillからNotebookLMのノートブックに質問し、アップロード済み資料をもとに回答を得る機能を説明しています。ノートブックのリンクをライブラリに保存し、質問に応じて選択する機能も記載されています。これらはREADMEの説明で、独立した動作確認ではありません。"
     },
     {
+      "name": "Code2Prompt",
+      "genre": "coding-agent",
+      "url": "https://github.com/mufeedvh/code2prompt",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "トークン数はファイル別集計とテンプレートの概算で、完成したプロンプト全体の再トークン化は行わない。JSON出力の外枠は推定に含まれない。対応OSの一覧と自然言語別の対応条件はREADMEでは不明。",
+      "repo": "mufeedvh/code2prompt",
+      "stars": 7795,
+      "forks": 459,
+      "open_issues": 29,
+      "size_kb": 8773,
+      "language": "Rust",
+      "created": "2024-03-09",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/hsianghui/status/2134613334263730422"
+      ],
+      "fetched_at": "2026-12-20T23:58:11.492670+00:00",
+      "path": "entries/coding-agent/mufeedvh-code2prompt.md",
+      "summary": "コードベースをLLM向けの単一プロンプトに整形する。対話型TUI、globと.gitignoreによるファイル選別、Handlebarsテンプレート、トークン数の推定、Gitの差分・ログ・ブランチ比較の取り込みを提供する。Python SDK、ローカルMCPサーバー、Codex向けに導入可能なエージェントスキルも案内さ"
+    },
+    {
       "name": "Claude Code Ultimate Guide",
       "genre": "coding-agent",
       "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
@@ -33958,6 +34142,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/coding-agent/microsoft-skill-recorder.md",
       "summary": "画面上の作業セッションを記録し、GitHub Copilot CLIで全体の意図と順序付きの手順を再構成する。承認した分析から、オンデマンドで実行するSKILL.md形式のSkill、またはスケジュールやトリガーで実行するAutomationを作成できる。生成物はUIクリックの再生より、gh CLIやweb_fetch"
+    },
+    {
+      "name": "Agentation",
+      "genre": "coding-agent",
+      "url": "https://github.com/benjitaylor/agentation",
+      "license": "unknown",
+      "repo": "benjitaylor/agentation",
+      "stars": 5714,
+      "forks": 457,
+      "open_issues": 34,
+      "size_kb": 6408,
+      "language": "TypeScript",
+      "created": "2026-01-18",
+      "updated": "2026-12-05",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 6,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134622845435088966"
+      ],
+      "fetched_at": "2026-12-21T00:01:45.828914+00:00",
+      "path": "entries/coding-agent/benjitaylor-agentation.md",
+      "summary": "Webページの要素やテキスト、領域に注釈を付け、セレクター・位置・文脈を含むMarkdownをコピーできる。複数選択、対応アニメーションの一時停止、同一オリジンのiframeやopen shadow root内の要素選択に対応するとREADMEは説明している。MCP経由でエージェントへの直接同期も設定できる。"
     },
     {
       "name": "Game-Anything",
@@ -51477,6 +51692,35 @@
       "fetched_at": "2026-12-15T08:13:41Z",
       "path": "models/image-gen/0ppxnhximxr-snapref-v2a.md",
       "summary": "公式モデルカードは、Animaにキャラクター画像を参照させ、別の場面を生成する用途を説明している。Character & Styleモードでは参照画像から外見と画風を引き継ぎ、Characterモードではキャラクターを参照から得て画風をプロンプトで指定する。複数の同一キャラクター画像や画像ごとの重みも扱える。カード掲載"
+    },
+    {
+      "name": "Stable Diffusion WebUI Forge - Neo",
+      "genre": "image-gen",
+      "url": "https://github.com/AndyAnttle/sd-webui-forge-classic-extended",
+      "repo": "AndyAnttle/sd-webui-forge-classic-extended",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 76152,
+      "language": "Python",
+      "created": "2026-10-11",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134623864193737198"
+      ],
+      "fetched_at": "2026-12-20T23:52:58.669035+00:00",
+      "path": "entries/image-gen/andyanttle-sd-webui-forge-classic-extended.md",
+      "summary": "READMEによると、MiniMax-H3でテキスト・画像から音声付き動画を生成できる。Ideogram 4 Studioでは領域、背景、スタイルを指定して構造化プロンプトを作成できる。AuraFlow、Pony v7、MOSS-Imageなどにも対応すると説明されている。"
     },
     {
       "name": "Unlimited-SVG",
@@ -74770,6 +75014,35 @@
       "summary": "公式READMEは、ソースコードがなくても.NETおよびUnityアセンブリをデバッグ・編集できると説明しています。デバッガではブレークポイント、ステップ実行、変数表示、複数プロセスのデバッグなどを提供し、アセンブリエディタではC#またはVisual Basicでの編集やIL編集を案内しています。"
     },
     {
+      "name": "FluentRead",
+      "genre": "other",
+      "url": "https://github.com/FluentRead/FluentRead",
+      "repo": "FluentRead/FluentRead",
+      "stars": 11579,
+      "forks": 698,
+      "open_issues": 26,
+      "size_kb": 301883,
+      "language": "TypeScript",
+      "created": "2023-12-22",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2134623484378751238"
+      ],
+      "fetched_at": "2026-12-20T23:54:50.148311+00:00",
+      "path": "entries/other/fluentread-fluentread.md",
+      "summary": "Webページの対訳表示、漫画・画像翻訳、19形式の文書翻訳、YouTube・Xなどの字幕表示に対応すると公式READMEは説明する。字幕がない場合はローカルのWhisperまたはQwen3-ASRによる文字起こしを利用できる。DeepL、OpenAI、Claude、Gemini、DeepSeek、Ollama、LM S"
+    },
+    {
       "name": "Material Web",
       "genre": "other",
       "url": "https://github.com/material-components/material-web",
@@ -74861,6 +75134,35 @@
       "fetched_at": "2026-11-27T20:14:38.989231+00:00",
       "path": "entries/other/averygan-reclip.md",
       "summary": "動画URLを入力し、yt-dlpを介して対応サイトから動画または音声を取得するWeb UI。READMEではMP4動画・MP3音声の抽出、品質・解像度選択、複数URLの一括処理、URLの重複排除を機能として挙げている。対応サイトはyt-dlpが対応するサイトと説明されている。"
+    },
+    {
+      "name": "M3E Canvas",
+      "genre": "other",
+      "url": "https://github.com/lnkiai/m3e-canvas",
+      "repo": "lnkiai/m3e-canvas",
+      "stars": 11244,
+      "forks": 1260,
+      "open_issues": 9,
+      "size_kb": 41699,
+      "language": "TypeScript",
+      "created": "2026-09-02",
+      "updated": "2026-12-01",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 41,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134622845435088966"
+      ],
+      "fetched_at": "2026-12-21T00:00:59.998076+00:00",
+      "path": "entries/other/lnkiai-m3e-canvas.md",
+      "summary": "ブラウザで Material 3 Expressive の部品を配置し、画面間のタップ・スワイプ遷移を設定できる。設計をプロンプトとしてコピーでき、任意の AI 支援や MCP 連携も用意されている。README によれば、画面はブラウザ内で編集・保存できる。"
     },
     {
       "name": "VidBee",
@@ -84155,6 +84457,37 @@
       "summary": "READMEによると、X（Twitter）のキーワード等による投稿検索、プロフィールの投稿一覧、投稿ID検索と返信・リポストしたアカウントの取得、フォロワー／フォロー一覧、プロフィール情報、ユーザー検索、トレンド取得に対応するとされる。取得結果の保存形式としてJSON、CSV、XLSXを挙げる機能はApifyホスト版の"
     },
     {
+      "name": "PecoFence",
+      "genre": "other",
+      "url": "https://github.com/DayuanJiang/PecoFence",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能と効果は作者のREADMEに基づく。外部AIエージェント側の導入条件は添付READMEでは確認できない。",
+      "repo": "DayuanJiang/PecoFence",
+      "stars": 1665,
+      "forks": 113,
+      "open_issues": 48,
+      "size_kb": 71388,
+      "language": "Rust",
+      "created": "2026-09-13",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2134624883690844637"
+      ],
+      "fetched_at": "2026-12-20T23:54:14.055059+00:00",
+      "path": "entries/other/dayuanjiang-pecofence.md",
+      "summary": "デスクトップのファイルを半透明のパネルに整理し、タブで切り替えられる。拡張子などによる自動分類、レイアウトのスナップショット、設定のエクスポート・インポートに対応すると作者は説明している。付属CLIを介してClaude Code、Codex、Cursorから設定を操作できるという。"
+    },
+    {
       "name": "Window Sweaters",
       "genre": "other",
       "url": "https://github.com/saragordic/window-sweaters",
@@ -90971,6 +91304,35 @@
       "summary": "Codex skillとして、提供された授業資料から逐頁解説PDF、指定ページ数のcheatsheet、概念別の詳細な復習資料を作る。原ページ、説明、公式・条件、出典の対応を整理し、編集可能な原稿も残す。ページ数や言語の希望に応じて学習冊子、参考資料などの形式を選べる。"
     },
     {
+      "name": "World Models 101",
+      "genre": "other",
+      "url": "https://github.com/NiluK/worldmodels101",
+      "repo": "NiluK/worldmodels101",
+      "stars": 196,
+      "forks": 136,
+      "open_issues": 0,
+      "size_kb": 49327,
+      "language": "TypeScript",
+      "created": "2026-08-19",
+      "updated": "2026-08-24",
+      "archived": false,
+      "license": "CC-BY-SA-4.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Ryrenz/status/2134622093857710203"
+      ],
+      "fetched_at": "2026-12-20T23:54:47.728971+00:00",
+      "path": "entries/other/niluk-worldmodels101.md",
+      "summary": "ワールドモデルの5分類を9章で学ぶ対話型コース。READMEによると約2時間、登録不要で、各章に操作できる例、論文への参照、短いクイズ、印刷用PDFがある。"
+    },
+    {
       "name": "Uncensored Models",
       "genre": "other",
       "url": "https://github.com/routerhubSI/uncensored-models",
@@ -94161,6 +94523,35 @@
       "fetched_at": "2026-12-05T15:17:52.130859+00:00",
       "path": "entries/other/arttemiiss-aurora-farm-watchface.md",
       "summary": "作者のREADMEによると、45秒周期で昼夜が切り替わるアニメーションを表示する。昼は小屋から出た少年が木を切り、夜はオーロラや星、羊と狼の場面が描かれる。時刻・日付、歩数と目標に応じた表示、Samsung Healthの睡眠表示設定、目標達成時の花火、低バッテリー時の表示変化、羊や小屋をタップした際の反応も説明されて"
+    },
+    {
+      "name": "PixelyStudio",
+      "genre": "other",
+      "url": "https://github.com/Ray706/PixelyStudio",
+      "repo": "Ray706/PixelyStudio",
+      "stars": 5,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1840,
+      "language": "JavaScript",
+      "created": "2026-12-19",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2134623599973859772"
+      ],
+      "fetched_at": "2026-12-20T23:54:46.013792+00:00",
+      "path": "entries/other/ray706-pixelystudio.md",
+      "summary": "READMEによると、26種類の描画ツール、12種類のエフェクト、365個の追加JASC PALパレットを備える。対称描画、レイヤー編集、フレームアニメーション、GIF・PNG・スプライトシートの書き出しに対応する。"
     },
     {
       "name": "walkman.c",
@@ -97660,6 +98051,37 @@
       "summary": "手描きイラスト〜写実写真までの **365種の画風**（FA〜FI の分類番号と 001〜365 の通し番号）、**170種のレイアウト型**（SNSカード24 / データ infographic 38 / 漫画コマ割り71 / IP デザイン13 / EC 用24）、**36種の単色テーマ**を番号で選び、中英バイリ"
     },
     {
+      "name": "IP as Logo",
+      "genre": "prompt-design",
+      "url": "https://github.com/s1dashu/ip-as-logo-skill",
+      "repo": "s1dashu/ip-as-logo-skill",
+      "stars": 6930,
+      "forks": 333,
+      "open_issues": 7,
+      "size_kb": 29773,
+      "language": "unknown",
+      "created": "2026-08-18",
+      "updated": "2026-11-06",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134622845435088966"
+      ],
+      "fetched_at": "2026-12-21T00:01:39.321966+00:00",
+      "path": "entries/prompt-design/s1dashu-ip-as-logo-skill.md",
+      "summary": "AIエージェント向けのマスコット画像生成スキル。基本形状4〜7個、主体2色と背景1色を基本に、丸く単純化したキャラクターを設計する。作者によると、3方向を提案し、承認後に6枚を独立生成する。各画像は自動選別や再試行をせずに返す。"
+    },
+    {
       "name": "LLMLingua",
       "genre": "prompt-design",
       "url": "https://github.com/microsoft/LLMLingua",
@@ -97873,6 +98295,37 @@
       "fetched_at": "2026-11-20T03:12:59.104192+00:00",
       "path": "entries/prompt-design/vincentwei1021-mg-styles-15.md",
       "summary": "15種類のモーションデザインの作例を閲覧し、各作品のスタイル説明、完全なプロンプト、ソースコードを参照できる。READMEによると、映像はSVG、Canvas、WebGL、Three.jsなどのコードで描画し、3D作品にはBlenderを使用。音楽と効果音も各作品のaudio.pyで合成する。"
+    },
+    {
+      "name": "Skills by ibelick",
+      "genre": "prompt-design",
+      "url": "https://github.com/ibelick/skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各スキルの効果は作者の説明に基づく。GrokBotとの互換性や日本語対応、詳細な実行条件はREADMEでは確認できない。",
+      "repo": "ibelick/skills",
+      "stars": 3532,
+      "forks": 162,
+      "open_issues": 2,
+      "size_kb": 343,
+      "language": "Markdown",
+      "created": "2026-11-30",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 26,
+      "commits_90d": 26,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134622845833535918"
+      ],
+      "fetched_at": "2026-12-20T23:59:31.101521+00:00",
+      "path": "entries/prompt-design/ibelick-skills.md",
+      "summary": "サイト・画像・動画の配色や書体の抽出、UIの改善点の監査、アクセシビリティやアニメーション性能の点検などを支援するスキルを収録。refine-taste は extract-taste を必要とする。"
     },
     {
       "name": "The Designer Skills Pack",
@@ -104033,6 +104486,37 @@
       "fetched_at": "2026-11-22T14:43:53.780672+00:00",
       "path": "entries/tts-audio/djibrilm-magicvoiceai.md",
       "summary": "CosyVoice 3を使うローカル音声合成スタジオ。WAV・MP3・AACファイルまたはマイク録音を使ったゼロショット音声クローニング、複数話者の会話スクリプト生成、話者ごとの感情や間の設定、GPU/CPUの推論切替を備えるとREADMEに記載されています。"
+    },
+    {
+      "name": "chibi-runtime",
+      "genre": "tts-audio",
+      "url": "https://github.com/simulacra-inc/chibi-runtime",
+      "repo": "simulacra-inc/chibi-runtime",
+      "stars": 35,
+      "forks": 2,
+      "open_issues": 1,
+      "size_kb": 1101,
+      "language": "Rust",
+      "created": "2026-11-24",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 22,
+      "commits_90d": 22,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/FumiShingai/status/2134625904349561077"
+      ],
+      "fetched_at": "2026-12-20T23:51:11.931695+00:00",
+      "path": "entries/tts-audio/simulacra-inc-chibi-runtime.md",
+      "summary": "ブラウザやNode.jsでchibiの音声認識、音声合成、読み推定、言語モデルを実行できる。音声合成では標準のchibi-yomiに加え、GoogleのMecariや独自の読み推定器を指定できる。READMEの開発元測定では、Apple M5・Node.js 22の1,000文でMecariは30文字当たり3.1ms、"
     },
     {
       "name": "VelvetVoice",
@@ -112553,6 +113037,37 @@
       "fetched_at": "2026-12-20T23:32:03.024407+00:00",
       "path": "entries/video-gen/tencent-admuse.md",
       "summary": "READMEによると、商品画像や参考広告を使い、広告動画と編集可能なプロジェクトを生成する。既存の広告を参考に商品、字幕、カット構成を変更する使い方を掲載。"
+    },
+    {
+      "name": "Claude Video Skills",
+      "genre": "video-gen",
+      "url": "https://github.com/Safiullah-Rahu/claude-video-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画の品質やQAの検出精度は作者の説明に基づく。独立した性能評価は資料から確認できない。",
+      "repo": "Safiullah-Rahu/claude-video-skills",
+      "stars": 8,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 165162,
+      "language": "JavaScript",
+      "created": "2026-10-27",
+      "updated": "2026-11-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/safiullah_rahu/status/2120856815324033327"
+      ],
+      "fetched_at": "2026-12-20T23:52:57.962309+00:00",
+      "path": "entries/video-gen/safiullah-rahu-claude-video-skills.md",
+      "summary": "Claude Code向けに61の動画制作スキルを収録。作者によると、解説動画や縦型リールをHTML、SVG、three.jsで制作し、音声、音楽、QAレポートを生成できる。"
     },
     {
       "name": "remotion-ffmpeg-skill",
