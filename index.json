@@ -1,5 +1,5 @@
 {
-  "count": 4185,
+  "count": 4199,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10829,6 +10829,37 @@
       "summary": "AIエージェントの基礎、smolagents・LlamaIndex・LangGraph、Agentic RAG、エージェントの評価を学べます。"
     },
     {
+      "name": "AionUi",
+      "genre": "agent-framework",
+      "url": "https://github.com/iOfficeAI/AionUi",
+      "repo": "iOfficeAI/AionUi",
+      "license": "Apache-2.0",
+      "stars": 34956,
+      "language": "TypeScript",
+      "created": "2025-08-07",
+      "updated": "2026-11-05",
+      "forks": 3677,
+      "open_issues": 923,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 14,
+      "size_kb": 700152,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEは途中で切れており、依存関係、実行条件、最短手順の詳細は確認できない。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134861556026343537"
+      ],
+      "fetched_at": "2026-12-21T05:45:59.443794+00:00",
+      "path": "entries/agent-framework/iofficeai-aionui.md",
+      "summary": "公式READMEによると、AionUiには内蔵エージェントがあり、ファイルの読み書き、ウェブ検索、画像生成、MCPツールを扱える。Claude Code、Codex、Hermes Agentなど外部CLIエージェントを同じインターフェースで利用する機能や、WebUI・メッセージングサービス経由のリモートアクセス、Cro"
+    },
+    {
       "repo": "vxcontrol/pentagi",
       "name": "PentAGI",
       "genre": "agent-framework",
@@ -11754,6 +11785,37 @@
       "summary": "OpenWorker Desktop Appは、調査、文書作成、コードレビューなど、デスクトップ上の作業を行うAIエージェントアプリとしてREADMEに説明されている。READMEは、会議メモから要点・未解決事項・次の手順をまとめたbriefを作成する例や、コード・依存関係のスキャン、クラウド設定のレビュー、インシデン"
     },
     {
+      "name": "NVIDIA NemoClaw",
+      "genre": "agent-framework",
+      "url": "https://github.com/NVIDIA/NemoClaw",
+      "repo": "NVIDIA/NemoClaw",
+      "license": "Apache-2.0",
+      "stars": 23246,
+      "language": "Rust",
+      "created": "2026-03-15",
+      "updated": "2026-12-21",
+      "forks": 3266,
+      "open_issues": 302,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 463193,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは対応状況がエージェント、イメージ、モデル、プラットフォームに依存するとしている。選択する構成の現行制限を確認する必要がある。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134861556026343537"
+      ],
+      "fetched_at": "2026-12-21T05:45:32.709917+00:00",
+      "path": "entries/agent-framework/nvidia-nemoclaw.md",
+      "summary": "公式READMEによると、YAMLファイルでエージェント、モデル、ツール、ネットワークアクセスを設定し、CLIまたはRust SDKでサンドボックス化されたAIエージェントの構成をプレビュー・適用できる。OpenClawまたはHermesをNVIDIA OpenShellサンドボックスで実行し、ホスト型エンドポイントま"
+    },
+    {
       "name": "AG-UI",
       "genre": "agent-framework",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
@@ -12260,6 +12322,37 @@
       "fetched_at": "2026-11-22T15:45:18.648269+00:00",
       "path": "entries/agent-framework/pipecat-ai-pipecat.md",
       "summary": "音声認識、音声合成、会話処理を組み合わせたリアルタイム音声エージェントを構築できます。音声・動画・画像などを扱うマルチモーダルエージェントや、専門エージェント間の引き継ぎ・並列処理・分散実行にも対応するとREADMEは説明しています。"
+    },
+    {
+      "name": "Eigent",
+      "genre": "agent-framework",
+      "url": "https://github.com/eigent-ai/eigent",
+      "repo": "eigent-ai/eigent",
+      "license": "Apache-2.0",
+      "stars": 16045,
+      "language": "TypeScript",
+      "created": "2025-07-29",
+      "updated": "2026-12-21",
+      "forks": 1895,
+      "open_issues": 267,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 180033,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはローカルデプロイを「完全にクラウドから分離」「外部依存なし」と説明していますが、添付されたREADMEだけでは依存関係や通信条件の詳細を確認できません。ローカルモデル統合の条件も、参照先のデプロイガイド未確認のため不明です。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/hsianghui/status/2134845258269937947"
+      ],
+      "fetched_at": "2026-12-21T05:41:38.458072+00:00",
+      "path": "entries/agent-framework/eigent-ai-eigent.md",
+      "summary": "公式READMEによると、単一エージェントで調査、ファイル編集、コードのデバッグを行い、Multi-Agent Workforceでは作業を複数エージェントに分担して結果をまとめられます。READMEは、クラウドモデル、利用者自身のAPIキー、ローカルモデルを選択できること、MCP・Skill連携、ブラウザー・ターミナ"
     },
     {
       "name": "QM",
@@ -16776,6 +16869,37 @@
       "summary": "学生・新卒向けの求人検索と応募支援ツール。/discoverで公開求人一覧や企業の求人ページを読み、適合度を評価する。/applyでは求人ごとにChromeウィンドウを開いてフォームを入力し、ページから回答を読み戻して確認したうえで、利用者が承認した応募を送信する。完了できないフォームは理由とともに保留する。"
     },
     {
+      "name": "Oh My Hermes (OMH)",
+      "genre": "agent-framework",
+      "url": "https://github.com/witt3rd/oh-my-hermes",
+      "repo": "witt3rd/oh-my-hermes",
+      "license": "MIT",
+      "stars": 412,
+      "language": "Python",
+      "created": "2026-04-07",
+      "updated": "2026-09-27",
+      "forks": 38,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 516,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。READMEに記載された機能・手順の実用性と再現性は未確認。READMEの要件はHermes Agent v0.7.0以上。任意のプラグインにはPython 3.10以上とpyyamlが必要。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134861556026343537"
+      ],
+      "fetched_at": "2026-12-21T05:46:24.554027+00:00",
+      "path": "entries/agent-framework/witt3rd-oh-my-hermes.md",
+      "summary": "READMEによると、Hermes Agent向けに、複数フェーズのウェブ調査、合意形成型の計画、要件インタビュー、検証付き実行などの組み合わせ可能なスキルを提供する。全体工程の例として omh-deep-research → omh-deep-interview → omh-ralplan → omh-ralph が"
+    },
+    {
       "name": "LLM Consortium",
       "genre": "agent-framework",
       "url": "https://github.com/irthomasthomas/llm-consortium",
@@ -17246,6 +17370,37 @@
       "summary": "画像・動画・音声・音楽の各スタジオ、コミュニティフィード、ライブラリ、開発者API、エージェントチャットを備えるWebアプリ。エージェントチャットはスタンドイン、組み込みエージェント、Hermesエージェントの各エンジンに対応する。Hermesエンジンでは、ParallaxがMCP経由でスタジオのツールをエージェントに"
     },
     {
+      "name": "CS329Z Assignment 1: Building an Agent Harness",
+      "genre": "agent-framework",
+      "url": "https://github.com/cs329z/assignment1-harness",
+      "repo": "cs329z/assignment1-harness",
+      "license": "MIT",
+      "stars": 264,
+      "language": "Python",
+      "created": "2026-09-30",
+      "updated": "2026-11-10",
+      "forks": 129,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 87,
+      "size_kb": 23435,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はCS329Zの講義全体の資料公開を述べているが、対象リポジトリのREADMEはAssignment 1のスターターリポジトリと説明しており、講義全体の資料を含むという主張を裏付けない。 投稿はCS329Zの講義全体の資料公開を述べていますが、添付READMEで確認できたのはAssignment 1のスターターリポジトリです。講義全体の資料や投稿に列挙された各トピックの公開状況は、この資料だけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AventusXcom/status/2134832300412338378"
+      ],
+      "fetched_at": "2026-12-21T05:36:58.673868+00:00",
+      "path": "entries/agent-framework/cs329z-assignment1-harness.md",
+      "summary": "メールデータを使うエージェントハーネス課題の実装に取り組めます。READMEには、優先度分類、ダイジェスト、BM25検索、メールQA、文書検索、メモリ表示などの実行例があります。"
+    },
+    {
       "name": "DSH OpenPencil",
       "genre": "agent-framework",
       "url": "https://github.com/ZSeven-W/dsh-openpencil",
@@ -17306,6 +17461,37 @@
       "fetched_at": "2026-12-14T05:56:09.250735+00:00",
       "path": "entries/agent-framework/wanshuiyin-superaris.md",
       "summary": "研究目標を主エージェントと相談し、持続するエージェントチームを作って作業を分担できます。主エージェントが結果を確認し、次に行う作業を記録します。利用者は各メンバーのセッションに参加して議論や下書きを進められます。READMEでは、Codexが実験実装や証拠の確認を、Geminiが議論や論文執筆を担う例を説明しています。"
+    },
+    {
+      "name": "Hermes Life OS",
+      "genre": "agent-framework",
+      "url": "https://github.com/Lethe044/hermes-life-os",
+      "repo": "Lethe044/hermes-life-os",
+      "license": "MIT",
+      "stars": 256,
+      "language": "Python",
+      "created": "2026-03-14",
+      "updated": "2026-12-08",
+      "forks": 18,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 61,
+      "size_kb": 6887,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEの範囲では、依存関係と実行条件、最短の導入手順を確認できません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134861556026343537"
+      ],
+      "fetched_at": "2026-12-21T05:46:25.114360+00:00",
+      "path": "entries/agent-framework/lethe044-hermes-life-os.md",
+      "summary": "Hermes Agentに個人の計画・記録・振り返り用ツールを提供する個人向けシステムです。READMEでは、タスクや日程の計画、睡眠などの記録、実験の追跡、家計・資産・取引の記録、ライブラリや持ち物の管理などを例示しています。自然言語で依頼し、Hermesが該当ツールを呼び出す利用方法も説明されています。"
     },
     {
       "name": "AI Motion Studio",
@@ -27451,6 +27637,22 @@
       ],
       "fetched_at": "2026-12-04T11:30:11.703682+00:00",
       "path": "articles/2026-11-21-author-speech-emotion-recognition-across-languages-prosodic-patterns-and-self-supervise.md"
+    },
+    {
+      "name": "Stanford CS329Z Lecture 15: LLM-as-Judge",
+      "genre": "article",
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture15.pdf",
+      "published": "2026-11-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AventusXcom/status/2134832300412338378"
+      ],
+      "fetched_at": "2026-12-21T05:35:10.636692+00:00",
+      "path": "articles/2026-11-11-author-stanford-cs329z-lecture-15-llm-as-judge.md"
     },
     {
       "name": "Stop Picking Models and Spend Less with Viktor (Full Guide)",
@@ -39705,6 +39907,37 @@
       "summary": "Claude Code向けスキルを提供する。論文、事前分析計画、助成金申請書、論文と分析コードの整合性などをレビューし、構造化した報告を作成する。論文の政策向け要約やスライド作成、PDFからMarkdownへの変換、論文の静的Webサイト化などのスキルも含む。"
     },
     {
+      "name": "Hermes Skill Factory",
+      "genre": "coding-agent",
+      "url": "https://github.com/Romanescu11/hermes-skill-factory",
+      "repo": "Romanescu11/hermes-skill-factory",
+      "license": "unknown",
+      "stars": 572,
+      "language": "Python",
+      "created": "2026-03-18",
+      "updated": "2026-03-18",
+      "forks": 74,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 15,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはHermes Agent v2026.3以降を要件としている。ライセンス欄はMITと記載されている一方、取得済みリポジトリ情報ではライセンス不明。実機での動作は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134861556026343537"
+      ],
+      "fetched_at": "2026-12-21T05:46:26.198812+00:00",
+      "path": "entries/coding-agent/romanescu11-hermes-skill-factory.md",
+      "summary": "READMEによると、Hermes Agentでの作業パターンを検出して再利用可能なスキルを提案し、SKILL.md、スラッシュコマンド用プラグイン、または両方を生成する。生成先は ~/.hermes/skills/<category>/<name>/SKILL.md と ~/.hermes/plugins/<name"
+    },
+    {
       "name": "塔罗手记 · Tarot Notes",
       "genre": "coding-agent",
       "url": "https://github.com/daman-ovo-0404/tarot-skill",
@@ -46723,6 +46956,37 @@
       "summary": "実世界の動画をアニメーション付きBlenderシーンとして再構成するエージェントを評価します。再構成結果は再度開いて編集・アニメーション・レンダリングできるBlenderプログラムとシーンです。288本の屋内動画、5,130件の時空間質問、51種類のエージェント構成を使用し、動画QAの回答保持と、固定された動画埋め込み"
     },
     {
+      "name": "CS329Z Assignment 2: Building an Evaluation Task",
+      "genre": "eval",
+      "url": "https://github.com/cs329z/assignment2-evals",
+      "repo": "cs329z/assignment2-evals",
+      "license": "unknown",
+      "stars": 61,
+      "language": "TeX",
+      "created": "2026-11-01",
+      "updated": "2026-11-10",
+      "forks": 31,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 2809,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "授業課題用リポジトリです。READMEでは提出先をGradescope、リポジトリをprivateにするよう案内しています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AventusXcom/status/2134832300412338378"
+      ],
+      "fetched_at": "2026-12-21T05:36:52.705458+00:00",
+      "path": "entries/eval/cs329z-assignment2-evals.md",
+      "summary": "AIエージェント評価タスクを作成する課題に取り組めます。READMEによると、課題資料、Section 3のHarborタスク例、各セクションの回答ファイルとレポートテンプレート、提出物の不足を確認するスクリプトが含まれます。"
+    },
+    {
       "name": "DeepSeek-V4.1 Looped Reasoning R5-A@300 — Loop Eval Kit",
       "genre": "eval",
       "url": "https://github.com/jasontitus/dsv41-loop-eval",
@@ -47281,6 +47545,42 @@
       "fetched_at": "2026-12-15T10:40:12Z",
       "path": "models/eval/perplexity-ai-pplx-decider-v1.3.md",
       "summary": "公式モデルカードは、choice（選択肢分類）、noul（二択判定）、score（段階評価）、locate（stateからのテキストスパン抽出）を説明しています。locateは該当テキスト、文字位置、confidence scoreを返す機能として記載されています。モデルカードが説明する機能であり、個別タスクでの性能を"
+    },
+    {
+      "name": "Stanford CS329Z 講義13「Evaluation Fundamentals & Benchmark Design」スライド",
+      "genre": "eval",
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture13.pdf",
+      "published": "2026-11-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "講義資料として公開されていることを確認。個々のベンチマークや評価手法の実用性・再現性は、この資料の掲載だけでは確認していない。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AventusXcom/status/2134832300412338378"
+      ],
+      "fetched_at": "2026-12-21T05:34:54.153046+00:00",
+      "path": "articles/2026-11-04-author-stanford-cs329z-13-evaluation-fundamentals-benchmark-design.md"
+    },
+    {
+      "name": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks",
+      "genre": "eval",
+      "url": "https://artificialanalysis.ai/articles/tinkerbench-aa",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果とSVG再構成の事例は記事著者 Artificial Analysis の説明・評価報告。記事の記述を独立に再現・検証したものではない。記事が説明する独自ハーネスの結果は Thinking Machines の結果と直接比較できない。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134810640086908990"
+      ],
+      "fetched_at": "2026-12-21T05:42:30.331681+00:00",
+      "path": "articles/2026-12-18-author-tinkerbench-aa-how-well-ai-agents-fine-tune-off-the-shelf-models-for-real-world.md"
     },
     {
       "type": "model",
@@ -61208,6 +61508,37 @@
       "commits_90d": 100,
       "path": "entries/mcp-server/sbroenne-mcp-server-excel.md",
       "summary": "ファイルを読むだけのツールとは違い、**実際の Excel アプリケーションを公式の COM API 経由で操作する**。だから Power Query の更新、数式の再計算、DAX の評価、VBA の実行、Python in Excel（=PY()）まで動き、ピボットテーブルや条件付き書式も壊さずに保てる"
+    },
+    {
+      "name": "iphone-control",
+      "genre": "mcp-server",
+      "url": "https://github.com/Derrors/iphone-control",
+      "repo": "Derrors/iphone-control",
+      "license": "MIT",
+      "stars": 700,
+      "language": "Rust",
+      "created": "2026-11-01",
+      "updated": "2026-12-20",
+      "forks": 119,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 13942,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "iOS 17〜26のWebDriverAgent署名、iOS 27以降のネイティブ制御、無線接続や各種エージェント機能の実用性は、この確認では独立検証していません。README記載の対応条件・機能の範囲で参照してください。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2134862172417060996"
+      ],
+      "fetched_at": "2026-12-21T05:40:23.096568+00:00",
+      "path": "entries/mcp-server/derrors-iphone-control.md",
+      "summary": "公式READMEは、Linux/macOSからiPhone/iPadをUSBまたはWi-Fiで操作する単一のRustバイナリとして説明しています。画面の読み取り、タップやキー入力、アプリ起動などをMCPツールで行い、最大20ステップをiphone_batchでまとめて実行できると記載されています。iOS 27以降はネイ"
     },
     {
       "name": "Secure MCP Tunnel client",
@@ -82936,6 +83267,37 @@
       "summary": "READMEによると、YouTube動画のダウンロード、音声認識による字幕生成、字幕翻訳・質疑・焼き込み、メタデータ生成、内容审核、AcFun／bilibiliへのアップロードを自動化する。Web管理画面でタスク確認や手動审核を行えるほか、YouTubeチャンネル・キーワード監視、通知、CookieCloud連携、CP"
     },
     {
+      "name": "Next Player",
+      "genre": "other",
+      "url": "https://github.com/anilbeesetti/nextplayer",
+      "repo": "anilbeesetti/nextplayer",
+      "license": "GPL-3.0",
+      "stars": 4971,
+      "language": "Kotlin",
+      "created": "2023-02-08",
+      "updated": "2026-12-21",
+      "forks": 438,
+      "open_issues": 548,
+      "commits_30d": 85,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 59870,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは開発継続中で不具合があり得ると説明しています。動画形式の対応はAndroid端末に依存します。個別端末での動作は未確認です。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2134857138598031445"
+      ],
+      "fetched_at": "2026-12-21T05:46:49.648238+00:00",
+      "path": "entries/other/anilbeesetti-nextplayer.md",
+      "summary": "Android端末向けの動画プレーヤー。ローカル動画、URL、SMB/FTP/SFTP/WebDAV上の動画再生、外部字幕、音声・字幕トラック選択、再生速度調整、バックグラウンド再生、ピクチャー・イン・ピクチャー、Android TVに対応するとREADMEに記載されています。H.263、H.264、H.265、VP8"
+    },
+    {
       "name": "Mocreak",
       "genre": "other",
       "url": "https://github.com/OdysseusYuan/Mocreak",
@@ -94551,6 +94913,35 @@
       "fetched_at": "2026-12-19T20:15:20.018659+00:00",
       "path": "entries/other/whyubel1eve-mars-editor-web.md",
       "summary": "公式READMEでは、Markdownのリアルタイムプレビュー、複数テーマと排版密度の切り替え、微信公众号向けリッチテキストのコピー、画像の貼り付け・ドラッグ、コードハイライトや脚注などの拡張構文を説明している。草稿のMarkdown形式および全草稿・画像を含むZIP形式でのエクスポート、本文のPNG長画像出力にも対応"
+    },
+    {
+      "name": "World of Oldcraft: The Broken Sky",
+      "genre": "other",
+      "url": "https://github.com/witnesstodark/broken-sky",
+      "repo": "witnesstodark/broken-sky",
+      "license": "MIT",
+      "stars": 260,
+      "language": "C++",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "forks": 97,
+      "open_issues": 9,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 491282,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2134865192018497854"
+      ],
+      "fetched_at": "2026-12-21T05:40:20.419418+00:00",
+      "path": "entries/other/witnesstodark-broken-sky.md",
+      "summary": "公式READMEは、本作をUnreal Engine 5.9製のオンラインMMOとして紹介しています。37クエスト、6種族、5クラスがあり、パーティー・チャット・ギルドに対応した専用サーバーでのマルチプレイと、ソロプレイが可能と説明されています。READMEによると、ゲーム内にはクエストなどを行うシミュレーション上の冒"
     },
     {
       "name": "Mecari",
