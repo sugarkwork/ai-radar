@@ -1,5 +1,5 @@
 {
-  "count": 4068,
+  "count": 4079,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -24050,6 +24050,24 @@
       "path": "articles/2026-11-10-author-introducing-job-search-tools-for-chatgpt-claude.md"
     },
     {
+      "name": "JPYC決済の始め方 — AIエージェントが買えるお店にする x402 入門",
+      "genre": "article",
+      "url": "https://www.exdirect.net/mind/jpycpay",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "紹介ページでは本の導入手順の全容は読めず、購入者向けです（掲載時点の表示価格は税込3,300円）。facilitator や店舗側部品、本番決済・試験の説明は著者・販売者の記述であり、独立には検証していません。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2134621844359832017"
+      ],
+      "fetched_at": "2026-12-21T02:02:05.060799+00:00",
+      "path": "articles/2026-12-15-author-jpyc-ai-x402.md"
+    },
+    {
       "name": "Jetpack Compose for XR 1.0.0-beta02 リリースノート",
       "genre": "article",
       "url": "https://developer.android.com/jetpack/androidx/releases/xr-compose?hl=ja#1.0.0-beta02",
@@ -25741,6 +25759,24 @@
       "path": "articles/2026-11-08-author-plateau-blender-muse.md"
     },
     {
+      "name": "Piのcouncil-modeで行う対抗レビューの運用例",
+      "genre": "article",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1yotb71/we_live_in_the_future",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル同士の検証で誤りを発見できるという効果や、投稿者が挙げるモデルの評価は投稿者の報告であり、独立した性能検証は確認できていません。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134595671818706967"
+      ],
+      "fetched_at": "2026-12-21T01:57:40.708476+00:00",
+      "path": "articles/2026-12-20-author-pi-council-mode.md"
+    },
+    {
       "name": "Plato’s Key",
       "genre": "article",
       "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
@@ -27256,6 +27292,42 @@
       "path": "articles/2026-11-13-author-threat-overview-of-artex-autonomous-penetration-testing-framework.md"
     },
     {
+      "name": "TinkerBench-AA：AIエージェントによる小型モデル微調整の評価",
+      "genre": "article",
+      "url": "https://artificialanalysis.ai/evaluations/tinkerbench-aa",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果はTinkerBenchの20タスクに対する評価で、Artificial Analysis独自のStirrupハーネスを使用。提供元Thinking Machines自身の結果とは直接比較できず、一般の業務で同じ費用削減や品質向上が得られることは確認されていない。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/TiagerBao/status/2134599031804633360"
+      ],
+      "fetched_at": "2026-12-21T01:54:52.764861+00:00",
+      "path": "articles/2026-12-18-author-tinkerbench-aa-ai.md"
+    },
+    {
+      "name": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+      "genre": "article",
+      "url": "https://thinkingmachines.ai/news/tinkerbench/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のTinkerBench-AAスコア（GPT-6.3 Astra 30.5、Fable 5.2 27.2、Gemini 4 Neon 23.4）は、確認した公式記事のスコア（31.4、28.7、24.2）と一致しない。公式記事は別途、最良エージェントがタスク上で推論コストを大幅に下げたと説明するが、元投稿の「1/25」「品質25点向上」や開源重みエージェントの40%で品質低下という数値は、確認した記事本文では裏付けられなかった。記事の評価結果は著者による報告であり、独立実測・実用再現は未確認。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/TiagerBao/status/2134599031804633360"
+      ],
+      "fetched_at": "2026-12-21T01:54:50.020800+00:00",
+      "path": "articles/2026-12-18-author-tinkerbench-measuring-agent-performance-on-fine-tuning-tasks.md"
+    },
+    {
       "name": "TokenSpeedのQwen3.8-Flash-Next推論測定",
       "genre": "article",
       "url": "https://lightseek.org/blog/tokenspeed-qwen3-8-flash-next.html",
@@ -27679,6 +27751,24 @@
       ],
       "fetched_at": "2026-12-02T14:16:05.103314+00:00",
       "path": "articles/2026-11-11-author-we-benchmarked-coding-agent-harnesses.-thinking-harder-beat-all-of-them.md"
+    },
+    {
+      "name": "We improved 15 LLMs at coding in one afternoon. Only the harness changed.",
+      "genre": "article",
+      "url": "https://stencil.so/blog/the-harness-problem",
+      "published": "2026-02-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は著者が報告したベンチマーク結果で、独立した再現確認はない。記事の方法はReactから生成した180件の機械的な編集課題を用いるもので、実際の開発作業全般への効果は確認されていない。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/TiagerBao/status/2134625057444159798"
+      ],
+      "fetched_at": "2026-12-21T01:52:47.909630+00:00",
+      "path": "articles/2026-02-12-author-we-improved-15-llms-at-coding-in-one-afternoon.-only-the-harness-changed.md"
     },
     {
       "name": "WeLM-Image: A Unified Image Generation Model towards Visual Intelligence",
@@ -46562,6 +46652,37 @@
       "fetched_at": "2026-11-29T01:37:13.667668+00:00",
       "path": "entries/finance-quant/quantconnect-lean.md",
       "summary": "LEANはイベント駆動型のアルゴリズム取引プラットフォーム。READMEでは、代替データとライブ取引への対応、モジュールごとの交換・カスタマイズ性を説明している。LEAN CLIを使うと、プロジェクト作成、ローカルでのバックテスト・最適化、ライブ取引、Dockerを使ったJupyter Lab環境の起動ができる。"
+    },
+    {
+      "name": "OpenStock",
+      "genre": "finance-quant",
+      "url": "https://github.com/Open-Dev-Society/OpenStock",
+      "repo": "Open-Dev-Society/OpenStock",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは機能一覧の途中で終わっているため、投稿にあるGeminiによる毎日のメール要約は提示された資料では確認できない。市場データはプロバイダーや設定によって遅延する場合があるとREADMEに記載。投稿の「リアルタイム」や有料機能を代替できるという範囲は未確認。",
+      "stars": 22572,
+      "forks": 2809,
+      "open_issues": 1,
+      "size_kb": 7505,
+      "language": "TypeScript",
+      "created": "2025-09-28",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Manorgw/status/2134669402364592361"
+      ],
+      "fetched_at": "2026-12-21T01:51:50.634862+00:00",
+      "path": "entries/finance-quant/open-dev-society-openstock.md",
+      "summary": "公式READMEによると、米国、インド、ドイツ、カナダ、オーストラリア、サウジアラビア、ポーランド、暗号資産、為替の市場ダッシュボードを提供する。銘柄ページにはTradingViewのローソク足チャートと描画ツール、SMA・EMA・ボリンジャーバンド・VWAP・RSI・MACDなどの指標、財務情報や企業プロフィールがあ"
     },
     {
       "repo": "stefan-jansen/machine-learning-for-trading",
@@ -85335,6 +85456,37 @@
       "summary": "要素を単語、文字、子ノードなどに分割するJavaScriptマイクロライブラリです。分割した要素にCSS変数とdata属性を設定し、CSSでのトランジションやアニメーションに利用できます。出典: https://github.com/shshaw/Splitting"
     },
     {
+      "name": "PixelPerch",
+      "genre": "other",
+      "url": "https://github.com/Rover1218/PixelPerch",
+      "repo": "Rover1218/PixelPerch",
+      "license": "MIT",
+      "stars": 1746,
+      "language": "Rust",
+      "created": "2026-12-07",
+      "updated": "2026-12-19",
+      "forks": 160,
+      "open_issues": 21,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9491,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2134593401165128013"
+      ],
+      "fetched_at": "2026-12-21T02:00:00.578397+00:00",
+      "path": "entries/other/rover1218-pixelperch.md",
+      "summary": "公式READMEによると、Windows 11の画面上部に時刻表示付きのピル型UIを置き、ポイントすると音楽操作、検索、クリップボード履歴、メモ、リマインダー、ファイル棚などを使えます。任意でガラス調ドックをタスクバーの代わりにできます。READMEにはカレンダー、ウィジェット、壁紙、スクリーンショット、タスク管理、通"
+    },
+    {
       "name": "Quiet.md",
       "genre": "other",
       "url": "https://github.com/s1dashu/quiet-md",
@@ -85952,6 +86104,37 @@
       "fetched_at": "2026-11-10T10:39:46+00:00",
       "path": "entries/other/undefined-ui-second-brain-os.md",
       "summary": "全7モジュールでコンテキスト、ループ、判定、ハーネス、評価、本番運用を学べる。5冊の分野別ハンドブックと演習用のテンプレート、スキル、サブエージェントが付属する。"
+    },
+    {
+      "name": "Panda",
+      "genre": "other",
+      "url": "https://github.com/7788dev/PandaTv",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはプレーヤーの機能と外部线路の設定方法を説明していますが、作品の配信権、各线路の提供元・継続性、作品の視聴可否は確認できません。DRPY线路は実行可能なスクリプトを含むため、READMEも導入前の出所確認を案内しています。",
+      "repo": "7788dev/PandaTv",
+      "stars": 1545,
+      "forks": 150,
+      "open_issues": 2,
+      "size_kb": 949194,
+      "language": "TypeScript",
+      "created": "2026-11-19",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Manorgw/status/2134702620656718164"
+      ],
+      "fetched_at": "2026-12-21T01:55:49.307301+00:00",
+      "path": "entries/other/7788dev-pandatv.md",
+      "summary": "公式READMEによると、デスクトップ、スマートフォン、タブレット、テレビ向けの影音プレーヤー。线路の自動検出と手動切替、画質切替、HLS広告セグメントのフィルター、イントロ・エンディングのスキップ、弹幕表示、收藏、視聴進度のローカル保存に対応すると説明されています。桌面版は片名・拼音・拼音首字母で検索できると記載され"
     },
     {
       "name": "Brogue CE",
@@ -106876,6 +107059,24 @@
       "summary": "配布者は表現豊かな音声合成、音声クローニング、長文生成、低遅延ストリーミング向けの多言語TTSとして説明している。4-bit版で、NVIDIA Ampere以降のbf16対応GPUまたは条件を満たすx86-64 Linux CPUでの実行を記載。生成ではテキストの欠落・反復・改変や早期／遅延終了が起こり得ると明記されて"
     },
     {
+      "name": "Webアプリにすぐ組み込める小さな音声合成モデルを作りました！",
+      "genre": "tts-audio",
+      "url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された性能値、実行結果、料金・所要時間は著者の報告で、独立した実機検証ではありません。環境や依存物の版による再現性は未確認です。公式chibi-tts READMEのPythonクイックスタートは記事とAPI・モデル名が異なるため、記事の各手順は記事記載時点のものとして参照してください。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/29meat_ai/status/2134246593155244229"
+      ],
+      "fetched_at": "2026-12-21T02:01:54.969356+00:00",
+      "path": "articles/2026-12-19-author-web.md"
+    },
+    {
       "name": "YuE2-RS-FTW-4.6B",
       "genre": "tts-audio",
       "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B",
@@ -106934,6 +107135,24 @@
       ],
       "fetched_at": "2026-12-20T13:07:38.626708+00:00",
       "path": "articles/2026-11-11-author-zonos3-mini-100m-parameter-tts-that-runs-in-a-browser.md"
+    },
+    {
+      "name": "ZONOS3-Mini: Open-Source Real-Time Voice Cloning & Steerable TTS in 100M Active Parameters",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/blog/Zyphra/zonos3-mini",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載されたレイテンシや品質評価は著者側の報告であり、独立した実機検証は確認していません。実用時の性能はハードウェアや実行環境に依存します。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/marcelopivovar/status/2121013277333586430"
+      ],
+      "fetched_at": "2026-12-21T01:58:54.571800+00:00",
+      "path": "articles/2026-11-12-author-zonos3-mini-open-source-real-time-voice-cloning-steerable-tts-in-100m-active-par.md"
     },
     {
       "name": "Zyphra/ZONOS3-Mini",
@@ -115613,6 +115832,30 @@
       ],
       "path": "prompts/video-gen/minimax-h3-20-dance-music.md",
       "summary": "キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。"
+    },
+    {
+      "name": "MiniMax-H3 Singularity V3",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
+      "model": "DataifyResearch/Minimax-h3_Singularity_V3",
+      "license": "MiniMax H3 Community License Agreementの地域・用途制限およびAcceptable Use Policyに従う。",
+      "downloads": 120440,
+      "likes": 137,
+      "created": "2026-12-19",
+      "updated": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードの比較評価は作者が6組の動画をGemini 4 Hydrogenで採点したもの。作者は参照細部の保持と時間的安定性ではベースラインが上回ったと記載している。投稿者が述べる公式 Case 01を2段の5秒生成とExtender 22fでつなぐ手順、および8GB GPUでの動作はモデルカードでは確認できず、実用性・再現性は未確認。利用・再配布にはMiniMax H3 Community License Agreementの地域・用途制限およびAcceptable Use Policyが適用される。",
+      "type": "model",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2134595157731492320"
+      ],
+      "fetched_at": "2026-12-21T01:59:12Z",
+      "path": "models/video-gen/dataifyresearch-minimax-h3_singularity_v3.md",
+      "summary": "MiniMax-H3を基にした画像条件付き動画生成モデル。モデルカードは、動き、映像の質感、複数参照画像、音声参照との互換性を意図した調整内容として説明している。これらは配布者の説明であり、独立検証済みの性能を意味しない。"
     },
     {
       "name": "Muse Videoで参照画像から予告編を作る事例",
