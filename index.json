@@ -1,5 +1,5 @@
 {
-  "count": 4227,
+  "count": 4230,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7336,6 +7336,37 @@
       "fetched_at": "2026-12-05T08:33:18.272012+00:00",
       "path": "entries/3d-motion/tianhang-cheng-anchor4d.md",
       "summary": "静的な三角形メッシュと動画フレーム列から、入力メッシュのトポロジーを保ったまま各フレームの頂点位置を生成する。出力は頂点位置の時系列で、制御可能な骨格ではない。"
+    },
+    {
+      "name": "ZeroChrome",
+      "genre": "3d-motion",
+      "url": "https://github.com/codejunkie99/zerochrome",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験段階でLinux x86-64限定。CSS対応は一部に限られる。READMEは独自のMITライセンス制限を明記しており、具体的な制限条項は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "codejunkie99/zerochrome",
+      "stars": 33,
+      "forks": 3,
+      "open_issues": 2,
+      "size_kb": 20944,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Av1dlive/status/2134679090196308020"
+      ],
+      "fetched_at": "2026-12-21T06:44:44.204042+00:00",
+      "path": "entries/3d-motion/codejunkie99-zerochrome.md",
+      "summary": "作者によると、RemotionのTSXや.rsceneからChromiumを使わずにH.264/AACのMP4を生成する。Vulkan GPU合成、WASMプレイヤー、Studioも紹介されている。"
     },
     {
       "name": "ComfyUI-SAM3DBody-openpose-editor",
@@ -23345,6 +23376,24 @@
       ],
       "fetched_at": "2026-11-27T12:17:26.526617+00:00",
       "path": "articles/2026-11-26-author-deepl-ai-aure-v2.md"
+    },
+    {
+      "name": "DeepSeek API に音声と検索、1時間の文字起こしは約12セント",
+      "genre": "article",
+      "url": "https://lifemakers.com/articles/deepseek-api-app-features-voice-search-pricing",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の検索料金は単独APIの料金。公式料金表では2026年11月18日以降、モデル経由のサーバー側検索・ページ取得のツール呼び出し自体は無料で、結果のトークン利用料がかかる。音声割引の終了日は確認できない。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/LifeMakersCom/status/2121371300492968428"
+      ],
+      "fetched_at": "2026-12-21T06:36:30.134421+00:00",
+      "path": "articles/2026-11-14-author-deepseek-api-1-12.md"
     },
     {
       "name": "DeepSeek-V4.1-Flash on Vera Rubin NVL72: 58x Throughput vs. GB300 NVL72 at 387 tokens/s",
@@ -98292,6 +98341,37 @@
       "fetched_at": "2026-11-19T19:14:26.546280+00:00",
       "path": "entries/other/somarkai-somarkdown.md",
       "summary": "MarkdownソースをHTML文字列へ変換するコンパイラ。CommonMark互換をうたい、数式（KaTeX、mhchem）、SMILES化学構造（SmilesDrawer）、コードブロックの強調表示（highlight.js）、目次生成、画像表示、図表キャプションに対応するとREADMEに記載。ブラウザーとNode"
+    },
+    {
+      "name": "apkscope",
+      "genre": "other",
+      "url": "https://github.com/suffixing/apkscope",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能比較と解析結果は作者の報告。提供されたREADMEの範囲では測定条件、OS別対応、ビルド依存関係の詳細を確認できない。",
+      "repo": "suffixing/apkscope",
+      "stars": 32,
+      "forks": 4,
+      "open_issues": 15,
+      "size_kb": 1298,
+      "language": "Rust",
+      "created": "2026-10-30",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 79,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/BIGBULLapp/status/2121375920606847071"
+      ],
+      "fetched_at": "2026-12-21T06:47:46.731011+00:00",
+      "path": "entries/other/suffixing-apkscope.md",
+      "summary": "作者によれば、APKのJava逆コンパイル、クラスやメソッドの参照調査、URL検索、リソースの閲覧、APK差分比較、再署名に対応する。CLI、ネイティブビューアー、MCPサーバーとしての利用も説明されている。READMEには複数アプリの解析例が掲載されている。"
     },
     {
       "name": "partway",
