@@ -57,6 +57,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: wthagi の投稿](https://x.com/wthagi/status/2134453677985280379)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: woodxbt の投稿](https://x.com/woodxbt/status/2121214014520717682)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: whosmatu の投稿](https://x.com/whosmatu/status/2134787748804297057)
   - 元画像を確認できず、画像内の内容は未検証です。
 - [X: whitelabel1940 の投稿](https://x.com/whitelabel1940/status/2134628392683069569)
@@ -163,6 +165,8 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2134574554333016278)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/nbykos/status/2133852341086699979>。
   - 公開に必須の根拠がそろっていません。 照合済み参照先: <https://x.com/nbykos/status/2133852341086699979>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2134567043798376683)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2134566984344064231)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/0xCarnagee/status/2133711614025302268>。
 - [X: tamanekokoro の投稿](https://x.com/tamanekokoro/status/2134604120455831581)
