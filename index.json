@@ -1,5 +1,5 @@
 {
-  "count": 4172,
+  "count": 4178,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17744,6 +17744,37 @@
       "last_release_at": "2026-11-19",
       "path": "entries/agent-framework/bofai-skills.md",
       "summary": "AIエージェント向けの再利用可能なブロックチェーン作業スキルを提供する。README記載の例は、TRONウォレット操作、SunSwapの価格照会・スワップ・流動性操作、SunPerpの市場情報・注文・ポジション管理、TronScanのチェーンデータ照会、USDDの残高確認やスワップなど。"
+    },
+    {
+      "name": "Berkeley Agentic Robotics Toolkit (BART)",
+      "genre": "agent-framework",
+      "url": "https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
+      "repo": "BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
+      "license": "unknown",
+      "stars": 164,
+      "language": "unknown",
+      "created": "2026-12-16",
+      "updated": "2026-12-18",
+      "forks": 11,
+      "open_issues": 1,
+      "commits_30d": 60,
+      "commit_cadence": "daily",
+      "commits_90d": 60,
+      "size_kb": 156219,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはベータ版で、モジュール・文書・インターフェースが変更される可能性があると記載。ライセンスと主要実装言語は取得済み情報では不明。カード積みの成功率・所要時間などはREADME上の報告であり、ここでは独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/LuoH45ub/status/2134567486204821929"
+      ],
+      "fetched_at": "2026-12-21T04:23:42.635703+00:00",
+      "path": "entries/agent-framework/berkeleyautomation-berkeley-agentic-robotics-toolkit.md",
+      "summary": "READMEでは、ロボット作業の動画からシミュレーションを作るReal-to-sim、タスク文からロボット方策グラフを作るコード生成、シミュレーションのフィードバックによる方策改善、デモデータの整理、グリッパ設計、VABARベンチマークを紹介している。各機能はRoboSimStudio、Graph-as-Policy、"
     },
     {
       "name": "DSH Noema",
@@ -40045,6 +40076,37 @@
       "fetched_at": "2026-11-22T13:21:49.185733+00:00",
       "path": "entries/coding-agent/zseven-w-dsh-ios.md",
       "summary": "READMEによると、DeepSeek Harnessの会話からiOS SimulatorまたはUSB接続したiPhoneを操作できます。デバイスの起動、XcodeプロジェクトやSwift packageのビルドと起動、スクリーンショット、アクセシビリティツリーやOCRによるUI確認・操作、統合ログやプロセスの確認など"
+    },
+    {
+      "name": "Robotics Agent Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/arpitg1304/robotics-agent-skills",
+      "repo": "arpitg1304/robotics-agent-skills",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "stars": 481,
+      "forks": 66,
+      "open_issues": 3,
+      "size_kb": 20984,
+      "created": "2026-02-26",
+      "updated": "2026-12-17",
+      "archived": false,
+      "commits_30d": 32,
+      "commits_90d": 39,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/LuoH45ub/status/2134567486204821929"
+      ],
+      "fetched_at": "2026-12-21T04:23:31.397577+00:00",
+      "path": "entries/coding-agent/arpitg1304-robotics-agent-skills.md",
+      "summary": "READMEによると、Claude CodeプラグインまたはSKILL.mdを読めるエージェント向けに、ROS 1/ROS 2、認識、テスト、デプロイ、セキュリティ、ロボット学習、シミュレーションなどのロボティクス知識スキルを提供する。実験的な「Code as policy」では、エージェントが名前付きの確認ステップを"
     },
     {
       "name": "qiaomu-seo",
@@ -74465,6 +74527,37 @@
       "summary": "READMEによると、イベント方式とモジュラーなビヘイビアを使って、2D・3D・マルチプレイヤーゲームをiOS、Android、デスクトップ、Web向けに制作できる。AIによる制作支援も説明されている。"
     },
     {
+      "name": "LeRobot",
+      "genre": "other",
+      "url": "https://github.com/huggingface/lerobot",
+      "repo": "huggingface/lerobot",
+      "stars": 29604,
+      "forks": 6308,
+      "open_issues": 1152,
+      "size_kb": 280822,
+      "language": "Python",
+      "created": "2024-01-26",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 76,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/LuoH45ub/status/2134567486204821929"
+      ],
+      "fetched_at": "2026-12-21T04:24:45.114925+00:00",
+      "path": "entries/other/huggingface-lerobot.md",
+      "summary": "READMEでは、PyTorch上で実ロボット向けのモデル、データセット、ツールを扱うライブラリと説明されています。ロボット制御の共通インターフェース、LeRobotDataset形式、模倣学習・強化学習・VLAなどのポリシーを提供すると記載されています。"
+    },
+    {
       "name": "MLX",
       "genre": "other",
       "url": "https://github.com/ml-explore/mlx",
@@ -83825,6 +83918,35 @@
       "summary": "ストーリーボードを描いて、再生・提示し、変更できます。READMEにはFountain脚本の読み込み、印刷用ワークシート、Photoshopでの編集、各種形式への書き出し、GitHubでの共同作業も記載されています。"
     },
     {
+      "name": "Pinocchio",
+      "genre": "other",
+      "url": "https://github.com/stack-of-tasks/pinocchio",
+      "repo": "stack-of-tasks/pinocchio",
+      "stars": 3930,
+      "forks": 606,
+      "open_issues": 111,
+      "size_kb": 43498,
+      "language": "C++",
+      "created": "2014-10-07",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "BSD-2-Clause",
+      "commits_30d": 79,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/LuoH45ub/status/2134567486204821929"
+      ],
+      "fetched_at": "2026-12-21T04:25:26.802972+00:00",
+      "path": "entries/other/stack-of-tasks-pinocchio.md",
+      "summary": "剛体多体系の運動学・動力学計算ライブラリ。順運動学、順・逆動力学、重心動力学と各種解析微分、閉ループ機構、摩擦接触ソルバーなどを実装するとREADMEは説明しています。URDF、SDF、MJCF、SRDF形式を扱えます。"
+    },
+    {
       "name": "Marp CLI",
       "genre": "other",
       "url": "https://github.com/marp-team/marp-cli",
@@ -84009,6 +84131,37 @@
       "fetched_at": "2026-11-24T09:31:41.116931+00:00",
       "path": "entries/other/tremorlabs-tremor.md",
       "summary": "ダッシュボードや現代的なWebアプリ向けのReactコンポーネントを提供します。READMEは「Copy & Paste React components to build charts and dashboards」「35+ customizable, accessible React components」と説明し"
+    },
+    {
+      "name": "Robotics Toolbox for Python",
+      "genre": "other",
+      "url": "https://github.com/petercorke/robotics-toolbox-python",
+      "repo": "petercorke/robotics-toolbox-python",
+      "license": "MIT",
+      "stars": 3645,
+      "language": "Python",
+      "created": "2015-04-06",
+      "updated": "2026-12-20",
+      "forks": 668,
+      "open_issues": 52,
+      "commits_30d": 82,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 211125,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/LuoH45ub/status/2134567486204821929"
+      ],
+      "fetched_at": "2026-12-21T04:25:36.574631+00:00",
+      "path": "entries/other/petercorke-robotics-toolbox-python.md",
+      "summary": "Pythonでロボット工学向けの機能を提供するツールボックス。直列リンクマニピュレータの運動学・動力学を扱い、DH形式でのモデル作成、URDFの読み込み、付属ロボットモデルの利用に対応する。モバイルロボット向けには運動モデル、経路計画、位置推定、地図構築、SLAMの機能を掲載している。"
     },
     {
       "name": "Demucs",
@@ -85418,6 +85571,37 @@
       "fetched_at": "2026-11-30T05:42:00.928227+00:00",
       "path": "entries/other/slicer-slicer.md",
       "summary": "READMEでは、3D Slicerを可視化と画像解析のためのソフトウェアパッケージと説明しています。具体的な機能や適用範囲はREADMEの記載だけでは確認できません。"
+    },
+    {
+      "name": "robosuite",
+      "genre": "other",
+      "url": "https://github.com/ARISE-Initiative/robosuite",
+      "repo": "ARISE-Initiative/robosuite",
+      "license": "unknown",
+      "stars": 2763,
+      "language": "Python",
+      "created": "2018-10-25",
+      "updated": "2026-12-14",
+      "forks": 823,
+      "open_issues": 162,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 645324,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスはunknown。ライセンス条件は確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/LuoH45ub/status/2134567486204821929"
+      ],
+      "fetched_at": "2026-12-21T04:25:30.623617+00:00",
+      "path": "entries/other/arise-initiative-robosuite.md",
+      "summary": "MuJoCo物理エンジンを使ったロボット学習向けシミュレーションとベンチマーク環境を提供する。標準化された操作タスク、環境・タスクを組み立てるモジュラーAPI、関節速度制御・逆運動学・操作空間制御・全身制御、キーボードやSpaceMouseなどによるテレオペレーション、物理状態・RGB・深度・固有受容感覚などのセンサー"
     },
     {
       "name": "Ydisks Xianyu Helper",
