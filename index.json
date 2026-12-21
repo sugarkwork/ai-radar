@@ -1,5 +1,5 @@
 {
-  "count": 4178,
+  "count": 4181,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -24372,6 +24372,24 @@
       "path": "articles/2026-11-02-author-hyra-2.0-the-next-step-for-auto-research.md"
     },
     {
+      "name": "I Let Agents Refactor My Codebase for 3 Weeks. Then I Read the Code. — Keiji Kanazawa",
+      "genre": "article",
+      "url": "https://www.youtube.com/watch?v=6TjFjHPjVH0",
+      "published": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順の有用性や再現性は独立に検証されていない。要約にある一部の具体的な数値・説明も、発表者本人の報告として扱う。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/snwiki238337/status/2121218269256237196"
+      ],
+      "fetched_at": "2026-12-21T05:14:06.951976+00:00",
+      "path": "articles/2026-11-08-author-i-let-agents-refactor-my-codebase-for-3-weeks.-then-i-read-the-code.-keiji-kanaz-a63b12d66e.md"
+    },
+    {
       "name": "I can be you.",
       "genre": "article",
       "url": "https://ruben.substack.com/p/youre-just-a-text-file",
@@ -27206,6 +27224,22 @@
       ],
       "fetched_at": "2026-12-13T15:23:36.591891+00:00",
       "path": "articles/2024-03-16-author-selfie-self-interpretation-of-large-language-model-embeddings.md"
+    },
+    {
+      "name": "Sergey Brin (Google & Alphabet) – Google Origins and AI Futures",
+      "genre": "article",
+      "url": "https://stvp.stanford.edu/av/sergey-brin-google-alphabet-google-origins-and-ai-futures",
+      "published": "2025-12-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/masahirochaen/status/2134571786490798268"
+      ],
+      "fetched_at": "2026-12-21T05:11:16.923370+00:00",
+      "path": "articles/2025-12-12-author-sergey-brin-google-alphabet-google-origins-and-ai-futures.md"
     },
     {
       "name": "Shifter Quantization: Compact Representations for Native Integer Computation",
@@ -104760,6 +104794,37 @@
       "fetched_at": "2026-11-17T02:22:33.897292+00:00",
       "path": "entries/rag/unstructured-io-unstructured.md",
       "summary": "PDF、HTML、Word文書などの画像・テキスト文書を取り込み、LLM向けデータ処理ワークフローのために前処理し、非構造化データを構造化出力へ変換する。出典: https://github.com/Unstructured-IO/unstructured"
+    },
+    {
+      "name": "llmware",
+      "genre": "rag",
+      "url": "https://github.com/llmware-ai/llmware",
+      "repo": "llmware-ai/llmware",
+      "license": "Apache-2.0",
+      "stars": 14823,
+      "language": "Python",
+      "created": "2023-09-29",
+      "updated": "2026-10-01",
+      "forks": 2913,
+      "open_issues": 103,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 1305845,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が報告した4ファイルの処理時間、検索・回答結果、インストール時の問題は独立に確認されていない。READMEはローカル実行を説明する一方、クラウドモデルにも対応すると記載しており、実行構成によってはクラウド利用となる。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/EthanLinAI/status/2134859523802448218"
+      ],
+      "fetched_at": "2026-12-21T05:15:07.407091+00:00",
+      "path": "entries/rag/llmware-ai-llmware.md",
+      "summary": "公式READMEでは、文書の解析・取り込み・テキスト分割・埋め込みを行うRAGパイプライン、テキスト検索・意味検索・ハイブリッド検索などを説明している。取得した情報をLLMに渡して推論する例も掲載。READMEによれば、ローカルやセルフホスト環境での利用に加え、OpenAI、Anthropic、Googleのクラウドモ"
     },
     {
       "name": "FlagEmbedding (BGE)",
