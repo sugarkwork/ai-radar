@@ -1,5 +1,5 @@
 {
-  "count": 4081,
+  "count": 4115,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5731,6 +5731,37 @@
       "summary": "Live2Dモデルの既存パラメータ向けに、JSONでモーションを作成し、生成・検証してWeb UIで再生できる。READMEでは、生成スクリプト、独立したバリデーター、ヘッドレスブラウザーでの検証を挙げている。"
     },
     {
+      "name": "MotionStreamer",
+      "genre": "3d-motion",
+      "url": "https://github.com/zju3dv/MotionStreamer",
+      "repo": "zju3dv/MotionStreamer",
+      "license": "unknown",
+      "stars": 308,
+      "language": "Python",
+      "created": "2025-03-24",
+      "updated": "2026-09-15",
+      "forks": 20,
+      "open_issues": 22,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 961,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順は実行確認していないため、実用性と再現性は未確認。README本文の取得範囲では推論の実行手順を確認できない。リポジトリのライセンスは提供された情報上unknown。配布済みのHumanML3D・BABEL加工データはREADMEで学術目的のみとされ、AMASSライセンスの確認も求められている。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134589632738136506"
+      ],
+      "fetched_at": "2026-12-21T03:06:01.327390+00:00",
+      "path": "entries/3d-motion/zju3dv-motionstreamer.md",
+      "summary": "READMEでは、因果的な潜在空間で拡散ベースの自己回帰モデルを使い、テキスト指示から人の動きをストリーミング生成するMotionStreamerを紹介している。READMEによれば、完全なコード、学習コード、チェックポイント、デモ推論コードを公開している。投稿者は、動作生成中に追加指示を与えると、先行する身体動作を引"
+    },
+    {
       "name": "StandRig",
       "genre": "3d-motion",
       "url": "https://github.com/sayaka-aiart/StandRig",
@@ -6010,6 +6041,37 @@
       "summary": "公式READMEでは、Blender向けにキャラクターの自動リギングとスキニングを行うシステムと説明されている。BlenRig armature、Mesh Deform cageとLattices、キャラクターの自動ウェイト付け用に既にリギングされたWeight Transfer Meshesを作成する。READMEの"
     },
     {
+      "name": "TsubuNova",
+      "genre": "3d-motion",
+      "url": "https://github.com/HarukiExplorer/TsubuNova",
+      "repo": "HarukiExplorer/TsubuNova",
+      "license": "MIT",
+      "stars": 186,
+      "language": "JavaScript",
+      "created": "2026-12-15",
+      "updated": "2026-12-21",
+      "forks": 18,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 132902,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるキャラクターの体型・衣服・髪型編集と骨付きGLB出力は、確認したREADMEでは裏付けられていない。READMEに記載がないことを、機能が存在しない証拠とは扱わない。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/songsong/status/2134819547362595303"
+      ],
+      "fetched_at": "2026-12-21T03:19:16.292631+00:00",
+      "path": "entries/3d-motion/harukiexplorer-tsubunova.md",
+      "summary": "公式READMEは、ブラウザーでパーティクルやアニメーションシェーダーを組み合わせて3Dゲームエフェクトを作成し、Unreal Engine、Unity、Godotまたは透過PNGスプライトシートへ出力できると説明している。"
+    },
+    {
       "repo": "RobLe3/cc-blender-skill",
       "name": "cc-blender-skill",
       "genre": "3d-motion",
@@ -6101,6 +6163,37 @@
       "fetched_at": "2026-12-07T06:37:16.089360+00:00",
       "path": "entries/3d-motion/isabella98liu-riganything.md",
       "summary": "READMEは、固定テンプレートを使わず多様な3Dアセットのスケルトンとスキニングを予測し、.glbまたは.objのメッシュからリギング済みGLBを出力する推論スクリプトを提供すると説明している。OBJはテクスチャなしで内部的にGLBへ変換される。機能の説明はREADMEに基づくもので、独立した性能評価ではない。"
+    },
+    {
+      "name": "splat-walkthrough",
+      "genre": "3d-motion",
+      "url": "https://github.com/michaelrubloff/splat-walkthrough",
+      "repo": "michaelrubloff/splat-walkthrough",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録です。個別環境での実用性・再現性は確認していません。",
+      "stars": 175,
+      "forks": 22,
+      "open_issues": 0,
+      "size_kb": 41957,
+      "language": "TypeScript",
+      "created": "2026-12-03",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134592395190636639"
+      ],
+      "fetched_at": "2026-12-21T03:12:51.623600+00:00",
+      "path": "entries/3d-motion/michaelrubloff-splat-walkthrough.md",
+      "summary": "Gaussian splatの場所スキャン（.ply）から、歩行者がスマートフォンを持って歩くような動画を作るAIコーディングエージェント向けスキル。READMEでは、カメラのフォーカスや被写界深度、音声、画面比率、エフェクト、スキャン内のグラフィックスを扱えると説明されています。これらはREADMEの説明であり、個別"
     },
     {
       "name": "vkgs",
@@ -14679,6 +14772,37 @@
       "summary": "Gmail、Calendar、Slack、Notion、ウェブ上の作業を行うパーソナルエージェント。READMEは、請求書の確認、通話準備、トライアルの解約などの例を挙げています。アプリ操作と、変更を伴うウェブ操作はサーバーがルールに照らして確認し、対象外の操作は承認を待つと説明されています。出典: https://g"
     },
     {
+      "name": "RSL-RL",
+      "genre": "agent-framework",
+      "url": "https://github.com/leggedrobotics/rsl_rl",
+      "repo": "leggedrobotics/rsl_rl",
+      "stars": 3210,
+      "forks": 731,
+      "open_issues": 34,
+      "size_kb": 588,
+      "language": "Python",
+      "created": "2021-10-18",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 12,
+      "commits_90d": 37,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134592142853231055"
+      ],
+      "fetched_at": "2026-12-21T03:14:53.418208+00:00",
+      "path": "entries/agent-framework/leggedrobotics-rsl_rl.md",
+      "summary": "公式READMEによると、RSL-RLはロボット研究向けのGPU加速・軽量な学習ライブラリです。PPO、SAC、Student-Teacher Distillationなどの手法と、複数GPUでの学習に対応すると説明されています。Isaac Lab、Legged Gym、mjlab、MuJoCo Playgroundで"
+    },
+    {
       "type": "repo",
       "name": "NanmiCoder/dsh-agent-teams",
       "genre": "agent-framework",
@@ -15083,6 +15207,37 @@
       "last_release_at": "",
       "path": "entries/agent-framework/langchain-ai-langmem.md",
       "summary": "会話から重要な情報を抽出し、エージェントが会話中に情報を記録・検索するメモリツールや、知識を抽出・統合・更新するバックグラウンドのメモリ管理機能を提供します。LangGraphの長期メモリストアとの統合もあります。"
+    },
+    {
+      "name": "Solana Agent Kit",
+      "genre": "agent-framework",
+      "url": "https://github.com/sendaifun/solana-agent-kit",
+      "repo": "sendaifun/solana-agent-kit",
+      "license": "Apache-2.0",
+      "stars": 1788,
+      "language": "TypeScript",
+      "created": "2024-11-17",
+      "updated": "2026-05-14",
+      "forks": 914,
+      "open_issues": 102,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 22897,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはトークン取引、発行、DeFi操作などを機能として説明していますが、ここでは実用性・再現性や取引結果を独立検証していません。ウォレット秘密鍵やRPC URL等の扱い、実行時の費用・リスク、各機能の現行対応状況は提示されたREADMEだけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134820145138954668"
+      ],
+      "fetched_at": "2026-12-21T03:18:08.666951+00:00",
+      "path": "entries/agent-framework/sendaifun-solana-agent-kit.md",
+      "summary": "公式READMEは、AIエージェントをSolanaプロトコルに接続するオープンソースのツールキットと説明し、60以上のSolanaアクションを実行できるとしています。例としてトークン取引・発行、資産貸借、ブリッジ、NFT操作、Jupiterスワップ、PumpPortal経由のローンチ、Raydium・Orca・Drif"
     },
     {
       "repo": "Hinln/ARTEX",
@@ -29160,6 +29315,24 @@
       "path": "articles/2026-09-02-jarvis11x-seo-geo.md"
     },
     {
+      "name": "内閣府「制度の在り方検討WGとりまとめ（案）」意見募集",
+      "genre": "article",
+      "url": "https://www8.cao.go.jp/cstp/stmain/20261218ai.html",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が挙げた11月27日版からの各変更点について、比較対象の旧版との照合はしていない。リンク先の公式案は本文上「令和８年11月27日」と記載されているため、12月18日公開の意見募集ページと案の表記日を区別すること。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/shin_fukuoka/status/2134584186141045206"
+      ],
+      "fetched_at": "2026-12-21T03:13:34.793387+00:00",
+      "path": "articles/2026-12-18-author-wg.md"
+    },
+    {
       "name": "冬の停電に備える：正弦波インバーターとUPSバッテリー交換",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-19-teiden-sonae-inverter-ups.html",
@@ -36265,6 +36438,37 @@
       "summary": "CodexとClaude Code向けの共有スキル群を使い、Three.jsのブラウザーゲーム制作を支援する。ディレクタースキルがゲームプレイ、グラフィックス、UI、アセット生成、音声、デバッグ、リリース検証を適宜振り分ける。ゲーム用の雛形、決定論的テストフック、seed付き乱数、Playwrightのテストテンプレー"
     },
     {
+      "name": "Pixel2Motion",
+      "genre": "coding-agent",
+      "url": "https://github.com/nolangz/pixel2motion",
+      "repo": "nolangz/pixel2motion",
+      "license": "MIT",
+      "stars": 2817,
+      "language": "Python",
+      "created": "2026-06-12",
+      "updated": "2026-12-10",
+      "forks": 231,
+      "open_issues": 7,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 3911,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの公開手順には「Add a LICENSE file before publishing if this repository should grant reuse rights.」とあります。測定メタデータのMIT表記とREADME内のこの記載が整合するか、READMEだけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134592395190636639"
+      ],
+      "fetched_at": "2026-12-21T03:07:26.506771+00:00",
+      "path": "entries/coding-agent/nolangz-pixel2motion.md",
+      "summary": "PNG・JPG・WebP・ロゴのスクリーンショットから、モーション向けのSVGを作成し、SVGアニメーション、HTMLデモ、GIFまたは動画プレビューを制作するCodex・Claude向けskillです。READMEは、SVGをmark・dot・wordmarkなどの個別要素として扱い、静的ベクターの確認後にモーション"
+    },
+    {
       "name": "Awesome Short Drama Skills",
       "genre": "coding-agent",
       "url": "https://github.com/UnderleveledBuilder/awesome-short-drama-skills",
@@ -37061,6 +37265,37 @@
       "summary": "URLモードは管理対象サイトがHTTPヘッダーで公開するPHP版数を読み取り、OK、POTENTIALLY VULNERABLE、UNKNOWNのいずれかを返す。JSON出力にも対応する。攻撃用のリクエストは送信しない。"
     },
     {
+      "name": "101-percent-of-astra-6.3",
+      "genre": "coding-agent",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "repo": "51bodila/101-percent-of-astra-6.3",
+      "license": "MIT",
+      "stars": 1444,
+      "language": "PowerShell",
+      "created": "2026-12-17",
+      "updated": "2026-12-18",
+      "forks": 83,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 20,
+      "size_kb": 5223,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "インストール手順およびREADME記載の動作・効果は、この確認では実行・独立検証していない。READMEの説明はリポジトリ作者による記述。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134591307456930293"
+      ],
+      "fetched_at": "2026-12-21T03:16:37.402595+00:00",
+      "path": "entries/coding-agent/51bodila-101-percent-of-astra-6.3.md",
+      "summary": "READMEによると、Codex向けの16個のAgent Skills、AGENTS.mdに追加する10個のルール、codex -p astraで起動するプロファイルをまとめて導入する。スキルは指示・作業内容に応じて使う構成と説明されている。"
+    },
+    {
       "repo": "wilwaldon/Claude-Code-Frontend-Design-Toolkit",
       "name": "Claude Code Frontend Design Toolkit",
       "genre": "coding-agent",
@@ -37818,6 +38053,37 @@
       "summary": "利用ツール、優先タスク、自律度、許可範囲を記入した要件から、実装順と段階間の依存関係を含む9段階のPRDを生成する。各機能の実装はPRD生成後の工程になる。"
     },
     {
+      "name": "live-panel",
+      "genre": "coding-agent",
+      "url": "https://github.com/ythx-101/live-panel-skill",
+      "repo": "ythx-101/live-panel-skill",
+      "license": "MIT",
+      "stars": 895,
+      "language": "JavaScript",
+      "created": "2026-10-03",
+      "updated": "2026-11-12",
+      "forks": 111,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 41,
+      "size_kb": 36724,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134592395190636639"
+      ],
+      "fetched_at": "2026-12-21T03:12:07.140020+00:00",
+      "path": "entries/coding-agent/ythx-101-live-panel-skill.md",
+      "summary": "JSON設定から、動きのあるアーキテクチャ図をH.264 MP4またはループ再生する自己完結型HTMLとしてレンダリングする。READMEは、パケットの流れ、スクロールするログ、カウンター、状態変化などを説明している。テーマはterminal-darkとlight-pastel、画面比率プリセットは4:5、3:4、1:"
+    },
+    {
       "name": "claude-motion-design",
       "genre": "coding-agent",
       "url": "https://github.com/howseen-ai/claude-motion-design",
@@ -38526,6 +38792,37 @@
       "summary": "READMEでは、玄空飛星・八宅による住宅相談、择日、八字の解釈、城市五行地图、典籍の引用付き問答を機能として説明している。盤面・地図の英語版も生成すると記載。これらはプロジェクト作者の説明であり、効果を独立検証したものではない。"
     },
     {
+      "name": "code-video-showcase",
+      "genre": "coding-agent",
+      "url": "https://github.com/Moessif/code-video-showcase",
+      "repo": "Moessif/code-video-showcase",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには完成デモ動画はなく、記載された手順の実用性・再現性は独立確認していません。決定論的レンダリングや他環境での同一フレーム生成はREADME上の説明です。",
+      "stars": 651,
+      "forks": 61,
+      "open_issues": 2,
+      "size_kb": 8722,
+      "language": "JavaScript",
+      "created": "2026-10-24",
+      "updated": "2026-10-28",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134592395190636639"
+      ],
+      "fetched_at": "2026-12-21T03:11:38.396703+00:00",
+      "path": "entries/coding-agent/moessif-code-video-showcase.md",
+      "summary": "READMEによると、HTML/Canvas/SVG/Three.jsで映像フレームを描き、Python（numpy/scipy）で音を合成し、PlaywrightとFFmpegで組み立てるAgent Skillです。61秒を標準例とするスタイル紹介動画の構成、11種類のスタイルレシピ、カード演出、テンプレート、QAチ"
+    },
+    {
       "name": "min-skill",
       "genre": "coding-agent",
       "url": "https://github.com/limin112/min-skill",
@@ -39192,6 +39489,37 @@
       "summary": "Google、Bing、AI Search向けのSEO Agent Skill。READMEでは、技術SEO監査、自然検索の診断、キーワードとページの対応付け、サイト移行計画、明示的な許可を得たコード修正などを用途として挙げている。結論は直接観察・推論・証拠不足を区別し、ランキングや掲載を保証しない。出典: https"
     },
     {
+      "name": "animation-styles",
+      "genre": "coding-agent",
+      "url": "https://github.com/deenukhan/animation-styles",
+      "repo": "deenukhan/animation-styles",
+      "stars": 468,
+      "forks": 39,
+      "open_issues": 1,
+      "size_kb": 36754,
+      "language": "TypeScript",
+      "created": "2026-11-10",
+      "updated": "2026-11-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134592395190636639"
+      ],
+      "fetched_at": "2026-12-21T03:08:17.071734+00:00",
+      "path": "entries/coding-agent/deenukhan-animation-styles.md",
+      "summary": "READMEによると、Claude Code向けのスキルで、39種類のアニメーションスタイルを使ってコード描画の動画を作成する。作者はSVGとcanvas、Remotionを使い、画像・動画AIは使っていないと説明している。"
+    },
+    {
       "name": "GPT-code-video-skills",
       "genre": "coding-agent",
       "url": "https://github.com/zhenbai123/GPT-code-video-skills",
@@ -39446,6 +39774,35 @@
       "last_release_at": "2026-11-19",
       "path": "entries/coding-agent/aaitor-skill-video-studio.md",
       "summary": "Claude Codeの/devrel-videoスキルを使い、製品操作のブラウザー撮影、HyperFramesによるタイトル・章・CTAの合成、FFmpegによる動画の仕上げと検査を行う。音楽、ナレーション、字幕、持ち込みプレゼンター映像などは任意の追加レイヤー。ブランド、ブリーフ、テンプレートと作例を含む。"
+    },
+    {
+      "name": "Archscribe",
+      "genre": "coding-agent",
+      "url": "https://github.com/lazypay/Archscribe",
+      "repo": "lazypay/Archscribe",
+      "license": "MIT",
+      "stars": 403,
+      "language": "Python",
+      "created": "2026-06-27",
+      "updated": "2026-07-15",
+      "forks": 26,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 51954,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134592395190636639"
+      ],
+      "fetched_at": "2026-12-21T03:11:55.649182+00:00",
+      "path": "entries/coding-agent/lazypay-archscribe.md",
+      "summary": "Codex / Claude向けスキルとローカルレンダラーで、手描き風の技術図を作成する。READMEはpanorama・swimlane・graphの3レイアウト、default・paperの2スタイル、複数のアニメーションプリセットを案内し、JSON設定からExcalidraw、PNG、GIF、MP4などを出力でき"
     },
     {
       "name": "Typefree",
@@ -40836,6 +41193,37 @@
       "summary": "アニメーション作成のベストプラクティスを提供する。エージェントがMotionのドキュメントを検索でき、CSSのlinear() easingを使うspring animationを生成できる。Motion+では、アニメーションやコンポーネント、ページの静的コード・実行時解析によるMotionScore監査と、Motio"
     },
     {
+      "name": "Web Animation Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/iart-ai/web-animation-skills",
+      "repo": "iart-ai/web-animation-skills",
+      "license": "MIT",
+      "stars": 143,
+      "language": "HTML",
+      "created": "2026-06-22",
+      "updated": "2026-12-08",
+      "forks": 19,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 9596,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134592395190636639"
+      ],
+      "fetched_at": "2026-12-21T03:05:19.847934+00:00",
+      "path": "entries/coding-agent/iart-ai-web-animation-skills.md",
+      "summary": "公式READMEによると、GSAPによるタイムラインやScrollTrigger、60/120fpsを意識したアニメーション、Next.jsのページ遷移、reduced-motion対応、マイクロインタラクション、SVG、Lottie、ASCIIアニメーションなどのスキルを含みます。これらはREADMEに記載された機能"
+    },
+    {
       "repo": "UditAkhourii/quicksilver",
       "name": "quicksilver",
       "genre": "coding-agent",
@@ -42028,6 +42416,37 @@
       "last_release_at": "2026-11-18",
       "path": "entries/coding-agent/francoischastel-jev-code.md",
       "summary": "Claude Code、Codex、Pi、OpenCode、およびシェルから利用できるJev用ツール。分類、Yes/No確認、スコア、ランキング、自由形式の質問に対応し、型付き回答と確率を返す。エージェント向けスキルとセットアップCLIも含む。READMEは応答が数百ミリ秒と説明しているが、独立計測値ではない。"
+    },
+    {
+      "name": "Kinetic Typography Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/iart-ai/kinetic-typography-skills",
+      "repo": "iart-ai/kinetic-typography-skills",
+      "license": "MIT",
+      "stars": 61,
+      "language": "HTML",
+      "created": "2026-06-22",
+      "updated": "2026-12-08",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 7235,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134592395190636639"
+      ],
+      "fetched_at": "2026-12-21T03:06:44.270601+00:00",
+      "path": "entries/coding-agent/iart-ai-kinetic-typography-skills.md",
+      "summary": "公式READMEによると、文字・単語・行単位のスタガー、分割テキストの表示、可変フォントのウェイト遷移、パス上のテキスト、歌詞・タイトルカードのアニメーションを扱うスキル。CSS、GSAP SplitText、Framer Motion、Remotion向けの内容が含まれる。"
     },
     {
       "name": "Looped Qwen3.8-27B",
@@ -47993,6 +48412,37 @@
       "summary": "公式READMEでは、HyperliquidとBinance Futuresに対応する暗号資産取引プラットフォームと説明されている。AI Traderは自然言語で記述した戦略に基づく判断、Program TraderはPythonの固定ルールによる取引を想定する。READMEは86の組み込み要因、要因の評価指標、カスタ"
     },
     {
+      "name": "pumpfun-bonkfun-bot",
+      "genre": "finance-quant",
+      "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
+      "repo": "chainstacklabs/pumpfun-bonkfun-bot",
+      "license": "Apache-2.0",
+      "stars": 1124,
+      "language": "Python",
+      "created": "2024-09-09",
+      "updated": "2026-12-13",
+      "forks": 381,
+      "open_issues": 8,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 45,
+      "size_kb": 3288,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「Not for production」と明記しています。取引機能は説明されていますが、利益や実運用での有効性が確認されたことを示す根拠ではありません。秘密鍵を扱うため、READMEの詐欺リンクに関する注意も確認してください。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134820145138954668"
+      ],
+      "fetched_at": "2026-12-21T03:18:14.418264+00:00",
+      "path": "entries/finance-quant/chainstacklabs-pumpfun-bonkfun-bot.md",
+      "summary": "pump.funおよびRaydium LaunchLab上のローンチパッドを監視し、新規コインの購入と設定した戦略に基づく売却を行うSolana取引ボットです。READMEにはlogs、blocks、Geyser gRPC、shredsの4種のリスナー、購入前チェック、複数ポジション、再起動後のポジション復元などが記載"
+    },
+    {
       "name": "Awesome ChatGPT Trading",
       "genre": "finance-quant",
       "url": "https://github.com/51bodila/awesome-chatgpt-trading",
@@ -48369,6 +48819,37 @@
       "summary": "READMEでは、macOSアプリ上でClaude CodeまたはCodexエージェントを動かし、Robinhoodの公式MCP経由で取引や市場調査を行う機能を説明しています。監視イベントやスケジュール、注文承認、エージェントごとの注文管理、バックグラウンドセッションを備えると記載されています。READMEの説明であり"
     },
     {
+      "name": "PumpGrok",
+      "genre": "finance-quant",
+      "url": "https://github.com/swcstudiospace/PumpGrok",
+      "repo": "swcstudiospace/PumpGrok",
+      "license": "AGPL-3.0",
+      "stars": 266,
+      "language": "Python",
+      "created": "2026-08-26",
+      "updated": "2026-12-21",
+      "forks": 99,
+      "open_issues": 11,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8960,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README内で機能説明に重複と表現差がある（例: paperコマンドの初期化処理について「拒否する」説明と「フォルダ・鍵・台帳を先に作成する」説明が併記）。実行時の挙動は未確認。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134820145138954668"
+      ],
+      "fetched_at": "2026-12-21T03:17:52.236595+00:00",
+      "path": "entries/finance-quant/swcstudiospace-pumpgrok.md",
+      "summary": "READMEによると、10の専門役割と35個のスキルでSolana memecoinの調査・リスク確認・チケット運用を行うエージェント指示一式。CLIはJupiterの見積もり、mint/freeze権限、優先手数料、保有者集中度を読み取り、チケットとpaper ledgerを管理する。記録済みデータセットを使うpap"
+    },
+    {
       "name": "Jev Trade",
       "genre": "finance-quant",
       "url": "https://github.com/aowang-ai/jev-trade",
@@ -48398,6 +48879,99 @@
       "fetched_at": "2026-12-16T15:31:59.506434+00:00",
       "path": "entries/finance-quant/aowang-ai-jev-trade.md",
       "summary": "公式READMEによると、Hyperliquidの板情報を各tickで読み、Jevがopen、close、holdを判断する取引ボット。BTC、ETH、SOL、DOGE、BNBをそれぞれ独立したスリーブとして扱う。エントリーにはpost-onlyの指値、決済にはIOC注文を使う構成が説明されている。READMEはライブ"
+    },
+    {
+      "name": "Grok-Bot-Trader",
+      "genre": "finance-quant",
+      "url": "https://github.com/roan-maverick/Grok-Bot-Trader",
+      "repo": "roan-maverick/Grok-Bot-Trader",
+      "license": "MIT",
+      "stars": 217,
+      "language": "Python",
+      "created": "2026-11-30",
+      "updated": "2026-12-01",
+      "forks": 52,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 84,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の成績は合成データ上のペーパートレード再生結果で、将来の収益を示すものではありません。実市場での有効性は未確認です。投稿はMITライセンスとGrok Botのクラウド環境での常時稼働を述べていますが、提示されたREADME本文ではGrok Bot環境の条件やライセンス条文を照合できません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134774091756523543"
+      ],
+      "fetched_at": "2026-12-21T03:06:49.268152+00:00",
+      "path": "entries/finance-quant/roan-maverick-grok-bot-trader.md",
+      "summary": "READMEによると、Chief of Staffと6つの専門エージェントで構成されるペーパートレード用デスクです。市場観測、戦略生成と検証、相関を考慮した配分、リスク制御、ペーパー注文を行う構成が説明されています。READMEは、ライブ取引コードはなく、組み込みシミュレーターまたはAlpacaのペーパー口座を使うとし"
+    },
+    {
+      "name": "TradingView Indicator for GPT-6.3 Astra",
+      "genre": "finance-quant",
+      "url": "https://github.com/roan-maverick/tradingview-indicator-for-GPT-6.3-ASTRA",
+      "repo": "roan-maverick/tradingview-indicator-for-GPT-6.3-ASTRA",
+      "license": "MIT",
+      "stars": 130,
+      "language": "Python",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "forks": 35,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 5723,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "売買シグナルの有効性や収益性は確認できません。READMEのサンプルシグナルは実市場データや実取引ではないと明記されています。投稿にある「最高分・最低コスト」や16個のスキル導入については、このREADMEでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134591307456930293"
+      ],
+      "fetched_at": "2026-12-21T03:17:03.819742+00:00",
+      "path": "entries/finance-quant/roan-maverick-tradingview-indicator-for-gpt-6.3-astra.md",
+      "summary": "READMEによると、Pine Script v6のTradingViewインジケーターが確定足ごとに指標・価格構造・スコア・リスク水準を含むJSONパケットを作成し、アラートのWebhook経由で送信します。Codex、OpenAI API、ノーコード連携、自作ボットでパケットを利用する例も掲載されています。LONG"
+    },
+    {
+      "name": "AI Trading Desk",
+      "genre": "finance-quant",
+      "url": "https://github.com/blsssdsavip/ai-trading-desk",
+      "repo": "blsssdsavip/ai-trading-desk",
+      "license": "unknown",
+      "stars": 128,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-17",
+      "forks": 30,
+      "open_issues": 2,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 29,
+      "size_kb": 7673,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが挙げるボット数・ツール数・リンク確認状況などはリポジトリ作者の説明であり、個別の内容や実用性は独立確認していない。取引成績、リスク管理の有効性、各ツールの安全性は確認できない。ライセンス表示はMITとCC BY 4.0の併記だが、どのファイルにどちらが適用されるかはREADME抜粋から特定できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134805045635949012"
+      ],
+      "fetched_at": "2026-12-21T03:18:59.629000+00:00",
+      "path": "entries/finance-quant/blsssdsavip-ai-trading-desk.md",
+      "summary": "公式READMEは、Grok、Claude、Codex、GeminiなどのAIを使う取引デスク向けに、ボット一覧、オープンソースツール、MCPサーバー、プロンプト、チェックリストをまとめたリポジトリだと説明している。作者の説明では、ボットには調査専用、利用者のクリックを待つもの、自動取引するものが含まれる。ツールが注文"
     },
     {
       "name": "Pulse",
@@ -58512,6 +59086,37 @@
       "summary": "Unity EditorをMCPクライアントから操作し、シーンやGameObjectの作成、C#スクリプト編集、アセット管理、テスト実行、プロファイリング、ビルドなどを行う。READMEは50のMCPツールエントリポイントを掲載していると説明している。"
     },
     {
+      "name": "HexStrike AI MCP Agents",
+      "genre": "mcp-server",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "repo": "0x4m4/hexstrike-ai",
+      "license": "MIT",
+      "stars": 16165,
+      "language": "Python",
+      "created": "2025-07-10",
+      "updated": "2026-08-03",
+      "forks": 3317,
+      "open_issues": 141,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2175,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README入力ではサーバーの接続先URLが非公開扱いで省略されているため、記載されたヘルス確認、API確認、クライアント設定の接続先は再現できない。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AIFutureWire/status/2134583372525568024"
+      ],
+      "fetched_at": "2026-12-21T03:14:22.456628+00:00",
+      "path": "entries/mcp-server/0x4m4-hexstrike-ai.md",
+      "summary": "公式READMEは、Claude、GPT、CopilotなどのAIエージェントをMCP経由で接続するサイバーセキュリティ自動化プラットフォームと説明している。READMEによると、意思決定エンジンによるツール選択やパラメーター調整、12以上のAIエージェント、150以上のセキュリティツールを備える。これらはREADME"
+    },
+    {
       "name": "IDA Pro MCP",
       "genre": "mcp-server",
       "url": "https://github.com/mrexodia/ida-pro-mcp",
@@ -64664,6 +65269,37 @@
       "fetched_at": "2026-12-09T03:54:04.802222+00:00",
       "path": "entries/model-serving/miaai-lab-qwen4-35b-nvidia-gpus-one-click-install.md",
       "summary": "READMEによると、Qwen/Qwen4-35B-A3BのEXL3量子化モデルを単一のNVIDIA GPUで提供するキット。GPUのVRAMに合わせて量子化モデルを選び、OpenAI互換エンドポイントとチャットUIを起動する構成。Windows/Linux対応と記載されている。"
+    },
+    {
+      "name": "Ruby",
+      "genre": "model-serving",
+      "url": "https://github.com/G0ldd1/ruby-gfx906",
+      "repo": "G0ldd1/ruby-gfx906",
+      "license": "MIT",
+      "stars": 68,
+      "language": "C++",
+      "created": "2026-12-04",
+      "updated": "2026-12-18",
+      "forks": 13,
+      "open_issues": 6,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7499,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・品質値は作者側の測定報告であり、ここでは独立に再現確認していません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134588625157324972"
+      ],
+      "fetched_at": "2026-12-21T03:09:46.029080+00:00",
+      "path": "entries/model-serving/g0ldd1-ruby-gfx906.md",
+      "summary": "READMEによると、RubyはAMD gfx906 GPUでGGUFモデルを推論し、OpenAI互換APIサーバーとして提供します。画像・動画入力の案内もありますが、モデルや構成に依存するため、ここではREADME記載の範囲を超えて対応条件を断定しません。"
     },
     {
       "name": "Awesome Uncensored AI APIs",
@@ -80195,6 +80831,37 @@
       "summary": "動画フレームをGIFアニメーションに変換するCLIツール。PNGフレームの入力にも対応し、Cライブラリとして他のアプリから利用できる。幅・高さや品質設定を調整できる。"
     },
     {
+      "name": "OpenCat",
+      "genre": "other",
+      "url": "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "このリポジトリは旧NyBoard（ATmega328P）向けです。READMEでは現行のBittle X・Nybble QなどにはOpenCatESP32を案内しています。READMEに記載された機能や導入実績は作者側の説明であり、独立した動作確認はしていません。",
+      "repo": "PetoiCamp/OpenCat-Quadruped-Robot",
+      "stars": 5658,
+      "forks": 675,
+      "open_issues": 8,
+      "size_kb": 65815,
+      "language": "C++",
+      "created": "2021-01-03",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134592142853231055"
+      ],
+      "fetched_at": "2026-12-21T03:12:46.328293+00:00",
+      "path": "entries/other/petoicamp-opencat-quadruped-robot.md",
+      "summary": "公式READMEによると、歩行制御、サーボ制御、IMU連携を扱う四足ロボット向けフレームワークです。センサー連携、Raspberry Piとの利用、強化学習のsim-to-real、ROS利用例もREADMEに記載されています。これらはREADME上の説明で、個別の対応条件や動作はここでは検証していません。"
+    },
+    {
       "name": "软件屏蔽器（Malware-Patch）",
       "genre": "other",
       "url": "https://github.com/the1812/Malware-Patch",
@@ -82082,6 +82749,37 @@
       "summary": "READMEによると、唐詩・宋詞・元曲など近40万首を収録する中国古詩詞APIサービス。REST、GraphQL、MCPを提供し、全文・タイトル・本文・作者検索、作者・朝代・体裁による分類、ランダム取得、簡体字と繁体字の切替に対応すると説明されている。意味検索はオプションで、ベクトルファイルと埋め込みAPIが必要。"
     },
     {
+      "name": "Unitree RL GYM",
+      "genre": "other",
+      "url": "https://github.com/unitreerobotics/unitree_rl_gym",
+      "repo": "unitreerobotics/unitree_rl_gym",
+      "license": "BSD-3-Clause",
+      "stars": 3717,
+      "language": "Python",
+      "created": "2023-10-11",
+      "updated": "2025-07-25",
+      "forks": 625,
+      "open_issues": 65,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 58209,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはインストール手順を別のsetup.mdに案内していますが、その内容は今回確認できていません。依存関係と実行環境の詳細は不明です。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134592142853231055"
+      ],
+      "fetched_at": "2026-12-21T03:15:20.561712+00:00",
+      "path": "entries/other/unitreerobotics-unitree_rl_gym.md",
+      "summary": "READMEによると、Unitree Go2、H1、H1_2、G1向けに強化学習を使ったモーション制御を扱います。学習済みポリシーの再生、MuJoCoでのSim2Sim、実機へのSim2Real展開の手順も掲載されています。"
+    },
+    {
       "name": "Tremor",
       "genre": "other",
       "url": "https://github.com/tremorlabs/tremor",
@@ -82555,6 +83253,37 @@
       "summary": "映画、テレビ番組、音楽のライブラリを閲覧・管理し、作品をリクエストしてダウンロード処理につなぐ自ホスト型アプリ。作者はSonarr、Radarr、Lidarr、Prowlarr、Bazarr、Overseerrの6アプリを置き換える用途を説明している。対応アーキテクチャはamd64、arm64、armv7とREADME"
     },
     {
+      "name": "Cheetah-Software",
+      "genre": "other",
+      "url": "https://github.com/mit-biomimetics/Cheetah-Software",
+      "repo": "mit-biomimetics/Cheetah-Software",
+      "license": "MIT",
+      "stars": 3354,
+      "language": "C++",
+      "created": "2019-06-17",
+      "updated": "2023-10-18",
+      "forks": 1049,
+      "open_issues": 60,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4264,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134592142853231055"
+      ],
+      "fetched_at": "2026-12-21T03:15:04.378104+00:00",
+      "path": "entries/other/mit-biomimetics-cheetah-software.md",
+      "summary": "READMEによると、ロボットおよびシミュレーション用ソフトウェアを含みます。commonには力学・ユーティリティ、robotにはロボットプログラム、simにはシミュレータが含まれ、simのみQtに依存します。"
+    },
+    {
       "name": "Murder Engine",
       "genre": "other",
       "url": "https://github.com/isadorasophia/murder",
@@ -82677,6 +83406,37 @@
       "fetched_at": "2026-12-04T18:17:21.748765+00:00",
       "path": "entries/other/zrythm-zrythm.md",
       "summary": "録音したオーディオやMIDIを編集できるデジタルオーディオワークステーションです。テイク付きのオーディオ/MIDI録音、ベロシティ編集機能を備えたピアノロール、コード提案、オーディオ編集、オートメーション、ミキシング機能をREADMEが挙げています。VST3、CLAP、LV2、LADSPA、AudioUnitプラグイン"
+    },
+    {
+      "name": "legged_gym",
+      "genre": "other",
+      "url": "https://github.com/leggedrobotics/legged_gym",
+      "repo": "leggedrobotics/legged_gym",
+      "license": "unknown",
+      "stars": 3220,
+      "language": "Python",
+      "created": "2021-10-18",
+      "updated": "2025-05-29",
+      "forks": 584,
+      "open_issues": 59,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 36960,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134592142853231055"
+      ],
+      "fetched_at": "2026-12-21T03:14:55.707870+00:00",
+      "path": "entries/other/leggedrobotics-legged_gym.md",
+      "summary": "公式READMEによると、NVIDIA Isaac Gymを使い、ANYmalなどのロボットを不整地で歩行させるための学習環境を提供します。アクチュエータネットワーク、摩擦・質量のランダム化、ノイズ付き観測、学習中のランダムな外力を含み、sim-to-real transfer向けの構成要素を備えると説明されています。"
     },
     {
       "name": "TotalSegmentator",
@@ -84029,6 +84789,37 @@
       "summary": "SideInstallerはiPhone上でSideStoreやLiveContainerを導入するiOSアプリです。READMEでは、ペアリング、プロビジョニング、インストールを端末上で行うと説明されています。ショートカットからの位置情報設定やIPAインストールなどの機能も記載されています。"
     },
     {
+      "name": "CHAMP",
+      "genre": "other",
+      "url": "https://github.com/chvmp/champ",
+      "repo": "chvmp/champ",
+      "license": "BSD-3-Clause",
+      "stars": 2354,
+      "language": "C++",
+      "created": "2019-05-11",
+      "updated": "2024-07-04",
+      "forks": 447,
+      "open_issues": 54,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 23666,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでテスト済みとされる環境はUbuntu 16.04（ROS Kinetic）とUbuntu 18.04（ROS Melodic）。それ以外の環境での互換性は確認できない。Gazebo利用にはURDFのGazebo互換性とros_control対応などが必要。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134592142853231055"
+      ],
+      "fetched_at": "2026-12-21T03:15:07.563822+00:00",
+      "path": "entries/other/chvmp-champ.md",
+      "summary": "四足ロボットの開発と制御アルゴリズム開発向けのフレームワーク。READMEはROS Navigation Stackによる自律動作、ロボット設定支援ツール、事前設定済みURDF、Gazeboシミュレーション、DIY四足ロボットとの互換性を機能として挙げている。RViz歩行デモ、GazeboでのSLAMと自律ナビゲーショ"
+    },
+    {
       "name": "claude-usage",
       "genre": "other",
       "url": "https://github.com/phuryn/claude-usage",
@@ -84398,6 +85189,37 @@
       "fetched_at": "2026-12-19T02:27:02.103454+00:00",
       "path": "entries/other/starc007-ui-components.md",
       "summary": "公式READMEは、React、Next.js、React Native向けに、ボタン、ナビゲーション、メニュー、チャート、AI会話UIなどのアニメーション付きコンポーネントを提供すると説明している。プレビューと利用例があり、ソースを個別に導入して変更できる。キーボード操作と動きを減らす設定への対応はコンポーネントによ"
+    },
+    {
+      "name": "Spot Micro Quadruped Project",
+      "genre": "other",
+      "url": "https://github.com/mike4192/spotMicro",
+      "repo": "mike4192/spotMicro",
+      "license": "MIT",
+      "stars": 2173,
+      "language": "C++",
+      "created": "2020-03-31",
+      "updated": "2026-12-07",
+      "forks": 510,
+      "open_issues": 39,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 26200,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の環境はUbuntu 16.04、ROS Kinetic、Raspberry Pi 3Bです。README自身が、この環境以外では動作またはコンパイルしない可能性があるとしています。記載された手順の現在の実用性と再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134592142853231055"
+      ],
+      "fetched_at": "2026-12-21T03:13:50.300699+00:00",
+      "path": "entries/other/mike4192-spotmicro.md",
+      "summary": "4脚の3Dプリント製Spot Microロボット向けに、座る・立つ・姿勢変更・歩行のモーション制御コードを提供します。READMEによれば、追加コンポーネントでSLAMによるマッピングと本体搭載LiDARも扱います。"
     },
     {
       "name": "audiowaveform",
@@ -86447,6 +87269,37 @@
       "summary": "作者のREADMEによると、クリックや入力などに反応してスプリング動作と描画エフェクトを表示する12種類のカスタム要素を提供します。ボタン、トグル、スライダー、チェックボックス、ラジオ、入力欄、タブ、進捗表示、評価、トースト、ツールチップなどが含まれます。各部品は単一ファイルで、ページ上のcanvasにエフェクトを描画"
     },
     {
+      "name": "Walk These Ways: Go1 Sim-to-Real Locomotion Starter Kit",
+      "genre": "other",
+      "url": "https://github.com/Improbable-AI/walk-these-ways",
+      "repo": "Improbable-AI/walk-these-ways",
+      "license": "unknown",
+      "stars": 1480,
+      "language": "Python",
+      "created": "2022-11-15",
+      "updated": "2024-06-16",
+      "forks": 225,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 81605,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "APIの測定値ではlicenseがunknown。READMEは再配布コードが元のライセンスを保持すると述べていますが、この入力ではライセンス本文を確認できず、利用条件は未確定です。READMEの実機展開手順は「Place the robot」で途切れており、続きは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134592142853231055"
+      ],
+      "fetched_at": "2026-12-21T03:15:18.528433+00:00",
+      "path": "entries/other/improbable-ai-walk-these-ways.md",
+      "summary": "READMEによると、Go1向けにPPO、Isaac Gym、ドメインランダム化、Multiplicity of Behavior（MoB）を使った強化学習ポリシーを学習でき、学習済みMoBポリシーをシミュレーションで評価し、unitree_legged_sdkを使ってGo1へ展開できます。これはREADMEに記載され"
+    },
+    {
       "name": "OpenTESArena",
       "genre": "other",
       "url": "https://github.com/afritz1/OpenTESArena",
@@ -86757,6 +87610,37 @@
       "fetched_at": "2026-11-26T18:12:40.261461+00:00",
       "path": "entries/other/allendowney-thinkstats.md",
       "summary": "Think Stats 第3版のノートブック、データ、補足資料を利用できます。書籍はオンラインで閲覧でき、ノートブックを実行できます。解答なし・解答付きのノートブックZIPも案内されています。"
+    },
+    {
+      "name": "unitree_mujoco",
+      "genre": "other",
+      "url": "https://github.com/unitreerobotics/unitree_mujoco",
+      "repo": "unitreerobotics/unitree_mujoco",
+      "license": "BSD-3-Clause",
+      "stars": 1349,
+      "forks": 447,
+      "open_issues": 71,
+      "size_kb": 94495,
+      "language": "C++",
+      "created": "2021-11-01",
+      "updated": "2026-09-07",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134592142853231055"
+      ],
+      "fetched_at": "2026-12-21T03:14:42.645922+00:00",
+      "path": "entries/other/unitreerobotics-unitree_mujoco.md",
+      "summary": "Unitree SDK2とMuJoCoを基にしたロボットシミュレーター。READMEによると、C++版とPython版があり、Unitree SDK2、unitree_ros2、unitree_sdk2_pythonで開発した制御プログラムをシミュレーターに統合できます。現行版の対応は低レベル開発向けで、主にシミュレー"
     },
     {
       "name": "math",
@@ -88251,6 +89135,37 @@
       "fetched_at": "2026-12-12T22:18:58.016418+00:00",
       "path": "entries/other/drandyhaas-kicadroutingtools.md",
       "summary": "KiCad 9およびKiCad 10向けのRust高速化A*自動配線ツール。READMEでは、GUIプラグインとCLIの両方を提供し、複数レイヤーの配線、自動ビア挿入、バッチ配線、差動ペア配線、長さ合わせ、配線後の検査機能などを説明しています。これらはREADMEに記された機能であり、ここでは独立した動作確認をしていま"
+    },
+    {
+      "name": "Spot Mini Mini OpenAI Gym Environment",
+      "genre": "other",
+      "url": "https://github.com/OpenQuadruped/spot_mini_mini",
+      "repo": "OpenQuadruped/spot_mini_mini",
+      "license": "MIT",
+      "stars": 958,
+      "language": "C++",
+      "created": "2020-03-31",
+      "updated": "2022-10-05",
+      "forks": 195,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 883779,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの作者は、雇用主とのNDAを尊重するため2020年11月に開発を停止したと記載している。現在の実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134592142853231055"
+      ],
+      "fetched_at": "2026-12-21T03:14:40.417259+00:00",
+      "path": "entries/other/openquadruped-spot_mini_mini.md",
+      "summary": "READMEによると、PyBulletで四足歩行ロボットをシミュレーションでき、Gym環境として強化学習に利用できる。GymやRLを使わない場合は、env_tester.pyで歩容をGUI上で試せる。作者は12点Bezier歩容の実装例を挙げている。"
     },
     {
       "name": "MacCheck 验机宝",
@@ -91469,6 +92384,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/other/aminark-legado-ios.md",
       "summary": "阅读器支持阅读书源的 JSON、文件、URL、二维码导入，以及书源分组、编辑和调试；支持多书源并发搜索、缓存结果、书架管理、阅读排版、TXT/EPUB 本地阅读、系统朗读与 HTTP TTS 配置、RSS 订阅。README 提到搜索体验会受到网络和书源网站响应影响，复杂 JavaScript、登录、验证码和 WebV"
+    },
+    {
+      "name": "Rapid Locomotion via Reinforcement Learning",
+      "genre": "other",
+      "url": "https://github.com/Improbable-AI/rapid-locomotion-rl",
+      "repo": "Improbable-AI/rapid-locomotion-rl",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは取得済み情報では確定できない。READMEは再配布コードが元のライセンスを保持すると説明しているが、個別の利用条件は確認が必要。 GitHub APIでライセンスを確認できていません。",
+      "stars": 304,
+      "forks": 50,
+      "open_issues": 2,
+      "size_kb": 49317,
+      "language": "Python",
+      "created": "2022-06-28",
+      "updated": "2023-07-20",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134592142853231055"
+      ],
+      "fetched_at": "2026-12-21T03:15:10.081797+00:00",
+      "path": "entries/other/improbable-ai-rapid-locomotion-rl.md",
+      "summary": "READMEによると、MIT Mini CheetahとUnitree Go1をサポートし、論文「Rapid Locomotion via Reinforcement Learning」のGrid Adaptive Curriculumとteacher-student学習方式を実装している。学習には scripts/t"
     },
     {
       "name": "Homecraft",
@@ -96079,6 +97025,37 @@
       "fetched_at": "2026-11-22T16:33:41.226649+00:00",
       "path": "entries/other/ernestoborio-fatpixel.md",
       "summary": "READMEによると、1・2・3・4・8 bit per pixelの色深度、1:1と2:1のピクセル比率、2色から256色までのパレットを設定できます。鉛筆、線、長方形、楕円、塗りつぶし、スポイト、シフト、回転、反転の描画ツールを備え、複数段階のUndo/Redoに対応します。プロジェクトはJSONベースの.pxp形"
+    },
+    {
+      "name": "Kinetik",
+      "genre": "other",
+      "url": "https://github.com/varnholt/kinetik",
+      "repo": "varnholt/kinetik",
+      "license": "MIT",
+      "stars": 2,
+      "language": "C++",
+      "created": "2026-12-17",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 24389,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能と手順の実用性・再現性は独立確認していない。対応言語の明示的な記載は確認できず、日本語対応は不明。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/dextune/status/2134589627428491287"
+      ],
+      "fetched_at": "2026-12-21T03:09:44.610546+00:00",
+      "path": "entries/other/varnholt-kinetik.md",
+      "summary": "2Dキャラクターの画像からボーンを使ったアニメーションを作成できる。手足をドラッグしてポーズを付け、動作中にドラッグした動きをキーとして記録する機能、パーツの変形、髪や布などのフォロースルー、スキン切り替えをREADMEが案内している。Spine JSONの読み込み・保存、スプライトシート、GIF、PNG連番、MP4/"
     },
     {
       "name": "Looped MoEを図とコードで読む",
@@ -111643,6 +112620,37 @@
       "summary": "README は51種類のエフェクトを掲載。素材を頭の周りに回す orbit や、人物を残して周囲を暗くする spotlight などを時間指定で重ねられる。元の音声を維持し、MP4を別ファイルに出力する。"
     },
     {
+      "name": "motlab",
+      "genre": "video-gen",
+      "url": "https://github.com/staryone/motlab",
+      "repo": "staryone/motlab",
+      "license": "Apache-2.0",
+      "stars": 817,
+      "language": "JavaScript",
+      "created": "2026-11-16",
+      "updated": "2026-12-13",
+      "forks": 87,
+      "open_issues": 0,
+      "commits_30d": 76,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4708,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134592395190636639"
+      ],
+      "fetched_at": "2026-12-21T03:11:07.988179+00:00",
+      "path": "entries/video-gen/staryone-motlab.md",
+      "summary": "公式READMEによると、motlabは動画シーンをコードで作成・再生・書き出しするエンジンと、シーンを作るエージェントスキルを提供する。素材と短い指示からシーンを作成し、フレーム単位で確認できるビューアで注釈を付け、修正を反映できる。MP4は720p、1080p、1440p、4Kで書き出せ、映像編集向けにアルファ付き"
+    },
+    {
       "repo": "cyber-xiaoya/cyber-xiaoya-live",
       "name": "赛博小雅直播版（Cyber Xiaoya Live）",
       "genre": "video-gen",
@@ -112324,6 +113332,37 @@
       "fetched_at": "2026-11-14T23:09:28.355148+00:00",
       "path": "entries/video-gen/mirage-hq-tesseract.md",
       "summary": "READMEによると、AIエージェント向けのスキルとCLI（tsrct）で、動画編集、モーショングラフィックス、3Dシーン、デザインを扱い、編集可能な.tsrctプロジェクトを作成・編集・レンダリングできる。"
+    },
+    {
+      "name": "showtime",
+      "genre": "video-gen",
+      "url": "https://github.com/FavioVazquez/showtime",
+      "repo": "FavioVazquez/showtime",
+      "license": "MIT",
+      "stars": 360,
+      "language": "Python",
+      "created": "2026-09-28",
+      "updated": "2026-10-17",
+      "forks": 35,
+      "open_issues": 22,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 86,
+      "size_kb": 33244,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134592395190636639"
+      ],
+      "fetched_at": "2026-12-21T03:09:46.282851+00:00",
+      "path": "entries/video-gen/faviovazquez-showtime.md",
+      "summary": "公式READMEでは、コーディングエージェントに指示して、モーショングラフィックス、ナレーション、音楽、効果音、字幕、映像編集、プラットフォーム向け書き出しを行うローカル動画制作ツールと説明されています。クラウドAIサービスやAPIキーを使わず、アップロードなしで動作するとREADMEは述べています。"
     },
     {
       "name": "HyperFrames Motion Library",
