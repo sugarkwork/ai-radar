@@ -1,5 +1,5 @@
 {
-  "count": 4199,
+  "count": 4207,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14036,6 +14036,37 @@
       "summary": "READMEでは、Agent Starter Packの後継としてAgents CLIを案内している。Agent Starter PackのコマンドとAgents CLIの対応として、create → create（または scaffold create）、enhance → scaffold enhance、upgr"
     },
     {
+      "name": "IntentKit",
+      "genre": "agent-framework",
+      "url": "https://github.com/crestalnetwork/intentkit",
+      "repo": "crestalnetwork/intentkit",
+      "license": "MIT",
+      "stars": 6509,
+      "language": "Go",
+      "created": "2024-12-09",
+      "updated": "2026-12-14",
+      "forks": 720,
+      "open_issues": 107,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 23182,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順は独立した環境で動作確認していない。ローカルAPIには認証がなく、公開ポートをloopbackに限定するようREADMEが案内している。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/hsianghui/status/2134758244652556502"
+      ],
+      "fetched_at": "2026-12-21T05:56:07.675777+00:00",
+      "path": "entries/agent-framework/crestalnetwork-intentkit.md",
+      "summary": "公式READMEによると、IntentKitはAIエージェントを実行するGoサーバーで、チャット、ツール呼び出し、エージェント間の協働、定期実行を扱う。HTTP、エージェント実行、保守処理、Telegram・WeChat・Slack・Lark連携に対応し、PostgreSQLにアプリケーション状態を保存、Redisでレ"
+    },
+    {
       "repo": "KKKKhazix/agent-autoloop",
       "name": "Agent Autoloop",
       "genre": "agent-framework",
@@ -14196,6 +14227,37 @@
       "fetched_at": "2026-11-26T09:22:02.284600+00:00",
       "path": "entries/agent-framework/samuelschmidgall-agentlaboratory.md",
       "summary": "READMEでは、LLMを使う専門エージェントが文献レビュー、研究計画、実験、レポート作成を支援するエンドツーエンドの研究ワークフローとして説明されている。AgentRxivを通じた研究のアップロード、取得、蓄積も紹介されている。"
+    },
+    {
+      "name": "SkillHub",
+      "genre": "agent-framework",
+      "url": "https://github.com/iflytek/skillhub",
+      "repo": "iflytek/skillhub",
+      "license": "Apache-2.0",
+      "stars": 5592,
+      "language": "Java",
+      "created": "2026-03-11",
+      "updated": "2026-12-19",
+      "forks": 785,
+      "open_issues": 22,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 86134,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/hsianghui/status/2134738166347370779"
+      ],
+      "fetched_at": "2026-12-21T05:56:41.908197+00:00",
+      "path": "entries/agent-framework/iflytek-skillhub.md",
+      "summary": "SkillHubのREADMEでは、セルフホスト型のエージェントスキルレジストリとして、スキルの公開・バージョン管理、検索、CLI経由のインストールを提供すると説明されています。チーム／全体のnamespace、ロールと公開ポリシー、レビュー、監査ログも記載されています。これらはREADME上の機能説明です。"
     },
     {
       "name": "Auto-Empirical Research Skills (AERS)",
@@ -15162,6 +15224,37 @@
       "summary": "公式READMEによると、RSL-RLはロボット研究向けのGPU加速・軽量な学習ライブラリです。PPO、SAC、Student-Teacher Distillationなどの手法と、複数GPUでの学習に対応すると説明されています。Isaac Lab、Legged Gym、mjlab、MuJoCo Playgroundで"
     },
     {
+      "name": "OpenHack",
+      "genre": "agent-framework",
+      "url": "https://github.com/openhackai/OpenHack",
+      "repo": "openhackai/OpenHack",
+      "license": "AGPL-3.0",
+      "language": "TypeScript",
+      "stars": 3189,
+      "forks": 566,
+      "open_issues": 57,
+      "size_kb": 12647,
+      "created": "2026-05-23",
+      "updated": "2026-12-20",
+      "archived": false,
+      "commits_30d": 28,
+      "commits_90d": 31,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134808689936674832"
+      ],
+      "fetched_at": "2026-12-21T06:00:51.043653+00:00",
+      "path": "entries/agent-framework/openhackai-openhack.md",
+      "summary": "公式READMEによると、OpenHackはローカルで動くAIセキュリティスキャナーです。ソーススキャンではコードベースを調査し、候補となる指摘の証拠を評価します。ペンテストでは、許可を得た稼働中WebアプリをDockerサンドボックスからテストし、別エージェントによる指摘の再現とPoCの作成・実行を行うと説明されてい"
+    },
+    {
       "type": "repo",
       "name": "NanmiCoder/dsh-agent-teams",
       "genre": "agent-framework",
@@ -15671,6 +15764,37 @@
       "fetched_at": "2026-12-21T00:23:09.113118+00:00",
       "path": "entries/agent-framework/microsoft-agensh.md",
       "summary": "複数エージェントがサブタスクを発見・取得し、結果の検証と進捗の統合を非同期で行う。Copilot、Codex、Claude Code、Piを単一エージェントのバックエンドとしてサポートする。作者は最大1,024エージェントでの実験を報告している。"
+    },
+    {
+      "name": "ROSA (The ROS Agent)",
+      "genre": "agent-framework",
+      "url": "https://github.com/nasa-jpl/rosa",
+      "repo": "nasa-jpl/rosa",
+      "license": "Apache-2.0",
+      "stars": 1711,
+      "language": "Python",
+      "created": "2024-08-05",
+      "updated": "2026-11-18",
+      "forks": 195,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 306,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/hsianghui/status/2134722151660048705"
+      ],
+      "fetched_at": "2026-12-21T05:57:50.703910+00:00",
+      "path": "entries/agent-framework/nasa-jpl-rosa.md",
+      "summary": "ROSAはROS 1およびROS 2システムに自然言語で問い合わせるためのAIアシスタントです。READMEの例では、publisherはあるがsubscriberがないトピックの一覧を問い合わせています。LangChainフレームワーク上に構築されています。"
     },
     {
       "name": "WorldX",
@@ -16302,6 +16426,37 @@
       "fetched_at": "2026-12-20T19:13:35.718302+00:00",
       "path": "entries/agent-framework/majorminorlabs-hermes-voice.md",
       "summary": "公式READMEによると、Home Assistant Assistを介して、旧Amazon Echo上のecho-dot-assistからHermes Agentのプロフィールと音声で会話できます。Echo Showでは、認識された発話、回答の生成状況、使用中のツール、待機中のバックグラウンドタスクを画面に表示する構"
+    },
+    {
+      "name": "Knolo",
+      "genre": "agent-framework",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるMCP経由のマウントと、ベクトルデータベースに依存しないという説明は、添付READMEでは確認できない。READMEはKnoloがモデルを呼び出さず、エージェントも実行しないと説明している。",
+      "repo": "HiveForensics-AI/knolo-core",
+      "stars": 945,
+      "forks": 339,
+      "open_issues": 1178,
+      "size_kb": 7621,
+      "language": "JavaScript",
+      "created": "2025-08-24",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134808689936674832"
+      ],
+      "fetched_at": "2026-12-21T06:00:51.953426+00:00",
+      "path": "entries/agent-framework/hiveforensics-ai-knolo-core.md",
+      "summary": "公式READMEによると、知識をKnowledge Imageというファイルにまとめ、digestで固定し、別のマシンでローカルにマウントして検証できる。クエリはreceipt IDとstate rootを返し、receiptファイルはクエリを実行したマシン上に残る。検証は整合性確認であり、主張が正しいことの証明ではな"
     },
     {
       "name": "AntiFox",
@@ -40505,6 +40660,37 @@
       "fetched_at": "2026-12-21T03:08:17.071734+00:00",
       "path": "entries/coding-agent/deenukhan-animation-styles.md",
       "summary": "READMEによると、Claude Code向けのスキルで、39種類のアニメーションスタイルを使ってコード描画の動画を作成する。作者はSVGとcanvas、Remotionを使い、画像・動画AIは使っていないと説明している。"
+    },
+    {
+      "name": "SpannerCG",
+      "genre": "coding-agent",
+      "url": "https://github.com/cloudspannerecosystem/spannercg",
+      "repo": "cloudspannerecosystem/spannercg",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「Token消費を最大50%削減」「ツール呼び出しを最大65%削減」という効果は、提示されたREADMEでは確認できません。README抜粋に言語サポートの詳細が含まれず、対応言語も未確認です。",
+      "stars": 461,
+      "forks": 19,
+      "open_issues": 24,
+      "size_kb": 13337,
+      "language": "TypeScript",
+      "created": "2026-11-30",
+      "updated": "2026-12-17",
+      "archived": false,
+      "commits_30d": 31,
+      "commits_90d": 31,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/CY160909/status/2134782145692684694"
+      ],
+      "fetched_at": "2026-12-21T05:54:40.685917+00:00",
+      "path": "entries/coding-agent/cloudspannerecosystem-spannercg.md",
+      "summary": "READMEによると、チームで共有するコードグラフを通じて、登録済みリポジトリのソース、呼び出し経路、変更の影響範囲をエージェントから調べられます。ローカルにcloneしていない登録済みリポジトリも対象にできます。投稿にあるToken消費・ツール呼び出し削減率はREADMEで確認できた機能説明とは分けて扱います。"
     },
     {
       "name": "GPT-code-video-skills",
@@ -82769,6 +82955,37 @@
       "summary": "公式READMEによると、漫画の一括機械翻訳、画像のマスク編集と修復ブラシ、リッチテキスト編集に対応する。テキスト検出・OCR・消去・翻訳の各モジュールを組み合わせて翻訳し、翻訳文を原文のレイアウト推定に合わせて配置する。LLM翻訳では翻訳履歴や用語集、対応モデルでの画像コンテキスト、要約・記憶を利用できる。READM"
     },
     {
+      "name": "Sesame Robot Project",
+      "genre": "other",
+      "url": "https://github.com/dorianborian/sesame-robot",
+      "repo": "dorianborian/sesame-robot",
+      "license": "Apache-2.0",
+      "language": "C",
+      "created": "2025-11-21",
+      "updated": "2026-12-16",
+      "forks": 747,
+      "open_issues": 23,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 246324,
+      "archived": false,
+      "stars": 5373,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/hsianghui/status/2134774587166802419"
+      ],
+      "fetched_at": "2026-12-21T05:55:02.155847+00:00",
+      "path": "entries/other/dorianborian-sesame-robot.md",
+      "summary": "READMEによると、ESP32を使う四足ロボットのCAD/STL、組立・配線ガイド、基本および拡張ファームウェアを収録。8個のサーボ（各脚2個）、128×64 OLEDの表情表示、Wi-Fi接続、JSON APIによるPython・JavaScript等からの操作を機能として挙げている。READMEではSesame "
+    },
+    {
       "name": "fontTools",
       "genre": "other",
       "url": "https://github.com/fonttools/fonttools",
@@ -84689,6 +84906,37 @@
       "last_release_at": "",
       "path": "entries/other/adefossez-demucs.md",
       "summary": "楽曲からドラム、ベース、ボーカルと伴奏などの音源を分離します。READMEでは、実験的な6音源モデルについてギターとピアノの音源追加を説明し、ピアノには漏れやアーティファクトが多いとしています。"
+    },
+    {
+      "name": "Bambuddy",
+      "genre": "other",
+      "url": "https://github.com/maziggy/bambuddy",
+      "repo": "maziggy/bambuddy",
+      "license": "AGPL-3.0",
+      "stars": 3585,
+      "language": "Python",
+      "created": "2025-11-28",
+      "updated": "2026-12-21",
+      "forks": 594,
+      "open_issues": 295,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1274457,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明は公式READMEの記載に基づき、独立した実機検証は行っていない。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/hsianghui/status/2134791089190256760"
+      ],
+      "fetched_at": "2026-12-21T05:52:10.541290+00:00",
+      "path": "entries/other/maziggy-bambuddy.md",
+      "summary": "Bambu Labプリンター向けのセルフホスト型コマンドセンター。READMEはファイル管理、印刷キュー、カメラ、統合スライスなどを主要機能として紹介している。H2/P2Sシリーズでは、Bambu Studioの「Print」操作で送信したスライスデータをBambuddyが読み取れず、アーカイブに名前と時刻のみが記録さ"
     },
     {
       "name": "three-mesh-bvh",
