@@ -1,5 +1,5 @@
 {
-  "count": 4024,
+  "count": 4045,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -2750,6 +2750,37 @@
       "fetched_at": "2026-12-18T18:16:22.314837+00:00",
       "path": "entries/3d-motion/elalish-manifold.md",
       "summary": "公式READMEによると、Manifoldはmanifold triangle mesh（立体を表すメッシュ）の作成・操作を行う幾何ライブラリ。メッシュのBoolean演算、任意の頂点プロパティ、マテリアルのマッピング、メッシュの細分化・平滑化機能を提供すると説明されている。READMEは製造、CAD、構造解析、レンダ"
+    },
+    {
+      "name": "C++ 3D Styles",
+      "genre": "3d-motion",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "repo": "petergpt/cpp-3d-styles",
+      "license": "MIT",
+      "stars": 2484,
+      "language": "C++",
+      "created": "2026-12-11",
+      "updated": "2026-12-20",
+      "forks": 333,
+      "open_issues": 4,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 48307,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134607494043324784"
+      ],
+      "fetched_at": "2026-12-21T00:33:07.837568+00:00",
+      "path": "entries/3d-motion/petergpt-cpp-3d-styles.md",
+      "summary": "作者の説明によると、630種類のスタイルに6秒の映像、見た目のレシピ、C++コードが付属する。コードを編集して動きのタイミングを調整し、映像を再レンダリングする制作例を参照できる。"
     },
     {
       "name": "camera-controls",
@@ -7893,6 +7924,37 @@
       "fetched_at": "2026-11-22T16:00:50.072961+00:00",
       "path": "entries/3d-motion/majordavidzhang-playgen-2.md",
       "summary": "学習済みモデルでワールド状態を推論し、別のRGBレンダラーでビューを生成するローカルデモです。Globalモードは静的マップ全体を読み込んで固定し、Localモードは書き出された近傍領域のみで初期化します。セッションAPIではresetでスポーン地点・モード・シードを選び、advance(action)で生成ビューと明"
+    },
+    {
+      "name": "Glint",
+      "genre": "3d-motion",
+      "url": "https://github.com/flxrnc/glint",
+      "repo": "flxrnc/glint",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 25004,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/flxrnc/status/2134725716516262360"
+      ],
+      "fetched_at": "2026-12-21T00:24:39.145737+00:00",
+      "path": "entries/3d-motion/flxrnc-glint.md",
+      "summary": "Claude CodeやCodex向けの映像制作スキル。READMEによると、文章から素材・照明・カメラを設計し、プレビュー、映像レンダリング、音楽生成、音声合成処理、書き出しチェックまで進める。商品紹介、ループ映像、リスト映像などを扱う。"
     },
     {
       "type": "link",
@@ -13308,6 +13370,37 @@
       "summary": "ポッドキャストの新しいエピソード、X上のAIビルダーの投稿、AI企業ブログの記事を要約し、元コンテンツへのリンクを含むダイジェストを作成します。日次または週次で、Telegram、メール、エージェント内など希望する方法で受け取る設定ができます。"
     },
     {
+      "name": "Popost",
+      "genre": "agent-framework",
+      "url": "https://github.com/PopostAI/popost",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は対応エージェントや投稿元プラットフォームを列挙しているが、個別の互換性は未確認。動画生成モデルを使う例では外部APIキーまたはPopost提供モデルが必要とされる。料金条件の詳細は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "PopostAI/popost",
+      "stars": 7178,
+      "forks": 504,
+      "open_issues": 2,
+      "size_kb": 15905,
+      "language": "TypeScript",
+      "created": "2026-11-19",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134607494043324784"
+      ],
+      "fetched_at": "2026-12-21T00:32:57.998771+00:00",
+      "path": "entries/agent-framework/popostai-popost.md",
+      "summary": "参照投稿のリンクと制作内容をエージェントに渡し、動画や画像投稿を再制作する。READMEによれば、完成メディアと編集可能なプロジェクトを生成し、エディターでテキスト・レイヤー・タイムラインを調整できる。投稿リンクをMy Inspirationsに保存する機能もある。"
+    },
+    {
       "repo": "Anil-matcha/open-duet",
       "name": "Open Duet",
       "genre": "agent-framework",
@@ -15002,6 +15095,37 @@
       "type": "repo",
       "path": "entries/agent-framework/hinln-artex.md",
       "summary": "LLM のマルチエージェントで Web アプリの侵入テストを回す自ホスト型システム。Go の単一バイナリに Next.js の UI を埋め込み、PostgreSQL に状態を持つ。"
+    },
+    {
+      "name": "Agensh",
+      "genre": "agent-framework",
+      "url": "https://github.com/microsoft/Agensh",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は作者による実験報告。導入時の必要資源、認証設定、詳細な依存バージョンは添付READMEでは確認できない。",
+      "repo": "microsoft/Agensh",
+      "stars": 1768,
+      "forks": 207,
+      "open_issues": 17,
+      "size_kb": 38992,
+      "language": "Python",
+      "created": "2026-08-27",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Ryrenz/status/2134675195193368814"
+      ],
+      "fetched_at": "2026-12-21T00:23:09.113118+00:00",
+      "path": "entries/agent-framework/microsoft-agensh.md",
+      "summary": "複数エージェントがサブタスクを発見・取得し、結果の検証と進捗の統合を非同期で行う。Copilot、Codex、Claude Code、Piを単一エージェントのバックエンドとしてサポートする。作者は最大1,024エージェントでの実験を報告している。"
     },
     {
       "name": "WorldX",
@@ -20249,6 +20373,25 @@
       "path": "articles/2026-11-11-author-an-ai-scientist-on-a-mac-auto-research-with-deepscientist-and-rapid-mlx-fully-lo.md"
     },
     {
+      "name": "An AI startup made a hyperrealistic deepfake of me that’s so good it’s scary",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2024/04/25/1091772/new-generative-ai-avatar-deepfake-synthesia/",
+      "published": "2024-04-25",
+      "author": "Melissa Heikkilä",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力投稿の本文は2025年のAI動向を論じており、指定URLの記事と一致しない。掲載内容はidentityのURLで確認した2024年の記事に限定。制作工程の実用性・再現性は未検証。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2120907121675976960"
+      ],
+      "fetched_at": "2026-12-21T00:30:39.441892+00:00",
+      "path": "articles/2024-04-25-melissa-heikkil-an-ai-startup-made-a-hyperrealistic-deepfake-of-me-that-s-so-good-it-s-scary.md"
+    },
+    {
       "name": "An update on our recent security incident",
       "genre": "article",
       "url": "https://cursor.com/blog/security-incident-update",
@@ -20900,6 +21043,25 @@
       ],
       "fetched_at": "2026-11-16T16:25:45.203442+00:00",
       "path": "articles/2026-11-04-author-chatgpt-images-2.6-gif.md"
+    },
+    {
+      "name": "ChatGPT is everywhere. Here’s where it came from",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2023/02/08/1068068/chatgpt-is-everywhere-heres-where-it-came-from/",
+      "published": "2023-02-08",
+      "author": "Will Douglas Heaven",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力の投稿本文は2025年のAI産業評価を扱っており、指定URLの2023年の記事と内容が一致しない。指定URLの記事を対象として登録。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2120907121675976960"
+      ],
+      "fetched_at": "2026-12-21T00:30:41.327238+00:00",
+      "path": "articles/2023-02-08-will-douglas-heaven-chatgpt-is-everywhere.-here-s-where-it-came-from.md"
     },
     {
       "name": "ChatGPTが国会議員の「実績」を確かめる時代へ｜国政報告の話は、国会の記録と照らされる",
@@ -23363,6 +23525,22 @@
       "path": "articles/2026-10-23-author-hyscale.md"
     },
     {
+      "name": "HyperQuant: A Rate-Distortion-Optimal Quantization Pipeline for Large Language and Diffusion Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2606.23406",
+      "published": "2026-06-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/zroai_/status/2120897500257354037"
+      ],
+      "fetched_at": "2026-12-21T00:21:27.058747+00:00",
+      "path": "articles/2026-06-22-author-hyperquant-a-rate-distortion-optimal-quantization-pipeline-for-large-language-an.md"
+    },
+    {
       "name": "Hyra 2.0: The Next Step for Auto Research",
       "genre": "article",
       "url": "https://hy.tencent.com/research/hyra2",
@@ -23415,6 +23593,24 @@
       ],
       "fetched_at": "2026-11-16T08:25:59.060165+00:00",
       "path": "articles/2026-11-14-author-ibm-microsoft-imagine-enterprise.md"
+    },
+    {
+      "name": "ICLR review issues - collusion",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/ResearchML/comments/1yp0j2b/iclr_review_issues_collusion/",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "匿名投稿者によるICLR 2027の疑惑であり、当該疑惑の独立した裏付けは未確認。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134604925690953828"
+      ],
+      "fetched_at": "2026-12-21T00:28:09.368819+00:00",
+      "path": "articles/2026-12-19-author-iclr-review-issues-collusion.md"
     },
     {
       "name": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
@@ -23973,6 +24169,24 @@
       ],
       "fetched_at": "2026-11-19T00:11:37.056497+00:00",
       "path": "articles/2026-10-02-author-large-language-continuous-diffusion-models.md"
+    },
+    {
+      "name": "Large language models can do jaw-dropping things. But nobody knows exactly why.",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2024/03/04/1089403/large-language-models-amazing-but-nobody-knows-why/",
+      "published": "2024-03-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "取得済み投稿本文は2025年の別記事に言及しており、指定された記事の本文とは一致しない。指定URLの一次資料に基づき登録。理論的説明には研究者間で見解の相違がある。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2120907121675976960"
+      ],
+      "fetched_at": "2026-12-21T00:29:40.089098+00:00",
+      "path": "articles/2024-03-04-author-large-language-models-can-do-jaw-dropping-things.-but-nobody-knows-exactly-why.md"
     },
     {
       "name": "Last Lecture Series: “How to Win Without Crushing Your Soul” - Graham Weaver（Stanford GSB Class of 2026）",
@@ -26695,6 +26909,42 @@
       "path": "articles/2026-11-17-author-the-evolution-of-graphrag-advancing-systems-and-evaluation-together.md"
     },
     {
+      "name": "The great AI hype correction of 2025",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2025/12/15/1129174/the-great-ai-hype-correction-of-2025/",
+      "published": "2025-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "業務導入の効果や将来の市場動向に関する評価は著者の見解を含む。記事で紹介された調査の数値を一般的な成功率として扱うことはできない。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2120907121675976960"
+      ],
+      "fetched_at": "2026-12-21T00:30:56.409954+00:00",
+      "path": "articles/2025-12-15-author-the-great-ai-hype-correction-of-2025.md"
+    },
+    {
+      "name": "The inside story of how ChatGPT was built from the people who made it",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2023/03/03/1069311/inside-story-oral-history-how-chatgpt-built-openai/",
+      "published": "2023-03-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力投稿の本文は2025年のAI動向を論じており、リンク先の2023年の記事とは内容が異なる。記事内の説明は開発関係者の証言であり、効果の独立実測は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2120907121675976960"
+      ],
+      "fetched_at": "2026-12-21T00:26:00.763471+00:00",
+      "path": "articles/2023-03-03-author-the-inside-story-of-how-chatgpt-was-built-from-the-people-who-made-it.md"
+    },
+    {
       "name": "The next chapter of Redis Iris: what agents need to work in the real world",
       "genre": "article",
       "url": "https://redis.io/blog/the-next-chapter-of-redis-iris-what-agents-need-to-work-in-the-real-world/",
@@ -26729,6 +26979,40 @@
       ],
       "fetched_at": "2026-11-22T04:45:03.494607+00:00",
       "path": "articles/2026-11-08-author-the-software-factory-is-the-next-extinct-wrapper.md"
+    },
+    {
+      "name": "The three big unanswered questions about Sora",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2025/10/07/1124998/the-three-big-unanswered-questions-about-sora/",
+      "published": "2025-10-07",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2120907121675976960"
+      ],
+      "fetched_at": "2026-12-21T00:28:26.679680+00:00",
+      "path": "articles/2025-10-07-author-the-three-big-unanswered-questions-about-sora.md"
+    },
+    {
+      "name": "The two people shaping the future of OpenAI’s research",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2025/07/31/1120885/the-two-people-shaping-the-future-of-openais-research/",
+      "published": "2025-07-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力投稿の本文は指定記事と一致しないため、指定URLの記事内容に限定した。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2120907121675976960"
+      ],
+      "fetched_at": "2026-12-21T00:29:06.162711+00:00",
+      "path": "articles/2025-07-31-author-the-two-people-shaping-the-future-of-openai-s-research.md"
     },
     {
       "name": "The ultimate guide to multi-harness RL",
@@ -27565,6 +27849,25 @@
       ],
       "fetched_at": "2026-12-20T19:34:03.009291+00:00",
       "path": "articles/2026-12-12-author-ue5-material-customoutput.md"
+    },
+    {
+      "name": "arXiv Changes Rules After Getting Spammed With AI-Generated 'Research' Papers",
+      "genre": "article",
+      "url": "https://www.404media.co/arxiv-changes-rules-after-getting-spammed-with-ai-generated-research-papers/",
+      "published": "2025-11-03",
+      "author": "Matthew Gault",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は訂正を掲載している。全面禁止という本文の表現には注意が必要。公式発表では、CS分野のレビュー論文・立場表明論文も査読を完了し、その証明を提出すれば審査対象となる。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2120907121675976960"
+      ],
+      "fetched_at": "2026-12-21T00:30:42.862096+00:00",
+      "path": "articles/2025-11-03-matthew-gault-arxiv-changes-rules-after-getting-spammed-with-ai-generated-research-papers.md"
     },
     {
       "name": "basal-omni-2.0-mini (preview): two-way reading and 0.811 on Werdykt",
@@ -41727,6 +42030,35 @@
       "summary": "公式READMEによると、ローカルファイル・フォルダ・リンクの整理、複数形式のプレビュー、Word・Excel・PowerPointの草稿編集、選択箇所をDSHの会話に渡す機能を提供する。対応形式や一部機能には変換要件・制限がある。"
     },
     {
+      "name": "riffsheet",
+      "genre": "coding-agent",
+      "url": "https://github.com/riffkit/riffsheet",
+      "repo": "riffkit/riffsheet",
+      "stars": 34,
+      "forks": 11,
+      "open_issues": 0,
+      "size_kb": 42351,
+      "language": "Python",
+      "created": "2026-11-27",
+      "updated": "2026-12-05",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134604729191645471"
+      ],
+      "fetched_at": "2026-12-21T00:28:58.553433+00:00",
+      "path": "entries/coding-agent/riffkit-riffsheet.md",
+      "summary": "コーディングエージェントが動画をショット単位で分析する。カット時刻、字幕の表示・消失時刻、音量などを測定し、画像に基づく解釈を加える。riffsheet.mdとriffsheet.jsonを出力する。"
+    },
+    {
       "name": "Conductor",
       "genre": "coding-agent",
       "url": "https://github.com/capthvnsen/hermes-conductor",
@@ -49396,6 +49728,37 @@
       "summary": "READMEによると、コードでイラスト、描画タイムラプス、映像、解説、インタラクティブなWebアートを作成する。32種類の描画スタイルを用意し、各スタイルで完成画像と描画過程の映像を同じソースから生成すると説明している。音楽や効果音もコードで作成できるとしている。"
     },
     {
+      "name": "Nano Banana 3 Pixel Character Craft V3",
+      "genre": "image-gen",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "repo": "cayden970207/nb3-pixel-character-craft",
+      "stars": 1300,
+      "forks": 147,
+      "open_issues": 3,
+      "size_kb": 19033,
+      "language": "Python",
+      "created": "2026-12-13",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134607494043324784"
+      ],
+      "fetched_at": "2026-12-21T00:33:30.754856+00:00",
+      "path": "entries/image-gen/cayden970207-nb3-pixel-character-craft.md",
+      "summary": "READMEによると、8方向の人型・四足キャラクターや横スクロール用素材を扱う。スタイルスターター、2ボーンIKマネキン、画像抽出、安定化、スプライトシート組み立て用CLIを収録。作者は5方向を生成し、残り3方向を反転して補う方式を説明している。実用性・再現性は未確認。"
+    },
+    {
       "name": "DiffSensei",
       "genre": "image-gen",
       "url": "https://github.com/jianzongwu/DiffSensei",
@@ -51548,6 +51911,30 @@
       "fetched_at": "2026-12-16T19:55:14Z",
       "path": "models/image-gen/akhaliq-minimax-h3-image-character-swap.md",
       "summary": "公開者の説明では、シーン画像を<Picture 1>、キャラクター参照画像を<Picture 2>として対象人物を指定し、背景・照明・他の人物・ポーズを保ちながらキャラクターを差し替える画像編集モデル。公開者はアニメ・イラストから実写シーンへの差し替えも説明している。これらの効果は公開者の主張であり、独立検証は未確認。"
+    },
+    {
+      "name": "MiniMax-H3-Image-PE",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE",
+      "model": "MiniMaxAI/MiniMax-H3-Image-PE",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は画像編集も公開モデルの機能として紹介しているが、公式READMEでは編集PEは開発中で、当該ワークフローにはプロンプトのみを提供すると明記されている。他の画像生成モデルへの汎用的な適合性や画質改善の程度は確認できない。",
+      "downloads": 5394,
+      "likes": 105,
+      "created": "2026-11-08",
+      "updated": "2026-11-10",
+      "type": "model",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/lujunneng/status/2120904964365226435"
+      ],
+      "fetched_at": "2026-12-21T00:26:00Z",
+      "path": "models/image-gen/minimaxai-minimax-h3-image-pe.md",
+      "summary": "短い文章から画像の詳細な描写と推奨アスペクト比を生成する。SGLangの例では expanded_caption と aspect_ratio をJSONで受け取る。画像編集については、参照画像の順序と比率を含めて視覚言語モデルに渡すプロンプト例がある。編集PEは開発中。"
     },
     {
       "name": "MiniMax-H3-ImageをRTX 4070 12GBで解像度別に生成した時間の記録",
@@ -62003,6 +62390,37 @@
       "fetched_at": "2026-11-30T02:36:06.690684+00:00",
       "path": "entries/model-serving/techjarves-usb-uncensored-llm.md",
       "summary": "READMEでは、USBまたはローカルディスク上にモデルと実行環境を置き、Windows、macOS、LinuxでローカルLLMを起動する構成を説明している。AndroidではTermuxを使う手順も記載。モデルは共有フォルダに配置し、同一Wi-Fi上のスマートフォンやタブレットからUIにアクセスできるとしている。これ"
+    },
+    {
+      "name": "Lyra-326M",
+      "genre": "model-serving",
+      "url": "https://github.com/luka0x12/Lyra",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの実行手順はHugging Face側を参照している。そこにchat.pyが含まれるかは添付READMEから確認できない。学習時間・速度・消費電力量は作者の報告。",
+      "repo": "luka0x12/Lyra",
+      "stars": 2040,
+      "forks": 259,
+      "open_issues": 10,
+      "size_kb": 252,
+      "language": "Python",
+      "created": "2026-12-02",
+      "updated": "2026-12-03",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 12,
+      "commits_90d": 12,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Ryrenz/status/2134720514841059425"
+      ],
+      "fetched_at": "2026-12-21T00:20:52.288340+00:00",
+      "path": "entries/model-serving/luka0x12-lyra.md",
+      "summary": "326Mパラメータのdecoder-only Transformerの事前学習、教師あり微調整、テキスト継続生成、ターミナルでの対話を扱う。READMEはHugging Face上のbase版とinstruct版を案内している。コードはApache-2.0、重みはCC-BY-NC-4.0と記載され、最終重みの商用利用は"
     },
     {
       "name": "Llama",
@@ -78521,6 +78939,37 @@
       "summary": "ロボットアプリケーションを構築するためのソフトウェアライブラリとツールを提供する。READMEでは、ドライバーからアルゴリズム、開発者向けツールまでを挙げている。"
     },
     {
+      "name": "Fontsource",
+      "genre": "other",
+      "url": "https://github.com/fontsource/fontsource",
+      "repo": "fontsource/fontsource",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "個別フォントのライセンスは各パッケージで確認が必要。",
+      "stars": 6345,
+      "forks": 202,
+      "open_issues": 36,
+      "size_kb": 194708,
+      "language": "TypeScript",
+      "created": "2020-05-17",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/renproton/status/2120927764601848210"
+      ],
+      "fetched_at": "2026-12-21T00:34:01.549856+00:00",
+      "path": "entries/other/fontsource-fontsource.md",
+      "summary": "オープンソースフォントを個別のNPMパッケージとして管理し、自サイトで配信できる。READMEはバージョン固定とオフライン読み込みを利点として挙げている。"
+    },
+    {
       "name": "DamaiHelper",
       "genre": "other",
       "url": "https://github.com/Guyungy/damaihelper",
@@ -92024,6 +92473,37 @@
       "fetched_at": "2026-12-13T22:29:11.596190+00:00",
       "path": "entries/other/ravelroot-pixel-art-matrix-editor.md",
       "summary": "ブラウザーで動くピクセルアートエディター。READMEでは、23種類の描画ツール、レイヤーやグループ、アニメーション、PNG・GIF・スプライトシート・.aseなどへの書き出しを説明している。ゲーム制作機能では、タイルを使ったシーンやキャラクター、敵、アイテム、ルール、音楽などを組み合わせ、完成したゲームをHTMLペー"
+    },
+    {
+      "name": "ApeAdmin",
+      "genre": "other",
+      "url": "https://github.com/KevinLiss/ApeAdmin",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能の説明はREADMEに基づく。実用性・再現性は未確認。データ範囲による絞り込みはユーザー一覧に実装済みで、他のリソースは順次対応と記載されている。 GitHub APIでライセンスを確認できていません。",
+      "repo": "KevinLiss/ApeAdmin",
+      "stars": 136,
+      "forks": 21,
+      "open_issues": 11,
+      "size_kb": 45730,
+      "language": "Python",
+      "created": "2026-08-25",
+      "updated": "2026-11-26",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 16,
+      "commits_90d": 35,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2134607242401927286"
+      ],
+      "fetched_at": "2026-12-21T00:28:04.373263+00:00",
+      "path": "entries/other/kevinliss-apeadmin.md",
+      "summary": "FastAPI＋Vue 3の管理基盤。READMEによると、ユーザー・役割・メニュー・部門の管理、RBAC、操作ログを提供する。MCPのStreamable HTTPと旧SSEをサポートし、権限に応じたツール表示と呼び出し監査を行う。業務機能はプラグインとして追加できる。"
     },
     {
       "repo": "christianmat/jev-pokemon",
@@ -109647,6 +110127,37 @@
       "fetched_at": "2026-11-26T08:18:58.996126+00:00",
       "path": "entries/video-gen/shijue-aid-aid-studio.md",
       "summary": "漫画劇・短編ドラマ・短編映画向けの自ホスト型AI映像制作ワークスペース。脚本の作成・読み込み、キャラクターや場面素材の準備、ショットごとの動画生成、音声追加と音画同期、プレビューまで行える。無限キャンバスではテキスト・画像・動画・音声をノードで編成し、監督台と3Dプレビズ台も備える。"
+    },
+    {
+      "name": "OpenTV",
+      "genre": "video-gen",
+      "url": "https://github.com/nexu-io/opentv",
+      "repo": "nexu-io/opentv",
+      "license": "Apache-2.0",
+      "stars": 1785,
+      "language": "TypeScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-20",
+      "forks": 370,
+      "open_issues": 44,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 127143,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "映像品質、制作費削減率、収益に関する宣伝上の主張は未確認。Linux向け配布物のリンクは添付READMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134607494043324784"
+      ],
+      "fetched_at": "2026-12-21T00:33:17.878032+00:00",
+      "path": "entries/video-gen/nexu-io-opentv.md",
+      "summary": "READMEによると、縦型ショートドラマやモーションコミックの制作を支援する。キャンバスでの工程管理、キャラクターやスタイルの固定、ショット生成、音声・字幕の組み込み、タイムライン編集を扱う。MCP経由でCodexやClaude Codeなどから操作できると説明されている。"
     },
     {
       "repo": "cth9191/animate",
