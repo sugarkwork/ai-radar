@@ -1,5 +1,5 @@
 {
-  "count": 4218,
+  "count": 4227,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23861,6 +23861,22 @@
       "path": "articles/2026-11-03-author-flowtranslator-training-free-in-image-machine-translation-with-flow-based-editin.md"
     },
     {
+      "name": "FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.30512",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2134889681879720327"
+      ],
+      "fetched_at": "2026-12-21T06:28:13.891630+00:00",
+      "path": "articles/2026-12-18-author-flyaudit-joint-auditing-of-e-commerce-images-with-a-decoy-aware-data-flywheel.md"
+    },
+    {
       "name": "Foil：Rust製の自動UV展開ツール紹介",
       "genre": "article",
       "url": "https://3dnchu.com/archives/foil/",
@@ -24221,6 +24237,22 @@
       ],
       "fetched_at": "2026-11-10T04:40:32Z",
       "path": "articles/2026-10-15-u.s.-department-of-energy-office-of-science-genesis-agent-skills.md"
+    },
+    {
+      "name": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.28819",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2134888776082026630"
+      ],
+      "fetched_at": "2026-12-21T06:29:59.329975+00:00",
+      "path": "articles/2026-12-17-author-geometric-decomposition-of-reasoning-logic-in-latent-spaces.md"
     },
     {
       "name": "GitHub Copilot週次更新（11月2日の週）",
@@ -27003,6 +27035,38 @@
       "path": "articles/2026-11-08-author-plateau-blender-muse.md"
     },
     {
+      "name": "Personalized Federated Diffusion for Client-Specific Distribution Estimation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.30119",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2134890692774166827"
+      ],
+      "fetched_at": "2026-12-21T06:27:30.517329+00:00",
+      "path": "articles/2026-12-18-author-personalized-federated-diffusion-for-client-specific-distribution-estimation.md"
+    },
+    {
+      "name": "Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.30632",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2134888952444133632"
+      ],
+      "fetched_at": "2026-12-21T06:29:35.911232+00:00",
+      "path": "articles/2026-12-18-author-physics-informed-neural-networks-for-gibbs-energy-minimization-from-single-phase.md"
+    },
+    {
       "name": "Piのcouncil-modeで行う対抗レビューの運用例",
       "genre": "article",
       "url": "https://reddit.com/r/LocalLLaMA/comments/1yotb71/we_live_in_the_future",
@@ -27074,6 +27138,24 @@
       ],
       "fetched_at": "2026-11-10T06:16:05Z",
       "path": "articles/2026-10-30-travis-beals-project-suncatcher.md"
+    },
+    {
+      "name": "Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.30937",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は独立に未確認。50ステップ予測の改善について、著者報告の対応付き区間はゼロを含む。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2134890952976134418"
+      ],
+      "fetched_at": "2026-12-21T06:27:27.151450+00:00",
+      "path": "articles/2026-12-18-author-propagation-aware-roll-in-training-for-long-horizon-world-model-prediction.md"
     },
     {
       "name": "Pruning and Distilling Mixture-of-Experts into Dense Language Models",
@@ -29170,6 +29252,22 @@
       ],
       "fetched_at": "2026-11-13T01:14:12.517595+00:00",
       "path": "articles/2026-10-14-author-what-are-vector-embeddings-an-interactive-guide.md"
+    },
+    {
+      "name": "When Does Subspace Direction Matter for LoRA? Regime Analysis of the Magnitude Principle in Few-Shot Adaptation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.23428",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2134890516651090052"
+      ],
+      "fetched_at": "2026-12-21T06:27:46.464778+00:00",
+      "path": "articles/2026-11-17-author-when-does-subspace-direction-matter-for-lora-regime-analysis-of-the-magnitude-pr.md"
     },
     {
       "name": "When to Use Fable 5.2 vs Opus 5.5 in Claude Code (Full Tutorial)",
@@ -47749,6 +47847,22 @@
       "summary": "画像の追加編集を重ねつつ未編集部分を保つ能力を測るAdd-and-Preserveベンチマークデータ。"
     },
     {
+      "name": "Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.29692",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2134888364859858966"
+      ],
+      "fetched_at": "2026-12-21T06:30:00.666056+00:00",
+      "path": "articles/2026-12-17-author-auditing-vlm-written-novelty-labels-behind-an-agent-s-tool-reuse-measurement.md"
+    },
+    {
       "name": "ComfyUI Quantization Bench community kit",
       "genre": "eval",
       "url": "https://github.com/LSDJesus/comfyui-quant-bench",
@@ -47802,6 +47916,24 @@
       "fetched_at": "2026-12-15T06:56:33Z",
       "path": "models/eval/fieldsmodelorg-fm-pochi-32b-imo26.md",
       "summary": "数学の証明作成を目的とした32Bモデル。モデルカードは、IMO 2026の6問で21/42点、元IMO参加者による人手採点と報告している。これは作者側の評価報告で、独立実測ではない。"
+    },
+    {
+      "name": "GPT-6.3 Astra と Claude Fable 5.2 の性能・費用比較",
+      "genre": "eval",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の評価費用は特定ベンチマークの集計値。実業務の費用や性能、日本語での結果は確認できない。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134659489727209563"
+      ],
+      "fetched_at": "2026-12-21T06:26:47.462563+00:00",
+      "path": "articles/2026-12-11-author-gpt-6.3-astra-claude-fable-5.2.md"
     },
     {
       "type": "article",
@@ -77876,6 +78008,35 @@
       "fetched_at": "2026-11-11T20:11:14.585112+00:00",
       "path": "entries/other/mltframework-shotcut.md",
       "summary": "クロスプラットフォームの動画編集ソフトです。READMEには、バイナリの配布先として https://www.shotcut.org/download/ が記載されています。"
+    },
+    {
+      "name": "eCapture",
+      "genre": "other",
+      "url": "https://github.com/gojue/ecapture",
+      "repo": "gojue/ecapture",
+      "stars": 15640,
+      "forks": 1672,
+      "open_issues": 13,
+      "size_kb": 18370,
+      "language": "C",
+      "created": "2022-03-13",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 38,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134715253376319891"
+      ],
+      "fetched_at": "2026-12-21T06:20:58.181848+00:00",
+      "path": "entries/other/gojue-ecapture.md",
+      "summary": "eBPFを利用したTLS平文の取得、Go TLSの通信取得、Bash・Zshの入力コマンド取得、MySQL・MariaDBのクエリ監査を提供する。Linux版にはPostgreSQLのsimple query取得など計8モジュールがある。"
     },
     {
       "name": "Openship",
