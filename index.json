@@ -1,5 +1,5 @@
 {
-  "count": 4052,
+  "count": 4055,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -35129,6 +35129,37 @@
       "summary": "PRの説明作成、CIやレビュー指摘への対応、複数モデルによるレビューなどの手順を、用途別のスキルとしてエージェントから呼び出せる。READMEに記載された機能で、実行結果は未検証。 [README](https://raw.githubusercontent.com/t3dotgg/tstack/main/README"
     },
     {
+      "name": "DSH-IM",
+      "genre": "coding-agent",
+      "url": "https://github.com/xmanrui/dsh-im",
+      "repo": "xmanrui/dsh-im",
+      "license": "MIT",
+      "stars": 4158,
+      "language": "JavaScript",
+      "created": "2026-08-14",
+      "updated": "2026-12-14",
+      "forks": 456,
+      "open_issues": 163,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 273022,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Manorgw/status/2134802277697241412"
+      ],
+      "fetched_at": "2026-12-21T01:34:30.701890+00:00",
+      "path": "entries/coding-agent/xmanrui-dsh-im.md",
+      "summary": "READMEでは、DeepSeek HarnessにIMボットを接続し、1つのプラグイン設定画面で複数チャネルのボットを管理すると説明されている。組み込みチャネルとして、飛書、微信、钉钉、企業微信、企業微信アプリ、QQ、Slack、Telegram、Discord、WhatsApp、iMessageを列挙。各チャネルの"
+    },
+    {
       "name": "container-use",
       "genre": "coding-agent",
       "url": "https://github.com/dagger/container-use",
@@ -63314,6 +63345,37 @@
       "summary": "READMEでは、状態（文章、文書、ケースファイル、取得した文章など）と型付きの質問を入力し、選択肢ごとの確率を返す推論エンジンとして説明されている。チケットや文書の振り分け、ルール・ポリシー確認、長文への質問、RAGの判断、エージェントの次の行動選択などが用途として挙げられている。これらはREADMEの説明であり、独"
     },
     {
+      "name": "Strata",
+      "genre": "model-serving",
+      "url": "https://github.com/alesha-pro/Strata",
+      "repo": "alesha-pro/Strata",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された速度、品質、VRAM使用量などの数値はリポジトリ作者の報告で、独立した第三者検証は確認できていません。実用性・再現性も未確認です。",
+      "stars": 367,
+      "forks": 54,
+      "open_issues": 33,
+      "size_kb": 188022,
+      "language": "C++",
+      "created": "2026-10-20",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134600201570549793"
+      ],
+      "fetched_at": "2026-12-21T01:28:13.547061+00:00",
+      "path": "entries/model-serving/alesha-pro-strata.md",
+      "summary": "CUDA推論エンジンとCPUビジョンツールをビルドし、README記載のQwen4モデル用パックを利用する手順が案内されています。READMEは、カスタムCUDAカーネルやGSQ-RCO対応などをこのforkの変更点として挙げています。速度や品質の数値は作者の報告です。"
+    },
+    {
       "name": "Qwen4-35B-A3B on a single RTX 3060 8GB",
       "genre": "model-serving",
       "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
@@ -67988,6 +68050,28 @@
       "fetched_at": "2026-12-15T07:32:16Z",
       "path": "models/model-serving/yasono-enpitsu-qwen4-35b-a3b-enpitsu-ja-gguf.md",
       "summary": "Qwen4-35B-A3Bを基に、日本語回答で英語・中国語などが混ざりにくく、拒否しにくくなるよう改造したUD-Q4_K_XL GGUFモデル。画像用mmproj-BF16.ggufも任意ファイルとして掲載されている。混入抑制や拒否傾向の説明はモデル作者の記述であり、モデルカード記載の評価も作者自身による参考値。"
+    },
+    {
+      "name": "Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
+      "model": "alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
+      "license": "apache-2.0",
+      "downloads": 397426,
+      "likes": 416,
+      "created": "2026-12-06",
+      "updated": "2026-12-18",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134600201570549793"
+      ],
+      "fetched_at": "2026-12-21T01:27:11.454196+00:00",
+      "path": "models/model-serving/alesha-pro-qwen4-35b-a3b-gsq-rco-uncensored-gguf.md",
+      "summary": "GGUF形式のQwen4-35B-A3B量子化モデル。作者のモデルカードにはIQ3_XXS（15.54 GB、GPU上14.03 GB）とIQ3_S（16.61 GB、GPU上15.11 GB）、共有のIQ4_NL n-gram PLEテーブルなどの収録物が記載されている。Strata経由のテキスト生成と、CPU Vi"
     },
     {
       "name": "Qwen4-35B-A3B-LangCohesive-v3.7",
