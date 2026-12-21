@@ -1,5 +1,5 @@
 {
-  "count": 4207,
+  "count": 4218,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -2462,6 +2462,37 @@
       "summary": "Lyra 1.0は単一の画像または動画からフィードフォワードで3D/4Dシーンを生成する実装として紹介されています。Lyra 2.0は長時間かつ3D整合性のある、探索可能な生成3Dワールドを扱います。これはREADMEの説明であり、ここでは性能を独立検証していません。"
     },
     {
+      "name": "HY-Motion 1.0",
+      "genre": "3d-motion",
+      "url": "https://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+      "repo": "Tencent-Hunyuan/HY-Motion-1.0",
+      "license": "unknown",
+      "stars": 2807,
+      "language": "Python",
+      "created": "2025-12-29",
+      "updated": "2026-11-13",
+      "forks": 246,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 21286,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではGPUメモリの目安にプロンプト処理用LLMの必要量を含めていない。日本語入力の直接対応は不明。ライセンス条件は添付READMEから確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2134733995405377559"
+      ],
+      "fetched_at": "2026-12-21T06:15:11.903466+00:00",
+      "path": "entries/3d-motion/tencent-hunyuan-hy-motion-1.0.md",
+      "summary": "文章による動作指示から、骨格ベースの3D人体アニメーションを生成する。ローカルCLIによる一括推論とGradioによる対話操作を提供する。動物、複数人の相互作用、衣服や外見、カメラ、シームレスループやその場での動作はREADMEで非対応とされている。"
+    },
+    {
       "name": "Scene.js",
       "genre": "3d-motion",
       "url": "https://github.com/daybrush/scenejs",
@@ -2843,6 +2874,35 @@
       "fetched_at": "2026-12-19T12:24:59.385016+00:00",
       "path": "entries/3d-motion/zju3dv-gvhmr.md",
       "summary": "公式READMEはGVHMRを「World-Grounded Human Motion Recovery via Gravity-View Coordinates」と説明し、デモ用動画を処理するコマンドを掲載しています。READMEの記述は作者側の説明であり、ここでは復元品質や性能を独立に検証していません。"
+    },
+    {
+      "name": "Video Depth Anything",
+      "genre": "3d-motion",
+      "url": "https://github.com/DepthAnything/Video-Depth-Anything",
+      "repo": "DepthAnything/Video-Depth-Anything",
+      "stars": 2402,
+      "forks": 228,
+      "open_issues": 36,
+      "size_kb": 7784,
+      "language": "Python",
+      "created": "2025-01-21",
+      "updated": "2025-10-07",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2134733995405377559"
+      ],
+      "fetched_at": "2026-12-21T06:16:18.172656+00:00",
+      "path": "entries/3d-motion/depthanything-video-depth-anything.md",
+      "summary": "動画から相対深度またはメートル尺度の深度を推定する。Small、Base、Largeのモデルがある。グレースケール、NPZ、EXRでの深度出力を指定できる。実験的ストリーミングでは過去の隠れ状態を再利用する。"
     },
     {
       "name": "Ucupaint",
@@ -13852,6 +13912,35 @@
       "summary": "名前・役割・エンジン・ワークスペース・メモリ・承認設定を持つ**AI 同僚（named agent）**を作り、チームとして動かす。リードが専門エージェントに作業を委任でき、共有ルームで協調もできる。"
     },
     {
+      "name": "OMA (Open Multi-Agent)",
+      "genre": "agent-framework",
+      "url": "https://github.com/open-multi-agent/open-multi-agent",
+      "repo": "open-multi-agent/open-multi-agent",
+      "stars": 7138,
+      "forks": 2448,
+      "open_issues": 20,
+      "size_kb": 33879,
+      "language": "TypeScript",
+      "created": "2026-03-31",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 99,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2134705999470907855"
+      ],
+      "fetched_at": "2026-12-21T06:07:53.984416+00:00",
+      "path": "entries/agent-framework/open-multi-agent-open-multi-agent.md",
+      "summary": "runAgent()で単一エージェント、runTasks()で明示的なパイプライン、runTeam()で目標から実行時に計画を生成できる。人間の承認前に処理を一時停止でき、永続ストレージ使用時は再起動後も続行可能。モデル入力・ツール呼び出し・結果を記録し、verifyRun()で整合性を確認できる。記録が編集されていな"
+    },
+    {
       "name": "Realtime API Agents Demo",
       "genre": "agent-framework",
       "url": "https://github.com/openai/openai-realtime-agents",
@@ -20732,6 +20821,22 @@
       "path": "articles/2026-11-10-author-ai-fall-detection-with-temporal-computer-vision.md"
     },
     {
+      "name": "AI coding agents can rack up $35,000 in GitHub Actions bills with no cap",
+      "genre": "article",
+      "url": "https://i10x.ai/news/github-actions-35000-bill-ai-coding-agents-spending-cap",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134664446048145911"
+      ],
+      "fetched_at": "2026-12-21T06:12:30.311424+00:00",
+      "path": "articles/2026-12-18-author-ai-coding-agents-can-rack-up-35-000-in-github-actions-bills-with-no-cap.md"
+    },
+    {
       "name": "AI is dramatically accelerating AI research right now",
       "genre": "article",
       "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai",
@@ -22013,6 +22118,24 @@
       ],
       "fetched_at": "2026-12-19T22:12:22.627158+00:00",
       "path": "articles/2026-11-13-author-building-always-on-agents-agentic-ai-architecture.md"
+    },
+    {
+      "name": "Building the interaction layer for AI: Everything announced at ElevenLabs Summit NYC",
+      "genre": "article",
+      "url": "https://elevenlabs.io/blog/nyc-summit",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。各機能の実用性・再現性は未確認。元投稿のKPNにおける本人確認精度約50%から90%への改善について、対象記事では数値や評価条件を確認できなかった。ファインチューニングやInteraction Engineなどは発表時点で提供予定・プレビューの説明を含み、一般提供条件は不明。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/i_am_holt/status/2121342399716921802"
+      ],
+      "fetched_at": "2026-12-21T06:09:41.171338+00:00",
+      "path": "articles/2026-11-11-author-building-the-interaction-layer-for-ai-everything-announced-at-elevenlabs-summit.md"
     },
     {
       "name": "CERT/CC VU#944667：ComfyUI-Easy-Useの未認証パストラバーサル脆弱性",
@@ -26064,6 +26187,22 @@
       ],
       "fetched_at": "2026-12-11T10:44:49.333898+00:00",
       "path": "articles/2026-11-13-author-minimax-h3-image.md"
+    },
+    {
+      "name": "Mistral 5 Flash and Nano — Artificial Analysis",
+      "genre": "article",
+      "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134687824914027006"
+      ],
+      "fetched_at": "2026-12-21T06:10:13.788700+00:00",
+      "path": "articles/2026-12-17-author-mistral-5-flash-and-nano-artificial-analysis.md"
     },
     {
       "name": "Mistral Multimodal Embed（Clipstral）",
@@ -31235,6 +31374,24 @@
       ],
       "fetched_at": "2026-12-04T11:16:18.231565+00:00",
       "path": "articles/2026-11-17-author-ai-x-direct-ai.md"
+    },
+    {
+      "name": "資本主義の問題とカブアンド｜株主101万人が手にした株より、価値のある本を届けたい。過酷な労働から、AIで人を解放するために",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-12-shihonshugi-mondai-kabuand-kakoku-rodo.html",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。具体的な構築手順、実用性・再現性、著者が述べる自社での運用効果は独立に確認していない。株主数や持株比率などの金融関連の数値は本記事の著者による記述であり、原資料との照合は未実施。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2134809643486781852"
+      ],
+      "fetched_at": "2026-12-21T06:05:06.330229+00:00",
+      "path": "articles/2026-12-12-author-101-ai.md"
     },
     {
       "name": "遮熱・断熱塗料「ダンネスト」とガラス用「グラコート」、エアレス塗装機の紹介",
@@ -39996,6 +40153,35 @@
       "fetched_at": "2026-12-19T17:13:54.460283+00:00",
       "path": "entries/coding-agent/xr843-master-skill.md",
       "summary": "READMEの説明では、仏教の原典を出典として示すことを目指すAI祖師ペルソナのAgentSkillフレームワークです。16人の祖師と複数の学習モードを収録し、Claude Code、Cursor、Codex CLI、OpenCode、Gemini CLI向けに提供するとしています。FoJinの検索連携、オフラインの経"
+    },
+    {
+      "name": "Unity CLI Loop",
+      "genre": "coding-agent",
+      "url": "https://github.com/hatayama/unity-cli-loop",
+      "repo": "hatayama/unity-cli-loop",
+      "stars": 620,
+      "forks": 51,
+      "open_issues": 19,
+      "size_kb": 164274,
+      "language": "C#",
+      "created": "2025-06-15",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2134685826500219273"
+      ],
+      "fetched_at": "2026-12-21T06:11:05.115618+00:00",
+      "path": "entries/coding-agent/hatayama-unity-cli-loop.md",
+      "summary": "Unity Editor内でコンパイル、テスト、ログ確認、シーン編集、画面取得、入力操作をCLI経由で実行する。READMEによるとV3のhot-reloadはメソッド本体や新規メンバーなどの変更を適用できる。コンストラクターなどはコンパイルが必要。pause-pointはソースを編集せず実行を一時停止し、変数を調べる"
     },
     {
       "name": "Beluga",
@@ -64253,6 +64439,37 @@
       "summary": "DeepSeek-V4.1-Flashをオフラインで推論し、構造化出力などを扱う。"
     },
     {
+      "name": "DwarfStar (ds4)",
+      "genre": "model-serving",
+      "url": "https://github.com/antirez/ds4",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではベータ品質とされ、 不安定性や回帰の可能性がある。性能値は作者の報告であり、独立実測は未確認。",
+      "repo": "antirez/ds4",
+      "stars": 25120,
+      "forks": 2460,
+      "open_issues": 962,
+      "size_kb": 62498,
+      "language": "C",
+      "created": "2026-05-06",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134808689936674832"
+      ],
+      "fetched_at": "2026-12-21T06:05:37.650891+00:00",
+      "path": "entries/model-serving/antirez-ds4.md",
+      "summary": "DeepSeek V4 Flash・PRO、GLM、Mistral、Qwenの指定モデルをローカルで推論する。モデルごとに対応バックエンドが異なる。対話CLI、ネイティブ coding agent、複数セッション対応HTTPサーバーを提供する。プロジェクト指定のGGUFを使用する。"
+    },
+    {
       "name": "Experiential",
       "genre": "model-serving",
       "url": "https://github.com/experientiallabs/experiential",
@@ -66054,6 +66271,37 @@
       "fetched_at": "2026-12-21T01:28:13.547061+00:00",
       "path": "entries/model-serving/alesha-pro-strata.md",
       "summary": "CUDA推論エンジンとCPUビジョンツールをビルドし、README記載のQwen4モデル用パックを利用する手順が案内されています。READMEは、カスタムCUDAカーネルやGSQ-RCO対応などをこのforkの変更点として挙げています。速度や品質の数値は作者の報告です。"
+    },
+    {
+      "name": "VRAMShare",
+      "genre": "model-serving",
+      "url": "https://github.com/Cinderella-Man/vramshare",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。性能値は作者の測定報告であり、実用・再現性は未確認。GPU構成、PCIe接続、処理内容によって効果が変わる。",
+      "repo": "Cinderella-Man/vramshare",
+      "stars": 353,
+      "forks": 34,
+      "open_issues": 2,
+      "size_kb": 17974,
+      "language": "C++",
+      "created": "2026-11-25",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134662498578206861"
+      ],
+      "fetched_at": "2026-12-21T06:12:37.840790+00:00",
+      "path": "entries/model-serving/cinderella-man-vramshare.md",
+      "summary": "Linux上で異世代のNVIDIA GPUやNVIDIAとAMD Radeon／Intel Arcの組み合わせによるGPU間メモリ転送を扱う。作者はllama.cpp、PyTorch、vLLMでの利用を報告している。"
     },
     {
       "name": "Qwen4-35B-A3B on a single RTX 3060 8GB",
@@ -114478,6 +114726,37 @@
       "type": "repo",
       "path": "entries/video-gen/cth9191-animate.md",
       "summary": "1枚の <canvas> をコードで描き、フレーム単位で決定的に生成して MP4 に書き出す Claude Code スキル。解説動画・歴史もの・小さな物語に向く。"
+    },
+    {
+      "name": "MatAnyone",
+      "genre": "video-gen",
+      "url": "https://github.com/pq-yang/MatAnyone",
+      "repo": "pq-yang/MatAnyone",
+      "stars": 1658,
+      "forks": 116,
+      "open_issues": 32,
+      "size_kb": 69990,
+      "language": "Python",
+      "created": "2025-02-02",
+      "updated": "2026-03-04",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2134733995405377559"
+      ],
+      "fetched_at": "2026-12-21T06:16:17.689179+00:00",
+      "path": "entries/video-gen/pq-yang-matanyone.md",
+      "summary": "人物を指定して動画から前景とアルファ動画を抽出する。複数人物は初期マスクを切り替えて個別に処理できる。境界の細部と人物領域の安定性は作者が説明する機能。"
     },
     {
       "type": "repo",
