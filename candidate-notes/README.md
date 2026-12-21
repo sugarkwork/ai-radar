@@ -136,6 +136,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: rootport の投稿](https://x.com/rootport/status/2134625559212900492)
   - 元画像を確認できず、画像内の内容は未検証です。
+- [X: renproton の投稿](https://x.com/renproton/status/2120927764601848210)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: redrodeo03 の投稿](https://x.com/redrodeo03/status/2120896707332596075)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: rahozel の投稿](https://x.com/rahozel/status/2134777260511293912)
