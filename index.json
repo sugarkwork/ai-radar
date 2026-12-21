@@ -1,5 +1,5 @@
 {
-  "count": 4079,
+  "count": 4081,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -88035,6 +88035,37 @@
       "summary": "ピクセルアート向けに、拡大画像からのピクセルサイズ検出、縮小、グリッド整列、色数削減、ノイズやジャギーの除去、アルファ処理を行う。PNG/JPGなどのラスター画像をSVGへ変換する機能もある。ブラウザツールでは設定調整、処理前後の比較、パレット編集、PNG/SVGのダウンロードやコピーができる。"
     },
     {
+      "name": "Walzer",
+      "genre": "other",
+      "url": "https://github.com/DominikScholz/walzer",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは初期段階のプロジェクトとされ、言語仕様や記法は変更される可能性がある。利用時は対象バージョンの最新APIドキュメントを参照すること。",
+      "repo": "DominikScholz/walzer",
+      "stars": 978,
+      "forks": 83,
+      "open_issues": 12,
+      "size_kb": 22160,
+      "language": "TypeScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Ryrenz/status/2134590889011884214"
+      ],
+      "fetched_at": "2026-12-21T03:04:14.103689+00:00",
+      "path": "entries/other/dominikscholz-walzer.md",
+      "summary": "JavaScriptの短い記法で曲を作成し、ブラウザーエディターで編集・再生できる。曲はJSONスコアにコンパイルされ、WASMエンジンを使うブラウザーやRust・Cのネイティブ環境で再生できる。コマンドラインからWAVにレンダリングする手順もREADMEに記載されている。これらはREADMEの説明であり、この確認では"
+    },
+    {
       "name": "three-bvh-csg",
       "genre": "other",
       "url": "https://github.com/gkjohnson/three-bvh-csg",
@@ -101146,6 +101177,24 @@
       "signup_required": "unknown",
       "path": "links/prompt-design/https-sceneai.art.md",
       "summary": "ランディングページやヒーローセクション用のAIプロンプト素材を集めたSceneAI。"
+    },
+    {
+      "name": "Secret Codes for ChatGPT",
+      "genre": "prompt-design",
+      "url": "https://www.sabrina.dev/p/secret-codes-for-chatgpt",
+      "published": "2026-04-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は各キーワードが特定の効果をもたらすと説明していますが、その効果や再現性は独立に確認されていません。著者は「公式コードではない」と明記しています。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/CY160909/status/2134591477615309208"
+      ],
+      "fetched_at": "2026-12-21T03:02:45.508742+00:00",
+      "path": "articles/2026-04-19-author-secret-codes-for-chatgpt.md"
     },
     {
       "name": "shadcn 公式スキル（shadcn/ui agent skill）",

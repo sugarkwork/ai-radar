@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 4079 件 — リポジトリ 2873, リンク集 171, 記事 707, モデル 312, プロンプト 16 / ⚑ 要確認 3559 件
+収録 4081 件 — リポジトリ 2874, リンク集 171, 記事 708, モデル 312, プロンプト 16 / ⚑ 要確認 3561 件
 
-## リポジトリ（2873）
+## リポジトリ（2874）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（881）
+### その他（882）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -614,6 +614,7 @@
 | [PyMeshLab](entries/other/cnr-isti-vclab-pymeshlab.md) ⚑ | 1,009 | 86 | 停滞 | 0 | 2026-02-03 | 2026-12-20 | 2026-12-21 | GPL-3.0 |
 | [VidStab](entries/other/georgmartius-vid.stab.md) ⚑ | 996 | 126 | 停滞 | 0 | 2026-08-14 | 2026-11-16 | 2026-12-21 | unknown |
 | [unfake.js](entries/other/jenissimo-unfake.js.md) | 996 | 70 | 月次 | 0 | 2026-09-29 | 2026-11-25 | 2026-12-21 | MIT |
+| [Walzer](entries/other/dominikscholz-walzer.md) ⚑ | 978 | 83 | 週次 | 11 | 2026-12-11 | 2026-12-21 | 2026-12-21 | MIT |
 | [three-bvh-csg](entries/other/gkjohnson-three-bvh-csg.md) ⚑ | 971 | 91 | 週次 | 7 | 2026-11-24 | 2026-12-12 | 2026-12-21 | MIT |
 | [xeokit-sdk](entries/other/xeokit-xeokit-sdk.md) ⚑ | 971 | 336 | 週次 | 6 | 2026-12-07 | 2026-12-13 | 2026-12-21 | AGPL-3.0 |
 | [OpenGlobus](entries/other/openglobus-openglobus.md) ⚑ | 967 | 136 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-21 | Apache-2.0 |
@@ -4092,7 +4093,7 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（707）
+## 記事（708）
 
 ### 記事（601）
 
@@ -4764,7 +4765,7 @@
 - **[Solvaix MEP・Claude間取り図からの設計事例](articles/2026-11-09-https-x.com-taziku_co-status-2119267211206635743.md)** ⚑  @taziku_co
 - **[白素体とプロンプトの同時変更による3方向比較（記事54）](articles/2026-11-09-https-make-profit.net-2026-11-06-genai-lab-54-blender-mixamo-h3-soft-body-mannequin-three-angles-regenerated.md)** ⚑  @Phantom_202601
 
-### プロンプト（デザイン/UI）（8）
+### プロンプト（デザイン/UI）（9）
 
 - **[AIエージェントに機能追加を急がせず、設計上の懸念があれば止める指示](articles/2026-11-08-author-ai.md)** ⚑
 - **[CodexのWebデザインslop除去プロンプトと承認・検証フロー](articles/2026-11-09-https-x.com-codex_lab_-status-2119117120554557668.md)** ⚑  @codex_lab_
@@ -4773,6 +4774,7 @@
 - **[MiniMax H3 Video Prompt Writing Guide (T2VA / I2VA / FL2VA / L2VA)](articles/2025-08-03-author-minimax-h3-video-prompt-writing-guide-t2va-i2va-fl2va-l2va.md)**
 - **[MiniMax H3の参照動画で走る女性のふくらはぎを柔らかく描くプロンプト調整](articles/2026-11-07-author-minimax-h3.md)** ⚑
 - **[SKILL.md: Все що треба знати продакт-менеджерам та як автоматизувати свою рутину](articles/2026-11-12-iryna-tokarchuk-skill.md.md)**  Iryna Tokarchuk
+- **[Secret Codes for ChatGPT](articles/2026-04-19-author-secret-codes-for-chatgpt.md)** ⚑
 - **[落合陽一の公開制作をもとにした二次AIデザイン指針](articles/2026-11-09-https-x.com-kimuai08-article-2079212341250724250.md)** ⚑  @kimuai08
 
 ### 画像生成・編集（7）
@@ -7604,6 +7606,7 @@
 - [Whisper Flow](entries/other/dimastatz-whisper-flow.md) — unverified / The README reports benchmark results of latency below 500 ms and a word error rate around 7% on an M1 MacBook Air with 16 GB RAM; these are author-reported results, not independent measurements. The attached README ends during the development setup instructions, so later setup details are unavailable.
 - [PyMeshLab](entries/other/cnr-isti-vclab-pymeshlab.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [VidStab](entries/other/georgmartius-vid.stab.md) — unverified / 補正量・画質・処理速度は実測していない。READMEはmasterの仕様を含むため、最新公開リリースv1.1.2や各FFmpeg配布ビルドでの機能差は未確認。公開日の年は取得した表示から確定できなかった。ライセンス欄は親工程のAPI値を保持し、利用条件は対象バージョンのライセンス文書で確認する。 GitHub APIでライセンスを確認できていません。
+- [Walzer](entries/other/dominikscholz-walzer.md) — unverified / READMEでは初期段階のプロジェクトとされ、言語仕様や記法は変更される可能性がある。利用時は対象バージョンの最新APIドキュメントを参照すること。
 - [three-bvh-csg](entries/other/gkjohnson-three-bvh-csg.md) — unverified / READMEは本ライブラリをexperimental, in progressとし、数値精度や例外ケースにより出力形状が完全なtwo-manifoldにならない場合があると記載しています。入力Brushの形状にはtwo-manifold（水密で三角形の貫通がないこと）が必要です。性能・品質の独立検証は未確認です。
 - [xeokit-sdk](entries/other/xeokit-xeokit-sdk.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [OpenGlobus](entries/other/openglobus-openglobus.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -7995,6 +7998,7 @@
 - [P-H3-Image Workflows](entries/prompt-design/sepiablue-ai-p-h3-image-workflows.md) — unverified / ライセンスは確認できていません。README記載の生成結果は少数の手動試行に基づく定性的観察で、制御された評価や再現保証ではありません。ビーチ用プロンプトの改訂版は未評価です。 GitHub APIでライセンスを確認できていません。
 - [PanPrompts](links/prompt-design/panprompts.com-panprompts.md) — unverified / 無料アカウントなしで利用できる範囲は検索・コピーまでで、全リスト、コレクション、タグ、アートスタイル、ツールには無料アカウントが必要と公式ページに記載。プロンプトの効果は独立検証していない。
 - [SceneAI](links/prompt-design/https-sceneai.art.md) — unverified / 月49ドル/買切199ドルは2026-11-08の記録で現行価格は未確認。有料素材の本文を転載せず、素材数や効果は配布元の案内として扱う。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [Secret Codes for ChatGPT](articles/2026-04-19-author-secret-codes-for-chatgpt.md) — unverified / 記事は各キーワードが特定の効果をもたらすと説明していますが、その効果や再現性は独立に確認されていません。著者は「公式コードではない」と明記しています。
 - [shadcn 公式スキル（shadcn/ui agent skill）](links/prompt-design/skills.sh-shadcn-shadcn-ui-agent-skill.md) — unverified / 未確認: (1) 生成される UI の品質・再現性は未実測。リポジトリに evals/evals.json はあるが、公開された採点結果や通過率は確認していない。(2) GitHub の stars は API がレート制限で取得できず、skills.sh 表示の 127.6K を採録（API 実測ではない）。(3) 見本ページ生成の一連の流れは design-system.md / design-system-page.md の記述に基づくもので、当方はアプリの scaffold から通しで実行していない。注意: スキルは SKILL.md 内の !`command` ディレクティブでシェルコマンドを実行し、エージェント権限で動く（skills.sh も警告、Socket 監査は Warn）。skills CLI は既定で匿名テレメトリを送る。DESIGN.md の配色はコミュニティが各ブランドを解釈したもので公式配色ではない（DESIGN.md 側の性質で、本スキルの欠陥ではない）。
 - [キャラクター三面図プロンプト（GPT / MageSpace）](prompts/prompt-design/jackchen1919-character-sheet.md) — unverified / 投稿はプロンプト本文＋生成結果8枚で、特定の製品・モデルの配布ではない。生成画像は著者の作例で、再現性・品質は未検証（当方では生成していない）。実在の人物・既存キャラクターに寄せると権利侵害になり得る。
 - [子どものクレヨン画と大人の鉛筆注釈を並べる画像生成プロンプト](prompts/prompt-design/fe49d53b-f1fb3aa161.md) — unverified / unverified：プロンプトの生成結果や実用性・再現性は独立検証していない。投稿者が示す効果や適用例も独立した動作証明ではない。
