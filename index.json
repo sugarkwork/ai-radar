@@ -1,5 +1,5 @@
 {
-  "count": 4055,
+  "count": 4068,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18644,6 +18644,37 @@
       "summary": "Claude Code、Codex、Cursor、Gemini CLIなどのエージェント向けに、マーケティング調査・戦略策定・施策作成を行う29の専門CMOスキルと制御用の/start-hereを提供する。READMEではWeb検索、JavaScript描画ページの読み取り、SEOデータ取得、複数ソーシャルプラットフォ"
     },
     {
+      "name": "Qnow",
+      "genre": "agent-framework",
+      "url": "https://github.com/chengus/Qnow",
+      "repo": "chengus/Qnow",
+      "license": "unknown",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-11",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 2336,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値・改善効果は作者の報告であり、独立検証していない。対象版のライセンスはGitHub API上で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134772839756542234"
+      ],
+      "fetched_at": "2026-12-21T01:40:14.922499+00:00",
+      "path": "entries/agent-framework/chengus-qnow.md",
+      "summary": "READMEによると、Apple Silicon上でMoEモデルの非アクティブな専門家重みとPLE n-gram行をNVMe SSDから読み込み、設定可能な常駐RAM予算で推論する。CLI実行、TUIによるルーティング・キャッシュ・SSD読み込み状況の表示、JSONLトレース記録、OpenAI互換ローカルサーバーを案内"
+    },
+    {
       "name": "Terrarium Examples",
       "genre": "agent-framework",
       "url": "https://github.com/terrarium-sh/terrarium_examples",
@@ -20026,6 +20057,24 @@
       "path": "articles/2026-12-07-author-ai-ai.md"
     },
     {
+      "name": "AIシステム基盤の作り方｜会社の業務をAIで自動化する — MCP対応の業務システムとAI手順書",
+      "genre": "article",
+      "url": "https://www.exdirect.net/mind/ai-kiban",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "導入後に記載どおり動作するか、著者が述べる業務自動化の実績・効果を独立に確認したものではありません。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2134809643486781852"
+      ],
+      "fetched_at": "2026-12-21T01:39:51.416134+00:00",
+      "path": "articles/2026-12-14-author-ai-ai-mcp-ai.md"
+    },
+    {
       "type": "article",
       "name": "AIポスターのヤフオク販売ノウハウ（売上未確認）",
       "genre": "article",
@@ -20156,6 +20205,24 @@
       ],
       "fetched_at": "2026-12-10T01:20:15.147514+00:00",
       "path": "articles/2026-12-08-author-ai-ai-ai-kurage-ai-mail.md"
+    },
+    {
+      "name": "AI駆動メールの始め方｜メールで来た仕事を手順書どおりにAIが進める電子書籍と Kurage AI Mail",
+      "genre": "article",
+      "url": "https://www.exdirect.net/guide/ai-kudo-mail-hajimekata-kurage-ai-mail",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の電子書籍価格は税込3,300円と記載されている一方、検索結果の本文抜粋および投稿文では税込6,600円とされており、価格に食い違いがある。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2134809643486781852"
+      ],
+      "fetched_at": "2026-12-21T01:35:43.055623+00:00",
+      "path": "articles/2026-12-15-author-ai-ai-kurage-ai-mail.md"
     },
     {
       "name": "AP Voter Pollで読み解く2026年中間選挙での共和党敗北",
@@ -20633,6 +20700,24 @@
       ],
       "fetched_at": "2026-12-05T00:31:10.467686+00:00",
       "path": "articles/2026-11-10-author-apple-mac-harbor.md"
+    },
+    {
+      "name": "Artificial Analysis releases Intelligence Index v5.1",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ynwwtw/artificial_analysis_releases_intelligence_index/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スレッドの投稿者・コメントによる評価の偏りやベンチマークの不適切さという指摘は、独立に確認された事実ではない。公式発表では v5.1 の評価項目の変更を確認できるが、それだけで批判の妥当性は確定しない。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134791721963643275"
+      ],
+      "fetched_at": "2026-12-21T01:34:54.194340+00:00",
+      "path": "articles/2026-12-18-author-artificial-analysis-releases-intelligence-index-v5.1.md"
     },
     {
       "name": "Asia stocks crumble after AI rout hits US markets",
@@ -23502,6 +23587,24 @@
       ],
       "fetched_at": "2026-11-18T21:09:55.391054+00:00",
       "path": "articles/2026-09-30-author-how-to-set-up-claude.md"
+    },
+    {
+      "name": "How we prove a test payment happened without revealing who paid",
+      "genre": "article",
+      "url": "https://x.com/i/article/2121001711619727360",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事中の実例と「照合できた」という記述は著者の報告であり、独立した再現・実用性確認はしていない。支払者と取引のオンチェーン照合はテスト用ウォレットの廃止後に可能になると記事は説明している。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/Lumierepck/status/2121002906392363399"
+      ],
+      "fetched_at": "2026-12-21T01:40:18.892737+00:00",
+      "path": "articles/2026-11-12-author-how-we-prove-a-test-payment-happened-without-revealing-who-paid.md"
     },
     {
       "name": "How we’re training a Figma-fluent editing model",
@@ -27829,6 +27932,24 @@
       "path": "articles/2026-11-07-author-worldfoundry-towards-unified-infrastructure-for-world-intelligence.md"
     },
     {
+      "name": "X-Direct Kurage Mindのビジョン",
+      "genre": "article",
+      "url": "https://www.exdirect.net/mind/mind-vision",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記載されたMCP接続やAIによる読書・手順実行の実用性、再現性は独立確認していない。記事では対応サービスや設定、接続先の機能・権限が必要とされるが、個別の必要条件は特定されていない。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2134809643486781852"
+      ],
+      "fetched_at": "2026-12-21T01:34:55.811009+00:00",
+      "path": "articles/2026-12-20-author-x-direct-kurage-mind.md"
+    },
+    {
       "name": "Xでフォローしてくれた企業の紹介ページを作ります——「Kurage フォロワーポータル」を始めた理由と、企業公式サイトにとってのメリット",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-10-26-kfollowers-kigyo-shokai-portal.html",
@@ -28838,6 +28959,24 @@
       ],
       "fetched_at": "2026-12-05T09:41:03.400062+00:00",
       "path": "articles/2026-11-19-author-regservice.md"
+    },
+    {
+      "name": "介護施設の選び方 ― 特養・老健・有料老人ホーム・サ高住の違いと費用、見学で聞くこと",
+      "genre": "article",
+      "url": "https://www.exdirect.net/mind/kaigo-shisetsu",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は購入者向け電子書籍の案内で、対象の本は記事掲載時点で下書き0.5版。AIが本を読み相談や作業を支援するという機能説明は著者の記述であり、実用性・再現性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2134759592118886703"
+      ],
+      "fetched_at": "2026-12-21T01:45:38.000573+00:00",
+      "path": "articles/2026-12-19-author-ed7e489d.md"
     },
     {
       "name": "从「读完」到「用上」：把 UI 设计书做成随叫随到的 Skill",
@@ -29887,6 +30026,42 @@
       ],
       "fetched_at": "2026-12-05T07:34:56.099172+00:00",
       "path": "articles/2026-12-03-author-minimax-h3-h3-ncnn-vulkan.md"
+    },
+    {
+      "name": "電子書籍『AIシステム基盤の作り方』を準備しています｜会社の業務をAIで自動化する、MCP対応の業務システムとAI手順書",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-11-ai-system-kiban-ebook.html",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実装手順や効果は著者の説明・自社事例に基づき、独立した実用性・再現性は未確認（unverified）。記事掲載時点では、紹介された電子書籍は原稿準備中で出版時期・形態も未定。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2134809643486781852"
+      ],
+      "fetched_at": "2026-12-21T01:41:45.165781+00:00",
+      "path": "articles/2026-12-11-author-ai-ai-mcp-ai.md"
+    },
+    {
+      "name": "電子書籍の販売システム Kurage Mind-Store を開発しました｜書いている途中から、ファンが応援して読める",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-14-kurage-mind-store.html",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された機能・動作は作者／運営者の説明であり、独立した動作確認は未実施。記事の手順・サービスの実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2134809643486781852"
+      ],
+      "fetched_at": "2026-12-21T01:40:25.389952+00:00",
+      "path": "articles/2026-12-14-author-kurage-mind-store.md"
     },
     {
       "name": "電子線照射で単純立方構造の銀ナノ結晶を生成・観察",
@@ -44819,6 +44994,37 @@
       "fetched_at": "2026-12-05T03:17:37.319795+00:00",
       "path": "entries/eval/yueliu1999-awesome-jailbreak-on-llms.md",
       "summary": "LLMのjailbreak攻撃について、論文・コード・データセット・評価・分析をまとめて参照できる。READMEはLRM、ブラックボックス、ホワイトボックス、マルチターン、RAGベース、マルチモーダルの攻撃と、学習ベース／戦略ベースの防御、Guard Model、Moderation API、評価・分析の項目を掲載して"
+    },
+    {
+      "name": "MLE-bench",
+      "genre": "eval",
+      "url": "https://github.com/openai/mle-bench",
+      "repo": "openai/mle-bench",
+      "license": "unknown",
+      "stars": 1825,
+      "language": "Python",
+      "created": "2024-10-08",
+      "updated": "2026-12-09",
+      "forks": 272,
+      "open_issues": 24,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 760,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、リーダーボードは公平性を確保する手順の改良中で、新規投稿を受け付けていません。README掲載の評価結果は記載内容として扱い、独立した再測定結果とはみなしません。ライセンスは提供された情報では確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134801973928919237"
+      ],
+      "fetched_at": "2026-12-21T01:44:00.567715+00:00",
+      "path": "entries/eval/openai-mle-bench.md",
+      "summary": "機械学習エンジニアリング課題でエージェントを評価するためのデータセット構築コードと評価ロジックを公開しています。READMEには複雑度別のリーダーボードと追加投稿の結果が掲載されています。"
     },
     {
       "name": "Logs: LLMs can understand and write neural network weights",
@@ -65458,6 +65664,37 @@
       "summary": "READMEは、DeepSeek V4.1 FlashおよびQwen Flash-NextをAMD Radeon AI PRO R9700上でローカル推論サーバーとして動かす構成を説明しています。4枚構成のQwen、4枚または2ノード8枚構成のDeepSeekに対応する構成例が記載されています。性能値と出力一致の記述は"
     },
     {
+      "name": "Valinor",
+      "genre": "model-serving",
+      "url": "https://github.com/chaples55/valinor-llm",
+      "repo": "chaples55/valinor-llm",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された性能値や動作確認結果は作者側の報告であり、独立した再現確認はしていません。",
+      "stars": 10,
+      "forks": 1,
+      "open_issues": 1,
+      "size_kb": 312326,
+      "language": "C++",
+      "created": "2026-11-23",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134801973928919237"
+      ],
+      "fetched_at": "2026-12-21T01:44:11.917238+00:00",
+      "path": "entries/model-serving/chaples55-valinor-llm.md",
+      "summary": "READMEでは、AMD GPU向けのllama.cpp派生サーバーとして、単一GPUおよび2 GPU Tensor Parallel推論、Autopilotによるハードウェア・モデル設定、DFlash2／DSpine／DSpine2の投機的デコード、RAM会話キャッシュなどを追加すると説明しています。機能や効果の説明"
+    },
+    {
       "name": "Chinook",
       "genre": "model-serving",
       "url": "https://github.com/danexpo/chinook",
@@ -67753,6 +67990,30 @@
       "fetched_at": "2026-12-15T07:45:48.636744+00:00",
       "path": "models/model-serving/orcarouter-qwen4-35b-a3b-abliterated-gguf.md",
       "summary": "Qwen4-35B-A3Bをベースに拒否機構を編集したGGUFモデルを、llama.cppなどでローカル実行する手順がREADMEに掲載されている。READMEでは、33 GB版・31 GB版、ディスク上のn-gramテーブル読み込み、MTP投機デコードを説明している。拒否率などの評価値は配布者の記述であり、GGUF版"
+    },
+    {
+      "name": "Pack of Pups",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/LoyalAI/Pack-of-Pups",
+      "model": "LoyalAI/Pack-of-Pups",
+      "license": "apache-2.0",
+      "downloads": 757,
+      "likes": 156,
+      "created": "2026-12-17",
+      "updated": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値は作者の記載で、独立検証ではありません。モデルカードによると値は最初のチェックポイントのもので、factuality更新後には再計測されていません。記載手順の実用性・再現性は未確認です。",
+      "type": "model",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134788694942880179"
+      ],
+      "fetched_at": "2026-12-21T01:44:21Z",
+      "path": "models/model-serving/loyalai-pack-of-pups.md",
+      "summary": "公式モデルカードは、Pack of Pupsをテキスト入出力の35B三値Mixture of Expertsモデルと説明しています。各層に256のexpertがあり、トークンごとに8つを有効化すると記載。ツール呼び出しにも対応すると作者は説明しています。"
     },
     {
       "name": "Qwen Concept 27B",
@@ -106225,6 +106486,24 @@
       "fetched_at": "2026-12-15T07:30:05.827682+00:00",
       "path": "models/tts-audio/syzygyresearch-mach-boom.md",
       "summary": "英語テキストから音声を合成するTTSモデル。作者のモデルカードでは、Mach BoomをPhonon 31mを3.5 bits per weightで圧縮したモデルと説明し、18.2 MB、単一CPUコアで実時間の8〜10倍の合成速度を掲げています。モデルカード内の比較試験では、250件の英語テスト文に対する単語誤り率"
+    },
+    {
+      "name": "Memory Efficient Audio Synthesis with Decoupled Temporal Depth Diffusion Transformers",
+      "genre": "tts-audio",
+      "url": "https://arxiv.org/abs/2607.23811",
+      "published": "2026-11-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文著者らの報告で、独立した実測ではありません。デバイス実装の対象ハードウェアについて、arXivの要旨にはAMXとする記載がある一方、本文ではSMEと記載されています。論文は出荷版が研究用構成と異なるとも述べています。対象ハードウェアや実装条件の詳細は確定できません。",
+      "type": "article",
+      "added": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "https://x.com/_bobertdowney/status/2120989026174001623"
+      ],
+      "fetched_at": "2026-12-21T01:34:22.419985+00:00",
+      "path": "articles/2026-11-02-author-memory-efficient-audio-synthesis-with-decoupled-temporal-depth-diffusion-transfo.md"
     },
     {
       "name": "Mithi v1 Flash",
