@@ -1,5 +1,5 @@
 {
-  "count": 5480,
+  "count": 5488,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37993,6 +37993,24 @@
       "path": "articles/2024-03-04-author-taming-throughput-latency-tradeoff-in-llm-inference-with-sarathi-serve.md"
     },
     {
+      "name": "TangiMap: Context-Aware Generative Function Mapping for Tangible Input Devices",
+      "genre": "article",
+      "url": "https://yunyi-zhu.github.io/tangimap/",
+      "published": "2026-11-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。著者のページは proof-of-concept と説明している。実用性と再現性は未確認で、ページには一般利用者向けの導入・実行手順や動作要件の記載を確認できなかった。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/chg80333/status/2122487403147665846"
+      ],
+      "fetched_at": "2026-12-22T10:28:54.860722+00:00",
+      "path": "articles/2026-11-02-author-tangimap-context-aware-generative-function-mapping-for-tangible-input-devices.md"
+    },
+    {
       "name": "Teaching AI to build scientific models",
       "genre": "article",
       "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
@@ -41953,6 +41971,24 @@
       "path": "articles/2026-12-21-author-fbfa8123.md"
     },
     {
+      "name": "日本の音声AIスタートアップKotoba Technologies、イレブンラボに参画",
+      "genre": "article",
+      "url": "https://prtimes.jp/main/html/rd/p/000000078.000160611.html",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "買収完了は必要な規制当局の承認および通常のクロージング条件を前提とする発表時点の見込み。Kotoの機能・性能とSalesforceでの採用は発表元の記述であり、この確認では独立検証していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/_TK_YM_/status/2122494967687839877"
+      ],
+      "fetched_at": "2026-12-22T10:32:59.991555+00:00",
+      "path": "articles/2026-11-17-author-ai-kotoba-technologies.md"
+    },
+    {
       "name": "明治大学「教育研究における生成ＡＩ利用ガイドライン」",
       "genre": "article",
       "url": "https://www.meiji.ac.jp/ai/ai_guideline.html",
@@ -42979,6 +43015,24 @@
       ],
       "fetched_at": "2026-12-04T10:27:34.582689+00:00",
       "path": "articles/2026-10-21-author-2641471a.md"
+    },
+    {
+      "name": "静止画125枚を並べれば、40秒のアニメくらい作れると思ってた",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2134801072829173961",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作内容・比較結果・効果は著者の報告であり、独立した動作確認や再現性の確認はしていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/tetumemo/status/2135310657725903236"
+      ],
+      "fetched_at": "2026-12-22T10:28:01.054411+00:00",
+      "path": "articles/2026-12-21-author-125-40.md"
     },
     {
       "name": "魔搭社区「魔粒体系」正式上线！",
@@ -54986,6 +55040,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/199-biotechnologies-motion-dev-animations-skill.md",
       "summary": "READMEでは、Claude Codeが自然言語の指示からMotion.devを使ったTypeScript/JSXのアニメーションコードを生成するスキルと説明されています。例として、ヒーロー要素の登場、スクロール効果、ホバー、ドラッグ並べ替え、ボタンのマイクロインタラクションが挙げられています。README記載の性能"
+    },
+    {
+      "name": "oppi",
+      "genre": "coding-agent",
+      "url": "https://github.com/huggingface/oppi",
+      "repo": "huggingface/oppi",
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "created": "2026-11-27",
+      "updated": "2026-12-21",
+      "forks": 11,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 103,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク上の比較値やテスト結果はREADMEの作者による記述で、独立検証していない。",
+      "stars": 240,
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Ryrenz/status/2135194372488482901"
+      ],
+      "fetched_at": "2026-12-22T10:29:59.013266+00:00",
+      "path": "entries/coding-agent/huggingface-oppi.md",
+      "summary": "Pi 1.2.0の4つのツールとシステムプロンプトを拡張で置き換える。READMEでは、既定のBashタイムアウトを300秒にする設定、出力を先頭と末尾から残す切り詰め、進捗バーの整理、画像ファイル名の表示、編集後の変更行表示、引数名の別名受け入れなどを説明している。README記載の比較やテスト結果は作者による報告。"
     },
     {
       "name": "pi-automode",
@@ -75016,6 +75101,37 @@
       "last_release_at": "",
       "path": "entries/link-asset/lucas-martinic-polyfork-catalog.md",
       "summary": "Polyforkの3D素材を探す公開カタログリポジトリ。サイトのGLB/ESモジュールとCLIにつながる索引。"
+    },
+    {
+      "name": "Tidings RSS",
+      "genre": "link-asset",
+      "url": "https://github.com/fuxiaoai/tidings-rss",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではカタログの最終確認日を2026-12-02としている。各フィードの現在の到達性や掲載基準に沿った品質は、この確認では独立に検証していない。",
+      "repo": "fuxiaoai/tidings-rss",
+      "stars": 700,
+      "forks": 49,
+      "open_issues": 17,
+      "size_kb": 9116,
+      "language": "Python",
+      "created": "2026-07-28",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "CC0-1.0",
+      "commits_30d": 4,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122481341224673673"
+      ],
+      "fetched_at": "2026-12-22T10:31:33.133628+00:00",
+      "path": "entries/link-asset/fuxiaoai-tidings-rss.md",
+      "summary": "RSSフィードをOPML形式でまとめて配布。README記載では、Top 200、全718件のコレクション、話題別のバンドルなどがある。"
     },
     {
       "name": "C64 Keyboard",
@@ -116176,6 +116292,37 @@
       "summary": "時間領域の音声波形を入力とする単旋律向けピッチトラッカー。コマンドラインからWAVを処理し、時刻、基本周波数（Hz）、有声音の信頼度をCSVに出力できる。投稿者はハミングからのピッチ抽出用途を挙げているが、READMEはハミングでの性能を個別に述べていない。"
     },
     {
+      "name": "ascii.rest",
+      "genre": "other",
+      "url": "https://github.com/bas3line/ascii",
+      "repo": "bas3line/ascii",
+      "license": "MIT",
+      "stars": 1421,
+      "language": "TypeScript",
+      "created": "2026-10-07",
+      "updated": "2026-12-21",
+      "forks": 85,
+      "open_issues": 6,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 3564,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作品数は投稿文で242、確認したREADMEで245と記載が異なる。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2122487381140078959"
+      ],
+      "fetched_at": "2026-12-22T10:24:55.203229+00:00",
+      "path": "entries/other/bas3line-ascii.md",
+      "summary": "WebページにアニメーションASCII作品を表示するTypeScriptライブラリ。READMEはReact、Next.js、Astro、素のHTML向けの利用方法を掲載し、色付きのシーン、ローダー、チャート、ロゴ、図形などを例示している。README記載の作品数は245。"
+    },
+    {
       "repo": "echris6/motion-video-kit",
       "name": "Motion Video Kit",
       "genre": "other",
@@ -117948,6 +118095,37 @@
       "fetched_at": "2026-12-20T07:25:34.087169+00:00",
       "path": "entries/other/cnr-isti-vclab-pymeshlab.md",
       "summary": "公式READMEによると、PyMeshLabはPythonからMeshLabのフィルターを利用し、3D三角形メッシュを処理できる。READMEにはメッシュの読み込み、凸包フィルターの適用、保存の例がある。投稿にある「多数の部品を一体化する」効果はREADMEで確認できない。"
+    },
+    {
+      "name": "apksim",
+      "genre": "other",
+      "url": "https://github.com/aglose/apksim",
+      "repo": "aglose/apksim",
+      "license": "Apache-2.0",
+      "stars": 1006,
+      "language": "Java",
+      "created": "2026-11-03",
+      "updated": "2026-12-22",
+      "forks": 79,
+      "open_issues": 52,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 31245,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "APKの対応範囲、記載された性能値、各機能の実用性は独立に確認していない。利用するアプリと環境で確認が必要。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Ryrenz/status/2135285726170218538"
+      ],
+      "fetched_at": "2026-12-22T10:28:14.350262+00:00",
+      "path": "entries/other/aglose-apksim.md",
+      "summary": "READMEでは、APKをエミュレーターやVMなしで単一プロセス内に起動し、MacのウィンドウやLinux CIで実行する用途を案内しています。手動操作やスクリプト、adbによる操作、Compose・Espresso・UiAutomatorの計装テスト、ブラウザー共有、UI確認、記録と再生などを挙げています。機能と性能"
     },
     {
       "repo": "georgmartius/vid.stab",
@@ -122130,6 +122308,37 @@
       "fetched_at": "2026-12-21T21:11:17.403914+00:00",
       "path": "entries/other/bamboostrip-handwriting-simulator.md",
       "summary": "公式READMEによると、テキスト、DOCX、Markdownを読み込み、手書きフォントと背景を選んでPNGまたはPDFへ出力できる。字間・行間・文字サイズ・筆画位置・回転にランダムな変化を加える機能や、誤字を取り消して書き直す設定も記載されている。GUIとCLIを提供。これらはREADMEに記載された機能であり、実機"
+    },
+    {
+      "name": "Pi4J",
+      "genre": "other",
+      "url": "https://github.com/Pi4J/pi4j",
+      "repo": "Pi4J/pi4j",
+      "license": "Apache-2.0",
+      "stars": 375,
+      "language": "Java",
+      "created": "2019-06-18",
+      "updated": "2026-12-14",
+      "forks": 75,
+      "open_issues": 37,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 26385,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2122494932745396388"
+      ],
+      "fetched_at": "2026-12-22T10:32:32.663557+00:00",
+      "path": "entries/other/pi4j-pi4j.md",
+      "summary": "JavaプログラムからRaspberry PiのI/O機能にアクセスするためのオブジェクト指向APIと実装ライブラリを提供します。READMEは、低レベルのネイティブ統合や割り込み監視を抽象化すると説明しています。"
     },
     {
       "name": "Antigravity 社区中文本地化工具",
