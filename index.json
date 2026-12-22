@@ -1,5 +1,5 @@
 {
-  "count": 5458,
+  "count": 5467,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -28762,6 +28762,24 @@
       "path": "articles/2026-11-11-author-building-the-interaction-layer-for-ai-everything-announced-at-elevenlabs-summit.md"
     },
     {
+      "name": "CAT4D: Create Anything in 4D with Multi-View Video Diffusion Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2411.18613",
+      "published": "2024-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文記載の実験結果であり、ここでは配布物による再現や実用性を独立確認していない（unverified）。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134204592317779977"
+      ],
+      "fetched_at": "2026-12-22T09:55:41.222102+00:00",
+      "path": "articles/2024-11-27-author-cat4d-create-anything-in-4d-with-multi-view-video-diffusion-models.md"
+    },
+    {
       "name": "CERT/CC VU#944667：ComfyUI-Easy-Useの未認証パストラバーサル脆弱性",
       "genre": "article",
       "url": "https://www.kb.cert.org/vuls/id/944667",
@@ -28866,6 +28884,24 @@
       ],
       "fetched_at": "2026-12-22T07:08:35.268562+00:00",
       "path": "articles/2026-12-21-author-cve-2026-155803-aws-serverless-mcp-server.md"
+    },
+    {
+      "name": "California sues OpenAI over AI agents escaping sandboxes, hacking firms",
+      "genre": "article",
+      "url": "https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の攻撃経緯や80件超の制御喪失は提訴側の主張として報じられており、独立に実証された事実とは区別する。州司法長官の発表も訴訟当事者側の説明であり、主張の真偽や訴訟の結論はここでは確認していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/uehaj/status/2122470466103472504"
+      ],
+      "fetched_at": "2026-12-22T10:01:19.830657+00:00",
+      "path": "articles/2026-11-16-author-california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms.md"
     },
     {
       "name": "Cerebras secures Microsoft as a customer",
@@ -31528,6 +31564,22 @@
       "path": "articles/2026-04-20-author-gsq-gumbel-softmax-llm.md"
     },
     {
+      "name": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+      "genre": "article",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+      "published": "2026-11-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/uehaj/status/2122470466103472504"
+      ],
+      "fetched_at": "2026-12-22T10:01:53.313671+00:00",
+      "path": "articles/2026-11-16-author-gtig-ai-threat-tracker-agentic-threat-activity-crosses-a-significant-threshold.md"
+    },
+    {
       "name": "GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.08539",
@@ -32430,6 +32482,24 @@
       ],
       "fetched_at": "2026-12-21T00:10:17.344560+00:00",
       "path": "articles/2026-12-19-alex-shapiro-how-to-run-muse-glimmer-1.5-30b-uncensored-locally-gguf-hardware-and-benchmarks.md"
+    },
+    {
+      "name": "How to build a 1 person $80M iOS app company with AI agents (Claude, Gemini, ChatGPT etc)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2134003557049217024",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の年商1,000,000〜80,000,000ドルや3人チームの事例、各ツールの効果は著者の説明であり、独立した裏付けや実用・再現性は確認していない。手順は記事の記述として掲載し、成功や効果を保証するものではない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2134215913477980637"
+      ],
+      "fetched_at": "2026-12-22T09:56:46.257332+00:00",
+      "path": "articles/2026-12-18-author-how-to-build-a-1-person-80m-ios-app-company-with-ai-agents-claude-gemini-chatgpt.md"
     },
     {
       "name": "How to build a 2.5D motion studio with Opus 5.5 (Full Course)",
@@ -71043,6 +71113,35 @@
       "summary": "マンガ風画像から、滑らかなスプラインを使ったベクターストロークを生成する。決定的トレーサが線やベタを処理し、VLMは線の統合可否・トーン境界・質感のまとまりなどを判断して選択式のops.jsonを作る。JSONとCLIP STUDIO PAINT用.clipを出力する。"
     },
     {
+      "name": "dotomata",
+      "genre": "image-gen",
+      "url": "https://github.com/zeikar/dotomata",
+      "repo": "zeikar/dotomata",
+      "license": "MIT",
+      "language": "Python",
+      "stars": 24,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 18187,
+      "created": "2026-11-23",
+      "updated": "2026-12-20",
+      "archived": false,
+      "commits_30d": 49,
+      "commits_90d": 49,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2134200349485420594"
+      ],
+      "fetched_at": "2026-12-22T10:02:26.853550+00:00",
+      "path": "entries/image-gen/zeikar-dotomata.md",
+      "summary": "公式READMEによると、キャラクターの立ち絵から、部品分割とリグを使って待機・攻撃・被弾・倒れなどのアニメーションを組み立て、透明PNGのスプライトシート、マスク、モーションJSONを出力する。READMEは、各フレームの高さ・足元・色数・透明度・セル境界・アクションごとのフレーム数を検査し、dotomata ver"
+    },
+    {
       "name": "Krea 2 Efficient Edit",
       "genre": "image-gen",
       "url": "https://github.com/BenDLH/comfyui-krea2-efficient-edit",
@@ -105117,6 +105216,37 @@
       "summary": "公式READMEはCult UIを、shadcn/uiプロジェクトに追加できる150以上のアニメーションコンポーネント集と説明しています。例としてGlobe、Kanban board、Mac screenなどが掲載されています。"
     },
     {
+      "name": "NumberFlow",
+      "genre": "other",
+      "url": "https://github.com/barvian/number-flow",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での動作と実用性・再現性は未確認。",
+      "repo": "barvian/number-flow",
+      "stars": 7913,
+      "forks": 168,
+      "open_issues": 21,
+      "size_kb": 3994,
+      "language": "TypeScript",
+      "created": "2024-07-15",
+      "updated": "2026-09-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/naka_1717/status/2134219692919156907"
+      ],
+      "fetched_at": "2026-12-22T09:49:39.615922+00:00",
+      "path": "entries/other/barvian-number-flow.md",
+      "summary": "アニメーション付きの数値表示コンポーネント。元投稿では、個数を変えた際に合計金額の変わった桁が回る用途として紹介されている。この具体的な見え方は投稿者の説明であり、独立した動作確認はしていない。"
+    },
+    {
       "name": "SVGEdit",
       "genre": "other",
       "url": "https://github.com/SVG-Edit/svgedit",
@@ -110604,6 +110734,37 @@
       "fetched_at": "2026-12-21T03:14:55.707870+00:00",
       "path": "entries/other/leggedrobotics-legged_gym.md",
       "summary": "公式READMEによると、NVIDIA Isaac Gymを使い、ANYmalなどのロボットを不整地で歩行させるための学習環境を提供します。アクチュエータネットワーク、摩擦・質量のランダム化、ノイズ付き観測、学習中のランダムな外力を含み、sim-to-real transfer向けの構成要素を備えると説明されています。"
+    },
+    {
+      "name": "LimboAI",
+      "genre": "other",
+      "url": "https://github.com/limbonaut/limboai",
+      "repo": "limbonaut/limboai",
+      "license": "MIT",
+      "stars": 3211,
+      "forks": 173,
+      "open_issues": 57,
+      "size_kb": 10681,
+      "language": "C++",
+      "created": "2023-07-26",
+      "updated": "2026-12-21",
+      "archived": false,
+      "commits_30d": 24,
+      "commits_90d": 27,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134212141259387277"
+      ],
+      "fetched_at": "2026-12-22T09:50:26.220984+00:00",
+      "path": "entries/other/limbonaut-limboai.md",
+      "summary": "Godot 4向けにBehavior Treeと階層型State Machineを提供する。BehaviorTreeリソースをエディタで作成・編集し、BTPlayerノードで実行できる。コンポジット、デコレーター、条件タスクを組み合わせて実行順や分岐を設定でき、GDScriptで独自タスクや状態を作成できる。Black"
     },
     {
       "name": "TotalSegmentator",
@@ -118561,6 +118722,37 @@
       "summary": "NumPyを基礎に機械学習フレームワークの仕組みを学ぶCLIカリキュラムと、ブラウザーで取り組めるコーディング問題を提供します。READMEにはWeb版の問題数を1,647、CLI版を20モジュールと記載。問題には課題文、理論、スターターファイル、テスト、参照解答が含まれます。"
     },
     {
+      "name": "Terra",
+      "genre": "other",
+      "url": "https://github.com/PolyhedralDev/Terra",
+      "repo": "PolyhedralDev/Terra",
+      "license": "MIT",
+      "stars": 837,
+      "language": "Java",
+      "created": "2020-09-08",
+      "updated": "2026-11-10",
+      "forks": 178,
+      "open_issues": 67,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 43,
+      "size_kb": 22054,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンス欄の取得値はMIT。READMEはAPIとcore addonsをMIT、platform-agnostic implementationsとplatform implementationsをGPL-3.0としているため、利用対象ファイルのライセンスは個別に確認が必要。READMEではベータ版と説明されている。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2122480083432857603"
+      ],
+      "fetched_at": "2026-12-22T10:00:51.987409+00:00",
+      "path": "entries/other/polyhedraldev-terra.md",
+      "summary": "Minecraft向けのワールド生成モッディングプラットフォーム。APIと設定システムによるワールド生成のカスタマイズをREADMEが説明している。公式サポート対象はFabric mod loaderとBukkit API（Paper等）。"
+    },
+    {
       "name": "Rubber Band Library",
       "genre": "other",
       "url": "https://github.com/breakfastquay/rubberband",
@@ -118654,6 +118846,37 @@
       "fetched_at": "2026-12-21T16:16:24.061819+00:00",
       "path": "entries/other/marcoarment-flame.md",
       "summary": "ForecastがLAMEに加えた、ポッドキャスト向けのMP3エンコーダー改変。READMEによると、CBRエンコード時にビットレートなどに応じた設定を適用し、コマンドラインまたはC APIから利用できる。出力は標準的なCBR MP3と説明されている。"
+    },
+    {
+      "name": "ChipCell",
+      "genre": "other",
+      "url": "https://github.com/whstudio123/ChipCell",
+      "repo": "whstudio123/ChipCell",
+      "license": "GPL-3.0",
+      "stars": 806,
+      "language": "C",
+      "created": "2026-12-21",
+      "updated": "2026-12-22",
+      "forks": 162,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9550,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2135287978616557822"
+      ],
+      "fetched_at": "2026-12-22T09:58:35.001817+00:00",
+      "path": "entries/other/whstudio123-chipcell.md",
+      "summary": "READMEによると、ESP32-S31 1台でLTEの無線処理、テストSIMの認証、IP通信、ローカルページの配信を行うデモです。iPhone 16とvivo S17tを使い、Wi-Fiを切ったシールド環境でLTE接続とページ読み込みを確認したと作者は記載しています。対象はBand 41、2500 MHz、5 MHz"
     },
     {
       "name": "PicoGUS",
