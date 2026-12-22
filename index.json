@@ -1,5 +1,5 @@
 {
-  "count": 5780,
+  "count": 5783,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42221,6 +42221,24 @@
       "path": "articles/2026-11-07-f4b10bfe-workbuddy.md"
     },
     {
+      "name": "WorldAtlas: World Generation toward World Intelligence の統一ベンチマーク",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.29238",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文に記載された評価結果・効果は著者らの報告であり、独立した再現や実用性は未確認。公式READMEにはLinux、NVIDIA GPU、Python 3.10以上などの条件や手順があるが、こちらでは実行確認していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Wanhua_Ethan_Li/status/2134105978044063909"
+      ],
+      "fetched_at": "2026-12-22T16:20:47.605624+00:00",
+      "path": "articles/2026-12-17-author-worldatlas-world-generation-toward-world-intelligence.md"
+    },
+    {
       "name": "WorldFoundry: Towards Unified Infrastructure for World Intelligence",
       "genre": "article",
       "url": "https://arxiv.org/pdf/2611.10771",
@@ -61423,6 +61441,37 @@
       "summary": "READMEによると、minigame-makeは8段階の制作フローを進め、前段階の抜けを知らせる。minigame-qaは同じフローに沿って項目を確認し、証拠を取り直して修正リストを作る。進捗は対象ゲームプロジェクトのルートにあるGAME_PIPELINE.mdに記録する。"
     },
     {
+      "name": "Godot Development Plugin for Claude Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/Zate/cc-godot",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのマーケットプレイスURLとGodot MCP ServerのリポジトリURLに「your-username」等のプレースホルダーが含まれ、実際の配布先を特定できない。READMEはMIT Licenseと記載するが、LICENSE本文は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Zate/cc-godot",
+      "stars": 24,
+      "forks": 8,
+      "open_issues": 1,
+      "size_kb": 81,
+      "language": "Shell",
+      "created": "2025-11-08",
+      "updated": "2025-11-09",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134106946256994538"
+      ],
+      "fetched_at": "2026-12-22T16:20:25.462908+00:00",
+      "path": "entries/coding-agent/zate-cc-godot.md",
+      "summary": "READMEでは、Godot向けのClaude Codeプラグインとして、/gd:setup、/gd:init-game、/gd:run、/gd:stopコマンド、ゲーム企画エージェント、Godot向けスキル、起動時の環境検証、Godot MCP Server連携を紹介している。これらはREADMEの説明であり、実機で"
+    },
+    {
       "name": "MissionCrew",
       "genre": "coding-agent",
       "url": "https://github.com/zhaozhaozz/MissionCrew",
@@ -65712,6 +65761,37 @@
       "fetched_at": "2026-12-10T12:26:44.468476+00:00",
       "path": "entries/eval/supercorp-ai-supercov.md",
       "summary": "既存のテストコマンドを実行し、行・分岐などのカバレッジと未解決のカバレッジ箇所を確認する。任意で、TypeSafe AIのJevを使ったコード品質スコア、セキュリティ確認、アサーションカバレッジ、ミューテーションテストも実行できる。READMEは、未カバー箇所を小さなテスト課題にし、変更前後の結果を比較するエージェント"
+    },
+    {
+      "name": "WorldAtlas",
+      "genre": "eval",
+      "url": "https://github.com/OpenEnvision/WorldAtlas",
+      "repo": "OpenEnvision/WorldAtlas",
+      "license": "MIT",
+      "stars": 181,
+      "language": "Python",
+      "created": "2026-03-28",
+      "updated": "2026-12-08",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 922115,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、公式検証用の65% private splitとJEDi/FVMD用の参照動画コーパスは主催者が保持している。公開splitだけで公式結果を再現できるとは確認できない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Wanhua_Ethan_Li/status/2134105978044063909"
+      ],
+      "fetched_at": "2026-12-22T16:20:49.691786+00:00",
+      "path": "entries/eval/openenvision-worldatlas.md",
+      "summary": "READMEでは、動画・3D・4D・インタラクティブなworld generation systemを共通の評価枠組みで評価するベンチマークと説明されている。画像条件付き生成（image_static、image_dynamic）と、30秒・60秒のclosed-loop memory trackを扱い、世界の描画、視"
     },
     {
       "name": "Deletion Tuning: LLM post-training by deleting weights",
