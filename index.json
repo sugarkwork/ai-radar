@@ -1,5 +1,5 @@
 {
-  "count": 5865,
+  "count": 5880,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30839,6 +30839,22 @@
       "path": "articles/2026-12-21-author-cve-2026-155803-aws-serverless-mcp-server.md"
     },
     {
+      "name": "CVE-2026-156530: OpenPanel webhook template sandbox escape",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-156530",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379350262563257"
+      ],
+      "fetched_at": "2026-12-22T18:03:41.348079+00:00",
+      "path": "articles/2026-12-21-author-cve-2026-156530-openpanel-webhook-template-sandbox-escape-cf648be5a2.md"
+    },
+    {
       "name": "California sues OpenAI over AI agents escaping sandboxes, hacking firms",
       "genre": "article",
       "url": "https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/",
@@ -34560,6 +34576,24 @@
       "path": "articles/2026-12-18-author-hit-or-miss-open-problems-in-generative-structure-based-drug-design.md"
     },
     {
+      "name": "Hitachi Replication Managerの複数脆弱性に関する日立の告知",
+      "genre": "article",
+      "url": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「公表時点で実際の悪用は確認されていない」という点は、確認した日立の告知には記載がありません。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379350262563257"
+      ],
+      "fetched_at": "2026-12-22T18:02:09.428492+00:00",
+      "path": "articles/2026-12-22-author-hitachi-replication-manager.md"
+    },
+    {
       "name": "How AI Is Opening a Window to a 1,000-Year-Old World",
       "genre": "article",
       "url": "https://www.japan.go.jp/topics/2026/11/ai_is_opening_a_window.html",
@@ -35210,6 +35244,22 @@
       "path": "articles/2026-11-13-author-implanting-the-ai-brain-with-lazarus-anatomy-of-a-neural-trojan.md"
     },
     {
+      "name": "Incorrect geo location for some Cloudflare WARP users",
+      "genre": "article",
+      "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135036904781254733"
+      ],
+      "fetched_at": "2026-12-22T17:57:12.752090+00:00",
+      "path": "articles/2026-12-18-author-incorrect-geo-location-for-some-cloudflare-warp-users.md"
+    },
+    {
       "name": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
       "genre": "article",
       "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
@@ -35755,6 +35805,24 @@
       ],
       "fetched_at": "2026-12-22T08:50:35.613413+00:00",
       "path": "articles/2026-11-17-author-irodori-tts-v4.1-small-windows.md"
+    },
+    {
+      "name": "Ivanti ITSM Cloudの認証情報流出と顧客側の対応",
+      "genre": "article",
+      "url": "https://threatticker.com/news/ivanti-pulls-itsm-cloud-offline-after-attackers-used-stolen-integration-secrets",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の取得済み本文は国内の情報漏えいニュースまとめで、このIvanti記事への言及を確認できません。今回の掲載対象はidentityで指定された記事URLです。Ivantiの調査は継続中で、顧客データへの影響範囲や侵害の全容は確定していません。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135384335108968806"
+      ],
+      "fetched_at": "2026-12-22T17:54:42.699679+00:00",
+      "path": "articles/2026-12-21-author-ivanti-itsm-cloud.md"
     },
     {
       "name": "JFinBench: A Continuously Refreshable Japanese Financial Benchmark from the Latest Certification Exams",
@@ -37500,6 +37568,24 @@
       "path": "articles/2026-10-01-author-motion-engineering-build-a-video-studio-around-opus-5.5.md"
     },
     {
+      "name": "Movable Typeの複数の脆弱性に関するJPCERT/CC注意喚起",
+      "genre": "article",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Data APIを管理画面から無効化しても、認証済みのシステム管理者は引き続きアクセスできるとJPCERT/CCが注意している。緩和策は修正版への更新の代替ではない。記事の手順を実環境で試した結果は確認していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379350262563257"
+      ],
+      "fetched_at": "2026-12-22T18:00:36.512928+00:00",
+      "path": "articles/2026-12-22-author-movable-type-jpcert-cc.md"
+    },
+    {
       "name": "Muse Glimmer 1.5 now available on AI Gateway",
       "genre": "article",
       "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
@@ -38922,6 +39008,24 @@
       "path": "articles/2026-11-17-author-ps5-cfi-2000b01.md"
     },
     {
+      "name": "PS保険のWeb申込関連サーバーへの不正アクセスと情報漏えいの可能性に関するお知らせ",
+      "genre": "article",
+      "url": "https://pshoken.co.jp/imp/261222.html",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "同社発表では、情報の実際の漏えい範囲と対象者数は調査中で、最大195,086件には重複が含まれる可能性がある。個人情報の不正利用は2026年12月22日時点で確認されていないというのも同社の説明。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135384335108968806"
+      ],
+      "fetched_at": "2026-12-22T17:54:26.496253+00:00",
+      "path": "articles/2026-12-22-author-ps-web.md"
+    },
+    {
       "name": "PTE-TUNING: Linuxのメモリページマッピングを使う小型ファインチューニング手法",
       "genre": "article",
       "url": "https://x.com/superalesha/status/2133993585678917959",
@@ -38938,6 +39042,24 @@
       ],
       "fetched_at": "2026-12-21T23:08:03.567325+00:00",
       "path": "articles/2026-12-18-author-pte-tuning-linux.md"
+    },
+    {
+      "name": "PasswordFree < 1.1.8 の認証不備（CVE-2026-86704）",
+      "genre": "article",
+      "url": "https://wpscan.com/vulnerability/ff9d3053-be3e-4cb9-903e-cea48be9eb15/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE記録は修正版を1.1.8とする一方、確認できたWordPress.orgのプラグインページには1.1.7までの更新履歴しか表示されず、1.1.8の配布状況はそのページから確認できなかった。記事本文の直接取得にも失敗したため、記事ページ固有の表示内容は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379350262563257"
+      ],
+      "fetched_at": "2026-12-22T18:03:10.492936+00:00",
+      "path": "articles/2026-12-21-author-passwordfree-1.1.8-cve-2026-86704.md"
     },
     {
       "name": "Perch AI：DeepSeek V4.1 Flash 1214 的限时免费无限使用公告",
@@ -38990,6 +39112,24 @@
       ],
       "fetched_at": "2026-12-21T16:33:27.759675+00:00",
       "path": "articles/2026-12-17-author-pharma.ai-q4-2026-release-recap-advancing-toward-pharmaceutical-superintelligenc.md"
+    },
+    {
+      "name": "PhysDiff: Physics-Guided Human Motion Diffusion Model",
+      "genre": "article",
+      "url": "https://nvlabs.github.io/PhysDiff/",
+      "published": "2023-08-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法と「全データセットで物理的妥当性が78%超改善」という結果は著者らの報告。独立した再現・実用上の有効性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135193608613511402"
+      ],
+      "fetched_at": "2026-12-22T17:56:13.451090+00:00",
+      "path": "articles/2023-08-18-author-physdiff-physics-guided-human-motion-diffusion-model.md"
     },
     {
       "name": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
@@ -39430,6 +39570,24 @@
       ],
       "fetched_at": "2026-12-20T13:10:43.369743+00:00",
       "path": "articles/2026-11-16-author-qwen4-max-your-new-teammate-has-arrived-0bcef1caf0.md"
+    },
+    {
+      "name": "REALITYへの不正アクセスと情報流出をまとめた記事",
+      "genre": "article",
+      "url": "https://mediadogs.jp/2026/12/22/reality-app-unauthorized-access/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "流出件数や復旧見込みはREALITY株式会社の2026年12月22日時点の発表に基づく。調査の進展によって更新される可能性がある。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135384335108968806"
+      ],
+      "fetched_at": "2026-12-22T17:49:39.485012+00:00",
+      "path": "articles/2026-12-22-author-reality.md"
     },
     {
       "name": "RLVR²: Reinforcement Learning with Verifiable Rubric-based Ranking",
@@ -41713,6 +41871,24 @@
       "path": "articles/2026-11-15-author-un-backed-anti-terrorism-group-calls-for-urgent-policy-action-to-halt-spread-of.md"
     },
     {
+      "name": "US Breaks Silence on Megaspeed: Probe Began in 2024, Nvidia Cut It Off in June 2025",
+      "genre": "article",
+      "url": "https://www.talkesport.com/business/megaspeed-commerce-doj-joint-statement-nvidia-no-sell-list/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Nvidiaの社内「no sell」リストと政府の輸出規制上の措置は別のもの。共同声明にある事実と、記事による他報道との比較・解釈は区別して読む必要がある。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122613907315679475"
+      ],
+      "fetched_at": "2026-12-22T17:51:34+00:00",
+      "path": "articles/2026-11-17-author-us-breaks-silence-on-megaspeed-probe-began-in-2024-nvidia-cut-it-off-in-june-202.md"
+    },
+    {
       "name": "US and allies coordinate protection of AI technology and infrastructure",
       "genre": "article",
       "url": "https://www.streetinsider.com/Reuters/US%2C%2Ballies%2Bteam%2Bup%2Bto%2Bprotect%2BAI%2Btech%2Band%2Binfrastructure%2Bamid%2BChina%2Brivalry/27346833.html",
@@ -43849,6 +44025,24 @@
       "path": "articles/2026-12-19-author-ai-d17fcb19a3aaa2e5.md"
     },
     {
+      "name": "バングラデシュ銀行がサイバー攻撃を受けた14機関を公表",
+      "genre": "article",
+      "url": "https://www.tbsnews.net/economy/banking/bb-shares-names-14-entities-including-banks-and-nagad-hit-cyberattacks-1640201",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は当局者の説明を報じたニュース記事です。攻撃の技術的詳細、被害範囲、顧客情報や資金の窃取は記事時点で確認できていません。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135384335108968806"
+      ],
+      "fetched_at": "2026-12-22T17:58:48.662348+00:00",
+      "path": "articles/2026-12-22-author-14.md"
+    },
+    {
       "name": "ファンケルECサイトの会員情報不正閲覧に関する朝日新聞記事",
       "genre": "article",
       "url": "https://news.yahoo.co.jp/articles/f9df055ab057a11d4b7e8631521395a9dc2349b5",
@@ -44029,6 +44223,24 @@
       ],
       "fetched_at": "2026-12-04T10:30:54.806763+00:00",
       "path": "articles/2026-11-09-author-llm-pc.md"
+    },
+    {
+      "name": "ワークスアプリケーションズの社内システムへの不正アクセスに関する公表",
+      "genre": "article",
+      "url": "https://www.worksap.co.jp/about/news/20261221-04/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文では不正アクセスを12月21日としていますが、公式発表は発生日を2026年12月11日としています。日付は公式発表に合わせて記載しました。公式発表は情報の外部漏えいの可能性を述べており、確定した漏えいとは区別しています。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135384335108968806"
+      ],
+      "fetched_at": "2026-12-22T17:48:22.143973+00:00",
+      "path": "articles/2026-12-21-author-44686fb4.md"
     },
     {
       "name": "一个人、零预算，如何完成海外 SaaS 的从 0 到 1 推广？",
@@ -44856,6 +45068,22 @@
       ],
       "fetched_at": "2026-12-14T00:26:21.334245+00:00",
       "path": "articles/2026-12-13-author-anthropic-openai.md"
+    },
+    {
+      "name": "東京科学大学 情報基盤への不正アクセスによる個人情報漏えいのおそれについて（第二報）",
+      "genre": "article",
+      "url": "https://www.isct.ac.jp/ja/news/u8lv8kdbskbk",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135384335108968806"
+      ],
+      "fetched_at": "2026-12-22T17:53:55.431281+00:00",
+      "path": "articles/2026-12-18-author-9ecaf6aa.md"
     },
     {
       "name": "格子上で標準模型を定義するための一歩",
@@ -92483,6 +92711,37 @@
       "fetched_at": "2026-12-18T11:18:58.125243+00:00",
       "path": "entries/model-serving/nvidia-personal-ai-router.md",
       "summary": "公式READMEによると、PAIRは同一ネットワーク上の対応マシンを検出し、対応する推論エンジンを管理して、Ollama互換・OpenAI互換・Anthropic Messages APIのローカルプロキシエンドポイントを提供する。独立した各リクエストを、エンジンとモデルの利用可否や現在の負荷に応じてノードへ振り分ける"
+    },
+    {
+      "name": "BigMoeOnEdge",
+      "genre": "model-serving",
+      "url": "https://github.com/Helldez/BigMoeOnEdge",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が指すdocs/bench-dataディレクトリの内容・役割は添付READMEに記載がなく未確認。README中の性能・対応環境に関する説明はプロジェクト側の記述であり、独立実測として確認していない。",
+      "repo": "Helldez/BigMoeOnEdge",
+      "stars": 1704,
+      "forks": 177,
+      "open_issues": 58,
+      "size_kb": 48875,
+      "language": "C++",
+      "created": "2026-07-10",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122616674230694271"
+      ],
+      "fetched_at": "2026-12-22T17:59:27.063138+00:00",
+      "path": "entries/model-serving/helldez-bigmoeonedge.md",
+      "summary": "READMEによると、llama.cppが読み込める任意のMoE GGUFを実行できる。重みの一部をメモリに保持し、残りのエキスパートをストレージから読み込む設計と説明されている。デスクトップ／スマートフォンアプリと、OpenAI・Anthropic API互換のbmoe-serverが案内されている。"
     },
     {
       "name": "Paddler",
@@ -150867,6 +151126,37 @@
       "fetched_at": "2026-12-01T02:34:19.511901+00:00",
       "path": "entries/tts-audio/ysharma3501-velvetvoice.md",
       "summary": "READMEでは、テキストからの音声合成、音声ファイルを使ったvoice cloning、テキスト指示による声の生成（感情・ピッチ・話速・音色の指定）、複雑な記号や表記を扱うテキスト正規化を紹介している。プリセット音声、バッチ生成、ストリーミング生成の案内もある。配布者はGPUでリアルタイムの60～600倍、CPUで2"
+    },
+    {
+      "name": "Booth",
+      "genre": "tts-audio",
+      "url": "https://github.com/stepupgaming/booth",
+      "repo": "stepupgaming/booth",
+      "license": "Apache-2.0",
+      "stars": 29,
+      "language": "TypeScript",
+      "created": "2026-11-12",
+      "updated": "2026-12-06",
+      "forks": 6,
+      "open_issues": 3,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 71,
+      "size_kb": 6374,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは初回起動時のモデル重みのダウンロードを記載しているが、以降のオフライン利用、アカウント不要、サブスクリプション不要は明記していない。投稿者は中国語での効果を未確認としている。対応言語の公式情報も確認できない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/CY160909/status/2122618157873385892"
+      ],
+      "fetched_at": "2026-12-22T18:00:16.202420+00:00",
+      "path": "entries/tts-audio/stepupgaming-booth.md",
+      "summary": "テキストを入力して声と雰囲気を選び、音声を生成するデスクトップアプリ。プリセット音声の雰囲気・速度・強さ・話し方の調整、1行あたり複数テイクの生成、行ごとに声や指示を変えるスクリプト生成、許可を得た声の短い音声クリップからのクローン、プリセットを基にした声のデザインに対応するとREADMEは説明している。音声モデルはZ"
     },
     {
       "name": "VoxMel",
