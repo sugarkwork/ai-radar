@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 5578 件 — リポジトリ 3881, リンク集 190, モデル 381, 記事 1109, プロンプト 17 / ⚑ 要確認 4844 件
+収録 5582 件 — リポジトリ 3883, リンク集 191, モデル 381, 記事 1110, プロンプト 17 / ⚑ 要確認 4848 件
 
-## リポジトリ（3881）
+## リポジトリ（3883）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1740,7 +1740,7 @@
 | [mstack](entries/coding-agent/mubeda-mstack.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-18 | 2026-12-20 | 2026-12-22 | Apache-2.0 |
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-22 | MIT |
 
-### エージェント基盤・スキル集（396）
+### エージェント基盤・スキル集（397）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2136,6 +2136,7 @@
 | [Agent Command](entries/agent-framework/agent-command-agent-command.md) ⚑ | 3 | 1 | 停滞 | 0 | 2026-11-19 | 2026-12-22 | 2026-12-22 | AGPL-3.0 |
 | [Muse 连接QQ skill](entries/agent-framework/awe0io-muse-qq-skills.md) ⚑ | 3 | 0 | 停滞 | 0 | 2026-11-16 | 2026-12-21 | 2026-12-22 | unknown |
 | [Neutron Email Triage](entries/agent-framework/geneonosis-neutron-email-triage.md) ⚑ | 3 | 1 | 月次 | 0 | 2026-10-29 | 2026-12-21 | 2026-12-22 | MIT |
+| [Claude Fang](entries/agent-framework/gipppp121-claude-fang.md) ⚑ | 2 | 0 | 毎日 | 22 | 2026-12-21 | 2026-12-22 | 2026-12-22 | MIT |
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-22 | unknown |
 | [Codex Team Orchestrator](entries/agent-framework/ajjucoder-codex-team-orchestrator.md) ⚑ | 1 | 2 | 停滞 | 0 | 2026-02-13 | 2026-12-21 | 2026-12-22 | MIT |
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-22 | MIT |
@@ -3687,7 +3688,7 @@
 | [ComfyUI Lighting Prompt Palette](entries/prompt-design/palealloy2999-prog-comfyui-lighting-prompt-palette.md) ⚑ | 1 | 0 | 月次 | 0 | 2026-10-23 | 2026-11-24 | 2026-12-22 | MIT |
 | [P-H3-Image Workflows](entries/prompt-design/sepiablue-ai-p-h3-image-workflows.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-07 | 2026-11-17 | 2026-12-22 | unknown |
 
-### RAG・検索（68）
+### RAG・検索（69）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3717,6 +3718,7 @@
 | [pdf-inspector](entries/rag/firecrawl-pdf-inspector.md) | 19,971 | 1,359 | 月次 | 0 | 2026-10-22 | 2026-11-09 | 2026-12-22 | MIT |
 | [unstructured](entries/rag/unstructured-io-unstructured.md) ⚑ | 15,750 | 1,402 | 毎日 | 83 | 2026-11-17 | 2026-11-17 | 2026-12-22 | Apache-2.0 |
 | [llmware](entries/rag/llmware-ai-llmware.md) ⚑ | 14,823 | 2,913 | 月次 | 0 | 2026-10-01 | 2026-12-21 | 2026-12-22 | Apache-2.0 |
+| [EverOS](entries/rag/evermind-ai-everos.md) ⚑ | 14,131 | 1,008 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-22 | Apache-2.0 |
 | [FlagEmbedding (BGE)](entries/rag/flagopen-flagembedding.md) ⚑ | 12,337 | 950 | 月次 | 2 | 2026-10-27 | 2026-11-17 | 2026-12-22 | MIT |
 | [Production Agentic RAG Course](entries/rag/jamwithai-production-agentic-rag-course.md) ⚑ | 11,313 | 2,419 | 停滞 | 0 | 2026-06-05 | 2026-12-21 | 2026-12-22 | MIT |
 | [NVIDIA/auto-ontology](entries/rag/nvidia-auto-ontology.md) ⚑ | 10,982 | 897 | 毎日 | 95 | 2026-11-09 | 2026-11-09 | 2026-12-22 | Apache-2.0 |
@@ -4042,7 +4044,7 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（190）
+## リンク集（191）
 
 ### リンク（サービス・ツール）（61）
 
@@ -4169,8 +4171,10 @@
 - **[智谱 AutoClaw](links/link-service/autoclaw.zhipuai.cn-autoclaw.md)** ⚑  freemium
   - 智谱のAutoClaw公式サービスページ。製品情報とダウンロード先を案内する。
 
-### リンク（素材・アイコン・3D）（29）
+### リンク（素材・アイコン・3D）（30）
 
+- **[801-30B-A3B Tiny-SFT Dataset](links/link-asset/huggingface.co-801-30b-a3b-tiny-sft-dataset.md)** ⚑  free
+  - 801-30B-A3Bの技術報告で使用された、教師ありファインチューニング（SFT）用の会話データセット。
 - **[AI Camera Movements（カメラワーク46種のプロンプト）](links/link-asset/aicameramovements-com.md)**  free / aicameramovements.com
   - AI 動画の「カメラが止まって見える」問題を、動きの名前と定型プロンプトで解決する。動きの違いを並べて比較してから選べる。
 - **[Cold Email (marketingskills)](links/link-asset/github.com-cold-email-marketingskills.md)** ⚑  free / coreyhaines31
@@ -5278,9 +5282,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1109）
+## 記事（1110）
 
-### 記事（946）
+### 記事（947）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -5751,6 +5755,7 @@
 - **[Meta's Muse will use your chats for Instagram ads: What about the EU](articles/2026-12-20-author-meta-s-muse-will-use-your-chats-for-instagram-ads-what-about-the-eu.md)** ⚑
 - **[Metatron — A Promptable Whole-Body Execution Layer for Humanoids](articles/2026-10-01-author-metatron-a-promptable-whole-body-execution-layer-for-humanoids.md)** ⚑
 - **[Meta’s Muse can now make your phone calls, but it won’t do it for free](articles/2026-11-13-sudhanshu-kumar-mangalam-meta-s-muse-can-now-make-your-phone-calls-but-it-won-t-do-it-for-free.md)** ⚑  Sudhanshu Kumar Mangalam
+- **[Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos](articles/2026-11-15-author-meta-s-muse-how-we-launched-the-most-successful-consumer-product-this-year-mona.md)** ⚑
 - **[Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性](articles/2026-12-21-author-meta-ai-muse.md)** ⚑
 - **[MetaのAIエージェント向けフロンティアモデル「Muse Wonder」発表と公称ベンチマーク](articles/2026-10-13-author-meta-ai-muse-wonder.md)** ⚑
 - **[MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction](articles/2026-11-05-author-metrictrail-revisiting-the-power-of-metric-depth-and-local-optimization-for-long.md)** ⚑
@@ -7151,6 +7156,7 @@
 - [Agent Command](entries/agent-framework/agent-command-agent-command.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Muse 连接QQ skill](entries/agent-framework/awe0io-muse-qq-skills.md) — unverified / GitHub READMEはリポジトリ名のみで、skillの内容、依存関係、実行条件、ライセンス、実用性・再現性は確認できていない。投稿にある「数分で完了」などの説明は作者の主張であり、独立検証ではない。 GitHub APIでライセンスを確認できていません。
 - [Neutron Email Triage](entries/agent-framework/geneonosis-neutron-email-triage.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
+- [Claude Fang](entries/agent-framework/gipppp121-claude-fang.md) — unverified / 一次資料で未確認: 技術背景。
 - [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) — unverified / 個々の設定例の内容や利用条件は、提供されたREADMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。
 - [Codex Team Orchestrator](entries/agent-framework/ajjucoder-codex-team-orchestrator.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Billable Hours Bot](links/agent-framework/https-x.ai-bot-tlgfui0v3nxxmommdvgvr.md) — unverified / 時間集計の正確性と請求・税務の適合性は未試験。接続した資料だけを読むという説明の実効性と現行料金を確認する。送付・決済を無確認で実行しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -7562,6 +7568,7 @@
 - [Meta's Muse will use your chats for Instagram ads: What about the EU](articles/2026-12-20-author-meta-s-muse-will-use-your-chats-for-instagram-ads-what-about-the-eu.md) — unverified / 記事中のドイツでの提供状況、EU向けプライバシーポリシーの解釈、過去の会話の取り込み、共有停止後のデータ利用などは、確認した公式発表だけでは裏付けられない。記事の報告・解釈として扱い、独立確認済みの事実とは区別する。
 - [Metatron — A Promptable Whole-Body Execution Layer for Humanoids](articles/2026-10-01-author-metatron-a-promptable-whole-body-execution-layer-for-humanoids.md) — unverified / 実演値や改善の説明はNVIDIA掲載資料の報告であり、独立検証ではない。歩行品質・安定性の改善は定性的評価と明記されている。
 - [Meta’s Muse can now make your phone calls, but it won’t do it for free](articles/2026-11-13-sudhanshu-kumar-mangalam-meta-s-muse-can-now-make-your-phone-calls-but-it-won-t-do-it-for-free.md) — unverified / 料金・利用条件は記事掲載時点の報道。現行版で人間の委託者が電話を担当するか、利用者への開示方法は記事では不明。
+- [Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos](articles/2026-11-15-author-meta-s-muse-how-we-launched-the-most-successful-consumer-product-this-year-mona.md) — unverified / 記事ページは有料購読者向けで、takeaways本文は今回確認できた公開範囲に含まれていない。公開ページが紹介する「fastest-growing AI consumer product」等は記事側の説明であり、独立検証された実績としては扱わない。
 - [Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性](articles/2026-12-21-author-meta-ai-muse.md) — unverified / 共有停止後の既存情報の利用継続については、指定記事本文を直接取得できず、提供元の発表でも条件を確認できなかった。
 - [MetaのAIエージェント向けフロンティアモデル「Muse Wonder」発表と公称ベンチマーク](articles/2026-10-13-author-meta-ai-muse-wonder.md) — unverified / ベンチマーク値はMetaが掲載した比較結果であり、独立した再現評価ではない。
 - [MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction](articles/2026-11-05-author-metrictrail-revisiting-the-power-of-metric-depth-and-local-optimization-for-long.md) — unverified / 評価結果は著者らが論文で報告したもので、独立した再現確認ではない。
@@ -8931,6 +8938,7 @@
 - [PBR Surface Library](entries/link-asset/corysimmons-pbr.md) — unverified / 投稿にある「51 families of periodic fields」「4096 × 4096 on CUDA」での生成方法は、確認したREADMEでは裏付けられません。生成方式は未確認です。
 - [Awesome GPT-6.3 Astra](entries/link-asset/chloemflowers-awesome-gpt-6.3-astra-game.md) — unverified / READMEは251作品を収録するとしていますが、全リンクの有効性や各作品のモデル利用は独立確認していません。ライセンスはAPI情報上unknownです。 GitHub APIでライセンスを確認できていません。
 - [Free pixel UI for Godot 4 and RPG Maker MZ/MV](entries/link-asset/dlate-1201-free-pixel-ui-godot-rpgmaker.md) — unverified / GitHub API上のライセンスはunknown。READMEは一部素材について商用ゲームでの利用やクレジット不要と述べているが、リポジトリ全体のライセンス条件は確認できない。 GitHub APIでライセンスを確認できていません。
+- [801-30B-A3B Tiny-SFT Dataset](links/link-asset/huggingface.co-801-30b-a3b-tiny-sft-dataset.md) — unverified / データセットカードによるとApache-2.0は公開者の独自部分に適用され、元データにはODC-BY、CC-BY-4.0、Apache-2.0が個別に適用されます。利用する際は各データのライセンス条件を確認してください。
 - [Cold Email (marketingskills)](links/link-asset/github.com-cold-email-marketingskills.md) — unverified / 投稿は『全自動のコールドメール』と宣伝するが、SKILL.mdは文面・フォロー・配信ドメイン設定・返信分類のガイドで、送信基盤やリード抽出は含まず、Instantly等の外部ツールと別Skill（prospecting）に依存する。投稿の48 leads / 12 pitches / 1 signed / $3,000–6,000は未検証。LinkedIn自動化は各サービスの規約リスクがあるとSKILL.md自身が注記している。当方で導入・送信試験はしていない。
 - [DeepSeek-R1 Collection](links/link-asset/huggingface.co-deepseek-r1-collection.md) — unverified / コレクション一覧の掲載を確認。各モデルの実用性や利用条件は個別のモデルカードで確認が必要。
 - [DesignBookmark Motion](links/link-asset/designbookmark.com-designbookmark-motion.md) — unverified / 料金・提供数は公式ページ間で表記が一致しない。Motionページは無料コード付き46点、料金ページは無料45点とPro向け26点、ProページはPro向け28点と記載。閲覧時点の差異として記録し、実際の提供数は不明。
@@ -10792,6 +10800,7 @@
 - [obsidianmd/obsidian-releases](entries/rag/obsidianmd-obsidian-releases.md) — unverified / 原チェックはLICENSEなし。リポジトリ公開をObsidian本体または全プラグインのOSS化・自由再配布の許諾と扱わない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [unstructured](entries/rag/unstructured-io-unstructured.md) — unverified / 一次資料で未確認: 有効性。
 - [llmware](entries/rag/llmware-ai-llmware.md) — unverified / 投稿者が報告した4ファイルの処理時間、検索・回答結果、インストール時の問題は独立に確認されていない。READMEはローカル実行を説明する一方、クラウドモデルにも対応すると記載しており、実行構成によってはクラウド利用となる。
+- [EverOS](entries/rag/evermind-ai-everos.md) — unverified / 元投稿が述べるNeMo Relay連携は、提供されたREADME範囲では確認できない。
 - [FlagEmbedding (BGE)](entries/rag/flagopen-flagembedding.md) — unverified / 提供されたREADME抜粋では依存関係と実行条件を確認できず、最短手順の具体的なコマンドも確認できない。
 - [Production Agentic RAG Course](entries/rag/jamwithai-production-agentic-rag-course.md) — unverified / READMEの手順には旧リポジトリ名 arxiv-paper-curator が残る。実機での動作・再現性は未確認。直近90日間のコミットは0件。
 - [NVIDIA/auto-ontology](entries/rag/nvidia-auto-ontology.md) — unverified / 原チェック時READMEは外部コントリビューションを受け付けないと明記。API・ホスト費用とデータ送信条件は実行前に確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。

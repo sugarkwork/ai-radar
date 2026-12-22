@@ -1,5 +1,5 @@
 {
-  "count": 5578,
+  "count": 5582,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26027,6 +26027,37 @@
       "summary": "READMEによると、Proton Mail Bridge経由でメールを分類する非公式のReact + TypeScript + Electronアプリで、CLIも提供します。CLIは既定でdry-runの分類を行い、履歴・設定・ヘルスチェックを表示できます。READMEは、分類や移動の実機での効果を独立に証明するもの"
     },
     {
+      "name": "Claude Fang",
+      "genre": "agent-framework",
+      "url": "https://github.com/Gipppp121/claude-fang",
+      "repo": "Gipppp121/claude-fang",
+      "license": "MIT",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 515,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135301009375154198"
+      ],
+      "fetched_at": "2026-12-22T12:48:38.950994+00:00",
+      "path": "entries/agent-framework/gipppp121-claude-fang.md",
+      "summary": "READMEによると、ノートから主張・URL・GitHubリポジトリ・arXiv引用を抽出し、監査結果をVERIFIED、STALE、BROKEN、UNCHECKEDに分類してMarkdownに出力する。GitHub、arXiv、Hacker News、RSS/Atomの検索と、Webページからの文章抽出にも対応する。"
+    },
+    {
       "name": "Terrarium Examples",
       "genre": "agent-framework",
       "url": "https://github.com/terrarium-sh/terrarium_examples",
@@ -35245,6 +35276,24 @@
       ],
       "fetched_at": "2026-12-21T08:35:30.442992+00:00",
       "path": "articles/2026-11-13-sudhanshu-kumar-mangalam-meta-s-muse-can-now-make-your-phone-calls-but-it-won-t-do-it-for-free.md"
+    },
+    {
+      "name": "Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos",
+      "genre": "article",
+      "url": "https://x.com/lennysan/status/2122371313725808647",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事ページは有料購読者向けで、takeaways本文は今回確認できた公開範囲に含まれていない。公開ページが紹介する「fastest-growing AI consumer product」等は記事側の説明であり、独立検証された実績としては扱わない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122510075084362032"
+      ],
+      "fetched_at": "2026-12-22T12:33:43.921975+00:00",
+      "path": "articles/2026-11-15-author-meta-s-muse-how-we-launched-the-most-successful-consumer-product-this-year-mona.md"
     },
     {
       "name": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
@@ -76895,6 +76944,27 @@
       "fetched_at": "2026-12-21T20:58:17.427886+00:00",
       "path": "entries/link-asset/dlate-1201-free-pixel-ui-godot-rpgmaker.md",
       "summary": "公式READMEによると、Godot用のメニューやホットバー素材、RPG Maker MV/MZ用のウィンドウスキンとアイコンを提供。100個の無料アイコンから最大8枠を選び、GodotのシーンとPNGをまとめて取得できるホットバー作成ページも案内されている。"
+    },
+    {
+      "name": "801-30B-A3B Tiny-SFT Dataset",
+      "genre": "link-asset",
+      "url": "https://huggingface.co/datasets/SII-GAIR-NLP/801-30B-A3B-tiny-sft-dataset",
+      "pricing": "free",
+      "pricing_detail": "公開ページからデータセットを参照・取得できる。ページに有料プランや料金の記載はない。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "データセットカードによるとApache-2.0は公開者の独自部分に適用され、元データにはODC-BY、CC-BY-4.0、Apache-2.0が個別に適用されます。利用する際は各データのライセンス条件を確認してください。",
+      "type": "link",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122511299728859629"
+      ],
+      "fetched_at": "2026-12-22T12:39:56Z",
+      "path": "links/link-asset/huggingface.co-801-30b-a3b-tiny-sft-dataset.md",
+      "summary": "801-30B-A3Bの技術報告で使用された、教師ありファインチューニング（SFT）用の会話データセット。"
     },
     {
       "type": "link",
@@ -138977,6 +139047,37 @@
       "fetched_at": "2026-12-21T05:15:07.407091+00:00",
       "path": "entries/rag/llmware-ai-llmware.md",
       "summary": "公式READMEでは、文書の解析・取り込み・テキスト分割・埋め込みを行うRAGパイプライン、テキスト検索・意味検索・ハイブリッド検索などを説明している。取得した情報をLLMに渡して推論する例も掲載。READMEによれば、ローカルやセルフホスト環境での利用に加え、OpenAI、Anthropic、Googleのクラウドモ"
+    },
+    {
+      "name": "EverOS",
+      "genre": "rag",
+      "url": "https://github.com/EverMind-AI/EverOS",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿が述べるNeMo Relay連携は、提供されたREADME範囲では確認できない。",
+      "repo": "EverMind-AI/EverOS",
+      "stars": 14131,
+      "forks": 1008,
+      "open_issues": 116,
+      "size_kb": 16304,
+      "language": "Python",
+      "created": "2025-10-28",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ElliotChen/status/2135304409794167283"
+      ],
+      "fetched_at": "2026-12-22T12:48:09.309065+00:00",
+      "path": "entries/rag/evermind-ai-everos.md",
+      "summary": "公式READMEによると、エージェント間で記憶を共有し、Markdownで閲覧・編集できる。テキスト、画像、PDF、音声、Officeファイルの取り込みも説明されている。"
     },
     {
       "name": "FlagEmbedding (BGE)",
