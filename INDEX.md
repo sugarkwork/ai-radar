@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 5882 件 — リポジトリ 4078, リンク集 191, モデル 406, 記事 1190, プロンプト 17 / ⚑ 要確認 5083 件
+収録 5884 件 — リポジトリ 4079, リンク集 191, モデル 406, 記事 1191, プロンプト 17 / ⚑ 要確認 5085 件
 
-## リポジトリ（4078）
+## リポジトリ（4079）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -2971,7 +2971,7 @@
 | [pi-video — NoTensorStrata fork](entries/video-gen/fgroo-pi-video.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-19 | 2026-12-21 | 2026-12-22 | MIT |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-22 | unknown |
 
-### モデル推論・配信（220）
+### モデル推論・配信（221）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3034,6 +3034,7 @@
 | [MFlashKV](entries/model-serving/minimax-ai-mflashkv.md) ⚑ | 2,173 | 178 | 週次 | 5 | 2026-12-06 | 2026-12-08 | 2026-12-22 | MIT |
 | [USB-Uncensored-LLM](entries/model-serving/techjarves-usb-uncensored-llm.md) ⚑ | 2,135 | 534 | 月次 | 1 | 2026-11-14 | 2026-11-30 | 2026-12-22 | unknown |
 | [Lyra-326M](entries/model-serving/luka0x12-lyra.md) ⚑ | 2,040 | 259 | 週次 | 12 | 2026-12-03 | 2026-12-21 | 2026-12-22 | Apache-2.0 |
+| [ExLlamaV3](entries/model-serving/turboderp-org-exllamav3.md) ⚑ | 2,036 | 393 | 毎日 | 100+ | 2026-12-20 | 2026-12-22 | 2026-12-22 | MIT |
 | [Llama](entries/model-serving/ggml-org-llama-macos.md) ⚑ | 1,885 | 160 | 毎日 | 33 | 2026-11-27 | 2026-11-28 | 2026-12-22 | MIT |
 | [NVIDIA Personal AI Router (PAIR)](entries/model-serving/nvidia-personal-ai-router.md) ⚑ | 1,843 | 326 | 毎日 | 59 | 2026-12-17 | 2026-12-18 | 2026-12-22 | Apache-2.0 |
 | [BigMoeOnEdge](entries/model-serving/helldez-bigmoeonedge.md) ⚑ | 1,704 | 177 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-22 | Apache-2.0 |
@@ -5527,9 +5528,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1190）
+## 記事（1191）
 
-### 記事（1013）
+### 記事（1014）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -6253,6 +6254,7 @@
 - **[Tessera: Unlocking Heterogeneous GPUs through Kernel-Granularity Disaggregation](articles/2026-04-11-author-tessera-unlocking-heterogeneous-gpus-through-kernel-granularity-disaggregation.md)** ⚑
 - **[Text-Guided Texturing by Synchronized Multi-View Diffusion](articles/2023-11-21-author-text-guided-texturing-by-synchronized-multi-view-diffusion.md)**
 - **[Text2Room: Extracting Textured 3D Meshes from 2D Text-to-Image Models](articles/2023-03-21-author-text2room-extracting-textured-3d-meshes-from-2d-text-to-image-models.md)**
+- **[The AI Gazette — Morning edition, 2026-12-22](articles/2026-12-22-author-the-ai-gazette-morning-edition-2026-12-22.md)** ⚑
 - **[The BitTorrent Protocol Specification (BEP 3)](articles/2008-01-10-author-the-bittorrent-protocol-specification-bep-3.md)**
 - **[The Complete Guide to Building Skills for Claude](articles/2026-01-29-author-the-complete-guide-to-building-skills-for-claude.md)**
 - **[The Dolphin Man – the phenomenon of Jacques Mayol](articles/2026-01-08-author-the-dolphin-man-the-phenomenon-of-jacques-mayol.md)** ⚑
@@ -8124,6 +8126,7 @@
 - [Techmeme: Meta、Muse Realtime Voiceを開発者向けAPIで提供](articles/2026-12-17-author-techmeme-meta-muse-realtime-voice-api.md) — unverified / Techmeme記事本文は概要で、具体的な実装手順はMeta公式ガイドに掲載されている。料金は公式資料に音声セッション時間あたり$0.02と委譲先モデル等の別料金の記載がある。無料枠、アカウントやAPIキーの取得条件、カード要否は今回確認した資料からは不明。記事中の順位・ベンチマーク比較は独立検証していない。
 - [Telegram Bot API 10.4：メッセージ内HTMLウィジェット](articles/2026-11-09-author-telegram-bot-api-10.4-html.md) — unverified / 投稿が述べる「4 KBで即時ダウンロード」の条件や適用範囲は、確認した開発者資料では特定できない。
 - [Tessera: Unlocking Heterogeneous GPUs through Kernel-Granularity Disaggregation](articles/2026-04-11-author-tessera-unlocking-heterogeneous-gpus-through-kernel-granularity-disaggregation.md) — unverified / 最大2.3倍のスループット向上、最大1.6倍のコスト効率向上などは論文著者による評価結果の主張。独立検証や実用環境での再現性は未確認。
+- [The AI Gazette — Morning edition, 2026-12-22](articles/2026-12-22-author-the-ai-gazette-morning-edition-2026-12-22.md) — unverified / モデルの能力・用途・性能に関する説明はMoonshot AIの自己申告で、独立実測ではない。記事執筆時点ではAPIと重みは未提供で、公開時期は同社の予定として記載されている。
 - [The Dolphin Man – the phenomenon of Jacques Mayol](articles/2026-01-08-author-the-dolphin-man-the-phenomenon-of-jacques-mayol.md) — unverified / 記録や生理学的説明は記事中の著者の叙述・紹介として記載されている。引用された研究の詳細な検証条件は記事だけでは確認できない。
 - [The Enterprise AI Gateway Playbook 2027: The Control Plane for Production LLM Traffic](articles/2026-12-21-author-the-enterprise-ai-gateway-playbook-2027-the-control-plane-for-production-llm-tra.md) — unverified / 記事に記載された機能説明・選定助言・効果は著者の説明であり、この記事を根拠とした独立した実用性・再現性の検証は確認していない。
 - [The Fable 5.2 Motion Playbook: One Prompt, One Film](articles/2026-11-10-author-the-fable-5.2-motion-playbook-one-prompt-one-film.md) — unverified / 記事の手順・設定・費用や比較結果は著者の説明として掲載。実用性と再現性は独立に確認していない。記事中のAnthropic資料や他者の実験結果についても、ここでは個別の一次資料との照合をしていない。
@@ -9730,6 +9733,7 @@
 - [MFlashKV](entries/model-serving/minimax-ai-mflashkv.md) — unverified / 一次資料で未確認: 実行条件。
 - [USB-Uncensored-LLM](entries/model-serving/techjarves-usb-uncensored-llm.md) — unverified / READMEによると本リポジトリは非推奨で、開発・機能追加・修正はUncensored-Local-Studioへ移行済み。ライセンスはGitHub APIでunknown。モデルの性能・安全性に関するREADME上の評価は独立検証していない。 GitHub APIでライセンスを確認できていません。
 - [Lyra-326M](entries/model-serving/luka0x12-lyra.md) — unverified / READMEの実行手順はHugging Face側を参照している。そこにchat.pyが含まれるかは添付READMEから確認できない。学習時間・速度・消費電力量は作者の報告。
+- [ExLlamaV3](entries/model-serving/turboderp-org-exllamav3.md) — unverified / 投稿にあるQwen4-35B-A3Bの速度値とMTP使用時の値は、添付READMEでは確認できず独立検証も未確認。Strix HaloはREADMEのRDNA対応範囲に入るが、当該GPUでの動作確認は未確認。
 - [Llama](entries/model-serving/ggml-org-llama-macos.md) — unverified / READMEでは「データがMacから出ない」と説明されているが、この主張は独立に検証していない。ネットワークアクセスを「This network」にすると認証なしで同一ネットワークから到達できるとREADMEに記載されているため、信頼できるネットワークでのみ使うこと。自然言語の対応範囲はREADMEに記載がなく不明。
 - [NVIDIA Personal AI Router (PAIR)](entries/model-serving/nvidia-personal-ai-router.md) — unverified / READMEの手順・対応環境を記載。実環境での動作や再現性は未確認。READMEによれば、複数マシン間でGPUメモリや単一モデルを統合する機能はなく、各エンジンとモデルの動作条件は個別に確認が必要。
 - [BigMoeOnEdge](entries/model-serving/helldez-bigmoeonedge.md) — unverified / 投稿が指すdocs/bench-dataディレクトリの内容・役割は添付READMEに記載がなく未確認。README中の性能・対応環境に関する説明はプロジェクト側の記述であり、独立実測として確認していない。

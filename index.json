@@ -1,5 +1,5 @@
 {
-  "count": 5882,
+  "count": 5884,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -40999,6 +40999,24 @@
       ],
       "fetched_at": "2026-12-21T23:54:01.706227+00:00",
       "path": "articles/2023-03-21-author-text2room-extracting-textured-3d-meshes-from-2d-text-to-image-models.md"
+    },
+    {
+      "name": "The AI Gazette — Morning edition, 2026-12-22",
+      "genre": "article",
+      "url": "https://luongnv.com/news/reports/2026-12-22-morning.html",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルの能力・用途・性能に関する説明はMoonshot AIの自己申告で、独立実測ではない。記事執筆時点ではAPIと重みは未提供で、公開時期は同社の予定として記載されている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379287205404812"
+      ],
+      "fetched_at": "2026-12-22T19:02:03.116243+00:00",
+      "path": "articles/2026-12-22-author-the-ai-gazette-morning-edition-2026-12-22.md"
     },
     {
       "name": "The BitTorrent Protocol Specification (BEP 3)",
@@ -92685,6 +92703,37 @@
       "fetched_at": "2026-12-21T00:20:52.288340+00:00",
       "path": "entries/model-serving/luka0x12-lyra.md",
       "summary": "326Mパラメータのdecoder-only Transformerの事前学習、教師あり微調整、テキスト継続生成、ターミナルでの対話を扱う。READMEはHugging Face上のbase版とinstruct版を案内している。コードはApache-2.0、重みはCC-BY-NC-4.0と記載され、最終重みの商用利用は"
+    },
+    {
+      "name": "ExLlamaV3",
+      "genre": "model-serving",
+      "url": "https://github.com/turboderp-org/exllamav3",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるQwen4-35B-A3Bの速度値とMTP使用時の値は、添付READMEでは確認できず独立検証も未確認。Strix HaloはREADMEのRDNA対応範囲に入るが、当該GPUでの動作確認は未確認。",
+      "repo": "turboderp-org/exllamav3",
+      "stars": 2036,
+      "forks": 393,
+      "open_issues": 165,
+      "size_kb": 13865,
+      "language": "Python",
+      "created": "2025-04-06",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135340255670616292"
+      ],
+      "fetched_at": "2026-12-22T19:04:27.144064+00:00",
+      "path": "entries/model-serving/turboderp-org-exllamav3.md",
+      "summary": "公式READMEによると、ExLlamaV3はNVIDIA CUDAまたはAMD ROCm対応GPUでローカルLLMを推論するライブラリ。量子化、テンソル並列・エキスパート並列、CPUオフロード、連続・動的バッチ処理、投機的デコード、マルチモーダルに対応する。READMEは大規模MoEモデルを限られたGPUリソースで実"
     },
     {
       "name": "Llama",
