@@ -1,5 +1,5 @@
 {
-  "count": 5396,
+  "count": 5407,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11171,6 +11171,37 @@
       "summary": "READMEでは、動画またはカメラ映像を入力し、InstantHMRによるリアルタイム3D身体再構成を使ってVRMアバターを動かす小規模な単体アプリと説明されている。ページ上で入力の選択、VRMの読み込み、動作追従、足の接地補正、複数方式のスムージングを設定できる。これらはREADMEの説明であり、独立した実機検証結果"
     },
     {
+      "name": "ComfyUI MeshAxiom Base",
+      "genre": "3d-motion",
+      "url": "https://github.com/Kolyan1414/ComfyUI-MeshAxiom-Base",
+      "repo": "Kolyan1414/ComfyUI-MeshAxiom-Base",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・設定・VRAM目安は配布者の説明です。実機での動作や再現性は未確認です。添付READMEはVRAM表の途中で途切れており、後続の記載は確認できていません。ライセンスはGitHub API上で不明です。 GitHub APIでライセンスを確認できていません。",
+      "stars": 9,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 200,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2135269107130053063"
+      ],
+      "fetched_at": "2026-12-22T08:31:27.592162+00:00",
+      "path": "entries/3d-motion/kolyan1414-comfyui-meshaxiom-base.md",
+      "summary": "READMEによると、画像1枚と目標面数を条件に三角形メッシュを生成します。ComfyUIのネイティブMESH出力をSaveGLBへ渡せます。これらはREADMEの説明であり、実機確認はしていません。"
+    },
+    {
       "repo": "fletcherholt/3dmodel-skill",
       "name": "3dmodel",
       "genre": "3d-motion",
@@ -11457,6 +11488,37 @@
       "fetched_at": "2026-12-17T08:20:22.165609+00:00",
       "path": "entries/3d-motion/lida-v-lida-retopo-bake-skills.md",
       "summary": "READMEによると、AI生成3Dキャラクターを対象に、BlenderアドオンまたはCLIでリトポロジー、UV展開、テクスチャベイクを行います。顔・目・口のリトポロジー、非顔部分の処理、部位別アトラス作成、監査レポートとプレビュー出力などが説明されています。顔形状そのものの補正と髪の100%クワッド再構築は対象外です。"
+    },
+    {
+      "name": "Free Low-Poly Characters (CC0): 8 rigged blocky characters",
+      "genre": "3d-motion",
+      "url": "https://github.com/Vuena/free-low-poly-characters-cc0",
+      "repo": "Vuena/free-low-poly-characters-cc0",
+      "license": "CC0-1.0",
+      "stars": 5,
+      "language": "GDScript",
+      "created": "2026-11-12",
+      "updated": "2026-11-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 2419,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとGodotサンプルプロジェクトはGodotエディタで未テストです。README記載の機能・利用条件は配布者の説明に基づき、独立した動作確認はありません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2135238910704009348"
+      ],
+      "fetched_at": "2026-12-22T08:33:06.905554+00:00",
+      "path": "entries/3d-motion/vuena-free-low-poly-characters-cc0.md",
+      "summary": "8体のローポリキャラクター（Hero、Knight、Wizard、Pirate、Astronaut、Robot、Zombie、Princess）を収録。全キャラクターが共通の22ボーン人型骨格とMixamo互換のボーン名を使い、idle、walk、run、jump、fall、wave、cheer、dance、punch"
     },
     {
       "name": "PlayGen2",
@@ -23416,6 +23478,37 @@
       "summary": "Claude Code と Codex CLI のフックとして動き、コード編集の後にテスト・ビルド・lint・型チェックが一度も exit 0 で通っていない状態でエージェントが「完了」と報告すると、Stop をブロックして理由（変更ファイル、最後のコマンドと終了コード、何がチェックに数えるか）を返す。"
     },
     {
+      "name": "Echo",
+      "genre": "agent-framework",
+      "url": "https://github.com/deegolol/echo",
+      "repo": "deegolol/echo",
+      "license": "MIT",
+      "stars": 132,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-22",
+      "forks": 14,
+      "open_issues": 0,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 13416,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プランナーにはAnthropic、OpenAI、DeepSeekのAPIキーが必要とREADMEに記載されていますが、API利用料金や各社側の利用条件はこの資料では確認できません。ベンチマークは作者側の報告で、別途検証していません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135244239839826223"
+      ],
+      "fetched_at": "2026-12-22T08:32:08.672260+00:00",
+      "path": "entries/agent-framework/deegolol-echo.md",
+      "summary": "READMEでは、Windows UI Automationを優先し、UI Automationで認識できない画面要素にはローカルのEcho Vision 1を使うデスクトップエージェントと説明されています。音声認識にはParakeet v3、音声合成にはKokoro-82M ONNXを使うとしています。マウスを動かす"
+    },
+    {
       "name": "System One for Apple Foundation Models",
       "genre": "agent-framework",
       "url": "https://github.com/peterfriese/system-one-foundation-models",
@@ -31572,6 +31665,22 @@
       "path": "articles/2026-12-18-author-have-claude-find-verification-codes-on-team-plans.md"
     },
     {
+      "name": "Highlights from Git 2.98",
+      "genre": "article",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135241333275287609"
+      ],
+      "fetched_at": "2026-12-22T08:32:28.272142+00:00",
+      "path": "articles/2026-12-21-author-highlights-from-git-2.98.md"
+    },
+    {
       "name": "Hit or miss: open problems in generative structure-based drug design",
       "genre": "article",
       "url": "https://www.nature.com/articles/s43588-026-01104-8",
@@ -32593,6 +32702,24 @@
       ],
       "fetched_at": "2026-12-04T11:33:39.700747+00:00",
       "path": "articles/2026-11-16-author-introducing-telos-live-1.md"
+    },
+    {
+      "name": "Introducing global rate limiting",
+      "genre": "article",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Cloudflareの説明では、カウンター同期は非同期で、急激なトラフィック増加時にはグローバル値の反映に遅れ、閾値超過後も追加リクエストが通る場合がある。現在はAdvanced Rate Limiting向けearly accessで、利用開始にはアカウントチームへの連絡が必要。機能の有効性や実用上の再現性は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135235404404248831"
+      ],
+      "fetched_at": "2026-12-22T08:32:48.128867+00:00",
+      "path": "articles/2026-12-21-author-introducing-global-rate-limiting.md"
     },
     {
       "name": "Introducing job search tools for ChatGPT & Claude",
@@ -37564,6 +37691,24 @@
       "path": "articles/2026-09-24-author-the-ultimate-guide-to-multi-harness-rl.md"
     },
     {
+      "name": "These are the Copilot skills GitHub employees use every day",
+      "genre": "article",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事に書かれた手順や社員のワークフローについて、実用性・再現性の独立確認はしていません。機能や効果の説明はGitHubブログ著者および記事中の社員による記述です。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135238305499455810"
+      ],
+      "fetched_at": "2026-12-22T08:32:52.156585+00:00",
+      "path": "articles/2026-12-21-author-these-are-the-copilot-skills-github-employees-use-every-day.md"
+    },
+    {
       "name": "Theta: A Foundation Model of Neural Networks",
       "genre": "article",
       "url": "https://weightspacelabs.ai/theta/",
@@ -37762,6 +37907,24 @@
       ],
       "fetched_at": "2026-11-19T07:14:09.708336+00:00",
       "path": "articles/2026-11-05-author-towards-foundation-decision-models-drex.md"
+    },
+    {
+      "name": "Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale",
+      "genre": "article",
+      "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料訓練の対象は Inkling 2 Small と GLM-5.3-Flash、記事記載の期限は2027-01-07。無料の適用条件やアカウント・支払い手段の要否はブログ本文で確認できない。推論は無料対象とされておらず、FireworksのSMI資料ではベースモデルのサーバーレス価格でトークン課金と説明されている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135250621507019039"
+      ],
+      "fetched_at": "2026-12-22T08:31:42.677219+00:00",
+      "path": "articles/2026-12-07-author-train-inkling-2-small-and-glm-5.3-flash-for-free-personalize-your-llm-at-scale.md"
     },
     {
       "name": "Training Compute-Optimal Large Language Models",
@@ -38327,6 +38490,22 @@
       ],
       "fetched_at": "2026-12-07T11:28:57.756288+00:00",
       "path": "articles/2026-12-04-author-vercel-ai-gateway-tinsel-alpha-stealth-preview.md"
+    },
+    {
+      "name": "Vercel CLI の vercel httpstat でリクエスト遅延を確認する",
+      "genre": "article",
+      "url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135232359431823772"
+      ],
+      "fetched_at": "2026-12-22T08:33:12.518991+00:00",
+      "path": "articles/2026-12-21-author-vercel-cli-vercel-httpstat.md"
     },
     {
       "name": "Vercel Schedules is now in public beta",
@@ -39577,6 +39756,24 @@
       ],
       "fetched_at": "2026-12-02T15:45:27.500381+00:00",
       "path": "articles/2026-12-01-author-20-x.md"
+    },
+    {
+      "name": "エージェンティックAIの予算超過と推論以外のコスト",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "72％などの数値はIDCの報告として記事に掲載されている。今回確認した資料には調査の詳しい方法や標本数が示されていないため、数値の一般化可能性は未確認。4項目はIDCコンテンツマーケティングディレクターによる講演内容の解釈であり、登壇者本人の直接の推奨ではないと記事中で説明されている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135273826044817893"
+      ],
+      "fetched_at": "2026-12-22T08:33:37.225482+00:00",
+      "path": "articles/2026-12-22-author-ai.md"
     },
     {
       "name": "エージェント記憶をイベントログ検索で構成する設計とベンチマーク報告",
@@ -82137,6 +82334,37 @@
       "summary": "公式READMEによると、Tripo Studio MCPはCodex、Claude Code、CursorなどのMCP対応クライアントからTripo Studioを利用するための接続先。テキストプロンプト、単一画像、複数視点からの3Dモデル生成、テクスチャやUV展開、リメッシュ、部品編集、リギング、モーション適用、プ"
     },
     {
+      "name": "Kestrel",
+      "genre": "mcp-server",
+      "url": "https://github.com/afreedy/kestrel",
+      "repo": "afreedy/kestrel",
+      "license": "GPL-3.0",
+      "stars": 42,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-22",
+      "forks": 3,
+      "open_issues": 2,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 22749,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Early developer alphaで、READMEはlimited device coverageとしています。操作は既定で確認プロンプトなしに実行され、誤操作で送信・購入・削除などが起きる可能性があるとREADMEに記載されています。実機での再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135262408780440030"
+      ],
+      "fetched_at": "2026-12-22T08:31:31.821446+00:00",
+      "path": "entries/mcp-server/afreedy-kestrel.md",
+      "summary": "公式READMEによると、KestrelはApple Silicon Mac上で動くMCPサーバーで、USBまたはWi-Fiで接続したペアリング済みiPhoneの画面を読み、アプリ起動、文字入力、タップなどを行い、操作後の画面状態を確認します。画面要素の観測、操作のバッチ実行、操作結果の確認例も掲載されています。"
+    },
+    {
       "name": "BlendRelay MCP",
       "genre": "mcp-server",
       "url": "https://github.com/shefq/blendrelay-mcp",
@@ -123250,6 +123478,37 @@
       "last_release_at": "",
       "path": "entries/other/christianmat-jev-pokemon.md",
       "summary": "Game Boy エミュレーターの RAM からマップ、手持ち、戦闘、表示テキストを取得する。行動候補にタイプ相性やダメージ見積もりを添えて Jev に渡し、選ばれた行動をボタン入力に変換する。"
+    },
+    {
+      "name": "luci-app-sidestore-loopback",
+      "genre": "other",
+      "url": "https://github.com/taney/luci-app-sidestore-loopback",
+      "repo": "taney/luci-app-sidestore-loopback",
+      "license": "Apache-2.0",
+      "language": "Shell",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "forks": 12,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 12,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録で、記載された効果やパケット動作は独立検証していない。実際の利用環境での動作・再現性は未確認。",
+      "stars": 134,
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135217587202200010"
+      ],
+      "fetched_at": "2026-12-22T08:34:21.433499+00:00",
+      "path": "entries/other/taney-luci-app-sidestore-loopback.md",
+      "summary": "公式READMEによると、OpenWrt 25.12以降（fw4 / nftables / APKv3）のLuCIアプリで、10.7.0.1宛ての通信をルーター上で送信元端末へ反射する。SideStoreやLocusの利用時にiPhone上でlocaldevVPNを動かさず、iOSのVPNスロットをWireGuardな"
     },
     {
       "name": "OpenWorld RPG",
