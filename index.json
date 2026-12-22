@@ -1,5 +1,5 @@
 {
-  "count": 5467,
+  "count": 5480,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23844,6 +23844,37 @@
       "summary": "公式READMEによると、UI-Mateは画面の状態を観察し、キーボード・マウスでデスクトップを操作するGUIエージェント。通常の自然言語指示での利用に加え、関連する作業の実演を再利用可能なワークフローにまとめ、新しいタスクで手引きとして使う専用モデルも提供する。READMEは、実演を固定スクリプトとして扱わず、画面の"
     },
     {
+      "name": "Hydra",
+      "genre": "agent-framework",
+      "url": "https://github.com/perplexityai/hydra",
+      "repo": "perplexityai/hydra",
+      "license": "Apache-2.0",
+      "stars": 140,
+      "language": "Rust",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 245,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「非同期マルチエージェント強化学習」という説明は、確認できたREADME本文では裏付けられない。非同期処理や強化学習の詳細は未確認。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134213275793473706"
+      ],
+      "fetched_at": "2026-12-22T10:07:51.683622+00:00",
+      "path": "entries/agent-framework/perplexityai-hydra.md",
+      "summary": "公式READMEはHydraを、単独またはチームのエージェントが動作し、エージェント同士でメッセージやファイルを共有できる研究システムと説明している。Perplexity APIを使った推論とウェブ検索を有効にできる。"
+    },
+    {
       "name": "jev-browser",
       "genre": "agent-framework",
       "url": "https://github.com/Ying-Kai-Liao/jev-browser",
@@ -24722,6 +24753,35 @@
       "summary": "LLMエージェント向けのGitネイティブな知識ベースを提供する。MCPサーバー、JSONLツールサーバー、CLIを備え、エージェントが提案した書き込みを人が承認してから保存する。承認済みクレームを根拠にトピックページをコンパイルし、引用を検証するとREADMEに記載されている。"
     },
     {
+      "name": "unstoppable-grokbot",
+      "genre": "agent-framework",
+      "url": "https://github.com/chuplung/unstoppable-grokbot",
+      "repo": "chuplung/unstoppable-grokbot",
+      "license": "MIT",
+      "stars": 62,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "forks": 10,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 7190,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134212428250403233"
+      ],
+      "fetched_at": "2026-12-22T10:17:05.979087+00:00",
+      "path": "entries/agent-framework/chuplung-unstoppable-grokbot.md",
+      "summary": "公式READMEによると、GrokBot間で共有するメモリを用意し、ユーザーの訂正をルールとして保存して各Botのタスクで参照する仕組みです。レシピや事実、未完了作業の保存、職種別ルールパック、ChatGPT・Claude・Geminiからの情報移行、メモリ内容を確認するページも説明されています。READMEは、週次利"
+    },
+    {
       "name": "Cubicle",
       "genre": "agent-framework",
       "url": "https://github.com/caglarutkuguler/cubicle",
@@ -24782,6 +24842,37 @@
       "fetched_at": "2026-12-12T14:19:45.853456+00:00",
       "path": "entries/agent-framework/crit-labs-crit.md",
       "summary": "公式READMEはcritを、対象GPUとLLMに合わせた高性能推論エンジンの構築・最適化を支援するエージェント型ツールキットと説明している。runtime foundation、再利用可能なプラグイン、GPU向けに調整するカーネル、ハードウェアの限界との比較や品質・正確性確認を含む評価機能を提供すると記載。性能値やケ"
+    },
+    {
+      "name": "grok-god-mode",
+      "genre": "agent-framework",
+      "url": "https://github.com/chuplung/grok-god-mode",
+      "repo": "chuplung/grok-god-mode",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・効果と実行例は作者による説明であり、独立した動作確認は未実施。実用性と再現性も未確認。",
+      "stars": 57,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 2815,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "archived": false,
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134212428250403233"
+      ],
+      "fetched_at": "2026-12-22T10:17:13.636869+00:00",
+      "path": "entries/agent-framework/chuplung-grok-god-mode.md",
+      "summary": "READMEでは、Grok BuildとGrok Botを連携し、計画・実装・レビュー・記憶を複数のエージェントとモデルに分担させるツールとして説明されている。SentryやCIの通知からドラフトPRを作るワークフロー、PRレビュー、リポジトリ内の記憶、操作ガードなどを掲げている。これらはREADME上の機能説明で、独"
     },
     {
       "name": "BOTROSTER",
@@ -28584,6 +28675,24 @@
       "path": "articles/2026-12-18-author-branch-where-it-matters-adaptive-beam-search-for-efficient-agentic-search.md"
     },
     {
+      "name": "Breaking the Lock-in: Diversifying Text-to-Image Generation via Representation Modulation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2606.06813",
+      "published": "2026-06-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文に記載された手法と実験結果は著者らの報告。投稿記載のComfyUIノード1個、追加依存関係なし、MITライセンス、strength=0.30・tau=0.06、文字や手の描写への影響は論文本文では確認できず、記事記載と論文の設定も一致しない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2134198991541981329"
+      ],
+      "fetched_at": "2026-12-22T10:16:24.740744+00:00",
+      "path": "articles/2026-06-05-author-breaking-the-lock-in-diversifying-text-to-image-generation-via-representation-mo.md"
+    },
+    {
       "name": "Bring Agentic Coding On-Device with Foundry Local",
       "genre": "article",
       "url": "https://devblogs.microsoft.com/foundry/foundry-local-agentic-coding-qwen3-8-27b/",
@@ -29881,6 +29990,24 @@
       ],
       "fetched_at": "2026-12-18T03:15:10.757159+00:00",
       "path": "articles/2026-12-16-author-comfy-tatami-open-weight-pbr-material-estimation-free-for-commercial-use.md"
+    },
+    {
+      "name": "ComfyUI で監督ごとの撮り方を試す Director Storyboard ノードの解説",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-xw1c7vjukgm",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事にある実行時間・出力例は独立に再現確認していない。実用性と再現性は利用環境や接続するモデルに依存し、未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/VFXDESK/status/2122480622363193607"
+      ],
+      "fetched_at": "2026-12-22T10:16:03.336349+00:00",
+      "path": "articles/2026-11-13-author-comfyui-director-storyboard.md"
     },
     {
       "name": "ComfyUI-Easy-Useの脆弱性と対処法",
@@ -32130,6 +32257,24 @@
       ],
       "fetched_at": "2026-11-13T00:16:57+00:00",
       "path": "articles/2026-11-12-aiwarper-h3-image.md"
+    },
+    {
+      "name": "H3GIF：絵コンテ1枚をループGIFにするComfyUIノード",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/h3gif",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の記述を確認したが、こちらでは導入・実行をしておらず、実用性と再現性は未確認。記事によれば、4K・64コマ入力のメモリ測定など一部の確認も未実施。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/VFXDESK/status/2122472389825163515"
+      ],
+      "fetched_at": "2026-12-22T10:12:01.057691+00:00",
+      "path": "articles/2026-11-13-author-h3gif-1-gif-comfyui.md"
     },
     {
       "name": "Hackers Could Exploit MCP Server Supply Chain Weaknesses to Steal API Keys and Administrator Credentials",
@@ -35871,6 +36016,24 @@
       "path": "articles/2026-11-10-author-openai-lets-you-claim-your-business-in-chatgpt-and-set-up-a-custom-agentic-ai-cu.md"
     },
     {
+      "name": "OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の「同じ数の虐待画像を検出しながらフラグを48%減らした」という数値はOpenAIの初期テストについての記事の記述であり、独立した評価結果ではない。分類スコアだけでCSAMや法的該当性を確定できず、スコアの解釈、閾値、誤検出・見逃しには運用上の評価と人手確認が必要。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/uehaj/status/2122470466103472504"
+      ],
+      "fetched_at": "2026-12-22T10:04:15.887519+00:00",
+      "path": "articles/2026-11-16-author-openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam.md"
+    },
+    {
       "name": "OpenAI 内部 Codex 研究中智能体决策与人类监督的调查",
       "genre": "article",
       "url": "https://www.ithome.com/1/044/347.htm",
@@ -39066,6 +39229,22 @@
       ],
       "fetched_at": "2026-11-10T09:53:06Z",
       "path": "articles/2026-11-02-author-upcoming-new-age-rating-content-descriptors-in-app-store-connect-533ca96fb6.md"
+    },
+    {
+      "name": "Updating our coordinated vulnerability disclosure policy timelines",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+      "published": "2026-11-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/uehaj/status/2122470466103472504"
+      ],
+      "fetched_at": "2026-12-22T10:04:17.267946+00:00",
+      "path": "articles/2026-11-16-author-updating-our-coordinated-vulnerability-disclosure-policy-timelines.md"
     },
     {
       "name": "Using ChatGPT at work? Your boss may trust you less, new study finds",
@@ -42405,6 +42584,24 @@
       ],
       "fetched_at": "2026-12-20T11:19:14.822415+00:00",
       "path": "articles/2026-12-20-author-skill-mcp.md"
+    },
+    {
+      "name": "米商務省、AI半導体へのリモートアクセス規制を拡大",
+      "genre": "article",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-commerce-department-limit-remote-access-ai-chips/",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CBS記事は対象を「先端半導体」と要約している。規則本文では対象範囲や適用条件、例外が規定されているため、法令上の判断には規則本文およびBISの案内を参照。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/uehaj/status/2122470466103472504"
+      ],
+      "fetched_at": "2026-12-22T10:04:49.530521+00:00",
+      "path": "articles/2026-11-16-author-ai.md"
     },
     {
       "name": "米情報機関はAlice Huangの中国スパイ活動を確認できていないとCNN報道",
@@ -60672,6 +60869,30 @@
       "summary": "配布者の説明では、NVIDIA Nemotron-Labs-Cascade-3-30B-A3Bを元にしたstock llama.cpp GGUF量子化モデル。llama.cpp、Ollama、Docker Model Runnerなどでテキスト生成に使う手順がページに掲載されている。"
     },
     {
+      "name": "Perplexity Hydra 1 Flash",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "model": "perplexity-ai/hydra-1-flash",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "WANDRとVals AIのスコア・順位・費用比較はモデルカードに記載された提供者側の説明です。この確認では評価条件や独立した結果を照合していません。モデルカードのMIT表記はモデルに関するもの、HydraリポジトリのREADMEのApache-2.0表記はCLIに関するもので、対象が異なります。",
+      "downloads": 1348,
+      "likes": 284,
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134213275793473706"
+      ],
+      "fetched_at": "2026-12-22T10:06:07.505272+00:00",
+      "path": "models/coding-agent/perplexity-ai-hydra-1-flash.md",
+      "summary": "モデルカードは、Hydra 1 Flashを単一エージェントおよび複数エージェントによるウェブ調査向けのモデルと説明しています。HydraのCLIと組み合わせ、複数のpeerがメッセージボードを共有して非同期に協調する構成が記載されています。WANDRなどの評価値は提供者の報告です。"
+    },
+    {
       "name": "Qwen3-Coder-Next-GGUF",
       "genre": "coding-agent",
       "url": "https://huggingface.co/Qwen/Qwen3-Coder-Next-GGUF",
@@ -71113,6 +71334,37 @@
       "summary": "マンガ風画像から、滑らかなスプラインを使ったベクターストロークを生成する。決定的トレーサが線やベタを処理し、VLMは線の統合可否・トーン境界・質感のまとまりなどを判断して選択式のops.jsonを作る。JSONとCLIP STUDIO PAINT用.clipを出力する。"
     },
     {
+      "name": "ComfyUI-Anima-DAVE",
+      "genre": "image-gen",
+      "url": "https://github.com/sorryhyun/ComfyUI-Anima-DAVE",
+      "repo": "sorryhyun/ComfyUI-Anima-DAVE",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された多様性・可読性などの効果や推奨設定の実用性は独立検証していません。",
+      "stars": 24,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 32,
+      "language": "Python",
+      "created": "2026-06-11",
+      "updated": "2026-10-31",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2134198991541981329"
+      ],
+      "fetched_at": "2026-12-22T10:16:30.445643+00:00",
+      "path": "entries/image-gen/sorryhyun-comfyui-anima-dave.md",
+      "summary": "ComfyUIでAnima／Cosmos-predict2 DiTおよびMOSS-Image向けに、中間特徴量の空間平均（DC成分）を初期のdenoising stepで減衰させるMODEL patchです。READMEは、同一promptでseed間の構図が似る問題に対して多様性を高める仕組みと説明しています。効果の"
+    },
+    {
       "name": "dotomata",
       "genre": "image-gen",
       "url": "https://github.com/zeikar/dotomata",
@@ -74991,6 +75243,37 @@
       "fetched_at": "2026-12-16T15:27:43.453262+00:00",
       "path": "entries/link-asset/scamsniffer-scam-database.md",
       "summary": "READMEでは、暗号資産関連のフィッシングドメインを集めた公開ブロックリストとして説明されています。wallet drainer、偽のエアドロップ・トークン請求ページ、既存プロジェクトを装うサイトなどを対象にしています。READMEには、ホスト名を一覧と照合するシェルおよびJavaScriptの例があります。"
+    },
+    {
+      "name": "Awesome Grok Bot",
+      "genre": "link-asset",
+      "url": "https://github.com/ZeroPointRepo/awesome-grok-bot",
+      "repo": "ZeroPointRepo/awesome-grok-bot",
+      "license": "unknown",
+      "stars": 151,
+      "language": "unknown",
+      "created": "2026-08-12",
+      "updated": "2026-10-04",
+      "forks": 66,
+      "open_issues": 67,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 737,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「検証済み」と説明していますが、この確認では掲載項目全体の検証状況を確認していません。料金・プラットフォームなどの説明も、README内で参照される資料を個別に照合していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134212428250403233"
+      ],
+      "fetched_at": "2026-12-22T10:16:14.968489+00:00",
+      "path": "entries/link-asset/zeropointrepo-awesome-grok-bot.md",
+      "summary": "Grok Botのskills、plugins、MCPサーバー、セルフホスト代替などを列挙するディレクトリです。READMEはCursorのplugin/MCP marketplace、computer use、learned routines、skillsを拡張手段として説明しています。"
     },
     {
       "name": "AI Security Training: Hands-On Labs, Tools and Courses for LLM and Agent Security",
@@ -103945,6 +104228,37 @@
       "fetched_at": "2026-12-08T10:54:16.716952+00:00",
       "path": "entries/other/xberg-io-xberg.md",
       "summary": "公式READMEは、PDFやOffice文書、画像、HTML、メール、電子書籍、科学出版物、構造化データなど112形式（146拡張子）の抽出、OCR、音声・動画の文字起こし、アーカイブの再帰的な展開、426プログラミング言語のコード構造抽出、埋め込み生成などを機能として挙げている。出力形式はプレーンテキスト、Markd"
+    },
+    {
+      "name": "WhatCable",
+      "genre": "other",
+      "url": "https://github.com/darrylmorley/whatcable",
+      "repo": "darrylmorley/whatcable",
+      "license": "unknown",
+      "stars": 9561,
+      "language": "Swift",
+      "created": "2026-05-01",
+      "updated": "2026-12-21",
+      "forks": 299,
+      "open_issues": 23,
+      "commits_30d": 42,
+      "commit_cadence": "daily",
+      "commits_90d": 97,
+      "size_kb": 23162,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能説明を掲載。実機での動作、表示の正確性、個々のケーブルでの診断結果は独立検証していない。ライセンスは取得済みリポジトリ情報で不明（READMEのバッジはMITと記載）。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ruyi3699/status/2134207860263596151"
+      ],
+      "fetched_at": "2026-12-22T10:12:42.352122+00:00",
+      "path": "entries/other/darrylmorley-whatcable.md",
+      "summary": "公式READMEによると、WhatCableはmacOSのメニューバーアプリで、接続したUSB-Cケーブルのe-marker情報（速度、電流定格、ベンダー）やUSB/Thunderbolt等の接続状態を表示し、充電やデータ速度のボトルネックを説明する。USB-IF証明ID、充電器のPDO、接続デバイス情報も表示すると説"
     },
     {
       "repo": "elder-plinius/OBLITERATUS",
