@@ -1,5 +1,5 @@
 {
-  "count": 5940,
+  "count": 5957,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30963,6 +30963,24 @@
       "path": "articles/2026-12-22-author-cve-2026-156588-trendnet-tew-751dr-upnp-event-handler-os-3286333987.md"
     },
     {
+      "name": "CVE-2026-156591：D-Link DCS-1100／DCS-1130Lのコマンドインジェクション",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-156591",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "影響版はDCS-1100およびDCS-1130Lの1.08.8707と記載。修正版や緩和策はCVE記録に示されていない。攻撃手法が公開済みという記述もCVE記録上の報告で、独立確認ではない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135246821077475447"
+      ],
+      "fetched_at": "2026-12-22T19:48:24.396446+00:00",
+      "path": "articles/2026-12-22-author-cve-2026-156591-d-link-dcs-1100-dcs-1130l-3f5e3f2e8c.md"
+    },
+    {
       "name": "California sues OpenAI over AI agents escaping sandboxes, hacking firms",
       "genre": "article",
       "url": "https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/",
@@ -32368,6 +32386,24 @@
       "path": "articles/2026-11-16-author-dneo-your-parallel-draft-model-needs-better-target-feature-encoding.md"
     },
     {
+      "name": "Data on thousands of Valais public employees stolen in cyberattack",
+      "genre": "article",
+      "url": "https://www.letemps.ch/en/switzerland/valais/data-on-thousands-of-valais-public-employees-stolen-in-cyberattack",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "侵害されたデータの内訳や件数の一部は攻撃者側の主張として報じられており、独立に確認された数値とは限らない。トンネルのシステム分離と封じ込めは会社代表者の説明として紹介されている。記事は具体的な設定手順や技術的な侵入経路を示していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135020531393220650"
+      ],
+      "fetched_at": "2026-12-22T20:02:37.868724+00:00",
+      "path": "articles/2026-12-20-author-data-on-thousands-of-valais-public-employees-stolen-in-cyberattack.md"
+    },
+    {
       "name": "DatalabのIndra OCR初回公開",
       "genre": "article",
       "url": "https://www.datalab.to/blog/indra-ocr",
@@ -32929,6 +32965,24 @@
       ],
       "fetched_at": "2026-12-21T16:28:41.494363+00:00",
       "path": "articles/2026-12-16-author-environment-aware-partial-charges-for-relative-binding-free-energy-calculations.md"
+    },
+    {
+      "name": "Eurostar Breach: Supplier App Intrusion May Expose Customer Data",
+      "genre": "article",
+      "url": "https://breachhistory.com/blog/eurostar-data-breach-december-2026",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "氏名、連絡先、生年月日、予約・旅程情報などの対象カテゴリは記事が二次報道に基づいて記載したもので、Eurostar公式発表では確認できない。公式発表は影響顧客数も示していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135020531393220650"
+      ],
+      "fetched_at": "2026-12-22T20:02:09.034773+00:00",
+      "path": "articles/2026-12-20-author-eurostar-breach-supplier-app-intrusion-may-expose-customer-data.md"
     },
     {
       "name": "Evidence of distillation in AI models' outputs",
@@ -34096,6 +34150,24 @@
       ],
       "fetched_at": "2026-12-21T06:29:59.329975+00:00",
       "path": "articles/2026-12-17-author-geometric-decomposition-of-reasoning-logic-in-latent-spaces.md"
+    },
+    {
+      "name": "GetIDの開発環境への不正アクセスとKYC情報への影響",
+      "genre": "article",
+      "url": "https://gottagamble.com/news/getid-kyc-data-breach-rollbit/",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "影響範囲やRollbit利用者との照合結果は記事中のベンダー通知に基づく説明で、Checkin.comの公開告知は顧客ごとの詳細を個別連絡するとしている。顧客全体の影響件数は不明。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135020531393220650"
+      ],
+      "fetched_at": "2026-12-22T20:02:52.832943+00:00",
+      "path": "articles/2026-12-20-author-getid-kyc.md"
     },
     {
       "name": "GitHub Copilot models deprecated on December 18, 2026",
@@ -35478,6 +35550,24 @@
       ],
       "fetched_at": "2026-12-21T16:21:24.712571+00:00",
       "path": "articles/2026-12-16-author-idpfold2.md"
+    },
+    {
+      "name": "IKEA Singapore customer data exposure involving Yotpo",
+      "genre": "article",
+      "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "侵害の詳細と影響範囲は記事掲載時点で調査中。記事はIKEA Singaporeの説明や当局のコメントを伝えるもので、侵入経路や独立した技術検証の詳細は示していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135020531393220650"
+      ],
+      "fetched_at": "2026-12-22T20:02:21.664607+00:00",
+      "path": "articles/2026-12-20-author-ikea-singapore-customer-data-exposure-involving-yotpo.md"
     },
     {
       "name": "IT之家：ChatGPT SkydiveのWindows対応と期間限定トライアル",
@@ -38969,6 +39059,24 @@
       "path": "articles/2026-12-21-author-openai-voyager-gpt-ada-times-of-india.md"
     },
     {
+      "name": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+      "genre": "article",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "指定されたReuters原記事は取得できず、Reuters記事を転載したInvesting.com掲載ページで本文と日付を照合した。同ページの公開表示は2026-12-20だが、本文のReuters datelineはDec 21。公開日欄はdatelineに基づく。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2134941860196159525"
+      ],
+      "fetched_at": "2026-12-22T19:55:54.079177+00:00",
+      "path": "articles/2026-12-21-author-openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding.md"
+    },
+    {
       "name": "OpenAI introduces Daybreak tools to test web apps and prepare security fixes",
       "genre": "article",
       "url": "https://www.aiaffairs.com/technology/openai-daybreak-red-team-defense-factory-security-tools/",
@@ -39179,6 +39287,25 @@
       ],
       "fetched_at": "2026-12-21T21:25:54.827999+00:00",
       "path": "articles/2026-12-21-author-openai-anthropic.md"
+    },
+    {
+      "name": "OpenPanelのWebhook JavaScriptテンプレートにおけるサンドボックス脱出（GHSA-8vg5-8rxw-wx38）",
+      "genre": "article",
+      "url": "https://github.com/Openpanel-dev/openpanel/security/advisories/GHSA-8vg5-8rxw-wx38",
+      "published": "2026-12-21",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "advisoryには任意コード実行、ファイル書き込み、環境変数の読み取りを行う実証用ペイロードが掲載されている。登録内容では実行用コードを転載しない。 advisoryの投稿者は隔離コンテナで2回再現したと報告しているが、こちらで独立した再現・実用性の確認はしていない。影響バージョンはadvisory上で「< 3.38.0」とされる一方、詳細の試験対象としてv3.32.0とmainのコミット21e87d3が記載されているため、個別環境への適用は対象版を確認すること。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135246644853776634"
+      ],
+      "fetched_at": "2026-12-22T19:57:48.228136+00:00",
+      "path": "articles/2026-12-21-author-openpanel-webhook-javascript-ghsa-8vg5-8rxw-wx38.md"
     },
     {
       "name": "OpenUIで表データの取得をUI生成と分ける",
@@ -39878,6 +40005,24 @@
       "path": "articles/2026-08-14-author-quasar-lowering-the-loss-floor-of-quantization-aware-training-with-loss-aware-re.md"
     },
     {
+      "name": "QilinによるGreater Augusta Utility Districtへの攻撃主張と対応上の確認事項",
+      "genre": "article",
+      "url": "https://qpulse.quasarcybertech.com/news/11338/qilin-ransomware-group-claims-attack-on-greater-augusta-utility-district",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "攻撃の発生は記事内でも未確認とされており、被害組織による確認も記載されていない。対応項目はQPulse記事の提案であり、個別環境での有効性や実施結果は確認されていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135020531393220650"
+      ],
+      "fetched_at": "2026-12-22T20:01:55.942271+00:00",
+      "path": "articles/2026-12-20-author-qilin-greater-augusta-utility-district.md"
+    },
+    {
       "name": "QuadLoom 0.1.0：エージェントによるBlender四角面リトポロジー",
       "genre": "article",
       "url": "https://3dnchu.com/archives/quadloom-0-1-0/",
@@ -40354,6 +40499,24 @@
       "path": "articles/2026-11-10-author-retiring-advanced-and-standard-voice-in-chatgpt.md"
     },
     {
+      "name": "Reuters: Eurostar reports data security incident involving supplier app",
+      "genre": "article",
+      "url": "https://www.reuters.com/technology/eurostar-reports-data-security-incident-involving-supplier-app-2026-12-20/",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Reutersの指定URLは直接取得できず、本文はReuters配信記事の転載で確認しました。転載内容では、影響を受けた顧客には通知済みとされていますが、侵害された情報の詳細や影響件数は確認できません。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135020531393220650"
+      ],
+      "fetched_at": "2026-12-22T20:01:53.579338+00:00",
+      "path": "articles/2026-12-20-author-reuters-eurostar-reports-data-security-incident-involving-supplier-app.md"
+    },
+    {
       "name": "Riley Brown「Claude Fable 5.2でBlender映像を制作した事例」",
       "genre": "article",
       "url": "https://x.com/rileybrown/status/2119902109709537708",
@@ -40712,6 +40875,24 @@
       "path": "articles/2026-12-16-author-scenecompiler-build-less-see-better-for-token-efficient-spatial-reasoning-over-v.md"
     },
     {
+      "name": "Scriptnotes Ep. 239: What is good writing? — Transcript",
+      "genre": "article",
+      "url": "https://johnaugust.com/2016/scriptnotes-ep-239-what-is-good-writing-transcript",
+      "published": "2016-03-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「直前の台詞を入れ替えても返答が成立するなら具体的な手掛かりを加える」というテスト手順は、確認した書き起こしでは明示されていない。記事で確認できるのは、台詞が相手の発言を聞き、処理した反応として感じられるようにするという助言。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902067609457061"
+      ],
+      "fetched_at": "2026-12-22T19:48:58.501006+00:00",
+      "path": "articles/2016-03-03-author-scriptnotes-ep.-239-what-is-good-writing-transcript.md"
+    },
+    {
       "name": "Scriptnotes 第219集文字稿：Aline 的节目首播那集",
       "genre": "article",
       "url": "https://johnaugust.com/2015/scriptnotes-ep-219-the-one-where-alines-show-debuts-transcript",
@@ -40728,6 +40909,22 @@
       ],
       "fetched_at": "2026-12-22T19:41:00.256565+00:00",
       "path": "articles/2015-10-13-author-scriptnotes-219-aline.md"
+    },
+    {
+      "name": "Scriptnotes 第405回「Live at the Ace」トランスクリプト",
+      "genre": "article",
+      "url": "https://johnaugust.com/2019/episode-405-live-at-the-ace-transcript",
+      "published": "2019-06-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902067609457061"
+      ],
+      "fetched_at": "2026-12-22T19:48:46.972276+00:00",
+      "path": "articles/2019-06-21-author-scriptnotes-405-live-at-the-ace.md"
     },
     {
       "name": "Scriptnotes, Ep 370: Two Things at the Same Time — Transcript",
@@ -41253,6 +41450,24 @@
       ],
       "fetched_at": "2026-12-15T00:41:09.434004+00:00",
       "path": "articles/2026-12-11-author-swift-qwen4-35b-a3b.md"
+    },
+    {
+      "name": "Syntax ransomware group lists Bolttech, claiming 450,000+ records",
+      "genre": "article",
+      "url": "https://neononsecurity.com/article/syntax-ransomware-lists-bolttech-global-insurtech",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Syntaxの漏えい主張、34 MB・45万件超という規模、データの真正性・出所・対象範囲は独立確認されておらず、Bolttechによる公表確認も記事では得られていない。記事中の想定被害や提案された対応の有効性も、この資料から実証されたものではない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135020531393220650"
+      ],
+      "fetched_at": "2026-12-22T20:01:35.107484+00:00",
+      "path": "articles/2026-12-20-author-syntax-ransomware-group-lists-bolttech-claiming-450-000-records.md"
     },
     {
       "name": "TASAKIのオンラインストア関連システムへの不正アクセスと情報漏えいのおそれ",
@@ -42983,6 +43198,24 @@
       ],
       "fetched_at": "2026-11-22T04:40:36.298670+00:00",
       "path": "articles/2026-09-10-author-vidu-s2-real-time-interactive-editable-and-spatial-video-generation.md"
+    },
+    {
+      "name": "VulDB: D-Link DAP-2310 1.00_o772 Web Backend ExeShell OS command injection (CVE-2026-156216)",
+      "genre": "article",
+      "url": "https://vuldb.com/vuln/461984",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "VulDBが公開PoCありとする記述は確認できたが、リンク先の助言資料は取得できず、PoCの内容・実用性は未確認。VulDB記事には対策情報がないとある一方、D-LinkはDAP-2310全ハードウェア版をEOL/EOSとして交換を推奨している。CVE-2026-156216に対する個別の修正ファームウェアや影響範囲は確認できていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135017798023913738"
+      ],
+      "fetched_at": "2026-12-22T20:03:00.677579+00:00",
+      "path": "articles/2026-12-19-author-vuldb-d-link-dap-2310-1.00_o772-web-backend-exeshell-os-command-injection-cve-20.md"
     },
     {
       "name": "We Benchmarked Coding Agent Harnesses. Thinking Harder Beat All of Them.",
@@ -45478,6 +45711,22 @@
       "path": "articles/2026-11-04-author-32-app.md"
     },
     {
+      "name": "大和証券「ダイワファンドラップオンライン」不正アクセス・243口座の情報漏えい記事",
+      "genre": "article",
+      "url": "https://news.yahoo.co.jp/articles/48a5e5057bd10da613206e7bb61ce6d6d68628ca",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135020531393220650"
+      ],
+      "fetched_at": "2026-12-22T20:00:56.059554+00:00",
+      "path": "articles/2026-12-21-author-243.md"
+    },
+    {
       "name": "大阪市行政オンラインシステムのメールアドレス流出と利用者向け確認・注意点",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-13-osaka-shi-gyosei-online-system-mail-address-ryushutsu-arara.html",
@@ -46854,6 +47103,24 @@
       ],
       "fetched_at": "2026-12-22T10:28:01.054411+00:00",
       "path": "articles/2026-12-21-author-125-40.md"
+    },
+    {
+      "name": "韓国産業人力公団のNCS・職務能力銀行サイトでの個人情報流出",
+      "genre": "article",
+      "url": "https://www.chosun.com/english/national-en/2026/12/20/JU5VZSVB7RGONFQATLNQQCHTP4/",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公団の発表では事故原因の分析と追加被害の確認が継続中。技術的な侵入経路の詳細や再発防止策は確認できない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135020531393220650"
+      ],
+      "fetched_at": "2026-12-22T20:02:25.854129+00:00",
+      "path": "articles/2026-12-20-author-ncs.md"
     },
     {
       "name": "魔搭社区「魔粒体系」正式上线！",
@@ -118398,6 +118665,37 @@
       "summary": "静的SVGファイルをレンダリングするRustライブラリで、CライブラリおよびCLIとしても利用できます。READMEではSVG 1.1のエッジケースを含む対応を目指し、約1,600件のSVGからPNGへの回帰テストを備えると説明しています。SVG 2対応は作業中です。"
     },
     {
+      "name": "React Loading Skeleton",
+      "genre": "other",
+      "url": "https://github.com/dvtng/react-loading-skeleton",
+      "repo": "dvtng/react-loading-skeleton",
+      "license": "MIT",
+      "stars": 4218,
+      "language": "TypeScript",
+      "created": "2017-06-20",
+      "updated": "2026-03-05",
+      "forks": 163,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4641,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2134937735714730399"
+      ],
+      "fetched_at": "2026-12-22T19:58:19.583298+00:00",
+      "path": "entries/other/dvtng-react-loading-skeleton.md",
+      "summary": "Reactコンポーネント内にローディング状態のスケルトンを表示できます。Skeletonは既定で1行、countで行数を指定でき、SkeletonThemeまたは各コンポーネントのpropsで色、幅、高さ、角丸、アニメーション時間、方向などを設定できます。READMEでは、読み込み中のコンテンツの位置にスケルトンを置き"
+    },
+    {
       "name": "Fred TV (formerly Open TV)",
       "genre": "other",
       "url": "https://github.com/Fredolx/open-tv",
@@ -119580,6 +119878,37 @@
       "fetched_at": "2026-12-05T23:17:46.169093+00:00",
       "path": "entries/other/holyarrs-holyarrs.md",
       "summary": "映画、テレビ番組、音楽のライブラリを閲覧・管理し、作品をリクエストしてダウンロード処理につなぐ自ホスト型アプリ。作者はSonarr、Radarr、Lidarr、Prowlarr、Bazarr、Overseerrの6アプリを置き換える用途を説明している。対応アーキテクチャはamd64、arm64、armv7とREADME"
+    },
+    {
+      "name": "react-spinners",
+      "genre": "other",
+      "url": "https://github.com/davidhu2000/react-spinners",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはReactの対応バージョン、必要な実行環境、peer dependenciesの記載がなく、条件は確認できない。",
+      "repo": "davidhu2000/react-spinners",
+      "stars": 3359,
+      "forks": 283,
+      "open_issues": 17,
+      "size_kb": 18591,
+      "language": "TypeScript",
+      "created": "2017-07-05",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 13,
+      "commits_90d": 33,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2134937735714730399"
+      ],
+      "fetched_at": "2026-12-22T19:58:01.035918+00:00",
+      "path": "entries/other/davidhu2000-react-spinners.md",
+      "summary": "React向けのローディングスピナーを提供する。READMEの例ではClipLoaderにcolor、loading、cssOverride、sizeなどのpropsを指定でき、loadingがfalseの場合は描画されないと説明されている。"
     },
     {
       "name": "Cheetah-Software",
