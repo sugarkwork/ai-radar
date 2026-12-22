@@ -1,5 +1,5 @@
 {
-  "count": 5388,
+  "count": 5396,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9113,6 +9113,37 @@
       "fetched_at": "2026-12-21T21:48:55.553317+00:00",
       "path": "entries/3d-motion/facebookresearch-actionmeshv2.md",
       "summary": "動画からメッシュまたは3D Gaussianのアニメーションを生成できます。動画と既存の3Dアセットを入力して、動画に合わせてそのアセットをアニメーションさせる使い方もREADMEに示されています。"
+    },
+    {
+      "name": "ClothLab 3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/aronhy/clothlab-3d",
+      "repo": "aronhy/clothlab-3d",
+      "license": "unknown",
+      "stars": 100,
+      "language": "JavaScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-21",
+      "forks": 26,
+      "open_issues": 0,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 27,
+      "size_kb": 28569,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135274383191273829"
+      ],
+      "fetched_at": "2026-12-22T08:16:24.026618+00:00",
+      "path": "entries/3d-motion/aronhy-clothlab-3d.md",
+      "summary": "公式READMEは、ブラウザー上で動くリアルタイム3D布物理・ドレープ参照ツールとして紹介しています。布のつまみ操作、留め具の解除、パターンの切り込み、姿勢切替に対応すると作者は説明しています。作者の説明では、PNG、6秒のH.264 MP4、RGB・透明PNG・ControlNet Depth・ControlNet "
     },
     {
       "name": "MOV2RIG",
@@ -26507,6 +26538,24 @@
       "path": "articles/2026-11-07-evan-x.-merz-ai-usage-generates-a-fragile-codebase.md"
     },
     {
+      "name": "AI voice actors sound more human than ever—and they’re ready to hire",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2021/07/09/1028140/ai-voice-actors-sound-human/",
+      "published": "2021-07-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "WellSaid Labsの2モデル構成、学習用音声の量、開発期間に関する記述は記事中の説明であり、今回確認した同社の現行資料では個々の数値や構成を独立に確認できていない。記事の説明として参照すること。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2122424922760724897"
+      ],
+      "fetched_at": "2026-12-22T08:05:25.670122+00:00",
+      "path": "articles/2021-07-09-author-ai-voice-actors-sound-more-human-than-ever-and-they-re-ready-to-hire.md"
+    },
+    {
       "name": "AIからデータの操作が可能に。freee-mcpの始め方・できること",
       "genre": "article",
       "url": "https://tomurazeirishi.com/how-to-get-started-with-freee-mcp-and-what-you-can-do-with-it/",
@@ -26541,6 +26590,22 @@
       ],
       "fetched_at": "2026-12-07T13:30:33.771916+00:00",
       "path": "articles/2026-11-12-author-ai-meta-muse-2.md"
+    },
+    {
+      "name": "AIが「アイス販売を禁止せよ」と言う理由――相関と因果を混同する『AIの罠』",
+      "genre": "article",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news005.html",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135282021156917444"
+      ],
+      "fetched_at": "2026-12-22T08:12:32.549933+00:00",
+      "path": "articles/2026-12-22-author-ai-ai.md"
     },
     {
       "name": "AIが操作する、タスク管理できるWebメーラー｜MCPサーバーとClaude Skillsに対応した Kurage AI Mail",
@@ -35466,6 +35531,24 @@
       "path": "articles/2026-11-27-author-pocketrl-training-a-7b-language-model-with-reinforcement-learning-on-one-rtx-509.md"
     },
     {
+      "name": "Podcast: AI finds its voice",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2021/04/28/1024099/podcast-ai-finds-speech-voice/",
+      "published": "2021-04-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事はProject VoCoの実演として、音声を読み込み、テキストを編集して音声を変える手順を紹介していますが、同記事によればAdobeはこのプロトタイプを公開していません。現在利用できる配布物や、同じ手順の実用性・再現性は確認できていません。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2122424922760724897"
+      ],
+      "fetched_at": "2026-12-22T08:05:16.903383+00:00",
+      "path": "articles/2021-04-28-author-podcast-ai-finds-its-voice.md"
+    },
+    {
       "name": "Porphyre exégète d’Homère: édition, traduction et commentaire des Quaestiones Homericae transmises dans le Vat. gr. 305",
       "genre": "article",
       "url": "https://theses.hal.science/tel-05918309v1",
@@ -38852,6 +38935,24 @@
       "path": "articles/2026-12-18-author-you-can-now-enter-pins-and-api-keys-in-a-secure-form.md"
     },
     {
+      "name": "[MiniMax H3] Emotions",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1ypoud7/minimax_h3_emotions/",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はComfyUIワークフローを変更して使用したと述べていますが、投稿内に変更内容の全詳細はありません。LoRAとlatent upscalerの実用性・再現性は未確認です。生成速度や品質に関する評価は投稿者の報告として扱います。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/aiaicreate/status/2134845921225744756"
+      ],
+      "fetched_at": "2026-12-22T08:04:28.827783+00:00",
+      "path": "articles/2026-12-20-author-minimax-h3-emotions.md"
+    },
+    {
       "name": "[UE5] MaterialのCustomOutputの使い方",
       "genre": "article",
       "url": "https://zenn.dev/kta552/articles/ue-custom-output",
@@ -41484,6 +41585,24 @@
       ],
       "fetched_at": "2026-12-22T03:15:17.760706+00:00",
       "path": "articles/2026-12-22-author-ses-q-a.md"
+    },
+    {
+      "name": "議会記録収集から業務ツール改修まで：行政業務を「Claude」でどこまでこなせるか？　全国12自治体が試した9つの業務",
+      "genre": "article",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "事例の成果は記事・実証企画者による報告であり、個別の手順、成果物、定量的な効果は一部公表されていない。実用性と第三者による再現性は未確認。企画者の一次資料も、試作の一部は実業務環境で未検証としている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135275432186359900"
+      ],
+      "fetched_at": "2026-12-22T08:14:10.972099+00:00",
+      "path": "articles/2026-12-22-author-claude-12-9.md"
     },
     {
       "name": "谨慎使用 Gemini Team：Antigravity Remote Control 风险提醒",
@@ -121530,6 +121649,37 @@
       "summary": "公式READMEは、本作をUnreal Engine 5.9製のオンラインMMOとして紹介しています。37クエスト、6種族、5クラスがあり、パーティー・チャット・ギルドに対応した専用サーバーでのマルチプレイと、ソロプレイが可能と説明されています。READMEによると、ゲーム内にはクエストなどを行うシミュレーション上の冒"
     },
     {
+      "name": "UpdateLock",
+      "genre": "other",
+      "url": "https://github.com/hhht110/UpdateLock",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、今回のリリースではWindows 7、Windows 11、Windows Server 2016で禁止・再起動・復元の全手順を実機検証していない。作者はWindows 10の実行画面を確認したと記載している。重要データをバックアップし、更新のインストール・削除中は操作しないこと。v3.3 EXEは信頼されたAuthenticode証明書で署名されておらず、Windowsで未知の発行元やSmartScreenの警告が表示される場合がある。 GitHub APIでライセンスを確認できていません。",
+      "repo": "hhht110/UpdateLock",
+      "stars": 259,
+      "forks": 23,
+      "open_issues": 0,
+      "size_kb": 297,
+      "language": "C++",
+      "created": "2026-08-15",
+      "updated": "2026-10-11",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122435288085721537"
+      ],
+      "fetched_at": "2026-12-22T08:15:40.488720+00:00",
+      "path": "entries/other/hhht110-updatelock.md",
+      "summary": "公式READMEによると、Windows 7/10/11およびWindows Server 2016向けのネイティブWin32 x86ツール。OSに応じたポリシーや設定を変更してWindows Updateの自動更新を抑制し、保存した元の状態を使って復元する機能を備える。Windows 10では自動更新制御とは別に、W"
+    },
+    {
       "name": "Mecari",
       "genre": "other",
       "url": "https://github.com/google/mecari",
@@ -135273,6 +135423,37 @@
       "fetched_at": "2026-12-22T02:26:54.226082+00:00",
       "path": "entries/rag/rush-db-rushdb.md",
       "summary": "READMEは、JSONなどのデータを型付きレコードとして保存し、グラフ関係検索、ベクトル・全文検索、集計を同じレコード上で行えるデータベースと説明している。また、HTTP、PostgreSQL wire protocol、Bolt、gRPC、MCP経由で接続できるとしている。これらはREADMEの機能説明であり、ここ"
+    },
+    {
+      "name": "webxtract",
+      "genre": "rag",
+      "url": "https://github.com/taehnkim/webxtract",
+      "repo": "taehnkim/webxtract",
+      "license": "MIT",
+      "language": "JavaScript",
+      "created": "2026-12-21",
+      "updated": "2026-12-22",
+      "forks": 12,
+      "open_issues": 0,
+      "commit_cadence": "daily",
+      "size_kb": 2558,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはPythonを「unreleased」と記載する一方でpip導入例も掲載しているため、Pythonパッケージの公開・利用可能性は不明。ベンチマークと速度値は作者掲載の結果で、独立再現は未確認。",
+      "stars": 204,
+      "commits_30d": 38,
+      "commits_90d": 38,
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135283536467038677"
+      ],
+      "fetched_at": "2026-12-22T08:07:45.961480+00:00",
+      "path": "entries/rag/taehnkim-webxtract.md",
+      "summary": "READMEによると、raw HTMLから記事ページかどうかを判定し、タイトル、著者、公開日、本文テキストを抽出する。Node.js、Edge workers、ブラウザーで実行できると作者は説明している。抽出精度と速度の数値はREADME記載の作者評価であり、独立した実測結果ではない。"
     },
     {
       "name": "WeChat Radar",
