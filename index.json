@@ -1,5 +1,5 @@
 {
-  "count": 5999,
+  "count": 6007,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15199,6 +15199,37 @@
       "type": "repo",
       "path": "entries/agent-framework/hkuds-cli-anything.md",
       "summary": "GUI でしか操作できないソフト（GIMP、LibreOffice、Blender、CAD など）を、エージェントが叩ける **CLI として扱えるようにする**。各ソフト向けの「ハーネス」を集めたレジストリ（CLI-Hub）から入れるか、無いものは自分で生成する。"
+    },
+    {
+      "name": "AutoGen",
+      "genre": "agent-framework",
+      "url": "https://github.com/microsoft/autogen",
+      "repo": "microsoft/autogen",
+      "license": "CC-BY-4.0",
+      "stars": 62047,
+      "language": "Python",
+      "created": "2023-08-18",
+      "updated": "2026-11-12",
+      "forks": 9483,
+      "open_issues": 1168,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 148819,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEは本リポジトリがアーカイブ済みで保守終了と明記し、バグ・セキュリティ修正やサポートがなく、本番利用を推奨しないとしている。README内の利用例はPython 3.10以降とOpenAI APIアカウント・APIキーを前提とする。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122628693847634010"
+      ],
+      "fetched_at": "2026-12-22T21:11:21.955230+00:00",
+      "path": "entries/agent-framework/microsoft-autogen.md",
+      "summary": "公式READMEはAutoGenを、自律的に動作したり人と協働したりするマルチエージェントAIアプリケーションを作るためのフレームワークと説明している。AgentToolを使い、数学・化学の専門エージェントをツールとして一般エージェントから利用する例を掲載。Playwright MCPサーバーを使うWeb閲覧エージェン"
     },
     {
       "name": "CrewAI",
@@ -32615,6 +32646,24 @@
       "path": "articles/2026-12-20-author-data-on-thousands-of-valais-public-employees-stolen-in-cyberattack.md"
     },
     {
+      "name": "Databricks AI Index",
+      "genre": "article",
+      "url": "https://developers.databricks.com/ai-index",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Databricksのブログ記事は、オープンウェイトモデルのトークン比率が2026年7月の7.3%から11月に30.9%へ増え、GLM 5.3とDeepSeek V4.1が内部コーディングベンチマークで同率3位・93.1%だったと説明している。一方、投稿にある「GLMシリーズがオープンソースのトークン利用と支出の60%超」「GLM 5.3 Flashが単独で大部分」という数値・比較は、確認した記事本文では裏付けられなかった。ベンチマークはDatabricks社内コードベースのタスクと非公開テストに基づく同社の評価であり、他の利用環境での性能を示す独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122639953381486629"
+      ],
+      "fetched_at": "2026-12-22T21:13:07.895893+00:00",
+      "path": "articles/2026-11-16-author-databricks-ai-index.md"
+    },
+    {
       "name": "DatalabのIndra OCR初回公開",
       "genre": "article",
       "url": "https://www.datalab.to/blog/indra-ocr",
@@ -40906,6 +40955,24 @@
       "path": "articles/2026-12-17-author-run-gemma-4-faster-on-desktop-with-new-litert-accelerators.md"
     },
     {
+      "name": "Running usable 30B and working 120B models on iOS—plus Kokoro TTS and Whisper STT over a local OpenAI-compatible API",
+      "genre": "article",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1xxoabt/running_usable_30b_and_working_120b_models_on",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値、iOSのメモリ上限、プライバシー、API互換性などは投稿者またはリンク先の説明で、独立検証は確認できていない。投稿時点ではApp Store審査中と記載されているため、提供状況も投稿時点の情報。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122632599331836222"
+      ],
+      "fetched_at": "2026-12-22T21:17:23.176592+00:00",
+      "path": "articles/2026-11-16-author-running-usable-30b-and-working-120b-models-on-ios-plus-kokoro-tts-and-whisper-st.md"
+    },
+    {
       "name": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.31107",
@@ -45908,6 +45975,22 @@
       ],
       "fetched_at": "2026-12-10T00:33:24.657972+00:00",
       "path": "articles/2026-12-10-author-16c96002.md"
+    },
+    {
+      "name": "北京でロボットのコーヒーを注文。9元の一杯はどこから出てくる？",
+      "genre": "article",
+      "url": "https://robot.digirise.ai/ja/experience/beijing-robot-coffee",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/masahirochaen/status/2135294100769554547"
+      ],
+      "fetched_at": "2026-12-22T21:18:14.896489+00:00",
+      "path": "articles/2026-12-21-author-9.md"
     },
     {
       "name": "北京のAI産業とGalbot G1の店舗導入を報じる記事",
@@ -111067,6 +111150,37 @@
       "summary": "π₀、π₀-FAST、π₀.₅のベースモデルと、DROID・ALOHA・LIBEROなど向けの調整済みチェックポイントを提供。推論や独自データでの追加学習に利用できると作者は説明している。π₀.₅の学習・推論はflow matching headのみ対応。"
     },
     {
+      "name": "Camoucat（旧称 Camoufox）",
+      "genre": "other",
+      "url": "https://github.com/daijro/camoucat",
+      "repo": "daijro/camoucat",
+      "license": "MPL-2.0",
+      "stars": 15026,
+      "language": "C",
+      "created": "2024-07-26",
+      "updated": "2026-12-22",
+      "forks": 1359,
+      "open_issues": 95,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 650248,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿が述べるFirefoxベースであること、環境のカスタマイズ、複雑なウェブページとの互換性向上は、確認できたREADME本文では裏付けられない。具体的な実行手順、依存関係、実行条件もこの本文からは確認できない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135369012028518802"
+      ],
+      "fetched_at": "2026-12-22T21:15:55.864834+00:00",
+      "path": "entries/other/daijro-camoucat.md",
+      "summary": "公式READMEはCamoucatを、ウェブスクレイピングとAIエージェント向けのオープンソースのアンチ検出ブラウザーと説明している。元投稿にあるFirefoxベース、環境のカスタマイズ、複雑なページとの互換性向上は、このREADME本文では確認できない。"
+    },
+    {
       "name": "Konva",
       "genre": "other",
       "url": "https://github.com/konvajs/konva",
@@ -111559,6 +111673,37 @@
       "fetched_at": "2026-11-20T03:10:47.698362+00:00",
       "path": "entries/other/jackyzha0-quartz.md",
       "summary": "デジタルガーデンやノートをウェブサイトとして公開するためのツール群です。"
+    },
+    {
+      "name": "SeleniumBase",
+      "genre": "other",
+      "url": "https://github.com/seleniumbase/SeleniumBase",
+      "repo": "seleniumbase/SeleniumBase",
+      "license": "MIT",
+      "stars": 13343,
+      "language": "Python",
+      "created": "2014-03-04",
+      "updated": "2026-12-19",
+      "forks": 1616,
+      "open_issues": 13,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 15710,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135369012028518802"
+      ],
+      "fetched_at": "2026-12-22T21:15:04.110298+00:00",
+      "path": "entries/other/seleniumbase-seleniumbase.md",
+      "summary": "公式READMEは、SeleniumBaseをPythonとpytestを用いるブラウザー自動化・テスト用フレームワークと説明し、Webクローリング、テスト、スクレイピング、ステルス機能を挙げている。README掲載例ではsb_cdp.Chrome()でブラウザーを起動し、goto、type、click、solve_c"
     },
     {
       "name": "Self-hosted LiveSync",
@@ -121004,6 +121149,37 @@
       "fetched_at": "2026-12-22T17:00:58.282736+00:00",
       "path": "entries/other/prs-eth-marigold.md",
       "summary": "単眼RGB画像から密な深度マップを推定するComputer Vision手法。公式READMEは、Stable Diffusionなどの事前学習済み潜在拡散モデルを画像解析向けに適応する手法と説明している。後続版では表面法線推定や画像のintrinsic decompositionにも対応すると記載されている。"
+    },
+    {
+      "name": "OPPO Pad Mini macOS Release",
+      "genre": "other",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "repo": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの導入手順リンク先の本文は今回の入力に含まれず、手順の詳細、実用性、再現性は未確認。READMEに列挙された機能・性能・互換性は独立検証されていない。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "stars": 3275,
+      "forks": 491,
+      "open_issues": 18,
+      "size_kb": 56755,
+      "language": "C++",
+      "created": "2026-12-16",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2135214241770619166"
+      ],
+      "fetched_at": "2026-12-22T21:11:27.967276+00:00",
+      "path": "entries/other/guangyiding-oppo-pad-mini-macos-release.md",
+      "summary": "READMEは、OPPO Pad Mini (OPD2515) 上でmacOSを起動するプロジェクトとして説明し、ゼロ書き込みのメモリ起動やAndroidとのデュアルブートを案内している。タッチ、スタイラス、画面回転などの対応もREADME上の作者の説明であり、独立確認はしていない。"
     },
     {
       "name": "麦田（麦田发布助手と連携する自媒体向け配信・分析ワークスペース）",
@@ -165759,6 +165935,24 @@
       "fetched_at": "2026-11-09T14:21:50Z",
       "path": "links/video-gen/ffmpeg.org-ffmpeg.md",
       "summary": "動画・音声の録画、変換、ストリーミングを行うクロスプラットフォームのツール群。投稿の CGI スタックでは、完成した映像を 16:9・9:16・1:1 などの納品フォーマットに変換する『DELIVER』工程を担う。"
+    },
+    {
+      "name": "Face Motion v1.0 for MiniMax H3: mesh guide and prompt setup",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Alissonerdx/Minimax-H3-ComfyUI/blob/main/docs/face-motion.md",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の疑問にあるMMH3 Imageとの互換性は、この記事では確認できません。記事の手順はMiniMax H3 Ref2VA向けであり、MMH3 Imageでの動作や実用性は未確認です。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/SlipperyGem/status/2135152218009739644"
+      ],
+      "fetched_at": "2026-12-22T21:14:43.321875+00:00",
+      "path": "articles/2026-12-21-author-face-motion-v1.0-for-minimax-h3-mesh-guide-and-prompt-setup.md"
     },
     {
       "name": "GPT-6.3 Astra＋Blender＋HappyWanで一鏡到底動画を作る手順",
