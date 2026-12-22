@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 5518 件 — リポジトリ 3842, リンク集 190, モデル 370, 記事 1099, プロンプト 17 / ⚑ 要確認 4796 件
+収録 5523 件 — リポジトリ 3846, リンク集 190, モデル 370, 記事 1100, プロンプト 17 / ⚑ 要確認 4801 件
 
-## リポジトリ（3842）
+## リポジトリ（3846）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1167,7 +1167,7 @@
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-22 | MIT |
 | [meow](entries/other/sachinyadavaug20-meow.md) ⚑ | 0 | 0 | 毎日 | 92 | 2026-12-19 | 2026-12-20 | 2026-12-22 | MIT |
 
-### コーディングエージェント（552）
+### コーディングエージェント（553）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1613,6 +1613,7 @@
 | [Three Agent Skills](entries/coding-agent/emalorenzo-three-agent-skills.md) ⚑ | 86 | 10 | 停滞 | 0 | 2026-01-28 | 2026-12-21 | 2026-12-22 | unknown |
 | [wobnimo](entries/coding-agent/pouryaak-wobnimo.md) ⚑ | 86 | 10 | 月次 | 3 | 2026-11-07 | 2026-11-25 | 2026-12-22 | MIT |
 | [Pi Coding Agent Action](entries/coding-agent/shaftoe-pi-coding-agent-action.md) ⚑ | 83 | 27 | 毎日 | 31 | 2026-12-20 | 2026-12-21 | 2026-12-22 | MIT |
+| [OpenDevv](entries/coding-agent/autonomops-opendevv.md) ⚑ | 82 | 30 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-22 | unknown |
 | [Terminal-RSI](entries/coding-agent/jyyang26-terminal-rsi.md) ⚑ | 82 | 18 | 月次 | 1 | 2026-10-25 | 2026-11-23 | 2026-12-22 | Apache-2.0 |
 | [loom-skills](entries/coding-agent/loom-fun-loom-skills.md) ⚑ | 80 | 17 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-22 | MIT |
 | [Talking Explainer](entries/coding-agent/brewed-ops-talking-explainer.md) ⚑ | 78 | 20 | 月次 | 2 | 2026-11-02 | 2026-11-22 | 2026-12-22 | unknown |
@@ -1724,7 +1725,7 @@
 | [mstack](entries/coding-agent/mubeda-mstack.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-18 | 2026-12-20 | 2026-12-22 | Apache-2.0 |
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-22 | MIT |
 
-### エージェント基盤・スキル集（391）
+### エージェント基盤・スキル集（392）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2113,6 +2114,7 @@
 | [BeatCMO](entries/agent-framework/beatapi-beatcmo.md) ⚑ | 11 | 0 | 月次 | 2 | 2026-11-27 | 2026-11-29 | 2026-12-22 | MIT |
 | [ArcDirector](entries/agent-framework/danielsig-arcdirector.md) ⚑ | 7 | 3 | 月次 | 3 | 2026-12-19 | 2026-12-21 | 2026-12-22 | MIT |
 | [Qnow](entries/agent-framework/chengus-qnow.md) ⚑ | 4 | 0 | 毎日 | 22 | 2026-12-11 | 2026-12-21 | 2026-12-22 | unknown |
+| [Agent Command](entries/agent-framework/agent-command-agent-command.md) ⚑ | 3 | 1 | 停滞 | 0 | 2026-11-19 | 2026-12-22 | 2026-12-22 | AGPL-3.0 |
 | [Muse 连接QQ skill](entries/agent-framework/awe0io-muse-qq-skills.md) ⚑ | 3 | 0 | 停滞 | 0 | 2026-11-16 | 2026-12-21 | 2026-12-22 | unknown |
 | [Neutron Email Triage](entries/agent-framework/geneonosis-neutron-email-triage.md) ⚑ | 3 | 1 | 月次 | 0 | 2026-10-29 | 2026-12-21 | 2026-12-22 | MIT |
 | [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) ⚑ | 2 | 1 | 週次 | 4 | 2026-11-19 | 2026-11-23 | 2026-12-22 | unknown |
@@ -2120,7 +2122,7 @@
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-22 | MIT |
 | [typryx](entries/agent-framework/taipanbox-typryx.md) ⚑ | 0 | 0 | 毎日 | 22 | 2026-12-20 | 2026-12-21 | 2026-12-22 | Apache-2.0 |
 
-### 3D・モーション（381）
+### 3D・モーション（382）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2349,6 +2351,7 @@
 | [Mixamo LLM Mocap](entries/3d-motion/squall01337-mixamo-llm-mocap.md) ⚑ | 481 | 94 | 月次 | 0 | 2026-09-26 | 2026-12-06 | 2026-12-22 | unknown |
 | [open-3d-skills](entries/3d-motion/moh4696-open-3d-skills.md) | 480 | 61 | 週次 | 4 | 2026-11-09 | 2026-11-23 | 2026-12-22 | MIT |
 | [Cinematic City](entries/3d-motion/prithvi-web-cinematic-city-blender.md) ⚑ | 475 | 41 | 週次 | 5 | 2026-12-16 | 2026-12-21 | 2026-12-22 | MIT |
+| [MotionLCM](entries/3d-motion/dai-wenxun-motionlcm.md) ⚑ | 469 | 19 | 月次 | 0 | 2026-09-23 | 2026-12-22 | 2026-12-22 | unknown |
 | [PSHuman](entries/3d-motion/penghtyx-pshuman.md) | 467 | 35 | 停滞 | 0 | 2024-12-11 | 2026-11-24 | 2026-12-22 | MIT |
 | [Real2Sim-Anything](entries/3d-motion/ucwxb-real2sim-anything.md) ⚑ | 466 | 1 | 週次 | 17 | 2026-12-15 | 2026-12-21 | 2026-12-22 | Apache-2.0 |
 | [NeRFactor](entries/3d-motion/google-nerfactor.md) ⚑ | 451 | 57 | 停滞 | 0 | 2023-04-30 | 2026-12-21 | 2026-12-22 | Apache-2.0 |
@@ -3011,7 +3014,7 @@
 | [inferencekit-engines](entries/model-serving/kittenml-inferencekit-engines.md) ⚑ | 0 | 1 | 月次 | 2 | 2026-11-24 | 2026-12-12 | 2026-12-22 | Apache-2.0 |
 | [llama.cpp（topppg fork）](entries/model-serving/topppg-llama.cpp.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-12-01 | 2026-12-22 | 2026-12-22 | MIT |
 
-### MCPサーバー（147）
+### MCPサーバー（148）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3082,6 +3085,7 @@
 | [pretrain-index](entries/mcp-server/sudhendra-pretrain-index.md) ⚑ | 1,064 | 299 | 毎日 | 42 | 2026-12-21 | 2026-12-21 | 2026-12-22 | unknown |
 | [comfyui-mcp](entries/mcp-server/artokun-comfyui-mcp.md) ⚑ | 946 | 151 | 毎日 | 20 | 2026-11-19 | 2026-11-22 | 2026-12-22 | MIT |
 | [ExcelMcp（本物のExcelをCOM経由でAIに操作させるMCPサーバ／CLI）](entries/mcp-server/sbroenne-mcp-server-excel.md) | 935 | 119 | 毎日 | 83 | 2026-11-23 | 2026-11-23 | 2026-12-22 | MIT |
+| [Godot MCP Native](entries/mcp-server/yurineko73-godot-mcp-native.md) ⚑ | 911 | 77 | 週次 | 6 | 2026-12-22 | 2026-12-22 | 2026-12-22 | MIT |
 | [GemBridge](entries/mcp-server/mingzi206-gh-gembridge.md) ⚑ | 786 | 83 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-22 | MIT |
 | [Kelvin](entries/mcp-server/hridaya423-kelvin.md) ⚑ | 782 | 70 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-22 | GPL-3.0 |
 | [Open Reality](entries/mcp-server/reality-opened-openreality.md) ⚑ | 711 | 13 | 月次 | 0 | 2026-11-18 | 2026-12-21 | 2026-12-22 | BSD-2-Clause |
@@ -5217,9 +5221,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1099）
+## 記事（1100）
 
-### 記事（937）
+### 記事（938）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -5253,6 +5257,7 @@
 - **[AI text-to-speech programs could “unlearn” how to imitate certain people](articles/2025-07-15-author-ai-text-to-speech-programs-could-unlearn-how-to-imitate-certain-people.md)** ⚑
 - **[AI usage generates a fragile codebase](articles/2026-11-07-evan-x.-merz-ai-usage-generates-a-fragile-codebase.md)** ⚑  Evan X. Merz
 - **[AI voice actors sound more human than ever—and they’re ready to hire](articles/2021-07-09-author-ai-voice-actors-sound-more-human-than-ever-and-they-re-ready-to-hire.md)** ⚑
+- **[AI 答得不对味？从 Prompt 到记忆，6 招教你调好它](articles/2026-12-19-author-ai-prompt-6.md)** ⚑
 - **[AIからデータの操作が可能に。freee-mcpの始め方・できること](articles/2026-03-30-author-ai-freee-mcp.md)** ⚑
 - **[AIが“ダチ”になった。Meta「Muse」と過ごした2週間](articles/2026-11-12-author-ai-meta-muse-2.md)** ⚑
 - **[AIが「アイス販売を禁止せよ」と言う理由――相関と因果を混同する『AIの罠』](articles/2026-12-22-author-ai-ai.md)**
@@ -6566,6 +6571,7 @@
 - [Procedura](entries/3d-motion/spatiaos-procedura.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [Mixamo LLM Mocap](entries/3d-motion/squall01337-mixamo-llm-mocap.md) — unverified / READMEに記載された機能・品質の説明は作者の主張で、独立した動作確認や実用性の確認はしていない。 GitHub APIでライセンスを確認できていません。
 - [Cinematic City](entries/3d-motion/prithvi-web-cinematic-city-blender.md) — unverified / READMEではコマンドのテストはMacのみ。Windowsでのソース生成は未確認。生成時間や映像の品質は作者の報告。
+- [MotionLCM](entries/3d-motion/dai-wenxun-motionlcm.md) — unverified / READMEの記載に基づく登録で、実用性・再現性は未確認。READMEはPython 3.10.12、PyTorch 1.13.1でテストしたと記載し、元の環境はRTX 3090としている。より新しいGPUではPyTorch/CUDA更新が必要な場合がある。 GitHub APIでライセンスを確認できていません。
 - [Real2Sim-Anything](entries/3d-motion/ucwxb-real2sim-anything.md) — unverified / モデルAPIの料金、無料枠、利用上限はREADMEに記載がありません。モデルAPIを使う場合のプロバイダー固有の条件も未確認です。
 - [NeRFactor](entries/3d-motion/google-nerfactor.md) — unverified / READMEはGoogleの公式サポート対象外と明記。詳細な実行手順と依存バージョンは参照先ファイルの確認が必要。
 - [FLiTo](entries/3d-motion/apple-aiml-research-ml-flito.md) — unverified / 作者報告の速度は入力画像から3D Gaussianへの変換に限り、背景除去と保存を含まない。人物・動物の品質は汎用物体より低いと作者が説明している。ライセンスは取得済みメタデータでは不明。PBRメッシュは開発中のプレビュー。 GitHub APIでライセンスを確認できていません。
@@ -7070,6 +7076,7 @@
 - [BeatCMO](entries/agent-framework/beatapi-beatcmo.md) — unverified / 一次資料で未確認: 有効性。
 - [ArcDirector](entries/agent-framework/danielsig-arcdirector.md) — unverified / LM Studioを使う場合はNode.js 20以上、pnpm、チャットモデルを取得済みのLM Studioが必要とREADMEに記載。ブラウザー内でモデルを動かす代替経路はWebGPUを必要とする。READMEの実行例にあるゲームURLは入力資料で非公開化されており、開けるURLを確認できない。
 - [Qnow](entries/agent-framework/chengus-qnow.md) — unverified / README記載の性能値・改善効果は作者の報告であり、独立検証していない。対象版のライセンスはGitHub API上で不明。 GitHub APIでライセンスを確認できていません。
+- [Agent Command](entries/agent-framework/agent-command-agent-command.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Muse 连接QQ skill](entries/agent-framework/awe0io-muse-qq-skills.md) — unverified / GitHub READMEはリポジトリ名のみで、skillの内容、依存関係、実行条件、ライセンス、実用性・再現性は確認できていない。投稿にある「数分で完了」などの説明は作者の主張であり、独立検証ではない。 GitHub APIでライセンスを確認できていません。
 - [Neutron Email Triage](entries/agent-framework/geneonosis-neutron-email-triage.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [Terrarium Examples](entries/agent-framework/terrarium-sh-terrarium_examples.md) — unverified / 個々の設定例の内容や利用条件は、提供されたREADMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。
@@ -7126,6 +7133,7 @@
 - [AI text-to-speech programs could “unlearn” how to imitate certain people](articles/2025-07-15-author-ai-text-to-speech-programs-could-unlearn-how-to-imitate-certain-people.md) — unverified / 効果の記述は研究チームの論文・デモに基づくもので、独立した再現確認ではない。評価は研究で使用したモデル・データセットの条件に限られる。
 - [AI usage generates a fragile codebase](articles/2026-11-07-evan-x.-merz-ai-usage-generates-a-fragile-codebase.md) — unverified / AI利用と障害増加・復旧遅延の因果関係や一般化可能性は未確認。著者の経験と見解に基づく。
 - [AI voice actors sound more human than ever—and they’re ready to hire](articles/2021-07-09-author-ai-voice-actors-sound-more-human-than-ever-and-they-re-ready-to-hire.md) — unverified / WellSaid Labsの2モデル構成、学習用音声の量、開発期間に関する記述は記事中の説明であり、今回確認した同社の現行資料では個々の数値や構成を独立に確認できていない。記事の説明として参照すること。
+- [AI 答得不对味？从 Prompt 到记忆，6 招教你调好它](articles/2026-12-19-author-ai-prompt-6.md) — unverified / 記事本文で確認できるのは著者の説明と報告であり、手順の実用性・再現性や、著者が述べる実験結果は独立検証されていない。
 - [AIからデータの操作が可能に。freee-mcpの始め方・できること](articles/2026-03-30-author-ai-freee-mcp.md) — unverified / 記事は2026年3月30日時点の手順を説明している。現在のClaude.ai画面やfreee-mcpの提供内容との一致、および実用・再現性は未確認。
 - [AIが“ダチ”になった。Meta「Muse」と過ごした2週間](articles/2026-11-12-author-ai-meta-muse-2.md) — unverified / 記事に記された利用手順・機能・効果は筆者の利用報告であり、独立した動作確認や再現性の検証は未実施。利用条件や機能の現状も別途確認していない。
 - [AIが操作する、タスク管理できるWebメーラー｜MCPサーバーとClaude Skillsに対応した Kurage AI Mail](articles/2026-12-07-author-ai-web-mcp-claude-skills-kurage-ai-mail.md) — unverified / 記事に記載された機能、導入条件、送信確認の挙動は著者の説明です。独立した実機検証や再現性は未確認です。
@@ -8279,6 +8287,7 @@
 - [Three Agent Skills](entries/coding-agent/emalorenzo-three-agent-skills.md) — unverified / 確認結果（公式READMEとの相違）: 元投稿は three-best-practices を「120+ rules」とするが、READMEは「100+ rules across 17 categories」と記載している。本文ではREADMEの表記を採用。 元投稿は three-best-practices を「120+ rules」と紹介しているが、READMEの記載は「100+ rules across 17 categories」。READMEの数値に合わせて記載した。READMEにない実行環境や各ルールの実用性は未確認。 GitHub APIでライセンスを確認できていません。
 - [wobnimo](entries/coding-agent/pouryaak-wobnimo.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Pi Coding Agent Action](entries/coding-agent/shaftoe-pi-coding-agent-action.md) — unverified / 一次資料で未確認: 実行条件。
+- [OpenDevv](entries/coding-agent/autonomops-opendevv.md) — unverified / READMEはデモでシミュレートされたモデル応答とプルリクエストを使用すると明記している。ライセンスは取得済みの資料から確認できない。 GitHub APIでライセンスを確認できていません。
 - [Terminal-RSI](entries/coding-agent/jyyang26-terminal-rsi.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [loom-skills](entries/coding-agent/loom-fun-loom-skills.md) — unverified / READMEは50超のモデルカードがllama.cppのベースラインを改善したと述べていますが、その性能主張は独立に確認していません。記載の手順の実用性・再現性も未確認です。
 - [Talking Explainer](entries/coding-agent/brewed-ops-talking-explainer.md) — unverified / READMEは「任意の言語を指定できる」と述べていますが、対応言語の個別確認や日本語での動作確認は示されていません。ライセンスは取得済みのリポジトリ情報で不明です。 GitHub APIでライセンスを確認できていません。
@@ -9030,6 +9039,7 @@
 - [EngineWire](entries/mcp-server/chir24-unreal_mcp.md) — unverified / 確認結果（公式READMEとの相違）: 投稿の安定版UE対応範囲は5.0〜5.8だが、READMEはUE 5.0〜5.9と記載。投稿の記述とREADMEの版・時点の対応は確定できない。 投稿では安定版の対応範囲をUE 5.0〜5.8としていますが、READMEはUE 5.0〜5.9と記載しています。READMEではstable release 0.6.0と説明されているため、投稿の対象バージョンまたは対応範囲は確定できません。投稿の「400超」はREADMEの0.6.0の453 capabilitiesと矛盾しませんが、READMEはdevの全体を750超とも記載しており、版による差があります。
 - [pretrain-index](entries/mcp-server/sudhendra-pretrain-index.md) — unverified / 収録件数、出典の検証状況、性能や実用性はREADME上のプロジェクト側の説明であり、独立には確認していない。 GitHub APIでライセンスを確認できていません。
 - [comfyui-mcp](entries/mcp-server/artokun-comfyui-mcp.md) — unverified / 一次資料で未確認: 技術背景・有効性。
+- [Godot MCP Native](entries/mcp-server/yurineko73-godot-mcp-native.md) — unverified / 確認結果（公式READMEとの相違）: 投稿のツール数155に対し、公式READMEは158（コア30＋追加128）と記載。 元投稿はツール数を155としていますが、確認したREADMEは158（コア30＋追加128）と記載しています。投稿の主張するコンテキスト消費の削減効果は独立検証されていません。
 - [GemBridge](entries/mcp-server/mingzi206-gh-gembridge.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は `uvx --refresh gembridge up` の一行で起動し設定不要と説明する一方、READMEのQuickstartは `uvx gembridge up` とし、クラウドクライアント接続にはHTTPSエンドポイントが必要としている。投稿コマンドや設定不要の適用条件はREADMEで確認できない。 投稿は `uvx --refresh gembridge up` の一行で使えると述べるが、READMEのQuickstartでは `uvx gembridge up` に加えてクラウドクライアント向けHTTPSエンドポイントが必要とされる。投稿のコマンドと「設定不要」という説明の対象条件は確認できない。実用性・再現性は未確認。
 - [Kelvin](entries/mcp-server/hridaya423-kelvin.md) — unverified / ベータ版はKiCadファイルを読み書きし、両エディタで違反判定が異なる場合があるとREADMEが注意しています。プロジェクトのコピーで試し、製造前に差分を確認してください。
 - [Open Reality](entries/mcp-server/reality-opened-openreality.md) — unverified / 確認結果（公式READMEとの相違）: 投稿本文はMCPツール数を42としている。README内でもUtilities表とリポジトリ索引は42とする一方、バッジと技術詳細図は41としており、数が一致しない。 MCPツール数はREADME内で41と42の両方が記載されており、確定できない。

@@ -1,5 +1,5 @@
 {
-  "count": 5518,
+  "count": 5523,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7151,6 +7151,37 @@
       "fetched_at": "2026-12-21T14:47:52.084328+00:00",
       "path": "entries/3d-motion/prithvi-web-cinematic-city-blender.md",
       "summary": "Blenderの都市シーンをコードから組み立てる。READMEには完成シーン、映像、15章のガイド、独自のショット制作に使うClaude Codeスキルへの案内がある。"
+    },
+    {
+      "name": "MotionLCM",
+      "genre": "3d-motion",
+      "url": "https://github.com/Dai-Wenxun/MotionLCM",
+      "repo": "Dai-Wenxun/MotionLCM",
+      "license": "unknown",
+      "stars": 469,
+      "language": "Python",
+      "created": "2024-04-06",
+      "updated": "2026-09-23",
+      "forks": 19,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 6546,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく登録で、実用性・再現性は未確認。READMEはPython 3.10.12、PyTorch 1.13.1でテストしたと記載し、元の環境はRTX 3090としている。より新しいGPUではPyTorch/CUDA更新が必要な場合がある。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134166851764514836"
+      ],
+      "fetched_at": "2026-12-22T11:20:28.654965+00:00",
+      "path": "entries/3d-motion/dai-wenxun-motionlcm.md",
+      "summary": "公式READMEは、テキストと制御信号を使った人体動作生成、動作再構成、テキストから動作への生成、動作制御を案内している。MotionLCMは潜在表現上のMotion ControlNetと初期動作による制御を用いると説明されている。READMEのデモ例には、HumanML3Dテストデータの軌跡を使う制御がある。"
     },
     {
       "name": "PSHuman",
@@ -25717,6 +25748,37 @@
       "summary": "READMEによると、Apple Silicon上でMoEモデルの非アクティブな専門家重みとPLE n-gram行をNVMe SSDから読み込み、設定可能な常駐RAM予算で推論する。CLI実行、TUIによるルーティング・キャッシュ・SSD読み込み状況の表示、JSONLトレース記録、OpenAI互換ローカルサーバーを案内"
     },
     {
+      "name": "Agent Command",
+      "genre": "agent-framework",
+      "url": "https://github.com/agent-command/agent-command",
+      "repo": "agent-command/agent-command",
+      "license": "AGPL-3.0",
+      "stars": 3,
+      "language": "TypeScript",
+      "created": "2026-11-14",
+      "updated": "2026-11-19",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 90603,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122511550820806940"
+      ],
+      "fetched_at": "2026-12-22T11:33:36.452453+00:00",
+      "path": "entries/agent-framework/agent-command-agent-command.md",
+      "summary": "作者のREADMEによると、Agent Commandはブラウザー上で遊ぶ、4層のリアルタイムストラテジーゲームです。組み込みボットや独自のAIエージェントを指揮役として接続でき、READMEでは決定論的な20 Hzシミュレーションと対称な陣営ローテーションをエージェントのベンチマーク用途として紹介しています。これらは"
+    },
+    {
       "name": "Muse 连接QQ skill",
       "genre": "agent-framework",
       "url": "https://github.com/awe0io/muse-qq-skills",
@@ -27231,6 +27293,24 @@
       ],
       "fetched_at": "2026-12-22T08:05:25.670122+00:00",
       "path": "articles/2021-07-09-author-ai-voice-actors-sound-more-human-than-ever-and-they-re-ready-to-hire.md"
+    },
+    {
+      "name": "AI 答得不对味？从 Prompt 到记忆，6 招教你调好它",
+      "genre": "article",
+      "url": "https://x.com/i/article/2134089878812155904",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文で確認できるのは著者の説明と報告であり、手順の実用性・再現性や、著者が述べる実験結果は独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ClorisSignal/status/2134162071193551017"
+      ],
+      "fetched_at": "2026-12-22T11:33:12.889877+00:00",
+      "path": "articles/2026-12-19-author-ai-prompt-6.md"
     },
     {
       "name": "AIからデータの操作が可能に。freee-mcpの始め方・できること",
@@ -57350,6 +57430,37 @@
       "summary": "Pi coding agentをGitHub、Codeberg、セルフホストのForgejoなど、GitHub互換APIとCI/CD環境変数を提供するプラットフォームのワークフローに組み込める。IssueやPRへのコメントを契機にした支援、自動レビュー、定期メンテナンス、セッション共有などをREADMEで用途として挙げ"
     },
     {
+      "name": "OpenDevv",
+      "genre": "coding-agent",
+      "url": "https://github.com/AutonomOps/OpenDevv",
+      "repo": "AutonomOps/OpenDevv",
+      "license": "unknown",
+      "stars": 82,
+      "language": "TypeScript",
+      "created": "2026-12-15",
+      "updated": "2026-12-22",
+      "forks": 30,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 279594,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはデモでシミュレートされたモデル応答とプルリクエストを使用すると明記している。ライセンスは取得済みの資料から確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2134163559085183385"
+      ],
+      "fetched_at": "2026-12-22T11:33:06.088052+00:00",
+      "path": "entries/coding-agent/autonomops-opendevv.md",
+      "summary": "READMEの説明では、コードグラフを使ったコード探索、AIによるコード編集支援、変更の確認、プルリクエストレビューを一つのワークスペースで扱う。ChromeとElectronで動作するとしている。モデル応答やPRを含むデモはシミュレーションを使用する。"
+    },
+    {
       "name": "Terminal-RSI",
       "genre": "coding-agent",
       "url": "https://github.com/jyyang26/Terminal-RSI",
@@ -82524,6 +82635,37 @@
       "commits_90d": 100,
       "path": "entries/mcp-server/sbroenne-mcp-server-excel.md",
       "summary": "ファイルを読むだけのツールとは違い、**実際の Excel アプリケーションを公式の COM API 経由で操作する**。だから Power Query の更新、数式の再計算、DAX の評価、VBA の実行、Python in Excel（=PY()）まで動き、ピボットテーブルや条件付き書式も壊さずに保てる"
+    },
+    {
+      "name": "Godot MCP Native",
+      "genre": "mcp-server",
+      "url": "https://github.com/yurineko73/Godot-MCP-Native",
+      "repo": "yurineko73/Godot-MCP-Native",
+      "license": "MIT",
+      "stars": 911,
+      "language": "GDScript",
+      "created": "2026-05-04",
+      "updated": "2026-12-22",
+      "forks": 77,
+      "open_issues": 12,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 2954,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿のツール数155に対し、公式READMEは158（コア30＋追加128）と記載。 元投稿はツール数を155としていますが、確認したREADMEは158（コア30＋追加128）と記載しています。投稿の主張するコンテキスト消費の削減効果は独立検証されていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2134173768000197031"
+      ],
+      "fetched_at": "2026-12-22T11:27:49.575967+00:00",
+      "path": "entries/mcp-server/yurineko73-godot-mcp-native.md",
+      "summary": "公式READMEによると、Godot内で動作するMCPプラグインを通じ、AIアシスタントからスクリプト、シーン、ノード、リソースの読み取り・変更ができる。READMEはノードや信号、GDScript/C#、シーン、デバッグ、プロジェクト設定などのツールを挙げている。gdmcp CLIはドメイン別コマンドと追加ツールのオ"
     },
     {
       "name": "GemBridge",
