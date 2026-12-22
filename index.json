@@ -1,5 +1,5 @@
 {
-  "count": 6088,
+  "count": 6112,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1581,6 +1581,37 @@
       "summary": "React Nativeからプラットフォーム標準のタッチ・ジェスチャー機能を宣言的APIで利用できる。READMEによると、ジェスチャーはJS responderではなくUIスレッドで認識・追跡される。"
     },
     {
+      "name": "3D Force-Directed Graph",
+      "genre": "3d-motion",
+      "url": "https://github.com/vasturiano/3d-force-graph",
+      "repo": "vasturiano/3d-force-graph",
+      "license": "MIT",
+      "stars": 6702,
+      "language": "HTML",
+      "created": "2017-02-27",
+      "updated": "2026-12-22",
+      "forks": 1048,
+      "open_issues": 249,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 26,
+      "size_kb": 3088,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135370018967683307"
+      ],
+      "fetched_at": "2026-12-22T23:19:32.378594+00:00",
+      "path": "entries/3d-motion/vasturiano-3d-force-graph.md",
+      "summary": "力学ベースのレイアウトでグラフ構造を3次元空間に表示するWebコンポーネント。READMEには方向付きリンク、画像・HTML・テキストのノード、ノード選択、動的なデータ変更、DAG表示などの例が列挙されている。投稿者は量的分析ダッシュボード向けの可視化ツールとして紹介しているが、金融データの取得や分析機能はREADME"
+    },
+    {
       "name": "Instant Meshes",
       "genre": "3d-motion",
       "url": "https://github.com/wjakob/instant-meshes",
@@ -2921,6 +2952,37 @@
       "fetched_at": "2026-12-14T05:47:01.749314+00:00",
       "path": "entries/3d-motion/pmndrs-uikit.md",
       "summary": "three.js向けの3Dユーザーインターフェースを構築するライブラリ。READMEはゲーム、XR（VR/AR）、WebベースのSpatial Computingアプリを用途として挙げ、コンテナの配置やホバー時の表示変更を行うReact Three Fiberのコード例を掲載している。"
+    },
+    {
+      "name": "globe.gl",
+      "genre": "3d-motion",
+      "url": "https://github.com/vasturiano/globe.gl",
+      "repo": "vasturiano/globe.gl",
+      "license": "MIT",
+      "stars": 3277,
+      "language": "HTML",
+      "created": "2019-02-15",
+      "updated": "2026-08-22",
+      "forks": 438,
+      "open_issues": 132,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 21810,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・手順は独立に実行検証していません。実用性と再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135273381742473474"
+      ],
+      "fetched_at": "2026-12-22T23:17:11.939093+00:00",
+      "path": "entries/3d-motion/vasturiano-globe.gl.md",
+      "summary": "READMEによると、球面投影の3D地球上にデータ可視化レイヤーを表示するWebコンポーネントです。アーク、経路、ポリゴン、ヒートマップ、マーカー、雲などの作例が掲載されています。"
     },
     {
       "name": "MoGe",
@@ -5206,6 +5268,37 @@
       "summary": "完成したモーショングラフィックス広告と、その元になったラフ草案（HyperFrames の下書き）を上下に同期再生し、「どう作られたか」をフレーム単位で追える。"
     },
     {
+      "name": "OrigamiSimulator",
+      "genre": "3d-motion",
+      "url": "https://github.com/amandaghassaei/OrigamiSimulator",
+      "repo": "amandaghassaei/OrigamiSimulator",
+      "license": "MIT",
+      "stars": 1423,
+      "language": "JavaScript",
+      "created": "2017-02-23",
+      "updated": "2026-10-13",
+      "forks": 192,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 12569,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "VR機能はREADMEで非推奨になっている可能性が示されています。実行環境や必要条件の詳細はREADMEに記載がありません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135273381742473474"
+      ],
+      "fetched_at": "2026-12-22T23:16:59.078669+00:00",
+      "path": "entries/3d-motion/amandaghassaei-origamisimulator.md",
+      "summary": "折り線パターンを折りたたむシミュレーションを行います。折り線に働く力による平面シートの微小変位を反復的に解き、複数のGPUフラグメントシェーダーで並列実行するとREADMEは説明しています。折りたたみ率の調整、モデルの回転・拡大縮小、例の読み込み、SVG/FOLD形式のパターン読み込み、折りたたんだ状態のFOLD・ST"
+    },
+    {
       "name": "AssetFurnace",
       "genre": "3d-motion",
       "url": "https://github.com/Bingeljell/image-to-3dlab",
@@ -5519,6 +5612,37 @@
       "fetched_at": "2026-12-20T20:14:09.124485+00:00",
       "path": "entries/3d-motion/yohanshin-wham.md",
       "summary": "公式READMEは、動画から人間の3D動作を再構成する公式PyTorch実装と説明しています。README記載の効果に基づく説明で、独立した実機評価ではありません。"
+    },
+    {
+      "name": "Interactive Particles with Three.js",
+      "genre": "3d-motion",
+      "url": "https://github.com/brunoimbrizi/interactive-particles",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには利用条件が記載されていますが、GitHub API上のライセンス識別子はunknownです。READMEの利用条件と各同梱ライブラリ・画像のライセンスを確認してください。 GitHub APIでライセンスを確認できていません。",
+      "repo": "brunoimbrizi/interactive-particles",
+      "stars": 1187,
+      "forks": 302,
+      "open_issues": 34,
+      "size_kb": 879,
+      "language": "JavaScript",
+      "created": "2019-01-11",
+      "updated": "2022-12-09",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135273381742473474"
+      ],
+      "fetched_at": "2026-12-22T23:19:55.830240+00:00",
+      "path": "entries/3d-motion/brunoimbrizi-interactive-particles.md",
+      "summary": "Three.jsで多数の粒子を描画し、オフスクリーンテクスチャを使ってマウスやタッチ入力に反応させる方法を示すチュートリアルです。"
     },
     {
       "name": "PixiJS Filters",
@@ -7457,6 +7581,37 @@
       "fetched_at": "2026-12-21T21:52:19.582063+00:00",
       "path": "entries/3d-motion/ucwxb-real2sim-anything.md",
       "summary": "READMEによると、操作動画から編集可能なOpenUSDアセットを生成し、Newtonで録画に合うようシーン物理を調整して、採点付きのHarborタスクとして出力できます。シーン生成・レビュー・ポリシーロールアウトには別々のビジョンモデルを割り当てられます。"
+    },
+    {
+      "name": "Expy Kit",
+      "genre": "3d-motion",
+      "url": "https://github.com/pKrime/Expy-Kit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは対応するBlenderのバージョンと追加依存関係が確認できません。ライセンスも確認できません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "pKrime/Expy-Kit",
+      "stars": 453,
+      "forks": 42,
+      "open_issues": 22,
+      "size_kb": 544,
+      "language": "Python",
+      "created": "2021-01-27",
+      "updated": "2025-12-17",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135425131769979262"
+      ],
+      "fetched_at": "2026-12-22T23:05:07.643959+00:00",
+      "path": "entries/3d-motion/pkrime-expy-kit.md",
+      "summary": "Blenderのポーズモードのメニューから、Rigifyアーマチュアのゲームエンジン向け階層への変換、メタリグ抽出、Unreal Engineから再インポートした骨の.L/.R命名の復元、Rigify/UnrealキャラクターのMixamo向け骨名変換を行えます。ほかに、子ボーンの接続、制約の有効化・無効化・削除、別ア"
     },
     {
       "name": "NeRFactor",
@@ -10703,6 +10858,37 @@
       "summary": "READMEによると、Blender上でスタイライズされた連続薄面ヘアを、単一または複数視点の参考画像から分析・作成・継続編集・部分修整・読み取り専用レビューできる。開いた単層四角面の制御メッシュと未適用の細分化を保ち、輪郭に関わる細い毛束は別面、表面の細線や陰影はテクスチャで表す。写実的な毛髪グルーミングには向かない"
     },
     {
+      "name": "Vitrine",
+      "genre": "3d-motion",
+      "url": "https://github.com/felixpy/vitrine",
+      "repo": "felixpy/vitrine",
+      "license": "MIT",
+      "stars": 50,
+      "language": "TypeScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-22",
+      "forks": 9,
+      "open_issues": 8,
+      "commits_30d": 33,
+      "commit_cadence": "daily",
+      "commits_90d": 33,
+      "size_kb": 57001,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135273381742473474"
+      ],
+      "fetched_at": "2026-12-22T23:13:35.386904+00:00",
+      "path": "entries/3d-motion/felixpy-vitrine.md",
+      "summary": "作者のREADMEでは、Vitrineをブラウザー上でリアルタイム描画する、独立した3Dシーン、手続き型TSLシェーダー、平面反射、GPUパーティクル計算のギャラリーと説明しています。掲載作品Stormglassでは、フレネルレンズの周囲を歩いたり、月明かりの波が崖に打ち寄せる様子の上空を飛んだりできるとしています。"
+    },
+    {
       "name": "CAD Studio",
       "genre": "3d-motion",
       "url": "https://github.com/filippofinke/cad-studio",
@@ -13224,6 +13410,37 @@
       "summary": "配布者の説明では、画像・動画中の人物についてポーズ、体形、2D/3Dの70キーポイント、MHRボディメッシュを推定するComfyUI向け重み。ノードREADMEでは、出力をComfyUI標準のSAM 3D Body系ノードで平滑化・描画・アニメーション書き出しに利用できるとしている。これらは配布者・ノード作者の説明であ"
     },
     {
+      "name": "DWatch",
+      "genre": "3d-motion",
+      "url": "https://github.com/WoongQ/DWatch",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "正式なライセンスファイルはなく、利用・改変条件はREADMEの「Use and adapt as you like」という記述のみ。 GitHub APIでライセンスを確認できていません。",
+      "repo": "WoongQ/DWatch",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 13,
+      "language": "JavaScript",
+      "created": "2026-03-15",
+      "updated": "2026-03-15",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135273381742473474"
+      ],
+      "fetched_at": "2026-12-22T23:12:55.398238+00:00",
+      "path": "entries/3d-motion/woongq-dwatch.md",
+      "summary": "ブラウザで3D機械式時計を表示し、マウスで回転できる。実時間とデモ時間を切り替え、Show Movementで文字盤を半透明にして歯車、テンプ、ひげゼンマイなどのムーブメントを表示する。これらは公式READMEの機能説明。"
+    },
+    {
       "type": "link",
       "name": "DiMocap AGI",
       "genre": "3d-motion",
@@ -13680,6 +13897,37 @@
       "risk_notes": "天守閣が二つに増える生成破綻が見られた。30秒という生成時間は投稿者の申告。PLATEAUデータの出典表示・加工明示が必要。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-06",
       "path": "articles/2026-11-09-topic-noel_ai_lab-osaka-castle-muse-plateau.md"
+    },
+    {
+      "name": "Musical Fountain",
+      "genre": "3d-motion",
+      "url": "https://github.com/themrboyd/musical-fountain",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: READMEはライセンスをMITと記載するが、取得済みGitHub API情報ではlicenseがunknown。ライセンスを確定できない。 ライセンスはREADMEがMITと記載する一方、取得済みGitHub API情報ではunknownです。確定できません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "themrboyd/musical-fountain",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 47309,
+      "language": "JavaScript",
+      "created": "2024-07-25",
+      "updated": "2026-01-09",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135273381742473474"
+      ],
+      "fetched_at": "2026-12-22T23:13:01.840613+00:00",
+      "path": "entries/3d-motion/themrboyd-musical-fountain.md",
+      "summary": "READMEによると、音声を解析して水粒子・照明・演出を変化させる3D噴水シミュレーションです。音声ファイルのアップロード、付属トラックの選択、再生・一時停止、マウスによる視点操作に対応するとREADMEは説明しています。これらの機能や効果はREADMEの記述であり、独立した実機検証は行っていません。"
     },
     {
       "type": "article",
@@ -16137,6 +16385,37 @@
       "summary": "公式READMEは、プランナーが目標を分解し、ワーカーが実ツールを実行するセルフホスト型のLLM駆動侵入テスト基盤と説明している。資産グラフとタスクごとの探索グラフを連携させ、発見事項に根拠となるHTTPリクエストとレスポンスを関連付ける設計。スコープ制御、承認ゲート、予算制御も記載されている。これらはREADME上の"
     },
     {
+      "name": "Deep Agents",
+      "genre": "agent-framework",
+      "url": "https://github.com/langchain-ai/deepagents",
+      "repo": "langchain-ai/deepagents",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにPythonの対応バージョンや、例で使うモデルの利用条件・料金は記載されていない。",
+      "stars": 32167,
+      "forks": 4582,
+      "open_issues": 275,
+      "size_kb": 453792,
+      "language": "Python",
+      "created": "2025-07-27",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135394177857007640"
+      ],
+      "fetched_at": "2026-12-22T23:16:41.983325+00:00",
+      "path": "entries/agent-framework/langchain-ai-deepagents.md",
+      "summary": "公式READMEでは、サブエージェントへのタスク委任、ファイルの読み書き・編集・検索、長い会話の要約やツール出力のファイルへの退避、永続メモリ、人間によるツール呼び出しの承認・編集・拒否、Skills、独自ツールやMCPサーバーの利用を機能として挙げている。これらはREADMEの説明であり、ここで独立に動作確認したもの"
+    },
+    {
       "name": "Harness²",
       "genre": "agent-framework",
       "url": "https://github.com/google-research/harness2",
@@ -17716,6 +17995,37 @@
       "fetched_at": "2026-11-22T15:45:18.648269+00:00",
       "path": "entries/agent-framework/pipecat-ai-pipecat.md",
       "summary": "音声認識、音声合成、会話処理を組み合わせたリアルタイム音声エージェントを構築できます。音声・動画・画像などを扱うマルチモーダルエージェントや、専門エージェント間の引き継ぎ・並列処理・分散実行にも対応するとREADMEは説明しています。"
+    },
+    {
+      "name": "Trigger.dev",
+      "genre": "agent-framework",
+      "url": "https://github.com/triggerdotdev/trigger.dev",
+      "repo": "triggerdotdev/trigger.dev",
+      "license": "Apache-2.0",
+      "stars": 17004,
+      "language": "TypeScript",
+      "created": "2022-11-30",
+      "updated": "2026-12-18",
+      "forks": 1582,
+      "open_issues": 310,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 245090,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135394177857007640"
+      ],
+      "fetched_at": "2026-12-22T23:16:28.612415+00:00",
+      "path": "entries/agent-framework/triggerdotdev-trigger.dev.md",
+      "summary": "公式READMEは、TypeScriptでAIワークフローやエージェントを構築・デプロイするプラットフォームと説明している。長時間タスク、リトライ、キュー、LLMの観測、弾力的なスケーリングを挙げている。"
     },
     {
       "name": "Eigent",
@@ -45350,6 +45660,24 @@
       "path": "articles/2025-12-19-author-dena-ai-2.md"
     },
     {
+      "name": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万円投資の不動産テック企業に聞いた",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CIの所要時間が半分～3分の1になったという数値や費用対効果は取材先の説明であり、記事には測定条件や独立検証の詳細がない。投資回収についても確定した結論は示されていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/itmedia_news/status/2135210006220095941"
+      ],
+      "fetched_at": "2026-12-22T23:08:22.504995+00:00",
+      "path": "articles/2026-12-22-author-dgx-spark-1.md"
+    },
+    {
       "name": "「好機が来た」――なぜ今Sakana AIは、イチからAIモデルを作るのか　“新たな一手”のねらいを聞いた",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/aiplus/article/2611/13/2000003141/",
@@ -46902,6 +47230,24 @@
       "path": "articles/2026-11-14-author-d2f62557.md"
     },
     {
+      "name": "国産LLM、edama-petit-0.1-31b-a3bを試す。ここまでできるなら先がたのしみ",
+      "genre": "article",
+      "url": "https://nowokay.hatenablog.com/entry/2026/12/22/150339",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "試行結果とモデルへの評価は記事著者の報告で、独立した再現確認はない。配布元はモデルを研究プレビューとし、本番利用向けに検証していないと説明している。記事著者のNemotron系アーキテクチャに関する因果推定は、配布元資料で確認された結論ではない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/kis/status/2135255925829325196"
+      ],
+      "fetched_at": "2026-12-22T23:04:31.230920+00:00",
+      "path": "articles/2026-12-22-author-llm-edama-petit-0.1-31b-a3b.md"
+    },
+    {
       "name": "多地-32℃？ APP显示天气预报“离大谱”",
       "genre": "article",
       "url": "https://www2.xinhuanet.com/politics/20261104/04e824017f3843cbbf9362b9542d2995/c.html",
@@ -47508,6 +47854,24 @@
       ],
       "fetched_at": "2026-12-06T18:40:36.291761+00:00",
       "path": "articles/2026-11-12-author-21.md"
+    },
+    {
+      "name": "無印良品「MUJI アプリ」顧客情報流出の可能性と注意事項",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2116281520671608895",
+      "published": "2026-10-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式発表の確認時点では、ダークウェブ等への流出や情報悪用の被害は確認されていないとされる。投稿にある「MUJIアプリの登録歴を思い出す（退会済みも対象）」は投稿者の案内であり、対象者の判定方法として公式発表が示した手順ではない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/tetumemo/status/2122658914894565598"
+      ],
+      "fetched_at": "2026-12-22T23:10:27.664589+00:00",
+      "path": "articles/2026-10-30-author-muji.md"
     },
     {
       "name": "無印良品の不正アクセス・情報漏洩——MUJI Cardのクレジットカード番号16桁は、なぜ5年間も残っていたのか",
@@ -68737,6 +69101,37 @@
       "summary": "プロンプト・モデル/プロバイダ・テストケースを YAML のマトリクスで宣言し、1コマンドで全組み合わせを評価する。結果はローカル Web UI（promptfoo view）で横並び比較できる。"
     },
     {
+      "name": "DeepEval",
+      "genre": "eval",
+      "url": "https://github.com/confident-ai/deepeval",
+      "repo": "confident-ai/deepeval",
+      "stars": 20407,
+      "forks": 2506,
+      "open_issues": 1217,
+      "size_kb": 281798,
+      "language": "Python",
+      "created": "2023-08-10",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135394177857007640"
+      ],
+      "fetched_at": "2026-12-22T23:16:11.479970+00:00",
+      "path": "entries/eval/confident-ai-deepeval.md",
+      "summary": "公式READMEによると、LLMアプリのエンドツーエンド評価、AIエージェントの軌跡や個別ステップの評価、RAGや音声エージェントなどの評価に使えます。用意された評価指標には、タスク完了、ツールの正しさ、回答の関連性、忠実性などがあります。"
+    },
+    {
       "name": "OpenAI Evals",
       "genre": "eval",
       "url": "https://github.com/openai/evals",
@@ -71083,6 +71478,35 @@
       "summary": "READMEによると、A株・香港株・米国株・日本株・韓国株・台湾株とETFを対象に、行情・K線・テクニカル指標・ニュース・公告・ファンダメンタルズ情報を集約し、AI決策レポートを生成します。Web／デスクトップの作業画面、複数ターンのAgent問答、画像・CSV・Excel・クリップボードからの銘柄インポート、GitH"
     },
     {
+      "name": "Apache ECharts",
+      "genre": "finance-quant",
+      "url": "https://github.com/apache/echarts",
+      "repo": "apache/echarts",
+      "license": "Apache-2.0",
+      "stars": 68028,
+      "language": "TypeScript",
+      "created": "2013-04-03",
+      "updated": "2026-12-15",
+      "forks": 19915,
+      "open_issues": 1565,
+      "commits_30d": 43,
+      "commit_cadence": "daily",
+      "commits_90d": 57,
+      "size_kb": 273349,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135370018967683307"
+      ],
+      "fetched_at": "2026-12-22T23:18:32.594155+00:00",
+      "path": "entries/finance-quant/apache-echarts.md",
+      "summary": "公式READMEによると、商用製品にも追加できる、対話型でカスタマイズ可能なチャート・可視化ライブラリです。投稿者は市場分析向けチャートの選択肢として挙げていますが、READMEには金融市場専用の機能や分析効果の説明はありません。"
+    },
+    {
       "name": "AI Hedge Fund",
       "genre": "finance-quant",
       "url": "https://github.com/virattt/ai-hedge-fund",
@@ -72163,6 +72587,37 @@
       "summary": "テクニカル指標ベースの売買戦略を、1戦略1スクリプトで17本そろえた実装集。"
     },
     {
+      "name": "uPlot",
+      "genre": "finance-quant",
+      "url": "https://github.com/leeoniya/uPlot",
+      "repo": "leeoniya/uPlot",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能値は作者掲載のベンチマークで、2023-03-11の特定環境での測定。現在の環境での性能や金融分析の有効性を示す独立実測ではない。",
+      "stars": 10760,
+      "forks": 477,
+      "open_issues": 68,
+      "size_kb": 20099,
+      "language": "JavaScript",
+      "created": "2019-09-27",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135370018967683307"
+      ],
+      "fetched_at": "2026-12-22T23:19:26.278344+00:00",
+      "path": "entries/finance-quant/leeoniya-uplot.md",
+      "summary": "Canvas 2Dベースで時系列、線、面、OHLC、棒グラフを描画する。複数系列、複数Y軸、時間または数値のX軸、ズーム、凡例、ライブ更新などに対応。データの一般的な解析・集計・統計処理は内蔵しないため、必要な結果は事前に用意する。"
+    },
+    {
       "repo": "polakowo/vectorbt",
       "name": "vectorbt",
       "genre": "finance-quant",
@@ -72688,6 +73143,37 @@
       "fetched_at": "2026-12-21T22:55:07.724914+00:00",
       "path": "entries/finance-quant/llmquant-quant-wiki.md",
       "summary": "量的金融の知識共有サイト。READMEでは、因子モデル、イベント駆動戦略、執行コスト最適化などの資料を掲載し、量的投資のモデル、アルゴリズム設計、取引戦略を学べるプラットフォームを目指すと説明している。"
+    },
+    {
+      "name": "KLineChart",
+      "genre": "finance-quant",
+      "url": "https://github.com/klinecharts/KLineChart",
+      "repo": "klinecharts/KLineChart",
+      "license": "Apache-2.0",
+      "stars": 4438,
+      "language": "TypeScript",
+      "created": "2019-05-19",
+      "updated": "2026-12-16",
+      "forks": 1046,
+      "open_issues": 65,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 56,
+      "size_kb": 145262,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135370018967683307"
+      ],
+      "fetched_at": "2026-12-22T23:18:21.408798+00:00",
+      "path": "entries/finance-quant/klinecharts-klinechart.md",
+      "summary": "公式READMEは、HTML5 Canvasで作られた軽量K線チャートと説明し、複数の組み込みインジケーター、ライン描画、スタイル設定・APIによる拡張、モバイル対応、TypeScript型定義を挙げている。README上の説明であり、独立した実機評価ではない。"
     },
     {
       "name": "TradingAgents-Astock",
@@ -82124,6 +82610,37 @@
       "fetched_at": "2026-12-22T04:04:45.893195+00:00",
       "path": "entries/link-asset/practical-tutorials-project-based-learning.md",
       "summary": "プログラミング言語別に、アプリケーションをゼロから作りながら学べるチュートリアルを集めたリスト。READMEにはC/C++、JavaScript、Python、Rustなど複数言語の項目があり、インタプリタ、シェル、テキストエディタ、データベースなどを作る資料が掲載されています。"
+    },
+    {
+      "name": "Tailwind CSS",
+      "genre": "link-asset",
+      "url": "https://github.com/tailwindlabs/tailwindcss",
+      "repo": "tailwindlabs/tailwindcss",
+      "license": "MIT",
+      "stars": 99280,
+      "language": "TypeScript",
+      "created": "2017-10-06",
+      "updated": "2026-12-09",
+      "forks": 5773,
+      "open_issues": 158,
+      "commits_30d": 44,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 114810,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには導入手順、依存関係、対応OS・実行条件の記載がないため不明。投稿にある「無料」やFigmaを置き換えられるという主張もREADMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xclayo/status/2122657306429014478"
+      ],
+      "fetched_at": "2026-12-22T23:17:28.584353+00:00",
+      "path": "entries/link-asset/tailwindlabs-tailwindcss.md",
+      "summary": "公式READMEはTailwind CSSを「A utility-first CSS framework for rapidly building custom user interfaces.」と説明している。投稿者はレスポンシブレイアウトやスタイリングに使えると紹介しているが、その詳細はREADME内では確認できな"
     },
     {
       "name": "Awesome Public Datasets",
@@ -106274,6 +106791,37 @@
       "summary": "READMEによると、健康、法律・財産、社会保障、仕事、住居、育児などを扱う772件の提案を、費用・得られるもの・証拠の強さとともに参照できる。オンライン検索ページではキーワード、章、証拠等級、費用・時間・継続の要否で絞り込める。Claude CodeとCodex向けのskillも同梱され、関連する本文を検索して節・項"
     },
     {
+      "name": "Apache Superset",
+      "genre": "other",
+      "url": "https://github.com/apache/superset",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ソーシャルメディア投稿の成果分析への適合性や、投稿で示された一連のワークフローとの連携方法は、確認したREADMEでは説明されていない。",
+      "repo": "apache/superset",
+      "stars": 76089,
+      "forks": 18745,
+      "open_issues": 446,
+      "size_kb": 1657903,
+      "language": "Python",
+      "created": "2015-07-21",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135242679566954663"
+      ],
+      "fetched_at": "2026-12-22T23:15:45.616912+00:00",
+      "path": "entries/other/apache-superset.md",
+      "summary": "公式READMEによると、Supersetはデータ探索・可視化のためのWebアプリケーションで、ノーコードのチャート作成、SQLエディター、ダッシュボード、APIを提供する。投稿者は、コンテンツの成果を追跡する分析用ダッシュボードとして挙げている。"
+    },
+    {
       "name": "人生进阶指南",
       "genre": "other",
       "url": "https://github.com/byoungd/up",
@@ -107432,6 +107980,37 @@
       "fetched_at": "2026-12-20T23:41:16.476932+00:00",
       "path": "entries/other/librechat-ai-librechat.md",
       "summary": "OpenAI、Anthropic、Google、Azure OpenAI、AWS Bedrock、Vertex AIなどを選択できる。OpenAI互換APIのカスタムエンドポイントやOllamaにも対応。会話途中のモデル切り替え、ファイルを使った対話、MCPツール連携を提供する。"
+    },
+    {
+      "name": "Apache Airflow",
+      "genre": "other",
+      "url": "https://github.com/apache/airflow",
+      "repo": "apache/airflow",
+      "license": "Apache-2.0",
+      "stars": 48044,
+      "language": "Python",
+      "created": "2015-04-13",
+      "updated": "2026-12-22",
+      "forks": 18700,
+      "open_issues": 2377,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 878473,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文からApache Airflowが紹介対象であることは確認できない。READMEの確認範囲では具体的なインストール・実行手順を確認できず、実行条件や依存関係も特定できない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135409277150105915"
+      ],
+      "fetched_at": "2026-12-22T23:14:01.814495+00:00",
+      "path": "entries/other/apache-airflow.md",
+      "summary": "公式READMEはApache Airflowを、ワークフローをコードで作成し、スケジュール・監視するプラットフォームと説明している。スケジューラがタスク間の依存関係に従ってワーカー上でタスクを実行し、UIでパイプラインの進捗確認やトラブルシューティングができるとしている。"
     },
     {
       "repo": "paperless-ngx/paperless-ngx",
@@ -112084,6 +112663,37 @@
       "fetched_at": "2026-12-20T20:38:30.127731+00:00",
       "path": "entries/other/cure53-dompurify.md",
       "summary": "公式READMEはDOMPurifyをHTML、MathML、SVG向けのDOMベースのXSSサニタイザーと説明しています。HTML文字列などをsanitizeし、危険な内容を取り除いた結果を返すとしています。"
+    },
+    {
+      "name": "NetworkX",
+      "genre": "other",
+      "url": "https://github.com/networkx/networkx",
+      "repo": "networkx/networkx",
+      "license": "unknown",
+      "stars": 17485,
+      "language": "Python",
+      "created": "2010-09-06",
+      "updated": "2026-12-22",
+      "forks": 3762,
+      "open_issues": 287,
+      "commits_30d": 37,
+      "commit_cadence": "daily",
+      "commits_90d": 72,
+      "size_kb": 98647,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135409277150105915"
+      ],
+      "fetched_at": "2026-12-22T23:11:55.882053+00:00",
+      "path": "entries/other/networkx-networkx.md",
+      "summary": "複雑ネットワークの作成・操作、およびその構造・ダイナミクス・機能の研究に使うPythonパッケージです。公式READMEには、重みを指定して無向グラフの2点間の最短経路を求める例があります。"
     },
     {
       "name": "PlayCanvas Engine",
@@ -116931,6 +117541,37 @@
       "fetched_at": "2026-12-11T17:20:53.151339+00:00",
       "path": "entries/other/nolly-studio-cult-ui.md",
       "summary": "公式READMEはCult UIを、shadcn/uiプロジェクトに追加できる150以上のアニメーションコンポーネント集と説明しています。例としてGlobe、Kanban board、Mac screenなどが掲載されています。"
+    },
+    {
+      "name": "OpenTelemetry Collector",
+      "genre": "other",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "repo": "open-telemetry/opentelemetry-collector",
+      "license": "Apache-2.0",
+      "stars": 7915,
+      "language": "Go",
+      "created": "2019-05-09",
+      "updated": "2026-12-22",
+      "forks": 2433,
+      "open_issues": 754,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 123269,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135409277150105915"
+      ],
+      "fetched_at": "2026-12-22T23:13:28.152166+00:00",
+      "path": "entries/other/open-telemetry-opentelemetry-collector.md",
+      "summary": "テレメトリーデータを受信、処理、エクスポートするベンダー非依存の実装です。トレース、メトリクス、ログを扱い、JaegerやPrometheusなどのオープンソース形式を複数のバックエンドへ送る用途をREADMEが説明しています。"
     },
     {
       "name": "NumberFlow",
@@ -139272,6 +139913,37 @@
       "summary": "URLhausバルクAPIを使ったURLの照会、ファイルハッシュ（MD5またはSHA256）の照会、悪性URLの報告を行うPythonサンプルを提供します。ClamAVシグネチャファイルも提供し、READMEではcronで毎分更新する方法を案内しています。"
     },
     {
+      "name": "apple-like-waves (alwave)",
+      "genre": "other",
+      "url": "https://github.com/kmgcc/apple-like-waves",
+      "repo": "kmgcc/apple-like-waves",
+      "license": "MIT",
+      "stars": 77,
+      "language": "Swift",
+      "created": "2026-11-24",
+      "updated": "2026-12-14",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 10384,
+      "archived": false,
+      "flags": [
+        "low-quality"
+      ],
+      "risk_notes": "READMEのWebコード例では analyzer を作成している一方、render() 内で未定義の analyzerNode を参照しています。掲載手順を使う際は音声入力ノードの接続と変数名を確認してください。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135273381742473474"
+      ],
+      "fetched_at": "2026-12-22T23:19:53.409068+00:00",
+      "path": "entries/other/kmgcc-apple-like-waves.md",
+      "summary": "公式READMEでは、PCM音声を解析して、音量やリズムに反応するカプセル状のスペクトラム表示を描画するコンポーネントと説明されています。SwiftUI、AppKit、HTML Canvas向けの表示方法が記載され、帯域数、色、幅、間隔、感度などを調整できます。"
+    },
+    {
       "name": "izomapa",
       "genre": "other",
       "url": "https://github.com/adamklatovsky/izomapa",
@@ -150104,6 +150776,37 @@
       "fetched_at": "2026-11-17T02:23:30.901039+00:00",
       "path": "entries/rag/run-llama-llama_index.md",
       "summary": "READMEでは、API・PDF・文書・SQLなどのデータコネクタ、データの構造化、検索・クエリを提供し、LLMアプリやRAGアプリを構築できると説明されています。高水準APIと、コネクタ・インデックス・検索器などを調整する低水準APIがあります。出典: https://github.com/run-llama/lla"
+    },
+    {
+      "name": "Milvus",
+      "genre": "rag",
+      "url": "https://github.com/milvus-io/milvus",
+      "repo": "milvus-io/milvus",
+      "stars": 46931,
+      "forks": 4381,
+      "open_issues": 1805,
+      "size_kb": 417265,
+      "language": "Go",
+      "created": "2019-09-16",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135409277150105915"
+      ],
+      "fetched_at": "2026-12-22T23:13:44.791996+00:00",
+      "path": "entries/rag/milvus-io-milvus.md",
+      "summary": "ベクトルデータベースとして、テキスト・画像などの非構造データのベクトルを整理して検索する。READMEでは、メタデータフィルタリングやハイブリッド検索、複数のベクトルインデックス種別にも対応すると説明されています。性能や規模に関する記述はREADMEの説明であり、ここでは独立に検証していません。"
     },
     {
       "name": "OpenViking",
