@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6027 件 — リポジトリ 4138, リンク集 195, モデル 410, 記事 1267, プロンプト 17 / ⚑ 要確認 5208 件
+収録 6034 件 — リポジトリ 4142, リンク集 195, モデル 411, 記事 1269, プロンプト 17 / ⚑ 要確認 5215 件
 
-## リポジトリ（4138）
+## リポジトリ（4142）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1239）
+### その他（1240）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -129,6 +129,7 @@
 | [NumPy](entries/other/numpy-numpy.md) ⚑ | 33,343 | 13,099 | 毎日 | 100+ | 2026-11-12 | 2026-11-12 | 2026-12-22 | unknown |
 | [ScrapeGraphAI](entries/other/scrapegraphai-scrapegraph-ai.md) | 33,192 | 3,400 | 月次 | 0 | 2026-10-06 | 2026-12-21 | 2026-12-22 | MIT |
 | [sharp](entries/other/lovell-sharp.md) ⚑ | 32,877 | 1,457 | 毎日 | 30 | 2026-11-28 | 2026-11-29 | 2026-12-22 | Apache-2.0 |
+| [Argus](entries/other/ray-lea-argus.md) ⚑ | 32,777 | 1,087 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-22 | AGPL-3.0 |
 | [Univer Office SDK](entries/other/dream-num-univer.md) ⚑ | 32,665 | 2,850 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-22 | Apache-2.0 |
 | [MoneyPrinter V2](entries/other/fujiwarachoki-moneyprinterv2.md) ⚑ | 32,662 | 3,488 | 停滞 | 0 | 2026-09-15 | 2026-12-03 | 2026-12-22 | AGPL-3.0 |
 | [OpenAI Python API library](entries/other/openai-openai-python.md) ⚑ | 32,371 | 5,627 | 毎日 | 100+ | 2026-12-15 | 2026-12-15 | 2026-12-22 | Apache-2.0 |
@@ -1252,7 +1253,7 @@
 | [meow](entries/other/sachinyadavaug20-meow.md) ⚑ | 0 | 0 | 毎日 | 92 | 2026-12-19 | 2026-12-20 | 2026-12-22 | MIT |
 | [no-claude-middleware](entries/other/learnmore-smart-no-claude-middleware.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-22 | unknown |
 
-### コーディングエージェント（602）
+### コーディングエージェント（604）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1343,6 +1344,7 @@
 | [Learn Harness Engineering](entries/coding-agent/walkinglabs-learn-harness-engineering.md) ⚑ | 26,476 | 3,050 | 週次 | 15 | 2026-11-24 | 2026-11-29 | 2026-12-22 | MIT |
 | [AGENTS.md](entries/coding-agent/agentsmd-agents.md.md) ⚑ | 25,673 | 1,990 | 停滞 | 0 | 2026-09-10 | 2026-11-23 | 2026-12-22 | MIT |
 | [Modern Web Guidance](entries/coding-agent/googlechrome-modern-web-guidance.md) ⚑ | 25,498 | 1,081 | 週次 | 5 | 2026-11-23 | 2026-11-23 | 2026-12-22 | Apache-2.0 |
+| [Moli](entries/coding-agent/lexmount-moli.md) ⚑ | 25,395 | 755 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-22 | Apache-2.0 |
 | [OpenWork](entries/coding-agent/different-ai-openwork.md) ⚑ | 24,842 | 2,557 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-22 | unknown |
 | [Happy](entries/coding-agent/slopus-happy.md) ⚑ | 24,758 | 2,135 | 毎日 | 100+ | 2026-11-20 | 2026-11-22 | 2026-12-22 | MIT |
 | [Humanizer-zh](entries/coding-agent/op7418-humanizer-zh.md) ⚑ | 24,711 | 1,516 | 停滞 | 0 | 2026-09-23 | 2026-12-10 | 2026-12-22 | MIT |
@@ -1745,6 +1747,7 @@
 | [Looped Qwen3.8-27B](entries/coding-agent/jasontitus-loopedqwen.md) ⚑ | 61 | 7 | 毎日 | 83 | 2026-11-29 | 2026-11-30 | 2026-12-22 | MIT |
 | [Terrarium](entries/coding-agent/terrarium-sh-terrarium.md) ⚑ | 59 | 2 | 毎日 | 42 | 2026-11-23 | 2026-11-23 | 2026-12-22 | Apache-2.0 |
 | [build-live2d](entries/coding-agent/stvlynn-build-live2d.md) | 56 | 1 | 週次 | 5 | 2026-12-19 | 2026-12-21 | 2026-12-22 | MIT |
+| [browser4agent](entries/coding-agent/mantou132-browser4agent.md) ⚑ | 54 | 7 | 毎日 | 45 | 2026-12-22 | 2026-12-22 | 2026-12-22 | MIT |
 | [pi-background-tasks](entries/coding-agent/ismailsaleekh-pi-background-tasks.md) | 50 | 50 | 月次 | 0 | 2026-11-18 | 2026-12-21 | 2026-12-22 | ISC |
 | [session-triage](entries/coding-agent/chaenmasahiro0425-claude-session-triage.md) | 50 | 5 | 月次 | 0 | 2026-10-17 | 2026-12-21 | 2026-12-22 | MIT |
 | [img2live2d-skill](entries/coding-agent/youngstudent2-img2live2d-skill.md) ⚑ | 49 | 3 | 毎日 | 21 | 2026-12-15 | 2026-12-16 | 2026-12-22 | MIT |
@@ -3562,7 +3565,7 @@
 | [pipecat-gmicloud-image](entries/image-gen/jayanng-pipecat-gmicloud-image.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-21 | 2026-12-22 | 2026-12-22 | BSD-2-Clause |
 | [pixelbanana skills](entries/image-gen/moulru-pixelbanana-skills.md) | 0 | 0 | 週次 | 6 | 2026-12-14 | 2026-12-20 | 2026-12-22 | MIT |
 
-### 金融・クオンツ（135）
+### 金融・クオンツ（136）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3594,6 +3597,7 @@
 | [Lightweight Charts](entries/finance-quant/tradingview-lightweight-charts.md) | 17,957 | 2,740 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-22 | Apache-2.0 |
 | [Sure](entries/finance-quant/we-promise-sure.md) ⚑ | 17,447 | 1,537 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-22 | AGPL-3.0 |
 | [FinRL](entries/finance-quant/ai4finance-foundation-finrl.md) ⚑ | 17,175 | 3,664 | 週次 | 6 | 2026-11-18 | 2026-11-23 | 2026-12-22 | MIT |
+| [InStock 股票系统](entries/finance-quant/myhhub-stock.md) ⚑ | 15,705 | 3,188 | 停滞 | 0 | 2026-04-02 | 2026-12-22 | 2026-12-22 | Apache-2.0 |
 | [Awesome Systematic Trading](entries/finance-quant/paperswithbacktest-awesome-systematic-trading.md) ⚑ | 15,609 | 1,896 | 月次 | 2 | 2026-11-21 | 2026-11-24 | 2026-12-22 | unknown |
 | [SciPy](entries/finance-quant/scipy-scipy.md) ⚑ | 15,329 | 6,258 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-22 | BSD-3-Clause |
 | [GS Quant](entries/finance-quant/goldmansachs-gs-quant.md) ⚑ | 14,512 | 2,029 | 週次 | 9 | 2026-11-27 | 2026-11-29 | 2026-12-22 | Apache-2.0 |
@@ -4742,9 +4746,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（410）
+## モデル（411）
 
-### モデル推論・配信（147）
+### モデル推論・配信（148）
 
 - **[6block/GLM-5.3-Flash-GGUF](models/model-serving/6block-glm-5.3-flash-gguf.md)** ⚑
   - GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。
@@ -4846,6 +4850,8 @@
   - 配布元READMEは本モデルを、視覚理解とエージェント型コーディングを組み合わせたネイティブマルチモーダルMoEとして説明し、複雑なコードベース開発、プロジェクト構築、クリエイティブデザイン、3Dタスクを用途例に挙げる。LongCat-2.5-W4A4ではエキスパート重みと活性値にW4A4量子化を適用し、国内AIアクセ
 - **[Looped-Qwen4-35B-A3B v2.2](models/model-serving/sliderforthewin-looped-qwen4-35b-a3b.md)** ⚑
   - Qwen4-35B-A3Bの中間層を複数回通すためのloop adapter。モデルカードによると、v2.2は12.8Mパラメータで、ベースモデルの重みを凍結したまま利用する。Apple Silicon向けMLX、Sushi、vLLM/Strata向けなど複数形式が掲載されている。
+- **[Loyal 6GB](models/model-serving/loyalai-loyal-6gb.md)** ⚑
+  - Loyal AIのモデルカードは、Loyal 6GBを26.90Bパラメータ、262,144トークンのコンテキストを持つ三値量子化GGUFモデルとして説明し、思考とツール呼び出しに対応すると記載しています。BFCL v3 76.2、IFBench 75.9などのベンチマーク値も同カード掲載値です。これは配布者の報告であ
 - **[Lumine 2](models/model-serving/lumineresearch-lumine2.md)**
   - 公式モデルカードによると、画面を観察し、キーボード・マウス操作を出力するゲームエージェント。Qwen3.5-9Bを基盤とし、720pの画面を毎秒5回入力、200ミリ秒ごとに操作を出力する構成と説明されている。Adaptive Thinking（必要に応じて推論）とInstant（操作のみ）の2モードを備える。ゲームを長
 - **[Maxwell-V1-Flash](models/model-serving/maxwell-model-maxwell-v1-flash.md)** ⚑
@@ -5603,9 +5609,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1267）
+## 記事（1269）
 
-### 記事（1088）
+### 記事（1090）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -5744,6 +5750,7 @@
 - **[BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model](articles/2026-11-11-author-botpsy-on-device-personal-assistant-with-a-sub-billion-parameter-agentic-languag.md)** ⚑
 - **[Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search](articles/2026-12-18-author-branch-where-it-matters-adaptive-beam-search-for-efficient-agentic-search.md)** ⚑
 - **[Breaking the Lock-in: Diversifying Text-to-Image Generation via Representation Modulation](articles/2026-06-05-author-breaking-the-lock-in-diversifying-text-to-image-generation-via-representation-mo.md)** ⚑
+- **[Brenden HouseによるAIエージェントを使ったSEO代理店の運用紹介](articles/2026-11-17-author-brenden-house-ai-seo.md)** ⚑
 - **[Bring Agentic Coding On-Device with Foundry Local](articles/2026-11-05-author-bring-agentic-coding-on-device-with-foundry-local.md)** ⚑
 - **[Build Live Apps in Cursor](articles/2026-11-05-author-build-live-apps-in-cursor.md)** ⚑
 - **[Build Your Own Workflow Intelligence System With Grok Bot](articles/2026-11-14-author-build-your-own-workflow-intelligence-system-with-grok-bot.md)** ⚑
@@ -6083,6 +6090,7 @@
 - **[Kev 0.8Bによる複数ラベル文書分類の試行](articles/2026-09-30-bernat-vadell-kev-0.8b.md)** ⚑  Bernat Vadell
 - **[Kevによる文書分類と処理経路判定の第2回実験](articles/2026-10-02-bernat-vadell-kev-2.md)** ⚑  Bernat Vadell
 - **[Keycloak 26.8.3 released](articles/2026-12-15-author-keycloak-26.8.3-released.md)** ⚑
+- **[Kimi K3.2 Flash: Price, Benchmarks and Limits](articles/2026-12-22-author-kimi-k3.2-flash-price-benchmarks-and-limits.md)** ⚑
 - **[Kimi K3.2 FlashのAIベンチマーク比較とトークン消費](articles/2026-12-22-author-kimi-k3.2-flash-ai.md)** ⚑
 - **[Kimi-K3.1-Proの翻訳をQwen3.8-27Bに蒸留し、ラオ語を学習させる方法](articles/2026-11-26-author-kimi-k3.1-pro-qwen3.8-27b.md)** ⚑
 - **[Kiroの転売をめぐる書簡画像の投稿](articles/2026-10-23-lniosytest-kiro.md)** ⚑  @Lniosytest
@@ -7809,6 +7817,7 @@
 - [BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model](articles/2026-11-11-author-botpsy-on-device-personal-assistant-with-a-sub-billion-parameter-agentic-languag.md) — unverified / ベンチマーク値とモデルの効果は記事著者による報告で、今回独立に再現・実測していない。記事は英語を推奨し、中国語・フランス語・ヒンディー語・イタリア語・ポルトガル語・ロシア語・スペイン語で評価したと記載。日本語の対応は記事で確認できない。
 - [Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search](articles/2026-12-18-author-branch-where-it-matters-adaptive-beam-search-for-efficient-agentic-search.md) — unverified / Generate-to-Targetが標準beam searchと同等の性能を約0.2倍のトークンで達成する等の数値は論文著者らの実験報告であり、独立に再現・検証した結果ではない。
 - [Breaking the Lock-in: Diversifying Text-to-Image Generation via Representation Modulation](articles/2026-06-05-author-breaking-the-lock-in-diversifying-text-to-image-generation-via-representation-mo.md) — unverified / 論文に記載された手法と実験結果は著者らの報告。投稿記載のComfyUIノード1個、追加依存関係なし、MITライセンス、strength=0.30・tau=0.06、文字や手の描写への影響は論文本文では確認できず、記事記載と論文の設定も一致しない。
+- [Brenden HouseによるAIエージェントを使ったSEO代理店の運用紹介](articles/2026-11-17-author-brenden-house-ai-seo.md) — unverified / 80超のエージェントや100超の内部ツールを含む運用規模、機能、効果は投稿者の説明で、独立確認されていない。実装構成や設定の詳細も示されていないため、実用性と再現性は未確認。
 - [Bring Agentic Coding On-Device with Foundry Local](articles/2026-11-05-author-bring-agentic-coding-on-device-with-foundry-local.md) — unverified / llama.cppとの速度差とVRAM別のコンテキスト上限はMicrosoftの報告に基づく。実機での再現、Copilotアプリ全体のオフライン動作、利用プランごとの料金・条件は未確認。
 - [Build Live Apps in Cursor](articles/2026-11-05-author-build-live-apps-in-cursor.md) — unverified / 投稿にある「.env」やsource mapを含む個別の検査対象は、確認した公式記事では明記されていないため記載していない。
 - [Build Your Own Workflow Intelligence System With Grok Bot](articles/2026-11-14-author-build-your-own-workflow-intelligence-system-with-grok-bot.md) — unverified / 手順の実用性と再現性は未確認。記事本文は今回の取得環境から直接開けず、著者の公開記事一覧でタイトルと2026-11-14の掲載日を確認。詳細は入力に含まれる投稿本文と、公開一覧上の紹介に基づく。
@@ -8089,6 +8098,7 @@
 - [Kev 0.8Bによる複数ラベル文書分類の試行](articles/2026-09-30-bernat-vadell-kev-0.8b.md) — unverified / 公開日はUTC。精度・速度は自己申告。評価データと再現性は未確認。
 - [Kevによる文書分類と処理経路判定の第2回実験](articles/2026-10-02-bernat-vadell-kev-2.md) — unverified / 公開日はUTC。実験条件と再現性は未確認。
 - [Keycloak 26.8.3 released](articles/2026-12-15-author-keycloak-26.8.3-released.md) — unverified / 投稿にあるCVSS 9.6、外部ログイン環境でパスワードやMFAなしに管理者を偽装できるという詳細は、確認したリリース記事では裏付けられない。記事には、別レルムの管理者を偽装できる「impersonation」ロールの権限昇格問題が修正項目として記載されている。
+- [Kimi K3.2 Flash: Price, Benchmarks and Limits](articles/2026-12-22-author-kimi-k3.2-flash-price-benchmarks-and-limits.md) — unverified / 記事記載のAPI価格（$0.30/$0.006/$1.20 per million tokens）とArtificial Analysisの評価値は、今回確認した公式資料では独立に確認できない。公式APIクイックスタートはK3.2 Flashを「暫未上线」とし、利用開始後の最低充值額を10元と記載。Kimi公式の料金記事はAPI価格を入力¥2、出力¥8、キャッシュ命中¥0.04 per million tokensと記載しているため、記事のUSD価格との換算・条件の対応は不明。記事の公開時点の記述として扱い、現在の提供状況や料金と同一視しない。
 - [Kimi K3.2 FlashのAIベンチマーク比較とトークン消費](articles/2026-12-22-author-kimi-k3.2-flash-ai.md) — unverified / Moonshotは記事公開時点でAPI提供とモデルウェイト公開を今後数週間以内の予定としており、実際の提供状況・利用条件は記事から確認できない。出力トークン料金の試算は入力・キャッシュ料金を含まず、記事も全体のタスク単位コストは未確定としている。
 - [Kimi-K3.1-Proの翻訳をQwen3.8-27Bに蒸留し、ラオ語を学習させる方法](articles/2026-11-26-author-kimi-k3.1-pro-qwen3.8-27b.md) — unverified / 数値と効果はTogether AIが記事内で報告した評価結果で、独立検証は未確認。評価は主に英語からラオ語・タイ語への翻訳であり、他の入力言語や日本語対応を示すものではない。
 - [Kiroの転売をめぐる書簡画像の投稿](articles/2026-10-23-lniosytest-kiro.md) — unverified / 公開日はJST。書簡の真正性、宛先と送達は未確認。
@@ -8667,6 +8677,7 @@
 - [Learn Harness Engineering](entries/coding-agent/walkinglabs-learn-harness-engineering.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [AGENTS.md](entries/coding-agent/agentsmd-agents.md.md) — unverified / 最新リリースのタグと公開日は未確認。エージェントごとの対応バージョン、指示の読み込み順、コマンドの実行挙動は実機で検証していない。効果は引用した研究の評価条件に限られる。
 - [Modern Web Guidance](entries/coding-agent/googlechrome-modern-web-guidance.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Moli](entries/coding-agent/lexmount-moli.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [OpenWork](entries/coding-agent/different-ai-openwork.md) — unverified / エンドユーザー向けデスクトップアプリの詳細な実行要件はREADMEに記載されていない。ライセンスはリポジトリ内で分かれており、ee/外はMIT、ee/内はOpenWork EE License。 GitHub APIでライセンスを確認できていません。
 - [Happy](entries/coding-agent/slopus-happy.md) — unverified / README記載の機能・利用条件は独立検証していない。デスクトップ版とHappy Harnessは別リポジトリで提供される。
 - [Humanizer-zh](entries/coding-agent/op7418-humanizer-zh.md) — unverified / これはAgent向けの編集指針で、独立した検出プログラムではない。作者自身も、著者の特定やAI検出器の通過を保証しないと説明している。記載された例・検証は限定的で、実用上の効果や再現性は未確認。
@@ -9036,6 +9047,7 @@
 - [Kinetic Typography Skills](entries/coding-agent/iart-ai-kinetic-typography-skills.md) — unverified / 一次資料で未確認: 依存関係。
 - [Looped Qwen3.8-27B](entries/coding-agent/jasontitus-loopedqwen.md) — unverified / README記載の性能・メモリ数値は配布者の報告で、独立した再現確認はしていません。
 - [Terrarium](entries/coding-agent/terrarium-sh-terrarium.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [browser4agent](entries/coding-agent/mantou132-browser4agent.md) — unverified / READMEの機能説明とベンチマーク値は作者側の記載であり、独立した動作・性能検証は未実施。エージェントにはブラウザーのログイン状態やページ操作権限が渡るため、READMEは信頼できるエージェントとツールセットのみ接続するよう注意している。
 - [img2live2d-skill](entries/coding-agent/youngstudent2-img2live2d-skill.md) — unverified / 新規モデル作成にはNano Banana 3を画像編集に使えるAntigravityアカウントまたは対応APIが必要。Skill自体にモデル利用権限・APIキー・利用枠は含まれない。READMEは、CLI導入後に4種の助手の対応ディレクトリに配置されたことは確認したが、各クライアントで制作用途全体を実行したわけではないと記載。
 - [Game Assets Maker Skills](entries/coding-agent/hyhy111-gam-skills.md) — unverified / 背景除去・抽出・整列・裁剪は別配布のGAMデスクトップアプリが担当する。背景除去は均一な明緑色向けに最適化され、近似色の主体も除去される可能性がある。オンライン生成は選択サービスの課金条件に従う。
 - [Ziva](entries/coding-agent/ziva-sh-ziva-agent-plugin-godot.md) — unverified / 機能と効果は配布者の説明に基づく。リポジトリはコンパイル済み配布物と公開Issue用で、ソースコードは含まれない。Pro・Ultra限定機能がある。 GitHub APIでライセンスを確認できていません。
@@ -9268,6 +9280,7 @@
 - [Qbot](entries/finance-quant/ufund-me-qbot.md) — unverified / READMEは戦略による収益比の向上を掲げていますが、裏付けとなるバックテスト期間、手数料、検証条件は確認できません。実取引での効果や成果は未確認です。
 - [Sure](entries/finance-quant/we-promise-sure.md) — unverified / 一次資料で未確認: 有効性。
 - [FinRL](entries/finance-quant/ai4finance-foundation-finrl.md) — unverified / 一次資料で未確認: 依存関係。
+- [InStock 股票系统](entries/finance-quant/myhhub-stock.md) — low-quality, unverified / 公式READMEがNavicat用の破解補丁と抽出コードを案内している。対象リポジトリの説明内にある具体的な問題として記録。 READMEのバックテスト、形態認識、計算性能に関する効果は作者の説明で、独立検証されていない。READMEにはNavicatの破解補丁の入手・適用手順も記載されているため、利用には法的・安全上の問題があり得る。データ取得元の利用条件や自動取引の実運用条件は確認できていない。
 - [Awesome Systematic Trading](entries/finance-quant/paperswithbacktest-awesome-systematic-trading.md) — unverified / README記載の複製・バックテスト機能や研究結果は配布者の説明であり、ここでは独立検証していない。無料利用枠はアカウントごとに戦略1件のアンロック、複製1回、研究エージェント用クレジット1ドルで、リセットされないと記載。リポジトリのライセンスはAPI情報でunknown。 GitHub APIでライセンスを確認できていません。
 - [SciPy](entries/finance-quant/scipy-scipy.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [GS Quant](entries/finance-quant/goldmansachs-gs-quant.md) — unverified / API利用にはGoldman Sachsの機関投資家向けクライアントIDとシークレットが必要。
@@ -10172,6 +10185,7 @@
 - [LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers](articles/2026-11-03-minsoo-cheong-sungjoo-yoo-loopvq-sub-1-bit-kv-cache-quantization-for-looped-transformers.md) — unverified / 評価値は著者の報告。独立再現、評価対象外のモデルや実行環境への一般化、依存コンポーネントとモデル重みの個別利用条件は未検証。
 - [Looped DeepSeek-V4.1-Flash-1214 EXL3 on 2x DGX Sparks](entries/model-serving/unpopulist-looped-deepseek-v4.1-flash-1214-2x-dgx-sparks.md) — unverified / 性能値は作者の測定報告。LiveCodeBenchの改善は33件中1件であり、一般的な推論能力の向上は未確認。
 - [Looped-Qwen4-35B-A3B v2.2](models/model-serving/sliderforthewin-looped-qwen4-35b-a3b.md) — unverified / 投稿にあるDMTPモデル、600MB、推論速度2.5倍という説明はこの対象モデルの情報ではない。対象モデルカードではv2.2の通常設定におけるstock xhighとの総合精度は統計的に同等と報告され、初期v1.0の単一seedでの大幅向上は分散と出力上限の影響だったと訂正されている。カード掲載の評価値・実行例は作者側の報告であり、この審査では独立に再現していない。
+- [Loyal 6GB](models/model-serving/loyalai-loyal-6gb.md) — unverified / BFCL・IFBench等のスコアはモデルカード掲載値で、独立検証や比較条件の詳細は確認できていない。投稿にあるApple Siliconでのmlx-lm実行はモデルカードで確認できず、公式のQuick startは指定コミットとパッチを適用したllama.cppを案内している。実行環境ごとの必要メモリや動作は未確認。
 - [Maxwell-V1-Flash](models/model-serving/maxwell-model-maxwell-v1-flash.md) — unverified / unverified。評価値は開発元の報告。投稿の全面的な優位性は確認できず、公式表でも劣る指標がある。6.7倍は256K・同形状のカーネル比較であり、推論全体の高速化ではない。DGX Spark単体での動作条件は確認できない。
 - [MemT-1.0-Pro](models/model-serving/memtensor-memt-1.0-pro.md) — unverified / ベンチマーク値および長い履歴を扱う効果は、モデルカードと技術レポートに記載された提供者側の報告であり、独立実測ではない。実用時の性能や再現性は未確認。Proの検証済み環境として記載された依存バージョンはあるが、必要GPU容量などの具体的な実行資源条件はモデルカードに明記されていない。
 - [MiniMax-M3.1-Flash-GGUF](models/model-serving/unsloth-minimax-m3.1-flash-gguf.md) — unverified / 投稿者は2-bit版のサイズを143.9GB、評価でのtop-1 token agreementを91.5%と述べているが、モデルカード本文ではこの数値を確認できなかった。数値と実用上の効果は投稿者の主張として扱い、独立した再現結果とはみなさない。モデルカードの実行手順も実機では未検証。
@@ -10370,6 +10384,7 @@
 - [Meetily](entries/other/zackriya-solutions-meetily.md) — unverified / 一次資料で未確認: 実行条件。
 - [NumPy](entries/other/numpy-numpy.md) — unverified / ライセンスは取得済みメタデータでunknownのため確認できていない。 GitHub APIでライセンスを確認できていません。
 - [sharp](entries/other/lovell-sharp.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Argus](entries/other/ray-lea-argus.md) — unverified / 一次資料で未確認: 実行条件。
 - [Univer Office SDK](entries/other/dream-num-univer.md) — unverified / 投稿はオープンソース部分に「文書編集」も含むと述べているが、READMEではリポジトリのApache-2.0対象としてSheetsとDocsの編集能力を確認できる一方、Server SDK、商用Web SDKプラグイン、商用AI SDK拡張は別配布・別ライセンスとされる。投稿にある星数と「一日で495星増加」は取得済みメトリクスおよびREADMEから確認できないため、本文の裏付け済み情報として扱わない。
 - [MoneyPrinter V2](entries/other/fujiwarachoki-moneyprinterv2.md) — unverified / READMEの「making money online」は作者による説明で、収益の実現や金額を裏付ける資料は確認できません。機能一覧もREADME上の記載であり、実機での動作は未確認です。
 - [OpenAI Python API library](entries/other/openai-openai-python.md) — unverified / 一次資料で未確認: 技術背景・実行条件。

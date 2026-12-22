@@ -1,5 +1,5 @@
 {
-  "count": 6027,
+  "count": 6034,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30901,6 +30901,24 @@
       "path": "articles/2026-06-05-author-breaking-the-lock-in-diversifying-text-to-image-generation-via-representation-mo.md"
     },
     {
+      "name": "Brenden HouseによるAIエージェントを使ったSEO代理店の運用紹介",
+      "genre": "article",
+      "url": "https://x.com/brendenvonhouse/status/2122649005989793890",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "80超のエージェントや100超の内部ツールを含む運用規模、機能、効果は投稿者の説明で、独立確認されていない。実装構成や設定の詳細も示されていないため、実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/brendenvonhouse/status/2122649005989793890"
+      ],
+      "fetched_at": "2026-12-22T21:42:37.048647+00:00",
+      "path": "articles/2026-11-17-author-brenden-house-ai-seo.md"
+    },
+    {
       "name": "Bring Agentic Coding On-Device with Foundry Local",
       "genre": "article",
       "url": "https://devblogs.microsoft.com/foundry/foundry-local-agentic-coding-qwen3-8-27b/",
@@ -36923,6 +36941,24 @@
       ],
       "fetched_at": "2026-12-22T01:27:02.308028+00:00",
       "path": "articles/2026-12-15-author-keycloak-26.8.3-released.md"
+    },
+    {
+      "name": "Kimi K3.2 Flash: Price, Benchmarks and Limits",
+      "genre": "article",
+      "url": "https://cellcog.ai/blog/kimi-k3-2-flash/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事記載のAPI価格（$0.30/$0.006/$1.20 per million tokens）とArtificial Analysisの評価値は、今回確認した公式資料では独立に確認できない。公式APIクイックスタートはK3.2 Flashを「暫未上线」とし、利用開始後の最低充值額を10元と記載。Kimi公式の料金記事はAPI価格を入力¥2、出力¥8、キャッシュ命中¥0.04 per million tokensと記載しているため、記事のUSD価格との換算・条件の対応は不明。記事の公開時点の記述として扱い、現在の提供状況や料金と同一視しない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/TiagerBao/status/2135313987315347960"
+      ],
+      "fetched_at": "2026-12-22T21:36:54.980582+00:00",
+      "path": "articles/2026-12-22-author-kimi-k3.2-flash-price-benchmarks-and-limits.md"
     },
     {
       "name": "Kimi K3.2 FlashのAIベンチマーク比較とトークン消費",
@@ -50580,6 +50616,37 @@
       "summary": "コーディングエージェント向けに、現代のWebプラットフォーム機能やベストプラクティス、ブラウザー互換性データを含むガイドを提供します。READMEには、ガイドの検索・ID指定での取得・コードベースの旧式パターンのスキャン機能が記載されています。対象分野としてCSSレイアウト、パフォーマンス、フォームとUI、アクセシビリ"
     },
     {
+      "name": "Moli",
+      "genre": "coding-agent",
+      "url": "https://github.com/lexmount/moli",
+      "repo": "lexmount/moli",
+      "license": "Apache-2.0",
+      "stars": 25395,
+      "language": "Rust",
+      "created": "2026-08-10",
+      "updated": "2026-12-22",
+      "forks": 755,
+      "open_issues": 1385,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 200415,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Manorgw/status/2135270361897837022"
+      ],
+      "fetched_at": "2026-12-22T21:41:24.877155+00:00",
+      "path": "entries/coding-agent/lexmount-moli.md",
+      "summary": "READMEの説明では、MoliはAIエージェント向けheadlessブラウザで、CLI、CDP、WebDriver Classic、WebDriver BiDiから利用できる。DOMやJavaScriptの操作、ページ取得、検索、自動化に対応するとしている。レイアウトや描画は要求時に実行する設計で、スクリーンショット"
+    },
+    {
       "name": "OpenWork",
       "genre": "coding-agent",
       "url": "https://github.com/different-ai/openwork",
@@ -63263,6 +63330,37 @@
       "summary": "Live2Dキャラクターのレイヤーアート、Cubismリギング、ジェスチャーアニメーション、VTube Studio設定に関するエージェント向け手順を提供する。README掲載のPythonスクリプトは、model3.json等の参照アセットや重複キー割当の確認、CSVに記録した幅の偏差チェック、PNG連番を比較するH"
     },
     {
+      "name": "browser4agent",
+      "genre": "coding-agent",
+      "url": "https://github.com/mantou132/browser4agent",
+      "repo": "mantou132/browser4agent",
+      "license": "MIT",
+      "stars": 54,
+      "language": "JavaScript",
+      "created": "2026-04-30",
+      "updated": "2026-12-22",
+      "forks": 7,
+      "open_issues": 3,
+      "commits_30d": 45,
+      "commit_cadence": "daily",
+      "commits_90d": 69,
+      "size_kb": 3188,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明とベンチマーク値は作者側の記載であり、独立した動作・性能検証は未実施。エージェントにはブラウザーのログイン状態やページ操作権限が渡るため、READMEは信頼できるエージェントとツールセットのみ接続するよう注意している。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Manorgw/status/2135303580680901042"
+      ],
+      "fetched_at": "2026-12-22T21:37:35.359250+00:00",
+      "path": "entries/coding-agent/mantou132-browser4agent.md",
+      "summary": "Chrome、Edge、Firefoxの既存タブやログイン済みセッションを、MCPまたはCLI Skill経由でAI Agentから利用するブラウザー拡張機能とNative Host。ページ内容、Cookie、localStorage、エラー、スクリーンショットの取得や、タブ上でのスクリプト実行、Chromium CD"
+    },
+    {
       "name": "pi-background-tasks",
       "genre": "coding-agent",
       "url": "https://github.com/ismailsaleekh/pi-background-tasks",
@@ -71036,6 +71134,38 @@
       "last_release_at": "2026-03-20",
       "path": "entries/finance-quant/ai4finance-foundation-finrl.md",
       "summary": "READMEでは、金融市場環境、DRLエージェント、金融アプリケーションの3層で構成される、教育・実験・研究プロトタイピング向けの金融強化学習フレームワークと説明されています。チュートリアルには、株価データの前処理、A2C・DDPG・PPO・TD3・SACの学習、MVOおよびDJIAとのバックテスト手順があります。説明"
+    },
+    {
+      "name": "InStock 股票系统",
+      "genre": "finance-quant",
+      "url": "https://github.com/myhhub/stock",
+      "repo": "myhhub/stock",
+      "license": "Apache-2.0",
+      "stars": 15705,
+      "language": "Python",
+      "created": "2023-03-21",
+      "updated": "2026-04-02",
+      "forks": 3188,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 27582,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "公式READMEがNavicat用の破解補丁と抽出コードを案内している。対象リポジトリの説明内にある具体的な問題として記録。 READMEのバックテスト、形態認識、計算性能に関する効果は作者の説明で、独立検証されていない。READMEにはNavicatの破解補丁の入手・適用手順も記載されているため、利用には法的・安全上の問題があり得る。データ取得元の利用条件や自動取引の実運用条件は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122648190889656526"
+      ],
+      "fetched_at": "2026-12-22T21:42:14.479756+00:00",
+      "path": "entries/finance-quant/myhhub-stock.md",
+      "summary": "公式READMEによると、日次の株式・ETFデータ取得、テクニカル指標・チップ分布の計算、61種類のK線形態認識、複数条件による選股、選股結果の検証・バックテストに対応する。Web表示はPC、タブレット、スマートフォン向けと説明されている。自動取引機能も記載されているが、READMEでは金銭に関わるリスクを理由に、組み"
     },
     {
       "name": "Awesome Systematic Trading",
@@ -101471,6 +101601,30 @@
       "summary": "Qwen4-35B-A3Bの中間層を複数回通すためのloop adapter。モデルカードによると、v2.2は12.8Mパラメータで、ベースモデルの重みを凍結したまま利用する。Apple Silicon向けMLX、Sushi、vLLM/Strata向けなど複数形式が掲載されている。"
     },
     {
+      "name": "Loyal 6GB",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "model": "LoyalAI/loyal-6gb",
+      "license": "apache-2.0",
+      "downloads": 340642,
+      "likes": 811,
+      "created": "2026-12-16",
+      "updated": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "BFCL・IFBench等のスコアはモデルカード掲載値で、独立検証や比較条件の詳細は確認できていない。投稿にあるApple Siliconでのmlx-lm実行はモデルカードで確認できず、公式のQuick startは指定コミットとパッチを適用したllama.cppを案内している。実行環境ごとの必要メモリや動作は未確認。",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/TiagerBao/status/2135288419001794840"
+      ],
+      "fetched_at": "2026-12-22T21:39:58Z",
+      "path": "models/model-serving/loyalai-loyal-6gb.md",
+      "summary": "Loyal AIのモデルカードは、Loyal 6GBを26.90Bパラメータ、262,144トークンのコンテキストを持つ三値量子化GGUFモデルとして説明し、思考とツール呼び出しに対応すると記載しています。BFCL v3 76.2、IFBench 75.9などのベンチマーク値も同カード掲載値です。これは配布者の報告であ"
+    },
+    {
       "name": "Lumine 2",
       "genre": "model-serving",
       "url": "https://huggingface.co/LumineResearch/Lumine2",
@@ -107688,6 +107842,37 @@
       "fetched_at": "2026-11-29T02:41:17.415540+00:00",
       "path": "entries/other/lovell-sharp.md",
       "summary": "一般的な画像形式をJPEG、PNG、WebP、GIF、AVIFなどへ変換し、サイズ変更できます。回転、領域の切り抜き、画像合成、ガンマ補正にも対応するとREADMEに記載されています。READMEの例では、入力画像を幅320・高さ240にリサイズしてWebPファイルへ出力しています。"
+    },
+    {
+      "name": "Argus",
+      "genre": "other",
+      "url": "https://github.com/Ray-lea/Argus",
+      "repo": "Ray-lea/Argus",
+      "license": "AGPL-3.0",
+      "stars": 32777,
+      "language": "Rust",
+      "created": "2026-10-12",
+      "updated": "2026-12-22",
+      "forks": 1087,
+      "open_issues": 225,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 67936,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Manorgw/status/2135403237016776772"
+      ],
+      "fetched_at": "2026-12-22T21:44:30.952575+00:00",
+      "path": "entries/other/ray-lea-argus.md",
+      "summary": "Windowsのプロセス、性能、履歴、ファイル占有、サービス、スタートアップ項目、ネットワーク接続を表示・管理するタスクマネージャー。プロセスの検索・並べ替え・終了、優先度やCPUコアの調整、CPU温度・電力やディスクSMART情報の表示などをREADMEが案内しています。MCP経由のローカルAIクライアントからの情報"
     },
     {
       "name": "Univer Office SDK",
