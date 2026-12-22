@@ -6151,14 +6151,14 @@
       "commit_cadence": "daily",
       "commits_30d": 32,
       "commits_90d": 43,
-      "fetched_at": "2026-12-21T20:38:34Z",
-      "forks": 2606,
-      "last_release": "v2.0.94",
-      "last_release_at": "2026-12-18",
-      "open_issues": 0,
+      "fetched_at": "2026-12-22T21:09:35Z",
+      "forks": 2609,
+      "last_release": "v2.0.95",
+      "last_release_at": "2026-12-22",
+      "open_issues": 2,
       "size_kb": 90202,
-      "stars": 26307,
-      "updated": "2026-12-21"
+      "stars": 26322,
+      "updated": "2026-12-22"
     },
     "danieljan-design/noxe-pixel-engine": {
       "archived": false,
@@ -6991,14 +6991,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-21T20:38:28Z",
-      "forks": 14,
+      "fetched_at": "2026-12-22T21:09:29Z",
+      "forks": 15,
       "last_release": "",
       "last_release_at": "",
-      "open_issues": 5,
-      "size_kb": 215691,
-      "stars": 197,
-      "updated": "2026-12-21"
+      "open_issues": 6,
+      "size_kb": 215705,
+      "stars": 198,
+      "updated": "2026-12-22"
     },
     "dreammis/social-auto-upload": {
       "archived": false,
@@ -7255,9 +7255,9 @@
     "ebony-vinyl/eac-desktop": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 28,
+      "commits_30d": 26,
       "commits_90d": 100,
-      "fetched_at": "2026-12-21T20:38:31Z",
+      "fetched_at": "2026-12-22T21:09:33Z",
       "forks": 102,
       "last_release": "launcher-v0.1.0",
       "last_release_at": "2026-10-25",
@@ -7339,16 +7339,16 @@
     "edgesentry/ontographia": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 54,
+      "commits_30d": 53,
       "commits_90d": 100,
-      "fetched_at": "2026-12-21T20:38:37Z",
+      "fetched_at": "2026-12-22T21:09:38Z",
       "forks": 5,
       "last_release": "v0.2.0",
       "last_release_at": "2026-12-19",
-      "open_issues": 16,
-      "size_kb": 6028,
+      "open_issues": 17,
+      "size_kb": 6030,
       "stars": 63,
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "edisonmbli/refactoring-ui-skill": {
       "archived": false,
@@ -17771,13 +17771,13 @@
       "commit_cadence": "daily",
       "commits_30d": 23,
       "commits_90d": 100,
-      "fetched_at": "2026-12-21T20:38:41Z",
+      "fetched_at": "2026-12-22T21:09:42Z",
       "forks": 259,
       "last_release": "v0.14.0",
       "last_release_at": "2026-12-05",
       "open_issues": 7,
       "size_kb": 1183,
-      "stars": 4126,
+      "stars": 4134,
       "updated": "2026-12-07"
     },
     "nanmicoder/dsh-agent-teams": {
