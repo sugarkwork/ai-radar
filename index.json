@@ -1,5 +1,5 @@
 {
-  "count": 5914,
+  "count": 5940,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -29271,6 +29271,24 @@
       "path": "articles/2026-10-23-jarvis11x-ai.md"
     },
     {
+      "name": "AI生成動画『熱病の忍者』制作の舞台裏：制作者インタビュー",
+      "genre": "article",
+      "url": "https://note.com/morikatron/n/n87d3315a6d37?hl=en",
+      "published": "2026-05-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作担当者が述べたワークフローとツール選択です。各工程の実用性や再現性は独立に確認されていません。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135271264956850519"
+      ],
+      "fetched_at": "2026-12-22T19:35:42.366488+00:00",
+      "path": "articles/2026-05-22-author-ai-9f2dcc4615.md"
+    },
+    {
       "name": "AI規制・Anthropicのロビー活動をめぐる投稿",
       "genre": "article",
       "url": "https://x.com/CaptG2/status/2134484016875131291",
@@ -30429,6 +30447,24 @@
       "path": "articles/2026-12-17-author-better-agent-memory-starts-before-retrieval.md"
     },
     {
+      "name": "Beyond traditional production: the filmmaker embracing artificial intelligence",
+      "genre": "article",
+      "url": "https://www.tvbeurope.com/artificial-intelligence/beyond-traditional-production-the-filmmaker-embracing-artificial-intelligence",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と制作実績は記事中の著者本人の説明に基づき、独立した実機検証や再現性確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902067609457061"
+      ],
+      "fetched_at": "2026-12-22T19:42:15.520447+00:00",
+      "path": "articles/2026-12-18-author-beyond-traditional-production-the-filmmaker-embracing-artificial-intelligence.md"
+    },
+    {
       "name": "BioNeMo Inference Runtime 0.3.0 リリースノート",
       "genre": "article",
       "url": "https://docs.nvidia.com/bionemo/inference-runtime/release-notes/0.3.0",
@@ -30821,6 +30857,24 @@
       "path": "articles/2026-11-03-author-cpython-0-day-vulnerabilities-threaten-the-ai-supply-chain.md"
     },
     {
+      "name": "CVE-2026-127227 — Red Hat Customer Portal",
+      "genre": "article",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-127227",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はKeycloak本体の修正版を26.8.3と記載しているが、このRed Hat資料が示すのはRed Hat製品ごとの修正状況であり、上流Keycloak本体の版数は確認できない。投稿の版数情報とRed Hat製品の修正情報を混同しないこと。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2134941760451232121"
+      ],
+      "fetched_at": "2026-12-22T19:41:27.524072+00:00",
+      "path": "articles/2026-12-15-author-cve-2026-127227-red-hat-customer-portal.md"
+    },
+    {
       "name": "CVE-2026-140450：Hitachi Replication Managerのパストラバーサル脆弱性",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-140450",
@@ -30925,6 +30979,24 @@
       ],
       "fetched_at": "2026-12-22T10:01:19.830657+00:00",
       "path": "articles/2026-11-16-author-california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms.md"
+    },
+    {
+      "name": "Can I make long AI videos without coding?",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/aifilmmaking/comments/1yp90p6/can_i_make_long_ai_videos_without_coding/",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作途中の投稿者による報告で、完成作品や手順の再現性は確認されていない。Kling 4.5のクリップ長・音声機能、Plusプランのクレジット条件や画像モデルの利用条件は投稿中の記述であり、ここでは独立確認していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902067609457061"
+      ],
+      "fetched_at": "2026-12-22T19:42:46.607758+00:00",
+      "path": "articles/2026-12-20-author-can-i-make-long-ai-videos-without-coding.md"
     },
     {
       "name": "Cerebras secures Microsoft as a customer",
@@ -34686,6 +34758,24 @@
       "path": "articles/2026-12-18-author-have-claude-find-verification-codes-on-team-plans.md"
     },
     {
+      "name": "Higgsfield AI Filmmaking Pipeline: The Masterclass Breakdown",
+      "genre": "article",
+      "url": "https://higgsfield.ai/@mat_consultinglab/blogs/higgsfield-ai-filmmaking-pipeline-the-masterclass-breakdown",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順やモデルごとの特性は著者によるワークショップの解説・報告であり、独立した実用性や再現性は確認していない。モデル名や上限などの記述は記事公開時点の説明。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902067609457061"
+      ],
+      "fetched_at": "2026-12-22T19:42:54.757298+00:00",
+      "path": "articles/2026-12-17-author-higgsfield-ai-filmmaking-pipeline-the-masterclass-breakdown.md"
+    },
+    {
       "name": "Highlights from Git 2.98",
       "genre": "article",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
@@ -34772,6 +34862,24 @@
       ],
       "fetched_at": "2026-12-13T06:24:44.078654+00:00",
       "path": "articles/2026-12-07-author-how-anthropic-s-engineers-turn-ideas-into-ai-agents.md"
+    },
+    {
+      "name": "How Gabo Produces One-Hour AI Films With Higgsfield",
+      "genre": "article",
+      "url": "https://higgsfield.ai/blog/el-libro-sagrado-higgsfield-case-study",
+      "published": "2026-09-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順や成果は記事中のHiggsfieldおよびGaboによる説明で、独立した実用性・再現性の確認はありません。モデル名や制作環境の記述は記事掲載時点のものです。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902067609457061"
+      ],
+      "fetched_at": "2026-12-22T19:48:27.812608+00:00",
+      "path": "articles/2026-09-22-author-how-gabo-produces-one-hour-ai-films-with-higgsfield.md"
     },
     {
       "name": "How Language Structure Shapes Cross-Lingual Model Merging",
@@ -34966,6 +35074,24 @@
       "path": "articles/2026-11-06-author-how-to-hand-your-entire-content-routine-to-grok-bot-and-stop-paying-for-it-full.md"
     },
     {
+      "name": "How to Make an AI Short Drama Series (Full Guide)",
+      "genre": "article",
+      "url": "https://higgsfield.ai/blog/how-to-make-ai-short-drama-series",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された手順と機能の実用性・再現性は独立検証していない。効果に関する説明はHiggsfieldの記事による。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902067609457061"
+      ],
+      "fetched_at": "2026-12-22T19:42:52.066241+00:00",
+      "path": "articles/2026-11-17-author-how-to-make-an-ai-short-drama-series-full-guide.md"
+    },
+    {
       "name": "How to Run Muse Glimmer 1.5 30B Uncensored Locally: GGUF, Hardware and Benchmarks",
       "genre": "article",
       "url": "https://atomic.chat/blog/guides/how-to-run-muse-glimmer-1-5-30b-uncensored-locally",
@@ -35071,6 +35197,24 @@
       ],
       "fetched_at": "2026-12-21T21:49:51.830440+00:00",
       "path": "articles/2026-12-18-author-how-to-gain-followers-on-x.md"
+    },
+    {
+      "name": "How to make a short film with an AI agent in 7 steps, using Muse Video 2.0 on Higgsfield",
+      "genre": "article",
+      "url": "https://higgsfield.ai/guides/muse-video-film",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作時間（生成4時間・後処理6時間）やモデルの挙動はHiggsfieldの制作報告であり、独立実測ではない。別の利用者による実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902067609457061"
+      ],
+      "fetched_at": "2026-12-22T19:42:26.517086+00:00",
+      "path": "articles/2026-12-16-author-how-to-make-a-short-film-with-an-ai-agent-in-7-steps-using-muse-video-2.0-on-hig.md"
     },
     {
       "name": "How to set up Claude",
@@ -38682,6 +38826,24 @@
       "path": "articles/2026-11-12-author-only-as-safe-as-the-weakest-agent-a-break-that-appears-only-when-the-system-is-m.md"
     },
     {
+      "name": "Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer",
+      "genre": "article",
+      "url": "https://www.deeplearning.ai/the-batch/open-weights-are-under-threat",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「登録要件が安全性を高めない」「悪意ある利用者は回避できる」といった効果の評価は著者の主張であり、独立した実証結果としては確認していない。法案本文では、対象モデルの配布プラットフォームに登録情報の収集を求める案が示されている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135246597776974096"
+      ],
+      "fetched_at": "2026-12-22T19:36:19.401970+00:00",
+      "path": "articles/2026-12-18-author-open-weights-are-under-threat-the-proposed-trace-act-would-restrict-access-to-op.md"
+    },
+    {
       "name": "OpenAI Disbands Its Robotics Team: Why GPT-6 Astra Is the New Robot Brain",
       "genre": "article",
       "url": "https://explainx.ai/blog/openai-disbands-robotics-team-gpt-6-astra-robots-fortune-2026",
@@ -40550,6 +40712,56 @@
       "path": "articles/2026-12-16-author-scenecompiler-build-less-see-better-for-token-efficient-spatial-reasoning-over-v.md"
     },
     {
+      "name": "Scriptnotes 第219集文字稿：Aline 的节目首播那集",
+      "genre": "article",
+      "url": "https://johnaugust.com/2015/scriptnotes-ep-219-the-one-where-alines-show-debuts-transcript",
+      "published": "2015-10-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "文字稿未提到投稿摘要所说的“门外脚步突然停下”，也未提出把环境事件加入双人戏的这一具体做法；不要将该例子归于本文。本文讨论的是场景分析与状态变化，不是经独立验证的效果保证。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135271264956850519"
+      ],
+      "fetched_at": "2026-12-22T19:41:00.256565+00:00",
+      "path": "articles/2015-10-13-author-scriptnotes-219-aline.md"
+    },
+    {
+      "name": "Scriptnotes, Ep 370: Two Things at the Same Time — Transcript",
+      "genre": "article",
+      "url": "https://johnaugust.com/2018/scriptnotes-ep-370-two-things-at-the-same-time-transcript",
+      "published": "2018-10-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135271264956850519"
+      ],
+      "fetched_at": "2026-12-22T19:39:36.999714+00:00",
+      "path": "articles/2018-10-11-author-scriptnotes-ep-370-two-things-at-the-same-time-transcript.md"
+    },
+    {
+      "name": "Scriptnotes, Ep 408: Rolling Dice, Transcript",
+      "genre": "article",
+      "url": "https://johnaugust.com/2019/scriptnotes-ep-408-rolling-dice-transcript",
+      "published": "2019-07-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135271264956850519"
+      ],
+      "fetched_at": "2026-12-22T19:36:35.786466+00:00",
+      "path": "articles/2019-07-19-author-scriptnotes-ep-408-rolling-dice-transcript.md"
+    },
+    {
       "name": "Sculpt3D: Multi-View Consistent Text-to-3D Generation with Sparse 3D Prior",
       "genre": "article",
       "url": "https://arxiv.org/abs/2403.09140",
@@ -41093,6 +41305,24 @@
       ],
       "fetched_at": "2026-12-04T11:27:28.301391+00:00",
       "path": "articles/2026-11-05-author-tcsexam-evaluating-frontier-llms-on-the-full-range-of-tcs-research.md"
+    },
+    {
+      "name": "TOTOLINK A3700R setStaticDhcpRules のOSコマンドインジェクション（CVE-2026-156583）",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-156583",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記録は攻撃手法が公開されたと述べるが、参照された技術資料の内容は今回確認できておらず、手法の実用性や再現性は未確認。影響条件や修正版の有無も記録の記載範囲を超えて確認していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135246821077475447"
+      ],
+      "fetched_at": "2026-12-22T19:46:26.820210+00:00",
+      "path": "articles/2026-12-21-author-totolink-a3700r-setstaticdhcprules-os-cve-2026-156583-bcb1e03ae5.md"
     },
     {
       "name": "TTB: Test-time Baking for Efficient Rendering of Decoder-only View Synthesis Models",
@@ -43483,6 +43713,40 @@
       "path": "articles/2026-11-06-author-e-means-outperforming-k-means-in-one-tenth-the-epochs.md"
     },
     {
+      "name": "ferret Oneの外部連携認証情報窃取事案と取引先対応の手順",
+      "genre": "article",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/basic-ferret-one-cyberattack-106-sites-salesforce-data-breach-20261221/",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2134944583134109986"
+      ],
+      "fetched_at": "2026-12-22T19:35:12.045630+00:00",
+      "path": "articles/2026-12-21-author-ferret-one.md"
+    },
+    {
+      "name": "iOS 27.3.1・iPadOS 27.3.1 のセキュリティ内容（MobileBackup）",
+      "genre": "article",
+      "url": "https://support.apple.com/en-us/150281",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるCVSS v3.1 7.0はリンク先のApple資料では確認できないため、ここでは採用していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135246821077475447"
+      ],
+      "fetched_at": "2026-12-22T19:44:14.366846+00:00",
+      "path": "articles/2026-12-21-author-ios-27.3.1-ipados-27.3.1-mobilebackup.md"
+    },
+    {
       "name": "iPhone『削除済み写真173,521件』主張の検証（PhotoData/Thumbnails）",
       "genre": "article",
       "url": "https://x.com/Bober_smart/status/2114352296913961208",
@@ -44140,6 +44404,24 @@
       ],
       "fetched_at": "2026-12-02T19:39:12.178351+00:00",
       "path": "articles/2026-12-02-author-pop-idc2026.md"
+    },
+    {
+      "name": "カインズ、不正アクセスで会員情報最大約176万件など漏えいの可能性",
+      "genre": "article",
+      "url": "https://news.yahoo.co.jp/articles/cb9eb3eb84d7aaff1f09493704b6336ca131bcf4",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "件数は漏えいの可能性がある最大値で、対象者ごとの情報項目は一律ではありません。カインズは原因と対象情報の詳細を引き続き調査中としています。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135246871048376701"
+      ],
+      "fetched_at": "2026-12-22T19:43:16.805659+00:00",
+      "path": "articles/2026-12-21-author-176.md"
     },
     {
       "name": "カスケード型音声対話で宿泊予約の電話応対デモを作る 〜投機的実行で待ち時間を減らす〜",
@@ -46123,6 +46405,24 @@
       ],
       "fetched_at": "2026-12-21T22:08:35.763177+00:00",
       "path": "articles/2026-11-16-author-q3-308-ai-94.md"
+    },
+    {
+      "name": "第一ホテル東京の宿泊予約情報漏えいに関するお知らせ",
+      "genre": "article",
+      "url": "https://www.hankyu-hotel.com/topics/2026/20261222",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "漏えいの可能性がある情報としての公表であり、個別の対象者や実際の閲覧・流出範囲は確定していない。今回、公式サイトの指定URLは直接取得できず、公式ドメイン上の別パスに掲載された同内容の発表を確認した。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135246871048376701"
+      ],
+      "fetched_at": "2026-12-22T19:42:46.225330+00:00",
+      "path": "articles/2026-12-22-author-434415f7.md"
     },
     {
       "name": "第三者のSkill・MCPサーバーを導入する前の確認手順",
@@ -79927,6 +80227,35 @@
       "summary": "世界各地の無料テレビ局のM3Uプレイリストを提供する。READMEは、放送を無料で受信できる地域別リストを案内し、インターネット上の無料配信先としてPlex TV、Pluto TV、Redbox Live TV、Roku TV、Samsung TV Plus、YouTubeのライブチャンネルを挙げている。"
     },
     {
+      "name": "SpinKit",
+      "genre": "link-asset",
+      "url": "https://github.com/tobiasahlin/SpinKit",
+      "repo": "tobiasahlin/SpinKit",
+      "license": "MIT",
+      "stars": 19305,
+      "language": "CSS",
+      "created": "2013-12-12",
+      "updated": "2020-08-01",
+      "forks": 1746,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 265,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/awe0_io/status/2134937735714730399"
+      ],
+      "fetched_at": "2026-12-22T19:38:13.147759+00:00",
+      "path": "entries/link-asset/tobiasahlin-spinkit.md",
+      "summary": "CSSアニメーションによる複数のローディングスピナーを利用できます。READMEでは、transform と opacity のアニメーションを使うと説明されています。"
+    },
+    {
       "name": "Awesome Zhuiju Free",
       "genre": "link-asset",
       "url": "https://github.com/laoma528/awesome-zhuiju-free",
@@ -80266,6 +80595,99 @@
       "fetched_at": "2026-12-19T02:26:34.258341+00:00",
       "path": "entries/link-asset/pqoqubbw-icons.md",
       "summary": "READMEは本プロジェクトをアニメーション付きアイコンのコレクションとして紹介しています。デモとしてlucide-animated.comを案内しています。"
+    },
+    {
+      "name": "Single Element CSS Spinners",
+      "genre": "link-asset",
+      "url": "https://github.com/lukehaas/css-loaders",
+      "repo": "lukehaas/css-loaders",
+      "license": "MIT",
+      "stars": 7047,
+      "language": "CSS",
+      "created": "2014-05-06",
+      "updated": "2025-02-21",
+      "forks": 997,
+      "open_issues": 21,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 124,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2134937735714730399"
+      ],
+      "fetched_at": "2026-12-22T19:38:40.151309+00:00",
+      "path": "entries/link-asset/lukehaas-css-loaders.md",
+      "summary": "CSSでアニメーションするローディングスピナー集。READMEでは各スピナーをloaderクラス付きの単一のdivで構成し、テキスト「Loading...」をスクリーンリーダー向けおよび古いブラウザー向けの代替表示として使うと説明している。"
+    },
+    {
+      "name": "SVG Spinners (CSS & SMIL)",
+      "genre": "link-asset",
+      "url": "https://github.com/n3r4zzurr0/svg-spinners",
+      "repo": "n3r4zzurr0/svg-spinners",
+      "stars": 7046,
+      "forks": 835,
+      "open_issues": 5,
+      "size_kb": 174,
+      "language": "SVG",
+      "created": "2022-06-11",
+      "updated": "2023-05-05",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2134937735714730399"
+      ],
+      "fetched_at": "2026-12-22T19:38:50.278480+00:00",
+      "path": "entries/link-asset/n3r4zzurr0-svg-spinners.md",
+      "summary": "CSSまたはSMILでアニメーションするSVGスピナーを利用できます。READMEにはリングやドットなど複数のデザインが掲載されています。"
+    },
+    {
+      "name": "SVG-Loaders",
+      "genre": "link-asset",
+      "url": "https://github.com/SamHerbert/SVG-Loaders",
+      "repo": "SamHerbert/SVG-Loaders",
+      "license": "MIT",
+      "stars": 7034,
+      "language": "HTML",
+      "created": "2014-11-20",
+      "updated": "2025-01-02",
+      "forks": 4668,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 61,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは全ブラウザーがSVG、特にアニメーションSVGをサポートするわけではないと説明されています。利用環境での対応状況とフォールバックの要否を確認してください。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2134937735714730399"
+      ],
+      "fetched_at": "2026-12-22T19:38:50.278480+00:00",
+      "path": "entries/link-asset/samherbert-svg-loaders.md",
+      "summary": "ローディング表示に使えるアニメーションSVGを提供します。READMEではプレビュー先としてプロジェクトのデモページを案内しています。"
     },
     {
       "name": "Shadowrocket 使用手册",
@@ -81156,6 +81578,37 @@
       "fetched_at": "2026-12-11T12:23:13.047376+00:00",
       "path": "entries/link-asset/szabadkai-c64-keyboard-font.md",
       "summary": "Commodore 64のキーキャップの文字を写真から再構成したフォント。大文字、数字、句読点、矢印、£、π、一部のアクセント付き文字、f1〜f12のラベル、63種類のPETSCII前面グラフィックを収録。小文字入力は大文字として表示される。TTF/OTF、Webフォント、編集可能なアウトライン、プレビューを含む。"
+    },
+    {
+      "name": "一至九年级教材 PDF",
+      "genre": "link-asset",
+      "url": "https://github.com/NBrangerF/China-Textbook-New",
+      "repo": "NBrangerF/China-Textbook-New",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは確認できていません。READMEは2022年課標修訂版について国家平台の原件と照合しファイルの校验值が一致したと述べていますが、この確認はREADME記載の主張であり、ここでは独立検証していません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 635,
+      "forks": 101,
+      "open_issues": 3,
+      "size_kb": 8705781,
+      "language": "Python",
+      "created": "2026-11-01",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 16,
+      "commits_90d": 38,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2135373038619169020"
+      ],
+      "fetched_at": "2026-12-22T19:44:28.944161+00:00",
+      "path": "entries/link-asset/nbrangerf-china-textbook-new.md",
+      "summary": "小学1年生から中学9年生までの教材PDFを、学年・教科・教材版から探して開けます。READMEによれば、239冊を掲載し、そのうち189冊が2022年課標修訂版です。143冊はkebiao.orgでオンライン閲覧でき、対応する課標も確認できるとREADMEに記載されています。"
     },
     {
       "name": "Awesome Free AI Books",
@@ -111970,6 +112423,37 @@
       "summary": "Rust風の依存型付き言語で、関数のrequires/ensures契約をAnTTで記述し、MIR上の証明義務を扱う。READMEによると、検証済みバックエンドでx86 Linux実行ファイルへ変換する。README掲載のデモには、式言語コンパイラ、zlib、レイトレーサー、およびx86モデル上でのLinuxやアプリケ"
     },
     {
+      "name": "Loaders.css",
+      "genre": "other",
+      "url": "https://github.com/ConnorAtherton/loaders.css",
+      "repo": "ConnorAtherton/loaders.css",
+      "license": "unknown",
+      "stars": 10212,
+      "language": "CSS",
+      "created": "2015-02-20",
+      "updated": "2023-05-03",
+      "forks": 1180,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 328,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2134937735714730399"
+      ],
+      "fetched_at": "2026-12-22T19:38:13.140570+00:00",
+      "path": "entries/other/connoratherton-loaders.css.md",
+      "summary": "CSSだけで作られたローディングアニメーション集。READMEは、描画やレイアウト計算の負荷を避けるため各アニメーションで使うCSSプロパティを限定していると説明しています。"
+    },
+    {
       "name": "Defuddle",
       "genre": "other",
       "url": "https://github.com/kepano/defuddle",
@@ -121651,6 +122135,37 @@
       "fetched_at": "2026-12-09T06:35:18.000870+00:00",
       "path": "entries/other/silentely-esim-tools.md",
       "summary": "作者は、既存のGiffgaffまたはSimyo契約者向けに、物理SIMからeSIMへの切替、端末変更時のeSIM移行、QRコードとLPA文字列の生成に対応すると説明している。GiffgaffはSMS認証による有効化、または公式アプリで£10を支払済みの場合のeSIM取得、Simyoはアカウントログイン後の端末変更または"
+    },
+    {
+      "name": "LDRS",
+      "genre": "other",
+      "url": "https://github.com/GriffinJohnston/ldrs",
+      "repo": "GriffinJohnston/ldrs",
+      "license": "MIT",
+      "language": "TypeScript",
+      "created": "2022-03-31",
+      "updated": "2025-10-22",
+      "forks": 87,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1023,
+      "archived": false,
+      "stars": 2245,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2134937735714730399"
+      ],
+      "fetched_at": "2026-12-22T19:40:11.885920+00:00",
+      "path": "entries/other/griffinjohnston-ldrs.md",
+      "summary": "READMEによると、HTML・CSSと軽量なSVGで作られた44種類のローダーをWebコンポーネントおよびReactコンポーネントとして利用できます。サイズ、色、線幅、アニメーション速度を調整できます。React、Vue、Svelte、Solid、プレーンHTMLなどでの利用を説明しています。"
     },
     {
       "name": "HaxeFlixel",
@@ -136629,6 +137144,37 @@
       "summary": "8×8・16×16・32×32のキャンバスでピクセルアートを作成できます。描画、消去、塗りつぶし、移動、16段階のUndo/Redo、作品の保存・複製・プレビュー、PNG出力に対応します。4〜16色のLospec .hex パレットを取り込めます。"
     },
     {
+      "name": "单词斩怪大作战（Word Rush）",
+      "genre": "other",
+      "url": "https://github.com/yuankui/wordrush",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではライセンスが確認できません。Android版はdebug署名で、READMEによるとアプリストアには掲載できません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "yuankui/wordrush",
+      "stars": 38,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 3,
+      "language": "unknown",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2135347544750457067"
+      ],
+      "fetched_at": "2026-12-22T19:46:41.557410+00:00",
+      "path": "entries/other/yuankui-wordrush.md",
+      "summary": "横画面で主人公が自動で進む英単語クイズゲーム。画面に出る英単語に対して4つの中国語選択肢から回答し、正解すると攻撃します。README記載の語彙セットは小学校・中学校・高校・四級・六級・IELTS・TOEFLの7種類です。"
+    },
+    {
       "name": "Map Art Maker for Minecraft",
       "genre": "other",
       "url": "https://github.com/gd-codes/mc-pixelart-maker",
@@ -147577,6 +148123,37 @@
       "fetched_at": "2026-12-21T00:05:22.848490+00:00",
       "path": "entries/rag/gogoymh-ontology-anything.md",
       "summary": "READMEによると、文書・画像・音声・動画や構造化データから、スキーマに沿ったエンティティと関係を抽出する。ページ、セル、行、時刻などの出典情報を保持し、引用を原資料で確認できないモデル出力は保留する。CSVなど一部の形式はモデル呼び出しなしで処理できる。実用性・再現性は独立に未確認（unverified）。"
+    },
+    {
+      "name": "EasyRead",
+      "genre": "rag",
+      "url": "https://github.com/Edwardxlai/easyread",
+      "repo": "Edwardxlai/easyread",
+      "license": "MIT",
+      "stars": 1544,
+      "language": "Python",
+      "created": "2026-09-30",
+      "updated": "2026-12-22",
+      "forks": 136,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 19820,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "翻訳・質問に使えるCLIやモデルAPIの具体的な対応範囲、利用料金、アカウントやAPIキーなどの条件は、添付READMEだけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2135364733880401993"
+      ],
+      "fetched_at": "2026-12-22T19:45:04.846592+00:00",
+      "path": "entries/rag/edwardxlai-easyread.md",
+      "summary": "公式READMEによると、PDFを文献庫に追加して段落ごとに翻訳を読み、原文やPDFページと照合できます。段落へのメモ、AIへの質問、文献庫全体への質問も案内されています。文献庫はローカルに保存され、翻訳や質問では関連内容が選択したモデルに送られると説明されています。"
     },
     {
       "name": "search-index",
