@@ -1,5 +1,5 @@
 {
-  "count": 5673,
+  "count": 5697,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11752,6 +11752,37 @@
       "summary": "公式READMEによると、STL・OBJ・STEP・3MFモデルの表示、G-code・BGCodeのレイヤーごとの確認（多色プリントを含む）、フィラメント色や仕上がり・照明の調整、PNG保存、ターンテーブル動画とレイヤー timelapse の記録に対応する。PNGは最大3840×2160で、透過背景を選べる。書き出し"
     },
     {
+      "name": "ComfyUI-MFM (Mesh Face Motion)",
+      "genre": "3d-motion",
+      "url": "https://github.com/alisson-anjos/ComfyUI-MFM",
+      "repo": "alisson-anjos/ComfyUI-MFM",
+      "license": "Apache-2.0",
+      "stars": 11,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-21",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 644,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明に基づく登録。実用・再現性は未確認。投稿で言及されたMiniMax H3 Ref2VAとの連携やLoRAの容量・効果は添付READMEでは確認できないため、機能説明には含めない。実験的なVLM自動修正ワークフローは作者が未テストと明記している。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Alissonerdx/status/2135062388986540033"
+      ],
+      "fetched_at": "2026-12-22T14:08:33.721979+00:00",
+      "path": "entries/3d-motion/alisson-anjos-comfyui-mfm.md",
+      "summary": "動画の顔をGoogle GNM v4の3D頭部メッシュにフィットし、黒背景や元動画への重ね描画を行う。動画の動きを参照画像に転写し、頭部形状の交換、顔写真のUVテクスチャ化、複数人物の追跡、SAM 3D Bodyの身体と頭部の結合も扱う。"
+    },
+    {
       "name": "GenRA",
       "genre": "3d-motion",
       "url": "https://github.com/MacPaw/GenRA",
@@ -21986,6 +22017,37 @@
       "summary": "公式READMEによると、NOCAはデスクトップアプリ、ブラウザ、ターミナルを対象にAIエージェントの実験を行うためのツールキット。CLIから複数のVMとエージェント用サンドボックスを管理し、タスクの開始・監視を行う。エージェントは計画、ツール実行、結果評価を担う役割で構成され、計画と実行に異なるOpenAI互換エンド"
     },
     {
+      "name": "Reformed Agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/yungSNAT/reformed-agent",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hermes Agent との機能互換性は作者の目標として記載されている。完全な互換性や速度・省リソースの効果は添付READMEから確認できない。外部ツールを利用する機能には個別の依存関係がある。",
+      "repo": "yungSNAT/reformed-agent",
+      "stars": 1147,
+      "forks": 133,
+      "open_issues": 122,
+      "size_kb": 78576,
+      "language": "Rust",
+      "created": "2026-11-09",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134136723554570685"
+      ],
+      "fetched_at": "2026-12-22T14:09:50.019789+00:00",
+      "path": "entries/agent-framework/yungsnat-reformed-agent.md",
+      "summary": "作者によると、CLI またはチャットプラットフォームから利用できる Rust 製の自律エージェントランタイム。Python・Node.js のランタイムを必要とせずに本体を導入できる。動画処理の FFmpeg や一部の MCP サーバーの npx など、外部プログラムを呼ぶ機能では別途インストールが必要。"
+    },
+    {
       "name": "App Sandbox",
       "genre": "agent-framework",
       "url": "https://github.com/jamesstringer90/appsandbox",
@@ -23159,6 +23221,37 @@
       "summary": "学生・新卒向けの求人検索と応募支援ツール。/discoverで公開求人一覧や企業の求人ページを読み、適合度を評価する。/applyでは求人ごとにChromeウィンドウを開いてフォームを入力し、ページから回答を読み戻して確認したうえで、利用者が承認した応募を送信する。完了できないフォームは理由とともに保留する。"
     },
     {
+      "name": "BotArk",
+      "genre": "agent-framework",
+      "url": "https://github.com/qybaihe/botark",
+      "repo": "qybaihe/botark",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アカウント分離、プロキシの障害時遮断、暗号化、重複送信防止の保証は作者の説明。各サービスの利用規約への適合性は未確認。",
+      "stars": 416,
+      "forks": 61,
+      "open_issues": 12,
+      "size_kb": 29493,
+      "language": "TypeScript",
+      "created": "2026-11-03",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134136723554570685"
+      ],
+      "fetched_at": "2026-12-22T14:09:44.040668+00:00",
+      "path": "entries/agent-framework/qybaihe-botark.md",
+      "summary": "READMEによると、Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark、Hermesを同じデスクトップから利用できる。協調ルームでは自動ラウンドテーブルと手動メンションを切り替えられる。ローカルフォルダーの許可リスト、MCPツール呼び出しの承認、成果物の一覧表"
+    },
+    {
       "name": "Oh My Hermes (OMH)",
       "genre": "agent-framework",
       "url": "https://github.com/witt3rd/oh-my-hermes",
@@ -24309,6 +24402,35 @@
       "summary": "READMEによると、Hermes Agentのstate.dbからセッションログを読み、ツールエラー、リトライの繰り返し、利用者の訂正や明示的な不満を分析して、スキルごとの成功率と弱点を整理します。弱点に応じたスキルの修正・新規作成や、弱いスキルへのGEPAによる自己進化を行い、CLIまたはTelegram向けのレポ"
     },
     {
+      "name": "OS¹",
+      "genre": "agent-framework",
+      "url": "https://github.com/nickvasilescu/os1-her",
+      "repo": "nickvasilescu/os1-her",
+      "stars": 189,
+      "forks": 49,
+      "open_issues": 1,
+      "size_kb": 1201,
+      "language": "Python",
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134136723554570685"
+      ],
+      "fetched_at": "2026-12-22T14:09:43.278157+00:00",
+      "path": "entries/agent-framework/nickvasilescu-os1-her.md",
+      "summary": "音声操作、Three.jsによる視覚表示、Hermesのバックグラウンド処理、Composio連携を統合する。作者は操作の取り消しキューや確認付き操作、2台のコンピューターへのアクセス制御を説明している。"
+    },
+    {
       "name": "neo4jev — Graph Navigation Demo (TypeSafe Jev + Neo4j)",
       "genre": "agent-framework",
       "url": "https://github.com/jexp/neo4jev",
@@ -24904,6 +25026,37 @@
       "fetched_at": "2026-12-17T10:15:36.880741+00:00",
       "path": "entries/agent-framework/adolanium-hermes-whiteboard.md",
       "summary": "Hermes Desktop向けのエージェント型ホワイトボード。READMEによると、文章で計画を伝えるとルート・列・マップ形式で配置し、ルートを実行すると各地点の作業を最大3エージェントで進め、前段の成果を次へ渡して最後に概要を作成します。ノートのグループ化、選択項目への質問、結果のノート化、HermesチャットやK"
+    },
+    {
+      "name": "Ruby for Hermes",
+      "genre": "agent-framework",
+      "url": "https://github.com/AtlasOmnia/ruby-for-hermes",
+      "repo": "AtlasOmnia/ruby-for-hermes",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Windows 11は練習用プレビューで、実際のメッセージ送信環境は未検証とREADMEに明記されている。",
+      "stars": 123,
+      "forks": 11,
+      "open_issues": 11,
+      "size_kb": 10299,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 97,
+      "commits_90d": 97,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134136723554570685"
+      ],
+      "fetched_at": "2026-12-22T14:10:01.602506+00:00",
+      "path": "entries/agent-framework/atlasomnia-ruby-for-hermes.md",
+      "summary": "作者の説明では、RubyはHermesの専用プロファイルで動作し、予定や期限を確認して自発的に通知する。参照可能な情報、割り込みのタイミング、通知先を利用者が選べる。新規インストール時は練習モードで定期チェックは停止している。"
     },
     {
       "name": "Ablagent",
@@ -29399,6 +29552,25 @@
       "path": "articles/2026-11-10-author-apple-mac-harbor.md"
     },
     {
+      "name": "ArtexPot: the honeypots that hack Artex back",
+      "genre": "article",
+      "url": "https://nebusec.ai/research/artexpot/",
+      "published": "2026-11-28",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "記事は対象エージェントの環境で任意コードを実行する仕組みとリバースシェルの取得を報告している。無許可の環境への適用は危険。 記事にはエージェント側でのコード実行を伴う能動的な反撃研究が含まれる。著者の実験結果は独立検証されていない。公開環境への反撃には権限・法的な問題がある。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/wquguru/status/2135044628617597103"
+      ],
+      "fetched_at": "2026-12-22T14:07:38.161551+00:00",
+      "path": "articles/2026-11-28-author-artexpot-the-honeypots-that-hack-artex-back.md"
+    },
+    {
       "name": "Artificial Analysis releases Intelligence Index v5.1",
       "genre": "article",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ynwwtw/artificial_analysis_releases_intelligence_index/",
@@ -32066,6 +32238,25 @@
       ],
       "fetched_at": "2026-12-12T05:40:06.071336+00:00",
       "path": "articles/2026-12-09-author-expert-tiering-on-unified-memory-running-a-188-gb-mixture-of-experts-model-on-a.md"
+    },
+    {
+      "name": "FBI says Artex AI open source hacking tool used to breach networks in ‘under three hours’",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
+      "published": "2026-11-16",
+      "author": "Zack Whittaker",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の日付と件数はFBI原資料と異なる。FLASHは11月13日、韓国の被害者は約6万7千人、ConnectWise関連の2,250超はサインイン試行先のテナント数。侵入成功数としては確認できない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/neuronxwhite/status/2122566785253929188"
+      ],
+      "fetched_at": "2026-12-22T14:19:11.362066+00:00",
+      "path": "articles/2026-11-16-zack-whittaker-fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-thre.md"
     },
     {
       "name": "FLUX3D: High-Fidelity 3D Gaussian Generation with Diffusion-Aligned Sparse Representation",
@@ -35545,6 +35736,38 @@
       ],
       "fetched_at": "2026-11-27T10:21:05.778356+00:00",
       "path": "articles/2025-03-19-author-mcp-api.md"
+    },
+    {
+      "name": "MMFlash: Faster Speculative Decoding for Vision-Language Models",
+      "genre": "article",
+      "url": "https://arxiv.org/pdf/2611.18482",
+      "published": "2026-11-13",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122544017854357908"
+      ],
+      "fetched_at": "2026-12-22T14:09:33.815275+00:00",
+      "path": "articles/2026-11-13-author-mmflash-faster-speculative-decoding-for-vision-language-models-dba4a6e821974094.md"
+    },
+    {
+      "name": "MMFlash: Faster Speculative Decoding for Vision-Language Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.18482",
+      "published": "2026-11-13",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122544017854357908"
+      ],
+      "fetched_at": "2026-12-22T14:08:59.113543+00:00",
+      "path": "articles/2026-11-13-author-mmflash-faster-speculative-decoding-for-vision-language-models.md"
     },
     {
       "name": "MOIRA: Mass-Oriented Indexing with Ragged Attention for Long-Context Decoding",
@@ -41125,6 +41348,22 @@
       ],
       "fetched_at": "2026-11-16T08:19:15.035623+00:00",
       "path": "articles/2026-11-13-author-what-caused-the-microsoft-365-outage-of-november-12-2026.md"
+    },
+    {
+      "name": "What agentic AI actually means for creatives",
+      "genre": "article",
+      "url": "https://www.creativebloq.com/features/what-agentic-ai-actually-means-for-creatives",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902021434278323"
+      ],
+      "fetched_at": "2026-12-22T14:15:27.330423+00:00",
+      "path": "articles/2026-12-18-author-what-agentic-ai-actually-means-for-creatives.md"
     },
     {
       "name": "What are vector embeddings? An interactive guide",
@@ -74806,6 +75045,30 @@
       "summary": "配布元は、Qwen-Image-2.1をベースにしたコミュニティ改変版として、テキストからの画像生成と画像編集に対応すると説明。GGUF、FP8、INT8、NF4などの量子化ビルドを掲載し、ComfyUIとDiffusersでの利用例を示している。"
     },
     {
+      "name": "Chroma1-HD",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/lodestones/Chroma1-HD",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。投稿の厚塗り・欧米アート調カートゥーンへの適性と自然言語理解の強さは、公式資料で比較検証を確認できていない。公式モデルカードは特定の安全フィルターへの調整を行っていないと説明している。",
+      "model": "lodestones/Chroma1-HD",
+      "downloads": 132604,
+      "likes": 493,
+      "created": "2025-08-08",
+      "updated": "2025-10-23",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/freeman1266/status/2134969057862369290"
+      ],
+      "fetched_at": "2026-12-22T14:13:00Z",
+      "path": "models/image-gen/lodestones-chroma1-hd.md",
+      "summary": "テキストから静止画像を生成する。配布者は画風・概念・キャラクターの追加学習用途も挙げている。動画生成モデルではない。"
+    },
+    {
       "type": "link",
       "name": "Clipdrop",
       "genre": "image-gen",
@@ -75048,6 +75311,30 @@
       "fetched_at": "2026-12-21T06:58:24Z",
       "path": "models/image-gen/mayradai-id4.6_upscale_lora.md",
       "summary": "Ideogram 4.6 dev向けの画像編集LoRA。作者によると、小さい画像のぼけ、ノイズ、JPEG圧縮跡を抑え、輪郭や質感を生成し直す。写真とイラストを対象としている。失われた細部は推測生成されるため、証拠保全や本人識別には使用しない。"
+    },
+    {
+      "name": "Illustrious XL v2.0-STABLE",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/OnomaAIResearch/Illustrious-XL-v2.0",
+      "model": "OnomaAIResearch/Illustrious-XL-v2.0",
+      "license": "creativeml-openrail-m",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある画風保持やLoRAの豊富さについて、対象版の品質比較や網羅的な互換性は未確認。動画生成機能は対象版の公式モデルカードに記載がない。必要VRAM・対応OSは不明。",
+      "downloads": 0,
+      "likes": 279,
+      "created": "2025-04-18",
+      "updated": "2025-04-19",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/freeman1266/status/2134969057862369290"
+      ],
+      "fetched_at": "2026-12-22T14:13:22+00:00",
+      "path": "models/image-gen/onomaairesearch-illustrious-xl-v2.0.md",
+      "summary": "イラスト向け画像生成チェックポイント。配布者は v2.0-STABLE について、生成時の挙動が従来版より安定するよう調整したと説明している。動画生成には別の工程が必要。"
     },
     {
       "type": "article",
@@ -75657,6 +75944,30 @@
       "fetched_at": "2026-12-21T17:50:44Z",
       "path": "models/image-gen/noctaluna-noct-q-uncensored-qwen-image-2.1.md",
       "summary": "Qwen Image 2.1を基にした画像生成モデル。モデルカードでは、成人ヌード・露骨なシーンをLoRAなしで生成できること、写実的な写真表現、文字描画、アニメ・絵画風を特徴として挙げている。これらは配布者の説明であり、独立した性能確認ではない。"
+    },
+    {
+      "name": "NoobAI XL 1.1",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Laxhar/noobai-XL-1.1",
+      "model": "Laxhar/noobai-XL-1.1",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の画質・キャラクター認識に関する最上級の評価は裏付け未確認。公式モデルカードは商用利用を禁止し、派生物の公開と制作手順の共有を要求している。",
+      "downloads": 669614,
+      "likes": 236,
+      "created": "2024-11-21",
+      "updated": "2025-09-08",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/freeman1266/status/2134969057862369290"
+      ],
+      "fetched_at": "2026-12-22T14:14:55Z",
+      "path": "models/image-gen/laxhar-noobai-xl-1.1.md",
+      "summary": "テキストとタグから画像を生成する拡散モデル。公式カードにプロンプトの書式と生成設定がある。"
     },
     {
       "name": "Ostris MGIT (preview)",
@@ -86954,6 +87265,35 @@
       "summary": "READMEによると、FFmpegを使って動画のメディア情報、フレーム、シーン変化、無音区間、黒画面、音量、キーフレームを解析します。また、LosslessCutのローカルHTTP APIを介してファイルを開き、セグメントを設定・選択し、選択したセグメントを書き出せます。作者はLosslessCut 3.70.2での実"
     },
     {
+      "name": "GrokBot ↔ Hermes Bridge",
+      "genre": "mcp-server",
+      "url": "https://github.com/iamsupersocks/grokbot-hermes-bridge",
+      "repo": "iamsupersocks/grokbot-hermes-bridge",
+      "stars": 12,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 286,
+      "language": "Python",
+      "created": "2026-08-26",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134136723554570685"
+      ],
+      "fetched_at": "2026-12-22T14:10:13.009490+00:00",
+      "path": "entries/mcp-server/iamsupersocks-grokbot-hermes-bridge.md",
+      "summary": "Grok BotなどのMCPクライアントから、自分の環境で動くHermes Agentへ質問を送るセルフホスト型ゲートウェイ。hermes_askとhermes_statusを公開する。"
+    },
+    {
       "name": "iPhone Control",
       "genre": "mcp-server",
       "url": "https://github.com/codejunkie99/iphone-control",
@@ -91899,6 +92239,37 @@
       "summary": "READMEによると、BF16の重みを可逆圧縮し、推論時にGPUカーネル内で逐次復号するランタイム。LLMおよび拡散モデル向けで、CUDA、Vulkan、Metal、CPUのバックエンドを掲げる。"
     },
     {
+      "name": "MMFlash",
+      "genre": "model-serving",
+      "url": "https://github.com/fscdc/MMFlash",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。高速化率は著者の報告であり、H200 1台・バッチサイズ1・greedy decodingなどの測定条件に依存する。",
+      "repo": "fscdc/MMFlash",
+      "stars": 56,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 16774,
+      "language": "Python",
+      "created": "2026-11-12",
+      "updated": "2026-11-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 8,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122544017854357908"
+      ],
+      "fetched_at": "2026-12-22T14:10:00.935327+00:00",
+      "path": "entries/model-serving/fscdc-mmflash.md",
+      "summary": "視覚言語モデルの speculative decoding を高速化するドラフトを提供する。READMEによると、16トークンを一度に提案し、対象モデルがまとめて検証する。ドラフトは単独では動作せず、対応する対象モデルとの組み合わせが必要。"
+    },
+    {
       "name": "Awesome Uncensored AI APIs",
       "genre": "model-serving",
       "url": "https://github.com/RitOnchain/awesome-uncensored-ai-apis",
@@ -96511,6 +96882,96 @@
       "fetched_at": "2026-12-15T08:32:49Z",
       "path": "models/model-serving/froggeric-qwen-fixed-chat-templates.md",
       "summary": "Qwen 3.5、3.6、3.8向けのJinjaチャットテンプレートを提供する。配布者は、複数の推論エンジンで利用でき、テンプレート描画、KVキャッシュ、ツール呼び出しなどに関する問題を修正すると説明している。これらの効果は独立検証されていない。"
+    },
+    {
+      "name": "Qwen3.5-4B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+      "model": "Qwen/Qwen3.5-4B",
+      "license": "apache-2.0",
+      "downloads": 3496219,
+      "likes": 1395,
+      "created": "2026-02-27",
+      "updated": "2026-03-02",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122544017854357908"
+      ],
+      "fetched_at": "2026-12-22T14:10:37.258076+00:00",
+      "path": "models/model-serving/qwen-qwen3.5-4b.md",
+      "summary": "画像とテキストを入力してテキストを生成する、Qwen公式の事後学習済みモデル。画像の説明や質問への回答、テキスト対話に利用できる。公式READMEには推論APIの起動例とツール呼び出しの設定例がある。"
+    },
+    {
+      "name": "Qwen3.5-4B-MMFlash",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/FSCCS/Qwen3.5-4B-MMFlash",
+      "model": "FSCCS/Qwen3.5-4B-MMFlash",
+      "license": "apache-2.0",
+      "downloads": 216,
+      "likes": 2,
+      "created": "2026-11-08",
+      "updated": "2026-11-17",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122544017854357908"
+      ],
+      "fetched_at": "2026-12-22T14:11:33Z",
+      "path": "models/model-serving/fsccs-qwen3.5-4b-mmflash.md",
+      "summary": "Qwen/Qwen3.5-4Bの画像・テキスト入力向け投機的デコード用ドラフト。対象モデルの隠れ状態から16トークンの候補をまとめて生成し、対象モデルが検証する。単独の文章生成モデルとしては使用しない。"
+    },
+    {
+      "name": "Qwen3.5-9B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は作者報告であり、独立実測ではない。MMFlashのドラフトモデルとの組み合わせの互換性は、このモデルカードでは確認できない。",
+      "model": "Qwen/Qwen3.5-9B",
+      "downloads": 3135737,
+      "likes": 2574,
+      "created": "2026-02-27",
+      "updated": "2026-03-02",
+      "license": "apache-2.0",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122544017854357908"
+      ],
+      "fetched_at": "2026-12-22T14:13:20Z",
+      "path": "models/model-serving/qwen-qwen3.5-9b.md",
+      "summary": "画像とテキストを入力して文章を生成する9Bモデル。公式カードには推論、コード生成、画像理解、ツール呼び出し向けの評価や利用例がある。"
+    },
+    {
+      "name": "Qwen3.5-9B-MMFlash",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/FSCCS/Qwen3.5-9B-MMFlash",
+      "model": "FSCCS/Qwen3.5-9B-MMFlash",
+      "license": "apache-2.0",
+      "downloads": 157,
+      "likes": 3,
+      "created": "2026-11-08",
+      "updated": "2026-11-17",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122544017854357908"
+      ],
+      "fetched_at": "2026-12-22T14:12:29+00:00",
+      "path": "models/model-serving/fsccs-qwen3.5-9b-mmflash.md",
+      "summary": "Qwen3.5-9Bの画像・テキスト入力に対する投機的デコード用ドラフトモデル。対象モデルと組み合わせて使用する。"
     },
     {
       "name": "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
@@ -143202,6 +143663,37 @@
       "summary": "VoxCPM2の音声合成コード。テキストの声設計と短い参照音声からの制御付き複製、30言語、48kHz出力を案内。"
     },
     {
+      "name": "ChatTTS",
+      "genre": "tts-audio",
+      "url": "https://github.com/2noise/ChatTTS",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開モデルはCC BY-NC 4.0で、READMEは教育・研究目的に限定し、商用利用を避けるよう明記している。コードのAGPLv3+とは利用条件が異なる。",
+      "repo": "2noise/ChatTTS",
+      "stars": 40071,
+      "forks": 4245,
+      "open_issues": 62,
+      "size_kb": 10772,
+      "language": "Python",
+      "created": "2024-05-27",
+      "updated": "2026-04-10",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134152748258275532"
+      ],
+      "fetched_at": "2026-12-22T14:16:01.413122+00:00",
+      "path": "entries/tts-audio/2noise-chattts.md",
+      "summary": "対話向けのテキスト読み上げ。作者によると、複数話者、笑い、間、相づちなどを制御できる。文単位の設定や特殊トークンを使った語単位の制御例がある。"
+    },
+    {
       "repo": "suno-ai/bark",
       "name": "Bark",
       "genre": "tts-audio",
@@ -157618,6 +158110,22 @@
       "path": "articles/2026-12-16-author-beyond-trial-and-error-a-paradigm-shift-toward-reliable-omni-modal-video-generat.md"
     },
     {
+      "name": "CinemaDrop 4.4.0–4.4.1 リリースノート",
+      "genre": "video-gen",
+      "url": "https://www.cinemadrop.com/release-notes",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902021434278323"
+      ],
+      "fetched_at": "2026-12-22T14:14:50.664062+00:00",
+      "path": "articles/2026-12-18-author-cinemadrop-4.4.0-4.4.1.md"
+    },
+    {
       "type": "article",
       "name": "Claude Code・Three.js・Canvas2D・ffmpegによるモーション制作手順",
       "genre": "video-gen",
@@ -157755,6 +158263,22 @@
       ],
       "fetched_at": "2026-12-08T09:38:09.341694+00:00",
       "path": "articles/2026-12-08-author-dwd-ultraframe-minimax-h3-video-vae-ref2va.md"
+    },
+    {
+      "name": "DeepAny What's New — Guided Edit の動画編集更新",
+      "genre": "video-gen",
+      "url": "https://deepany.ai/updates/",
+      "published": "2026-12-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902021434278323"
+      ],
+      "fetched_at": "2026-12-22T14:15:03.659974+00:00",
+      "path": "articles/2026-12-20-author-deepany-what-s-new-guided-edit.md"
     },
     {
       "name": "FFmpeg",
@@ -157970,6 +158494,24 @@
       "risk_notes": "画質が変わらないという評価は主観。公式表と解像度・量子化・長さ・ステップ数をそろえず直接比較しない。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-06",
       "path": "articles/2026-11-09-https-x.com-deepforest_inc-status-2118808820013244894.md"
+    },
+    {
+      "name": "Kling 4.5 Preview now available on AI Gateway",
+      "genre": "video-gen",
+      "url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified（実用性・再現性未確認）。料金は確認時点の公式表示。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902021434278323"
+      ],
+      "fetched_at": "2026-12-22T14:14:55.147058+00:00",
+      "path": "articles/2026-12-18-author-kling-4.5-preview-now-available-on-ai-gateway.md"
     },
     {
       "name": "Kling AI Motion Control",
@@ -158224,6 +158766,30 @@
       "fetched_at": "2026-12-20T08:30:53.315097+00:00",
       "path": "models/video-gen/solricks-minimax-h3-upscaler.md",
       "summary": "モデル提供者は、既存のMiniMax H3動画をlatent upscalerで拡大し、H3 LoRAでディテールを補うComfyUI用のカスタムノードと説明している。ページ掲載の比較例では1376×768から1952×1088への拡大を示す。これらは提供者の説明・例であり、独立した品質評価ではない。"
+    },
+    {
+      "name": "MiniMax H3 Workflows",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/StefanFalkok/Minimax_H3_Workflows",
+      "model": "StefanFalkok/Minimax_H3_Workflows",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。投稿が示す Turbo LoRA の切替時の具体的な接続位置は、取得できた資料では確認できなかった。必要なカスタムノードの全一覧、OS・GPU・VRAM の最低条件は不明。外部モデルの利用条件は各配布元で確認が必要。",
+      "downloads": 0,
+      "likes": 4,
+      "created": "2026-08-27",
+      "updated": "2026-12-20",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134902021434278323"
+      ],
+      "fetched_at": "2026-12-22T14:14:16Z",
+      "path": "models/video-gen/stefanfalkok-minimax_h3_workflows.md",
+      "summary": "作者によると、MiniMax H3 の FL2VA と Ref2Video 用ワークフローに Turbo LoRA ノードを収録。首尾フレームと動画参照の構成を比較する際に利用できる。生成結果や速度は独立確認していない。"
     },
     {
       "name": "MiniMax H3 for ncnn Vulkan",
