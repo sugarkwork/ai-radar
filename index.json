@@ -1,5 +1,5 @@
 {
-  "count": 5510,
+  "count": 5518,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17849,6 +17849,37 @@
       "summary": "Codex App Server、Claude Code、Grok CLI、OpenCode、Gemini、Cursor CLI、Cline CLI、Kimi Code CLI、Devin CLI、GitHub Copilot CLI、Mistral Vibe、Hermes Agentなどを接続し、各エージェントに個別"
     },
     {
+      "name": "BAML",
+      "genre": "agent-framework",
+      "url": "https://github.com/BoundaryML/baml",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは対応OSや必要な依存関係・実行環境の詳細を確認できません。",
+      "repo": "BoundaryML/baml",
+      "stars": 9713,
+      "forks": 535,
+      "open_issues": 490,
+      "size_kb": 773310,
+      "language": "Rust",
+      "created": "2023-10-06",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/hsianghui/status/2134171600933339249"
+      ],
+      "fetched_at": "2026-12-22T11:18:17.362919+00:00",
+      "path": "entries/agent-framework/boundaryml-baml.md",
+      "summary": "公式READMEによると、BAMLはエージェント向けプログラミング言語で、実行時にも型を保持し、組み込みのテスト・評価フレームワークを備えます。READMEは、TypeScript、Python、Go、C#、JavaからBAML関数を呼び出せると説明しています。これらはREADME上の説明であり、個別の環境での動作は確"
+    },
+    {
       "name": "Munder Difflin",
       "genre": "agent-framework",
       "url": "https://github.com/HarnessMD/munder-difflin",
@@ -30463,6 +30494,24 @@
       "path": "articles/2026-10-01-author-decoding-looped-transformers-better-for-almost-free.md"
     },
     {
+      "name": "Deep Bundle Adjustment (DeepBA)",
+      "genre": "article",
+      "url": "https://cphjsn.github.io/deep-ba/",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プロジェクトページは取得できず、記事本文との照合や実用・再現性は未確認。手法の機能・性能に関する記述は著者らの論文での説明・実験報告であり、独立検証ではない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/tokufxug/status/2122501795784298937"
+      ],
+      "fetched_at": "2026-12-22T11:11:48.662524+00:00",
+      "path": "articles/2026-11-13-author-deep-bundle-adjustment-deepba.md"
+    },
+    {
       "name": "Deep Learning for Siri’s Voice: On-device Deep Mixture Density Networks for Hybrid Unit Selection Synthesis",
       "genre": "article",
       "url": "https://machinelearning.apple.com/research/siri-voices",
@@ -31858,6 +31907,24 @@
       ],
       "fetched_at": "2026-12-19T22:16:43.800649+00:00",
       "path": "articles/2026-09-16-author-gemini-3.8-flash-codex-claude-code.md"
+    },
+    {
+      "name": "Gemini Heliumの性能・コスト・思考レベル比較",
+      "genre": "article",
+      "url": "https://artificialanalysis.ai/articles/gemini-helium",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事外で行ったとするYouTube等の追加実測について、再現条件や検証記録はこの記事では確認できない。投稿にある追加実測値は独立に確認された結果として扱わない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134175912463609963"
+      ],
+      "fetched_at": "2026-12-22T11:06:33.026004+00:00",
+      "path": "articles/2026-12-18-author-gemini-helium.md"
     },
     {
       "name": "Gemini Notebook API Quickstart: コーディングエージェントでノートブックとソースを追加",
@@ -78057,6 +78124,24 @@
       "summary": "「40分の生素材が58秒の縦動画になるまで」を、8つの工程（station）に分解して体感するためのブラウザ教材。実際に動画を編集するツールではなく、各工程で何を判断しているか・どこを間違えやすいかを3Dデスク上で再現する。制作者は映像編集者・モーションデザイナーで、AI 編集パイプラインの工程分解を示す目的で作られて"
     },
     {
+      "name": "Pietro Schirano「LINEA GT」—永続モードでレーシングゲームを制作した作例",
+      "genre": "link-inspiration",
+      "url": "https://x.com/skirano/status/2131468244158726622",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は完成したゲームの全機能を列挙しているが、実行可能なゲーム本体や全文プロンプト、制作過程の詳細はこの投稿から確認できない。記載された機能・制作時間は作者の説明であり、実用性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/tetumemo/status/2135231391189348769"
+      ],
+      "fetched_at": "2026-12-22T11:15:23.571883+00:00",
+      "path": "articles/2026-12-11-author-pietro-schirano-linea-gt.md"
+    },
+    {
       "type": "link",
       "name": "Ripplix",
       "genre": "link-inspiration",
@@ -110355,6 +110440,37 @@
       "fetched_at": "2026-12-22T00:39:10.283094+00:00",
       "path": "entries/other/apache-nuttx.md",
       "summary": "Apache NuttXは、規格準拠と小さなフットプリントを重視するリアルタイムOS（RTOS）です。8ビットから64ビットのマイクロコントローラー環境まで拡張可能とREADMEに記載されています。"
+    },
+    {
+      "name": "GuppyLM",
+      "genre": "other",
+      "url": "https://github.com/arman-bd/guppylm",
+      "repo": "arman-bd/guppylm",
+      "license": "unknown",
+      "stars": 4148,
+      "language": "Python",
+      "created": "2026-03-29",
+      "updated": "2026-12-09",
+      "forks": 392,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 9042,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "学習時間や再現性はREADMEの記載に基づくもので、独立した実行確認はありません。APIのライセンス情報はunknownですが、READMEにはMITと記載されています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122503739286384800"
+      ],
+      "fetched_at": "2026-12-22T11:06:56.157181+00:00",
+      "path": "entries/other/arman-bd-guppylm.md",
+      "summary": "READMEによると、約870万パラメータの小型言語モデルを学習・実行できます。Colabで学習する手順、事前学習済みモデルを使ったColabチャット、ブラウザーでの推論、ローカルでのチャット手順が案内されています。モデルは魚のGuppyとして短い小文字の文を返す設計です。"
     },
     {
       "name": "TwitchDownloader",
@@ -146873,6 +146989,37 @@
       "summary": "マルチトラックの実タイムライン（映像・音声、移動/トリム/分割/リップル、トランジション、LUT、クロマキー、キーフレーム、WebGLエフェクト）を自然言語の指示で編集し、生成物ではなく後から手編集・undoできるプロジェクトとして保持する。"
     },
     {
+      "name": "Rerender A Video",
+      "genre": "video-gen",
+      "url": "https://github.com/williamyang1991/Rerender_A_Video",
+      "repo": "williamyang1991/Rerender_A_Video",
+      "license": "unknown",
+      "stars": 2999,
+      "language": "Jupyter Notebook",
+      "created": "2023-05-08",
+      "updated": "2024-03-09",
+      "forks": 194,
+      "open_issues": 54,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 9318,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の必要VRAMは24GB。WindowsではCUDA、Git、Visual StudioとWindows SDKの準備が必要とされる。READMEに示された効果・動作は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134174391277936717"
+      ],
+      "fetched_at": "2026-12-22T11:13:25.864328+00:00",
+      "path": "entries/video-gen/williamyang1991-rerender_a_video.md",
+      "summary": "公式READMEは、テキストプロンプトに基づき既存動画を変換するPyTorch実装として紹介している。キーフレーム変換と全フレームへの伝播を組み合わせ、フレーム間の形状・質感・色の一貫性を保つ設計と説明している。READMEは再学習や最適化なしでの利用、ControlNetやLoRAとの互換性も特徴として挙げている。こ"
+    },
+    {
       "name": "Seedance 2.0 Storyboard Generator",
       "genre": "video-gen",
       "url": "https://github.com/liangdabiao/Seedance2-Storyboard-Generator",
@@ -151415,6 +151562,37 @@
       "summary": "README記載のワークフローでは、既存の768P動画をRef2VAの条件入力として使い、H3 VAEと公式3D latent upscaler、HyperFlow・LMS Sharp・IC LoRAを通して2560×1440へ再生成する。T2VA例ではテキストから768P動画を作成してからICで2Kへ精細化する。"
     },
     {
+      "name": "JVT: Just Video Transformer",
+      "genre": "video-gen",
+      "url": "https://github.com/ZhouTimeMachine/JVT",
+      "repo": "ZhouTimeMachine/JVT",
+      "license": "unknown",
+      "stars": 58,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-11-17",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 828,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "推論・学習の実機動作と生成品質は独立に確認していません。READMEの説明と作者による報告に基づく情報です。READMEの利用条件・ライセンスは取得した内容から確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2122496692612190432"
+      ],
+      "fetched_at": "2026-12-22T11:14:30.406733+00:00",
+      "path": "entries/video-gen/zhoutimemachine-jvt.md",
+      "summary": "動画をピクセル空間で生成するDiT形式のTransformer。READMEには無条件生成、クラス条件付き生成、カメラ条件付き生成が記載され、カメラ条件付き推論にはRGBのみとRGB-disparity同時生成の手順があります。"
+    },
+    {
       "name": "mmh3",
       "genre": "video-gen",
       "url": "https://github.com/mmh3-org/mmh3",
@@ -152131,6 +152309,37 @@
       "fetched_at": "2026-12-20T08:21:16.314492+00:00",
       "path": "entries/video-gen/orientluna-comfyui-orbitx2v.md",
       "summary": "READMEは、ComfyUIで動画または音声付き動画を生成するノード群として説明している。適応型VAEデコードやAV StepCacheなども案内されている。"
+    },
+    {
+      "name": "NerdNotes",
+      "genre": "video-gen",
+      "url": "https://github.com/roycho87/NerdNotes",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された結果は作者の実験報告で、独立した実用性・再現性の確認はありません。詳細な実行条件や依存関係はREADME抜粋から確認できません。",
+      "repo": "roycho87/NerdNotes",
+      "stars": 24,
+      "forks": 3,
+      "open_issues": 4,
+      "size_kb": 191006,
+      "language": "unknown",
+      "created": "2026-11-01",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "CC-BY-SA-4.0",
+      "commits_30d": 25,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/toyxyz3/status/2122507522208858395"
+      ],
+      "fetched_at": "2026-12-22T11:19:48.529454+00:00",
+      "path": "entries/video-gen/roycho87-nerdnotes.md",
+      "summary": "MiniMax H3の長尺動画実験について、日付ごとの設定・プロンプト・結果、比較、うまくいかなかった実験を参照できる。READMEは、長い単一シーンでのドリフト対策として、各ショットに最初のクリップのフレームを固定する方法や、終盤だけ最後のフレームを加える方法などを紹介している。"
     },
     {
       "name": "cinematic-video",
