@@ -1,5 +1,5 @@
 {
-  "count": 6068,
+  "count": 6074,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -47213,6 +47213,24 @@
       "path": "articles/2026-11-17-author-yahoo-amazon-ai-ec-ai-kurage-vibe-cart-x-direct-ai.md"
     },
     {
+      "name": "楽天証券に不正アクセス 最大1125万口座の情報漏えい可能性",
+      "genre": "article",
+      "url": "https://www.watch.impress.co.jp/docs/news/2157207.html",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "2026年11月17日の初報時点の記事。楽天証券は11月24日の第2報で件数等を更新しているため、現在の調査結果として読む場合は最新の公式発表も確認すること。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/tetumemo/status/2122658902823378979"
+      ],
+      "fetched_at": "2026-12-22T22:46:10.673430+00:00",
+      "path": "articles/2026-11-17-author-1125.md"
+    },
+    {
       "name": "次世代のゲーム開発",
       "genre": "article",
       "url": "https://openai.com/ja-JP/index/next-generation-game-development/",
@@ -55908,6 +55926,37 @@
       "fetched_at": "2026-11-26T22:11:59.026858+00:00",
       "path": "entries/coding-agent/josssphzhou-poki.md",
       "summary": "READMEによると、iPhone上で画面を読み取り、実アプリ内をタップ、入力、スクロールするエージェント。チャット、Action Button、Siriから依頼でき、保存したスキルの実行や音声チャットにも対応すると説明されている。支払い、削除、Wallet操作は確認を求めるとしている。これらはREADMEの説明であり"
+    },
+    {
+      "name": "Hire Your McK",
+      "genre": "coding-agent",
+      "url": "https://github.com/brianlee0113/hire-your-mck",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明は作者による記述です。実用性・再現性は未確認です。",
+      "repo": "brianlee0113/hire-your-mck",
+      "stars": 2123,
+      "forks": 296,
+      "open_issues": 1,
+      "size_kb": 5670,
+      "language": "Python",
+      "created": "2026-11-06",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 52,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2134089329517395988"
+      ],
+      "fetched_at": "2026-12-22T22:41:50.019590+00:00",
+      "path": "entries/coding-agent/brianlee0113-hire-your-mck.md",
+      "summary": "作者の説明では、調査や意思決定の依頼から、ストーリーライン、各スライドのアクションタイトル、編集可能なPowerPointチャートを含むプレゼンテーションを作成し、数値の出典をまとめた別のExcelワークブックも生成します。数値が見つからない場合は推測せず「?」と必要なデータを示すと説明されています。"
     },
     {
       "name": "Product Engineer Skills",
@@ -82911,6 +82960,37 @@
       "fetched_at": "2026-12-19T02:27:45.217881+00:00",
       "path": "entries/link-asset/itshover-itshover.md",
       "summary": "READMEでは、React向けのアニメーションアイコンライブラリとして説明されている。ホバー時に動くアイコンをReactコンポーネントとして利用でき、ソース、アニメーション、線幅、色をカスタマイズできるとしている。アイコンはUI、SNS、技術、操作、通貨、ステータスなどのカテゴリを含む。これらはREADMEの説明であ"
+    },
+    {
+      "name": "TypewriterJS",
+      "genre": "link-asset",
+      "url": "https://github.com/tameemsafi/typewriterjs",
+      "repo": "tameemsafi/typewriterjs",
+      "license": "MIT",
+      "language": "JavaScript",
+      "created": "2017-02-15",
+      "updated": "2026-12-08",
+      "forks": 232,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 1667,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには対応する自然言語の一覧がありません。ArabicやThaiなどのスクリプトでのテキスト整形への言及はありますが、日本語対応の明示的な根拠は確認できません。",
+      "stars": 2665,
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135466152302350690"
+      ],
+      "fetched_at": "2026-12-22T22:46:42.654977+00:00",
+      "path": "entries/link-asset/tameemsafi-typewriterjs.md",
+      "summary": "文字列を1文字ずつ表示・削除するタイプライター風アニメーションをWebページに追加できます。文字列のループ、カーソル表示、入力・削除速度の設定、文字列のHTML表示、絵文字などを分割するカスタム関数に対応します。READMEでは、SafariでArabicやThaiなどのスクリプトの文字整形を改善する設定も説明されてい"
     },
     {
       "name": "React CountUp",
@@ -126825,6 +126905,37 @@
       "summary": "READMEによると、X（Twitter）のキーワード等による投稿検索、プロフィールの投稿一覧、投稿ID検索と返信・リポストしたアカウントの取得、フォロワー／フォロー一覧、プロフィール情報、ユーザー検索、トレンド取得に対応するとされる。取得結果の保存形式としてJSON、CSV、XLSXを挙げる機能はApifyホスト版の"
     },
     {
+      "name": "Torph",
+      "genre": "other",
+      "url": "https://github.com/lochie/torph",
+      "repo": "lochie/torph",
+      "license": "MIT",
+      "stars": 1672,
+      "language": "TypeScript",
+      "created": "2025-09-20",
+      "updated": "2026-12-04",
+      "forks": 36,
+      "open_issues": 41,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 3872,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135466152302350690"
+      ],
+      "fetched_at": "2026-12-22T22:47:24.807959+00:00",
+      "path": "entries/other/lochie-torph.md",
+      "summary": "依存関係なしのテキストモーフィング部品。READMEではReact、Vue、Svelte、vanilla JavaScript向けと説明されている。React例では、数値を位取りに沿ってアニメーションし、cursorIndexを渡した入力欄では文字位置で対応付ける。プラグインで単語単位の切り替えや文字単位のスクランブル"
+    },
+    {
       "name": "PecoFence",
       "genre": "other",
       "url": "https://github.com/DayuanJiang/PecoFence",
@@ -134505,6 +134616,37 @@
       "summary": "Blender Grease Pencil向けの2D作画・デザイン用アドオン。READMEによると、ベクター形状やストロークのブーリアン演算・オフセット、手描きストロークの補正・クリーンアップ、2D形状からの3Dメッシュ・シェーディング生成、他のペイント・デザインツールとのデータ交換を提供する。"
     },
     {
+      "name": "Swipterm",
+      "genre": "other",
+      "url": "https://github.com/swipt-automation/Swipterm",
+      "repo": "swipt-automation/Swipterm",
+      "license": "unknown",
+      "stars": 392,
+      "language": "Swift",
+      "created": "2026-11-22",
+      "updated": "2026-12-22",
+      "forks": 37,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1850,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとApp StoreとTestFlightから削除済みです。記載されたサイドロード、TrollStore、脱獄環境向けの導入経路や最新リリースの利用可否は、この資料だけでは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Ryrenz/status/2134092535500878093"
+      ],
+      "fetched_at": "2026-12-22T22:45:19.963888+00:00",
+      "path": "entries/other/swipt-automation-swipterm.md",
+      "summary": "公式READMEは、組み込みディストリビューションまたは独自rootfsからARM64 Linuxカーネルを起動できること、SwiptermKitのARM64エミュレーター、サイドロード版での任意JIT、libghosttyを使ったiOSネイティブ統合のGhosttyターミナルを機能として説明しています。性能表はREA"
+    },
+    {
       "name": "Bioxel Nodes",
       "genre": "other",
       "url": "https://github.com/OmooLab/BioxelNodes",
@@ -140591,6 +140733,37 @@
       "fetched_at": "2026-12-01T09:50:47.154203+00:00",
       "path": "entries/other/lrriver-aippt.md",
       "summary": "論文・文書などの資料をMarkdownに変換し、構成案とページごとのデザイン案を確認・編集してからスライドを生成する。スライド単位の再編集、履歴管理、PDF・画像ベースPPTX・編集可能なPPTXへの出力に対応するとREADMEは説明している。編集可能PPTXではOCRテキストを編集可能なテキストボックスにし、単純な線"
+    },
+    {
+      "name": "Creeklight 2D",
+      "genre": "other",
+      "url": "https://github.com/waitingfy/godot-creeklight-2d",
+      "repo": "waitingfy/godot-creeklight-2d",
+      "license": "unknown",
+      "stars": 24,
+      "language": "GDScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1964,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub API上でunknown。利用条件はREADMEから確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2134091352346616001"
+      ],
+      "fetched_at": "2026-12-22T22:38:54.616227+00:00",
+      "path": "entries/other/waitingfy-godot-creeklight-2d.md",
+      "summary": "Godot 4.6でPath2Dを使って川筋を描き、ベジェハンドルで形状を調整し、経路に沿って幅を変えられる。流れは既定で経路の始点から終点へ進み、負のFlow Speedで逆向きにできる。クリックによる水しぶき・波紋、点が川内かの判定、指定位置の流れ取得を備える。READMEは、流速推定を浮遊物体の移動に利用できると"
     },
     {
       "name": "Simple Pixel Art",
