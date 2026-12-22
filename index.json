@@ -1,5 +1,5 @@
 {
-  "count": 5407,
+  "count": 5427,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8038,6 +8038,37 @@
       "summary": "公式READMEによると、単一のトップダウン室内画像から、形状・素材・照明を含む実行可能なBlenderコードを段階的に生成します。単一室の再構成が対象で、長方形またはそれに近い形状の部屋で最もよく動作するとREADMEは説明しています。テクスチャ生成と小物の詳細処理は任意です。"
     },
     {
+      "name": "astra-animation",
+      "genre": "3d-motion",
+      "url": "https://github.com/systoai-design/astra-animation",
+      "repo": "systoai-design/astra-animation",
+      "license": "unknown",
+      "stars": 264,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "forks": 20,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 20761,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンス条件の明示がなく、利用条件は不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2135223810211360926"
+      ],
+      "fetched_at": "2026-12-22T08:35:06.557608+00:00",
+      "path": "entries/3d-motion/systoai-design-astra-animation.md",
+      "summary": "動画制作エージェント向けのSKILL.md形式のスキルです。新規の製品動画制作、既存動画のレビュー・修正、レンダーの続行を案内します。READMEは、シーン間でオブジェクトや動線を引き継ぐこと、カメラ・キャラクター・効果を共通の映像時間に合わせること、音楽の拍に動きを合わせること、納品前にフレームやレンダーのつなぎ目を"
+    },
+    {
       "name": "ComfyUI-mesh2motion",
       "genre": "3d-motion",
       "url": "https://github.com/jtydhr88/ComfyUI-mesh2motion",
@@ -8594,6 +8625,37 @@
       "summary": "テキストプロンプトと入力メッシュからテクスチャを生成する研究実装。READMEではLightControlNetを使うPBR手順で、テクスチャ画像に加えてroughness、metallic、normalの各マップを出力すると説明している。"
     },
     {
+      "name": "animaJS",
+      "genre": "3d-motion",
+      "url": "https://github.com/maxliebscher/animaJS",
+      "repo": "maxliebscher/animaJS",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README本文の提供部分は途中で切れており、Quick startの具体的な手順は確認できません。",
+      "stars": 167,
+      "forks": 28,
+      "open_issues": 0,
+      "size_kb": 219775,
+      "language": "JavaScript",
+      "created": "2026-12-15",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2135178509068718515"
+      ],
+      "fetched_at": "2026-12-22T08:35:23.877923+00:00",
+      "path": "entries/3d-motion/maxliebscher-animajs.md",
+      "summary": "Three.jsのシーンに動物の動きを加えるライブラリ。READMEでは、地形に単体の動物を置く方法や、餌・隠れ場所・休息場所を与えた個体群を扱う方法が説明されています。平地、移動する面、球状の世界に同じリグを使えるとREADMEは述べています。"
+    },
+    {
       "name": "vkgs",
       "genre": "3d-motion",
       "url": "https://github.com/jaesung-cs/vkgs",
@@ -8898,6 +8960,35 @@
       "summary": "VRoid Studio製またはVRoidのボーン命名規則に従うVRM 0.x／1.0モデル向けに、BlenderのRigifyアーマチュアを生成する。Rigifyの制御ボーン名と衝突するモデルは非対応で、メッシュが生成リグに追従しない。"
     },
     {
+      "name": "Gait Motion 0.1.0",
+      "genre": "3d-motion",
+      "url": "https://github.com/na-bey/gait-motion",
+      "repo": "na-bey/gait-motion",
+      "license": "MIT",
+      "stars": 135,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 7,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 10,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135220478822228284"
+      ],
+      "fetched_at": "2026-12-22T08:43:44.074632+00:00",
+      "path": "entries/3d-motion/na-bey-gait-motion.md",
+      "summary": "架空の27関節骨格の歩き・小走り・歩きと小走りの切り替えをBVHとして生成し、接地や膝角度などのCSVも出力します。READMEの例ではBlenderにBVHを読み込み、骨格の動きをプレビューできます。作者は医療用の歩行解析には使えないと明記しています。足裏の圧力、靴の変形、水平滑り、筋力などは計算対象外です。"
+    },
+    {
       "name": "Jiggle Physics",
       "genre": "3d-motion",
       "url": "https://github.com/naelstrof/blender-jiggle-physics",
@@ -8989,6 +9080,35 @@
       "fetched_at": "2026-12-21T20:25:54.152361+00:00",
       "path": "entries/3d-motion/mykytapetrenko-shapekeywrap.md",
       "summary": "公式READMEによると、ソースメッシュのシェイプキーを1つ以上のターゲットメッシュへ転送できます。全キーを転送するほか、リストで選択したキーだけを転送できます。転送キーをソース側の値とドライバーで連動させる機能、変形のないキーの削除、転送後のキーのスムージングも説明されています。"
+    },
+    {
+      "name": "Nano Banana 3 × WebGL2 Live2D Rig Viewer",
+      "genre": "3d-motion",
+      "url": "https://github.com/fanhhh1103/nano-banana-3-live2d-rig",
+      "repo": "fanhhh1103/nano-banana-3-live2d-rig",
+      "license": "MIT",
+      "language": "JavaScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-15",
+      "forks": 14,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 4724,
+      "archived": false,
+      "stars": 123,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2135103009566912939"
+      ],
+      "fetched_at": "2026-12-22T08:49:23.178570+00:00",
+      "path": "entries/3d-motion/fanhhh1103-nano-banana-3-live2d-rig.md",
+      "summary": "READMEによると、25個の透明RGBAパーツを使うWebGL2の変形メッシュビューアで、2.5Dの顔向き表現、視線追跡、レイヤー分離表示、表情7種、モーション6種を備える。髪、耳、尾などにスプリング物理を適用すると説明されている。これらはREADME上の機能説明。"
     },
     {
       "name": "Blender GameRig",
@@ -9312,6 +9432,37 @@
       "summary": "HoudiniのSOPノードで布、ソフトボディ、剛体を制約やジョイント付きでシミュレーションする。NeDOバックエンドは布とソフトボディ、NeDO in Newtonは剛体とジョイントにも対応する。Newton側では移動するコライダーの摩擦で剛体を運べないとREADMEに記載されている。"
     },
     {
+      "name": "Robin in C (Universal)",
+      "genre": "3d-motion",
+      "url": "https://github.com/maracchi-konoenmuda/12-11-2026-Robin-in-C",
+      "repo": "maracchi-konoenmuda/12-11-2026-Robin-in-C",
+      "license": "Apache-2.0",
+      "stars": 80,
+      "language": "C",
+      "created": "2026-12-11",
+      "updated": "2026-12-13",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 58065,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Apache-2.0の対象はREADME記載のオリジナルソースコードです。web/assets/のモデル・アニメーション・画像等はHoYoverse等の権利物で、Apache-2.0の対象外。READMEは非商用のファン交流・学習・技術研究用途と記載しています。実機での動作や性能主張は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2135193611453309375"
+      ],
+      "fetched_at": "2026-12-22T08:35:33.751160+00:00",
+      "path": "entries/3d-motion/maracchi-konoenmuda-12-11-2026-robin-in-c.md",
+      "summary": "READMEは、純C11で実装したリアルタイム3Dキャラクター駆動・描画を説明しています。アニメーション機能として、脚の2-Bone IKによる接地、髪・リボン・スカートのばね物理、カメラ注視、自動まばたき、14種の表情、母音口形テストを挙げています。WebAssemblyとWebGL2のブラウザ版があり、README"
+    },
+    {
       "name": "CoLa3D: Composable Latent 3D Decomposition",
       "genre": "3d-motion",
       "url": "https://github.com/Master-cai/CoLa3D",
@@ -9559,6 +9710,37 @@
       "fetched_at": "2026-12-21T10:44:53.938266+00:00",
       "path": "entries/3d-motion/miroravaproj-aertak-reality-studio.md",
       "summary": "写真フォルダーや動画からカメラ位置を推定し、3D Gaussian Splatモデル、GeoTIFF形式のオルソ画像・表面モデルを生成する。距離・面積・体積の測定、CSV・GeoJSON出力、カメラ経路に沿ったMP4記録もREADMEに記載されている。"
+    },
+    {
+      "name": "Bakery Tour",
+      "genre": "3d-motion",
+      "url": "https://github.com/Motionsites-AI/bakery-tour",
+      "repo": "Motionsites-AI/bakery-tour",
+      "license": "MIT",
+      "stars": 66,
+      "forks": 14,
+      "open_issues": 0,
+      "size_kb": 88493,
+      "language": "HTML",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2135148308754792711"
+      ],
+      "fetched_at": "2026-12-22T08:46:25.399271+00:00",
+      "path": "entries/3d-motion/motionsites-ai-bakery-tour.md",
+      "summary": "READMEでは、架空のパリのベーカリー「Maison Levain」を歩いて見て回るインタラクティブな3Dサイトとして紹介されている。屋根を外したドールハウス表示から、部屋を選んで屋根を戻し、目線の高さで店内に入る。5か所の移動、ミニマップ、俯瞰表示、照明やオーブン等の切替、商品ドットを押してクロワッサンの箱を満たす"
     },
     {
       "name": "Maya Scene IO",
@@ -11384,6 +11566,37 @@
       "fetched_at": "2026-12-22T01:18:13.082852+00:00",
       "path": "entries/3d-motion/riad-attou-kinetrace.md",
       "summary": "1人が映った動画から同期した2Dランドマークと3Dポーズデータを生成し、診断用3Dスケルトンや再構成表示を共通タイムラインで確認できる。MediaPipeまたは任意のNVIDIA GEM-Xバックエンドを選択でき、JSON、実験的BVH、GEM-XのSOMAモーションを出力する。READMEでは、深度・接触・遮蔽された"
+    },
+    {
+      "name": "Nano Banana 3 → Playable HD-2D Pixel Scene Pipeline",
+      "genre": "3d-motion",
+      "url": "https://github.com/dominonotesexpert/hd2d-nano-banana-3-pipeline",
+      "repo": "dominonotesexpert/hd2d-nano-banana-3-pipeline",
+      "license": "unknown",
+      "stars": 8,
+      "language": "HTML",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 5545,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された機能・画質・性能・Godot 4.7.2での動作はREADME上の作者の説明で、独立した実用・再現性確認はありません。ライセンスは確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2135208453656223912"
+      ],
+      "fetched_at": "2026-12-22T08:35:29.224916+00:00",
+      "path": "entries/3d-motion/dominonotesexpert-hd2d-nano-banana-3-pipeline.md",
+      "summary": "READMEによると、2Dコンセプト画像からGodot 4用シーンとオフライン再生可能なWebGL2プレビューを生成するパイプラインです。深度・法線・背景プレート画像を追加すると、建物ごとのパララックスや法線を使ったライティングを有効にできると作者は説明しています。性能や画質の独立検証はありません。"
     },
     {
       "name": "Emotes",
@@ -31364,6 +31577,24 @@
       "path": "articles/2026-12-01-author-google-rolls-out-7-big-android-features-including-asl-to-text.md"
     },
     {
+      "name": "Google’s 70 best AI tips and prompts of 2026",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された機能・効果はGoogleによる説明。各手順の実用性や再現性は独立に確認していない（unverified）。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135271522897985849"
+      ],
+      "fetched_at": "2026-12-22T08:38:06.940769+00:00",
+      "path": "articles/2026-12-21-author-google-s-70-best-ai-tips-and-prompts-of-2026.md"
+    },
+    {
       "name": "GoogleのLiteRT新バックエンドによるGemma 4のGPU・NPU推論高速化",
       "genre": "article",
       "url": "https://forest.watch.impress.co.jp/docs/news/2166280.html",
@@ -32453,6 +32684,24 @@
       ],
       "fetched_at": "2026-12-21T18:06:59.236787+00:00",
       "path": "articles/2026-12-18-author-introducing-gpt-live-1.2-with-full-duplex-video.md"
+    },
+    {
+      "name": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "genre": "article",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ExploitBench Plusの82.7%などの性能値と調査事例はOpenAIによる報告で、独立検証は未確認。82.7%はChrome renderer上で既知の脆弱性から任意コード実行を試す評価の結果であり、一般環境での成功率を示すものではない。GPT‑6.2 Cyberの提供は審査済みDaybreak Red参加者などに限定されると記事に記載。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ChenMing07/status/2135119072396472759"
+      ],
+      "fetched_at": "2026-12-22T08:48:28.003798+00:00",
+      "path": "articles/2026-12-21-author-introducing-gpt-6.2-cyber-and-cyber-critical-models-in-daybreak.md"
     },
     {
       "name": "Introducing Google Antigravity on Android and iOS",
@@ -59025,6 +59274,37 @@
       "summary": "ターミナルで起動したエージェントとtmuxセッションを検出し、VS Codeからセッション一覧の表示、新規作成、接続、終了、起動時の再オープンを行う。記録された会話の再開は、会話ID・プロファイル・起動オプションを確認し、エージェントが会話IDを確認した場合に成立する。任意のiTerm2連携は復元済みペインへの再接続と"
     },
     {
+      "name": "CSM Local",
+      "genre": "coding-agent",
+      "url": "https://github.com/NovasPlace/csm-local",
+      "repo": "NovasPlace/csm-local",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Rust",
+      "created": "2026-10-18",
+      "updated": "2026-12-13",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 44,
+      "size_kb": 658,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はCSM Local 0.3.0と記載する一方、公式READMEは0.5.0を対象としている。READMEの0.5.0の記述を元投稿の対象版の仕様として扱えない。 元投稿は0.3.0、確認できた公式READMEは0.5.0です。READMEの0.5.0の説明を元投稿の0.3.0にそのまま適用できるかは未確認です。README記載のWindows 11 x64でのテストは配布者の説明であり、独立した動作確認ではありません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Novak253/status/2122454819952599348"
+      ],
+      "fetched_at": "2026-12-22T08:46:06.360602+00:00",
+      "path": "entries/coding-agent/novasplace-csm-local.md",
+      "summary": "公式README（0.5.0）は、Claude CodeとCodexのセッション向けに、ローカルの活動記録、保存したメモリ、セッション開始・再開・圧縮時のブリーフィング、同一プロジェクト内のセッション間メッセージングを説明しています。MCPツールとホスト側フックを使う構成です。元投稿は0.3.0について、短い活動記録、"
+    },
+    {
       "name": "Taaruu",
       "genre": "coding-agent",
       "url": "https://github.com/nosleepman1/taaruu",
@@ -68463,6 +68743,37 @@
       "summary": "テキスト→画像、単一参照画像の編集、複数参照画像の編集を1つのモデルで扱う（全バリアント共通）"
     },
     {
+      "name": "Vane GPT Image Skills",
+      "genre": "image-gen",
+      "url": "https://github.com/VaneAi888/vane-gpt-image-skills",
+      "repo": "VaneAi888/vane-gpt-image-skills",
+      "license": "MIT",
+      "stars": 2591,
+      "language": "Python",
+      "created": "2026-11-05",
+      "updated": "2026-12-03",
+      "forks": 288,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 53,
+      "size_kb": 187297,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは画像生成環境が参照画像の読み込みと画像生成に対応していることを前提とし、GIFの動き・画像内文字・透明背景の結果は素材と利用可能なツールに左右されると説明している。実用性・再現性は未確認。日本語への対応範囲はREADMEで確認できず不明。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/CY160909/status/2122457182629204352"
+      ],
+      "fetched_at": "2026-12-22T08:46:41.342911+00:00",
+      "path": "entries/image-gen/vaneai888-vane-gpt-image-skills.md",
+      "summary": "公式READMEは、写真から動くステッカーを作るSkill、36種の構図を使う映画ポスターSkill、書籍を題材にしたポスターSkillなど、7つの画像生成Skillを案内している。写真からのステッカーは12種の画風・6種のテーマ・標準16枚、映画ポスターは中国語・英語のデザインに対応すると説明。これらはREADMEの"
+    },
+    {
       "name": "PartCrafter",
       "genre": "image-gen",
       "url": "https://github.com/wgsxm/PartCrafter",
@@ -74845,6 +75156,25 @@
       "summary": "IPTVライブ配信リスト、番組表（EPG）、FMラジオ配信リストのURLを案内するページ。"
     },
     {
+      "name": "mdxcn",
+      "genre": "link-asset",
+      "url": "https://www.mdxcn.dev/",
+      "pricing": "free",
+      "pricing_detail": "公式GitHub READMEは無料・オープンソースと記載。公式サイトの導入手順はshadcn CLIでコンポーネントのソースをプロジェクトへコピーする方式で、npmパッケージではない。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2122449902169117065"
+      ],
+      "fetched_at": "2026-12-22T08:45:54Z",
+      "path": "links/link-asset/mdxcn.dev-mdxcn.md",
+      "summary": "MDXやドキュメントに、テキストで描かれる図表や説明用コンポーネントを組み込むためのReact部品集。"
+    },
+    {
       "type": "link",
       "name": "useAnimations — 動くアイコン300点",
       "genre": "link-asset",
@@ -80523,6 +80853,37 @@
       "fetched_at": "2026-11-29T01:38:11.691722+00:00",
       "path": "entries/mcp-server/alpacahq-alpaca-mcp-server.md",
       "summary": "READMEは、Alpaca Trading API向けのMCPサーバーとして、株式、オプション、暗号資産、ポートフォリオ管理、リアルタイム市場データを扱うと説明しています。"
+    },
+    {
+      "name": "EngineWire",
+      "genre": "mcp-server",
+      "url": "https://github.com/ChiR24/Unreal_mcp",
+      "repo": "ChiR24/Unreal_mcp",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿の安定版UE対応範囲は5.0〜5.8だが、READMEはUE 5.0〜5.9と記載。投稿の記述とREADMEの版・時点の対応は確定できない。 投稿では安定版の対応範囲をUE 5.0〜5.8としていますが、READMEはUE 5.0〜5.9と記載しています。READMEではstable release 0.6.0と説明されているため、投稿の対象バージョンまたは対応範囲は確定できません。投稿の「400超」はREADMEの0.6.0の453 capabilitiesと矛盾しませんが、READMEはdevの全体を750超とも記載しており、版による差があります。",
+      "stars": 1119,
+      "forks": 190,
+      "open_issues": 6,
+      "size_kb": 200105,
+      "language": "C++",
+      "created": "2025-09-07",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2135258302292627495"
+      ],
+      "fetched_at": "2026-12-22T08:42:38.896228+00:00",
+      "path": "entries/mcp-server/chir24-unreal_mcp.md",
+      "summary": "READMEによると、EngineWireはUnreal Editor内で動くネイティブC++プラグインで、MCP経由でエディタを操作します。レベルやアクター、Blueprint、UI、マテリアル、エフェクト、ゲームプレイ機能などを扱い、Play-In-Editorでの入力、スクリーンショット、ログ確認なども案内されて"
     },
     {
       "repo": "marc-shade/world-intel-mcp",
@@ -121848,6 +122209,37 @@
       "summary": "Vue 3向けのピクセルアート調UIコンポーネントを提供します。ピクセル解像度や配色をカスタマイズでき、OKlabベースのパレット生成機能、ライト／ダークテーマ、システム設定に追従するダークモードと手動切り替えがREADMEに記載されています。コンポーネントは個別にエクスポートされ、未使用コードをビルドから除去できると"
     },
     {
+      "name": "UiUi",
+      "genre": "other",
+      "url": "https://github.com/ktiays/UiUi",
+      "repo": "ktiays/UiUi",
+      "license": "MIT",
+      "stars": 260,
+      "language": "C++",
+      "created": "2026-12-21",
+      "updated": "2026-12-22",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1494,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135223375840809315"
+      ],
+      "fetched_at": "2026-12-22T08:43:15.549750+00:00",
+      "path": "entries/other/ktiays-uiui.md",
+      "summary": "公式READMEによると、UiUiはUIKit風のプログラミングモデルを持つC++20 UIフレームワークで、iOS、macOS、Android、Webを対象とする。ViewControllerやNavigationController、CollectionViewなどのUI階層・ナビゲーション、標準的なコントロール、"
+    },
+    {
       "name": "World of Oldcraft: The Broken Sky",
       "genre": "other",
       "url": "https://github.com/witnesstodark/broken-sky",
@@ -122276,6 +122668,37 @@
       "fetched_at": "2026-11-20T03:23:09.213341+00:00",
       "path": "entries/other/zengkailin-parametric-topdown-pixel-architecture.md",
       "summary": "パラメータで作成した建物を、俯瞰のピクセルアート画像にレンダリングするツール。READMEでは、10種類の建築スタイルと46種類の建物タイプ、正交／透視投影、複数方向の画像やスプライトシートの出力、PNG・ZIP・配方JSONの書き出しを案内しています。ブラウザー版と、同じレンダリング機能を使うNode.jsコマンドラ"
+    },
+    {
+      "name": "RingScope",
+      "genre": "other",
+      "url": "https://github.com/adhikary97/RingScope",
+      "repo": "adhikary97/RingScope",
+      "license": "unknown",
+      "stars": 234,
+      "language": "Swift",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "forks": 62,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 627,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはリポジトリAPIでunknown。READMEにLICENSEファイルの記載はない。READMEの試験報告は作者側の記述で、独立実測ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135211717487636552"
+      ],
+      "fetched_at": "2026-12-22T08:35:04.787240+00:00",
+      "path": "entries/other/adhikary97-ringscope.md",
+      "summary": "READMEによると、RingScopeは登録済みのOura RingからBluetoothでデータを読み取り、履歴をiPhoneに保存する。Ouraログイン、クラウド同期、HealthKit、Webサーバーには依存しないと説明されている。機能の説明はREADME記載に基づき、独立検証ではない。"
     },
     {
       "name": "ShapeCraft",
@@ -124472,6 +124895,37 @@
       "summary": "READMEの説明では、OpenStreetMapやチェコのČÚZK等のオープンデータから、建物や地形、季節・天候などを含むアイソメトリックなピクセルアート地図を生成する。出力は事前レンダリングした画像タイルを表示する静的ウェブサイトで、ナビゲーションや正確な計測には向かないと明記されている。機能説明と性能値は作者の記"
     },
     {
+      "name": "AI Security Fundamentals",
+      "genre": "other",
+      "url": "https://github.com/darrylmacleod/ai-security-fundamentals",
+      "repo": "darrylmacleod/ai-security-fundamentals",
+      "license": "Apache-2.0",
+      "stars": 73,
+      "language": "HTML",
+      "created": "2026-12-20",
+      "updated": "2026-12-21",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 15272,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "オフライン動作、収録内容、資格との対応、出典確認状況はREADMEにある配布者の説明です。独立した動作確認や内容の網羅性は確認していません。README記載のとおり、認定機関の承認・提携はなく、練習問題は実際の試験問題ではありません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135208647731114487"
+      ],
+      "fetched_at": "2026-12-22T08:35:32.229587+00:00",
+      "path": "entries/other/darrylmacleod-ai-security-fundamentals.md",
+      "summary": "READMEによると、16の学習モジュール、335問のシナリオ形式の練習問題、フラッシュカード、12の攻撃演習、認定資格別の模擬試験などを収録。9資格の試験領域との対応、MITRE ATLAS、OWASP Top 10、法律・フレームワークの参照ページも案内されています。配布者は単一HTMLがオフラインで動き、進捗はブ"
+    },
+    {
       "name": "pixel-Asset-converter",
       "genre": "other",
       "url": "https://github.com/hal508986-crypto/pixel-Asset-converter",
@@ -124501,6 +124955,35 @@
       "fetched_at": "2026-12-21T19:54:36.759228+00:00",
       "path": "entries/other/hal508986-crypto-pixel-asset-converter.md",
       "summary": "READMEによると、単体画像を64×64または128×128のタイル・オブジェクト画像へ変換し、高解像度MAPを周辺コンテキストと共有パレット付きの64×64タイルへ変換できます。また、画像生成モデルや重みは同梱せず、生成済み画像を入力として処理します。"
+    },
+    {
+      "name": "用 Rust 重写《西游记》",
+      "genre": "other",
+      "url": "https://github.com/book-into-code/xiyouji",
+      "repo": "book-into-code/xiyouji",
+      "stars": 72,
+      "forks": 6,
+      "open_issues": 1,
+      "size_kb": 2682,
+      "language": "Rust",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 29,
+      "commits_90d": 29,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135265430969417894"
+      ],
+      "fetched_at": "2026-12-22T08:41:59.493630+00:00",
+      "path": "entries/other/book-into-code-xiyouji.md",
+      "summary": "READMEによると、『西游记』全百回の場面とイベントをRustで記述し、人物の状態、法術、宝物の所有、因果関係などをイベント実行時に検査する構成です。作者は、イベントを省略・変更して後続で最初に起きる衝突を試演できると説明しています。READMEには、オンライン・オフライン閲覧器、単一HTML、EPUB、テキストの生"
     },
     {
       "name": "Free LLM Intel",
@@ -124563,6 +125046,37 @@
       "fetched_at": "2026-11-25T11:24:30.466107+00:00",
       "path": "entries/other/tencent-hunyuan-hy-mt3.md",
       "summary": "READMEによると、Hy-MT3は1.8B、7B、30B-A3B（MoE）の翻訳モデル群で、翻訳指示への追従やゲームのローカライズ、画像翻訳を想定した機能を説明している。既定翻訳、用語指定、文体指定、ユーザー設定、区切り文字の保持、構造化データの翻訳についてプロンプト例がある。モデル配布先としてHugging Fac"
+    },
+    {
+      "name": "CVE 速览（CVEIntel）",
+      "genre": "other",
+      "url": "https://github.com/liu56646/CVEIntel",
+      "repo": "liu56646/CVEIntel",
+      "license": "Apache-2.0",
+      "stars": 69,
+      "language": "Swift",
+      "created": "2026-12-20",
+      "updated": "2026-12-21",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 610,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・手順・制約はリポジトリ作者の説明であり、この確認では実機の動作を独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135268489330114676"
+      ],
+      "fetched_at": "2026-12-22T08:40:38.279152+00:00",
+      "path": "entries/other/liu56646-cveintel.md",
+      "summary": "CVE情報の閲覧、検索、收藏、タグ・メモ付きのローカル保存、CNAの検索・フォローに対応するiOSアプリ。CVE情報やリスク指標は公開データ源から取得し、保存した資料や設定は端末内に保持する。READMEによれば、閲覧・検索・ローカルフォローは遠隔通知サービスなしで利用できる。"
     },
     {
       "name": "Jeview",
@@ -125803,6 +126317,37 @@
       "fetched_at": "2026-11-28T23:39:06.586401+00:00",
       "path": "entries/other/norvancc-pixelfx-godot.md",
       "summary": "Godot上でGDScriptによりピクセルエフェクトを生成し、PixelFXPlayer2Dで再生・一時停止・再開・シーク（解析型エフェクト）などを扱える。プリセット、パラメーター上書き、エディター内プレビュー、任意のキャッシュや事前生成にも対応するとREADMEに記載。CPUでピクセルを生成してテクスチャをGodo"
+    },
+    {
+      "name": "FigSmith",
+      "genre": "other",
+      "url": "https://github.com/jameshyojaelee/FigSmith",
+      "repo": "jameshyojaelee/FigSmith",
+      "license": "MIT",
+      "stars": 29,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 26,
+      "size_kb": 439042,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式README記載の機能・手順は実機で未検証であり、実用性と再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135259416496918829"
+      ],
+      "fetched_at": "2026-12-22T08:42:35.257350+00:00",
+      "path": "entries/other/jameshyojaelee-figsmith.md",
+      "summary": "公式READMEは、科学図版・生物学的模式図・科学アニメーションを作成するローカル中心のスタジオとして説明しています。Desktop、WASMブラウザー版、静的HPC CLIを案内し、図版監査、MCP連携、SVG・PDF・画像・動画などの出力機能を記載しています。これらはREADME上の説明で、個別機能の実動作は独立確"
     },
     {
       "name": "Pomelu",
@@ -148193,6 +148738,37 @@
       "fetched_at": "2026-12-07T03:53:45.474291+00:00",
       "path": "entries/video-gen/ifm-ai-pan2.md",
       "summary": "READMEでは、現在の観測（任意の画像とテキスト）とテキストで記述した行動をもとに、最大20秒の動画として世界の変化をシミュレートする汎用世界モデルと説明されている。リポジトリには知覚推論バックボーンの学習コード、推論コード、概念推論器のプロンプトとエージェントスキルが含まれる。"
+    },
+    {
+      "name": "Vidu S3 Avatar",
+      "genre": "video-gen",
+      "url": "https://github.com/zhu-j-faceonlive/Vidu-S3",
+      "repo": "zhu-j-faceonlive/Vidu-S3",
+      "license": "unknown",
+      "stars": 127,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 52887,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはコミュニティライセンスに収益条件と地域制限があると述べていますが、添付本文にライセンス条文が含まれず、具体的な条件は確認できません。利用前に公式リポジトリのLICENSEで確認してください。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135214653857034511"
+      ],
+      "fetched_at": "2026-12-22T08:44:09.295464+00:00",
+      "path": "entries/video-gen/zhu-j-faceonlive-vidu-s3.md",
+      "summary": "READMEでは、1枚の人物画像と音声から、口の動き・表情・体の動きを含む動画を生成し、テキスト指示や最大3枚の参照画像で動作や見た目を指定できると説明されています。READMEは編集機能やリアルタイム機能にも触れていますが、このコミュニティ分岐が重視する利用経路は、GPUを手元に置かず公開Space経由でAvatar"
     },
     {
       "name": "RuiC Pixel Explainer",
