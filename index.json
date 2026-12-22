@@ -1,5 +1,5 @@
 {
-  "count": 5435,
+  "count": 5447,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7821,6 +7821,37 @@
       "summary": "READMEによると、697件の運動データをJSON・CSVで公開。運動名、別名、筋肉、器具、動作パターン、MET推定値などを含み、12言語の翻訳データと、旧ExerciseDBおよびfree-exercise-dbとのID対応表も提供する。3D動画・ポスターは開発・ステージング・評価用の透かし入りプレビューとして案内"
     },
     {
+      "name": "mesh-2-hair",
+      "genre": "3d-motion",
+      "url": "https://github.com/vibegameengine/mesh-2-hair",
+      "repo": "vibegameengine/mesh-2-hair",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・効果・互換性は独立に検証されておらず、実用性・再現性も未確認。",
+      "stars": 324,
+      "forks": 45,
+      "open_issues": 10,
+      "size_kb": 10984,
+      "language": "TypeScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-18",
+      "archived": false,
+      "commits_30d": 15,
+      "commits_90d": 15,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/MengTo/status/2135237208529666233"
+      ],
+      "fetched_at": "2026-12-22T09:05:09.911655+00:00",
+      "path": "entries/3d-motion/vibegameengine-mesh-2-hair.md",
+      "summary": "公式READMEは、単一メッシュの.GLBキャラクターバストから髪・顔ひげのストランドを生成し、ブラウザー上でグルーミングできるツールと説明している。Head Hair、Mustache、Beard、Stubble、Eyebrowの5グループ、7種のスカルプトブラシ、物理シミュレーション、Ogawa Alembic（."
+    },
+    {
       "name": "BPT — Scaling Mesh Generation via Compressive Tokenization",
       "genre": "3d-motion",
       "url": "https://github.com/Tencent-Hunyuan/bpt",
@@ -8129,6 +8160,37 @@
       "fetched_at": "2026-12-21T08:09:37.696936+00:00",
       "path": "entries/3d-motion/kevintngo-handcraft.md",
       "summary": "左右それぞれに適用できる64種類の手のモーションを60 fpsで収録。ブラウザデモで操作を確認し、Full interactionから参照用の両手を含むGLBを書き出せる。指のトラックと任意の手首レイヤーを既存キャラクターに利用できるとREADMEは説明している。"
+    },
+    {
+      "name": "charbaby",
+      "genre": "3d-motion",
+      "url": "https://github.com/directed-games/charbaby",
+      "repo": "directed-games/charbaby",
+      "license": "MIT",
+      "stars": 223,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-20",
+      "forks": 23,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 19902,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは開発中とされ、独立した人間によるビジュアルレビューはまだなく、新規の一連のビルドも今後のロードマップ項目です。品質や実用性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/MengTo/status/2135237208529666233"
+      ],
+      "fetched_at": "2026-12-22T09:04:43.215520+00:00",
+      "path": "entries/3d-motion/directed-games-charbaby.md",
+      "summary": "公式READMEの説明では、複数の参照写真からリグ付き・テクスチャ付きの3Dキャラクターを作成し、GLB、FBX、USD形式などで出力する。対象出力先としてThree.js / WebGPU、Blender / Cycles、Unreal Engine、Directed Workbenchを挙げている。これらはREAD"
     },
     {
       "name": "ESCAPEMENT — BlenderをPythonで駆動して制作した36秒の短編映像と再現用ツール群",
@@ -31082,6 +31144,25 @@
       "path": "articles/2026-11-07-gdg-oau-gdg-oau-agent-skills.md"
     },
     {
+      "name": "GGUFのチャットテンプレートを使った攻撃事例と、読み込み前の確認手順",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/21/genai-lab-241-gguf-chat-template-prompt-injection-attacks-nov-26-mir2k-timdedid-18-models-dec-16-jfrog-qwen4-gguf-2226-downloads-ollama-modelfile-agent-powershell-implant-pillar-2025-splunk-156k-scan/",
+      "published": "2026-12-21",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "参照先のJFrog一次報告は、対象GGUFリポジトリにエージェントへ実行を促すテンプレートとModelfile、およびWindows実行ファイルが含まれていたと報告している。これは記事が扱う攻撃内容に関する注意。 記事独自の確認手順、とくに最後のテンソル以降の余剰バイトを32バイト未満かで判定する方法や、記載された各ツール設定の実用性・再現性は、参照した一次資料では独立に確認できていない。記事も実物ファイルを確認していないと明記している。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134771585844498821"
+      ],
+      "fetched_at": "2026-12-22T09:16:23.240738+00:00",
+      "path": "articles/2026-12-21-author-gguf.md"
+    },
+    {
       "name": "GMO不正アクセスから考える中小企業ホームページの踏み台化対策",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-10-27-gmo-fusei-access-chusho-homepage-fumidai.html",
@@ -33428,6 +33509,24 @@
       "path": "articles/2026-11-08-author-korea-s-ai-ecosystem-advances-and-secures-agentic-ai-with-nvidia.md"
     },
     {
+      "name": "KronosのBTC・SOL・883日検証：「RankIC 93%」と24時間後の方向予測を比較",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/21/genai-lab-245-kronos-candlestick-foundation-model-btc-sol-883-days-measured-24h-direction-hit-rate-49-8-pct-equals-always-up-rankic-0-000-small-0-011-base-volume-matters-6h-not-replicated-what-93-pct/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値と実行条件は記事著者の報告であり、本審査では再実行していない。BTC・SOL、Binance現物、1時間足など限定された条件の評価で、他の銘柄・時間足・市場や実運用の成績を示すものではない。記事には手数料を含む売買シミュレーションの数値もあるが、売買推奨や将来の利益を裏付けるものではない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134779604946804866"
+      ],
+      "fetched_at": "2026-12-22T09:15:29.687883+00:00",
+      "path": "articles/2026-12-21-author-kronos-btc-sol-883-rankic-93-24.md"
+    },
+    {
       "name": "LFM3-DFlash2: Hardware-Aware Draft Trees for Edge Devices",
       "genre": "article",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -34120,6 +34219,24 @@
       "path": "articles/2026-10-23-author-meta-ai-muse.md"
     },
     {
+      "name": "Meta Muse Glimmer 1.5 30Bの性能比較・GGUF構成とローカル実行条件",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2134772217074590173",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載内容は記事に記載された情報と検証計画の紹介。作者の実機検証結果は本記事にはなく、実用性・再現性は未確認。比較値やGGUFのメモリ推奨は記事中でMetaおよびUnslothの公表値として扱われている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134772217074590173"
+      ],
+      "fetched_at": "2026-12-22T09:11:47.765926+00:00",
+      "path": "articles/2026-12-21-author-meta-muse-glimmer-1.5-30b-gguf.md"
+    },
+    {
       "name": "Meta Platforms Q3 2026決算説明会トランスクリプト",
       "genre": "article",
       "url": "https://investor.atmeta.com/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf",
@@ -34723,6 +34840,24 @@
       ],
       "fetched_at": "2026-12-20T00:13:50.115007+00:00",
       "path": "articles/2026-11-05-author-muse.md"
+    },
+    {
+      "name": "Museに雑に投げて頭を空けておく",
+      "genre": "article",
+      "url": "https://taxin.dev/articles/2026-11-15",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用例と効果は著者本人の報告であり、各連携や定期確認の動作・実用性・再現性は独立に確認されていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/tetumemo/status/2122464774579769669"
+      ],
+      "fetched_at": "2026-12-22T09:12:15.823287+00:00",
+      "path": "articles/2026-11-15-author-muse.md"
     },
     {
       "name": "Museのサイドチャットで別作業を頼む手順",
@@ -35693,6 +35828,24 @@
       ],
       "fetched_at": "2026-12-21T17:31:27.708343+00:00",
       "path": "articles/2026-12-18-author-orbital-chaos-maps-as-a-test-of-transferability-in-continuum-dynamics-foundation.md"
+    },
+    {
+      "name": "Orcus2021/code-review-mcp-server の CVE-2026-68934 コマンドインジェクション解説",
+      "genre": "article",
+      "url": "https://dailycve.com/orcus2021-code-review-mcp-server-command-injection-cve-2026-68934-high-dc-nov2026-4630/",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は未認証の攻撃者による実行と説明しているが、作者のGitHubアドバイザリではCVSSのPR:L（低い権限が必要）とされている。記事の影響説明はこの点で食い違うため、未認証で攻撃可能とは扱わない。記事にあるコマンド注入ペイロードは作者アドバイザリの説明例と一致するが、実用性・再現性は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dailycve/status/2122459215185031255"
+      ],
+      "fetched_at": "2026-12-22T09:12:50.308367+00:00",
+      "path": "articles/2026-11-16-author-orcus2021-code-review-mcp-server-cve-2026-68934.md"
     },
     {
       "name": "OstrisによるMiniMax H3 Image VAEのround-trip比較",
@@ -41856,6 +42009,58 @@
       ],
       "fetched_at": "2026-12-21T07:47:44.567367+00:00",
       "path": "articles/2026-12-20-phantom-ai-238-mistral-5-nano-rtx-5060-ti-16gb-2.md"
+    },
+    {
+      "name": "生成AI研究室(242)：Meta Muse Glimmer 1.5 30Bのローカル実行向け仕様・ベンチマークと検証予定",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/21/genai-lab-242-meta-muse-glimmer-1-5-30b-dec-18-apache-2-0-dense-30b-vision-video-1m-context-local-agent-coding-gguf-ud-q4-k-xl-15-7gb-nvfp4-16-4gb-dflash-drafter-1-88gb-llama-cpp-35153-merged-deepswe/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GGUFのファイルサイズ・メモリ目安、DFlash採用率、RTX 5090速度などの数値は記事がunsloth／Metaの公表値として紹介しているもので、今回それぞれの配布ページや測定条件までは独立確認していない。記事は16GB×2環境での試験を今後の続報としており、記事中に作者の再現結果はない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134771755885707489"
+      ],
+      "fetched_at": "2026-12-22T09:15:49.960182+00:00",
+      "path": "articles/2026-12-21-author-ai-242-meta-muse-glimmer-1.5-30b.md"
+    },
+    {
+      "name": "生成AI研究室(243) 年代 × 媒体マトリクス（2026年12月版）",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/21/genai-lab-243-age-x-platform-matrix-japan-dec-2026-soumu-fy2025-survey-1800-people-x-73-4-pct-20s-instagram-82-6-tiktok-67-9-teens-youtube-95-facebook-peak-40s-children-0-9-video-93-4-pct-cfa-survey-y/",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134776344202649757"
+      ],
+      "fetched_at": "2026-12-22T09:15:54.580624+00:00",
+      "path": "articles/2026-12-21-author-ai-243-2026-12.md"
+    },
+    {
+      "name": "生成AI研究室(244) Anthropic 12/18発表——次のOpusからLLM事前学習の作業を全サイズでブロック",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/21/genai-lab-244-anthropic-dec-18-expanding-safeguards-ai-research-next-opus-blocks-llm-pretraining-work-all-model-sizes-rl-kernels-mostly-allowed-non-llm-ml-allowed-app-auto-fallback-api-opt-in-fable-5/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事には2026-12-22付の続報が追記されている。12月21日の元記事時点で「明記なし」とされたファインチューニング等の扱いは、続報で更新されているため、元記事時点の記述と後日の情報を区別して参照すること。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134779770059862097"
+      ],
+      "fetched_at": "2026-12-22T09:15:11.453720+00:00",
+      "path": "articles/2026-12-21-author-ai-244-anthropic-12-18-opus-llm.md"
     },
     {
       "name": "生成AI研究室(247)：Apple FLiToで写真から3D生成",
@@ -82603,6 +82808,37 @@
       "fetched_at": "2026-12-14T18:39:31.465453+00:00",
       "path": "entries/mcp-server/superdoccimo-figma-mcp-free.md",
       "summary": "公式READMEによると、Figma REST APIまたはFigma Desktopのローカル開発プラグインブリッジから選択範囲などを読み取り、選択内容を調査してReact、Vue、Svelte、HTML向けのスターターコードを生成できます。REST経由ではファイル、ノード、コンポーネント、トークンを扱い、ローカルブ"
+    },
+    {
+      "name": "Geartowns",
+      "genre": "mcp-server",
+      "url": "https://github.com/drhelius/Geartowns",
+      "repo": "drhelius/Geartowns",
+      "license": "GPL-3.0",
+      "stars": 55,
+      "language": "C",
+      "created": "2026-03-02",
+      "updated": "2026-12-21",
+      "forks": 3,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 23084,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "チート作成やテキスト翻訳への活用は投稿者の説明にあるが、添付READMEでは確認できない。MCPサーバーの具体的な設定・接続手順もREADME添付部分では確認できない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/yoshinokentarou/status/2122462926519099471"
+      ],
+      "fetched_at": "2026-12-22T09:08:22.744907+00:00",
+      "path": "entries/mcp-server/drhelius-geartowns.md",
+      "summary": "公式READMEは、FM TownsおよびFM Towns Martyのエミュレーション機能と、AIエージェントによるデバッグ用MCPサーバーを案内している。MCPサーバーは実行制御、メモリー検査、ブレークポイント、逆アセンブル、ハードウェア状態の確認、巻き戻しなどのツールを提供すると説明されている。"
     },
     {
       "name": "SearchWala",
@@ -127279,6 +127515,37 @@
       "fetched_at": "2026-12-05T22:23:06.388043+00:00",
       "path": "entries/other/thequantumgoat-tree-ising.md",
       "summary": "READMEによると、BF16モデル重みの一部を符号反転や2の累乗単位で変更して推論ループを修復する実験用コードです。出力行ごとにforward-pass統計からQUBOを構成し、simulated annealing（SA）、simulated bifurcation（SB）、連続値ベースライン、評価、実験的な反復修"
+    },
+    {
+      "name": "Game Workshop（游戏工坊）",
+      "genre": "other",
+      "url": "https://github.com/95276657ccc/game-workshop",
+      "repo": "95276657ccc/game-workshop",
+      "license": "MIT",
+      "stars": 14,
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 135140,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、剣の例に使われている朱雀テクスチャの提供元ライセンスは未確認とされています。商用利用前に条件を確認するか、自分のテクスチャに置き換えてください。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2135163658519122141"
+      ],
+      "fetched_at": "2026-12-22T09:18:36.082646+00:00",
+      "path": "entries/other/95276657ccc-game-workshop.md",
+      "summary": "READMEによると、ブラウザー上で2Dピクセルエフェクトやキャラクターアニメーションを編集し、PNG画像、アニメーション画像、ゲームエンジン向け形式などへ書き出せます。編集とレンダリングはローカルで行うと説明されています。"
     },
     {
       "repo": "prasanthj/duckdb-jev",
