@@ -1,5 +1,5 @@
 {
-  "count": 5890,
+  "count": 5914,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30821,6 +30821,24 @@
       "path": "articles/2026-11-03-author-cpython-0-day-vulnerabilities-threaten-the-ai-supply-chain.md"
     },
     {
+      "name": "CVE-2026-140450：Hitachi Replication Managerのパストラバーサル脆弱性",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-140450",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hitachiは対象版の詳細をWindows向けに列挙している。適用の詳細はHitachiのサポート窓口への確認が案内されている。独立した実機検証や悪用状況はこの一次資料では確認していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135303295283704005"
+      ],
+      "fetched_at": "2026-12-22T19:32:27.351308+00:00",
+      "path": "articles/2026-12-22-author-cve-2026-140450-hitachi-replication-manager-09bb9c30a7.md"
+    },
+    {
       "name": "CVE-2026-155803: AWS Serverless MCP Server のテンプレートインジェクション",
       "genre": "article",
       "url": "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
@@ -30837,6 +30855,24 @@
       ],
       "fetched_at": "2026-12-22T07:08:35.268562+00:00",
       "path": "articles/2026-12-21-author-cve-2026-155803-aws-serverless-mcp-server.md"
+    },
+    {
+      "name": "CVE-2026-156215：D-Link DIR-1260のOSコマンドインジェクション",
+      "genre": "article",
+      "url": "https://vuldb.com/vuln/461983",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "VulDBは4.5.0〜4.5.2を対象版とし、既知の対策情報はないとしている。ベンダーの独立した告知・修正版・緩和策はこの記事から確認できず、記事が述べる公開PoCの実用性や再現性も未確認。記事は対策として代替製品への置換を示唆するが、ベンダーの推奨としては確認できない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135017798023913738"
+      ],
+      "fetched_at": "2026-12-22T19:28:02.593107+00:00",
+      "path": "articles/2026-12-19-author-cve-2026-156215-d-link-dir-1260-os.md"
     },
     {
       "name": "CVE-2026-156530: OpenPanel webhook template sandbox escape",
@@ -33956,6 +33992,24 @@
       "path": "articles/2026-10-15-u.s.-department-of-energy-office-of-science-genesis-agent-skills.md"
     },
     {
+      "name": "Genome Gazing: Inside the AI Experiment That Produced 270 Biology Conjectures",
+      "genre": "article",
+      "url": "https://hivesecurity.gitlab.io/blog/genome-gazing-ai-biology-conjectures-2026/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事には「いずれも実験で確認されていない」と読める記述があるが、Anthropicの技術論文は4件を実験的に検証したと述べている。記事も冒頭では4件に予備的な実験的裏付けがあるとしており、記述が一貫しない。4件の結果はAnthropicによる報告であり、独立検証済みとは確認できない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135017735012909087"
+      ],
+      "fetched_at": "2026-12-22T19:30:20.348253+00:00",
+      "path": "articles/2026-12-18-author-genome-gazing-inside-the-ai-experiment-that-produced-270-biology-conjectures.md"
+    },
+    {
       "name": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.28819",
@@ -34081,6 +34135,42 @@
       "path": "articles/2026-12-21-author-google-antigravity-comes-to-android-iphone-and-ipad.md"
     },
     {
+      "name": "Google Antigravity Remote Agents Now Open to Free Tier",
+      "genre": "article",
+      "url": "https://emergent.sh/news/google-antigravity-remote-agents-open-free-tier",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事公開時点の対象プランの説明と、確認時点のGoogle公式ドキュメントには差があります。公式ドキュメントでは個人アカウントのFree、Google AI Plus、Pro、Ultraで利用可能とされています。利用量の具体的な上限は確認できません。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135017735012909087"
+      ],
+      "fetched_at": "2026-12-22T19:31:06.320704+00:00",
+      "path": "articles/2026-12-21-author-google-antigravity-remote-agents-now-open-to-free-tier.md"
+    },
+    {
+      "name": "Google Antigravity Remote Agents、無料・Plus・Pro試用利用者への提供拡大",
+      "genre": "article",
+      "url": "https://aifrontierpost.com/articles/google-antigravity-remote-agents-free-plus-pro-trial-dec20/",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事公開時点の記述には、現在のGoogle公式資料と異なる利用条件があります。記事はRemote Agentsを当時の無料・Plus利用者向けに新たに拡大したと伝えていますが、現在の公式資料は個人向け全プランで利用可能と記載しています。記事のCLIバージョン要件や無料枠の具体的な容量も、現行条件としては確認できていません。記事の内容は公開時点の報道・説明として参照してください。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135017735012909087"
+      ],
+      "fetched_at": "2026-12-22T19:30:58.721221+00:00",
+      "path": "articles/2026-12-20-author-google-antigravity-remote-agents-plus-pro.md"
+    },
+    {
       "name": "Google AntigravityのAndroid・iPhoneアプリを発表",
       "genre": "article",
       "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
@@ -34169,6 +34259,24 @@
       ],
       "fetched_at": "2026-12-02T05:35:25.487118+00:00",
       "path": "articles/2026-12-01-author-google-rolls-out-7-big-android-features-including-asl-to-text.md"
+    },
+    {
+      "name": "Google SpannerCG：AIコーディングエージェント向けコードグラフの紹介と導入手順",
+      "genre": "article",
+      "url": "https://meerkatupdates.com/en/posts/spannercg-code-graph-ai-coding-agents/",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Google Cloud公式ブログはトークン最大50%減・ツール呼び出し最大65%減を社内A/Bテストの結果として述べている。結果はコードベースの構造・言語などで変わるとしており、記事で紹介された数値を一般的な再現結果とは扱わない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135017735012909087"
+      ],
+      "fetched_at": "2026-12-22T19:30:44.179613+00:00",
+      "path": "articles/2026-12-19-author-google-spannercg-ai.md"
     },
     {
       "name": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -35951,6 +36059,40 @@
       "path": "articles/2026-12-15-author-jpyc-ai-x402.md"
     },
     {
+      "name": "JVN#87281170: Movable Typeにおける複数の脆弱性",
+      "genre": "article",
+      "url": "https://jvn.jp/jp/JVN87281170/",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135303295283704005"
+      ],
+      "fetched_at": "2026-12-22T19:30:59.239011+00:00",
+      "path": "articles/2026-12-22-author-jvn-87281170-movable-type.md"
+    },
+    {
+      "name": "JVN: Cente MQTTcにおける境界外読み取りの脆弱性",
+      "genre": "article",
+      "url": "https://jvn.jp/en/vu/JVNVU99894117/index.html",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "JVNは開発者情報に沿った最新版への更新を案内していますが、開発元の告知はソースコードの修正が必要とし、版数や修正手順を公開ページ上で示していません。具体的な更新方法と修正版の提供状況は開発元への確認が必要です。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135017798023913738"
+      ],
+      "fetched_at": "2026-12-22T19:27:49.169295+00:00",
+      "path": "articles/2026-12-21-author-jvn-cente-mqttc.md"
+    },
+    {
       "name": "Jetpack Compose for XR 1.0.0-beta02 リリースノート",
       "genre": "article",
       "url": "https://developer.android.com/jetpack/androidx/releases/xr-compose?hl=ja#1.0.0-beta02",
@@ -36168,6 +36310,24 @@
       ],
       "fetched_at": "2026-12-04T11:26:31.469892+00:00",
       "path": "articles/2026-11-08-author-korea-s-ai-ecosystem-advances-and-secures-agentic-ai-with-nvidia.md"
+    },
+    {
+      "name": "Krea 2 Editの連続編集で起きるピクセルドリフト対策",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1xx4lvj/seems_like_i_solved_krea_2_edit_pixel_drift/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ドリフト低減の数値と効果は投稿者の報告であり、独立実測ではない。実用上の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122616677368017045"
+      ],
+      "fetched_at": "2026-12-22T19:21:09.936449+00:00",
+      "path": "articles/2026-11-17-author-krea-2-edit.md"
     },
     {
       "name": "KronosのBTC・SOL・883日検証：「RankIC 93%」と24時間後の方向予測を比較",
@@ -36802,6 +36962,24 @@
       "path": "articles/2026-10-30-k.-kelley-anthropic-machine-readable-training-preference-signal.md"
     },
     {
+      "name": "Machines I Built in My Sleep",
+      "genre": "article",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の制作例や成果率は著者の報告であり、独立検証された結果ではない。著者自身も、ベンチマークの課題は架空で、AIが成果を評価し、確認は抜き取りに限られたと説明している。個別プロジェクトの費用も正確には分からないとしている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135271264956850519"
+      ],
+      "fetched_at": "2026-12-22T19:33:26.781534+00:00",
+      "path": "articles/2026-12-21-author-machines-i-built-in-my-sleep.md"
+    },
+    {
       "name": "Making Local LLMs Usable on 8GB GPUs",
       "genre": "article",
       "url": "https://hackernoon.com/making-local-llms-usable-on-8gb-gpus",
@@ -37068,6 +37246,24 @@
       ],
       "fetched_at": "2026-12-22T11:41:22.419431+00:00",
       "path": "articles/2026-12-18-author-meta-muse-glimmer-1.5.md"
+    },
+    {
+      "name": "Meta Muse Video 2の短い演技映像とマイクロ表情プロンプト",
+      "genre": "article",
+      "url": "https://www.techradar.com/ai-platforms-assistants/meta-muse-video-2-goes-viral-with-clips-that-are-indistinguishable-from-reality-including-one-that-simulates-8-human-micro-expressions",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が紹介する映像の生成結果・再現性は独立検証していない。咳で笑いを隠す例はMonique PryceがAPIで作成したデモについての記事中の説明であり、独立した実測結果ではない。記事にはMetaからの先行APIアクセスと記されている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135271264956850519"
+      ],
+      "fetched_at": "2026-12-22T19:34:36.523857+00:00",
+      "path": "articles/2026-12-18-author-meta-muse-video-2.md"
     },
     {
       "name": "Meta Platforms Q3 2026決算説明会トランスクリプト",
@@ -37460,6 +37656,24 @@
       ],
       "fetched_at": "2026-12-21T06:10:13.788700+00:00",
       "path": "articles/2026-12-17-author-mistral-5-flash-and-nano-artificial-analysis.md"
+    },
+    {
+      "name": "Mistral AI introduces Voxtral 3.1 multilingual transcription and speech models",
+      "genre": "article",
+      "url": "https://cryptobriefing.com/mistral-ai-voxtral-3-1-multilingual-transcription/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の「ElevenLabs Scribe v3よりエラーが37%少ない」などの比較結果は、確認した公式リリースノートでは裏付けられず、記事中にも評価条件が示されていない。記事のセルフホスト可能という記述も、公式リリースノートの「Mistral-Hosted (API & AI Studio)」という提供形態からは確認できない。これらは記事の主張として扱い、独立確認済みの事実と区別する。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135246597776974096"
+      ],
+      "fetched_at": "2026-12-22T19:33:37.570608+00:00",
+      "path": "articles/2026-12-21-author-mistral-ai-introduces-voxtral-3.1-multilingual-transcription-and-speech-models.md"
     },
     {
       "name": "Mistral Multimodal Embed（Clipstral）",
@@ -40284,6 +40498,24 @@
       "path": "articles/2026-09-30-author-scaling-laws-for-looped-mixture-of-experts.md"
     },
     {
+      "name": "Scaling agentic discovery reveals anomalous biological phenomena",
+      "genre": "article",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。論文は著者らの報告であり、独立した再現性や実用性は確認していない。本文中の実験結果も著者らによる報告として扱う。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135017735012909087"
+      ],
+      "fetched_at": "2026-12-22T19:30:23.770678+00:00",
+      "path": "articles/2026-12-18-author-scaling-agentic-discovery-reveals-anomalous-biological-phenomena.md"
+    },
+    {
       "name": "Scene2Sound: Auditory-Grounded Soundscape Generation for 3D Gaussian Worlds",
       "genre": "article",
       "url": "https://masaki-lmd.github.io/scene2sound/",
@@ -40601,6 +40833,24 @@
       "path": "articles/2026-11-11-author-spaghetti-splatting-3d-gaussian-splatting.md"
     },
     {
+      "name": "SpannerCG: Google's code graph MCP tool to cut agent tokens",
+      "genre": "article",
+      "url": "https://www.codebeast.ai/blog/spannercg-code-graph-coding-agents",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の内容と手順は掲載元の記述に基づくもので、こちらでは実用性・再現性を確認していない。費用や導入条件などは記事中の説明範囲に限られ、環境ごとの詳細は公式資料で確認が必要。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135017735012909087"
+      ],
+      "fetched_at": "2026-12-22T19:30:28.686885+00:00",
+      "path": "articles/2026-12-20-author-spannercg-google-s-code-graph-mcp-tool-to-cut-agent-tokens.md"
+    },
+    {
       "name": "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights",
       "genre": "article",
       "url": "https://rikiyat.github.io/blog/weight-space-programming/",
@@ -40791,6 +41041,24 @@
       ],
       "fetched_at": "2026-12-15T00:41:09.434004+00:00",
       "path": "articles/2026-12-11-author-swift-qwen4-35b-a3b.md"
+    },
+    {
+      "name": "TASAKIのオンラインストア関連システムへの不正アクセスと情報漏えいのおそれ",
+      "genre": "article",
+      "url": "https://breachhistory.com/blog/tasaki-online-store-data-breach-december-2026",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "TASAKI公式発表への記事内リンクは確認したが、公式ページ本文は今回取得できず、独立した照合はできていない。記事は影響件数を2026年12月18日時点のものとしており、調査により変わる可能性がある。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135020531393220650"
+      ],
+      "fetched_at": "2026-12-22T19:23:59.475210+00:00",
+      "path": "articles/2026-12-19-author-tasaki.md"
     },
     {
       "name": "TCL「终身VIP」会员权益使用12年后失效：客服称超出安全使用期",
@@ -43285,6 +43553,22 @@
       "path": "articles/2026-11-15-author-llama.cpp-q2_0-avx-vnni.md"
     },
     {
+      "name": "mackerel-agent Linux版の一時ディレクトリ脆弱性と対応方法（JVNVU#96673373）",
+      "genre": "article",
+      "url": "https://jvn.jp/en/vu/JVNVU96673373/index.html",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135017798023913738"
+      ],
+      "fetched_at": "2026-12-22T19:27:28.347437+00:00",
+      "path": "articles/2026-12-21-author-mackerel-agent-linux-jvnvu-96673373.md"
+    },
+    {
       "name": "pi-H3: Video Generation in 2–4 Steps Without a VAE Decoder",
       "genre": "article",
       "url": "https://hanshengchen.com/blog/pi-h3/",
@@ -43337,6 +43621,24 @@
       ],
       "fetched_at": "2026-12-22T07:57:13.276223+00:00",
       "path": "articles/2026-12-20-author-3x-faster-krea2-edits-with-less-drift.md"
+    },
+    {
+      "name": "「Discover Your Favorite」への不正アクセスに関するお知らせ",
+      "genre": "article",
+      "url": "https://www.starbucks.co.jp/notice/20270101/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿は対象者へメールで順次連絡すると記載しているが、公式告知はメールが届かない場合もあるため、この公表をもって報告とお詫びとすると説明している。連絡方法の記述は公式告知に合わせて扱う。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135307966941421756"
+      ],
+      "fetched_at": "2026-12-22T19:29:23.515835+00:00",
+      "path": "articles/2026-12-22-author-discover-your-favorite.md"
     },
     {
       "name": "「Qwen-SVG」発表。画像・動画・文字に音声まで、1つのコードで生成",
@@ -43980,6 +44282,22 @@
       "path": "articles/2026-11-07-author-npc-8.md"
     },
     {
+      "name": "ココス客情報１１５万件漏えいか　クレジットカード番号の一部も",
+      "genre": "article",
+      "url": "https://kumanichi.com/articles/2071509",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135307966941421756"
+      ],
+      "fetched_at": "2026-12-22T19:29:06.287913+00:00",
+      "path": "articles/2026-12-22-author-d6bb03fe.md"
+    },
+    {
       "name": "コーディングエージェントを信頼するための7つの手順",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2121158637611802933",
@@ -44418,6 +44736,24 @@
       ],
       "fetched_at": "2026-12-21T23:34:28.769690+00:00",
       "path": "articles/2026-11-16-author-tbs-news-dig-a21f87f2dd.md"
+    },
+    {
+      "name": "介護サービス情報公表システム・電子請求受付システムへの不正アクセス：事業所への影響と対応",
+      "genre": "article",
+      "url": "https://hitori-cm.com/kaigo-system-fusei-access/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "パスワード再設定の操作手順は著者が掲載したもの。独立した実機検証は確認していない。自治体への申請方法や宛先は自治体ごとに確認が必要で、記事もその点を案内している。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135020531393220650"
+      ],
+      "fetched_at": "2026-12-22T19:23:59.465373+00:00",
+      "path": "articles/2026-12-21-author-11ef7a48.md"
     },
     {
       "name": "介護施設の選び方 ― 特養・老健・有料老人ホーム・サ高住の違いと費用、見学で聞くこと",
@@ -45336,6 +45672,24 @@
       ],
       "fetched_at": "2026-11-27T13:26:43.264130+00:00",
       "path": "articles/2026-10-21-author-96a3e4e5.md"
+    },
+    {
+      "name": "津エアポートラインのWEB予約サービスに関する情報漏えいのおそれ",
+      "genre": "article",
+      "url": "https://breachhistory.com/blog/tsu-airport-line-data-breach-december-2026",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の情報は2026年12月18日付の発表に基づく。漏えいの有無、対象人数・期間、侵入経路は同発表時点で未確定であり、その後の調査結果はこの記事および公式発表の更新状況を確認すること。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135020531393220650"
+      ],
+      "fetched_at": "2026-12-22T19:22:34.121113+00:00",
+      "path": "articles/2026-12-20-author-web.md"
     },
     {
       "type": "article",
@@ -57447,6 +57801,37 @@
       "fetched_at": "2026-11-29T14:16:11.704923+00:00",
       "path": "entries/coding-agent/ryzqi-learn-agent.md",
       "summary": "Agent Loopを基礎に、ツール・ファイル境界、権限とHook、計画、子Agent、Skill、コンテキスト圧縮と記憶、API復旧、タスク管理、Cron、複数Agent協調、Worktree、MCPを順に扱う20章のチュートリアル。READMEによると各章に記事と実行可能なTypeScriptスナップショットがある"
+    },
+    {
+      "name": "Localix CLI (llx)",
+      "genre": "coding-agent",
+      "url": "https://github.com/localixai/localix-cli",
+      "repo": "localixai/localix-cli",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "起動時間・メモリ・ディスク使用量の比較はREADME記載の作者側計測で、Apple M5・macOS 26・llx 0.12.0などの条件に基づく。Linuxは未計測と記載されており、他環境での結果は未確認。",
+      "stars": 432,
+      "forks": 18,
+      "open_issues": 0,
+      "size_kb": 34623,
+      "language": "Rust",
+      "created": "2023-04-30",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 76,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135352917624230386"
+      ],
+      "fetched_at": "2026-12-22T19:26:33.479774+00:00",
+      "path": "entries/coding-agent/localixai-localix-cli.md",
+      "summary": "READMEでは、llxをターミナル、ACP対応エディター、CIで利用できるコーディングエージェントと説明している。bash、apply_patch、ask、agents、jobsのツールを使い、コードの検索・確認や変更、CIでのPR/MRレビューなどを行う。README掲載の性能値は作者側の計測値。"
     },
     {
       "name": "OnlyShot",
@@ -75101,6 +75486,37 @@
       "summary": "公式READMEは、DiffSenseiについて、キャラクター画像を使ったカスタマイズや外観の変更に対応する、可変解像度（辺の長さ64〜2048）の白黒漫画パネル生成を説明している。これはREADMEに記載された機能説明であり、独立した品質評価ではない。"
     },
     {
+      "name": "ComfyUI-Krea2Edit",
+      "genre": "image-gen",
+      "url": "https://github.com/lbouaraba/comfyui-krea2edit",
+      "repo": "lbouaraba/comfyui-krea2edit",
+      "license": "Apache-2.0",
+      "stars": 845,
+      "language": "Python",
+      "created": "2026-07-07",
+      "updated": "2026-10-16",
+      "forks": 71,
+      "open_issues": 29,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 84,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122616677368017045"
+      ],
+      "fetched_at": "2026-12-22T19:20:28.686172+00:00",
+      "path": "entries/image-gen/lbouaraba-comfyui-krea2edit.md",
+      "summary": "Krea 2向けのComfyUIノード群。READMEによると、入力画像を潜在表現とQwen3-VLテキストエンコーダの両方に渡して指示ベースの画像編集を行い、1枚または2枚の参照画像を扱える。Identity EditとGeneral EditのLoRAを用途に応じて使う。"
+    },
+    {
       "name": "Paint3D",
       "genre": "image-gen",
       "url": "https://github.com/OpenTexture/Paint3D",
@@ -76758,6 +77174,37 @@
       "summary": "P-H3で漫画の各コマの指示文を組み立てるComfyUIノード。2〜6コマ196種、人物最大3人、吹き出し編集、日本語縦書き・ルビ等を案内。"
     },
     {
+      "name": "ComfyUI-Krea2Edit-Advanced",
+      "genre": "image-gen",
+      "url": "https://github.com/FurrySphere/comfyui-krea2edit-advanced",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはComfyUIの具体的なバージョン要件を示していません。README記載の機能・効果について、独立した実機検証は確認していません。",
+      "repo": "FurrySphere/comfyui-krea2edit-advanced",
+      "stars": 11,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 7340,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-11-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 6,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122616677368017045"
+      ],
+      "fetched_at": "2026-12-22T19:21:18.700059+00:00",
+      "path": "entries/image-gen/furrysphere-comfyui-krea2edit-advanced.md",
+      "summary": "READMEの説明では、Krea 2の編集を連鎖させる際に編集対象外の部分を元画像に保つsource hold、編集可能範囲を指定するedit mask、マスクの拡張・縮小や境界のぼかし、outpaintingに対応します。編集結果のlatentを次の編集のsourceに渡す手順も説明されています。これらはREADME"
+    },
+    {
       "name": "WhiteBox Live2D",
       "genre": "image-gen",
       "url": "https://github.com/whiteboxlab/whitebox-live2d",
@@ -77891,6 +78338,30 @@
       "signup_required": "unknown",
       "path": "links/image-gen/https-www.krea.ai.md",
       "summary": "画像の実時間生成、LoRA学習、ノード型編集を案内するKrea。"
+    },
+    {
+      "name": "Krea 2 Identity Edit V2",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/conradlocke/krea2-identity-edit",
+      "model": "conradlocke/krea2-identity-edit",
+      "license": "other",
+      "downloads": 283329,
+      "likes": 1001,
+      "created": "2026-07-07",
+      "updated": "2026-10-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122616677368017045"
+      ],
+      "fetched_at": "2026-12-22T19:21:11+00:00",
+      "path": "models/image-gen/conradlocke-krea2-identity-edit.md",
+      "summary": "作者は、人物写真を別の場面・ポーズ・服装・照明へ再配置する用途を説明している。人物の合成やキャラクターシート作成にも対応するとしている。これは作者の説明であり、独立した性能評価ではない。"
     },
     {
       "type": "model",
