@@ -1,5 +1,5 @@
 {
-  "count": 5602,
+  "count": 5610,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6847,6 +6847,37 @@
       "summary": "READMEによると、PhysikaはAIエージェント向けの物理エンジンで、BlenderまたはPythonから液体・剛体・破砕をシミュレーションし、Blender Clothをベイクできる。煙と火はPreviewと記載されている。Pythonではシーンを作成してベイクし、USD、Alembic、glTF、VATなどへ"
     },
     {
+      "name": "Déjà View (DVLT)",
+      "genre": "3d-motion",
+      "url": "https://github.com/nv-tlabs/dvlt",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の117Mパラメータという数値は取得済みREADMEでは確認できない。性能比較は作者の報告であり、独立実測は未確認。ライセンスは取得情報から確定できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "nv-tlabs/dvlt",
+      "stars": 602,
+      "forks": 36,
+      "open_issues": 7,
+      "size_kb": 13550,
+      "language": "Python",
+      "created": "2026-05-30",
+      "updated": "2026-11-13",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2122534441205788678"
+      ],
+      "fetched_at": "2026-12-22T13:11:33.776524+00:00",
+      "path": "entries/3d-motion/nv-tlabs-dvlt.md",
+      "summary": "順不同の画像群から画素ごとの光線、深度、信頼度、カメラ姿勢を推定する。推論結果から3D点群を取得でき、ブラウザーUIやオフライン出力も用意されている。"
+    },
+    {
       "name": "EDGE (Editable Dance Generation From Music)",
       "genre": "3d-motion",
       "url": "https://github.com/Stanford-TML/EDGE",
@@ -7027,6 +7058,35 @@
       "fetched_at": "2026-12-17T05:27:03.724725+00:00",
       "path": "entries/3d-motion/pengx17-live2d-forge.md",
       "summary": "READMEによると、キャラクター画像1枚からK2D2形式のWebGPU Live2Dアバターを作成する。画像の前処理、レイヤー生成、バンドルのコンパイル、7項目の検証、WebGPUステージでの確認・公開に対応する。"
+    },
+    {
+      "name": "ISS Mimic",
+      "genre": "3d-motion",
+      "url": "https://github.com/ISS-Mimic/Mimic",
+      "repo": "ISS-Mimic/Mimic",
+      "stars": 498,
+      "forks": 34,
+      "open_issues": 66,
+      "size_kb": 611065,
+      "language": "Python",
+      "created": "2016-11-08",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 8,
+      "commits_90d": 30,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2135341824097280363"
+      ],
+      "fetched_at": "2026-12-22T13:05:26.825257+00:00",
+      "path": "entries/3d-motion/iss-mimic-mimic.md",
+      "summary": "NASAのLightstreamerから取得するテレメトリに合わせ、3DプリントしたISS模型の太陽電池パドルとラジエーターを動かす。READMEによると12軸の動作に対応し、テレメトリを表示するダッシュボードも備える。低精細版のSTLは3D_Printingに収録され、高精細版は作業中とされている。"
     },
     {
       "name": "Make-It-Animatable",
@@ -35095,6 +35155,24 @@
       "path": "articles/2026-11-06-author-measuring-how-ai-agents-handle-everyday-wet-lab-science.md"
     },
     {
+      "name": "Meet Skydive",
+      "genre": "article",
+      "url": "https://openai.com/index/meet-skydive/",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CodexのGPT-6.3 Astra PersistentモードとSkydiveを接続する手順は公式記事に記載がなく、互換性は不明。投稿にある第三者ブリッジ経由の接続も未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135253263565914160"
+      ],
+      "fetched_at": "2026-12-22T13:17:31.909497+00:00",
+      "path": "articles/2026-12-14-author-meet-skydive.md"
+    },
+    {
       "name": "Mellum2.1 Gets to Work: A Fast Open Model for Coding Agents",
       "genre": "article",
       "url": "https://blog.jetbrains.com/ai/2026/10/mellum2-1-gets-to-work-a-fast-open-model-for-coding-agents/",
@@ -37896,6 +37974,22 @@
       ],
       "fetched_at": "2026-12-21T00:16:59.723498+00:00",
       "path": "articles/2026-12-18-author-replit-changelog-december-18-2026.md"
+    },
+    {
+      "name": "Res-JEPA: Residual Prediction for Latent World Modeling",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.30832",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135342646982013304"
+      ],
+      "fetched_at": "2026-12-22T13:04:54.508270+00:00",
+      "path": "articles/2026-12-18-author-res-jepa-residual-prediction-for-latent-world-modeling.md"
     },
     {
       "name": "Retiring Advanced and Standard Voice in ChatGPT",
@@ -60645,6 +60739,37 @@
       "fetched_at": "2026-12-21T20:40:48.075700+00:00",
       "path": "entries/coding-agent/brstic-orchestrator.md",
       "summary": "READMEの説明では、Claude Codeの実セッションを3Dオフィス内の従業員として表示し、ユーザーが歩いて話しかけたり、タスクを割り当てたり、端末を確認・操作したりできます。エージェントが判断や権限を求めると、ユーザーの返答を元のClaude Codeセッションに戻す仕組みも説明されています。READMEは、テ"
+    },
+    {
+      "name": "Skydive CLI",
+      "genre": "coding-agent",
+      "url": "https://github.com/Wangnov/skydive-cli",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿のOpenAI Skydiveという表現に対し、対象CLIのREADMEはOpenAIと提携していない独立プロジェクトと明記している。 OpenAI非公式の独立プロジェクト。READMEによれば未文書化のクライアント形式に依存し、将来変更される可能性がある。照合済みの応答も内容の正しさは保証しない。投稿にある速度改善値やGPT-6.3 Astraとの組み合わせは添付READMEでは確認できない。",
+      "repo": "Wangnov/skydive-cli",
+      "stars": 7,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 1928,
+      "language": "C#",
+      "created": "2026-12-15",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 16,
+      "commits_90d": 16,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135253263565914160"
+      ],
+      "fetched_at": "2026-12-22T13:18:15.990866+00:00",
+      "path": "entries/coding-agent/wangnov-skydive-cli.md",
+      "summary": "Codexなどのローカルシェルを使えるエージェントから、ChatGPTデスクトップアプリのSkydiveにタスクを送信し、照合した応答をJSONで取得する。macOSでは任意で画面スナップショットも取得できる。Windowsはテキスト応答のみ。"
     },
     {
       "name": "Hermes House Rules",
@@ -94132,6 +94257,30 @@
       "summary": "AtomicChatが配布するInkling-2-MiniのGGUF量子化モデル群。モデルカードでは26.4Bパラメータ（3.4B active）のMoEモデルで、128 experts中8 expertsがactive、24層の中央12層を3回実行するlooped coreと説明されている。テキストと画像を入力でき、"
     },
     {
+      "name": "LFM3-1.7B-DFlash2",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードと公式記事の速度値はLiquid AIによる測定。速度向上は推論エンジン、機器、量子化、ドラフトツリーの設定に依存する。公開推論エンジンの対応状況についてはモデルカードの記述を確認し、別配布のGGUF版の仕様は本モデルに流用していない。",
+      "model": "LiquidAI/LFM3-1.7B-DFlash2",
+      "downloads": 319,
+      "likes": 24,
+      "created": "2026-12-04",
+      "updated": "2026-12-21",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135228591105307005"
+      ],
+      "fetched_at": "2026-12-22T13:20:00+00:00",
+      "path": "models/model-serving/liquidai-lfm3-1.7b-dflash2.md",
+      "summary": "LFM3-1.7Bの投機的デコード用ドラフトモデル。15トークン分の候補を並列に生成し、対象モデルがトークンツリーを一度の順伝播で検証する。単独の文章生成モデルとして利用する構成ではない。"
+    },
+    {
       "name": "LLM推論システムを段階的に自作して学ぶ手順",
       "genre": "model-serving",
       "url": "https://x.com/GonnabeNikhil/status/2132083480960118906",
@@ -118796,6 +118945,35 @@
       "summary": "ルーム・DM・スレッドでのリアルタイムチャット、最大250 MBのファイル共有、検索、最大50人の音声・ビデオ・画面共有ハドルに対応するとREADMEに記載されています。Slack互換のincoming webhookで既存の通知ボットを接続でき、任意のAIエージェントやMCPサーバーも設定できます。"
     },
     {
+      "name": "PyBot",
+      "genre": "other",
+      "url": "https://github.com/huggingface/pybot",
+      "repo": "huggingface/pybot",
+      "stars": 1353,
+      "forks": 153,
+      "open_issues": 17,
+      "size_kb": 18720,
+      "language": "Python",
+      "created": "2026-11-12",
+      "updated": "2026-11-16",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 21,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122526411990688247"
+      ],
+      "fetched_at": "2026-12-22T13:17:19.253618+00:00",
+      "path": "entries/other/huggingface-pybot.md",
+      "summary": "Pythonの条件分岐、正規表現、検索テーブルで応答するチャットボット。会話履歴の保持、単発質問、標準入力からの質問、応答生成モジュールの表示に対応するとREADMEは説明している。"
+    },
+    {
       "name": "Think Stats 第3版の教材・ノートブック",
       "genre": "other",
       "url": "https://github.com/AllenDowney/ThinkStats",
@@ -138108,6 +138286,22 @@
       "fetched_at": "2026-12-15T07:54:17.618267+00:00",
       "path": "models/prompt-design/wuli-art-gemma4-for-minimax-h3-prompt-extend.md",
       "summary": "公式モデルカードでは、Gemma4-12B-ITをMiniMax-H3向けにファインチューニングしたプロンプト拡張モデルと説明されている。FL2VAとRef2VAの入力形式に対応し、指示とタスク文脈を映像・音声生成向けの記述に整理する。カードが説明する拡張対象には、シーン、動作、カメラ移動、時間変化、音の記述や、参照素"
+    },
+    {
+      "name": "Getting the most out of Opus 5.6",
+      "genre": "prompt-design",
+      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2135333283072549040"
+      ],
+      "fetched_at": "2026-12-22T13:06:52.173855+00:00",
+      "path": "articles/2026-12-21-author-getting-the-most-out-of-opus-5.6.md"
     },
     {
       "type": "prompt",
