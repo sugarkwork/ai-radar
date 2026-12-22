@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 5974 件 — リポジトリ 4100, リンク集 191, モデル 409, 記事 1257, プロンプト 17 / ⚑ 要確認 5164 件
+収録 5980 件 — リポジトリ 4104, リンク集 192, モデル 410, 記事 1257, プロンプト 17 / ⚑ 要確認 5170 件
 
-## リポジトリ（4100）
+## リポジトリ（4104）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1226）
+### その他（1228）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -553,6 +553,7 @@
 | [WorldEdit](entries/other/enginehub-worldedit.md) ⚑ | 3,553 | 977 | 週次 | 4 | 2026-11-30 | 2026-12-07 | 2026-12-22 | unknown |
 | [LYGIA Shader Library](entries/other/patriciogonzalezvivo-lygia.md) ⚑ | 3,505 | 226 | 月次 | 1 | 2026-10-24 | 2026-11-22 | 2026-12-22 | unknown |
 | [shodan-python](entries/other/achillean-shodan-python.md) ⚑ | 3,497 | 790 | 停滞 | 0 | 2024-08-05 | 2026-11-23 | 2026-12-22 | unknown |
+| [书童 Pagekin（旧称 AI Novel Writer）](entries/other/ethanyoq-pagekin.md) ⚑ | 3,488 | 426 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-22 | GPL-3.0 |
 | [StikDebug](entries/other/stikdebug-stikdebug.md) ⚑ | 3,444 | 349 | 週次 | 11 | 2026-12-07 | 2026-12-08 | 2026-12-22 | AGPL-3.0 |
 | [gputaskman](entries/other/shanselman-gputaskman.md) ⚑ | 3,436 | 170 | 毎日 | 100+ | 2026-11-16 | 2026-11-17 | 2026-12-22 | MIT |
 | [homelab-diagram](entries/other/goblinmine-homelab-diagram.md) ⚑ | 3,435 | 283 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-22 | MIT |
@@ -600,6 +601,7 @@
 | [mubeng](entries/other/mubeng-mubeng.md) ⚑ | 2,809 | 281 | 停滞 | 0 | 2026-09-10 | 2026-11-23 | 2026-12-22 | Apache-2.0 |
 | [Liquid AI Cookbook](entries/other/liquid4all-cookbook.md) ⚑ | 2,799 | 432 | 月次 | 2 | 2026-11-17 | 2026-11-29 | 2026-12-22 | unknown |
 | [Rhubarb Lip Sync](entries/other/danielswolf-rhubarb-lip-sync.md) ⚑ | 2,778 | 331 | 停滞 | 0 | 2026-06-16 | 2026-11-16 | 2026-12-22 | unknown |
+| [Permafrost Engine](entries/other/eduard-permyakov-permafrost-engine.md) ⚑ | 2,777 | 123 | 毎日 | 100+ | 2026-12-19 | 2026-12-22 | 2026-12-22 | GPL-3.0 |
 | [FlipClock.js](entries/other/objectivehtml-flipclock.md) ⚑ | 2,773 | 950 | 停滞 | 0 | 2025-09-09 | 2026-12-22 | 2026-12-22 | MIT |
 | [3D Slicer](entries/other/slicer-slicer.md) ⚑ | 2,764 | 818 | 毎日 | 54 | 2026-11-30 | 2026-11-30 | 2026-12-22 | unknown |
 | [robosuite](entries/other/arise-initiative-robosuite.md) ⚑ | 2,763 | 823 | 停滞 | 0 | 2026-12-14 | 2026-12-21 | 2026-12-22 | unknown |
@@ -2673,7 +2675,7 @@
 | [Pelican Cyclist](entries/3d-motion/metazero-dev-pelican-cyclist.md) | 1 | 0 | 月次 | 2 | 2026-12-09 | 2026-12-22 | 2026-12-22 | CC0-1.0 |
 | [Tech2Mov](entries/3d-motion/dextune-tech2mov.md) | 1 | 0 | 週次 | 12 | 2026-12-22 | 2026-12-22 | 2026-12-22 | MIT |
 
-### 動画生成パイプライン（304）
+### 動画生成パイプライン（305）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2979,6 +2981,7 @@
 | [AI Comic Builder](entries/video-gen/hym55gzkhj-alt-aicomicbuilder.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-11-17 | 2026-12-22 | 2026-12-22 | Apache-2.0 |
 | [ComfyUI-WhispCut](entries/video-gen/id-fa-comfyui-whispcut.md) ⚑ | 0 | 1 | 週次 | 8 | 2026-12-21 | 2026-12-22 | 2026-12-22 | MIT |
 | [Crafty Studio](entries/video-gen/the-anthropocene-crafty-studio.md) ⚑ | 0 | 1 | 週次 | 8 | 2026-12-22 | 2026-12-22 | 2026-12-22 | unknown |
+| [SyncStream: Implicit Two-View Video Streaming](entries/video-gen/ebartrum-syncstream.md) ⚑ | 0 | 1 | 週次 | 9 | 2026-12-21 | 2026-12-22 | 2026-12-22 | Apache-2.0 |
 | [pi-video — NoTensorStrata fork](entries/video-gen/fgroo-pi-video.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-19 | 2026-12-21 | 2026-12-22 | MIT |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-22 | unknown |
 
@@ -4103,7 +4106,7 @@
 | [sparse-decode-bench](entries/eval/topppg-sparse-decode-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-23 | 2026-12-22 | 2026-12-22 | CC-BY-4.0 |
 | [公開情報からSGFを作って、通常の検索と比べた](entries/eval/lore-ailabs-sgf-approximate-reproduction.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-12-19 | 2026-12-21 | 2026-12-22 | unknown |
 
-### リンク（作例・インスピレーション）（33）
+### リンク（作例・インスピレーション）（34）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4127,6 +4130,7 @@
 | [Make Money With AI](entries/link-inspiration/garylab-makemoneywithai.md) ⚑ | 1,361 | 195 | 毎日 | 36 | 2026-12-22 | 2026-12-22 | 2026-12-22 | MIT |
 | [Awesome RSI](entries/link-inspiration/lobehub-awesome-rsi.md) ⚑ | 1,194 | 104 | 毎日 | 60 | 2026-11-26 | 2026-12-07 | 2026-12-22 | CC0-1.0 |
 | [Awesome Jev](entries/link-inspiration/heyjunpenn-awesome-jev.md) ⚑ | 1,119 | 86 | 月次 | 0 | 2026-11-12 | 2026-12-21 | 2026-12-22 | MIT |
+| [CS 329Z Learning Wiki](entries/link-inspiration/bohr109-cs329z-learning-notes.md) ⚑ | 816 | 69 | 毎日 | 100+ | 2026-12-20 | 2026-12-22 | 2026-12-22 | CC-BY-4.0 |
 | [Awesome SuperMimic](entries/link-inspiration/miao-org-awesome-supermimic.md) ⚑ | 708 | 35 | 月次 | 2 | 2026-12-14 | 2026-12-21 | 2026-12-22 | CC0-1.0 |
 | [轻松学理财](entries/link-inspiration/zhangxiangliang-personal-financial-planning.md) ⚑ | 544 | 38 | 停滞 | 0 | 2025-07-20 | 2026-12-09 | 2026-12-22 | CC-BY-SA-4.0 |
 | [awesome-jev-tools](entries/link-inspiration/v-modal-awesome-jev-tools.md) ⚑ | 537 | 66 | 週次 | 6 | 2026-12-04 | 2026-12-11 | 2026-12-22 | unknown |
@@ -4261,9 +4265,9 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（191）
+## リンク集（192）
 
-### リンク（サービス・ツール）（61）
+### リンク（サービス・ツール）（62）
 
 - **[AlternativeTo](links/link-service/alternativeto.net-alternativeto.md)**  free
   - 利用者の推薦をもとに、既知のソフトウェアやサービスに代わる選択肢を見つけるためのサイトです。
@@ -4307,6 +4311,8 @@
   - Android端末からGoogle Antigravityのエージェントを管理するアプリ。
 - **[Google Colab](links/link-service/colab.research.google.com-google-colab.md)** ⚑  free
   - ブラウザー上でJupyter Notebookを利用するホスト型サービス。
+- **[GreenVideo](links/link-service/greenvideo.cc-greenvideo.md)** ⚑  free
+  - 動画リンクを貼り付けて解析し、動画・音声・画像を保存するオンラインサービス。
 - **[Grok Bot](links/link-service/docs.x.ai-grok-bot.md)** ⚑  paid / xAI
   - xAI の常駐型 AI チーム。名前を付けた Bot がクラウド上の実コンピュータ（ブラウザ・ファイルシステム・ターミナル）を共有し、指示した仕事を継続して実行する。
 - **[Grok Bot Marketplace](links/link-service/x.ai-grok-bot-marketplace.md)** ⚑  paid / xAI
@@ -4696,7 +4702,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（409）
+## モデル（410）
 
 ### モデル推論・配信（147）
 
@@ -5166,10 +5172,12 @@
 - **[mradermacher/gemma-4-31B-it-ARA-heretic-GGUF](models/other/mradermacher-gemma-4-31b-it-ara-heretic-gguf.md)** ⚑  free / mradermacher
   - gemma-4-31B-it-ARA-hereticのmradermacherによるGGUF配布。Sophon記事の引用にあるが別のテキストモデル。
 
-### 画像生成・編集（43）
+### 画像生成・編集（44）
 
 - **[AmaFloat版 FLUX.2-klein-4B](models/image-gen/amals367-flux.2-klein-4b-amafloat.md)** ⚑
   - 投稿者の評価記事では、FLUX.2 Klein 4Bの重みをAmaFloatで圧縮し、推論中に展開する構成を紹介している。著者報告のColab Tesla T4測定ではモデル常駐VRAMが7.22 GiBから5.32 GiBになり、512²のforward passは585 msから681 ms、1024²では2361
+- **[Anima Role Ref KV](models/image-gen/anticpan-anima-role-ref-kv.md)** ⚑
+  - モデルカードでは、キャラクター参照画像とテキストプロンプトを使ってポーズ、衣装、表情、場面を生成でき、v3.1ではポーズ画像も任意で指定可能と説明されている。v3.1はポーズ画像のみでも利用可能とされる。これは配布者の説明で、独立した性能検証ではない。
 - **[Anima-Gem-2.9B](models/image-gen/zamay-anima-gem-2.9b.md)** ⚑
   - Anima系の拡散モデルを利用したアニメ調の画像生成。配布元はキャラクタータグと自然文を組み合わせた入力を推奨している。
 - **[AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF](models/image-gen/atomicchat-qwen-image-2.1-turbo-uncensored-gguf.md)** ⚑
@@ -9427,6 +9435,7 @@
 - [oh-my-sprite](entries/image-gen/lukasdias-oh-my-sprite.md) — unverified / READMEではライセンスが確認できず、利用条件は不明です。Studioにはログイン機能がなく、READMEはlocalhostでの利用を指示しています。外部公開時の安全性は確認できていません。 GitHub APIでライセンスを確認できていません。
 - [ComfyUI-jvXimage-editor](entries/image-gen/javawock7618-comfyui-jvximage-editor.md) — unverified / モデル別の実際の導入要件や追加依存パッケージは取得範囲では確認できない。
 - [AmaFloat版 FLUX.2-klein-4B](models/image-gen/amals367-flux.2-klein-4b-amafloat.md) — unverified / FLUX.2-klein-4Bの7.22→5.32 GiB、速度差、出力一致は投稿者が報告したColab Tesla T4での結果であり、独立検証は未確認。指定モデルカード本文を取得できず、カード内のファイル構成・実行条件・ライセンス表示は確認できなかった。AmaFloat公式READMEのdiffusers/ComfyUI対応説明はSANAおよびWan2.1の例で、FLUX.2-klein-4B固有の互換性や手順を裏付けるものではない。
+- [Anima Role Ref KV](models/image-gen/anticpan-anima-role-ref-kv.md) — unverified / モデルカード記載の機能・評価・手順は配布者の説明であり、独立した実機検証はしていない。モデルライセンスはCircleStone Non-Commercial Licenseに従うとされているため、利用条件の詳細は同梱ライセンスを確認すること。
 - [Anima-Gem-2.9B](models/image-gen/zamay-anima-gem-2.9b.md) — unverified / 投稿が比較するv3の仕様・改善点は取得できたモデルカードでは確認できない。カードの推奨版はv2。複数人物、ポーズ、指示追従などのv3の改善は投稿者の記述であり、独立した検証結果は未確認。
 - [AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF](models/image-gen/atomicchat-qwen-image-2.1-turbo-uncensored-gguf.md) — unverified / 実用・再現性は未確認。拒否率や画像評価値は配布者AtomicChatの自己報告で、独立検証ではない。配布者自身も、画像プロンプト45件・1シードで変更前後の出力に差がなかったと説明しており、「画像生成の無検閲効果」は確認されていない。入力画像編集時の視覚特徴経路には編集が及ばず、ComfyUI、Mac、非Turboデノイザーでは未実行との記載がある。指定リポジトリのカードはApache-2.0を掲げるが、組み合わせるTurboデノイザーはQwen Research Licenseであり、別コンポーネントのライセンス条件を混同しないこと。投稿本文の「無料・カード不要」はこのローカル配布物の利用条件として確認できず、API提供とも区別が必要。
 - [BEN3 safetensors for ComfyUI](models/image-gen/studioyebisu-ship-it-ben3-safetensors-comfyui.md) — unverified / 独立した動作・精度検証は未実施。FP16のIoU値や投稿者作例の品質は投稿者の報告であり、別途確認していない。
@@ -9591,6 +9600,7 @@
 - [Make Money With AI](entries/link-inspiration/garylab-makemoneywithai.md) — unverified / 収益化例は作者の提案。収益実績や実用性・再現性は未確認（unverified）。各リンク先の利用条件は個別に確認が必要。
 - [Awesome RSI](entries/link-inspiration/lobehub-awesome-rsi.md) — unverified / 依存関係および実行条件はREADMEに記載がなく不明。
 - [Awesome Jev](entries/link-inspiration/heyjunpenn-awesome-jev.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は640プロジェクト・27言語とするが、対象リポジトリのREADMEは997プロジェクト・29言語とする。集計時点または基準の違いは不明。 投稿の「640プロジェクト・27言語」とREADMEの「997プロジェクト・29言語」は一致しません。READMEは2026-09-18〜2026-11-12に取得した星数を含むスナップショットと説明しており、投稿時点や集計基準の違いは確認できません。掲載項目の現行動作・活動状況・ライセンスは上流で確認するようREADMEが案内しています。
+- [CS 329Z Learning Wiki](entries/link-inspiration/bohr109-cs329z-learning-notes.md) — unverified / スタンフォードとは非公式で、講義資料へのリンクと投稿者の実践記録を含むコミュニティWiki。記載された実行例や観察結果は独立検証していない。
 - [Awesome SuperMimic](entries/link-inspiration/miao-org-awesome-supermimic.md) — unverified / 掲載先の各実装・デモの動作や、READMEに記載された性能・比較結果は独立に検証していない。個別プロジェクトの条件や結果は各リンク先で確認が必要。
 - [轻松学理财](entries/link-inspiration/zhangxiangliang-personal-financial-planning.md) — unverified / READMEは投資助言を含み得るとし、投資結果のリスクを負わない旨を明記している。個々の記事の内容、情報の正確性、投資判断への有効性はこのREADMEだけでは確認できない。
 - [awesome-jev-tools](entries/link-inspiration/v-modal-awesome-jev-tools.md) — unverified / READMEの記載に基づく未検証の案内。個々の掲載プロジェクトについて、コンパイル、テスト、公開数値の再現性、ライセンス上の利用可否は確認されていない。README上のライセンス情報は不明。 GitHub APIでライセンスを確認できていません。
@@ -9663,6 +9673,7 @@
 - [FreebieBot](links/link-service/x.ai-freebiebot.md) — unverified / 懸賞の真正性確認の方法・網羅性、および任意のcrypto trackの内容は、確認できた一次資料だけでは不明。
 - [Google Antigravity（Androidアプリ）](links/link-service/play.google.com-google-antigravity-android-b742bb117c.md) — unverified / Google Playの掲載情報では料金の記載を確認できず、料金は不明。電話アプリでは個人Googleアカウント（@gmail.com）または対象となるGoogle Workspaceアカウントでのログインが必要。
 - [Google Colab](links/link-service/colab.research.google.com-google-colab.md) — unverified / 無料枠の計算資源は保証・無制限ではなく、利用制限やGPU等の提供状況は変動します。Googleアカウントへのログインは公式ページに表示されますが、新規アカウント作成が必須かは確認していません。
+- [GreenVideo](links/link-service/greenvideo.cc-greenvideo.md) — unverified / 投稿者は小红书とB站向けとして紹介しているが、公式トップページではB站の対応を確認できない。小红书・B站の個別リンクでの動作は独立検証していない。
 - [Grok Bot](links/link-service/docs.x.ai-grok-bot.md) — unverified / 投稿の収益主張（3か月で$315回収、Elon Musk の27Mビュー投稿の実践など）は一次情報で確認できない。同じ文面を複数アカウントが微妙に数値を変えて使い回しており（$315/$217 等）、収益誘導のテンプレートとみられる。投稿の『step-by-step breakdown』リンクはログイン必須の X 記事で本文未確認。grokbot.sh は同名の別ブログで、現在はドメイン売却ページになっており本製品とは無関係。製品仕様・料金は公式ドキュメントと料金ページで確認済み。
 - [Grok Bot Marketplace](links/link-service/x.ai-grok-bot-marketplace.md) — unverified / 「146」という総数は公式未確認（マーケットプレイスに総数の表示はなく、複数の第三者投稿がマーケット90＋ユースケース56と主張）。ボットの追加は無料だが、Grok Botの利用自体はPremium $30/月以上が必要で「完全無料」ではない。8体は第三者の出品で、品質・サポート・更新は作者依存（公式製ではない）。全ボットが1つのクラウドPCとファイル・ブラウザ・ログインを共有し、分離はユーザー単位のため、権限の広いアカウント連携は注意。投稿が引用する記事はログイン壁で本文未確認。
 - [Hugging Face Spaces](links/link-service/huggingface.co-hugging-face-spaces.md) — unverified / 投稿にある「オープンソースAIモデル無料プレイグラウンド」は投稿者の説明。Spacesには公開デモのほか非公開設定もあり、個々のSpaceのモデル、ライセンス、利用条件、稼働状況は一律ではない。公式資料では既存ZeroGPU Spacesの無料利用、アカウント別の日次GPU枠、通常の有料ハードウェアを案内している。
@@ -10669,6 +10680,7 @@
 - [WorldEdit](entries/other/enginehub-worldedit.md) — unverified / 投稿の「griefingを修正」は公式READMEにも記載があるが、実環境での有効性は独立検証していない。利用版の条件は配布ページで確認すること。 GitHub APIでライセンスを確認できていません。
 - [LYGIA Shader Library](entries/other/patriciogonzalezvivo-lygia.md) — unverified / GitHub APIではlicenseがunknown。READMEにライセンス条件の記載は提示資料内で確認できない。 GitHub APIでライセンスを確認できていません。
 - [shodan-python](entries/other/achillean-shodan-python.md) — unverified / READMEにはライセンス情報がなく、ライセンスは確認できていない。利用にはShodan APIキーが必要。 GitHub APIでライセンスを確認できていません。
+- [书童 Pagekin（旧称 AI Novel Writer）](entries/other/ethanyoq-pagekin.md) — unverified / README は Linux をプレビュー扱いとしています。投稿には Windows・macOS 対応とありますが、Linux の提供状況は投稿に記載されていません。README にある機能・効果の説明は作者側の記述で、独立実測ではありません。
 - [StikDebug](entries/other/stikdebug-stikdebug.md) — unverified / 元投稿が述べる脱獄・TrollStore不要の位置変更手順、およびiOS 17.4以降向け自署ツールとの組み合わせは、このREADMEでは確認できない。位置シミュレーターの実用性・再現性も未確認。
 - [gputaskman](entries/other/shanselman-gputaskman.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [homelab-diagram](entries/other/goblinmine-homelab-diagram.md) — unverified / 一次資料で未確認: 有効性・依存関係。
@@ -10714,6 +10726,7 @@
 - [mubeng](entries/other/mubeng-mubeng.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [Liquid AI Cookbook](entries/other/liquid4all-cookbook.md) — unverified / API上のlicenseはunknown。個々の例で必要な依存関係や実行条件はREADMEの記載範囲では一律に確認できない。 GitHub APIでライセンスを確認できていません。
 - [Rhubarb Lip Sync](entries/other/danielswolf-rhubarb-lip-sync.md) — unverified / ライセンスは提供されたリポジトリ情報で確認できず、unknownです。 GitHub APIでライセンスを確認できていません。
+- [Permafrost Engine](entries/other/eduard-permyakov-permafrost-engine.md) — unverified / README記載の機能・手順を掲載しています。実機での動作、実用性、再現性は独立に確認していません。
 - [FlipClock.js](entries/other/objectivehtml-flipclock.md) — unverified / 測定値では直近30日・90日のコミットはいずれも0件で、更新間隔はstaleです。
 - [3D Slicer](entries/other/slicer-slicer.md) — unverified / The repository's license is unresolved in the supplied metadata (license: unknown). README points to License.txt but does not state the license. GitHub APIでライセンスを確認できていません。
 - [robosuite](entries/other/arise-initiative-robosuite.md) — unverified / GitHub APIでライセンスはunknown。ライセンス条件は確認できていない。 GitHub APIでライセンスを確認できていません。
@@ -12014,6 +12027,7 @@
 - [SadTalker商用サイト（OSS本体とは別）](links/video-gen/https-sadtalker.ai.md) — unverified / OSSのライセンスや無料性をこのサイトへ移して説明できない。運営関係、料金、音声・画像の送信先と利用条件は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Settling an argument about MiniMax H3 quants with a number](articles/2026-09-17-author-settling-an-argument-about-minimax-h3-quants-with-a-number.md) — unverified / 記事のベンチマークと結論は著者の報告で、第三者による再現は未確認。記事の手順は掲載するが、別環境での実用性・再現性は未確認。
 - [Sulphur-3](models/video-gen/sulphurai-sulphur-3.md) — unverified / 投稿者は16GB VRAMとComfyUIでの実行を述べているが、公式READMEはVRAM要件やその条件での動作を明記していない。モデルページ上ではearly accessに関するアクセス承認待ちの報告があり、利用可能性は確認できていない。ライセンスはMiniMax H3 Community Licenseで、利用条件の確認が必要。
+- [SyncStream: Implicit Two-View Video Streaming](entries/video-gen/ebartrum-syncstream.md) — unverified / README記載の性能値（B200で初フレーム0.9秒など）は作者側の報告で、独立した実機確認はありません。実行にはCUDA対応のPyTorch環境と大容量GPUメモリが必要で、テキストエンコーダだけでGPUメモリ11 GBとREADMEにあります。実用性・再現性は未確認です。
 - [TE-PK-Minimax-H3（MiniMax H3向けテキストエンコーダー投影・LoRA群）](models/video-gen/alissonerdx-te-pk-minimax-h3.md) — unverified / 重みの実用性・再現性は独立に確認していない。類似度・R²・検証結果は配布者の報告。投稿にあるQwen/Gemma各モデルの対応範囲は、配布ページの現行一覧と版・重みごとに照合が必要。
 - [TaoLiveAIGC/TaoMate-HD-preview](models/video-gen/taoliveaigc-taomate-hd-preview.md) — unverified / MiniMax H3 Community Licenseの地域・商用条件を継承。previewのみで最終モデル・学習データは未公開、品質・速度は未再現。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [UntMods/FaceSwap_MiniMaxH3_REF2VA](models/video-gen/untmods-faceswap_minimaxh3_ref2va.md) — unverified / HFカードのApache表記は基底H3の独自条件まで解除しない。顔が大きくなる等の作例上の欠点、肖像権・同意・誤認防止に注意。品質は未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。

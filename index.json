@@ -1,5 +1,5 @@
 {
-  "count": 5974,
+  "count": 5980,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -78611,6 +78611,30 @@
       "summary": "投稿者の評価記事では、FLUX.2 Klein 4Bの重みをAmaFloatで圧縮し、推論中に展開する構成を紹介している。著者報告のColab Tesla T4測定ではモデル常駐VRAMが7.22 GiBから5.32 GiBになり、512²のforward passは585 msから681 ms、1024²では2361"
     },
     {
+      "name": "Anima Role Ref KV",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/AnticPan/Anima-Role-Ref-KV",
+      "model": "AnticPan/Anima-Role-Ref-KV",
+      "license": "other",
+      "downloads": 0,
+      "likes": 65,
+      "created": "2026-10-26",
+      "updated": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード記載の機能・評価・手順は配布者の説明であり、独立した実機検証はしていない。モデルライセンスはCircleStone Non-Commercial Licenseに従うとされているため、利用条件の詳細は同梱ライセンスを確認すること。",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2135311087835000907"
+      ],
+      "fetched_at": "2026-12-22T20:30:22Z",
+      "path": "models/image-gen/anticpan-anima-role-ref-kv.md",
+      "summary": "モデルカードでは、キャラクター参照画像とテキストプロンプトを使ってポーズ、衣装、表情、場面を生成でき、v3.1ではポーズ画像も任意で指定可能と説明されている。v3.1はポーズ画像のみでも利用可能とされる。これは配布者の説明で、独立した性能検証ではない。"
+    },
+    {
       "name": "Anima-Gem-2.9B",
       "genre": "image-gen",
       "url": "https://huggingface.co/zamay/Anima-Gem-2.9B",
@@ -83874,6 +83898,37 @@
       "summary": "Jevを使った公開GitHubプロジェクトを11カテゴリで一覧し、各項目についてJevが担う具体的な判断と公開証拠へのリンクを示すカタログです。READMEは997件のユニークな公開リポジトリを掲載すると説明しています。"
     },
     {
+      "name": "CS 329Z Learning Wiki",
+      "genre": "link-inspiration",
+      "url": "https://github.com/bohr109/cs329z-learning-notes",
+      "repo": "bohr109/cs329z-learning-notes",
+      "license": "CC-BY-4.0",
+      "stars": 816,
+      "language": "JavaScript",
+      "created": "2026-09-24",
+      "updated": "2026-12-20",
+      "forks": 69,
+      "open_issues": 12,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 49452,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スタンフォードとは非公式で、講義資料へのリンクと投稿者の実践記録を含むコミュニティWiki。記載された実行例や観察結果は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135302322234560599"
+      ],
+      "fetched_at": "2026-12-22T20:34:13.426987+00:00",
+      "path": "entries/link-inspiration/bohr109-cs329z-learning-notes.md",
+      "summary": "AIエージェントに関する講義ガイド17本と、構築・テスト・デバッグの実践ノート60本超を読める。初学者向けの学習経路として、講義1のエージェントループを読み、ツールが新情報を返した後に次を誰が決めるか考える手順を案内する。小型モデルが2つのツールを呼ぶ記録例や、AIアシスタントと一緒に教材を読むプロンプトも掲載。これら"
+    },
+    {
       "name": "Awesome SuperMimic",
       "genre": "link-inspiration",
       "url": "https://github.com/miao-org/awesome-supermimic",
@@ -86177,6 +86232,27 @@
       "fetched_at": "2026-12-21T18:22:31Z",
       "path": "links/link-service/colab.research.google.com-google-colab.md",
       "summary": "ブラウザー上でJupyter Notebookを利用するホスト型サービス。"
+    },
+    {
+      "name": "GreenVideo",
+      "genre": "link-service",
+      "url": "https://greenvideo.cc/",
+      "pricing": "free",
+      "pricing_detail": "公式サイトは解析・ダウンロードを含む利用が無料で、回数制限なしと説明している。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は小红书とB站向けとして紹介しているが、公式トップページではB站の対応を確認できない。小红书・B站の個別リンクでの動作は独立検証していない。",
+      "type": "link",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2135425886123864192"
+      ],
+      "fetched_at": "2026-12-23T00:00:00+09:00",
+      "path": "links/link-service/greenvideo.cc-greenvideo.md",
+      "summary": "動画リンクを貼り付けて解析し、動画・音声・画像を保存するオンラインサービス。"
     },
     {
       "name": "Grok Bot",
@@ -119975,6 +120051,37 @@
       "summary": "READMEは、Shodanの検索、IP情報の高速・一括照会、リアルタイムのストリーミングAPI、ネットワークアラート管理、Exploit検索API、データの一括ダウンロード、Shodan DNS DBのドメイン情報参照、およびコマンドラインインターフェースを機能として挙げている。これらはREADMEの説明であり、独立"
     },
     {
+      "name": "书童 Pagekin（旧称 AI Novel Writer）",
+      "genre": "other",
+      "url": "https://github.com/EthanYoQ/Pagekin",
+      "repo": "EthanYoQ/Pagekin",
+      "license": "GPL-3.0",
+      "stars": 3488,
+      "language": "TypeScript",
+      "created": "2026-06-20",
+      "updated": "2026-12-22",
+      "forks": 426,
+      "open_issues": 32,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 180903,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README は Linux をプレビュー扱いとしています。投稿には Windows・macOS 対応とありますが、Linux の提供状況は投稿に記載されていません。README にある機能・効果の説明は作者側の記述で、独立実測ではありません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122632588368224570"
+      ],
+      "fetched_at": "2026-12-22T20:26:15.586195+00:00",
+      "path": "entries/other/ethanyoq-pagekin.md",
+      "summary": "公式 README は、章ごとのブループリント、人物や関係の章別状態、期限付き伏線を使い、各章に必要な情報を組み立てて長篇小説の執筆を支援すると説明しています。AI の草稿を原稿と比較して採用する版を作者が決める設計とも説明されています。これらは README に記載された機能・設計の説明です。"
+    },
+    {
       "name": "StikDebug",
       "genre": "other",
       "url": "https://github.com/StikDebug/StikDebug",
@@ -121436,6 +121543,37 @@
       "last_release_at": "2025-04-03",
       "path": "entries/other/danielswolf-rhubarb-lip-sync.md",
       "summary": "音声ファイルを解析して発話を認識し、2Dの口形アニメーション情報を生成する。CLIではTSV・XML・JSONなどの形式で出力でき、After Effects、Moho、OpenToonz、Spine、Vegas Pro向けの連携もREADMEに記載されている。"
+    },
+    {
+      "name": "Permafrost Engine",
+      "genre": "other",
+      "url": "https://github.com/eduard-permyakov/permafrost-engine",
+      "repo": "eduard-permyakov/permafrost-engine",
+      "license": "GPL-3.0",
+      "stars": 2777,
+      "language": "C",
+      "created": "2017-12-30",
+      "updated": "2026-12-19",
+      "forks": 123,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 370510,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・手順を掲載しています。実機での動作、実用性、再現性は独立に確認していません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2122630833181798904"
+      ],
+      "fetched_at": "2026-12-22T20:21:35.025298+00:00",
+      "path": "entries/other/eduard-permyakov-permafrost-engine.md",
+      "summary": "公式READMEによると、Permafrost EngineはC製のOpenGL 3.3対応RTSゲームエンジンです。Python 2.7によるスクリプティング、マップ／シーンエディター、陸・水上・航空ユニットの経路探索、動的障害物への対応、編隊移動、GPUによる群衆シミュレーションを備えます。Pythonで定義した状"
     },
     {
       "name": "FlipClock.js",
@@ -166283,6 +166421,37 @@
       "fetched_at": "2026-12-15T08:38:43Z",
       "path": "models/video-gen/sulphurai-sulphur-3.md",
       "summary": "公式READMEはSulphur 3をMiniMax H3ベースの動画生成モデルと説明している。投稿者はNSFW向けの全量微調整モデルで、特定の表現を改善したと述べているが、その効果は独立に確認していない。"
+    },
+    {
+      "name": "SyncStream: Implicit Two-View Video Streaming",
+      "genre": "video-gen",
+      "url": "https://github.com/ebartrum/syncstream",
+      "repo": "ebartrum/syncstream",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値（B200で初フレーム0.9秒など）は作者側の報告で、独立した実機確認はありません。実行にはCUDA対応のPyTorch環境と大容量GPUメモリが必要で、テキストエンコーダだけでGPUメモリ11 GBとREADMEにあります。実用性・再現性は未確認です。",
+      "stars": 0,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 48621,
+      "language": "Python",
+      "created": "2026-12-03",
+      "updated": "2026-12-21",
+      "archived": false,
+      "commits_30d": 9,
+      "commits_90d": 9,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2135421859730502097"
+      ],
+      "fetched_at": "2026-12-22T20:25:54.596160+00:00",
+      "path": "entries/video-gen/ebartrum-syncstream.md",
+      "summary": "公式READMEによると、ひとつの動画モデルで同期した2視点動画をテキストから生成できます。また、固定カメラで撮影した既存動画を指定した相対カメラ視点から再生成できます。推論時に3D形状を再構成しない方式と説明されています。READMEはB200で初フレーム0.9秒、以降7.6組/秒と報告していますが、これは独立実測で"
     },
     {
       "name": "TE-PK-Minimax-H3（MiniMax H3向けテキストエンコーダー投影・LoRA群）",
