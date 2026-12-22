@@ -26,6 +26,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/mradermacher/AES-7B-GGUF>。
 - [X: neuphonicspeech の投稿](https://x.com/neuphonicspeech/status/2135387233343385998)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: matthewhollie の投稿](https://x.com/matthewhollie/status/2135382090417930644)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: ichardrv の投稿](https://x.com/ichardrv/status/2122592831785328780)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: dong03257 の投稿](https://x.com/dong03257/status/2135383706835550293)
