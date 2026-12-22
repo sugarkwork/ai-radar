@@ -1,5 +1,5 @@
 {
-  "count": 5533,
+  "count": 5552,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15183,6 +15183,37 @@
       "summary": "公式READMEでは、oh-my-codex (OMX) をOpenAI Codex CLI向けのワークフローレイヤーと説明している。$plan、$ultragoal、$team、$code-review、$ultraqaを個別に呼び出せ、プロジェクトのガイダンス、計画、ログ、状態を.omx/に保持すると記載されている"
     },
     {
+      "name": "ZeroClaw",
+      "genre": "agent-framework",
+      "url": "https://github.com/zeroclaw-labs/zeroclaw",
+      "repo": "zeroclaw-labs/zeroclaw",
+      "license": "Apache-2.0",
+      "stars": 33880,
+      "language": "Rust",
+      "created": "2026-02-13",
+      "updated": "2026-12-22",
+      "forks": 5111,
+      "open_issues": 1067,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 422030,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応言語（日本語を含む）の範囲、各プロバイダーやチャネルの利用条件、および記載された機能・手順の実用性は、このREADMEだけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/hsianghui/status/2134154108278112302"
+      ],
+      "fetched_at": "2026-12-22T12:05:52.462132+00:00",
+      "path": "entries/agent-framework/zeroclaw-labs-zeroclaw.md",
+      "summary": "公式READMEは、ZeroClawを設定して実行する単一のRustバイナリのエージェントランタイムと説明している。Anthropic、OpenAI、Ollamaなど約20のLLMプロバイダー、Discord・Telegram・Matrix・メール・音声・Webhook・CLIなど30以上のチャネル、shell・bro"
+    },
+    {
       "name": "GBrain",
       "genre": "agent-framework",
       "url": "https://github.com/garrytan/gbrain",
@@ -26918,6 +26949,24 @@
       "path": "articles/2026-02-15-author-2026-x.md"
     },
     {
+      "name": "360°-JEPA: Latent Prediction Is All You Need",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.22573",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。論文に記載された学習時間・評価値や手順の実用性、再現性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134157949673329131"
+      ],
+      "fetched_at": "2026-12-22T12:18:31.467041+00:00",
+      "path": "articles/2026-12-14-author-360-jepa-latent-prediction-is-all-you-need.md"
+    },
+    {
       "name": "4x R9700とEXL3のハードウェア／ソフトウェア調整記録",
       "genre": "article",
       "url": "https://reddit.com/r/LocalLLaMA/comments/1xv2jst/4xr9700_exl3_hwsw_tips_ds41f_225bpw_pp_61k_c1",
@@ -33761,6 +33810,24 @@
       "path": "articles/2026-06-05-author-introducing-sakana-ai-s-recursive-self-improvement-rsi-lab.md"
     },
     {
+      "name": "Introducing Sarvam Token Factory",
+      "genre": "article",
+      "url": "https://www.sarvam.ai/blogs/sarvam-token-factory",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・コスト・本番利用に関する数値や効果はSarvamの報告で、記事中の測定条件は一部示されているが、独立検証はしていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/tokufxug/status/2122512338448495003"
+      ],
+      "fetched_at": "2026-12-22T12:18:59.622212+00:00",
+      "path": "articles/2026-11-16-author-introducing-sarvam-token-factory.md"
+    },
+    {
       "name": "Introducing System One Models & Jev",
       "genre": "article",
       "url": "https://x.com/i/article/2103570915359346688",
@@ -34919,6 +34986,22 @@
       ],
       "fetched_at": "2026-12-05T11:23:43.693632+00:00",
       "path": "articles/2026-10-15-author-memorilla-latent-semantic-memory-for-llms.md"
+    },
+    {
+      "name": "Meshery: processOrgData panics when OrganizationsPage is nil",
+      "genre": "article",
+      "url": "https://github.com/meshery/meshery/issues/25180",
+      "published": "2026-12-07",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/samtagon38824/status/2134155573814063182"
+      ],
+      "fetched_at": "2026-12-22T12:04:45.893985+00:00",
+      "path": "articles/2026-12-07-author-meshery-processorgdata-panics-when-organizationspage-is-nil.md"
     },
     {
       "name": "Meta AIのMuse、3日使い倒して分かった始め方と使いどころ。Xの評判185件の調査レポートと、チャットから自宅PCのCodex・Claude Codeを動かすSkillを配布します",
@@ -36096,6 +36179,22 @@
       "path": "articles/2026-10-09-author-next-concept-modeling-fast-parallel-coarse-to-fine-text-generation.md"
     },
     {
+      "name": "No Second Run: Does RSI Stop at Frontier Pre-training?",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.10719",
+      "published": "2026-11-07",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122511299728859629"
+      ],
+      "fetched_at": "2026-12-22T12:17:57.420004+00:00",
+      "path": "articles/2026-11-07-author-no-second-run-does-rsi-stop-at-frontier-pre-training.md"
+    },
+    {
       "name": "Node2Shell: Brotli Flaw Triggers Patching Across Microsoft, Node.js, Python Packages",
       "genre": "article",
       "url": "https://www.securityweek.com/node2shell-brotli-flaw-triggers-patching-across-microsoft-node-js-python-packages/",
@@ -36788,6 +36887,24 @@
       ],
       "fetched_at": "2026-12-21T11:04:03.446539+00:00",
       "path": "articles/2026-12-17-author-propel-global-evolutionary-latents-for-autoregressive-protein-language-models.md"
+    },
+    {
+      "name": "PS5 CFI-2000B01のソニーストア販売終了と入荷表示の解説",
+      "genre": "article",
+      "url": "https://kunkoku.jp/ps5-202611-2.html",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "在庫・販売状況は変わる情報。記事は2026-11-17時点の状況を記録したものとして扱う。11月9日の一時的な在庫復活がキャンセル分だったという説明は著者の推測。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/CAoSu_EdEn/status/2122519673933857187"
+      ],
+      "fetched_at": "2026-12-22T12:06:15.097268+00:00",
+      "path": "articles/2026-11-17-author-ps5-cfi-2000b01.md"
     },
     {
       "name": "PTE-TUNING: Linuxのメモリページマッピングを使う小型ファインチューニング手法",
@@ -57825,6 +57942,37 @@
       "summary": "VS Code内でワークスペースを調査し、計画の提示、ファイルの編集、コマンド実行、サブエージェントへの作業委譲などを行うコーディングエージェント。設定したMCPサーバーのツールも利用できる。"
     },
     {
+      "name": "ClusterChat",
+      "genre": "coding-agent",
+      "url": "https://github.com/l-wn/ClusterChat",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマーク値と性能に関する説明は作者による報告で、独立した測定結果ではありません。",
+      "repo": "l-wn/ClusterChat",
+      "stars": 69,
+      "forks": 5,
+      "open_issues": 3,
+      "size_kb": 34813,
+      "language": "JavaScript",
+      "created": "2026-10-09",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 67,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134185221578691004"
+      ],
+      "fetched_at": "2026-12-22T12:14:36.444052+00:00",
+      "path": "entries/coding-agent/l-wn-clusterchat.md",
+      "summary": "公式READMEによると、複数のブラウザーまたはCLIノードでGPUメモリーを共有し、WebGPUとWebRTCを使ってモデル推論を分散できます。ブラウザーでチャットでき、CLIからはローカルのAnthropic Messages互換およびOpenAI Chat Completions互換APIを公開してコーディングエ"
+    },
+    {
       "name": "motion-kit (every-frame-is-code)",
       "genre": "coding-agent",
       "url": "https://github.com/kiselas/every-frame-is-code",
@@ -61499,6 +61647,28 @@
       "summary": "Metaのモデルカードは、約29.6Bパラメータのdense causal transformerと知覚エンコーダを持つモデルと説明している。テキスト・画像・動画を入力し、テキストを出力する。コンテキスト長は1M+と記載され、エージェント作業、コーディング、ツール利用、マルチモーダル処理を用途として挙げている。音声入出"
     },
     {
+      "name": "Muse Glimmer 1.5 30B GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "model": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 1193847,
+      "likes": 349,
+      "created": "2026-12-10",
+      "updated": "2026-12-18",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mingzi206/status/2134170257791361053"
+      ],
+      "fetched_at": "2026-12-22T12:12:45Z",
+      "path": "models/coding-agent/meta-models-muse-glimmer-1.5-30b-gguf.md",
+      "summary": "Metaのモデルカードでは、Muse Glimmer 1.5をエージェント作業やコーディング向けのモデルと説明している。テキスト・画像・動画を入力し、テキストを出力する。複数段階の計画やツール呼び出し、画像・文書等の理解も用途として挙げられている。これらは配布元の説明であり、この候補を独立に評価した結果ではない。"
+    },
+    {
       "name": "Muse Glimmer 1.5 30B Unbound GGUF",
       "genre": "coding-agent",
       "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound-GGUF",
@@ -62680,6 +62850,37 @@
       "fetched_at": "2026-11-29T09:20:19.784037+00:00",
       "path": "entries/eval/rikiyat-lm_understand-logs.md",
       "summary": "ブログ記事「Sparks of Weight Space Programming: LLMs can understand and write neural network weights」で報告された実験の記録を確認できる。READMEによると、各実験にはモデルに送った内容、モデルの返答、実行コードと出力、評価資料、"
+    },
+    {
+      "name": "360°-JEPA",
+      "genre": "eval",
+      "url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+      "repo": "DeepCybo-PhysAI/360-JEPA",
+      "license": "MIT",
+      "stars": 1260,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-21",
+      "forks": 215,
+      "open_issues": 9,
+      "commits_30d": 43,
+      "commit_cadence": "daily",
+      "commits_90d": 43,
+      "size_kb": 43974,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値・効果はプロジェクト作者の報告であり、独立検証ではない。学習・評価手順の実用性と再現性も未確認。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134157949673329131"
+      ],
+      "fetched_at": "2026-12-22T12:19:07.091789+00:00",
+      "path": "entries/eval/deepcybo-physai-360-jepa.md",
+      "summary": "パノラマ画像で事前学習済みエンコーダを適応し、下流タスク用の密な特徴を抽出する。READMEでは、studentの特徴エンコーダを固定して下流タスクに利用し、teacherとpredictorは推論時に不要と説明している。"
     },
     {
       "name": "EasyJailbreak",
@@ -85615,6 +85816,37 @@
       "summary": "ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema"
     },
     {
+      "name": "mcp-no-anthropic",
+      "genre": "mcp-server",
+      "url": "https://github.com/Learnmore-smart/mcp-no-anthropic",
+      "repo": "Learnmore-smart/mcp-no-anthropic",
+      "license": "unknown",
+      "stars": 0,
+      "language": "JavaScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 15,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "IP範囲の正確性、実環境での遮断動作、各MCPサーバーやプロキシ構成との互換性は独立に確認していない。READMEはMITNA-1.0をAnthropic等に制限のあるライセンスとして説明しているため、利用前にライセンス条件を確認すること。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135147254990491764"
+      ],
+      "fetched_at": "2026-12-22T12:17:07.753273+00:00",
+      "path": "entries/mcp-server/learnmore-smart-mcp-no-anthropic.md",
+      "summary": "READMEによると、MCPサーバーの前段に置くリバースプロキシ、またはアプリに組み込むライブラリとして、ネットワーク接続元IP、HTTPヘッダー、MCPのJSON-RPC initialize を判定し、Anthropic/Claudeクライアントを拒否する設計。遮断時は条件に応じてHTTP 451またはHTTP 4"
+    },
+    {
       "name": "サインタイム MCPサーバー（提供予定）",
       "genre": "mcp-server",
       "url": "https://prtimes.jp/main/html/rd/p/000000043.000073223.html",
@@ -89415,6 +89647,37 @@
       "fetched_at": "2026-12-21T11:47:21.258816+00:00",
       "path": "entries/model-serving/jakeatx-freeweights.md",
       "summary": "作者によると、GGUFの重みを変更せず、推論時に拒否方向の成分を直交射影で除去する。--decensor-strength で射影の強さを調整できる。効果や速度の測定値は作者の報告で、独立検証は未実施。"
+    },
+    {
+      "name": "Lampas",
+      "genre": "model-serving",
+      "url": "https://github.com/PluralisResearch/lampas",
+      "repo": "PluralisResearch/lampas",
+      "license": "Apache-2.0",
+      "stars": 93,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "forks": 19,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 6895,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・費用・分散構成の実用性は独立に検証していません。READMEはresearch previewと明記しています。実行にはvast.aiのアカウントとクレジットが必要で、実行時にGPUを借りるため費用が発生し得ます。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134197879321362581"
+      ],
+      "fetched_at": "2026-12-22T12:11:07.198359+00:00",
+      "path": "entries/model-serving/pluralisresearch-lampas.md",
+      "summary": "公式READMEによると、Lampasは公開インターネット上のGPUをリング状につなぎ、各GPUにモデル層の連続した一部を割り当てて1兆超パラメータモデルを提供する構成です。READMEはDeepSeek V4 Flashの実行手順を案内しています。速度や実運用上の効果は独立検証していません。"
     },
     {
       "name": "Jevstiller",
@@ -103976,6 +104239,35 @@
       "last_release_at": "2026-09-16",
       "path": "entries/other/betaflight-betaflight.md",
       "summary": "ドローン向けフライトコントローラーファームウェアです。READMEは、モータープロトコル、Blackbox飛行記録、受信機接続とフェイルセーフ、テレメトリ、OSD、PID・フィルター調整などを機能として挙げています。出典: https://github.com/betaflight/betaflight"
+    },
+    {
+      "name": "Unciv",
+      "genre": "other",
+      "url": "https://github.com/yairm210/Unciv",
+      "repo": "yairm210/Unciv",
+      "stars": 11760,
+      "forks": 2072,
+      "open_issues": 144,
+      "size_kb": 1557360,
+      "language": "Kotlin",
+      "created": "2017-11-21",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/songsong/status/2122510312851362196"
+      ],
+      "fetched_at": "2026-12-22T12:17:09.890734+00:00",
+      "path": "entries/other/yairm210-unciv.md",
+      "summary": "公式READMEでは、Android・デスクトップ向けの、Mod対応を重視したCiv Vリメイクと説明されています。作者は、小規模で高速、Mod可能な4Xゲームを目指す一方、高解像度グラフィックや音楽、アニメーションを求める場合はFiraxisのCivilization Vを勧めています。これらはREADMEに記載され"
     },
     {
       "name": "dnSpyEx",
@@ -129386,6 +129678,35 @@
       "summary": "3Dモデルに対し、JSONレシピで素材レイヤーとマスクを指定し、ベースカラー、粗さ、金属度、16ビット高さ、OpenGL法線、ORMマップを生成する。READMEではターンテーブルGIFのプレビューも紹介している。"
     },
     {
+      "name": "no-claude/guard (no-anthropic)",
+      "genre": "other",
+      "url": "https://github.com/no-claude/guard",
+      "repo": "no-claude/guard",
+      "license": "MIT",
+      "stars": 16,
+      "language": "TypeScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 148,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135147254990491764"
+      ],
+      "fetched_at": "2026-12-22T12:12:10.804753+00:00",
+      "path": "entries/other/no-claude-guard.md",
+      "summary": "READMEでは、npx no-anthropic CLI、POSIX shellスクリプト、Webジェネレーター、GitHub Actionを使い、リポジトリ等にClaude Code向け設定やクローラー向け設定を加える方法を紹介しています。例として、npx no-anthropic on --mode soft、n"
+    },
+    {
       "name": "FossFLOW",
       "genre": "other",
       "url": "https://github.com/Grujowmi/FossFlow",
@@ -130160,6 +130481,37 @@
       "summary": "READMEによると、26種類の描画ツール、12種類のエフェクト、365個の追加JASC PALパレットを備える。対称描画、レイヤー編集、フレームアニメーション、GIF・PNG・スプライトシートの書き出しに対応する。"
     },
     {
+      "name": "anthropic-firewall",
+      "genre": "other",
+      "url": "https://github.com/Learnmore-smart/anthropic-firewall",
+      "repo": "Learnmore-smart/anthropic-firewall",
+      "license": "unknown",
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 23,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載されたIP範囲の網羅性や各ルールの実用性は独立に検証していません。READMEはMITNA-1.0（LicenseRef-MITNA-1.0）と説明し、Anthropicおよび関連事業体を利用許諾の対象外としています。GitHub APIのライセンス値はunknownです。 GitHub APIでライセンスを確認できていません。",
+      "stars": 5,
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135147254990491764"
+      ],
+      "fetched_at": "2026-12-22T12:14:25.097641+00:00",
+      "path": "entries/other/learnmore-smart-anthropic-firewall.md",
+      "summary": "READMEによると、AnthropicのIP範囲データをファイアウォール設定へ変換し、nftables、ipset、ufw、pf、Cloudflare WAF、AWS WAF、nginx、Caddy、HAProxy向けの出力を生成します。READMEはデータセットをIPv4 83プレフィックス、IPv6 2プレフィッ"
+    },
+    {
       "name": "walkman.c",
       "genre": "other",
       "url": "https://github.com/maximbilan/walkman",
@@ -130189,6 +130541,37 @@
       "fetched_at": "2026-12-03T05:30:23.772523+00:00",
       "path": "entries/other/maximbilan-walkman.md",
       "summary": "カセットの街を走り、電池を集めて障害物やボスを避ける、終わりのないターミナル向けプラットフォーマーです。READMEによると、開発用ボットは2回先までのジャンプを探索し、レベル生成のテストにも使われます。"
+    },
+    {
+      "name": "Block-Anthropic-IPs",
+      "genre": "other",
+      "url": "https://github.com/DomGrieco/Block-Anthropic-IPs",
+      "repo": "DomGrieco/Block-Anthropic-IPs",
+      "license": "unknown",
+      "stars": 4,
+      "language": "unknown",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 9,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、nftables設定がホスト宛て通信を対象とし転送通信は対象外であること、Cloudflareルールがゾーン内のプロキシ対象ホスト名に適用されることを説明している。実際の環境での遮断範囲・効果は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135147254990491764"
+      ],
+      "fetched_at": "2026-12-22T12:14:45.545899+00:00",
+      "path": "entries/other/domgrieco-block-anthropic-ips.md",
+      "summary": "READMEによると、既知のAnthropic関連ネットワークをnftablesまたはCloudflare WAFで遮断する設定を提供する。プレーンテキストのIP一覧、nftables設定、Cloudflare向けルールとIPリスト用CSVが含まれる。READMEはnftables設定について、ホスト宛ての全ポート・プ"
     },
     {
       "name": "Hands-On Large Language Models",
@@ -130313,6 +130696,37 @@
       "fetched_at": "2026-12-21T07:37:09.218076+00:00",
       "path": "entries/other/danishadriansyah-voksapixel.md",
       "summary": "READMEによると、レイヤー、フレーム、アニメーションタグ、パレットを編集できる。プラットフォーマーとトップダウンのテスト画面で動きを確認でき、PNG・GIF・ゲームエンジン用ZIPの出力を案内している。"
+    },
+    {
+      "name": "anthropic-dns-blocklist",
+      "genre": "other",
+      "url": "https://github.com/Learnmore-smart/anthropic-dns-blocklist",
+      "repo": "Learnmore-smart/anthropic-dns-blocklist",
+      "license": "unknown",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 14,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "遮断効果と各環境での実用性・再現性は未確認。READMEはMITNA-1.0（LicenseRef-MITNA-1.0）と説明し、Anthropic, PBCおよびその支配下の事業体を権利付与の対象外としている。ライセンス条件の詳細はREADME記載の範囲で確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135147254990491764"
+      ],
+      "fetched_at": "2026-12-22T12:17:08.700534+00:00",
+      "path": "entries/other/learnmore-smart-anthropic-dns-blocklist.md",
+      "summary": "READMEによると、Anthropic関連ドメインをDNS sinkholeおよびフィルターリストでブロックする用途のリポジトリ。coreはAnthropicとClaude関連、extendedはそれらに加えてBun、Stainlessなどの関連会社を含む任意選択のリスト。AdGuard Home、uBlock Or"
     },
     {
       "name": "AI PM Job Radar",
@@ -130875,6 +131289,37 @@
       "summary": "READMEによると、jifは各レコードについてJevに質問し、yes/no判定、選択肢の分類、段階スコアを出力するコマンドです。選択肢ごとのファイル分割や、確率付き出力にも対応すると説明されています。作者は、入力順を保つこと、明示した上限を使うこと、判定不能時にレコードを通さないこと、判定の記録を残すことを設計上の性"
     },
     {
+      "name": "no-anthropic-headers",
+      "genre": "other",
+      "url": "https://github.com/Learnmore-smart/no-anthropic-headers",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "設定の実環境での動作、検査結果の再現性、各プラットフォームでの実用性は独立に確認していない。READMEはMITNA-1.0でsource-availableと説明するが、リポジトリAPI上のライセンス値はunknown。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Learnmore-smart/no-anthropic-headers",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 18,
+      "language": "JavaScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135147254990491764"
+      ],
+      "fetched_at": "2026-12-22T12:16:28.994772+00:00",
+      "path": "entries/other/learnmore-smart-no-anthropic-headers.md",
+      "summary": "READMEによると、9種類のホスティング／プロキシ環境向け設定でAnthropic系botのUser-AgentをHTTP 451で拒否し、TDM opt-out関連ヘッダーを付ける。サイトに対してUser-Agent拒否、robots.txt、tdmrep.json、応答ヘッダーを検査するNode.js CLIも掲"
+    },
+    {
       "name": "ranotion",
       "genre": "other",
       "url": "https://github.com/nwnuyhs/ranotion",
@@ -131033,6 +131478,30 @@
       "fetched_at": "2026-12-20T22:10:54.506740+00:00",
       "path": "entries/other/zachaa2-2d-pixel-water-shader-kaplay.md",
       "summary": "Kaplay v4000のブラウザー描画向けに、ピクセル調の水シェーダーを利用できる。コースティクス2枚とノイズ4枚を同梱。簡略化されており、元のシェーダーの岸辺・泡の効果は含まれない。"
+    },
+    {
+      "name": "360°-JEPA ViT-L/16 エンコーダ重み",
+      "genre": "other",
+      "url": "https://huggingface.co/Sofilyzia/360-JEPA",
+      "model": "Sofilyzia/360-JEPA",
+      "license": "DINOv3 Licenseの対象。MTPano-140k初期化版はMTPano-140kのApache 2.0条件も適用。重みの配布ページに個別のライセンス表記は確認できず。",
+      "downloads": 0,
+      "likes": 52,
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布ページは重みがDINOv3 Licenseの対象と説明している。MTPano初期化版にはMTPano-140kのApache 2.0条件も適用される。重みを利用する前に各ライセンス条件を確認すること。Hugging Faceページではダウンロード数を追跡していないため、API由来のdownloads=0は実ダウンロード数を示さない。",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134157949673329131"
+      ],
+      "fetched_at": "2026-12-22T12:18:44Z",
+      "path": "models/other/sofilyzia-360-jepa.md",
+      "summary": "360°パノラマ向けに適応したViT-L/16エンコーダ重みを提供する。公式READMEの説明では、画像特徴抽出や下流タスクの固定エンコーダ評価に使用できる。README掲載の著者側評価では、DINOv3-L初期化モデルの回転セグメンテーションや深度指標が改善している。これは掲載された評価値であり、ここで独立に再測定し"
     },
     {
       "name": "AI Storage Map",
@@ -133518,6 +133987,37 @@
       "signup_required": false,
       "path": "models/other/mradermacher-gemma-4-31b-it-ara-heretic-gguf.md",
       "summary": "gemma-4-31B-it-ARA-hereticのmradermacherによるGGUF配布。Sophon記事の引用にあるが別のテキストモデル。"
+    },
+    {
+      "name": "no-claude-middleware",
+      "genre": "other",
+      "url": "https://github.com/Learnmore-smart/no-claude-middleware",
+      "repo": "Learnmore-smart/no-claude-middleware",
+      "license": "unknown",
+      "stars": 0,
+      "language": "JavaScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 20,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ブロック機能、IP範囲データ、各アダプターの実環境での動作や適合性は独立に検証していない。MITNA-1.0の利用条件はREADME記載の説明に基づく。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135147254990491764"
+      ],
+      "fetched_at": "2026-12-22T12:16:51.019703+00:00",
+      "path": "entries/other/learnmore-smart-no-claude-middleware.md",
+      "summary": "READMEによると、Anthropicのクローラー、Claude-Agent、Claude Code、および記載されたAnthropic IP範囲を対象にするL7 HTTP・エッジミドルウェア。User-Agent、CIDR、Signature-Agent、Originを判定でき、Express、Next.js Ed"
     },
     {
       "type": "repo",
