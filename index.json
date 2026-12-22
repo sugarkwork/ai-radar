@@ -1,5 +1,5 @@
 {
-  "count": 5635,
+  "count": 5649,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10873,6 +10873,37 @@
       "summary": "READMEによると、HTML5 Canvasで1280×720の動的なピクセルアートを手続き的に描画する。車両や野生動物の動きを追い、ランドマークの物語を読める。"
     },
     {
+      "name": "BIKINI",
+      "genre": "3d-motion",
+      "url": "https://github.com/blueish0930/BIKINI",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はBlenderの底層エンジンをゼロから書き直したと述べるが、READMEはBlenderの派生版として日次ビルドを追跡すると説明する。 投稿の「Blenderをゼロから書き直した」という説明はREADMEのBlender派生版という説明と異なる。60fpsの火炎シミュレーション、Blender・Houdiniを上回る性能、キャッシュ不要という主張は添付READMEでは確認できない。ライセンスの詳細はCOPYING.md参照とされているが、内容は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "blueish0930/BIKINI",
+      "stars": 28,
+      "forks": 1,
+      "open_issues": 2,
+      "size_kb": 842976,
+      "language": "C++",
+      "created": "2026-09-30",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 31,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/nebysse/status/2134926063117693159"
+      ],
+      "fetched_at": "2026-12-22T13:37:19.789638+00:00",
+      "path": "entries/3d-motion/blueish0930-bikini.md",
+      "summary": "作者の説明では、GPUベースのテクスチャ編集、タスクのノード化、流体・煙・火炎のシミュレーション、NURBS・B-Repモデリング、リギング、VEX Wrangleなどを利用できる。"
+    },
+    {
       "name": "Blender Headless Harness",
       "genre": "3d-motion",
       "url": "https://github.com/pharrowboy/BlenderHarness",
@@ -11566,6 +11597,37 @@
       "summary": "公式READMEによると、リグ付きキャラクターの柔らかい部位と衣服の相互作用を計算するBlenderアドオン。ソフト領域のケージと衝突用プロキシを作成し、硬さや減衰を調整できる。計算後の動きをAlembicまたはUSDで書き出す手順も記載されている。これらはREADMEの説明であり、独立した動作検証結果ではない。"
     },
     {
+      "name": "ComfyUI-PoseDepth",
+      "genre": "3d-motion",
+      "url": "https://github.com/salttaro-salttaro/ComfyUI-PoseDepth",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得情報では不明。写真からの推定では、隠れた手足や特殊な撮影角度で調整が必要になる場合があると作者は記載している。 GitHub APIでライセンスを確認できていません。",
+      "repo": "salttaro-salttaro/ComfyUI-PoseDepth",
+      "stars": 12,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 2147,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2134151745668575426"
+      ],
+      "fetched_at": "2026-12-22T13:43:17.138806+00:00",
+      "path": "entries/3d-motion/salttaro-salttaro-comfyui-posedepth.md",
+      "summary": "写真1枚から汎用3Dマネキンのポーズを推定する。16個の関節ハンドルと英語・中国語の指示でポーズを編集できる。カメラを上下に回し、深度マップや骨格画像をワークフローに出力できる。深度ブラシで輪郭を修正できる。人物の外見や背景は生成ワークフロー側で扱う。"
+    },
+    {
       "name": "ComfyUI-TP-Mldepthpro2",
       "genre": "3d-motion",
       "url": "https://github.com/tpc2233/ComfyUI-TP-Mldepthpro2",
@@ -12162,6 +12224,37 @@
       "fetched_at": "2026-12-22T08:33:06.905554+00:00",
       "path": "entries/3d-motion/vuena-free-low-poly-characters-cc0.md",
       "summary": "8体のローポリキャラクター（Hero、Knight、Wizard、Pirate、Astronaut、Robot、Zombie、Princess）を収録。全キャラクターが共通の22ボーン人型骨格とMixamo互換のボーン名を使い、idle、walk、run、jump、fall、wave、cheer、dance、punch"
+    },
+    {
+      "name": "PhyState",
+      "genre": "3d-motion",
+      "url": "https://github.com/yuqunw/PhyState",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "RGBデコーダーには非商用利用制限がある。チェックポイントごとにライセンスが異なる。 GitHub APIでライセンスを確認できていません。",
+      "repo": "yuqunw/PhyState",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1777,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2135218016493437132"
+      ],
+      "fetched_at": "2026-12-22T13:41:15.604013+00:00",
+      "path": "entries/3d-motion/yuqunw-phystate.md",
+      "summary": "READMEによると、RGB動画から将来の4D潜在状態を予測し、3D軌跡、速度、可視性、衝突情報を取得できる。予測結果を動画やHTMLの4Dビューアーで確認できる。Kubricの例では最初の6フレームから次の18フレームを予測する。"
     },
     {
       "name": "PlayGen2",
@@ -33437,6 +33530,22 @@
       ],
       "fetched_at": "2026-12-21T14:42:26.954128+00:00",
       "path": "articles/2026-12-15-author-how-scientists-really-use-ai-according-to-new-data.md"
+    },
+    {
+      "name": "How the Claude Code team thinks about verification",
+      "genre": "article",
+      "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
+      "published": "2026-11-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122551554011979974"
+      ],
+      "fetched_at": "2026-12-22T13:41:40.685655+00:00",
+      "path": "articles/2026-11-16-author-how-the-claude-code-team-thinks-about-verification-c2228dd10ab0ddbd.md"
     },
     {
       "name": "How the Claude Code team thinks about verification",
@@ -57930,6 +58039,37 @@
       "summary": "29B総パラメータ、トークンあたり4B活性のモデル。READMEは256Kのネイティブコンテキスト長と512Kへの拡張を記載している。マルチステップ計画やツール呼び出しを含むエージェント用途を想定し、README記載の評価結果にはSWE-bench Verified 75.0、Terminal-Bench 2.1 57"
     },
     {
+      "name": "nomore",
+      "genre": "coding-agent",
+      "url": "https://github.com/globalmpc/nomore",
+      "repo": "globalmpc/nomore",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。英語・韓国語・インドネシア語向けにフィルターを調整したと作者は説明している。日本語での抽出精度は不明。",
+      "stars": 109,
+      "forks": 3,
+      "open_issues": 4,
+      "size_kb": 2590,
+      "language": "TypeScript",
+      "created": "2026-10-24",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 6,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122538023455719442"
+      ],
+      "fetched_at": "2026-12-22T13:37:38.972374+00:00",
+      "path": "entries/coding-agent/globalmpc-nomore.md",
+      "summary": "セッション内で繰り返された指示をまとめ、既存ルールと照合する。選択した指示を CLAUDE.md または AGENTS.md に追加できる。プロジェクト単位の分析と、合計値のみの共有用サマリーにも対応すると README は説明している。"
+    },
+    {
       "name": "Klik Motion-Graphics System",
       "genre": "coding-agent",
       "url": "https://github.com/t3knobox/klik-anim-skill-creation",
@@ -58085,6 +58225,37 @@
       "fetched_at": "2026-12-22T03:43:44.739810+00:00",
       "path": "entries/coding-agent/motionsites-ai-walk-in-skill.md",
       "summary": "READMEによると、このリポジトリはClaude Code、Codex、Cursorなどのコーディングエージェント向けSkillと、6つの完成済みサイトを提供します。サイトはスクロールに合わせて店内などを進む演出を含み、サンプルごとにコードと生成用プロンプトへのリンクがあります。これはREADMEの説明であり、独立し"
+    },
+    {
+      "name": "stalemap",
+      "genre": "coding-agent",
+      "url": "https://github.com/Umair/stalemap",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとCursor、Codex、OpenCodeへの実インストールは未試験。ベンチマーク結果は作者報告であり、独立検証は未実施。",
+      "repo": "Umair/stalemap",
+      "stars": 101,
+      "forks": 41,
+      "open_issues": 2,
+      "size_kb": 2221,
+      "language": "TypeScript",
+      "created": "2026-10-19",
+      "updated": "2026-12-01",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 22,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122538023455719442"
+      ],
+      "fetched_at": "2026-12-22T13:37:55.514505+00:00",
+      "path": "entries/coding-agent/umair-stalemap.md",
+      "summary": "モデルの学習期限後に変更された依存パッケージのAPIを調べ、AGENTS.mdまたはCLAUDE.mdに変更点を記録する。編集後の型チェック結果と関連する変更情報をエージェントに返し、MCPのsearch_changesで変更点を検索できる。"
     },
     {
       "name": "3DWorldBuilding.skill",
@@ -59848,6 +60019,35 @@
       "summary": "公式READMEによると、Gentle EmoteはPiとGentle Shellで使える端末拡張で、プロンプト左側の枠内にピクセルアートのアバターを表示し、エージェントの状態に応じた場面を演出します。READMEは、ローカルセッションイベントのみを監視し、モデル呼び出し・コンテキスト使用・ネットワーク通信は行わないと"
     },
     {
+      "name": "Rulebook",
+      "genre": "coding-agent",
+      "url": "https://github.com/disinfeqt/rulebook",
+      "repo": "disinfeqt/rulebook",
+      "stars": 27,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 17960,
+      "language": "Swift",
+      "created": "2026-11-13",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 16,
+      "commits_90d": 66,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122538023455719442"
+      ],
+      "fetched_at": "2026-12-22T13:38:10.092668+00:00",
+      "path": "entries/coding-agent/disinfeqt-rulebook.md",
+      "summary": "CLAUDE.md、AGENTS.md、CLAUDE.local.mdを検出し、比較・編集・統合できる。重複ルール、壊れた参照、スキルの配置やバージョンの違いを検出する。Claude CodeまたはCodexのCLIを使った監査と、対象ファイルのGit差分確認にも対応する。"
+    },
+    {
       "name": "Monozukuri",
       "genre": "coding-agent",
       "url": "https://github.com/kuya-egg/Monozukuri",
@@ -60063,6 +60263,37 @@
       "fetched_at": "2026-12-16T15:32:14.294309+00:00",
       "path": "entries/coding-agent/dominicrico-jev-router.md",
       "summary": "READMEによると、プロンプト、各ステップ、サブエージェントごとにClaudeモデル（Haiku、Sonnet、Opus、Fable）を選び、推論 effort を制限するClaude Codeプラグイン。モデル選択をプロンプト上部に表示する。作者はベンチマークで費用削減とタスク完了率を報告しているが、ここでは独立に"
+    },
+    {
+      "name": "Lean agents for Claude Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/mdalexandre/claude-code-lean-agents",
+      "repo": "mdalexandre/claude-code-lean-agents",
+      "stars": 21,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 502,
+      "language": "Python",
+      "created": "2026-10-10",
+      "updated": "2026-11-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 10,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122538023455719442"
+      ],
+      "fetched_at": "2026-12-22T13:38:11.877751+00:00",
+      "path": "entries/coding-agent/mdalexandre-claude-code-lean-agents.md",
+      "summary": "限定的な実装作業を行う lean-worker と、成果物を基準に照らして読み取り専用で検査する lean-checker を提供する。任意のフックで general-purpose の代わりに利用を促す。作者の環境では開始時の中央値が general-purpose 131.1k、worker 7.4k、checke"
     },
     {
       "name": "Aletheia",
@@ -84777,6 +85008,37 @@
       "summary": "公式READMEでは、間取りの作成、家具配置、特注家具設計、照明や動線・車椅子アクセスの確認、レンダリング、配線・配管計画、買い物リスト作成、PDF・SVG・PNG・DXF・GLB・OBJなどへの出力を説明しています。Sweet Home 3Dプロジェクトを開けるとも記載されています。アプリ内蔵のMCPサーバーを通じて"
     },
     {
+      "name": "ClickHouse Loom",
+      "genre": "mcp-server",
+      "url": "https://github.com/ClickHouse/loom",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。機能と制約はREADMEの説明に基づき、実用性・再現性は未確認。ClickHouseの公式サポート対象製品ではない。",
+      "repo": "ClickHouse/loom",
+      "stars": 371,
+      "forks": 92,
+      "open_issues": 319,
+      "size_kb": 447813,
+      "language": "Python",
+      "created": "2026-10-08",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122538023455719442"
+      ],
+      "fetched_at": "2026-12-22T13:37:10.840228+00:00",
+      "path": "entries/mcp-server/clickhouse-loom.md",
+      "summary": "READMEによると、MCP経由でコーディングエージェントがメモリ、コード索引、文書検索、意思決定記録、実行履歴を利用できる。Claude CodeとCodexのプラグインは編集前に関連メモリを表示する。Cursorには同等のフックがなく、コードツール経由で読む。"
+    },
+    {
       "name": "System One Connector",
       "genre": "mcp-server",
       "url": "https://github.com/itsmostafa/system-one-connector",
@@ -99861,6 +100123,37 @@
       "summary": "公式READMEは、Puterをオープンソースでセルフホスト可能なインターネットコンピューターと説明し、利用者向けにNotepad、Office Suite、AI Builderなどを紹介している。投稿者はファイル管理、アプリのウィンドウ、メモ帳、表計算、アプリストアを備えると述べている。"
     },
     {
+      "name": "Sniffnet",
+      "genre": "other",
+      "url": "https://github.com/GyulyVGC/sniffnet",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供READMEはFeatures末尾で途切れており、通知設定の詳細とOS別の必須依存関係は不明。Wiresharkの完全な代替や低リソース消費は確認できないため、掲載しない。",
+      "repo": "GyulyVGC/sniffnet",
+      "stars": 44153,
+      "forks": 2017,
+      "open_issues": 57,
+      "size_kb": 368888,
+      "language": "Rust",
+      "created": "2022-07-31",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 13,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2134144694506406176"
+      ],
+      "fetched_at": "2026-12-22T13:48:05.956529+00:00",
+      "path": "entries/other/gyulyvgc-sniffnet.md",
+      "summary": "ネットワークアダプターの選択、通信のフィルター、PCAPのインポート・エクスポート、他機器が送るIPFIXフローデータの収集・分析に対応。通信量の統計とリアルタイムグラフ、ローカル接続、リモートホストの所在地・ドメイン名・ASN、帯域を使用するプログラムを表示できるとREADMEは説明している。"
+    },
+    {
       "repo": "duckdb/duckdb",
       "name": "DuckDB",
       "genre": "other",
@@ -106818,6 +107111,37 @@
       "fetched_at": "2026-12-03T23:22:18.698996+00:00",
       "path": "entries/other/tianyu199509-deskbox.md",
       "summary": "Windowsデスクトップ上で、実フォルダーを使ったファイル整理ウィジェット、グローバル検索、クリップボード履歴、Todo、メモ、天気・音楽などのウィジェットを利用できるとREADMEは説明しています。宣言型のカスタムウィジェットを作成・編集する仕組みがあり、外部コーディングエージェントとの連携方法も記載されています。"
+    },
+    {
+      "name": "NoModem",
+      "genre": "other",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "接続成功24/24回とUDP・TCP通信は作者のラボ試験報告。独立検証は未実施。送信はライセンスされた周波数を使用するため、READMEは試験ラボ限定としている。添付READMEは接続手順の冒頭で途切れており、詳細条件は確認できない。",
+      "repo": "jonathanmuller/NoModem",
+      "stars": 10283,
+      "forks": 1313,
+      "open_issues": 12,
+      "size_kb": 887,
+      "language": "C",
+      "created": "2026-12-17",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 28,
+      "commits_90d": 28,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2134140416534438155"
+      ],
+      "fetched_at": "2026-12-22T13:49:56.050100+00:00",
+      "path": "entries/other/jonathanmuller-nomodem.md",
+      "summary": "ESP32-S3の無線機をSDRとして利用する。作者によれば、受信専用セルスキャナーは周波数、バンド、セルID、帯域幅などを表示する。SoftSIMを用いたLTE接続ではIPアドレス取得とDNS・UDP・TCP通信をラボで確認したという。20 MHzセルへの接続は実験段階。"
     },
     {
       "name": "Blackbird",
@@ -115564,6 +115888,37 @@
       "summary": "作者のREADMEでは、Surge、Loon、Quantumult X、Stash、Shadowrocket向けに、Siriの一般質問、作図、文章作成、視覚機能をカスタム大規模言語モデルへ接続できるとしている。Grok、Claude、GPT、Gemini、DeepSeek、およびOpenAI互換・Claude形式の中継"
     },
     {
+      "name": "Crown Engine",
+      "genre": "other",
+      "url": "https://github.com/crownengine/crown",
+      "repo": "crownengine/crown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには対応OSの具体名、ビルド依存関係、ライセンスの明記がないため、これらの条件は不明。元投稿の2D・3D対応とデータ指向設計の詳細もREADMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 2482,
+      "forks": 187,
+      "open_issues": 44,
+      "size_kb": 247390,
+      "language": "C++",
+      "created": "2012-08-07",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 77,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2122555335726538978"
+      ],
+      "fetched_at": "2026-12-22T13:43:36.837745+00:00",
+      "path": "entries/other/crownengine-crown.md",
+      "summary": "クロスプラットフォームのゲーム開発に利用できるエンジン。READMEにはレベルエディターとサンプルが掲載され、物理と車両のブラウザー向けサンプルへのリンクもある。"
+    },
+    {
       "name": "vphone-windows",
       "genre": "other",
       "url": "https://github.com/atomsprout/vphone-windows",
@@ -122459,6 +122814,37 @@
       "fetched_at": "2026-11-23T07:12:50.305143+00:00",
       "path": "entries/other/polpo-picogus.md",
       "summary": "READMEによると、Raspberry Pi PicoのRP2040マイコンでISAサウンドカードとCD-ROMドライブをエミュレートする。Gravis Ultrasound、Sound Blaster 16 / Sound Blaster Pro 2（OPL3）、AdLib（OPL2）、MPU-401（intell"
+    },
+    {
+      "name": "keytremor",
+      "genre": "other",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "repo": "ds-kimi/keytremor",
+      "license": "MIT",
+      "stars": 801,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-21",
+      "forks": 68,
+      "open_issues": 3,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 23,
+      "size_kb": 16441,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。著者1人・MacBook Air M5での結果。93.0%は言語モデル補正後の著者報告値で、独立実測と実用・再現性は未確認。別人・別日・M1〜M4での性能は不明。投稿で言及された検出・防護ツールの有効性は添付範囲では確認できない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2134153118120357978"
+      ],
+      "fetched_at": "2026-12-22T13:45:04.105635+00:00",
+      "path": "entries/other/ds-kimi-keytremor.md",
+      "summary": "著者によると、加速度計とジャイロスコープの振動からキーを推定し、言語モデルで文字列を補正する研究用PoC。通常のゲームではブラウザーからキー押下時刻を取得する。"
     },
     {
       "name": "Open RV",
@@ -156401,6 +156787,37 @@
       "fetched_at": "2026-12-15T08:17:13.539234+00:00",
       "path": "models/video-gen/tenstrip-10eros-max.md",
       "summary": "モデルカードでは、v1.0を複数画像参照、または単一画像の開始・終了フレーム入力を主な用途とする動画生成モデルとして説明している。音声を参照して声質を扱うオプションにも言及がある。複数参照画像の反映精度向上とキャラクター間の衣装混在抑制は投稿者の告知内容であり、独立した比較結果は確認できていない。"
+    },
+    {
+      "name": "AI Comic Builder",
+      "genre": "video-gen",
+      "url": "https://github.com/hym55gzkhj-alt/AIComicBuilder",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの手動ビルド手順は別の twwch/AIComicBuilder を参照し、Dockerイメージも twwch/aicomicbuilder を指定する。対象リポジトリとの対応関係は不明。日本語の多言語対応は記載されているが、入力・生成の対応範囲は不明。",
+      "repo": "hym55gzkhj-alt/AIComicBuilder",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 90097,
+      "language": "unknown",
+      "created": "2026-11-16",
+      "updated": "2026-11-17",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/CY160909/status/2122547903524716799"
+      ],
+      "fetched_at": "2026-12-22T13:35:52.705156+00:00",
+      "path": "entries/video-gen/hym55gzkhj-alt-aicomicbuilder.md",
+      "summary": "README v0.2.3によると、TXT・DOCX・PDFの台本を取り込み、人物抽出、分集、人物の四視図、絵コンテ、参考フレーム、動画プロンプト、動画生成、字幕付き合成を進められる。ショット単位でプロンプト編集やフレーム差し替えが可能とされる。"
     },
     {
       "name": "AIアニメ動画を「作って終わり」にしない。0→1で作品を作り、最初の売上につなげる完全ロードマップ",
