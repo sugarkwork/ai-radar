@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 5523 件 — リポジトリ 3846, リンク集 190, モデル 370, 記事 1100, プロンプト 17 / ⚑ 要確認 4801 件
+収録 5531 件 — リポジトリ 3851, リンク集 190, モデル 371, 記事 1102, プロンプト 17 / ⚑ 要確認 4809 件
 
-## リポジトリ（3846）
+## リポジトリ（3851）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1167,7 +1167,7 @@
 | [brain-starter](entries/other/bwhdx-brain-starter.md) ⚑ | 0 | 1 | 停滞 | 0 | 2026-10-24 | 2026-11-26 | 2026-12-22 | MIT |
 | [meow](entries/other/sachinyadavaug20-meow.md) ⚑ | 0 | 0 | 毎日 | 92 | 2026-12-19 | 2026-12-20 | 2026-12-22 | MIT |
 
-### コーディングエージェント（553）
+### コーディングエージェント（554）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1495,6 +1495,7 @@
 | [agnix](entries/coding-agent/agent-sh-agnix.md) | 524 | 37 | 毎日 | 100+ | 2026-12-19 | 2026-12-21 | 2026-12-22 | Apache-2.0 |
 | [sakurai-skill](entries/coding-agent/kociden-sakurai-skill.md) ⚑ | 516 | 46 | 週次 | 5 | 2026-11-12 | 2026-11-23 | 2026-12-22 | unknown |
 | [Taste — Design DNA Extractor](entries/coding-agent/senlindesign-taste-skill.md) ⚑ | 514 | 47 | 停滞 | 0 | 2026-07-07 | 2026-11-23 | 2026-12-22 | unknown |
+| [Material Design 3 UI/UX Skill](entries/coding-agent/skydashnet-material-design-3-ui-skill.md) ⚑ | 505 | 40 | 停滞 | 0 | 2026-09-30 | 2026-12-22 | 2026-12-22 | MIT |
 | [Sprite Studio (sprite-maker)](entries/coding-agent/johnkinyanjui-sprite-maker.md) ⚑ | 503 | 66 | 停滞 | 0 | 2026-09-24 | 2026-12-21 | 2026-12-22 | MIT |
 | [Shader Skills](entries/coding-agent/gokayfem-shader-skills.md) ⚑ | 497 | 38 | 毎日 | 24 | 2026-11-20 | 2026-11-22 | 2026-12-22 | MIT |
 | [SeeCut](entries/coding-agent/yeje-cpu-seecut.md) ⚑ | 486 | 89 | 月次 | 1 | 2026-10-30 | 2026-11-23 | 2026-12-22 | unknown |
@@ -2122,7 +2123,7 @@
 | [Cybernetic Meadow agent skill](entries/agent-framework/cyberneticmeadow-skill.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-17 | 2026-11-23 | 2026-12-22 | MIT |
 | [typryx](entries/agent-framework/taipanbox-typryx.md) ⚑ | 0 | 0 | 毎日 | 22 | 2026-12-20 | 2026-12-21 | 2026-12-22 | Apache-2.0 |
 
-### 3D・モーション（382）
+### 3D・モーション（384）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2325,6 +2326,7 @@
 | [Fantasia3D](entries/3d-motion/gorilla-lab-scut-fantasia3d.md) ⚑ | 776 | 44 | 停滞 | 0 | 2024-05-29 | 2026-12-21 | 2026-12-22 | Apache-2.0 |
 | [HyperFrames Launches](entries/3d-motion/heygen-com-hyperframes-launches.md) ⚑ | 776 | 85 | 月次 | 0 | 2026-10-04 | 2026-12-21 | 2026-12-22 | Apache-2.0 |
 | [Nova3D](entries/3d-motion/raresense-nova3d.md) ⚑ | 775 | 71 | 月次 | 0 | 2026-10-23 | 2026-12-07 | 2026-12-22 | MIT |
+| [WonderJourney](entries/3d-motion/kovenyu-wonderjourney.md) ⚑ | 774 | 47 | 停滞 | 0 | 2024-09-20 | 2026-12-22 | 2026-12-22 | MIT |
 | [SculptForge](entries/3d-motion/islandmed-sculptforge.md) | 770 | 95 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-22 | GPL-3.0 |
 | [Blender Animation Retargeting](entries/3d-motion/mwni-blender-animation-retargeting.md) ⚑ | 751 | 74 | 停滞 | 0 | 2026-08-09 | 2026-12-07 | 2026-12-22 | unknown |
 | [Athenaion](entries/3d-motion/leonxlnx-athenaion.md) ⚑ | 734 | 92 | 停滞 | 0 | 2026-10-17 | 2026-11-23 | 2026-12-22 | MIT |
@@ -2487,6 +2489,7 @@
 | [NeDO Character Physics](entries/3d-motion/sanjiayi314-nedo-character-physics.md) | 13 | 1 | 週次 | 16 | 2026-12-20 | 2026-12-20 | 2026-12-22 | Apache-2.0 |
 | [ComfyUI-TP-Mldepthpro2](entries/3d-motion/tpc2233-comfyui-tp-mldepthpro2.md) ⚑ | 12 | 0 | 週次 | 10 | 2026-11-22 | 2026-11-24 | 2026-12-22 | unknown |
 | [NeDO Cloth Bridge for Blender (PixelArtistry)](entries/3d-motion/pixelartistry-pixelartistry-nedo-blender.md) ⚑ | 12 | 1 | 月次 | 2 | 2026-12-16 | 2026-12-21 | 2026-12-22 | GPL-3.0 |
+| [3DPreview](entries/3d-motion/e0en-3dpreview.md) ⚑ | 11 | 0 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-22 | AGPL-3.0 |
 | [GenRA](entries/3d-motion/macpaw-genra.md) ⚑ | 10 | 0 | 月次 | 2 | 2026-12-14 | 2026-12-21 | 2026-12-22 | unknown |
 | [JoltCAD](entries/3d-motion/iveezor-joltcad.md) ⚑ | 10 | 0 | 毎日 | 55 | 2026-12-19 | 2026-12-21 | 2026-12-22 | unknown |
 | [Kinetik](entries/3d-motion/enesyilmazcode-kinetik.md) ⚑ | 10 | 1 | 月次 | 0 | 2026-10-21 | 2026-12-22 | 2026-12-22 | unknown |
@@ -3731,7 +3734,7 @@
 | [Second Brain Template](entries/rag/nowhitestar-second-brain-template.md) ⚑ | 1 | 0 | 停滞 | 0 | 2026-04-09 | 2026-11-26 | 2026-12-22 | MIT |
 | [Second Brain Kit](entries/rag/flamingpanda101-second-brain-kit.md) | 0 | 2 | 停滞 | 0 | 2026-10-26 | 2026-11-26 | 2026-12-22 | MIT |
 
-### リンク（素材・アイコン・3D）（58）
+### リンク（素材・アイコン・3D）（59）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3742,6 +3745,7 @@
 | [经济学人、纽约客等英语外刊杂志下载](entries/link-asset/hehonghui-awesome-english-ebooks.md) ⚑ | 40,043 | 3,335 | 週次 | 8 | 2026-11-27 | 2026-11-30 | 2026-12-22 | unknown |
 | [Fabric.js](entries/link-asset/fabricjs-fabric.js.md) | 31,583 | 3,655 | 毎日 | 31 | 2026-12-11 | 2026-12-12 | 2026-12-22 | MIT |
 | [TVAPP：Android TVアプリ・TVBoxソース集](entries/link-asset/youhunwl-tvapp.md) ⚑ | 30,877 | 3,997 | 毎日 | 53 | 2026-12-10 | 2026-12-12 | 2026-12-22 | Apache-2.0 |
+| [Tvlist-awesome-m3u-m3u8](entries/link-asset/imdazui-tvlist-awesome-m3u-m3u8.md) ⚑ | 30,706 | 3,496 | 停滞 | 0 | 2025-11-14 | 2026-12-22 | 2026-12-22 | unknown |
 | [Free TV (Free-TV/IPTV)](entries/link-asset/free-tv-iptv.md) ⚑ | 22,536 | 3,247 | 毎日 | 70 | 2026-12-07 | 2026-12-08 | 2026-12-22 | unknown |
 | [Awesome Zhuiju Free](entries/link-asset/laoma528-awesome-zhuiju-free.md) ⚑ | 19,029 | 1,375 | 毎日 | 96 | 2026-12-22 | 2026-12-22 | 2026-12-22 | CC-BY-4.0 |
 | [Typed.js](entries/link-asset/mattboldt-typed.js.md) ⚑ | 16,284 | 1,733 | 停滞 | 0 | 2026-01-25 | 2026-12-16 | 2026-12-22 | unknown |
@@ -3888,7 +3892,7 @@
 | [Helans AI · 抖音 AI 短视频获客与带货](entries/link-inspiration/hahaxiang27-helans-douyin.md) | 59 | 10 | 月次 | 2 | 2026-12-21 | 2026-12-22 | 2026-12-22 | MIT |
 | [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) ⚑ | 27 | 7 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-22 | CC0-1.0 |
 
-### リンク（サービス・ツール）（25）
+### リンク（サービス・ツール）（26）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3899,6 +3903,7 @@
 | [TelegramGroup](entries/link-service/azec4-telegramgroup.md) ⚑ | 24,269 | 1,586 | 月次 | 3 | 2026-11-01 | 2026-11-24 | 2026-12-22 | unknown |
 | [Drawnix](entries/link-service/plait-board-drawnix.md) ⚑ | 15,187 | 1,338 | 停滞 | 0 | 2026-12-09 | 2026-12-20 | 2026-12-22 | MIT |
 | [linkding](entries/link-service/sissbruecker-linkding.md) ⚑ | 11,549 | 746 | 週次 | 9 | 2026-12-14 | 2026-12-22 | 2026-12-22 | MIT |
+| [Mailflare](entries/link-service/coworkinc-mailflare.md) ⚑ | 9,359 | 1,761 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-22 | AGPL-3.0 |
 | [词光 · Word Atlas](entries/link-service/designfuchen-word-atlas.md) ⚑ | 5,649 | 1,207 | 週次 | 11 | 2026-11-28 | 2026-12-04 | 2026-12-22 | MIT |
 | [AssppWeb](entries/link-service/lakr233-assppweb.md) ⚑ | 4,145 | 715 | 月次 | 0 | 2026-10-20 | 2026-12-10 | 2026-12-22 | MIT |
 | [gamge](entries/link-service/yisubox-gamge.md) ⚑ | 3,008 | 179 | 停滞 | 0 | 2025-03-08 | 2026-12-20 | 2026-12-22 | unknown |
@@ -4440,9 +4445,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（370）
+## モデル（371）
 
-### モデル推論・配信（128）
+### モデル推論・配信（129）
 
 - **[6block/GLM-5.3-Flash-GGUF](models/model-serving/6block-glm-5.3-flash-gguf.md)** ⚑
   - GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。
@@ -4558,6 +4563,8 @@
   - Metaのモデルカードによると、Muse Glimmer 1.5はテキスト・画像・動画を入力し、テキストを出力する約29.6Bパラメータのモデル。NVFP4版はModelOptチェックポイントで、量子化済みの視覚エンコーダーを含み、NVIDIA Blackwell GPU向け。Basalt v0.10.0のREADME
 - **[Muse Glimmer 1.5 30B NVFP4 assistant（DFlash 2 drafter）](models/model-serving/meta-models-muse-glimmer-1.5-30b-nvfp4-assistant.md)** ⚑
   - MetaのMuse Glimmer 1.5 30B向けDFlash-2 drafter。Basalt作者のv0.10.0リリース説明では、NVFP4の本体モデルとdrafterを含むパックをBasaltで実行でき、画像・動画入力にも対応するとしている。これは作者の説明であり、この候補環境での実測ではない。
+- **[Muse Glimmer 1.5 30B Uncensored](models/model-serving/openuncensored-muse-glimmer-1.5-30b-uncensored.md)** ⚑
+  - 配布者の説明では、MetaのMuse Glimmer 1.5 30Bをベースに拒否応答を減らす改変を加えたモデル。モデルカードには画像を含む入力例と、vLLMを使ったサーバー起動手順が掲載されている。配布者の評価では、MMLU 300問のスコアはベースモデルと改変版の双方が87.7%。これは配布者による報告であり、独立
 - **[Muse Glimmer 1.5 30B Uncensored GGUF (AtomicChat)](models/model-serving/atomicchat-muse-glimmer-1.5-30b-uncensored-gguf.md)** ⚑
   - MetaのMuse Glimmer 1.5をベースとする画像・テキスト対応GGUFモデル。AtomicChatは拒否方向の編集を加えた実験的派生版と説明し、標準GGUF用のrank-1 LoRAも掲載している。編集後の拒否挙動やベンチマーク値は配布者の自己報告であり、独立実測として扱わない。
 - **[Muse Glimmer 1.5 30B for Basalt (NVFP4)](models/model-serving/jesdga-muse-glimmer-1.5-basalt.md)**
@@ -5221,9 +5228,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1100）
+## 記事（1102）
 
-### 記事（938）
+### 記事（940）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -5521,6 +5528,7 @@
 - **[GarminのAI活用とTrainingPeaks買収をCOOに聞く](articles/2026-11-07-author-garmin-ai-trainingpeaks-coo.md)**
 - **[Garry Tanの個人向けAIエージェント運用事例](articles/2026-11-02-author-garry-tan-ai.md)** ⚑
 - **[Gemini 3.8 FlashをCodex・Claude Codeから使う方法と検証記録](articles/2026-09-16-author-gemini-3.8-flash-codex-claude-code.md)** ⚑
+- **[Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev](articles/2026-12-17-author-gemini-decision-2-from-early-access-testing-to-production-on-codingcat.dev.md)** ⚑
 - **[Gemini Heliumの性能・コスト・思考レベル比較](articles/2026-12-18-author-gemini-helium.md)** ⚑
 - **[Gemini Notebook API Quickstart: コーディングエージェントでノートブックとソースを追加](articles/2026-11-19-author-gemini-notebook-api-quickstart.md)** ⚑
 - **[Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips](articles/2026-11-05-author-gemini-omni-1.2-flash-fast-and-cost-effective-with-longer-clips.md)** ⚑
@@ -5682,6 +5690,7 @@
 - **[Meta AIのMuse、3日使い倒して分かった始め方と使いどころ。Xの評判185件の調査レポートと、チャットから自宅PCのCodex・Claude Codeを動かすSkillを配布します](articles/2026-10-29-author-meta-ai-muse-3-x-185-pc-codex-claude-code-skill.md)** ⚑
 - **[Meta AIのMuse、日本提供開始時の招待コード案内](articles/2026-10-23-author-meta-ai-muse.md)** ⚑
 - **[Meta Muse Glimmer 1.5 30Bの性能比較・GGUF構成とローカル実行条件](articles/2026-12-21-author-meta-muse-glimmer-1.5-30b-gguf.md)** ⚑
+- **[Meta Muse Glimmer 1.5 のベンチマーク評価](articles/2026-12-18-author-meta-muse-glimmer-1.5.md)** ⚑
 - **[Meta Platforms Q3 2026決算説明会トランスクリプト](articles/2026-10-21-author-meta-platforms-q3-2026.md)** ⚑
 - **[Meta Q3 2026決算フォローアップ説明会トランスクリプト](articles/2026-10-21-author-meta-q3-2026.md)** ⚑
 - **[Meta's AI ambitions circle back to advertising](articles/2026-12-18-author-meta-s-ai-ambitions-circle-back-to-advertising.md)** ⚑
@@ -6551,6 +6560,7 @@
 - [Fantasia3D](entries/3d-motion/gorilla-lab-scut-fantasia3d.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [HyperFrames Launches](entries/3d-motion/heygen-com-hyperframes-launches.md) — unverified / Apache-2.0はHeyGen作成の対象ソース等に適用される。同梱メディア、フォント、ブランド素材には別途利用条件があり、再配布には差し替えや許諾が必要な場合がある。
 - [Nova3D](entries/3d-motion/raresense-nova3d.md) — unverified / 添付READMEの末尾が途中で切れており、インストール手順、依存関係、実行条件は確認できません。機能やシミュレーション例の独立した動作確認はありません。
+- [WonderJourney](entries/3d-motion/kovenyu-wonderjourney.md) — unverified / README記載の実行にはCUDA対応GPUと24GBのGPUメモリが必要。OpenAI APIキーも必要と記載されている。実用性・再現性は独立確認していない。
 - [Blender Animation Retargeting](entries/3d-motion/mwni-blender-animation-retargeting.md) — unverified / ライセンスは確認できていません。README記載の操作手順と機能説明は、実用性・再現性を独立検証していません。 GitHub APIでライセンスを確認できていません。
 - [Athenaion](entries/3d-motion/leonxlnx-athenaion.md) — unverified / READMEには依存パッケージのバージョン、対応環境、必要なハードウェアの詳細が記載されていない。
 - [MPFB2](entries/3d-motion/makehumancommunity-mpfb2.md) — unverified / 公式資料に基づく確認。Blenderでの動作、Python経由の自動化、外部モーションキャプチャとの互換性、制作時間や工程全体の費用は未検証。GitHubの最新タグは確認したが、公開日時の年とタイムゾーンは確認できていない。 GitHub APIでライセンスを確認できていません。
@@ -6688,6 +6698,7 @@
 - [Asset Forge](entries/3d-motion/jackdamnielzz-asset-forge.md) — unverified / ライセンスはGitHubの取得情報で確認できず不明。README記載の機能・Godot 4.6でのテスト状況は作者の説明であり、独立した実測ではない。 GitHub APIでライセンスを確認できていません。
 - [ComfyUI-TP-Mldepthpro2](entries/3d-motion/tpc2233-comfyui-tp-mldepthpro2.md) — unverified / READMEはRTX 6000 ProとB200での実行・テストを述べているが、独立した動作確認ではない。GPU別のピークメモリ値もB200での記載であり、他環境での要件や再現性は未確認。ライセンスはGitHub API上でunknown。 GitHub APIでライセンスを確認できていません。
 - [NeDO Cloth Bridge for Blender (PixelArtistry)](entries/3d-motion/pixelartistry-pixelartistry-nedo-blender.md) — unverified / 作者によるWindows環境での報告。Linuxでの動作は作者も未確認。配布済みNeDO学習済み重みは非商用・研究用途限定。独自学習でもデータの商用利用条件を満たす必要がある。
+- [3DPreview](entries/3d-motion/e0en-3dpreview.md) — unverified / 色・仕上がりは近似で、混色表示はズームにより変化する場合がある。動画出力には互換性のあるブラウザーエンコーダーが必要。実機での表示品質・再現性は独立確認していない。
 - [GenRA](entries/3d-motion/macpaw-genra.md) — unverified / ライセンスは取得済み情報では不明。投稿の約30倍のトークン圧縮は添付READMEで確認できず、掲載内容から除外した。対応する自然言語は不明。 GitHub APIでライセンスを確認できていません。
 - [JoltCAD](entries/3d-motion/iveezor-joltcad.md) — unverified / READMEはJoltCAD 1.1.0 test branchについて、対応する手動CIの成果物を取得するかソースからビルドするよう案内している。安定版は以前のバージョンの場合がある。投稿およびREADMEの機能説明は独立した動作検証ではない。ライセンス欄はGitHub APIでunknown。READMEには個人・商用利用可との記載がある一方、同梱コードとアートワークはproprietaryとされ、具体的な利用条件はLICENSE本文で要確認。 GitHub APIでライセンスを確認できていません。
 - [Kinetik](entries/3d-motion/enesyilmazcode-kinetik.md) — unverified / ライセンスは確認できず、利用条件は不明です。 GitHub APIでライセンスを確認できていません。
@@ -7348,6 +7359,7 @@
 - [Gaming’s Next Origin Stories](articles/2026-11-12-author-gaming-s-next-origin-stories.md) — unverified / 記事は見通しや事例を述べる論考で、挙げられた開発事例やAIの効果は独立に検証していない。
 - [Garry Tanの個人向けAIエージェント運用事例](articles/2026-11-02-author-garry-tan-ai.md) — unverified / 支出は本人の概算。番組公式ページで該当回の掲載を確認したが、発言はTechCrunchの引用に基づく。使用モデル、データ連携時の権限設定、データ保持条件、作業効果の実測値は未確認。
 - [Gemini 3.8 FlashをCodex・Claude Codeから使う方法と検証記録](articles/2026-09-16-author-gemini-3.8-flash-codex-claude-code.md) — unverified / 記事ではGoogleログイン経由で第三者ツールからAntigravityを利用する方法を紹介しているが、記事中の説明によればGoogleの現行FAQ・利用規約はこの利用を規約違反とし、利用停止の可能性を示している。利用を検討する際は公式資料を確認すること。作者の効果・動作報告は独立した実測ではなく、実用性・再現性も未確認。
+- [Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev](articles/2026-12-17-author-gemini-decision-2-from-early-access-testing-to-production-on-codingcat.dev.md) — unverified / 記事掲載の手順は著者による説明であり、ここでは実行・再現していない。性能値、精度、料金、無料枠などの主張も著者の記載で、独立検証はしていない。
 - [Gemini Heliumの性能・コスト・思考レベル比較](articles/2026-12-18-author-gemini-helium.md) — unverified / 記事外で行ったとするYouTube等の追加実測について、再現条件や検証記録はこの記事では確認できない。投稿にある追加実測値は独立に確認された結果として扱わない。
 - [Gemini Notebook API Quickstart: コーディングエージェントでノートブックとソースを追加](articles/2026-11-19-author-gemini-notebook-api-quickstart.md) — unverified / 投稿者の例にある3つのウェブページとYouTube動画をまとめて追加する流れは、Quickstartの実例では確認できない。Quickstartが実演する追加例は1つのウェブページ。MCP接続や7つのツールは別の公式資料に記載されており、このQuickstart自体の記載として扱わない。投稿者は未実行と明記している。
 - [Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips](articles/2026-11-05-author-gemini-omni-1.2-flash-fast-and-cost-effective-with-longer-clips.md) — unverified / Google Vidsの「毎月無料で3本」およびGeminiアプリの「全Google AI契約者が多輪編集可能」という条件は、確認した公式記事では裏付けられません。利用条件・無料枠は本文の根拠として採用していません。
@@ -7479,6 +7491,7 @@
 - [Meta AIのMuse、3日使い倒して分かった始め方と使いどころ。Xの評判185件の調査レポートと、チャットから自宅PCのCodex・Claude Codeを動かすSkillを配布します](articles/2026-10-29-author-meta-ai-muse-3-x-185-pc-codex-claude-code-skill.md) — unverified / Skillの配布物の内容や利用条件、記事に記載された利用結果は独立確認していない。
 - [Meta AIのMuse、日本提供開始時の招待コード案内](articles/2026-10-23-author-meta-ai-muse.md) — unverified / 招待コード「ESYY13」の利用可能枠、現在の有効性、トークンの金銭換算額は未確認。投稿者は数量限定と述べ、別の投稿では30枠が約2時間でなくなったとしているため、現在利用できるとは限らない。
 - [Meta Muse Glimmer 1.5 30Bの性能比較・GGUF構成とローカル実行条件](articles/2026-12-21-author-meta-muse-glimmer-1.5-30b-gguf.md) — unverified / 掲載内容は記事に記載された情報と検証計画の紹介。作者の実機検証結果は本記事にはなく、実用性・再現性は未確認。比較値やGGUFのメモリ推奨は記事中でMetaおよびUnslothの公表値として扱われている。
+- [Meta Muse Glimmer 1.5 のベンチマーク評価](articles/2026-12-18-author-meta-muse-glimmer-1.5.md) — unverified / ベンチマーク値と評価は記事および各評価主体の報告。記事の数値・解釈を独立した実機検証の結果として扱わないこと。Metaの公式資料でも30B、動画入力、Apache 2.0、ローカル実行の案内は確認できるが、評価順位や実用上の効果は評価条件に依存する。
 - [Meta Platforms Q3 2026決算説明会トランスクリプト](articles/2026-10-21-author-meta-platforms-q3-2026.md) — unverified / 広告主向けAIアシスタントの成果やAI事業の見通しなど、数値・効果に関する記述はMeta経営陣による説明・推定であり、この資料だけでは独立に検証されていない。
 - [Meta Q3 2026決算フォローアップ説明会トランスクリプト](articles/2026-10-21-author-meta-q3-2026.md) — unverified / Museの利用状況や広告・取引収益化、将来のコスト効率に関する記述はMeta幹部による説明・見通し。独立検証された実績とは区別して読むこと。
 - [Meta's AI ambitions circle back to advertising](articles/2026-12-18-author-meta-s-ai-ambitions-circle-back-to-advertising.md) — unverified / Axios記事の表示公開日は2026-12-18（URLのパスには2026/12/19）。Vishal Shahの発言やMetaの計画は記事中の取材・説明として扱い、独立した実測結果とはみなしていない。機能の提供状況や各利用者への適用は確認していない。
@@ -8177,6 +8190,7 @@
 - [code-review-gate-skill](entries/coding-agent/kyy-logs-code-review-gate-skill.md) — unverified / 投稿本文の星数は472、提供された計測値は528。取得時点の違いかは確認できないため、投稿の数値を現況として扱わない。
 - [sakurai-skill](entries/coding-agent/kociden-sakurai-skill.md) — low-quality, unverified / READMEによると、内容は動画の自動字幕をAIが要約したもので、聞き取り誤りが残る可能性があります。 リポジトリのライセンスは不明です。READMEは、要約が自動字幕に基づき聞き取り誤りが残る可能性を明記しています。 GitHub APIでライセンスを確認できていません。
 - [Taste — Design DNA Extractor](entries/coding-agent/senlindesign-taste-skill.md) — unverified / READMEのライセンスバッジはMITを示すが、ライセンス本文は確認できていない。 GitHub APIでライセンスを確認できていません。
+- [Material Design 3 UI/UX Skill](entries/coding-agent/skydashnet-material-design-3-ui-skill.md) — unverified / 日本語を含む利用者向け自然言語の対応範囲は、添付READMEから確認できない。
 - [Sprite Studio (sprite-maker)](entries/coding-agent/johnkinyanjui-sprite-maker.md) — unverified / 元投稿にあるスプライトシートのレイアウト・パディング・ピボット・JSONメタデータ出力、および透明度・パレット・ループの検査機能は、提供されたREADME本文では確認できないため、掲載内容に含めない。実用性と再現性は未確認。
 - [Shader Skills](entries/coding-agent/gokayfem-shader-skills.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [SeeCut](entries/coding-agent/yeje-cpu-seecut.md) — unverified / README says the workflow has only been tested on macOS. The author reports Claude Code tested and other skill-capable agents theoretically compatible; those other agents are not independently verified here. An Antigravity CLI account and sufficient usage quota are required for video review and self-iteration. GitHub APIでライセンスを確認できていません。
@@ -8794,6 +8808,7 @@
 - [Awesome Public Datasets](entries/link-asset/awesomedata-awesome-public-datasets.md) — unverified / READMEによると掲載データセットの多くは無料だが、一部は有料。個々のデータセットの料金や利用条件は各配布元で確認が必要。
 - [经济学人、纽约客等英语外刊杂志下载](entries/link-asset/hehonghui-awesome-english-ebooks.md) — unverified / 掲載されている雑誌号の配布許諾や権利関係はREADMEから確認できず、リポジトリのライセンスも不明です。 GitHub APIでライセンスを確認できていません。
 - [TVAPP：Android TVアプリ・TVBoxソース集](entries/link-asset/youhunwl-tvapp.md) — unverified / READMEは収録物を第三者からの共有と説明し、個人学習用・商用禁止としている。各配布物の権利、出所、記載された互換性・動作状態は独立確認していない。READMEにあるアプリ機能や再生品質等の説明も掲載者の記述であり、利用前に確認が必要。
+- [Tvlist-awesome-m3u-m3u8](entries/link-asset/imdazui-tvlist-awesome-m3u-m3u8.md) — unverified / ライセンスはGitHub API上でunknownです。README記載の配信元や再生可否は独立確認していません。 GitHub APIでライセンスを確認できていません。
 - [Free TV (Free-TV/IPTV)](entries/link-asset/free-tv-iptv.md) — unverified / unverified：プレイリストの各配信先の動作、チャンネルの網羅性、実用性・再現性は未確認。READMEでは利用するIPTVプレイヤーの条件やチャンネルごとの利用可否は確認できない。投稿者はオープンソース・無料と述べているが、添付READMEだけではライセンスを確認できない。 GitHub APIでライセンスを確認できていません。
 - [Awesome Zhuiju Free](entries/link-asset/laoma528-awesome-zhuiju-free.md) — unverified / 可用性表示はGitHub Actions実行環境からのホームページ応答を示すもので、再生やサービス全体の利用体験を保証しない。掲載先の権利・合法性や現在の実利用可否は、このREADMEだけでは確認できない。
 - [Typed.js](entries/link-asset/mattboldt-typed.js.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -8923,6 +8938,7 @@
 - [TelegramGroup](entries/link-service/azec4-telegramgroup.md) — unverified / 掲載されたボットやリンクの現在の稼働状況、一覧の網羅性は未確認。READMEには共有API ID/API hashと第三者サービスへの紹介リンクが含まれるため、利用前に公式情報と安全性を確認すること。 GitHub APIでライセンスを確認できていません。
 - [Drawnix](entries/link-service/plait-board-drawnix.md) — unverified / READMEから公開サービスのURLや現在の稼働状況は確認できない。投稿の「ブラウザで直接利用」「インストール不要」は独立確認できていない。
 - [linkding](entries/link-service/sissbruecker-linkding.md) — unverified / READMEには一般利用者向けのインストール手順はなく、公式インストール文書へのリンクが案内されている。下記の手順は開発環境向け。製品の実用性や動作は独立検証していない。
+- [Mailflare](entries/link-service/coworkinc-mailflare.md) — unverified / 投稿にあるEmail Routing、DNS、MX、SPF、DKIM設定の自動処理は、READMEで確認できない。メールの送受信や添付保存などの実用・再現性は独立確認していない。
 - [词光 · Word Atlas](entries/link-service/designfuchen-word-atlas.md) — unverified / READMEによると、語彙・例文・イラスト・録音は生成され、個別の人手確認は未実施のため誤りが含まれる可能性がある。公式オンライン版はリポジトリ版と独立して更新され、機能が異なる。
 - [AssppWeb](entries/link-service/lakr233-assppweb.md) — unverified / 公開インスタンスに公式提供はなく、改変されたフロントエンドが認証情報を取得する危険があるとREADMEが明記している。利用するインスタンスの信頼性、IPA取得・インストールの実用性、各アプリでの動作は独立確認していない。
 - [gamge](entries/link-service/yisubox-gamge.md) — unverified / 掲載サイトの稼働状況、解凍パスワードの有効性、配布物の安全性・利用条件は未確認。ライセンスは不明。 GitHub APIでライセンスを確認できていません。
@@ -9360,6 +9376,7 @@
 - [Muse Glimmer 1.5 30B GGUF（Unsloth配布）](models/model-serving/unsloth-muse-glimmer-1.5-30b-gguf.md) — unverified / 17GBはUnslothがMuse Glimmer 1.0の短い会話を基に示した4-bitのRAM+VRAM目安で、1.5の全条件での必要量や実測値ではない。画像・動画ではmmprojとKV cache分の追加メモリが必要で、長いコンテキストもメモリを多く使う。
 - [Muse Glimmer 1.5 30B NVFP4](models/model-serving/meta-models-muse-glimmer-1.5-30b-nvfp4.md) — unverified / 投稿にある「--max-context 524288」「--vision dynamic」およびNVFP4重みを量子化せずコピーする手順は、確認したBasalt v0.10.0 READMEでは該当オプション・変換手順まで照合できていない。Basalt READMEはMuse Glimmer 1.5を1M context、画像対応、DFlash 2対応として掲載するが、投稿記載の具体的な起動条件や実用・再現性は未確認。Basaltの前提はNVIDIA Blackwell GPU、対応OS、R580以降のドライバーとCUDA 13。
 - [Muse Glimmer 1.5 30B NVFP4 assistant（DFlash 2 drafter）](models/model-serving/meta-models-muse-glimmer-1.5-30b-nvfp4-assistant.md) — unverified / 512K contextの指定と画像入力の実用性は投稿者の説明で、個別環境での再現は未確認。Basalt v0.10.0の作者はMuse Glimmer 1.5で最大1,048,576 tokensおよび画像・動画対応を記載しているが、実行環境や設定による制限は別途確認が必要。
+- [Muse Glimmer 1.5 30B Uncensored](models/model-serving/openuncensored-muse-glimmer-1.5-30b-uncensored.md) — unverified / MMLUの結果は配布者が300問で実施したとする評価で、他の課題や長文処理での性能維持は確認できない。評価結果は独立に検証されていない。
 - [Muse Glimmer 1.5 30B Uncensored GGUF (AtomicChat)](models/model-serving/atomicchat-muse-glimmer-1.5-30b-uncensored-gguf.md) — unverified / 拒否挙動・評価値は配布者AtomicChatの報告で、独立検証ではない。評価条件は同カード記載のプロンプト集合・llama.cpp設定等に限られる。カードにはWindows/macOS/Linuxの起動例があるが、実行環境ごとの動作は未確認。
 - [Muse Glimmer 1.5 30B refusal direction](models/model-serving/alesha-pro-muse-glimmer-1.5-30b-refusal-direction.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [Muse-Glimmer-1.5-30B CHiPS-Abliterated GGUF](models/model-serving/kujirachan-muse-glimmer-1.5-30b-chips-abliterated-gguf.md) — unverified / 配布者によるとMeta・Unslothの公式リリースではない。CHiPSの適用レシピは非公開。性能・拒否挙動の評価値は配布者の報告であり、独立実測ではない。改変後の安全性や用途別の品質は不明。
