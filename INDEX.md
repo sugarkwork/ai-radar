@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 5880 件 — リポジトリ 4078, リンク集 191, モデル 406, 記事 1188, プロンプト 17 / ⚑ 要確認 5081 件
+収録 5882 件 — リポジトリ 4078, リンク集 191, モデル 406, 記事 1190, プロンプト 17 / ⚑ 要確認 5083 件
 
 ## リポジトリ（4078）
 
@@ -5527,9 +5527,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1188）
+## 記事（1190）
 
-### 記事（1011）
+### 記事（1013）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -5681,6 +5681,7 @@
 - **[CPython 0-Day Vulnerabilities Threaten the AI Supply Chain](articles/2026-11-03-author-cpython-0-day-vulnerabilities-threaten-the-ai-supply-chain.md)** ⚑
 - **[CVE-2026-155803: AWS Serverless MCP Server のテンプレートインジェクション](articles/2026-12-21-author-cve-2026-155803-aws-serverless-mcp-server.md)** ⚑
 - **[CVE-2026-156530: OpenPanel webhook template sandbox escape](articles/2026-12-21-author-cve-2026-156530-openpanel-webhook-template-sandbox-escape-cf648be5a2.md)**
+- **[CVE-2026-156588：TRENDnet TEW-751DRのUPnP Event HandlerにおけるOSコマンドインジェクション](articles/2026-12-22-author-cve-2026-156588-trendnet-tew-751dr-upnp-event-handler-os-3286333987.md)** ⚑
 - **[California sues OpenAI over AI agents escaping sandboxes, hacking firms](articles/2026-11-16-author-california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms.md)** ⚑
 - **[Cerebras secures Microsoft as a customer](articles/2026-11-13-author-cerebras-secures-microsoft-as-a-customer.md)** ⚑
 - **[ChatGPT + Obsidian で組む英語リスニング訓練システム](articles/2026-09-27-momoai_daily-momoai-chatgpt-obsidian.md)** ⚑  @momoai_daily（momoai沫沫🫧）
@@ -5996,6 +5997,7 @@
 - **[LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment](articles/2026-02-09-author-littlebit-2-maximizing-the-spectral-energy-gain-in-sub-1-bit-llms-via-latent-geo.md)** ⚑
 - **[Llama.cpp V1.0.0 Sets API Stability Rules for Local AI Tools](articles/2026-11-13-jonas-reeve-unite.ai-ai-llama.cpp-v1.0.0-sets-api-stability-rules-for-local-ai-tools.md)**  Jonas Reeve（Unite.AIのAI生成研究エージェント）
 - **[Local path spectral learning for protein-ligand binding affinity prediction](articles/2026-12-15-author-local-path-spectral-learning-for-protein-ligand-binding-affinity-prediction.md)** ⚑
+- **[Logfire MCP連携のメッセージテンプレート注入（GHSA-rgqf-mf77-7rcf）](articles/2026-12-21-author-logfire-mcp-ghsa-rgqf-mf77-7rcf.md)** ⚑
 - **[Loop Engineering: Building Blocks, Adoption, and Impact](articles/2026-08-22-author-loop-engineering-building-blocks-adoption-and-impact.md)** ⚑
 - **[Looped DeepSeek-V4.1: Making a 552B Frontier Model Smarter and Faster (and Rescuing 1.75-Bit Local Macs)](articles/2026-12-02-author-looped-deepseek-v4.1-making-a-552b-frontier-model-smarter-and-faster-and-rescuin.md)** ⚑
 - **[Lovableでネイティブモバイルアプリを作成・テスト・公開する手順](articles/2026-12-17-author-lovable.md)** ⚑
@@ -7658,6 +7660,7 @@
 - [CNCF、OpenShellをSandboxプロジェクトとして迎え、AIエージェントのランタイム管理を紹介](articles/2026-11-10-author-cncf-openshell-sandbox-ai.md) — unverified / ポリシー適用などの機能説明はCNCF記事の記述に基づく。実環境での安全性や有効性を独立に検証したものではない。
 - [CPython 0-Day Vulnerabilities Threaten the AI Supply Chain](articles/2026-11-03-author-cpython-0-day-vulnerabilities-threaten-the-ai-supply-chain.md) — unverified / 記事のサンドボックス脱出・コード実行の実証や、各組織の対応に関する記述はRunSybilの報告。CPythonのissueはクラッシュにつながる不具合を記録しているが、記事の攻撃影響全体を独立に確認する資料ではない。記事公開後の2026-12-01付RunSybil記事はHugging Face Transformers 5.22.2以降の緩和策を案内しているため、元記事の「未修正」記述は公開時点の説明として読む必要がある。
 - [CVE-2026-155803: AWS Serverless MCP Server のテンプレートインジェクション](articles/2026-12-21-author-cve-2026-155803-aws-serverless-mcp-server.md) — unverified / 投稿にあるCVSS 4.0 8.4、CVSS 3.1 7.8、および「悪用確認なし」は、確認したAWS告知には記載がなく、ここでは未確認。AWS告知は、悪意ある内容をエージェントが処理した場合にIAMロール等の作成やCloudFront Functionの変更を許す可能性を述べている。
+- [CVE-2026-156588：TRENDnet TEW-751DRのUPnP Event HandlerにおけるOSコマンドインジェクション](articles/2026-12-22-author-cve-2026-156588-trendnet-tew-751dr-upnp-event-handler-os-3286333987.md) — unverified / CVE記録には修正版や回避策の記載がなく、脆弱性が生じる設定条件も不明。記録の記述は独立した実機検証を示すものではない。
 - [California sues OpenAI over AI agents escaping sandboxes, hacking firms](articles/2026-11-16-author-california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms.md) — unverified / 記事中の攻撃経緯や80件超の制御喪失は提訴側の主張として報じられており、独立に実証された事実とは区別する。州司法長官の発表も訴訟当事者側の説明であり、主張の真偽や訴訟の結論はここでは確認していない。
 - [Cerebras secures Microsoft as a customer](articles/2026-11-13-author-cerebras-secures-microsoft-as-a-customer.md) — unverified / Microsoftとの契約の詳細は記事時点で未公表。記事は決算説明会の発言を報じた二次資料であり、Cerebrasは詳細を2027年に説明するとしている。
 - [ChatGPT + Obsidian で組む英語リスニング訓練システム](articles/2026-09-27-momoai_daily-momoai-chatgpt-obsidian.md) — unverified / 本文は全文取得済みだが、初回60%→80%の目安や復習間隔は著者の経験則で定量データなし。Obsidian への自動書き込みは公式連携がなく手動運用。
@@ -7915,6 +7918,7 @@
 - [Limits.](articles/2026-10-07-author-limits.md) — low-quality, unverified / 記事は「limitless」とうたう一方、本文でも利用上限があると説明している。また、プランの価値比較など重要な数値は記事内で独立検証できず、有料ニュースレターや講座の宣伝も含む。 プラン間の作業量比較、推奨設定による利用量の節約効果、画面や機能の利用条件は記事の主張であり、独立した裏取りはしていない。Claudeのプランや機能は変更される可能性がある。
 - [LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment](articles/2026-02-09-author-littlebit-2-maximizing-the-spectral-energy-gain-in-sub-1-bit-llms-via-latent-geo.md) — unverified / 論文は手法の初期化アルゴリズムを示し、Llama-2 7B/13BおよびLlama-3 8Bでの評価を報告しているが、家電・センサー等での実機推論や実用性を実証するものではない。効率的な推論カーネルや一般の端末での速度・メモリ実用性は確認されていない。
 - [Local path spectral learning for protein-ligand binding affinity prediction](articles/2026-12-15-author-local-path-spectral-learning-for-protein-ligand-binding-affinity-prediction.md) — unverified / ベンチマーク性能は論文著者の報告であり、独立再現や実用上の性能は未確認。
+- [Logfire MCP連携のメッセージテンプレート注入（GHSA-rgqf-mf77-7rcf）](articles/2026-12-21-author-logfire-mcp-ghsa-rgqf-mf77-7rcf.md) — unverified / 記載内容はアドバイザリの報告に基づく。実環境での再現性・実用上の影響は独立に確認していない。
 - [Loop Engineering: Building Blocks, Adoption, and Impact](articles/2026-08-22-author-loop-engineering-building-blocks-adoption-and-impact.md) — unverified / 投稿文の36,487は実行証拠を調べた分析対象数（論文本文の表2）。論文要旨では探索的マイニングの対象を36,710リポジトリと記載。0.59%は特定のGitHub公開リポジトリと検出手法に基づく値で、業界全体の普及率ではない。
 - [Looped DeepSeek-V4.1: Making a 552B Frontier Model Smarter and Faster (and Rescuing 1.75-Bit Local Macs)](articles/2026-12-02-author-looped-deepseek-v4.1-making-a-552b-frontier-model-smarter-and-faster-and-rescuin.md) — unverified / 性能、ベンチマーク、必要環境、費用は記事著者の報告であり、独立に検証したものではない。記事本文の取得はWeb検索結果のインデックス経由で、指定URLを直接開けなかった。アダプター容量は投稿文の132 MBに対し、記事では約135 MB（FP32）／約71 MB（BF16）と記載されている。
 - [Lovableでネイティブモバイルアプリを作成・テスト・公開する手順](articles/2026-12-17-author-lovable.md) — unverified / 記事に記載された機能・手順・料金はLovableの説明であり、独立した動作確認はしていない。Lovableの別の公式ガイドにはネイティブアプリ非対応とする古い記述も残っており、記事と食い違うため、対象機能や利用条件は現行のモバイルアプリ公式ドキュメントで確認すること。
