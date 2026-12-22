@@ -1,5 +1,5 @@
 {
-  "count": 5447,
+  "count": 5449,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14770,6 +14770,35 @@
       "fetched_at": "2026-12-18T13:23:03.861072+00:00",
       "path": "entries/agent-framework/block-buzz.md",
       "summary": "公式READMEでは、Buzzを人とAIエージェントが同じルームを共有するセルフホスト型ワークスペースと説明しています。メッセージやワークフロー、レビュー承認、Gitイベントを署名付きイベントとして扱い、エージェントは独自の鍵・チャンネル所属・監査履歴を持つとしています。デスクトップアプリは別リポジトリ（block/b"
+    },
+    {
+      "name": "Cua",
+      "genre": "agent-framework",
+      "url": "https://github.com/trycua/cua",
+      "repo": "trycua/cua",
+      "license": "MIT",
+      "stars": 36758,
+      "language": "Rust",
+      "created": "2025-01-31",
+      "updated": "2026-12-22",
+      "forks": 2793,
+      "open_issues": 1705,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 854825,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/stretchcloud/status/2134965855398281385"
+      ],
+      "fetched_at": "2026-12-22T09:29:25.677644+00:00",
+      "path": "entries/agent-framework/trycua-cua.md",
+      "summary": "公式READMEによると、Cua Driverはエージェント向けのネイティブGUI・ブラウザー自動化を提供し、CLI、MCP、型付きSDKから利用できます。READMEはmacOS・Windows・Linuxを対象に挙げています。作者の説明する用途・対応範囲であり、ここでは独立した実機検証をしていません。"
     },
     {
       "name": "Knowledge Work Plugins",
@@ -133376,6 +133405,37 @@
       "fetched_at": "2026-11-16T09:24:31.719721+00:00",
       "path": "entries/prompt-design/kinetinode-claude-fable-5-system-prompt-clean.md",
       "summary": "Claude Fable 5 / Mythos 5の公開システムプロンプトから、XML形式、ツール連携、製品固有の指示などClaude固有の実装要素を除き、他のモデルにも適用できる行動指針を抽出したプロンプトを提供する。core、balanced、completeの3種類を収録。READMEではClaude、ChatG"
+    },
+    {
+      "name": "Open Image Prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/NanmiCoder/open-image-prompts",
+      "repo": "NanmiCoder/open-image-prompts",
+      "license": "MIT",
+      "stars": 521,
+      "language": "Python",
+      "created": "2026-07-23",
+      "updated": "2026-12-22",
+      "forks": 64,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4444,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "完全なローカル画像プレビューと検索にはGitHub Releasesからデータセットを取得する必要がある。画像パックを省略した場合は元画像URLへのフォールバックとなり、動画ファイルは配布パックに含まれない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Manorgw/status/2134215410266591269"
+      ],
+      "fetched_at": "2026-12-22T09:34:40.276811+00:00",
+      "path": "entries/prompt-design/nanmicoder-open-image-prompts.md",
+      "summary": "公式READMEによると、img-gen-taste は大まかな依頼からアートディレクションを組み立て、img-gen-prompts は出典を追えるプロンプトと画像の参照を検索してローカル比較ギャラリーを開く。公開データセットにはプロンプト、画像、翻訳、視覚ラベルが含まれる。作者投稿では2つのSkillを組み合わせ、"
     },
     {
       "name": "ComfyUI MiniMax-H3 / Seedance Prompt Enhancer T8",
