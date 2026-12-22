@@ -1,5 +1,5 @@
 {
-  "count": 5763,
+  "count": 5780,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8158,6 +8158,37 @@
       "fetched_at": "2026-12-22T09:05:09.911655+00:00",
       "path": "entries/3d-motion/vibegameengine-mesh-2-hair.md",
       "summary": "公式READMEは、単一メッシュの.GLBキャラクターバストから髪・顔ひげのストランドを生成し、ブラウザー上でグルーミングできるツールと説明している。Head Hair、Mustache、Beard、Stubble、Eyebrowの5グループ、7種のスカルプトブラシ、物理シミュレーション、Ogawa Alembic（."
+    },
+    {
+      "name": "TMR: Text-to-Motion Retrieval",
+      "genre": "3d-motion",
+      "url": "https://github.com/Mathux/TMR",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、動作入力はHumanML3D Guo features形式とされ、デモにはデータセットのエンコードが必要。READMEの例で示す類似度は作者の記述で、独立した実測ではない。",
+      "repo": "Mathux/TMR",
+      "stars": 321,
+      "forks": 28,
+      "open_issues": 3,
+      "size_kb": 5059,
+      "language": "Python",
+      "created": "2023-04-27",
+      "updated": "2023-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134106446061342979"
+      ],
+      "fetched_at": "2026-12-22T16:10:58.628019+00:00",
+      "path": "entries/3d-motion/mathux-tmr.md",
+      "summary": "テキストと3D人体動作をそれぞれ符号化し、類似度を計算して動作を検索する。READMEには、テキストと.npy形式の動作特徴量の類似度計算、および検索デモの起動手順がある。"
     },
     {
       "name": "BPT — Scaling Mesh Generation via Compressive Tokenization",
@@ -23669,6 +23700,37 @@
       "summary": "人と複数のAIエージェントが定義済みワークフローを通じてソフトウェア提供に協働する。作業項目画面、DingTalk、Feishu、AutoWonder MCP経由の個人Agentクライアントを利用できるとREADMEは説明する。Managed Runtimeは1.5.0からQoder Cloud Agents（QCA）"
     },
     {
+      "name": "pi-workflow",
+      "genre": "agent-framework",
+      "url": "https://github.com/AgwaB/pi-workflow",
+      "repo": "AgwaB/pi-workflow",
+      "stars": 393,
+      "forks": 16,
+      "open_issues": 4,
+      "size_kb": 16800,
+      "language": "JavaScript",
+      "created": "2026-06-07",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122585580005441725"
+      ],
+      "fetched_at": "2026-12-22T16:17:02.168669+00:00",
+      "path": "entries/agent-framework/agwab-pi-workflow.md",
+      "summary": "Piで名前付きの複数段階ワークフローを実行する拡張。READMEでは、research、code review、仕様適合チェック、影響レビュー、プロジェクト固有の定型作業を例に挙げている。ワークフローの選択と自然言語でのタスク指定、または /workflow run、/workflow dynamic、/workflo"
+    },
+    {
       "name": "OpenAgentCore",
       "genre": "agent-framework",
       "url": "https://github.com/MiniMax-AI/OpenAgentCore",
@@ -30157,6 +30219,24 @@
       "path": "articles/2026-11-06-author-bernat-vadell.md"
     },
     {
+      "name": "Best Free LLM API With No Credit Card (December 2026): 5 Providers Ranked by Real Limits",
+      "genre": "article",
+      "url": "https://medium.com/@tonybobyone/best-free-llm-api-with-no-credit-card-december-2026-5-providers-ranked-by-real-limits-1d655cc342a4",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はGroqの主要モデルについて30 RPM・1,000 RPDと述べているが、確認したGroq公式のFree Plan表では対象モデルの値は10 RPM・100 RPD。記事記載の200,000 TPD・8,000 TPMは公式表と一致する。無料利用時にカード登録が不要かどうかは、確認した公式資料では明記を確認できなかった。記事の比較・実用性は独立に検証していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/wuyu6663/status/2134105387062460417"
+      ],
+      "fetched_at": "2026-12-22T16:12:04.179988+00:00",
+      "path": "articles/2026-12-19-author-best-free-llm-api-with-no-credit-card-december-2026-5-providers-ranked-by-real-l.md"
+    },
+    {
       "name": "Better Agent Memory Starts Before Retrieval",
       "genre": "article",
       "url": "https://huggingface.co/blog/adaptionlabs/better-agent-memory-starts-before-retrieval",
@@ -36369,6 +36449,24 @@
       ],
       "fetched_at": "2026-12-22T14:41:13.531788+00:00",
       "path": "articles/2026-11-10-author-manage-usage-credits-for-paid-claude-plans.md"
+    },
+    {
+      "name": "Mark Ajzenstadt「Paid AI discovery is a trap」：本番AI構築を10段階で計画する",
+      "genre": "article",
+      "url": "https://x.com/mardehaym/status/2133567140393623694",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本番で4〜6週間で出荷できること、次のワークフローを2倍速くできること、投資効果を証明できることなどは著者の記述であり、独立した実績資料や検証条件は確認できていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134106529259261956"
+      ],
+      "fetched_at": "2026-12-22T16:19:10.229496+00:00",
+      "path": "articles/2026-12-17-author-mark-ajzenstadt-paid-ai-discovery-is-a-trap-ai-10.md"
     },
     {
       "name": "Martel: A Persistent 3D World Generator",
@@ -48185,6 +48283,37 @@
       "summary": "既存の文章・コメント・文書にある空話、重複、定型的な表現を編集し、事実、確実性、作者の文体を保つことを目的とするAgent向け編集指針。入力は文章またはファイルで、既定では最終稿を出力し、問題のない文は変更しなくてもよい。著者の特定やAI検出器の通過は保証しない。"
     },
     {
+      "name": "Watch（claude-video）",
+      "genre": "coding-agent",
+      "url": "https://github.com/bradautomates/claude-video",
+      "repo": "bradautomates/claude-video",
+      "stars": 24147,
+      "forks": 2687,
+      "open_issues": 241,
+      "size_kb": 366,
+      "language": "Python",
+      "created": "2026-04-24",
+      "updated": "2026-09-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 12,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122581753449845217"
+      ],
+      "fetched_at": "2026-12-22T16:07:55.395480+00:00",
+      "path": "entries/coding-agent/bradautomates-claude-video.md",
+      "summary": "公式READMEは、動画URLまたはローカルファイルをタイムスタンプ付きフレームと文字起こしに変換し、エージェントに動画の根拠を渡すツールとして説明している。字幕があれば先に利用し、字幕がない動画には任意でローカルWhisperXまたはGroq/OpenAIによる文字起こしを使うとしている。最初の動画の手順では、短い動"
+    },
+    {
       "name": "Prime Agent",
       "genre": "coding-agent",
       "url": "https://github.com/PrimeIntellect-ai/prime-agent",
@@ -49456,6 +49585,37 @@
       "fetched_at": "2026-11-22T13:39:44.176200+00:00",
       "path": "entries/coding-agent/maciek-roboblog-claude-code-usage-monitor.md",
       "summary": "Claude Codeの利用状況をRichのターミナル画面で表示し、公式statuslineのrate_limits取得、JSON等の機械可読な状態出力、利用履歴のローカル保存とCSV/JSONレポート、消費ペースの予測に対応するとREADMEは説明している。公式値とローカル推定値などを区別する信頼度ラベルも出力する。"
+    },
+    {
+      "name": "Pi Web",
+      "genre": "coding-agent",
+      "url": "https://github.com/agegr/pi-web",
+      "repo": "agegr/pi-web",
+      "license": "MIT",
+      "stars": 8799,
+      "language": "TypeScript",
+      "created": "2026-03-22",
+      "updated": "2026-12-22",
+      "forks": 1364,
+      "open_issues": 15,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 13105,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・実行手順を掲載。実機での動作と再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122585580005441725"
+      ],
+      "fetched_at": "2026-12-22T16:16:27.105561+00:00",
+      "path": "entries/coding-agent/agegr-pi-web.md",
+      "summary": "Pi のローカル設定・セッションファイルを共有するブラウザーUI。プロジェクトごとの会話の閲覧・再開・分岐、コンテキスト使用量や費用の表示、ファイル閲覧・アップロード、Git差分やworktreeの確認、モデル・プラグインパッケージ・スキルの設定ができるとREADMEに記載。UIは英語、簡体字・繁体字中国語、韓国語、ロ"
     },
     {
       "name": "The Instagram agent skill",
@@ -54097,6 +54257,37 @@
       "summary": "コーディングエージェントが、調査・台本作成、ナレーションに合わせたタイミング調整、画像や文書などの配置、カメラ移動、音響、字幕を含む映像をコードから構築する。映像はSkia（Python）で描画するとREADMEに記載。Wikimedia Commonsの画像検索・取得とライセンス記録、独自画像やAI生成静止画の利用に"
     },
     {
+      "name": "PiClaw",
+      "genre": "coding-agent",
+      "url": "https://github.com/rcarmo/piclaw",
+      "repo": "rcarmo/piclaw",
+      "license": "MIT",
+      "stars": 940,
+      "language": "TypeScript",
+      "created": "2026-02-17",
+      "updated": "2026-12-22",
+      "forks": 86,
+      "open_issues": 29,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 327149,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。README記載の手順および機能は実機での動作・再現性を独立確認していない。新規インスタンスにはWebログイン制御がなく、他の端末からアクセスさせる前にブラウザー認証とHTTPSを設定する必要がある。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122585580005441725"
+      ],
+      "fetched_at": "2026-12-22T16:16:36.057552+00:00",
+      "path": "entries/coding-agent/rcarmo-piclaw.md",
+      "summary": "READMEによると、Pi Coding Agentを基盤に、ブラウザーでエージェントとのストリーミング対話、モデル選択、ファイル閲覧・編集、シェルツールやターミナルの利用、結果の確認ができる。会話、ファイル、スケジュールタスクは訪問間で保持される。モデル要求は設定したプロバイダーへ送られ、ローカルのOpenAI互換サ"
+    },
+    {
       "name": "Claude Code Agent Farm",
       "genre": "coding-agent",
       "url": "https://github.com/Dicklesworthstone/claude_code_agent_farm",
@@ -55777,6 +55968,37 @@
       "summary": "公式READMEでは、デスクトップ上のワークスペースで2Dゲーム素材を生成・整理し、アニメーション、テスト、書き出しを行うツールと説明されている。チャットで素材を生成し、画像を確認し、AIでフレームを順次生成するアニメーションや、点とカプセル状のボーンを使うリグを扱える。プロンプトから生成した素材をPNGシートとメタデ"
     },
     {
+      "name": "LazyPi",
+      "genre": "coding-agent",
+      "url": "https://github.com/robzolkos/LazyPi",
+      "repo": "robzolkos/LazyPi",
+      "license": "MIT",
+      "stars": 498,
+      "language": "JavaScript",
+      "created": "2026-04-18",
+      "updated": "2026-12-13",
+      "forks": 10,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 25,
+      "size_kb": 480,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122585580005441725"
+      ],
+      "fetched_at": "2026-12-22T16:16:40.591912+00:00",
+      "path": "entries/coding-agent/robzolkos-lazypi.md",
+      "summary": "Pi向けの構成済みセットアップを提供し、エージェント用ツール、メモリ、計画、ターミナル上のdiffレビュー、Claude Code CLIプロバイダー、長時間動作するCLI向けシェルオーバーレイ、使用量トラッキング、テーマを導入できます。全パッケージまたは選択したパッケージを導入でき、既にPiの設定にあるパッケージは再"
+    },
+    {
       "name": "Shader Skills",
       "genre": "coding-agent",
       "url": "https://github.com/gokayfem/shader-skills",
@@ -56436,6 +56658,35 @@
       "fetched_at": "2026-12-21T07:53:34.703310+00:00",
       "path": "entries/coding-agent/wellingfeng-ultragamestudio.md",
       "summary": "READMEによると、Unity・Unreal・Godot・Web向けのコード作成、調査、テスト支援を同じチャットで扱う。画像は /image、スプライトは /sprite、動画は /video、ComfyUIの編集可能なグラフは /comfyui-mode-start で生成モードに入る。3Dモデル、音楽、音声の生成"
+    },
+    {
+      "name": "Pi Atelier",
+      "genre": "coding-agent",
+      "url": "https://github.com/michaelmjhhhh/pi-atelier",
+      "repo": "michaelmjhhhh/pi-atelier",
+      "license": "MIT",
+      "stars": 391,
+      "language": "TypeScript",
+      "created": "2026-07-15",
+      "updated": "2026-12-12",
+      "forks": 36,
+      "open_issues": 6,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 75,
+      "size_kb": 12847,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122585580005441725"
+      ],
+      "fetched_at": "2026-12-22T16:16:52.442728+00:00",
+      "path": "entries/coding-agent/michaelmjhhhh-pi-atelier.md",
+      "summary": "Pi向けのレスポンシブなステータスレールとライブアクティビティサイドバー。モデル、コンテキスト、トークン使用量、費用、Gitの変更状況、エージェントやツールの活動などを表示する。READMEでは設定画面からモデルやツールを操作できること、他の拡張機能がサイドバーパネルを追加できることも説明されている。"
     },
     {
       "name": "Sign in with ChatGPT DevKit",
@@ -62413,6 +62664,37 @@
       "fetched_at": "2026-12-17T10:16:53.283537+00:00",
       "path": "entries/coding-agent/aiverflow-hermes-house-rules.md",
       "summary": "Hermes tool callに対して、コマンドとフラグまたは正規表現に一致する呼び出しを拒否し、設定したフォルダ外へのアクセスを制限する。ルールはプロフィールのconfig.yamlに記述し、次のセッションから適用される。拒否理由は会話に通知され、通知できなかった場合は /rules で確認できる。READMEは、"
+    },
+    {
+      "name": "cadquery-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/gAmUssA/cadquery-skills",
+      "repo": "gAmUssA/cadquery-skills",
+      "license": "MIT",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-08-09",
+      "updated": "2026-09-30",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 14,
+      "size_kb": 78,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134106946256994538"
+      ],
+      "fetched_at": "2026-12-22T16:17:06.331559+00:00",
+      "path": "entries/coding-agent/gamussa-cadquery-skills.md",
+      "summary": "READMEによると、CadQueryによるパラメトリックなコードCAD向けに、要件分析と部品分解、CadQueryコード生成、Assemblyの拘束配置、STL・STEPなどへのエクスポート、Gitによる設計版管理を支援する5つのスキルを含む。README記載の機能説明であり、実機での生成品質や製造適合性は確認してい"
     },
     {
       "name": "Blip",
@@ -128333,6 +128615,37 @@
       "summary": "READMEでは、SpookyGhostを手続き型のスプライトアニメーションツールと説明している。"
     },
     {
+      "name": "Hesiod",
+      "genre": "other",
+      "url": "https://github.com/ottolink-dev/Hesiod",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「Work in progress, use at your own risk!」としています。記載された手順の実用性・再現性は独立確認していません。",
+      "repo": "ottolink-dev/Hesiod",
+      "stars": 349,
+      "forks": 29,
+      "open_issues": 34,
+      "size_kb": 225126,
+      "language": "C++",
+      "created": "2023-07-07",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2134113994881290616"
+      ],
+      "fetched_at": "2026-12-22T16:05:06.030645+00:00",
+      "path": "entries/other/ottolink-dev-hesiod.md",
+      "summary": "公式READMEによると、Hesiodはデスクトップ上でノードを使ってプロシージャルな地形を生成するアプリです。"
+    },
+    {
       "name": "Captae",
       "genre": "other",
       "url": "https://github.com/sol1560/Captae",
@@ -145636,6 +145949,37 @@
       "summary": "音声生成・処理の研究用 PyTorch ライブラリ。EnCodec（ニューラル音声圧縮／トークナイザ）と MusicGen（テキスト／メロディ条件付き音楽生成 LM）を同梱する。"
     },
     {
+      "name": "pyVideoTrans",
+      "genre": "tts-audio",
+      "url": "https://github.com/jianchang512/pyvideotrans",
+      "repo": "jianchang512/pyvideotrans",
+      "license": "GPL-3.0",
+      "stars": 20180,
+      "language": "Python",
+      "created": "2023-10-02",
+      "updated": "2026-12-22",
+      "forks": 2548,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 500780,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・性能の説明は公式READMEの記載に基づく。実用性や再現性は未確認。READMEは日本語の機能対応を明記していないため、日本語対応は不明。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ddny09/status/2135387227803050179"
+      ],
+      "fetched_at": "2026-12-22T16:18:37.565200+00:00",
+      "path": "entries/tts-audio/jianchang512-pyvideotrans.md",
+      "summary": "動画の音声認識、字幕翻訳、複数話者への音声割り当て、音声合成、動画への合成を含む翻訳・吹き替えワークフローを提供するとREADMEに記載。音声・動画からの字幕生成、手動校正、CLI、WebUIも挙げている。F5-TTS、CosyVoice、GPT-SoVITSなどの音声クローンモデルとの統合も説明されている。"
+    },
+    {
       "name": "Dia",
       "genre": "tts-audio",
       "url": "https://github.com/nari-labs/dia",
@@ -146101,6 +146445,37 @@
       "fetched_at": "2026-12-21T08:21:57.447572+00:00",
       "path": "entries/tts-audio/kyutai-labs-moshi.md",
       "summary": "音声入力と音声出力を並行処理する全二重の音声対話。PyTorch、MLX、Rustの推論実装を提供する。作者はL4 GPUで最短200msの遅延を報告している。"
+    },
+    {
+      "name": "Pocket TTS",
+      "genre": "tts-audio",
+      "url": "https://github.com/kyutai-labs/pocket-tts",
+      "repo": "kyutai-labs/pocket-tts",
+      "license": "MIT",
+      "stars": 10713,
+      "language": "Python",
+      "created": "2026-01-07",
+      "updated": "2026-12-18",
+      "forks": 1157,
+      "open_issues": 88,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 83,
+      "size_kb": 2068,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122581753449845217"
+      ],
+      "fetched_at": "2026-12-22T16:12:05.085590+00:00",
+      "path": "entries/tts-audio/kyutai-labs-pocket-tts.md",
+      "summary": "Kyutai公式READMEは、CPU上で動作する軽量なテキスト音声合成（TTS）アプリケーションと説明している。Python APIとCLI、音声ストリーミング、音声クローニング、長文入力への対応を掲げている。CPUでの速度や初回音声チャンクの遅延などの数値はREADME記載の性能説明であり、ここでは独立実測値として"
     },
     {
       "repo": "facebookresearch/demucs",
@@ -147342,6 +147717,37 @@
       "fetched_at": "2026-12-16T18:48:19.719110+00:00",
       "path": "entries/tts-audio/0xsojalsec-free-voice-clone.md",
       "summary": "READMEは、音声クローニングとテキスト読み上げ（TTS）、音楽生成、音声関連ツールを一覧化しています。目次には「Anything to Audio」「Audio Restoration & Enhancement」「Speech Recognition (ASR)」もあります。個別モデルの機能や対応言語などの記載は"
+    },
+    {
+      "name": "Phonon (ptts)",
+      "genre": "tts-audio",
+      "url": "https://github.com/gradium-ai/xn-ptts",
+      "repo": "gradium-ai/xn-ptts",
+      "license": "Apache-2.0",
+      "stars": 659,
+      "language": "Rust",
+      "created": "2026-05-03",
+      "updated": "2026-12-22",
+      "forks": 87,
+      "open_issues": 24,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5332,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122581753449845217"
+      ],
+      "fetched_at": "2026-12-22T16:11:24.499378+00:00",
+      "path": "entries/tts-audio/gradium-ai-xn-ptts.md",
+      "summary": "公式READMEはPhononを、端末上やローカルサービスで使えるテキスト音声合成ランタイムとして説明しています。CLI、Python、ブラウザー、Swift、Android、Rust、C向けの統合方法が案内されています。READMEによると、日本語を含む15言語に対応します。"
     },
     {
       "repo": "elevenlabs/skills",
@@ -158856,6 +159262,37 @@
       "summary": "Remotionを使ったモーショングラフィックス、リール、イントロ、プロモーション映像、ゲームトレーラーの制作と編集、およびFFmpegを使った実写映像の編集を支援します。READMEは、レンダリング後にフレームを抽出して確認し、問題を直して再レンダリングするワークフローを説明しています。"
     },
     {
+      "name": "China City Promo Skill — AI中国省市宣传片",
+      "genre": "video-gen",
+      "url": "https://github.com/cc777ai/china-city-promo-skill",
+      "repo": "cc777ai/china-city-promo-skill",
+      "license": "unknown",
+      "stars": 17,
+      "language": "unknown",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 3,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは詳細な手順・仕様がSKILL.mdにあると説明していますが、その内容は確認できていません。利用条件や依存関係の詳細、記載された生成機能の実用性・再現性は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2134115250379403602"
+      ],
+      "fetched_at": "2026-12-22T16:15:31.930834+00:00",
+      "path": "entries/video-gen/cc777ai-china-city-promo-skill.md",
+      "summary": "READMEの説明では、都市または省の名前を入力し、Museに「做一条潮州宣传片」（潮州の宣伝動画を作って）と依頼して、観光宣伝動画を生成します。想定出力は90秒の横動画と30秒の縦Shortsで、英語ナレーションと二言語字幕を含みます。これらはREADMEに記された配布者の説明で、独立した動作確認はありません。"
+    },
+    {
       "name": "su-card-to-video",
       "genre": "video-gen",
       "url": "https://github.com/doublesq97-ui/su-card-to-video",
@@ -161166,6 +161603,24 @@
       "summary": "動画生成サービスRunway。一覧の「Gen-3 trial」という説明は旧世代に基づく。"
     },
     {
+      "name": "SEIIIRU「Seedance 2.6の特徴」",
+      "genre": "video-gen",
+      "url": "https://x.com/seiiiiiiiiiiru/status/2134037929949573210",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や品質向上は著者およびDreaminaの説明に基づくもので、独立した性能検証結果としては確認していない。投稿者は後日検証結果を投稿予定と述べている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/tetumemo/status/2134106465397026997"
+      ],
+      "fetched_at": "2026-12-22T16:10:18.247981+00:00",
+      "path": "articles/2026-12-18-author-seiiiru-seedance-2.6.md"
+    },
+    {
       "type": "link",
       "name": "SadTalker商用サイト（OSS本体とは別）",
       "genre": "video-gen",
@@ -161751,6 +162206,24 @@
       "source_post": "https://x.com/julienaiart/status/2118896078670143797",
       "amplifiers": [],
       "path": "articles/2026-11-07-julienaiart-1980s-ova-lora.md"
+    },
+    {
+      "name": "物語からキービジュアルを作り、Kling 4.5で動かす制作例",
+      "genre": "video-gen",
+      "url": "https://x.com/Oyu_Noi/status/2132696028092715264",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "絵柄が維持されたという結果は投稿者の報告で、独立した再現確認はない。GPT-6.3 AstraやSuno 6.1の具体的な設定、試行回数、編集工程は記事の確認範囲では不明。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/tetumemo/status/2134106502093009312"
+      ],
+      "fetched_at": "2026-12-22T16:15:28.273662+00:00",
+      "path": "articles/2026-12-15-author-kling-4.5.md"
     },
     {
       "name": "生成AI研究室(165) NVIDIAの4ステップ——AnyFlow 2.0のH3向けLoRAと、telaが4日でv0.4.2→v0.5.6",
