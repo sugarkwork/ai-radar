@@ -1,5 +1,5 @@
 {
-  "count": 5503,
+  "count": 5510,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6714,6 +6714,37 @@
       "fetched_at": "2026-12-15T08:48:27.689885+00:00",
       "path": "entries/3d-motion/samg-coder-procthreetree.md",
       "summary": "READMEによると、TreeGen StudioはWebGL2対応ブラウザー内で樹木のジオメトリとテクスチャをローカル生成します。樹木の形状・シェーダーグラフを編集し、LOD、風データ、各種モデル形式を出力できます。README記載の対応先はUnity、Unreal Engine、Godot、Blender、Thre"
+    },
+    {
+      "name": "Text2Tex",
+      "genre": "3d-motion",
+      "url": "https://github.com/daveredrum/Text2Tex",
+      "repo": "daveredrum/Text2Tex",
+      "license": "unknown",
+      "stars": 625,
+      "language": "Python",
+      "created": "2023-03-20",
+      "updated": "2024-02-19",
+      "forks": 29,
+      "open_issues": 21,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 126911,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134197042830348643"
+      ],
+      "fetched_at": "2026-12-22T10:50:25.580825+00:00",
+      "path": "entries/3d-motion/daveredrum-text2tex.md",
+      "summary": "テキストプロンプトから3Dメッシュ用のテクスチャを生成します。READMEによると、深度対応画像拡散モデルへのインペインティングと複数視点の部分テクスチャ合成を使い、次の視点を選ぶ方式も含みます。"
     },
     {
       "type": "repo",
@@ -32663,6 +32694,24 @@
       "path": "articles/2026-12-19-alex-shapiro-how-to-run-muse-glimmer-1.5-30b-uncensored-locally-gguf-hardware-and-benchmarks.md"
     },
     {
+      "name": "How to Turn a Rough AI Animation Into a Clean Sprite Sheet",
+      "genre": "article",
+      "url": "https://blog.makko.ai/how-to-turn-a-rough-ai-animation-into-a-clean-sprite-sheet/",
+      "published": "2026-06-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はMakko AIによる機能・ワークフローの説明です。記事記載の操作や出力品質を独立に実機検証したものではありません。無料プランの上限や有料機能の説明も記事の記載に基づきます。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134189491376033992"
+      ],
+      "fetched_at": "2026-12-22T10:58:52.611774+00:00",
+      "path": "articles/2026-06-19-author-how-to-turn-a-rough-ai-animation-into-a-clean-sprite-sheet.md"
+    },
+    {
       "name": "How to build a 1 person $80M iOS app company with AI agents (Claude, Gemini, ChatGPT etc)",
       "genre": "article",
       "url": "https://x.com/i/article/2134003557049217024",
@@ -36778,6 +36827,24 @@
       ],
       "fetched_at": "2026-11-27T12:21:06.902181+00:00",
       "path": "articles/2026-09-30-author-qa-llm.md"
+    },
+    {
+      "name": "QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.28510",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の実験結果は著者らの報告であり、独立に再現・検証したものではない。最大46.5%の意味的冗長性削減は、論文記載の要約実験における関連度のみのベースラインとの比較で、BERTScoreの低下も報告されている。一般のRAG環境で同じ効果が得られるかは未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/THEROARINGSIGGY/status/2134181947022647747"
+      ],
+      "fetched_at": "2026-12-22T11:00:16.546461+00:00",
+      "path": "articles/2026-12-17-author-qmmr-quantum-inspired-redundancy-control-for-retrieval-augmented-generation.md"
     },
     {
       "name": "QUASAR: Lowering the Loss Floor of Quantization-Aware Training with Loss-Aware Reconstruction",
@@ -60410,6 +60477,37 @@
       "summary": "Éclair CMS 2.0.x向けの200個のAgent Skillsを収録。エージェントがサイトや機能の開発時に参照する診断手順、手順、セキュリティ上の不変条件、受け入れ基準を提供する。Commerce、LMS、SEO、セキュリティなど18の分野を扱う。READMEでは、SkillsはPHP拡張そのものではなく、エ"
     },
     {
+      "name": "AI Dash",
+      "genre": "coding-agent",
+      "url": "https://github.com/LaysonEduardo/ai_dash_godot",
+      "repo": "LaysonEduardo/ai_dash_godot",
+      "license": "MIT",
+      "stars": 0,
+      "language": "GDScript",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 310,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとWindowsでテスト済みです。macOSとLinuxは動作が期待されるものの、CLIランチャーは未テストとされています。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134181940165013999"
+      ],
+      "fetched_at": "2026-12-22T11:01:18.557618+00:00",
+      "path": "entries/coding-agent/laysoneduardo-ai_dash_godot.md",
+      "summary": "READMEでは、Godotエディター内のドックからプロジェクトのシーン、選択ノード、スクリプト、Input Map、直近の実行エラーを扱えると説明されています。スクリプトやリソースの編集、ノードやシーンの作成・変更、シグナル接続、入力アクション設定、ゲーム実行と診断、エディター表示やシーン・モデル・テクスチャのキャプ"
+    },
+    {
       "name": "Agent Assisted Coding",
       "genre": "coding-agent",
       "url": "https://github.com/ZS912719/agent-assisted-coding",
@@ -67894,6 +67992,25 @@
       ],
       "fetched_at": "2026-12-21T13:54:44.621138+00:00",
       "path": "articles/2026-11-16-author-11-16.md"
+    },
+    {
+      "name": "〖11月17日〗ドル円・ユーロドル・ゴールドの今日の見通し｜ユーロドル1.10ドル割れと今夜の米小売売上高・エヌビディア決算",
+      "genre": "finance-quant",
+      "url": "https://panding.info/fx/market-2026-11-17/",
+      "published": "2026-11-17",
+      "author": "PANDING",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事記載の相場データや引用元の内容は独立に照合していない。価格水準・イベント情報は記事が示す2026-11-17時点のもので、現在の状況には適用できない可能性がある。著者自身も値動きの予想ではなく売買をすすめるものではないと明記している。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cha3_1984/status/2122487790378291495"
+      ],
+      "fetched_at": "2026-12-22T11:01:06.948729+00:00",
+      "path": "articles/2026-11-17-panding-11-17-1.10.md"
     },
     {
       "name": "摩根大通の2027年中国株トップ10と5つの投資テーマに関する投稿",
@@ -87178,6 +87295,38 @@
       "fetched_at": "2026-11-23T01:31:46.445777+00:00",
       "path": "entries/model-serving/synchopate-llama-modchip.md",
       "summary": "READMEによると、RAM容量やCPU ISA、モデルファミリーを検出し、条件に合わせてモデルを選択・実行するllama.cppベースの推論エンジン。CPU推論向けのRouteCrack 2.0、量子化Split-KV decode、HARP-Cache v2を掲げ、Linux、macOS Metal、CUDA、Vu"
+    },
+    {
+      "name": "fanzha-ai-proxy",
+      "genre": "model-serving",
+      "url": "https://github.com/lfzk550/fanzha-ai-proxy",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "READMEはADB経由のアプリ私有データベース読み出し、WebViewのNetworkタブや通信傍受によるAuthorizationトークン取得を案内している。認証情報の不正取得・利用につながり得る。 確認結果（公式READMEとの相違）: 対象リポジトリは lfzk550/fanzha-ai-proxy と特定済みだが、READMEのclone手順は Mai-xiyu/fanzha-ai-proxy を指定している。両リポジトリが同一内容・同一版かは確認できない。 READMEのclone手順は別のリポジトリ Mai-xiyu/fanzha-ai-proxy を指定しており、対象リポジトリ lfzk550/fanzha-ai-proxy との関係や手順の対象版は確認できない。README記載のトークン取得方法はアプリの認証情報を抽出・複製する手順を含む。許可された自分の環境でのみ扱うこと。 GitHub APIでライセンスを確認できていません。",
+      "repo": "lfzk550/fanzha-ai-proxy",
+      "stars": 1281,
+      "forks": 497,
+      "open_issues": 0,
+      "size_kb": 0,
+      "language": "unknown",
+      "created": "2026-09-07",
+      "updated": "2026-09-07",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2134188160771088612"
+      ],
+      "fetched_at": "2026-12-22T10:59:26.582728+00:00",
+      "path": "entries/model-serving/lfzk550-fanzha-ai-proxy.md",
+      "summary": "READMEは、国家反诈AIをOpenAI互換の /v1/chat/completions と /v1/models を提供するプロキシとして説明し、SSEストリーミング、非ストリーミング応答、Authorizationヘッダーまたは環境変数による認証設定、Access TokenとRefresh Tokenの更新機能"
     },
     {
       "name": "NVIDIA Kubernetes Engine (NVKE)",
@@ -124202,6 +124351,37 @@
       "fetched_at": "2026-12-22T06:05:19.014098+00:00",
       "path": "entries/other/k7airos-pasteplus.md",
       "summary": "クリップボード履歴、スクリーンショットと注釈、スクロールキャプチャ、範囲録画（MP4/GIF、システム音声とマイクのミックス、Auto-Zoom）、画面へのピン留め、コラージュ、ローカルTodo・QR機能を備えるとREADMEに記載。"
+    },
+    {
+      "name": "Polyform",
+      "genre": "other",
+      "url": "https://github.com/EliCDavis/polyform",
+      "repo": "EliCDavis/polyform",
+      "stars": 245,
+      "forks": 24,
+      "open_issues": 18,
+      "size_kb": 41514,
+      "language": "Go",
+      "created": "2019-10-11",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 6,
+      "commits_90d": 65,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2122502483192738281"
+      ],
+      "fetched_at": "2026-12-22T11:04:40.165659+00:00",
+      "path": "entries/other/elicdavis-polyform.md",
+      "summary": "公式READMEによると、開発者やアーティスト向けのツールキットで、3Dジオメトリの読み込み、生成、編集、書き出しを扱う。2D形状からのジオメトリ生成、メッシュ変換、GLTF・OBJ・PLYなどの形式、COLMAP・OpenSFM再構成データ用ユーティリティを含む。ブラウザーで試せるデモもREADMEに案内されている。"
     },
     {
       "name": "gym-hil",
