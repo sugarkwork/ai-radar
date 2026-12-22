@@ -1,5 +1,5 @@
 {
-  "count": 5980,
+  "count": 5988,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -48444,6 +48444,37 @@
       "summary": "READMEによると、複数ファイルの編集、差分レビュー、チェックポイントによる取り消し、端末コマンドの実行が可能。Planで調査・計画し、Actで実行する。Ollama、LM Studio、各種クラウドAPIに対応すると記載。"
     },
     {
+      "name": "ripgrep",
+      "genre": "coding-agent",
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "repo": "BurntSushi/ripgrep",
+      "license": "Unlicense",
+      "stars": 71280,
+      "language": "Rust",
+      "created": "2016-03-11",
+      "updated": "2026-11-24",
+      "forks": 3131,
+      "open_issues": 114,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 94,
+      "size_kb": 6007,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135399966239604831"
+      ],
+      "fetched_at": "2026-12-22T20:40:57.123064+00:00",
+      "path": "entries/coding-agent/burntsushi-ripgrep.md",
+      "summary": "カレントディレクトリ以下を正規表現で再帰検索する。既定で .gitignore 等の除外ルールに従い、隠しファイル・ディレクトリとバイナリファイルを検索対象から外す。検索対象のファイル種別を指定でき、Unicode検索や複数のテキストエンコーディングにも対応する。"
+    },
+    {
       "name": "claude-code-best-practice",
       "genre": "coding-agent",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
@@ -72210,6 +72241,37 @@
       "summary": "READMEによると、このJuliaパッケージはNew York Fedの動学的確率的一般均衡（DSGE）モデルを実装し、利用者が指定する複数のDSGEモデルの推定に使える汎用コードも提供します。READMEは、モデルの最新バージョンの資料とコードのドキュメントを案内しています。"
     },
     {
+      "name": "Market Research Cockpit",
+      "genre": "finance-quant",
+      "url": "https://github.com/theBigGavin/marketingdashboard",
+      "repo": "theBigGavin/marketingdashboard",
+      "license": "MIT",
+      "stars": 758,
+      "language": "TypeScript",
+      "created": "2026-07-17",
+      "updated": "2026-12-16",
+      "forks": 112,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 13051,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "相場データの正確性・鮮度や、各機能の実用性は独立に検証していません。READMEにある機能説明は作者による記述です。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Huahuazo/status/2122635104615047354"
+      ],
+      "fetched_at": "2026-12-22T20:36:14.598578+00:00",
+      "path": "entries/finance-quant/thebiggavin-marketingdashboard.md",
+      "summary": "公式READMEは、A株・香港株・米国株指数、商品・暗号資産、米国債利回り、セクターランキングと資金流入、産業チェーンのウォッチリスト、金融ニュースを一画面に表示するダッシュボードとして説明しています。AI cockpitではOpenRouterのランキングAPIを使ったトークン消費動向、LLM価格比較、モデルの価値比"
+    },
+    {
       "name": "pybit",
       "genre": "finance-quant",
       "url": "https://github.com/bybit-exchange/pybit",
@@ -88929,6 +88991,37 @@
       "fetched_at": "2026-12-03T07:16:19.128766+00:00",
       "path": "entries/mcp-server/modelcontextprotocol-php-sdk.md",
       "summary": "MCPサーバーとクライアントをPHPで実装するための、フレームワーク非依存SDK。サーバー機能としてツール、リソース、プロンプト、STDIO・HTTPトランスポート、セッション、認可などを提供するとREADMEに記載されている。クライアントからサーバーへ接続し、ツール一覧取得やツール呼び出しを行う例も掲載されている。"
+    },
+    {
+      "name": "RustXNG",
+      "genre": "mcp-server",
+      "url": "https://github.com/RustXNG/RustXNG",
+      "repo": "RustXNG/RustXNG",
+      "license": "AGPL-3.0",
+      "stars": 1622,
+      "language": "Rust",
+      "created": "2026-10-18",
+      "updated": "2026-12-22",
+      "forks": 127,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 10081,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるSearXNGとの起動時間・メモリ・サイズ・検索時間の比較、検索結果の92%削減、オフライン索引の中央値42.7 msは、添付READMEでは確認できない。READMEは標準プロファイルに35件のAPI・RSS・JSON検索元を記載しているが、各検索元の利用条件は別途確認が必要。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135263566903030025"
+      ],
+      "fetched_at": "2026-12-22T20:37:25.425930+00:00",
+      "path": "entries/mcp-server/rustxng-rustxng.md",
+      "summary": "公式READMEでは、Rust製のセルフホスト型メタ検索・Web抽出サーバーとして、HTTP API、Web UI、MCPを単一バイナリで提供すると説明されている。検索、ページのMarkdown等への抽出、複数段階の調査に対応。MCPにはsearch、read_page、scrape_page、researchの4つの"
     },
     {
       "name": "ROS MCP Server",
@@ -105777,6 +105870,37 @@
       "summary": "動画・音声の区間抽出、トラックの取り出し、同一コーデックの素材の結合、MKVからMP4などへのコンテナ変換に対応する。"
     },
     {
+      "name": "fd",
+      "genre": "other",
+      "url": "https://github.com/sharkdp/fd",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「サイズで絞る」という説明は、確認できたREADMEの記載では裏付けられないため掲載しない。",
+      "repo": "sharkdp/fd",
+      "stars": 45539,
+      "forks": 1336,
+      "open_issues": 196,
+      "size_kb": 2697,
+      "language": "Rust",
+      "created": "2017-05-09",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 36,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135399966239604831"
+      ],
+      "fetched_at": "2026-12-22T20:40:17.476672+00:00",
+      "path": "entries/other/sharkdp-fd.md",
+      "summary": "ファイルシステム内の項目を検索するコマンドラインツール。正規表現またはglobによる検索、拡張子指定、隠しファイルやignore対象の検索ができる。"
+    },
+    {
       "name": "Puter",
       "genre": "other",
       "url": "https://github.com/HeyPuter/puter",
@@ -107420,6 +107544,37 @@
       "fetched_at": "2026-12-21T04:24:45.114925+00:00",
       "path": "entries/other/huggingface-lerobot.md",
       "summary": "READMEでは、PyTorch上で実ロボット向けのモデル、データセット、ツールを扱うライブラリと説明されています。ロボット制御の共通インターフェース、LeRobotDataset形式、模倣学習・強化学習・VLAなどのポリシーを提供すると記載されています。"
+    },
+    {
+      "name": "hyperfine",
+      "genre": "other",
+      "url": "https://github.com/sharkdp/hyperfine",
+      "repo": "sharkdp/hyperfine",
+      "license": "Apache-2.0",
+      "stars": 29541,
+      "language": "Rust",
+      "created": "2018-01-13",
+      "updated": "2026-11-01",
+      "forks": 617,
+      "open_issues": 107,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 2314,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるMuseとの連携、およびMuseが最適化の価値を自動判定できるという説明は、公式READMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135399966239604831"
+      ],
+      "fetched_at": "2026-12-22T20:41:23.897401+00:00",
+      "path": "entries/other/sharkdp-hyperfine.md",
+      "summary": "任意のシェルコマンドを複数回ベンチマークし、実行時間などの指標を統計的に表示・比較する。ウォームアップ、各実行前の準備コマンド、パラメーターを変えた測定、CSV・JSON・Markdown・AsciiDocへの結果出力に対応する。"
     },
     {
       "name": "MLX",
@@ -110118,6 +110273,35 @@
       "summary": "WebGL2とWebGPUを基盤とするゲームエンジン。ブラウザーで動くインタラクティブな3Dアプリ、ゲーム、ビジュアライゼーションを作成できる。READMEにはグラフィックス、Gaussian Splatting、WebXR、物理演算、アニメーション、入力、音声、アセット配信、JavaScript/TypeScript"
     },
     {
+      "name": "ast-grep (sg)",
+      "genre": "other",
+      "url": "https://github.com/ast-grep/ast-grep",
+      "repo": "ast-grep/ast-grep",
+      "license": "MIT",
+      "stars": 17169,
+      "language": "Rust",
+      "created": "2022-07-01",
+      "updated": "2026-12-21",
+      "forks": 553,
+      "open_issues": 52,
+      "commits_30d": 69,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11101,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2135399966239604831"
+      ],
+      "fetched_at": "2026-12-22T20:41:41.762561+00:00",
+      "path": "entries/other/ast-grep-ast-grep.md",
+      "summary": "公式READMEによると、ast-grepは抽象構文木（AST）を使ったコードの構造検索、lint、書き換えを行うCLIツールです。パターンに通常のコードに近い記法を使い、$MATCHのような大文字のワイルドカードでASTノードにマッチできます。READMEは、YAML設定によるlintルールやコード変更の作成、複数コ"
+    },
+    {
       "name": "A Programmer's Guide to English",
       "genre": "other",
       "url": "https://github.com/yujiangshui/A-Programmers-Guide-to-English",
@@ -110517,6 +110701,37 @@
       "fetched_at": "2026-12-21T14:06:51.560216+00:00",
       "path": "entries/other/seemoo-lab-openhaystack.md",
       "summary": "対応Bluetooth機器をアクセサリとして登録し、Find Myネットワーク経由の最新位置報告をmacOSアプリの地図に表示する。位置報告は公開鍵で暗号化され、Macの秘密鍵で復号する。"
+    },
+    {
+      "name": "Tokei",
+      "genre": "other",
+      "url": "https://github.com/XAMPPRocky/tokei",
+      "repo": "XAMPPRocky/tokei",
+      "license": "unknown",
+      "stars": 15246,
+      "language": "Rust",
+      "created": "2015-05-26",
+      "updated": "2026-09-06",
+      "forks": 743,
+      "open_issues": 272,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2906,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135399966239604831"
+      ],
+      "fetched_at": "2026-12-22T20:41:52.565801+00:00",
+      "path": "entries/other/xampprocky-tokei.md",
+      "summary": "公式READMEによると、ソースコードのファイル数と行数を集計し、言語ごとにコード・コメント・空行を表示する。複数のディレクトリを一度に指定でき、個別ファイルの統計、JSON・YAML・CBOR形式の出力にも対応する。READMEは150以上の言語をサポートすると説明している。"
     },
     {
       "name": "Kopia",
@@ -124618,6 +124833,37 @@
       "fetched_at": "2026-12-18T13:27:43.856405+00:00",
       "path": "entries/other/ingelibre-ingetrazo.md",
       "summary": "公式READMEによると、フリーフォームの3Dモデリング、押し出し・くぼみ・段差・貫通穴などのPush/Pull、ソリッド操作、IFCクラスのタグ付けとIFC数量の出力に対応する。READMEは.skpの読み込み、STL・OBJ・COLLADA・glTF/GLBの入出力も説明している。投稿者はベースマップ、地形、測量点"
+    },
+    {
+      "name": "Torque2D",
+      "genre": "other",
+      "url": "https://github.com/TorqueGameEngines/Torque2D",
+      "repo": "TorqueGameEngines/Torque2D",
+      "license": "MIT",
+      "stars": 1771,
+      "language": "C",
+      "created": "2020-05-31",
+      "updated": "2026-10-31",
+      "forks": 140,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 280314,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはTorque2D 4.0 Early Access 4について説明しています。記載された機能や手順の実用性・再現性は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2122638379770949742"
+      ],
+      "fetched_at": "2026-12-22T20:46:17.647022+00:00",
+      "path": "entries/other/torquegameengines-torque2d.md",
+      "summary": "READMEはTorque2DをC++製の2Dゲームエンジンと説明し、Windows、macOS、Linux、iOS、Android、Webを単一コードベースで対象に挙げています。Box2D物理演算、OpenAL音声、スケルタル／スプライトシートアニメーション、GUIエディター、Asset Managerなどを記載して"
     },
     {
       "name": "WordsFunny",
