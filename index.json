@@ -1,5 +1,5 @@
 {
-  "count": 5372,
+  "count": 5388,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -27204,6 +27204,24 @@
       "path": "articles/2026-11-04-author-agents-are-software-introducing-the-next-chapter-of-redis-iris.md"
     },
     {
+      "name": "Alexa will soon be able to read the news just like a professional",
+      "genre": "article",
+      "url": "https://www.theverge.com/2018/11/20/18104413/amazon-alexa-speaking-style-machine-learning-neural-ntts-newscaster",
+      "published": "2018-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2018年時点の報道で、記事が「数週間以内」としたNTTS展開の現状はこの記事だけでは確認できない。利用可能性や現在の仕様は不明。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2122424922760724897"
+      ],
+      "fetched_at": "2026-12-22T08:00:16.008551+00:00",
+      "path": "articles/2018-11-20-author-alexa-will-soon-be-able-to-read-the-news-just-like-a-professional.md"
+    },
+    {
       "name": "Alice Huang’s Companies Invested in DeepSeek, Promising Nvidia Chips",
       "genre": "article",
       "url": "https://www.theinformation.com/articles/alice-huangs-companies-invested-deepseek-promising-nvidia-chips",
@@ -29592,6 +29610,24 @@
       ],
       "fetched_at": "2026-12-04T11:31:22.405226+00:00",
       "path": "articles/2026-10-01-author-decoding-looped-transformers-better-for-almost-free.md"
+    },
+    {
+      "name": "Deep Learning for Siri’s Voice: On-device Deep Mixture Density Networks for Hybrid Unit Selection Synthesis",
+      "genre": "article",
+      "url": "https://machinelearning.apple.com/research/siri-voices",
+      "published": "2017-08-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事はAppleによる技術説明と評価結果の報告であり、記載手法の独立再現や現行環境での実用性は確認していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2122424922760724897"
+      ],
+      "fetched_at": "2026-12-22T07:59:55.520799+00:00",
+      "path": "articles/2017-08-06-author-deep-learning-for-siri-s-voice-on-device-deep-mixture-density-networks-for-hybri.md"
     },
     {
       "name": "Deep Learning with PyTorch: A 60 Minute Blitz",
@@ -35802,6 +35838,24 @@
       "path": "articles/2026-11-01-author-reasoning-at-hyperspeed-classical-energies-learn-to-reason-1-000x-faster-than-lo.md"
     },
     {
+      "name": "Rebuilding the \"Chain of Trust\": Kimi Vendor Verifier",
+      "genre": "article",
+      "url": "https://www.kimi.ai/blog/kimi-vendor-verifier",
+      "published": "2026-01-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値と、第三者APIとの性能差に関する説明はKimiの記事内の報告。記事だけでは評価手順の全詳細や独立検証を確認できず、結果の再現性・実用性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/OrcaCyberHQ/status/2134951693175648571"
+      ],
+      "fetched_at": "2026-12-22T07:54:07.693694+00:00",
+      "path": "articles/2026-01-22-author-rebuilding-the-chain-of-trust-kimi-vendor-verifier.md"
+    },
+    {
       "name": "Rebuilding the global town square from scratch",
       "genre": "article",
       "url": "https://blog.x.com/en/engineering/rebuilding-the-global-town-square-from-scratch",
@@ -37627,6 +37681,22 @@
       "path": "articles/2026-11-05-author-towards-foundation-decision-models-drex.md"
     },
     {
+      "name": "Training Compute-Optimal Large Language Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2203.15556",
+      "published": "2022-03-29",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/bluequbit/status/2134916347544981874"
+      ],
+      "fetched_at": "2026-12-22T07:58:57.872430+00:00",
+      "path": "articles/2022-03-29-author-training-compute-optimal-large-language-models.md"
+    },
+    {
       "name": "Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.30830",
@@ -38959,6 +39029,24 @@
       ],
       "fetched_at": "2026-11-19T00:21:11.077991+00:00",
       "path": "articles/2026-11-07-author-zml-llmd-a-fast-and-universal-inference-server.md"
+    },
+    {
+      "name": "~3x faster Krea2 edits, with less drift",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1ypqmpu/3x_faster_krea2_edits_with_less_drift/",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・画質・編集領域外の画素保持に関する結果は投稿者およびリポジトリ作者の報告で、独立した実機検証は未確認。READMEが試験済みとする設定以外のsampler・設定は未テストと記載されている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/aiaicreate/status/2134932958188601524"
+      ],
+      "fetched_at": "2026-12-22T07:57:13.276223+00:00",
+      "path": "articles/2026-12-20-author-3x-faster-krea2-edits-with-less-drift.md"
     },
     {
       "name": "「Qwen-SVG」発表。画像・動画・文字に音声まで、1つのコードで生成",
@@ -59725,6 +59813,30 @@
       "summary": "公式モデルカードでは、コーディング、汎用エージェントタスク、ビジュアルコーディング、サイバーセキュリティを扱う9Bモデルと説明されている。これは配布者による説明。カード掲載の評価値も配布者が技術報告書に基づいて示したもので、独立実測として確認したものではない。"
     },
     {
+      "name": "edama-petit-0.1-31b-a3b",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b",
+      "model": "third-intelligence/edama-petit-0.1-31b-a3b",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Research Previewで、本番利用向けには検証されていない。長い推論の不安定さ、ツール呼び出しの失敗や意図しない呼び出し、実環境での推論速度・挙動が未確認であることを配布者が記載。日本語・英語以外は最適化されていない。カードのベンチマークは配布者自身のハーネスによる報告であり、独立実測ではない。",
+      "downloads": 901,
+      "likes": 75,
+      "created": "2026-12-14",
+      "updated": "2026-12-21",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2134949588893315497"
+      ],
+      "fetched_at": "2026-12-22T07:55:03Z",
+      "path": "models/coding-agent/third-intelligence-edama-petit-0.1-31b-a3b.md",
+      "summary": "日本語・英語を主対象とするテキスト生成・推論モデル。モデルカードにはTransformersでのロード例、vLLMとSGLangでのサーバー起動例、OpenAI互換形式のツール呼び出し例が掲載されている。配布者は研究・評価・ファインチューニング実験向けと説明している。画像・動画入力には対応しない。"
+    },
+    {
       "name": "grok-x",
       "genre": "coding-agent",
       "url": "https://github.com/stat-guy/grok-x",
@@ -66708,6 +66820,37 @@
       "summary": "公式READMEは、この拡張機能がAUTOMATIC1111のStable Diffusion web UIにControlNetを追加し、元のStable Diffusionモデルへの追加をオンザフライで行うため、モデルのマージは不要と説明しています。READMEには各種ControlNet/T2I Adapterモ"
     },
     {
+      "name": "Bringing Old Photos Back to Life",
+      "genre": "image-gen",
+      "url": "https://github.com/microsoft/Bringing-Old-Photos-Back-to-Life",
+      "repo": "microsoft/Bringing-Old-Photos-Back-to-Life",
+      "license": "MIT",
+      "stars": 15677,
+      "language": "Python",
+      "created": "2020-06-24",
+      "updated": "2023-10-26",
+      "forks": 2073,
+      "open_issues": 109,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 41892,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは主に研究目的で、実行性能を最適化していないと説明しています。また、256×256画像で事前学習したモデルのため、任意の解像度では期待どおりに動作しない場合があります。実用上の再現性や現在の環境での動作は未確認です。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xclayo/status/2135013039644496187"
+      ],
+      "fetched_at": "2026-12-22T07:48:18.466695+00:00",
+      "path": "entries/image-gen/microsoft-bringing-old-photos-back-to-life.md",
+      "summary": "古い写真の劣化を修復するPyTorch実装です。READMEには、傷のない写真、傷のある写真、高解像度で傷のある写真向けの実行例があり、顔領域を補正するFace Enhancementも説明されています。"
+    },
+    {
       "name": "waoowaoo",
       "genre": "image-gen",
       "url": "https://github.com/waooAI/waoowaoo",
@@ -67698,6 +67841,37 @@
       "fetched_at": "2026-12-22T07:46:38.493087+00:00",
       "path": "entries/image-gen/yisol-idm-vton.md",
       "summary": "公式READMEでは、拡散モデルによる仮想試着画像の生成を説明しています。VITON-HDとDressCodeを使った推論手順、およびローカルGradioデモの起動手順があります。"
+    },
+    {
+      "name": "Clarity-Upscaler",
+      "genre": "image-gen",
+      "url": "https://github.com/philz1337x/clarity-upscaler",
+      "repo": "philz1337x/clarity-upscaler",
+      "license": "AGPL-3.0",
+      "stars": 5194,
+      "language": "Python",
+      "created": "2024-03-15",
+      "updated": "2025-03-06",
+      "forks": 536,
+      "open_issues": 18,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 32232,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはFluxアップスケーリングがClarityAI.coのアプリとAPI限定で、オープンソースではないと説明している。公開リポジトリのコードで利用できる機能との境界に注意。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xclayo/status/2135013039644496187"
+      ],
+      "fetched_at": "2026-12-22T07:49:02.994248+00:00",
+      "path": "entries/image-gen/philz1337x-clarity-upscaler.md",
+      "summary": "画像のアップスケーリングと補正を行うAI画像ツール。READMEはCog実装として説明し、ComfyUIやA1111から使う方法も案内している。READMEの更新欄には出力形式としてJPG、PNG、WebPの対応が記載されている。"
     },
     {
       "name": "Hunyuan3D-2.1",
@@ -76809,6 +76983,27 @@
       "summary": "Blender 5.3.1を基盤とする3D制作環境。公式サイトは、AIエージェントを使う方法と、AIを接続せず手動で使う方法の両方を案内している。"
     },
     {
+      "name": "AskOpenSource",
+      "genre": "link-service",
+      "url": "https://askopensource.com/",
+      "pricing": "free",
+      "pricing_detail": "サイトは学習者向け無料と案内。通常の検索・閲覧・アカウント利用は無料で、通常のリポジトリ掲載も無料。任意のスポンサー掲載は有料。",
+      "signup_required": "true",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベータ中のアイデア探索は1日4件までとサイトに記載。検索内容は検索サービスに送信されるため、個人情報や機密情報を入力しないよう案内されている。",
+      "type": "link",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2134903587331522936"
+      ],
+      "fetched_at": "2026-12-22T07:59:22Z",
+      "path": "links/link-service/askopensource.com-askopensource.md",
+      "summary": "やりたいことを起点にオープンソースプロジェクトを探し、始め方を見つけるサービス。"
+    },
+    {
       "name": "Atlas Fields Studio（Heaviside-2）",
       "genre": "link-service",
       "url": "https://fields-studio.arenaphysica.com/",
@@ -82036,6 +82231,37 @@
       "fetched_at": "2026-12-20T21:39:08.350905+00:00",
       "path": "entries/mcp-server/ammirosoh-kdenlive-mcp.md",
       "summary": "MCP経由でタイムライン編集、字幕・エフェクト・遷移の操作、プレビューと書き出しを管理する。出力の音声同期、音量、黒画面、静止画面などを検査する。Kdenlive 26.04.xおよびOTIO 0.18.1への編集可能なエクスポートを説明している。ローカルAI解析は予定段階。"
+    },
+    {
+      "name": "brickcad",
+      "genre": "mcp-server",
+      "url": "https://github.com/yuezhouhu/brickcad",
+      "repo": "yuezhouhu/brickcad",
+      "stars": 23,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 148284,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2135284213469573364"
+      ],
+      "fetched_at": "2026-12-22T08:02:20.609061+00:00",
+      "path": "entries/mcp-server/yuezhouhu-brickcad.md",
+      "summary": "公式READMEによると、brickcadはAIエージェントがLEGOモデルを設計するためのCADで、部品の接続や衝突のフィードバック、機構の動作確認、組み立て説明書・部品リスト・LDrawファイルの出力を提供する。MCPサーバーとして動作し、Claude Code、CodexなどMCP対応エージェントから利用できる。"
     },
     {
       "name": "PixelDraw",
@@ -90569,6 +90795,30 @@
       "summary": "Qwen/Qwen4-35B-A3Bをベースに、512件の事実想起を目的としたチェックポイントと9.74 MBの疎なn-gramパッチを配布。配布者は512件の正規質問で想起率100%、未見の言い換え質問で90.5%、一般能力保持テスト6/6、50件の選択的消去に0.25 msと報告している。100%想起の評価はn-g"
     },
     {
+      "name": "Muse Glimmer 1.5 30B GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/ggml-org/Muse-Glimmer-1.5-30B-GGUF",
+      "model": "ggml-org/Muse-Glimmer-1.5-30B-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での動作、必要メモリ、性能は未確認。自然言語の対応範囲と日本語対応は、このモデルカードでは確認できない。",
+      "downloads": 203115,
+      "likes": 15,
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/aiaicreate/status/2134932790110224549"
+      ],
+      "fetched_at": "2026-12-22T07:56:57.307505+00:00",
+      "path": "models/model-serving/ggml-org-muse-glimmer-1.5-30b-gguf.md",
+      "summary": "モデルカードは、テキスト入力に加えて画像・動画入力に対応し、テキストを出力するモデルとして説明している。llama.cppで画像・動画を扱うには同ページ記載の対応版が必要。"
+    },
+    {
       "name": "Muse Glimmer 1.5 30B GGUF（Unsloth配布）",
       "genre": "model-serving",
       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
@@ -95397,6 +95647,37 @@
       "summary": "READMEによると、ユーザー名で5,900サイトに対応し、既定ではトラフィック順位上位500サイトを検索する。全サイト検索、タグによる絞り込み、プロフィールページやサイトAPIからの情報抽出、発見したユーザー名等を使った再帰検索、結果のグラフ表示と各形式のレポート出力に対応する。任意のAI分析モードも記載されている。"
     },
     {
+      "name": "PhotoPrism",
+      "genre": "other",
+      "url": "https://github.com/photoprism/photoprism",
+      "repo": "photoprism/photoprism",
+      "license": "unknown",
+      "stars": 40564,
+      "language": "Go",
+      "created": "2018-01-27",
+      "updated": "2026-12-20",
+      "forks": 2353,
+      "open_issues": 481,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 426714,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の見えている範囲ではPhotoPrismが20件のどの項目に当たるか確認できない。READMEに写真編集、切り抜き、照明変更、RAW現像の機能説明は見当たらない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xclayo/status/2135013039644496187"
+      ],
+      "fetched_at": "2026-12-22T07:50:47.096753+00:00",
+      "path": "entries/other/photoprism-photoprism.md",
+      "summary": "写真・動画の閲覧、整理、共有、検索を行うセルフホストまたはクラウド利用向けアプリ。READMEでは、写真への自動ラベル付け、顔認識、Exif・XMP等のメタデータ取り込み、WebDAV接続も説明されている。"
+    },
+    {
       "repo": "p-e-w/heretic",
       "name": "Heretic",
       "genre": "other",
@@ -99919,6 +100200,37 @@
       "fetched_at": "2026-11-18T15:18:15.241774+00:00",
       "path": "entries/other/yaofanguk-video-subtitle-remover.md",
       "summary": "動画のハード字幕を除去し、字幕領域をAIベースのインペインティングで補完するソフトウェア。字幕の位置を指定した除去、位置指定なしで動画内テキストを自動除去、複数画像の透かし・テキスト除去に対応するとREADMEは説明しています。字幕抽出機能もあり、READMEではvideo-subtitle-extractorとの併用"
+    },
+    {
+      "name": "darktable",
+      "genre": "other",
+      "url": "https://github.com/darktable-org/darktable",
+      "repo": "darktable-org/darktable",
+      "license": "GPL-3.0",
+      "stars": 13737,
+      "language": "C",
+      "created": "2012-03-21",
+      "updated": "2026-12-22",
+      "forks": 1558,
+      "open_issues": 639,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1395600,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xclayo/status/2135013039644496187"
+      ],
+      "fetched_at": "2026-12-22T07:49:32.258817+00:00",
+      "path": "entries/other/darktable-org-darktable.md",
+      "summary": "写真をデータベースで管理し、拡大縮小できるライトテーブルで閲覧し、RAW画像を現像・補正してローカルまたはリモートストレージへ書き出せる。READMEはオブジェクトマスク、ノイズ除去、アップスケールなどの任意AI機能も記載している。"
     },
     {
       "name": "optimizerDuck",
@@ -107344,6 +107656,37 @@
       "fetched_at": "2026-11-23T21:17:46.187473+00:00",
       "path": "entries/other/tangerineturtle1-nx2navi.md",
       "summary": "READMEによると、Ocarina of TimeをWindows向けx86-64ネイティブアプリとしてビルドし、Vulkanレンダラーで動かすプロジェクト。最大240 fpsや無制限のフレームレート、ワイド画面、高解像度、DLSS/FSR、HDR、フレーム生成、入力リマップ、ゲームパッドのジャイロなどを記載している"
+    },
+    {
+      "name": "RawTherapee",
+      "genre": "other",
+      "url": "https://github.com/RawTherapee/RawTherapee",
+      "repo": "RawTherapee/RawTherapee",
+      "license": "GPL-3.0",
+      "stars": 4348,
+      "language": "C++",
+      "created": "2015-08-11",
+      "updated": "2026-11-29",
+      "forks": 443,
+      "open_issues": 1073,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 16,
+      "size_kb": 205585,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xclayo/status/2135013039644496187"
+      ],
+      "fetched_at": "2026-12-22T07:50:13.720267+00:00",
+      "path": "entries/other/rawtherapee-rawtherapee.md",
+      "summary": "公式READMEによると、幅広いデジタルカメラのRAWファイル、HDR DNG、JPEG・TIFF・PNGを処理できます。デモザイクと現像工程を細かく制御できます。"
     },
     {
       "name": "HypoMux",
@@ -131257,6 +131600,37 @@
       "summary": "公式READMEによると、Wikipediaの「Signs of AI writing」にある26の特徴を取り除く処理と、文をASD-STE100の「80%」相当に組み直す処理を組み合わせ、文章を読みやすく整える。既定のHumanize、Light、Strict STEのモードがある。READMEは、AI検出器を回避す"
     },
     {
+      "name": "Prompt Engineering and Agentic Software Development",
+      "genre": "prompt-design",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "repo": "O2eg/prompt-and-agent-engineering",
+      "license": "Apache-2.0",
+      "stars": 1283,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-20",
+      "forks": 14,
+      "open_issues": 1,
+      "commits_30d": 37,
+      "commit_cadence": "daily",
+      "commits_90d": 37,
+      "size_kb": 15102,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された教材の効果や比較方法は作者の説明であり、独立した実測結果としては確認していない。READMEに日本語版の記載はない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2134917871612661774"
+      ],
+      "fetched_at": "2026-12-22T07:58:44.615938+00:00",
+      "path": "entries/prompt-design/o2eg-prompt-and-agent-engineering.md",
+      "summary": "プロンプト設計、コーディングエージェント向けのプロジェクトルールやスキルの作成、タスク分割、テスト監査、独立レビュー、LLMアプリの品質評価について学ぶ教材。READMEでは、Codex CLI・Claude Code・Kimi Code CLI向けのスキル配置先と呼び出し例も案内している。"
+    },
+    {
       "name": "Awesome Muse Prompts",
       "genre": "prompt-design",
       "url": "https://github.com/museaigen/awesome-muse-prompts",
@@ -133009,6 +133383,37 @@
       "fetched_at": "2026-11-10T10:38:25Z",
       "path": "entries/prompt-other/nanako0129-sepia.md",
       "summary": "小説では物語構成から見直し、業務文書ではリリースノート、PRへの返信、障害の事後検証、技術記事などの用途別ルールを使う。"
+    },
+    {
+      "name": "fuckAIGC",
+      "genre": "prompt-other",
+      "url": "https://github.com/mengxizhuo/fuckAIGC",
+      "repo": "mengxizhuo/fuckAIGC",
+      "license": "MIT",
+      "stars": 140,
+      "language": "unknown",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "forks": 24,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 15,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された知網の検出結果と手法の効果は作者による報告で、独立に確認されていません。提示された入力にはREADMEのみが含まれ、参照されているprompt.md本文も確認できていないため、プロンプト全文と実用性・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135280526437290389"
+      ],
+      "fetched_at": "2026-12-22T08:03:10.489492+00:00",
+      "path": "entries/prompt-other/mengxizhuo-fuckaigc.md",
+      "summary": "READMEは、知網（CNKI）のAIGC検出を意識した文章改稿向けプロンプトの方針として、原文の文構造を保ちながら表現を変え、表や短い遷移文も処理対象にする方法を説明しています。検出率の数値はREADMEに記載された作者の報告です。"
     },
     {
       "type": "prompt",
