@@ -1,5 +1,5 @@
 {
-  "count": 5845,
+  "count": 5865,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -21657,6 +21657,37 @@
       "summary": "READMEによると、Hermes Agentのチャット、ストリーミング出力、添付、MCP、Skills、Memory、定期タスクをデスクトップ画面から操作できる。ローカル内核のインストール、更新、健康診断、ロールバックを提供する。"
     },
     {
+      "name": "open-yoki",
+      "genre": "agent-framework",
+      "url": "https://github.com/jacke-pp/open-yoki",
+      "repo": "jacke-pp/open-yoki",
+      "license": "MIT",
+      "stars": 1839,
+      "language": "JavaScript",
+      "created": "2026-10-28",
+      "updated": "2026-10-28",
+      "forks": 60,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 3905,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された配信機能、費用、動作条件は作者の説明であり、実機での動作や再現性は未確認。完全なサーバー構築手順として案内されているSETUP.mdは添付されていないため、その内容も未確認。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122611952098984344"
+      ],
+      "fetched_at": "2026-12-22T17:43:48.963025+00:00",
+      "path": "entries/agent-framework/jacke-pp-open-yoki.md",
+      "summary": "作者のREADMEによると、Node.js製のAIライブ配信システム。無頭Chromeで16:9の配信画面を描画し、ffmpegでRTMP配信する。チャット応答、音声、デジタルアバター、価格表示、自動配信スケジュールなどを備えると説明されている。Binance Square以外にもRTMP受信先へ配信できるとのこと。各"
+    },
+    {
       "name": "LangMem",
       "genre": "agent-framework",
       "url": "https://github.com/langchain-ai/langmem",
@@ -29149,6 +29180,24 @@
       ],
       "fetched_at": "2026-12-22T07:07:08.417547+00:00",
       "path": "articles/2026-12-18-author-ai.md"
+    },
+    {
+      "name": "AI文字起こし「Notta」一時サービス停止　「外部からの攻撃を検知」　再開見通し立たず",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004221/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事公開時点で顧客データへの影響とサービス再開の見通しは調査中と報じられている。記事内の説明はNottaの発表内容を伝えたもので、独立した技術検証ではない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135384335108968806"
+      ],
+      "fetched_at": "2026-12-22T17:48:00.630932+00:00",
+      "path": "articles/2026-12-21-author-ai-notta.md"
     },
     {
       "name": "AI時代にWindowsは必要なのか?　新OS「KORA」が描くコンピュータの未来",
@@ -38122,6 +38171,25 @@
       "path": "articles/2026-11-12-author-notion-fireworks-ai.md"
     },
     {
+      "name": "Now Hacked: 大丸鋲螺製作所のオンラインショップ情報漏えい記事",
+      "genre": "article",
+      "url": "https://now-hacked.com/en/incidents/76546",
+      "published": "2026-12-21",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "Now HackedのAboutページは、事故要約が報道内容から自動生成され、誤りや最新情報の欠落があり得るとして原記事の確認を促している。対象記事自体には関連報告が1件とあるが、その根拠記事へのリンクを本文から確認できなかった。 記事は二次情報の集約ページで、運営者の説明によると記事群をもとにAIが要約し、誤りや更新漏れがあり得る。今回、対象企業の公式発表ページは検索結果に見つかったが直接確認できていないため、記事記載の原因・漏えい項目などは企業の独立した発表内容として扱わない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135384335108968806"
+      ],
+      "fetched_at": "2026-12-22T17:48:54.378874+00:00",
+      "path": "articles/2026-12-21-author-now-hacked.md"
+    },
+    {
       "name": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
       "genre": "article",
       "url": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/",
@@ -43026,6 +43094,24 @@
       "path": "articles/2026-11-16-c624ad85-qwen4-max.md"
     },
     {
+      "name": "「くらさぽコネクト」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "genre": "article",
+      "url": "https://www.n-create.co.jp/pr/news/20261221_info/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "事案の詳細や漏えいした情報の範囲は、発表時点で対象顧客へ個別連絡するとされており、この記事では特定されていない。記事中の事実関係は日本情報クリエイトの公表内容であり、独立した調査で確認したものではない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135384335108968806"
+      ],
+      "fetched_at": "2026-12-22T17:47:08.522235+00:00",
+      "path": "articles/2026-12-21-author-2003811c.md"
+    },
+    {
       "name": "「どのAIに何を入れたっけ？」をもう探さない。原本1つの自分のSkillsを、Grok Bot・dots・ChatGPT・Claudeから自在に呼び出す方法",
       "genre": "article",
       "url": "https://x.com/i/article/2119227796903940096",
@@ -43761,6 +43847,24 @@
       ],
       "fetched_at": "2026-12-22T00:56:11.256747+00:00",
       "path": "articles/2026-12-19-author-ai-d17fcb19a3aaa2e5.md"
+    },
+    {
+      "name": "ファンケルECサイトの会員情報不正閲覧に関する朝日新聞記事",
+      "genre": "article",
+      "url": "https://news.yahoo.co.jp/articles/f9df055ab057a11d4b7e8631521395a9dc2349b5",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "指定されたYahoo!ニュースURLはrobots.txtにより取得できず、記事本文の直接確認はできなかった。朝日新聞の同記事公開ページで確認できたのは見出しと冒頭部分まで。ログイン機構の弱点やID・パスワードを使わない閲覧という具体的な説明は報道内容であり、ファンケルの公表資料では手口の詳細は開示されていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135384335108968806"
+      ],
+      "fetched_at": "2026-12-22T17:46:41.055326+00:00",
+      "path": "articles/2026-12-21-author-ec.md"
     },
     {
       "name": "フロン排出抑制法の見直しと冷媒回収・点検工具の紹介",
@@ -52407,6 +52511,37 @@
       "type": "repo",
       "path": "entries/coding-agent/oh-my-mermaid-oh-my-mermaid.md",
       "summary": "AI エージェントにコードベースを読ませ、**アーキテクチャ図**を Mermaid で書かせる。エージェント側では /omm-scan を呼ぶ。"
+    },
+    {
+      "name": "ShipSwift",
+      "genre": "coding-agent",
+      "url": "https://github.com/signerlabs/ShipSwift",
+      "repo": "signerlabs/ShipSwift",
+      "license": "MIT",
+      "stars": 3305,
+      "language": "Swift",
+      "created": "2025-12-15",
+      "updated": "2026-11-12",
+      "forks": 189,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 41840,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135306207393132822"
+      ],
+      "fetched_at": "2026-12-22T17:38:12.473010+00:00",
+      "path": "entries/coding-agent/signerlabs-shipswift.md",
+      "summary": "READMEでは、SwiftUIのアニメーション、チャート、UIコンポーネントなどをAIコーディングツールから利用する方法を案内している。作者は、AIにコンポーネントやスキル、コンテキストを提供しアプリ開発に使えると説明している。品質や実用性は独立に確認されていない。"
     },
     {
       "name": "OhMyGame",
@@ -79080,6 +79215,37 @@
       "summary": "Webブラウザー上で、プラグインなしに3D地球儀や2D地図を表示するJavaScriptライブラリ。WebGLによるハードウェア加速グラフィックスを使い、動的データの可視化に対応する。Cesium ionまたは他のソースから3D Tilesなどの標準形式データをストリーミングできる。"
     },
     {
+      "name": "Galaxy",
+      "genre": "link-asset",
+      "url": "https://github.com/uiverse-io/galaxy",
+      "repo": "uiverse-io/galaxy",
+      "stars": 15721,
+      "forks": 1095,
+      "open_issues": 16,
+      "size_kb": 5373,
+      "language": "HTML",
+      "created": "2023-10-01",
+      "updated": "2024-09-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135239681390592237"
+      ],
+      "fetched_at": "2026-12-22T17:40:27.109510+00:00",
+      "path": "entries/link-asset/uiverse-io-galaxy.md",
+      "summary": "公式READMEによると、Uiverse.io上で共有されたUI要素を集めたアーカイブです。要素の検索や見た目の確認はUiverse.ioが推奨されています。"
+    },
+    {
       "name": "City Map Poster Generator",
       "genre": "link-asset",
       "url": "https://github.com/originalankur/maptoposter",
@@ -86935,6 +87101,35 @@
       "fetched_at": "2026-12-20T19:32:04.110296+00:00",
       "path": "entries/mcp-server/robotmcp-ros-mcp-server.md",
       "summary": "公式READMEによると、MCPクライアントからROSロボットのトピックをpublish・subscribeし、サービスやアクションを呼び出し、パラメータ設定、センサーデータ取得、状態監視を行う構成です。READMEは、利用可能なトピック・サービス・アクションと型をLLMが発見できること、既存のロボットソースコードを変"
+    },
+    {
+      "name": "interior.dev",
+      "genre": "mcp-server",
+      "url": "https://github.com/ddoemonn/interior",
+      "repo": "ddoemonn/interior",
+      "license": "MIT",
+      "stars": 1304,
+      "language": "TypeScript",
+      "created": "2026-07-30",
+      "updated": "2026-12-21",
+      "forks": 63,
+      "open_issues": 4,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 34,
+      "size_kb": 1965,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/awe0_io/status/2135239681390592237"
+      ],
+      "fetched_at": "2026-12-22T17:40:59.998475+00:00",
+      "path": "entries/mcp-server/ddoemonn-interior.md",
+      "summary": "React向けのマイクロインタラクション部品を提供する。READMEによると、各部品は動作を担うheadless hookと、hookを使ったスタイル付きコンポーネントで構成され、スタイル付き部分は置き換えられる。Claude Code、Codex、Cursor、VS Code向けの利用案内もある。動作や使い勝手に関す"
     },
     {
       "name": "OpenAI MCP Extensions",
@@ -99023,6 +99218,31 @@
       "summary": "Hugging Faceのモデル一覧では、30BのImage-Text-to-Textモデルとして掲載されています。個別リポジトリの説明本文は取得できなかったため、具体的な機能や利用手順は未確認です。"
     },
     {
+      "name": "Muse-Glimmer-1.5-30B-assistant EXL3 4.0 bpw mixed",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/aktor-lab/Muse-Glimmer-1.5-30B-assistant-EXL3-4.0bpw-mixed",
+      "model": "aktor-lab/Muse-Glimmer-1.5-30B-assistant-EXL3-4.0bpw-mixed",
+      "license": "apache-2.0",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "モデルカード表示に「config.json: quantization_config.bits must be an int」という設定解析警告がある。カード記載のファイルや手順が実行可能かは確認していない。 tauと速度は配布者が記載した32プロンプトの評価結果で、独立測定ではない。ドメイン別tauの集計方法はカードに記載されていない。必要GPU・メモリ・OSなどの実行要件は確認できない。",
+      "downloads": 491,
+      "likes": 0,
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135361450415698007"
+      ],
+      "fetched_at": "2026-12-22T17:49:26Z",
+      "path": "models/model-serving/aktor-lab-muse-glimmer-1.5-30b-assistant-exl3-4.0bpw-mixed.md",
+      "summary": "Muse-Glimmer-1.5-30B-assistant向けのEXL3形式DFlash-2ドラフター。カードは混合量子化をk/v=6、fc+q/o=5、up=4、gate/down=3.5（実効3.99 bpw）と説明し、ExLlamaV3での利用を案内している。tauや生成速度の数値は配布者による評価報告。"
+    },
+    {
       "name": "Muse-Spark-Open-816B-A42B-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/unsloth/Muse-Spark-Open-816B-A42B-GGUF",
@@ -105200,6 +105420,37 @@
       "fetched_at": "2026-12-13T03:42:16.516017+00:00",
       "path": "entries/other/ml-explore-mlx.md",
       "summary": "Apple silicon向けの機械学習用配列フレームワークです。READMEではPython APIのほか、C++、C、Swift API、関数変換、自動微分、自動ベクトル化、遅延計算、動的な計算グラフ、CPU/GPUでの実行、共有メモリを使ったデバイス間の配列利用を挙げています。関連例としてTransformer言"
+    },
+    {
+      "name": "Hover.css",
+      "genre": "other",
+      "url": "https://github.com/IanLunn/Hover",
+      "repo": "IanLunn/Hover",
+      "license": "unknown",
+      "stars": 29413,
+      "language": "SCSS",
+      "created": "2014-01-02",
+      "updated": "2023-10-28",
+      "forks": 5569,
+      "open_issues": 49,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 994,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "測定データでライセンスはunknown。READMEのライセンス節の内容も提示された資料では確認できないため、利用条件は要確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135239681390592237"
+      ],
+      "fetched_at": "2026-12-22T17:42:12.648532+00:00",
+      "path": "entries/other/ianlunn-hover.md",
+      "summary": "リンク、ボタン、ロゴ、SVG、画像などにCSS3のホバー効果を適用できる。CSS・Sass・LESS版がある。READMEによると、効果を自分のスタイルシートへコピーするか、Hover.cssのスタイルシートを参照して使う。"
     },
     {
       "name": "react-spring",
@@ -114701,6 +114952,37 @@
       "summary": "動画フレームをGIFアニメーションに変換するCLIツール。PNGフレームの入力にも対応し、Cライブラリとして他のアプリから利用できる。幅・高さや品質設定を調整できる。"
     },
     {
+      "name": "Open SwiftUI Animations",
+      "genre": "other",
+      "url": "https://github.com/amosgyamfi/open-swiftui-animations",
+      "repo": "amosgyamfi/open-swiftui-animations",
+      "license": "Unlicense",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに掲載されたコード例の実用性・再現性は独立に確認していない。",
+      "stars": 5710,
+      "forks": 299,
+      "open_issues": 20,
+      "size_kb": 170648,
+      "language": "Swift",
+      "created": "2019-06-11",
+      "updated": "2026-08-14",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135306207393132822"
+      ],
+      "fetched_at": "2026-12-22T17:37:21.415786+00:00",
+      "path": "entries/other/amosgyamfi-open-swiftui-animations.md",
+      "summary": "SwiftUIのアニメーション例を参照できる。READMEには、Liquid Glassの形状変形、文字入力・消去風アニメーション、ブックマーク操作、形状のマスクやクリップ、指定した支点を中心とする2D回転、花火、画像生成ローダーなどが掲載されている。"
+    },
+    {
       "name": "OpenCat",
       "genre": "other",
       "url": "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
@@ -116121,6 +116403,37 @@
       "summary": "医用画像内の対象をバウンディングボックスで指定し、セグメンテーションを実行する。コマンドライン、Jupyter Notebook、GUIの利用方法を案内している。"
     },
     {
+      "name": "Pow",
+      "genre": "other",
+      "url": "https://github.com/EmergeTools/Pow",
+      "repo": "EmergeTools/Pow",
+      "license": "MIT",
+      "language": "Swift",
+      "created": "2022-07-25",
+      "updated": "2026-04-13",
+      "forks": 203,
+      "open_issues": 20,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 26294,
+      "archived": false,
+      "stars": 4445,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135306207393132822"
+      ],
+      "fetched_at": "2026-12-22T17:38:00.084633+00:00",
+      "path": "entries/other/emergetools-pow.md",
+      "summary": "SwiftUIの画面遷移エフェクトと、値の変更時に視覚・触覚効果を起こすChange Effectsを提供する。READMEには、スプレー、ハプティックフィードバック、ジャンプ、ピング、ライズ、シェイク、シャイン、スピンなどが記載されている。"
+    },
+    {
       "name": "Homedroid",
       "genre": "other",
       "url": "https://github.com/sudiptacmd/homedroid",
@@ -117171,6 +117484,37 @@
       "fetched_at": "2026-12-16T02:46:35.925960+00:00",
       "path": "entries/other/palemoky-chinese-poetry-api.md",
       "summary": "READMEによると、唐詩・宋詞・元曲など近40万首を収録する中国古詩詞APIサービス。REST、GraphQL、MCPを提供し、全文・タイトル・本文・作者検索、作者・朝代・体裁による分類、ランダム取得、簡体字と繁体字の切替に対応すると説明されている。意味検索はオプションで、ベクトルファイルと埋め込みAPIが必要。"
+    },
+    {
+      "name": "HeroUI Native",
+      "genre": "other",
+      "url": "https://github.com/heroui-inc/heroui-native",
+      "repo": "heroui-inc/heroui-native",
+      "license": "Apache-2.0",
+      "stars": 3738,
+      "language": "TypeScript",
+      "created": "2025-06-03",
+      "updated": "2026-12-20",
+      "forks": 156,
+      "open_issues": 51,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 82,
+      "size_kb": 27385,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135306207393132822"
+      ],
+      "fetched_at": "2026-12-22T17:35:30.134394+00:00",
+      "path": "entries/other/heroui-inc-heroui-native.md",
+      "summary": "公式READMEはHeroUI Nativeを「Beautiful, fast and modern React Native UI library」と説明しています。コンポーネントとそのバリエーションをプレビューアプリで確認できると案内しています。"
     },
     {
       "name": "Unitree RL GYM",
@@ -122245,6 +122589,37 @@
       "summary": "音声、画像、ハイパーテキスト、スクリプトによる動作を含むインタラクティブ文書を作成・共有できる。Web版は単体のHTMLファイルとして配布される。Liltはデッキの作成・検査・変更や、Web-Deckerで実行できるHTML文書へのパッケージ化に使える。"
     },
     {
+      "name": "react-rewards",
+      "genre": "other",
+      "url": "https://github.com/thedevelobear/react-rewards",
+      "repo": "thedevelobear/react-rewards",
+      "license": "MIT",
+      "stars": 1689,
+      "language": "TypeScript",
+      "created": "2018-11-12",
+      "updated": "2026-11-03",
+      "forks": 60,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 6618,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135239681390592237"
+      ],
+      "fetched_at": "2026-12-22T17:41:30.074200+00:00",
+      "path": "entries/other/thedevelobear-react-rewards.md",
+      "summary": "Reactアプリに紙吹雪、絵文字、風船、花火、星のポップなどのマイクロインタラクションを追加できる。READMEではWebGL2描画とCanvas 2Dへのフォールバック、フレームレート非依存、動きを抑える設定への配慮を説明している。"
+    },
+    {
       "name": "Atrium Desktop",
       "genre": "other",
       "url": "https://github.com/wynter-yaxley/atrium-desktop",
@@ -122737,6 +123112,37 @@
       "fetched_at": "2026-12-20T07:35:06.716173+00:00",
       "path": "entries/other/litu54-devops-interview-guide.md",
       "summary": "READMEによると、DevOps、SRE、Cloud系の面接経験151件を85社分収録しています。Kubernetes、Docker、Terraform、AWS/Azure/GCP、CI/CD、Ansible、Linux、スクリプト、SREの基礎などの話題を含みます。企業名やフォルダから記録を探せます。"
+    },
+    {
+      "name": "Reacticx",
+      "genre": "other",
+      "url": "https://github.com/rit3zh/reacticx",
+      "repo": "rit3zh/reacticx",
+      "license": "unknown",
+      "stars": 1552,
+      "language": "TypeScript",
+      "created": "2025-04-26",
+      "updated": "2026-09-25",
+      "forks": 106,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 952399,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135306207393132822"
+      ],
+      "fetched_at": "2026-12-22T17:35:31.043486+00:00",
+      "path": "entries/other/rit3zh-reacticx.md",
+      "summary": "公式READMEによると、React Native向けコンポーネントをプロジェクトにコピーして編集できます。READMEは163個のコンポーネントがあり、シェーダーやテキスト効果、マイクロインタラクション、チャート、画面などを含むと説明しています。また、CLIのlist、info、diff、removeで一覧表示、詳細"
     },
     {
       "repo": "undefined-ui/second-brain-os",
@@ -123731,6 +124137,37 @@
       "summary": "ベクトル・クォータニオン・行列、図形と空間クエリ、幾何アルゴリズム、アニメーション用のイージングとスプリング、シード付き乱数、ノイズ、色変換、逆運動学のAPIを提供する。READMEでは、呼び出し側が用意した配列に結果を書き込むデータ指向の関数として説明されている。"
     },
     {
+      "name": "React Awesome Button",
+      "genre": "other",
+      "url": "https://github.com/rcaferati/react-awesome-button",
+      "repo": "rcaferati/react-awesome-button",
+      "stars": 1344,
+      "forks": 133,
+      "open_issues": 9,
+      "size_kb": 12764,
+      "language": "TypeScript",
+      "created": "2017-04-23",
+      "updated": "2026-07-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135239681390592237"
+      ],
+      "fetched_at": "2026-12-22T17:42:05.413629+00:00",
+      "path": "entries/other/rcaferati-react-awesome-button.md",
+      "summary": "公式READMEによると、React向けのアニメーション付きボタン、進捗フロー用ラッパー、ソーシャル共有用ラッパーを提供します。テーマCSS、サイズ変更アニメーション、アイコン表示、リンク動作なども説明されています。"
+    },
+    {
       "name": "考公脑库 · Obsidian 端",
       "genre": "other",
       "url": "https://github.com/ERRRC/kaogongzhentizhengliu",
@@ -124687,6 +125124,37 @@
       "fetched_at": "2026-12-22T14:34:45.434842+00:00",
       "path": "entries/other/arianrhodsandlot-retroassembly.md",
       "summary": "READMEによると、ブラウザーでレトロゲームを遊び、ROMのコレクションを表紙付きで管理できる。セーブの同期と再開、一部のエミュレーターでの巻き戻し、キーボード・ゲームパッド・画面上のコントローラーによる操作に対応する。"
+    },
+    {
+      "name": "SmoothUI",
+      "genre": "other",
+      "url": "https://github.com/educlopez/smoothui",
+      "repo": "educlopez/smoothui",
+      "license": "MIT",
+      "language": "TypeScript",
+      "created": "2024-07-03",
+      "updated": "2026-12-21",
+      "archived": false,
+      "open_issues": 1,
+      "size_kb": 203418,
+      "commit_cadence": "daily",
+      "stars": 1157,
+      "forks": 73,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135239681390592237"
+      ],
+      "fetched_at": "2026-12-22T17:41:04.732861+00:00",
+      "path": "entries/other/educlopez-smoothui.md",
+      "summary": "React、Tailwind CSS、Motionで作られた、アニメーション付きUIコンポーネント集です。READMEは、レスポンシブ対応、ライト・ダークテーマ、カスタマイズ、TypeScript対応などを特徴として説明しています。"
     },
     {
       "name": "Editkin",
@@ -126337,6 +126805,37 @@
       "fetched_at": "2026-12-21T13:02:22.780682+00:00",
       "path": "entries/other/xuliang2024-lowb.md",
       "summary": "作者の説明では、AIサブスクリプションやAPI中継サービスの価格・在庫・保証条件の比較、価格履歴と中継站の稼働状況の閲覧ができる。CLIから商品検索、候補比較、中継站一覧の取得も行える。"
+    },
+    {
+      "name": "Voltra",
+      "genre": "other",
+      "url": "https://github.com/callstackincubator/voltra",
+      "repo": "callstackincubator/voltra",
+      "stars": 877,
+      "forks": 53,
+      "open_issues": 47,
+      "size_kb": 17106,
+      "language": "TypeScript",
+      "created": "2025-12-01",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 31,
+      "commits_90d": 72,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135306207393132822"
+      ],
+      "fetched_at": "2026-12-22T17:38:00.791476+00:00",
+      "path": "entries/other/callstackincubator-voltra.md",
+      "summary": "React NativeのJSXから、iOSのLive Activities・Dynamic IslandレイアウトとAndroidのホーム画面ウィジェットを作成する。READMEはSwift/KotlinやXcode・Android StudioのUI作業なしで作成できると説明している。React Nativeのst"
     },
     {
       "name": "DDNet",
@@ -128776,6 +129275,37 @@
       "last_release_at": "2026-10-06",
       "path": "entries/other/goodseafly-how-to-make-work-pay.md",
       "summary": "READMEによると、職場の採用、契約、賃金、休暇、社会保険、労災、退職、解雇などについて、576件の提案を検索・閲覧できます。オンライン検索ページにはキーワード、章、証拠レベル、コストによる絞り込みがあり、オフライン版も案内されています。"
+    },
+    {
+      "name": "Magnetic Buttons",
+      "genre": "other",
+      "url": "https://github.com/codrops/MagneticButtons",
+      "repo": "codrops/MagneticButtons",
+      "license": "MIT",
+      "stars": 486,
+      "language": "JavaScript",
+      "created": "2020-08-05",
+      "updated": "2021-02-24",
+      "forks": 87,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 499,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135239681390592237"
+      ],
+      "fetched_at": "2026-12-22T17:41:28.531807+00:00",
+      "path": "entries/other/codrops-magneticbuttons.md",
+      "summary": "READMEでは、磁石のような動きをするボタンとホバーアニメーションのセットと説明されています。"
     },
     {
       "name": "Dojo",
@@ -142874,6 +143404,37 @@
       "fetched_at": "2026-11-13T00:12:59.137522+00:00",
       "path": "entries/prompt-design/ricommunity-tap.md",
       "summary": "攻撃側LLMがtree-of-thought reasoningで攻撃プロンプトを生成し、評価側LLMが不適切な候補を枝刈りして対象LLMの応答を評価する、ブラックボックス型の自動jailbreak手法。READMEは実験でGPT-4やGPT-4-Turboを含むモデルに対し、少数のクエリで80%超のプロンプトがjai"
+    },
+    {
+      "name": "Animation Handbook",
+      "genre": "prompt-design",
+      "url": "https://github.com/matinmonshizadeh/animation-handbook",
+      "repo": "matinmonshizadeh/animation-handbook",
+      "license": "MIT",
+      "stars": 243,
+      "language": "HTML",
+      "created": "2026-05-19",
+      "updated": "2026-12-22",
+      "forks": 20,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 34926,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2135239681390592237"
+      ],
+      "fetched_at": "2026-12-22T17:41:53.727637+00:00",
+      "path": "entries/prompt-design/matinmonshizadeh-animation-handbook.md",
+      "summary": "公式READMEによると、176種類のWebアニメーション技法をライブデモで確認でき、多くのページで速度や方向などの設定を変更できます。設定を含むAIアシスタント向けプロンプトをコピーでき、各技法のフォルダには仕組み、重要な値、実装上の注意点を説明するREADMEがあります。これらはREADMEの説明であり、個別環境で"
     },
     {
       "name": "pi-better",
