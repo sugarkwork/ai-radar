@@ -1,5 +1,5 @@
 {
-  "count": 5988,
+  "count": 5999,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -22703,6 +22703,35 @@
       "summary": "READMEでは、AIエージェントにウォレットを持たせ、ブロックチェーン上で支払い、商品・サービスの購入、投資戦略、資産のトークン化、金融情報の取得などを行うためのツールキットと説明されている。200以上のツールと複数のチェーン、ウォレット、エージェントフレームワークへの対応を掲げている。"
     },
     {
+      "name": "Pi Agent 原理与实现：从零到一实现一个 AI Agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/cellinlab/how-pi-agent-works",
+      "repo": "cellinlab/how-pi-agent-works",
+      "license": "MIT",
+      "stars": 1013,
+      "language": "unknown",
+      "created": "2026-05-26",
+      "updated": "2026-05-26",
+      "forks": 91,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 544,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/JamesX_ai/status/2122626563292160335"
+      ],
+      "fetched_at": "2026-12-22T20:54:47.697366+00:00",
+      "path": "entries/agent-framework/cellinlab-how-pi-agent-works.md",
+      "summary": "READMEによると、Pi AgentのAgent Loop、メッセージ、ストリーミングイベント、ツール呼び出し、セッションツリー、コンテキスト圧縮を解説します。4つのTypeScriptデモで最小ループからツール、セッション、圧縮へ段階的に進み、React + Node.js + TypeScriptによる教学版Ag"
+    },
+    {
       "name": "RustXNG",
       "genre": "agent-framework",
       "url": "https://github.com/sahenjp/RustXNG",
@@ -26317,6 +26346,37 @@
       "summary": "AIエージェントの状態やタスクをピクセルアートのオフィスで表示する。READMEではPaperclip、Claude Code、Codex CLI、Gemini CLIへの対応と、JSONフィード経由で他のツールを接続できることを説明している。待機中のエージェントへの応答やチャット、タスク・失敗した実行の表示、通知、テ"
     },
     {
+      "name": "Root Agent — Grok Bot skill framework",
+      "genre": "agent-framework",
+      "url": "https://github.com/MrBekoX/root-agent-skill-framework",
+      "repo": "MrBekoX/root-agent-skill-framework",
+      "license": "MIT",
+      "stars": 57,
+      "forks": 15,
+      "open_issues": 1,
+      "size_kb": 669,
+      "language": "Python",
+      "created": "2026-09-13",
+      "updated": "2026-12-14",
+      "archived": false,
+      "commits_30d": 4,
+      "commits_90d": 50,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、ソース検証とローカルツールテストは通過しているが、ライブのGrok Bot動作と共有リンク先の設定が現行ソース版に対応するかは未検証。記載された構成や機能の実用性・再現性も独立確認されていない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122628693847634010"
+      ],
+      "fetched_at": "2026-12-22T21:01:53.211613+00:00",
+      "path": "entries/agent-framework/mrbekox-root-agent-skill-framework.md",
+      "summary": "READMEの説明では、Root Agentはユーザーの単一窓口となり、依頼の明確化、作業規模に応じたBot構成の選択・作成、適切な担当への委任、成果物の確認と根拠を添えた報告を担う。調査・コーディング・コンテンツ制作・分析などの実作業は専門Botが担当する設計。"
+    },
+    {
       "name": "crit",
       "genre": "agent-framework",
       "url": "https://github.com/crit-labs/crit",
@@ -27409,6 +27469,35 @@
       "summary": "READMEによると、Codex主導の制御プレーンと専門ワーカーのチーム、共有メッセージバス、タスクボード、成果物交換、調停を備える複数エージェント調整ランタイム。fast、default、deepのYAML動作プロファイルを切り替えられ、max_threads=6の上限内で適応的にfan-outする構成を掲げている。"
     },
     {
+      "name": "grok-senpai",
+      "genre": "agent-framework",
+      "url": "https://github.com/kengggg/grok-senpai",
+      "repo": "kengggg/grok-senpai",
+      "stars": 1,
+      "forks": 1,
+      "open_issues": 3,
+      "size_kb": 3127,
+      "language": "Shell",
+      "created": "2026-07-18",
+      "updated": "2026-08-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122628693847634010"
+      ],
+      "fetched_at": "2026-12-22T21:04:53.994593+00:00",
+      "path": "entries/agent-framework/kengggg-grok-senpai.md",
+      "summary": "READMEによると、Grok Buildを既定のオーケストレーターとして、Claude CodeとCodex CLIのワーカーに作業を割り当てるマルチエージェント用テンプレート。Task Packet、Result Packet、Review Packetを使い、実装後に別モデルのレビューと人間の承認を行う構成を説明"
+    },
+    {
       "type": "link",
       "name": "Billable Hours Bot",
       "genre": "agent-framework",
@@ -28329,6 +28418,24 @@
       "path": "articles/2026-02-15-author-2026-x.md"
     },
     {
+      "name": "21 篇 X 运营好文推荐：从起号、内容创作到增长复盘",
+      "genre": "article",
+      "url": "https://x.com/i/article/2120091731236630528",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は他の創作者の経験や分析を紹介する読み物リストです。掲載される成長数値やアルゴリズム判断は各原作者の共有・分析として記載され、一般的な再現性や効果は確認されていません。記事自身も高浏览量は方法の適合性や結果を保証しないと明記しています。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/JamesX_ai/status/2122626563292160335"
+      ],
+      "fetched_at": "2026-12-22T20:53:51.444144+00:00",
+      "path": "articles/2026-11-10-author-21-x.md"
+    },
+    {
       "name": "360°-JEPA: Latent Prediction Is All You Need",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.22573",
@@ -28692,6 +28799,25 @@
       ],
       "fetched_at": "2026-12-21T16:11:23.443514+00:00",
       "path": "articles/2026-12-02-author-ai-model-releases-december-2026-live-tracker.md"
+    },
+    {
+      "name": "AI VFX制作向け8ツール構成の紹介",
+      "genre": "article",
+      "url": "https://x.com/ai_logician/status/2122644827364020374",
+      "published": "2026-11-17",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "具体的な構成案はあるが、費用・納期の大きな効果主張に検証条件や独立資料がなく、完全な手順は本文外のDM提供として案内されている。 23歳の技術者が約1万4千ドル相当の案件を26時間で完成させたこと、構成費用が約4,900ドルであること、従来4週間の工程を自動化できることは投稿者の主張であり、独立した裏付けは確認できない。投稿が案内する完全なセットアップ・ワークフローは本文中に掲載されておらず、DM誘導の先の内容も確認できない。実用性と再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_logician/status/2122644827364020374"
+      ],
+      "fetched_at": "2026-12-22T20:58:26.208101+00:00",
+      "path": "articles/2026-11-17-author-ai-vfx-8.md"
     },
     {
       "name": "AI coding agents can rack up $35,000 in GitHub Actions bills with no cap",
@@ -36626,6 +36752,24 @@
       ],
       "fetched_at": "2026-12-22T01:27:02.308028+00:00",
       "path": "articles/2026-12-15-author-keycloak-26.8.3-released.md"
+    },
+    {
+      "name": "Kimi K3.2 FlashのAIベンチマーク比較とトークン消費",
+      "genre": "article",
+      "url": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Moonshotは記事公開時点でAPI提供とモデルウェイト公開を今後数週間以内の予定としており、実際の提供状況・利用条件は記事から確認できない。出力トークン料金の試算は入力・キャッシュ料金を含まず、記事も全体のタスク単位コストは未確定としている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135220629347483991"
+      ],
+      "fetched_at": "2026-12-22T20:50:49.969613+00:00",
+      "path": "articles/2026-12-22-author-kimi-k3.2-flash-ai.md"
     },
     {
       "name": "Kimi-K3.1-Proの翻訳をQwen3.8-27Bに蒸留し、ラオ語を学習させる方法",
@@ -46827,6 +46971,24 @@
       ],
       "fetched_at": "2026-12-20T14:10:03.211462+00:00",
       "path": "articles/2026-11-18-author-ai-96-nvidia-ceo-gpu.md"
+    },
+    {
+      "name": "用 Codex 与 Glasser 整理 AI 视频实战资料库",
+      "genre": "article",
+      "url": "https://x.com/cellinlab/status/2122172143568028068",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "检索数量、筛选结果及整理成资料库的效果均为作者自述，未独立核实；帖子未提供完整的逐步操作说明或可复现配置。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/JamesX_ai/status/2122626563292160335"
+      ],
+      "fetched_at": "2026-12-22T20:53:51.444144+00:00",
+      "path": "articles/2026-11-16-author-codex-glasser-ai.md"
     },
     {
       "name": "用 YouArt Desktop 复刻 YouTube 短视频：作者的制作流程与体验",
@@ -80414,6 +80576,24 @@
       "path": "articles/2026-11-09-https-x.com-i-article-2118242706573135872.md"
     },
     {
+      "name": "我用 17 张生活照，做了一套可复用的真人 IP 母版",
+      "genre": "image-gen",
+      "url": "https://x.com/cellinlab/status/2098403015334220251",
+      "published": "2026-09-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の大部分は購読者向けで、公開範囲では手順の全体を確認できない。記事中の方法や再現性は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/JamesX_ai/status/2122626563292160335"
+      ],
+      "fetched_at": "2026-12-22T20:50:52.039105+00:00",
+      "path": "articles/2026-09-11-author-17-ip.md"
+    },
+    {
       "name": "生成AI研究室(231) Kandinsky ImageSR 2.0 Flash",
       "genre": "image-gen",
       "url": "https://x.com/Phantom_202601/status/2134424128669225310",
@@ -82701,6 +82881,37 @@
       "signup_required": false,
       "path": "links/link-asset/aicameramovements-com.md",
       "summary": "AI 動画の「カメラが止まって見える」問題を、動きの名前と定型プロンプトで解決する。動きの違いを並べて比較してから選べる。"
+    },
+    {
+      "name": "Awesome Grok Bot",
+      "genre": "link-asset",
+      "url": "https://github.com/dimpurr/awesome-grok-bot-zeropoint",
+      "repo": "dimpurr/awesome-grok-bot-zeropoint",
+      "license": "unknown",
+      "stars": 0,
+      "language": "unknown",
+      "created": "2026-10-06",
+      "updated": "2026-10-06",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 738,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンスバッジはCC BY 4.0と記載する一方、GitHub APIのライセンス値はunknown。適用されるライセンスは確認できていない。READMEが述べる掲載項目の検証状況は独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122628693847634010"
+      ],
+      "fetched_at": "2026-12-22T21:04:23.108680+00:00",
+      "path": "entries/link-asset/dimpurr-awesome-grok-bot-zeropoint.md",
+      "summary": "Grok Bot向けのskills、plugins、MCPサーバーやセルフホスト型の代替ツールをまとめたコミュニティディレクトリ。READMEにはカタログの機械可読版としてCATALOG.md、catalog.csv、plugins.json、llms.txtが案内されている。"
     },
     {
       "name": "Cold Email (marketingskills)",
@@ -146428,6 +146639,37 @@
       "summary": "READMEに記載された構築仕様では、所有者1人と7つの役割別AI席によるグループチャットアプリを作る。席ごとの固定ペルソナ、タスク要約、グループ間の作業と共有メモリ、チャットの柔軟な会話モードを指定している。モデル接続については、各席がアプリ内蔵モデルを使い、ゲートウェイ設定は保存のみとする仕様や、保存済みゲートウェ"
     },
     {
+      "name": "Awesome Grok Bot Templates",
+      "genre": "prompt-design",
+      "url": "https://github.com/lroolle/awesome-grokbot-templates",
+      "repo": "lroolle/awesome-grokbot-templates",
+      "license": "unknown",
+      "stars": 33,
+      "language": "Python",
+      "created": "2026-09-04",
+      "updated": "2026-09-04",
+      "forks": 10,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 21,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは2026-09-03時点のスナップショットで、公式xAIのランキングではない。インストール数は非公開で、掲載項目の機能説明や品質は独立確認されていない。追加前にテンプレートを確認するようREADMEも案内している。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122628693847634010"
+      ],
+      "fetched_at": "2026-12-22T21:00:29.347385+00:00",
+      "path": "entries/prompt-design/lroolle-awesome-grokbot-templates.md",
+      "summary": "Grok Botに追加できる公開テンプレートを、エンジニアリング、リサーチ、営業、コンテンツなどの用途別に紹介するコミュニティ一覧。READMEによると、テンプレートはBotのidentity、description、skills、routines、requested toolsをまとめた公開レシピ。"
+    },
+    {
       "repo": "tommy0103/better-readme-skill",
       "name": "better-readme",
       "genre": "prompt-design",
@@ -153713,6 +153955,37 @@
       "fetched_at": "2026-11-24T02:36:19.585606+00:00",
       "path": "entries/tts-audio/maai-kyoto-maai-synth.md",
       "summary": "LLMで二者の会話シナリオと台本を作成し、発話ごとに音声合成した後、MaAIで発話開始時刻や相づちを配置して、話者別チャンネルのステレオ音声と時間情報付き書き起こしを生成する。READMEは、生成物を全二重音声対話モデルの学習データに直接利用できると説明している。"
+    },
+    {
+      "name": "muse-talk",
+      "genre": "tts-audio",
+      "url": "https://github.com/nyosegawa/muse-talk",
+      "repo": "nyosegawa/muse-talk",
+      "license": "Apache-2.0",
+      "stars": 18,
+      "language": "TypeScript",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 1351,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された手順の実用性と再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2135378572349153721"
+      ],
+      "fetched_at": "2026-12-22T20:55:30.796874+00:00",
+      "path": "entries/tts-audio/nyosegawa-muse-talk.md",
+      "summary": "Museのスペース用テンプレートと、スペースを組み立てるエージェント向け手順書を提供します。Museのエージェントがキャラクターとして返事を書き、文ごとに感情を付けます。音声はirodori-cpuで生成し、準備が間に合わない文は予備のchibi-ttsで読み上げます。顔アイコンは基準画像からMuseの画像生成で作成し"
     },
     {
       "type": "repo",
