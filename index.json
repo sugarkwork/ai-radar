@@ -1,5 +1,5 @@
 {
-  "count": 6007,
+  "count": 6027,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18834,6 +18834,37 @@
       "summary": "公式READMEによると、Claude Code、OpenAI Codex、Gemini CLIなどのターミナル型エージェントCLIをそれぞれのターミナルプロセスとして実行し、エージェント間のメッセージ振り分け、メールボックス、共有メモリ、タスク割り当てを行うデスクトップアプリ。READMEはエージェントの作業状況を2"
     },
     {
+      "name": "Oh Story",
+      "genre": "agent-framework",
+      "url": "https://github.com/zenstory-ai/oh-story",
+      "repo": "zenstory-ai/oh-story",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README に示された実行例や機能の実用性・再現性は独立に確認していません。",
+      "stars": 9680,
+      "forks": 1344,
+      "open_issues": 3,
+      "size_kb": 18770,
+      "language": "JavaScript",
+      "created": "2026-04-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 36,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:31:33.113920+00:00",
+      "path": "entries/agent-framework/zenstory-ai-oh-story.md",
+      "summary": "公式 README は、長編・短編小説の執筆向けに、題材調査、作品分析、構成・本文執筆、文章の修正、表紙画像生成などを扱う14個の skill を案内しています。ファイルシステムに設定・大綱・本文・追跡情報を保存する設計や、複数のプログラミング Agent への対応も説明されています。機能説明は README の記載で"
+    },
+    {
       "name": "Rakazo",
       "genre": "agent-framework",
       "url": "https://github.com/elie222/rakazo",
@@ -22496,6 +22527,37 @@
       "summary": "公式READMEによると、NOCAはデスクトップアプリ、ブラウザ、ターミナルを対象にAIエージェントの実験を行うためのツールキット。CLIから複数のVMとエージェント用サンドボックスを管理し、タスクの開始・監視を行う。エージェントは計画、ツール実行、結果評価を担う役割で構成され、計画と実行に異なるOpenAI互換エンド"
     },
     {
+      "name": "Marketing Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/kostja94/marketing-skills",
+      "repo": "kostja94/marketing-skills",
+      "license": "MIT",
+      "stars": 1205,
+      "language": "Python",
+      "created": "2026-02-26",
+      "updated": "2026-12-12",
+      "forks": 172,
+      "open_issues": 9,
+      "commits_30d": 37,
+      "commit_cadence": "daily",
+      "commits_90d": 55,
+      "size_kb": 1726,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿が紹介するMuse向けの10カテゴリや各ツールの機能は、READMEでは確認できない。Museとの互換性も不明。本文にはREADMEで確認できる範囲のみ記載。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:30:52.114781+00:00",
+      "path": "entries/agent-framework/kostja94-marketing-skills.md",
+      "summary": "AIエージェント向けの再利用可能なマーケティング・SEOワークフローを提供する。READMEでは、SEO、リサーチ、コンテンツ、各種チャネル、有料広告、ローンチ、商業戦略、プラットフォームなどを対象としている。"
+    },
+    {
       "name": "Reformed Agent",
       "genre": "agent-framework",
       "url": "https://github.com/yungSNAT/reformed-agent",
@@ -22637,6 +22699,35 @@
       "last_release_at": "2026-11-22",
       "path": "entries/agent-framework/omdsh-dev-dsh-browser.md",
       "summary": "DSHのブラウザ操作を補助するdsh-browser。10選ではPlaywrightより高速と紹介。"
+    },
+    {
+      "name": "x-reader",
+      "genre": "agent-framework",
+      "url": "https://github.com/runesleo/x-reader",
+      "repo": "runesleo/x-reader",
+      "license": "MIT",
+      "stars": 1042,
+      "language": "Python",
+      "created": "2026-02-22",
+      "updated": "2026-12-15",
+      "forks": 102,
+      "open_issues": 4,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 40,
+      "size_kb": 1070,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:29:54.944664+00:00",
+      "path": "entries/agent-framework/runesleo-x-reader.md",
+      "summary": "X/Twitter、一般Web記事、YouTube、Bilibili、ポッドキャスト、WeChat、Xiaohongshu、Telegram、RSSなどを読み、下流の調査・要約・自動化向けにソース内容を構造化する。取得できた投稿本文と添付メディアなどの証拠状態を分け、不足があれば明示する。"
     },
     {
       "name": "Swamp",
@@ -23223,6 +23314,37 @@
       "fetched_at": "2026-12-21T11:54:06.223099+00:00",
       "path": "entries/agent-framework/autonomous-ai-physical-ai.md",
       "summary": "READMEによれば、ロボットのセンサー・音声・関節をプログラムから扱い、AIエージェントと接続できる。Python、JavaScript、CLIを利用でき、仮想LampをMirrorで表示できる。"
+    },
+    {
+      "name": "Social Media Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/social-media-skills/skills",
+      "repo": "social-media-skills/skills",
+      "license": "MIT",
+      "language": "Shell",
+      "created": "2026-07-16",
+      "updated": "2026-10-15",
+      "forks": 123,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1680,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿に列挙された各ツールと本リポジトリの収録内容が一致するかは、添付READMEから確認できない。READMEにある機能・効果の説明は配布者の記述であり、独立した動作確認ではない。",
+      "stars": 653,
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:30:32.557027+00:00",
+      "path": "entries/agent-framework/social-media-skills-skills.md",
+      "summary": "READMEは、ソーシャルメディア運用向けの106スキルを14トピックで提供すると説明している。戦略、計画、文章作成、動画、デザイン、成長支援、コミュニティ、分析などを扱い、スキル間で作業をつなぐ構成としている。これらは配布者による説明で、個別機能の独立検証は確認できない。"
     },
     {
       "name": "ccteam",
@@ -44260,6 +44382,24 @@
       "path": "articles/2026-12-18-author-you-can-now-enter-pins-and-api-keys-in-a-secure-form.md"
     },
     {
+      "name": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "genre": "article",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された手順や機能の実用性・再現性は独立に確認していません。Cloudflareは両バインディングをopen betaと説明しています。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/masahirochaen/status/2135163923271987586"
+      ],
+      "fetched_at": "2026-12-22T21:20:59.276645+00:00",
+      "path": "articles/2026-12-16-author-you-can-t-leak-an-oidc-token-your-worker-never-sees-oidc-bindings-for-workers.md"
+    },
+    {
       "name": "Your AI coworker is getting faster",
       "genre": "article",
       "url": "https://www.theneurondaily.com/p/your-ai-coworker-is-getting-faster",
@@ -49550,6 +49690,37 @@
       "summary": "開発チームやコミュニティが公開するスキルを探せる。READMEには、例えばフロントエンド設計や生成アートのスキルが掲載されている。"
     },
     {
+      "name": "Claude SEO",
+      "genre": "coding-agent",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "repo": "AgriciDaniel/claude-seo",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "監査結果や検索順位などの効果は独立検証していません。READMEの「10 to 15 minutes」や検索順位・AI検索での引用に関する説明は作者の主張です。",
+      "stars": 36599,
+      "forks": 4794,
+      "open_issues": 56,
+      "size_kb": 11776,
+      "language": "Python",
+      "created": "2026-02-07",
+      "updated": "2026-12-16",
+      "archived": false,
+      "commits_30d": 83,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:31:02.622121+00:00",
+      "path": "entries/coding-agent/agricidaniel-claude-seo.md",
+      "summary": "READMEによると、Claude Code内でWebサイトのSEO監査を行うプラグインです。クロール可能性、インデックス、サイトマップ、robots.txt、リダイレクト、ページ速度、Core Web Vitals、コンテンツ品質、Schema.org、AI検索、ローカルSEO、ECサイトSEOを扱うと説明されていま"
+    },
+    {
       "name": "Continue",
       "genre": "coding-agent",
       "url": "https://github.com/continuedev/continue",
@@ -51744,6 +51915,37 @@
       "fetched_at": "2026-11-28T22:41:11.604856+00:00",
       "path": "entries/coding-agent/lee-xeo-claude-cage.md",
       "summary": "READMEによると、Claude CodeやClaude DesktopをDebian 13環境で動かし、ターミナル、ブラウザー、エディターを同じワークベンチで使えます。プロジェクトフォルダーを共有し、ネットワークやプロキシを管理できます。MCPプラグインを通じたホスト機能の利用、複数Claude Codeアカウント"
+    },
+    {
+      "name": "Research Paper Writing Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/Master-cai/Research-Paper-Writing-Skills",
+      "repo": "Master-cai/Research-Paper-Writing-Skills",
+      "stars": 9182,
+      "forks": 426,
+      "open_issues": 2,
+      "size_kb": 40,
+      "language": "unknown",
+      "created": "2026-03-05",
+      "updated": "2026-06-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:31:33.266542+00:00",
+      "path": "entries/coding-agent/master-cai-research-paper-writing-skills.md",
+      "summary": "READMEでは、Abstract・Introduction・Method・Experiments・Conclusionの下書きや書き直し、段落の流れと節構成の改善、主張と根拠の対応確認、査読者の視点での投稿前セルフレビューに使えると説明されています。これらはREADMEに記載された用途であり、独立した効果測定ではあり"
     },
     {
       "name": "Agentic Inbox",
@@ -56069,6 +56271,37 @@
       "summary": "READMEによると、Claude Codeのツール呼び出し、モデル処理、フック、スキルなどを、チャット横のリアルタイム地図として表示するプラグイン。ファイル、シェル、ネットワーク、ブラウザー、エージェント等の操作が対応するステーションに表示され、エラーや拒否は赤く示される。READMEはローカルで動作し、情報を外部送"
     },
     {
+      "name": "x-research",
+      "genre": "coding-agent",
+      "url": "https://github.com/rohunvora/x-research-skill",
+      "repo": "rohunvora/x-research-skill",
+      "license": "unknown",
+      "stars": 1256,
+      "language": "TypeScript",
+      "created": "2026-02-08",
+      "updated": "2026-02-19",
+      "forks": 114,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 68,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの料金・費用見積もりは2026年2月時点の説明であり、現在の料金やアカウント条件は独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135232109740761309"
+      ],
+      "fetched_at": "2026-12-22T21:23:33.047087+00:00",
+      "path": "entries/coding-agent/rohunvora-x-research-skill.md",
+      "summary": "READMEによると、X APIをCLIから利用して投稿検索、スレッド・単一投稿・プロフィールの取得、アカウントのウォッチリスト監視を行う。検索結果の並べ替え、期間や反応数による絞り込み、JSON・Markdown出力、検索結果の保存に対応すると説明されている。これらはREADME上の機能説明で、独立した動作検証はして"
+    },
+    {
       "name": "Artideck（旧称 Ryugi）",
       "genre": "coding-agent",
       "url": "https://github.com/Innei/artideck",
@@ -57135,6 +57368,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/charlie947-motion-graphics-skills.md",
       "summary": "READMEでは、ブランド設定、制作 brief の作成、参考動画の分析、プロモーション動画・解説動画・チャート・3Dタイトルなどの制作、リール用書き出しを行う15個のスキルを案内している。Claude Code と Codex での利用方法も記載されている。"
+    },
+    {
+      "name": "Self Media Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/yanhua1010/self-media-content-workflow",
+      "repo": "yanhua1010/self-media-content-workflow",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明と導入手順はリポジトリ作者のREADME記載。こちらではインストールや実運用を確認しておらず、実用性・再現性は未確認。",
+      "stars": 790,
+      "forks": 120,
+      "open_issues": 2,
+      "size_kb": 8640,
+      "language": "JavaScript",
+      "created": "2026-07-22",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 19,
+      "commits_90d": 42,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:30:21.534989+00:00",
+      "path": "entries/coding-agent/yanhua1010-self-media-content-workflow.md",
+      "summary": "READMEによると、企画・戦略・トレンド調査・プラットフォーム別コピー・短尺動画・分析・納品・投稿支援を扱う、ツール非依存のエージェントスキル集。承認ゲートを設け、既定では下書きや投稿パッケージを作成し、自動投稿はしないと説明されている。これは作者の説明で、独立した動作確認ではない。"
     },
     {
       "name": "Tokenfold",
@@ -75657,6 +75921,37 @@
       "summary": "公式READMEは、長い連続画像でキャラクターの一貫性を保つ画像生成と、条件画像間の動きを予測する動画生成を説明している。漫画生成コードとGradioデモのソースコードは公開済みと記載されている一方、動画生成モデルのソースコードと事前学習済み重みは未公開とされている。効果の説明は開発者によるもので、独立した実測結果では"
     },
     {
+      "name": "GPT Image · Prompt gallery + skills + CLI",
+      "genre": "image-gen",
+      "url": "https://github.com/wuyoscar/GPT-Image2-Skill",
+      "repo": "wuyoscar/GPT-Image2-Skill",
+      "license": "MIT",
+      "stars": 6402,
+      "language": "Python",
+      "created": "2026-04-22",
+      "updated": "2026-12-15",
+      "forks": 503,
+      "open_issues": 4,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 21,
+      "size_kb": 562986,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:28:25.644591+00:00",
+      "path": "entries/image-gen/wuyoscar-gpt-image2-skill.md",
+      "summary": "READMEによると、191件のプロンプト例を31カテゴリに収録したギャラリー、2つのAgent Skills、CLIを提供する。gpt-imageで画像生成を依頼すると、ギャラリーから近い例を探して主題に合わせて調整する。参照画像からプロンプトを作るget-prompt-from-imageも案内されている。READ"
+    },
+    {
       "name": "chaiNNer",
       "genre": "image-gen",
       "url": "https://github.com/chaiNNer-org/chaiNNer",
@@ -85166,6 +85461,27 @@
       "path": "articles/2026-12-11-author-pietro-schirano-linea-gt.md"
     },
     {
+      "name": "Refero Styles",
+      "genre": "link-inspiration",
+      "url": "https://styles.refero.design",
+      "pricing": "unknown",
+      "pricing_detail": "確認した公式トップページに料金条件の記載なし。不明。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サイトはBetaと表示。2,000+件はサイトの自己申告で実数未確認。掲載スタイルはReferoが生成した記録で、公式ブランドガイドではない。投稿者が述べるデザイン品質や価格差を埋める効果は確認できない。料金は公式ページに明記がなく不明。登録要否についても公式ページに明示的な説明はない。",
+      "type": "link",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135326229888639274"
+      ],
+      "fetched_at": "2026-12-22T21:19:57Z",
+      "path": "links/link-inspiration/styles.refero.design-refero-styles.md",
+      "summary": "実在するプロダクトサイトのデザインを参考にし、AIコーディングツール等で使えるDESIGN.md形式のスタイル情報を探すためのサイト。"
+    },
+    {
       "type": "link",
       "name": "Ripplix",
       "genre": "link-inspiration",
@@ -86529,6 +86845,25 @@
       "summary": "購入不要の懸賞・プレゼント企画を見つけ、応募先へのリンクを提示するGrok Botテンプレート。"
     },
     {
+      "name": "Gamma",
+      "genre": "link-service",
+      "url": "https://gamma.app/",
+      "pricing": "freemium",
+      "pricing_detail": "公式料金ページではFreeは$0、登録時に400 credits、プロンプトごと最大10枚。無料プランには月次クレジットの更新がないとヘルプセンターに記載。Plusは月払い$9、年払いは年額$108。価格・枠は2026-12-22確認。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2135229341428830239"
+      ],
+      "fetched_at": "2026-12-22T21:27:47Z",
+      "path": "links/link-service/gamma.app-gamma.md",
+      "summary": "AIを使ってプレゼンテーションを作成するウェブサービス。ドキュメント、ウェブページ、ソーシャル投稿なども作成できると公式サイトは案内している。"
+    },
+    {
       "name": "Google Antigravity — Get started",
       "genre": "link-service",
       "url": "https://antigravity.google/docs/getting-started/",
@@ -86954,6 +87289,25 @@
       "fetched_at": "2026-12-04T00:32:45Z",
       "path": "links/link-service/x.ai-new-hire-buddy.md",
       "summary": "チーム内の資料や過去の会話を参照し、新メンバーが業務上の質問を確認するためのGrok Bot。"
+    },
+    {
+      "name": "Otter.ai",
+      "genre": "link-service",
+      "url": "https://otter.ai/",
+      "pricing": "freemium",
+      "pricing_detail": "Basicは無料で月300分まで文字起こし可能。1会話30分まで、音声・動画ファイルの取り込みは1ユーザーにつき生涯3件まで。Pro等の有料プランもある。公式料金ページ・ヘルプ記事を2026-12-22確認。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2135229341428830239"
+      ],
+      "fetched_at": "2026-12-22T21:28:11Z",
+      "path": "links/link-service/otter.ai-otter.ai.md",
+      "summary": "会議や録音の内容を文字起こしし、会議メモや要約を作成するサービス。"
     },
     {
       "name": "Paper Animation",
@@ -90971,6 +91325,35 @@
       "fetched_at": "2026-12-22T17:33:03.386416+00:00",
       "path": "entries/mcp-server/ttiimmaacc-cinema4d-mcp.md",
       "summary": "READMEでは、Cinema 4DをClaudeに接続し、シーン情報の取得、オブジェクト作成・変更、カメラや照明、マテリアル、MoGraph、物理、レンダリングなどを操作するツールを提供すると説明されています。これはREADME記載の機能説明であり、独立した動作確認ではありません。"
+    },
+    {
+      "name": "MakeMyClip Editor",
+      "genre": "mcp-server",
+      "url": "https://github.com/MakeMyClip/editor",
+      "repo": "MakeMyClip/editor",
+      "license": "MIT",
+      "stars": 136,
+      "language": "TypeScript",
+      "created": "2026-05-26",
+      "updated": "2026-12-22",
+      "forks": 39,
+      "open_issues": 10,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8420,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:29:37.998859+00:00",
+      "path": "entries/mcp-server/makemyclip-editor.md",
+      "summary": "READMEでは、動画の無音区間や繰り返したテイクの編集、ローカル音声認識による文字起こし、字幕作成、縦横比の変更、動画書き出しなどを説明しています。Claude Codeのskill、MCP server、CLI、ブラウザーUIから利用できます。READMEによる機能説明であり、ここでは実機での動作を確認していません"
     },
     {
       "name": "LokalBot",
@@ -105076,6 +105459,37 @@
       "fetched_at": "2026-11-14T20:10:32.337669+00:00",
       "path": "entries/other/jingyaogong-minimind.md",
       "summary": "READMEでは、Dense・MoEモデルの構造、Tokenizer、事前学習、SFT、LoRA、RLHF/RLAIF、Tool Use、Agentic RL、蒸留などのコードと学習手順を提供すると説明しています。評価用コード、OpenAI API互換サーバー、StreamlitチャットUIも記載されています。"
+    },
+    {
+      "name": "TrendRadar",
+      "genre": "other",
+      "url": "https://github.com/sansan0/TrendRadar",
+      "repo": "sansan0/TrendRadar",
+      "license": "GPL-3.0",
+      "stars": 64658,
+      "language": "TypeScript",
+      "created": "2025-04-28",
+      "updated": "2026-12-18",
+      "forks": 25009,
+      "open_issues": 37,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 59,
+      "size_kb": 37400,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:30:01.999604+00:00",
+      "path": "entries/other/sansan0-trendradar.md",
+      "summary": "公式READMEはTrendRadarをホットトピック支援ツールとして紹介し、ニュース・情報を確認して関心のある内容に絞る用途を掲げています。"
     },
     {
       "repo": "karpathy/nanoGPT",
@@ -126959,6 +127373,35 @@
       "summary": "ルーム・DM・スレッドでのリアルタイムチャット、最大250 MBのファイル共有、検索、最大50人の音声・ビデオ・画面共有ハドルに対応するとREADMEに記載されています。Slack互換のincoming webhookで既存の通知ボットを接続でき、任意のAIエージェントやMCPサーバーも設定できます。"
     },
     {
+      "name": "nCine",
+      "genre": "other",
+      "url": "https://github.com/nCine/nCine",
+      "repo": "nCine/nCine",
+      "license": "MIT",
+      "stars": 1358,
+      "language": "C++",
+      "created": "2019-05-28",
+      "updated": "2026-12-12",
+      "forks": 85,
+      "open_issues": 1,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 5016,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2122645937726128158"
+      ],
+      "fetched_at": "2026-12-22T21:33:58.155867+00:00",
+      "path": "entries/other/ncine-ncine.md",
+      "summary": "C++11製のクロスプラットフォーム2Dゲームエンジン。Luaによるスクリプト利用も可能。公式READMEは対応プラットフォームとしてWindows、macOS、Linux、Android、Emscriptenを挙げている。Dear ImGuiとNuklearも依存関係に含まれる。"
+    },
+    {
       "name": "PyBot",
       "genre": "other",
       "url": "https://github.com/huggingface/pybot",
@@ -131656,6 +132099,37 @@
       "fetched_at": "2026-11-27T22:12:40.565843+00:00",
       "path": "entries/other/paulirish-chrome-capture.md",
       "summary": "Chromeのタブを最大2160p、60〜120fpsでAV1形式のMP4に録画できるとREADMEは説明しています。タブ音声も録音できます。CLIのほか、Playwright Page、Puppeteer Page、CDP sessionを受け取るAPIと、Playwright test fixtureが記載されてい"
+    },
+    {
+      "name": "Video Fetcher to Markdown",
+      "genre": "other",
+      "url": "https://github.com/JimmySadek/video-fetcher-to-markdown",
+      "repo": "JimmySadek/video-fetcher-to-markdown",
+      "license": "MIT",
+      "stars": 562,
+      "language": "Python",
+      "created": "2026-03-04",
+      "updated": "2026-12-07",
+      "forks": 51,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 3927,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Instagram、TikTok、X、Vimeo、Facebook、字幕のないYouTube動画、ローカルファイルなどの文字起こしにはWhisper等が必要とREADMEにありますが、個別サイトや実行環境ごとの利用条件・実用性はこの資料だけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:28:42.670852+00:00",
+      "path": "entries/other/jimmysadek-video-fetcher-to-markdown.md",
+      "summary": "READMEによると、動画リンクから文字起こし、投稿者情報、説明、チャプター、言語、出典情報を含むMarkdownノートを作成します。字幕が取得できるYouTube動画ではメディアをダウンロードせず字幕を取得し、画面上の情報が必要な場合は別スクリプトでフレームを抽出できます。Instagram、TikTok、X、Vim"
     },
     {
       "name": "说吧！ (SayIt)",
@@ -145290,6 +145764,37 @@
       "summary": "Obsidian向けのMinimalテーマ。"
     },
     {
+      "name": "Seedance 2.0 Prompt Writing Skills",
+      "genre": "prompt-design",
+      "url": "https://github.com/dexhunter/seedance2-skill",
+      "repo": "dexhunter/seedance2-skill",
+      "license": "MIT",
+      "stars": 4691,
+      "language": "unknown",
+      "created": "2026-02-11",
+      "updated": "2026-09-19",
+      "forks": 400,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2059,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:26:26.003823+00:00",
+      "path": "entries/prompt-design/dexhunter-seedance2-skill.md",
+      "summary": "公式READMEによると、ByteDanceの動画生成モデルJimeng Seedance 2.0向けに、入力制約、@参照構文、カメラ用語、プロンプト構成パターンを扱い、広告・ドラマ・MV・教育コンテンツなどのテンプレートを提供する。これはプロンプト作成ガイドの説明であり、動画生成の品質や効果を独立に確認したものではな"
+    },
+    {
       "name": "Make Interfaces Feel Better",
       "genre": "prompt-design",
       "url": "https://github.com/jakubkrehel/make-interfaces-feel-better",
@@ -145612,6 +146117,37 @@
       "summary": "公開GitHubリポジトリのメタデータ、ルートのファイルツリー（深さ1）、READMEを使い、Cursor、Claude Code、Codexなどに入力する想定の短い会話調プロンプトを1つ生成する。READMEでは、GitHub URLまたはowner/repo形式をホーム画面に入力する方法と、/owner/repo形"
     },
     {
+      "name": "Nano Banana Pro Prompts Recommend Skill",
+      "genre": "prompt-design",
+      "url": "https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill",
+      "repo": "YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill",
+      "license": "unknown",
+      "stars": 1956,
+      "language": "TypeScript",
+      "created": "2026-01-21",
+      "updated": "2026-11-28",
+      "forks": 210,
+      "open_issues": 5,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 513986,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはMITライセンスを表示していますが、取得済み資料にLICENSE本文がなく、ライセンス条件は確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:29:38.412956+00:00",
+      "path": "entries/prompt-design/youmind-openlab-nano-banana-pro-prompts-recommend-skill.md",
+      "summary": "READMEによると、Nano Banana Pro（READMEではGemini画像生成モデルと説明）向けのプロンプトライブラリから用途に合う候補を検索・推薦し、必要に応じて利用者の文章や台本に合わせてプロンプトを調整するAIエージェントスキルです。READMEは、最大3件の推薦に英語のプロンプト、翻訳された説明、サ"
+    },
+    {
       "name": "Female Portrait Prompt Director Skill",
       "genre": "prompt-design",
       "url": "https://github.com/liyue-aigc/female-portrait-director",
@@ -145856,6 +146392,37 @@
       "fetched_at": "2026-12-13T01:23:45.038747+00:00",
       "path": "entries/prompt-design/lalipa2003-arch-jailbreakhub.md",
       "summary": "LLMの安全性やフィルターを調査するためのプロンプト、プロンプトインジェクションの手法、文脈の枠付けやソーシャルエンジニアリングのパターンを集めた資料。READMEは、収録物の一部が管理者作成で、一部はRedditやDiscordなどから集めたものと説明している。"
+    },
+    {
+      "name": "Visual Skills",
+      "genre": "prompt-design",
+      "url": "https://github.com/smixs/visual-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応する自然言語、実際の生成品質・再現性はREADMEから確認できない。READMEの優位性や生成結果に関する評価は作者の主張で、独立検証されていない。",
+      "repo": "smixs/visual-skills",
+      "stars": 993,
+      "forks": 125,
+      "open_issues": 5,
+      "size_kb": 1238,
+      "language": "Python",
+      "created": "2026-04-26",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "CC-BY-4.0",
+      "commits_30d": 5,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2135247713151439026"
+      ],
+      "fetched_at": "2026-12-22T21:27:36.743996+00:00",
+      "path": "entries/prompt-design/smixs-visual-skills.md",
+      "summary": "READMEによると、video Skillは映像生成プロンプトを監督・脚本・編集の観点から作成し、image Skillはアートディレクターの観点から画像プロンプトを作成する。どちらもタスクに合うモデルを選び、そのモデル向けの構文を使ったコピー可能なプロンプトを返すと説明されている。READMEは「strongest"
     },
     {
       "name": "AI Visual Prompt Cookbook",
