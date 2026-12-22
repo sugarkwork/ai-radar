@@ -1,5 +1,5 @@
 {
-  "count": 5531,
+  "count": 5533,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -25216,6 +25216,37 @@
       "summary": "Claude と GPT のスタッフを従業員として選び、チャットで作業を依頼できます。チームリードによる作業分割、重要な操作の承認、変更ファイルの取り消し、完了報告、Androidアプリからの承認・チャットに対応するとREADMEに記載されています。"
     },
     {
+      "name": "AgentSafeEvo",
+      "genre": "agent-framework",
+      "url": "https://github.com/lalalamdbf/AgentSafeEvo",
+      "repo": "lalalamdbf/AgentSafeEvo",
+      "license": "MIT",
+      "stars": 38,
+      "language": "Python",
+      "created": "2026-10-12",
+      "updated": "2026-12-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 23595,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2134177913541173340"
+      ],
+      "fetched_at": "2026-12-22T12:03:42.346564+00:00",
+      "path": "entries/agent-framework/lalalamdbf-agentsafeevo.md",
+      "summary": "READMEでは、複数ターンのツール操作を通じて攻撃者と防御者を共同進化させる強化学習フレームワークと説明されています。攻撃者がタスク、ツール定義、模擬環境観測を構成し、防御者は悪意ある内容に抵抗しながら正当な要件を満たすよう学習します。直接・間接プロンプトインジェクション、ツール説明への注入、誤情報、有害なツール実行"
+    },
+    {
       "name": "Grok Bot shopping",
       "genre": "agent-framework",
       "url": "https://github.com/steve228uk/grok-bot-shopping",
@@ -28068,6 +28099,24 @@
       ],
       "fetched_at": "2026-12-22T07:09:50.618314+00:00",
       "path": "articles/2026-10-28-author-agent-skills-how-to-write-one-skill.md-that-works-across-agents.md"
+    },
+    {
+      "name": "AgentSafeEvo: Adversarial Co-Evolution for LLM Agent Safety",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.19422",
+      "published": "2026-10-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。論文の手法・実験結果は著者らの報告であり、こちらでは再実行・独立検証していない。実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2134177913541173340"
+      ],
+      "fetched_at": "2026-12-22T12:03:48.933952+00:00",
+      "path": "articles/2026-10-14-author-agentsafeevo-adversarial-co-evolution-for-llm-agent-safety.md"
     },
     {
       "name": "Agentes para pentest de caja negra: experiencia con Strix",
