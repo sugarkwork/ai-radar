@@ -1,5 +1,5 @@
 {
-  "count": 5746,
+  "count": 5763,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -29223,6 +29223,22 @@
       "path": "articles/2009-10-07-author-adapter-pattern-tutorial.md"
     },
     {
+      "name": "Adaptive Entropy-Sparing for Efficient Reasoning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.11901",
+      "published": "2026-11-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2134119780353184038"
+      ],
+      "fetched_at": "2026-12-22T15:04:11.541714+00:00",
+      "path": "articles/2026-11-09-author-adaptive-entropy-sparing-for-efficient-reasoning.md"
+    },
+    {
       "name": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
       "genre": "article",
       "url": "https://deploymentsafety.openai.com/gpt-ada",
@@ -29363,6 +29379,22 @@
       ],
       "fetched_at": "2026-12-08T00:48:50.063392+00:00",
       "path": "articles/2026-11-12-author-agentes-para-pentest-de-caja-negra-experiencia-con-strix.md"
+    },
+    {
+      "name": "Agentic Large Language Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.13455",
+      "published": "2026-10-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2134101912496599091"
+      ],
+      "fetched_at": "2026-12-22T14:57:24.570409+00:00",
+      "path": "articles/2026-10-09-author-agentic-large-language-models.md"
     },
     {
       "name": "Agents Are Software: Introducing the Next Chapter of Redis Iris",
@@ -29658,6 +29690,25 @@
       ],
       "fetched_at": "2026-12-21T07:49:55.592744+00:00",
       "path": "articles/2026-11-09-author-anthropic-launches-claude-fable-5.2-and-mythos-5.2.md"
+    },
+    {
+      "name": "Anthropic is working on a system to prove AI models’ identity",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
+      "published": "2026-11-03",
+      "author": "Russell Brandom",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "FlashProveは研究プロトタイプ。軽量なのは主に検証側で、証明生成には大きな計算資源が必要。記事が紹介する初期版と現行READMEでは検証方式が異なる。実用性・再現性は独立に確認していない（unverified）。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/tetumemo/status/2134114014846390432"
+      ],
+      "fetched_at": "2026-12-22T15:03:16.331991+00:00",
+      "path": "articles/2026-11-03-russell-brandom-anthropic-is-working-on-a-system-to-prove-ai-models-identity.md"
     },
     {
       "name": "Anthropic’s IPO Is Said to Be Multiple Times Oversubscribed",
@@ -34235,6 +34286,22 @@
       "path": "articles/2026-11-23-author-how-uber-evals-1-million-agent-skill-invocations-a-month.md"
     },
     {
+      "name": "How We Built Hologram: Our Most Powerful Way to Connect",
+      "genre": "article",
+      "url": "https://www.meta.com/en-gb/blog/introducing-hologram-most-powerful-way-connect-using-meta-ray-ban-display/",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tokufxug/status/2134103996587786340"
+      ],
+      "fetched_at": "2026-12-22T14:58:32.001496+00:00",
+      "path": "articles/2026-12-18-author-how-we-built-hologram-our-most-powerful-way-to-connect.md"
+    },
+    {
       "name": "How a deepfake of Marco Rubio exposed the alarming ease of AI voice scams",
       "genre": "article",
       "url": "https://fortune.com/2025/07/10/deepfake-marco-rubio-ai-voice-scams/",
@@ -36823,6 +36890,22 @@
       "path": "articles/2026-11-11-author-minimax-h3-image-bringing-4k-image-generation-into-the-10-second-era.md"
     },
     {
+      "name": "MiniMax H3で全身動画の顔を保つための設定と補正",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/comfyui/comments/1ynt9x3/how_are_you_guys_getting_clean_fullbody_shots/",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2134101748067541287"
+      ],
+      "fetched_at": "2026-12-22T15:00:02.244087+00:00",
+      "path": "articles/2026-12-18-author-minimax-h3.md"
+    },
+    {
       "name": "MiniMax H3の脹脛表現を調整する中間調プロンプトと見下ろしカメラの検証",
       "genre": "article",
       "url": "https://make-profit.net/2026/11/07/genai-lab-60-minimax-h3-calf-debate-conclusion-midtone-prompt-high-camera/",
@@ -37738,6 +37821,24 @@
       ],
       "fetched_at": "2026-12-21T21:02:11.327311+00:00",
       "path": "articles/2026-11-15-author-oakland-workers-bargained-for-ai-protections.md"
+    },
+    {
+      "name": "Old photo restorers compared: which one keeps the real face? (ComfyUI)",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1ynlv9o/old_photo_restorers_compared_which_one_keeps_the/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。比較結果は作者の報告。実用性・再現性は未確認。顔の一致スコアの測定条件や統計的な一般性は十分に確認できない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/aiaicreate/status/2134101881089827157"
+      ],
+      "fetched_at": "2026-12-22T15:00:04.209705+00:00",
+      "path": "articles/2026-12-18-author-old-photo-restorers-compared-which-one-keeps-the-real-face-comfyui.md"
     },
     {
       "name": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q",
@@ -66057,6 +66158,37 @@
       "summary": "公式READMEによると、generate-verify-refine方式の証明探索ハーネスをDockerイメージとして提供し、IMO-2026問題を実行して submission.csv を出力します。実行時に外部採点器は呼び出しません。"
     },
     {
+      "name": "Adaptive Entropy-Sparing for Efficient Reasoning",
+      "genre": "eval",
+      "url": "https://github.com/MobiusDai/AES",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは不明。推論・評価の実機動作と効率改善の再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "MobiusDai/AES",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 887,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2134119780353184038"
+      ],
+      "fetched_at": "2026-12-22T15:04:14.230255+00:00",
+      "path": "entries/eval/mobiusdai-aes.md",
+      "summary": "AES-1.5Bによる推論とAES-7Bなどのチェックポイントを使った数学ベンチマーク評価の手順を提供する。READMEによると、AESはGRPO学習時に正解応答のうち最短のものを基準にし、長い正解応答の超過部分にある高エントロピートークンを選択的にペナルティ対象とする。"
+    },
+    {
       "name": "OpenImageQC",
       "genre": "eval",
       "url": "https://github.com/nobodyexists66/OpenImageQC",
@@ -93644,6 +93776,35 @@
       "summary": "Muse Glimmer 1.5 30B INT4とDFlash2 drafter向けにllama.cppを拡張する。Web UIとOpenAI互換APIを提供する。作者の公開プロンプト測定では生成速度は全体で192 tokens/s、stockは113 tokens/s。高速経路はq8_0キャッシュ向けで、同時リクエ"
     },
     {
+      "name": "Caldera",
+      "genre": "model-serving",
+      "url": "https://github.com/yassinsolim/caldera",
+      "repo": "yassinsolim/caldera",
+      "stars": 36,
+      "forks": 3,
+      "open_issues": 8,
+      "size_kb": 13432,
+      "language": "C++",
+      "created": "2026-12-14",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2134107023931527663"
+      ],
+      "fetched_at": "2026-12-22T14:50:26.424798+00:00",
+      "path": "entries/model-serving/yassinsolim-caldera.md",
+      "summary": "READMEによると、AMD ROCm/HIPでLLMを推論し、OpenAI互換APIと内蔵WebチャットUIを提供する。画像・動画入力に対応し、HIPでの動画フレームデコードにはCPU側のFFmpegを使う。性能表は作者による測定報告。"
+    },
+    {
       "name": "ESPA",
       "genre": "model-serving",
       "url": "https://github.com/DAGroup-PKU/ESPA",
@@ -97077,6 +97238,30 @@
       "fetched_at": "2026-12-15T08:22:37.558126+00:00",
       "path": "models/model-serving/unsloth-minimax-m3.1-flash-gguf.md",
       "summary": "MiniMaxのM3.1-FlashをGGUF形式で量子化したモデル。モデルカードは、テキスト・画像・動画を入力しテキストを出力するマルチモーダルMoEモデルと説明している。llama.cppでローカルのOpenAI互換サーバーを起動する手順も掲載されている。"
+    },
+    {
+      "name": "Mistral 5 Nano Basalt",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
+      "model": "jesdga/Mistral-5-Nano-Basalt",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある16GB VRAM構成とエキスパート約47GBという内訳は、確認した公式ガイドの5060 Ti単独測定では明記されていない。速度は配布者の測定値で、構成や出力内容に依存する。",
+      "downloads": 734675,
+      "likes": 326,
+      "created": "2026-12-17",
+      "updated": "2026-12-19",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2134119656097198350"
+      ],
+      "fetched_at": "2026-12-22T15:01:48Z",
+      "path": "models/model-serving/jesdga-mistral-5-nano-basalt.md",
+      "summary": "配布元によると、95BパラメータのMistral 5 Nano PreviewをBasaltで実行するための重み。テキスト、画像入力、ツール呼び出し、MTPによる投機的デコードに対応する。速度は測定環境と出力内容に依存する。"
     },
     {
       "name": "Mistral 5 Nano Preview (NemoChonk 95B)",
@@ -125816,6 +126001,37 @@
       "summary": "著者によると、DWG/DXFの読み取り、ブロック数・線長・正味面積の集計、CSV/JSON出力、寸法偽装チェック、改訂図面の差分表示、検索可能なベクターPDFへの変換が可能。AIによる作図・編集は新規ファイルに書き出す。天正図面の複雑な要素は一部解析できず、警告が出る。"
     },
     {
+      "name": "2D Game Development: From Zero To Hero",
+      "genre": "other",
+      "url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはPDF・EPubの配布先を示すが、配布ファイルとWikiのビルド手順は未確認。ライセンスの版、ビルド依存関係、実行環境はREADMEでは不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "2DGD-F0TH/2DGD_F0TH",
+      "stars": 651,
+      "forks": 26,
+      "open_issues": 19,
+      "size_kb": 38027,
+      "language": "Rust",
+      "created": "2019-06-07",
+      "updated": "2026-12-21",
+      "archived": false,
+      "commits_30d": 18,
+      "commits_90d": 24,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2122585528595878122"
+      ],
+      "fetched_at": "2026-12-22T14:52:54.067141+00:00",
+      "path": "entries/other/2dgd-f0th-2dgd_f0th.md",
+      "summary": "ゲーム設計・開発に関する知識、アルゴリズム、経験者の工夫を学ぶ教材。作者は500ページを超える内容があると述べている。"
+    },
+    {
       "name": "VoxCity",
       "genre": "other",
       "url": "https://github.com/kunifujiwara/VoxCity",
@@ -127189,6 +127405,35 @@
       "fetched_at": "2026-11-10T12:33:06Z",
       "path": "entries/other/moritzkremb-jev-voice-browser.md",
       "summary": "音声やテキストでページ移動、検索、クリック、入力、スクロール、タブ切り替えを指示できる。READMEによると、対象要素の候補は最大100件で、iframe内の要素は対象外。"
+    },
+    {
+      "name": "LDtkToUnity",
+      "genre": "other",
+      "url": "https://github.com/Cammin/LDtkToUnity",
+      "repo": "Cammin/LDtkToUnity",
+      "stars": 430,
+      "forks": 47,
+      "open_issues": 14,
+      "size_kb": 61937,
+      "language": "C#",
+      "created": "2020-11-08",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 16,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2122593080675299532"
+      ],
+      "fetched_at": "2026-12-22T15:02:59.362389+00:00",
+      "path": "entries/other/cammin-ldtktounity.md",
+      "summary": "LDtkファイルのインポートと保存時の再インポート、アニメーションタイル、衝突設定、エンティティのPrefab置換、フィールドの取り込み、enumスクリプト生成に対応するとREADMEに記載。カスタム処理やSpriteAtlasへのパッキングも説明されている。"
     },
     {
       "name": "PNGTuber-Remix",
@@ -146072,6 +146317,37 @@
       "summary": "READMEでは、espeak-ngを音素化に組み込んだ高速なローカルニューラル音声合成エンジンとして説明されています。CLI、Webサーバー、Python API、C/C++ API、音声の学習に関する資料へのリンクがあります。"
     },
     {
+      "name": "NeuTTS",
+      "genre": "tts-audio",
+      "url": "https://github.com/neuphonic/neutts",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は47M parametersと記載。READMEはMini 1の音声モデルを約37Mとし、音声への変換部分を除外している。 元投稿の47Mに対し、READMEではMini 1の音声モデルを約37Mとし、音声変換部分を含めていない。47Mの集計範囲は不明。Mini 1のライセンスはREADME上でNeuTTS Open License 1.0。具体的な利用許諾条件は添付資料から確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "neuphonic/neutts",
+      "stars": 6351,
+      "forks": 657,
+      "open_issues": 37,
+      "size_kb": 14919,
+      "language": "C++",
+      "created": "2025-10-02",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/akshay_pachaar/status/2135386073656131978"
+      ],
+      "fetched_at": "2026-12-22T15:03:32.942934+00:00",
+      "path": "entries/tts-audio/neuphonic-neutts.md",
+      "summary": "NeuTTS Mini 1は端末内で音声を生成する。READMEによるとストリーミング出力、単語時刻の取得、数秒の録音を用いた声の複製、数字・日付・時刻・価格の読み上げに対応する。声の複製には話者の許可が必要。"
+    },
+    {
       "name": "Spotify Basic Pitch",
       "genre": "tts-audio",
       "url": "https://github.com/spotify/basic-pitch",
@@ -148612,6 +148888,30 @@
       "fetched_at": "2026-12-15T07:34:36.822347+00:00",
       "path": "models/tts-audio/higurashi-ai-haru-4b.md",
       "summary": "音声を聞きながら音声とテキストを同時に生成する全二重の音声対話モデル。公式モデルカードは7.5 Hz（約133 msごと）の処理、連続音声表現、キャラクターカードと参照音声による制御を説明している。作者は低遅延・多言語対応を掲げている。"
+    },
+    {
+      "name": "Hojo-TTS-Light-V2-ja",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/ayousanz/Hojo-TTS-Light-V2-ja",
+      "model": "ayousanz/Hojo-TTS-Light-V2-ja",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。CPUで実時間より速いという投稿の主張について、この日本語モデル固有のCPU機種別実測値は確認できない。実用性・再現性は未確認。",
+      "downloads": 60,
+      "likes": 3,
+      "created": "2026-12-18",
+      "updated": "2026-12-19",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ayousanz/status/2134114985987219686"
+      ],
+      "fetched_at": "2026-12-22T14:51:26Z",
+      "path": "models/tts-audio/ayousanz-hojo-tts-light-v2-ja.md",
+      "summary": "配布者によると、参照音声を使って話者の声に近い読み上げ音声を生成するゼロショットTTS。CUDAとCPU（ONNX）の推論経路を案内している。本人の明示的かつ適法な同意を得た声のみ使用する。"
     },
     {
       "name": "Introducing Chariot-1-TTS-Multilingual",
@@ -154448,6 +154748,37 @@
       "summary": "公式READMEは、ブラウザーで動くローカル優先の動画編集ツールとして、複数トラックのタイムライン、AI音声、手動字幕、MP4書き出しを説明する。AI機能として、音声合成、音楽生成、自動字幕、スマートフレーミング、トーキングアバター生成などを列挙している。Anna版では、メタデータをもとに編集案を作り、対応するクリップ"
     },
     {
+      "name": "Shorts Studio Skills",
+      "genre": "video-gen",
+      "url": "https://github.com/fahniazz/shorts-studio-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "再生数はREADME掲載の2026年12月3日時点の著者報告。独立確認はしていない。Gemini CLIのモデル駆動レンダリングは認証拒否により未確認と記載。",
+      "repo": "fahniazz/shorts-studio-skills",
+      "stars": 1031,
+      "forks": 139,
+      "open_issues": 4,
+      "size_kb": 21727,
+      "language": "TypeScript",
+      "created": "2026-11-18",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 58,
+      "commits_90d": 62,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/aloneyue1988/status/2135389129747943540"
+      ],
+      "fetched_at": "2026-12-22T15:02:22.380716+00:00",
+      "path": "entries/video-gen/fahniazz-shorts-studio-skills.md",
+      "summary": "cartoon-3d-shortで2Dキャラクターと3D世界を組み合わせた55〜70秒の縦動画を制作。captionsでナレーション同期の単語単位字幕を緑背景または任意のProRes 4444アルファ付きクリップとして出力。minecraft-shortsでMinecraft動画の脚本を作成し、minecraft-st"
+    },
+    {
       "name": "ChatCut AI Video Editor",
       "genre": "video-gen",
       "url": "https://github.com/ChatCut-Inc/agent-plugin",
@@ -158655,6 +158986,37 @@
       "summary": "参照動画からRAFTで光学フローを推定するか、事前計算したフロー場を入力して、FlowHouseholder変換で時間的に相関した初期ノイズを生成し、LoRAを適用したCogVideoX-5B-I2Vで動きに沿う動画を生成します。READMEの出力仕様は49フレーム、480×720、8 fpsです。"
     },
     {
+      "name": "Physics Repair",
+      "genre": "video-gen",
+      "url": "https://github.com/gokayfem/physics-repair",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。H3の具体的な利用条件、依存関係、リポジトリ全体のライセンスは添付READMEでは不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "gokayfem/physics-repair",
+      "stars": 9,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 30838,
+      "language": "GLSL",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2134106446304264450"
+      ],
+      "fetched_at": "2026-12-22T14:55:13.261144+00:00",
+      "path": "entries/video-gen/gokayfem-physics-repair.md",
+      "summary": "物理表現に誤りを含むH3動画、補正用シェーダー参照、参照からH3が再生成した動画を比較できる。道路の起伏、円軌道、跳ね返りなど11件の作例にシーンソースと動画へのリンクがある。"
+    },
+    {
       "name": "AdMuse Video",
       "genre": "video-gen",
       "url": "https://github.com/Tencent/Admuse",
@@ -158930,6 +159292,37 @@
       "fetched_at": "2026-12-21T11:07:38.394887+00:00",
       "path": "entries/video-gen/hdmotionpersonal-redsminimaxlatentplayer.md",
       "summary": ".h3latentを選択し、TAEH3でデコードしたJPEGフレームをComfyUIキャンバス上でプレビューする。グラフ実行やKJNodesは不要とREADMEに記載。再生、一時停止、停止、コマ送り、ループ、シークに対応。Latent、Video Only、Audio Onlyの各出力から保存済みテンソルを下流ノードへ"
+    },
+    {
+      "name": "Neron Nodes for ComfyUI",
+      "genre": "video-gen",
+      "url": "https://github.com/neron5480-cell/neron43",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Neron H3 Fastの8GB VRAM対応は作者の想定で、作者が記載する検証環境は16GB VRAM・47GB RAM。8GB環境での動作は未確認。",
+      "repo": "neron5480-cell/neron43",
+      "stars": 5,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 5225,
+      "language": "JavaScript",
+      "created": "2026-10-01",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 53,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/aiaicreate/status/2134102281083822106"
+      ],
+      "fetched_at": "2026-12-22T14:59:23.517963+00:00",
+      "path": "entries/video-gen/neron5480-cell-neron43.md",
+      "summary": "作者によると、H3 Full Pipelineは画像とアイデアからローカルLLMでプロンプトを作成し、MiniMax H3で音声付き動画を生成、Clarityで補正してMP4にまとめる。H3 Fastはプロンプトと任意の画像から動画を生成する。Neron Image — Krea 2は画像生成・編集とFlux Fill"
     },
     {
       "name": "Tela Generation Console",
@@ -159585,6 +159978,37 @@
       "source_post": "https://x.com/kof97ai/status/2118995660712374462",
       "amplifiers": [],
       "path": "articles/2026-11-08-kof97ai-codex-seedance-keyframe.md"
+    },
+    {
+      "name": "ComfyUI-WhispCut",
+      "genre": "video-gen",
+      "url": "https://github.com/id-fa/ComfyUI-WhispCut",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、1080pのIMAGE出力は1フレーム約25MBで、長い動画では大量のメモリを消費する。ブラウザ非対応のコンテナでは音声付きプレビューが利用できない。",
+      "repo": "id-fa/ComfyUI-WhispCut",
+      "stars": 0,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 188,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/aiaicreate/status/2134102437527171317"
+      ],
+      "fetched_at": "2026-12-22T14:59:26.623787+00:00",
+      "path": "entries/video-gen/id-fa-comfyui-whispcut.md",
+      "summary": "Whisperと単語単位の強制アライメントで動画を文字起こしし、文字起こしから選択した単語を残す・削除する・復元する操作ができる。カット位置は無音付近への自動調整やフレーム単位の微調整に対応。カット部分を飛ばす音声付きプレビュー、字幕の修正・焼き込み、VIDEO・IMAGE・AUDIO・SRTテキストの出力を提供すると"
     },
     {
       "name": "Crafty Studio",
