@@ -1,5 +1,5 @@
 {
-  "count": 5697,
+  "count": 5712,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11026,6 +11026,37 @@
       "summary": "AIエージェントからDaVinci Resolve Fusionの編集可能なノードグラフを作成・更新し、タイトル、UIアニメーション、複数シーンを構築する。READMEによれば、シーン生成、キーフレーム操作、フレーム描画、コンタクトシート、書き込み結果の読み戻しに対応する。"
     },
     {
+      "name": "AMoMo",
+      "genre": "3d-motion",
+      "url": "https://github.com/Inception3D/AMoMo",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。0.35秒は著者の報告値で、測定条件は添付READMEに記載がない。投稿にある重みのCC-BY-4.0は添付READMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Inception3D/AMoMo",
+      "stars": 25,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 5139,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2134130852829306911"
+      ],
+      "fetched_at": "2026-12-22T14:26:45.125490+00:00",
+      "path": "entries/3d-motion/inception3d-amomo.md",
+      "summary": "RGB画像1枚と指示から接触と実空間の3D運動を予測すると著者は説明している。付属例を3Dビューアで探索でき、接触情報の有無を分けた評価手順もある。"
+    },
+    {
       "name": "GNM Lens Studio",
       "genre": "3d-motion",
       "url": "https://github.com/boona13/GNM-Lens-Studio",
@@ -11249,6 +11280,37 @@
       "fetched_at": "2026-12-01T06:35:58.137066+00:00",
       "path": "entries/3d-motion/ruyo-chiffon.md",
       "summary": "Unreal Engine上でGPUクロスシミュレーションを行い、スキンメッシュの服や髪を揺らす。固定する箇所と揺れる箇所を設定し、PhysicsAssetのカプセルや球との衝突も設定できる。READMEには手動設定とAIエージェントを利用する手順がある。"
+    },
+    {
+      "name": "Veltris Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/mohammadfarooqi140-ux/veltris-studio",
+      "repo": "mohammadfarooqi140-ux/veltris-studio",
+      "license": "Apache-2.0",
+      "stars": 19,
+      "language": "TypeScript",
+      "created": "2026-12-16",
+      "updated": "2026-12-19",
+      "forks": 1,
+      "open_issues": 4,
+      "commits_30d": 55,
+      "commit_cadence": "daily",
+      "commits_90d": 55,
+      "size_kb": 16411,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。公開ポータブル版は署名なしのアルファ版。READMEはmacOS・ARMのポータブル版非対応とGPUレンダリング開発中を明記している。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2134129095936250089"
+      ],
+      "fetched_at": "2026-12-22T14:21:33.041099+00:00",
+      "path": "entries/3d-motion/mohammadfarooqi140-ux-veltris-studio.md",
+      "summary": "READMEによると、名前付きオブジェクト、マテリアル、メッシュ、アニメーショントラックの確認・変更、シーンの検証・保存・再読込・書き出しが可能。手続き的な形状をその場で再構築する機能も説明されている。"
     },
     {
       "name": "qm-video-baimo — Local 3D Sculptural White-Clay Video Pipeline",
@@ -13015,6 +13077,22 @@
       ],
       "fetched_at": "2026-12-21T21:58:17.311027+00:00",
       "path": "articles/2026-12-15-author-gpt-6.3-astra-tripo-3d-mv.md"
+    },
+    {
+      "name": "Gaussian Splat Lite 2.0 | スプラットをシェーダーで動かせるThree.js向け3DGSレンダラー",
+      "genre": "3d-motion",
+      "url": "https://3dnchu.com/archives/gaussian-splat-lite/",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ymt3d/status/2135170147975663749"
+      ],
+      "fetched_at": "2026-12-22T14:22:40.838654+00:00",
+      "path": "articles/2026-12-22-author-gaussian-splat-lite-2.0-three.js-3dgs.md"
     },
     {
       "type": "link",
@@ -23029,6 +23107,37 @@
       "fetched_at": "2026-12-07T05:40:06.809154+00:00",
       "path": "entries/agent-framework/gfydfhcf-wechat-ilink-muse-bridge.md",
       "summary": "公式READMEによると、Museを微信に接続し、iLink経由でメッセージを送受信するクライアントと長輪詢ドライバーを提供する。連続メッセージを送信前に再確認してまとめる処理、画像・ファイル・動画の送受信、入力中表示、主动推送、メディアのRange再開ダウンロード、送受信重複の抑制、送信者の白名单管理などを説明してい"
+    },
+    {
+      "name": "CorpDock",
+      "genre": "agent-framework",
+      "url": "https://github.com/corpdock-ai/corpdock",
+      "repo": "corpdock-ai/corpdock",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "3分での起動、必要メモリ、費用削減、機密情報の完全な内部保持は独立確認できていない。外部モデルやストレージを設定する場合のデータ送信範囲は不明。対応OS・自然言語の詳細とライセンス本文は提供READMEから確認できない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 527,
+      "forks": 63,
+      "open_issues": 7,
+      "size_kb": 13439,
+      "language": "Go",
+      "created": "2026-12-09",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2134133140734218332"
+      ],
+      "fetched_at": "2026-12-22T14:23:03.705458+00:00",
+      "path": "entries/agent-framework/corpdock-ai-corpdock.md",
+      "summary": "READMEでは、文書検索と出典付き回答、部門別権限、操作前の承認、モデル切り替えを説明している。MCP経由の検索連携や、飛書・钉钉・企業微信との連携も紹介されている。"
     },
     {
       "name": "Super Hermes",
@@ -33134,6 +33243,24 @@
       "path": "articles/2026-12-17-author-gemini-decision-2-from-early-access-testing-to-production-on-codingcat.dev.md"
     },
     {
+      "name": "Gemini Helium Benchmark Results for Data Analysis",
+      "genre": "article",
+      "url": "https://plotly.com/blog/gemini-helium-plotly-data-analytics-bench/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。非公開の試験を各モデル1回ずつ実施した結果であり、独立した再現性や実用環境での費用は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134125662009258489"
+      ],
+      "fetched_at": "2026-12-22T14:28:27.594824+00:00",
+      "path": "articles/2026-12-18-author-gemini-helium-benchmark-results-for-data-analysis.md"
+    },
+    {
       "name": "Gemini Heliumの性能・コスト・思考レベル比較",
       "genre": "article",
       "url": "https://artificialanalysis.ai/articles/gemini-helium",
@@ -33468,6 +33595,22 @@
       ],
       "fetched_at": "2026-12-21T14:03:01.862176+00:00",
       "path": "articles/2026-12-17-author-granite-switch-4.1.2-augmenting-frontier-models-with-granite-switch.md"
+    },
+    {
+      "name": "Griffith | 日本のアニメ制作向けWeb絵コンテツールが無料オープンベータ公開",
+      "genre": "article",
+      "url": "https://3dnchu.com/archives/griffith/",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ymt3d/status/2135169589088842007"
+      ],
+      "fetched_at": "2026-12-22T14:22:40.678734+00:00",
+      "path": "articles/2026-12-22-author-griffith-web.md"
     },
     {
       "name": "Grok Bot’s Second Brain: How to Run a Business Through It",
@@ -39106,6 +39249,24 @@
       ],
       "fetched_at": "2026-12-21T18:34:33.968957+00:00",
       "path": "articles/2026-09-30-author-scaling-laws-for-looped-mixture-of-experts.md"
+    },
+    {
+      "name": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.26210",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度とコストは著者の評価結果。独立した再現性は未確認。約3分の1という値は評価条件に依存し、論文では出力トークンに重みを付けたコスト指標も使用している。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2134125335277178947"
+      ],
+      "fetched_at": "2026-12-22T14:31:58.331360+00:00",
+      "path": "articles/2026-12-16-author-scenecompiler-build-less-see-better-for-token-efficient-spatial-reasoning-over-v.md"
     },
     {
       "name": "Sculpt3D: Multi-View Consistent Text-to-3D Generation with Sparse 3D Prior",
@@ -75970,6 +76131,37 @@
       "summary": "テキストとタグから画像を生成する拡散モデル。公式カードにプロンプトの書式と生成設定がある。"
     },
     {
+      "name": "Orime — ComfyUI Canvas",
+      "genre": "image-gen",
+      "url": "https://github.com/AiWithYou/orime",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "開発初期版。カスタムノードの互換性は個別確認が必要。モデルは別途用意し、各配布元の利用条件に従う。任意のノード構成の簡易設定への逆変換、画像レイヤー管理、テキスト描画、複数人利用は未実装。",
+      "repo": "AiWithYou/orime",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1090,
+      "language": "JavaScript",
+      "created": "2026-11-13",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 6,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AiWithYou1/status/2122577080009568552"
+      ],
+      "fetched_at": "2026-12-22T14:33:08.224662+00:00",
+      "path": "entries/image-gen/aiwithyou-orime.md",
+      "summary": "ComfyUIに接続して画像生成・マスク編集、複数LoRAの追加、生成履歴の確認、workflow JSONの読み書きを行う。実際のComfyUIノード画面へ切替可能。対応する追加ノードとモデルを導入すると、SVG変換、音楽生成、日本語読み上げも利用できるとREADMEは説明している。"
+    },
+    {
       "name": "Ostris MGIT (preview)",
       "genre": "image-gen",
       "url": "https://huggingface.co/ostris/ostris_mgit_preview",
@@ -90219,6 +90411,37 @@
       "summary": "公式READMEは、InferSSDが標準GGUFファイルをSSDから読み込んで大規模なMoEモデルを実行し、ブラウザチャットとOpenAI互換APIを提供すると説明している。READMEにはDeepSeek-V4.1-Flash-1017、Muse-Spark-Open、Qwen系列、Gemma4 E4Bなどのモデル"
     },
     {
+      "name": "PrismML llama.cpp",
+      "genre": "model-serving",
+      "url": "https://github.com/PrismML-Eng/llama.cpp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによる説明。実機性能は未検証。約6%のサイズ差は作者の記述。旧モデルのQ2_0形式は現行ビルドで読み込めない場合がある。",
+      "repo": "PrismML-Eng/llama.cpp",
+      "stars": 1159,
+      "forks": 243,
+      "open_issues": 103,
+      "size_kb": 491145,
+      "language": "C++",
+      "created": "2026-02-25",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2134123286292480225"
+      ],
+      "fetched_at": "2026-12-22T14:32:41.723111+00:00",
+      "path": "entries/model-serving/prismml-eng-llama.cpp.md",
+      "summary": "Bonsaiの三値モデルを含むLLM推論をローカルで実行し、OpenAI互換APIサーバーを起動できる。READMEはPQ2_0形式をMetal、CUDA、HIP、CPU向けに推奨している。"
+    },
+    {
       "name": "vLLM Jev",
       "genre": "model-serving",
       "url": "https://github.com/mode-io/vllm-jev",
@@ -92397,6 +92620,37 @@
       "commits_90d": 100,
       "path": "entries/model-serving/tuan3w-qwen-warp.md",
       "summary": "RTX 3090 1枚で Qwen3.8-27B の INT4 チェックポイントを動かし、OpenAI 互換の HTTP API を :8000 に公開する。中身は vLLM 0.30.0 の OpenAI フロントエンドで、モデル名は swift、ルートは /health・/v1/models・/v1/chat/co"
+    },
+    {
+      "name": "Maxwell-V1-Flash",
+      "genre": "model-serving",
+      "url": "https://github.com/maxwell-model/Maxwell-V1-Flash",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は作者による内部評価。6.7倍は256K・同一形状条件のカーネル比較であり、推論全体の速度向上を示す値ではない。投稿の全面的な優位性は確認できない。",
+      "repo": "maxwell-model/Maxwell-V1-Flash",
+      "stars": 48,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 1666,
+      "language": "unknown",
+      "created": "2026-09-28",
+      "updated": "2026-11-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122566874206752949"
+      ],
+      "fetched_at": "2026-12-22T14:28:26.848769+00:00",
+      "path": "entries/model-serving/maxwell-model-maxwell-v1-flash.md",
+      "summary": "35B総パラメータ、トークン当たり3B活性のMoE言語モデル。作者によると最大256Kトークンの文脈を扱う。"
     },
     {
       "name": "NeuralSplice",
@@ -95948,6 +96202,30 @@
       "summary": "公式モデルカードによると、画面を観察し、キーボード・マウス操作を出力するゲームエージェント。Qwen3.5-9Bを基盤とし、720pの画面を毎秒5回入力、200ミリ秒ごとに操作を出力する構成と説明されている。Adaptive Thinking（必要に応じて推論）とInstant（操作のみ）の2モードを備える。ゲームを長"
     },
     {
+      "name": "Maxwell-V1-Flash",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/maxwell-model/Maxwell-V1-Flash",
+      "model": "maxwell-model/Maxwell-V1-Flash",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。評価値は開発元の報告。投稿の全面的な優位性は確認できず、公式表でも劣る指標がある。6.7倍は256K・同形状のカーネル比較であり、推論全体の高速化ではない。DGX Spark単体での動作条件は確認できない。",
+      "downloads": 2642,
+      "likes": 289,
+      "created": "2026-10-13",
+      "updated": "2026-11-24",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122566874206752949"
+      ],
+      "fetched_at": "2026-12-22T14:29:00Z",
+      "path": "models/model-serving/maxwell-model-maxwell-v1-flash.md",
+      "summary": "テキスト生成、推論、コード生成、ツール呼び出し、長文処理を想定したMoEモデル。公式カードは最大256Kトークンを記載。開発元の評価ではTerminal-Bench 58.65、SWE-Bench Verified 65.40、BrowseComp 76.30。比較対象や評価設定はモデルカード参照。"
+    },
+    {
       "name": "MemT-1.0-Pro",
       "genre": "model-serving",
       "url": "https://huggingface.co/MemTensor/MemT-1.0-Pro",
@@ -97715,6 +97993,30 @@
       "fetched_at": "2026-12-15T06:52:31.531796+00:00",
       "path": "models/model-serving/quasar-qat-swift-qwen4-35b-a3b-gguf.md",
       "summary": "Swift-Qwen4-35B-A3Bを基にした、QUASAR-QATによるGGUF量子化モデル。モデルカードでは1-bitから8-bitまで12種類の量子化を案内し、Vision用mmprojとMTPドラフトヘッドについても記載している。配布者の評価では、Q4_K_M（21.54 GB）はAIME 2025 avg@"
+    },
+    {
+      "name": "Ternary Bonsai 2 27B GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf",
+      "model": "prism-ml/Ternary-Bonsai-2-27B-gguf",
+      "license": "apache-2.0",
+      "downloads": 1096974,
+      "likes": 3009,
+      "created": "2026-09-16",
+      "updated": "2026-11-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2134123286292480225"
+      ],
+      "fetched_at": "2026-12-22T14:33:05Z",
+      "path": "models/model-serving/prism-ml-ternary-bonsai-2-27b-gguf.md",
+      "summary": "ローカルで文章生成、推論、コード生成に利用できる。画像入力には別途mmprojが必要。作者は14ベンチマークのthinkingモード平均84.78、FP16比98.2%と報告している。独立実測は未確認。"
     },
     {
       "name": "ThinkingCap-Qwen4-35B-A3B",
@@ -121741,6 +122043,37 @@
       "summary": "公式READMEによると、3D Gaussian Splatting（3DGS）とMeshを描画するレンダラーです。巨大な3DGSを扱うためChunked Streaming LOD方式を使うと説明されています。アセット変換、ESZ chunk LOD、voxel colliderについては別のREADMEやマニュアル"
     },
     {
+      "name": "RetroAssembly",
+      "genre": "other",
+      "url": "https://github.com/arianrhodsandlot/retroassembly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Dockerの詳細な起動設定はREADMEではDocker Hubへのリンク先に委ねられている。",
+      "repo": "arianrhodsandlot/retroassembly",
+      "stars": 1175,
+      "forks": 67,
+      "open_issues": 9,
+      "size_kb": 73592,
+      "language": "TypeScript",
+      "created": "2023-04-13",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 18,
+      "commits_90d": 28,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2122577978072944942"
+      ],
+      "fetched_at": "2026-12-22T14:34:45.434842+00:00",
+      "path": "entries/other/arianrhodsandlot-retroassembly.md",
+      "summary": "READMEによると、ブラウザーでレトロゲームを遊び、ROMのコレクションを表紙付きで管理できる。セーブの同期と再開、一部のエミュレーターでの巻き戻し、キーボード・ゲームパッド・画面上のコントローラーによる操作に対応する。"
+    },
+    {
       "name": "Editkin",
       "genre": "other",
       "url": "https://github.com/Hao0321/Editkin",
@@ -121925,6 +122258,37 @@
       "fetched_at": "2026-12-06T05:44:22.528585+00:00",
       "path": "entries/other/microsoft-procexp-mac.md",
       "summary": "READMEによると、ライブプロセスツリー、DLL・イメージ・ハンドル・スレッドの一覧、プロセス詳細、TCP/IP情報、署名情報、VirusTotal連携、システム情報と各種性能グラフを備える。Apple Siliconでは性能コアと効率コアを表示・色分けする。これらはREADMEに記載された機能であり、独立した実機検"
+    },
+    {
+      "name": "Pal3.Unity",
+      "genre": "other",
+      "url": "https://github.com/0x7c13/Pal3.Unity",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿では戦闘・ミニゲームが未完成とされるが、添付READMEでは正式戦闘と複数のミニゲームがゲームに接続済みと説明されている。全工程は継続検証中。 作者によると両作品の全編プレイが可能だが、全体の進行・エンディング分岐・正式ビルドの継続検証は未完了。実機での動作は未検証。",
+      "repo": "0x7c13/Pal3.Unity",
+      "stars": 1088,
+      "forks": 184,
+      "open_issues": 7,
+      "size_kb": 183836,
+      "language": "C#",
+      "created": "2022-02-28",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 89,
+      "commits_90d": 97,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2122570430259331244"
+      ],
+      "fetched_at": "2026-12-22T14:21:53.053985+00:00",
+      "path": "entries/other/0x7c13-pal3.unity.md",
+      "summary": "作者によると、原作のゲームロジックを再実装し、ローカルの原作データを読み込んで両作品の物語を進められる。迷宮ギミック、戦闘、ミニゲーム、セーブの機能を実装。Resource Browser、Battle Editor、Effect Editorも提供する。"
     },
     {
       "repo": "anishfn/shapeshift",
@@ -124050,6 +124414,37 @@
       "fetched_at": "2026-12-21T13:44:14.524177+00:00",
       "path": "entries/other/lukepeavey-splittype.md",
       "summary": "作者の説明では、HTMLテキストを行・単語・文字単位の要素に分割し、各単位を独立してアニメーションできます。ネストしたHTMLとUnicode絵文字を保持し、分割要素のクラス名も変更できます。"
+    },
+    {
+      "name": "每天一个设计风格 · Design Style",
+      "genre": "other",
+      "url": "https://github.com/guanmo-ai/design-style",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub API上で不明。素材の再利用・再配布条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "guanmo-ai/design-style",
+      "stars": 736,
+      "forks": 55,
+      "open_issues": 5,
+      "size_kb": 3001403,
+      "language": "TypeScript",
+      "created": "2026-10-20",
+      "updated": "2026-11-30",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 7,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Ryrenz/status/2135315675790893349"
+      ],
+      "fetched_at": "2026-12-22T14:20:02.153260+00:00",
+      "path": "entries/other/guanmo-ai-design-style.md",
+      "summary": "デザイン風格とレイアウトの資料を閲覧できる。READMEでは配色・書体・版式・設計ルール・AIプロンプト・SVG・動画ソース・制作記録を案内している。"
     },
     {
       "name": "replicad",
