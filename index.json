@@ -1,5 +1,5 @@
 {
-  "count": 5783,
+  "count": 5794,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42293,6 +42293,24 @@
       "path": "articles/2026-12-20-author-x-direct-kurage-mind.md"
     },
     {
+      "name": "Xing-Audio Technical Report",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.14389",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能やベンチマーク結果は論文著者らの報告であり、独立した実用性・再現性の確認はしていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/arXivExpress/status/2135381183781556435"
+      ],
+      "fetched_at": "2026-12-22T16:47:19.555129+00:00",
+      "path": "articles/2026-12-09-author-xing-audio-technical-report.md"
+    },
+    {
       "name": "Xでフォローしてくれた企業の紹介ページを作ります——「Kurage フォロワーポータル」を始めた理由と、企業公式サイトにとってのメリット",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-10-26-kfollowers-kigyo-shokai-portal.html",
@@ -52461,6 +52479,37 @@
       "summary": "AIコーディングエージェントにモーショングラフィックス、アニメーション、動画制作のワークフローを教えるスキル群。READMEでは全56スキル、19パックを挙げ、キネティックタイポグラフィ、データ可視化、解説動画、縦型短編、3D/WebGL、Manim、生成イラスト、JavaScript Canvasアニメーション、透明"
     },
     {
+      "name": "Agent Client Plugin for Obsidian",
+      "genre": "coding-agent",
+      "url": "https://github.com/RAIT-09/obsidian-agent-client",
+      "repo": "RAIT-09/obsidian-agent-client",
+      "license": "Apache-2.0",
+      "stars": 2514,
+      "language": "TypeScript",
+      "created": "2025-09-18",
+      "updated": "2026-12-15",
+      "forks": 234,
+      "open_issues": 62,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 72,
+      "size_kb": 9841,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122595871866999122"
+      ],
+      "fetched_at": "2026-12-22T16:46:37.960111+00:00",
+      "path": "entries/coding-agent/rait-09-obsidian-agent-client.md",
+      "summary": "Obsidian内でClaude Code、Codex、Gemini CLIなどのACP対応エージェントとチャットし、@でノートを参照してエージェントに読ませたり編集させたりできる。ノート内リンクの文脈共有、MCPサーバーやAgent Skills、スラッシュコマンド、ファイル添付、セッション履歴、ターミナル出力表示に"
+    },
+    {
       "repo": "Motionsites-AI/claude-skill",
       "name": "MotionSites Web Builder",
       "genre": "coding-agent",
@@ -57924,6 +57973,37 @@
       "summary": "Rust製のコーディングエージェント。CLI、Ratatui TUI、Tauri v2 Desktop、MCP、ACP、複数エージェントの /swarm を提供するとREADMEは説明する。LINE#HASH による編集とチェックポイント、プロバイダー接続に対応するとされる。性能値は作者の測定報告で、独立検証は未実施。"
     },
     {
+      "name": "jianying-editor-skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/harveyzhang/jianying-editor-skill",
+      "repo": "harveyzhang/jianying-editor-skill",
+      "stars": 186,
+      "forks": 599,
+      "open_issues": 0,
+      "size_kb": 6564,
+      "language": "Python",
+      "created": "2026-01-24",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/aloneyue1988/status/2135375895552815502"
+      ],
+      "fetched_at": "2026-12-22T16:40:14.312448+00:00",
+      "path": "entries/coding-agent/harveyzhang-jianying-editor-skill.md",
+      "summary": "READMEによると、自然言語の指示から剪映 / CapCutの編集可能な草稿工程を作成するAI Coding Agent向けSkill。複数トラックへの素材配置、Edge TTSのナレーションと字幕の整列、効果・トランジション・フィルター、キーフレーム、Web動效の録画取り込み、画面録画とクリック位置へのズーム、テン"
+    },
+    {
       "name": "SkillBuddy",
       "genre": "coding-agent",
       "url": "https://github.com/konnga/skill-buddy",
@@ -61224,6 +61304,37 @@
       "fetched_at": "2026-12-19T06:13:19.391577+00:00",
       "path": "entries/coding-agent/agricidaniel-gatekeeper.md",
       "summary": "READMEでは、入力したプロンプトをルールで絞り込み、Jevの型付き判定で扱うエージェントまたはスキルを選ぶClaude Code用フックとして説明されている。結果はallow、route、suggest、confirm、escalate、blockに分類され、設定により助言やブロックを行う。別の利用方法として、Ma"
+    },
+    {
+      "name": "GenieEngine (GamifyDesktop)",
+      "genre": "coding-agent",
+      "url": "https://github.com/GamifyEngine/GamifyDesktop",
+      "repo": "GamifyEngine/GamifyDesktop",
+      "license": "GPL-3.0",
+      "stars": 30,
+      "language": "TypeScript",
+      "created": "2026-07-07",
+      "updated": "2026-10-28",
+      "forks": 6,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 11688,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載ではWindows版とLinux版は作者未テストです。APIキーが必要で、推奨モデルや画像入力要件はREADME記載時点の情報です。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135359700698882235"
+      ],
+      "fetched_at": "2026-12-22T16:45:02.039809+00:00",
+      "path": "entries/coding-agent/gamifyengine-gamifydesktop.md",
+      "summary": "チャットでゲーム内容を伝えると、アシスタントがGodot 4プロジェクトのコードを作成します。アプリ内でゲームを実行でき、内蔵テスト用MCPハーネスからゲーム実行、入力送信、スクリーンショット取得、ゲーム状態の照会ができるとREADMEに記載されています。2D・3Dアセット生成と、Godotの6プラットフォーム向けエク"
     },
     {
       "name": "Blockout 2 Real",
@@ -75582,6 +75693,37 @@
       "summary": "BEN3チェックポイントを読み込み、画像バッチや動画フレーム列の背景除去を行うComfyUIカスタムノードです。出力は透過RGBA、または黒・白・緑・指定色を合成したRGBから選べ、MASKも出力します。精度はauto/fp16/bf16/fp32、推論解像度は256〜2048、バッチサイズは1〜64に設定できます。"
     },
     {
+      "name": "Zuanfilm Emulsion",
+      "genre": "image-gen",
+      "url": "https://github.com/zuanfilm/Zuanfilm-Emulsion",
+      "repo": "zuanfilm/Zuanfilm-Emulsion",
+      "license": "unknown",
+      "stars": 8,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 2794,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・過去のホストテスト結果は作者側の説明であり、独立した実機検証ではありません。記載されたワークフローは第三者製カスタムノードやモデル資産を必要とする場合があります。ライセンスは取得済み情報で不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/toyxyz3/status/2135381509670572193"
+      ],
+      "fetched_at": "2026-12-22T16:47:06.022310+00:00",
+      "path": "entries/image-gen/zuanfilm-zuanfilm-emulsion.md",
+      "summary": "ComfyUIで、VAEに合わせた写真調の色表現、Soft Focus、Textureを拡散サンプリング中のdenoised predictionに適用する。フィルム調の応答を選ぶほか、Film Strength、Anti-AI、Soft Focus、Textureを調整できる。内蔵AtlasコレクションとAtlas "
+    },
+    {
       "name": "Pixel Grove",
       "genre": "image-gen",
       "url": "https://github.com/laat/pixel-grove",
@@ -87763,6 +87905,37 @@
       "summary": "READMEによると、X、Discord、Slack、Instagram、Reddit、LinkedInなどの自分のアカウントで、DM・グループチャット・返信・通知を読み、返信案を作成できます。承認後のメッセージ送信、返信、いいね、フォロー、リアクション、音声メッセージにも対応すると説明されています。Claude Co"
     },
     {
+      "name": "Godot Editor MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/hybridindie/godot-mcp",
+      "repo": "hybridindie/godot-mcp",
+      "stars": 99,
+      "forks": 12,
+      "open_issues": 2,
+      "size_kb": 13801,
+      "language": "Python",
+      "created": "2026-06-01",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 83,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135352161286430927"
+      ],
+      "fetched_at": "2026-12-22T16:46:29.248140+00:00",
+      "path": "entries/mcp-server/hybridindie-godot-mcp.md",
+      "summary": "公式READMEによると、MCP経由で稼働中のGodotエディターを操作する。シーンツリー、選択ノード、プロジェクト設定の確認、ノード・スクリプト・シグナルのシーン変更、GDScript編集と構文エラー確認、ゲーム実行、ライブプレイセッション制御、入力シミュレーション、リプレイ記録、スクリーンショット、性能プロファイル"
+    },
+    {
       "name": "Ui_Nexus_Agent",
       "genre": "mcp-server",
       "url": "https://github.com/khangvicky/Ui_Nexus_Agent",
@@ -91646,6 +91819,37 @@
       "fetched_at": "2026-12-22T14:32:41.723111+00:00",
       "path": "entries/model-serving/prismml-eng-llama.cpp.md",
       "summary": "Bonsaiの三値モデルを含むLLM推論をローカルで実行し、OpenAI互換APIサーバーを起動できる。READMEはPQ2_0形式をMetal、CUDA、HIP、CPU向けに推奨している。"
+    },
+    {
+      "name": "QVAC",
+      "genre": "model-serving",
+      "url": "https://github.com/tetherto/qvac",
+      "repo": "tetherto/qvac",
+      "license": "Apache-2.0",
+      "stars": 1014,
+      "language": "TypeScript",
+      "created": "2026-01-03",
+      "updated": "2026-12-22",
+      "forks": 197,
+      "open_issues": 109,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 359067,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるSDK 0.28のMolmoAct2・Diffusion Policy対応、TranscribePsy2、Qwen3-TTS、Hugging Faceの認証付きモデル、Qwen 4の会話機能は、添付READMEでは個別に確認できない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/qvac/status/2135370266373128410"
+      ],
+      "fetched_at": "2026-12-22T16:42:36.139995+00:00",
+      "path": "entries/model-serving/tetherto-qvac.md",
+      "summary": "公式READMEでは、Linux、macOS、Windows、Android、iOSでオープンモデルをローカル実行するSDK・モデルプロバイダーとして説明されている。JavaScript/TypeScript、Python、Kotlin、Swift向けSDKと、互換ツールから接続できるOpenAI互換HTTPサーバーを"
     },
     {
       "name": "vLLM Jev",
@@ -124054,6 +124258,35 @@
       "summary": "公式READMEによると、PyMeshLabはPythonからMeshLabのフィルターを利用し、3D三角形メッシュを処理できる。READMEにはメッシュの読み込み、凸包フィルターの適用、保存の例がある。投稿にある「多数の部品を一体化する」効果はREADMEで確認できない。"
     },
     {
+      "name": "小马错题本 (PonyNote)",
+      "genre": "other",
+      "url": "https://github.com/margrop/wrong-notebook",
+      "repo": "margrop/wrong-notebook",
+      "stars": 1008,
+      "forks": 216,
+      "open_issues": 6,
+      "size_kb": 88054,
+      "language": "TypeScript",
+      "created": "2026-10-18",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/zhouyi_ai/status/2135376554045923613"
+      ],
+      "fetched_at": "2026-12-22T16:49:17.867241+00:00",
+      "path": "entries/other/margrop-wrong-notebook.md",
+      "summary": "公式READMEは、写真・スクリーンショット・テキストからのAI識題と答案・解説生成、錯因分析、知識点タグ付け、段階的なSVGアニメーション解説を機能として紹介しています。また、変式問題の自動判定、作答履歴に基づく掌握度追跡、間隔を空けた復習、錯題からの組卷・印刷と作答結果の回填を説明しています。これらはREADMEに"
+    },
+    {
       "name": "apksim",
       "genre": "other",
       "url": "https://github.com/aglose/apksim",
@@ -134968,6 +135201,37 @@
       "summary": "文書画像と質問ごとの候補を入力し、各質問について選択した候補と候補ごとの確率を出力します。READMEは文書分類、項目間の関係確認、完全性確認、ルールに基づく判定・振り分けを用途として挙げています。"
     },
     {
+      "name": "AiWorldEd",
+      "genre": "other",
+      "url": "https://github.com/Henry00IS/AiWorldEd",
+      "repo": "Henry00IS/AiWorldEd",
+      "stars": 10,
+      "forks": 5,
+      "open_issues": 9,
+      "size_kb": 20689,
+      "language": "TypeScript",
+      "created": "2026-07-22",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135374813325820278"
+      ],
+      "fetched_at": "2026-12-22T16:42:16.321285+00:00",
+      "path": "entries/other/henry00is-aiworlded.md",
+      "summary": "公式READMEによると、ブラウザー上でブラシやCSGを使った部屋・ドア・窓の作成、階段・アーチ・柱などの調整可能な形状追加、Solid Scriptによる形状作成、面の押し出しやベベル・インセット・ループカット・ナイフ・クリップ面による編集ができる。テクスチャ編集、プレイモード、リアルタイム共同編集、MCPサーバー、"
+    },
+    {
       "name": "CytoNucs",
       "genre": "other",
       "url": "https://github.com/podtyazhki1337/Cyto-Nucs-Stardist-2D-3D",
@@ -143991,6 +144255,37 @@
       "fetched_at": "2026-12-20T20:44:40.633766+00:00",
       "path": "entries/rag/lucaong-minisearch.md",
       "summary": "JavaScript製のインメモリ全文検索エンジン。完全一致、prefix検索、fuzzy検索、フィールドのboost、検索候補の提示、検索結果のランキングに対応し、文書の追加・削除ができる。READMEではNode.jsとブラウザーで利用でき、ローカルメモリ上のインデックスによりオフライン動作とネットワーク遅延のない"
+    },
+    {
+      "name": "Smart Connections",
+      "genre": "rag",
+      "url": "https://github.com/brianpetro/obsidian-smart-connections",
+      "repo": "brianpetro/obsidian-smart-connections",
+      "license": "unknown",
+      "stars": 5623,
+      "language": "JavaScript",
+      "created": "2022-12-26",
+      "updated": "2026-12-17",
+      "forks": 350,
+      "open_issues": 499,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 42660,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122595871866999122"
+      ],
+      "fetched_at": "2026-12-22T16:44:40.579449+00:00",
+      "path": "entries/rag/brianpetro-obsidian-smart-connections.md",
+      "summary": "公式READMEによると、ローカル埋め込みとSmart Environmentを使って、作業中のノートに意味的に関連するノートを提示する。Connections viewは現在のノートに関連する結果を表示し、ノートを切り替えると結果が自動更新される。"
     },
     {
       "type": "repo",
@@ -155170,6 +155465,37 @@
       "fetched_at": "2026-11-11T20:10:03.104881+00:00",
       "path": "entries/video-gen/doxas-twigl.md",
       "summary": "twigl.appはOne tweet shader向けのオンラインエディターです。READMEではGIF、WebM、JPEG、PNGの生成、サウンドシェーダー、ライブコーディングに対応すると説明しています。GLSL ES 3.0とMRTにも対応し、サウンドシェーダーが生成する音声データをグラフィックス用シェーダーでu"
+    },
+    {
+      "name": "ComfyUI Frame Interpolation",
+      "genre": "video-gen",
+      "url": "https://github.com/Fannovel16/ComfyUI-Frame-Interpolation",
+      "repo": "Fannovel16/ComfyUI-Frame-Interpolation",
+      "license": "MIT",
+      "stars": 1108,
+      "language": "Python",
+      "created": "2023-07-31",
+      "updated": "2026-12-11",
+      "forks": 148,
+      "open_issues": 69,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 81718,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135367254887862536"
+      ],
+      "fetched_at": "2026-12-22T16:44:40.088738+00:00",
+      "path": "entries/video-gen/fannovel16-comfyui-frame-interpolation.md",
+      "summary": "ComfyUI上で画像列にフレーム補間を適用するカスタムノード群です。READMEにはGMFSS Fortuna、IFRNet、IFUnet、M2M、RIFE、FILM、Sepconv、AMT、STMFNet、FLAVRなどのVFIノードが列挙されています。READMEの説明によると、VFIノードは入力画像列から中間フ"
     },
     {
       "name": "Practical-RIFE",
