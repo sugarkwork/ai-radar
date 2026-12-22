@@ -1,5 +1,5 @@
 {
-  "count": 5649,
+  "count": 5673,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6048,6 +6048,37 @@
       "fetched_at": "2026-12-17T06:19:34.116091+00:00",
       "path": "entries/3d-motion/azakhary-humanoit.md",
       "summary": "公式READMEは、ブラウザー上の3Dエディターでキャラクターの体や顔の調整、髪の編集、衣服のパターン編集と布のシミュレーション、アニメーション、モデルの書き出しができると説明しています。投稿者は音声に合わせた顔のアニメーション、動的な筋肉表現、MCP対応なども紹介していますが、これらの詳細はここで提供されたREADM"
+    },
+    {
+      "name": "GeoWizard",
+      "genre": "3d-motion",
+      "url": "https://github.com/fuxiao0719/GeoWizard",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。README記載の性能や改善効果は作者の報告。 GitHub APIでライセンスを確認できていません。",
+      "repo": "fuxiao0719/GeoWizard",
+      "stars": 943,
+      "forks": 40,
+      "open_issues": 7,
+      "size_kb": 75221,
+      "language": "Python",
+      "created": "2024-03-16",
+      "updated": "2024-12-07",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134136647885176873"
+      ],
+      "fetched_at": "2026-12-22T13:59:42.770697+00:00",
+      "path": "entries/3d-motion/fuxiao0719-geowizard.md",
+      "summary": "単画像から深度マップと表面法線を推定する。READMEではV2の推論と、BiNIによる3D復元手順も紹介している。"
     },
     {
       "name": "QuadriFlow",
@@ -13004,6 +13035,22 @@
       "fetched_at": "2026-11-06T21:06:07Z",
       "path": "links/3d-motion/hyzcluster.github.io-hairdeck.md",
       "summary": "ゲームやアバターの髪を作る「ヘアカード」(アーティストが配置するリボン状メッシュ) を、キャラクター画像1枚から自動生成する研究プロジェクト。"
+    },
+    {
+      "name": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.34622",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135315889683943479"
+      ],
+      "fetched_at": "2026-12-22T13:57:17.057557+00:00",
+      "path": "articles/2026-12-21-author-hy-world-3-towards-high-resolution-large-scale-and-editable-3d-worlds-generation.md"
     },
     {
       "name": "ISO-GLOW",
@@ -24514,6 +24561,68 @@
       "summary": "DeepSeek HarnessにNoemaを接続し、セッションをまたいで保持するエージェント用メモリを提供する。READMEによると、メモリはMarkdownファイルとして保存され、セッション開始時の想起、全文検索、カタログ閲覧、関連メモリの探索、記憶の追加・レビュー・削除に対応する。また、CodexやClaude "
     },
     {
+      "name": "Agent Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/moonlight-lupin/agent-skills",
+      "repo": "moonlight-lupin/agent-skills",
+      "stars": 147,
+      "forks": 25,
+      "open_issues": 1,
+      "size_kb": 3461,
+      "language": "Python",
+      "created": "2026-07-08",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 52,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122540257069432836"
+      ],
+      "fetched_at": "2026-12-22T13:55:21.025033+00:00",
+      "path": "entries/agent-framework/moonlight-lupin-agent-skills.md",
+      "summary": "画像・短動画生成、出典付き調査、資料ベースのQ&A、ニュース定期配信、モデル比較、Web抽出、文書処理などのスキルを収録。各スキルは独立したフォルダに配置され、必要なものを選んで導入できる。"
+    },
+    {
+      "name": "Kazusa",
+      "genre": "agent-framework",
+      "url": "https://github.com/f1yingbanana/kazusa",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "早期開発段階で、READMEは不具合や破壊的変更の可能性を明記。ベンチマーク結果は作者の報告であり、独立検証は未実施。",
+      "repo": "f1yingbanana/kazusa",
+      "stars": 143,
+      "forks": 15,
+      "open_issues": 8,
+      "size_kb": 99084,
+      "language": "TypeScript",
+      "created": "2026-10-23",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135181293386170598"
+      ],
+      "fetched_at": "2026-12-22T14:03:23.428644+00:00",
+      "path": "entries/agent-framework/f1yingbanana-kazusa.md",
+      "summary": "複数のキャラクターが記憶、目標、予定を持ち、移動や会話を行う世界を構築する。観察や任意のキャラクターとしての参加、地図編集、グループチャット、Discord連携が可能とREADMEに記載。管理役のARONAに世界や人物の作成を依頼できる。"
+    },
+    {
       "name": "Tencent UI-Mate",
       "genre": "agent-framework",
       "url": "https://github.com/Tencent/UI-Mate",
@@ -25047,6 +25156,37 @@
       "fetched_at": "2026-12-21T08:10:57.716356+00:00",
       "path": "entries/agent-framework/aws-samples-sample-codex-agent-team.md",
       "summary": "Codexのメインスレッドを調整役に、実装、DevOps、レビュー、AWS設計などの役割を割り当てるサンプル。プロジェクト固有のエージェント、ローカルプラグイン、フック、コマンドルール、仕様テンプレートを収録。ファイルの担当範囲が独立している場合に並列作業を割り当てる構成。"
+    },
+    {
+      "name": "Hermes Agent Custom Pack",
+      "genre": "agent-framework",
+      "url": "https://github.com/AtlasOmnia/hermes-custom-pack",
+      "repo": "AtlasOmnia/hermes-custom-pack",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各パッケージの詳細な導入条件と検証手順は添付READMEでは確認できない。作者は実環境での利用・検証を報告している。Nous Research非公式。",
+      "stars": 92,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 3855,
+      "language": "Python",
+      "created": "2026-07-19",
+      "updated": "2026-11-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 10,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122540257069432836"
+      ],
+      "fetched_at": "2026-12-22T13:56:49.210404+00:00",
+      "path": "entries/agent-framework/atlasomnia-hermes-custom-pack.md",
+      "summary": "Apple Remindersの操作、アプリのセキュリティレビュー、ブラウザ操作の検証用ハーネス作成、コードベース分析、GitHubワークフロー、Hermesの設定・拡張などのスキルを収録。READMEでは各項目の用途と状態を一覧化している。"
     },
     {
       "name": "Research Loop Skills",
@@ -28141,6 +28281,22 @@
       "path": "articles/2026-11-28-author-ai-ai.md"
     },
     {
+      "name": "AIに20年分の日記を読ませたら人格が生まれて勝手にゲームを作り始めた",
+      "genre": "article",
+      "url": "https://zenn.dev/nao_u/articles/92ac9436844a16",
+      "published": "2026-03-29",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/kwsk93854268/status/2134133318375616865"
+      ],
+      "fetched_at": "2026-12-22T13:57:27.054366+00:00",
+      "path": "articles/2026-03-29-author-ai-20.md"
+    },
+    {
       "name": "AIの出力がバラバラにならなくなる、Pydantic AIの「型で縛る」使い方",
       "genre": "article",
       "url": "https://x.com/i/article/2106661615588327424",
@@ -29205,6 +29361,24 @@
       ],
       "fetched_at": "2026-12-09T13:28:05.713636+00:00",
       "path": "articles/2026-12-07-author-anydev-auto-a-self-improving-system-for-ai-inference-from-human-in-the-loop-to-f.md"
+    },
+    {
+      "name": "Apple 智能现已面向中国用户推出",
+      "genre": "article",
+      "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページ上部と記事末尾の公開日は12月16日。検索結果の取得内容には12月15日と表示されたため、直接閲覧した本文の日付を採用。投稿の15日という記述は採用しない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134133486717931668"
+      ],
+      "fetched_at": "2026-12-22T13:57:27.055928+00:00",
+      "path": "articles/2026-12-16-author-apple.md"
     },
     {
       "name": "Appleの未公開Macアプリ「Harbor」に関する報道",
@@ -65244,6 +65418,22 @@
       "summary": "READMEによると、Anima、Z-Image、MOSS-Image、Krea 2、SDXL/Illustriousの各モデルファミリーについて、利用可能な量子化形式とbf16原版を読み込み、ウォームアップ後に1024×1024画像を1枚生成して時間、モデルのGPU搭載量、ステップごとの精度チェックを記録する。REA"
     },
     {
+      "name": "ELEPHANT: Measuring and understanding social sycophancy in LLMs",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2505.13995",
+      "published": "2025-05-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135181293386170598"
+      ],
+      "fetched_at": "2026-12-22T14:03:50.005115+00:00",
+      "path": "articles/2025-05-20-author-elephant-measuring-and-understanding-social-sycophancy-in-llms.md"
+    },
+    {
       "name": "FM-Pochi-32B-IMO26",
       "genre": "eval",
       "url": "https://huggingface.co/fieldsmodelorg/FM-Pochi-32B-IMO26",
@@ -65437,6 +65627,22 @@
       "summary": "公式モデルカードは、choice（選択肢分類）、noul（二択判定）、score（段階評価）、locate（stateからのテキストスパン抽出）を説明しています。locateは該当テキスト、文字位置、confidence scoreを返す機能として記載されています。モデルカードが説明する機能であり、個別タスクでの性能を"
     },
     {
+      "name": "Persistent Personas? Role-Playing, Instruction Following, and Safety in Extended Interactions",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2512.12775",
+      "published": "2025-12-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135181293386170598"
+      ],
+      "fetched_at": "2026-12-22T14:03:26.042072+00:00",
+      "path": "articles/2025-12-14-author-persistent-personas-role-playing-instruction-following-and-safety-in-extended-in.md"
+    },
+    {
       "name": "Stanford CS329Z 講義13「Evaluation Fundamentals & Benchmark Design」スライド",
       "genre": "eval",
       "url": "https://web.stanford.edu/class/cs329z/slides/lecture13.pdf",
@@ -65489,6 +65695,30 @@
       ],
       "fetched_at": "2026-12-21T09:31:15.657256+00:00",
       "path": "articles/2026-12-20-author-unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safet.md"
+    },
+    {
+      "name": "Wav2Vec2-Large-LV60 espeak CV FT",
+      "genre": "eval",
+      "url": "https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft",
+      "model": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は音素・イントネーション評価用途として紹介しているが、公式カードで確認できるのは音素ラベルの認識。イントネーション採点機能やリアルタイム性能の根拠は確認できない。日本語入力への対応条件は不明。",
+      "downloads": 745151,
+      "likes": 77,
+      "created": "2022-03-02",
+      "updated": "2023-10-31",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/wquguru/status/2135234994155204988"
+      ],
+      "fetched_at": "2026-12-22T14:01:42Z",
+      "path": "models/eval/facebook-wav2vec2-lv-60-espeak-cv-ft.md",
+      "summary": "16 kHzの音声から音素ラベル列を認識する。発音評価システムの音素転写部分に利用できる。"
     },
     {
       "type": "model",
@@ -72803,6 +73033,37 @@
       "fetched_at": "2026-12-13T00:25:12.332448+00:00",
       "path": "entries/image-gen/openvisionbanana-openvisionbanana.md",
       "summary": "公式READMEによると、FLUX.2 [klein]を微調整したモデルで、プロンプトによりセマンティック・インスタンス・参照セグメンテーション、深度・表面法線推定、画像編集、テキストからの画像生成を行います。READMEはベンチマーク上の性能も報告していますが、ここでは著者らの報告として扱います。"
+    },
+    {
+      "name": "Pixel Barista",
+      "genre": "image-gen",
+      "url": "https://github.com/cayden970207/pixel-barista",
+      "repo": "cayden970207/pixel-barista",
+      "stars": 209,
+      "forks": 16,
+      "open_issues": 1,
+      "size_kb": 6,
+      "language": "unknown",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/CY160909/status/2134137900069495106"
+      ],
+      "fetched_at": "2026-12-22T13:55:12.572094+00:00",
+      "path": "entries/image-gen/cayden970207-pixel-barista.md",
+      "summary": "2D・2.5Dピクセルゲーム制作向けのスキル集。作者はキャラクターのスプライトシート制作、3D・2D素材からのシーン制作、水面シェーダーと歩行・遮蔽レイヤー制作を紹介している。実装は各独立リポジトリにある。実用性・再現性は未確認。"
     },
     {
       "name": "PixelMatte",
@@ -94696,6 +94957,25 @@
       "summary": "配布者は、GLM-5.3-Flashを手動でテンソル別に量子化したGGUFとして、AJ-IQ2_XXS（87.35 GB、2.23 bpw）とAJ-IQ3_XXS（112.40 GB、2.80 bpw）を掲載しています。READMEでは、テキスト生成モデルとしての実行例とllama.cpp等からの利用方法を案内していま"
     },
     {
+      "name": "GPUのメモリに収まらない巨大AIを高速化、CPUとメインメモリを活用する「FreeToken」が登場",
+      "genre": "model-serving",
+      "url": "https://xenospectrum.com/freetoken-glm-single-gpu-inference/",
+      "published": "2026-12-19",
+      "author": "Y Kobayashi",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性と再現性は独立に確認していない。速度は研究チームの測定報告であり、長文のコーディング作業全体で同じ高速化が得られるかは不明。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/XenoSpectrumJP/status/2134133670621716619"
+      ],
+      "fetched_at": "2026-12-22T13:59:39.592137+00:00",
+      "path": "articles/2026-12-19-y-kobayashi-gpu-ai-cpu-freetoken.md"
+    },
+    {
       "name": "GameDecider v0.1 (Ettin-400M)",
       "genre": "model-serving",
       "url": "https://huggingface.co/holdoutlabs/gamedecider",
@@ -96015,6 +96295,30 @@
       "fetched_at": "2026-12-21T11:07:23Z",
       "path": "models/model-serving/peasantsmith-nemochonk-nano-95b-a7b-preview-maya-gguf.md",
       "summary": "テキストと画像を入力してテキストを生成する GGUF 配布物。配布者によれば 95.2B パラメータの MoE で、6.7B がアクティブ。MTP を内蔵する。"
+    },
+    {
+      "name": "NemoChonk-Nano-95B-A7B-chonk-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/V3sr/NemoChonk-Nano-95B-A7B-chonk-GGUF",
+      "model": "V3sr/NemoChonk-Nano-95B-A7B-chonk-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用・再現性は未確認。対象のHugging Faceモデルカードは取得できず、ファイル構成と条件は作者のGitHub READMEに基づく。速度・品質の数値は作者の報告であり独立実測ではない。重みの利用条件はMistralのライセンスを確認すること。",
+      "downloads": 107461,
+      "likes": 3,
+      "created": "2026-12-18",
+      "updated": "2026-12-21",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134140170987286945"
+      ],
+      "fetched_at": "2026-12-22T14:02:33Z",
+      "path": "models/model-serving/v3sr-nemochonk-nano-95b-a7b-chonk-gguf.md",
+      "summary": "NemoChonk 95BのGGUF重みをローカル推論に利用できる。作者のchonk.cppは頻繁に使うMoEのexpertをVRAMに置き、残りをシステムRAMに保持する。画像入力には別途対応するmmprojが必要とREADMEは説明している。"
     },
     {
       "name": "Nex-N2.6",
@@ -109779,6 +110083,37 @@
       "summary": "漫画・コミック・雑誌・電子書籍をWeb UIで閲覧できる。コレクションや読書リストの管理、メタデータ編集、重複検出、OPDS、Kobo・KOReader同期に対応するとREADMEに記載されている。"
     },
     {
+      "name": "LibreCAD",
+      "genre": "other",
+      "url": "https://github.com/LibreCAD/LibreCAD",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "DWG入出力にはDWGSUPPORTを有効にしたビルドが必要。Qtの要件はブランチごとに異なる。 GitHub APIでライセンスを確認できていません。",
+      "repo": "LibreCAD/LibreCAD",
+      "stars": 6743,
+      "forks": 1373,
+      "open_issues": 499,
+      "size_kb": 404298,
+      "language": "C++",
+      "created": "2011-04-10",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 80,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/hsianghui/status/2134137114174619903"
+      ],
+      "fetched_at": "2026-12-22T13:59:07.735858+00:00",
+      "path": "entries/other/librecad-librecad.md",
+      "summary": "2D CAD図面の作成と編集。DXF・DWGからPDF、PNG、SVGへの変換やDXF・DWG間の変換をCLIで実行できる。ESRI Shapefileは読み込み専用。DWG入出力には対応ビルドが必要。"
+    },
+    {
       "name": "Anything → NotebookLM",
       "genre": "other",
       "url": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm",
@@ -122816,6 +123151,37 @@
       "summary": "READMEによると、Raspberry Pi PicoのRP2040マイコンでISAサウンドカードとCD-ROMドライブをエミュレートする。Gravis Ultrasound、Sound Blaster 16 / Sound Blaster Pro 2（OPL3）、AdLib（OPL2）、MPU-401（intell"
     },
     {
+      "name": "A7s Builder",
+      "genre": "other",
+      "url": "https://github.com/A7s-AI/a7s-builder",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供READMEの範囲ではNode.js・pnpmの必要バージョン、Cloudflareへの配置条件は不明。外部AIサービスの料金・利用条件は未確認。",
+      "repo": "A7s-AI/a7s-builder",
+      "stars": 804,
+      "forks": 359,
+      "open_issues": 5,
+      "size_kb": 39346,
+      "language": "TypeScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 86,
+      "commits_90d": 86,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Ryrenz/status/2134137906038002024"
+      ],
+      "fetched_at": "2026-12-22T13:58:46.927585+00:00",
+      "path": "entries/other/a7s-ai-a7s-builder.md",
+      "summary": "作者の説明では、コーディングエージェントを使ったCloudflare向けAI製品開発の土台。管理画面の10種類のテーマ、DESIGN.mdカタログ、AI・決済などのサービス接続用インターフェースを提供する。"
+    },
+    {
       "name": "keytremor",
       "genre": "other",
       "url": "https://github.com/ds-kimi/keytremor",
@@ -124223,6 +124589,35 @@
       "fetched_at": "2026-12-05T23:21:35.208452+00:00",
       "path": "entries/other/luobinger-perkradar.md",
       "summary": "固定された公開ソースから特典情報を取得し、タイトル・原文リンク・短い要約をSQLiteに保存してウェブ看板に表示します。タイトル検索、ソース・分類による絞り込み、並べ替え、保存、受取済みの印付けができます。外部通知はアプリ自体では送信しません。"
+    },
+    {
+      "name": "mapview",
+      "genre": "other",
+      "url": "https://github.com/r-spatial/mapview",
+      "repo": "r-spatial/mapview",
+      "stars": 554,
+      "forks": 97,
+      "open_issues": 103,
+      "size_kb": 514235,
+      "language": "JavaScript",
+      "created": "2015-08-20",
+      "updated": "2026-10-14",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2122562878565720109"
+      ],
+      "fetched_at": "2026-12-22T13:56:28.307581+00:00",
+      "path": "entries/other/r-spatial-mapview.md",
+      "summary": "複数の空間オブジェクトを背景地図上に表示し、形状と属性を調べられる。viewExtentで境界範囲、viewRGBでラスターの実色・疑似色を表示できる。mapshotはHTMLやPNGなどへの保存に対応する。描画は既定のleafletに加え、mapdeckも選択できる。"
     },
     {
       "name": "AI 通识课 · AI Essentials",
@@ -129363,6 +129758,35 @@
       "summary": "Braille文字を使ってターミナル上でASCIIピクセルアートを編集できます。READMEによると、Vimモーションまたはマウスで操作でき、画像をASCIIに変換してエディタで開く操作と、既存のASCIIファイルを開いて編集する操作があります。"
     },
     {
+      "name": "Resetwatch",
+      "genre": "other",
+      "url": "https://github.com/Adolanium/hermes-resetwatch",
+      "repo": "Adolanium/hermes-resetwatch",
+      "stars": 94,
+      "forks": 25,
+      "open_issues": 1,
+      "size_kb": 1637,
+      "language": "Python",
+      "created": "2026-08-20",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 14,
+      "commits_90d": 95,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122540257069432836"
+      ],
+      "fetched_at": "2026-12-22T13:56:34.406174+00:00",
+      "path": "entries/other/adolanium-hermes-resetwatch.md",
+      "summary": "作者によると、Hermes Desktopで各サービスの残量、リセット時刻、プラン名を表示する。ページまたはステータスバーポップアップを開いている間は5分ごとに更新する。手動登録の時計にも対応する。"
+    },
+    {
       "name": "iso-native",
       "genre": "other",
       "url": "https://github.com/SamG-Coder/iso-native",
@@ -130103,6 +130527,37 @@
       "fetched_at": "2026-12-08T03:44:53.536229+00:00",
       "path": "entries/other/im-knots-varda.md",
       "summary": "READMEでは、映像・カメラ・シェーダー・ストリーム・画像などのソースをデッキ、チャンネル、サーフェス経由で出力へルーティングできると説明されています。Performance modeではライブミキサー操作、Arrangement modeでは同じシーンのタイムライン編集に対応するとしています。投影マッピング用のステ"
+    },
+    {
+      "name": "Zephyr for Hermes Desktop",
+      "genre": "other",
+      "url": "https://github.com/Peteryhs/zephyr",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではHermes Desktopの厳密な対応バージョンとOS要件は確認できない。WebGL非対応時は描画効果が制限される。",
+      "repo": "Peteryhs/zephyr",
+      "stars": 66,
+      "forks": 4,
+      "open_issues": 2,
+      "size_kb": 16096,
+      "language": "JavaScript",
+      "created": "2026-10-13",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 11,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122540257069432836"
+      ],
+      "fetched_at": "2026-12-22T13:56:56.242091+00:00",
+      "path": "entries/other/peteryhs-zephyr.md",
+      "summary": "Hermes Desktopに時刻・天候に応じた背景、Aurora・Gruvbox・Customテーマ、シーンの自動切替、再利用可能なプロンプトテンプレートを追加する。カードの固定や入力欄への挿入にも対応する。"
     },
     {
       "name": "IDPFold2",
@@ -135697,6 +136152,30 @@
       "fetched_at": "2026-12-21T20:39:56Z",
       "path": "models/other/rsalone-qwen3.8-flash-next-gsq-rco-uncensored-l6-41-gguf.md",
       "summary": "配布者によると、Qwen3.8-Flash-NextのGSQ-RCO IQ3_S量子化モデルをベースに、層6〜41の重みから拒否方向の成分を取り除いたモデル。配布者の評価では、HarmBenchの有害依頼240問中207問に応答した。これは配布者の試験結果であり、独立した評価ではない。"
+    },
+    {
+      "name": "Qwen4-35B-A3B Chiseled",
+      "genre": "other",
+      "url": "https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled",
+      "model": "WarCollarIndustries/Qwen4-35B-A3B-Chiseled",
+      "license": "Apache-2.0（モデルカードのベースモデル表記）",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値は配布元の報告。独立検証は確認していない。日本語の対応範囲は不明。",
+      "downloads": 171,
+      "likes": 17,
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2134140562207125511"
+      ],
+      "fetched_at": "2026-12-22T13:52:41Z",
+      "path": "models/other/warcollarindustries-qwen4-35b-a3b-chiseled.md",
+      "summary": "テキスト・画像を入力し、テキストを生成する。配布元によると推論量を high、xhigh、low、off から選択できる。"
     },
     {
       "name": "Qwen4-35B-A3B GSQ-RCO GGUF",
@@ -141747,6 +142226,37 @@
       "summary": "READMEによると、raw HTMLから記事ページかどうかを判定し、タイトル、著者、公開日、本文テキストを抽出する。Node.js、Edge workers、ブラウザーで実行できると作者は説明している。抽出精度と速度の数値はREADME記載の作者評価であり、独立した実測結果ではない。"
     },
     {
+      "name": "Sibyl-Memory",
+      "genre": "rag",
+      "url": "https://github.com/Sibyl-Labs/Sibyl-Memory",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿の95.6%を配布プラグインの評価値として扱うとREADMEと食い違う。95.6%はアーキテクチャ、配布プラグインは95.1%と記載されている。 元投稿の95.6%はアーキテクチャの評価値。READMEでは配布プラグインは95.1%（選好質問を除く447/470、全500問では90.6%）と区別されている。評価結果は独立実測していない。記憶ツールにはアカウントと有効な署名付き利用権が必要で、完全なオフライン運用には制約がある。",
+      "repo": "Sibyl-Labs/Sibyl-Memory",
+      "stars": 201,
+      "forks": 21,
+      "open_issues": 7,
+      "size_kb": 5517,
+      "language": "Python",
+      "created": "2026-05-20",
+      "updated": "2026-11-30",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 17,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122540257069432836"
+      ],
+      "fetched_at": "2026-12-22T13:54:58.703326+00:00",
+      "path": "entries/rag/sibyl-labs-sibyl-memory.md",
+      "summary": "SQLiteに記憶を保存し、5階層の構造とFTS5全文検索を利用する。ベクトルDBや埋め込みモデルは不要。Hermes Agent、MCP対応クライアント、LangGraph向けの連携パッケージを提供する。"
+    },
+    {
       "name": "WeChat Radar",
       "genre": "rag",
       "url": "https://github.com/huangserva/wechat-radar",
@@ -146172,6 +146682,30 @@
       "summary": "公式モデルカードによると、中国語・英語を主対象とするストリーミング音声認識モデル。認識結果の確定済み接頭辞を後から書き換えない方式と、80 ms〜2 sのデコードチャンクを説明している。作者はリアルタイム字幕や後続処理でテキスト修正によるちらつきを減らせると述べているが、ここでは独立実測として扱わない。"
     },
     {
+      "name": "Fish Audio Drama 3 MLX 4-bit",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/mlx-community/fish-audio-drama-3-4bit",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿のリアルタイム性能が他の全アプリを上回るという主張は比較根拠を確認できない。モデルカードの速度・メモリ値は配布者報告。商用利用・ホストサービスにはライセンス条件がある。",
+      "model": "mlx-community/fish-audio-drama-3-4bit",
+      "downloads": 3554,
+      "likes": 19,
+      "created": "2026-10-14",
+      "updated": "2026-10-31",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/wquguru/status/2135234994155204988"
+      ],
+      "fetched_at": "2026-12-22T14:03:41Z",
+      "path": "models/tts-audio/mlx-community-fish-audio-drama-3-4bit.md",
+      "summary": "配布者によれば、参照音声を使った音声合成、複数話者、ストリーミング生成に対応する。"
+    },
+    {
       "type": "model",
       "model": "third-intelligence/Haas-ja-v1.0",
       "name": "Haas-ja-v1.0",
@@ -146918,6 +147452,30 @@
       ],
       "fetched_at": "2026-12-21T02:01:54.969356+00:00",
       "path": "articles/2026-12-19-author-web.md"
+    },
+    {
+      "name": "Whisper Large V3 Turbo (MLX)",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/mlx-community/whisper-large-v3-turbo",
+      "license": "対象配布カードでは不明。元モデルはMIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象配布カードにはライセンスの明記を確認できない。OpenAIの元モデルはMIT表記。投稿のリアルタイム性能に関する優位性は比較条件や測定結果が不明。実用・再現性は未確認。",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "downloads": 457422,
+      "likes": 130,
+      "created": "2024-10-01",
+      "updated": "2026-04-12",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/wquguru/status/2135234994155204988"
+      ],
+      "fetched_at": "2026-12-22T14:00:38.537986+00:00",
+      "path": "models/tts-audio/mlx-community-whisper-large-v3-turbo.md",
+      "summary": "音声ファイルをテキストに書き起こす。OpenAI Whisper large-v3-turboをMLX形式に変換した配布物。"
     },
     {
       "name": "YuE2-RS-FTW-4.6B",
@@ -156734,6 +157292,37 @@
       "summary": "READMEでは、テキストやマイク入力で動画アバターと対話し、LLMが台詞と場面指示を作り、MiniMax H3が映像と音声をローカル生成すると説明されている。既定は384×640、4ステップ。"
     },
     {
+      "name": "RoboForcing",
+      "genre": "video-gen",
+      "url": "https://github.com/UNIA0735/roboforcing-code",
+      "repo": "UNIA0735/roboforcing-code",
+      "license": "Apache-2.0",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 12632,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性・再現性は未確認（unverified）。添付READMEは途中で切れており、インストール・推論コマンドや詳細な実行条件は確認できない。評価値は作者の報告。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134151742585540925"
+      ],
+      "fetched_at": "2026-12-22T14:01:28.900453+00:00",
+      "path": "entries/video-gen/unia0735-roboforcing-code.md",
+      "summary": "開始画像と動作のキーポイント、カメラ幾何を条件として、ロボットや人の手の操作動画を逐次生成する推論コード。作者は4ステップの生成とローリングKVキャッシュを説明している。"
+    },
+    {
       "name": "tela",
       "genre": "video-gen",
       "url": "https://github.com/dragonsn/tela",
@@ -158158,6 +158747,30 @@
       "risk_notes": "速度・画質の比較数値は投稿者（RTX 5090）の計測で、モデルカードに計測条件の記載がない。第三者追試は未確認。",
       "path": "models/video-gen/comfy-org-relayvsr.md",
       "summary": "**AI 動画向けの 2倍 / 4倍アップスケーラ**。ComfyUI で使えるように再パッケージされたモデルファイル一式。"
+    },
+    {
+      "name": "RoboForcing",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/rickchains/RoboForcing",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはベースモデルの追加構成要素を指定するが、具体的な取得先は明記していない。推論例には行動キーポイントの指定がなく、その入力方法はREADMEだけでは不明。",
+      "model": "rickchains/RoboForcing",
+      "downloads": 0,
+      "likes": 0,
+      "created": "2026-12-17",
+      "updated": "2026-12-19",
+      "license": "apache-2.0",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134151742585540925"
+      ],
+      "fetched_at": "2026-12-22T14:02:00Z",
+      "path": "models/video-gen/rickchains-roboforcing.md",
+      "summary": "初期画像と動作条件に基づき、ロボットや人の手の操作に伴う将来の映像を生成する動画世界モデル。公式実装は2次元キーポイントとカメラ姿勢を条件として利用する。"
     },
     {
       "type": "link",
