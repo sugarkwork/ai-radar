@@ -1,5 +1,5 @@
 {
-  "count": 6043,
+  "count": 6068,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -28812,6 +28812,22 @@
       "path": "articles/2026-11-30-author-a-visual-guide-to-agent-harnesses.md"
     },
     {
+      "name": "A Western Comedy Short Film Made with HappyWan",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/aivideos/comments/1yoqg12/a_western_comedy_short_film_made_with_happywan/",
+      "published": "2026-12-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134533849069572284"
+      ],
+      "fetched_at": "2026-12-22T22:07:17.498115+00:00",
+      "path": "articles/2026-12-19-author-a-western-comedy-short-film-made-with-happywan.md"
+    },
+    {
       "name": "A gauge-invariant measure for lattice chiral fermions",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.09093",
@@ -30878,6 +30894,24 @@
       "path": "articles/2026-11-08-author-blender-ai-filmmaking-experiments.md"
     },
     {
+      "name": "Blenderでショットを事前にブロッキングするAI映像制作の投稿",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/aifilmmaking/comments/1yop30a/old_school_filmmaker_here_but_i_decided_to_give/",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成コストが大幅に減ったという効果は投稿者の自己報告で、独立した比較や再現性は確認されていない。ロケーションの一貫性には問題が残ると投稿者自身が述べている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134533849069572284"
+      ],
+      "fetched_at": "2026-12-22T22:06:07.049869+00:00",
+      "path": "articles/2026-12-19-author-blender-ai.md"
+    },
+    {
       "name": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
       "genre": "article",
       "url": "https://huggingface.co/blog/qvac/botpsy",
@@ -31126,6 +31160,24 @@
       ],
       "fetched_at": "2026-12-21T06:09:41.171338+00:00",
       "path": "articles/2026-11-11-author-building-the-interaction-layer-for-ai-everything-announced-at-elevenlabs-summit.md"
+    },
+    {
+      "name": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
+      "genre": "article",
+      "url": "https://www.ithome.com/1/044/341.htm",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "训练指标为文章转述的团队数据；可用资料未给出完整复现实验条件，不能据此推断其他硬件、任务或语音生成推理性能。训练结果及其实用性未独立验证。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134152108861714605"
+      ],
+      "fetched_at": "2026-12-22T22:26:55.600785+00:00",
+      "path": "articles/2026-12-18-author-b-npu-indextts-2.5.md"
     },
     {
       "name": "CAT4D: Create Anything in 4D with Multi-View Video Diffusion Models",
@@ -31428,6 +31480,22 @@
       ],
       "fetched_at": "2026-12-22T19:42:46.607758+00:00",
       "path": "articles/2026-12-20-author-can-i-make-long-ai-videos-without-coding.md"
+    },
+    {
+      "name": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+      "genre": "article",
+      "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134152108861714605"
+      ],
+      "fetched_at": "2026-12-22T22:27:15.832148+00:00",
+      "path": "articles/2026-12-18-author-capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service.md"
     },
     {
       "name": "Cerebras secures Microsoft as a customer",
@@ -33096,6 +33164,22 @@
       "path": "articles/2026-08-30-author-dense-weak-hiding-closing-complexity-gaps-in-nonconvex-and-pl-finite-sum-optimiz.md"
     },
     {
+      "name": "Descript Video Regenerate：一度に1,200文字まで再生成",
+      "genre": "article",
+      "url": "https://descript.canny.io/announcements/regenerate-full-paragraphs-of-video-without-reshooting",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134152108861714605"
+      ],
+      "fetched_at": "2026-12-22T22:24:24.865716+00:00",
+      "path": "articles/2026-12-18-author-descript-video-regenerate-1-200.md"
+    },
+    {
       "name": "Design the Muse App, Just for You",
       "genre": "article",
       "url": "https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/",
@@ -33130,6 +33214,22 @@
       ],
       "fetched_at": "2026-12-21T19:41:49.184399+00:00",
       "path": "articles/2024-06-17-author-diffusion-handles-enabling-3d-edits-for-diffusion-models-by-lifting-activations.md"
+    },
+    {
+      "name": "Ding Dong Merrily AI: Six Questions to Ask Before Signing Off a Christmas Ad",
+      "genre": "article",
+      "url": "https://videoweek.com/2026/12/17/ding-dong-merrily-ai-six-questions-to-ask-before-signing-off-a-christmas-ad/",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134152146430165487"
+      ],
+      "fetched_at": "2026-12-22T22:20:46.522283+00:00",
+      "path": "articles/2026-12-17-author-ding-dong-merrily-ai-six-questions-to-ask-before-signing-off-a-christmas-ad.md"
     },
     {
       "name": "Do You See What You Draw? A Semantic Closed-Loop Framework for Holistic Evaluation of Unified Multimodal Models",
@@ -33182,6 +33282,24 @@
       ],
       "fetched_at": "2026-11-14T10:09:59.398597+00:00",
       "path": "articles/2026-11-02-author-dreaming-with-a-dynamic-workflow.md"
+    },
+    {
+      "name": "Dune: Part Three’s Beauty Team Spills Their Trailer Secrets",
+      "genre": "article",
+      "url": "https://www.whowhatwear.com/beauty/dune-part-three-beauty-interview",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は制作者への取材に基づく制作説明であり、独立した検証ではない。紹介された手法の再現性や、一般制作環境での実用性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134533849069572284"
+      ],
+      "fetched_at": "2026-12-22T22:12:07.009483+00:00",
+      "path": "articles/2026-12-14-author-dune-part-three-s-beauty-team-spills-their-trailer-secrets.md"
     },
     {
       "name": "Dust: Small Open Models That Write 3D Assets as Code",
@@ -36103,6 +36221,24 @@
       ],
       "fetched_at": "2026-12-21T20:52:15.742754+00:00",
       "path": "articles/2026-12-19-author-image-2.1-omni-90k-comfyui-10.md"
+    },
+    {
+      "name": "Imagine Documentariesのアーカイブ映像とプリビジュアライゼーションにおけるRunway活用",
+      "genre": "article",
+      "url": "https://runway.com/news/customers/imagine-documentaries",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。掲載内容はRunwayによるインタビューとImagine Documentariesの担当者による使用報告であり、記載された手順の実用性・再現性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134152146430165487"
+      ],
+      "fetched_at": "2026-12-22T22:19:45.732398+00:00",
+      "path": "articles/2026-12-18-author-imagine-documentaries-runway.md"
     },
     {
       "name": "Implanting the AI Brain with Lazarus: Anatomy of a Neural Trojan",
@@ -40312,6 +40448,24 @@
       "path": "articles/2026-12-18-author-physics-informed-neural-networks-for-gibbs-energy-minimization-from-single-phase.md"
     },
     {
+      "name": "PixVerse C1で漫画・分鏡から動画を生成する手順",
+      "genre": "article",
+      "url": "https://x.com/PixVerse/status/2134031013617774811",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "PixVerse公式記事の説明と同記事内のテスト報告に基づく。ここでは独立した実機検証をしておらず、生成結果の品質や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134152146430165487"
+      ],
+      "fetched_at": "2026-12-22T22:20:09.874192+00:00",
+      "path": "articles/2026-12-19-author-pixverse-c1.md"
+    },
+    {
       "name": "PixVerse Creative Partner Program（CPP）の応募・会員ガイド",
       "genre": "article",
       "url": "https://pixverse.ai/en/blog/join-pixverse-creator-partnership-program",
@@ -40556,6 +40710,24 @@
       ],
       "fetched_at": "2026-11-27T12:21:06.902181+00:00",
       "path": "articles/2026-09-30-author-qa-llm.md"
+    },
+    {
+      "name": "QD-Recを使ってM&Aの買収候補を推薦してみた",
+      "genre": "article",
+      "url": "https://blog.buffett-code.com/entry/2026/12/22/132932",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験結果と約160万社のデータ利用は記事の著者による報告で、独立した再現・検証は未確認。記事によれば品質スコアは最高でも10点中6点で、実際の買収意向を示すものではない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/buffett_code/status/2135358268642037776"
+      ],
+      "fetched_at": "2026-12-22T22:26:26.346472+00:00",
+      "path": "articles/2026-12-22-author-qd-rec-m-a.md"
     },
     {
       "name": "QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation",
@@ -40824,6 +40996,24 @@
       ],
       "fetched_at": "2026-12-08T15:33:15.530518+00:00",
       "path": "articles/2026-12-06-author-rtx-4060-ti-8gb-qwen4-35b-a3b-rustingstrata-llama.cpp.md"
+    },
+    {
+      "name": "RackNerd・AdminBoltの無料VPS配布とAdminBolt試用・フィードバック手順",
+      "genre": "article",
+      "url": "https://lowendbox.com/blog/racknerd-adminbolt-are-giving-away-100-free-vps-for-a-year-20-lifetime-licenses/",
+      "published": "2026-10-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料VPSの募集状況は変動する。LowEndBoxは2026-10-14の続報で当初の100台が配布済みと記載し、追加50台を案内しているため、現在の応募可否や枠の残数は未確認。配布内容・ライセンス延長条件は記事および運営側の告知内容であり、独立した実機検証はしていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2134098137681666312"
+      ],
+      "fetched_at": "2026-12-22T22:15:34.548677+00:00",
+      "path": "articles/2026-10-09-author-racknerd-adminbolt-vps-adminbolt.md"
     },
     {
       "name": "Railway公式セキュリティ告知：環境変数に保存したAPIキーへの対応",
@@ -41158,6 +41348,24 @@
       ],
       "fetched_at": "2026-12-04T10:35:32.490583+00:00",
       "path": "articles/2026-11-07-author-robotics-special-xiaomi-s-humanoid-robots-clock-in-for-a-full-8-hour-factory-shi.md"
+    },
+    {
+      "name": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "genre": "article",
+      "url": "https://x.com/NVIDIAAI/status/2135076458129436690",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スループットや性能向上の数値はNVIDIA記事内のベンチマーク報告であり、ここでは独立検証していない。記事はAgentX負荷やGB200 NVL72など条件を記載しているため、一般環境での効果としては扱わない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NVIDIAAI/status/2135076458129436690"
+      ],
+      "fetched_at": "2026-12-22T22:28:05.512360+00:00",
+      "path": "articles/2026-12-18-author-run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo.md"
     },
     {
       "name": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
@@ -41655,6 +41863,24 @@
       ],
       "fetched_at": "2026-11-09T10:10:34Z",
       "path": "articles/1998-10-15-warren-buffett-see-s-candies-1972-1998-25m-60m-mba-12d8279960.md"
+    },
+    {
+      "name": "Seedance 2.6、2.5 与 HappyWan 十大场景横测：提示词与创作测试记录",
+      "genre": "article",
+      "url": "https://mp.weixin.qq.com/s/JxaM9RVe2G2sCkldd9li7Q",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者报告的模型表现和价格比较未独立验证；文中提到的模型与服务条件可能变化，使用前应核对当前资料。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134152108861714605"
+      ],
+      "fetched_at": "2026-12-22T22:24:43.429664+00:00",
+      "path": "articles/2026-12-19-author-seedance-2.6-2.5-happywan.md"
     },
     {
       "name": "SelfIE: Self-Interpretation of Large Language Model Embeddings",
@@ -43315,6 +43541,22 @@
       "path": "articles/2026-11-16-author-trump-s-plans-for-ai-industry-revealed-following-nvidia-ceo-scandal.md"
     },
     {
+      "name": "Turbocharge creation on Comfy Cloud with concurrent runs",
+      "genre": "article",
+      "url": "https://blog.comfy.org/p/turbocharge-creation-on-comfy-cloud",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134152108861714605"
+      ],
+      "fetched_at": "2026-12-22T22:22:15.002492+00:00",
+      "path": "articles/2026-12-18-author-turbocharge-creation-on-comfy-cloud-with-concurrent-runs.md"
+    },
+    {
       "name": "UN-backed anti-terrorism group calls for urgent policy action to halt spread of 'rogue' AI",
       "genre": "article",
       "url": "https://www.abc.net.au/news/2026-11-15/open-source-ai-like-nazi-coach-un-backed-anti-terror-group-says/107368512",
@@ -43439,6 +43681,24 @@
       ],
       "fetched_at": "2026-12-15T15:53:07.458552+00:00",
       "path": "articles/2026-11-12-author-unbundling-multimodal-vision-encoding.md"
+    },
+    {
+      "name": "Under the Volcano: Marine Atlan on “La Gradiva”",
+      "genre": "article",
+      "url": "https://mubi.com/en/notebook/posts/under-the-volcano-marine-atlan-on-la-gradiva",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "監督の作品制作に関する説明であり、他の制作での実用性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134533849069572284"
+      ],
+      "fetched_at": "2026-12-22T22:11:17.991445+00:00",
+      "path": "articles/2026-12-17-author-under-the-volcano-marine-atlan-on-la-gradiva.md"
     },
     {
       "name": "Understanding Positional Embeddings in Modern LLMs",
@@ -44359,6 +44619,24 @@
       "path": "articles/2026-11-07-author-worldfoundry-towards-unified-infrastructure-for-world-intelligence.md"
     },
     {
+      "name": "Worth Noticing：14人のキャラクターを管理した短編制作ワークフロー",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/aivideo/comments/1ylncv4/worth_noticing_a_3minute_christmas_short_and_the/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作手順と、HappyWanがSeedanceより安価で良かったという評価は投稿者の報告で、独立した動作確認・比較測定は未実施。作者のアプリは投稿時点で未完成で、公開デモも未掲載のため、同じ手順の実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134152146430165487"
+      ],
+      "fetched_at": "2026-12-22T22:20:50.949743+00:00",
+      "path": "articles/2026-12-16-author-worth-noticing-14.md"
+    },
+    {
       "name": "X-Direct Kurage Mindのビジョン",
       "genre": "article",
       "url": "https://www.exdirect.net/mind/mind-vision",
@@ -44800,6 +45078,24 @@
       "path": "articles/2026-11-10-author-pi-h3-video-generation-in-2-4-steps-without-a-vae-decoder.md"
     },
     {
+      "name": "skills.shに掲載された悪意あるAIエージェントSkillの調査と確認手順",
+      "genre": "article",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "感染被害は確認されていないと記事は報告している。カウントや検体解析には調査範囲の限界があり、全件を個別検証した結果ではない。掲載された状況は2026年12月21〜22日時点の報告で、その後の現況はこの記事からは確認できない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/TiagerBao/status/2135346710641594545"
+      ],
+      "fetched_at": "2026-12-22T22:10:49.828974+00:00",
+      "path": "articles/2026-12-21-author-skills.sh-ai-skill.md"
+    },
+    {
       "name": "zml/llmd: a fast and universal inference server",
       "genre": "article",
       "url": "https://reddit.com/r/LocalLLaMA/comments/1xpppfl/zmlllmd_a_fast_and_universal_inference_server",
@@ -45052,6 +45348,40 @@
       "risk_notes": "2026-10-10時点「スター28万超」という記事の数字は当時の値を再現できず、2026-11-08実測は318,171（記事の数字は古いスナップショットで、現在は上回る）。種動画の内容は説明欄のチャプター（5段）と公開日まで確認、本編の逐語と図版は未確認。動画側の「22 million+ people use them」は一次確認なし（記事はこの種のインストール数を載せていない）。効果（送り返しの減少）の第三者計測は記事にも当方にも見つからない。記事は本文中2箇所でLINE友だち追加による「Skill10選」配布へ誘導する販促導線を含む。",
       "fetched_at": "2026-11-08T13:26:55Z",
       "path": "articles/2026-10-20-sumika45379-skills-studio-skill-skill-matt-pocock.md"
+    },
+    {
+      "name": "『La Bola Negra』の3つの時間軸を編集する",
+      "genre": "article",
+      "url": "https://www.postmagazine.com/press-center/editing/2026/la-bola-negra-editor-alberto-gutierrez-weaves-three-timelines-together/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "編集手順は記事中のGutiérrez本人の説明に基づく。記事外での再現性や、他作品への適用効果は確認していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134152146430165487"
+      ],
+      "fetched_at": "2026-12-22T22:20:32.802733+00:00",
+      "path": "articles/2026-12-17-author-la-bola-negra-3.md"
+    },
+    {
+      "name": "『The Debut』編集者 Robert Nassau の編集判断",
+      "genre": "article",
+      "url": "https://www.postmagazine.com/press-center/editing/2026/the-debut-editor-robert-nassau-cuts-director-jesse-eisenbergs-latest-film/",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134533849069572284"
+      ],
+      "fetched_at": "2026-12-22T22:09:28.925664+00:00",
+      "path": "articles/2026-12-18-author-the-debut-robert-nassau.md"
     },
     {
       "name": "【公式】Claude Codeの「直しました」で終わらせない。画面の確認まで任せるSkillの作り方",
@@ -46003,6 +46333,24 @@
       ],
       "fetched_at": "2026-12-21T01:45:38.000573+00:00",
       "path": "articles/2026-12-19-author-ed7e489d.md"
+    },
+    {
+      "name": "从“慢”开端到质感“钩子”：《卿本红尘却相宜》的红果9.1从哪里来？",
+      "genre": "article",
+      "url": "https://www.chinanews.com/cul/2026/12-19/10751591.shtml",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は作者への取材に基づく紹介であり、会話による説明の効果や作品の再生・評価数は独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134533849069572284"
+      ],
+      "fetched_at": "2026-12-22T22:05:04.910349+00:00",
+      "path": "articles/2026-12-19-author-9.1.md"
     },
     {
       "name": "从「读完」到「用上」：把 UI 设计书做成随叫随到的 Skill",
@@ -58454,6 +58802,37 @@
       "fetched_at": "2026-12-21T11:53:54.506613+00:00",
       "path": "entries/coding-agent/tarqmamdouh-agent-theater.md",
       "summary": "作者の説明では、Claude Codeがローカルに書き込む記録を読み、エージェントの役割や進行状況をピクセルアートで表示する。過去の時間帯のタイムラプスや動画の書き出しにも対応するとしている。"
+    },
+    {
+      "name": "影视剧本创作与评估 Skills Collection",
+      "genre": "coding-agent",
+      "url": "https://github.com/VanGong1999/screen-creative-skills",
+      "repo": "VanGong1999/screen-creative-skills",
+      "license": "MIT",
+      "stars": 565,
+      "language": "Python",
+      "created": "2026-01-10",
+      "updated": "2026-12-16",
+      "forks": 90,
+      "open_issues": 2,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 752,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README内で「31 个专业 AI Skills」と説明する一方、列挙された分類見出しの個数を合計すると30個。総数は確定できない。READMEの効率・品質に関する効果は作者の主張で、独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ahab_developer/status/2134152146430165487"
+      ],
+      "fetched_at": "2026-12-22T22:21:16.981374+00:00",
+      "path": "entries/coding-agent/vangong1999-screen-creative-skills.md",
+      "summary": "READMEでは、小说筛选、故事分析、人物分析、剧本评估、短剧策划・创作、剧集分析、工作流编排などのSkillsを案内している。対象コンテンツとして竖屏短剧、中长剧、长剧/电视剧、电影剧本などを挙げている。"
     },
     {
       "name": "萝卜 PPT",
@@ -71172,6 +71551,37 @@
       "type": "repo",
       "path": "entries/finance-quant/tradingview-lightweight-charts.md",
       "summary": "TradingView 製の**金融チャートライブラリ**。HTML5 canvas に描画し、軽量（約45KB）で高速。株価・為替・暗号資産のローソク足、ライン、エリア、ヒストグラム、バーチャートを描ける。"
+    },
+    {
+      "name": "AI Berkshire",
+      "genre": "finance-quant",
+      "url": "https://github.com/xbtlin/ai-berkshire",
+      "repo": "xbtlin/ai-berkshire",
+      "license": "MIT",
+      "stars": 17539,
+      "language": "HTML",
+      "created": "2026-04-07",
+      "updated": "2026-12-21",
+      "forks": 2534,
+      "open_issues": 2,
+      "commits_30d": 81,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 213551,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある運用実績、比較成績、研究品質・効果の主張は作者による記載で、独立検証は確認できていない。提示されたREADME範囲ではインストール手順、依存関係、実行条件の全容を確認できない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122654985884504550"
+      ],
+      "fetched_at": "2026-12-22T22:26:22.605735+00:00",
+      "path": "entries/finance-quant/xbtlin-ai-berkshire.md",
+      "summary": "公式READMEによると、Claude Code、Codex、WorkBuddyで使える投資研究Skill集。個別企業の深掘り、財務分析、業界調査、ポートフォリオ管理などのSkillを掲載し、金融データ検証用のPythonツールも含む。四つの投資家視点や複数Agentによる分析、研究の精度・効果に関する説明は作者の主張"
     },
     {
       "name": "Sure",
@@ -87557,6 +87967,27 @@
       "fetched_at": "2026-12-04T00:32:45Z",
       "path": "links/link-service/x.ai-new-hire-buddy.md",
       "summary": "チーム内の資料や過去の会話を参照し、新メンバーが業務上の質問を確認するためのGrok Bot。"
+    },
+    {
+      "name": "Oracle Cloud Free Tier",
+      "genre": "link-service",
+      "url": "https://www.oracle.com/cloud/free/",
+      "pricing": "freemium",
+      "pricing_detail": "Always Freeサービスは無料で無期限利用可能（制限あり）。Free Trialは対象サービスに使えるUS$300クレジット、最長30日。無料枠超過分は課金対象。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「2コア・12GB」と無料枠の説明は概ね公式記載と一致するが、200GBはArm VM専用ストレージではなくAlways Freeのブロックボリューム総枠。公式資料ではA1の無料利用は月1,500 OCPU時間・9,000 GB時間で、利用可能な容量はリージョン等に左右される。投稿者が述べる仮想カード不可や長期未使用時の回収条件は、この公式ページでは確認できない。",
+      "type": "link",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/0xGky/status/2134098137681666312"
+      ],
+      "fetched_at": "2026-12-22T22:14:31Z",
+      "path": "links/link-service/oracle.com-oracle-cloud-free-tier.md",
+      "summary": "Oracle Cloudのサービスを試用し、Always Freeの対象サービスでアプリケーションを構築・テストするための公式案内。"
     },
     {
       "name": "Otter.ai",
@@ -154044,6 +154475,37 @@
       "summary": "公式READMEによると、音声からピッチと周期性を計算できる。モデル容量はtinyまたはfullを選択でき、デコード方式はViterbi（既定）、weighted_argmax、argmaxから指定できる。周期性の取得にはreturn_periodicity=Trueを使う。音声ファイルからの予測、ピッチや周期性のファ"
     },
     {
+      "name": "pipecat-examples",
+      "genre": "tts-audio",
+      "url": "https://github.com/pipecat-ai/pipecat-examples",
+      "repo": "pipecat-ai/pipecat-examples",
+      "license": "BSD-2-Clause",
+      "language": "TypeScript",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはexpressivity例の存在を案内するが、個別の手順、実用性、再現性はこの資料から確認できない。",
+      "stars": 452,
+      "forks": 161,
+      "open_issues": 7,
+      "size_kb": 59392,
+      "created": "2025-07-29",
+      "updated": "2026-12-22",
+      "commits_30d": 37,
+      "commits_90d": 63,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122646774313570623"
+      ],
+      "fetched_at": "2026-12-22T22:11:30.788171+00:00",
+      "path": "entries/tts-audio/pipecat-ai-pipecat-examples.md",
+      "summary": "音声・マルチモーダルAIアプリケーション向けPipecatフレームワークのサンプルアプリ集。READMEはAdvanced Featuresの例としてexpressivityを挙げ、「Read how each turn was said with Pipecat Voice Reader and Pipecat To"
+    },
+    {
       "name": "OpenSpline",
       "genre": "tts-audio",
       "url": "https://github.com/openspline/openspline",
@@ -166802,6 +167264,24 @@
       "fetched_at": "2026-12-22T14:59:26.623787+00:00",
       "path": "entries/video-gen/id-fa-comfyui-whispcut.md",
       "summary": "Whisperと単語単位の強制アライメントで動画を文字起こしし、文字起こしから選択した単語を残す・削除する・復元する操作ができる。カット位置は無音付近への自動調整やフレーム単位の微調整に対応。カット部分を飛ばす音声付きプレビュー、字幕の修正・焼き込み、VIDEO・IMAGE・AUDIO・SRTテキストの出力を提供すると"
+    },
+    {
+      "name": "ComfyUIで低解像度の下書きから1080pアニメ動画へ仕上げるワークフロー",
+      "genre": "video-gen",
+      "url": "https://note.com/ai_hakase/n/n76e8064494e6",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "約4倍の高速化（RTX 5090で5秒動画が約500秒から約120秒）、動きや音声の保持、画質向上は記事中の作者報告・説明であり、独立した実測や再現性は未確認です。具体的な配布ファイルと詳細手順は会員向けとされ、今回取得できた公開本文では内容を確認できません。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122649783756099812"
+      ],
+      "fetched_at": "2026-12-22T22:12:32.778682+00:00",
+      "path": "articles/2026-11-17-author-comfyui-1080p.md"
     },
     {
       "name": "Crafty Studio",
