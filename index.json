@@ -1,5 +1,5 @@
 {
-  "count": 5582,
+  "count": 5602,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12011,6 +12011,37 @@
       "fetched_at": "2026-11-22T16:00:50.072961+00:00",
       "path": "entries/3d-motion/majordavidzhang-playgen-2.md",
       "summary": "学習済みモデルでワールド状態を推論し、別のRGBレンダラーでビューを生成するローカルデモです。Globalモードは静的マップ全体を読み込んで固定し、Localモードは書き出された近傍領域のみで初期化します。セッションAPIではresetでスポーン地点・モード・シードを選び、advance(action)で生成ビューと明"
+    },
+    {
+      "name": "assets-kaykit-3d-characters",
+      "genre": "3d-motion",
+      "url": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはCC0-1.0と記載。GitHubのライセンス判定は不明。個別素材のライセンスと実ファイルの内容は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "GeorgeQLe/assets-kaykit-3d-characters",
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 155320,
+      "language": "unknown",
+      "created": "2026-07-04",
+      "updated": "2026-07-04",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2135344610410914016"
+      ],
+      "fetched_at": "2026-12-22T13:03:20.658684+00:00",
+      "path": "entries/3d-motion/georgeqle-assets-kaykit-3d-characters.md",
+      "summary": "キャラクター、リグ、アニメーション、スケルトンの素材を収録。READMEによると、manifest.jsonからファイルパス、プレビュー、出典パック、形式を調べられる。"
     },
     {
       "name": "Glint",
@@ -28948,6 +28979,25 @@
       "path": "articles/2026-11-12-author-back-to-pixels-lifting-latent-video-diffusion-into-pixel-space.md"
     },
     {
+      "name": "Basalt：Mistral 5のゼロ重みニューロン検出と圧縮の検討",
+      "genre": "article",
+      "url": "https://github.com/jesdga95/basalt/issues/3690",
+      "published": "2026-12-20",
+      "author": "Priestru",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "圧縮による実際のメモリ削減量・推論速度・品質維持は未確認。約0.97 GiBは理論上の上限として報告されている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135332779457974395"
+      ],
+      "fetched_at": "2026-12-22T12:53:13.739346+00:00",
+      "path": "articles/2026-12-20-priestru-basalt-mistral-5.md"
+    },
+    {
       "name": "Bernat Vadellによる音声エージェント構築の実践メモ",
       "genre": "article",
       "url": "https://x.com/bernvadell/status/2118781221643641027",
@@ -31827,6 +31877,24 @@
       ],
       "fetched_at": "2026-12-21T19:01:34.361686+00:00",
       "path": "articles/2026-12-17-author-frontiercutbench.md"
+    },
+    {
+      "name": "FuRA in Practice: Full-Rank RLVR, the 0.3x LR Cliff, and Zero-Forward-Pass Spectral Metrics",
+      "genre": "article",
+      "url": "https://dissecting-ai.dev/writing/fura-hands-on-rlvr-and-spectral-metrics",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者報告の結果。実用・再現性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135211732985369073"
+      ],
+      "fetched_at": "2026-12-22T13:00:56.269614+00:00",
+      "path": "articles/2026-12-19-author-fura-in-practice-full-rank-rlvr-the-0.3x-lr-cliff-and-zero-forward-pass-spectral.md"
     },
     {
       "name": "GCSA：ロボット製品の脆弱性と実機での最高権限取得を報告",
@@ -37228,6 +37296,23 @@
       "path": "articles/2024-02-22-author-porphyre-ex-g-te-d-hom-re-dition-traduction-et-commentaire-des-quaestiones-homer.md"
     },
     {
+      "name": "Post-mortem: Unauthorized Cline CLI npm publish on February 17, 2026",
+      "genre": "article",
+      "url": "https://cline.bot/blog/post-mortem-unauthorized-cline-cli-npm",
+      "published": "2026-02-24",
+      "author": "Saoud Rizwan",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2134177913541173340"
+      ],
+      "fetched_at": "2026-12-22T12:52:40.042288+00:00",
+      "path": "articles/2026-02-24-saoud-rizwan-post-mortem-unauthorized-cline-cli-npm-publish-on-february-17-2026.md"
+    },
+    {
       "name": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
       "genre": "article",
       "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
@@ -38996,6 +39081,22 @@
       "path": "articles/2026-11-07-author-the-surprising-effectiveness-of-deleting-weights-in-llm-post-training.md"
     },
     {
+      "name": "The Take-Home Test: AI Agent–Driven Cloud Account Compromise Through Poisoned Coding Assessments",
+      "genre": "article",
+      "url": "https://www.mitiga.io/blog/poisoned-coding-test-ai-agent-attack",
+      "published": "2026-06-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2134177913541173340"
+      ],
+      "fetched_at": "2026-12-22T12:52:06.891209+00:00",
+      "path": "articles/2026-06-19-author-the-take-home-test-ai-agent-driven-cloud-account-compromise-through-poisoned-cod.md"
+    },
+    {
       "name": "The Ultimate LoRA Training Guide for KREA2",
       "genre": "article",
       "url": "https://promptdexter.com/blog/krea2-lora-training-guide",
@@ -40517,6 +40618,24 @@
       ],
       "fetched_at": "2026-12-14T00:26:20.661974+00:00",
       "path": "articles/2026-12-13-author-will-you-need-an-id-to-download-ai-models-the-trace-act-and-safe-ai-act-explaine.md"
+    },
+    {
+      "name": "Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use",
+      "genre": "article",
+      "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の検証環境では送信用キューへの格納を確認したと報告されている。すべての Windows 11 環境で同じ機能が有効とは確認されていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/neuronxwhite/status/2122537225686597708"
+      ],
+      "fetched_at": "2026-12-22T13:03:38.992979+00:00",
+      "path": "articles/2026-11-16-author-windows-11-is-collecting-data-on-which-coding-agents-and-developer-tools-you-use.md"
     },
     {
       "name": "WordPressの脆弱性は1日36件の更新——AIでサイトを作れる今、新しくWordPressを選ぶ理由はあるのか",
@@ -49506,6 +49625,35 @@
       "fetched_at": "2026-11-22T13:37:22.745574+00:00",
       "path": "entries/coding-agent/dagger-container-use.md",
       "summary": "MCP対応のコーディングエージェント向けCLI/MCPサーバーです。エージェントごとに独立したコンテナ環境とGitブランチを使い、複数エージェントの作業を分ける機能、コマンド履歴・ログの確認、エージェント環境への介入、Gitでの成果確認をREADMEで説明しています。"
+    },
+    {
+      "name": "Oracle",
+      "genre": "coding-agent",
+      "url": "https://github.com/steipete/oracle",
+      "repo": "steipete/oracle",
+      "stars": 4082,
+      "forks": 434,
+      "open_issues": 6,
+      "size_kb": 92278,
+      "language": "TypeScript",
+      "created": "2025-11-14",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 35,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134178100535566490"
+      ],
+      "fetched_at": "2026-12-22T12:51:20.868367+00:00",
+      "path": "entries/coding-agent/steipete-oracle.md",
+      "summary": "プロンプトと指定ファイルをまとめ、APIまたはログイン済みブラウザー経由でモデルに送信し、回答をセッションに保存する。ファイルの選択・除外、送信前の内容確認、複数モデルの実行、セッション再開、MCP連携を提供する。"
     },
     {
       "name": "Letta Code",
@@ -61121,6 +61269,35 @@
       "summary": "ターミナルで起動したエージェントとtmuxセッションを検出し、VS Codeからセッション一覧の表示、新規作成、接続、終了、起動時の再オープンを行う。記録された会話の再開は、会話ID・プロファイル・起動オプションを確認し、エージェントが会話IDを確認した場合に成立する。任意のiTerm2連携は復元済みペインへの再接続と"
     },
     {
+      "name": "Builder",
+      "genre": "coding-agent",
+      "url": "https://github.com/J-Reed700/builder",
+      "repo": "J-Reed700/builder",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 6501,
+      "language": "Rust",
+      "created": "2026-09-10",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135265839645335692"
+      ],
+      "fetched_at": "2026-12-22T12:58:47.451883+00:00",
+      "path": "entries/coding-agent/j-reed700-builder.md",
+      "summary": "ローカル優先のコーディングエージェント。リポジトリの調査、ファイル編集、承認済みコマンドの実行、会話の再開・巻き戻しに対応するとREADMEは説明する。端末とブラウザーから利用でき、Ollama、LM Studio、llama.cpp、vLLM、OpenAI互換エンドポイント、Gemini、OpenAI、Claudeに"
+    },
+    {
       "name": "CSM Local",
       "genre": "coding-agent",
       "url": "https://github.com/NovasPlace/csm-local",
@@ -64212,6 +64389,30 @@
       "signup_required": "unknown",
       "path": "links/eval/https-huggingface.co-datasets-lyricccco-add-and-preserve.md",
       "summary": "画像の追加編集を重ねつつ未編集部分を保つ能力を測るAdd-and-Preserveベンチマークデータ。"
+    },
+    {
+      "name": "AgentSafeEvo-Defender-Qwen3-14B-GGUF",
+      "genre": "eval",
+      "url": "https://huggingface.co/mradermacher/AgentSafeEvo-Defender-Qwen3-14B-GGUF",
+      "model": "mradermacher/AgentSafeEvo-Defender-Qwen3-14B-GGUF",
+      "license": "不明",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。安全性評価の性能や防御効果は配布カードから確認できず、ライセンスも対象配布ページでは明示を確認できなかった。",
+      "downloads": 2988,
+      "likes": 0,
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2134177913541173340"
+      ],
+      "fetched_at": "2026-12-22T12:52:00+00:00",
+      "path": "models/eval/mradermacher-agentsafeevo-defender-qwen3-14b-gguf.md",
+      "summary": "Qwen3系のAgentSafeEvo-DefenderをGGUF形式で利用するための量子化版。配布者はllama.cppによるローカル推論とOpenAI互換サーバーの起動例を掲載している。防御性能は独立検証していない。"
     },
     {
       "name": "Artificial Analysis Coding Agent Index v2.1 refreshes its tests, and two Claude models tie at the top",
@@ -89727,6 +89928,37 @@
       "summary": "巨大MoEを圧縮して計算し、曖昧なトークンだけ原本重みで補正するcompress-then-correct推論エンジン。"
     },
     {
+      "name": "Basalt-Ampere",
+      "genre": "model-serving",
+      "url": "https://github.com/dunkman/Basalt-Ampere",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値はREADMEの作者報告であり、独立検証は未実施。Quick startの配布リンクはBasalt-Adaのリリースを指すため、Ampere向け配布物としての適合性は不明。",
+      "repo": "dunkman/Basalt-Ampere",
+      "stars": 192,
+      "forks": 25,
+      "open_issues": 9,
+      "size_kb": 63825,
+      "language": "C++",
+      "created": "2026-12-09",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135332779457974395"
+      ],
+      "fetched_at": "2026-12-22T12:53:41.146491+00:00",
+      "path": "entries/model-serving/dunkman-basalt-ampere.md",
+      "summary": "NVIDIA Ampere（sm_86）またはAda（sm_89）でLLMをローカル推論するエンジン。VRAMに収まらないMoEのexpertをRAMに配置でき、OpenAI・Anthropic APIを提供するとREADMEは説明する。"
+    },
+    {
       "name": "GSQ (Gumbel-Softmax Quantization for LLMs)",
       "genre": "model-serving",
       "url": "https://github.com/IST-DASLab/GSQ",
@@ -92311,6 +92543,35 @@
       "summary": "READMEによると、Shuraは単一のゲーム用GPUを備えたPCで35BのMixture-of-Expertsコーディングモデルをローカル実行することを目指すプロジェクトです。公開mainにはCUDA向けエンジン、VRAMガード、セッション保存・復元、オンデマンド読み込みなどが記載されています。AMD向けROCm/H"
     },
     {
+      "name": "glimmer-exl3-cpp",
+      "genre": "model-serving",
+      "url": "https://github.com/snirjhar-colab/glimmer-exl3-cpp",
+      "repo": "snirjhar-colab/glimmer-exl3-cpp",
+      "stars": 5,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 85,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135216340482818348"
+      ],
+      "fetched_at": "2026-12-22T13:00:29.887010+00:00",
+      "path": "entries/model-serving/snirjhar-colab-glimmer-exl3-cpp.md",
+      "summary": "Muse Glimmer 1.5 30BのEXL3重みを使ったローカルCUDA推論を提供する。DFlash2、時間順序を扱う動画入力、OpenAI互換クライアント向けのチャット接続を備えるとREADMEは説明している。動画の音声は無視され、サンプリングは最大120フレーム。"
+    },
+    {
       "name": "radiance-wsl",
       "genre": "model-serving",
       "url": "https://github.com/bruns20/radiance-wsl",
@@ -92497,6 +92758,37 @@
       "fetched_at": "2026-12-22T09:02:17.387702+00:00",
       "path": "entries/model-serving/shardiolabs-recipes.md",
       "summary": "Keystoneで利用するモデル配備レシピを参照できる。READMEにはMuse-Glimmer-1.5-30Bを含む複数モデルの設定例がGPU VRAM別に掲載されている。"
+    },
+    {
+      "name": "automoe",
+      "genre": "model-serving",
+      "url": "https://github.com/grumd/automoe",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub APIで不明。利用・再配布条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "grumd/automoe",
+      "stars": 3,
+      "forks": 1,
+      "open_issues": 1,
+      "size_kb": 3507,
+      "language": "C++",
+      "created": "2026-12-13",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135332779457974395"
+      ],
+      "fetched_at": "2026-12-22T12:54:00.862595+00:00",
+      "path": "entries/model-serving/grumd-automoe.md",
+      "summary": "GGUFモデルの重み、expert cache、KV cacheをGPUとホストRAMへ自動配置する。READMEではQwen4-35BのMTP、DFlash2外部engram、vision mmproj GGUFをサポートすると説明。対応GPUは1～2台で、2台ではtensor parallelを使用する。"
     },
     {
       "name": "dr-triton",
@@ -93493,6 +93785,30 @@
       "summary": "配布ページと公式READMEによると、Edge0-145B Q3_Kはedge0-strataエンジン上でローカル推論でき、edge0-inferのserveコマンドでローカルAPIサーバー、chatコマンドで対話を起動できます。配布者はRTX 5090 D 24 GBでの速度値とベンチマーク結果を掲載しています。"
     },
     {
+      "name": "FineRich-27B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/inclusionAI/finerich_27B",
+      "model": "inclusionAI/finerich_27B",
+      "license": "不明",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "27B固有の推論依存関係、配備条件、重みのライセンスはモデルカードを直接取得できず未確認。GitHubのApache-2.0表記はコードに関するもの。性能は作者の報告。",
+      "downloads": 390,
+      "likes": 2,
+      "created": "2026-12-17",
+      "updated": "2026-12-21",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135259798673223915"
+      ],
+      "fetched_at": "2026-12-22T12:59:32Z",
+      "path": "models/model-serving/inclusionai-finerich_27b.md",
+      "summary": "FineRichは文書、図表、スライド、ウェブページなどの文字を含む画像を対象とする視覚言語モデル系列。論文は細かな文字の認識と回答の根拠領域を扱う手法を説明している。性能の評価条件は論文とFRBenchを参照。"
+    },
+    {
       "name": "GLM-5.3-Flash hand-mixed GGUF（AJ-IQ2_XXS／AJ-IQ3_XXS）",
       "genre": "model-serving",
       "url": "https://huggingface.co/aj9o9/GLM-5.3-Flash-GGUF",
@@ -94334,6 +94650,30 @@
       "summary": "MetaのMuse Glimmer 1.5をベースとする画像・テキスト対応GGUFモデル。AtomicChatは拒否方向の編集を加えた実験的派生版と説明し、標準GGUF用のrank-1 LoRAも掲載している。編集後の拒否挙動やベンチマーク値は配布者の自己報告であり、独立実測として扱わない。"
     },
     {
+      "name": "Muse Glimmer 1.5 30B Uncensored NVFP4 for NInfer-all",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/WaveCut/Muse-Glimmer-1.5-30B-Uncensored-NVFP4-NInfer-all",
+      "model": "WaveCut/Muse-Glimmer-1.5-30B-Uncensored-NVFP4-NInfer-all",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は拒否応答の除去について短い動作確認のみを報告しており、除去の程度や他エンジンとの同等性は未確定。131,072トークンを超える文脈長はNInfer側で未検証。",
+      "downloads": 91862,
+      "likes": 7,
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135340585355513981"
+      ],
+      "fetched_at": "2026-12-22T12:52:27Z",
+      "path": "models/model-serving/wavecut-muse-glimmer-1.5-30b-uncensored-nvfp4-ninfer-all.md",
+      "summary": "配布元によると、テキスト生成、画像・動画入力、ツール呼び出し、DFlash2による推測デコードに対応。画像・動画には --vision を使用する。"
+    },
+    {
       "name": "Muse Glimmer 1.5 30B for Basalt (NVFP4)",
       "genre": "model-serving",
       "url": "https://huggingface.co/jesdga/Muse-Glimmer-1.5-Basalt",
@@ -94402,6 +94742,30 @@
       "fetched_at": "2026-12-20T21:21:13Z",
       "path": "models/model-serving/kujirachan-muse-glimmer-1.5-30b-chips-abliterated-gguf.md",
       "summary": "Muse-Glimmer-1.5-30Bを基にしたGGUF形式の文章生成モデル。配布者はCHiPSによって拒否挙動を低減したと説明している。Q8_0での評価結果は配布者の報告。"
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B-NVFP4-OpenUncensored-LoRA",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/grumd0/Muse-Glimmer-1.5-30B-NVFP4-OpenUncensored-LoRA",
+      "model": "grumd0/Muse-Glimmer-1.5-30B-NVFP4-OpenUncensored-LoRA",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hugging Faceのモデルカード本文は直接取得できなかった。rank-1、7.5 MB、編集対象層と効果は転載された作者説明に基づき、直接照合できていない。対応ランタイムの版と具体的な起動条件も未確認。",
+      "downloads": 100,
+      "likes": 6,
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135340585355513981"
+      ],
+      "fetched_at": "2026-12-22T12:52:14Z",
+      "path": "models/model-serving/grumd0-muse-glimmer-1.5-30b-nvfp4-openuncensored-lora.md",
+      "summary": "Muse Glimmer 1.5 30B NVFP4向けのLoRAアダプター。Hugging Faceの一覧では画像・テキスト入力からテキストを生成するモデルとして分類されている。作者説明の転載では、推論時にOpenUncensored由来の変更を適用する用途とされる。"
     },
     {
       "name": "Muse-Glimmer-1.5-30B-QSA-Indexer",
@@ -99617,6 +99981,37 @@
       "summary": "FreeCADはパラメトリック3Dモデラー。モデル履歴のパラメーターを変更して設計を修正できる。拘束付き2Dスケッチを作成して立体形状の基礎にし、寸法調整や3Dモデルからの製作用図面作成も行える。READMEでは製品設計、機械工学、建築などを用途として挙げている。"
     },
     {
+      "name": "ntfy",
+      "genre": "other",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "repo": "binwiederhier/ntfy",
+      "license": "Apache-2.0",
+      "language": "Go",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。セルフホストの詳細な実行条件は添付READMEに記載されていない。",
+      "stars": 36253,
+      "forks": 1821,
+      "open_issues": 400,
+      "size_kb": 45536,
+      "created": "2021-10-23",
+      "updated": "2026-12-21",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134178100535566490"
+      ],
+      "fetched_at": "2026-12-22T12:50:22.614104+00:00",
+      "path": "entries/other/binwiederhier-ntfy.md",
+      "summary": "HTTPベースのpub-sub通知サービス。スクリプトからスマートフォンやデスクトップへ通知を送信できる。READMEではPUT/POSTによる送信を案内している。"
+    },
+    {
       "name": "TimesFM",
       "genre": "other",
       "url": "https://github.com/google-research/timesfm",
@@ -99985,6 +100380,35 @@
       "fetched_at": "2026-11-16T22:00:59Z",
       "path": "entries/other/googleworkspace-cli.md",
       "summary": "Gmail・Drive・Calendar・Sheets・Docs・Chat・Admin など Workspace の各 API を gws <service> <resource> <method> の1コマンドで呼び、結果を JSON で返す（例: gws drive files list --params '{\"p"
+    },
+    {
+      "name": "Gitleaks",
+      "genre": "other",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "repo": "gitleaks/gitleaks",
+      "stars": 32017,
+      "forks": 2498,
+      "open_issues": 609,
+      "size_kb": 5672,
+      "language": "Go",
+      "created": "2018-01-27",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134178100535566490"
+      ],
+      "fetched_at": "2026-12-22T12:50:01.270648+00:00",
+      "path": "entries/other/gitleaks-gitleaks.md",
+      "summary": "Git履歴、ディレクトリ、ファイル、標準入力からパスワード、APIキー、トークンなどを検出する。検出結果はJSON、CSV、SARIFなどで出力できる。すべての秘密情報の検出を保証するものではない。"
     },
     {
       "name": "Mantine",
@@ -115148,6 +115572,35 @@
       "summary": "HaxeFlixelを使ったゲーム開発の基盤として、READMEはネイティブに対象にできるプラットフォームがあると説明しています。具体的な対象一覧はREADME内の画像に示されています。"
     },
     {
+      "name": "RepoBar",
+      "genre": "other",
+      "url": "https://github.com/steipete/RepoBar",
+      "repo": "steipete/RepoBar",
+      "stars": 2240,
+      "forks": 139,
+      "open_issues": 1,
+      "size_kb": 12135,
+      "language": "Swift",
+      "created": "2025-11-24",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 13,
+      "commits_90d": 44,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134178100535566490"
+      ],
+      "fetched_at": "2026-12-22T12:51:19.043385+00:00",
+      "path": "entries/other/steipete-repobar.md",
+      "summary": "READMEによると、macOSのメニューバーでGitHubリポジトリのIssue、PR、CI、リリース、API制限を確認できる。ローカルチェックアウトを設定すると、ブランチや未コミット変更も表示する。"
+    },
+    {
       "repo": "physicsdolphin/nv-uefi-unlocker",
       "name": "nv-uefi-unlocker",
       "genre": "other",
@@ -129548,6 +130001,37 @@
       "fetched_at": "2026-12-22T08:42:35.257350+00:00",
       "path": "entries/other/jameshyojaelee-figsmith.md",
       "summary": "公式READMEは、科学図版・生物学的模式図・科学アニメーションを作成するローカル中心のスタジオとして説明しています。Desktop、WASMブラウザー版、静的HPC CLIを案内し、図版監査、MCP連携、SVG・PDF・画像・動画などの出力機能を記載しています。これらはREADME上の説明で、個別機能の実動作は独立確"
+    },
+    {
+      "name": "Learning by Prediction",
+      "genre": "other",
+      "url": "https://github.com/jsmy-CTH/predictive-representations",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿が紹介するRes-JEPAの実装や実験数値は添付READMEから確認できない。ライセンスと実行環境の詳細は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "jsmy-CTH/predictive-representations",
+      "stars": 28,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 2448,
+      "language": "TeX",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135342646982013304"
+      ],
+      "fetched_at": "2026-12-22T13:05:05.476189+00:00",
+      "path": "entries/other/jsmy-cth-predictive-representations.md",
+      "summary": "JEPAの自己予測と固定ターゲット予測の比較、表現の幅とタスク性能の関係を論文で調べられる。LaTeX、証明、Lean 4の関連資料へのリンクがある。"
     },
     {
       "name": "Pomelu",
@@ -153104,6 +153588,37 @@
       "fetched_at": "2026-11-30T15:26:00.865858+00:00",
       "path": "entries/video-gen/spellbound-labs-vfx.lab.md",
       "summary": "ブラウザー上で3Dパスに沿うパーティクル、リボン、シェーダーメッシュなどのエフェクトを作成できます。レイヤーをタイムラインに並べ、カーブや尺を編集できます。スターターエフェクト26種、見た目16種、配色パレット10種がREADMEに記載されています。画像・動画を背景やスプライトとして取り込めるほか、動画、スプライトシー"
+    },
+    {
+      "name": "H3-tela Studio",
+      "genre": "video-gen",
+      "url": "https://github.com/FX-FeiHou/H3-tela-Studio",
+      "repo": "FX-FeiHou/H3-tela-Studio",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるクラウド実行、再配音、顔修復はREADMEでは確認できない。長動画人物替換の対応尺、必要VRAM、クラウド料金は不明。無料・非商用限定。 GitHub APIでライセンスを確認できていません。",
+      "stars": 77,
+      "forks": 14,
+      "open_issues": 7,
+      "size_kb": 3161,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 17,
+      "commits_90d": 17,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/abcz88888/status/2135330107908935908"
+      ],
+      "fetched_at": "2026-12-22T12:58:50.426224+00:00",
+      "path": "entries/video-gen/fx-feihou-h3-tela-studio.md",
+      "summary": "READMEによると、MiniMax-H3推論エンジンtelaを使い、多画像参照の動画生成、先頭・末尾フレーム指定、人物置換、画像生成を操作できる。素材管理、履歴、オンライン更新、MCP経由の操作にも対応すると説明されている。実用性・再現性は未確認。"
     },
     {
       "name": "H3 AutoVideo Skillpack",
