@@ -1,5 +1,5 @@
 {
-  "count": 5449,
+  "count": 5458,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6552,6 +6552,37 @@
       "summary": "three.js（WebGL2）向けのリアルタイム海レンダラ。FFT による波、岸の砕波、泡、スワッシュ、コースティクス、水中表現、浮力、島のデモシーンをまとめて実装。"
     },
     {
+      "name": "SC-GS",
+      "genre": "3d-motion",
+      "url": "https://github.com/CVMI-Lab/SC-GS",
+      "repo": "CVMI-Lab/SC-GS",
+      "license": "MIT",
+      "stars": 662,
+      "language": "Python",
+      "created": "2023-12-04",
+      "updated": "2025-06-27",
+      "forks": 42,
+      "open_issues": 32,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 101209,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と機能の記述は公式READMEに基づきますが、実用性・再現性は独立に確認していません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134219692285780345"
+      ],
+      "fetched_at": "2026-12-22T09:41:54.644660+00:00",
+      "path": "entries/3d-motion/cvmi-lab-sc-gs.md",
+      "summary": "単眼の動的動画から得た画像列を入力として、疎な制御点で動きを表現し、3D Gaussianを駆動して動的視点合成とモーション編集を行う手法とコードを公開しています。READMEにはGUIでの学習、評価、制御点の表示、ARAPによる編集の手順があります。"
+    },
+    {
       "name": "Magic UV",
       "genre": "3d-motion",
       "url": "https://github.com/nutti/Magic-UV",
@@ -12788,6 +12819,24 @@
       "summary": "公式モデルカードでは、短い英語キャプションから全身の3Dモーションを継続生成し、生成中にキャプションを切り替えられると説明されています。切り替えは4フレームごとの次のステップで反映され、それまでの動きを文脈として保つ設計です。出力は30 fpsの22関節スケルトンで、キャラクターリグへのリターゲットは利用者側で行います"
     },
     {
+      "name": "RealMarvelXのGPT-6.3 Astra＋Blenderによる顔の動き転写ワークフロー紹介",
+      "genre": "3d-motion",
+      "url": "https://x.com/RealMarvelX/status/2134208122268881224",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は表情ごとに動きが追従すると述べているが、使用したAI機能、モデル構成、設定、入力素材、具体的な転写手順は投稿本文に記載されていない。手順の再現性と出力品質は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134208122268881224"
+      ],
+      "fetched_at": "2026-12-22T09:47:08.043920+00:00",
+      "path": "articles/2026-12-19-author-realmarvelx-gpt-6.3-astra-blender.md"
+    },
+    {
       "name": "RoMo Hands",
       "genre": "3d-motion",
       "url": "https://romodataset.github.io/romo-hands/",
@@ -12834,6 +12883,22 @@
       "risk_notes": "配布元の独自SAM Licenseと手動承認ゲート、元映像の人物の同意・プライバシーに注意。UI比較映像は精度・一貫性の独立測定ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-08",
       "path": "articles/2026-11-09-https-x.com-l_arch_01-status-2119383964167409667.md"
+    },
+    {
+      "name": "SC-GS: Sparse-Controlled Gaussian Splatting for Editable Dynamic Scenes",
+      "genre": "3d-motion",
+      "url": "https://yihua7.github.io/SC-GS-web/",
+      "published": "2023-12-04",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134219692285780345"
+      ],
+      "fetched_at": "2026-12-22T09:41:24.972421+00:00",
+      "path": "articles/2023-12-04-author-sc-gs-sparse-controlled-gaussian-splatting-for-editable-dynamic-scenes.md"
     },
     {
       "type": "link",
@@ -29333,6 +29398,24 @@
       "path": "articles/2026-07-19-author-claude-second-brain-folder-workflow-the-complete-guide.md"
     },
     {
+      "name": "Claude Slidesでスライドを作成・編集・発表する",
+      "genre": "article",
+      "url": "https://x.com/okapi_fukugyo/status/2122476307170902209",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は英語資料と日本語資料をボタンで相互翻訳できると述べているが、確認した公式資料ではこの機能を確認できなかった。6種類の作例や翻訳の実用性も独立には検証していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2122476307170902209"
+      ],
+      "fetched_at": "2026-12-22T09:48:55.995356+00:00",
+      "path": "articles/2026-11-16-author-claude-slides.md"
+    },
+    {
       "name": "Claude Whiteboards・Sheets・Dataの紹介",
       "genre": "article",
       "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
@@ -31691,6 +31774,24 @@
       ],
       "fetched_at": "2026-11-10T09:28:11Z",
       "path": "articles/2026-11-02-author-giving-every-team-a-data-scientist-with-grok-bot.md"
+    },
+    {
+      "name": "Google AdMobのAIツール：Ask AdMobとエージェントスキル",
+      "genre": "article",
+      "url": "https://blog.google/products/publisher-connections/new-google-admob-tools/",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Ask AdMobは記事公開時点で今後数か月以内にテスト開始予定、MCPサーバーは初期テスト中とされるが、対象者や利用条件は記事に記載されていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/rit4moTV/status/2122465025570804096"
+      ],
+      "fetched_at": "2026-12-22T09:36:36.048446+00:00",
+      "path": "articles/2026-11-16-author-google-admob-ai-ask-admob.md"
     },
     {
       "name": "Google DeepMind、細胞応答を予測するCellGemmaを公開",
@@ -34123,6 +34224,24 @@
       "path": "articles/2026-11-02-naresh-waghela-hastimal-jangid-making-local-llms-usable-on-8gb-gpus.md"
     },
     {
+      "name": "Martel: A Persistent 3D World Generator",
+      "genre": "article",
+      "url": "https://worldlabs.ai/blog/martel",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はMartelを研究探索として紹介している。記事から利用可能な配布物や実用・再現性は確認できていないため、未検証として扱う。技術レポートへのリンクはあるが、今回そのPDF本文を取得できなかった。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135213311151247838"
+      ],
+      "fetched_at": "2026-12-22T09:36:35.608543+00:00",
+      "path": "articles/2026-12-21-author-martel-a-persistent-3d-world-generator.md"
+    },
+    {
       "name": "Material Painterを使った部分編集の報告",
       "genre": "article",
       "url": "https://x.com/heyhaigh/status/2119221188404855014",
@@ -34832,6 +34951,24 @@
       ],
       "fetched_at": "2026-11-20T00:13:44.488907+00:00",
       "path": "articles/2026-11-07-author-muse.md"
+    },
+    {
+      "name": "MuseでXデータを全文検索できるようにした流れと、バイブコーディングの進め方",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2121847863911305618",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MuseでXデータを全文検索できるようになったという点は著者の報告で、独立した動作確認はしていない。投稿本文にあるのは開発の進め方の要点であり、Xデータの取り込みや検索機能の具体的な設定手順は確認できない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/tetumemo/status/2122464822856134727"
+      ],
+      "fetched_at": "2026-12-22T09:35:43.738391+00:00",
+      "path": "articles/2026-11-15-author-muse-x.md"
     },
     {
       "name": "Museで試作し入力素材をSeedanceへ引き継ぐ動画制作案",
@@ -56842,6 +56979,37 @@
       "summary": "AIエージェントがコードで映像やグラフィックスを作り、MP4へレンダリングするためのルールとレシピを提供する。READMEではCanvas 2D、WebGL、Three.js、Web Audioを使う例を挙げ、キネティックタイポグラフィ、3Dシーン、ピクセル表現、ゲーム風演出、音声同期、長尺映像向けの構成を紹介している"
     },
     {
+      "name": "OpenGame Game UI Database",
+      "genre": "coding-agent",
+      "url": "https://github.com/opengamehq/game-ui-database",
+      "repo": "opengamehq/game-ui-database",
+      "license": "unknown",
+      "stars": 66,
+      "language": "unknown",
+      "created": "2026-12-15",
+      "updated": "2026-12-20",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 944,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンス識別子は取得済み情報で確認できません。READMEは利用可能な用途と再配布制限を説明していますが、詳細な条件はLICENSE.mdの確認が必要です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135223243271467414"
+      ],
+      "fetched_at": "2026-12-22T09:35:20.973264+00:00",
+      "path": "entries/coding-agent/opengamehq-game-ui-database.md",
+      "summary": "READMEによると、ゲームに着想を得たUI画面を、ゲーム名・画面種別・描画スタイルなどで検索できます。画面の検索・詳細取得、セット内の全画面取得、セットに付属するゲームプレイ動画の取得をMCPサーバーから利用できます。CLIと読み取り専用HTTP APIも案内されています。README記載の収録数は15,112画面、"
+    },
+    {
       "name": "ArchLayers",
       "genre": "coding-agent",
       "url": "https://github.com/wei-yuming/archlayers-skill",
@@ -70009,6 +70177,37 @@
       "fetched_at": "2026-12-13T00:25:12.332448+00:00",
       "path": "entries/image-gen/openvisionbanana-openvisionbanana.md",
       "summary": "公式READMEによると、FLUX.2 [klein]を微調整したモデルで、プロンプトによりセマンティック・インスタンス・参照セグメンテーション、深度・表面法線推定、画像編集、テキストからの画像生成を行います。READMEはベンチマーク上の性能も報告していますが、ここでは著者らの報告として扱います。"
+    },
+    {
+      "name": "PixelMatte",
+      "genre": "image-gen",
+      "url": "https://github.com/White-YC/pixelmatte",
+      "repo": "White-YC/pixelmatte",
+      "license": "Apache-2.0",
+      "stars": 196,
+      "language": "Python",
+      "created": "2026-11-25",
+      "updated": "2026-11-28",
+      "forks": 8,
+      "open_issues": 2,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 26890,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2134212161098441115"
+      ],
+      "fetched_at": "2026-12-22T09:44:57.856618+00:00",
+      "path": "entries/image-gen/white-yc-pixelmatte.md",
+      "summary": "画像と同じサイズのトライマップからアルファマットを予測する。READMEによると、pixel-space diffusion transformerで1回のネットワーク評価を行い、VAEを使わず、LayerShiftと高解像度で細部を補正するHigh-Pass Refinerを備える。トライマップは単一チャンネルで、0"
     },
     {
       "name": "MonoPix",
