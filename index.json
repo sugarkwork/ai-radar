@@ -1,5 +1,5 @@
 {
-  "count": 5552,
+  "count": 5578,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19867,6 +19867,37 @@
       "summary": "READMEによると、Skillと付属テンプレートを使って情報密度の高い複雑なPPTや、簡約・ビジネス風のPPTを生成できる。テンプレートを選び、edits.jsonを使ってPPTXをビルドし、必要に応じてプレビューをレンダリングする手順が案内されている。生成品質や複数モデルでの動作はREADMEに記載された作者の説明"
     },
     {
+      "name": "ARTEX",
+      "genre": "agent-framework",
+      "url": "https://github.com/RuoJi6/ARTEX",
+      "repo": "RuoJi6/ARTEX",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは企業の許可を得たセキュリティテストと研究学習に用途を限定するよう注意している。実用性と再現性は独立確認していない。",
+      "stars": 4220,
+      "forks": 2423,
+      "open_issues": 101,
+      "size_kb": 11626,
+      "language": "Go",
+      "created": "2026-10-09",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/wquguru/status/2134189495750713407"
+      ],
+      "fetched_at": "2026-12-22T12:30:38.726760+00:00",
+      "path": "entries/agent-framework/ruoji6-artex.md",
+      "summary": "公式READMEはARTEXを「AI 自主渗透测试系统（Go 后端 + Next.js 前端）」と説明し、資産の探索、タスク実行、検出結果や資産の表示、操作承認などの画面を紹介している。ScopeSentryから資産データを同期し、ARTEXの資産グラフに取り込む手順も記載されている。これらはREADME上の説明であり"
+    },
+    {
       "name": "Speakr",
       "genre": "agent-framework",
       "url": "https://github.com/murtaza-nasir/speakr",
@@ -20678,6 +20709,37 @@
       "type": "repo",
       "path": "entries/agent-framework/stripe-ai.md",
       "summary": "Stripe公式のAI向けリポジトリ。エージェントプラグイン/スキル（skills/ に stripe-pay、stripe-best-practices、stripe-docs、stripe-projects、stripe-apps、stripe-directory、metronome、upgrade-stripe "
+    },
+    {
+      "name": "PyGPT",
+      "genre": "agent-framework",
+      "url": "https://github.com/szczyglis-dev/py-gpt",
+      "repo": "szczyglis-dev/py-gpt",
+      "license": "unknown",
+      "stars": 2068,
+      "language": "Python",
+      "created": "2023-04-09",
+      "updated": "2026-10-06",
+      "forks": 359,
+      "open_issues": 72,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 118016,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文が示すGPT-6.3 Astraでの具体的なビルド実例は、添付READMEから確認できない。ライセンスはGitHub API上で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134193182690676803"
+      ],
+      "fetched_at": "2026-12-22T12:30:42.266948+00:00",
+      "path": "entries/agent-framework/szczyglis-dev-py-gpt.md",
+      "summary": "公式READMEはPyGPTをLinux・Windows・macOS向けのデスクトップAIアシスタントと説明し、チャット、Agents、RAG、画像・動画生成、音声入出力、MCP、ファイル処理などの機能を列挙している。対応モデルや利用できる機能はプロバイダー、モデル、設定に依存する。"
     },
     {
       "name": "affectUI",
@@ -57849,6 +57911,35 @@
       "summary": "Claude Codeのスキルとして、話題の調査とナレーション原稿作成、録音音声の単語単位のタイミング抽出、絵コンテ作成、場面アニメーション、プレゼンターの口の動き・ポーズ・まばたきの同期、動画のレンダリングと同期確認を行うとREADMEは説明しています。1920×1080・60fpsの動画と、依頼時の縦長版を案内して"
     },
     {
+      "name": "pi-swarm",
+      "genre": "coding-agent",
+      "url": "https://github.com/huggingface/pi-swarm",
+      "repo": "huggingface/pi-swarm",
+      "license": "Apache-2.0",
+      "stars": 76,
+      "language": "TypeScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-18",
+      "forks": 10,
+      "open_issues": 2,
+      "commits_30d": 37,
+      "commit_cadence": "daily",
+      "commits_90d": 37,
+      "size_kb": 5487,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134185478941286440"
+      ],
+      "fetched_at": "2026-12-22T12:22:41.682147+00:00",
+      "path": "entries/coding-agent/huggingface-pi-swarm.md",
+      "summary": "Pi上でコーディングタスクを複数メンバーに分担する拡張機能です。セッションのモデルが計画を作り、利用者が開始を承認します。メンバーは共有ボードで連携し、検証役が成果を確認します。READMEでは、Gitリポジトリ内ならメンバーごとにworktreeを使い、そうでなければ専用サブフォルダを使うと説明されています。"
+    },
+    {
       "name": "Codex Agents/Subagents Library",
       "genre": "coding-agent",
       "url": "https://github.com/proflead/codex-agents-library",
@@ -58405,6 +58496,35 @@
       "summary": "Diorama SVG、Worlds、Pixel、Ditherの4種類のエージェントスキルを提供する。説明をもとに、インタラクティブなSVGイラスト、人物が動くミニチュアの物語、ディザ処理したピクセルアートなどを作成し、オフラインで開ける単一HTMLにする。READMEは各スキルの描画方式や出力サイズの目安も説明してい"
     },
     {
+      "name": "pi-lsp-extension",
+      "genre": "coding-agent",
+      "url": "https://github.com/samfoy/pi-lsp-extension",
+      "repo": "samfoy/pi-lsp-extension",
+      "license": "MIT",
+      "stars": 43,
+      "language": "TypeScript",
+      "created": "2026-03-10",
+      "updated": "2026-09-24",
+      "forks": 28,
+      "open_issues": 18,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 18,
+      "size_kb": 284,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134182018527232490"
+      ],
+      "fetched_at": "2026-12-22T12:26:56.685944+00:00",
+      "path": "entries/coding-agent/samfoy-pi-lsp-extension.md",
+      "summary": "Pi に LSP サーバーを接続し、診断、シンボル情報、定義・参照検索、リネームのプレビュー、コードアクション、補完などを利用できる。READMEによると、LSPが起動していない場合に一部ツールはtree-sitterへフォールバックし、LSPが稼働中ならwrite/edit後に変更ファイルのエラーを結果へ自動追加する"
+    },
+    {
       "name": "grokbot-skills",
       "genre": "coding-agent",
       "url": "https://github.com/jeremybrasher/grokbot-skills",
@@ -58465,6 +58585,37 @@
       "fetched_at": "2026-12-01T11:39:11.075770+00:00",
       "path": "entries/coding-agent/mergisi-awesome-grokbot.md",
       "summary": "Grok Bot向けのコピペ用プロフィールを集めたリポジトリ。READMEには、生産性、マーケティング、営業、運用、開発などの用途別ボット、チーム構成例、開始用ゴールリンク、OpenClaw/HermesのSOUL.mdをGrok Botプロフィールへ変換する手順、プラグインの追加・有効化手順が案内されている。READ"
+    },
+    {
+      "name": "Save My Astra",
+      "genre": "coding-agent",
+      "url": "https://github.com/fengxiaohu/save-my-astra",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README に記載されたモデル名が現在の利用環境で選択可能か、設定どおりに子 agent が起動するかは独立確認していない。README は astra-luna の組み合わせを測定対象の仮説として説明しており、コスト削減を実証した結果ではない。",
+      "repo": "fengxiaohu/save-my-astra",
+      "stars": 41,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 153,
+      "language": "Python",
+      "created": "2026-09-07",
+      "updated": "2026-09-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134193182690676803"
+      ],
+      "fetched_at": "2026-12-22T12:30:36.378851+00:00",
+      "path": "entries/coding-agent/fengxiaohu-save-my-astra.md",
+      "summary": "Codex の親 agent を gpt-6-astra、spawn される子 agent を gpt-5.6-luna または gpt-5.6-terra に割り当てる設定を導入する。README では Luna を既定 worker、Luna を spawn 許可リストで使えない場合の Terra を代替と説明して"
     },
     {
       "name": "design-engineering",
@@ -59865,6 +60016,37 @@
       "summary": "Claude Codeの4役割のエージェントパイプラインで、トピック、研究論文、数学概念をもとにManim Communityでアニメーションを構成・レンダリングする。出力は動画に加え、ストーリーボード、シーンごとのPythonファイル、ナレーション原稿、summary.md。READMEではライブアクション映像、フレ"
     },
     {
+      "name": "Pi Tavily Web Search & Extract Extension",
+      "genre": "coding-agent",
+      "url": "https://github.com/shaftoe/pi-tavily-tools",
+      "repo": "shaftoe/pi-tavily-tools",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Tavilyの無料枠（月1,000リクエスト、README記載）やプラン条件は変わる可能性があり、現行条件は未確認。",
+      "stars": 10,
+      "forks": 2,
+      "open_issues": 8,
+      "size_kb": 600,
+      "language": "TypeScript",
+      "created": "2026-04-05",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 12,
+      "commits_90d": 31,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134182018527232490"
+      ],
+      "fetched_at": "2026-12-22T12:26:42.239788+00:00",
+      "path": "entries/coding-agent/shaftoe-pi-tavily-tools.md",
+      "summary": "READMEは、Pi coding agentにTavily APIを使った web_search と web_extract の2つのツールを追加すると説明している。検索は期間や検索深度、画像、raw contentを指定でき、抽出は複数URL（最大20件）、出力形式、画像、クエリによる絞り込みを指定できるとしている"
+    },
+    {
       "name": "Unbloat",
       "genre": "coding-agent",
       "url": "https://github.com/GaryChen21/unbloat",
@@ -60020,6 +60202,37 @@
       "fetched_at": "2026-12-21T16:42:34.180123+00:00",
       "path": "entries/coding-agent/raihankhan-rk-diffjury.md",
       "summary": "READMEによると、公開GitHub PRのURLを入力してAnalyzeを実行すると、PRのタイトル・本文・差分・貢献者情報を取得し、TypeSafe JevのsystemOne判定を実行する。リスクスコア、レビュー深度、設計・セキュリティ確認の要否、テスト不足、影響範囲、判定などを表示する。大きなPRはJevの約"
+    },
+    {
+      "name": "pi-openai-compat",
+      "genre": "coding-agent",
+      "url": "https://github.com/BillJr99/pi-openai-compat",
+      "repo": "BillJr99/pi-openai-compat",
+      "license": "unknown",
+      "stars": 9,
+      "language": "TypeScript",
+      "created": "2026-05-12",
+      "updated": "2026-12-21",
+      "forks": 10,
+      "open_issues": 2,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 83,
+      "size_kb": 690,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プロバイダー一覧はコミュニティ提供の便宜的なテンプレートで、READMEも推奨やデータ取扱いを保証していないと記載。各プロバイダーの料金、無料枠、上限、カード要否、利用条件はこのREADMEだけでは確定できない。ライセンスは取得済み情報でunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134182018527232490"
+      ],
+      "fetched_at": "2026-12-22T12:26:19.903635+00:00",
+      "path": "entries/coding-agent/billjr99-pi-openai-compat.md",
+      "summary": "piにOpenAI互換のLLMエンドポイントをプロバイダーとして登録し、そのモデルをpi標準の/model一覧とCtrl+Lの切替画面に表示する拡張。複数プロバイダーを同時登録できる。READMEにはOpenRouter、NVIDIA NIM、Nous Research Portalなどのテンプレートが掲載されている。"
     },
     {
       "name": "Desk Hamlet",
@@ -60948,6 +61161,37 @@
       "fetched_at": "2026-11-25T17:28:11.522640+00:00",
       "path": "entries/coding-agent/cmdaltctr-model-effort-router.md",
       "summary": "Claude Codeの各タスクのプロンプトを分類し、メイン会話のreasoning effortと、開始時のサブエージェントのmodel・effortを設定するmodです。任意で安価なモデルへの委任を促すヒントも出します。リクエストごとのmodelとeffortはフッターで確認できます。"
+    },
+    {
+      "name": "pi-clipboard",
+      "genre": "coding-agent",
+      "url": "https://github.com/ZioTino/pi-clipboard",
+      "repo": "ZioTino/pi-clipboard",
+      "license": "MIT",
+      "stars": 1,
+      "language": "TypeScript",
+      "created": "2026-12-04",
+      "updated": "2026-12-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 41,
+      "commit_cadence": "daily",
+      "commits_90d": 41,
+      "size_kb": 989,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・性能・テスト件数は作者の説明であり、独立した実機検証は未確認。実用性と再現性も未確認。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134182018527232490"
+      ],
+      "fetched_at": "2026-12-22T12:27:12.666358+00:00",
+      "path": "entries/coding-agent/ziotino-pi-clipboard.md",
+      "summary": "Pi coding agentでクリップボードの画像を貼り付け、メッセージに画像添付として含める拡張機能。READMEでは、WSL、Linux、macOS、Windowsに対応し、貼り付け画像のプレビュー、複数画像、画像の削除、Windowsクリップボード履歴の利用などを説明している。これらはREADMEに記載された機"
     },
     {
       "name": "Éclair Skills",
@@ -61903,6 +62147,30 @@
       "fetched_at": "2026-12-21T23:11:05Z",
       "path": "models/coding-agent/internscience-sage-a1.5.md",
       "summary": "配布者のモデルカードでは、長いタスクの分解・実行、サブエージェントへの並列委任、途中経過と証拠の確認、方針の見直し、外部ツール連携を特徴として説明しています。科学・専門分野の推論やコード関連タスクも用途として挙げています。これらは配布者の説明・評価であり、独立した実測結果ではありません。"
+    },
+    {
+      "name": "SmolSwarm-9B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+      "model": "HuggingFaceSwarms/SmolSwarm-9B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードでは学習データは競技数学とされ、数学以外のタスクや多言語性能は評価されていません。日本語対応は不明です。性能値は作者による評価報告であり、独立実測ではありません。",
+      "downloads": 1977,
+      "likes": 331,
+      "created": "2026-12-15",
+      "updated": "2026-12-17",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134185478941286440"
+      ],
+      "fetched_at": "2026-12-22T12:22:24Z",
+      "path": "models/coding-agent/huggingfaceswarms-smolswarm-9b.md",
+      "summary": "Qwen3.5-9Bを自己蒸留で調整し、共有メッセージボードを使う複数エージェントの協調向けにした9Bモデル。各エージェントが同じ問題に取り組み、計画や途中結果を共有して互いの解答を確認する設計です。作者はAoPS-400で4エージェント時の正答率76.0%と報告しています。これは作者側の評価結果で、独立した実測ではあ"
     },
     {
       "name": "SolanaOS Lean Prover 7B (GGUF)",
@@ -63195,6 +63463,37 @@
       "fetched_at": "2026-12-21T06:55:50.003331+00:00",
       "path": "entries/eval/balaena01-gguf-neuron-explorer.md",
       "summary": "GGUFモデルのMLPニューロンを順位付けし、出力方向を操作できる。ランダム方向との比較、制御ベクトルの書き出し、3D Web UI、MCP経由の操作をREADMEが説明している。モデルの対応構造によって書き出し形式の制約が異なる。"
+    },
+    {
+      "name": "801-30B — No Second Run: Does RSI Stop at Frontier Pre-training?",
+      "genre": "eval",
+      "url": "https://github.com/GAIR-NLP/801-30B",
+      "repo": "GAIR-NLP/801-30B",
+      "license": "Apache-2.0",
+      "stars": 101,
+      "language": "unknown",
+      "created": "2026-11-01",
+      "updated": "2026-11-04",
+      "forks": 9,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 17,
+      "size_kb": 45417,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは801-30B-A3B-Baseは「coming soon」。モデル本体の入手可否や、README記載の手法・結果の独立再現性は確認できない。性能値・改善幅はプロジェクト側の報告。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122511299728859629"
+      ],
+      "fetched_at": "2026-12-22T12:34:05.036550+00:00",
+      "path": "entries/eval/gair-nlp-801-30b.md",
+      "summary": "公式READMEは、事前学習全体を一度しか実行できない状況でRSIを成立させるため、再実行可能な小さなループに分ける設計を説明している。内容は、インフラ・データのデバッグ、Tiny-SFTなどによるチェックポイントの事後学習ポテンシャル評価、経験的判断を指標化する分類器開発・サイト発見・クロール網羅性の改善。READM"
     },
     {
       "name": "CS329Z Assignment 2: Building an Evaluation Task",
@@ -78123,6 +78422,37 @@
       "summary": "GPT‑6.3 Astraを使った作品と制作向けリソースを一覧し、作品カードから元投稿、MP4、コードまたはデモ（ある場合）へ移動できます。カテゴリ別の作品一覧とResourcesも用意されています。"
     },
     {
+      "name": "Awesome GPT-6.3 Astra",
+      "genre": "link-inspiration",
+      "url": "https://github.com/fengyiqicoder/awesome-gpt-6.3-astra",
+      "repo": "fengyiqicoder/awesome-gpt-6.3-astra",
+      "license": "CC0-1.0",
+      "stars": 82,
+      "language": "unknown",
+      "created": "2026-12-12",
+      "updated": "2026-12-19",
+      "forks": 8,
+      "open_issues": 2,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 48372,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の作品数や「GPT-6.3 Astraで構築」の帰属はリポジトリ側の説明であり、個々の作品やリンクの現在の動作を独立検証したものではない。READMEにあるリンク確認日は2026-12-19。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134193182690676803"
+      ],
+      "fetched_at": "2026-12-22T12:26:19.892077+00:00",
+      "path": "entries/link-inspiration/fengyiqicoder-awesome-gpt-6.3-astra.md",
+      "summary": "GPT-6.3 Astraで作られたとREADMEが紹介する作品や動画デモをカテゴリ別に閲覧できる。掲載例にはゲーム、3Dワールド・シーン、Webページ・ツール、アニメーション・映像、モーショングラフィックスなどが含まれる。"
+    },
+    {
       "name": "Helans AI · 抖音 AI 短视频获客与带货",
       "genre": "link-inspiration",
       "url": "https://github.com/hahaxiang27/helans-douyin",
@@ -78183,6 +78513,37 @@
       "last_release_at": "",
       "path": "entries/link-inspiration/du8866-nice-awesome-ai-drama.md",
       "summary": "按剧本、分镜、角色与场景资产、视频生成、配音口型、剪辑和发布等环节，整理 AI 短剧与漫剧相关工具；README 还提供零代码、一站式平台、全本地和 Agent 工作流示例。"
+    },
+    {
+      "name": "Awesome GPT-6.3 Astra",
+      "genre": "link-inspiration",
+      "url": "https://github.com/dataelement/awesome-gpt-6.3-astra",
+      "repo": "dataelement/awesome-gpt-6.3-astra",
+      "license": "CC0-1.0",
+      "stars": 9,
+      "language": "unknown",
+      "created": "2026-12-10",
+      "updated": "2026-12-12",
+      "forks": 1,
+      "open_issues": 2,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 21855,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載内容はリポジトリ作者がXから収集し手作業で確認したと説明している。各作品や作者の説明、制作時間・費用などの主張は独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134193182690676803"
+      ],
+      "fetched_at": "2026-12-22T12:27:22.355040+00:00",
+      "path": "entries/link-inspiration/dataelement-awesome-gpt-6.3-astra.md",
+      "summary": "GPT-6.3 Astraで作られた作品の動画デモを、プレビューと作者クレジット付きで閲覧できる。READMEは93件を掲載するとしている。"
     },
     {
       "name": "Agent Skills",
@@ -94287,6 +94648,30 @@
       "summary": "MistralとNVIDIAが共同事前学習したMistral 5 Nano PreviewのNInfer v4変換版です。モデルカードは画像入力、ツール呼び出し、構造化出力、MTPによる投機的デコードを説明しています。動画入力には対応しません。画像入力には --vision --vision-residency res"
     },
     {
+      "name": "NemoChonk-Nano-95B-A7B-Preview GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/ox-ox/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "model": "ox-ox/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での動作・再現性は未確認。ページ記載のM3 Maxでの速度や長文検索結果は作者による測定報告であり、独立検証ではない。記載の実行例は128 GB Mac環境を含む。",
+      "downloads": 47597,
+      "likes": 4,
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134168360334090735"
+      ],
+      "fetched_at": "2026-12-22T12:27:34Z",
+      "path": "models/model-serving/ox-ox-nemochonk-nano-95b-a7b-preview-gguf.md",
+      "summary": "Mistral NemoChonk Nano 95B-A7B Previewの重みをGGUF形式でllama.cppから利用するモデル配布物。ページにはllama-serverによるローカルサーバー起動手順があり、画像入力用のvision encoderと投機的デコード用MTP draftは任意ファイルとして案内されて"
+    },
+    {
       "name": "NemoChonk-Nano-95B-A7B-Preview-Maya-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/peasantsmith/NemoChonk-Nano-95B-A7B-Preview-Maya-GGUF",
@@ -95410,6 +95795,54 @@
       "summary": "Qwen3.8-27BをGGUF形式で配布するモデルリポジトリ。READMEは画像・動画理解、thinking制御、長いコンテキストへの対応を説明している。これらは配布者の説明で、独立した性能検証を示すものではない。"
     },
     {
+      "name": "VLX-Seek 1.5-10B GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Asher-1/VLX-Seek-1.5-10B-GGUF",
+      "model": "Asher-1/VLX-Seek-1.5-10B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 10212,
+      "likes": 4,
+      "created": "2026-10-20",
+      "updated": "2026-11-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のNVIDIA約12GB VRAM／Mac 24GB以上の統一メモリという要件は、対象モデルカードで確認できません。配布者のREADMEにあるRTX 4090での比較結果やトークン一致の記述は配布者の報告で、独立検証ではありません。",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/wquguru/status/2122498200305344965"
+      ],
+      "fetched_at": "2026-12-22T12:20:54Z",
+      "path": "models/model-serving/asher-1-vlx-seek-1.5-10b-gguf.md",
+      "summary": "配布者の説明では、VLX-Seek 1.5-10BのGGUF重みをC++17/GGMLの推論ランタイムで動かし、画像中の物体検出・領域参照を行う構成です。READMEは公式Pythonバックエンドとの比較結果も報告していますが、ここでは配布者の記載として扱います。"
+    },
+    {
+      "name": "VLX-Seek-1.5-10B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/omlab/VLX-Seek-1.5-10B",
+      "model": "omlab/VLX-Seek-1.5-10B",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はNVIDIAで約24GB VRAM、Macで36GB以上の統一メモリを目安としているが、公式READMEでこの値を確認できず、必要量は不明。実用時の再現性・動作は未確認。公式README記載のOSはLinux（CUDA/NPU）とApple Silicon macOS（MPS）。Hugging Faceのモデルカードではライセンス表記がomai-1.0、入力の計測値はotherとなっており、公式リポジトリのLICENSEはOmAI Model License v1.0。モデルの商用利用条件を確認すること。",
+      "downloads": 112040,
+      "likes": 51,
+      "created": "2026-07-22",
+      "updated": "2026-12-01",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/wquguru/status/2122498200305344965"
+      ],
+      "fetched_at": "2026-12-22T12:20:23.379401+00:00",
+      "path": "models/model-serving/omlab-vlx-seek-1.5-10b.md",
+      "summary": "公式モデルカードとREADMEでは、画像内の対象検出・位置特定、表現に合う物体インスタンスの識別、領域単位のOCR・説明・質問応答、物体数カウント、一般的な画像質問応答を用途として説明。候補領域を作り、モデルが領域参照を出力する仕組み。提案領域の取りこぼしや、遮蔽・ぼけ・低解像度・曖昧な指示などで誤る可能性があり、誤検"
+    },
+    {
       "name": "Volta Max uPLIft · DeepSeek-V4.1-Flash-1017 on 8× V100-SXM2",
       "genre": "model-serving",
       "url": "https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4",
@@ -95614,6 +96047,22 @@
       "fetched_at": "2026-12-12T14:19:50.017656+00:00",
       "path": "entries/model-serving/kittenml-inferencekit-engines.md",
       "summary": "コミュニティが提供する、複数モデルとハードウェア向けの推論エンジン構成を掲載する。READMEには言語、動画、音声、画像モデル向けの構成があると記載されている。各構成は指定されたハードウェア、ベースライン、品質設定に基づくとしている。"
+    },
+    {
+      "name": "llama.cppのMistral NemoChonk Nano／Flash対応PR",
+      "genre": "model-serving",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35028",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2134168360334090735"
+      ],
+      "fetched_at": "2026-12-22T12:27:52.029014+00:00",
+      "path": "articles/2026-12-17-author-llama.cpp-mistral-nemochonk-nano-flash-pr.md"
     },
     {
       "name": "llama.cpp（topppg fork）",
@@ -132806,6 +133255,94 @@
       "summary": "公式モデルカードは、バスケットボールのプレー映像を対象に、選手の動作、シュートの種類と結果、リバウンド、プレー構造、背番号やチームカラーの識別について、選択式・自由記述の質問応答と構造化キャプション生成を行うモデルと説明しています。入力は動画・音声・画像・テキスト、出力はテキストです。これらはカードに記載された機能であ"
     },
     {
+      "name": "Nemotron-Labs-Sigma-3B",
+      "genre": "other",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B",
+      "model": "nvidia/Nemotron-Labs-Sigma-3B",
+      "license": "other",
+      "downloads": 2312,
+      "likes": 10,
+      "created": "2026-10-05",
+      "updated": "2026-12-06",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122497959438737832"
+      ],
+      "fetched_at": "2026-12-22T12:22:13Z",
+      "path": "models/other/nvidia-nemotron-labs-sigma-3b.md",
+      "summary": "NVIDIAのモデルカードでは、3Bパラメータの連続拡散型言語モデルと説明されている。テキストを連続埋め込み空間でブロック単位に並列生成し、DDPMまたはDDIMの反復ステップで更新する。これはカードに記載された機能説明であり、独立した性能検証結果ではない。"
+    },
+    {
+      "name": "Nemotron-Labs-Sigma-3B-instruct",
+      "genre": "other",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B-instruct",
+      "model": "nvidia/Nemotron-Labs-Sigma-3B-instruct",
+      "license": "other",
+      "downloads": 3137,
+      "likes": 9,
+      "created": "2026-10-05",
+      "updated": "2026-12-06",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122497959438737832"
+      ],
+      "fetched_at": "2026-12-22T12:25:46Z",
+      "path": "models/other/nvidia-nemotron-labs-sigma-3b-instruct.md",
+      "summary": "NVIDIAのモデルカードによると、指示追従向けの3B連続拡散言語モデル。チャット、質問応答、推論、コード生成を用途として挙げ、テキストをブロック単位で並列生成する。"
+    },
+    {
+      "name": "Nemotron-Labs-Sigma-8B",
+      "genre": "other",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B",
+      "model": "nvidia/Nemotron-Labs-Sigma-8B",
+      "license": "other",
+      "downloads": 1951,
+      "likes": 10,
+      "created": "2026-10-05",
+      "updated": "2026-12-06",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122497959438737832"
+      ],
+      "fetched_at": "2026-12-22T12:21:33Z",
+      "path": "models/other/nvidia-nemotron-labs-sigma-8b.md",
+      "summary": "NVIDIAのモデルカードは、連続空間拡散によるテキスト生成モデルと説明している。トークンをブロック単位で並列に生成し、DDPMまたはDDIMのデノイズ設定を調整できる。これはベースモデルで、指示追従用ではなく、研究・ファインチューニング等の出発点として案内されている。"
+    },
+    {
+      "name": "Nemotron-Labs-Sigma-8B-instruct",
+      "genre": "other",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct",
+      "model": "nvidia/Nemotron-Labs-Sigma-8B-instruct",
+      "license": "other",
+      "downloads": 2281,
+      "likes": 8,
+      "created": "2026-10-05",
+      "updated": "2026-12-06",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122497959438737832"
+      ],
+      "fetched_at": "2026-12-22T12:21:46Z",
+      "path": "models/other/nvidia-nemotron-labs-sigma-8b-instruct.md",
+      "summary": "NVIDIAのモデルカードによると、8Bパラメータのinstruction-following向け連続拡散言語モデル。会話、質問応答、推論、コード生成を用途として挙げ、テキストをブロック単位で並列生成すると説明している。これらはモデル提供元の説明であり、独立した性能評価ではない。"
+    },
+    {
       "name": "Nex-N3-266B-Base",
       "genre": "other",
       "url": "https://huggingface.co/nex-agi/Nex-N3-266B-Base",
@@ -136276,6 +136813,37 @@
       "summary": "Muse AIで短編アニメを企画からMP4完成まで制作するためのスキル。READMEは、入力整理、キャラクターシート、脚本とstory bible、キーフレーム、シーンごとの生成プロンプト、動画生成、ナレーション、ffmpegによる編集の8段階を示す。参照資料と「The Last Lantern」の作例ファイルを含む。"
     },
     {
+      "name": "Awesome GPT-6 Astra 3D Prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/BeatAPI/awesome-3d-prompts",
+      "repo": "BeatAPI/awesome-3d-prompts",
+      "stars": 103,
+      "forks": 11,
+      "open_issues": 2,
+      "size_kb": 8153,
+      "language": "JavaScript",
+      "created": "2026-09-07",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 16,
+      "commits_90d": 16,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134193182690676803"
+      ],
+      "fetched_at": "2026-12-22T12:28:03.134331+00:00",
+      "path": "entries/prompt-design/beatapi-awesome-3d-prompts.md",
+      "summary": "READMEによると、GPT-6.3 Astraの3D作例ギャラリー、各作例のプロンプトや作者へのリンク、Blender Python・Three.js・WebGPU・Unity・独自GPUレンダラーにまたがる技術ブループリントを掲載する。README記載の件数や「視覚的に検証済み」という表現は作者側の説明。"
+    },
+    {
       "name": "nihongo",
       "genre": "prompt-design",
       "url": "https://github.com/AnIT012/nihongo",
@@ -136527,6 +137095,37 @@
       "summary": "README を「認知ファネル」の順（名前 → 一行説明 → 必要なら背景 → 実行できる使い方 → インストール → API → 注意点 → コントリビュート → ライセンス）に照らして監査し、崩れている箇所を名指しする。"
     },
     {
+      "name": "Awesome GPT-6.3 Astra Prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts",
+      "repo": "BeatAPI/awesome-gpt-6-3-astra-prompts",
+      "license": "unknown",
+      "stars": 27,
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 855,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub APIでunknown。READMEが「verified finished-frame preview」「reproducible engineering blueprints」と述べる内容の独立確認、および設計例の実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134193182690676803"
+      ],
+      "fetched_at": "2026-12-22T12:28:34.576581+00:00",
+      "path": "entries/prompt-design/beatapi-awesome-gpt-6-3-astra-prompts.md",
+      "summary": "READMEは、Blender 3D、WebGLゲーム、ネイティブ音声・動画、コーディング映像、Persistent ModeにまたがるGPT-6.3 Astraの作例とプロンプトを集めたギャラリーを案内している。各項目には完成フレームのプレビューと元の作者投稿へのリンクがあると説明している。"
+    },
+    {
       "repo": "ellelion/botteams",
       "name": "Grok Bot Teams",
       "genre": "prompt-design",
@@ -136558,6 +137157,37 @@
       "fetched_at": "2026-11-10T09:46:03+00:00",
       "path": "entries/prompt-design/ellelion-botteams.md",
       "summary": "チームのBot構成、グループチャット、定期処理をまとめたレシピから導入用プロンプトを生成できる。"
+    },
+    {
+      "name": "Awesome Astra Video Prompts",
+      "genre": "prompt-design",
+      "url": "https://github.com/LuxRealGrowth/awesome-astra-video-prompts",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のプロンプトや制作手順について、実用性・再現性は独立に確認していない。READMEは配布ライセンスをCC BY 4.0と表示しているが、LICENSEファイルとの照合は未実施。 GitHub APIでライセンスを確認できていません。",
+      "repo": "LuxRealGrowth/awesome-astra-video-prompts",
+      "stars": 23,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 4815,
+      "language": "Python",
+      "created": "2026-09-07",
+      "updated": "2026-09-10",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134193182690676803"
+      ],
+      "fetched_at": "2026-12-22T12:29:22.575633+00:00",
+      "path": "entries/prompt-design/luxrealgrowth-awesome-astra-video-prompts.md",
+      "summary": "動画生成・編集に使うプロンプトを集めたリポジトリ。READMEでは、Astraがコードを書き、ツールを操作し、Remotion、HyperFrames、Blender、Seedance、HeyGen、ElevenLabs、ffmpegなどを使って動画を制作する構成を紹介している。README掲載プロンプトの一例は、Re"
     },
     {
       "type": "repo",
@@ -136626,6 +137256,37 @@
       "fetched_at": "2026-12-01T11:39:13.764738+00:00",
       "path": "entries/prompt-design/botkitsdev-botkits.md",
       "summary": "READMEによると、文章、デザイン、コード、MCPサーバー、SEO、広告、YouTubeの調査・計画、動画、画像などの作業向けに、エージェントが実行する手順をSKILL.md形式で提供します。全44スキルと2つのbot packを収録。"
+    },
+    {
+      "name": "Awesome GPT-6.3 Astra Games",
+      "genre": "prompt-design",
+      "url": "https://github.com/gdfsdjj145/awesome-gpt-6.3-astra-games",
+      "repo": "gdfsdjj145/awesome-gpt-6.3-astra-games",
+      "license": "MIT",
+      "stars": 6,
+      "language": "unknown",
+      "created": "2026-12-12",
+      "updated": "2026-12-17",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 6662,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載作品の動作、性能数値、効果、再現性は独立確認していません。READMEにある性能・作例の説明はリポジトリ作者の主張として扱ってください。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134193182690676803"
+      ],
+      "fetched_at": "2026-12-22T12:30:05.571408+00:00",
+      "path": "entries/prompt-design/gdfsdjj145-awesome-gpt-6.3-astra-games.md",
+      "summary": "GPT-6.3 Astraを使ったとREADMEが説明するゲームや3Dデモ、プロンプト、ゲーム向けSKILL.mdをまとめたリポジトリです。READMEはCodex、Claude Code、Cursor、Antigravityへのskill導入コマンドも掲載しています。掲載作品や性能の説明は作者の記述であり、独立検証済"
     },
     {
       "name": "SU Motion Top 12",
@@ -151167,6 +151828,37 @@
       "summary": "READMEによると、Colab上のGPUで画像・動画・3D世界の生成を行い、MacのSwiftUI/AppKitアプリまたはWeb UIから操作する制作環境です。画像生成、NVIDIA Lyra 2.0を使った動画・3D世界生成、Diffusers対応モデルの利用、生成物のローカル取得や後処理機能が記載されています。"
     },
     {
+      "name": "MotionVideo",
+      "genre": "video-gen",
+      "url": "https://github.com/motionvideohq/motionvideo.xyz",
+      "repo": "motionvideohq/motionvideo.xyz",
+      "license": "MIT",
+      "stars": 222,
+      "language": "TypeScript",
+      "created": "2026-09-28",
+      "updated": "2026-12-22",
+      "forks": 21,
+      "open_issues": 6,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 35548,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではProのエージェントスキルとプロンプトはMITライセンスの対象外とされ、別途ProおよびBusinessの利用条件が適用される。ローカル実行の依存関係や手順はREADMEに記載がない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134193182690676803"
+      ],
+      "fetched_at": "2026-12-22T12:30:07.220814+00:00",
+      "path": "entries/video-gen/motionvideohq-motionvideo.xyz.md",
+      "summary": "公式READMEによると、AIとコードで作られたモーション動画を、元のプロンプトや制作に使われたスキルとともに閲覧できる。コーディングエージェント向けに、タイミング、イージング、スプリング、トランジション、振り付けを教えるスキルも案内されている。また、MCPサーバーから動画やプロンプト、モーション関連ツールを検索できる"
+    },
+    {
       "name": "ComfyUI-Steppe",
       "genre": "video-gen",
       "url": "https://github.com/tensorforger/ComfyUI-Steppe",
@@ -152964,6 +153656,37 @@
       "fetched_at": "2026-11-24T08:31:36.393073+00:00",
       "path": "entries/video-gen/1113800942-comfy-h3md-director.md",
       "summary": "ComfyUI上でMiniMax H3を使った長尺・複数ショット動画を生成するカスタムノードです。READMEでは、続きのショットを連続したタイムラインで描画するCCW、完成動画の一部を再描画する機能、参照動画の動きを使うモーションコピー、実動画内の人物を置き換える機能を紹介しています。これらの効果は配布者の説明です。"
+    },
+    {
+      "name": "ChatGPT Launch Video",
+      "genre": "video-gen",
+      "url": "https://github.com/51bodila/chatgpt-launch-video",
+      "repo": "51bodila/chatgpt-launch-video",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・手順は独立検証していません。実用性と再現性は未確認です。GPT-6.3 Astraや動画生成の品質に関する記述はREADME作者の説明です。",
+      "stars": 31,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 23238,
+      "language": "unknown",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "archived": false,
+      "commits_30d": 19,
+      "commits_90d": 19,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2134193182690676803"
+      ],
+      "fetched_at": "2026-12-22T12:26:32.108049+00:00",
+      "path": "entries/video-gen/51bodila-chatgpt-launch-video.md",
+      "summary": "READMEによると、CodexにWebサイトのURLを渡し、サイトの画面や素材を取り込んで、HTMLとGSAPをMP4にレンダリングするローンチ動画制作を支援する。HyperFramesのスキル群と、このリポジトリのlaunch-videoスキルを組み合わせる。Three.js、Lottie、生成テクスチャなども制作"
     },
     {
       "name": "ComfyUI MiniMax H3 · pi-H3 Workflow",
