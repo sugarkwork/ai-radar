@@ -1,5 +1,5 @@
 {
-  "count": 4612,
+  "count": 4659,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6376,6 +6376,37 @@
       "type": "repo",
       "path": "entries/3d-motion/moh4696-open-3d-skills.md",
       "summary": "3D・アニメーション付きの**Webサイトを作るためのエージェントスキル8種**。それぞれ実サイトで検証済みとしている。"
+    },
+    {
+      "name": "Cinematic City",
+      "genre": "3d-motion",
+      "url": "https://github.com/Prithvi-Web/cinematic-city-blender",
+      "repo": "Prithvi-Web/cinematic-city-blender",
+      "license": "MIT",
+      "stars": 475,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "forks": 41,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 88345,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではコマンドのテストはMacのみ。Windowsでのソース生成は未確認。生成時間や映像の品質は作者の報告。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2134887841104851084"
+      ],
+      "fetched_at": "2026-12-21T14:47:52.084328+00:00",
+      "path": "entries/3d-motion/prithvi-web-cinematic-city-blender.md",
+      "summary": "Blenderの都市シーンをコードから組み立てる。READMEには完成シーン、映像、15章のガイド、独自のショット制作に使うClaude Codeスキルへの案内がある。"
     },
     {
       "name": "PSHuman",
@@ -18568,6 +18599,37 @@
       "summary": "Gymnasiumに沿ったEnv.step()またはChatAgent.run()のAPIで、採点器、マルチターンのツール利用、VLM環境、既存エージェントを扱うagentic RLの学習を構成する。READMEによると、Rayがプロセス配置と非同期キューを担い、vLLMがロールアウトを生成し、NeMo AutoMod"
     },
     {
+      "name": "Hermes Jev Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/kerpopule/hermes-jev-skills",
+      "repo": "kerpopule/hermes-jev-skills",
+      "license": "MIT",
+      "stars": 1400,
+      "language": "Python",
+      "created": "2026-09-18",
+      "updated": "2026-11-29",
+      "forks": 133,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 4281,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・費用・評価結果は作者の報告。投稿の約0.4秒は全処理共通ではなく、READMEでは検索やスキル選択に別の所要時間が示されている。Jevの料金体系と利用上限は添付READMEからは不明。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2135001087799341423"
+      ],
+      "fetched_at": "2026-12-21T14:39:58.077811+00:00",
+      "path": "entries/agent-framework/kerpopule-hermes-jev-skills.md",
+      "summary": "モデルの振り分け、検索結果の順位付け、メモリの選別、スキル選択、メール分類、GUI操作候補の選択など。作者によればJevは文章を生成せず、選択やスコア付けを担当する。"
+    },
+    {
       "name": "Coinbase AgentKit",
       "genre": "agent-framework",
       "url": "https://github.com/coinbase/agentkit",
@@ -23818,6 +23880,25 @@
       "path": "articles/2026-11-09-author-2026-11-9-kintone-documentation-mcp.md"
     },
     {
+      "name": "2026年X创作者收益完全指南：从零到收款的实操保姆级教程，不收藏后悔！",
+      "genre": "article",
+      "url": "https://x.com/i/article/2022941166308900864",
+      "published": "2026-02-15",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "記事は銀行住所の居住住所への転用や高い年収区分の選択を勧めており、実際の情報と一致しない場合は誤申告につながる。 unverified。実用・再現性は未確認。香港の銀行住所を居住住所として使う提案や、実際と異なる収入情報の入力を促す記述がある。本人情報は正確に申告する必要がある。対応地域、審査条件、成功率95%以上という主張は独立確認できていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2122192490929549478"
+      ],
+      "fetched_at": "2026-12-21T14:02:02.767313+00:00",
+      "path": "articles/2026-02-15-author-2026-x.md"
+    },
+    {
       "name": "4x R9700とEXL3のハードウェア／ソフトウェア調整記録",
       "genre": "article",
       "url": "https://reddit.com/r/LocalLLaMA/comments/1xv2jst/4xr9700_exl3_hwsw_tips_ds41f_225bpw_pp_61k_c1",
@@ -24460,6 +24541,24 @@
       "path": "articles/2026-11-16-author-ai-0.md"
     },
     {
+      "name": "AI時代にWindowsは必要なのか?　新OS「KORA」が描くコンピュータの未来",
+      "genre": "article",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166286.html",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "トークン削減率は開発者の初期テスト報告で、評価条件と独立した再現性は未確認。公開時期は予定。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/mnishi41/status/2134834333395599537"
+      ],
+      "fetched_at": "2026-12-21T14:48:26.816559+00:00",
+      "path": "articles/2026-12-21-author-ai-windows-os-kora.md"
+    },
+    {
       "name": "AI検索時代のサービスページに具体的に記載する項目",
       "genre": "article",
       "url": "https://x.com/Mieruca_kun/status/2120817431572840855",
@@ -24914,6 +25013,22 @@
       "path": "articles/2026-12-06-author-angelo-2.3-blender-5.3.0.md"
     },
     {
+      "name": "Anthropic Economic Index report: Undercurrents",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134876151478948053"
+      ],
+      "fetched_at": "2026-12-21T14:43:47.159840+00:00",
+      "path": "articles/2026-12-15-author-anthropic-economic-index-report-undercurrents.md"
+    },
+    {
       "name": "Anthropic Launches Claude Fable 5.2 and Mythos 5.2",
       "genre": "article",
       "url": "https://www.macrumors.com/2026/11/09/anthropic-launches-claude-fable-5-2/",
@@ -25018,6 +25133,24 @@
       ],
       "fetched_at": "2026-12-09T22:43:00.286568+00:00",
       "path": "articles/2026-11-10-author-anthropic-ipo-2026-11-10-preliminary-prospectus.md"
+    },
+    {
+      "name": "AnthropicのRattle言語が機械学習開発に与える制約についてのコード監査記事",
+      "genre": "article",
+      "url": "https://macintog.github.io/rattle-ml-audi",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載されたコード解釈、性能影響、約64 GiBでの障害、検証資料や内部 fault 件数などは、この記事の著者による監査・推定として紹介されており、この確認では公式リポジトリとの照合や実機での再現をしていない。Anthropicの意図に関する含意も著者の論評であり、確認済みの事実として扱わない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/3lhftf/status/2135025743742861488"
+      ],
+      "fetched_at": "2026-12-21T16:05:50.004049+00:00",
+      "path": "articles/2026-12-20-author-anthropic-rattle.md"
     },
     {
       "name": "Antigravityの場面別スラッシュコマンドまとめ",
@@ -27780,6 +27913,24 @@
       "path": "articles/2026-12-17-author-geometric-decomposition-of-reasoning-logic-in-latent-spaces.md"
     },
     {
+      "name": "GitHub Copilot models deprecated on December 18, 2026",
+      "genre": "article",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の12月14日分は別の公式記事に記載。12月18日記事の対象はKimi K3とMAI-Code-1.1-Flash。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134908621234278574"
+      ],
+      "fetched_at": "2026-12-21T14:42:08.535154+00:00",
+      "path": "articles/2026-12-18-author-github-copilot-models-deprecated-on-december-18-2026.md"
+    },
+    {
       "name": "GitHub Copilot週次更新（11月2日の週）",
       "genre": "article",
       "url": "https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2/",
@@ -27921,6 +28072,22 @@
       ],
       "fetched_at": "2026-12-01T21:17:55.707856+00:00",
       "path": "articles/2026-11-08-author-gradient-free-weight-editing-reduces-overthinking-in-qwen3.8-27b.md"
+    },
+    {
+      "name": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "genre": "article",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134923227327861231"
+      ],
+      "fetched_at": "2026-12-21T14:03:01.862176+00:00",
+      "path": "articles/2026-12-17-author-granite-switch-4.1.2-augmenting-frontier-models-with-granite-switch.md"
     },
     {
       "name": "Grok Bot’s Second Brain: How to Run a Business Through It",
@@ -28208,6 +28375,22 @@
       ],
       "fetched_at": "2026-12-20T23:36:09.764676+00:00",
       "path": "articles/2026-12-18-author-how-many-neurons-does-a-model-use-to-store-someone-s-birthday.md"
+    },
+    {
+      "name": "How scientists really use AI, according to new data",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134901515278315898"
+      ],
+      "fetched_at": "2026-12-21T14:42:26.954128+00:00",
+      "path": "articles/2026-12-15-author-how-scientists-really-use-ai-according-to-new-data.md"
     },
     {
       "name": "How the Claude Code team thinks about verification",
@@ -28616,6 +28799,22 @@
       "path": "articles/2026-12-07-author-introducing-audio-effects-in-elevencreative.md"
     },
     {
+      "name": "Introducing EmbeddingGemma for Biomedicine",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dexlav14057/status/2134431110905889239"
+      ],
+      "fetched_at": "2026-12-21T14:16:23.394937+00:00",
+      "path": "articles/2026-12-17-author-introducing-embeddinggemma-for-biomedicine.md"
+    },
+    {
       "name": "Introducing Grok Bot 1.0",
       "genre": "article",
       "url": "https://x.ai/news/grok-bot-1-0",
@@ -28720,6 +28919,24 @@
       ],
       "fetched_at": "2026-12-01T03:39:48.829491+00:00",
       "path": "articles/2026-11-10-author-introducing-object-interaction-in-real-world-environments.md"
+    },
+    {
+      "name": "Introducing OpenAI Voyager — GPT‑Adaと初期評価",
+      "genre": "article",
+      "url": "https://openai.com/index/voyager/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の性能・効果・評価結果はOpenAIまたは記事内で引用された関係者の報告であり、独立に再現・検証していない。GPT‑Adaの一般公開、料金、利用上限、APIキーやカードの要否は記事に明記されていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/HawkinsKat5036/status/2135024554179498188"
+      ],
+      "fetched_at": "2026-12-21T16:06:54.892474+00:00",
+      "path": "articles/2026-12-21-author-introducing-openai-voyager-gpt-ada.md"
     },
     {
       "name": "Introducing PD Forma: 4D reconstruction, scored against reality.",
@@ -32554,6 +32771,24 @@
       "path": "articles/2026-10-30-chris-porter-nvidia-things-that-go-beep-in-the-night-agentic-ai-joins-the-search-for-extraterrestria.md"
     },
     {
+      "name": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "genre": "article",
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手法と効果は著者報告。unverified。実用・再現性は独立に未確認。学習コードは公開予定と記載されている。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134949792241369425"
+      ],
+      "fetched_at": "2026-12-21T14:01:15.790366+00:00",
+      "path": "articles/2026-12-18-author-thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversationa.md"
+    },
+    {
       "name": "This Week's Sky at a Glance, November 20–29",
       "genre": "article",
       "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-november-20-29/",
@@ -33693,6 +33928,25 @@
       "path": "articles/2026-12-10-author-qwen-svg-1.md"
     },
     {
+      "name": "「Qwen4-Max」正式リリース。小規模モデルのオープンウェイト化予告も",
+      "genre": "article",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2156687.html",
+      "published": "2026-11-16",
+      "author": "竹元 かつみ",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "小規模モデルの公開予定は発表時点の方針。個別モデルの公開時期や利用条件は本記事からは確定できない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/pc_watch/status/2122180635519578462"
+      ],
+      "fetched_at": "2026-12-21T13:59:42.298770+00:00",
+      "path": "articles/2026-11-16-c624ad85-qwen4-max.md"
+    },
+    {
       "name": "「どのAIに何を入れたっけ？」をもう探さない。原本1つの自分のSkillsを、Grok Bot・dots・ChatGPT・Claudeから自在に呼び出す方法",
       "genre": "article",
       "url": "https://x.com/i/article/2119227796903940096",
@@ -33743,6 +33997,22 @@
       ],
       "fetched_at": "2026-12-10T00:35:11.956995+00:00",
       "path": "articles/2026-11-13-author-sakana-ai-ai.md"
+    },
+    {
+      "name": "「絶対に押さえたい3つの確認事項」 NCOとIPAが年末年始に向けたセキュリティ注意喚起を公開",
+      "genre": "article",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/19/news004.html",
+      "published": "2026-12-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dexlav14057/status/2134431110905889239"
+      ],
+      "fetched_at": "2026-12-21T14:15:55.882567+00:00",
+      "path": "articles/2026-12-19-author-3-nco-ipa.md"
     },
     {
       "name": "「荷物を待つ」から「在宅時に呼ぶ」へ。再配達削減を目指す「楽配便」、東京エリアを中心に実証実験を開始",
@@ -34561,6 +34831,22 @@
       "path": "articles/2026-10-23-author-agent.md"
     },
     {
+      "name": "企業の想いを本にして、ファンと育てる｜X-Direct Kurage Mindのビジョン",
+      "genre": "article",
+      "url": "https://www.exdirect.net/guide/kurage-mind-vision-hon-fan-ai",
+      "published": "2026-12-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2134430826909860120"
+      ],
+      "fetched_at": "2026-12-21T14:14:52.602656+00:00",
+      "path": "articles/2026-12-20-author-x-direct-kurage-mind-f34d44d2a419bc1f.md"
+    },
+    {
       "name": "価格.comのAI駆動による全面刷新の現在地と振り返り",
       "genre": "article",
       "url": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611",
@@ -34577,6 +34863,22 @@
       ],
       "fetched_at": "2026-12-02T17:38:02.907655+00:00",
       "path": "articles/2026-11-27-author-com-ai.md"
+    },
+    {
+      "name": "倉庫の棚の地図をモニターに出す｜バーコードでロケーション管理・在庫と注残から優先して移すものを出す",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-21-location-kanri-barcode-tana-chizu-monitor.html",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2134936843477279081"
+      ],
+      "fetched_at": "2026-12-21T14:11:43.605877+00:00",
+      "path": "articles/2026-12-21-author-95e4016f.md"
     },
     {
       "name": "公式MCP Ruby SDKがTier 1に到達",
@@ -34739,6 +35041,22 @@
       ],
       "fetched_at": "2026-12-04T10:26:57.931564+00:00",
       "path": "articles/2026-11-19-author-04e8c3b1.md"
+    },
+    {
+      "name": "厚労省委託事業の予約システム「リザエン」不正アクセスと委託先管理",
+      "genre": "article",
+      "url": "https://act1.co.jp/2026-12-18-08/",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dexlav14057/status/2134431110905889239"
+      ],
+      "fetched_at": "2026-12-21T14:15:56.194926+00:00",
+      "path": "articles/2026-12-18-author-7ac6af6c.md"
     },
     {
       "name": "双币赢（Dual Investment）の仕組みと取引所別利回りに関する投稿者の比較・考察",
@@ -34933,6 +35251,24 @@
       ],
       "fetched_at": "2026-12-17T02:43:45.835117+00:00",
       "path": "articles/2026-11-14-author-session.md"
+    },
+    {
+      "name": "审美拯救计划(一) · 文章封面配色",
+      "genre": "article",
+      "url": "https://x.com/i/article/2121911993103757312",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文の指定URLは今回取得できず、作者の案内投稿と公式リポジトリREADMEで確認できた範囲を記載。作者は配色案と別のPunk-Posters Skillを組み合わせて封面を作る方法を推奨しているが、クリック率向上の効果は独立に確認されていない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/EianLu/status/2122207060872052781"
+      ],
+      "fetched_at": "2026-12-21T16:06:46.344546+00:00",
+      "path": "articles/2026-11-15-author-5c9392ae.md"
     },
     {
       "name": "富士通、Fujitsu Kozuchi PHOTONとフルスクラッチLLMを発表",
@@ -35337,6 +35673,58 @@
       ],
       "fetched_at": "2026-12-21T12:08:38.898866+00:00",
       "path": "articles/2026-01-20-author-ai-24-991.md"
+    },
+    {
+      "name": "生成AI研究室(230) Mistral 5 Nano を 32GB で——専門家を半分に削った GGUF と低ビット量子化",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/20/genai-lab-230-mistral-5-nano-nemochonk-on-32gb-gpu-expert-pruned-gguf-29-3gb-256-of-512-experts-dec-19-vs-unsloth-ud-iq2-xxs-26-8gb-ggml-org-official-gguf-mxfp4-53-4gb-q2-k-44-2gb-mtp-draft-llama-cpp/",
+      "published": "2026-12-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134421285690327203"
+      ],
+      "fetched_at": "2026-12-21T15:00:58.865187+00:00",
+      "path": "articles/2026-12-20-author-ai-230-mistral-5-nano-32gb-gguf.md"
+    },
+    {
+      "name": "生成AI研究室(233) MiniMax H3 周辺の 12/19 更新まとめ",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2134428216995823627",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事に記載された手順の実用性・再現性は独立確認していない。FilmComp の比較値は記事が紹介する作者計測で、各1回。16GB GPUでの適用案も実測結果ではない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134428216995823627"
+      ],
+      "fetched_at": "2026-12-21T14:50:36.263062+00:00",
+      "path": "articles/2026-12-20-author-ai-233-minimax-h3-12-19.md"
+    },
+    {
+      "name": "生成AI研究室(233) MiniMax H3 周辺の12/19更新まとめ",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/20/genai-lab-233-minimax-h3-ecosystem-dec-19-roundup-comfyui-mie-tela-0-24-1-to-0-24-4-refmod-create-replay-resume-ref2va-audio-tags-h3-image-live-preview-filmcomp-0-9-1-0-9-2-person-and-shadow-removal-p/",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事の性能値は配布作者の計測で、記事著者も未実測と明記。実用性・再現性は未確認。FilmCompの比較は60フレーム、各1回の結果に限られる。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134427933666410520"
+      ],
+      "fetched_at": "2026-12-21T14:56:14.998031+00:00",
+      "path": "articles/2026-12-20-author-ai-233-minimax-h3-12-19-3e1ca979c0e621f8.md"
     },
     {
       "name": "生成AI研究室(235) ローカル LLM 系統図 2026年12月版",
@@ -36815,6 +37203,37 @@
       "last_release_at": "2026-11-10",
       "path": "entries/coding-agent/blader-humanizer.md",
       "summary": "READMEによると、文章の主張を保ちながらAI生成文に見られる26種類のパターンを確認し、文章を書き換える。貼り付けた文章では書き換え案と短い批評、最終版を示す。ファイルを指定した場合、コード、データ、frontmatter、リンク先は変更せず、文章表現を編集すると説明されている。個人的な文章では書き手の意見や癖を保"
+    },
+    {
+      "name": "Cline",
+      "genre": "coding-agent",
+      "url": "https://github.com/cline/cline",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある v4.1.29／v4.1.30 の個別変更内容は添付READMEでは確認できない。JetBrainsプラグインのソースは非公開と記載。",
+      "repo": "cline/cline",
+      "stars": 72271,
+      "forks": 8207,
+      "open_issues": 1931,
+      "size_kb": 640006,
+      "language": "TypeScript",
+      "created": "2024-07-06",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 33,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/OLDPANN/status/2135001123115184516"
+      ],
+      "fetched_at": "2026-12-21T13:59:24.181266+00:00",
+      "path": "entries/coding-agent/cline-cline.md",
+      "summary": "READMEによると、複数ファイルの編集、差分レビュー、チェックポイントによる取り消し、端末コマンドの実行が可能。Planで調査・計画し、Actで実行する。Ollama、LM Studio、各種クラウドAPIに対応すると記載。"
     },
     {
       "name": "claude-code-best-practice",
@@ -45232,6 +45651,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/senlindesign-taste-skill.md",
       "summary": "任意のWebサイトを解析し、デザインマップと「Taste DNA」をMarkdownおよびJSONで出力する。背景色・書体・角丸などの計測値に加え、デザイン原則、その根拠、判断理由、トレードオフをまとめる。CursorやWindsurfなど9種類のビルドツール向け形式にも出力できる。"
+    },
+    {
+      "name": "Sprite Studio (sprite-maker)",
+      "genre": "coding-agent",
+      "url": "https://github.com/JohnKinyanjui/sprite-maker",
+      "repo": "JohnKinyanjui/sprite-maker",
+      "license": "MIT",
+      "language": "Rust",
+      "created": "2026-08-09",
+      "updated": "2026-09-24",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿にあるスプライトシートのレイアウト・パディング・ピボット・JSONメタデータ出力、および透明度・パレット・ループの検査機能は、提供されたREADME本文では確認できないため、掲載内容に含めない。実用性と再現性は未確認。",
+      "stars": 503,
+      "forks": 66,
+      "open_issues": 1,
+      "size_kb": 4428,
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2122208041491673522"
+      ],
+      "fetched_at": "2026-12-21T16:08:01.089848+00:00",
+      "path": "entries/coding-agent/johnkinyanjui-sprite-maker.md",
+      "summary": "公式READMEでは、デスクトップ上のワークスペースで2Dゲーム素材を生成・整理し、アニメーション、テスト、書き出しを行うツールと説明されている。チャットで素材を生成し、画像を確認し、AIでフレームを順次生成するアニメーションや、点とカプセル状のボーンを使うリグを扱える。プロンプトから生成した素材をPNGシートとメタデ"
     },
     {
       "name": "Shader Skills",
@@ -56632,6 +57082,37 @@
       "summary": "画像内の対象を点や矩形などの入力プロンプトに基づいてマスク化できます。入力プロンプトなしで画像内の全対象のマスクを生成する方法や、コマンドラインから画像またはフォルダーを処理する方法もREADMEに記載されています。"
     },
     {
+      "name": "Fooocus",
+      "genre": "image-gen",
+      "url": "https://github.com/lllyasviel/Fooocus",
+      "repo": "lllyasviel/Fooocus",
+      "stars": 54141,
+      "forks": 8570,
+      "open_issues": 318,
+      "size_kb": 34158,
+      "language": "Python",
+      "created": "2023-08-09",
+      "updated": "2025-12-01",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/PeiZuiYY04/status/2134428135924150673"
+      ],
+      "fetched_at": "2026-12-21T15:04:52.172192+00:00",
+      "path": "entries/image-gen/lllyasviel-fooocus.md",
+      "summary": "SDXLベースのローカル画像生成。テキストからの生成、画像のバリエーション、拡大、インペイント、アウトペイント、画像プロンプトを利用できると公式READMEに記載されている。"
+    },
+    {
       "name": "Upscayl",
       "genre": "image-gen",
       "url": "https://github.com/upscayl/upscayl",
@@ -58316,6 +58797,37 @@
       "summary": "画像の等倍補正（×1）と×2・×4の超解像。Flashは2Bの1ステップ・プロンプト不要モデルで、Creativityを0〜8（既定4）で調整できる。TAEF1使用時は質感や色が変わる場合がある。細かな文字や質感は生成されることがある。"
     },
     {
+      "name": "Ideogram 4.6 dev",
+      "genre": "image-gen",
+      "url": "https://github.com/ideogram-oss/ideogram4.6",
+      "repo": "ideogram-oss/ideogram4.6",
+      "license": "Apache-2.0",
+      "stars": 380,
+      "forks": 32,
+      "open_issues": 18,
+      "size_kb": 9573,
+      "language": "Python",
+      "created": "2026-12-02",
+      "updated": "2026-12-09",
+      "archived": false,
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134905101546606943"
+      ],
+      "fetched_at": "2026-12-21T14:47:20.697972+00:00",
+      "path": "entries/image-gen/ideogram-oss-ideogram4.6.md",
+      "summary": "テキストからの画像生成と、参照画像を使った編集。複数の参照画像から被写体・製品・画風を組み合わせることもできる。作者は逐次編集で指定箇所以外の保持を目指すと説明している。"
+    },
+    {
       "name": "gifenc",
       "genre": "image-gen",
       "url": "https://github.com/mattdesl/gifenc",
@@ -59754,6 +60266,37 @@
       "summary": "キャラクター画像とポーズ参照画像を使い、参照画像2のポーズ・表情・構図をキャラクター画像1に適用するワークフローを提供する。手持ちオブジェクトの配置や手との接触を移す版、キャラクターのポーズと構図を保って衣装を適用する版もある。README記載の説明であり、出力はseed・モデル・参照画像によって変わる。"
     },
     {
+      "name": "ComfyUI-jvXimage-editor",
+      "genre": "image-gen",
+      "url": "https://github.com/javawock7618/ComfyUI-jvXimage-editor",
+      "repo": "javawock7618/ComfyUI-jvXimage-editor",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル別の実際の導入要件や追加依存パッケージは取得範囲では確認できない。",
+      "stars": 1,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 269,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ner0__chan/status/2134434853919859011"
+      ],
+      "fetched_at": "2026-12-21T14:12:32.607678+00:00",
+      "path": "entries/image-gen/javawock7618-comfyui-jvximage-editor.md",
+      "summary": "READMEによると、BBoxを使った部分編集、参照画像の配置、シーンの調和処理、顔の詳細化、テキスト配置、色調整が可能。MiniMax-H3-Image、Qwen-Image-2.1、FLUX 3 Image Klein、Ideogram 4.6 dev用のバックエンドを掲載。バックエンド未接続時はキャンバス合成のみ"
+    },
+    {
       "name": "Anima-Gem-2.9B",
       "genre": "image-gen",
       "url": "https://huggingface.co/zamay/Anima-Gem-2.9B",
@@ -59945,6 +60488,23 @@
       "summary": "背景除去・画像修復・アップスケール等を提供するClipdrop。"
     },
     {
+      "name": "Developer's guide to Nano Banana 3",
+      "genre": "image-gen",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+      "published": "2026-12-08",
+      "author": "Katie Nguyen",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134979083364921706"
+      ],
+      "fetched_at": "2026-12-21T14:03:57.529940+00:00",
+      "path": "articles/2026-12-08-katie-nguyen-developer-s-guide-to-nano-banana-3.md"
+    },
+    {
       "name": "FLUX.2 [klein] 4B",
       "model": "black-forest-labs/FLUX.2-klein-4B",
       "genre": "image-gen",
@@ -60069,6 +60629,30 @@
       "fetched_at": "2026-12-15T07:57:14.901600+00:00",
       "path": "models/image-gen/jujohotaru-breedseriesforanima.md",
       "summary": "Animaベースのチェックポイントで、二次元イラスト生成向け。Basic、Soft、Animeの3種類が公開されています。作者は、複数の自作LoRAをマージして画質・色味・陰影・目の形などを調整したと説明しています。画風が強く固定され、プロンプトで画風を変える効果は限定的との注意もあります。"
+    },
+    {
+      "name": "Ideogram 4.6 Dev",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "model": "ideogram-ai/Ideogram-4.6-dev",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "24 GB GPUでの動作と編集品質は作者の説明に基づく。ランキングは2026年12月9日の特定設定での結果。他条件での優位性や非編集部分の完全な保持は保証されない。",
+      "downloads": 10746,
+      "likes": 1443,
+      "created": "2026-12-01",
+      "updated": "2026-12-09",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/OLDPANN/status/2134905101546606943"
+      ],
+      "fetched_at": "2026-12-21T14:47:51Z",
+      "path": "models/image-gen/ideogram-ai-ideogram-4.6-dev.md",
+      "summary": "[公式モデルカード](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)によると、文章からの画像生成、参照画像を使った編集、複数画像の要素の合成に対応。編集結果を次の参照画像にして連続編集できる。非編集部分の維持を目指すが、完全な保持は保証されない。"
     },
     {
       "name": "Ideogram 4.6 Restore LoRA (v1)",
@@ -60394,6 +60978,30 @@
       "signup_required": "unknown",
       "path": "links/image-gen/https-www.magnific.com.md",
       "summary": "画像をアップスケール・精細化するMagnific。原チェックではFreepik傘下のmagnific.comへの転送を確認。"
+    },
+    {
+      "name": "MiniMax H3 Image 360° Equirectangular Panorama LoRA",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/mickmumpitz/MiniMax-H3-Image-360-ERP-LoRA",
+      "model": "mickmumpitz/MiniMax-H3-Image-360-ERP-LoRA",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者によれば入力写真部分も再描画され、細部が変わる場合がある。生成される周囲の風景は実在の場所の復元を保証しない。ライセンスはEU・英国・韓国・米国を対象地域から除外しており、別途許諾が必要。",
+      "downloads": 270,
+      "likes": 14,
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2134855628652712406"
+      ],
+      "fetched_at": "2026-12-21T14:08:00+00:00",
+      "path": "models/image-gen/mickmumpitz-minimax-h3-image-360-erp-lora.md",
+      "summary": "作者の説明では、写真を緑色の余白がある2:1の正距円筒図法キャンバスに配置し、余白を補完して360°パノラマを生成するLoRA。水平線と左右の継ぎ目を整える用途。テキストのみから360°画像を生成するモードはない。"
     },
     {
       "name": "MiniMax H3 Image（Comfy-Org再パッケージ）",
@@ -61106,6 +61714,41 @@
       "risk_notes": "モデルの使い分けや完成度向上は著者の主観。プロンプト原文を創作・全文転載せず、未追試の技法紹介とする。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-06",
       "path": "articles/2026-11-09-https-x.com-i-article-2118242706573135872.md"
+    },
+    {
+      "name": "生成AI研究室(231) Kandinsky ImageSR 2.0 Flash",
+      "genre": "image-gen",
+      "url": "https://x.com/Phantom_202601/status/2134424128669225310",
+      "published": "2026-12-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134424128669225310"
+      ],
+      "fetched_at": "2026-12-21T14:54:21.105684+00:00",
+      "path": "articles/2026-12-20-author-ai-231-kandinsky-imagesr-2.0-flash.md"
+    },
+    {
+      "name": "生成AI研究室(231) Kandinsky ImageSR 2.0 Flash",
+      "genre": "image-gen",
+      "url": "https://make-profit.net/2026/12/20/genai-lab-231-kandinsky-imagesr-2-0-flash-dec-19-one-step-2b-image-super-resolution-4x-mit-bf16-4-3gb-gguf-q8-2-2gb-int8-w4a8-convrot-h100-1024-to-4096-4-58s-vs-7-98s-taef1-0-88s-9x-comfyui-pr-18580-o/",
+      "published": "2026-12-20",
+      "author": "Phantom",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事執筆者は RTX 5060 Ti 16GB での実測を行っておらず、記載された構成での動作・再現性は未確認。速度はモデル作者の H100 測定値で、TAEF1 への変更は画質にも影響しうる。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134423869280985394"
+      ],
+      "fetched_at": "2026-12-21T15:00:52.797852+00:00",
+      "path": "articles/2026-12-20-phantom-ai-231-kandinsky-imagesr-2.0-flash.md"
     },
     {
       "type": "repo",
@@ -75805,6 +76448,22 @@
       "summary": "配布者の説明では、Apple Silicon向け4-bit MLXモデルにループアダプターを組み合わせ、トークンごとに計算深度を調整する推論を提供する。モデルカードはAdaptive Fast Gear、最大深度の実行、ループなしの比較実行を案内している。性能向上やメモリ使用量の数値は配布者のベンチマーク報告であり、独"
     },
     {
+      "name": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/yuanbaopower/status/2134426538804195498"
+      ],
+      "fetched_at": "2026-12-21T14:51:31.116145+00:00",
+      "path": "articles/2026-12-17-author-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3.md"
+    },
+    {
       "name": "Alpie Seed 9B GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/169Pi/Alpie_Seed_GGUF",
@@ -85190,6 +85849,37 @@
       "fetched_at": "2026-11-28T21:34:03.770508+00:00",
       "path": "entries/other/peach-mitao-peach.md",
       "summary": "動画コードやNFOファイルからメタデータを取得し、タイトル、出演者、スタジオ、カバー画像を補完します。ローカル、SMB、マウントしたクラウドストレージ、PikPakのライブラリをまとめて閲覧でき、再生履歴、字幕、タグ、重複、バージョンなどを管理できます。動画コードで検索したり、マグネットリンクを115、PikPak、q"
+    },
+    {
+      "name": "OpenHaystack",
+      "genre": "other",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は実験的でコードは未テストかつ不完全と明記。付属ファームウェアは固定公開鍵を送信するため、近隣の機器から追跡され得る。導入にはGatekeeperの一時無効化を伴い、Apple Mailの非公開API利用権限に依存する。Appleの公式製品ではない。",
+      "repo": "seemoo-lab/openhaystack",
+      "stars": 15266,
+      "forks": 793,
+      "open_issues": 147,
+      "size_kb": 9424,
+      "language": "Swift",
+      "created": "2021-02-22",
+      "updated": "2026-08-17",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/divid_lu49394/status/2134434969586106802"
+      ],
+      "fetched_at": "2026-12-21T14:06:51.560216+00:00",
+      "path": "entries/other/seemoo-lab-openhaystack.md",
+      "summary": "対応Bluetooth機器をアクセサリとして登録し、Find Myネットワーク経由の最新位置報告をmacOSアプリの地図に表示する。位置報告は公開鍵で暗号化され、Macの秘密鍵で復号する。"
     },
     {
       "name": "Kopia",
@@ -102750,6 +103440,37 @@
       "summary": "READMEは、Valkyrien SkiesをMinecraft向けの物理Modとして紹介し、衝突、相互作用、互換性、パフォーマンス、物理演算を特徴として挙げています。これはREADMEの説明であり、独立した性能・互換性の検証結果ではありません。"
     },
     {
+      "name": "Hikaku",
+      "genre": "other",
+      "url": "https://github.com/hikaku-io/hikaku-extension",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではC2PA署名と資産への紐付けは未検証。投稿はChrome拡張のインストールを案内しているが、READMEではFirefox Add-onsは提供状況の確認を案内している。YouTube・TikTokのAIラベル読み取りはREADMEでは予定機能。",
+      "repo": "hikaku-io/hikaku-extension",
+      "stars": 398,
+      "forks": 9,
+      "open_issues": 2,
+      "size_kb": 12340,
+      "language": "JavaScript",
+      "created": "2026-11-14",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 10,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122196715952283912"
+      ],
+      "fetched_at": "2026-12-21T14:44:30.731376+00:00",
+      "path": "entries/other/hikaku-io-hikaku-extension.md",
+      "summary": "画像・動画のメタデータと端末上のモデル推定を区別して表示するブラウザー拡張。右クリックの Inspect for AI generation で個別に確認できる。動画は3フレームを抽出して中央値を使う。検出結果は生成の証明ではない。"
+    },
+    {
       "name": "StreamTube",
       "genre": "other",
       "url": "https://github.com/shreyas-bangera/streamtube",
@@ -102903,6 +103624,37 @@
       "fetched_at": "2026-11-29T02:38:49.016023+00:00",
       "path": "entries/other/kekee000-fonteditor-core.md",
       "summary": "READMEによると、TTF、WOFF、WOFF2、EOT、SVGの読み書きと、OTFの読み込み・TTFへの変換に対応する。グリフの調整、SVGからのグリフ生成、フォントの最適化・統合・検索などの機能も記載されている。"
+    },
+    {
+      "name": "Anthropic / Claude Privacy Rights & GDPR Toolkit",
+      "genre": "other",
+      "url": "https://github.com/0xSero/anthropic-gdpr-toolkit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CC0という投稿の主張は添付READMEでは確認できず、ライセンスは不明。法的根拠、連絡先、期限はREADME著者の説明であり、独立確認していない。生成器の通信有無や実際の対応結果も未検証。法的助言を提供するものではない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "0xSero/anthropic-gdpr-toolkit",
+      "stars": 378,
+      "forks": 30,
+      "open_issues": 5,
+      "size_kb": 35,
+      "language": "HTML",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134429262883213315"
+      ],
+      "fetched_at": "2026-12-21T14:49:21.531332+00:00",
+      "path": "entries/other/0xsero-anthropic-gdpr-toolkit.md",
+      "summary": "READMEによると、index.htmlで司法管轄、請求種別、アカウント範囲を選び、情報を入力して文面をコピーまたは保存できる。アクセスのみ、削除のみ、組み合わせ、監督機関への申立て用テンプレートを収録。組み合わせ版は処理停止、データ提供、受領確認後の削除という順序を請求文に記載する。実際の処理順序を強制する機能は確"
     },
     {
       "name": "Antigravity 社区中文本地化工具",
@@ -103703,6 +104455,37 @@
       "fetched_at": "2026-11-27T08:14:12.394459+00:00",
       "path": "entries/other/emprcl-signls.md",
       "summary": "作曲やライブ演奏向けの、ターミナルで動作する非線形の生成 MIDI シーケンサーです。グリッド上のノードを操作し、再生・停止、ミュート、テンポや音階の変更などができます。キー割り当てや配色テーマを変更でき、バンクファイルにグリッドを保存できます。"
+    },
+    {
+      "name": "GlassForSlabs（直板也要玻璃）",
+      "genre": "other",
+      "url": "https://github.com/VincentGan260/GlassForSlabs",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "他アプリの設定ファイルを変更・ロックする場合があり、更新後の設定に影響する可能性がある。作者は事前バックアップを推奨。通常の署名では動作しない場合があり、表示結果はOS・機種・アプリ版・アカウントに依存する。TikTokは読み取り専用。",
+      "repo": "VincentGan260/GlassForSlabs",
+      "stars": 273,
+      "forks": 15,
+      "open_issues": 8,
+      "size_kb": 11398,
+      "language": "Objective-C",
+      "created": "2026-12-16",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 16,
+      "commits_90d": 16,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/awe0_io/status/2134427593827045864"
+      ],
+      "fetched_at": "2026-12-21T14:57:38.543686+00:00",
+      "path": "entries/other/vincentgan260-glassforslabs.md",
+      "summary": "微信、QQ、小紅書、Xなどの既存UIスタイルを個別または一括で切り替える。対象アプリによって変更範囲が異なり、一部は下部ナビゲーションのみ。TikTokは状態確認のみ。"
     },
     {
       "name": "Tachyon",
@@ -105926,6 +106709,37 @@
       "summary": "公式READMEによると、Linuxのアイドル状態のシェルでアニメーション付きピクセルアートのシーンを表示する端末用スクリーンセーバー。city、cafe、meadow、sakura、harborのシーンから選択または起動ごとにランダム選択ができ、天候やテーマも設定できる。Kitty Graphics Protocol"
     },
     {
+      "name": "Silicate",
+      "genre": "other",
+      "url": "https://github.com/axaril/silicate",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、SaturationとHueの合成はProcreateと異なりPhotoshop方式。Web版はネイティブ版より遅く、合成中にUIが応答しない場合がある。macOS版は未公証。",
+      "repo": "axaril/silicate",
+      "stars": 78,
+      "forks": 8,
+      "open_issues": 0,
+      "size_kb": 26715,
+      "language": "Rust",
+      "created": "2022-03-21",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 41,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/dextune/status/2122192941963694258"
+      ],
+      "fetched_at": "2026-12-21T14:02:42.249105+00:00",
+      "path": "entries/other/axaril-silicate.md",
+      "summary": "複数の .procreate ファイルをドラッグ＆ドロップで開き、レイヤーの合成モード、マスク、不透明度の変更をライブプレビューできる。複数の画像形式に書き出せる。Windowsではエクスプローラー用サムネイルも提供する。"
+    },
+    {
       "name": "URLhaus",
       "genre": "other",
       "url": "https://github.com/abusech/URLhaus",
@@ -106143,6 +106957,35 @@
       "fetched_at": "2026-12-11T05:56:37.086442+00:00",
       "path": "entries/other/beichen-cn-stellarc.md",
       "summary": "公式READMEによると、加重ランダム抽選、冷却による連続抽選の抑制、単独・複数人の抽選、ランダムグループ分けに対応する。沉浸模式では画面を悬浮球に縮小し、抽選結果を上部の灵动岛に表示すると説明されている。複数クラスの管理、学生情報・写真・重みの編集、抽選履歴や統計の表示、CSV・授業レポートの出力も記載されている。こ"
+    },
+    {
+      "name": "rGuiIcons",
+      "genre": "other",
+      "url": "https://github.com/raysan5/rguiicons",
+      "repo": "raysan5/rguiicons",
+      "stars": 68,
+      "forks": 12,
+      "open_issues": 0,
+      "size_kb": 1662,
+      "language": "C",
+      "created": "2019-09-01",
+      "updated": "2026-11-11",
+      "archived": false,
+      "license": "Zlib",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2122200491883192822"
+      ],
+      "fetched_at": "2026-12-21T14:52:44.517832+00:00",
+      "path": "entries/other/raysan5-rguiicons.md",
+      "summary": "アイコンの編集と複数サイズでのプレビュー、切り取り・コピー・貼り付け、操作の取り消し・やり直しが可能。アイコンセットを.rgiで保存・読み込みでき、.hまたは白黒PNGに書き出せる。コマンドラインによる一括変換もREADMEに記載されている。"
     },
     {
       "name": "Varda VJ",
@@ -118637,6 +119480,35 @@
       "summary": "公式READMEでは、Haru-4Bを低遅延の多言語全二重音声対話モデルと説明している。ユーザーの音声を聞きながら音声とテキストを生成し、133 msごとのフレームで処理する。キャラクターカードで性格を設定し、音声リファレンスで声を指定できる。"
     },
     {
+      "name": "tiny-voca",
+      "genre": "tts-audio",
+      "url": "https://github.com/n4ze3m/tiny-voca",
+      "repo": "n4ze3m/tiny-voca",
+      "license": "Apache-2.0",
+      "stars": 1053,
+      "language": "Python",
+      "created": "2026-11-14",
+      "updated": "2026-12-20",
+      "forks": 124,
+      "open_issues": 2,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 68,
+      "size_kb": 264,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122193699304022187"
+      ],
+      "fetched_at": "2026-12-21T14:48:54.285273+00:00",
+      "path": "entries/tts-audio/n4ze3m-tiny-voca.md",
+      "summary": "英語テキストから24 kHzの音声を生成する。固定音声F2・M2を選択でき、速度、ピッチ、ピッチ変動幅を調整できる。PyTorch、ONNX Runtime、ONNX Runtime Webに対応すると作者は説明している。音声クローンとストリーミングには非対応。固有名詞や特殊な綴りの読み間違いがある。"
+    },
+    {
       "name": "sanoTTS",
       "genre": "tts-audio",
       "url": "https://github.com/Ampixa/sanoTTS",
@@ -121220,6 +122092,30 @@
       "summary": "発話と歌唱をdelivery_modeで切り替えるScylla's Bandの音声重み。14声と発話の多言語・歌唱の英語対応を案内。"
     },
     {
+      "name": "tiny-voca",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/n4ze3m/tiny-voca",
+      "model": "n4ze3m/tiny-voca",
+      "license": "apache-2.0",
+      "downloads": 44631,
+      "likes": 326,
+      "created": "2026-11-14",
+      "updated": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122193699304022187"
+      ],
+      "fetched_at": "2026-12-21T14:48:32Z",
+      "path": "models/tts-audio/n4ze3m-tiny-voca.md",
+      "summary": "英語テキストから24 kHzのモノラル音声を生成する。F2（女性声）とM2（男性声）の2種類を選択できる。PyTorch、ONNX Runtime、ブラウザ向けの実装が公開されている。音声クローニングとストリーミングには非対応。出典 https://huggingface.co/n4ze3m/tiny-voca 、ht"
+    },
+    {
       "type": "article",
       "name": "成人向けSEライブラリの分類・検索UI制作事例",
       "genre": "tts-audio",
@@ -121241,6 +122137,22 @@
       "risk_notes": "18+ / NSFW。露骨な音声・題名・説明は転載しない。表示件数はUIの記録で音声の権利や品質の検証ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-08",
       "path": "articles/2026-11-09-https-x.com-de_nier_ai-status-2119342412611068332.md"
+    },
+    {
+      "name": "生成AI研究室(232) Irodori-TTS Fast-Decoder の比較と導入条件",
+      "genre": "tts-audio",
+      "url": "https://make-profit.net/2026/12/20/genai-lab-232-aratako-semantic-dacvae-japanese-32dim-fast-decoder-dec-19-irodori-tts-drop-in-decoder-9-2m-vs-65-3m-params-24khz-mit-jvs-dcer-0-37-pct-cpu-1-thread-5s-audio-8307ms-to-61-8ms-gpu-h200-5s/",
+      "published": "2026-12-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134425491096637826"
+      ],
+      "fetched_at": "2026-12-21T15:00:03.098282+00:00",
+      "path": "articles/2026-12-20-author-ai-232-irodori-tts-fast-decoder.md"
     },
     {
       "name": "生成AI研究室(239) Irodori-TTS の Fast-Decoder を 5060 Ti で当方実測",
@@ -124421,6 +125333,37 @@
       "summary": "製品発表映像（ローンチフィルム）をエージェントが作るスキル。製品情報を読ませると方向性を3案提示し、選ぶと本編を書き、自分で譜面を書いて音楽を付け、ブラウザのエディタを開く。"
     },
     {
+      "name": "EduLab",
+      "genre": "video-gen",
+      "url": "https://github.com/wy51ai/edulab",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の動画ナレーションは中国語。日本語ナレーションへの対応は添付READMEでは確認できない。",
+      "repo": "wy51ai/edulab",
+      "stars": 2492,
+      "forks": 527,
+      "open_issues": 14,
+      "size_kb": 28390,
+      "language": "JavaScript",
+      "created": "2026-06-04",
+      "updated": "2026-11-27",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 13,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Manorgw/status/2134420487782699115"
+      ],
+      "fetched_at": "2026-12-21T14:55:38.264803+00:00",
+      "path": "entries/video-gen/wy51ai-edulab.md",
+      "summary": "立体幾何・解析幾何の問題から対話型解説ページを生成する。化学反応では分子の結合変化を3Dで表示し、反応式や原子数を確認できる。数学動画は問題文や画像から1920×1080の中国語音声付き解説を生成し、ブラウザーでプレビュー後、任意でMP4に書き出せるとREADMEは説明している。"
+    },
+    {
       "name": "Code2Video",
       "genre": "video-gen",
       "url": "https://github.com/showlab/Code2Video",
@@ -124481,6 +125424,37 @@
       "fetched_at": "2026-12-18T14:13:37.534650+00:00",
       "path": "entries/video-gen/hkchengrex-mmaudio.md",
       "summary": "動画とテキストを条件に音声を生成し、動画に同期させる。動画入力なしのテキストからの音声生成にも対応。READMEは実験的な画像からの音声生成についても説明しているが、学習対象ではないとしている。作者が挙げる制限として、人間の発話に似た不明瞭な音、背景音楽の生成、未知の概念への弱さがある。"
+    },
+    {
+      "name": "PeakCut",
+      "genre": "video-gen",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "クラウドAIの利用料金は別途発生しうる。1時間あたり約4リクエストは作者の目安。投稿には独自の開発者アプリ設定が必要。対応言語のうち日本語は不明。",
+      "repo": "haziqahmedqasmi/PeakCut",
+      "stars": 2369,
+      "forks": 705,
+      "open_issues": 36,
+      "size_kb": 13653,
+      "language": "Python",
+      "created": "2026-11-14",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 47,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122204265813016707"
+      ],
+      "fetched_at": "2026-12-21T14:55:03.991887+00:00",
+      "path": "entries/video-gen/haziqahmedqasmi-peakcut.md",
+      "summary": "作者によると、YouTube・Twitch・Kickのリンクやアップロード動画から見どころを抽出し、9:16の字幕・フック付きクリップを生成する。ライブ配信の録画中の切り抜きや、接続したSNSへの予約・自動投稿にも対応する。"
     },
     {
       "name": "Helios",
@@ -125951,6 +126925,37 @@
       "fetched_at": "2026-12-07T13:43:03.116715+00:00",
       "path": "entries/video-gen/tencent-hunyuan-hy-nomas.md",
       "summary": "公式READMEはHy-Nomasを、複数ターンのテキスト入力とカメラ入力で操作する自由形式のインタラクティブな世界生成モデルと説明している。画像を初期入力にしてテキストプロンプトとカメラ制御を続けるデモにも対応する。"
+    },
+    {
+      "name": "HeyGen Skills",
+      "genre": "video-gen",
+      "url": "https://github.com/heygen-com/skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画生成品質、翻訳精度、口型同期の効果は独立検証していない。投稿が述べる他の4ツールとの一貫した連携は、このREADMEでは確認できない。",
+      "repo": "heygen-com/skills",
+      "stars": 615,
+      "forks": 99,
+      "open_issues": 9,
+      "size_kb": 1173,
+      "language": "Shell",
+      "created": "2026-01-22",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Manorgw/status/2134818886855934046"
+      ],
+      "fetched_at": "2026-12-21T14:12:23.329856+00:00",
+      "path": "entries/video-gen/heygen-com-skills.md",
+      "summary": "HeyGenのアバター作成、動画生成、動画翻訳・吹き替え用の3スキルを提供する。READMEによると、アバター情報をAVATAR-<NAME>.mdに保存し、動画生成時に再利用できる。"
     },
     {
       "repo": "andyhuo520/vibe-knowledge",
@@ -127811,6 +128816,37 @@
       "fetched_at": "2026-11-26T03:15:06.675094+00:00",
       "path": "entries/video-gen/cywang735-video-coder.md",
       "summary": "Blender Pythonプログラムを自動生成・実行して動的な3Dシーンを構築し、下流の動画生成器に渡すドラフト動画をレンダリングするエージェント。READMEではMiniMax-H3を使った最終動画生成と、他の動画生成器への変更方法も説明している。"
+    },
+    {
+      "name": "TaoMate-RefVSR",
+      "genre": "video-gen",
+      "url": "https://github.com/TaoLiveAIGC/TaoMate-RefVSR",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンス条件は取得情報から確定できない。READMEによれば動きのある小さな文字は変化する場合がある。 GitHub APIでライセンスを確認できていません。",
+      "repo": "TaoLiveAIGC/TaoMate-RefVSR",
+      "stars": 96,
+      "forks": 8,
+      "open_issues": 1,
+      "size_kb": 280034,
+      "language": "Python",
+      "created": "2026-12-04",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 17,
+      "commits_90d": 17,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/VFXDESK/status/2134433759877615683"
+      ],
+      "fetched_at": "2026-12-21T14:15:55.586039+00:00",
+      "path": "entries/video-gen/taoliveaigc-taomate-refvsr.md",
+      "summary": "参照写真を使い、480p動画を2段階で2Kに拡大する。作者は商品ラベルや刻印の比較例を掲載している。3倍のローカル作例では2560×1440を使用。文字の保持は保証されない。"
     },
     {
       "type": "repo",
@@ -130293,6 +131329,24 @@
       "summary": "MAGI-2-previewの動画生成モデルをNVFP4形式の重みで利用できます。READMEによるとComfyUI用ファイルがあり、テキストからの動画生成、画像を使った動画生成、音声・動画の個別ガイダンスに対応するワークフローがノードパック側に用意されています。モデル作者はRTX PRO 6000 Blackwell"
     },
     {
+      "name": "MiniMax H3 2GPU版ComfyUIのメモリ保護による停止と対策（生成AI研究室234）",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/20/genai-lab-234-minimax-h3-two-gpu-comfyui-memory-guard-false-stop-fix-dec-19-rtx-5060-ti-16gb-x2-ram-64gb-free-ram-dipped-to-2-0gb-for-an-instant-guard-killed-comfyui-new-rule-trim-working-set-below-4g/",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者報告。12月20日の追記では本番でLoRA設定の欠落と修正後の保護停止1回も報告されている。記事記載の閾値を他環境へ適用した際の実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134429661463769459"
+      ],
+      "fetched_at": "2026-12-21T13:56:54.046680+00:00",
+      "path": "articles/2026-12-20-author-minimax-h3-2gpu-comfyui-ai-234.md"
+    },
+    {
       "name": "MiniMax H3 Mixed NVFP4 3-Step Fused",
       "genre": "video-gen",
       "url": "https://huggingface.co/EveX3X/Minimax-H3-mixed-nvfp4-3step-fused",
@@ -131005,6 +132059,22 @@
       "license_name": "minimax-h3-community",
       "path": "models/video-gen/taoliveaigc-taomate-hd-preview.md",
       "summary": "TaoMate-HDのpreview LoRA。rank128/alpha128のadapter_model.safetensors約2.48GBが紹介対象。"
+    },
+    {
+      "name": "TaoMate-RefVSR の ComfyUI ワークフローと作例一式（18MB）を開発チームが配布、参照画像2枚で 480p の AI 動画を2ステップで 2K に上げる",
+      "genre": "video-gen",
+      "url": "https://vfx-desk.com/articles/workflow-480p-to-2k-in-two-steps-with-two",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2134433759877615683"
+      ],
+      "fetched_at": "2026-12-21T14:15:19.743992+00:00",
+      "path": "articles/2026-12-16-author-taomate-refvsr-comfyui-18mb-2-480p-ai-2-2k.md"
     },
     {
       "type": "model",
