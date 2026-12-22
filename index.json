@@ -1,5 +1,5 @@
 {
-  "count": 5794,
+  "count": 5807,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -29773,6 +29773,22 @@
       "path": "articles/2026-11-03-russell-brandom-anthropic-is-working-on-a-system-to-prove-ai-models-identity.md"
     },
     {
+      "name": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
+      "genre": "article",
+      "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379287205404812"
+      ],
+      "fetched_at": "2026-12-22T16:49:51.468552+00:00",
+      "path": "articles/2026-12-21-author-anthropic-ships-claude-opus-5.6-and-sonnet-5.6-amid-backlash-over-its-pretrainin.md"
+    },
+    {
       "name": "Anthropic’s IPO Is Said to Be Multiple Times Oversubscribed",
       "genre": "article",
       "url": "https://www.bloomberg.com/news/articles/2026-11-11/anthropic-s-mega-ipo-is-said-to-be-multiple-times-oversubscribed",
@@ -33835,6 +33851,42 @@
       "path": "articles/2026-11-16-author-google-admob-ai-ask-admob.md"
     },
     {
+      "name": "Google Antigravity Comes to Android, iPhone, and iPad",
+      "genre": "article",
+      "url": "https://www.thurrott.com/a-i/google-gemini-a-i/345205/google-antigravity-comes-to-android-iphone-and-ipad",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は対象WorkspaceアカウントをAndroid・iOSとも利用可能としているが、Google公式資料ではiOS/iPadOSのWorkspace対応は「coming soon」とされている。iOS/iPadOSでのWorkspace利用可否は公式資料上未提供として扱う。記事の機能紹介は実機で独立検証していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379287205404812"
+      ],
+      "fetched_at": "2026-12-22T16:59:12.218853+00:00",
+      "path": "articles/2026-12-21-author-google-antigravity-comes-to-android-iphone-and-ipad.md"
+    },
+    {
+      "name": "Google AntigravityのAndroid・iPhoneアプリを発表",
+      "genre": "article",
+      "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アプリの提供状況、機能、対応環境は9to5Googleによる報道内容であり、Googleの公式資料との独立照合は未実施。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379287205404812"
+      ],
+      "fetched_at": "2026-12-22T16:58:45.226154+00:00",
+      "path": "articles/2026-12-21-author-google-antigravity-android-iphone.md"
+    },
+    {
       "name": "Google DeepMind、細胞応答を予測するCellGemmaを公開",
       "genre": "article",
       "url": "https://siliconangle.com/2026/12/01/google-deepmind-launches-lightweight-cellgemma-model-to-accelerate-cancer-treatment-research/",
@@ -33905,6 +33957,24 @@
       ],
       "fetched_at": "2026-12-02T05:35:25.487118+00:00",
       "path": "articles/2026-12-01-author-google-rolls-out-7-big-android-features-including-asl-to-text.md"
+    },
+    {
+      "name": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "成果、性能、社会的効果に関する記述はGoogleの説明であり、記事内に独立検証の方法や詳細な評価条件が示されていない項目がある。個別の技術的主張はリンク先資料で確認が必要。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379287205404812"
+      ],
+      "fetched_at": "2026-12-22T16:52:46.620293+00:00",
+      "path": "articles/2026-12-18-author-google-s-2026-year-in-review-research-breakthroughs-for-the-agentic-era.md"
     },
     {
       "name": "Google’s 70 best AI tips and prompts of 2026",
@@ -36772,6 +36842,24 @@
       "path": "articles/2026-10-01-author-metatron-a-promptable-whole-body-execution-layer-for-humanoids.md"
     },
     {
+      "name": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
+      "genre": "article",
+      "url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中のMuse Networkの接続相手に関する制限（Facebookの友達またはInstagramの相互フォロー）と、エージェント間通信の隔離サンドボックス・返信レビュー方式は、確認したMeta公式発表では確認できず、独立した仕様としては未確認。Meta公式発表の説明とSiliconANGLEの記事・関係者の説明を区別して参照すること。機能の実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379287205404812"
+      ],
+      "fetched_at": "2026-12-22T16:54:11.191855+00:00",
+      "path": "articles/2026-12-21-author-meta-s-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-g.md"
+    },
+    {
       "name": "Meta’s Muse can now make your phone calls, but it won’t do it for free",
       "genre": "article",
       "url": "https://www.digitaltrends.com/computing/meta-muse-ai-phone-calls-paid-subscription/",
@@ -37072,6 +37160,24 @@
       ],
       "fetched_at": "2026-12-01T01:33:12.896665+00:00",
       "path": "articles/2026-11-30-author-mistral-multimodal-embed-clipstral.md"
+    },
+    {
+      "name": "Mistral launches Voxtral 3.1 transcription and voice models",
+      "genre": "article",
+      "url": "https://www.testingcatalog.com/mistral-launches-voxtral-3-1-transcription-and-voice-models/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が述べるDAIS-2の順位・誤り率、ElevenLabsとの比較、リアルタイム応答200ミリ秒などの性能主張は、確認したMistral公式リリース資料では裏付けられず、独立検証もしていない。記事中の性能比較は記事および引用されたMistralの主張として読むこと。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379287205404812"
+      ],
+      "fetched_at": "2026-12-22T16:50:55.486165+00:00",
+      "path": "articles/2026-12-21-author-mistral-launches-voxtral-3.1-transcription-and-voice-models.md"
     },
     {
       "name": "Mixture of experts enables efficient, effective and interpretable protein representation",
@@ -38114,6 +38220,24 @@
       "path": "articles/2026-12-22-author-openai-voyager-what-does-an-autonomous-coding-agent-change-about-engineering-wor.md"
     },
     {
+      "name": "OpenAI VoyagerとGPT-Adaの限定提供を紹介するTimes of India記事",
+      "genre": "article",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-gives-select-companies-access-to-gpt-ada-its-most-advanced-ai-model-through-new-voyager-programme/articleshow/136928094.cms",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事とOpenAIの発表に記載された内容を紹介するもので、記載された性能・効果を独立に検証したものではない。記事中の試験結果はOpenAIの報告として扱う。Voyagerは選定された企業・研究機関向けで、個別の利用条件や料金は不明。実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379287205404812"
+      ],
+      "fetched_at": "2026-12-22T16:57:32.868981+00:00",
+      "path": "articles/2026-12-21-author-openai-voyager-gpt-ada-times-of-india.md"
+    },
+    {
       "name": "OpenAI introduces Daybreak tools to test web apps and prepare security fixes",
       "genre": "article",
       "url": "https://www.aiaffairs.com/technology/openai-daybreak-red-team-defense-factory-security-tools/",
@@ -38288,6 +38412,24 @@
       ],
       "fetched_at": "2026-12-22T10:47:13.016287+00:00",
       "path": "articles/2026-12-22-author-openai-3d-ai-gpt-ada-2-2.md"
+    },
+    {
+      "name": "OpenAIの限定プログラムVoyagerとGPT-Ada",
+      "genre": "article",
+      "url": "https://www.moneycontrol.com/news/business/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models-14108689.html",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事ではVoyagerを承認された組織向けの限定提供とし、一般公開の予定はないとしている。料金は利用方法で変わる可能性があり、具体額は未公表。モデルの効果や費用削減例はOpenAIや参加企業、記事中で引用された調査の報告であり、ここでは独立に再現・検証していない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379287205404812"
+      ],
+      "fetched_at": "2026-12-22T16:56:42.186535+00:00",
+      "path": "articles/2026-12-21-author-openai-voyager-gpt-ada.md"
     },
     {
       "name": "OpenAI・Anthropicの未公開フロンティアモデルへの企業アクセスをめぐる報道",
@@ -42451,6 +42593,22 @@
       ],
       "fetched_at": "2026-12-22T13:25:08.004468+00:00",
       "path": "articles/2026-12-20-eric-gerard-ruiz-corey-noles-your-ai-coworker-is-getting-faster.md"
+    },
+    {
+      "name": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
+      "genre": "article",
+      "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135379287205404812"
+      ],
+      "fetched_at": "2026-12-22T16:54:22.517679+00:00",
+      "path": "articles/2026-12-21-author-your-meta-muse-can-now-make-plans-with-your-friend-s-muse.md"
     },
     {
       "name": "[MiniMax H3] Emotions",
@@ -75068,6 +75226,37 @@
       "fetched_at": "2026-12-02T15:42:52.452600+00:00",
       "path": "entries/image-gen/pramallc-ben3.md",
       "summary": "画像から前景と8-bitアルファマスクを生成し、単一画像またはバッチで推論できる。動画はバッチ処理し、透明WebMまたは背景合成済みMP4として出力する。READMEでは背景置換も用途として挙げている。"
+    },
+    {
+      "name": "Pixel Studio",
+      "genre": "image-gen",
+      "url": "https://github.com/alanfrigo/pixel-studio",
+      "repo": "alanfrigo/pixel-studio",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある、マスク外のRGBAバイト保持や選択範囲のアニメーション再生成については、添付READMEの範囲では確認できません。READMEに記載された機能説明と投稿者の説明を区別してください。",
+      "stars": 79,
+      "forks": 10,
+      "open_issues": 2,
+      "size_kb": 6326,
+      "language": "TypeScript",
+      "created": "2026-11-19",
+      "updated": "2026-12-11",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 12,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135321957176647849"
+      ],
+      "fetched_at": "2026-12-22T17:00:21.116760+00:00",
+      "path": "entries/image-gen/alanfrigo-pixel-studio.md",
+      "summary": "公式READMEは、スプライト、アイコン、スプライトシート、シームレステクスチャ、オートタイル、タイルマップ、ゲームUIの生成・編集・アニメーション・書き出しを説明しています。画像モデルの出力から見かけ上のピクセルグリッドを復元し、背景除去、アルファ二値化、整数倍スケーリングを行うとしています。"
     },
     {
       "name": "Image2.6 视觉玩法库",
@@ -117021,6 +117210,37 @@
       "summary": "公式READMEは、ローカルに論文・ノート・実験記録・原稿を保存する研究用ワークスペースとして紹介している。PDFの選択箇所の翻訳・ハイライト・注釈、Zotero文献ライブラリの取り込み、arXivの日次推薦・RSS・引用グラフからの論文発見、エージェントとの論文比較などを説明している。Claude Code、Code"
     },
     {
+      "name": "Marigold",
+      "genre": "other",
+      "url": "https://github.com/prs-eth/Marigold",
+      "repo": "prs-eth/Marigold",
+      "license": "Apache-2.0",
+      "stars": 3280,
+      "language": "Python",
+      "created": "2023-11-27",
+      "updated": "2026-09-06",
+      "forks": 214,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 9881,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135321953854722195"
+      ],
+      "fetched_at": "2026-12-22T17:00:58.282736+00:00",
+      "path": "entries/other/prs-eth-marigold.md",
+      "summary": "単眼RGB画像から密な深度マップを推定するComputer Vision手法。公式READMEは、Stable Diffusionなどの事前学習済み潜在拡散モデルを画像解析向けに適応する手法と説明している。後続版では表面法線推定や画像のintrinsic decompositionにも対応すると記載されている。"
+    },
+    {
       "name": "麦田（麦田发布助手と連携する自媒体向け配信・分析ワークスペース）",
       "genre": "other",
       "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
@@ -154193,6 +154413,37 @@
       "summary": "edit-video：1本のトーキングヘッド素材を「ffprobe → 文字起こし → 無音カット → 言い間違い候補のレビュー → ビートシート → HyperFrames 合成 → lint/preflight → ドラフトレンダー」まで一気通貫で進める親スキル。各段は単独スキルとしても呼べる"
     },
     {
+      "name": "Stable Video Infinity",
+      "genre": "video-gen",
+      "url": "https://github.com/vita-epfl/Stable-Video-Infinity",
+      "repo": "vita-epfl/Stable-Video-Infinity",
+      "license": "MIT",
+      "stars": 2638,
+      "language": "Python",
+      "created": "2025-10-09",
+      "updated": "2026-09-17",
+      "forks": 235,
+      "open_issues": 41,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 231276,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提示されたREADME部分では、依存関係、実行条件、具体的な導入・実行手順を確認できません。モデル配布先や技術レポートの内容は今回確認していません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135314414643585427"
+      ],
+      "fetched_at": "2026-12-22T17:00:53.887410+00:00",
+      "path": "entries/video-gen/vita-epfl-stable-video-infinity.md",
+      "summary": "READMEは、Stable Video InfinityをError Recyclingによる無限長動画生成プロジェクトとして紹介しています。Wan 2.1を基盤とするmain branchと、Wan 2.2を基盤とするsvi_wan22 branchを案内しています。"
+    },
+    {
       "repo": "alchaincyf/huashu-motion",
       "name": "huashu-motion（花叔）",
       "genre": "video-gen",
@@ -161849,6 +162100,24 @@
       "fetched_at": "2026-12-22T04:13:50Z",
       "path": "models/video-gen/comfy-org-pan2.md",
       "summary": "X投稿者は、PAN 2をComfyUIで利用できるようになったと述べ、画像とテキストによる観測（画像は任意）とテキストで記述した行動から、行動後の状態を動画としてシミュレーションすること、概念推論にLLM、知覚推論に29B MMDiTを使うことを紹介している。IFMのモデルカードも、任意の開始画像とテキスト記述の行動を"
+    },
+    {
+      "name": "PhysAnimator: Physics-Guided Generative Cartoon Animation",
+      "genre": "video-gen",
+      "url": "https://xpandora.github.io/PhysAnimator/",
+      "published": "2025-01-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：公開された説明・論文記載に基づく内容で、こちらでは実用性および再現性を独立に確認していません。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135337055034982540"
+      ],
+      "fetched_at": "2026-12-22T16:58:54.445781+00:00",
+      "path": "articles/2025-01-27-author-physanimator-physics-guided-generative-cartoon-animation.md"
     },
     {
       "type": "model",
