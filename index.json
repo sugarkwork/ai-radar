@@ -1,5 +1,5 @@
 {
-  "count": 6112,
+  "count": 6131,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13986,6 +13986,30 @@
       "fetched_at": "2026-12-19T16:19:32+00:00",
       "path": "models/3d-motion/yakimask-partlock-cmu.md",
       "summary": "公式モデルカードでは、短い英語キャプションから全身の3Dモーションを継続生成し、生成中にキャプションを切り替えられると説明されています。切り替えは4フレームごとの次のステップで反映され、それまでの動きを文脈として保つ設計です。出力は30 fpsの22関節スケルトンで、キャラクターリグへのリターゲットは利用者側で行います"
+    },
+    {
+      "name": "PhyState",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/yuqun/PhyState",
+      "model": "yuqun/PhyState",
+      "license": "other",
+      "downloads": 0,
+      "likes": 0,
+      "created": "2026-12-08",
+      "updated": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・再現性は独立確認していない。READMEによれば、速度・衝突の出力はロボット実験ではデータ不足のため有効化されていない。",
+      "type": "model",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134091350299574573"
+      ],
+      "fetched_at": "2026-12-22T23:25:49Z",
+      "path": "models/3d-motion/yuqun-phystate.md",
+      "summary": "RGB画像・動画から将来の3D点軌跡を予測し、点の速度や衝突情報をデコードする研究用world model。公式READMEでは、Kubricモデルによる動画デモとDROIDロボットデータ向けモデルを案内している。README掲載のロボット評価では速度・衝突予測は有効化されていない。"
     },
     {
       "name": "RealMarvelXのGPT-6.3 Astra＋Blenderによる顔の動き転写ワークフロー紹介",
@@ -35085,6 +35109,24 @@
       "path": "articles/2026-12-18-author-generalized-tensor-factor-networks.md"
     },
     {
+      "name": "Generate up to 25 free AI videos in Google Vids",
+      "genre": "article",
+      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式記事は2027年1月31日まで最大25本と説明していますが、25本が月ごとの上限か期間中の総数かは明記していません。アカウントごとの適用条件や実際の利用可否も未確認です。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/Jonnyhlkw/status/2134091352614809802"
+      ],
+      "fetched_at": "2026-12-22T23:23:23.818415+00:00",
+      "path": "articles/2026-12-16-author-generate-up-to-25-free-ai-videos-in-google-vids.md"
+    },
+    {
       "name": "Genesis Agent Skillsの公開発表",
       "genre": "article",
       "url": "https://www.energy.gov/science/articles/genesis-agent-skills-release-support-innovation-across-genesis-mission",
@@ -47210,6 +47252,24 @@
       ],
       "fetched_at": "2026-12-22T23:04:12.635785+00:00",
       "path": "articles/2026-12-22-author-llm-jp-moshi-v1.1.md"
+    },
+    {
+      "name": "名古屋で事務所のリフォーム会社を募集：アイランドキッチンとAI導入",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-22-nagoya-reform-island-kitchen-ai-it-komon.html",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIが見積・図面・現場写真・工程・職人の予定・施主とのやりとりを扱えるようにする構想は著者の説明であり、実装方法や実用性は記事から確認できない。",
+      "type": "article",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2135316549229826325"
+      ],
+      "fetched_at": "2026-12-22T23:33:22.701314+00:00",
+      "path": "articles/2026-12-22-author-ai-66f62951610b7472.md"
     },
     {
       "name": "国会ファクトを作りました｜こくみんファクトの発想に学び、政策の疑問に国会の会議録の原文で答える",
@@ -74550,6 +74610,37 @@
       "summary": "PolymarketのBTC、ETH、XRP、SOL、DOGE、HYPE、BNBの5分・15分予測市場向け自動売買エンジン。戦略テスト用ハーネスと、実行結果を分析する対話型ダッシュボードを備える。"
     },
     {
+      "name": "PumpDesk",
+      "genre": "finance-quant",
+      "url": "https://github.com/swcstudiospace/PumpDesk",
+      "repo": "swcstudiospace/PumpDesk",
+      "license": "AGPL-3.0",
+      "stars": 317,
+      "language": "Python",
+      "created": "2026-08-26",
+      "updated": "2026-12-22",
+      "forks": 112,
+      "open_issues": 34,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9664,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿抜粋はPumpGrokをペーパー取引専用と説明するが、対象リポジトリのREADMEはlive pathが構築済みで、現リリースでは前提条件が揃うまでgateが閉じると説明している。 投稿抜粋の「$145→$12,387.40を8時間で」という実績は、公式READMEでは裏付けられていない。READMEはリターン主張をしないと明記しており、paper結果は利益の予測ではない。現在のリリースではlive gateが閉じているとされるが、READMEは全前提を満たした場合のlive経路も説明しているため、「ペーパー取引専用」という投稿抜粋の説明とは異なる。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/philosophy193/status/2134083788510806132"
+      ],
+      "fetched_at": "2026-12-22T23:28:50.778600+00:00",
+      "path": "entries/finance-quant/swcstudiospace-pumpdesk.md",
+      "summary": "公式READMEによると、Solanaミームコイン等を対象に、10の専門エージェント席が調査、取引サイズ決定、拒否、売買、記録を担うトレーディングデスク。paper取引、バックテスト、記録に基づく戦略評価や昇格の仕組みを説明している。READMEはリターンを主張せず、paper結果は予測ではないとしている。"
+    },
+    {
       "name": "BreakoutAnalysis",
       "genre": "finance-quant",
       "url": "https://github.com/calesthio/BreakoutAnalysis",
@@ -88780,6 +88871,27 @@
       "fetched_at": "2026-12-04T00:32:45Z",
       "path": "links/link-service/x.ai-new-hire-buddy.md",
       "summary": "チーム内の資料や過去の会話を参照し、新メンバーが業務上の質問を確認するためのGrok Bot。"
+    },
+    {
+      "name": "Open Vision Banana デモ",
+      "genre": "link-service",
+      "url": "https://huggingface.co/spaces/hugging-apps/open-vision-banana",
+      "pricing": "free",
+      "pricing_detail": "Spaceに「Running on Zero」と表示。Hugging Face公式資料では既存ZeroGPU Spacesは無料利用可能とされるが、日次利用枠がある（未認証2分、無料アカウント5分）。",
+      "signup_required": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ZeroGPUにはアカウント区分ごとの日次利用枠がある。未認証利用は2分、無料アカウントは5分と公式資料に記載されている。デモ固有のログイン要件や利用条件は確認できていない。",
+      "type": "link",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122662407260479828"
+      ],
+      "fetched_at": "2026-12-22T23:33:09Z",
+      "path": "links/link-service/huggingface.co-open-vision-banana.md",
+      "summary": "Open Vision Bananaを試せるHugging Face Spaces上のデモページ。"
     },
     {
       "name": "Oracle Cloud Free Tier",
@@ -112973,6 +113085,37 @@
       "summary": "READMEによると、飛行機、クアッドプレーン、マルチローター、ヘリコプター、ローバー、ボート、潜水艇などの機体を制御するオートパイロットソフトウェア。ArduCopter、ArduPlane、Rover、ArduSub、Antenna Trackerの各コードとWikiが案内されている。"
     },
     {
+      "name": "Dummy-Robot",
+      "genre": "other",
+      "url": "https://github.com/peng-zhihui/Dummy-Robot",
+      "repo": "peng-zhihui/Dummy-Robot",
+      "license": "unknown",
+      "stars": 15940,
+      "language": "C",
+      "created": "2021-10-07",
+      "updated": "2024-03-14",
+      "forks": 3226,
+      "open_issues": 124,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 80730,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIではライセンスがunknownで、READMEにもライセンス条件の記載を確認できない。READMEによると原版は製作コストと難易度が高く、低コスト版は将来計画として説明されている。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:22:12.760785+00:00",
+      "path": "entries/other/peng-zhihui-dummy-robot.md",
+      "summary": "READMEによると、6軸ロボットアームの運動学計算、関節運動の計画、CAN接続したモーターの同期制御を行うファームウェアが含まれる。順次実行、リアルタイム指令、軌跡追従の3つの指令モードが説明されている。作者は視覚抓取・パレタイジング、動作同期、3Dプリント・彫刻・描画などを用途例として挙げている。性能や用途適合性の"
+    },
+    {
       "name": "Shotcut",
       "genre": "other",
       "url": "https://github.com/mltframework/shotcut",
@@ -119963,6 +120106,37 @@
       "summary": "READMEによると、対応ソフトウェアの管理者権限付与をブロックできる。GUIのほか、--disallow-all、--allow-all、--allow、--disallowなどのコマンドライン引数がある。"
     },
     {
+      "name": "Ardia",
+      "genre": "other",
+      "url": "https://github.com/ardia-browser/ardia",
+      "repo": "ardia-browser/ardia",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「Arc + Dia 合体」という説明はREADMEで確認できず、設計上の由来は不明。",
+      "stars": 5625,
+      "forks": 694,
+      "open_issues": 2836,
+      "size_kb": 1569249,
+      "language": "Rust",
+      "created": "2026-06-19",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2134083915736363058"
+      ],
+      "fetched_at": "2026-12-22T23:28:33.396192+00:00",
+      "path": "entries/other/ardia-browser-ardia.md",
+      "summary": "公式READMEは、折りたたみ式サイドバー、分割表示、uBlock Originを内蔵したChromiumブラウザと説明しています。デスクトップではタブの固定、プロフィールの分離、最大3ペインの表示、ピクチャー・イン・ピクチャー、Chrome Web Storeの拡張機能インストールを案内しています。"
+    },
+    {
       "name": "Obsidian Web Clipper",
       "genre": "other",
       "url": "https://github.com/obsidianmd/obsidian-clipper",
@@ -120703,6 +120877,37 @@
       "fetched_at": "2026-11-25T09:16:46.076727+00:00",
       "path": "entries/other/odysseusyuan-mocreak.md",
       "summary": "READMEによると、Windows 10/11のx64向け各種構成を選んでオンラインまたはオフラインで導入でき、既定のシステム言語や導入するシステムコンポーネントを指定できます。Office 2016、2019、2021、2024のダウンロード・導入、導入先パーティションやOfficeコンポーネント、インターフェース"
+    },
+    {
+      "name": "Open Duck Mini v2",
+      "genre": "other",
+      "url": "https://github.com/apirrone/Open_Duck_Mini",
+      "repo": "apirrone/Open_Duck_Mini",
+      "license": "Apache-2.0",
+      "stars": 4931,
+      "language": "Python",
+      "created": "2024-05-16",
+      "updated": "2026-01-31",
+      "forks": 646,
+      "open_issues": 35,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 99787,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のBOM総額「400ドル未満」は作者の見込みで、現在の部品価格や入手性は確認できていない。組立ガイドは未完成と記載され、シミュレーション準備資料は古いと注意されている。記載の実行コマンドはREADME上の手順であり、実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:33:06.991639+00:00",
+      "path": "entries/other/apirrone-open_duck_mini.md",
+      "summary": "READMEでは、DisneyのBDX Droidを小型化した高さ約42 cmのロボットを製作するプロジェクトとして紹介されている。CAD、部品表（BOM）、印刷・組立ガイドへの案内があり、MuJoCoでのシミュレーションや歩行ポリシー関連の資料もまとめられている。作者はシミュレーションから実機への進捗を紹介している。"
     },
     {
       "name": "Dagu",
@@ -122189,6 +122394,37 @@
       "summary": "GNM Headは頭部・顔の3D形状を個人差、表情、頭部姿勢ごとに制御する統計モデル。眼球、歯、舌も含む。GNM PredictionはRGB画像や単眼動画から表情を持つGNM Headメッシュを推定・最適化する。"
     },
     {
+      "name": "OpenBot",
+      "genre": "other",
+      "url": "https://github.com/ob-f/OpenBot",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは小型電動車の費用を約50ドルと説明しているが、価格の確認時点や地域、部品調達条件は示されていない。",
+      "repo": "ob-f/OpenBot",
+      "stars": 3975,
+      "forks": 719,
+      "open_issues": 32,
+      "size_kb": 263859,
+      "language": "Swift",
+      "created": "2020-07-31",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 6,
+      "commits_90d": 33,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:21:53.834825+00:00",
+      "path": "entries/other/ob-f-openbot.md",
+      "summary": "公式READMEは、スマートフォンをロボットの制御用コンピューターとして使い、低価格のロボット本体と組み合わせるプロジェクトと説明している。Androidスマートフォン向けソフトウェアスタックについて、人追従やリアルタイム自律ナビゲーションなどのロボット処理を挙げている。これらはREADMEに記載された機能であり、ここ"
+    },
+    {
       "name": "iPadn",
       "genre": "other",
       "url": "https://github.com/mengangs/ipadn",
@@ -122526,6 +122762,37 @@
       "fetched_at": "2026-11-24T09:31:41.116931+00:00",
       "path": "entries/other/tremorlabs-tremor.md",
       "summary": "ダッシュボードや現代的なWebアプリ向けのReactコンポーネントを提供します。READMEは「Copy & Paste React components to build charts and dashboards」「35+ customizable, accessible React components」と説明し"
+    },
+    {
+      "name": "PAROL6",
+      "genre": "other",
+      "url": "https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm",
+      "repo": "Source-Robotics/PAROL6-Desktop-robot-arm",
+      "license": "CERN-OHL-S-2.0",
+      "stars": 3651,
+      "language": "HTML",
+      "created": "2023-07-16",
+      "updated": "2026-12-01",
+      "forks": 432,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 51,
+      "size_kb": 146658,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは重大な危険があると警告しています。利用前にリポジトリ記載の安全警告と免責事項を確認してください。README記載の性能値や実用性・再現性は独立検証されていません。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:20:52.613033+00:00",
+      "path": "entries/other/source-robotics-parol6-desktop-robot-arm.md",
+      "summary": "作者はPAROL6を、オープンソースの3Dプリント式6軸デスクトップロボットアームとして紹介しています。READMEには、ロボットのSTL、BOM、組立説明、印刷設定、制御ボードのファームウェア、URDFおよびMuJoCoモデルが含まれるとあります。セットアップ用クイックスタート、Commanderソフトウェア、Pyt"
     },
     {
       "name": "Robotics Toolbox for Python",
@@ -122966,6 +123233,37 @@
       "fetched_at": "2026-12-22T02:15:58.112981+00:00",
       "path": "entries/other/goblinmine-homelab-diagram.md",
       "summary": "ホームラボのネットワーク図を作成・編集するツールです。スイッチのポート、ネットワーク、VLAN、リンク速度などを図に反映でき、VMやコンテナ、アプリ、ストレージ、拠点なども記録できます。手作業で作成するほか、AIにプロジェクトファイルを書かせる方法や、既存のinventory.yaml・CSV・JSONから取り込む方法"
+    },
+    {
+      "name": "Low-Cost Robot Arm",
+      "genre": "other",
+      "url": "https://github.com/AlexanderKoch-Koch/low_cost_robot",
+      "repo": "AlexanderKoch-Koch/low_cost_robot",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2024-03-22",
+      "updated": "2024-09-21",
+      "forks": 303,
+      "open_issues": 24,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 37773,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "部品価格はREADME記載時点の目安で、現在の価格や入手性は未確認です。記載された組み立て・制御手順の実用性と再現性も未確認です。",
+      "stars": 3434,
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:20:26.262644+00:00",
+      "path": "entries/other/alexanderkoch-koch-low_cost_robot.md",
+      "summary": "Dynamixelサーボを使った低価格ロボットアームの部品・組み立て資料と制御用ファイルを提供します。READMEには、フォロワーアームを単体で組み立てる構成と、リーダーアームで操作する構成、MuJoCoの基本シミュレーションが案内されています。衣服をたためるという記述は作者による説明で、独立した性能確認ではありません"
     },
     {
       "name": "Swarm Rebuild",
@@ -125277,6 +125575,37 @@
       "summary": "公式READMEは、データベース、Redis、MongoDB、SSH・ターミナル、ファイル転送、リモートデスクトップ、AI・自動化を一つのデスクトップ作業環境にまとめると説明しています。SQL生成・分析、ターミナル支援も機能として挙げています。投稿にあるサーバー監視については、提供されたREADME本文で明確な記載を確"
     },
     {
+      "name": "Berkeley Humanoid Lite",
+      "genre": "other",
+      "url": "https://github.com/HybridRobotics/berkeley-humanoid-lite",
+      "repo": "HybridRobotics/berkeley-humanoid-lite",
+      "license": "MIT",
+      "stars": 2398,
+      "language": "Python",
+      "created": "2025-03-17",
+      "updated": "2026-03-10",
+      "forks": 380,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2402,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:33:10.193500+00:00",
+      "path": "entries/other/hybridrobotics-berkeley-humanoid-lite.md",
+      "summary": "公式READMEによると、このリポジトリはBerkeley Humanoid Liteプロジェクトのワークスペースで、ポリシー学習、シミュレーション間検証、実環境への展開、モーションキャプチャ、遠隔操作による操作制御を扱う。Isaac Lab環境とタスク定義、ロボット記述ファイル、実機用低レベルコードをサブモジュールに"
+    },
+    {
       "name": "Passenger",
       "genre": "other",
       "url": "https://github.com/Zaneris/passenger",
@@ -126231,6 +126560,37 @@
       "fetched_at": "2026-11-24T00:31:01.731872+00:00",
       "path": "entries/other/eloialonso-diamond.md",
       "summary": "READMEによると、DIAMONDは拡散モデルの世界モデル内で強化学習エージェントを学習する仕組みです。Atariの事前学習済み世界モデルと方策を試せます。また、CSGOの世界モデルを試す手順も記載されています。"
+    },
+    {
+      "name": "TurtleBot3",
+      "genre": "other",
+      "url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+      "repo": "ROBOTIS-GIT/turtlebot3",
+      "license": "Apache-2.0",
+      "stars": 2119,
+      "language": "C++",
+      "created": "2016-06-21",
+      "updated": "2026-12-18",
+      "forks": 1201,
+      "open_issues": 23,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 123899,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは依存関係、実行条件、具体的な機能や手順を確認できない。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:20:51.586300+00:00",
+      "path": "entries/other/robotis-git-turtlebot3.md",
+      "summary": "READMEではTurtleBot3関連のオープンソースプロジェクト群と、TurtleBot3公式マニュアルへのリンクが案内されています。個別機能の説明はREADMEにありません。"
     },
     {
       "name": "Mimik",
@@ -127227,6 +127587,37 @@
       "summary": "Orbitは、小さなタスクを時間を置いて繰り返し公開・実行するための実験的プラットフォーム。短期的には、文章に記憶を助ける仕組みを加える「mnemonic medium」を支援し、より一般的な間隔反復システムを目指す。Web上のAPIや埋め込みiframe、ローカルコンピューター上の各種サービスからタスクを取り込み、ス"
     },
     {
+      "name": "Stanford Quadruped",
+      "genre": "other",
+      "url": "https://github.com/stanfordroboticsclub/StanfordQuadruped",
+      "repo": "stanfordroboticsclub/StanfordQuadruped",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはPupper v1のサポート終了を明記している。ビルド手順は外部のドキュメントへの案内のみで、この確認では内容を取得していない。",
+      "stars": 1842,
+      "forks": 671,
+      "open_issues": 24,
+      "size_kb": 30231,
+      "language": "Python",
+      "created": "2020-01-27",
+      "updated": "2024-10-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:31:55.334334+00:00",
+      "path": "entries/other/stanfordroboticsclub-stanfordquadruped.md",
+      "summary": "READMEの説明では、Stanford PupperとStanford Woofer向けのコードを提供し、四足ロボットのトロット、歩行、ジャンプを扱う。これはREADMEに記載された機能説明で、独立した動作確認結果ではない。"
+    },
+    {
       "name": "TECHO5",
       "genre": "other",
       "url": "https://github.com/HuskerMinion/techo5",
@@ -127599,6 +127990,37 @@
       "summary": "RustとGPUIで描画するローカルノートアプリ。見出し、リスト、To-do、表、コード、数式、画像、添付ファイルなどを含むリッチテキスト編集、全文検索、文書ツリーでの整理ができる。MarkdownとFeishu (Lark) DocxXMLのインポート、MarkdownとPDFへのエクスポートに対応する。"
     },
     {
+      "name": "Reachy Mini",
+      "genre": "other",
+      "url": "https://github.com/pollen-robotics/reachy_mini",
+      "repo": "pollen-robotics/reachy_mini",
+      "license": "Apache-2.0",
+      "stars": 1735,
+      "language": "Python",
+      "created": "2025-05-13",
+      "updated": "2026-12-21",
+      "forks": 366,
+      "open_issues": 166,
+      "commits_30d": 53,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 838001,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:33:31.252806+00:00",
+      "path": "entries/other/pollen-robotics-reachy_mini.md",
+      "summary": "公式READMEでは、Reachy MiniをハッカーやAI開発者向けのオープンソースロボットとして紹介し、Python SDKによる制御、JavaScript SDKからWebRTC経由でロボットを動かすWebアプリ、MuJoCoでのシミュレーションを案内しています。README掲載のPython例は、頭部の姿勢を指"
+    },
+    {
       "name": "Google Pro Helper",
       "genre": "other",
       "url": "https://github.com/mmdoctor/google-pro-helper",
@@ -127753,6 +128175,37 @@
       "fetched_at": "2026-12-11T06:02:22.512895+00:00",
       "path": "entries/other/johnearnest-decker.md",
       "summary": "音声、画像、ハイパーテキスト、スクリプトによる動作を含むインタラクティブ文書を作成・共有できる。Web版は単体のHTMLファイルとして配布される。Liltはデッキの作成・検査・変更や、Web-Deckerで実行できるHTML文書へのパッケージ化に使える。"
+    },
+    {
+      "name": "Thor",
+      "genre": "other",
+      "url": "https://github.com/AngelLM/Thor",
+      "repo": "AngelLM/Thor",
+      "license": "CC-BY-SA-4.0",
+      "stars": 1696,
+      "language": "unknown",
+      "created": "2015-04-23",
+      "updated": "2025-05-09",
+      "forks": 283,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2857541,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:20:26.838381+00:00",
+      "path": "entries/other/angellm-thor.md",
+      "summary": "公式READMEでは、6自由度のロボットアームとして、G-codeによる制御とROS2連携を案内しています。README記載の仕様は、全高625 mm（エンドエフェクターなし）、最大可搬重量750 g（エンドエフェクター重量を含む）です。これらはREADMEの説明であり、独立した実機検証結果ではありません。"
     },
     {
       "name": "react-rewards",
@@ -128247,6 +128700,37 @@
       "fetched_at": "2026-11-15T03:17:23.689019+00:00",
       "path": "entries/other/jeremyckahn-shifty.md",
       "summary": "TypeScript向けのtweenエンジン。個別tweenの再生制御、tweenのライフサイクルに対する拡張フック、Promiseを使ったasync/awaitに対応する。READMEは処理・メモリのオーバーヘッドを抑える設計と説明している。"
+    },
+    {
+      "name": "LeKiwi",
+      "genre": "other",
+      "url": "https://github.com/SIGRobotics-UIUC/LeKiwi",
+      "repo": "SIGRobotics-UIUC/LeKiwi",
+      "license": "Apache-2.0",
+      "stars": 1566,
+      "language": "unknown",
+      "created": "2025-02-04",
+      "updated": "2026-08-05",
+      "forks": 175,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 157753,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:21:31.226120+00:00",
+      "path": "entries/other/sigrobotics-uiuc-lekiwi.md",
+      "summary": "公式READMEは、コントローラーまたはノートPCのWASDとリーダーアームによる遠隔操作、データ収集パイプライン、関節角度とカメラ映像のストリーミングを目標として挙げています。実機での機能確認結果はREADMEに記載されていません。"
     },
     {
       "name": "Duckle",
@@ -132219,6 +132703,37 @@
       "summary": "公式READMEは、メッシュ修復、ブーリアン演算、簡略化、リメッシュ、点群のメッシュ化などを機能として挙げている。ボクセル修復は穴や自己交差、非多様体エッジを処理すると説明し、表面を再サンプリングするため出力が入力より密になるとも記載している。投稿の「fast」は投稿者の評価であり、ここでは独立に検証していない。"
     },
     {
+      "name": "HOPEJr",
+      "genre": "other",
+      "url": "https://github.com/TheRobotStudio/HOPEJr",
+      "repo": "TheRobotStudio/HOPEJr",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは確認できていない。READMEの機能説明について、独立した動作確認は行っていない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 851,
+      "forks": 103,
+      "open_issues": 15,
+      "size_kb": 106010,
+      "language": "C#",
+      "created": "2024-10-04",
+      "updated": "2026-05-04",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:32:56.729166+00:00",
+      "path": "entries/other/therobotstudio-hopejr.md",
+      "summary": "公式READMEによると、Humanoid/には腕・胴体・脚を含む人型ロボット設計とシミュレーション用URDFモデルがある。Arm/にはLeRobotとの統合、記録・学習・推論、1:1の関節対応による遠隔操作システムが記載されている。"
+    },
+    {
       "name": "Pibooth",
       "genre": "other",
       "url": "https://github.com/pibooth/pibooth",
@@ -132341,6 +132856,37 @@
       "fetched_at": "2026-12-22T10:00:51.987409+00:00",
       "path": "entries/other/polyhedraldev-terra.md",
       "summary": "Minecraft向けのワールド生成モッディングプラットフォーム。APIと設定システムによるワールド生成のカスタマイズをREADMEが説明している。公式サポート対象はFabric mod loaderとBukkit API（Paper等）。"
+    },
+    {
+      "name": "ToddlerBot",
+      "genre": "other",
+      "url": "https://github.com/hshi74/toddlerbot",
+      "repo": "hshi74/toddlerbot",
+      "license": "MIT",
+      "stars": 823,
+      "language": "Python",
+      "created": "2025-02-03",
+      "updated": "2026-11-16",
+      "forks": 105,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 400306,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明と手順を掲載しています。実機での動作や再現性は独立に確認していません。コードはMITライセンスですが、ロボット設計データはCC BY-NC-SA 4.0で、非商用利用の条件があります。",
+      "type": "repo",
+      "added": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135354947847819281"
+      ],
+      "fetched_at": "2026-12-22T23:32:50.436029+00:00",
+      "path": "entries/other/hshi74-toddlerbot.md",
+      "summary": "READMEによると、ToddlerBotは低コストのオープンソース人型ロボット基盤で、ロボット工学とAIのポリシー学習研究を想定しています。コードベースには低レベル制御、強化学習・DP訓練、実機展開が含まれると説明されています。"
     },
     {
       "name": "Rubber Band Library",
