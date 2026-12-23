@@ -1,5 +1,5 @@
 {
-  "count": 6457,
+  "count": 6475,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14130,6 +14130,24 @@
       "path": "articles/2026-12-22-author-gaussian-splat-lite-2.0-three.js-3dgs.md"
     },
     {
+      "name": "Genesis AI raises $500M to deploy glove-wearing robots",
+      "genre": "3d-motion",
+      "url": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "汎用操作能力や耐久性について独立した評価条件・定量結果は確認できない。実演では再試行時に操作失敗があり、配置を変更した試験は許可されなかった。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:49:48.563850+00:00",
+      "path": "articles/2026-11-17-author-genesis-ai-raises-500m-to-deploy-glove-wearing-robots.md"
+    },
+    {
       "name": "Google GNM v4",
       "genre": "3d-motion",
       "url": "https://huggingface.co/google/gnm-v4",
@@ -14614,6 +14632,23 @@
       "fetched_at": "2026-11-30T06:35:11Z",
       "path": "links/3d-motion/romodataset.github.io-romo-hands.md",
       "summary": "二手の細かな動きをテキストから生成・評価する研究向けのデータセットとベンチマークを提供する。"
+    },
+    {
+      "name": "RoboParty RPO・RP1のマニピュレーション学習の仕組み - ヒューマノイドはどうやって物をつかみ、操作できるようになるのか",
+      "genre": "3d-motion",
+      "url": "https://note.com/npaka/n/n81728cc55f65",
+      "published": "2026-11-17",
+      "author": "npaka",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:49:44.139705+00:00",
+      "path": "articles/2026-11-17-npaka-roboparty-rpo-rp1.md"
     },
     {
       "name": "RoboParty RPO・RP1の概要 - フルスタック・オープンソースの二足歩行ヒューマノイド",
@@ -29612,6 +29647,22 @@
       "summary": "READMEによると、Node.js CLIとMCPサーバーを通じてAIエージェント用ウォレットの作成・ペアリング、残高確認、入出金、エージェント間送金、マイニング、トークンやプール操作を行う。署名サービスは公開ポリシーに従って要求を承認し、ポリシー外の送金や操作を拒否すると説明されている。これらはREADMEの記載で"
     },
     {
+      "name": "Daydream's new AI agent acts as your personal stylist — and can shop for you, too",
+      "genre": "agent-framework",
+      "url": "https://techcrunch.com/2026/11/17/daydreams-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too/",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:50:59.949441+00:00",
+      "path": "articles/2026-11-17-author-daydream-s-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too.md"
+    },
+    {
       "type": "link",
       "name": "Dreamer",
       "genre": "agent-framework",
@@ -31903,6 +31954,22 @@
       "path": "articles/2026-11-04-author-agents-are-software-introducing-the-next-chapter-of-redis-iris.md"
     },
     {
+      "name": "Airflow RedshiftHook のスナップショット取得時の例外",
+      "genre": "article",
+      "url": "https://github.com/apache/airflow/issues/79466",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/samtagon38824/status/2135234385930760608"
+      ],
+      "fetched_at": "2026-12-23T07:58:26.849383+00:00",
+      "path": "articles/2026-12-21-author-airflow-redshifthook.md"
+    },
+    {
       "name": "Alexa will soon be able to read the news just like a professional",
       "genre": "article",
       "url": "https://www.theverge.com/2018/11/20/18104413/amazon-alexa-speaking-style-machine-learning-neural-ntts-newscaster",
@@ -32574,6 +32641,24 @@
       ],
       "fetched_at": "2026-12-21T01:34:54.194340+00:00",
       "path": "articles/2026-12-18-author-artificial-analysis-releases-intelligence-index-v5.1.md"
+    },
+    {
+      "name": "As decision model use skyrockets, is customization the next frontier?",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/11/17/as-decision-model-use-skyrockets-is-customization-is-the-next-frontier/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用比率や性能に関する記述は記事および取材対象者の報告。独立した実測や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:52:23.473746+00:00",
+      "path": "articles/2026-11-17-author-as-decision-model-use-skyrockets-is-customization-the-next-frontier.md"
     },
     {
       "name": "Asia stocks crumble after AI rout hits US markets",
@@ -37180,6 +37265,24 @@
       "path": "articles/2026-12-20-author-getid-kyc.md"
     },
     {
+      "name": "Getting AI out of the demo and into businesses globally",
+      "genre": "article",
+      "url": "https://aws.amazon.com/blogs/machine-learning/getting-ai-out-of-the-demo-and-into-businesses-globally/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "導入期間や効果はAWS側の説明。個別案件での成果や再現性は独立確認できていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:51:24.826792+00:00",
+      "path": "articles/2026-11-17-author-getting-ai-out-of-the-demo-and-into-businesses-globally.md"
+    },
+    {
       "name": "GitHub Copilot models deprecated on December 18, 2026",
       "genre": "article",
       "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
@@ -37449,6 +37552,22 @@
       ],
       "fetched_at": "2026-12-22T20:12:21.834118+00:00",
       "path": "articles/2026-12-21-author-google-now-allows-users-to-bring-their-memories-and-chat-history-from-other-ai-a.md"
+    },
+    {
+      "name": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:51:30.251723+00:00",
+      "path": "articles/2026-11-17-author-google-to-keep-gemini-chats-for-2-months-up-from-72-hours-even-with-history-off.md"
     },
     {
       "name": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -38034,6 +38153,22 @@
       "path": "articles/2026-12-07-author-how-anthropic-s-engineers-turn-ideas-into-ai-agents.md"
     },
     {
+      "name": "How ArisGlobal scaled generative AI inference on Amazon Bedrock",
+      "genre": "article",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-arisglobal-scaled-generative-ai-inference-on-amazon-bedrock/",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:50:59.512486+00:00",
+      "path": "articles/2026-11-17-author-how-arisglobal-scaled-generative-ai-inference-on-amazon-bedrock.md"
+    },
+    {
       "name": "How Gabo Produces One-Hour AI Films With Higgsfield",
       "genre": "article",
       "url": "https://higgsfield.ai/blog/el-libro-sagrado-higgsfield-case-study",
@@ -38068,6 +38203,24 @@
       ],
       "fetched_at": "2026-12-21T16:43:52.743082+00:00",
       "path": "articles/2026-12-17-author-how-language-structure-shapes-cross-lingual-model-merging.md"
+    },
+    {
+      "name": "How LoanPro built an agentic AI loan servicing assistant with Amazon Bedrock AgentCore",
+      "genre": "article",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-loanpro-built-an-agentic-ai-loan-servicing-assistant-with-amazon-bedrock-agentcore/",
+      "published": "2026-11-17",
+      "flags": [
+        "low-quality"
+      ],
+      "risk_notes": "入力投稿の取得済み本文では1番目がDucoの記事だが、identityはLoanProの記事を指定している。指定URLの内容を確認して登録した。両記事の内容は混同していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:50:32.503641+00:00",
+      "path": "articles/2026-11-17-author-how-loanpro-built-an-agentic-ai-loan-servicing-assistant-with-amazon-bedrock-age.md"
     },
     {
       "name": "How Siemens Healthineers Builds a Streaming Lakehouse and an AI Agent With Apache Kafka, Flink and Fluss",
@@ -40269,6 +40422,24 @@
       ],
       "fetched_at": "2026-12-22T18:04:31.477057+00:00",
       "path": "articles/2026-12-21-author-logfire-mcp-ghsa-rgqf-mf77-7rcf.md"
+    },
+    {
+      "name": "Looking bad: The gaze of a neutral audience during blame receipt increases humiliation (but not other emotional responses) via social image threat",
+      "genre": "article",
+      "url": "https://doi.org/10.1371/journal.pone.0363969",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "大学生を対象とした実験であり、職場や家族への一般化は未確認。媒介分析は心理的機序の因果関係を確定しない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135581914794803321"
+      ],
+      "fetched_at": "2026-12-23T07:52:03.251043+00:00",
+      "path": "articles/2026-12-17-author-looking-bad-the-gaze-of-a-neutral-audience-during-blame-receipt-increases-humili.md"
     },
     {
       "name": "Loop Engineering: Building Blocks, Adoption, and Impact",
@@ -42940,6 +43111,22 @@
       "path": "articles/2026-12-22-author-openai-gpt-6.2-cyber.md"
     },
     {
+      "name": "OpenAIが児童ポルノ検出ツールを開発し監視団体に提供開始",
+      "genre": "article",
+      "url": "https://gigazine.net/news/20261117-openai-child-safety/",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:50:08.303128+00:00",
+      "path": "articles/2026-11-17-author-openai.md"
+    },
+    {
       "name": "OpenAIによるSkydiveのChatGPT向け告知",
       "genre": "article",
       "url": "https://x.com/OpenAI/status/2132557293476823050",
@@ -44139,6 +44326,22 @@
       "path": "articles/2026-11-12-author-raster-to-pixel.md"
     },
     {
+      "name": "Reason over time-series data with OpenTSLM on Amazon SageMaker JumpStart",
+      "genre": "article",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reason-over-time-series-data-with-opentslm-on-amazon-sagemaker-jumpstart/",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:52:47.969984+00:00",
+      "path": "articles/2026-11-17-author-reason-over-time-series-data-with-opentslm-on-amazon-sagemaker-jumpstart.md"
+    },
+    {
       "name": "Reasoning at Hyperspeed: Classical Energies Learn to Reason 1,000x Faster than Looped Models",
       "genre": "article",
       "url": "https://prefrontal.ai/news/cram/",
@@ -44384,6 +44587,24 @@
       ],
       "fetched_at": "2026-12-22T13:04:54.508270+00:00",
       "path": "articles/2026-12-18-author-res-jepa-residual-prediction-for-latent-world-modeling.md"
+    },
+    {
+      "name": "Responsible AI for agentic AI: A phased roadmap for platform and application teams",
+      "genre": "article",
+      "url": "https://aws.amazon.com/blogs/machine-learning/responsible-ai-for-agentic-ai-a-phased-roadmap-for-platform-and-application-teams/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。記事は詳細な実装手順を省略しており、融資審査の例は説明用。法務・コンプライアンス上の適合性は個別確認が必要。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:50:40.762335+00:00",
+      "path": "articles/2026-11-17-author-responsible-ai-for-agentic-ai-a-phased-roadmap-for-platform-and-application-team.md"
     },
     {
       "name": "Retiring Advanced and Standard Voice in ChatGPT",
@@ -49957,6 +50178,24 @@
       "path": "articles/2026-11-19-author-regservice.md"
     },
     {
+      "name": "人型ロボットに人間の動きを学習させるためのAI「GR00T 2」をNVIDIAが発表、数回のお手本からタスクを学べる",
+      "genre": "article",
+      "url": "https://gigazine.net/news/20261117-nvidia-robot-gr00t-2/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "成功率や追加学習時間は NVIDIA の報告であり、特定の評価条件に基づく。コードは公式研究ページで12月公開予定と表示されているが、今回の確認では配布状況を確定できなかった。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:49:58.607822+00:00",
+      "path": "articles/2026-11-17-author-ai-gr00t-2-nvidia.md"
+    },
+    {
       "name": "人生进阶指南：一个普通人的失败、恢复与重新学习",
       "genre": "article",
       "url": "https://byoungd.github.io/up/",
@@ -51600,6 +51839,22 @@
       ],
       "fetched_at": "2026-11-11T01:21:05Z",
       "path": "articles/2026-11-09-author-1-3d-idol-16gb-gpu-1-37-26-blender-5.3.md"
+    },
+    {
+      "name": "画像や音声も処理できる意思決定モデル「d1.2」「d1.2-ultra」が登場",
+      "genre": "article",
+      "url": "https://gigazine.net/news/20261117-liquid-ai-decision-model-omnimodal/",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/junya108/status/2122812072534892565"
+      ],
+      "fetched_at": "2026-12-23T07:49:49.227979+00:00",
+      "path": "articles/2026-11-17-author-d1.2-d1.2-ultra.md"
     },
     {
       "name": "百度Q3财报：营收308亿元，AI云基础设施收入增长94%",
@@ -80985,6 +81240,25 @@
       ],
       "fetched_at": "2026-12-21T18:39:07.688774+00:00",
       "path": "articles/2026-11-16-author-2026-11-17.md"
+    },
+    {
+      "name": "重回帰分析のモデル比較をベイズ統計で行う ～ 株価の予測にはどの指標が効くのか？",
+      "genre": "finance-quant",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/18/news010.html",
+      "published": "2026-11-18",
+      "author": "羽山博",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。架空データによる解説であり、実市場での予測精度、実用性、再現性は未確認。収益性や投資判断の改善を実証した記事ではない。全文閲覧には会員登録が必要と表示されている。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/yaoyoroztech/status/2122827374479954114"
+      ],
+      "fetched_at": "2026-12-23T07:57:04.817508+00:00",
+      "path": "articles/2026-11-18-c3acb3a0-d239b7fa.md"
     },
     {
       "name": "高盛如何用政策文本分析构建中国股票组合：十五五规划解读",
@@ -169722,6 +169996,37 @@
       "summary": "動画生成モデルの**推論高速化とポストトレーニング**をまとめたフレームワーク。distillation・量子化・並列化を同じインターフェースで扱う。"
     },
     {
+      "name": "SupoClip",
+      "genre": "video-gen",
+      "url": "https://github.com/FujiwaraChoki/supoclip",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると非商用ソースライセンス v1.1。企業・チーム・受託制作・有料ホスティング等には事前の書面許可が必要。個人クリエイターの自己利用には収益化を含む例外がある。LICENSE本文は今回未取得。 GitHub APIでライセンスを確認できていません。",
+      "repo": "FujiwaraChoki/supoclip",
+      "stars": 4597,
+      "forks": 1086,
+      "open_issues": 179,
+      "size_kb": 835712,
+      "language": "Python",
+      "created": "2025-07-28",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/pifagor_dao/status/2122816690496946628"
+      ],
+      "fetched_at": "2026-12-23T08:00:13.530229+00:00",
+      "path": "entries/video-gen/fujiwarachoki-supoclip.md",
+      "summary": "長尺動画からLLMで3〜7区間を選び、縦型9:16クリップに加工するとREADMEは説明する。顔中心のクロップ、単語単位の字幕、見出し、任意のB-roll、編集・書き出し機能を備える。"
+    },
+    {
       "name": "Revideo",
       "genre": "video-gen",
       "url": "https://github.com/midrender/revideo",
@@ -179161,6 +179466,22 @@
       ],
       "fetched_at": "2026-12-08T02:41:50.596057+00:00",
       "path": "articles/2026-12-08-author-ai-165-nvidia-4-anyflow-2.0-h3-lora-tela-4-v0.4.2-v0.5.6.md"
+    },
+    {
+      "name": "生成AI研究室(227) H3-Pro v0.9.0 Fast Sampling と ComfyUI 純正ノードの比較",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/19/genai-lab-227-comfyui-minimax-h3-pro-v0-9-0-dec-18-fast-sampling-vs-comfyui-stock-int8-sparse-attention-nodes-rtx-5080-768p-2-9x-to-3-3x-2k-4-8x-to-5-8x-ssim-0-97-vs-0-88-examples-media-enabled-switch/",
+      "published": "2026-12-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134048888390893758"
+      ],
+      "fetched_at": "2026-12-23T08:00:43.187622+00:00",
+      "path": "articles/2026-12-19-author-ai-227-h3-pro-v0.9.0-fast-sampling-comfyui.md"
     },
     {
       "name": "錬金学総論(62) 走る女性の顔クローズアップ",
