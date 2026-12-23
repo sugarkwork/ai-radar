@@ -1,5 +1,5 @@
 {
-  "count": 6812,
+  "count": 6813,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -75911,6 +75911,30 @@
       "fetched_at": "2026-12-15T08:23:51Z",
       "path": "models/coding-agent/unsloth-flint-gguf.md",
       "summary": "配布ページは、Flintをコードベースの調査、バグ修正、機能実装、テスト作成を想定するMoE言語モデルと説明している。テキスト入出力、reasoning、複数ターンのツール利用をサポートすると記載。これらはモデルカードの説明であり、この登録での独立動作確認ではない。"
+    },
+    {
+      "name": "GLM-5.4",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "model": "zai-org/GLM-5.4",
+      "license": "other",
+      "downloads": 328,
+      "likes": 202,
+      "created": "2026-12-01",
+      "updated": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルページは754Bパラメータと記載しているが、具体的なGPUメモリなどの実行要件は確認できない。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AsumaCodes/status/2135753924867199335"
+      ],
+      "fetched_at": "2026-12-23T15:40:43+00:00",
+      "path": "models/coding-agent/zai-org-glm-5.4.md",
+      "summary": "Z.aiはGLM-5.4をLoop Transformerアーキテクチャに基づくモデルと説明し、コードを基盤として幅広いタスクを解く「Generalized Coding」を掲げている。これは提供元の説明であり、独立した性能検証を示すものではない。"
     },
     {
       "name": "Google Antigravity Ships Dynamic Workflows to Run Parallel AI Coding Agents",
