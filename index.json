@@ -1,5 +1,5 @@
 {
-  "count": 6396,
+  "count": 6406,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -28833,6 +28833,35 @@
       "summary": "ブラウザーゲーム向けのNPCエージェント用TypeScriptライブラリ。NPCの目標、所持品、周囲の出来事や記憶などをもとに、モデルが動詞・条件・ループからなるArc（小さなプログラム）を生成し、ArcDirectorがゲーム内の固定間隔で実行する設計。各アクションはホストゲーム側のコードを呼び出し、ゲーム側がルール"
     },
     {
+      "name": "Pentestizer",
+      "genre": "agent-framework",
+      "url": "https://github.com/asimawdah/Pentestizer",
+      "repo": "asimawdah/Pentestizer",
+      "license": "MIT",
+      "stars": 7,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-11-17",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 354,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Asimawdah/status/2122804771371524296"
+      ],
+      "fetched_at": "2026-12-23T06:42:59.749015+00:00",
+      "path": "entries/agent-framework/asimawdah-pentestizer.md",
+      "summary": "公式READMEは、計画・実施・検証・報告のワークフローを提供するAgent Skills集と説明している。認可・スコープ設定、偵察、各種アプリや基盤のセキュリティ評価、レポート作成などを扱う。作者の説明では、スキャナーやエクスプロイトフレームワークではなく、専門家の判断に代わるものでもない。"
+    },
+    {
       "name": "Qnow",
       "genre": "agent-framework",
       "url": "https://github.com/chengus/Qnow",
@@ -33466,6 +33495,24 @@
       "path": "articles/2026-11-09-author-claude-code-ai.md"
     },
     {
+      "name": "Claude Codeのスラッシュコマンド59選チートシート",
+      "genre": "article",
+      "url": "https://x.com/RealMarvelX/status/2122808324651634842",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の一覧は投稿者作成のチートシートで、記載された全コマンドの現行性や説明の正確さは個別に確認できていない。Anthropic公式資料で仕様や利用条件を確認してから使うこと。投稿にある「hoursを節約できる」という効果は投稿者の主張で、独立した効果測定は確認していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122808324651634842"
+      ],
+      "fetched_at": "2026-12-23T06:38:25.684314+00:00",
+      "path": "articles/2026-11-17-author-claude-code-59.md"
+    },
+    {
       "name": "Claude Codeの利用量とAPI料金換算の個人報告",
       "genre": "article",
       "url": "https://x.com/bernvadell/status/2114317885174677653",
@@ -36178,6 +36225,24 @@
       ],
       "fetched_at": "2026-12-04T11:20:42.173143+00:00",
       "path": "articles/2026-11-02-author-gmo-.com.md"
+    },
+    {
+      "name": "GPT 6.3 AstraとLive2DでAIコンパニオンの外観を構築する試み",
+      "genre": "article",
+      "url": "https://x.com/linaqruf_/status/2135057154386399664/video/1",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は具体的な工程を一通り再現できるチュートリアルではなく、記述された手法・結果の独立検証もない。モデルの汎化、深度表現、ポーズの制限は作者の報告として扱う。投稿ではポーズ固定を現状の制限としている。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135573368199840129"
+      ],
+      "fetched_at": "2026-12-23T06:45:15.698924+00:00",
+      "path": "articles/2026-12-21-author-gpt-6.3-astra-live2d-ai.md"
     },
     {
       "name": "GPT-4 is bigger and better than ChatGPT—but OpenAI won’t say why",
@@ -39392,6 +39457,24 @@
       ],
       "fetched_at": "2026-12-09T23:40:53.715349+00:00",
       "path": "articles/2026-11-10-author-line-muse.md"
+    },
+    {
+      "name": "LLM & Quantization",
+      "genre": "article",
+      "url": "https://engineering.drawthings.ai/p/llm-and-quantization",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事に記載された手順の実用性・再現性は独立に確認していない。評価値や効果は著者の報告であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135602306582298940"
+      ],
+      "fetched_at": "2026-12-23T06:48:17.331066+00:00",
+      "path": "articles/2026-12-22-author-llm-quantization.md"
     },
     {
       "name": "LLM UI Smells & How to Avoid Them",
@@ -47914,6 +47997,24 @@
       ],
       "fetched_at": "2026-12-05T02:14:37.301781+00:00",
       "path": "articles/2026-11-06-author-e-means-outperforming-k-means-in-one-tenth-the-epochs.md"
+    },
+    {
+      "name": "fastforks 0.5でComfyUIの画像・映像処理ノードを高速化する手順",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/comfyui/comments/1yr4050/faster_comfyui_nodes_with_hundreds_of_vision/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。手順と性能値は投稿者の記述であり、独立した実機検証・再現性は未確認。投稿者はRTX 5060 Ti 16 GBで測定したと述べ、fp32対fp16の比較では精度差が速度向上の一部に含まれると説明している。RTX 30以上のGPUでCUDAカーネルを使う条件、RIFEとLaMaでは既存ノードよりVRAMを多く使う場合があること、SAM 3.1ではMetaのゲート付き重みへのアクセスが必要との記述も併記する。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/aiaicreate/status/2135587606855618678"
+      ],
+      "fetched_at": "2026-12-23T06:44:34.068975+00:00",
+      "path": "articles/2026-12-22-author-fastforks-0.5-comfyui.md"
     },
     {
       "name": "ferret Oneの外部連携認証情報窃取事案と取引先対応の手順",
@@ -84251,6 +84352,37 @@
       "summary": "マンガ風画像から、滑らかなスプラインを使ったベクターストロークを生成する。決定的トレーサが線やベタを処理し、VLMは線の統合可否・トーン境界・質感のまとまりなどを判断して選択式のops.jsonを作る。JSONとCLIP STUDIO PAINT用.clipを出力する。"
     },
     {
+      "name": "iris-360",
+      "genre": "image-gen",
+      "url": "https://github.com/speridlabs/iris-360",
+      "repo": "speridlabs/iris-360",
+      "license": "unknown",
+      "language": "Python",
+      "stars": 27,
+      "created": "2026-12-18",
+      "updated": "2026-12-22",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 11594,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135594741555499040"
+      ],
+      "fetched_at": "2026-12-23T06:43:26.517977+00:00",
+      "path": "entries/image-gen/speridlabs-iris-360.md",
+      "summary": "公式READMEによると、iris-360 Devはプロンプト、写真、または両方から360°パノラマ画像を生成する9Bパラメータのオープンウェイトモデルです。出力は3Kの正距円筒図法画像と説明されています。CLIでは写真を最大4枚（16GB GPUでは3枚）指定でき、dev、fast、baseの各variantがありま"
+    },
+    {
       "name": "ComfyUI-Anima-DAVE",
       "genre": "image-gen",
       "url": "https://github.com/sorryhyun/ComfyUI-Anima-DAVE",
@@ -101950,6 +102082,37 @@
       "summary": "Bonsaiの三値モデルを含むLLM推論をローカルで実行し、OpenAI互換APIサーバーを起動できる。READMEはPQ2_0形式をMetal、CUDA、HIP、CPU向けに推奨している。"
     },
     {
+      "name": "NVIDIA Hyperflare",
+      "genre": "model-serving",
+      "url": "https://github.com/NVIDIA/hyperflare-inference",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが案内するQUICKSTART.mdなどの手順本文は今回の添付資料に含まれず、具体的なセットアップ手順や記載された構成の実用性・再現性は未確認。対応モデルの詳細もこのREADMEだけでは特定できない。",
+      "repo": "NVIDIA/hyperflare-inference",
+      "stars": 1079,
+      "forks": 212,
+      "open_issues": 253,
+      "size_kb": 57433,
+      "language": "Rust",
+      "created": "2026-10-20",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135591987495518209"
+      ],
+      "fetched_at": "2026-12-23T06:43:00.872214+00:00",
+      "path": "entries/model-serving/nvidia-hyperflare-inference.md",
+      "summary": "READMEは、NVIDIA SM103/SM120/SM121 GPU向けのローカル推論サーバーと説明している。長い会話、コーディングエージェント、繰り返しのツール利用を想定し、選定されたモデルとローカル用途に絞ったサービングを掲げる。READMEは、vLLMよりモデル・ハードウェア・配備方法の範囲が狭く、本番向け推"
+    },
+    {
       "name": "QVAC",
       "genre": "model-serving",
       "url": "https://github.com/tetherto/qvac",
@@ -104471,6 +104634,35 @@
       "summary": "C++/CUDA製のネイティブ推論ランタイム。READMEはRTX 3050 8GBでのコード編集ベンチマークと、ホストメモリからエキスパートをストリーミングしてQwen3.6-35B-A3Bを動かす機能を説明している。性能値は作者による報告。"
     },
     {
+      "name": "FTQ — Flexible Trellis Quantization",
+      "genre": "model-serving",
+      "url": "https://github.com/lifeiteng/FTQ",
+      "repo": "lifeiteng/FTQ",
+      "license": "AGPL-3.0",
+      "stars": 40,
+      "language": "C++",
+      "created": "2026-12-02",
+      "updated": "2026-12-22",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 6701,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135602306582298940"
+      ],
+      "fetched_at": "2026-12-23T06:49:05.607076+00:00",
+      "path": "entries/model-serving/lifeiteng-ftq.md",
+      "summary": "READMEによると、LLMやdiffusion transformer向けに1〜8 bpwを0.125 bpw刻みで選べる57種類のtrellis量子化を提供する。テンソル内の16行単位で異なる精度を使う機能と、CPU、Apple Metal、NVIDIA CUDA向けのネイティブカーネルを掲げている。FTQ量子化モ"
+    },
+    {
       "name": "Phollama",
       "genre": "model-serving",
       "url": "https://github.com/yuuichieguchi/Phollama",
@@ -106290,6 +106482,37 @@
       "fetched_at": "2026-11-23T12:34:43.121913+00:00",
       "path": "entries/model-serving/professorpalmer-kintsugi-inkling-2-mini.md",
       "summary": "Inkling 2 Miniの量子化モデルファイルと、推論サーバー、ランチャー、保存チャット機能を含むWindows/Linux向けバンドルを提供する。READMEでは、12 GB以上のNVIDIA GPUでの利用、最大262,144トークンのコンテキスト、コーディングハーネスとの接続方法を説明している。性能・互換性の"
+    },
+    {
+      "name": "Mantissa",
+      "genre": "model-serving",
+      "url": "https://github.com/Rccrd12/mantissa",
+      "repo": "Rccrd12/mantissa",
+      "language": "Python",
+      "archived": false,
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 3,
+      "size_kb": 75691,
+      "created": "2026-11-27",
+      "updated": "2026-12-23",
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135567580500836712"
+      ],
+      "fetched_at": "2026-12-23T06:46:13.492233+00:00",
+      "path": "entries/model-serving/rccrd12-mantissa.md",
+      "summary": "READMEによると、GGUFモデルを実行し、OpenAI APIおよびAnthropic API互換の経路から他のアプリで利用できます。Windowsアプリにはチャット、モデル選択、速度・GPU・メモリのモニターがあり、ターミナルからも起動できます。速度や品質に関する数値はREADME記載の作者による計測です。"
     },
     {
       "name": "Qwen3.8 Weight-Space Programming (Calmer V2)",
@@ -175110,6 +175333,35 @@
       "fetched_at": "2026-12-06T05:35:33.437234+00:00",
       "path": "entries/video-gen/alexhegit-h3-spark.c.md",
       "summary": "READMEは、NVIDIA DGX Spark（GB10）向けCUDAポートでMiniMax-H3の推論を行い、テキストから動画・音声を生成するT2VA、最初・最後のフレームを指定するFL2VA、参照画像・動画を使うRef2VAを機能として挙げています。これはREADMEに記載された機能説明で、独立した動作検証ではあ"
+    },
+    {
+      "name": "Helicon（Crisálida Studio）",
+      "genre": "video-gen",
+      "url": "https://github.com/Arturogpj/crisalida-studio",
+      "repo": "Arturogpj/crisalida-studio",
+      "license": "MIT",
+      "stars": 4,
+      "language": "JavaScript",
+      "created": "2026-12-08",
+      "updated": "2026-12-22",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 23,
+      "size_kb": 16757,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135564970834514127"
+      ],
+      "fetched_at": "2026-12-23T06:47:00.111130+00:00",
+      "path": "entries/video-gen/arturogpj-crisalida-studio.md",
+      "summary": "公式READMEでは、HeliconをローカルPCで映画制作に使う4ツールのセットと説明。Irisはショットにフィルム風の見た目を与えて調整するツールとされる。"
     },
     {
       "name": "Video Understanding Kit",
