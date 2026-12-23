@@ -1,5 +1,5 @@
 {
-  "count": 6510,
+  "count": 6524,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6358,6 +6358,37 @@
       "summary": "単画像から深度マップと表面法線を推定する。READMEではV2の推論と、BiNIによる3D復元手順も紹介している。"
     },
     {
+      "name": "GIM: Learning Generalizable Image Matcher From Internet Videos",
+      "genre": "3d-motion",
+      "url": "https://github.com/xuelunshen/gim",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。READMEのデモ手順では重みの取得先が明示されているのはgim_romaとgim_dkmのみ。OS全般の対応条件は不明。",
+      "repo": "xuelunshen/gim",
+      "stars": 917,
+      "forks": 63,
+      "open_issues": 8,
+      "size_kb": 378288,
+      "language": "Python",
+      "created": "2024-02-15",
+      "updated": "2025-08-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134046045772685355"
+      ],
+      "fetched_at": "2026-12-23T09:09:05.245476+00:00",
+      "path": "entries/3d-motion/xuelunshen-gim.md",
+      "summary": "画像ペアの対応点を推定し、対応点の可視化画像とホモグラフィによる投影画像を出力するデモを提供。READMEにはgim_roma、gim_dkm、gim_loftr、gim_lightglueの実行例がある。動画フレーム間の対応点を伝播・可視化する手順も掲載されている。"
+    },
+    {
       "name": "QuadriFlow",
       "genre": "3d-motion",
       "url": "https://github.com/hjwdzh/QuadriFlow",
@@ -10219,6 +10250,37 @@
       "fetched_at": "2026-12-21T21:48:55.553317+00:00",
       "path": "entries/3d-motion/facebookresearch-actionmeshv2.md",
       "summary": "動画からメッシュまたは3D Gaussianのアニメーションを生成できます。動画と既存の3Dアセットを入力して、動画に合わせてそのアセットをアニメーションさせる使い方もREADMEに示されています。"
+    },
+    {
+      "name": "trellis2.cpp",
+      "genre": "3d-motion",
+      "url": "https://github.com/rms80/trellis2cpp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "初期実装であり、画像から3Dへの全パイプラインの完成版ではない。数値精度の検証結果は作者の報告。GPUごとの動作は独立確認していない。",
+      "repo": "rms80/trellis2cpp",
+      "stars": 105,
+      "forks": 22,
+      "open_issues": 0,
+      "size_kb": 134,
+      "language": "C++",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2133993196665405846"
+      ],
+      "fetched_at": "2026-12-23T09:18:18.237930+00:00",
+      "path": "entries/3d-motion/rms80-trellis2cpp.md",
+      "summary": "DINOv3の条件テンソルを入力し、SS-flow DiTで疎構造潜在表現を生成する。デコーダーは64³の占有ロジット格子を出力し、ss_meshは等値面をOBJに書き出す。READMEによるとggmlがGPUを自動選択し、利用できない場合はCPUにフォールバックする。"
     },
     {
       "name": "ClothLab 3D",
@@ -33273,6 +33335,22 @@
       "path": "articles/2026-11-13-author-build-a-chatbot.md"
     },
     {
+      "name": "Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
+      "genre": "article",
+      "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135622515485720600"
+      ],
+      "fetched_at": "2026-12-23T09:09:23.940845+00:00",
+      "path": "articles/2026-12-22-author-build-highly-detailed-worlds-with-comfy-tatami-and-comfy-for-unreal-engine-5.md"
+    },
+    {
       "name": "Build once, run on any agent: A practical guide to agent skills",
       "genre": "article",
       "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -33609,6 +33687,22 @@
       ],
       "fetched_at": "2026-12-22T19:32:27.351308+00:00",
       "path": "articles/2026-12-22-author-cve-2026-140450-hitachi-replication-manager-09bb9c30a7.md"
+    },
+    {
+      "name": "CVE-2026-152231: Apache Syncope: RCE via Groovy sandbox bypass in implementation management",
+      "genre": "article",
+      "url": "https://lists.apache.org/thread/mgsp44k175j6v0kk3cnckgn3shcty5f5",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135558166586990888"
+      ],
+      "fetched_at": "2026-12-23T09:16:32.456642+00:00",
+      "path": "articles/2026-12-21-author-cve-2026-152231-apache-syncope-rce-via-groovy-sandbox-bypass-in-implementation-m.md"
     },
     {
       "name": "CVE-2026-155803: AWS Serverless MCP Server のテンプレートインジェクション",
@@ -35908,6 +36002,22 @@
       ],
       "fetched_at": "2026-11-09T09:32:39Z",
       "path": "articles/2026-09-14-xsmryze-eddie-woo-1-589eee2ad8.md"
+    },
+    {
+      "name": "Edit Descript projects inside ChatGPT",
+      "genre": "article",
+      "url": "https://descript.canny.io/announcements/edit-descript-projects-inside-chatgpt",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135622515485720600"
+      ],
+      "fetched_at": "2026-12-23T09:11:20.953649+00:00",
+      "path": "articles/2026-12-22-author-edit-descript-projects-inside-chatgpt.md"
     },
     {
       "name": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
@@ -40512,6 +40622,22 @@
       "path": "articles/2026-09-29-author-leapquant-efficient-linear-attention-with-accurate-recurrent-state-quantization.md"
     },
     {
+      "name": "LibVNCServer の Tight エンコーダーにおけるヒープ破壊",
+      "genre": "article",
+      "url": "https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135558166586990888"
+      ],
+      "fetched_at": "2026-12-23T09:15:54.421866+00:00",
+      "path": "articles/2026-12-22-author-libvncserver-tight.md"
+    },
+    {
       "name": "Limits.",
       "genre": "article",
       "url": "https://ruben.substack.com/p/limitless",
@@ -41145,6 +41271,22 @@
       ],
       "fetched_at": "2026-11-14T06:18:16.591647+00:00",
       "path": "articles/2026-11-06-author-measuring-how-ai-agents-handle-everyday-wet-lab-science.md"
+    },
+    {
+      "name": "Meet Higgsfield Anime Studio: Short Story to Anime Video",
+      "genre": "article",
+      "url": "https://higgsfield.ai/blog/meet-higgsfield-anime-studio",
+      "published": "2026-12-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135622515485720600"
+      ],
+      "fetched_at": "2026-12-23T09:13:54.716662+00:00",
+      "path": "articles/2026-12-19-author-meet-higgsfield-anime-studio-short-story-to-anime-video.md"
     },
     {
       "name": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
@@ -48243,6 +48385,22 @@
       ],
       "fetched_at": "2026-12-22T22:04:14.258024+00:00",
       "path": "articles/2026-12-19-author-vuldb-trendnet-tew-921dap-cve-2026-156245.md"
+    },
+    {
+      "name": "Vulnerability CVE-2026-152738: Unauthenticated Remote Code Execution in Sitejet Builder for cPanel",
+      "genre": "article",
+      "url": "https://support.cpanel.net/hc/en-us/articles/45887408663063-Vulnerability-CVE-2026-152738-Unauthenticated-Remote-Code-Execution-in-Sitejet-Builder-for-cPanel",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135558166586990888"
+      ],
+      "fetched_at": "2026-12-23T09:16:11.441390+00:00",
+      "path": "articles/2026-12-17-author-vulnerability-cve-2026-152738-unauthenticated-remote-code-execution-in-sitejet-b.md"
     },
     {
       "name": "We Benchmarked Coding Agent Harnesses. Thinking Harder Beat All of Them.",
@@ -81685,6 +81843,25 @@
       ],
       "fetched_at": "2026-12-23T02:10:15.533880+00:00",
       "path": "articles/2026-12-17-author-31233f73.md"
+    },
+    {
+      "name": "トルコリラ円をやめた人はなぜ？長期下落とロスカット、私が買い続ける理由〖FX〗",
+      "genre": "finance-quant",
+      "url": "https://snowkeyfx.com/fx-swappoint-investment/tryjpy-verification/25372/",
+      "published": "2026-11-11",
+      "author": "小手川征也（スノーキー）",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者の口座実績と為替データは独立検証していない。サイトはアフィリエイト広告を利用している。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/snowkey_ameba/status/2135385399346557431"
+      ],
+      "fetched_at": "2026-12-23T09:11:26.985781+00:00",
+      "path": "articles/2026-11-11-d24c14fc-fx.md"
     },
     {
       "name": "摩根大通の2027年中国株トップ10と5つの投資テーマに関する投稿",
@@ -120495,6 +120672,35 @@
       "summary": "eBPFを利用したTLS平文の取得、Go TLSの通信取得、Bash・Zshの入力コマンド取得、MySQL・MariaDBのクエリ監査を提供する。Linux版にはPostgreSQLのsimple query取得など計8モジュールがある。"
     },
     {
+      "name": "Codex Dream Skin",
+      "genre": "other",
+      "url": "https://github.com/Fei-Away/Codex-Dream-Skin",
+      "repo": "Fei-Away/Codex-Dream-Skin",
+      "stars": 15617,
+      "forks": 1407,
+      "open_issues": 71,
+      "size_kb": 34977,
+      "language": "JavaScript",
+      "created": "2026-07-15",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 34,
+      "commits_90d": 42,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ruyi3699/status/2134022891494842691"
+      ],
+      "fetched_at": "2026-12-23T09:15:15.845694+00:00",
+      "path": "entries/other/fei-away-codex-dream-skin.md",
+      "summary": "READMEによると、Codexデスクトップアプリの背景画像を変更し、サイドバーや入力欄などのネイティブUIを維持できる。保存したテーマはmacOSのメニューバーやWindowsのトレイから切り替えられる。"
+    },
+    {
       "name": "Awesome Free LLM APIs",
       "genre": "other",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
@@ -136329,6 +136535,35 @@
       "summary": "DeepSeek Harnessのサイドバーで使うコンテンツ制作ワークスペース。アイデアから口播スクリプト、タイトル、動画カバー、挿絵、6コマ分镜を作成し、会話で編集できます。コンテンツの予定管理、投稿後のデータ振り返り、スタイル設定にも対応するとREADMEは説明しています。画像生成には対応する画像APIまたはDee"
     },
     {
+      "name": "ComfyUI Workflow Templates",
+      "genre": "other",
+      "url": "https://github.com/Comfy-Org/workflow_templates",
+      "repo": "Comfy-Org/workflow_templates",
+      "stars": 1619,
+      "forks": 306,
+      "open_issues": 98,
+      "size_kb": 6834988,
+      "language": "TypeScript",
+      "created": "2025-02-28",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135622515485720600"
+      ],
+      "fetched_at": "2026-12-23T09:05:28.857705+00:00",
+      "path": "entries/other/comfy-org-workflow_templates.md",
+      "summary": "ComfyUIの公式ワークフローテンプレートと再利用可能なサブグラフを収録。テンプレート閲覧サイトも提供する。"
+    },
+    {
       "name": "100 Days 100 IoT Projects",
       "genre": "other",
       "url": "https://github.com/kritishmohapatra/100_Days_100_IoT_Projects",
@@ -139116,6 +139351,37 @@
       "fetched_at": "2026-11-28T20:31:51.865343+00:00",
       "path": "entries/other/openbmb-minicpm-ocr.md",
       "summary": "文書やPDFを解析し、テキスト、表、数式、図表、印影などを扱うOCRモデル群。READMEでは、1.0が中国語・英語の文書に対応し、スキャン、写真、曲がったページ、傾きや再撮影を含む入力を対象とすると説明している。領域単位でOCR結果の問題箇所を評価するMiniCPM-OCR Jevも紹介されている。"
+    },
+    {
+      "name": "rbfx",
+      "genre": "other",
+      "url": "https://github.com/rbfx/rbfx",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "開発中でC++ APIは変更されやすい。モバイル・Webの追加ビルド手順はREADMEに具体的な記載がない。",
+      "repo": "rbfx/rbfx",
+      "stars": 1066,
+      "forks": 177,
+      "open_issues": 76,
+      "size_kb": 362992,
+      "language": "C++",
+      "created": "2016-03-20",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 25,
+      "commits_90d": 43,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122857319289803053"
+      ],
+      "fetched_at": "2026-12-23T09:18:39.369675+00:00",
+      "path": "entries/other/rbfx-rbfx.md",
+      "summary": "Urho3Dの実験的フォーク。C++ライブラリとして3Dゲームやアプリケーションを開発できる。サンプル構成では同じコードをエディターと単独実行の両方で使用できるとREADMEは説明する。"
     },
     {
       "name": "易创（easy-writing）",
@@ -152413,6 +152679,35 @@
       "fetched_at": "2026-12-21T08:58:18.887326+00:00",
       "path": "entries/other/hiirokishi-indie-pixel-studio.md",
       "summary": "READMEによると、PixelFX Forgeは16種類のピクセルVFXを生成する。SpriteLumeはスプライトから法線・高さ・鏡面反射マップを生成し、照明を操作できる。AutoTile Forgeは47タイルのBlobと16タイルのWangタイルセットを生成し、テストマップを編集できる。各ツールに無料デモがある"
+    },
+    {
+      "name": "VibeHardware",
+      "genre": "other",
+      "url": "https://github.com/rxtech-lab/VibeHardware",
+      "repo": "rxtech-lab/VibeHardware",
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 187344,
+      "language": "Swift",
+      "created": "2026-12-17",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 13,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/CY160909/status/2133988931427336693"
+      ],
+      "fetched_at": "2026-12-23T09:19:21.279575+00:00",
+      "path": "entries/other/rxtech-lab-vibehardware.md",
+      "summary": "チャットでハードウェアの案を説明し、配線とファームウェアを調整できる。READMEでは3Dモデル上のボタンでLEDを操作する例を紹介している。iPhoneまたはApple Vision Proとのペアリングにも対応すると説明されている。"
     },
     {
       "name": "borg_nlp",
@@ -171363,6 +171658,37 @@
       "fetched_at": "2026-12-21T14:55:38.264803+00:00",
       "path": "entries/video-gen/wy51ai-edulab.md",
       "summary": "立体幾何・解析幾何の問題から対話型解説ページを生成する。化学反応では分子の結合変化を3Dで表示し、反応式や原子数を確認できる。数学動画は問題文や画像から1920×1080の中国語音声付き解説を生成し、ブラウザーでプレビュー後、任意でMP4に書き出せるとREADMEは説明している。"
+    },
+    {
+      "name": "Digital Human Koubo",
+      "genre": "video-gen",
+      "url": "https://github.com/andyhuo520/digital-human-koubo",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作結果と品質評価は作者の報告。再現性は未確認。Claude Code は作者がテスト済みとし、Codex 等は動作見込みとしている。Renoise の料金体系は添付資料では不明。",
+      "repo": "andyhuo520/digital-human-koubo",
+      "stars": 2460,
+      "forks": 540,
+      "open_issues": 8,
+      "size_kb": 21994,
+      "language": "TypeScript",
+      "created": "2026-10-26",
+      "updated": "2026-10-31",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2133989421716258874"
+      ],
+      "fetched_at": "2026-12-23T09:19:11.759600+00:00",
+      "path": "entries/video-gen/andyhuo520-digital-human-koubo.md",
+      "summary": "固定の人物設定を persona.json に保存し、台本の分割、口パク動画生成、字幕、音声統一、Remotion 編集、表紙の挿入を行う構成。作者によれば生成前にクレジット見積もりを提示し、最初の区間を確認してから一括生成する。"
     },
     {
       "name": "Code2Video",
