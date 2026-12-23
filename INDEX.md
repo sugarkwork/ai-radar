@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6911 件 — リポジトリ 4662, リンク集 201, 記事 1568, モデル 463, プロンプト 17 / ⚑ 要確認 5913 件
+収録 6915 件 — リポジトリ 4663, リンク集 201, 記事 1569, モデル 465, プロンプト 17 / ⚑ 要確認 5916 件
 
-## リポジトリ（4662）
+## リポジトリ（4663）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1402）
+### その他（1403）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1240,6 +1240,7 @@
 | [apple-like-waves (alwave)](entries/other/kmgcc-apple-like-waves.md) ⚑ | 77 | 5 | 週次 | 18 | 2026-12-14 | 2026-12-22 | 2026-12-23 | MIT |
 | [izomapa](entries/other/adamklatovsky-izomapa.md) ⚑ | 75 | 44 | 毎日 | 100+ | 2026-12-12 | 2026-12-19 | 2026-12-23 | AGPL-3.0 |
 | [AI Security Fundamentals](entries/other/darrylmacleod-ai-security-fundamentals.md) ⚑ | 73 | 13 | 週次 | 15 | 2026-12-21 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
+| [Apostate](entries/other/heterodoxin-apostate.md) ⚑ | 73 | 8 | 月次 | 0 | 2026-12-05 | 2026-12-23 | 2026-12-23 | MIT |
 | [pixel-Asset-converter](entries/other/hal508986-crypto-pixel-asset-converter.md) ⚑ | 72 | 2 | 月次 | 0 | 2026-10-01 | 2026-12-21 | 2026-12-23 | MIT |
 | [用 Rust 重写《西游记》](entries/other/book-into-code-xiyouji.md) | 72 | 6 | 毎日 | 29 | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
 | [Lightweight-SRT](entries/other/gfddmw-lightweight-srt.md) ⚑ | 71 | 3 | 毎日 | 24 | 2026-12-13 | 2026-12-23 | 2026-12-23 | MIT |
@@ -5278,9 +5279,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（463）
+## モデル（465）
 
-### モデル推論・配信（167）
+### モデル推論・配信（168）
 
 - **[6block/GLM-5.3-Flash-GGUF](models/model-serving/6block-glm-5.3-flash-gguf.md)** ⚑
   - GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。
@@ -5562,6 +5563,8 @@
   - Qwen3.8-Flash-Nextを基にした、abliteration済みGGUF量子化モデル。モデルカードによると、拒否方向を除去した重みを既存のGSQ-RCO量子化へ移植したもので、IQ3_S、IQ3_XXS、IQ2_XS、Q2_0の各ティアを収録。配布者は、内蔵の安全ガードレールが信頼できず危険な要求に応じる可
 - **[SOV-Transcribe-1-DFlash](models/model-serving/salesforce-sovereign-intelligence-sov-transcribe-1-dflash.md)** ⚑
   - SOV-Transcribe-1の投機的デコーディングで、主モデルが検証する複数トークンを提案するドラフトモデル。単体では音声を文字起こしできない。配布元は、精度は通常の実行ごとの変動範囲内で、逐次1リクエストの処理ではワークロードに応じて約2〜3倍の速度向上を説明している。
+- **[Sage-A1.5-27B](models/model-serving/internscience-sage-a1.5-27b.md)** ⚑
+  - モデルカードでは、複数段階の科学的調査・分析・検証向けの27Bモデルと説明され、画像を含むTransformers利用例、vLLM/SGLangのサーバ起動例が掲載されている。著者はサブエージェントへのタスク委譲、検証モード、ツール利用などの機能を説明している。これらの効果や性能は配布者の説明・評価結果であり、独立に確
 - **[Sage-Evolve-35B](models/model-serving/internlm-sage-evolve-35b.md)**
   - InternLMのモデルカードは、Sage-Evolve-35BをSage Evolve 1.0の自動ポストトレーニング自己進化フレームワークで開発された35BパラメータのMoE言語モデルと説明しています。配布元のデプロイガイドには、LMDeploy、vLLM、SGLangを使った推論サーバーの起動例とOpenAI互換
 - **[SenseNova-Loop-9B-Preview](models/model-serving/sensenova-sensenova-loop-9b-preview.md)** ⚑
@@ -6006,7 +6009,7 @@
 - **[lucidml/gta](models/video-gen/lucidml-gta.md)**
   - 公式モデルカードによると、開始画像1枚とキー入力から動画を1フレームずつ生成し、ブラウザーへ配信する対話型ワールドモデル。GTAモデルにはテキスト入力がなく、ゲームエンジンではなくモデルがフレームを生成すると作者は説明している。実用性能や再現性は独立検証していない。
 
-### 音声・TTS（35）
+### 音声・TTS（36）
 
 - **[ACE Music V1 Flash](models/tts-audio/ace-music-ace-music-v1-flash.md)** ⚑
   - 説明文と任意の歌詞から、最大10分・48 kHzステレオの楽曲を生成するモデルとして紹介されている。歌唱またはインストゥルメンタルに対応し、ABC記譜による旋律・コードの作成や、既存曲のカバー機能もREADMEに記載。
@@ -6036,6 +6039,8 @@
   - 作者のREADMEによると、音声入力と再生済み音声を80msごとに処理し、発話中の割り込みに対応する。独立した文字起こしサービスは使用しない。短い挨拶の取りこぼし、質問の反復、語尾の欠落が起こり得る。
 - **[Mach Boom](models/tts-audio/syzygyresearch-mach-boom.md)** ⚑
   - 英語テキストから音声を合成するTTSモデル。作者のモデルカードでは、Mach BoomをPhonon 31mを3.5 bits per weightで圧縮したモデルと説明し、18.2 MB、単一CPUコアで実時間の8〜10倍の合成速度を掲げています。モデルカード内の比較試験では、250件の英語テスト文に対する単語誤り率
+- **[Ming-3.0-audio-flash](models/tts-audio/inclusionai-ming-3.0-audio-flash.md)** ⚑
+  - 音声とテキスト指示を入力し、文字起こし、音声内容への質問、環境音や音楽の理解を行う。Talkerを使う構成では音声応答も生成できると公式READMEは説明する。Flashは126B総パラメータ、推論ステップ当たり6.5Bを有効化するMoEモデル。
 - **[MiniMax Music 3](models/tts-audio/minimaxai-minimax-music3.md)** ⚑
   - 歌詞と音楽説明を入力して楽曲を生成するモデル。公式モデルカードは、最大5分のフル楽曲、32 kHz・16-bit・ステレオWAV出力を説明している。歌詞には[Verse]や[Chorus]などのセクションタグを付けられ、説明文ではジャンル、ボーカル、楽器、編曲などを指定できる。カードはこれらを生成制御としており、指定し
 - **[Mithi Tiny](models/tts-audio/oomni-mithi-tiny.md)**
@@ -6245,9 +6250,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1568）
+## 記事（1569）
 
-### 記事（1336）
+### 記事（1337）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -7224,6 +7229,7 @@
 - **[The RiftbreakerのCryo Fieldsで注意すべき敵：HibernusとSpikodon](articles/2026-11-12-author-the-riftbreaker-cryo-fields-hibernus-spikodon.md)**
 - **[The Second Brain Guide: How to Stop Re-Explaining Yourself to Claude (Full Build)](articles/2026-10-21-author-the-second-brain-guide-how-to-stop-re-explaining-yourself-to-claude-full-build.md)** ⚑
 - **[The Sky This Week from November 20 to 27: Uranus at opposition](articles/2026-11-20-author-the-sky-this-week-from-november-20-to-27-uranus-at-opposition.md)** ⚑
+- **[The Smol Training Playbook: The Secrets to Building World-Class LLMs](articles/2025-10-30-author-the-smol-training-playbook-the-secrets-to-building-world-class-llms.md)**
 - **[The Sparse Frontier: Sparse Attention Trade-offs in Transformer LLMs](articles/2025-04-24-author-the-sparse-frontier-sparse-attention-trade-offs-in-transformer-llms.md)** ⚑
 - **[The Surprising Effectiveness of Deleting Weights in LLM Post-Training](articles/2026-11-07-author-the-surprising-effectiveness-of-deleting-weights-in-llm-post-training.md)** ⚑
 - **[The Take-Home Test: AI Agent–Driven Cloud Account Compromise Through Poisoned Coding Assessments](articles/2026-06-19-author-the-take-home-test-ai-agent-driven-cloud-account-compromise-through-poisoned-cod.md)**
@@ -11681,6 +11687,7 @@
 - [SC117 Qwen4-35B-A3B Abliterated Strata](models/model-serving/sc117-qwen4-35b-a3b-abliterated-strata.md) — unverified / 実行結果や効果は独立検証していない。モデルカードはBalanced-v3の一部チェックを少数サンプルでの自己報告として示し、Vision・MTP・Loopはv3上でエンドツーエンド再検証していないと明記している。VRAM目安は長文脈の保証ではない。カードの英語・中国語タグだけでは日本語の対応可否は確認できない。
 - [SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF](models/model-serving/sc117-qwen3.8-flash-next-gsq-rco-abliterated-gguf.md) — unverified / 投稿文の「完全無料」「登録・カード不要」はこのモデルカードでは確認できない。モデルカードは拒否方向を除去し、信頼できる組み込みガードレールがなく有害・違法・危険な要求に応じる可能性があると説明している。挙動確認は配布者による小規模なスポットチェックのみで、大規模評価ではない。性能値もStrata上のデュアルGPU構成による配布者の報告で、llama.cpp等の性能を示すものではない。実用・再現性は未確認。
 - [SOV-Transcribe-1-DFlash](models/model-serving/salesforce-sovereign-intelligence-sov-transcribe-1-dflash.md) — unverified / unverified。記載した機能・速度・実行条件は配布元の説明に基づき、独立した実機検証は未実施。速度向上はワークロードに依存し、短い音声や長時間音声では小さくなるとされる。vLLM利用時の96 GB GPUに関する記述は起動時メモリプロファイリングの条件であり、他の環境での必要メモリや実用性は未確認。主モデルの対応言語一覧に日本語は記載されていないが、日本語非対応とは確認できない。
+- [Sage-A1.5-27B](models/model-serving/internscience-sage-a1.5-27b.md) — unverified / モデルカードの手順に沿った実機動作、必要な計算資源、再現性は独立に確認していない。性能値もカード記載の評価結果であり、評価条件は記載範囲に限られる。
 - [SenseNova-Loop-9B-Preview](models/model-serving/sensenova-sensenova-loop-9b-preview.md) — unverified / 投稿の512Kコンテキストやベンチマーク値は、対象のPreviewモデルカードでは確認できない。公式モデルカードの学習コンテキスト上限は262,144 tokens。投稿にある16GB環境での動作も未確認。比較性能や実行環境の条件をPreviewモデルの確認済み仕様として扱わないこと。
 - [SenseNova-Loop-9B-abliterated-GGUF](models/model-serving/satellitedown-sensenova-loop-9b-abliterated-gguf.md) — unverified / 投稿の「58/83」は派生元のフル精度版の結果であり、対象GGUFの4-bit版・thinking onについては配布者が60/83と報告している。いずれも独立検証ではない。投稿の「10k downloads」は投稿時点の主張として扱う。
 - [Sico-GUI-4B](models/model-serving/microsoft-sico-gui-4b.md) — unverified / 公式モデルカードによると評価はAndroidWorldのみで、他のアプリや実機での動作はベンチマークされていない。複数ステップの操作では誤りが累積し、画面の誤読や完了誤判定が起こりうる。モデルカード記載の評価値は著者報告で、独立実測ではない。
@@ -12826,6 +12833,7 @@
 - [apple-like-waves (alwave)](entries/other/kmgcc-apple-like-waves.md) — low-quality / READMEのWebコード例では analyzer を作成している一方、render() 内で未定義の analyzerNode を参照しています。掲載手順を使う際は音声入力ノードの接続と変数名を確認してください。
 - [izomapa](entries/other/adamklatovsky-izomapa.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [AI Security Fundamentals](entries/other/darrylmacleod-ai-security-fundamentals.md) — unverified / オフライン動作、収録内容、資格との対応、出典確認状況はREADMEにある配布者の説明です。独立した動作確認や内容の網羅性は確認していません。README記載のとおり、認定機関の承認・提携はなく、練習問題は実際の試験問題ではありません。
+- [Apostate](entries/other/heterodoxin-apostate.md) — unverified / 拒否率・delivery・KLなどの結果はREADMEに記載された作者側の評価値で、独立した再現確認はない。利用時に有害な依頼へ応答し得ることもREADMEが明記している。
 - [pixel-Asset-converter](entries/other/hal508986-crypto-pixel-asset-converter.md) — unverified / READMEはReview versionと説明しており、実験中・未確定・変更予定の機能を含みます。実用性と再現性は独立に確認していません。
 - [Lightweight-SRT](entries/other/gfddmw-lightweight-srt.md) — unverified / 性能・プライバシーに関する説明とベンチマークは作者の報告。独立した実測は未確認。音声読み上げの端末側要件は添付READMEから確定できない。
 - [Free LLM Intel](entries/other/rockbenben-free-llm-intel.md) — unverified / README says free policies can change, including expiry, rate limits, and model availability. Verify current terms and limits through each provider’s official link before registering or using a service.
@@ -13375,6 +13383,7 @@
 - [Mach Boom](models/tts-audio/syzygyresearch-mach-boom.md) — unverified / 公式モデルカードのベンチマーク手順と環境は記載されていますが、独立した再現確認はしていません。
 - [Memory Efficient Audio Synthesis with Decoupled Temporal Depth Diffusion Transformers](articles/2026-11-02-author-memory-efficient-audio-synthesis-with-decoupled-temporal-depth-diffusion-transfo.md) — unverified / 性能値は論文著者らの報告で、独立した実測ではありません。デバイス実装の対象ハードウェアについて、arXivの要旨にはAMXとする記載がある一方、本文ではSMEと記載されています。論文は出荷版が研究用構成と異なるとも述べています。対象ハードウェアや実装条件の詳細は確定できません。
 - [Meta has created a way to watermark AI-generated speech](articles/2024-06-18-author-meta-has-created-a-way-to-watermark-ai-generated-speech.md) — unverified / unverified。実用性・再現性は未確認。検出精度はMeta研究者の報告であり、独立実測ではない。透かしの除去・偽造への耐性には限界がある。
+- [Ming-3.0-audio-flash](models/tts-audio/inclusionai-ming-3.0-audio-flash.md) — unverified / 99.8%と世界1位は配布元が示すBig Bench Audioの結果で、現在の順位や独立再測定は未確認。比較結果はプロンプト、モデル版、評価手順に依存する。日本語対応は不明。直接推論ではtrust_remote_code=Trueを使用するため、実行前にコードの確認が必要。
 - [MiniMax Music 3](models/tts-audio/minimaxai-minimax-music3.md) — unverified / 投稿は単一GPUでの実行を述べるが、公式資料間で実行条件が一致しない。Hugging FaceモデルカードのDiffusers欄はCPUオフロードと言語モデルのレイヤー単位ストリーミングで8GB GPUへの適合を記載する一方、公式GitHub READMEは推論に2基のCUDA GPUが必要と記載している。方式ごとの条件を確認し、単一GPUでの実行を一般化しないこと。投稿にある「全精度で24GB以内」とモデル規模の説明も、モデルカードの別記載と整合しないため、ここでは公式カード記載の条件のみ掲載。
 - [Mithi v1 Flash](models/tts-audio/oomni-mithi-v1-flash.md) — unverified / モデルカードによると自動評価スコアおよび人手の聴取評価（MOS）は未公開。速度の数値は作者によるCPU測定値で、独立検証ではない。
 - [Museで既存動画へ声を付ける制作メモ（18+注意）](articles/2026-11-09-memuringo7544-muse-video-voiceover.md) — unverified / 18+ / NSFW。成人向けを含む動画への音声付与に関する投稿。原音除去/重ね合わせの説明と口パク一致の限界を区別。画像内のAI回答は動作証拠ではなく、ユーザーの成功談も独立追試していない。

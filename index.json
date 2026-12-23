@@ -1,5 +1,5 @@
 {
-  "count": 6911,
+  "count": 6915,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -50201,6 +50201,22 @@
       ],
       "fetched_at": "2026-12-04T10:28:49.113089+00:00",
       "path": "articles/2026-11-20-author-the-sky-this-week-from-november-20-to-27-uranus-at-opposition.md"
+    },
+    {
+      "name": "The Smol Training Playbook: The Secrets to Building World-Class LLMs",
+      "genre": "article",
+      "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
+      "published": "2025-10-30",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135693413462761517"
+      ],
+      "fetched_at": "2026-12-23T21:40:40.520610+00:00",
+      "path": "articles/2025-10-30-author-the-smol-training-playbook-the-secrets-to-building-world-class-llms.md"
     },
     {
       "name": "The Sparse Frontier: Sparse Attention Trade-offs in Transformer LLMs",
@@ -118661,6 +118677,30 @@
       "summary": "SOV-Transcribe-1の投機的デコーディングで、主モデルが検証する複数トークンを提案するドラフトモデル。単体では音声を文字起こしできない。配布元は、精度は通常の実行ごとの変動範囲内で、逐次1リクエストの処理ではワークロードに応じて約2〜3倍の速度向上を説明している。"
     },
     {
+      "name": "Sage-A1.5-27B",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/InternScience/Sage-A1.5-27B",
+      "model": "InternScience/Sage-A1.5-27B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードの手順に沿った実機動作、必要な計算資源、再現性は独立に確認していない。性能値もカード記載の評価結果であり、評価条件は記載範囲に限られる。",
+      "downloads": 353,
+      "likes": 13,
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135708888020176917"
+      ],
+      "fetched_at": "2026-12-23T21:35:28Z",
+      "path": "models/model-serving/internscience-sage-a1.5-27b.md",
+      "summary": "モデルカードでは、複数段階の科学的調査・分析・検証向けの27Bモデルと説明され、画像を含むTransformers利用例、vLLM/SGLangのサーバ起動例が掲載されている。著者はサブエージェントへのタスク委譲、検証モード、ツール利用などの機能を説明している。これらの効果や性能は配布者の説明・評価結果であり、独立に確"
+    },
+    {
       "name": "Sage-Evolve-35B",
       "genre": "model-serving",
       "url": "https://huggingface.co/internlm/Sage-Evolve-35B",
@@ -157549,6 +157589,37 @@
       "summary": "READMEによると、16の学習モジュール、335問のシナリオ形式の練習問題、フラッシュカード、12の攻撃演習、認定資格別の模擬試験などを収録。9資格の試験領域との対応、MITRE ATLAS、OWASP Top 10、法律・フレームワークの参照ページも案内されています。配布者は単一HTMLがオフラインで動き、進捗はブ"
     },
     {
+      "name": "Apostate",
+      "genre": "other",
+      "url": "https://github.com/heterodoxin/apostate",
+      "repo": "heterodoxin/apostate",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-05-30",
+      "updated": "2026-12-05",
+      "stars": 73,
+      "forks": 8,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 1170,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "拒否率・delivery・KLなどの結果はREADMEに記載された作者側の評価値で、独立した再現確認はない。利用時に有害な依頼へ応答し得ることもREADMEが明記している。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135686107308167586"
+      ],
+      "fetched_at": "2026-12-23T21:44:12.992514+00:00",
+      "path": "entries/other/heterodoxin-apostate.md",
+      "summary": "READMEは、instruction-tuned LLMの拒否動作を重み編集で弱め、通常のTransformersチェックポイントとして保存するツールと説明している。作者の説明では、既定のdiode方式は拒否を起こす入力に条件付きで作用し、KCRN方式も利用できる。Transformers、vLLM、llama.cp"
+    },
+    {
       "name": "pixel-Asset-converter",
       "genre": "other",
       "url": "https://github.com/hal508986-crypto/pixel-Asset-converter",
@@ -176849,6 +176920,30 @@
       ],
       "fetched_at": "2026-12-21T07:32:04.076776+00:00",
       "path": "articles/2024-06-18-author-meta-has-created-a-way-to-watermark-ai-generated-speech.md"
+    },
+    {
+      "name": "Ming-3.0-audio-flash",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash",
+      "model": "inclusionAI/Ming-3.0-audio-flash",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "99.8%と世界1位は配布元が示すBig Bench Audioの結果で、現在の順位や独立再測定は未確認。比較結果はプロンプト、モデル版、評価手順に依存する。日本語対応は不明。直接推論ではtrust_remote_code=Trueを使用するため、実行前にコードの確認が必要。",
+      "downloads": 1235,
+      "likes": 132,
+      "created": "2026-09-03",
+      "updated": "2026-11-18",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122979881558679881"
+      ],
+      "fetched_at": "2026-12-23T21:50:00Z",
+      "path": "models/tts-audio/inclusionai-ming-3.0-audio-flash.md",
+      "summary": "音声とテキスト指示を入力し、文字起こし、音声内容への質問、環境音や音楽の理解を行う。Talkerを使う構成では音声応答も生成できると公式READMEは説明する。Flashは126B総パラメータ、推論ステップ当たり6.5Bを有効化するMoEモデル。"
     },
     {
       "name": "MiniMax Music 3",
