@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6901 件 — リポジトリ 4652, リンク集 201, 記事 1568, モデル 463, プロンプト 17 / ⚑ 要確認 5905 件
+収録 6904 件 — リポジトリ 4655, リンク集 201, 記事 1568, モデル 463, プロンプト 17 / ⚑ 要確認 5907 件
 
-## リポジトリ（4652）
+## リポジトリ（4655）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1412,7 +1412,7 @@
 | [meow](entries/other/sachinyadavaug20-meow.md) ⚑ | 0 | 0 | 毎日 | 92 | 2026-12-19 | 2026-12-20 | 2026-12-23 | MIT |
 | [no-claude-middleware](entries/other/learnmore-smart-no-claude-middleware.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-23 | unknown |
 
-### コーディングエージェント（651）
+### コーディングエージェント（653）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1713,6 +1713,7 @@
 | [Intelligent Model Router](entries/coding-agent/sherwinvishesh-intelligent-model-router.md) ⚑ | 1,111 | 157 | 毎日 | 95 | 2026-12-15 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 | [Apps SDK UI](entries/coding-agent/openai-apps-sdk-ui.md) ⚑ | 1,100 | 147 | 停滞 | 0 | 2026-05-20 | 2026-12-11 | 2026-12-23 | MIT |
 | [Icon Design](entries/coding-agent/jaksenc-icon-design.md) ⚑ | 1,100 | 59 | 月次 | 1 | 2026-12-09 | 2026-12-23 | 2026-12-23 | MIT |
+| [Clara](entries/coding-agent/sherwinvishesh-clara.md) ⚑ | 1,078 | 167 | 毎日 | 100+ | 2026-12-18 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [gbro-cover-design](entries/coding-agent/pyang5166-gbro-cover-design.md) ⚑ | 1,063 | 119 | 停滞 | 0 | 2026-07-15 | 2026-12-20 | 2026-12-23 | unknown |
 | [Rossark Motion Skill](entries/coding-agent/rossark0-rossark-motion-skill.md) ⚑ | 1,042 | 89 | 月次 | 0 | 2026-10-22 | 2026-12-12 | 2026-12-23 | MIT |
 | [Codex Slides](entries/coding-agent/nexu-io-codex-slides.md) ⚑ | 1,001 | 88 | 停滞 | 0 | 2026-07-21 | 2026-12-01 | 2026-12-23 | MIT |
@@ -2002,6 +2003,7 @@
 | [Codesk](entries/coding-agent/latent-spaces-codesk.md) ⚑ | 17 | 2 | 週次 | 8 | 2026-11-20 | 2026-12-05 | 2026-12-23 | MIT |
 | [BeeCode](entries/coding-agent/egorvasile-beecode.md) ⚑ | 16 | 1 | 週次 | 6 | 2026-11-24 | 2026-12-01 | 2026-12-23 | GPL-3.0 |
 | [Muse-Engram](entries/coding-agent/lna-lab-muse-engram.md) ⚑ | 16 | 2 | 週次 | 7 | 2026-12-22 | 2026-12-23 | 2026-12-23 | MIT |
+| [Video GIF Studio](entries/coding-agent/miles990-video-gif-studio.md) | 16 | 0 | 週次 | 12 | 2026-12-05 | 2026-12-23 | 2026-12-23 | MIT |
 | [jev-sentinel](entries/coding-agent/harshwasan-jev-sentinel.md) | 15 | 0 | 月次 | 2 | 2026-12-15 | 2026-12-16 | 2026-12-23 | MIT |
 | [renky1025/agent-skills](entries/coding-agent/renky1025-agent-skills.md) ⚑ | 15 | 0 | 週次 | 7 | 2026-12-06 | 2026-12-13 | 2026-12-23 | MIT |
 | [Agent Harness Kit](entries/coding-agent/roleplayingtech-agent-harness-kit.md) ⚑ | 14 | 1 | 月次 | 3 | 2026-12-02 | 2026-12-03 | 2026-12-23 | MIT |
@@ -3039,7 +3041,7 @@
 | [Grok Bot Telegram Bridge](entries/agent-framework/ashe-oro-grokbot-telegram-bridge.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-11-12 | 2026-12-23 | 2026-12-23 | MIT |
 | [typryx](entries/agent-framework/taipanbox-typryx.md) ⚑ | 0 | 0 | 毎日 | 22 | 2026-12-20 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 
-### 動画生成パイプライン（334）
+### 動画生成パイプライン（335）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3273,6 +3275,7 @@
 | [Muse Video](entries/video-gen/luojiangyong-muse-video-skill.md) ⚑ | 149 | 29 | 月次 | 0 | 2026-09-30 | 2026-11-23 | 2026-12-23 | MIT |
 | [ReelForge](entries/video-gen/gongnyang-reelforge.md) ⚑ | 149 | 36 | 停滞 | 0 | 2026-07-30 | 2026-11-28 | 2026-12-23 | Apache-2.0 |
 | [H3 Editor](entries/video-gen/igorls-comfyui-h3-editor.md) ⚑ | 146 | 31 | 毎日 | 41 | 2026-12-19 | 2026-12-21 | 2026-12-23 | GPL-3.0 |
+| [brief2mp4](entries/video-gen/qualixar-brief2mp4.md) ⚑ | 146 | 26 | 月次 | 2 | 2026-12-12 | 2026-12-23 | 2026-12-23 | MIT |
 | [AIEV - AI Edit Video](entries/video-gen/notivn-aievv2.md) ⚑ | 143 | 66 | 週次 | 14 | 2026-11-13 | 2026-11-16 | 2026-12-23 | MIT |
 | [MiniMaxDirector](entries/video-gen/imbutus-comfyui-minimaxdirector.md) ⚑ | 142 | 14 | 停滞 | 0 | 2026-09-16 | 2026-12-21 | 2026-12-23 | MIT |
 | [paper-reel](entries/video-gen/haiderfarooq3-paper-reel.md) | 141 | 23 | 月次 | 3 | 2026-10-27 | 2026-11-16 | 2026-12-23 | MIT |
@@ -10092,6 +10095,7 @@
 - [Intelligent Model Router](entries/coding-agent/sherwinvishesh-intelligent-model-router.md) — unverified / READMEにある費用削減率、品質、分類精度、処理時間などは作者の説明で、独立検証されていません。README記載の初回約840 MBダウンロードやAPI利用時のトークン課金などの条件は、環境や提供元の現行条件で確認してください。
 - [Apps SDK UI](entries/coding-agent/openai-apps-sdk-ui.md) — unverified / 一次資料で未確認: 実行条件。
 - [Icon Design](entries/coding-agent/jaksenc-icon-design.md) — unverified / 一次資料で未確認: 本文に記載した事項。
+- [Clara](entries/coding-agent/sherwinvishesh-clara.md) — unverified / 一次資料で未確認: 技術背景。
 - [gbro-cover-design](entries/coding-agent/pyang5166-gbro-cover-design.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Rossark Motion Skill](entries/coding-agent/rossark0-rossark-motion-skill.md) — unverified / 一次資料で未確認: 依存関係。
 - [Codex Slides](entries/coding-agent/nexu-io-codex-slides.md) — unverified / README記載の「10枚以上を約4〜5分で生成」は配布者の主張で、独立した実測は確認していません。
@@ -13587,6 +13591,7 @@
 - [Muse Video](entries/video-gen/luojiangyong-muse-video-skill.md) — unverified / READMEはプロジェクトを開発中と記載。記載された実測成片や効果は作者の説明であり、独立検証ではない。
 - [ReelForge](entries/video-gen/gongnyang-reelforge.md) — unverified / 対応する自然言語、実行時の依存関係・条件の詳細は提示されたREADME本文では確認できない。
 - [H3 Editor](entries/video-gen/igorls-comfyui-h3-editor.md) — unverified / 元投稿の「最大12個の編集可能なショット」は添付READMEに上限の記載がなく、確認できない。
+- [brief2mp4](entries/video-gen/qualixar-brief2mp4.md) — unverified / 実機での動作・再現性は未確認。READMEに記載された機能・作例は作者側の説明で、独立した検証結果ではない。
 - [AIEV - AI Edit Video](entries/video-gen/notivn-aievv2.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [MiniMaxDirector](entries/video-gen/imbutus-comfyui-minimaxdirector.md) — unverified / README末尾が途中で切れており、ワークフローを開く手順以降は確認できません。機能・動作・性能に関する記述はREADMEの説明であり、独立した実機検証ではありません。
 - [ComfyUI Omnichar](entries/video-gen/omnichar-comfyui-omnichar.md) — unverified / Omnichar Cloudのライセンス付きキャラクターでは、実行ごとのプロバイダーへの報告と、画像・動画の出力許可条件がある。

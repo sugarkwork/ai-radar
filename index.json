@@ -1,5 +1,5 @@
 {
-  "count": 6901,
+  "count": 6904,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -65989,6 +65989,37 @@
       "summary": "作者のREADMEによると、既存のアイコンに合わせたSVG作成、位置や線幅の調整、SVGフォルダーの監査、アイコンセットの新規作成に利用できる。明暗背景とテキスト横での比較も案内されている。実用性・再現性は未確認。"
     },
     {
+      "name": "Clara",
+      "genre": "coding-agent",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "repo": "sherwinvishesh/clara",
+      "license": "Apache-2.0",
+      "stars": 1078,
+      "language": "TypeScript",
+      "created": "2026-11-26",
+      "updated": "2026-12-18",
+      "forks": 167,
+      "open_issues": 5,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 63041,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/0xGky/status/2135727624752071047"
+      ],
+      "fetched_at": "2026-12-23T21:13:02.900030+00:00",
+      "path": "entries/coding-agent/sherwinvishesh-clara.md",
+      "summary": "作者の説明では、Claraはソフトウェアチーム向けのプロジェクト管理ツールです。タスク看板をリポジトリ内のMarkdownファイルとして保持し、CLI、Web看板、MCPから扱えます。コーディングエージェントはチケットを取得し、個別のGit worktreeで作業してレビューへ提出します。プロジェクトWikiもチケット"
+    },
+    {
       "name": "gbro-cover-design",
       "genre": "coding-agent",
       "url": "https://github.com/pyang5166/gbro-cover-design",
@@ -75014,6 +75045,35 @@
       "fetched_at": "2026-12-23T05:00:29.801705+00:00",
       "path": "entries/coding-agent/lna-lab-muse-engram.md",
       "summary": "READMEによると、Muse-Engramはプロジェクトごとの経験をローカルに保存し、対応するチェックが通ったときに確認済みコマンドを記録します。新しいClaude Codeセッションで過去の経験をテキストとして参照できます。READMEは、モデルの重みを変更しないこと、通常構成ではMCPサーバー・スケジューラー・第"
+    },
+    {
+      "name": "Video GIF Studio",
+      "genre": "coding-agent",
+      "url": "https://github.com/miles990/video-gif-studio",
+      "repo": "miles990/video-gif-studio",
+      "license": "MIT",
+      "stars": 16,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 274616,
+      "language": "Python",
+      "created": "2026-09-09",
+      "updated": "2026-12-05",
+      "archived": false,
+      "commits_30d": 12,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2122978121838457000"
+      ],
+      "fetched_at": "2026-12-23T21:09:04.257972+00:00",
+      "path": "entries/coding-agent/miles990-video-gif-studio.md",
+      "summary": "既存動画や生成済みクリップから、透明GIF、APNG、MP4、スプライトシートを作るCLIと、Codex／Claude Code向けskill。READMEでは、絵コンテ・動き・タイミングの計画、音楽のビート分析、ローカル動画編集、ピクセルアート出力、品質レポート作成も説明している。作者の説明では複雑な結果にレビューや"
     },
     {
       "name": "jev-sentinel",
@@ -185062,6 +185122,37 @@
       "fetched_at": "2026-12-21T08:02:00.388286+00:00",
       "path": "entries/video-gen/igorls-comfyui-h3-editor.md",
       "summary": "ComfyUI内でショットを記述し、映像と同期音声を生成してタイムラインで編集する。READMEによると、トリミング、分割、速度変更、画角調整、テイク比較、MP4・透過WebM出力に対応する。人物の参照画像や音声を登録し、@Nameで関連付ける機能もある。"
+    },
+    {
+      "name": "brief2mp4",
+      "genre": "video-gen",
+      "url": "https://github.com/qualixar/brief2mp4",
+      "repo": "qualixar/brief2mp4",
+      "license": "MIT",
+      "stars": 146,
+      "language": "Python",
+      "created": "2026-11-14",
+      "updated": "2026-12-12",
+      "forks": 26,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 34850,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での動作・再現性は未確認。READMEに記載された機能・作例は作者側の説明で、独立した検証結果ではない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/CY160909/status/2122979174440693961"
+      ],
+      "fetched_at": "2026-12-23T21:18:26.226874+00:00",
+      "path": "entries/video-gen/qualixar-brief2mp4.md",
+      "summary": "READMEによると、文章の制作要件からMP4動画を作成し、寸法・長さを測定して実際のフレームを確認、要件ごとの検査結果をREPORT.mdにまとめる。READMEはモーショングラフィックス、解説動画、ドキュメンタリー、短尺動画、3Dアニメーションなどの作例・用途も挙げている。これらはREADME上の説明であり、独立検"
     },
     {
       "name": "AIEV - AI Edit Video",
