@@ -1,5 +1,5 @@
 {
-  "count": 6974,
+  "count": 7016,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12717,6 +12717,37 @@
       "summary": "静的な三角形メッシュと動画フレーム列から、入力メッシュのトポロジーを保ったまま各フレームの頂点位置を生成する。出力は頂点位置の時系列で、制御可能な骨格ではない。"
     },
     {
+      "name": "NanoRelive",
+      "genre": "3d-motion",
+      "url": "https://github.com/fanegg/NanoRelive",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コードはApache-2.0。投稿が述べる重みの非商用条件は添付READMEの範囲では確認できない。重みの利用条件は不明。",
+      "repo": "fanegg/NanoRelive",
+      "stars": 33,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 56464,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135254486692385028"
+      ],
+      "fetched_at": "2026-12-23T22:49:15.304935+00:00",
+      "path": "entries/3d-motion/fanegg-nanorelive.md",
+      "summary": "READMEによると、動画から編集可能な4D Gaussianシーンを構築し、撮影後に視点と再生時刻を独立して変更できる。ブラウザビューアには録画、物体編集、MP4出力の案内がある。デモの出力は無音の832×480動画。"
+    },
+    {
       "name": "ZeroChrome",
       "genre": "3d-motion",
       "url": "https://github.com/codejunkie99/zerochrome",
@@ -14797,6 +14828,35 @@
       "summary": "READMEによると、画像・テキスト・既存メッシュを入力として、コンセプト、ブロックアウト、生成、リトポロジー、UV展開、ベイク、テクスチャ、リギング、アニメーション、LOD、コリジョン、エクスポート、検証の13段階を扱うBlenderアドオン。各段階は独立しており、必要な箇所から開始・終了できる。生成にはCopilo"
     },
     {
+      "name": "Beastloom",
+      "genre": "3d-motion",
+      "url": "https://github.com/ostro-bike/Beastloom",
+      "repo": "ostro-bike/Beastloom",
+      "stars": 7,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 272,
+      "language": "HTML",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133864861520351732"
+      ],
+      "fetched_at": "2026-12-23T22:48:03.046722+00:00",
+      "path": "entries/3d-motion/ostro-bike-beastloom.md",
+      "summary": "静的な3Dモデルに骨格を配置し、動作を編集してスキニング済みGLBを出力できる。四足・翼付き・蛇型・ルートのみのテンプレート、関節の追加、キーフレーム編集、色・法線マップの生成に対応。READMEによると、頂点ごとに最大4関節の距離ウェイトを混合する。IK、接触ソルバー、ウェイトペイントは未実装。"
+    },
+    {
       "name": "Emotes",
       "genre": "3d-motion",
       "url": "https://github.com/kevintngo/emotes",
@@ -15619,6 +15679,60 @@
       "summary": "投稿の BUILD / LIGHT / RENDER 工程。ガラス瓶、液体、金キャップ、ロゴのモデリング、マテリアル、ライティング、EEVEE/Cycles レンダーを担う実行ツール。"
     },
     {
+      "name": "Blender の Cycles 拡張ビルド「Reblend」",
+      "genre": "3d-motion",
+      "url": "https://vfx-desk.com/articles/reblend",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内で Blender 5.2.2 と 5.3 の記述が混在しており、対象ビルドの基盤バージョンは確定できない。マテリアル213種は配布者の申告で、現行版の収録数は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135264699570901478"
+      ],
+      "fetched_at": "2026-12-23T22:29:45.749008+00:00",
+      "path": "articles/2026-12-18-author-blender-cycles-reblend.md"
+    },
+    {
+      "name": "Blender の Story Tools 解説記事：3D の背景とカメラにグリースペンシルの手描きを重ね、ビデオシーケンサーで絵コンテを組む流れと今後の予定",
+      "genre": "3d-motion",
+      "url": "https://vfx-desk.com/articles/story-tools",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "開発ブログ本体は取得できなかったため、同ブログの執筆者や開発予定の詳細は独立確認できていない。リップル編集の課題が閉じられたことだけでは、利用可能な Blender の版は確定できない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135260391810711814"
+      ],
+      "fetched_at": "2026-12-23T22:48:26.123528+00:00",
+      "path": "articles/2026-12-18-author-blender-story-tools-3d.md"
+    },
+    {
+      "name": "Blender の渓谷『Gorge Gate』の制作の裏側",
+      "genre": "3d-motion",
+      "url": "https://vfx-desk.com/articles/this-stunning-lord-of-the-rings-inspired-environment-was-made",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ノイズの種類・枚数・ノード構成・具体的な設定値は不明。詳細手順の実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135414409724108993"
+      ],
+      "fetched_at": "2026-12-23T22:42:56.945006+00:00",
+      "path": "articles/2026-12-18-author-blender-gorge-gate.md"
+    },
+    {
       "name": "Blender の物理シミュレーション系アドオンを流体・砂・破壊・車・布まで紹介するまとめ動画",
       "genre": "3d-motion",
       "url": "https://vfx-desk.com/articles/yt-gktsrrguuoy",
@@ -16247,6 +16361,37 @@
       ],
       "fetched_at": "2026-11-18T15:34:05.193639+00:00",
       "path": "articles/2026-11-05-author-instanthand-feed-forward-3d-gaussian-splatting-for-animatable-hand-avatar-recons.md"
+    },
+    {
+      "name": "Macro Recorder for Houdini",
+      "genre": "3d-motion",
+      "url": "https://github.com/NabilJabour/houdini-macro-recorder",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者はHoudini 22.0のWindows環境でテストしたと記載。以前の対応候補バージョン、Linux、macOSでの動作は作者も未確認。",
+      "repo": "NabilJabour/houdini-macro-recorder",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 32000,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 10,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135253336777798102"
+      ],
+      "fetched_at": "2026-12-23T22:49:24.815487+00:00",
+      "path": "entries/3d-motion/nabiljabour-houdini-macro-recorder.md",
+      "summary": "Houdiniのネットワーク編集を記録し、指定した類似ネットワークへ適用する。READMEによると、ノードの置換・挿入・削除、配線やパラメータの変更、相対値の加算に対応する。適用は1回のUndoで戻せる。曖昧な一致は変更せずログに残す。マクロを保存して別シーンで再利用できる。キーフレーム、追加したスペアパラメータ、ロッ"
     },
     {
       "name": "Meshroom の新機能を開発者が話す解説動画、プラグインを画面から入れる管理画面、動く人物を外して追うカメラトラッキング、3DGS と SAM 3 のマスクまで（23分・フランス語）",
@@ -16950,6 +17095,24 @@
       "summary": "[UniMate](https://github.com/Friedrich-M/UniMate)（任意骨格向けテキスト→モーション）の**学習済みチェックポイント配布**。設定 JSON・正規化統計（.npy）・各ステップの .pt が入る。"
     },
     {
+      "name": "VKPivot Pro：Blender の原点移動・位置合わせ解説",
+      "genre": "3d-motion",
+      "url": "https://vfx-desk.com/articles/kfwjyr",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "商品ページは今回アクセスできず、価格・対応版・機能は記事の記録に依拠する。ライセンスと利用条件は不明。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135272448199471571"
+      ],
+      "fetched_at": "2026-12-23T22:29:33.107829+00:00",
+      "path": "articles/2026-12-18-author-vkpivot-pro-blender.md"
+    },
+    {
       "name": "VRM Motion Engine",
       "genre": "3d-motion",
       "url": "https://github.com/takago/VRM-Motion-Engine",
@@ -17042,6 +17205,22 @@
       "license_name": "sam-license",
       "path": "models/3d-motion/facebook-sam-3d-body-dinov3.md",
       "summary": "SAM3D BodyのDINOv3系重み。単画像の体・足・手を含む人体メッシュ推定に用いる。"
+    },
+    {
+      "name": "『Spider-Man: Brand New Day』CGハルクの制作工程",
+      "genre": "3d-motion",
+      "url": "https://vfx-desk.com/articles/re-imagining-the-green-guy",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135262899643744618"
+      ],
+      "fetched_at": "2026-12-23T22:29:57.269366+00:00",
+      "path": "articles/2026-12-18-author-spider-man-brand-new-day-cg.md"
     },
     {
       "name": "〖モンストの裏側〗クリエイティブチームが生成AIで135秒のオラゴン3D動画を作った話",
@@ -33484,6 +33663,24 @@
       "path": "articles/2026-12-21-author-40-skill-6-muse-3.md"
     },
     {
+      "name": "4D再構成ツール NanoRelive、撮影済みの動画を4Dガウシアンにして、カメラの動きと再生時刻を後から別々に変えられる",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/nanorelive",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用・再現性は未確認。仕上げモデルの基礎重みに適用される利用条件は確定できない。Hugging Face の LICENSE は今回取得できなかった。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135254486692385028"
+      ],
+      "fetched_at": "2026-12-23T22:48:47.867660+00:00",
+      "path": "articles/2026-12-18-author-4d-nanorelive-4d.md"
+    },
+    {
       "name": "4x R9700とEXL3のハードウェア／ソフトウェア調整記録",
       "genre": "article",
       "url": "https://reddit.com/r/LocalLLaMA/comments/1xv2jst/4xr9700_exl3_hwsw_tips_ds41f_225bpw_pp_61k_c1",
@@ -34702,6 +34899,24 @@
       ],
       "fetched_at": "2026-12-23T08:49:01.053714+00:00",
       "path": "articles/2026-11-16-author-amd-closes-world-labs-acquisition-and-names-fei-fei-li-chief-scientist.md"
+    },
+    {
+      "name": "ANR 3D Pyro の紹介動画、ロトやキーのアルファから3Dの炎と煙を出す",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-g-f-qim0xzi",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の価格は12月22日時点の記載。配布元の12月21日付規約では月額契約と買い切りの両方を案内している。記事記載の149ドルと299ドルの製品間のライセンス互換性は不明。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135270129562796386"
+      ],
+      "fetched_at": "2026-12-23T22:44:46.964896+00:00",
+      "path": "articles/2026-12-18-author-anr-3d-pyro-3d.md"
     },
     {
       "name": "AP Voter Pollで読み解く2026年中間選挙での共和党敗北",
@@ -38144,6 +38359,22 @@
       "path": "articles/2026-11-13-author-comfyui-director-storyboard.md"
     },
     {
+      "name": "ComfyUI ノード ObsSplat 動画拡大とコマ補間",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/comfyui-obssplat",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135258583474548795"
+      ],
+      "fetched_at": "2026-12-23T22:30:16.872054+00:00",
+      "path": "articles/2026-12-18-author-comfyui-obssplat.md"
+    },
+    {
       "name": "ComfyUI-Easy-Useの脆弱性と対処法",
       "genre": "article",
       "url": "https://ascii.jp/elem/000/004/451/4451352/",
@@ -38513,6 +38744,24 @@
       ],
       "fetched_at": "2026-12-04T11:32:58.858869+00:00",
       "path": "articles/2026-11-25-author-dfly2-turbocharging-long-context-speculative-decoding-by-sharing-the-target-s-sp.md"
+    },
+    {
+      "name": "DJV 3.8：無料の連番画像ビューアツールに矢印・図形・文字の注釈と HDR 表示が加わり、$79 買い切りの Studio 版も出た",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/get-free-vfx-image-viewer-djv-3-8-and-its-new-79-studio-edition",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は実機未確認。無料版の対応コーデックについて記事中の MJPEG のみという説明は、3.8.0 の README にある複数の対応コーデックと食い違う。macOS の最小版は公式 3.8.0 リリースノートでは 12、記事が参照した CG Channel では 14 とされている。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135259584172331185"
+      ],
+      "fetched_at": "2026-12-23T22:30:11.952122+00:00",
+      "path": "articles/2026-12-18-author-djv-3.8-hdr-79-studio.md"
     },
     {
       "name": "DMTP：让预训练 MTP 为并行 Draft 开个好头",
@@ -44125,6 +44374,24 @@
       "path": "articles/2021-08-01-author-learning-skeletal-articulations-with-neural-blend-shapes.md"
     },
     {
+      "name": "LensArt：Unreal EngineでComfyUIの生成画像をメッシュに投影する手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/i-made-a-plugin-that-textures-meshes-with-your",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性・再現性は未確認。プラグイン本体の利用許諾条文は確認できず、各モデルの商用利用条件も個別確認が必要。4K時のVRAMに関する16GBの記述は作者の経験談。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135266074505404799"
+      ],
+      "fetched_at": "2026-12-23T22:46:11.392598+00:00",
+      "path": "articles/2026-12-18-author-lensart-unreal-engine-comfyui.md"
+    },
+    {
       "name": "LibVNCServer の Tight エンコーダーにおけるヒープ破壊",
       "genre": "article",
       "url": "https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4",
@@ -46648,6 +46915,22 @@
       "path": "articles/2026-12-21-author-now-hacked.md"
     },
     {
+      "name": "Nuke ツール Nuke Flow イージングと物理の動き",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/nukepedia-nuke-flow",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135263815252226151"
+      ],
+      "fetched_at": "2026-12-23T22:29:49.143043+00:00",
+      "path": "articles/2026-12-18-author-nuke-nuke-flow.md"
+    },
+    {
       "name": "Nuke 用ノード Generation Fill：Mac 上の FLUX.2 [klein] 4B によるインペインティング",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/yt-och67qi2cue",
@@ -46664,6 +46947,22 @@
       ],
       "fetched_at": "2026-12-23T22:24:03.380764+00:00",
       "path": "articles/2026-12-18-author-nuke-generation-fill-mac-flux.2-klein-4b.md"
+    },
+    {
+      "name": "Nukeプラグイン nuke-hevc-reader：Windows の Nuke 15.1〜17.1 で H.265（HEVC）の動画を標準の Read ノードから開く（MIT）",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/nuke-hevc-reader",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135252129493422084"
+      ],
+      "fetched_at": "2026-12-23T22:31:02.912846+00:00",
+      "path": "articles/2026-12-18-author-nuke-nuke-hevc-reader-windows-nuke-15.1-17.1-h.265-hevc-read-mit.md"
     },
     {
       "name": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
@@ -48311,6 +48610,22 @@
       "path": "articles/2026-12-04-author-quantum-catdv-server.md"
     },
     {
+      "name": "QuasiRay は Three.js 用の WebGPU 描画ライブラリ",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/quasiray",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135172609553977840"
+      ],
+      "fetched_at": "2026-12-23T22:34:01.088766+00:00",
+      "path": "articles/2026-12-17-author-quasiray-three.js-webgpu.md"
+    },
+    {
       "name": "Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference",
       "genre": "article",
       "url": "https://arxiv.org/abs/2406.10774",
@@ -49356,6 +49671,22 @@
       "path": "articles/2026-12-18-author-scaling-agentic-discovery-reveals-anomalous-biological-phenomena.md"
     },
     {
+      "name": "Scene Weight Doctor の Blender シーン診断手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/scene-weight-doctor",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135170225457033373"
+      ],
+      "fetched_at": "2026-12-23T22:34:10.987939+00:00",
+      "path": "articles/2026-12-17-author-scene-weight-doctor-blender.md"
+    },
+    {
       "name": "Scene2Sound: Auditory-Grounded Soundscape Generation for 3D Gaussian Worlds",
       "genre": "article",
       "url": "https://masaki-lmd.github.io/scene2sound/",
@@ -49599,6 +49930,22 @@
       ],
       "fetched_at": "2026-12-22T22:24:43.429664+00:00",
       "path": "articles/2026-12-19-author-seedance-2.6-2.5-happywan.md"
+    },
+    {
+      "name": "Self-Improvement Memory Enables Continual Recursive Self-Improvement",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.18856",
+      "published": "2026-11-13",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123009396040970449"
+      ],
+      "fetched_at": "2026-12-23T22:34:01.086759+00:00",
+      "path": "articles/2026-11-13-author-self-improvement-memory-enables-continual-recursive-self-improvement.md"
     },
     {
       "name": "SelfIE: Self-Interpretation of Large Language Model Embeddings",
@@ -50881,6 +51228,22 @@
       ],
       "fetched_at": "2026-12-21T00:26:00.763471+00:00",
       "path": "articles/2023-03-03-author-the-inside-story-of-how-chatgpt-was-built-from-the-people-who-made-it.md"
+    },
+    {
+      "name": "The latest from our biology team",
+      "genre": "article",
+      "url": "https://www.anthropic.com/podcast/the-latest-from-our-biology-team",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/masahirochaen/status/2133867400391279078"
+      ],
+      "fetched_at": "2026-12-23T22:50:41.865069+00:00",
+      "path": "articles/2026-12-17-author-the-latest-from-our-biology-team.md"
     },
     {
       "name": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -53212,6 +53575,22 @@
       ],
       "fetched_at": "2026-12-20T19:34:03.009291+00:00",
       "path": "articles/2026-12-12-author-ue5-material-customoutput.md"
+    },
+    {
+      "name": "ae-in-python：Pythonで動画の物体消去・手ぶれ補正などを扱う",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/ae-in-python",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135275632254951625"
+      ],
+      "fetched_at": "2026-12-23T22:29:22.700873+00:00",
+      "path": "articles/2026-12-18-author-ae-in-python-python.md"
     },
     {
       "name": "arXiv Changes Rules After Getting Spammed With AI-Generated 'Research' Papers",
@@ -56498,6 +56877,22 @@
       ],
       "fetched_at": "2026-12-21T22:08:35.763177+00:00",
       "path": "articles/2026-11-16-author-q3-308-ai-94.md"
+    },
+    {
+      "name": "第101号 12/17 VFX・AI・CG日報",
+      "genre": "article",
+      "url": "https://vfx-desk.com/daily/101",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135183594670936194"
+      ],
+      "fetched_at": "2026-12-23T22:31:38.194690+00:00",
+      "path": "articles/2026-12-17-author-101-12-17-vfx-ai-cg.md"
     },
     {
       "name": "第一ホテル東京の宿泊予約情報漏えいに関するお知らせ",
@@ -84905,6 +85300,37 @@
       "summary": "READMEによると、行情・K線・題材・涨停・资讯などを集約し、趋势题材分析、个股分级研究、持仓AI巡检・优化、大V文章の同步・复盘、定时监控を提供する。报告では来源陈述・第三方观点・研究推断を区別し、引用や证据时点を保持すると説明されている。"
     },
     {
+      "name": "Stock SDK",
+      "genre": "finance-quant",
+      "url": "https://github.com/chengzuopeng/stock-sdk",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿のPine Script製TradingView指標群という説明に対し、READMEはTypeScript製金融データSDKとしている。 元投稿はCHRD Indicator Suite、Pine Script、MITを説明しており、添付READMEのStock SDKとは名称・実装・機能が異なる。投稿の底部検出器や0DTE専用指標の説明は採用しない。ライセンスは取得済みメタデータではISC。",
+      "repo": "chengzuopeng/stock-sdk",
+      "stars": 2063,
+      "forks": 212,
+      "open_issues": 0,
+      "size_kb": 3935,
+      "language": "TypeScript",
+      "created": "2025-12-12",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "ISC",
+      "commits_30d": 35,
+      "commits_90d": 58,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2135252773566607635"
+      ],
+      "fetched_at": "2026-12-23T22:33:14.091242+00:00",
+      "path": "entries/finance-quant/chengzuopeng-stock-sdk.md",
+      "summary": "READMEによると、A株・香港株・米国株などの相場やローソク足を取得できる。MA、MACD、RSIなどの指標、シグナル検出、条件による銘柄選別、ローカルバックテストを提供する。CLIとMCPサーバーも含む。"
+    },
+    {
       "name": "global-stock-data",
       "genre": "finance-quant",
       "url": "https://github.com/simonlin1212/global-stock-data",
@@ -85403,6 +85829,37 @@
       "summary": "pump.funおよびRaydium LaunchLab上のローンチパッドを監視し、新規コインの購入と設定した戦略に基づく売却を行うSolana取引ボットです。READMEにはlogs、blocks、Geyser gRPC、shredsの4種のリスナー、購入前チェック、複数ポジション、再起動後のポジション復元などが記載"
     },
     {
+      "name": "PineTS",
+      "genre": "finance-quant",
+      "url": "https://github.com/LuxAlgo/PineTS",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はMITと記述するが、対象リポジトリのREADMEはAGPL-3.0／Commercialと表記している。 元投稿のMITという記述はREADMEのAGPL-3.0／Commercial表記と食い違う。逆算RSI、ICT FVG、ATR動的フィルター、大周期K線投影の専用実装は添付READMEでは確認できない。",
+      "repo": "LuxAlgo/PineTS",
+      "stars": 1086,
+      "forks": 270,
+      "open_issues": 102,
+      "size_kb": 15742,
+      "language": "TypeScript",
+      "created": "2025-01-30",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 8,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2134298962278359193"
+      ],
+      "fetched_at": "2026-12-23T22:41:18.756495+00:00",
+      "path": "entries/finance-quant/luxalgo-pinets.md",
+      "summary": "READMEによると、Pine Script v5/v6をJavaScript環境で実行し、SMA・EMA・RSI・MACDなどの計算結果を系列として取得できる。複数時間足の処理にはrequest.security()を使用する。"
+    },
+    {
       "name": "Awesome ChatGPT Trading",
       "genre": "finance-quant",
       "url": "https://github.com/51bodila/awesome-chatgpt-trading",
@@ -85897,6 +86354,37 @@
       "fetched_at": "2026-12-23T05:28:36.837934+00:00",
       "path": "entries/finance-quant/brainbytes-dev-everything-claude-trading.md",
       "summary": "公式READMEは、Claude Code向けに18の専門エージェント、82のドメインスキル、20のコマンドをまとめ、戦略の発想からバックテスト、リスク確認、デプロイまでを支援すると説明しています。例として、戦略設計、バックテスト、ポートフォリオリスク評価、オプション構造の価格付け、暗号資産分析を挙げています。これはR"
+    },
+    {
+      "name": "lightweight-charts-indicators",
+      "genre": "finance-quant",
+      "url": "https://github.com/deepentropy/lightweight-charts-indicators",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のMarketCipherTrading、Pine Script v6、8脚本という説明は、添付READMEのTypeScript利用例からは確認できない。投稿のバックテスト成績や原版との関係も未確認。金融取引の実績を示す資料としては扱わない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "deepentropy/lightweight-charts-indicators",
+      "stars": 375,
+      "forks": 88,
+      "open_issues": 1,
+      "size_kb": 19595,
+      "language": "TypeScript",
+      "created": "2025-12-09",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 23,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2134966811896791410"
+      ],
+      "fetched_at": "2026-12-23T22:36:02.638886+00:00",
+      "path": "entries/finance-quant/deepentropy-lightweight-charts-indicators.md",
+      "summary": "lightweight-charts向けの指標計算と描画に利用できる。READMEは標準117、コミュニティ1707、ローソク足パターン45の計1869指標を掲載している。SMA、RSI、MACD、ボリンジャーバンドの計算例や、線・ラベル・テーブル等の描画例がある。"
     },
     {
       "name": "Coinbase Advanced API Python SDK",
@@ -86490,6 +86978,37 @@
       "summary": "READMEによると、Pulseは株式・指数・暗号資産の価格を、macOSメニューバー、Claude Code、opencode、Herdr、Rex、Metrix.Bar、Omarchy、Raycastなどで確認する複数エディションを提供する。エディションごとにウォッチリスト、価格表示、チャート、検索などの機能がある。"
     },
     {
+      "name": "chanlun — 缠论结构分析与概念卡",
+      "genre": "finance-quant",
+      "url": "https://github.com/liverpooler001/chanlun-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はTypeScript製のlightweight-charts-indicatorsとして紹介しているが、対象READMEはPythonの分析コードとPine v6指標を説明している。 投稿のTypeScript・MIT・1,869指標という説明は対象READMEで確認できない。READMEは缠论分析とPine v6指標を説明している。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "liverpooler001/chanlun-02",
+      "stars": 125,
+      "forks": 40,
+      "open_issues": 0,
+      "size_kb": 11054,
+      "language": "Python",
+      "created": "2026-10-04",
+      "updated": "2026-10-09",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2134891223613927725"
+      ],
+      "fetched_at": "2026-12-23T22:36:10.435001+00:00",
+      "path": "entries/finance-quant/liverpooler001-chanlun-02.md",
+      "summary": "K線の標準化、分型、筆、線段、中枢、階層の分析と自己検査を行うコードを提供。TradingView用Pine v6指標、チャート描画、概念カード生成も収録するとREADMEは説明している。"
+    },
+    {
       "name": "OctoBot Prediction Market",
       "genre": "finance-quant",
       "url": "https://github.com/Drakkar-Software/OctoBot-Prediction-Market",
@@ -86586,6 +87105,37 @@
       "summary": "READMEの説明では、A株・香港株・米国株のOHLCVデータからK線構造を計算し、トリプルバリア風控計画、15日間の正常変動幅、無前視バックテストを生成する。JSON、PNG、オフラインHTML看板、Markdownレポートを出力し、Claude CodeやCodexなどのAgent Skills対応エージェントとC"
     },
     {
+      "name": "Fractal PRO [Ultimate Institutional Edition]",
+      "genre": "finance-quant",
+      "url": "https://github.com/AlphaCoreICT/Fractal-ultra-pro-",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "売買成績や予測精度を裏付ける検証条件は添付READMEでは確認できない。ライセンス表示はProprietary / MITの併記で、適用条件は不明。依存関係の詳細とインストール手順は取得範囲に含まれていない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "AlphaCoreICT/Fractal-ultra-pro-",
+      "stars": 88,
+      "forks": 25,
+      "open_issues": 1,
+      "size_kb": 254,
+      "language": "unknown",
+      "created": "2026-11-14",
+      "updated": "2026-12-07",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 12,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2133935332269945325"
+      ],
+      "fetched_at": "2026-12-23T22:42:21.198636+00:00",
+      "path": "entries/finance-quant/alphacoreict-fractal-ultra-pro.md",
+      "summary": "作者の説明では、4本足のスイープ構造、CISD、T-Spotゾーン、複数銘柄のSMTダイバージェンスを可視化する。最大4つの上位時間足を並列表示し、セッション区切りや残り時間を表示する。実際の売買執行や収益性は確認できない。"
+    },
+    {
       "name": "Stock-Picker",
       "genre": "finance-quant",
       "url": "https://github.com/cbzhang86/stock-picker",
@@ -86615,6 +87165,37 @@
       "fetched_at": "2026-12-21T12:54:38.182205+00:00",
       "path": "entries/finance-quant/cbzhang86-stock-picker.md",
       "summary": "READMEによると、A株の行情取得、短線・長線の多因子採点、専門家モデルによる再評価、K線を使ったバックテスト、T+1/T+5/T+20の結果照合を扱う。バックテストでは翌営業日始値での購入、手数料、滑り、売却税などをモデル化する。実取引の注文機能は確認できない。"
+    },
+    {
+      "name": "IFVG Ultimate+",
+      "genre": "finance-quant",
+      "url": "https://github.com/cantolab/IFVG-Ultimate-Dodgy",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はSMT跨市場背離への対応を述べるが、対象READMEではSMTを実装しなかったと明記している。 確認結果（公式READMEとの相違）: 元投稿の名称・作者はFractal Ultra Pro／AlphaCoreICT。対象READMEの名称・作者表記はIFVG Ultimate+／Canto Lab。 unverified。実用性・再現性は未確認。元投稿のFractal Ultra Pro／AlphaCoreICTとREADMEのIFVG Ultimate+／Canto Labは一致しない。READMEはSMTを実装していないと明記。作者のライセンス記述には販売禁止の要望があり、MIT表記との関係は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "cantolab/IFVG-Ultimate-Dodgy",
+      "stars": 74,
+      "forks": 32,
+      "open_issues": 0,
+      "size_kb": 20,
+      "language": "unknown",
+      "created": "2026-08-20",
+      "updated": "2026-08-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2133935328381825457"
+      ],
+      "fetched_at": "2026-12-23T22:39:09.172906+00:00",
+      "path": "entries/finance-quant/cantolab-ifvg-ultimate-dodgy.md",
+      "summary": "READMEによると、IFVG検出、方向バイアスのフィルター、高時間足の流動性スイープ検出、損切り位置の設定、建値追跡、リスクリワード比による目標投影、セッション別アラートに対応する。SMTは実装されていない。収益性を示す独立検証は確認できない。"
     },
     {
       "name": "beaapi",
@@ -86959,6 +87540,37 @@
       "summary": "公式READMEによると、離散時間系列データを扱うJuliaパッケージです。"
     },
     {
+      "name": "Pine Script v6 — Flagship Collection",
+      "genre": "finance-quant",
+      "url": "https://github.com/vantradelabs/pine-script-collection",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは不明。非リペイント性とWebhook互換性は作者の説明であり、独立検証していない。取引収益性の保証はない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "vantradelabs/pine-script-collection",
+      "stars": 32,
+      "forks": 8,
+      "open_issues": 0,
+      "size_kb": 32,
+      "language": "unknown",
+      "created": "2026-08-20",
+      "updated": "2026-08-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2134663818370572501"
+      ],
+      "fetched_at": "2026-12-23T22:39:58.227020+00:00",
+      "path": "entries/finance-quant/vantradelabs-pine-script-collection.md",
+      "summary": "適応型RSI、SMC構造分析、VWAP、出来高プロファイル、相対強度ランキング、複数時間足のSupertrendなどのソースを収録。流動性反転戦略はリスク割合による数量計算と成績表示を備えると作者は説明している。"
+    },
+    {
       "name": "pumpclaw",
       "genre": "finance-quant",
       "url": "https://github.com/chainstacklabs/pumpclaw",
@@ -87114,6 +87726,37 @@
       "summary": "連邦・州の公的扶助プログラム、税、税額控除の規則・パラメータをデータベースとして提供し、設定した世帯条件に基づく給付計算を実行する。READMEは、外部データセットを使ったマイクロシミュレーションや政策シミュレーションへの応用も可能としている。"
     },
     {
+      "name": "FTS free TradingView indicators (ICT)",
+      "genre": "finance-quant",
+      "url": "https://github.com/lchabrand/fts-ict-tradingview-indicators",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はIFVG Ultimate+と損切り・利確機能を説明するが、対象READMEはFTSの3指標を列挙し、損切りや目標の提供を明示的に否定している。 投稿が説明する損切り・利確・保本追跡・損失セットアップ非表示の機能は対象READMEで確認できない。取引成績や収益性の根拠も記載されていない。",
+      "repo": "lchabrand/fts-ict-tradingview-indicators",
+      "stars": 12,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 1085,
+      "language": "unknown",
+      "created": "2026-12-02",
+      "updated": "2026-12-02",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2133879446755229740"
+      ],
+      "fetched_at": "2026-12-23T22:42:36.827560+00:00",
+      "path": "entries/finance-quant/lchabrand-fts-ict-tradingview-indicators.md",
+      "summary": "FTS ICT ConceptsはFVG・反転FVG、流動性、構造、日次バイアスなどを描画する。FTS Breaker & Unicornは確定足でブレーカーブロックとFVGの重なりを表示する。FTS SMT Divergenceは相関する2市場の構造的スイングの乖離を描画する。売買注文、エントリー、損切り、目標、アラ"
+    },
+    {
       "name": "Tatanka Trading Free Indicators",
       "genre": "finance-quant",
       "url": "https://github.com/tatankatrading/tatanka-indicators",
@@ -87143,6 +87786,37 @@
       "fetched_at": "2026-12-23T22:11:07.310937+00:00",
       "path": "entries/finance-quant/tatankatrading-tatanka-indicators.md",
       "summary": "AMT Toolkit、TPO Profile、If/Then、1hr 21 EMA、Gap Analysisを提供。NinjaTrader専用のLevel Lines、Session・Periodic・Auto Anchored Volume Profileも収録。TPOは30分ごとの文字、POC、価値領域、ヒートマ"
+    },
+    {
+      "name": "Fusion Cipher Toolkit",
+      "genre": "finance-quant",
+      "url": "https://github.com/shahzaib-574/MarketCipherTrading",
+      "repo": "shahzaib-574/MarketCipherTrading",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はRisk Intelligence Dashboardと紹介するが、READMEの対象名称はFusion Cipher Toolkit。READMEは独自のCipher風スイートとして説明する。 元投稿の市場基準の自動選択、1～10の総合リスクスコア、30以上の取引所対応はREADMEで確認できない。ライセンスは取得済み情報では不明。TradingViewでのコンパイル・表示検証はREADMEでも未完了とされる。 GitHub APIでライセンスを確認できていません。",
+      "stars": 10,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 162,
+      "language": "Python",
+      "created": "2026-07-14",
+      "updated": "2026-07-14",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2135025910940332337"
+      ],
+      "fetched_at": "2026-12-23T22:35:44.846782+00:00",
+      "path": "entries/finance-quant/shahzaib-574-marketciphertrading.md",
+      "summary": "Pine Script v6のEMAリボン、VWAP、RSI、Stochastic RSI、資金フロー、ダイバージェンスを使った表示とアラートを提供するとREADMEは説明する。ポジションサイズや証拠金の推定用計算表、バックテスト用戦略も含む。"
     },
     {
       "name": "AlgoMaschine Kit",
@@ -87205,6 +87879,130 @@
       "fetched_at": "2026-12-23T18:29:37.076207+00:00",
       "path": "entries/finance-quant/fibalgo-free-tradingview-indicators.md",
       "summary": "Pine Script v6のインジケーター8個とライブラリ1個を提供します。READMEでは、Wyckoffの売買テストの採点、確定したスイングに基づくフィボナッチ水準、前日・前週高安の結果記録、ICTセッションの高安スイープ集計、イベント後の値動きと全バー基準値の比較などを説明しています。イベント統計は記述的な履歴"
+    },
+    {
+      "name": "ICT FVG + RSI v1.2.12",
+      "genre": "finance-quant",
+      "url": "https://github.com/Allysson-Rodrigues/tradingview-indicator",
+      "repo": "Allysson-Rodrigues/tradingview-indicator",
+      "stars": 9,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 229,
+      "language": "unknown",
+      "created": "2026-01-29",
+      "updated": "2026-09-05",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2134298962278359193"
+      ],
+      "fetched_at": "2026-12-23T22:40:54.350515+00:00",
+      "path": "entries/finance-quant/allysson-rodrigues-tradingview-indicator.md",
+      "summary": "複数時間足のFVG検出、上位足ローソク足の投影、設定したRSI閾値の価格水準投影、任意の複数時間足RSI表を表示する。上位足データは確認済み・リアルタイムのモードを選択できる。価格到達や反転を保証するものではない。実用性・再現性は未確認。"
+    },
+    {
+      "name": "ICT New York Killzone: HTF Bias + SMT Divergence + IFVG Retrace Strategy",
+      "genre": "finance-quant",
+      "url": "https://github.com/Rakeshks7/ict-ny-smt-ifvg-pine-v6",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はLuxAlgoのブラウザ・サーバー向けPineTS実行エンジンを紹介するが、対象READMEはTradingView用のICT売買戦略として説明している。 unverified。実用性・再現性は未確認。元投稿が紹介するPineTS実行エンジンと、対象READMEのTradingView用戦略は異なる。ブラウザ・サーバーでのPine Script実行機能は対象READMEでは確認できない。成績は作者報告で、拡張期間の取引は6件。手数料・スリッページの検証設定は不明。",
+      "repo": "Rakeshks7/ict-ny-smt-ifvg-pine-v6",
+      "stars": 8,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 129,
+      "language": "unknown",
+      "created": "2026-10-18",
+      "updated": "2026-10-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 12,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2134243721663467533"
+      ],
+      "fetched_at": "2026-12-23T22:41:17.099477+00:00",
+      "path": "entries/finance-quant/rakeshks7-ict-ny-smt-ifvg-pine-v6.md",
+      "summary": "READMEによると、時間帯、上位足の方向、相関銘柄とのSMTダイバージェンス、IFVGへの戻りを条件に売買をシミュレーションする。部分決済と残りのポジションのストップ調整を設定できる。"
+    },
+    {
+      "name": "Ghost Days / Proea Indicators",
+      "genre": "finance-quant",
+      "url": "https://github.com/srarr/proea-indicators",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のICT Sweep MSS FVG、Pine Script v6、未来データ切替機能は添付READMEでは確認できない。READMEはGhost Daysを説明している。READMEのMIT表記とGitHubメタデータのMPL-2.0表記に差があり、適用範囲は不明。確率や検証結果は著者の報告。",
+      "repo": "srarr/proea-indicators",
+      "stars": 6,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 29218,
+      "language": "JavaScript",
+      "created": "2026-10-27",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2134600950652584434"
+      ],
+      "fetched_at": "2026-12-23T22:40:20.778601+00:00",
+      "path": "entries/finance-quant/srarr-proea-indicators.md",
+      "summary": "過去の日中価格を使い、指定したエントリー・損切り・利確のうち、どちらの決済水準に先に到達したかを集計する。時間帯別の比較や自身の価格データの読み込みが可能と著者は説明している。"
+    },
+    {
+      "name": "ICT — Liquidity Sweep · MSS · FVG",
+      "genre": "finance-quant",
+      "url": "https://github.com/guillemustafa-ux/ict-sweep-mss-fvg",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は10指標、2スクリーナー、1戦略の合集とするが、対象READMEは単一のstrategy()プロトタイプを説明している。 投稿は13本の合集と説明しているが、対象READMEは単一の戦略プロトタイプを説明している。全スクリプトのWebhook対応や収益性は確認できない。",
+      "repo": "guillemustafa-ux/ict-sweep-mss-fvg",
+      "stars": 5,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 63,
+      "language": "unknown",
+      "created": "2026-08-20",
+      "updated": "2026-10-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 10,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2134663818370572501"
+      ],
+      "fetched_at": "2026-12-23T22:40:11.542180+00:00",
+      "path": "entries/finance-quant/guillemustafa-ux-ict-sweep-mss-fvg.md",
+      "summary": "TradingViewのPine Script v6戦略。流動性スイープ、MSS、FVGを段階的に判定し、指値エントリー、損切り、目標、日次損失ロック、時刻指定の決済をモデル化する。Webhook向けJSONアラートを出力する。注文重複防止やポジション同期は外部サーバー側の役割とされる。"
     },
     {
       "name": "OPERA: Open-Source Prediction Evaluation and Real-Time Analysis",
@@ -87300,6 +88098,37 @@
       "fetched_at": "2026-12-22T00:19:52.599515+00:00",
       "path": "entries/finance-quant/drunktrader-polycrab.md",
       "summary": "公式READMEによると、PolygonのOrderFilled取り込みとGammaの市場メタデータ参照、条件フィルター、割合・固定・適応型の注文サイズ設定、エクスポージャー上限、サーキットブレーカーを備える。注文は既定でシミュレーションされ、明示的に有効化するとEIP-712／L2認証を用いたCLOB注文を送信する。"
+    },
+    {
+      "name": "Risk Intelligence Dashboard",
+      "genre": "finance-quant",
+      "url": "https://github.com/SchoenTom/tradingview-beta-calculator",
+      "repo": "SchoenTom/tradingview-beta-calculator",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はStock SDKをJavaScript/TypeScript製と説明しているが、対象READMEはRisk Intelligence DashboardをPine Script v6として示している。 投稿のJavaScript/TypeScript製Stock SDKという説明と、READMEのPine Script v6という記載が一致しない。113個のMCPツール、ブラウザー用SDK、Claude/Codex連携はREADMEでは確認できない。金融指標の実用性・再現性は未確認。",
+      "stars": 3,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 63,
+      "language": "unknown",
+      "created": "2026-01-23",
+      "updated": "2026-02-09",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2135177959279587404"
+      ],
+      "fetched_at": "2026-12-23T22:34:07.523366+00:00",
+      "path": "entries/finance-quant/schoentom-tradingview-beta-calculator.md",
+      "summary": "READMEによると、TradingView上でベータ、相関、Sharpe、Sortino、最大ドローダウンなどを表示する。5指標を重み付けして1〜10のリスクスコアを算出し、市場に応じたベンチマークを自動選択する設計。将来の損益やリスクを保証するものではない。"
     },
     {
       "name": "Staggered-Combination MIDAS",
@@ -93779,6 +94608,24 @@
       "fetched_at": "2026-12-21T14:47:51Z",
       "path": "models/image-gen/ideogram-ai-ideogram-4.6-dev.md",
       "summary": "[公式モデルカード](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)によると、文章からの画像生成、参照画像を使った編集、複数画像の要素の合成に対応。編集結果を次の参照画像にして連続編集できる。非編集部分の維持を目指すが、完全な保持は保証されない。"
+    },
+    {
+      "name": "Ideogram 4.6 Dev を ComfyUI で使う解説動画、同じ画像を20回・50回続けて直す比較とワークフローの組み方",
+      "genre": "image-gen",
+      "url": "https://vfx-desk.com/articles/bili-bv1j9utzfehu",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事の比較画像にあるずれ0という表示は測定方法を確認できない。動画側が述べる編集3秒・GGUF版8GBの動作条件は未確認。Snapback ノードの配布元も記事では特定されていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135169415419412731"
+      ],
+      "fetched_at": "2026-12-23T22:32:06.736132+00:00",
+      "path": "articles/2026-12-17-author-ideogram-4.6-dev-comfyui-20-50.md"
     },
     {
       "name": "Ideogram 4.6 Restore LoRA (v1)",
@@ -109257,6 +110104,37 @@
       "summary": "公式READMEは、Claude Codeなどの対応エージェントや互換APIクライアントをローカルゲートウェイに接続し、プロバイダー、モデル、ルーティング規則を一元管理できると説明している。リトライ、認証情報プール、キーのローテーション、フォールバックモデル、リクエストログなども機能として挙げている。これらはREADM"
     },
     {
+      "name": "Laya",
+      "genre": "model-serving",
+      "url": "https://github.com/NandhaKishorM/laya",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の33msという速度は測定環境が提示されたREADMEの該当記述では不明。投稿のRouterによる呼び出し手順は確認できず、READMEのAgent APIを掲載する。",
+      "repo": "NandhaKishorM/laya",
+      "stars": 36495,
+      "forks": 3269,
+      "open_issues": 116,
+      "size_kb": 27435,
+      "language": "Python",
+      "created": "2026-09-18",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/HongKongAbcd/status/2135167523528253898"
+      ],
+      "fetched_at": "2026-12-23T22:32:25.898527+00:00",
+      "path": "entries/model-serving/nandhakishorm-laya.md",
+      "summary": "READMEによると、文章などを選択肢に分類し、回答、確率、予測集合、保留フラグ、振り分け先を返す。画像・音声・動画も扱うと説明されている。"
+    },
+    {
       "name": "Unlimited OCR 2",
       "genre": "model-serving",
       "url": "https://github.com/baidu/Unlimited-OCR",
@@ -119334,6 +120212,54 @@
       "signup_required": false,
       "path": "models/model-serving/higa2515-qwen3-8-27b-qsa-gguf.md",
       "summary": "**Qwen3.8-27B に QSA（Qwen Sparse Attention）を後付けしたモデルの Q8_0 GGUF**。公式の Qwen4 系で使われる疎注意の仕組みを、先に 27B へ移植したもの。"
+    },
+    {
+      "name": "Qwen3.8-27B-DSpine-b16-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/aj9o9/Qwen3.8-27B-DSpine-b16-GGUF",
+      "model": "aj9o9/Qwen3.8-27B-DSpine-b16-GGUF",
+      "license": "apache-2.0",
+      "downloads": 19581,
+      "likes": 64,
+      "created": "2026-11-08",
+      "updated": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122979006521672048"
+      ],
+      "fetched_at": "2026-12-23T22:30:40Z",
+      "path": "models/model-serving/aj9o9-qwen3.8-27b-dspine-b16-gguf.md",
+      "summary": "Qwen3.8-27B向けのDSpineドラフトモデルをllama.cppで利用するためのGGUF変換版。配布者によれば、対象モデルの5層の隠れ状態を利用して16トークンの候補を並列生成する。対象モデルのGGUFは別途必要。"
+    },
+    {
+      "name": "Qwen3.8-27B-DSpine-b16-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/generalinference/Qwen3.8-27B-DSpine-b16-GGUF",
+      "model": "generalinference/Qwen3.8-27B-DSpine-b16-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードのSGLang利用例とベンチマークは、配布GGUFを用いた実行結果であることを確認できない。llama.cppのDSpine対応PR #31941は確認時点でOpen。標準リリースでの対応は未確認。日本語の入力・出力性能は不明。",
+      "downloads": 252,
+      "likes": 0,
+      "created": "2026-11-09",
+      "updated": "2026-11-09",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122979006521672048"
+      ],
+      "fetched_at": "2026-12-23T22:30:18Z",
+      "path": "models/model-serving/generalinference-qwen3.8-27b-dspine-b16-gguf.md",
+      "summary": "Qwen3.8-27B向けの投機的デコード用ドラフトモデル。モデルカードによると、5層のネットワークで16トークンのブロックを並列生成し、各層で隣接位置に先行位置の特徴を渡す。単独のチャットモデルとしての利用は想定されていない。"
     },
     {
       "name": "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF",
@@ -139895,6 +140821,37 @@
       "summary": "READMEは、Shodanの検索、IP情報の高速・一括照会、リアルタイムのストリーミングAPI、ネットワークアラート管理、Exploit検索API、データの一括ダウンロード、Shodan DNS DBのドメイン情報参照、およびコマンドラインインターフェースを機能として挙げている。これらはREADMEの説明であり、独立"
     },
     {
+      "name": "Writing Guide",
+      "genre": "other",
+      "url": "https://github.com/zlab-princeton-internal/writing-guide",
+      "repo": "zlab-princeton-internal/writing-guide",
+      "stars": 3490,
+      "forks": 291,
+      "open_issues": 0,
+      "size_kb": 42,
+      "language": "unknown",
+      "created": "2026-04-05",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "CC-BY-4.0",
+      "commits_30d": 24,
+      "commits_90d": 24,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Ryrenz/status/2133866131513389156"
+      ],
+      "fetched_at": "2026-12-23T22:50:51.008246+00:00",
+      "path": "entries/other/zlab-princeton-internal-writing-guide.md",
+      "summary": "研究論文の貢献の明示、導入の構成、実験の位置付け、限界の記述、文章の簡潔化をチェックできる。各段落を一文で要約できるか確認し、難しければ分割するなどの指針を収録。"
+    },
+    {
       "name": "书童 Pagekin（旧称 AI Novel Writer）",
       "genre": "other",
       "url": "https://github.com/EthanYoQ/Pagekin",
@@ -145666,6 +146623,37 @@
       "fetched_at": "2026-11-22T13:14:38.117173+00:00",
       "path": "entries/other/woniuniuniu-dsh-media-desk.md",
       "summary": "DeepSeek Harnessのサイドバーで使うコンテンツ制作ワークスペース。アイデアから口播スクリプト、タイトル、動画カバー、挿絵、6コマ分镜を作成し、会話で編集できます。コンテンツの予定管理、投稿後のデータ振り返り、スタイル設定にも対応するとREADMEは説明しています。画像生成には対応する画像APIまたはDee"
+    },
+    {
+      "name": "openblack",
+      "genre": "other",
+      "url": "https://github.com/openblack/openblack",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "原作ゲームの資産が必要。実験的ビルドは起動に独自パッチが必要な場合がある。",
+      "repo": "openblack/openblack",
+      "stars": 1630,
+      "forks": 106,
+      "open_issues": 116,
+      "size_kb": 11422,
+      "language": "C++",
+      "created": "2018-01-15",
+      "updated": "2026-12-01",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 64,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2123015868812833124"
+      ],
+      "fetched_at": "2026-12-23T22:39:10.883511+00:00",
+      "path": "entries/other/openblack-openblack.md",
+      "summary": "Black & White（2001）のゲームエンジンを現代的なC++で再実装する。OpenGLとVulkanの描画に対応。Linux、Windows、macOS向けのビルドへのリンクがある。原作ゲームの資産が必要。"
     },
     {
       "name": "ComfyUI Workflow Templates",
@@ -190550,6 +191538,24 @@
       ],
       "fetched_at": "2026-12-22T22:12:32.778682+00:00",
       "path": "articles/2026-11-17-author-comfyui-1080p.md"
+    },
+    {
+      "name": "ComfyUIノード LTX Fast DiffVAE の導入・設定と検証情報",
+      "genre": "video-gen",
+      "url": "https://vfx-desk.com/articles/comfyui-ltx-fast-diffvae",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の速度約2倍、VRAMピーク最大約40%減、出力99.98%一致という数値はREADMEの報告。GPU・解像度・フレーム数や一致率の算出方法は確認できず、他環境で同じ結果が得られるかは不明。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135255626758676821"
+      ],
+      "fetched_at": "2026-12-23T22:30:38.770954+00:00",
+      "path": "articles/2026-12-18-author-comfyui-ltx-fast-diffvae.md"
     },
     {
       "name": "Crafty Studio",
