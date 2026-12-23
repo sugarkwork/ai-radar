@@ -23,6 +23,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: zephel01_vc の投稿](https://x.com/zephel01_vc/status/2135345316857774236)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: zapabob_ouj の投稿](https://x.com/zapabob_ouj/status/2135560726916059587)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF>。
 - [X: yymhxie の投稿](https://x.com/yymhxie/status/2122886037953515739)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: yuzokoshiro の投稿](https://x.com/yuzokoshiro/status/2135016670578258316)
@@ -972,6 +974,12 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ranvncvlvs_ の投稿](https://x.com/ranvncvlvs_/status/2135397457605325001)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2135718313539817618)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/inclusionAI/Agent-Venus-35BA3B>。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2135707493254709394)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2135699446784766342)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2135472947234299932)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2135425634520510903)
@@ -1150,6 +1158,10 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: naka_1717 の投稿](https://x.com/naka_1717/status/2122877164031029749)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2135714322483695820)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/DeepMorito/status/2135669994877079628>。
+- [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2135704678247911524)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2135393452938633582)
   - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/Avenoxai/status/2135303038168686971>。
 - [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2135379945648230714)
@@ -1451,6 +1463,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: leopardracer の投稿](https://x.com/leopardracer/status/2133968386845487228)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2135717491582312889)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2135301034277028091)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2122916161839038862)
@@ -1460,6 +1474,9 @@
 - [X: lemomo_ai の投稿](https://x.com/lemomo_ai/status/2122621621030805970)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: legeling567 の投稿](https://x.com/legeling567/status/2135377153273352451)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: leaf_sanren の投稿](https://x.com/leaf_sanren/status/2135728087769989421)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: leaf_sanren の投稿](https://x.com/leaf_sanren/status/2133887422966669654)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -1689,6 +1706,7 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: hey_Jessicaai の投稿](https://x.com/hey_Jessicaai/status/2122898020673147123)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 掲載先URLの正常なHTTP応答を確認できませんでした。 確認できた対象種別: 外部サイト。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: haruka_apps の投稿](https://x.com/haruka_apps/status/2135295803988295762)
@@ -3190,6 +3208,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2133883726496965057)
   - 元画像を確認できず、画像内の内容は未検証です。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122921491562213666)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122906392076140676)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122891292904759451)
@@ -4102,6 +4122,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Chenfacai0 の投稿](https://x.com/Chenfacai0/status/2133911658971988353)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: ChenMing07 の投稿](https://x.com/ChenMing07/status/2135703109552972136)
+  - 元画像を確認できず、画像内の内容は未検証です。
 - [X: ChantoziQ の投稿](https://x.com/ChantoziQ/status/2122675234289733984)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
