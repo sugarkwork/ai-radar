@@ -1,5 +1,5 @@
 {
-  "count": 6858,
+  "count": 6862,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6255,6 +6255,37 @@
       "fetched_at": "2026-11-28T11:28:01.217020+00:00",
       "path": "entries/3d-motion/jaredrhod-barehands.md",
       "summary": "READMEによると、Webカメラで手を追跡し、画面上のノート、画像、3Dモデルをカードとしてジェスチャー操作する。ピンチで開閉・移動、両手で拡大縮小、フリックで投げる、2本指のドラッグで3Dモデルの分解表示を操作する。AIを接続すると、状態表示やカード提示を連携できる。"
+    },
+    {
+      "name": "Adversarial Skill Embeddings (ASE)",
+      "genre": "3d-motion",
+      "url": "https://github.com/nv-tlabs/ASE",
+      "repo": "nv-tlabs/ASE",
+      "license": "unknown",
+      "stars": 1132,
+      "language": "Python",
+      "created": "2022-04-25",
+      "updated": "2025-12-07",
+      "forks": 152,
+      "open_issues": 43,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 148901,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはこのコードベースをdeprecatedと明記し、より新しい実装としてMimicKitを案内している。README記載の手順・実行条件は独立検証していない。付属モーションデータは非商用利用に限定される。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135699444620267581"
+      ],
+      "fetched_at": "2026-12-23T19:34:40.712825+00:00",
+      "path": "entries/3d-motion/nv-tlabs-ase.md",
+      "summary": "公式READMEは、モーションデータセットを模倣するASE低レベルコントローラの学習と、それを利用したHeading・Reach・Location・Strike各タスク向け高レベルコントローラの学習・テスト手順を掲載している。READMEではコードベースをdeprecatedとし、より新しく使いやすい実装としてMimi"
     },
     {
       "name": "Splatter Image",
@@ -43100,6 +43131,22 @@
       "path": "articles/2026-12-16-author-learn-to-think-with-ai-stanford-opens-lectures-from-its-new-ai-course-to-everyon.md"
     },
     {
+      "name": "Learning Skeletal Articulations with Neural Blend Shapes",
+      "genre": "article",
+      "url": "https://peizhuoli.github.io/neural-blend-shapes/",
+      "published": "2021-08-01",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135707005071618092"
+      ],
+      "fetched_at": "2026-12-23T19:32:46.169773+00:00",
+      "path": "articles/2021-08-01-author-learning-skeletal-articulations-with-neural-blend-shapes.md"
+    },
+    {
       "name": "LibVNCServer の Tight エンコーダーにおけるヒープ破壊",
       "genre": "article",
       "url": "https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4",
@@ -55535,6 +55582,24 @@
       "path": "articles/2026-10-19-author-knowledge-tracing.md"
     },
     {
+      "name": "蒸気機関車の3Dシーンを4つのAIワークフローで比較",
+      "genre": "article",
+      "url": "https://x.com/Lummox_eth/status/2119364713930690712",
+      "published": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。費用・所要時間・見た目の評価はいずれも作者の報告で、独立に再現・実測されていない。投稿には比較手順、実行条件、費用の算出方法が示されていないため、結果を他の環境に一般化できるかは不明。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2135737741937963422"
+      ],
+      "fetched_at": "2026-12-23T19:19:35.821726+00:00",
+      "path": "articles/2026-11-08-author-3d-4-ai.md"
+    },
+    {
       "name": "被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统",
       "genre": "article",
       "url": "https://x.com/i/article/2121892496200343552",
@@ -64465,6 +64530,37 @@
       "fetched_at": "2026-12-21T11:22:12.220912+00:00",
       "path": "entries/coding-agent/daymade-claude-code-skills.md",
       "summary": "READMEによると、開発・調査・コンテンツ制作などのClaude Code向けスキルを提供する。skill-creatorはスキルの作成、検証、配布用パッケージ化を支援する。文書処理などは複数スキルをまとめたプラグインとして導入できる。"
+    },
+    {
+      "name": "Skyfall",
+      "genre": "coding-agent",
+      "url": "https://github.com/PycKamil/skyfall",
+      "repo": "PycKamil/skyfall",
+      "license": "MIT",
+      "stars": 1566,
+      "language": "Swift",
+      "created": "2026-12-19",
+      "updated": "2026-12-23",
+      "forks": 96,
+      "open_issues": 32,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 22943,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではalphaソフトウェアとされ、LiteRT-LMのnightly buildとApple Core AI supportを使用すると説明されています。誤操作や破壊的変更の可能性も記載されています。ここでは実機での動作や再現性を確認していません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Ryrenz/status/2135762393573548142"
+      ],
+      "fetched_at": "2026-12-23T19:34:00.649696+00:00",
+      "path": "entries/coding-agent/pyckamil-skyfall.md",
+      "summary": "macOSのメニューバーからテキストまたは音声で依頼し、画面を読み取って操作を計画するコンピューター操作エージェントです。操作前に確認を求め、画面を再確認しながら次の手順を計画するとREADMEは説明しています。推論は端末内で実行し、ホスト型モデルAPIを使わない設計とされています。"
     },
     {
       "name": "pi-gui",
