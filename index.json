@@ -1,5 +1,5 @@
 {
-  "count": 6792,
+  "count": 6797,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -135124,6 +135124,37 @@
       "summary": "READMEによると、WireGuardサーバーの自動構築、Windows・macOS・iOS・Android向け設定の生成、QRコード表示、ユーザー管理に対応する。sysctl設定の最適化とIPv4・IPv6の併用も説明されている。"
     },
     {
+      "name": "WebGAL",
+      "genre": "other",
+      "url": "https://github.com/OpenWebGAL/WebGAL",
+      "repo": "OpenWebGAL/WebGAL",
+      "license": "MPL-2.0",
+      "stars": 4077,
+      "language": "TypeScript",
+      "created": "2021-09-16",
+      "updated": "2026-12-22",
+      "forks": 378,
+      "open_issues": 139,
+      "commits_30d": 33,
+      "commit_cadence": "daily",
+      "commits_90d": 92,
+      "size_kb": 234946,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122932817541931055"
+      ],
+      "fetched_at": "2026-12-23T15:01:16.832385+00:00",
+      "path": "entries/other/openwebgal-webgal.md",
+      "summary": "公式READMEは、WebGALスクリプトまたは可視化エディターを使ってビジュアルノベルを制作できると説明しています。オンラインデモ、ゲーム例、開発ドキュメント、可視化エディターのダウンロード先が案内されています。VS Code用プラグインでスクリプトの構文ハイライトを有効にでき、Pixi.jsでゲームにカスタム効果を"
+    },
+    {
       "name": "GNM",
       "genre": "other",
       "url": "https://github.com/google/GNM",
@@ -141117,6 +141148,37 @@
       "fetched_at": "2026-12-22T23:33:31.252806+00:00",
       "path": "entries/other/pollen-robotics-reachy_mini.md",
       "summary": "公式READMEでは、Reachy MiniをハッカーやAI開発者向けのオープンソースロボットとして紹介し、Python SDKによる制御、JavaScript SDKからWebRTC経由でロボットを動かすWebアプリ、MuJoCoでのシミュレーションを案内しています。README掲載のPython例は、頭部の姿勢を指"
+    },
+    {
+      "name": "Smart Turn v3.2",
+      "genre": "other",
+      "url": "https://github.com/pipecat-ai/smart-turn",
+      "repo": "pipecat-ai/smart-turn",
+      "language": "Python",
+      "archived": false,
+      "stars": 1733,
+      "forks": 117,
+      "open_issues": 24,
+      "size_kb": 354,
+      "created": "2025-03-05",
+      "updated": "2026-11-09",
+      "license": "BSD-2-Clause",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135647216337604935"
+      ],
+      "fetched_at": "2026-12-23T14:52:59.774585+00:00",
+      "path": "entries/other/pipecat-ai-smart-turn.md",
+      "summary": "16 kHz・モノラルPCM音声を入力し、発話の文法・調子・ペースなどを手がかりに、音声エージェントが応答するタイミングを判定するモデル。READMEでは23言語対応、CPU向けint8量子化版（8 MB）とGPU向けfp32版（32 MB）を案内している。音声認識や音声合成を含む対話システム全体ではなく、ターン判定用"
     },
     {
       "name": "Google Pro Helper",
@@ -155431,6 +155493,35 @@
       "summary": "READMEによると、ブラウザー内でモデルを実行するほか、OpenAI互換APIやOllamaへ接続して利用できる。テキスト・画像・音声の生成、会話の分岐、Markdown・LaTeX・Mermaidの表示などを掲げている。プライバシー重視・ローカル優先という説明もREADME上の作者の主張であり、独立した実機検証では"
     },
     {
+      "name": "cli-kit",
+      "genre": "other",
+      "url": "https://github.com/benjilx/cli-kit",
+      "repo": "benjilx/cli-kit",
+      "license": "MIT",
+      "stars": 50,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 52394,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135635670484021518"
+      ],
+      "fetched_at": "2026-12-23T14:55:34.741274+00:00",
+      "path": "entries/other/benjilx-cli-kit.md",
+      "summary": "公式READMEによると、入力された文字だけで端末向けの進捗表示24種とエージェント向けスピナー23種を表示できる。Python（tqdmあり・なし）、Node.js、Plop 3/4、Shellでの使用例が掲載されている。"
+    },
+    {
       "name": "Terrace Lab",
       "genre": "other",
       "url": "https://github.com/XiaoQiGe7/godot-lowpoly-terrain",
@@ -156238,6 +156329,37 @@
       "fetched_at": "2026-11-19T19:14:26.546280+00:00",
       "path": "entries/other/somarkai-somarkdown.md",
       "summary": "MarkdownソースをHTML文字列へ変換するコンパイラ。CommonMark互換をうたい、数式（KaTeX、mhchem）、SMILES化学構造（SmilesDrawer）、コードブロックの強調表示（highlight.js）、目次生成、画像表示、図表キャプションに対応するとREADMEに記載。ブラウザーとNode"
+    },
+    {
+      "name": "AstrobotanyJS",
+      "genre": "other",
+      "url": "https://github.com/AdamJSturrock/AstrobotanyJS",
+      "repo": "AdamJSturrock/AstrobotanyJS",
+      "license": "MIT",
+      "language": "JavaScript",
+      "created": "2026-12-17",
+      "updated": "2026-12-23",
+      "stars": 32,
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 44537,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはAPIが0.1より前に変更される可能性がある早期版と説明しています。記載された機能の実用性・再現性は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135649775190253672"
+      ],
+      "fetched_at": "2026-12-23T14:56:16.545403+00:00",
+      "path": "entries/other/adamjsturrock-astrobotanyjs.md",
+      "summary": "公式READMEでは、seedから植物の形状・色・動きを生成するthree.js向けプロジェクトと説明されています。Studioでは植物の生成・編集、植物群の比較、惑星設定、3Dリグやコライダーのプレビュー、GLB/glTF、FBX、OBJ、USDZなどの書き出しを案内しています。これらはREADMEに記載された機能で"
     },
     {
       "name": "apkscope",
@@ -159232,6 +159354,35 @@
       "fetched_at": "2026-12-19T10:08:27.020272+00:00",
       "path": "entries/other/nimadez-voxel-builder.md",
       "summary": "公式READMEでは、terrain/cube/sphereなどの生成、対称描画・塗装、モデル・画像・テキストのボクセル化、GPU path tracerによるレンダリングを機能として挙げている。ボクセルを編集可能なメッシュにベイクし、書き出したGLBをボクセルへ戻す機能も記載。JSONおよびMagicaVoxel V"
+    },
+    {
+      "name": "browser-remote-desktop",
+      "genre": "other",
+      "url": "https://github.com/uma0v0/browser-remote-desktop",
+      "repo": "uma0v0/browser-remote-desktop",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 173,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135632725629620291"
+      ],
+      "fetched_at": "2026-12-23T14:59:22.202561+00:00",
+      "path": "entries/other/uma0v0-browser-remote-desktop.md",
+      "summary": "公式READMEによると、Windows PCの画面をChromeやiPad・iPhoneのSafariなどで表示し、マウス・キーボード・タッチで操作できます。複数モニターの切り替え、PC音声の再生、画質と15/30/60fpsの切り替え、日本語入力、任意の4桁PIN、Tailscale経由のHTTPS接続に対応すると"
     },
     {
       "name": "gavel",
