@@ -1,5 +1,5 @@
 {
-  "count": 6374,
+  "count": 6381,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37980,6 +37980,24 @@
       "path": "articles/2026-12-20-author-ikea-singapore-customer-data-exposure-involving-yotpo.md"
     },
     {
+      "name": "INTELLECT-5-mini：自动化预训练研究",
+      "genre": "article",
+      "url": "https://www.primeintellect.ai/pretraining",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "主要な学習規模・goodput・性能比較はPrime Intellectによる報告で、この記事だけでは独立に検証されていない。約83倍は記事中の推定比較値であり、学習条件や評価方法、計算量推定に依存する。記事はモデルと詳細技術報告を今後共有する予定としている。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135473187899211991"
+      ],
+      "fetched_at": "2026-12-23T06:04:52.239198+00:00",
+      "path": "articles/2026-12-22-author-intellect-5-mini.md"
+    },
+    {
       "name": "IT之家：ChatGPT SkydiveのWindows対応と期間限定トライアル",
       "genre": "article",
       "url": "https://www.ithome.com/1/044/391.htm",
@@ -40504,6 +40522,24 @@
       "path": "articles/2026-11-09-author-microsoft-gpu-ai.md"
     },
     {
+      "name": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
+      "genre": "article",
+      "url": "https://www.minimax.io/blog/eda-chip-design",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内のベンチマーク成績、処理時間、FPGA検証、電力効率などはMiniMax側の報告で、独立実測や再現性は確認していない。本文が説明する適用範囲・制約も併記する。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135378331260665894"
+      ],
+      "fetched_at": "2026-12-23T06:16:52.840978+00:00",
+      "path": "articles/2026-12-22-author-minimax-forms-strategic-partnerships-with-four-leading-eda-companies-to-advance.md"
+    },
+    {
       "name": "MiniMax H3 Character Swap Preprocessor Map Fro 0.99 の使い方",
       "genre": "article",
       "url": "https://huggingface.co/Alissonerdx/Minimax-H3-ComfyUI/blob/main/docs/character-swap-preprocessor-map.md",
@@ -40643,6 +40679,24 @@
       ],
       "fetched_at": "2026-12-22T19:33:37.570608+00:00",
       "path": "articles/2026-12-21-author-mistral-ai-introduces-voxtral-3.1-multilingual-transcription-and-speech-models.md"
+    },
+    {
+      "name": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "genre": "article",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はMistralによる発表・説明。WebGPU可視化の具体的な構築手順、コード、環境条件は記事に記載されておらず、実用性と再現性は未確認。モデルの性能・費用・効果に関する記述も独立に検証していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135442395995291945"
+      ],
+      "fetched_at": "2026-12-23T06:09:36.457720+00:00",
+      "path": "articles/2026-12-22-author-mistral-discovery-frontier-ai-in-the-hands-of-scientists.md"
     },
     {
       "name": "Mistral Multimodal Embed（Clipstral）",
@@ -43750,6 +43804,24 @@
       "path": "articles/2026-12-20-author-sns.md"
     },
     {
+      "name": "SSE: A Parameter-Efficient Training Recipe for Static Retrieval Embeddings",
+      "genre": "article",
+      "url": "https://doi.org/10.63211/j.p.26.204501",
+      "published": "2026-10-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "学習設定と評価結果は著者が論文で報告した内容で、ここでは独立した再現・実機検証を確認していません。掲載ページの利用条件は閲覧・ダウンロードに限られ、再配布は禁止と記載されています。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/peony__snow/status/2135340753354428605"
+      ],
+      "fetched_at": "2026-12-23T06:17:22.304154+00:00",
+      "path": "articles/2026-10-20-author-sse-a-parameter-efficient-training-recipe-for-static-retrieval-embeddings.md"
+    },
+    {
       "name": "Sage-A1.5: From Long-Horizon Execution to Scientific Exploration with Capability Composition",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.28578",
@@ -43980,6 +44052,24 @@
       ],
       "fetched_at": "2026-12-22T14:31:58.331360+00:00",
       "path": "articles/2026-12-16-author-scenecompiler-build-less-see-better-for-token-efficient-spatial-reasoning-over-v.md"
+    },
+    {
+      "name": "Scoop: Inside Anthropic's \"meaningless\" pause",
+      "genre": "article",
+      "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Anthropicの研究継続や開発加速に関する評価は、Axiosが取材した匿名の業界関係者や記事内で紹介された人物の主張です。記事中に独立検証の方法や根拠データは示されていません。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135453323088331179"
+      ],
+      "fetched_at": "2026-12-23T06:05:51.372777+00:00",
+      "path": "articles/2026-12-22-author-scoop-inside-anthropic-s-meaningless-pause.md"
     },
     {
       "name": "Scriptnotes Ep. 239: What is good writing? — Transcript",
@@ -103197,6 +103287,37 @@
       "fetched_at": "2026-12-03T08:18:21.746464+00:00",
       "path": "entries/model-serving/stepfun-ai-step-5-preview.md",
       "summary": "Step 5 Preview は、テキストと画像を入力し、テキストを出力するモデルとして記載されている。長いコンテキストを使った推論やツール利用、コードベースをまたぐソフトウェア開発、文書・図表・画像・動画の分析などがREADMEで説明されている。動画入力は紹介文に記載がある一方、仕様表の入力欄にはテキストと画像のみ記"
+    },
+    {
+      "name": "UltraFast Embodied",
+      "genre": "model-serving",
+      "url": "https://github.com/ultrafast-embodied/ultrafast-embodied",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿のLento「神经网络负载提速3.56×」は、READMEのRUA/Lento評価で示された平均action gapの2.05×と異なる。投稿値とREADME値の指標・評価条件の対応は確認できない。 投稿のLento「神经网络负载提速3.56×」は、公式READMEの8×A800・LIBERO-10評価における平均action gapの2.05×と異なる。指標・条件が一致するか確認できないため、投稿値は採用せず、READMEの測定内容として記載する。投稿にある自動調整の所要時間やPersistent Runtime等の説明は、添付READMEでは確認できない。",
+      "repo": "ultrafast-embodied/ultrafast-embodied",
+      "stars": 98,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 20929,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135395822925987902"
+      ],
+      "fetched_at": "2026-12-23T06:16:25.472089+00:00",
+      "path": "entries/model-serving/ultrafast-embodied-ultrafast-embodied.md",
+      "summary": "公式READMEによると、VLAは単一のRTX 4090またはRTX 5090でGR00T N1.7のvision-language-action推論を実行し、カメラ画像・ロボット状態・言語指示からアクション系列を生成する。RUAは8基のA800 80 GB GPUでLento 1.0を実行する。README掲載の評価"
     },
     {
       "name": "freeweights",
@@ -162569,6 +162690,37 @@
       "fetched_at": "2026-12-22T05:58:24.579269+00:00",
       "path": "entries/tts-audio/egotv-open-cascade.md",
       "summary": "LiveKitを使った音声対話パイプラインを構成し、音声認識、応答生成、音声合成を接続する。READMEはローカル実行と、音声・モデル・LiveKitのホスト型サービスへの切り替えを説明している。"
+    },
+    {
+      "name": "Overtone",
+      "genre": "tts-audio",
+      "url": "https://github.com/fakerybakery/overtone",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実験的リリースで、出力に聞き取れるアーティファクトが残る場合があると記載。投稿の「20 million parameters」はREADMEのsmallモデルの18.7Mと一致せず、READMEではsmallの速度をMPS FP16で約4.2倍リアルタイムと記載している。投稿の「laptop」条件や一般的な実機性能は確認できない。",
+      "repo": "fakerybakery/overtone",
+      "stars": 145,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 6998,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/DidoofficialM/status/2135437646742859804"
+      ],
+      "fetched_at": "2026-12-23T06:18:09.916326+00:00",
+      "path": "entries/tts-audio/fakerybakery-overtone.md",
+      "summary": "READMEによると、低ビットレートMP3、AAC、Ogg Vorbis、Opus、ローパス処理されたステレオ音声を、2ステップで48 kHz帯域へ復元する。baseモデルは30.8Mパラメータ、smallモデルは18.7M。READMEにはsmallのMPS FP16速度が約4.2倍リアルタイムとある。"
     },
     {
       "name": "Fish Realtime",
