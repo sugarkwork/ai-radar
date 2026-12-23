@@ -1,5 +1,5 @@
 {
-  "count": 6759,
+  "count": 6769,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7856,6 +7856,37 @@
       "fetched_at": "2026-12-17T05:27:03.724725+00:00",
       "path": "entries/3d-motion/pengx17-live2d-forge.md",
       "summary": "READMEによると、キャラクター画像1枚からK2D2形式のWebGPU Live2Dアバターを作成する。画像の前処理、レイヤー生成、バンドルのコンパイル、7項目の検証、WebGPUステージでの確認・公開に対応する。"
+    },
+    {
+      "name": "Blender to Web",
+      "genre": "3d-motion",
+      "url": "https://github.com/cth9191/blender-to-web",
+      "repo": "cth9191/blender-to-web",
+      "stars": 505,
+      "forks": 68,
+      "open_issues": 1,
+      "size_kb": 26970,
+      "language": "Python",
+      "created": "2026-09-12",
+      "updated": "2026-12-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134013077418844620"
+      ],
+      "fetched_at": "2026-12-23T12:53:13.133849+00:00",
+      "path": "entries/3d-motion/cth9191-blender-to-web.md",
+      "summary": "Blenderでの分担モデリングと、モデルをWeb向けに変換する2つのエージェントスキルを提供する。Web変換では形状の削減、材質のベイク、メッシュ圧縮、ページ用マニフェスト生成を扱う。"
     },
     {
       "name": "ISS Mimic",
@@ -30507,6 +30538,37 @@
       "summary": "Claude Code、Codex、Cursor、Gemini CLIなどのエージェント向けに、マーケティング調査・戦略策定・施策作成を行う29の専門CMOスキルと制御用の/start-hereを提供する。READMEではWeb検索、JavaScript描画ページの読み取り、SEOデータ取得、複数ソーシャルプラットフォ"
     },
     {
+      "name": "Studio C",
+      "genre": "agent-framework",
+      "url": "https://github.com/HeyChengC/studioc",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはMITと表示するが、取得済みGitHubメタデータのライセンス識別値はunknown。音声・画像生成などの外部サービスの利用条件や料金はREADMEだけでは確定できない。合規チェックはプラットフォームの正式審査を保証しない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "HeyChengC/studioc",
+      "stars": 9,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 58807,
+      "language": "HTML",
+      "created": "2026-12-12",
+      "updated": "2026-12-20",
+      "archived": false,
+      "commits_30d": 89,
+      "commits_90d": 89,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135678320083894572"
+      ],
+      "fetched_at": "2026-12-23T13:02:37.831661+00:00",
+      "path": "entries/agent-framework/heychengc-studioc.md",
+      "summary": "企画、台本、音声、素材、編集、表紙、合規チェック、公開準備の8工程を管理する。逐字タイムラインと素材の出典・許諾台帳を工程間で共有し、問題がある工程へ差し戻す設計。READMEによれば、progress.htmlで進捗や成果物を確認できる。公開準備では対応先のフォーム入力を支援し、公開操作は本人が行う。"
+    },
+    {
       "name": "ArcDirector",
       "genre": "agent-framework",
       "url": "https://github.com/danielsig/ArcDirector",
@@ -50834,6 +50896,22 @@
       "path": "articles/2026-11-16-author-windows-11-is-collecting-data-on-which-coding-agents-and-developer-tools-you-use.md"
     },
     {
+      "name": "Windows Sandboxes: a window into the software that powers the world",
+      "genre": "article",
+      "url": "https://modal.com/blog/windows-sandboxes-available-beta",
+      "published": "2026-12-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/OLDPANN/status/2135674225692467227"
+      ],
+      "fetched_at": "2026-12-23T13:03:05.350641+00:00",
+      "path": "articles/2026-12-14-author-windows-sandboxes-a-window-into-the-software-that-powers-the-world.md"
+    },
+    {
       "name": "WordPressの脆弱性は1日36件の更新——AIでサイトを作れる今、新しくWordPressを選ぶ理由はあるのか",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-08-wordpress-zeijakusei-ai-jidai-erabu-riyu.html",
@@ -50942,6 +51020,24 @@
       ],
       "fetched_at": "2026-12-22T22:20:50.949743+00:00",
       "path": "articles/2026-12-16-author-worth-noticing-14.md"
+    },
+    {
+      "name": "X API：トレンド取得レスポンスの地点情報",
+      "genre": "article",
+      "url": "https://docs.x.com/changelog#nov-17-2026",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿は11/18 8:34公開と記載しているが、公式変更履歴の該当項目は2026-11-17と表示されている。時刻とタイムゾーンは確認できない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/yabetchi_iPhone/status/2122893965758517551"
+      ],
+      "fetched_at": "2026-12-23T12:51:59.255753+00:00",
+      "path": "articles/2026-11-17-author-x-api.md"
     },
     {
       "name": "X-Direct Kurage Mindのビジョン",
@@ -71001,6 +71097,37 @@
       "fetched_at": "2026-11-28T22:31:43.474523+00:00",
       "path": "entries/coding-agent/omkamal-animated-diagrams-skill.md",
       "summary": "自然言語の説明や既存のPNG・SVG・Mermaid・PlantUML図から、GSAP 3タイムラインを使ったアニメーション図を作成するClaude Codeスキル。READMEはMP4、GIF、静的SVG、操作可能なHTMLを出力形式として挙げ、アーキテクチャ図、シーケンス図、フローチャート、概念図、Pythonコー"
+    },
+    {
+      "name": "echan",
+      "genre": "coding-agent",
+      "url": "https://github.com/shino369/echan",
+      "repo": "shino369/echan",
+      "license": "unknown",
+      "stars": 71,
+      "language": "JavaScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-22",
+      "forks": 6,
+      "open_issues": 1,
+      "commits_30d": 43,
+      "commit_cadence": "daily",
+      "commits_90d": 43,
+      "size_kb": 4596,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用・再現性は未確認。LinuxはREADMEで未テスト。コードのライセンスは投稿でMITとされるが、添付READMEだけでは確定できない。E-chanモデルは個人の非商用ローカル利用限定。agyには承認フックがない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135675366547292366"
+      ],
+      "fetched_at": "2026-12-23T13:03:09.385905+00:00",
+      "path": "entries/coding-agent/shino369-echan.md",
+      "summary": "READMEによると、Claude Code、Codex、agy、dsh、kyoten向けに透明な常時最前面のLive2Dアバターを表示する。空白部分のクリック透過、口形同期、台詞表示、作業への反応を備える。音声とアバターは個別に切り替え可能。Claude CodeとCodexの許可要求に反応するが、agyには承認フッ"
     },
     {
       "name": "Opencodex",
@@ -99940,6 +100067,35 @@
       "summary": "IDA ProのデータベースをMCP経由でLLMクライアントから調査するサーバーです。READMEは、デコンパイル結果や逆アセンブルを確認し、コメント追加、変数名・型・関数名の整理、解析報告の作成といった使い方を例示しています。idalibを使うヘッドレス構成では、バイナリを指定して起動する方法と、後からidb_ope"
     },
     {
+      "name": "InsForge",
+      "genre": "mcp-server",
+      "url": "https://github.com/InsForge/InsForge",
+      "repo": "InsForge/InsForge",
+      "stars": 13400,
+      "forks": 1258,
+      "open_issues": 287,
+      "size_kb": 155208,
+      "language": "TypeScript",
+      "created": "2025-07-29",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 7,
+      "commits_90d": 71,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122914948820951254"
+      ],
+      "fetched_at": "2026-12-23T13:00:09.951234+00:00",
+      "path": "entries/mcp-server/insforge-insforge.md",
+      "summary": "READMEによると、MCP対応のコーディングエージェントから認証、PostgreSQL、S3互換ストレージ、エッジ関数、モデルゲートウェイなどを操作できる。スキーマやログの取得、マイグレーション、バケット作成などに対応すると説明されている。MCPはセルフホストとクラウド、CLI＋Skillsはクラウド限定。"
+    },
+    {
       "name": "Windows-MCP",
       "genre": "mcp-server",
       "url": "https://github.com/CursorTouch/Windows-MCP",
@@ -126272,6 +126428,37 @@
       "summary": "MIT形式を基に、Anthropicとその関連組織・クローラー・学習評価パイプライン等を許諾対象から除外する独自ライセンスを自分の著作物に適用できる。READMEにはnpm、Cargo、Pythonのメタデータ設定例と、自前のサイト向けrobots.txt設定例もある。"
     },
     {
+      "name": "DINOv3",
+      "genre": "other",
+      "url": "https://github.com/facebookresearch/dinov3",
+      "repo": "facebookresearch/dinov3",
+      "license": "unknown",
+      "stars": 11965,
+      "language": "Jupyter Notebook",
+      "created": "2025-08-07",
+      "updated": "2026-11-02",
+      "forks": 1030,
+      "open_issues": 190,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 12369,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：実用性・再現性は未確認。READMEは重みへのアクセス承認を案内。添付範囲ではライセンス条件とOS要件を確認できず。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134006534317162981"
+      ],
+      "fetched_at": "2026-12-23T12:57:06.022020+00:00",
+      "path": "entries/other/facebookresearch-dinov3.md",
+      "summary": "画像から密な特徴量を抽出する視覚モデル群。公式READMEでは意味セグメンテーションと単眼深度推定の線形プローブ用コードも公開されている。画面操作エージェントへの直接統合は添付READMEで確認できない。"
+    },
+    {
       "name": "SVG.js",
       "genre": "other",
       "url": "https://github.com/svgdotjs/svg.js",
@@ -127629,6 +127816,37 @@
       "fetched_at": "2026-11-26T02:12:49.582327+00:00",
       "path": "entries/other/kepano-defuddle.md",
       "summary": "WebページのURLまたはHTMLから主要コンテンツを抽出し、HTMLまたはMarkdownとして返す。コメント、サイドバー、ヘッダー、フッターなどを除去し、タイトル、著者、説明、公開日、画像、言語、schema.orgデータなどのメタデータも取得する。"
+    },
+    {
+      "name": "Moondream",
+      "genre": "other",
+      "url": "https://github.com/m87-labs/moondream",
+      "repo": "m87-labs/moondream",
+      "stars": 10191,
+      "forks": 803,
+      "open_issues": 248,
+      "size_kb": 47032,
+      "language": "Python",
+      "created": "2023-12-29",
+      "updated": "2026-04-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134044282961231970"
+      ],
+      "fetched_at": "2026-12-23T12:49:59.376511+00:00",
+      "path": "entries/other/m87-labs-moondream.md",
+      "summary": "READMEによると、Moondream 2Bは画像キャプション生成、画像に関する質問応答、物体検出を対象とする。0.5Bはエッジ機器向けの小型モデル。"
     },
     {
       "name": "anarlog",
@@ -145418,6 +145636,37 @@
       "fetched_at": "2026-12-22T17:38:00.791476+00:00",
       "path": "entries/other/callstackincubator-voltra.md",
       "summary": "React NativeのJSXから、iOSのLive Activities・Dynamic IslandレイアウトとAndroidのホーム画面ウィジェットを作成する。READMEはSwift/KotlinやXcode・Android StudioのUI作業なしで作成できると説明している。React Nativeのst"
+    },
+    {
+      "name": "Contained",
+      "genre": "other",
+      "url": "https://github.com/tdeverx/contained-app",
+      "repo": "tdeverx/contained-app",
+      "license": "unknown",
+      "language": "Swift",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによれば非商用利用限定。GitHub APIのライセンス判定はunknown。実機での動作は未確認。 GitHub APIでライセンスを確認できていません。",
+      "stars": 874,
+      "forks": 38,
+      "open_issues": 19,
+      "size_kb": 14029,
+      "created": "2026-06-25",
+      "updated": "2026-11-02",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 23,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122917213648867723"
+      ],
+      "fetched_at": "2026-12-23T13:01:20.845304+00:00",
+      "path": "entries/other/tdeverx-contained-app.md",
+      "summary": "作者によれば、コンテナの作成・編集・停止・再起動・検査・削除、イメージやボリューム、ネットワークの管理が可能。Composeファイルを編集可能な実行フォームに変換し、特権を伴う実行・編集前にcontainerコマンドを表示する。"
     },
     {
       "name": "DDNet",
@@ -179045,6 +179294,35 @@
       "last_release_at": "",
       "path": "entries/video-gen/kablex-comfyui-ref2va-vsa.md",
       "summary": "FastVideo由来VSAゲートをRef2VAへ移植し、映像トークンを疎にして少ステップ生成を高速化する実験ComfyUIノード。"
+    },
+    {
+      "name": "make-the-film",
+      "genre": "video-gen",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "repo": "JamesDimachkie/make-the-film",
+      "license": "Apache-2.0",
+      "stars": 986,
+      "language": "unknown",
+      "created": "2026-11-29",
+      "updated": "2026-12-06",
+      "forks": 102,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 8130,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134013077418844620"
+      ],
+      "fetched_at": "2026-12-23T12:52:16.086412+00:00",
+      "path": "entries/video-gen/jamesdimachkie-make-the-film.md",
+      "summary": "短編映像の制作をエージェントに指示する。独自レンダラーと合成音声の制作、同期したタイムラインの構築、書き出し後の検査を工程に含む。"
     },
     {
       "name": "VRGameDevGirl’s AI Video Builder for ComfyUI",
