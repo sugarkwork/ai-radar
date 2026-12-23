@@ -1,5 +1,5 @@
 {
-  "count": 6660,
+  "count": 6680,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -539,6 +539,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/tencent-hunyuan-hunyuan3d-2.md",
       "summary": "画像から形状メッシュを生成し、GLBやOBJに書き出せる。生成したメッシュや手持ちのメッシュには、別段階でテクスチャを合成できる。"
+    },
+    {
+      "name": "First Order Motion Model for Image Animation",
+      "genre": "3d-motion",
+      "url": "https://github.com/AliaksandrSiarohin/first-order-model",
+      "repo": "AliaksandrSiarohin/first-order-model",
+      "stars": 14983,
+      "forks": 3226,
+      "open_issues": 319,
+      "size_kb": 73923,
+      "language": "Jupyter Notebook",
+      "created": "2019-12-11",
+      "updated": "2024-11-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135543159413178590"
+      ],
+      "fetched_at": "2026-12-23T11:48:32.379399+00:00",
+      "path": "entries/3d-motion/aliaksandrsiarohin-first-order-model.md",
+      "summary": "ソース画像の対象に、駆動動画の動きを転写して動画を生成する。READMEではVoxCeleb、Fashion、MGIFの例と、絶対座標・相対座標によるアニメーションを紹介している。相対座標方式では、駆動動画の先頭フレームとソース画像の対象が同じポーズであることを要求する。"
     },
     {
       "name": "Bullet Physics SDK",
@@ -2855,6 +2886,37 @@
       "fetched_at": "2026-12-20T07:28:01.754155+00:00",
       "path": "entries/3d-motion/academysoftwarefoundation-openvdb.md",
       "summary": "OpenVDBは、3次元グリッド上に離散化された疎なボリュームデータを効率的に保存・操作するための階層データ構造とツール群を含むC++ライブラリです。READMEは、映画制作で一般的なボリューム処理向けにDreamWorks Animationが開発したと説明しています。"
+    },
+    {
+      "name": "Moore-AnimateAnyone",
+      "genre": "3d-motion",
+      "url": "https://github.com/MooreThreads/Moore-AnimateAnyone",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "音声駆動の人物動画生成はREADMEの計画項目。顔の動作転写の学習スクリプトも未リリースと記載。日本語を含む自然言語の対応範囲は不明。",
+      "repo": "MooreThreads/Moore-AnimateAnyone",
+      "stars": 3521,
+      "forks": 296,
+      "open_issues": 109,
+      "size_kb": 14429,
+      "language": "Python",
+      "created": "2024-01-12",
+      "updated": "2024-05-31",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135543159413178590"
+      ],
+      "fetched_at": "2026-12-23T11:49:28.304836+00:00",
+      "path": "entries/3d-motion/moorethreads-moore-animateanyone.md",
+      "summary": "作者によると、参照画像とポーズ動画から人物アニメーションを生成できる。顔の動作転写では、駆動動画の顔ランドマークを使い、参照画像の人物性を維持しながら頭部や口の動きを制御する。背景の乱れ、画像とキーポイントの尺度不一致、静止場面でのちらつきや揺れが生じ得ると作者は報告している。"
     },
     {
       "name": "Kawaii Physics",
@@ -9884,6 +9946,37 @@
       "summary": "BlenderのGeometry NodesおよびShadersをPythonスクリプトから構築するAPI。ノードツリーの構築に加えて、Modifiers、Groups、Tools、Panels、LayoutsをサポートするとREADMEに記載されている。"
     },
     {
+      "name": "OpenVibeModel",
+      "genre": "3d-motion",
+      "url": "https://github.com/Somiona/OpenVibeModel",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿の11技能に対しREADMEは19技能と記載。 元投稿は11技能と記載。添付READMEは19技能と明記しているため19を採用。掲載内容は作者の説明に基づき、実用・再現性は未検証。コード・技能はMIT、作例はCC BY-NC-SA 4.0。",
+      "repo": "Somiona/OpenVibeModel",
+      "stars": 162,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 7246,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 32,
+      "commits_90d": 32,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133887501127291170"
+      ],
+      "fetched_at": "2026-12-23T11:48:35.035358+00:00",
+      "path": "entries/3d-motion/somiona-openvibemodel.md",
+      "summary": "Blenderのネイティブ形状編集を Coding Agent と組み合わせ、キャラクターの造形、局所修正、四辺面トポロジー、服装、リグ、審美・技術の二軌道レビューを進める技能集。READMEはメッシュ検査とポーズ監査のスクリプトを紹介している。"
+    },
+    {
       "name": "Awesome Fable 5.2",
       "genre": "3d-motion",
       "url": "https://github.com/BubbleBrainBB/awesome-fable-5.2",
@@ -12887,6 +12980,35 @@
       "fetched_at": "2026-12-21T08:33:20.772894+00:00",
       "path": "entries/3d-motion/soap9035-sprite-in-the-round.md",
       "summary": "AIエージェントが複数方向の画像や単一スプライトから水平レイヤーを構築する。READMEによるとGLB・OBJ、編集用PNGスライスシート、PNGプレビュー、オフラインHTMLビューアーを出力できる。ゲーム用には方向別スプライトシートの生成や実行時のレイヤー描画も案内されている。"
+    },
+    {
+      "name": "BYORig",
+      "genre": "3d-motion",
+      "url": "https://github.com/aigengame/BYORig",
+      "repo": "aigengame/BYORig",
+      "stars": 15,
+      "forks": 2,
+      "open_issues": 2,
+      "size_kb": 12139,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 31,
+      "commits_90d": 31,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133887499558944842"
+      ],
+      "fetched_at": "2026-12-23T11:48:32.449325+00:00",
+      "path": "entries/3d-motion/aigengame-byorig.md",
+      "summary": "READMEによると、多視点画像を正規化し、ComfyUIを利用した3D生成、Blenderでのリトポロジー・UV展開・PBRベイク、リグ構築、glTF出力を段階的に処理する。二足・四足向けの手続き型リグ生成と品質検査を備える。四足では蹄や個別の多趾クロウはv0.2の対象外。"
     },
     {
       "name": "FoundationFlow",
@@ -22351,6 +22473,37 @@
       "fetched_at": "2026-12-07T08:43:46.132838+00:00",
       "path": "entries/agent-framework/brycewang-stanford-auto-empirical-research-skills.md",
       "summary": "READMEによると、実証社会科学向けのAIエージェント技能集で、選題、文献レビュー、データ取得、識別戦略、推定、頑健性検査、表・図、論文執筆、査読対応、投稿などを扱う。概要では78合集・1,151 skillsと記載。READMEは旗艦ワークフローについて19件の数値ベンチマークと行動評価を挙げる一方、それらは必要条"
+    },
+    {
+      "name": "Agent Switch",
+      "genre": "agent-framework",
+      "url": "https://github.com/sandbox-quantum/switch",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはライセンスをApache 2.0 + Commons Clauseと表示している。GitHub APIのライセンス判定はunknown。利用制限の詳細はLICENSEの確認が必要。Switch Cloudの無料計算資源はベータ期間中の提供とされ、モデル提供元の認証情報は別途必要。 GitHub APIでライセンスを確認できていません。",
+      "repo": "sandbox-quantum/switch",
+      "stars": 5493,
+      "forks": 451,
+      "open_issues": 560,
+      "size_kb": 146168,
+      "language": "Python",
+      "created": "2026-07-16",
+      "updated": "2026-12-23",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133912414416437715"
+      ],
+      "fetched_at": "2026-12-23T11:39:28.191351+00:00",
+      "path": "entries/agent-framework/sandbox-quantum-switch.md",
+      "summary": "READMEによると、Slack、Microsoft Teams、Discord、Telegram、Mattermostのチャンネルで人とAIエージェントが会話を共有できる。Claude Code、Codex、Cursor、OpenCodeなどを参加させ、役割、指示、コネクター、アクセス権を設定できる。"
     },
     {
       "type": "repo",
@@ -41823,6 +41976,22 @@
       "path": "articles/2026-11-12-author-liquidcodec-high-fidelity-audio-tokenization-optimized-for-speed.md"
     },
     {
+      "name": "List GitHub Code Quality findings with the GitHub MCP server",
+      "genre": "article",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/eng_digest_jp/status/2133892554194038843"
+      ],
+      "fetched_at": "2026-12-23T11:43:17.737585+00:00",
+      "path": "articles/2026-12-17-author-list-github-code-quality-findings-with-the-github-mcp-server.md"
+    },
+    {
       "name": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.06318",
@@ -45538,6 +45707,23 @@
       ],
       "fetched_at": "2026-12-22T12:52:40.042288+00:00",
       "path": "articles/2026-02-24-saoud-rizwan-post-mortem-unauthorized-cline-cli-npm-publish-on-february-17-2026.md"
+    },
+    {
+      "name": "PostHog’s Breach: Public Code",
+      "genre": "article",
+      "url": "https://sesamedisk.com/posthogs-breach-public-code/",
+      "published": "2026-12-12",
+      "author": "Dagny Taggart",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/abel_aguzmans/status/2133893904999362567"
+      ],
+      "fetched_at": "2026-12-23T11:41:43.993712+00:00",
+      "path": "articles/2026-12-12-dagny-taggart-posthog-s-breach-public-code.md"
     },
     {
       "name": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
@@ -49760,6 +49946,22 @@
       ],
       "fetched_at": "2026-12-04T10:35:43.931689+00:00",
       "path": "articles/2026-11-05-author-welm-image-a-unified-image-generation-model-towards-visual-intelligence.md"
+    },
+    {
+      "name": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.26861v1",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133930030342504538"
+      ],
+      "fetched_at": "2026-12-23T11:37:25.101374+00:00",
+      "path": "articles/2026-12-16-author-websearchactions-harnessing-site-search-endpoints-for-agentic-and-federated-sear.md"
     },
     {
       "name": "WebSfM: photogrammetry in a browser tab",
@@ -57740,6 +57942,37 @@
       "summary": "/poteto-mode に作業内容を渡すと、23のプレイブック（investigation、bug fix、perf、hillclimb、refactoring、feature、prototype、visual parity、eval、babysit、shipping、autonomous run、orchestra"
     },
     {
+      "name": "AI Design Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/elayadesign/ai-design-skills",
+      "repo": "elayadesign/ai-design-skills",
+      "stars": 17883,
+      "forks": 1479,
+      "open_issues": 16,
+      "size_kb": 158,
+      "language": "Python",
+      "created": "2026-07-29",
+      "updated": "2026-11-01",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 13,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133912414416437715"
+      ],
+      "fetched_at": "2026-12-23T11:40:39.862486+00:00",
+      "path": "entries/coding-agent/elayadesign-ai-design-skills.md",
+      "summary": "READMEによると、ランディングページの設計とFigma内でのデザインを支援するスキルを提供する。前者はページ構成、コピー、視覚設計を扱い、後者は変数、テキストスタイル、Auto Layout、コンポーネントなどを扱う。"
+    },
+    {
       "name": "Paradev",
       "genre": "coding-agent",
       "url": "https://github.com/ParadevAI/Paradev",
@@ -63538,6 +63771,37 @@
       "fetched_at": "2026-12-11T05:56:47.655769+00:00",
       "path": "entries/coding-agent/openai-apps-sdk-ui.md",
       "summary": "ChatGPT apps 向けの軽量なデザインシステム。React コンポーネント、Tailwind 4 用のデザイントークン、ダークモード・レスポンシブレイアウト用ユーティリティを提供するとREADMEに記載されています。"
+    },
+    {
+      "name": "Icon Design",
+      "genre": "coding-agent",
+      "url": "https://github.com/Jaksenc/icon-design",
+      "repo": "Jaksenc/icon-design",
+      "license": "MIT",
+      "stars": 1100,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "forks": 59,
+      "open_issues": 3,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 288,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133912414416437715"
+      ],
+      "fetched_at": "2026-12-23T11:40:40.605094+00:00",
+      "path": "entries/coding-agent/jaksenc-icon-design.md",
+      "summary": "作者のREADMEによると、既存のアイコンに合わせたSVG作成、位置や線幅の調整、SVGフォルダーの監査、アイコンセットの新規作成に利用できる。明暗背景とテキスト横での比較も案内されている。実用性・再現性は未確認。"
     },
     {
       "name": "gbro-cover-design",
@@ -74587,6 +74851,22 @@
       "summary": "長時間のコーディングや知識作業向けのテキスト生成モデル。作者によれば、永続的なPython環境でコードを書き、ツール呼び出し、文脈の圧縮、サブエージェントへの委任を行う。"
     },
     {
+      "name": "Introducing Perplexity for Engineering",
+      "genre": "coding-agent",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsrm20070913/status/2133892355476386015"
+      ],
+      "fetched_at": "2026-12-23T11:39:49.606597+00:00",
+      "path": "articles/2026-12-17-author-introducing-perplexity-for-engineering.md"
+    },
+    {
       "name": "Jev Skill Typeahead",
       "genre": "coding-agent",
       "url": "https://www.aitmpl.com/component/mods/productivity/jev-skill-typeahead",
@@ -85058,6 +85338,37 @@
       "summary": "JPGやPNGなどのラスター画像をSVGへ変換します。カラー画像、写真、高解像度スキャン、ピクセルアートを扱うとREADMEに記載されています。CLIでは白黒向けプリセット、適応的しきい値、領域形成方式、曲線簡略化、固定パレットなどを指定できます。README記載の機能説明であり、個別画像での品質や速度は確認していませ"
     },
     {
+      "name": "Omost",
+      "genre": "image-gen",
+      "url": "https://github.com/lllyasviel/Omost",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はStoryboardに分類しているが、READMEが説明するのは画像構成と生成であり、絵コンテ専用機能は確認できない。量子化モデルは一部の旧世代GPUで動作に問題が生じる可能性があると作者が記載している。",
+      "repo": "lllyasviel/Omost",
+      "stars": 7593,
+      "forks": 431,
+      "open_issues": 87,
+      "size_kb": 140,
+      "language": "Python",
+      "created": "2024-05-29",
+      "updated": "2024-07-26",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135543159413178590"
+      ],
+      "fetched_at": "2026-12-23T11:47:00.546144+00:00",
+      "path": "entries/image-gen/lllyasviel-omost.md",
+      "summary": "LLMがCanvas用のコードを生成し、画像生成器の実装で描画する。READMEには全体説明、物体の位置や距離を指定する局所説明、対話による編集の例がある。"
+    },
+    {
       "name": "InstructPix2Pix",
       "genre": "image-gen",
       "url": "https://github.com/timothybrooks/instruct-pix2pix",
@@ -86044,6 +86355,37 @@
       "last_release_at": "",
       "path": "entries/image-gen/woyun520-gif-factory.md",
       "summary": "README は「挑一种风格，给一张参考图，把角色、相片和想法做成 GIF，也能延伸成动态绘本」と説明し、ピクセル、人物・ペット、粘土風マスコット、光栅変画、漫画風動的ポスターなどの作例とスタイル別の制作方法を案内しています。ブランド短片も掲載対象として記載されています。"
+    },
+    {
+      "name": "In-Context LoRA",
+      "genre": "image-gen",
+      "url": "https://github.com/ali-vilab/In-Context-LoRA",
+      "repo": "ali-vilab/In-Context-LoRA",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得済み情報では不明。AI-Toolkitの依存パッケージの詳細はREADMEに未記載。学習時間は作者の見積もり。 GitHub APIでライセンスを確認できていません。",
+      "stars": 2073,
+      "forks": 94,
+      "open_issues": 33,
+      "size_kb": 10176,
+      "language": "unknown",
+      "created": "2024-11-01",
+      "updated": "2024-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135543159413178590"
+      ],
+      "fetched_at": "2026-12-23T11:47:19.156188+00:00",
+      "path": "entries/image-gen/ali-vilab-in-context-lora.md",
+      "summary": "条件画像と生成対象画像を一枚に連結し、自然言語でタスクを指定する。画像セット間の関係を学習させたり、別の画像セットを条件として生成したりできる。READMEによると、用途ごとの追加学習が必要。映画の絵コンテやビジュアルアイデンティティ設計向けの学習済みモデルも紹介されている。"
     },
     {
       "name": "anidoodle",
@@ -99299,6 +99641,35 @@
       "last_release_at": "2026-10-29",
       "path": "entries/mcp-server/basicmachines-co-basic-memory.md",
       "summary": "READMEでは、知識をMarkdownファイルとして保存し、AIと人間が同じファイルを読み書きできると説明されています。観察記録とwikilinksによる知識グラフ、意味検索、任意のcross-encoder reranking、MCP経由のAIクライアント連携を提供します。"
+    },
+    {
+      "name": "Excel MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/haris-musa/excel-mcp-server",
+      "repo": "haris-musa/excel-mcp-server",
+      "stars": 4433,
+      "forks": 517,
+      "open_issues": 6,
+      "size_kb": 3494,
+      "language": "Python",
+      "created": "2025-02-12",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 77,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/laogeai/status/2122896446613791188"
+      ],
+      "fetched_at": "2026-12-23T11:36:46.313534+00:00",
+      "path": "entries/mcp-server/haris-musa-excel-mcp-server.md",
+      "summary": "Claude、Cursor、VS Code Copilot、CodexなどからExcelファイルを作成・読み取り・編集できるMCPサーバー。READMEによると、グラフ、PivotTable、スライサー、数式、条件付き書式、データ検証などを扱う。Microsoft Excelのインストールは不要。VBA書き込みは明示的"
     },
     {
       "name": "Dembrandt",
@@ -133047,6 +133418,35 @@
       "summary": "Marp/Marpit形式のMarkdownスライドをHTML/CSS、PDF、PowerPoint（PPTX）、PNG/JPEG画像へ変換できる。PDFには発表者ノートの注釈やアウトラインを付けられる。通常のPPTXはレンダリング済み画像を含み、編集可能なPPTX出力は実験的機能として提供される。"
     },
     {
+      "name": "Terasology",
+      "genre": "other",
+      "url": "https://github.com/MovingBlocks/Terasology",
+      "repo": "MovingBlocks/Terasology",
+      "stars": 3921,
+      "forks": 1377,
+      "open_issues": 458,
+      "size_kb": 306116,
+      "language": "Java",
+      "created": "2011-03-04",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 12,
+      "commits_90d": 34,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2122902623565107452"
+      ],
+      "fetched_at": "2026-12-23T11:47:37.729301+00:00",
+      "path": "entries/other/movingblocks-terasology.md",
+      "summary": "ボクセル世界で遊べるオープンソースのゲーム基盤。ランチャーで導入後はオフラインでプレイ可能。エンジンや独立したモジュールの開発にも参加できる。"
+    },
+    {
       "name": "SoMark OXR",
       "genre": "other",
       "url": "https://github.com/SoMarkAI/OXR",
@@ -135254,6 +135654,37 @@
       "fetched_at": "2026-11-23T09:12:58.505700+00:00",
       "path": "entries/other/mubeng-mubeng.md",
       "summary": "プロキシ一覧の利用可能性を確認し、プロキシサーバーとしてリクエストを中継できます。HTTP/Sの各メソッドに対応し、HTTP、SOCKS v4(A)、SOCKS v5、Amazon API Gateway形式のプロキシを扱うとREADMEは説明しています。指定リクエスト数ごとのIP切り替え、失敗時の切り替えと再試行、エ"
+    },
+    {
+      "name": "Hydra",
+      "genre": "other",
+      "url": "https://github.com/hydra-synth/hydra",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実験的な開発中のソフトウェアと明記。投稿のAIエージェント連携・音楽連動は添付READMEでは確認できない。",
+      "repo": "hydra-synth/hydra",
+      "stars": 2802,
+      "forks": 327,
+      "open_issues": 104,
+      "size_kb": 131839,
+      "language": "JavaScript",
+      "created": "2017-11-28",
+      "updated": "2026-04-25",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134022028139094060"
+      ],
+      "fetched_at": "2026-12-23T11:46:42.792048+00:00",
+      "path": "entries/other/hydra-synth-hydra.md",
+      "summary": "オシレーターによる映像生成、回転・ピクセル化、テクスチャ合成、カメラ・動画・画像・画面入力、WebRTC経由の映像共有。p5.jsやThree.jsの描画結果も入力にできるとREADMEは説明している。"
     },
     {
       "name": "Liquid AI Cookbook",
@@ -169315,6 +169746,37 @@
       "summary": "テキストから音声を生成するTTSモデル。READMEは、WaveGenを波形生成まで一貫して行うモデルとして紹介し、WaveGen V-Specを推奨モデル、WaveGen-Flashを4ステップ推論モデルとして案内している。公開チェックポイントはSafetensors形式。README掲載のSeed-TTS評価値はE"
     },
     {
+      "name": "Haas-ASR",
+      "genre": "tts-audio",
+      "url": "https://github.com/third-intelligence/Haas-ASR",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。投稿にある重みのApache 2.0適用範囲は添付READMEでは確認できない。",
+      "repo": "third-intelligence/Haas-ASR",
+      "stars": 73,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 8335,
+      "language": "Python",
+      "created": "2026-10-22",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 5,
+      "commits_90d": 12,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2133891331412148413"
+      ],
+      "fetched_at": "2026-12-23T11:44:03.448391+00:00",
+      "path": "entries/tts-audio/third-intelligence-haas-asr.md",
+      "summary": "Haas-ja-v1.5で音声の一括・長時間・ライブ文字起こしを行う。逐語形式とフィラー等を除く意図重視形式を選択できる。話者登録によるFocus modeやカスタム語彙も提供される。機能はモデル版によって異なる。"
+    },
+    {
       "name": "ListenHub CLI",
       "genre": "tts-audio",
       "url": "https://github.com/marswaveai/listenhub-cli",
@@ -170725,6 +171187,22 @@
       "fetched_at": "2026-12-21T07:06:24Z",
       "path": "models/tts-audio/neuphonic-neudecide.md",
       "summary": "音声とJSON Schema形式のツール定義から、ツール名と引数を生成する。文字起こしを経由せず、重み取得後はオフラインで実行できると公式カードは説明している。"
+    },
+    {
+      "name": "No-Shot Text-to-Speech: Limitations of Zero-Shot TTS and its Evaluation Methods in Representing Queer and Transgender Voices",
+      "genre": "tts-audio",
+      "url": "https://arxiv.org/abs/2611.20822",
+      "published": "2026-11-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arXivExpress/status/2122900100196516286"
+      ],
+      "fetched_at": "2026-12-23T11:43:34.279121+00:00",
+      "path": "articles/2026-11-16-author-no-shot-text-to-speech-limitations-of-zero-shot-tts-and-its-evaluation-methods-i.md"
     },
     {
       "name": "Now you can chat with ChatGPT using your voice",
@@ -172733,6 +173211,37 @@
       "type": "repo",
       "path": "entries/video-gen/chatfire-ai-huobao-drama.md",
       "summary": "「一言で短劇を1本作る」を掲げる、脚本から成片までの自動パイプライン。LLM が脚本を解析して人物・場景・分镜（絵コンテ）を抽出し、画像生成でキャラクターと背景を作り、動画生成モデルで各ショットを映像化する。"
+    },
+    {
+      "name": "Duix Avatar",
+      "genre": "video-gen",
+      "url": "https://github.com/duixcom/Duix-Avatar",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのクライアント配布リンクは別表記の Duix.Avatar リポジトリを指すため、対象版との対応は不明。添付範囲ではライセンスの具体的な条文を確認できない。完全オフライン動作に必要な初期取得物の範囲も不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "duixcom/Duix-Avatar",
+      "stars": 16914,
+      "forks": 2902,
+      "open_issues": 428,
+      "size_kb": 98909,
+      "language": "C",
+      "created": "2024-12-24",
+      "updated": "2026-04-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135543159413178590"
+      ],
+      "fetched_at": "2026-12-23T11:49:59.050877+00:00",
+      "path": "entries/video-gen/duixcom-duix-avatar.md",
+      "summary": "READMEによると、人物の外見と声のクローン作成、テキストまたは音声によるアバター動画生成、音声に合わせた口の動きの同期に対応する。作者はオフライン動作と複数モデルの管理を説明している。"
     },
     {
       "type": "repo",
@@ -175488,6 +175997,37 @@
       "fetched_at": "2026-12-23T10:27:38.194776+00:00",
       "path": "entries/video-gen/jimliu-baocut.md",
       "summary": "READMEによると、動画の文字起こし、字幕、翻訳・吹き替え、無音や言い直しのカット、縦型ショート作成、プロンプトからの動画制作に対応する。編集結果はタイムラインで確認・修正できる。MP4、字幕、音声などを書き出せる。"
+    },
+    {
+      "name": "VideoClaw",
+      "genre": "video-gen",
+      "url": "https://github.com/HITsz-TMG/VideoClaw",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。制作結果の品質・再現性は未検証。外部モデルの利用料金、必要な計算資源、APIごとの利用条件は添付READMEでは不明。",
+      "repo": "HITsz-TMG/VideoClaw",
+      "stars": 1950,
+      "forks": 290,
+      "open_issues": 15,
+      "size_kb": 68874,
+      "language": "Python",
+      "created": "2024-08-29",
+      "updated": "2026-08-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135543159413178590"
+      ],
+      "fetched_at": "2026-12-23T11:48:02.721450+00:00",
+      "path": "entries/video-gen/hitsz-tmg-videoclaw.md",
+      "summary": "READMEによると、創作の概要から脚本、人物・場面設計、絵コンテ、参考画像、動画生成、編集へ進める。動画生成は先頭フレーム、先頭・末尾フレーム、参考画像の各方式を選択できる。"
     },
     {
       "name": "LingBot-World-V2",
