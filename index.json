@@ -1,5 +1,5 @@
 {
-  "count": 6248,
+  "count": 6253,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30106,6 +30106,24 @@
       "path": "articles/2026-12-14-author-ai-ai-mcp-ai.md"
     },
     {
+      "name": "AIスキャンへの誘引としてサーバー側Tetrisを置いた事例",
+      "genre": "article",
+      "url": "https://x.com/Xtrato/status/2134583000495210750",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の投稿に基づく事例で、運用上の安全性、再現性、トークン消費の規模、実際の防御効果は独立に確認されていない。作者はNemesIISに脆弱に見せたことにも触れているが、それがスキャンを招いたかは不明としている。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2135431423393738805"
+      ],
+      "fetched_at": "2026-12-23T02:39:38.436849+00:00",
+      "path": "articles/2026-12-20-author-ai-tetris.md"
+    },
+    {
       "type": "article",
       "name": "AIポスターのヤフオク販売ノウハウ（売上未確認）",
       "genre": "article",
@@ -38938,6 +38956,25 @@
       ],
       "fetched_at": "2026-11-10T05:59:41Z",
       "path": "articles/2026-11-02-naresh-waghela-hastimal-jangid-making-local-llms-usable-on-8gb-gpus.md"
+    },
+    {
+      "name": "Malicious Agent Skills: Check, Remove and Vet Claude Code Skills",
+      "genre": "article",
+      "url": "https://computingforgeeks.com/malicious-agent-skills-check-remove/",
+      "published": "2026-12-22",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "掲載した監査スクリプトのコード例に「fo r r」という構文誤記があり、そのままではbashスクリプトとして動作しない（記事本文の99行目）。記事は同じスクリプトがラボで動作したと述べているため、転記・表示上の誤記かどうかは不明。 著者はUbuntu 26.04とskills CLI 1.12.1を使い、実ペイロードに触れない模擬スキルで手順を試したと報告している。PowerShell手順はJFrogの公開指標に基づくとしているが、記事内の実行記録は示されていない。監査スクリプトは既知の文字列に基づく静的検査で、変種の検出や実行済みスキルの安全確認を保証しない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2135370332479406189"
+      ],
+      "fetched_at": "2026-12-23T02:45:09.745652+00:00",
+      "path": "articles/2026-12-22-author-malicious-agent-skills-check-remove-and-vet-claude-code-skills.md"
     },
     {
       "name": "Manage usage credits for paid Claude plans",
@@ -49927,6 +49964,24 @@
       ],
       "fetched_at": "2026-12-22T20:02:25.854129+00:00",
       "path": "articles/2026-12-20-author-ncs.md"
+    },
+    {
+      "name": "驯服视频 Agent：一张图捏出可量产的 AI 女主",
+      "genre": "article",
+      "url": "https://x.com/i/article/2122702855270436864",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "文章描述的角色一致性、生成效果、耗时、互动量及成本表现均为作者报告，未独立验证；作者提到的模型与具体画布条件也未在此逐项核实。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/wquguru/status/2122708509745885329"
+      ],
+      "fetched_at": "2026-12-23T02:44:00.455287+00:00",
+      "path": "articles/2026-11-18-author-agent-ai.md"
     },
     {
       "name": "魔搭社区「魔粒体系」正式上线！",
@@ -87298,6 +87353,37 @@
       "fetched_at": "2026-12-12T13:24:42.916136+00:00",
       "path": "entries/link-inspiration/lukasz-madon-awesome-remote-job.md",
       "summary": "リモートワークに関するリソースをまとめたキュレーションリストです。READMEには記事、求人掲示板、求人掲示板の集約先、リモートワークを行う企業などの項目があります。"
+    },
+    {
+      "name": "Professional Programming",
+      "genre": "link-inspiration",
+      "url": "https://github.com/charlax/professional-programming",
+      "repo": "charlax/professional-programming",
+      "license": "MIT",
+      "stars": 51739,
+      "language": "Python",
+      "created": "2015-11-07",
+      "updated": "2026-11-25",
+      "forks": 4029,
+      "open_issues": 9,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 5097,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122709595667755153"
+      ],
+      "fetched_at": "2026-12-23T02:42:56.382348+00:00",
+      "path": "entries/link-inspiration/charlax-professional-programming.md",
+      "summary": "プログラマー向けのフルスタックな参考資料を集め、アルゴリズム、システム設計、コード品質、技術面接、キャリアなどのテーマで整理しています。READMEは、掲載項目に書籍・記事・動画・スライド・論文などの目印を付けています。"
     },
     {
       "name": "500+ AI Agent Projects & Use Cases",
@@ -144275,6 +144361,37 @@
       "fetched_at": "2026-12-22T05:46:59.252988+00:00",
       "path": "entries/other/inseefrlab-doremifasol.md",
       "summary": "Inseeが公開するデータファイルをダウンロードしてRに取り込み、Melodi経由のデータも取得できる。Sirene APIを問い合わせて結果をRで受け取る機能もREADMEに記載されている。READMEの説明では、サイト上でのデータ検索、ダウンロード、解凍、インポートといった作業をまとめて扱う。"
+    },
+    {
+      "name": "Hearthlight",
+      "genre": "other",
+      "url": "https://github.com/Hearthlight/hearthlight.github.io",
+      "repo": "Hearthlight/hearthlight.github.io",
+      "license": "MIT",
+      "language": "JavaScript",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、全10章・8人のヒーロー・Party Modeはテストボットでプレイされ、実プレイヤーによる通しテストは未実施とされています。",
+      "stars": 36,
+      "forks": 13,
+      "open_issues": 16,
+      "size_kb": 23568,
+      "created": "2026-09-28",
+      "updated": "2026-12-21",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122706072469455300"
+      ],
+      "fetched_at": "2026-12-23T02:41:33.091241+00:00",
+      "path": "entries/other/hearthlight-hearthlight.github.io.md",
+      "summary": "READMEによると、Hearthlightはブラウザーで遊べるストーリー主導のピクセルアートゲームです。ダンジョンやボスを含む冒険をソロまたは最大8人で遊べます。Party Modeではスマートフォンをコントローラーとして接続でき、ゲームパッドやキーボードにも対応します。ブラウザー版はインストール不要で、デスクトップ"
     },
     {
       "name": "Pixprite",
