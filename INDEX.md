@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6421 件 — リポジトリ 4362, リンク集 201, モデル 431, 記事 1410, プロンプト 17 / ⚑ 要確認 5571 件
+収録 6423 件 — リポジトリ 4363, リンク集 201, モデル 431, 記事 1411, プロンプト 17 / ⚑ 要確認 5572 件
 
-## リポジトリ（4362）
+## リポジトリ（4363）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1304）
+### その他（1305）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -475,6 +475,7 @@
 | [ScriptCat](entries/other/scriptscat-scriptcat.md) ⚑ | 5,970 | 415 | 毎日 | 28 | 2026-11-20 | 2026-11-26 | 2026-12-23 | GPL-3.0 |
 | [PokéRogue](entries/other/pagefaultgames-pokerogue.md) ⚑ | 5,964 | 2,442 | 毎日 | 48 | 2026-12-04 | 2026-12-06 | 2026-12-23 | AGPL-3.0 |
 | [freebie-radar（资源雷达）](entries/other/zichuanlan-freebie-radar.md) ⚑ | 5,944 | 707 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | MIT |
+| [Winc](entries/other/deeix-ai-winc.md) | 5,943 | 523 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-23 | GPL-3.0 |
 | [perfect-freehand](entries/other/steveruizok-perfect-freehand.md) ⚑ | 5,906 | 222 | 停滞 | 0 | 2026-04-13 | 2026-12-21 | 2026-12-23 | MIT |
 | [RIOT OS](entries/other/riot-os-riot.md) ⚑ | 5,857 | 2,140 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-23 | LGPL-2.1 |
 | [Sodium](entries/other/caffeinemc-sodium.md) ⚑ | 5,850 | 991 | 週次 | 16 | 2026-11-14 | 2026-11-19 | 2026-12-23 | unknown |
@@ -5881,9 +5882,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1410）
+## 記事（1411）
 
-### 記事（1219）
+### 記事（1220）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -5991,6 +5992,7 @@
 - **[Angelo 2.3 の新機能と Blender 5.3.0 比較ベンチマーク](articles/2026-12-06-author-angelo-2.3-blender-5.3.0.md)** ⚑
 - **[Anthropic Economic Index report: Undercurrents](articles/2026-12-15-author-anthropic-economic-index-report-undercurrents.md)**
 - **[Anthropic Launches Claude Fable 5.2 and Mythos 5.2](articles/2026-11-09-author-anthropic-launches-claude-fable-5.2-and-mythos-5.2.md)**
+- **[Anthropic Paid Rubio's Ex-Chief Of Staff's Firm $740,000. After The Jensen Memo, It Lobbied His NSC](articles/2026-11-17-author-anthropic-paid-rubio-s-ex-chief-of-staff-s-firm-740-000.-after-the-jensen-memo-i.md)** ⚑
 - **[Anthropic is working on a system to prove AI models’ identity](articles/2026-11-03-russell-brandom-anthropic-is-working-on-a-system-to-prove-ai-models-identity.md)** ⚑  Russell Brandom
 - **[Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block](articles/2026-12-21-author-anthropic-ships-claude-opus-5.6-and-sonnet-5.6-amid-backlash-over-its-pretrainin.md)**
 - **[Anthropic’s IPO Is Said to Be Multiple Times Oversubscribed](articles/2026-11-11-author-anthropic-s-ipo-is-said-to-be-multiple-times-oversubscribed.md)** ⚑
@@ -8254,6 +8256,7 @@
 - [Anatomy：Claude Codeで動くアイソメトリック解説図を作るスキル](articles/2026-10-09-author-anatomy-claude-code.md) — unverified / 手順と機能説明は記事に記載された内容。作者は例の制作時間や品質確認について報告しているが、独立した実機検証や再現性は未確認。
 - [Ancient Cemetery Discovered in Northern Egypt](articles/2026-11-19-author-ancient-cemetery-discovered-in-northern-egypt.md) — unverified / 記事はAhram Onlineの報道を要約している。Ahram Onlineには初期ローマ時代に及ぶ可能性、数百の石棺、埋葬者の社会階層についての記述があるが、Archaeology Magazineの記事にはないため、記事の主張として扱っていない。発掘成果の独立検証は行っていない。
 - [Angelo 2.3 の新機能と Blender 5.3.0 比較ベンチマーク](articles/2026-12-06-author-angelo-2.3-blender-5.3.0.md) — unverified / 掲載された性能値は作者が記事および関連ベンチマーク資料で報告したもので、独立検証ではない。記事記載の比較条件はApple M4 Pro、macOS 26.3、Angelo 2.3.0とStock Blender 5.3.0などに限られる。製品の実用性や他環境での再現性は未確認。
+- [Anthropic Paid Rubio's Ex-Chief Of Staff's Firm $740,000. After The Jensen Memo, It Lobbied His NSC](articles/2026-11-17-author-anthropic-paid-rubio-s-ex-chief-of-staff-s-firm-740-000.-after-the-jensen-memo-i.md) — unverified / 元投稿が示唆する買収や黄仁勲の失脚との因果関係は確認できない。開示資料はロビー活動の申告であり、政府関係者への金銭供与を示す証拠ではない。記事記載の累計金額は全四半期分を独立集計していない。
 - [Anthropic is working on a system to prove AI models’ identity](articles/2026-11-03-russell-brandom-anthropic-is-working-on-a-system-to-prove-ai-models-identity.md) — unverified / FlashProveは研究プロトタイプ。軽量なのは主に検証側で、証明生成には大きな計算資源が必要。記事が紹介する初期版と現行READMEでは検証方式が異なる。実用性・再現性は独立に確認していない（unverified）。
 - [Anthropic’s IPO Is Said to Be Multiple Times Oversubscribed](articles/2026-11-11-author-anthropic-s-ipo-is-said-to-be-multiple-times-oversubscribed.md) — unverified / IPO需要の記述は、情報が公表されていないとして匿名の関係者に帰属されており、記事中の独立検証済みデータとしては確認できない。
 - [Anthropic、ClaudeのLLM事前学習研究を次期Opusから制限へ](articles/2026-12-19-author-anthropic-claude-llm-opus.md) — unverified / 記事後半の競争上の動機や利益相反に関する評価はTHE DECODERの論評であり、独立に確定された事実ではない。

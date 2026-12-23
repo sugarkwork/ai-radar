@@ -1,5 +1,5 @@
 {
-  "count": 6421,
+  "count": 6423,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31958,6 +31958,24 @@
       ],
       "fetched_at": "2026-12-21T07:49:55.592744+00:00",
       "path": "articles/2026-11-09-author-anthropic-launches-claude-fable-5.2-and-mythos-5.2.md"
+    },
+    {
+      "name": "Anthropic Paid Rubio's Ex-Chief Of Staff's Firm $740,000. After The Jensen Memo, It Lobbied His NSC",
+      "genre": "article",
+      "url": "https://www.zerohedge.com/political/anthropic-paid-rubios-ex-chief-staffs-firm-740000-after-jensen-memo-it-lobbied-his-nsc",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿が示唆する買収や黄仁勲の失脚との因果関係は確認できない。開示資料はロビー活動の申告であり、政府関係者への金銭供与を示す証拠ではない。記事記載の累計金額は全四半期分を独立集計していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122814175345070256"
+      ],
+      "fetched_at": "2026-12-23T07:28:11.554553+00:00",
+      "path": "articles/2026-11-17-author-anthropic-paid-rubio-s-ex-chief-of-staff-s-firm-740-000.-after-the-jensen-memo-i.md"
     },
     {
       "name": "Anthropic is working on a system to prove AI models’ identity",
@@ -125845,6 +125863,35 @@
       "fetched_at": "2026-12-21T20:35:12.412370+00:00",
       "path": "entries/other/zichuanlan-freebie-radar.md",
       "summary": "公式READMEによると、複数の公開情報源やカスタムRSSから情報を収集し、ルールによる初期選別、AIによる分類、Web画面での閲覧、Telegramへの複数ルート配信を行う自ホスト型の情報集約ツール。READMEは6種の内容形態、28カテゴリ、内蔵116データソース（既定で67件を有効）と説明している。投稿本文の63"
+    },
+    {
+      "name": "Winc",
+      "genre": "other",
+      "url": "https://github.com/DEEIX-AI/Winc",
+      "repo": "DEEIX-AI/Winc",
+      "stars": 5943,
+      "forks": 523,
+      "open_issues": 42,
+      "size_kb": 24648,
+      "language": "Rust",
+      "created": "2026-11-04",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135376566725308480"
+      ],
+      "fetched_at": "2026-12-23T07:27:33.515602+00:00",
+      "path": "entries/other/deeix-ai-winc.md",
+      "summary": "RustとCPUIで構築されたデスクトップエディタ。複数カーソル、Vimモード、Git差分表示・ステージング、統合ターミナル、LSP、SSHリモート編集、プラグインに対応。作者はmacOSでコールドスタートから初回描画まで95ms、100MBファイルを開いた際のメモリ35MBと報告している。測定結果はハードウェアとシス"
     },
     {
       "name": "perfect-freehand",
