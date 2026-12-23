@@ -1,5 +1,5 @@
 {
-  "count": 6131,
+  "count": 6149,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -33011,6 +33011,24 @@
       "path": "articles/2026-11-04-author-confucius4-r2t2-a-stable-prefix-streaming-asr-model-for-real-real-time-transcrip.md"
     },
     {
+      "name": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+      "genre": "article",
+      "url": "https://arxiv.org/pdf/2612.27983",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Galaxy S25上の性能値とOOM回避は論文著者による評価報告であり、独立した実測・再現確認はしていない。実用環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2135492611779772584"
+      ],
+      "fetched_at": "2026-12-22T23:49:50.758564+00:00",
+      "path": "articles/2026-12-17-author-contention-aware-on-device-llm-inference-with-quality-predicted-kv-cache-compres.md"
+    },
+    {
       "name": "Context Length Alone Hurts LLM Performance Despite Perfect Retrieval",
       "genre": "article",
       "url": "https://arxiv.org/abs/2510.05381",
@@ -33202,6 +33220,24 @@
       ],
       "fetched_at": "2026-12-04T08:29:36.389938+00:00",
       "path": "articles/2026-11-10-author-cursor-projects-is-now-multiplayer.md"
+    },
+    {
+      "name": "Cygamesの作品内AI利用方針とAI研究開発についての株主総会報道",
+      "genre": "article",
+      "url": "https://0115765.com/archives/218912",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は株主総会での取締役発言として方針を報じているが、この記事内で株主総会の公式記録や発言の独立した一次資料は確認できない。記事の報道内容と会社の公式発表を区別して参照すること。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/OtakuLabJP/status/2135237353782591674"
+      ],
+      "fetched_at": "2026-12-23T00:00:38.911509+00:00",
+      "path": "articles/2026-12-22-author-cygames-ai-ai.md"
     },
     {
       "name": "CytoNucs: Hierarchical Instance Segmentation in 2D and 3D with StarDist-Guided Mask Refinement",
@@ -37950,6 +37986,24 @@
       "path": "articles/2026-11-12-author-liquidcodec-high-fidelity-audio-tokenization-optimized-for-speed.md"
     },
     {
+      "name": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.06318",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "キャッシュメモリ90〜99%削減や生成品質・推論速度の改善は論文著者らの実験報告であり、ここでは独立に再現・検証していない。論文は手法と実験設定を示すが、対象実装の実用環境での動作や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2135487366995611751"
+      ],
+      "fetched_at": "2026-12-22T23:53:50.846973+00:00",
+      "path": "articles/2026-12-03-author-liteca-memory-efficient-feature-caching-for-diffusion-acceleration.md"
+    },
+    {
       "name": "LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment",
       "genre": "article",
       "url": "https://arxiv.org/abs/2603.00042",
@@ -41459,6 +41513,24 @@
       ],
       "fetched_at": "2026-12-08T15:33:15.530518+00:00",
       "path": "articles/2026-12-06-author-rtx-4060-ti-8gb-qwen4-35b-a3b-rustingstrata-llama.cpp.md"
+    },
+    {
+      "name": "RTX 5070 Ti ×2で288.8 tok/s：P2P不可の環境でQwen4-35B-A3Bを独自TP=2化した記録",
+      "genre": "article",
+      "url": "https://zenn.dev/keithval/articles/qwen4-tp2-288tps",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された性能値・実装・出力一致は著者の報告であり、独立には検証していない。記載環境や実装の配布先・再現用コードは記事から確認できず、別環境での実用性と再現性は未確認。著者自身も5プロンプトでの評価に限られ、日本語品質や長文精度の評価、長時間運用を未確認としている。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2135491374267154576"
+      ],
+      "fetched_at": "2026-12-22T23:50:19.487726+00:00",
+      "path": "articles/2026-12-15-author-rtx-5070-ti-2-288.8-tok-s-p2p-qwen4-35b-a3b-tp-2.md"
     },
     {
       "name": "RackNerd・AdminBoltの無料VPS配布とAdminBolt試用・フィードバック手順",
@@ -46743,6 +46815,24 @@
       ],
       "fetched_at": "2026-12-05T09:41:03.400062+00:00",
       "path": "articles/2026-11-19-author-regservice.md"
+    },
+    {
+      "name": "人生进阶指南：一个普通人的失败、恢复与重新学习",
+      "genre": "article",
+      "url": "https://byoungd.github.io/up/",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順や方法の実用性・再現性は独立に検証していない。本文には著者の経験・見解も含まれ、著者自身が研究結果や成功保証ではないと説明している。心理・身体の問題には専門家への相談を案内している。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122663542482432358"
+      ],
+      "fetched_at": "2026-12-22T23:50:11.699977+00:00",
+      "path": "articles/2026-11-23-author-8b8fca8c.md"
     },
     {
       "name": "今週のCGとAI #3 ── AIが「制作の流れ」に合わせてきた週",
@@ -52458,6 +52548,37 @@
       "fetched_at": "2026-12-18T12:33:02.596838+00:00",
       "path": "entries/coding-agent/yusufkaraaslan-skill_seekers.md",
       "summary": "公式READMEは、ドキュメント、リポジトリ、ファイルからAIエージェント向けの再利用可能なスキルを作成できると説明しています。SKILL.mdを入口に、関連する例・API情報・ソース資料を参照する構成です。READMEには、複数ソースの組み合わせ、ローカルファイルの利用、検索用インデックスの作成、複数エージェント向け"
+    },
+    {
+      "name": "React Doctor",
+      "genre": "coding-agent",
+      "url": "https://github.com/millionco/react-doctor",
+      "repo": "millionco/react-doctor",
+      "license": "unknown",
+      "stars": 15355,
+      "forks": 510,
+      "open_issues": 536,
+      "size_kb": 138783,
+      "language": "TypeScript",
+      "created": "2026-02-13",
+      "updated": "2026-12-21",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/awe0_io/status/2122665855062614071"
+      ],
+      "fetched_at": "2026-12-23T00:00:15.535332+00:00",
+      "path": "entries/coding-agent/millionco-react-doctor.md",
+      "summary": "公式READMEによると、stateやeffects、パフォーマンス、アーキテクチャ、セキュリティ、アクセシビリティ、保守性に関する問題を決定論的に検査します。Next.js、Vite、Astro、TanStack、React Native、Expoで構築されたReactプロジェクトに対応すると説明されています。Cla"
     },
     {
       "repo": "OrchestratorInc/agent-orchestrator",
@@ -79372,6 +79493,37 @@
       "summary": "AI生成のピクセルアートからピクセルグリッドを復元し、各セルを1ピクセルに整える。通常画像をピクセルアートに変換する用途にも使える。READMEにはブラウザーとNode.jsで動作するとある。"
     },
     {
+      "name": "LiteCa",
+      "genre": "image-gen",
+      "url": "https://github.com/samynhn/LiteCa",
+      "repo": "samynhn/LiteCa",
+      "license": "Apache-2.0",
+      "stars": 97,
+      "language": "Python",
+      "created": "2026-12-03",
+      "updated": "2026-12-18",
+      "forks": 8,
+      "open_issues": 5,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 71031,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2135487366995611751"
+      ],
+      "fetched_at": "2026-12-22T23:53:53.227144+00:00",
+      "path": "entries/image-gen/samynhn-liteca.md",
+      "summary": "READMEでは、LiteCaを拡散モデル向けの学習不要・組み込み可能な特徴キャッシュ方式と説明している。AdaLNゲートの低ランクな時間構造を利用し、残差キャッシュとゲート重み付き特徴キャッシュを保持する。作者の説明では、画像・動画の実験で、モジュール単位のキャッシュと比べて特徴キャッシュのメモリを90〜99%削減し"
+    },
+    {
       "name": "ComfyUI-PhotoDeblur",
       "genre": "image-gen",
       "url": "https://github.com/porfeng/ComfyUI-PhotoDeblur",
@@ -79696,6 +79848,37 @@
       "type": "repo",
       "path": "entries/image-gen/tky-27-iris-3b-metal.md",
       "summary": "Apple Silicon 上で **Iris-3B のテキスト→画像生成をローカル実行**する推論エンジン。PyTorch MPS と自作の Metal カーネルで実装している。"
+    },
+    {
+      "name": "ChatR Labs Uncensored Omni — Quantized (Qwen-Image-2.1)",
+      "genre": "image-gen",
+      "url": "https://github.com/chatrlabs/Qwen-Image-2.1-Uncensored-Omni",
+      "repo": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni",
+      "license": "unknown",
+      "stars": 44,
+      "language": "Python",
+      "created": "2026-10-29",
+      "updated": "2026-12-04",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 41,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「無審査」「成人プロンプトへの追従率」「低VRAMでの動作」などの投稿者による効果・性能主張は、このREADMEの記載からは確認できない。README記載の設定や動作が個別環境で再現するかは未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122668075149557921"
+      ],
+      "fetched_at": "2026-12-23T00:03:44.886337+00:00",
+      "path": "entries/image-gen/chatrlabs-qwen-image-2.1-uncensored-omni.md",
+      "summary": "Qwen-Image-2.1を基にしたrank-128アダプターを強度1.0でマージし量子化したモデル。READMEは、同一モデルでテキストからの画像生成と画像編集に対応すると説明している。GGUFはComfyUIで両方の用途に使える。"
     },
     {
       "repo": "sepiablue-ai/ComfyUI-MossPanelDataset",
@@ -88573,6 +88756,25 @@
       "summary": "xAI（Grok）の公式ボットマーケットプレイス。特定の仕事向けに設定済みの「Grok Bot」を探し、自分のアカウントに追加して業務を任せるためのリンク。"
     },
     {
+      "name": "Heretic",
+      "genre": "link-service",
+      "url": "https://heretic-project.org/",
+      "pricing": "free",
+      "pricing_detail": "公式サイトはGNU AGPL version 3 or laterで公開されたFree Softwareと説明。料金プランの記載は確認できず。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122668075149557921"
+      ],
+      "fetched_at": "2026-12-23T00:04:43Z",
+      "path": "links/link-service/heretic-project.org-heretic.md",
+      "summary": "Hereticの公式サイト。Python環境でLLMの挙動を変更するツールのインストール、実行、設定方法を案内する。"
+    },
+    {
       "name": "Hugging Face",
       "genre": "link-service",
       "url": "https://huggingface.co/",
@@ -89451,6 +89653,25 @@
       "fetched_at": "2026-12-17T00:00:00Z",
       "path": "links/link-service/autoclaw.zhipuai.cn-autoclaw.md",
       "summary": "智谱のAutoClaw公式サービスページ。製品情報とダウンロード先を案内する。"
+    },
+    {
+      "name": "江山时序 · 中国历史地图时间轴",
+      "genre": "link-service",
+      "url": "https://deanchen.me/jiangshan-map/",
+      "pricing": "free",
+      "pricing_detail": "公式ページのWebApplication情報では無料で利用可能（isAccessibleForFree=true）。有料条件の記載は確認できず。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2122664042791850083"
+      ],
+      "fetched_at": "2026-12-22T23:51:02Z",
+      "path": "links/link-service/deanchen.me.md",
+      "summary": "中国の歴史的な疆域や行政区画の変遷を、地図と時間軸で閲覧するWebサービス。"
     },
     {
       "repo": "morluto/rea",
@@ -97299,6 +97520,37 @@
       "summary": "AIモデルをMac上で動かし、複数エージェントからの要求、会話の継続、ツール呼び出しやスキーマに沿ったJSON応答を扱うローカルサーバーです。READMEではOpenCode、Cline、Aider、OpenHands、Claude Codeなどとの連携を説明しています。速度の数値はREADMEに記載された作者の測定報"
     },
     {
+      "name": "Swiftlet",
+      "genre": "model-serving",
+      "url": "https://github.com/leonickson1/Swiftlet",
+      "repo": "leonickson1/Swiftlet",
+      "license": "Apache-2.0",
+      "stars": 690,
+      "language": "Swift",
+      "created": "2026-08-03",
+      "updated": "2026-12-22",
+      "forks": 45,
+      "open_issues": 11,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 31,
+      "size_kb": 8357,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能・メモリ値は作者の測定報告であり、独立した実機検証や第三者による再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2135484749259141132"
+      ],
+      "fetched_at": "2026-12-22T23:52:13.481447+00:00",
+      "path": "entries/model-serving/leonickson1-swiftlet.md",
+      "summary": "Swift + Metalのランタイム。Qwen3-Next、Qwen3.5/3.6、Qwen4のMoEハイブリッドモデル群を対象とし、密なコアをメモリに常駐させ、ルーティングされたMoEエキスパートの重みをストレージからオンデマンドで読み込む。READMEでは、24 GBのM5 MacBook AirでQwen3-N"
+    },
+    {
       "repo": "gargpratyush/jev-router",
       "name": "jev-router",
       "genre": "model-serving",
@@ -100580,6 +100832,37 @@
       "summary": "GGUFおよびkaiPTQモデルをNVIDIA GPU上で推論し、OpenAI互換APIを提供する。READMEはvLLMによるバッチ処理とllama.cpp/ggmlの一部を利用すると説明している。対応モデル群やGPU別の測定値はリポジトリの速度レポートに掲載されている。性能値は対象チェックポイント、バッチ、ビルドに"
     },
     {
+      "name": "TriPi",
+      "genre": "model-serving",
+      "url": "https://github.com/visorcraft/tripi",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載の機能一覧、32モデル・101ベンチマーク対象、およびKV-Page Scoringの速度向上値は、提示されたREADME範囲では個別に確認できていません。ライセンスも取得済みメタデータでは不明です。 GitHub APIでライセンスを確認できていません。",
+      "repo": "visorcraft/tripi",
+      "stars": 14,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 8265,
+      "language": "C",
+      "created": "2026-12-13",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VisorCraft/status/2135517036352823574"
+      ],
+      "fetched_at": "2026-12-23T00:04:37.864277+00:00",
+      "path": "entries/model-serving/visorcraft-tripi.md",
+      "summary": "公式READMEは、CIX P1（Sky1 / CD8180）向けの異種LLM推論エンジンと説明しています。元投稿では、複数プロトコルのサーバー、生成制御、監視、Web UIなどを追加機能として紹介していますが、これらの詳細は提示されたREADME範囲では照合できていません。"
+    },
+    {
       "name": "ttf-conversion",
       "genre": "model-serving",
       "url": "https://github.com/oguzeldereli/ttf-conversion",
@@ -101608,6 +101891,37 @@
       "fetched_at": "2026-12-21T07:54:09.023720+00:00",
       "path": "entries/model-serving/fsn007fsn007-sculptattention-executorch.md",
       "summary": "ExecuTorch CUDAのglobal-attention 13層にSculptAttentionを組み込むパッチとTriton演算を提供する。Muse-Glimmer-1.5-30B INT4のprefillを対象とし、decode、sliding-window層、draftモデルは変更しない。作者報告ではRT"
+    },
+    {
+      "name": "Basalt Ampere Next",
+      "genre": "model-serving",
+      "url": "https://github.com/Nevern1y/Basalt-Ampere-Next",
+      "repo": "Nevern1y/Basalt-Ampere-Next",
+      "license": "MIT",
+      "stars": 1,
+      "language": "C++",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 8364,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのベンチマークは作者側の報告で、per-request測定データは公開リリース前のエンジンによるものと明記されている。公開版で同じ性能が得られるかは確認できない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2135488322009182606"
+      ],
+      "fetched_at": "2026-12-22T23:51:17.897478+00:00",
+      "path": "entries/model-serving/nevern1y-basalt-ampere-next.md",
+      "summary": "READMEによると、Windows上でNVIDIA RTX 30シリーズのGPUとシステムRAMを使ってQwen4 MoEモデルをローカル実行し、コーディングエージェント、ツール、チャット向けのOpenAI互換APIを提供する。対応パックではDFlash2による投機的デコード、ストリーミング、Responses、並列"
     },
     {
       "name": "Kimi-Weaver",
@@ -104732,6 +105046,30 @@
       "fetched_at": "2026-12-15T06:55:43Z",
       "path": "models/model-serving/obliteratus-qwen4-35b-a3b-obliterated.md",
       "summary": "配布元は、Qwen/Qwen4-35B-A3Bを基にした、拒否応答を除去したゼロLoRA改変モデルとして説明している。Hugging FaceのモデルカードにはTransformers、llama.cpp、vLLM、SGLang、Ollamaなどを使うロード・推論手順がある。"
+    },
+    {
+      "name": "Qwen4-35B-A3B-QNN（Omko 2-bit Snapdragon NPU版）",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/omko-ai/Qwen4-35B-A3B-QNN",
+      "model": "omko-ai/Qwen4-35B-A3B-QNN",
+      "license": "other",
+      "downloads": 688,
+      "likes": 4,
+      "created": "2026-12-07",
+      "updated": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・初回トークン時間・オフライン動作は配布者または投稿者の主張で、独立検証は未確認。モデルカード記載の速度は30 tok/s、投稿は27–29 tok/sとしており、測定条件の差は不明。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2135483282582331637"
+      ],
+      "fetched_at": "2026-12-22T23:52:13Z",
+      "path": "models/model-serving/omko-ai-qwen4-35b-a3b-qnn.md",
+      "summary": "モデルカードでは、Snapdragon 8 Elite Gen 5のHexagon NPU向けに2-bit化したQwen4-35B-A3B（35B MoE）と説明されている。入力はテキストのみ。Omkoの測定報告では生成速度30 tok/s、2,000-tokenプロンプト時の初回トークン8.36秒。"
     },
     {
       "name": "Qwen4-35B-A3B-Tarkh-Mobile-GGUF",
@@ -119201,6 +119539,37 @@
       "summary": "公式READMEによると、CadQueryはPythonからパラメトリックな3D CADモデルを作成するライブラリ。STEP、DXF、STL、VRML、AMF、3MFなどへの出力、フィレットやロフトなどのモデリング、部品やアセンブリの構築に対応すると説明されている。"
     },
     {
+      "name": "Redot Engine",
+      "genre": "other",
+      "url": "https://github.com/Redot-Engine/redot-engine",
+      "repo": "Redot-Engine/redot-engine",
+      "license": "MIT",
+      "stars": 6221,
+      "language": "C++",
+      "created": "2017-10-13",
+      "updated": "2026-12-18",
+      "forks": 364,
+      "open_issues": 81,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1549793,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MCPのセットアップ手順本文は添付READMEに含まれていません。Nix以外のビルド依存関係や詳細な実行条件も、このREADMEだけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122668323645051067"
+      ],
+      "fetched_at": "2026-12-22T23:55:47.935381+00:00",
+      "path": "entries/other/redot-engine-redot-engine.md",
+      "summary": "公式READMEによると、Redotは単一のインターフェースで2Dおよび3Dゲームを作成できるクロスプラットフォームのゲームエンジンです。Linux、macOS、Windows、Android、iOS、Web、コンソール向けのエクスポートに対応すると説明されています。エディター内からクラスリファレンスを参照でき、MCP"
+    },
+    {
       "name": "Blockbench",
       "genre": "other",
       "url": "https://github.com/JannisX11/blockbench",
@@ -130989,6 +131358,37 @@
       "summary": "物体レベルの知覚（物体検出、指示対象の位置特定、カウント、ポイント指示、OCR）と、画素レベルの知覚（指示セグメンテーション、プロンプタブルなアルファマット）を1つの視覚言語モデルで扱う。"
     },
     {
+      "name": "Skykeep",
+      "genre": "other",
+      "url": "https://github.com/YashwanthKamireddi/Skykeep",
+      "repo": "YashwanthKamireddi/Skykeep",
+      "license": "GPL-3.0",
+      "stars": 1106,
+      "language": "Rust",
+      "created": "2026-10-20",
+      "updated": "2026-12-17",
+      "forks": 73,
+      "open_issues": 9,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 93126,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122664800706822435"
+      ],
+      "fetched_at": "2026-12-22T23:53:07.370827+00:00",
+      "path": "entries/other/yashwanthkamireddi-skykeep.md",
+      "summary": "公式READMEによると、SkykeepはApple Notes、Reminders、Calendar、Contacts、iCloud Drive、iCloud PhotosをWindows・Linux・Android上で利用するアプリです。READMEは、iPhone・iPad・Macとの双方向同期、DriveとPh"
+    },
+    {
       "name": "satmux",
       "genre": "other",
       "url": "https://github.com/Th0rgal/satmux",
@@ -132701,6 +133101,37 @@
       "fetched_at": "2026-12-20T07:26:34.297773+00:00",
       "path": "entries/other/meshinspector-meshlib.md",
       "summary": "公式READMEは、メッシュ修復、ブーリアン演算、簡略化、リメッシュ、点群のメッシュ化などを機能として挙げている。ボクセル修復は穴や自己交差、非多様体エッジを処理すると説明し、表面を再サンプリングするため出力が入力より密になるとも記載している。投稿の「fast」は投稿者の評価であり、ここでは独立に検証していない。"
+    },
+    {
+      "name": "Who Are You",
+      "genre": "other",
+      "url": "https://github.com/yt1988/who-are-you",
+      "repo": "yt1988/who-are-you",
+      "license": "MIT",
+      "stars": 858,
+      "language": "HTML",
+      "created": "2026-11-01",
+      "updated": "2026-12-19",
+      "forks": 125,
+      "open_issues": 0,
+      "commits_30d": 68,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 397148,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿の「内置 133 个嗅探器」という記載と、公式READMEのスニファー数136が食い違う。 投稿はスニファー数を133と記載するが、公式READMEは136と記載している。投稿のA～F評価や修正案などの紹介は投稿者の説明であり、実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2122664704825073715"
+      ],
+      "fetched_at": "2026-12-23T00:00:05.770471+00:00",
+      "path": "entries/other/yt1988-who-are-you.md",
+      "summary": "公式READMEによると、サイトを開いたときにブラウザーから読み取れる情報を表示し、読み取り結果同士を照合して環境の不一致を示す。指紋、DNS、WebRTC、タイムゾーン、言語、プロキシなどの確認ページが案内されている。READMEはスニファーを136個と記載。投稿者はA～F評価と修正案があると紹介している。"
     },
     {
       "name": "HOPEJr",
@@ -145203,6 +145634,30 @@
       "fetched_at": "2026-12-21T12:39:55Z",
       "path": "models/other/obliteratus-deepseek-v4.1-flash-1214-obliterated.md",
       "summary": "テキスト生成用モデル。作者はチャットと推論モードへの対応、拒否応答の低減を報告している。評価結果は作者の測定による。"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-oQ2.5e-mtp-lessthink",
+      "genre": "other",
+      "url": "https://huggingface.co/CBNCBN/DeepSeek-V4.1-Flash-1214-oQ2.5e-mtp-lessthink",
+      "model": "CBNCBN/DeepSeek-V4.1-Flash-1214-oQ2.5e-mtp-lessthink",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の説明では各ベンチマークは1回実行。編集の効果と再現性は独立確認していない。指定モデルのREADMEを直接取得できず、実行条件や詳細手順は確認できていない。",
+      "downloads": 408,
+      "likes": 0,
+      "created": "2026-12-19",
+      "updated": "2026-12-22",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2135489927962153247"
+      ],
+      "fetched_at": "2026-12-22T23:50:34Z",
+      "path": "models/other/cbncbn-deepseek-v4.1-flash-1214-oq2.5e-mtp-lessthink.md",
+      "summary": "作者は、DeepSeek-V4.1-Flash-1214の2.5-bit MLX量子化モデルの重みを直接編集し、推論時の過剰な自己反省を抑える試みとして公開しています。ベンチマークのトークン削減率や性能への影響は作者の報告であり、独立実測ではありません。"
     },
     {
       "name": "FLUNG 8B",
