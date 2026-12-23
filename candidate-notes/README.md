@@ -102,6 +102,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: wolfur の投稿](https://x.com/wolfur/status/2122803446084481372)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: wngxiochun41015 の投稿](https://x.com/wngxiochun41015/status/2135383342249877857)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/pydantic/monty>。
 - [X: wired_jp の投稿](https://x.com/wired_jp/status/2135134971568496728)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: wakk5252 の投稿](https://x.com/wakk5252/status/2134081581316972704)
@@ -802,6 +804,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2135594693648113826)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2135578986105434442)
+  - 公開に必須の根拠がそろっていません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2135578963401703656)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2135564970834514127)
@@ -812,6 +816,9 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2135510971691278612)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2135501175063785772)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2135501146253148266)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: mapte_fireball の投稿](https://x.com/mapte_fireball/status/2135340219662790766)
@@ -932,6 +939,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: higgsfield_ai の投稿](https://x.com/higgsfield_ai/status/2122751206187802945)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
+- [X: heynexushq の投稿](https://x.com/heynexushq/status/2135441024965083295)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: hey_hamida の投稿](https://x.com/hey_hamida/status/2134059585434755311)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: haruka_apps の投稿](https://x.com/haruka_apps/status/2135295803988295762)
@@ -1142,6 +1151,9 @@
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Tencent-Hunyuan/HunyuanVideo>。
   - GitHub APIで元のリポジトリを確認できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/heygen-com/hyperframes>。
+- [X: drops609 の投稿](https://x.com/drops609/status/2122811248702079188)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: double_burger_2 の投稿](https://x.com/double_burger_2/status/2135309680042033312)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: double_burger_2 の投稿](https://x.com/double_burger_2/status/2122596062946873713)
@@ -2006,6 +2018,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: OpenAI の投稿](https://x.com/OpenAI/status/2122750124543926515)
   - 公開に必須の根拠がそろっていません。
+- [X: OnwUh12 の投稿](https://x.com/OnwUh12/status/2135336597180862600)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: OlatundeAI の投稿](https://x.com/OlatundeAI/status/2135386866182471950)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: OLDPANN の投稿](https://x.com/OLDPANN/status/2135297013168460088)
@@ -2438,6 +2452,8 @@
 - [X: ChrisHKAI の投稿](https://x.com/ChrisHKAI/status/2122599494110101611)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Chenfacai0 の投稿](https://x.com/Chenfacai0/status/2135589212502048923)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Chenfacai0 の投稿](https://x.com/Chenfacai0/status/2135433184456368531)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Chenfacai0 の投稿](https://x.com/Chenfacai0/status/2135425886123864192)
@@ -2634,6 +2650,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/nabushhh/status/2133890550847721656>。
 - [X: 0xCodila の投稿](https://x.com/0xCodila/status/2135148291172004008)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: 0xCheshire の投稿](https://x.com/0xCheshire/status/2135562680287343045)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: 0xCarrera の投稿](https://x.com/0xCarrera/status/2122674225265734070)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/FFmpeg/FFmpeg>。
 - [X: 0x5668_nft の投稿](https://x.com/0x5668_nft/status/2122657683568562618)
