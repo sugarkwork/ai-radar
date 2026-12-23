@@ -8,21 +8,59 @@
 
 ## 2026-12-24（日本時間）
 
+- [X: wquguru の投稿](https://x.com/wquguru/status/2122910450111443289)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tutuMochi の投稿](https://x.com/tutuMochi/status/2135646429460976015)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2135612782485918145)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2135624068703633688)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/maiyu-swe/anima-nekoverse>。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2135621927951892683)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2122933239568547947)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2135728303675977908)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2135639946610520344)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2135624387487277428)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2135617628840579155)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: menghuanbiu の投稿](https://x.com/menghuanbiu/status/2135609093624922214)
+  - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: masahirochaen の投稿](https://x.com/masahirochaen/status/2135723378158031035)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: gelen5_young の投稿](https://x.com/gelen5_young/status/2135616499138298175)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: daaihq の投稿](https://x.com/daaihq/status/2122933888830116265)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: LiuGuang710820 の投稿](https://x.com/LiuGuang710820/status/2135609710971887827)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2135624708951515397)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Leviwoyun/status/2135584687301226504>。
+- [X: Leviwoyun の投稿](https://x.com/Leviwoyun/status/2135606860019630326)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: KanaWorks_AI の投稿](https://x.com/KanaWorks_AI/status/2135611433564180878)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: KOF97AI の投稿](https://x.com/KOF97AI/status/2135715668653953046)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: KOF97AI の投稿](https://x.com/KOF97AI/status/2135712657462497727)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: KOF97AI の投稿](https://x.com/KOF97AI/status/2135703036471423331)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/THU-MAIC/OpenMAIC>。
 - [X: KOF97AI の投稿](https://x.com/KOF97AI/status/2135623958049300810)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: KOF97AI の投稿](https://x.com/KOF97AI/status/2135618042121875833)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: Jackmudr の投稿](https://x.com/Jackmudr/status/2135670942550692150)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/crazyMLguy/status/2135487326176632862>。
 - [X: Eason__08 の投稿](https://x.com/Eason__08/status/2135632760308154424)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: ChenMing07 の投稿](https://x.com/ChenMing07/status/2135633252660719903)
