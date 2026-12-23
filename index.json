@@ -1,5 +1,5 @@
 {
-  "count": 6253,
+  "count": 6260,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -20529,6 +20529,37 @@
       "summary": "ターミナルとデスクトップで動作するローカル優先のエージェント環境。バックグラウンドのRust Runtime Hostがモデル実行、サンドボックス、権限、SQLite状態を管理し、実行・承認・ツール受領の記録を保持するとREADMEに記載されている。"
     },
     {
+      "name": "rLLM",
+      "genre": "agent-framework",
+      "url": "https://github.com/rllm-org/rllm",
+      "repo": "rllm-org/rllm",
+      "license": "Apache-2.0",
+      "stars": 5962,
+      "language": "Python",
+      "created": "2025-01-26",
+      "updated": "2026-12-18",
+      "forks": 656,
+      "open_issues": 243,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 143203,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実際の環境での動作・再現性は未確認です。READMEのPython API例には `api_key=[redacted]\")` と読める不正なコード片が含まれているため、そのまま実行できる手順としては扱えません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2134065593934610778"
+      ],
+      "fetched_at": "2026-12-23T02:59:07.255849+00:00",
+      "path": "entries/agent-framework/rllm-org-rllm.md",
+      "summary": "公式READMEは、rLLMを言語エージェントの強化学習用オープンソースフレームワークと説明しています。Claude Code、Codex、mini-swe-agentなどのCLIハーネス、Docker・Daytona・Modal・ローカルの実行環境、verl・tinker・Fireworksの訓練バックエンドを挙げ、"
+    },
+    {
       "name": "Agent Laboratory",
       "genre": "agent-framework",
       "url": "https://github.com/SamuelSchmidgall/AgentLaboratory",
@@ -33402,6 +33433,24 @@
       "path": "articles/2026-11-13-author-comfyui-easy-use.md"
     },
     {
+      "name": "ComfyUIノード Hunyuan-Trellis2-ROCm：既存メッシュにTRELLIS.2でPBRテクスチャを生成する手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/comfyui-hunyuan-trellis2-rocm",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AMD RX 7800 XT・Windows 11の1環境での作者報告であり、記事側では実機検証していない。NVIDIA・Linuxでの動作や他の形状での結果は未確認。処理時間も作者の1画像での計測。モデルの利用条件は個別に異なるため、利用前に各モデルの条件を確認すること。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2134065193470820858"
+      ],
+      "fetched_at": "2026-12-23T02:53:25.008339+00:00",
+      "path": "articles/2026-12-15-author-comfyui-hunyuan-trellis2-rocm-trellis.2-pbr.md"
+    },
+    {
       "name": "Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.06043",
@@ -38448,6 +38497,42 @@
       ],
       "fetched_at": "2026-11-29T09:22:43.139080+00:00",
       "path": "articles/2026-10-30-author-latent-sparse-attention-towards-subquadratic-ultra-long-context-attention.md"
+    },
+    {
+      "name": "LatentSurflo: Generative Model of Consistent 3D Surface Flows",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.29386",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文本文によると実装コードは確認時点で公開予定（coming soon）。投稿文の「6ベンチマーク」「従来Surflo比1.2–1.5倍」という説明は、論文要旨および著者ページにある「8ベンチマーク」と一致しないため、論文の比較結果の詳細としては採用しない。実用環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134061145933640038"
+      ],
+      "fetched_at": "2026-12-23T03:01:22.569980+00:00",
+      "path": "articles/2026-12-17-author-latentsurflo-generative-model-of-consistent-3d-surface-flows-827f235cd3ad5f02.md"
+    },
+    {
+      "name": "LatentSurflo: Generative Model of Consistent 3D Surface Flows",
+      "genre": "article",
+      "url": "https://anttwo.github.io/latentsurflo/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実装コードはプロジェクトページで「coming soon」とされ、再現・実用性は未確認です。未観測領域の形状は生成された一つの妥当な補完であり、実際の形状を保証しません。性能値は著者らが論文で報告したベンチマーク結果です。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134061145933640038"
+      ],
+      "fetched_at": "2026-12-23T03:01:16.941000+00:00",
+      "path": "articles/2026-12-17-author-latentsurflo-generative-model-of-consistent-3d-surface-flows.md"
     },
     {
       "name": "Lawyer with too many GPUs, part 4: DeepSeek-V4.1-Flash on eight V100s",
@@ -49497,6 +49582,24 @@
       ],
       "fetched_at": "2026-12-20T11:19:14.822415+00:00",
       "path": "articles/2026-12-20-author-skill-mcp.md"
+    },
+    {
+      "name": "米哈游通用游戏AI「Gamer」の研究紹介",
+      "genre": "article",
+      "url": "https://www.ithome.com/1/028/503.htm",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が紹介する性能値やデモは研究チームの報告として扱う。公式プロジェクトページは結果が評価設定に限られると明記しており、一般の環境での実用性・再現性は未確認。公式リポジトリではStreaming-vLLMの実装・利用手順を今後公開予定としている。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122712238607995219"
+      ],
+      "fetched_at": "2026-12-23T02:59:37.760067+00:00",
+      "path": "articles/2026-11-17-author-ai-gamer.md"
     },
     {
       "name": "米商務省、AI半導体へのリモートアクセス規制を拡大",
@@ -108790,6 +108893,37 @@
       "fetched_at": "2026-11-20T03:11:42.098450+00:00",
       "path": "entries/other/syncthing-syncthing.md",
       "summary": "2台以上のコンピューター間でファイルを継続的に同期するソフトウェアです。"
+    },
+    {
+      "name": "Svelte",
+      "genre": "other",
+      "url": "https://github.com/sveltejs/svelte",
+      "repo": "sveltejs/svelte",
+      "license": "MIT",
+      "stars": 90341,
+      "language": "JavaScript",
+      "created": "2016-11-20",
+      "updated": "2026-12-23",
+      "forks": 5467,
+      "open_issues": 914,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 128659,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Ryrenz/status/2122716434446811225"
+      ],
+      "fetched_at": "2026-12-23T02:58:01.987271+00:00",
+      "path": "entries/other/sveltejs-svelte.md",
+      "summary": "宣言的なコンポーネントを効率的なJavaScriptに変換し、DOMを更新するWebアプリケーション開発用コンパイラ。DOMを「surgically updates」すると公式READMEは説明しています。"
     },
     {
       "name": "MinerU",
@@ -171702,6 +171836,22 @@
       "risk_notes": "主張と確認結果: (1) 8,912フォロワー・94.2%顔一致・$55・Day1→7の再生遷移は、動画内の自作ダッシュボード（TWIN LAB / dead internet test 01）のKPI表示が唯一の出所で、外部計測も第三者検証もない。画面のKPIは 336,935 / 12-56 / 8-8 / 94.2% / 8,912 と進行し、フッターは『spend $55 / week · humans in loop 0』で、本文の『$55 spent』とは単位が食い違う。(2) 双子アカウント @not_john.exe はX・TikTokのいずれでも発見できず、8,912フォロワーの受け皿を確認できない。(3) 元ネタのTikTok @john_stockman は実在し、bioに『Ai Influencer』と明記、2026-11-08時点のミラー集計で416.9Kフォロワー/11.01M likes/85本。投稿の336,935・8.75M likesは10/19時点のスナップショットとして整合的だが、『上位12本が10.6M〜232.8K』は確認できず（ミラーで見える直近20本は0.1〜1.23M）。(4) Karpathyの元ポストは実在（2026-04-02、現在22.0M views）で内容も一致するが、本人は16M viewsとは書いておらず、人物の複製は想定していない。(5) クローラのコード・配布物は無く（GitHubに著者アカウント無し、該当リポジトリ0件）、手順の実物は2026-10-11の記事にあるHiggsfield AI Influencer＋Genjutsuの操作と、自前スクリプトの説明に留まる。(6) 実在アカウントの動画・音源・顔を読み取り複製する行為は、TikTokのなりすまし/著作権ポリシー、音源権利、各プラットフォームのAI生成表示義務の確認が必要で、著者自身も記事でAI表示を推奨している。",
       "fetched_at": "2026-11-08T08:45:00Z",
       "path": "articles/2026-10-19-y0urdumble-dumble-ai-12-8-y0urdumble.md"
+    },
+    {
+      "name": "AI動画の今週(9)——12月第3週に見た7本",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/19/ai-video-weekly-09/",
+      "published": "2026-12-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134061914481365051"
+      ],
+      "fetched_at": "2026-12-23T03:00:09.246786+00:00",
+      "path": "articles/2026-12-19-author-ai-9-12-3-7.md"
     },
     {
       "type": "article",
