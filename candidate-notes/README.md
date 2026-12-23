@@ -363,6 +363,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ainewshublive の投稿](https://x.com/ainewshublive/status/2135661805577896089)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2135708744067830143)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/aivv73/Anima-Gem-3.8B>。
 - [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2135708710509199825)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_yicheng の投稿](https://x.com/ai_yicheng/status/2122943799655890950)
@@ -383,6 +385,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2135710521164701749)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2135708888020176917)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/InternScience/Sage-A1.5-27B>。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2135708886602535131)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2135708801063952409)
@@ -584,6 +588,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2122983608633762104)
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2122979881558679881)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2122967404468990389)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: N01ennn の投稿](https://x.com/N01ennn/status/2135725006747218004)
@@ -658,6 +664,14 @@
 - [X: JackyPengcnm の投稿](https://x.com/JackyPengcnm/status/2135655609085338093)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: JackyPengcnm の投稿](https://x.com/JackyPengcnm/status/2135524517472551176)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: JackyPengcnm の投稿](https://x.com/JackyPengcnm/status/2135524376531349888)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: JackyPengcnm の投稿](https://x.com/JackyPengcnm/status/2135524234583490562)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: JackyPengcnm の投稿](https://x.com/JackyPengcnm/status/2135524049954763011)
+  - 下書きが公開用の検証基準を満たしていません。 確認できた対象種別: プロンプト。
+- [X: JackyPengcnm の投稿](https://x.com/JackyPengcnm/status/2135523834954735856)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Jackmudr の投稿](https://x.com/Jackmudr/status/2135670942550692150)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
