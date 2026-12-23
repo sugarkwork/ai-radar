@@ -1,5 +1,5 @@
 {
-  "count": 6813,
+  "count": 6815,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -32007,6 +32007,37 @@
       "summary": "以认知科学与工程实践为主线介绍 Agent Memory：梳理工作记忆、情景记忆、语义记忆、程序性记忆，以及记忆系统的写入器、存储与索引、管理器、检索器四个组件和输入、维护、输出三条数据流。还讨论 RAG 与 Agent Memory 的关系、代表性系统设计、评测基准和设计原则。仓库列有五个配套实验，涵盖上下文管理、记"
     },
     {
+      "name": "AI 羊毛雷达 · 每日 AI 福利深度实操手册",
+      "genre": "article",
+      "url": "https://github.com/ai-deal-radar/daily-manuals",
+      "repo": "ai-deal-radar/daily-manuals",
+      "license": "unknown",
+      "stars": 10,
+      "language": "unknown",
+      "created": "2026-12-11",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 81,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "特典の期限・対象資格・付与量は変更される可能性があり、実際の利用条件や手順の再現性は未確認。READMEも最終条件は各公式サイトで確認するよう案内している。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/c3qee/status/2135749328107114925"
+      ],
+      "fetched_at": "2026-12-23T16:41:46.621844+00:00",
+      "path": "entries/article/ai-deal-radar-daily-manuals.md",
+      "summary": "READMEは、AIサービスの特典情報と実用手順をまとめ、公式サイトや個別手順書へ案内する。投稿に挙げられたWorkBuddy混元Hy4 flash、阿里百炼、蚂蚁数科MaaS、秒悟Meooの各項目が掲載されている。"
+    },
+    {
       "name": "$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）",
       "genre": "article",
       "url": "https://x.com/Bober_smart/status/2113248494232170760",
@@ -54730,6 +54761,24 @@
       ],
       "fetched_at": "2026-12-22T20:53:51.444144+00:00",
       "path": "articles/2026-11-16-author-codex-glasser-ai.md"
+    },
+    {
+      "name": "用 Muse、Google Flow 零成本做商业引流视频（实测教程）",
+      "genre": "article",
+      "url": "https://x.com/i/article/2135354797473550337",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者はMuseの無料枠、Google FlowのPro会員特典クレジット、ChatCutの無償利用で費用を抑えたと述べているが、各サービスの現在の料金・利用条件や継続的な無料枠はこの記事だけでは確認できない。著者が述べる生成結果・品質評価も独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/situking/status/2135722098710507736"
+      ],
+      "fetched_at": "2026-12-23T16:46:20.922951+00:00",
+      "path": "articles/2026-12-22-author-muse-google-flow.md"
     },
     {
       "name": "用 YouArt Desktop 复刻 YouTube 短视频：作者的制作流程与体验",
