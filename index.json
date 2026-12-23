@@ -1,5 +1,5 @@
 {
-  "count": 6583,
+  "count": 6600,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1769,6 +1769,37 @@
       "summary": "文章や SVG をもとに Lottie JSON を作成する。付属プレイヤーでエージェントの変更を確認し、再生位置を動かしながら調整できる。 [README](https://raw.githubusercontent.com/diffusionstudio/lottie/main/README.md)"
     },
     {
+      "name": "KalidoKit",
+      "genre": "3d-motion",
+      "url": "https://github.com/yeemachine/kalidokit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はリアルタイムの顔・身体追跡と紹介するが、READMEでは検出済みランドマークを処理するソルバーと説明している。 READMEは公式に非推奨と明記。元投稿の「real-time face and body tracking」に対し、実際は外部モデルの検出結果を変換するライブラリ。脚の計算はREADMEで作業中とされる。",
+      "repo": "yeemachine/kalidokit",
+      "stars": 5752,
+      "forks": 722,
+      "open_issues": 31,
+      "size_kb": 18874,
+      "language": "TypeScript",
+      "created": "2021-10-08",
+      "updated": "2025-08-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135675028217938007"
+      ],
+      "fetched_at": "2026-12-23T10:24:20.836751+00:00",
+      "path": "entries/3d-motion/yeemachine-kalidokit.md",
+      "summary": "MediaPipe/TensorFlow.js系モデルのランドマークを受け取り、顔のブレンドシェイプや関節の回転を計算する。READMEではVRMとLive2Dのリグ用途を紹介している。"
+    },
+    {
       "name": "regl",
       "genre": "3d-motion",
       "url": "https://github.com/regl-project/regl",
@@ -3161,6 +3192,35 @@
       "fetched_at": "2026-12-21T09:13:35.989448+00:00",
       "path": "entries/3d-motion/academa-labs-manimgx.md",
       "summary": "READMEによると、Manim CEのAPIを用いたPythonコードから2D・3Dアニメーションを生成する。曲面、メッシュ、カメラ移動、数式、音声との同期を扱い、manimgx inspectで絵コンテや2D配置を確認できる。ブラウザーではPyodideとWebGPUを使用する。"
+    },
+    {
+      "name": "EasyVtuber",
+      "genre": "3d-motion",
+      "url": "https://github.com/yuyuyzl/EasyVtuber",
+      "repo": "yuyuyzl/EasyVtuber",
+      "stars": 3112,
+      "forks": 275,
+      "open_issues": 5,
+      "size_kb": 106041,
+      "language": "Python",
+      "created": "2022-04-23",
+      "updated": "2026-02-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135675028217938007"
+      ],
+      "fetched_at": "2026-12-23T10:24:30.289422+00:00",
+      "path": "entries/3d-motion/yuyuyzl-easyvtuber.md",
+      "summary": "静止画像と姿勢情報からVTuberの画像を生成する。iFacialMocap、OpenSeeFace、OpenCV、マウス・音声入力を選択できる。OBSへの出力はSpout2による透明通道付き出力や仮想カメラを利用できるとREADMEは説明する。"
     },
     {
       "name": "Blotter",
@@ -10944,6 +11004,35 @@
       "summary": "READMEでは、架空のパリのベーカリー「Maison Levain」を歩いて見て回るインタラクティブな3Dサイトとして紹介されている。屋根を外したドールハウス表示から、部屋を選んで屋根を戻し、目線の高さで店内に入る。5か所の移動、ミニマップ、俯瞰表示、照明やオーブン等の切替、商品ドットを押してクロワッサンの箱を満たす"
     },
     {
+      "name": "Afterfield",
+      "genre": "3d-motion",
+      "url": "https://github.com/Sixxxb/Afterfield",
+      "repo": "Sixxxb/Afterfield",
+      "stars": 65,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 146234,
+      "language": "Swift",
+      "created": "2026-12-08",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 13,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133932798448710072"
+      ],
+      "fetched_at": "2026-12-23T10:29:03.067839+00:00",
+      "path": "entries/3d-motion/sixxxb-afterfield.md",
+      "summary": "LiDARとARKitを利用して室内のGaussianマップを逐次構築する。Orbit、Walk、Playでシーンを探索でき、3DGS PLYまたは学習用データセットを書き出せる。作者によると、追跡・学習・描画は端末内で動作する。鏡、光沢面、黒い面などの再現には制約がある。"
+    },
+    {
       "name": "Maya Scene IO",
       "genre": "3d-motion",
       "url": "https://github.com/MenuuTUX/maya-scene-io",
@@ -12363,6 +12452,37 @@
       "summary": "Gaussian splatによる表示、衝突メッシュ、占有マップを使った3Dシーンの閲覧と経路計画。作者の報告ではデモの既知障害物を考慮した経路は5.27 m。未知セルにも余裕を設けると最遠の残存目標に到達できない。"
     },
     {
+      "name": "LAGOON",
+      "genre": "3d-motion",
+      "url": "https://github.com/REEF3D/LAGOON",
+      "repo": "REEF3D/LAGOON",
+      "stars": 17,
+      "forks": 3,
+      "open_issues": 2,
+      "size_kb": 36237,
+      "language": "Python",
+      "created": "2026-09-27",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 66,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tokufxug/status/2135554081481736635"
+      ],
+      "fetched_at": "2026-12-23T10:31:20.836744+00:00",
+      "path": "entries/3d-motion/reef3d-lagoon.md",
+      "summary": "READMEによると、REEF3Dの計算結果を3D表示し、自由表面、底面、断面、流線、粒子などを時系列で探索できる。波高計や6DOFの力・運動のグラフを3D表示と連動させ、論文用図表や動画を作成できる。Blender Cyclesによる描画とPythonスクリプトへの操作履歴の出力にも対応すると説明されている。"
+    },
+    {
       "type": "repo",
       "name": "VRMkimodo",
       "genre": "3d-motion",
@@ -12556,6 +12676,37 @@
       "fetched_at": "2026-12-21T08:33:20.772894+00:00",
       "path": "entries/3d-motion/soap9035-sprite-in-the-round.md",
       "summary": "AIエージェントが複数方向の画像や単一スプライトから水平レイヤーを構築する。READMEによるとGLB・OBJ、編集用PNGスライスシート、PNGプレビュー、オフラインHTMLビューアーを出力できる。ゲーム用には方向別スプライトシートの生成や実行時のレイヤー描画も案内されている。"
+    },
+    {
+      "name": "FoundationFlow",
+      "genre": "3d-motion",
+      "url": "https://github.com/nvidia-isaac/FoundationFlow",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "非商用研究用途限定。重みの取得にはアクセス申請が必要。DINOv3と第三者コードには別ライセンスが適用される。 GitHub APIでライセンスを確認できていません。",
+      "repo": "nvidia-isaac/FoundationFlow",
+      "stars": 15,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 26040,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tokufxug/status/2135558413769986206"
+      ],
+      "fetched_at": "2026-12-23T10:31:10.982334+00:00",
+      "path": "entries/3d-motion/nvidia-isaac-foundationflow.md",
+      "summary": "2枚のRGB-D画像から画素ごとの2Dフロー、逆深度変化、メートル単位の3Dフローを推定する。Python APIとデモを提供する。"
     },
     {
       "name": "Blender-Kimodo-NeDO",
@@ -13460,6 +13611,37 @@
       "fetched_at": "2026-12-22T08:33:06.905554+00:00",
       "path": "entries/3d-motion/vuena-free-low-poly-characters-cc0.md",
       "summary": "8体のローポリキャラクター（Hero、Knight、Wizard、Pirate、Astronaut、Robot、Zombie、Princess）を収録。全キャラクターが共通の22ボーン人型骨格とMixamo互換のボーン名を使い、idle、walk、run、jump、fall、wave、cheer、dance、punch"
+    },
+    {
+      "name": "CodeSculpt",
+      "genre": "3d-motion",
+      "url": "https://github.com/AmChuri/codesculpt",
+      "repo": "AmChuri/codesculpt",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能比較と印刷検証は作者の報告。独立した実測は未確認。MCP・Claude Code・Codexとの連携は添付READMEでは確認できない。",
+      "stars": 4,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 42094,
+      "language": "Rust",
+      "created": "2026-12-11",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/CY160909/status/2133929936037503306"
+      ],
+      "fetched_at": "2026-12-23T10:29:25.243435+00:00",
+      "path": "entries/3d-motion/amchuri-codesculpt.md",
+      "summary": "CodeSculpt-Pipeで形状を記述し、STL、3MF、Bambu用3MF、GLB、STEP、HTMLビューアー、レンダリング画像を出力できるとREADMEは説明する。色やグループを指定できる。作者は多色モデルのOrcaSlicerでのスライス結果を報告している。"
     },
     {
       "name": "PhyState",
@@ -85360,6 +85542,37 @@
       "summary": "READMEでは、ComfyUI上で動く無限キャンバス型のデザイン環境として、画像・動画・音声・3Dの生成、画像編集、書き出し、MCP経由のエージェント操作を説明している。これらはREADMEに記載された機能であり、独立した実機検証結果ではない。出典: https://github.com/jtydhr88/Comfy"
     },
     {
+      "name": "AniDoc",
+      "genre": "image-gen",
+      "url": "https://github.com/robbyant-research/AniDoc",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのclone先はyihao-meng/AniDocで、対象URLと異なる。依存パッケージの詳細は添付READMEに記載がない。学習コードは未公開とされる。",
+      "repo": "robbyant-research/AniDoc",
+      "stars": 596,
+      "forks": 48,
+      "open_issues": 5,
+      "size_kb": 32395,
+      "language": "Python",
+      "created": "2024-12-18",
+      "updated": "2025-04-15",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135675028217938007"
+      ],
+      "fetched_at": "2026-12-23T10:22:51.809495+00:00",
+      "path": "entries/image-gen/robbyant-research-anidoc.md",
+      "summary": "キャラクター設計画像を参照して線画の連続フレームを着色する。作者はポーズや縮尺が異なる場合の着色も説明している。"
+    },
+    {
       "name": "ray-sticker-shop",
       "genre": "image-gen",
       "url": "https://github.com/imraywang/ray-sticker-shop",
@@ -90529,6 +90742,35 @@
       "fetched_at": "2026-12-06T10:41:45.170072+00:00",
       "path": "entries/link-asset/lowertop-shadowrocket.md",
       "summary": "Shadowrocketの使用手引き。READMEには、ノードの追加・更新、プロキシ規則、ルーティング、DNS、プロキシグループ、スクリプト、モジュール、設定の編集やトラブルシューティングなどが目次と説明として記載されている。"
+    },
+    {
+      "name": "Open Props",
+      "genre": "link-asset",
+      "url": "https://github.com/argyleink/open-props",
+      "repo": "argyleink/open-props",
+      "stars": 5634,
+      "forks": 226,
+      "open_issues": 78,
+      "size_kb": 55576,
+      "language": "HTML",
+      "created": "2021-09-03",
+      "updated": "2026-10-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2134024150255649175"
+      ],
+      "fetched_at": "2026-12-23T10:21:25.324126+00:00",
+      "path": "entries/link-asset/argyleink-open-props.md",
+      "summary": "色、グラデーション、影、縦横比、タイポグラフィ、アニメーションなどのCSS変数を利用できる。CDN経由のCSSやFigma・Style Dictionary向けデザイントークンも提供する。"
     },
     {
       "name": "Learning English",
@@ -98181,6 +98423,35 @@
       "summary": "READMEでは、知識をMarkdownファイルとして保存し、AIと人間が同じファイルを読み書きできると説明されています。観察記録とwikilinksによる知識グラフ、意味検索、任意のcross-encoder reranking、MCP経由のAIクライアント連携を提供します。"
     },
     {
+      "name": "Dembrandt",
+      "genre": "mcp-server",
+      "url": "https://github.com/dembrandt/dembrandt",
+      "repo": "dembrandt/dembrandt",
+      "stars": 4350,
+      "forks": 373,
+      "open_issues": 4,
+      "size_kb": 8621,
+      "language": "TypeScript",
+      "created": "2025-11-22",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 60,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2134024150255649175"
+      ],
+      "fetched_at": "2026-12-23T10:20:53.897094+00:00",
+      "path": "entries/mcp-server/dembrandt-dembrandt.md",
+      "summary": "READMEによると、Webページの色、フォント、余白、境界線、影、動き、コンポーネントの状態などを抽出する。DTCG、Tailwind v4、shadcn/ui、DESIGN.md形式への出力やMCP経由の取得に対応する。shadcn/ui出力は観測されたスロットのみ。"
+    },
+    {
       "name": "DaVinci Resolve MCP Server",
       "genre": "mcp-server",
       "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
@@ -101852,6 +102123,37 @@
       "fetched_at": "2026-12-21T05:28:29.849136+00:00",
       "path": "entries/mcp-server/lonniev-tollbooth-dpyc.md",
       "summary": "READMEは、MCPサーバーのツール単位でBitcoin Lightning経由のプリペイドクレジットを課金し、ツール呼び出し時に残高を確認して差し引く仕組みを説明している。これらはREADMEによる機能説明で、独立した動作確認はしていない。"
+    },
+    {
+      "name": "WebSearchActions",
+      "genre": "mcp-server",
+      "url": "https://github.com/AAIRE-Agents-AI-and-Retrieval/websearchactions",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は約671万ドメインと記載。READMEは7,941,993ウェブサイトと記載しており、数値と集計単位が異なる。 READMEの登録サイト数は7,941,993件、確認・注釈済みコアは130,484件。元投稿の約671万ドメインとは数値が異なる。",
+      "repo": "AAIRE-Agents-AI-and-Retrieval/websearchactions",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 523,
+      "language": "Python",
+      "created": "2026-12-13",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133930030078321091"
+      ],
+      "fetched_at": "2026-12-23T10:29:28.993635+00:00",
+      "path": "entries/mcp-server/aaire-agents-ai-and-retrieval-websearchactions.md",
+      "summary": "select_sites(query, k, genre, language) で情報要求に合うコアサイトを順位付けする。search_site(site_id_or_url, query) はサイトの検索URLテンプレートを使い、検索結果ページのテキストとリンクを返す。READMEによると取得テキストは信頼できない外"
     },
     {
       "name": "Blender AI Bridge",
@@ -105746,6 +106048,37 @@
       "last_release_at": "",
       "path": "entries/model-serving/tencent-dspine.md",
       "summary": "DSpineの投機的デコード実装。Qwen3.8-27B等のドラフト重みと対応する。"
+    },
+    {
+      "name": "ONNX Runtime",
+      "genre": "model-serving",
+      "url": "https://github.com/microsoft/onnxruntime",
+      "repo": "microsoft/onnxruntime",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには具体的な依存パッケージやOS別の実行要件の記載がない。元投稿の404発生報告は取得済みのリポジトリ情報と現時点で一致せず、当時の障害原因は不明。",
+      "stars": 271,
+      "forks": 168,
+      "open_issues": 2041,
+      "size_kb": 1611240,
+      "language": "C++",
+      "created": "2018-11-10",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/superdoccimo/status/2122854674193584329"
+      ],
+      "fetched_at": "2026-12-23T10:20:12.286584+00:00",
+      "path": "entries/model-serving/microsoft-onnxruntime.md",
+      "summary": "公式READMEによると、ONNX Runtimeはクロスプラットフォームの機械学習推論・学習アクセラレーター。PyTorch、TensorFlow/Keras、scikit-learn、LightGBM、XGBoostなどのモデルを推論に利用できる。"
     },
     {
       "name": "jailbreak-ai",
@@ -119112,6 +119445,37 @@
       "summary": "JSONのオブジェクト、配列、プリミティブを、インデントを使ったネスト表現や、均一なオブジェクト配列の表形式でコンパクトに表現する。JSONとのロスレスな往復変換を意図した形式として説明されている。READMEによると、深いネストや不均一なデータではJSONの方が効率的な場合があり、純粋な表形式データではCSVの方が小"
     },
     {
+      "name": "libGDX",
+      "genre": "other",
+      "url": "https://github.com/libgdx/libgdx",
+      "repo": "libgdx/libgdx",
+      "stars": 25669,
+      "forks": 6547,
+      "open_issues": 344,
+      "size_kb": 1107498,
+      "language": "Java",
+      "created": "2012-08-10",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 6,
+      "commits_90d": 29,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122879968812081522"
+      ],
+      "fetched_at": "2026-12-23T10:28:37.864487+00:00",
+      "path": "entries/other/libgdx-libgdx.md",
+      "summary": "Javaで2D・3Dゲームを開発できるOpenGL（ES）ベースのフレームワーク。Windows、Linux、macOS、Android、Webブラウザー、iOSを対象とし、設計やコーディングスタイルを強制しない。公式セットアップツールはプロジェクト作成と必要なコンポーネントの取得を自動化する。Javadocsはオンラ"
+    },
+    {
       "name": "WaveFunctionCollapse",
       "genre": "other",
       "url": "https://github.com/mxgmn/WaveFunctionCollapse",
@@ -129284,6 +129648,37 @@
       "fetched_at": "2026-11-19T18:09:53.623961+00:00",
       "path": "entries/other/kwsch-pkhex.md",
       "summary": "ポケモン本編シリーズのセーブエディター。READMEによると、セーブデータや個体ファイル、ふしぎなおくりものファイルなどを扱い、表示したデータを編集して保存できる。世代間転送時の形式変換、Pokémon ShowdownのセットやQRコードのインポート／エクスポートにも対応する。"
+    },
+    {
+      "name": "WeChat Selkies",
+      "genre": "other",
+      "url": "https://github.com/nickrunning/wechat-selkies",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "APIとデスクトップは同じ認証情報を使用する。外部公開時のアクセス制限は別途必要。AI Agentによる操作の成功率や自動返信の再現性は未確認。",
+      "repo": "nickrunning/wechat-selkies",
+      "stars": 5246,
+      "forks": 706,
+      "open_issues": 18,
+      "size_kb": 187,
+      "language": "Python",
+      "created": "2025-10-12",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 10,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Manorgw/status/2135668736480686173"
+      ],
+      "fetched_at": "2026-12-23T10:25:25.389828+00:00",
+      "path": "entries/other/nickrunning-wechat-selkies.md",
+      "summary": "READMEによると、公式Linux版WeChat/QQをDockerに収容し、Selkies WebRTC経由でブラウザーから操作できる。設定・チャット履歴の永続化、ファイル転送、AMD64/ARM64対応を説明している。APIでは指定会話を開く、画面に表示されたメッセージを読む、指示に従って送信する操作を提供すると"
     },
     {
       "name": "RUN · 润",
@@ -155487,6 +155882,30 @@
       "summary": "GGUF形式のGigaChat 4 37B-A4Bをローカルで推論するための配布物。配布者はQ4_K_M、Q6_K、Q8_0のGGUFを掲載し、Q4_K_Mは23.25 GBと記載。公式モデルカードによると、37B総パラメータ・1トークンあたり4BアクティブのMoEモデルで、最大1,048,576トークンのコンテキスト"
     },
     {
+      "name": "Haas-ja-v1.5",
+      "genre": "other",
+      "url": "https://huggingface.co/third-intelligence/Haas-ja-v1.5",
+      "license": "apache-2.0",
+      "model": "third-intelligence/Haas-ja-v1.5",
+      "downloads": 3858,
+      "likes": 36,
+      "created": "2026-12-11",
+      "updated": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2133935730997211217"
+      ],
+      "fetched_at": "2026-12-23T10:33:15Z",
+      "path": "models/other/third-intelligence-haas-ja-v1.5.md",
+      "summary": "日本語音声の文字起こし。配布元によると、録音の一括処理、ライブ文字起こし、発話を忠実に残す verbatim と言い直し等を省く intended の切り替え、登録話者への集中認識、固有名詞の辞書登録に対応する。話者ラベル付けには別のモデルが必要。実用性・再現性は未確認（unverified）。"
+    },
+    {
       "name": "HauhauCS Gemma4-12B QAT Uncensored Balanced",
       "genre": "other",
       "url": "https://huggingface.co/HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced",
@@ -173507,6 +173926,37 @@
       "summary": "READMEでは、脚本の取り込み・作成、角色抽出と四視图生成、智能分镜、镜头ごとの参考帧または首尾帧生成、動画生成、字幕付き動画合成を備えると説明されています。多言語機能として中文・English・日本語・한국어も記載されています。"
     },
     {
+      "name": "BaoCut",
+      "genre": "video-gen",
+      "url": "https://github.com/JimLiu/baocut",
+      "repo": "JimLiu/baocut",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "取得済みREADMEは途中までのため、リポジトリ全体のライセンス条件は不明。YuE2は非商用利用限定とREADMEに記載されている。 GitHub APIでライセンスを確認できていません。",
+      "stars": 2012,
+      "forks": 215,
+      "open_issues": 2,
+      "size_kb": 333460,
+      "language": "TypeScript",
+      "created": "2026-07-13",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2134012070253461679"
+      ],
+      "fetched_at": "2026-12-23T10:27:38.194776+00:00",
+      "path": "entries/video-gen/jimliu-baocut.md",
+      "summary": "READMEによると、動画の文字起こし、字幕、翻訳・吹き替え、無音や言い直しのカット、縦型ショート作成、プロンプトからの動画制作に対応する。編集結果はタイムラインで確認・修正できる。MP4、字幕、音声などを書き出せる。"
+    },
+    {
       "name": "LingBot-World-V2",
       "genre": "video-gen",
       "url": "https://github.com/Robbyant/lingbot-world-v2",
@@ -179405,6 +179855,37 @@
       "summary": "BennyDaBallのHyperFlow INT8重みをロードするComfyUIノード。"
     },
     {
+      "name": "mbc2",
+      "genre": "video-gen",
+      "url": "https://github.com/Khalil-Alturk/mbc2",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの費用目安はモデル・動画条件に依存する作者の報告。TypeSafeは実キーで未テストと明記されている。Geminiが判定を拒否した秒は要確認。",
+      "repo": "Khalil-Alturk/mbc2",
+      "stars": 3,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 272,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/TiagerBao/status/2133930679327199320"
+      ],
+      "fetched_at": "2026-12-23T10:29:10.734526+00:00",
+      "path": "entries/video-gen/khalil-alturk-mbc2.md",
+      "summary": "動画から指定条件に該当するショットを検出し、確認後の削除、自動削除、クリップ抽出を行うGUI・CLI。喫煙や血液などの判定条件と閾値を編集できる。元動画は保持される。"
+    },
+    {
       "name": "OrbitX2V",
       "genre": "video-gen",
       "url": "https://github.com/OrientLuna/OrbitX2V",
@@ -181378,6 +181859,24 @@
       ],
       "fetched_at": "2026-12-10T15:24:22.571175+00:00",
       "path": "articles/2026-09-17-author-settling-an-argument-about-minimax-h3-quants-with-a-number.md"
+    },
+    {
+      "name": "Stop Using Image Models To Make Images",
+      "genre": "video-gen",
+      "url": "https://x.com/higgsfield_ai/status/2122879631791673778",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。比較結果は著者チームによる単一の場面・画風での評価で、動画向けに調整したプロンプトを使用している。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/higgsfield_ai/status/2122879631791673778"
+      ],
+      "fetched_at": "2026-12-23T10:27:50.036597+00:00",
+      "path": "articles/2026-11-17-author-stop-using-image-models-to-make-images.md"
     },
     {
       "name": "Sulphur-3",
