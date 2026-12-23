@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6816 件 — リポジトリ 4585, リンク集 201, 記事 1552, モデル 461, プロンプト 17 / ⚑ 要確認 5829 件
+収録 6817 件 — リポジトリ 4586, リンク集 201, 記事 1552, モデル 461, プロンプト 17 / ⚑ 要確認 5830 件
 
-## リポジトリ（4585）
+## リポジトリ（4586）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1381）
+### その他（1382）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -559,6 +559,7 @@
 | [新概念英语全四册在线点读系统](entries/other/ichochy-nce.md) ⚑ | 4,509 | 779 | 月次 | 1 | 2026-10-27 | 2026-11-24 | 2026-12-23 | MIT |
 | [VCV Rack](entries/other/vcvrack-rack.md) ⚑ | 4,499 | 480 | 停滞 | 0 | 2025-11-04 | 2026-12-19 | 2026-12-23 | unknown |
 | [MedSAM](entries/other/bowang-lab-medsam.md) ⚑ | 4,461 | 608 | 停滞 | 0 | 2025-05-07 | 2026-11-30 | 2026-12-23 | Apache-2.0 |
+| [CUDA Rust](entries/other/nvidia-cuda-rust.md) ⚑ | 4,446 | 425 | 毎日 | 69 | 2026-12-21 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [Pow](entries/other/emergetools-pow.md) ⚑ | 4,445 | 203 | 停滞 | 0 | 2026-04-13 | 2026-12-22 | 2026-12-23 | MIT |
 | [FLAML](entries/other/microsoft-flaml.md) ⚑ | 4,443 | 608 | 毎日 | 31 | 2026-12-23 | 2026-12-23 | 2026-12-23 | MIT |
 | [Homedroid](entries/other/sudiptacmd-homedroid.md) ⚑ | 4,438 | 422 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-23 | GPL-3.0 |
@@ -12039,6 +12040,7 @@
 - [新概念英语全四册在线点读系统](entries/other/ichochy-nce.md) — unverified / 字幕はGemini AI生成で誤りがあり得るとREADMEに記載されています。音声は別リポジトリ由来で、READMEは権利を保有しないと説明しています。
 - [VCV Rack](entries/other/vcvrack-rack.md) — unverified / READMEからは対象OS、実行条件、具体的な導入手順、ライセンス条件を確認できません。ライセンスはGitHub APIの測定値でもunknownです。 GitHub APIでライセンスを確認できていません。
 - [MedSAM](entries/other/bowang-lab-medsam.md) — unverified / 一次資料で未確認: 実行条件。
+- [CUDA Rust](entries/other/nvidia-cuda-rust.md) — unverified / 公式READMEは本プロジェクトを初期段階の研究プロジェクトと説明し、バグ、不完全な機能、API破壊的変更の可能性を挙げている。READMEに記載された機能と手順の実用性・再現性は独立確認していない。
 - [Pow](entries/other/emergetools-pow.md) — unverified / 一次資料で未確認: 依存関係。
 - [FLAML](entries/other/microsoft-flaml.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [Homedroid](entries/other/sudiptacmd-homedroid.md) — unverified / 投稿にある「今週859スター増加」という数値は独立確認していない。READMEのスクリーンショットはエミュレーターまたはモックAPIデータ由来と明記されており、実機性能の証明ではない。

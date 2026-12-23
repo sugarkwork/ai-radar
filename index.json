@@ -1,5 +1,5 @@
 {
-  "count": 6816,
+  "count": 6817,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -134509,6 +134509,37 @@
       "fetched_at": "2026-11-30T05:41:42.334625+00:00",
       "path": "entries/other/bowang-lab-medsam.md",
       "summary": "医用画像内の対象をバウンディングボックスで指定し、セグメンテーションを実行する。コマンドライン、Jupyter Notebook、GUIの利用方法を案内している。"
+    },
+    {
+      "name": "CUDA Rust",
+      "genre": "other",
+      "url": "https://github.com/NVIDIA/cuda-rust",
+      "repo": "NVIDIA/cuda-rust",
+      "license": "Apache-2.0",
+      "stars": 4446,
+      "language": "Rust",
+      "created": "2026-04-22",
+      "updated": "2026-12-21",
+      "forks": 425,
+      "open_issues": 265,
+      "commits_30d": 69,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 47346,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEは本プロジェクトを初期段階の研究プロジェクトと説明し、バグ、不完全な機能、API破壊的変更の可能性を挙げている。READMEに記載された機能と手順の実用性・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/shresthasriv/status/2135383133633777774"
+      ],
+      "fetched_at": "2026-12-23T17:19:51.745072+00:00",
+      "path": "entries/other/nvidia-cuda-rust.md",
+      "summary": "公式READMEによると、CUDA RustはRustでGPUカーネルを書くためのCUDAプラットフォーム。cuda-oxideは従来型SIMTモデル向けで、スレッド、ブロック、共有メモリなどを直接扱う。cutile-rsはCUDA Tileモデル向けで、タイル単位のテンソル計算を記述し、コンパイラが各アーキテクチャへ"
     },
     {
       "name": "Pow",
