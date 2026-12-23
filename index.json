@@ -1,5 +1,5 @@
 {
-  "count": 6886,
+  "count": 6893,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13434,6 +13434,37 @@
       "summary": "READMEによると、REEF3Dの計算結果を3D表示し、自由表面、底面、断面、流線、粒子などを時系列で探索できる。波高計や6DOFの力・運動のグラフを3D表示と連動させ、論文用図表や動画を作成できる。Blender Cyclesによる描画とPythonスクリプトへの操作履歴の出力にも対応すると説明されている。"
     },
     {
+      "name": "TrackWAM",
+      "genre": "3d-motion",
+      "url": "https://github.com/Zeying-Gong/TrackWAM",
+      "repo": "Zeying-Gong/TrackWAM",
+      "license": "unknown",
+      "stars": 17,
+      "language": "Python",
+      "created": "2026-12-01",
+      "updated": "2026-12-09",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 17398,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性や再現性は独立確認していない。README記載の性能値・ベンチマーク結果は作者側の報告であり、独立実測ではない。LICENSEバッジはApache-2.0を示すが、測定値ではlicense=unknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/OmAI_lab/status/2135752298077008249"
+      ],
+      "fetched_at": "2026-12-23T20:19:35.948837+00:00",
+      "path": "entries/3d-motion/zeying-gong-trackwam.md",
+      "summary": "READMEはTrackWAM-v1をRGB-onlyまたはRGB+UWB入力の推論ベースラインとして説明し、EVT-BenchとForkTrack-Benchでの評価ハーネス、動画を使う単体推論デモを案内している。README上の性能・実ロボット試行の数値は作者側の報告であり、ここでは独立確認していない。"
+    },
+    {
       "type": "repo",
       "name": "VRMkimodo",
       "genre": "3d-motion",
@@ -13871,6 +13902,35 @@
       "fetched_at": "2026-12-12T01:19:10.047797+00:00",
       "path": "entries/3d-motion/jackdamnielzz-asset-forge.md",
       "summary": "READMEによると、AIから呼び出せる107個のコマンドを備え、ゲーム向けの小物・キャラクター・レベル素材などを作成する。3Dモデルから4方向または8方向のピクセルアート用スプライトシートを生成でき、Godot 4向けに衝突形状やアニメーション、SpriteFrames、TileSetsを出力するほか、.glb、.p"
+    },
+    {
+      "name": "Ferracotta",
+      "genre": "3d-motion",
+      "url": "https://github.com/BobertNeek/Ferracotta",
+      "repo": "BobertNeek/Ferracotta",
+      "license": "Apache-2.0",
+      "stars": 13,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 75570,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "updated": "2026-12-23",
+      "archived": false,
+      "commits_30d": 83,
+      "commits_90d": 83,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2135707008280252579"
+      ],
+      "fetched_at": "2026-12-23T20:18:34.886479+00:00",
+      "path": "entries/3d-motion/bobertneek-ferracotta.md",
+      "summary": "Rust製の3Dクリーチャー作成ツールとBevyプラグイン。クリーチャーを編集し、WalkとGreetのクリップを含むリグ付きglTF/GLBを出力できる。Bevy 0.20.1のゲームに、キャラクター作成機能またはランタイム描画機能として組み込める。"
     },
     {
       "name": "NeDO Character Physics",
@@ -38855,6 +38915,24 @@
       ],
       "fetched_at": "2026-12-12T05:40:06.071336+00:00",
       "path": "articles/2026-12-09-author-expert-tiering-on-unified-memory-running-a-188-gb-mixture-of-experts-model-on-a.md"
+    },
+    {
+      "name": "Exploited&Behind: Cursor and All Major AI IDEs Are Vulnerable to Zero-Click RCE",
+      "genre": "article",
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の脆弱性や各IDEの状態、影響に関する主張は著者の報告。独立した再現確認はしていない。記事の記載時点後に修正状況が変わっている可能性があるため、現在の各ベンダーの状況は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135567662822629595"
+      ],
+      "fetched_at": "2026-12-23T20:14:46.022636+00:00",
+      "path": "articles/2026-12-21-author-exploited-behind-cursor-and-all-major-ai-ides-are-vulnerable-to-zero-click-rce.md"
     },
     {
       "name": "FBI says Artex AI open source hacking tool used to breach networks in ‘under three hours’",
@@ -132147,6 +132225,37 @@
       "summary": "公式READMEは、近隣WiFi通信のキャプチャ、アクセスポイントに接続中のクライアントの検出、deauthentication攻撃、ハンドシェイクとPMKIDの取得、アクセスポイントのパスワード解析を機能として挙げています。READMEの記述であり、独立した実測結果ではありません。"
     },
     {
+      "name": "Kaggle CLI",
+      "genre": "other",
+      "url": "https://github.com/Kaggle/kaggle-cli",
+      "repo": "Kaggle/kaggle-cli",
+      "license": "Apache-2.0",
+      "stars": 7769,
+      "language": "Python",
+      "created": "2018-01-25",
+      "updated": "2026-12-22",
+      "forks": 1464,
+      "open_issues": 153,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 47,
+      "size_kb": 16657,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある `kernels push -p`、`status`、`output` の具体的な手順、T4の2基構成、アクセラレータの選択肢、無料利用枠やアカウントごとの上限は、添付READMEでは確認できません。これらは投稿者の説明として扱い、READMEで確認済みの仕様と区別してください。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135664973921816927"
+      ],
+      "fetched_at": "2026-12-23T20:17:12.205362+00:00",
+      "path": "entries/other/kaggle-kaggle-cli.md",
+      "summary": "Kaggle CLIは、Kaggleのカーネル（ノートブック）を更新・実行し、コードや出力をダウンロードする機能を提供すると公式READMEに記載されています。アクセラレータ指定や無料枠の条件は添付READMEから確認できません。"
+    },
+    {
       "repo": "agronholm/apscheduler",
       "name": "APScheduler",
       "genre": "other",
@@ -152284,6 +152393,37 @@
       "fetched_at": "2026-12-22T10:32:32.663557+00:00",
       "path": "entries/other/pi4j-pi4j.md",
       "summary": "JavaプログラムからRaspberry PiのI/O機能にアクセスするためのオブジェクト指向APIと実装ライブラリを提供します。READMEは、低レベルのネイティブ統合や割り込み監視を抽象化すると説明しています。"
+    },
+    {
+      "name": "Slop Sans",
+      "genre": "other",
+      "url": "https://github.com/context-dot-dev/slopsans",
+      "repo": "context-dot-dev/slopsans",
+      "license": "unknown",
+      "stars": 364,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "forks": 10,
+      "open_issues": 4,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 86609,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではChrome on macOSをテスト基準としており、一部アプリではcontextual alternatesが無効になる、句が改行で分割される、下線が単色表示になる場合がある。ルートの開源ライセンスはmeasured情報上unknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135659219336700156"
+      ],
+      "fetched_at": "2026-12-23T20:18:27.499106+00:00",
+      "path": "entries/other/context-dot-dev-slopsans.md",
+      "summary": "Slop SansはOpenTypeのcontextual alternatesを使い、英語のAI定型句に下線を表示するフォント。READMEでは「Let that sink in」を入力すると下線が付き、「to the sand」を続けて「into」にすると下線が消える例を示す。エディターはブラウザー内に下書きを保存"
     },
     {
       "name": "Antigravity 社区中文本地化工具",
@@ -187403,6 +187543,37 @@
       "summary": "READMEは、NVIDIA DGX Spark（GB10）向けCUDAポートでMiniMax-H3の推論を行い、テキストから動画・音声を生成するT2VA、最初・最後のフレームを指定するFL2VA、参照画像・動画を使うRef2VAを機能として挙げています。これはREADMEに記載された機能説明で、独立した動作検証ではあ"
     },
     {
+      "name": "ComfyUI-H3-CrispVAE",
+      "genre": "video-gen",
+      "url": "https://github.com/dheeai/ComfyUI-H3-CrispVAE",
+      "repo": "dheeai/ComfyUI-H3-CrispVAE",
+      "license": "GPL-3.0",
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 46,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・VRAM値はRTX 5090、PyTorch 2.13での作者報告で、他GPUは未テスト。重みの利用条件はMiniMax H3 Community License Agreementで一部地域（EU、英国、韓国、米国を含む）が除外されるとREADMEに記載。使用前にライセンス本文の確認が必要。",
+      "stars": 4,
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135665974905024940"
+      ],
+      "fetched_at": "2026-12-23T20:17:30.792849+00:00",
+      "path": "entries/video-gen/dheeai-comfyui-h3-crispvae.md",
+      "summary": "MiniMax-H3の動画潜在表現をデコードするComfyUIノード。INT8またはBF16の重みを選択し、標準VAE Decodeまたは専用CrispVAE Decodeへ接続して使う。動画と音声のネストされた潜在表現では動画部分をデコードし、T=1の静止画にも対応するとREADMEに記載。エンコードと音声には標準V"
+    },
+    {
       "name": "Helicon（Crisálida Studio）",
       "genre": "video-gen",
       "url": "https://github.com/Arturogpj/crisalida-studio",
@@ -189031,6 +189202,30 @@
       "fetched_at": "2026-12-23T15:17:16Z",
       "path": "models/video-gen/minimaxai-minimax-h3.md",
       "summary": "公式モデルカードでは、テキスト・画像・動画・音声を含むマルチモーダル入力の理解と、映像とステレオ音声の生成を説明しています。出力は4〜15秒、24 FPS、32 kHzステレオ音声。2K出力にはH3-Regenerate-2Kを使う構成ですが、このモジュールはモデルカード上で未公開とされ、公式APIを使うワークフローが"
+    },
+    {
+      "name": "MiniMax-H3 CrispVAE",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/indhic-ai/MiniMax-H3-CrispVAE",
+      "model": "indhic-ai/MiniMax-H3-CrispVAE",
+      "license": "other",
+      "downloads": 243,
+      "likes": 10,
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "重みはMiniMax H3 Community License Agreementの対象で、EU、英国、韓国、米国など利用対象外の地域が記載されている。利用・再配布前に規約を確認すること。速度・画質の値は配布者の評価であり、独立実測ではない。作者が記載した実行環境はRTX 5090・PyTorch 2.13で、他GPUは未テスト。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135665974905024940"
+      ],
+      "fetched_at": "2026-12-23T20:17:30+00:00",
+      "path": "models/video-gen/indhic-ai-minimax-h3-crispvae.md",
+      "summary": "MiniMax-H3の正規化動画latentをフレームへデコードするVAEデコーダー。モデルカードでは、NVIDIA Sol-H3-VAEを基盤に、動画全体の静的内容をまとめるContentAnchor2Dと、細部を補うDetailHeadを加え、36層H3 VAEを教師として学習したと説明している。エンコードと音声V"
     },
     {
       "name": "MiniMax-H3 Singularity V3",
