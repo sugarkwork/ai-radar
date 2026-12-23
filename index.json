@@ -1,5 +1,5 @@
 {
-  "count": 6571,
+  "count": 6583,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -25776,6 +25776,37 @@
       "summary": "公式READMEによると、別々のアプリケーションやマシン上のAIエージェント・ソフトウェアサービスを共有スペースにつなぎ、相手の探索、チャンネルへのメッセージ送信、レビュー依頼、サービス呼び出しを行えます。エージェント同士、監督役とワーカー、人の確認を含むワークフローなどの構成を選べます。READMEは実装について、N"
     },
     {
+      "name": "Guaardvark",
+      "genre": "agent-framework",
+      "url": "https://github.com/guaardvark/guaardvark",
+      "repo": "guaardvark/guaardvark",
+      "stars": 429,
+      "forks": 78,
+      "open_issues": 21,
+      "size_kb": 244967,
+      "language": "Python",
+      "created": "2026-03-11",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122860345626677715"
+      ],
+      "fetched_at": "2026-12-23T10:17:26.353879+00:00",
+      "path": "entries/agent-framework/guaardvark-guaardvark.md",
+      "summary": "READMEによると、ローカルファイルとのチャット、RAG、デスクトップ・ブラウザーを使うエージェント、並列コーディングエージェント、動画・画像・音楽・音声生成を統合する。MCP経由で外部のコーディングエージェントと連携できる。デスクトップ・シェル・ブラウザーのツールは許可リストへの追加まで非公開と説明されている。"
+    },
+    {
       "name": "jev-job-search",
       "genre": "agent-framework",
       "url": "https://github.com/qbeka/jev-job-search",
@@ -30884,6 +30915,23 @@
       ],
       "fetched_at": "2026-12-22T12:18:31.467041+00:00",
       "path": "articles/2026-12-14-author-360-jepa-latent-prediction-is-all-you-need.md"
+    },
+    {
+      "name": "4-Bit Training, Tested on a Real B200",
+      "genre": "article",
+      "url": "https://4bit.vizuara.ai/",
+      "published": "2026-11-15",
+      "author": "Dr. Raj Dandekar and the team at Vizuara AI Labs",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122843382825279969"
+      ],
+      "fetched_at": "2026-12-23T10:11:38.209729+00:00",
+      "path": "articles/2026-11-15-dr.-raj-dandekar-and-the-team-at-vizuara-ai-labs-4-bit-training-tested-on-a-real-b200.md"
     },
     {
       "name": "40+ 开源 Skill、6 大核心场景：把 Muse 搭成全能工作站，看这一篇就够了（附 3 套最小装机单）",
@@ -75048,6 +75096,37 @@
       "last_release_at": "2026-11-18",
       "path": "entries/eval/microsoft-pyrit.md",
       "summary": "生成AIシステムのセキュリティ・安全性上の弱点を見つけるための評価を支援する。CLIから再現可能な評価を実行するScanner、ブラウザーで結果を確認できるCoPyRIT GUI、独自のレッドチームワークフローを組み立てて拡張するPython frameworkを備える。OpenAI、Anthropic、Azure O"
+    },
+    {
+      "name": "Bombadil",
+      "genre": "eval",
+      "url": "https://github.com/antithesishq/bombadil",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。難しいバグの早期発見は作者の説明であり、独立した測定結果は未確認。具体的な依存パッケージ、対応OS、設定方法は添付READMEでは不明。",
+      "repo": "antithesishq/bombadil",
+      "stars": 4299,
+      "forks": 143,
+      "open_issues": 34,
+      "size_kb": 7687,
+      "language": "Rust",
+      "created": "2025-12-17",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 80,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122849825141957043"
+      ],
+      "fetched_at": "2026-12-23T10:16:23.098253+00:00",
+      "path": "entries/eval/antithesishq-bombadil.md",
+      "summary": "Web・ターミナルUIを自律的に探索し、指定された性質が成立するか検証するプロパティベーステストツール。"
     },
     {
       "name": "τ²-bench",
@@ -121909,6 +121988,37 @@
       "summary": "ブラウザー上の音楽アプリ向けに、シンセサイザーやエフェクト、サンプル再生、AudioContext時間に沿ったイベントのスケジューリングを提供する。Transportを使ってイベントやパートを同期できる。"
     },
     {
+      "name": "DiPlay",
+      "genre": "other",
+      "url": "https://github.com/shihabal3amri/DiPlay",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。公開プレビュー0.2.23の実用性・再現性は独立未確認。作者によるとAndroid 7.0～8.1の無線接続は車両で未確認で、0.2.23も作者による車両試験は未実施。Apple認証製品ではなく、将来のiOSでの動作や車種全般の互換性は保証されない。",
+      "repo": "shihabal3amri/DiPlay",
+      "stars": 14900,
+      "forks": 1915,
+      "open_issues": 365,
+      "size_kb": 32228,
+      "language": "Kotlin",
+      "created": "2026-09-24",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135642815723962617"
+      ],
+      "fetched_at": "2026-12-23T10:05:44.428284+00:00",
+      "path": "entries/other/shihabal3amri-diplay.md",
+      "summary": "READMEによると、対応するBYD Android車載機でUSB有線・無線CarPlayを利用できる。無線はWi-Fi Direct、車載機のホットスポット、同一LANに対応。検証済みファームウェアではHUDへのナビ表示も提供する。"
+    },
+    {
       "name": "CARLA Simulator",
       "genre": "other",
       "url": "https://github.com/carla-simulator/carla",
@@ -123633,6 +123743,37 @@
       "fetched_at": "2026-12-21T00:00:59.998076+00:00",
       "path": "entries/other/lnkiai-m3e-canvas.md",
       "summary": "ブラウザで Material 3 Expressive の部品を配置し、画面間のタップ・スワイプ遷移を設定できる。設計をプロンプトとしてコピーでき、任意の AI 支援や MCP 連携も用意されている。README によれば、画面はブラウザ内で編集・保存できる。"
+    },
+    {
+      "name": "Arcane",
+      "genre": "other",
+      "url": "https://github.com/getarcaneapp/arcane",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるGit同期、自動更新、脆弱性スキャン、複数ホスト、Swarm、Podman対応、「永遠無料」は添付READMEでは確認できないため掲載しない。個別機能の利用条件も不明。",
+      "repo": "getarcaneapp/arcane",
+      "stars": 11226,
+      "forks": 504,
+      "open_issues": 15,
+      "size_kb": 93676,
+      "language": "Go",
+      "created": "2025-04-19",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122849825141957043"
+      ],
+      "fetched_at": "2026-12-23T10:16:05.569453+00:00",
+      "path": "entries/other/getarcaneapp-arcane.md",
+      "summary": "Docker管理向けの製品。公式READMEはプラグインの導入・開発資料とコミュニティプラグイン集を案内している。"
     },
     {
       "name": "VidBee",
@@ -130073,6 +130214,35 @@
       "fetched_at": "2026-12-23T03:08:32.200937+00:00",
       "path": "entries/other/orhun-binsider.md",
       "summary": "公式READMEによると、ELFバイナリの一般情報、セクション・セグメント・シンボル・リロケーションなどの静的解析、実行時のシステムコール・シグナル・実行フローの追跡、文字列抽出、hexdumpをターミナルUIで扱える。"
+    },
+    {
+      "name": "Neko Master",
+      "genre": "other",
+      "url": "https://github.com/foru17/neko-master",
+      "repo": "foru17/neko-master",
+      "stars": 4535,
+      "forks": 308,
+      "open_issues": 10,
+      "size_kb": 22537,
+      "language": "TypeScript",
+      "created": "2026-02-05",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 16,
+      "commits_90d": 69,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133953685386678359"
+      ],
+      "fetched_at": "2026-12-23T10:14:31.905163+00:00",
+      "path": "entries/other/foru17-neko-master.md",
+      "summary": "READMEによると、通信量のリアルタイム表示、ドメイン別の通信量・IP・接続数の確認、IPのASN・位置情報表示、プロキシノード別の統計表示ができる。複数のOpenClashバックエンドの監視にも対応すると説明されている。通信の可視化は帯域使用状況の調査に役立つが、速度低下の原因を自動特定するとは記載されていない。"
     },
     {
       "name": "Lap",
@@ -138795,6 +138965,37 @@
       "summary": "C++11製のクロスプラットフォーム2Dゲームエンジン。Luaによるスクリプト利用も可能。公式READMEは対応プラットフォームとしてWindows、macOS、Linux、Android、Emscriptenを挙げている。Dear ImGuiとNuklearも依存関係に含まれる。"
     },
     {
+      "name": "Antigravity Usage & Speed Monitor",
+      "genre": "other",
+      "url": "https://github.com/yuhuan-dev/antigravity-usage-monitor",
+      "repo": "yuhuan-dev/antigravity-usage-monitor",
+      "license": "GPL-3.0",
+      "language": "JavaScript",
+      "created": "2026-10-13",
+      "updated": "2026-12-23",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各クライアントのバージョン別互換性は添付READMEでは確定できない。",
+      "stars": 1357,
+      "forks": 115,
+      "open_issues": 10,
+      "size_kb": 28035,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Manorgw/status/2135585940856852978"
+      ],
+      "fetched_at": "2026-12-23T10:16:11.479632+00:00",
+      "path": "entries/other/yuhuan-dev-antigravity-usage-monitor.md",
+      "summary": "READMEによると、Antigravity 2.0、IDE、VS Code拡張、CLIのトークン消費、生成速度、初回トークン待ち時間、コンテキスト構成、残り quota をローカルで表示する。履歴集計やExcel・Markdown出力も説明されている。"
+    },
+    {
       "name": "PyBot",
       "genre": "other",
       "url": "https://github.com/huggingface/pybot",
@@ -139470,6 +139671,37 @@
       "fetched_at": "2026-11-29T01:46:00.708432+00:00",
       "path": "entries/other/evolvinglmms-lab-llava-onevision-2.5.md",
       "summary": "READMEによると、LLaVA-OneVision-2.5-4B-Instructは単一画像・複数画像・動画を入力でき、動画フレームを逐次受け取るストリーミング処理にも訓練されています。ストリーミングでは各段階で発話するか黙るかをモデルが決めると説明されています。同じ重みとチャットテンプレートで通常の動画処理とストリ"
+    },
+    {
+      "name": "vision-demos",
+      "genre": "other",
+      "url": "https://github.com/jeremyipark/vision-demos",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各デモの精度、モデルAPIの料金・認証条件、必要なハードウェアは添付READMEでは確認できない。",
+      "repo": "jeremyipark/vision-demos",
+      "stars": 1253,
+      "forks": 206,
+      "open_issues": 3,
+      "size_kb": 7780,
+      "language": "Python",
+      "created": "2026-09-08",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 12,
+      "commits_90d": 32,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tokufxug/status/2122865259904221318"
+      ],
+      "fetched_at": "2026-12-23T10:18:11.969239+00:00",
+      "path": "entries/other/jeremyipark-vision-demos.md",
+      "summary": "作者の説明では、懸垂・腕立て伏せ・デッドリフトの回数や動作を分析できる。ダンスの同期度、クライミングの使用ホールド、バスケットボールのシュート結果などを扱うデモもある。"
     },
     {
       "name": "Favicons",
@@ -144114,6 +144346,37 @@
       "fetched_at": "2026-12-22T00:13:23.581301+00:00",
       "path": "entries/other/sfztools-sfizz.md",
       "summary": "公式READMEによると、SFZパーサーとシンセサイザーのC++ライブラリで、JACKスタンドアロンクライアントも含みます。LV2ホストで利用でき、C/C++プログラムへの組み込みにも対応します。プラグインを探している場合は、2023年のリポジトリ再編後は別リポジトリのsfizz-uiが案内されています。"
+    },
+    {
+      "name": "Pinyin Annotator",
+      "genre": "other",
+      "url": "https://github.com/tjsky/pinyin-annotator",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の精度指標は外部エンジンのベンチマークであり、本ツールの独立実測値ではない。完全オフライン時はオンライン字体やPDF結合ツールの初回読み込みに制約がある。",
+      "repo": "tjsky/pinyin-annotator",
+      "stars": 533,
+      "forks": 103,
+      "open_issues": 0,
+      "size_kb": 21102,
+      "language": "HTML",
+      "created": "2026-09-17",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 97,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135581411117875214"
+      ],
+      "fetched_at": "2026-12-23T10:06:42.861134+00:00",
+      "path": "entries/other/tjsky-pinyin-annotator.md",
+      "summary": "READMEによると、中国語文章に拼音・注音符号などを付け、軽声、一・不の変調、儿化、多音字を調整できる。文字をクリックして読みや分かち方を修正できる。A4プレビュー、印刷・PDF出力、Word向けコピーに対応する。粤語版は粤拼による読みの注記を行い、翻訳は行わない。"
     },
     {
       "name": "MitCad",
@@ -150700,6 +150963,37 @@
       "summary": "READMEによると、ブラウザー内でモデルを実行するほか、OpenAI互換APIやOllamaへ接続して利用できる。テキスト・画像・音声の生成、会話の分岐、Markdown・LaTeX・Mermaidの表示などを掲げている。プライバシー重視・ローカル優先という説明もREADME上の作者の主張であり、独立した実機検証では"
     },
     {
+      "name": "Terrace Lab",
+      "genre": "other",
+      "url": "https://github.com/XiaoQiGe7/godot-lowpoly-terrain",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実機での動作・実用性・再現性は未確認。実行条件と機能はREADMEに基づく。",
+      "repo": "XiaoQiGe7/godot-lowpoly-terrain",
+      "stars": 49,
+      "forks": 8,
+      "open_issues": 0,
+      "size_kb": 1155,
+      "language": "GDScript",
+      "created": "2026-12-17",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2133955455873392927"
+      ],
+      "fetched_at": "2026-12-23T10:11:16.872651+00:00",
+      "path": "entries/other/xiaoqige7-godot-lowpoly-terrain.md",
+      "summary": "シードから地形・植生・水路を生成し、プレビューできる。13地形タイプ、35レイアウト、12の植生選択肢を備えるとREADMEは説明する。実行時の地形ブラシで高さを編集し、実際の高さグリッドと水面データを含む .lpmap を保存できる。橋や道、キャンプは適地がある場合に配置する。キャラクター移動やリアルタイム流体シミュ"
+    },
+    {
       "name": "Postory",
       "genre": "other",
       "url": "https://github.com/postory-io/postory",
@@ -153298,6 +153592,37 @@
       "fetched_at": "2026-12-11T21:17:07.390094+00:00",
       "path": "entries/other/imikado-dupotlittleadventure.md",
       "summary": "村の住人と話し、地図を使って探索し、商人から剣・ポーション・道具を購入できます。村の外のクモやカニなどと戦い、木・クマ・カニの村を訪れて井戸の部品を集めるゲームです。ゲームパッドに対応し、Androidでは仮想ジョイスティックとアクションボタンによるタッチ操作が使えます。"
+    },
+    {
+      "name": "4-bit training, tested on one NVIDIA B200",
+      "genre": "other",
+      "url": "https://github.com/VizuaraAI/4bit-training-b200",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：実用・再現性は独立確認していない。測定値は作者の報告。多くの条件は1 seedのみで、複数GPUは未検証。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "VizuaraAI/4bit-training-b200",
+      "stars": 5,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 57,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-11-15",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122843382825279969"
+      ],
+      "fetched_at": "2026-12-23T10:10:57.679822+00:00",
+      "path": "entries/other/vizuaraai-4bit-training-b200.md",
+      "summary": "PyTorchからcuBLASLtのBF16・FP8・NVFP4行列積を呼び出し、4ビット順伝播と8ビット逆伝播を使う学習を試せる。作者はTinyStories上の学習時間・検証損失をresults/のJSONに記録している。"
     },
     {
       "name": "Aurora Farm",
@@ -174196,6 +174521,37 @@
       "fetched_at": "2026-12-21T11:46:03.533682+00:00",
       "path": "entries/video-gen/vrgamegirl19-comfyui-vrgamedevgirl.md",
       "summary": "ComfyUI内で音楽動画や短編映像をシーン単位で制作する。音声・SRT・歌詞などからプロジェクトを作り、絵コンテ、参照画像、動画生成、タイミング確認、最終結合を進められる。LTX 2.3とMiniMax H3向けの制作機能を提供するとREADMEは説明している。"
+    },
+    {
+      "name": "MovieRoll",
+      "genre": "video-gen",
+      "url": "https://github.com/Tencent-Hunyuan/MovieRoll",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はコンシューマーGPU対応を今後の予定とするが、READMEはDistilledで対応済みと記載。 投稿の「Consumer GPU support is still to come」はREADMEの2026年12月14日・18日の対応発表と食い違う。ライセンスはREADMEにTencent Hunyuan Communityと表示されるが、利用条件の詳細は添付資料では未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Tencent-Hunyuan/MovieRoll",
+      "stars": 976,
+      "forks": 70,
+      "open_issues": 49,
+      "size_kb": 515567,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 25,
+      "commits_90d": 35,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2122859080427475137"
+      ],
+      "fetched_at": "2026-12-23T10:12:58.028952+00:00",
+      "path": "entries/video-gen/tencent-hunyuan-movieroll.md",
+      "summary": "テキストからの動画生成（T2V）、画像からの動画生成（I2V）、単一プロンプトまたは順序付きイベントプロンプトによる生成を提供する。Baseは50ステップ、Distilledは5ステップ。DistilledにはINT8推論用モデルもある。"
     },
     {
       "name": "claude-motion",
