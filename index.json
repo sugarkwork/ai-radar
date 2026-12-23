@@ -1,5 +1,5 @@
 {
-  "count": 6719,
+  "count": 6738,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30104,6 +30104,37 @@
       "summary": "状態と型付き質問を入力し、定義済みの回答候補に対する確率を返す分類モデルをハーネスに接続します。README記載では、7つのMCPツール、各ツールに対応する組み込み用のrun関数、Claude Codeのフックを提供します。生成、算術、数え上げ、日付比較、複数段階の推論には使わないと説明されています。出典: https"
     },
     {
+      "name": "trc-8004-contracts",
+      "genre": "agent-framework",
+      "url": "https://github.com/BofAI/trc-8004-contracts",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは本番展開前の専門監査を推奨している。高スループット・低手数料の定量的な裏付けはREADMEにない。ライセンスは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "BofAI/trc-8004-contracts",
+      "stars": 24,
+      "forks": 7,
+      "open_issues": 1,
+      "size_kb": 201,
+      "language": "Solidity",
+      "created": "2026-03-02",
+      "updated": "2026-10-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/EdrinValecrest/status/2122894441119633428"
+      ],
+      "fetched_at": "2026-12-23T12:32:48.970325+00:00",
+      "path": "entries/agent-framework/bofai-trc-8004-contracts.md",
+      "summary": "READMEによると、TRON上でエージェントのTRC-721身份登録、支払いウォレットの署名検証、フィードバックと評判管理、第三者検証の要求・結果記録を行う参照実装。"
+    },
+    {
       "repo": "Balanov/latch",
       "name": "LATCH",
       "genre": "agent-framework",
@@ -34156,6 +34187,22 @@
       ],
       "fetched_at": "2026-11-28T13:21:12.512119+00:00",
       "path": "articles/2026-11-19-author-atto-rethinking-compact-embedding-models.md"
+    },
+    {
+      "name": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.37607",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135706627437187270"
+      ],
+      "fetched_at": "2026-12-23T12:28:57.159187+00:00",
+      "path": "articles/2026-12-22-author-attunekv-receiver-aware-kv-cache-handoff-for-efficient-multi-agent-inference.md"
     },
     {
       "name": "AudioLDM 2: Learning Holistic Audio Generation with Self-supervised Pretraining",
@@ -39707,6 +39754,22 @@
       "path": "articles/2026-03-24-author-harness-design-for-long-running-application-development.md"
     },
     {
+      "name": "Harness engineering: leveraging Codex in an agent-first world",
+      "genre": "article",
+      "url": "https://openai.com/index/harness-engineering/",
+      "published": "2026-02-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133906374501294420"
+      ],
+      "fetched_at": "2026-12-23T12:24:32.920807+00:00",
+      "path": "articles/2026-02-11-author-harness-engineering-leveraging-codex-in-an-agent-first-world.md"
+    },
+    {
       "name": "Harness²: Recursive Agent Harnessing for an Open World",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.14224",
@@ -42513,6 +42576,22 @@
       "path": "articles/2026-12-22-jonas-reeve-metr-finds-plausible-undetected-sabotage-risk-at-anthropic.md"
     },
     {
+      "name": "MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2602.21442",
+      "published": "2026-02-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135707495553196225"
+      ],
+      "fetched_at": "2026-12-23T12:25:54.503240+00:00",
+      "path": "articles/2026-02-24-author-minar-mechanistic-interpretability-for-neural-algorithmic-reasoning.md"
+    },
+    {
       "name": "MMFlash: Faster Speculative Decoding for Vision-Language Models",
       "genre": "article",
       "url": "https://arxiv.org/pdf/2611.18482",
@@ -44464,6 +44543,22 @@
       "path": "articles/2023-02-20-author-nerfdiff-nerf-guided-distillation-from-3d-aware-diffusion.md"
     },
     {
+      "name": "Network System Forecasting Despite Topology Perturbation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.36648",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135706816067641489"
+      ],
+      "fetched_at": "2026-12-23T12:28:34.960311+00:00",
+      "path": "articles/2026-12-22-author-network-system-forecasting-despite-topology-perturbation.md"
+    },
+    {
       "name": "NeuDecide: A tiny decision model that turns speech into actions",
       "genre": "article",
       "url": "https://www.neuphonic.com/blog/neudecide",
@@ -44687,6 +44782,22 @@
       ],
       "fetched_at": "2026-12-22T15:00:04.209705+00:00",
       "path": "articles/2026-12-18-author-old-photo-restorers-compared-which-one-keeps-the-real-face-comfyui.md"
+    },
+    {
+      "name": "OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.36580",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135706249819766917"
+      ],
+      "fetched_at": "2026-12-23T12:30:06.496882+00:00",
+      "path": "articles/2026-12-22-author-omnizpd-token-compression-via-policy-optimization-and-self-distillation-for-omni.md"
     },
     {
       "name": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q",
@@ -46973,6 +47084,22 @@
       "path": "articles/2026-12-18-author-sae-locked-lora-edit-specific-sparse-feature-gradient-routing-for-low-interferen.md"
     },
     {
+      "name": "SAT Solving with Neural Cellular Automata",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.35903",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135706799298761108"
+      ],
+      "fetched_at": "2026-12-23T12:28:39.326839+00:00",
+      "path": "articles/2026-12-18-author-sat-solving-with-neural-cellular-automata.md"
+    },
+    {
       "name": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
       "genre": "article",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
@@ -47838,6 +47965,22 @@
       ],
       "fetched_at": "2026-12-21T05:35:10.636692+00:00",
       "path": "articles/2026-11-11-author-stanford-cs329z-lecture-15-llm-as-judge.md"
+    },
+    {
+      "name": "Statistical Obstructions and Algorithms in Learning with Partial Missingness",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.36050",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135707927788806584"
+      ],
+      "fetched_at": "2026-12-23T12:25:13.326730+00:00",
+      "path": "articles/2026-12-22-author-statistical-obstructions-and-algorithms-in-learning-with-partial-missingness.md"
     },
     {
       "name": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -49236,6 +49379,24 @@
       "path": "articles/2026-12-21-author-trendai-aws-llm.md"
     },
     {
+      "name": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.29567",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "高速化は単一H200・バッチサイズ1でのデコード区間の著者報告。独立実測と実用環境での再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135707151637037403"
+      ],
+      "fetched_at": "2026-12-23T12:28:05.487199+00:00",
+      "path": "articles/2026-12-17-author-triad-a-tri-mode-autoregressive-diffusion-language-model.md"
+    },
+    {
       "name": "Tripoで踏み出した3D MMORPG開発",
       "genre": "article",
       "url": "https://speakerdeck.com/kokushin/projecteden-tripo-meetup-20261217",
@@ -50392,6 +50553,22 @@
       ],
       "fetched_at": "2026-12-13T03:47:07.326512+00:00",
       "path": "articles/2026-11-11-author-when-to-use-fable-5.2-vs-opus-5.5-in-claude-code-full-tutorial.md"
+    },
+    {
+      "name": "Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.35884",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135707420051591457"
+      ],
+      "fetched_at": "2026-12-23T12:27:17.634092+00:00",
+      "path": "articles/2026-12-21-author-where-low-bit-vla-policies-fail-layer-isolation-and-conditional-recovery-on-libe.md"
     },
     {
       "name": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku",
@@ -75188,6 +75365,22 @@
       "summary": "Claude Code でプロンプトを書いている最中に、その依頼で Claude が呼びそうなスキルとサブエージェントをプロンプト欄の上のバンドに先回り表示する。"
     },
     {
+      "name": "Just Talk To It - the no-bs Way of Agentic Engineering",
+      "genre": "coding-agent",
+      "url": "https://steipete.me/posts/just-talk-to-it",
+      "published": "2025-10-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133906374501294420"
+      ],
+      "fetched_at": "2026-12-23T12:23:01.864325+00:00",
+      "path": "articles/2025-10-14-author-just-talk-to-it-the-no-bs-way-of-agentic-engineering.md"
+    },
+    {
       "repo": "CMaintz/leash",
       "name": "Leash",
       "genre": "coding-agent",
@@ -75525,6 +75718,25 @@
       "fetched_at": "2026-11-24T15:17:34+00:00",
       "path": "links/coding-agent/replit.com-replit.md",
       "summary": "ブラウザー上で、自然言語の指示からアプリやサイトを作成し、プレビューや公開まで進めるためのプラットフォーム。"
+    },
+    {
+      "name": "Run long horizon tasks with Codex",
+      "genre": "coding-agent",
+      "url": "https://developers.openai.com/blog/run-long-horizon-tasks-with-codex",
+      "published": "2026-02-23",
+      "author": "Derrick Choi",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者による実験報告。約25時間の実行結果や品質は独立検証されておらず、実用性・再現性は未確認。本番運用の実績としては扱えない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133906374501294420"
+      ],
+      "fetched_at": "2026-12-23T12:24:38.065775+00:00",
+      "path": "articles/2026-02-23-derrick-choi-run-long-horizon-tasks-with-codex.md"
     },
     {
       "name": "Sage-A1.5",
@@ -118135,6 +118347,37 @@
       "summary": "HTTP・FTP・BitTorrent・magnetリンクなどのダウンロードを管理するデスクトップアプリです。READMEには、ファイル単位の選択、トラッカー管理、速度制限、再起動後のダウンロード復元、ブラウザー拡張からのダウンロード引き渡し、ヘッドレスサーバー、URL Resolverプラグインなどが記載されています"
     },
     {
+      "name": "Joplin",
+      "genre": "other",
+      "url": "https://github.com/laurent22/joplin",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIエージェントとの直接連携は添付READMEでは確認できない。同期・暗号化の実用性と再現性は未検証。ライセンスの詳細は添付資料では不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "laurent22/joplin",
+      "stars": 57790,
+      "forks": 6587,
+      "open_issues": 685,
+      "size_kb": 682549,
+      "language": "TypeScript",
+      "created": "2017-01-16",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135527808617304109"
+      ],
+      "fetched_at": "2026-12-23T12:34:32.650815+00:00",
+      "path": "entries/other/laurent22-joplin.md",
+      "summary": "Markdownノートの整理、タグ付け、全文検索、Evernote・Markdownのインポート、複数サービスでの同期が可能とREADMEに記載。同期にはエンドツーエンド暗号化を利用できる。"
+    },
+    {
       "name": "ImHex",
       "genre": "other",
       "url": "https://github.com/WerWolv/ImHex",
@@ -122249,6 +122492,37 @@
       "summary": "公式READMEによると、Anime4Kはアニメ映像向けのリアルタイム拡大・ノイズ除去アルゴリズム群。READMEは、ネイティブ1080pのH.264、H.265、VC-1でエンコードされたアニメ向けに最適化され、4K画面でのリアルタイム拡大を目的としていると説明する。画質に関する評価はREADME上の説明であり、独立"
     },
     {
+      "name": "Surya",
+      "genre": "other",
+      "url": "https://github.com/datalab-to/surya",
+      "repo": "datalab-to/surya",
+      "license": "Apache-2.0",
+      "stars": 21688,
+      "language": "Python",
+      "created": "2024-01-10",
+      "updated": "2026-12-23",
+      "forks": 1580,
+      "open_issues": 12,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 35,
+      "size_kb": 82019,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134006534317162981"
+      ],
+      "fetched_at": "2026-12-23T12:33:21.099815+00:00",
+      "path": "entries/other/datalab-to-surya.md",
+      "summary": "画像やPDFのOCR、文書レイアウト解析、読み順の推定、表のHTML出力ができる。結果は各ブロックのラベル、位置、HTMLを含むresults.jsonに保存される。"
+    },
+    {
       "name": "Rough.js",
       "genre": "other",
       "url": "https://github.com/rough-stuff/rough",
@@ -123831,6 +124105,37 @@
       "fetched_at": "2026-12-22T23:22:12.760785+00:00",
       "path": "entries/other/peng-zhihui-dummy-robot.md",
       "summary": "READMEによると、6軸ロボットアームの運動学計算、関節運動の計画、CAN接続したモーターの同期制御を行うファームウェアが含まれる。順次実行、リアルタイム指令、軌跡追従の3つの指令モードが説明されている。作者は視覚抓取・パレタイジング、動作同期、3Dプリント・彫刻・描画などを用途例として挙げている。性能や用途適合性の"
+    },
+    {
+      "name": "pre-commit",
+      "genre": "other",
+      "url": "https://github.com/pre-commit/pre-commit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "個別のフック、導入手順、実行条件は添付READMEに記載がなく不明。",
+      "repo": "pre-commit/pre-commit",
+      "stars": 15746,
+      "forks": 1031,
+      "open_issues": 26,
+      "size_kb": 4616,
+      "language": "Python",
+      "created": "2014-03-13",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 8,
+      "commits_90d": 33,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133906374501294420"
+      ],
+      "fetched_at": "2026-12-23T12:20:55.291164+00:00",
+      "path": "entries/other/pre-commit-pre-commit.md",
+      "summary": "pre-commitフックの管理と保守を行うフレームワーク。READMEは複数のプログラミング言語のフックを扱うと説明している。"
     },
     {
       "name": "Shotcut",
@@ -130036,6 +130341,37 @@
       "fetched_at": "2026-12-21T03:19:32.919395+00:00",
       "path": "entries/other/actions-runner.md",
       "summary": "GitHub Actionsのworkflowからジョブを受け取り実行するrunnerアプリケーション。GitHubのホスト環境で使われるほか、利用者の環境にセルフホストできると公式READMEに記載されています。"
+    },
+    {
+      "name": "docTR",
+      "genre": "other",
+      "url": "https://github.com/mindee/doctr",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応する自然言語とOSの条件は添付READMEの取得範囲では不明。",
+      "repo": "mindee/doctr",
+      "stars": 6476,
+      "forks": 712,
+      "open_issues": 16,
+      "size_kb": 876788,
+      "language": "Python",
+      "created": "2021-01-08",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 52,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134006534317162981"
+      ],
+      "fetched_at": "2026-12-23T12:33:14.032696+00:00",
+      "path": "entries/other/mindee-doctr.md",
+      "summary": "PDF・画像の文字検出と認識を行い、結果を辞書やMarkdownに出力できる。レイアウト、表、数式の検出もオプションで指定できる。"
     },
     {
       "name": "Pedalboard",
@@ -153628,6 +153964,37 @@
       "summary": "ブラウザーで3Dジオラマをピクセルアート調にリアルタイム描画する。時刻や天候を変更し、各シーン固有のボタンを操作できる。MP4はオフライン描画で60 fps、H.264映像とAAC音声として書き出す仕様。画像・モデル・音声ファイルを読み込まず、シーンと音はコードから生成するとREADMEにある。"
     },
     {
+      "name": "BofAI x402",
+      "genre": "other",
+      "url": "https://github.com/BofAI/x402",
+      "repo": "BofAI/x402",
+      "stars": 62,
+      "forks": 17,
+      "open_issues": 4,
+      "size_kb": 47581,
+      "language": "TypeScript",
+      "created": "2026-03-02",
+      "updated": "2026-12-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 21,
+      "commits_90d": 94,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/EdrinValecrest/status/2122894441119633428"
+      ],
+      "fetched_at": "2026-12-23T12:32:52.595064+00:00",
+      "path": "entries/other/bofai-x402.md",
+      "summary": "READMEによると、APIやコンテンツへのアクセスにHTTP 402を利用した決済を組み込める。クライアント、リソースサーバー、決済検証・精算を行うFacilitatorを構成する。TRONとBSCを記載し、EVM統合には公式の@x402/evmを使用する。固定額、上限付き、バッチ精算などの方式を説明している。動作・"
+    },
+    {
       "name": "skia-pathops",
       "genre": "other",
       "url": "https://github.com/fonttools/skia-pathops",
@@ -154464,6 +154831,35 @@
       "fetched_at": "2026-12-22T19:46:41.557410+00:00",
       "path": "entries/other/yuankui-wordrush.md",
       "summary": "横画面で主人公が自動で進む英単語クイズゲーム。画面に出る英単語に対して4つの中国語選択肢から回答し、正解すると攻撃します。README記載の語彙セットは小学校・中学校・高校・四級・六級・IELTS・TOEFLの7種類です。"
+    },
+    {
+      "name": "ComfyUI-RetroGamesBuilder",
+      "genre": "other",
+      "url": "https://github.com/GeekatplayStudio/ComfyUI-RetroGamesBuilder",
+      "repo": "GeekatplayStudio/ComfyUI-RetroGamesBuilder",
+      "stars": 37,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 9195,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 15,
+      "commits_90d": 15,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133879955339788315"
+      ],
+      "fetched_at": "2026-12-23T12:32:02.586559+00:00",
+      "path": "entries/other/geekatplaystudio-comfyui-retrogamesbuilder.md",
+      "summary": "作者によると、ComfyUIの6段階のノードでプロンプトからブラウザーゲームを生成する。プラットフォーマー、横視点ダンジョン、縦スクロールシューティング、見下ろし型ダンジョンに対応。物語、キャラクター、背景、レベル、任意の音楽を生成し、HTMLとZIPを出力する。ヘッドレスブラウザーでのレベル検証と修復も作者が説明して"
     },
     {
       "name": "Map Art Maker for Minecraft",
@@ -158497,6 +158893,30 @@
       "fetched_at": "2026-12-21T09:48:11.461929+00:00",
       "path": "models/other/pretrainbench-gemini-4-neon-seed2.md",
       "summary": "テキスト生成用のMoEモデル。配布元によると総5.38Bパラメータ、トークン当たり1.19Bを使用する。文脈長は8,192トークン。Test BPB 0.730はStandard weightingでの報告値で、few-shot評価はv3が36.3、v2が33.6。"
+    },
+    {
+      "name": "Gemma 4 E4B IT",
+      "genre": "other",
+      "url": "https://huggingface.co/google/gemma-4-E4B-it",
+      "model": "google/gemma-4-E4B-it",
+      "license": "apache-2.0",
+      "downloads": 3231366,
+      "likes": 2150,
+      "created": "2026-03-02",
+      "updated": "2026-11-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122873938698964997"
+      ],
+      "fetched_at": "2026-12-23T12:26:25Z",
+      "path": "models/other/google-gemma-4-e4b-it.md",
+      "summary": "公式モデルカードによると、テキスト・画像・音声を入力してテキストを生成する指示調整済みモデル。画像理解、音声認識、文章生成、コード生成などに対応する。音声合成出力は確認できない。E4Bは有効約4.5B、埋め込みを含め約8Bパラメータで、コンテキスト長は128Kトークン。"
     },
     {
       "name": "GigaChat4-37B-A4B-GGUF",
