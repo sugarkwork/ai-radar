@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6372 件 — リポジトリ 4335, リンク集 201, モデル 425, 記事 1394, プロンプト 17 / ⚑ 要確認 5526 件
+収録 6374 件 — リポジトリ 4336, リンク集 201, モデル 425, 記事 1395, プロンプト 17 / ⚑ 要確認 5528 件
 
-## リポジトリ（4335）
+## リポジトリ（4336）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1298）
+### その他（1299）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -838,6 +838,7 @@
 | [Aholo Viewer](entries/other/manycoretech-aholo-viewer.md) | 1,181 | 123 | 毎日 | 52 | 2026-12-10 | 2026-12-14 | 2026-12-23 | MIT |
 | [RetroAssembly](entries/other/arianrhodsandlot-retroassembly.md) ⚑ | 1,175 | 67 | 週次 | 18 | 2026-12-20 | 2026-12-22 | 2026-12-23 | MIT |
 | [SmoothUI](entries/other/educlopez-smoothui.md) ⚑ | 1,157 | 73 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
+| [crypto-notes](entries/other/anthropics-crypto-notes.md) ⚑ | 1,146 | 288 | 月次 | 1 | 2026-12-22 | 2026-12-23 | 2026-12-23 | CC0-1.0 |
 | [Editkin](entries/other/hao0321-editkin.md) ⚑ | 1,121 | 149 | 月次 | 0 | 2026-12-05 | 2026-12-06 | 2026-12-23 | GPL-3.0 |
 | [Hack Club Sprig](entries/other/hackclub-sprig.md) ⚑ | 1,119 | 1,938 | 毎日 | 24 | 2026-11-17 | 2026-11-18 | 2026-12-23 | MIT |
 | [WeVisOne-VL](entries/other/tencent-wevisone-vl.md) | 1,111 | 95 | 月次 | 3 | 2026-10-25 | 2026-11-09 | 2026-12-23 | Apache-2.0（Tencent 著作部分） |
@@ -5842,7 +5843,7 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1394）
+## 記事（1395）
 
 ### 記事（1204）
 
@@ -7051,7 +7052,7 @@
 - **[黄仁勋掌舵 33 年突然卸任：一个做 3D 游戏显卡的人，给「一人开发时代」留下了什么？](articles/2026-11-13-author-33-3d.md)** ⚑
 - **[세무사 수석 ‘AI 부정’ 자백…인력공단, 국가자격시험 전수조사 [종합]](articles/2026-11-15-author-ai.md)** ⚑
 
-### 動画生成パイプライン（44）
+### 動画生成パイプライン（45）
 
 - **[AIアニメ動画を「作って終わり」にしない。0→1で作品を作り、最初の売上につなげる完全ロードマップ](articles/2026-10-23-8fa0ce29-ai-0-1-ac6dbbe07b.md)** ⚑  paid / おかぴ
 - **[AIインフルエンサー量産術：Higgsfield AI Influencer＋Genjutsuで作る架空キャラ](articles/2026-10-11-y0urdumble-ai-higgsfield-ai-influencer-genjutsu.md)** ⚑  @Y0urDumble
@@ -7061,6 +7062,7 @@
 - **[AI動画の今週3・Instagram週次観測](articles/2026-11-09-https-make-profit.net-2026-11-07-ai-video-weekly-03-instagram.md)** ⚑  @Phantom_202601
 - **[API不要！記事を漫画にして5分の解説アニメへ。Gemini TasksとNotebookで追加課金0円で作る仕組みと専用スキルをシェアします](articles/2026-12-17-author-api-5-gemini-tasks-notebook-0.md)** ⚑
 - **[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](articles/2026-12-16-author-beyond-trial-and-error-a-paradigm-shift-toward-reliable-omni-modal-video-generat.md)**
+- **[Blenderの白動画を動作参照にしたMiniMax H3のIC改札通過生成記録](articles/2026-11-18-author-blender-minimax-h3-ic.md)** ⚑
 - **[CinemaDrop 4.4.0–4.4.1 リリースノート](articles/2026-12-18-author-cinemadrop-4.4.0-4.4.1.md)**
 - **[Claude Code・Three.js・Canvas2D・ffmpegによるモーション制作手順](articles/2026-11-09-https-x.com-korodesign-status-2118900645868794342.md)** ⚑  @korodesign
 - **[CodecOPSD-H3-Ref2VAで15秒動画を3段接力生成する手順](articles/2026-12-08-author-codecopsd-h3-ref2va-15-3.md)** ⚑
@@ -11629,6 +11631,7 @@
 - [Inkstone](entries/other/shuaiplus-inkstone.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [RetroAssembly](entries/other/arianrhodsandlot-retroassembly.md) — unverified / Dockerの詳細な起動設定はREADMEではDocker Hubへのリンク先に委ねられている。
 - [SmoothUI](entries/other/educlopez-smoothui.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [crypto-notes](entries/other/anthropics-crypto-notes.md) — unverified / READMEによれば、内容は未整理で無保証。個別ノートの技術的妥当性や再現性は確認していない。
 - [Editkin](entries/other/hao0321-editkin.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は「完全無料・永久商用」と主張するが、READMEによれば0.15.0-preview.20261029までのソースはGPLで、0.16.0以降はプロプライエタリソフトウェア。投稿の利用条件はREADMEで確認できない。 投稿の「完全無料・永久商用」は、このREADMEでは確認できません。READMEによれば、このリポジトリのソースは0.15.0-preview.20261029まででGPL提供、0.16.0以降はプロプライエタリソフトウェアです。リリース版の利用条件は当該版の資料で確認してください。自動編集の品質は実素材で要確認です。
 - [Hack Club Sprig](entries/other/hackclub-sprig.md) — unverified / The README says only teenagers and younger can receive a Sprig device; it does not state the current eligibility or fulfillment details. The editor and gallery are described in the README, but their current availability is not verified here.
 - [Skykeep](entries/other/yashwanthkamireddi-skykeep.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
@@ -12740,6 +12743,7 @@
 - [AI動画の今週3・Instagram週次観測](articles/2026-11-09-https-make-profit.net-2026-11-07-ai-video-weekly-03-instagram.md) — unverified / 表示・いいね・795セッション等は著者の観測。記事表の大阪城と引用の姫路城に不一致がある。数字を他ツールの実証にしない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [API不要！記事を漫画にして5分の解説アニメへ。Gemini TasksとNotebookで追加課金0円で作る仕組みと専用スキルをシェアします](articles/2026-12-17-author-api-5-gemini-tasks-notebook-0.md) — unverified / unverified。実用性・再現性は独立検証していない。追加課金0円や各生成機能の利用条件は公式資料で確認できていない。専用スキルの全文は有料部分にあり、内容は未確認。
 - [BennyDaBall/HyperFlow-H3-Flash-INT8-ComfyUI](models/video-gen/bennydaball-hyperflow-h3-flash-int8-comfyui.md) — unverified / 重みはMiniMax H3 Community License。RTX5090・1344×768・124frames・6step46.1秒/疎注意38秒等は作者測定で他GPUの保証ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [Blenderの白動画を動作参照にしたMiniMax H3のIC改札通過生成記録](articles/2026-11-18-author-blender-minimax-h3-ic.md) — unverified / 手順と生成結果は記事著者の記録で、独立した再現確認はありません。著者の報告では主役レーンの通過は成立した一方、別レーンには板が残り、歩行や表示にも課題があります。著者自身も改善が文の変更だけによるものかは切り分けていません。
 - [Claude Code・Three.js・Canvas2D・ffmpegによるモーション制作手順](articles/2026-11-09-https-x.com-korodesign-status-2118900645868794342.md) — unverified / コード・テンプレートは未配布。LINE Seed等フォントの権利とエージェント契約は別。動きの言葉指定の効果は未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [CodecOPSD-H3-Ref2VA](models/video-gen/hikaridawn-codecopsd-h3-ref2va.md) — unverified / 速度向上と画質維持は提供者による報告で、独立した実機検証ではありません。元投稿のpi-H3 2ステップ480pからPika 6ステップ720pへ進むワークフロー、および参照動画ありのときに効果が大きく、参照画像のみではほぼ効果がないという比較も投稿者の報告です。
 - [CodecOPSD-H3-Ref2VAで15秒動画を3段接力生成する手順](articles/2026-12-08-author-codecopsd-h3-ref2va-15-3.md) — unverified / 投稿にはComfyUIのワークフロー本体、モデル・ノードの版や導入条件、超解像後の結合コマンドが示されていないため、記載設定だけでの再現性は未確認。RTX 5060 8GBでの動作、約15分の所要時間、ピーク7.6GB、画質・継ぎ目に関する記述は投稿者の報告であり、独立実測ではない。
