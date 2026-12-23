@@ -1,5 +1,5 @@
 {
-  "count": 6862,
+  "count": 6874,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7607,6 +7607,37 @@
       "summary": "READMEによると、TreeGen StudioはWebGL2対応ブラウザー内で樹木のジオメトリとテクスチャをローカル生成します。樹木の形状・シェーダーグラフを編集し、LOD、風データ、各種モデル形式を出力できます。README記載の対応先はUnity、Unreal Engine、Godot、Blender、Thre"
     },
     {
+      "name": "MonoSDF",
+      "genre": "3d-motion",
+      "url": "https://github.com/autonomousvision/monosdf",
+      "repo": "autonomousvision/monosdf",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順は実機で未検証で、実用性・再現性は未確認。必要なGPU性能や全データセットの取得条件はREADMEから確定できない。高解像度手順では、パッチごとの深度と法線を抽出する説明に対して掲載コマンドが2つとも --task depth となっており、法線抽出コマンドは要確認。",
+      "stars": 631,
+      "forks": 50,
+      "open_issues": 29,
+      "size_kb": 28537,
+      "language": "Python",
+      "created": "2022-06-02",
+      "updated": "2023-05-07",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135684345080025443"
+      ],
+      "fetched_at": "2026-12-23T19:35:39.820997+00:00",
+      "path": "entries/3d-motion/autonomousvision-monosdf.md",
+      "summary": "posed photos（カメラ姿勢が与えられた画像）から暗黙的な表面形状を再構成する手法。READMEの説明では、単眼画像から得た深度・法線手掛かりを再構成の手掛かりと組み合わせ、表面を表すゼロ等値面をメッシュとして抽出できる。性能向上は著者らの説明であり、独立した実測結果としては確認していない。"
+    },
+    {
       "name": "Text2Tex",
       "genre": "3d-motion",
       "url": "https://github.com/daveredrum/Text2Tex",
@@ -8040,6 +8071,37 @@
       "fetched_at": "2026-11-23T19:16:24.773362+00:00",
       "path": "entries/3d-motion/spatiaos-procedura.md",
       "summary": "テキストまたは参照画像をもとに、編集可能な3Dモデルを作成する。READMEによると、パーツごとに形状を作り、形状の確認・改善とマテリアル設定を行い、可動部用ファイルも出力する。出力例はOpenSCADソース、OBJメッシュ、マテリアル付きモデル、プレビュー画像、USD・URDFファイル。"
+    },
+    {
+      "name": "Learning Character-Agnostic Motion for Motion Retargeting in 2D",
+      "genre": "3d-motion",
+      "url": "https://github.com/rundiwu/2D-Motion-Retargeting",
+      "repo": "rundiwu/2D-Motion-Retargeting",
+      "license": "MIT",
+      "stars": 483,
+      "language": "Python",
+      "created": "2019-01-02",
+      "updated": "2022-06-21",
+      "forks": 90,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 48235,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 対象リポジトリはrundiwu/2D-Motion-Retargetingだが、READMEのcloneコマンドはChrisWu1997/2D-Motion-Retargetingを指している。対象版との関係はREADMEだけでは確定できない。 READMEの実行例・機能説明に対する独立した動作確認は未実施。READMEのclone先は対象リポジトリURL（rundiwu/2D-Motion-Retargeting）と異なる ChrisWu1997/2D-Motion-Retargeting を指定しているため、対象版との関係および記載手順のそのままの再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135676810067333279"
+      ],
+      "fetched_at": "2026-12-23T19:43:07.786063+00:00",
+      "path": "entries/3d-motion/rundiwu-2d-motion-retargeting.md",
+      "summary": "2Dポーズ系列から動作・骨格・視点の表現を扱い、複数動画の要素を組み合わせる予測や、動画間の補間を行うPyTorch実装。READMEは、付属の学習済みモデルと動画例を使った実行例を掲載している。"
     },
     {
       "name": "Mixamo LLM Mocap",
@@ -12744,6 +12806,37 @@
       "fetched_at": "2026-12-22T14:26:45.125490+00:00",
       "path": "entries/3d-motion/inception3d-amomo.md",
       "summary": "RGB画像1枚と指示から接触と実空間の3D運動を予測すると著者は説明している。付属例を3Dビューアで探索でき、接触情報の有無を分けた評価手順もある。"
+    },
+    {
+      "name": "Open Cloth Sim",
+      "genre": "3d-motion",
+      "url": "https://github.com/ig-shadow-walker/openClothSim",
+      "repo": "ig-shadow-walker/openClothSim",
+      "license": "Apache-2.0",
+      "stars": 25,
+      "language": "C#",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 23019,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135691914405937289"
+      ],
+      "fetched_at": "2026-12-23T19:34:55.983558+00:00",
+      "path": "entries/3d-motion/ig-shadow-walker-openclothsim.md",
+      "summary": "リグにスキニングされた衣服を対象に、制御点を用いて布の動きを計算し、身体や手との接触を扱うとREADMEは説明しています。衣服の全三角形を直接シミュレーションせず、最大640個のハンドルで動かす設計です。README記載の制約として、静的メッシュは対象外、衣服同士のゆるい部分や衣服自身との衝突には対応せず、衣服のモーフ"
     },
     {
       "name": "GNM Lens Studio",
@@ -28344,6 +28437,35 @@
       "summary": "DeepSeek Harness（DSH）にJevまたはLuna Decisionsを判断モデルとして接続し、スキル選択、ファイル順位付け、進捗・完了確認、Goal監督、指示のリマインダー、共有情報の訂正、ログの取捨選択、ワークスペース承認補助、記録済み段階のナビゲーションなどを行う。12機能は個別に設定でき、すべて初"
     },
     {
+      "name": "EduGraph",
+      "genre": "agent-framework",
+      "url": "https://github.com/OpenRaiser/EduGraph",
+      "repo": "OpenRaiser/EduGraph",
+      "license": "Apache-2.0",
+      "stars": 212,
+      "language": "JavaScript",
+      "created": "2026-11-09",
+      "updated": "2026-12-23",
+      "forks": 7,
+      "open_issues": 1,
+      "commits_30d": 63,
+      "commit_cadence": "daily",
+      "commits_90d": 77,
+      "size_kb": 46656,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Ryrenz/status/2135678082811908575"
+      ],
+      "fetched_at": "2026-12-23T19:47:35.162780+00:00",
+      "path": "entries/agent-framework/openraiser-edugraph.md",
+      "summary": "READMEでは、中国の小中高・大学の課程を対象にした知識グラフ、階層ブラウザー、動的学生シミュレーター、MCP Server、Agent Skills、教学評価器を提供すると説明されています。ブラウザーで使えるオンライン体験も案内されています。"
+    },
+    {
       "name": "Iris",
       "genre": "agent-framework",
       "url": "https://github.com/JLSteenwyk/iris",
@@ -40339,6 +40461,24 @@
       "path": "articles/2026-12-20-author-google-litert-gemma-4-gpu-npu.md"
     },
     {
+      "name": "Googleアカウントのデータをエクスポートする手順と復元時の注意",
+      "genre": "article",
+      "url": "https://x.com/i/article/2122928210568716288",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Google公式ヘルプで確認できたのはTakeoutの一般的な手順・仕様であり、記事にあるChromeの各操作やアカウント停止後のデータ取得可否を個別には裏付けていない。バックアップでアカウント停止の影響を回避できるとの保証はない。記事のパスワードCSVは平文との記述があり、保管・削除に注意が必要。記事の実用性・再現性は独立検証していない（unverified）。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cgnot996/status/2122964554028339610"
+      ],
+      "fetched_at": "2026-12-23T19:43:58.729102+00:00",
+      "path": "articles/2026-11-18-author-google.md"
+    },
+    {
       "name": "Gradient-Free Weight Editing Reduces Overthinking in Qwen3.8-27B",
       "genre": "article",
       "url": "https://concept.country/research/weight-space-programming.pdf",
@@ -45193,6 +45333,24 @@
       ],
       "fetched_at": "2026-12-06T16:50:27.320763+00:00",
       "path": "articles/2026-11-11-author-muse-69-beeper-line-muse.md"
+    },
+    {
+      "name": "Muse活用完全ガイド｜AIエージェントに仕事を任せる実務手順",
+      "genre": "article",
+      "url": "https://x.com/okapi_fukugyo/status/2129935090226737253",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の有料部分は未確認。著者が述べる実務例・効果は独立検証していないため、著者の報告として扱う。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/airmassu/status/2135683612804825404"
+      ],
+      "fetched_at": "2026-12-23T19:36:28.232958+00:00",
+      "path": "articles/2026-11-21-author-muse-ai.md"
     },
     {
       "name": "Muse登場：すべての方のために構築された世界初のパーソナルAIエージェント",
@@ -70653,6 +70811,37 @@
       "summary": "Agent SkillsとNodeスクリプトで、公開サイトの内容を取得し、Astroサイトへ移行する。READMEは、ページ・メディア・リダイレクト・SEO情報の保持、検証ゲート、複数幅での画面比較、PRとステージング用成果物の作成を説明している。結果の数値は作者による報告であり、独立実測ではない。"
     },
     {
+      "name": "Claude Roblox Blender Skill (UIverse)",
+      "genre": "coding-agent",
+      "url": "https://github.com/VynoxGames/claude-roblox-blender-skill-uiverse",
+      "repo": "VynoxGames/claude-roblox-blender-skill-uiverse",
+      "license": "MIT",
+      "stars": 136,
+      "language": "Python",
+      "created": "2026-12-03",
+      "updated": "2026-12-19",
+      "forks": 19,
+      "open_issues": 2,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 4600,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "処理時間、生成品質、三角形数などの結果例はREADMEの記載に基づき、独立検証していない。Hunyuan3D-2の商用利用条件は同モデルのライセンスを確認するようREADMEが案内している。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Ryrenz/status/2135709265532702744"
+      ],
+      "fetched_at": "2026-12-23T19:43:13.051987+00:00",
+      "path": "entries/coding-agent/vynoxgames-claude-roblox-blender-skill-uiverse.md",
+      "summary": "参照画像から、色分け可能なパーツに分けたローポリのRoblox向け3Dモデルを作成し、パーツごとにメッシュを分けたFBXとして出力する手順を提供する。READMEでは、形状の生成はローカル実行のHunyuan3D-2、Blender内での向き・スケール調整、メッシュ修正、パーツ分割、トポロジー整理、FBX出力はClau"
+    },
+    {
       "name": "vstack",
       "genre": "coding-agent",
       "url": "https://github.com/hao-ai-lab/vstack",
@@ -86152,6 +86341,24 @@
       "path": "articles/2026-12-15-author-2027-10-5.md"
     },
     {
+      "name": "松井証券FXのトルコリラ円スワップ再投資｜1通貨と1000通貨で複利差を比較",
+      "genre": "finance-quant",
+      "url": "https://snowkeyfx.com/fx-swappoint-investment/tryjpy-verification/23832/",
+      "published": "2026-09-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：記事の試算値は、TRY/JPYを3.20円、買いスワップを1万通貨あたり1日24円で固定し、毎日再投資すると仮定した理論計算。価格変動、実際のスワップ変動、スプレッド、証拠金・ロスカット等を含む実運用成績ではなく、再現性も独立確認していない。記事中の運用状況・実績は著者の報告。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/snowkey_ameba/status/2122937893786423399"
+      ],
+      "fetched_at": "2026-12-23T19:48:31.025915+00:00",
+      "path": "articles/2026-09-19-author-fx-1-1000.md"
+    },
+    {
       "name": "注目銘柄（2026/11/17）",
       "genre": "finance-quant",
       "url": "https://ameblo.jp/g-am-era/entry-12984684448.html",
@@ -86168,6 +86375,24 @@
       ],
       "fetched_at": "2026-12-21T18:39:07.688774+00:00",
       "path": "articles/2026-11-16-author-2026-11-17.md"
+    },
+    {
+      "name": "第28回 キオクシアの底値を大胆予測。4つのAI秘書と独自の手法で100万回シミュレーション。",
+      "genre": "finance-quant",
+      "url": "https://note.com/freelancer_0224/n/n9d152d435c37",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が報告する価格データ、計算結果、過去の答え合わせは独立に検証されていません。分析手法の一部は「企業秘密」とされ、再現に必要な詳細も不足しています。記事の数値は著者側のシミュレーション結果であり、将来の価格や底値を示す保証ではありません。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/freelancer0331/status/2122967353583616219"
+      ],
+      "fetched_at": "2026-12-23T19:46:27.651320+00:00",
+      "path": "articles/2026-11-18-author-28-4-ai-100.md"
     },
     {
       "name": "重回帰分析のモデル比較をベイズ統計で行う ～ 株価の予測にはどの指標が効くのか？",
@@ -93364,6 +93589,37 @@
       "signup_required": false,
       "path": "models/image-gen/sensenova-sensenova-u1.5-8b-mot-tailsteer.md",
       "summary": "SenseNova-U1.5-8B-MoTにTailSteerを適用した画像編集重み。"
+    },
+    {
+      "name": "snapgrid",
+      "genre": "image-gen",
+      "url": "https://github.com/RakTikoo/snapgrid",
+      "repo": "RakTikoo/snapgrid",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 3,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 20,
+      "size_kb": 272,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の復元率は作者が用意した合成スプライトのテストスイート上の値です。独立した環境での再現性や実画像での効果は未確認です。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135676792140882351"
+      ],
+      "fetched_at": "2026-12-23T19:43:01.128172+00:00",
+      "path": "entries/image-gen/raktikoo-snapgrid.md",
+      "summary": "作者のREADMEでは、平滑化拡大、AI生成、ぼかし、JPEG劣化などで崩れたピクセルアートからグリッドを推定し、画像を整えてパレットを復元するツールと説明されています。スプライトシートやフレームフォルダーでは全体に共通するグリッドとパレットを推定します。グリッドを確信できない場合は処理を棄権し、出力を書き込まない仕様"
     },
     {
       "type": "article",
@@ -119811,6 +120067,37 @@
       "summary": "公式READMEによると、Supersetはデータ探索・可視化のためのWebアプリケーションで、ノーコードのチャート作成、SQLエディター、ダッシュボード、APIを提供する。投稿者は、コンテンツの成果を追跡する分析用ダッシュボードとして挙げている。"
     },
     {
+      "name": "FlClash",
+      "genre": "other",
+      "url": "https://github.com/concord-net/FlClash",
+      "repo": "concord-net/FlClash",
+      "license": "GPL-3.0",
+      "stars": 72612,
+      "language": "Dart",
+      "created": "2023-08-15",
+      "updated": "2026-12-23",
+      "forks": 4851,
+      "open_issues": 181,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 101655,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿者はFlClashの内核をMihomo（Clash Meta）と説明しているが、公式READMEはConcord coreと記載している。 投稿者は内核をMihomo（Clash Meta）と説明しているが、公式READMEはConcord coreと記載しているため、内核に関する投稿者の説明は採用していない。README記載の利用手順は実機で未検証。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122970061694489046"
+      ],
+      "fetched_at": "2026-12-23T19:41:05.834384+00:00",
+      "path": "entries/other/concord-net-flclash.md",
+      "summary": "公式READMEによると、Android、Windows、macOS、Linux向けのプロキシクライアント。Concord coreを使い、ルールルーティング、プロキシグループ、レイテンシテスト、システムプロキシ、TUNモードに対応する。サブスクリプションリンクまたはファイルからプロファイルを読み込み、接続、リクエスト"
+    },
+    {
       "name": "人生进阶指南",
       "genre": "other",
       "url": "https://github.com/byoungd/up",
@@ -136710,6 +136997,37 @@
       "fetched_at": "2026-11-11T20:07:15.353762+00:00",
       "path": "entries/other/wonderunit-storyboarder.md",
       "summary": "ストーリーボードを描いて、再生・提示し、変更できます。READMEにはFountain脚本の読み込み、印刷用ワークシート、Photoshopでの編集、各種形式への書き出し、GitHubでの共同作業も記載されています。"
+    },
+    {
+      "name": "Lumix Engine",
+      "genre": "other",
+      "url": "https://github.com/nem0/LumixEngine",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるLinux・Windows対応は、添付READMEでは確認できません。",
+      "repo": "nem0/LumixEngine",
+      "stars": 3935,
+      "forks": 449,
+      "open_issues": 35,
+      "size_kb": 267756,
+      "language": "C++",
+      "created": "2013-11-21",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122940368593588562"
+      ],
+      "fetched_at": "2026-12-23T19:47:47.356354+00:00",
+      "path": "entries/other/nem0-lumixengine.md",
+      "summary": "READMEはLumix Engineを「3D Game Engine」と紹介し、Asteroids、Tower Defense、Chess、Platformerのサンプルプロジェクトを掲載しています。エディターのスクリーンショットも掲載されています。"
     },
     {
       "name": "Pinocchio",
