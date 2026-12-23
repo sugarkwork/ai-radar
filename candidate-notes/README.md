@@ -34,6 +34,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/maiyu-swe/anima-nekoverse>。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2135621927951892683)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2135577636109951376)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/0ppxnhximxr/SnapRef-Moss-v4>。
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2122933239568547947)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: seanbuildlog の投稿](https://x.com/seanbuildlog/status/2122932438087221250)
@@ -60,6 +62,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2135617628840579155)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2135600660414640200)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: muzihan7 の投稿](https://x.com/muzihan7/status/2135721584967237854)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
@@ -70,8 +74,12 @@
 - [X: masahirochaen の投稿](https://x.com/masahirochaen/status/2135723378158031035)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: masahirochaen の投稿](https://x.com/masahirochaen/status/2135593416453157145)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: m7szys51 の投稿](https://x.com/m7szys51/status/2135733873535574492)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: lemonDefi1 の投稿](https://x.com/lemonDefi1/status/2135546203378974926)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: krtvysingh の投稿](https://x.com/krtvysingh/status/2135753859515682962)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: joejossy_12 の投稿](https://x.com/joejossy_12/status/2122942127751434447)
@@ -102,6 +110,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2135710008444866654)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: daaihq の投稿](https://x.com/daaihq/status/2135591981384351911)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2122933893968117933)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2122933888830116265)
@@ -135,10 +145,15 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AngelSlim/Hy4-flash-GGUF>。
 - [X: ShuaiMilo の投稿](https://x.com/ShuaiMilo/status/2135724891899130001)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135771162655531224)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/michael_chomsky/status/2135554079753711864>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135763612493086889)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135748513568825402)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/GamesRadar/status/2123808976181850281>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135720271881626081)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135703213697568850)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135688114576482360)
@@ -155,8 +170,14 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135620166373278164)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135605067541873127)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122944140765761945)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122936591270232082)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122929041724338312)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Pudding20210820 の投稿](https://x.com/Pudding20210820/status/2135744288772493562)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
