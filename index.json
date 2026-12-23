@@ -1,5 +1,5 @@
 {
-  "count": 6825,
+  "count": 6835,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13098,6 +13098,37 @@
       "fetched_at": "2026-12-20T07:24:17.147901+00:00",
       "path": "entries/3d-motion/thecosmiccrafter-comfyui-poser3d.md",
       "summary": "ComfyUI内の3Dエディターで複数キャラクターの配置・ポーズ・向きを設定し、OpenPose、depth、normal、shaded mesh、color ID、mask、keypoint、metadataを出力する。READMEによると、組み込みマネキンは0〜4体で、GLB/GLTF/FBX/OBJモデルも読み込"
+    },
+    {
+      "name": "Fieldwork",
+      "genre": "3d-motion",
+      "url": "https://github.com/lewodro/fieldwork",
+      "repo": "lewodro/fieldwork",
+      "license": "MIT",
+      "stars": 16,
+      "language": "JavaScript",
+      "created": "2026-12-18",
+      "updated": "2026-12-23",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 42,
+      "commit_cadence": "daily",
+      "commits_90d": 42,
+      "size_kb": 12200,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135579312887849372"
+      ],
+      "fetched_at": "2026-12-23T18:31:06.482924+00:00",
+      "path": "entries/3d-motion/lewodro-fieldwork.md",
+      "summary": "作者のREADMEによると、ブラウザー上でプロシージャルな地形や植生、風、水、照明などを編集し、PNG、WebM、アニメーションHTML、glTF/GLB、OBJ、PLY、地形高低マップ、Scene JSONなどを出力できます。Groveでは島の地形や植生、天候などを編集できると説明されています。"
     },
     {
       "name": "Neural Haircut: Prior-Guided Strand-Based Hair Reconstruction",
@@ -73538,6 +73569,38 @@
       "summary": "Claude Code、OpenCode、Codex、Antigravity向けのエージェントスキルを提供します。掲載スキル「anatomy-asset」は、ランディングページや製品サイト向けのアイソメトリックSVGイラストを作るものと説明されています。"
     },
     {
+      "name": "Cold Email 2027 — Clay GTM Skill Pack",
+      "genre": "coding-agent",
+      "url": "https://github.com/ericnowoslawski-clay/cold-email-2027-skills",
+      "repo": "ericnowoslawski-clay/cold-email-2027-skills",
+      "license": "MIT",
+      "stars": 19,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 189,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "READMEは「0.0% FP」「100% accuracy」「76.6% credit savings」など検証条件が添えられていない効果・精度の数値を掲げている。独立した実測として扱わない。 READMEはwaterfall_sim.pyの「76.6% credit savings」や各Skillの精度・効果を主張していますが、添付READMEだけでは独立した実測や検証条件を確認できません。これらは作者側の記述であり、実用性・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135693857182580939"
+      ],
+      "fetched_at": "2026-12-23T18:32:20.997934+00:00",
+      "path": "entries/coding-agent/ericnowoslawski-clay-cold-email-2027-skills.md",
+      "summary": "READMEによると、16個のモジュール型Skill、4つのClayワークフローブループリント、5つのPythonツールを含む。ツールにはCSVリストのHTML監査レポート生成、waterfall費用シミュレーション、ブループリントの検証・dry-run・デプロイなどがある。ChatGPT、Claude Code、Co"
+    },
+    {
       "name": "React Components for Claude Code",
       "genre": "coding-agent",
       "url": "https://github.com/davekrugman/react-components-for-claude-code",
@@ -84682,6 +84745,37 @@
       "summary": "公式READMEは、量的取引の学習コースとツールキットとして、学習マップ、44の戦略解説、13の実行可能なPythonバックテスト、Grok Bot向けのプロンプトや調査ワークフロー、7エージェントのペーパートレードデスクを挙げている。これらはREADMEに記載された機能・内容であり、独立した性能評価ではない。"
     },
     {
+      "name": "Qullamaggie Setups Scanner",
+      "genre": "finance-quant",
+      "url": "https://github.com/axidzz/Qullamaggie-Setups",
+      "repo": "axidzz/Qullamaggie-Setups",
+      "license": "MIT",
+      "stars": 39,
+      "language": "Python",
+      "created": "2026-08-06",
+      "updated": "2026-08-07",
+      "forks": 17,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 78,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにあるAlpacaのデータ範囲、yfinanceの制限、TradingView無料アカウントでの利用可否などは開発者の説明です。本確認では外部資料や実機で独立検証していません。スコアやセットアップは作者独自の解釈・調整とREADMEに記載されており、投資成果やシグナルの有効性は確認されていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2135614042836468064"
+      ],
+      "fetched_at": "2026-12-23T18:29:15.447908+00:00",
+      "path": "entries/finance-quant/axidzz-qullamaggie-setups.md",
+      "summary": "READMEによると、Pythonスキャナーが流動性で絞った約1,200銘柄を対象に、Breakout、Episodic Pivot、Parabolic Short、Parabolic Longの候補を各0～100点で評価し、CSVとHTMLダッシュボードを出力します。ダッシュボードにはポジションサイズ計算機と、最近発"
+    },
+    {
       "name": "Forecast Evaluation Package",
       "genre": "finance-quant",
       "url": "https://github.com/bank-of-england/forecast_evaluation",
@@ -84898,6 +84992,37 @@
       "fetched_at": "2026-12-21T12:55:05.045175+00:00",
       "path": "entries/finance-quant/algomaschine-algomaschine-kit.md",
       "summary": "作者の説明では、ウォークフォワード検証、purged k-fold、CPCV、DSR、PBO、バックテスト監査を提供する。株式、FX、ETF、商品、暗号資産の戦略研究を想定している。実取引や利益を保証するものではない。"
+    },
+    {
+      "name": "FibAlgo Free TradingView Indicators",
+      "genre": "finance-quant",
+      "url": "https://github.com/FibAlgo/free-tradingview-indicators",
+      "repo": "FibAlgo/free-tradingview-indicators",
+      "stars": 9,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 79,
+      "language": "unknown",
+      "created": "2026-12-20",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2135691640677466431"
+      ],
+      "fetched_at": "2026-12-23T18:29:37.076207+00:00",
+      "path": "entries/finance-quant/fibalgo-free-tradingview-indicators.md",
+      "summary": "Pine Script v6のインジケーター8個とライブラリ1個を提供します。READMEでは、Wyckoffの売買テストの採点、確定したスイングに基づくフィボナッチ水準、前日・前週高安の結果記録、ICTセッションの高安スイープ集計、イベント後の値動きと全バー基準値の比較などを説明しています。イベント統計は記述的な履歴"
     },
     {
       "name": "OPERA: Open-Source Prediction Evaluation and Real-Time Analysis",
@@ -94852,6 +94977,37 @@
       "fetched_at": "2026-12-01T12:24:27.391860+00:00",
       "path": "entries/link-asset/pwnedlabs-ai-security-labs.md",
       "summary": "LLMアプリケーション、RAGパイプライン、エージェントのセキュリティを学ぶためのハンズオンラボ、レッドチーム用ツール、参考資料、講座をまとめています。READMEは、直接・間接プロンプトインジェクション、ツール悪用、RAG関連の攻撃や防御などを扱うリソースを紹介しています。"
+    },
+    {
+      "name": "Pixel Grove",
+      "genre": "link-asset",
+      "url": "https://github.com/goemon-labs/pixel-grove",
+      "repo": "goemon-labs/pixel-grove",
+      "license": "CC0-1.0",
+      "stars": 97,
+      "language": "JavaScript",
+      "created": "2026-12-21",
+      "updated": "2026-12-23",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 144839,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・素材数・利用条件の記述を掲載。実際の動作や実用性は独立に検証していません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135696817996087605"
+      ],
+      "fetched_at": "2026-12-23T18:32:12.832252+00:00",
+      "path": "entries/link-asset/goemon-labs-pixel-grove.md",
+      "summary": "公式READMEは、4,000テーマ×5スタイル（8-bit、16-bit、1-bit、Hi-Bit、Isometric）の計20,000点を掲げ、純JavaScript Canvasで12fpsアニメーションを描くと説明しています。Web図鑑からJavaScript、SVG、PNG（1x/2x/4x）、スプライトシー"
     },
     {
       "name": "Retro Design System",
@@ -113189,6 +113345,37 @@
       "fetched_at": "2026-12-22T23:51:17.897478+00:00",
       "path": "entries/model-serving/nevern1y-basalt-ampere-next.md",
       "summary": "READMEによると、Windows上でNVIDIA RTX 30シリーズのGPUとシステムRAMを使ってQwen4 MoEモデルをローカル実行し、コーディングエージェント、ツール、チャット向けのOpenAI互換APIを提供する。対応パックではDFlash2による投機的デコード、ストリーミング、Responses、並列"
+    },
+    {
+      "name": "Colab AI Studio",
+      "genre": "model-serving",
+      "url": "https://github.com/bailutingyu/colab-ai-studio",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能、GPU対応、導入・運用の動作は独立に検証していません。ColabのGPU利用条件や実行可能性、実用性・再現性は未確認です。",
+      "repo": "bailutingyu/colab-ai-studio",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 15257,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135672494103404939"
+      ],
+      "fetched_at": "2026-12-23T18:34:07.253096+00:00",
+      "path": "entries/model-serving/bailutingyu-colab-ai-studio.md",
+      "summary": "READMEでは、Colab上で画像・動画生成、LLM、音声合成・転写、音楽、動画後処理、LoRA、3Dレンダリング、Drive管理などをまとめる11モジュール構成を説明しています。/llms.txt、/openapi.json などのAgent向けインターフェースも挙げています。これらはREADMEの説明であり、機能"
     },
     {
       "name": "Kimi-Weaver",
@@ -142807,6 +142994,37 @@
       "summary": "サウンド・音楽コンピューティングシステム。公式READMEによると、リポジトリにはCsoundコアライブラリとコマンドラインフロントエンドが含まれ、組み込み・モバイル・Webプラットフォーム向けのコードもある。"
     },
     {
+      "name": "Kohi Game Engine",
+      "genre": "other",
+      "url": "https://github.com/travisvroman/kohi",
+      "repo": "travisvroman/kohi",
+      "license": "Apache-2.0",
+      "stars": 1532,
+      "language": "C",
+      "created": "2021-02-28",
+      "updated": "2026-12-17",
+      "forks": 119,
+      "open_issues": 0,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 37,
+      "size_kb": 479885,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は本プロジェクトを学習用とし、本番利用向けに最適化されておらずproduction-readyではないと明記。GitHubは定期更新のミラーで、最新状態とは限らない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122955465503961371"
+      ],
+      "fetched_at": "2026-12-23T18:27:28.015771+00:00",
+      "path": "entries/other/travisvroman-kohi.md",
+      "summary": "C99とVulkanを使い、3Dゲームエンジンを一から構築する学習用プロジェクト。READMEは、設計上の判断とその理由を扱うYouTubeシリーズ（現在はTwitch配信）を案内している。エンジンは大部分が独自実装で、READMEには3Dエンジンとしての開発目標が記載されている。"
+    },
+    {
       "name": "CUPS Web",
       "genre": "other",
       "url": "https://github.com/hanxi/cups-web",
@@ -154252,6 +154470,37 @@
       "summary": "Chrome拡張機能として、YouTube・X（Twitter）・Bilibili上の動画を検出し、品質を選んで保存する。YouTubeは最大1080pで音声と映像を1つのMP4にできると説明されている。Xでは投稿動画の各品質、GIF、画像を扱い、Bilibiliでは利用可能なMP4品質を選べる。ほかのサイトでは再生中"
     },
     {
+      "name": "CADFit",
+      "genre": "other",
+      "url": "https://github.com/ghadinehme/CADFit",
+      "license": "unknown",
+      "repo": "ghadinehme/CADFit",
+      "stars": 122,
+      "forks": 17,
+      "open_issues": 1,
+      "size_kb": 2659,
+      "language": "Python",
+      "created": "2026-04-29",
+      "updated": "2026-12-04",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135580306006761565"
+      ],
+      "fetched_at": "2026-12-23T18:30:57.108739+00:00",
+      "path": "entries/other/ghadinehme-cadfit.md",
+      "summary": "公式READMEは、watertight meshから幾何フィードバックを使って編集可能なCAD構築手順を復元する最適化フレームワークと説明している。Extrude、Revolve、Fillet、Chamfer、Union、Cutを挙げ、STL、point cloud、画像から生成されたmeshを扱うとしている。これら"
+    },
+    {
       "name": "jevmeter",
       "genre": "other",
       "url": "https://github.com/ChetasLua/jevmeter",
@@ -159067,6 +159316,37 @@
       "summary": "READMEによると、AnthropicのIP範囲データをファイアウォール設定へ変換し、nftables、ipset、ufw、pf、Cloudflare WAF、AWS WAF、nginx、Caddy、HAProxy向けの出力を生成します。READMEはデータセットをIPv4 83プレフィックス、IPv6 2プレフィッ"
     },
     {
+      "name": "tiny68k: TINY 2.1 on an Amiga 500",
+      "genre": "other",
+      "url": "https://github.com/azha2005/tiny68k",
+      "repo": "azha2005/tiny68k",
+      "license": "unknown",
+      "stars": 5,
+      "language": "C",
+      "created": "2026-11-16",
+      "updated": "2026-11-21",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 21,
+      "size_kb": 75613,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "TINY 2.1にライセンスファイルがなく、元のソースとTINY.BINはこのリポジトリに含まれない。利用条件と元ファイルの入手条件は不明。README記載の実機・エミュレーターでの実行および検証結果は作者の報告。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122951690584224010"
+      ],
+      "fetched_at": "2026-12-23T18:25:57.404985+00:00",
+      "path": "entries/other/azha2005-tiny68k.md",
+      "summary": "TINY 2.1を、FPUのない7.09 MHz Motorola 68000上で整数演算により動かす移植。元モデルは367,000パラメータの文字単位Transformerで、質問への回答を1文字ずつ生成する。READMEによると、TINY.Cとのgreedy回答一致は44問中44問。作者報告の実機A500での生成時"
+    },
+    {
       "name": "walkman.c",
       "genre": "other",
       "url": "https://github.com/maximbilan/walkman",
@@ -159900,6 +160180,37 @@
       "fetched_at": "2026-12-23T08:10:34.852460+00:00",
       "path": "entries/other/kumi0708-pixel-art-cast-shadow-lab.md",
       "summary": "作者の説明によれば、スプライトの現フレームをせん断・圧縮して地面に投影し、歩行やスライムの変形に影を追従させる。時刻、影色、合成方法、解像度を切り替え、乗算と黒の半透明重ね合わせなどを比較できる。"
+    },
+    {
+      "name": "RattleFX",
+      "genre": "other",
+      "url": "https://github.com/codejunkie99/rattlefx",
+      "repo": "codejunkie99/rattlefx",
+      "stars": 1,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 16305,
+      "language": "Rust",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Av1dlive/status/2135762782104723858"
+      ],
+      "fetched_at": "2026-12-23T18:30:27.818303+00:00",
+      "path": "entries/other/codejunkie99-rattlefx.md",
+      "summary": "READMEでは、モーショングラフィックス、VFX合成、3Dアニメーション向けの制作環境として説明されている。ネイティブデスクトップUI、CLIレンダラー／自動化ツール、ループバックTCP制御サーバー、stdio MCPサーバーを提供すると記載。CLIの例としてプロジェクト作成、ショーケース生成、情報表示、コマンド実行"
     },
     {
       "name": "Subgraph Navigator",
