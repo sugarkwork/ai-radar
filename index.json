@@ -1,5 +1,5 @@
 {
-  "count": 6621,
+  "count": 6635,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10815,6 +10815,37 @@
       "fetched_at": "2026-12-07T06:35:17.862264+00:00",
       "path": "entries/3d-motion/tripo-developer-tripo-python-sdk.md",
       "summary": "公式READMEでは、Tripo 3D Generation APIのPythonクライアントとして、テキスト・画像・複数視点からの3Dモデル生成、リギング、モデル変換などを機能として列挙している。画像からのモデル生成例では、画像ファイルを指定してタスクを作成し、完了を待ってモデルファイルをダウンロードする。"
+    },
+    {
+      "name": "Lida3DCharaMakeStudio v2",
+      "genre": "3d-motion",
+      "url": "https://github.com/Lida-V/3DCharaMakeStudio",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリ全体のライセンスは不明。READMEでは同梱参照モデル本体の再配布・改変販売を禁止している。外部生成サービスには別途接続設定と利用枠が必要で、具体的な料金は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Lida-V/3DCharaMakeStudio",
+      "stars": 74,
+      "forks": 12,
+      "open_issues": 0,
+      "size_kb": 182139,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 55,
+      "commits_90d": 55,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2133904680304689366"
+      ],
+      "fetched_at": "2026-12-23T11:04:11.846910+00:00",
+      "path": "entries/3d-motion/lida-v-3dcharamakestudio.md",
+      "summary": "READMEによると、デザインから3D化、リグ、表情、書き出しまでを10工程で管理するブラウザアプリ。GLB・VRMの表示、表情やモーションの確認、診断ボード、MCP経由のエージェント依頼に対応する。"
     },
     {
       "name": "Globes",
@@ -39741,6 +39772,24 @@
       ],
       "fetched_at": "2026-12-23T09:58:42.617216+00:00",
       "path": "articles/2026-12-18-author-huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goa.md"
+    },
+    {
+      "name": "Hubble、各種全社AIとのMCP連携を開始",
+      "genre": "article",
+      "url": "https://prtimes.jp/main/html/rd/p/000000382.000027155.html",
+      "published": "2026-11-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "β版。具体的な接続設定や対応クライアントの一覧、料金は確認できない。利用希望企業は担当のカスタマーサクセスまたはサポート窓口への問い合わせが必要。効果は提供元の説明であり、実用性・再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/SPROUND_TOKYO/status/2122889107546452222"
+      ],
+      "fetched_at": "2026-12-23T10:54:01.910103+00:00",
+      "path": "articles/2026-11-12-author-hubble-ai-mcp.md"
     },
     {
       "name": "Humanoit 1.1 | 顔・髪・服をブラウザーで編集できるOSSの3Dキャラクターエディター",
@@ -79712,6 +79761,37 @@
       "summary": "READMEは、PyTorchベースの深層学習モデルを中心に、確率的な時系列モデリングを行うPythonパッケージと説明している。例ではDeepARで予測し、確率分布と50%・90%予測区間を表示する。"
     },
     {
+      "name": "HftBacktest",
+      "genre": "finance-quant",
+      "url": "https://github.com/nkaz001/hftbacktest",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "バックテストの再現性や実取引との一致は独立検証していない。対象期間、手数料を含む検証条件、収益実績は添付READMEからは確定できない。ライブ取引機能はREADMEによればRust限定。",
+      "repo": "nkaz001/hftbacktest",
+      "stars": 5266,
+      "forks": 1001,
+      "open_issues": 27,
+      "size_kb": 155215,
+      "language": "Rust",
+      "created": "2022-08-25",
+      "updated": "2025-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135623689852883350"
+      ],
+      "fetched_at": "2026-12-23T11:03:58.098062+00:00",
+      "path": "entries/finance-quant/nkaz001-hftbacktest.md",
+      "summary": "READMEでは、Level-2・Level-3データからの板再構築、配信・注文遅延や注文キュー位置を考慮した約定シミュレーション、複数資産・取引所のバックテストを説明している。Rust版にはBinance FuturesとBybit向けのライブ取引ボット展開機能も記載されている。"
+    },
+    {
       "name": "StatsForecast",
       "genre": "finance-quant",
       "url": "https://github.com/Nixtla/statsforecast",
@@ -81547,6 +81627,37 @@
       "fetched_at": "2026-11-23T12:22:52.053584+00:00",
       "path": "entries/finance-quant/losalossantos-aurelio-finance.md",
       "summary": "READMEによると、銀行・証券口座、現金、保有資産、資産配分、ファンドの国・セクター・企業・通貨別内訳、定期投資・不動産・負債、収入・支出・貯蓄率・目標を管理できる。任意のAIチャットは記録に基づく回答やウェブ検索を行い、変更案を確認カードとして提示すると説明されている。"
+    },
+    {
+      "name": "Orderbook",
+      "genre": "finance-quant",
+      "url": "https://github.com/bmoscon/orderbook",
+      "repo": "bmoscon/orderbook",
+      "license": "GPL-3.0",
+      "stars": 324,
+      "language": "Python",
+      "created": "2020-11-25",
+      "updated": "2026-11-05",
+      "forks": 62,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 3843,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用・再現性は未確認。注文執行、価格予測、収益性を示す根拠はREADMEにない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135623689852883350"
+      ],
+      "fetched_at": "2026-12-23T11:03:26.112060+00:00",
+      "path": "entries/finance-quant/bmoscon-orderbook.md",
+      "summary": "C実装のL2/L3板データ構造をPythonから利用する。売買両側の価格順アクセス、深度制限、辞書・リストへの変換を提供するとREADMEは説明する。KRAKEN、OKX/OKCOIN、BITGET、BITFINEX形式のCRC32チェックサムを計算できる。"
     },
     {
       "name": "polymarket-trade-engine",
@@ -100518,6 +100629,35 @@
       "summary": "公式READMEによると、Adobe Illustratorのデザインデータを読み取り、操作し、書き出すためのMCPサーバー。ClaudeなどのAIアシスタントからIllustratorを操作し、デザイン情報の抽出、印刷用データの確認、アセットの書き出しに使える。READMEは組み込みツール数を66としている。"
     },
     {
+      "name": "Google Workspace Developer Tools",
+      "genre": "mcp-server",
+      "url": "https://github.com/googleworkspace/developer-tools",
+      "repo": "googleworkspace/developer-tools",
+      "stars": 287,
+      "forks": 73,
+      "open_issues": 9,
+      "size_kb": 3987,
+      "language": "TypeScript",
+      "created": "2025-06-20",
+      "updated": "2026-06-01",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135644577541300367"
+      ],
+      "fetched_at": "2026-12-23T10:50:31.912740+00:00",
+      "path": "entries/mcp-server/googleworkspace-developer-tools.md",
+      "summary": "READMEによると、VS CodeでGoogle WorkspaceのOAuth2スコープを検査し、警告や提案を表示する。公式APIレジストリとの照合、機密・制限付きスコープの強調表示、ホバーでの説明表示に対応するとされる。MCPサーバーの統合サポートも記載されている。"
+    },
+    {
       "name": "Awesome Gaussian Skills",
       "genre": "mcp-server",
       "url": "https://github.com/jaccen/Awesome-Gaussian-Skills",
@@ -102376,6 +102516,35 @@
       "fetched_at": "2026-12-22T14:47:06.679503+00:00",
       "path": "entries/mcp-server/ritualdev-lab-mcp-monetize.md",
       "summary": "MCPツールの呼び出しに無料枠と課金リンクを設定する。READMEではDodo Payments、Stripe、カスタム決済の設定と、メモリ・SQLite・Redis・JSONによる残高保存を紹介している。"
+    },
+    {
+      "name": "Assetgrove",
+      "genre": "mcp-server",
+      "url": "https://github.com/clockgrove/assetgrove",
+      "repo": "clockgrove/assetgrove",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 2,
+      "size_kb": 17648,
+      "language": "TypeScript",
+      "created": "2026-11-07",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133910153061658924"
+      ],
+      "fetched_at": "2026-12-23T10:54:05.687411+00:00",
+      "path": "entries/mcp-server/clockgrove-assetgrove.md",
+      "summary": "ゲーム用の静止画、スプライト列、3Dモデル、音声を生成し、仕様チェックと出所記録を伴ってリポジトリに保存する。CLIとMCPサーバーを提供する。READMEによればMCPではconfirm以外のコマンドをツールとして公開する。候補の比較、選択、人による承認を行える。"
     },
     {
       "name": "Oryn Works",
@@ -126497,6 +126666,35 @@
       "summary": "音源からテンポと拍位置を推定し、拍位置を秒単位で取り出せる。映像編集では、その時刻をカット候補として使える。 [公式リズム解析チュートリアル](https://librosa.org/doc/latest/auto_tutorials/01-intro/06-rhythm.html)"
     },
     {
+      "name": "YouTube Transcript API",
+      "genre": "other",
+      "url": "https://github.com/jdepoix/youtube-transcript-api",
+      "repo": "jdepoix/youtube-transcript-api",
+      "stars": 8748,
+      "forks": 890,
+      "open_issues": 47,
+      "size_kb": 1959,
+      "language": "Python",
+      "created": "2018-04-20",
+      "updated": "2026-12-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 13,
+      "commits_90d": 30,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135644325749100958"
+      ],
+      "fetched_at": "2026-12-23T10:55:14.017729+00:00",
+      "path": "entries/other/jdepoix-youtube-transcript-api.md",
+      "summary": "READMEによると、YouTube動画の字幕を取得でき、自動生成字幕や字幕翻訳にも対応する。字幕はテキスト、開始時刻、長さを含む形式で取得できる。"
+    },
+    {
       "name": "深入理解 AI Infra：量化分析与系统设计",
       "genre": "other",
       "url": "https://github.com/bojieli/ai-infra-book",
@@ -134987,6 +135185,37 @@
       "fetched_at": "2026-12-21T23:03:40.362279+00:00",
       "path": "entries/other/nv-tlabs-3dgrut.md",
       "summary": "公式READMEによると、このリポジトリは3D Gaussian Ray Tracing（3DGRT）と3D Gaussian Unscented Transform（3DGUT）の公式実装を提供する。3DGRTはボリュームGaussian粒子をレイトレーシングし、rolling shutterなど時間依存の歪んだカメ"
+    },
+    {
+      "name": "Status Trio",
+      "genre": "other",
+      "url": "https://github.com/lingyired/status-trio",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はWi-Fi切替と読める説明を含むが、READMEではネットワーク間の切替はシステム設定で行うと明記している。 unverified。実用性・再現性は未確認。macOS 13は展開対象で、Venturaでの実行検証は保留。充電上限の解除はmacOS 26.4以降の対応Apple silicon Macに限定される。",
+      "repo": "lingyired/status-trio",
+      "stars": 2540,
+      "forks": 139,
+      "open_issues": 46,
+      "size_kb": 55031,
+      "language": "Swift",
+      "created": "2026-09-12",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133904398724252128"
+      ],
+      "fetched_at": "2026-12-23T11:02:22.750932+00:00",
+      "path": "entries/other/lingyired-status-trio.md",
+      "summary": "Wi-Fi・バッテリー・音量をメニューバーやDockのアイコンに統合。作者によると、Bluetooth機器の接続切替、対応機器の電池残量表示、音声入出力の選択、CPU・メモリ・ネットワーク速度などの追加表示が可能。外部ディスプレイの音量制御はハードウェアと接続方式に依存する。"
     },
     {
       "name": "Awesome Telegram",
@@ -144246,6 +144475,68 @@
       "summary": "READMEによると、320種類のオリジナル効果音を収録。効果音はすべてWAV、48 kHz、24-bitで、合計67 MB。カテゴリ別に閲覧でき、各音声には用途、避ける用途、タグ、長さ、同期点、音量などの情報が付属します。"
     },
     {
+      "name": "MSnip",
+      "genre": "other",
+      "url": "https://github.com/xy-tuoren/MSnip",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは個人利用無料、ライセンス表示はPolyForm Noncommercial。LICENSE本文は未確認。投稿にある空きCPU使用率0%はREADMEにも記載されているが、測定条件は添付範囲では確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "xy-tuoren/MSnip",
+      "stars": 692,
+      "forks": 65,
+      "open_issues": 14,
+      "size_kb": 72465,
+      "language": "Swift",
+      "created": "2026-11-12",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133906822243439010"
+      ],
+      "fetched_at": "2026-12-23T10:57:45.468053+00:00",
+      "path": "entries/other/xy-tuoren-msnip.md",
+      "summary": "作者のREADMEによると、縦横のスクロールキャプチャ、画像のデスクトップ固定、MP4/GIF録画、ライブ注釈とトリミング、オフラインOCR、数式のLaTeX変換、画像内翻訳、ローカルでの機密情報のマスキングに対応する。"
+    },
+    {
+      "name": "xAI Python SDK",
+      "genre": "other",
+      "url": "https://github.com/xai-org/xai-sdk-python",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "APIの料金・利用上限は添付READMEでは不明。金融予測や取引機能はREADMEで確認できない。",
+      "repo": "xai-org/xai-sdk-python",
+      "stars": 687,
+      "forks": 256,
+      "open_issues": 99,
+      "size_kb": 1120,
+      "language": "Python",
+      "created": "2025-06-09",
+      "updated": "2026-10-30",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135623689852883350"
+      ],
+      "fetched_at": "2026-12-23T11:03:01.277299+00:00",
+      "path": "entries/other/xai-org-xai-sdk-python.md",
+      "summary": "xAI APIへの同期・非同期接続、会話履歴の管理、ストリーミング、画像解析、動画生成・編集・延長を扱う。公式READMEに使用例がある。"
+    },
+    {
       "name": "MapAdKiller",
       "genre": "other",
       "url": "https://github.com/ldxm666/MapAdKiller",
@@ -149418,6 +149709,37 @@
       "summary": "READMEでは、WebGPUによる描画、ECS、物理演算、アニメーション、入力、音声、ネットワーク同期、アセット取り込み、AI向けデバッグ機能、CLIでの作成・実行・検査・パッケージ化を紹介しています。Web、WeChat Mini Game、Steam、Steam Deck、Switch、Kubeeを対象プラットフ"
     },
     {
+      "name": "开口小岛 · Speaking Island",
+      "genre": "other",
+      "url": "https://github.com/modengsir/speaking-island",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料とする投稿に対し、READMEはオンライン音声プロキシを有料と記載。具体的な料金は不明。学習効果を示す実児童の試験データは提供されていない。",
+      "repo": "modengsir/speaking-island",
+      "stars": 171,
+      "forks": 27,
+      "open_issues": 0,
+      "size_kb": 4916,
+      "language": "TypeScript",
+      "created": "2026-10-22",
+      "updated": "2026-10-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133905222733119526"
+      ],
+      "fetched_at": "2026-12-23T11:02:20.597561+00:00",
+      "path": "entries/other/modengsir-speaking-island.md",
+      "summary": "6種類の果物と6色を独立して選び、36通りの組み合わせで果物名、色、丁寧な依頼を練習する。英語の音声例と中国語の補助を表示し、録音が難しい場合は絵カードを選択できる。保護者画面では接続検査、識別結果の確認、JSON出力、進捗の消去が可能。音声判定は課題内容の達成判定であり、発音や口音の採点は行わない。"
+    },
+    {
       "name": "remove-accents",
       "genre": "other",
       "url": "https://github.com/tyxla/remove-accents",
@@ -151238,6 +151560,37 @@
       "fetched_at": "2026-12-22T08:41:59.493630+00:00",
       "path": "entries/other/book-into-code-xiyouji.md",
       "summary": "READMEによると、『西游记』全百回の場面とイベントをRustで記述し、人物の状態、法術、宝物の所有、因果関係などをイベント実行時に検査する構成です。作者は、イベントを省略・変更して後続で最初に起きる衝突を試演できると説明しています。READMEには、オンライン・オフライン閲覧器、単一HTML、EPUB、テキストの生"
+    },
+    {
+      "name": "Lightweight-SRT",
+      "genre": "other",
+      "url": "https://github.com/gfddmw/Lightweight-SRT",
+      "repo": "gfddmw/Lightweight-SRT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・プライバシーに関する説明とベンチマークは作者の報告。独立した実測は未確認。音声読み上げの端末側要件は添付READMEから確定できない。",
+      "stars": 71,
+      "forks": 3,
+      "open_issues": 1,
+      "size_kb": 884721,
+      "language": "Python",
+      "created": "2026-01-15",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 24,
+      "commits_90d": 25,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133907452487991313"
+      ],
+      "fetched_at": "2026-12-23T10:57:49.519453+00:00",
+      "path": "entries/other/gfddmw-lightweight-srt.md",
+      "summary": "作者の説明では、Androidのカメラ映像から中国手話の骨格を抽出し、手話の認識結果を自然な中国語文に変換する。対面表示とTTSの画面も紹介されている。"
     },
     {
       "name": "Free LLM Intel",
@@ -163939,6 +164292,38 @@
       "last_release_at": "2026-10-27",
       "path": "entries/rag/zilliztech-memsearch.md",
       "summary": "Zillizが公開するエージェントの記憶層memsearch。DSH拡張一覧で紹介されたが独立したPythonプロジェクト。"
+    },
+    {
+      "name": "nihaisha",
+      "genre": "rag",
+      "url": "https://github.com/JuneYaooo/nihaisha-nishi-tcm",
+      "repo": "JuneYaooo/nihaisha-nishi-tcm",
+      "license": "unknown",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "著者の評価で能力境界の通過率が5/60、重大な安全上の問題が1/720と報告されている。独立検証結果ではない。 ライセンスは取得済み情報では不明。教材の再利用条件も未確認。READMEではRAG＋知識グラフモードは下架中で利用不可。著者の評価では能力境界の通過率が8.3%（5/60）、重大な安全上の問題の記録が1/720であり、医療判断には使用しない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 2343,
+      "forks": 518,
+      "open_issues": 3,
+      "size_kb": 96848,
+      "language": "Python",
+      "created": "2026-05-27",
+      "updated": "2026-12-16",
+      "archived": false,
+      "commits_30d": 2,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133907632683446385"
+      ],
+      "fetched_at": "2026-12-23T10:57:41.957573+00:00",
+      "path": "entries/rag/juneyaooo-nihaisha-nishi-tcm.md",
+      "summary": "Claude Code、Codex、OpenClaw向けのSkill。READMEによると、症状、方剤、穴位、課次などで講座資料を検索し、方証比較、復習計画、スクリーンショットやPDFの出典索引を参照できる。個人の診断や処方、用量指導は対象外。"
     },
     {
       "type": "repo",
@@ -180009,6 +180394,37 @@
       "fetched_at": "2026-11-17T01:12:21.940383+00:00",
       "path": "entries/video-gen/kajisho5-remotion-ffmpeg-skill.md",
       "summary": "READMEによると、実映像の長さ・fps・サイズ、無音区間、シーン切り替わり、音声ピークなどをffmpeg-skillで測定し、Remotionの既成Compositionで字幕、ジャンプカット、音声ピーク連動グラフィック、章カード、ハイライト、ビートモンタージュ、カラオケ字幕などを作成できます。レンダー後はフレーム"
+    },
+    {
+      "name": "DragAV",
+      "genre": "video-gen",
+      "url": "https://github.com/guangzhaoli/DragAV",
+      "repo": "guangzhaoli/DragAV",
+      "stars": 7,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 13359,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2135498867114139940"
+      ],
+      "fetched_at": "2026-12-23T11:02:45.857506+00:00",
+      "path": "entries/video-gen/guangzhaoli-dragav.md",
+      "summary": "作者の説明では、画像とキャプションを起点に点の軌跡で物体やカメラの動きを制御し、映像とステレオ音声を生成する。参照音声は不要。同じ軌跡を別の画像とプロンプトに再利用できる。出力仕様は124フレーム、704×384、24 fps、32 kHzステレオ音声のMP4。実用性・再現性は未確認。"
     },
     {
       "name": "ComfyUI-H3-Context-Chain",
