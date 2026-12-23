@@ -118,6 +118,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2134095126922395799)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2122668606333083967)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2122661396785877268)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2122661385004105874)
@@ -265,6 +267,7 @@
 - [X: roco_kn_roco の投稿](https://x.com/roco_kn_roco/status/2135381291990388862)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Avenoxai/status/2135226062032498837>。
 - [X: ren_ai_coach の投稿](https://x.com/ren_ai_coach/status/2135524701619327309)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF>。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/mradermacher/Poro-3-35B-A3B-GGUF>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF>。
 - [X: realamphion の投稿](https://x.com/realamphion/status/2135367643448410129)
@@ -954,6 +957,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Yarad_ai の投稿](https://x.com/Yarad_ai/status/2135285455759278180)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: WillngX の投稿](https://x.com/WillngX/status/2135511709359947886)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/yume_arasaki/status/2135163409692004700>。
 - [X: WhaleTwits の投稿](https://x.com/WhaleTwits/status/2135384115826319404)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Wanhua_Ethan_Li の投稿](https://x.com/Wanhua_Ethan_Li/status/2134105978044063909)
@@ -1169,6 +1174,8 @@
 - [X: KeithTradeSmith の投稿](https://x.com/KeithTradeSmith/status/2135373602471993758)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: Kaz_Macintosh の投稿](https://x.com/Kaz_Macintosh/status/2135512336769360017)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: KanaWorks_AI の投稿](https://x.com/KanaWorks_AI/status/2134096278804222111)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: Jonnyhlkw の投稿](https://x.com/Jonnyhlkw/status/2134091352614809802)
