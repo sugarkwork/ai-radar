@@ -14283,15 +14283,15 @@
     "laramies/theharvester": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 54,
+      "commits_30d": 52,
       "commits_90d": 100,
-      "fetched_at": "2026-12-22T06:08:40Z",
-      "forks": 2810,
+      "fetched_at": "2026-12-23T06:40:00Z",
+      "forks": 2816,
       "last_release": "4.11.1",
       "last_release_at": "2026-06-03",
-      "open_issues": 14,
+      "open_issues": 13,
       "size_kb": 12855,
-      "stars": 18714,
+      "stars": 18728,
       "updated": "2026-12-19"
     },
     "larashero3-dotcom/lieflat-less-ai-tone": {
