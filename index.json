@@ -1,5 +1,5 @@
 {
-  "count": 6209,
+  "count": 6228,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3415,6 +3415,37 @@
       "fetched_at": "2026-11-24T00:31:54.981003+00:00",
       "path": "entries/3d-motion/nv-tlabs-lyra.md",
       "summary": "Lyra 1.0は単一の画像または動画からフィードフォワードで3D/4Dシーンを生成する実装として紹介されています。Lyra 2.0は長時間かつ3D整合性のある、探索可能な生成3Dワールドを扱います。これはREADMEの説明であり、ここでは性能を独立検証していません。"
+    },
+    {
+      "name": "Pixal3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/TencentARC/Pixal3D",
+      "repo": "TencentARC/Pixal3D",
+      "license": "MIT",
+      "stars": 2854,
+      "language": "Python",
+      "created": "2026-05-10",
+      "updated": "2026-09-01",
+      "forks": 277,
+      "open_issues": 27,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 84336,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの提示内容は途中で終わっており、依存関係・実行条件・ライセンスの全記述やREADME末尾は確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2135310627778293864"
+      ],
+      "fetched_at": "2026-12-23T02:15:40.884250+00:00",
+      "path": "entries/3d-motion/tencentarc-pixal3d.md",
+      "summary": "公式READMEは、単一画像から高精細な3Dアセットを生成し、GLBメッシュとして出力する機能を説明しています。また、カメラ情報を含む複数視点画像を使う推論手順も記載しています。詳細や品質の説明はREADMEにある作者側の記述です。"
     },
     {
       "name": "HY-Motion 1.0",
@@ -8747,6 +8778,37 @@
       "fetched_at": "2026-12-21T08:09:37.696936+00:00",
       "path": "entries/3d-motion/kevintngo-handcraft.md",
       "summary": "左右それぞれに適用できる64種類の手のモーションを60 fpsで収録。ブラウザデモで操作を確認し、Full interactionから参照用の両手を含むGLBを書き出せる。指のトラックと任意の手首レイヤーを既存キャラクターに利用できるとREADMEは説明している。"
+    },
+    {
+      "name": "BLIP-3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/SalesforceAIResearch/BLIP-3D",
+      "repo": "SalesforceAIResearch/BLIP-3D",
+      "license": "unknown",
+      "stars": 248,
+      "language": "Python",
+      "created": "2026-10-01",
+      "updated": "2026-12-22",
+      "forks": 43,
+      "open_issues": 1,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 28,
+      "size_kb": 244027,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはライセンスバッジでCC BY-NC 4.0と表示している一方、取得済みGitHub API情報のlicense値はunknown。READMEの表示と実際のライセンス条件は、LICENSE.txtを含む資料で別途確認が必要。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2135310627778293864"
+      ],
+      "fetched_at": "2026-12-23T02:14:52.448172+00:00",
+      "path": "entries/3d-motion/salesforceairesearch-blip-3d.md",
+      "summary": "READMEによると、同じモデルとサンプラーで、テキスト、単一画像、またはカメラ姿勢を与えない2〜4枚の画像から3Dアセットを生成する。出力はベースカラー・メタリック・ラフネスを含むテクスチャ付き full.glb と、形状のみの shape.glb / shape.obj。ブラウザー上のHugging Face Sp"
     },
     {
       "name": "JupyterCAD",
@@ -16018,6 +16080,37 @@
       "fetched_at": "2026-12-21T03:36:43.274049+00:00",
       "path": "entries/agent-framework/alchaincyf-nuwa-skill.md",
       "summary": "READMEでは、人物やテーマについて公開情報を調査・抽出・検証し、心智モデル、判断のヒューリスティクス、表現の特徴などをまとめたAgent Skillを作成するツールと説明されています。これは作者の機能説明であり、独立した動作検証ではありません。"
+    },
+    {
+      "name": "book-to-skill",
+      "genre": "agent-framework",
+      "url": "https://github.com/virgiliojr94/book-to-skill",
+      "repo": "virgiliojr94/book-to-skill",
+      "license": "MIT",
+      "stars": 40736,
+      "language": "Python",
+      "created": "2026-05-01",
+      "updated": "2026-12-20",
+      "forks": 4387,
+      "open_issues": 39,
+      "commits_30d": 79,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3403,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122679900544827639"
+      ],
+      "fetched_at": "2026-12-23T02:09:58.049823+00:00",
+      "path": "entries/agent-framework/virgiliojr94-book-to-skill.md",
+      "summary": "技術書、文書フォルダー、複数の資料を、章ごとのファイルや用語集、パターン集などを含むエージェントスキルにまとめる。READMEは GitHub Copilot CLI、Amp、Claude Code、Codex、Hermes Agent、OpenCode、OpenClawでの利用を挙げています。READMEによると、回"
     },
     {
       "repo": "JCodesMore/ai-website-cloner-template",
@@ -23704,6 +23797,37 @@
       "summary": "モデルがIUI形式のマークアップを書き、レンダラーがストリームからインターフェースを描画します。READMEでは、UI SDKのウィジェット動作を利用しつつ、レイアウトやSVG、CSSでモデルが画面形状を決める構成と説明しています。ツールを接続すると、<query>で読み取り、call()で書き込みを行えるとしています"
     },
     {
+      "name": "Jev Cookbook",
+      "genre": "agent-framework",
+      "url": "https://github.com/datawhalechina/jev-cookbook",
+      "repo": "datawhalechina/jev-cookbook",
+      "license": "unknown",
+      "stars": 741,
+      "language": "Jupyter Notebook",
+      "created": "2026-09-20",
+      "updated": "2026-12-17",
+      "forks": 75,
+      "open_issues": 6,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 86506,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122683876573102485"
+      ],
+      "fetched_at": "2026-12-23T02:13:12.967132+00:00",
+      "path": "entries/agent-framework/datawhalechina-jev-cookbook.md",
+      "summary": "JevのChoice／Score／Noulという三種の問題原語や、判断を使ったルーティング、評価、関数呼び出しなどをNotebookで学ぶための中国語チュートリアルです。READMEでは、18篇の実践レシピ、音声対応の3Dスマートホーム実験、12件のアプリ例、モデル評価、本地モデルの微調整などを扱うと説明しています。こ"
+    },
+    {
       "repo": "unicodef1wn/grokbot-field-notes",
       "name": "Grok Bot Field Notes",
       "genre": "agent-framework",
@@ -28160,6 +28284,37 @@
       "summary": "READMEによると、Codex主導の制御プレーンと専門ワーカーのチーム、共有メッセージバス、タスクボード、成果物交換、調停を備える複数エージェント調整ランタイム。fast、default、deepのYAML動作プロファイルを切り替えられ、max_threads=6の上限内で適応的にfan-outする構成を掲げている。"
     },
     {
+      "name": "Microduck with Jetson",
+      "genre": "agent-framework",
+      "url": "https://github.com/NVIDIA-AI-IOT/Microduck-with-Jetson",
+      "repo": "NVIDIA-AI-IOT/Microduck-with-Jetson",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 7801,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135334390771151016"
+      ],
+      "fetched_at": "2026-12-23T02:10:29.878948+00:00",
+      "path": "entries/agent-framework/nvidia-ai-iot-microduck-with-jetson.md",
+      "summary": "Jetson上のAIエージェントにテキストで指示し、シミュレーション上のMicroduckを移動・旋回・姿勢変更させたり、カメラ映像について質問したりできます。ダッシュボードではカメラ映像、ToFグリッド、会話、ツールの動作を確認でき、移動中に停止を指示できます。README記載の機能説明です。"
+    },
+    {
       "name": "grok-senpai",
       "genre": "agent-framework",
       "url": "https://github.com/kengggg/grok-senpai",
@@ -32183,6 +32338,38 @@
       "path": "articles/2026-11-12-author-classical-energies-learn-to-reason-1-000-faster-than-looped-models.md"
     },
     {
+      "name": "Claude 3D Buildsでアイデアから3Dモデルを作成・試験・出力する",
+      "genre": "article",
+      "url": "https://claude.com/blog/claude-3d-builds",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/masahirochaen/status/2135549395680784734"
+      ],
+      "fetched_at": "2026-12-23T02:17:48.758109+00:00",
+      "path": "articles/2026-12-21-author-claude-3d-builds-3d.md"
+    },
+    {
+      "name": "Claude 3D Buildsでアイデアを立体物にする",
+      "genre": "article",
+      "url": "https://x.com/claudeai/status/2135497794446372898",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/masahirochaen/status/2135549395680784734"
+      ],
+      "fetched_at": "2026-12-23T02:18:08.033266+00:00",
+      "path": "articles/2026-12-21-author-claude-3d-builds.md"
+    },
+    {
       "name": "Claude Code に Blender シーンを Python で書かせ、ヘッドレスで回す6段階",
       "genre": "article",
       "url": "https://x.com/Y0urDumble/status/2113374545302200732",
@@ -34686,6 +34873,24 @@
       ],
       "fetched_at": "2026-12-17T02:34:34.462187+00:00",
       "path": "articles/2026-12-15-author-foil-rust-uv.md"
+    },
+    {
+      "name": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "genre": "article",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事のデモ結果と機能説明は著者の報告であり、独立した実機・再現性の確認ではない。記事は実物のMicroduckへの接続を次の記事で扱うとしており、この記事の手順はIsaac Sim上のHILデモを対象とする。記事のCosmos 3 Edgeセットアップ記述と、確認時点のリポジトリREADME（JetsonセットアップはVLMを準備せず、Cosmos 3 Edgeは別手順の任意レシピ）には差があるため、VLMの構成はREADMEの現行手順も参照すること。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135334390771151016"
+      ],
+      "fetched_at": "2026-12-23T02:09:49.793062+00:00",
+      "path": "articles/2026-12-21-author-from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jetson-orin.md"
     },
     {
       "name": "From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training",
@@ -48058,6 +48263,24 @@
       "path": "articles/2026-12-18-author-2.md"
     },
     {
+      "name": "情報処理の促進に関する法律施行規則の一部を改正する省令等について（意見公募結果）",
+      "genre": "article",
+      "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&Mode=1&id=595320040",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "e-Gov案件ページの結果公示日は2026-12-21。一方、リンク先の経済産業省「結果について」PDFの表紙日付は2026-12-22。日付の表示差があるため、本文では両資料の日付を区別する。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hirooka_pro/status/2135055127484776897"
+      ],
+      "fetched_at": "2026-12-23T02:07:02.959262+00:00",
+      "path": "articles/2026-12-21-author-aa21fee6-8472dba89b.md"
+    },
+    {
       "name": "情報漏洩対策は「兆候」を見張ることから——不正アクセス対策と、Zabbixで当社が監視していること",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-13-joho-roei-taisaku-fusei-access-kanshi-zabbix.html",
@@ -59591,6 +59814,37 @@
       "summary": "READMEによると、SNSコンテンツ戦略、投稿・スレッド・カルーセル・キャプションの作成、既存コンテンツの再構成、投稿やアカウント指標の分析、改善提案などを行うスキル群です。LinkedIn、Twitter/X、Threads、Bluesky向けのテキスト中心機能と、Facebook、Instagram、TikTok"
     },
     {
+      "name": "Awesome Jev Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/wuyoscar/jev-skill",
+      "repo": "wuyoscar/jev-skill",
+      "license": "MIT",
+      "stars": 693,
+      "language": "Python",
+      "created": "2026-09-20",
+      "updated": "2026-12-20",
+      "forks": 55,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 53,
+      "size_kb": 9419,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はプロジェクトとリソースを71件と述べるが、READMEは72件と記載。 投稿ではプロジェクトとリソースを71件としていますが、提示されたREADMEは72件と記載しています。件数はREADMEの記載に合わせました。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122683876573102485"
+      ],
+      "fetched_at": "2026-12-23T02:13:11.805295+00:00",
+      "path": "entries/coding-agent/wuyoscar-jev-skill.md",
+      "summary": "READMEは、Jevのデモ、アプリ、ローカルモデル、コーディングエージェント向けスキル、タスク別シナリオをまとめたカタログとして紹介しています。READMEの記載では72件のプロジェクト・リソース、5つのスキル、108のシナリオ、14組の記録済み入出力例があります。"
+    },
+    {
       "name": "月老 · 姻缘测算 Skills",
       "genre": "coding-agent",
       "url": "https://github.com/Ming-H/yinyuan-skills",
@@ -62805,6 +63059,37 @@
       "fetched_at": "2026-12-11T13:21:03.395542+00:00",
       "path": "entries/coding-agent/dbreunig-building-with-jev-skill.md",
       "summary": "Jevを呼び出すプログラムのためのエージェントスキル。Choice、Score、Noul、Box形式の質問設計、画像を含む状態構造、コード内での回答の組み立て、信頼度しきい値、誤答や低信頼度となる質問の診断を扱う。対象はjev-1.14およびjev-1.13。READMEは画像とBox形式の質問をTypeSafe AP"
+    },
+    {
+      "name": "pi-jev",
+      "genre": "coding-agent",
+      "url": "https://github.com/y0usaf/pi-jev",
+      "repo": "y0usaf/pi-jev",
+      "license": "MIT",
+      "stars": 170,
+      "language": "TypeScript",
+      "created": "2026-09-16",
+      "updated": "2026-10-31",
+      "forks": 16,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 14,
+      "size_kb": 57,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122683876573102485"
+      ],
+      "fetched_at": "2026-12-23T02:14:13.904098+00:00",
+      "path": "entries/coding-agent/y0usaf-pi-jev.md",
+      "summary": "Pi coding agent の拡張として、Jev による判断を追加する。ゲートは bash、write、edit の呼び出しを実行前に判定し、出力判定は既定で bash と codemode の結果を調べる。jev_ask ツールから、モデル自身が型付きの判断を依頼することもできる。READMEによると、既定のゲー"
     },
     {
       "name": "Skills Janitor",
@@ -70646,6 +70931,37 @@
       "summary": "既存リポジトリのマージ済みPR、コミット履歴、セキュリティ勧告、関数、端末記録などをもとに、コーディングエージェントの学習・評価向けタスク環境を生成する。READMEは24種類の生成器とHarbor形式への出力を説明している。"
     },
     {
+      "name": "jev-align",
+      "genre": "eval",
+      "url": "https://github.com/sutro-sh/jev-align",
+      "repo": "sutro-sh/jev-align",
+      "license": "Apache-2.0",
+      "stars": 323,
+      "language": "Python",
+      "created": "2026-09-19",
+      "updated": "2026-11-04",
+      "forks": 26,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 15,
+      "size_kb": 5741,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・効果は独立検証していない。実用性と再現性は未確認。公開レジストリへの公開ではラベル付きデータも含まれるため、共有可能なデータか確認が必要。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122683876573102485"
+      ],
+      "fetched_at": "2026-12-23T02:13:21.607235+00:00",
+      "path": "entries/eval/sutro-sh-jev-align.md",
+      "summary": "READMEによると、jev-align はデータセットを評価し、不確実性の高い行とランダムな監査用サンプルを選んでラベル付けを促す。蓄積したラベルや任意の理由を使い、GEPAで関数定義の改善案を作成する。スコア、不確実性の変化、定義の差分を表示し、利用者は提案を承認・却下・巻き戻し・再開できる。Binary、Mult"
+    },
+    {
       "name": "SWE-sweep",
       "genre": "eval",
       "url": "https://github.com/facebookresearch/swe-sweep",
@@ -70888,6 +71204,37 @@
       "fetched_at": "2026-12-21T06:55:50.003331+00:00",
       "path": "entries/eval/balaena01-gguf-neuron-explorer.md",
       "summary": "GGUFモデルのMLPニューロンを順位付けし、出力方向を操作できる。ランダム方向との比較、制御ベクトルの書き出し、3D Web UI、MCP経由の操作をREADMEが説明している。モデルの対応構造によって書き出し形式の制約が異なる。"
+    },
+    {
+      "name": "jev-curate",
+      "genre": "eval",
+      "url": "https://github.com/AkashPriyadarshii/jev-curate",
+      "repo": "AkashPriyadarshii/jev-curate",
+      "license": "MIT",
+      "stars": 117,
+      "language": "Rust",
+      "created": "2026-09-18",
+      "updated": "2026-12-18",
+      "forks": 16,
+      "open_issues": 2,
+      "commits_30d": 48,
+      "commit_cadence": "daily",
+      "commits_90d": 94,
+      "size_kb": 1038,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは v0.3.0-beta.1 を実験的なベータ版と説明し、粗い部分があり得るとしています。選別品質や実運用での効果は独立に確認していません。README記載の性能・コストに関する主張は作者の説明です。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122683876573102485"
+      ],
+      "fetched_at": "2026-12-23T02:14:15.378633+00:00",
+      "path": "entries/eval/akashpriyadarshii-jev-curate.md",
+      "summary": "Rust製のCLIおよびPythonバインディングで、ParquetまたはJSONLの行をJevモデルの判定に基づいて選別するツールです。READMEには Choice、Score、Noul の判定、YAMLによるカスタムルーブリック、ストリーミング処理、再開オプション、任意のParquet出力が記載されています。これ"
     },
     {
       "name": "801-30B — No Second Run: Does RSI Stop at Frontier Pre-training?",
@@ -76767,6 +77114,24 @@
       ],
       "fetched_at": "2026-12-22T11:01:06.948729+00:00",
       "path": "articles/2026-11-17-panding-11-17-1.10.md"
+    },
+    {
+      "name": "カブアンドの株は、いくらになるのか ― 目論見書で読む株引換券・決算・上場の仕組み",
+      "genre": "finance-quant",
+      "url": "https://www.exdirect.net/mind/kabuand",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開ページで確認できるのは書籍の紹介と導入例で、書籍本文は購入者向けです。記載された手順の実用性・再現性や、著者が紹介する分析内容の独立検証は未確認です。株価予測ではなく計算例を扱うという説明は著者によるものです。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2134074197999849720"
+      ],
+      "fetched_at": "2026-12-23T02:10:15.533880+00:00",
+      "path": "articles/2026-12-17-author-31233f73.md"
     },
     {
       "name": "摩根大通の2027年中国株トップ10と5つの投資テーマに関する投稿",
@@ -106331,6 +106696,30 @@
       "summary": "InternLMのモデルカードは、Sage-Evolve-35BをSage Evolve 1.0の自動ポストトレーニング自己進化フレームワークで開発された35BパラメータのMoE言語モデルと説明しています。配布元のデプロイガイドには、LMDeploy、vLLM、SGLangを使った推論サーバーの起動例とOpenAI互換"
     },
     {
+      "name": "SenseNova-Loop-9B-Preview",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B-Preview",
+      "model": "sensenova/SenseNova-Loop-9B-Preview",
+      "license": "apache-2.0",
+      "downloads": 2918,
+      "likes": 317,
+      "created": "2026-10-28",
+      "updated": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の512Kコンテキストやベンチマーク値は、対象のPreviewモデルカードでは確認できない。公式モデルカードの学習コンテキスト上限は262,144 tokens。投稿にある16GB環境での動作も未確認。比較性能や実行環境の条件をPreviewモデルの確認済み仕様として扱わないこと。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122695972341899760"
+      ],
+      "fetched_at": "2026-12-23T02:18:10Z",
+      "path": "models/model-serving/sensenova-sensenova-loop-9b-preview.md",
+      "summary": "公式モデルカードでは、テキストと画像を入力し、テキストを出力するマルチモーダル言語モデルと説明されている。文書理解、コーディング、外部ツールとの対話を含む用途を想定。これらは公式の説明であり、個別タスクでの性能を独立に確認したものではない。"
+    },
+    {
       "name": "SenseNova-Loop-9B-abliterated-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/satellitedown/SenseNova-Loop-9B-abliterated-GGUF",
@@ -133850,6 +134239,37 @@
       "summary": "Hermes Agentのダッシュボードに接続するiPhone・iPad・Apple Watch向けアプリ。チャット、ストリーミング応答、ツール呼び出しや実行手順の表示、ファイル添付、セッション管理に対応するとREADMEに記載されています。CarPlay、ウィジェット、Live Activitiesにも対応すると説明"
     },
     {
+      "name": "SwiftDL",
+      "genre": "other",
+      "url": "https://github.com/harshsinghsv/swiftdl",
+      "repo": "harshsinghsv/swiftdl",
+      "license": "MIT",
+      "stars": 917,
+      "language": "Rust",
+      "created": "2026-10-30",
+      "updated": "2026-12-19",
+      "forks": 56,
+      "open_issues": 14,
+      "commits_30d": 45,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11567,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122679900544827639"
+      ],
+      "fetched_at": "2026-12-23T02:10:30.231955+00:00",
+      "path": "entries/other/harshsinghsv-swiftdl.md",
+      "summary": "公式READMEによると、SwiftDLは複数接続でファイルをダウンロードするマネージャーです。ファイルあたり最大32接続、キュー、速度制限、一時停止・再開を備えると説明されています。Windows、macOS、Linux向けに配布されています。これらの機能説明はREADMEに基づくもので、独立した実機検証ではありませ"
+    },
+    {
       "name": "FuncGodot",
       "genre": "other",
       "url": "https://github.com/func-godot/func_godot_plugin",
@@ -134190,6 +134610,37 @@
       "fetched_at": "2026-12-17T23:26:15.873686+00:00",
       "path": "entries/other/ddnet-ddnet.md",
       "summary": "READMEはDDNetを「Our own flavor of DDRace, a Teeworlds mod」と説明している。ゲームのバイナリ配布先としてDDNet公式サイトとSteamを案内し、開発者向けにクライアント／サーバーのビルド手順、コードブラウザー、ソースコード文書、ビルド・デバッグガイドへのリンクを掲載"
+    },
+    {
+      "name": "ZenLink",
+      "genre": "other",
+      "url": "https://github.com/zenvyzenshiro/zenlink",
+      "repo": "zenvyzenshiro/zenlink",
+      "license": "GPL-3.0",
+      "stars": 864,
+      "language": "Rust",
+      "created": "2026-11-03",
+      "updated": "2026-11-20",
+      "forks": 89,
+      "open_issues": 38,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 4673,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・性能・実機検証に関する記載は作者による説明・報告であり、独立検証ではない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122679900544827639"
+      ],
+      "fetched_at": "2026-12-23T02:10:54.843144+00:00",
+      "path": "entries/other/zenvyzenshiro-zenlink.md",
+      "summary": "READMEでは、ZenLinkをWindows向けのiPhone/iPad/Android画面ミラーリングアプリと説明している。Apple DriverまたはZenLink Studioを選び、USBまたはWi-Fiで接続する。ZenLink Studioはライブ配信向けとして紹介され、AirPlay受信またはUSB"
     },
     {
       "name": "loaders.gl",
@@ -148798,6 +149249,55 @@
       "fetched_at": "2026-12-17T23:23:20.062312+00:00",
       "path": "entries/other/robertdevore-strata.md",
       "summary": "公式READMEによると、Markdownノートの作成・編集、検索、関連ノートとバックリンクの表示、プロジェクト整理、フォルダからのMarkdown読み込みができます。任意の複数プロバイダー対応AIアシスタントには、読み取り専用、編集前の確認、自動適用のモードがあります。ローカルCLIとAPIで自動化できます。"
+    },
+    {
+      "name": "Supra2.5-Pro Base",
+      "genre": "other",
+      "url": "https://huggingface.co/SupraLabs/Supra2.5-Pro-Base",
+      "model": "SupraLabs/Supra2.5-Pro-Base",
+      "license": "apache-2.0",
+      "downloads": 3271,
+      "likes": 17,
+      "created": "2026-11-16",
+      "updated": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値や学習・品質に関する説明は配布者の報告で、独立検証ではない。カードはモデルが小さく事実の正確性を保証できないこと、base modelのため質問応答向けではないこと、英語以外は十分に学習されていないことを説明している。日本語対応は明記されていない。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122677608437477376"
+      ],
+      "fetched_at": "2026-12-23T02:07:42Z",
+      "path": "models/other/supralabs-supra2.5-pro-base.md",
+      "summary": "配布者はファインチューニング、実験、研究、アブレーション研究などを用途として挙げている。モデルカードにはTransformersでモデルとトークナイザーを読み込み、文章を生成する例がある。このモデルは指示チューニングやチャット調整をしていないbase modelで、カードは質問応答向けではないと説明している。"
+    },
+    {
+      "name": "Supra2.5-Pro-Instruct",
+      "genre": "other",
+      "url": "https://huggingface.co/SupraLabs/Supra2.5-Pro-Instruct",
+      "model": "SupraLabs/Supra2.5-Pro-Instruct",
+      "license": "apache-2.0",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "モデルカードの例がAlbert Einsteinを「Albert Einthoven」と誤記し、重力装置や著作物などの誤った説明を含む。 モデルカードの例には、Albert Einsteinについて誤った情報を含む回答が掲載されている。品質や実用性は独立検証していない。配布者は安全性調整や選好最適化をしていないと記載している。",
+      "downloads": 4920,
+      "likes": 53,
+      "created": "2026-11-16",
+      "updated": "2026-11-16",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122677608437477376"
+      ],
+      "fetched_at": "2026-12-23T02:06:04.478443+00:00",
+      "path": "models/other/supralabs-supra2.5-pro-instruct.md",
+      "summary": "モデルカードでは、基本的なチャット、コーディング、数学、日常会話に使えると説明されている。これは配布者の説明であり、独立した性能評価ではない。"
     },
     {
       "name": "Tencent Hy-MT3-30B-A3B-GGUF",
