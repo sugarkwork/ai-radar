@@ -1,5 +1,5 @@
 {
-  "count": 6699,
+  "count": 6719,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4377,6 +4377,37 @@
       "summary": "入力メッシュまたは法線付き点群からメッシュを生成する。入力メッシュは単位バウンディングボックスに正規化される。READMEでは、再構成・スキャン・SDSベース手法の出力を入力として使うことを推奨している。"
     },
     {
+      "name": "HeightMap terrain plugin for Godot Engine",
+      "genre": "3d-motion",
+      "url": "https://github.com/Zylann/godot_heightmap_plugin",
+      "repo": "Zylann/godot_heightmap_plugin",
+      "license": "unknown",
+      "stars": 2320,
+      "language": "GDScript",
+      "created": "2018-02-07",
+      "updated": "2026-11-13",
+      "forks": 191,
+      "open_issues": 195,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 85497,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "開発版にはバグが含まれる可能性がある。新機能の開発は停止しており、保守は主にバグ修正。ライセンスは取得済み情報では不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122910168555917653"
+      ],
+      "fetched_at": "2026-12-23T12:10:15.231936+00:00",
+      "path": "entries/3d-motion/zylann-godot_heightmap_plugin.md",
+      "summary": "ハイトマップによる3D地形を扱い、テクスチャ描画、着色、穴、草、地形の詳細度制御をサポートする。"
+    },
+    {
       "type": "repo",
       "name": "pixiv/three-vrm",
       "genre": "3d-motion",
@@ -5218,6 +5249,37 @@
       "fetched_at": "2026-12-20T07:29:57.236387+00:00",
       "path": "entries/3d-motion/khronosgroup-gltf-blender-io.md",
       "summary": "公式READMEによると、Blender用のglTF 2.0インポーターとエクスポーターを提供する。インポートとエクスポートで共通のPythonコードを使い、往復処理にも対応する。"
+    },
+    {
+      "name": "One-2-3-45",
+      "genre": "3d-motion",
+      "url": "https://github.com/One-2-3-45/One-2-3-45",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の推論時間の見積もりはNVIDIA A6000で画像1枚あたり40秒。初回はコンパイルに追加時間を要する。Gradioデモは公開URLを生成する場合がある。",
+      "repo": "One-2-3-45/One-2-3-45",
+      "stars": 1716,
+      "forks": 102,
+      "open_issues": 19,
+      "size_kb": 6500,
+      "language": "Python",
+      "created": "2023-06-28",
+      "updated": "2024-04-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133872400701776219"
+      ],
+      "fetched_at": "2026-12-23T12:12:43.041816+00:00",
+      "path": "entries/3d-motion/one-2-3-45-one-2-3-45.md",
+      "summary": "単一画像から3Dメッシュを生成する。背景除去・拡大縮小・中央配置、入力画像の仰角推定も提供する。CLI、Gradio、Jupyterからの利用手順がある。"
     },
     {
       "repo": "sakalond/StableGen",
@@ -12502,6 +12564,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/alton47-threejs-skills.md",
       "summary": "ブラウザー向け3Dシーンの実装時に、レンダラー、カメラ、照明、GLTF読み込み、GLSLシェーダー、描画負荷の計測などのガイドを参照できる。"
+    },
+    {
+      "name": "BrickFlow",
+      "genre": "3d-motion",
+      "url": "https://github.com/kulits/BrickFlow",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "隠れた部品を含む全配置の正確性は未確認。100万件ではなく1億件という記述はPT学習用データの件数を指す。",
+      "repo": "kulits/BrickFlow",
+      "stars": 22,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 4778,
+      "language": "Rust",
+      "created": "2026-11-13",
+      "updated": "2026-11-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2122896830564274431"
+      ],
+      "fetched_at": "2026-12-23T12:08:56.116842+00:00",
+      "path": "entries/3d-motion/kulits-brickflow.md",
+      "summary": "部品IDと色を入力し、各部品の姿勢を生成する。画像条件付きモデルも用意され、LDraw形式に出力できる。接続性や衝突を評価する機能がある。"
     },
     {
       "name": "Spectral",
@@ -27332,6 +27425,37 @@
       "summary": "OpenAI Python クライアントや OpenAI Agents SDK に組み込むガードレールを提供します。READMEには、キーワード、競合他社名、モデレーション結果、URL、秘密情報、個人情報、参照資料との不一致、 jailbreak、プロンプトインジェクション、NSFWテキスト、トピック範囲外の入力、カス"
     },
     {
+      "name": "Open Film Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/62656456/ai-film-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画モデル・アカウント・利用枠は同梱されない。実際の画像・動画生成にはホスト側の対応ツールと実行条件が必要。READMEの提示範囲では対応OSや具体的なインストールコマンドを確認できない。",
+      "repo": "62656456/ai-film-skills",
+      "stars": 269,
+      "forks": 41,
+      "open_issues": 3,
+      "size_kb": 290189,
+      "language": "Python",
+      "created": "2026-08-16",
+      "updated": "2026-11-06",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 11,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/369Serena/status/2133889287817236894"
+      ],
+      "fetched_at": "2026-12-23T12:08:29.342635+00:00",
+      "path": "entries/agent-framework/62656456-ai-film-skills.md",
+      "summary": "脚本・演出、絵コンテ、人物・場景・小道具の設計、映像ジャンル別の視覚設計、動画プロンプト作成、制作進行などを支援する22個の独立したAgent Skills。19個が通常、3個が実験用。3D白模によるプリビズも含む。"
+    },
+    {
       "name": "Parallax",
       "genre": "agent-framework",
       "url": "https://github.com/nickvasilescu/parallax",
@@ -34742,6 +34866,22 @@
       "path": "articles/2026-11-12-author-cert-cc-vu-944667-comfyui-easy-use.md"
     },
     {
+      "name": "CGP: Physics Inspired Spatiotemporal Graph Forecasting of Monthly NO₂ across European Monitoring Stations",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.34496",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135710612504105072"
+      ],
+      "fetched_at": "2026-12-23T12:15:41.611844+00:00",
+      "path": "articles/2026-12-21-author-cgp-physics-inspired-spatiotemporal-graph-forecasting-of-monthly-no-across-europ.md"
+    },
+    {
       "name": "CGbox：Blenderアドオン「Lazy Path」の紹介記事",
       "genre": "article",
       "url": "https://cgbox.jp/2026/12/16/news-addon-lazy-path/",
@@ -36585,6 +36725,40 @@
       ],
       "fetched_at": "2026-11-18T10:09:53.186011+00:00",
       "path": "articles/2026-11-04-author-d3d-decoupled-diffusion-drafting-for-asynchronous-speculative-decoding.md"
+    },
+    {
+      "name": "DAGL: Direction-Aware Global-Local Modeling for Atmospheric Temporal Super-Resolution",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.36570",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は独立に確認していない。精度改善は著者の ERA5 実験に基づく報告。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135710289244868859"
+      ],
+      "fetched_at": "2026-12-23T12:16:13.204454+00:00",
+      "path": "articles/2026-12-22-author-dagl-direction-aware-global-local-modeling-for-atmospheric-temporal-super-resolu.md"
+    },
+    {
+      "name": "DARC: Disagreement-Aware Alignment via Risk-Constrained Decoding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2603.08145",
+      "published": "2026-03-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135708573510295659"
+      ],
+      "fetched_at": "2026-12-23T12:18:56.336507+00:00",
+      "path": "articles/2026-03-09-author-darc-disagreement-aware-alignment-via-risk-constrained-decoding.md"
     },
     {
       "name": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
@@ -50272,6 +50446,22 @@
       "path": "articles/2024-08-08-author-who-is-ai-replacing-the-impact-of-generative-ai-on-online-freelancing-platforms.md"
     },
     {
+      "name": "Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.26987",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2133879739123478706"
+      ],
+      "fetched_at": "2026-12-23T12:04:32.910860+00:00",
+      "path": "articles/2026-12-16-author-why-jepa-and-lejepa-can-fail-at-every-global-optimum-a-mathematical-impossibilit.md"
+    },
+    {
       "name": "Why are there a scarcity of never censored models instead of uncensored/abliterated ones?",
       "genre": "article",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yq7bmr/why_are_there_a_scarcity_of_never_censored_models/",
@@ -50791,6 +50981,22 @@
       ],
       "fetched_at": "2026-12-16T15:41:53.615577+00:00",
       "path": "articles/2026-11-14-author-basal-omni-2.0-mini-preview-two-way-reading-and-0.811-on-werdykt.md"
+    },
+    {
+      "name": "daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.29038",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133872409581142470"
+      ],
+      "fetched_at": "2026-12-23T12:10:07.245294+00:00",
+      "path": "articles/2026-12-17-author-davinci-searcher-eliciting-deep-research-capabilities-data-efficiently.md"
     },
     {
       "name": "e-means: outperforming k-means (in one-tenth the epochs)",
@@ -76570,6 +76776,35 @@
       "summary": "既存リポジトリのマージ済みPR、コミット履歴、セキュリティ勧告、関数、端末記録などをもとに、コーディングエージェントの学習・評価向けタスク環境を生成する。READMEは24種類の生成器とHarbor形式への出力を説明している。"
     },
     {
+      "name": "PatchScope",
+      "genre": "eval",
+      "url": "https://github.com/brunnojob/patchscope",
+      "repo": "brunnojob/patchscope",
+      "stars": 558,
+      "forks": 103,
+      "open_issues": 5,
+      "size_kb": 5261,
+      "language": "JavaScript",
+      "created": "2026-10-23",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 32,
+      "commits_90d": 32,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2133873860311388512"
+      ],
+      "fetched_at": "2026-12-23T12:11:30.792939+00:00",
+      "path": "entries/eval/brunnojob-patchscope.md",
+      "summary": "READMEによると、Git差分から認証情報の混入、危険なワークフロー設定、未固定のAction、テスト削除などを検出する。Markdown、JSON、SARIFを出力できる。終了コードは閾値未満で0、入力・解析エラーで1、閾値以上の検出で2。検出結果は候補としてレビューが必要。"
+    },
+    {
       "name": "jev-align",
       "genre": "eval",
       "url": "https://github.com/sutro-sh/jev-align",
@@ -78264,6 +78499,24 @@
       ],
       "fetched_at": "2026-12-22T14:03:26.042072+00:00",
       "path": "articles/2025-12-14-author-persistent-personas-role-playing-instruction-following-and-safety-in-extended-in.md"
+    },
+    {
+      "name": "RateAD: Supporting Audio Description Quality Control through Structured Review",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.35720",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "研究は10動画・人間評価者23人に限られる。モデルは音声そのものを評価しておらず、音声混合や発音の品質は検証対象外。実用・再現性は独立に未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135708271541436889"
+      ],
+      "fetched_at": "2026-12-23T12:19:36.266303+00:00",
+      "path": "articles/2026-11-16-author-ratead-supporting-audio-description-quality-control-through-structured-review.md"
     },
     {
       "name": "Stanford CS329Z 講義13「Evaluation Fundamentals & Benchmark Design」スライド",
@@ -83926,6 +84179,24 @@
       "fetched_at": "2026-12-12T12:20:10Z",
       "path": "links/finance-quant/supertake.com-supertake.md",
       "summary": "自然言語で表した市場についての考え（take）を、AIエージェントが投資戦略に変換し、利用者がアイデア単位で投資・共有できるようにするサービス。招待制ベータとして案内されている。"
+    },
+    {
+      "name": "TriTaP-Bench: Loss Alignment and Cross-Country Generalisation in Effective Tax Rate Forecasting",
+      "genre": "finance-quant",
+      "url": "https://arxiv.org/abs/2612.37012",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コード・プロトコル・予測結果は査読後に公開予定と著者が記載。独立した再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135708754351911159"
+      ],
+      "fetched_at": "2026-12-23T12:17:49.788187+00:00",
+      "path": "articles/2026-11-19-author-tritap-bench-loss-alignment-and-cross-country-generalisation-in-effective-tax-ra.md"
     },
     {
       "name": "Trimtab",
@@ -115034,6 +115305,22 @@
       "summary": "RadixArkは、このリポジトリをDaisyRose-27BのGGUF量子化ファイル集と説明し、llama.cpp、Ollama、LM Studioでのローカル推論向けとしています。Q8_0ファイルは29.0 GBと記載されています。"
     },
     {
+      "name": "ReplayKV: Bounded-Replay Long-Context Serving with a Self-Built Index",
+      "genre": "model-serving",
+      "url": "https://arxiv.org/abs/2612.35550",
+      "published": "2026-06-10",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135709710212804851"
+      ],
+      "fetched_at": "2026-12-23T12:16:58.956330+00:00",
+      "path": "articles/2026-06-10-author-replaykv-bounded-replay-long-context-serving-with-a-self-built-index.md"
+    },
+    {
       "name": "SC117 Qwen4-35B-A3B Abliterated Strata",
       "genre": "model-serving",
       "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata",
@@ -132971,6 +133258,37 @@
       "summary": "READMEは、キーボード・ポインター入力を受け取り、モデルのパラメーターやUI状態を更新してOpenGLで描画する構成を説明している。READMEには無料モデル配布ページへの案内もある。ゲームパッド連動の機能とOSごとの対応範囲は、確認できた記載からは判断できない。"
     },
     {
+      "name": "PRAW",
+      "genre": "other",
+      "url": "https://github.com/praw-dev/praw",
+      "repo": "praw-dev/praw",
+      "stars": 4315,
+      "forks": 503,
+      "open_issues": 3,
+      "size_kb": 68777,
+      "language": "Python",
+      "created": "2010-08-19",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "BSD-2-Clause",
+      "commits_30d": 10,
+      "commits_90d": 74,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135512205659402247"
+      ],
+      "fetched_at": "2026-12-23T12:10:57.626274+00:00",
+      "path": "entries/other/praw-dev-praw.md",
+      "summary": "READMEによると、Redditの投稿一覧、スコア、モデレーター一覧の取得や、投稿・返信が可能。"
+    },
+    {
       "name": "Rizin",
       "genre": "other",
       "url": "https://github.com/rizinorg/rizin",
@@ -141866,6 +142184,37 @@
       "fetched_at": "2026-12-22T00:04:04.684608+00:00",
       "path": "entries/other/spatialaudio-python-sounddevice.md",
       "summary": "PythonからPortAudioを利用し、NumPy配列に含まれる音声信号を再生・録音するためのバインディングと便利関数を提供します。"
+    },
+    {
+      "name": "youtube-comment-downloader",
+      "genre": "other",
+      "url": "https://github.com/egbertbouman/youtube-comment-downloader",
+      "repo": "egbertbouman/youtube-comment-downloader",
+      "stars": 1295,
+      "forks": 268,
+      "open_issues": 1,
+      "size_kb": 49,
+      "language": "Python",
+      "created": "2015-08-31",
+      "updated": "2026-10-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135512205659402247"
+      ],
+      "fetched_at": "2026-12-23T12:11:32.821850+00:00",
+      "path": "entries/other/egbertbouman-youtube-comment-downloader.md",
+      "summary": "READMEによると、YouTube Data APIを使わず動画のコメントを取得できる。CLIではJSONL、JSON、CSV、セミコロン区切りCSVを指定でき、件数制限や人気順・新着順の選択がある。Pythonからも利用できる。"
     },
     {
       "name": "M PLUS Fonts",
@@ -153310,6 +153659,66 @@
       "summary": "Google Skia ライブラリの Path Ops モジュールを Python から利用し、パスの intersection、union、difference、xor を実行できます。"
     },
     {
+      "name": "Harken",
+      "genre": "other",
+      "url": "https://github.com/VladUZH/harken",
+      "repo": "VladUZH/harken",
+      "stars": 61,
+      "forks": 25,
+      "open_issues": 1,
+      "size_kb": 6358,
+      "language": "Python",
+      "created": "2026-06-27",
+      "updated": "2026-07-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135512205659402247"
+      ],
+      "fetched_at": "2026-12-23T12:10:44.279704+00:00",
+      "path": "entries/other/vladuzh-harken.md",
+      "summary": "READMEによると、Hacker News、Reddit、Mastodon、Bluesky、Stack Overflow、RSS、X、YouTubeの投稿をキーワードで収集し、感情分析とテーマ分類を行う。結果はSQLiteに保存され、ローカルのWeb画面とCLIで閲覧できる。初期設定ではHacker NewsとBlu"
+    },
+    {
+      "name": "Myna OCR",
+      "genre": "other",
+      "url": "https://github.com/BevinV/myna-ocr",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は開発者による測定。旧式スキャンの精度はREADMEのolmOCR-Bench旧式スキャン項目で29.7。独立した性能評価は確認していない。",
+      "repo": "BevinV/myna-ocr",
+      "stars": 61,
+      "forks": 5,
+      "open_issues": 1,
+      "size_kb": 15101,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133901844892262412"
+      ],
+      "fetched_at": "2026-12-23T12:13:03.426623+00:00",
+      "path": "entries/other/bevinv-myna-ocr.md",
+      "summary": "PDFの既存テキスト層を利用し、スキャン画像や画像領域には文字検出・認識を適用する。レイアウトの読み順整理、表のHTML化、数式のLaTeX化に対応するとREADMEは説明している。HTML、座標付きJSON、重ね合わせ画像、検索可能なPDFを出力できる。"
+    },
+    {
       "name": "Lit — Godot 4向け2Dライティングプラグイン",
       "genre": "other",
       "url": "https://github.com/shawndeprey/lit",
@@ -158762,6 +159171,30 @@
       "fetched_at": "2026-12-20T21:16:29.480178+00:00",
       "path": "models/other/orcarouter-muse-glimmer-1.5-30b-abliterated-gguf.md",
       "summary": "投稿者は、拒否応答を抑える編集を施した GGUF 重みの配布を案内している。編集方法と効果は対象モデルについて確認できていない。"
+    },
+    {
+      "name": "Myna OCR",
+      "genre": "other",
+      "url": "https://huggingface.co/greasebird/myna-ocr",
+      "model": "greasebird/myna-ocr",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hugging Faceのモデルカード本文は取得できず、公式GitHub READMEで照合した。ベンチマークは開発者による測定。旧スキャンの精度には課題があると作者が報告している。",
+      "downloads": 767,
+      "likes": 26,
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133901844892262412"
+      ],
+      "fetched_at": "2026-12-23T12:13:16Z",
+      "path": "models/other/greasebird-myna-ocr.md",
+      "summary": "PDFの既存テキスト層と画像領域のOCRを組み合わせ、読み順付きHTML、座標付きJSON、検索可能なPDFを出力する。表はHTML、数式はLaTeXとして取り出す設計。"
     },
     {
       "name": "NVIDIA Kumo Tabular",
@@ -166647,6 +167080,22 @@
       "path": "articles/2026-12-17-bobby-power-from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql.md"
     },
     {
+      "name": "GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings",
+      "genre": "rag",
+      "url": "https://arxiv.org/abs/2612.36676",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135708653181075461"
+      ],
+      "fetched_at": "2026-12-23T12:18:34.394431+00:00",
+      "path": "articles/2026-12-22-author-gubrag-graph-unified-bridge-for-retrieval-augmented-generation-in-process-indust.md"
+    },
+    {
       "name": "LSLM-1",
       "genre": "rag",
       "url": "https://huggingface.co/NoMusic/LSLM-1",
@@ -174006,6 +174455,35 @@
       "type": "repo",
       "path": "entries/video-gen/lemomo-ai-lemo-opuscar.md",
       "summary": "コードで作る「映画のスタイル」66種のツールボックス。各スタイルは「スタイルプロンプト＋そのスタイルで実際に作った短編デモ」の組で、動画生成モデルを使わず Canvas 描画とコードで映像を作る。"
+    },
+    {
+      "name": "ViMax",
+      "genre": "video-gen",
+      "url": "https://github.com/HKUDS/ViMax",
+      "repo": "HKUDS/ViMax",
+      "stars": 13547,
+      "forks": 2068,
+      "open_issues": 59,
+      "size_kb": 189164,
+      "language": "Python",
+      "created": "2025-03-30",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 65,
+      "commits_90d": 66,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/369Serena/status/2133889287817236894"
+      ],
+      "fetched_at": "2026-12-23T12:08:31.007355+00:00",
+      "path": "entries/video-gen/hkuds-vimax.md",
+      "summary": "READMEによると、アイデア・脚本・小説から複数ショットの動画を生成する。絵コンテやキーフレームを計画し、ショットを並列レンダリングして結合する。Web UIでは成果物の確認やレンダリング状況の追跡が可能とされる。"
     },
     {
       "name": "CogVideo & CogVideoX",
