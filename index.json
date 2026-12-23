@@ -1,5 +1,5 @@
 {
-  "count": 6524,
+  "count": 6535,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9673,6 +9673,37 @@
       "summary": "BlenderのGeometry NodesおよびShadersをPythonスクリプトから構築するAPI。ノードツリーの構築に加えて、Modifiers、Groups、Tools、Panels、LayoutsをサポートするとREADMEに記載されている。"
     },
     {
+      "name": "Awesome Fable 5.2",
+      "genre": "3d-motion",
+      "url": "https://github.com/BubbleBrainBB/awesome-fable-5.2",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは不明。ナレーションに外部サービスを使う作品がある。 GitHub APIでライセンスを確認できていません。",
+      "repo": "BubbleBrainBB/awesome-fable-5.2",
+      "stars": 155,
+      "forks": 24,
+      "open_issues": 0,
+      "size_kb": 29715,
+      "language": "C++",
+      "created": "2026-11-15",
+      "updated": "2026-11-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_algoit/status/2122861237503754324"
+      ],
+      "fetched_at": "2026-12-23T09:21:12.428402+00:00",
+      "path": "entries/3d-motion/bubblebrainbb-awesome-fable-5.2.md",
+      "summary": "Metal compute shaderを用いた潜水、猫視点の庭、登山、蜂の観察、鳥の飛行などの映像作品を収録。作者によると、Claude Codeで作成したコードで映像と音を計算し、一部作品のナレーションには外部音声合成を使用した。完成映像はGitHub Releasesから参照できる。"
+    },
+    {
       "name": "Blender Agent Studio",
       "genre": "3d-motion",
       "url": "https://github.com/ifBars/blender-agent-studio",
@@ -10343,6 +10374,37 @@
       "fetched_at": "2026-12-14T16:32:30.834521+00:00",
       "path": "entries/3d-motion/dextune-mov2rig.md",
       "summary": "公式READMEによると、1〜4人の動きを追跡し、動きをロボットまたはカスタムキャラクターへ移して、同期したMP4またはオフラインHTMLビューアーを出力する。READMEは、補正候補の確認や、書き出し前の品質確認機能も説明している。"
+    },
+    {
+      "name": "BlenderAlchemy",
+      "genre": "3d-motion",
+      "url": "https://github.com/ianhuang0630/BlenderAlchemyOfficial",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEでは環境構築手順の詳細とライセンスを確認できない。効果は著者の報告に基づき、実用・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ianhuang0630/BlenderAlchemyOfficial",
+      "stars": 99,
+      "forks": 3,
+      "open_issues": 1,
+      "size_kb": 29319,
+      "language": "Python",
+      "created": "2024-04-30",
+      "updated": "2024-12-06",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2134015593837916512"
+      ],
+      "fetched_at": "2026-12-23T09:24:54.566835+00:00",
+      "path": "entries/3d-motion/ianhuang0630-blenderalchemyofficial.md",
+      "summary": "視覚言語モデルを使い、Blenderの編集用Pythonスクリプトの候補を生成し、レンダリング結果を評価する。READMEには手続き型マテリアル、形状キー、照明の編集例がある。生成した候補と採用された編集のコード・画像のパスも取得できる。"
     },
     {
       "name": "Tripo 3D Blender Plugin",
@@ -14411,6 +14473,24 @@
       ],
       "fetched_at": "2026-11-18T15:34:05.193639+00:00",
       "path": "articles/2026-11-05-author-instanthand-feed-forward-3d-gaussian-splatting-for-animatable-hand-avatar-recons.md"
+    },
+    {
+      "name": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.28413",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者の報告値。独立再現は未確認。短い軌跡や手の大きさによる尺度の曖昧さがあり、長期ドリフトの評価は限定的。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133993199756857636"
+      ],
+      "fetched_at": "2026-12-23T09:31:42.270642+00:00",
+      "path": "articles/2026-12-17-author-methor-metric-hand-motion-reconstruction-from-egocentric-videos.md"
     },
     {
       "type": "model",
@@ -33421,6 +33501,24 @@
       "path": "articles/2026-11-13-author-building-always-on-agents-agentic-ai-architecture.md"
     },
     {
+      "name": "Building an accounting team with Grok Bot",
+      "genre": "article",
+      "url": "https://x.ai/news/grok-bot-accounting",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "処理時間や精度の改善は企業側の報告。測定方法、比較条件、独立した検証結果は確認できていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122861094213415080"
+      ],
+      "fetched_at": "2026-12-23T09:24:26.878324+00:00",
+      "path": "articles/2026-11-16-author-building-an-accounting-team-with-grok-bot.md"
+    },
+    {
       "name": "Building games with Astra",
       "genre": "article",
       "url": "https://developers.openai.com/blog/how-to-build-games-with-astra",
@@ -39595,6 +39693,22 @@
       ],
       "fetched_at": "2026-11-22T04:43:14.893879+00:00",
       "path": "articles/2026-11-05-author-introducing-inkling-2-small.md"
+    },
+    {
+      "name": "Introducing Inkling Interaction",
+      "genre": "article",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GlobalFeedAI/status/2134007739982446975"
+      ],
+      "fetched_at": "2026-12-23T09:30:50.030844+00:00",
+      "path": "articles/2026-12-17-author-introducing-inkling-interaction.md"
     },
     {
       "name": "Introducing Loom: agent memory that keeps up with your code",
@@ -78808,6 +78922,37 @@
       "summary": "READMEでは、中国株・米国株・香港株のデータ取得例、データの照会、機械学習モデルの学習・予測・結果表示を紹介しています。Dash・Plotly UIはバックテストと研究向けで、リアルタイム市場データとユーザー操作には適さないと記載されています。REST APIと独立UIの構成は、リアルタイム市場データやユーザー操作"
     },
     {
+      "name": "Serenity.skill",
+      "genre": "finance-quant",
+      "url": "https://github.com/muxuuu/serenity-skill",
+      "repo": "muxuuu/serenity-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性や投資成果は独立検証していない。READMEではCodex CLI 0.147.0でのオフライン検証を報告しているが、Claude Codeのモデル呼び出しは未実測。",
+      "stars": 4227,
+      "forks": 642,
+      "open_issues": 5,
+      "size_kb": 80,
+      "language": "Python",
+      "created": "2026-05-04",
+      "updated": "2026-10-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133977089737183304"
+      ],
+      "fetched_at": "2026-12-23T09:27:18.302010+00:00",
+      "path": "entries/finance-quant/muxuuu-serenity-skill.md",
+      "summary": "READMEによれば、投資テーマを産業チェーンに分解し、供給制約や競争環境を調べ、企業・基金の研究優先順位を整理する。公告、財報、顧客、産能などの証拠とリスクを確認する研究手法を提供する。取引執行や利益保証は対象外。"
+    },
+    {
       "name": "TradingAgents-Astock",
       "genre": "finance-quant",
       "url": "https://github.com/simonlin1212/TradingAgents-astock",
@@ -111179,6 +111324,28 @@
       "fetched_at": "2026-12-15T08:03:17Z",
       "path": "models/model-serving/nvidia-qwen3.8-27b-nvfp4-qad.md",
       "summary": "NVIDIAのモデルカードでは、テキスト・画像・動画を入力しテキストを出力する27Bパラメータのモデルと説明されています。開発者向けの用途として、AIエージェント、チャットボット、RAGなどが挙げられています。カード記載の対応context長は最大262,144 tokensです。"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "license": "other",
+      "model": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "downloads": 2,
+      "likes": 41,
+      "created": "2026-12-20",
+      "updated": "2026-12-22",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/TiagerBao/status/2135595626389967042"
+      ],
+      "fetched_at": "2026-12-23T09:21:35Z",
+      "path": "models/model-serving/nvidia-nvidia-nemotron-labs-dory2.0-4b-bf16.md",
+      "summary": "4Bのテキスト生成モデル。共有層を推論時に1〜4回反復し、計算量を調整できる。最大256Kトークンのコンテキストを公称する。NVIDIAの評価では1回から4回でAIME25が74.8から94.6、SWE-bench Verifiedが47.1から65.5に上昇した。各設定は単一実行であり、独立実測ではない。"
     },
     {
       "name": "NemoChonk Nano 95B A7B Preview GGUF",
@@ -144060,6 +144227,35 @@
       "summary": "Xのホーム画面で半分以上表示された投稿を記録して、拡張機能の画面から閲覧できます。投稿のキーワード検索、画像・動画・引用・リポストによる絞り込みに対応。画像内の文字も検索でき、この認識処理は本機上で行うとREADMEに記載されています。"
     },
     {
+      "name": "openPlan3D",
+      "genre": "other",
+      "url": "https://github.com/laanlabs/openPlan3D",
+      "repo": "laanlabs/openPlan3D",
+      "stars": 425,
+      "forks": 157,
+      "open_issues": 5,
+      "size_kb": 35180,
+      "language": "TypeScript",
+      "created": "2026-02-11",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2122864869359939656"
+      ],
+      "fetched_at": "2026-12-23T09:29:24.881466+00:00",
+      "path": "entries/other/laanlabs-openplan3d.md",
+      "summary": "READMEによると、2Dで壁を配置し、自動スナップと角度制約を利用できる。壁から部屋を自動検出し、家具の3D表示や一人称での歩行確認ができる。Apple RoomPlanのスキャンを新規プロジェクトとして取り込むか、既存の間取りに追加できる。PDFはタイトルブロック付きで出力できる。"
+    },
+    {
       "name": "Hishel",
       "genre": "other",
       "url": "https://github.com/karpetrosyan/hishel",
@@ -148472,6 +148668,37 @@
       "fetched_at": "2026-12-19T07:10:22.870946+00:00",
       "path": "entries/other/mr-robot-err-404-perkins.md",
       "summary": "Braille文字を使ってターミナル上でASCIIピクセルアートを編集できます。READMEによると、Vimモーションまたはマウスで操作でき、画像をASCIIに変換してエディタで開く操作と、既存のASCIIファイルを開いて編集する操作があります。"
+    },
+    {
+      "name": "PyTopo3D",
+      "genre": "other",
+      "url": "https://github.com/jihoonkim888/PyTopo3D",
+      "repo": "jihoonkim888/PyTopo3D",
+      "stars": 94,
+      "forks": 17,
+      "open_issues": 2,
+      "size_kb": 27098,
+      "language": "Python",
+      "created": "2025-03-13",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 49,
+      "commits_90d": 49,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2133992110269603889"
+      ],
+      "fetched_at": "2026-12-23T09:22:24.599535+00:00",
+      "path": "entries/other/jihoonkim888-pytopo3d.md",
+      "summary": "箱、STLメッシュ、STEPソリッドを起点に、荷重・支持・空隙を指定してSIMP法で材料配置を最適化する。密度をNumPy配列またはSTLとして出力できると公式READMEは説明している。"
     },
     {
       "name": "Resetwatch",
@@ -161847,6 +162074,37 @@
       "summary": "READMEによると、ブラウザーとNode.jsで利用できる永続的な全文検索ライブラリ。PUTで文書を登録し、QUERYで検索結果を取得する。ネットワーク障害に強い設計と説明されている。"
     },
     {
+      "name": "RepoBrain",
+      "genre": "rag",
+      "url": "https://github.com/study8677/repobrain",
+      "repo": "study8677/repobrain",
+      "stars": 1382,
+      "forks": 365,
+      "open_issues": 94,
+      "size_kb": 8109,
+      "language": "Python",
+      "created": "2025-11-19",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2133975610620035144"
+      ],
+      "fetched_at": "2026-12-23T09:30:26.440487+00:00",
+      "path": "entries/rag/study8677-repobrain.md",
+      "summary": "READMEによると、コードをモジュール単位で分析し、.repobrain/ に知識を保存する。rb-ask は関連する知識へ質問を振り分け、ファイルパスと行番号を伴う回答を返す。Claude Code と Codex CLI はネイティブプラグインに対応する。"
+    },
+    {
       "name": "Mirabase",
       "genre": "rag",
       "url": "https://github.com/mirabase/mirabase",
@@ -162452,6 +162710,23 @@
       "fetched_at": "2026-12-15T07:26:42.380313+00:00",
       "path": "models/rag/allenai-dr-tulu2-4b.md",
       "summary": "4BパラメータのDeep Researchモデル。公式モデルカードによると、検索とweb terminalなどのツールを利用し、複数ターンにわたり情報を探し、文書を読み、最終回答またはレポートを生成する。モデル単体ではなく、検索環境またはWeb検索APIと適切なツールを組み合わせて使う設計。モデルカードは対応言語を英語"
+    },
+    {
+      "name": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
+      "genre": "rag",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql",
+      "published": "2026-12-17",
+      "author": "Bobby Power",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/shubh6200/status/2133974907822416230"
+      ],
+      "fetched_at": "2026-12-23T09:27:45.988523+00:00",
+      "path": "articles/2026-12-17-bobby-power-from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql.md"
     },
     {
       "name": "LSLM-1",
