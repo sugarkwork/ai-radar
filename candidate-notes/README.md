@@ -60,6 +60,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2135617628840579155)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: moocat999 の投稿](https://x.com/moocat999/status/2135743509046935944)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: menghuanbiu の投稿](https://x.com/menghuanbiu/status/2135609093624922214)
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: masahirochaen の投稿](https://x.com/masahirochaen/status/2135723378158031035)
@@ -132,6 +134,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135657916275556816)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135650365890572549)
+  - 元画像を確認できず、画像内の内容は未検証です。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122936591270232082)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Pudding20210820 の投稿](https://x.com/Pudding20210820/status/2135744288772493562)
