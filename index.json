@@ -1,5 +1,5 @@
 {
-  "count": 6228,
+  "count": 6248,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31468,6 +31468,24 @@
       "path": "articles/2026-12-20-priestru-basalt-mistral-5.md"
     },
     {
+      "name": "Beneath the Surface: What We Overlook When We Talk About Agent Evolution",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.07624",
+      "published": "2026-11-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：論文記載の実験結果と手法について、独立した再現や実用上の有効性は確認していない。投稿の20項目と論文内容の対応も確認できない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:29:47.906388+00:00",
+      "path": "articles/2026-11-05-author-beneath-the-surface-what-we-overlook-when-we-talk-about-agent-evolution.md"
+    },
+    {
       "name": "Bernat Vadellによる音声エージェント構築の実践メモ",
       "genre": "article",
       "url": "https://x.com/bernvadell/status/2118781221643641027",
@@ -31874,6 +31892,24 @@
       ],
       "fetched_at": "2026-12-22T22:26:55.600785+00:00",
       "path": "articles/2026-12-18-author-b-npu-indextts-2.5.md"
+    },
+    {
+      "name": "CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.02839",
+      "published": "2026-11-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の設計と著者らの報告に基づく内容。独立した実用性・再現性は未確認であり、記載された評価結果を独立実測として扱わない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:29:26.078865+00:00",
+      "path": "articles/2026-11-02-author-care-grounded-recursive-self-improvement-for-production-customer-service-agents.md"
     },
     {
       "name": "CAT4D: Create Anything in 4D with Multi-View Video Diffusion Models",
@@ -34384,6 +34420,42 @@
       "path": "articles/2026-11-02-author-evidence-of-red-blood-cells-seen-in-dinosaur-fossil-from-brazil.md"
     },
     {
+      "name": "Evo-Harness: Context-to-Harness Skill Compilation for Self-Evolving Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2608.15071",
+      "published": "2026-08-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。論文記載の手順とベンチマーク結果は著者らの報告であり、ここでは独立に再現・検証していない。実用時の再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:28:51.667964+00:00",
+      "path": "articles/2026-08-15-author-evo-harness-context-to-harness-skill-compilation-for-self-evolving-agents.md"
+    },
+    {
+      "name": "EvoBelief: Falsifiable World Models for Self-Improving LLM Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.12789",
+      "published": "2026-10-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は論文著者によるベンチマーク報告であり、独立した再現確認はしていない。論文記載のベンチマーク設定・実験条件の範囲で読むこと。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:26:18.804035+00:00",
+      "path": "articles/2026-10-08-author-evobelief-falsifiable-world-models-for-self-improving-llm-agents.md"
+    },
+    {
       "name": "EvoSCM: Scientific Belief Revision Through Causal Model Evolution and Experimentation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2609.01526",
@@ -34821,6 +34893,24 @@
       ],
       "fetched_at": "2026-11-12T05:10:19Z",
       "path": "articles/2026-11-04-author-flashrelight-portrait-video-relighting-with-dynamic-lighting.md"
+    },
+    {
+      "name": "Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.08946",
+      "published": "2026-11-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文は視覚・ロボティクス等の24タスクを使う研究ベンチマークであり、投稿にあるClaude Code用の20スキルやそのまま使える設定集を提供するものではない。記載内容と実験結果は著者らの報告で、独立再現は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:28:24.009045+00:00",
+      "path": "articles/2026-11-06-author-flex-rsi-benchmarking-recursive-self-improvement-of-frontier-agents.md"
     },
     {
       "name": "FlowTranslator: Training-Free In-Image Machine Translation with Flow-Based Editing",
@@ -36301,6 +36391,24 @@
       ],
       "fetched_at": "2026-12-21T07:34:58.804413+00:00",
       "path": "articles/2026-12-18-author-have-claude-find-verification-codes-on-team-plans.md"
+    },
+    {
+      "name": "Hierarchical Skill Evolution for Coding Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.35616",
+      "published": "2026-10-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と性能値は論文著者の説明・報告に基づく。独立した再現確認はしておらず、別環境での実用性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:28:58.848063+00:00",
+      "path": "articles/2026-10-26-author-hierarchical-skill-evolution-for-coding-agents.md"
     },
     {
       "name": "Higgsfield AI Filmmaking Pipeline: The Masterclass Breakdown",
@@ -37854,6 +37962,24 @@
       "path": "articles/2026-10-21-author-jetpack-compose-for-xr-1.0.0-beta02-d5c3bbee7c.md"
     },
     {
+      "name": "Just-in-Time Skill Retrieval via Long-Horizon State Tracking",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.01701",
+      "published": "2026-11-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実機での動作、実用性、記載手順の再現性は独立に確認していない。性能向上に関する記述は論文著者の実験報告。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:29:02.950673+00:00",
+      "path": "articles/2026-11-01-author-just-in-time-skill-retrieval-via-long-horizon-state-tracking.md"
+    },
+    {
       "name": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.13730",
@@ -38957,6 +39083,24 @@
       "path": "articles/2026-10-08-author-mellum2.1-gets-to-work-a-fast-open-model-for-coding-agents.md"
     },
     {
+      "name": "MemScope: Evolving Agent Memory Architectures through Localized Code Repair",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.21170",
+      "published": "2026-10-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文に記載された手順・実験結果の独立再現は未確認です。論文だけでは一般の環境での実用性や再現性は確認できません。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:28:30.547025+00:00",
+      "path": "articles/2026-10-15-author-memscope-evolving-agent-memory-architectures-through-localized-code-repair.md"
+    },
+    {
       "name": "MemT-1.0: Towards Memory-Native Evolution",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.26825",
@@ -38973,6 +39117,24 @@
       ],
       "fetched_at": "2026-12-04T11:27:22.197072+00:00",
       "path": "articles/2026-10-19-author-memt-1.0-towards-memory-native-evolution.md"
+    },
+    {
+      "name": "Memento 3: Model-Based Recursive Self-Improvement through Reflective Rulebooks",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.11794",
+      "published": "2026-10-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ARC-AGI-3およびAtari Pongの成績は論文著者らの報告であり、ここでは独立に再現・検証していない。論文の手順と実用性も独立実測済みではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:28:09.240408+00:00",
+      "path": "articles/2026-10-08-author-memento-3-model-based-recursive-self-improvement-through-reflective-rulebooks.md"
     },
     {
       "name": "Memorilla: Latent Semantic Memory for LLMs",
@@ -42191,6 +42353,24 @@
       "path": "articles/2026-12-19-author-reduce-your-ai-spend-and-accelerate-coding-agent-development-with-spanner-graph.md"
     },
     {
+      "name": "Reglos: Recursive Self-Improvementによる個人メモリエージェント",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.06049",
+      "published": "2026-11-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の手法と評価結果は著者らの報告であり、独立した再現確認は未実施。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:28:39.655173+00:00",
+      "path": "articles/2026-11-04-author-reglos-recursive-self-improvement.md"
+    },
+    {
       "name": "Reimagining research papers as interactive and reliable AI agents",
       "genre": "article",
       "url": "https://www.nature.com/articles/s41586-026-11044-y",
@@ -42362,6 +42542,24 @@
       ],
       "fetched_at": "2026-12-22T20:01:53.579338+00:00",
       "path": "articles/2026-12-20-author-reuters-eurostar-reports-data-security-incident-involving-supplier-app.md"
+    },
+    {
+      "name": "Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.11509",
+      "published": "2026-11-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。論文の手法と数値は著者らのベンチマーク報告であり、ここでは独立に再現・実測していない。対象は身体性エージェントの実験設定で、Claude Codeへの有効性や転用可能性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:26:05.915852+00:00",
+      "path": "articles/2026-11-08-author-review-the-episodes-refine-the-lessons-simple-memory-evolution-for-embodied-agen.md"
     },
     {
       "name": "Riley Brown「Claude Fable 5.2でBlender映像を制作した事例」",
@@ -43071,6 +43269,24 @@
       ],
       "fetched_at": "2026-12-06T01:42:03.218268+00:00",
       "path": "articles/2026-11-27-author-skill-engineering-hooks-why-claude-ignores-your-claude.md-and-the-fix-it-can-t-s.md"
+    },
+    {
+      "name": "Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.00544",
+      "published": "2026-10-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と数値結果は論文著者の記述。独立した再現・実用性確認は未実施で、適用環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:29:06.250964+00:00",
+      "path": "articles/2026-10-31-author-skill-towards-lifelong-agents-via-routing-aware-skill-refinement.md"
     },
     {
       "name": "Softimageを中心に振り返る3DCGソフトの歴史と変遷",
@@ -43823,6 +44039,24 @@
       ],
       "fetched_at": "2026-11-08T06:51:00+00:00",
       "path": "articles/2026-10-16-y0urdumble-dumble-the-johnson-brothers-ai.md"
+    },
+    {
+      "name": "The RSI Tax: When Recursive Self-Improvement Is Not Worth the Cost",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.13524",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本文の実験結果は著者らの報告で、独立した再現確認は未実施（unverified）。評価は論文記載の2モデル・2ベンチマーク設定に限られ、他のモデルや作業での有効性・実用性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:29:20.325642+00:00",
+      "path": "articles/2026-11-10-author-the-rsi-tax-when-recursive-self-improvement-is-not-worth-the-cost.md"
     },
     {
       "name": "The RiftbreakerのCryo Fieldsで注意すべき敵：HibernusとSpikodon",
@@ -44625,6 +44859,24 @@
       "path": "articles/2026-11-16-author-trump-s-plans-for-ai-industry-revealed-following-nvidia-ceo-scandal.md"
     },
     {
+      "name": "Trustworthy Recursive Self-Improvement with Statistical Guarantees",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.10787",
+      "published": "2026-11-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の理論保証は明示された仮定の下でのもの。記載された実験結果の独立再現性や、Claude Code の20スキル一覧への直接適用は確認していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:28:22.905193+00:00",
+      "path": "articles/2026-11-07-author-trustworthy-recursive-self-improvement-with-statistical-guarantees.md"
+    },
+    {
       "name": "Turbocharge creation on Comfy Cloud with concurrent runs",
       "genre": "article",
       "url": "https://blog.comfy.org/p/turbocharge-creation-on-comfy-cloud",
@@ -45221,6 +45473,24 @@
       "path": "articles/2026-12-21-author-vercel-skills.sh.md"
     },
     {
+      "name": "Veritas: A Verifier Generation Harness for Agent Tasks",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.13336",
+      "published": "2026-11-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法とベンチマーク結果は論文著者の報告であり、ここでは独立に再現・検証していない。論文の評価条件と、実運用での有効性は区別して読むこと。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:27:41.228155+00:00",
+      "path": "articles/2026-11-09-author-veritas-a-verifier-generation-harness-for-agent-tasks.md"
+    },
+    {
       "name": "VideoEvolve: Co-Evolving Memory and Retrieval for Long Video Understanding",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.10183",
@@ -45519,6 +45789,40 @@
       ],
       "fetched_at": "2026-12-21T06:27:46.464778+00:00",
       "path": "articles/2026-11-17-author-when-does-subspace-direction-matter-for-lora-regime-analysis-of-the-magnitude-pr.md"
+    },
+    {
+      "name": "When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2608.01679",
+      "published": "2026-08-03",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:26:55.664528+00:00",
+      "path": "articles/2026-08-03-author-when-memory-becomes-authority-benchmarking-authority-collapse-at-the-memory-cons.md"
+    },
+    {
+      "name": "When Should Agents Remember? Falsification-Gated Self-Evolution for LLM Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.14326",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手法とベンチマーク結果は著者らの報告であり、実用性・再現性は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:25:14.819706+00:00",
+      "path": "articles/2026-11-10-author-when-should-agents-remember-falsification-gated-self-evolution-for-llm-agents.md"
     },
     {
       "name": "When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques",
@@ -49247,6 +49551,24 @@
       ],
       "fetched_at": "2026-11-10T03:32:49Z",
       "path": "articles/2026-10-22-jiuyueaigc-ai.md"
+    },
+    {
+      "name": "自己改善エージェントはタスクを学ぶのか、検証基準を学ぶのか",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.08318",
+      "published": "2026-11-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文著者らの報告では、検証基準を見せた条件の成績優位は、基準を指示に沿う形へ変えると消失しました。これはロボットシミュレーション上の実験結果であり、投稿に列挙されたClaude Code用20スキルの有効性や再現性を検証したものではありません。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:28:03.066520+00:00",
+      "path": "articles/2026-11-05-author-8c97a33e.md"
     },
     {
       "name": "英語リスニングプロダクト「キコエルート」におけるKnowledge Tracingの改善提案〜英語リスニングの技能に焦点を当てて〜",
@@ -72423,6 +72745,22 @@
       "path": "articles/2026-12-20-author-unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safet.md"
     },
     {
+      "name": "Verify by Doing: Co-Evolving Agent Execution and Evaluation without External Feedback",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2611.15276",
+      "published": "2026-11-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/N01ennn/status/2122687063115899207"
+      ],
+      "fetched_at": "2026-12-23T02:27:57.148969+00:00",
+      "path": "articles/2026-11-11-author-verify-by-doing-co-evolving-agent-execution-and-evaluation-without-external-feed.md"
+    },
+    {
       "name": "Wav2Vec2-Large-LV60 espeak CV FT",
       "genre": "eval",
       "url": "https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft",
@@ -88553,6 +88891,27 @@
       "fetched_at": "2026-11-19T22:13:47Z",
       "path": "links/link-inspiration/tetumemo.m-newsletter.com-ai.md",
       "summary": "AI活用に関する記事を週刊で届けるニュースレター。"
+    },
+    {
+      "name": "投胎模拟器「中国版」",
+      "genre": "link-inspiration",
+      "url": "https://toutai.cc/",
+      "pricing": "unknown",
+      "pricing_detail": "公式サイトで料金の記載を確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確率計算の実装や出力の妥当性は独立検証していない。公式の説明ページにある確率の式は「全国総出生人口／当該地域出生人口」と読め、通常の地域別割合の式とは逆に見えるため、計算方法の解釈には注意が必要。",
+      "type": "link",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122686191824740854"
+      ],
+      "fetched_at": "2026-12-23T02:20:12Z",
+      "path": "links/link-inspiration/toutai.cc.md",
+      "summary": "地域別の出生データを使い、仮に生まれ直す場合の地域などを表示するオンラインシミュレーター。"
     },
     {
       "name": "LocalSend",
