@@ -1,5 +1,5 @@
 {
-  "count": 6475,
+  "count": 6482,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -33104,6 +33104,23 @@
       "path": "articles/2026-11-05-author-bring-agentic-coding-on-device-with-foundry-local.md"
     },
     {
+      "name": "Bringing real-time security oversight to AI agents",
+      "genre": "article",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published": "2026-12-21",
+      "author": "Pushmeet Kohli and Raluca Ada Popa",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135593518160834765"
+      ],
+      "fetched_at": "2026-12-23T08:18:51.432348+00:00",
+      "path": "articles/2026-12-21-pushmeet-kohli-and-raluca-ada-popa-bringing-real-time-security-oversight-to-ai-agents.md"
+    },
+    {
       "name": "Build Live Apps in Cursor",
       "genre": "article",
       "url": "https://cursor.com/changelog/build-live-apps",
@@ -55875,6 +55892,37 @@
       "first_seen": "2026-10-12",
       "path": "entries/coding-agent/cursor-plugins.md",
       "summary": "/poteto-mode に作業内容を渡すと、23のプレイブック（investigation、bug fix、perf、hillclimb、refactoring、feature、prototype、visual parity、eval、babysit、shipping、autonomous run、orchestra"
+    },
+    {
+      "name": "Paradev",
+      "genre": "coding-agent",
+      "url": "https://github.com/ParadevAI/Paradev",
+      "repo": "ParadevAI/Paradev",
+      "license": "MIT",
+      "stars": 17655,
+      "language": "TypeScript",
+      "created": "2025-10-21",
+      "updated": "2026-12-23",
+      "forks": 1603,
+      "open_issues": 1459,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1356790,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとWindows版は未提供で、Linux版は実験的。worktreeはプロセスを隔離せず、マージ時には変更が競合する可能性がある。自動化とリモートアクセスにはProプランが必要。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2134025999289643196"
+      ],
+      "fetched_at": "2026-12-23T08:12:18.021427+00:00",
+      "path": "entries/coding-agent/paradevai-paradev.md",
+      "summary": "Claude Code、CodexなどのCLIエージェントを並列に起動する。各タスクにGit worktree、ブランチ、ターミナルを割り当てる。差分レビュー、PR確認、ブラウザでのプレビューにも対応するとREADMEは説明している。"
     },
     {
       "name": "Plannotator",
@@ -84354,6 +84402,37 @@
       "fetched_at": "2026-12-13T00:25:12.332448+00:00",
       "path": "entries/image-gen/openvisionbanana-openvisionbanana.md",
       "summary": "公式READMEによると、FLUX.2 [klein]を微調整したモデルで、プロンプトによりセマンティック・インスタンス・参照セグメンテーション、深度・表面法線推定、画像編集、テキストからの画像生成を行います。READMEはベンチマーク上の性能も報告していますが、ここでは著者らの報告として扱います。"
+    },
+    {
+      "name": "Still2Rig PSD",
+      "genre": "image-gen",
+      "url": "https://github.com/shinshin86/still2rig-psd",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "v0.1 alpha。単一の中立表情画像から実用的な閉眼・口差分を安定して得られるとは限らない。Codex経由では画像と切り抜きを外部の画像生成へ送信する承認が必要。",
+      "repo": "shinshin86/still2rig-psd",
+      "stars": 215,
+      "forks": 20,
+      "open_issues": 0,
+      "size_kb": 3199,
+      "language": "JavaScript",
+      "created": "2026-08-29",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 34,
+      "commits_90d": 98,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2122823350229835892"
+      ],
+      "fetched_at": "2026-12-23T08:05:25.379153+00:00",
+      "path": "entries/image-gen/shinshin86-still2rig-psd.md",
+      "summary": "See-throughまたはCodex画像生成を使い、キャラクター画像をレイヤー付きPSDに組み立てる。READMEによると、内蔵WebUIでまばたき、口、髪、全身の動きや位置・拡大を確認できる。正面のバストアップ画像が適しており、生成部分の境界にずれが残る場合がある。"
     },
     {
       "name": "Pixel Barista",
@@ -115153,6 +115232,35 @@
       "summary": "Tailwind CSS向けのコンポーネントライブラリ。公式サイトとREADMEからコンポーネント一覧および導入手順を参照できる。"
     },
     {
+      "name": "PHP Interpreter",
+      "genre": "other",
+      "url": "https://github.com/php/php-src",
+      "repo": "php/php-src",
+      "stars": 42051,
+      "forks": 8582,
+      "open_issues": 2528,
+      "size_kb": 703949,
+      "language": "C",
+      "created": "2011-06-16",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2134027170280353971"
+      ],
+      "fetched_at": "2026-12-23T08:08:45.759167+00:00",
+      "path": "entries/other/php-php-src.md",
+      "summary": "PHPインタプリタの実装を調査し、ソースからビルドしてテストを実行できる。READMEには開発用ビルドとテスト対象の指定方法が記載されている。"
+    },
+    {
       "name": "Postiz",
       "genre": "other",
       "url": "https://github.com/gitroomhq/postiz-app",
@@ -132338,6 +132446,37 @@
       "fetched_at": "2026-12-21T23:03:40.362279+00:00",
       "path": "entries/other/nv-tlabs-3dgrut.md",
       "summary": "公式READMEによると、このリポジトリは3D Gaussian Ray Tracing（3DGRT）と3D Gaussian Unscented Transform（3DGUT）の公式実装を提供する。3DGRTはボリュームGaussian粒子をレイトレーシングし、rolling shutterなど時間依存の歪んだカメ"
+    },
+    {
+      "name": "Awesome Telegram",
+      "genre": "other",
+      "url": "https://github.com/TGrpg/awesome-telegram",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は第三者クライアントや開発ツールを集約するリポジトリと説明するが、READMEが明示する収録対象は公開チャンネル・グループ・ボット。 投稿は第三者クライアントや開発ツールの合集と説明しているが、READMEは公開チャンネル・グループ・ボットの一覧と説明する。件数はREADME冒頭と内訳で一致しないため掲載総数は確定できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "TGrpg/awesome-telegram",
+      "stars": 2525,
+      "forks": 195,
+      "open_issues": 46,
+      "size_kb": 2984,
+      "language": "JavaScript",
+      "created": "2026-09-19",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 30,
+      "commits_90d": 94,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Manorgw/status/2134017103925522927"
+      ],
+      "fetched_at": "2026-12-23T08:10:33.292114+00:00",
+      "path": "entries/other/tgrpg-awesome-telegram.md",
+      "summary": "Telegramの公開チャンネル、グループ、ボットを人気順・最近追加・カテゴリ別に探し、TGboxの詳細ページを参照できる。"
     },
     {
       "name": "Astral 3D Editor",
@@ -152217,6 +152356,35 @@
       "summary": "READMEでは、XまたはInstagramのハンドルを入力すると、有料の読み取り結果をもとにSafe／Caution／Riskyと理由・根拠投稿を返すと説明されている。Xは6種類の読み取り、Instagramは5種類と、投稿ショートコードがある場合のコメント読み取りを記載。Facebookはcoming soonで、"
     },
     {
+      "name": "Pixel Art Cast Shadow Lab",
+      "genre": "other",
+      "url": "https://github.com/kumi0708/pixel-art-cast-shadow-lab",
+      "repo": "kumi0708/pixel-art-cast-shadow-lab",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 574,
+      "language": "JavaScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2134015850046709902"
+      ],
+      "fetched_at": "2026-12-23T08:10:34.852460+00:00",
+      "path": "entries/other/kumi0708-pixel-art-cast-shadow-lab.md",
+      "summary": "作者の説明によれば、スプライトの現フレームをせん断・圧縮して地面に投影し、歩行やスライムの変形に影を追従させる。時刻、影色、合成方法、解像度を切り替え、乗算と黒の半透明重ね合わせなどを比較できる。"
+    },
+    {
       "name": "Subgraph Navigator",
       "genre": "other",
       "url": "https://github.com/pixelpainter/comfyui-SubgraphNavigator",
@@ -166250,6 +166418,28 @@
       ],
       "fetched_at": "2026-12-21T07:32:04.076776+00:00",
       "path": "articles/2024-06-18-author-meta-has-created-a-way-to-watermark-ai-generated-speech.md"
+    },
+    {
+      "name": "Mithi Tiny",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/Oomni/mithi-tiny",
+      "model": "Oomni/mithi-tiny",
+      "license": "apache-2.0",
+      "downloads": 1106,
+      "likes": 14,
+      "created": "2026-11-28",
+      "updated": "2026-11-29",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/harsh_sing92487/status/2134016246492573866"
+      ],
+      "fetched_at": "2026-12-23T08:12:36Z",
+      "path": "models/tts-audio/oomni-mithi-tiny.md",
+      "summary": "テキストから24 kHzのモノラル音声を生成する小型TTSモデル。SatvikとCharviの2音声を選択できる。作者によると13.2Mパラメータで、圧縮済み重みは9.9 MB。投稿にある18M版は本リポジトリでは確認できない。自然さや発音には制約があり、作者は公開済みの自動評価・人間による聴取評価がないと説明している"
     },
     {
       "name": "Mithi v1 Flash",
