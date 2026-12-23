@@ -1,5 +1,5 @@
 {
-  "count": 6184,
+  "count": 6197,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -32823,6 +32823,24 @@
       "path": "articles/2026-10-29-author-cloudflare-agents-sdk-agent-skills.md"
     },
     {
+      "name": "Cloudflare Containers：デフォルトの単一インスタンス上限を倍増",
+      "genre": "article",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-17-double-default-instance-limits/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金や無料枠の扱いはこの更新記事に記載がなく、アカウントのプランごとの条件は確認できていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135337513124589947"
+      ],
+      "fetched_at": "2026-12-23T01:38:05.973342+00:00",
+      "path": "articles/2026-12-17-author-cloudflare-containers.md"
+    },
+    {
       "name": "Cloudflare Radar 2026 年度回顾",
       "genre": "article",
       "url": "https://radar.cloudflare.com/zh-cn/year-in-review/2026",
@@ -38196,6 +38214,24 @@
       "path": "articles/2026-12-17-author-lovable.md"
     },
     {
+      "name": "Lovableのモバイルアプリ作成向け最大20クレジット無料特典の条件",
+      "genre": "article",
+      "url": "https://docs.lovable.dev/promotions/mobile-app-promo-december",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "この特典は2026-12-17 15:00 CETから2026-12-31 23:59 CETまでの期間限定。Lovable公式文書に記載された条件であり、個別アカウントでの適用や実用上の結果は確認していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135331251909538236"
+      ],
+      "fetched_at": "2026-12-23T01:38:27.312851+00:00",
+      "path": "articles/2026-12-17-author-lovable-20.md"
+    },
+    {
       "name": "Lovable公式変更履歴｜企業ドメインのSSO必須化とHolded連携",
       "genre": "article",
       "url": "https://docs.lovable.dev/changelog",
@@ -39061,6 +39097,24 @@
       ],
       "fetched_at": "2026-12-13T21:19:21.621964+00:00",
       "path": "articles/2026-11-10-author-minimax-h3-character-swap-preprocessor-map-fro-0.99.md"
+    },
+    {
+      "name": "MiniMax H3 Imageをncnn-vulkanで実行する手順と仕様",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/11/17/genai-lab-103-h3image-ncnn-vulkan-minimax-h3-image-without-cuda-pytorch-python-single-executable-amd-radeon-rx-9060-xt-4-57s-per-step-intel-mac-cpu-10-reference-images-94gb-weights-vram-1gb-streaming/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の著者は実機で動作確認していないと記載。速度値はREADME由来の作者計測であり、この記事で独立に再現・検証された結果ではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2122682055209504873"
+      ],
+      "fetched_at": "2026-12-23T01:43:13.937461+00:00",
+      "path": "articles/2026-11-17-author-minimax-h3-image-ncnn-vulkan.md"
     },
     {
       "name": "MiniMax H3-Image: Bringing 4K Image Generation into the 10-Second Era",
@@ -44373,6 +44427,24 @@
       "path": "articles/2026-11-15-author-understanding-positional-embeddings-in-modern-llms.md"
     },
     {
+      "name": "Unfolding Robotics: The Open-Source Recipe for Teaching a Robot to Fold Your Clothes",
+      "genre": "article",
+      "url": "https://huggingface.co/blog/lerobot/robot-folding",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順は実用性・再現性を独立確認していない。成功率は記事著者による20回の実機試行（各レベル10回）の報告で、著者も試行数による統計的不確実性を記載している。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135325322879103480"
+      ],
+      "fetched_at": "2026-12-23T01:38:50.962008+00:00",
+      "path": "articles/2026-12-21-author-unfolding-robotics-the-open-source-recipe-for-teaching-a-robot-to-fold-your-clot.md"
+    },
+    {
       "name": "Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents",
       "genre": "article",
       "url": "https://arxiv.org/html/2612.22483v1",
@@ -44547,6 +44619,24 @@
       "path": "articles/2026-11-04-author-using-chatgpt-at-work-your-boss-may-trust-you-less-new-study-finds.md"
     },
     {
+      "name": "Using decision models with A2UI",
+      "genre": "article",
+      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "93.8%の通過率、入力トークン12分の1、JevとGemini Decision 2の中央値などは記事著者が記載したテスト結果で、独立検証や再現条件の詳細はこの記事だけでは確認できない。実用環境での効果・再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135340423233343977"
+      ],
+      "fetched_at": "2026-12-23T01:42:55.309821+00:00",
+      "path": "articles/2026-12-21-author-using-decision-models-with-a2ui.md"
+    },
+    {
       "name": "Using voltage glitching to unleash the A100 in my mining card",
       "genre": "article",
       "url": "https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/",
@@ -44701,6 +44791,22 @@
       ],
       "fetched_at": "2026-12-22T08:33:12.518991+00:00",
       "path": "articles/2026-12-21-author-vercel-cli-vercel-httpstat.md"
+    },
+    {
+      "name": "Vercel Schedules Python SDKの公開ベータと静的・動的スケジュールの設定例",
+      "genre": "article",
+      "url": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135322307245527222"
+      ],
+      "fetched_at": "2026-12-23T01:39:12.984752+00:00",
+      "path": "articles/2026-12-21-author-vercel-schedules-python-sdk.md"
     },
     {
       "name": "Vercel Schedules is now in public beta",
@@ -44898,6 +45004,24 @@
       ],
       "fetched_at": "2026-12-22T04:16:09.479956+00:00",
       "path": "articles/2026-12-18-author-websfm-photogrammetry-in-a-browser-tab.md"
+    },
+    {
+      "name": "Webアプリにすぐ組み込める小さな音声認識モデルを作りました！",
+      "genre": "article",
+      "url": "https://nyosegawa.com/posts/chibi-asr/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と性能値は記事中の著者による説明・報告であり、こちらでは実機での動作や再現性を確認していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135338934725136466"
+      ],
+      "fetched_at": "2026-12-23T01:43:20.907361+00:00",
+      "path": "articles/2026-12-21-author-web.md"
     },
     {
       "name": "Weight-Space Programming Doesn’t Need Transformers",
@@ -64923,6 +65047,37 @@
       "fetched_at": "2026-12-22T21:37:35.359250+00:00",
       "path": "entries/coding-agent/mantou132-browser4agent.md",
       "summary": "Chrome、Edge、Firefoxの既存タブやログイン済みセッションを、MCPまたはCLI Skill経由でAI Agentから利用するブラウザー拡張機能とNative Host。ページ内容、Cookie、localStorage、エラー、スクリーンショットの取得や、タブ上でのスクリプト実行、Chromium CD"
+    },
+    {
+      "name": "Agents Pixel Dungeon",
+      "genre": "coding-agent",
+      "url": "https://github.com/JoseValencia125/agents-pixel-dungeon",
+      "repo": "JoseValencia125/agents-pixel-dungeon",
+      "license": "MIT",
+      "stars": 52,
+      "language": "Rust",
+      "created": "2026-10-09",
+      "updated": "2026-12-18",
+      "forks": 8,
+      "open_issues": 2,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 48140,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "自然言語の対応範囲はREADMEで確認できず不明。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122683679323693357"
+      ],
+      "fetched_at": "2026-12-23T01:39:25.795447+00:00",
+      "path": "entries/coding-agent/josevalencia125-agents-pixel-dungeon.md",
+      "summary": "Herdr上で動作するコーディングエージェントを、macOS・Linux・Windowsのメニューバーまたはシステムトレイから確認するネイティブアプリ。エージェントの状態を部屋の表示で示し、チャットへの返信、許可要求の承認・拒否、新しいエージェントの起動ができる。通知、統合ターミナル、変更ファイルと差分の表示、ブランチ"
     },
     {
       "name": "pi-background-tasks",
@@ -85256,6 +85411,37 @@
       "summary": "公式READMEによると、80年代に着想を得た約500種（増加中）のアイコンを提供し、各アイコンに「Pop!」と「Print」の2種類のバリエーションがあります。TypeScript・SVG向けの「pepicons」パッケージと、Vue 3向けの「@pepicons/vue」パッケージが案内されています。"
     },
     {
+      "name": "Pixel Flags",
+      "genre": "link-asset",
+      "url": "https://github.com/igor-couto/pixel-flags",
+      "repo": "igor-couto/pixel-flags",
+      "license": "unknown",
+      "stars": 39,
+      "language": "unknown",
+      "created": "2021-03-31",
+      "updated": "2026-11-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 1053,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得した情報から確認できない。READMEは形式間でPNGの寸法・色・透明度を損失なく保持すると説明しているが、独立検証はしていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122691234250526929"
+      ],
+      "fetched_at": "2026-12-23T01:48:56.336447+00:00",
+      "path": "entries/link-asset/igor-couto-pixel-flags.md",
+      "summary": "READMEによると、15×10ピクセルの国旗アイコン204種をPNG、WebP、AVIFで利用でき、30×20、45×30、60×40、75×50のサイズも提供される。READMEはWebP・AVIFがPNGの寸法、色、透明度を損失なく保持すると説明している。"
+    },
+    {
       "name": "PBR Surface Library",
       "genre": "link-asset",
       "url": "https://github.com/corysimmons/pbr",
@@ -98629,6 +98815,37 @@
       "fetched_at": "2026-12-22T17:28:15.033443+00:00",
       "path": "entries/model-serving/omnijev-onejev.md",
       "summary": "公式READMEは、Qwenを基盤とするマルチモーダルSystem One決策モデルと説明しています。スクリーンショット、写真、動画、テキストについて型付きの質問に回答し、確率などの構造化結果を返すとしています。利用可能なモデルサイズとして0.8B、4B、9B、27Bを挙げています。これらは配布元の説明です。"
+    },
+    {
+      "name": "Tokedex",
+      "genre": "model-serving",
+      "url": "https://github.com/ArtificialAnalysis/Tokedex",
+      "repo": "ArtificialAnalysis/Tokedex",
+      "license": "MIT",
+      "stars": 323,
+      "language": "TypeScript",
+      "created": "2026-12-02",
+      "updated": "2026-12-22",
+      "forks": 15,
+      "open_issues": 2,
+      "commits_30d": 38,
+      "commit_cadence": "daily",
+      "commits_90d": 38,
+      "size_kb": 31689,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、投稿にある v0.1.13 の版情報、内蔵ルーターの3モード、複数ターンでのキャッシュ維持と最大3回の再試行、フォールバック時のレスポンスヘッダー名を確認できない。これらの仕様は未確認。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/OLDPANN/status/2135338179846922719"
+      ],
+      "fetched_at": "2026-12-23T01:38:27.310204+00:00",
+      "path": "entries/model-serving/artificialanalysis-tokedex.md",
+      "summary": "Artificial Analysisのベンチマーク指標を使ったモデル選択、OpenAI Chat Completions・ResponsesとAnthropic Messages APIに対応するゲートウェイ、リクエストの追跡、支出予算・アラート、APIキーのスコープ設定、SSO、ワークスペース管理、再試行とフォール"
     },
     {
       "name": "chonk.cpp",
@@ -148457,6 +148674,28 @@
       "summary": "Markdownファイルを中心に、日次ノート、受信箱、原子的ノート、マップ、決定記録、任意の人間関係・プロジェクト管理を行うための構成を提供する。READMEによると、Obsidianの設定、テンプレート、Basesビュー、Claude Code向けスキルも含む。"
     },
     {
+      "name": "chibi-asr",
+      "genre": "other",
+      "url": "https://huggingface.co/simulacra-inc/chibi-asr",
+      "model": "simulacra-inc/chibi-asr",
+      "license": "apache-2.0",
+      "downloads": 2724,
+      "likes": 4,
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135338961577062795"
+      ],
+      "fetched_at": "2026-12-23T01:43:06.015945+00:00",
+      "path": "models/other/simulacra-inc-chibi-asr.md",
+      "summary": "公式READMEによると、16 kHz音声から漢字かな交じりの表示テキストとカタカナの読みを出力する日本語音声認識モデル。発話中は0.64秒ごとに途中のテキストを出力し、発話後に全体を再認識して確定する。ブラウザ用int8重みは30.0 MB、WebAssemblyメモリは61.3 MBと記載されている。精度・速度の数"
+    },
+    {
       "name": "gemma-3-270m-it-heretic",
       "genre": "other",
       "url": "https://huggingface.co/AJ-Gonzalez/gemma-3-270m-it-heretic",
@@ -169460,6 +169699,37 @@
       "summary": "Claude Code向けに61の動画制作スキルを収録。作者によると、解説動画や縦型リールをHTML、SVG、three.jsで制作し、音声、音楽、QAレポートを生成できる。"
     },
     {
+      "name": "Studio5090",
+      "genre": "video-gen",
+      "url": "https://github.com/Studio5090/ComfyUI-Studio5090-Utils",
+      "repo": "Studio5090/ComfyUI-Studio5090-Utils",
+      "license": "MIT",
+      "stars": 8,
+      "language": "JavaScript",
+      "created": "2026-11-13",
+      "updated": "2026-12-18",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 1237,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2122683676169589160"
+      ],
+      "fetched_at": "2026-12-23T01:43:32.466641+00:00",
+      "path": "entries/video-gen/studio5090-comfyui-studio5090-utils.md",
+      "summary": "READMEでは、ComfyUI上でCasting・Create・RENDERの3系統のワークフローを提供すると説明されています。Castingはキャラクター、声、アクセント、カメラ上のオーディション、CreateはFLUX.2やQwenを使った画像・キャラクターシート・複数角度の作成、RENDERは画像や音声からLT"
+    },
+    {
       "name": "remotion-ffmpeg-skill",
       "genre": "video-gen",
       "url": "https://github.com/kajisho5/remotion-ffmpeg-skill",
@@ -169704,6 +169974,37 @@
       "fetched_at": "2026-12-22T14:59:23.517963+00:00",
       "path": "entries/video-gen/neron5480-cell-neron43.md",
       "summary": "作者によると、H3 Full Pipelineは画像とアイデアからローカルLLMでプロンプトを作成し、MiniMax H3で音声付き動画を生成、Clarityで補正してMP4にまとめる。H3 Fastはプロンプトと任意の画像から動画を生成する。Neron Image — Krea 2は画像生成・編集とFlux Fill"
+    },
+    {
+      "name": "Pepe-School-Land Video to Grease Pencil",
+      "genre": "video-gen",
+      "url": "https://github.com/PepeSchoolLand/video-to-grease-pencil",
+      "repo": "PepeSchoolLand/video-to-grease-pencil",
+      "license": "GPL-3.0",
+      "stars": 5,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 54165,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135321324868497522"
+      ],
+      "fetched_at": "2026-12-23T01:43:48.795646+00:00",
+      "path": "entries/video-gen/pepeschoolland-video-to-grease-pencil.md",
+      "summary": "動画、画像シーケンス、静止画を、編集可能なGrease Pencil描画へ変換するBlenderアドオン。線と塗りを別レイヤーにし、点の編集、スカルプト、マテリアル変更による再着色ができるとREADMEは説明している。処理はローカルで行い、AI・アカウント・アップロードは不要とされる。"
     },
     {
       "name": "Tela Generation Console",
