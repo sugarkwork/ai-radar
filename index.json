@@ -1,5 +1,5 @@
 {
-  "count": 6327,
+  "count": 6333,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -45864,6 +45864,24 @@
       ],
       "fetched_at": "2026-12-09T03:49:33.739386+00:00",
       "path": "articles/2026-12-09-author-unsloth-qwen4-35b-a3b-mtp.md"
+    },
+    {
+      "name": "UnslothのQwen4ファインチューニングガイド",
+      "genre": "article",
+      "url": "https://unsloth.ai/docs/models/qwen4/train",
+      "published": "2026-12-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "8GB VRAMでの学習、速度・VRAM削減、精度に関する記述はUnslothの説明・ベンチマークであり、独立した動作確認ではない。記事内の比較は40ステップ、RTX PRO 6000 96GB等の記載条件に限られる。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134058781114085775"
+      ],
+      "fetched_at": "2026-12-23T04:19:17.953545+00:00",
+      "path": "articles/2026-12-04-author-unsloth-qwen4.md"
     },
     {
       "name": "Upcoming deprecation of selected GitHub Copilot models in December",
@@ -125680,6 +125698,37 @@
       "summary": "SwiftUIの画面遷移エフェクトと、値の変更時に視覚・触覚効果を起こすChange Effectsを提供する。READMEには、スプレー、ハプティックフィードバック、ジャンプ、ピング、ライズ、シェイク、シャイン、スピンなどが記載されている。"
     },
     {
+      "name": "FLAML",
+      "genre": "other",
+      "url": "https://github.com/microsoft/FLAML",
+      "repo": "microsoft/FLAML",
+      "stars": 4443,
+      "forks": 608,
+      "open_issues": 223,
+      "size_kb": 280640,
+      "language": "Jupyter Notebook",
+      "created": "2020-08-20",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 31,
+      "commits_90d": 63,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135163854695055577"
+      ],
+      "fetched_at": "2026-12-23T04:09:05.631387+00:00",
+      "path": "entries/other/microsoft-flaml.md",
+      "summary": "公式READMEでは、機械学習・AIワークフローの自動化、モデル選択、ハイパーパラメーター最適化を行う軽量Pythonライブラリと説明されています。分類・回帰のモデル探索や、ユーザー定義関数のチューニング例が掲載されています。"
+    },
+    {
       "name": "Homedroid",
       "genre": "other",
       "url": "https://github.com/sudiptacmd/homedroid",
@@ -158330,6 +158379,22 @@
       "summary": "作者の説明では、約253Mパラメータの言語モデルが、ディスク上の知識パックを検索し、取得した文章を根拠に回答・引用する設計。知識パックを差し替えて回答対象を変更できるとしている。公式モデルページの評価表では、298問の環境内評価でLSLM-1は70%、単体では0%。パック内の値を変更した場合に変更後の値を回答した割合は"
     },
     {
+      "name": "Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)",
+      "genre": "rag",
+      "url": "https://arxiv.org/abs/2612.33421",
+      "published": "2026-12-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/UFCS/status/2135411086748701089"
+      ],
+      "fetched_at": "2026-12-23T04:15:06.103386+00:00",
+      "path": "articles/2026-12-20-author-large-scale-unified-integration-and-structural-archive-of-solid-state-electrolyt.md"
+    },
+    {
       "type": "model",
       "model": "openbmb/MiniCPM-V-4.7-1B",
       "name": "MiniCPM-V 4.7（1B・オンデバイス VLM）",
@@ -158451,6 +158516,37 @@
       ],
       "fetched_at": "2026-12-04T11:34:49.425590+00:00",
       "path": "articles/2026-10-15-author-sag2-embedding-free-multi-hop-retrieval-with-bm25-and-decision-models.md"
+    },
+    {
+      "name": "SSE Conductivity Dataset & Pipeline",
+      "genre": "rag",
+      "url": "https://github.com/Iwakirito/sse-conductivity-pipeline",
+      "repo": "Iwakirito/sse-conductivity-pipeline",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 8262,
+      "language": "Python",
+      "created": "2026-10-09",
+      "updated": "2026-10-09",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/UFCS/status/2135411086748701089"
+      ],
+      "fetched_at": "2026-12-23T04:15:26.683844+00:00",
+      "path": "entries/rag/iwakirito-sse-conductivity-pipeline.md",
+      "summary": "READMEによると、OBELiX、Liverpool Ionics、Shon et al. (2023) のデータを統合し、固体電解質のイオン伝導率測定値をMaterials Projectの識別子に紐付けるデータセットとパイプラインを提供します。README記載の集計は3,106件の測定値、303件のMateria"
     },
     {
       "name": "Second Brain Kit",
@@ -171581,6 +171677,37 @@
       "summary": "動画生成や画像生成で参照素材を条件として使う際、動画コーデックによる冗長な条件トークンの削減と、保持したトークンを使ったLoRA蒸留を行う手法。READMEはMiniMax-H3 Ref2VAで平均70%の条件トークンを削減し、画質をほぼ維持しながらdenoisingが1.9倍、条件数の多い場合は最大8.4倍高速と説明"
     },
     {
+      "name": "ReDiverse",
+      "genre": "video-gen",
+      "url": "https://github.com/H-furkan/rediverse",
+      "repo": "H-furkan/rediverse",
+      "stars": 66,
+      "forks": 9,
+      "open_issues": 0,
+      "size_kb": 76445,
+      "language": "Python",
+      "created": "2026-10-11",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 8,
+      "commits_90d": 34,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2122738284677706111"
+      ],
+      "fetched_at": "2026-12-23T04:17:30.911671+00:00",
+      "path": "entries/video-gen/h-furkan-rediverse.md",
+      "summary": "公式READMEは、少数ステップに蒸留した画像・動画生成モデルで低下するseed間の出力多様性を補うReDiverseを説明しています。ReDiverse-FTはLoRAを短時間fine-tuneし、ReDiverse-TFは学習なしで推論時に活性化を誘導する方式です。README掲載の評価では、SDXL、SD3、Wa"
+    },
+    {
       "name": "VidDub",
       "genre": "video-gen",
       "url": "https://github.com/LAW1223/VidDub",
@@ -174452,6 +174579,24 @@
       "fetched_at": "2026-12-15T07:04:49.805530+00:00",
       "path": "models/video-gen/lvladikov-ltx-2.5-stage1-distill-2step-lora.md",
       "summary": "LTX-2.5 distilledのStage 1に適用し、テキストからの動画生成・画像からの動画生成で映像と音声を含む初段を8ステップから2ステップにするLoRA。Stage 1専用で、refinerには適用しない。配布者は実験的で、素早いプレビュー向けと説明している。"
+    },
+    {
+      "name": "LightX2VのMiniMax H3動画編集：動きの転写・人物差し替え手順",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/17/genai-lab-218-lightx2v-minimax-h3-video-editing-dec-16-motion-transfer-animate-character-replacement-replace-fl2va-ref2va-hybrid-int8-pika-flex-1-0-character-swap-v1-5-six-lcm-steps-124-frame-windows/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の著者は未実測と明記。記事中で参照するLightX2V README・設定JSON・skillの内容はこの記事経由の説明であり、本登録では別資料との照合をしていない。速度、VRAM要件、対象GPUでの実用性・再現性は記事に数値がなく未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134049882034077796"
+      ],
+      "fetched_at": "2026-12-23T04:18:28.436817+00:00",
+      "path": "articles/2026-12-17-author-lightx2v-minimax-h3.md"
     },
     {
       "name": "LongCat-Video-Avatar-1.6",
