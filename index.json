@@ -1,5 +1,5 @@
 {
-  "count": 6359,
+  "count": 6365,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19031,6 +19031,37 @@
       "fetched_at": "2026-12-23T03:18:40.101232+00:00",
       "path": "entries/agent-framework/ethanplusai-sellbird.md",
       "summary": "公式READMEの説明では、企業の探索、企業サイト上の購買シグナル確認、意思決定者の探索、メールアドレスの確認、個別メールの作成・送信、返信対応を行うアウトリーチ用パイプライン。確認後に止めて、sellbird exportでCSVを書き出す使い方も説明されている。Claude Code、Claude desktop、"
+    },
+    {
+      "name": "Ekko Studio",
+      "genre": "agent-framework",
+      "url": "https://github.com/EKKOLearnAI/ekko-studio",
+      "repo": "EKKOLearnAI/ekko-studio",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEではライセンスの種類を確認できません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 12066,
+      "forks": 1492,
+      "open_issues": 644,
+      "size_kb": 239318,
+      "language": "TypeScript",
+      "created": "2026-04-11",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2135586249020694801"
+      ],
+      "fetched_at": "2026-12-23T05:32:12.692487+00:00",
+      "path": "entries/agent-framework/ekkolearnai-ekko-studio.md",
+      "summary": "公式READMEによると、Ekko Agent、Hermes Agent、Claude Code、Codexなどを接続し、チャット、グループチャット、ビジュアルワークフローで利用できます。共有チャット、ファイル、音声、メディア、ログ、利用状況などのワークスペース機能も記載されています。投稿者は「ローカル優先の多Agen"
     },
     {
       "name": "Paid Ads (formerly Claude Ads)",
@@ -39079,6 +39110,24 @@
       ],
       "fetched_at": "2026-11-16T08:18:32.315740+00:00",
       "path": "articles/2026-11-13-author-langchain-3-c-30.md"
+    },
+    {
+      "name": "Laptop-sized open models match frontier 11 months later",
+      "genre": "article",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事には著者側の単一タスク実行結果が記載されているが、独立した再現確認はしていない。実用性や再現性は利用環境・タスクに依存し、記事の測定値も他の作業一般を代表しない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135536125607608611"
+      ],
+      "fetched_at": "2026-12-23T05:28:42.637444+00:00",
+      "path": "articles/2026-12-22-author-laptop-sized-open-models-match-frontier-11-months-later.md"
     },
     {
       "name": "Large Language Continuous Diffusion Models",
@@ -64016,6 +64065,37 @@
       "summary": "公式READMEはNovaをAIエンジニアリングワークスペースと説明し、コーディングエージェントCLI、リポジトリの調査・変更、差分やプルリクエストのレビュー、接続アプリの利用を挙げている。機能の説明はREADME記載に基づき、独立した評価ではない。"
     },
     {
+      "name": "Susuki",
+      "genre": "coding-agent",
+      "url": "https://github.com/Baylel-Games/susuki",
+      "repo": "Baylel-Games/susuki",
+      "license": "MIT",
+      "stars": 258,
+      "language": "Rust",
+      "created": "2026-12-13",
+      "updated": "2026-12-22",
+      "forks": 22,
+      "open_issues": 2,
+      "commits_30d": 92,
+      "commit_cadence": "daily",
+      "commits_90d": 92,
+      "size_kb": 296842,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとプロトタイプで、動作確認環境はデスクトップGPU 1台とWindows上のChrome・Edgeです。対応自然言語はREADMEで確認できず不明です。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135420112140488742"
+      ],
+      "fetched_at": "2026-12-23T05:31:27.571088+00:00",
+      "path": "entries/coding-agent/baylel-games-susuki.md",
+      "summary": "公式READMEによると、SusukiはWebGPUでピクセルアートゲームを描画するRust製エンジンです。ブラウザーとデスクトップで同じコードを実行でき、カメラ、照明、天候、衝突、JSON形式のレベル、UI、入力、サウンドなどを備えます。スターターゲームや機能サンプルも同梱されています。"
+    },
+    {
       "name": "AI Second Brain",
       "genre": "coding-agent",
       "url": "https://github.com/charlie947/ai-second-brain",
@@ -77946,6 +78026,37 @@
       "fetched_at": "2026-12-22T05:46:27.985075+00:00",
       "path": "entries/finance-quant/fedspendingtransparency-usaspending-api.md",
       "summary": "USAspending.govが連邦支出データを取得するために利用するAPI。READMEは、DATA Actの一環として公開される連邦支出データを扱うと説明している。"
+    },
+    {
+      "name": "Everything Claude Trading",
+      "genre": "finance-quant",
+      "url": "https://github.com/brainbytes-dev/everything-claude-trading",
+      "repo": "brainbytes-dev/everything-claude-trading",
+      "license": "MIT",
+      "stars": 424,
+      "language": "JavaScript",
+      "created": "2026-03-14",
+      "updated": "2026-03-14",
+      "forks": 86,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 545,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはバックテストやリスク評価などの機能を説明していますが、実績・予測精度・取引結果を裏付ける検証条件や結果は提示された範囲で確認できません。実運用での有効性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122778046310793490"
+      ],
+      "fetched_at": "2026-12-23T05:28:36.837934+00:00",
+      "path": "entries/finance-quant/brainbytes-dev-everything-claude-trading.md",
+      "summary": "公式READMEは、Claude Code向けに18の専門エージェント、82のドメインスキル、20のコマンドをまとめ、戦略の発想からバックテスト、リスク確認、デプロイまでを支援すると説明しています。例として、戦略設計、バックテスト、ポートフォリオリスク評価、オプション構造の価格付け、暗号資産分析を挙げています。これはR"
     },
     {
       "name": "Coinbase Advanced API Python SDK",
@@ -106062,6 +106173,24 @@
       "fetched_at": "2026-12-19T21:11:45Z",
       "path": "models/model-serving/6block-glm-5.3-flash-gguf.md",
       "summary": "GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。"
+    },
+    {
+      "name": "AMD MI355X上のDeepSeek推論を高速化するTraffic-tuned Speculators",
+      "genre": "model-serving",
+      "url": "https://x.com/i/article/2122759644397674496",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "1,129 output tokens/s（P90）は著者による報告で、独立検証されていない。対象構成は4基のMI355Xとlong-context agentic workloadであり、別のトラフィックや構成で同じ性能が得られることは確認できない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Av1dlive/status/2122785052019106278"
+      ],
+      "fetched_at": "2026-12-23T05:23:41.976142+00:00",
+      "path": "articles/2026-11-17-author-amd-mi355x-deepseek-traffic-tuned-speculators.md"
     },
     {
       "name": "ARC-1.0",
@@ -170424,6 +170553,37 @@
       "fetched_at": "2026-12-16T16:46:34.012237+00:00",
       "path": "entries/video-gen/opensensenova-sensenova-realita.md",
       "summary": "公式READMEでは、参照画像とグローバルプロンプトでキャラクター・場面を設定し、音声またはテキストを用いて音声と映像を連続チャンクで生成するデジタルヒューマンモデルとして説明されている。区間ごとのモーションプロンプトは17フレーム（24 fpsで約0.71秒）ごとに更新できるとされる。作者は、キャラクターを開始時に設"
+    },
+    {
+      "name": "LynnReal",
+      "genre": "video-gen",
+      "url": "https://github.com/LynnReal-AI/LynnReal",
+      "repo": "LynnReal-AI/LynnReal",
+      "license": "unknown",
+      "stars": 427,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-12-19",
+      "forks": 6,
+      "open_issues": 4,
+      "commits_30d": 61,
+      "commit_cadence": "daily",
+      "commits_90d": 61,
+      "size_kb": 401523,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「Fast版がH200 1台で540p・18 FPS」という性能値は、添付されたREADMEの確認範囲では裏付けられない。作者の投稿上の主張として扱い、独立した実測や実用・再現性の確認済みとはしない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2122777542964789598"
+      ],
+      "fetched_at": "2026-12-23T05:31:16.282090+00:00",
+      "path": "entries/video-gen/lynnreal-ai-lynnreal.md",
+      "summary": "LynnReal-Handは、初期画像とテキストで場面を設定し、手の動きとカメラ軌道で物体をつかむ、離す、両手で操作する動きを制御する。READMEには7つの例への案内があり、入力記録とBase/Fastの出力例が掲載されている。"
     },
     {
       "name": "comfyui-SelfLift",
