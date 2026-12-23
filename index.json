@@ -1,5 +1,5 @@
 {
-  "count": 6260,
+  "count": 6280,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6860,6 +6860,37 @@
       "type": "repo",
       "path": "entries/3d-motion/humpalumps-ultra-water.md",
       "summary": "three.js（WebGL2）向けのリアルタイム海レンダラ。FFT による波、岸の砕波、泡、スワッシュ、コースティクス、水中表現、浮力、島のデモシーンをまとめて実装。"
+    },
+    {
+      "name": "Microduck-kissqy",
+      "genre": "3d-motion",
+      "url": "https://github.com/kissqy/Microduck-kissqy",
+      "repo": "kissqy/Microduck-kissqy",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "組み立て、書き込み、校正、歩行などの手順と機能はREADMEに記載された作者の説明で、実用性・再現性は未確認。部品・予算・互換性などの詳細はリンク先の案内を参照。 GitHub APIでライセンスを確認できていません。",
+      "stars": 673,
+      "forks": 120,
+      "open_issues": 18,
+      "size_kb": 495305,
+      "language": "Rust",
+      "created": "2026-10-07",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135545796678545743"
+      ],
+      "fetched_at": "2026-12-23T03:08:45.985380+00:00",
+      "path": "entries/3d-motion/kissqy-microduck-kissqy.md",
+      "summary": "作者のREADMEによると、Pollen Robotics Microduck 0.15.1をベースに、飛特 HD1910サーボ15個とRadxa ZERO 3Wを使う二足歩行ロボットの複製を案内する。システムイメージ、中国語のロボット制御画面、既成ONNX動作モデル、HAT・独立IMU・HUBの基板、STL／3MF印"
     },
     {
       "name": "SC-GS",
@@ -18854,6 +18885,37 @@
       "summary": "LLM・AIエージェント向けの長期記憶を管理するシステムです。READMEでは、単一APIによる記憶の追加・検索・編集・削除、テキスト・画像・ツール履歴・ペルソナの統合記憶、複数の知識ベース管理、非同期取り込み、自然言語での記憶修正を機能として挙げています。Cloud API、セルフホスト、MemOS Cloud Pl"
     },
     {
+      "name": "Sellbird",
+      "genre": "agent-framework",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "repo": "ethanplusai/sellbird",
+      "license": "AGPL-3.0",
+      "stars": 12225,
+      "language": "Python",
+      "created": "2026-03-12",
+      "updated": "2026-12-21",
+      "forks": 2424,
+      "open_issues": 192,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 25680,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文はQuick startの途中で終わっているため、インストールや初期設定の全手順は確認できていない。機能・料金に関する記述はREADMEの説明であり、独立検証はしていない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134063912513425629"
+      ],
+      "fetched_at": "2026-12-23T03:18:40.101232+00:00",
+      "path": "entries/agent-framework/ethanplusai-sellbird.md",
+      "summary": "公式READMEの説明では、企業の探索、企業サイト上の購買シグナル確認、意思決定者の探索、メールアドレスの確認、個別メールの作成・送信、返信対応を行うアウトリーチ用パイプライン。確認後に止めて、sellbird exportでCSVを書き出す使い方も説明されている。Claude Code、Claude desktop、"
+    },
+    {
       "name": "Decepticon",
       "genre": "agent-framework",
       "url": "https://github.com/BitterSecurity/Decepticon",
@@ -21448,6 +21510,37 @@
       "summary": "公式READMEは、LLM、ベクトルストア、ツール／関数などを任意に組み合わせたエージェントをタスクに割り当て、メッセージを交換しながら問題を解くLLMアプリケーション向けフレームワークと説明している。MCPサーバーのツールをLangroidのToolMessageに変換するアダプターも案内されている。"
     },
     {
+      "name": "OpenOutreach",
+      "genre": "agent-framework",
+      "url": "https://github.com/eracle/OpenOutreach",
+      "repo": "eracle/OpenOutreach",
+      "license": "Apache-2.0",
+      "stars": 4112,
+      "language": "Python",
+      "created": "2016-10-07",
+      "updated": "2026-12-21",
+      "forks": 726,
+      "open_issues": 1,
+      "commits_30d": 38,
+      "commit_cadence": "daily",
+      "commits_90d": 92,
+      "size_kb": 15892,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの取得内容が「What You Need」の途中で終わっているため、必要なAPIキーや料金・利用条件の全容は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134063912513425629"
+      ],
+      "fetched_at": "2026-12-23T03:17:37.528178+00:00",
+      "path": "entries/agent-framework/eracle-openoutreach.md",
+      "summary": "公式READMEは、製品と対象市場の説明から見込み客を探索し、ICPに照らした適格性と選定理由を示し、メールを作成・送信するセルフホスト型CLIと説明している。READMEによれば、findは適格リードをCSVで出力し、sendは保存済みリードへメールを送り、statusは設定・ブロック状況・件数を表示する。これらはR"
+    },
+    {
       "name": "OpenAI Agents SDK (JavaScript/TypeScript)",
       "genre": "agent-framework",
       "url": "https://github.com/openai/openai-agents-js",
@@ -23456,6 +23549,37 @@
       "summary": "READMEでは、AIエージェントにウォレットを持たせ、ブロックチェーン上で支払い、商品・サービスの購入、投資戦略、資産のトークン化、金融情報の取得などを行うためのツールキットと説明されている。200以上のツールと複数のチェーン、ウォレット、エージェントフレームワークへの対応を掲げている。"
     },
     {
+      "name": "MuseAI-Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/win4r/MuseAI-Skills",
+      "repo": "win4r/MuseAI-Skills",
+      "license": "unknown",
+      "stars": 1017,
+      "language": "HTML",
+      "created": "2026-09-25",
+      "updated": "2026-12-01",
+      "forks": 290,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 3972,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The README says the snapshot's materials have not been independently authenticated as official and do not represent an official release or endorsement. It also says core programs are mainly Linux x86-64 ELF binaries and that build source, complete host configuration, rootfs, and some runtime resources are absent. License is unknown. GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/0xGky/status/2134069700959056012"
+      ],
+      "fetched_at": "2026-12-23T03:16:17.574489+00:00",
+      "path": "entries/agent-framework/win4r-museai-skills.md",
+      "summary": "READMEは、68個の独立した技能ファイル（加えて4個のシンボリックリンク別名）を含むスナップショットとして説明しています。技能文書には、タスクの振り分け、使うツール、認可と失敗の扱い、成果物の受け入れ確認などのワークフローが記載されています。旅行計画、文書・表計算、メール、カレンダー、ソーシャルネットワークなどの技"
+    },
+    {
       "name": "Pi Agent 原理与实现：从零到一实现一个 AI Agent",
       "genre": "agent-framework",
       "url": "https://github.com/cellinlab/how-pi-agent-works",
@@ -23547,6 +23671,37 @@
       "fetched_at": "2026-12-19T14:16:14.228321+00:00",
       "path": "entries/agent-framework/nousresearch-hermes-official-plugins.md",
       "summary": "READMEでは、Home Assistantプラグインについて、イベントバス上の状態変化への反応、REST API経由のデバイス操作、Home Assistant通知での応答を説明している。また、実験的なClaude Subscription DirectSDKプラグインは、公式Claude Code CLIを介して"
+    },
+    {
+      "name": "Cayu",
+      "genre": "agent-framework",
+      "url": "https://github.com/cayu-dev/cayu",
+      "repo": "cayu-dev/cayu",
+      "license": "Apache-2.0",
+      "stars": 969,
+      "language": "Python",
+      "created": "2026-07-16",
+      "updated": "2026-12-22",
+      "forks": 71,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 148590,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135510486389330420"
+      ],
+      "fetched_at": "2026-12-23T03:09:43.589709+00:00",
+      "path": "entries/agent-framework/cayu-dev-cayu.md",
+      "summary": "公式READMEによると、Cayuは長時間稼働するエージェント向けのPython実行基盤。耐久セッションと復旧、ツール実行前の承認、モデル呼び出しごとの予算上限チェック、タイマーやバックグラウンド処理、複数エージェント連携を提供する。Claude CodeやCodexをアプリケーションのステップとして実行する機能も記載"
     },
     {
       "name": "Hermes Voice",
@@ -23885,6 +24040,37 @@
       "type": "repo",
       "path": "entries/agent-framework/unicodef1wn-grokbot-field-notes.md",
       "summary": "xAI の Grok Bot チームのエンジニア3名が、空のリポジトリから 72 時間のライブ配信で製品を作り切った際の運用知識を配布する。"
+    },
+    {
+      "name": "möbius",
+      "genre": "agent-framework",
+      "url": "https://github.com/citizenhicks/mobius",
+      "repo": "citizenhicks/mobius",
+      "stars": 701,
+      "forks": 11,
+      "open_issues": 1,
+      "size_kb": 50881,
+      "language": "Rust",
+      "created": "2026-07-24",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135476077703422108"
+      ],
+      "fetched_at": "2026-12-23T03:12:00.015781+00:00",
+      "path": "entries/agent-framework/citizenhicks-mobius.md",
+      "summary": "Rust製のエージェント実行環境。コアフレームワーク、セルフホスト型ゲートウェイ、ターミナルクライアント、ネイティブmacOSアプリで構成される。READMEによると、Botのモデル・指示・機能・承認方針、ワークスペースごとのチャットや定期実行を扱える。シェルコマンドはmacOSではSeatbelt、LinuxではBu"
     },
     {
       "name": "Phone Use",
@@ -24513,6 +24699,37 @@
       "fetched_at": "2026-11-27T23:11:26.004915+00:00",
       "path": "entries/agent-framework/dodaios-dodaios.md",
       "summary": "READMEでは、モデルを接続し、音声で操作するデスクトップAIエージェントとして紹介されています。コーディング用途ではClaude CodeまたはCodexなどのコーディングエージェントを別途インストールしてサインインするよう案内しています。"
+    },
+    {
+      "name": "Cotal",
+      "genre": "agent-framework",
+      "url": "https://github.com/Cotal-AI/Cotal",
+      "repo": "Cotal-AI/Cotal",
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "archived": false,
+      "stars": 436,
+      "forks": 58,
+      "open_issues": 576,
+      "size_kb": 766131,
+      "created": "2026-06-02",
+      "updated": "2026-12-23",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135412683948372284"
+      ],
+      "fetched_at": "2026-12-23T03:13:11.604594+00:00",
+      "path": "entries/agent-framework/cotal-ai-cotal.md",
+      "summary": "公式READMEによると、別々のアプリケーションやマシン上のAIエージェント・ソフトウェアサービスを共有スペースにつなぎ、相手の探索、チャンネルへのメッセージ送信、レビュー依頼、サービス呼び出しを行えます。エージェント同士、監督役とワーカー、人の確認を含むワークフローなどの構成を選べます。READMEは実装について、N"
     },
     {
       "name": "jev-job-search",
@@ -29640,6 +29857,24 @@
       ],
       "fetched_at": "2026-12-21T17:52:07.960110+00:00",
       "path": "articles/2026-12-17-author-ai-10x-acceleration-in-2027.md"
+    },
+    {
+      "name": "AI API price changes — Dec 18, 2026",
+      "genre": "article",
+      "url": "https://infkey.com/changes/2026-12-18",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "価格はInfKeyの公開価格スナップショットに基づく集計で、各提供元の料金表との独立照合は未確認。投稿文と記事の数値にも差があり、例としてBeam 1.0の値下げ率は投稿文が入力−52%／出力−60%、記事表が−58%と記載し、DeepSeek V4.1 Flash 1017の値上げ率は投稿文が入力+122%／出力+60%、記事表が+69%と記載している。利用時は対象モデル・条件を提供元の最新料金表で確認すること。価格情報の実用性・再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/gdrpaul/status/2134070978892165413"
+      ],
+      "fetched_at": "2026-12-23T03:12:38.395191+00:00",
+      "path": "articles/2026-12-18-author-ai-api-price-changes-dec-18-2026.md"
     },
     {
       "name": "AI Fall Detection with Temporal Computer Vision",
@@ -37496,6 +37731,24 @@
       "path": "articles/2026-12-21-author-introducing-gpt-6.2-cyber-and-cyber-critical-models-in-daybreak.md"
     },
     {
+      "name": "Introducing Gemini Helium",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された価格と提供状況は2026-12-18時点の発表内容。現在の料金・利用条件はこの記事だけでは確認していない。ベンチマークや速度・コストの比較はGoogleが説明する評価であり、独立した実測としては確認していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/gdrpaul/status/2134070978892165413"
+      ],
+      "fetched_at": "2026-12-23T03:11:04.466904+00:00",
+      "path": "articles/2026-12-18-author-introducing-gemini-helium.md"
+    },
+    {
       "name": "Introducing Google Antigravity on Android and iOS",
       "genre": "article",
       "url": "https://antigravity.google/blog/antigravity-mobile/",
@@ -41329,6 +41582,24 @@
       ],
       "fetched_at": "2026-12-22T19:57:48.228136+00:00",
       "path": "articles/2026-12-21-author-openpanel-webhook-javascript-ghsa-8vg5-8rxw-wx38.md"
+    },
+    {
+      "name": "OpenRouter rejects Mistral 5 calls at its lowest rates if you block training",
+      "genre": "article",
+      "url": "https://www.morrow.report/mistral-5-openrouter-lowest-rates-training-opt-out/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "404と応答の結果は記事著者による2026-12-18のテスト報告であり、独立再現は未確認。記事の手順はChat Completions APIへ「Reply with just the word OK.」を送り、provider.max_price.prompt と provider.max_price.completion にContributor料金を指定してから高い料金ペアを試すもの。OpenRouter公式ページではContributorと通常ルートの料金差を確認できるが、この設定での404や学習利用条件との因果関係までは確認できていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/gdrpaul/status/2134070978892165413"
+      ],
+      "fetched_at": "2026-12-23T03:12:16.760729+00:00",
+      "path": "articles/2026-12-18-author-openrouter-rejects-mistral-5-calls-at-its-lowest-rates-if-you-block-training.md"
     },
     {
       "name": "OpenUIで表データの取得をUI生成と分ける",
@@ -56363,6 +56634,37 @@
       "summary": "対話型CLI、CI向けの非対話実行、TypeScript・Python SDK、ACPエディター接続を提供。既定のQuickJSによるツール並列実行と出力の絞り込み、会話の自動圧縮、子エージェントへの委任を備える。Bunnyはプレビュー版の並行作業調整機能。"
     },
     {
+      "name": "ReMe",
+      "genre": "coding-agent",
+      "url": "https://github.com/agentscope-ai/ReMe",
+      "repo": "agentscope-ai/ReMe",
+      "license": "Apache-2.0",
+      "stars": 3946,
+      "language": "Python",
+      "created": "2024-08-29",
+      "updated": "2026-12-21",
+      "forks": 377,
+      "open_issues": 105,
+      "commits_30d": 41,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 105721,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEはQuick Startの途中で終わっており、Hermes Agent連携の詳細なセットアップ手順は確認できない。READMEが説明する機能・評価値は作者側の記述であり、独立した動作検証ではない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135563155590054012"
+      ],
+      "fetched_at": "2026-12-23T03:06:11.821463+00:00",
+      "path": "entries/coding-agent/agentscope-ai-reme.md",
+      "summary": "会話やリソースからMarkdown形式のメモリを作成・検索・編集し、エージェント間で共有する基盤。READMEによると、BM25、任意の埋め込み検索、wikilink展開を使って関連する行単位の情報を取得する。Hermes Agent向けproviderはReMe HTTPサービスに接続し、モデル呼び出し前の自動検索と"
+    },
+    {
       "name": "Oil UI",
       "genre": "coding-agent",
       "url": "https://github.com/oil-oil/oil-ui",
@@ -58147,6 +58449,37 @@
       "fetched_at": "2026-12-10T23:45:43.308893+00:00",
       "path": "entries/coding-agent/kunobi-ninja-kache.md",
       "summary": "Rust、C/C++、CUDAのコンパイルキャッシュ。worktreeやCI間で一致するコンパイラ出力を復元し、ローカルキャッシュに加えてS3互換ストレージ、Google Cloud Storage、共有ファイルシステム、OCIレジストリで作業を共有できる。READMEによると、対応するビルド処理の自動キャッシュ、同じ"
+    },
+    {
+      "name": "Scrolltide AI Studio",
+      "genre": "coding-agent",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "repo": "scrolltide/ai-studio-skill",
+      "license": "unknown",
+      "stars": 1792,
+      "language": "JavaScript",
+      "created": "2026-11-23",
+      "updated": "2026-12-22",
+      "forks": 201,
+      "open_issues": 4,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 24711,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上のリポジトリライセンスはunknown。READMEはスキルの指示・スタイル・パターン・スクリプトをMITとし、同梱ビルドと取得アセットには別の利用条件を示している。個別のLICENSE本文は確認できていない。実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Venomz0_/status/2135213396421193962"
+      ],
+      "fetched_at": "2026-12-23T03:15:31.166194+00:00",
+      "path": "entries/coding-agent/scrolltide-ai-studio-skill.md",
+      "summary": "READMEによると、Claude向けスキルとして、スクロールに連動するWebページ制作を支援する。12個のビルド例、スクロールパターンのコード、スタイル資料、Playwrightによるチェック用スクリプトを同梱すると説明している。Claudeにコードの代わりに他のAIビルダー向けプロンプトを作らせる使い方も記載されて"
     },
     {
       "name": "deja-vu",
@@ -65923,6 +66256,37 @@
       "last_release_at": "2026-11-19",
       "path": "entries/coding-agent/terrarium-sh-terrarium.md",
       "summary": "エージェントや開発ツールを、個別のカーネルとディスクを持つ仮想マシン「box」で実行する。ホスト側で共有するフォルダと接続を許可するネットワーク先を選べる。ストレージは再起動後も保持され、boxのサービスをホストのループバックで公開することもできる。"
+    },
+    {
+      "name": "gridfinity-workshop",
+      "genre": "coding-agent",
+      "url": "https://github.com/aaldrich29/gridfinity-workshop",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順・機能は未検証で、実用性と再現性は確認できていない。",
+      "repo": "aaldrich29/gridfinity-workshop",
+      "stars": 59,
+      "forks": 5,
+      "open_issues": 2,
+      "size_kb": 1591,
+      "language": "Python",
+      "created": "2026-12-02",
+      "updated": "2026-12-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135396027138273399"
+      ],
+      "fetched_at": "2026-12-23T03:13:31.569363+00:00",
+      "path": "entries/coding-agent/aaldrich29-gridfinity-workshop.md",
+      "summary": "作者のREADMEでは、Claudeに自然言語で指定してGridfinityのビンやベースプレートを生成し、STLを受け取れるとしている。写真から工具の輪郭をトレースして専用ポケットを作る手順も説明されている。工具の輪郭をSVG/DXFで出力する機能や、印刷前の1:1紙面フィット確認も記載されている。これらはREADM"
     },
     {
       "name": "build-live2d",
@@ -92364,6 +92728,37 @@
       "summary": "macOS、Windows、Linux向けのワイヤーフレーム・プロトタイピング用デスクトップアプリ。READMEでは、組み込みMCPサーバーを通じてAIクライアントがベクター図形やドキュメントを作成・編集し、キャンバスをプレビューして確認できると説明されています。"
     },
     {
+      "name": "PrusaSlicer",
+      "genre": "mcp-server",
+      "url": "https://github.com/prusa3d/PrusaSlicer",
+      "repo": "prusa3d/PrusaSlicer",
+      "license": "AGPL-3.0",
+      "stars": 9596,
+      "language": "C++",
+      "created": "2016-03-01",
+      "updated": "2026-12-16",
+      "forks": 2430,
+      "open_issues": 988,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 485884,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付の公式READMEでは、投稿にあるMCPサーバー機能、localhost限定、プロジェクト読込・スライス・G-code出力・プレビュー取得の手順を確認できない。これらの主張は未確認。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135493890958598190"
+      ],
+      "fetched_at": "2026-12-23T03:11:25.535182+00:00",
+      "path": "entries/mcp-server/prusa3d-prusaslicer.md",
+      "summary": "公式READMEによると、3Dモデルから3Dプリント用の指示を生成し、FDMおよびmSLAプリンターに対応する。印刷設定、オブジェクトの編集、複数プロジェクトや複数ベッドの管理、生成された指示の3Dプレビュー、GUIなしでのCLI自動化機能が記載されている。投稿にあるMCP連携機能は添付READMEでは確認できない。"
+    },
+    {
       "type": "repo",
       "name": "treg（REA growth スキル同梱のエージェント用ツールレジストリ）",
       "genre": "mcp-server",
@@ -93897,6 +94292,37 @@
       "fetched_at": "2026-11-30T01:35:03.011103+00:00",
       "path": "entries/mcp-server/tugcantopaloglu-godot-mcp.md",
       "summary": "READMEによると、Godotを操作するためのMCPサーバーで、159個のツールを提供すると説明されています。シーンやプロジェクト設定の読み書き、ノード・プロパティ・シグナルの操作、実行中ゲームの状態確認、スクリプト検証、入力・カメラ・物理・音声・アニメーションの制御、プロジェクト作成やエクスポートなどが列挙されてい"
+    },
+    {
+      "name": "IFClite",
+      "genre": "mcp-server",
+      "url": "https://github.com/LTplus-AG/ifc-lite",
+      "repo": "LTplus-AG/ifc-lite",
+      "stars": 541,
+      "forks": 142,
+      "open_issues": 115,
+      "size_kb": 967584,
+      "language": "TypeScript",
+      "created": "2026-01-10",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135441171443011913"
+      ],
+      "fetched_at": "2026-12-23T03:12:25.215996+00:00",
+      "path": "entries/mcp-server/ltplus-ag-ifc-lite.md",
+      "summary": "公式READMEによると、IFCファイルをクライアント側で解析、表示、検索、編集、検証、エクスポートできます。Rust製コアをWASMにコンパイルし、WebGPUレンダラーとnpmパッケージ群を提供すると説明されています。READMEはMCPサーバーについて説明していません。"
     },
     {
       "name": "freee-mcp",
@@ -111636,6 +112062,37 @@
       "summary": "不要ファイルの削除を支援するマルチプラットフォームのアプリ群。重複ファイル、空フォルダー・空ファイル、一時ファイル、大きなファイル、類似画像・動画、類似音楽、無効なシンボリックリンク、破損ファイル、不正な拡張子や名前を検出する機能がREADMEに記載されている。Exif除去や動画最適化にも対応。CLI、再利用可能なCo"
     },
     {
+      "name": "X For You Feed Algorithm",
+      "genre": "other",
+      "url": "https://github.com/xai-org/x-algorithm",
+      "repo": "xai-org/x-algorithm",
+      "license": "Apache-2.0",
+      "stars": 34923,
+      "language": "Rust",
+      "created": "2026-01-19",
+      "updated": "2026-12-23",
+      "forks": 5586,
+      "open_issues": 195,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 56,
+      "size_kb": 11955,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿に記載された llm_slop_user / llm_slop_post のラベル名と期間、および返信・投稿の回避手順は、提供されたREADMEでは確認できていない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2122715384038019575"
+      ],
+      "fetched_at": "2026-12-23T03:19:20.070428+00:00",
+      "path": "entries/other/xai-org-x-algorithm.md",
+      "summary": "READMEによると、XのFor Youフィードで投稿候補を取得し、ランキングし、表示可否をフィルタリングするコードを公開している。ランキングは閲覧者の最近の反応履歴などを入力として投稿ごとの反応確率を予測し、重みを用いてスコア化する。"
+    },
+    {
       "name": "Meetily",
       "genre": "other",
       "url": "https://github.com/Zackriya-Solutions/meetily",
@@ -123797,6 +124254,37 @@
       "fetched_at": "2026-11-18T15:13:23.080886+00:00",
       "path": "entries/other/tmoroney-auto-subs.md",
       "summary": "音声または動画からタイムスタンプ付き字幕を作成し、話者を検出してラベル付けできます。READMEによると、複数のローカル文字起こしモデルを選べ、字幕の編集、翻訳、SRTやテキストへの書き出しに対応します。DaVinci Resolve、Adobe Premiere Pro、After Effectsとの連携手順も案内さ"
+    },
+    {
+      "name": "binsider",
+      "genre": "other",
+      "url": "https://github.com/orhun/binsider",
+      "repo": "orhun/binsider",
+      "license": "Apache-2.0",
+      "stars": 4551,
+      "language": "Rust",
+      "created": "2023-08-14",
+      "updated": "2026-12-20",
+      "forks": 121,
+      "open_issues": 40,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 19965,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135527314062749960"
+      ],
+      "fetched_at": "2026-12-23T03:08:32.200937+00:00",
+      "path": "entries/other/orhun-binsider.md",
+      "summary": "公式READMEによると、ELFバイナリの一般情報、セクション・セグメント・シンボル・リロケーションなどの静的解析、実行時のシステムコール・シグナル・実行フローの追跡、文字列抽出、hexdumpをターミナルUIで扱える。"
     },
     {
       "name": "Lap",
@@ -141371,6 +141859,37 @@
       "summary": "Codex skillとして、提供された授業資料から逐頁解説PDF、指定ページ数のcheatsheet、概念別の詳細な復習資料を作る。原ページ、説明、公式・条件、出典の対応を整理し、編集可能な原稿も残す。ページ数や言語の希望に応じて学習冊子、参考資料などの形式を選べる。"
     },
     {
+      "name": "Delaunay32",
+      "genre": "other",
+      "url": "https://github.com/morishuz/delaunay32",
+      "repo": "morishuz/delaunay32",
+      "license": "MIT",
+      "stars": 198,
+      "language": "C++",
+      "created": "2026-07-26",
+      "updated": "2026-12-13",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 28,
+      "size_kb": 1794,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135379415895056728"
+      ],
+      "fetched_at": "2026-12-23T03:14:24.213452+00:00",
+      "path": "entries/other/morishuz-delaunay32.md",
+      "summary": "符号付き32-bit整数座標の2D点群を三角形分割するC++17ライブラリ。制約線分や穴を含むポリゴン領域を扱い、出力三角形には元入力のインデックスが含まれる。READMEは整数入力に対するexact predicates、逐次・共有メモリ並列実行、決定的出力を機能として説明している。浮動小数点入力は別途quantiz"
+    },
+    {
       "name": "World Models 101",
       "genre": "other",
       "url": "https://github.com/NiluK/worldmodels101",
@@ -141830,6 +142349,37 @@
       "fetched_at": "2026-11-30T16:19:57.550845+00:00",
       "path": "entries/other/kanapitsas-source-recomp.md",
       "summary": "Portal 2、Half-Life 2（Episode One、Episode Two、Lost Coastを含む）、PortalのLinux版x86コードをCに変換し、Apple silicon向けにコンパイルしてMac・iPhoneアプリを構築する。READMEではPortal 2はMacとiPhoneでプレイ可"
+    },
+    {
+      "name": "trueform",
+      "genre": "other",
+      "url": "https://github.com/polydera/trueform",
+      "repo": "polydera/trueform",
+      "license": "unknown",
+      "stars": 151,
+      "language": "C++",
+      "created": "2026-01-19",
+      "updated": "2026-12-01",
+      "forks": 10,
+      "open_issues": 3,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 71,
+      "size_kb": 135798,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README掲載の性能比較は作者側の報告で、独立実測ではありません。提示されたREADME抜粋ではベンチマークの実行環境や測定条件を確認できません。licenseは取得済みのリポジトリ情報でunknownです。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135457850784965012"
+      ],
+      "fetched_at": "2026-12-23T03:12:18.881138+00:00",
+      "path": "entries/other/polydera-trueform.md",
+      "summary": "公式READMEでは、メッシュのブーリアン演算、空間クエリ、交差検出、メッシュ解析・修復、リメッシュ、スカラー場や等高線処理を提供すると説明されています。C++ APIの例として tf::make_boolean による演算、tf::intersects による交差判定、tf::cleaned によるメッシュ整理が掲載"
     },
     {
       "name": "Konado",
@@ -153831,6 +154381,37 @@
       "fetched_at": "2026-11-10T10:38:25Z",
       "path": "entries/prompt-other/nanako0129-sepia.md",
       "summary": "小説では物語構成から見直し、業務文書ではリリースノート、PRへの返信、障害の事後検証、技術記事などの用途別ルールを使う。"
+    },
+    {
+      "name": "Muse 技能库：300 个中文日常任务技能示例",
+      "genre": "prompt-other",
+      "url": "https://github.com/jasonbitsmith/muse-skills",
+      "repo": "jasonbitsmith/muse-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記述はリポジトリ作者による説明です。紹介されている技能の実用性・再現性や、各連携先での動作は独立確認されていません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 1633,
+      "forks": 158,
+      "open_issues": 1,
+      "size_kb": 312,
+      "language": "unknown",
+      "created": "2026-10-05",
+      "updated": "2026-10-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/0xGky/status/2134069700959056012"
+      ],
+      "fetched_at": "2026-12-23T03:17:41.193181+00:00",
+      "path": "entries/prompt-other/jasonbitsmith-muse-skills.md",
+      "summary": "READMEは、日常の小さな用事を扱う中国語のMuse技能300件を掲載すると説明しています。例として、京東の価格保証、メール管理、カレンダー、宅配便の異常通知、写真検索などを挙げています。これらはREADMEでの説明であり、各機能の実動作を独立に確認したものではありません。"
     },
     {
       "name": "fuckAIGC",
