@@ -11,6 +11,8 @@
 - [X: wquguru の投稿](https://x.com/wquguru/status/2122910450111443289)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: velerion_labs の投稿](https://x.com/velerion_labs/status/2135753058415997161)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tutuMochi の投稿](https://x.com/tutuMochi/status/2135646429460976015)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2135612782485918145)
@@ -26,8 +28,10 @@
 - [X: sep_is_heim の投稿](https://x.com/sep_is_heim/status/2122933239568547947)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: seanbuildlog の投稿](https://x.com/seanbuildlog/status/2122932438087221250)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/BabylonJS/Babylon.js>。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/franciscop/ola>。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/motiondivision/motion>。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/konvajs/konva>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/juliangarnier/anime>。
 - [X: nagi_aiwatch の投稿](https://x.com/nagi_aiwatch/status/2135728303675977908)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
@@ -55,14 +59,22 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。
+- [X: daaihq の投稿](https://x.com/daaihq/status/2122933893968117933)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: daaihq の投稿](https://x.com/daaihq/status/2122933888830116265)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2135709798247145912)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2122918236765192637)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: ZhengHaoQVQ の投稿](https://x.com/ZhengHaoQVQ/status/2135753044163735787)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: TencentAI_News の投稿](https://x.com/TencentAI_News/status/2122913625228857626)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/AngelSlim/Hy4-flash-GGUF>。
+- [X: MariaOnchainDev の投稿](https://x.com/MariaOnchainDev/status/2135752158435762687)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: MareInterno の投稿](https://x.com/MareInterno/status/2135567686604304571)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -89,6 +101,8 @@
 - [X: Jackmudr の投稿](https://x.com/Jackmudr/status/2135670942550692150)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/crazyMLguy/status/2135487326176632862>。
+- [X: HarryDotter007 の投稿](https://x.com/HarryDotter007/status/2135752312912269393)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: Eason__08 の投稿](https://x.com/Eason__08/status/2135632760308154424)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: ChenMing07 の投稿](https://x.com/ChenMing07/status/2135633252660719903)
