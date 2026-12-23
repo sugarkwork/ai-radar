@@ -4093,14 +4093,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-22T04:39:14Z",
+      "fetched_at": "2026-12-23T05:39:15Z",
       "forks": 95,
       "last_release": "v6.3",
       "last_release_at": "2026-08-08",
       "open_issues": 108,
-      "size_kb": 263094,
-      "stars": 786,
-      "updated": "2026-12-21"
+      "size_kb": 263095,
+      "stars": 785,
+      "updated": "2026-12-22"
     },
     "bradmcnally/bitmap16dx": {
       "archived": false,
@@ -13877,16 +13877,16 @@
     "kodasdream/gamefeel-benchmark": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 91,
+      "commits_30d": 97,
       "commits_90d": 100,
-      "fetched_at": "2026-12-22T04:39:01Z",
+      "fetched_at": "2026-12-23T05:39:01Z",
       "forks": 0,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 1,
-      "size_kb": 3321,
+      "size_kb": 3754,
       "stars": 24,
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "kohakublueleaf/tokenomos": {
       "archived": false,
@@ -13933,15 +13933,15 @@
     "konvajs/konva": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 52,
+      "commits_30d": 46,
       "commits_90d": 100,
-      "fetched_at": "2026-12-22T04:39:04Z",
-      "forks": 1142,
+      "fetched_at": "2026-12-23T05:39:04Z",
+      "forks": 1144,
       "last_release": "10.14.0",
       "last_release_at": "2026-12-09",
-      "open_issues": 9,
+      "open_issues": 16,
       "size_kb": 23867,
-      "stars": 15443,
+      "stars": 15472,
       "updated": "2026-12-20"
     },
     "kopperx/relayvsr": {
@@ -13961,15 +13961,15 @@
     "krillinai/opencreator": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 41,
+      "commits_30d": 39,
       "commits_90d": 100,
-      "fetched_at": "2026-12-22T04:39:08Z",
+      "fetched_at": "2026-12-23T05:39:09Z",
       "forks": 1740,
       "last_release": "v3.3.7",
       "last_release_at": "2026-12-22",
       "open_issues": 54,
       "size_kb": 403416,
-      "stars": 15161,
+      "stars": 15170,
       "updated": "2026-12-22"
     },
     "kritishmohapatra/100_days_100_iot_projects": {
@@ -17180,17 +17180,17 @@
     },
     "mofan6/moect": {
       "archived": false,
-      "commit_cadence": "weekly",
-      "commits_30d": 9,
-      "commits_90d": 42,
-      "fetched_at": "2026-12-16T05:08:38Z",
-      "forks": 529,
-      "last_release": "v1.4.1",
-      "last_release_at": "2026-12-14",
-      "open_issues": 2,
-      "size_kb": 28134,
-      "stars": 2140,
-      "updated": "2026-12-14"
+      "commit_cadence": "daily",
+      "commits_30d": 24,
+      "commits_90d": 58,
+      "fetched_at": "2026-12-23T05:39:18Z",
+      "forks": 612,
+      "last_release": "v2.0.1",
+      "last_release_at": "2026-12-21",
+      "open_issues": 8,
+      "size_kb": 29333,
+      "stars": 2596,
+      "updated": "2026-12-23"
     },
     "moh4696/cinematic-skill": {
       "archived": false,
@@ -18833,16 +18833,16 @@
     "obsidianmd/obsidian-help": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 32,
+      "commits_30d": 38,
       "commits_90d": 100,
-      "fetched_at": "2026-12-22T05:10:12Z",
+      "fetched_at": "2026-12-23T05:39:27Z",
       "forks": 569,
       "last_release": "",
       "last_release_at": "",
-      "open_issues": 57,
-      "size_kb": 94339,
-      "stars": 2133,
-      "updated": "2026-12-14"
+      "open_issues": 58,
+      "size_kb": 92318,
+      "stars": 2135,
+      "updated": "2026-12-22"
     },
     "obsidianmd/obsidian-importer": {
       "archived": false,
@@ -18863,14 +18863,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-22T05:10:19Z",
-      "forks": 8089,
-      "last_release": "v1.15.1",
-      "last_release_at": "2026-11-12",
+      "fetched_at": "2026-12-23T05:39:30Z",
+      "forks": 8092,
+      "last_release": "v1.16.2",
+      "last_release_at": "2026-12-22",
       "open_issues": 4,
-      "size_kb": 387240,
-      "stars": 24363,
-      "updated": "2026-12-22"
+      "size_kb": 395976,
+      "stars": 24388,
+      "updated": "2026-12-23"
     },
     "obsidianmd/obsidian-sample-plugin": {
       "archived": false,
@@ -21089,13 +21089,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-22T05:10:21Z",
-      "forks": 134,
+      "fetched_at": "2026-12-23T05:39:33Z",
+      "forks": 135,
       "last_release": "v0.6.0",
       "last_release_at": "2026-11-26",
-      "open_issues": 15,
+      "open_issues": 21,
       "size_kb": 52662,
-      "stars": 2898,
+      "stars": 2906,
       "updated": "2026-12-18"
     },
     "pramallc/ben3": {
