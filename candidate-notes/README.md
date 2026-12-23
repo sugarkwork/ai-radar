@@ -19,6 +19,9 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tutuMochi の投稿](https://x.com/tutuMochi/status/2135646429460976015)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2122937013003542693)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: toankhontech の投稿](https://x.com/toankhontech/status/2135751769120493985)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: thexeyan の投稿](https://x.com/thexeyan/status/2135752116471730554)
@@ -26,8 +29,25 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2135756972154929493)
   - 公開に必須の根拠がそろっていません。 照合済み参照先: <https://x.com/tetumemo/status/2134054539108163909>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135756969143410834)
+  - 公開に必須の根拠がそろっていません。 照合済み参照先: <https://x.com/tetumemo/status/2133410155207573520>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135756942018789820)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135741024513479133)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/uep1up/Muse-Glimmer-1.5-30B-JA-EN-Abliterated-ExecuTorch>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135741012576534543)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2135729691885715876)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/testingcatalog/status/2135351136534056995>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135725906136375422)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135722388864340191)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135712367623496124)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135707309859041681)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tao3155 の投稿](https://x.com/tao3155/status/2135728112172507166)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: superfang119 の投稿](https://x.com/superfang119/status/2135690383531327764)
@@ -119,6 +139,8 @@
 - [X: lemonDefi1 の投稿](https://x.com/lemonDefi1/status/2135546203378974926)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: krtvysingh の投稿](https://x.com/krtvysingh/status/2135753859515682962)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: joshiscoding の投稿](https://x.com/joshiscoding/status/2135742136729677824)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: joejossy_12 の投稿](https://x.com/joejossy_12/status/2122950180735738180)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -287,6 +309,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/davidsunok47/status/2135715950850867289>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/DavidSunok47/status/2135715950850867289>。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2135743600348840384)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2135713075969798356)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ModelScope2022 の投稿](https://x.com/ModelScope2022/status/2135737206543155364)
