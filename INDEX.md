@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6635 件 — リポジトリ 4467, リンク集 201, 記事 1508, モデル 442, プロンプト 17 / ⚑ 要確認 5703 件
+収録 6653 件 — リポジトリ 4483, リンク集 201, 記事 1510, モデル 442, プロンプト 17 / ⚑ 要確認 5717 件
 
-## リポジトリ（4467）
+## リポジトリ（4483）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1342）
+### その他（1344）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -448,6 +448,7 @@
 | [Komga](entries/other/gotson-komga.md) ⚑ | 6,946 | 451 | 毎日 | 36 | 2026-12-18 | 2026-12-20 | 2026-12-23 | MIT |
 | [LibreCAD](entries/other/librecad-librecad.md) ⚑ | 6,743 | 1,373 | 毎日 | 80 | 2026-12-22 | 2026-12-22 | 2026-12-23 | unknown |
 | [Anything → NotebookLM](entries/other/joeseesun-qiaomu-anything-to-notebooklm.md) ⚑ | 6,715 | 715 | 停滞 | 0 | 2026-10-22 | 2026-12-21 | 2026-12-23 | MIT |
+| [Command & Conquer Red Alert](entries/other/electronicarts-cnc_red_alert.md) ⚑ | 6,704 | 1,428 | 停滞 | 0 | 2025-02-27 | 2026-12-23 | 2026-12-23 | unknown |
 | [Pastel](entries/other/sharkdp-pastel.md) | 6,669 | 229 | 停滞 | 0 | 2026-05-01 | 2026-12-19 | 2026-12-23 | Apache-2.0 |
 | [Kando](entries/other/kando-menu-kando.md) ⚑ | 6,646 | 242 | 毎日 | 60 | 2026-11-12 | 2026-11-14 | 2026-12-23 | unknown |
 | [FunClip](entries/other/modelscope-funclip.md) | 6,576 | 778 | 週次 | 6 | 2026-11-01 | 2026-11-18 | 2026-12-23 | MIT |
@@ -642,6 +643,7 @@
 | [Vexa](entries/other/vexa-ai-vexa.md) ⚑ | 2,965 | 544 | 週次 | 4 | 2026-11-09 | 2026-11-10 | 2026-12-23 | Apache-2.0 |
 | [LeoCAD](entries/other/leozide-leocad.md) ⚑ | 2,963 | 267 | 毎日 | 48 | 2026-12-15 | 2026-12-18 | 2026-12-23 | unknown |
 | [TrenchBroom](entries/other/trenchbroom-trenchbroom.md) ⚑ | 2,950 | 404 | 毎日 | 100+ | 2026-12-16 | 2026-12-17 | 2026-12-23 | GPL-3.0 |
+| [ScummVM](entries/other/scummvm-scummvm.md) | 2,948 | 1,570 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-23 | GPL-3.0 |
 | [Procedural Toolkit](entries/other/syomus-proceduraltoolkit.md) ⚑ | 2,935 | 240 | 月次 | 2 | 2026-11-23 | 2026-12-23 | 2026-12-23 | MIT |
 | [Mapbox Maps SDK for React Native](entries/other/rnmapbox-maps.md) ⚑ | 2,934 | 965 | 毎日 | 20 | 2026-12-18 | 2026-12-23 | 2026-12-23 | MIT |
 | [ioquake3](entries/other/ioquake-ioq3.md) ⚑ | 2,903 | 635 | 月次 | 1 | 2026-12-15 | 2026-12-21 | 2026-12-23 | GPL-2.0 |
@@ -1994,7 +1996,7 @@
 | [mstack](entries/coding-agent/mubeda-mstack.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-18 | 2026-12-20 | 2026-12-23 | Apache-2.0 |
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-23 | MIT |
 
-### エージェント基盤・スキル集（455）
+### エージェント基盤・スキル集（457）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2091,6 +2093,7 @@
 | [OpenWorker](entries/agent-framework/andrewyng-openworker.md) ⚑ | 23,451 | 3,384 | 毎日 | 100+ | 2026-12-13 | 2026-12-13 | 2026-12-23 | MIT |
 | [NVIDIA NemoClaw](entries/agent-framework/nvidia-nemoclaw.md) ⚑ | 23,246 | 3,266 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 | [AG-UI](entries/agent-framework/ag-ui-protocol-ag-ui.md) ⚑ | 23,138 | 2,053 | 毎日 | 100+ | 2026-12-20 | 2026-12-20 | 2026-12-23 | MIT |
+| [Generative Agents](entries/agent-framework/joonspk-research-generative_agents.md) ⚑ | 22,497 | 3,143 | 停滞 | 0 | 2024-08-05 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [Agent Development Kit (ADK) 2.0](entries/agent-framework/google-adk-python.md) ⚑ | 22,496 | 4,490 | 毎日 | 100+ | 2026-12-03 | 2026-12-03 | 2026-12-23 | Apache-2.0 |
 | [OpenShell](entries/agent-framework/ai-openshell-openshell.md) ⚑ | 22,436 | 2,206 | 毎日 | 100+ | 2026-12-13 | 2026-12-13 | 2026-12-23 | Apache-2.0 |
 | [Elephant-Goldfish Model (EGM)](entries/agent-framework/google-elephant-goldfish-model.md) ⚑ | 22,402 | 1,652 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
@@ -2099,6 +2102,7 @@
 | [Rasa Open Source](entries/agent-framework/rasahq-rasa.md) ⚑ | 21,403 | 4,910 | 停滞 | 0 | 2026-07-24 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
 | [Claude Quickstarts](entries/agent-framework/anthropics-claude-quickstarts.md) ⚑ | 21,152 | 3,507 | 週次 | 4 | 2026-11-06 | 2026-11-23 | 2026-12-23 | MIT |
 | [unslop](entries/agent-framework/heydamir-unslop.md) | 20,792 | 1,279 | 毎日 | 40 | 2026-11-15 | 2026-11-23 | 2026-12-23 | CC-BY-4.0 |
+| [Eliza](entries/agent-framework/elizaos-eliza.md) ⚑ | 20,007 | 5,916 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-23 | MIT |
 | [Open Deep Research](entries/agent-framework/dzhng-deep-research.md) | 19,933 | 2,008 | 停滞 | 0 | 2026-04-11 | 2026-11-26 | 2026-12-23 | MIT |
 | [Unity ML-Agents Toolkit](entries/agent-framework/unity-technologies-ml-agents.md) ⚑ | 19,890 | 4,523 | 週次 | 5 | 2026-11-21 | 2026-11-23 | 2026-12-23 | unknown |
 | [OpenBot](entries/agent-framework/openbot-hub-openbot.md) ⚑ | 18,507 | 1,841 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | unknown |
@@ -2454,7 +2458,7 @@
 | [Grok Bot Telegram Bridge](entries/agent-framework/ashe-oro-grokbot-telegram-bridge.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-11-12 | 2026-12-23 | 2026-12-23 | MIT |
 | [typryx](entries/agent-framework/taipanbox-typryx.md) ⚑ | 0 | 0 | 毎日 | 22 | 2026-12-20 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 
-### 3D・モーション（451）
+### 3D・モーション（456）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2553,6 +2557,7 @@
 | [Abyssal Garden](entries/3d-motion/noniv-abyssal-garden.md) ⚑ | 3,393 | 489 | 月次 | 0 | 2026-11-14 | 2026-12-21 | 2026-12-23 | MIT |
 | [Threlte](entries/3d-motion/threlte-threlte.md) ⚑ | 3,378 | 173 | 週次 | 15 | 2026-12-11 | 2026-12-12 | 2026-12-23 | MIT |
 | [2D Gaussian Splatting for Geometrically Accurate Radiance Fields](entries/3d-motion/hbb1-2d-gaussian-splatting.md) ⚑ | 3,373 | 340 | 停滞 | 0 | 2026-08-25 | 2026-12-17 | 2026-12-23 | unknown |
+| [Morphicons](entries/3d-motion/guillermolg00-morphicons.md) ⚑ | 3,331 | 108 | 月次 | 0 | 2026-12-05 | 2026-12-23 | 2026-12-23 | MIT |
 | [uikit](entries/3d-motion/pmndrs-uikit.md) ⚑ | 3,280 | 183 | 月次 | 3 | 2026-12-11 | 2026-12-14 | 2026-12-23 | unknown |
 | [globe.gl](entries/3d-motion/vasturiano-globe.gl.md) ⚑ | 3,277 | 438 | 停滞 | 0 | 2026-08-22 | 2026-12-22 | 2026-12-23 | MIT |
 | [MoGe](entries/3d-motion/microsoft-moge.md) ⚑ | 3,262 | 260 | 週次 | 4 | 2026-12-14 | 2026-12-21 | 2026-12-23 | unknown |
@@ -2639,6 +2644,7 @@
 | [SwissGL](entries/3d-motion/paradigms-of-intelligence-swissgl.md) ⚑ | 1,249 | 46 | 月次 | 3 | 2026-11-25 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 | [SMPLer-X](entries/3d-motion/motrixlab-smpler-x.md) ⚑ | 1,234 | 82 | 停滞 | 0 | 2026-02-12 | 2026-11-24 | 2026-12-23 | unknown |
 | [HairDeck（1枚の画像からアニメ調ヘアカードと揺れボーンを作る）](entries/3d-motion/hyz317-hairdeck.md) | 1,216 | 96 | 週次 | 11 | 2026-11-13 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
+| [Motion Anything](entries/3d-motion/nexu-io-motion-anything.md) | 1,209 | 145 | 月次 | 1 | 2026-12-23 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [Rive React](entries/3d-motion/rive-app-rive-react.md) ⚑ | 1,204 | 63 | 週次 | 8 | 2026-12-18 | 2026-12-21 | 2026-12-23 | MIT |
 | [Idol (image-to-3D Gaussian splat SDK)](entries/3d-motion/speridlabs-idol-sdk.md) | 1,200 | 119 | 週次 | 5 | 2026-11-09 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
 | [WHAM: Reconstructing World-grounded Humans with Accurate 3D Motion](entries/3d-motion/yohanshin-wham.md) ⚑ | 1,195 | 141 | 停滞 | 0 | 2024-04-18 | 2026-12-20 | 2026-12-23 | MIT |
@@ -2705,6 +2711,7 @@
 | [open-3d-skills](entries/3d-motion/moh4696-open-3d-skills.md) | 480 | 61 | 週次 | 4 | 2026-11-09 | 2026-11-23 | 2026-12-23 | MIT |
 | [Cinematic City](entries/3d-motion/prithvi-web-cinematic-city-blender.md) ⚑ | 475 | 41 | 週次 | 5 | 2026-12-16 | 2026-12-21 | 2026-12-23 | MIT |
 | [MotionLCM](entries/3d-motion/dai-wenxun-motionlcm.md) ⚑ | 469 | 19 | 月次 | 0 | 2026-09-23 | 2026-12-22 | 2026-12-23 | unknown |
+| [NVIDIA Blast SDK](entries/3d-motion/nvidiagameworks-blast.md) ⚑ | 468 | 89 | 月次 | 0 | 2026-09-29 | 2026-12-23 | 2026-12-23 | unknown |
 | [PSHuman](entries/3d-motion/penghtyx-pshuman.md) | 467 | 35 | 停滞 | 0 | 2024-12-11 | 2026-11-24 | 2026-12-23 | MIT |
 | [Real2Sim-Anything](entries/3d-motion/ucwxb-real2sim-anything.md) ⚑ | 466 | 1 | 週次 | 17 | 2026-12-15 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 | [Expy Kit](entries/3d-motion/pkrime-expy-kit.md) ⚑ | 453 | 42 | 停滞 | 0 | 2025-12-17 | 2026-12-22 | 2026-12-23 | unknown |
@@ -2839,6 +2846,7 @@
 | [Pixel City](entries/3d-motion/dextune-pixel-city.md) ⚑ | 30 | 4 | 毎日 | 39 | 2026-12-20 | 2026-12-20 | 2026-12-23 | MIT |
 | [human-muscle-rig](entries/3d-motion/robin38n-human-muscle-rig.md) ⚑ | 29 | 3 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-23 | MIT |
 | [BIKINI](entries/3d-motion/blueish0930-bikini.md) ⚑ | 28 | 1 | 毎日 | 31 | 2026-12-21 | 2026-12-22 | 2026-12-23 | unknown |
+| [DMF](entries/3d-motion/zhouyuan888888-dmf.md) ⚑ | 28 | 2 | 月次 | 1 | 2026-12-14 | 2026-12-23 | 2026-12-23 | unknown |
 | [Sprute](entries/3d-motion/sprited-ai-sprute.md) ⚑ | 27 | 3 | 月次 | 1 | 2026-12-01 | 2026-12-23 | 2026-12-23 | MIT |
 | [Blender Headless Harness](entries/3d-motion/pharrowboy-blenderharness.md) ⚑ | 26 | 5 | 月次 | 2 | 2026-12-13 | 2026-12-17 | 2026-12-23 | unknown |
 | [Posewright](entries/3d-motion/rightey-posewright.md) | 26 | 6 | 週次 | 6 | 2026-12-18 | 2026-12-21 | 2026-12-23 | GPL-3.0 |
@@ -2849,6 +2857,7 @@
 | [Three.js AI Skills](entries/3d-motion/alton47-threejs-skills.md) ⚑ | 23 | 6 | 停滞 | 0 | 2026-03-25 | 2026-11-23 | 2026-12-23 | MIT |
 | [Spectral](entries/3d-motion/gokayfem-spectral.md) ⚑ | 22 | 1 | 月次 | 1 | 2026-12-20 | 2026-12-21 | 2026-12-23 | MIT |
 | [humanoid-clips](entries/3d-motion/iafahim-humanoid-clips.md) ⚑ | 22 | 1 | 週次 | 10 | 2026-12-19 | 2026-12-23 | 2026-12-23 | unknown |
+| [ProcToon-3D](entries/3d-motion/zjy1325-pixel-proctoon-3d.md) | 21 | 3 | 月次 | 1 | 2026-12-05 | 2026-12-23 | 2026-12-23 | MIT |
 | [Feather Engine](entries/3d-motion/mariojgt-featherengine.md) ⚑ | 20 | 2 | 月次 | 0 | 2026-10-08 | 2026-12-20 | 2026-12-23 | MIT |
 | [GLB Viewer](entries/3d-motion/cullenwebber-glb-viewer.md) ⚑ | 20 | 2 | 毎日 | 23 | 2026-11-21 | 2026-11-23 | 2026-12-23 | none |
 | [Chiffon](entries/3d-motion/ruyo-chiffon.md) | 19 | 1 | 毎日 | 47 | 2026-11-30 | 2026-12-01 | 2026-12-23 | MIT |
@@ -2910,7 +2919,7 @@
 | [Musical Fountain](entries/3d-motion/themrboyd-musical-fountain.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-01-09 | 2026-12-22 | 2026-12-23 | unknown |
 | [VRM Motion Engine](entries/3d-motion/takago-vrm-motion-engine.md) ⚑ | 0 | 0 | 毎日 | 44 | 2026-12-20 | 2026-12-23 | 2026-12-23 | MIT |
 
-### 動画生成パイプライン（322）
+### 動画生成パイプライン（323）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3182,6 +3191,7 @@
 | [StereoGraft](entries/video-gen/israelbendavid-stereograft.md) ⚑ | 32 | 1 | 月次 | 2 | 2026-12-18 | 2026-12-23 | 2026-12-23 | MIT |
 | [ChatGPT Launch Video](entries/video-gen/51bodila-chatgpt-launch-video.md) ⚑ | 31 | 0 | 週次 | 19 | 2026-12-13 | 2026-12-22 | 2026-12-23 | MIT |
 | [ComfyUI MiniMax H3 · pi-H3 Workflow](entries/video-gen/pixelaigc-comfyui-minimax-h3-pi-h3-workflow.md) ⚑ | 31 | 1 | 週次 | 4 | 2026-11-23 | 2026-11-23 | 2026-12-23 | unknown |
+| [PixVerse API CLI / MCP](entries/video-gen/pixverseai-enterprise.md) ⚑ | 31 | 4 | 週次 | 7 | 2026-12-21 | 2026-12-23 | 2026-12-23 | unknown |
 | [Video-Rebirth/ComfyUI-HyperFlow-Flash](entries/video-gen/video-rebirth-comfyui-hyperflow-flash.md) ⚑ | 28 | 3 | 月次 | 3 | 2026-11-09 | 2026-11-09 | 2026-12-23 | GPL-3.0 |
 | [Seam](entries/video-gen/jdnichollsc-seam.md) ⚑ | 26 | 3 | 毎日 | 25 | 2026-11-06 | 2026-11-10 | 2026-12-23 | MIT |
 | [TaoLiveAIGC/TaoMate-HD](entries/video-gen/taoliveaigc-taomate-hd.md) ⚑ | 26 | 2 | 月次 | 2 | 2026-11-03 | 2026-11-09 | 2026-12-23 | NOASSERTION |
@@ -3237,7 +3247,7 @@
 | [pi-video — NoTensorStrata fork](entries/video-gen/fgroo-pi-video.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-19 | 2026-12-21 | 2026-12-23 | MIT |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-23 | unknown |
 
-### モデル推論・配信（234）
+### モデル推論・配信（235）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3267,6 +3277,7 @@
 | [Experiential](entries/model-serving/experientiallabs-experiential.md) ⚑ | 25,038 | 393 | 毎日 | 100+ | 2026-12-20 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 | [oMLX（Apple Silicon向けLLM推論サーバ、メニューバーから管理）](entries/model-serving/jundot-omlx.md) | 23,877 | 2,195 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
 | [gpu-unlock](entries/model-serving/zagitta-gpu-unlock.md) ⚑ | 20,873 | 2,191 | 週次 | 14 | 2026-11-18 | 2026-11-23 | 2026-12-23 | GPL-2.0 |
+| [WebLLM](entries/model-serving/mlc-ai-web-llm.md) | 19,505 | 1,440 | 週次 | 6 | 2026-12-12 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [Megatron-LM / Megatron Core](entries/model-serving/nvidia-megatron-lm.md) ⚑ | 18,488 | 4,778 | 毎日 | 100+ | 2026-11-26 | 2026-11-26 | 2026-12-23 | unknown |
 | [FreeToken](entries/model-serving/flashml-org-freetoken.md) | 18,127 | 1,798 | 毎日 | 81 | 2026-12-18 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 | [Transformers.js](entries/model-serving/huggingface-transformers.js.md) | 16,524 | 1,268 | 毎日 | 30 | 2026-12-21 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
@@ -3655,6 +3666,182 @@
 | [gmail-browser-mcp](entries/mcp-server/sparsh101sparsh-gmail-browser-mcp.md) ⚑ | 0 | 0 | 毎日 | 88 | 2026-11-13 | 2026-11-23 | 2026-12-23 | unknown |
 | [mcp-no-anthropic](entries/mcp-server/learnmore-smart-mcp-no-anthropic.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-23 | unknown |
 
+### 金融・クオンツ（171）
+
+| 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
+|---|---:|---:|---|---:|---|---|---|---|
+| [TradingAgents](entries/finance-quant/tauricresearch-tradingagents.md) ⚑ | 123,596 | 23,671 | 毎日 | 23 | 2026-11-17 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
+| [Open Data Platform by OpenBB (ODP)](entries/finance-quant/openbq-org-openbb.md) ⚑ | 75,675 | 7,894 | 週次 | 14 | 2026-11-18 | 2026-11-23 | 2026-12-23 | unknown |
+| [股票智能分析系统（daily_stock_analysis）](entries/finance-quant/zhulinsen-daily_stock_analysis.md) ⚑ | 73,983 | 58,203 | 毎日 | 86 | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
+| [Apache ECharts](entries/finance-quant/apache-echarts.md) | 68,028 | 19,915 | 毎日 | 43 | 2026-12-15 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
+| [AI Hedge Fund](entries/finance-quant/virattt-ai-hedge-fund.md) ⚑ | 64,894 | 11,397 | 週次 | 16 | 2026-11-09 | 2026-11-29 | 2026-12-23 | MIT |
+| [Freqtrade](entries/finance-quant/freqtrade-freqtrade.md) | 57,194 | 11,802 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | GPL-3.0 |
+| [Qlib](entries/finance-quant/microsoft-qlib.md) ⚑ | 50,674 | 7,990 | 月次 | 0 | 2026-11-04 | 2026-11-29 | 2026-12-23 | MIT |
+| [Kronos](entries/finance-quant/shiyu-coder-kronos.md) | 48,118 | 7,973 | 停滞 | 0 | 2026-04-13 | 2026-11-23 | 2026-12-23 | MIT |
+| [VeighNa（vn.py）](entries/finance-quant/vnpy-vnpy.md) ⚑ | 46,473 | 12,617 | 月次 | 0 | 2026-11-11 | 2026-11-23 | 2026-12-23 | MIT |
+| [CCXT](entries/finance-quant/ccxt-ccxt.md) | 44,974 | 8,996 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
+| [Claude for Financial Services](entries/finance-quant/anthropics-financial-services.md) ⚑ | 41,691 | 5,819 | 月次 | 2 | 2026-11-30 | 2026-12-05 | 2026-12-23 | Apache-2.0 |
+| [Vibe-Trading](entries/finance-quant/hkuds-vibe-trading.md) ⚑ | 38,725 | 6,312 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-23 | MIT |
+| [Fincept Terminal](entries/finance-quant/fincept-corporation-finceptterminal.md) ⚑ | 34,114 | 4,891 | 毎日 | 26 | 2026-11-19 | 2026-11-23 | 2026-12-23 | AGPL-3.0 |
+| [NautilusTrader](entries/finance-quant/nautechsystems-nautilus_trader.md) ⚑ | 31,755 | 4,337 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | LGPL-3.0 |
+| [awesome-quant](entries/finance-quant/wilsonfreitas-awesome-quant.md) | 30,857 | 4,407 | 週次 | 15 | 2026-11-23 | 2026-11-23 | 2026-12-23 | unknown |
+| [Dexter](entries/finance-quant/virattt-dexter.md) ⚑ | 28,046 | 3,465 | 月次 | 0 | 2026-09-23 | 2026-11-30 | 2026-12-23 | unknown |
+| [yfinance](entries/finance-quant/ranaroussi-yfinance.md) ⚑ | 26,039 | 3,507 | 週次 | 14 | 2026-11-28 | 2026-11-29 | 2026-12-23 | Apache-2.0 |
+| [backtrader](entries/finance-quant/mementum-backtrader.md) | 23,792 | 5,332 | 停滞 | 0 | 2024-08-19 | 2026-11-23 | 2026-12-23 | GPL-3.0 |
+| [AI-Trader](entries/finance-quant/hkuds-ai-trader.md) ⚑ | 23,710 | 3,546 | 週次 | 9 | 2026-12-20 | 2026-12-23 | 2026-12-23 | unknown |
+| [AKShare](entries/finance-quant/akfamily-akshare.md) ⚑ | 23,446 | 3,583 | 毎日 | 100+ | 2026-11-20 | 2026-11-23 | 2026-12-23 | MIT |
+| [QuantConnect LEAN](entries/finance-quant/quantconnect-lean.md) ⚑ | 22,770 | 5,469 | 毎日 | 91 | 2026-11-27 | 2026-11-29 | 2026-12-23 | Apache-2.0 |
+| [OpenStock](entries/finance-quant/open-dev-society-openstock.md) ⚑ | 22,572 | 2,809 | 毎日 | 100+ | 2026-12-20 | 2026-12-21 | 2026-12-23 | AGPL-3.0 |
+| [machine-learning-for-trading](entries/finance-quant/stefan-jansen-machine-learning-for-trading.md) | 22,010 | 5,811 | 週次 | 14 | 2026-11-22 | 2026-11-23 | 2026-12-23 | MIT |
+| [FinGPT](entries/finance-quant/ai4finance-foundation-fingpt.md) ⚑ | 21,846 | 3,089 | 週次 | 7 | 2026-12-15 | 2026-12-23 | 2026-12-23 | MIT |
+| [Hummingbot](entries/finance-quant/hummingbot-hummingbot.md) ⚑ | 21,424 | 5,183 | 毎日 | 65 | 2026-11-27 | 2026-11-29 | 2026-12-23 | Apache-2.0 |
+| [Prophet](entries/finance-quant/meta-prophet.md) ⚑ | 20,568 | 4,665 | 毎日 | 22 | 2026-12-07 | 2026-12-23 | 2026-12-23 | MIT |
+| [Zipline (Quantopian)](entries/finance-quant/quantopian-zipline.md) | 20,265 | 5,066 | 停滞 | 0 | 2024-02-13 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
+| [阿布量化（abu）](entries/finance-quant/bbfamily-abu.md) ⚑ | 19,448 | 4,813 | 停滞 | 0 | 2026-10-16 | 2026-12-21 | 2026-12-23 | GPL-3.0 |
+| [Qbot](entries/finance-quant/ufund-me-qbot.md) ⚑ | 18,949 | 2,634 | 停滞 | 0 | 2026-03-11 | 2026-12-21 | 2026-12-23 | MIT |
+| [Lightweight Charts](entries/finance-quant/tradingview-lightweight-charts.md) | 17,957 | 2,740 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
+| [QuestDB](entries/finance-quant/questdb-questdb.md) ⚑ | 17,610 | 1,728 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
+| [AI Berkshire](entries/finance-quant/xbtlin-ai-berkshire.md) ⚑ | 17,539 | 2,534 | 毎日 | 81 | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
+| [Sure](entries/finance-quant/we-promise-sure.md) ⚑ | 17,447 | 1,537 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | AGPL-3.0 |
+| [FinRL](entries/finance-quant/ai4finance-foundation-finrl.md) ⚑ | 17,175 | 3,664 | 週次 | 6 | 2026-11-18 | 2026-11-23 | 2026-12-23 | MIT |
+| [InStock 股票系统](entries/finance-quant/myhhub-stock.md) ⚑ | 15,705 | 3,188 | 停滞 | 0 | 2026-04-02 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
+| [Awesome Systematic Trading](entries/finance-quant/paperswithbacktest-awesome-systematic-trading.md) ⚑ | 15,609 | 1,896 | 月次 | 2 | 2026-11-21 | 2026-11-24 | 2026-12-23 | unknown |
+| [SciPy](entries/finance-quant/scipy-scipy.md) ⚑ | 15,329 | 6,258 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | BSD-3-Clause |
+| [GS Quant](entries/finance-quant/goldmansachs-gs-quant.md) ⚑ | 14,512 | 2,029 | 週次 | 9 | 2026-11-27 | 2026-11-29 | 2026-12-23 | Apache-2.0 |
+| [QuantDinger](entries/finance-quant/openbyteinc-quantdinger.md) ⚑ | 13,931 | 2,831 | 毎日 | 71 | 2026-11-22 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
+| [NOFX](entries/finance-quant/nofxaios-nofx.md) ⚑ | 13,389 | 3,073 | 月次 | 0 | 2026-11-04 | 2026-12-06 | 2026-12-23 | AGPL-3.0 |
+| [TA-Lib Python](entries/finance-quant/ta-lib-ta-lib-python.md) | 12,428 | 2,016 | 毎日 | 29 | 2026-11-21 | 2026-11-23 | 2026-12-23 | BSD-2-Clause |
+| [a-stock-data](entries/finance-quant/simonlin1212-a-stock-data.md) ⚑ | 12,083 | 2,186 | 週次 | 4 | 2026-11-03 | 2026-11-28 | 2026-12-23 | Apache-2.0 |
+| [quant-trading](entries/finance-quant/je-suis-tm-quant-trading.md) | 11,338 | 1,978 | 停滞 | 0 | 2026-06-20 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
+| [StockSharp (S#)](entries/finance-quant/stocksharp-stocksharp.md) ⚑ | 11,295 | 2,345 | 毎日 | 48 | 2026-12-19 | 2026-12-23 | 2026-12-23 | unknown |
+| [uPlot](entries/finance-quant/leeoniya-uplot.md) ⚑ | 10,760 | 477 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-23 | MIT |
+| [vectorbt](entries/finance-quant/polakowo-vectorbt.md) | 9,925 | 1,325 | 毎日 | 25 | 2026-11-11 | 2026-11-23 | 2026-12-23 | Apache-2.0 + Commons Clause（販売不可） |
+| [PyMC](entries/finance-quant/pymc-devs-pymc.md) ⚑ | 9,895 | 2,457 | 毎日 | 27 | 2026-12-22 | 2026-12-23 | 2026-12-23 | unknown |
+| [NVIDIA cuDF](entries/finance-quant/nvidia-cudf.md) ⚑ | 9,842 | 1,186 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
+| [tsfresh](entries/finance-quant/blue-yonder-tsfresh.md) ⚑ | 9,507 | 1,305 | 毎日 | 25 | 2026-12-20 | 2026-12-21 | 2026-12-23 | MIT |
+| [Backtesting.py](entries/finance-quant/kernc-backtesting.py.md) ⚑ | 9,464 | 1,629 | 停滞 | 0 | 2026-08-05 | 2026-12-23 | 2026-12-23 | AGPL-3.0 |
+| [Sequoia-X](entries/finance-quant/sngyai-sequoia-x.md) ⚑ | 9,391 | 1,814 | 週次 | 11 | 2026-12-21 | 2026-12-21 | 2026-12-23 | unknown |
+| [CatBoost](entries/finance-quant/catboost-catboost.md) ⚑ | 9,257 | 1,372 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
+| [The Day Trader skill](entries/finance-quant/jakeschincariol-day-trader-skill.md) ⚑ | 9,255 | 2,205 | 停滞 | 0 | 2026-10-20 | 2026-11-23 | 2026-12-23 | MIT |
+| [stock](entries/finance-quant/rockyzsu-stock.md) ⚑ | 9,228 | 1,699 | 停滞 | 0 | 2026-04-17 | 2026-12-08 | 2026-12-23 | BSD-3-Clause |
+| [Jesse](entries/finance-quant/jesse-ai-jesse.md) ⚑ | 8,846 | 1,299 | 毎日 | 60 | 2026-11-28 | 2026-11-29 | 2026-12-23 | MIT |
+| [go-stock](entries/finance-quant/arvinlovegood-go-stock.md) ⚑ | 8,463 | 1,477 | 毎日 | 100+ | 2026-12-20 | 2026-12-21 | 2026-12-23 | GPL-3.0 |
+| [TSP（A股智能量化工作台）](entries/finance-quant/shy3130-tick-stock-panel.md) ⚑ | 8,170 | 2,014 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-23 | MIT |
+| [Claude Trading Skills](entries/finance-quant/tradermonty-claude-trading-skills.md) ⚑ | 8,012 | 1,503 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
+| [QuantStats](entries/finance-quant/ranaroussi-quantstats.md) | 7,908 | 1,307 | 月次 | 1 | 2026-11-02 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
+| [UZI-Skill（游资 Skills）](entries/finance-quant/wbh604-uzi-skill.md) ⚑ | 7,791 | 1,091 | 週次 | 5 | 2026-11-23 | 2026-12-08 | 2026-12-23 | MIT |
+| [同花顺金融数据（Financial-API）](entries/finance-quant/hithink-tech-org-financial-api.md) ⚑ | 7,377 | 695 | 週次 | 19 | 2026-12-18 | 2026-12-22 | 2026-12-23 | MIT |
+| [AI Quantitative Trading Bot](entries/finance-quant/charliedream1-ai_quant_trade.md) | 6,789 | 1,255 | 毎日 | 34 | 2026-11-24 | 2026-11-26 | 2026-12-23 | Apache-2.0 |
+| [Chronos](entries/finance-quant/amazon-science-chronos-forecasting.md) ⚑ | 6,613 | 812 | 週次 | 19 | 2026-12-22 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
+| [投资入门指南](entries/finance-quant/xuchonglang-investing-for-beginners.md) ⚑ | 5,971 | 419 | 月次 | 1 | 2026-12-01 | 2026-12-21 | 2026-12-23 | unknown |
+| [Superalgos](entries/finance-quant/superalgos-superalgos.md) ⚑ | 5,867 | 5,981 | 停滞 | 0 | 2026-12-21 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
+| [TradingMCP](entries/finance-quant/atilaahmettaner-tradingmcp.md) ⚑ | 5,370 | 1,042 | 週次 | 17 | 2026-12-02 | 2026-12-05 | 2026-12-23 | MIT |
+| [Technical Analysis Library in Python (ta)](entries/finance-quant/bukosabino-ta.md) ⚑ | 5,287 | 1,165 | 停滞 | 0 | 2026-03-18 | 2026-12-23 | 2026-12-23 | MIT |
+| [GluonTS](entries/finance-quant/awslabs-gluonts.md) ⚑ | 5,275 | 852 | 週次 | 6 | 2026-12-18 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
+| [HftBacktest](entries/finance-quant/nkaz001-hftbacktest.md) ⚑ | 5,266 | 1,001 | 停滞 | 0 | 2025-12-23 | 2026-12-23 | 2026-12-23 | MIT |
+| [StatsForecast](entries/finance-quant/nixtla-statsforecast.md) ⚑ | 5,039 | 471 | 週次 | 6 | 2026-12-23 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
+| [PyTorch Forecasting](entries/finance-quant/sktime-pytorch-forecasting.md) ⚑ | 5,037 | 995 | 週次 | 18 | 2026-12-22 | 2026-12-23 | 2026-12-23 | MIT |
+| [Quant-Wiki](entries/finance-quant/llmquant-quant-wiki.md) ⚑ | 4,533 | 359 | 停滞 | 0 | 2026-04-16 | 2026-12-21 | 2026-12-23 | unknown |
+| [mplfinance](entries/finance-quant/matplotlib-mplfinance.md) ⚑ | 4,487 | 682 | 停滞 | 0 | 2024-08-08 | 2026-12-23 | 2026-12-23 | unknown |
+| [TensorFlow Probability](entries/finance-quant/tensorflow-probability.md) ⚑ | 4,453 | 1,134 | 月次 | 0 | 2026-11-09 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
+| [KLineChart](entries/finance-quant/klinecharts-klinechart.md) ⚑ | 4,438 | 1,046 | 月次 | 0 | 2026-12-16 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
+| [ElegantRL](entries/finance-quant/ai4finance-foundation-elegantrl.md) ⚑ | 4,388 | 977 | 停滞 | 0 | 2026-02-20 | 2026-12-23 | 2026-12-23 | unknown |
+| [ZVT](entries/finance-quant/zvtvz-zvt.md) ⚑ | 4,353 | 1,012 | 停滞 | 0 | 2026-07-01 | 2026-12-23 | 2026-12-23 | MIT |
+| [Serenity.skill](entries/finance-quant/muxuuu-serenity-skill.md) ⚑ | 4,227 | 642 | 停滞 | 0 | 2026-10-11 | 2026-12-23 | 2026-12-23 | MIT |
+| [TradingAgents-Astock](entries/finance-quant/simonlin1212-tradingagents-astock.md) ⚑ | 4,165 | 1,031 | 月次 | 0 | 2026-10-30 | 2026-12-05 | 2026-12-23 | Apache-2.0 |
+| [FinRL-X](entries/finance-quant/ai4finance-foundation-finrl-trading.md) ⚑ | 3,964 | 1,141 | 月次 | 0 | 2026-09-18 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
+| [Vibe Research](entries/finance-quant/simonlin1212-vibe-research.md) ⚑ | 3,860 | 723 | 週次 | 9 | 2026-11-12 | 2026-11-23 | 2026-12-23 | MIT |
+| [QSTrader](entries/finance-quant/mhallsmoore-qstrader.md) ⚑ | 3,501 | 928 | 停滞 | 0 | 2024-06-30 | 2026-12-23 | 2026-12-23 | MIT |
+| [FinancePy](entries/finance-quant/financepy-org-financepy.md) ⚑ | 3,285 | 505 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | GPL-3.0 |
+| [CloddsBot](entries/finance-quant/alsk1992-cloddsbot.md) ⚑ | 3,194 | 406 | 停滞 | 0 | 2026-12-11 | 2026-12-22 | 2026-12-23 | MIT |
+| [jev-trader](entries/finance-quant/jarrodwatts-jev-trader.md) ⚑ | 3,151 | 599 | 月次 | 0 | 2026-10-13 | 2026-11-23 | 2026-12-23 | MIT |
+| [cryptofeed](entries/finance-quant/bmoscon-cryptofeed.md) | 3,044 | 799 | 毎日 | 53 | 2026-11-23 | 2026-11-23 | 2026-12-23 | AGPL-3.0 |
+| [QuantSkills](entries/finance-quant/quantskills-quantskills.md) | 2,886 | 279 | 毎日 | 43 | 2026-11-19 | 2026-11-23 | 2026-12-23 | unknown |
+| [Gloom](entries/finance-quant/gloom-sh-gloomberb.md) ⚑ | 2,790 | 212 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
+| [skfolio](entries/finance-quant/skfolio-skfolio.md) | 2,671 | 320 | 毎日 | 63 | 2026-11-23 | 2026-11-23 | 2026-12-23 | BSD-3-Clause |
+| [ArcticDB](entries/finance-quant/man-group-arcticdb.md) ⚑ | 2,668 | 240 | 毎日 | 61 | 2026-11-28 | 2026-11-29 | 2026-12-23 | unknown |
+| [Binance Public Data](entries/finance-quant/binance-binance-public-data.md) ⚑ | 2,621 | 633 | 月次 | 1 | 2026-12-21 | 2026-12-21 | 2026-12-23 | unknown |
+| [PanWatch](entries/finance-quant/tnt-likely-panwatch.md) ⚑ | 2,567 | 460 | 毎日 | 51 | 2026-11-24 | 2026-11-24 | 2026-12-23 | MIT |
+| [ATLAS](entries/finance-quant/chrisworsey55-atlas-gic.md) ⚑ | 2,465 | 440 | 停滞 | 0 | 2026-09-22 | 2026-11-25 | 2026-12-23 | unknown |
+| [FinTA (Financial Technical Analysis)](entries/finance-quant/peerchemist-finta.md) ⚑ | 2,264 | 715 | 停滞 | 0 | 2022-07-24 | 2026-12-21 | 2026-12-23 | LGPL-3.0 |
+| [easy-stock：A股 AI 智能投研工作台](entries/finance-quant/jundizhou-easy-stock.md) ⚑ | 2,077 | 245 | 毎日 | 81 | 2026-11-25 | 2026-11-27 | 2026-12-23 | unknown |
+| [global-stock-data](entries/finance-quant/simonlin1212-global-stock-data.md) ⚑ | 1,990 | 300 | 月次 | 0 | 2026-11-02 | 2026-12-05 | 2026-12-23 | Apache-2.0 |
+| [FinRL-Meta](entries/finance-quant/ai4finance-foundation-finrl-meta.md) ⚑ | 1,977 | 757 | 月次 | 0 | 2026-12-08 | 2026-12-23 | 2026-12-23 | MIT |
+| [基估宝-实时基金估值](entries/finance-quant/hzm0321-real-time-fund.md) ⚑ | 1,800 | 511 | 週次 | 8 | 2026-12-03 | 2026-12-03 | 2026-12-23 | AGPL-3.0 |
+| [TradingView Screener API (tvscreener)](entries/finance-quant/deepentropy-tvscreener.md) ⚑ | 1,775 | 251 | 月次 | 2 | 2026-11-01 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
+| [MAPIE](entries/finance-quant/scikit-learn-contrib-mapie.md) ⚑ | 1,728 | 214 | 週次 | 4 | 2026-12-09 | 2026-12-23 | 2026-12-23 | BSD-3-Clause |
+| [FinanceDataReader](entries/finance-quant/financedata-financedatareader.md) ⚑ | 1,589 | 416 | 毎日 | 69 | 2026-12-10 | 2026-12-21 | 2026-12-23 | MIT |
+| [Massive Python Client](entries/finance-quant/massive-com-client-python.md) ⚑ | 1,523 | 362 | 週次 | 8 | 2026-12-21 | 2026-12-23 | 2026-12-23 | MIT |
+| [pykalman](entries/finance-quant/pykalman-pykalman.md) ⚑ | 1,347 | 412 | 停滞 | 0 | 2026-04-20 | 2026-12-23 | 2026-12-23 | unknown |
+| [MLForecast](entries/finance-quant/nixtla-mlforecast.md) ⚑ | 1,322 | 169 | 週次 | 17 | 2026-12-18 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
+| [OpenTick](entries/finance-quant/ritonchain-opentick.md) ⚑ | 1,287 | 183 | 週次 | 11 | 2026-12-20 | 2026-12-22 | 2026-12-23 | MIT |
+| [DefiLlama Adapters](entries/finance-quant/defillama-defillama-adapters.md) ⚑ | 1,283 | 8,138 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-23 | unknown |
+| [prediction-market-backtesting](entries/finance-quant/evan-kolberg-prediction-market-backtesting.md) ⚑ | 1,272 | 206 | 停滞 | 0 | 2026-05-16 | 2026-11-23 | 2026-12-23 | unknown |
+| [Vibe AStock](entries/finance-quant/simonlin1212-vibe-astock.md) ⚑ | 1,230 | 330 | 月次 | 2 | 2026-11-28 | 2026-12-13 | 2026-12-23 | Apache-2.0 |
+| [Flint](entries/finance-quant/twosigma-flint.md) ⚑ | 1,224 | 201 | 停滞 | 0 | 2020-07-03 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
+| [Hyper Alpha Arena](entries/finance-quant/hammergpt-hyper-alpha-arena.md) ⚑ | 1,223 | 282 | 停滞 | 0 | 2026-11-03 | 2026-12-19 | 2026-12-23 | Apache-2.0 |
+| [pumpfun-bonkfun-bot](entries/finance-quant/chainstacklabs-pumpfun-bonkfun-bot.md) ⚑ | 1,124 | 381 | 週次 | 13 | 2026-12-13 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
+| [Awesome ChatGPT Trading](entries/finance-quant/51bodila-awesome-chatgpt-trading.md) ⚑ | 1,022 | 119 | 週次 | 18 | 2026-12-12 | 2026-12-14 | 2026-12-23 | unknown |
+| [11Charts](entries/finance-quant/11charts-11charts-app.md) ⚑ | 1,014 | 292 | 週次 | 11 | 2026-12-20 | 2026-12-21 | 2026-12-23 | unknown |
+| [DSGE.jl — New York Fed DSGE Model](entries/finance-quant/frbny-dsge-dsge.jl.md) ⚑ | 974 | 243 | 停滞 | 0 | 2026-10-30 | 2026-12-22 | 2026-12-23 | BSD-3-Clause |
+| [Market Research Cockpit](entries/finance-quant/thebiggavin-marketingdashboard.md) ⚑ | 758 | 112 | 週次 | 9 | 2026-12-16 | 2026-12-22 | 2026-12-23 | MIT |
+| [pybit](entries/finance-quant/bybit-exchange-pybit.md) ⚑ | 684 | 14 | 週次 | 8 | 2026-12-21 | 2026-12-21 | 2026-12-23 | unknown |
+| [DegenView](entries/finance-quant/degenview-degenview.md) ⚑ | 625 | 149 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | GPL-3.0 |
+| [Frankfurt Hedgehogs — IMC Prosperity 3戦略と知見](entries/finance-quant/timodiehm-imc-prosperity-3.md) ⚑ | 610 | 96 | 停滞 | 0 | 2025-06-23 | 2026-11-29 | 2026-12-23 | unknown |
+| [HyperGrok Trading Desk](entries/finance-quant/galleonlabs-hypergrok-trading-desk.md) ⚑ | 596 | 134 | 毎日 | 29 | 2026-11-22 | 2026-11-23 | 2026-12-23 | MIT |
+| [serenity-stock-choke](entries/finance-quant/fadewalk-serenity-stock-choke.md) | 537 | 56 | 月次 | 0 | 2026-10-06 | 2026-11-23 | 2026-12-23 | MIT |
+| [Finance Quant Skills](entries/finance-quant/lzwme-finance-quant-skills.md) ⚑ | 517 | 89 | 週次 | 7 | 2026-11-10 | 2026-12-05 | 2026-12-23 | unknown |
+| [A-Share Quant Selector](entries/finance-quant/dzy-hw-xd-a-share-quant-selector.md) | 515 | 109 | 停滞 | 0 | 2026-09-08 | 2026-11-23 | 2026-12-23 | MIT |
+| [Risk-Aware Trading Agents](entries/finance-quant/jackson-cmd-risk-aware-trading-agents.md) ⚑ | 492 | 86 | 毎日 | 63 | 2026-11-26 | 2026-11-28 | 2026-12-23 | MIT |
+| [AI Agent Lens](entries/finance-quant/roan-maverick-tradingview-indicator-for-ai-agents.md) ⚑ | 483 | 85 | 月次 | 0 | 2026-11-13 | 2026-12-20 | 2026-12-23 | MIT |
+| [USAspending API](entries/finance-quant/fedspendingtransparency-usaspending-api.md) ⚑ | 478 | 178 | 毎日 | 90 | 2026-12-21 | 2026-12-22 | 2026-12-23 | CC0-1.0 |
+| [Everything Claude Trading](entries/finance-quant/brainbytes-dev-everything-claude-trading.md) ⚑ | 424 | 86 | 停滞 | 0 | 2026-03-14 | 2026-12-23 | 2026-12-23 | MIT |
+| [Coinbase Advanced API Python SDK](entries/finance-quant/coinbase-coinbase-advanced-py.md) ⚑ | 371 | 138 | 停滞 | 0 | 2026-10-19 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
+| [Aurelio](entries/finance-quant/losalossantos-aurelio-finance.md) ⚑ | 353 | 99 | 月次 | 3 | 2026-10-30 | 2026-11-23 | 2026-12-23 | MIT |
+| [Orderbook](entries/finance-quant/bmoscon-orderbook.md) ⚑ | 324 | 62 | 月次 | 0 | 2026-11-05 | 2026-12-23 | 2026-12-23 | GPL-3.0 |
+| [polymarket-trade-engine](entries/finance-quant/kaustubhpatange-polymarket-trade-engine.md) ⚑ | 324 | 91 | 停滞 | 0 | 2026-06-08 | 2026-11-23 | 2026-12-23 | MIT |
+| [PumpDesk](entries/finance-quant/swcstudiospace-pumpdesk.md) ⚑ | 317 | 112 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-23 | AGPL-3.0 |
+| [BreakoutAnalysis](entries/finance-quant/calesthio-breakoutanalysis.md) ⚑ | 288 | 72 | 停滞 | 0 | 2026-02-23 | 2026-11-23 | 2026-12-23 | MIT |
+| [OpenTrade](entries/finance-quant/opentradeoss-opentrade.md) ⚑ | 271 | 27 | 月次 | 2 | 2026-11-26 | 2026-12-19 | 2026-12-23 | unknown |
+| [PumpGrok](entries/finance-quant/swcstudiospace-pumpgrok.md) ⚑ | 266 | 99 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | AGPL-3.0 |
+| [Jev Trade](entries/finance-quant/aowang-ai-jev-trade.md) ⚑ | 234 | 40 | 月次 | 2 | 2026-12-14 | 2026-12-16 | 2026-12-23 | unknown |
+| [Grok-Bot-Trader](entries/finance-quant/roan-maverick-grok-bot-trader.md) ⚑ | 217 | 52 | 週次 | 5 | 2026-12-01 | 2026-12-21 | 2026-12-23 | MIT |
+| [stocks agent — Risk-Aware Trading Agents](entries/finance-quant/yyexee-stocks-agent.md) ⚑ | 200 | 6 | 週次 | 13 | 2026-12-18 | 2026-12-21 | 2026-12-23 | MIT |
+| [Econometric Methods for Macroeconomics](entries/finance-quant/mikkelpm-macro_econometrics.md) ⚑ | 167 | 33 | 停滞 | 0 | 2026-10-30 | 2026-12-22 | 2026-12-23 | MIT |
+| [BEARX Toolbox](entries/finance-quant/european-central-bank-bear-toolbox.md) ⚑ | 148 | 44 | 停滞 | 0 | 2026-07-01 | 2026-12-22 | 2026-12-23 | unknown |
+| [pypbo](entries/finance-quant/esvhd-pypbo.md) ⚑ | 147 | 49 | 停滞 | 0 | 2026-07-06 | 2026-12-23 | 2026-12-23 | AGPL-3.0 |
+| [Empyrical Reloaded](entries/finance-quant/stefan-jansen-empyrical-reloaded.md) ⚑ | 140 | 58 | 週次 | 13 | 2026-12-22 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
+| [BeforeIT.jl](entries/finance-quant/bancaditalia-beforeit.jl.md) | 131 | 24 | 月次 | 0 | 2026-11-11 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
+| [TradingView Indicator for GPT-6.3 Astra](entries/finance-quant/roan-maverick-tradingview-indicator-for-gpt-6.3-astra.md) ⚑ | 130 | 35 | 週次 | 5 | 2026-12-13 | 2026-12-21 | 2026-12-23 | MIT |
+| [AI Trading Desk](entries/finance-quant/blsssdsavip-ai-trading-desk.md) ⚑ | 128 | 30 | 毎日 | 29 | 2026-12-17 | 2026-12-21 | 2026-12-23 | unknown |
+| [Pulse](entries/finance-quant/fatwang2-pulse.md) ⚑ | 125 | 14 | 毎日 | 59 | 2026-11-16 | 2026-11-22 | 2026-12-23 | MIT |
+| [OctoBot Prediction Market](entries/finance-quant/drakkar-software-octobot-prediction-market.md) ⚑ | 124 | 26 | 停滞 | 0 | 2026-03-30 | 2026-12-22 | 2026-12-23 | GPL-3.0 |
+| [Crypto Trading Desk](entries/finance-quant/hugoguerrap-crypto-claude-desk.md) ⚑ | 123 | 32 | 停滞 | 0 | 2026-08-23 | 2026-11-22 | 2026-12-23 | MIT |
+| [kline-structure-chart](entries/finance-quant/xiongcp-stock-skill.md) ⚑ | 122 | 2 | 毎日 | 67 | 2026-11-18 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
+| [Stock-Picker](entries/finance-quant/cbzhang86-stock-picker.md) ⚑ | 84 | 25 | 停滞 | 0 | 2026-12-09 | 2026-12-21 | 2026-12-23 | unknown |
+| [beaapi](entries/finance-quant/us-bea-beaapi.md) ⚑ | 71 | 15 | 月次 | 1 | 2026-12-21 | 2026-12-22 | 2026-12-23 | CC0-1.0 |
+| [Black-it: ABMパラメータ較正ツールボックス](entries/finance-quant/bancaditalia-black-it.md) ⚑ | 61 | 1 | 停滞 | 0 | 2026-06-11 | 2026-12-22 | 2026-12-23 | AGPL-3.0 |
+| [StateSpaceEcon.jl](entries/finance-quant/bankofcanada-statespaceecon.jl.md) ⚑ | 54 | 16 | 月次 | 3 | 2026-11-25 | 2026-12-22 | 2026-12-23 | BSD-3-Clause |
+| [TalyxTerminal](entries/finance-quant/talyxterminal-talyxterminal.md) ⚑ | 48 | 6 | 週次 | 4 | 2026-11-25 | 2026-11-28 | 2026-12-23 | Apache-2.0 |
+| [Polymarket AI Trading Bot](entries/finance-quant/leftamber-polymarket-ai-trading-bot.md) ⚑ | 46 | 31 | 月次 | 0 | 2026-10-21 | 2026-12-22 | 2026-12-23 | unknown |
+| [Awesome Grok Bot Trading](entries/finance-quant/51bodila-awesome-grokbot-trading.md) ⚑ | 45 | 10 | 月次 | 2 | 2026-12-11 | 2026-12-12 | 2026-12-23 | unknown |
+| [Forecast Evaluation Package](entries/finance-quant/bank-of-england-forecast_evaluation.md) ⚑ | 34 | 14 | 毎日 | 24 | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
+| [Pine Scripts by WavesUnchained](entries/finance-quant/casoon-pine-scripts.md) ⚑ | 33 | 6 | 週次 | 19 | 2026-12-20 | 2026-12-21 | 2026-12-23 | MIT |
+| [TimeSeriesEcon.jl](entries/finance-quant/bankofcanada-timeseriesecon.jl.md) ⚑ | 33 | 7 | 月次 | 2 | 2026-11-25 | 2026-12-22 | 2026-12-23 | BSD-3-Clause |
+| [Auramaur](entries/finance-quant/darriey-auramaur.md) ⚑ | 15 | 10 | 停滞 | 0 | 2026-10-31 | 2026-12-22 | 2026-12-23 | MIT |
+| [trade-jev](entries/finance-quant/justinhe16-trade-jev.md) ⚑ | 14 | 3 | 毎日 | 21 | 2026-11-18 | 2026-11-23 | 2026-12-23 | MIT |
+| [Policy Rules Database (PRD)](entries/finance-quant/research-division-policy-rules-database.md) | 13 | 8 | 週次 | 7 | 2026-12-14 | 2026-12-22 | 2026-12-23 | GPL-3.0 |
+| [AlgoMaschine Kit](entries/finance-quant/algomaschine-algomaschine-kit.md) ⚑ | 9 | 1 | 月次 | 0 | 2026-10-23 | 2026-12-21 | 2026-12-23 | MIT |
+| [OPERA: Open-Source Prediction Evaluation and Real-Time Analysis](entries/finance-quant/bank-of-england-opera-eco.md) ⚑ | 4 | 1 | 週次 | 18 | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
+| [Jev Paper Trader](entries/finance-quant/mojoai-king-jev-paper-trader.md) ⚑ | 3 | 1 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | unknown |
+| [PolyCrab](entries/finance-quant/drunktrader-polycrab.md) ⚑ | 3 | 1 | 月次 | 0 | 2026-11-06 | 2026-12-22 | 2026-12-23 | MIT |
+| [Staggered-Combination MIDAS](entries/finance-quant/bank-of-england-nowcast-midas.md) ⚑ | 3 | 3 | 月次 | 2 | 2026-12-15 | 2026-12-22 | 2026-12-23 | MIT |
+| [Polymarket AI Trader](entries/finance-quant/pallaoro-polymarket-ai-trading.md) ⚑ | 2 | 1 | 停滞 | 0 | 2026-06-08 | 2026-12-22 | 2026-12-23 | unknown |
+| [agentic-trader](entries/finance-quant/dylanmccavitt-agentic-trader.md) ⚑ | 2 | 0 | 停滞 | 0 | 2026-06-13 | 2026-12-19 | 2026-12-23 | MIT |
+| [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
+| [Trimtab](entries/finance-quant/dino1x-trimtab.md) ⚑ | 0 | 1 | 月次 | 0 | 2026-11-14 | 2026-12-21 | 2026-12-23 | MIT |
+| [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-23 | MIT |
+
 ### 画像生成・編集（168）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
@@ -3827,177 +4014,6 @@
 | [Stable Diffusion WebUI Forge - Neo](entries/image-gen/andyanttle-sd-webui-forge-classic-extended.md) | 0 | 0 | 毎日 | 100+ | 2026-12-16 | 2026-12-20 | 2026-12-23 | AGPL-3.0 |
 | [pipecat-gmicloud-image](entries/image-gen/jayanng-pipecat-gmicloud-image.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-21 | 2026-12-22 | 2026-12-23 | BSD-2-Clause |
 | [pixelbanana skills](entries/image-gen/moulru-pixelbanana-skills.md) | 0 | 0 | 週次 | 6 | 2026-12-14 | 2026-12-20 | 2026-12-23 | MIT |
-
-### 金融・クオンツ（166）
-
-| 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
-|---|---:|---:|---|---:|---|---|---|---|
-| [TradingAgents](entries/finance-quant/tauricresearch-tradingagents.md) ⚑ | 123,596 | 23,671 | 毎日 | 23 | 2026-11-17 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
-| [Open Data Platform by OpenBB (ODP)](entries/finance-quant/openbq-org-openbb.md) ⚑ | 75,675 | 7,894 | 週次 | 14 | 2026-11-18 | 2026-11-23 | 2026-12-23 | unknown |
-| [股票智能分析系统（daily_stock_analysis）](entries/finance-quant/zhulinsen-daily_stock_analysis.md) ⚑ | 73,983 | 58,203 | 毎日 | 86 | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
-| [Apache ECharts](entries/finance-quant/apache-echarts.md) | 68,028 | 19,915 | 毎日 | 43 | 2026-12-15 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
-| [AI Hedge Fund](entries/finance-quant/virattt-ai-hedge-fund.md) ⚑ | 64,894 | 11,397 | 週次 | 16 | 2026-11-09 | 2026-11-29 | 2026-12-23 | MIT |
-| [Freqtrade](entries/finance-quant/freqtrade-freqtrade.md) | 57,194 | 11,802 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | GPL-3.0 |
-| [Qlib](entries/finance-quant/microsoft-qlib.md) ⚑ | 50,674 | 7,990 | 月次 | 0 | 2026-11-04 | 2026-11-29 | 2026-12-23 | MIT |
-| [Kronos](entries/finance-quant/shiyu-coder-kronos.md) | 48,118 | 7,973 | 停滞 | 0 | 2026-04-13 | 2026-11-23 | 2026-12-23 | MIT |
-| [VeighNa（vn.py）](entries/finance-quant/vnpy-vnpy.md) ⚑ | 46,473 | 12,617 | 月次 | 0 | 2026-11-11 | 2026-11-23 | 2026-12-23 | MIT |
-| [CCXT](entries/finance-quant/ccxt-ccxt.md) | 44,974 | 8,996 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
-| [Claude for Financial Services](entries/finance-quant/anthropics-financial-services.md) ⚑ | 41,691 | 5,819 | 月次 | 2 | 2026-11-30 | 2026-12-05 | 2026-12-23 | Apache-2.0 |
-| [Vibe-Trading](entries/finance-quant/hkuds-vibe-trading.md) ⚑ | 38,725 | 6,312 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-23 | MIT |
-| [Fincept Terminal](entries/finance-quant/fincept-corporation-finceptterminal.md) ⚑ | 34,114 | 4,891 | 毎日 | 26 | 2026-11-19 | 2026-11-23 | 2026-12-23 | AGPL-3.0 |
-| [NautilusTrader](entries/finance-quant/nautechsystems-nautilus_trader.md) ⚑ | 31,755 | 4,337 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | LGPL-3.0 |
-| [awesome-quant](entries/finance-quant/wilsonfreitas-awesome-quant.md) | 30,857 | 4,407 | 週次 | 15 | 2026-11-23 | 2026-11-23 | 2026-12-23 | unknown |
-| [Dexter](entries/finance-quant/virattt-dexter.md) ⚑ | 28,046 | 3,465 | 月次 | 0 | 2026-09-23 | 2026-11-30 | 2026-12-23 | unknown |
-| [yfinance](entries/finance-quant/ranaroussi-yfinance.md) ⚑ | 26,039 | 3,507 | 週次 | 14 | 2026-11-28 | 2026-11-29 | 2026-12-23 | Apache-2.0 |
-| [backtrader](entries/finance-quant/mementum-backtrader.md) | 23,792 | 5,332 | 停滞 | 0 | 2024-08-19 | 2026-11-23 | 2026-12-23 | GPL-3.0 |
-| [AKShare](entries/finance-quant/akfamily-akshare.md) ⚑ | 23,446 | 3,583 | 毎日 | 100+ | 2026-11-20 | 2026-11-23 | 2026-12-23 | MIT |
-| [QuantConnect LEAN](entries/finance-quant/quantconnect-lean.md) ⚑ | 22,770 | 5,469 | 毎日 | 91 | 2026-11-27 | 2026-11-29 | 2026-12-23 | Apache-2.0 |
-| [OpenStock](entries/finance-quant/open-dev-society-openstock.md) ⚑ | 22,572 | 2,809 | 毎日 | 100+ | 2026-12-20 | 2026-12-21 | 2026-12-23 | AGPL-3.0 |
-| [machine-learning-for-trading](entries/finance-quant/stefan-jansen-machine-learning-for-trading.md) | 22,010 | 5,811 | 週次 | 14 | 2026-11-22 | 2026-11-23 | 2026-12-23 | MIT |
-| [Hummingbot](entries/finance-quant/hummingbot-hummingbot.md) ⚑ | 21,424 | 5,183 | 毎日 | 65 | 2026-11-27 | 2026-11-29 | 2026-12-23 | Apache-2.0 |
-| [Prophet](entries/finance-quant/meta-prophet.md) ⚑ | 20,568 | 4,665 | 毎日 | 22 | 2026-12-07 | 2026-12-23 | 2026-12-23 | MIT |
-| [Zipline (Quantopian)](entries/finance-quant/quantopian-zipline.md) | 20,265 | 5,066 | 停滞 | 0 | 2024-02-13 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
-| [阿布量化（abu）](entries/finance-quant/bbfamily-abu.md) ⚑ | 19,448 | 4,813 | 停滞 | 0 | 2026-10-16 | 2026-12-21 | 2026-12-23 | GPL-3.0 |
-| [Qbot](entries/finance-quant/ufund-me-qbot.md) ⚑ | 18,949 | 2,634 | 停滞 | 0 | 2026-03-11 | 2026-12-21 | 2026-12-23 | MIT |
-| [Lightweight Charts](entries/finance-quant/tradingview-lightweight-charts.md) | 17,957 | 2,740 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
-| [AI Berkshire](entries/finance-quant/xbtlin-ai-berkshire.md) ⚑ | 17,539 | 2,534 | 毎日 | 81 | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
-| [Sure](entries/finance-quant/we-promise-sure.md) ⚑ | 17,447 | 1,537 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | AGPL-3.0 |
-| [FinRL](entries/finance-quant/ai4finance-foundation-finrl.md) ⚑ | 17,175 | 3,664 | 週次 | 6 | 2026-11-18 | 2026-11-23 | 2026-12-23 | MIT |
-| [InStock 股票系统](entries/finance-quant/myhhub-stock.md) ⚑ | 15,705 | 3,188 | 停滞 | 0 | 2026-04-02 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
-| [Awesome Systematic Trading](entries/finance-quant/paperswithbacktest-awesome-systematic-trading.md) ⚑ | 15,609 | 1,896 | 月次 | 2 | 2026-11-21 | 2026-11-24 | 2026-12-23 | unknown |
-| [SciPy](entries/finance-quant/scipy-scipy.md) ⚑ | 15,329 | 6,258 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | BSD-3-Clause |
-| [GS Quant](entries/finance-quant/goldmansachs-gs-quant.md) ⚑ | 14,512 | 2,029 | 週次 | 9 | 2026-11-27 | 2026-11-29 | 2026-12-23 | Apache-2.0 |
-| [QuantDinger](entries/finance-quant/openbyteinc-quantdinger.md) ⚑ | 13,931 | 2,831 | 毎日 | 71 | 2026-11-22 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
-| [NOFX](entries/finance-quant/nofxaios-nofx.md) ⚑ | 13,389 | 3,073 | 月次 | 0 | 2026-11-04 | 2026-12-06 | 2026-12-23 | AGPL-3.0 |
-| [TA-Lib Python](entries/finance-quant/ta-lib-ta-lib-python.md) | 12,428 | 2,016 | 毎日 | 29 | 2026-11-21 | 2026-11-23 | 2026-12-23 | BSD-2-Clause |
-| [a-stock-data](entries/finance-quant/simonlin1212-a-stock-data.md) ⚑ | 12,083 | 2,186 | 週次 | 4 | 2026-11-03 | 2026-11-28 | 2026-12-23 | Apache-2.0 |
-| [quant-trading](entries/finance-quant/je-suis-tm-quant-trading.md) | 11,338 | 1,978 | 停滞 | 0 | 2026-06-20 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
-| [StockSharp (S#)](entries/finance-quant/stocksharp-stocksharp.md) ⚑ | 11,295 | 2,345 | 毎日 | 48 | 2026-12-19 | 2026-12-23 | 2026-12-23 | unknown |
-| [uPlot](entries/finance-quant/leeoniya-uplot.md) ⚑ | 10,760 | 477 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-23 | MIT |
-| [vectorbt](entries/finance-quant/polakowo-vectorbt.md) | 9,925 | 1,325 | 毎日 | 25 | 2026-11-11 | 2026-11-23 | 2026-12-23 | Apache-2.0 + Commons Clause（販売不可） |
-| [PyMC](entries/finance-quant/pymc-devs-pymc.md) ⚑ | 9,895 | 2,457 | 毎日 | 27 | 2026-12-22 | 2026-12-23 | 2026-12-23 | unknown |
-| [NVIDIA cuDF](entries/finance-quant/nvidia-cudf.md) ⚑ | 9,842 | 1,186 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
-| [tsfresh](entries/finance-quant/blue-yonder-tsfresh.md) ⚑ | 9,507 | 1,305 | 毎日 | 25 | 2026-12-20 | 2026-12-21 | 2026-12-23 | MIT |
-| [Sequoia-X](entries/finance-quant/sngyai-sequoia-x.md) ⚑ | 9,391 | 1,814 | 週次 | 11 | 2026-12-21 | 2026-12-21 | 2026-12-23 | unknown |
-| [CatBoost](entries/finance-quant/catboost-catboost.md) ⚑ | 9,257 | 1,372 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
-| [The Day Trader skill](entries/finance-quant/jakeschincariol-day-trader-skill.md) ⚑ | 9,255 | 2,205 | 停滞 | 0 | 2026-10-20 | 2026-11-23 | 2026-12-23 | MIT |
-| [stock](entries/finance-quant/rockyzsu-stock.md) ⚑ | 9,228 | 1,699 | 停滞 | 0 | 2026-04-17 | 2026-12-08 | 2026-12-23 | BSD-3-Clause |
-| [Jesse](entries/finance-quant/jesse-ai-jesse.md) ⚑ | 8,846 | 1,299 | 毎日 | 60 | 2026-11-28 | 2026-11-29 | 2026-12-23 | MIT |
-| [go-stock](entries/finance-quant/arvinlovegood-go-stock.md) ⚑ | 8,463 | 1,477 | 毎日 | 100+ | 2026-12-20 | 2026-12-21 | 2026-12-23 | GPL-3.0 |
-| [TSP（A股智能量化工作台）](entries/finance-quant/shy3130-tick-stock-panel.md) ⚑ | 8,170 | 2,014 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-23 | MIT |
-| [Claude Trading Skills](entries/finance-quant/tradermonty-claude-trading-skills.md) ⚑ | 8,012 | 1,503 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
-| [QuantStats](entries/finance-quant/ranaroussi-quantstats.md) | 7,908 | 1,307 | 月次 | 1 | 2026-11-02 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
-| [UZI-Skill（游资 Skills）](entries/finance-quant/wbh604-uzi-skill.md) ⚑ | 7,791 | 1,091 | 週次 | 5 | 2026-11-23 | 2026-12-08 | 2026-12-23 | MIT |
-| [同花顺金融数据（Financial-API）](entries/finance-quant/hithink-tech-org-financial-api.md) ⚑ | 7,377 | 695 | 週次 | 19 | 2026-12-18 | 2026-12-22 | 2026-12-23 | MIT |
-| [AI Quantitative Trading Bot](entries/finance-quant/charliedream1-ai_quant_trade.md) | 6,789 | 1,255 | 毎日 | 34 | 2026-11-24 | 2026-11-26 | 2026-12-23 | Apache-2.0 |
-| [投资入门指南](entries/finance-quant/xuchonglang-investing-for-beginners.md) ⚑ | 5,971 | 419 | 月次 | 1 | 2026-12-01 | 2026-12-21 | 2026-12-23 | unknown |
-| [Superalgos](entries/finance-quant/superalgos-superalgos.md) ⚑ | 5,867 | 5,981 | 停滞 | 0 | 2026-12-21 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
-| [TradingMCP](entries/finance-quant/atilaahmettaner-tradingmcp.md) ⚑ | 5,370 | 1,042 | 週次 | 17 | 2026-12-02 | 2026-12-05 | 2026-12-23 | MIT |
-| [Technical Analysis Library in Python (ta)](entries/finance-quant/bukosabino-ta.md) ⚑ | 5,287 | 1,165 | 停滞 | 0 | 2026-03-18 | 2026-12-23 | 2026-12-23 | MIT |
-| [GluonTS](entries/finance-quant/awslabs-gluonts.md) ⚑ | 5,275 | 852 | 週次 | 6 | 2026-12-18 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
-| [HftBacktest](entries/finance-quant/nkaz001-hftbacktest.md) ⚑ | 5,266 | 1,001 | 停滞 | 0 | 2025-12-23 | 2026-12-23 | 2026-12-23 | MIT |
-| [StatsForecast](entries/finance-quant/nixtla-statsforecast.md) ⚑ | 5,039 | 471 | 週次 | 6 | 2026-12-23 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
-| [PyTorch Forecasting](entries/finance-quant/sktime-pytorch-forecasting.md) ⚑ | 5,037 | 995 | 週次 | 18 | 2026-12-22 | 2026-12-23 | 2026-12-23 | MIT |
-| [Quant-Wiki](entries/finance-quant/llmquant-quant-wiki.md) ⚑ | 4,533 | 359 | 停滞 | 0 | 2026-04-16 | 2026-12-21 | 2026-12-23 | unknown |
-| [mplfinance](entries/finance-quant/matplotlib-mplfinance.md) ⚑ | 4,487 | 682 | 停滞 | 0 | 2024-08-08 | 2026-12-23 | 2026-12-23 | unknown |
-| [TensorFlow Probability](entries/finance-quant/tensorflow-probability.md) ⚑ | 4,453 | 1,134 | 月次 | 0 | 2026-11-09 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
-| [KLineChart](entries/finance-quant/klinecharts-klinechart.md) ⚑ | 4,438 | 1,046 | 月次 | 0 | 2026-12-16 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
-| [ElegantRL](entries/finance-quant/ai4finance-foundation-elegantrl.md) ⚑ | 4,388 | 977 | 停滞 | 0 | 2026-02-20 | 2026-12-23 | 2026-12-23 | unknown |
-| [ZVT](entries/finance-quant/zvtvz-zvt.md) ⚑ | 4,353 | 1,012 | 停滞 | 0 | 2026-07-01 | 2026-12-23 | 2026-12-23 | MIT |
-| [Serenity.skill](entries/finance-quant/muxuuu-serenity-skill.md) ⚑ | 4,227 | 642 | 停滞 | 0 | 2026-10-11 | 2026-12-23 | 2026-12-23 | MIT |
-| [TradingAgents-Astock](entries/finance-quant/simonlin1212-tradingagents-astock.md) ⚑ | 4,165 | 1,031 | 月次 | 0 | 2026-10-30 | 2026-12-05 | 2026-12-23 | Apache-2.0 |
-| [FinRL-X](entries/finance-quant/ai4finance-foundation-finrl-trading.md) ⚑ | 3,964 | 1,141 | 月次 | 0 | 2026-09-18 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
-| [Vibe Research](entries/finance-quant/simonlin1212-vibe-research.md) ⚑ | 3,860 | 723 | 週次 | 9 | 2026-11-12 | 2026-11-23 | 2026-12-23 | MIT |
-| [QSTrader](entries/finance-quant/mhallsmoore-qstrader.md) ⚑ | 3,501 | 928 | 停滞 | 0 | 2024-06-30 | 2026-12-23 | 2026-12-23 | MIT |
-| [FinancePy](entries/finance-quant/financepy-org-financepy.md) ⚑ | 3,285 | 505 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | GPL-3.0 |
-| [CloddsBot](entries/finance-quant/alsk1992-cloddsbot.md) ⚑ | 3,194 | 406 | 停滞 | 0 | 2026-12-11 | 2026-12-22 | 2026-12-23 | MIT |
-| [jev-trader](entries/finance-quant/jarrodwatts-jev-trader.md) ⚑ | 3,151 | 599 | 月次 | 0 | 2026-10-13 | 2026-11-23 | 2026-12-23 | MIT |
-| [cryptofeed](entries/finance-quant/bmoscon-cryptofeed.md) | 3,044 | 799 | 毎日 | 53 | 2026-11-23 | 2026-11-23 | 2026-12-23 | AGPL-3.0 |
-| [QuantSkills](entries/finance-quant/quantskills-quantskills.md) | 2,886 | 279 | 毎日 | 43 | 2026-11-19 | 2026-11-23 | 2026-12-23 | unknown |
-| [Gloom](entries/finance-quant/gloom-sh-gloomberb.md) ⚑ | 2,790 | 212 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
-| [skfolio](entries/finance-quant/skfolio-skfolio.md) | 2,671 | 320 | 毎日 | 63 | 2026-11-23 | 2026-11-23 | 2026-12-23 | BSD-3-Clause |
-| [ArcticDB](entries/finance-quant/man-group-arcticdb.md) ⚑ | 2,668 | 240 | 毎日 | 61 | 2026-11-28 | 2026-11-29 | 2026-12-23 | unknown |
-| [Binance Public Data](entries/finance-quant/binance-binance-public-data.md) ⚑ | 2,621 | 633 | 月次 | 1 | 2026-12-21 | 2026-12-21 | 2026-12-23 | unknown |
-| [PanWatch](entries/finance-quant/tnt-likely-panwatch.md) ⚑ | 2,567 | 460 | 毎日 | 51 | 2026-11-24 | 2026-11-24 | 2026-12-23 | MIT |
-| [ATLAS](entries/finance-quant/chrisworsey55-atlas-gic.md) ⚑ | 2,465 | 440 | 停滞 | 0 | 2026-09-22 | 2026-11-25 | 2026-12-23 | unknown |
-| [FinTA (Financial Technical Analysis)](entries/finance-quant/peerchemist-finta.md) ⚑ | 2,264 | 715 | 停滞 | 0 | 2022-07-24 | 2026-12-21 | 2026-12-23 | LGPL-3.0 |
-| [easy-stock：A股 AI 智能投研工作台](entries/finance-quant/jundizhou-easy-stock.md) ⚑ | 2,077 | 245 | 毎日 | 81 | 2026-11-25 | 2026-11-27 | 2026-12-23 | unknown |
-| [global-stock-data](entries/finance-quant/simonlin1212-global-stock-data.md) ⚑ | 1,990 | 300 | 月次 | 0 | 2026-11-02 | 2026-12-05 | 2026-12-23 | Apache-2.0 |
-| [FinRL-Meta](entries/finance-quant/ai4finance-foundation-finrl-meta.md) ⚑ | 1,977 | 757 | 月次 | 0 | 2026-12-08 | 2026-12-23 | 2026-12-23 | MIT |
-| [基估宝-实时基金估值](entries/finance-quant/hzm0321-real-time-fund.md) ⚑ | 1,800 | 511 | 週次 | 8 | 2026-12-03 | 2026-12-03 | 2026-12-23 | AGPL-3.0 |
-| [TradingView Screener API (tvscreener)](entries/finance-quant/deepentropy-tvscreener.md) ⚑ | 1,775 | 251 | 月次 | 2 | 2026-11-01 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
-| [MAPIE](entries/finance-quant/scikit-learn-contrib-mapie.md) ⚑ | 1,728 | 214 | 週次 | 4 | 2026-12-09 | 2026-12-23 | 2026-12-23 | BSD-3-Clause |
-| [FinanceDataReader](entries/finance-quant/financedata-financedatareader.md) ⚑ | 1,589 | 416 | 毎日 | 69 | 2026-12-10 | 2026-12-21 | 2026-12-23 | MIT |
-| [Massive Python Client](entries/finance-quant/massive-com-client-python.md) ⚑ | 1,523 | 362 | 週次 | 8 | 2026-12-21 | 2026-12-23 | 2026-12-23 | MIT |
-| [pykalman](entries/finance-quant/pykalman-pykalman.md) ⚑ | 1,347 | 412 | 停滞 | 0 | 2026-04-20 | 2026-12-23 | 2026-12-23 | unknown |
-| [MLForecast](entries/finance-quant/nixtla-mlforecast.md) ⚑ | 1,322 | 169 | 週次 | 17 | 2026-12-18 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
-| [OpenTick](entries/finance-quant/ritonchain-opentick.md) ⚑ | 1,287 | 183 | 週次 | 11 | 2026-12-20 | 2026-12-22 | 2026-12-23 | MIT |
-| [DefiLlama Adapters](entries/finance-quant/defillama-defillama-adapters.md) ⚑ | 1,283 | 8,138 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-23 | unknown |
-| [prediction-market-backtesting](entries/finance-quant/evan-kolberg-prediction-market-backtesting.md) ⚑ | 1,272 | 206 | 停滞 | 0 | 2026-05-16 | 2026-11-23 | 2026-12-23 | unknown |
-| [Vibe AStock](entries/finance-quant/simonlin1212-vibe-astock.md) ⚑ | 1,230 | 330 | 月次 | 2 | 2026-11-28 | 2026-12-13 | 2026-12-23 | Apache-2.0 |
-| [Flint](entries/finance-quant/twosigma-flint.md) ⚑ | 1,224 | 201 | 停滞 | 0 | 2020-07-03 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
-| [Hyper Alpha Arena](entries/finance-quant/hammergpt-hyper-alpha-arena.md) ⚑ | 1,223 | 282 | 停滞 | 0 | 2026-11-03 | 2026-12-19 | 2026-12-23 | Apache-2.0 |
-| [pumpfun-bonkfun-bot](entries/finance-quant/chainstacklabs-pumpfun-bonkfun-bot.md) ⚑ | 1,124 | 381 | 週次 | 13 | 2026-12-13 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
-| [Awesome ChatGPT Trading](entries/finance-quant/51bodila-awesome-chatgpt-trading.md) ⚑ | 1,022 | 119 | 週次 | 18 | 2026-12-12 | 2026-12-14 | 2026-12-23 | unknown |
-| [11Charts](entries/finance-quant/11charts-11charts-app.md) ⚑ | 1,014 | 292 | 週次 | 11 | 2026-12-20 | 2026-12-21 | 2026-12-23 | unknown |
-| [DSGE.jl — New York Fed DSGE Model](entries/finance-quant/frbny-dsge-dsge.jl.md) ⚑ | 974 | 243 | 停滞 | 0 | 2026-10-30 | 2026-12-22 | 2026-12-23 | BSD-3-Clause |
-| [Market Research Cockpit](entries/finance-quant/thebiggavin-marketingdashboard.md) ⚑ | 758 | 112 | 週次 | 9 | 2026-12-16 | 2026-12-22 | 2026-12-23 | MIT |
-| [pybit](entries/finance-quant/bybit-exchange-pybit.md) ⚑ | 684 | 14 | 週次 | 8 | 2026-12-21 | 2026-12-21 | 2026-12-23 | unknown |
-| [DegenView](entries/finance-quant/degenview-degenview.md) ⚑ | 625 | 149 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | GPL-3.0 |
-| [Frankfurt Hedgehogs — IMC Prosperity 3戦略と知見](entries/finance-quant/timodiehm-imc-prosperity-3.md) ⚑ | 610 | 96 | 停滞 | 0 | 2025-06-23 | 2026-11-29 | 2026-12-23 | unknown |
-| [HyperGrok Trading Desk](entries/finance-quant/galleonlabs-hypergrok-trading-desk.md) ⚑ | 596 | 134 | 毎日 | 29 | 2026-11-22 | 2026-11-23 | 2026-12-23 | MIT |
-| [serenity-stock-choke](entries/finance-quant/fadewalk-serenity-stock-choke.md) | 537 | 56 | 月次 | 0 | 2026-10-06 | 2026-11-23 | 2026-12-23 | MIT |
-| [Finance Quant Skills](entries/finance-quant/lzwme-finance-quant-skills.md) ⚑ | 517 | 89 | 週次 | 7 | 2026-11-10 | 2026-12-05 | 2026-12-23 | unknown |
-| [A-Share Quant Selector](entries/finance-quant/dzy-hw-xd-a-share-quant-selector.md) | 515 | 109 | 停滞 | 0 | 2026-09-08 | 2026-11-23 | 2026-12-23 | MIT |
-| [Risk-Aware Trading Agents](entries/finance-quant/jackson-cmd-risk-aware-trading-agents.md) ⚑ | 492 | 86 | 毎日 | 63 | 2026-11-26 | 2026-11-28 | 2026-12-23 | MIT |
-| [AI Agent Lens](entries/finance-quant/roan-maverick-tradingview-indicator-for-ai-agents.md) ⚑ | 483 | 85 | 月次 | 0 | 2026-11-13 | 2026-12-20 | 2026-12-23 | MIT |
-| [USAspending API](entries/finance-quant/fedspendingtransparency-usaspending-api.md) ⚑ | 478 | 178 | 毎日 | 90 | 2026-12-21 | 2026-12-22 | 2026-12-23 | CC0-1.0 |
-| [Everything Claude Trading](entries/finance-quant/brainbytes-dev-everything-claude-trading.md) ⚑ | 424 | 86 | 停滞 | 0 | 2026-03-14 | 2026-12-23 | 2026-12-23 | MIT |
-| [Coinbase Advanced API Python SDK](entries/finance-quant/coinbase-coinbase-advanced-py.md) ⚑ | 371 | 138 | 停滞 | 0 | 2026-10-19 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
-| [Aurelio](entries/finance-quant/losalossantos-aurelio-finance.md) ⚑ | 353 | 99 | 月次 | 3 | 2026-10-30 | 2026-11-23 | 2026-12-23 | MIT |
-| [Orderbook](entries/finance-quant/bmoscon-orderbook.md) ⚑ | 324 | 62 | 月次 | 0 | 2026-11-05 | 2026-12-23 | 2026-12-23 | GPL-3.0 |
-| [polymarket-trade-engine](entries/finance-quant/kaustubhpatange-polymarket-trade-engine.md) ⚑ | 324 | 91 | 停滞 | 0 | 2026-06-08 | 2026-11-23 | 2026-12-23 | MIT |
-| [PumpDesk](entries/finance-quant/swcstudiospace-pumpdesk.md) ⚑ | 317 | 112 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-23 | AGPL-3.0 |
-| [BreakoutAnalysis](entries/finance-quant/calesthio-breakoutanalysis.md) ⚑ | 288 | 72 | 停滞 | 0 | 2026-02-23 | 2026-11-23 | 2026-12-23 | MIT |
-| [OpenTrade](entries/finance-quant/opentradeoss-opentrade.md) ⚑ | 271 | 27 | 月次 | 2 | 2026-11-26 | 2026-12-19 | 2026-12-23 | unknown |
-| [PumpGrok](entries/finance-quant/swcstudiospace-pumpgrok.md) ⚑ | 266 | 99 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | AGPL-3.0 |
-| [Jev Trade](entries/finance-quant/aowang-ai-jev-trade.md) ⚑ | 234 | 40 | 月次 | 2 | 2026-12-14 | 2026-12-16 | 2026-12-23 | unknown |
-| [Grok-Bot-Trader](entries/finance-quant/roan-maverick-grok-bot-trader.md) ⚑ | 217 | 52 | 週次 | 5 | 2026-12-01 | 2026-12-21 | 2026-12-23 | MIT |
-| [stocks agent — Risk-Aware Trading Agents](entries/finance-quant/yyexee-stocks-agent.md) ⚑ | 200 | 6 | 週次 | 13 | 2026-12-18 | 2026-12-21 | 2026-12-23 | MIT |
-| [Econometric Methods for Macroeconomics](entries/finance-quant/mikkelpm-macro_econometrics.md) ⚑ | 167 | 33 | 停滞 | 0 | 2026-10-30 | 2026-12-22 | 2026-12-23 | MIT |
-| [BEARX Toolbox](entries/finance-quant/european-central-bank-bear-toolbox.md) ⚑ | 148 | 44 | 停滞 | 0 | 2026-07-01 | 2026-12-22 | 2026-12-23 | unknown |
-| [pypbo](entries/finance-quant/esvhd-pypbo.md) ⚑ | 147 | 49 | 停滞 | 0 | 2026-07-06 | 2026-12-23 | 2026-12-23 | AGPL-3.0 |
-| [Empyrical Reloaded](entries/finance-quant/stefan-jansen-empyrical-reloaded.md) ⚑ | 140 | 58 | 週次 | 13 | 2026-12-22 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
-| [BeforeIT.jl](entries/finance-quant/bancaditalia-beforeit.jl.md) | 131 | 24 | 月次 | 0 | 2026-11-11 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
-| [TradingView Indicator for GPT-6.3 Astra](entries/finance-quant/roan-maverick-tradingview-indicator-for-gpt-6.3-astra.md) ⚑ | 130 | 35 | 週次 | 5 | 2026-12-13 | 2026-12-21 | 2026-12-23 | MIT |
-| [AI Trading Desk](entries/finance-quant/blsssdsavip-ai-trading-desk.md) ⚑ | 128 | 30 | 毎日 | 29 | 2026-12-17 | 2026-12-21 | 2026-12-23 | unknown |
-| [Pulse](entries/finance-quant/fatwang2-pulse.md) ⚑ | 125 | 14 | 毎日 | 59 | 2026-11-16 | 2026-11-22 | 2026-12-23 | MIT |
-| [OctoBot Prediction Market](entries/finance-quant/drakkar-software-octobot-prediction-market.md) ⚑ | 124 | 26 | 停滞 | 0 | 2026-03-30 | 2026-12-22 | 2026-12-23 | GPL-3.0 |
-| [Crypto Trading Desk](entries/finance-quant/hugoguerrap-crypto-claude-desk.md) ⚑ | 123 | 32 | 停滞 | 0 | 2026-08-23 | 2026-11-22 | 2026-12-23 | MIT |
-| [kline-structure-chart](entries/finance-quant/xiongcp-stock-skill.md) ⚑ | 122 | 2 | 毎日 | 67 | 2026-11-18 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
-| [Stock-Picker](entries/finance-quant/cbzhang86-stock-picker.md) ⚑ | 84 | 25 | 停滞 | 0 | 2026-12-09 | 2026-12-21 | 2026-12-23 | unknown |
-| [beaapi](entries/finance-quant/us-bea-beaapi.md) ⚑ | 71 | 15 | 月次 | 1 | 2026-12-21 | 2026-12-22 | 2026-12-23 | CC0-1.0 |
-| [Black-it: ABMパラメータ較正ツールボックス](entries/finance-quant/bancaditalia-black-it.md) ⚑ | 61 | 1 | 停滞 | 0 | 2026-06-11 | 2026-12-22 | 2026-12-23 | AGPL-3.0 |
-| [StateSpaceEcon.jl](entries/finance-quant/bankofcanada-statespaceecon.jl.md) ⚑ | 54 | 16 | 月次 | 3 | 2026-11-25 | 2026-12-22 | 2026-12-23 | BSD-3-Clause |
-| [TalyxTerminal](entries/finance-quant/talyxterminal-talyxterminal.md) ⚑ | 48 | 6 | 週次 | 4 | 2026-11-25 | 2026-11-28 | 2026-12-23 | Apache-2.0 |
-| [Polymarket AI Trading Bot](entries/finance-quant/leftamber-polymarket-ai-trading-bot.md) ⚑ | 46 | 31 | 月次 | 0 | 2026-10-21 | 2026-12-22 | 2026-12-23 | unknown |
-| [Awesome Grok Bot Trading](entries/finance-quant/51bodila-awesome-grokbot-trading.md) ⚑ | 45 | 10 | 月次 | 2 | 2026-12-11 | 2026-12-12 | 2026-12-23 | unknown |
-| [Forecast Evaluation Package](entries/finance-quant/bank-of-england-forecast_evaluation.md) ⚑ | 34 | 14 | 毎日 | 24 | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
-| [Pine Scripts by WavesUnchained](entries/finance-quant/casoon-pine-scripts.md) ⚑ | 33 | 6 | 週次 | 19 | 2026-12-20 | 2026-12-21 | 2026-12-23 | MIT |
-| [TimeSeriesEcon.jl](entries/finance-quant/bankofcanada-timeseriesecon.jl.md) ⚑ | 33 | 7 | 月次 | 2 | 2026-11-25 | 2026-12-22 | 2026-12-23 | BSD-3-Clause |
-| [Auramaur](entries/finance-quant/darriey-auramaur.md) ⚑ | 15 | 10 | 停滞 | 0 | 2026-10-31 | 2026-12-22 | 2026-12-23 | MIT |
-| [trade-jev](entries/finance-quant/justinhe16-trade-jev.md) ⚑ | 14 | 3 | 毎日 | 21 | 2026-11-18 | 2026-11-23 | 2026-12-23 | MIT |
-| [Policy Rules Database (PRD)](entries/finance-quant/research-division-policy-rules-database.md) | 13 | 8 | 週次 | 7 | 2026-12-14 | 2026-12-22 | 2026-12-23 | GPL-3.0 |
-| [AlgoMaschine Kit](entries/finance-quant/algomaschine-algomaschine-kit.md) ⚑ | 9 | 1 | 月次 | 0 | 2026-10-23 | 2026-12-21 | 2026-12-23 | MIT |
-| [OPERA: Open-Source Prediction Evaluation and Real-Time Analysis](entries/finance-quant/bank-of-england-opera-eco.md) ⚑ | 4 | 1 | 週次 | 18 | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
-| [Jev Paper Trader](entries/finance-quant/mojoai-king-jev-paper-trader.md) ⚑ | 3 | 1 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | unknown |
-| [PolyCrab](entries/finance-quant/drunktrader-polycrab.md) ⚑ | 3 | 1 | 月次 | 0 | 2026-11-06 | 2026-12-22 | 2026-12-23 | MIT |
-| [Staggered-Combination MIDAS](entries/finance-quant/bank-of-england-nowcast-midas.md) ⚑ | 3 | 3 | 月次 | 2 | 2026-12-15 | 2026-12-22 | 2026-12-23 | MIT |
-| [Polymarket AI Trader](entries/finance-quant/pallaoro-polymarket-ai-trading.md) ⚑ | 2 | 1 | 停滞 | 0 | 2026-06-08 | 2026-12-22 | 2026-12-23 | unknown |
-| [agentic-trader](entries/finance-quant/dylanmccavitt-agentic-trader.md) ⚑ | 2 | 0 | 停滞 | 0 | 2026-06-13 | 2026-12-19 | 2026-12-23 | MIT |
-| [JevOnAir](entries/finance-quant/valuecodes-jev-on-air.md) ⚑ | 0 | 0 | 週次 | 11 | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
-| [Trimtab](entries/finance-quant/dino1x-trimtab.md) ⚑ | 0 | 1 | 月次 | 0 | 2026-11-14 | 2026-12-21 | 2026-12-23 | MIT |
-| [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-23 | MIT |
 
 ### 音声・TTS（125）
 
@@ -6008,9 +6024,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1508）
+## 記事（1510）
 
-### 記事（1291）
+### 記事（1292）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -6044,6 +6060,7 @@
 - **[AI Gateway API tokens can now be scoped to specific gateways](articles/2026-12-18-author-ai-gateway-api-tokens-can-now-be-scoped-to-specific-gateways.md)**
 - **[AI Model Releases — December 2026 (Live Tracker)](articles/2026-12-02-author-ai-model-releases-december-2026-live-tracker.md)** ⚑
 - **[AI VFX制作向け8ツール構成の紹介](articles/2026-11-17-author-ai-vfx-8.md)** ⚑
+- **[AI characters are the side hustle of 2027. Here's how to start yours before everyone else](articles/2026-12-03-author-ai-characters-are-the-side-hustle-of-2027.-here-s-how-to-start-yours-before-ever.md)** ⚑
 - **[AI coding agents can rack up $35,000 in GitHub Actions bills with no cap](articles/2026-12-18-author-ai-coding-agents-can-rack-up-35-000-in-github-actions-bills-with-no-cap.md)**
 - **[AI is dramatically accelerating AI research right now](articles/2026-11-06-author-ai-is-dramatically-accelerating-ai-research-right-now.md)** ⚑
 - **[AI news, Sunday, December 13, 2026 — OpenAIの拡張リーマン予想証明案とLean検査](articles/2026-12-13-author-ai-news-sunday-december-13-2026-openai-lean.md)** ⚑
@@ -7356,7 +7373,7 @@
 - **[錬金学総論(62) 走る女性の顔クローズアップ](articles/2026-11-08-author-62.md)** ⚑
 - **[錬金学総論58 MiniMax H3のLoRA一覧](articles/2026-11-09-topic-phantom_202601-h3-lora-list-58.md)** ⚑  @Phantom_202601
 
-### 3D・モーション（34）
+### 3D・モーション（35）
 
 - **[AHOY! Animatable Humans under Occlusion from YouTube Videos](articles/2026-03-18-author-ahoy-animatable-humans-under-occlusion-from-youtube-videos.md)**
 - **[Animatica Marionette – 手足をドラッグするだけで全身のポーズを調整！Blender・Maya用アニメーション編集ツール](articles/2026-12-07-author-animatica-marionette-blender-maya.md)** ⚑
@@ -7367,6 +7384,7 @@
 - **[Charakuru→Blender→C4D MCP→Octaneトゥーン制作例](articles/2026-11-09-topic-seventhgraphics-charakuru-octane.md)** ⚑  @seventhgraphics
 - **[Cinematic City | コードでAbrar Ahmed氏の作品を完成動画から再構築！](articles/2026-12-20-author-cinematic-city-abrar-ahmed.md)**
 - **[DreamFusion: Text-to-3D using 2D Diffusion](articles/2022-09-29-author-dreamfusion-text-to-3d-using-2d-diffusion.md)** ⚑
+- **[FLiTo: Fast High-Fidelity 3D Generation via Image Supervision](articles/2026-12-17-dorian-chan-niki-nezakati-muhammed-kocabas-vishwanath-saragadam-oncel-tuzel-jen-flito-fast-high-fide.md)** ⚑  Dorian Chan, Niki Nezakati, Muhammed Kocabas, Vishwanath Saragadam, Oncel Tuzel, Jen-Hao Rick Chang
 - **[Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告](articles/2026-11-11-author-fable-5.2-tripo-blender-mcp.md)** ⚑
 - **[GPT-6.3 AstraとTripoで3DダンスMVを制作した事例](articles/2026-12-15-author-gpt-6.3-astra-tripo-3d-mv.md)** ⚑
 - **[Gaussian Splat Lite 2.0 | スプラットをシェーダーで動かせるThree.js向け3DGSレンダラー](articles/2026-12-22-author-gaussian-splat-lite-2.0-three.js-3dgs.md)**
@@ -7654,6 +7672,7 @@
 - [Abyssal Garden](entries/3d-motion/noniv-abyssal-garden.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [Threlte](entries/3d-motion/threlte-threlte.md) — unverified / READMEに記載された公式ドキュメントの機能説明を掲載。X投稿にある「Opus 5.5向けスキル」としての利用、および無料であることはこのREADMEでは確認できない。
 - [2D Gaussian Splatting for Geometrically Accurate Radiance Fields](entries/3d-motion/hbb1-2d-gaussian-splatting.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文はRust/WebGPUの3D Gaussian Splattingエンジン「Brush」とするが、対象READMEはPythonによる「2D Gaussian Splatting」の公式実装と説明している。投稿文のRust/WebGPU対応は対象READMEで確認できない。 投稿文はRust/WebGPUのBrushを説明している一方、対象リポジトリのREADMEはPythonによる2D Gaussian Splattingの公式実装を説明している。投稿文のRust/WebGPU対応や、スマートフォン動画からカメラ姿勢・メッシュまで生成する主張は、このREADMEでは確認できない。 GitHub APIでライセンスを確認できていません。
+- [Morphicons](entries/3d-motion/guillermolg00-morphicons.md) — unverified / unverified。実用性・再現性は未確認。
 - [uikit](entries/3d-motion/pmndrs-uikit.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [globe.gl](entries/3d-motion/vasturiano-globe.gl.md) — unverified / READMEに記載された機能・手順は独立に実行検証していません。実用性と再現性は未確認です。
 - [MoGe](entries/3d-motion/microsoft-moge.md) — unverified / 投稿にある「A100で約60ms/画像」はREADMEではA100またはRTX3090、FP16、ViT-Lの条件付きで記載されています。READMEの現行記載ではMoGe-3も案内されており、速度値がどの版に適用されるかは明記されていません。コードのライセンスと重みの利用条件は、添付READMEだけでは確認できません。 GitHub APIでライセンスを確認できていません。
@@ -7784,6 +7803,7 @@
 - [Mixamo LLM Mocap](entries/3d-motion/squall01337-mixamo-llm-mocap.md) — unverified / READMEに記載された機能・品質の説明は作者の主張で、独立した動作確認や実用性の確認はしていない。 GitHub APIでライセンスを確認できていません。
 - [Cinematic City](entries/3d-motion/prithvi-web-cinematic-city-blender.md) — unverified / READMEではコマンドのテストはMacのみ。Windowsでのソース生成は未確認。生成時間や映像の品質は作者の報告。
 - [MotionLCM](entries/3d-motion/dai-wenxun-motionlcm.md) — unverified / READMEの記載に基づく登録で、実用性・再現性は未確認。READMEはPython 3.10.12、PyTorch 1.13.1でテストしたと記載し、元の環境はRTX 3090としている。より新しいGPUではPyTorch/CUDA更新が必要な場合がある。 GitHub APIでライセンスを確認できていません。
+- [NVIDIA Blast SDK](entries/3d-motion/nvidiagameworks-blast.md) — unverified / 投稿にある破片の接続グラフ管理と分離物体の識別の詳細は添付READMEでは確認できない。ライセンス条件も不明。 GitHub APIでライセンスを確認できていません。
 - [Real2Sim-Anything](entries/3d-motion/ucwxb-real2sim-anything.md) — unverified / モデルAPIの料金、無料枠、利用上限はREADMEに記載がありません。モデルAPIを使う場合のプロバイダー固有の条件も未確認です。
 - [Expy Kit](entries/3d-motion/pkrime-expy-kit.md) — unverified / READMEでは対応するBlenderのバージョンと追加依存関係が確認できません。ライセンスも確認できません。 GitHub APIでライセンスを確認できていません。
 - [NeRFactor](entries/3d-motion/google-nerfactor.md) — unverified / READMEはGoogleの公式サポート対象外と明記。詳細な実行手順と依存バージョンは参照先ファイルの確認が必要。
@@ -7900,6 +7920,7 @@
 - [Pixel City](entries/3d-motion/dextune-pixel-city.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [human-muscle-rig](entries/3d-motion/robin38n-human-muscle-rig.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [BIKINI](entries/3d-motion/blueish0930-bikini.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はBlenderの底層エンジンをゼロから書き直したと述べるが、READMEはBlenderの派生版として日次ビルドを追跡すると説明する。 投稿の「Blenderをゼロから書き直した」という説明はREADMEのBlender派生版という説明と異なる。60fpsの火炎シミュレーション、Blender・Houdiniを上回る性能、キャッシュ不要という主張は添付READMEでは確認できない。ライセンスの詳細はCOPYING.md参照とされているが、内容は未確認。 GitHub APIでライセンスを確認できていません。
+- [DMF](entries/3d-motion/zhouyuan888888-dmf.md) — unverified / ライセンス、GPU要件、必要メモリは添付READMEでは確認できない。評価値は著者の報告であり、環境によって変動すると記載されている。 GitHub APIでライセンスを確認できていません。
 - [Sprute](entries/3d-motion/sprited-ai-sprute.md) — unverified / 一次資料で未確認: 技術背景。
 - [Blender Headless Harness](entries/3d-motion/pharrowboy-blenderharness.md) — unverified / ライセンスはGitHub API上でunknownです。Codex経由の利用条件や利用上限は利用者のChatGPTプランに依存するとREADMEにあります。生成品質や実用性は独立検証されていません。 GitHub APIでライセンスを確認できていません。
 - [open-fusion-mcp](entries/3d-motion/legionsound-open-fusion-mcp.md) — unverified / READMEではmacOS（Apple Silicon）でのテストを記載。Windows対応は不明。掲載された性能値は作者による単一Macでの測定報告。投稿にあるFable 5.2、Real-ESRGAN、Depth Anything V2、RIFEとの連携はREADMEで確認できない。
@@ -7978,6 +7999,7 @@
 - [DreamFusion: Text-to-3D using 2D Diffusion](articles/2022-09-29-author-dreamfusion-text-to-3d-using-2d-diffusion.md) — unverified / 実用性・再現性は独立に未確認。生成品質や再照明の結果は著者の報告に基づく。
 - [Dust for ComfyUI (dust-research-v1-comfyui)](models/3d-motion/sandflow-dust-research-v1-comfyui.md) — unverified / Hugging Faceのモデルカードではテキスト入力例を英語として説明している。ComfyUI拡張READMEは任意言語のアイデアをローカルLLMで書き換える経路を記載するが、日本語をDustへ直接入力した場合の対応は確認できない。
 - [Dust — Sandflowコレクション](links/3d-motion/huggingface.co-dust-sandflow.md) — unverified / Dustの重みはCC BY-NC 4.0。利用条件を確認すること。生成物の品質や実用性は独立検証していない。
+- [FLiTo: Fast High-Fidelity 3D Generation via Image Supervision](articles/2026-12-17-dorian-chan-niki-nezakati-muhammed-kocabas-vishwanath-saragadam-oncel-tuzel-jen-flito-fast-high-fide.md) — unverified / unverified。実用性・再現性は未確認。論文の公開日にはarXivの初回投稿日を使用。プロジェクトページ自体の公開日は不明。
 - [Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告](articles/2026-11-11-author-fable-5.2-tripo-blender-mcp.md) — unverified / 所要時間「3時間未満」と工程・仕上がりは作者の報告で、独立した実用性・再現性の確認はない。
 - [GPT-6.3 AstraとTripoで3DダンスMVを制作した事例](articles/2026-12-15-author-gpt-6.3-astra-tripo-3d-mv.md) — unverified / 約3時間という制作時間、Astraが大半を制作したという分担、口周りの修正品質は作者の報告で、独立検証はされていない。投稿には再現できる詳細な手順やプロンプトは記載されていない。
 - [Genesis AI raises $500M to deploy glove-wearing robots](articles/2026-11-17-author-genesis-ai-raises-500m-to-deploy-glove-wearing-robots.md) — unverified / 汎用操作能力や耐久性について独立した評価条件・定量結果は確認できない。実演では再試行時に操作失敗があり、配置を変更した試験は許可されなかった。
@@ -8089,12 +8111,14 @@
 - [OpenWorker](entries/agent-framework/andrewyng-openworker.md) — unverified / READMEの機能・安全性の説明は作者側の記述であり、実用性や再現性は独立に確認していない。投稿の18.6K starsは提供された測定値23,451と異なるが、時点の違いか誤記かは確認できない。
 - [NVIDIA NemoClaw](entries/agent-framework/nvidia-nemoclaw.md) — unverified / READMEは対応状況がエージェント、イメージ、モデル、プラットフォームに依存するとしている。選択する構成の現行制限を確認する必要がある。
 - [AG-UI](entries/agent-framework/ag-ui-protocol-ag-ui.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [Generative Agents](entries/agent-framework/joonspk-research-generative_agents.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [Agent Development Kit (ADK) 2.0](entries/agent-framework/google-adk-python.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [OpenShell](entries/agent-framework/ai-openshell-openshell.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [Elephant-Goldfish Model (EGM)](entries/agent-framework/google-elephant-goldfish-model.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Agents Towards Production](entries/agent-framework/nirdiamant-agents-towards-production.md) — unverified / ライセンスは取得済みの情報で unknown。チュートリアルごとの依存関係と実行条件は、提示されたREADMEの範囲では確認できない。 GitHub APIでライセンスを確認できていません。
 - [Rasa Open Source](entries/agent-framework/rasahq-rasa.md) — unverified / 現在メンテナンスモード。READMEは後継としてHello RasaとCALMを案内している。
 - [Claude Quickstarts](entries/agent-framework/anthropics-claude-quickstarts.md) — unverified / 最新リリースのタグと公開日時、サンプルの動作、回答精度、実利用時の費用は未確認。MITはリポジトリ単位のAPI計測値。各サンプルの条件は個別に確認が必要で、自律コーディング例のREADMEには『Internal Anthropic use.』と記載がある。https://github.com/anthropics/claude-quickstarts/blob/main/autonomous-coding/README.md
+- [Eliza](entries/agent-framework/elizaos-eliza.md) — unverified / 元投稿ではAIエージェント構築用として紹介されている。添付READMEの対象はEliza v4 on Vibestackの仕様ワークスペース。金融取引機能や収益性は確認できない。コミット数は取得上限の100件に達しており、期間内の総数は不明。
 - [Unity ML-Agents Toolkit](entries/agent-framework/unity-technologies-ml-agents.md) — unverified / READMEだけでは、対応するUnity・Pythonのバージョンや具体的な依存関係を確認できない。ライセンスはAPI計測値がunknownで、READMEのApache-2.0バッジ表示との整合を確認できていない。 GitHub APIでライセンスを確認できていません。
 - [OpenBot](entries/agent-framework/openbot-hub-openbot.md) — unverified / 確認結果（公式READMEとの相違）: 元投稿はデータがすべてローカルに保存されると説明するが、READMEは外部AIサービスへの接続を明記している。 ローカル優先だが、各AIプロバイダーへの接続や外部ページへのアクセスにはネットワークを使用する。元投稿のデータがすべてローカルに留まるという説明はREADMEと食い違う。既存のAIサブスクリプションを必ず再利用できるかは不明。ライセンスは取得情報から確定できない。 GitHub APIでライセンスを確認できていません。
 - [Rowboat](entries/agent-framework/rowboatlabs-rowboat.md) — unverified / READMEは「Expect breaking changes while we dogfood」としており、wire contractの互換性は今後変更される可能性がある。
@@ -8453,6 +8477,7 @@
 - [AI Fall Detection with Temporal Computer Vision](articles/2026-11-10-author-ai-fall-detection-with-temporal-computer-vision.md) — unverified / 記事は設計の概略を説明しているが、モデルや依存関係の版、閾値、実装コード、評価データ・精度などは記載されておらず、実用性・再現性は確認できない。動画デモがLinkedInにあるとの記載はあるが、この確認では内容を検証していない。
 - [AI Model Releases — December 2026 (Live Tracker)](articles/2026-12-02-author-ai-model-releases-december-2026-live-tracker.md) — unverified / 記事は更新型トラッカーで、記載されたモデル情報やライセンス条件を各モデルの公式配布元で独立確認したものではない。オープンウェイトという記載だけでは、学習データの公開やあらゆる用途の許諾を意味しない。利用前に対象モデルの配布元ライセンスを確認すること。
 - [AI VFX制作向け8ツール構成の紹介](articles/2026-11-17-author-ai-vfx-8.md) — low-quality, unverified / 具体的な構成案はあるが、費用・納期の大きな効果主張に検証条件や独立資料がなく、完全な手順は本文外のDM提供として案内されている。 23歳の技術者が約1万4千ドル相当の案件を26時間で完成させたこと、構成費用が約4,900ドルであること、従来4週間の工程を自動化できることは投稿者の主張であり、独立した裏付けは確認できない。投稿が案内する完全なセットアップ・ワークフローは本文中に掲載されておらず、DM誘導の先の内容も確認できない。実用性と再現性は未確認（unverified）。
+- [AI characters are the side hustle of 2027. Here's how to start yours before everyone else](articles/2026-12-03-author-ai-characters-are-the-side-hustle-of-2027.-here-s-how-to-start-yours-before-ever.md) — unverified / unverified。実用性・再現性は未確認。著者が示す収益と閲覧数の関係、作成時間、無料利用条件は独立に確認できていない。
 - [AI is dramatically accelerating AI research right now](articles/2026-11-06-author-ai-is-dramatically-accelerating-ai-research-right-now.md) — unverified / 「1年以内に極端な超知能に至る」という見通しは、著者による加速が滑らかに複利で続く場合の素朴な外挿で、METRが実証した予測ではない。METRはAECIの加速推定に幅があり、重要な根拠の多くが非公開で、広範な能力への当てはまりやボトルネック評価にも不確実性があると述べている。
 - [AI news, Sunday, December 13, 2026 — OpenAIの拡張リーマン予想証明案とLean検査](articles/2026-12-13-author-ai-news-sunday-december-13-2026-openai-lean.md) — unverified / Lean検査の独立確認について、記事が示す裏付けはThe DecoderとHacker News上の検証ログへの言及まで。原稿の主張とLean上の形式化の一致や、数学的内容の妥当性はこの記事だけでは確認できない。
 - [AI text-to-speech programs could “unlearn” how to imitate certain people](articles/2025-07-15-author-ai-text-to-speech-programs-could-unlearn-how-to-imitate-certain-people.md) — unverified / 効果の記述は研究チームの論文・デモに基づくもので、独立した再現確認ではない。評価は研究で使用したモデル・データセットの条件に限られる。
@@ -10176,13 +10201,16 @@
 - [NautilusTrader](entries/finance-quant/nautechsystems-nautilus_trader.md) — unverified / ライブ取引では、会場・通信・タイミング・永続化・外部操作・照合の挙動をシミュレーションで再現できない場合があるとREADMEに記載。
 - [Dexter](entries/finance-quant/virattt-dexter.md) — unverified / READMEの免責事項では、出力の正確性・完全性・適合性は保証されず、投資や実取引への利用を意図しないとしている。 GitHub APIでライセンスを確認できていません。
 - [yfinance](entries/finance-quant/ranaroussi-yfinance.md) — unverified / READMEによると、Yahoo! Finance APIは個人利用を想定しており、yfinanceはYahoo! Inc.と提携・承認関係にない。取得データの利用条件はYahoo!の規約を確認すること。
+- [AI-Trader](entries/finance-quant/hkuds-ai-trader.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [AKShare](entries/finance-quant/akfamily-akshare.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [QuantConnect LEAN](entries/finance-quant/quantconnect-lean.md) — unverified / 一次資料で未確認: 技術背景。
 - [OpenStock](entries/finance-quant/open-dev-society-openstock.md) — unverified / READMEは機能一覧の途中で終わっているため、投稿にあるGeminiによる毎日のメール要約は提示された資料では確認できない。市場データはプロバイダーや設定によって遅延する場合があるとREADMEに記載。投稿の「リアルタイム」や有料機能を代替できるという範囲は未確認。
+- [FinGPT](entries/finance-quant/ai4finance-foundation-fingpt.md) — unverified / Forecasterは米国DOW 30のデータで学習したとされる。他市場への適用にはデータ収集や追加学習などが必要とREADMEに記載されている。予測精度や収益性は未確認。
 - [Hummingbot](entries/finance-quant/hummingbot-hummingbot.md) — unverified / READMEにある「過去1年間でユーザーが140以上の取引 venues で340億ドル超の取引高を生み出した」という数値は配布者の主張であり、独立検証していない。
 - [Prophet](entries/finance-quant/meta-prophet.md) — unverified / 元投稿はAIを使った市場予測システムの設計案としてProphetを挙げていますが、投稿にある効果は独立に検証されていません。Prophetの公式READMEも金融市場向けの性能や収益性を示していません。
 - [阿布量化（abu）](entries/finance-quant/bbfamily-abu.md) — unverified / 投稿者はA株・米国株・香港株・先物・オプション・ビットコインへの対応と、缠论・波浪理論・形態認識・機械学習を使った戦略最適化を述べている。提示されたREADME抜粋だけでは、これらの機能範囲や効果を確認できず、性能・収益性も確認できない。
 - [Qbot](entries/finance-quant/ufund-me-qbot.md) — unverified / READMEは戦略による収益比の向上を掲げていますが、裏付けとなるバックテスト期間、手数料、検証条件は確認できません。実取引での効果や成果は未確認です。
+- [QuestDB](entries/finance-quant/questdb-questdb.md) — unverified / 性能値は作者側のベンチマーク報告。独立検証は未確認。Enterpriseの自動階層化はOSS版の機能に含めない。
 - [AI Berkshire](entries/finance-quant/xbtlin-ai-berkshire.md) — unverified / READMEにある運用実績、比較成績、研究品質・効果の主張は作者による記載で、独立検証は確認できていない。提示されたREADME範囲ではインストール手順、依存関係、実行条件の全容を確認できない。
 - [Sure](entries/finance-quant/we-promise-sure.md) — unverified / 一次資料で未確認: 有効性。
 - [FinRL](entries/finance-quant/ai4finance-foundation-finrl.md) — unverified / 一次資料で未確認: 依存関係。
@@ -10198,6 +10226,7 @@
 - [PyMC](entries/finance-quant/pymc-devs-pymc.md) — unverified / READMEで確認した例は植物成長の合成データを使うベイズ推論であり、市場予測、予測区間の較正、市場変化の検出、バックテストの頑健性は確認していない。投稿者が挙げる金融用途の実用性は未確認。 GitHub APIでライセンスを確認できていません。
 - [NVIDIA cuDF](entries/finance-quant/nvidia-cudf.md) — unverified / READMEはOS・GPUドライバー・対応CUDA版の詳細を別のシステム要件資料に案内しており、この添付本文だけでは具体的な実行条件を確認できない。
 - [tsfresh](entries/finance-quant/blue-yonder-tsfresh.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [Backtesting.py](entries/finance-quant/kernc-backtesting.py.md) — unverified / 掲載結果は作者の作例。将来の収益を保証しない。具体的な依存パッケージと対応OS・Pythonバージョンは添付READMEでは不明。
 - [Sequoia-X](entries/finance-quant/sngyai-sequoia-x.md) — unverified / 投稿はBaoStockを無料の既定データ源として述べているが、READMEでは既定源はTickFlowで、BaoStockは選択可能な別プロバイダー。投稿の所要時間はREADMEで確認できない。実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [CatBoost](entries/finance-quant/catboost-catboost.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [The Day Trader skill](entries/finance-quant/jakeschincariol-day-trader-skill.md) — unverified / READMEの取引例やシミュレーション結果は独立検証していません。過去データを使った結果は将来の成果を保証しません。
@@ -10208,6 +10237,7 @@
 - [Claude Trading Skills](entries/finance-quant/tradermonty-claude-trading-skills.md) — unverified / 利用料金やアカウント要件はREADME記載時点の案内で、変更される可能性がある。
 - [UZI-Skill（游资 Skills）](entries/finance-quant/wbh604-uzi-skill.md) — unverified / 評価団の有効性、分析の精度、投資成果、データ源の現在の可用性は独立に確認していない。READMEに記載されたオフラインテストの報告は実銘柄での動作・投資効果の検証ではない。
 - [同花顺金融数据（Financial-API）](entries/finance-quant/hithink-tech-org-financial-api.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はAPI Keyのみで实时行情を取得できると述べるが、READMEは分钟K・tick・Level-2を公開範囲外とし、最新行情として記載する。 取得権限、頻度、履歴の対象期間はアカウントの認可とAPI文書に依存する。料金条件は添付READMEでは確認できない。投稿の「实时行情」はREADMEでは最新行情と記載され、分足・tick・Level-2は公開接入範囲外。
+- [Chronos](entries/finance-quant/amazon-science-chronos-forecasting.md) — unverified / 金融市場での予測精度、売買戦略の収益性、手数料込みの実績は添付READMEでは確認できない。性能比較は作者の報告。
 - [投资入门指南](entries/finance-quant/xuchonglang-investing-for-beginners.md) — unverified / 内容・画像などは原則として専有資産で、READMEは複製、ミラー、改変、商用利用、AI学習・ナレッジベース構築を許可していない。利用条件の詳細はLICENSE.mdの確認が必要。README掲載の取引プラットフォームの利用可能地域、料金、口座条件は未確認。 GitHub APIでライセンスを確認できていません。
 - [Superalgos](entries/finance-quant/superalgos-superalgos.md) — unverified / READMEは機能を説明していますが、戦略の収益性やバックテスト結果の妥当性を示す検証条件・実績は確認できません。取引機能の説明を性能保証として扱わないでください。
 - [TradingMCP](entries/finance-quant/atilaahmettaner-tradingmcp.md) — unverified / バックテストの結果や実運用上の有効性は独立検証されていない。READMEの確認用添付はQuick Start途中で切れており、セルフホストの具体的なセットアップ手順や必要な依存関係の全容は確認できない。
@@ -11670,6 +11700,7 @@
 - [Komga](entries/other/gotson-komga.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [LibreCAD](entries/other/librecad-librecad.md) — unverified / DWG入出力にはDWGSUPPORTを有効にしたビルドが必要。Qtの要件はブランチごとに異なる。 GitHub APIでライセンスを確認できていません。
 - [Anything → NotebookLM](entries/other/joeseesun-qiaomu-anything-to-notebooklm.md) — unverified / 付属README記載の機能範囲、対応サービス、生成例の実用性・再現性は独立に確認していない。READMEは15種類以上の入力元、300以上の有料サイト対応を主張するが、記載された手順や例からその網羅性・成功率は確認できない。
+- [Command & Conquer Red Alert](entries/other/electronicarts-cnc_red_alert.md) — unverified / 現状のソースは完全にはコンパイルできない。依存ライブラリの置換または関連コードの削除が必要。追加ライセンス条項の詳細はLICENSE.md参照。 GitHub APIでライセンスを確認できていません。
 - [Kando](entries/other/kando-menu-kando.md) — unverified / API上のlicenseはunknown。READMEは無料と説明していますが、ライセンス条件はREADMEの記載だけでは確認できません。 GitHub APIでライセンスを確認できていません。
 - [Material Maker](entries/other/rodzill4-material-maker.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Prism](entries/other/fortography-prism-download-manager.md) — unverified / インストーラーは署名されていないとREADMEに明記されている。速度最大15倍は作者による接続単位の帯域制限下での測定結果。実インターネットの掲載測定では回線速度が上限となっている。外部依存パッケージの詳細は取得範囲では不明。
@@ -13141,6 +13172,7 @@
 - [StereoGraft](entries/video-gen/israelbendavid-stereograft.md) — unverified / 一次資料で未確認: 実行条件。
 - [ChatGPT Launch Video](entries/video-gen/51bodila-chatgpt-launch-video.md) — unverified / README記載の機能・手順は独立検証していません。実用性と再現性は未確認です。GPT-6.3 Astraや動画生成の品質に関する記述はREADME作者の説明です。
 - [ComfyUI MiniMax H3 · pi-H3 Workflow](entries/video-gen/pixelaigc-comfyui-minimax-h3-pi-h3-workflow.md) — unverified / RTX 3060 12GBでの生成時間や約30秒出力はREADME記載の投稿者報告で、独立検証されていません。WindowsでSpark-Attnがエラーになる可能性もREADME記載の注意です。リポジトリのライセンスはGitHub APIでunknown。モデル・カスタムノードのライセンスと利用条件はそれぞれの配布元で確認してください。 GitHub APIでライセンスを確認できていません。
+- [PixVerse API CLI / MCP](entries/video-gen/pixverseai-enterprise.md) — unverified / 生成にはクレジットを消費する場合がある。V7はアカウントのアクセス権が必要。ライセンスは確認できない。 GitHub APIでライセンスを確認できていません。
 - [Video-Rebirth/ComfyUI-HyperFlow-Flash](entries/video-gen/video-rebirth-comfyui-hyperflow-flash.md) — unverified / ノードのGPL-3.0と重みのMiniMax H3 Community Licenseは別。他モデルやLoRAを同じ設定で動かせると仮定しない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Seam](entries/video-gen/jdnichollsc-seam.md) — unverified / GitHubの最新リリースリンクはv0.0.1へ転送された。公開日時と、現行READMEの機能が同タグに含まれる範囲は未確認。生成品質、所要時間、GLB入力、MCP連携は独立に再現していない。READMEでは24 GB GPU、Linux、macOSでの動作は未検証。クラウド経由の実レンダーも未検証と記載されている。
 - [TaoLiveAIGC/TaoMate-HD](entries/video-gen/taoliveaigc-taomate-hd.md) — unverified / 学習コード・データ・最終LoRAは未公開。1.6倍高速化とCER改善は論文自己報告。コードと重みにMiniMax H3系の独自条件・地域制限あり。 当方でインストール・推論・生成・ベンチ再現はしていない。

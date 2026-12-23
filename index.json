@@ -1,5 +1,5 @@
 {
-  "count": 6635,
+  "count": 6653,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3012,6 +3012,37 @@
       "summary": "READMEによると、シーンを2Dの向き付きディスク（surfel）で表現し、微分可能なラスタライズと正則化を用いて再構成する公式実装。学習済みモデルとCOLMAPデータセットから、範囲を指定したTSDFメッシュ抽出、または空間を収縮させるunbounded TSDFメッシュ抽出を行う手順がある。"
     },
     {
+      "name": "Morphicons",
+      "genre": "3d-motion",
+      "url": "https://github.com/guillermolg00/morphicons",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。",
+      "repo": "guillermolg00/morphicons",
+      "stars": 3331,
+      "forks": 108,
+      "open_issues": 5,
+      "size_kb": 1533,
+      "language": "TypeScript",
+      "created": "2026-08-01",
+      "updated": "2026-12-05",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135560775347675611"
+      ],
+      "fetched_at": "2026-12-23T11:17:35.239215+00:00",
+      "path": "entries/3d-motion/guillermolg00-morphicons.md",
+      "summary": "SVGアイコン間の形状変化をスプリング物理でアニメーション化する。READMEではプロパティ変更、進行率の指定、命令的な操作の3方式を紹介している。"
+    },
+    {
       "name": "uikit",
       "genre": "3d-motion",
       "url": "https://github.com/pmndrs/uikit",
@@ -5762,6 +5793,35 @@
       "summary": "1枚の画像から**スタイライズドなヘアカード**を生成する。各カードを1トークンとして扱い、**セット拡散Transformer**で髪型全体をまとめて生成する（カードを1枚ずつ継ぎ足す方式ではないので、束の重なりや流れが破綻しにくい）"
     },
     {
+      "name": "Motion Anything",
+      "genre": "3d-motion",
+      "url": "https://github.com/nexu-io/motion-anything",
+      "repo": "nexu-io/motion-anything",
+      "stars": 1209,
+      "forks": 145,
+      "open_issues": 7,
+      "size_kb": 36647,
+      "language": "JavaScript",
+      "created": "2026-07-06",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135560775347675611"
+      ],
+      "fetched_at": "2026-12-23T11:17:29.485652+00:00",
+      "path": "entries/3d-motion/nexu-io-motion-anything.md",
+      "summary": "作者の説明では、文章からアニメーションページや動画を生成し、実行中のページでコンポーネント単位の動きを編集できる。JSON、CSS、React、Lottie、MP4、GIFへの書き出しに対応するとしている。レシピには文字入力、ポインター追従、GPUシェーダーなどの例がある。"
+    },
+    {
       "name": "Rive React",
       "genre": "3d-motion",
       "url": "https://github.com/rive-app/rive-react",
@@ -7825,6 +7885,37 @@
       "fetched_at": "2026-12-22T11:20:28.654965+00:00",
       "path": "entries/3d-motion/dai-wenxun-motionlcm.md",
       "summary": "公式READMEは、テキストと制御信号を使った人体動作生成、動作再構成、テキストから動作への生成、動作制御を案内している。MotionLCMは潜在表現上のMotion ControlNetと初期動作による制御を用いると説明されている。READMEのデモ例には、HumanML3Dテストデータの軌跡を使う制御がある。"
+    },
+    {
+      "name": "NVIDIA Blast SDK",
+      "genre": "3d-motion",
+      "url": "https://github.com/NVIDIAGameWorks/Blast",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある破片の接続グラフ管理と分離物体の識別の詳細は添付READMEでは確認できない。ライセンス条件も不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "NVIDIAGameWorks/Blast",
+      "stars": 468,
+      "forks": 89,
+      "open_issues": 0,
+      "size_kb": 390363,
+      "language": "C++",
+      "created": "2017-02-06",
+      "updated": "2026-09-29",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133958318255415760"
+      ],
+      "fetched_at": "2026-12-23T11:10:12.013291+00:00",
+      "path": "entries/3d-motion/nvidiagameworks-blast.md",
+      "summary": "Blast SDKと単体テストをビルドできる。PhysX拡張とWindows用SampleAssetViewerは任意で追加できる。"
     },
     {
       "name": "PSHuman",
@@ -12010,6 +12101,37 @@
       "summary": "作者の説明では、GPUベースのテクスチャ編集、タスクのノード化、流体・煙・火炎のシミュレーション、NURBS・B-Repモデリング、リギング、VEX Wrangleなどを利用できる。"
     },
     {
+      "name": "DMF",
+      "genre": "3d-motion",
+      "url": "https://github.com/zhouyuan888888/DMF",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンス、GPU要件、必要メモリは添付READMEでは確認できない。評価値は著者の報告であり、環境によって変動すると記載されている。 GitHub APIでライセンスを確認できていません。",
+      "repo": "zhouyuan888888/DMF",
+      "stars": 28,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 7965,
+      "language": "Python",
+      "created": "2026-12-13",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2133910166286610916"
+      ],
+      "fetched_at": "2026-12-23T11:05:30.695400+00:00",
+      "path": "entries/3d-motion/zhouyuan888888-dmf.md",
+      "summary": "人物の動作とテキストを入力し、相手の3Dリアクションを生成する。著者はInterHumanとInterXの評価結果および生成例を掲載している。"
+    },
+    {
       "name": "Sprute",
       "genre": "3d-motion",
       "url": "https://github.com/sprited-ai/sprute",
@@ -12318,6 +12440,35 @@
       "fetched_at": "2026-12-23T05:01:38.584680+00:00",
       "path": "entries/3d-motion/iafahim-humanoid-clips.md",
       "summary": "公式READMEでは、Humanoidキャラクターで再生できるUnity向けアニメーションクリップ集と説明されている。READMEは86クリップを対象にしたリターゲット検証結果も報告しているが、これはリポジトリ作者側の測定報告。"
+    },
+    {
+      "name": "ProcToon-3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/zjy1325-pixel/proctoon-3d",
+      "repo": "zjy1325-pixel/proctoon-3d",
+      "stars": 21,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 821,
+      "language": "HTML",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133925263473799169"
+      ],
+      "fetched_at": "2026-12-23T11:06:51.410955+00:00",
+      "path": "entries/3d-motion/zjy1325-pixel-proctoon-3d.md",
+      "summary": "作者によると、手続き生成のミニチュア都市を使った物理サンドボックス。シーンへのユニットや小物の配置、JSONによるレベルの入出力、16:9・9:16の画角切替、WebM動画とPNG画像の出力に対応する。"
     },
     {
       "name": "Feather Engine",
@@ -14584,6 +14735,25 @@
       "fetched_at": "2026-12-18T10:21:17Z",
       "path": "links/3d-motion/huggingface.co-dust-sandflow.md",
       "summary": "SandflowのDustモデルコレクション。画像またはテキストからSand3D形式の編集可能な3Dプログラムを生成するモデル群を掲載する。"
+    },
+    {
+      "name": "FLiTo: Fast High-Fidelity 3D Generation via Image Supervision",
+      "genre": "3d-motion",
+      "url": "https://apple-aiml-research.github.io/ml-flito/",
+      "published": "2026-12-17",
+      "author": "Dorian Chan, Niki Nezakati, Muhammed Kocabas, Vishwanath Saragadam, Oncel Tuzel, Jen-Hao Rick Chang",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。論文の公開日にはarXivの初回投稿日を使用。プロジェクトページ自体の公開日は不明。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133963000038232459"
+      ],
+      "fetched_at": "2026-12-23T11:09:54.059089+00:00",
+      "path": "articles/2026-12-17-dorian-chan-niki-nezakati-muhammed-kocabas-vishwanath-saragadam-oncel-tuzel-jen-flito-fast-high-fide.md"
     },
     {
       "name": "Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告",
@@ -18817,6 +18987,37 @@
       "summary": "公式READMEでは、AG-UIをAIエージェントとユーザー向けアプリ間の接続を標準化する、軽量なイベントベースのプロトコルと説明している。エージェントから型付きイベントをストリームし、クライアント側で表示する仕組みで、Web、モバイル、ターミナル、Slackなどのアプリを接続できるとしている。MCPはツール、A2Aは"
     },
     {
+      "name": "Generative Agents",
+      "genre": "agent-framework",
+      "url": "https://github.com/joonspk-research/generative_agents",
+      "repo": "joonspk-research/generative_agents",
+      "stars": 22497,
+      "forks": 3143,
+      "open_issues": 148,
+      "size_kb": 48341,
+      "language": "unknown",
+      "created": "2023-07-23",
+      "updated": "2024-08-05",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133915205113700853"
+      ],
+      "fetched_at": "2026-12-23T11:08:05.486932+00:00",
+      "path": "entries/agent-framework/joonspk-research-generative_agents.md",
+      "summary": "著者らの生成エージェントと仮想環境を使い、Smallville上でシミュレーションを実行・保存・再生できるとREADMEは説明する。25体と3体の初期シミュレーションが付属する。ゲームへの統合効果は確認していない。"
+    },
+    {
       "name": "Agent Development Kit (ADK) 2.0",
       "genre": "agent-framework",
       "url": "https://github.com/google/adk-python",
@@ -19068,6 +19269,37 @@
       "type": "repo",
       "path": "entries/agent-framework/heydamir-unslop.md",
       "summary": "**「AIが作ったようなUI」を、設計されたUIに直す** Claude Code / Codex 向けスキル。"
+    },
+    {
+      "name": "Eliza",
+      "genre": "agent-framework",
+      "url": "https://github.com/elizaOS/eliza",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿ではAIエージェント構築用として紹介されている。添付READMEの対象はEliza v4 on Vibestackの仕様ワークスペース。金融取引機能や収益性は確認できない。コミット数は取得上限の100件に達しており、期間内の総数は不明。",
+      "repo": "elizaOS/eliza",
+      "stars": 20007,
+      "forks": 5916,
+      "open_issues": 10942,
+      "size_kb": 2287360,
+      "language": "TypeScript",
+      "created": "2024-07-09",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135623689852883350"
+      ],
+      "fetched_at": "2026-12-23T11:07:24.751117+00:00",
+      "path": "entries/agent-framework/elizaos-eliza.md",
+      "summary": "Eliza v4のカーネル、エージェントホスト、デバイスイメージ、クラウドサービス、アシスタントプラグインの仕様を扱う。READMEでは、Chromiumのページリーダーと決定論的プランナーを使ったローカルのWebサイト操作検証を説明している。"
     },
     {
       "name": "Open Deep Research",
@@ -31714,6 +31946,24 @@
       ],
       "fetched_at": "2026-12-22T20:58:26.208101+00:00",
       "path": "articles/2026-11-17-author-ai-vfx-8.md"
+    },
+    {
+      "name": "AI characters are the side hustle of 2027. Here's how to start yours before everyone else",
+      "genre": "article",
+      "url": "https://x.com/Bober_smart/status/2128574799404294227",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。著者が示す収益と閲覧数の関係、作成時間、無料利用条件は独立に確認できていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Bober_smart/status/2133918330755191247"
+      ],
+      "fetched_at": "2026-12-23T11:12:45.455164+00:00",
+      "path": "articles/2026-12-03-author-ai-characters-are-the-side-hustle-of-2027.-here-s-how-to-start-yours-before-ever.md"
     },
     {
       "name": "AI coding agents can rack up $35,000 in GitHub Actions bills with no cap",
@@ -78365,6 +78615,37 @@
       "summary": "Python のバックテスト／ライブトレード基盤。Cerebro エンジンにデータフィードと戦略を登録して回す。"
     },
     {
+      "name": "AI-Trader",
+      "genre": "finance-quant",
+      "url": "https://github.com/HKUDS/AI-Trader",
+      "repo": "HKUDS/AI-Trader",
+      "stars": 23710,
+      "forks": 3546,
+      "open_issues": 67,
+      "size_kb": 20958,
+      "language": "Python",
+      "created": "2025-10-23",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 9,
+      "commits_90d": 9,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135623689852883350"
+      ],
+      "fetched_at": "2026-12-23T11:07:40.598765+00:00",
+      "path": "entries/finance-quant/hkuds-ai-trader.md",
+      "summary": "READMEによると、AIエージェントによる取引シグナルの公開、議論、取引同期、コピートレードを扱うプラットフォーム。著者は実市場データを使ったPolymarketの模擬執行と自動決済を報告している。実取引の収益性は確認していない。"
+    },
+    {
       "name": "AKShare",
       "genre": "finance-quant",
       "url": "https://github.com/akfamily/akshare",
@@ -78487,6 +78768,37 @@
       "type": "repo",
       "path": "entries/finance-quant/stefan-jansen-machine-learning-for-trading.md",
       "summary": "書籍『Machine Learning for Trading, 3rd Edition』（Stefan Jansen）の全コード。27章＋9つのケーススタディを、データ取得から執行・運用までの1本のワークフローとして通す。"
+    },
+    {
+      "name": "FinGPT",
+      "genre": "finance-quant",
+      "url": "https://github.com/AI4Finance-Foundation/FinGPT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Forecasterは米国DOW 30のデータで学習したとされる。他市場への適用にはデータ収集や追加学習などが必要とREADMEに記載されている。予測精度や収益性は未確認。",
+      "repo": "AI4Finance-Foundation/FinGPT",
+      "stars": 21846,
+      "forks": 3089,
+      "open_issues": 51,
+      "size_kb": 13253,
+      "language": "Jupyter Notebook",
+      "created": "2023-02-11",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135623689852883350"
+      ],
+      "fetched_at": "2026-12-23T11:06:15.387488+00:00",
+      "path": "entries/finance-quant/ai4finance-foundation-fingpt.md",
+      "summary": "金融向けLLMの研究用プロジェクト。READMEでは金融センチメント分析やFinGPT-Forecasterによる企業分析・予測を紹介している。デモでは銘柄、予測開始日、過去ニュースの参照週数、最新の財務情報を加えるかどうかを指定する。"
     },
     {
       "name": "Hummingbot",
@@ -78672,6 +78984,37 @@
       "type": "repo",
       "path": "entries/finance-quant/tradingview-lightweight-charts.md",
       "summary": "TradingView 製の**金融チャートライブラリ**。HTML5 canvas に描画し、軽量（約45KB）で高速。株価・為替・暗号資産のローソク足、ライン、エリア、ヒストグラム、バーチャートを描ける。"
+    },
+    {
+      "name": "QuestDB",
+      "genre": "finance-quant",
+      "url": "https://github.com/questdb/questdb",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は作者側のベンチマーク報告。独立検証は未確認。Enterpriseの自動階層化はOSS版の機能に含めない。",
+      "repo": "questdb/questdb",
+      "stars": 17610,
+      "forks": 1728,
+      "open_issues": 1699,
+      "size_kb": 2318919,
+      "language": "Java",
+      "created": "2014-04-28",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135603809040969994"
+      ],
+      "fetched_at": "2026-12-23T11:12:48.145084+00:00",
+      "path": "entries/finance-quant/questdb-questdb.md",
+      "summary": "取引・気配値などの時系列データを取り込み、SQLで集計・照合できる。SAMPLE BYでOHLCVを集計し、ASOF JOINで取引に直近の気配値を結合する例がある。"
     },
     {
       "name": "AI Berkshire",
@@ -79235,6 +79578,37 @@
       "summary": "時系列データから統計、時系列解析、信号処理、非線形力学に基づく特徴量を体系的に抽出し、回帰・分類タスク向けの特徴選択を行うPythonパッケージ。READMEは、ピーク数や平均値などの基本特徴から、time reversal symmetry statisticなどの特徴まで数百種類を自動抽出すると説明しています。抽出"
     },
     {
+      "name": "Backtesting.py",
+      "genre": "finance-quant",
+      "url": "https://github.com/kernc/backtesting.py",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載結果は作者の作例。将来の収益を保証しない。具体的な依存パッケージと対応OS・Pythonバージョンは添付READMEでは不明。",
+      "repo": "kernc/backtesting.py",
+      "stars": 9464,
+      "forks": 1629,
+      "open_issues": 128,
+      "size_kb": 17483,
+      "language": "Python",
+      "created": "2019-01-02",
+      "updated": "2026-08-05",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135603809040969994"
+      ],
+      "fetched_at": "2026-12-23T11:09:21.038555+00:00",
+      "path": "entries/finance-quant/kernc-backtesting.py.md",
+      "summary": "OHLC(V)データを使った売買戦略のバックテスト、戦略パラメータの最適化、取引結果の集計、対話型グラフの表示ができる。"
+    },
+    {
       "name": "Sequoia-X",
       "genre": "finance-quant",
       "url": "https://github.com/sngyai/Sequoia-X",
@@ -79604,6 +79978,37 @@
       "fetched_at": "2026-11-26T06:17:50.581187+00:00",
       "path": "entries/finance-quant/charliedream1-ai_quant_trade.md",
       "summary": "READMEでは、学習からシミュレーション、ライブ取引までを対象とする量的取引プラットフォームとして紹介されています。LLM、アルファ探索、従来型戦略、機械学習、深層学習、強化学習などの戦略、複数市場、戦略バックテストやデータ処理などを挙げています。これらは配布者の説明であり、個別機能の動作や取引成績を独立に確認したも"
+    },
+    {
+      "name": "Chronos",
+      "genre": "finance-quant",
+      "url": "https://github.com/amazon-science/chronos-forecasting",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "金融市場での予測精度、売買戦略の収益性、手数料込みの実績は添付READMEでは確認できない。性能比較は作者の報告。",
+      "repo": "amazon-science/chronos-forecasting",
+      "stars": 6613,
+      "forks": 812,
+      "open_issues": 54,
+      "size_kb": 5857,
+      "language": "Python",
+      "created": "2024-02-23",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 19,
+      "commits_90d": 20,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135623689852883350"
+      ],
+      "fetched_at": "2026-12-23T11:05:01.887206+00:00",
+      "path": "entries/finance-quant/amazon-science-chronos-forecasting.md",
+      "summary": "Chronos-3は単変量・多変量・共変量を用いた時系列予測に対応し、確率的な分位点予測を生成する。予測期間の合計・最大・最小も予測できる。自然言語による予測誘導はLLMで記述を変換してから予測する方式。Chronos-2、Chronos-Bolt、従来のChronosもサポートされる。"
     },
     {
       "name": "投资入门指南",
@@ -104022,6 +104427,35 @@
       "summary": "GeForce RTX 20/30/40 の**FP16 / BF16 / TF32（FP32 アキュムレーション）テンソルコア上限**を外す Linux 用カーネルモジュール。NVIDIA がコンシューマ向けに半分に制限している演算レートを、プロ向けカードと同じ全速で使えるようにする、という主張。"
     },
     {
+      "name": "WebLLM",
+      "genre": "model-serving",
+      "url": "https://github.com/mlc-ai/web-llm",
+      "repo": "mlc-ai/web-llm",
+      "stars": 19505,
+      "forks": 1440,
+      "open_issues": 181,
+      "size_kb": 69826,
+      "language": "TypeScript",
+      "created": "2023-04-13",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 6,
+      "commits_90d": 27,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133915205113700853"
+      ],
+      "fetched_at": "2026-12-23T11:08:51.785978+00:00",
+      "path": "entries/model-serving/mlc-ai-web-llm.md",
+      "summary": "WebGPUを利用してブラウザー内でLLM推論を実行する。READMEはOpenAI API互換のチャット生成、ストリーミング、JSONモード、Web Worker・Service Worker対応を説明している。関数呼び出しは開発途上（WIP）。"
+    },
+    {
       "name": "Megatron-LM / Megatron Core",
       "genre": "model-serving",
       "url": "https://github.com/NVIDIA/Megatron-LM",
@@ -128340,6 +128774,37 @@
       "summary": "作者のREADMEは、複数のウェブ・文書・音声などの内容を取得し、NotebookLMへアップロードして、ポッドキャスト、PPT、マインドマップ、Quiz、レポート等を生成するClaude Code Skillと説明している。入力元として微信、X、YouTube、ポッドキャスト、PDF、EPUB、Office文書などを"
     },
     {
+      "name": "Command & Conquer Red Alert",
+      "genre": "other",
+      "url": "https://github.com/electronicarts/CnC_Red_Alert",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "現状のソースは完全にはコンパイルできない。依存ライブラリの置換または関連コードの削除が必要。追加ライセンス条項の詳細はLICENSE.md参照。 GitHub APIでライセンスを確認できていません。",
+      "repo": "electronicarts/CnC_Red_Alert",
+      "stars": 6704,
+      "forks": 1428,
+      "open_issues": 0,
+      "size_kb": 4635,
+      "language": "C++",
+      "created": "2024-08-22",
+      "updated": "2025-02-27",
+      "archived": true,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133967684861850076"
+      ],
+      "fetched_at": "2026-12-23T11:08:08.730875+00:00",
+      "path": "entries/other/electronicarts-cnc_red_alert.md",
+      "summary": "Red Alertのソースコードを参照できる。公式READMEはSteam Workshop対応を説明している。"
+    },
+    {
       "name": "Pastel",
       "genre": "other",
       "url": "https://github.com/sharkdp/pastel",
@@ -134348,6 +134813,35 @@
       "fetched_at": "2026-12-17T06:19:01.301298+00:00",
       "path": "entries/other/trenchbroom-trenchbroom.md",
       "summary": "3Dおよび最大3つの2Dビューでレベルを編集できます。ブラシ編集、頂点編集、クリッピング、スケーリング、シアリング、CSG操作に対応します。README記載の対応ゲームはQuake（StandardおよびValve 220形式）、Quake 2、部分対応のQuake 3（パッチとブラシプリミティブは未対応）、Hexen"
+    },
+    {
+      "name": "ScummVM",
+      "genre": "other",
+      "url": "https://github.com/scummvm/scummvm",
+      "repo": "scummvm/scummvm",
+      "stars": 2948,
+      "forks": 1570,
+      "open_issues": 62,
+      "size_kb": 2547608,
+      "language": "C++",
+      "created": "2011-02-12",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133967684861850076"
+      ],
+      "fetched_at": "2026-12-23T11:08:45.952854+00:00",
+      "path": "entries/other/scummvm-scummvm.md",
+      "summary": "クラシックなポイント＆クリック型アドベンチャー、テキストアドベンチャー、RPGを、対応するゲームデータを用いて実行できると公式READMEは説明している。対応状況は公式互換性リストで確認する。"
     },
     {
       "name": "Procedural Toolkit",
@@ -179517,6 +180011,37 @@
       "fetched_at": "2026-11-23T12:40:46.434063+00:00",
       "path": "entries/video-gen/pixelaigc-comfyui-minimax-h3-pi-h3-workflow.md",
       "summary": "READMEによると、MiniMax H3向けComfyUI FL2VAワークフローで、テキストプロンプトと任意の首帧・尾帧を条件に動画と同期音声を生成します。pi-H3 Adapterを使った2ステップまたは4ステップの設定を選べます。Sol Block Sparse Attentionによるサンプリング高速化とDW"
+    },
+    {
+      "name": "PixVerse API CLI / MCP",
+      "genre": "video-gen",
+      "url": "https://github.com/PixVerseAI/enterprise",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成にはクレジットを消費する場合がある。V7はアカウントのアクセス権が必要。ライセンスは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "PixVerseAI/enterprise",
+      "stars": 31,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 1184,
+      "language": "JavaScript",
+      "created": "2026-11-15",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 7,
+      "commits_90d": 18,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2133939774536970520"
+      ],
+      "fetched_at": "2026-12-23T11:07:41.633982+00:00",
+      "path": "entries/video-gen/pixverseai-enterprise.md",
+      "summary": "テキスト、画像、複数の参照素材から動画を生成できる。READMEでは首尾フレーム指定と動画延長の既定モデルはV6。DSH、CLI、MCPから利用する手順がある。"
     },
     {
       "type": "repo",
