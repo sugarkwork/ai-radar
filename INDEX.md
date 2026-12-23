@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6158 件 — リポジトリ 4210, リンク集 199, モデル 418, 記事 1314, プロンプト 17 / ⚑ 要確認 5324 件
+収録 6165 件 — リポジトリ 4213, リンク集 199, モデル 420, 記事 1316, プロンプト 17 / ⚑ 要確認 5331 件
 
-## リポジトリ（4210）
+## リポジトリ（4213）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1270）
+### その他（1272）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -180,6 +180,7 @@
 | [Ghost Downloader 3](entries/other/xiaoyouchr-ghost-downloader-3.md) ⚑ | 25,349 | 1,668 | 毎日 | 100+ | 2026-12-08 | 2026-12-10 | 2026-12-23 | GPL-3.0 |
 | [AutoClip](entries/other/zhouxiaoka-autoclip.md) | 24,833 | 3,059 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-23 | MIT |
 | [SpiderFoot](entries/other/smicallef-spiderfoot.md) ⚑ | 24,564 | 4,081 | 停滞 | 0 | 2026-04-13 | 2026-11-13 | 2026-12-23 | MIT |
+| [Qwerty Learner](entries/other/realkai42-qwerty-learner.md) ⚑ | 24,281 | 2,779 | 週次 | 17 | 2026-11-26 | 2026-12-23 | 2026-12-23 | GPL-3.0 |
 | [Prefect](entries/other/prefecthq-prefect.md) ⚑ | 24,173 | 2,667 | 毎日 | 100+ | 2026-11-17 | 2026-11-17 | 2026-12-23 | Apache-2.0 |
 | [CodexBar](entries/other/steipete-codexbar.md) ⚑ | 23,858 | 2,348 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | MIT |
 | [Exercises Dataset](entries/other/hasaneyldrm-exercises-dataset.md) ⚑ | 23,847 | 3,072 | 停滞 | 0 | 2026-07-16 | 2026-11-18 | 2026-12-23 | unknown |
@@ -613,6 +614,7 @@
 | [Vexa](entries/other/vexa-ai-vexa.md) ⚑ | 2,965 | 544 | 週次 | 4 | 2026-11-09 | 2026-11-10 | 2026-12-23 | Apache-2.0 |
 | [LeoCAD](entries/other/leozide-leocad.md) ⚑ | 2,963 | 267 | 毎日 | 48 | 2026-12-15 | 2026-12-18 | 2026-12-23 | unknown |
 | [TrenchBroom](entries/other/trenchbroom-trenchbroom.md) ⚑ | 2,950 | 404 | 毎日 | 100+ | 2026-12-16 | 2026-12-17 | 2026-12-23 | GPL-3.0 |
+| [Mapbox Maps SDK for React Native](entries/other/rnmapbox-maps.md) ⚑ | 2,934 | 965 | 毎日 | 20 | 2026-12-18 | 2026-12-23 | 2026-12-23 | MIT |
 | [ioquake3](entries/other/ioquake-ioq3.md) ⚑ | 2,903 | 635 | 月次 | 1 | 2026-12-15 | 2026-12-21 | 2026-12-23 | GPL-2.0 |
 | [LinkAndroid](entries/other/modstart-lib-linkandroid.md) ⚑ | 2,895 | 261 | 毎日 | 27 | 2026-12-17 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 | [BlueMap](entries/other/bluemap-minecraft-bluemap.md) ⚑ | 2,868 | 257 | 週次 | 18 | 2026-11-22 | 2026-11-22 | 2026-12-23 | MIT |
@@ -4212,7 +4214,7 @@
 | [sparse-decode-bench](entries/eval/topppg-sparse-decode-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-23 | 2026-12-22 | 2026-12-23 | CC-BY-4.0 |
 | [公開情報からSGFを作って、通常の検索と比べた](entries/eval/lore-ailabs-sgf-approximate-reproduction.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-12-19 | 2026-12-21 | 2026-12-23 | unknown |
 
-### リンク（作例・インスピレーション）（34）
+### リンク（作例・インスピレーション）（35）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4231,6 +4233,7 @@
 | [The Book of Shaders](entries/link-inspiration/patriciogonzalezvivo-thebookofshaders.md) ⚑ | 7,098 | 763 | 停滞 | 0 | 2026-02-28 | 2026-12-10 | 2026-12-23 | unknown |
 | [Awesome English](entries/link-inspiration/yvoronoy-awesome-english.md) ⚑ | 4,899 | 507 | 月次 | 0 | 2026-11-10 | 2026-11-23 | 2026-12-23 | CC0-1.0 |
 | [Awesome Gamedev](entries/link-inspiration/calinou-awesome-gamedev.md) ⚑ | 3,275 | 261 | 停滞 | 0 | 2026-08-25 | 2026-12-16 | 2026-12-23 | CC-BY-SA-4.0 |
+| [Open UI](entries/link-inspiration/21ar-open-ui.md) ⚑ | 2,723 | 308 | 週次 | 6 | 2026-12-22 | 2026-12-23 | 2026-12-23 | unknown |
 | [Awesome Fable 5.2](entries/link-inspiration/fengyiqicoder-awesome-fable-5.2.md) ⚑ | 2,566 | 160 | 毎日 | 51 | 2026-12-12 | 2026-12-15 | 2026-12-23 | CC0-1.0 |
 | [Awesome Web Desktops](entries/link-inspiration/syxanash-awesome-web-desktops.md) ⚑ | 2,173 | 125 | 週次 | 17 | 2026-12-12 | 2026-12-13 | 2026-12-23 | CC0-1.0 |
 | [Make Money With AI](entries/link-inspiration/garylab-makemoneywithai.md) ⚑ | 1,361 | 195 | 毎日 | 36 | 2026-12-22 | 2026-12-22 | 2026-12-23 | MIT |
@@ -4822,9 +4825,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（418）
+## モデル（420）
 
-### モデル推論・配信（153）
+### モデル推論・配信（155）
 
 - **[6block/GLM-5.3-Flash-GGUF](models/model-serving/6block-glm-5.3-flash-gguf.md)** ⚑
   - GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。
@@ -4972,8 +4975,12 @@
   - Muse-Glimmer-1.5-30Bを基にしたGGUF形式の文章生成モデル。配布者はCHiPSによって拒否挙動を低減したと説明している。Q8_0での評価結果は配布者の報告。
 - **[Muse-Glimmer-1.5-30B-Betelgeuse-GGUF](models/model-serving/betelgeuse-ai-muse-glimmer-1.5-30b-betelgeuse-gguf.md)** ⚑
   - Muse Glimmer 1.5 30BのINT4ターゲットGGUFと、DFlash-2およびSoloSpecのドラフターをBetelgeuse向けに配布。READMEではBetelgeuse v0.10.1を使った投機的デコード、通常デコード、ローカルOpenAI互換サーバーの起動例を掲載している。性能・長文脈の数値
+- **[Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](models/model-serving/ista-daslab-muse-glimmer-1.5-30b-gsq-rco-gguf.md)** ⚑
+  - Muse-Glimmer 1.5 30Bの重みを、テンソルごとに量子化形式を割り当てるGSQ-RCO方式でGGUF化したモデル。公式カードではIQ2_XS、IQ2_S、IQ3_XXS、IQ3_Sの4ビルドを公開。画像・動画入力用のperception encoderを持つ元モデルに対応し、llama.cppの利用手順と
 - **[Muse-Glimmer-1.5-30B-NVFP4-OpenUncensored-LoRA](models/model-serving/grumd0-muse-glimmer-1.5-30b-nvfp4-openuncensored-lora.md)** ⚑
   - Muse Glimmer 1.5 30B NVFP4向けのLoRAアダプター。Hugging Faceの一覧では画像・テキスト入力からテキストを生成するモデルとして分類されている。作者説明の転載では、推論時にOpenUncensored由来の変更を適用する用途とされる。
+- **[Muse-Glimmer-1.5-30B-Ora-GGUF](models/model-serving/oracomputing-muse-glimmer-1.5-30b-ora-gguf.md)** ⚑
+  - MetaのMuse-Glimmer-1.5-30Bを量子化したGGUFモデル。配布者は3.1bpw版を10.74 GB、2.5bpw版を8.88 GBと記載し、8ベンチマーク平均の元モデル比をそれぞれ100.1%、98.9%と報告している。100%超は改善ではなく測定ノイズとの説明もある。Abyss作者はRTX 509
 - **[Muse-Glimmer-1.5-30B-QSA-Indexer](models/model-serving/tamanekokoro-muse-glimmer-1.5-30b-qsa-indexer.md)** ⚑
   - 投稿者はShelf用の「Muse Glimmer ... QSA版」として配布先を紹介しています。QSA-Indexerの具体的な機能や内容は、対象リポジトリの説明を取得できなかったため不明です。
 - **[Muse-Glimmer-1.5-30B-Sculpt-dflash2-q4-ExecuTorch](models/model-serving/fsn007fsn007-muse-glimmer-1.5-30b-sculpt-dflash2-q4-executorch.md)** ⚑
@@ -5699,9 +5706,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1314）
+## 記事（1316）
 
-### 記事（1132）
+### 記事（1134）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -6286,6 +6293,7 @@
 - **[Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving](articles/2024-06-24-author-mooncake-a-kvcache-centric-disaggregated-architecture-for-llm-serving.md)** ⚑
 - **[Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft](articles/2026-12-17-author-mooncrack-attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft.md)** ⚑
 - **[Moonshot Rents Nvidia’s Top AI Chips in China, Documents Show](articles/2026-11-10-author-moonshot-rents-nvidia-s-top-ai-chips-in-china-documents-show.md)** ⚑
+- **[Motion Design with Fable 5.2: From One Prompt to a Finished Film (Full Course)](articles/2026-11-16-author-motion-design-with-fable-5.2-from-one-prompt-to-a-finished-film-full-course.md)** ⚑
 - **[Motion Engineering: Build a Video Studio Around Opus 5.5](articles/2026-10-01-author-motion-engineering-build-a-video-studio-around-opus-5.5.md)** ⚑
 - **[Movable Typeの複数の脆弱性に関するJPCERT/CC注意喚起](articles/2026-12-22-author-movable-type-jpcert-cc.md)** ⚑
 - **[Muse Glimmer 1.5 now available on AI Gateway](articles/2026-12-19-author-muse-glimmer-1.5-now-available-on-ai-gateway.md)**
@@ -6816,6 +6824,7 @@
 - **[英語リスニングプロダクト「キコエルート」におけるKnowledge Tracingの改善提案〜英語リスニングの技能に焦点を当てて〜](articles/2026-10-19-author-knowledge-tracing.md)** ⚑
 - **[被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统](articles/2026-11-18-author-ai-7.md)** ⚑
 - **[見積管理システムを2日で作る｜見積から出荷まで「いま誰待ちか」が分かる Kurage Order Desk、AIがメールから記録](articles/2026-12-03-author-2-kurage-order-desk-ai.md)** ⚑
+- **[言語モデルedama-petit-0.1-31b-a3bをフルスクラッチで開発しました](articles/2026-12-21-author-edama-petit-0.1-31b-a3b.md)** ⚑
 - **[設備点検アプリをQRコードで｜紙の点検表をスマホの記録に変える Kurage 点検（デモあり）](articles/2026-12-08-author-qr-kurage.md)** ⚑
 - **[請負と準委任の違い・SES契約・ベンダーロックイン｜システム外注の疑問Q&Aの作り方](articles/2026-12-22-author-ses-q-a.md)** ⚑
 - **[議会記録収集から業務ツール改修まで：行政業務を「Claude」でどこまでこなせるか？　全国12自治体が試した9つの業務](articles/2026-12-22-author-claude-12-9.md)** ⚑
@@ -8333,6 +8342,7 @@
 - [Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving](articles/2024-06-24-author-mooncake-a-kvcache-centric-disaggregated-architecture-for-llm-serving.md) — unverified / unverified。論文の性能評価は、実際のユーザー内容を含まない実トラフィックのリプレイとLLaMA2-70B相当のダミーモデルを使ったものと著者が説明している。数値は著者らの報告であり、実環境での効果や再現性は独立に確認していない。
 - [Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft](articles/2026-12-17-author-mooncrack-attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft.md) — unverified / unverified。攻撃の観測内容と防御策の効果は記事の著者による報告・推奨であり、独立検証や実環境での再現性は確認していない。記事はハニーポットでペイロード実行・外部接続が成功しなかったと報告している。
 - [Moonshot Rents Nvidia’s Top AI Chips in China, Documents Show](articles/2026-11-10-author-moonshot-rents-nvidia-s-top-ai-chips-in-china-documents-show.md) — unverified / Bloombergの記事本文は閲覧制限により検索結果の抜粋までしか確認できていない。32台のサーバーの契約に関する記述はBloombergの報道内容として紹介し、独立に確認した事実とは扱わない。
+- [Motion Design with Fable 5.2: From One Prompt to a Finished Film (Full Course)](articles/2026-11-16-author-motion-design-with-fable-5.2-from-one-prompt-to-a-finished-film-full-course.md) — unverified / 記事中の生成時間・料金・品質に関する例や、手順の実用性・再現性は独立に確認していない。
 - [Motion Engineering: Build a Video Studio Around Opus 5.5](articles/2026-10-01-author-motion-engineering-build-a-video-studio-around-opus-5.5.md) — unverified / 記事に掲載された手順の実用性・再現性は独立に確認していない。記事内の機能・効果に関する説明は著者の記述として扱う。
 - [Movable Typeの複数の脆弱性に関するJPCERT/CC注意喚起](articles/2026-12-22-author-movable-type-jpcert-cc.md) — unverified / Data APIを管理画面から無効化しても、認証済みのシステム管理者は引き続きアクセスできるとJPCERT/CCが注意している。緩和策は修正版への更新の代替ではない。記事の手順を実環境で試した結果は確認していない。
 - [Muse Glimmer 1.5をローカルで実行する方法](articles/2026-12-18-author-muse-glimmer-1.5.md) — unverified / 17GB以上という4-bit実行時のRAM/VRAM目安、Terminal-Bench 4.1の34.9などのベンチマーク値はガイドの記載。独立した実機検証・ベンチマーク再現は未確認。17GBはRAMとVRAMの合計目安で、実際の必要量はコンテキスト長や実行環境により変わりうる。
@@ -8762,6 +8772,7 @@
 - [英語リスニングプロダクト「キコエルート」におけるKnowledge Tracingの改善提案〜英語リスニングの技能に焦点を当てて〜](articles/2026-10-19-author-knowledge-tracing.md) — unverified / 予測・能力推定の改善は合成データ上の結果であり、実際の学習者データでの精度や学習体験への効果は未検証。記事は2026年9月時点の取り組みで、現在のプロダクトには変更された箇所があると記載。
 - [被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统](articles/2026-11-18-author-ai-7.md) — unverified / 記事には作者自身の運用例・数値・機能説明が含まれるが、独立した動作検証や再現性の確認はしていない。作者は常時稼働のMac miniと専用Chromeで運用すると説明しており、別の環境で同様に動作するかは未確認。
 - [見積管理システムを2日で作る｜見積から出荷まで「いま誰待ちか」が分かる Kurage Order Desk、AIがメールから記録](articles/2026-12-03-author-2-kurage-order-desk-ai.md) — unverified / 機能、日々の利用実績、2日間での構築可能性、MITライセンス等は記事内の作者・提供者の説明として掲載。独立した実機検証や再現性の確認は行っていない。
+- [言語モデルedama-petit-0.1-31b-a3bをフルスクラッチで開発しました](articles/2026-12-21-author-edama-petit-0.1-31b-a3b.md) — unverified / 投稿文の一部は記事の記載と異なる。記事は総合性能の比較対象をNVIDIA Nemotron 3.5 Lightningとし、o1を上回ったという比較は開発者推定の計算コスト約200分の1としている。また、実利用の安全性・挙動は未検証と記事に明記されている。ベンチマーク値は開発元の評価結果であり、独立実測ではない。
 - [設備点検アプリをQRコードで｜紙の点検表をスマホの記録に変える Kurage 点検（デモあり）](articles/2026-12-08-author-qr-kurage.md) — unverified / 記事の公開日は2026-12-08。機能・保存先・データ送信等は著者の記述であり、独立確認していない。
 - [請負と準委任の違い・SES契約・ベンダーロックイン｜システム外注の疑問Q&Aの作り方](articles/2026-12-22-author-ses-q-a.md) — unverified / 対象のexbridge.jp記事本文は取得できず、手順の詳細や掲載内容を直接照合できていない。確認できた概要は著者運営サイトKurageの元記事紹介に基づく。検索数やサイト利用者への有効性は独立確認していない。
 - [議会記録収集から業務ツール改修まで：行政業務を「Claude」でどこまでこなせるか？　全国12自治体が試した9つの業務](articles/2026-12-22-author-claude-12-9.md) — unverified / 事例の成果は記事・実証企画者による報告であり、個別の手順、成果物、定量的な効果は一部公表されていない。実用性と第三者による再現性は未確認。企画者の一次資料も、試作の一部は実業務環境で未検証としている。
@@ -9877,6 +9888,7 @@
 - [The Book of Shaders](entries/link-inspiration/patriciogonzalezvivo-thebookofshaders.md) — unverified / READMEの記載に基づく紹介。LICENSE欄は「All rights reserved」と記載されており、再利用条件の詳細は不明。 GitHub APIでライセンスを確認できていません。
 - [Awesome English](entries/link-inspiration/yvoronoy-awesome-english.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Awesome Gamedev](entries/link-inspiration/calinou-awesome-gamedev.md) — unverified / 投稿者はClaude Code向けスキル、Unity/Godot/Blender MCP、Phaser、three.js、ComfyUI、TRELLIS.2などが並ぶと述べているが、提供されたREADME抜粋では該当項目を照合できない。リスト全体の内容、各リンクの現在の状態および各項目の利用条件はこの確認では不明。
+- [Open UI](entries/link-inspiration/21ar-open-ui.md) — unverified / READMEからはライセンス条件を確認できず、APIメタデータでもライセンスはunknown。記録、画像、ブランド素材などの再利用条件は不明。 GitHub APIでライセンスを確認できていません。
 - [Awesome Fable 5.2](entries/link-inspiration/fengyiqicoder-awesome-fable-5.2.md) — unverified / 309件の公開作品、179件の動画デモ、リンク確認日などの件数・状態はREADME記載の管理者による説明。個々のリンクの現在の稼働状況は独立確認していない。
 - [Awesome Web Desktops](entries/link-inspiration/syxanash-awesome-web-desktops.md) — unverified / 個々の掲載サイトの現在の稼働状況や安全性は未確認。掲載先には点滅するアニメーション、政治・思想・暗号資産関連の内容が含まれる場合があるとREADMEが注意している。
 - [Make Money With AI](entries/link-inspiration/garylab-makemoneywithai.md) — unverified / 収益化例は作者の提案。収益実績や実用性・再現性は未確認（unverified）。各リンク先の利用条件は個別に確認が必要。
@@ -10410,7 +10422,9 @@
 - [Muse-Glimmer 1.5 30B NVFP4 Uncensored — Basalt pack](models/model-serving/pfrdn-muse-glimmer-1.5-30b-nvfp4-uncensored-basalt.md) — unverified / 配布者はRTX 5090でのテストと変換検証結果を記載しているが、独立した再現確認はしていない。ベンチマーク値は元のuncensoredモデルの評価として掲載されたもので、このBasalt packでの独立評価ではない。実利用時の性能や効果は未確認。
 - [Muse-Glimmer-1.5-30B CHiPS-Abliterated GGUF](models/model-serving/kujirachan-muse-glimmer-1.5-30b-chips-abliterated-gguf.md) — unverified / 配布者によるとMeta・Unslothの公式リリースではない。CHiPSの適用レシピは非公開。性能・拒否挙動の評価値は配布者の報告であり、独立実測ではない。改変後の安全性や用途別の品質は不明。
 - [Muse-Glimmer-1.5-30B-Betelgeuse-GGUF](models/model-serving/betelgeuse-ai-muse-glimmer-1.5-30b-betelgeuse-gguf.md) — unverified / 利用者が入力・出力に使える自然言語の対応範囲は、確認した配布ページと公式READMEで明示を確認できず不明。実行条件はREADME記載のLinux x86-64 / CUDA SM86向けで、Windowsの検証は未確認。
+- [Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](models/model-serving/ista-daslab-muse-glimmer-1.5-30b-gsq-rco-gguf.md) — unverified / 投稿の「5090に2個ロードできる」「条件探索が2倍の速度」は公式モデルカードで確認できず、このモデルの性質としては掲載しない。投稿の「無検閲化」は指定された配布物が無検閲版であることを示す根拠がなく、公式カードもその変更を説明していない。
 - [Muse-Glimmer-1.5-30B-NVFP4-OpenUncensored-LoRA](models/model-serving/grumd0-muse-glimmer-1.5-30b-nvfp4-openuncensored-lora.md) — unverified / Hugging Faceのモデルカード本文は直接取得できなかった。rank-1、7.5 MB、編集対象層と効果は転載された作者説明に基づき、直接照合できていない。対応ランタイムの版と具体的な起動条件も未確認。
+- [Muse-Glimmer-1.5-30B-Ora-GGUF](models/model-serving/oracomputing-muse-glimmer-1.5-30b-ora-gguf.md) — unverified / 速度・ベンチマーク・日本語や画像を含む動作確認は配布者およびAbyss作者の報告。こちらで実機再現はしていない。配布者のベンチマークはvLLM上の評価でllama.cppのカーネル性能を評価しておらず、画像入力も未評価と記載。
 - [Muse-Glimmer-1.5-30B-QSA-Indexer](models/model-serving/tamanekokoro-muse-glimmer-1.5-30b-qsa-indexer.md) — unverified / 対象リポジトリのREADME・ファイル一覧を取得できず、QSA-Indexerの内容、Shelfでの利用手順、実行条件、依存関係、対象モデルとの関係は未確認です。Apache-2.0は提供された候補データの値で、対象リポジトリのライセンス表示との照合はできていません。
 - [Muse-Glimmer-1.5-30B-Sculpt-dflash2-q4-ExecuTorch](models/model-serving/fsn007fsn007-muse-glimmer-1.5-30b-sculpt-dflash2-q4-executorch.md) — unverified / Hugging Faceの対象カードとファイル一覧は直接取得できず、構成と手順は作者のGitHub READMEおよびRUN.mdで確認した。128K・260KはRTX 4090、512K・1MはH100の作者報告。長文条件間の倍率には機材差がある。
 - [Muse-Glimmer-1.5-30B-Uncensored-QAD-Q4-MLX](models/model-serving/jongstra-muse-glimmer-1.5-30b-uncensored-qad-q4-mlx.md) — unverified / 対象リポジトリのREADME本文を取得できず、実行手順、OS・実行条件、依存関係、ライセンスの対象版との一致、および投稿中の性能・速度・メモリ・設定の主張は確認できていない。
@@ -10641,6 +10655,7 @@
 - [Cap](entries/other/capsoftware-cap.md) — unverified / READMEで確認できるライセンス説明は、cap-camera* と scap-* の各crate群がMIT、その他はAGPLv3という範囲別の記述。API計測上のlicenseはunknown。 GitHub APIでライセンスを確認できていません。
 - [Ghost Downloader 3](entries/other/xiaoyouchr-ghost-downloader-3.md) — unverified / 投稿にあるクリップボード監視・ダウンロードキューは、確認したREADMEでは記載を確認できなかった。READMEの記載がないことは非対応を意味しない。高速化やアンチボット検知に関する説明はプロジェクト側の主張で、独立検証は未確認。
 - [SpiderFoot](entries/other/smicallef-spiderfoot.md) — unverified / モジュールごとのAPIキー要件や料金の詳細はREADMEだけでは特定できない。
+- [Qwerty Learner](entries/other/realkai42-qwerty-learner.md) — unverified / 一次資料で未確認: 依存関係。
 - [Prefect](entries/other/prefecthq-prefect.md) — unverified / 一次資料で未確認: 依存関係。
 - [CodexBar](entries/other/steipete-codexbar.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [Exercises Dataset](entries/other/hasaneyldrm-exercises-dataset.md) — unverified / READMEはコード・データをMIT、メディアを別条件として記載していますが、メディアの具体的な利用条件は確認できていません。 GitHub APIでライセンスを確認できていません。
@@ -11033,6 +11048,7 @@
 - [Vexa](entries/other/vexa-ai-vexa.md) — unverified / 会議への参加、文字起こしの精度・遅延、話者割り当て、Macでの起動、MCP接続は独立実測なし。Jitsiのライブ検証はREADME上で保留。最新リリースの公開日時は年とタイムゾーンまで確認できなかった。
 - [LeoCAD](entries/other/leozide-leocad.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [TrenchBroom](entries/other/trenchbroom-trenchbroom.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文は「跨平台3D关卡编辑器」と述べて対象を一般的な3Dレベル編集と受け取れる表現ですが、対象リポジトリのREADMEはQuakeエンジン系ゲーム向けと明記しています。 投稿文の「跨平台3D关卡编辑器」は対象を一般的な3Dレベル編集と受け取れる表現ですが、READMEはQuakeエンジン系ゲーム向けと説明しています。READMEに列挙されたゲーム以外はカスタムゲーム設定で対応できる場合があるものの、個別の対応状況は確認できません。
+- [Mapbox Maps SDK for React Native](entries/other/rnmapbox-maps.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [ioquake3](entries/other/ioquake-ioq3.md) — unverified / Quake 3: ArenaまたはTeam Arenaをプレイするには別途ゲーム本体の購入が必要とREADMEに記載されている。ソースコードはGPLv2だが、ゲームデータは含まれない。
 - [LinkAndroid](entries/other/modstart-lib-linkandroid.md) — unverified / 一次資料で未確認: 実行条件。
 - [BlueMap](entries/other/bluemap-minecraft-bluemap.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。

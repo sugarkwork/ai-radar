@@ -1,5 +1,5 @@
 {
-  "count": 6158,
+  "count": 6165,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -39278,6 +39278,24 @@
       "path": "articles/2026-11-10-author-moonshot-rents-nvidia-s-top-ai-chips-in-china-documents-show.md"
     },
     {
+      "name": "Motion Design with Fable 5.2: From One Prompt to a Finished Film (Full Course)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2122381829474832385",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の生成時間・料金・品質に関する例や、手順の実用性・再現性は独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/0xnicc0/status/2122668685324128570"
+      ],
+      "fetched_at": "2026-12-23T01:14:18.274622+00:00",
+      "path": "articles/2026-11-16-author-motion-design-with-fable-5.2-from-one-prompt-to-a-finished-film-full-course.md"
+    },
+    {
       "name": "Motion Engineering: Build a Video Studio Around Opus 5.5",
       "genre": "article",
       "url": "https://x.com/i/article/2105626165704572928",
@@ -48680,6 +48698,24 @@
       ],
       "fetched_at": "2026-12-10T01:24:59.328126+00:00",
       "path": "articles/2026-12-03-author-2-kurage-order-desk-ai.md"
+    },
+    {
+      "name": "言語モデルedama-petit-0.1-31b-a3bをフルスクラッチで開発しました",
+      "genre": "article",
+      "url": "https://third-intelligence.com/ja/posts/edama-petit-0-1-31b-a3b-release",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の一部は記事の記載と異なる。記事は総合性能の比較対象をNVIDIA Nemotron 3.5 Lightningとし、o1を上回ったという比較は開発者推定の計算コスト約200分の1としている。また、実利用の安全性・挙動は未検証と記事に明記されている。ベンチマーク値は開発元の評価結果であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_moto___/status/2135520855648301541"
+      ],
+      "fetched_at": "2026-12-23T01:07:38.805723+00:00",
+      "path": "articles/2026-12-21-author-edama-petit-0.1-31b-a3b.md"
     },
     {
       "name": "設備点検アプリをQRコードで｜紙の点検表をスマホの記録に変える Kurage 点検（デモあり）",
@@ -86247,6 +86283,37 @@
       "summary": "READMEはゲーム開発に関連するソフトウェア、素材、学習資料などをまとめたリストと説明している。READMEに掲載された例にはゲームエンジン、音声編集ソフト、素材集、コミュニティがある。個々の項目の現状や利用条件は各リンク先で確認する必要がある。"
     },
     {
+      "name": "Open UI",
+      "genre": "link-inspiration",
+      "url": "https://github.com/21ar/open-ui",
+      "repo": "21ar/open-ui",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEからはライセンス条件を確認できず、APIメタデータでもライセンスはunknown。記録、画像、ブランド素材などの再利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "stars": 2723,
+      "forks": 308,
+      "open_issues": 2,
+      "size_kb": 5246689,
+      "language": "Swift",
+      "created": "2026-12-21",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135514069348368804"
+      ],
+      "fetched_at": "2026-12-23T01:18:22.901775+00:00",
+      "path": "entries/link-inspiration/21ar-open-ui.md",
+      "summary": "公式READMEの説明では、500以上のアプリから集めた2,500以上のUIインタラクションを閲覧でき、タップ・スワイプ・ドラッグへの反応を録画、DESIGN.mdガイド、Swiftのコード例、ストーリーボードで参照できます。READMEに記された機能説明であり、記録内容やコードの実用性を独立検証したものではありません"
+    },
+    {
       "name": "Awesome Fable 5.2",
       "genre": "link-inspiration",
       "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
@@ -104076,6 +104143,30 @@
       "summary": "Muse Glimmer 1.5 30BのINT4ターゲットGGUFと、DFlash-2およびSoloSpecのドラフターをBetelgeuse向けに配布。READMEではBetelgeuse v0.10.1を使った投機的デコード、通常デコード、ローカルOpenAI互換サーバーの起動例を掲載している。性能・長文脈の数値"
     },
     {
+      "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "model": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「5090に2個ロードできる」「条件探索が2倍の速度」は公式モデルカードで確認できず、このモデルの性質としては掲載しない。投稿の「無検閲化」は指定された配布物が無検閲版であることを示す根拠がなく、公式カードもその変更を説明していない。",
+      "downloads": 38854,
+      "likes": 242,
+      "created": "2026-12-21",
+      "updated": "2026-12-22",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2135414738125566121"
+      ],
+      "fetched_at": "2026-12-23T01:04:37Z",
+      "path": "models/model-serving/ista-daslab-muse-glimmer-1.5-30b-gsq-rco-gguf.md",
+      "summary": "Muse-Glimmer 1.5 30Bの重みを、テンソルごとに量子化形式を割り当てるGSQ-RCO方式でGGUF化したモデル。公式カードではIQ2_XS、IQ2_S、IQ3_XXS、IQ3_Sの4ビルドを公開。画像・動画入力用のperception encoderを持つ元モデルに対応し、llama.cppの利用手順と"
+    },
+    {
       "name": "Muse-Glimmer-1.5-30B-NVFP4-OpenUncensored-LoRA",
       "genre": "model-serving",
       "url": "https://huggingface.co/grumd0/Muse-Glimmer-1.5-30B-NVFP4-OpenUncensored-LoRA",
@@ -104098,6 +104189,30 @@
       "fetched_at": "2026-12-22T12:52:14Z",
       "path": "models/model-serving/grumd0-muse-glimmer-1.5-30b-nvfp4-openuncensored-lora.md",
       "summary": "Muse Glimmer 1.5 30B NVFP4向けのLoRAアダプター。Hugging Faceの一覧では画像・テキスト入力からテキストを生成するモデルとして分類されている。作者説明の転載では、推論時にOpenUncensored由来の変更を適用する用途とされる。"
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "model": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・ベンチマーク・日本語や画像を含む動作確認は配布者およびAbyss作者の報告。こちらで実機再現はしていない。配布者のベンチマークはvLLM上の評価でllama.cppのカーネル性能を評価しておらず、画像入力も未評価と記載。",
+      "downloads": 0,
+      "likes": 26,
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "license": "apache-2.0",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/zephel01_vc/status/2135407123534381287"
+      ],
+      "fetched_at": "2026-12-23T01:09:19.075155+00:00",
+      "path": "models/model-serving/oracomputing-muse-glimmer-1.5-30b-ora-gguf.md",
+      "summary": "MetaのMuse-Glimmer-1.5-30Bを量子化したGGUFモデル。配布者は3.1bpw版を10.74 GB、2.5bpw版を8.88 GBと記載し、8ベンチマーク平均の元モデル比をそれぞれ100.1%、98.9%と報告している。100%超は改善ではなく測定ノイズとの説明もある。Abyss作者はRTX 509"
     },
     {
       "name": "Muse-Glimmer-1.5-30B-QSA-Indexer",
@@ -111472,6 +111587,37 @@
       "fetched_at": "2026-11-13T20:09:38.798685+00:00",
       "path": "entries/other/smicallef-spiderfoot.md",
       "summary": "Web UIまたはCLIからOSINT調査を行い、200超のモジュールで情報源の照会・データ分析を行う。CSV、JSON、GEXFへのエクスポート、SQLiteバックエンド、可視化、YAML設定可能な相関エンジンを備えるとREADMEに記載。"
+    },
+    {
+      "name": "Qwerty Learner",
+      "genre": "other",
+      "url": "https://github.com/RealKai42/qwerty-learner",
+      "repo": "RealKai42/qwerty-learner",
+      "stars": 24281,
+      "forks": 2779,
+      "open_issues": 307,
+      "size_kb": 215156,
+      "language": "TypeScript",
+      "created": "2021-01-21",
+      "updated": "2026-11-26",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 17,
+      "commits_90d": 53,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2122669602606039257"
+      ],
+      "fetched_at": "2026-12-23T01:06:35.955508+00:00",
+      "path": "entries/other/realkai42-qwerty-learner.md",
+      "summary": "公式READMEによると、英単語やプログラミング言語のAPIなどを、発音・音標・意味を確認しながら入力練習できる。誤入力した単語は再入力する設計で、章の練習後に默写モードを選べる。入力速度と正確率も表示する。これらはREADMEに記載された機能であり、学習効果を独立に測定した結果ではない。"
     },
     {
       "name": "Prefect",
@@ -124882,6 +125028,37 @@
       "fetched_at": "2026-12-17T06:19:01.301298+00:00",
       "path": "entries/other/trenchbroom-trenchbroom.md",
       "summary": "3Dおよび最大3つの2Dビューでレベルを編集できます。ブラシ編集、頂点編集、クリッピング、スケーリング、シアリング、CSG操作に対応します。README記載の対応ゲームはQuake（StandardおよびValve 220形式）、Quake 2、部分対応のQuake 3（パッチとブラシプリミティブは未対応）、Hexen"
+    },
+    {
+      "name": "Mapbox Maps SDK for React Native",
+      "genre": "other",
+      "url": "https://github.com/rnmapbox/maps",
+      "repo": "rnmapbox/maps",
+      "license": "MIT",
+      "stars": 2934,
+      "language": "Kotlin",
+      "created": "2019-04-07",
+      "updated": "2026-12-18",
+      "forks": 965,
+      "open_issues": 97,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 40452,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122676126552404404"
+      ],
+      "fetched_at": "2026-12-23T01:17:27.748924+00:00",
+      "path": "entries/other/rnmapbox-maps.md",
+      "summary": "React NativeアプリにMapboxマップを組み込むライブラリ。READMEにはMapView、カメラ制御、ユーザー位置、地形・大気、ベクター・図形・ラスターソース、シンボル・ヒートマップなどのレイヤー、オフライン管理、スナップショット管理が記載されています。"
     },
     {
       "name": "ioquake3",
