@@ -1,5 +1,5 @@
 {
-  "count": 6381,
+  "count": 6396,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4712,6 +4712,37 @@
       "summary": "レイヤーアートから作成した2Dメッシュを実行時にパラメータに応じて変形し、2Dアートに奥行きや動きを見せるリアルタイム2Dパペットアニメーション用ライブラリ。Inochi2D Puppet標準のリファレンス実装。SDKはD言語のほか、C FFIを通じて他言語から利用でき、Godot向けGDExtensionとWebAs"
     },
     {
+      "name": "EZ-Tree",
+      "genre": "3d-motion",
+      "url": "https://github.com/dgreenheck/ez-tree",
+      "repo": "dgreenheck/ez-tree",
+      "license": "MIT",
+      "stars": 1862,
+      "language": "JavaScript",
+      "created": "2024-04-22",
+      "updated": "2026-07-16",
+      "forks": 249,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 100108,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2135411920500908152"
+      ],
+      "fetched_at": "2026-12-23T06:27:23.699590+00:00",
+      "path": "entries/3d-motion/dgreenheck-ez-tree.md",
+      "summary": "READMEでは、調整可能な多数のパラメーターを持つ手続き型樹木生成器として説明されています。生成コードはライブラリとしてアプリに取り込め、ブラウザー用アプリでは樹木を作成してPNGまたはGLBで書き出せるとされています。Three.jsのシーンへ生成した樹木を追加する例と、複数樹木向けにカメラ距離で詳細度を切り替える"
+    },
+    {
       "name": "fake-bpy-module",
       "genre": "3d-motion",
       "url": "https://github.com/nutti/fake-bpy-module",
@@ -5328,6 +5359,37 @@
       "fetched_at": "2026-12-22T23:16:59.078669+00:00",
       "path": "entries/3d-motion/amandaghassaei-origamisimulator.md",
       "summary": "折り線パターンを折りたたむシミュレーションを行います。折り線に働く力による平面シートの微小変位を反復的に解き、複数のGPUフラグメントシェーダーで並列実行するとREADMEは説明しています。折りたたみ率の調整、モデルの回転・拡大縮小、例の読み込み、SVG/FOLD形式のパターン読み込み、折りたたんだ状態のFOLD・ST"
+    },
+    {
+      "name": "Custom Shader Material",
+      "genre": "3d-motion",
+      "url": "https://github.com/FarazzShaikh/THREE-CustomShaderMaterial",
+      "license": "MIT",
+      "language": "TypeScript",
+      "repo": "FarazzShaikh/THREE-CustomShaderMaterial",
+      "stars": 1381,
+      "forks": 81,
+      "open_issues": 1,
+      "size_kb": 280119,
+      "created": "2020-08-17",
+      "updated": "2025-10-12",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2135411920500908152"
+      ],
+      "fetched_at": "2026-12-23T06:24:46.647345+00:00",
+      "path": "entries/3d-motion/farazzshaikh-three-customshadermaterial.md",
+      "summary": "公式READMEによると、Three.jsの標準マテリアルを独自の頂点・フラグメントシェーダーで拡張でき、Vanilla JavaScriptとReactに対応する。出力変数csm_DiffuseColorを使うとベースマテリアルのシェーディングが適用される。csm_FragColorを使うとベースマテリアルによるシェ"
     },
     {
       "name": "AssetFurnace",
@@ -9733,6 +9795,37 @@
       "summary": "公式READMEによると、3Dモデルやthree.jsのオブジェクトを、円や構成線、トレース、塗り、色付けの段階を経て実際のレンダーへ切り替わるスケッチ風動画にできます。動画出力のほか、Webプレイヤー向けの出力もあります。READMEは約7秒の描画として説明しています。対応形式としてGLB、GLTF、OBJ、FBX、"
     },
     {
+      "name": "Squirrel View",
+      "genre": "3d-motion",
+      "url": "https://github.com/Zambrini/squirrel-view-opus-5-6",
+      "repo": "Zambrini/squirrel-view-opus-5-6",
+      "license": "MIT",
+      "stars": 138,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "forks": 17,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 104,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではM3 Proで約16秒/フレーム、合計約4時間としています。環境ごとの再現性や所要時間は独立に確認していません。再構築時は、最後の変更後に作られた素材と異なり、どんぐりと巣穴の藁の配置が変わるとREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135464594529513626"
+      ],
+      "fetched_at": "2026-12-23T06:20:38.843024+00:00",
+      "path": "entries/3d-motion/zambrini-squirrel-view-opus-5-6.md",
+      "summary": "作者のREADMEによると、コードから30秒・1920×1080・30fpsのリス視点の森の映像を生成します。樹皮、葉、苔、植物、きのこ、どんぐり、毛のある前足などをメッシュ・ヘアカーブ・テクスチャとして作成し、Blender Cyclesで各フレームをレンダリングします。音声もベイクした動きに合わせて合成します。"
+    },
+    {
       "name": "vrm-rigify",
       "genre": "3d-motion",
       "url": "https://github.com/nanoskript/vrm-rigify",
@@ -11429,6 +11522,37 @@
       "summary": "READMEによると、HTML5 Canvasで1280×720の動的なピクセルアートを手続き的に描画する。車両や野生動物の動きを追い、ランドマークの物語を読める。"
     },
     {
+      "name": "human-muscle-rig",
+      "genre": "3d-motion",
+      "url": "https://github.com/robin38n/human-muscle-rig",
+      "repo": "robin38n/human-muscle-rig",
+      "license": "MIT",
+      "stars": 29,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 13812,
+      "language": "Python",
+      "created": "2026-11-27",
+      "updated": "2026-12-23",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2135450765812752518"
+      ],
+      "fetched_at": "2026-12-23T06:22:11.649669+00:00",
+      "path": "entries/3d-motion/robin38n-human-muscle-rig.md",
+      "summary": "READMEによると、筋肉・骨・腱・筋膜など347個の構造と126関節を持つ人体モデル。関節角度でポーズを設定でき、構造のハイライト、筋肉の活動役割の色分け、ポーズによる筋肉の伸張表示、X線表示に対応する。GLBとUSDZ形式があり、ブラウザーで動かせるビューアも案内されている。運動やルーティン自体はモデルではなく、そ"
+    },
+    {
       "name": "BIKINI",
       "genre": "3d-motion",
       "url": "https://github.com/blueish0930/BIKINI",
@@ -11458,6 +11582,37 @@
       "fetched_at": "2026-12-22T13:37:19.789638+00:00",
       "path": "entries/3d-motion/blueish0930-bikini.md",
       "summary": "作者の説明では、GPUベースのテクスチャ編集、タスクのノード化、流体・煙・火炎のシミュレーション、NURBS・B-Repモデリング、リギング、VEX Wrangleなどを利用できる。"
+    },
+    {
+      "name": "Sprute",
+      "genre": "3d-motion",
+      "url": "https://github.com/sprited-ai/sprute",
+      "repo": "sprited-ai/sprute",
+      "stars": 27,
+      "forks": 3,
+      "open_issues": 5,
+      "size_kb": 177348,
+      "language": "Python",
+      "created": "2026-06-11",
+      "updated": "2026-12-01",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135613693043917194"
+      ],
+      "fetched_at": "2026-12-23T06:34:01.696632+00:00",
+      "path": "entries/3d-motion/sprited-ai-sprute.md",
+      "summary": "公式READMEによると、テキストプロンプトまたはキャラクター画像からキャラクターを生成し、8方向の画像とidle・walk・runなどのアニメーションを作成するCLIです。任意のGLBモーションを指定する手順も掲載されています。生成物は方向画像のPNG/WebPや、8方向を横並びにしたアニメーションWebPです。これ"
     },
     {
       "name": "Blender Headless Harness",
@@ -12430,6 +12585,37 @@
       "fetched_at": "2026-12-22T14:08:33.721979+00:00",
       "path": "entries/3d-motion/alisson-anjos-comfyui-mfm.md",
       "summary": "動画の顔をGoogle GNM v4の3D頭部メッシュにフィットし、黒背景や元動画への重ね描画を行う。動画の動きを参照画像に転写し、頭部形状の交換、顔写真のUVテクスチャ化、複数人物の追跡、SAM 3D Bodyの身体と頭部の結合も扱う。"
+    },
+    {
+      "name": "Flexodeal",
+      "genre": "3d-motion",
+      "url": "https://github.com/sfu-nml/flexodeal",
+      "repo": "sfu-nml/flexodeal",
+      "license": "LGPL-2.1",
+      "stars": 11,
+      "language": "C++",
+      "created": "2024-11-14",
+      "updated": "2026-11-28",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 10655,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2135450765812752518"
+      ],
+      "fetched_at": "2026-12-23T06:22:25.009780+00:00",
+      "path": "entries/3d-motion/sfu-nml-flexodeal.md",
+      "summary": "公式READMEでは、Hill型筋モデルとdeal.II有限要素ライブラリを使い、骨格筋組織の3D動的または準静的変形を計算するライブラリと説明されている。既定の計算領域は簡略化されたヒト内側腓腹筋。READMEは「works out of the box」な完成品ではなくモデリング用フレームワークとして扱い、必要に応"
     },
     {
       "name": "GenRA",
@@ -31885,6 +32071,24 @@
       "path": "articles/2026-12-07-author-anydev-auto-a-self-improving-system-for-ai-inference-from-human-in-the-loop-to-f.md"
     },
     {
+      "name": "Anymatix 1.2のキーフレームUIと動画生成機能の紹介",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1yqw4xt/anymatix_12_keyframes_ui_for_ltx_25_and_minimax/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と機能の記述は開発者本人の説明に基づく。アプリの実用性・再現性および各機能の独立した動作確認は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135616511595434155"
+      ],
+      "fetched_at": "2026-12-23T06:33:56.859554+00:00",
+      "path": "articles/2026-12-22-author-anymatix-1.2-ui.md"
+    },
+    {
       "name": "Apple 智能现已面向中国用户推出",
       "genre": "article",
       "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
@@ -37502,6 +37706,24 @@
       "path": "articles/2026-11-16-author-how-the-claude-code-team-thinks-about-verification.md"
     },
     {
+      "name": "How to Build an Automated Motion Design System that Generates $$$",
+      "genre": "article",
+      "url": "https://x.com/i/article/2109996653650354178",
+      "published": "2026-10-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者が説明するワークフローや成果の実用性・再現性は独立に確認していない。収益に関する表現も著者の主張であり、実績の裏付けは確認できていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/e1genqq/status/2122799948223631430"
+      ],
+      "fetched_at": "2026-12-23T06:32:44.249508+00:00",
+      "path": "articles/2026-10-13-author-how-to-build-an-automated-motion-design-system-that-generates.md"
+    },
+    {
       "name": "How to Get Claude to Design Without AI Slop in 40 Minutes | Nate Parrott",
       "genre": "article",
       "url": "https://www.youtube.com/watch?v=604T-74s3KE",
@@ -40767,6 +40989,40 @@
       ],
       "fetched_at": "2026-12-22T22:00:44.857283+00:00",
       "path": "articles/2026-12-17-author-mom-metric-world-mapping-on-maps.md"
+    },
+    {
+      "name": "Mobile AI Factory: Building Specialized Language Models for Your Mobile Device",
+      "genre": "article",
+      "url": "https://arxiv.org/pdf/2611.13509",
+      "published": "2026-11-10",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122798195780571559"
+      ],
+      "fetched_at": "2026-12-23T06:26:45.149540+00:00",
+      "path": "articles/2026-11-10-author-mobile-ai-factory-building-specialized-language-models-for-your-mobile-device-5132cae66ef7d13d.md"
+    },
+    {
+      "name": "Mobile AI Factory: Building Specialized Language Models for Your Mobile Device",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.13509",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の評価結果は著者らの報告であり、独立した再現確認ではない。公式READMEによると学習と量子化評価にはCUDA GPUが必要で、実行環境はSlurmクラスタを想定している。また、READMEは論文コードの一部を収録したものとしているため、論文の全実験を同じ条件で再現できるかは未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122798195780571559"
+      ],
+      "fetched_at": "2026-12-23T06:26:35.442733+00:00",
+      "path": "articles/2026-11-10-author-mobile-ai-factory-building-specialized-language-models-for-your-mobile-device.md"
     },
     {
       "name": "Model Compression with Exact Budget Constraints via Riemannian Manifolds",
@@ -71607,6 +71863,30 @@
       "summary": "Qwenは、コーディングエージェントやローカル開発向けのオープンウェイトモデルとして説明しています。総パラメータ数は80B、活性化パラメータ数は3Bで、ツール呼び出しにも対応するとしています。これらの性能・用途の説明は配布者の記述です。"
     },
     {
+      "name": "Qwen3.8-27B-pi-adapted",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted",
+      "model": "harness-hub/Qwen3.8-27B-pi-adapted",
+      "license": "apache-2.0",
+      "downloads": 3033,
+      "likes": 877,
+      "created": "2026-11-16",
+      "updated": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のSWE-bench Pro（Hard 51）29.4%→62.7%は、モデルカードが後に訂正した旧値。配布元の訂正値は39.2%→64.7%。Terminal-Bench 2.1は39.5%→55.8%。いずれもpi上での配布元評価であり、独立実測ではない。llama.cpp向けGGUF版はモデルカードで再評価されていない。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122802339283345627"
+      ],
+      "fetched_at": "2026-12-23T06:24:15.503683+00:00",
+      "path": "models/coding-agent/harness-hub-qwen3.8-27b-pi-adapted.md",
+      "summary": "配布元は、このQwen/Qwen3.8-27B向けLoRAをpiコーディングエージェントのソフトウェア開発・ターミナル作業用に強化したものと説明している。公式モデルカード掲載のpi評価では、thinking off・同一条件で、SWE-bench Pro（Hard 51）が39.2%から64.7%、Terminal-B"
+    },
+    {
       "name": "Qwen4-35B-A3B Fable-5 Coding Distill (GGUF)",
       "genre": "coding-agent",
       "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
@@ -73735,6 +74015,37 @@
       "last_release_at": "",
       "path": "entries/eval/usail-hkust-jevlight.md",
       "summary": "SUMO内で交差点の次の信号フェーズを選ぶモデルを、交通シナリオと実験設定を指定して比較できる。"
+    },
+    {
+      "name": "SLM Factory",
+      "genre": "eval",
+      "url": "https://github.com/evanly-gh/SLM_Factory",
+      "repo": "evanly-gh/SLM_Factory",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README掲載のベンチマーク値やスマートフォン向けビルドについて、ここでは独立再現・実機検証をしていません。結果はREADMEに記された論文の主実験結果として扱います。",
+      "stars": 11,
+      "forks": 2,
+      "open_issues": 2,
+      "size_kb": 89802,
+      "language": "C++",
+      "created": "2026-06-11",
+      "updated": "2026-12-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 87,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122798195780571559"
+      ],
+      "fetched_at": "2026-12-23T06:27:25.512507+00:00",
+      "path": "entries/eval/evanly-gh-slm_factory.md",
+      "summary": "READMEの説明では、タスクと対象スマートフォンを入力として、候補モデルのサイズ・量子化・学習データ・ハイパーパラメータを探索し、LoRAで調整したモデルを量子化済みの実行物で評価します。目標精度を満たす最小モデルを選ぶ構成です。"
     },
     {
       "name": "GameRecon",
@@ -119492,6 +119803,37 @@
       "summary": "Web上で対話型・カスタマイズ可能なベクターマップを表示するJavaScriptライブラリ。Mapbox Style Specificationに準拠したスタイルとMapbox Vector Tile Specificationに準拠したベクタータイルを扱い、WebGLで描画する。"
     },
     {
+      "name": "MapLibre GL JS",
+      "genre": "other",
+      "url": "https://github.com/maplibre/maplibre-gl-js",
+      "repo": "maplibre/maplibre-gl-js",
+      "license": "unknown",
+      "stars": 12395,
+      "language": "TypeScript",
+      "created": "2020-12-08",
+      "updated": "2026-12-22",
+      "forks": 1439,
+      "open_issues": 316,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1100907,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122800695682507095"
+      ],
+      "fetched_at": "2026-12-23T06:25:43.591464+00:00",
+      "path": "entries/other/maplibre-maplibre-gl-js.md",
+      "summary": "公式READMEは、GPU加速によるベクタータイル描画を使って、WebサイトやWebViewベースのアプリに地図を表示できると説明しています。READMEには地図の表示、地形、画像アニメーション、ヒートマップ、3D建物などの例への案内があります。"
+    },
+    {
       "name": "ApkStart",
       "genre": "other",
       "url": "https://github.com/RoutineMiku/apkstart",
@@ -121286,6 +121628,37 @@
       "summary": "READMEでは11教科にわたる4,234の知識点、6,671の先修関係、17,104問を収録すると説明している。数学データは data/topics.json、先修関係は data/dependencies.json、教科別問題は data/questions/<教科>.json にある。Python例では、対象知識"
     },
     {
+      "name": "BlenderGIS",
+      "genre": "other",
+      "url": "https://github.com/domlysz/BlenderGIS",
+      "repo": "domlysz/BlenderGIS",
+      "license": "GPL-3.0",
+      "stars": 9917,
+      "language": "Python",
+      "created": "2014-05-08",
+      "updated": "2025-12-20",
+      "forks": 1565,
+      "open_issues": 322,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3952,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2135411920500908152"
+      ],
+      "fetched_at": "2026-12-23T06:26:18.005843+00:00",
+      "path": "entries/other/domlysz-blendergis.md",
+      "summary": "公式READMEによると、Shapefile、ラスター画像、GeoTIFF DEM、OpenStreetMap XMLなどのGISデータをBlenderに取り込めます。Blender内でWeb地図を表示し、OpenStreetMapの建物や道路などのデータ、NASA SRTMの標高データを取得する機能も説明されています"
+    },
+    {
       "name": "Rough Notation",
       "genre": "other",
       "url": "https://github.com/rough-stuff/rough-notation",
@@ -122522,6 +122895,37 @@
       "fetched_at": "2026-12-21T12:01:50.893788+00:00",
       "path": "entries/other/n4ze3m-page-assist.md",
       "summary": "READMEによると、Webページ上のサイドバーや別タブのWeb UIからAIモデルと対話できる。閲覧中のページ内容について質問する機能もある。Ollama、Chrome AI（Gemini Nano）、OpenAI API互換エンドポイントをローカルAIプロバイダーとして掲載している。"
+    },
+    {
+      "name": "BoxPlayer",
+      "genre": "other",
+      "url": "https://github.com/gaozhangmin/boxplayer",
+      "repo": "gaozhangmin/boxplayer",
+      "license": "GPL-3.0",
+      "stars": 8302,
+      "language": "TypeScript",
+      "created": "2023-02-23",
+      "updated": "2026-12-22",
+      "forks": 524,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 382312,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122797676420857988"
+      ],
+      "fetched_at": "2026-12-23T06:22:26.509557+00:00",
+      "path": "entries/other/gaozhangmin-boxplayer.md",
+      "summary": "公式READMEによると、ローカルフォルダ、各種クラウドドライブ、SMB・NFS・WebDAV・AList、Emby・Jellyfin・Plexなどのメディアサーバーをまとめて閲覧できます。動画の再生、メディアライブラリのスキャン、音楽やEPUB・PDFの閲覧にも対応すると説明されています。クライアントごとに利用可能な"
     },
     {
       "name": "SnapDOM",
