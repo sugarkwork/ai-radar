@@ -1,5 +1,5 @@
 {
-  "count": 6835,
+  "count": 6840,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13873,6 +13873,37 @@
       "summary": "READMEによると、画像1枚と目標面数を条件に三角形メッシュを生成します。ComfyUIのネイティブMESH出力をSaveGLBへ渡せます。これらはREADMEの説明であり、実機確認はしていません。"
     },
     {
+      "name": "KokoroNui",
+      "genre": "3d-motion",
+      "url": "https://github.com/tingwei628/KokoroNui",
+      "repo": "tingwei628/KokoroNui",
+      "license": "MIT",
+      "stars": 9,
+      "language": "C#",
+      "created": "2026-12-19",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 411,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135797598891987322"
+      ],
+      "fetched_at": "2026-12-23T18:47:00.026892+00:00",
+      "path": "entries/3d-motion/tingwei628-kokoronui.md",
+      "summary": "READMEによると、Webデモでアニメーションを選んで再生し、スライダーでポーズを調整できる。キャンバスのドラッグでパン、スクロールでズームでき、対応モデルではカメラ顔追跡を試せる。Open modelから独自のINP1パペットを読み込める。"
+    },
+    {
       "repo": "fletcherholt/3dmodel-skill",
       "name": "3dmodel",
       "genre": "3d-motion",
@@ -14190,6 +14221,37 @@
       "last_release_at": "2026-10-17",
       "path": "entries/3d-motion/lida-v-lidaangeltoon.md",
       "summary": "Blenderでキャラクターをトゥーン調に仕上げるLidaAngelToonのシェーダー/アドオン。"
+    },
+    {
+      "name": "Gobkit Free 3D Assets",
+      "genre": "3d-motion",
+      "url": "https://github.com/Ariescar/gobkit-free-assets",
+      "repo": "Ariescar/gobkit-free-assets",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはCC0 1.0と記載していますが、LICENSE本文は今回の確認資料に含まれていないため、ライセンス条文との照合は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "stars": 6,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 948,
+      "language": "HTML",
+      "created": "2026-07-25",
+      "updated": "2026-10-24",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135782486739157050"
+      ],
+      "fetched_at": "2026-12-23T18:49:18.032890+00:00",
+      "path": "entries/3d-motion/ariescar-gobkit-free-assets.md",
+      "summary": "READMEによると、低ポリゴンのGLBモデルを収録。ミニオン8体と動物10体はリグ付き、環境プロップ41点と組み立て済みシーンは静的モデル。各モデルはテクスチャを含む単体GLBと説明されている。Three.js、Unity、Unreal、Godotでの利用をREADMEが案内している。"
     },
     {
       "name": "Lida Retopo & Bake",
@@ -35441,6 +35503,24 @@
       ],
       "fetched_at": "2026-12-04T10:30:39.854306+00:00",
       "path": "articles/2026-11-03-author-cpython-0-day-vulnerabilities-threaten-the-ai-supply-chain.md"
+    },
+    {
+      "name": "CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.36307",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "データ規模や実験結果、フィルタリング手法の有効性は論文著者の報告であり、独立した再現・検証は確認していない。自動判定は論文中でも代理指標として扱われ、誤判定や言語ごとのばらつきがあると説明されている。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AudioAndSpeech/status/2135673172758315202"
+      ],
+      "fetched_at": "2026-12-23T18:44:01.306176+00:00",
+      "path": "articles/2026-12-22-author-crows-a-multilingual-speech-corpus-and-a-curation-framework-for-adversarially-in.md"
     },
     {
       "name": "CUDAが20周年　AlexNetからAlphaFoldまで、GPUを「科学の道具」に変えた20年をNVIDIAが振り返る",
@@ -90225,6 +90305,35 @@
       "summary": "READMEによると、画像からグリッドを復元してピクセルアートを正規化し、Indexed PNGやGPLパレット、スプライトシートを出力できる。READMEはAseprite用フレームデータ付きのスプライトシート出力にも言及している。"
     },
     {
+      "name": "Pixel Art Nodes for ComfyUI",
+      "genre": "image-gen",
+      "url": "https://github.com/thalismind/comfyui-pixel-art-nodes",
+      "repo": "thalismind/comfyui-pixel-art-nodes",
+      "stars": 11,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 5733,
+      "language": "Python",
+      "created": "2026-12-03",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2135722102447571088"
+      ],
+      "fetched_at": "2026-12-23T18:48:16.311742+00:00",
+      "path": "entries/image-gen/thalismind-comfyui-pixel-art-nodes.md",
+      "summary": "READMEによると、Solstice 62MまたはNyx Image 36Mで32×32の透過スプライトを生成できる。LoRAの読み込み、16タイルの地形セット生成、スプライトの整理用ノードも含む。リージョングリッド、アウトペイント、プロンプトブレンド、パレット指定、編集用ノードも紹介されている。"
+    },
+    {
       "name": "WhiteBox Live2D",
       "genre": "image-gen",
       "url": "https://github.com/whiteboxlab/whitebox-live2d",
@@ -90685,6 +90794,37 @@
       "fetched_at": "2026-12-07T20:40:56.780426+00:00",
       "path": "entries/image-gen/chuanqisun-dream-brush.md",
       "summary": "公式READMEによると、実物のキャンバスに水筆で書いた漢字を認識し、文字と筆跡の位置・大きさ・向きに応じて、漢字を含む構図の中国伝統絵画を生成するインタラクティブ作品。筆跡が薄れる間に画像と音が応答し、複数人で共同制作する用途も説明されている。これらはREADMEの説明であり、独立した動作検証ではない。"
+    },
+    {
+      "name": "Fel's NPC Forge",
+      "genre": "image-gen",
+      "url": "https://github.com/Fel101/fels-npc-forge",
+      "repo": "Fel101/fels-npc-forge",
+      "license": "MIT",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 19898,
+      "language": "Python",
+      "created": "2026-11-20",
+      "updated": "2026-12-14",
+      "archived": false,
+      "commits_30d": 90,
+      "commits_90d": 91,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135752035572322370"
+      ],
+      "fetched_at": "2026-12-23T18:46:14.817844+00:00",
+      "path": "entries/image-gen/fel101-fels-npc-forge.md",
+      "summary": "READMEによると、キャラクター設定やプロフィールを作成し、ComfyUI上で動くモデルを使ってポートレート、表情、透過全身スプライト、歩行アニメーション、モデルシートなどを生成できます。Godot 4やRPG Maker MZ向けのピクセルゲーム用素材もまとめて出力できると説明されています。これらはREADMEの機"
     },
     {
       "name": "P-H3-Image ComfyUI sample workflows",
