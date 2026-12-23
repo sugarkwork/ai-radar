@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6280 件 — リポジトリ 4269, リンク集 200, モデル 424, 記事 1370, プロンプト 17 / ⚑ 要確認 5436 件
+収録 6290 件 — リポジトリ 4278, リンク集 200, モデル 424, 記事 1371, プロンプト 17 / ⚑ 要確認 5446 件
 
-## リポジトリ（4269）
+## リポジトリ（4278）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1288）
+### その他（1289）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -578,6 +578,7 @@
 | [LYGIA Shader Library](entries/other/patriciogonzalezvivo-lygia.md) ⚑ | 3,505 | 226 | 月次 | 1 | 2026-10-24 | 2026-11-22 | 2026-12-23 | unknown |
 | [shodan-python](entries/other/achillean-shodan-python.md) ⚑ | 3,497 | 790 | 停滞 | 0 | 2024-08-05 | 2026-11-23 | 2026-12-23 | unknown |
 | [书童 Pagekin（旧称 AI Novel Writer）](entries/other/ethanyoq-pagekin.md) ⚑ | 3,488 | 426 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-23 | GPL-3.0 |
+| [hmmlearn](entries/other/hmmlearn-hmmlearn.md) ⚑ | 3,463 | 760 | 停滞 | 0 | 2024-10-31 | 2026-12-23 | 2026-12-23 | BSD-3-Clause |
 | [StikDebug](entries/other/stikdebug-stikdebug.md) ⚑ | 3,444 | 349 | 週次 | 11 | 2026-12-07 | 2026-12-08 | 2026-12-23 | AGPL-3.0 |
 | [gputaskman](entries/other/shanselman-gputaskman.md) ⚑ | 3,436 | 170 | 毎日 | 100+ | 2026-11-16 | 2026-11-17 | 2026-12-23 | MIT |
 | [homelab-diagram](entries/other/goblinmine-homelab-diagram.md) ⚑ | 3,435 | 283 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
@@ -3673,7 +3674,7 @@
 | [pipecat-gmicloud-image](entries/image-gen/jayanng-pipecat-gmicloud-image.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-21 | 2026-12-22 | 2026-12-23 | BSD-2-Clause |
 | [pixelbanana skills](entries/image-gen/moulru-pixelbanana-skills.md) | 0 | 0 | 週次 | 6 | 2026-12-14 | 2026-12-20 | 2026-12-23 | MIT |
 
-### 金融・クオンツ（141）
+### 金融・クオンツ（148）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3718,6 +3719,7 @@
 | [quant-trading](entries/finance-quant/je-suis-tm-quant-trading.md) | 11,338 | 1,978 | 停滞 | 0 | 2026-06-20 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
 | [uPlot](entries/finance-quant/leeoniya-uplot.md) ⚑ | 10,760 | 477 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-23 | MIT |
 | [vectorbt](entries/finance-quant/polakowo-vectorbt.md) | 9,925 | 1,325 | 毎日 | 25 | 2026-11-11 | 2026-11-23 | 2026-12-23 | Apache-2.0 + Commons Clause（販売不可） |
+| [PyMC](entries/finance-quant/pymc-devs-pymc.md) ⚑ | 9,895 | 2,457 | 毎日 | 27 | 2026-12-22 | 2026-12-23 | 2026-12-23 | unknown |
 | [tsfresh](entries/finance-quant/blue-yonder-tsfresh.md) ⚑ | 9,507 | 1,305 | 毎日 | 25 | 2026-12-20 | 2026-12-21 | 2026-12-23 | MIT |
 | [Sequoia-X](entries/finance-quant/sngyai-sequoia-x.md) ⚑ | 9,391 | 1,814 | 週次 | 11 | 2026-12-21 | 2026-12-21 | 2026-12-23 | unknown |
 | [CatBoost](entries/finance-quant/catboost-catboost.md) ⚑ | 9,257 | 1,372 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
@@ -3733,11 +3735,13 @@
 | [AI Quantitative Trading Bot](entries/finance-quant/charliedream1-ai_quant_trade.md) | 6,789 | 1,255 | 毎日 | 34 | 2026-11-24 | 2026-11-26 | 2026-12-23 | Apache-2.0 |
 | [投资入门指南](entries/finance-quant/xuchonglang-investing-for-beginners.md) ⚑ | 5,971 | 419 | 月次 | 1 | 2026-12-01 | 2026-12-21 | 2026-12-23 | unknown |
 | [TradingMCP](entries/finance-quant/atilaahmettaner-tradingmcp.md) ⚑ | 5,370 | 1,042 | 週次 | 17 | 2026-12-02 | 2026-12-05 | 2026-12-23 | MIT |
+| [StatsForecast](entries/finance-quant/nixtla-statsforecast.md) ⚑ | 5,039 | 471 | 週次 | 6 | 2026-12-23 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [Quant-Wiki](entries/finance-quant/llmquant-quant-wiki.md) ⚑ | 4,533 | 359 | 停滞 | 0 | 2026-04-16 | 2026-12-21 | 2026-12-23 | unknown |
 | [KLineChart](entries/finance-quant/klinecharts-klinechart.md) ⚑ | 4,438 | 1,046 | 月次 | 0 | 2026-12-16 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
 | [TradingAgents-Astock](entries/finance-quant/simonlin1212-tradingagents-astock.md) ⚑ | 4,165 | 1,031 | 月次 | 0 | 2026-10-30 | 2026-12-05 | 2026-12-23 | Apache-2.0 |
 | [FinRL-X](entries/finance-quant/ai4finance-foundation-finrl-trading.md) ⚑ | 3,964 | 1,141 | 月次 | 0 | 2026-09-18 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
 | [Vibe Research](entries/finance-quant/simonlin1212-vibe-research.md) ⚑ | 3,860 | 723 | 週次 | 9 | 2026-11-12 | 2026-11-23 | 2026-12-23 | MIT |
+| [QSTrader](entries/finance-quant/mhallsmoore-qstrader.md) ⚑ | 3,501 | 928 | 停滞 | 0 | 2024-06-30 | 2026-12-23 | 2026-12-23 | MIT |
 | [FinancePy](entries/finance-quant/financepy-org-financepy.md) ⚑ | 3,285 | 505 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | GPL-3.0 |
 | [CloddsBot](entries/finance-quant/alsk1992-cloddsbot.md) ⚑ | 3,194 | 406 | 停滞 | 0 | 2026-12-11 | 2026-12-22 | 2026-12-23 | MIT |
 | [jev-trader](entries/finance-quant/jarrodwatts-jev-trader.md) ⚑ | 3,151 | 599 | 月次 | 0 | 2026-10-13 | 2026-11-23 | 2026-12-23 | MIT |
@@ -3754,7 +3758,9 @@
 | [global-stock-data](entries/finance-quant/simonlin1212-global-stock-data.md) ⚑ | 1,990 | 300 | 月次 | 0 | 2026-11-02 | 2026-12-05 | 2026-12-23 | Apache-2.0 |
 | [基估宝-实时基金估值](entries/finance-quant/hzm0321-real-time-fund.md) ⚑ | 1,800 | 511 | 週次 | 8 | 2026-12-03 | 2026-12-03 | 2026-12-23 | AGPL-3.0 |
 | [TradingView Screener API (tvscreener)](entries/finance-quant/deepentropy-tvscreener.md) ⚑ | 1,775 | 251 | 月次 | 2 | 2026-11-01 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
+| [MAPIE](entries/finance-quant/scikit-learn-contrib-mapie.md) ⚑ | 1,728 | 214 | 週次 | 4 | 2026-12-09 | 2026-12-23 | 2026-12-23 | BSD-3-Clause |
 | [FinanceDataReader](entries/finance-quant/financedata-financedatareader.md) ⚑ | 1,589 | 416 | 毎日 | 69 | 2026-12-10 | 2026-12-21 | 2026-12-23 | MIT |
+| [pykalman](entries/finance-quant/pykalman-pykalman.md) ⚑ | 1,347 | 412 | 停滞 | 0 | 2026-04-20 | 2026-12-23 | 2026-12-23 | unknown |
 | [MLForecast](entries/finance-quant/nixtla-mlforecast.md) ⚑ | 1,322 | 169 | 週次 | 17 | 2026-12-18 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 | [OpenTick](entries/finance-quant/ritonchain-opentick.md) ⚑ | 1,287 | 183 | 週次 | 11 | 2026-12-20 | 2026-12-22 | 2026-12-23 | MIT |
 | [DefiLlama Adapters](entries/finance-quant/defillama-defillama-adapters.md) ⚑ | 1,283 | 8,138 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-23 | unknown |
@@ -3788,6 +3794,8 @@
 | [stocks agent — Risk-Aware Trading Agents](entries/finance-quant/yyexee-stocks-agent.md) ⚑ | 200 | 6 | 週次 | 13 | 2026-12-18 | 2026-12-21 | 2026-12-23 | MIT |
 | [Econometric Methods for Macroeconomics](entries/finance-quant/mikkelpm-macro_econometrics.md) ⚑ | 167 | 33 | 停滞 | 0 | 2026-10-30 | 2026-12-22 | 2026-12-23 | MIT |
 | [BEARX Toolbox](entries/finance-quant/european-central-bank-bear-toolbox.md) ⚑ | 148 | 44 | 停滞 | 0 | 2026-07-01 | 2026-12-22 | 2026-12-23 | unknown |
+| [pypbo](entries/finance-quant/esvhd-pypbo.md) ⚑ | 147 | 49 | 停滞 | 0 | 2026-07-06 | 2026-12-23 | 2026-12-23 | AGPL-3.0 |
+| [Empyrical Reloaded](entries/finance-quant/stefan-jansen-empyrical-reloaded.md) ⚑ | 140 | 58 | 週次 | 13 | 2026-12-22 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [BeforeIT.jl](entries/finance-quant/bancaditalia-beforeit.jl.md) | 131 | 24 | 月次 | 0 | 2026-11-11 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
 | [TradingView Indicator for GPT-6.3 Astra](entries/finance-quant/roan-maverick-tradingview-indicator-for-gpt-6.3-astra.md) ⚑ | 130 | 35 | 週次 | 5 | 2026-12-13 | 2026-12-21 | 2026-12-23 | MIT |
 | [AI Trading Desk](entries/finance-quant/blsssdsavip-ai-trading-desk.md) ⚑ | 128 | 30 | 毎日 | 29 | 2026-12-17 | 2026-12-21 | 2026-12-23 | unknown |
@@ -4200,7 +4208,7 @@
 | [Free pixel UI for Godot 4 and RPG Maker MZ/MV](entries/link-asset/dlate-1201-free-pixel-ui-godot-rpgmaker.md) ⚑ | 9 | 0 | 毎日 | 51 | 2026-12-19 | 2026-12-21 | 2026-12-23 | unknown |
 | [Awesome Grok Bot](entries/link-asset/dimpurr-awesome-grok-bot-zeropoint.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-10-06 | 2026-12-22 | 2026-12-23 | unknown |
 
-### 評価・ベンチマーク（62）
+### 評価・ベンチマーク（63）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4251,6 +4259,7 @@
 | [porism](entries/eval/yusuftayman-porism.md) ⚑ | 35 | 2 | 月次 | 3 | 2026-12-20 | 2026-12-21 | 2026-12-23 | MIT |
 | [jev-calibrate](entries/eval/smkrv-jev-calibrate.md) ⚑ | 33 | 1 | 月次 | 0 | 2026-10-19 | 2026-11-23 | 2026-12-23 | MIT |
 | [Agent Studio](entries/eval/a2sys-ai-agent-studio.md) ⚑ | 30 | 6 | 月次 | 1 | 2026-12-18 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
+| [ProgramBench Pro](entries/eval/einsia-programbench-pro.md) ⚑ | 20 | 0 | 月次 | 2 | 2026-12-22 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [kodasdream/gamefeel-benchmark](entries/eval/kodasdream-gamefeel-benchmark.md) ⚑ | 18 | 0 | 毎日 | 82 | 2026-11-23 | 2026-11-23 | 2026-12-23 | unknown |
 | [FrontierCutBench](entries/eval/einsia-frontiercutbench.md) ⚑ | 14 | 0 | 月次 | 2 | 2026-12-18 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 | [DSH QA](entries/eval/zseven-w-dsh-qa.md) ⚑ | 13 | 0 | 月次 | 0 | 2026-09-24 | 2026-11-22 | 2026-12-23 | MIT |
@@ -5772,9 +5781,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1370）
+## 記事（1371）
 
-### 記事（1183）
+### 記事（1184）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -6495,6 +6504,7 @@
 - **[Podcast: AI finds its voice](articles/2021-04-28-author-podcast-ai-finds-its-voice.md)** ⚑
 - **[Porphyre exégète d’Homère: édition, traduction et commentaire des Quaestiones Homericae transmises dans le Vat. gr. 305](articles/2024-02-22-author-porphyre-ex-g-te-d-hom-re-dition-traduction-et-commentaire-des-quaestiones-homer.md)**
 - **[Post-mortem: Unauthorized Cline CLI npm publish on February 17, 2026](articles/2026-02-24-saoud-rizwan-post-mortem-unauthorized-cline-cli-npm-publish-on-february-17-2026.md)**  Saoud Rizwan
+- **[ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?](articles/2026-12-21-author-programbench-pro-can-coding-agents-rebuild-real-world-gui-applications.md)** ⚑
 - **[Programmatic Inference: Compiling Requests into Self-Verifying Programs](articles/2026-12-14-author-programmatic-inference-compiling-requests-into-self-verifying-programs.md)**
 - **[Project Suncatcher試作衛星からの初応答](articles/2026-10-30-travis-beals-project-suncatcher.md)** ⚑  Travis Beals
 - **[Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction](articles/2026-12-18-author-propagation-aware-roll-in-training-for-long-horizon-world-model-prediction.md)** ⚑
@@ -8591,6 +8601,7 @@
 - [Plato’s Key](articles/2026-11-25-author-plato-s-key.md) — unverified / 転送精度などの数値は記事著者らの評価報告。独立した再現確認はしていない。記事では12の基盤モデル（8ファミリー、15億〜270億パラメータ）を対象とし、事実想起タスクで評価したと説明している。
 - [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](articles/2026-11-27-author-pocketrl-training-a-7b-language-model-with-reinforcement-learning-on-one-rtx-509.md) — unverified / 投稿のMATH-500 79.9%は論文本文では更新500時点の値で、LoGRAとの比較値。著者らの実験報告であり、独立実測ではない。
 - [Podcast: AI finds its voice](articles/2021-04-28-author-podcast-ai-finds-its-voice.md) — unverified / unverified。記事はProject VoCoの実演として、音声を読み込み、テキストを編集して音声を変える手順を紹介していますが、同記事によればAdobeはこのプロトタイプを公開していません。現在利用できる配布物や、同じ手順の実用性・再現性は確認できていません。
+- [ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?](articles/2026-12-21-author-programbench-pro-can-coding-agents-rebuild-real-world-gui-applications.md) — unverified / ベンチマークの設計・実験結果は論文著者の報告。独立した再現・検証は未確認。公開リポジトリのREADMEには実行手順があるが、この登録対象は論文記事。
 - [Project Suncatcher試作衛星からの初応答](articles/2026-10-30-travis-beals-project-suncatcher.md) — unverified / 推論成功はGoogleの自己報告。軌道上での長期信頼性、熱・放射線の影響、候補投稿の費用比較は確認できていない。
 - [Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction](articles/2026-12-18-author-propagation-aware-roll-in-training-for-long-horizon-world-model-prediction.md) — unverified / unverified。実用性・再現性は独立に未確認。50ステップ予測の改善について、著者報告の対応付き区間はゼロを含む。
 - [Pruning and Distilling Mixture-of-Experts into Dense Language Models](articles/2026-05-27-author-pruning-and-distilling-mixture-of-experts-into-dense-language-models.md) — unverified / 論文の性能値は著者らの評価結果であり、独立した実測ではない。投稿にあるRaon-1 nanoのモデル仕様や韓国語・英語対応、配布条件はこの論文の記載からは確認していない。
@@ -9615,6 +9626,7 @@
 - [porism](entries/eval/yusuftayman-porism.md) — unverified / 実機での再現性は未確認。READMEではCodexのモデル作成工程は未完了、CursorとOpenCodeは未テストとされる。
 - [jev-calibrate](entries/eval/smkrv-jev-calibrate.md) — unverified / ['精度は著者が公開した同梱例の結果。独立した実行検証や、別データ・モデル版・プロバイダーでの再現性確認は行っていない。', '現在のAPI料金・データ保持条件と、最新リリースの年・タイムゾーンを含む公開日時は未確認。']
 - [Agent Studio](entries/eval/a2sys-ai-agent-studio.md) — unverified / READMEは初期段階のプロジェクトで、リリース間に機能や設定が変わる可能性があるとしている。機能・効果は公式READMEの説明であり、独立した動作確認はしていない。
+- [ProgramBench Pro](entries/eval/einsia-programbench-pro.md) — unverified / 投稿にある「3,756 episodes」「7モデルが最高設定でも35未満」「Claude Sonnet 5.5が69.1」という個別の結果は、添付READMEの記載だけでは確認できない。READMEが示すのは11モデル・21設定・777件のタスク単位評価と最高スコア69.1。
 - [kodasdream/gamefeel-benchmark](entries/eval/kodasdream-gamefeel-benchmark.md) — unverified / 実タスクの全公開・再現性は未確認。27B平均の訂正告知とCSVに差異があり、表の一つの数字を確定順位と扱わない。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [FrontierCutBench](entries/eval/einsia-frontiercutbench.md) — unverified / READMEでは評価用コード一式を公開し、タスクパッケージと素材はHugging Faceで配布すると説明している。評価用の正解参照データはテスト汚染防止のため非公開。実行手順、実行条件、依存関係は確認できず、実用性と再現性は未確認。投稿の「13エージェント」の順位・スコアはREADMEにも掲載されているが、ここでは公開者の報告として記載。
 - [DSH QA](entries/eval/zseven-w-dsh-qa.md) — unverified / このREADME抜粋にはrequired_factsのうち stars、forks、created、pushed、commits_30d、commits_90d、license の確認用引用が含まれていない。入力のmeasured値は反映したが、一次READMEでの裏付けは確認できていない。
@@ -9680,6 +9692,7 @@
 - [NOFX](entries/finance-quant/nofxaios-nofx.md) — unverified / 取引判断の有効性や収益性は確認していない。Autopilotは稼働中に注文を出せる。利用にはモデル・取引所アカウントの設定が必要で、Claw402利用時はAI手数料ウォレットへのBase上USDC入金が必要とREADMEに記載されている。
 - [a-stock-data](entries/finance-quant/simonlin1212-a-stock-data.md) — unverified / READMEの記載に基づく紹介で、各データソースの現時点での稼働状況や取得データの正確性は独立確認していない。iwencaiは認証が必要とREADMEに記載。
 - [uPlot](entries/finance-quant/leeoniya-uplot.md) — unverified / READMEの性能値は作者掲載のベンチマークで、2023-03-11の特定環境での測定。現在の環境での性能や金融分析の有効性を示す独立実測ではない。
+- [PyMC](entries/finance-quant/pymc-devs-pymc.md) — unverified / READMEで確認した例は植物成長の合成データを使うベイズ推論であり、市場予測、予測区間の較正、市場変化の検出、バックテストの頑健性は確認していない。投稿者が挙げる金融用途の実用性は未確認。 GitHub APIでライセンスを確認できていません。
 - [tsfresh](entries/finance-quant/blue-yonder-tsfresh.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Sequoia-X](entries/finance-quant/sngyai-sequoia-x.md) — unverified / 投稿はBaoStockを無料の既定データ源として述べているが、READMEでは既定源はTickFlowで、BaoStockは選択可能な別プロバイダー。投稿の所要時間はREADMEで確認できない。実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [CatBoost](entries/finance-quant/catboost-catboost.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -9693,11 +9706,13 @@
 - [同花顺金融数据（Financial-API）](entries/finance-quant/hithink-tech-org-financial-api.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はAPI Keyのみで实时行情を取得できると述べるが、READMEは分钟K・tick・Level-2を公開範囲外とし、最新行情として記載する。 取得権限、頻度、履歴の対象期間はアカウントの認可とAPI文書に依存する。料金条件は添付READMEでは確認できない。投稿の「实时行情」はREADMEでは最新行情と記載され、分足・tick・Level-2は公開接入範囲外。
 - [投资入门指南](entries/finance-quant/xuchonglang-investing-for-beginners.md) — unverified / 内容・画像などは原則として専有資産で、READMEは複製、ミラー、改変、商用利用、AI学習・ナレッジベース構築を許可していない。利用条件の詳細はLICENSE.mdの確認が必要。README掲載の取引プラットフォームの利用可能地域、料金、口座条件は未確認。 GitHub APIでライセンスを確認できていません。
 - [TradingMCP](entries/finance-quant/atilaahmettaner-tradingmcp.md) — unverified / バックテストの結果や実運用上の有効性は独立検証されていない。READMEの確認用添付はQuick Start途中で切れており、セルフホストの具体的なセットアップ手順や必要な依存関係の全容は確認できない。
+- [StatsForecast](entries/finance-quant/nixtla-statsforecast.md) — unverified / READMEが説明するのは一般的な時系列予測機能です。金融市場での予測性能、取引への有効性、利益は確認されていません。
 - [Quant-Wiki](entries/finance-quant/llmquant-quant-wiki.md) — unverified / READMEはプロジェクトを開発中としている。掲載内容の正確性や戦略の実運用成績は、提示されたREADMEでは独立に確認されていない。 GitHub APIでライセンスを確認できていません。
 - [KLineChart](entries/finance-quant/klinecharts-klinechart.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [TradingAgents-Astock](entries/finance-quant/simonlin1212-tradingagents-astock.md) — unverified / READMEが述べるデータ取得範囲や機能、投資分析上の有用性、データソースの無料利用可否・継続性は独立確認していない。バックテストの期間、手数料、検証条件および実績も確認できず、将来の収益を示す根拠ではない。
 - [FinRL-X](entries/finance-quant/ai4finance-foundation-finrl-trading.md) — unverified / The README reports historical backtest results for Jan 2018–Oct 2025 and Alpaca paper-trading results for Oct 2025–Mar 2026. These figures and performance claims have not been independently verified.
 - [Vibe Research](entries/finance-quant/simonlin1212-vibe-research.md) — unverified / READMEでは、行情は腾讯のスナップショットで逐筆リアルタイムではないと説明されている。AIの調査内容や算出結果の正確性は、READMEだけでは独立に確認できない。
+- [QSTrader](entries/finance-quant/mhallsmoore-qstrader.md) — unverified / 確認結果（公式READMEとの相違）: READMEは「active development」と述べる一方、取得済みリポジトリ指標では最終更新が2024-06-30、直近30日・90日のコミットがともに0件。 READMEは「active development」と述べていますが、取得済み指標では最終更新が2024-06-30で、直近30日・90日のコミットはいずれも0件です。バックテストの実運用上の有効性や再現性は独立確認していません。
 - [FinancePy](entries/finance-quant/financepy-org-financepy.md) — unverified / READMEは無保証とし、取引・投資・リスク管理の判断に使う前に計算結果を独立に確認するよう記載しています。数値結果は規約、カーブ構築、補間、モデル仮定などにより他システムと異なる場合があります。
 - [CloddsBot](entries/finance-quant/alsk1992-cloddsbot.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [jev-trader](entries/finance-quant/jarrodwatts-jev-trader.md) — unverified / README の遅延値は作者によるモック推論のドライラン計測。実コードの起動、Jev 使用時の遅延・精度、実注文の約定率・収益性、Jev API の料金・利用条件は未検証。発見投稿の Nasdaq 先物成績は別リポジトリの実験。
@@ -9711,7 +9726,9 @@
 - [global-stock-data](entries/finance-quant/simonlin1212-global-stock-data.md) — unverified / README記載のエンドポイント数・データ範囲・市場カバー・機能は作者の説明であり、独立した動作確認やデータ品質の検証は未実施。回測やAI分析の結果は将来の収益を保証しない。READMEはデータソースごとに利用条件が異なると説明しているため、利用前に各提供元の現行条件を確認すること。
 - [基估宝-实时基金估值](entries/finance-quant/hzm0321-real-time-fund.md) — unverified / READMEの記述に基づく機能説明であり、推定値の正確性や外部データ源の可用性は独立確認していない。
 - [TradingView Screener API (tvscreener)](entries/finance-quant/deepentropy-tvscreener.md) — unverified / READMEはTradingViewの利用規約に従う必要があると記載しています。実際のデータ取得可否や利用条件はここでは検証していません。
+- [MAPIE](entries/finance-quant/scikit-learn-contrib-mapie.md) — unverified / READMEはMAPIEの市場予測での有効性を示していません。市場データへの適用結果や実用性は未確認です。
 - [FinanceDataReader](entries/finance-quant/financedata-financedatareader.md) — unverified / READMEにはデータ提供元ごとの更新頻度、遅延、正確性や継続性の保証が示されていません。取得データの実用性や再現性は未確認です。
+- [pykalman](entries/finance-quant/pykalman-pykalman.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [MLForecast](entries/finance-quant/nixtla-mlforecast.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [OpenTick](entries/finance-quant/ritonchain-opentick.md) — unverified / README記載のビルド手順、性能値、機能、安全性は独立検証していません。ネイティブ版の市場データは組み込みの再現可能な生成データで、実取引ではなくシミュレーション取引です。
 - [DefiLlama Adapters](entries/finance-quant/defillama-defillama-adapters.md) — unverified / The README describes TVL adapter authoring, not wallet monitoring, contract checks, or integration into an AI crypto intelligence terminal. Those capabilities and integration are unverified. The repository API reports the license as unknown. GitHub APIでライセンスを確認できていません。
@@ -9743,6 +9760,8 @@
 - [stocks agent — Risk-Aware Trading Agents](entries/finance-quant/yyexee-stocks-agent.md) — unverified / 成績や先読み防止の有効性は作者の説明であり、独立検証は未実施。バックテストは将来の収益を保証しない。実取引の対応ブローカー別条件や手数料は取得済みREADMEの範囲では不明。
 - [Econometric Methods for Macroeconomics](entries/finance-quant/mikkelpm-macro_econometrics.md) — unverified / READMEにはノートブック実行時の結果や再現性の独立検証は記載されていない。
 - [BEARX Toolbox](entries/finance-quant/european-central-bank-bear-toolbox.md) — unverified / READMEは利用にEULAへの同意が必要と記載していますが、EULA本文と具体的な利用条件は今回確認できていません。READMEではWindows 10/11とMATLAB R2021a–R2026aでテスト済み、Linuxは対応予定で一部環境では不安定な場合があるとされています。 GitHub APIでライセンスを確認できていません。
+- [pypbo](entries/finance-quant/esvhd-pypbo.md) — unverified / 一次資料で未確認: 本文に記載した事項。
+- [Empyrical Reloaded](entries/finance-quant/stefan-jansen-empyrical-reloaded.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [TradingView Indicator for GPT-6.3 Astra](entries/finance-quant/roan-maverick-tradingview-indicator-for-gpt-6.3-astra.md) — unverified / 売買シグナルの有効性や収益性は確認できません。READMEのサンプルシグナルは実市場データや実取引ではないと明記されています。投稿にある「最高分・最低コスト」や16個のスキル導入については、このREADMEでは確認できません。
 - [AI Trading Desk](entries/finance-quant/blsssdsavip-ai-trading-desk.md) — unverified / READMEが挙げるボット数・ツール数・リンク確認状況などはリポジトリ作者の説明であり、個別の内容や実用性は独立確認していない。取引成績、リスク管理の有効性、各ツールの安全性は確認できない。ライセンス表示はMITとCC BY 4.0の併記だが、どのファイルにどちらが適用されるかはREADME抜粋から特定できない。 GitHub APIでライセンスを確認できていません。
 - [Pulse](entries/finance-quant/fatwang2-pulse.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
@@ -11218,6 +11237,7 @@
 - [LYGIA Shader Library](entries/other/patriciogonzalezvivo-lygia.md) — unverified / GitHub APIではlicenseがunknown。READMEにライセンス条件の記載は提示資料内で確認できない。 GitHub APIでライセンスを確認できていません。
 - [shodan-python](entries/other/achillean-shodan-python.md) — unverified / READMEにはライセンス情報がなく、ライセンスは確認できていない。利用にはShodan APIキーが必要。 GitHub APIでライセンスを確認できていません。
 - [书童 Pagekin（旧称 AI Novel Writer）](entries/other/ethanyoq-pagekin.md) — unverified / README は Linux をプレビュー扱いとしています。投稿には Windows・macOS 対応とありますが、Linux の提供状況は投稿に記載されていません。README にある機能・効果の説明は作者側の記述で、独立実測ではありません。
+- [hmmlearn](entries/other/hmmlearn-hmmlearn.md) — unverified / READMEはlimited-maintenance modeと明記。投稿にある市場予測・変化検出・バックテスト検証への有効性は確認できていない。
 - [StikDebug](entries/other/stikdebug-stikdebug.md) — unverified / 元投稿が述べる脱獄・TrollStore不要の位置変更手順、およびiOS 17.4以降向け自署ツールとの組み合わせは、このREADMEでは確認できない。位置シミュレーターの実用性・再現性も未確認。
 - [gputaskman](entries/other/shanselman-gputaskman.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [homelab-diagram](entries/other/goblinmine-homelab-diagram.md) — unverified / 一次資料で未確認: 有効性・依存関係。

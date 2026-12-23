@@ -1,5 +1,5 @@
 {
-  "count": 6280,
+  "count": 6290,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42176,6 +42176,24 @@
       "path": "articles/2026-02-24-saoud-rizwan-post-mortem-unauthorized-cline-cli-npm-publish-on-february-17-2026.md"
     },
     {
+      "name": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.33947",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークの設計・実験結果は論文著者の報告。独立した再現・検証は未確認。公開リポジトリのREADMEには実行手順があるが、この登録対象は論文記事。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/EinsiaAI/status/2135382351488364830"
+      ],
+      "fetched_at": "2026-12-23T03:21:27.284076+00:00",
+      "path": "articles/2026-12-21-author-programbench-pro-can-coding-agents-rebuild-real-world-gui-applications.md"
+    },
+    {
       "name": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
       "genre": "article",
       "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
@@ -72458,6 +72476,37 @@
       "summary": "公式READMEの説明では、ベンチマークタスクセット上でエージェントを実行してタスクごとのスコアを得られる。試行のモデル呼び出し・ツール呼び出しをトレースで確認し、完了した試行を任意のステップから分岐して、指示・ツール結果・モデルを変更して再実行できる。実験の実行結果、コスト、タスクごとの結果を比較できる。これらはRE"
     },
     {
+      "name": "ProgramBench Pro",
+      "genre": "eval",
+      "url": "https://github.com/Einsia/ProgramBench-Pro",
+      "repo": "Einsia/ProgramBench-Pro",
+      "license": "Apache-2.0",
+      "stars": 20,
+      "language": "Python",
+      "created": "2026-11-23",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 13023,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「3,756 episodes」「7モデルが最高設定でも35未満」「Claude Sonnet 5.5が69.1」という個別の結果は、添付READMEの記載だけでは確認できない。READMEが示すのは11モデル・21設定・777件のタスク単位評価と最高スコア69.1。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/EinsiaAI/status/2135382351488364830"
+      ],
+      "fetched_at": "2026-12-23T03:21:02.425869+00:00",
+      "path": "entries/eval/einsia-programbench-pro.md",
+      "summary": "37個のアプリ再構築タスクを使い、コーディングエージェントのGUIアプリ再構築能力を評価する。エージェントは実行中の参照アプリを調べ、ソースコードや機能一覧を見ずに実装する。評価は画面上の動作に加えて、API、CLI、ファイル、永続状態などを含む利用シナリオで行う。"
+    },
+    {
       "type": "repo",
       "name": "kodasdream/gamefeel-benchmark",
       "genre": "eval",
@@ -74728,6 +74777,37 @@
       "summary": "**ベクトル化されたバックテストエンジン**。値動き・シグナル・注文・ポジションを NumPy 配列として一括処理し、Numba でコンパイルして回す。ループで1本ずつ検証するより桁違いに速い。"
     },
     {
+      "name": "PyMC",
+      "genre": "finance-quant",
+      "url": "https://github.com/pymc-devs/pymc",
+      "repo": "pymc-devs/pymc",
+      "license": "unknown",
+      "stars": 9895,
+      "language": "Python",
+      "created": "2009-05-05",
+      "updated": "2026-12-22",
+      "forks": 2457,
+      "open_issues": 491,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 546031,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEで確認した例は植物成長の合成データを使うベイズ推論であり、市場予測、予測区間の較正、市場変化の検出、バックテストの頑健性は確認していない。投稿者が挙げる金融用途の実用性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:24:16.023636+00:00",
+      "path": "entries/finance-quant/pymc-devs-pymc.md",
+      "summary": "ベイズ統計モデリング用のPythonパッケージ。READMEは高度なMCMCと変分推論を挙げ、モデル定義、事前予測、観測データに条件づけたパラメータ推論、事後予測、介入によるシナリオ予測の例を示している。投稿者はPyMCを、単一の予測値ではなく確率を伴う結果範囲を扱う道具として紹介しているが、READMEの例は市場デー"
+    },
+    {
       "name": "tsfresh",
       "genre": "finance-quant",
       "url": "https://github.com/blue-yonder/tsfresh",
@@ -75192,6 +75272,37 @@
       "summary": "公式READMEは、Claude、ChatGPT、Cursor、CopilotなどのMCPクライアント向けに、市場データ、テクニカル分析、バックテスト、オプション分析、ニュースセンチメントを提供すると説明している。対象として株式、ETF、指数、暗号資産、FX、金属を挙げている。作者の説明では、取引の執行や資金管理は行わ"
     },
     {
+      "name": "StatsForecast",
+      "genre": "finance-quant",
+      "url": "https://github.com/Nixtla/statsforecast",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが説明するのは一般的な時系列予測機能です。金融市場での予測性能、取引への有効性、利益は確認されていません。",
+      "repo": "Nixtla/statsforecast",
+      "stars": 5039,
+      "forks": 471,
+      "open_issues": 216,
+      "size_kb": 296520,
+      "language": "Python",
+      "created": "2021-11-24",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 6,
+      "commits_90d": 49,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:25:47.233054+00:00",
+      "path": "entries/finance-quant/nixtla-statsforecast.md",
+      "summary": "単変量時系列向けに、AutoARIMA、AutoETS、AutoCES、Thetaなどの統計・計量経済モデルを提供するPythonライブラリ。確率的予測と予測区間、外生変数、異常検知に対応するとREADMEに記載されています。READMEは高性能も主張していますが、ここでは独立実測として扱いません。"
+    },
+    {
       "name": "Quant-Wiki",
       "genre": "finance-quant",
       "url": "https://github.com/LLMQuant/quant-wiki",
@@ -75349,6 +75460,37 @@
       "last_release_at": "2026-11-12",
       "path": "entries/finance-quant/simonlin1212-vibe-research.md",
       "summary": "A株・米株・香港株の行情・財務・ニュースなどを使った投研ワーク台。READMEでは、個別銘柄の6段階調査と根拠付きレポート、バックテスト、取引履歴に基づく保有状況の確認、PDF・Word等の資料検索、対話型AIを使った調査を説明している。データ端点は168個と記載されている。"
+    },
+    {
+      "name": "QSTrader",
+      "genre": "finance-quant",
+      "url": "https://github.com/mhallsmoore/qstrader",
+      "repo": "mhallsmoore/qstrader",
+      "license": "MIT",
+      "stars": 3501,
+      "language": "Python",
+      "created": "2015-12-04",
+      "updated": "2024-06-30",
+      "forks": 928,
+      "open_issues": 16,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 843,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: READMEは「active development」と述べる一方、取得済みリポジトリ指標では最終更新が2024-06-30、直近30日・90日のコミットがともに0件。 READMEは「active development」と述べていますが、取得済み指標では最終更新が2024-06-30で、直近30日・90日のコミットはいずれも0件です。バックテストの実運用上の有効性や再現性は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:26:52.416439+00:00",
+      "path": "entries/finance-quant/mhallsmoore-qstrader.md",
+      "summary": "公式READMEによると、QSTraderはロング・ショート株式およびETF向けの、スケジュール駆動型バックテストフレームワークです。シグナル生成、ポートフォリオ構築、リスク管理、約定、証券会社の会計処理をモジュール化し、バックテストの成績統計やJSON形式の統計出力も提供すると説明されています。"
     },
     {
       "name": "FinancePy",
@@ -75849,6 +75991,37 @@
       "summary": "READMEによると、株式・ETF・FX・暗号資産・債券・先物・オプション・指数・経済指標などのスクリーナーを照会し、フィルター、プリセット、カレンダー、財務情報、ニュース、開示資料などを取得できます。取得結果をPandas DataFrameで扱う例や、定期取得のストリーミング例も掲載されています。"
     },
     {
+      "name": "MAPIE",
+      "genre": "finance-quant",
+      "url": "https://github.com/scikit-learn-contrib/MAPIE",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはMAPIEの市場予測での有効性を示していません。市場データへの適用結果や実用性は未確認です。",
+      "repo": "scikit-learn-contrib/MAPIE",
+      "stars": 1728,
+      "forks": 214,
+      "open_issues": 78,
+      "size_kb": 97560,
+      "language": "Jupyter Notebook",
+      "created": "2021-03-30",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "commits_30d": 4,
+      "commits_90d": 24,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:25:18.688969+00:00",
+      "path": "entries/finance-quant/scikit-learn-contrib-mapie.md",
+      "summary": "公式READMEによると、回帰・分類・時系列について、conformalization datasetを使って予測区間または予測集合を計算できます。READMEは、予測区間は信用区間でも信頼区間でもないと明記しています。市場予測の精度や利益を示す根拠は確認できません。"
+    },
+    {
       "name": "FinanceDataReader",
       "genre": "finance-quant",
       "url": "https://github.com/FinanceData/FinanceDataReader",
@@ -75878,6 +76051,37 @@
       "fetched_at": "2026-12-21T23:41:57.195426+00:00",
       "path": "entries/finance-quant/financedata-financedatareader.md",
       "summary": "公式READMEでは、株価・指数・為替・商品・経済指標などの取得、各市場の銘柄一覧、価格や一覧データのCLI出力を紹介しています。README記載の利用例には fdr price AAPL --start 2024、fdr listing KRX、Pythonでの fdr.DataReader('KS11', '202"
+    },
+    {
+      "name": "pykalman",
+      "genre": "finance-quant",
+      "url": "https://github.com/pykalman/pykalman",
+      "repo": "pykalman/pykalman",
+      "license": "unknown",
+      "language": "Python",
+      "created": "2012-08-06",
+      "updated": "2026-04-20",
+      "forks": 412,
+      "open_issues": 96,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 600,
+      "archived": false,
+      "stars": 1347,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:25:53.814731+00:00",
+      "path": "entries/finance-quant/pykalman-pykalman.md",
+      "summary": "公式READMEは、Python向けのKalmanフィルタ、Kalman smoother、Unscented Kalman Filter、EMによるパラメータ学習を案内し、欠損観測・逐次更新・square-root filterのコード例を掲載している。READMEが説明するのは状態推定機能であり、市場予測の精度や投"
     },
     {
       "name": "MLForecast",
@@ -76907,6 +77111,68 @@
       "fetched_at": "2026-12-22T05:50:07.989899+00:00",
       "path": "entries/finance-quant/european-central-bank-bear-toolbox.md",
       "summary": "ベイズVARの推定・分析・報告を行うMATLABツールボックス。OLS、Minnesota、Normal-Wishartなどの推定器に加え、時変、パネル、FAVAR、閾値、混合頻度の各種VAR推定、構造識別、予測、インパルス応答、ショック分解などをREADMEが挙げています。GUIは編集可能なMATLABスクリプトを生"
+    },
+    {
+      "name": "pypbo",
+      "genre": "finance-quant",
+      "url": "https://github.com/esvhd/pypbo",
+      "repo": "esvhd/pypbo",
+      "license": "AGPL-3.0",
+      "stars": 147,
+      "language": "Python",
+      "created": "2016-08-28",
+      "updated": "2026-07-06",
+      "forks": 49,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 88,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:27:09.369886+00:00",
+      "path": "entries/finance-quant/esvhd-pypbo.md",
+      "summary": "READMEでは、バックテストの過剰適合確率、アウト・オブ・サンプル成績が閾値を下回る確率、パフォーマンス劣化、確率的優越性、Probabilistic Sharpe Ratio、Minimum Track Record Length、Minimum Backtest Length、Deflated Sharpe Ra"
+    },
+    {
+      "name": "Empyrical Reloaded",
+      "genre": "finance-quant",
+      "url": "https://github.com/stefan-jansen/empyrical-reloaded",
+      "repo": "stefan-jansen/empyrical-reloaded",
+      "license": "Apache-2.0",
+      "stars": 140,
+      "language": "Python",
+      "created": "2021-02-23",
+      "updated": "2026-12-22",
+      "forks": 58,
+      "open_issues": 5,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 3292,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:27:05.527189+00:00",
+      "path": "entries/finance-quant/stefan-jansen-empyrical-reloaded.md",
+      "summary": "リターンやボラティリティ、alpha・beta、Value at Risk、Sharpe・Sortino比、最大ドローダウンなどの金融リターン・リスク指標を計算できます。ローリング指標にも対応し、NumPy配列とPandasデータ構造を利用できます。これらはREADMEが説明する機能であり、予測性能や投資成果を示すもの"
     },
     {
       "name": "BeforeIT.jl",
@@ -126023,6 +126289,37 @@
       "fetched_at": "2026-12-22T20:26:15.586195+00:00",
       "path": "entries/other/ethanyoq-pagekin.md",
       "summary": "公式 README は、章ごとのブループリント、人物や関係の章別状態、期限付き伏線を使い、各章に必要な情報を組み立てて長篇小説の執筆を支援すると説明しています。AI の草稿を原稿と比較して採用する版を作者が決める設計とも説明されています。これらは README に記載された機能・設計の説明です。"
+    },
+    {
+      "name": "hmmlearn",
+      "genre": "other",
+      "url": "https://github.com/hmmlearn/hmmlearn",
+      "repo": "hmmlearn/hmmlearn",
+      "license": "BSD-3-Clause",
+      "stars": 3463,
+      "language": "Python",
+      "created": "2014-03-23",
+      "updated": "2024-10-31",
+      "forks": 760,
+      "open_issues": 86,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2312,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはlimited-maintenance modeと明記。投稿にある市場予測・変化検出・バックテスト検証への有効性は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:25:00.621599+00:00",
+      "path": "entries/other/hmmlearn-hmmlearn.md",
+      "summary": "教師なし学習による隠れマルコフモデル（HMM）の学習と推論を行うアルゴリズム群。READMEは金融予測や市場変化の検出について説明していない。"
     },
     {
       "name": "StikDebug",
