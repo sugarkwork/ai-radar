@@ -1,5 +1,5 @@
 {
-  "count": 6149,
+  "count": 6153,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -46146,6 +46146,24 @@
       ],
       "fetched_at": "2026-12-05T19:14:07.447045+00:00",
       "path": "articles/2026-11-12-author-ai-alexa-for-shopping.md"
+    },
+    {
+      "name": "アンソロピックが見た日本のAI　世界32位、職場への普及に本腰を",
+      "genre": "article",
+      "url": "https://www.nikkei.com/article/DGXZQOCD115XX0R11C26A1000000/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日経記事本文を取得できず、投稿に記載された「世界32位」「上位中堅国」という分類の対象期間・算出条件は確認できていない。AnthropicのEconomic Indexは更新される資料であり、順位の時点を特定せず現在の順位として扱わないこと。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2122668606333083967"
+      ],
+      "fetched_at": "2026-12-23T00:10:35.377896+00:00",
+      "path": "articles/2026-11-17-author-ai-32.md"
     },
     {
       "name": "インフルエンザの学級閉鎖が増える冬の換気｜CO2モニターで「換気が足りているか」を数字で見る",
@@ -102234,6 +102252,30 @@
       "summary": "169Piの配布ページでは、Alpie Seedを9BパラメータのGGUFモデルとして掲載し、Q2_K・Q3_K_M・Q4_K_MとIQ1_Mの量子化ファイルを案内している。配布者の説明では、互換性のある実行環境でローカル推論ができ、画像入力には対応するマルチモーダル実行環境とvision projectorが必要。量"
     },
     {
+      "name": "Apriel-Agent-26B-A4B-Preview",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview",
+      "model": "ServiceNow-AI/Apriel-Agent-26B-A4B-Preview",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の「4Kで約53～59GiB」「64GB VRAM向け」という推算・適合性は公式資料で確認できず、実行環境での必要VRAMも未確認。カードはBF16重みと最新Transformers対応を記載するが、具体的なVRAM要件やセットアップ手順は示していない。日本語対応の範囲も不明。",
+      "downloads": 904,
+      "likes": 42,
+      "created": "2026-11-16",
+      "updated": "2026-12-17",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2135524701619327309"
+      ],
+      "fetched_at": "2026-12-23T00:06:29.053821+00:00",
+      "path": "models/model-serving/servicenow-ai-apriel-agent-26b-a4b-preview.md",
+      "summary": "ServiceNowの公式モデルカードでは、企業システムやファイルを扱うツール利用エージェント・アシスタント向けと説明されている。単一・複数アプリのワークフロー、カスタマーサービス、技術サポート、スプレッドシート分析などを意図した用途として挙げている。入力はテキストと画像、出力はテキスト（ツール呼び出しを含む）。Aut"
+    },
+    {
       "name": "AtomicChat Arete-27B GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/AtomicChat/Arete-27B-GGUF",
@@ -103206,6 +103248,30 @@
       "fetched_at": "2026-12-22T13:20:00+00:00",
       "path": "models/model-serving/liquidai-lfm3-1.7b-dflash2.md",
       "summary": "LFM3-1.7Bの投機的デコード用ドラフトモデル。15トークン分の候補を並列に生成し、対象モデルがトークンツリーを一度の順伝播で検証する。単独の文章生成モデルとして利用する構成ではない。"
+    },
+    {
+      "name": "LFM3-1.7B-DSpark-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DSpark-GGUF",
+      "model": "LiquidAI/LFM3-1.7B-DSpark-GGUF",
+      "license": "other",
+      "downloads": 827,
+      "likes": 14,
+      "created": "2026-12-17",
+      "updated": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の8GB VRAM向けという推算は公式カードで確認できず、8GB環境での実測も示されていない。速度の記載はM5 Maxでの12件の小規模確認であり、ベンチマークではない。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2135524701619327309"
+      ],
+      "fetched_at": "2026-12-23T00:04:55Z",
+      "path": "models/model-serving/liquidai-lfm3-1.7b-dspark-gguf.md",
+      "summary": "LiquidAIの公式モデルカードは、LFM3-1.7B用のDSparkドラフターをGGUF形式で提供し、llama.cppで利用できると説明している。カード記載のM5 Maxでの小規模確認では、F16ターゲットにQ4_0ドラフターを組み合わせたgreedy decodingで128から239 tokens/sとなり、"
     },
     {
       "name": "LLM推論システムを段階的に自作して学ぶ手順",
@@ -104325,6 +104391,30 @@
       "fetched_at": "2026-12-22T12:27:34Z",
       "path": "models/model-serving/ox-ox-nemochonk-nano-95b-a7b-preview-gguf.md",
       "summary": "Mistral NemoChonk Nano 95B-A7B Previewの重みをGGUF形式でllama.cppから利用するモデル配布物。ページにはllama-serverによるローカルサーバー起動手順があり、画像入力用のvision encoderと投機的デコード用MTP draftは任意ファイルとして案内されて"
+    },
+    {
+      "name": "NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Me-Daniel/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "model": "Me-Daniel/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "license": "other",
+      "downloads": 74907,
+      "likes": 8,
+      "created": "2026-12-17",
+      "updated": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値とメモリ値は配布者が記載した特定条件での結果で、一般的な実課題や別環境での結果を保証しません。モデルカードにはテキスト専用とあり、vision projectorとmulti-token-prediction headは含まれないと記載されています。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2135524701619327309"
+      ],
+      "fetched_at": "2026-12-23T00:06:24Z",
+      "path": "models/model-serving/me-daniel-nemochonk-nano-95b-a7b-preview-gguf.md",
+      "summary": "Mistral 5 Nano PreviewをGGUF形式でローカル推論に使うための配布物です。配布者は95BパラメータのMoEモデルで、1トークンあたり6.7Bがactiveと説明しています。配布ページにはllama.cppのserverまたはCLIから使う手順があります。テキスト専用と記載されています。"
     },
     {
       "name": "NemoChonk-Nano-95B-A7B-Preview-Maya-GGUF",
