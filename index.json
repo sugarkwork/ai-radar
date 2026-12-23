@@ -1,5 +1,5 @@
 {
-  "count": 6846,
+  "count": 6858,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5218,6 +5218,37 @@
       "summary": "Rapier の WASM 物理エンジンを react-three/fiber のシーンに組み込み、剛体、形状コライダー、衝突イベント、センサー、ジョイントを扱えます。メッシュ形状に基づく自動コライダー生成や、インスタンスごとの剛体作成にも対応するとREADMEに記載されています。"
     },
     {
+      "name": "Deep-motion-editing",
+      "genre": "3d-motion",
+      "url": "https://github.com/DeepMotionEditing/deep-motion-editing",
+      "repo": "DeepMotionEditing/deep-motion-editing",
+      "license": "BSD-2-Clause",
+      "stars": 1737,
+      "language": "Python",
+      "created": "2020-04-20",
+      "updated": "2024-07-12",
+      "forks": 263,
+      "open_issues": 65,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 70361,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはライブラリが開発中と記載しています。実機での動作、現在の配布物の取得可否、再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135722099297948126"
+      ],
+      "fetched_at": "2026-12-23T19:17:34.197032+00:00",
+      "path": "entries/3d-motion/deepmotionediting-deep-motion-editing.md",
+      "summary": "3Dキャラクターアニメーションの編集ライブラリ。READMEでは、モーションのリターゲティングとモーションスタイル転送を主要機能として挙げ、BVH形式のアニメーションファイルを読み込み、編集、可視化・レンダリングする構成を説明しています。リターゲティングでは事前学習済みモデルを使うデモを実行でき、スタイル転送では付属デ"
+    },
+    {
       "name": "react-postprocessing",
       "genre": "3d-motion",
       "url": "https://github.com/pmndrs/react-postprocessing",
@@ -9144,6 +9175,37 @@
       "summary": "READMEでは、因果的な潜在空間で拡散ベースの自己回帰モデルを使い、テキスト指示から人の動きをストリーミング生成するMotionStreamerを紹介している。READMEによれば、完全なコード、学習コード、チェックポイント、デモ推論コードを公開している。投稿者は、動作生成中に追加指示を与えると、先行する身体動作を引"
     },
     {
+      "name": "RenderDiffusion",
+      "genre": "3d-motion",
+      "url": "https://github.com/Anciukevicius/RenderDiffusion",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではコード、データセット、チェックポイントを今後公開するとしている。現時点で利用可能な配布物、実行条件、依存関係、実用・再現性は確認できない。",
+      "repo": "Anciukevicius/RenderDiffusion",
+      "stars": 297,
+      "forks": 9,
+      "open_issues": 9,
+      "size_kb": 8168,
+      "language": "unknown",
+      "created": "2022-11-16",
+      "updated": "2023-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135752291840041296"
+      ],
+      "fetched_at": "2026-12-23T19:15:05.041409+00:00",
+      "path": "entries/3d-motion/anciukevicius-renderdiffusion.md",
+      "summary": "READMEによると、ノイズを加えた画像をdenoisingする各段階で、denoiserがシーンの3D表現を生成し、体積描画してdenoised画像を得る。著者らは単眼2D教師信号で学習でき、生成した表現を新しい視点から描画できると説明している。READMEでは単眼3D再構成、無条件生成、3D-aware inpai"
+    },
+    {
       "name": "StandRig",
       "genre": "3d-motion",
       "url": "https://github.com/sayaka-aiart/StandRig",
@@ -10618,6 +10680,37 @@
       "fetched_at": "2026-12-21T20:25:54.152361+00:00",
       "path": "entries/3d-motion/mykytapetrenko-shapekeywrap.md",
       "summary": "公式READMEによると、ソースメッシュのシェイプキーを1つ以上のターゲットメッシュへ転送できます。全キーを転送するほか、リストで選択したキーだけを転送できます。転送キーをソース側の値とドライバーで連動させる機能、変形のないキーの削除、転送後のキーのスムージングも説明されています。"
+    },
+    {
+      "name": "PhysicsVAE",
+      "genre": "3d-motion",
+      "url": "https://github.com/facebookresearch/PhysicsVAE",
+      "repo": "facebookresearch/PhysicsVAE",
+      "license": "unknown",
+      "stars": 124,
+      "language": "Python",
+      "created": "2022-04-29",
+      "updated": "2023-01-30",
+      "forks": 17,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 19414,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではUbuntu 20.04環境でのみ正常動作を確認したとしています。意図した設定以外での動作は保証されておらず、この候補の実用性や再現性は独立に確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135782499531862369"
+      ],
+      "fetched_at": "2026-12-23T19:07:43.607116+00:00",
+      "path": "entries/3d-motion/facebookresearch-physicsvae.md",
+      "summary": "公式READMEによると、物理シミュレーション下のキャラクター制御モデルを学習・実行できます。専門家デモの準備、world modelの事前学習、モデル全体の学習、学習済みモデルの読み込み手順が掲載されています。"
     },
     {
       "name": "Nano Banana 3 × WebGL2 Live2D Rig Viewer",
@@ -14281,6 +14374,37 @@
       "last_release_at": "2026-10-17",
       "path": "entries/3d-motion/lida-v-lidaangeltoon.md",
       "summary": "Blenderでキャラクターをトゥーン調に仕上げるLidaAngelToonのシェーダー/アドオン。"
+    },
+    {
+      "name": "GameAsset-Tex-4B",
+      "genre": "3d-motion",
+      "url": "https://github.com/studie-tech/GameAsset-Tex-4B",
+      "repo": "studie-tech/GameAsset-Tex-4B",
+      "license": "MIT",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 2222,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "VRAM、速度、品質の数値はリポジトリ作者がREADMEで報告した値で、独立検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135767401148915791"
+      ],
+      "fetched_at": "2026-12-23T19:10:27.169161+00:00",
+      "path": "entries/3d-motion/studie-tech-gameasset-tex-4b.md",
+      "summary": "既存の3Dメッシュから複数視点のテクスチャ画像を生成し、UVアトラスへ焼き込むComfyUI用のカスタムノードとワークフローを提供する。READMEの例では1536pxの10視点から2048×2048のUVテクスチャを生成する。"
     },
     {
       "name": "Gobkit Free 3D Assets",
@@ -30621,6 +30745,37 @@
       "summary": "READMEによると、Hermes Agentで送信者ごとにオーナー用プロフィールと公開用プロフィールを使い分け、公開プロフィールに共有する情報やツールを設定するプラグイン。READMEは、公開側に専用のSOUL.mdと状態領域を用意し、公開対象として選んだ情報だけを投影する構成を説明している。これらはREADMEに記"
     },
     {
+      "name": "DeepUnity",
+      "genre": "agent-framework",
+      "url": "https://github.com/smtmRadu/DeepUnity",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある機能・性能の記述は独立に検証していないため、実用性と再現性は未確認。特にRTFや初回音声生成時間などの性能値は、記載された条件の範囲での作者側の主張。",
+      "repo": "smtmRadu/DeepUnity",
+      "stars": 19,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 7529865,
+      "language": "C#",
+      "created": "2023-05-28",
+      "updated": "2026-09-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135774937516580882"
+      ],
+      "fetched_at": "2026-12-23T19:10:27.120269+00:00",
+      "path": "entries/agent-framework/smtmradu-deepunity.md",
+      "summary": "READMEでは、Unity環境内でニューラルネットワークと強化学習ツールを使い、エージェントを学習させるフレームワークと説明されている。ほかにLLM、音声合成、音声認識、NPC向け機能も記載されているが、ここではREADMEの説明として扱う。"
+    },
+    {
       "name": "Muse Local Agent",
       "genre": "agent-framework",
       "url": "https://github.com/haoyu8717-ship-it/muse-local-agent",
@@ -30928,6 +31083,37 @@
       "fetched_at": "2026-12-21T20:49:12.054963+00:00",
       "path": "entries/agent-framework/danielsig-arcdirector.md",
       "summary": "ブラウザーゲーム向けのNPCエージェント用TypeScriptライブラリ。NPCの目標、所持品、周囲の出来事や記憶などをもとに、モデルが動詞・条件・ループからなるArc（小さなプログラム）を生成し、ArcDirectorがゲーム内の固定間隔で実行する設計。各アクションはホストゲーム側のコードを呼び出し、ゲーム側がルール"
+    },
+    {
+      "name": "CoreAI",
+      "genre": "agent-framework",
+      "url": "https://github.com/NeoXider/CoreAI",
+      "repo": "NeoXider/CoreAI",
+      "license": "unknown",
+      "stars": 7,
+      "language": "C#",
+      "created": "2026-04-01",
+      "updated": "2026-12-02",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 42,
+      "size_kb": 351245,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135714540327498140"
+      ],
+      "fetched_at": "2026-12-23T19:17:21.972841+00:00",
+      "path": "entries/agent-framework/neoxider-coreai.md",
+      "summary": "公式READMEによると、アプリケーションに組み込むC#エージェントランタイムです。役割とプロンプト、モデルが呼び出せるC#ツール、複数文書からなるスキル、スコープ付きメモリ、プロバイダールーティング、ストリーミング中にツール呼び出しを実行するターンループを提供すると説明されています。ゲームを主な対象としつつ、エンジン"
     },
     {
       "name": "Pentestizer",
@@ -34839,6 +35025,22 @@
       ],
       "fetched_at": "2026-12-17T08:26:54.199340+00:00",
       "path": "articles/2026-11-12-author-back-to-pixels-lifting-latent-video-diffusion-into-pixel-space.md"
+    },
+    {
+      "name": "BakedSDF: 写真からのシーン再構成と視点依存外観を持つメッシュ化",
+      "genre": "article",
+      "url": "https://bakedsdf.github.io/",
+      "published": "2023-02-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135759839641169970"
+      ],
+      "fetched_at": "2026-12-23T19:14:41.446600+00:00",
+      "path": "articles/2023-02-28-author-bakedsdf.md"
     },
     {
       "name": "Basalt：Mistral 5のゼロ重みニューロン検出と圧縮の検討",
@@ -52003,6 +52205,24 @@
       "path": "articles/2026-12-21-author-ferret-one.md"
     },
     {
+      "name": "freee会計とMeta Museの連携による確定申告準備",
+      "genre": "article",
+      "url": "https://corp.freee.co.jp/news/20261223personal-business_accounting.html",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供は順次開始とされ、利用開始時期やアカウント等の具体的な接続条件は記事に記載されていない。レシート画像の読み取り・登録など、元投稿にある個別の利用例はこの記事本文では確認できず、実用・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2135722376570765712"
+      ],
+      "fetched_at": "2026-12-23T19:03:04.784987+00:00",
+      "path": "articles/2026-12-23-author-freee-meta-muse.md"
+    },
+    {
       "name": "how to build your own uncensored AI (COMPLETE SETUP)",
       "genre": "article",
       "url": "https://x.com/i/article/2122643796886454272",
@@ -53774,6 +53994,24 @@
       ],
       "fetched_at": "2026-12-10T00:33:24.657972+00:00",
       "path": "articles/2026-12-10-author-16c96002.md"
+    },
+    {
+      "name": "動画生成AIを使わずにアニメを作ってみた｜Claude Codeが「タイムシートと撮影」を書くセルアニメ方式を再現",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2125521457711309014",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事著者は自身の環境で試した結果として、作成時間・費用・コマ間の位置ずれなどを報告しています。記事に記載された手順や出力の実用性・再現性は独立には確認していません。記事では元投稿の制作物や編集画面の詳細も確認できなかったとしています。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2135725906136375422"
+      ],
+      "fetched_at": "2026-12-23T19:01:43.227734+00:00",
+      "path": "articles/2026-11-25-author-ai-claude-code.md"
     },
     {
       "name": "北京でロボットのコーヒーを注文。9元の一杯はどこから出てくる？",
@@ -66498,6 +66736,37 @@
       "summary": "アプリのデザインやリール制作に使うスキルを提供するリポジトリ。READMEでは、画面のデザイン改善、UIアニメーション、色の分析、ポスター作成、アプリ監査などの用途を紹介している。作者はClaude Code、Codex、およびSKILL.mdを読むエージェント向けとして説明している。"
     },
     {
+      "name": "SpriteCast",
+      "genre": "coding-agent",
+      "url": "https://github.com/Sunghwan0112/spritecast",
+      "repo": "Sunghwan0112/spritecast",
+      "license": "MIT",
+      "stars": 668,
+      "language": "Python",
+      "created": "2026-11-03",
+      "updated": "2026-12-20",
+      "forks": 75,
+      "open_issues": 2,
+      "commits_30d": 73,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 958370,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金の説明は元投稿とREADMEで異なる。投稿は歩行キャラクター1体あたり描画費約2.2ドルとTripo 75クレジット、READMEは経路によりマネキン約0.75ドル、Tripoモデル約3ドルと記載している。条件や算定範囲は確定できないため、利用前に最新料金と必要クレジットを確認すること。機能や出力の品質はREADME上の作者説明であり、独立した実用・再現性の検証はない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Ryrenz/status/2122964528312811692"
+      ],
+      "fetched_at": "2026-12-23T19:18:29.424089+00:00",
+      "path": "entries/coding-agent/sunghwan0112-spritecast.md",
+      "summary": "公式READMEは、Claude Code skillとして、イラストからゲーム用2Dスプライトを作る機能を説明している。アイソメトリックまたは横スクロール視点、ペイント調またはピクセルアートに対応し、歩行・戦闘・詠唱などの動きや各フレームの影を作ると記載。これらはREADMEにある作者の説明で、独立した品質評価ではな"
+    },
+    {
       "name": "code-video-showcase",
       "genre": "coding-agent",
       "url": "https://github.com/Moessif/code-video-showcase",
@@ -73382,6 +73651,37 @@
       "fetched_at": "2026-12-12T16:38:22.214202+00:00",
       "path": "entries/coding-agent/kuya-egg-monozukuri.md",
       "summary": "Agent Skills一式。タスクを分類しリスクを評価するrouter、greenfield向け4段階blueprint、設計・実装・テスト・レビュー・リリースなどに対応する個別Skillを含む。READMEは、検証や保守性を重視するソフトウェア開発方法論を提供すると説明している。"
+    },
+    {
+      "name": "code-animation",
+      "genre": "coding-agent",
+      "url": "https://github.com/krisuuu2/code-animation-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "画質向上やレンダリング時間はREADMEでの作者の説明であり、独立した実測ではない。実用性と再現性は未確認。",
+      "repo": "krisuuu2/code-animation-skill",
+      "stars": 26,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 669,
+      "language": "JavaScript",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135767388540870895"
+      ],
+      "fetched_at": "2026-12-23T19:12:49.077700+00:00",
+      "path": "entries/coding-agent/krisuuu2-code-animation-skill.md",
+      "summary": "Claude Codeにスタイル、主役、短いストーリーを指定し、Canvas 2D、WebGL、three.jsまたはBlender Pythonで全フレームをコード生成する短いアニメーションを作る。READMEには10種類のスタイルが挙げられ、Living Woodblock、Light Painting、Folk "
     },
     {
       "name": "memsaga",
@@ -182130,6 +182430,37 @@
       "fetched_at": "2026-11-22T04:40:41.860665+00:00",
       "path": "entries/video-gen/shengshu-ai-vidu-s.md",
       "summary": "READMEによると、Vidu S2はリアルタイムの対話型アバター動画生成、ライブ動画編集、没入型ディスプレイ向けの同期ステレオ動画生成を提供します。S2-Editingは参照画像を使ったスタイル変換、バーチャル試着、キャラクターや背景の置換をうたい、元動画の動きを保つと説明されています。Vidu S1は音声指示でキャ"
+    },
+    {
+      "name": "MakeItTalk",
+      "genre": "video-gen",
+      "url": "https://github.com/adobe-research/MakeItTalk",
+      "repo": "adobe-research/MakeItTalk",
+      "license": "unknown",
+      "stars": 520,
+      "language": "Jupyter Notebook",
+      "created": "2020-09-02",
+      "updated": "2025-08-14",
+      "forks": 312,
+      "open_issues": 14,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 23204,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順・機能は独立した実機検証をしていない。READMEは依存パッケージを requirements.txt としているが、その内容は今回の資料に含まれず、詳細な依存関係は未確認。ライセンスはREADMEから LICENSE.md へ案内されているが、ライセンス本文は今回の資料に含まれず未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135729639922573516"
+      ],
+      "fetched_at": "2026-12-23T19:16:50.892228+00:00",
+      "path": "entries/video-gen/adobe-research-makeittalk.md",
+      "summary": "READMEによると、1枚の顔画像と音声を入力し、話す顔の動画を生成する。音声内容は唇や周辺の動きを、話者情報は表情や頭部の動きを主に制御する。写真のほか、絵画、スケッチ、2D漫画、日本の漫画、デフォルメ画を対象とする方法が説明されている。自然な顔・絵画用と漫画顔用で実行スクリプトが分かれている。"
     },
     {
       "name": "ComfyUI-piFlow",
