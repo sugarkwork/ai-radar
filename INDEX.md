@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6783 件 — リポジトリ 4569, リンク集 201, 記事 1547, モデル 449, プロンプト 17 / ⚑ 要確認 5801 件
+収録 6786 件 — リポジトリ 4569, リンク集 201, 記事 1549, モデル 450, プロンプト 17 / ⚑ 要確認 5804 件
 
 ## リポジトリ（4569）
 
@@ -5185,7 +5185,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（449）
+## モデル（450）
 
 ### モデル推論・配信（165）
 
@@ -5520,7 +5520,7 @@
 - **[unsloth/Qwen3.8-Flash-Next-GGUF](models/model-serving/unsloth-qwen3.8-flash-next-gguf.md)** ⚑  free / unsloth
   - Qwen3.8-Flash-NextのUnsloth配布GGUF量子化群。紹介対象のUD-IQ2_XSは3分割で約70.6GiB。
 
-### その他（93）
+### その他（94）
 
 - **[169Pi/Alpie_seed](models/other/169pi-alpie_seed.md)** ⚑  free / 169Pi
   - Qwen3.5-9Bを基にしたAlpie_seed。OllamaとGGUF配布があり、紹介はSWE-Bench Verifiedのコーディング評価。
@@ -5614,6 +5614,8 @@
   - MetaのMuse Glimmer 1.5 30Bをベースに、拒否方向の編集を重みへ適用したGGUFモデル。モデルカードはテキスト・画像入力に対応するファイル構成と、llama.cppでの起動例を掲載している。拒否を減らす効果は配布者の説明および限定的な自己テスト結果であり、独立評価ではない。
 - **[Muse-Glimmer-1.5-30B-GGUF](models/other/atomicchat-muse-glimmer-1.5-30b-gguf.md)** ⚑
   - AtomicChatが配布するMuse Glimmer 1.5 30BのGGUF量子化版。テキスト生成と画像を入力した文章生成の実行例がある。配布者は各量子化版の速度とBF16版との一致度を報告している。
+- **[Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF](models/other/kujirachan-muse-glimmer-1.5-30b-gsq-rco-chips-abliterated-gguf.md)** ⚑
+  - Muse-Glimmer-1.5-30Bをベースに、拒否動作を減らす目的でCHiPSを適用したGGUFモデルです。モデルカードではIQ2_XS、IQ2_S、IQ3_XXS、IQ3_Sの4種類を配布すると説明しています。拒否低減などの評価値は配布者の報告です。
 - **[Muse-Glimmer-1.5-30B-abliterated-GGUF](models/other/orcarouter-muse-glimmer-1.5-30b-abliterated-gguf.md)** ⚑
   - 投稿者は、拒否応答を抑える編集を施した GGUF 重みの配布を案内している。編集方法と効果は対象モデルについて確認できていない。
 - **[Myna OCR](models/other/greasebird-myna-ocr.md)** ⚑
@@ -6124,9 +6126,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1547）
+## 記事（1549）
 
-### 記事（1318）
+### 記事（1320）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -6289,6 +6291,7 @@
 - **[Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search](articles/2026-12-18-author-branch-where-it-matters-adaptive-beam-search-for-efficient-agentic-search.md)** ⚑
 - **[Breaking the Lock-in: Diversifying Text-to-Image Generation via Representation Modulation](articles/2026-06-05-author-breaking-the-lock-in-diversifying-text-to-image-generation-via-representation-mo.md)** ⚑
 - **[Brenden HouseによるAIエージェントを使ったSEO代理店の運用紹介](articles/2026-11-17-author-brenden-house-ai-seo.md)** ⚑
+- **[BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression](articles/2026-12-22-author-bridgechain-online-bridge-evidence-recovery-for-constant-budget-kv-cache-compres.md)** ⚑
 - **[Bring Agentic Coding On-Device with Foundry Local](articles/2026-11-05-author-bring-agentic-coding-on-device-with-foundry-local.md)** ⚑
 - **[Bringing real-time security oversight to AI agents](articles/2026-12-21-pushmeet-kohli-and-raluca-ada-popa-bringing-real-time-security-oversight-to-ai-agents.md)**  Pushmeet Kohli and Raluca Ada Popa
 - **[Build Live Apps in Cursor](articles/2026-11-05-author-build-live-apps-in-cursor.md)** ⚑
@@ -6692,6 +6695,7 @@
 - **[JVN: Cente MQTTcにおける境界外読み取りの脆弱性](articles/2026-12-21-author-jvn-cente-mqttc.md)** ⚑
 - **[Jetpack Compose for XR 1.0.0-beta02 リリースノート](articles/2026-10-21-author-jetpack-compose-for-xr-1.0.0-beta02-d5c3bbee7c.md)** ⚑
 - **[Just-in-Time Skill Retrieval via Long-Horizon State Tracking](articles/2026-11-01-author-just-in-time-skill-retrieval-via-long-horizon-state-tracking.md)** ⚑
+- **[Just-in-Time Speculative Decoding](articles/2026-12-21-author-just-in-time-speculative-decoding.md)** ⚑
 - **[KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning](articles/2026-08-11-author-ktransformers-finetune-beyond-offload-with-layout-aware-and-schedule-optimized-h.md)** ⚑
 - **[KV Cache Quantization for Diffusion Language Models](articles/2026-10-29-author-kv-cache-quantization-for-diffusion-language-models.md)** ⚑
 - **[KaggleでGPU T4 x2を使う手順と無料枠の紹介](articles/2026-11-15-author-kaggle-gpu-t4-x2.md)** ⚑
@@ -8728,6 +8732,7 @@
 - [Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search](articles/2026-12-18-author-branch-where-it-matters-adaptive-beam-search-for-efficient-agentic-search.md) — unverified / Generate-to-Targetが標準beam searchと同等の性能を約0.2倍のトークンで達成する等の数値は論文著者らの実験報告であり、独立に再現・検証した結果ではない。
 - [Breaking the Lock-in: Diversifying Text-to-Image Generation via Representation Modulation](articles/2026-06-05-author-breaking-the-lock-in-diversifying-text-to-image-generation-via-representation-mo.md) — unverified / 論文に記載された手法と実験結果は著者らの報告。投稿記載のComfyUIノード1個、追加依存関係なし、MITライセンス、strength=0.30・tau=0.06、文字や手の描写への影響は論文本文では確認できず、記事記載と論文の設定も一致しない。
 - [Brenden HouseによるAIエージェントを使ったSEO代理店の運用紹介](articles/2026-11-17-author-brenden-house-ai-seo.md) — unverified / 80超のエージェントや100超の内部ツールを含む運用規模、機能、効果は投稿者の説明で、独立確認されていない。実装構成や設定の詳細も示されていないため、実用性と再現性は未確認。
+- [BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression](articles/2026-12-22-author-bridgechain-online-bridge-evidence-recovery-for-constant-budget-kv-cache-compres.md) — unverified / 実装の入手可能性、実用性、再現性はこの確認では未確認。評価結果は論文著者らの報告であり、独立実測ではない。
 - [Bring Agentic Coding On-Device with Foundry Local](articles/2026-11-05-author-bring-agentic-coding-on-device-with-foundry-local.md) — unverified / llama.cppとの速度差とVRAM別のコンテキスト上限はMicrosoftの報告に基づく。実機での再現、Copilotアプリ全体のオフライン動作、利用プランごとの料金・条件は未確認。
 - [Build Live Apps in Cursor](articles/2026-11-05-author-build-live-apps-in-cursor.md) — unverified / 投稿にある「.env」やsource mapを含む個別の検査対象は、確認した公式記事では明記されていないため記載していない。
 - [Build Your Own Workflow Intelligence System With Grok Bot](articles/2026-11-14-author-build-your-own-workflow-intelligence-system-with-grok-bot.md) — unverified / 手順の実用性と再現性は未確認。記事本文は今回の取得環境から直接開けず、著者の公開記事一覧でタイトルと2026-11-14の掲載日を確認。詳細は入力に含まれる投稿本文と、公開一覧上の紹介に基づく。
@@ -9045,6 +9050,7 @@
 - [JVN: Cente MQTTcにおける境界外読み取りの脆弱性](articles/2026-12-21-author-jvn-cente-mqttc.md) — unverified / JVNは開発者情報に沿った最新版への更新を案内していますが、開発元の告知はソースコードの修正が必要とし、版数や修正手順を公開ページ上で示していません。具体的な更新方法と修正版の提供状況は開発元への確認が必要です。
 - [Jetpack Compose for XR 1.0.0-beta02 リリースノート](articles/2026-10-21-author-jetpack-compose-for-xr-1.0.0-beta02-d5c3bbee7c.md) — unverified / このバージョンはandroidx.xr.scenecore:1.0.0-rc01に既知のメモリリークを含む依存関係があり、公式資料はSceneCore 1.0.0への明示的な上書きを回避策として示しています。XREAL AURAとの互換性や、投稿にあるエラーの原因はこのページから確認できません。
 - [Just-in-Time Skill Retrieval via Long-Horizon State Tracking](articles/2026-11-01-author-just-in-time-skill-retrieval-via-long-horizon-state-tracking.md) — unverified / unverified。実機での動作、実用性、記載手順の再現性は独立に確認していない。性能向上に関する記述は論文著者の実験報告。
+- [Just-in-Time Speculative Decoding](articles/2026-12-21-author-just-in-time-speculative-decoding.md) — unverified / 2.0〜2.7倍の高速化は論文著者らが7モデル・10データセットで報告した評価結果で、独立実測ではない。論文では短い生成ほど効果が小さくなりうること、回帰器のfloat64行列メモリが隠れサイズに対して二次的に増えることも限界として挙げている。
 - [KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning](articles/2026-08-11-author-ktransformers-finetune-beyond-offload-with-layout-aware-and-schedule-optimized-h.md) — unverified / 著者らはDeepSeek 671BをBF16・2Kコンテキスト・GPU VRAM 10 GBで扱えると報告している。一方、論文の評価条件には2枚のRTX 4090を使った実験や、消費者向け環境でDeepSeekをInt8量子化したとの記述もあり、10 GB・BF16の実験条件や再現に必要な構成の詳細は本文から確定できない。
 - [KV Cache Quantization for Diffusion Language Models](articles/2026-10-29-author-kv-cache-quantization-for-diffusion-language-models.md) — unverified / ベンチマーク結果は著者報告で、独立再現は未実施。実装コードの公開状況と利用条件、実環境での速度・メモリ削減量は未確認。
 - [KaggleでGPU T4 x2を使う手順と無料枠の紹介](articles/2026-11-15-author-kaggle-gpu-t4-x2.md) — unverified / GPU週30時間はKaggle公式資料で「30時間または需要・資源に応じてそれ以上」とされている。投稿の「無料枠は週30時間」「データセットとモデルが各214.75GB」などの条件や、画像1枚約29秒・0円という性能／費用の主張は公式資料で確認できていない。Museで案内できたことや投稿者の成功報告は独立検証ではなく、利用条件・実用性・再現性も未確認。
@@ -12769,6 +12775,7 @@
 - [Molmo3-4B-GGUF](models/other/mu2solutions-molmo3-4b-gguf.md) — unverified / 8GBでの実用可否は未確認。配布ページの測定はCPU（-ngl 0）で行われたと記載されており、投稿の8GB目安は独立に検証されていない。
 - [Muse Glimmer 1.5 30B Uncensored GGUF](models/other/aimlapi-muse-glimmer-1.5-30b-uncensored-gguf.md) — unverified / 配布者は8 GB RAMでの動作や少ない拒否を投稿で主張しているが、このページには8 GB環境での実行条件は示されていない。モデルカードの拒否テストは少数プロンプトによる配布者の自己報告で、独立検証ではない。記載された速度・一致率もページ上で再測定していないと明記されている。
 - [Muse-Glimmer-1.5-30B-GGUF](models/other/atomicchat-muse-glimmer-1.5-30b-gguf.md) — unverified / 一次資料で未確認: 依存関係。
+- [Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF](models/other/kujirachan-muse-glimmer-1.5-30b-gsq-rco-chips-abliterated-gguf.md) — malicious, unverified / モデルカードは、元モデルが拒否する依頼にも応答し、有害・攻撃的・不正確な内容を生成する可能性があると明記しています。 拒否低減・回答率・評価値は配布者の報告です。派生版の行動確認は小規模なスポットチェックで、記載された一部の用途や条件は個別に再評価されていません。配布者は有害・攻撃的・不正確な内容を生成し得ると記載しています。この派生モデル固有の必要メモリ、対応ランタイム版、実行コマンドはモデルカードから確認できません。
 - [Muse-Glimmer-1.5-30B-abliterated-GGUF](models/other/orcarouter-muse-glimmer-1.5-30b-abliterated-gguf.md) — unverified / 対象リポジトリのモデルカード本文は Web 取得できず、Mix-18G・Mix-12G の実ファイル、94.2%・88.0% の評価指標と測定条件、OrcaRouter での提供条件は不明。実用・再現性未確認（unverified）。
 - [Myna OCR](models/other/greasebird-myna-ocr.md) — unverified / Hugging Faceのモデルカード本文は取得できず、公式GitHub READMEで照合した。ベンチマークは開発者による測定。旧スキャンの精度には課題があると作者が報告している。
 - [NVIDIA Kumo Tabular](models/other/nvidia-kumo-tabular.md) — unverified / 投稿の「8つの主要ベンチマークで1位」「TabArenaでLimiX-2より最大36倍高速」は今回確認した公式資料で裏付けを確認できない。ベンチマーク比較の条件・結果は未確認。
