@@ -1,5 +1,5 @@
 {
-  "count": 6653,
+  "count": 6660,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13410,6 +13410,37 @@
       "fetched_at": "2026-12-22T01:37:08.106002+00:00",
       "path": "entries/3d-motion/enesyilmazcode-kinetik.md",
       "summary": "公式READMEによると、文章からアニメーション付き3Dシーンを作り、オブジェクトやモーションを編集できます。Geminiがシーン配置用JSONとモーション用プロンプトを作り、KimodoがモーションをBVHに変換し、Three.jsがブラウザーで描画します。READMEにはモーションタイムライン、オブジェクト編集、地"
+    },
+    {
+      "name": "PolyWeaver",
+      "genre": "3d-motion",
+      "url": "https://github.com/Sakib2263/polyweaver",
+      "repo": "Sakib2263/polyweaver",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：生成品質、接地精度、トークン削減率などの実用性・再現性は未確認。Unity 6による認証は任意。ライセンスはREADMEによると個人・非商用利用向けで、商用利用および改変版・派生版は禁止。 GitHub APIでライセンスを確認できていません。",
+      "stars": 10,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 24815,
+      "language": "unknown",
+      "created": "2026-12-01",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2133902607634575431"
+      ],
+      "fetched_at": "2026-12-23T11:23:02.710793+00:00",
+      "path": "entries/3d-motion/sakib2263-polyweaver.md",
+      "summary": "READMEによると、Blenderでスタイライズドな3Dモデルを生成し、リグとIdle、Walk、Run、Jump、Wave_Greetのアニメーションを付与する。Studioではモデルの比較、部位ごとの色変更、スタイル変更が可能。Unity 6での確認や外部メッシュの取り込みにも対応すると説明されている。"
     },
     {
       "name": "VRM InstantHMR",
@@ -43597,6 +43628,22 @@
       ],
       "fetched_at": "2026-12-22T09:12:15.823287+00:00",
       "path": "articles/2026-11-15-author-muse.md"
+    },
+    {
+      "name": "MuseのMEMORY.md・AGENTS.mdを毎晩点検する運用",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2122892550877204916",
+      "published": "2026-11-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2122892550877204916"
+      ],
+      "fetched_at": "2026-12-23T11:23:00.763130+00:00",
+      "path": "articles/2026-11-18-author-muse-memory.md-agents.md.md"
     },
     {
       "name": "Museのサイドチャットで別作業を頼む手順",
@@ -111640,6 +111687,30 @@
       "summary": "配布者は、DeepSeek-V4.1-Flash-1214の拒否方向を除去したモデルと説明している。モデルカードの自己評価では、thinking=Falseの有害プロンプト50件で拒否が45/50（90%）から4/50（8%）に低下し、thinking=Trueでは12/50（24%）が拒否したと報告されている。独立検"
     },
     {
+      "name": "DeepSeek-V4.1-Flash-1214-OpenUncensored-Basalt",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/jamessmhong/DeepSeek-V4.1-Flash-1214-OpenUncensored-Basalt",
+      "model": "jamessmhong/DeepSeek-V4.1-Flash-1214-OpenUncensored-Basalt",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。投稿のDSH改変、340題の回帰試験はこのモデルカードの記載では確認できない。GPU不要という主張はカードの実行例と一致しない。安全性に関する拒否調整が除去された重みのため、信頼できない利用者に公開する場合はアプリケーション側の安全対策が必要と配布者は注意している。",
+      "downloads": 388070,
+      "likes": 10,
+      "created": "2026-12-15",
+      "updated": "2026-12-17",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mingzi206/status/2133896746568978602"
+      ],
+      "fetched_at": "2026-12-23T11:34:17Z",
+      "path": "models/model-serving/jamessmhong-deepseek-v4.1-flash-1214-openuncensored-basalt.md",
+      "summary": "Basalt向けにまとめられたDeepSeek-V4.1-Flash-1214の量子化モデル。配布者によれば画像入力用プロジェクター、投機的デコード用モデル、ツール呼び出し対応のトークナイザーを同梱する。拒否率や速度の数値は配布者の測定報告であり、独立検証はしていない。"
+    },
+    {
       "name": "DeepSeek-V4.1-Flash-1214-abliterated MLX",
       "genre": "model-serving",
       "url": "https://huggingface.co/orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-MLX",
@@ -129574,6 +129645,37 @@
       "summary": "公式READMEによると、Newtonはロボティクスやシミュレーション研究向けのオープンソース物理シミュレーションエンジンで、GPU加速とNVIDIA Warpを基盤とする。MuJoCo、Kamino、Steel、VBD、Implicit MPM、Style3D、Featherstone、XPBD、Semi-Impli"
     },
     {
+      "name": "VCMI",
+      "genre": "other",
+      "url": "https://github.com/vcmi/vcmi",
+      "license": "GPL-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "開発版の安定性は保証されず、異なるメジャーバージョンのセーブは通常互換性がない。コードとアセットではライセンスが異なる。",
+      "repo": "vcmi/vcmi",
+      "stars": 6112,
+      "forks": 816,
+      "open_issues": 559,
+      "size_kb": 137099,
+      "language": "C++",
+      "created": "2014-04-06",
+      "updated": "2026-12-23",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122895068180963634"
+      ],
+      "fetched_at": "2026-12-23T11:27:16.567739+00:00",
+      "path": "entries/other/vcmi-vcmi.md",
+      "summary": "Heroes of Might & Magic IIIのエンジンを再実装する。タッチ画面向けの町画面のラジアルメニューがREADMEに掲載されている。MOD形式やマップエディターの資料もある。"
+    },
+    {
       "name": "css-doodle",
       "genre": "other",
       "url": "https://github.com/css-doodle/css-doodle",
@@ -139067,6 +139169,35 @@
       "fetched_at": "2026-12-17T02:45:15.630312+00:00",
       "path": "entries/other/saragordic-window-sweaters.md",
       "summary": "ウィンドウに編み目風の枠を表示し、メニューバーからスタイル、模様、枠幅、編み目サイズを調整できます。アプリ単位で適用を外したり、全アプリで無効にしてから選択したアプリだけに適用したりできます。READMEでは、37アプリ向けの手作業で選んだ配色と、ほかのアプリのアイコン色を使う模様を説明しています。"
+    },
+    {
+      "name": "KuKu Remote",
+      "genre": "other",
+      "url": "https://github.com/kukuvm/kuku-remote",
+      "repo": "kukuvm/kuku-remote",
+      "stars": 1651,
+      "forks": 195,
+      "open_issues": 2,
+      "size_kb": 55645,
+      "language": "Rust",
+      "created": "2026-11-26",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133900830223007900"
+      ],
+      "fetched_at": "2026-12-23T11:23:43.210138+00:00",
+      "path": "entries/other/kukuvm-kuku-remote.md",
+      "summary": "Rust製のリモートデスクトップ。READMEではE2E暗号化、最大144fpsの映像配信、Androidのroot不要操作、ファイル転送、クリップボード同期、画面一覧、無線サブディスプレイ、MCPゲートウェイを紹介している。対応機能は版とOSによって異なる。iOS/iPadOSは操作側として利用でき、共有側は画面共有"
     },
     {
       "name": "WhoShitsOnMyC",
@@ -158892,6 +159023,30 @@
       "summary": "配布者のモデルカードによると、Qwen3.5-27Bを基にしたマルチモーダル意思決定モデル。テキストまたはJSONと最大4枚の画像について名前付き質問に回答する。choiceは候補ごとの確率、noulはyes/no命題が真である確率を返し、scoreは低から高に並べた2〜10段階について各段階の確率と期待値を返す。"
     },
     {
+      "name": "SmolVLM2-256M-Video-Instruct",
+      "genre": "other",
+      "url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-256M-Video-Instruct",
+      "model": "HuggingFaceTB/SmolVLM2-256M-Video-Instruct",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が挙げた監視映像やゲーム状態のリアルタイム認識について、対象条件での遅延・精度・費用は確認できない。",
+      "downloads": 43083,
+      "likes": 283,
+      "created": "2025-02-11",
+      "updated": "2026-11-13",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mingzi206/status/2122894522883453329"
+      ],
+      "fetched_at": "2026-12-23T11:27:22Z",
+      "path": "models/other/huggingfacetb-smolvlm2-256m-video-instruct.md",
+      "summary": "画像、複数画像、動画とテキストを入力し、説明文や質問への回答をテキストで生成する。画像・動画の生成には対応しない。"
+    },
+    {
       "name": "Stapes (stapes-nl)",
       "genre": "other",
       "url": "https://github.com/d3xvn/stapes",
@@ -177743,6 +177898,37 @@
       "fetched_at": "2026-12-08T08:33:23.354450+00:00",
       "path": "entries/video-gen/knoic-comfyui-minimaxh3-prefixstream.md",
       "summary": "MiniMax H3向けComfyUIノード群。READMEは、過去クリップのlatentを選択して次の区間の文脈として引き継ぐ長尺動画生成フロー、動画・音声の遮罩による保護、クリップの保存・選択、重複部分の裁切と結合を説明しています。機能・効果はREADMEの記載に基づき、生成品質は確認していません。"
+    },
+    {
+      "name": "FastFrames",
+      "genre": "video-gen",
+      "url": "https://github.com/apple-aiml-research/ml-fastframes",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのコードライセンスはApple Sample Code License。LingBot-World v2のコード・重みはCC BY-NC-SA 4.0。投稿の商用利用禁止という一律の説明はREADMEから確認できない。8 GPUでの遅延、ピークVRAM、NVSwitch必須条件、Apple Siliconの明示的な非対応は添付READMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "apple-aiml-research/ml-fastframes",
+      "stars": 252,
+      "forks": 20,
+      "open_issues": 0,
+      "size_kb": 95830,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-11-18",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ShenfuX/status/2122896177826033698"
+      ],
+      "fetched_at": "2026-12-23T11:32:43.024424+00:00",
+      "path": "entries/video-gen/apple-aiml-research-ml-fastframes.md",
+      "summary": "FastFrames-S（1.3B）とFastFrames-L（14B）で480p動画を生成する。READMEによると出力は832×480、81フレーム、16fps。最適化したLingBot 1.3Bのカメラ操作デモと遅延測定も提供する。"
     },
     {
       "name": "Geiru Context Suite",
