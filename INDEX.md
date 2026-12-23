@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6486 件 — リポジトリ 4380, リンク集 201, 記事 1455, モデル 433, プロンプト 17 / ⚑ 要確認 5603 件
+収録 6500 件 — リポジトリ 4381, リンク集 201, 記事 1466, モデル 435, プロンプト 17 / ⚑ 要確認 5609 件
 
-## リポジトリ（4380）
+## リポジトリ（4381）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1310）
+### その他（1311）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1257,6 +1257,7 @@
 | [AiWorldEd](entries/other/henry00is-aiworlded.md) ⚑ | 10 | 5 | 毎日 | 100+ | 2026-12-10 | 2026-12-22 | 2026-12-23 | MIT |
 | [CytoNucs](entries/other/podtyazhki1337-cyto-nucs-stardist-2d-3d.md) ⚑ | 10 | 1 | 毎日 | 58 | 2026-12-20 | 2026-12-21 | 2026-12-23 | MIT |
 | [Gridvana](entries/other/osdodo-gridvana.md) ⚑ | 10 | 0 | 月次 | 2 | 2026-11-05 | 2026-12-02 | 2026-12-23 | GPL-3.0 |
+| [Malina](entries/other/aablinov-malina.md) ⚑ | 10 | 0 | 月次 | 0 | 2026-11-13 | 2026-12-23 | 2026-12-23 | MIT |
 | [Pixel World Hybrid Craft](entries/other/lostheart-pixel-world-hybrid-craft.md) ⚑ | 10 | 2 | 月次 | 2 | 2026-12-14 | 2026-12-21 | 2026-12-23 | unknown |
 | [typesafe-jev](entries/other/gtaras7-typesafe-jev.md) ⚑ | 10 | 1 | 月次 | 0 | 2026-10-02 | 2026-12-21 | 2026-12-23 | MIT |
 | [Brutal Ducks](entries/other/manzdev-brutal-ducks.md) ⚑ | 9 | 1 | 週次 | 19 | 2026-12-17 | 2026-12-22 | 2026-12-23 | unknown |
@@ -4996,7 +4997,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（433）
+## モデル（435）
 
 ### モデル推論・配信（160）
 
@@ -5595,7 +5596,7 @@
 - **[sensenova/SenseNova-U1.5-8B-MoT-TailSteer](models/image-gen/sensenova-sensenova-u1.5-8b-mot-tailsteer.md)** ⚑  free / sensenova
   - SenseNova-U1.5-8B-MoTにTailSteerを適用した画像編集重み。
 
-### 動画生成パイプライン（40）
+### 動画生成パイプライン（42）
 
 - **[10Eros-Max v1.0 Ref2VA Orthfix](models/video-gen/tenstrip-10eros-max.md)** ⚑
   - モデルカードでは、v1.0を複数画像参照、または単一画像の開始・終了フレーム入力を主な用途とする動画生成モデルとして説明している。音声を参照して声質を扱うオプションにも言及がある。複数参照画像の反映精度向上とキャラクター間の衣装混在抑制は投稿者の告知内容であり、独立した比較結果は確認できていない。
@@ -5605,6 +5606,10 @@
   - HyperFlow H3 FlashをComfyUIで使うための非公式INT8変換重み。
 - **[CodecOPSD-H3-Ref2VA](models/video-gen/hikaridawn-codecopsd-h3-ref2va.md)** ⚑
   - MiniMax-H3 Ref2VAの参照動画生成向けLoRA。参照画像・動画から冗長な条件トークンを動画コーデックで間引き、保持したトークンで学習したLoRAを使う構成です。モデルカードは条件トークンを平均約70%削減、ノイズ除去処理を平均1.87倍高速化し、条件数が多い場合は最大8.4倍高速化と報告しています。これら
+- **[FastFrames-L](models/video-gen/apple-fastframes-l.md)**
+  - Appleのモデルカードによると、14Bの自己回帰型・2ステップ動画拡散モデル。テキストから480p動画を生成する。公式推論ガイドは8基のB200 GPUで45ms/ステップ、1基で158ms/ステップと報告。1ステップは潜在フレーム1枚に対応し、RGBフレーム4枚を生成する。計測値はコンポーネントの時間の合計で、テキ
+- **[FastFrames-S](models/video-gen/apple-fastframes-s.md)**
+  - テキストから832×480、81フレーム、16 fpsの動画を生成する。Appleは自己回帰型の2ステップ拡散モデルと説明している。[公式モデルカード](https://huggingface.co/apple/FastFrames-S)
 - **[H3 Ripple](models/video-gen/wepenerd-h3-ripple.md)**  free / WepeNerd
   - **MiniMax H3 FL2VA 用の LoRA**。既存の動画ショットから1〜2枚のアンカーフレームを選び、画像編集で直した内容を、指定した区間の全フレームへ伝播させる。
 - **[H3 Style Transfer LoRA](models/video-gen/ashmotv-h3-style-transfer-lora.md)** ⚑
@@ -5903,9 +5908,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1455）
+## 記事（1466）
 
-### 記事（1250）
+### 記事（1260）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -5981,6 +5986,7 @@
 - **[AI規制・Anthropicのロビー活動をめぐる投稿](articles/2026-12-20-author-ai-anthropic.md)** ⚑
 - **[AI駆動メールとは｜メール・タスク管理・AI をひとつに。メールで来た仕事を、手順書どおりに AI が進める Kurage AI Mail](articles/2026-12-08-author-ai-ai-ai-kurage-ai-mail.md)** ⚑
 - **[AI駆動メールの始め方｜メールで来た仕事を手順書どおりにAIが進める電子書籍と Kurage AI Mail](articles/2026-12-15-author-ai-ai-kurage-ai-mail.md)** ⚑
+- **[AMD Closes World Labs Acquisition and Names Fei-Fei Li Chief Scientist](articles/2026-11-16-author-amd-closes-world-labs-acquisition-and-names-fei-fei-li-chief-scientist.md)** ⚑
 - **[AP Voter Pollで読み解く2026年中間選挙での共和党敗北](articles/2026-11-04-author-ap-voter-poll-2026.md)** ⚑
 - **[AWS Labs Timestream for InfluxDB MCP Server の CVE-2026-126681](articles/2026-11-16-author-aws-labs-timestream-for-influxdb-mcp-server-cve-2026-126681.md)**
 - **[AWS Secrets Manager のクロスアカウント複製対応](articles/2026-11-13-author-aws-secrets-manager.md)**
@@ -6270,6 +6276,7 @@
 - **[GMO熊谷代表の会見まとめ：お名前.com デスクトップクラウド不正アクセスで認めたこと・補償・未回答事項](articles/2026-11-02-author-gmo-.com.md)** ⚑
 - **[GPT 6.3 AstraとLive2DでAIコンパニオンの外観を構築する試み](articles/2026-12-21-author-gpt-6.3-astra-live2d-ai.md)** ⚑
 - **[GPT-4 is bigger and better than ChatGPT—but OpenAI won’t say why](articles/2023-03-14-will-douglas-heaven-gpt-4-is-bigger-and-better-than-chatgpt-but-openai-won-t-say-why.md)** ⚑  Will Douglas Heaven
+- **[GPT-6.2 Astra・Solの料金とベンチマーク比較](articles/2026-11-17-author-gpt-6.2-astra-sol.md)**
 - **[GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation](articles/2026-12-19-author-gpt-6.3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in.md)** ⚑
 - **[GPT-6.3 Astraでローンチ動画を制作した手順](articles/2026-12-11-author-gpt-6.3-astra.md)** ⚑
 - **[GPT-6.3 Astraで単一動画から視線を追跡したという投稿](articles/2026-12-20-author-gpt-6.3-astra.md)** ⚑
@@ -6313,6 +6320,7 @@
 - **[Google Registry、.eat・.fly・.hereの新ドメインを発表](articles/2026-11-10-author-google-registry-.eat-.fly-.here.md)** ⚑
 - **[Google Rolls Out 7 Big Android Features, Including ASL-to-Text](articles/2026-12-01-author-google-rolls-out-7-big-android-features-including-asl-to-text.md)** ⚑
 - **[Google SpannerCG：AIコーディングエージェント向けコードグラフの紹介と導入手順](articles/2026-12-19-author-google-spannercg-ai.md)** ⚑
+- **[Google expands access to Gemini Tasks, which can help with calls, purchases](articles/2026-11-17-lucas-ropek-google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases.md)**  Lucas Ropek
 - **[Google now allows users to bring their memories and chat history from other AI apps to Gemini](articles/2026-12-21-author-google-now-allows-users-to-bring-their-memories-and-chat-history-from-other-ai-a.md)** ⚑
 - **[Google to keep Gemini chats for 2 months, up from 72 hours, even with history off](articles/2026-11-17-author-google-to-keep-gemini-chats-for-2-months-up-from-72-hours-even-with-history-off.md)**
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](articles/2026-12-18-author-google-s-2026-year-in-review-research-breakthroughs-for-the-agentic-era.md)** ⚑
@@ -6390,6 +6398,7 @@
 - **[IKEA Singapore customer data exposure involving Yotpo](articles/2026-12-20-author-ikea-singapore-customer-data-exposure-involving-yotpo.md)** ⚑
 - **[INTELLECT-5-mini：自动化预训练研究](articles/2026-12-22-author-intellect-5-mini.md)** ⚑
 - **[IT之家：ChatGPT SkydiveのWindows対応と期間限定トライアル](articles/2026-12-19-author-it-chatgpt-skydive-windows.md)** ⚑
+- **[Ignite 2026: Microsoft AI Announces 7 New Models](articles/2026-11-17-author-ignite-2026-microsoft-ai-announces-7-new-models.md)**
 - **[Image 2.1 Omni 90K, ComfyUIワークフロー10種の実践記録](articles/2026-12-19-author-image-2.1-omni-90k-comfyui-10.md)**
 - **[Imagine Documentariesのアーカイブ映像とプリビジュアライゼーションにおけるRunway活用](articles/2026-12-18-author-imagine-documentaries-runway.md)** ⚑
 - **[Implanting the AI Brain with Lazarus: Anatomy of a Neural Trojan](articles/2026-11-13-author-implanting-the-ai-brain-with-lazarus-anatomy-of-a-neural-trojan.md)** ⚑
@@ -6531,6 +6540,7 @@
 - **[Microsoft 365の大規模障害まとめ（2026年11月）](articles/2026-11-14-author-microsoft-365-2026-11.md)** ⚑
 - **[Microsoft 365の障害後にGrok Botで補償を申請する手順](articles/2026-11-13-author-microsoft-365-grok-bot.md)** ⚑
 - **[Microsoft confirms Windows activation failures after November updates](articles/2026-11-13-author-microsoft-confirms-windows-activation-failures-after-november-updates.md)** ⚑
+- **[Microsoft launches seven MAI models at Ignite 2026](articles/2026-11-17-author-microsoft-launches-seven-mai-models-at-ignite-2026.md)** ⚑
 - **[Microsoft’s November 2026 Patch Tuesday addresses 1093 CVEs (CVE-2026-124194)](articles/2026-11-10-author-microsoft-s-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194.md)**
 - **[Microsoft、耐量子暗号への移行目標を2027年末に前倒し](articles/2026-12-18-author-microsoft-2027.md)** ⚑
 - **[Microsoft特許が示す、余剰GPUをAI学習に使う構想](articles/2026-11-09-author-microsoft-gpu-ai.md)** ⚑
@@ -6551,6 +6561,7 @@
 - **[Mobile AI Factory: Building Specialized Language Models for Your Mobile Device](articles/2026-11-10-author-mobile-ai-factory-building-specialized-language-models-for-your-mobile-device-5132cae66ef7d13d.md)**
 - **[Mobile AI Factory: Building Specialized Language Models for Your Mobile Device](articles/2026-11-10-author-mobile-ai-factory-building-specialized-language-models-for-your-mobile-device.md)** ⚑
 - **[Model Compression with Exact Budget Constraints via Riemannian Manifolds](articles/2026-05-01-author-model-compression-with-exact-budget-constraints-via-riemannian-manifolds.md)** ⚑
+- **[Model ML raises $250M to automate investment banking grunt work](articles/2026-11-17-author-model-ml-raises-250m-to-automate-investment-banking-grunt-work.md)** ⚑
 - **[MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space](articles/2026-12-17-author-moltoken-scaling-a-molecular-foundation-model-with-unified-graph-tokenization-ac.md)** ⚑
 - **[Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving](articles/2024-06-24-author-mooncake-a-kvcache-centric-disaggregated-architecture-for-llm-serving.md)** ⚑
 - **[Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft](articles/2026-12-17-author-mooncrack-attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft.md)** ⚑
@@ -6654,6 +6665,9 @@
 - **[PTE-TUNING: Linuxのメモリページマッピングを使う小型ファインチューニング手法](articles/2026-12-18-author-pte-tuning-linux.md)** ⚑
 - **[PasswordFree < 1.1.8 の認証不備（CVE-2026-86704）](articles/2026-12-21-author-passwordfree-1.1.8-cve-2026-86704.md)** ⚑
 - **[Perch AI：DeepSeek V4.1 Flash 1214 的限时免费无限使用公告](articles/2026-12-19-author-perch-ai-deepseek-v4.1-flash-1214.md)** ⚑
+- **[Perplexity Launches Frontier Research With 10,000+ GPUs](articles/2026-11-16-author-perplexity-launches-frontier-research-with-10-000-gpus.md)**
+- **[Perplexity Launches Monitor API to Automate Web Change Detection](articles/2026-11-16-author-perplexity-launches-monitor-api-to-automate-web-change-detection.md)** ⚑
+- **[Perplexity hits a $1B revenue run rate, up 4x in 2026](articles/2026-11-17-author-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026.md)** ⚑
 - **[Personalized Federated Diffusion for Client-Specific Distribution Estimation](articles/2026-12-18-author-personalized-federated-diffusion-for-client-specific-distribution-estimation.md)**
 - **[Pharma.AI Q4 2026 Release Recap: Advancing Toward Pharmaceutical Superintelligence Through Specialized Models, Agentic Orchestration, and Open Longevity Science](articles/2026-12-17-author-pharma.ai-q4-2026-release-recap-advancing-toward-pharmaceutical-superintelligenc.md)** ⚑
 - **[PhysDiff: Physics-Guided Human Motion Diffusion Model](articles/2023-08-18-author-physdiff-physics-guided-human-motion-diffusion-model.md)** ⚑
@@ -6673,6 +6687,7 @@
 - **[Project Suncatcher試作衛星からの初応答](articles/2026-10-30-travis-beals-project-suncatcher.md)** ⚑  Travis Beals
 - **[Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction](articles/2026-12-18-author-propagation-aware-roll-in-training-for-long-horizon-world-model-prediction.md)** ⚑
 - **[Pruning and Distilling Mixture-of-Experts into Dense Language Models](articles/2026-05-27-author-pruning-and-distilling-mixture-of-experts-into-dense-language-models.md)** ⚑
+- **[Put Gemini to work for you](articles/2026-11-17-author-put-gemini-to-work-for-you.md)**
 - **[P²-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors](articles/2026-11-02-author-p-mopd-accelerating-multi-teacher-on-policy-distillation-via-parameter-priors.md)** ⚑
 - **[Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All](articles/2026-11-10-author-q3.5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027.md)** ⚑
 - **[QA生産性を爆上げさせるためのQA AIプラットフォーム構築](articles/2026-11-16-author-qa-qa-ai.md)** ⚑
@@ -7273,7 +7288,7 @@
 - **[生成AI研究室(239) Irodori-TTS の Fast-Decoder を 5060 Ti で当方実測](articles/2026-12-20-author-ai-239-irodori-tts-fast-decoder-5060-ti.md)** ⚑
 - **[音声を短文分割生成し接合部を調整する運用メモ](articles/2026-11-09-topic-ai_1610-audio-segment-join.md)** ⚑  @ai_1610
 
-### 評価・ベンチマーク（18）
+### 評価・ベンチマーク（19）
 
 - **[Artificial Analysis Coding Agent Index v2.1 refreshes its tests, and two Claude models tie at the top](articles/2026-11-13-diego-almada-lopez-artificial-analysis-coding-agent-index-v2.1-refreshes-its-tests-and-two-claude-m.md)** ⚑  Diego Almada Lopez
 - **[Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement](articles/2026-12-17-author-auditing-vlm-written-novelty-labels-behind-an-agent-s-tool-reuse-measurement.md)**
@@ -7287,6 +7302,7 @@
 - **[Inkling 2 Mini: GGUF evals!](articles/2026-11-28-author-inkling-2-mini-gguf-evals.md)** ⚑
 - **[Mistral 5 Nano vs qfn3.8 Merlin W4A16 · Three.js test](articles/2026-12-18-author-mistral-5-nano-vs-qfn3.8-merlin-w4a16-three.js-test.md)** ⚑
 - **[NemoChonk Mistral Nano bench：M5Uでのベンチマーク報告](articles/2026-12-17-author-nemochonk-mistral-nano-bench-m5u.md)** ⚑
+- **[OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol](articles/2026-11-17-author-openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6.2-ast.md)**
 - **[Persistent Personas? Role-Playing, Instruction Following, and Safety in Extended Interactions](articles/2025-12-14-author-persistent-personas-role-playing-instruction-following-and-safety-in-extended-in.md)**
 - **[Stanford CS329Z 講義13「Evaluation Fundamentals & Benchmark Design」スライド](articles/2026-11-04-author-stanford-cs329z-13-evaluation-fundamentals-benchmark-design.md)** ⚑
 - **[TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks](articles/2026-12-18-author-tinkerbench-aa-how-well-ai-agents-fine-tune-off-the-shelf-models-for-real-world.md)** ⚑
@@ -8306,6 +8322,7 @@
 - [AI規制・Anthropicのロビー活動をめぐる投稿](articles/2026-12-20-author-ai-anthropic.md) — unverified / 投稿の「規制捕捉」「競争相手を排除する意図」といった動機・効果の説明は投稿者の評価で、確認した資料からは立証できない。Anthropicは独立評価者の社内に近いアクセスと法制化を提唱する一方、評価者の独立性、政府による介入、報告公開などの条件も提示している。ロビー開示は対象事項を示すが、政策への影響や意図までは示さない。投稿が列挙するQ3ロビー項目の全件は、確認した一次資料では照合できなかった。
 - [AI駆動メールとは｜メール・タスク管理・AI をひとつに。メールで来た仕事を、手順書どおりに AI が進める Kurage AI Mail](articles/2026-12-08-author-ai-ai-ai-kurage-ai-mail.md) — unverified / 記事内の販売ページ案内や利用条件の記述はあるが、価格など本記事に記載されていない導入条件は不明。
 - [AI駆動メールの始め方｜メールで来た仕事を手順書どおりにAIが進める電子書籍と Kurage AI Mail](articles/2026-12-15-author-ai-ai-kurage-ai-mail.md) — unverified / 記事内の電子書籍価格は税込3,300円と記載されている一方、検索結果の本文抜粋および投稿文では税込6,600円とされており、価格に食い違いがある。
+- [AMD Closes World Labs Acquisition and Names Fei-Fei Li Chief Scientist](articles/2026-11-16-author-amd-closes-world-labs-acquisition-and-names-fei-fei-li-chief-scientist.md) — unverified / 記事の技術情報はunverified。実用性・再現性は未確認。Atlasの各機能の説明はWorld Labsの公表内容に基づく。
 - [AP Voter Pollで読み解く2026年中間選挙での共和党敗北](articles/2026-11-04-author-ap-voter-poll-2026.md) — unverified / 投稿文中のReuters出口調査に関する「約9割」という数値は、指定されたAP記事では確認できず、独立した一次資料も今回確認できなかった。投稿文の調査元説明として扱い、AP記事で確認した数値とは区別する。
 - [AWSとOpenAI、企業向けAIのセキュリティ・導入支援で提携を拡大](articles/2026-12-01-author-aws-openai-ai.md) — unverified / クレジットは対象顧客に限られる。記事は適格条件の詳細を別途案内しているが、この確認では条件の詳細までは確認していない。
 - [Accelerating engineering for the physical world](articles/2026-11-03-author-accelerating-engineering-for-the-physical-world.md) — unverified / 試作期間はOpenAIの自己報告。独立再現、試作費用、量産時の歩留まり、具体的なツール構成や設計成果物の再利用条件は未確認。
@@ -8756,6 +8773,7 @@
 - [Microsoft 365の大規模障害まとめ（2026年11月）](articles/2026-11-14-author-microsoft-365-2026-11.md) — unverified / 原因の解説には記事著者による推論が含まれる。記事自身も、著者はMicrosoft関係者ではなく障害内容を独自に検証していないと明記している。Microsoftの現在の公開サービス正常性ページでは当時のインシデント詳細を確認できず、特に復旧の連鎖的な仕組みや約36時間という経過は記事内で挙げられた報道・発表の範囲で読む必要がある。
 - [Microsoft 365の障害後にGrok Botで補償を申請する手順](articles/2026-11-13-author-microsoft-365-grok-bot.md) — unverified / 補償を受けられるかは保証されません。投稿者は有料の個人向けプランを対象としており、投稿者の申告した結果や金額は独立確認されていません。実用性・再現性も未確認です。
 - [Microsoft confirms Windows activation failures after November updates](articles/2026-11-13-author-microsoft-confirms-windows-activation-failures-after-november-updates.md) — unverified / 記事は修正が数日以内に提供される見込みと報じていますが、現在の修正提供状況はこの記事から確認できません。Microsoft のサービス通知への直接リンクも記事内で確認できません。
+- [Microsoft launches seven MAI models at Ignite 2026](articles/2026-11-17-author-microsoft-launches-seven-mai-models-at-ignite-2026.md) — unverified / 性能・価格比は比較条件に依存する。Code 2の98％・価格40％はMicrosoftによる特定ベンチマークの集計。
 - [Microsoft、耐量子暗号への移行目標を2027年末に前倒し](articles/2026-12-18-author-microsoft-2027.md) — unverified / 重要製品・サービスの具体的な対象一覧と、個別システムの移行手順・要件はこの記事では確認できない。
 - [Microsoft特許が示す、余剰GPUをAI学習に使う構想](articles/2026-11-09-author-microsoft-gpu-ai.md) — unverified / 記事は特許出願に基づく構想を紹介しており、実際のサービス提供や収益性は確認されていない。記事がリンクするUSPTOのPDFは今回取得できず、特許本文との独立照合は未確認。
 - [MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design](articles/2026-12-22-author-minimax-forms-strategic-partnerships-with-four-leading-eda-companies-to-advance.md) — unverified / 記事内のベンチマーク成績、処理時間、FPGA検証、電力効率などはMiniMax側の報告で、独立実測や再現性は確認していない。本文が説明する適用範囲・制約も併記する。
@@ -8771,6 +8789,7 @@
 - [MoM: Metric World Mapping on Maps](articles/2026-12-17-author-mom-metric-world-mapping-on-maps.md) — unverified / 実装・実行手順や必要な環境はページに示されておらず、実用性と再現性は未確認。性能・効果は著者らの報告として扱う。
 - [Mobile AI Factory: Building Specialized Language Models for Your Mobile Device](articles/2026-11-10-author-mobile-ai-factory-building-specialized-language-models-for-your-mobile-device.md) — unverified / 論文の評価結果は著者らの報告であり、独立した再現確認ではない。公式READMEによると学習と量子化評価にはCUDA GPUが必要で、実行環境はSlurmクラスタを想定している。また、READMEは論文コードの一部を収録したものとしているため、論文の全実験を同じ条件で再現できるかは未確認。
 - [Model Compression with Exact Budget Constraints via Riemannian Manifolds](articles/2026-05-01-author-model-compression-with-exact-budget-constraints-via-riemannian-manifolds.md) — unverified / unverified：論文記載の手順・実験結果について、実用上の有効性と第三者による再現性は未確認。
+- [Model ML raises $250M to automate investment banking grunt work](articles/2026-11-17-author-model-ml-raises-250m-to-automate-investment-banking-grunt-work.md) — unverified / モデルの費用・速度・精度に関する説明は企業側の主張。比較対象や測定条件の詳細は確認できない。
 - [MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space](articles/2026-12-17-author-moltoken-scaling-a-molecular-foundation-model-with-unified-graph-tokenization-ac.md) — unverified / プレプリント。性能と圧縮率は著者の報告であり、独立した再現性確認は行っていない。
 - [Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving](articles/2024-06-24-author-mooncake-a-kvcache-centric-disaggregated-architecture-for-llm-serving.md) — unverified / unverified。論文の性能評価は、実際のユーザー内容を含まない実トラフィックのリプレイとLLaMA2-70B相当のダミーモデルを使ったものと著者が説明している。数値は著者らの報告であり、実環境での効果や再現性は独立に確認していない。
 - [Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft](articles/2026-12-17-author-mooncrack-attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft.md) — unverified / unverified。攻撃の観測内容と防御策の効果は記事の著者による報告・推奨であり、独立検証や実環境での再現性は確認していない。記事はハニーポットでペイロード実行・外部接続が成功しなかったと報告している。
@@ -8857,6 +8876,8 @@
 - [PTE-TUNING: Linuxのメモリページマッピングを使う小型ファインチューニング手法](articles/2026-12-18-author-pte-tuning-linux.md) — unverified / 作者が示した性能・品質の数値は独立検証されていない。記事が案内する公式リポジトリのREADMEは取得できず、実行条件や利用制限との照合は未完了。
 - [PasswordFree < 1.1.8 の認証不備（CVE-2026-86704）](articles/2026-12-21-author-passwordfree-1.1.8-cve-2026-86704.md) — unverified / CVE記録は修正版を1.1.8とする一方、確認できたWordPress.orgのプラグインページには1.1.7までの更新履歴しか表示されず、1.1.8の配布状況はそのページから確認できなかった。記事本文の直接取得にも失敗したため、記事ページ固有の表示内容は未確認。
 - [Perch AI：DeepSeek V4.1 Flash 1214 的限时免费无限使用公告](articles/2026-12-19-author-perch-ai-deepseek-v4.1-flash-1214.md) — unverified / 公式告知では無料・無制限提供は2026-12-21 23:59 ETまでとされており、投稿の「今日12:59まで」とは一致せず、確認時点では終了済み。
+- [Perplexity Launches Monitor API to Automate Web Change Detection](articles/2026-11-16-author-perplexity-launches-monitor-api-to-automate-web-change-detection.md) — unverified / 記事中の比較評価はPerplexityによる報告であり、独立した性能検証は確認できない。
+- [Perplexity hits a $1B revenue run rate, up 4x in 2026](articles/2026-11-17-author-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026.md) — unverified / 記事上部の公開日表示は11月17日。本文の見出し直下にはNovember 16, 2026とあり、日付表示に差がある。売上年換算額は記事が紹介するCEOの発言で、独立実測ではない。
 - [Pharma.AI Q4 2026 Release Recap: Advancing Toward Pharmaceutical Superintelligence Through Specialized Models, Agentic Orchestration, and Open Longevity Science](articles/2026-12-17-author-pharma.ai-q4-2026-release-recap-advancing-toward-pharmaceutical-superintelligenc.md) — unverified / ベンチマーク結果や機能説明はInsilico Medicineの記事での報告。評価条件の詳細や独立した再現結果は、この記事だけでは確認できない。
 - [PhysDiff: Physics-Guided Human Motion Diffusion Model](articles/2023-08-18-author-physdiff-physics-guided-human-motion-diffusion-model.md) — unverified / 手法と「全データセットで物理的妥当性が78%超改善」という結果は著者らの報告。独立した再現・実用上の有効性は未確認。
 - [PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction](articles/2026-12-10-author-physdock-a-physics-guided-all-atom-diffusion-model-for-protein-ligand-complex-pr.md) — unverified / redocking・cross-docking・virtual screening の性能は論文著者らの報告であり、独立検証済みの実績としては扱わない。
@@ -12197,6 +12218,7 @@
 - [AiWorldEd](entries/other/henry00is-aiworlded.md) — unverified / 一次資料で未確認: 実行条件。
 - [CytoNucs](entries/other/podtyazhki1337-cyto-nucs-stardist-2d-3d.md) — unverified / 一次資料で未確認: 有効性。
 - [Gridvana](entries/other/osdodo-gridvana.md) — unverified / 一次資料で未確認: 技術背景・有効性。
+- [Malina](entries/other/aablinov-malina.md) — unverified / unverified：実用・再現性は未確認。機能はREADMEの記述に基づく。
 - [Pixel World Hybrid Craft](entries/other/lostheart-pixel-world-hybrid-craft.md) — unverified / READMEにある16キャラクターの作例、コスト、処理時間、品質に関する説明はリポジトリ作者の記述であり、ここでは独立に再現・検証していない。ライセンスもREADMEの表示に基づく記載で、個々のファイルへの適用範囲は確認していない。 GitHub APIでライセンスを確認できていません。
 - [typesafe-jev](entries/other/gtaras7-typesafe-jev.md) — unverified / 候補者ごとの判定に約20 ms、ルール変更時の再採点が無料という記述はREADMEの作者報告で、独立実測ではない。依存関係と実行条件の詳細は添付READMEに記載がない。
 - [Brutal Ducks](entries/other/manzdev-brutal-ducks.md) — unverified / README上でライセンスが確認できず、利用条件は不明。起動手順とゲーム機能の実機動作は未確認。 GitHub APIでライセンスを確認できていません。

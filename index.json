@@ -1,5 +1,5 @@
 {
-  "count": 6486,
+  "count": 6500,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31693,6 +31693,24 @@
       "path": "articles/2026-12-15-author-ai-ai-kurage-ai-mail.md"
     },
     {
+      "name": "AMD Closes World Labs Acquisition and Names Fei-Fei Li Chief Scientist",
+      "genre": "article",
+      "url": "https://www.unite.ai/amd-closes-world-labs-acquisition-and-names-fei-fei-li-chief-scientist/",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の技術情報はunverified。実用性・再現性は未確認。Atlasの各機能の説明はWorld Labsの公表内容に基づく。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2122832984462315668"
+      ],
+      "fetched_at": "2026-12-23T08:49:01.053714+00:00",
+      "path": "articles/2026-11-16-author-amd-closes-world-labs-acquisition-and-names-fei-fei-li-chief-scientist.md"
+    },
+    {
       "name": "AP Voter Pollで読み解く2026年中間選挙での共和党敗北",
       "genre": "article",
       "url": "https://www.ap.org/news-highlights/elections/2026/how-trump-and-republicans-lost-the-2026-midterm-elections-according-to-the-ap-voter-poll/",
@@ -36818,6 +36836,22 @@
       "path": "articles/2023-03-14-will-douglas-heaven-gpt-4-is-bigger-and-better-than-chatgpt-but-openai-won-t-say-why.md"
     },
     {
+      "name": "GPT-6.2 Astra・Solの料金とベンチマーク比較",
+      "genre": "article",
+      "url": "https://the-decoder.com/openai-launches-gpt-6-2-astra-and-sol-with-lower-api-prices-and-some-benchmark-gains/",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2122832984462315668"
+      ],
+      "fetched_at": "2026-12-23T08:39:44.399235+00:00",
+      "path": "articles/2026-11-17-author-gpt-6.2-astra-sol.md"
+    },
+    {
       "name": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
       "genre": "article",
       "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
@@ -37582,6 +37616,23 @@
       ],
       "fetched_at": "2026-12-22T19:30:44.179613+00:00",
       "path": "articles/2026-12-19-author-google-spannercg-ai.md"
+    },
+    {
+      "name": "Google expands access to Gemini Tasks, which can help with calls, purchases",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
+      "published": "2026-11-17",
+      "author": "Lucas Ropek",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2122832984462315668"
+      ],
+      "fetched_at": "2026-12-23T08:42:52.540106+00:00",
+      "path": "articles/2026-11-17-lucas-ropek-google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases.md"
     },
     {
       "name": "Google now allows users to bring their memories and chat history from other AI apps to Gemini",
@@ -38939,6 +38990,22 @@
       ],
       "fetched_at": "2026-12-21T18:12:36.017502+00:00",
       "path": "articles/2026-12-19-author-it-chatgpt-skydive-windows.md"
+    },
+    {
+      "name": "Ignite 2026: Microsoft AI Announces 7 New Models",
+      "genre": "article",
+      "url": "https://www.thurrott.com/a-i/microsoft-ai/343999/ignite-2026-microsoft-ai-announces-7-new-models",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2122832984462315668"
+      ],
+      "fetched_at": "2026-12-23T08:41:59.854407+00:00",
+      "path": "articles/2026-11-17-author-ignite-2026-microsoft-ai-announces-7-new-models.md"
     },
     {
       "name": "Image 2.1 Omni 90K, ComfyUIワークフロー10種の実践記録",
@@ -41450,6 +41517,24 @@
       "path": "articles/2026-11-13-author-microsoft-confirms-windows-activation-failures-after-november-updates.md"
     },
     {
+      "name": "Microsoft launches seven MAI models at Ignite 2026",
+      "genre": "article",
+      "url": "https://www.testingcatalog.com/microsoft-launches-seven-mai-models-at-ignite-2026/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・価格比は比較条件に依存する。Code 2の98％・価格40％はMicrosoftによる特定ベンチマークの集計。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2122832984462315668"
+      ],
+      "fetched_at": "2026-12-23T08:41:14.378365+00:00",
+      "path": "articles/2026-11-17-author-microsoft-launches-seven-mai-models-at-ignite-2026.md"
+    },
+    {
       "name": "Microsoft’s November 2026 Patch Tuesday addresses 1093 CVEs (CVE-2026-124194)",
       "genre": "article",
       "url": "https://www.tenable.com/blog/microsoft-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194",
@@ -41799,6 +41884,24 @@
       ],
       "fetched_at": "2026-12-21T18:20:10.522693+00:00",
       "path": "articles/2026-05-01-author-model-compression-with-exact-budget-constraints-via-riemannian-manifolds.md"
+    },
+    {
+      "name": "Model ML raises $250M to automate investment banking grunt work",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルの費用・速度・精度に関する説明は企業側の主張。比較対象や測定条件の詳細は確認できない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2122832984462315668"
+      ],
+      "fetched_at": "2026-12-23T08:47:17.555171+00:00",
+      "path": "articles/2026-11-17-author-model-ml-raises-250m-to-automate-investment-banking-grunt-work.md"
     },
     {
       "name": "MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space",
@@ -43632,6 +43735,58 @@
       "path": "articles/2026-12-19-author-perch-ai-deepseek-v4.1-flash-1214.md"
     },
     {
+      "name": "Perplexity Launches Frontier Research With 10,000+ GPUs",
+      "genre": "article",
+      "url": "https://aiweekly.co/alerts/perplexity-launches-frontier-research-with-10000-gpus",
+      "published": "2026-11-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2122832984462315668"
+      ],
+      "fetched_at": "2026-12-23T08:44:17.664734+00:00",
+      "path": "articles/2026-11-16-author-perplexity-launches-frontier-research-with-10-000-gpus.md"
+    },
+    {
+      "name": "Perplexity Launches Monitor API to Automate Web Change Detection",
+      "genre": "article",
+      "url": "https://www.unite.ai/perplexity-launches-monitor-api-to-automate-web-change-detection/",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の比較評価はPerplexityによる報告であり、独立した性能検証は確認できない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2122832984462315668"
+      ],
+      "fetched_at": "2026-12-23T08:43:29.130583+00:00",
+      "path": "articles/2026-11-16-author-perplexity-launches-monitor-api-to-automate-web-change-detection.md"
+    },
+    {
+      "name": "Perplexity hits a $1B revenue run rate, up 4x in 2026",
+      "genre": "article",
+      "url": "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事上部の公開日表示は11月17日。本文の見出し直下にはNovember 16, 2026とあり、日付表示に差がある。売上年換算額は記事が紹介するCEOの発言で、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2122832984462315668"
+      ],
+      "fetched_at": "2026-12-23T08:44:56.161203+00:00",
+      "path": "articles/2026-11-17-author-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026.md"
+    },
+    {
       "name": "Personalized Federated Diffusion for Client-Specific Distribution Estimation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.30119",
@@ -43964,6 +44119,22 @@
       ],
       "fetched_at": "2026-12-03T11:16:03.032393+00:00",
       "path": "articles/2026-05-27-author-pruning-and-distilling-mixture-of-experts-into-dense-language-models.md"
+    },
+    {
+      "name": "Put Gemini to work for you",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2122832984462315668"
+      ],
+      "fetched_at": "2026-12-23T08:42:03.930187+00:00",
+      "path": "articles/2026-11-17-author-put-gemini-to-work-for-you.md"
     },
     {
       "name": "P²-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors",
@@ -75815,6 +75986,22 @@
       ],
       "fetched_at": "2026-12-21T20:03:58.201559+00:00",
       "path": "articles/2026-12-17-author-nemochonk-mistral-nano-bench-m5u.md"
+    },
+    {
+      "name": "OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol",
+      "genre": "eval",
+      "url": "https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2122832984462315668"
+      ],
+      "fetched_at": "2026-12-23T08:40:25.470588+00:00",
+      "path": "articles/2026-11-17-author-openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6.2-ast.md"
     },
     {
       "name": "Perplexity Decider v1.3 (pplx-decider-v1.3)",
@@ -151122,6 +151309,37 @@
       "summary": "ブラシ、消しゴム、塗りつぶし、スポイト、図形、選択範囲の変形などを使ったピクセルアート編集、レイヤーとフレームによるアニメーション編集、PNG・GIF・スプライトシートへの書き出しに対応。組み込みMCPサーバーとターミナルを通じてAIエージェントが編集セッションを開始し、操作をプレビューして共有のUndo履歴に変更を確"
     },
     {
+      "name": "Malina",
+      "genre": "other",
+      "url": "https://github.com/aablinov/malina",
+      "repo": "aablinov/malina",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：実用・再現性は未確認。機能はREADMEの記述に基づく。",
+      "stars": 10,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 54870,
+      "language": "TypeScript",
+      "created": "2026-10-21",
+      "updated": "2026-11-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122842471424258496"
+      ],
+      "fetched_at": "2026-12-23T08:38:15.438556+00:00",
+      "path": "entries/other/aablinov-malina.md",
+      "summary": "作者によると、ソロ・ネットワーク協力プレイ、タワーディフェンス、レベル編集に対応。エディターには179個の配置済みパーツ、移動・回転・拡縮、Undo、Playボタンがある。"
+    },
+    {
       "name": "Pixel World Hybrid Craft",
       "genre": "other",
       "url": "https://github.com/lostheart/pixel-world-hybrid-craft",
@@ -177902,6 +178120,50 @@
       ],
       "fetched_at": "2026-12-22T21:14:43.321875+00:00",
       "path": "articles/2026-12-21-author-face-motion-v1.0-for-minimax-h3-mesh-guide-and-prompt-setup.md"
+    },
+    {
+      "name": "FastFrames-L",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/apple/FastFrames-L",
+      "model": "apple/FastFrames-L",
+      "license": "apple-amlr",
+      "downloads": 0,
+      "likes": 448,
+      "created": "2026-11-16",
+      "updated": "2026-11-20",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/_akhaliq/status/2122824565185503427"
+      ],
+      "fetched_at": "2026-12-23T08:35:24Z",
+      "path": "models/video-gen/apple-fastframes-l.md",
+      "summary": "Appleのモデルカードによると、14Bの自己回帰型・2ステップ動画拡散モデル。テキストから480p動画を生成する。公式推論ガイドは8基のB200 GPUで45ms/ステップ、1基で158ms/ステップと報告。1ステップは潜在フレーム1枚に対応し、RGBフレーム4枚を生成する。計測値はコンポーネントの時間の合計で、テキ"
+    },
+    {
+      "name": "FastFrames-S",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/apple/FastFrames-S",
+      "license": "apple-amlr",
+      "model": "apple/FastFrames-S",
+      "downloads": 0,
+      "likes": 95,
+      "created": "2026-11-16",
+      "updated": "2026-11-18",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/_akhaliq/status/2122824565185503427"
+      ],
+      "fetched_at": "2026-12-23T08:35:06Z",
+      "path": "models/video-gen/apple-fastframes-s.md",
+      "summary": "テキストから832×480、81フレーム、16 fpsの動画を生成する。Appleは自己回帰型の2ステップ拡散モデルと説明している。[公式モデルカード](https://huggingface.co/apple/FastFrames-S)"
     },
     {
       "name": "GPT-6.3 Astra＋Blender＋HappyWanで一鏡到底動画を作る手順",
