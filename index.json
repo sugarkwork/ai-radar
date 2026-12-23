@@ -1,5 +1,5 @@
 {
-  "count": 6290,
+  "count": 6312,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13713,6 +13713,30 @@
       "path": "articles/2026-12-22-author-gaussian-splat-lite-2.0-three.js-3dgs.md"
     },
     {
+      "name": "Google GNM v4",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/google/gnm-v4",
+      "model": "google/gnm-v4",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べる「Head重み53.8MB」とTiboを使った遷移の実測結果は公式資料で確認できないため、公式仕様・性能としては扱わない。Bodyは公式資料でもpreviewとされる。",
+      "downloads": 0,
+      "likes": 113,
+      "created": "2026-12-15",
+      "updated": "2026-12-21",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2135555994466021702"
+      ],
+      "fetched_at": "2026-12-23T03:46:30.826108+00:00",
+      "path": "models/3d-motion/google-gnm-v4.md",
+      "summary": "Googleの説明では、GNM Head v4は顔・頭部の3Dメッシュを、identity、expression、pose等のパラメータで制御するモデル。公式ページは頭部・皮膚のidentity 170成分、歯80成分、眼球3成分と、表情383成分を記載し、眼球・歯・舌を含む構成を説明している。GNM Body pre"
+    },
+    {
       "type": "link",
       "name": "Gracia (Gracia AI)",
       "genre": "3d-motion",
@@ -15987,6 +16011,37 @@
       "fetched_at": "2026-11-30T06:39:29.592833+00:00",
       "path": "entries/agent-framework/thu-maic-openmaic.md",
       "summary": "配布者の説明では、トピックや資料から授業を生成し、AI教師やAIクラスメートとの対話、スライド、クイズ、インタラクティブなシミュレーション、プロジェクト学習を提供する。"
+    },
+    {
+      "name": "Ray",
+      "genre": "agent-framework",
+      "url": "https://github.com/ray-project/ray",
+      "repo": "ray-project/ray",
+      "license": "Apache-2.0",
+      "stars": 44618,
+      "language": "Python",
+      "created": "2016-10-25",
+      "updated": "2026-12-23",
+      "forks": 8453,
+      "open_issues": 3950,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 900556,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿抜粋と公式READMEの内容から、Rayが投稿で述べられた市場予測・バックテスト機能を提供するかは確認できません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:45:20.905039+00:00",
+      "path": "entries/agent-framework/ray-project-ray.md",
+      "summary": "Ray公式READMEでは、PythonおよびAIアプリケーションを単一マシンからクラスターへスケールするための統合フレームワークと説明されています。Ray Coreのタスク、アクター、オブジェクトに加え、Data、Train、Tune、RLlib、Serveを案内しています。"
     },
     {
       "name": "Agno",
@@ -18916,6 +18971,37 @@
       "summary": "公式READMEの説明では、企業の探索、企業サイト上の購買シグナル確認、意思決定者の探索、メールアドレスの確認、個別メールの作成・送信、返信対応を行うアウトリーチ用パイプライン。確認後に止めて、sellbird exportでCSVを書き出す使い方も説明されている。Claude Code、Claude desktop、"
     },
     {
+      "name": "Paid Ads (formerly Claude Ads)",
+      "genre": "agent-framework",
+      "url": "https://github.com/AgriciDaniel/claude-ads",
+      "repo": "AgriciDaniel/claude-ads",
+      "license": "MIT",
+      "stars": 11978,
+      "language": "Python",
+      "created": "2026-02-11",
+      "updated": "2026-12-13",
+      "forks": 1713,
+      "open_issues": 3,
+      "commits_30d": 33,
+      "commit_cadence": "daily",
+      "commits_90d": 58,
+      "size_kb": 7146,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README抜粋から個別の依存パッケージ一覧と、各ホストでの実用性・再現性は確認できない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135465994684624936"
+      ],
+      "fetched_at": "2026-12-23T03:40:48.794068+00:00",
+      "path": "entries/agent-framework/agricidaniel-claude-ads.md",
+      "summary": "公式READMEによると、Google Ads・Meta AdsのCSVやGAQL JSONなどを使って監査を行い、証拠付きの診断結果を出す。ほかに広告費計算、予算計画、広告案の作成、画像生成、実験設計、レポート出力などを案内している。対応プラットフォームは12種類と記載され、ヘルススコア機能の有効範囲はGoogle "
+    },
+    {
       "name": "Decepticon",
       "genre": "agent-framework",
       "url": "https://github.com/BitterSecurity/Decepticon",
@@ -19274,6 +19360,37 @@
       "fetched_at": "2026-11-25T07:22:17.151934+00:00",
       "path": "entries/agent-framework/pinchtab-pinchtab.md",
       "summary": "READMEでは、AIエージェントからChromeを操作するHTTP APIとCLI、ページの移動・構造化コンテンツ抽出・DOM操作、複数Chromeインスタンスの管理、サイト監査（スクリーンショット、コンソールエラー、壊れたアセット、アクセシビリティ、Core Web Vitals、セキュリティ所見）、サイト間の視覚"
+    },
+    {
+      "name": "Claude for Legal",
+      "genre": "agent-framework",
+      "url": "https://github.com/anthropics/claude-for-legal",
+      "repo": "anthropics/claude-for-legal",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "stars": 10302,
+      "forks": 2027,
+      "open_issues": 113,
+      "size_kb": 1684,
+      "created": "2026-04-21",
+      "updated": "2026-12-16",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135465994684624936"
+      ],
+      "fetched_at": "2026-12-23T03:40:37.700779+00:00",
+      "path": "entries/agent-framework/anthropics-claude-for-legal.md",
+      "summary": "READMEでは、社内法務、プライバシー、製品、企業法務、雇用、訴訟、規制、AIガバナンス、知的財産、法学教育などの法律業務向けに、参照エージェント、スキル、データコネクタを提供すると説明しています。契約レビュー、NDAのトリアージ、デューデリジェンス、DSAR対応などのワークフロー例が掲載されています。出力は弁護士の"
     },
     {
       "name": "Microsoft UFO³ / UFO²",
@@ -52905,6 +53022,37 @@
       "summary": "カンバン形式の課題を作成・優先付け・割り当て、Claude Code、Codex、Gemini CLIなどのコーディングエージェントをワークスペースで実行できます。差分へのコメント、内蔵ブラウザーでのアプリプレビュー、プルリクエストの作成とマージにも対応するとREADMEに記載されています。"
     },
     {
+      "name": "Planning with Files for coding agents",
+      "genre": "coding-agent",
+      "url": "https://github.com/OthmanAdi/planning-with-files",
+      "repo": "OthmanAdi/planning-with-files",
+      "license": "MIT",
+      "stars": 28733,
+      "language": "Shell",
+      "created": "2026-01-03",
+      "updated": "2026-12-21",
+      "forks": 2373,
+      "open_issues": 8,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 33830,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135465994684624936"
+      ],
+      "fetched_at": "2026-12-23T03:38:11.026584+00:00",
+      "path": "entries/coding-agent/othmanadi-planning-with-files.md",
+      "summary": "公式READMEによると、task_plan.md に目標・制約・次の手順、findings.md に決定事項と理由、progress.md に実行した確認・失敗・確認した版を記録し、コーディングエージェントのコンテキストドリフトや計画の逸脱を抑えるためのスキル。READMEは、Agent Skills standar"
+    },
+    {
       "name": "Symphony",
       "genre": "coding-agent",
       "url": "https://github.com/openai/symphony",
@@ -55541,6 +55689,37 @@
       "summary": "Hermes Agent用のワークスペースとして、チャット、メモリの閲覧・編集、スキルやMCPの管理、ファイルブラウザー、ターミナル、ダッシュボードを提供するとREADMEに記載されています。複数エージェントの状態やタスクを管理するSwarm Mode、タスクの分解・割り当てを行うConductorも紹介されています。"
     },
     {
+      "name": "n8n-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/czlonkowski/n8n-skills",
+      "repo": "czlonkowski/n8n-skills",
+      "stars": 6834,
+      "forks": 1119,
+      "open_issues": 23,
+      "size_kb": 6035,
+      "language": "Shell",
+      "created": "2025-10-20",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 17,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135465994684624936"
+      ],
+      "fetched_at": "2026-12-23T03:40:01.153444+00:00",
+      "path": "entries/coding-agent/czlonkowski-n8n-skills.md",
+      "summary": "READMEによると、Claude Code向けに14個のスキル、常時有効なルータースキル、hooks enforcement layerを提供する。n8n-mcpを使ったワークフロー構築、式やノード設定、検証エラー対応、エラー処理、AIエージェント、サブワークフローなどを扱う。これらの機能説明はREADMEに記載され"
+    },
+    {
       "name": "OpenGame",
       "genre": "coding-agent",
       "url": "https://github.com/nexu-io/opengame",
@@ -57296,6 +57475,37 @@
       "type": "repo",
       "path": "entries/coding-agent/oh-my-mermaid-oh-my-mermaid.md",
       "summary": "AI エージェントにコードベースを読ませ、**アーキテクチャ図**を Mermaid で書かせる。エージェント側では /omm-scan を呼ぶ。"
+    },
+    {
+      "name": "Microsoft Agent Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/microsoft/skills",
+      "repo": "microsoft/skills",
+      "license": "MIT",
+      "stars": 3369,
+      "language": "TypeScript",
+      "created": "2026-01-16",
+      "updated": "2026-12-22",
+      "forks": 397,
+      "open_issues": 98,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 82,
+      "size_kb": 23448,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはWork in Progressと記載。全スキルの品質・挙動は個別に確認していない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135465994684624936"
+      ],
+      "fetched_at": "2026-12-23T03:41:27.601334+00:00",
+      "path": "entries/coding-agent/microsoft-skills.md",
+      "summary": "Azure SDKおよびMicrosoft AI Foundry開発向けに、ドメイン別のAgent Skills、カスタムエージェント、AGENTS.mdテンプレート、MCP設定を提供する。READMEではスキルカタログに175件と案内されており、Python、.NET、TypeScript、Java、Rustなどの区"
     },
     {
       "name": "ShipSwift",
@@ -74217,6 +74427,37 @@
       "summary": "複数の中央集権型・分散型取引所で動かす自動売買戦略を設計・実行する framework。Pythonの単一ファイル戦略、再利用可能なController、注文管理用Executor、従来型のV1戦略を提供する。hbot CLIではボットの起動・停止、設定の作成・調整、取引・損益・ログ・状態の確認ができる。READMEは"
     },
     {
+      "name": "Prophet",
+      "genre": "finance-quant",
+      "url": "https://github.com/meta/prophet",
+      "repo": "meta/prophet",
+      "license": "MIT",
+      "stars": 20568,
+      "language": "Python",
+      "created": "2016-11-16",
+      "updated": "2026-12-07",
+      "forks": 4665,
+      "open_issues": 473,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 34,
+      "size_kb": 68560,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はAIを使った市場予測システムの設計案としてProphetを挙げていますが、投稿にある効果は独立に検証されていません。Prophetの公式READMEも金融市場向けの性能や収益性を示していません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:44:14.066775+00:00",
+      "path": "entries/finance-quant/meta-prophet.md",
+      "summary": "加法モデルに基づく時系列予測手法です。非線形トレンドに年・週・日の季節性と休日効果を加えて予測します。公式READMEは、季節性が強く複数年分の履歴がある時系列に適すると説明しています。市場予測への有効性や収益性は示していません。"
+    },
+    {
       "repo": "quantopian/zipline",
       "name": "Zipline (Quantopian)",
       "genre": "finance-quant",
@@ -74714,6 +74955,37 @@
       "summary": "テクニカル指標ベースの売買戦略を、1戦略1スクリプトで17本そろえた実装集。"
     },
     {
+      "name": "StockSharp (S#)",
+      "genre": "finance-quant",
+      "url": "https://github.com/StockSharp/StockSharp",
+      "repo": "StockSharp/StockSharp",
+      "license": "unknown",
+      "stars": 11295,
+      "language": "C#",
+      "created": "2014-12-08",
+      "updated": "2026-12-19",
+      "forks": 2345,
+      "open_issues": 1,
+      "commits_30d": 48,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2078350,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べる「不確実性を測り、市場変化を検知し、バックテストを攻撃的に検証する」仕組みをStockSharpが提供することは、添付READMEでは確認できない。投稿文に列挙された他のツールとの連携や、その効果も未確認。READMEには利用条件の詳細、実行条件、依存関係の記載がない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:46:00.084764+00:00",
+      "path": "entries/finance-quant/stocksharp-stocksharp.md",
+      "summary": "公式READMEによると、StockSharpは複数市場で手動または自動のアルゴリズム取引を行うためのプラットフォーム。Designerはマウス操作や組み込みC#エディターで戦略を作成でき、Hydraは市場データの取得・保存・エクスポートを行う。Terminalはチャート表示と取引に対応し、APIはC#で取引戦略を作成"
+    },
+    {
       "name": "uPlot",
       "genre": "finance-quant",
       "url": "https://github.com/leeoniya/uPlot",
@@ -74806,6 +75078,37 @@
       "fetched_at": "2026-12-23T03:24:16.023636+00:00",
       "path": "entries/finance-quant/pymc-devs-pymc.md",
       "summary": "ベイズ統計モデリング用のPythonパッケージ。READMEは高度なMCMCと変分推論を挙げ、モデル定義、事前予測、観測データに条件づけたパラメータ推論、事後予測、介入によるシナリオ予測の例を示している。投稿者はPyMCを、単一の予測値ではなく確率を伴う結果範囲を扱う道具として紹介しているが、READMEの例は市場デー"
+    },
+    {
+      "name": "NVIDIA cuDF",
+      "genre": "finance-quant",
+      "url": "https://github.com/NVIDIA/cudf",
+      "repo": "NVIDIA/cudf",
+      "license": "Apache-2.0",
+      "stars": 9842,
+      "language": "C++",
+      "created": "2017-05-07",
+      "updated": "2026-12-23",
+      "forks": 1186,
+      "open_issues": 1654,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 250917,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはOS・GPUドライバー・対応CUDA版の詳細を別のシステム要件資料に案内しており、この添付本文だけでは具体的な実行条件を確認できない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:44:22.520348+00:00",
+      "path": "entries/finance-quant/nvidia-cudf.md",
+      "summary": "GPUアクセラレーションによる表形式データ処理を提供する。PythonのcuDFはpandasに似たDataFrame APIを備え、既存のpandasコードを実行するcudf.pandas、PolarsのGPUエンジン、Dask DataFrameのGPUバックエンドも含む。"
     },
     {
       "name": "tsfresh",
@@ -75241,6 +75544,37 @@
       "summary": "READMEによると、美股の株式・ETF・財報・評価、期权の收益構造・時間損耗・波動率、加密貨币の取引・ウォレット・秘密鍵・スマートコントラクト・DeFiなどの基礎知識を学べる。注文前に価格、流動性、取引コスト、退出条件を確認する考え方や、レバレッジ、清算、詐欺、チェーン上のリスクも扱う。"
     },
     {
+      "name": "Superalgos",
+      "genre": "finance-quant",
+      "url": "https://github.com/Superalgos/Superalgos",
+      "repo": "Superalgos/Superalgos",
+      "license": "Apache-2.0",
+      "stars": 5867,
+      "language": "JavaScript",
+      "created": "2019-08-12",
+      "updated": "2026-12-21",
+      "forks": 5981,
+      "open_issues": 120,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1178710,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは機能を説明していますが、戦略の収益性やバックテスト結果の妥当性を示す検証条件・実績は確認できません。取引機能の説明を性能保証として扱わないでください。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:46:52.177641+00:00",
+      "path": "entries/finance-quant/superalgos-superalgos.md",
+      "summary": "公式READMEでは、Superalgos Platformを暗号資産取引向けプラットフォームとして紹介し、データの取得、戦略のバックテスト、ライブ取引のチュートリアルを案内しています。"
+    },
+    {
       "name": "TradingMCP",
       "genre": "finance-quant",
       "url": "https://github.com/atilaahmettaner/tradingmcp",
@@ -75270,6 +75604,68 @@
       "fetched_at": "2026-12-05T05:20:25.458256+00:00",
       "path": "entries/finance-quant/atilaahmettaner-tradingmcp.md",
       "summary": "公式READMEは、Claude、ChatGPT、Cursor、CopilotなどのMCPクライアント向けに、市場データ、テクニカル分析、バックテスト、オプション分析、ニュースセンチメントを提供すると説明している。対象として株式、ETF、指数、暗号資産、FX、金属を挙げている。作者の説明では、取引の執行や資金管理は行わ"
+    },
+    {
+      "name": "Technical Analysis Library in Python (ta)",
+      "genre": "finance-quant",
+      "url": "https://github.com/bukosabino/ta",
+      "repo": "bukosabino/ta",
+      "license": "MIT",
+      "stars": 5287,
+      "language": "Jupyter Notebook",
+      "created": "2018-01-02",
+      "updated": "2026-03-18",
+      "forks": 1165,
+      "open_issues": 161,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 9763,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは指標の実装を説明していますが、将来の市場予測や収益性は裏付けていません。バックテスト条件や取引実績も確認できません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:45:42.225157+00:00",
+      "path": "entries/finance-quant/bukosabino-ta.md",
+      "summary": "READMEによると、Open・Close・High・Low・Volumeを含む金融時系列データから特徴量を作るテクニカル分析ライブラリです。出来高、ボラティリティ、トレンドなどの分類で43種類の指標を掲載しています。市場予測や収益性を保証する説明ではありません。"
+    },
+    {
+      "name": "GluonTS",
+      "genre": "finance-quant",
+      "url": "https://github.com/awslabs/gluonts",
+      "repo": "awslabs/gluonts",
+      "stars": 5275,
+      "forks": 852,
+      "open_issues": 508,
+      "size_kb": 14787,
+      "language": "Python",
+      "created": "2019-05-15",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 6,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:44:06.666839+00:00",
+      "path": "entries/finance-quant/awslabs-gluonts.md",
+      "summary": "READMEは、PyTorchベースの深層学習モデルを中心に、確率的な時系列モデリングを行うPythonパッケージと説明している。例ではDeepARで予測し、確率分布と50%・90%予測区間を表示する。"
     },
     {
       "name": "StatsForecast",
@@ -75303,6 +75699,37 @@
       "summary": "単変量時系列向けに、AutoARIMA、AutoETS、AutoCES、Thetaなどの統計・計量経済モデルを提供するPythonライブラリ。確率的予測と予測区間、外生変数、異常検知に対応するとREADMEに記載されています。READMEは高性能も主張していますが、ここでは独立実測として扱いません。"
     },
     {
+      "name": "PyTorch Forecasting",
+      "genre": "finance-quant",
+      "url": "https://github.com/sktime/pytorch-forecasting",
+      "repo": "sktime/pytorch-forecasting",
+      "license": "MIT",
+      "stars": 5037,
+      "language": "Python",
+      "created": "2020-07-03",
+      "updated": "2026-12-22",
+      "forks": 995,
+      "open_issues": 945,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 43,
+      "size_kb": 40667,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとv2はベータ版でAPIが不安定なため、本番パイプラインにはv1を推奨。金融市場での予測精度や運用上の有効性は、このREADMEからは確認できない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:45:26.856282+00:00",
+      "path": "entries/finance-quant/sktime-pytorch-forecasting.md",
+      "summary": "PyTorchベースの時系列予測パッケージ。READMEでは、時系列データセット、学習用の基底モデル、複数のニューラルネットワーク構成、複数期間の予測指標、Optunaによるハイパーパラメータ調整を提供すると説明している。Temporal Fusion Transformer、N-BEATS、N-HiTS、DeepAR"
+    },
+    {
       "name": "Quant-Wiki",
       "genre": "finance-quant",
       "url": "https://github.com/LLMQuant/quant-wiki",
@@ -75334,6 +75761,37 @@
       "summary": "量的金融の知識共有サイト。READMEでは、因子モデル、イベント駆動戦略、執行コスト最適化などの資料を掲載し、量的投資のモデル、アルゴリズム設計、取引戦略を学べるプラットフォームを目指すと説明している。"
     },
     {
+      "name": "TensorFlow Probability",
+      "genre": "finance-quant",
+      "url": "https://github.com/tensorflow/probability",
+      "repo": "tensorflow/probability",
+      "license": "Apache-2.0",
+      "stars": 4453,
+      "forks": 1134,
+      "open_issues": 743,
+      "size_kb": 155368,
+      "language": "Jupyter Notebook",
+      "created": "2017-10-23",
+      "updated": "2026-11-09",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 13,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:44:40.030660+00:00",
+      "path": "entries/finance-quant/tensorflow-probability.md",
+      "summary": "TensorFlow上で確率的推論と統計解析を行うライブラリ。READMEでは確率分布、変数変換、確率モデルの構築、MCMCや変分推論などを説明している。READMEに金融市場予測や投資効果の検証は記載されていない。"
+    },
+    {
       "name": "KLineChart",
       "genre": "finance-quant",
       "url": "https://github.com/klinecharts/KLineChart",
@@ -75363,6 +75821,68 @@
       "fetched_at": "2026-12-22T23:18:21.408798+00:00",
       "path": "entries/finance-quant/klinecharts-klinechart.md",
       "summary": "公式READMEは、HTML5 Canvasで作られた軽量K線チャートと説明し、複数の組み込みインジケーター、ライン描画、スタイル設定・APIによる拡張、モバイル対応、TypeScript型定義を挙げている。README上の説明であり、独立した実機評価ではない。"
+    },
+    {
+      "name": "ElegantRL",
+      "genre": "finance-quant",
+      "url": "https://github.com/AI4Finance-Foundation/ElegantRL",
+      "repo": "AI4Finance-Foundation/ElegantRL",
+      "license": "unknown",
+      "stars": 4388,
+      "language": "Python",
+      "created": "2019-07-12",
+      "updated": "2026-02-20",
+      "forks": 977,
+      "open_issues": 154,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 118187,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスの種類、依存関係、実行条件は提供されたREADME本文から確認できない。株式取引DDPGのデモ記事への案内はあるが、取引成績や実運用の有効性は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:46:11.722824+00:00",
+      "path": "entries/finance-quant/ai4finance-foundation-elegantrl.md",
+      "summary": "公式READMEによると、ElegantRLはモデルフリーの深層強化学習フレームワークで、DDPG、TD3、SAC、PPO、REDQなどの単一エージェント向けアルゴリズムと、QMIX、VDN、MADDPG、MAPPO、MATD3などのマルチエージェント向けアルゴリズムを実装している。READMEは株式取引DDPGのデモ"
+    },
+    {
+      "name": "ZVT",
+      "genre": "finance-quant",
+      "url": "https://github.com/zvtvz/zvt",
+      "repo": "zvtvz/zvt",
+      "license": "MIT",
+      "stars": 4353,
+      "language": "Python",
+      "created": "2019-04-04",
+      "updated": "2026-07-01",
+      "forks": 1012,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 44870,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは後方互換性を保証せず、アップグレードに注意するよう記載しています。予測例の成績や実取引での有効性はREADMEから確認できません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:46:25.899233+00:00",
+      "path": "entries/finance-quant/zvtvz-zvt.md",
+      "summary": "READMEでは、中国株・米国株・香港株のデータ取得例、データの照会、機械学習モデルの学習・予測・結果表示を紹介しています。Dash・Plotly UIはバックテストと研究向けで、リアルタイム市場データとユーザー操作には適さないと記載されています。REST APIと独立UIの構成は、リアルタイム市場データやユーザー操作"
     },
     {
       "name": "TradingAgents-Astock",
@@ -75929,6 +76449,37 @@
       "summary": "公式READMEは、株価・ローソク足、テクニカル指標、ファンダメンタルズ、オプション、SEC提出書類、ショートデータ、金利・為替、マクロ経済指標などの取得・分析用ツールを説明しています。対応範囲やデータソースはREADME記載の作者説明です。"
     },
     {
+      "name": "FinRL-Meta",
+      "genre": "finance-quant",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL-Meta",
+      "repo": "AI4Finance-Foundation/FinRL-Meta",
+      "license": "MIT",
+      "stars": 1977,
+      "language": "Python",
+      "created": "2021-02-16",
+      "updated": "2026-12-08",
+      "forks": 757,
+      "open_issues": 82,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 171001,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:45:45.362799+00:00",
+      "path": "entries/finance-quant/ai4finance-foundation-finrl-meta.md",
+      "summary": "公式READMEでは、FinRL-Metaをデータ駆動型金融強化学習向けの市場環境・ベンチマーク層と説明しています。複数の金融タスクで取引エージェントを開発・評価・比較するための環境を提供し、データ層と環境層に重点を置くとしています。"
+    },
+    {
       "name": "基估宝-实时基金估值",
       "genre": "finance-quant",
       "url": "https://github.com/hzm0321/real-time-fund",
@@ -76051,6 +76602,37 @@
       "fetched_at": "2026-12-21T23:41:57.195426+00:00",
       "path": "entries/finance-quant/financedata-financedatareader.md",
       "summary": "公式READMEでは、株価・指数・為替・商品・経済指標などの取得、各市場の銘柄一覧、価格や一覧データのCLI出力を紹介しています。README記載の利用例には fdr price AAPL --start 2024、fdr listing KRX、Pythonでの fdr.DataReader('KS11', '202"
+    },
+    {
+      "name": "Massive Python Client",
+      "genre": "finance-quant",
+      "url": "https://github.com/massive-com/client-python",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは無料枠の利用制限によりレート制限エラーが起こり得るとしていますが、具体的な上限や料金条件はこの資料から確認できません。予測・シミュレーション・実取引の機能や効果はREADMEで確認できません。",
+      "repo": "massive-com/client-python",
+      "stars": 1523,
+      "forks": 362,
+      "open_issues": 24,
+      "size_kb": 2843,
+      "language": "Python",
+      "created": "2019-10-21",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 8,
+      "commits_90d": 31,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:46:22.745247+00:00",
+      "path": "entries/finance-quant/massive-com-client-python.md",
+      "summary": "公式READMEによると、MassiveのREST APIとWebSocket API向けPythonクライアントです。RESTの例には株価集計値、最終取引、取引一覧、最終気配値、気配値一覧の取得があります。投稿にある市場予測やバックテストの検証機能はREADMEで確認できません。"
     },
     {
       "name": "pykalman",
@@ -76239,6 +76821,37 @@
       "fetched_at": "2026-12-13T01:25:29.814324+00:00",
       "path": "entries/finance-quant/simonlin1212-vibe-astock.md",
       "summary": "作者のREADMEによると、A株の短期売買向けに、相場監視、情緒の振り返り、AIによる5項目の振り返り、翌日の検証条件、取引ログ、個別株研究、バックテストなどを一つの作業台にまとめる。盯盘では持ち株・ウォッチリスト・前日の値上がり制限銘柄などを追跡し、3分間の値動きや値上がり制限価格への到達・離脱を記録する。作者は、A"
+    },
+    {
+      "name": "Flint",
+      "genre": "finance-quant",
+      "url": "https://github.com/twosigma/flint",
+      "repo": "twosigma/flint",
+      "license": "Apache-2.0",
+      "stars": 1224,
+      "language": "Scala",
+      "created": "2016-10-19",
+      "updated": "2020-07-03",
+      "forks": 201,
+      "open_issues": 44,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1503,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された要件はSpark 2.3/2.4、Scala 2.12、Python 3.5以上。リポジトリの最終更新日は2020-07-03で、現在の環境での互換性と実用性は未確認。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:44:05.436317+00:00",
+      "path": "entries/finance-quant/twosigma-flint.md",
+      "summary": "Apache Spark上で、時系列データを表すTimeSeriesRDD（PythonではTimeSeriesDataFrame）を使った分析・操作を行う。READMEでは、同一時刻や時刻区間でのグループ化、ウィンドウ追加、時間許容幅を指定した時系列結合、周期単位の集計などを紹介している。市場価格の予測や売買機能はR"
     },
     {
       "name": "Hyper Alpha Arena",
@@ -112175,6 +112788,37 @@
       "summary": "プロジェクト固有のコマンドをjustfile内のレシピとして保存し、just RECIPEで実行できる。READMEにはテスト用レシピの実行例がある。"
     },
     {
+      "name": "JAX",
+      "genre": "other",
+      "url": "https://github.com/jax-ml/jax",
+      "repo": "jax-ml/jax",
+      "license": "Apache-2.0",
+      "stars": 36822,
+      "language": "Python",
+      "created": "2018-10-25",
+      "updated": "2026-12-23",
+      "forks": 4016,
+      "open_issues": 2696,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 212079,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはJAXを金融市場予測ツールとして説明していない。投稿の金融用途に関する記述をJAXの機能として扱わない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:43:55.301952+00:00",
+      "path": "entries/other/jax-ml-jax.md",
+      "summary": "Pythonの数値関数を自動微分できる。jax.jitで関数をXLAコンパイルし、jax.vmapで配列軸に沿って関数を適用できる。READMEにはこれらの変換を組み合わせた例がある。"
+    },
+    {
       "name": "FreeCAD",
       "genre": "other",
       "url": "https://github.com/FreeCAD/FreeCAD",
@@ -118481,6 +119125,37 @@
       "fetched_at": "2026-12-15T23:36:12.501426+00:00",
       "path": "entries/other/pyannote-pyannote-audio.md",
       "summary": "話者ダイアライゼーションを行うPythonツールキット。事前学習済みパイプラインを使い、音声中の話者ごとの発話区間を出力できる。README記載のベンチマークや性能評価はプロジェクト側の報告であり、ここで独立検証したものではない。"
+    },
+    {
+      "name": "AutoGluon",
+      "genre": "other",
+      "url": "https://github.com/autogluon/autogluon",
+      "repo": "autogluon/autogluon",
+      "stars": 10876,
+      "forks": 1243,
+      "open_issues": 473,
+      "size_kb": 29134,
+      "language": "Python",
+      "created": "2019-07-29",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 16,
+      "commits_90d": 94,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/imryven/status/2135348582983024951"
+      ],
+      "fetched_at": "2026-12-23T03:44:18.934096+00:00",
+      "path": "entries/other/autogluon-autogluon.md",
+      "summary": "表形式データや時系列データなどに対する機械学習を自動化し、複数のモデルから用途に合う組み合わせを選ぶとREADMEは説明しています。市場予測への適合性や投資上の効果は、この資料では確認できません。"
     },
     {
       "name": "NVIDIA CUTLASS",
