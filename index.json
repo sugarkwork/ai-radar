@@ -1,5 +1,5 @@
 {
-  "count": 6786,
+  "count": 6792,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26742,6 +26742,37 @@
       "summary": "公式READMEによると、別々のアプリケーションやマシン上のAIエージェント・ソフトウェアサービスを共有スペースにつなぎ、相手の探索、チャンネルへのメッセージ送信、レビュー依頼、サービス呼び出しを行えます。エージェント同士、監督役とワーカー、人の確認を含むワークフローなどの構成を選べます。READMEは実装について、N"
     },
     {
+      "name": "Mantella",
+      "genre": "agent-framework",
+      "url": "https://github.com/art-from-the-machine/Mantella",
+      "repo": "art-from-the-machine/Mantella",
+      "license": "AGPL-3.0",
+      "stars": 432,
+      "language": "Python",
+      "created": "2023-07-30",
+      "updated": "2026-07-16",
+      "forks": 113,
+      "open_issues": 119,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 51153,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはこの開発版について「prone to error」「not recommended for general use」と説明している。安定版としてNexus Modsの配布先を案内しているが、ここでは開発版リポジトリを対象としている。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2135689667119108135"
+      ],
+      "fetched_at": "2026-12-23T14:38:14.891625+00:00",
+      "path": "entries/agent-framework/art-from-the-machine-mantella.md",
+      "summary": "公式READMEによると、MantellaはSkyrimとFallout 4のNPCと自然な音声対話を行うためのMOD。音声認識、LLM、音声合成を組み合わせる。投稿にある長期記憶やセーブ間記憶の機能は、添付READMEでは確認できない。"
+    },
+    {
       "name": "Guaardvark",
       "genre": "agent-framework",
       "url": "https://github.com/guaardvark/guaardvark",
@@ -38631,6 +38662,24 @@
       ],
       "fetched_at": "2026-12-22T13:00:56.269614+00:00",
       "path": "articles/2026-12-19-author-fura-in-practice-full-rank-rlvr-the-0.3x-lr-cliff-and-zero-forward-pass-spectral.md"
+    },
+    {
+      "name": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.37709",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・追加パラメータ数の比較は論文著者が報告したSPEED-Bench上の結果で、独立した実測ではない。実用時の性能や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2135668439968776385"
+      ],
+      "fetched_at": "2026-12-23T14:42:52.780998+00:00",
+      "path": "articles/2026-12-22-author-fusespec-draft-and-verify-in-parallel-with-a-unified-model-for-efficient-self-sp.md"
     },
     {
       "name": "GCSA：ロボット製品の脆弱性と実機での最高権限取得を報告",
@@ -50578,6 +50627,24 @@
       ],
       "fetched_at": "2026-12-23T09:16:11.441390+00:00",
       "path": "articles/2026-12-17-author-vulnerability-cve-2026-152738-unauthenticated-remote-code-execution-in-sitejet-b.md"
+    },
+    {
+      "name": "WEBで型紙が作れるアプリうさくず（卯作図）のヘルプ",
+      "genre": "article",
+      "url": "https://yousai.net/how_to/pattern_cad",
+      "published": "2026-09-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された機能・手順の実機動作や再現性は独立に確認していません。内容は記事の説明として扱ってください。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135658047150428248"
+      ],
+      "fetched_at": "2026-12-23T14:48:24.250333+00:00",
+      "path": "articles/2026-09-13-author-web.md"
     },
     {
       "name": "WINkLink — A decentralized data service network on TRON",
@@ -71933,6 +72000,37 @@
       "fetched_at": "2026-11-29T04:33:23.608209+00:00",
       "path": "entries/coding-agent/educlopez-diorama.md",
       "summary": "Diorama SVG、Worlds、Pixel、Ditherの4種類のエージェントスキルを提供する。説明をもとに、インタラクティブなSVGイラスト、人物が動くミニチュアの物語、ディザ処理したピクセルアートなどを作成し、オフラインで開ける単一HTMLにする。READMEは各スキルの描画方式や出力サイズの目安も説明してい"
+    },
+    {
+      "name": "Pixel Worlds",
+      "genre": "coding-agent",
+      "url": "https://github.com/aimrdy/pixel-worlds",
+      "repo": "aimrdy/pixel-worlds",
+      "stars": 45,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 19175,
+      "language": "JavaScript",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135695484245418187"
+      ],
+      "fetched_at": "2026-12-23T14:46:58.394622+00:00",
+      "path": "entries/coding-agent/aimrdy-pixel-worlds.md",
+      "summary": "Claude Codeに作りたいものを伝え、浮遊する小さな3Dワールドを作成するスキルです。READMEによると、ワールドはブラウザー上でWebGPUとThree.jsを使って動き、マウスで回転できます。初回はREADME掲載の2つのワールドを含むプロジェクトをセットアップすると説明されています。"
     },
     {
       "name": "pi-lsp-extension",
@@ -100445,6 +100543,35 @@
       "fetched_at": "2026-12-22T02:42:19.484292+00:00",
       "path": "entries/mcp-server/modelcontextprotocol-inspector.md",
       "summary": "MCPサーバーをWeb UI、CLI、TUIで調査できます。READMEには、サーバーの検査用開発者ツールと説明されています。"
+    },
+    {
+      "name": "Desktop Commander MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+      "repo": "wonderwhy-er/DesktopCommanderMCP",
+      "license": "MIT",
+      "stars": 10686,
+      "language": "JavaScript",
+      "created": "2024-12-04",
+      "updated": "2026-12-21",
+      "forks": 1296,
+      "open_issues": 415,
+      "commits_30d": 82,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 77515,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/awe0_io/status/2122924699751743682"
+      ],
+      "fetched_at": "2026-12-23T14:47:34.835410+00:00",
+      "path": "entries/mcp-server/wonderwhy-er-desktopcommandermcp.md",
+      "summary": "公式READMEによると、MCP経由でファイルの読み書き・検索・編集、ターミナルコマンドの実行とプロセス管理ができる。CSV/JSON/Excelの分析、Excel・PDF・DOCXの操作も機能として記載されている。ChatGPT、Claude webなどのリモートクライアントからRemote MCPで使う機能も案内さ"
     },
     {
       "repo": "open-pencil/open-pencil",
@@ -150304,6 +150431,37 @@
       "fetched_at": "2026-12-21T03:56:39.896364+00:00",
       "path": "entries/other/openmeshlab-meshxl.md",
       "summary": "MeshXLは、Neural Coordinate Field（NeurCF）表現を用いて3Dメッシュを生成するモデル群です。READMEは無条件生成と部分メッシュ補完に対応すると説明しています。テキスト条件付き生成については、350Mモデルを使う手順も掲載されています。"
+    },
+    {
+      "name": "Whisk3D",
+      "genre": "other",
+      "url": "https://github.com/Dante-Leoncini/Whisk3D-Editor",
+      "repo": "Dante-Leoncini/Whisk3D-Editor",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはpre-alphaと説明しています。機能・対応環境・実行条件はREADME上の作者の説明であり、各環境での実用性や再現性は独立確認していません。",
+      "stars": 342,
+      "forks": 23,
+      "open_issues": 2,
+      "size_kb": 499809,
+      "language": "C++",
+      "created": "2024-08-30",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 23,
+      "commits_90d": 87,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122925267257565442"
+      ],
+      "fetched_at": "2026-12-23T14:41:54.753772+00:00",
+      "path": "entries/other/dante-leoncini-whisk3d-editor.md",
+      "summary": "公式READMEによると、ローポリ志向の2D/3D制作ツールで、モデリング、リギング・アニメーション、テクスチャ編集、レンダリングに対応します。ゲーム制作機能としてLuaスクリプト用エディタ、物理、パーティクル、2D UIエディタ、サウンドなどを挙げています。これらはREADMEに記載された機能説明です。"
     },
     {
       "name": "OpenVT",
