@@ -1,5 +1,5 @@
 {
-  "count": 6819,
+  "count": 6824,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10647,6 +10647,35 @@
       "fetched_at": "2026-12-22T08:49:23.178570+00:00",
       "path": "entries/3d-motion/fanhhh1103-nano-banana-3-live2d-rig.md",
       "summary": "READMEによると、25個の透明RGBAパーツを使うWebGL2の変形メッシュビューアで、2.5Dの顔向き表現、視線追跡、レイヤー分離表示、表情7種、モーション6種を備える。髪、耳、尾などにスプリング物理を適用すると説明されている。これらはREADME上の機能説明。"
+    },
+    {
+      "name": "Caldera",
+      "genre": "3d-motion",
+      "url": "https://github.com/gokayfem/caldera",
+      "repo": "gokayfem/caldera",
+      "license": "MIT",
+      "stars": 117,
+      "language": "GLSL",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 62566,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135600689065996403"
+      ],
+      "fetched_at": "2026-12-23T17:46:00.571439+00:00",
+      "path": "entries/3d-motion/gokayfem-caldera.md",
+      "summary": "READMEによると、単一画像から24種類の再利用可能な表面マテリアルを作成し、各マテリアルにBaseColor、Normal、Height、Roughness、Metallic、AOの6種のマップを用意する。オフラインHTMLビューアではシーン・素材一覧の閲覧や、ライト、凹凸、roughnessの調整ができる。Ble"
     },
     {
       "name": "Blender GameRig",
@@ -23999,6 +24028,37 @@
       "last_release_at": "",
       "path": "entries/agent-framework/langchain-ai-social-media-agent.md",
       "summary": "generate_post グラフに URL を渡すと、FireCrawl で本文を取得 → 自社コンテキストとの関連性を判定 → X 用と LinkedIn 用の投稿文を別々に生成する"
+    },
+    {
+      "name": "Omega",
+      "genre": "agent-framework",
+      "url": "https://github.com/future-agi/omega",
+      "repo": "future-agi/omega",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとWindows対応は部分的で、CIはサブエージェントのテストのみ（マージを止めない）。掲載デモはモデルをスクリプト上の代役で再現しており、実際のモデルを使った動作例ではない。投稿の機能説明を独立した実測結果とは扱わない。",
+      "stars": 2956,
+      "forks": 105,
+      "open_issues": 85,
+      "size_kb": 181654,
+      "language": "TypeScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-23",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135630957202006101"
+      ],
+      "fetched_at": "2026-12-23T17:44:05.532232+00:00",
+      "path": "entries/agent-framework/future-agi-omega.md",
+      "summary": "公式READMEは、目標を与えたエージェントが作業を計画し、専門エージェントへ委任し、スケジュールやイベントに応じて動作し、クラッシュ後も継続できる長時間稼働のチーム向けフレームワークと説明している。自己改善は「verified outcomes」に基づくものとして説明されている。READMEの説明であり、ここでは独立"
     },
     {
       "name": "ClawPanel",
@@ -42631,6 +42691,22 @@
       ],
       "fetched_at": "2026-12-08T06:40:40.525498+00:00",
       "path": "articles/2026-09-29-author-leapquant-efficient-linear-attention-with-accurate-recurrent-state-quantization.md"
+    },
+    {
+      "name": "Learn to think with AI: Stanford opens lectures from its new AI course to everyone, for free",
+      "genre": "article",
+      "url": "https://engineering.stanford.edu/news/learn-think-ai-stanford-opens-lectures-its-new-ai-course-everyone-free",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2135627716208865777"
+      ],
+      "fetched_at": "2026-12-23T17:44:26.893626+00:00",
+      "path": "articles/2026-12-16-author-learn-to-think-with-ai-stanford-opens-lectures-from-its-new-ai-course-to-everyon.md"
     },
     {
       "name": "LibVNCServer の Tight エンコーダーにおけるヒープ破壊",
@@ -65884,6 +65960,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/minimax-ai-mcode-stack.md",
       "summary": "MiniMax Codeチームの開発ワークフローとスキルを提供する。内容には、作業のサブエージェント分割、コンテキストやツールの監査、長時間セッション・コマンドの管理、コードレビュー、評価実験、エージェントへの作業依頼とレビューなどがある。READMEでは、スキルは共通のSKILL.md形式で、対応する他のエージェント"
+    },
+    {
+      "name": "agent-sim",
+      "genre": "coding-agent",
+      "url": "https://github.com/Developing-Gamer/agent-sim",
+      "repo": "Developing-Gamer/agent-sim",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「Status: early」とし、粗い部分があると説明している。紹介されている機能や性能の独立した動作確認は未実施。",
+      "stars": 740,
+      "forks": 68,
+      "open_issues": 0,
+      "size_kb": 6024,
+      "language": "Rust",
+      "created": "2026-11-21",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2135689109255696804"
+      ],
+      "fetched_at": "2026-12-23T17:42:01.234985+00:00",
+      "path": "entries/coding-agent/developing-gamer-agent-sim.md",
+      "summary": "READMEによると、x86Simが動かすLinux上のiOSシミュレーターを、CLIまたはMCPサーバー経由で操作できる。画面をテキストとして読み取り、タップ、入力、スクロール、アプリ起動、.ipaのインストールなどを行う手順が掲載されている。ブラウザーで画面を表示する機能や、複数操作をまとめるbatchも説明されて"
     },
     {
       "name": "Machine Skill",
@@ -98383,6 +98490,37 @@
       "fetched_at": "2026-12-22T03:53:28.156663+00:00",
       "path": "entries/link-service/ritonchain-open-fable-alternatives.md",
       "summary": "READMEのランキングから代替候補を選び、各候補のセットアップ資料へ移動できます。端末別の選び方やコーディングエージェントの案内も用意されています。"
+    },
+    {
+      "name": "Leonida Atlas",
+      "genre": "link-service",
+      "url": "https://github.com/lmdatech/gta6-leonida-atlas",
+      "repo": "lmdatech/gta6-leonida-atlas",
+      "license": "AGPL-3.0",
+      "stars": 37,
+      "language": "TypeScript",
+      "created": "2026-09-05",
+      "updated": "2026-12-23",
+      "forks": 15,
+      "open_issues": 1,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 28,
+      "size_kb": 45665,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README内で掲載地点数が5,862件と3,437件の両方で示されており、数が一致しない。コミュニティによる再構成で、位置は概算、未知の場所は未知のままと説明されている。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122929041724338312"
+      ],
+      "fetched_at": "2026-12-23T17:37:19.845828+00:00",
+      "path": "entries/link-service/lmdatech-gta6-leonida-atlas.md",
+      "summary": "READMEによると、Leonidaのコミュニティ再構成地図で公開地点を検索し、地域や地点の詳細、出典、概算のゲーム内座標を確認できる。お気に入り、コレクション、メモ、個人マーカーをブラウザー内に保存し、任意で3D再構成を探索できる。READMEは公開地点数を5,862件と記載する一方、冒頭の別記載では3,437件とし"
     },
     {
       "name": "USend",
