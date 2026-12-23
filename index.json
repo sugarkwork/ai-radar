@@ -1,5 +1,5 @@
 {
-  "count": 6333,
+  "count": 6339,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26999,6 +26999,37 @@
       "summary": "Codexのメインスレッドを調整役に、実装、DevOps、レビュー、AWS設計などの役割を割り当てるサンプル。プロジェクト固有のエージェント、ローカルプラグイン、フック、コマンドルール、仕様テンプレートを収録。ファイルの担当範囲が独立している場合に並列作業を割り当てる構成。"
     },
     {
+      "name": "Code2Games",
+      "genre": "agent-framework",
+      "url": "https://github.com/AIGeeksGroup/Code2Games",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順と出力は独立に実行検証していない。ライセンスは確認できていない。DashScopeのAPIキー、Blender 4.2、Hunyuan3D 2.1、アクティブカメラ付きCode2Worldsシーン、アニメーション付きヒューマノイドFBXが必要とREADMEに記載されている。 GitHub APIでライセンスを確認できていません。",
+      "repo": "AIGeeksGroup/Code2Games",
+      "stars": 92,
+      "forks": 13,
+      "open_issues": 0,
+      "size_kb": 404551,
+      "language": "Python",
+      "created": "2026-09-15",
+      "updated": "2026-10-17",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122751625962164492"
+      ],
+      "fetched_at": "2026-12-23T04:34:26.079519+00:00",
+      "path": "entries/agent-framework/aigeeksgroup-code2games.md",
+      "summary": "公式READMEによると、自然言語のゲーム意図とCode2Worldsのシーンから、エージェントパイプラインでゲーム世界とゲームプレイ動画を生成する。シーン分析とゲームプレイ計画、アセット生成・配置、NPC配置、Blenderでのステージング、ゲームプレイ経路・モーション・追従カメラ・レンダリングを扱い、gaming_"
+    },
+    {
       "name": "Hermes Agent Custom Pack",
       "genre": "agent-framework",
       "url": "https://github.com/AtlasOmnia/hermes-custom-pack",
@@ -37935,6 +37966,24 @@
       "path": "articles/2026-12-17-author-introducing-embeddinggemma-for-biomedicine.md"
     },
     {
+      "name": "Introducing GPT-6.2 Astra and Sol",
+      "genre": "article",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はGPT-6.2 AstraがClaude Fable 5.2を「わずかに下回る」と述べているが、OpenAI公式記事はAgents’ Last ExamでAstraが5.5ポイント上回り、コストは5%と説明しており、比較の説明が食い違う。ベンチマーク値や料金比較はOpenAIによる報告で、独立検証はこの記事では確認していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122751058258915653"
+      ],
+      "fetched_at": "2026-12-23T04:22:42.362330+00:00",
+      "path": "articles/2026-11-17-author-introducing-gpt-6.2-astra-and-sol.md"
+    },
+    {
       "name": "Introducing GPT-Live-1.2 with full-duplex video",
       "genre": "article",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
@@ -44706,6 +44755,24 @@
       ],
       "fetched_at": "2026-11-08T06:51:00+00:00",
       "path": "articles/2026-10-16-y0urdumble-dumble-the-johnson-brothers-ai.md"
+    },
+    {
+      "name": "The Modular Geometric Brain & Weights-Only Frontier MRI (CORTEX Paper III v49.0)",
+      "genre": "article",
+      "url": "https://jacksonjp0311-gif.github.io/cortex-artificial-cognition/modular-geometric-brain.html",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値や実験結果は記事および作者のREADMEに記載された主張で、今回独立に再実行・検証していない。READMEでは対象リポジトリの現行リリースがv69.0.1まで進んでおり、記事のv49.0仕様との版差がある。記事記載の手順や対象版での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134053345300255176"
+      ],
+      "fetched_at": "2026-12-23T04:23:56.975353+00:00",
+      "path": "articles/2026-12-16-author-the-modular-geometric-brain-weights-only-frontier-mri-cortex-paper-iii-v49.0.md"
     },
     {
       "name": "The RSI Tax: When Recursive Self-Improvement Is Not Worth the Cost",
@@ -72444,6 +72511,37 @@
       "summary": "READMEでは、動画・3D・4D・インタラクティブなworld generation systemを共通の評価枠組みで評価するベンチマークと説明されている。画像条件付き生成（image_static、image_dynamic）と、30秒・60秒のclosed-loop memory trackを扱い、世界の描画、視"
     },
     {
+      "name": "CORTEX Studio — Artificial Cognition",
+      "genre": "eval",
+      "url": "https://github.com/jacksonjp0311-gif/cortex-artificial-cognition",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README excerpt does not show dependencies, supported operating systems, runtime requirements, or a minimal setup procedure; these are unknown. The README's methodology disclosure says `cortex verify` checks committed receipt integrity and stated thresholds without rerunning experiments, and notes that some headline results were overstated or mislabelled. Treat reported metrics as the authors' claims with the README's stated limitations.",
+      "repo": "jacksonjp0311-gif/cortex-artificial-cognition",
+      "stars": 158,
+      "forks": 39,
+      "open_issues": 58,
+      "size_kb": 37278,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2134053345300255176"
+      ],
+      "fetched_at": "2026-12-23T04:23:12.270582+00:00",
+      "path": "entries/eval/jacksonjp0311-gif-cortex-artificial-cognition.md",
+      "summary": "READMEでは、CORTEX Studioをモデルの重み編集と、重み空間・活性の数学的幾何を扱うツールとして紹介している。また、GGUF・Safetensors・PEFT向けのX-Ray forensic toolingや、実験結果のreceiptを検証するcortex verifyを掲げている。READMEによれば"
+    },
+    {
       "name": "Deletion Tuning: LLM post-training by deleting weights",
       "genre": "eval",
       "url": "https://github.com/agentic-learning-ai-lab/deleting-weights",
@@ -79560,6 +79658,37 @@
       "summary": "公式READMEによると、Invokeはローカルハードウェアで画像・動画を生成し、レイヤーキャンバス上で編集し、ノードワークフローを作成・実行するためのクリエイティブツールです。キャンバスではマスク範囲のインペインティング、アウトペインティング、領域プロンプト、コントロールレイヤーを利用できると説明されています。"
     },
     {
+      "name": "waifu2x",
+      "genre": "image-gen",
+      "url": "https://github.com/nagadomi/waifu2x",
+      "repo": "nagadomi/waifu2x",
+      "license": "MIT",
+      "stars": 28253,
+      "language": "Lua",
+      "created": "2015-05-17",
+      "updated": "2023-05-04",
+      "forks": 2642,
+      "open_issues": 154,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 709513,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の開発環境・インストール手順はUbuntu 16.04、Torch7、CUDAを前提とする旧来の内容。現在の環境での実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134052336356229311"
+      ],
+      "fetched_at": "2026-12-23T04:30:16.952543+00:00",
+      "path": "entries/image-gen/nagadomi-waifu2x.md",
+      "summary": "公式READMEはwaifu2xを、畳み込みニューラルネットワークによるアニメ調画像の超解像ツールと説明し、写真にも対応すると記載。CLIではノイズ除去、2倍拡大、ノイズ除去と2倍拡大の組み合わせを指定できる。これらはREADMEの機能説明であり、画質や速度の独立評価ではない。"
+    },
+    {
       "name": "FLUX",
       "genre": "image-gen",
       "url": "https://github.com/black-forest-labs/flux",
@@ -80955,6 +81084,37 @@
       "fetched_at": "2026-11-28T18:30:27.881943+00:00",
       "path": "entries/image-gen/arekejoker-qwen21-nsfw-pose-skill.md",
       "summary": "ComfyUIとQwen-Image 2.1 int8を使う画像生成レシピ。READMEでは、テキストからの生成、既存画像の編集、3D人形の姿勢を参照した姿勢移行、VNCCS PoseStudioと136件の姿勢ライブラリからの姿勢指定という4経路を案内している。作者はCivitaiの作者サンプルを再現・検証したと記載"
+    },
+    {
+      "name": "AnimeGAN",
+      "genre": "image-gen",
+      "url": "https://github.com/TachibanaYoshino/AnimeGAN",
+      "repo": "TachibanaYoshino/AnimeGAN",
+      "license": "unknown",
+      "stars": 4621,
+      "language": "Python",
+      "created": "2019-07-15",
+      "updated": "2022-08-03",
+      "forks": 665,
+      "open_issues": 17,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 273028,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2134052336356229311"
+      ],
+      "fetched_at": "2026-12-23T04:30:38.636076+00:00",
+      "path": "entries/image-gen/tachibanayoshino-animegan.md",
+      "summary": "READMEでは、写真をアニメ風に変換する推論、動画変換、モデル学習を案内している。写真・動画変換の効果や掲載作例は作者による説明・提示であり、独立した実測ではない。"
     },
     {
       "name": "sprite-gen",
