@@ -1,5 +1,5 @@
 {
-  "count": 6365,
+  "count": 6372,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -27185,6 +27185,37 @@
       "summary": "Apple Remindersの操作、アプリのセキュリティレビュー、ブラウザ操作の検証用ハーネス作成、コードベース分析、GitHubワークフロー、Hermesの設定・拡張などのスキルを収録。READMEでは各項目の用途と状態を一覧化している。"
     },
     {
+      "name": "Hermes Conductor",
+      "genre": "agent-framework",
+      "url": "https://github.com/forcewake/hermes-conductor",
+      "repo": "forcewake/hermes-conductor",
+      "license": "MIT",
+      "stars": 87,
+      "language": "unknown",
+      "created": "2026-08-23",
+      "updated": "2026-08-25",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3578,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが提示された範囲ではQuickstartの途中で途切れており、最後までの実行手順は確認できません。READMEにある本番運用の実績・効果は作者の説明で、独立した実測としては確認していません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2135586249020694801"
+      ],
+      "fetched_at": "2026-12-23T05:46:16.242547+00:00",
+      "path": "entries/agent-framework/forcewake-hermes-conductor.md",
+      "summary": "Hermes Agentをkanbanコントローラーとして、Claude Code、OpenCode、Codex CLI、MiMoなどの外部コーディングCLIを作業レーンで動かす構成例と運用プレイブックを提供します。READMEでは、各レーンを別々のgit worktreeで実行し、エージェントの自己申告を完了根拠にせ"
+    },
+    {
       "name": "Research Loop Skills",
       "genre": "agent-framework",
       "url": "https://github.com/wrencanfly/research-loop-skills",
@@ -27276,6 +27307,37 @@
       "fetched_at": "2026-12-23T01:32:24.910067+00:00",
       "path": "entries/agent-framework/lispmachinelab-lispm-agent.md",
       "summary": "公式READMEによると、Emacs内でAIエージェントを動かし、Org文書を会話とモデルのコンテキストに使い、Elisp関数をツールとして扱う。承認はTODO状態、メモリはGit管理下のOrgファイルで管理し、フックによる起動やエージェント間の委任にも対応すると説明されている。"
+    },
+    {
+      "name": "HermesClaw",
+      "genre": "agent-framework",
+      "url": "https://github.com/TheAiSingularity/hermesclaw",
+      "repo": "TheAiSingularity/hermesclaw",
+      "license": "MIT",
+      "stars": 77,
+      "language": "Shell",
+      "created": "2026-03-30",
+      "updated": "2026-04-24",
+      "forks": 14,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5206,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・セキュリティ特性は作者側の説明です。実用性と再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2135586249020694801"
+      ],
+      "fetched_at": "2026-12-23T05:46:07.577855+00:00",
+      "path": "entries/agent-framework/theaisingularity-hermesclaw.md",
+      "summary": "READMEでは、Hermes AgentをNVIDIA OpenShellのサンドボックス内で実行する構成を説明しています。Docker Composeによる起動、ローカルGGUFモデルを使ったllama.cpp経由の推論、ポリシー設定、永続メモリ、スキル、MCP連携などが機能として挙げられています。これらの機能やサ"
     },
     {
       "name": "Le Bureau des agents (The Agents' Office)",
@@ -33451,6 +33513,24 @@
       "path": "articles/2026-12-21-author-claude-opus-5.6-claude-sonnet-5.6.md"
     },
     {
+      "name": "Claude Opus 5.6・Sonnet 5.6とClaude 3D Buildsの紹介・試作記事",
+      "genre": "article",
+      "url": "https://3dnchu.com/archives/claude-5-6-3d-builds/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "3dnchu筆者のSuzanne試作は筆者による報告で、独立した実測ではない。実物への出力・組み立ては記事の試作に含まれず、実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ymt3d/status/2135377054489346245"
+      ],
+      "fetched_at": "2026-12-23T05:36:06.831935+00:00",
+      "path": "articles/2026-12-22-author-claude-opus-5.6-sonnet-5.6-claude-3d-builds.md"
+    },
+    {
       "name": "Claude Opus 5.6・Sonnet 5.6のタスク性能とコスト比較",
       "genre": "article",
       "url": "https://x.com/masahirochaen/status/2135151516822733135",
@@ -35714,6 +35794,24 @@
       "path": "articles/2026-12-18-author-from-better-models-to-faster-inference-with-etched.md"
     },
     {
+      "name": "Frontier Pre-training at Microsoft AI",
+      "genre": "article",
+      "url": "https://microsoft.ai/news/frontier-pre-training-at-microsoft-ai/",
+      "published": "2026-10-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載された手法と性能値はMicrosoft AIによる報告で、独立検証は未確認。記事は大規模学習環境の手法を説明しており、同じ結果の実用性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2122780519998050511"
+      ],
+      "fetched_at": "2026-12-23T05:42:19.823166+00:00",
+      "path": "articles/2026-10-15-author-frontier-pre-training-at-microsoft-ai.md"
+    },
+    {
       "name": "FrontierCutBench: 動画編集・制作AIエージェントのベンチマーク",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.29424",
@@ -37264,6 +37362,24 @@
       ],
       "fetched_at": "2026-12-21T16:43:52.743082+00:00",
       "path": "articles/2026-12-17-author-how-language-structure-shapes-cross-lingual-model-merging.md"
+    },
+    {
+      "name": "How Siemens Healthineers Builds a Streaming Lakehouse and an AI Agent With Apache Kafka, Flink and Fluss",
+      "genre": "article",
+      "url": "https://www.kai-waehner.de/blog/2026/12/22/streaming-lakehouse-siemens-healthineers-kafka-flink-fluss/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Project Riverの構成・効果は著者がイベントでの発表内容として記述したもので、この確認ではSiemens Healthineersによる独立した公開資料や実機検証を確認していない。記載の手順の実用性・再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/stretchcloud/status/2135348376384491986"
+      ],
+      "fetched_at": "2026-12-23T05:44:13.174800+00:00",
+      "path": "articles/2026-12-22-author-how-siemens-healthineers-builds-a-streaming-lakehouse-and-an-ai-agent-with-apach.md"
     },
     {
       "name": "How Uber Evals 1 Million Agent Skill Invocations a Month",
@@ -66168,6 +66284,37 @@
       "summary": "モデルの学習期限後に変更された依存パッケージのAPIを調べ、AGENTS.mdまたはCLAUDE.mdに変更点を記録する。編集後の型チェック結果と関連する変更情報をエージェントに返し、MCPのsearch_changesで変更点を検索できる。"
     },
     {
+      "name": "Anime Game Builder",
+      "genre": "coding-agent",
+      "url": "https://github.com/amirmushichge/anime-game-builder",
+      "repo": "amirmushichge/anime-game-builder",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンスの記載がなく、APIメタデータもunknown。Three.js、Unreal Engine、Blender向けの内容は案内されているが、新規ゲームでの動作確認はREADME上で未実施とされている。 GitHub APIでライセンスを確認できていません。",
+      "stars": 98,
+      "forks": 10,
+      "open_issues": 0,
+      "size_kb": 5153,
+      "language": "unknown",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2135522030531563825"
+      ],
+      "fetched_at": "2026-12-23T05:38:16.269064+00:00",
+      "path": "entries/coding-agent/amirmushichge-anime-game-builder.md",
+      "summary": "場所、時刻、そこで起きる不思議な出来事を題材に、Codexでプレイ可能な3Dの街を作るためのスキル。READMEによると、Unityの制作手順、アートディレクション、プレイテストに加え、Three.js、Unreal Engine、Blenderへの適用方法を案内する。ゲーム本体、モデル、エンジンパッケージは別配布。"
+    },
+    {
       "name": "3DWorldBuilding.skill",
       "genre": "coding-agent",
       "url": "https://github.com/Newzil-git/3DWorldBuilding.skill",
@@ -91971,6 +92118,37 @@
       "fetched_at": "2026-12-07T07:40:52.098483+00:00",
       "path": "entries/link-service/jizizr-mhub.md",
       "summary": "Apple Music、网易云音乐、QQ音乐など複数サービスの検索、プレイリスト取り込み、曲の照合をまとめたセルフホスト型プレーヤー。READMEには、ALACのブラウザ内WASM再生、逐字歌詞、オフライン用キャッシュ、PWA、任意のアカウント同期などが記載されている。利用できる機能は各サービスのアカウント、地域、上流"
+    },
+    {
+      "name": "Hermes Link Curator",
+      "genre": "link-service",
+      "url": "https://github.com/dodo-reach/hermes-link-curator",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとダッシュボードに認証機能はありません。localhost、LAN、Tailscale内での利用を想定し、公開インターネットへ直接公開しないよう案内されています。実用性・再現性は独立確認していません。",
+      "repo": "dodo-reach/hermes-link-curator",
+      "stars": 149,
+      "forks": 8,
+      "open_issues": 0,
+      "size_kb": 23586,
+      "language": "HTML",
+      "created": "2026-06-05",
+      "updated": "2026-06-06",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2135586249020694801"
+      ],
+      "fetched_at": "2026-12-23T05:45:45.950426+00:00",
+      "path": "entries/link-service/dodo-reach-hermes-link-curator.md",
+      "summary": "Hermes AgentにURLを渡し、内容を取得してタグ・要約付きのMarkdownとしてローカルvaultへ保存する構成です。FastAPI製ダッシュボードで一覧、カレンダー、検索、タグ、日別ページ、タググラフ、JSON統計を閲覧できます。これらはREADMEに記載された機能です。"
     },
     {
       "name": "吟诗",

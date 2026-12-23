@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6365 件 — リポジトリ 4331, リンク集 201, モデル 425, 記事 1391, プロンプト 17 / ⚑ 要確認 5519 件
+収録 6372 件 — リポジトリ 4335, リンク集 201, モデル 425, 記事 1394, プロンプト 17 / ⚑ 要確認 5526 件
 
-## リポジトリ（4331）
+## リポジトリ（4335）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1311,7 +1311,7 @@
 | [meow](entries/other/sachinyadavaug20-meow.md) ⚑ | 0 | 0 | 毎日 | 92 | 2026-12-19 | 2026-12-20 | 2026-12-23 | MIT |
 | [no-claude-middleware](entries/other/learnmore-smart-no-claude-middleware.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-23 | unknown |
 
-### コーディングエージェント（627）
+### コーディングエージェント（628）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1793,6 +1793,7 @@
 | [Anything Frontend Art Direction](entries/coding-agent/rna4219-anything-frontend-art-direction.md) ⚑ | 103 | 3 | 週次 | 6 | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
 | [Walk-In Skill](entries/coding-agent/motionsites-ai-walk-in-skill.md) ⚑ | 101 | 9 | 月次 | 3 | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
 | [stalemap](entries/coding-agent/umair-stalemap.md) ⚑ | 101 | 41 | 月次 | 0 | 2026-12-01 | 2026-12-22 | 2026-12-23 | MIT |
+| [Anime Game Builder](entries/coding-agent/amirmushichge-anime-game-builder.md) ⚑ | 98 | 10 | 月次 | 1 | 2026-12-14 | 2026-12-23 | 2026-12-23 | unknown |
 | [3DWorldBuilding.skill](entries/coding-agent/newzil-git-3dworldbuilding.skill.md) ⚑ | 97 | 9 | 月次 | 3 | 2026-12-18 | 2026-12-21 | 2026-12-23 | MIT |
 | [jev-kit](entries/coding-agent/jonathanavis96-jev-kit.md) ⚑ | 95 | 11 | 月次 | 0 | 2026-11-13 | 2026-12-22 | 2026-12-23 | MIT |
 | [Claude Code Agent Skills by shokai](entries/coding-agent/shokai-agent-skills.md) ⚑ | 94 | 5 | 毎日 | 39 | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
@@ -1943,7 +1944,7 @@
 | [mstack](entries/coding-agent/mubeda-mstack.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-18 | 2026-12-20 | 2026-12-23 | Apache-2.0 |
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-23 | MIT |
 
-### エージェント基盤・スキル集（444）
+### エージェント基盤・スキル集（446）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2335,9 +2336,11 @@
 | [Codex Agent Team Sample](entries/agent-framework/aws-samples-sample-codex-agent-team.md) ⚑ | 97 | 12 | 月次 | 1 | 2026-12-18 | 2026-12-21 | 2026-12-23 | MIT-0 |
 | [Code2Games](entries/agent-framework/aigeeksgroup-code2games.md) ⚑ | 92 | 13 | 月次 | 0 | 2026-10-17 | 2026-12-23 | 2026-12-23 | unknown |
 | [Hermes Agent Custom Pack](entries/agent-framework/atlasomnia-hermes-custom-pack.md) ⚑ | 92 | 7 | 月次 | 0 | 2026-11-16 | 2026-12-22 | 2026-12-23 | MIT |
+| [Hermes Conductor](entries/agent-framework/forcewake-hermes-conductor.md) ⚑ | 87 | 7 | 停滞 | 0 | 2026-08-25 | 2026-12-23 | 2026-12-23 | MIT |
 | [Research Loop Skills](entries/agent-framework/wrencanfly-research-loop-skills.md) ⚑ | 84 | 6 | 月次 | 2 | 2026-11-08 | 2026-12-06 | 2026-12-23 | MIT |
 | [Grok Factory](entries/agent-framework/jaredtrichard-grok-factory.md) ⚑ | 83 | 21 | 停滞 | 0 | 2026-10-05 | 2026-12-19 | 2026-12-23 | unknown |
 | [LispM Agent](entries/agent-framework/lispmachinelab-lispm-agent.md) ⚑ | 83 | 11 | 毎日 | 100+ | 2026-12-22 | 2026-12-23 | 2026-12-23 | AGPL-3.0 |
+| [HermesClaw](entries/agent-framework/theaisingularity-hermesclaw.md) ⚑ | 77 | 14 | 停滞 | 0 | 2026-04-24 | 2026-12-23 | 2026-12-23 | MIT |
 | [Le Bureau des agents (The Agents' Office)](entries/agent-framework/devlikemasta-bureau-des-agents.md) ⚑ | 77 | 35 | 停滞 | 0 | 2026-10-14 | 2026-12-10 | 2026-12-23 | MIT |
 | [Five Grok Bots, one vault](entries/agent-framework/mkay00-grok-bot-second-brain.md) ⚑ | 76 | 23 | 停滞 | 0 | 2026-08-30 | 2026-12-19 | 2026-12-23 | unknown |
 | [Glide](entries/agent-framework/wrong-nebula-glide.md) ⚑ | 75 | 7 | 週次 | 8 | 2026-12-21 | 2026-12-21 | 2026-12-23 | MIT |
@@ -4369,7 +4372,7 @@
 | [Awesome AI Drama](entries/link-inspiration/du8866-nice-awesome-ai-drama.md) ⚑ | 27 | 7 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-23 | CC0-1.0 |
 | [Awesome GPT-6.3 Astra](entries/link-inspiration/dataelement-awesome-gpt-6.3-astra.md) ⚑ | 9 | 1 | 週次 | 4 | 2026-12-12 | 2026-12-22 | 2026-12-23 | CC0-1.0 |
 
-### リンク（サービス・ツール）（27）
+### リンク（サービス・ツール）（28）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4395,6 +4398,7 @@
 | [K7](entries/link-service/kaybi-gh-k7.md) ⚑ | 365 | 22 | 毎日 | 100+ | 2026-12-14 | 2026-12-15 | 2026-12-23 | AGPL-3.0 |
 | [OnlyTranslate（只译）](entries/link-service/airhunter-onlytranslate.md) ⚑ | 260 | 21 | 週次 | 18 | 2026-12-13 | 2026-12-15 | 2026-12-23 | unknown |
 | [MHub](entries/link-service/jizizr-mhub.md) ⚑ | 230 | 43 | 毎日 | 41 | 2026-11-28 | 2026-12-07 | 2026-12-23 | AGPL-3.0 |
+| [Hermes Link Curator](entries/link-service/dodo-reach-hermes-link-curator.md) ⚑ | 149 | 8 | 停滞 | 0 | 2026-06-06 | 2026-12-23 | 2026-12-23 | MIT |
 | [吟诗](entries/link-service/ttnan-yinshi.md) ⚑ | 95 | 20 | 週次 | 13 | 2026-12-05 | 2026-12-11 | 2026-12-23 | unknown |
 | [open-fable-alternatives](entries/link-service/ritonchain-open-fable-alternatives.md) ⚑ | 53 | 3 | 月次 | 1 | 2026-12-21 | 2026-12-22 | 2026-12-23 | unknown |
 | [USend](entries/link-service/frankfika-usend.md) | 21 | 2 | 月次 | 0 | 2026-11-12 | 2026-12-22 | 2026-12-23 | MIT |
@@ -5838,9 +5842,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1391）
+## 記事（1394）
 
-### 記事（1201）
+### 記事（1204）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -6052,6 +6056,7 @@
 - **[Claude Opus 5.5公式プロンプトガイドの要点](articles/2026-10-28-author-claude-opus-5.5.md)**
 - **[Claude Opus 5.6 and Sonnet 5.6 System Card](articles/2026-12-21-author-claude-opus-5.6-and-sonnet-5.6-system-card.md)** ⚑
 - **[Claude Opus 5.6 と Claude Sonnet 5.6 の紹介](articles/2026-12-21-author-claude-opus-5.6-claude-sonnet-5.6.md)** ⚑
+- **[Claude Opus 5.6・Sonnet 5.6とClaude 3D Buildsの紹介・試作記事](articles/2026-12-22-author-claude-opus-5.6-sonnet-5.6-claude-3d-builds.md)** ⚑
 - **[Claude Opus 5.6・Sonnet 5.6のタスク性能とコスト比較](articles/2026-12-21-author-claude-opus-5.6-sonnet-5.6.md)** ⚑
 - **[Claude Opus 5.6／Sonnet 5.6のStructured Outputs変更](articles/2026-12-21-author-claude-opus-5.6-sonnet-5.6-structured-outputs.md)**
 - **[Claude Second Brain & Folder Workflow: The Complete Guide](articles/2026-07-19-author-claude-second-brain-folder-workflow-the-complete-guide.md)** ⚑
@@ -6180,6 +6185,7 @@
 - **[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](articles/2026-12-21-author-from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jetson-orin.md)** ⚑
 - **[From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training](articles/2026-12-07-author-from-raw-text-to-universal-dependencies-revisited-monolingual-versus-multilingua.md)** ⚑
 - **[From better models to faster inference with Etched](articles/2026-12-18-author-from-better-models-to-faster-inference-with-etched.md)** ⚑
+- **[Frontier Pre-training at Microsoft AI](articles/2026-10-15-author-frontier-pre-training-at-microsoft-ai.md)** ⚑
 - **[FrontierCutBench: 動画編集・制作AIエージェントのベンチマーク](articles/2026-12-17-author-frontiercutbench-ai.md)** ⚑
 - **[FrontierCutBench：動画編集・制作エージェントのベンチマーク](articles/2026-12-17-author-frontiercutbench.md)** ⚑
 - **[FuRA in Practice: Full-Rank RLVR, the 0.3x LR Cliff, and Zero-Forward-Pass Spectral Metrics](articles/2026-12-19-author-fura-in-practice-full-rank-rlvr-the-0.3x-lr-cliff-and-zero-forward-pass-spectral.md)** ⚑
@@ -6267,6 +6273,7 @@
 - **[How Anthropic's engineers turn ideas into AI agents](articles/2026-12-07-author-how-anthropic-s-engineers-turn-ideas-into-ai-agents.md)** ⚑
 - **[How Gabo Produces One-Hour AI Films With Higgsfield](articles/2026-09-22-author-how-gabo-produces-one-hour-ai-films-with-higgsfield.md)** ⚑
 - **[How Language Structure Shapes Cross-Lingual Model Merging](articles/2026-12-17-author-how-language-structure-shapes-cross-lingual-model-merging.md)** ⚑
+- **[How Siemens Healthineers Builds a Streaming Lakehouse and an AI Agent With Apache Kafka, Flink and Fluss](articles/2026-12-22-author-how-siemens-healthineers-builds-a-streaming-lakehouse-and-an-ai-agent-with-apach.md)** ⚑
 - **[How Uber Evals 1 Million Agent Skill Invocations a Month](articles/2026-11-23-author-how-uber-evals-1-million-agent-skill-invocations-a-month.md)** ⚑
 - **[How We Built Hologram: Our Most Powerful Way to Connect](articles/2026-12-18-author-how-we-built-hologram-our-most-powerful-way-to-connect.md)**
 - **[How a deepfake of Marco Rubio exposed the alarming ease of AI voice scams](articles/2025-07-10-author-how-a-deepfake-of-marco-rubio-exposed-the-alarming-ease-of-ai-voice-scams.md)** ⚑
@@ -8028,9 +8035,11 @@
 - [Codex Agent Team Sample](entries/agent-framework/aws-samples-sample-codex-agent-team.md) — unverified / 公開版にはプロバイダー設定、認証情報、リージョン、プロファイル、プロジェクトの信頼設定が含まれない。記載モデルIDへのアクセスとフックの信頼設定は利用環境で確認が必要。
 - [Code2Games](entries/agent-framework/aigeeksgroup-code2games.md) — unverified / README記載の手順と出力は独立に実行検証していない。ライセンスは確認できていない。DashScopeのAPIキー、Blender 4.2、Hunyuan3D 2.1、アクティブカメラ付きCode2Worldsシーン、アニメーション付きヒューマノイドFBXが必要とREADMEに記載されている。 GitHub APIでライセンスを確認できていません。
 - [Hermes Agent Custom Pack](entries/agent-framework/atlasomnia-hermes-custom-pack.md) — unverified / 各パッケージの詳細な導入条件と検証手順は添付READMEでは確認できない。作者は実環境での利用・検証を報告している。Nous Research非公式。
+- [Hermes Conductor](entries/agent-framework/forcewake-hermes-conductor.md) — unverified / READMEが提示された範囲ではQuickstartの途中で途切れており、最後までの実行手順は確認できません。READMEにある本番運用の実績・効果は作者の説明で、独立した実測としては確認していません。
 - [Research Loop Skills](entries/agent-framework/wrencanfly-research-loop-skills.md) — unverified / 日本語を研究の入力・出力に使えるかは、添付READMEでは確認できない。READMEは読み込み動作がクライアントやモデル間で網羅的に試されていないこと、検査スクリプトは科学的真偽や情報源の信頼性を判定せず、予算上限も実行時に強制しないことを説明している。実用性・再現性は独立確認していない。
 - [Grok Factory](entries/agent-framework/jaredtrichard-grok-factory.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [LispM Agent](entries/agent-framework/lispmachinelab-lispm-agent.md) — unverified / READMEに記載された機能・手順の実用性と再現性は独立確認していない。
+- [HermesClaw](entries/agent-framework/theaisingularity-hermesclaw.md) — unverified / README記載の機能・セキュリティ特性は作者側の説明です。実用性と再現性は未確認です。
 - [Le Bureau des agents (The Agents' Office)](entries/agent-framework/devlikemasta-bureau-des-agents.md) — unverified / READMEではmacOSでテスト済み、Windows・Linuxは動作する見込みと記載。Windows・Linuxでの動作は未確認。利用者向けインターフェースはREADMEによると現在フランス語。
 - [Five Grok Bots, one vault](entries/agent-framework/mkay00-grok-bot-second-brain.md) — unverified / 投稿が紹介する146テンプレート、価格、GitHubでの稼働数は添付READMEで確認できない。このリポジトリのREADMEは5ボットの個人用ナレッジ・アクションシステムの計画として説明しており、ライブシステムやインストーラーではない。 GitHub APIでライセンスを確認できていません。
 - [Glide](entries/agent-framework/wrong-nebula-glide.md) — unverified / unverified。実用・再現性は未確認。速度とテスト件数はREADMEの作者報告。配布版は未公証で、更新後にアクセシビリティ・画面収録権限の再許可が必要になる場合がある。
@@ -8270,6 +8279,7 @@
 - [Claude Motion と Claude Dashboards の使い方](articles/2026-10-14-ruben-hassid-claude-motion-claude-dashboards.md) — unverified / 記事中の「Pro・MaxでMotionとDashboardsが使える」という記述は、AnthropicのMotion公式ヘルプではMotionはTeam・Enterprise向けとされており一致しない。Claude Codeからの公開手順や著者の作成時間・分析値は独立検証されていない。
 - [Claude Opus 5.6 and Sonnet 5.6 System Card](articles/2026-12-21-author-claude-opus-5.6-and-sonnet-5.6-system-card.md) — unverified / 評価結果はAnthropicによるリリース前評価であり、利用者環境での動作や実運用上の効果を独立に確認したものではない。評価条件やセーフガードを踏まえて解釈する必要がある。
 - [Claude Opus 5.6 と Claude Sonnet 5.6 の紹介](articles/2026-12-21-author-claude-opus-5.6-claude-sonnet-5.6.md) — unverified / ベンチマークや利用例の数値はAnthropicが記事内で報告したもので、独立検証済みとは限らない。投稿のAA Intelligence Index比較（Sonnet 5.6の59対Opus 5.5の55）は公式記事で確認できない。記事のMedium effort比較はOpus 5.6が59、Opus 5.5が45、Sonnet 5.6が49。
+- [Claude Opus 5.6・Sonnet 5.6とClaude 3D Buildsの紹介・試作記事](articles/2026-12-22-author-claude-opus-5.6-sonnet-5.6-claude-3d-builds.md) — unverified / 3dnchu筆者のSuzanne試作は筆者による報告で、独立した実測ではない。実物への出力・組み立ては記事の試作に含まれず、実用性と再現性は未確認。
 - [Claude Opus 5.6・Sonnet 5.6のタスク性能とコスト比較](articles/2026-12-21-author-claude-opus-5.6-sonnet-5.6.md) — unverified / 性能・タスク当たりコストの比較はAnthropicによる説明・評価であり、独立した実測として確認したものではない。タスクや評価条件によって結果は異なり得る。
 - [Claude Second Brain & Folder Workflow: The Complete Guide](articles/2026-07-19-author-claude-second-brain-folder-workflow-the-complete-guide.md) — unverified / Xの記事本文はWeb取得で直接開けなかったため、本文の確認には記事の複製ページを参照した。手順の実用性・再現性は未確認。記事が説明する運用上の効果も独立検証していない。
 - [Claude Slidesでスライドを作成・編集・発表する](articles/2026-11-16-author-claude-slides.md) — unverified / 投稿者は英語資料と日本語資料をボタンで相互翻訳できると述べているが、確認した公式資料ではこの機能を確認できなかった。6種類の作例や翻訳の実用性も独立には検証していない。
@@ -8373,6 +8383,7 @@
 - [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](articles/2026-12-21-author-from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jetson-orin.md) — unverified / 記事のデモ結果と機能説明は著者の報告であり、独立した実機・再現性の確認ではない。記事は実物のMicroduckへの接続を次の記事で扱うとしており、この記事の手順はIsaac Sim上のHILデモを対象とする。記事のCosmos 3 Edgeセットアップ記述と、確認時点のリポジトリREADME（JetsonセットアップはVLMを準備せず、Cosmos 3 Edgeは別手順の任意レシピ）には差があるため、VLMの構成はREADMEの現行手順も参照すること。
 - [From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training](articles/2026-12-07-author-from-raw-text-to-universal-dependencies-revisited-monolingual-versus-multilingua.md) — unverified / unverified。記載されたベンチマーク結果や手法の実用性・再現性は独立に確認していない。arXivの要旨では実装・実験の概要を確認できるが、本文の詳細手順までは今回確認できていない。
 - [From better models to faster inference with Etched](articles/2026-12-18-author-from-better-models-to-faster-inference-with-etched.md) — unverified / unverified。性能値はOpenAIによる報告。具体的な実装コードや再現手順の詳細は記事に示されておらず、実用・再現性は未確認。
+- [Frontier Pre-training at Microsoft AI](articles/2026-10-15-author-frontier-pre-training-at-microsoft-ai.md) — unverified / 掲載された手法と性能値はMicrosoft AIによる報告で、独立検証は未確認。記事は大規模学習環境の手法を説明しており、同じ結果の実用性や再現性は未確認。
 - [FrontierCutBench: 動画編集・制作AIエージェントのベンチマーク](articles/2026-12-17-author-frontiercutbench-ai.md) — unverified / 成績や欠陥率は論文著者らが報告した、記載された225タスク・13システムでの評価結果。別のモデル構成や実運用への一般化は、この評価だけでは確認できない。
 - [FrontierCutBench：動画編集・制作エージェントのベンチマーク](articles/2026-12-17-author-frontiercutbench.md) — unverified / 評価結果はEinsia側が公開したベンチマークの報告であり、ここでは独立再現・実用性能を確認していない。スコアは記事記載の評価条件と9カテゴリの平均に基づくため、一般的な動画編集能力全般を示すものとして扱わないこと。
 - [FuRA in Practice: Full-Rank RLVR, the 0.3x LR Cliff, and Zero-Forward-Pass Spectral Metrics](articles/2026-12-19-author-fura-in-practice-full-rank-rlvr-the-0.3x-lr-cliff-and-zero-forward-pass-spectral.md) — unverified / 著者報告の結果。実用・再現性は独立に確認していない。
@@ -8448,6 +8459,7 @@
 - [How Anthropic's engineers turn ideas into AI agents](articles/2026-12-07-author-how-anthropic-s-engineers-turn-ideas-into-ai-agents.md) — unverified / 記事はAnthropicのFDEチームが顧客と行う手法の説明で、記事記載の効果や経験談は著者側の説明。独立した実用性・再現性の確認は行っていない。
 - [How Gabo Produces One-Hour AI Films With Higgsfield](articles/2026-09-22-author-how-gabo-produces-one-hour-ai-films-with-higgsfield.md) — unverified / 手順や成果は記事中のHiggsfieldおよびGaboによる説明で、独立した実用性・再現性の確認はありません。モデル名や制作環境の記述は記事掲載時点のものです。
 - [How Language Structure Shapes Cross-Lingual Model Merging](articles/2026-12-17-author-how-language-structure-shapes-cross-lingual-model-merging.md) — unverified / 実装・実用性・再現性は独立に確認していない。性能値や効果は論文著者の報告であり、独立実測として確認されたものではない。
+- [How Siemens Healthineers Builds a Streaming Lakehouse and an AI Agent With Apache Kafka, Flink and Fluss](articles/2026-12-22-author-how-siemens-healthineers-builds-a-streaming-lakehouse-and-an-ai-agent-with-apach.md) — unverified / Project Riverの構成・効果は著者がイベントでの発表内容として記述したもので、この確認ではSiemens Healthineersによる独立した公開資料や実機検証を確認していない。記載の手順の実用性・再現性は未確認（unverified）。
 - [How Uber Evals 1 Million Agent Skill Invocations a Month](articles/2026-11-23-author-how-uber-evals-1-million-agent-skill-invocations-a-month.md) — unverified / 利用回数やコスト削減率などの数値はUberによる社内計測の報告。記事には独立検証の詳細や各比較の全条件が示されていない。
 - [How a deepfake of Marco Rubio exposed the alarming ease of AI voice scams](articles/2025-07-10-author-how-a-deepfake-of-marco-rubio-exposed-the-alarming-ease-of-ai-voice-scams.md) — unverified / 対策の有効性は記事内で紹介された専門家の説明で、個別の対策の実測結果や適用条件はこの記事では検証されていない。
 - [How many neurons does a model use to store someone’s birthday?](articles/2026-12-18-author-how-many-neurons-does-a-model-use-to-store-someone-s-birthday.md) — unverified / unverified。結果は著者の報告に基づく。実用性・再現性は独立に未確認。
@@ -9524,6 +9536,7 @@
 - [Anything Frontend Art Direction](entries/coding-agent/rna4219-anything-frontend-art-direction.md) — unverified / 一次資料で未確認: 依存関係。
 - [Walk-In Skill](entries/coding-agent/motionsites-ai-walk-in-skill.md) — unverified / 一次資料で未確認: 有効性。
 - [stalemap](entries/coding-agent/umair-stalemap.md) — unverified / READMEによるとCursor、Codex、OpenCodeへの実インストールは未試験。ベンチマーク結果は作者報告であり、独立検証は未実施。
+- [Anime Game Builder](entries/coding-agent/amirmushichge-anime-game-builder.md) — unverified / READMEにライセンスの記載がなく、APIメタデータもunknown。Three.js、Unreal Engine、Blender向けの内容は案内されているが、新規ゲームでの動作確認はREADME上で未実施とされている。 GitHub APIでライセンスを確認できていません。
 - [3DWorldBuilding.skill](entries/coding-agent/newzil-git-3dworldbuilding.skill.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [jev-kit](entries/coding-agent/jonathanavis96-jev-kit.md) — unverified / 一次資料で未確認: 技術背景・有効性・実行条件。
 - [Claude Code Agent Skills by shokai](entries/coding-agent/shokai-agent-skills.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
@@ -10301,6 +10314,7 @@
 - [K7](entries/link-service/kaybi-gh-k7.md) — unverified / MacとiOSは未テスト、Linuxクライアントは実験的とREADMEに記載。投稿にある「FFmpegトランスコード」はREADMEの本文で確認できたが、ハードウェアアクセラレーションの対応条件は不明。
 - [OnlyTranslate（只译）](entries/link-service/airhunter-onlytranslate.md) — unverified / 各翻訳サービスの料金、API利用上限、アカウントや支払い方法の要否はこのREADMEではサービス別に確認できない。利用条件は各サービス提供元で要確認。 GitHub APIでライセンスを確認できていません。
 - [MHub](entries/link-service/jizizr-mhub.md) — unverified / 利用可能な機能は各プラットフォームのアカウント、地域、上流APIに依存する。Apple Music再生には利用者自身によるアカウントとwrapperサービスの設定が必要。音楽API自体にユーザー認証はなく、共有アカウントを設定したサービスを匿名で公開しないようREADMEが注意している。
+- [Hermes Link Curator](entries/link-service/dodo-reach-hermes-link-curator.md) — unverified / READMEによるとダッシュボードに認証機能はありません。localhost、LAN、Tailscale内での利用を想定し、公開インターネットへ直接公開しないよう案内されています。実用性・再現性は独立確認していません。
 - [吟诗](entries/link-service/ttnan-yinshi.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [open-fable-alternatives](entries/link-service/ritonchain-open-fable-alternatives.md) — unverified / READMEの「無料」や登録条件の記載は作者による整理で、各サービスの現在の提供状況・利用条件を独立確認したものではありません。無料枠やポリシーは変わり得るため、利用前に各提供元の公式情報を確認してください。 GitHub APIでライセンスを確認できていません。
 - [Perk Radar](entries/link-service/k48561276-a11y-perk-radar.md) — unverified / 投稿では v1.2.0、約24 Star とされているが、取得済み情報では現在の Star 数は17。READMEは無料モデルの個人資格・在庫・全活動ページを自動確認しないと明記しており、対象条件や提供状況は各公式ページで確認が必要。無料試用の自動更新やAPIの入力・出力保持にも注意。
