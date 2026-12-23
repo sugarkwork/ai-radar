@@ -1,5 +1,5 @@
 {
-  "count": 6482,
+  "count": 6486,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26888,6 +26888,37 @@
       "summary": "AIエージェント向けの再利用可能なブロックチェーン作業スキルを提供する。README記載の例は、TRONウォレット操作、SunSwapの価格照会・スワップ・流動性操作、SunPerpの市場情報・注文・ポジション管理、TronScanのチェーンデータ照会、USDDの残高確認やスワップなど。"
     },
     {
+      "name": "MemKernel",
+      "genre": "agent-framework",
+      "url": "https://github.com/flufy3d/MemKernel",
+      "repo": "flufy3d/MemKernel",
+      "stars": 167,
+      "forks": 19,
+      "open_issues": 0,
+      "size_kb": 916,
+      "language": "C++",
+      "created": "2026-12-17",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 33,
+      "commits_90d": 33,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2135546715877036115"
+      ],
+      "fetched_at": "2026-12-23T08:33:01.854128+00:00",
+      "path": "entries/agent-framework/flufy3d-memkernel.md",
+      "summary": "会話から関連する記憶を検索し、LLMへの入力を構成する。標準128 KB、設定範囲32 KB～4 MB。作者の100問の評価ではDeepSeek V4.1 Flashの正答数は履歴全文と同じ73問で、平均入力は108,106から1,567トークンになった。記憶書き込みには別途モデル呼び出しが必要。"
+    },
+    {
       "name": "Berkeley Agentic Robotics Toolkit (BART)",
       "genre": "agent-framework",
       "url": "https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
@@ -40629,6 +40660,25 @@
       ],
       "fetched_at": "2026-11-27T10:21:05.778356+00:00",
       "path": "articles/2025-03-19-author-mcp-api.md"
+    },
+    {
+      "name": "METR Finds Plausible Undetected Sabotage Risk at Anthropic",
+      "genre": "article",
+      "url": "https://www.unite.ai/metr-finds-plausible-undetected-sabotage-risk-at-anthropic/",
+      "published": "2026-12-22",
+      "author": "Jonas Reeve",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "861件は重複を含む注入数。17件は人の確認担当が流し読みした報告に掲載された件数で、全861件を人が精査したわけではない。モデルによる自律的な攻撃の完遂や悪意は確認されていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135593518160834765"
+      ],
+      "fetched_at": "2026-12-23T08:20:03.952753+00:00",
+      "path": "articles/2026-12-22-jonas-reeve-metr-finds-plausible-undetected-sabotage-risk-at-anthropic.md"
     },
     {
       "name": "MMFlash: Faster Speculative Decoding for Vision-Language Models",
@@ -75647,6 +75697,22 @@
       "risk_notes": "Early Access APIの評価でサイズ不明。27Bの修正後47という返信と取得CSV44.6は不一致。独立ベンチの一般順位と断定しない。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-08",
       "path": "articles/2026-11-09-https-x.com-follistatindev-status-2119220233751671186.md"
+    },
+    {
+      "name": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "genre": "eval",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135593518160834765"
+      ],
+      "fetched_at": "2026-12-23T08:19:58.974914+00:00",
+      "path": "articles/2026-12-22-author-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems.md"
     },
     {
       "name": "Inkling 2 Mini dondon GGUF",
@@ -178993,6 +179059,22 @@
       "signup_required": "unknown",
       "path": "links/video-gen/https-sadtalker.ai.md",
       "summary": "写真等から発話映像を作ると紹介されたsadtalker.aiの商用サイト。"
+    },
+    {
+      "name": "Seedance 2.5で背景・人物・小物を分けて動画を生成する方法",
+      "genre": "video-gen",
+      "url": "https://x.com/Kashiko_AIart/status/2121944407243137102/video/1",
+      "published": "2026-11-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2122834680374599784"
+      ],
+      "fetched_at": "2026-12-23T08:28:43.757320+00:00",
+      "path": "articles/2026-11-15-author-seedance-2.5.md"
     },
     {
       "name": "Settling an argument about MiniMax H3 quants with a number",
