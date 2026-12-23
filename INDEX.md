@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6413 件 — リポジトリ 4358, リンク集 201, モデル 428, 記事 1409, プロンプト 17 / ⚑ 要確認 5563 件
+収録 6421 件 — リポジトリ 4362, リンク集 201, モデル 431, 記事 1410, プロンプト 17 / ⚑ 要確認 5571 件
 
-## リポジトリ（4358）
+## リポジトリ（4362）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1303）
+### その他（1304）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1155,6 +1155,7 @@
 | [How to enable P2P on NVIDIA GeForce GPUs](entries/other/cinderella-man-how-to-enable-p2p-on-nvidia-gpus.md) ⚑ | 83 | 9 | 週次 | 10 | 2026-11-23 | 2026-11-24 | 2026-12-23 | unknown |
 | [dsh-pet-live2d](entries/other/a8chann-dsh-pet-live2d.md) ⚑ | 83 | 11 | 毎日 | 40 | 2026-11-18 | 2026-11-23 | 2026-12-23 | unknown |
 | [UnSynapsed](entries/other/remesis-unsynapsed.md) ⚑ | 82 | 9 | 毎日 | 33 | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
+| [fastforks](entries/other/kleinicke-fastforks.md) ⚑ | 82 | 5 | 週次 | 12 | 2026-12-22 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [BeanMic](entries/other/forrestchang-beanmic.md) ⚑ | 80 | 9 | 週次 | 10 | 2026-12-21 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [Metrocity](entries/other/itz-agasta-metrocity.md) ⚑ | 78 | 6 | 月次 | 0 | 2026-11-08 | 2026-12-19 | 2026-12-23 | MIT |
 | [Papero Engine](entries/other/joshpuckett-papero-engine.md) ⚑ | 78 | 3 | 月次 | 1 | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
@@ -1316,7 +1317,7 @@
 | [meow](entries/other/sachinyadavaug20-meow.md) ⚑ | 0 | 0 | 毎日 | 92 | 2026-12-19 | 2026-12-20 | 2026-12-23 | MIT |
 | [no-claude-middleware](entries/other/learnmore-smart-no-claude-middleware.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-23 | unknown |
 
-### コーディングエージェント（629）
+### コーディングエージェント（630）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1530,6 +1531,7 @@
 | [DS Harness Remote](entries/coding-agent/liguobao-ds-harness-remote.md) ⚑ | 3,637 | 258 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
 | [Beacon](entries/coding-agent/asymptote-labs-agent-beacon.md) ⚑ | 3,595 | 328 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
 | [Spotify Portal AI Plugins](entries/coding-agent/spotify-portal-ai-plugins.md) ⚑ | 3,581 | 285 | 月次 | 1 | 2026-12-15 | 2026-12-15 | 2026-12-23 | Apache-2.0 |
+| [Narrator AI CLI Skill](entries/coding-agent/narratorai-studio-narrator-ai-cli-skill.md) ⚑ | 3,527 | 465 | 停滞 | 0 | 2026-07-05 | 2026-12-23 | 2026-12-23 | MIT |
 | [anything2explainer](entries/coding-agent/vincentwei1021-anything2explainer.md) ⚑ | 3,494 | 439 | 週次 | 19 | 2026-11-21 | 2026-11-22 | 2026-12-23 | unknown |
 | [yomiyasu（よみやす）](entries/coding-agent/nanaism-yomiyasu.md) ⚑ | 3,460 | 95 | 週次 | 17 | 2026-11-22 | 2026-11-23 | 2026-12-23 | MIT |
 | [@shadcn/lint](entries/coding-agent/shadcn-ui-lint.md) ⚑ | 3,459 | 75 | 毎日 | 34 | 2026-11-02 | 2026-11-23 | 2026-12-23 | MIT |
@@ -1950,7 +1952,7 @@
 | [mstack](entries/coding-agent/mubeda-mstack.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-18 | 2026-12-20 | 2026-12-23 | Apache-2.0 |
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-23 | MIT |
 
-### エージェント基盤・スキル集（447）
+### エージェント基盤・スキル集（448）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2109,6 +2111,7 @@
 | [Oh Story](entries/agent-framework/zenstory-ai-oh-story.md) ⚑ | 9,680 | 1,344 | 毎日 | 36 | 2026-12-22 | 2026-12-22 | 2026-12-23 | MIT |
 | [Rakazo](entries/agent-framework/elie222-rakazo.md) ⚑ | 9,598 | 1,726 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
 | [Orkas](entries/agent-framework/orkas-ai-orkas.md) ⚑ | 9,559 | 568 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
+| [Monty](entries/agent-framework/pydantic-monty.md) ⚑ | 9,540 | 561 | 毎日 | 100+ | 2026-12-22 | 2026-12-23 | 2026-12-23 | MIT |
 | [firstmate](entries/agent-framework/kunchenguid-firstmate.md) ⚑ | 9,096 | 2,799 | 毎日 | 100+ | 2026-11-13 | 2026-11-23 | 2026-12-23 | MIT |
 | [CyberStrikeAI](entries/agent-framework/aipentest-cyberstrikeai.md) ⚑ | 8,964 | 2,059 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
 | [Claude Agent SDK for Python](entries/agent-framework/anthropics-claude-agent-sdk-python.md) ⚑ | 8,820 | 1,542 | 毎日 | 55 | 2026-12-17 | 2026-12-18 | 2026-12-23 | MIT |
@@ -2838,7 +2841,7 @@
 | [DWatch](entries/3d-motion/woongq-dwatch.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-15 | 2026-12-22 | 2026-12-23 | unknown |
 | [Musical Fountain](entries/3d-motion/themrboyd-musical-fountain.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-01-09 | 2026-12-22 | 2026-12-23 | unknown |
 
-### 動画生成パイプライン（312）
+### 動画生成パイプライン（313）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3044,6 +3047,7 @@
 | [LocAvatar](entries/video-gen/locraftapp-locavatar.md) ⚑ | 198 | 41 | 毎日 | 62 | 2026-12-14 | 2026-12-14 | 2026-12-23 | unknown |
 | [HyperFrames Motion Reel Skill](entries/video-gen/sunwood-ai-labs-hyperframes-motion-reel-skill.md) ⚑ | 185 | 26 | 月次 | 0 | 2026-09-29 | 2026-11-12 | 2026-12-23 | MIT |
 | [ComfyUI Panorama Stickers](entries/video-gen/nomadoor-comfyui-panorama-stickers.md) | 182 | 17 | 毎日 | 84 | 2026-11-05 | 2026-11-09 | 2026-12-23 | MIT |
+| [Video Studio kit](entries/video-gen/owlinthebarnai-video-studio-kit.md) ⚑ | 180 | 39 | 月次 | 0 | 2026-11-12 | 2026-12-23 | 2026-12-23 | unknown |
 | [Muse UGC Skills](entries/video-gen/frio99-muse-ugc-skills.md) ⚑ | 176 | 25 | 週次 | 4 | 2026-12-05 | 2026-12-21 | 2026-12-23 | MIT |
 | [SparkDiffusion / SparkStreamer](entries/video-gen/alibabaresearch-sparkdiffusion.md) ⚑ | 169 | 32 | 月次 | 3 | 2026-12-17 | 2026-12-18 | 2026-12-23 | Apache-2.0 |
 | [ObsSplat](entries/video-gen/latrixlabs-obs-splat.md) ⚑ | 168 | 11 | 週次 | 16 | 2026-12-21 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
@@ -4974,9 +4978,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（428）
+## モデル（431）
 
-### モデル推論・配信（157）
+### モデル推論・配信（160）
 
 - **[6block/GLM-5.3-Flash-GGUF](models/model-serving/6block-glm-5.3-flash-gguf.md)** ⚑
   - GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。
@@ -5096,10 +5100,16 @@
   - モデルカードによると、MemT-1.0-Proはバックボーンの注意機構と並行して動くネイティブメモリ機構を備え、対話履歴をメモリ状態に保持して後続の応答に使う。カードには、履歴をメモリに保存して平文の会話コンテキストを消去する例、メモリ状態を保存・復元する例、通常の平文コンテキストで生成する例がある。これらの機能説明と
 - **[MiniMax-M3.1-Flash-GGUF](models/model-serving/unsloth-minimax-m3.1-flash-gguf.md)** ⚑
   - MiniMaxのM3.1-FlashをGGUF形式で量子化したモデル。モデルカードは、テキスト・画像・動画を入力しテキストを出力するマルチモーダルMoEモデルと説明している。llama.cppでローカルのOpenAI互換サーバーを起動する手順も掲載されている。
+- **[Mistral 5 Flash Unbound GGUF](models/model-serving/nokeepai-mistral-5-flash-422b-a24b-unbound-gguf.md)** ⚑
+  - Mistral公式モデルカードによると、Mistral 5 Flash Previewは総422.1B・有効24.1BパラメータのMoEモデルで、テキストと画像を入力しテキストを出力する。コンテキスト長は100万トークンで、reasoning effortはlow/high/maxを選べる。配布者はこの派生版をUnbo
+- **[Mistral 5 Nano 95B A7B Unbound GGUF](models/model-serving/nokeepai-mistral-5-nano-95b-a7b-unbound-gguf.md)** ⚑
+  - Mistral 5 Nanoを基にした95B級・6.7B activeのMoEモデルを、GGUF形式でローカル推論に利用できる。配布ページは画像入力、MTP speculative decodingを含む構成を案内し、llama.cpp、LM Studio、Ollamaなどでの利用手順を掲載している。ベンチマーク値や拒
 - **[Mistral 5 Nano Basalt](models/model-serving/jesdga-mistral-5-nano-basalt.md)** ⚑
   - 配布元によると、95BパラメータのMistral 5 Nano PreviewをBasaltで実行するための重み。テキスト、画像入力、ツール呼び出し、MTPによる投機的デコードに対応する。速度は測定環境と出力内容に依存する。
 - **[Mistral 5 Nano Preview (NemoChonk 95B)](models/model-serving/mistralai-nemochonk-nano-95b-a7b-preview.md)** ⚑
   - モデルカードでは、95.2B総パラメータ・6.7BアクティブパラメータのMoEモデルで、テキストと画像を入力しテキストを出力すると説明されている。コンテキスト長は最大1Mトークン、推論 effort は low / high / max。開発元はチャット、コード生成、要約、翻訳、長文・agentic workflowな
+- **[Mistral-5-Nano-95B-A7B-Unbound-Basalt](models/model-serving/nokeepai-mistral-5-nano-95b-a7b-unbound-basalt.md)** ⚑
+  - 作者のモデルカードでは、Mistral 5 Nano UnboundをNVIDIA Blackwell向けの単一Basaltファイルとして配布し、画像入力とMTP-3投機的デコーディングを備えると説明されています。作者はRTX PRO 6000とBasalt v0.10.0での測定として、単独268〜279 tok/s
 - **[Mubit-Qwen4-35B-A3B-NGram-Memory-512](models/model-serving/mubitlabs-mubit-qwen4-35b-a3b-ngram-memory-512.md)** ⚑
   - Qwen/Qwen4-35B-A3Bをベースに、512件の事実想起を目的としたチェックポイントと9.74 MBの疎なn-gramパッチを配布。配布者は512件の正規質問で想起率100%、未見の言い換え質問で90.5%、一般能力保持テスト6/6、50件の選択的消去に0.25 msと報告している。100%想起の評価はn-g
 - **[Muse Glimmer 1.5 30B GGUF](models/model-serving/ggml-org-muse-glimmer-1.5-30b-gguf.md)** ⚑
@@ -5871,9 +5881,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1409）
+## 記事（1410）
 
-### 記事（1218）
+### 記事（1219）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -6720,6 +6730,7 @@
 - **[Steppe 2.0: AyVAE-2D、RGBAアップスケーラー、潜在空間トランスレーターの紹介](articles/2026-12-21-author-steppe-2.0-ayvae-2d-rgba.md)** ⚑
 - **[Stop Picking Models and Spend Less with Viktor (Full Guide)](articles/2026-11-13-author-stop-picking-models-and-spend-less-with-viktor-full-guide.md)** ⚑
 - **[Stop using your own Claude at work.](articles/2026-06-10-author-stop-using-your-own-claude-at-work.md)** ⚑
+- **[Strata 0.2.35 release issue: maintainer’s report and community discussion](articles/2026-12-20-author-strata-0.2.35-release-issue-maintainer-s-report-and-community-discussion.md)** ⚑
 - **[Studio 2.1: Vocal Tune, Actions and Video Tracks](articles/2026-12-21-author-studio-2.1-vocal-tune-actions-and-video-tracks.md)**
 - **[SubQ Savant 1.5のCoding Agent Index評価と料金](articles/2026-12-21-author-subq-savant-1.5-coding-agent-index.md)** ⚑
 - **[Surecraft Lab：ローカルLLM・AI研究開発の技術ノート](articles/2026-12-08-author-surecraft-lab-llm-ai.md)** ⚑
@@ -7883,6 +7894,7 @@
 - [Oh Story](entries/agent-framework/zenstory-ai-oh-story.md) — unverified / README に示された実行例や機能の実用性・再現性は独立に確認していません。
 - [Rakazo](entries/agent-framework/elie222-rakazo.md) — unverified / 本番運用でHTTPSを前段に置くこと、サンドボックスプロバイダーに応じた設定、開発時のNode.js・pnpm・Docker・Postgres等の条件がある。料金や未記載のプロバイダー条件はREADMEだけでは確認できない。
 - [Orkas](entries/agent-framework/orkas-ai-orkas.md) — unverified / README記載の機能説明に基づく。各エージェントの実際の性能、動作条件、依存関係は確認していない。
+- [Monty](entries/agent-framework/pydantic-monty.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は「无需沙箱」（サンドボックス不要）と述べるが、公式READMEはMontyをPythonサンドボックスとして説明している。また投稿のMonty 0.004msという測定値は、READMEの稼働中プールから1ms未満という記載と異なる。 投稿の「无需沙箱（サンドボックス不要）」は公式READMEの説明と食い違う。Monty自体がサンドボックスとして説明されている。また投稿の0.004msという数値はREADMEの「稼働中プールから1ms未満」という記載と一致せず、同じ測定条件か確認できない。
 - [firstmate](entries/agent-framework/kunchenguid-firstmate.md) — unverified / 実際の効果や、記載された要件以外の依存関係・実行条件は未検証。
 - [CyberStrikeAI](entries/agent-framework/aipentest-cyberstrikeai.md) — unverified / 認可前提: README と security-model.md が「所有または明示的に許可されたシステムにのみ使用」と明記する高権限ツール。WebShell 管理・内蔵 C2（リスナー、暗号化ビーコン、セッション、ペイロード生成）・Metasploit / mimikatz / responder などのポストエクスプロイト系レシピを含み、認可なき標的への実行は違法行為になり得る。実装上の注意として、security-model.md は「c2.enabled: false unless required」を本番基準とする一方、リポジトリ同梱の config.example.yaml は `c2: enabled: true`（省略時も既定で有効とのコメント付き）であり、既定値の解釈が文書間で一致しない。HTTP API はトークンをクエリ文字列でも受け付けるため、ログ経由の漏えいに注意。プロンプトインジェクションは標的側の応答がエージェントのツール選択に影響し得る脅威として security-model.md 自身が挙げている。未検証範囲: 有効性（検出率・成功率）の第三者実測は無く、README の網羅性主張とベンチマーク非公開のまま。実運用での誤検知率、C2/WebShell の検知回避性能、マルチエージェント編成の品質は未確認。
 - [Claude Agent SDK for Python](entries/agent-framework/anthropics-claude-agent-sdk-python.md) — unverified / 一次資料で未確認: 実行条件。
@@ -8856,6 +8868,7 @@
 - [Steppe 2.0: AyVAE-2D、RGBAアップスケーラー、潜在空間トランスレーターの紹介](articles/2026-12-21-author-steppe-2.0-ayvae-2d-rgba.md) — unverified / SOTA、速度、品質指標、学習可能性などの比較は記事内の作者の報告であり、独立した再現確認はしていない。記事で紹介されたSteppe 2.0のモデル仕様と現行の公式READMEの掲載内容は同一とは限らないため、利用時は対象モデルと版を確認すること。
 - [Stop Picking Models and Spend Less with Viktor (Full Guide)](articles/2026-11-13-author-stop-picking-models-and-spend-less-with-viktor-full-guide.md) — unverified / 月30ドルの節約と作業時間の短縮は著者の自己申告で、独立検証された結果ではありません。記事はViktorとの有料パートナーシップです。
 - [Stop using your own Claude at work.](articles/2026-06-10-author-stop-using-your-own-claude-at-work.md) — unverified / Samsungでの事例、法的責任や訴訟に関する説明、各社のデータ保持・設定に関する全記述は独立に確認していない。実際の扱いはサービス、プラン、設定、勤務先の規則や適用法によって異なる。
+- [Strata 0.2.35 release issue: maintainer’s report and community discussion](articles/2026-12-20-author-strata-0.2.35-release-issue-maintainer-s-report-and-community-discussion.md) — unverified / 欠落の規模や原因、Claude Codeが意図的に削除したという説明は、この記事内の開発者報告であり独立に確認されていない。コメント欄の推測を事実として扱わないこと。
 - [SubQ Savant 1.5のCoding Agent Index評価と料金](articles/2026-12-21-author-subq-savant-1.5-coding-agent-index.md) — unverified / ベンチマーク結果および料金はArtificial Analysisの記事に記載された内容。記事に示された評価結果を独立に再現・検証したものではなく、実用上の再現性も未確認。
 - [Surecraft Lab：ローカルLLM・AI研究開発の技術ノート](articles/2026-12-08-author-surecraft-lab-llm-ai.md) — unverified / 手法と性能・速度の数値は記事著者の報告です。独立した再現・実用検証は未確認です。
 - [Swift Qwen4-35B-A3B 公開投稿](articles/2026-12-11-author-swift-qwen4-35b-a3b.md) — unverified / 速度、トークン削減率、ベンチマーク精度の主張は作者の報告。測定条件の詳細と独立した再現結果は、この投稿から確認できないため unverified。
@@ -9356,6 +9369,7 @@
 - [DS Harness Remote](entries/coding-agent/liguobao-ds-harness-remote.md) — unverified / アカウント登録には招待コードが必要とREADMEに記載。招待コードの入手条件、利用料金は資料から確認できない。
 - [Beacon](entries/coding-agent/asymptote-labs-agent-beacon.md) — unverified / 最新版のタグ・公開日時、投稿にある beacon handoff resume の具体的な挙動、エージェント間の再利用による時間短縮や成功率、Beacon Cloudの料金は未確認。対話セットアップではBeacon Cloudが事前選択され、確定すると収集した履歴の転送が始まる。
 - [Spotify Portal AI Plugins](entries/coding-agent/spotify-portal-ai-plugins.md) — unverified / X投稿の「トークン費用を90%削減」という効果はREADMEで確認できず、独立した実測結果も確認していない。READMEはshuntをClaude Code限定と記載しているが、具体的な設定、対応するワーカーモデル、削減効果の測定条件はこの資料からは不明。
+- [Narrator AI CLI Skill](entries/coding-agent/narratorai-studio-narrator-ai-cli-skill.md) — unverified / 作者は複数プラットフォームでの動作を「Verified」と記載しているが、ここでは独立した動作確認をしていない。APIキーの取得条件や料金、API利用上限はREADMEに記載がなく不明。README記載の機能・リソース数・対応状況は作者の説明。
 - [anything2explainer](entries/coding-agent/vincentwei1021-anything2explainer.md) — unverified / READMEが対応言語として示すのは中国語と英語です。日本語対応は確認できません。Windowsでのフルレンダリングも未検証と記載されています。 GitHub APIでライセンスを確認できていません。
 - [yomiyasu（よみやす）](entries/coding-agent/nanaism-yomiyasu.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [@shadcn/lint](entries/coding-agent/shadcn-ui-lint.md) — unverified / README記載の評価結果とコスト削減率は作者による報告で、独立した実測としては確認していない。
@@ -10854,8 +10868,11 @@
 - [Maxwell-V1-Flash](models/model-serving/maxwell-model-maxwell-v1-flash.md) — unverified / unverified。評価値は開発元の報告。投稿の全面的な優位性は確認できず、公式表でも劣る指標がある。6.7倍は256K・同形状のカーネル比較であり、推論全体の高速化ではない。DGX Spark単体での動作条件は確認できない。
 - [MemT-1.0-Pro](models/model-serving/memtensor-memt-1.0-pro.md) — unverified / ベンチマーク値および長い履歴を扱う効果は、モデルカードと技術レポートに記載された提供者側の報告であり、独立実測ではない。実用時の性能や再現性は未確認。Proの検証済み環境として記載された依存バージョンはあるが、必要GPU容量などの具体的な実行資源条件はモデルカードに明記されていない。
 - [MiniMax-M3.1-Flash-GGUF](models/model-serving/unsloth-minimax-m3.1-flash-gguf.md) — unverified / 投稿者は2-bit版のサイズを143.9GB、評価でのtop-1 token agreementを91.5%と述べているが、モデルカード本文ではこの数値を確認できなかった。数値と実用上の効果は投稿者の主張として扱い、独立した再現結果とはみなさない。モデルカードの実行手順も実機では未検証。
+- [Mistral 5 Flash Unbound GGUF](models/model-serving/nokeepai-mistral-5-flash-422b-a24b-unbound-gguf.md) — unverified / 投稿者が示すFlashの明示的拒否率・MMLU・GPQA・HumanEvalの値は、確認したMistral公式資料では同じ条件の個別裏付けがない。公式資料の安全評価値は別の評価対象であり、これらの値の裏付けにはならない。対象GGUFページ本文を今回取得できず、配布ファイル一覧・容量と派生版固有の実行条件は未確認。公式READMEの手順はMistral公式チェックポイント向けで、このGGUF派生版への適用は確認できていない。
+- [Mistral 5 Nano 95B A7B Unbound GGUF](models/model-serving/nokeepai-mistral-5-nano-95b-a7b-unbound-gguf.md) — unverified / 投稿のベンチマーク値は、対象GGUFページ内の配布者記載値と一部一致しない。GGUFページではGPQA-Diamond 86.36%、MMLU 86.33%、HumanEval 94.51%、明示的拒否率0.2%と記載され、投稿の91.3%、88.4%、98.2%、0.0%とは異なる。測定条件や値の適用対象を確定できないため、投稿値をこのGGUFの確定性能として扱わない。実用性能は独立検証していない。
 - [Mistral 5 Nano Basalt](models/model-serving/jesdga-mistral-5-nano-basalt.md) — unverified / 投稿にある16GB VRAM構成とエキスパート約47GBという内訳は、確認した公式ガイドの5060 Ti単独測定では明記されていない。速度は配布者の測定値で、構成や出力内容に依存する。
 - [Mistral 5 Nano Preview (NemoChonk 95B)](models/model-serving/mistralai-nemochonk-nano-95b-a7b-preview.md) — unverified / モデルカード記載の性能・対応ハードウェア・ベンチマークは提供者の説明。独立した実行・再現性は確認していない。投稿者によるQwen4とのAttention方式およびKVキャッシュ使用量の比較は一次資料で確認できず、比較条件も不明。ライセンスはHugging Faceのメタデータで「other」、モデルカード上の名称は「Mistral 5 Ecosystem Open-Weight License」。利用条件の詳細はLICENSE.mdを確認すること。
+- [Mistral-5-Nano-95B-A7B-Unbound-Basalt](models/model-serving/nokeepai-mistral-5-nano-95b-a7b-unbound-basalt.md) — unverified / 元投稿の性能値にはモデルカード記載との差があります。モデルカードでは拒否率はlow/high/maxで0.0%/0.0%/1.56%（投稿は0.0%）、MMLU 86.33%、GPQA-Diamond 86.36%、HumanEval 94.51%（投稿のFlash値とは対象モデルも異なる）と記載されています。性能値は作者の報告であり、独立検証は未確認です。モデルカードは安全レイヤーを追加していないと述べ、利用者独自のモデレーションを勧めています。
 - [Mubit-Qwen4-35B-A3B-NGram-Memory-512](models/model-serving/mubitlabs-mubit-qwen4-35b-a3b-ngram-memory-512.md) — unverified / 評価値は配布者のモデルカードに記載された報告で、独立した再現・検証は未確認。公開された評価データと全条件の詳細も確認できていない。
 - [Muse Glimmer 1.5 30B GGUF](models/model-serving/ggml-org-muse-glimmer-1.5-30b-gguf.md) — unverified / 実機での動作、必要メモリ、性能は未確認。自然言語の対応範囲と日本語対応は、このモデルカードでは確認できない。
 - [Muse Glimmer 1.5 30B GGUF（Unsloth配布）](models/model-serving/unsloth-muse-glimmer-1.5-30b-gguf.md) — unverified / 17GBはUnslothがMuse Glimmer 1.0の短い会話を基に示した4-bitのRAM+VRAM目安で、1.5の全条件での必要量や実測値ではない。画像・動画ではmmprojとKV cache分の追加メモリが必要で、長いコンテキストもメモリを多く使う。
@@ -11996,6 +12013,7 @@
 - [How to enable P2P on NVIDIA GeForce GPUs](entries/other/cinderella-man-how-to-enable-p2p-on-nvidia-gpus.md) — unverified / 実験的なパッチ済みカーネルドライバーを読み込む手順で、READMEはマシン停止やGPUメモリ破損の可能性を明記している。カーネル更新・ロールバック手順は未実行とされる。ライセンスはGitHub API上でunknown。 GitHub APIでライセンスを確認できていません。
 - [dsh-pet-live2d](entries/other/a8chann-dsh-pet-live2d.md) — unverified / APIのlicense値はunknown。READMEのバッジにはMIT + CC BY-NC-SA 4.0とあるが、ライセンスの適用範囲は添付READMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。
 - [UnSynapsed](entries/other/remesis-unsynapsed.md) — unverified / READMEによると、実機での検証、macOS・Linuxのネイティブ環境でのテスト、旧形式のインポート、重複処理、一部のWindowsドライバー依存のキー変更には未完了の点があります。対応状況はデバイスカタログで確認してください。
+- [fastforks](entries/other/kleinicke-fastforks.md) — unverified / 投稿にある「SAM 3.1対応」はREADMEでは確認できず、READMEに記載されたのはSAM 3です。ComfyUIノードの導入手順や各モデルの商用利用条件の詳細は、添付READMEの範囲では確認できません。
 - [BeanMic](entries/other/forrestchang-beanmic.md) — unverified / READMEの機能・効果の説明は作者による記述です。READMEにはApple Silicon・ファームウェア04.92でのテスト記載がありますが、ここでは実用性や再現性を独立に確認していません。
 - [Metrocity](entries/other/itz-agasta-metrocity.md) — unverified / 一次資料で未確認: 依存関係。
 - [Papero Engine](entries/other/joshpuckett-papero-engine.md) — unverified / README記載の機能・効果と手順は独立実測していない。実用時の結果と再現性は未確認。「百行級」という投稿の規模表現もREADMEでは確認できない。
@@ -12721,6 +12739,7 @@
 - [ComfyUI-Steppe](entries/video-gen/tensorforger-comfyui-steppe.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [LocAvatar](entries/video-gen/locraftapp-locavatar.md) — unverified / READMEが示す対応環境はLinux（CUDA）。投稿にあるWindows統合パッケージはこのリポジトリの手順として確認できない。利用条件を含むライセンスの詳細は添付READMEから確認できない。 GitHub APIでライセンスを確認できていません。
 - [HyperFrames Motion Reel Skill](entries/video-gen/sunwood-ai-labs-hyperframes-motion-reel-skill.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Video Studio kit](entries/video-gen/owlinthebarnai-video-studio-kit.md) — unverified / READMEでは第三者コードは各自のライセンスに従うとされているが、本リポジトリのライセンスは確認できていない。macOSとLinuxは未テストと記載されている。 GitHub APIでライセンスを確認できていません。
 - [Muse UGC Skills](entries/video-gen/frio99-muse-ugc-skills.md) — unverified / unverified。実用性・再現性は未確認。著者の避坑清単は主に室内で一人が商品を持ってスマホ撮影する場面を対象とする。屋外・複数人・非英語の口播などの検証範囲は不明。
 - [SparkDiffusion / SparkStreamer](entries/video-gen/alibabaresearch-sparkdiffusion.md) — unverified / 速度向上値はREADMEに記載された作者側の主張で、独立実測ではない。SparkStreamerのH3アダプターとベースモデルはMiniMax H3 Community Licenseの条件が適用され、Apache-2.0ではない。
 - [ObsSplat](entries/video-gen/latrixlabs-obs-splat.md) — unverified / 一次資料で未確認: 有効性・実行条件。

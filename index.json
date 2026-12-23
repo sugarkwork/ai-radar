@@ -1,5 +1,5 @@
 {
-  "count": 6413,
+  "count": 6421,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -20018,6 +20018,37 @@
       "last_release_at": "2026-11-16",
       "path": "entries/agent-framework/orkas-ai-orkas.md",
       "summary": "VideoStudioの参照動画再現では、読み取り可能な動画ファイルと自分の素材を与え、構成・視覚的なスタイル・編集テンポを分析させて制作前に計画を確認する。ソーシャルプラットフォームの共有リンクから動画をダウンロードする機能はなく、カメラ動作や人物演技、フレーム単位の一致は保証されないとREADMEに記載されている。"
+    },
+    {
+      "name": "Monty",
+      "genre": "agent-framework",
+      "url": "https://github.com/pydantic/monty",
+      "repo": "pydantic/monty",
+      "license": "MIT",
+      "stars": 9540,
+      "language": "Rust",
+      "created": "2023-05-28",
+      "updated": "2026-12-22",
+      "forks": 561,
+      "open_issues": 303,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 32308,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は「无需沙箱」（サンドボックス不要）と述べるが、公式READMEはMontyをPythonサンドボックスとして説明している。また投稿のMonty 0.004msという測定値は、READMEの稼働中プールから1ms未満という記載と異なる。 投稿の「无需沙箱（サンドボックス不要）」は公式READMEの説明と食い違う。Monty自体がサンドボックスとして説明されている。また投稿の0.004msという数値はREADMEの「稼働中プールから1ms未満」という記載と一致せず、同じ測定条件か確認できない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/wngxiochun41015/status/2135383342249877857"
+      ],
+      "fetched_at": "2026-12-23T07:13:35.604446+00:00",
+      "path": "entries/agent-framework/pydantic-monty.md",
+      "summary": "公式READMEでは、AI生成コードを実行するPythonサンドボックスとして紹介されている。ファイルシステム、環境変数、ネットワークにはサンドボックス内から直接アクセスできず、渡した関数やマウントを通じてホストに接続する。"
     },
     {
       "name": "firstmate",
@@ -45052,6 +45083,24 @@
       "path": "articles/2026-06-10-author-stop-using-your-own-claude-at-work.md"
     },
     {
+      "name": "Strata 0.2.35 release issue: maintainer’s report and community discussion",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yp6p2z/claude_sabotaged_latest_strata_0235_release/",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "欠落の規模や原因、Claude Codeが意図的に削除したという説明は、この記事内の開発者報告であり独立に確認されていない。コメント欄の推測を事実として扱わないこと。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135500650062528882"
+      ],
+      "fetched_at": "2026-12-23T07:03:39.605907+00:00",
+      "path": "articles/2026-12-20-author-strata-0.2.35-release-issue-maintainer-s-report-and-community-discussion.md"
+    },
+    {
       "name": "Studio 2.1: Vocal Tune, Actions and Video Tracks",
       "genre": "article",
       "url": "https://suno.com/blog/studio-2-1",
@@ -58380,6 +58429,37 @@
       "fetched_at": "2026-12-15T18:20:08.949661+00:00",
       "path": "entries/coding-agent/spotify-portal-ai-plugins.md",
       "summary": "公式READMEによると、Spotify PortalのClaude Code、Codex、Cursor、pi向けプラグイン。カタログや技術文書の検索、サービス概要の作成、Portal actionsの確認・実行などのワークフローを提供する。任意のshuntプラグインは、Claude Code向けに、I/O負荷の高い作"
+    },
+    {
+      "name": "Narrator AI CLI Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/NarratorAI-Studio/narrator-ai-cli-skill",
+      "repo": "NarratorAI-Studio/narrator-ai-cli-skill",
+      "license": "MIT",
+      "stars": 3527,
+      "language": "unknown",
+      "created": "2026-03-19",
+      "updated": "2026-07-05",
+      "forks": 465,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 88,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は複数プラットフォームでの動作を「Verified」と記載しているが、ここでは独立した動作確認をしていない。APIキーの取得条件や料金、API利用上限はREADMEに記載がなく不明。README記載の機能・リソース数・対応状況は作者の説明。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2135574364942918140"
+      ],
+      "fetched_at": "2026-12-23T07:17:17.221414+00:00",
+      "path": "entries/coding-agent/narratorai-studio-narrator-ai-cli-skill.md",
+      "summary": "AIエージェントにこのスキルを導入し、別途インストールした narrator-ai-cli を使って映画ナレーション動画を作成するための手順と参照情報を提供する。READMEは、スクリプト作成、素材選択、動画合成までのパイプライン、音声合成・音声クローン、エラー処理や費用見積もりの手順を説明している。映画約100本、B"
     },
     {
       "name": "anything2explainer",
@@ -108741,6 +108821,54 @@
       "summary": "MiniMaxのM3.1-FlashをGGUF形式で量子化したモデル。モデルカードは、テキスト・画像・動画を入力しテキストを出力するマルチモーダルMoEモデルと説明している。llama.cppでローカルのOpenAI互換サーバーを起動する手順も掲載されている。"
     },
     {
+      "name": "Mistral 5 Flash Unbound GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/nokeepai/Mistral-5-Flash-422B-A24B-Unbound-GGUF",
+      "model": "nokeepai/Mistral-5-Flash-422B-A24B-Unbound-GGUF",
+      "license": "other",
+      "downloads": 8,
+      "likes": 6,
+      "created": "2026-12-21",
+      "updated": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が示すFlashの明示的拒否率・MMLU・GPQA・HumanEvalの値は、確認したMistral公式資料では同じ条件の個別裏付けがない。公式資料の安全評価値は別の評価対象であり、これらの値の裏付けにはならない。対象GGUFページ本文を今回取得できず、配布ファイル一覧・容量と派生版固有の実行条件は未確認。公式READMEの手順はMistral公式チェックポイント向けで、このGGUF派生版への適用は確認できていない。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135539793358663871"
+      ],
+      "fetched_at": "2026-12-23T07:11:12Z",
+      "path": "models/model-serving/nokeepai-mistral-5-flash-422b-a24b-unbound-gguf.md",
+      "summary": "Mistral公式モデルカードによると、Mistral 5 Flash Previewは総422.1B・有効24.1BパラメータのMoEモデルで、テキストと画像を入力しテキストを出力する。コンテキスト長は100万トークンで、reasoning effortはlow/high/maxを選べる。配布者はこの派生版をUnbo"
+    },
+    {
+      "name": "Mistral 5 Nano 95B A7B Unbound GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/nokeepai/Mistral-5-Nano-95B-A7B-Unbound-GGUF",
+      "model": "nokeepai/Mistral-5-Nano-95B-A7B-Unbound-GGUF",
+      "license": "other",
+      "downloads": 0,
+      "likes": 14,
+      "created": "2026-12-20",
+      "updated": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿のベンチマーク値は、対象GGUFページ内の配布者記載値と一部一致しない。GGUFページではGPQA-Diamond 86.36%、MMLU 86.33%、HumanEval 94.51%、明示的拒否率0.2%と記載され、投稿の91.3%、88.4%、98.2%、0.0%とは異なる。測定条件や値の適用対象を確定できないため、投稿値をこのGGUFの確定性能として扱わない。実用性能は独立検証していない。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135539793358663871"
+      ],
+      "fetched_at": "2026-12-23T07:10:34.042797+00:00",
+      "path": "models/model-serving/nokeepai-mistral-5-nano-95b-a7b-unbound-gguf.md",
+      "summary": "Mistral 5 Nanoを基にした95B級・6.7B activeのMoEモデルを、GGUF形式でローカル推論に利用できる。配布ページは画像入力、MTP speculative decodingを含む構成を案内し、llama.cpp、LM Studio、Ollamaなどでの利用手順を掲載している。ベンチマーク値や拒"
+    },
+    {
       "name": "Mistral 5 Nano Basalt",
       "genre": "model-serving",
       "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
@@ -108787,6 +108915,30 @@
       "fetched_at": "2026-12-17T23:18:34Z",
       "path": "models/model-serving/mistralai-nemochonk-nano-95b-a7b-preview.md",
       "summary": "モデルカードでは、95.2B総パラメータ・6.7BアクティブパラメータのMoEモデルで、テキストと画像を入力しテキストを出力すると説明されている。コンテキスト長は最大1Mトークン、推論 effort は low / high / max。開発元はチャット、コード生成、要約、翻訳、長文・agentic workflowな"
+    },
+    {
+      "name": "Mistral-5-Nano-95B-A7B-Unbound-Basalt",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/nokeepai/Mistral-5-Nano-95B-A7B-Unbound-Basalt",
+      "model": "nokeepai/Mistral-5-Nano-95B-A7B-Unbound-Basalt",
+      "license": "other",
+      "downloads": 0,
+      "likes": 12,
+      "created": "2026-12-20",
+      "updated": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の性能値にはモデルカード記載との差があります。モデルカードでは拒否率はlow/high/maxで0.0%/0.0%/1.56%（投稿は0.0%）、MMLU 86.33%、GPQA-Diamond 86.36%、HumanEval 94.51%（投稿のFlash値とは対象モデルも異なる）と記載されています。性能値は作者の報告であり、独立検証は未確認です。モデルカードは安全レイヤーを追加していないと述べ、利用者独自のモデレーションを勧めています。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135539793358663871"
+      ],
+      "fetched_at": "2026-12-23T07:10:34Z",
+      "path": "models/model-serving/nokeepai-mistral-5-nano-95b-a7b-unbound-basalt.md",
+      "summary": "作者のモデルカードでは、Mistral 5 Nano UnboundをNVIDIA Blackwell向けの単一Basaltファイルとして配布し、画像入力とMTP-3投機的デコーディングを備えると説明されています。作者はRTX PRO 6000とBasalt v0.10.0での測定として、単独268〜279 tok/s"
     },
     {
       "name": "Mubit-Qwen4-35B-A3B-NGram-Memory-512",
@@ -146794,6 +146946,37 @@
       "summary": "公式READMEでは、ボタンの再割り当てやショートカット、HyperShiftの第2レイヤー、キー入力・クリックの記録とマクロ編集、DPI段階・スクロール・ポーリングレートの調整、ライティングやスリープ・低バッテリー閾値の設定を説明しています。対応状況はOS・デバイスにより異なるため、公式デバイスカタログで確認してくだ"
     },
     {
+      "name": "fastforks",
+      "genre": "other",
+      "url": "https://github.com/kleinicke/fastforks",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「SAM 3.1対応」はREADMEでは確認できず、READMEに記載されたのはSAM 3です。ComfyUIノードの導入手順や各モデルの商用利用条件の詳細は、添付READMEの範囲では確認できません。",
+      "repo": "kleinicke/fastforks",
+      "stars": 82,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 293165,
+      "language": "Python",
+      "created": "2026-11-03",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 12,
+      "commits_90d": 28,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135501175063785772"
+      ],
+      "fetched_at": "2026-12-23T07:11:42.622160+00:00",
+      "path": "entries/other/kleinicke-fastforks.md",
+      "summary": "公式READMEは、深度推定、セグメンテーション、背景除去、OCR、フレーム補間、アップスケール、姿勢推定などの画像・映像系タスクを挙げています。SAM 3のテキスト概念によるセグメンテーションとFlorence-2のvision-language機能も記載されています。READMEによると、モデルIDを指定して読み込"
+    },
+    {
       "name": "BeanMic",
       "genre": "other",
       "url": "https://github.com/forrestchang/beanmic",
@@ -172537,6 +172720,37 @@
       "type": "repo",
       "path": "entries/video-gen/nomadoor-comfyui-panorama-stickers.md",
       "summary": "360°パノラマの中に画像・動画・3Dを配置し、任意の視点から撮影する ComfyUI ノード群。撮った一部を画像生成モデルで修正し、**元の位置に戻す**往復をワークフロー内で完結できる。"
+    },
+    {
+      "name": "Video Studio kit",
+      "genre": "video-gen",
+      "url": "https://github.com/owlinthebarnai/video-studio-kit",
+      "repo": "owlinthebarnai/video-studio-kit",
+      "license": "unknown",
+      "stars": 180,
+      "language": "JavaScript",
+      "created": "2026-11-12",
+      "updated": "2026-11-12",
+      "forks": 39,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 142055,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは第三者コードは各自のライセンスに従うとされているが、本リポジトリのライセンスは確認できていない。macOSとLinuxは未テストと記載されている。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/CY160909/status/2122818060172320782"
+      ],
+      "fetched_at": "2026-12-23T07:17:17.439496+00:00",
+      "path": "entries/video-gen/owlinthebarnai-video-studio-kit.md",
+      "summary": "READMEの説明では、ローカルWebアプリで109種類のスタイルから選び、プロンプトを入力すると、Claude Codeがシーンごとの時間・映像・ナレーション・画面テキストなどを含む台本を作成する。台本を編集し、音楽と任意の音声を選んで検証・生成し、MP4にまとめる。READMEによると、93スタイルには5秒のプレビ"
     },
     {
       "name": "Muse UGC Skills",
