@@ -383,14 +383,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-22T17:10:35Z",
-      "forks": 1753,
+      "fetched_at": "2026-12-23T18:41:22Z",
+      "forks": 1754,
       "last_release": "v5.7.290",
       "last_release_at": "2026-12-21",
-      "open_issues": 674,
-      "size_kb": 2328066,
-      "stars": 30385,
-      "updated": "2026-12-22"
+      "open_issues": 675,
+      "size_kb": 2336247,
+      "stars": 30445,
+      "updated": "2026-12-23"
     },
     "5151561/trackr": {
       "archived": false,
@@ -2831,16 +2831,16 @@
     "arduino/arduino-cli": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 22,
-      "commits_90d": 36,
-      "fetched_at": "2026-12-22T17:10:48Z",
+      "commits_30d": 24,
+      "commits_90d": 38,
+      "fetched_at": "2026-12-23T18:41:34Z",
       "forks": 511,
       "last_release": "v1.6.1",
       "last_release_at": "2026-12-17",
       "open_issues": 287,
-      "size_kb": 71131,
+      "size_kb": 71142,
       "stars": 5120,
-      "updated": "2026-12-21"
+      "updated": "2026-12-23"
     },
     "ardupilot/ardupilot": {
       "archived": false,
@@ -10897,14 +10897,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-22T17:38:34Z",
+      "fetched_at": "2026-12-23T18:41:46Z",
       "forks": 5111,
       "last_release": "",
       "last_release_at": "",
-      "open_issues": 1160,
-      "size_kb": 37464,
-      "stars": 60542,
-      "updated": "2026-12-22"
+      "open_issues": 886,
+      "size_kb": 37490,
+      "stars": 60611,
+      "updated": "2026-12-23"
     },
     "heterodoxin/abliteratedoutthebox": {
       "archived": false,
@@ -16875,13 +16875,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-22T17:10:40Z",
-      "forks": 10016,
+      "fetched_at": "2026-12-23T18:41:26Z",
+      "forks": 10027,
       "last_release": "v0.0.11",
       "last_release_at": "2026-12-14",
-      "open_issues": 27,
+      "open_issues": 28,
       "size_kb": 3465,
-      "stars": 15218,
+      "stars": 15275,
       "updated": "2026-12-18"
     },
     "minorun365/minorun-blog-skill": {
@@ -16903,14 +16903,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-22T17:10:44Z",
-      "forks": 7907,
+      "fetched_at": "2026-12-23T18:41:29Z",
+      "forks": 7918,
       "last_release": "v1.21.0",
       "last_release_at": "2026-12-11",
-      "open_issues": 317,
-      "size_kb": 98348,
-      "stars": 69508,
-      "updated": "2026-12-22"
+      "open_issues": 331,
+      "size_kb": 98509,
+      "stars": 69546,
+      "updated": "2026-12-23"
     },
     "miounet11/life-kline": {
       "archived": false,
