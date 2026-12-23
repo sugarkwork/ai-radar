@@ -1,5 +1,5 @@
 {
-  "count": 6353,
+  "count": 6357,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11706,6 +11706,37 @@
       "fetched_at": "2026-12-21T19:50:10.322283+00:00",
       "path": "entries/3d-motion/gokayfem-spectral.md",
       "summary": "公式READMEによると、WebGL 2で動くGaussian Splattingエディター。内蔵の中庭シーンでは物体の追加・削除、材質変更、照明プリセット、3Dブラシ編集、比較、PNGスナップショットが利用できます。READMEでは、カメラを動かしても材質マップが表面に固定されると説明されています。PLYまたはSPL"
+    },
+    {
+      "name": "humanoid-clips",
+      "genre": "3d-motion",
+      "url": "https://github.com/IAFahim/humanoid-clips",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿抜粋はTポーズを除いて84クリップと述べるが、READMEはUAL1_Standard.fbxとUAL2_Standard.fbxの合計86クリップを記載。数え方または版の違いは確認できない。 投稿抜粋はTポーズを除き84クリップと述べる一方、READMEはUAL1_Standard.fbxとUAL2_Standard.fbxの合計86クリップと記載。数え方や版の違いはREADMEだけでは確定できない。README記載のリターゲット検証結果は作者側の報告であり、独立した再現確認ではない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "IAFahim/humanoid-clips",
+      "stars": 22,
+      "forks": 1,
+      "open_issues": 1,
+      "size_kb": 9758,
+      "language": "Python",
+      "created": "2026-12-04",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 10,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135374803251179885"
+      ],
+      "fetched_at": "2026-12-23T05:01:38.584680+00:00",
+      "path": "entries/3d-motion/iafahim-humanoid-clips.md",
+      "summary": "公式READMEでは、Humanoidキャラクターで再生できるUnity向けアニメーションクリップ集と説明されている。READMEは86クリップを対象にしたリターゲット検証結果も報告しているが、これはリポジトリ作者側の測定報告。"
     },
     {
       "name": "Feather Engine",
@@ -46504,6 +46535,24 @@
       "path": "articles/2026-11-11-author-we-benchmarked-coding-agent-harnesses.-thinking-harder-beat-all-of-them.md"
     },
     {
+      "name": "We are entering the software singularity",
+      "genre": "article",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "開発速度、AI生成コードの割合、欠陥の減少などは著者が報告・主張している内容で、この確認では独立検証していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/stretchcloud/status/2135457850545553620"
+      ],
+      "fetched_at": "2026-12-23T04:49:06.211066+00:00",
+      "path": "articles/2026-12-21-author-we-are-entering-the-software-singularity.md"
+    },
+    {
       "name": "We improved 15 LLMs at coding in one afternoon. Only the harness changed.",
       "genre": "article",
       "url": "https://stencil.so/blog/the-harness-problem",
@@ -68695,6 +68744,37 @@
       "fetched_at": "2026-12-01T19:18:09.119261+00:00",
       "path": "entries/coding-agent/egorvasile-beecode.md",
       "summary": "自然言語でタスクを指示し、エージェントにファイルの確認・編集、プロジェクト内検索、コマンド実行をさせられる。ツール権限は設定可能。OpenAI互換プロバイダーまたは組み込みプロバイダーを選べる。スキル、プラグイン、MCPサーバーで拡張できる。デスクトップ版はプロジェクトごとにチャットやサブエージェントをまとめ、ツール呼"
+    },
+    {
+      "name": "Muse-Engram",
+      "genre": "coding-agent",
+      "url": "https://github.com/lna-lab/Muse-Engram",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は自作ベンチのスコア向上を報告していますが、独立した実測としては確認していません。README記載の小規模な合成テストでも、広範な推論改善は未確認とされています。",
+      "repo": "lna-lab/Muse-Engram",
+      "stars": 16,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 854,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Tono_Ken3/status/2135301759723835412"
+      ],
+      "fetched_at": "2026-12-23T05:00:29.801705+00:00",
+      "path": "entries/coding-agent/lna-lab-muse-engram.md",
+      "summary": "READMEによると、Muse-Engramはプロジェクトごとの経験をローカルに保存し、対応するチェックが通ったときに確認済みコマンドを記録します。新しいClaude Codeセッションで過去の経験をテキストとして参照できます。READMEは、モデルの重みを変更しないこと、通常構成ではMCPサーバー・スケジューラー・第"
     },
     {
       "name": "jev-sentinel",
@@ -173460,6 +173540,37 @@
       "fetched_at": "2026-11-17T06:23:21.679357+00:00",
       "path": "entries/video-gen/doublesq97-ui-su-card-to-video.md",
       "summary": "HTML/CSSで16:9の図カードを作成し、HyperFrames/GSAPまたは他のWebレンダリング方式で簡単な動きを付け、FFmpegで映像と音声を合成してMP4動画を作成する。音声ファイルがない場合は無音の仮音声で手順を試せる。"
+    },
+    {
+      "name": "Kawaii Shorts",
+      "genre": "video-gen",
+      "url": "https://github.com/Fukahi/kawaii-shorts",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順の出典は公式READMEです。この候補の独立した再現確認はしていません。READMEではWindowsは非対応、macOSとWSL2は未確認とされています。",
+      "repo": "Fukahi/kawaii-shorts",
+      "stars": 16,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 23198,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135359717836812418"
+      ],
+      "fetched_at": "2026-12-23T05:02:54.724720+00:00",
+      "path": "entries/video-gen/fukahi-kawaii-shorts.md",
+      "summary": "公式READMEによると、PSDのキャラクターパーツとJSON台本から、音声・字幕・動き・音を含む1080×1920、30fpsの縦型動画を書き出します。台本ではセリフの読み、表情、セリフごとの演出などを指定します。READMEは、呼吸・まばたき・視線の動き、髪などのばね物理、音量に合わせた口の動きも説明しています。B"
     },
     {
       "name": "Remotion Render Server Template",
