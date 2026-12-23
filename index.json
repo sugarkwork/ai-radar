@@ -1,5 +1,5 @@
 {
-  "count": 6153,
+  "count": 6158,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31677,6 +31677,24 @@
       "path": "articles/2026-12-16-author-clo-virtual-fashion-releases-marvelous-designer-2026.2.md"
     },
     {
+      "name": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.35114",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文著者による実験結果と報告であり、独立した再現確認は未実施。実用環境での有効性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2135389902690787621"
+      ],
+      "fetched_at": "2026-12-23T01:04:12.030260+00:00",
+      "path": "articles/2026-12-21-author-cls-rsi-complementary-learning-systems-for-recursive-self-improving-agents.md"
+    },
+    {
       "name": "CNCF、OpenShellをSandboxプロジェクトとして迎え、AIエージェントのランタイム管理を紹介",
       "genre": "article",
       "url": "https://www.cncf.io/announcements/2026/11/10/cncf-hits-major-milestones-with-global-community-growth-record-industry-investment-and-a-new-generation-of-projects-to-build-ai-systems-in-production/",
@@ -41939,6 +41957,22 @@
       "path": "articles/2026-11-16-author-running-usable-30b-and-working-120b-models-on-ios-plus-kokoro-tts-and-whisper-st.md"
     },
     {
+      "name": "R³ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.35479",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2135500360261452183"
+      ],
+      "fetched_at": "2026-12-23T01:03:14.242743+00:00",
+      "path": "articles/2026-12-21-author-r-rsi-freedom-one-model-three-roles-and-the-ability-to-improve-the-improver.md"
+    },
+    {
       "name": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.31107",
@@ -42818,6 +42852,24 @@
       ],
       "fetched_at": "2026-12-22T13:24:40.949554+00:00",
       "path": "articles/2026-12-21-author-studio-2.1-vocal-tune-actions-and-video-tracks.md"
+    },
+    {
+      "name": "SubQ Savant 1.5のCoding Agent Index評価と料金",
+      "genre": "article",
+      "url": "https://artificialanalysis.ai/ja/articles/subq-savant-1-5",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク結果および料金はArtificial Analysisの記事に記載された内容。記事に示された評価結果を独立に再現・検証したものではなく、実用上の再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2135488047806373894"
+      ],
+      "fetched_at": "2026-12-23T01:03:27.881252+00:00",
+      "path": "articles/2026-12-21-author-subq-savant-1.5-coding-agent-index.md"
     },
     {
       "name": "Surecraft Lab：ローカルLLM・AI研究開発の技術ノート",
@@ -44988,6 +45040,24 @@
       ],
       "fetched_at": "2026-12-21T12:08:36.721286+00:00",
       "path": "articles/2024-08-08-author-who-is-ai-replacing-the-impact-of-generative-ai-on-online-freelancing-platforms.md"
+    },
+    {
+      "name": "Why are there a scarcity of never censored models instead of uncensored/abliterated ones?",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yq7bmr/why_are_there_a_scarcity_of_never_censored_models/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コメントの理由説明や追加学習案は投稿者・コメント投稿者の見解で、独立検証されていない。スレッド上の議論であり、技術資料や実用手順の検証ではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135365250211856798"
+      ],
+      "fetched_at": "2026-12-23T01:02:08.590996+00:00",
+      "path": "articles/2026-12-21-author-why-are-there-a-scarcity-of-never-censored-models-instead-of-uncensored-ablitera.md"
     },
     {
       "name": "Why is AI Slop so Frustrating to Read?",
@@ -156438,6 +156508,37 @@
       "fetched_at": "2026-12-09T03:59:38.627860+00:00",
       "path": "entries/tts-audio/higurashi-ai-haru.md",
       "summary": "公式READMEでは、Haru-4Bを低遅延の多言語全二重音声対話モデルと説明している。ユーザーの音声を聞きながら音声とテキストを生成し、133 msごとのフレームで処理する。キャラクターカードで性格を設定し、音声リファレンスで声を指定できる。"
+    },
+    {
+      "name": "HiKid",
+      "genre": "tts-audio",
+      "url": "https://github.com/xiaochong/hi-kid",
+      "repo": "xiaochong/hi-kid",
+      "license": "MIT",
+      "stars": 1247,
+      "language": "TypeScript",
+      "created": "2026-04-19",
+      "updated": "2026-04-24",
+      "forks": 163,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6864,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの手順どおりに実機で動作するか、実用性や再現性は未確認。SoX、ASR/TTSサーバー、モデルファイルなどの詳細な導入手順はREADME本文に含まれず、INSTALL.mdの内容は今回確認できていない。READMEは商用利用・再販売・利益を得る利用を禁止すると記載している。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2122670106165829989"
+      ],
+      "fetched_at": "2026-12-23T01:03:44.273123+00:00",
+      "path": "entries/tts-audio/xiaochong-hi-kid.md",
+      "summary": "子ども向けの英語スピーキング・リスニング練習用デスクトップアプリ。マイクに話しかけると英語で会話し、物語や言葉遊びを行うとREADMEに記載。音声認識、対話、音声合成をローカルパイプラインで処理し、オフラインで利用できるとの説明。"
     },
     {
       "name": "tiny-voca",
