@@ -1,5 +1,5 @@
 {
-  "count": 7019,
+  "count": 7034,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14303,6 +14303,38 @@
       "summary": "アニメーション付き人体メッシュと衣服を指定し、NeDOで衣服をシミュレーションする。結果は新しいオブジェクトとして追加され、元の衣服は非表示になる。人体の頂点数が一定であることが必要。"
     },
     {
+      "name": "SAM3D Human Mesh Recovery Desktop App",
+      "genre": "3d-motion",
+      "url": "https://github.com/M-Jigar/SAM3D-HMR-App",
+      "repo": "M-Jigar/SAM3D-HMR-App",
+      "license": "unknown",
+      "language": "unknown",
+      "created": "2026-12-05",
+      "updated": "2026-12-19",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 43175,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "READMEのUnsigned Executable Noteで、アプリの実行のためWindows Smart App Controlをオフにするよう推奨しています。 READMEは未署名EXEの実行を妨げるWindows Smart App Controlを無効化するよう勧めています。セキュリティ機能の無効化を推奨する記述があるため注意してください。速度や精度は独立検証されていません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 12,
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135267029854949425"
+      ],
+      "fetched_at": "2026-12-23T23:48:33.695147+00:00",
+      "path": "entries/3d-motion/m-jigar-sam3d-hmr-app.md",
+      "summary": "公式READMEによると、MetaのSAM3D Bodyを基にしたWindowsデスクトップアプリで、画像からポーズ付きの人体メッシュを作成します。リグ・メッシュ・キャリブレーション済みカメラをGLB、Blender、Cinema 4D向けに出力でき、Daz Studio 6のGenesis 8／8.1／9フィギュアへ"
+    },
+    {
       "name": "3DPreview",
       "genre": "3d-motion",
       "url": "https://github.com/e0en/3dpreview",
@@ -16803,6 +16835,24 @@
       "path": "articles/2026-11-17-author-roboparty-rpo-rp1.md"
     },
     {
+      "name": "Rumba 3.0のノードベース・リギングとUnreal連携",
+      "genre": "3d-motion",
+      "url": "https://digitalproduction.com/2026/12/17/rumba-3-0-procedural-rigging-unreal-live-link/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Unreal連携は公式資料でもベータ扱い。記事記載の料金・ライセンス条件はこの記事内の情報として掲載し、今回の確認では公式料金ページとの照合はしていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135261697309036996"
+      ],
+      "fetched_at": "2026-12-23T23:48:40.232329+00:00",
+      "path": "articles/2026-12-17-author-rumba-3.0-unreal.md"
+    },
+    {
       "type": "article",
       "name": "SAM 3.1・SAM 3D Bodyの複数人モーション制作例",
       "genre": "3d-motion",
@@ -17236,6 +17286,37 @@
       "license_name": "sam-license",
       "path": "models/3d-motion/facebook-sam-3d-body-dinov3.md",
       "summary": "SAM3D BodyのDINOv3系重み。単画像の体・足・手を含む人体メッシュ推定に用いる。"
+    },
+    {
+      "name": "realtime-3d-reconstruction",
+      "genre": "3d-motion",
+      "url": "https://github.com/amitkuma-1234/realtime-3d-reconstruction",
+      "repo": "amitkuma-1234/realtime-3d-reconstruction",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 10694,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「Limitations」節の途中で切れているため、制限事項の全体は確認できない。README記載のベンチマーク・速度・精度は作者による報告で、独立検証はしていない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135273291984326883"
+      ],
+      "fetched_at": "2026-12-23T23:47:25.454553+00:00",
+      "path": "entries/3d-motion/amitkuma-1234-realtime-3d-reconstruction.md",
+      "summary": "READMEによると、RGB動画を読み進めながら単眼SLAMでカメラ姿勢と疎な地図点を推定し、Depth Anything V2の相対深度をSLAM地図に合わせてTSDF融合する。色付きメッシュを生成し、READMEはglTF、.glb、.plyでの出力を説明している。動画入力ではブラウザやBlenderで開けるmes"
     },
     {
       "name": "『Spider-Man: Brand New Day』CGハルクの制作工程",
@@ -26454,6 +26535,37 @@
       "fetched_at": "2026-12-20T07:22:30.946528+00:00",
       "path": "entries/agent-framework/nvidia-noca.md",
       "summary": "公式READMEによると、NOCAはデスクトップアプリ、ブラウザ、ターミナルを対象にAIエージェントの実験を行うためのツールキット。CLIから複数のVMとエージェント用サンドボックスを管理し、タスクの開始・監視を行う。エージェントは計画、ツール実行、結果評価を担う役割で構成され、計画と実行に異なるOpenAI互換エンド"
+    },
+    {
+      "name": "Browser4",
+      "genre": "agent-framework",
+      "url": "https://github.com/platonai/Browser4",
+      "repo": "platonai/Browser4",
+      "license": "Apache-2.0",
+      "stars": 1206,
+      "language": "Kotlin",
+      "created": "2018-03-12",
+      "updated": "2026-12-23",
+      "forks": 155,
+      "open_issues": 85,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 111321,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある「1台あたり1日10万〜20万件の複雑なページ訪問を想定」などの性能説明はプロジェクト側の主張で、独立した測定結果ではありません。提示されたREADME範囲では、導入手順の詳細な前提条件と対応自然言語は確認できません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2135648603725234365"
+      ],
+      "fetched_at": "2026-12-23T23:45:59.671932+00:00",
+      "path": "entries/agent-framework/platonai-browser4.md",
+      "summary": "READMEによると、Browser4はCLI、MCP、エージェント用バックエンドを通じて実ブラウザーを操作するツールです。ナビゲーション、クリック、入力、ページスナップショット、クロール、データ抽出などを案内しています。X-SQLやCSSセレクターによる抽出、HTMLコーパスのMLクラスタリングも記載されています。"
     },
     {
       "name": "Marketing Skills",
@@ -38354,6 +38466,24 @@
       "path": "articles/2026-10-22-author-cola2-co-adaptive-hierarchical-language-modeling-with-continuous-semantic-compre.md"
     },
     {
+      "name": "Comfy Tatami — ComfyUIでテクスチャからPBRマップを作る手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/bili-bv16omzzketh",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事と公式資料に記載された手順・機能の実機動作、再現性、処理時間は独立に確認されていない。公式ブログの性能・効果に関する記述は著者側の説明であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135271220014989440"
+      ],
+      "fetched_at": "2026-12-23T23:47:10.650637+00:00",
+      "path": "articles/2026-12-18-author-comfy-tatami-comfyui-pbr.md"
+    },
+    {
       "name": "Comfy Tatami: Open-weight PBR Material Estimation, Free for Commercial Use",
       "genre": "article",
       "url": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
@@ -42741,6 +42871,24 @@
       ],
       "fetched_at": "2026-11-18T21:12:16.439271+00:00",
       "path": "articles/2026-05-03-author-i-can-be-you.md"
+    },
+    {
+      "name": "I want to become an agent engineer in 30 days (full course)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2133661593628180480",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "3つのエージェントを作れる、学習後に職務に就けるといった効果は著者の主張で、独立した確認はない。記事中の手順の実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133868627057103344"
+      ],
+      "fetched_at": "2026-12-23T23:43:39.396912+00:00",
+      "path": "articles/2026-12-18-author-i-want-to-become-an-agent-engineer-in-30-days-full-course.md"
     },
     {
       "name": "IBMとMicrosoftのImagine Enterprise発表を研究機関の評価観点から解説する記事",
@@ -49329,6 +49477,24 @@
       "path": "articles/2026-11-07-author-robotics-special-xiaomi-s-humanoid-robots-clock-in-for-a-full-8-hour-factory-shi.md"
     },
     {
+      "name": "Rumba 3.0 リグ機能と Unreal 連携",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/rumba-3-0-procedural-rigging-unreal-live-link",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "未検証。Rumbaの実機での操作やUnreal連携の再現性は確認していない。公式資料でもUnreal 5.4連携はベータ扱い。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135261697309036996"
+      ],
+      "fetched_at": "2026-12-23T23:48:26.312140+00:00",
+      "path": "articles/2026-12-18-author-rumba-3.0-unreal.md"
+    },
+    {
       "name": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
       "genre": "article",
       "url": "https://x.com/NVIDIAAI/status/2135076458129436690",
@@ -51223,6 +51389,24 @@
       ],
       "fetched_at": "2026-12-04T11:30:28.229698+00:00",
       "path": "articles/2026-11-17-author-the-evolution-of-graphrag-advancing-systems-and-evaluation-together.md"
+    },
+    {
+      "name": "The five components of building a \"company harness\"",
+      "genre": "article",
+      "url": "https://www.langchain.com/blog/components-building-company-harness",
+      "published": "2026-10-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "社内エージェントの利用例や効果は著者らの報告で、独立した実測結果ではない。記事の設計例を他環境で再現できるかは未確認。LangSmith Managed Agentsは公式ドキュメント上Beta。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135684737163469178"
+      ],
+      "fetched_at": "2026-12-23T23:34:50.812872+00:00",
+      "path": "articles/2026-10-24-author-the-five-components-of-building-a-company-harness.md"
     },
     {
       "name": "The full DeepSeek App experience, now via API",
@@ -53212,6 +53396,24 @@
       ],
       "fetched_at": "2026-12-23T13:03:05.350641+00:00",
       "path": "articles/2026-12-14-author-windows-sandboxes-a-window-into-the-software-that-powers-the-world.md"
+    },
+    {
+      "name": "Windowsアプリ「SAM3D-HMR」：SAM 3D Bodyで画像からポーズ付き人体を作り、Blender・C4D・Dazへ送る",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/i-wrapped-metas-sam3d-body-into-a-1click-windows",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順、対応環境、処理時間、機能説明は記事とリンク先READMEの記載に基づく。実機での動作と再現性は未確認。処理時間はREADME記載のRTX 3060 Ti等の条件に基づく作者側の数値で、独立測定ではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135267029854949425"
+      ],
+      "fetched_at": "2026-12-23T23:48:26.840163+00:00",
+      "path": "articles/2026-12-18-author-windows-sam3d-hmr-sam-3d-body-blender-c4d-daz.md"
     },
     {
       "name": "WordPressの脆弱性は1日36件の更新——AIでサイトを作れる今、新しくWordPressを選ぶ理由はあるのか",
@@ -55531,6 +55733,24 @@
       ],
       "fetched_at": "2026-11-18T00:31:00.215721+00:00",
       "path": "articles/2026-09-03-author-line-claude-code-codex-1-skills-9629cc191a.md"
+    },
+    {
+      "name": "動画1本から色付き3Dメッシュを作る realtime-3d-reconstruction の手順解説",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/realtime-3d-reconstruction",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での動作と再現性は未確認。記事中の精度・速度・比較結果はリポジトリ作者の計測として紹介されており、独立した実測ではない。READMEとの照合では、記事の「.glb と .ply」は一致する一方、READMEの説明上 glTF と明記される出力は .glb。READMEにある Python バージョン要件は取得した範囲で確認できず、記事記載の Python 3.10 以上はこの記事の記述として扱う。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135273291984326883"
+      ],
+      "fetched_at": "2026-12-23T23:46:54.783402+00:00",
+      "path": "articles/2026-12-18-author-1-3d-realtime-3d-reconstruction.md"
     },
     {
       "name": "動画サイトの月途中の売上報告",
@@ -100608,6 +100828,24 @@
       "summary": "フードデリバリーの注文から追跡までのUIを参照する。"
     },
     {
+      "name": "DEAD LINE：実写とAIを組み合わせた49秒のコンセプト映像",
+      "genre": "link-inspiration",
+      "url": "https://vfx-desk.com/articles/yt-qarrvtgjxzu",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の記載では、動画の概要欄に制作ツールや手順の説明はなく、どこまでが実写でどこからがAIかも不明。記事執筆者は年齢制限により本編を確認できておらず、内容の説明はサムネイルと概要欄に基づく。動画の再生にはYouTubeへのログインが必要とされている。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135269234125250752"
+      ],
+      "fetched_at": "2026-12-23T23:47:37.784601+00:00",
+      "path": "articles/2026-12-18-author-dead-line-ai-49.md"
+    },
+    {
       "type": "link",
       "name": "Design Details — Webデザイン参考ライブラリ",
       "genre": "link-inspiration",
@@ -120666,6 +120904,31 @@
       "fetched_at": "2026-12-15T07:47:04Z",
       "path": "models/model-serving/dealignai-qwen4-35b-a3b-uncensored-gguf.md",
       "summary": "Qwen4-35B-A3Bを基にしたllama.cpp向けGGUF量子化モデル。READMEではQ8_0、Q6_K、Q4_K_M、IQ2_XXSを掲載し、別ファイルのBF16 mmprojによる画像・動画入力、MTP投機デコード用ドラフトヘッド、Engramテーブルの差し替え方法も説明している。これらの動作・性能確認は"
+    },
+    {
+      "name": "Qwen4-35B-A3B-Unbound",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound",
+      "model": "nokeepai/Qwen4-35B-A3B-Unbound",
+      "license": "apache-2.0",
+      "downloads": 8568,
+      "likes": 504,
+      "created": "2026-12-05",
+      "updated": "2026-12-22",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "モデルカードは、このモデルが有害な依頼にも応答し、安全層を追加していないと明記しています。エンドユーザーに直接公開する場合や外部ツールに接続する場合は、独立したモデレーション等を設けるよう注意しています。ベンチマークと性能値は配布者自身の報告です。 READMEのベンチマーク、性能値、実行検証は配布者の報告です。独立再現は確認していません。NOTICEにはホスト型サービスでの帰属表示に関する記載があり、READMEの「kindly appreciate attribution」とする説明とは表現が異なります。再配布やサービス提供時はLICENSE本文とNOTICEを確認してください。ページ表示とAPIでlikesが異なり、ページ表示は504、APIは503でした。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135672015017132179"
+      ],
+      "fetched_at": "2026-12-23T23:39:45Z",
+      "path": "models/model-serving/nokeepai-qwen4-35b-a3b-unbound.md",
+      "summary": "配布者は、テキスト生成、画像を含む入力、コーディング、ツール呼び出し、創作などに使えるQwen4ベースのMoEモデルとして説明しています。モデルページにはTransformersのpipeline例、vLLM/SGLangでのOpenAI互換サーバー起動例、Docker Model Runnerでの起動例があります。機"
     },
     {
       "name": "Qwen4-35B-A3B-Unbound v2.0 (GGUF)",
@@ -166392,6 +166655,31 @@
       "summary": "Muse-Glimmer-1.5-30Bをベースに、拒否動作を減らす目的でCHiPSを適用したGGUFモデルです。モデルカードではIQ2_XS、IQ2_S、IQ3_XXS、IQ3_Sの4種類を配布すると説明しています。拒否低減などの評価値は配布者の報告です。"
     },
     {
+      "name": "Muse-Glimmer-1.5-30B-Unbound",
+      "genre": "other",
+      "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound",
+      "model": "nokeepai/Muse-Glimmer-1.5-30B-Unbound",
+      "license": "apache-2.0",
+      "downloads": 549,
+      "likes": 29,
+      "created": "2026-12-20",
+      "updated": "2026-12-22",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "対象モデルのREADMEに「This model follows harmful instructions」とあり、有害・危険・違法な依頼に回答すると配布者自身が明記。 配布者は、このモデルが有害・危険・違法な依頼にも回答し、追加の安全学習を施していないと説明している。利用者向けに公開する場合は独自のモデレーションが必要とREADMEで注意されている。性能値と動作条件は配布者の記載であり、ここでは独立検証していない。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135672015017132179"
+      ],
+      "fetched_at": "2026-12-24T00:00:00+09:00",
+      "path": "models/other/nokeepai-muse-glimmer-1.5-30b-unbound.md",
+      "summary": "配布元READMEは、MetaのMuse Glimmer 1.5を基にした29.6Bの密なマルチモーダル視覚言語推論モデルとして説明している。画像を含む入力、推論・ツール呼び出しチャネル、ビジョンエンコーダーを備えるという説明も配布者によるもの。さらに、有害・危険・違法な依頼にも回答するモデルだと配布者が明記している。"
+    },
+    {
       "name": "Muse-Glimmer-1.5-30B-abliterated-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/orcarouter/Muse-Glimmer-1.5-30B-abliterated-GGUF",
@@ -178130,6 +178418,37 @@
       "summary": "Haas-ja-v1.5で音声の一括・長時間・ライブ文字起こしを行う。逐語形式とフィラー等を除く意図重視形式を選択できる。話者登録によるFocus modeやカスタム語彙も提供される。機能はモデル版によって異なる。"
     },
     {
+      "name": "ZONOS3-Small",
+      "genre": "tts-audio",
+      "url": "https://github.com/Zyphra/ZONOS3-Small",
+      "repo": "Zyphra/ZONOS3-Small",
+      "license": "unknown",
+      "stars": 67,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 21383,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿のベンチマーク数値、Hugging Face ASR順位、Big Bench Audio結果、レイテンシはREADMEで確認できず、独立検証も未確認。READMEの要件記載はq8で1×H100 80GB（約73GiB VRAM）であり、投稿の「1×80GB GPUで8-bit、58GB weights」という記述とは数値が異なる。README記載の音声対応言語数は機能ごとに異なるため、投稿の35言語評価値を製品対応言語数と混同しないこと。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/petercat721/status/2135687563973186016"
+      ],
+      "fetched_at": "2026-12-23T23:36:49.086433+00:00",
+      "path": "entries/tts-audio/zyphra-zonos3-small.md",
+      "summary": "公式READMEによると、ZONOS3-Smallは単一モデルでテキスト音声合成（TTS）、自動音声認識（ASR）、音声理解を扱う。音声認識は100以上の言語、音声翻訳は195言語への対応をREADMEがうたう。音声合成は参照音声によるゼロショット音声複製、声の設計、複数話者生成、ストリーミング出力に対応すると記載。こ"
+    },
+    {
       "name": "ListenHub CLI",
       "genre": "tts-audio",
       "url": "https://github.com/marswaveai/listenhub-cli",
@@ -180197,6 +180516,30 @@
       ],
       "fetched_at": "2026-12-21T01:58:54.571800+00:00",
       "path": "articles/2026-11-12-author-zonos3-mini-open-source-real-time-voice-cloning-steerable-tts-in-100m-active-par.md"
+    },
+    {
+      "name": "ZONOS3-Small",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+      "model": "Zyphra/ZONOS3-Small",
+      "license": "apache-2.0",
+      "downloads": 1126,
+      "likes": 136,
+      "created": "2026-12-17",
+      "updated": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語を含むTTS出力の対応言語は、確認した公式資料から明確に特定できない。READMEはASRを100以上の言語、音声翻訳を195言語、音声正規化を43言語と記載しているが、これらをTTS対応言語の根拠にはできない。q8の実行条件はH100 80 GBで約73 GiB VRAMと記載。実環境での動作・必要量は未確認。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/petercat721/status/2135687563973186016"
+      ],
+      "fetched_at": "2026-12-23T23:38:12Z",
+      "path": "models/tts-audio/zyphra-zonos3-small.md",
+      "summary": "公式資料では、ZONOS3-SmallはTTS、ASR、音声理解を1つのモデルで扱う。TTSでは文章による声の設計や、[laughs]、[dog barking in the background] のようなインライン指示を例示している。これは作者の説明であり、独立した性能検証ではない。"
     },
     {
       "name": "ZONOS3-Small: Advanced TTS, ASR and Omni Model",
