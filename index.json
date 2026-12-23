@@ -1,5 +1,5 @@
 {
-  "count": 6500,
+  "count": 6510,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -24679,6 +24679,37 @@
       "summary": "モデルがIUI形式のマークアップを書き、レンダラーがストリームからインターフェースを描画します。READMEでは、UI SDKのウィジェット動作を利用しつつ、レイアウトやSVG、CSSでモデルが画面形状を決める構成と説明しています。ツールを接続すると、<query>で読み取り、call()で書き込みを行えるとしています"
     },
     {
+      "name": "AnyDive",
+      "genre": "agent-framework",
+      "url": "https://github.com/jd-opensource/AnyDive",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "macOS版は未公証の開発ビルド、Windows版は未署名プレビュー。外部モデル利用時は画面情報等の送信に注意。対応する自然言語の範囲は取得済みREADMEでは不明。",
+      "repo": "jd-opensource/AnyDive",
+      "stars": 752,
+      "forks": 66,
+      "open_issues": 5,
+      "size_kb": 4097,
+      "language": "JavaScript",
+      "created": "2026-12-17",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 88,
+      "commits_90d": 88,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Ryrenz/status/2133995730683519242"
+      ],
+      "fetched_at": "2026-12-23T09:01:56.298632+00:00",
+      "path": "entries/agent-framework/jd-opensource-anydive.md",
+      "summary": "READMEによると、音声・テキストでコンピューター操作やロボット操作のタスクを指示し、途中で一時停止・修正・再開できる。Android操作やロボットシミュレーションの手順も掲載されている。"
+    },
+    {
       "name": "Jev Cookbook",
       "genre": "agent-framework",
       "url": "https://github.com/datawhalechina/jev-cookbook",
@@ -32905,6 +32936,24 @@
       "path": "articles/2026-12-20-priestru-basalt-mistral-5.md"
     },
     {
+      "name": "Behind the Moving Image: The Cinematography of 12 Years a Slave",
+      "genre": "article",
+      "url": "https://time.com/3807491/behind-the-moving-image-the-cinematography-of-12-years-a-slave/",
+      "published": "2014-02-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用・再現性は未確認。元記事は実写撮影の事例であり、動画生成AIによる手戻り削減効果は検証していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135622568640204923"
+      ],
+      "fetched_at": "2026-12-23T08:59:57.249188+00:00",
+      "path": "articles/2014-02-28-author-behind-the-moving-image-the-cinematography-of-12-years-a-slave.md"
+    },
+    {
       "name": "Beneath the Surface: What We Overlook When We Talk About Agent Evolution",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.07624",
@@ -36299,6 +36348,22 @@
       "path": "articles/2026-08-27-author-featuring-new-solohost-apps-openclaw-and-atlassian-mcp-server.md"
     },
     {
+      "name": "Filmmakers reflecting on filmmaking",
+      "genre": "article",
+      "url": "https://www.bafta.org/stories/filmmakers-reflecting-on-filmmaking/",
+      "published": "2013-04-05",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135622568640204923"
+      ],
+      "fetched_at": "2026-12-23T08:58:33.636377+00:00",
+      "path": "articles/2013-04-05-author-filmmakers-reflecting-on-filmmaking.md"
+    },
+    {
       "name": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
       "genre": "article",
       "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -36543,6 +36608,22 @@
       ],
       "fetched_at": "2026-12-17T02:34:34.462187+00:00",
       "path": "articles/2026-12-15-author-foil-rust-uv.md"
+    },
+    {
+      "name": "From Disney To TikTok—Director Paul Becker Uses AI To Plan His First Vertical Drama",
+      "genre": "article",
+      "url": "https://tollbit.forbes.com/sites/maureenkerr/2026/12/21/from-disney-to-tiktok---director-paul-becker-uses-ai-to-plan-his-first-vertical-drama/",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135622568640204923"
+      ],
+      "fetched_at": "2026-12-23T08:56:52.049600+00:00",
+      "path": "articles/2026-12-21-author-from-disney-to-tiktok-director-paul-becker-uses-ai-to-plan-his-first-vertical-dr.md"
     },
     {
       "name": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
@@ -38530,6 +38611,22 @@
       ],
       "fetched_at": "2026-12-06T18:39:59.768603+00:00",
       "path": "articles/2026-11-06-author-how-to-hand-your-entire-content-routine-to-grok-bot-and-stop-paying-for-it-full.md"
+    },
+    {
+      "name": "How to Make a Short Film with No Money",
+      "genre": "article",
+      "url": "https://www.patreon.com/SilentEye/posts/how-to-make-film-141778571?l=en-GB",
+      "published": "2025-10-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135622568640204923"
+      ],
+      "fetched_at": "2026-12-23T08:59:46.688544+00:00",
+      "path": "articles/2025-10-23-author-how-to-make-a-short-film-with-no-money-b7d262aff0.md"
     },
     {
       "name": "How to Make an AI Short Drama Series (Full Guide)",
@@ -40643,6 +40740,24 @@
       ],
       "fetched_at": "2026-12-21T00:17:10.795016+00:00",
       "path": "articles/2026-12-20-author-lovable-sso-holded.md"
+    },
+    {
+      "name": "Luke Wilson: How I Made My Award-Winning Short Film Satellite Beach",
+      "genre": "article",
+      "url": "https://time.com/3457123/luke-wilson-satellite-beach/",
+      "published": "2014-10-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「二人の即興劇で必須の目的と現実的な圧力を設定する」という手法は、指定記事では確認できない。記事で本人が説明した制作方法を掲載する。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135622568640204923"
+      ],
+      "fetched_at": "2026-12-23T09:03:45.490944+00:00",
+      "path": "articles/2014-10-02-author-luke-wilson-how-i-made-my-award-winning-short-film-satellite-beach.md"
     },
     {
       "name": "Lyra 2.0: Explorable Generative 3D Worlds",
@@ -43529,6 +43644,22 @@
       ],
       "fetched_at": "2026-12-03T20:17:49.978171+00:00",
       "path": "articles/2026-11-11-author-ostris-minimax-h3-image-vae-round-trip.md"
+    },
+    {
+      "name": "Outsmarting the Disruptors: Greg Mottola Interviews Rian Johnson on Glass Onion: A Knives Out Mystery",
+      "genre": "article",
+      "url": "https://filmmakermagazine.com/117768-interview-greg-mottola-rian-johnson-glass-onion-a-knives-out-mystery/",
+      "published": "2022-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135622568640204923"
+      ],
+      "fetched_at": "2026-12-23T09:03:02.985371+00:00",
+      "path": "articles/2022-12-15-author-outsmarting-the-disruptors-greg-mottola-interviews-rian-johnson-on-glass-onion-a.md"
     },
     {
       "name": "P-H3-Image LoRAでキャラクターシートから12種類の画像編集を試した記事",
@@ -66186,6 +66317,37 @@
       "summary": "READMEによると、Google MediaPipe Hand Landmarkerの21点を使い、20種のポーズ、16種の動き、5種の両手ジェスチャー、およびピンチ強度や手の位置などの連続値をゲーム入力に変換するTypeScriptキットを提供する。三.js製のゲーム用テンプレート、Gesture Lab、デモ、サ"
     },
     {
+      "name": "Babylon.js Website",
+      "genre": "coding-agent",
+      "url": "https://github.com/BabylonJS/Website",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。ライセンスとCopilotの利用料金・利用条件は添付READMEから確認できない。対応自然言語も不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "BabylonJS/Website",
+      "stars": 219,
+      "forks": 253,
+      "open_issues": 0,
+      "size_kb": 1731292,
+      "language": "JavaScript",
+      "created": "2014-03-29",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 17,
+      "commits_90d": 63,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122849770792419693"
+      ],
+      "fetched_at": "2026-12-23T08:50:28.960146+00:00",
+      "path": "entries/coding-agent/babylonjs-website.md",
+      "summary": "EleventyとNunjucksで構成されたサイトのページをJSONのブロック設定から生成する。READMEではCopilotによるホームページ、仕様一覧、デモ一覧の更新と画像の代替テキスト作成を説明している。"
+    },
+    {
       "name": "muse-guardian",
       "genre": "coding-agent",
       "url": "https://github.com/bytehola/muse-guardian",
@@ -81367,6 +81529,24 @@
       ],
       "fetched_at": "2026-12-22T22:00:52.609396+00:00",
       "path": "articles/2026-11-15-author-robinhood-agentic-trading-review-ai-can-trade-for-you-now.-here-s-the-catch.md"
+    },
+    {
+      "name": "SWCC 2027年3月期第2四半期 決算説明会",
+      "genre": "finance-quant",
+      "url": "https://www.swcc.co.jp/jpn/ir/pdf/IR_presentation261113.pdf",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X投稿の配当39.5％増は今回確認した資料では裏取りできていない。将来の業績は会社予想であり、実績を保証しない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/kabuneta_zukan/status/2135586199548952873"
+      ],
+      "fetched_at": "2026-12-23T08:59:58.697583+00:00",
+      "path": "articles/2026-11-13-author-swcc-2027-3-2.md"
     },
     {
       "name": "Supertake",
@@ -179492,6 +179672,23 @@
       ],
       "fetched_at": "2026-12-21T14:15:19.743992+00:00",
       "path": "articles/2026-12-16-author-taomate-refvsr-comfyui-18mb-2-480p-ai-2-2k.md"
+    },
+    {
+      "name": "Tuto anime studio + tuto à ne pas reproduire",
+      "genre": "video-gen",
+      "url": "https://higgsfield.ai/@madamet3ch/blogs/tuto-anime-studio-tuto-ne-pas-reproduire",
+      "published": "2026-12-21",
+      "author": "madamet3ch",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135622568640204923"
+      ],
+      "fetched_at": "2026-12-23T08:57:19.518552+00:00",
+      "path": "articles/2026-12-21-madamet3ch-tuto-anime-studio-tuto-ne-pas-reproduire.md"
     },
     {
       "type": "model",
