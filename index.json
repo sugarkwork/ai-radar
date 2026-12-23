@@ -1,5 +1,5 @@
 {
-  "count": 6893,
+  "count": 6901,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12498,6 +12498,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/lovisdotio-video-to-texture.md",
       "summary": "Blenderでメッシュの粘土オービットを描き、Seedream5 Pro/Seedance2.5で再スタイルし、既知カメラのままUVへ焼き付ける実装。"
+    },
+    {
+      "name": "hybrid-voxel-sprite",
+      "genre": "3d-motion",
+      "url": "https://github.com/yskim3271/hybrid-voxel-sprite",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・QA結果は作者の説明です。このレビューでは実用性と再現性を独立確認していません。",
+      "repo": "yskim3271/hybrid-voxel-sprite",
+      "stars": 40,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 35339,
+      "language": "JavaScript",
+      "created": "2026-11-25",
+      "updated": "2026-11-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 13,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135594997978460225"
+      ],
+      "fetched_at": "2026-12-23T20:21:03.735911+00:00",
+      "path": "entries/3d-motion/yskim3271-hybrid-voxel-sprite.md",
+      "summary": "公式READMEによると、コーディングエージェント向けのスキルとして、パーツごとのボクセル素材を使うアニメーション可能な3Dピクセルアートを作成するためのレシピを提供します。READMEはWebGL2 / Three.js、Godot 4、Unity 6 URP、Blender 5向けのアダプターを挙げています。これら"
     },
     {
       "name": "Create Blender Story Video",
@@ -31759,6 +31790,37 @@
       "last_release_at": "",
       "path": "entries/agent-framework/terrarium-sh-terrarium_examples.md",
       "summary": "Terrarium向けの設定例を参照できる。READMEでは公式例、第三者が使う非公式例、試した・調査した例の3種類に分類されている。"
+    },
+    {
+      "name": "ChakrView",
+      "genre": "agent-framework",
+      "url": "https://github.com/Abhimanyu-Vaishnav/ChakrViewLLM",
+      "repo": "Abhimanyu-Vaishnav/ChakrViewLLM",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿本文はAlpha v0.11.0と記載するが、READMEは最新リリースをv0.10.0-alpha.2と記載。投稿の版とREADMEの版が一致するか確認できない。 投稿本文はAlpha v0.11.0と記載する一方、READMEの最新リリース表記はv0.10.0-alpha.2。対象版の違いを含め、v0.11.0の機能・条件はREADMEから確認できない。",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 49997,
+      "language": "Python",
+      "created": "2026-09-30",
+      "updated": "2026-12-23",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/TheAbhimanyuX/status/2135748514265096691"
+      ],
+      "fetched_at": "2026-12-23T20:20:16.686842+00:00",
+      "path": "entries/agent-framework/abhimanyu-vaishnav-chakrviewllm.md",
+      "summary": "READMEは、253MパラメータのSLMと決定的なツール拡張エージェントを説明している。機能として、数学処理、自然言語によるツール振り分け、複数ソースのWeb検証、メモリ、ファイル操作、Python実行・編集を列挙している。これらはREADMEの説明であり、独立した動作確認結果ではない。"
     },
     {
       "name": "Codex Team Orchestrator",
@@ -85944,6 +86006,37 @@
       "summary": "公式READMEによると、離散時間系列データを扱うJuliaパッケージです。"
     },
     {
+      "name": "pumpclaw",
+      "genre": "finance-quant",
+      "url": "https://github.com/chainstacklabs/pumpclaw",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは学習目的で本番利用向けではないと明記し、エージェントが実資金を取引すると警告している。投稿の「$77から$2,418」「136 trades」「83% win rate」および自動取引の個別事例は独立検証されていない。READMEに記載の手順も実用・再現性は未確認。",
+      "repo": "chainstacklabs/pumpclaw",
+      "stars": 17,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 52,
+      "language": "Shell",
+      "created": "2026-03-17",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 8,
+      "commits_90d": 20,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122938255888748677"
+      ],
+      "fetched_at": "2026-12-23T20:30:59.328879+00:00",
+      "path": "entries/finance-quant/chainstacklabs-pumpclaw.md",
+      "summary": "公式READMEによると、pumpfun-cliを使うエージェントスキル。pump.funやRaydium LaunchLabのボンディングカーブ、PumpSwap、Raydium CPMMでの売買、pump.funコインのローンチ、ウォレット管理などを扱う。dry-runと安全確認の仕組みを備えるとREADMEは説明"
+    },
+    {
       "name": "Auramaur",
       "genre": "finance-quant",
       "url": "https://github.com/DarriEy/Auramaur",
@@ -111947,6 +112040,37 @@
       "summary": "Mistral 5 NanoとFlashをOpenAI互換APIで提供するvLLM派生実装。READMEによると、MXFP4、3トークンのMTP、画像入力、推論強度設定、関数呼び出しに対応する。"
     },
     {
+      "name": "Halocline",
+      "genre": "model-serving",
+      "url": "https://github.com/T-Crypt/halocline",
+      "repo": "T-Crypt/halocline",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能・品質数値や動作説明は作者側の報告で、独立した実機検証は未確認です。",
+      "stars": 65,
+      "forks": 7,
+      "open_issues": 33,
+      "size_kb": 43318,
+      "language": "C++",
+      "created": "2026-11-16",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2122963730124149008"
+      ],
+      "fetched_at": "2026-12-23T20:29:59.007398+00:00",
+      "path": "entries/model-serving/t-crypt-halocline.md",
+      "summary": "READMEによると、NVIDIA Ada世代（compute capability 8.9）のGPU上でQwen4系モデルを推論するエンジンです。疎モデル向けと密モデル向けの実行経路があり、OpenAI Chat Completions / Responses APIとAnthropic Messages API、ス"
+    },
+    {
       "name": "AI Panel",
       "genre": "model-serving",
       "url": "https://github.com/ai-dashboad/ai-panel",
@@ -122118,6 +122242,37 @@
       "summary": "READMEによると、選課攻略、電子版教材、平時作業答案、過去問、復習資料、開卷試験用A4資料などを共有しています。リポジトリは計算機科学系の大部分の専門課程をカバーしているとREADMEは説明しています。"
     },
     {
+      "name": "Trivy",
+      "genre": "other",
+      "url": "https://github.com/aquasecurity/trivy",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はTrivyがクラウド環境の設定をスキャンすると述べていますが、READMEの対象一覧に「cloud setup」は明記されていません。READMEに記載された機能と実行例を掲載しています。",
+      "repo": "aquasecurity/trivy",
+      "stars": 41317,
+      "forks": 1121,
+      "open_issues": 403,
+      "size_kb": 950856,
+      "language": "Go",
+      "created": "2019-04-11",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 63,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2135740651257921700"
+      ],
+      "fetched_at": "2026-12-23T20:31:36.407033+00:00",
+      "path": "entries/other/aquasecurity-trivy.md",
+      "summary": "公式READMEによると、Trivyはコンテナイメージ、ファイルシステム、リモートGitリポジトリ、仮想マシンイメージ、Kubernetesをスキャン対象とし、OSパッケージや依存関係、既知の脆弱性、IaCの問題や設定ミス、機密情報やシークレット、ソフトウェアライセンスを検出対象とします。"
+    },
+    {
       "name": "Chatwoot",
       "genre": "other",
       "url": "https://github.com/chatwoot/chatwoot",
@@ -126200,6 +126355,37 @@
       "summary": "ドローンや車などのシミュレーションを行い、APIから画像や状態を取得して車両を制御できる。記録ボタンまたはAPIを使った学習データ収集、Computer Visionモードでの画像・深度・視差・法線・物体セグメンテーションの収集にも対応するとREADMEに記載されている。"
     },
     {
+      "name": "Semgrep",
+      "genre": "other",
+      "url": "https://github.com/semgrep/semgrep",
+      "repo": "semgrep/semgrep",
+      "license": "LGPL-2.1",
+      "stars": 18448,
+      "language": "C",
+      "created": "2019-12-13",
+      "updated": "2026-12-23",
+      "forks": 1256,
+      "open_issues": 1026,
+      "commits_30d": 75,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 170932,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「無料」「同じバグをどこでも見つける」という表現は範囲が広い。READMEによると、Community Editionは単一関数またはファイル内で解析するため、セキュリティ用途では多くの真陽性を見逃す可能性があり、SAST・SCA・シークレットスキャンにはAppSec Platformを推奨している。投稿の無料という記述がどの製品・プランを指すかはREADMEだけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2135740651257921700"
+      ],
+      "fetched_at": "2026-12-23T20:31:51.229694+00:00",
+      "path": "entries/other/semgrep-semgrep.md",
+      "summary": "公式READMEでは、Semgrepをコードを検索してバグを見つけ、セキュリティ対策やコーディング規約を適用する静的解析ツールと説明している。Semgrep Codeは30以上の言語に対応すると記載されている。Community Editionは単一関数またはファイル内の解析に限られ、セキュリティ用途では多くの真陽性を"
+    },
+    {
       "name": "Plotly.js",
       "genre": "other",
       "url": "https://github.com/plotly/plotly.js",
@@ -126915,6 +127101,37 @@
       "summary": "READMEの対応表では、抖音・快手・小紅書は動画と画像付き投稿、Bilibiliは動画、大魚号と知乎は動画と記事に対応する。YouTubeの定時投稿は開発中、知乎の定時投稿は実験的とされている。"
     },
     {
+      "name": "OWASP Zed Attack Proxy (ZAP)",
+      "genre": "other",
+      "url": "https://github.com/zaproxy/zaproxy",
+      "repo": "zaproxy/zaproxy",
+      "license": "Apache-2.0",
+      "stars": 16552,
+      "language": "Java",
+      "created": "2015-06-03",
+      "updated": "2026-12-23",
+      "forks": 2784,
+      "open_issues": 909,
+      "commits_30d": 44,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 202618,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2135740651257921700"
+      ],
+      "fetched_at": "2026-12-23T20:31:46.082791+00:00",
+      "path": "entries/other/zaproxy-zaproxy.md",
+      "summary": "公式READMEによると、開発・テスト中のWebアプリのセキュリティ脆弱性を自動的に見つける支援をする。また、経験豊富なペンテスターによる手動のセキュリティテストにも使える。"
+    },
+    {
       "name": "ArduPilot",
       "genre": "other",
       "url": "https://github.com/ArduPilot/ardupilot",
@@ -126944,6 +127161,37 @@
       "fetched_at": "2026-11-25T10:17:00.711247+00:00",
       "path": "entries/other/ardupilot-ardupilot.md",
       "summary": "READMEによると、飛行機、クアッドプレーン、マルチローター、ヘリコプター、ローバー、ボート、潜水艇などの機体を制御するオートパイロットソフトウェア。ArduCopter、ArduPlane、Rover、ArduSub、Antenna Trackerの各コードとWikiが案内されている。"
+    },
+    {
+      "name": "CrowdSec",
+      "genre": "other",
+      "url": "https://github.com/crowdsecurity/crowdsec",
+      "repo": "crowdsecurity/crowdsec",
+      "license": "MIT",
+      "stars": 16290,
+      "language": "Go",
+      "created": "2020-05-15",
+      "updated": "2026-12-23",
+      "forks": 819,
+      "open_issues": 343,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 94,
+      "size_kb": 223075,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2135740651257921700"
+      ],
+      "fetched_at": "2026-12-23T20:32:22.207885+00:00",
+      "path": "entries/other/crowdsecurity-crowdsec.md",
+      "summary": "公式READMEでは、CrowdSec Security EngineをIDS/IPSおよびWAFとして紹介しています。ログやHTTPリクエストを分析して不審な挙動を検出し、Remediation Componentsで対処します。コミュニティブロックリストは悪意があると識別されたIPアドレスのリストとして説明されてい"
     },
     {
       "name": "Dummy-Robot",
