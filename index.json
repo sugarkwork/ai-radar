@@ -1,5 +1,5 @@
 {
-  "count": 6797,
+  "count": 6808,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15417,6 +15417,30 @@
       "source_post": "https://x.com/tokufxug/status/2118163149983781219",
       "path": "models/3d-motion/nvidia-metrictrail.md",
       "summary": "時系列 RGB 画像列からカメラ軌跡 (c2w / w2c, [N,4,4]) とフレーム毎のメートル深度を推定する。視覚オドメトリ (VO) と 3D 再構成の研究向け。"
+    },
+    {
+      "name": "MiniMax H3 LoRAs for ComfyUI — Face Motion v1.0",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/Alissonerdx/Minimax-H3-ComfyUI",
+      "model": "Alissonerdx/Minimax-H3-ComfyUI",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者は実験的な研究モデルと説明しており、結果は入力クリップ等で大きく変わるとしている。実用性・再現性は未確認。実写の人間の顔向けで、アニメ・様式化キャラクターではうまく動かない可能性がある。",
+      "downloads": 306220,
+      "likes": 761,
+      "created": "2026-09-06",
+      "updated": "2026-12-23",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2135610854875812152"
+      ],
+      "fetched_at": "2026-12-23T15:18:49Z",
+      "path": "models/3d-motion/alissonerdx-minimax-h3-comfyui.md",
+      "summary": "Face Motion v1.0は、参照画像の人物に、動画由来の表情、発話時の口の動き、まばたき、視線、頭部の動きを反映するLoRAとして掲載されている。入力動画をそのままH3へ渡すのではなく、ComfyUI-MFMで頭部メッシュ動画に変換してガイドにする。配布者は実写の人間の顔向けと説明し、アニメや様式化キャラクター"
     },
     {
       "name": "MoGe-2 ViT-L",
@@ -62442,6 +62466,37 @@
       "summary": "リバースエンジニアリングエージェントの資料・事例・論文・公開repoを集め、llms.txtとJSON APIで提供するAwesome-REA。"
     },
     {
+      "name": "LayerFS",
+      "genre": "coding-agent",
+      "url": "https://github.com/Ephemeral-AI-Lab/layerfs",
+      "repo": "Ephemeral-AI-Lab/layerfs",
+      "license": "MIT",
+      "stars": 3407,
+      "language": "Rust",
+      "created": "2026-08-10",
+      "updated": "2026-12-23",
+      "forks": 217,
+      "open_issues": 44,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 910806,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとv2.0.0はsource-onlyで、リリースゲートはオーナーにより免除され未実行。v2.0.0は1.1.0のコード、homes、Storesと互換性がなく、電源喪失時の耐久性も未保証とされる。README記載のベンチマークはSQLite Storeで各行1サンプル、mainのc85cef5569における値。投稿の星数は投稿時点の記述で、確認済みメタデータでは3,407 stars。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135715668653953046"
+      ],
+      "fetched_at": "2026-12-23T15:08:19.507365+00:00",
+      "path": "entries/coding-agent/ephemeral-ai-lab-layerfs.md",
+      "summary": "LayerFSは、共有されたコミット履歴の上に、各エージェント向けの完全な書き込み可能Workspaceを作るファイルシステム基盤。エージェントはそこで作業し、変更をコミットしてWorkspaceを終了する。READMEは複数Branchでの並行作業、競合時の拒否、再帰的なBranch作成、重複データを除くスナップショ"
+    },
+    {
       "repo": "oh-my-mermaid/oh-my-mermaid",
       "name": "oh-my-mermaid（omm）",
       "genre": "coding-agent",
@@ -74351,6 +74406,37 @@
       "fetched_at": "2026-12-22T13:18:15.990866+00:00",
       "path": "entries/coding-agent/wangnov-skydive-cli.md",
       "summary": "Codexなどのローカルシェルを使えるエージェントから、ChatGPTデスクトップアプリのSkydiveにタスクを送信し、照合した応答をJSONで取得する。macOSでは任意で画面スナップショットも取得できる。Windowsはテキスト応答のみ。"
+    },
+    {
+      "name": "securepub",
+      "genre": "coding-agent",
+      "url": "https://github.com/vbuterin/securepub",
+      "repo": "vbuterin/securepub",
+      "license": "unknown",
+      "stars": 7,
+      "language": "Python",
+      "created": "2026-10-22",
+      "updated": "2026-10-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 70,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでライセンスを確認できず、配布物の利用条件は不明です。記載された手順や安全性は独立に検証していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135612149653541046"
+      ],
+      "fetched_at": "2026-12-23T15:04:16.653828+00:00",
+      "path": "entries/coding-agent/vbuterin-securepub.md",
+      "summary": "公式READMEによると、securepubはコミット済み履歴を隔離環境からエクスポートし、ホストのSSH認証で公開するための承認ゲートです。承認画面にはコミット数、ブランチ、リポジトリ、変更ファイル名が表示され、Vでdiffを確認し、Yまたはyesで承認します。"
     },
     {
       "name": "Hermes House Rules",
@@ -90463,6 +90549,30 @@
       "summary": "Anima系の拡散モデルを利用したアニメ調の画像生成。配布元はキャラクタータグと自然文を組み合わせた入力を推奨している。"
     },
     {
+      "name": "Anima-Gem-2.9B Turbo LoRA",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/aivv73/Anima-Gem-2.9B",
+      "model": "aivv73/Anima-Gem-2.9B",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者はTesla T4での速度値を掲載しているが、独立実測ではない。実際の速度や出力は環境・設定で変わる可能性がある。",
+      "downloads": 23742,
+      "likes": 24,
+      "created": "2026-12-17",
+      "updated": "2026-12-23",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2135643589493547435"
+      ],
+      "fetched_at": "2026-12-23T15:15:28Z",
+      "path": "models/image-gen/aivv73-anima-gem-2.9b.md",
+      "summary": "Anima-Gem-2.9B向けのTurbo LoRA。モデルカードによると、4〜8ステップでの画像生成を想定し、ComfyUI標準の「Load LoRA (Model Only)」で適用できる。配布者はINT8版との組み合わせも記載している。"
+    },
+    {
       "name": "Apache 2.0で何にでも使えるMOSS-Imageをさらに活用しよう（西川和久）",
       "genre": "image-gen",
       "url": "https://www.techno-edge.net/article/2026/11/17/5738.html",
@@ -90739,6 +90849,30 @@
       "fetched_at": "2026-12-21T20:34:24Z",
       "path": "models/image-gen/fal-flux-2-klein-4b-spritesheet-lora.md",
       "summary": "モデルカードの説明では、1枚のオブジェクト画像から4方向を配置した2×2画像を生成するLoRA。配置は左上が右前方の斜め視点、右上が左前方の斜め視点、左下が左向き側面、右下が上面視点。赤一色の背景を使うと記載されている。これらの機能・出力品質の説明は配布者によるもので、独立した実機検証結果ではない。"
+    },
+    {
+      "name": "FLUX.2 [dev]",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.2-dev",
+      "model": "black-forest-labs/FLUX.2-dev",
+      "license": "other",
+      "downloads": 328443,
+      "likes": 2707,
+      "created": "2025-11-22",
+      "updated": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はFP8混合主モデル35.5GBとテキストエンコーダー18GBを挙げ、48GB GPUでオフロードすれば実行可能と述べているが、公式モデルカード／READMEではこの構成の容量・実行条件を確認できない。公式Diffusers記事の別構成ではCPUオフロード時も約62GBとされており、投稿の数値や48GBでの実行可否は未検証。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/wquguru/status/2122910450111443289"
+      ],
+      "fetched_at": "2026-12-24T00:00:00+09:00",
+      "path": "models/image-gen/black-forest-labs-flux.2-dev.md",
+      "summary": "公式モデルカードは、FLUX.2 [dev]をテキスト指示による画像生成、画像編集、複数画像の組み合わせに対応する32Bパラメータのrectified flow transformerと説明している。モデルカードにはDiffusersで画像を読み込み、promptとともに処理する例が掲載されている。"
     },
     {
       "name": "FLUX.2 [klein] 4B",
@@ -91953,6 +92087,28 @@
       "fetched_at": "2026-12-20T23:52:58.669035+00:00",
       "path": "entries/image-gen/andyanttle-sd-webui-forge-classic-extended.md",
       "summary": "READMEによると、MiniMax-H3でテキスト・画像から音声付き動画を生成できる。Ideogram 4 Studioでは領域、背景、スタイルを指定して構造化プロンプトを作成できる。AuraFlow、Pony v7、MOSS-Imageなどにも対応すると説明されている。"
+    },
+    {
+      "name": "Tongyi-MAI / Z-Image-Turbo",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+      "model": "Tongyi-MAI/Z-Image-Turbo",
+      "license": "apache-2.0",
+      "downloads": 855528,
+      "likes": 5443,
+      "created": "2025-11-25",
+      "updated": "2026-01-30",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/wquguru/status/2122910450111443289"
+      ],
+      "fetched_at": "2026-12-24T00:00:00+09:00",
+      "path": "models/image-gen/tongyi-mai-z-image-turbo.md",
+      "summary": "Tongyi-MAIの6Bパラメータ画像生成モデル。公式READMEでは、Z-Image-Turboは蒸留版で、8 NFEsでの生成、英語・中国語テキスト描画、16GB VRAMの消費者向けデバイスへの適合を説明している。これらは配布元の説明であり、独立した性能測定ではない。"
     },
     {
       "name": "Unlimited-SVG",
@@ -97627,6 +97783,37 @@
       "fetched_at": "2026-12-20T23:37:08.017853+00:00",
       "path": "entries/link-service/yisubox-gamge.md",
       "summary": "Galgame・ACG・成人向けゲーム関連サイトの入口を一覧で参照できる。READMEには一部サイトの解凍パスワード、アクセス時の注意事項、資源の探し方も記載されている。"
+    },
+    {
+      "name": "300 Free Resource Websites",
+      "genre": "link-service",
+      "url": "https://github.com/Moh4696/300-free-resource-websites",
+      "repo": "Moh4696/300-free-resource-websites",
+      "license": "unknown",
+      "stars": 2657,
+      "language": "HTML",
+      "created": "2026-05-29",
+      "updated": "2026-12-06",
+      "forks": 346,
+      "open_issues": 23,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 917,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載サービスの料金・提供状況・利用条件は変わる可能性があり、READMEの「リンク確認済み」という説明を個別に独立検証したものではありません。著作権上グレーとREADMEが分類するサイトが2件含まれます。リポジトリのライセンスは確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135712657462497727"
+      ],
+      "fetched_at": "2026-12-23T15:08:42.033448+00:00",
+      "path": "entries/link-service/moh4696-300-free-resource-websites.md",
+      "summary": "開発ツール、プライバシー・セキュリティ、音声・動画、画像・デザインなど19カテゴリのWebサービスを一覧できます。READMEでは「Free」「Free tier」「Open source」「Legally grey」のラベルで費用や性質を区別し、Web版には検索、費用フィルター、ランダム選択、保存、ダークモードがある"
     },
     {
       "name": "Prehistoric Animal Museum",
@@ -155430,6 +155617,37 @@
       "summary": "READMEでは、Windows 11のタスクバーにClaude Codeの5時間・週間利用状況を表示し、複数アカウント、表示のカスタマイズ、利用状況の詳細表示、任意の更新確認を利用できると説明されている。色は使用率75%超でオレンジ、95%超で赤に変わるとの説明。これらは作者の記述で、独立検証されていない。"
     },
     {
+      "name": "OpenFX",
+      "genre": "other",
+      "url": "https://github.com/selimagirel/OpenFX",
+      "repo": "selimagirel/OpenFX",
+      "license": "MIT",
+      "stars": 54,
+      "language": "JavaScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 16201,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Число пресетов и коллекций, а также заявленные возможности взяты из README; независимая проверка не выполнялась.",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135639997663637942"
+      ],
+      "fetched_at": "2026-12-23T15:15:13.980886+00:00",
+      "path": "entries/other/selimagirel-openfx.md",
+      "summary": "READMEでは、ブラウザー上でピクセルアートのエフェクトやゲーム画面を編集できると説明されています。現在のフレームをPNGで保存するほか、クリップをスプライトシートとJSON、個別PNGとJSONで書き出せます。PanelsとScreensではレイヤー付きPNGも書き出せます。README記載の収録内容は108プリセ"
+    },
+    {
       "name": "ttf-ternary",
       "genre": "other",
       "url": "https://github.com/oguzeldereli/ttf-ternary",
@@ -186631,6 +186849,30 @@
       "summary": "キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。"
     },
     {
+      "name": "MiniMax-H3",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+      "model": "MiniMaxAI/MiniMax-H3",
+      "license": "other",
+      "downloads": 6926333,
+      "likes": 7618,
+      "created": "2026-07-28",
+      "updated": "2026-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は剪枝FP8構成で48GB単体に載ると述べていますが、公式モデルカードのローカル展開チェックポイントはBF16で、SGLangの掲載例は4 GPUを指定しています。投稿の剪枝FP8構成が公式配布物に該当するか、また48GB単体で実行できるかは確認できていません。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/wquguru/status/2122910450111443289"
+      ],
+      "fetched_at": "2026-12-23T15:17:16Z",
+      "path": "models/video-gen/minimaxai-minimax-h3.md",
+      "summary": "公式モデルカードでは、テキスト・画像・動画・音声を含むマルチモーダル入力の理解と、映像とステレオ音声の生成を説明しています。出力は4〜15秒、24 FPS、32 kHzステレオ音声。2K出力にはH3-Regenerate-2Kを使う構成ですが、このモジュールはモデルカード上で未公開とされ、公式APIを使うワークフローが"
+    },
+    {
       "name": "MiniMax-H3 Singularity V3",
       "genre": "video-gen",
       "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
@@ -187506,6 +187748,52 @@
       "fetched_at": "2026-12-15T06:55:50.417843+00:00",
       "path": "models/video-gen/lopi999-wan2.2-i2v_general-nsfw-lora.md",
       "summary": "配布者のモデルカードは、Wan-AI/Wan2.2-I2V-A14Bをベースモデルとして挙げ、トリガーワード「nsfwsks」を案内している。投稿者は、NSFW向けの動画生成に使えると説明している。効果は独立に確認していない。"
+    },
+    {
+      "name": "Wan2.2-T2V-A14B",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B",
+      "model": "Wan-AI/Wan2.2-T2V-A14B",
+      "license": "apache-2.0",
+      "downloads": 7949,
+      "likes": 682,
+      "created": "2025-07-24",
+      "updated": "2025-08-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載のComfyUI再配布物、FP8各14.3GB、48GB GPUでの実行は対象の公式モデルカード／READMEでは確認できない。公式READMEの標準単一GPU例は少なくとも80GB VRAMと記載している。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/wquguru/status/2122910450111443289"
+      ],
+      "fetched_at": "2026-12-23T15:19:03Z",
+      "path": "models/video-gen/wan-ai-wan2.2-t2v-a14b.md",
+      "summary": "公式モデルカードによると、Wan2.2-T2V-A14Bは480Pおよび720Pの5秒動画を生成するテキスト動画モデル。これは配布者の説明であり、ここで独立に品質や速度を測定したものではない。"
+    },
+    {
+      "name": "Wan2.2-TI2V-5B",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B",
+      "model": "Wan-AI/Wan2.2-TI2V-5B",
+      "license": "apache-2.0",
+      "downloads": 22958,
+      "likes": 1280,
+      "created": "2025-07-18",
+      "updated": "2025-08-07",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/wquguru/status/2122910450111443289"
+      ],
+      "fetched_at": "2026-12-23T15:18:49Z",
+      "path": "models/video-gen/wan-ai-wan2.2-ti2v-5b.md",
+      "summary": "公式モデルカードによると、テキストからの動画生成と画像からの動画生成に対応し、720p・24fpsの出力をサポートします。単一のコンシューマー向けGPUで動作可能と説明されています。GPU性能の比較や「高速」といった評価は作者側の説明であり、ここでは独立に検証していません。"
     },
     {
       "type": "model",
