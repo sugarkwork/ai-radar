@@ -648,6 +648,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: inworld の投稿](https://x.com/inworld/status/2135436098709123409)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: imryven の投稿](https://x.com/imryven/status/2135348582983024951)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/mlflow/mlflow>。
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/online-ml/river>。
 - [X: ichardrv の投稿](https://x.com/ichardrv/status/2122592831785328780)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: iTKkU6dFod94651 の投稿](https://x.com/iTKkU6dFod94651/status/2135383803627753803)
@@ -845,6 +848,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2122661911271813138)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: eluchocha の投稿](https://x.com/eluchocha/status/2122710958208438299)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/librosa/librosa>。
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 公開に必須の根拠がそろっていません。
 - [X: ecraig91 の投稿](https://x.com/ecraig91/status/2122599367169241262)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/BabylonJS/Babylon.js>。
 - [X: dyfwsammy の投稿](https://x.com/dyfwsammy/status/2135385261219381490)
@@ -1291,6 +1298,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: YUiCHI_Bi の投稿](https://x.com/YUiCHI_Bi/status/2135169362822832447)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: Y0urDumble の投稿](https://x.com/Y0urDumble/status/2122714351769412056)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/CloudAI-X/threejs-skills>。
 - [X: WolkyenCo の投稿](https://x.com/WolkyenCo/status/2134061711535566969)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: WillngX の投稿](https://x.com/WillngX/status/2135511709359947886)
@@ -1463,10 +1472,16 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/mvanhorn/last30days-skill>。
 - [X: RecGame_RA の投稿](https://x.com/RecGame_RA/status/2134070697504965103)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/xmliisu/status/2133845139944874358>。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2135481675131801757)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/EL4CTEO/blender-skills>。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2135415693940056348)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2135363442777219519)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2135343944632279190)
+  - GitHub APIで元のリポジトリを確認できませんでした。
+- [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2122716116912853117)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2122650376918733146)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。
@@ -1840,6 +1855,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: AKhomssi の投稿](https://x.com/AKhomssi/status/2134079461221937339)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: AKhomssi の投稿](https://x.com/AKhomssi/status/2134062905649762570)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: AIWire_sh の投稿](https://x.com/AIWire_sh/status/2134073237122527733)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: AIWarper の投稿](https://x.com/AIWarper/status/2135126510650704062)
