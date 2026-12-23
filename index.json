@@ -1,5 +1,5 @@
 {
-  "count": 6600,
+  "count": 6621,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1488,6 +1488,35 @@
       "fetched_at": "2026-12-21T06:54:46.463425+00:00",
       "path": "entries/3d-motion/princeton-vl-infinigen.md",
       "summary": "作者は手続き的生成による自然環境、室内シーン、シミュレーター向け関節付きアセットの生成を紹介している。"
+    },
+    {
+      "name": "Wicked Engine",
+      "genre": "3d-motion",
+      "url": "https://github.com/turanszkij/WickedEngine",
+      "repo": "turanszkij/WickedEngine",
+      "stars": 7511,
+      "forks": 834,
+      "open_issues": 121,
+      "size_kb": 1065802,
+      "language": "C++",
+      "created": "2015-06-20",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 56,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2122887266117038357"
+      ],
+      "fetched_at": "2026-12-23T10:45:21.369608+00:00",
+      "path": "entries/3d-motion/turanszkij-wickedengine.md",
+      "summary": "C++のグラフィックス基盤、単独の3Dエディター、Luaスクリプト環境として利用できる。READMEにはシーンの読み込み・統合、描画経路の切り替え、音声再生、入力処理の例がある。"
     },
     {
       "name": "TripoSR",
@@ -12769,6 +12798,37 @@
       "summary": "ARKitで空間をスキャンし、姿勢情報と撮影時刻を持つJPEGキーフレーム、フレームごとのカメラ姿勢とキャリブレーションを含むEcho-3用capture bundleを作成します。保存したスキャンを契約形式に照らして検証し、共有シートまたはFilesアプリ経由でZIPとして書き出せます。Core構成はテキスト案内と壁"
     },
     {
+      "name": "Gemini Neko Live2D & VRChat",
+      "genre": "3d-motion",
+      "url": "https://github.com/iswhater/gemini-neko-live2d",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはCC BY-NC-SA 4.0を明記。GitHubのライセンス判定はunknown。対象素材の帰属表示、非商用、継承条件に注意。 GitHub APIでライセンスを確認できていません。",
+      "repo": "iswhater/gemini-neko-live2d",
+      "stars": 14,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 110367,
+      "language": "C#",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2133917705933553882"
+      ],
+      "fetched_at": "2026-12-23T10:39:43.761124+00:00",
+      "path": "entries/3d-motion/iswhater-gemini-neko-live2d.md",
+      "summary": "READMEによると、MediaPipeによるWebカメラの52次元顔捕捉、8種類の平滑化表情、12組の減衰物理、ワイヤーフレーム表示に対応。Live2D Cubism 5.0モデルをVTube StudioやCubism Editorに読み込める。VRChat向けにはFBXとUnity設定プラグインを提供する。"
+    },
+    {
       "name": "viczx-sculpt",
       "genre": "3d-motion",
       "url": "https://github.com/viczx1/viczx-sculpt",
@@ -15425,6 +15485,37 @@
       "signup_required": false,
       "path": "models/3d-motion/linzhan-unimate.md",
       "summary": "[UniMate](https://github.com/Friedrich-M/UniMate)（任意骨格向けテキスト→モーション）の**学習済みチェックポイント配布**。設定 JSON・正規化統計（.npy）・各ステップの .pt が入る。"
+    },
+    {
+      "name": "VRM Motion Engine",
+      "genre": "3d-motion",
+      "url": "https://github.com/takago/VRM-Motion-Engine",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿のMotion Studioという名称に対し、READMEの現行操作案内はWebConsoleで、画像は旧名称時のものと明記。 自律行動は開発中。バックエンド、学習済みモデル、素材には個別の利用条件がある。",
+      "repo": "takago/VRM-Motion-Engine",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1182,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 44,
+      "commits_90d": 44,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133917703849353675"
+      ],
+      "fetched_at": "2026-12-23T10:39:43.765691+00:00",
+      "path": "entries/3d-motion/takago-vrm-motion-engine.md",
+      "summary": "READMEによると、文章・音声指示からVRMAを生成し、VRMAや骨格データから動作を認識できる。現在姿勢を考慮した生成、連続再生、カメラやネットワーク映像のキャプチャに対応。REST、SSE、WebSocket、MCPを提供する。LLMによる自律行動は開発中。"
     },
     {
       "name": "Zero123++ v1.2",
@@ -20886,6 +20977,37 @@
       "summary": "Codexのプラグイン構成例を参照できます。READMEでは、Figma連携、Notionでの計画・調査・会議・知識整理、iOS/macOS/Web開発、Expo、Netlify、Remotion、Google Slides向けの例を紹介しています。"
     },
     {
+      "name": "Osaurus",
+      "genre": "agent-framework",
+      "url": "https://github.com/osaurus-ai/osaurus",
+      "repo": "osaurus-ai/osaurus",
+      "license": "MIT",
+      "language": "Swift",
+      "created": "2025-08-17",
+      "updated": "2026-12-23",
+      "open_issues": 264,
+      "size_kb": 293970,
+      "archived": false,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サンドボックスはmacOS 26以降。完全オフライン動作はローカルモデル利用時に限られ、クラウドモデルや外部接続機能では通信が発生する。",
+      "stars": 8332,
+      "forks": 510,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2122886764696080420"
+      ],
+      "fetched_at": "2026-12-23T10:47:37.097630+00:00",
+      "path": "entries/agent-framework/osaurus-ai-osaurus.md",
+      "summary": "READMEによると、独自のプロンプト・モデル・ツール・メモリ・作業フォルダーを持つエージェントを作成できる。OpenAI・Anthropic互換APIとMCPのサーバー／クライアントを提供し、ワークフローや自動化にも対応する。"
+    },
+    {
       "name": "Robin",
       "genre": "agent-framework",
       "url": "https://github.com/apurvsinghgautam/robin",
@@ -22889,6 +23011,35 @@
       "fetched_at": "2026-12-14T20:39:03.183777+00:00",
       "path": "entries/agent-framework/prism-shadow-penguin-harness.md",
       "summary": "公式READMEによると、複数のエージェントアプリを共通基盤上で管理し、モデルのトークンとAgent Memoryを共有できます。ブラウザー操作、デスクトップアプリの操作、アプリの生成と変更、プラグイン管理、ベンチマークによる自己進化、目標に沿った反復実行、スケジュール実行、HTTP Agent API、SDKとCLI"
+    },
+    {
+      "name": "Cloudflare Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/cloudflare/skills",
+      "repo": "cloudflare/skills",
+      "stars": 3765,
+      "forks": 398,
+      "open_issues": 66,
+      "size_kb": 2094,
+      "language": "Shell",
+      "created": "2025-12-10",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 18,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135644577541300367"
+      ],
+      "fetched_at": "2026-12-23T10:49:42.185666+00:00",
+      "path": "entries/agent-framework/cloudflare-skills.md",
+      "summary": "Cloudflare Workers、Agents SDK、Durable Objects、Sandbox、各種フレームワークなどの開発に関するガイダンスを提供する。会話に応じて関連スキルを読み込む。プラグインには Cloudflare API と開発者ドキュメントにアクセスするメインの Cloudflare MCP "
     },
     {
       "repo": "FireRedTeam/FireRed-OpenStoryline",
@@ -31657,6 +31808,22 @@
       "path": "articles/2021-07-09-author-ai-voice-actors-sound-more-human-than-ever-and-they-re-ready-to-hire.md"
     },
     {
+      "name": "AI エージェントをより SAP の身近に: AWS for SAP MCP Server の新機能",
+      "genre": "article",
+      "url": "https://aws.amazon.com/jp/blogs/news/bringing-ai-agents-closer-to-sap-whats-new-in-aws-for-sap-mcp-server/",
+      "published": "2026-11-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mamoru125/status/2122885892193059046"
+      ],
+      "fetched_at": "2026-12-23T10:43:10.536120+00:00",
+      "path": "articles/2026-11-18-author-ai-sap-aws-for-sap-mcp-server.md"
+    },
+    {
       "name": "AI 答得不对味？从 Prompt 到记忆，6 招教你调好它",
       "genre": "article",
       "url": "https://x.com/i/article/2134089878812155904",
@@ -37596,6 +37763,24 @@
       "path": "articles/2023-03-14-will-douglas-heaven-gpt-4-is-bigger-and-better-than-chatgpt-but-openai-won-t-say-why.md"
     },
     {
+      "name": "GPT-6.2 Astra・Solの料金、利用条件、評価結果の解説（宝玉）",
+      "genre": "article",
+      "url": "https://x.com/dotey/status/2122755808689549335",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Ultrafastの料金倍率は時期と利用形態で変わる。投稿の6倍を恒常的な倍率として扱わない。評価結果はOpenAIなどの報告であり、独立実測は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122872446223097988"
+      ],
+      "fetched_at": "2026-12-23T10:37:04.687001+00:00",
+      "path": "articles/2026-11-17-author-gpt-6.2-astra-sol-cace1679dfd6ff5c.md"
+    },
+    {
       "name": "GPT-6.2 Astra・Solの料金とベンチマーク比較",
       "genre": "article",
       "url": "https://the-decoder.com/openai-launches-gpt-6-2-astra-and-sol-with-lower-api-prices-and-some-benchmark-gains/",
@@ -39868,6 +40053,22 @@
       ],
       "fetched_at": "2026-12-21T22:02:17.303396+00:00",
       "path": "articles/2026-11-13-author-implanting-the-ai-brain-with-lazarus-anatomy-of-a-neural-trojan.md"
+    },
+    {
+      "name": "Implicit Neural Tokenizers",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.26601",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133928016652927309"
+      ],
+      "fetched_at": "2026-12-23T10:47:52.625625+00:00",
+      "path": "articles/2026-12-16-author-implicit-neural-tokenizers.md"
     },
     {
       "name": "Incorrect geo location for some Cloudflare WARP users",
@@ -42588,6 +42789,22 @@
       "path": "articles/2026-11-13-author-minimax-h3-image.md"
     },
     {
+      "name": "Mistral 5 Architecture Notes",
+      "genre": "article",
+      "url": "https://x.com/i/article/2133689806500581376",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rasbt/status/2133918364170965102"
+      ],
+      "fetched_at": "2026-12-23T10:42:47.714915+00:00",
+      "path": "articles/2026-12-18-author-mistral-5-architecture-notes.md"
+    },
+    {
       "name": "Mistral 5 Flash and Nano — Artificial Analysis",
       "genre": "article",
       "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
@@ -43489,6 +43706,24 @@
       ],
       "fetched_at": "2026-12-22T07:07:37.005317+00:00",
       "path": "articles/2026-12-21-author-nemotron-cascade-3-scores-75.7-on-swe-verified-with-3b-active-parameters.md"
+    },
+    {
+      "name": "Neo4j In-Memory-Graphdatenbank Relate",
+      "genre": "article",
+      "url": "https://security-storage-und-channel-germany.de/neo4j-in-memory-graphdatenbank-relate/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事にあるopenCypher 100%・GQL 97%超の適合率は、対象版と測定条件を独立確認できていない。性能や幻覚低減もNeo4jの主張として扱う。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/JjungSscg/status/2122887498745409838"
+      ],
+      "fetched_at": "2026-12-23T10:47:47.089650+00:00",
+      "path": "articles/2026-11-18-author-neo4j-in-memory-graphdatenbank-relate.md"
     },
     {
       "name": "NerfDiff: NeRF-guided Distillation from 3D-aware Diffusion",
@@ -51427,6 +51662,24 @@
       ],
       "fetched_at": "2026-12-23T07:49:58.607822+00:00",
       "path": "articles/2026-11-17-author-ai-gr00t-2-nvidia.md"
+    },
+    {
+      "name": "人気音声合成AI「Kokoro」のHugging Face公開アカウントが乗っ取り可能な状態に",
+      "genre": "article",
+      "url": "https://cyber.nexsight.co/articles/2026/11/18/kokoro-huggingface-account-takeover-weight-poisoning-2026-11-18/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。重み変更による出力変化と87秒という所要時間は研究者の報告。あらゆる検査を回避できるとの一般化や、改ざん版の公開・利用者への被害は確認できない。実用・再現性未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NEXSIGHTNEWS/status/2122884975989006392"
+      ],
+      "fetched_at": "2026-12-23T10:43:02.038802+00:00",
+      "path": "articles/2026-11-18-author-ai-kokoro-hugging-face.md"
     },
     {
       "name": "人生进阶指南：一个普通人的失败、恢复与重新学习",
@@ -87244,6 +87497,37 @@
       "summary": "魚・サメ・クジラ・イルカ・エイ・イカ・タコ・ウニのプロシージャルなスプライトを生成します。READMEでは、種やサイズを指定したピクセルアート化、泳ぎとターンのアニメーション、GIF・スプライトシートとJSON・PNGフレーム・Godot 4 SpriteFrames形式への出力が説明されています。"
     },
     {
+      "name": "AVS Pixel Perfect for ComfyUI",
+      "genre": "image-gen",
+      "url": "https://github.com/alvasafin-art/ComfyUI-AVS-Pixel-Perfect",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用・再現性は未確認。比較結果は作者の提示による。微小な変更は変動と判定される場合があり、同じ領域の再編集では質感が変わる可能性がある。READMEはMITライセンスと記載しているが、LICENSE本文は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "alvasafin-art/ComfyUI-AVS-Pixel-Perfect",
+      "stars": 14,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 27846,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2135580404568531034"
+      ],
+      "fetched_at": "2026-12-23T10:49:09.965587+00:00",
+      "path": "entries/image-gen/alvasafin-art-comfyui-avs-pixel-perfect.md",
+      "summary": "ComfyUIで局所的な画像編集の変更領域を自動検出し、その外側と境界のブレンド領域以外の画素を参照画像から復元する。手動マスクは不要。continue_from_lastで直前の復元結果を次の編集に使用できる。"
+    },
+    {
       "type": "repo",
       "name": "sepiablue-ai/ComfyUI-PH3-Manga",
       "genre": "image-gen",
@@ -88249,6 +88533,37 @@
       "signup_required": "unknown",
       "path": "links/image-gen/https-clipdrop.co.md",
       "summary": "背景除去・画像修復・アップスケール等を提供するClipdrop。"
+    },
+    {
+      "name": "DepthDriver",
+      "genre": "image-gen",
+      "url": "https://github.com/ViraXVespa/DepthDriver",
+      "repo": "ViraXVespa/DepthDriver",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではローカルGPUによる生成の本番実証は進行中と明記。投稿の説明から全素材のローカル生成が実証済みとは判断できない。実用性・再現性は未確認。",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 193,
+      "size_kb": 27015,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133932799199731923"
+      ],
+      "fetched_at": "2026-12-23T10:48:03.815591+00:00",
+      "path": "entries/image-gen/viraxvespa-depthdriver.md",
+      "summary": "READMEによると、キャラクターやアイテムの属性と画像・3Dモデル・動画・音声を関連付けて管理する。保存済みComfyUIワークフローへの入力、実行キューへの投入、結果の整理、候補の承認を扱う。練習モードではプレースホルダーを使う。"
     },
     {
       "name": "Developer's guide to Nano Banana 3",
@@ -102522,6 +102837,37 @@
       "fetched_at": "2026-12-02T08:16:09Z",
       "path": "links/mcp-server/parallel.ai-parallel-mcp.md",
       "summary": "MCP対応エージェントにWeb検索・ページ取得などの機能を提供するホスト型サーバー。"
+    },
+    {
+      "name": "SUN MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/sun-protocol/sun-mcp-server",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ホスト版の稼働状況と実際の権限制御は未検証。ウォレット未設定でもstdio・認証付きHTTPではカスタムOpenAPIの書き込み操作が利用可能な場合がある。読み取り専用にはMCP_READ_ONLY=trueを設定する。",
+      "repo": "sun-protocol/sun-mcp-server",
+      "stars": 0,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 1585,
+      "language": "TypeScript",
+      "created": "2026-03-05",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 23,
+      "commits_90d": 36,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KaelricVaedrin/status/2122884497972535631"
+      ],
+      "fetched_at": "2026-12-23T10:37:38.299528+00:00",
+      "path": "entries/mcp-server/sun-protocol-sun-mcp-server.md",
+      "summary": "READMEによると、TRON上のトークン価格、プール統計、流動性ポジション、ファーミング報酬を照会し、SUNSwap V2・V3・V4の交換経路と価格影響を見積もれる。ウォレット設定時は交換や流動性管理、コントラクトへの書き込みも可能とされる。公式ホスト版は読み取り専用。"
     },
     {
       "name": "YC GraphQL MCP",
@@ -124541,6 +124887,37 @@
       "summary": "公式READMEによると、視覚的なチャットビルダーで、テキスト・画像・動画・音声などの表示、各種入力、条件分岐、JavaScript、Webhook/HTTPリクエストやOpenAI・Google Sheets・Chatwootなどとの連携を設定できます。テーマ調整、Web・モバイルアプリへの埋め込み、結果の分析とCS"
     },
     {
+      "name": "tweakcn",
+      "genre": "other",
+      "url": "https://github.com/jnsahaj/tweakcn",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。投稿にあるCSS不要での個別設定、プリセット数、一括コード出力の詳細は添付READMEでは確認できない。",
+      "repo": "jnsahaj/tweakcn",
+      "stars": 10667,
+      "forks": 672,
+      "open_issues": 59,
+      "size_kb": 91552,
+      "language": "TypeScript",
+      "created": "2025-03-13",
+      "updated": "2026-09-03",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/awe0_io/status/2122883709598843369"
+      ],
+      "fetched_at": "2026-12-23T10:41:43.557076+00:00",
+      "path": "entries/other/jnsahaj-tweakcn.md",
+      "summary": "Tailwind CSSとshadcn/ui向けの視覚的なテーマ編集。テーマプリセットを起点としてUIコンポーネントの外観をカスタマイズできるとREADMEは説明している。"
+    },
+    {
       "name": "Chroma.js",
       "genre": "other",
       "url": "https://github.com/gka/chroma.js",
@@ -131657,6 +132034,37 @@
       "fetched_at": "2026-12-20T07:33:25.790312+00:00",
       "path": "entries/other/warzone2100-warzone2100.md",
       "summary": "公式READMEによると、Warzone 2100は無料のオープンソース3Dリアルタイムストラテジーゲーム。ストーリー主導のシングルプレイキャンペーン、最大10人のオンライン対戦、AIボットとのローカルスカーミッシュ、400超の技術ツリー、ユニット設計システムを備える。READMEはOpenGL、OpenGL ES、V"
+    },
+    {
+      "name": "WireGuard VPN Server Auto Setup Script",
+      "genre": "other",
+      "url": "https://github.com/hwdsl2/wireguard-install",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用・再現性は未確認。投稿の速度・安定性・プライバシーに関する他VPNとの比較はREADMEで裏付けられないため採用しない。",
+      "repo": "hwdsl2/wireguard-install",
+      "stars": 4089,
+      "forks": 602,
+      "open_issues": 0,
+      "size_kb": 766,
+      "language": "Shell",
+      "created": "2022-05-20",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 8,
+      "commits_90d": 16,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Manorgw/status/2133917703115014515"
+      ],
+      "fetched_at": "2026-12-23T10:44:21.968036+00:00",
+      "path": "entries/other/hwdsl2-wireguard-install.md",
+      "summary": "READMEによると、WireGuardサーバーの自動構築、Windows・macOS・iOS・Android向け設定の生成、QRコード表示、ユーザー管理に対応する。sysctl設定の最適化とIPv4・IPv6の併用も説明されている。"
     },
     {
       "name": "GNM",
@@ -149101,6 +149509,35 @@
       "summary": "PythonからProcessingの機能を使ってスケッチや静止画を作成できるライブラリ。READMEには、setup/draw関数で図形を描き、マウスクリック時に色を変える基本例がある。module、class、imported、static、processingの各モードを説明している。"
     },
     {
+      "name": "AI Engineering Fundamentals",
+      "genre": "other",
+      "url": "https://github.com/elrincondeldev/AI-Engineering-Fundamentals",
+      "repo": "elrincondeldev/AI-Engineering-Fundamentals",
+      "stars": 156,
+      "forks": 16,
+      "open_issues": 0,
+      "size_kb": 2015,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-11-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Ryrenz/status/2133927523784237138"
+      ],
+      "fetched_at": "2026-12-23T10:40:38.848802+00:00",
+      "path": "entries/other/elrincondeldev-ai-engineering-fundamentals.md",
+      "summary": "LLMプレイグラウンド、RAGによるサポートチャットボット、検索エージェント、深層調査エージェントの構築を演習できる。READMEでは引用付き回答、評価、個人情報のマスキングなどを扱うと説明している。"
+    },
+    {
       "name": "DeepSearch",
       "genre": "other",
       "url": "https://github.com/techenthusiast167/DeepSearch-",
@@ -153089,6 +153526,37 @@
       "fetched_at": "2026-12-13T13:33:02.785499+00:00",
       "path": "entries/other/francoleff-hermes-x-google.md",
       "summary": "READMEでは、Gmail、Calendar、Drive、Docs、Sheets、Contactsのサイドバーと、Gmail・Calendar・Driveをまたぐ検索を説明しています。Hermesから同じサービス群を操作する40個のツールも記載されています。添付・ダウンロードなど未実装の機能もREADMEに列挙されて"
+    },
+    {
+      "name": "Implicit Neural Tokenizers (INTs)",
+      "genre": "other",
+      "url": "https://github.com/bminixhofer/implicit-neural-tokenizers",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPUでの学習はREADMEによればエンドツーエンド未検証。対応自然言語・日本語対応とライセンス条件は添付READMEからは確定できない。投稿の正答率・成功率の数値は添付READMEでは確認できないため掲載しない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "bminixhofer/implicit-neural-tokenizers",
+      "stars": 16,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 1076,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133928016652927309"
+      ],
+      "fetched_at": "2026-12-23T10:48:10.924158+00:00",
+      "path": "entries/other/bminixhofer-implicit-neural-tokenizers.md",
+      "summary": "トークナイザ埋め込みから語彙と分割関数を復元し、静的なトークナイザとして保存できる。READMEではINTとLLMを共同学習する実装と、GPT-2由来の埋め込みを使う推論例を紹介している。"
     },
     {
       "name": "VibeTextureDesigner",
@@ -167197,6 +167665,37 @@
       "summary": "公式READMEによると、音声からピッチと周期性を計算できる。モデル容量はtinyまたはfullを選択でき、デコード方式はViterbi（既定）、weighted_argmax、argmaxから指定できる。周期性の取得にはreturn_periodicity=Trueを使う。音声ファイルからの予測、ピッチや周期性のファ"
     },
     {
+      "name": "AmphionLive",
+      "genre": "tts-audio",
+      "url": "https://github.com/AmphionTeam/AmphionLive",
+      "repo": "AmphionTeam/AmphionLive",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の低遅延や無料FourHz APIの条件は独立確認していない。無料枠の上限・継続条件は添付READMEでは不明。",
+      "stars": 479,
+      "forks": 38,
+      "open_issues": 4,
+      "size_kb": 40282,
+      "language": "Python",
+      "created": "2026-11-12",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2133922058132389895"
+      ],
+      "fetched_at": "2026-12-23T10:41:18.735964+00:00",
+      "path": "entries/tts-audio/amphionteam-amphionlive.md",
+      "summary": "発話中も音声入力を受け付け、途中で割り込みや指示変更ができる。READMEによるとClaude Code、Codex CLI、Pi、DeepSeek Harnessへの作業委任や、ブラウザーでの音声対話に対応する。AmphionLive-1.0は0.6B、1.7B、4B、9Bの4サイズが紹介されている。"
+    },
+    {
       "name": "pipecat-examples",
       "genre": "tts-audio",
       "url": "https://github.com/pipecat-ai/pipecat-examples",
@@ -175097,6 +175596,37 @@
       "summary": "歴史・人物紹介の題材選び、冒頭のフック、口播台本、分鏡と配図、剪映専門版の草稿作成を工程単位で依頼できる。"
     },
     {
+      "name": "AI filmmaking camera control with Seedance 2.5 and three.js",
+      "genre": "video-gen",
+      "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Seedanceがカメラの動きをどの程度維持するかは作者の報告。独立した実測は未確認。生成には別途TeinのアカウントとAPIキーが必要。料金の具体額は添付READMEでは不明。",
+      "repo": "sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+      "stars": 839,
+      "forks": 123,
+      "open_issues": 0,
+      "size_kb": 382940,
+      "language": "TypeScript",
+      "created": "2026-11-07",
+      "updated": "2026-11-07",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/CY160909/status/2122881477969076265"
+      ],
+      "fetched_at": "2026-12-23T10:36:06.822556+00:00",
+      "path": "entries/video-gen/sirioberati-ai-filmmaking-camera-control-seedance-2-5.md",
+      "summary": "ドリー、クレーン、オービット、FPV、長回しなど137種類のカメラワークをthree.jsのコードで編集できる。灰色の3Dセットと縞模様の人物代用モデルを使った参照動画をRemotionで生成し、人物写真とプロンプトを添えてSeedance 2.5に渡す構成。READMEには作者による生成例と比較例へのリンクがある。"
+    },
+    {
       "repo": "Vibha-Ramprakash/claude-video-effects",
       "name": "claude-video-effects",
       "genre": "video-gen",
@@ -176617,6 +177147,37 @@
       "fetched_at": "2026-12-09T16:36:33.428969+00:00",
       "path": "entries/video-gen/tensorforger-comfyui-steppe.md",
       "summary": "VAEの潜在表現に対して専用の生成型アップスケーラーを適用し、2倍の解像度化を行う。Wan 2.1 VAE系では画像・動画、FLUX.2 VAE系では画像、MiniMax-H3動画VAEでは解像度とフレームレートの2倍化に対応するとREADMEに記載されている。動画では潜在フレーム補間による2倍フレームレート化も可能。"
+    },
+    {
+      "name": "IV Studio",
+      "genre": "video-gen",
+      "url": "https://github.com/hollisorg/iv-studio",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はv1.2.8、添付READMEは1.3の説明を含む。投稿の250 MCPツールに対しREADMEは254と記載。対象版が異なるため、v1.2.8の正確な数やDeropingの条件は未確認。",
+      "repo": "hollisorg/iv-studio",
+      "stars": 213,
+      "forks": 38,
+      "open_issues": 7,
+      "size_kb": 205778,
+      "language": "JavaScript",
+      "created": "2026-10-28",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/superfang119/status/2133912665823346760"
+      ],
+      "fetched_at": "2026-12-23T10:46:08.187583+00:00",
+      "path": "entries/video-gen/hollisorg-iv-studio.md",
+      "summary": "READMEによると、人物の顔と声を設定した映像生成、画像・音声・音楽の制作、字幕や音声を含む編集と書き出しが可能。部分画像編集、動画の破損フレーム修復、MCP経由の操作も説明されている。効果は作者の説明に基づく。"
     },
     {
       "name": "LocAvatar",
