@@ -1,5 +1,5 @@
 {
-  "count": 6552,
+  "count": 6571,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4515,6 +4515,37 @@
       "fetched_at": "2026-12-02T20:24:30.370570+00:00",
       "path": "entries/3d-motion/donmccurdy-gltf-transform.md",
       "summary": "glTF 2.0形式の3Dモデルを読み込み、編集し、書き出すJavaScript/TypeScript SDK。CLIではモデルの最適化、メッシュ圧縮、テクスチャのリサイズ・圧縮などを実行できる。APIではアニメーションの再サンプリング、未使用データや重複データの除去、独自変換の適用もできる。"
+    },
+    {
+      "name": "Zero123++",
+      "genre": "3d-motion",
+      "url": "https://github.com/SUDO-AI-3D/zero123plus",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コードはApache 2.0、モデル重みはCC-BY-NC 4.0。READMEでは商用製品パイプラインへのモデル利用を制限している。掲載コード例はv1.1を指定しており、v1.2の設定との区別が必要。",
+      "repo": "SUDO-AI-3D/zero123plus",
+      "stars": 2112,
+      "forks": 149,
+      "open_issues": 28,
+      "size_kb": 2498,
+      "language": "Python",
+      "created": "2023-10-16",
+      "updated": "2024-02-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133940368333058538"
+      ],
+      "fetched_at": "2026-12-23T10:00:28.820169+00:00",
+      "path": "entries/3d-motion/sudo-ai-3d-zero123plus.md",
+      "summary": "単一の物体画像から、固定されたカメラ姿勢の多視点画像を生成する。v1.2の方位角は入力視点に対して30、90、150、210、270、330度、仰角は20度と−10度を交互に使用し、画角は30度。別途ControlNetで視点空間の法線画像を生成できる。"
     },
     {
       "repo": "gkjohnson/three-gpu-pathtracer",
@@ -9886,6 +9917,37 @@
       "summary": "READMEはリアルタイム布料シミュレーションを紹介し、オンライン裁布デモと走行・風場デモを案内している。服装接入用の資料もリンクされている。"
     },
     {
+      "name": "Landscape Combinator",
+      "genre": "3d-motion",
+      "url": "https://github.com/LandscapeCombinator/LandscapeCombinator",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プラグイン全体のライセンスと利用料金はREADMEでは不明。外部地理データは提供元ごとのライセンス確認が必要。 GitHub APIでライセンスを確認できていません。",
+      "repo": "LandscapeCombinator/LandscapeCombinator",
+      "stars": 142,
+      "forks": 21,
+      "open_issues": 0,
+      "size_kb": 720415,
+      "language": "C++",
+      "created": "2023-01-09",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122872424425529458"
+      ],
+      "fetched_at": "2026-12-23T09:58:15.178354+00:00",
+      "path": "entries/3d-motion/landscapecombinator-landscapecombinator.md",
+      "summary": "READMEによると、実世界の高さマップから地形を作成し、OSMの道路・河川をスプライン化できる。建物外形からの建物生成や森林などの植生生成にも対応する。異なる解像度の地形を相対配置・拡縮し、高さマップを調整して境界を滑らかにする機能もある。"
+    },
+    {
       "name": "sketch-to-3d",
       "genre": "3d-motion",
       "url": "https://github.com/dannystuart/sketch-to-3d",
@@ -14188,6 +14250,24 @@
       "summary": "ComfyUI向けに再パッケージされたDirect3D-v3モデル。ページはImage-to-3Dモデルとして分類している。"
     },
     {
+      "name": "DreamFusion: Text-to-3D using 2D Diffusion",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2209.14988",
+      "published": "2022-09-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性・再現性は独立に未確認。生成品質や再照明の結果は著者の報告に基づく。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133955454518657327"
+      ],
+      "fetched_at": "2026-12-23T09:54:31.653665+00:00",
+      "path": "articles/2022-09-29-author-dreamfusion-text-to-3d-using-2d-diffusion.md"
+    },
+    {
       "name": "Dust for ComfyUI (dust-research-v1-comfyui)",
       "genre": "3d-motion",
       "url": "https://huggingface.co/Sandflow/dust-research-v1-comfyui",
@@ -15009,6 +15089,30 @@
       "path": "articles/2026-11-09-https-x.com-taziku_co-status-2119267211206635743.md"
     },
     {
+      "name": "Stable Video 3D (SV3D)",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/stabilityai/sv3d",
+      "model": "stabilityai/sv3d",
+      "license": "other",
+      "downloads": 0,
+      "likes": 778,
+      "created": "2024-03-18",
+      "updated": "2024-07-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "重みへのアクセスにはHugging Faceでの条件への同意が必要。商用利用はStability AIのライセンス条件を確認すること。生成した背面は推定であり、実物の形状を保証しない。HFのダウンロード数は追跡されていないため、測定値0を実利用件数と解釈できない。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133947903924121732"
+      ],
+      "fetched_at": "2026-12-23T10:01:11Z",
+      "path": "models/3d-motion/stabilityai-sv3d.md",
+      "summary": "単一の物体画像から576×576、21フレームの周回動画を生成する。SV3D_uはカメラ条件なし、SV3D_pは指定したカメラ経路に対応する。"
+    },
+    {
       "type": "link",
       "name": "TailorRig",
       "genre": "3d-motion",
@@ -15139,6 +15243,28 @@
       "signup_required": false,
       "path": "models/3d-motion/linzhan-unimate.md",
       "summary": "[UniMate](https://github.com/Friedrich-M/UniMate)（任意骨格向けテキスト→モーション）の**学習済みチェックポイント配布**。設定 JSON・正規化統計（.npy）・各ステップの .pt が入る。"
+    },
+    {
+      "name": "Zero123++ v1.2",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/sudo-ai/zero123plus-v1.2",
+      "license": "CC BY-NC 4.0",
+      "model": "sudo-ai/zero123plus-v1.2",
+      "downloads": 14607,
+      "likes": 27,
+      "created": "2023-12-11",
+      "updated": "2024-02-01",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133940368333058538"
+      ],
+      "fetched_at": "2026-12-23T10:01:00Z",
+      "path": "models/3d-motion/sudo-ai-zero123plus-v1.2.md",
+      "summary": "単一画像から固定カメラ配置の6視点画像を生成する。方位角は入力視点を基準に30、90、150、210、270、330度。v1.2の仰角は20度と−10度を交互に使用し、画角は30度。3D再構成の入力として利用できる。"
     },
     {
       "type": "model",
@@ -29951,6 +30077,37 @@
       "summary": "2026-11-09取得の第三者ボット配布ページの説明: ボットチームの仕事を夜間に振り返り、反復する修正や教訓を再利用可能なskill/記憶へまとめ、各ボットの継続目標を提案すると配布ページに記載。単なる発想用ボットではない。"
     },
     {
+      "name": "Grok Bot Telegram Bridge",
+      "genre": "agent-framework",
+      "url": "https://github.com/Ashe-Oro/grokbot-telegram-bridge",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは公開ボット向けの堅牢化が未完了と明記。メール・資金・業務にアクセスできるボットへの接続にはSECURITY.mdの確認を推奨している。安全性の実効性はREADMEだけでは確定できない。",
+      "repo": "Ashe-Oro/grokbot-telegram-bridge",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 6,
+      "size_kb": 247,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-11-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135516231721451889"
+      ],
+      "fetched_at": "2026-12-23T10:04:38.609909+00:00",
+      "path": "entries/agent-framework/ashe-oro-grokbot-telegram-bridge.md",
+      "summary": "TelegramのDMやグループからGrok Botと会話するための橋渡し。READMEによると、承認済みユーザーを対象に写真・音声メモを扱い、グループではメンションまたは返信に応答する。管理者はGrok BotのWebhookに到達し、一般メンバーはツールなしのモデル呼び出しで応答を受ける設計。"
+    },
+    {
       "type": "link",
       "name": "Grok Bot（SpaceXAI）",
       "genre": "agent-framework",
@@ -37315,6 +37472,22 @@
       "path": "articles/2026-12-17-author-gpt-6.3-astra.md"
     },
     {
+      "name": "GPT-Adaによるゲーム開発の事例",
+      "genre": "article",
+      "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135558096080805897"
+      ],
+      "fetched_at": "2026-12-23T09:50:51.984014+00:00",
+      "path": "articles/2026-12-21-author-gpt-ada.md"
+    },
+    {
       "name": "GPT‑6 Cyber の公式発表",
       "genre": "article",
       "url": "https://openai.com/index/introducing-gpt-6-cyber/",
@@ -39135,6 +39308,24 @@
       ],
       "fetched_at": "2026-11-10T10:49:12Z",
       "path": "articles/2026-10-29-author-how-we-re-training-a-figma-fluent-editing-model.md"
+    },
+    {
+      "name": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+      "genre": "article",
+      "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Reuters本体は取得できず、Reuters署名の転載本文で確認した。200万個超は供給業者向けの計画目標であり、出荷予測や実績ではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2133944224752271744"
+      ],
+      "fetched_at": "2026-12-23T09:58:42.617216+00:00",
+      "path": "articles/2026-12-18-author-huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goa.md"
     },
     {
       "name": "Humanoit 1.1 | 顔・髪・服をブラウザーで編集できるOSSの3Dキャラクターエディター",
@@ -43666,6 +43857,25 @@
       "path": "articles/2026-12-22-author-openai-s-gpt-6.2-cyber-finds-and-fixes-vulnerabilities-without-source-code.md"
     },
     {
+      "name": "OpenAI’s Jalapeño chip posts its first agentic benchmark",
+      "genre": "article",
+      "url": "https://news.sulat.com/2026/12/16/openai-jalapeno-agentx/",
+      "published": "2026-12-16",
+      "author": "JP Caparas",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Jalapeñoの性能値はOpenAI提出のOfficial Preview。著者が確認したのは公開トレースの集計であり、チップの性能を独立測定したものではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/0xGky/status/2133951924391096636"
+      ],
+      "fetched_at": "2026-12-23T09:49:26.357277+00:00",
+      "path": "articles/2026-12-16-jp-caparas-openai-s-jalape-o-chip-posts-its-first-agentic-benchmark.md"
+    },
+    {
       "name": "OpenAI、未公開AIモデルを一部顧客に提供するVoyager計画を報道",
       "genre": "article",
       "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
@@ -46019,6 +46229,24 @@
       ],
       "fetched_at": "2026-12-13T13:33:10.893120+00:00",
       "path": "articles/2026-11-03-author-search-console.md"
+    },
+    {
+      "name": "Security incident of 19–20 December 2026",
+      "genre": "article",
+      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "調査継続中の報告。影響範囲と対応状況はW3Cの公表内容に基づき、独立した検証は行っていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135558040166498676"
+      ],
+      "fetched_at": "2026-12-23T09:55:54.501700+00:00",
+      "path": "articles/2026-12-21-author-security-incident-of-19-20-december-2026.md"
     },
     {
       "name": "See's Candies 1972→1998——$25Mが$60Mを生んだ理由を、バフェットがMBA学生に語った",
@@ -48633,6 +48861,22 @@
       ],
       "fetched_at": "2026-12-23T09:16:11.441390+00:00",
       "path": "articles/2026-12-17-author-vulnerability-cve-2026-152738-unauthenticated-remote-code-execution-in-sitejet-b.md"
+    },
+    {
+      "name": "WINkLink — A decentralized data service network on TRON",
+      "genre": "article",
+      "url": "https://doc.winklink.org/v2/doc/WinkLink_whitepaper_v2_en.pdf",
+      "published": "2026-08-05",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/joejossy_12/status/2122871357155549640"
+      ],
+      "fetched_at": "2026-12-23T09:50:48.778133+00:00",
+      "path": "articles/2026-08-05-author-winklink-a-decentralized-data-service-network-on-tron.md"
     },
     {
       "name": "We Benchmarked Coding Agent Harnesses. Thinking Harder Beat All of Them.",
@@ -58662,6 +58906,37 @@
       "fetched_at": "2026-11-29T01:41:17.897831+00:00",
       "path": "entries/coding-agent/mmparko-dsh-purge.md",
       "summary": "READMEによると、公式DeepSeek HarnessのWeb版（dsh web）と公式デスクトップ版に対応するローカル評価用プラグイン。セッション画面にClean/Drillのドックを追加し、Cleanではパッチ状態の確認、Apply/Restore/Uninstall、プロンプト編集、複数ルールセットを扱う。D"
+    },
+    {
+      "name": "zerolang",
+      "genre": "coding-agent",
+      "url": "https://github.com/vercel-labs/zerolang",
+      "repo": "vercel-labs/zerolang",
+      "stars": 6014,
+      "forks": 376,
+      "open_issues": 18,
+      "size_kb": 83621,
+      "language": "TypeScript",
+      "created": "2026-05-15",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2133942452495233290"
+      ],
+      "fetched_at": "2026-12-23T09:59:15.354095+00:00",
+      "path": "entries/coding-agent/vercel-labs-zerolang.md",
+      "summary": "エージェント向けに、x86-64、AArch64、WebAssemblyの機械語を16進バイト列で直接編集・検証するCLI。バイト範囲の観察、書き込み、テスト、トレース、ファジング、変更履歴の確認を提供する。WebAssemblyは検証・実行に対応するが、プロジェクト作成・編集コマンドのwasmターゲットは未対応。"
     },
     {
       "name": "Skill Recorder",
@@ -74609,6 +74884,35 @@
       "summary": "API応答から得た整数列の傾向を参照ライブラリのモデル別サンプルと比較し、近いモデルを順位付けします。Web検出器、CLI、TypeScript・Rust・Go・PythonのSDKが案内されています。OpenAI Responses、Chat Completions、Anthropic Messagesに対応するとR"
     },
     {
+      "name": "mobile-agent-testers",
+      "genre": "eval",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "repo": "pierridotite/mobile-agent-testers",
+      "stars": 5255,
+      "forks": 637,
+      "open_issues": 13,
+      "size_kb": 56990,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Manorgw/status/2135552973803548836"
+      ],
+      "fetched_at": "2026-12-23T10:03:29.273828+00:00",
+      "path": "entries/eval/pierridotite-mobile-agent-testers.md",
+      "summary": "Claude CodeのエージェントをGitHub Actions上のAndroidエミュレーターやiOS Simulatorで並列実行する。端末や文字サイズ、表示言語などのペルソナに沿ってアプリを操作し、スクリーンショット付きの不具合報告を生成する。作者はLocalSendなどでの実行例を公開している。報告には誤りが"
+    },
+    {
       "name": "OpenAI Model Craft Challenge: Parameter Golf",
       "genre": "eval",
       "url": "https://github.com/openai/parameter-golf",
@@ -87251,6 +87555,37 @@
       "summary": "キャラクター画像とポーズ参照画像を使い、参照画像2のポーズ・表情・構図をキャラクター画像1に適用するワークフローを提供する。手持ちオブジェクトの配置や手との接触を移す版、キャラクターのポーズと構図を保って衣装を適用する版もある。README記載の説明であり、出力はseed・モデル・参照画像によって変わる。"
     },
     {
+      "name": "PSD Designer",
+      "genre": "image-gen",
+      "url": "https://github.com/ayaankhan18/psd-designer",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の32枚の写真を使用した26ページ制作例の詳細は、添付READMEの取得範囲では確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ayaankhan18/psd-designer",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 4459,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/CY160909/status/2133948329557999642"
+      ],
+      "fetched_at": "2026-12-23T09:50:11.230741+00:00",
+      "path": "entries/image-gen/ayaankhan18-psd-designer.md",
+      "summary": "READMEによると、編集可能な文字と名前付きレイヤーグループを持つPSDを制作し、PDFとプロジェクトソースZIPを出力する。ポスター、SNS投稿、折りパンフレット、雑誌、メニューなどを扱い、ブランドキットの再利用にも対応すると説明されている。"
+    },
+    {
       "name": "Pixel UV Reskin",
       "genre": "image-gen",
       "url": "https://github.com/xinyang6879/pixel-uv-reskin",
@@ -97602,6 +97937,37 @@
       "last_release_at": "2026-09-09",
       "path": "entries/mcp-server/21st-dev-magic-mcp.md",
       "summary": "既存の@21st-dev/magic設定からMCPメッセージを21st MCPへ転送するstdio互換プロキシとして動作します。21st MCPでは、アカウントで利用可能なツールが提供され、READMEにはコンポーネント等の検索、コード取得、ブックマーク、チームライブラリ、UI生成などが記載されています。AI生成ツール"
+    },
+    {
+      "name": "agy-fast",
+      "genre": "mcp-server",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "repo": "INK-Q/agy-fast",
+      "license": "MIT",
+      "stars": 6220,
+      "language": "TypeScript",
+      "created": "2026-11-19",
+      "updated": "2026-12-21",
+      "forks": 314,
+      "open_issues": 14,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3985,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の約34%・40%という削減値はREADMEの33.7%・39.7%と概ね一致する。作者の測定結果であり、独立した再現性は未確認。日本語の機能対応範囲は添付READMEでは不明。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2133938111596093756"
+      ],
+      "fetched_at": "2026-12-23T09:59:35.008027+00:00",
+      "path": "entries/mcp-server/ink-q-agy-fast.md",
+      "summary": "Google Antigravity向けのローカルMCPプラグイン。検索、シンボル概要取得、複数ファイルの編集、ビルド・テスト確認をまとめて実行し、セッション開始時にワークスペースの概要を渡す。標準MCPホスト向けの単独サーバー起動も案内されている。"
     },
     {
       "name": "TradingView MCP",
@@ -127043,6 +127409,37 @@
       "summary": "ブラウザー向けの2D・3D HTML5ゲームを作るためのエンジンです。READMEでは、WebGPU・WebGL 2・Canvas2Dによる描画、Tiledを使った2Dマップ、glTF/GLBによる3Dシーン、物理、音声、入力、カメラ、アニメーション、ライティングなどを挙げています。"
     },
     {
+      "name": "Prism",
+      "genre": "other",
+      "url": "https://github.com/FortoGraphy/prism-download-manager",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "インストーラーは署名されていないとREADMEに明記されている。速度最大15倍は作者による接続単位の帯域制限下での測定結果。実インターネットの掲載測定では回線速度が上限となっている。外部依存パッケージの詳細は取得範囲では不明。",
+      "repo": "FortoGraphy/prism-download-manager",
+      "stars": 6496,
+      "forks": 355,
+      "open_issues": 66,
+      "size_kb": 113990,
+      "language": "Rust",
+      "created": "2026-10-15",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 66,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Manorgw/status/2135536364297044093"
+      ],
+      "fetched_at": "2026-12-23T10:03:57.705829+00:00",
+      "path": "entries/other/fortography-prism-download-manager.md",
+      "summary": "READMEによると、最大32接続での分割ダウンロード、再開時のファイル変更確認、ブラウザー連携、動画のMP4保存・MP3抽出、BitTorrent・マグネットリンク、Hugging Faceモデルの取得とSHA-256照合に対応する。キューの予約、速度制限、完了後のシャットダウンも提供するとされる。"
+    },
+    {
       "name": "GitHub Actions Runner",
       "genre": "other",
       "url": "https://github.com/actions/runner",
@@ -130513,6 +130910,35 @@
       "summary": "Apache NuttXは、規格準拠と小さなフットプリントを重視するリアルタイムOS（RTOS）です。8ビットから64ビットのマイクロコントローラー環境まで拡張可能とREADMEに記載されています。"
     },
     {
+      "name": "Pebrel",
+      "genre": "other",
+      "url": "https://github.com/Kuddev/pebrel",
+      "repo": "Kuddev/pebrel",
+      "stars": 4157,
+      "forks": 239,
+      "open_issues": 114,
+      "size_kb": 56751,
+      "language": "Rust",
+      "created": "2026-07-05",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135612113309864178"
+      ],
+      "fetched_at": "2026-12-23T10:03:09.994438+00:00",
+      "path": "entries/other/kuddev-pebrel.md",
+      "summary": "GPU描画の端末で分割ペイン、保存レイアウト、半透明テーマを利用できる。SSH/SFTP、Git/SVN、補完、AI CLIの活動表示やペイン単位の通知を備えるとREADMEは説明している。"
+    },
+    {
       "name": "GuppyLM",
       "genre": "other",
       "url": "https://github.com/arman-bd/guppylm",
@@ -131067,6 +131493,37 @@
       "fetched_at": "2026-11-24T09:31:41.116931+00:00",
       "path": "entries/other/tremorlabs-tremor.md",
       "summary": "ダッシュボードや現代的なWebアプリ向けのReactコンポーネントを提供します。READMEは「Copy & Paste React components to build charts and dashboards」「35+ customizable, accessible React components」と説明し"
+    },
+    {
+      "name": "AnyCrawl",
+      "genre": "other",
+      "url": "https://github.com/any4ai/AnyCrawl",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。対応自然言語とOSの対応範囲は添付READMEでは不明。",
+      "repo": "any4ai/AnyCrawl",
+      "stars": 3651,
+      "forks": 379,
+      "open_issues": 6,
+      "size_kb": 12659,
+      "language": "TypeScript",
+      "created": "2025-03-31",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 10,
+      "commits_90d": 19,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2134003010493620585"
+      ],
+      "fetched_at": "2026-12-23T09:56:06.004266+00:00",
+      "path": "entries/other/any4ai-anycrawl.md",
+      "summary": "READMEによれば、単一ページの抽出、サイト巡回、複数検索エンジンのSERP取得、バッチ処理、LLMによるJSON抽出に対応する。ブラウザー利用時の性能は未測定。"
     },
     {
       "name": "PAROL6",
@@ -146568,6 +147025,37 @@
       "fetched_at": "2026-12-21T05:40:20.419418+00:00",
       "path": "entries/other/witnesstodark-broken-sky.md",
       "summary": "公式READMEは、本作をUnreal Engine 5.9製のオンラインMMOとして紹介しています。37クエスト、6種族、5クラスがあり、パーティー・チャット・ギルドに対応した専用サーバーでのマルチプレイと、ソロプレイが可能と説明されています。READMEによると、ゲーム内にはクエストなどを行うシミュレーション上の冒"
+    },
+    {
+      "name": "ah-douyin-clean-downloader",
+      "genre": "other",
+      "url": "https://github.com/ahang008/ah-douyin-clean-downloader",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは不明。依存パッケージとOS要件は添付READMEに明記されていない。作者によると、映像に焼き込まれたロゴや字幕は除去できず、バッチ文字起こしは個別の聴取校正を受けていない。意味校正・改稿には追加のモデル利用量が必要。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ahang008/ah-douyin-clean-downloader",
+      "stars": 260,
+      "forks": 41,
+      "open_issues": 0,
+      "size_kb": 465,
+      "language": "Python",
+      "created": "2026-09-21",
+      "updated": "2026-11-14",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 16,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135673518075297828"
+      ],
+      "fetched_at": "2026-12-23T10:04:00.158518+00:00",
+      "path": "entries/other/ahang008-ah-douyin-clean-downloader.md",
+      "summary": "READMEによると、単一動画の原音声・映像を再エンコードせず保存できる。博主の公開作品を原動画、機械文字起こしのMarkdown・SRT、認識証拠とともに保存し、指標表と索引を生成する。中断後の再開にも対応するとされる。"
     },
     {
       "name": "UpdateLock",
