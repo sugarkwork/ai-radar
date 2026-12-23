@@ -1,5 +1,5 @@
 {
-  "count": 6874,
+  "count": 6886,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6133,6 +6133,37 @@
       "summary": "Three.jsで多数の粒子を描画し、オフスクリーンテクスチャを使ってマウスやタッチ入力に反応させる方法を示すチュートリアルです。"
     },
     {
+      "name": "LLaMA-Mesh",
+      "genre": "3d-motion",
+      "url": "https://github.com/nv-tlabs/LLaMA-Mesh",
+      "repo": "nv-tlabs/LLaMA-Mesh",
+      "license": "unknown",
+      "stars": 1187,
+      "forks": 74,
+      "open_issues": 25,
+      "size_kb": 138,
+      "language": "Python",
+      "created": "2024-11-14",
+      "updated": "2025-03-28",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135654146523214228"
+      ],
+      "fetched_at": "2026-12-23T19:55:51.471727+00:00",
+      "path": "entries/3d-motion/nv-tlabs-llama-mesh.md",
+      "summary": "公式READMEによると、頂点座標と面の定義をプレーンテキストで表し、テキストからの3Dメッシュ生成、文章とメッシュを混在させた出力、入力メッシュの理解を一つのモデルで扱います。モデル重みとオンラインデモへのリンクもREADMEにあります。"
+    },
+    {
       "name": "PixiJS Filters",
       "genre": "3d-motion",
       "url": "https://github.com/pixijs/filters",
@@ -6722,6 +6753,37 @@
       "fetched_at": "2026-12-21T10:11:19.214817+00:00",
       "path": "entries/3d-motion/lottiefiles-dotlottie-web.md",
       "summary": "LottieのJSONとdotLottieの.lottieをWebで再生する。テーマ変更、状態機械、マーカー、再生区間、音声をサポートするとREADMEは説明している。Canvas2D、WebGL2、実験的なWebGPUを選択できる。"
+    },
+    {
+      "name": "Motion Matching & Code vs Data Driven Displacement",
+      "genre": "3d-motion",
+      "url": "https://github.com/orangeduck/Motion-Matching",
+      "repo": "orangeduck/Motion-Matching",
+      "license": "MIT",
+      "stars": 969,
+      "language": "C++",
+      "created": "2021-10-19",
+      "updated": "2025-02-06",
+      "forks": 142,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 133503,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135631497453539679"
+      ],
+      "fetched_at": "2026-12-23T20:00:56.028028+00:00",
+      "path": "entries/3d-motion/orangeduck-motion-matching.md",
+      "summary": "Motion MatchingとLearned Motion Matchingの基本的なサンプル実装を含みます。READMEによると、コードの中心はcontroller.cpp、Motion Matchingの検索処理はdatabase.hです。"
     },
     {
       "name": "Humanoit",
@@ -9330,6 +9392,37 @@
       "summary": "公式READMEによると、パーツ分け済みPSDを読み込み、MCPまたはHTTP APIからメッシュ・デフォーマー・キーフォームを編集し、数値パラメータで動かせる。汎用3Dヘッドから左右40°・上下30°の25姿勢をアートメッシュへ転送する機能、身体Xの9姿勢生成、3D骨格とIKによる変形、陰影・物理演算・ワープの設定、"
     },
     {
+      "name": "PoseCap",
+      "genre": "3d-motion",
+      "url": "https://github.com/CorridorTech/PoseCap",
+      "repo": "CorridorTech/PoseCap",
+      "license": "Apache-2.0",
+      "stars": 291,
+      "language": "Python",
+      "created": "2026-06-11",
+      "updated": "2026-11-02",
+      "forks": 24,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 45793,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはWindows 10/11、Blender 4.2 LTS以降を現行対象として記載。PEARはNVIDIA/CUDAとドライバーR570以降が必要で、RTX 3080で適格確認済みとされる。MediaPipe LiteはCPU優先の経路として記載されている。実際の環境での動作はこの審査では確認していない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135639044985852144"
+      ],
+      "fetched_at": "2026-12-23T20:00:18.763733+00:00",
+      "path": "entries/3d-motion/corridortech-posecap.md",
+      "summary": "READMEによると、PoseCapはBlender上でウェブカメラや動画からマーカーレスの全身ポーズを取得し、キャラクターに適用するツール。Blender拡張機能でライブストリームの開始・停止、タイムラインへの記録、単一ポーズの取得を行う。MediaPipe LiteはCPU優先のキャプチャー経路として記載されている"
+    },
+    {
       "name": "Sprite Turntable",
       "genre": "3d-motion",
       "url": "https://github.com/Arekejoker/sprite-turntable",
@@ -9729,6 +9822,37 @@
       "fetched_at": "2026-12-06T06:46:54.446655+00:00",
       "path": "entries/3d-motion/waylow-bonewidget.md",
       "summary": "Blender用アドオン。カスタムボーン形状のライブラリを使ってリグに形状を適用し、ボーンカラーを管理できる。メッシュからライブラリ項目を追加し、サムネイルを自動生成・画像指定・プレースホルダーから選べる。"
+    },
+    {
+      "name": "SNUG: Self-Supervised Neural Dynamic Garments",
+      "genre": "3d-motion",
+      "url": "https://github.com/isantesteban/snug",
+      "repo": "isantesteban/snug",
+      "license": "unknown",
+      "stars": 205,
+      "language": "Python",
+      "created": "2021-11-20",
+      "updated": "2022-06-08",
+      "forks": 14,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 91706,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はSNUGの学習手順をこのリポジトリが提供するように読めるが、READMEはこのリポジトリについて学習済みモデルを実行するコードと説明している。学習手法の概要はREADMEにある一方、学習コードの提供はREADMEで確認できない。 READMEではライセンスが示されていません。SMPLとAMASSのデータ取得には各サイトへのサインインが必要とされています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135646599405879530"
+      ],
+      "fetched_at": "2026-12-23T19:58:39.424699+00:00",
+      "path": "entries/3d-motion/isantesteban-snug.md",
+      "summary": "READMEによると、このリポジトリには学習済みSNUGモデルを実行し、指定した動作シーケンスに対する変形済み衣服メッシュを生成するコードがあります。"
     },
     {
       "name": "Swash",
@@ -11931,6 +12055,37 @@
       "fetched_at": "2026-12-22T14:42:27.779967+00:00",
       "path": "entries/3d-motion/gohar-malik-intermask.md",
       "summary": "テキストプロンプトから2人の相互作用モーションを生成する。各人物の関節データをNPY形式、スティック人物のアニメーションを2視点のMP4形式で出力する。"
+    },
+    {
+      "name": "VFX Forge",
+      "genre": "3d-motion",
+      "url": "https://github.com/kevintngo/vfx-forge",
+      "repo": "kevintngo/vfx-forge",
+      "license": "MIT",
+      "language": "JavaScript",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "stars": 55,
+      "forks": 8,
+      "open_issues": 0,
+      "size_kb": 235165,
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとシーンは重く、強力なグラフィックスチップが必要です。実行性能は環境によって異なります。また、複数の効果に明るい点滅が含まれるとの注意があります。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135616393165074933"
+      ],
+      "fetched_at": "2026-12-23T20:02:05.639504+00:00",
+      "path": "entries/3d-motion/kevintngo-vfx-forge.md",
+      "summary": "READMEでは、WebGL2とGLSLで一から作られた、ブラウザー向けのリアルタイム視覚効果15種類を案内しています。炎、雲、岩、木、空などをシェーダーで計算し、画像テクスチャ、3Dモデルファイル、ライブラリを使わないと説明しています。効果は固定時間ステップとシード付き乱数を使い、同じ時点を再描画できるとREADME"
     },
     {
       "name": "sam3d.cpp",
@@ -29716,6 +29871,37 @@
       "summary": "公式READMEによると、Emacs内でAIエージェントを動かし、Org文書を会話とモデルのコンテキストに使い、Elisp関数をツールとして扱う。承認はTODO状態、メモリはGit管理下のOrgファイルで管理し、フックによる起動やエージェント間の委任にも対応すると説明されている。"
     },
     {
+      "name": "Local Agents",
+      "genre": "agent-framework",
+      "url": "https://github.com/adammikulis/local-agents",
+      "repo": "adammikulis/local-agents",
+      "stars": 78,
+      "forks": 8,
+      "open_issues": 2,
+      "size_kb": 113038,
+      "language": "GDScript",
+      "created": "2024-03-14",
+      "updated": "2026-10-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135669248491942241"
+      ],
+      "fetched_at": "2026-12-23T19:53:59.597625+00:00",
+      "path": "entries/agent-framework/adammikulis-local-agents.md",
+      "summary": "READMEによると、Godot内でローカルLLMを動かし、NPC向けの会話文とアクション要求を扱えます。LocalAgentsAgentノードがモデル出力を返し、action_requested(action, params)シグナルでゲーム側へアクションを渡します。ゲーム側で要求を解釈して状態やアニメーションに反映"
+    },
+    {
       "name": "HermesClaw",
       "genre": "agent-framework",
       "url": "https://github.com/TheAiSingularity/hermesclaw",
@@ -40232,6 +40418,24 @@
       "path": "articles/2026-12-21-author-google-antigravity-android-iphone.md"
     },
     {
+      "name": "Google Antigravityモバイルアプリの使い方ウォークスルー",
+      "genre": "article",
+      "url": "https://x.com/antigravity/status/2135502136100217302",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「Appsプラグインで最大10件まで無料公開」という条件は、確認した公式資料では裏付けられない。公式ブログは利用可能な個人プランが対象とし、公式モバイル手順書はRemote上のGoogle Cloud: Antigravity AppsをGoogle AI Pro/Ultraの個人アカウント向けとしている。10件の無料枠の適用条件は不明。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2135710774874267684"
+      ],
+      "fetched_at": "2026-12-23T19:51:00.583016+00:00",
+      "path": "articles/2026-12-22-author-google-antigravity.md"
+    },
+    {
       "name": "Google DeepMind、細胞応答を予測するCellGemmaを公開",
       "genre": "article",
       "url": "https://siliconangle.com/2026/12/01/google-deepmind-launches-lightweight-cellgemma-model-to-accelerate-cancer-treatment-research/",
@@ -49565,6 +49769,24 @@
       ],
       "fetched_at": "2026-12-21T23:54:01.706227+00:00",
       "path": "articles/2023-03-21-author-text2room-extracting-textured-3d-meshes-from-2d-text-to-image-models.md"
+    },
+    {
+      "name": "TextureDreamer: Image-guided Texture Synthesis through Geometry-aware Diffusion",
+      "genre": "article",
+      "url": "https://texturedreamer.github.io/",
+      "published": "2024-01-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と効果の記述は著者らのプロジェクトページ・論文による。独立した実用性・再現性の確認はない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135661711088931224"
+      ],
+      "fetched_at": "2026-12-23T19:55:51.502847+00:00",
+      "path": "articles/2024-01-17-author-texturedreamer-image-guided-texture-synthesis-through-geometry-aware-diffusion.md"
     },
     {
       "name": "The AI Gazette — Morning edition, 2026-12-22",
@@ -61280,6 +61502,37 @@
       "fetched_at": "2026-12-13T22:26:30.852034+00:00",
       "path": "entries/coding-agent/tailcallhq-forgecode.md",
       "summary": "公式READMEはForgeをAI機能を開発環境に統合するターミナル向けコーディングエージェントと説明しています。対話型TUIでのコード理解、機能実装支援、デバッグ支援、コードレビュー、学習支援、リファクタリング支援などを例示しています。これらはREADMEに記載された機能・利用例です。"
+    },
+    {
+      "name": "GLM-5 Open-Source Model Family",
+      "genre": "coding-agent",
+      "url": "https://github.com/zai-org/GLM-5",
+      "repo": "zai-org/GLM-5",
+      "license": "Apache-2.0",
+      "stars": 7542,
+      "language": "unknown",
+      "created": "2026-02-09",
+      "updated": "2026-12-23",
+      "forks": 1044,
+      "open_issues": 21,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 11658,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能・ベンチマーク評価は作者による説明で、独立した評価結果としては確認していない。元投稿は「コード」も案内しているが、確認できたREADME部分ではコードの配布方法を確認できない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135743608917811368"
+      ],
+      "fetched_at": "2026-12-23T19:59:37.261727+00:00",
+      "path": "entries/coding-agent/zai-org-glm-5.md",
+      "summary": "公式READMEは、GLM-5を複雑なシステム開発や長期のエージェントタスク向けのモデルと説明している。また、複数のGLMモデルの重みの配布先としてHugging FaceとModelScopeを案内している。性能やベンチマークの説明は作者による主張。"
     },
     {
       "name": "100x Engineer Skill",
@@ -142777,6 +143030,37 @@
       "summary": "要素を単語、文字、子ノードなどに分割するJavaScriptマイクロライブラリです。分割した要素にCSS変数とdata属性を設定し、CSSでのトランジションやアニメーションに利用できます。出典: https://github.com/shshaw/Splitting"
     },
     {
+      "name": "HGTV",
+      "genre": "other",
+      "url": "https://github.com/pan8664716/HGTV",
+      "repo": "pan8664716/HGTV",
+      "license": "MIT",
+      "language": "unknown",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではアプリとコンテンツプラットフォームに公式な関係はなく、コンテンツAPIは非公式実装で、プラットフォーム変更により動作しなくなる可能性があると説明されている。実用性や再現性は独立検証していない。",
+      "stars": 1746,
+      "forks": 135,
+      "open_issues": 25,
+      "size_kb": 69686,
+      "created": "2026-10-26",
+      "updated": "2026-12-23",
+      "commits_30d": 4,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2122954458665570738"
+      ],
+      "fetched_at": "2026-12-23T19:55:05.758449+00:00",
+      "path": "entries/other/pan8664716-hgtv.md",
+      "summary": "READMEによると、Android TV・スマートフォン・タブレット向けの単一APKで、リモコン操作とタッチ操作に対応する。作品の検索・再生、画質や再生速度の設定、再生履歴やお気に入りの管理、同一LAN内の端末連携などを備えると説明されている。"
+    },
+    {
       "name": "PixelPerch",
       "genre": "other",
       "url": "https://github.com/Rover1218/PixelPerch",
@@ -144694,6 +144978,37 @@
       "fetched_at": "2026-11-17T03:14:10.066449+00:00",
       "path": "entries/other/mbillow-localthings.md",
       "summary": "Home Assistantから、SmartThingsアプリに対応するSamsung家電を家庭内ネットワーク経由で操作・監視する。READMEでは洗濯機、乾燥機、冷蔵庫、エアコン、オーブンなどを挙げ、電源、運転モード、開始・一時停止・停止、温度、残り時間、ドア状態、エネルギー使用量など、家電が報告する情報に応じた操作"
+    },
+    {
+      "name": "Prowl",
+      "genre": "other",
+      "url": "https://github.com/ProwlEngine/Prowl",
+      "repo": "ProwlEngine/Prowl",
+      "license": "MIT",
+      "stars": 1370,
+      "language": "C#",
+      "created": "2023-11-13",
+      "updated": "2026-12-23",
+      "forks": 150,
+      "open_issues": 16,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 618678,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEによると現状は1.0 Preview 5で、最終版まで破壊的変更が予想される。プレビュー間のプロジェクト移行も常に保証されるわけではないため、READMEはバックアップを勧めている。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122970566336692286"
+      ],
+      "fetched_at": "2026-12-23T19:58:21.022959+00:00",
+      "path": "entries/other/prowlengine-prowl.md",
+      "summary": "公式READMEでは、Unityに似たエディターとスクリプトAPIを備えるC#製ゲームエンジンと説明されている。Prowl.Runtimeを直接参照すれば、エディターへの依存なしにゲームを配布できるとも記載。エディターと出力ビルドの対応OSはWindows、Linux、Mac。アニメーショングラフは約90ノードとされ、"
     },
     {
       "name": "Hydrogen",
@@ -176363,6 +176678,22 @@
       "fetched_at": "2026-12-18T15:14:43Z",
       "path": "models/tts-audio/tontaubeai-tontaubev1.1-int4.md",
       "summary": "配布者は表現豊かな音声合成、音声クローニング、長文生成、低遅延ストリーミング向けの多言語TTSとして説明している。4-bit版で、NVIDIA Ampere以降のbf16対応GPUまたは条件を満たすx86-64 Linux CPUでの実行を記載。生成ではテキストの欠落・反復・改変や早期／遅延終了が起こり得ると明記されて"
+    },
+    {
+      "name": "WavJourney：LLMで構成するストーリー音声生成の研究デモページ",
+      "genre": "tts-audio",
+      "url": "https://audio-agi.github.io/WavJourney_demopage/",
+      "published": "2023-07-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135790037753110731"
+      ],
+      "fetched_at": "2026-12-23T19:53:11.032834+00:00",
+      "path": "articles/2023-07-26-author-wavjourney-llm.md"
     },
     {
       "name": "Webアプリにすぐ組み込める小さな音声合成モデルを作りました！",
