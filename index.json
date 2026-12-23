@@ -1,5 +1,5 @@
 {
-  "count": 6815,
+  "count": 6816,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -115578,6 +115578,30 @@
       "fetched_at": "2026-12-23T13:04:21Z",
       "path": "models/model-serving/nvidia-nvidia-nemotron-labs-dory2.0-4b-gguf.md",
       "summary": "4Bパラメータの文章生成・推論モデル。共有層を1～4回反復し、推論時の計算量を調整できる。公式カードは最大256Kトークンのコンテキストを記載する。NVIDIAの単回評価では4回反復時のAIME25は94.6、AA-LCRは73.0で、Qwen3.6 35B-A3Bの92.0、68.5を上回った。SWE-bench V"
+    },
+    {
+      "name": "NVIDIA Qwen3.5-4B-Qwen3.8-27B-Draft",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
+      "model": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
+      "license": "other",
+      "downloads": 3803,
+      "likes": 98,
+      "created": "2026-11-11",
+      "updated": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "NVIDIAは、元モデルの学習データに有害な言語や社会的バイアスが含まれ、出力が有害または不正確になり得ると記載している。用途に応じた安全性の評価・調整が必要。作成日はHugging Face APIの2026-11-11とモデルカードのRelease Date欄の2026-11-17で食い違うため、確定できない。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mingzi206/status/2122941383401206180"
+      ],
+      "fetched_at": "2026-12-23T16:52:00+00:00",
+      "path": "models/model-serving/nvidia-qwen3.5-4b-qwen3.8-27b-draft.md",
+      "summary": "NVIDIAの説明では、Qwen3.5-4BがQwen3.8-27Bの候補トークンブロックを提案し、対象モデルがrejection samplingで検証する外部ドラフト方式。カードは、対象モデルの出力分布を保ちながらデコード遅延を減らすと説明している。SPEED-Bench、draft block size 16での"
     },
     {
       "name": "NVIDIA Qwen3.8-27B-NVFP4-QAD",

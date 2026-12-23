@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6815 件 — リポジトリ 4585, リンク集 201, 記事 1552, モデル 460, プロンプト 17 / ⚑ 要確認 5828 件
+収録 6816 件 — リポジトリ 4585, リンク集 201, 記事 1552, モデル 461, プロンプト 17 / ⚑ 要確認 5829 件
 
 ## リポジトリ（4585）
 
@@ -5201,9 +5201,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（460）
+## モデル（461）
 
-### モデル推論・配信（165）
+### モデル推論・配信（166）
 
 - **[6block/GLM-5.3-Flash-GGUF](models/model-serving/6block-glm-5.3-flash-gguf.md)** ⚑
   - GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。
@@ -5391,6 +5391,8 @@
   - NVIDIAは、Gemma-4-E4B-itを追加学習した小型言語モデルと説明し、複数ターンのツール利用、指示追従、入力への根拠づけを改善したと記載している。ローカルアシスタントや組み込みインターフェースなどを用途に挙げている。これは開発元の説明であり、独立した性能確認ではない。
 - **[NVIDIA Nemotron-Labs Dory2.0 4B GGUF](models/model-serving/nvidia-nvidia-nemotron-labs-dory2.0-4b-gguf.md)** ⚑
   - 4Bパラメータの文章生成・推論モデル。共有層を1～4回反復し、推論時の計算量を調整できる。公式カードは最大256Kトークンのコンテキストを記載する。NVIDIAの単回評価では4回反復時のAIME25は94.6、AA-LCRは73.0で、Qwen3.6 35B-A3Bの92.0、68.5を上回った。SWE-bench V
+- **[NVIDIA Qwen3.5-4B-Qwen3.8-27B-Draft](models/model-serving/nvidia-qwen3.5-4b-qwen3.8-27b-draft.md)** ⚑
+  - NVIDIAの説明では、Qwen3.5-4BがQwen3.8-27Bの候補トークンブロックを提案し、対象モデルがrejection samplingで検証する外部ドラフト方式。カードは、対象モデルの出力分布を保ちながらデコード遅延を減らすと説明している。SPEED-Bench、draft block size 16での
 - **[NVIDIA Qwen3.8-27B-NVFP4-QAD](models/model-serving/nvidia-qwen3.8-27b-nvfp4-qad.md)** ⚑
   - NVIDIAのモデルカードでは、テキスト・画像・動画を入力しテキストを出力する27Bパラメータのモデルと説明されています。開発者向けの用途として、AIエージェント、チャットボット、RAGなどが挙げられています。カード記載の対応context長は最大262,144 tokensです。
 - **[NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16](models/model-serving/nvidia-nvidia-nemotron-labs-dory2.0-4b-bf16.md)**
@@ -11480,6 +11482,7 @@
 - [NVIDIA Nemotron 3.5 Super VL 120B A12B GGUF (Unsloth quantizations)](models/model-serving/unsloth-nvidia-nemotron-3.5-super-vl-120b-a12b-gguf.md) — unverified / 投稿にある「82GB RAMで実行可能」という条件は、確認した公式モデルカード・配布ページでは検証できません。ページ掲載の量子化ファイルは種類により約46.1～132GBで、追加のメモリ要件や実行環境を含む具体的な条件は不明です。投稿の「top-tier performance」も投稿者の評価で、独立測定としては確認していません。
 - [NVIDIA Nemotron-3.5-Bolt-E4B-4GB](models/model-serving/nvidia-nvidia-nemotron-3.5-bolt-e4b-4gb.md) — unverified / 8GB VRAMでの実行可否は一次資料から確認できず、特定環境での実用性・再現性も未確認。
 - [NVIDIA Nemotron-Labs Dory2.0 4B GGUF](models/model-serving/nvidia-nvidia-nemotron-labs-dory2.0-4b-gguf.md) — unverified / 公式カードの詳細手順はDory2.0対応ブランチの利用を案内する。自動生成の利用案内にはllama.cppとOllamaのコマンドもあるが、標準リリースでの反復数変更対応は確認できない。8GB GPUへの全量収容と実際の速度は不明。Qwen3.6 35B-A3Bへの優位性は一部の評価項目に限られる。
+- [NVIDIA Qwen3.5-4B-Qwen3.8-27B-Draft](models/model-serving/nvidia-qwen3.5-4b-qwen3.8-27b-draft.md) — unverified / NVIDIAは、元モデルの学習データに有害な言語や社会的バイアスが含まれ、出力が有害または不正確になり得ると記載している。用途に応じた安全性の評価・調整が必要。作成日はHugging Face APIの2026-11-11とモデルカードのRelease Date欄の2026-11-17で食い違うため、確定できない。
 - [NVIDIA Qwen3.8-27B-NVFP4-QAD](models/model-serving/nvidia-qwen3.8-27b-nvfp4-qad.md) — unverified / 投稿の配布ファイル19.9GBという値は、確認したモデルカード本文では確認できなかった。実際のVRAM要件や短いcontextでの具体的な運用条件も明記されておらず、投稿のVRAM別適合性は未確認。モデルカードのベンチマークはNVIDIAによる評価で、独立実測ではない。
 - [Nanbeige4.3-3B-Chiseled](models/model-serving/warcollarindustries-nanbeige4.3-3b-chiseled.md) — unverified / unverified。実用性と再現性は未確認。評価値は配布者の報告であり、生成上限による失敗件数も減少している。上限の影響を除いた正答率の改善幅は確認できない。推論例の trust_remote_code は配布元のコードを読み込むため、実行前に内容の確認が必要。
 - [NemoChonk Nano 95B A7B Preview GGUF](models/model-serving/unsloth-nemochonk-nano-95b-a7b-preview-gguf.md) — unverified / カードに掲載された速度や精度は配布者側の報告で、独立検証は未確認。FP8版の推奨GPU仕様とGGUF各量子化版の必要メモリは異なり、実行時の総メモリ要件は設定に依存する。
