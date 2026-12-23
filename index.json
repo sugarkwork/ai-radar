@@ -1,5 +1,5 @@
 {
-  "count": 6808,
+  "count": 6812,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -60290,6 +60290,37 @@
       "summary": "READMEは、このClaude Code SkillからNotebookLMのノートブックに質問し、アップロード済み資料をもとに回答を得る機能を説明しています。ノートブックのリンクをライブラリに保存し、質問に応じて選択する機能も記載されています。これらはREADMEの説明で、独立した動作確認ではありません。"
     },
     {
+      "name": "Anthropic Sandbox Runtime (srt)",
+      "genre": "coding-agent",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "repo": "anthropics/sandbox-runtime",
+      "license": "Apache-2.0",
+      "stars": 7805,
+      "language": "TypeScript",
+      "created": "2025-10-20",
+      "updated": "2026-12-23",
+      "forks": 719,
+      "open_issues": 409,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 11339,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはBeta Research Previewとし、APIおよび設定形式が変わる可能性を説明している。投稿にある権限プロンプト84%削減は、このREADMEでは裏付けを確認できない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/beamnxw/status/2135543076898718022"
+      ],
+      "fetched_at": "2026-12-23T15:24:14.839962+00:00",
+      "path": "entries/coding-agent/anthropics-sandbox-runtime.md",
+      "summary": "公式READMEによると、srtはCLIまたはライブラリとして任意のプロセスをOSレベルのサンドボックスで実行し、ファイル・ディレクトリの読み書き、ネットワーク通信、Unixソケットへのアクセスを制限できる。違反のリアルタイム監視機能はmacOS向けと説明されている。READMEはコンテナを必要としない軽量なツールと説"
+    },
+    {
       "name": "Code2Prompt",
       "genre": "coding-agent",
       "url": "https://github.com/mufeedvh/code2prompt",
@@ -109637,6 +109668,37 @@
       "fetched_at": "2026-12-14T07:37:36.131146+00:00",
       "path": "entries/model-serving/tryingtobeingnikhil-vllm_inference_engine.md",
       "summary": "READMEはPageServeをPyTorch製LLM推論エンジンとして説明し、連続バッチ処理、ページ化KVキャッシュ、チャンク化prefill、prefix caching、preemption、speculative decoding、ストリーミングAPIを機能として挙げています。READMEによるとAPIはネイ"
+    },
+    {
+      "name": "Tencent Hy4 flash",
+      "genre": "model-serving",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4-flash",
+      "repo": "Tencent-Hunyuan/Hy4-flash",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提示されたREADME本文ではQuickstart以降が確認できず、実行条件・依存関係・ライセンス条件は不明。README記載の性能評価は作者側の報告であり、独立検証済みの結果ではない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 115,
+      "forks": 14,
+      "open_issues": 8,
+      "size_kb": 2691,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-12-23",
+      "archived": false,
+      "commits_30d": 14,
+      "commits_90d": 20,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/TencentAI_News/status/2122913625228857626"
+      ],
+      "fetched_at": "2026-12-23T15:32:17.297222+00:00",
+      "path": "entries/model-serving/tencent-hunyuan-hy4-flash.md",
+      "summary": "公式READMEは、テキストと画像を入力として受け付け、テキストを生成するモデルと説明している。最大コンテキスト長は1,048,576トークンと記載。性能表や費用効率に関する記述は作者側の評価・主張であり、ここでは独立に確認していない。"
     },
     {
       "name": "DMTP: A Better First Token for Block Drafting via MTP",
@@ -160669,6 +160731,30 @@
       "summary": "TencentのHy3を低ビット量子化したGGUFモデルを配布する。モデルカードにはllama.cppでのローカル推論サーバー起動とCLI実行、vLLMでのサーバー起動例がある。配布者はMTP自己投機デコーディング対応版も収録すると説明している。"
     },
     {
+      "name": "Hy4-flash GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/AngelSlim/Hy4-flash-GGUF",
+      "model": "AngelSlim/Hy4-flash-GGUF",
+      "license": "GGUF配布ページでは明記を確認できず。Tencent公式READMEはHy4-flashをTencent Hy Licenseとしている。GGUF版への適用条件は未確認。",
+      "downloads": 225891,
+      "likes": 116,
+      "created": "2026-11-16",
+      "updated": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GGUF配布ページには独立したライセンス表記を確認できない。Tencent公式READMEは基底モデルをTencent Hy Licenseとしているが、その条件がこのGGUF配布物にどう適用されるかは未確認。速度結果は配布者による特定環境での報告。GGUF版での日本語対応は確認できない。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/TencentAI_News/status/2122913625228857626"
+      ],
+      "fetched_at": "2026-12-23T15:33:37Z",
+      "path": "models/other/angelslim-hy4-flash-gguf.md",
+      "summary": "Tencent/Hy4-flashを基にしたGGUFモデル。配布者は複数の量子化形式と、llama.cppなどでの利用手順を掲載している。"
+    },
+    {
       "name": "Hy4-preview-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/AngelSlim/Hy4-preview-GGUF",
@@ -174097,6 +174183,30 @@
       ],
       "fetched_at": "2026-12-21T07:32:04.076776+00:00",
       "path": "articles/2024-06-18-author-meta-has-created-a-way-to-watermark-ai-generated-speech.md"
+    },
+    {
+      "name": "MiniMax Music 3",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3",
+      "model": "MiniMaxAI/MiniMax-Music3",
+      "license": "MiniMax-Music3 Community License。利用・複製・改変・配布を許諾し、利用規約とAcceptable Use Policyの遵守を条件とする。商用製品・サービスではUIにモデル名を表示し、年間収益が合算で2,000万米ドルを超える場合は事前の書面承認が必要。第三者向け生成サービスには安全措置の義務がある。",
+      "downloads": 5815,
+      "likes": 1571,
+      "created": "2026-08-07",
+      "updated": "2026-10-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は単一GPUでの実行を述べるが、公式資料間で実行条件が一致しない。Hugging FaceモデルカードのDiffusers欄はCPUオフロードと言語モデルのレイヤー単位ストリーミングで8GB GPUへの適合を記載する一方、公式GitHub READMEは推論に2基のCUDA GPUが必要と記載している。方式ごとの条件を確認し、単一GPUでの実行を一般化しないこと。投稿にある「全精度で24GB以内」とモデル規模の説明も、モデルカードの別記載と整合しないため、ここでは公式カード記載の条件のみ掲載。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/wquguru/status/2122910450111443289"
+      ],
+      "fetched_at": "2026-12-23T15:19:22Z",
+      "path": "models/tts-audio/minimaxai-minimax-music3.md",
+      "summary": "歌詞と音楽説明を入力して楽曲を生成するモデル。公式モデルカードは、最大5分のフル楽曲、32 kHz・16-bit・ステレオWAV出力を説明している。歌詞には[Verse]や[Chorus]などのセクションタグを付けられ、説明文ではジャンル、ボーカル、楽器、編曲などを指定できる。カードはこれらを生成制御としており、指定し"
     },
     {
       "name": "Mithi Tiny",
