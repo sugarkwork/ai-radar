@@ -1,5 +1,5 @@
 {
-  "count": 6915,
+  "count": 6926,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8852,6 +8852,37 @@
       "commits_90d": 14,
       "path": "entries/3d-motion/cvg-flexglue.md",
       "summary": "2枚の画像の対応点を求める。キーポイントあり（双方向連結 or 相互最近傍）／片方のみ／キーポイントなし（密グリッドからサンプリング）の4モード"
+    },
+    {
+      "name": "USDCraft",
+      "genre": "3d-motion",
+      "url": "https://github.com/NVlabs/USDCraft",
+      "repo": "NVlabs/USDCraft",
+      "stars": 369,
+      "forks": 32,
+      "open_issues": 7,
+      "size_kb": 109831,
+      "language": "Python",
+      "created": "2026-10-20",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/CY160909/status/2122947236095033441"
+      ],
+      "fetched_at": "2026-12-23T22:04:05.214755+00:00",
+      "path": "entries/3d-motion/nvlabs-usdcraft.md",
+      "summary": "READMEによると、テキスト、参考画像、またはメッシュと写真から3D資産を生成・再構築し、URDF・USD・USDZに出力する。v2は布、柔軟体、ケーブル、液体などを扱い、PhysXによるアクションテストとビューアーを提供する。"
     },
     {
       "name": "Kiln",
@@ -39729,6 +39760,24 @@
       "path": "articles/2026-12-22-author-fusespec-draft-and-verify-in-parallel-with-a-unified-model-for-efficient-self-sp.md"
     },
     {
+      "name": "GCSA Insight: How 10.39 million USDC from Lighter flowed out through public pools",
+      "genre": "article",
+      "url": "https://media.gcsa.com/en-US/news-3731141",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "最終的な純損失額は記事時点で未確定。API鍵流出の原因と内部権限の説明はLighterの報告に基づく。内部処理は独立検証していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/wquguru/status/2122984193345147332"
+      ],
+      "fetched_at": "2026-12-23T22:03:22.904093+00:00",
+      "path": "articles/2026-11-17-author-gcsa-insight-how-10.39-million-usdc-from-lighter-flowed-out-through-public-pools.md"
+    },
+    {
       "name": "GCSA：ロボット製品の脆弱性と実機での最高権限取得を報告",
       "genre": "article",
       "url": "https://media.gcsa.com/news-3731000?channel=gcsa",
@@ -69929,6 +69978,37 @@
       "summary": "READMEでは、実際の場所を撮影した動画からカメラ位置、壁・床・物体を推定し、実寸スケールのBlenderシーンを作成すると説明されています。測定・推定・推測した対象を区別し、誤差がある場合はセンチメートルで示すとの説明もあります。これらはREADMEに記載された機能説明です。"
     },
     {
+      "name": "veriDSH",
+      "genre": "coding-agent",
+      "url": "https://github.com/vharness/veriDSH",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "DeepSeek Harnessとの100%互換性は作者の主張。形式検証はRust製マイクロカーネルの制御ロジックが対象で、ホスト・ネイティブプラグイン・OSの動作に依存する。",
+      "repo": "vharness/veriDSH",
+      "stars": 281,
+      "forks": 2,
+      "open_issues": 1,
+      "size_kb": 527700,
+      "language": "TypeScript",
+      "created": "2026-12-17",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135636784516149393"
+      ],
+      "fetched_at": "2026-12-23T21:59:32.800719+00:00",
+      "path": "entries/coding-agent/vharness-veridsh.md",
+      "summary": "ツール呼び出しと結果の対応維持、承認引数に結び付いた単回許可、依存関係の循環検出とリソースのクリーンアップ管理を行うとREADMEは説明する。Web UIとヘッドレス実行を備える。"
+    },
+    {
       "name": "Show Me What You Want (smyw)",
       "genre": "coding-agent",
       "url": "https://github.com/nishuzumi/show-me-you-want-skill",
@@ -75183,6 +75263,37 @@
       "fetched_at": "2026-12-23T21:09:04.257972+00:00",
       "path": "entries/coding-agent/miles990-video-gif-studio.md",
       "summary": "既存動画や生成済みクリップから、透明GIF、APNG、MP4、スプライトシートを作るCLIと、Codex／Claude Code向けskill。READMEでは、絵コンテ・動き・タイミングの計画、音楽のビート分析、ローカル動画編集、ピクセルアート出力、品質レポート作成も説明している。作者の説明では複雑な結果にレビューや"
+    },
+    {
+      "name": "giff",
+      "genre": "coding-agent",
+      "url": "https://github.com/sukechannnn/giff",
+      "repo": "sukechannnn/giff",
+      "stars": 15,
+      "forks": 0,
+      "open_issues": 9,
+      "size_kb": 20028,
+      "language": "Go",
+      "created": "2025-04-02",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 62,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135626949582307396"
+      ],
+      "fetched_at": "2026-12-23T22:03:42.557004+00:00",
+      "path": "entries/coding-agent/sukechannnn-giff.md",
+      "summary": "ターミナルで変更差分を表示し、i で行や選択範囲に質問・修正依頼を残せる。READMEによると、Claude Codeは /giff で待機し、コメントの下に回答する。go で定義・使用箇所をたどり、pr でPR差分、ppr でローカル変更を重ねた差分を表示する。ステージングやコミットは行わない。"
     },
     {
       "name": "jev-sentinel",
@@ -84931,6 +85042,37 @@
       "summary": "7つの役割定義と17のSKILL.mdを収録。Opening BellはHyperliquidの公開/infoから価格、資金調達率、建玉、スプレッド、板の厚みを取得する。READMEに開発元の出力例がある。"
     },
     {
+      "name": "Chan Structure Workstation",
+      "genre": "finance-quant",
+      "url": "https://github.com/JustinGongjj/chan-structure-workstation",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは線段を3筆の近似で処理し、背馳を数値閾値で判定すると明記。収益性や実運用上の優位性は確認できない。Node.jsの最低要件は本文の18以上とバッジの20以上で食い違う。ライセンスはMITと記載されているが、LICENSE本文は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "JustinGongjj/chan-structure-workstation",
+      "stars": 572,
+      "forks": 11,
+      "open_issues": 1,
+      "size_kb": 3587,
+      "language": "JavaScript",
+      "created": "2026-10-27",
+      "updated": "2026-11-19",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 93,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2135540441990992359"
+      ],
+      "fetched_at": "2026-12-23T22:02:06.615501+00:00",
+      "path": "entries/finance-quant/justingongjj-chan-structure-workstation.md",
+      "summary": "OHLC系列から分型・筆・線段・中枢・背馳・1〜3類の売買点を解析する。MACD面積とDIF極値を比較し、複数時間足の信号を表示する。バックテストでは勝率、平均将来リターン、利益因子、ランダム保有との超過リターンを集計する。理論項目をチャート上で段階的に表示できる。"
+    },
+    {
       "repo": "fadewalk/serenity-stock-choke",
       "name": "serenity-stock-choke",
       "genre": "finance-quant",
@@ -86235,6 +86377,37 @@
       "fetched_at": "2026-12-22T00:19:18.779200+00:00",
       "path": "entries/finance-quant/darriey-auramaur.md",
       "summary": "公式READMEによると、PolymarketとKalshiに接続し、市場をスキャンしてニュース等の情報を集め、Claudeに結果確率を推定させ、市場価格と比較して手数料控除後に優位性がある場合に取引する構成。確率校正、複数のリスクチェック、Kelly方式のポジションサイズ計算、取引所ごとの手数料調整などを備えると作者"
+    },
+    {
+      "name": "Order Flow Heatmap",
+      "genre": "finance-quant",
+      "url": "https://github.com/grzresearch/Order-Flow-Heatmap",
+      "repo": "grzresearch/Order-Flow-Heatmap",
+      "stars": 14,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 17,
+      "language": "unknown",
+      "created": "2025-12-03",
+      "updated": "2026-10-30",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/_zheergen/status/2135540441990992359"
+      ],
+      "fetched_at": "2026-12-23T22:02:29.680237+00:00",
+      "path": "entries/finance-quant/grzresearch-order-flow-heatmap.md",
+      "summary": "価格帯別出来高のヒートマップ、POC、Value Area、HVN/LVN、出来高バブル、推定デルタ・CVD、インバランス、VWAP、ダッシュボードを表示する。POC接触、インバランス、Value Area突破、高出来高のアラートを設定できる。"
     },
     {
       "repo": "justinhe16/trade-jev",
@@ -90009,6 +90182,37 @@
       "summary": "RGBAピクセルデータを色数削減し、パレットインデックスへ変換してGIFを作成する。静止画・アニメーション、透明度、フレームごとの設定に対応するとREADMEに記載。ブラウザーとNode.jsで利用可能。"
     },
     {
+      "name": "Jeveration",
+      "genre": "image-gen",
+      "url": "https://github.com/Carol-lyh/Jeveration",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が言及するllama-server統合、エンドポイント、アセット取得スクリプトの詳細は添付READMEでは確認できない。H200で78 msという速度は作者の報告で、測定条件の詳細はREADMEにない。",
+      "repo": "Carol-lyh/Jeveration",
+      "stars": 371,
+      "forks": 30,
+      "open_issues": 5,
+      "size_kb": 4430,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-11-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 6,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135728135337296109"
+      ],
+      "fetched_at": "2026-12-23T22:04:25.096490+00:00",
+      "path": "entries/image-gen/carol-lyh-jeveration.md",
+      "summary": "単一チェックポイントで512×512画像のテキスト生成、構造条件付き生成、白黒画像の着色、スタイル変換を行う。セグメンテーション、深度、表面法線の推定にも対応するとREADMEは説明している。"
+    },
+    {
       "name": "Material Palette",
       "genre": "image-gen",
       "url": "https://github.com/astra-vision/MaterialPalette",
@@ -91046,6 +91250,37 @@
       "type": "repo",
       "path": "entries/image-gen/sepiablue-ai-comfyui-mosspaneldataset.md",
       "summary": "ComfyUI のカスタムノード。196枚の見本から漫画のコマ割り（2〜6コマ）を画像で選び、人物・場面・セリフを専用欄に入力して MOSS-Image に渡す。配置ごとのワークフローを探したり、JSON や座標を手書きしたりする必要がない。"
+    },
+    {
+      "name": "Anima Studio",
+      "genre": "image-gen",
+      "url": "https://github.com/ertyased/comfyui-anima-studio",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Scene用の重みは非商用。作者によると人物が大きく重なると融合する場合がある。ComfyUI Managerからの導入は掲載済みの場合に限る。",
+      "repo": "ertyased/comfyui-anima-studio",
+      "stars": 42,
+      "forks": 8,
+      "open_issues": 0,
+      "size_kb": 2340,
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 18,
+      "commits_90d": 18,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135644979116781839"
+      ],
+      "fetched_at": "2026-12-23T22:02:59.995989+00:00",
+      "path": "entries/image-gen/ertyased-comfyui-anima-studio.md",
+      "summary": "Anima向けのComfyUI操作画面。プロンプト管理、LoRA比較、部分修正、アップスケール、キャラクターカード、TIPO・Qwen3-VL・Gemma 4によるプロンプト拡張を提供する。Sceneでは3D人形の関節・視線・肩幅、カメラ位置、人物別テキストを調整し、ポーズを保存できる。"
     },
     {
       "name": "PixelDoll",
@@ -92274,6 +92509,37 @@
       "fetched_at": "2026-12-21T14:12:32.607678+00:00",
       "path": "entries/image-gen/javawock7618-comfyui-jvximage-editor.md",
       "summary": "READMEによると、BBoxを使った部分編集、参照画像の配置、シーンの調和処理、顔の詳細化、テキスト配置、色調整が可能。MiniMax-H3-Image、Qwen-Image-2.1、FLUX 3 Image Klein、Ideogram 4.6 dev用のバックエンドを掲載。バックエンド未接続時はキャンバス合成のみ"
+    },
+    {
+      "name": "GrayLLAMA-Chimera",
+      "genre": "image-gen",
+      "url": "https://github.com/graydini/GrayLLAMA-Chimera",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Jeverationの生成品質・速度はREADMEから定量的に確認できない。hed/depthでfrom_photo=trueを使う場合の外部アノテーターはネイティブエンジンに含まれない。",
+      "repo": "graydini/GrayLLAMA-Chimera",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 428335,
+      "language": "C++",
+      "created": "2026-12-21",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 27,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135728135337296109"
+      ],
+      "fetched_at": "2026-12-23T22:04:41.852822+00:00",
+      "path": "entries/image-gen/graydini-grayllama-chimera.md",
+      "summary": "READMEによると、llama-server内でJeverationの画像生成を実行できる。text_to_image、image_to_image、denseを /generate または /v1/generate で利用できる。Teveration-2の単一GGUFにも対応する。"
     },
     {
       "name": "AmaFloat版 FLUX.2-klein-4B",
@@ -114808,6 +115074,35 @@
       "fetched_at": "2026-12-21T16:51:01.080555+00:00",
       "path": "entries/model-serving/shisa-ai-mistral5-nemochonk-preview.md",
       "summary": "READMEは、Mistral 5 Nano (95B-A7B) を単一のNVIDIA RTX PRO 6000 Blackwell（SM120、96 GiB）で提供するための、このfork固有の調整と実行手順を説明しています。作者は性能測定、品質チェック、回帰確認の結果も掲載しています。これらの結果は作者の報告です。"
+    },
+    {
+      "name": "routeLLM",
+      "genre": "model-serving",
+      "url": "https://github.com/ampersandru/routeLLM",
+      "repo": "ampersandru/routeLLM",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 466,
+      "language": "Go",
+      "created": "2026-12-21",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 25,
+      "commits_90d": 25,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135663459131953494"
+      ],
+      "fetched_at": "2026-12-23T22:03:45.458763+00:00",
+      "path": "entries/model-serving/ampersandru-routellm.md",
+      "summary": "READMEによると、OpenAI・Anthropic互換プロキシ、仮想モデルとエイリアスによるルーティング、障害時の切り替え、優先順位付きルールとシミュレーターを提供する。GPU監視、利用統計、電力コスト推計、MCPエンドポイントも説明されている。AMD・IntelのGPUメトリクスは作者によると未検証。"
     },
     {
       "name": "sculptattention-executorch",
@@ -176360,6 +176655,37 @@
       "fetched_at": "2026-11-30T10:32:02.017572+00:00",
       "path": "entries/tts-audio/hybskgks28275-comfyui-irodoritts.md",
       "summary": "Irodori-TTS-v4.1-Small、Irodori-TTS-v4-Largeと各公式量子化版を使い、ComfyUIから日本語音声を生成します。テキストのみ、キャプション、参照音声、Speaker Inversionを組み合わせる6モードに対応。複数の参照音声の選択・順序指定、学習済みLoRAの適用、長文の分割"
+    },
+    {
+      "name": "PobSense",
+      "genre": "tts-audio",
+      "url": "https://github.com/jqlong17/pobsense",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿のv0.1.0・3.72 MBに対し、添付READMEはv0.1.3・3.76 MBと記載。対象版の記載をREADMEに合わせた。 商用クライアント本体のライセンス範囲は不明。価格・性能・通信量は作者の説明であり独立検証していない。",
+      "repo": "jqlong17/pobsense",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 415,
+      "language": "unknown",
+      "created": "2026-12-21",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 14,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135629838287524100"
+      ],
+      "fetched_at": "2026-12-23T22:03:22.925800+00:00",
+      "path": "entries/tts-audio/jqlong17-pobsense.md",
+      "summary": "作者によると、CoreMLによるローカル音声入力、話者の声紋表示と匿名化、24時間タイムライン、会議区間の記録が可能。MCPまたはCLIを介して外部AIが作成した議事録を保存できる。"
     },
     {
       "name": "26,435 numbers: how small a neural voice can get",
