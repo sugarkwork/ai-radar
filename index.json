@@ -1,5 +1,5 @@
 {
-  "count": 7016,
+  "count": 7019,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4730,6 +4730,37 @@
       "fetched_at": "2026-12-21T17:29:03.706596+00:00",
       "path": "entries/3d-motion/academysoftwarefoundation-opentimelineio.md",
       "summary": "映像編集のカット順・長さと外部メディアへの参照を表す交換形式およびAPIを提供します。タイムラインデータの解釈、操作、シリアライズを行えます。メディア自体を格納する形式ではありません。Pythonバインディングには、レガシー形式を読み書きするアダプタープラグインなどの仕組みがあります。"
+    },
+    {
+      "name": "LGM (Large Multi-View Gaussian Model)",
+      "genre": "3d-motion",
+      "url": "https://github.com/3DTopia/LGM",
+      "repo": "3DTopia/LGM",
+      "license": "MIT",
+      "stars": 2128,
+      "language": "Python",
+      "created": "2024-02-06",
+      "updated": "2024-08-20",
+      "forks": 144,
+      "open_issues": 64,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 176,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの推論手順では約10GBのGPUメモリが必要とされる。投稿の「約5秒」は公式READMEで確認できず、生成時間は未確認。READMEに記載されたコマンドと依存関係の実用・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133864864116588628"
+      ],
+      "fetched_at": "2026-12-23T23:30:41.418398+00:00",
+      "path": "entries/3d-motion/3dtopia-lgm.md",
+      "summary": "テキストまたは単一画像から3D Gaussian表現を生成し、PLYとして保存できます。READMEではGradioアプリ、推論スクリプト、保存したPLYを表示するGUI、メッシュ変換コマンドを案内しています。"
     },
     {
       "name": "glTF Transform",
@@ -46103,6 +46134,24 @@
       ],
       "fetched_at": "2026-12-22T18:00:36.512928+00:00",
       "path": "articles/2026-12-22-author-movable-type-jpcert-cc.md"
+    },
+    {
+      "name": "MovieRoll:長尺動画のローリング生成に向けた体系的フレームワーク",
+      "genre": "article",
+      "url": "https://tencent-hunyuan.github.io/MovieRoll/",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の実行条件には、公式配布ページ上で「単一GPUでは96 GB GPUが全パイプラインを収容し、native CPU offloadは未対応」と記載されています。一方、公式GitHub READMEは2026-12-14以降の更新として、MovieRoll-Distilledの8 GB以上のコンシューマGPU対応を案内しています。資料の版・実行経路による条件差があるため、記事記載の条件を現在の全経路に共通する要件とは扱わないでください。ベンチマークや品質評価は著者らの報告で、独立検証ではありません。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123000767586209855"
+      ],
+      "fetched_at": "2026-12-23T23:31:14.264829+00:00",
+      "path": "articles/2026-11-16-author-movieroll.md"
     },
     {
       "name": "Muse Glimmer 1.5 now available on AI Gateway",
@@ -180148,6 +180197,24 @@
       ],
       "fetched_at": "2026-12-21T01:58:54.571800+00:00",
       "path": "articles/2026-11-12-author-zonos3-mini-open-source-real-time-voice-cloning-steerable-tts-in-100m-active-par.md"
+    },
+    {
+      "name": "ZONOS3-Small: Advanced TTS, ASR and Omni Model",
+      "genre": "tts-audio",
+      "url": "https://www.zyphra.com/our-work/zonos3-small",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記載された機能・ベンチマーク・推論性能はZyphraの記事上の説明・報告であり、独立した再現性や実用性能は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/petercat721/status/2135687563973186016"
+      ],
+      "fetched_at": "2026-12-23T23:34:13.558025+00:00",
+      "path": "articles/2026-12-22-author-zonos3-small-advanced-tts-asr-and-omni-model.md"
     },
     {
       "name": "Zyphra/ZONOS3-Mini",

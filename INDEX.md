@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 7016 件 — リポジトリ 4724, リンク集 201, 記事 1605, モデル 469, プロンプト 17 / ⚑ 要確認 5995 件
+収録 7019 件 — リポジトリ 4725, リンク集 201, 記事 1607, モデル 469, プロンプト 17 / ⚑ 要確認 5998 件
 
-## リポジトリ（4724）
+## リポジトリ（4725）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -2089,7 +2089,7 @@
 | [mstack](entries/coding-agent/mubeda-mstack.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-18 | 2026-12-20 | 2026-12-23 | Apache-2.0 |
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-23 | MIT |
 
-### 3D・モーション（497）
+### 3D・モーション（498）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2242,6 +2242,7 @@
 | [UniRig](entries/3d-motion/vast-ai-research-unirig.md) | 2,243 | 214 | 停滞 | 0 | 2026-06-04 | 2026-11-23 | 2026-12-23 | MIT |
 | [SuperMimic](entries/3d-motion/hybridrobotics-supermimic.md) ⚑ | 2,242 | 196 | 週次 | 10 | 2026-11-21 | 2026-12-04 | 2026-12-23 | Apache-2.0 |
 | [OpenTimelineIO](entries/3d-motion/academysoftwarefoundation-opentimelineio.md) ⚑ | 2,177 | 386 | 週次 | 15 | 2026-12-18 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
+| [LGM (Large Multi-View Gaussian Model)](entries/3d-motion/3dtopia-lgm.md) ⚑ | 2,128 | 144 | 停滞 | 0 | 2024-08-20 | 2026-12-23 | 2026-12-23 | MIT |
 | [glTF Transform](entries/3d-motion/donmccurdy-gltf-transform.md) | 2,116 | 237 | 月次 | 0 | 2026-11-30 | 2026-12-02 | 2026-12-23 | MIT |
 | [Zero123++](entries/3d-motion/sudo-ai-3d-zero123plus.md) ⚑ | 2,112 | 149 | 停滞 | 0 | 2024-02-23 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [three-gpu-pathtracer](entries/3d-motion/gkjohnson-three-gpu-pathtracer.md) ⚑ | 2,065 | 202 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
@@ -6319,9 +6320,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1605）
+## 記事（1607）
 
-### 記事（1360）
+### 記事（1361）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -7036,6 +7037,7 @@
 - **[Motion Design with Fable 5.2: From One Prompt to a Finished Film (Full Course)](articles/2026-11-16-author-motion-design-with-fable-5.2-from-one-prompt-to-a-finished-film-full-course.md)** ⚑
 - **[Motion Engineering: Build a Video Studio Around Opus 5.5](articles/2026-10-01-author-motion-engineering-build-a-video-studio-around-opus-5.5.md)** ⚑
 - **[Movable Typeの複数の脆弱性に関するJPCERT/CC注意喚起](articles/2026-12-22-author-movable-type-jpcert-cc.md)** ⚑
+- **[MovieRoll:長尺動画のローリング生成に向けた体系的フレームワーク](articles/2026-11-16-author-movieroll.md)** ⚑
 - **[Muse Glimmer 1.5 now available on AI Gateway](articles/2026-12-19-author-muse-glimmer-1.5-now-available-on-ai-gateway.md)**
 - **[Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models](articles/2026-12-18-author-muse-glimmer-1.5-pushing-the-frontier-of-local-agentic-models.md)**
 - **[Muse Glimmer 1.5をローカルで実行する方法](articles/2026-12-18-author-muse-glimmer-1.5.md)** ⚑
@@ -7785,7 +7787,7 @@
 - **[物理世界とAIをつなぐ：可視化で学ぶカメラ・座標系・運動制御入門](articles/2026-11-16-author-ai-188096ca81c9393b.md)**
 - **[白素体とプロンプトの同時変更による3方向比較（記事54）](articles/2026-11-09-https-make-profit.net-2026-11-06-genai-lab-54-blender-mixamo-h3-soft-body-mannequin-three-angles-regenerated.md)** ⚑  @Phantom_202601
 
-### 音声・TTS（30）
+### 音声・TTS（31）
 
 - **[26,435 numbers: how small a neural voice can get](articles/2026-12-15-author-26-435-numbers-how-small-a-neural-voice-can-get.md)**
 - **[Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](articles/2026-12-18-author-arabic-asr-with-nvidia-nemotron-3.5-transcribe-why-the-prompt-language-matters.md)**
@@ -7812,6 +7814,7 @@
 - **[ZONOS3-Mini GGUF 既定音声の設定と話者ID一覧](articles/2026-11-30-author-zonos3-mini-gguf-id.md)** ⚑
 - **[ZONOS3-Mini: 100M-Parameter TTS That Runs in a Browser](articles/2026-11-11-author-zonos3-mini-100m-parameter-tts-that-runs-in-a-browser.md)** ⚑
 - **[ZONOS3-Mini: Open-Source Real-Time Voice Cloning & Steerable TTS in 100M Active Parameters](articles/2026-11-12-author-zonos3-mini-open-source-real-time-voice-cloning-steerable-tts-in-100m-active-par.md)** ⚑
+- **[ZONOS3-Small: Advanced TTS, ASR and Omni Model](articles/2026-12-22-author-zonos3-small-advanced-tts-asr-and-omni-model.md)** ⚑
 - **[成人向けSEライブラリの分類・検索UI制作事例](articles/2026-11-09-https-x.com-de_nier_ai-status-2119342412611068332.md)** ⚑  @memuringo7544
 - **[生成AI研究室(101) Irodori-TTS v4.1-SmallのVoice DesignとSpeaker Inversion](articles/2026-11-17-author-ai-101-irodori-tts-v4.1-small-voice-design-speaker-inversion.md)** ⚑
 - **[生成AI研究室(232) Irodori-TTS Fast-Decoder の比較と導入条件](articles/2026-12-20-author-ai-232-irodori-tts-fast-decoder.md)**
@@ -8108,6 +8111,7 @@
 - [Motion2MixamoRig](entries/3d-motion/maxliu22-motion2mixamorig.md) — unverified / 実験段階（README記載）。READMEではmacOS（Apple Silicon）でのテストを記載していますが、他環境での実用性・再現性は未確認です。入力は全身が映る1人の動画または写真が必要で、SMPL-XモデルとMixamoキャラクターを別途用意します。初回実行時に約5 GBの推論ウェイトを取得し、指検出では追加で約2.7 GBのHaMeRウェイトが必要です。
 - [SuperMimic](entries/3d-motion/hybridrobotics-supermimic.md) — unverified / READMEでは依存パッケージのバージョン、対応OS、必要なGPU・CUDAの条件は特定されていません。実機での動作や学習効果は確認されていません。
 - [OpenTimelineIO](entries/3d-motion/academysoftwarefoundation-opentimelineio.md) — unverified / READMEはOpenTimelineIOをメディアのコンテナ形式ではないと説明しています。v0.16以降、標準PyPIパッケージにはコアライブラリと一部形式のみが含まれ、追加アダプターには対応するOpenTimelineIO-Pluginsが必要です。
+- [LGM (Large Multi-View Gaussian Model)](entries/3d-motion/3dtopia-lgm.md) — unverified / READMEの推論手順では約10GBのGPUメモリが必要とされる。投稿の「約5秒」は公式READMEで確認できず、生成時間は未確認。READMEに記載されたコマンドと依存関係の実用・再現性は未確認。
 - [Zero123++](entries/3d-motion/sudo-ai-3d-zero123plus.md) — unverified / コードはApache 2.0、モデル重みはCC-BY-NC 4.0。READMEでは商用製品パイプラインへのモデル利用を制限している。掲載コード例はv1.1を指定しており、v1.2の設定との区別が必要。
 - [three-gpu-pathtracer](entries/3d-motion/gkjohnson-three-gpu-pathtracer.md) — unverified / ['GitHub の最新リリースは未確認。依存関係と導入手順は main ブランチの公開資料に基づく。', '描画速度、収束時間、画質、端末別の互換性、特定のAIモデルとの連携は実測していない。']
 - [XR Animator](entries/3d-motion/butzyung-systemanimatoronline.md) — unverified / READMEにはコードが古く、整理されていない箇所があるとの作者の説明があります。ライセンスはGitHub APIでunknownと確認されており、利用・改変条件はREADMEから確認できません。 GitHub APIでライセンスを確認できていません。
@@ -9463,6 +9467,7 @@
 - [Motion Design with Fable 5.2: From One Prompt to a Finished Film (Full Course)](articles/2026-11-16-author-motion-design-with-fable-5.2-from-one-prompt-to-a-finished-film-full-course.md) — unverified / 記事中の生成時間・料金・品質に関する例や、手順の実用性・再現性は独立に確認していない。
 - [Motion Engineering: Build a Video Studio Around Opus 5.5](articles/2026-10-01-author-motion-engineering-build-a-video-studio-around-opus-5.5.md) — unverified / 記事に掲載された手順の実用性・再現性は独立に確認していない。記事内の機能・効果に関する説明は著者の記述として扱う。
 - [Movable Typeの複数の脆弱性に関するJPCERT/CC注意喚起](articles/2026-12-22-author-movable-type-jpcert-cc.md) — unverified / Data APIを管理画面から無効化しても、認証済みのシステム管理者は引き続きアクセスできるとJPCERT/CCが注意している。緩和策は修正版への更新の代替ではない。記事の手順を実環境で試した結果は確認していない。
+- [MovieRoll:長尺動画のローリング生成に向けた体系的フレームワーク](articles/2026-11-16-author-movieroll.md) — unverified / 記事の実行条件には、公式配布ページ上で「単一GPUでは96 GB GPUが全パイプラインを収容し、native CPU offloadは未対応」と記載されています。一方、公式GitHub READMEは2026-12-14以降の更新として、MovieRoll-Distilledの8 GB以上のコンシューマGPU対応を案内しています。資料の版・実行経路による条件差があるため、記事記載の条件を現在の全経路に共通する要件とは扱わないでください。ベンチマークや品質評価は著者らの報告で、独立検証ではありません。
 - [Muse Glimmer 1.5をローカルで実行する方法](articles/2026-12-18-author-muse-glimmer-1.5.md) — unverified / 17GB以上という4-bit実行時のRAM/VRAM目安、Terminal-Bench 4.1の34.9などのベンチマーク値はガイドの記載。独立した実機検証・ベンチマーク再現は未確認。17GBはRAMとVRAMの合計目安で、実際の必要量はコンテキスト長や実行環境により変わりうる。
 - [Muse×LINEで通知に埋もれた情報を拾う方法](articles/2026-11-07-author-muse-line.md) — unverified / 投稿だけでは、具体的な設定手順やLINE連携の制約・プライバシー上の注意点を確認できない。
 - [Muse「スペース」で作る日常向けツールの作例と選び方](articles/2026-11-07-author-muse.md) — unverified / 保存、外部連携、定期更新、写真からの自動登録などの機能や作例の動作は投稿者の報告であり、独立した検証や公式資料による裏付けは確認できていない。
@@ -13591,6 +13596,7 @@
 - [ZONOS3-Mini GGUF 既定音声の設定と話者ID一覧](articles/2026-11-30-author-zonos3-mini-gguf-id.md) — unverified / unverified。README記載の設定手順と既定音声の動作は実用・再現性を独立確認していない。
 - [ZONOS3-Mini: 100M-Parameter TTS That Runs in a Browser](articles/2026-11-11-author-zonos3-mini-100m-parameter-tts-that-runs-in-a-browser.md) — unverified / ベンチマーク値や性能比較はZyphraによる評価・報告で、独立検証済みとは確認できない。記事にもハードウェアや設定の異なる比較は直接比較できないとの注意がある。
 - [ZONOS3-Mini: Open-Source Real-Time Voice Cloning & Steerable TTS in 100M Active Parameters](articles/2026-11-12-author-zonos3-mini-open-source-real-time-voice-cloning-steerable-tts-in-100m-active-par.md) — unverified / 記事に記載されたレイテンシや品質評価は著者側の報告であり、独立した実機検証は確認していません。実用時の性能はハードウェアや実行環境に依存します。
+- [ZONOS3-Small: Advanced TTS, ASR and Omni Model](articles/2026-12-22-author-zonos3-small-advanced-tts-asr-and-omni-model.md) — unverified / unverified。記載された機能・ベンチマーク・推論性能はZyphraの記事上の説明・報告であり、独立した再現性や実用性能は未確認。
 - [Zyphra/ZONOS3-Mini](models/tts-audio/zyphra-zonos3-mini.md) — unverified / ライセンス表記に資料間の差がある。Hugging Faceモデルカードはモデル重みをApache 2.0とする一方、公式GitHub READMEはZONOS3をMITと記載している。対象や適用範囲を確定できないため、重みとリポジトリのライセンスを区別して確認すること。
 - [adventists-ai/Sophon-Realtime-32B-Flash](models/tts-audio/adventists-ai-sophon-realtime-32b-flash.md) — unverified / 初音声0.31秒・VoiceBench82.8は配布元の測定。全版が同じ音声品質・遅延ではなく、第三者構成要素の条件も確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [adventists-ai/Sophon-Realtime-32B-Tag](models/tts-audio/adventists-ai-sophon-realtime-32b-tag.md) — unverified / 初音声約0.6秒・VoiceBench82.8は配布元の測定。Apache-2.0表記でもNOTICEの第三者構成要素を確認。日本語対応と実機動作は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
