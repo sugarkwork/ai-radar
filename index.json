@@ -1,5 +1,5 @@
 {
-  "count": 6312,
+  "count": 6327,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -29396,6 +29396,37 @@
       "summary": "READMEによると、Webページ、PDF・画像・テキストファイル、YouTube、ポッドキャスト、その他の音声・動画から本文を抽出し、モデルによる要約を作成するNode.js CLI。Chrome Side PanelとFirefox Sidebarも提供され、Chrome拡張ではアクティブなタブの要約や内容への質問"
     },
     {
+      "name": "AI Engineering Field Guide",
+      "genre": "article",
+      "url": "https://github.com/alexeygrigorev/ai-engineering-field-guide",
+      "repo": "alexeygrigorev/ai-engineering-field-guide",
+      "license": "unknown",
+      "stars": 6340,
+      "language": "HTML",
+      "created": "2026-02-04",
+      "updated": "2026-12-22",
+      "forks": 632,
+      "open_issues": 1,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 22,
+      "size_kb": 109971,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載データの収集・分析方法や各数値の独立検証はREADMEだけでは確認できません。学習期間は作者の目安で、転職までの期間を保証するものではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122740046121877767"
+      ],
+      "fetched_at": "2026-12-23T04:02:43.166133+00:00",
+      "path": "entries/article/alexeygrigorev-ai-engineering-field-guide.md",
+      "summary": "AIエンジニアの役割やスキル、職務内容、実際のユースケース、求人市場の動向、面接プロセス・質問、ポートフォリオ、学習経路を調べられるガイドです。READMEによると、データエンジニア、データサイエンティスト、MLエンジニア、バックエンド・フロントエンドエンジニア向けの学習経路もあります。"
+    },
+    {
       "name": "Hermes Agent 2.0: The Complete Guide",
       "genre": "article",
       "url": "https://github.com/alchaincyf/hermes-agent-orange-book",
@@ -29663,6 +29694,24 @@
       ],
       "fetched_at": "2026-12-22T12:18:31.467041+00:00",
       "path": "articles/2026-12-14-author-360-jepa-latent-prediction-is-all-you-need.md"
+    },
+    {
+      "name": "40+ 开源 Skill、6 大核心场景：把 Muse 搭成全能工作站，看这一篇就够了（附 3 套最小装机单）",
+      "genre": "article",
+      "url": "https://x.com/i/article/2134989185425768448",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載内容の実用性・再現性は未確認（unverified）。記事中の「作者が導入・実行した」「実測」等は著者の報告であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2135317556126957883"
+      ],
+      "fetched_at": "2026-12-23T03:53:28.979475+00:00",
+      "path": "articles/2026-12-21-author-40-skill-6-muse-3.md"
     },
     {
       "name": "4x R9700とEXL3のハードウェア／ソフトウェア調整記録",
@@ -32633,6 +32682,24 @@
       "path": "articles/2026-12-20-author-can-i-make-long-ai-videos-without-coding.md"
     },
     {
+      "name": "Can You Reshoot a Shot After the Fact? A Blender and AI Video Workflow for New Camera Angles",
+      "genre": "article",
+      "url": "https://www.bottlerocketcontent.com/blender-ai-video-new-camera-angle-existing-footage-happywan-edit-mode/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順の実用性・再現性は独立に確認されていない。記事によると、Derek Austinのデモスライドにはプロンプトが掲載されていない。約8分・$1.30は同氏のスライド上の報告で、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/BRContentNews/status/2134053866844877278"
+      ],
+      "fetched_at": "2026-12-23T03:57:22.555924+00:00",
+      "path": "articles/2026-12-18-author-can-you-reshoot-a-shot-after-the-fact-a-blender-and-ai-video-workflow-for-new-ca.md"
+    },
+    {
       "name": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
       "genre": "article",
       "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
@@ -34521,6 +34588,24 @@
       "path": "articles/2026-08-12-author-do-you-see-what-you-draw-a-semantic-closed-loop-framework-for-holistic-evaluatio.md"
     },
     {
+      "name": "DotsでGPT-6.3 Astraが起動しない場合の短い応答テスト",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2133712422385168816",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルごとの起動結果は著者のPlus環境での報告で、Dots全体の仕様変更かどうかは記事でも未確認。別環境での再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2134054541566111769"
+      ],
+      "fetched_at": "2026-12-23T03:57:04.610662+00:00",
+      "path": "articles/2026-12-17-author-dots-gpt-6.3-astra.md"
+    },
+    {
       "name": "Draft in Parallel, Condition Through Depth: Adjacent Causal Injection for Speculative Decoding",
       "genre": "article",
       "url": "https://arxiv.org/abs/2609.36173",
@@ -35382,6 +35467,24 @@
       ],
       "fetched_at": "2026-12-17T02:34:34.462187+00:00",
       "path": "articles/2026-12-15-author-foil-rust-uv.md"
+    },
+    {
+      "name": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2612.33053v1",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の著者らによるベンチマーク報告。3回の実行だけでは統計的有意性を示さず、本番環境での安全性も確立していない。実際の運用効果・再現性は未確認。著者らは本番導入前にサンドボックス評価と人による確認を推奨している。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/itarutomy/status/2135514470910992704"
+      ],
+      "fetched_at": "2026-12-23T04:03:16.552813+00:00",
+      "path": "articles/2026-12-20-author-from-failures-to-evolution-behavioral-rubrics-for-self-evolving-agent-harnesses.md"
     },
     {
       "name": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -36421,6 +36524,24 @@
       ],
       "fetched_at": "2026-12-22T08:38:06.940769+00:00",
       "path": "articles/2026-12-21-author-google-s-70-best-ai-tips-and-prompts-of-2026.md"
+    },
+    {
+      "name": "Google「Gemini Helium」——Hydrogen後継モデルの効率・評価・料金まとめ",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/19/genai-lab-229-google-gemini-helium-dec-18-hydrogen-successor-40-pct-fewer-output-tokens-at-default-thinking-aa-intelligence-index-v5-1-55-vs-50-1-50-input-7-50-output-per-million-1m-context-minimal-th/",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文を直接取得できず、詳細な記述や図表は照合できていない。Googleは既定の思考設定でHydrogenの最高知能スコアに一致し出力トークンを40%超削減、AA Intelligence Index v5.1でxhigh時55（Hydrogen 50）、入力100万トークン当たり$1.50・出力$7.50、文脈1Mと説明している。40%超削減・評価値・社内コーディング試験の効果はGoogleの公表内容であり、この確認で独立検証していない。提供は各サービスで段階的なロールアウト。Geminiアプリでは無料利用者に適切なプロンプトの場合の自動モデル選択を通じて提供されるとGoogleが記載。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2134053095147786485"
+      ],
+      "fetched_at": "2026-12-23T03:57:41.083057+00:00",
+      "path": "articles/2026-12-19-author-google-gemini-helium-hydrogen.md"
     },
     {
       "name": "GoogleのLiteRT新バックエンドによるGemma 4のGPU・NPU推論高速化",
@@ -43054,6 +43175,24 @@
       "path": "articles/2026-11-10-author-retiring-advanced-and-standard-voice-in-chatgpt.md"
     },
     {
+      "name": "Retrieval Augmented Generation (RAG)",
+      "genre": "article",
+      "url": "https://www.clcoding.com/2026/12/retrieval-augmented-generation-rag.html",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コース内容や紹介された学習成果は記事の記述であり、コース教材・実習の実用性や再現性は独立確認していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/clcoding/status/2135566562178527428"
+      ],
+      "fetched_at": "2026-12-23T04:01:57.123042+00:00",
+      "path": "articles/2026-12-21-author-retrieval-augmented-generation-rag.md"
+    },
+    {
       "name": "Reuters: Eurostar reports data security incident involving supplier app",
       "genre": "article",
       "url": "https://www.reuters.com/technology/eurostar-reports-data-security-incident-involving-supplier-app-2026-12-20/",
@@ -44601,6 +44740,24 @@
       ],
       "fetched_at": "2026-12-08T04:43:38.706356+00:00",
       "path": "articles/2026-11-12-author-the-riftbreaker-cryo-fields-hibernus-spikodon.md"
+    },
+    {
+      "name": "The Second Brain Guide: How to Stop Re-Explaining Yourself to Claude (Full Build)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2112980660566851585",
+      "published": "2026-10-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順とテスト例は著者の記事に記載された内容で、独立した実用性・再現性は未確認。記事が説明する効果や著者のテスト結果も独立実測ではない。元投稿にあるmemecoinターミナルの説明とは別の記事であるため、その機能・効果の根拠として扱わない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/danikkk_wqs/status/2135169717669101690"
+      ],
+      "fetched_at": "2026-12-23T04:01:17.862840+00:00",
+      "path": "articles/2026-10-21-author-the-second-brain-guide-how-to-stop-re-explaining-yourself-to-claude-full-build.md"
     },
     {
       "name": "The Sky This Week from November 20 to 27: Uranus at opposition",
@@ -46994,6 +47151,24 @@
       ],
       "fetched_at": "2026-12-22T19:35:12.045630+00:00",
       "path": "articles/2026-12-21-author-ferret-one.md"
+    },
+    {
+      "name": "how to build your own uncensored AI (COMPLETE SETUP)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2122643796886454272",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPUなしで動作することや「データが端末から出ない」という元投稿の主張は、記事の説明だけでは条件・構成を特定して確認できない。記事にはCloudflare Tunnel経由の外部接続も含まれるため、プライバシーを一律には保証しない。手順の実用性・再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Av1dlive/status/2122724014338814043"
+      ],
+      "fetched_at": "2026-12-23T03:50:09.112992+00:00",
+      "path": "articles/2026-11-17-author-how-to-build-your-own-uncensored-ai-complete-setup.md"
     },
     {
       "name": "iOS 27.3.1・iPadOS 27.3.1 のセキュリティ内容（MobileBackup）",
@@ -60085,6 +60260,37 @@
       "summary": "利用ツール、優先タスク、自律度、許可範囲を記入した要件から、実装順と段階間の依存関係を含む9段階のPRDを生成する。各機能の実装はPRD生成後の工程になる。"
     },
     {
+      "name": "MuseLink",
+      "genre": "coding-agent",
+      "url": "https://github.com/Aenvo/MuseLink",
+      "repo": "Aenvo/MuseLink",
+      "license": "MIT",
+      "stars": 908,
+      "language": "Rust",
+      "created": "2026-11-24",
+      "updated": "2026-12-22",
+      "forks": 163,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 25592,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はTailscale Funnelの利用や高リスク操作の確認待ち時間を120秒と説明していますが、添付READMEでは120秒の失効条件を確認できません。投稿にある設定一式の実用性・再現性も未確認です。READMEはMuseLinkがMITライセンスであると記載していますが、添付範囲にLICENSE本文はありません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/0xGky/status/2134052587397885952"
+      ],
+      "fetched_at": "2026-12-23T03:57:12.943173+00:00",
+      "path": "entries/coding-agent/aenvo-muselink.md",
+      "summary": "公式READMEによると、MuseLinkはMuseからローカルPC上のファイルを検索・読み書きし、任意で開発ツールやシェルコマンドを制限付きサンドボックス内で実行するデスクトップアプリです。接続経路としてTailscale Funnel（公開到達可能）、Tailscale Serve（Tailnet内限定）、Clou"
+    },
+    {
       "name": "live-panel",
       "genre": "coding-agent",
       "url": "https://github.com/ythx-101/live-panel-skill",
@@ -69170,6 +69376,37 @@
       "summary": "Piの会話をブラウザーとCLIで引き継げる。複数タブ、分割表示、Git差分、ファイル編集、内蔵ターミナル、子エージェント、定時タスク、使用量の表示を提供するとREADMEは説明している。"
     },
     {
+      "name": "Shopify Builds",
+      "genre": "coding-agent",
+      "url": "https://github.com/domocarroll/shopify-builds",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は実クライアント案件で未検証と記載している。実用性・再現性は未確認。READMEはShopify 2025–2026年の調査に基づくとするが、個々の記載の正確性はこの資料だけでは独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "domocarroll/shopify-builds",
+      "stars": 5,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 79,
+      "language": "unknown",
+      "created": "2026-02-20",
+      "updated": "2026-02-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Venomz0_/status/2134051389496344990"
+      ],
+      "fetched_at": "2026-12-23T03:58:40.379516+00:00",
+      "path": "entries/coding-agent/domocarroll-shopify-builds.md",
+      "summary": "READMEによると、Claude Codeのskills、agents、MCP設定を組み合わせ、Shopifyのテーマ、headless storefront、アプリ、checkout customizationなどの開発作業を支援する構成。12個のskillsと6個の専門agentsを掲げている。これは作者の機能説"
+    },
+    {
       "name": "claude-html-animation-skill",
       "genre": "coding-agent",
       "url": "https://github.com/drewharvey/claude-html-animation-skill",
@@ -75759,6 +75996,37 @@
       "fetched_at": "2026-12-21T22:55:07.724914+00:00",
       "path": "entries/finance-quant/llmquant-quant-wiki.md",
       "summary": "量的金融の知識共有サイト。READMEでは、因子モデル、イベント駆動戦略、執行コスト最適化などの資料を掲載し、量的投資のモデル、アルゴリズム設計、取引戦略を学べるプラットフォームを目指すと説明している。"
+    },
+    {
+      "name": "mplfinance",
+      "genre": "finance-quant",
+      "url": "https://github.com/matplotlib/mplfinance",
+      "repo": "matplotlib/mplfinance",
+      "license": "unknown",
+      "stars": 4487,
+      "language": "Python",
+      "created": "2019-12-05",
+      "updated": "2024-08-08",
+      "forks": 682,
+      "open_issues": 181,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 87332,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/danikkk_wqs/status/2135169717669101690"
+      ],
+      "fetched_at": "2026-12-23T04:01:18.043684+00:00",
+      "path": "entries/finance-quant/matplotlib-mplfinance.md",
+      "summary": "Pandas DataFrame形式の金融データをプロットできる。READMEにはOHLC、ローソク足、ライン、Renko、Point and Figureの表示例のほか、移動平均と出来高の表示例がある。"
     },
     {
       "name": "TensorFlow Probability",
@@ -97567,6 +97835,37 @@
       "fetched_at": "2026-12-21T05:28:29.849136+00:00",
       "path": "entries/mcp-server/lonniev-tollbooth-dpyc.md",
       "summary": "READMEは、MCPサーバーのツール単位でBitcoin Lightning経由のプリペイドクレジットを課金し、ツール呼び出し時に残高を確認して差し引く仕組みを説明している。これらはREADMEによる機能説明で、独立した動作確認はしていない。"
+    },
+    {
+      "name": "Blender AI Bridge",
+      "genre": "mcp-server",
+      "url": "https://github.com/WeLizard/Blender-AI-Bridge",
+      "repo": "WeLizard/Blender-AI-Bridge",
+      "license": "GPL-3.0",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-11-04",
+      "updated": "2026-12-18",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8209,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、execute_bpy_scriptはセキュリティ境界となるサンドボックスではない。信頼するAgentのみ接続するよう案内されている。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/plattypuus/status/2134051839771374053"
+      ],
+      "fetched_at": "2026-12-23T03:57:59.637784+00:00",
+      "path": "entries/mcp-server/welizard-blender-ai-bridge.md",
+      "summary": "READMEでは、Blenderシーンの情報参照、bpyスクリプト実行、マテリアル等の作成、ビューポート撮影、レンダリング、ジオメトリ計測、ファイル書き出しをAIエージェントから行えると説明している。Blender内のローカルHTTPサーバーと標準ライブラリのみのstdioプロキシを介してMCPリクエストを渡す構成。"
     },
     {
       "name": "Monetize MCP",
@@ -133363,6 +133662,37 @@
       "summary": "READMEでは、地形・植生・都市・建物の内外を含むプロシージャル生成、リアルタイム編集可能なボクセル地形、人物・車・動物のAI行動と経路探索、天候を伴う昼夜サイクルなどを機能として挙げています。FPS「smiley killer」などのゲームモードも含まれます。"
     },
     {
+      "name": "solana-py",
+      "genre": "other",
+      "url": "https://github.com/michaelhly/solana-py",
+      "repo": "michaelhly/solana-py",
+      "license": "MIT",
+      "stars": 1448,
+      "language": "Python",
+      "created": "2020-08-20",
+      "updated": "2026-12-19",
+      "forks": 350,
+      "open_issues": 5,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 41,
+      "size_kb": 4272,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/danikkk_wqs/status/2135169717669101690"
+      ],
+      "fetched_at": "2026-12-23T03:59:47.432758+00:00",
+      "path": "entries/other/michaelhly-solana-py.md",
+      "summary": "Solana JSON RPC APIとのやり取り、トランザクションの構築、SPL Token Programの利用を行うPythonライブラリ。READMEには非同期RPCクライアントとWebSocketクライアントの例もある。"
+    },
+    {
       "name": "ZigZag",
       "genre": "other",
       "url": "https://github.com/simpsoka/zigzag",
@@ -145549,6 +145879,37 @@
       "fetched_at": "2026-12-19T08:11:39.010715+00:00",
       "path": "entries/other/veritaware-besprited.md",
       "summary": "レイヤー・フレームを使った2Dスプライトの作成とアニメーション編集に対応。リアルタイムプレビュー、オニオンスキン、フレームタグ、フレームごとの表示時間を備える。安定化ペン、カスタムブラシ、対称描画、シームレスなパターンやテクスチャ向けのタイリング機能もある。Aseprite形式の読み書きに対応するが、新しいAsepri"
+    },
+    {
+      "name": "Pokémon Survivors",
+      "genre": "other",
+      "url": "https://github.com/pedrobarretto/pokemon-survivors",
+      "repo": "pedrobarretto/pokemon-survivors",
+      "license": "unknown",
+      "stars": 46,
+      "language": "TypeScript",
+      "created": "2026-10-13",
+      "updated": "2026-12-22",
+      "forks": 20,
+      "open_issues": 13,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 714604,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIのライセンス値はunknownですが、READMEはコードをMITと表示しています。実際のLICENSE本文と適用範囲は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122736527880999297"
+      ],
+      "fetched_at": "2026-12-23T03:50:55.156124+00:00",
+      "path": "entries/other/pedrobarretto-pokemon-survivors.md",
+      "summary": "READMEによると、ブラウザーで遊ぶ無料のVampire Survivors風ローグライトです。27種類のスターターから選び、ラン中に技を習得・進化させ、15分間生き残ってミュウツーを倒す内容です。卵から追加のポケモンを解放でき、協力プレイやArenaは最大4人に対応すると説明されています。スマートフォン向けのフロー"
     },
     {
       "name": "RustyRelay",
