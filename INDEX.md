@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6840 件 — リポジトリ 4607, リンク集 201, 記事 1554, モデル 461, プロンプト 17 / ⚑ 要確認 5850 件
+収録 6846 件 — リポジトリ 4611, リンク集 201, 記事 1555, モデル 462, プロンプト 17 / ⚑ 要確認 5855 件
 
-## リポジトリ（4607）
+## リポジトリ（4611）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1387）
+### その他（1389）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -830,6 +830,7 @@
 | [gpu-io](entries/other/amandaghassaei-gpu-io.md) | 1,493 | 60 | 停滞 | 0 | 2024-01-31 | 2026-11-23 | 2026-12-23 | MIT |
 | [Sakuga VFX](entries/other/finktheartist-sakuga-vfx.md) ⚑ | 1,481 | 148 | 週次 | 4 | 2026-11-28 | 2026-12-06 | 2026-12-23 | MIT |
 | [Walk These Ways: Go1 Sim-to-Real Locomotion Starter Kit](entries/other/improbable-ai-walk-these-ways.md) ⚑ | 1,480 | 225 | 停滞 | 0 | 2024-06-16 | 2026-12-21 | 2026-12-23 | unknown |
+| [PEAR](entries/other/mit-han-lab-pear.md) ⚑ | 1,478 | 87 | 週次 | 17 | 2026-12-23 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [OpenTESArena](entries/other/afritz1-opentesarena.md) ⚑ | 1,473 | 94 | 毎日 | 65 | 2026-12-09 | 2026-12-09 | 2026-12-23 | MIT |
 | [MacTools](entries/other/mactools-app-mactools.md) ⚑ | 1,465 | 86 | 毎日 | 37 | 2026-12-07 | 2026-12-10 | 2026-12-23 | GPL-3.0 |
 | [3DWorld](entries/other/fegennari-3dworld.md) ⚑ | 1,463 | 119 | 毎日 | 100+ | 2026-12-17 | 2026-12-17 | 2026-12-23 | GPL-3.0 |
@@ -867,6 +868,7 @@
 | [youtube-comment-downloader](entries/other/egbertbouman-youtube-comment-downloader.md) ⚑ | 1,295 | 268 | 停滞 | 0 | 2026-10-15 | 2026-12-23 | 2026-12-23 | MIT |
 | [M PLUS Fonts](entries/other/coz-m-mplus_fonts.md) ⚑ | 1,291 | 70 | 毎日 | 55 | 2026-11-24 | 2026-11-24 | 2026-12-23 | OFL-1.1 |
 | [Inochi Creator](entries/other/inochi2d-inochi-creator.md) ⚑ | 1,281 | 100 | 停滞 | 0 | 2025-06-16 | 2026-12-06 | 2026-12-23 | BSD-2-Clause |
+| [Castle Game Engine](entries/other/castle-engine-castle-engine.md) ⚑ | 1,280 | 177 | 毎日 | 67 | 2026-12-23 | 2026-12-23 | 2026-12-23 | unknown |
 | [TerraForge3D](entries/other/jaysmito101-terraforge3d.md) ⚑ | 1,271 | 117 | 月次 | 0 | 2026-10-12 | 2026-11-28 | 2026-12-23 | MIT |
 | [Culori](entries/other/danburzo-culori.md) ⚑ | 1,259 | 44 | 月次 | 1 | 2026-11-04 | 2026-11-29 | 2026-12-23 | MIT |
 | [Rive C++ runtime](entries/other/rive-app-rive-runtime.md) ⚑ | 1,258 | 133 | 毎日 | 100+ | 2026-11-13 | 2026-11-14 | 2026-12-23 | MIT |
@@ -2051,7 +2053,7 @@
 | [mstack](entries/coding-agent/mubeda-mstack.md) ⚑ | 0 | 0 | 毎日 | 100+ | 2026-12-18 | 2026-12-20 | 2026-12-23 | Apache-2.0 |
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-23 | MIT |
 
-### 3D・モーション（471）
+### 3D・モーション（473）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2398,6 +2400,7 @@
 | [RIMKit](entries/3d-motion/tmjeong1103-rimkit.md) ⚑ | 114 | 7 | 月次 | 0 | 2026-11-02 | 2026-12-20 | 2026-12-23 | Apache-2.0 |
 | [FBT Pods](entries/3d-motion/irohauwu-fbtpods.md) ⚑ | 112 | 14 | 週次 | 4 | 2026-11-16 | 2026-12-15 | 2026-12-23 | Apache-2.0 |
 | [ActionMeshV2](entries/3d-motion/facebookresearch-actionmeshv2.md) ⚑ | 108 | 17 | 月次 | 1 | 2026-12-21 | 2026-12-21 | 2026-12-23 | unknown |
+| [character-3d](entries/3d-motion/cheshiremew-character-3d.md) ⚑ | 108 | 11 | 週次 | 6 | 2026-12-23 | 2026-12-23 | 2026-12-23 | MPL-2.0 |
 | [trellis2.cpp](entries/3d-motion/rms80-trellis2cpp.md) ⚑ | 105 | 22 | 停滞 | 0 | 2026-06-04 | 2026-12-23 | 2026-12-23 | MIT |
 | [ClothLab 3D](entries/3d-motion/aronhy-clothlab-3d.md) ⚑ | 100 | 26 | 毎日 | 27 | 2026-12-21 | 2026-12-22 | 2026-12-23 | unknown |
 | [MOV2RIG](entries/3d-motion/dextune-mov2rig.md) ⚑ | 100 | 18 | 週次 | 11 | 2026-12-14 | 2026-12-14 | 2026-12-23 | MIT |
@@ -2436,6 +2439,7 @@
 | [Vitrine](entries/3d-motion/felixpy-vitrine.md) ⚑ | 50 | 9 | 毎日 | 33 | 2026-12-22 | 2026-12-22 | 2026-12-23 | MIT |
 | [CAD Studio](entries/3d-motion/filippofinke-cad-studio.md) ⚑ | 49 | 5 | 月次 | 0 | 2026-10-10 | 2026-12-21 | 2026-12-23 | MIT |
 | [Faltwerk](entries/3d-motion/edrethardo-faltwerk.md) | 49 | 3 | 週次 | 4 | 2026-11-14 | 2026-11-23 | 2026-12-23 | MIT |
+| [Anime Train](entries/3d-motion/noircpu-anime-train.md) | 48 | 8 | 月次 | 1 | 2026-12-22 | 2026-12-23 | 2026-12-23 | MIT |
 | [KonstruktJS](entries/3d-motion/maxliebscher-konstruktjs.md) ⚑ | 48 | 10 | 週次 | 13 | 2026-12-21 | 2026-12-22 | 2026-12-23 | MIT |
 | [AffineGS](entries/3d-motion/eldentse-affinegs.md) ⚑ | 47 | 8 | 月次 | 2 | 2026-11-14 | 2026-12-04 | 2026-12-23 | Apache-2.0 |
 | [lovisdotio/video-to-texture](entries/3d-motion/lovisdotio-video-to-texture.md) ⚑ | 46 | 2 | 週次 | 6 | 2026-10-27 | 2026-11-23 | 2026-12-23 | MIT |
@@ -5223,9 +5227,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（461）
+## モデル（462）
 
-### モデル推論・配信（166）
+### モデル推論・配信（167）
 
 - **[6block/GLM-5.3-Flash-GGUF](models/model-serving/6block-glm-5.3-flash-gguf.md)** ⚑
   - GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。
@@ -5387,6 +5391,8 @@
   - Muse Glimmer 1.5 30BのINT4ターゲットGGUFと、DFlash-2およびSoloSpecのドラフターをBetelgeuse向けに配布。READMEではBetelgeuse v0.10.1を使った投機的デコード、通常デコード、ローカルOpenAI互換サーバーの起動例を掲載している。性能・長文脈の数値
 - **[Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](models/model-serving/ista-daslab-muse-glimmer-1.5-30b-gsq-rco-gguf.md)** ⚑
   - Muse-Glimmer 1.5 30Bの重みを、テンソルごとに量子化形式を割り当てるGSQ-RCO方式でGGUF化したモデル。公式カードではIQ2_XS、IQ2_S、IQ3_XXS、IQ3_Sの4ビルドを公開。画像・動画入力用のperception encoderを持つ元モデルに対応し、llama.cppの利用手順と
+- **[Muse-Glimmer-1.5-30B-JA-EN-Abliterated-ExecuTorch](models/model-serving/uep1up-muse-glimmer-1.5-30b-ja-en-abliterated-executorch.md)** ⚑
+  - 配布者の説明では、MetaのMuse-Glimmer-1.5-30Bを基にしたExecuTorch形式のモデルで、テキスト・画像・動画の入力に対応し、DFlash-2による投機的デコードを利用できる。配布者は日英の通常応答・思考モードを掲げている。性能や拒否率についてカードに記載された数値は配布者の報告であり、独立測定
 - **[Muse-Glimmer-1.5-30B-NVFP4-OpenUncensored-LoRA](models/model-serving/grumd0-muse-glimmer-1.5-30b-nvfp4-openuncensored-lora.md)** ⚑
   - Muse Glimmer 1.5 30B NVFP4向けのLoRAアダプター。Hugging Faceの一覧では画像・テキスト入力からテキストを生成するモデルとして分類されている。作者説明の転載では、推論時にOpenUncensored由来の変更を適用する用途とされる。
 - **[Muse-Glimmer-1.5-30B-Ora-GGUF](models/model-serving/oracomputing-muse-glimmer-1.5-30b-ora-gguf.md)** ⚑
@@ -6186,9 +6192,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1554）
+## 記事（1555）
 
-### 記事（1325）
+### 記事（1326）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -6537,6 +6543,7 @@
 - **[FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning](articles/2026-12-10-author-fm-pochi-32b-beyond-open-weights-with-a-fully-open-imo-medalist-llm-to-study-eme.md)** ⚑
 - **[FTC・DOJの「reverse acquihire」とHSR事前届出](articles/2026-12-19-author-ftc-doj-reverse-acquihire-hsr.md)**
 - **[FTC・DOJの逆アクハイアに関するHSR届出方針](articles/2026-12-17-author-ftc-doj-hsr.md)** ⚑
+- **[FXの損出し・益出しとは？年末の税金対策・損益通算を解説](articles/2018-10-05-author-fx.md)** ⚑
 - **[Fab meets your AI agent: search and install assets through Unreal MCP](articles/2026-12-15-author-fab-meets-your-ai-agent-search-and-install-assets-through-unreal-mcp.md)** ⚑
 - **[Fable 5.2 从建模到 FPS 游戏完整教程](articles/2026-11-11-author-fable-5.2-fps.md)** ⚑
 - **[Fantasia3D: Disentangling Geometry and Appearance for High-quality Text-to-3D Content Creation](articles/2023-03-24-author-fantasia3d-disentangling-geometry-and-appearance-for-high-quality-text-to-3d-con.md)** ⚑
@@ -8090,6 +8097,7 @@
 - [RIMKit](entries/3d-motion/tmjeong1103-rimkit.md) — unverified / 具体的なインストール・実行手順とOS・実行環境の条件は、確認できたREADME本文では確認できません。実機での動作は未検証です。
 - [FBT Pods](entries/3d-motion/irohauwu-fbtpods.md) — unverified / 投稿者は試作品と説明し、この用途のためにAirPodsを購入することを勧めていません。READMEでは機種ごとの対応状況に差があり、AirPods Pro 2／Pro 3は全身トラッキング未試行、AirPods 4は実験的で未テストとされています。README記載の機能・手順は独立した実機検証ではありません。
 - [ActionMeshV2](entries/3d-motion/facebookresearch-actionmeshv2.md) — unverified / READMEではモデル重みの配布元は案内されていますが、重みや出力のライセンス条件は確認できません。利用条件は不明です。 GitHub APIでライセンスを確認できていません。
+- [character-3d](entries/3d-motion/cheshiremew-character-3d.md) — unverified / 一次資料で未確認: 技術背景。
 - [trellis2.cpp](entries/3d-motion/rms80-trellis2cpp.md) — unverified / 初期実装であり、画像から3Dへの全パイプラインの完成版ではない。数値精度の検証結果は作者の報告。GPUごとの動作は独立確認していない。
 - [ClothLab 3D](entries/3d-motion/aronhy-clothlab-3d.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [MOV2RIG](entries/3d-motion/dextune-mov2rig.md) — unverified / 投稿者はAstra 6.3で一連の処理を行ったと述べているが、その実演と効果は独立検証されていない。READMEは4人のデモの検証録画が非公開とし、深度や隠れた関節は単眼映像からの推定としている。
@@ -8951,6 +8959,7 @@
 - [FLUX3D: High-Fidelity 3D Gaussian Generation with Diffusion-Aligned Sparse Representation](articles/2026-06-23-author-flux3d-high-fidelity-3d-gaussian-generation-with-diffusion-aligned-sparse-repres.md) — unverified / 論文の生成実験は既知の疎ボクセル配置を前提とし、条件画像に24視点のレンダリングを用い、8基のNVIDIA A100で実施したと記載されている。一般利用者向けの配布・実行手順や実用環境での再現性は、この論文ページからは確認できない。unverified。
 - [FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning](articles/2026-12-10-author-fm-pochi-32b-beyond-open-weights-with-a-fully-open-imo-medalist-llm-to-study-eme.md) — unverified / IMO 2026で21/42点、IMO 2025で28/42点という結果と専門家による採点は論文著者らの報告。独立した再現・実機検証は確認していないため、結果の再現性や実用性能は未確認。
 - [FTC・DOJの逆アクハイアに関するHSR届出方針](articles/2026-12-17-author-ftc-doj-hsr.md) — unverified / 記事は一般情報であり法律上の助言ではない。個別取引の届出要否は取引構造と適用される基準による。FTC・DOJの方針声明自体も両機関または公衆を拘束せず、執行時には既存の法令・規則違反の立証が必要と記載されている。
+- [FXの損出し・益出しとは？年末の税金対策・損益通算を解説](articles/2018-10-05-author-fx.md) — unverified / 税制・申告条件は個人の所得状況などで異なり、記事の税務説明や各FX会社のサービス仕様は本確認では公的資料・各社公式資料と照合していない。具体的な申告や現在の仕様は記事記載の案内先で確認が必要。
 - [Fab meets your AI agent: search and install assets through Unreal MCP](articles/2026-12-15-author-fab-meets-your-ai-agent-search-and-install-assets-through-unreal-mcp.md) — unverified / Unreal MCPはExperimentalと記事に記載されており、仕様変更の可能性がある。機能の説明はEpicの記事によるもので、独立した実機検証はしていない。
 - [Fable 5.2 从建模到 FPS 游戏完整教程](articles/2026-11-11-author-fable-5.2-fps.md) — unverified / 所要時間・費用・出力内容は記事作者の実行報告で、独立した再現確認はしていません。
 - [Fantasia3D: Disentangling Geometry and Appearance for High-quality Text-to-3D Content Creation](articles/2023-03-24-author-fantasia3d-disentangling-geometry-and-appearance-for-high-quality-text-to-3d-con.md) — unverified / unverified。実機での実行や独立した再現確認はしていない。READMEはUbuntu 20.04、PyTorch 1.12.1+cu113を示し、RTX 3090・4090、A100、V100をテスト済みGPUとして挙げる。8 GPU向けの設定を4 GPU以下で使うと、バッチサイズが小さくなり公式結果を再現できない場合があると配布者が説明している。
@@ -11508,6 +11517,7 @@
 - [Muse-Glimmer-1.5-30B CHiPS-Abliterated GGUF](models/model-serving/kujirachan-muse-glimmer-1.5-30b-chips-abliterated-gguf.md) — unverified / 配布者によるとMeta・Unslothの公式リリースではない。CHiPSの適用レシピは非公開。性能・拒否挙動の評価値は配布者の報告であり、独立実測ではない。改変後の安全性や用途別の品質は不明。
 - [Muse-Glimmer-1.5-30B-Betelgeuse-GGUF](models/model-serving/betelgeuse-ai-muse-glimmer-1.5-30b-betelgeuse-gguf.md) — unverified / 利用者が入力・出力に使える自然言語の対応範囲は、確認した配布ページと公式READMEで明示を確認できず不明。実行条件はREADME記載のLinux x86-64 / CUDA SM86向けで、Windowsの検証は未確認。
 - [Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](models/model-serving/ista-daslab-muse-glimmer-1.5-30b-gsq-rco-gguf.md) — unverified / 投稿の「5090に2個ロードできる」「条件探索が2倍の速度」は公式モデルカードで確認できず、このモデルの性質としては掲載しない。投稿の「無検閲化」は指定された配布物が無検閲版であることを示す根拠がなく、公式カードもその変更を説明していない。
+- [Muse-Glimmer-1.5-30B-JA-EN-Abliterated-ExecuTorch](models/model-serving/uep1up-muse-glimmer-1.5-30b-ja-en-abliterated-executorch.md) — unverified / 速度・拒否率・品質の数値は配布者が示した測定結果であり、独立検証は未確認。掲載コマンドはモデルカード記載の手順で、実用・再現性は未確認。
 - [Muse-Glimmer-1.5-30B-NVFP4-OpenUncensored-LoRA](models/model-serving/grumd0-muse-glimmer-1.5-30b-nvfp4-openuncensored-lora.md) — unverified / Hugging Faceのモデルカード本文は直接取得できなかった。rank-1、7.5 MB、編集対象層と効果は転載された作者説明に基づき、直接照合できていない。対応ランタイムの版と具体的な起動条件も未確認。
 - [Muse-Glimmer-1.5-30B-Ora-GGUF](models/model-serving/oracomputing-muse-glimmer-1.5-30b-ora-gguf.md) — unverified / 速度・ベンチマーク・日本語や画像を含む動作確認は配布者およびAbyss作者の報告。こちらで実機再現はしていない。配布者のベンチマークはvLLM上の評価でllama.cppのカーネル性能を評価しておらず、画像入力も未評価と記載。
 - [Muse-Glimmer-1.5-30B-QSA-Indexer](models/model-serving/tamanekokoro-muse-glimmer-1.5-30b-qsa-indexer.md) — unverified / 対象リポジトリのREADME・ファイル一覧を取得できず、QSA-Indexerの内容、Shelfでの利用手順、実行条件、依存関係、対象モデルとの関係は未確認です。Apache-2.0は提供された候補データの値で、対象リポジトリのライセンス表示との照合はできていません。
@@ -12330,6 +12340,7 @@
 - [Bonfire](entries/other/rafaelbarbosatec-bonfire.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [Sakuga VFX](entries/other/finktheartist-sakuga-vfx.md) — unverified / 作者はheadless Chromiumでの確認を報告していますが、Safari・Firefox・実機スマートフォン・スクリーンリーダーでは未確認と記載しています。エフェクト用canvasは最前面に表示され、モーダルやsticky headerに重なる場合があります。
 - [Walk These Ways: Go1 Sim-to-Real Locomotion Starter Kit](entries/other/improbable-ai-walk-these-ways.md) — unverified / APIの測定値ではlicenseがunknown。READMEは再配布コードが元のライセンスを保持すると述べていますが、この入力ではライセンス本文を確認できず、利用条件は未確定です。READMEの実機展開手順は「Place the robot」で途切れており、続きは確認できません。 GitHub APIでライセンスを確認できていません。
+- [PEAR](entries/other/mit-han-lab-pear.md) — unverified / 投稿にあるLIBEROの成功率、未学習ロボットや指示での成功率、他モデルとの比較は、添付READMEでは確認できないため未確認。READMEはRTX 5090をモデルサーバーの対応ハードウェアとして挙げているが、学習をRTX 5090一台で実行できるとは確認できない。
 - [OpenTESArena](entries/other/afritz1-opentesarena.md) — unverified / 公式READMEの記載に基づくナレッジ記事。実用性や手順の再現性は独立確認していない。ゲーム本編のアセットは配布されず、別途入手が必要。
 - [MacTools](entries/other/mactools-app-mactools.md) — unverified / 投稿にある「SwiftUI + AppKitで開発」「数十項目」という記述は、添付READMEでは確認できない。READMEのリポジトリ本文と、そこに記載されたリリース・ダウンロード先の所有者表記も異なる（mactools-app / ggbond268）。対象版との関係は添付情報だけでは確定できない。
 - [3DWorld](entries/other/fegennari-3dworld.md) — unverified / 大容量モデルの一部はリポジトリに含まれず、参照するシーン設定が完全に動作しない場合があります。Linux向けビルドは実験的とされ、追加の調整が必要な場合があります。
@@ -12363,6 +12374,7 @@
 - [youtube-comment-downloader](entries/other/egbertbouman-youtube-comment-downloader.md) — unverified / 一次資料で未確認: 依存関係。
 - [M PLUS Fonts](entries/other/coz-m-mplus_fonts.md) — unverified / 一次資料で未確認: 有効性。
 - [Inochi Creator](entries/other/inochi2d-inochi-creator.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
+- [Castle Game Engine](entries/other/castle-engine-castle-engine.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [TerraForge3D](entries/other/jaysmito101-terraforge3d.md) — unverified / 一次資料で未確認: 依存関係。
 - [Culori](entries/other/danburzo-culori.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [Rive C++ runtime](entries/other/rive-app-rive-runtime.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
