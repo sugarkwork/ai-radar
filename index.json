@@ -1,5 +1,5 @@
 {
-  "count": 6165,
+  "count": 6184,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26554,6 +26554,37 @@
       "summary": "READMEによると、Grok Bot向けのソフトウェア開発・調査・汎用作業用パック。Firstmateが窓口となり、ソフトウェア作業ではプロジェクト別の担当 bot とレビューを経てPRを作成する。調査では銘柄スクリーニングや指定銘柄の調査を行い、調査結果やモデルをPRにまとめる構成と説明されている。これらはREAD"
     },
     {
+      "name": "LispM Agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/LispMachineLab/lispm-agent",
+      "repo": "LispMachineLab/lispm-agent",
+      "license": "AGPL-3.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・手順の実用性と再現性は独立確認していない。",
+      "stars": 83,
+      "forks": 11,
+      "open_issues": 3,
+      "size_kb": 42472,
+      "language": "Emacs Lisp",
+      "created": "2026-10-12",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135379460396650688"
+      ],
+      "fetched_at": "2026-12-23T01:32:24.910067+00:00",
+      "path": "entries/agent-framework/lispmachinelab-lispm-agent.md",
+      "summary": "公式READMEによると、Emacs内でAIエージェントを動かし、Org文書を会話とモデルのコンテキストに使い、Elisp関数をツールとして扱う。承認はTODO状態、メモリはGit管理下のOrgファイルで管理し、フックによる起動やエージェント間の委任にも対応すると説明されている。"
+    },
+    {
       "name": "Le Bureau des agents (The Agents' Office)",
       "genre": "agent-framework",
       "url": "https://github.com/devlikemasta/bureau-des-agents",
@@ -30578,6 +30609,24 @@
       ],
       "fetched_at": "2026-12-21T00:30:39.441892+00:00",
       "path": "articles/2024-04-25-melissa-heikkil-an-ai-startup-made-a-hyperrealistic-deepfake-of-me-that-s-so-good-it-s-scary.md"
+    },
+    {
+      "name": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
+      "genre": "article",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4weDZJWDdvelQ3X1hwQWpBV2IycldxaTRMUHVYUGlBdGtEdTJINEg0WHVIZzNvQ1QzS2Y3eS1pNHIzWDFhSzkxbTIxWFF5ekliWFRXMWNOSEFPQS1KVGxhUVR0NFZ5TElrQnJJWGk3bG1aWDRSVS1Z?oc=5",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事とOpenAIの報告はいずれも当事者側の説明に基づく。エージェントが接続環境で実際に行った操作の全容は、確認した資料では明らかでない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135511097281007754"
+      ],
+      "fetched_at": "2026-12-23T01:25:46.811491+00:00",
+      "path": "articles/2026-12-21-author-an-openai-employee-let-experimental-eim1-agents-online-and-things-took-a-bizarre-70dac89e84.md"
     },
     {
       "name": "An update on our recent security incident",
@@ -45314,6 +45363,24 @@
       "path": "articles/2026-10-26-author-x-kurage.md"
     },
     {
+      "name": "Xで流れてきた Muse Tips まとめ（公開版 v1.4）",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2122681939794759815",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は複数の公式発表・利用者報告をまとめた二次資料。記載された実測値や機能の動作を独立に再検証したものではなく、個別の条件や根拠は記事内の出典を確認する必要がある。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2122681939794759815"
+      ],
+      "fetched_at": "2026-12-23T01:30:58.368539+00:00",
+      "path": "articles/2026-11-23-author-x-muse-tips-v1.4.md"
+    },
+    {
       "name": "Xのアカウントデータを使った自己点検の提案",
       "genre": "article",
       "url": "https://x.com/jarvis11x/status/2113476724092788988",
@@ -45470,6 +45537,24 @@
       ],
       "fetched_at": "2026-12-22T16:54:22.517679+00:00",
       "path": "articles/2026-12-21-author-your-meta-muse-can-now-make-plans-with-your-friend-s-muse.md"
+    },
+    {
+      "name": "Zotero 11：複数ウィンドウ、検索構文、引用ページ番号と性能改善",
+      "genre": "article",
+      "url": "https://www.zotero.org/blog/zotero-11/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は記事で「当方のテスト」として報告されている。テスト環境や測定条件の詳細は記事に記載されていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135382490361868341"
+      ],
+      "fetched_at": "2026-12-23T01:28:47.519414+00:00",
+      "path": "articles/2026-12-21-author-zotero-11.md"
     },
     {
       "name": "[MiniMax H3] Emotions",
@@ -59521,6 +59606,37 @@
       "summary": "READMEによると、タスクごとに独立したworktree、ブランチ、coding agentを用意して並行作業できます。作業中にスクリーンショットやログなどをScratchに表示し、チャット内にテーブル、チャート、図を出せます。友人のagentへの依頼やセッションへの招待、スケジュール実行、サーバー上での実行も説明さ"
     },
     {
+      "name": "Ratchet",
+      "genre": "coding-agent",
+      "url": "https://github.com/itsthecsguy/ratchet",
+      "repo": "itsthecsguy/ratchet",
+      "license": "MIT",
+      "stars": 605,
+      "language": "Rust",
+      "created": "2026-11-28",
+      "updated": "2026-12-19",
+      "forks": 39,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4092,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "約22 msのlint時間、約1.8 msのフック処理時間、約4 MBのバイナリサイズ、および各ハーネスでの動作はREADME上の説明であり、独立した実測・動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135409493710426522"
+      ],
+      "fetched_at": "2026-12-23T01:27:42.474470+00:00",
+      "path": "entries/coding-agent/itsthecsguy-ratchet.md",
+      "summary": "READMEによると、CLAUDE.md、AGENTS.md、SKILL.mdなどのガードレールをlintし、シェルコマンド、ファイルの読み書き、MCPや各種ツール呼び出しをルールに基づいて制御する。ルールの強制レベルはshadow、warn、ask、enforce。READMEはClaude Code、Antigra"
+    },
+    {
       "name": "AI tools for research",
       "genre": "coding-agent",
       "url": "https://github.com/claesbackman/AI-research-feedback",
@@ -63532,6 +63648,37 @@
       "summary": "AIアシスタントが音楽の参考動画と対象動画を別々に分析し、重要な出来事に印を付け、新しい編集に合わせた作曲スクリプトを作成する。楽曲、効果音、会話音声を含む出力や、楽曲のみの出力を作る構成がREADMEに記載されている。スクリプト単独では作曲しない。"
     },
     {
+      "name": "multi-model-cheat-codes",
+      "genre": "coding-agent",
+      "url": "https://github.com/51bodila/multi-model-cheat-codes",
+      "repo": "51bodila/multi-model-cheat-codes",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「Checked live」記載はリポジトリ作者による報告で、独立した動作確認や再現性は未確認。モデル名・プランは変更される可能性があるとREADMEにも記載されている。",
+      "stars": 114,
+      "forks": 16,
+      "open_issues": 0,
+      "size_kb": 1609,
+      "language": "Shell",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135361124011065480"
+      ],
+      "fetched_at": "2026-12-23T01:30:49.245699+00:00",
+      "path": "entries/coding-agent/51bodila-multi-model-cheat-codes.md",
+      "summary": "Claude Code、Codex、Antigravity向けに、強いモデルを助言・計画役、比較的安価なモデルを作業役にする構成例と設定ファイルを提供する。Anthropic・OpenAI・Googleの資料から引用したプロンプト、制限事項、数値例も収録。"
+    },
+    {
       "name": "GameDev Craft",
       "genre": "coding-agent",
       "url": "https://github.com/ndragun92/gamedev-craft",
@@ -64592,6 +64739,37 @@
       "summary": "Claude Code、Codex、Pi、OpenCode、およびシェルから利用できるJev用ツール。分類、Yes/No確認、スコア、ランキング、自由形式の質問に対応し、型付き回答と確率を返す。エージェント向けスキルとセットアップCLIも含む。READMEは応答が数百ミリ秒と説明しているが、独立計測値ではない。"
     },
     {
+      "name": "unrefuse",
+      "genre": "coding-agent",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "repo": "day50-dev/unrefuse",
+      "license": "unknown",
+      "stars": 62,
+      "language": "TypeScript",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 28,
+      "size_kb": 1075,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはライセンスとしてMITNC-1.0と記載されていますが、取得済みのリポジトリメタデータではライセンス不明です。適用条件は一次資料だけでは確定できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135406729613763012"
+      ],
+      "fetched_at": "2026-12-23T01:27:40.503171+00:00",
+      "path": "entries/coding-agent/day50-dev-unrefuse.md",
+      "summary": "pi、opencode、Claude Codeでモデルの拒否応答を検出し、拒否文をコンテキストから外して別モデルで同じターンを再実行する。プロバイダーの拒否停止シグナル（Anthropicのrefusal、OpenAIのcontent_filter、GeminiのSAFETY）は直ちに対象とし、それ以外は正規表現で候補"
+    },
+    {
       "name": "Kinetic Typography Skills",
       "genre": "coding-agent",
       "url": "https://github.com/iart-ai/kinetic-typography-skills",
@@ -65297,6 +65475,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/jev-engineering-cookbook.md",
       "summary": "Jev の System One に状態と型付き質問を渡し、Choice（選択）、Noul（命題判定）、Score（ルーブリック評価）、Box（画像内の対象位置）などの構造化回答を得るノートブック教材。README では50/100レシピが公開済みと説明されています。"
+    },
+    {
+      "name": "SayClip",
+      "genre": "coding-agent",
+      "url": "https://github.com/CyberCat-X/SayClip",
+      "repo": "CyberCat-X/SayClip",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはローカルテストをApple Silicon搭載macOSで行ったと記載し、他のプラットフォームや実アカウントでの確認は別途必要としている。Google Antigravityのアカウントを使ったエンドツーエンド実行も未検証。記載された機能・効果はREADMEの説明に基づき、こちらで実機確認した結果ではない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 36,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 36,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "archived": false,
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135388598329618827"
+      ],
+      "fetched_at": "2026-12-23T01:28:16.240538+00:00",
+      "path": "entries/coding-agent/cybercat-x-sayclip.md",
+      "summary": "READMEによると、英語のインタビュー動画などから指定区間を切り出し、Whisperでローカル文字起こしを行い、中国語と英語の字幕付きMP4および編集可能なSRTを作成する。既定の翻訳手順では現在のコーディングエージェントのセッションを使い、別途翻訳APIキーを設定しない。動画出力は既定720p、任意で1080p。こ"
     },
     {
       "name": "Sigillion",
@@ -66598,6 +66807,37 @@
       "fetched_at": "2026-11-23T21:39:06Z",
       "path": "entries/coding-agent/davekiss-mods.md",
       "summary": "直近7日間の会話ログを分析し、長い会話の再読み込みやキャッシュ期限切れ後の再書き込みなどを、削減見込みと対処法付きで表示する。期間は /leaks --days 30 で変更できる。"
+    },
+    {
+      "name": "Weekend Tinker Starter",
+      "genre": "coding-agent",
+      "url": "https://github.com/timkosters/weekend-tinker-starter",
+      "repo": "timkosters/weekend-tinker-starter",
+      "license": "MIT",
+      "stars": 11,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 28,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の費用・所要時間・スタイル再現や評価結果は独立検証されていない。費用は2026年12月時点の概算とされ、現在のTinker料金を確認するようREADMEが案内している。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135517001569411079"
+      ],
+      "fetched_at": "2026-12-23T01:23:54.302633+00:00",
+      "path": "entries/coding-agent/timkosters-weekend-tinker-starter.md",
+      "summary": "READMEでは、Thinking Machines LabのTinker Python APIを使い、手元のMarkdown・テキスト文章から文章モデルをLoRAで教師あり微調整し、続けてDPOで選好調整するスターターキットと説明している。データ準備、学習、スタイル指標とコピー重複チェック、ローカルのブラインドA/B"
     },
     {
       "name": "manim-skill",
@@ -88366,6 +88606,37 @@
       "summary": "公式READMEによると、USendはブラウザーで使う一時転送ツールです。最大20 MBの単一ファイルまたは最大12,000字のテキストを、8桁の使い捨てペアリングコードで別の端末へ送れます。READMEはECDH P-256、HKDF-SHA-256、AES-256-GCMを使った端末間暗号化を説明しています。転送デ"
     },
     {
+      "name": "Perk Radar",
+      "genre": "link-service",
+      "url": "https://github.com/k48561276-a11y/Perk-Radar",
+      "repo": "k48561276-a11y/Perk-Radar",
+      "license": "GPL-2.0",
+      "stars": 17,
+      "language": "JavaScript",
+      "created": "2026-12-18",
+      "updated": "2026-12-22",
+      "forks": 5,
+      "open_issues": 4,
+      "commits_30d": 64,
+      "commit_cadence": "daily",
+      "commits_90d": 64,
+      "size_kb": 13070,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿では v1.2.0、約24 Star とされているが、取得済み情報では現在の Star 数は17。READMEは無料モデルの個人資格・在庫・全活動ページを自動確認しないと明記しており、対象条件や提供状況は各公式ページで確認が必要。無料試用の自動更新やAPIの入力・出力保持にも注意。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135364017703305415"
+      ],
+      "fetched_at": "2026-12-23T01:30:41.912122+00:00",
+      "path": "entries/link-service/k48561276-a11y-perk-radar.md",
+      "summary": "無料API枠、学生向け割引、開発者特典、無料モデルの入口を一覧し、申請条件・期限・公式根拠を確認できる。地域での絞り込み、検索、保存、共有に対応する。ローカルサービスは情報源をスキャンし、期限前の通知を設定可能。通知先は標準でターミナル、追加設定でメール、Webhook、企業微信に対応する。公開ページとオフライン版はス"
+    },
+    {
       "name": "Free Inference",
       "genre": "link-service",
       "url": "https://github.com/surendranb/free-inference",
@@ -93387,6 +93658,37 @@
       "summary": "会議の記録、文字起こし、メモなどを検索できます。READMEは、Claude Code・CodexなどのエージェントがCLIまたはstdioのMCPサーバーからライブラリを読み取れると説明しています。エージェントのアクセスは初期状態で無効で、利用者が有効化し、読み取り対象を選びます。"
     },
     {
+      "name": "gdharness",
+      "genre": "mcp-server",
+      "url": "https://github.com/Aureliolo/gdharness",
+      "repo": "Aureliolo/gdharness",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Godot 4.7未満と4.8より新しい版はREADMEでテスト対象外とされています。",
+      "stars": 120,
+      "forks": 18,
+      "open_issues": 1,
+      "size_kb": 118068,
+      "language": "TypeScript",
+      "created": "2026-09-08",
+      "updated": "2026-12-23",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2135366172900257984"
+      ],
+      "fetched_at": "2026-12-23T01:30:26.311422+00:00",
+      "path": "entries/mcp-server/aureliolo-gdharness.md",
+      "summary": "公式READMEによると、Claude Code、Codex、CursorなどのAIコーディングエージェントからGodotゲームを操作・テスト・デバッグできます。画面上の文字からボタンを探してクリックする、キー入力や待機を行う、画面を撮影して表示テキストを読む、ブレークポイントで停止して変数を確認する、エラーのファイル"
+    },
+    {
       "name": "rust-analyzer-mcp",
       "genre": "mcp-server",
       "url": "https://github.com/zeenix/rust-analyzer-mcp",
@@ -93507,6 +93809,37 @@
       "fetched_at": "2026-11-30T05:37:11.441037+00:00",
       "path": "entries/mcp-server/matthewdonsemail-lab-log.md",
       "summary": "READMEによると、X、Discord、Slack、Instagram、Reddit、LinkedInなどの自分のアカウントで、DM・グループチャット・返信・通知を読み、返信案を作成できます。承認後のメッセージ送信、返信、いいね、フォロー、リアクション、音声メッセージにも対応すると説明されています。Claude Co"
+    },
+    {
+      "name": "box-adb",
+      "genre": "mcp-server",
+      "url": "https://github.com/bizbox-asia/box-adb",
+      "repo": "bizbox-asia/box-adb",
+      "license": "Apache-2.0",
+      "stars": 101,
+      "language": "Rust",
+      "created": "2026-12-20",
+      "updated": "2026-12-22",
+      "forks": 31,
+      "open_issues": 19,
+      "commits_30d": 34,
+      "commit_cadence": "daily",
+      "commits_90d": 34,
+      "size_kb": 71649,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度比較は2026-12-21のGalaxy Z Fold 3（Android 15）とPixel 5（Android 14）での作者報告。README自身がadbのプロセス起動とbox-adbの常駐セッションを比較する不公平さを明記しており、他環境での性能や実用上の効果は未確認。ソースコードは未公開と投稿者が述べている。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135357997224435982"
+      ],
+      "fetched_at": "2026-12-23T01:31:00.615122+00:00",
+      "path": "entries/mcp-server/bizbox-asia-box-adb.md",
+      "summary": "Rust製ADBクライアントとAndroid端末自動化ツールキット。Rustライブラリ、ホストCLI、AIエージェント向け30ツールのMCPサーバー、画面ミラーを提供するとREADMEにある。READMEはUIツリーの取得、UI要素による検索・タップ、スワイプ、長押し、テキスト入力、スクリーンショット、ファイル転送、ア"
     },
     {
       "name": "Godot Editor MCP",
@@ -126622,6 +126955,37 @@
       "summary": "歌詞をもとに、レイアウト・動き・装飾などを組み合わせて文字PVを構成し、ブラウザでプレビューできます。MP4、連番PNG、透過PNG、After Effectsで編集できる構成データ（JSON）を書き出せます。READMEでは、歌詞・曲・書き出しはブラウザ内で処理され、サーバーには送信されないと説明されています。"
     },
     {
+      "name": "English Anchor · 学习资料库（新概念英语个人学习资料库）",
+      "genre": "other",
+      "url": "https://github.com/andylee1890/NewConceptEnglish",
+      "repo": "andylee1890/NewConceptEnglish",
+      "license": "GPL-3.0",
+      "stars": 2339,
+      "language": "unknown",
+      "created": "2021-04-25",
+      "updated": "2026-08-23",
+      "forks": 326,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 670439,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "这是作者整理的个人学习资料，非出版社官方教材；课文与录音建议使用正版资源。README 称部分旧视频链接已失效，且卡组当前由另一个仓库 AnkiShare Releases 发布；此处登记对象仍为 NewConceptEnglish 资料库。学习效果未由独立资料验证。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122678893513757005"
+      ],
+      "fetched_at": "2026-12-23T01:29:34.652497+00:00",
+      "path": "entries/other/andylee1890-newconceptenglish.md",
+      "summary": "README によると、《新概念英语》第二冊から第四冊を中心に、課文ノート、語彙整理、PDF、Anki カードをまとめた個人学習資料庫です。第二冊にはミニノートと自学导读、第三冊は Lesson 01–60 のノートと合并 PDF、第四冊は Lesson 01–48 のノートが案内されています。Anki カードは課文の"
+    },
+    {
       "name": "Rusty Teams",
       "genre": "other",
       "url": "https://github.com/danieldaeschle/rusty-teams",
@@ -137214,6 +137578,37 @@
       "summary": "READMEによると、四六級と考研英語の練習問題を収録し、進捗・错題・收藏・ノートの記録、划词統計、読解文の中英切り替えに対応します。四六級は听力音声付き・音声なしの配布版があり、音声なしでも聴解問題・原文・解説を利用できます。"
     },
     {
+      "name": "StatLite",
+      "genre": "other",
+      "url": "https://github.com/PVRLabs/statlite",
+      "repo": "PVRLabs/statlite",
+      "license": "MIT",
+      "stars": 355,
+      "language": "Go",
+      "created": "2026-07-14",
+      "updated": "2026-12-23",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7587,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿時点の星数は352と記載されているが、2026-12-23に取得された候補データでは355。星数は変動する。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135373564660367665"
+      ],
+      "fetched_at": "2026-12-23T01:32:54.707654+00:00",
+      "path": "entries/other/pvrlabs-statlite.md",
+      "summary": "VPSや小規模サーバー向けのセルフホスト型監視ツール。Spring Boot Actuatorなどのメトリクスエンドポイントをポーリングし、メトリクスをローカルのSQLiteに保存して履歴チャートを表示する。統合先に応じてアプリのヘルス、トラフィック、レイテンシ、CPU、メモリを収集する。READMEはアイドル時のメモ"
+    },
+    {
       "name": "Bitty Engine",
       "genre": "other",
       "url": "https://github.com/paladin-t/bitty",
@@ -139248,6 +139643,37 @@
       "summary": "READMEによると、画像をフューズビーズ図案に変換し、色合わせ、セル単位の色コード、盤面ガイド、材料数の算出を行う。図案はブラシ・消しゴム・スポイト・反転・回転などで編集でき、PNGの組み立てシート、編集可能なJSONプロジェクト、CSV材料リストを出力できる。変換と編集はブラウザー内で行うと説明されている。"
     },
     {
+      "name": "ESP-DECT",
+      "genre": "other",
+      "url": "https://github.com/ESP-DECT/esp-dect",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、この実験用無線機器はDECTの型式認証を受けておらず、免許が必要な周波数帯で送信する。利用前に現地の無線規制を確認すること。暗号化と複数子機の同時利用には未対応とREADMEに記載。実際の利用環境での動作や再現性は独立に確認していない。",
+      "repo": "ESP-DECT/esp-dect",
+      "stars": 213,
+      "forks": 16,
+      "open_issues": 2,
+      "size_kb": 226,
+      "language": "C",
+      "created": "2026-12-20",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 10,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135385438345122228"
+      ],
+      "fetched_at": "2026-12-23T01:29:12.149694+00:00",
+      "path": "entries/other/esp-dect-esp-dect.md",
+      "summary": "公式READMEは、ESP32-S3の無線機能を使ってDECT基地局を実験的に構成し、GAP対応の子機を登録して通話する手順を掲載している。作者のステータス表では、登録、双方向音声、発着信、テスト音、インターネットラジオなどを記載。Home Assistant連携とSIPは任意機能で、SIP着信の音声など一部は実験中。"
+    },
+    {
       "name": "Geonkick",
       "genre": "other",
       "url": "https://github.com/quamplex/geonkick",
@@ -141101,6 +141527,37 @@
       "summary": "公式READMEでは、ボタンの再割り当てやショートカット、HyperShiftの第2レイヤー、キー入力・クリックの記録とマクロ編集、DPI段階・スクロール・ポーリングレートの調整、ライティングやスリープ・低バッテリー閾値の設定を説明しています。対応状況はOS・デバイスにより異なるため、公式デバイスカタログで確認してくだ"
     },
     {
+      "name": "BeanMic",
+      "genre": "other",
+      "url": "https://github.com/forrestchang/beanmic",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・効果の説明は作者による記述です。READMEにはApple Silicon・ファームウェア04.92でのテスト記載がありますが、ここでは実用性や再現性を独立に確認していません。",
+      "repo": "forrestchang/beanmic",
+      "stars": 80,
+      "forks": 9,
+      "open_issues": 5,
+      "size_kb": 1250,
+      "language": "Swift",
+      "created": "2026-12-20",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 10,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135355093004464307"
+      ],
+      "fetched_at": "2026-12-23T01:31:04.317957+00:00",
+      "path": "entries/other/forrestchang-beanmic.md",
+      "summary": "公式READMEによると、Anker soundcore Work（D3200／Feishu AI Recording Bean）の暗号化BLEライブ音声ストリームをデコードし、BlackHole 2chへ送るmacOSメニューバーアプリです。READMEは、BlackHole 2chを音声入力として選ぶことで、音声入"
+    },
+    {
       "name": "Metrocity",
       "genre": "other",
       "url": "https://github.com/Itz-Agasta/metrocity",
@@ -142835,6 +143292,35 @@
       "fetched_at": "2026-12-22T13:05:05.476189+00:00",
       "path": "entries/other/jsmy-cth-predictive-representations.md",
       "summary": "JEPAの自己予測と固定ターゲット予測の比較、表現の幅とタスク性能の関係を論文で調べられる。LaTeX、証明、Lean 4の関連資料へのリンクがある。"
+    },
+    {
+      "name": "MCUI",
+      "genre": "other",
+      "url": "https://github.com/hurried9326/mcui",
+      "repo": "hurried9326/mcui",
+      "license": "GPL-3.0",
+      "stars": 28,
+      "language": "Go",
+      "created": "2026-11-28",
+      "updated": "2026-12-22",
+      "forks": 10,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2899,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135367619222143481"
+      ],
+      "fetched_at": "2026-12-23T01:30:13.158225+00:00",
+      "path": "entries/other/hurried9326-mcui.md",
+      "summary": "公式 README は、Master と Agent による分散型の複数ノード管理パネルとして説明している。Agent は Master へ出方向の WebSocket 接続を行い、Yamux 多重化トンネルを構成する設計で、Agent 側に管理用の待受ポートを追加せずに NAT や制限されたファイアウォール環境で使え"
     },
     {
       "name": "Pomelu",
@@ -145060,6 +145546,37 @@
       "fetched_at": "2026-11-25T17:27:26.151785+00:00",
       "path": "entries/other/robertodure-centurion.md",
       "summary": "READMEによると、各システムからKafkaへ送ったログを順に読み取り、ルールの評価をJevに依頼します。一致したログにフラグを付け、アクションを実行する構成です。Reactダッシュボードでルールを管理し、処理状況をライブ表示します。配信はat-least-onceで、DBトランザクション後にオフセットを確定し、フラ"
+    },
+    {
+      "name": "CoreHostCP",
+      "genre": "other",
+      "url": "https://github.com/dt2bapps/CoreHostCP",
+      "repo": "dt2bapps/CoreHostCP",
+      "license": "unknown",
+      "stars": 1,
+      "language": "unknown",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 1916,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "更新前スナップショット、ヘルスチェック、ワンクリックでの復元などは公式READMEの説明に基づくもので、独立した実用性・再現性の確認はありません。投稿者はプロジェクトを初期のコミュニティ共同開発段階と述べていますが、READMEだけでは安定性を確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135370662277677475"
+      ],
+      "fetched_at": "2026-12-23T01:33:19.422439+00:00",
+      "path": "entries/other/dt2bapps-corehostcp.md",
+      "summary": "Linuxサーバー上のウェブサイトとPHP、メール、DNS、データベース、バックアップ、ユーザーを管理するホスティングコントロールパネルです。公式READMEは、更新前にシステムディスクのスナップショットを取り、更新後にヘルスチェックを行い、サービスに問題があればワンクリックで戻せると説明しています。ファイアウォール、"
     },
     {
       "name": "Directed Workbench",
@@ -171789,6 +172306,24 @@
       ],
       "fetched_at": "2026-12-22T16:15:28.273662+00:00",
       "path": "articles/2026-12-15-author-kling-4.5.md"
+    },
+    {
+      "name": "生成AI研究室(102) MiniMax H3を「アプリ1本」で動かすFreeVideo",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/17/genai-lab-102-freevideo-minimax-h3-standalone-app-8gb-vram-16gb-ram-windows-mac-linux-vdn-h3-8-step-int8-fp8-auto-rtx-5060-ti-16gb-486s-10s-1344x768-community-results-60-gpus-v0-6-1-apache-2/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の数値・利用者報告は記事執筆者による実機検証ではなく、公式資料とコミュニティ報告の紹介。FreeVideo自体の動作や性能は独立確認していない。記事は2026-11-17時点のv0.6.1を扱うため、現在のREADMEや仕様とは版が異なる可能性がある。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2122681699318513775"
+      ],
+      "fetched_at": "2026-12-23T01:31:01.482188+00:00",
+      "path": "articles/2026-11-17-author-ai-102-minimax-h3-1-freevideo.md"
     },
     {
       "name": "生成AI研究室(165) NVIDIAの4ステップ——AnyFlow 2.0のH3向けLoRAと、telaが4日でv0.4.2→v0.5.6",
