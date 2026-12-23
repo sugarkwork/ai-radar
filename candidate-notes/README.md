@@ -300,6 +300,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: themianoo の投稿](https://x.com/themianoo/status/2135167620114731380)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2135725202172469592)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2135450765812752518)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2135371479088795907)
@@ -1252,6 +1254,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: matinzha の投稿](https://x.com/matinzha/status/2135548426070966576)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: masahirochaen の投稿](https://x.com/masahirochaen/status/2135723365717651612)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: masahirochaen の投稿](https://x.com/masahirochaen/status/2135549395680784734)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -3988,6 +3992,8 @@
   - GitHub APIで元のリポジトリを確認できませんでした。
 - [X: EinsiaAI の投稿](https://x.com/EinsiaAI/status/2135382351488364830)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: EianLu の投稿](https://x.com/EianLu/status/2135726945820373196)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: EianLu の投稿](https://x.com/EianLu/status/2133965181692903877)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: EdrinValecrest の投稿](https://x.com/EdrinValecrest/status/2122894441119633428)
