@@ -1,5 +1,5 @@
 {
-  "count": 6406,
+  "count": 6413,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9884,6 +9884,37 @@
       "summary": "架空の27関節骨格の歩き・小走り・歩きと小走りの切り替えをBVHとして生成し、接地や膝角度などのCSVも出力します。READMEの例ではBlenderにBVHを読み込み、骨格の動きをプレビューできます。作者は医療用の歩行解析には使えないと明記しています。足裏の圧力、靴の変形、水平滑り、筋力などは計算対象外です。"
     },
     {
+      "name": "GenDoP",
+      "genre": "3d-motion",
+      "url": "https://github.com/3DTopia/GenDoP",
+      "repo": "3DTopia/GenDoP",
+      "license": "Apache-2.0",
+      "stars": 130,
+      "forks": 8,
+      "open_issues": 2,
+      "size_kb": 42334,
+      "language": "Python",
+      "created": "2025-04-07",
+      "updated": "2025-12-31",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135495609155301524"
+      ],
+      "fetched_at": "2026-12-23T06:52:29.827816+00:00",
+      "path": "entries/3d-motion/3dtopia-gendop.md",
+      "summary": "公式READMEは、テキスト条件からカメラ軌道を生成する推論例を、motion条件とdirectorial条件に分けて掲載しています。また、テキスト・画像・深度を条件にするRGB-D推論例と、生成された軌道の可視化手順も説明しています。"
+    },
+    {
       "name": "Jiggle Physics",
       "genre": "3d-motion",
       "url": "https://github.com/naelstrof/blender-jiggle-physics",
@@ -12986,6 +13017,37 @@
       "fetched_at": "2026-12-22T08:35:29.224916+00:00",
       "path": "entries/3d-motion/dominonotesexpert-hd2d-nano-banana-3-pipeline.md",
       "summary": "READMEによると、2Dコンセプト画像からGodot 4用シーンとオフライン再生可能なWebGL2プレビューを生成するパイプラインです。深度・法線・背景プレート画像を追加すると、建物ごとのパララックスや法線を使ったライティングを有効にできると作者は説明しています。性能や画質の独立検証はありません。"
+    },
+    {
+      "name": "AssetForge",
+      "genre": "3d-motion",
+      "url": "https://github.com/InFaNsO/AssetForge",
+      "repo": "InFaNsO/AssetForge",
+      "license": "MIT",
+      "stars": 7,
+      "language": "Python",
+      "created": "2026-05-31",
+      "updated": "2026-10-10",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 5842,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135465145442980091"
+      ],
+      "fetched_at": "2026-12-23T06:52:29.842311+00:00",
+      "path": "entries/3d-motion/infanso-assetforge.md",
+      "summary": "READMEによると、画像・テキスト・既存メッシュを入力として、コンセプト、ブロックアウト、生成、リトポロジー、UV展開、ベイク、テクスチャ、リギング、アニメーション、LOD、コリジョン、エクスポート、検証の13段階を扱うBlenderアドオン。各段階は独立しており、必要な箇所から開始・終了できる。生成にはCopilo"
     },
     {
       "name": "Emotes",
@@ -48155,6 +48217,24 @@
       "path": "articles/2026-12-21-author-mackerel-agent-linux-jvnvu-96673373.md"
     },
     {
+      "name": "mise + gh skill で、dotfiles から Agent Skills を管理する",
+      "genre": "article",
+      "url": "https://zenn.dev/dress_code/articles/30bd78e1a67f87",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と22件から21件への減少、途中失敗時に配置先が保たれたという結果は著者の報告であり、独立した再現確認はしていない。記事はgh 2.104.0およびmise v2026.7.4以降を前提とし、gh skillはGitHub CLI公式マニュアルでもpreview・仕様変更の可能性ありとされる。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/__su888/status/2122812775651000521"
+      ],
+      "fetched_at": "2026-12-23T06:55:23.729863+00:00",
+      "path": "articles/2026-11-17-author-mise-gh-skill-dotfiles-agent-skills.md"
+    },
+    {
       "name": "pi-H3: Video Generation in 2–4 Steps Without a VAE Decoder",
       "genre": "article",
       "url": "https://hanshengchen.com/blog/pi-h3/",
@@ -72317,6 +72397,37 @@
       "summary": "日本語・英語を主対象とするテキスト生成・推論モデル。モデルカードにはTransformersでのロード例、vLLMとSGLangでのサーバー起動例、OpenAI互換形式のツール呼び出し例が掲載されている。配布者は研究・評価・ファインチューニング実験向けと説明している。画像・動画入力には対応しない。"
     },
     {
+      "name": "gpuq",
+      "genre": "coding-agent",
+      "url": "https://github.com/BenDLH/gpuq",
+      "repo": "BenDLH/gpuq",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 473,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135579403723677832"
+      ],
+      "fetched_at": "2026-12-23T06:58:35.449034+00:00",
+      "path": "entries/coding-agent/bendlh-gpuq.md",
+      "summary": "READMEの説明では、gpuqはWindows PCのNVIDIA GPUジョブを一列に管理し、GPUが空くまで待たせてからジョブを開始します。手動で起動したComfyUIやゲーム、スクリプトによるGPU使用も検知して待機するとしています。キューの確認、ジョブの追加・待機・ログ閲覧などをCLIから行い、ブラウザーUI"
+    },
+    {
       "name": "grok-x",
       "genre": "coding-agent",
       "url": "https://github.com/stat-guy/grok-x",
@@ -86667,6 +86778,30 @@
       "fetched_at": "2026-12-15T08:13:41Z",
       "path": "models/image-gen/0ppxnhximxr-snapref-v2a.md",
       "summary": "公式モデルカードは、Animaにキャラクター画像を参照させ、別の場面を生成する用途を説明している。Character & Styleモードでは参照画像から外見と画風を引き継ぎ、Characterモードではキャラクターを参照から得て画風をプロンプトで指定する。複数の同一キャラクター画像や画像ごとの重みも扱える。カード掲載"
+    },
+    {
+      "name": "SnapRef-Moss-v4",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-v4",
+      "model": "0ppxnhximxr/SnapRef-Moss-v4",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 33,
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135510997423337854"
+      ],
+      "fetched_at": "2026-12-23T06:49:47.183740+00:00",
+      "path": "models/image-gen/0ppxnhximxr-snapref-moss-v4.md",
+      "summary": "作者のモデルカードでは、MOSS-Image Base向けの参照画像アダプターとして、同一キャラクターの複数ビュー、複数キャラクター、キャラクター参照と画風参照の併用、画風参照を扱うと説明されている。4モードはSnapRef Mossノードで利用する。これは作者の説明であり、独立した性能評価ではない。"
     },
     {
       "name": "Stable Diffusion WebUI Forge - Neo",
@@ -107681,6 +107816,30 @@
       "summary": "DeepSeek-V4.1-Flash-1214のGGUF量子化モデルを配布。モデルカードにはUD-IQ1_M（約250 GB）を含む複数の量子化版が掲載されている。"
     },
     {
+      "name": "DeepSeek-V4.1-Flash-1214 · GSQ-RCO GGUFs",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "model": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "license": "mit",
+      "downloads": 0,
+      "likes": 71,
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードには言語対応の明記がなく、対応言語は不明。Strata利用時は単一GPU・VRAM 12 GBで動作すると記載されているが、llama.cpp単体での必要メモリ量やハードウェア別の実用性は確認できない。記載されたベンチマーク結果は配布者による評価で、EngramをBF16にした条件で実施され、同梱IQ4_NL版では再測定されていない。",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135584690224427265"
+      ],
+      "fetched_at": "2026-12-23T06:50:44Z",
+      "path": "models/model-serving/ista-daslab-deepseek-v4.1-flash-1214-gsq-rco-gguf.md",
+      "summary": "DeepSeek-V4.1-Flash-1214のGGUF量子化モデルを配布。公式モデルカードではIQ1_S（1.50 bpw）、IQ1_M（1.75 bpw）、IQ2_XXS（2.00 bpw）の3種類が案内されている。各テンソルに異なる量子化形式を割り当てる構成で、画像入力用のvision projectorも別フ"
+    },
+    {
       "name": "DeepSeek-V4.1-Flash-1214-Obliterated",
       "genre": "model-serving",
       "url": "https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
@@ -122932,6 +123091,37 @@
       "fetched_at": "2026-12-20T21:54:28.439652+00:00",
       "path": "entries/other/jev-chat-jev-chat-jarvis.md",
       "summary": "作者によると、会話から相手の意図やリスクを判断し、返信候補を生成・評価して順位付けする。選択した候補を入力欄に反映し、送信は利用者が行う。対象リポジトリにはAndroidの英語版と中国語版が含まれる。"
+    },
+    {
+      "name": "AlphaPose",
+      "genre": "other",
+      "url": "https://github.com/MVIG-SJTU/AlphaPose",
+      "repo": "MVIG-SJTU/AlphaPose",
+      "license": "unknown",
+      "stars": 8644,
+      "language": "Python",
+      "created": "2018-01-17",
+      "updated": "2024-05-13",
+      "forks": 2012,
+      "open_issues": 304,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 121674,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得済み情報でunknown。READMEには依存関係の具体的な一覧がなく、実行条件の詳細はINSTALL.md等の確認が必要。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135510700839813228"
+      ],
+      "fetched_at": "2026-12-23T06:49:59.226713+00:00",
+      "path": "entries/other/mvig-sjtu-alphapose.md",
+      "summary": "公式READMEによると、AlphaPoseは動画内の複数人の姿勢を推定し、Pose Flowでフレーム間の人物姿勢を対応付ける。モデルには身体キーポイントのほか、全身構成の顔・手・足のキーポイントがあると説明されている。README掲載の精度値はプロジェクト側の報告であり、ここでは独立検証済みの結果として扱わない。"
     },
     {
       "name": "Standard Open SO-100 & SO-101 Arms",
