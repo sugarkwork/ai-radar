@@ -1,5 +1,5 @@
 {
-  "count": 6339,
+  "count": 6353,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8809,6 +8809,37 @@
       "fetched_at": "2026-12-21T08:09:37.696936+00:00",
       "path": "entries/3d-motion/kevintngo-handcraft.md",
       "summary": "左右それぞれに適用できる64種類の手のモーションを60 fpsで収録。ブラウザデモで操作を確認し、Full interactionから参照用の両手を含むGLBを書き出せる。指のトラックと任意の手首レイヤーを既存キャラクターに利用できるとREADMEは説明している。"
+    },
+    {
+      "name": "AC9 Cloth Sim",
+      "genre": "3d-motion",
+      "url": "https://github.com/openfashion-labs/ac9_cloth_sim",
+      "repo": "openfashion-labs/ac9_cloth_sim",
+      "license": "unknown",
+      "stars": 249,
+      "language": "Python",
+      "created": "2026-10-26",
+      "updated": "2026-12-22",
+      "forks": 33,
+      "open_issues": 5,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 25,
+      "size_kb": 44468,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "α版のため機能や操作が変わる可能性があり、保存した.blendファイルを次のバージョンで開けない場合があります。README記載の条件はWindows 64ビット、Blender 5.2（5.2.3以降推奨）、NVIDIA GeForce RTX 20・30・40・50シリーズです。詳細な対応条件とGPUの確認範囲はREADMEから確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135488048976761101"
+      ],
+      "fetched_at": "2026-12-23T04:45:52.786061+00:00",
+      "path": "entries/3d-motion/openfashion-labs-ac9_cloth_sim.md",
+      "summary": "Blender内で2Dの型紙と3Dの服を行き来しながら服を作成できます。型紙を描いて縫い合わせ、アバターに着せ、物理シミュレーションでシルエットやドレープを確認できます。既存の型紙（BOM.xml・DXF）やUVシーム付きメッシュから開始できます。"
     },
     {
       "name": "BLIP-3D",
@@ -22853,6 +22884,37 @@
       "summary": "ROSAはROS 1およびROS 2システムに自然言語で問い合わせるためのAIアシスタントです。READMEの例では、publisherはあるがsubscriberがないトピックの一覧を問い合わせています。LangChainフレームワーク上に構築されています。"
     },
     {
+      "name": "Alook",
+      "genre": "agent-framework",
+      "url": "https://github.com/alookai/alook",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が紹介するAnthropicの5要素アーキテクチャとAlookの機能対応は未確認。READMEに記載のない機能をAlookの機能として扱わない。",
+      "repo": "alookai/alook",
+      "stars": 1690,
+      "forks": 243,
+      "open_issues": 91,
+      "size_kb": 219635,
+      "language": "TypeScript",
+      "created": "2026-04-03",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2122757182491902201"
+      ],
+      "fetched_at": "2026-12-23T04:42:47.117708+00:00",
+      "path": "entries/agent-framework/alookai-alook.md",
+      "summary": "人とAIエージェントが同じルームで会話・作業できるようにし、ローカルのコーディングエージェントを接続する。READMEでは、エージェントに固有のID、ハンドル、受信箱、ルーム参加を持たせると説明している。対応ランタイムとしてClaude Code、Codex、Cursor、OpenCode、Pi、Grok、Antigr"
+    },
+    {
       "name": "叠号（Multi-Agent Account Manager）",
       "genre": "agent-framework",
       "url": "https://github.com/ldjx7/multi-agent-account-manager",
@@ -31328,6 +31390,24 @@
       ],
       "fetched_at": "2026-12-23T01:25:46.811491+00:00",
       "path": "articles/2026-12-21-author-an-openai-employee-let-experimental-eim1-agents-online-and-things-took-a-bizarre-70dac89e84.md"
+    },
+    {
+      "name": "An update on OpenAI’s approach to safety cases",
+      "genre": "article",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "運用実績や効果はOpenAIによる自己報告であり、独立検証は確認できていない。公開された安全ケースは機微情報が削除されているため、根拠資料の全容や再現性は確認できない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2135544676644262344"
+      ],
+      "fetched_at": "2026-12-23T04:38:21.361923+00:00",
+      "path": "articles/2026-12-22-author-an-update-on-openai-s-approach-to-safety-cases.md"
     },
     {
       "name": "An update on our recent security incident",
@@ -41728,6 +41808,24 @@
       "path": "articles/2026-12-21-author-openai-s-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own.md"
     },
     {
+      "name": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+      "genre": "article",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値、脆弱性の発見例、実機でのパッチ検証はOpenAIの発表に基づく報告で、独立した再現・実測は確認していない。記事はニュース解説であり、再現可能な一連の操作手順や対象機器の詳細は掲載していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2135556017324966177"
+      ],
+      "fetched_at": "2026-12-23T04:34:39.667592+00:00",
+      "path": "articles/2026-12-22-author-openai-s-gpt-6.2-cyber-finds-and-fixes-vulnerabilities-without-source-code.md"
+    },
+    {
       "name": "OpenAI、未公開AIモデルを一部顧客に提供するVoyager計画を報道",
       "genre": "article",
       "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
@@ -45059,6 +45157,24 @@
       "path": "articles/2023-03-03-author-the-inside-story-of-how-chatgpt-was-built-from-the-people-who-made-it.md"
     },
     {
+      "name": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "genre": "article",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "50.9%対46.8%およびタスクあたり約70%低コストという比較はOpenAIによる内部評価の報告。記事は56件の投資銀行タスクを使ったことを説明するが、タスク一覧や詳細な採点・費用計測条件は示していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2135571352501547041"
+      ],
+      "fetched_at": "2026-12-23T04:46:00.233527+00:00",
+      "path": "articles/2026-12-22-author-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6.3-astra.md"
+    },
+    {
       "name": "The next chapter of Redis Iris: what agents need to work in the real world",
       "genre": "article",
       "url": "https://redis.io/blog/the-next-chapter-of-redis-iris-what-agents-need-to-work-in-the-real-world/",
@@ -45679,6 +45795,24 @@
       ],
       "fetched_at": "2026-12-22T17:51:34+00:00",
       "path": "articles/2026-11-17-author-us-breaks-silence-on-megaspeed-probe-began-in-2024-nvidia-cut-it-off-in-june-202.md"
+    },
+    {
+      "name": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "genre": "article",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Nvidia CEOやMegaspeedをめぐる個人的関係・情報機関との関係など、記事中の疑惑や経緯は、この確認では一次資料による独立確認をしていない。記事の報道内容として扱い、確定事実とは区別する。法案は確認した下院記録上、可決後に大統領へ送付される段階。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tetumemo/status/2135548462301335851"
+      ],
+      "fetched_at": "2026-12-23T04:34:49.948838+00:00",
+      "path": "articles/2026-12-21-author-us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal.md"
     },
     {
       "name": "US Senate passes chip export controls amid Nvidia scandal",
@@ -83316,6 +83450,37 @@
       "summary": "Pixel Art Lighter v3.5.22から適応したXprite向け法線マップエンジン。npm @xprite/lighterの配布につながる。"
     },
     {
+      "name": "ComfyUI-Stagehand",
+      "genre": "image-gen",
+      "url": "https://github.com/Asaghon/ComfyUI-Stagehand",
+      "repo": "Asaghon/ComfyUI-Stagehand",
+      "stars": 32,
+      "forks": 4,
+      "open_issues": 1,
+      "size_kb": 1477,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 10,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135405003586298089"
+      ],
+      "fetched_at": "2026-12-23T04:47:17.327416+00:00",
+      "path": "entries/image-gen/asaghon-comfyui-stagehand.md",
+      "summary": "ComfyUI用ノード。キャンバス上で人物ごとに領域を描き、シーン全体の説明と領域ごとの説明・LoRAを設定する。自動セグメンテーションを追加すると、生成途中で人物を検出して身体形状のマスクを作る。無効時は描いたボックスがマスクになる。READMEではMOSS-Image向けとして開発され、Krea 2向けの適応版もあ"
+    },
+    {
       "name": "vlm-judged-pen-trace",
       "genre": "image-gen",
       "url": "https://github.com/nekomimianko/vlm-judged-pen-trace",
@@ -83438,6 +83603,35 @@
       "summary": "ComfyUIでKrea 2 Identity Editを使う際、画像全体で初期ステップを実行し、モデルの予測と元画像の差から編集領域を検出して、その領域のクロップ上で残りのステップを実行するノードです。作者の説明では、クロップを元画像へ貼り戻し、編集領域外は元画像のまま保つ設計です。領域が検出されない場合や、領域が設"
     },
     {
+      "name": "pixel-cat",
+      "genre": "image-gen",
+      "url": "https://github.com/pyros-projects/pixel-cat",
+      "repo": "pyros-projects/pixel-cat",
+      "license": "MIT",
+      "stars": 20,
+      "language": "Python",
+      "created": "2026-11-20",
+      "updated": "2026-11-21",
+      "forks": 2,
+      "open_issues": 32,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 68,
+      "size_kb": 106601,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2135435203552174499"
+      ],
+      "fetched_at": "2026-12-23T04:46:33.138156+00:00",
+      "path": "entries/image-gen/pyros-projects-pixel-cat.md",
+      "summary": "画像、GIF、動画、スプライトシートをピクセルアートへ変換できます。READMEには推奨・グリッド・忠実変換などのモード、名前付きパレットや独自色の指定、PNG・GIF・MP4・WebMへの出力が記載されています。ローカルのスタジオで描画・アニメーション編集もできます。"
+    },
+    {
       "name": "fishgen",
       "genre": "image-gen",
       "url": "https://github.com/JacobKulberg/fish-gen",
@@ -83546,6 +83740,37 @@
       "summary": "READMEの説明では、Krea 2の編集を連鎖させる際に編集対象外の部分を元画像に保つsource hold、編集可能範囲を指定するedit mask、マスクの拡張・縮小や境界のぼかし、outpaintingに対応します。編集結果のlatentを次の編集のsourceに渡す手順も説明されています。これらはREADME"
     },
     {
+      "name": "GridLock",
+      "genre": "image-gen",
+      "url": "https://github.com/rt030627-rgb/gridlock-",
+      "repo": "rt030627-rgb/gridlock-",
+      "license": "MIT",
+      "stars": 11,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-23",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 71,
+      "commit_cadence": "daily",
+      "commits_90d": 71,
+      "size_kb": 10316,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・手順の実用性と再現性は独立に確認していない。Windows配布物は署名なしとREADMEに記載されている。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135450308104880174"
+      ],
+      "fetched_at": "2026-12-23T04:46:10.297049+00:00",
+      "path": "entries/image-gen/rt030627-rgb-gridlock.md",
+      "summary": "READMEによると、画像からグリッドを復元してピクセルアートを正規化し、Indexed PNGやGPLパレット、スプライトシートを出力できる。READMEはAseprite用フレームデータ付きのスプライトシート出力にも言及している。"
+    },
+    {
       "name": "WhiteBox Live2D",
       "genre": "image-gen",
       "url": "https://github.com/whiteboxlab/whitebox-live2d",
@@ -83606,6 +83831,37 @@
       "fetched_at": "2026-12-02T15:42:21.377197+00:00",
       "path": "entries/image-gen/yebisu0529-ship-it-comfyui-ben3.md",
       "summary": "BEN3チェックポイントを読み込み、画像バッチや動画フレーム列の背景除去を行うComfyUIカスタムノードです。出力は透過RGBA、または黒・白・緑・指定色を合成したRGBから選べ、MASKも出力します。精度はauto/fp16/bf16/fp32、推論解像度は256〜2048、バッチサイズは1〜64に設定できます。"
+    },
+    {
+      "name": "comfy-sprite-lab",
+      "genre": "image-gen",
+      "url": "https://github.com/themessie/comfy-sprite-lab",
+      "repo": "themessie/comfy-sprite-lab",
+      "license": "unknown",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-11-01",
+      "updated": "2026-11-17",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 9079,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリ自体のライセンスは確認できていない。READMEはWanルートのモデルをApache-2.0と記載し、H3ルートについては特定地域で出力を表示できないライセンス制限を説明している。利用時は各モデルのライセンスを確認すること。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135540902068388100"
+      ],
+      "fetched_at": "2026-12-23T04:35:33.312173+00:00",
+      "path": "entries/image-gen/themessie-comfy-sprite-lab.md",
+      "summary": "キャラクターデザインから、48×64ピクセル・4方向のRPG歩行スプライトシートを作るComfyUIパイプライン。READMEによるとWanルートではQwen-Image 2.1で立ち絵を用意し、Wan 2.2で方向ごとの歩行クリップを生成した後、縮小・シート処理・クリーンアップを行う。PNGシートに加え、任意工程でA"
     },
     {
       "name": "Zuanfilm Emulsion",
@@ -88130,6 +88386,37 @@
       "fetched_at": "2026-12-11T10:45:17.212917+00:00",
       "path": "entries/link-asset/cycraft-pepicons.md",
       "summary": "公式READMEによると、80年代に着想を得た約500種（増加中）のアイコンを提供し、各アイコンに「Pop!」と「Print」の2種類のバリエーションがあります。TypeScript・SVG向けの「pepicons」パッケージと、Vue 3向けの「@pepicons/vue」パッケージが案内されています。"
+    },
+    {
+      "name": "pixel-ai-chan",
+      "genre": "link-asset",
+      "url": "https://github.com/yiqiangchen2026/pixel-ai-chan",
+      "repo": "yiqiangchen2026/pixel-ai-chan",
+      "license": "unknown",
+      "stars": 49,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 1847,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The README identifies distinct licenses for character assets (CC BY-NC-SA 4.0), tools/viewer/docs (MIT), and mannequins (CC0 1.0); review the relevant license and attribution terms for each item. The repository license field is unknown in the supplied measurements. GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135555993710768255"
+      ],
+      "fetched_at": "2026-12-23T04:37:46.845735+00:00",
+      "path": "entries/link-asset/yiqiangchen2026-pixel-ai-chan.md",
+      "summary": "READMEでは、64×64 pxのピクセルキャラクター素材と、256×128 px（4列×2行）の左右向きSprite Sheetを提供すると説明しています。掲載済みのGemini娘にはWalk/Idleの素材とプレビューがあります。ローカルプレビューアーでは、キャラクター・動作・方向・拡大率・背景を切り替えられ、ペ"
     },
     {
       "name": "Pixel Flags",
@@ -146090,6 +146377,37 @@
       "summary": "レイヤー・フレームを使った2Dスプライトの作成とアニメーション編集に対応。リアルタイムプレビュー、オニオンスキン、フレームタグ、フレームごとの表示時間を備える。安定化ペン、カスタムブラシ、対称描画、シームレスなパターンやテクスチャ向けのタイリング機能もある。Aseprite形式の読み書きに対応するが、新しいAsepri"
     },
     {
+      "name": "BrickBuilder AI",
+      "genre": "other",
+      "url": "https://github.com/for-real-labs/brickbuilder-ai",
+      "repo": "for-real-labs/brickbuilder-ai",
+      "license": "MIT",
+      "stars": 46,
+      "language": "Python",
+      "created": "2026-06-17",
+      "updated": "2026-12-23",
+      "forks": 12,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 340102,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135526046833463707"
+      ],
+      "fetched_at": "2026-12-23T04:36:09.757275+00:00",
+      "path": "entries/other/for-real-labs-brickbuilder-ai.md",
+      "summary": "テキストや画像のプロンプトからLEGOモデルを生成し、組み立てをチェックする。3Dプレビュー、組み立て説明書、パーツ一覧、ダウンロード可能なLDrawファイルを提供し、生成後のモデル変更も依頼できる。"
+    },
+    {
       "name": "Pokémon Survivors",
       "genre": "other",
       "url": "https://github.com/pedrobarretto/pokemon-survivors",
@@ -147884,6 +148202,37 @@
       "summary": "SQLから二値判定、候補ラベルへの分類、順序付き尺度での採点を行う。テキスト、JSON、DuckDBのSTRUCT・LIST・ARRAYを入力にできる。"
     },
     {
+      "name": "DIYPets",
+      "genre": "other",
+      "url": "https://github.com/smresponsibilities/diypets",
+      "repo": "smresponsibilities/diypets",
+      "stars": 11,
+      "forks": 1,
+      "open_issues": 70,
+      "size_kb": 46624,
+      "language": "Rust",
+      "created": "2026-11-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135389648201425192"
+      ],
+      "fetched_at": "2026-12-23T04:47:30.991724+00:00",
+      "path": "entries/other/smresponsibilities-diypets.md",
+      "summary": "デスクトップ上を歩くアニメーションペットを表示し、内蔵の動物を選ぶほか、独自のスプライトを作成・編集できます。Claude CodeまたはCursorに接続して、作業中のペットの反応を設定できます。AIエージェントなしでも利用できるとREADMEに記載されています。"
+    },
+    {
       "name": "Docision",
       "genre": "other",
       "url": "https://github.com/SoMarkAI/docision",
@@ -148500,6 +148849,37 @@
       "fetched_at": "2026-12-05T15:17:52.130859+00:00",
       "path": "entries/other/arttemiiss-aurora-farm-watchface.md",
       "summary": "作者のREADMEによると、45秒周期で昼夜が切り替わるアニメーションを表示する。昼は小屋から出た少年が木を切り、夜はオーロラや星、羊と狼の場面が描かれる。時刻・日付、歩数と目標に応じた表示、Samsung Healthの睡眠表示設定、目標達成時の花火、低バッテリー時の表示変化、羊や小屋をタップした際の反応も説明されて"
+    },
+    {
+      "name": "Mini Racing",
+      "genre": "other",
+      "url": "https://github.com/dextune/mini-racing",
+      "repo": "dextune/mini-racing",
+      "license": "MIT",
+      "stars": 5,
+      "language": "HTML",
+      "created": "2026-12-10",
+      "updated": "2026-12-23",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 30713,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文にはQuick Startの手順本文とブラウザー等の実行条件が含まれていないため、起動手順と実行環境は未確認です。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2135570842071269476"
+      ],
+      "fetched_at": "2026-12-23T04:43:01.733005+00:00",
+      "path": "entries/other/dextune-mini-racing.md",
+      "summary": "Three.js r128を使った3D WebGLデモ。56台の車両から5台を選び、6区間のコースを自動走行するレースを観戦できます。車両の3Dプレビュー、放送風カメラ、ミニマップ上の視点移動、レース中のガレージでの編成変更をREADMEが案内しています。"
     },
     {
       "name": "PixelyStudio",
