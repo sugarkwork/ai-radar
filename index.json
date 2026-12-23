@@ -1,5 +1,5 @@
 {
-  "count": 6535,
+  "count": 6552,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13708,6 +13708,37 @@
       "summary": "READMEによると、ペリカンと自転車のGLB・Blenderファイルを収録。17個の名前付きピボットで操舵、胴体の傾き、翼などを制御できる。Ride、Idle、Glide、Honkの4ループを30 FPSで収録し、Rideでは脚のIKで足をペダルに固定すると説明されている。実ファイルの動作は未検証。"
     },
     {
+      "name": "PhysPony",
+      "genre": "3d-motion",
+      "url": "https://github.com/yh2371/PhysPony",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本体のライセンスは不明。READMEの論文リンクは未設定。 GitHub APIでライセンスを確認できていません。",
+      "repo": "yh2371/PhysPony",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 1130,
+      "language": "Python",
+      "created": "2026-09-03",
+      "updated": "2026-11-02",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133978096680493102"
+      ],
+      "fetched_at": "2026-12-23T09:39:32.490466+00:00",
+      "path": "entries/3d-motion/yh2371-physpony.md",
+      "summary": "単眼動画から馬の大域軌道と関節姿勢を推定し、物理シミュレーションで動作を調整する。READMEによれば、軌道にはFastVGGTとUniDepthV2、姿勢推定にはDessieから蒸留したTransformer、物理調整には事前学習済み追跡ポリシーを使用する。"
+    },
+    {
       "name": "Tech2Mov",
       "genre": "3d-motion",
       "url": "https://github.com/dextune/tech2mov",
@@ -14896,6 +14927,24 @@
       "fetched_at": "2026-11-07T10:59:19Z",
       "path": "links/3d-motion/sandflow.ai-sand3d-sand3d.md",
       "summary": "3D 形状を「部品ごとの短い Python プログラム」として記述するためのライブラリ。座標を手計算せず、名前付きの部品・辺・面を操作するので、LLM が数百トークンで物体を書き、人間がそのまま読める。"
+    },
+    {
+      "name": "SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.29054",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。著者リポジトリのREADMEではコード公開は coming soon。評価した距離でのドリフト傾向が、任意の距離での無誤差を保証するわけではない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133985647677342096"
+      ],
+      "fetched_at": "2026-12-23T09:38:35.194609+00:00",
+      "path": "articles/2026-12-17-author-sceneroll-stable-unbounded-3d-gaussian-scene-generation-with-diffusion-forcing.md"
     },
     {
       "name": "Shot Reader v2",
@@ -33501,6 +33550,24 @@
       "path": "articles/2026-11-13-author-building-always-on-agents-agentic-ai-architecture.md"
     },
     {
+      "name": "Building an FSD wheelchair with a post-trained model",
+      "genre": "article",
+      "url": "https://ishaikh.com/blog/fsd-wheelchair",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者報告の評価は限定的な走行データに基づく。患者への提供や公道での安全性、汎用的な車椅子への適用は確認されていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tokufxug/status/2122870023173877767"
+      ],
+      "fetched_at": "2026-12-23T09:46:15.145090+00:00",
+      "path": "articles/2026-11-16-author-building-an-fsd-wheelchair-with-a-post-trained-model.md"
+    },
+    {
       "name": "Building an accounting team with Grok Bot",
       "genre": "article",
       "url": "https://x.ai/news/grok-bot-accounting",
@@ -36798,6 +36865,23 @@
       ],
       "fetched_at": "2026-12-21T06:28:13.891630+00:00",
       "path": "articles/2026-12-18-author-flyaudit-joint-auditing-of-e-commerce-images-with-a-decoy-aware-data-flywheel.md"
+    },
+    {
+      "name": "Fock Ball — Claude Codeで構築した架空スポーツリーグ",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xyklpy/i_invented_a_sports_league_that_runs_itself_fock/",
+      "published": "2026-11-17",
+      "author": "u/MitchThunder",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2122838445013770635"
+      ],
+      "fetched_at": "2026-12-23T09:47:13.971883+00:00",
+      "path": "articles/2026-11-17-u-mitchthunder-fock-ball-claude-code.md"
     },
     {
       "name": "Foil：Rust製の自動UV展開ツール紹介",
@@ -44086,6 +44170,22 @@
       "path": "articles/2026-12-18-author-pte-tuning-linux.md"
     },
     {
+      "name": "Pantin: Predicting 3D Articulations From Continuous Representations",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.27679",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133970549332197377"
+      ],
+      "fetched_at": "2026-12-23T09:46:01.572011+00:00",
+      "path": "articles/2026-12-17-author-pantin-predicting-3d-articulations-from-continuous-representations.md"
+    },
+    {
       "name": "PasswordFree < 1.1.8 の認証不備（CVE-2026-86704）",
       "genre": "article",
       "url": "https://wpscan.com/vulnerability/ff9d3053-be3e-4cb9-903e-cea48be9eb15/",
@@ -46274,6 +46374,24 @@
       ],
       "fetched_at": "2026-12-04T11:30:11.703682+00:00",
       "path": "articles/2026-11-21-author-speech-emotion-recognition-across-languages-prosodic-patterns-and-self-supervise.md"
+    },
+    {
+      "name": "Staking Mechanism of the BTTC Network",
+      "genre": "article",
+      "url": "https://bttc.zendesk.com/hc/en-us/articles/9736926279065-Staking-Mechanism-of-the-BTTC-Network",
+      "published": "2022-09-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿が述べるダウンタイムによるスラッシングと委任者の受取額減少は、対象記事では確認できない。現行仕様への適用も未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/joejossy_12/status/2135386697852473395"
+      ],
+      "fetched_at": "2026-12-23T09:42:26.538281+00:00",
+      "path": "articles/2022-09-06-author-staking-mechanism-of-the-bttc-network.md"
     },
     {
       "name": "Stanford CS329Z Lecture 15: LLM-as-Judge",
@@ -56379,6 +56497,37 @@
       "last_release_at": "2026-11-15",
       "path": "entries/coding-agent/stackblitz-labs-bolt.diy.md",
       "summary": "ブラウザー上でフルスタックWebアプリを開発できるAI開発環境。READMEでは22以上のクラウド・ローカルLLMプロバイダー、コードエディター、ターミナル、差分表示、ライブプレビュー、Git操作、スナップショット復元、ZIP書き出し、Netlify・Vercel・GitHub Pagesへのデプロイ、Supabase"
+    },
+    {
+      "name": "Browser Harness",
+      "genre": "coding-agent",
+      "url": "https://github.com/browser-use/browser-harness",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのベンチマークは Codex とクラウドブラウザーを使用した著者側の測定。Claude Code・CursorやローカルChromeでの性能は当該測定の対象外。",
+      "repo": "browser-use/browser-harness",
+      "stars": 19569,
+      "forks": 1942,
+      "open_issues": 484,
+      "size_kb": 7500,
+      "language": "Python",
+      "created": "2026-04-17",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 90,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133954136915808343"
+      ],
+      "fetched_at": "2026-12-23T09:49:02.866358+00:00",
+      "path": "entries/coding-agent/browser-use-browser-harness.md",
+      "summary": "READMEによると、Claude Code、Codex、Cursorからログイン済みのChromeを操作し、ページ表示、クリック、入力、読み取り、ダウンロードができる。MCPクライアントには browser-use --cli-mcp で操作機能を公開する。"
     },
     {
       "name": "ccusage",
@@ -75889,6 +76038,37 @@
       "summary": "READMEによると、Qwen4-35B-A3B BF16ベースモデルとSwift-Qwen4-35B-A3Bの評価について、サンプルごとの回答、スコア、設定、実行ログを参照できます。GPQA-Diamond、MMLU-Pro、C-Eval、IFBench、AIME 2026、LiveCodeBench、Termina"
     },
     {
+      "name": "Alpamayo 2 Edge Continuous Policy Evaluation",
+      "genre": "eval",
+      "url": "https://github.com/imFARSI/alpamayo2-edge-simulation",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの取得範囲はインストールコマンド途中まで。完全な依存関係と実行コマンドは確認できない。T4での速度や精度維持は作者の主張。",
+      "repo": "imFARSI/alpamayo2-edge-simulation",
+      "stars": 8,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 35505,
+      "language": "Jupyter Notebook",
+      "created": "2026-11-13",
+      "updated": "2026-11-13",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/tokufxug/status/2122867233114460584"
+      ],
+      "fetched_at": "2026-12-23T09:38:39.276458+00:00",
+      "path": "entries/eval/imfarsi-alpamayo2-edge-simulation.md",
+      "summary": "作者の説明では、PhysicalAI-AVの6カメラ映像と自車運動履歴を入力し、Alpamayo 2 Edgeの軌道候補、推論テキスト、BEVレーダー、速度・操舵曲率・推論遅延を可視化する。各時点で記録済みの観測に戻るため、誤差の累積や動的な衝突は評価できない。"
+    },
+    {
       "name": "JFinBench",
       "genre": "eval",
       "url": "https://github.com/SakanaAI/JFinBench",
@@ -76190,6 +76370,30 @@
       "path": "articles/2026-12-18-author-cotwatch-activation-oracles-as-chain-of-thought-monitors.md"
     },
     {
+      "name": "CodeVerifier",
+      "genre": "eval",
+      "url": "https://huggingface.co/mazihan880/CodeVerifier",
+      "model": "mazihan880/CodeVerifier",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象HFページの本文は取得できず、モデルカードの詳細は不明。公式GitHub READMEの重みリンクは MichaelErchi/CodeVerifier を指すが、論文は mazihan880/CodeVerifier を記載。両者の重みの同一性は未確認。推論時の必要VRAM・対応自然言語・日本語対応は確認できない。",
+      "downloads": 0,
+      "likes": 1,
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133987911204806943"
+      ],
+      "fetched_at": "2026-12-23T09:38:00Z",
+      "path": "models/eval/mazihan880-codeverifier.md",
+      "summary": "作者によると、コード状態から判定、理由、修正に関係する行範囲を生成する。候補コードの選別や学習時の報酬信号に利用できる。論文の9Bモデルの二値判定精度は87.67%、教師のQwen3.5-397B-A17Bは85.37%と報告されている。LiveCodeBenchの最初の8テストを通過した不正解例では、1回の判定が追加"
+    },
+    {
       "name": "ComfyUI Quantization Bench community kit",
       "genre": "eval",
       "url": "https://github.com/LSDJesus/comfyui-quant-bench",
@@ -76302,6 +76506,22 @@
       "risk_notes": "Early Access APIの評価でサイズ不明。27Bの修正後47という返信と取得CSV44.6は不一致。独立ベンチの一般順位と断定しない。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-08",
       "path": "articles/2026-11-09-https-x.com-follistatindev-status-2119220233751671186.md"
+    },
+    {
+      "name": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.29253",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133987911204806943"
+      ],
+      "fetched_at": "2026-12-23T09:38:05.760405+00:00",
+      "path": "articles/2026-12-17-author-generative-verification-of-evolving-code-states-for-early-feedback-and-rl-reward.md"
     },
     {
       "name": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
@@ -81728,6 +81948,25 @@
       "summary": "READMEによると、ヘッドレスのClaude CodeセッションからRobinhood MCPを使って注文を確認・発注し、注文前に決定論的なPreToolUseフックで制御する構成。株式とオプションに別々のゲートがあり、ドライラン設定、銘柄・口座の許可リスト、注文上限、日次注文数制限、市場時間、ドローダウン停止などを"
     },
     {
+      "name": "11月18日 ドル円・ユーロドル・ゴールドの今日の見通し",
+      "genre": "finance-quant",
+      "url": "https://panding.info/fx/market-2026-11-18/",
+      "published": "2026-11-18",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "市場の見通しと条件分岐はあるが、EAの実装仕様やバックテスト結果は示されていない。 相場見通しは当日の著者の推測。EAの収益性や売買条件としての有効性は確認できない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/cha3_1984/status/2122840884635148678"
+      ],
+      "fetched_at": "2026-12-23T09:46:20.336740+00:00",
+      "path": "articles/2026-11-18-author-11-18.md"
+    },
+    {
       "name": "AIが世界中の情報を分析しても、株価予測が外れる理由",
       "genre": "finance-quant",
       "url": "https://note.com/fnnclitlgnc/n/ndb715661e9d1",
@@ -81970,6 +82209,24 @@
       ],
       "fetched_at": "2026-12-22T11:01:06.948729+00:00",
       "path": "articles/2026-11-17-panding-11-17-1.10.md"
+    },
+    {
+      "name": "もえの金融プログラミング勉強日記 — 第9章「AIエージェント」",
+      "genre": "finance-quant",
+      "url": "https://x.com/k_koga555/status/2133955549687677193",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。Obsidian連携は投稿者の検討案。投資成績や予測精度の検証結果は示されていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/k_koga555/status/2133955549687677193"
+      ],
+      "fetched_at": "2026-12-23T09:44:15.582449+00:00",
+      "path": "articles/2026-12-19-author-9-ai.md"
     },
     {
       "name": "カブアンドの株は、いくらになるのか ― 目論見書で読む株引換券・決算・上場の仕組み",
@@ -110533,6 +110790,30 @@
       "summary": "MiniMaxのM3.1-FlashをGGUF形式で量子化したモデル。モデルカードは、テキスト・画像・動画を入力しテキストを出力するマルチモーダルMoEモデルと説明している。llama.cppでローカルのOpenAI互換サーバーを起動する手順も掲載されている。"
     },
     {
+      "name": "Minico M2 (1.7B)",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Mincofficial/Minico-M2-1.7B",
+      "model": "Mincofficial/Minico-M2-1.7B",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の約99 tokens/s、594 MBという数値は対象モデルカードでは確認できない。作者の速度報告は別のMLX版カードに記載され、対象版への直接適用はできない。日本語対応は不明。商用利用には売上高による制限がある。",
+      "downloads": 1126,
+      "likes": 26,
+      "created": "2026-12-09",
+      "updated": "2026-12-13",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133951674012115093"
+      ],
+      "fetched_at": "2026-12-23T09:49:45Z",
+      "path": "models/model-serving/mincofficial-minico-m2-1.7b.md",
+      "summary": "文章生成時の推論量を low、high、max の3段階で指定できる。作者は数学、コード、指示追従などの評価結果を公開している。最終評価にツール利用と複数段階のエージェント課題は含まれない。"
+    },
+    {
       "name": "Mistral 5 Flash Unbound GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/nokeepai/Mistral-5-Flash-422B-A24B-Unbound-GGUF",
@@ -111346,6 +111627,30 @@
       "fetched_at": "2026-12-23T09:21:35Z",
       "path": "models/model-serving/nvidia-nvidia-nemotron-labs-dory2.0-4b-bf16.md",
       "summary": "4Bのテキスト生成モデル。共有層を推論時に1〜4回反復し、計算量を調整できる。最大256Kトークンのコンテキストを公称する。NVIDIAの評価では1回から4回でAIME25が74.8から94.6、SWE-bench Verifiedが47.1から65.5に上昇した。各設定は単一実行であり、独立実測ではない。"
+    },
+    {
+      "name": "Nanbeige4.3-3B-Chiseled",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/WarCollarIndustries/Nanbeige4.3-3B-Chiseled",
+      "model": "WarCollarIndustries/Nanbeige4.3-3B-Chiseled",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性と再現性は未確認。評価値は配布者の報告であり、生成上限による失敗件数も減少している。上限の影響を除いた正答率の改善幅は確認できない。推論例の trust_remote_code は配布元のコードを読み込むため、実行前に内容の確認が必要。",
+      "downloads": 401,
+      "likes": 13,
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133953685747388489"
+      ],
+      "fetched_at": "2026-12-23T09:49:00+00:00",
+      "path": "models/model-serving/warcollarindustries-nanbeige4.3-3b-chiseled.md",
+      "summary": "Nanbeige4.3-3Bを追加学習したテキスト生成モデル。配布者は反復的な推論と不要な文章を抑え、生成トークン数を削減することを狙っている。FP16の2,691問の評価では正答数が2,224から2,295、平均生成トークン数が2,675.7から1,838.5になったと報告している。"
     },
     {
       "name": "NemoChonk Nano 95B A7B Preview GGUF",
@@ -137756,6 +138061,37 @@
       "summary": "15〜40秒のビジネス向けローンチ風CMを、AI生成映像＋HTML/GSAPのモーション（必要ならThree.js）で作るためのClaude Codeスキル。SKILL.md が「ブリーフ→参考選定→絵コンテ→素材→部品単体→本編→批評→音→納品」の9段階の手順を定義している。"
     },
     {
+      "name": "Projections",
+      "genre": "other",
+      "url": "https://github.com/githubnext/projections",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "初期プロトタイプで機能は未完成。破壊的変更が見込まれ、文書の正確性も保証されていない。",
+      "repo": "githubnext/projections",
+      "stars": 1411,
+      "forks": 48,
+      "open_issues": 126,
+      "size_kb": 88609,
+      "language": "Rust",
+      "created": "2026-11-14",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hsianghui/status/2133959314943746297"
+      ],
+      "fetched_at": "2026-12-23T09:45:33.502620+00:00",
+      "path": "entries/other/githubnext-projections.md",
+      "summary": "コードベースの構造を JSON として抽出し、時点間の差分を比較してブラウザーで表示する。公開 API、CI の依存関係、DB スキーマ、依存性注入、セキュリティポリシーなどの表示例や組み込み機能がある。"
+    },
+    {
       "name": "PSD2Live",
       "genre": "other",
       "url": "https://github.com/tsunehimatoi/psd2live",
@@ -161040,6 +161376,37 @@
       "summary": "Obsidianのリリース情報とコミュニティプラグイン/テーマ一覧を持つ公式リポジトリ。"
     },
     {
+      "name": "LLM Wiki",
+      "genre": "rag",
+      "url": "https://github.com/nashsu/llm_wiki",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンス条件は取得済み資料では確認できない。具体的なインストールコマンドと対応OSの内訳は添付READMEの取得範囲では不明。unverified。実用性・再現性は未確認。生成内容は原資料との照合が必要。 GitHub APIでライセンスを確認できていません。",
+      "repo": "nashsu/llm_wiki",
+      "stars": 22412,
+      "forks": 2523,
+      "open_issues": 310,
+      "size_kb": 40378,
+      "language": "TypeScript",
+      "created": "2026-04-08",
+      "updated": "2026-10-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 32,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122869146941825247"
+      ],
+      "fetched_at": "2026-12-23T09:43:51.868423+00:00",
+      "path": "entries/rag/nashsu-llm_wiki.md",
+      "summary": "PDF、Office文書、画像、Webページなどを取り込み、出典付きWikiを段階的に生成する。Louvain法によるページのクラスタリング、任意のベクトル検索、Chrome拡張による収集、Obsidianでの閲覧をREADMEが説明している。"
+    },
+    {
       "name": "Fuse.js",
       "genre": "rag",
       "url": "https://github.com/krisk/Fuse",
@@ -176817,6 +177184,37 @@
       "fetched_at": "2026-11-24T08:31:36.393073+00:00",
       "path": "entries/video-gen/1113800942-comfy-h3md-director.md",
       "summary": "ComfyUI上でMiniMax H3を使った長尺・複数ショット動画を生成するカスタムノードです。READMEでは、続きのショットを連続したタイムラインで描画するCCW、完成動画の一部を再描画する機能、参照動画の動きを使うモーションコピー、実動画内の人物を置き換える機能を紹介しています。これらの効果は配布者の説明です。"
+    },
+    {
+      "name": "StereoGraft",
+      "genre": "video-gen",
+      "url": "https://github.com/IsraelBenDavid/StereoGraft",
+      "repo": "IsraelBenDavid/StereoGraft",
+      "stars": 32,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 7411,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2134011566878314498"
+      ],
+      "fetched_at": "2026-12-23T09:39:59.878587+00:00",
+      "path": "entries/video-gen/israelbendavid-stereograft.md",
+      "summary": "READMEによると、学習済みのWan 2.1 T2V-1.3BまたはLTX-2.3（22B）を用いて、テキストからステレオ動画を生成し、既存動画をステレオ化できる。赤青アナグリフとサイドバイサイドの作例を案内している。"
     },
     {
       "name": "ChatGPT Launch Video",
