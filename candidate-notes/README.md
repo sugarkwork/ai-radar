@@ -72,6 +72,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: wuyu6663 の投稿](https://x.com/wuyu6663/status/2134105387062460417)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: wquguru の投稿](https://x.com/wquguru/status/2122708509745885329)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: wquguru の投稿](https://x.com/wquguru/status/2122648185541984556)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: wired_jp の投稿](https://x.com/wired_jp/status/2135134971568496728)
@@ -343,6 +345,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/jerryjiang-hit/AES-1.5B>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/jerryjiang-hit/AES-7B>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/mradermacher/AES-7B-GGUF>。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2134070691674873893)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: rS_alonewolf の投稿](https://x.com/rS_alonewolf/status/2134066000689820034)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: quercus491 の投稿](https://x.com/quercus491/status/2135523631677743191)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: punkppp の投稿](https://x.com/punkppp/status/2135081206861779125)
@@ -431,6 +437,8 @@
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2135396903827460119)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2135355700884943010)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2122699808268079605)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2122688361580343432)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
@@ -765,6 +773,11 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: fhwofjow51260 の投稿](https://x.com/fhwofjow51260/status/2122664288095809970)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: falconortiz の投稿](https://x.com/falconortiz/status/2134069951929671720)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: erbybody の投稿](https://x.com/erbybody/status/2134066413149081755)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2122661911271813138)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ecraig91 の投稿](https://x.com/ecraig91/status/2122599367169241262)
@@ -780,6 +793,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: dong03257 の投稿](https://x.com/dong03257/status/2135383706835550293)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: dibdabco の投稿](https://x.com/dibdabco/status/2134066672042696721)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: dextune の投稿](https://x.com/dextune/status/2122706072838549859)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2122691234959352128)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: dextune の投稿](https://x.com/dextune/status/2122683679675965924)
@@ -861,6 +878,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ccffeee の投稿](https://x.com/ccffeee/status/2135315496379810007)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: cbcbwacb の投稿](https://x.com/cbcbwacb/status/2122699481720504352)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: borjaperfra の投稿](https://x.com/borjaperfra/status/2135321957940043785)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: bkdgiffug の投稿](https://x.com/bkdgiffug/status/2135420602152288571)
@@ -892,6 +911,8 @@
 - [X: balaena01 の投稿](https://x.com/balaena01/status/2135266500386996421)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/Kujirachan/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-Strata>。
+- [X: baka_ntoku の投稿](https://x.com/baka_ntoku/status/2134066540312174698)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2135385517919502607)
   - 元画像を確認できず、画像内の内容は未検証です。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2135354942714253781)
@@ -1192,6 +1213,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: WagsCap の投稿](https://x.com/WagsCap/status/2135387746696831281)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: UnicornBitcoin の投稿](https://x.com/UnicornBitcoin/status/2122700702812340437)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: TuyetloanP81840 の投稿](https://x.com/TuyetloanP81840/status/2135344349005148606)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: TrelisResearch の投稿](https://x.com/TrelisResearch/status/2135387832638198116)
@@ -1280,6 +1303,41 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135529569629487471)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135506920135913525)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135500034255040965)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135499370468421699)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/Leo_Elory/status/2135137966590984366>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135476722237579270)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135469172020920629)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135454072354517163)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135423873760076172)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135416323744153841)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135408774491881713)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135401224342028750)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135393676113375239)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135378576870416532)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/HazardousHDTV/status/2133826942961111080>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135370332479406189)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135355927129682361)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135348377445351427)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2135318176476917838)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2134095117971853465)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2134087567662551329)
@@ -1288,6 +1346,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2134072468327235974)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122704304918143262)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122688317275681228)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122672350458216549)
@@ -1299,6 +1359,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2122581753449845217)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/mvanhorn/last30days-skill>。
+- [X: RecGame_RA の投稿](https://x.com/RecGame_RA/status/2134070697504965103)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/xmliisu/status/2133845139944874358>。
 - [X: RealMarvelX の投稿](https://x.com/RealMarvelX/status/2122650376918733146)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
   - 公開に必須の根拠がそろっていません。
@@ -1316,6 +1378,9 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: PugetPointCap の投稿](https://x.com/PugetPointCap/status/2135385035607838968)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: PriyankKharge の投稿](https://x.com/PriyankKharge/status/2122706946059071533)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2122682254807998746)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2122676399265993133)
@@ -1347,6 +1412,10 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2134079415961424365)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2134066757891682630)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2122701584283165129)
+  - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2122695972341899760)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2122668075149557921)
@@ -1612,6 +1681,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2135157611918176268)
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
+- [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2134070375420199339)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: Awed_Urshy の投稿](https://x.com/Awed_Urshy/status/2122622367734411675)
   - 元画像を確認できず、画像内の内容は未検証です。
 - [X: Av1dlive の投稿](https://x.com/Av1dlive/status/2122627400798486929)
