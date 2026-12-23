@@ -1,5 +1,5 @@
 {
-  "count": 6357,
+  "count": 6359,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -90886,6 +90886,27 @@
       "summary": "NVIDIA Nemotron 3.5 Boltをローカルで実行するためのUnsloth GGUFガイド。"
     },
     {
+      "name": "OpenGame Game UI Database",
+      "genre": "link-inspiration",
+      "url": "https://opengame.io/gui",
+      "pricing": "free",
+      "pricing_detail": "OpenGameは無料で利用でき、画面・クリップは作品で利用可能と説明。ただし画像・クリップ自体の転売や、販売用ストックライブラリ等への再梱包は禁止とREADMEに記載。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載数や無料・アカウント不要という条件はOpenGameの説明に基づく。独立した動作・件数検証は行っていない。画面とクリップは実ゲームのキャプチャではなく、OpenGameの説明では生成物。",
+      "type": "link",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/0xRishi/status/2135016470954271008"
+      ],
+      "fetched_at": "2026-12-23T00:00:00Z",
+      "path": "links/link-inspiration/opengame.io-opengame-game-ui-database.md",
+      "summary": "ゲームUIを制作する人やコーディングエージェントが、ゲーム画面の参考例を探して制作に活用するためのデータベース。OpenGameの説明では、画面と短い生成クリップをセットで提供する。"
+    },
+    {
       "name": "Opus Edit Machine",
       "genre": "link-inspiration",
       "url": "https://opus-edit-machine.vercel.app/",
@@ -113444,6 +113465,37 @@
       "fetched_at": "2026-11-10T11:46:50+00:00",
       "path": "entries/other/pdfmathtranslate-pdfmathtranslate.md",
       "summary": "科学論文などのPDFを翻訳する。公式READMEでは数式、図表、目次、注釈を保持する設計としており、翻訳先のサービスにはGoogle、DeepL、Ollama、OpenAIなどを選べる。"
+    },
+    {
+      "name": "清华大学计算机系课程攻略（REKCARC-TSC-UHT）",
+      "genre": "other",
+      "url": "https://github.com/PKUanonym/REKCARC-TSC-UHT",
+      "repo": "PKUanonym/REKCARC-TSC-UHT",
+      "license": "CC-BY-SA-4.0",
+      "stars": 38192,
+      "language": "HTML",
+      "created": "2019-04-05",
+      "updated": "2026-12-16",
+      "forks": 7838,
+      "open_issues": 4,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 4780228,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README未逐项说明课程资料的当前适用性；课程内容或要求变化后，旧资料可能不再适用。作业资料仅供学习参考，提交时应遵守课程与学校的学术规范。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/ruyi3699/status/2122777543262532059"
+      ],
+      "fetched_at": "2026-12-23T05:06:53.588299+00:00",
+      "path": "entries/other/pkuanonym-rekcarc-tsc-uht.md",
+      "summary": "清華大学計算機系のコースに関する選課・試験攻略、コース資料や参考書目を閲覧できます。READMEは、資料の詳細を「收录内容」と「参考书目」に案内しています。"
     },
     {
       "name": "CasaOS",

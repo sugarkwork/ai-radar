@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6357 件 — リポジトリ 4326, リンク集 200, モデル 425, 記事 1389, プロンプト 17 / ⚑ 要確認 5511 件
+収録 6359 件 — リポジトリ 4327, リンク集 201, モデル 425, 記事 1389, プロンプト 17 / ⚑ 要確認 5513 件
 
-## リポジトリ（4326）
+## リポジトリ（4327）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1297）
+### その他（1298）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -116,6 +116,7 @@
 | [人人都能用英语（リポジトリ内の書籍資料）](entries/other/zuodaotech-everyone-can-use-english.md) ⚑ | 40,050 | 5,398 | 停滞 | 0 | 2026-06-29 | 2026-12-11 | 2026-12-23 | GPL-3.0 |
 | [LangExtract](entries/other/google-langextract.md) ⚑ | 39,451 | 2,774 | 毎日 | 27 | 2026-12-01 | 2026-12-03 | 2026-12-23 | Apache-2.0 |
 | [PDFMathTranslate](entries/other/pdfmathtranslate-pdfmathtranslate.md) ⚑ | 38,342 | 3,433 | 毎日 | 100+ | 2026-11-10 | 2026-11-10 | 2026-12-23 | AGPL-3.0 |
+| [清华大学计算机系课程攻略（REKCARC-TSC-UHT）](entries/other/pkuanonym-rekcarc-tsc-uht.md) ⚑ | 38,192 | 7,838 | 月次 | 2 | 2026-12-16 | 2026-12-23 | 2026-12-23 | CC-BY-SA-4.0 |
 | [CasaOS](entries/other/icewhaletech-casaos.md) ⚑ | 37,823 | 2,233 | 月次 | 1 | 2026-11-17 | 2026-12-08 | 2026-12-23 | Apache-2.0 |
 | [Medusa](entries/other/medusajs-medusa.md) ⚑ | 37,793 | 5,649 | 毎日 | 100+ | 2026-12-20 | 2026-12-20 | 2026-12-23 | unknown |
 | [MediaPipe](entries/other/google-ai-edge-mediapipe.md) ⚑ | 37,785 | 6,243 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
@@ -4487,7 +4488,7 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（200）
+## リンク集（201）
 
 ### リンク（サービス・ツール）（68）
 
@@ -4628,6 +4629,71 @@
 - **[江山时序 · 中国历史地图时间轴](links/link-service/deanchen.me.md)**  free
   - 中国の歴史的な疆域や行政区画の変遷を、地図と時間軸で閲覧するWebサービス。
 
+### リンク（作例・インスピレーション）（31）
+
+- **[Agent Skills](links/link-inspiration/agentskills.io-agent-skills.md)**
+  - AIエージェントに専門知識や作業手順を追加するための、軽量なオープン形式。公式仕様では、スキルは最低限SKILL.mdを含むディレクトリとして定義されている。
+- **[Any Video Into A Magazine](links/link-inspiration/x.ai-any-video-into-a-magazine.md)** ⚑
+  - YouTubeチャンネルやポッドキャストの新しいエピソードを週刊マガジンにまとめるGrok Bot。
+- **[BestAIBuilder](links/link-inspiration/bestaibuilder-website.md)**  free / BestAIBuilder
+  - AI サイトビルダーを横並びで比較するためのランキングサイト。「同じブリーフで全ツールにサイトを作らせ、craft / speed / control / value で採点した」という前提を掲げ、101ツールを順位付けしている。
+- **[Claude Code に Blender のシーンをコードで書かせて voxel キャラを踊らせる手順（投稿）](links/link-inspiration/x.com-claude-code-blender-voxel.md)** ⚑  free / @Y0urDumble (Dumble)
+  - AI インフルエンサー生成で問題になる「顔のドリフト」を、3D モデル（ファイルとして固定される資産）に置き換えて回避する。投稿者は、Blender の UI を一切開かず、Claude Code に Python を書かせて headless 実行させ、voxel キャラのモデリング→リグ→ダンスまで通したと主張して
+- **[Cravely](links/link-inspiration/gdgoau-food.vercel.app-cravely.md)** ⚑  free / GDG OAU
+  - フードデリバリーの注文から追跡までのUIを参照する。
+- **[Design Details — Webデザイン参考ライブラリ](links/link-inspiration/designdetails.io.md)** ⚑  Design Details — Webデザイン参考ライブラリ
+  - 実在サイトの全体構成・動き・フォント・配色をまとめて調べる。
+- **[Design Spells](links/link-inspiration/designspells.com.md)** ⚑  Design Spells
+  - 製品にある小さな遊び心・イースターエッグ・動きの事例集。
+- **[Detail — UIの小さな設計判断集](links/link-inspiration/detail.design.md)** ⚑  Detail — UIの小さな設計判断集
+  - UIの細部を設計・操作・動き・文章・アクセシビリティの観点から調べる。
+- **[Font In Logo](links/link-inspiration/fontinlogo.com-font-in-logo.md)** ⚑  freemium
+  - 有名ブランドなどのロゴに使われている書体を探すためのオンラインディレクトリ。
+- **[Greg1（@greg13e）— 実在の群集映像にAIキャラを1体だけ合成するTikTokアカウント](links/link-inspiration/tiktok.com-greg1-greg13e-ai-1-tiktok.md)** ⚑  free / TikTok @greg13e（紹介したX投稿は @Y0urDumble）
+  - 実在の場所・実在の群集が写る映像に、AIで作ったキャラクターを1体だけ合成し、その場に居合わせたように見せるショート動画フォーマットの実例。生成モデルの手順書ではなく、完成して回っている運用アカウントを観察するための参照先として使う。
+- **[Inspora](links/link-inspiration/inspora-design.md)**  Inspora
+  - 最近のビジュアルデザイン／クリエイティブワークを厳選して並べる作例アーカイブ。Web、ブランディング、プロダクト、モーション、イラスト、3D、印刷までを1つのブラウズ形式で扱う。
+- **[Kurage フォロワーポータル](links/link-inspiration/exbridge.jp-kurage.md)** ⚑  free
+  - 株式会社エクスブリッジが運営する、Xでつながった企業やインフルエンサーを紹介する非公式ポータルです。企業紹介は公式サイトや公式アカウントで公開された情報をもとに1社1ページで掲載すると説明しています。
+- **[Land-book](links/link-inspiration/https-land-book.com.md)** ⚑  @abir35627
+  - ランディングページの視覚的な参考例を探すデザインギャラリーLand-book。
+- **[Landdding](links/link-inspiration/landdding-com.md)** ⚑  Landdding
+  - ランディングページの作例を毎日／毎週キュレーションするギャラリー。デザインの参考を探す用途。
+- **[Launch Videos Gallery](links/link-inspiration/launchvideos-gallery.md)**  free / Launch Videos Gallery
+  - X 上で共有されたプロダクトローンチ動画を日次で集めた作例ギャラリー。ローンチ動画の構成や演出を参考にするためのもの。
+- **[Minimal Gallery](links/link-inspiration/minimal.gallery-minimal-gallery.md)**
+  - クリエイターの制作活動を支援する、厳選ウェブサイトのデザインインスピレーションギャラリー。
+- **[Mosquito Man — 段ボールとアルミホイルの即席マスクで撮った14秒一発撮り動画（@Bober_smart が紹介）](links/link-inspiration/x.com-mosquito-man-14-bober_smart.md)** ⚑  free / @Bober_smart（紹介者。映像の原作者は投稿に記載なし）
+  - AI生成を使わず、家庭にある素材だけで作った「異形の見た目」で短尺動画の冒頭0.5秒を止める、という発想の参照例。@Bober_smart が2026-10-22に「ドイツの23歳が24時間で6M再生、費用$0、これはAIではなく実在の人物」と紹介して拡散した。
+- **[Nemotron 3.5 Bolt ローカル実行ガイド](links/link-inspiration/unsloth.ai-nemotron-3.5-bolt.md)** ⚑  free
+  - NVIDIA Nemotron 3.5 Boltをローカルで実行するためのUnsloth GGUFガイド。
+- **[OpenGame Game UI Database](links/link-inspiration/opengame.io-opengame-game-ui-database.md)** ⚑  free
+  - ゲームUIを制作する人やコーディングエージェントが、ゲーム画面の参考例を探して制作に活用するためのデータベース。OpenGameの説明では、画面と短い生成クリップをセットで提供する。
+- **[Opus Edit Machine](links/link-inspiration/opus-edit-machine.vercel.app-opus-edit-machine.md)** ⚑  free / Dumble (@Y0urDumble)
+  - 「40分の生素材が58秒の縦動画になるまで」を、8つの工程（station）に分解して体感するためのブラウザ教材。実際に動画を編集するツールではなく、各工程で何を判断しているか・どこを間違えやすいかを3Dデスク上で再現する。制作者は映像編集者・モーションデザイナーで、AI 編集パイプラインの工程分解を示す目的で作られて
+- **[Refero Styles](links/link-inspiration/styles.refero.design-refero-styles.md)** ⚑
+  - 実在するプロダクトサイトのデザインを参考にし、AIコーディングツール等で使えるDESIGN.md形式のスタイル情報を探すためのサイト。
+- **[Ripplix](links/link-inspiration/ripplix.com.md)** ⚑  freemium / Ripplix
+  - 実在アプリのUIアニメーションから、動きと再現指示を学ぶ。
+- **[Scrolltide](links/link-inspiration/scrolltide-co.md)**  paid / Scrolltide
+  - スクロールに連動して動く「シネマティックなWebサイト」を作るための、プロンプトとテンプレートのライブラリ。プロンプトをコピーして AI（Claude / Cursor / Codex など）に貼り、サイトを生成させる使い方を想定している。
+- **[Supahero](links/link-inspiration/supahero-io.md)**  free / Supahero
+  - Web サイトのファーストビュー（ヒーローセクション）だけを集めた作例ライブラリ。
+- **[The Internet Designs](links/link-inspiration/theinternetdesigns-com.md)**  free / The Internet Designs
+  - X（Twitter）と Pinterest に投稿された UI デザインを収集・索引化し、デザインの参考として引けるようにする。ポストの「find beautifully designed websites」に対応する。
+- **[UIAble](links/link-inspiration/uiable.com-uiable.md)** ⚑  freemium
+  - ShadcnベースのUIコンポーネント、ブロック、テンプレートを使って、Webアプリの画面作成を支援するサービス。
+- **[recent.design](links/link-inspiration/https-recent.design.md)** ⚑  @abir35627
+  - Web・ブランド・モーション・印刷の作例と求人を掲載するrecent.design。
+- **[shadcn/ui](links/link-inspiration/ui.shadcn.com-shadcn-ui.md)**  free
+  - デザインシステムを構築するためのUIコンポーネントと、プロジェクトへコンポーネントを配布する仕組みを提供する。
+- **[uilabs — 動きのあるUI部品集](links/link-inspiration/uilabs.dev.md)** ⚑  uilabs — 動きのあるUI部品集
+  - React UIの操作とモーションの実装例を調べる小さな部品集。
+- **[〖週刊〗今日から始めるAI生活](links/link-inspiration/tetumemo.m-newsletter.com-ai.md)** ⚑
+  - AI活用に関する記事を週刊で届けるニュースレター。
+- **[投胎模拟器「中国版」](links/link-inspiration/toutai.cc.md)** ⚑
+  - 地域別の出生データを使い、仮に生まれ直す場合の地域などを表示するオンラインシミュレーター。
+
 ### リンク（素材・アイコン・3D）（30）
 
 - **[801-30B-A3B Tiny-SFT Dataset](links/link-asset/huggingface.co-801-30b-a3b-tiny-sft-dataset.md)** ⚑  free
@@ -4690,69 +4756,6 @@
   - ホバー・クリック・ループのフィードバックをUIへ組み込むアイコン素材。
 - **[背景ガチャ（九龍城砦セット＋パース補助線）](links/link-asset/tools.oyasumi-gamedev.com-haikeigacha.md)** ⚑  free / おやすみゲーム開発部（MIYADAIKU）
   - 漫画・イラストの背景を、ブラウザ上で部品を組み合わせて作る無料ツール。3Dモデリングなしで、部屋・建物・街並みのラフを作る。
-
-### リンク（作例・インスピレーション）（30）
-
-- **[Agent Skills](links/link-inspiration/agentskills.io-agent-skills.md)**
-  - AIエージェントに専門知識や作業手順を追加するための、軽量なオープン形式。公式仕様では、スキルは最低限SKILL.mdを含むディレクトリとして定義されている。
-- **[Any Video Into A Magazine](links/link-inspiration/x.ai-any-video-into-a-magazine.md)** ⚑
-  - YouTubeチャンネルやポッドキャストの新しいエピソードを週刊マガジンにまとめるGrok Bot。
-- **[BestAIBuilder](links/link-inspiration/bestaibuilder-website.md)**  free / BestAIBuilder
-  - AI サイトビルダーを横並びで比較するためのランキングサイト。「同じブリーフで全ツールにサイトを作らせ、craft / speed / control / value で採点した」という前提を掲げ、101ツールを順位付けしている。
-- **[Claude Code に Blender のシーンをコードで書かせて voxel キャラを踊らせる手順（投稿）](links/link-inspiration/x.com-claude-code-blender-voxel.md)** ⚑  free / @Y0urDumble (Dumble)
-  - AI インフルエンサー生成で問題になる「顔のドリフト」を、3D モデル（ファイルとして固定される資産）に置き換えて回避する。投稿者は、Blender の UI を一切開かず、Claude Code に Python を書かせて headless 実行させ、voxel キャラのモデリング→リグ→ダンスまで通したと主張して
-- **[Cravely](links/link-inspiration/gdgoau-food.vercel.app-cravely.md)** ⚑  free / GDG OAU
-  - フードデリバリーの注文から追跡までのUIを参照する。
-- **[Design Details — Webデザイン参考ライブラリ](links/link-inspiration/designdetails.io.md)** ⚑  Design Details — Webデザイン参考ライブラリ
-  - 実在サイトの全体構成・動き・フォント・配色をまとめて調べる。
-- **[Design Spells](links/link-inspiration/designspells.com.md)** ⚑  Design Spells
-  - 製品にある小さな遊び心・イースターエッグ・動きの事例集。
-- **[Detail — UIの小さな設計判断集](links/link-inspiration/detail.design.md)** ⚑  Detail — UIの小さな設計判断集
-  - UIの細部を設計・操作・動き・文章・アクセシビリティの観点から調べる。
-- **[Font In Logo](links/link-inspiration/fontinlogo.com-font-in-logo.md)** ⚑  freemium
-  - 有名ブランドなどのロゴに使われている書体を探すためのオンラインディレクトリ。
-- **[Greg1（@greg13e）— 実在の群集映像にAIキャラを1体だけ合成するTikTokアカウント](links/link-inspiration/tiktok.com-greg1-greg13e-ai-1-tiktok.md)** ⚑  free / TikTok @greg13e（紹介したX投稿は @Y0urDumble）
-  - 実在の場所・実在の群集が写る映像に、AIで作ったキャラクターを1体だけ合成し、その場に居合わせたように見せるショート動画フォーマットの実例。生成モデルの手順書ではなく、完成して回っている運用アカウントを観察するための参照先として使う。
-- **[Inspora](links/link-inspiration/inspora-design.md)**  Inspora
-  - 最近のビジュアルデザイン／クリエイティブワークを厳選して並べる作例アーカイブ。Web、ブランディング、プロダクト、モーション、イラスト、3D、印刷までを1つのブラウズ形式で扱う。
-- **[Kurage フォロワーポータル](links/link-inspiration/exbridge.jp-kurage.md)** ⚑  free
-  - 株式会社エクスブリッジが運営する、Xでつながった企業やインフルエンサーを紹介する非公式ポータルです。企業紹介は公式サイトや公式アカウントで公開された情報をもとに1社1ページで掲載すると説明しています。
-- **[Land-book](links/link-inspiration/https-land-book.com.md)** ⚑  @abir35627
-  - ランディングページの視覚的な参考例を探すデザインギャラリーLand-book。
-- **[Landdding](links/link-inspiration/landdding-com.md)** ⚑  Landdding
-  - ランディングページの作例を毎日／毎週キュレーションするギャラリー。デザインの参考を探す用途。
-- **[Launch Videos Gallery](links/link-inspiration/launchvideos-gallery.md)**  free / Launch Videos Gallery
-  - X 上で共有されたプロダクトローンチ動画を日次で集めた作例ギャラリー。ローンチ動画の構成や演出を参考にするためのもの。
-- **[Minimal Gallery](links/link-inspiration/minimal.gallery-minimal-gallery.md)**
-  - クリエイターの制作活動を支援する、厳選ウェブサイトのデザインインスピレーションギャラリー。
-- **[Mosquito Man — 段ボールとアルミホイルの即席マスクで撮った14秒一発撮り動画（@Bober_smart が紹介）](links/link-inspiration/x.com-mosquito-man-14-bober_smart.md)** ⚑  free / @Bober_smart（紹介者。映像の原作者は投稿に記載なし）
-  - AI生成を使わず、家庭にある素材だけで作った「異形の見た目」で短尺動画の冒頭0.5秒を止める、という発想の参照例。@Bober_smart が2026-10-22に「ドイツの23歳が24時間で6M再生、費用$0、これはAIではなく実在の人物」と紹介して拡散した。
-- **[Nemotron 3.5 Bolt ローカル実行ガイド](links/link-inspiration/unsloth.ai-nemotron-3.5-bolt.md)** ⚑  free
-  - NVIDIA Nemotron 3.5 Boltをローカルで実行するためのUnsloth GGUFガイド。
-- **[Opus Edit Machine](links/link-inspiration/opus-edit-machine.vercel.app-opus-edit-machine.md)** ⚑  free / Dumble (@Y0urDumble)
-  - 「40分の生素材が58秒の縦動画になるまで」を、8つの工程（station）に分解して体感するためのブラウザ教材。実際に動画を編集するツールではなく、各工程で何を判断しているか・どこを間違えやすいかを3Dデスク上で再現する。制作者は映像編集者・モーションデザイナーで、AI 編集パイプラインの工程分解を示す目的で作られて
-- **[Refero Styles](links/link-inspiration/styles.refero.design-refero-styles.md)** ⚑
-  - 実在するプロダクトサイトのデザインを参考にし、AIコーディングツール等で使えるDESIGN.md形式のスタイル情報を探すためのサイト。
-- **[Ripplix](links/link-inspiration/ripplix.com.md)** ⚑  freemium / Ripplix
-  - 実在アプリのUIアニメーションから、動きと再現指示を学ぶ。
-- **[Scrolltide](links/link-inspiration/scrolltide-co.md)**  paid / Scrolltide
-  - スクロールに連動して動く「シネマティックなWebサイト」を作るための、プロンプトとテンプレートのライブラリ。プロンプトをコピーして AI（Claude / Cursor / Codex など）に貼り、サイトを生成させる使い方を想定している。
-- **[Supahero](links/link-inspiration/supahero-io.md)**  free / Supahero
-  - Web サイトのファーストビュー（ヒーローセクション）だけを集めた作例ライブラリ。
-- **[The Internet Designs](links/link-inspiration/theinternetdesigns-com.md)**  free / The Internet Designs
-  - X（Twitter）と Pinterest に投稿された UI デザインを収集・索引化し、デザインの参考として引けるようにする。ポストの「find beautifully designed websites」に対応する。
-- **[UIAble](links/link-inspiration/uiable.com-uiable.md)** ⚑  freemium
-  - ShadcnベースのUIコンポーネント、ブロック、テンプレートを使って、Webアプリの画面作成を支援するサービス。
-- **[recent.design](links/link-inspiration/https-recent.design.md)** ⚑  @abir35627
-  - Web・ブランド・モーション・印刷の作例と求人を掲載するrecent.design。
-- **[shadcn/ui](links/link-inspiration/ui.shadcn.com-shadcn-ui.md)**  free
-  - デザインシステムを構築するためのUIコンポーネントと、プロジェクトへコンポーネントを配布する仕組みを提供する。
-- **[uilabs — 動きのあるUI部品集](links/link-inspiration/uilabs.dev.md)** ⚑  uilabs — 動きのあるUI部品集
-  - React UIの操作とモーションの実装例を調べる小さな部品集。
-- **[〖週刊〗今日から始めるAI生活](links/link-inspiration/tetumemo.m-newsletter.com-ai.md)** ⚑
-  - AI活用に関する記事を週刊で届けるニュースレター。
-- **[投胎模拟器「中国版」](links/link-inspiration/toutai.cc.md)** ⚑
-  - 地域別の出生データを使い、仮に生まれ直す場合の地域などを表示するオンラインシミュレーター。
 
 ### 3D・モーション（13）
 
@@ -10256,6 +10259,7 @@
 - [Landdding](links/link-inspiration/landdding-com.md) — unverified / 一覧の掲載は個別機能の実行確認ではない。 今回の動作・推論・生成・性能は未検証。
 - [Mosquito Man — 段ボールとアルミホイルの即席マスクで撮った14秒一発撮り動画（@Bober_smart が紹介）](links/link-inspiration/x.com-mosquito-man-14-bober_smart.md) — unverified / 【主張と実測】投稿は「ドイツの23歳が24時間で6M再生、費用$0、AIではなく実在の人物、アルミホイル・段ボール・テープ、編集なしの一発撮り」と主張するが、確認できたのは映像そのものの性質だけ。(1) 動画は実取得でき（HTTP 200、7,012,859 bytes、14.164秒、1080x1558、60fps、H.264/AAC）、ffmpeg のシーン検出（閾値0.25）でカット点は0、音声は0.25秒窓56個すべて非無音で連続しており、「一発撮り・編集なし」という主張とは矛盾しない。ただし連続ショットであることは撮影が無編集だった証明ではない。(2) フレーム（0/2/4/6/8/10/12秒）で見えた意匠は、肌色の布/テープで覆った頭、白い円盤に黒丸の巨大な目、額から顎へ垂れる細長い紙/段ボールの帯（蚊の口吻に見立てた鼻、先端に赤い着色）、左右に突き出すしわくちゃのアルミホイル、細い棒（串/ストロー状）、無地のベージュのトレーナー、背景は灰色の縦プリーツのカーテン。文字・ロゴ・ウォーターマークは無し。素材の内訳は投稿の説明（ホイル・段ボール・テープ）と概ね一致するが、テープの使用箇所や接着方法は判別できない。(3) 音声は連続した有声（支配周波数 約225Hz、倍音構造あり）だが、内容（蚊の羽音の物真似か、声か）は聴取していないため未確認。(4) この投稿自体の実測は views 4,561 / likes 87 / bookmarks 25（2026-11-08）。「24時間で6M再生」は元動画の数字で、元の投稿者・アカウント・原典URLが投稿にも動画にも無く、こちらでは確認できていない（同日時点でこの紹介投稿は6Mに全く届いていない）。(5) 映像の原作者・撮影者・公開日・初出プラットフォームは不明。@Bober_smart は「ドイツの23歳」と紹介するだけで本人特定につながる情報が無く、クレジット無しの転載の可能性がある。したがって権利・許諾は未確認で、この動画をそのまま再配布してはいけない。【引用リンクの注意】投稿は自分の旧投稿（2078784709253841039、2026-07-19）を引用しているが、そのt.coはX Article 2078778232250183680「Claude Second Brain & Folder Workflow: The Complete Guide」（Markdownフォルダ＋CLAUDE.md索引の解説、6,504 chars）に解決する。内容は本動画（蚊男の工作）と無関係な過去記事の自己宣伝であり、「下に置いたセットアップ」等の配布物ではない。記事自体はログイン必須（未ログインはログインリダイレクト、HTTP 200）。
 - [Nemotron 3.5 Bolt ローカル実行ガイド](links/link-inspiration/unsloth.ai-nemotron-3.5-bolt.md) — unverified / 投稿の「24GB RAMで動作」はUnslothの目安と概ね一致するが、ガイドは74B-A9Bの短いコンテキストで24～32GB RAMとし、メモリはコンテキストや実行環境で変動、画像・動画入力には追加メモリが必要としている。「top-tier performance」は投稿者の評価で、当該ガイドの記載だけでは独立に確認できない。
+- [OpenGame Game UI Database](links/link-inspiration/opengame.io-opengame-game-ui-database.md) — unverified / 掲載数や無料・アカウント不要という条件はOpenGameの説明に基づく。独立した動作・件数検証は行っていない。画面とクリップは実ゲームのキャプチャではなく、OpenGameの説明では生成物。
 - [Opus Edit Machine](links/link-inspiration/opus-edit-machine.vercel.app-opus-edit-machine.md) — unverified / ページ自身が『The footage, timings and counts are a simulation for teaching, not a benchmark.』と明記しており、40:12 → 00:58 は画面内の固定値であって実測ではない。動作するのは3Dデスクの操作と、工程ごとのプロンプトのコピーまで。プロンプトを Claude に渡して実際に58秒の編集が出るかは未検証。投稿の『Opus 5.5 が After Effects を代替した』も投稿者の主張で、Anthropic 公式に動画編集向け pre-built skill はない（文書系4種のみ）。なお Claude Opus 5.5 自体の存在は Anthropic 公式で確認できる（2026-09-22 公開、$4/$20 per MTok）。
 - [Pietro Schirano「LINEA GT」—永続モードでレーシングゲームを制作した作例](articles/2026-12-11-author-pietro-schirano-linea-gt.md) — unverified / 作者は完成したゲームの全機能を列挙しているが、実行可能なゲーム本体や全文プロンプト、制作過程の詳細はこの投稿から確認できない。記載された機能・制作時間は作者の説明であり、実用性や再現性は未確認。
 - [Refero Styles](links/link-inspiration/styles.refero.design-refero-styles.md) — unverified / サイトはBetaと表示。2,000+件はサイトの自己申告で実数未確認。掲載スタイルはReferoが生成した記録で、公式ブランドガイドではない。投稿者が述べるデザイン品質や価格差を埋める効果は確認できない。料金は公式ページに明記がなく不明。登録要否についても公式ページに明示的な説明はない。
@@ -10941,6 +10945,7 @@
 - [人人都能用英语（リポジトリ内の書籍資料）](entries/other/zuodaotech-everyone-can-use-english.md) — unverified / 投稿者は李笑来の過去の著作で無料入手可能と述べていますが、添付READMEでは著者と無料提供の条件を確認できません。READMEには依存関係と実行条件の記載もありません。
 - [LangExtract](entries/other/google-langextract.md) — unverified / 提示されたREADMEでは、日本語を含む対応言語の範囲は確認できない。
 - [PDFMathTranslate](entries/other/pdfmathtranslate-pdfmathtranslate.md) — unverified / 翻訳精度、レイアウトの保持度、実行速度、実験的OCRの品質、CLIとMCPの動作は独立検証していない。mainブランチの記載と配布版の機能差、最新リリースのタグと公開日時、翻訳サービスごとの料金とデータ取扱条件は未確認。
+- [清华大学计算机系课程攻略（REKCARC-TSC-UHT）](entries/other/pkuanonym-rekcarc-tsc-uht.md) — unverified / README未逐项说明课程资料的当前适用性；课程内容或要求变化后，旧资料可能不再适用。作业资料仅供学习参考，提交时应遵守课程与学校的学术规范。
 - [CasaOS](entries/other/icewhaletech-casaos.md) — unverified / 投稿にある「30分で構築」「月42ドルの節約」や、Netflix・Google Photos・Dropbox・1Passwordの代替としての効果はREADMEで確認できない。ImmichとVaultwardenの掲載もREADMEでは確認できない。
 - [Medusa](entries/other/medusajs-medusa.md) — unverified / オープンコア。GitHubのライセンス測定値はunknown。READMEではコアはMIT、RBAC・OIDC認証・監査のEnterprise Editionパッケージは商用契約が必要と記載。日本語対応は不明。 GitHub APIでライセンスを確認できていません。
 - [MediaPipe](entries/other/google-ai-edge-mediapipe.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
