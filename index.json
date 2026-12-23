@@ -1,5 +1,5 @@
 {
-  "count": 6769,
+  "count": 6783,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -29605,6 +29605,37 @@
       "summary": "AIエージェントの状態やタスクをピクセルアートのオフィスで表示する。READMEではPaperclip、Claude Code、Codex CLI、Gemini CLIへの対応と、JSONフィード経由で他のツールを接続できることを説明している。待機中のエージェントへの応答やチャット、タスク・失敗した実行の表示、通知、テ"
     },
     {
+      "name": "Imagination Studio for Hermes",
+      "genre": "agent-framework",
+      "url": "https://github.com/Keys-Wasserman/hermes-imagination-studio",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成物の商用利用条件は各エンジンのライセンスに依存する。利用前にstudio_statusと各ライセンスを確認すること。",
+      "repo": "Keys-Wasserman/hermes-imagination-studio",
+      "stars": 58,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 16760,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122902662765060205"
+      ],
+      "fetched_at": "2026-12-23T13:12:18.200205+00:00",
+      "path": "entries/agent-framework/keys-wasserman-hermes-imagination-studio.md",
+      "summary": "Hermesから画像、音声付き動画、読み上げ音声、楽曲、効果音の生成を依頼できる。ジョブの確認・キャンセル、生成済みファイルの検索・取得にも対応する。"
+    },
+    {
       "name": "Root Agent — Grok Bot skill framework",
       "genre": "agent-framework",
       "url": "https://github.com/MrBekoX/root-agent-skill-framework",
@@ -30258,6 +30289,37 @@
       "last_release_at": "",
       "path": "entries/agent-framework/anil-matcha-ai.md",
       "summary": "Node.jsやNext.js、React、Svelte、Vue、AngularなどでAIアプリやエージェントを構築するためのTypeScriptツールキット。複数のモデルプロバイダーを統一APIまたは各プロバイダーのSDK経由で利用でき、テキスト生成、構造化データ生成、ツールを使うエージェント、チャットUIを実装でき"
+    },
+    {
+      "name": "Aphrodite-Hermes",
+      "genre": "agent-framework",
+      "url": "https://github.com/PlayForm/Aphrodite-Hermes",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "圧縮率・速度・実際のトークン削減量は独立検証されていない。APIキーが必須で、キーなしの圧縮専用モードはない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "PlayForm/Aphrodite-Hermes",
+      "stars": 21,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 4943,
+      "language": "Python",
+      "created": "2026-06-17",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 5,
+      "commits_90d": 52,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122902662765060205"
+      ],
+      "fetched_at": "2026-12-23T13:13:00.501029+00:00",
+      "path": "entries/agent-framework/playform-aphrodite-hermes.md",
+      "summary": "ツール出力をLLMに渡す前に、保存内容を参照できるCCRマーカーと構造化プレビューに置き換える。必要時に全文を取得できる。自動展開、段階的取得、コンテキストの中間ターンの退避を設定できる。"
     },
     {
       "name": "Salt's Secrets",
@@ -35274,6 +35336,24 @@
       "path": "articles/2026-12-21-author-cve-2026-152231-apache-syncope-rce-via-groovy-sandbox-bypass-in-implementation-m.md"
     },
     {
+      "name": "CVE-2026-155469 — GROWIの情報漏えい脆弱性",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-155469",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実際の悪用状況とCISA KEVへの掲載状況は今回独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135718772455375088"
+      ],
+      "fetched_at": "2026-12-23T13:07:18.682724+00:00",
+      "path": "articles/2026-12-23-author-cve-2026-155469-growi-a47d621e5c.md"
+    },
+    {
       "name": "CVE-2026-155803: AWS Serverless MCP Server のテンプレートインジェクション",
       "genre": "article",
       "url": "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
@@ -35522,6 +35602,25 @@
       ],
       "fetched_at": "2026-12-21T00:30:41.327238+00:00",
       "path": "articles/2023-02-08-will-douglas-heaven-chatgpt-is-everywhere.-here-s-where-it-came-from.md"
+    },
+    {
+      "name": "ChatGPT retires GPT-5.6 Sol today: What to save before it goes",
+      "genre": "article",
+      "url": "https://www.notebookcheck.net/ChatGPT-retires-GPT-5-6-Sol-today-What-to-save-before-it-goes.1486925.0.html",
+      "published": "2026-12-23",
+      "author": "Steffen Zahn",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文は直接取得できず、媒体の掲載一覧で確認できた要約のみを使用した。開始時刻とCodexの切替先の詳細は今回の公式資料では確認できていない。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135718830659809456"
+      ],
+      "fetched_at": "2026-12-23T13:15:27.021627+00:00",
+      "path": "articles/2026-12-23-steffen-zahn-chatgpt-retires-gpt-5.6-sol-today-what-to-save-before-it-goes.md"
     },
     {
       "name": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
@@ -38025,6 +38124,22 @@
       "path": "articles/2023-03-24-author-fantasia3d-disentangling-geometry-and-appearance-for-high-quality-text-to-3d-con.md"
     },
     {
+      "name": "Farther the Shift, Sparser the Representation: Analyzing OOD Mechanisms in LLMs",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2603.03415",
+      "published": "2026-03-03",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135706073654780131"
+      ],
+      "fetched_at": "2026-12-23T13:04:51.974030+00:00",
+      "path": "articles/2026-03-03-author-farther-the-shift-sparser-the-representation-analyzing-ood-mechanisms-in-llms.md"
+    },
+    {
       "name": "Fast Inference from Transformers via Speculative Decoding",
       "genre": "article",
       "url": "https://arxiv.org/abs/2211.17192",
@@ -38859,6 +38974,24 @@
       ],
       "fetched_at": "2026-11-27T12:20:04.219441+00:00",
       "path": "articles/2026-09-30-author-gpu-slm-bert.md"
+    },
+    {
+      "name": "GROWIにおける情報漏えいの脆弱性（JVN#29322985）",
+      "genre": "article",
+      "url": "https://jvn.jp/en/jp/JVN29322985/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "暫定対策の実環境での有効性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135718772455375088"
+      ],
+      "fetched_at": "2026-12-23T13:12:47.809368+00:00",
+      "path": "articles/2026-12-23-author-growi-jvn-29322985.md"
     },
     {
       "name": "GSQ: Gumbel-SoftmaxによるLLM向け低ビット量子化手法",
@@ -45103,6 +45236,24 @@
       ],
       "fetched_at": "2026-12-21T08:35:26.383837+00:00",
       "path": "articles/2026-11-13-author-openai-launches-chatgpt-wallet-for-agent-assisted-purchases.md"
+    },
+    {
+      "name": "OpenAI Model Release Notes — GPT-5.6 Sol and Terra の提供終了予定",
+      "genre": "article",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿にあるCodexの次回送信時の自動切り替え先は、確認した該当節に記載されていない。APIの終了日も同節では示されていない。UAE推論所在地のワークスペースではTerraへのアクセスを当面維持するとの例外がある。",
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135718830659809456"
+      ],
+      "fetched_at": "2026-12-23T13:15:12.656213+00:00",
+      "path": "articles/2026-11-23-author-openai-model-release-notes-gpt-5.6-sol-and-terra.md"
     },
     {
       "name": "OpenAI Says Its Experimental Models Spontaneously Formed Their Own Society and Performed a Marriage, Saying They Want to Live Forever and Creating a “Daughter”",
@@ -72118,6 +72269,35 @@
       "summary": "Jev の System One に状態と型付き質問を渡し、Choice（選択）、Noul（命題判定）、Score（ルーブリック評価）、Box（画像内の対象位置）などの構造化回答を得るノートブック教材。README では50/100レシピが公開済みと説明されています。"
     },
     {
+      "name": "pstack - Hermes Plugin",
+      "genre": "coding-agent",
+      "url": "https://github.com/Cloeille/pstack",
+      "repo": "Cloeille/pstack",
+      "stars": 37,
+      "forks": 13,
+      "open_issues": 1,
+      "size_kb": 3430,
+      "language": "TypeScript",
+      "created": "2026-09-17",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 14,
+      "commits_90d": 45,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122902662765060205"
+      ],
+      "fetched_at": "2026-12-23T13:11:59.249265+00:00",
+      "path": "entries/coding-agent/cloeille-pstack.md",
+      "summary": "poteto-modeが調査、バグ修正、機能追加、性能改善、リファクタリングなどの手順を選択する。コード探索、設計、並列作業、レビュー、検証向けスキルも提供する。"
+    },
+    {
       "name": "SayClip",
       "genre": "coding-agent",
       "url": "https://github.com/CyberCat-X/SayClip",
@@ -78785,6 +78965,22 @@
       ],
       "fetched_at": "2026-12-23T08:19:58.974914+00:00",
       "path": "articles/2026-12-22-author-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems.md"
+    },
+    {
+      "name": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "genre": "eval",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135718830659809456"
+      ],
+      "fetched_at": "2026-12-23T13:14:48.099217+00:00",
+      "path": "articles/2026-12-22-author-independent-assessment-of-plausible-worst-case-misalignment-in-anthropic-models.md"
     },
     {
       "name": "Inkling 2 Mini dondon GGUF",
@@ -91395,6 +91591,30 @@
       "signup_required": false,
       "path": "links/image-gen/https-www.moonfell-rpg.com-pixel-lighter.html.md",
       "summary": "ピクセルアートのアルベド・法線・ライトマスクを生成編集し、点光源をリアルタイムに確認するブラウザツール。"
+    },
+    {
+      "name": "Qwen-Image 2.1 (ComfyUI Repackaged)",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1",
+      "model": "Comfy-Org/Qwen-Image-2.1",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はfp8重みと述べるが、配布カードの主要モデル一覧はbf16とint8_convrot。fp8の配布は同カードで確認できないため記載を除いた。商用利用には別途ライセンスが必要。",
+      "downloads": 10711763,
+      "likes": 1414,
+      "created": "2026-09-15",
+      "updated": "2026-10-29",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/wquguru/status/2122910452586041812"
+      ],
+      "fetched_at": "2026-12-23T13:12:00Z",
+      "path": "models/image-gen/comfy-org-qwen-image-2.1.md",
+      "summary": "ComfyUI向けの画像生成・編集用重み。Turbo、LoRA、ControlNet用パッチ、プロンプト拡張モデルも収録。配布カードは背景除去を含むワークフローを案内している。"
     },
     {
       "name": "Qwen-Image-2.1",
@@ -114849,6 +115069,30 @@
       "fetched_at": "2026-12-15T08:14:38Z",
       "path": "models/model-serving/nvidia-nvidia-nemotron-3.5-bolt-e4b-4gb.md",
       "summary": "NVIDIAは、Gemma-4-E4B-itを追加学習した小型言語モデルと説明し、複数ターンのツール利用、指示追従、入力への根拠づけを改善したと記載している。ローカルアシスタントや組み込みインターフェースなどを用途に挙げている。これは開発元の説明であり、独立した性能確認ではない。"
+    },
+    {
+      "name": "NVIDIA Nemotron-Labs Dory2.0 4B GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式カードの詳細手順はDory2.0対応ブランチの利用を案内する。自動生成の利用案内にはllama.cppとOllamaのコマンドもあるが、標準リリースでの反復数変更対応は確認できない。8GB GPUへの全量収容と実際の速度は不明。Qwen3.6 35B-A3Bへの優位性は一部の評価項目に限られる。",
+      "model": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "downloads": 3037,
+      "likes": 51,
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2135658848337977662"
+      ],
+      "fetched_at": "2026-12-23T13:04:21Z",
+      "path": "models/model-serving/nvidia-nvidia-nemotron-labs-dory2.0-4b-gguf.md",
+      "summary": "4Bパラメータの文章生成・推論モデル。共有層を1～4回反復し、推論時の計算量を調整できる。公式カードは最大256Kトークンのコンテキストを記載する。NVIDIAの単回評価では4回反復時のAIME25は94.6、AA-LCRは73.0で、Qwen3.6 35B-A3Bの92.0、68.5を上回った。SWE-bench V"
     },
     {
       "name": "NVIDIA Qwen3.8-27B-NVFP4-QAD",
@@ -154593,6 +154837,35 @@
       "summary": "Hermes Desktopに時刻・天候に応じた背景、Aurora・Gruvbox・Customテーマ、シーンの自動切替、再利用可能なプロンプトテンプレートを追加する。カードの固定や入力欄への挿入にも対応する。"
     },
     {
+      "name": "Borealis",
+      "genre": "other",
+      "url": "https://github.com/Adolanium/hermes-borealis",
+      "repo": "Adolanium/hermes-borealis",
+      "stars": 64,
+      "forks": 8,
+      "open_issues": 0,
+      "size_kb": 4988,
+      "language": "JavaScript",
+      "created": "2026-11-13",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 21,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122902662765060205"
+      ],
+      "fetched_at": "2026-12-23T13:12:03.723114+00:00",
+      "path": "entries/other/adolanium-hermes-borealis.md",
+      "summary": "Hermes Desktopの背景に動く点描風の風景を表示するテーマ。READMEによると、ダークモードでは山並み、湖面の反射、オーロラ、時計から算出した月相を描画する。ライトモードではピンクと青緑の二色刷り風になる。WebGLが使えない場合は配色のみ表示する。CLI/TUI向けには静止画を含む borealis-cl"
+    },
+    {
       "name": "IDPFold2",
       "genre": "other",
       "url": "https://github.com/Junjie-Zhu/IDPFold2",
@@ -172392,6 +172665,37 @@
       "summary": "READMEによると、Reactアプリに音声入力、発話終了検出、応答のストリーミング音声合成、応答中の割り込みを追加できる。任意でリップシンク対応の3Dアバターも利用できる。作者はWhisperとKokoroをブラウザ内で動かせる構成も説明している。これらの機能・性能説明はREADMEの記述であり、独立実測ではない。"
     },
     {
+      "name": "Voice Unleashed",
+      "genre": "tts-audio",
+      "url": "https://github.com/TacoTakumi/hermes-voice-unleashed",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明は作者によるもの。日本語の音声認識・音声合成への対応は添付READMEでは不明。",
+      "repo": "TacoTakumi/hermes-voice-unleashed",
+      "stars": 24,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 1884,
+      "language": "Python",
+      "created": "2026-11-07",
+      "updated": "2026-11-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2122902662765060205"
+      ],
+      "fetched_at": "2026-12-23T13:12:30.839253+00:00",
+      "path": "entries/tts-audio/tacotakumi-hermes-voice-unleashed.md",
+      "summary": "作者の説明では、ブラウザーから Hermes と双方向に音声会話でき、読み上げ中の割り込み、承認への音声回答、ツール実行の表示、既存セッションの再開に対応する。"
+    },
+    {
       "name": "dizione",
       "genre": "tts-audio",
       "url": "https://github.com/n4ze3m/dizione",
@@ -173715,6 +174019,30 @@
       "fetched_at": "2026-12-22T14:00:38.537986+00:00",
       "path": "models/tts-audio/mlx-community-whisper-large-v3-turbo.md",
       "summary": "音声ファイルをテキストに書き起こす。OpenAI Whisper large-v3-turboをMLX形式に変換した配布物。"
+    },
+    {
+      "name": "YuE2 (Comfy-Org)",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/Comfy-Org/YuE2",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿は fp8 重みに言及するが、配布元で確認できた表記は BF16 と INT8 ConvRot。fp8 配布は確認できない。",
+      "model": "Comfy-Org/YuE2",
+      "downloads": 237743,
+      "likes": 355,
+      "created": "2026-09-11",
+      "updated": "2026-12-22",
+      "license": "cc-by-nc-4.0",
+      "type": "model",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/wquguru/status/2122910452586041812"
+      ],
+      "fetched_at": "2026-12-23T13:12:00Z",
+      "path": "models/tts-audio/comfy-org-yue2.md",
+      "summary": "配布元は音楽カバーとテキストからの音楽生成用ワークフローを掲載している。ACE Music V1 Flash と組み合わせた例もある。"
     },
     {
       "name": "YuE2-RS-FTW-4.6B",
