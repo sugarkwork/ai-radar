@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 6904 件 — リポジトリ 4655, リンク集 201, 記事 1568, モデル 463, プロンプト 17 / ⚑ 要確認 5907 件
+収録 6911 件 — リポジトリ 4662, リンク集 201, 記事 1568, モデル 463, プロンプト 17 / ⚑ 要確認 5913 件
 
-## リポジトリ（4655）
+## リポジトリ（4662）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1399）
+### その他（1402）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -548,6 +548,7 @@
 | [Aliens Eye](entries/other/arxhr007-aliens_eye.md) | 4,836 | 573 | 週次 | 19 | 2026-11-15 | 2026-11-17 | 2026-12-23 | MIT |
 | [Blockscout](entries/other/blockscout-blockscout.md) ⚑ | 4,798 | 3,241 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-23 | unknown |
 | [Awesome OSINT Arsenal](entries/other/rawfilejson-awesome-osint-arsenal.md) ⚑ | 4,770 | 773 | 停滞 | 0 | 2026-08-29 | 2026-12-20 | 2026-12-23 | MIT |
+| [Kudu](entries/other/adventdevinc-kudu.md) ⚑ | 4,745 | 384 | 毎日 | 39 | 2026-12-22 | 2026-12-23 | 2026-12-23 | MIT |
 | [BewlyCat](entries/other/keleus-bewlycat.md) ⚑ | 4,738 | 185 | 毎日 | 100+ | 2026-11-21 | 2026-11-22 | 2026-12-23 | unknown |
 | [Internet Pi](entries/other/geerlingguy-internet-pi.md) ⚑ | 4,722 | 486 | 月次 | 2 | 2026-11-22 | 2026-11-23 | 2026-12-23 | MIT |
 | [Oink](entries/other/oinkvm-oink.md) ⚑ | 4,722 | 420 | 月次 | 0 | 2026-12-22 | 2026-12-22 | 2026-12-23 | GPL-3.0 |
@@ -582,6 +583,7 @@
 | [PRAW](entries/other/praw-dev-praw.md) ⚑ | 4,315 | 503 | 週次 | 10 | 2026-12-22 | 2026-12-23 | 2026-12-23 | BSD-2-Clause |
 | [Rizin](entries/other/rizinorg-rizin.md) ⚑ | 4,309 | 780 | 毎日 | 100+ | 2026-12-14 | 2026-12-14 | 2026-12-23 | LGPL-3.0 |
 | [Yogurt](entries/other/frigadehq-yogurt.md) ⚑ | 4,279 | 410 | 毎日 | 100+ | 2026-12-06 | 2026-12-07 | 2026-12-23 | MIT |
+| [LiYing（丽影）](entries/other/aoguai-liying.md) | 4,260 | 420 | 月次 | 0 | 2026-11-16 | 2026-12-23 | 2026-12-23 | AGPL-3.0 |
 | [Agentic Design Patterns — 学習用PDF・Notebook](entries/other/evoiz-agentic-design-patterns.md) ⚑ | 4,253 | 655 | 停滞 | 0 | 2026-07-24 | 2026-12-13 | 2026-12-23 | unknown |
 | [Surge XT](entries/other/surge-synthesizer-surge.md) ⚑ | 4,240 | 530 | 毎日 | 39 | 2026-12-16 | 2026-12-19 | 2026-12-23 | GPL-3.0 |
 | [build123d](entries/other/build123d-build123d.md) ⚑ | 4,231 | 395 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-23 | Apache-2.0 |
@@ -1319,6 +1321,7 @@
 | [Agent Bounties](entries/other/daydreamsai-agent-bounties.md) ⚑ | 20 | 80 | 停滞 | 0 | 2025-10-30 | 2026-12-22 | 2026-12-23 | unknown |
 | [SoPDF](entries/other/somarkai-sopdf.md) ⚑ | 20 | 3 | 停滞 | 0 | 2026-04-14 | 2026-11-19 | 2026-12-23 | unknown |
 | [Metrix.Bar Dashboards](entries/other/baranwang-metrix-bar.md) ⚑ | 19 | 0 | 週次 | 7 | 2026-11-13 | 2026-11-26 | 2026-12-23 | unknown |
+| [NOIRADIX Studio](entries/other/dotlinux26-noiradix-studio.md) ⚑ | 19 | 7 | 月次 | 0 | 2026-11-16 | 2026-12-23 | 2026-12-23 | unknown |
 | [ProMatte](entries/other/scornik-promatte.md) ⚑ | 18 | 6 | 週次 | 7 | 2026-11-28 | 2026-12-07 | 2026-12-23 | GPL-2.0 |
 | [kototok（AsymScript-BPE）](entries/other/sahenjp-kototok.md) ⚑ | 18 | 1 | 毎日 | 54 | 2026-11-29 | 2026-12-06 | 2026-12-23 | Apache-2.0 |
 | [AI for Data – Data for AI](entries/other/worldbank-ai4data.md) ⚑ | 16 | 11 | 週次 | 7 | 2026-12-07 | 2026-12-22 | 2026-12-23 | unknown |
@@ -1412,7 +1415,7 @@
 | [meow](entries/other/sachinyadavaug20-meow.md) ⚑ | 0 | 0 | 毎日 | 92 | 2026-12-19 | 2026-12-20 | 2026-12-23 | MIT |
 | [no-claude-middleware](entries/other/learnmore-smart-no-claude-middleware.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-23 | unknown |
 
-### コーディングエージェント（653）
+### コーディングエージェント（654）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1715,6 +1718,7 @@
 | [Icon Design](entries/coding-agent/jaksenc-icon-design.md) ⚑ | 1,100 | 59 | 月次 | 1 | 2026-12-09 | 2026-12-23 | 2026-12-23 | MIT |
 | [Clara](entries/coding-agent/sherwinvishesh-clara.md) ⚑ | 1,078 | 167 | 毎日 | 100+ | 2026-12-18 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [gbro-cover-design](entries/coding-agent/pyang5166-gbro-cover-design.md) ⚑ | 1,063 | 119 | 停滞 | 0 | 2026-07-15 | 2026-12-20 | 2026-12-23 | unknown |
+| [Pi Bot](entries/coding-agent/pibotspace-pibot.md) ⚑ | 1,042 | 153 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [Rossark Motion Skill](entries/coding-agent/rossark0-rossark-motion-skill.md) ⚑ | 1,042 | 89 | 月次 | 0 | 2026-10-22 | 2026-12-12 | 2026-12-23 | MIT |
 | [Codex Slides](entries/coding-agent/nexu-io-codex-slides.md) ⚑ | 1,001 | 88 | 停滞 | 0 | 2026-07-21 | 2026-12-01 | 2026-12-23 | MIT |
 | [PiG](entries/coding-agent/pi-in-go-pig.md) ⚑ | 986 | 87 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | MIT |
@@ -2564,7 +2568,7 @@
 | [Musical Fountain](entries/3d-motion/themrboyd-musical-fountain.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-01-09 | 2026-12-22 | 2026-12-23 | unknown |
 | [VRM Motion Engine](entries/3d-motion/takago-vrm-motion-engine.md) ⚑ | 0 | 0 | 毎日 | 44 | 2026-12-20 | 2026-12-23 | 2026-12-23 | MIT |
 
-### エージェント基盤・スキル集（472）
+### エージェント基盤・スキル集（474）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2779,6 +2783,7 @@
 | [Easel](entries/agent-framework/zju-real-easel.md) ⚑ | 4,984 | 824 | 毎日 | 77 | 2026-11-17 | 2026-11-28 | 2026-12-23 | Apache-2.0 |
 | [agentOS](entries/agent-framework/rivet-dev-agentos.md) | 4,971 | 290 | 毎日 | 37 | 2026-12-14 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 | [DeskDive](entries/agent-framework/lymvista-deskdive.md) ⚑ | 4,903 | 536 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
+| [kagent](entries/agent-framework/kagent-dev-kagent.md) ⚑ | 4,809 | 999 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-23 | Apache-2.0 |
 | [gzh-design-skill](entries/agent-framework/isjiamu-gzh-design-skill.md) ⚑ | 4,603 | 512 | 月次 | 0 | 2026-10-21 | 2026-12-10 | 2026-12-23 | unknown |
 | [NVIDIA Agent Skills and Plugins](entries/agent-framework/nvidia-skills.md) ⚑ | 4,566 | 645 | 毎日 | 100+ | 2026-12-19 | 2026-12-21 | 2026-12-23 | Apache-2.0 |
 | [倪海厦skill · 经方中医AI](entries/agent-framework/jangviktor-web-nihaixia.md) ⚑ | 4,514 | 825 | 毎日 | 100+ | 2026-12-11 | 2026-12-12 | 2026-12-23 | unknown |
@@ -3022,6 +3027,7 @@
 | [web-api-skills](entries/agent-framework/oxylabs-web-api-skills.md) | 14 | 1 | 毎日 | 22 | 2026-11-23 | 2026-11-23 | 2026-12-23 | MIT |
 | [BeatCMO](entries/agent-framework/beatapi-beatcmo.md) ⚑ | 11 | 0 | 月次 | 2 | 2026-11-27 | 2026-11-29 | 2026-12-23 | MIT |
 | [Studio C](entries/agent-framework/heychengc-studioc.md) ⚑ | 9 | 1 | 毎日 | 89 | 2026-12-20 | 2026-12-23 | 2026-12-23 | unknown |
+| [AetherHub](entries/agent-framework/mingzi206-gh-aetherhub.md) ⚑ | 8 | 2 | 月次 | 1 | 2026-12-23 | 2026-12-23 | 2026-12-23 | unknown |
 | [ArcDirector](entries/agent-framework/danielsig-arcdirector.md) ⚑ | 7 | 3 | 月次 | 3 | 2026-12-19 | 2026-12-21 | 2026-12-23 | MIT |
 | [CoreAI](entries/agent-framework/neoxider-coreai.md) ⚑ | 7 | 4 | 月次 | 0 | 2026-12-02 | 2026-12-23 | 2026-12-23 | unknown |
 | [Pentestizer](entries/agent-framework/asimawdah-pentestizer.md) | 7 | 2 | 月次 | 0 | 2026-11-17 | 2026-12-23 | 2026-12-23 | MIT |
@@ -4490,7 +4496,7 @@
 | [SSE Conductivity Dataset & Pipeline](entries/rag/iwakirito-sse-conductivity-pipeline.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-09 | 2026-12-23 | 2026-12-23 | MIT |
 | [Second Brain Kit](entries/rag/flamingpanda101-second-brain-kit.md) | 0 | 2 | 停滞 | 0 | 2026-10-26 | 2026-11-26 | 2026-12-23 | MIT |
 
-### リンク（素材・アイコン・3D）（75）
+### リンク（素材・アイコン・3D）（76）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4555,6 +4561,7 @@
 | [Poly Haven Assets Add-on](entries/link-asset/poly-haven-polyhavenassets.md) ⚑ | 600 | 53 | 毎日 | 74 | 2026-12-01 | 2026-12-22 | 2026-12-23 | GPL-3.0 |
 | [Shisei](entries/link-asset/wquguru-shisei.md) ⚑ | 576 | 124 | 毎日 | 100+ | 2026-11-14 | 2026-11-23 | 2026-12-23 | Apache-2.0 |
 | [awesome-grokbot](entries/link-asset/kydlikebtc-awesome-grokbot.md) ⚑ | 528 | 62 | 月次 | 1 | 2026-11-16 | 2026-12-13 | 2026-12-23 | unknown |
+| [Awesome AI for Astronomy](entries/link-asset/xin-yuxiao-awesome-ai-for-astronomy.md) ⚑ | 437 | 13 | 毎日 | 77 | 2026-12-23 | 2026-12-23 | 2026-12-23 | unknown |
 | [idlerunner00/procedural-pixel-creatures](entries/link-asset/idlerunner00-procedural-pixel-creatures.md) ⚑ | 277 | 35 | 月次 | 0 | 2026-10-05 | 2026-11-23 | 2026-12-23 | MIT |
 | [ScamSniffer Crypto Phishing Domain Blocklist](entries/link-asset/scamsniffer-scam-database.md) ⚑ | 274 | 83 | 毎日 | 32 | 2026-12-16 | 2026-12-16 | 2026-12-23 | GPL-3.0 |
 | [Awesome Grok Bot](entries/link-asset/zeropointrepo-awesome-grok-bot.md) ⚑ | 151 | 66 | 月次 | 0 | 2026-10-04 | 2026-12-22 | 2026-12-23 | unknown |
@@ -8512,6 +8519,7 @@
 - [PilotDeck](entries/agent-framework/openbmb-pilotdeck.md) — unverified / 投稿の Workbuddy Bench 79.1点（Qwen3.6-35B-A3B）は README の表に該当がなく一次情報で確認できない。採用した数値は README 側のみ。
 - [Easel](entries/agent-framework/zju-real-easel.md) — unverified / README cautions that automated Xiaohongshu operations may trigger verification, rate limits, or account risk; it recommends preview and pre-publish checks followed by user-confirmed manual publishing.
 - [DeskDive](entries/agent-framework/lymvista-deskdive.md) — unverified / 確認結果（公式READMEとの相違）: 測定済みAPI値はライセンスをApache-2.0としているが、公式READMEのバッジはMIT OR Apache-2.0と記載している。READMEに合わせて掲載値をMIT OR Apache-2.0とした。
+- [kagent](entries/agent-framework/kagent-dev-kagent.md) — unverified / READMEにはリンク先の導入手順が示されていますが、手順本文は今回の資料に含まれていません。個別の実行条件や依存関係はREADME記載の範囲を超えて確認できていません。
 - [gzh-design-skill](entries/agent-framework/isjiamu-gzh-design-skill.md) — unverified / README記載の機能・効果は作者側の説明で、実用性や再現性は独立確認していない。ライセンスはREADMEのAGPL-3.0バッジに基づく。取得済みメタデータではunknownのため、LICENSE本文との照合は未確認。 GitHub APIでライセンスを確認できていません。
 - [NVIDIA Agent Skills and Plugins](entries/agent-framework/nvidia-skills.md) — unverified / 投稿の523件、422.4Kインストール、全件無料という数値・料金条件は添付READMEでは確認できない。個別プラグインや製品の利用条件は別途確認が必要。
 - [倪海厦skill · 经方中医AI](entries/agent-framework/jangviktor-web-nihaixia.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は《黄帝内经》71篇、本草345種、医案849例と述べる。対象リポジトリのREADMEは《黄帝内经》72篇、本草374種、構造化医案1,257例と叙事医案243例を記載している。 医療上の診断・助言への適性や効果は独立検証されていない。収録数は投稿とREADMEで相違する。投稿は《黄帝内经》71篇、本草345種、医案849例と述べる一方、READMEは72篇、374種、1,257例の構造化医案と243例の叙事医案を記載している。GitHub APIのlicenseはunknown。READMEのバッジはMulanPSL-2.0を表示しているが、LICENSE本文は今回の資料に含まれず、適用条件は未確認。 GitHub APIでライセンスを確認できていません。
@@ -8725,6 +8733,7 @@
 - [OpenClaw Extension](entries/agent-framework/bofai-openclaw-extension.md) — low-quality, unverified / READMEの「Use at your own risk」で、実験段階、厳密なテスト未実施、保証なしと説明されている。 インストーラーは通常モードでもAgentWalletの初期化やMCP・スキル設定を行い、クリーンモードは既存のAgentWalletデータ、MCP設定、導入済みスキルを削除するとREADMEに記載。bnbchain-mcpはPRIVATE_KEYを必要とし、AgentWallet非対応。秘密鍵をAIエージェントに扱わせる危険性と資産損失の可能性がREADMEで明記されている。ライセンスはGitHub API上でunknown。 GitHub APIでライセンスを確認できていません。
 - [BeatCMO](entries/agent-framework/beatapi-beatcmo.md) — unverified / 一次資料で未確認: 有効性。
 - [Studio C](entries/agent-framework/heychengc-studioc.md) — unverified / READMEはMITと表示するが、取得済みGitHubメタデータのライセンス識別値はunknown。音声・画像生成などの外部サービスの利用条件や料金はREADMEだけでは確定できない。合規チェックはプラットフォームの正式審査を保証しない。 GitHub APIでライセンスを確認できていません。
+- [AetherHub](entries/agent-framework/mingzi206-gh-aetherhub.md) — unverified / 機能・対応環境・手順は公式READMEの記載に基づきます。実用性と再現性は未確認です。 GitHub APIでライセンスを確認できていません。
 - [ArcDirector](entries/agent-framework/danielsig-arcdirector.md) — unverified / LM Studioを使う場合はNode.js 20以上、pnpm、チャットモデルを取得済みのLM Studioが必要とREADMEに記載。ブラウザー内でモデルを動かす代替経路はWebGPUを必要とする。READMEの実行例にあるゲームURLは入力資料で非公開化されており、開けるURLを確認できない。
 - [CoreAI](entries/agent-framework/neoxider-coreai.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Qnow](entries/agent-framework/chengus-qnow.md) — unverified / README記載の性能値・改善効果は作者の報告であり、独立検証していない。対象版のライセンスはGitHub API上で不明。 GitHub APIでライセンスを確認できていません。
@@ -10097,6 +10106,7 @@
 - [Icon Design](entries/coding-agent/jaksenc-icon-design.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [Clara](entries/coding-agent/sherwinvishesh-clara.md) — unverified / 一次資料で未確認: 技術背景。
 - [gbro-cover-design](entries/coding-agent/pyang5166-gbro-cover-design.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [Pi Bot](entries/coding-agent/pibotspace-pibot.md) — unverified / READMEに記載された機能・手順であり、実機での動作や実用性・再現性は独立に確認していません（unverified）。
 - [Rossark Motion Skill](entries/coding-agent/rossark0-rossark-motion-skill.md) — unverified / 一次資料で未確認: 依存関係。
 - [Codex Slides](entries/coding-agent/nexu-io-codex-slides.md) — unverified / README記載の「10枚以上を約4〜5分で生成」は配布者の主張で、独立した実測は確認していません。
 - [PiG](entries/coding-agent/pi-in-go-pig.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はPiGが上流TypeScriptコードベースの特性に追随すると述べるが、READMEは固定したPi 1.10.0を参照先とし、上流のすべての変更が移植済みとは主張しないとしている。投稿の追随表現を、全機能の移植済みという意味には扱えない。 READMEはPiGをpre-stableの0.xリリースと説明し、Windows対応はpreviewとしています。投稿の「上流TypeScriptコードベースの特性に追随」という説明は、READMEが「上流の変更をすべて移植済みとは主張しない」としている点と範囲が異なります。README記載の現在の対象範囲と制約を本文に反映しています。
@@ -10993,6 +11003,7 @@
 - [Poly Haven Assets Add-on](entries/link-asset/poly-haven-polyhavenassets.md) — unverified / READMEではアドオンの入手はSuperhiveでの購入またはPatreon支援者向けとされている。Poly Havenのアセット自体は無料と説明されている。料金・提供条件はREADME記載の内容で、別途確認していない。
 - [Shisei](entries/link-asset/wquguru-shisei.md) — unverified / 線画と各マップの画素整合、生成結果の一貫性、ControlNetのモデル別互換性、ZIPの中身とチェックサムは独立検証していない。リリースタグは確認済みで、公開日時は未確認。
 - [awesome-grokbot](entries/link-asset/kydlikebtc-awesome-grokbot.md) — unverified / 投稿文は15個のプロジェクトを紹介するが、このリポジトリはREADMEによるとx.ai上の公開Grok Bot設定の索引であり、15プロジェクトの一覧ではない。README記載の利用手順は、Mac・Windows・iPhoneでGrok Botを導入し、共有リンクの公開プレビューを確認してから「Add to Grok Bot」を押すというもの。共有設定は第三者提供で信頼できないものとして扱うこと、同一アカウント上のボットが単一コンピューターを共有することもREADMEに記載されている。 GitHub APIでライセンスを確認できていません。
+- [Awesome AI for Astronomy](entries/link-asset/xin-yuxiao-awesome-ai-for-astronomy.md) — unverified / READMEのライセンスバッジはCC0-1.0を示す一方、取得済みのGitHub API情報ではライセンスがunknown。ライセンスファイルの内容は今回確認できていないため、利用条件は要確認。 GitHub APIでライセンスを確認できていません。
 - [idlerunner00/procedural-pixel-creatures](entries/link-asset/idlerunner00-procedural-pixel-creatures.md) — unverified / AI画像を生成するモデルではなく手続き型生成。95%が一プロンプト由来という制作比率は作者推定。原チェック時30日commit0で実機未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [ScamSniffer Crypto Phishing Domain Blocklist](entries/link-asset/scamsniffer-scam-database.md) — unverified / 公開リストは7日遅れで、リアルタイムデータは公開リストに含まれません。READMEによると、一覧は日次更新で、リアルタイム利用にはBlocklist APIの問い合わせが必要です。一覧の判定精度や個々のドメインの現状は独立に確認していません。
 - [Awesome Grok Bot](entries/link-asset/zeropointrepo-awesome-grok-bot.md) — unverified / READMEは「検証済み」と説明していますが、この確認では掲載項目全体の検証状況を確認していません。料金・プラットフォームなどの説明も、README内で参照される資料を個別に照合していません。 GitHub APIでライセンスを確認できていません。
@@ -12177,6 +12188,7 @@
 - [StemDeck](entries/other/stemdeckapp-stemdeck.md) — unverified / READMEに記載された機能・挙動と導入手順は、独立した実機検証や再現確認をしていません。READMEの説明を出典付きで掲載します。
 - [Blockscout](entries/other/blockscout-blockscout.md) — unverified / 投稿が述べる「ウォレット監視、オンチェーン活動追跡、コントラクト確認を行うAI crypto intelligence terminal」の構築や、列挙されたツールとの連携は、このREADMEでは確認できない。READMEはBlockscoutをEVMチェーンのエクスプローラーとして説明している。 GitHub APIでライセンスを確認できていません。
 - [Awesome OSINT Arsenal](entries/other/rawfilejson-awesome-osint-arsenal.md) — unverified / 753以上のツールという数は作者の申告。全ツールが単一配布物に同梱されることはREADMEから確認できない。Arch・Manjaro・Fedora・RHELは部分対応、AndroidはTermux向けの一部機能とされる。
+- [Kudu](entries/other/adventdevinc-kudu.md) — unverified / 投稿は広告・バンドル・アップセルがないこと、全処理がローカルで行われることを述べています。READMEも同様の説明をしていますが、独立した動作検証はしていません。削除前に対象項目を確認してください。READMEはデータ損失やシステム不安定化について保証しないとしています。
 - [BewlyCat](entries/other/keleus-bewlycat.md) — unverified / READMEは中国語で、掲載されている手順と機能説明も中国語。日本語を機能としてサポートする範囲はREADMEから確認できない。ライセンスはGitHub API上でunknown。READMEはMITライセンスの原プロジェクトを基に開発し、作者から許可を得たと述べているが、このリポジトリ自体のライセンスは確認できない。 GitHub APIでライセンスを確認できていません。
 - [Internet Pi](entries/other/geerlingguy-internet-pi.md) — unverified / READMEによると、インターネット監視は毎日かなりのデータをダウンロードするため、従量制接続では速度テスト頻度の調整または監視の無効化が必要。Ubuntu for PiとArch Linuxは動作する可能性があるとされるが、テスト済みではない。
 - [Oink](entries/other/oinkvm-oink.md) — unverified / 一次資料で未確認: 有効性。
@@ -12883,6 +12895,7 @@
 - [Agent Bounties](entries/other/daydreamsai-agent-bounties.md) — unverified / READMEは報酬を1件1,000ドルと説明している。実際の支払い実績と各案件の現在の募集状況は添付資料では確認できない。ライセンスは不明。 GitHub APIでライセンスを確認できていません。
 - [SoPDF](entries/other/somarkai-sopdf.md) — unverified / README記載の性能値と精度比較は配布者による報告で、独立した実測ではない。GitHub APIでライセンスはunknownと確認した一方、READMEはApache 2.0と記載しているため、ライセンスファイルの内容は未確認。 GitHub APIでライセンスを確認できていません。
 - [Metrix.Bar Dashboards](entries/other/baranwang-metrix-bar.md) — unverified / READMEの記載に基づく説明で、各ダッシュボードの実機動作や外部サービス接続は独立確認していない。 GitHub APIでライセンスを確認できていません。
+- [NOIRADIX Studio](entries/other/dotlinux26-noiradix-studio.md) — unverified / 投稿はプロンプトツールがPIX2の全コンテキストを含められると述べていますが、READMEで確認できるのは、任意のソースコンテキストを含むプロンプトをコピーして外部AIに渡す機能までです。全コンテキストの範囲や実用性は確認できていません。 GitHub APIでライセンスを確認できていません。
 - [ProMatte](entries/other/scornik-promatte.md) — unverified / READMEにはWindows版の実機検証、Linux/macOS版のテスト結果も記載されているが、ここでは独立検証していない。対象OS・OBS版の要件はパッケージ版に依存する。
 - [kototok（AsymScript-BPE）](entries/other/sahenjp-kototok.md) — unverified / 投稿の「MIT / Apache-2.0」と速度56.2 MB/s・177.3 MB/sは、確認できた情報と一致しない。リポジトリAPIのライセンス表示はApache-2.0で、READMEの速度記載はモデル・条件により約65 MB/s、または15.17 MB/s（比較対象はCustom Global 264,498、3.35 MB/s）である。投稿のライセンスと速度条件は確認できない。ベンチマークや品質値はREADME記載の開発者側の評価であり、独立検証ではない。
 - [AI for Data – Data for AI](entries/other/worldbank-ai4data.md) — unverified / GitHub APIでライセンスを確認できていません。

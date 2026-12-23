@@ -1,5 +1,5 @@
 {
-  "count": 6904,
+  "count": 6911,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23848,6 +23848,37 @@
       "summary": "公式READMEでは、画面の観察、ポインターとキーボードの操作、クリック透過オーバーレイを提供すると説明されています。スタンドアロンUI、コーディングエージェント向けMCP、CLIおよびローカルACPの利用モードが記載されています。これらはREADME上の機能説明です。"
     },
     {
+      "name": "kagent",
+      "genre": "agent-framework",
+      "url": "https://github.com/kagent-dev/kagent",
+      "repo": "kagent-dev/kagent",
+      "license": "Apache-2.0",
+      "stars": 4809,
+      "language": "Go",
+      "created": "2025-01-21",
+      "updated": "2026-12-23",
+      "forks": 999,
+      "open_issues": 266,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 47761,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはリンク先の導入手順が示されていますが、手順本文は今回の資料に含まれていません。個別の実行条件や依存関係はREADME記載の範囲を超えて確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/0xGky/status/2135767135217410133"
+      ],
+      "fetched_at": "2026-12-23T21:20:07.754443+00:00",
+      "path": "entries/agent-framework/kagent-dev-kagent.md",
+      "summary": "公式READMEは、kagentをKubernetes上でAIエージェントを構築、デプロイ、管理するためのフレームワークと説明しています。Agentは動作と実行設定をまとめるKubernetesカスタムリソースです。AgentTemplateによる設定共有、複数の実行ハーネス、MCPツール接続、OpenTelemetr"
+    },
+    {
       "name": "gzh-design-skill",
       "genre": "agent-framework",
       "url": "https://github.com/isjiamu/gzh-design-skill",
@@ -31482,6 +31513,37 @@
       "fetched_at": "2026-12-23T13:02:37.831661+00:00",
       "path": "entries/agent-framework/heychengc-studioc.md",
       "summary": "企画、台本、音声、素材、編集、表紙、合規チェック、公開準備の8工程を管理する。逐字タイムラインと素材の出典・許諾台帳を工程間で共有し、問題がある工程へ差し戻す設計。READMEによれば、progress.htmlで進捗や成果物を確認できる。公開準備では対応先のフォーム入力を支援し、公開操作は本人が行う。"
+    },
+    {
+      "name": "AetherHub",
+      "genre": "agent-framework",
+      "url": "https://github.com/mingzi206-gh/AetherHub",
+      "repo": "mingzi206-gh/AetherHub",
+      "license": "unknown",
+      "stars": 8,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 2,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 892,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・対応環境・手順は公式READMEの記載に基づきます。実用性と再現性は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/mingzi206/status/2135778199623909672"
+      ],
+      "fetched_at": "2026-12-23T21:24:29.133684+00:00",
+      "path": "entries/agent-framework/mingzi206-gh-aetherhub.md",
+      "summary": "公式READMEは、ローカルGPU、自前のSSH接続Linuxマシン、複数のクラウドGPUをまとめて管理し、推論エンジンを使ってオープンソースモデルをデプロイする統合ゲートウェイと説明しています。OpenAI Chat/Responses、Anthropic Messages、Embeddings、Rerank、Ima"
     },
     {
       "name": "ArcDirector",
@@ -66051,6 +66113,37 @@
       "summary": "READMEによると、記事内容を読み、三段階の質問で希望を確認してから、画像生成に使うカバー画像向けプロンプトを出力する。記事内容に応じたスタイルの提案、タイトル案の生成、10種類の構図スタイル、固定3:4縦長画角に対応すると説明されている。画像生成自体は行わず、プロンプトを生成する。"
     },
     {
+      "name": "Pi Bot",
+      "genre": "coding-agent",
+      "url": "https://github.com/pibotspace/PiBot",
+      "repo": "pibotspace/PiBot",
+      "license": "Apache-2.0",
+      "stars": 1042,
+      "language": "TypeScript",
+      "created": "2026-11-21",
+      "updated": "2026-12-23",
+      "forks": 153,
+      "open_issues": 11,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 137303,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・手順であり、実機での動作や実用性・再現性は独立に確認していません（unverified）。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/0xGky/status/2135619159870296313"
+      ],
+      "fetched_at": "2026-12-23T21:30:19.504615+00:00",
+      "path": "entries/coding-agent/pibotspace-pibot.md",
+      "summary": "公式READMEによると、Pi Botは自分のPC上で名前・役割・モデル・権限・記憶を設定したBotを動かすデスクトップアプリです。Botとの個別チャットやグループチャットで、選択した作業フォルダ内の計画、コマンド実行、ファイル編集、Bot間の作業引き継ぎを行えます。ツール呼び出しはポリシーエンジンを通り、コマンドはサ"
+    },
+    {
       "name": "Rossark Motion Skill",
       "genre": "coding-agent",
       "url": "https://github.com/rossark0/rossark-motion-skill",
@@ -96199,6 +96292,37 @@
       "fetched_at": "2026-12-13T22:28:11.930315+00:00",
       "path": "entries/link-asset/kydlikebtc-awesome-grokbot.md",
       "summary": "READMEによると、Grok Botの公開設定を検索・閲覧するための索引で、サイト上で検索とカテゴリ絞り込みができる。リポジトリ自体はGrok Botやインストーラー、ソースコードではない。"
+    },
+    {
+      "name": "Awesome AI for Astronomy",
+      "genre": "link-asset",
+      "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "repo": "Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "license": "unknown",
+      "stars": 437,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-12-23",
+      "forks": 13,
+      "open_issues": 1,
+      "commits_30d": 77,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1242,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンスバッジはCC0-1.0を示す一方、取得済みのGitHub API情報ではライセンスがunknown。ライセンスファイルの内容は今回確認できていないため、利用条件は要確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/Ryrenz/status/2122994477585313796"
+      ],
+      "fetched_at": "2026-12-23T21:33:59.192120+00:00",
+      "path": "entries/link-asset/xin-yuxiao-awesome-ai-for-astronomy.md",
+      "summary": "天文学、天体物理学、宇宙論、太陽圏物理学、惑星科学におけるAI関連の論文、モデル、データセット、ベンチマーク、ソフトウェアを一覧できる。READMEによると、Webページでは論文とソフトウェアを分野、年、掲載種別、公開コード、モデル重み・データの有無、データ形式で絞り込め、各論文の短い要約も表示する。JSONとCSVの"
     },
     {
       "type": "repo",
@@ -135968,6 +136092,37 @@
       "summary": "OSINT、脅威情報、防御、デジタルフォレンジックなどのツールと資料をカテゴリ別に参照できる。READMEは用途別の導入スクリプトを案内している。"
     },
     {
+      "name": "Kudu",
+      "genre": "other",
+      "url": "https://github.com/AdventDevInc/kudu",
+      "repo": "AdventDevInc/kudu",
+      "license": "MIT",
+      "stars": 4745,
+      "language": "TypeScript",
+      "created": "2026-03-14",
+      "updated": "2026-12-22",
+      "forks": 384,
+      "open_issues": 11,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 19781,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は広告・バンドル・アップセルがないこと、全処理がローカルで行われることを述べています。READMEも同様の説明をしていますが、独立した動作検証はしていません。削除前に対象項目を確認してください。READMEはデータ損失やシステム不安定化について保証しないとしています。",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/0xGky/status/2135626709915386071"
+      ],
+      "fetched_at": "2026-12-23T21:30:08.257348+00:00",
+      "path": "entries/other/adventdevinc-kudu.md",
+      "summary": "公式READMEによると、Kuduはシステム、ブラウザー、アプリ、ゲームのキャッシュ削除、レジストリ・スタートアップ管理、ディスク分析、マルウェアスキャン、プライバシー制御、ソフトウェア更新、パフォーマンス監視、定期スキャン、CLIを備えます。投稿者はディスクの不要ファイル削除、マルウェア検査、プライバシー関連設定の制"
+    },
+    {
       "name": "BewlyCat",
       "genre": "other",
       "url": "https://github.com/keleus/BewlyCat",
@@ -137018,6 +137173,35 @@
       "fetched_at": "2026-12-07T01:50:35.153295+00:00",
       "path": "entries/other/frigadehq-yogurt.md",
       "summary": "会議のマイク音声とPC上で再生される通話音声を録音し、文字起こしと要約をローカルで処理する。会議をまたいだ質問、フォルダー・検索、Markdownへの書き出しに対応。ローカルMCPサーバーを有効にすると、接続したアプリから会議メモ、文字起こし、保存音声、会議のカレンダー情報を参照できる。これらはREADMEの説明であり"
+    },
+    {
+      "name": "LiYing（丽影）",
+      "genre": "other",
+      "url": "https://github.com/aoguai/LiYing",
+      "repo": "aoguai/LiYing",
+      "license": "AGPL-3.0",
+      "stars": 4260,
+      "language": "Python",
+      "created": "2024-08-03",
+      "updated": "2026-11-16",
+      "forks": 420,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 19139,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2135649610437706004"
+      ],
+      "fetched_at": "2026-12-23T21:23:04.297055+00:00",
+      "path": "entries/other/aoguai-liying.md",
+      "summary": "公式READMEによると、人物・顔の自動認識、角度補正、背景色の変更、証明写真の自動トリミング、写真のレイアウトができます。CLIには、写真種別・用紙サイズ・行列数・余白・裁ち落とし線などの設定項目もあります。READMEは、入力を一般的な要件に合う単独人物の肖像写真としており、複雑な写真では予期しない結果が起きる場合"
     },
     {
       "name": "Agentic Design Patterns — 学習用PDF・Notebook",
@@ -159858,6 +160042,37 @@
       "fetched_at": "2026-11-26T20:14:23.750922+00:00",
       "path": "entries/other/baranwang-metrix-bar.md",
       "summary": "READMEでは、Komariダッシュボードは複数サーバーの状態、リアルタイム帯域、通信量上限、負荷とpingの履歴を表示すると説明されています。TokensダッシュボードはAIコーディングのトークン使用量と日次支出、アカウント接続、3サイズのデスクトップウィジェット、共有可能な日次明細、複数デバイスからの投稿を掲げて"
+    },
+    {
+      "name": "NOIRADIX Studio",
+      "genre": "other",
+      "url": "https://github.com/dotlinux26/noiradix-studio",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はプロンプトツールがPIX2の全コンテキストを含められると述べていますが、READMEで確認できるのは、任意のソースコンテキストを含むプロンプトをコピーして外部AIに渡す機能までです。全コンテキストの範囲や実用性は確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "dotlinux26/noiradix-studio",
+      "stars": 19,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 9818,
+      "language": "JavaScript",
+      "created": "2026-11-06",
+      "updated": "2026-11-16",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "https://x.com/dextune/status/2122985665235186042"
+      ],
+      "fetched_at": "2026-12-23T21:23:59.748222+00:00",
+      "path": "entries/other/dotlinux26-noiradix-studio.md",
+      "summary": "公式READMEによると、ブラウザー上でスプライトシートのフレームを編集し、レイヤー、グループ、領域、パレット、対称描画を使えます。4方向・8方向・プラットフォーマー向けなどのアニメーションクリップをプレビューでき、PNG、TexturePackerデータ、Unity 2D Packageを書き出せます。PIX2を使う"
     },
     {
       "name": "ProMatte",
