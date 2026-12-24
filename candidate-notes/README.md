@@ -233,16 +233,26 @@
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2135904558329237918)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/tetumemo/status/2131314250203451731>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135904545922547857)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2135899565681430593)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/tetumemo/status/2129103145376849926>。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2135899553811640554)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2135899517904126171)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/Aiilast/status/2135109946102734948>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135888286984146972)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135888275206459581)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2135888239412347217)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135884462202483091)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2135884414316142882)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2135884146304221610)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2135884120270180708)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2135756972154929493)
@@ -1810,6 +1820,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2133843511808278998)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2123208286552097142)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2123208271519686870)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: aiaicreate の投稿](https://x.com/aiaicreate/status/2123208088992010738)
@@ -2443,8 +2455,14 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: PREVERStudio の投稿](https://x.com/PREVERStudio/status/2135858425347428577)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: OrcaRouter の投稿](https://x.com/OrcaRouter/status/2135793539565167000)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+  - 公開に必須の根拠がそろっていません。
 - [X: OrcaCyberHQ の投稿](https://x.com/OrcaCyberHQ/status/2135986608524697601)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/orcarouter/GLM-5.4-abliterated-GGUF>。
+- [X: OrcaCyberHQ の投稿](https://x.com/OrcaCyberHQ/status/2135793354021785898)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。
 - [X: OrcaCyberHQ の投稿](https://x.com/OrcaCyberHQ/status/2133805440433783129)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: OrcaCyberHQ の投稿](https://x.com/OrcaCyberHQ/status/2133805361903878627)
@@ -2489,6 +2507,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: NIxinhai0 の投稿](https://x.com/NIxinhai0/status/2135729341711663121)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2135973368629465375)
+  - 公開に必須の根拠がそろっていません。 照合済み参照先: <https://x.com/rpinho_sci/status/2135778397485719711>。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2135968164316151848)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2135960911102042209)
@@ -2504,6 +2524,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2135831375370662257)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2135827334909624640)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2135799045121790133)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: NFT_Chen の投稿](https://x.com/NFT_Chen/status/2135766717666398623)
