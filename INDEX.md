@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 7078 件 — リポジトリ 4754, リンク集 202, 記事 1633, モデル 472, プロンプト 17 / ⚑ 要確認 6051 件
+収録 7081 件 — リポジトリ 4756, リンク集 202, 記事 1634, モデル 472, プロンプト 17 / ⚑ 要確認 6054 件
 
-## リポジトリ（4754）
+## リポジトリ（4756）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1424）
+### その他（1426）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -349,6 +349,7 @@
 | [BASIC Computer Games](entries/other/coding-horror-basic-computer-games.md) ⚑ | 11,098 | 1,341 | 週次 | 8 | 2026-11-01 | 2026-11-18 | 2026-12-24 | Unlicense |
 | [Krita](entries/other/kde-krita.md) ⚑ | 11,022 | 969 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-24 | GPL-3.0 |
 | [minbpe](entries/other/karpathy-minbpe.md) ⚑ | 11,021 | 1,150 | 停滞 | 0 | 2024-07-01 | 2026-11-10 | 2026-12-24 | MIT |
+| [OpenSCAD](entries/other/openscad-openscad.md) ⚑ | 10,985 | 1,792 | 毎日 | 92 | 2026-12-22 | 2026-12-24 | 2026-12-24 | unknown |
 | [Caire](entries/other/esimov-caire.md) ⚑ | 10,936 | 402 | 毎日 | 36 | 2026-12-07 | 2026-12-08 | 2026-12-24 | MIT |
 | [pyannote.audio](entries/other/pyannote-pyannote-audio.md) ⚑ | 10,911 | 1,156 | 週次 | 6 | 2026-12-03 | 2026-12-15 | 2026-12-24 | MIT |
 | [AutoGluon](entries/other/autogluon-autogluon.md) ⚑ | 10,876 | 1,243 | 週次 | 16 | 2026-12-22 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
@@ -1312,6 +1313,7 @@
 | [Pixprite](entries/other/vicimpa-pixprite.md) ⚑ | 36 | 3 | 毎日 | 58 | 2026-11-09 | 2026-11-22 | 2026-12-24 | MIT |
 | [SoMarkDown](entries/other/somarkai-somarkdown.md) ⚑ | 34 | 2 | 停滞 | 0 | 2026-09-09 | 2026-11-19 | 2026-12-24 | MIT |
 | [AstrobotanyJS](entries/other/adamjsturrock-astrobotanyjs.md) ⚑ | 32 | 8 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-24 | MIT |
+| [OpenMill](entries/other/charlatanshost-openmill.md) ⚑ | 32 | 4 | 停滞 | 0 | 2026-07-25 | 2026-12-24 | 2026-12-24 | unknown |
 | [apkscope](entries/other/suffixing-apkscope.md) ⚑ | 32 | 4 | 毎日 | 79 | 2026-12-10 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
 | [partway](entries/other/tostechbr-partway.md) | 32 | 4 | 月次 | 0 | 2026-09-24 | 2026-12-19 | 2026-12-24 | MIT |
 | [Unlist](entries/other/shawnyeager-unlist.md) ⚑ | 31 | 11 | 停滞 | 0 | 2026-09-01 | 2026-12-19 | 2026-12-24 | MIT |
@@ -6357,9 +6359,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1633）
+## 記事（1634）
 
-### 記事（1385）
+### 記事（1386）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -7223,6 +7225,7 @@
 - **[Project Suncatcher試作衛星からの初応答](articles/2026-10-30-travis-beals-project-suncatcher.md)** ⚑  Travis Beals
 - **[Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction](articles/2026-12-18-author-propagation-aware-roll-in-training-for-long-horizon-world-model-prediction.md)** ⚑
 - **[Pruning and Distilling Mixture-of-Experts into Dense Language Models](articles/2026-05-27-author-pruning-and-distilling-mixture-of-experts-into-dense-language-models.md)** ⚑
+- **[Présidentielle 2027 : les dates de l’élection avancées aux 11 et 25 avril, annonce l’Élysée](articles/2026-12-23-author-pr-sidentielle-2027-les-dates-de-l-lection-avanc-es-aux-11-et-25-avril-annonce-l.md)** ⚑
 - **[Put Gemini to work for you](articles/2026-11-17-author-put-gemini-to-work-for-you.md)**
 - **[P²-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors](articles/2026-11-02-author-p-mopd-accelerating-multi-teacher-on-policy-distillation-via-parameter-priors.md)** ⚑
 - **[Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All](articles/2026-11-10-author-q3.5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027.md)** ⚑
@@ -9652,6 +9655,7 @@
 - [Project Suncatcher試作衛星からの初応答](articles/2026-10-30-travis-beals-project-suncatcher.md) — unverified / 推論成功はGoogleの自己報告。軌道上での長期信頼性、熱・放射線の影響、候補投稿の費用比較は確認できていない。
 - [Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction](articles/2026-12-18-author-propagation-aware-roll-in-training-for-long-horizon-world-model-prediction.md) — unverified / unverified。実用性・再現性は独立に未確認。50ステップ予測の改善について、著者報告の対応付き区間はゼロを含む。
 - [Pruning and Distilling Mixture-of-Experts into Dense Language Models](articles/2026-05-27-author-pruning-and-distilling-mixture-of-experts-into-dense-language-models.md) — unverified / 論文の性能値は著者らの評価結果であり、独立した実測ではない。投稿にあるRaon-1 nanoのモデル仕様や韓国語・英語対応、配布条件はこの論文の記載からは確認していない。
+- [Présidentielle 2027 : les dates de l’élection avancées aux 11 et 25 avril, annonce l’Élysée](articles/2026-12-23-author-pr-sidentielle-2027-les-dates-de-l-lection-avanc-es-aux-11-et-25-avril-annonce-l.md) — unverified / 記事は候補者の異論や日程変更の背景も報じているが、エリゼ宮の一次発表で確認できるのは選挙日程と海外領土の投票曜日などに限られる。記事中の政治的評価・背景説明は報道内容として扱い、独立確認済みの事実とは区別する。
 - [P²-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors](articles/2026-11-02-author-p-mopd-accelerating-multi-teacher-on-policy-distillation-via-parameter-priors.md) — unverified / 投稿文にあるStep-5 Previewの92層構成、Sparse GQA、100万トークン対応、508 TFLOPS、Opus比コスト、短板領域の32%から88%への改善は、この論文では確認できない。論文が報告する94.7%対80.9%は1.7Bモデルの平均回復率であり、投稿文のモデル・指標と同一とは確認できない。
 - [Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All](articles/2026-11-10-author-q3.5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027.md) — unverified / 記事の2027年予測やMETR報告の解釈は著者らの見積もりであり、独立した実測結果ではない。著者らは、Anthropicの非公開データに依存する推定があること、モデル上の誤りや手法上の不確実性があることも記している。
 - [QA生産性を爆上げさせるためのQA AIプラットフォーム構築](articles/2026-11-16-author-qa-qa-ai.md) — unverified / unverified。著者の導入報告に基づく。実用性・再現性および生産性向上の独立検証は未実施。
@@ -12293,6 +12297,7 @@
 - [BASIC Computer Games](entries/other/coding-horror-basic-computer-games.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [Krita](entries/other/kde-krita.md) — unverified / 元投稿にあるKeyframe作成やフレーム単位のアニメーション機能は、提供されたREADMEでは確認できません。
 - [minbpe](entries/other/karpathy-minbpe.md) — unverified / 最新リリース、対応するPython・依存ライブラリのバージョン範囲、cl100k_baseとの出力一致、実行時間は未検証。互換性と所要時間はREADMEの著者報告に基づく。
+- [OpenSCAD](entries/other/openscad-openscad.md) — unverified / 投稿が述べるClaude連携、惑星歯車、応力シミュレーション、5軸CNC、G-code生成は、添付READMEでは確認できない。ライセンスの名称・版もREADMEに記載がない。 GitHub APIでライセンスを確認できていません。
 - [Caire](entries/other/esimov-caire.md) — unverified / READMEではテキスト検出に誤検出があり得ると説明している。画像ごとの調整が必要。
 - [pyannote.audio](entries/other/pyannote-pyannote-audio.md) — unverified / 一次資料で未確認: 実行条件。
 - [AutoGluon](entries/other/autogluon-autogluon.md) — unverified / 一次資料で未確認: 技術背景。
@@ -13174,6 +13179,7 @@
 - [Pixprite](entries/other/vicimpa-pixprite.md) — unverified / READMEでは「Early development」とされ、最新リリースは0.0.8と記載されています。
 - [SoMarkDown](entries/other/somarkai-somarkdown.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [AstrobotanyJS](entries/other/adamjsturrock-astrobotanyjs.md) — unverified / READMEはAPIが0.1より前に変更される可能性がある早期版と説明しています。記載された機能の実用性・再現性は独立確認していません。
+- [OpenMill](entries/other/charlatanshost-openmill.md) — unverified / ライセンスはGitHub API上でunknown。READMEに記載された機能の実装状況・実用性、依存関係、実行条件はこの資料だけでは確認できない。 GitHub APIでライセンスを確認できていません。
 - [apkscope](entries/other/suffixing-apkscope.md) — unverified / 性能比較と解析結果は作者の報告。提供されたREADMEの範囲では測定条件、OS別対応、ビルド依存関係の詳細を確認できない。
 - [Unlist](entries/other/shawnyeager-unlist.md) — unverified / READMEはBotがオプトアウトフォームを送信すると説明する一方、リポジトリのスクリプト自体はフォームを送信せず、ブラウザー操作も行わないと明記している。サイトごとの手順の現在の有効性や実用性は未確認。READMEではGrok Botの利用条件も説明されていない。
 - [DRAW](entries/other/grymmjack-draw.md) — unverified / 投稿に記載されたパレットサイクル、パネル配置、PNGへのレイヤー保持の各機能は、提示されたREADME本文では確認できず。
