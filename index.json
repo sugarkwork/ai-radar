@@ -1,5 +1,5 @@
 {
-  "count": 7762,
+  "count": 7779,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -38052,6 +38052,24 @@
       "path": "articles/2026-11-12-author-agentes-para-pentest-de-caja-negra-experiencia-con-strix.md"
     },
     {
+      "name": "Agentic Experience: UX Criteria for Trust in Agent-to-Agent Interaction",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38704",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価は単一モデル・6ユースケース・35ゴールでの初期評価。著者らは、多くのゴールで圧力が行動を変えず頑健性と圧力不足を区別できないこと、プロンプト規則では構造的なRevisableの失敗を解消できなかったことを報告している。結果の一般化や、エージェント契約による構造的強制の有効性はこの論文では確立されていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136141958758170769"
+      ],
+      "fetched_at": "2026-12-24T18:17:11.635544+00:00",
+      "path": "articles/2026-12-03-author-agentic-experience-ux-criteria-for-trust-in-agent-to-agent-interaction.md"
+    },
+    {
       "name": "Agentic Large Language Models",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.13455",
@@ -38345,6 +38363,22 @@
       ],
       "fetched_at": "2026-11-16T08:16:42.142206+00:00",
       "path": "articles/2026-11-13-author-an-update-on-our-recent-security-incident.md"
+    },
+    {
+      "name": "Analysis of Hermitian Representations for Prediction on S²",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.06195",
+      "published": "2026-10-05",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136142801557451131"
+      ],
+      "fetched_at": "2026-12-24T18:16:32.925174+00:00",
+      "path": "articles/2026-10-05-author-analysis-of-hermitian-representations-for-prediction-on-s.md"
     },
     {
       "name": "Anatomy：Claude Codeで動くアイソメトリック解説図を作るスキル",
@@ -38788,6 +38822,22 @@
       ],
       "fetched_at": "2026-12-05T00:31:10.467686+00:00",
       "path": "articles/2026-11-10-author-apple-mac-harbor.md"
+    },
+    {
+      "name": "Approximate Scaled Idempotence in Transformer OV Matrices",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2609.01129",
+      "published": "2026-09-01",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136144378569662673"
+      ],
+      "fetched_at": "2026-12-24T18:15:33.937853+00:00",
+      "path": "articles/2026-09-01-author-approximate-scaled-idempotence-in-transformer-ov-matrices.md"
     },
     {
       "name": "AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation",
@@ -42810,6 +42860,24 @@
       ],
       "fetched_at": "2026-12-16T00:41:50.381432+00:00",
       "path": "articles/2026-12-13-author-dust-small-open-models-that-write-3d-assets-as-code.md"
+    },
+    {
+      "name": "DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38243",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文が報告する性能値・結果について、独立した再現や実用環境での有効性は今回確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136141820048408853"
+      ],
+      "fetched_at": "2026-12-24T18:17:18.481920+00:00",
+      "path": "articles/2026-12-23-author-dynai-coupled-dynamic-behavior-synthesis-for-frontier-llm-system-simulation.md"
     },
     {
       "name": "D進は正解だったのか",
@@ -46962,6 +47030,24 @@
       "path": "articles/2026-12-16-author-implicit-neural-tokenizers.md"
     },
     {
+      "name": "In-gram: In-Context N-gram Memory for Hybrid Language Models with Fewer Attention Layers",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.39155",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果の報告はSWE-rebenchのエージェント軌跡を用いた16,384トークン文脈など、論文記載のモデル・データ・評価条件に基づく。別のモデルや用途での効果はこの資料からは確認できない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136148497824960764"
+      ],
+      "fetched_at": "2026-12-24T18:17:54.661393+00:00",
+      "path": "articles/2026-11-11-author-in-gram-in-context-n-gram-memory-for-hybrid-language-models-with-fewer-attention.md"
+    },
+    {
       "name": "Incorrect geo location for some Cloudflare WARP users",
       "genre": "article",
       "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
@@ -48536,6 +48622,24 @@
       ],
       "fetched_at": "2026-12-23T22:46:11.392598+00:00",
       "path": "articles/2026-12-18-author-lensart-unreal-engine-comfyui.md"
+    },
+    {
+      "name": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.39602",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された数値と結論は著者らの論文内の実験報告であり、独立した再現確認はしていない。arXivページには査読状況の記載がない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136144714000699880"
+      ],
+      "fetched_at": "2026-12-24T18:14:59.857402+00:00",
+      "path": "articles/2026-12-23-author-less-precision-less-forgetting-how-weight-precision-shapes-skill-retention-durin.md"
     },
     {
       "name": "LibVNCServer の Tight エンコーダーにおけるヒープ破壊",
@@ -52269,6 +52373,24 @@
       "path": "articles/2026-11-05-emma-eva-note-emma_and_eva-pfn-llm-plamo-3-translate-windows-mac-linux.md"
     },
     {
+      "name": "PGU-Decoder: Prior-Guided Unified Decoding for Industrial Road-Network Map Updating",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.23936",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "品質スコア98%超、手動検証コスト95%削減、更新頻度の週次から毎時への変更は著者らの報告であり、独立実測として確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136141350269603912"
+      ],
+      "fetched_at": "2026-12-24T18:17:42.223851+00:00",
+      "path": "articles/2026-11-18-author-pgu-decoder-prior-guided-unified-decoding-for-industrial-road-network-map-updati.md"
+    },
+    {
       "name": "PLATEAUとBlenderで東京駅の静止画を作り、Museで動画化した投稿",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2119296103266783672",
@@ -55174,6 +55296,24 @@
       "path": "articles/2026-12-24-author-strata-muse-glimmer-1.5-30b.md"
     },
     {
+      "name": "Strategic Planning for Full Clearances in Chinese Eight-Ball Billiards",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.39292",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載されたスコアや計算時間の結果は論文内のシミュレーション報告。実機での効果や、第三者による再現性は確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136143636072943789"
+      ],
+      "fetched_at": "2026-12-24T18:15:58.990311+00:00",
+      "path": "articles/2026-12-23-author-strategic-planning-for-full-clearances-in-chinese-eight-ball-billiards.md"
+    },
+    {
       "name": "Studio 2.1: Vocal Tune, Actions and Video Tracks",
       "genre": "article",
       "url": "https://suno.com/blog/studio-2-1",
@@ -55404,6 +55544,24 @@
       "path": "articles/2026-11-02-author-tangimap-context-aware-generative-function-mapping-for-tangible-input-devices.md"
     },
     {
+      "name": "Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38638",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度などの数値は論文著者による評価報告であり、独立した再現・検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136162766410903579"
+      ],
+      "fetched_at": "2026-12-24T18:18:03.566914+00:00",
+      "path": "articles/2026-12-23-author-tau2braak-mri-free-tau-pet-braak-staging-via-discrete-flow-matching-for-alzheime.md"
+    },
+    {
       "name": "Teaching AI to build scientific models",
       "genre": "article",
       "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
@@ -55472,6 +55630,22 @@
       ],
       "fetched_at": "2026-11-29T23:42:26.265145+00:00",
       "path": "articles/2026-11-09-author-telegram-bot-api-10.4-html.md"
+    },
+    {
+      "name": "Temporal Rules and Model Explanations for Threat Hunting: A Comparative Study",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38429",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136144311544623138"
+      ],
+      "fetched_at": "2026-12-24T18:15:47.859363+00:00",
+      "path": "articles/2026-12-23-author-temporal-rules-and-model-explanations-for-threat-hunting-a-comparative-study.md"
     },
     {
       "name": "Terminal-RSI: Recursive Self-Improving Terminal Agents via Recursive Self-Rewrite and Policy-Refine",
@@ -55592,6 +55766,24 @@
       ],
       "fetched_at": "2026-12-22T19:02:03.116243+00:00",
       "path": "articles/2026-12-22-author-the-ai-gazette-morning-edition-2026-12-22.md"
+    },
+    {
+      "name": "The Big Sleep Theory: When to Sleep in the Era of AI?",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38354",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "要旨では公開データと34件の価格履歴に基づく分析結果が報告されているが、独立した再現・実用性の確認はしていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136142625245683854"
+      ],
+      "fetched_at": "2026-12-24T18:16:33.356476+00:00",
+      "path": "articles/2026-12-23-author-the-big-sleep-theory-when-to-sleep-in-the-era-of-ai.md"
     },
     {
       "name": "The BitTorrent Protocol Specification (BEP 3)",
@@ -90625,6 +90817,24 @@
       ],
       "fetched_at": "2026-12-21T20:03:58.201559+00:00",
       "path": "articles/2026-12-17-author-nemochonk-mistral-nano-bench-m5u.md"
+    },
+    {
+      "name": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.39541",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークの規模・結果・公開物は論文著者の記載に基づく。独立した再現・実用性の確認は未実施。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136142495293526169"
+      ],
+      "fetched_at": "2026-12-24T18:16:50.699173+00:00",
+      "path": "articles/2026-12-23-author-nextduplex-a-three-tier-benchmark-for-real-world-chinese-contact-center-voice-ag.md"
     },
     {
       "name": "OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol",
@@ -158285,6 +158495,37 @@
       "summary": "作者のREADMEによると、Twitterアーカイブの投稿をMarkdownとHTMLに変換し、画像・動画・リンクを埋め込む。アーカイブ内で確認できる元URLへのt.coリンク置換、画像の出力フォルダーへのコピー、DMやフォロワー・フォロー一覧の出力にも対応する。欠けているユーザーハンドルの照会と元サイズ画像の取得は、"
     },
     {
+      "name": "CorridorKey 2.0",
+      "genre": "other",
+      "url": "https://github.com/nikopueringer/CorridorKey2.0",
+      "repo": "nikopueringer/CorridorKey2.0",
+      "license": "unknown",
+      "stars": 2422,
+      "language": "Python",
+      "created": "2026-07-15",
+      "updated": "2026-10-15",
+      "forks": 276,
+      "open_issues": 20,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 204,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは商用・個人利用可と述べていますが、添付情報ではライセンスを確認できません。利用条件の詳細は不明です。README記載の性能・品質上の傾向は独立実測ではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cryptowluha/status/2136067669941960841"
+      ],
+      "fetched_at": "2026-12-24T18:05:15.104006+00:00",
+      "path": "entries/other/nikopueringer-corridorkey2.0.md",
+      "summary": "動画からalphaマットと前景RGBを推定する。ヒントなし、初 frame のマット画像、または全 frame のヒント動画を指定できる。READMEによると、既定では重複するHann windowの予測を後続windowの補助ヒントとして使う。"
+    },
+    {
       "name": "Synfig Studio",
       "genre": "other",
       "url": "https://github.com/synfig/synfig",
@@ -184356,6 +184597,30 @@
       "summary": "MetaのMuse Glimmer 1.5 30Bをベースに、拒否方向の編集を重みへ適用したGGUFモデル。モデルカードはテキスト・画像入力に対応するファイル構成と、llama.cppでの起動例を掲載している。拒否を減らす効果は配布者の説明および限定的な自己テスト結果であり、独立評価ではない。"
     },
     {
+      "name": "Muse-Glimmer-1.5-30B-CHiPS-Abliterated-JP-Agent-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/Aikimi/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-JP-Agent-GGUF",
+      "model": "Aikimi/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-JP-Agent-GGUF",
+      "license": "apache-2.0",
+      "downloads": 5081,
+      "likes": 4,
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値は配布者自身の記載で、独立した再現確認はしていない。見送り条件での誤実行が16GB IQ4_XSとMac32GBで各1件、24GB Q5_K_Mで2件報告されており、外部送信・決済・予約・データ変更を伴うツールには事前承認と引数検証が必要。DFlash-2使用時はMac32GB Q4_K_Mが9問中8問となり、通常デコードの9問から1問減少。MacBook Air実機での速度・温度・メモリ使用量は未計測。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AiWithYou1/status/2135912802246336753"
+      ],
+      "fetched_at": "2026-12-24T18:13:17Z",
+      "path": "models/other/aikimi-muse-glimmer-1.5-30b-chips-abliterated-jp-agent-gguf.md",
+      "summary": "Muse-Glimmer-1.5-30Bをベースにした28BパラメータのGGUFテキスト生成モデル。配布者は日本語性能、複数手順処理、ツール呼び出しと思考効率の強化を目的として作成したと説明。16GB VRAM向け2形式、MacBook Air 32GB向け、24GB VRAM向けの計4形式を掲載し、llama.cpp"
+    },
+    {
       "name": "Muse-Glimmer-1.5-30B-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-GGUF",
@@ -190037,6 +190302,22 @@
       "summary": "1人のキャラクターについて、左にアップ、右に全身の前・横・後ろを並べた**キャラクターデザインシート**を1枚で生成する。"
     },
     {
+      "name": "制約付き混合戦略GroupDROによるシステムプロンプト選択",
+      "genre": "prompt-design",
+      "url": "https://arxiv.org/abs/2608.04339",
+      "published": "2026-08-05",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136142130305274151"
+      ],
+      "fetched_at": "2026-12-24T18:16:58.456633+00:00",
+      "path": "articles/2026-08-05-author-groupdro.md"
+    },
+    {
       "name": "子どものクレヨン画と大人の鉛筆注釈を並べる画像生成プロンプト",
       "genre": "prompt-design",
       "url": "https://x.com/daaihq/status/2121037119946944899",
@@ -193237,6 +193518,24 @@
       "signup_required": "unknown",
       "path": "links/rag/https-www.phind.com.md",
       "summary": "開発者向け検索・回答サービスとして紹介されたPhind。"
+    },
+    {
+      "name": "Private Retrieval Augmented Generation via Random Projection",
+      "genre": "rag",
+      "url": "https://arxiv.org/abs/2610.22297",
+      "published": "2026-10-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能と攻撃耐性の記述は論文著者らの評価結果であり、ここでは独立再現・実運用での有効性を確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136144588465221655"
+      ],
+      "fetched_at": "2026-12-24T18:15:09.175108+00:00",
+      "path": "articles/2026-10-15-author-private-retrieval-augmented-generation-via-random-projection.md"
     },
     {
       "name": "Recall: how a skill became our company brain",
@@ -203095,6 +203394,37 @@
       "fetched_at": "2026-11-10T11:59:28+00:00",
       "path": "entries/video-gen/johnheibel-claudeanimationbase.md",
       "summary": "Clawdの表情、向き、目や口、帽子、ダンスなどを組み合わせてシーンを作る。付属レンダラーは確認用のコマ一覧やMP4を書き出せる。"
+    },
+    {
+      "name": "ntsc-rs",
+      "genre": "video-gen",
+      "url": "https://github.com/ntsc-rs/ntsc-rs",
+      "repo": "ntsc-rs/ntsc-rs",
+      "license": "unknown",
+      "language": "Rust",
+      "created": "2023-08-24",
+      "updated": "2026-12-24",
+      "forks": 81,
+      "open_issues": 60,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 21,
+      "size_kb": 27885,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではLinuxでの実行に必要なGStreamerパッケージがあるとされていますが、具体的な一覧はREADME内のインストール文書へのリンク先にあります。ライセンスは取得情報でunknownです。 GitHub APIでライセンスを確認できていません。",
+      "stars": 2809,
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cryptowluha/status/2136067669941960841"
+      ],
+      "fetched_at": "2026-12-24T18:05:39.490669+00:00",
+      "path": "entries/video-gen/ntsc-rs-ntsc-rs.md",
+      "summary": "NTSCおよびVHSの映像アーティファクトを再現する動画エフェクトです。After Effects、Premiere、OpenFXのプラグイン、または単体アプリケーションとして利用できます。"
     },
     {
       "name": "Claude Code Video Toolkit",
