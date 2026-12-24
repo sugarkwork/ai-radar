@@ -1,5 +1,5 @@
 {
-  "count": 7517,
+  "count": 7527,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7563,6 +7563,37 @@
       "last_release_at": "2026-10-11",
       "path": "entries/3d-motion/makehumancommunity-mpfb2.md",
       "summary": "人体メッシュを生成し、体重や体の長さなどのパラメータで体型を調整する。標準リグを付け、目・髪・衣服などの素材を追加できる。"
+    },
+    {
+      "name": "CityDreamer",
+      "genre": "3d-motion",
+      "url": "https://github.com/hzxie/CityDreamer",
+      "repo": "hzxie/CityDreamer",
+      "license": "unknown",
+      "stars": 728,
+      "language": "Python",
+      "created": "2023-08-15",
+      "updated": "2026-09-07",
+      "forks": 59,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4214,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行条件はPython 3.8、PyTorch 1.13.1、CUDA 11.7。単一RTX 3090（VRAM 24GB）でのパッチ設定例はREADMEの記載であり、独立した実機検証ではない。GoogleEarthのインスタンスセグメンテーション注釈生成には約1TBのディスク容量が必要と記載。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123219717968015828"
+      ],
+      "fetched_at": "2026-12-24T10:51:22.565786+00:00",
+      "path": "entries/3d-motion/hzxie-citydreamer.md",
+      "summary": "境界のない3D都市の生成を目的とする構成モデル。READMEは、レイアウト、背景要素、個々の建物向けの学習済みジェネレーターと、OSM／GoogleEarthデータセットを案内している。反復デモまたはCLIで推論でき、どちらも画像をパッチに分割する引数を備える。"
     },
     {
       "name": "Cycles",
@@ -49819,6 +49850,24 @@
       "path": "articles/2026-11-10-author-neurons-as-an-interpretable-basis.md"
     },
     {
+      "name": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "genre": "article",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "圧縮率、速度、ベンチマーク、メモリ使用量などの数値は記事内で作者が報告した値で、独立実測としては確認していません。手順の実用性・再現性も未確認です。Neutrino-2の重みにはFermion Community License 1.1の条件が記載されています。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135840229189955905"
+      ],
+      "fetched_at": "2026-12-24T10:52:34.176431+00:00",
+      "path": "articles/2026-12-23-author-neutrino-2-frontier-26b-reasoning-in-4.8-gb.md"
+    },
+    {
       "name": "Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.14162",
@@ -64405,6 +64454,37 @@
       "summary": "公式READMEは、動画URLまたはローカルファイルをタイムスタンプ付きフレームと文字起こしに変換し、エージェントに動画の根拠を渡すツールとして説明している。字幕があれば先に利用し、字幕がない動画には任意でローカルWhisperXまたはGroq/OpenAIによる文字起こしを使うとしている。最初の動画の手順では、短い動"
     },
     {
+      "name": "Vibe Coding 指南",
+      "genre": "coding-agent",
+      "url": "https://github.com/2025Emma/vibe-coding-cn",
+      "repo": "2025Emma/vibe-coding-cn",
+      "license": "MIT",
+      "stars": 23268,
+      "language": "Python",
+      "created": "2025-12-17",
+      "updated": "2025-12-17",
+      "forks": 2431,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 28890,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付README内のバッジや一部リンクはtukuaiai/vibe-coding-cnを参照しており、対象URLの2025Emma/vibe-coding-cnとの関係をこの資料だけでは確認できない。READMEにある手法や効果は著者側の説明で、独立した実用性検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/SeTi553191/status/2133781806998765991"
+      ],
+      "fetched_at": "2026-12-24T10:51:59.819851+00:00",
+      "path": "entries/coding-agent/2025emma-vibe-coding-cn.md",
+      "summary": "READMEでは、AIとのペアプログラミングでアイデアを開発に移すための指針をまとめている。計画とモジュール分割、文書によるコンテキスト管理、実装、デバッグ、テストなどを扱う。デバッグでは「预期 vs 实际 + 最小复现」を提示する方針が記載されている。"
+    },
+    {
       "name": "Prime Agent",
       "genre": "coding-agent",
       "url": "https://github.com/PrimeIntellect-ai/prime-agent",
@@ -72109,6 +72189,37 @@
       "summary": "公式READMEによると、MuseLinkはMuseからローカルPC上のファイルを検索・読み書きし、任意で開発ツールやシェルコマンドを制限付きサンドボックス内で実行するデスクトップアプリです。接続経路としてTailscale Funnel（公開到達可能）、Tailscale Serve（Tailnet内限定）、Clou"
     },
     {
+      "name": "landmines",
+      "genre": "coding-agent",
+      "url": "https://github.com/interfere-inc/landmines",
+      "repo": "interfere-inc/landmines",
+      "license": "MIT",
+      "stars": 899,
+      "language": "TypeScript",
+      "created": "2026-10-28",
+      "updated": "2026-12-21",
+      "forks": 29,
+      "open_issues": 20,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 67,
+      "size_kb": 650,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Ryrenz/status/2123220564550484220"
+      ],
+      "fetched_at": "2026-12-24T10:54:16.188466+00:00",
+      "path": "entries/coding-agent/interfere-inc-landmines.md",
+      "summary": "Oxlint用ルールを追加し、テストダブルによる依存挙動の置換、固定待機、テスト再試行、MSWの未処理リクエストを許容する設定などを検出する。READMEでは、各ルールのエラーに修正方針を示すとしている。"
+    },
+    {
       "name": "live-panel",
       "genre": "coding-agent",
       "url": "https://github.com/ythx-101/live-panel-skill",
@@ -72586,6 +72697,37 @@
       "last_release_at": "2026-11-21",
       "path": "entries/coding-agent/phuryn-product-engineering.md",
       "summary": "コーディングエージェントを使い、最初のアイデアから実ユーザー向けの製品開発、リリース、運用まで進めるためのエージェントスキルを提供する。READMEではClaude Code、Codex、Cursor、Gemini CLI、OpenCode、GitHub Copilotなどで利用できると説明されている。"
+    },
+    {
+      "name": "Aletheore",
+      "genre": "coding-agent",
+      "url": "https://github.com/Aletheore/Aletheore",
+      "repo": "Aletheore/Aletheore",
+      "stars": 767,
+      "forks": 134,
+      "open_issues": 91,
+      "size_kb": 85105,
+      "language": "Python",
+      "created": "2026-07-13",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2133784207008890979"
+      ],
+      "fetched_at": "2026-12-24T11:01:42.183593+00:00",
+      "path": "entries/coding-agent/aletheore-aletheore.md",
+      "summary": "リポジトリを走査して依存関係のグラフを作成し、CLIまたはMCP経由でファイルやシンボルの定義、参照元、関連テスト、変更影響などを照会できます。READMEによると、決定的なローカルスキャナーはLLMを呼び出しません。テスト候補の提示はテスト実行や網羅性の証明ではありません。"
     },
     {
       "name": "devvm",
@@ -76434,6 +76576,37 @@
       "fetched_at": "2026-12-21T16:18:15.087291+00:00",
       "path": "entries/coding-agent/bytehola-muse-guardian.md",
       "summary": "READMEの説明では、Muse.aiサンドボックスにcf-probe探针、Hermes、三層の保活機構（watchdog、platform hook探针、起動時hook）、MuseAutoApproveを導入する。READMEはMuseAutoApproveについて、サンドボックスからの外部通信に関する承認カードを自"
+    },
+    {
+      "name": "ELIJAH-1.5M",
+      "genre": "coding-agent",
+      "url": "https://github.com/veriepicc/Elijah",
+      "repo": "veriepicc/Elijah",
+      "license": "Unlicense",
+      "language": "HolyC",
+      "created": "2026-11-30",
+      "updated": "2026-12-03",
+      "commit_cadence": "weekly",
+      "archived": false,
+      "stars": 201,
+      "forks": 22,
+      "open_issues": 1,
+      "size_kb": 48934,
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136010492770423056"
+      ],
+      "fetched_at": "2026-12-24T11:01:44.994004+00:00",
+      "path": "entries/coding-agent/veriepicc-elijah.md",
+      "summary": "READMEでは、TempleOS V5.03上でHolyCにより動作する1,509,696パラメータのTransformerとして説明されている。推論はF64参照経路またはQ8量子化重みを使い、KV形式をQ8/F64で切り替えられる。SSE2、AVX2、AVX-512BWまたはscalarの投影バックエンドを選択でき"
     },
     {
       "name": "fcode",
@@ -80999,6 +81172,35 @@
       "summary": "限定的な実装作業を行う lean-worker と、成果物を基準に照らして読み取り専用で検査する lean-checker を提供する。任意のフックで general-purpose の代わりに利用を促す。作者の環境では開始時の中央値が general-purpose 131.1k、worker 7.4k、checke"
     },
     {
+      "name": "Next-Gen Claude Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/suhanr/next-gen-claude-skills",
+      "repo": "suhanr/next-gen-claude-skills",
+      "license": "MIT",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-08-21",
+      "updated": "2026-12-17",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 5058,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/CY160909/status/2133781299643199994"
+      ],
+      "fetched_at": "2026-12-24T10:55:44.690849+00:00",
+      "path": "entries/coding-agent/suhanr-next-gen-claude-skills.md",
+      "summary": "READMEでは、ソフトウェア開発、AIエージェントとMCP、セキュリティとDevOps、リサーチ、データ、教育、ビジネス、動画編集、モーショングラフィックス、デザインとWebなどの領域にわたる43個のClaude Skillsを案内している。各Skillは独立したフォルダで、タスクに応じて読み込む、または複数を組み合"
+    },
+    {
       "name": "Aletheia",
       "genre": "coding-agent",
       "url": "https://github.com/firatmio/aletheia",
@@ -81614,6 +81816,35 @@
       "fetched_at": "2026-12-21T17:10:49.541375+00:00",
       "path": "entries/coding-agent/win4r-pi-charter.md",
       "summary": "Pi coding agent向けに、変更ごとの短い契約（charter）を作成・承認し、実装、プロジェクトのチェック、独立監査、任意の整理を順に進めるワークフローを提供します。READMEの説明では、承認後に契約を変更できないようにし、受け入れ基準ごとの証拠を要求し、チェック結果や判断記録からレポートを生成します。こ"
+    },
+    {
+      "name": "Fermion Collider",
+      "genre": "coding-agent",
+      "url": "https://github.com/fermionresearch/collider",
+      "repo": "fermionresearch/collider",
+      "stars": 13,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 214,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 24,
+      "commits_90d": 24,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135840229189955905"
+      ],
+      "fetched_at": "2026-12-24T10:55:20.076995+00:00",
+      "path": "entries/coding-agent/fermionresearch-collider.md",
+      "summary": "OpenAI互換サーバーに接続するエージェントCLI。対話セッションや単発タスクの実行、Pythonツールの追加、MCPサーバー接続に対応するとREADMEに記載されています。"
     },
     {
       "name": "muse-doctor",
@@ -84343,6 +84574,28 @@
       "fetched_at": "2026-12-22T02:45:38.413548+00:00",
       "path": "models/coding-agent/0xref-nemotron-labs-cascade-3-30b-a3b-fiskq-gguf.md",
       "summary": "配布者の説明では、NVIDIA Nemotron-Labs-Cascade-3-30B-A3Bを元にしたstock llama.cpp GGUF量子化モデル。llama.cpp、Ollama、Docker Model Runnerなどでテキスト生成に使う手順がページに掲載されている。"
+    },
+    {
+      "name": "Neutrino-2",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "model": "FermionResearch/Neutrino-2",
+      "license": "other",
+      "downloads": 0,
+      "likes": 121,
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135840229189955905"
+      ],
+      "fetched_at": "2026-12-24T10:53:20.241759+00:00",
+      "path": "models/coding-agent/fermionresearch-neutrino-2.md",
+      "summary": "作者は、26.4Bパラメータのreasoningモデルとして公開し、チャットやOpenAI互換APIでの利用を案内しています。付属ランタイムからColliderエージェントを使う手順も掲載されています。"
     },
     {
       "name": "Perplexity Hydra 1 Flash",
@@ -175043,6 +175296,37 @@
       "fetched_at": "2026-12-21T20:20:17.735804+00:00",
       "path": "entries/other/infamousssss-urp-retro-stylized-postfx.md",
       "summary": "公式READMEによると、Unity 6 / URP 17以降のRender Graph向けポストプロセスパッケージ。深度・法線による描画をピクセル化前に行い、輪郭を保つピクセル化、Oklab色量子化、ピクセル整列Bayer 4×4ディザリングを順に適用する。各段階を個別に切り替えられ、内蔵パレットの選択、最大64色の"
+    },
+    {
+      "name": "ComfyUI-3DPrintNodes",
+      "genre": "other",
+      "url": "https://github.com/bentay85/ComfyUI-3DPrintNodes",
+      "repo": "bentay85/ComfyUI-3DPrintNodes",
+      "license": "MIT",
+      "stars": 7,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 34,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある約40秒での修復例や形状・色に関する説明は作者の記述で、独立した実測ではありません。胸像向けの前段Remesh手順はREADMEで「Not yet tested end to end」とされています。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133781806143230349"
+      ],
+      "fetched_at": "2026-12-24T10:54:15.006130+00:00",
+      "path": "entries/other/bentay85-comfyui-3dprintnodes.md",
+      "summary": "ComfyUI向けカスタムノードで、メッシュの水密化、リサイズしないマスク付き画像クロップ、テクスチャ色を面ごとの色に変換する実験的なOBJ出力、色なしのバイナリSTL出力などを行う。付属ワークフローは画像からメッシュ生成、修復、UV展開、テクスチャ付与までをつなぐ。"
     },
     {
       "name": "Gannitto World",
