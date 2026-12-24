@@ -1,5 +1,5 @@
 {
-  "count": 7826,
+  "count": 7853,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13418,6 +13418,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/lovisdotio-video-to-texture.md",
       "summary": "Blenderでメッシュの粘土オービットを描き、Seedream5 Pro/Seedance2.5で再スタイルし、既知カメラのままUVへ焼き付ける実装。"
+    },
+    {
+      "name": "ComfyUI-FlowHMR",
+      "genre": "3d-motion",
+      "url": "https://github.com/Niutonian/ComfyUI-FlowHMR",
+      "repo": "Niutonian/ComfyUI-FlowHMR",
+      "license": "unknown",
+      "stars": 41,
+      "language": "Python",
+      "created": "2026-11-30",
+      "updated": "2026-12-12",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 84851,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、必要なモデルの一部（SMPL-H、VGGT-Omega）には非商用条件があります。各モデルの規約を確認してください。リポジトリのライセンスは不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133833061431128152"
+      ],
+      "fetched_at": "2026-12-24T18:43:33.476500+00:00",
+      "path": "entries/3d-motion/niutonian-comfyui-flowhmr.md",
+      "summary": "ComfyUI上で画像または動画から人物の3D SMPL-Hモーションを再構成し、.npz（FBX SDK導入時は.fbxも）に保存できます。モーションのプレビュー、入力動画に合わせるカメラ整合、オーバーレイ、4方向のターンアラウンドシート、リグ付きアニメーションGLBの出力にも対応するとREADMEに記載されています"
     },
     {
       "name": "hybrid-voxel-sprite",
@@ -39271,6 +39302,24 @@
       "path": "articles/2026-11-02-author-axion-1.0-open-agent-foundation-models-simplified.md"
     },
     {
+      "name": "BAD-VA: Bi-level Alignment Disruption Visual Attack for Multimodal Retrieval Augmented Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2511.15435",
+      "published": "2025-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "2つのベンチマークデータセットと4種類の検索器で有効性・汎用性を示したという記述は著者らの報告。独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136156223535784238"
+      ],
+      "fetched_at": "2026-12-24T18:47:44.856716+00:00",
+      "path": "articles/2025-11-19-author-bad-va-bi-level-alignment-disruption-visual-attack-for-multimodal-retrieval-augm.md"
+    },
+    {
       "name": "BEP 10: Extension Protocol",
       "genre": "article",
       "url": "https://www.bittorrent.org/beps/bep_0010.html",
@@ -39514,6 +39563,24 @@
       ],
       "fetched_at": "2026-12-24T01:43:44.691112+00:00",
       "path": "articles/2026-11-16-author-beyond-bitwidth-deployment-constrained-mixed-precision-quantization-for-multilin.md"
+    },
+    {
+      "name": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.39328",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された成功率・比較結果は論文著者による評価報告で、独立再現は確認していない。論文で示すLIBEROとPiperの設定・結果の範囲に限られ、他のロボットや条件での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136156647458324882"
+      ],
+      "fetched_at": "2026-12-24T18:47:11.947144+00:00",
+      "path": "articles/2026-12-23-author-beyond-representation-collapse-how-action-learning-reshapes-jepa-features-for-ro.md"
     },
     {
       "name": "Beyond permission prompts: making Claude Code more secure and autonomous",
@@ -39951,6 +40018,24 @@
       ],
       "fetched_at": "2026-12-10T23:36:52.200444+00:00",
       "path": "articles/2026-02-21-author-building-world-model-agents-for-onchain-games.md"
+    },
+    {
+      "name": "Building a C compiler with a team of parallel Claudes",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/building-c-compiler",
+      "published": "2026-02-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の性能・成果・費用などは著者による報告で、独立した実測としては確認していない。記載の手順が他の環境でも同様に動作するか、再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:34:48.207250+00:00",
+      "path": "articles/2026-02-05-author-building-a-c-compiler-with-a-team-of-parallel-claudes.md"
     },
     {
       "name": "Building a photorealistic browser game with GPT-6.3 Astra",
@@ -41843,6 +41928,24 @@
       "path": "articles/2026-04-17-cloudflare-cloudflare-ai.md"
     },
     {
+      "name": "Cluster Structure Predicts and Improves Transfer Across Graphs",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.39367",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度向上などの数値は論文著者による実験報告で、ここでは独立に再現・検証していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136156840048152956"
+      ],
+      "fetched_at": "2026-12-24T18:46:59.887645+00:00",
+      "path": "articles/2026-12-23-author-cluster-structure-predicts-and-improves-transfer-across-graphs.md"
+    },
+    {
       "name": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.10446",
@@ -42128,6 +42231,24 @@
       ],
       "fetched_at": "2026-12-23T02:53:25.008339+00:00",
       "path": "articles/2026-12-15-author-comfyui-hunyuan-trellis2-rocm-trellis.2-pbr.md"
+    },
+    {
+      "name": "Confidential Inference via Trusted Virtual Machines",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/confidential-inference-trusted-vms",
+      "published": "2025-06-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Anthropicは本稿を研究初期の設計スケッチと説明しており、具体的な製品機能や提供時期は確定していない。また、アクセラレーターとの暗号化メモリー共有などに未解決の課題があると記載。設計の実用性や独立した安全性評価は確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:34:42.706165+00:00",
+      "path": "articles/2025-06-18-author-confidential-inference-via-trusted-virtual-machines.md"
     },
     {
       "name": "Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription",
@@ -42938,6 +43059,24 @@
       ],
       "fetched_at": "2026-12-24T05:04:04.898120+00:00",
       "path": "articles/2026-12-23-author-devin-ai-lands-on-iphone-and-ipad-what-changes-for-developers.md"
+    },
+    {
+      "name": "Differentiable Mixture-of-Agents Incentivizes Swarm Intelligence of Large Language Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2605.15706",
+      "published": "2026-05-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・効率・頑健性に関する記述は論文著者の実験報告。独立した再現・実用環境での有効性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136148358959894814"
+      ],
+      "fetched_at": "2026-12-24T18:48:05.011002+00:00",
+      "path": "articles/2026-05-15-author-differentiable-mixture-of-agents-incentivizes-swarm-intelligence-of-large-langua.md"
     },
     {
       "name": "Diffusion Handles: Enabling 3D Edits for Diffusion Models by Lifting Activations to 3D",
@@ -46367,6 +46506,24 @@
       "path": "articles/2026-11-17-author-how-arisglobal-scaled-generative-ai-inference-on-amazon-bedrock.md"
     },
     {
+      "name": "How Far Should Unlearning Go? Reference-Calibrated Unlearning for Large Language Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.03711",
+      "published": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果は論文著者による報告であり、独立した再現確認は未実施。実用環境での効果や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136156542298648902"
+      ],
+      "fetched_at": "2026-12-24T18:47:22.256839+00:00",
+      "path": "articles/2026-12-02-author-how-far-should-unlearning-go-reference-calibrated-unlearning-for-large-language.md"
+    },
+    {
       "name": "How Gabo Produces One-Hour AI Films With Higgsfield",
       "genre": "article",
       "url": "https://higgsfield.ai/blog/el-libro-sagrado-higgsfield-case-study",
@@ -48986,6 +49143,24 @@
       "path": "articles/2026-12-23-author-learning-actions-from-few-demonstrations-evidence-sufficiency-prediction-certifi.md"
     },
     {
+      "name": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.39676",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "64%の出力トークン削減などは論文著者が報告した実験結果であり、この確認では独立再現していない。評価は5タスク・5モデル構成で、論文記載の実験条件に基づく。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2136084494583316727"
+      ],
+      "fetched_at": "2026-12-24T18:46:33.125329+00:00",
+      "path": "articles/2026-12-23-author-learning-efficient-linguistic-protocols-for-agent-communication.md"
+    },
+    {
       "name": "Learning Skeletal Articulations with Neural Blend Shapes",
       "genre": "article",
       "url": "https://peizhuoli.github.io/neural-blend-shapes/",
@@ -50400,6 +50575,24 @@
       "path": "articles/2026-11-09-author-microsoft-gpu-ai.md"
     },
     {
+      "name": "Migrating our Messages API to Rust",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "検証ループや移行後の性能値はAnthropicによる報告で、独立した再現・実用検証は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:35:03.283157+00:00",
+      "path": "articles/2026-11-25-author-migrating-our-messages-api-to-rust.md"
+    },
+    {
       "name": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
       "genre": "article",
       "url": "https://www.minimax.io/blog/eda-chip-design",
@@ -51738,6 +51931,24 @@
       ],
       "fetched_at": "2026-11-16T08:23:16.579534+00:00",
       "path": "articles/2026-10-26-author-node2shell-brotli-flaw-triggers-patching-across-microsoft-node.js-python-package.md"
+    },
+    {
+      "name": "Nonlinear Label Budgets: How Geometry Determines Prediction Risk",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.39003",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リスクの理論結果と実験結果は論文著者の報告。実験の数値や手法の実用性について、この登録では独立再現・実測をしていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136162644662874451"
+      ],
+      "fetched_at": "2026-12-24T18:47:55.576060+00:00",
+      "path": "articles/2026-12-23-author-nonlinear-label-budgets-how-geometry-determines-prediction-risk.md"
     },
     {
       "name": "NotionのFireworks AIインシデントに関するセキュリティ告知",
@@ -53668,6 +53879,24 @@
       "path": "articles/2026-12-15-author-quadloom-0.1.0-blender.md"
     },
     {
+      "name": "Quantifying infrastructure noise in agentic coding evals",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/infrastructure-noise",
+      "published": "2026-02-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験結果と推奨は記事中でAnthropicが報告したもの。Claude以外のモデルでも同じ傾向があるとの記述は、記事自身が厳密には検証していないとしている。独立再現および実用上の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:34:47.815757+00:00",
+      "path": "articles/2026-02-05-author-quantifying-infrastructure-noise-in-agentic-coding-evals.md"
+    },
+    {
       "name": "Quantum CatDV Serverのゼロデイ脆弱性に関するセキュリティ告知",
       "genre": "article",
       "url": "https://www.quantum.com/en/service-support/security-bulletins/",
@@ -54055,6 +54284,22 @@
       ],
       "fetched_at": "2026-12-04T11:31:15.403433+00:00",
       "path": "articles/2026-11-22-author-recursive-self-editing-llms-program-their-own-weight-edits-for-self-improvement.md"
+    },
+    {
+      "name": "Redesigning source control at Anthropic",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/redesigning-source-control",
+      "published": "2026-10-13",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:34:59.629344+00:00",
+      "path": "articles/2026-10-13-author-redesigning-source-control-at-anthropic.md"
     },
     {
       "name": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
@@ -87607,6 +87852,22 @@
       "summary": "Claude Code でプロンプトを書いている最中に、その依頼で Claude が呼びそうなスキルとサブエージェントをプロンプト欄の上のバンドに先回り表示する。"
     },
     {
+      "name": "Junie Lite: a free model for the work that never needed a frontier one",
+      "genre": "coding-agent",
+      "url": "https://junie.jetbrains.com/blog/junie-lite/",
+      "published": "2026-10-02",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/yttySs/status/2133791041190781217"
+      ],
+      "fetched_at": "2026-12-24T18:35:30.198552+00:00",
+      "path": "articles/2026-10-02-author-junie-lite-a-free-model-for-the-work-that-never-needed-a-frontier-one.md"
+    },
+    {
       "name": "Just Talk To It - the no-bs Way of Agentic Engineering",
       "genre": "coding-agent",
       "url": "https://steipete.me/posts/just-talk-to-it",
@@ -88193,6 +88454,30 @@
       "summary": "Qwen4-35B-A3Bを基にした推論効率化モデル。作者のモデルカードでは、Terminal-Bench 2.1、DeepSWE v1.1、LiveCodeBench、AIME 2026などの評価結果と、評価時の思考トークン数を掲載しています。これらは作者による評価値で、独立実測を示すものではありません。"
     },
     {
+      "name": "Swift-Qwen4-35B-A3B-MLX-Imprint",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/imprintlabs/Swift-Qwen4-35B-A3B-MLX-Imprint",
+      "model": "imprintlabs/Swift-Qwen4-35B-A3B-MLX-Imprint",
+      "license": "apache-2.0",
+      "downloads": 2154,
+      "likes": 12,
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語の入出力対応はモデルカードで明記を確認できず不明。速度・品質・コンテキスト長の数値は配布者による特定環境での測定値で、他環境での再現性は未確認。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133833061431128152"
+      ],
+      "fetched_at": "2026-12-24T18:44:33+00:00",
+      "path": "models/coding-agent/imprintlabs-swift-qwen4-35b-a3b-mlx-imprint.md",
+      "summary": "Qwen4-35B-A3Bを基にしたMLX形式のローカル推論用モデル。モデルカードにはテキスト生成と画像入力の利用例があり、Splashを使う構成では画像入力を有効にできると配布者が説明している。コーディング、推論などの性能値も掲載されているが、いずれも配布者の測定報告。"
+    },
+    {
       "name": "Tess-4.5-26B-A3B",
       "genre": "coding-agent",
       "url": "https://huggingface.co/migtissera/Tess-4.5-26B-A3B",
@@ -88399,6 +88684,37 @@
       "summary": "READMEによると、Grokのx_searchでX投稿を検索し、アカウントや期間で絞り込み、投稿内の画像・動画を分析できます。web_searchとの併用、code_interpreterによる投稿頻度や反応の分析、6種類のスキーマによる構造化抽出にも対応すると説明されています。これらはREADME記載の機能説明であ"
     },
     {
+      "name": "minimal-persistent-agent",
+      "genre": "coding-agent",
+      "url": "https://github.com/DonTizi/minimal-persistent-agent",
+      "repo": "DonTizi/minimal-persistent-agent",
+      "license": "Apache-2.0",
+      "stars": 0,
+      "language": "Jupyter Notebook",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 54,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の動作・機能は独立に検証していません。実用性と再現性は未確認です。READMEでは本体をmacOS・Python 3.14でテストしたとし、Windowsでは動作しないと記載しています。ノートブック起動にはrequirements.txtのインストール手順があります。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136117453059158231"
+      ],
+      "fetched_at": "2026-12-24T18:49:16.738085+00:00",
+      "path": "entries/coding-agent/dontizi-minimal-persistent-agent.md",
+      "summary": "READMEによると、Claude CodeとCodexで同じ会話ログを共有し、再起動後も会話を継続できます。最大3つのスレッドを並行して動かし、各スレッドはファイルを読んで報告します。変更は番号付きカードとして待機し、approve コマンドで適用します。beat はコードで目標を確認し、未達時にモデルを起動するコマ"
+    },
+    {
       "name": "mstack",
       "genre": "coding-agent",
       "url": "https://github.com/mubeda/mstack",
@@ -88428,6 +88744,68 @@
       "fetched_at": "2026-12-20T23:39:30.637974+00:00",
       "path": "entries/coding-agent/mubeda-mstack.md",
       "summary": "READMEによると、Claude Code、Codex CLI、Antigravity向けの30プラグインを収録。仕様策定、テスト先行計画、コードレビュー、根本原因調査、変更の検証などを個別スキルとして利用できる。"
+    },
+    {
+      "name": "pir — Pi Remote Session",
+      "genre": "coding-agent",
+      "url": "https://github.com/tavon-ai/pi-remote-session",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンスの記載がなく、利用・再配布条件は不明。ブラウザーとCLIから同時に実行すると競合し、既に実行されたツールがファイルを変更した状態でCLIが停止する場合がある。 GitHub APIでライセンスを確認できていません。",
+      "repo": "tavon-ai/pi-remote-session",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 191,
+      "language": "TypeScript",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 14,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136110030235779546"
+      ],
+      "fetched_at": "2026-12-24T18:49:22.304753+00:00",
+      "path": "entries/coding-agent/tavon-ai-pi-remote-session.md",
+      "summary": "既存のPi CLIを拡張してRoamのネイティブセッションを使い、ローカルで実行したターンのtranscriptをRoamに保存する。ローカル側のツール、ファイル、モデル設定はそのまま使う。Roamから始めたターンはRoam側のツールとファイルを使う。通常のpiの動作は変更しない。"
+    },
+    {
+      "name": "rex-agent-resume",
+      "genre": "coding-agent",
+      "url": "https://github.com/wuyuxiangX/rex-agent-resume",
+      "repo": "wuyuxiangX/rex-agent-resume",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 101,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "セッション復元、権限設定の維持、プロキシ待機などの効果はREADMEにある作者側の説明で、独立した実機検証や再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136084928697954487"
+      ],
+      "fetched_at": "2026-12-24T18:46:52.749944+00:00",
+      "path": "entries/coding-agent/wuyuxiangx-rex-agent-resume.md",
+      "summary": "Rexの再起動後にコーディングエージェントのセッションを復元するためのプラグイン。READMEではCodex、Pi、Antigravity CLI（agy）の復元ルール追加、Rex内蔵6エージェントへのプロキシ・環境変数の引き継ぎ、権限設定の維持、再起動時のプロキシ接続待機、agyのOSC 7577フックを説明している"
     },
     {
       "name": "sklint",
@@ -91430,6 +91808,24 @@
       "path": "articles/2026-12-17-author-generative-verification-of-evolving-code-states-for-early-feedback-and-rl-reward.md"
     },
     {
+      "name": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "genre": "eval",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "エネルギー値は実機の電力テレメトリによる直接測定ではなく、トークン使用量とモデル・データセンター条件の仮定に基づく推定。GitHubの分析結果であり、独立した再現実験としては確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136114680129376582"
+      ],
+      "fetched_at": "2026-12-24T18:48:50.492184+00:00",
+      "path": "articles/2026-12-15-author-how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks.md"
+    },
+    {
       "name": "How we got Gemini back to the frontier",
       "genre": "eval",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
@@ -91885,6 +92281,24 @@
       "fetched_at": "2026-12-22T14:01:42Z",
       "path": "models/eval/facebook-wav2vec2-lv-60-espeak-cv-ft.md",
       "summary": "16 kHzの音声から音素ラベル列を認識する。発音評価システムの音素転写部分に利用できる。"
+    },
+    {
+      "name": "What pass@k Cannot Measure: Evaluating Diversity and Capability Retention after Post-Training",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2610.07405",
+      "published": "2026-10-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果は論文内の実験・分析に基づく著者報告。集計差は記述的で、提案指標の実用上の優位性は確立されていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136155518615896194"
+      ],
+      "fetched_at": "2026-12-24T18:48:08.313106+00:00",
+      "path": "articles/2026-10-05-author-what-pass-k-cannot-measure-evaluating-diversity-and-capability-retention-after-p.md"
     },
     {
       "name": "edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
@@ -105531,6 +105945,28 @@
       "path": "articles/2026-11-05-ciclosporin-moss-image-base-comfyui.md"
     },
     {
+      "name": "MOSSFET",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/wertz6969/MOSSFET",
+      "model": "wertz6969/MOSSFET",
+      "license": "apache-2.0",
+      "downloads": 7285,
+      "likes": 62,
+      "created": "2026-12-16",
+      "updated": "2026-12-19",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133833061431128152"
+      ],
+      "fetched_at": "2026-12-24T18:43:58Z",
+      "path": "models/image-gen/wertz6969-mossfet.md",
+      "summary": "作者の説明では、MOSS-Image用のVAEで、FLUX.2の元のエンコーダーと、より深いデコーダーを使う。v2、pruned v2、v1の重みが配布されている。"
+    },
+    {
       "type": "link",
       "name": "Magnific",
       "genre": "image-gen",
@@ -106339,6 +106775,28 @@
       "fetched_at": "2026-12-15T08:13:41Z",
       "path": "models/image-gen/0ppxnhximxr-snapref-v2a.md",
       "summary": "公式モデルカードは、Animaにキャラクター画像を参照させ、別の場面を生成する用途を説明している。Character & Styleモードでは参照画像から外見と画風を引き継ぎ、Characterモードではキャラクターを参照から得て画風をプロンプトで指定する。複数の同一キャラクター画像や画像ごとの重みも扱える。カード掲載"
+    },
+    {
+      "name": "SnapRef v3",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/0ppxnhximxr/snapref-v3",
+      "model": "0ppxnhximxr/snapref-v3",
+      "license": "other",
+      "downloads": 30305,
+      "likes": 117,
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133833061431128152"
+      ],
+      "fetched_at": "2026-12-24T18:43:13Z",
+      "path": "models/image-gen/0ppxnhximxr-snapref-v3.md",
+      "summary": "Anima向けの参照画像アダプター。モデルカードでは、キャラクター参照、画風参照、両者の組み合わせに加え、最大2人のキャラクターを別々の参照画像から生成する使い方を案内している。"
     },
     {
       "name": "SnapRef-Moss-v4",
@@ -125576,6 +126034,37 @@
       "summary": "公式READMEによると、Windows上でGGUFモデルを読み込み、ブラウザーから操作するローカルAIエージェントです。複数段階の指示やブラウザー内のツール実行、Temperature・Top-P・Top-K・Context・Seedの調整、システムプロンプト設定、生成速度とレイテンシの表示を説明しています。これらは"
     },
     {
+      "name": "NVIDIA SoloSpec",
+      "genre": "model-serving",
+      "url": "https://github.com/NVlabs/SoloSpec",
+      "repo": "NVlabs/SoloSpec",
+      "license": "MIT",
+      "stars": 215,
+      "language": "Python",
+      "created": "2026-12-03",
+      "updated": "2026-12-15",
+      "forks": 22,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11651,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133833061431128152"
+      ],
+      "fetched_at": "2026-12-24T18:44:29.001033+00:00",
+      "path": "entries/model-serving/nvlabs-solospec.md",
+      "summary": "READMEによると、LoRAアダプターが複数トークンを並行して提案し、凍結されたターゲットモデルが保持するトークンを検証する。two-pass方式はドラフトと検証を順に行い、one-pass方式は同一のforward passで現在の提案を検証しながら次の提案を作る。README掲載のモデル一覧にはQwen3.8-2"
+    },
+    {
       "type": "repo",
       "name": "SpecPilot",
       "genre": "model-serving",
@@ -128221,6 +128710,37 @@
       "fetched_at": "2026-12-09T23:36:32.400836+00:00",
       "path": "entries/model-serving/tyrchen-qwen4-rs.md",
       "summary": "公式READMEによると、Apple Silicon上でQwen4-35B-A3Bをローカル推論し、HTTP/SSEサーバーとWeb UIを利用できます。OpenAIおよびAnthropic形式のAPIを提供すると説明されています。"
+    },
+    {
+      "name": "glimmer-bar",
+      "genre": "model-serving",
+      "url": "https://github.com/angeris/glimmer-bar",
+      "repo": "angeris/glimmer-bar",
+      "license": "MIT",
+      "stars": 18,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 1222,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "M2 MacBook Air（24 GB）以外での調整結果や再現性は未確認。READMEの性能値は作者側の報告で、独立した実測ではない。対象ビルドはmacOS 27以降が必要で、初回起動時にmacOSがブロックする場合がある。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136113080040128890"
+      ],
+      "fetched_at": "2026-12-24T18:49:19.825095+00:00",
+      "path": "entries/model-serving/angeris-glimmer-bar.md",
+      "summary": "メニューバーからMuse Glimmer 1.5をローカル実行するアプリ。READMEではMLX、カスタムMetalカーネル、KVキャッシュによるウォームスタートを使用すると説明している。"
     },
     {
       "name": "LexiSuite",
@@ -143524,6 +144044,37 @@
       "fetched_at": "2026-12-22T23:11:55.882053+00:00",
       "path": "entries/other/networkx-networkx.md",
       "summary": "複雑ネットワークの作成・操作、およびその構造・ダイナミクス・機能の研究に使うPythonパッケージです。公式READMEには、重みを指定して無向グラフの2点間の最短経路を求める例があります。"
+    },
+    {
+      "name": "shadcn-admin",
+      "genre": "other",
+      "url": "https://github.com/satnaing/shadcn-admin",
+      "repo": "satnaing/shadcn-admin",
+      "license": "MIT",
+      "stars": 17441,
+      "language": "TypeScript",
+      "created": "2024-01-26",
+      "updated": "2026-12-24",
+      "forks": 2589,
+      "open_issues": 29,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 3431,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にあるログインページなど個別ページの内訳は、確認したREADMEには記載がありません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xGky/status/2123291429434757422"
+      ],
+      "fetched_at": "2026-12-24T18:47:28.441672+00:00",
+      "path": "entries/other/satnaing-shadcn-admin.md",
+      "summary": "管理画面向けの再利用可能なUI一式。READMEにはライト／ダークテーマ、レスポンシブ対応、アクセシビリティ、サイドバー、グローバル検索、10以上のページ、追加カスタムコンポーネント、RTL対応が記載されています。"
     },
     {
       "name": "PlayCanvas Engine",
@@ -175580,6 +176131,37 @@
       "fetched_at": "2026-12-21T07:23:21.444234+00:00",
       "path": "entries/other/hitxueliang-cancel-without-pain.md",
       "summary": "READMEは58件の解約窓口、電話・チャットの案内、返金請求経路を地域別に整理していると説明。TEMPLATES.mdに解約・返金依頼の文面を案内している。"
+    },
+    {
+      "name": "Plenio Music Production System",
+      "genre": "other",
+      "url": "https://github.com/jplenio/Plenio-Music-Production-System",
+      "repo": "jplenio/Plenio-Music-Production-System",
+      "license": "Apache-2.0",
+      "stars": 189,
+      "language": "Python",
+      "created": "2026-09-25",
+      "updated": "2026-12-22",
+      "forks": 18,
+      "open_issues": 11,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 215566,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133833061431128152"
+      ],
+      "fetched_at": "2026-12-24T18:43:32.707007+00:00",
+      "path": "entries/other/jplenio-plenio-music-production-system.md",
+      "summary": "ComfyUI上で、曲のアイデアから歌詞・楽譜・カバー画像を含む楽曲を制作するシステム。READMEでは、歌唱前に歌詞や音符、コードを確認・編集でき、完成曲にはマスタリング、タグ、タイミング付き歌詞、楽譜が含まれると説明されている。"
     },
     {
       "name": "Flashduck",
@@ -209474,6 +210056,35 @@
       "fetched_at": "2026-11-30T15:26:00.865858+00:00",
       "path": "entries/video-gen/spellbound-labs-vfx.lab.md",
       "summary": "ブラウザー上で3Dパスに沿うパーティクル、リボン、シェーダーメッシュなどのエフェクトを作成できます。レイヤーをタイムラインに並べ、カーブや尺を編集できます。スターターエフェクト26種、見た目16種、配色パレット10種がREADMEに記載されています。画像・動画を背景やスプライトとして取り込めるほか、動画、スプライトシー"
+    },
+    {
+      "name": "MiniMax H3 Accelerator for ComfyUI",
+      "genre": "video-gen",
+      "url": "https://github.com/skolastick/ComfyUI-MiniMaxH3-Accelerator",
+      "repo": "skolastick/ComfyUI-MiniMaxH3-Accelerator",
+      "stars": 80,
+      "forks": 9,
+      "open_issues": 3,
+      "size_kb": 18990,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133833061431128152"
+      ],
+      "fetched_at": "2026-12-24T18:43:38.502543+00:00",
+      "path": "entries/video-gen/skolastick-comfyui-minimaxh3-accelerator.md",
+      "summary": "ComfyUIでMiniMax H3を使う際、Residual Forecastで先行ステップを使って動画・音声の更新を予測し、モデル呼び出しを省略する。Reference Cacheは参照画像・動画・音声の計算を再利用する。Balanced、Max Speed、Reference Cache Onlyの設定がある。R"
     },
     {
       "name": "Stickman Studio",
