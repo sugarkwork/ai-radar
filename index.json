@@ -1,5 +1,5 @@
 {
-  "count": 7360,
+  "count": 7371,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9510,6 +9510,37 @@
       "fetched_at": "2026-12-22T16:10:58.628019+00:00",
       "path": "entries/3d-motion/mathux-tmr.md",
       "summary": "テキストと3D人体動作をそれぞれ符号化し、類似度を計算して動作を検索する。READMEには、テキストと.npy形式の動作特徴量の類似度計算、および検索デモの起動手順がある。"
+    },
+    {
+      "name": "AnyHair",
+      "genre": "3d-motion",
+      "url": "https://github.com/baitouwuya/any-hair",
+      "repo": "baitouwuya/any-hair",
+      "license": "unknown",
+      "stars": 314,
+      "language": "C++",
+      "created": "2026-11-24",
+      "updated": "2026-12-23",
+      "forks": 39,
+      "open_issues": 0,
+      "commits_30d": 94,
+      "commit_cadence": "daily",
+      "commits_90d": 94,
+      "size_kb": 853209,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿には「無料 / Apache 2.0」とありますが、取得済みREADME本文とリポジトリAPI情報ではライセンスを確認できません。ライセンス条件は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135912277719318930"
+      ],
+      "fetched_at": "2026-12-24T06:48:38.698914+00:00",
+      "path": "entries/3d-motion/baitouwuya-any-hair.md",
+      "summary": "髪・ひげのポリゴンメッシュを、BlenderのHair Curves、Beta Hair Cards、Unreal Engine向けGroom、編集可能なMaya XGenなどへ変換するツールです。READMEにはBlenderアドオン、Windows向けCLI/MCP、ブラウザー版の利用方法が記載されています。"
     },
     {
       "name": "BPT — Scaling Mesh Generation via Compressive Tokenization",
@@ -36975,6 +37006,24 @@
       "path": "articles/2026-12-22-author-anymatix-1.2-ui.md"
     },
     {
+      "name": "Apache Roller CVE-2026-134176：インストーラーのページタイトルを介した式言語インジェクション",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-134176",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文の見える範囲では本CVEへの言及を確認できず、投稿とこのCVE記録の対応は未確認。CVE記録の説明に基づく情報であり、独立した実機検証ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135741132596195680"
+      ],
+      "fetched_at": "2026-12-24T06:42:26.036889+00:00",
+      "path": "articles/2026-12-21-author-apache-roller-cve-2026-134176-7f394ff0f8.md"
+    },
+    {
       "name": "Apple 智能现已面向中国用户推出",
       "genre": "article",
       "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
@@ -38210,6 +38259,24 @@
       "path": "articles/2026-12-22-author-cve-2026-140450-hitachi-replication-manager-09bb9c30a7.md"
     },
     {
+      "name": "CVE-2026-144413: WooCommerce Multiple Email Recipients のアカウント乗っ取り脆弱性",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-144413",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "説明はCVEレコードに記載された内容。参照先のWordfenceアドバイザリは今回取得できず、独立した再現確認はしていない。投稿本文の取得済み範囲ではこのCVEの記述を確認できないため、まとめ記事内での掲載位置や説明との対応は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135741132596195680"
+      ],
+      "fetched_at": "2026-12-24T06:43:26.668416+00:00",
+      "path": "articles/2026-12-23-author-cve-2026-144413-woocommerce-multiple-email-recipients-9ba12dd18b.md"
+    },
+    {
       "name": "CVE-2026-144980: Movable TypeのObservable Discrepancy脆弱性",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-144980",
@@ -38384,6 +38451,24 @@
       ],
       "fetched_at": "2026-12-22T19:48:24.396446+00:00",
       "path": "articles/2026-12-22-author-cve-2026-156591-d-link-dcs-1100-dcs-1130l-3f5e3f2e8c.md"
+    },
+    {
+      "name": "CVE-2026-158145：Panabit Smart Application Gateway のコマンドインジェクション",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-158145",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "修正版や緩和策はCVE記録に記載されていない。記録は公開エクスプロイトが存在し使用される可能性を述べているが、実環境での悪用確認を示すものではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135741132596195680"
+      ],
+      "fetched_at": "2026-12-24T06:42:01.732027+00:00",
+      "path": "articles/2026-12-23-author-cve-2026-158145-panabit-smart-application-gateway-9769e76348.md"
     },
     {
       "name": "CVE-2026-158924：Mitel MiCollab AWVのコマンドインジェクション脆弱性",
@@ -39974,6 +40059,24 @@
       ],
       "fetched_at": "2026-12-22T01:28:52.339597+00:00",
       "path": "articles/2026-12-18-author-critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft.md"
+    },
+    {
+      "name": "Critical Mirth Connect vulnerability exploited",
+      "genre": "article",
+      "url": "https://fieldeffect.com/blog/critical-mirth-connect-vulnerability-exploited",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "悪用の観測はField EffectがUnit 42の報告として紹介した内容であり、この記事内で独立に検証した結果ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135741132596195680"
+      ],
+      "fetched_at": "2026-12-24T06:41:42.352503+00:00",
+      "path": "articles/2026-12-22-author-critical-mirth-connect-vulnerability-exploited.md"
     },
     {
       "name": "Critical RCE Vulnerability in mcp-remote: CVE-2025-6514 Threatens LLM Clients",
@@ -54057,6 +54160,24 @@
       ],
       "fetched_at": "2026-11-14T22:11:05.313244+00:00",
       "path": "articles/2023-11-12-author-ultralytics-yolo26-sahi.md"
+    },
+    {
+      "name": "Unauthenticated Remote Code Execution in NGINX: CVE-2026-123633 and CVE-2026-123007",
+      "genre": "article",
+      "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "脆弱性の解析、ラボでの再現、影響および修正情報は記事執筆者の報告に基づきます。この記事以外の独立した検証は確認していません。記載された緩和手順の実環境での再現性も未確認です。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cha3_1984/status/2123105874025828495"
+      ],
+      "fetched_at": "2026-12-24T06:44:51.118282+00:00",
+      "path": "articles/2026-11-18-author-unauthenticated-remote-code-execution-in-nginx-cve-2026-123633-and-cve-2026-1230.md"
     },
     {
       "name": "Unbundling Multimodal Vision Encoding",
@@ -107585,6 +107706,27 @@
       "summary": "GPT、Claude、Geminiなどのモデルを単一のAPIエンドポイント経由で利用するサービス。"
     },
     {
+      "name": "MIT Introduction to Deep Learning (6.S191)",
+      "genre": "link-service",
+      "url": "https://introtodeeplearning.com/",
+      "pricing": "free",
+      "pricing_detail": "公式FAQは講座資料を世界に無料公開すると記載。2027年版の参加登録条件は別途ページ記載のとおり。",
+      "signup_required": "講義資料の閲覧に登録が必要とは記載されていない。2027年版の更新案内にはメーリングリスト登録を案内。2026年版はMIT学生の受講登録と全参加希望者向け連絡登録を案内。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "2027年版の講義スライド・動画は確認時点で「coming soon」と表示。公式ページでは2027年版の全資料は講座後に公開予定とされる。投稿の「無料」は公式資料の無料公開を指す範囲で確認できるが、参加形式・登録要件は年度により異なる。2027年版は正式なMIT登録なしでメーリングリスト登録を案内し、2026年版はMIT学生向け登録と全参加希望者向け連絡用登録を案内している。",
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133964020470124711"
+      ],
+      "fetched_at": "2026-12-24T06:35:43Z",
+      "path": "links/link-service/introtodeeplearning.com-mit-introduction-to-deep-learning-6.s191.md",
+      "summary": "MIT 6.S191の深層学習入門プログラム。公式説明では、深層学習アルゴリズムの基礎、ニューラルネットワーク構築の実践、および大規模言語モデル・生成AIなどを扱う。前提知識として初歩的な線形代数と微積分を挙げ、Python経験は必須ではないとしている。"
+    },
+    {
       "name": "MakeNSFW",
       "genre": "link-service",
       "url": "https://makensfw.com/",
@@ -113230,6 +113372,37 @@
       "fetched_at": "2026-12-22T07:33:01.721879+00:00",
       "path": "entries/mcp-server/bl4ckr0ss3-emu-mcp.md",
       "summary": "READMEでは、MCPクライアントからUnicornベースのCPUエミュレーションを操作し、shellcodeやPE/ELF/Mach-Oを読み込み、単ステップ実行や状態差分の確認、APIスタブ、メモリ解析、Tenet traceの出力を行う機能を説明しています。IDA Pro 9.xプラグインはローカルHTTPブリ"
+    },
+    {
+      "name": "Gua",
+      "genre": "mcp-server",
+      "url": "https://github.com/gua-project/gua",
+      "repo": "gua-project/gua",
+      "license": "MIT",
+      "stars": 31,
+      "language": "C#",
+      "created": "2026-06-26",
+      "updated": "2026-12-24",
+      "forks": 4,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4845,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2135978966011830681"
+      ],
+      "fetched_at": "2026-12-24T06:45:34.819034+00:00",
+      "path": "entries/mcp-server/gua-project-gua.md",
+      "summary": "実行中のGodot 4.7／Unity 6ゲームで、ID・役割・テキスト・状態などを使ってUI要素を見つけ、操作し、状態やスクリーンショットを検証できる。操作の記録・再実行、画像比較、ログ確認にも対応するとREADMEに記載されている。MCPを使ってAIエージェントを接続し、ゲームを実行したまま変更を確認できる。"
     },
     {
       "name": "cratesio-mcp",
@@ -122602,6 +122775,30 @@
       "summary": "Nous ResearchのArete-27BをGGUF形式で利用できる。配布者の説明では、Q4_K_Mは16.8 GBでBF16基準とのtop-1 agreementが95.89%、Q8_0は28.6 GBで98.87%。画像入力には量子化ファイルとは別にvision projectorが必要。これらの数値は配布者に"
     },
     {
+      "name": "AtomicChat Hy4-flash GGUF（64GB向け量子化）",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/AtomicChat/Hy4-flash-GGUF",
+      "model": "AtomicChat/Hy4-flash-GGUF",
+      "license": "other",
+      "downloads": 11186,
+      "likes": 47,
+      "created": "2026-11-18",
+      "updated": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者はMacでのメモリ実測をしていないと明記している。品質比較は配布者による8x A100環境での次トークン一致率等で、当該量子化版の一般タスクベンチマークは未実施。配布ページ記載時点では必要なllama.cpp PRは未マージとされており、指定コミットでのビルドが必要。ライセンスはTencent Hy Licenseで、一定規模を超えるサービス等には追加条件があると配布者が説明しているため、用途に応じ原文を確認すること。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2123105260873146452"
+      ],
+      "fetched_at": "2026-12-24T06:45:54Z",
+      "path": "models/model-serving/atomicchat-hy4-flash-gguf.md",
+      "summary": "Hy4-flashのGGUF量子化版をローカルで推論するための配布物。配布ページはテキスト・画像入力と1Mトークンコンテキストをモデルの仕様として説明し、手動確認例として英語・中国語の応答、推論、Pythonコード生成、画像説明、ツール呼び出しを挙げている。これらの応答例と品質評価は配布者の報告であり、独立検証ではない"
+    },
+    {
       "name": "AtomicChat Qwen4-35B-A3B GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF",
@@ -126333,6 +126530,30 @@
       "summary": "Swift-Qwen4-35B-A3Bを基にした、QUASAR-QATによるGGUF量子化モデル。モデルカードでは1-bitから8-bitまで12種類の量子化を案内し、Vision用mmprojとMTPドラフトヘッドについても記載している。配布者の評価では、Q4_K_M（21.54 GB）はAIME 2025 avg@"
     },
     {
+      "name": "Tencent Hy4-flash",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/tencent/Hy4-flash",
+      "model": "tencent/Hy4-flash",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードは1Mトークンのコンテキストを説明しているが、元投稿の量子化GGUFを使う手順例は-c 32768（32K）。64GB Macでの約49GB構成と実行条件はAtomicChat側の報告であり、公式モデルカードによる実機確認ではない。AtomicChatはCUDA機での計測値を示し、Macでは未計測としている。",
+      "downloads": 29200,
+      "likes": 626,
+      "created": "2026-11-17",
+      "updated": "2026-12-23",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2123105260873146452"
+      ],
+      "fetched_at": "2026-12-24T06:45:58Z",
+      "path": "models/model-serving/tencent-hy4-flash.md",
+      "summary": "公式モデルカードによると、Hy4-flashはテキストと画像を入力として受け取り、テキストを生成するモデル。コンテキスト長は最大1,048,576トークンと記載されている。公式カードにはTransformers、vLLM、SGLangなどを使う例がある。"
+    },
+    {
       "name": "TensorFold Hy4-flash MLX 4-bit with DFly2",
       "genre": "model-serving",
       "url": "https://huggingface.co/TensorFold/Hy4-flash-MLX-4bit-MTP",
@@ -128327,6 +128548,37 @@
       "fetched_at": "2026-12-23T19:41:05.834384+00:00",
       "path": "entries/other/concord-net-flclash.md",
       "summary": "公式READMEによると、Android、Windows、macOS、Linux向けのプロキシクライアント。Concord coreを使い、ルールルーティング、プロキシグループ、レイテンシテスト、システムプロキシ、TUNモードに対応する。サブスクリプションリンクまたはファイルからプロファイルを読み込み、接続、リクエスト"
+    },
+    {
+      "name": "Artificial Intelligence for Beginners",
+      "genre": "other",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "repo": "microsoft/AI-For-Beginners",
+      "stars": 72175,
+      "forks": 14156,
+      "open_issues": 11,
+      "size_kb": 1768057,
+      "language": "Jupyter Notebook",
+      "created": "2021-03-03",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 51,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133964020470124711"
+      ],
+      "fetched_at": "2026-12-24T06:36:32.981236+00:00",
+      "path": "entries/other/microsoft-ai-for-beginners.md",
+      "summary": "AIの複数の手法、ニューラルネットワークとディープラーニング、画像・テキスト向けのニューラルアーキテクチャ、遺伝的アルゴリズム、マルチエージェントシステムを学ぶカリキュラムです。READMEによると、TensorFlowとPyTorchを使ったコード例、実践レッスン、クイズ、ラボがあります。"
     },
     {
       "name": "人生进阶指南",
