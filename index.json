@@ -1,5 +1,5 @@
 {
-  "count": 7691,
+  "count": 7697,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -52838,6 +52838,24 @@
       "path": "articles/2026-12-09-author-qwen4-35b-mtp.md"
     },
     {
+      "name": "Qwen4-Max now available on AI Gateway",
+      "genre": "article",
+      "url": "https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金、無料枠、利用上限、アカウント・APIキー・カードの要否はこの記事では確認できない。Blender等での利用例は著者の説明であり、独立した動作検証ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123280864826057176"
+      ],
+      "fetched_at": "2026-12-24T16:45:02.848760+00:00",
+      "path": "articles/2026-11-15-author-qwen4-max-now-available-on-ai-gateway.md"
+    },
+    {
       "name": "Qwen4-Max: Your New Teammate Has Arrived",
       "genre": "article",
       "url": "https://qwen.ai/blog?id=qwen4-max",
@@ -71289,6 +71307,37 @@
       "fetched_at": "2026-12-10T23:43:09.407274+00:00",
       "path": "entries/coding-agent/morganlinton-beautifulrust.md",
       "summary": "READMEによると、Rustコードの作成・変更時に使うrust-best-practices、既存コードを優先度付きでレビューするrust-review、C/C++/Python/Go/JavaScriptからRustへの移植を支援するrust-portの3つのAgent Skillsと、CI向けClippy設定を提"
+    },
+    {
+      "name": "Kettu",
+      "genre": "coding-agent",
+      "url": "https://github.com/KettuAI/Kettu",
+      "repo": "KettuAI/Kettu",
+      "license": "AGPL-3.0",
+      "stars": 2241,
+      "language": "TypeScript",
+      "created": "2026-10-20",
+      "updated": "2026-12-24",
+      "forks": 169,
+      "open_issues": 726,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 793009,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「最大9分割」「異なるAgent間のタスク引き継ぎ」「スマートフォンからコード変更を承認」について、提供されたREADME本文では確認できない。READMEの末尾は途中で切れているため、記載の有無は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2136098820463489444"
+      ],
+      "fetched_at": "2026-12-24T16:47:01.732200+00:00",
+      "path": "entries/coding-agent/kettuai-kettu.md",
+      "summary": "公式READMEは、Claude Code、Codex、OpenCode、Piなど50種類のコーディングエージェントをデスクトップで並行利用し、外出先からも使えるワークベンチと説明している。READMEの画像説明には、ファイル差分の承認と複数段階の質問カードが記載されている。"
     },
     {
       "name": "Meridian",
@@ -110823,6 +110872,37 @@
       "summary": "READMEはTelegramの検索ボット、中文グループ・チャンネル索引、グループ管理ボットなどを一覧化し、クライアント設定やAPI申請に関する手順も掲載しています。記載されたリンクやサービスの現状は未確認です。"
     },
     {
+      "name": "Linkwarden",
+      "genre": "link-service",
+      "url": "https://github.com/linkwarden/linkwarden",
+      "repo": "linkwarden/linkwarden",
+      "stars": 20804,
+      "forks": 930,
+      "open_issues": 368,
+      "size_kb": 45171,
+      "language": "TypeScript",
+      "created": "2022-04-09",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 73,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2136105363644862592"
+      ],
+      "fetched_at": "2026-12-24T16:43:07.958952+00:00",
+      "path": "entries/link-service/linkwarden-linkwarden.md",
+      "summary": "ブックマークしたWebページをスクリーンショット、PDF、単一HTMLファイルとして自動保存できる。読者表示でハイライトや注釈を付け、全文検索、タグやコレクションで整理できる。コレクションの共同利用やリンクの公開共有に対応し、任意機能としてコンテンツに基づくローカルAIタグ付けを掲げている。これらは公式READMEの機"
+    },
+    {
       "name": "Scalar",
       "genre": "link-service",
       "url": "https://github.com/scalar/scalar",
@@ -111379,6 +111459,37 @@
       "fetched_at": "2026-12-22T02:41:29.540560+00:00",
       "path": "entries/link-service/reearth-reearth-visualizer.md",
       "summary": "公式READMEによると、Cesiumを使ったWebGISデータの表示、地図上での図形描画、条件に応じたレイヤーのスタイル変更、ページ単位のストーリーテリング、プラグインによる公開プロジェクトのインターフェース調整、プロジェクトの配布・埋め込み・カスタムURL共有に対応します。プラグインをマーケットプレイスに掲載できる"
+    },
+    {
+      "name": "Watched",
+      "genre": "link-service",
+      "url": "https://github.com/dev-Armaan/satellites",
+      "repo": "dev-Armaan/satellites",
+      "license": "MIT",
+      "stars": 436,
+      "language": "TypeScript",
+      "created": "2026-11-08",
+      "updated": "2026-12-24",
+      "forks": 62,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 81181,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2135956633708847148"
+      ],
+      "fetched_at": "2026-12-24T16:45:05.349010+00:00",
+      "path": "entries/link-service/dev-armaan-satellites.md",
+      "summary": "地点を指定し、過去7日間に上空を通過した衛星と公開画像を確認できます。衛星の通過を再生し、1980年代以降の画像によるタイムラプスを動画として保存できるとREADMEに記載されています。"
     },
     {
       "name": "K7",
@@ -167177,6 +167288,37 @@
       "summary": "高德・百度・腾讯地图向けに、広告の抑制やホーム画面、ツール、地図表示などの項目を個別設定する。READMEは免rootの内蔵版とXposedモジュール版を案内し、各地図の設定バックアップ・復元にも対応すると説明している。対象地図のバージョンや機能ごとに適用条件があり、未知の表示形式などは残る場合がある。"
     },
     {
+      "name": "EdgeSSH",
+      "genre": "other",
+      "url": "https://github.com/aozorae/EdgeSSH",
+      "repo": "aozorae/EdgeSSH",
+      "license": "Apache-2.0",
+      "stars": 673,
+      "language": "TypeScript",
+      "created": "2026-09-18",
+      "updated": "2026-12-19",
+      "forks": 301,
+      "open_issues": 2,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 85,
+      "size_kb": 3573,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEは「快速部署」の途中で終わっているため、完全なデプロイ前提条件と手順は確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2136096052449014054"
+      ],
+      "fetched_at": "2026-12-24T16:47:38.123511+00:00",
+      "path": "entries/other/aozorae-edgessh.md",
+      "summary": "Cloudflare Workers上に自己ホストするWebSSHワークスペース。ブラウザーSSH端末、SFTPファイル管理、プロセス監視、SSH経由のHTTPサービスの一時プレビュー、ホスト管理、コマンド片段庫を備えるとREADMEに記載。CLIから既存ホストのSSH・ファイル機能も利用できる。サーバーの公開IPから"
+    },
+    {
       "name": "Enterprise System Design",
       "genre": "other",
       "url": "https://github.com/DrHazemAli/enterprise-system-design",
@@ -168800,6 +168942,37 @@
       "fetched_at": "2026-12-24T05:50:16.192771+00:00",
       "path": "entries/other/catsjuice-ipad-cursor.md",
       "summary": "Webページ上で、通常・テキスト・ブロック向けのカスタムカーソルを表示できます。READMEでは、要素にdata-cursor属性を付け、initCursor()を呼び出す基本手順を案内しています。"
+    },
+    {
+      "name": "blip",
+      "genre": "other",
+      "url": "https://github.com/picogeeks/blip",
+      "repo": "picogeeks/blip",
+      "license": "MIT",
+      "stars": 453,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "updated": "2026-12-24",
+      "forks": 19,
+      "open_issues": 12,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 14845,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2136099600293392738"
+      ],
+      "fetched_at": "2026-12-24T16:45:45.329327+00:00",
+      "path": "entries/other/picogeeks-blip.md",
+      "summary": "端末上で速度測定を行い、TUIまたはCLIで利用できます。READMEではレイテンシ・ダウンロード・アップロードの表示、JSON/CSV/Markdown等の出力、ローカル履歴の保存と閲覧、テーマ設定、診断機能を説明しています。測定結果や品質評価の有効性は独立に確認していません。"
     },
     {
       "name": "CVEDeck",
