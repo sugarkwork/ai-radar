@@ -1,5 +1,5 @@
 {
-  "count": 7075,
+  "count": 7078,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -52976,6 +52976,22 @@
       ],
       "fetched_at": "2026-12-22T07:00:20.557571+00:00",
       "path": "articles/2026-12-22-author-vaultbags-after-hours.md"
+    },
+    {
+      "name": "Vercel AI Gateway のバッチ処理（beta）",
+      "genre": "article",
+      "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xwolverines/status/2135737479462273395"
+      ],
+      "fetched_at": "2026-12-24T02:53:58.672972+00:00",
+      "path": "articles/2026-12-22-author-vercel-ai-gateway-beta.md"
     },
     {
       "name": "Vercel AI GatewayでFish Audio S3 Pro／Transcribe 2 Proを試す",
@@ -153809,6 +153825,38 @@
       "summary": "参照画像の色分布を入力画像に転写する。CLI では単一画像のほか、入力ディレクトリを指定した一括処理もできる。"
     },
     {
+      "name": "Ghost Proxifier Pro",
+      "genre": "other",
+      "url": "https://github.com/liliBestCoder/ghost-proxifier-pro",
+      "repo": "liliBestCoder/ghost-proxifier-pro",
+      "license": "unknown",
+      "stars": 709,
+      "language": "HTML",
+      "created": "2026-03-17",
+      "updated": "2026-12-23",
+      "forks": 38,
+      "open_issues": 2,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 41,
+      "size_kb": 14988,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "READMEに、未署名インストーラーについてEdgeのダウンロード保護を一時停止し、SmartScreenの警告を越えて実行する手順があります。出所の確認を促す記載もありますが、保護機能を迂回する案内には注意が必要です。 READMEは未署名インストーラーのダウンロードや実行でEdgeの保護機能・SmartScreenを一時的に迂回する手順を案内しています。実行ファイルの安全性や記載された機能の実用性は独立確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2135735426044641362"
+      ],
+      "fetched_at": "2026-12-24T02:52:35.854843+00:00",
+      "path": "entries/other/lilibestcoder-ghost-proxifier-pro.md",
+      "summary": "公式READMEは、Windows上で対象プロセスと子プロセスの通信をHTTPまたはSOCKS5プロキシへ転送し、TCPとUDPを扱うツールと説明しています。アプリごとのプロキシ設定や、Chromeの複数インスタンスに異なる上流ノードを割り当てるプラグインも紹介されています。これらはREADMEに記載された機能説明で、"
+    },
+    {
       "name": "CarUp",
       "genre": "other",
       "url": "https://github.com/nobcdz/CarUp",
@@ -164663,6 +164711,35 @@
       "fetched_at": "2026-12-21T20:20:17.735804+00:00",
       "path": "entries/other/infamousssss-urp-retro-stylized-postfx.md",
       "summary": "公式READMEによると、Unity 6 / URP 17以降のRender Graph向けポストプロセスパッケージ。深度・法線による描画をピクセル化前に行い、輪郭を保つピクセル化、Oklab色量子化、ピクセル整列Bayer 4×4ディザリングを順に適用する。各段階を個別に切り替えられ、内蔵パレットの選択、最大64色の"
+    },
+    {
+      "name": "Gannitto World",
+      "genre": "other",
+      "url": "https://github.com/Gannitto/Gannitto-World",
+      "repo": "Gannitto/Gannitto-World",
+      "stars": 7,
+      "forks": 0,
+      "open_issues": 8,
+      "size_kb": 40510,
+      "language": "Python",
+      "created": "2023-03-04",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2123008333984796781"
+      ],
+      "fetched_at": "2026-12-24T03:03:38.324616+00:00",
+      "path": "entries/other/gannitto-gannitto-world.md",
+      "summary": "公式READMEは、トップダウンのピクセルアート形式のサンドボックスゲームとして、プロシージャルなワールド生成、マルチプレイヤー、mobのロジック、建築システム、動的ライティングを挙げています。"
     },
     {
       "repo": "enoyola/jev-grand-prix",
