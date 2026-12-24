@@ -1,5 +1,5 @@
 {
-  "count": 7681,
+  "count": 7691,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17171,6 +17171,24 @@
       ],
       "fetched_at": "2026-12-23T22:23:06.944685+00:00",
       "path": "articles/2026-12-18-author-claude-code-gaussian-splat-4.md"
+    },
+    {
+      "name": "Claude Opus 5.6 Extra Highで全身画像から3Dアバターを生成した投稿",
+      "genre": "3d-motion",
+      "url": "https://x.com/sep_is_heim/status/2135950934387957959",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の環境での生成結果・品質・使用量であり、再現性や実用性は未確認。対象投稿に手順や生成物の配布先は記載されていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2136094254699331677"
+      ],
+      "fetched_at": "2026-12-24T16:26:39.673249+00:00",
+      "path": "articles/2026-12-24-author-claude-opus-5.6-extra-high-3d.md"
     },
     {
       "name": "ComfyUI-InstantHMR 用 InstantHMR 重量",
@@ -82312,6 +82330,37 @@
       "summary": "CLAUDE.md、AGENTS.md、CLAUDE.local.mdを検出し、比較・編集・統合できる。重複ルール、壊れた参照、スキルの配置やバージョンの違いを検出する。Claude CodeまたはCodexのCLIを使った監査と、対象ファイルのGit差分確認にも対応する。"
     },
     {
+      "name": "CADMAGEDDON",
+      "genre": "coding-agent",
+      "url": "https://github.com/kulibinai/cadmageddon",
+      "repo": "kulibinai/cadmageddon",
+      "stars": 26,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 12661,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-11-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 8,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123277862065123593"
+      ],
+      "fetched_at": "2026-12-24T16:23:05.819649+00:00",
+      "path": "entries/coding-agent/kulibinai-cadmageddon.md",
+      "summary": "メッシュを入力として、スケッチ・押し出し・穴・カットなどの操作で構成される編集可能なCADプログラムを生成します。CadQueryが既定のバックエンドで、FreeCADバックエンドはPartDesignのフィーチャーツリーを.FCStdとして保存します。READMEによると、エージェントは幾何計測ツールの出力とレンダー"
+    },
+    {
       "name": "Monozukuri",
       "genre": "coding-agent",
       "url": "https://github.com/kuya-egg/Monozukuri",
@@ -88551,6 +88600,37 @@
       "fetched_at": "2026-12-22T04:03:20.603766+00:00",
       "path": "entries/eval/kyronelabs-kyrone.md",
       "summary": "公式READMEによると、Kyroneは第三者AI APIとモデル提供元の参照APIに同じプローブを送り、応答を統計的に比較して判定をRobinhood Chainに記録する。CLIの kyrone verify はEpochBookからプローブセットのハッシュを取得し、公開されたセットのkeccak256を再計算して"
+    },
+    {
+      "name": "GSQ-RCO model evaluation",
+      "genre": "eval",
+      "url": "https://github.com/IST-DASLab/GSQ-RCO-eval",
+      "repo": "IST-DASLab/GSQ-RCO-eval",
+      "license": "unknown",
+      "stars": 46,
+      "language": "unknown",
+      "created": "2026-11-26",
+      "updated": "2026-12-07",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 527,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには評価手順が記載されていますが、このリポジトリで手順を実行した結果やベンチマーク値は確認していません。実用性・再現性は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136065104831480075"
+      ],
+      "fetched_at": "2026-12-24T16:28:53.663648+00:00",
+      "path": "entries/eval/ist-daslab-gsq-rco-eval.md",
+      "summary": "ローカルのOpenAI互換サーバーに評価リクエストを送り、LightEvalでGPQA-DiamondとAIME25、LiveCodeBench runnerでv6のコード生成ベンチマークを実行する手順を提供します。READMEでは評価例のモデル名としてinkling-2-miniを使用しています。"
     },
     {
       "name": "rattle-anything",
@@ -96915,6 +96995,24 @@
       "fetched_at": "2026-12-12T12:20:10Z",
       "path": "links/finance-quant/supertake.com-supertake.md",
       "summary": "自然言語で表した市場についての考え（take）を、AIエージェントが投資戦略に変換し、利用者がアイデア単位で投資・共有できるようにするサービス。招待制ベータとして案内されている。"
+    },
+    {
+      "name": "TRON DAO Arabic: BitTorrentの買戻し・焼却次回分は2027年1月予定",
+      "genre": "finance-quant",
+      "url": "https://x.com/TronDao_AR/status/2133835690794455122",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「次回は2027年1月予定」は日程の確定や焼却額の公表を意味しない。公式BitTorrentの焼却ページでは初回数量が21,621,611,510,729.6 BTT、BitTorrent名義の発表では21,621,611,570,729.6 BTTと記載されており、数量に差がある。投稿内の利用者数・ステーキング利回り等はこの確認では独立検証していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/joejossy_12/status/2136085443313557528"
+      ],
+      "fetched_at": "2026-12-24T16:23:44.538500+00:00",
+      "path": "articles/2026-12-18-author-tron-dao-arabic-bittorrent-2027-1.md"
     },
     {
       "name": "TriTaP-Bench: Loss Alignment and Cross-Country Generalisation in Effective Tax Rate Forecasting",
@@ -126245,6 +126343,37 @@
       "summary": "READMEの説明では、LiteLLMをトランスポートに使い、クライアントが単一のモデルID jev-router を指定してリクエストを送ると、候補モデルから処理先を選びます。TYPESAFE_API_KEY がある場合はJevが選択し、ない場合は適格候補のうち最も安価なモデルを選ぶベースラインが動作するとされていま"
     },
     {
+      "name": "Tideway",
+      "genre": "model-serving",
+      "url": "https://github.com/Afterglow231/Tideway",
+      "repo": "Afterglow231/Tideway",
+      "stars": 15,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 29349,
+      "language": "Python",
+      "created": "2026-11-07",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123280110367162692"
+      ],
+      "fetched_at": "2026-12-24T16:26:13.771741+00:00",
+      "path": "entries/model-serving/afterglow231-tideway.md",
+      "summary": "GPU VRAM、ホストRAM、NVMe SSDを連携させ、メモリに収まらないMoEモデルの推論を行うランタイム。READMEでは、prefill時に次の層の重み転送と現在の層の計算を重ね、decode時には不足したexpertを固定VRAM領域へ読み込みつつpiecewise CUDA Graphsを使う構成を説明し"
+    },
+    {
       "name": "kaiLLM",
       "genre": "model-serving",
       "url": "https://github.com/the-kaitchup/kaiLLM",
@@ -128965,6 +129094,30 @@
       "fetched_at": "2026-12-15T08:42:28Z",
       "path": "models/model-serving/atomicchat-inkling-2-mini-gguf.md",
       "summary": "AtomicChatが配布するInkling-2-MiniのGGUF量子化モデル群。モデルカードでは26.4Bパラメータ（3.4B active）のMoEモデルで、128 experts中8 expertsがactive、24層の中央12層を3回実行するlooped coreと説明されている。テキストと画像を入力でき、"
+    },
+    {
+      "name": "Inkling-2-Mini-Humanlike-Chat-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/LessThanThreeAI/Inkling-2-Mini-Humanlike-Chat-GGUF",
+      "model": "LessThanThreeAI/Inkling-2-Mini-Humanlike-Chat-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード本文とファイル一覧を直接取得できなかったため、3種のGGUFの正確なファイル名・サイズ、利用手順の詳細、評価条件は未確認。検索インデックス上の記述を含み、実用・再現性は未確認。",
+      "downloads": 4524,
+      "likes": 3,
+      "created": "2026-12-21",
+      "updated": "2026-12-24",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136055799310856419"
+      ],
+      "fetched_at": "2026-12-24T16:29:19Z",
+      "path": "models/model-serving/lessthanthreeai-inkling-2-mini-humanlike-chat-gguf.md",
+      "summary": "配布者の説明では、16GB GPU向けのGGUF量子化モデルを提供し、会話用途を想定している。投稿には利用手順と評価結果への案内があるが、評価値や条件はこの確認では取得できていない。"
     },
     {
       "name": "LFM3-1.7B-DFlash2",
@@ -136237,6 +136390,37 @@
       "summary": "ユーザー定義の指示に従い、非構造化テキストから情報を構造化して抽出する。抽出結果を原文中の位置に対応づけて可視化できる。長文向けにテキスト分割、並列処理、複数パスを用いる方法をREADMEで説明している。結果の精度は選択したLLMやタスクの複雑さ、指示、例に依存する。"
     },
     {
+      "name": "Docker Compose",
+      "genre": "other",
+      "url": "https://github.com/docker/compose",
+      "repo": "docker/compose",
+      "license": "Apache-2.0",
+      "stars": 39411,
+      "language": "Go",
+      "created": "2013-12-09",
+      "updated": "2026-12-24",
+      "forks": 5945,
+      "open_issues": 91,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 31280,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、利用に必要なDockerのバージョンや詳細な実行要件は確認できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136092551257997778"
+      ],
+      "fetched_at": "2026-12-24T16:20:40.217709+00:00",
+      "path": "entries/other/docker-compose.md",
+      "summary": "Composeファイルで1つ以上のコンテナの構成を定義し、docker compose upでアプリケーションをまとめて作成・起動できます。"
+    },
+    {
       "name": "HTTPie CLI",
       "genre": "other",
       "url": "https://github.com/httpie/cli",
@@ -139816,6 +140000,37 @@
       "fetched_at": "2026-11-30T00:25:04.069715+00:00",
       "path": "entries/other/rizinorg-cutter.md",
       "summary": "Rizinを基盤とするリバースエンジニアリングプラットフォーム。READMEでは、カスタマイズ可能なプラットフォームを目指すと説明されている。PythonおよびネイティブC++プラグインに対応する。"
+    },
+    {
+      "name": "FilmCraft",
+      "genre": "other",
+      "url": "https://github.com/storytold/filmcraft",
+      "repo": "storytold/filmcraft",
+      "license": "Apache-2.0",
+      "stars": 20288,
+      "language": "Rust",
+      "created": "2026-09-30",
+      "updated": "2026-12-24",
+      "forks": 7965,
+      "open_issues": 2967,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 65348,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHub APIのライセンス表示はApache-2.0だが、READMEのバッジはMIT OR Apache-2.0とする。提示資料だけでは差異の原因や適用条件を確定できない。 GitHub APIのライセンス表示はApache-2.0だが、READMEのバッジはMIT OR Apache-2.0と記載。適用条件はLICENSE本文との照合が必要。README本文の提示範囲では、依存関係や詳細な導入条件を確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123280109931303331"
+      ],
+      "fetched_at": "2026-12-24T16:25:50.258524+00:00",
+      "path": "entries/other/storytold-filmcraft.md",
+      "summary": "READMEでは、タイムライン編集、トリム、カラーグレーディング、エフェクト、音声編集、タイトル・字幕、書き出しなどを案内。編集操作は整数tickで計算し、一般的なフレームレートを正確に扱うと説明している。"
     },
     {
       "name": "V2rayU",
@@ -143468,6 +143683,38 @@
       "summary": "プロンプト、アップロードした文書、またはPowerPointデザインからプレゼンテーションを生成し、ドラッグ編集で手直しして、編集可能なPPTXやPDFに書き出せるとREADMEは説明しています。組み込みテンプレートの利用や独自テンプレートの作成にも対応するとしています。"
     },
     {
+      "name": "Earthly",
+      "genre": "other",
+      "url": "https://github.com/earthly/earthly",
+      "repo": "earthly/earthly",
+      "license": "MPL-2.0",
+      "stars": 12053,
+      "language": "Go",
+      "created": "2020-03-12",
+      "updated": "2026-10-26",
+      "forks": 465,
+      "open_issues": 742,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 37888,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "公式README冒頭に積極的な保守終了とEarthly Cloudの終了が明記されている。確認した取得済みREADMEに基づく。 公式READMEによると、Earthlyのオープンソースプロジェクトは積極的な保守を終了し、Earthly Cloud（Satellitesを含む）は2025-07-16に終了。ソースコードはライセンスの下で引き続き公開されている。現在の実用性や再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136092551257997778"
+      ],
+      "fetched_at": "2026-12-24T16:20:27.980280+00:00",
+      "path": "entries/other/earthly-earthly.md",
+      "summary": "Earthfileでビルド手順を定義し、コンテナ内で実行する。READMEは、ターゲット間の依存関係、可能な箇所の並列実行、キャッシュ、他のEarthfileからのターゲット・成果物・イメージの再利用を説明している。"
+    },
+    {
       "name": "Rerun",
       "genre": "other",
       "url": "https://github.com/rerun-io/rerun",
@@ -145102,6 +145349,37 @@
       "fetched_at": "2026-12-23T12:49:59.376511+00:00",
       "path": "entries/other/m87-labs-moondream.md",
       "summary": "READMEによると、Moondream 2Bは画像キャプション生成、画像に関する質問応答、物体検出を対象とする。0.5Bはエッジ機器向けの小型モデル。"
+    },
+    {
+      "name": "Tilt",
+      "genre": "other",
+      "url": "https://github.com/tilt-dev/tilt",
+      "repo": "tilt-dev/tilt",
+      "license": "Apache-2.0",
+      "stars": 10174,
+      "language": "Go",
+      "created": "2018-08-07",
+      "updated": "2026-12-23",
+      "forks": 430,
+      "open_issues": 516,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 49,
+      "size_kb": 119441,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136092551257997778"
+      ],
+      "fetched_at": "2026-12-24T16:19:27.915708+00:00",
+      "path": "entries/other/tilt-dev-tilt.md",
+      "summary": "Tiltは、ファイル変更の監視、コンテナイメージのビルド、開発環境の更新を自動化する。READMEでは、tilt upでチーム向けに構成された開発環境を起動すると説明している。"
     },
     {
       "name": "anarlog",
