@@ -1,5 +1,5 @@
 {
-  "count": 7313,
+  "count": 7336,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8817,6 +8817,37 @@
       "summary": "THREE.Lineの代替として、ビルボード状の三角形ストリップを使った線メッシュを作成できます。点列を渡して線を描画し、点ごとの幅、色、テクスチャ、透明度、破線などを設定できます。必要に応じてraycastを割り当てられ、react-three-fiberで宣言的にも利用できます。"
     },
     {
+      "name": "HDR-GS",
+      "genre": "3d-motion",
+      "url": "https://github.com/caiyuanhao1998/HDR-GS",
+      "repo": "caiyuanhao1998/HDR-GS",
+      "license": "MIT",
+      "stars": 384,
+      "language": "Python",
+      "created": "2024-05-24",
+      "updated": "2026-12-19",
+      "forks": 16,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 50,
+      "size_kb": 209581,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "1000倍高速などの性能は論文・作者側の主張であり、ここでは独立実測していない。READMEに示された構成の動作も独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123098924798071071"
+      ],
+      "fetched_at": "2026-12-24T06:13:57.554894+00:00",
+      "path": "entries/3d-motion/caiyuanhao1998-hdr-gs.md",
+      "summary": "HDRの新規視点合成を行うGaussian Splattingの公式実装。READMEでは学習、評価、スパイラル動画のレンダリングに対応すると説明し、LDR/HDRの新規視点合成を行うオンラインデモも案内している。データをStructure-from-Motionで再キャリブレーションしたと記載。"
+    },
+    {
       "name": "GameRig",
       "genre": "3d-motion",
       "url": "https://github.com/Arminando/GameRig",
@@ -10440,6 +10471,37 @@
       "summary": "Gaussian splatの場所スキャン（.ply）から、歩行者がスマートフォンを持って歩くような動画を作るAIコーディングエージェント向けスキル。READMEでは、カメラのフォーカスや被写界深度、音声、画面比率、エフェクト、スキャン内のグラフィックスを扱えると説明されています。これらはREADMEの説明であり、個別"
     },
     {
+      "name": "ROS-Industrial Motoman",
+      "genre": "3d-motion",
+      "url": "https://github.com/ros-industrial/motoman",
+      "repo": "ros-industrial/motoman",
+      "license": "unknown",
+      "stars": 173,
+      "language": "C++",
+      "created": "2013-06-12",
+      "updated": "2025-09-05",
+      "forks": 205,
+      "open_issues": 51,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 91283,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はSCARA向けプロジェクトとして紹介しているが、このリポジトリがSCARAロボットを対象にする根拠はREADMEで確認できない。ROS 2対応を示す候補ではなく、READMEはROS 2版としてYaskawa-Global/motoros2を案内している。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133988163697680857"
+      ],
+      "fetched_at": "2026-12-24T06:06:45.010236+00:00",
+      "path": "entries/3d-motion/ros-industrial-motoman.md",
+      "summary": "READMEによると、このリポジトリはROS-IndustrialのMotomanメタパッケージで、ROS 1版MotoROSを収録する。ROS-IndustrialロボットサポートパッケージとMoveIt設定パッケージの利用方法は、READMEが案内するROS wiki資料を参照する。"
+    },
+    {
       "name": "FlashTex",
       "genre": "3d-motion",
       "url": "https://github.com/Roblox/FlashTex",
@@ -10593,6 +10655,37 @@
       "fetched_at": "2026-12-23T11:48:35.035358+00:00",
       "path": "entries/3d-motion/somiona-openvibemodel.md",
       "summary": "Blenderのネイティブ形状編集を Coding Agent と組み合わせ、キャラクターの造形、局所修正、四辺面トポロジー、服装、リグ、審美・技術の二軌道レビューを進める技能集。READMEはメッシュ検査とポーズ監査のスクリプトを紹介している。"
+    },
+    {
+      "name": "DreamWaltz-G",
+      "genre": "3d-motion",
+      "url": "https://github.com/Yukun-Huang/DreamWaltz-G",
+      "repo": "Yukun-Huang/DreamWaltz-G",
+      "license": "unknown",
+      "stars": 158,
+      "language": "Python",
+      "created": "2024-09-13",
+      "updated": "2025-07-10",
+      "forks": 10,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 78430,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README本文の取得内容は推論節の途中で終わっており、以降の手順は確認できない。SMPL-X、FLAME、VPoser等のモデル準備が必要で、モデルの利用条件はREADMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133857301866094824"
+      ],
+      "fetched_at": "2026-12-24T06:18:20.523348+00:00",
+      "path": "entries/3d-motion/yukun-huang-dreamwaltz-g.md",
+      "summary": "READMEは、テキストからの3Dアバター作成、表情を含む全身アニメーション、形状の制御・編集、2D人物動画の再演、3D Gaussianシーン合成を用途として説明している。配布済みの12体の全身3D Gaussianアバターは学習なしの推論に利用できると記載されている。表情制御はw_exprのアバターが対応し、wo_"
     },
     {
       "name": "Awesome Fable 5.2",
@@ -25353,6 +25446,37 @@
       "summary": "READMEによると、ブラウザー操作、ファイルの読み書き、承認されたシェルコマンドの実行、文書の確認、セッション間のコンテキスト保持、フォローアップのスケジュール、MCP経由の外部ツール呼び出しに対応します。ローカルモデル、クラウドモデル、またはFusionモードを使えると説明されています。"
     },
     {
+      "name": "MIRIX",
+      "genre": "agent-framework",
+      "url": "https://github.com/Mirix-AI/MIRIX",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「AutoDreamがタスク記録から成功手順や失敗時の回避策を抽出し、再利用可能なスキルを作る」という説明は、確認できたREADMEでは裏付けられません。READMEはproceduralモードによる最近のセッション経験の蒸留を説明していますが、スキルの生成までは明記していません。また、Quick StartのAPI・ダッシュボードURLは提供されたREADME内で省略されており、接続先を確認できません。",
+      "repo": "Mirix-AI/MIRIX",
+      "stars": 3537,
+      "forks": 274,
+      "open_issues": 45,
+      "size_kb": 25700,
+      "language": "Python",
+      "created": "2025-04-11",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 11,
+      "commits_90d": 34,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123068722336129236"
+      ],
+      "fetched_at": "2026-12-24T06:15:02.306496+00:00",
+      "path": "entries/agent-framework/mirix-ai-mirix.md",
+      "summary": "会話などを追加して、Core、Episodic、Semantic、Procedural、Resource、Knowledge Vaultの各メモリを管理し、会話文脈を使って検索できます。READMEには画面活動の記録、テキスト・画像・音声・画面キャプチャの入力、PostgreSQLの全文検索とベクトル類似検索も記載され"
+    },
+    {
       "name": "Nod",
       "genre": "agent-framework",
       "url": "https://github.com/n8n-io/nod",
@@ -37959,6 +38083,22 @@
       ],
       "fetched_at": "2026-12-22T20:11:20.220384+00:00",
       "path": "articles/2026-12-15-author-cve-2026-127227-keycloak-id-905e50ac72.md"
+    },
+    {
+      "name": "CVE-2026-138442: ServiceNow AI Platformの未認証サンドボックス脱出",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135741132596195680"
+      ],
+      "fetched_at": "2026-12-24T06:19:00.061001+00:00",
+      "path": "articles/2026-12-17-author-cve-2026-138442-servicenow-ai-platform-a0c5b053ee.md"
     },
     {
       "name": "CVE-2026-140450：Hitachi Replication Managerのパストラバーサル脆弱性",
@@ -50796,6 +50936,24 @@
       ],
       "fetched_at": "2026-12-24T04:00:07.644820+00:00",
       "path": "articles/2026-12-16-author-rethinking-claude-code-best-practices.md"
+    },
+    {
+      "name": "Rethinking in Spikes: Mitigating Hallucinations in MDLMs with Step-Aware Decoding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.12901",
+      "published": "2026-10-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値は著者らの実験報告であり、独立実測ではない。投稿にある個別数値や実装・環境の詳細は、今回確認したarXiv概要ページだけでは照合できていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123076263371759735"
+      ],
+      "fetched_at": "2026-12-24T06:07:00.162486+00:00",
+      "path": "articles/2026-10-14-author-rethinking-in-spikes-mitigating-hallucinations-in-mdlms-with-step-aware-decoding.md"
     },
     {
       "name": "Retiring Advanced and Standard Voice in ChatGPT",
@@ -85329,6 +85487,24 @@
       "summary": "Thinking MachinesのInkling 2 Miniを低ビット量子化した複数のチェックポイントを提供する。モデル作者は、自然文・コードの評価で19個の他社量子化チェックポイントとBF16を比較したほか、別途GPQA Diamondの結果も掲載している。ページ記載の評価結果であり、独立評価ではない。"
     },
     {
+      "name": "MIRIX-2.0: Multi-Agent Memory System",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2611.12068",
+      "published": "2026-11-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「PostgreSQLの全文・ベクトル検索」「任意のNeo4jグラフ」は、確認した論文の記述と一致しない。論文はベクトルデータベースを記録の保存先とし、出典を参照するハイパーグラフを索引として説明している。ALFWorld等の数値は論文著者による実験報告であり、独立再現・実用環境での効果は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123068722336129236"
+      ],
+      "fetched_at": "2026-12-24T06:15:28.924850+00:00",
+      "path": "articles/2026-11-09-author-mirix-2.0-multi-agent-memory-system.md"
+    },
+    {
       "name": "Mistral 5 Nano vs qfn3.8 Merlin W4A16 · Three.js test",
       "genre": "eval",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ynpz6i/mistral_5_nano_vs_qfn38_merlin_w4a16_threejs_test/",
@@ -89951,6 +90127,37 @@
       "fetched_at": "2026-12-22T05:46:27.985075+00:00",
       "path": "entries/finance-quant/fedspendingtransparency-usaspending-api.md",
       "summary": "USAspending.govが連邦支出データを取得するために利用するAPI。READMEは、DATA Actの一環として公開される連邦支出データを扱うと説明している。"
+    },
+    {
+      "name": "quant-strategies",
+      "genre": "finance-quant",
+      "url": "https://github.com/Carm1ne6/quant-strategies",
+      "repo": "Carm1ne6/quant-strategies",
+      "license": "MIT",
+      "stars": 470,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-11",
+      "forks": 76,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 3033,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "戦略の有効性、バックテスト期間・手数料・検証条件、実運用での成績はREADMEの提示範囲から確認できない。GPT-6.3 Astraの機能や最大24時間の実行に関する記述もREADME上の主張であり、独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Ryrenz/status/2133836175009894822"
+      ],
+      "fetched_at": "2026-12-24T06:07:06.042539+00:00",
+      "path": "entries/finance-quant/carm1ne6-quant-strategies.md",
+      "summary": "READMEでは、Codex・Claude Code・Grok Bot向けの34スキル、14の定量戦略、10のデータボット、10のデスクを提供すると説明している。戦略の例としてトレンド、キャリー、ベッティング・アゲインスト・ベータ、ペア取引、統計的裁定取引を挙げている。"
     },
     {
       "name": "Everything Claude Trading",
@@ -98389,6 +98596,30 @@
       "summary": "Ideogram 4.6 dev向けの画像編集LoRA。作者によると、小さい画像のぼけ、ノイズ、JPEG圧縮跡を抑え、輪郭や質感を生成し直す。写真とイラストを対象としている。失われた細部は推測生成されるため、証拠保全や本人識別には使用しない。"
     },
     {
+      "name": "Ideogram 4.6 dev 3-Step Distillation LoRA",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/lvladikov/Ideogram-4.6-dev-Distill-3steps-eDMD-LADD-LoRA",
+      "model": "lvladikov/Ideogram-4.6-dev-Distill-3steps-eDMD-LADD-LoRA",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は37件のプロンプト等を使った比較と、単一GPUで1824×1024画像の生成が12ステップ版より2.9倍速かったという結果を報告している。これらは作者の記述であり、独立検証ではない。ライセンスはベースモデルのIdeogram 4.6 Non-Commercial Model Agreementを継承するとページに記載されている。商用利用の収益条件やAPI・ホスティング提供の制限を含め、利用前に配布ページのLICENSEとNOTICEを確認すること。",
+      "downloads": 904,
+      "likes": 19,
+      "created": "2026-12-18",
+      "updated": "2026-12-21",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/SD_Tutorial/status/2135668688724602958"
+      ],
+      "fetched_at": "2026-12-24T06:08:58.126407+00:00",
+      "path": "models/image-gen/lvladikov-ideogram-4.6-dev-distill-3steps-edmd-ladd-lora.md",
+      "summary": "Ideogram 4.6 dev向けのLoRA。作者の説明では、標準の12ステップに対して3ステップでのテキスト画像生成と画像編集に対応する。Diffusers用のLoRA、ComfyUI用のLoRA、ローカルComfyUIおよびComfy Cloud向けの生成・編集ワークフローが掲載されている。"
+    },
+    {
       "name": "Illustrious XL v2.0-STABLE",
       "genre": "image-gen",
       "url": "https://huggingface.co/OnomaAIResearch/Illustrious-XL-v2.0",
@@ -102509,6 +102740,25 @@
       "summary": "Grok Bot向けのskills、plugins、MCPサーバーやセルフホスト型の代替ツールをまとめたコミュニティディレクトリ。READMEにはカタログの機械可読版としてCATALOG.md、catalog.csv、plugins.json、llms.txtが案内されている。"
     },
     {
+      "name": "CCORE Three.js 3D Scenes v2",
+      "genre": "link-asset",
+      "url": "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2",
+      "pricing": "free",
+      "pricing_detail": "作者はモデル・データセットを無償公開と説明。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123098912000970795"
+      ],
+      "fetched_at": "2026-12-24T06:13:23Z",
+      "path": "links/link-asset/huggingface.co-ccore-three.js-3d-scenes-v2.md",
+      "summary": "Three.jsによる3Dシーン生成の研究・学習、ドメイン別のクリエイティブコーディング向けデータセット。"
+    },
+    {
       "name": "Cold Email (marketingskills)",
       "genre": "link-asset",
       "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email",
@@ -104386,6 +104636,25 @@
       "summary": "GPT-6.3 Astraで作られた作品の動画デモを、プレビューと作者クレジット付きで閲覧できる。READMEは93件を掲載するとしている。"
     },
     {
+      "name": "60fps",
+      "genre": "link-inspiration",
+      "url": "https://60fps.design/",
+      "pricing": "freemium",
+      "pricing_detail": "無料で閲覧可能。PROは1席あたり月額15ドルまたは年額150ドル。MCPは別プラン。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135654939347067003"
+      ],
+      "fetched_at": "2026-12-24T00:00:00+09:00",
+      "path": "links/link-inspiration/60fps.design-60fps.md",
+      "summary": "iOSアプリのUIアニメーションやインタラクションを、デザイン制作時の参考として探す。"
+    },
+    {
       "name": "Agent Skills",
       "genre": "link-inspiration",
       "url": "https://agentskills.io/",
@@ -104441,6 +104710,27 @@
       "risk_notes": "",
       "path": "links/link-inspiration/bestaibuilder-website.md",
       "summary": "AI サイトビルダーを横並びで比較するためのランキングサイト。「同じブリーフで全ツールにサイトを作らせ、craft / speed / control / value で採点した」という前提を掲げ、101ツールを順位付けしている。"
+    },
+    {
+      "name": "CVE-2026-154041: EC-CUBE 3系の認証回避脆弱性",
+      "genre": "link-inspiration",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-154041",
+      "pricing": "free",
+      "pricing_detail": "公開CVEレコードの閲覧に料金記載なし",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE公式ページ本文はJavaScript制限により直接取得できず、CVEレコードの内容は検索結果表示で確認。JVNの案内では修正ファイルの適用を推奨し、具体的な適用手順や一部環境で必要な設定追加は開発元告知を参照。",
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135741132596195680"
+      ],
+      "fetched_at": "2026-12-24T00:00:00Z",
+      "path": "links/link-inspiration/cve.org-cve-2026-154041-ec-cube-3-60d2dc58d3.md",
+      "summary": "EC-CUBE 3系の認証回避脆弱性に関するCVEレコードを参照する。"
     },
     {
       "name": "Claude Code に Blender のシーンをコードで書かせて voxel キャラを踊らせる手順（投稿）",
@@ -114742,6 +115032,37 @@
       "type": "repo",
       "path": "entries/model-serving/zagitta-gpu-unlock.md",
       "summary": "GeForce RTX 20/30/40 の**FP16 / BF16 / TF32（FP32 アキュムレーション）テンソルコア上限**を外す Linux 用カーネルモジュール。NVIDIA がコンシューマ向けに半分に制限している演算レートを、プロ向けカードと同じ全速で使えるようにする、という主張。"
+    },
+    {
+      "name": "openai/gpt-oss",
+      "genre": "model-serving",
+      "url": "https://github.com/openai/gpt-oss",
+      "repo": "openai/gpt-oss",
+      "license": "Apache-2.0",
+      "stars": 20645,
+      "language": "Python",
+      "created": "2025-06-23",
+      "updated": "2026-10-29",
+      "forks": 2234,
+      "open_issues": 187,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 10884,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEで確認できたのはモデルを16GBのメモリ内で実行できるという記述で、投稿の「16GB RAMのPCで動く」という表現の他の実行条件までは確認できない。オフライン利用の可否と条件は、取得されたREADME部分では確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/awe0_io/status/2133823229945098382"
+      ],
+      "fetched_at": "2026-12-24T06:17:11.194404+00:00",
+      "path": "entries/model-serving/openai-gpt-oss.md",
+      "summary": "gpt-oss-120bとgpt-oss-20bの推論に利用できる。READMEにはTransformers、vLLM、Ollama、LM Studioでの利用例と、PyTorch・Triton・Metalの参照実装が記載されている。READMEによると、120bは単一の80GB GPUに収まり、20bは16GBのメモ"
     },
     {
       "name": "WebLLM",
@@ -126904,6 +127225,37 @@
       "fetched_at": "2026-11-19T07:19:13.113417+00:00",
       "path": "entries/other/nationalsecurityagency-ghidra.md",
       "summary": "コンパイル済みコードを対象に、逆アセンブル、アセンブル、デコンパイル、グラフ表示、スクリプト実行などの解析ができる。対話形式と自動処理の両方で利用でき、独自の拡張やスクリプトをJavaまたはPythonで作成できるとREADMEに記載されている。"
+    },
+    {
+      "name": "Stirling PDF",
+      "genre": "other",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "repo": "Stirling-Tools/Stirling-PDF",
+      "license": "unknown",
+      "stars": 99666,
+      "language": "TypeScript",
+      "created": "2023-01-27",
+      "updated": "2026-12-24",
+      "forks": 8890,
+      "open_issues": 519,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 779495,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはライセンス詳細をLICENSEへ案内していますが、添付資料にLICENSE本文がないため、ライセンス条件と利用制限は未確認です。UIは40以上の言語に対応するとREADMEにありますが、言語一覧がないため日本語対応は不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135789280836645272"
+      ],
+      "fetched_at": "2026-12-24T06:05:49.731806+00:00",
+      "path": "entries/other/stirling-tools-stirling-pdf.md",
+      "summary": "公式READMEは、PDFの編集、結合、分割、署名、墨消し、変換、OCR、圧縮など50以上のツールを提供すると説明しています。UI上のノーコードパイプラインと、ほぼすべてのツールで利用できるREST APIも案内されています。README記載の機能説明であり、個別の動作は独立検証していません。"
     },
     {
       "name": "OpenCut",
@@ -143464,6 +143816,37 @@
       "summary": "ポケモン本編シリーズのセーブエディター。READMEによると、セーブデータや個体ファイル、ふしぎなおくりものファイルなどを扱い、表示したデータを編集して保存できる。世代間転送時の形式変換、Pokémon ShowdownのセットやQRコードのインポート／エクスポートにも対応する。"
     },
     {
+      "name": "Nav2",
+      "genre": "other",
+      "url": "https://github.com/ros-navigation/navigation2",
+      "repo": "ros-navigation/navigation2",
+      "license": "unknown",
+      "stars": 5251,
+      "language": "C++",
+      "created": "2018-05-29",
+      "updated": "2026-12-23",
+      "forks": 2097,
+      "open_issues": 114,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 121625,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の取得済み抜粋は途中で切れており、このリポジトリが紹介された15種類のどのロボット構成に対応するかは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133988163697680857"
+      ],
+      "fetched_at": "2026-12-24T06:09:01.711670+00:00",
+      "path": "entries/other/ros-navigation-navigation2.md",
+      "summary": "READMEはNav2の概念、セットアップ、ビルド、チュートリアル、設定ガイド、ナビゲーションプラグイン、APIドキュメントへの公式案内を掲載している。"
+    },
+    {
       "name": "WeChat Selkies",
       "genre": "other",
       "url": "https://github.com/nickrunning/wechat-selkies",
@@ -146992,6 +147375,37 @@
       "last_release_at": "",
       "path": "entries/other/dhvanilpatel-swarm-cursors.md",
       "summary": "Chrome拡張機能として、ページを一時的に覆い、DOMのスナップショットをもとにテキスト、図形、線、メディア、重複要素をカーソル群が組み立てる様子を表示する。スクロールに追従し、速度変更、音、録画用の自動スクロール、再生・終了にも対応する。再構築は視覚表現で、元ページのスクリプトは再構築レイヤー内では動作しない。"
+    },
+    {
+      "name": "Clypra",
+      "genre": "other",
+      "url": "https://github.com/AIEraDev/Clypra",
+      "repo": "AIEraDev/Clypra",
+      "license": "MIT",
+      "stars": 3419,
+      "language": "TypeScript",
+      "created": "2026-04-26",
+      "updated": "2026-12-23",
+      "forks": 355,
+      "open_issues": 26,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 57405,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿の「クラウドに依存しない」という説明に対し、READMEは性能テレメトリを収集し、Clypra Studio Admin Consoleで分析すると記載しています。編集処理がローカルであることとは区別が必要で、テレメトリ送信の具体的条件はREADMEから確認できません。 投稿の「クラウドに依存しない」という説明は、編集処理がローカルで行われるという意味ではREADMEと整合しますが、READMEには性能テレメトリを収集し管理コンソールで分析するとあります。送信の具体的な条件はREADMEの記載範囲では確認できません。また、投稿にある自動保存はREADMEで確認できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133831380027207868"
+      ],
+      "fetched_at": "2026-12-24T06:13:28.070894+00:00",
+      "path": "entries/other/aieradev-clypra.md",
+      "summary": "公式READMEによると、マルチトラックのタイムライン編集、フレーム単位のトリミング、Undo/Redo、リアルタイムのピーク・RMS波形表示、テキスト装飾やオーバーレイ、フィルター、プレビューに対応。MP4、MOV、WebM、MKV、MP3、WAV、PNGの読み込みと、ProRes/H.264書き出しを記載しています"
     },
     {
       "name": "Tegaki",
@@ -155914,6 +156328,37 @@
       "summary": "GEO衛星回線向けに、地上VMとの永続TCPキャリアを介してHTTP通信を中継するPython製ツールです。READMEによると、SOCKS5、HTTP CONNECT、HTTPリレーの入口を提供し、git／gh CLIの通信も経由できます。"
     },
     {
+      "name": "ros2_control",
+      "genre": "other",
+      "url": "https://github.com/ros-controls/ros2_control",
+      "repo": "ros-controls/ros2_control",
+      "license": "Apache-2.0",
+      "stars": 1100,
+      "language": "C++",
+      "created": "2017-09-09",
+      "updated": "2026-12-23",
+      "forks": 530,
+      "open_issues": 176,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 77,
+      "size_kb": 19394,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の説明は15種類のロボット構成を扱う内容だが、READMEはros2_control frameworkの一部と説明するのみで、各構成の実装や対応範囲は確認できない。依存関係と実行条件もREADME本文からは確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133988163697680857"
+      ],
+      "fetched_at": "2026-12-24T06:06:37.055334+00:00",
+      "path": "entries/other/ros-controls-ros2_control.md",
+      "summary": "ROS 2のros2_control frameworkの一部を提供するリポジトリ。READMEには詳細な機能一覧はなく、公式ドキュメントとAPIリファレンスへのリンクが案内されている。"
+    },
+    {
       "name": "FlashProve",
       "genre": "other",
       "url": "https://github.com/anthropics/FlashProve",
@@ -157533,6 +157978,68 @@
       "last_release_at": "",
       "path": "entries/other/changhaoting1998-star-manufacturing-wechat-miniapp-starter.md",
       "summary": "製造現場での生産完了、材料使用、品質、異常、作業時間、フォームの記録を収集し、MESへ検証済みイベントを送るための構成を示す。従業員アクセス申請と承認、勤怠、給与通知の確認、動的フォーム、冪等性を備えたMES出力の例を含む。READMEでは、効率比較は管理者の判断支援とし、配置や雇用の変更には人による確認を求めている。"
+    },
+    {
+      "name": "UUV Simulator",
+      "genre": "other",
+      "url": "https://github.com/uuvsimulator/uuv_simulator",
+      "repo": "uuvsimulator/uuv_simulator",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは研究用プロトタイプであり、本番利用向けではないと説明している。最終更新は2023-08-08で、直近30日・90日のコミットは0件。安全に関わる用途では要件と適用規格への適合を確認するようREADMEに記載がある。 GitHub APIでライセンスを確認できていません。",
+      "stars": 891,
+      "forks": 378,
+      "open_issues": 116,
+      "size_kb": 75226,
+      "language": "Python",
+      "created": "2016-07-13",
+      "updated": "2023-08-08",
+      "archived": true,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133988163697680857"
+      ],
+      "fetched_at": "2026-12-24T06:11:59.355008+00:00",
+      "path": "entries/other/uuvsimulator-uuv_simulator.md",
+      "summary": "Gazebo上での無人潜水機シミュレーション向けROSパッケージ群。水中ビークルの運動方程式、スラスタ、フィンの揚力・抗力、海流、センサーのプラグインを備える。AUV・ROV向けコントローラー、遠隔操縦ノード、海洋波シェーダーやシナリオ、車両モデルもREADMEに列挙されている。"
+    },
+    {
+      "name": "ros2_controllers",
+      "genre": "other",
+      "url": "https://github.com/ros-controls/ros2_controllers",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の抜粋はロボット形状の一覧を紹介していますが、このリポジトリが各形状の実装や機体モデルを配布するとはREADMEから確認できません。紹介対象は汎用コントローラーです。",
+      "repo": "ros-controls/ros2_controllers",
+      "stars": 886,
+      "forks": 573,
+      "open_issues": 194,
+      "size_kb": 19170,
+      "language": "C++",
+      "created": "2017-09-09",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 26,
+      "commits_90d": 51,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133988163697680857"
+      ],
+      "fetched_at": "2026-12-24T06:08:20.518100+00:00",
+      "path": "entries/other/ros-controls-ros2_controllers.md",
+      "summary": "ROS 2のros2_control framework向けに、一般的なコントローラーを提供する。READMEでは、多くのロボット、MoveIt 2、Nav2で利用できると説明されている。"
     },
     {
       "name": "python-soundfile",
@@ -166093,6 +166600,37 @@
       "summary": "Braille文字を使ってターミナル上でASCIIピクセルアートを編集できます。READMEによると、Vimモーションまたはマウスで操作でき、画像をASCIIに変換してエディタで開く操作と、既存のASCIIファイルを開いて編集する操作があります。"
     },
     {
+      "name": "roboticsgroup_gazebo_plugins",
+      "genre": "other",
+      "url": "https://github.com/roboticsgroup/roboticsgroup_gazebo_plugins",
+      "repo": "roboticsgroup/roboticsgroup_gazebo_plugins",
+      "license": "BSD-3-Clause",
+      "stars": 96,
+      "language": "C++",
+      "created": "2014-05-29",
+      "updated": "2020-12-06",
+      "forks": 49,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 38,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはこのパッケージをdeprecatedとし、最新更新先として roboticsgroup_upatras_gazebo_plugins を案内しています。このリポジトリ自体の現行環境での動作は未確認です。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133988163697680857"
+      ],
+      "fetched_at": "2026-12-24T06:11:56.602084+00:00",
+      "path": "entries/other/roboticsgroup-roboticsgroup_gazebo_plugins.md",
+      "summary": "GazeboにURDF（ROS）のmimic joint機能を追加するMimicJointPluginと、Gazeboの物理エンジンでlinkを無効化するDisableLinkPluginを提供します。"
+    },
+    {
       "name": "PyTopo3D",
       "genre": "other",
       "url": "https://github.com/jihoonkim888/PyTopo3D",
@@ -167542,6 +168080,37 @@
       "summary": "READMEでは、重みを {-1, 0, +1} の三値で保持し、全精度のマスター重みを使わずに言語モデルを学習する手法として説明されている。TTFはAdam正規化勾配を低ランクのリーキー積算器に通し、閾値を越えたときに重みを一段階変える仕組みとされる。Llama系、Qwen3.5/3.8、BitNet b1.58など"
     },
     {
+      "name": "StepRefine: Step-Aware Diffusion Decoding",
+      "genre": "other",
+      "url": "https://github.com/mdlm-steprefine/mdlm-steprefine",
+      "repo": "mdlm-steprefine/mdlm-steprefine",
+      "license": "MIT",
+      "stars": 51,
+      "language": "Python",
+      "created": "2026-10-14",
+      "updated": "2026-11-16",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 6232,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: identityで確認されたcanonical repositoryはmdlm-steprefine/mdlm-steprefineだが、READMEのインストール手順はWzhjerry/StepRefineをcloneするよう指定しており、両者の関係はREADMEから確定できない。 READMEのインストール手順は https://github.com/Wzhjerry/StepRefine をcloneするよう記載しています。identityで確認した https://github.com/mdlm-steprefine/mdlm-steprefine との関係はREADMEから確認できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123076263371759735"
+      ],
+      "fetched_at": "2026-12-24T06:07:36.617201+00:00",
+      "path": "entries/other/mdlm-steprefine-mdlm-steprefine.md",
+      "summary": "READMEでは、LLaDA-V、LLaDA-o、Dream-VL、LaViDa向けに、デノイズ中のマスク位置のエントロピー変化からspikeを検出し、そのステップで確率重み付き埋め込みを使ったlatent refinementを行う学習不要のデコード手法と説明されています。README記載の手順では、データセット推論"
+    },
+    {
       "name": "Naidan",
       "genre": "other",
       "url": "https://github.com/nwtgck/naidan",
@@ -168718,6 +169287,37 @@
       "fetched_at": "2026-12-22T08:42:35.257350+00:00",
       "path": "entries/other/jameshyojaelee-figsmith.md",
       "summary": "公式READMEは、科学図版・生物学的模式図・科学アニメーションを作成するローカル中心のスタジオとして説明しています。Desktop、WASMブラウザー版、静的HPC CLIを案内し、図版監査、MCP連携、SVG・PDF・画像・動画などの出力機能を記載しています。これらはREADME上の説明で、個別機能の実動作は独立確"
+    },
+    {
+      "name": "HairFlow NPR",
+      "genre": "other",
+      "url": "https://github.com/silkkk0812-ops/HairFlow-NPR",
+      "repo": "silkkk0812-ops/HairFlow-NPR",
+      "license": "GPL-3.0",
+      "stars": 28,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 5292,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133827102910845292"
+      ],
+      "fetched_at": "2026-12-24T06:14:25.129880+00:00",
+      "path": "entries/other/silkkk0812-ops-hairflow-npr.md",
+      "summary": "Blenderでヘアメッシュに根元から毛先への方向性UVを自動生成し、原生ノードのNPRヘア材質を設定できる。20種のプリセットや参考画像の色合わせ、素材ライブラリ、対象範囲の限定、材質の復元機能もREADMEに記載されている。"
     },
     {
       "name": "Learning by Prediction",
@@ -174817,6 +175417,30 @@
       "fetched_at": "2026-12-17T03:00:06.819788+00:00",
       "path": "entries/other/eason0086-x-views-extension.md",
       "summary": "READMEによると、Xの投稿に閲覧数・時間当たりの閲覧数・投稿評価を表示し、コメント等の数値やフォロー状態を示す。また、投稿動画のダウンロード、AI返信案の生成、ページ内翻訳、Markdownコピー、絵文字選択、認証済み露出目標の進捗記録などを備える。AI返信はOpenAI互換インターフェースを使い、既定値としてOp"
+    },
+    {
+      "name": "YuzuMarker Font Detection — Safetensors変換版",
+      "genre": "other",
+      "url": "https://huggingface.co/mayocream/yuzumarker-fontdetection",
+      "model": "mayocream/yuzumarker-fontdetection",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "このチェックポイント自体の認識精度は報告されておらず、実画像での評価も未実施とモデルカードに記載されています。上流READMEの精度値は別チェックポイントの合成テストデータでの結果です。",
+      "downloads": 247,
+      "likes": 2,
+      "created": "2026-11-26",
+      "updated": "2026-11-26",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tori29umai/status/2135679463161778325"
+      ],
+      "fetched_at": "2026-12-24T06:07:49Z",
+      "path": "models/other/mayocream-yuzumarker-fontdetection.md",
+      "summary": "モデルカードによると、文字領域のRGB画像を入力し、6,150種のフォント分類、文字方向（左から右／上から下）、文字色・サイズ・縁取り幅・行間・角度などを出力します。入力画像はアスペクト比を保たず512×512に変形する仕様です。"
     },
     {
       "name": "brain-starter",
