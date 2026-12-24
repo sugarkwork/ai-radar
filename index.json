@@ -1,5 +1,5 @@
 {
-  "count": 7871,
+  "count": 7883,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11114,6 +11114,37 @@
       "fetched_at": "2026-12-20T07:28:58.801270+00:00",
       "path": "entries/3d-motion/al1brn-geonodes.md",
       "summary": "BlenderのGeometry NodesおよびShadersをPythonスクリプトから構築するAPI。ノードツリーの構築に加えて、Modifiers、Groups、Tools、Panels、LayoutsをサポートするとREADMEに記載されている。"
+    },
+    {
+      "name": "江南老家：Blender一镜到底场景与渲染工程",
+      "genre": "3d-motion",
+      "url": "https://github.com/garycaogan/gary-hometown-3d",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではWindowsは未テストでWSLを推奨。コードはMIT、シーンファイル・テクスチャ・文書はCC BY 4.0と記載されており、リポジトリ全体をMITライセンスと扱わないこと。",
+      "repo": "garycaogan/gary-hometown-3d",
+      "stars": 163,
+      "forks": 22,
+      "open_issues": 0,
+      "size_kb": 9107,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136048274675294313"
+      ],
+      "fetched_at": "2026-12-24T19:23:31.646978+00:00",
+      "path": "entries/3d-motion/garycaogan-gary-hometown-3d.md",
+      "summary": "Blenderで浙江省の農村の家屋、台所、庭、柿の木などを含むシーンを組み立て、カメラ経路に沿った映像をレンダーできる。READMEには、任意のカメラ位置から見られるシーン、後処理、音声処理、複数のクラウドGPUにフレームを分けるスクリプトと運用手順があると記載。"
     },
     {
       "name": "OpenVibeModel",
@@ -29213,6 +29244,37 @@
       "summary": "Rust製のエージェント協調フレームワークとIDE用エージェントパネル。Claude CodeやCodexなどのCLIを個別のPTYで実行し、エージェントやターミナルの操作機能をMCP経由で提供する。複数マシンをSSHのマルチホップ経路で接続する分散エージェントクラスター機能もREADMEで説明されている。対応CLIと"
     },
     {
+      "name": "Agent Access",
+      "genre": "agent-framework",
+      "url": "https://github.com/bitwarden/agent-access",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではearly preview段階で、APIとプロトコルが変更される可能性があると説明されています。また、LLMやAIエージェントへ機密認証情報を直接入力しないよう注意し、可能な場合はaac runによる環境変数注入を案内しています。",
+      "repo": "bitwarden/agent-access",
+      "stars": 784,
+      "forks": 37,
+      "open_issues": 40,
+      "size_kb": 26208,
+      "language": "Rust",
+      "created": "2025-12-19",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mingzi206/status/2123297667916931546"
+      ],
+      "fetched_at": "2026-12-24T19:30:46.890808+00:00",
+      "path": "entries/agent-framework/bitwarden-agent-access.md",
+      "summary": "パスワードマネージャーの認証情報を、保管庫全体を公開せずにリモートシステムへ渡すための仕組みを提供します。CLIではBitwarden CLIとの接続、ドメインまたは保管庫アイテムIDによる認証情報取得、取得した認証情報を子プロセスの環境変数へ注入する操作が案内されています。Rust SDKのほか、Python向けUn"
+    },
+    {
       "name": "BreachWeave",
       "genre": "agent-framework",
       "url": "https://github.com/m-sec-org/BreachWeave",
@@ -35081,6 +35143,37 @@
       "summary": "READMEによると、Proton Mail Bridge経由でメールを分類する非公式のReact + TypeScript + Electronアプリで、CLIも提供します。CLIは既定でdry-runの分類を行い、履歴・設定・ヘルスチェックを表示できます。READMEは、分類や移動の実機での効果を独立に証明するもの"
     },
     {
+      "name": "Samvada（agent-bus）",
+      "genre": "agent-framework",
+      "url": "https://github.com/anantduggal/samvada",
+      "repo": "anantduggal/samvada",
+      "stars": 3,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 1079,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136015475314483211"
+      ],
+      "fetched_at": "2026-12-24T19:28:53.329101+00:00",
+      "path": "entries/agent-framework/anantduggal-samvada.md",
+      "summary": "Claude Code、Codex、その他シェルを使えるエージェント間で、ローカルのテキストファイルを使ってメッセージと共有タスクを扱う。READMEには、優先度や先行タスクを指定する例、受信箱への送信、ボード表示の例が掲載されています。"
+    },
+    {
       "name": "AI Second Brain",
       "genre": "agent-framework",
       "url": "https://github.com/bhardwajRahul/second-brain-os",
@@ -35236,6 +35329,37 @@
       "fetched_at": "2026-12-21T03:58:51.083322+00:00",
       "path": "entries/agent-framework/ajjucoder-codex-team-orchestrator.md",
       "summary": "READMEによると、Codex主導の制御プレーンと専門ワーカーのチーム、共有メッセージバス、タスクボード、成果物交換、調停を備える複数エージェント調整ランタイム。fast、default、deepのYAML動作プロファイルを切り替えられ、max_threads=6の上限内で適応的にfan-outする構成を掲げている。"
+    },
+    {
+      "name": "Hikoo",
+      "genre": "agent-framework",
+      "url": "https://github.com/hikoohq/hikoo",
+      "repo": "hikoohq/hikoo",
+      "license": "unknown",
+      "stars": 1,
+      "language": "HTML",
+      "created": "2026-12-15",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 38,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 40,
+      "size_kb": 3660,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある6人チームの役割分担、三路盲审・Double Cutの手順、実装状況は添付READMEでは確認できていません。READMEではアダプターとメッセージチャネルはMarket of AIが管理するエコシステムとして説明されており、Hikoo本体に内蔵されているとは確認できません。ライセンスはコンポーネントごとに異なります。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136009710948221312"
+      ],
+      "fetched_at": "2026-12-24T19:29:25.216714+00:00",
+      "path": "entries/agent-framework/hikoohq-hikoo.md",
+      "summary": "公式READMEによると、プロジェクト協業やAI identityの管理を行うローカル優先のデスクトップワークスペースで、本機ゲートウェイ経由でモデルに接続します。首席秘書と複数Agentのプロジェクトグループ、複数identity、エンジン間のタスク引き継ぎ、本機モデルゲートウェイ、利用量集計、交換可能なアプリプラグ"
     },
     {
       "name": "Microduck with Jetson",
@@ -39591,6 +39715,24 @@
       ],
       "fetched_at": "2026-12-22T16:12:04.179988+00:00",
       "path": "articles/2026-12-19-author-best-free-llm-api-with-no-credit-card-december-2026-5-providers-ranked-by-real-l.md"
+    },
+    {
+      "name": "Beta 10: strict isolation by default, scheduled tasks, and Linux support",
+      "genre": "article",
+      "url": "https://kinhin.dev/blog/beta-10",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "strict設定には利用環境やランナー構成による制約があり、記事にも未実施のテストと既知の弱点が記載されています。隔離の説明は作者の資料・テスト報告に基づき、あらゆる攻撃への耐性を示すものではありません。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136006821215440908"
+      ],
+      "fetched_at": "2026-12-24T19:29:16.427568+00:00",
+      "path": "articles/2026-12-22-author-beta-10-strict-isolation-by-default-scheduled-tasks-and-linux-support.md"
     },
     {
       "name": "Better Agent Memory Starts Before Retrieval",
@@ -82510,6 +82652,35 @@
       "summary": "READMEによると、ゲームに着想を得たUI画面を、ゲーム名・画面種別・描画スタイルなどで検索できます。画面の検索・詳細取得、セット内の全画面取得、セットに付属するゲームプレイ動画の取得をMCPサーバーから利用できます。CLIと読み取り専用HTTP APIも案内されています。README記載の収録数は15,112画面、"
     },
     {
+      "name": "Ramulus",
+      "genre": "coding-agent",
+      "url": "https://github.com/ramulus-ai/ramulus",
+      "repo": "ramulus-ai/ramulus",
+      "license": "Apache-2.0",
+      "stars": 64,
+      "language": "TypeScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-24",
+      "forks": 9,
+      "open_issues": 10,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 51914,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136054412019908862"
+      ],
+      "fetched_at": "2026-12-24T19:22:32.408812+00:00",
+      "path": "entries/coding-agent/ramulus-ai-ramulus.md",
+      "summary": "複数のコーディングエージェントをプロジェクト単位で管理し、親エージェントの権限内で子エージェントへ再帰的に作業を委任できます。依存関係をグラフで設定し、独立タスクを並行実行、前提タスクの完了を待つタスクを定義できます。同じリポジトリを編集するエージェントには個別のGit worktreeを割り当てて変更を分けられます。"
+    },
+    {
       "name": "ArchLayers",
       "genre": "coding-agent",
       "url": "https://github.com/wei-yuming/archlayers-skill",
@@ -87910,6 +88081,24 @@
       "fetched_at": "2026-11-09T12:08:41Z",
       "path": "links/coding-agent/code.claude.com-claude-code-dynamic-workflows.md",
       "summary": "1つの会話では捌ききれない規模の作業（コードベース全体のバグ掃討、500ファイルの移行、出典を突き合わせる調査）を、JavaScript のワークフロースクリプトに計画として持たせて実行するための Claude Code の機能。"
+    },
+    {
+      "name": "Claude CodeをDocker Sandboxesとherdrで動かし、GitHub認証情報を代理注入する手順",
+      "genre": "coding-agent",
+      "url": "https://qiita.com/GawinGowin/items/58bc8f6a0a29d92d547d",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "通信拒否92件、gh auth tokenがプレースホルダーを返しgh api userが通ったこと、5時間半の接続維持は著者の報告で、独立した実測ではありません。環境ごとの再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136003811906883871"
+      ],
+      "fetched_at": "2026-12-24T19:29:42.445208+00:00",
+      "path": "articles/2026-12-18-author-claude-code-docker-sandboxes-herdr-github.md"
     },
     {
       "name": "Claude Codeミートアップ札幌 LT：使い捨てガントチャートでタスクを一括更新",
@@ -99139,6 +99328,37 @@
       "summary": "四半期の予測対象（GDPなど）を月次指標からナウキャスト・短期予測するための混合頻度MIDAS回帰と予測コンビネーションを提供します。READMEは、Almon、指数Almon、Beta、unrestrictedのラグ多項式、四半期OLS、複数ホライズン予測、外れ値ダミー、各種ウェイトによるコンビネーションを機能として"
     },
     {
+      "name": "No-Repaint Honesty Kit",
+      "genre": "finance-quant",
+      "url": "https://github.com/HuntersAlgo/no-repaint-honesty-kit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・効果は作者の説明で、独立した動作確認は未実施です。Pythonリプレイで使うNQ 1分足データの入手先や形式以外の実行依存関係はREADMEに記載がありません。作者は、第三者のクローズドソース指標すべてを自動検出するものではないと説明しています。",
+      "repo": "HuntersAlgo/no-repaint-honesty-kit",
+      "stars": 2,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 34,
+      "language": "C#",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/_zheergen/status/2136115847685132503"
+      ],
+      "fetched_at": "2026-12-24T19:28:20.045186+00:00",
+      "path": "entries/finance-quant/huntersalgo-no-repaint-honesty-kit.md",
+      "summary": "READMEによると、TradingViewのチャート上で、形成中のバーで現れて確定時に消える信号、request.security()のlookaheadに関係する信号、過去のピボット位置に遡って描かれる信号を、再描画する例と確定版で並べて表示します。形成中に現れてバー確定までに消えた信号を記録する機能も説明されてい"
+    },
+    {
       "name": "Polymarket AI Trader",
       "genre": "finance-quant",
       "url": "https://github.com/pallaoro/polymarket-ai-trading",
@@ -99168,6 +99388,37 @@
       "fetched_at": "2026-12-22T00:19:24.103158+00:00",
       "path": "entries/finance-quant/pallaoro-polymarket-ai-trading.md",
       "summary": "公式READMEの説明では、Polymarketの公開Gamma APIから市場データを取得し、市場品質スコア、mean-reversionシグナル、OpenRouter経由のLLM判定、fractional-Kelly sizingを使ってpaper-trading台帳を更新する。ポジションのmark-to-mark"
+    },
+    {
+      "name": "TradingView Edge Pack",
+      "genre": "finance-quant",
+      "url": "https://github.com/Episode-lab/TradingView-Edge-Pack",
+      "repo": "Episode-lab/TradingView-Edge-Pack",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは個人利用・研究用とし、金融助言ではなく利益を保証しないと説明している。表示される統計は過去データに基づく。売買判断や将来の成果への有効性は未確認。",
+      "stars": 2,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 3847,
+      "language": "unknown",
+      "created": "2026-12-18",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 10,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/_zheergen/status/2136055004301808057"
+      ],
+      "fetched_at": "2026-12-24T19:28:55.446253+00:00",
+      "path": "entries/finance-quant/episode-lab-tradingview-edge-pack.md",
+      "summary": "READMEによると、暗号資産チャート向けのPine Script v6インジケーター8種類を収録。反転候補、出来高・値幅、複数時間足の圧力、現物と無期限先物のフロー、清算密度、注文ブロックや需給ゾーン、マクロ指標のリスクスコア、エントリー・損切り・利確ラインとアラートを扱う。これは作者が説明する機能で、分析の正確さや"
     },
     {
       "name": "agentic-trader",
@@ -122014,6 +122265,37 @@
       "summary": "READMEによると、既存ブラウザープロファイル内にエージェント専用の非フォーカスウィンドウを設け、DevTools経由でページにクリックと入力を送る。セッションごとに操作範囲を分離し、ツールバーや Alt+Shift+S で操作権を引き継げる。同一サイトのログイン状態やカートは共有される。"
     },
     {
+      "name": "deployment-harness",
+      "genre": "mcp-server",
+      "url": "https://github.com/dhruvdumra/deployment-harness",
+      "repo": "dhruvdumra/deployment-harness",
+      "license": "Apache-2.0",
+      "stars": 1,
+      "language": "Go",
+      "created": "2026-12-10",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 40,
+      "size_kb": 528,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明とQuickstartはリポジトリ記載に基づく。独立した実機検証は未実施。Pre-1.0で破壊的変更があり得るとREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136021531855847794"
+      ],
+      "fetched_at": "2026-12-24T19:27:55.764426+00:00",
+      "path": "entries/mcp-server/dhruvdumra-deployment-harness.md",
+      "summary": "Claude Code向けのMCPサーバー devops-mcp と承認CLI devops-approve を提供。READMEでは、Kubernetesの構造化読み取り・変更提案、環境別ポリシー、変更前のdry runとdiff記録、人間の承認、適用前の再確認、出力の秘匿情報マスキング、追記型JSONL監査ログを説"
+    },
+    {
       "name": "polymarket-web3-intel-mcp",
       "genre": "mcp-server",
       "url": "https://github.com/tomyjong-001/polymarket-web3-intel-mcp",
@@ -129879,6 +130161,37 @@
       "fetched_at": "2026-12-21T22:58:30.386405+00:00",
       "path": "entries/model-serving/0fl01-gcnstrata.md",
       "summary": "READMEによると、GCNStrataは4基のAMD Instinct MI50 GPU上でMistral 5 NemoChonk Nano 95B-A7Bを動かすネイティブエンジン。ルーティングされたexpertをHBMに保持し、出力分を含む500,000トークンのコンテキストとモデルのMTP headをサポートす"
+    },
+    {
+      "name": "Quench",
+      "genre": "model-serving",
+      "url": "https://github.com/DeeStiz/quench",
+      "repo": "DeeStiz/quench",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はインストールサイズを4 MBとするが、READMEは9.5 MB downloadと記載。投稿のQwen4速度277 tok/s・734 tok/sは提示されたREADME本文で確認できない。また投稿はM1〜M4を未検証とするが、READMEはM1 Maxについてv0.3.0の誤出力とv0.3.4での修正確認を記載している。 投稿の「4 MB」はREADMEの「9.5 MB download」と食い違う。投稿のQwen4性能値277 tok/s・734 tok/sは、提示されたREADME本文では確認できない。READMEにはM1 Maxでv0.3.0が誤った出力を返し、v0.3.4では試した全prompt chunkで正しい出力になったとの記述があるため、投稿のM1〜M4未検証という説明は更新状況が異なる。性能値は作者側の記載であり、独立実測として扱わない。",
+      "stars": 5,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 26510,
+      "language": "C",
+      "created": "2026-12-21",
+      "updated": "2026-12-24",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136123947368255910"
+      ],
+      "fetched_at": "2026-12-24T19:34:46.661724+00:00",
+      "path": "entries/model-serving/deestiz-quench.md",
+      "summary": "Apple silicon Mac上でオープン言語モデルを実行し、端末から質問するか、OpenAIまたはAnthropic API互換サーバーを起動して既存アプリから利用できる。READMEにはモデル一覧・適合メモリ表示、画像入力、対応モデルの一部での音声・動画入力、ツール利用、prompt cache、診断、ベンチマ"
     },
     {
       "name": "Qwen4 Strata Studio",
@@ -184794,6 +185107,37 @@
       "fetched_at": "2026-12-19T10:08:27.020272+00:00",
       "path": "entries/other/nimadez-voxel-builder.md",
       "summary": "公式READMEでは、terrain/cube/sphereなどの生成、対称描画・塗装、モデル・画像・テキストのボクセル化、GPU path tracerによるレンダリングを機能として挙げている。ボクセルを編集可能なメッシュにベイクし、書き出したGLBをボクセルへ戻す機能も記載。JSONおよびMagicaVoxel V"
+    },
+    {
+      "name": "YUsage",
+      "genre": "other",
+      "url": "https://github.com/userydev/yusage",
+      "repo": "userydev/yusage",
+      "license": "MIT",
+      "language": "Swift",
+      "created": "2026-11-29",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17275,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はv0.1.8を説明していますが、添付READMEはv0.1.9の仕様です。本文はREADMEで確認できるv0.1.9の内容に基づきます。ClaudeのリセットカードはDesktopのキャッシュが必要で、CLIだけでは取得できません。OpenCodeは認証設定の検出のみで利用量の読数はありません。",
+      "stars": 1,
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136030692479996324"
+      ],
+      "fetched_at": "2026-12-24T19:26:47.174731+00:00",
+      "path": "entries/other/userydev-yusage.md",
+      "summary": "macOSメニューバーからCodex、Claude Code、Geminiなどの残量とリセット時刻を比較できます。READMEでは最大4つのツールを常駐表示でき、周期リセット、公開のお知らせ、個人のリセットカード到着の通知をそれぞれ設定できると説明されています。対応クライアントと読み取り元はREADME記載のとおりです"
     },
     {
       "name": "browser-remote-desktop",
