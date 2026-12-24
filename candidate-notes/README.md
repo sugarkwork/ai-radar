@@ -270,6 +270,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: songsong の投稿](https://x.com/songsong/status/2123013876249944333)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: solurilab の投稿](https://x.com/solurilab/status/2135754811933135069)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: sevenzmjp の投稿](https://x.com/sevenzmjp/status/2122972536006963466)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/librosa/librosa>。
@@ -628,6 +630,8 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: cutetoxicguy の投稿](https://x.com/cutetoxicguy/status/2123023427476787450)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: cutetoxicguy の投稿](https://x.com/cutetoxicguy/status/2123009860858245220)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 外部サイト。
 - [X: cutetoxicguy の投稿](https://x.com/cutetoxicguy/status/2123000767586209855)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/Tencent-Hunyuan/MovieRoll>。
 - [X: cutetoxicguy の投稿](https://x.com/cutetoxicguy/status/2122985669199085595)
@@ -983,6 +987,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ShippedDesk の投稿](https://x.com/ShippedDesk/status/2135209969532461087)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: SakanaAILabs の投稿](https://x.com/SakanaAILabs/status/2135876859233714330)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Saccc_c の投稿](https://x.com/Saccc_c/status/2123009738921414788)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: SYU77996 の投稿](https://x.com/SYU77996/status/2123027361478352966)
