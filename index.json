@@ -1,5 +1,5 @@
 {
-  "count": 7336,
+  "count": 7360,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5789,6 +5789,37 @@
       "summary": "折り線パターンを折りたたむシミュレーションを行います。折り線に働く力による平面シートの微小変位を反復的に解き、複数のGPUフラグメントシェーダーで並列実行するとREADMEは説明しています。折りたたみ率の調整、モデルの回転・拡大縮小、例の読み込み、SVG/FOLD形式のパターン読み込み、折りたたんだ状態のFOLD・ST"
     },
     {
+      "name": "banana3-25d-parallax",
+      "genre": "3d-motion",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "repo": "maobao-ai/banana3-25d-parallax",
+      "license": "MIT",
+      "stars": 1401,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-15",
+      "forks": 142,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 20,
+      "size_kb": 2275,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の画質・速度の実測値は作者による報告であり、独立検証は未確認。Nano Banana 3の利用可否や制限はAntigravity側の条件に依存し、詳細はREADMEに記載されていない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133899579523481820"
+      ],
+      "fetched_at": "2026-12-24T06:30:23.539816+00:00",
+      "path": "entries/3d-motion/maobao-ai-banana3-25d-parallax.md",
+      "summary": "静止画を3〜6層のRGBA画像に分解し、原画像の画素を前景・主体層へ貼り戻して整列した後、複数平面を3Dピンホールカメラで投影して2.5D視差動画を生成する。READMEには6種類のカメラプリセット、60fpsレンダリング、SSIM・PSNR・MAEによる誤差レポートの機能が記載されている。"
+    },
+    {
       "name": "Custom Shader Material",
       "genre": "3d-motion",
       "url": "https://github.com/FarazzShaikh/THREE-CustomShaderMaterial",
@@ -6691,6 +6722,35 @@
       "fetched_at": "2026-12-22T00:38:19.036294+00:00",
       "path": "entries/3d-motion/pkhungurn-talking-head-anime-3-demo.md",
       "summary": "公式READMEによると、単一画像からアニメキャラクターを動かすデモで、manual_poserでは顔の表情・頭部と身体の回転・呼吸に伴う胸部の動きをGUIで操作できる。ifacialmocap_puppeteerでは顔の動きをキャラクターへ転送する。"
+    },
+    {
+      "name": "Dioramas",
+      "genre": "3d-motion",
+      "url": "https://github.com/blendi-remade/dioramas",
+      "repo": "blendi-remade/dioramas",
+      "license": "MIT",
+      "stars": 1014,
+      "language": "JavaScript",
+      "created": "2026-09-30",
+      "updated": "2026-09-30",
+      "forks": 103,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 306620,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133899579523481820"
+      ],
+      "fetched_at": "2026-12-24T06:30:24.517808+00:00",
+      "path": "entries/3d-motion/blendi-remade-dioramas.md",
+      "summary": "3Dシーンを主役にしたインタラクティブなランディングページを構築するフレームワーク。READMEでは、three.jsベースのエンジンにHDRポスト処理、ボリュメトリックスポットライト、平面反射、手続き型テクスチャ、スクロール演出などを備えると説明。20件の作例が同梱され、各作例には操作要素がある。"
     },
     {
       "name": "Gaussian-Splat-Lite",
@@ -8350,6 +8410,37 @@
       "fetched_at": "2026-12-21T14:47:52.084328+00:00",
       "path": "entries/3d-motion/prithvi-web-cinematic-city-blender.md",
       "summary": "Blenderの都市シーンをコードから組み立てる。READMEには完成シーン、映像、15章のガイド、独自のショット制作に使うClaude Codeスキルへの案内がある。"
+    },
+    {
+      "name": "playbanana3",
+      "genre": "3d-motion",
+      "url": "https://github.com/xikhar/playbanana3",
+      "repo": "xikhar/playbanana3",
+      "license": "MIT",
+      "stars": 470,
+      "language": "JavaScript",
+      "created": "2026-12-08",
+      "updated": "2026-12-09",
+      "forks": 49,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 198839,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・制約は作者の説明で、独立した実機検証は未実施。画像からの再構成は単一視点に基づき、未観測面がなく、広い角度での視点変更では形状が裂ける場合がある。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133899579523481820"
+      ],
+      "fetched_at": "2026-12-24T06:30:18.836217+00:00",
+      "path": "entries/3d-motion/xikhar-playbanana3.md",
+      "summary": "画像と深度マップから3Dシーンを再構成し、メッシュまたは点群として表示。視点操作、再ライティング、ボールやペイントの演出、懐中電灯を利用できます。再構成した表面は法線と頂点カラーを含むGLBとして書き出し、BlenderまたはglTFビューアーで開けるとREADMEに記載されています。"
     },
     {
       "name": "MotionLCM",
@@ -45263,6 +45354,22 @@
       "path": "articles/2026-12-13-author-jin-ai.md"
     },
     {
+      "name": "JINによるKling 4.5 Previewの画像1枚・プロンプト動画生成テスト",
+      "genre": "article",
+      "url": "https://x.com/akuai33/status/2132287774858555826",
+      "published": "2026-12-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2133859355246366933"
+      ],
+      "fetched_at": "2026-12-24T06:20:04.333090+00:00",
+      "path": "articles/2026-12-14-author-jin-kling-4.5-preview-1.md"
+    },
+    {
       "name": "JPYC決済の始め方 — AIエージェントが買えるお店にする x402 入門",
       "genre": "article",
       "url": "https://www.exdirect.net/mind/jpycpay",
@@ -46441,6 +46548,24 @@
       ],
       "fetched_at": "2026-12-22T10:37:38.051203+00:00",
       "path": "articles/2026-10-03-author-moira-mass-oriented-indexing-with-ragged-attention-for-long-context-decoding.md"
+    },
+    {
+      "name": "MOS一部サーバーへの不正アクセスと緊急メンテナンスに関する公式発表",
+      "genre": "article",
+      "url": "https://www.mosjapan.jp/news/2026/12/21/post-news6910/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-12-24 11:30時点の更新を含む。情報漏えいの有無や影響範囲について、この告知で確認できる範囲を超えて断定しない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135745850945245346"
+      ],
+      "fetched_at": "2026-12-24T06:32:33.920859+00:00",
+      "path": "articles/2026-12-21-author-mos.md"
     },
     {
       "name": "MS-SWIFT 5.0の非同期RL・TrainBenchとModelScopeリモートLoRA学習",
@@ -55638,6 +55763,24 @@
       ],
       "fetched_at": "2026-12-16T15:41:53.615577+00:00",
       "path": "articles/2026-11-14-author-basal-omni-2.0-mini-preview-two-way-reading-and-0.811-on-werdykt.md"
+    },
+    {
+      "name": "cottaの不正アクセスと個人情報漏えいのおそれ（Now Hacked）",
+      "genre": "article",
+      "url": "https://now-hacked.com/en/incidents/78317",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の要約はAI生成で、誤りや最新情報の欠落があり得るとサイト自身が明記。実際に外部へ流出した情報の内容・件数、およびクレジットカード情報への影響は、cottaの公式発表時点で未確定。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135745850945245346"
+      ],
+      "fetched_at": "2026-12-24T06:30:22.992258+00:00",
+      "path": "articles/2026-12-22-author-cotta-now-hacked.md"
     },
     {
       "name": "daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently",
@@ -66833,6 +66976,37 @@
       "summary": "公式READMEによると、Spotify PortalのClaude Code、Codex、Cursor、pi向けプラグイン。カタログや技術文書の検索、サービス概要の作成、Portal actionsの確認・実行などのワークフローを提供する。任意のshuntプラグインは、Claude Code向けに、I/O負荷の高い作"
     },
     {
+      "name": "SolidWorks Automation Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/wzyn20051216/solidworks-automation-skill",
+      "repo": "wzyn20051216/solidworks-automation-skill",
+      "license": "MIT",
+      "stars": 3540,
+      "language": "Python",
+      "created": "2026-03-17",
+      "updated": "2026-12-20",
+      "forks": 301,
+      "open_issues": 11,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 11957,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の評価値はFake Handler/Reviewerと故障注入を使った決定的ベンチマークで、実ユーザーの成功率や本番SLAではない。SolidWorksの実機検証はメンテナーの環境に限られ、他の環境・バージョンでの動作は確認されていない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133985143836528779"
+      ],
+      "fetched_at": "2026-12-24T06:27:06.137096+00:00",
+      "path": "entries/coding-agent/wzyn20051216-solidworks-automation-skill.md",
+      "summary": "Codex、Claude、CursorなどのAgentから、SkillまたはMCP経由でSolidWorksなどのCADを自然言語で操作するためのツールキット。実行の追跡、結果の検証、失敗時の復旧判断を備える。READMEでは、Skill、MCP、CAD Studioの3つの利用経路を説明している。"
+    },
+    {
       "name": "Narrator AI CLI Skill",
       "genre": "coding-agent",
       "url": "https://github.com/NarratorAI-Studio/narrator-ai-cli-skill",
@@ -68169,6 +68343,35 @@
       "fetched_at": "2026-12-24T05:54:33.265867+00:00",
       "path": "entries/coding-agent/google-github-actions-run-gemini-cli.md",
       "summary": "Gemini CLIをGitHub Actionsから実行し、Issueの自動トリアージ、プルリクエストのレビュー、コード分析や変更、IssueやPRコメントからの依頼に利用できる。READMEに記載された機能説明であり、個別の実行結果や品質は確認していない。"
+    },
+    {
+      "name": "kicad-happy",
+      "genre": "coding-agent",
+      "url": "https://github.com/aklofas/kicad-happy",
+      "repo": "aklofas/kicad-happy",
+      "license": "MIT",
+      "stars": 2146,
+      "language": "Python",
+      "created": "2026-03-09",
+      "updated": "2026-12-22",
+      "forks": 193,
+      "open_issues": 13,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9031,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133985143836528779"
+      ],
+      "fetched_at": "2026-12-24T06:26:40.570960+00:00",
+      "path": "entries/coding-agent/aklofas-kicad-happy.md",
+      "summary": "KiCadの回路図、PCBレイアウト、Gerberを構造化して解析し、部品値とデータシートの照合、設計ルール確認、電源レール計算、アナログ回路のngspiceシミュレーションなどを行うとREADMEに記載されています。Claude Code、OpenAI Codex、GitHub Copilot CLI、Google "
     },
     {
       "name": "Poki",
@@ -74616,6 +74819,37 @@
       "summary": "READMEでは、Apple Silicon向けのLLM推論、モデルごとに調整したコーディング用ハーネス、Python・Node.js・シェル等を含むエージェント実行環境をひとつのアプリにまとめていると説明されています。選んだファイルを対象に、データ分析、グラフ作成、文書やスライドの作成、ソフトウェア開発などのタスクを"
     },
     {
+      "name": "jev-pruner",
+      "genre": "coding-agent",
+      "url": "https://github.com/tamaratran/jev-pruner",
+      "repo": "tamaratran/jev-pruner",
+      "license": "MIT",
+      "stars": 172,
+      "language": "TypeScript",
+      "created": "2026-09-18",
+      "updated": "2026-09-30",
+      "forks": 13,
+      "open_issues": 17,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 24,
+      "size_kb": 990,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文ではCodex向け節の内容を確認できず、Codexでの導入・利用条件は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123046207379427737"
+      ],
+      "fetched_at": "2026-12-24T06:25:22.600358+00:00",
+      "path": "entries/coding-agent/tamaratran-jev-pruner.md",
+      "summary": "Bashコマンドの実行後、結果がメインLLMに渡る前にJevで出力を評価し、後続の会話に持ち込む出力を整理する。READMEによると、推定10,000トークン以下のstdoutはそのまま通し、エラー、JSON/XML/YAML/diff/binary、認識されたドキュメント・ソースコード・逆アセンブル出力などは保持する"
+    },
+    {
       "name": "Building with Jev",
       "genre": "coding-agent",
       "url": "https://github.com/dbreunig/building-with-jev-skill",
@@ -77424,6 +77658,37 @@
       "fetched_at": "2026-12-21T23:42:13.497223+00:00",
       "path": "entries/coding-agent/chaenmasahiro0425-claude-session-triage.md",
       "summary": "READMEによると、セッションの状態を5種類の絵文字で示し、名前を「絵文字【フォルダ】内容」の形に更新します。🔴（要確認）と📤（送信待ち）のセッションは、リンク付きのMarkdown一覧に確認事項をまとめます。23:30以降の実行では✅（完了）のセッションをアーカイブすると説明されています。"
+    },
+    {
+      "name": "Skills For Real Engineers (utarn/engineer-skills)",
+      "genre": "coding-agent",
+      "url": "https://github.com/utarn/engineer-skills",
+      "repo": "utarn/engineer-skills",
+      "license": "MIT",
+      "stars": 49,
+      "language": "Shell",
+      "created": "2026-06-18",
+      "updated": "2026-11-24",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 69,
+      "size_kb": 4462,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スキルの効果や作者が述べる設計上の利点は、READMEの記述に基づくもので独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133985143836528779"
+      ],
+      "fetched_at": "2026-12-24T06:26:23.113976+00:00",
+      "path": "entries/coding-agent/utarn-engineer-skills.md",
+      "summary": "READMEでは、Claude Code、Codex、GitHub Copilot、Gemini CLIなどにエージェントスキルを導入できると案内している。例として、要件を聞き出す /grill-me、共有用語や設計判断の文書化を支援する /grill-with-docs、TDDを案内する /tdd が挙げられている。"
     },
     {
       "name": "img2live2d-skill",
@@ -90474,6 +90739,37 @@
       "summary": "READMEによると、10の専門役割と35個のスキルでSolana memecoinの調査・リスク確認・チケット運用を行うエージェント指示一式。CLIはJupiterの見積もり、mint/freeze権限、優先手数料、保有者集中度を読み取り、チケットとpaper ledgerを管理する。記録済みデータセットを使うpap"
     },
     {
+      "name": "Jev X Sentiment Analysis",
+      "genre": "finance-quant",
+      "url": "https://github.com/brainstormity/Jev-X-Sentiment-Analysis",
+      "repo": "brainstormity/Jev-X-Sentiment-Analysis",
+      "license": "MIT",
+      "stars": 244,
+      "language": "Python",
+      "created": "2026-09-19",
+      "updated": "2026-10-21",
+      "forks": 49,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 488,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の分析精度、コスト、キャッシュによる節約効果、判断カードの実用性は独立検証されていません。売買は自動実行しないとREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123046207379427737"
+      ],
+      "fetched_at": "2026-12-24T06:25:36.160805+00:00",
+      "path": "entries/finance-quant/brainstormity-jev-x-sentiment-analysis.md",
+      "summary": "READMEによると、暗号資産のシンボルと分析対象の投稿数（50〜1,000件）を指定し、市場データ、資金調達率、建玉、投稿の統計的特徴をまとめてJev System Oneに評価させるWebターミナルです。判断カードには売買アクション、信頼度、エントリー範囲、損切り・目標水準などを表示すると説明されています。取引は自"
+    },
+    {
       "name": "Jev Trade",
       "genre": "finance-quant",
       "url": "https://github.com/aowang-ai/jev-trade",
@@ -93212,6 +93508,37 @@
       "summary": "画像、GIF、APNG、WebP、動画の拡大処理と動画のフレーム補間。複数の超解像エンジン、設定プリセット、バッチ処理向け設定、マルチGPU設定を備えるとREADMEに記載されている。"
     },
     {
+      "name": "Banana Slides",
+      "genre": "image-gen",
+      "url": "https://github.com/Anionex/banana-slides",
+      "repo": "Anionex/banana-slides",
+      "stars": 16261,
+      "forks": 1804,
+      "open_issues": 67,
+      "size_kb": 90757,
+      "language": "Python",
+      "created": "2025-11-29",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 20,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133899579523481820"
+      ],
+      "fetched_at": "2026-12-24T06:31:17.701862+00:00",
+      "path": "entries/image-gen/anionex-banana-slides.md",
+      "summary": "READMEによると、アイデア、アウトライン、文書、画像、カスタムテンプレートから編集可能なプレゼンテーションを生成する。プロンプトからのスライド生成、テンプレート制御、素材の解析、対話形式の編集、PPTX出力、プロジェクト履歴、再現可能なワークフローを機能として挙げている。これらはREADMEの説明であり、独立した動"
+    },
+    {
       "name": "Bringing Old Photos Back to Life",
       "genre": "image-gen",
       "url": "https://github.com/microsoft/Bringing-Old-Photos-Back-to-Life",
@@ -94295,6 +94622,37 @@
       "fetched_at": "2026-12-20T08:29:19.061140+00:00",
       "path": "entries/image-gen/bilibili-ailab.md",
       "summary": "READMEは「Real Cascade U-Nets for Anime Image Super Resolution」と説明し、Real-CUGANの詳細ページへ案内している。"
+    },
+    {
+      "name": "RedInk",
+      "genre": "image-gen",
+      "url": "https://github.com/HisMax/RedInk",
+      "repo": "HisMax/RedInk",
+      "license": "unknown",
+      "stars": 5835,
+      "language": "Python",
+      "created": "2025-11-25",
+      "updated": "2026-11-27",
+      "forks": 1069,
+      "open_issues": 22,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 28091,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンスバッジはCC BY-NC-SA 4.0を示す一方、取得済みのリポジトリメタデータではライセンスがunknown。適用条件は確定できない。READMEはAPIキーの設定を求めるが、各APIの料金・利用枠は記載されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133899579523481820"
+      ],
+      "fetched_at": "2026-12-24T06:30:52.399830+00:00",
+      "path": "entries/image-gen/hismax-redink.md",
+      "summary": "READMEによると、1文から投稿向けの画像とテキストを作成する。アウトラインを生成してページごとの内容を編集し、カバー画像と複数の本文画像を生成できる。画像生成は既定で最大15ページの並列処理に対応すると説明されているが、API側が対応しない場合は並列度を下げるよう案内されている。"
     },
     {
       "name": "IDM-VTON",
@@ -104357,6 +104715,37 @@
       "summary": "Claude Opus 5.5で作られた動画やアニメーションを、元投稿、プロンプト、ワークフローとともに閲覧できるキュレーション集。商品広告、モーショングラフィックス、解説、キャラクター、3D、映像制作などのカテゴリがある。READMEは、プロンプトが公開された事例の完全な実装ガイドも案内している。"
     },
     {
+      "name": "Awesome Jev",
+      "genre": "link-inspiration",
+      "url": "https://github.com/fatwang2/awesome-jev",
+      "repo": "fatwang2/awesome-jev",
+      "license": "MIT",
+      "stars": 235,
+      "language": "JavaScript",
+      "created": "2026-09-18",
+      "updated": "2026-12-11",
+      "forks": 63,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 50,
+      "size_kb": 544,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123046207379427737"
+      ],
+      "fetched_at": "2026-12-24T06:24:52.887352+00:00",
+      "path": "entries/link-inspiration/fatwang2-awesome-jev.md",
+      "summary": "READMEはTypeSafe Jevで構築されたオープンソースプロジェクトを一覧化しており、SDKや連携プロジェクトなどの掲載先を示す。掲載件数は187件と記載されている。"
+    },
+    {
       "name": "InstaLanding.ai",
       "genre": "link-inspiration",
       "url": "https://github.com/RayVelez27/instalanding.ai",
@@ -109490,6 +109879,37 @@
       "last_release_at": "2026-11-20",
       "path": "entries/mcp-server/samuelgursky-davinci-resolve-mcp.md",
       "summary": "DaVinci Resolve Studioを公式Scripting API経由で操作するMCPサーバー。編集、メディアプール整理、レンダー設定、レビュー用マーカー、カラーグレーディング、Fusion、Fairlight、プロジェクト管理などの操作を提供する。README記載では標準モードは37ツール、全APIメソッド"
+    },
+    {
+      "name": "FreeCAD MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/neka-nat/freecad-mcp",
+      "repo": "neka-nat/freecad-mcp",
+      "license": "MIT",
+      "stars": 3847,
+      "language": "Python",
+      "created": "2023-11-25",
+      "updated": "2026-12-14",
+      "forks": 456,
+      "open_issues": 57,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 98,
+      "size_kb": 13815,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133985143836528779"
+      ],
+      "fetched_at": "2026-12-24T06:26:20.114380+00:00",
+      "path": "entries/mcp-server/neka-nat-freecad-mcp.md",
+      "summary": "FreeCADをClaude DesktopなどのMCPクライアントから操作し、モデルの作成・編集、Pythonスクリプトの実行、ドキュメントの検査、FEM解析を行えます。"
     },
     {
       "name": "obsidian-local-rest-api",
@@ -150612,6 +151032,37 @@
       "summary": "公式READMEはVitalを「spectral warping wavetable synthesizer（スペクトルワーピング方式のウェーブテーブル・シンセサイザー）」と説明している。AIエージェントへの統合や、投稿にある制作ワークフローはREADMEでは確認できない。"
     },
     {
+      "name": "XGO-Duck",
+      "genre": "other",
+      "url": "https://github.com/LuwuDynamics/xgoduck_hardware",
+      "repo": "LuwuDynamics/xgoduck_hardware",
+      "license": "unknown",
+      "stars": 2265,
+      "language": "Game Maker Language",
+      "created": "2026-09-24",
+      "updated": "2026-12-22",
+      "forks": 286,
+      "open_issues": 12,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 50,
+      "size_kb": 211753,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはAPIでunknownとされ、READMEからも利用条件を確認できない。3Dデータを含む各素材のライセンス・商用利用条件・帰属表示は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133985143836528779"
+      ],
+      "fetched_at": "2026-12-24T06:25:32.387210+00:00",
+      "path": "entries/other/luwudynamics-xgoduck_hardware.md",
+      "summary": "XGO-Duckのロボット構造を3Dプリントし、電子部品と組み合わせて組み立てるためのハードウェア資料を提供。READMEにはV5（音声・映像設計）とV2（従来設計）の3MFプロジェクト、個別STL、部品表、拡張基板資料への案内がある。"
+    },
+    {
       "name": "eSIM Tools",
       "genre": "other",
       "url": "https://github.com/Silentely/eSIM-Tools",
@@ -155033,6 +155484,37 @@
       "summary": "2016〜2026年の中国公務員試験の資料分析・判断推理の過去問11,282題をObsidianで閲覧できる。各問題の推論過程、最速解法、誤りやすい点、基本問題の抽象化を参照し、考点や資料への双方向リンクから関連問題を探索できる。"
     },
     {
+      "name": "c001apk",
+      "genre": "other",
+      "url": "https://github.com/TG-Twilight/c001apk",
+      "repo": "TG-Twilight/c001apk",
+      "license": "AGPL-3.0",
+      "stars": 1333,
+      "language": "Dart",
+      "created": "2026-10-14",
+      "updated": "2026-12-17",
+      "forks": 42,
+      "open_issues": 3,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 67,
+      "size_kb": 6838,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・対応環境はプロジェクト側の説明であり、独立した実機検証は確認していません。LinuxとiOSは配布物の記載がありますが、README自身が動作体験は未検収としています。一部機能はログイン、認証コード、サーバー側APIの制約を受けると記載されています。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123081294477435384"
+      ],
+      "fetched_at": "2026-12-24T06:30:58.916122+00:00",
+      "path": "entries/other/tg-twilight-c001apk.md",
+      "summary": "酷安の投稿・記事・コメント閲覧、検索、複数アカウントやゲスト利用、ローカルのお気に入りと閲覧履歴に対応するとREADMEに記載されています。追加機能として、HDR画像とLive実況画像の表示・保存、ローカルでの内容フィルタ、投稿や記事のMarkdown／オフラインHTML保存、画面幅に応じたデスクトップ表示があります。"
+    },
+    {
       "name": "OpenFic",
       "genre": "other",
       "url": "https://github.com/syrizelink/OpenFic",
@@ -158195,6 +158677,37 @@
       "fetched_at": "2026-12-17T23:26:15.873686+00:00",
       "path": "entries/other/ddnet-ddnet.md",
       "summary": "READMEはDDNetを「Our own flavor of DDRace, a Teeworlds mod」と説明している。ゲームのバイナリ配布先としてDDNet公式サイトとSteamを案内し、開発者向けにクライアント／サーバーのビルド手順、コードブラウザー、ソースコード文書、ビルド・デバッグガイドへのリンクを掲載"
+    },
+    {
+      "name": "BetterSPICE",
+      "genre": "other",
+      "url": "https://github.com/arwidcool/BetterSPICE",
+      "repo": "arwidcool/BetterSPICE",
+      "license": "unknown",
+      "stars": 867,
+      "language": "Rust",
+      "created": "2026-11-07",
+      "updated": "2026-12-17",
+      "forks": 74,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1421847,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「Free and open source」と記載していますが、測定情報ではライセンスを特定できません。ライセンス条件は不明です。README中の精度・モデル数・動作速度などの数値はREADME上の記載であり、ここでは独立検証していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133985143836528779"
+      ],
+      "fetched_at": "2026-12-24T06:27:31.593714+00:00",
+      "path": "entries/other/arwidcool-betterspice.md",
+      "summary": "READMEによると、回路図を描きながら電圧・電流を確認でき、同じ回路図で過渡・AC・DC解析を実行できます。マイクロコントローラーを回路内で動かす機能や、EasyEDA Pro回路図の読み込みにも言及されています。"
     },
     {
       "name": "ZenLink",
@@ -169628,6 +170141,37 @@
       "summary": "論文・文書などの資料をMarkdownに変換し、構成案とページごとのデザイン案を確認・編集してからスライドを生成する。スライド単位の再編集、履歴管理、PDF・画像ベースPPTX・編集可能なPPTXへの出力に対応するとREADMEは説明している。編集可能PPTXではOCRテキストを編集可能なテキストボックスにし、単純な線"
     },
     {
+      "name": "jev-mail-classifier",
+      "genre": "other",
+      "url": "https://github.com/parth-kp/jev-mail-classifier",
+      "repo": "parth-kp/jev-mail-classifier",
+      "license": "MIT",
+      "stars": 25,
+      "language": "Python",
+      "created": "2026-09-19",
+      "updated": "2026-09-20",
+      "forks": 7,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5586,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの速度・価格・精度に関する数値は作者が記載した主張で、独立した検証は確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123046207379427737"
+      ],
+      "fetched_at": "2026-12-24T06:25:17.855989+00:00",
+      "path": "entries/other/parth-kp-jev-mail-classifier.md",
+      "summary": "IMAPメールの件名と本文をJevに送り、設定した各カテゴリについて個別のyes/no判定と確率を一度の呼び出しで取得する。カテゴリごとの閾値を超えた場合、タグ付け、メール移動、フラグ、既読化、Webhook通知などの設定済みアクションを実行する。端末UIから認証情報、メールボックス、カテゴリを設定でき、run、run"
+    },
+    {
       "name": "Creeklight 2D",
       "genre": "other",
       "url": "https://github.com/waitingfy/godot-creeklight-2d",
@@ -170397,6 +170941,37 @@
       "fetched_at": "2026-12-05T22:23:06.388043+00:00",
       "path": "entries/other/thequantumgoat-tree-ising.md",
       "summary": "READMEによると、BF16モデル重みの一部を符号反転や2の累乗単位で変更して推論ループを修復する実験用コードです。出力行ごとにforward-pass統計からQUBOを構成し、simulated annealing（SA）、simulated bifurcation（SB）、連続値ベースライン、評価、実験的な反復修"
+    },
+    {
+      "name": "AI Sprite Frame Align Tool",
+      "genre": "other",
+      "url": "https://github.com/zxc02621948-sketch/ai-sprite-align-tool",
+      "repo": "zxc02621948-sketch/ai-sprite-align-tool",
+      "license": "MIT",
+      "stars": 14,
+      "language": "HTML",
+      "created": "2026-06-03",
+      "updated": "2026-07-07",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 7084,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のAI Sprite Animatorによる動画からのスプライト生成・背景除去の説明は、対象リポジトリのREADMEでは確認できない。対象ツールは既存のスプライトシートを整列・補正するもの。READMEの改善効果の説明は作者によるもので、独立した実測ではない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2135737062532001921"
+      ],
+      "fetched_at": "2026-12-24T06:21:55.737216+00:00",
+      "path": "entries/other/zxc02621948-sketch-ai-sprite-align-tool.md",
+      "summary": "PNG / JPG / WebPのスプライトシートを読み込み、行列数を設定して、各フレームの切り出し範囲と整列基準を調整できる。アニメーションをプレビューし、補正済みPNGまたはPNGとJSONフレームデータを出力できる。Godot / Unity用のインポート設定をコピーする機能もREADMEに記載されている。"
     },
     {
       "name": "Game Workshop（游戏工坊）",
@@ -171448,6 +172023,37 @@
       "summary": "書籍『Hands-On Large Language Models』の全12章に対応するJupyterノートブックを提供する。内容には言語モデルの基礎、トークンと埋め込み、Transformerの内部、テキスト分類、クラスタリングとトピックモデリング、プロンプトエンジニアリング、テキスト生成、意味検索とRAG、マルチモ"
     },
     {
+      "name": "Jev Inspector",
+      "genre": "other",
+      "url": "https://github.com/diegoag64/jev-inspector",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験的プロジェクトで、READMEは変更や粗さがあり得るとしている。Linuxは未テスト。デモは合成データを使用し、実際のキャプチャ本文にはフィールド名のマスキング後もアプリケーションデータが含まれる場合がある。",
+      "repo": "diegoag64/jev-inspector",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 2376,
+      "language": "Rust",
+      "created": "2026-11-14",
+      "updated": "2026-11-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 37,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123046207379427737"
+      ],
+      "fetched_at": "2026-12-24T06:25:23.493898+00:00",
+      "path": "entries/other/diegoag64-jev-inspector.md",
+      "summary": "ローカルリレーを通るTypeSafe API通信をデスクトップ画面で確認できる。通信一覧の検索・フィルター、Jevの回答と確率、リクエスト／レスポンス、質問と選択肢の図、基準交換とのdiff、モデル価格に基づく推定コストを表示する。セッションやCSV等にエクスポートでき、保存したセッションはオフラインで開ける。"
+    },
+    {
       "name": "Kagero 陽炎",
       "genre": "other",
       "url": "https://github.com/senzukisu/kagero",
@@ -171754,6 +172360,37 @@
       "fetched_at": "2026-12-21T16:21:44.003197+00:00",
       "path": "entries/other/racai-ai-borg-nlp.md",
       "summary": "Python製のNLPパイプライン。トークン化、文分割、複数語トークン展開、品詞タグ付け、形態素解析、補題化、依存構造解析に対応するとREADMEに記載されています。ローカルモデルディレクトリまたはHugging Faceパイプラインから利用できます。"
+    },
+    {
+      "name": "AI Sprite Animator",
+      "genre": "other",
+      "url": "https://github.com/zxc02621948-sketch/ai-sprite-animator",
+      "repo": "zxc02621948-sketch/ai-sprite-animator",
+      "license": "MIT",
+      "stars": 2,
+      "language": "JavaScript",
+      "created": "2026-07-07",
+      "updated": "2026-07-07",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3195,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは動画から切り出したフレームの一貫性や高フレーム数での品質を説明していますが、独立した動作・品質確認はありません。対応ブラウザや必要なブラウザの詳細条件もREADMEに明記されていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2135737062532001921"
+      ],
+      "fetched_at": "2026-12-24T06:22:03.066093+00:00",
+      "path": "entries/other/zxc02621948-sketch-ai-sprite-animator.md",
+      "summary": "緑幕のアニメーション動画からフレームを抽出し、クロマキー処理、共通範囲へのトリミング、グリッド配置を行って、透明PNGスプライトシートとJSON座標データを出力する。区間選択、フレーム数・列数の指定、正反ループ出力、プレビューに対応するとREADMEに記載されています。"
     },
     {
       "name": "AgiBot X2-PNC",
@@ -176168,6 +176805,37 @@
       "summary": "自然言語の依頼から、クリック可能なアプリ原型、編集可能なスライド、アニメーション、情報図を作る。ロゴや配色、UIスクリーンショットを渡して方向性を指定できる。"
     },
     {
+      "name": "Awesome Nano Banana Images",
+      "genre": "prompt-design",
+      "url": "https://github.com/PicoTrex/Awesome-Nano-Banana-images",
+      "repo": "PicoTrex/Awesome-Nano-Banana-images",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: READMEのライセンスバッジはCC BY 4.0を示す一方、取得済みGitHub API情報はApache-2.0を示している。適用ライセンスを確定できない。 READMEのライセンスバッジはCC BY 4.0だが、取得済みGitHub API情報はApache-2.0を示しており不一致。適用ライセンスは確認が必要。",
+      "stars": 24301,
+      "forks": 2430,
+      "open_issues": 24,
+      "size_kb": 322082,
+      "language": "unknown",
+      "created": "2025-08-28",
+      "updated": "2026-09-03",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133899579523481820"
+      ],
+      "fetched_at": "2026-12-24T06:29:34.167710+00:00",
+      "path": "entries/prompt-design/picotrex-awesome-nano-banana-images.md",
+      "summary": "READMEによると、Nano-Banana / Nano-Banana Proで生成した画像とプロンプトをタスク別に収集し、画像生成・編集の作例を閲覧できる。"
+    },
+    {
       "name": "Anthropic courses",
       "genre": "prompt-design",
       "url": "https://github.com/anthropics/courses",
@@ -177741,6 +178409,37 @@
       "fetched_at": "2026-12-22T09:34:40.276811+00:00",
       "path": "entries/prompt-design/nanmicoder-open-image-prompts.md",
       "summary": "公式READMEによると、img-gen-taste は大まかな依頼からアートディレクションを組み立て、img-gen-prompts は出典を追えるプロンプトと画像の参照を検索してローカル比較ギャラリーを開く。公開データセットにはプロンプト、画像、翻訳、視覚ラベルが含まれる。作者投稿では2つのSkillを組み合わせ、"
+    },
+    {
+      "name": "Awesome Nano Banana 3 Use Cases and Prompts Library",
+      "genre": "prompt-design",
+      "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-use-cases-and-prompts-library",
+      "repo": "EvoLinkAI/Awesome-Nano-Banana-3-use-cases-and-prompts-library",
+      "license": "unknown",
+      "stars": 501,
+      "language": "JavaScript",
+      "created": "2026-02-27",
+      "updated": "2026-12-23",
+      "forks": 45,
+      "open_issues": 4,
+      "commits_30d": 94,
+      "commit_cadence": "daily",
+      "commits_90d": 94,
+      "size_kb": 82872,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133899579523481820"
+      ],
+      "fetched_at": "2026-12-24T06:29:58.405443+00:00",
+      "path": "entries/prompt-design/evolinkai-awesome-nano-banana-3-use-cases-and-prompts-library.md",
+      "summary": "Nano Banana 3の作例・プロンプトを集めたギャラリーを掲載し、READMEの目次では「3D Textures & Blender」カテゴリも案内している。Claude Code、Codex、Cursorなどで利用する5種類のエージェントスキルも紹介。例として、画像からパララックスサイト、Live2D風キャラク"
     },
     {
       "name": "ComfyUI MiniMax-H3 / Seedance Prompt Enhancer T8",
