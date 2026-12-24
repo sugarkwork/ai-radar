@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 7952 件 — リポジトリ 5296, リンク集 219, モデル 528, 記事 1892, プロンプト 17 / ⚑ 要確認 6832 件
+収録 7953 件 — リポジトリ 5297, リンク集 219, モデル 528, 記事 1892, プロンプト 17 / ⚑ 要確認 6833 件
 
-## リポジトリ（5296）
+## リポジトリ（5297）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1633）
+### その他（1634）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1164,6 +1164,7 @@
 | [SFX Kit](entries/other/wyzowl-sfx-kit.md) ⚑ | 695 | 88 | 停滞 | 0 | 2026-10-20 | 2026-12-21 | 2026-12-24 | CC0-1.0 |
 | [MSnip](entries/other/xy-tuoren-msnip.md) ⚑ | 692 | 65 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-24 | unknown |
 | [numpy-stl](entries/other/wolph-numpy-stl.md) ⚑ | 690 | 123 | 週次 | 11 | 2026-12-21 | 2026-12-24 | 2026-12-24 | BSD-3-Clause |
+| [Agilicious](entries/other/uzh-rpg-agilicious.md) ⚑ | 688 | 76 | 停滞 | 0 | 2023-03-07 | 2026-12-24 | 2026-12-24 | unknown |
 | [xAI Python SDK](entries/other/xai-org-xai-sdk-python.md) ⚑ | 687 | 256 | 月次 | 0 | 2026-10-30 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
 | [MapAdKiller](entries/other/ldxm666-mapadkiller.md) ⚑ | 683 | 25 | 毎日 | 31 | 2026-12-01 | 2026-12-04 | 2026-12-24 | GPL-3.0 |
 | [EdgeSSH](entries/other/aozorae-edgessh.md) ⚑ | 673 | 301 | 毎日 | 31 | 2026-12-19 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
@@ -14496,6 +14497,7 @@
 - [SFX Kit](entries/other/wyzowl-sfx-kit.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [MSnip](entries/other/xy-tuoren-msnip.md) — unverified / READMEでは個人利用無料、ライセンス表示はPolyForm Noncommercial。LICENSE本文は未確認。投稿にある空きCPU使用率0%はREADMEにも記載されているが、測定条件は添付範囲では確認できない。 GitHub APIでライセンスを確認できていません。
 - [numpy-stl](entries/other/wolph-numpy-stl.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Agilicious](entries/other/uzh-rpg-agilicious.md) — unverified / READMEによると、公式ライセンスは学術利用向けライセンス契約書で、共同研究等でのアクセス申請先が案内されている。利用条件の詳細は契約書で確認が必要。GitHub API上のライセンス識別値はunknown。 GitHub APIでライセンスを確認できていません。
 - [xAI Python SDK](entries/other/xai-org-xai-sdk-python.md) — unverified / APIの料金・利用上限は添付READMEでは不明。金融予測や取引機能はREADMEで確認できない。
 - [MapAdKiller](entries/other/ldxm666-mapadkiller.md) — unverified / READMEの主な説明はバージョン2.3.8（2026-12-02）。地図の他バージョンでは適合を保証せず、内蔵版はAndroid 9.0以上かつ宿主要件以上、モジュール版はAndroid 8.0以上とAPI 102対応フレームワークが必要。既知の制限として、百度の一部推薦表示経路、高德のブランド起動画面スキップ、端末連携などに未解決・未検証事項が記載されている。READMEは広告除去等を説明しているが、提示資料のみでは対象投稿の個別主張や各機種での効果を独立確認できない。
 - [EdgeSSH](entries/other/aozorae-edgessh.md) — unverified / 添付READMEは「快速部署」の途中で終わっているため、完全なデプロイ前提条件と手順は確認できない。
