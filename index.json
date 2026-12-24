@@ -1,5 +1,5 @@
 {
-  "count": 7047,
+  "count": 7050,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31931,6 +31931,37 @@
       "fetched_at": "2026-12-23T12:41:35.780092+00:00",
       "path": "entries/agent-framework/haoyu8717-ship-it-muse-local-agent.md",
       "summary": "作者の説明では、Linux VMのエージェントからSSHトンネル経由でWindows-MCPに接続する。Windows側はUIAアクセシビリティツリーを利用する。Android側にはTasker、AutoX.js、Shizuku、scrcpyを組み合わせる。"
+    },
+    {
+      "name": "CPM-o Desktop",
+      "genre": "agent-framework",
+      "url": "https://github.com/OpenBMB/CPM-o-Desktop",
+      "repo": "OpenBMB/CPM-o-Desktop",
+      "license": "Apache-2.0",
+      "stars": 18,
+      "language": "TypeScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 25,
+      "size_kb": 103124,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「42.4 GiBから7.58 GiB」「P95 2.28秒から0.88秒」などの数値、およびAPI提供状況は、このリポジトリのREADMEでは確認できない。リポジトリはMiniCPM-o 5.5向けデスクトップエージェント基盤として説明されており、投稿のモデル性能・APIに関する主張の裏付けとは区別する。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2135877272599196108"
+      ],
+      "fetched_at": "2026-12-24T01:52:15.177545+00:00",
+      "path": "entries/agent-framework/openbmb-cpm-o-desktop.md",
+      "summary": "READMEでは、MiniCPM-o 5.5向けのオープンソース・デスクトップエージェント基盤として紹介されている。音声・動画・テキスト・イベントを扱う会話、バックグラウンドタスク、ツールやMCPの利用、ローカルエージェント接続、メモリ検索、権限管理などを説明している。これらはREADMEに記載された機能説明で、独立し"
     },
     {
       "name": "Paper Demo Agent",
@@ -74690,6 +74721,37 @@
       "summary": "Live2Dキャラクターのレイヤーアート、Cubismリギング、ジェスチャーアニメーション、VTube Studio設定に関するエージェント向け手順を提供する。README掲載のPythonスクリプトは、model3.json等の参照アセットや重複キー割当の確認、CSVに記録した幅の偏差チェック、PNG連番を比較するH"
     },
     {
+      "name": "Sneo",
+      "genre": "coding-agent",
+      "url": "https://github.com/oscarsantanaarias/Sneo",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はRTX 3090上でMuse Glimmer 1.5 30Bのゲーム編集が563 tok/sだったと述べている。READMEの同モデルのCode値は257 tok/sで、READMEは同一プロンプト・temperature 1などの測定条件を記載しているが、投稿のゲーム編集タスクとの条件差は確認できない。563 tok/sの再現性や独立検証は未確認。",
+      "repo": "oscarsantanaarias/Sneo",
+      "stars": 54,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 3563,
+      "language": "C++",
+      "created": "2026-11-11",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2135869988481429729"
+      ],
+      "fetched_at": "2026-12-24T01:59:58.261794+00:00",
+      "path": "entries/coding-agent/oscarsantanaarias-sneo.md",
+      "summary": "READMEによると、ローカルモデルを使うデスクトップアプリとコーディングエージェントを提供する。エージェントはプロジェクトの読み取り、検索、編集、実行を行い、変更を並べて表示する。IDА・Ghidraを使ったリバースエンジニアリング、複数エージェント、複数モデルやPC間での共有、スマートフォンからの利用、コードのファ"
+    },
+    {
       "name": "browser4agent",
       "genre": "coding-agent",
       "url": "https://github.com/mantou132/browser4agent",
@@ -100502,6 +100564,37 @@
       "fetched_at": "2026-12-22T20:34:13.426987+00:00",
       "path": "entries/link-inspiration/bohr109-cs329z-learning-notes.md",
       "summary": "AIエージェントに関する講義ガイド17本と、構築・テスト・デバッグの実践ノート60本超を読める。初学者向けの学習経路として、講義1のエージェントループを読み、ツールが新情報を返した後に次を誰が決めるか考える手順を案内する。小型モデルが2つのツールを呼ぶ記録例や、AIアシスタントと一緒に教材を読むプロンプトも掲載。これら"
+    },
+    {
+      "name": "Awesome Fly",
+      "genre": "link-inspiration",
+      "url": "https://github.com/cobanov/awesome-fly",
+      "repo": "cobanov/awesome-fly",
+      "license": "CC0-1.0",
+      "stars": 767,
+      "language": "unknown",
+      "created": "2026-09-12",
+      "updated": "2026-12-15",
+      "forks": 80,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 27,
+      "size_kb": 214,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると一覧の項目説明は各作者の文書を確認したもので、独立再現ではない。各作品の実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Ryrenz/status/2123025687166505095"
+      ],
+      "fetched_at": "2026-12-24T02:00:04.438498+00:00",
+      "path": "entries/link-inspiration/cobanov-awesome-fly.md",
+      "summary": "果蝇コネクトームを使ったゲーム・制御実験、デスクトップ作品、脳モデルと身体シミュレーション、データセット、分析ライブラリ・ビューア、チュートリアルや論文をカテゴリ別に探せる。各項目から作者のリポジトリ等へ移動できる。"
     },
     {
       "name": "Awesome SuperMimic",
