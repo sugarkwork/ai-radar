@@ -1,5 +1,5 @@
 {
-  "count": 7393,
+  "count": 7406,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14017,6 +14017,37 @@
       "summary": "READMEの説明では、動画から人物検出・全身ポーズ推定とSAM 3D Body MHR抽出を行い、形状やリグを調整してBlenderで白い粘土風の人物映像をレンダリングし、FFmpegで動画にまとめるローカル向けパイプライン。白い粘土風の人物、衣服、髪、グリーンスクリーンなどを扱う。"
     },
     {
+      "name": "Stained Glass Animals (three.js)",
+      "genre": "3d-motion",
+      "url": "https://github.com/iamtechartist/threejs-stained-glass-animals",
+      "repo": "iamtechartist/threejs-stained-glass-animals",
+      "license": "MIT",
+      "stars": 18,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 17722,
+      "language": "HTML",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135754981529760107"
+      ],
+      "fetched_at": "2026-12-24T07:32:20.532786+00:00",
+      "path": "entries/3d-motion/iamtechartist-threejs-stained-glass-animals.md",
+      "summary": "水に浸かった大聖堂を舞台に、ステンドグラスの動物が動くthree.js作品。READMEによると、鹿はバラ窓から飛び出し、ほかの動物も歩行し、水面には波紋が広がる。動物と石材はTripoでモデリングし、動物はBlenderでリグ・アニメーションしたと作者が説明している。"
+    },
+    {
       "name": "Image2World",
       "genre": "3d-motion",
       "url": "https://github.com/TingdeLiu/Image2world",
@@ -16206,6 +16237,24 @@
       "path": "articles/2026-12-07-author-animatica-marionette-blender-maya.md"
     },
     {
+      "name": "Animating worlds",
+      "genre": "3d-motion",
+      "url": "https://openai.com/index/animating-worlds/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内のシミュレーション性能や制作効果はOpenAIの説明であり、独立に検証された結果ではない。記事のコード断片だけでは、再現に必要な全コードや実行条件は確認できない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/SShikang/status/2135957494325252192"
+      ],
+      "fetched_at": "2026-12-24T07:31:16.251926+00:00",
+      "path": "articles/2026-12-23-author-animating-worlds.md"
+    },
+    {
       "name": "Apple Depth Pro 2 H+ (DepthPro2-H)",
       "genre": "3d-motion",
       "url": "https://huggingface.co/apple/DepthPro2-H",
@@ -17329,6 +17378,24 @@
       ],
       "fetched_at": "2026-12-22T09:47:08.043920+00:00",
       "path": "articles/2026-12-19-author-realmarvelx-gpt-6.3-astra-blender.md"
+    },
+    {
+      "name": "Research Preview: Pika Enact",
+      "genre": "3d-motion",
+      "url": "https://pika.art/blog/pika-enact",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リアルタイム速度や生成品質に関する数値・効果はPikaの自己報告で、独立検証は確認できない。記事によればEnactは研究プレビュー段階で、一般利用はできない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AIWarper/status/2123132248904126726"
+      ],
+      "fetched_at": "2026-12-24T07:30:18.257801+00:00",
+      "path": "articles/2026-11-18-author-research-preview-pika-enact.md"
     },
     {
       "name": "RoMo Hands",
@@ -31520,6 +31587,37 @@
       "fetched_at": "2026-12-10T00:33:52.796890+00:00",
       "path": "entries/agent-framework/devlikemasta-bureau-des-agents.md",
       "summary": "Claude Codeの実際のサブエージェントが作業する様子を、ピクセルアートのオフィス内で表示する。READMEによると、Maxが依頼を読み、専門エージェントを呼び出し、エージェントごとの作業内容や報告を確認できる。作成したウェブサイトの表示やコード確認、過去のミッションの再生、画面撮影用のカメラ操作にも対応する。"
+    },
+    {
+      "name": "TrajectDB",
+      "genre": "agent-framework",
+      "url": "https://github.com/future-agi/trajectdb",
+      "repo": "future-agi/trajectdb",
+      "license": "Apache-2.0",
+      "stars": 77,
+      "language": "Rust",
+      "created": "2026-12-14",
+      "updated": "2026-12-24",
+      "forks": 11,
+      "open_issues": 19,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 54245,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/leiysky/status/2135996007746044254"
+      ],
+      "fetched_at": "2026-12-24T07:22:00.940498+00:00",
+      "path": "entries/agent-framework/future-agi-trajectdb.md",
+      "summary": "READMEでは、エージェントの軌跡パターン照合、トレースのツリー表示や再生、BM25とベクトル検索の融合、Parquet/Icebergとの結合などをATQLの機能として説明している。例では WHERE s.TRAJECTORY 'AGENT -> TOOL(ERROR) >> LLM' や SHOW TREE、RE"
     },
     {
       "name": "Five Grok Bots, one vault",
@@ -51578,6 +51676,24 @@
       "path": "articles/2026-12-21-author-r-rsi-freedom-one-model-three-roles-and-the-ability-to-improve-the-improver.md"
     },
     {
+      "name": "S2Arm v0.5.0 リリースノート",
+      "genre": "article",
+      "url": "https://s2arm.com/en/news/v0.5.0",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "変更内容はS2Armサイトのリリース記述に基づく。記事内でも、M1/M2 Macでの一部修正は作者側で実機確認できていないと明記されている。個別ゲームの互換性や利用環境での動作は別途確認が必要。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123143957857087862"
+      ],
+      "fetched_at": "2026-12-24T07:28:34.616455+00:00",
+      "path": "articles/2026-11-17-author-s2arm-v0.5.0.md"
+    },
+    {
       "name": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.31107",
@@ -63754,6 +63870,37 @@
       "summary": "READMEによると、ランディングページの設計とFigma内でのデザインを支援するスキルを提供する。前者はページ構成、コピー、視覚設計を扱い、後者は変数、テキストスタイル、Auto Layout、コンポーネントなどを扱う。"
     },
     {
+      "name": "Awesome Codex Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/composio-community/awesome-codex-skills",
+      "repo": "composio-community/awesome-codex-skills",
+      "license": "unknown",
+      "stars": 17658,
+      "language": "Python",
+      "created": "2026-01-12",
+      "updated": "2026-07-26",
+      "forks": 1892,
+      "open_issues": 456,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4390,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認時点で直近30日・90日のコミットはいずれも0件で、更新状況は停滞。READMEのQuickstartは ComposioHQ/awesome-codex-skills をclone・指定する一方、対象URLは composio-community/awesome-codex-skills。両者の関係は添付READMEだけでは確認できないため、インストール時の参照先に注意。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133846730894401967"
+      ],
+      "fetched_at": "2026-12-24T07:33:20.975696+00:00",
+      "path": "entries/coding-agent/composio-community-awesome-codex-skills.md",
+      "summary": "Codex CLIとAPIのワークフロー自動化に使えるスキルを集めたリスト。開発、コラボレーション、文章作成、データ分析、ユーティリティなどのカテゴリがあり、各項目に概要や配布先、README内のものにはインストール例が記載されている。"
+    },
+    {
       "name": "Paradev",
       "genre": "coding-agent",
       "url": "https://github.com/ParadevAI/Paradev",
@@ -65968,6 +66115,37 @@
       "fetched_at": "2026-12-21T22:59:35.335064+00:00",
       "path": "entries/coding-agent/mihail911-modern-software-dev-assignments.md",
       "summary": "元投稿者は、課題がプロンプトの基礎、既存アプリへの機能追加、MCPサービス作成、Claude Codeでの自動化、Semgrepによる脆弱性の修正、複数の技術スタックでの実装などを扱うと説明している。これらの詳細は投稿者の説明であり、添付READMEでは個別の課題内容を確認できない。"
+    },
+    {
+      "name": "DevSpace",
+      "genre": "coding-agent",
+      "url": "https://github.com/Waishnav/devspace",
+      "repo": "Waishnav/devspace",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「ChatGPTとCodexの枠が別計算され、無料で約2倍使える」という説明はREADMEで裏付けられていない。第三者へのデータ送信がないという投稿の断定も確認できない。READMEによると、接続先MCPホストは許可したフォルダ内で読み書きやシェルコマンド実行ができるため、接続先とトンネルの扱いに注意が必要。",
+      "stars": 5618,
+      "forks": 642,
+      "open_issues": 55,
+      "size_kb": 22436,
+      "language": "TypeScript",
+      "created": "2026-06-14",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123139427719364848"
+      ],
+      "fetched_at": "2026-12-24T07:27:36.857901+00:00",
+      "path": "entries/coding-agent/waishnav-devspace.md",
+      "summary": "公式READMEでは、ChatGPTやClaudeなどのMCPホストから許可したローカルプロジェクトをワークスペースとして開き、ファイルの読み書き・検索、シェルコマンド実行、Git worktreeの利用、変更差分のレビューができると説明されている。また、Codex、Claude Code、OpenCodeなどのエージ"
     },
     {
       "name": "无限N代 · dsh-infinite-gen-n",
@@ -75338,6 +75516,35 @@
       "summary": "READMEによると、Freepiはターミナルで動くAIコーディングエージェントで、作業フォルダ内のファイルを読み書きし、コマンドを実行する。サインインしたCLI利用者にはDeepSeek V4.1 Flashの無料無制限利用（期間限定）を案内し、その他のモデルには日ごとの無料利用枠があるとしている。モデル一覧は変動す"
     },
     {
+      "name": "brepjs",
+      "genre": "coding-agent",
+      "url": "https://github.com/andymai/brepjs",
+      "repo": "andymai/brepjs",
+      "license": "Apache-2.0",
+      "stars": 161,
+      "language": "TypeScript",
+      "created": "2026-02-01",
+      "updated": "2026-12-23",
+      "forks": 13,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 146603,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2135977068357910577"
+      ],
+      "fetched_at": "2026-12-24T07:30:56.690498+00:00",
+      "path": "entries/coding-agent/andymai-brepjs.md",
+      "summary": "TypeScriptで正確な境界表現（B-Rep）のソリッドを作成し、ブーリアン演算、フィレット、面取り、シェル化、測定、STEP出力を行うCADライブラリ。READMEは、筐体、ブラケット、治具など製造可能な形状に向く一方、有機的なスカルプトや高密度ラティスには向かないと説明している。AIエージェントが部品を作成・検"
+    },
+    {
       "name": "Vera",
       "genre": "coding-agent",
       "url": "https://github.com/VeraTools/vera",
@@ -78239,6 +78446,37 @@
       "fetched_at": "2026-12-23T14:46:58.394622+00:00",
       "path": "entries/coding-agent/aimrdy-pixel-worlds.md",
       "summary": "Claude Codeに作りたいものを伝え、浮遊する小さな3Dワールドを作成するスキルです。READMEによると、ワールドはブラウザー上でWebGPUとThree.jsを使って動き、マウスで回転できます。初回はREADME掲載の2つのワールドを含むプロジェクトをセットアップすると説明されています。"
+    },
+    {
+      "name": "cinecode",
+      "genre": "coding-agent",
+      "url": "https://github.com/zakariaf/cinecode",
+      "repo": "zakariaf/cinecode",
+      "license": "MIT",
+      "stars": 45,
+      "language": "JavaScript",
+      "created": "2026-11-08",
+      "updated": "2026-11-19",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 31,
+      "size_kb": 167180,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・作例・制作時間などはREADMEに記載された作者側の説明で、独立した実機検証は未実施。Gemini TTSの利用にはGEMINI_API_KEYが必要。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123136662486020338"
+      ],
+      "fetched_at": "2026-12-24T07:27:08.391027+00:00",
+      "path": "entries/coding-agent/zakariaf-cinecode.md",
+      "summary": "JSON形式のストーリーボードをもとに、セット、キャラクター、カメラ、字幕、音声を含むアニメーション映画をMP4にレンダリングするツールキット。READMEによると、コードで描画・合成し、音声にはGemini TTSを使う。各ショットのコンタクトシート、ステージングや編集上の問題を調べるlint、音声付きアニマティック"
     },
     {
       "name": "pi-lsp-extension",
@@ -111003,6 +111241,37 @@
       "fetched_at": "2026-12-20T19:32:04.110296+00:00",
       "path": "entries/mcp-server/robotmcp-ros-mcp-server.md",
       "summary": "公式READMEによると、MCPクライアントからROSロボットのトピックをpublish・subscribeし、サービスやアクションを呼び出し、パラメータ設定、センサーデータ取得、状態監視を行う構成です。READMEは、利用可能なトピック・サービス・アクションと型をLLMが発見できること、既存のロボットソースコードを変"
+    },
+    {
+      "name": "Baku",
+      "genre": "mcp-server",
+      "url": "https://github.com/anomalyco/baku",
+      "repo": "anomalyco/baku",
+      "license": "unknown",
+      "language": "Rust",
+      "created": "2026-12-08",
+      "updated": "2026-12-24",
+      "open_issues": 31,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 97719,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上のライセンス表示はunknownです。商用利用条件を含むLICENSE原文は今回の入力資料では確認できません。投稿にある機能説明は投稿者の記述とREADMEの説明を区別してください。 GitHub APIでライセンスを確認できていません。",
+      "stars": 1483,
+      "forks": 79,
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/aloneyue1988/status/2135970396541194391"
+      ],
+      "fetched_at": "2026-12-24T07:27:50.086501+00:00",
+      "path": "entries/mcp-server/anomalyco-baku.md",
+      "summary": "READMEによると、エージェントはPsychoscriptを使ってBlenderを操作します。各ドキュメントはCPUのみのBlenderプロセスで編集し、EEVEE、Workbench、GPU Cycles、GPU画像ベイクは分離されたレンダーワーカーで処理します。script_runのpost設定では、編集のコミッ"
     },
     {
       "name": "awwwards-mcp",
@@ -147597,6 +147866,37 @@
       "summary": "READMEによると、唐詩・宋詞・元曲など近40万首を収録する中国古詩詞APIサービス。REST、GraphQL、MCPを提供し、全文・タイトル・本文・作者検索、作者・朝代・体裁による分類、ランダム取得、簡体字と繁体字の切替に対応すると説明されている。意味検索はオプションで、ベクトルファイルと埋め込みAPIが必要。"
     },
     {
+      "name": "FX Steam Launcher（Steamac）",
+      "genre": "other",
+      "url": "https://github.com/fxgl/steamac",
+      "repo": "fxgl/steamac",
+      "license": "Apache-2.0",
+      "stars": 3777,
+      "language": "Swift",
+      "created": "2026-10-04",
+      "updated": "2026-12-23",
+      "forks": 165,
+      "open_issues": 76,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 29066,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123143706261717380"
+      ],
+      "fetched_at": "2026-12-24T07:28:45.919983+00:00",
+      "path": "entries/other/fxgl-steamac.md",
+      "summary": "公式READMEによると、Apple Silicon Macの仮想マシン内でValve公式ARM64 SteamOSを実行し、Steam、Proton、FEXを利用してx86-64のWindows/Linuxゲームを動かす構成。GPUはVulkan経由でMetalに接続する。READMEはDirectX 9/10/11"
+    },
+    {
       "name": "fheroes2",
       "genre": "other",
       "url": "https://github.com/ihhub/fheroes2",
@@ -148967,6 +149267,37 @@
       "fetched_at": "2026-12-04T18:17:21.748765+00:00",
       "path": "entries/other/zrythm-zrythm.md",
       "summary": "録音したオーディオやMIDIを編集できるデジタルオーディオワークステーションです。テイク付きのオーディオ/MIDI録音、ベロシティ編集機能を備えたピアノロール、コード提案、オーディオ編集、オートメーション、ミキシング機能をREADMEが挙げています。VST3、CLAP、LV2、LADSPA、AudioUnitプラグイン"
+    },
+    {
+      "name": "Spoolman",
+      "genre": "other",
+      "url": "https://github.com/Donkie/Spoolman",
+      "repo": "Donkie/Spoolman",
+      "license": "MIT",
+      "stars": 3224,
+      "language": "Python",
+      "created": "2023-04-01",
+      "updated": "2026-12-24",
+      "forks": 354,
+      "open_issues": 219,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 8682,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2135952217601630398"
+      ],
+      "fetched_at": "2026-12-24T07:31:48.408766+00:00",
+      "path": "entries/other/donkie-spoolman.md",
+      "summary": "フィラメントの種類、メーカー、個別スプールの記録と在庫管理ができます。OctoPrint、Klipper/Moonrakerと連携し、印刷の進行に応じてスプール重量を更新するとREADMEに記載されています。Webクライアントでは在庫の検索・分類・絞り込み、カスタム項目の追加、QRコード付きラベルの設計と印刷が可能です"
     },
     {
       "name": "legged_gym",
@@ -194604,6 +194935,37 @@
       "type": "repo",
       "path": "entries/video-gen/cth9191-animate.md",
       "summary": "1枚の <canvas> をコードで描き、フレーム単位で決定的に生成して MP4 に書き出す Claude Code スキル。解説動画・歴史もの・小さな物語に向く。"
+    },
+    {
+      "name": "Stable Virtual Camera (SEVA)",
+      "genre": "video-gen",
+      "url": "https://github.com/Stability-AI/stable-virtual-camera",
+      "repo": "Stability-AI/stable-virtual-camera",
+      "license": "unknown",
+      "stars": 1695,
+      "language": "Python",
+      "created": "2025-02-19",
+      "updated": "2026-03-03",
+      "forks": 132,
+      "open_issues": 25,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 57753,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは出力にも非商用ライセンスが適用されると案内していますが、ライセンスの名称や具体的な条件はREADMEから確定できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133849759232500049"
+      ],
+      "fetched_at": "2026-12-24T07:21:27.047773+00:00",
+      "path": "entries/video-gen/stability-ai-stable-virtual-camera.md",
+      "summary": "Stable Virtual Camera (SEVA) は、任意の数の入力ビューと目標カメラ位置をもとに、シーンの3D整合性を保った新規視点を生成する拡散モデルです。GradioデモはGUIで利用でき、CLIデモでは入力ビューや目標カメラ位置などを細かく指定できます。これらはREADMEに記載された機能説明で、ここで"
     },
     {
       "name": "MatAnyone",
