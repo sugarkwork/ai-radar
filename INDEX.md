@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 7041 件 — リポジトリ 4732, リンク集 201, 記事 1619, モデル 472, プロンプト 17 / ⚑ 要確認 6019 件
+収録 7045 件 — リポジトリ 4736, リンク集 201, 記事 1619, モデル 472, プロンプト 17 / ⚑ 要確認 6023 件
 
-## リポジトリ（4732）
+## リポジトリ（4736）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1414）
+### その他（1415）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -788,6 +788,7 @@
 | [Orbit](entries/other/andymatuschak-orbit.md) ⚑ | 1,847 | 67 | 停滞 | 0 | 2026-10-20 | 2026-12-22 | 2026-12-24 | unknown |
 | [Stanford Quadruped](entries/other/stanfordroboticsclub-stanfordquadruped.md) ⚑ | 1,842 | 671 | 停滞 | 0 | 2024-10-24 | 2026-12-22 | 2026-12-24 | MIT |
 | [TECHO5](entries/other/huskerminion-techo5.md) ⚑ | 1,834 | 229 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-24 | MIT |
+| [PaperWM.spoon](entries/other/mogenson-paperwm.spoon.md) ⚑ | 1,833 | 89 | 月次 | 0 | 2026-10-30 | 2026-12-24 | 2026-12-24 | MIT |
 | [ESP32-CAM_MJPEG2SD](entries/other/s60sc-esp32-cam_mjpeg2sd.md) ⚑ | 1,822 | 384 | 毎日 | 39 | 2026-12-16 | 2026-12-18 | 2026-12-24 | AGPL-3.0 |
 | [TVBox Desktop](entries/other/hgtuj5688-tvbox-desktop.md) ⚑ | 1,818 | 211 | 月次 | 2 | 2026-12-12 | 2026-12-18 | 2026-12-24 | MIT |
 | [HaloTV](entries/other/null9797-halo-tv.md) ⚑ | 1,817 | 119 | 毎日 | 43 | 2026-12-21 | 2026-12-21 | 2026-12-24 | unknown |
@@ -1427,7 +1428,7 @@
 | [meow](entries/other/sachinyadavaug20-meow.md) ⚑ | 0 | 0 | 毎日 | 92 | 2026-12-19 | 2026-12-20 | 2026-12-24 | MIT |
 | [no-claude-middleware](entries/other/learnmore-smart-no-claude-middleware.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-24 | unknown |
 
-### コーディングエージェント（660）
+### コーディングエージェント（661）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1693,6 +1694,7 @@
 | [BAMA: Build Any Mac App](entries/coding-agent/daveebbelaar-bama.md) ⚑ | 1,952 | 240 | 毎日 | 27 | 2026-11-05 | 2026-11-23 | 2026-12-24 | MIT |
 | [Open Artifacts](entries/coding-agent/openartifactsai-open-artifacts.md) ⚑ | 1,950 | 170 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-24 | Apache-2.0 |
 | [CyberPPT](entries/coding-agent/crazyykhllc-bit-cyberppt.md) ⚑ | 1,933 | 189 | 停滞 | 0 | 2026-07-20 | 2026-11-22 | 2026-12-24 | MIT |
+| [ai-legal-claude](entries/coding-agent/zubair-trabzada-ai-legal-claude.md) ⚑ | 1,925 | 417 | 停滞 | 0 | 2026-03-27 | 2026-12-24 | 2026-12-24 | unknown |
 | [nanolize](entries/coding-agent/nvlabs-nanolize.md) ⚑ | 1,914 | 128 | 毎日 | 76 | 2026-12-23 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
 | [Nezha](entries/coding-agent/hanshuaikang-nezha.md) ⚑ | 1,901 | 174 | 月次 | 0 | 2026-09-17 | 2026-11-23 | 2026-12-24 | GPL-3.0 |
 | [Kache](entries/coding-agent/kunobi-ninja-kache.md) ⚑ | 1,899 | 102 | 毎日 | 100+ | 2026-12-10 | 2026-12-10 | 2026-12-24 | Apache-2.0 |
@@ -2597,7 +2599,7 @@
 | [VRM Motion Engine](entries/3d-motion/takago-vrm-motion-engine.md) ⚑ | 0 | 0 | 毎日 | 44 | 2026-12-20 | 2026-12-23 | 2026-12-24 | MIT |
 | [realtime-3d-reconstruction](entries/3d-motion/amitkuma-1234-realtime-3d-reconstruction.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-12-17 | 2026-12-23 | 2026-12-24 | MIT |
 
-### エージェント基盤・スキル集（479）
+### エージェント基盤・スキル集（480）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2979,6 +2981,7 @@
 | [OmniAiLab AI 影视导演](entries/agent-framework/tomatoparkdao-omniailab-ai-director.md) ⚑ | 180 | 33 | 月次 | 0 | 2026-10-16 | 2026-12-06 | 2026-12-24 | MIT |
 | [video-to-skill](entries/agent-framework/brenoepics-video-to-skill.md) | 177 | 26 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-24 | MIT |
 | [Grok Bot Templates](entries/agent-framework/cobusgreyling-grok-bot-templates.md) ⚑ | 174 | 35 | 月次 | 0 | 2026-09-24 | 2026-12-19 | 2026-12-24 | MIT |
+| [Lightpanda Skill for LLM Agents](entries/agent-framework/lightpanda-io-agent-skill.md) ⚑ | 170 | 18 | 毎日 | 31 | 2026-12-18 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [BANK OF AI Skills](entries/agent-framework/bofai-skills.md) | 167 | 24 | 週次 | 15 | 2026-11-19 | 2026-11-23 | 2026-12-24 | MIT |
 | [MemKernel](entries/agent-framework/flufy3d-memkernel.md) ⚑ | 167 | 19 | 毎日 | 33 | 2026-12-23 | 2026-12-23 | 2026-12-24 | MIT |
 | [Berkeley Agentic Robotics Toolkit (BART)](entries/agent-framework/berkeleyautomation-berkeley-agentic-robotics-toolkit.md) ⚑ | 164 | 11 | 毎日 | 60 | 2026-12-18 | 2026-12-21 | 2026-12-24 | unknown |
@@ -4564,7 +4567,7 @@
 | [SSE Conductivity Dataset & Pipeline](entries/rag/iwakirito-sse-conductivity-pipeline.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-09 | 2026-12-23 | 2026-12-24 | MIT |
 | [Second Brain Kit](entries/rag/flamingpanda101-second-brain-kit.md) | 0 | 2 | 停滞 | 0 | 2026-10-26 | 2026-11-26 | 2026-12-24 | MIT |
 
-### リンク（素材・アイコン・3D）（76）
+### リンク（素材・アイコン・3D）（77）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4612,6 +4615,7 @@
 | [awesome-free-ai-apis](entries/link-asset/ritonchain-awesome-free-ai-apis.md) ⚑ | 2,013 | 258 | 月次 | 1 | 2026-12-10 | 2026-12-12 | 2026-12-24 | unknown |
 | [PokéAPI Sprites](entries/link-asset/pokeapi-sprites.md) ⚑ | 2,010 | 409 | 週次 | 4 | 2026-11-13 | 2026-11-23 | 2026-12-24 | unknown |
 | [Radix Colors](entries/link-asset/radix-ui-colors.md) ⚑ | 1,771 | 93 | 停滞 | 0 | 2025-12-17 | 2026-12-10 | 2026-12-24 | MIT |
+| [Capso](entries/link-asset/lzhgus-capso.md) ⚑ | 1,641 | 115 | 毎日 | 71 | 2026-12-23 | 2026-12-24 | 2026-12-24 | MIT |
 | [Clipper Templates](entries/link-asset/kepano-clipper-templates.md) ⚑ | 1,622 | 125 | 停滞 | 0 | 2026-03-13 | 2026-12-17 | 2026-12-24 | MIT |
 | [Arc](entries/link-asset/kuratlielia-uiarc.md) ⚑ | 1,560 | 77 | 月次 | 0 | 2026-11-01 | 2026-12-19 | 2026-12-24 | MIT |
 | [Workout Guide](entries/link-asset/bryllim-workout-guide.md) ⚑ | 1,466 | 205 | 停滞 | 0 | 2026-08-26 | 2026-12-20 | 2026-12-24 | MIT |
@@ -8821,6 +8825,7 @@
 - [neo4jev — Graph Navigation Demo (TypeSafe Jev + Neo4j)](entries/agent-framework/jexp-neo4jev.md) — unverified / TypeSafe APIの利用にはTYPESAFE_API_KEYが必要。READMEによると、既定のベクトル埋め込みは決定論的なハッシュ由来のプレースホルダーで、意味的な検索にはならない。
 - [OmniAiLab AI 影视导演](entries/agent-framework/tomatoparkdao-omniailab-ai-director.md) — unverified / READMEの機能説明・対応環境・利用方法は配布者の記述であり、実用性や再現性は独立確認していない。
 - [Grok Bot Templates](entries/agent-framework/cobusgreyling-grok-bot-templates.md) — unverified / README上の手順・機能説明は独立検証していない。投稿にある「146 templates」「$28,700」「700以上がGitHubで稼働」という主張は、READMEの「49 templates」等と一致する根拠を確認できず、掲載対象に含めない。
+- [Lightpanda Skill for LLM Agents](entries/agent-framework/lightpanda-io-agent-skill.md) — unverified / 投稿にあるChrome比の速度・メモリ値、無料利用の条件、GitHubスター数は、この候補リポジトリのREADMEでは確認できません。READMEはLightpandaの性能を「fast」と説明していますが、数値やベンチマーク条件は示していません。
 - [MemKernel](entries/agent-framework/flufy3d-memkernel.md) — unverified / 一次資料で未確認: 技術背景。
 - [Berkeley Agentic Robotics Toolkit (BART)](entries/agent-framework/berkeleyautomation-berkeley-agentic-robotics-toolkit.md) — unverified / READMEはベータ版で、モジュール・文書・インターフェースが変更される可能性があると記載。ライセンスと主要実装言語は取得済み情報では不明。カード積みの成功率・所要時間などはREADME上の報告であり、ここでは独立検証していない。 GitHub APIでライセンスを確認できていません。
 - [DSH Noema](entries/agent-framework/zseven-w-dsh-noema.md) — unverified / 一次資料で未確認: 実行条件。
@@ -10251,6 +10256,7 @@
 - [BAMA: Build Any Mac App](entries/coding-agent/daveebbelaar-bama.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Open Artifacts](entries/coding-agent/openartifactsai-open-artifacts.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [CyberPPT](entries/coding-agent/crazyykhllc-bit-cyberppt.md) — unverified / 一次資料で未確認: 実行条件。
+- [ai-legal-claude](entries/coding-agent/zubair-trabzada-ai-legal-claude.md) — unverified / READMEは「14 commands」とする一方、掲載されたコマンド表は13件です。READMEの「60秒以内」「GDPR/CCPA compliant」などの性能・適合性の主張は独立確認されていません。法的助言の代替ではないとREADME自身が記載しています。 GitHub APIでライセンスを確認できていません。
 - [nanolize](entries/coding-agent/nvlabs-nanolize.md) — unverified / 投稿の23組の比較結果はREADMEにも著者側の集計として掲載されている。コード51.4%減、セッショントークン68.7%減、費用53.2%減は個別の生成性能を保証しない。クリスマスの映画制作Agentシステム公開予定は添付READMEでは確認できない。
 - [Nezha](entries/coding-agent/hanshuaikang-nezha.md) — low-quality, unverified / READMEは未署名パッケージの警告に対し、`xattr -rd com.apple.quarantine /Applications/nezha.app` の実行を案内している。OSの隔離属性を削除する手順だが、リスク説明は記載されていない。 READMEでは未署名のmacOSインストールパッケージに対し、隔離属性を再帰的に削除する手順を案内している。この操作による安全性への影響はREADMEでは説明されていない。
 - [Kache](entries/coding-agent/kunobi-ninja-kache.md) — unverified / キャッシュ対象は適格なコンパイル処理に限られ、再利用には入力・ツールチェーン・ビルド設定の一致が必要。README記載の性能値は特定のベンチマーク条件（Firefox 151、Kache 0.7.0、macOS/APFS）に基づく。
@@ -11196,6 +11202,7 @@
 - [awesome-free-ai-apis](entries/link-asset/ritonchain-awesome-free-ai-apis.md) — unverified / READMEは89プロバイダー、458モデルルート、無料枠の区分・上限や登録条件を記載しているが、これらは作者の集計・確認に基づく説明。各プロバイダーの公式料金/API資料との照合や、API呼び出しによる再確認は未実施。無料枠・モデル提供状況は変更される可能性がある。 GitHub APIでライセンスを確認できていません。
 - [PokéAPI Sprites](entries/link-asset/pokeapi-sprites.md) — unverified / ライセンスはAPI計測値でunknown。利用条件は確認できないため、利用前に確認が必要。 GitHub APIでライセンスを確認できていません。
 - [Radix Colors](entries/link-asset/radix-ui-colors.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [Capso](entries/link-asset/lzhgus-capso.md) — unverified / 投稿の「四種の画面形状」およびApple署名・公証に関する記述は、添付READMEでは確認できない。READMEはmacOS 15.0以降を実行条件としている。
 - [Clipper Templates](entries/link-asset/kepano-clipper-templates.md) — unverified / READMEが案内する公式ドキュメントの導入手順や、各テンプレートの現行サイトでの動作は未確認。対応サイトや抽出内容の網羅性は保証されない。
 - [Arc](entries/link-asset/kuratlielia-uiarc.md) — unverified / README記載の機能・導入情報を整理したもので、個別コンポーネントの実用性や実行結果は独立検証していません。READMEでは一部の紹介項目をArc Proとして別扱いしており、無料リポジトリには含まれません。
 - [Workout Guide](entries/link-asset/bryllim-workout-guide.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
@@ -12631,6 +12638,7 @@
 - [Orbit](entries/other/andymatuschak-orbit.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Stanford Quadruped](entries/other/stanfordroboticsclub-stanfordquadruped.md) — unverified / READMEはPupper v1のサポート終了を明記している。ビルド手順は外部のドキュメントへの案内のみで、この確認では内容を取得していない。
 - [TECHO5](entries/other/huskerminion-techo5.md) — unverified / 投稿にあるウェイクワードエンジンのバックアップ／純正アップデートパッケージからの抽出、Bluetoothによる配網、投稿記載のv1.6.80以降の機能は、確認できたREADME本文では裏付けられません。個々の機器での動作や投稿記載のバージョンは未確認です。
+- [PaperWM.spoon](entries/other/mogenson-paperwm.spoon.md) — unverified / 一次資料で未確認: 技術背景。
 - [ESP32-CAM_MJPEG2SD](entries/other/s60sc-esp32-cam_mjpeg2sd.md) — unverified / READMEに記載された機能・性能・手順は作者の説明です。独立した動作確認や実用上の再現性は未確認です。
 - [TVBox Desktop](entries/other/hgtuj5688-tvbox-desktop.md) — unverified / 公開ソースの稼働状況や再生可能性、記載された動作・自検結果は独立確認していない。配布元や各ソースの継続性も未確認。
 - [HaloTV](entries/other/null9797-halo-tv.md) — unverified / 確認結果（公式READMEとの相違）: 投稿の「無料开源」という包括的な表現に対し、READMEは無料利用を個人・家庭に限定し、HaloTV追加内容の改変・再配布・商用利用・ブランド利用に別条件があると説明している。 個人・家庭での無料利用と未改変公式パッケージの共有はREADMEに記載されています。追加機能の改変・再配布・商用利用・ブランド利用の詳細条件はリンク先の適用範囲とライセンス全文を参照してください。 GitHub APIでライセンスを確認できていません。

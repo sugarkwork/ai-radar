@@ -1,5 +1,5 @@
 {
-  "count": 7041,
+  "count": 7045,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -29629,6 +29629,37 @@
       "fetched_at": "2026-12-19T06:15:28.376447+00:00",
       "path": "entries/agent-framework/cobusgreyling-grok-bot-templates.md",
       "summary": "作者のREADMEによると、Grok Bot向けに49個のテンプレート、10チーム、47スキル、8ルーチンを提供し、プロフィールの雛形やチーム構成を選んで利用できます。Bot Readyスコアやテンプレート検証用CLIも案内されています。"
+    },
+    {
+      "name": "Lightpanda Skill for LLM Agents",
+      "genre": "agent-framework",
+      "url": "https://github.com/lightpanda-io/agent-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるChrome比の速度・メモリ値、無料利用の条件、GitHubスター数は、この候補リポジトリのREADMEでは確認できません。READMEはLightpandaの性能を「fast」と説明していますが、数値やベンチマーク条件は示していません。",
+      "repo": "lightpanda-io/agent-skill",
+      "stars": 170,
+      "forks": 18,
+      "open_issues": 2,
+      "size_kb": 156,
+      "language": "Shell",
+      "created": "2026-02-05",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 31,
+      "commits_90d": 83,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Luckhaybt/status/2135638537743556626"
+      ],
+      "fetched_at": "2026-12-24T01:32:17.995529+00:00",
+      "path": "entries/agent-framework/lightpanda-io-agent-skill.md",
+      "summary": "READMEは、Lightpandaをデータ抽出とWeb自動化向けのヘッドレスブラウザと説明しています。用途別のインターフェースとして、エージェント操作・フォーム入力向けのMCP server、単発抽出向けのCLI fetch、Playwright/Puppeteer向けのCDP server、Selenium等向けの"
     },
     {
       "name": "BANK OF AI Skills",
@@ -66226,6 +66257,37 @@
       "summary": "文書・調査資料・業務データから、証拠表やストーリーライン、ページ構成を作成し、画像ブループリントを経て編集可能なPowerPointを制作するCodex Skillです。READMEは構造・視覚・編集可能性などのQA門禁を説明しています。"
     },
     {
+      "name": "ai-legal-claude",
+      "genre": "coding-agent",
+      "url": "https://github.com/zubair-trabzada/ai-legal-claude",
+      "repo": "zubair-trabzada/ai-legal-claude",
+      "license": "unknown",
+      "stars": 1925,
+      "language": "Python",
+      "created": "2026-03-26",
+      "updated": "2026-03-27",
+      "forks": 417,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 126,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「14 commands」とする一方、掲載されたコマンド表は13件です。READMEの「60秒以内」「GDPR/CCPA compliant」などの性能・適合性の主張は独立確認されていません。法的助言の代替ではないとREADME自身が記載しています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135841373953925205"
+      ],
+      "fetched_at": "2026-12-24T01:26:37.562774+00:00",
+      "path": "entries/coding-agent/zubair-trabzada-ai-legal-claude.md",
+      "summary": "READMEでは、契約レビュー、条項ごとのリスク分析、契約版の比較、平易な英語への言い換え、交渉案や不足保護の提示、NDAなどの文書生成、コンプライアンス確認、PDFレポート作成を提供すると説明しています。契約レビューについては5つの並列エージェントを使うとREADMEに記載されています。これらはREADMEによる機能"
+    },
+    {
       "name": "nanolize",
       "genre": "coding-agent",
       "url": "https://github.com/NVlabs/nanolize",
@@ -97937,6 +97999,37 @@
       "fetched_at": "2026-12-10T09:20:18.997252+00:00",
       "path": "entries/link-asset/radix-ui-colors.md",
       "summary": "READMEはRadix Colorsを「A gorgeous, accessible color system」と説明している。投稿者はライト／ダーク向けの配色パレットを用意できると紹介している。"
+    },
+    {
+      "name": "Capso",
+      "genre": "link-asset",
+      "url": "https://github.com/lzhgus/Capso",
+      "repo": "lzhgus/Capso",
+      "license": "MIT",
+      "stars": 1641,
+      "language": "Swift",
+      "created": "2026-04-10",
+      "updated": "2026-12-23",
+      "forks": 115,
+      "open_issues": 4,
+      "commits_30d": 71,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 20137,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「四種の画面形状」およびApple署名・公証に関する記述は、添付READMEでは確認できない。READMEはmacOS 15.0以降を実行条件としている。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135856725517652343"
+      ],
+      "fetched_at": "2026-12-24T01:23:30.649962+00:00",
+      "path": "entries/link-asset/lzhgus-capso.md",
+      "summary": "公式READMEによると、領域・全画面・ウィンドウ・スクロールキャプチャ、画像への注釈、OCR、翻訳、画面録画とGIF録画に対応する。録画にはカウントダウン、ポーズ／再開操作、システム音声・マイクの収録が記載されている。ウェブカメラ映像は独立トラックとして記録し、録画後に形状などを変更できる。"
     },
     {
       "name": "Clipper Templates",
@@ -146109,6 +146202,37 @@
       "fetched_at": "2026-12-22T07:27:17.972213+00:00",
       "path": "entries/other/huskerminion-techo5.md",
       "summary": "公式READMEによると、EchoなどをAlpine LinuxベースのHome Assistant端末に置き換え、音声衛星、時計・天気・ダッシュボード表示、音楽再生、写真表示、アラームなどに使うプロジェクトです。READMEはHome Assistantのローカル音声パイプライン利用時にインターネット接続がなくても音"
+    },
+    {
+      "name": "PaperWM.spoon",
+      "genre": "other",
+      "url": "https://github.com/mogenson/PaperWM.spoon",
+      "repo": "mogenson/PaperWM.spoon",
+      "license": "MIT",
+      "stars": 1833,
+      "language": "Lua",
+      "created": "2021-12-21",
+      "updated": "2026-10-30",
+      "forks": 89,
+      "open_issues": 22,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 326,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135841374020813299"
+      ],
+      "fetched_at": "2026-12-24T01:25:10.580702+00:00",
+      "path": "entries/other/mogenson-paperwm.spoon.md",
+      "summary": "READMEでは、macOS向けのスクロール式タイル型ウィンドウ管理ツールとして説明されています。ウィンドウのフォーカス移動・並べ替え・サイズ調整、タイル表示への出し入れ、画面やSpaceの切り替えなどを設定したホットキーで操作できます。"
     },
     {
       "name": "ESP32-CAM_MJPEG2SD",
