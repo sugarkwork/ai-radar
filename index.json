@@ -1,5 +1,5 @@
 {
-  "count": 7371,
+  "count": 7379,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11724,6 +11724,37 @@
       "fetched_at": "2026-12-23T22:11:03.446392+00:00",
       "path": "entries/3d-motion/matthewthedude-rallybench.md",
       "summary": "作者によると、WebGPUで湿地の森林を走る1.5 kmのラリーコースを描画する。雨滴とワイパーのGPUシミュレーション、毎秒480ステップの車両物理、走行音の合成、リプレイを備える。"
+    },
+    {
+      "name": "Yan-K Avatar Toolbox",
+      "genre": "3d-motion",
+      "url": "https://github.com/Yan-K/AvatarToolbox",
+      "repo": "Yan-K/AvatarToolbox",
+      "license": "MIT",
+      "stars": 96,
+      "language": "C#",
+      "created": "2024-11-27",
+      "updated": "2026-12-23",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 20455,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135742848054297032"
+      ],
+      "fetched_at": "2026-12-24T07:01:10.437285+00:00",
+      "path": "entries/3d-motion/yan-k-avatartoolbox.md",
+      "summary": "Unityエディター内でVRChatアバターを操作するツール群。Pose EditorはIK/FKによるポーズ編集とアニメーションクリップ保存、Material Converterは各種シェーダー間のマテリアル変換、Physics Converterはボーン物理とConstraintの変換に対応する。Blendshap"
     },
     {
       "name": "Tripo 3D Blender Plugin",
@@ -36198,6 +36229,24 @@
       "path": "articles/2026-12-21-author-addendum-to-gpt-6.3-astra-system-card-gpt-ada.md"
     },
     {
+      "name": "Advancing chip design with OpenAI models",
+      "genre": "article",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AMDの最大14% PPA改善、Jalapeñoの面積削減とシリコン検証、作業期間に関する記述はOpenAI記事での報告。独立した測定資料や検証データはこの記事内では提示されておらず、独立確認は未実施。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2123112621331382733"
+      ],
+      "fetched_at": "2026-12-24T06:53:52.381824+00:00",
+      "path": "articles/2026-11-18-author-advancing-chip-design-with-openai-models.md"
+    },
+    {
       "name": "Advancing science & engineering with Antigravity’s /teamwork",
       "genre": "article",
       "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
@@ -57506,6 +57555,22 @@
       "path": "articles/2026-11-12-author-saas-0-1.md"
     },
     {
+      "name": "中国フィジカルAI、1〜11月の調達額4.5兆円　半数近くが25年以降に創業",
+      "genre": "article",
+      "url": "https://36kr.jp/505289/",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/masahirochaen/status/2135887700616192013"
+      ],
+      "fetched_at": "2026-12-24T06:49:49.500645+00:00",
+      "path": "articles/2026-12-16-author-ai-1-11-4.5-25.md"
+    },
+    {
       "name": "中国移动 RegService：采集内容、检查与停用方法",
       "genre": "article",
       "url": "https://bufanche.com/guides/cmcc-regservice/",
@@ -69428,6 +69493,37 @@
       "last_release_at": "2026-10-26",
       "path": "entries/coding-agent/sentient-agi-evoskill.md",
       "summary": "ベンチマーク上で複数のスキルやプロンプトの変更案を評価し、新しいエージェントプログラムを作成する。READMEではClaude Code、OpenCode、OpenHands、Goose、Codex CLI、Harborへの対応を挙げている。README: https://github.com/sentient-agi"
+    },
+    {
+      "name": "SeeCode",
+      "genre": "coding-agent",
+      "url": "https://github.com/Aryanutkarsh/SeeCode",
+      "repo": "Aryanutkarsh/SeeCode",
+      "stars": 1299,
+      "forks": 106,
+      "open_issues": 2,
+      "size_kb": 22735,
+      "language": "JavaScript",
+      "created": "2026-10-02",
+      "updated": "2026-11-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 62,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123121561360056716"
+      ],
+      "fetched_at": "2026-12-24T07:00:14.124051+00:00",
+      "path": "entries/coding-agent/aryanutkarsh-seecode.md",
+      "summary": "短い仕様から、操作可能なアニメーション図を生成し、単一のHTMLファイルとして利用できます。READMEでは45種類の図に対応すると説明されています。Mermaidのインポート、静的図、SVG・PNG・GIF・MP4への出力にも対応すると記載されています。"
     },
     {
       "name": "WebGPU Three.js TSL Skill",
@@ -105951,6 +106047,24 @@
       "fetched_at": "2026-11-19T22:13:47Z",
       "path": "links/link-inspiration/tetumemo.m-newsletter.com-ai.md",
       "summary": "AI活用に関する記事を週刊で届けるニュースレター。"
+    },
+    {
+      "name": "ヒト型ロボットが新幹線「出張」　席に座って移動　乗車には特別許可",
+      "genre": "link-inspiration",
+      "url": "https://www.asahi.com/articles/ASVDH2V13VDHUQIP023M.html",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文は有料で、確認できた公開部分は概要に限られる。運行上の条件やロボットの操作・技術構成など、詳細は確認できていない。投稿者の補足にある重量制限等は、記事の確認済み情報として扱っていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/masahirochaen/status/2135977797571285068"
+      ],
+      "fetched_at": "2026-12-24T07:02:56.844861+00:00",
+      "path": "articles/2026-12-15-author-bf1429c3.md"
     },
     {
       "name": "投胎模拟器「中国版」",
@@ -163847,6 +163961,37 @@
       "summary": "阅读器支持阅读书源的 JSON、文件、URL、二维码导入，以及书源分组、编辑和调试；支持多书源并发搜索、缓存结果、书架管理、阅读排版、TXT/EPUB 本地阅读、系统朗读与 HTTP TTS 配置、RSS 订阅。README 提到搜索体验会受到网络和书源网站响应影响，复杂 JavaScript、登录、验证码和 WebV"
     },
     {
+      "name": "Remixed Dungeon",
+      "genre": "other",
+      "url": "https://github.com/NYRDS/remixed-dungeon",
+      "repo": "NYRDS/remixed-dungeon",
+      "license": "GPL-3.0",
+      "stars": 305,
+      "language": "Java",
+      "created": "2014-12-21",
+      "updated": "2026-12-23",
+      "forks": 87,
+      "open_issues": 11,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 357126,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123114021297500426"
+      ],
+      "fetched_at": "2026-12-24T06:56:58.285043+00:00",
+      "path": "entries/other/nyrds-remixed-dungeon.md",
+      "summary": "ピクセルグラフィックのローグライクゲームとして紹介されており、READMEは広範なMOD機能を特徴に挙げています。Google PlayとSnap Storeの配布先、および翻訳プロジェクトへのリンクがあります。"
+    },
+    {
       "name": "Rapid Locomotion via Reinforcement Learning",
       "genre": "other",
       "url": "https://github.com/Improbable-AI/rapid-locomotion-rl",
@@ -170823,6 +170968,37 @@
       "summary": "公式READMEによると、Androidスマートフォンのカメラ映像をUSBまたはWi-FiでPCへ送り、ビデオアプリで通常のカメラとして選択できる。READMEは最大4K・最大120 fps（端末が対応する場合）、ロック中の動作、スマートフォンのマイク利用、スマートフォン側への録画、書類映像を補正するDesk mode"
     },
     {
+      "name": "Open City Streets",
+      "genre": "other",
+      "url": "https://github.com/rami-maalouf/open-city-streets",
+      "repo": "rami-maalouf/open-city-streets",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある徒歩探索とスマートフォンをコントローラーとして使う機能は、提供されたREADME本文では確認できない。READMEではソフトウェアと文書をMITライセンスの対象とし、地図・モデルなど第三者素材には別条件があるとしている。",
+      "stars": 18,
+      "forks": 2,
+      "open_issues": 3,
+      "size_kb": 705496,
+      "language": "Rust",
+      "created": "2026-12-12",
+      "updated": "2026-12-24",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133819558657958185"
+      ],
+      "fetched_at": "2026-12-24T06:59:08.460280+00:00",
+      "path": "entries/other/rami-maalouf-open-city-streets.md",
+      "summary": "READMEは、実在都市を舞台に車での走行、レース、飛行ができるオープンソースのブラウザーゲームと説明している。Toronto、New York、Beirut、Dubai、San Francisco、Calgaryを掲載。ソロプレイは各都市で可能で、オンラインで友人と遊べる都市としてToronto版を案内している。"
+    },
+    {
       "name": "ProMatte",
       "genre": "other",
       "url": "https://github.com/scornik/ProMatte",
@@ -172366,6 +172542,37 @@
       "fetched_at": "2026-12-21T03:40:26.920395+00:00",
       "path": "entries/other/gokayfem-qwen-9b-shader.md",
       "summary": "Qwen3.5-9B向けV23 LoRAアダプターで、英語の情景説明からアニメーションするWebGL2フラグメントシェーダーのGLSLを一度の生成で作成します。生成コードは確認・編集でき、付属viewerで実行できます。"
+    },
+    {
+      "name": "SkinReady Lite",
+      "genre": "other",
+      "url": "https://github.com/mendbox/skinready-lite",
+      "repo": "mendbox/skinready-lite",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 11104,
+      "language": "Python",
+      "created": "2026-11-29",
+      "updated": "2026-12-05",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 15,
+      "commits_90d": 15,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133812004536340687"
+      ],
+      "fetched_at": "2026-12-24T07:04:19.366886+00:00",
+      "path": "entries/other/mendbox-skinready-lite.md",
+      "summary": "キャラクターメッシュとアーマチュアを指定してAuto Skinを実行し、頂点にスキンウェイトを設定する。READMEによると、頂点あたり最大4ボーンで、各頂点のウェイト合計は1。複数メッシュにも対応し、身体に近い衣服には下の身体のウェイトを割り当て、ボタン等の小さな部品は一体として動かす。1回の実行で合計15,000頂"
     },
     {
       "name": "Voksa Pixel",
