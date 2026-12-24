@@ -1,5 +1,5 @@
 {
-  "count": 7617,
+  "count": 7621,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -38557,6 +38557,24 @@
       ],
       "fetched_at": "2026-12-24T10:27:40.683866+00:00",
       "path": "articles/2026-11-18-author-automate-anything-with-grok-bot.md"
+    },
+    {
+      "name": "AwsAuthManagerのSAMLログイン後に要求ページへ戻れない問題と修正案",
+      "genre": "article",
+      "url": "https://github.com/apache/airflow/issues/77208",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はパッチと95件の認証マネージャーテスト通過を報告していますが、これは投稿者の申告であり、独立した実測ではありません。issue上ではPRがまだ作成されていないと表示されています。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/samtagon38824/status/2123254288969544011"
+      ],
+      "fetched_at": "2026-12-24T13:56:33.605271+00:00",
+      "path": "articles/2026-11-17-author-awsauthmanager-saml.md"
     },
     {
       "name": "Axion 1.0: Open Agent Foundation Models, Simplified",
@@ -108196,6 +108214,37 @@
       "summary": "READMEはゲーム開発に関連するソフトウェア、素材、学習資料などをまとめたリストと説明している。READMEに掲載された例にはゲームエンジン、音声編集ソフト、素材集、コミュニティがある。個々の項目の現状や利用条件は各リンク先で確認する必要がある。"
     },
     {
+      "name": "顶会论文主图灵感画廊 / FigureForge",
+      "genre": "link-inspiration",
+      "url": "https://github.com/qwdwqfwq/topconf-paper-figure-gallery",
+      "repo": "qwdwqfwq/topconf-paper-figure-gallery",
+      "license": "unknown",
+      "stars": 3218,
+      "language": "Python",
+      "created": "2026-09-17",
+      "updated": "2026-12-21",
+      "forks": 141,
+      "open_issues": 11,
+      "commits_30d": 56,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2356955,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿本文の収録数3,452枚に対しREADMEは5,595枚（FigureForge検索対象は5,705枚）。また投稿本文はFigureForgeがブラウザー内で完結しモデルキーはローカルのみとするが、READMEは意味検索にバックエンドサービス、モデル機能にオンラインAPIが必要とする。投稿本文のSVG出力のみという説明に対しREADMEはpptx、vsdx、svg、draw.ioを列挙する。GitHub APIのlicense値unknownに対しREADMEにはコードMITバッジがある。 投稿本文とREADMEで収録数が異なります（投稿は3,452枚、READMEは5,595枚。FigureForgeの検索対象は5,705枚と記載）。投稿本文はFigureForgeがブラウザー内で完結し、モデルキーがローカルにのみ保存されると説明していますが、READMEは意味検索にバックエンドサービス、論文解析・参考図分析・画像生成にオンラインAPIが必要としています。READMEはエクスポート形式としてpptx、vsdx、svg、draw.ioを挙げています。GitHub APIのライセンス値はunknownですが、READMEにはコードのMITバッジがあります。各食い違いの確定条件は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136060065245454732"
+      ],
+      "fetched_at": "2026-12-24T14:00:43.482917+00:00",
+      "path": "entries/link-inspiration/qwdwqfwq-topconf-paper-figure-gallery.md",
+      "summary": "ICLR、ICML、NeurIPS、CVPR、ACL、AAAIの論文主図を会議・年・採択区分・視覚モードで絞り込み、タイトル・著者・キーワードで検索できます。FigureForgeは論文情報やPDFと参考図を使った主図初稿の作成手順をREADMEに掲載しています。README記載のエクスポート形式はpptx、vsdx、"
+    },
+    {
       "name": "Open UI",
       "genre": "link-inspiration",
       "url": "https://github.com/21ar/open-ui",
@@ -172858,6 +172907,37 @@
       "summary": "C++23とVulkan 1.4を使うネイティブのアイソメトリック世界描画エンジン。READMEによると、植物・岩・土壌はレシピから生成し、配置は数式で決める。Cヘッダー経由でエンジンとワールドを作成し、地形チャンクを表示してフレームを要求できる。作者はRTX 5080での性能値も報告しているが、独立検証はされていない"
     },
     {
+      "name": "cf-node-launcher",
+      "genre": "other",
+      "url": "https://github.com/0xkaka/cf-node-launcher",
+      "repo": "0xkaka/cf-node-launcher",
+      "license": "MIT",
+      "stars": 91,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-24",
+      "forks": 22,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 392,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者はCloudflareの専用アカウント利用を強く推奨している。READMEによると、公開ProxyIPは共有で随時入れ替わり、Cloudflare経由のサイトにのみ適用される。実機での動作や作者の性能・検出精度に関する主張は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2135967958375559417"
+      ],
+      "fetched_at": "2026-12-24T13:59:51.723608+00:00",
+      "path": "entries/other/0xkaka-cf-node-launcher.md",
+      "summary": "READMEでは、Cloudflare Pages EdgeTunnelのデプロイ、公開ProxyIPの取得と検証、Cloudflare優先入口のTCP・TLS測定、Clash・sing-box・小火箭など向けの設定出力を案内している。SOCKS5またはHTTP CONNECTの出站プロキシ設定と、Workers KV"
+    },
+    {
       "name": "Fosfora",
       "genre": "other",
       "url": "https://github.com/kevinraymond/fosfora",
@@ -175423,6 +175503,35 @@
       "fetched_at": "2026-11-28T23:39:06.586401+00:00",
       "path": "entries/other/norvancc-pixelfx-godot.md",
       "summary": "Godot上でGDScriptによりピクセルエフェクトを生成し、PixelFXPlayer2Dで再生・一時停止・再開・シーク（解析型エフェクト）などを扱える。プリセット、パラメーター上書き、エディター内プレビュー、任意のキャッシュや事前生成にも対応するとREADMEに記載。CPUでピクセルを生成してテクスチャをGodo"
+    },
+    {
+      "name": "citygen",
+      "genre": "other",
+      "url": "https://github.com/hxtnv/citygen",
+      "repo": "hxtnv/citygen",
+      "license": "MIT",
+      "stars": 30,
+      "language": "TypeScript",
+      "created": "2026-11-25",
+      "updated": "2026-11-29",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 1975,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133736506338455923"
+      ],
+      "fetched_at": "2026-12-24T13:54:55.842614+00:00",
+      "path": "entries/other/hxtnv-citygen.md",
+      "summary": "シード値と設定から、街路網、交差点、区画、歩道、車線・横断歩道などの道路標示、建物、木を含む街のレイアウトを生成する。既定の建物はプロシージャルなボックスで、独自モデルへの置き換えにも対応するとREADMEに記載。コアは道路中心線や区画、建物位置などのデータを返し、three.js以外の描画やUnity・Blender"
     },
     {
       "name": "FigSmith",

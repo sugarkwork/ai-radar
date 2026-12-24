@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 7617 件 — リポジトリ 5105, リンク集 217, モデル 509, 記事 1769, プロンプト 17 / ⚑ 要確認 6532 件
+収録 7621 件 — リポジトリ 5108, リンク集 217, モデル 509, 記事 1770, プロンプト 17 / ⚑ 要確認 6535 件
 
-## リポジトリ（5105）
+## リポジトリ（5108）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1554）
+### その他（1556）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1342,6 +1342,7 @@
 | [Resetwatch](entries/other/adolanium-hermes-resetwatch.md) | 94 | 25 | 週次 | 14 | 2026-12-16 | 2026-12-22 | 2026-12-24 | MIT |
 | [Source of Mana](entries/other/sourceofmana-sourceofmana.md) ⚑ | 94 | 36 | 週次 | 18 | 2026-12-13 | 2026-12-24 | 2026-12-24 | unknown |
 | [iso-native](entries/other/samg-coder-iso-native.md) ⚑ | 94 | 11 | 毎日 | 43 | 2026-12-17 | 2026-12-21 | 2026-12-24 | MIT |
+| [cf-node-launcher](entries/other/0xkaka-cf-node-launcher.md) ⚑ | 91 | 22 | 週次 | 11 | 2026-12-24 | 2026-12-24 | 2026-12-24 | MIT |
 | [Fosfora](entries/other/kevinraymond-fosfora.md) ⚑ | 90 | 7 | 週次 | 16 | 2026-11-19 | 2026-11-28 | 2026-12-24 | Apache-2.0 |
 | [morphin](entries/other/javierbyte-morphin.md) ⚑ | 89 | 10 | 停滞 | 0 | 2026-10-30 | 2026-12-07 | 2026-12-24 | BSD-3-Clause |
 | [Godot RPG Creator](entries/other/newold3-godot-rpg-creator.md) ⚑ | 87 | 11 | 停滞 | 0 | 2026-10-24 | 2026-11-30 | 2026-12-24 | MIT |
@@ -1425,6 +1426,7 @@
 | [DRAW](entries/other/grymmjack-draw.md) ⚑ | 30 | 3 | 毎日 | 100+ | 2026-12-19 | 2026-12-19 | 2026-12-24 | MIT |
 | [DSH Harbor](entries/other/zseven-w-dsh-harbor.md) ⚑ | 30 | 1 | 毎日 | 60 | 2026-11-22 | 2026-11-22 | 2026-12-24 | MIT |
 | [PixelFX for Godot](entries/other/norvancc-pixelfx-godot.md) ⚑ | 30 | 4 | 毎日 | 36 | 2026-11-10 | 2026-11-28 | 2026-12-24 | MIT |
+| [citygen](entries/other/hxtnv-citygen.md) | 30 | 3 | 週次 | 7 | 2026-11-29 | 2026-12-24 | 2026-12-24 | MIT |
 | [FigSmith](entries/other/jameshyojaelee-figsmith.md) ⚑ | 29 | 5 | 毎日 | 26 | 2026-12-21 | 2026-12-22 | 2026-12-24 | MIT |
 | [HairFlow NPR](entries/other/silkkk0812-ops-hairflow-npr.md) ⚑ | 28 | 3 | 週次 | 4 | 2026-12-16 | 2026-12-24 | 2026-12-24 | GPL-3.0 |
 | [Learning by Prediction](entries/other/jsmy-cth-predictive-representations.md) ⚑ | 28 | 1 | 月次 | 2 | 2026-12-22 | 2026-12-22 | 2026-12-24 | unknown |
@@ -5088,7 +5090,7 @@
 | [Free pixel UI for Godot 4 and RPG Maker MZ/MV](entries/link-asset/dlate-1201-free-pixel-ui-godot-rpgmaker.md) ⚑ | 9 | 0 | 毎日 | 51 | 2026-12-19 | 2026-12-21 | 2026-12-24 | unknown |
 | [Awesome Grok Bot](entries/link-asset/dimpurr-awesome-grok-bot-zeropoint.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-10-06 | 2026-12-22 | 2026-12-24 | unknown |
 
-### リンク（作例・インスピレーション）（42）
+### リンク（作例・インスピレーション）（43）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5109,6 +5111,7 @@
 | [The Book of Shaders](entries/link-inspiration/patriciogonzalezvivo-thebookofshaders.md) ⚑ | 7,098 | 763 | 停滞 | 0 | 2026-02-28 | 2026-12-10 | 2026-12-24 | unknown |
 | [Awesome English](entries/link-inspiration/yvoronoy-awesome-english.md) ⚑ | 4,899 | 507 | 月次 | 0 | 2026-11-10 | 2026-11-23 | 2026-12-24 | CC0-1.0 |
 | [Awesome Gamedev](entries/link-inspiration/calinou-awesome-gamedev.md) ⚑ | 3,275 | 261 | 停滞 | 0 | 2026-08-25 | 2026-12-16 | 2026-12-24 | CC-BY-SA-4.0 |
+| [顶会论文主图灵感画廊 / FigureForge](entries/link-inspiration/qwdwqfwq-topconf-paper-figure-gallery.md) ⚑ | 3,218 | 141 | 毎日 | 56 | 2026-12-21 | 2026-12-24 | 2026-12-24 | unknown |
 | [Open UI](entries/link-inspiration/21ar-open-ui.md) ⚑ | 2,723 | 308 | 週次 | 6 | 2026-12-22 | 2026-12-23 | 2026-12-24 | unknown |
 | [awesome-jev](entries/link-inspiration/yibie-awesome-jev.md) ⚑ | 2,702 | 402 | 毎日 | 21 | 2026-12-09 | 2026-12-23 | 2026-12-24 | unknown |
 | [Awesome Fable 5.2](entries/link-inspiration/fengyiqicoder-awesome-fable-5.2.md) ⚑ | 2,566 | 160 | 毎日 | 51 | 2026-12-12 | 2026-12-15 | 2026-12-24 | CC0-1.0 |
@@ -6812,9 +6815,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1769）
+## 記事（1770）
 
-### 記事（1501）
+### 記事（1502）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -6980,6 +6983,7 @@
 - **[AudioLDM 2: Learning Holistic Audio Generation with Self-supervised Pretraining](articles/2023-08-10-author-audioldm-2-learning-holistic-audio-generation-with-self-supervised-pretraining.md)** ⚑
 - **[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](articles/2026-12-18-author-aurorua-training-vlms-into-open-source-robot-use-agents-with-reflective-fine-tun.md)** ⚑
 - **[Automate Anything with Grok Bot](articles/2026-11-18-author-automate-anything-with-grok-bot.md)** ⚑
+- **[AwsAuthManagerのSAMLログイン後に要求ページへ戻れない問題と修正案](articles/2026-11-17-author-awsauthmanager-saml.md)** ⚑
 - **[Axion 1.0: Open Agent Foundation Models, Simplified](articles/2026-11-02-author-axion-1.0-open-agent-foundation-models-simplified.md)** ⚑
 - **[BEP 10: Extension Protocol](articles/2008-01-31-author-bep-10-extension-protocol.md)** ⚑
 - **[BEP 29: uTorrent Transport Protocol](articles/2009-06-22-author-bep-29-utorrent-transport-protocol.md)** ⚑
@@ -9749,6 +9753,7 @@
 - [AudioLDM 2: Learning Holistic Audio Generation with Self-supervised Pretraining](articles/2023-08-10-author-audioldm-2-learning-holistic-audio-generation-with-self-supervised-pretraining.md) — unverified / 投稿はcvsspの重みのライセンスをCC BY-NC-ND 4.0と述べているが、確認したHugging Faceのcvssp/audioldm2モデルカードはCC BY-NC-SA 4.0と表示。投稿記載のライセンスと不一致のため、利用前に対象checkpointの現行条件を確認すること。
 - [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](articles/2026-12-18-author-aurorua-training-vlms-into-open-source-robot-use-agents-with-reflective-fine-tun.md) — unverified / 手順の実用性・再現性は独立に確認されていない。論文の記述に基づく内容であり、性能値や実機結果も著者らの報告である。
 - [Automate Anything with Grok Bot](articles/2026-11-18-author-automate-anything-with-grok-bot.md) — unverified / Xの原記事URLは今回の取得環境では直接開けなかった。著者名義の記事アーカイブで本文と公開日を照合したが、各手順の実用性や再現性は独立検証していない。Grok Botの機能・効果に関する記述は著者の説明として扱う。
+- [AwsAuthManagerのSAMLログイン後に要求ページへ戻れない問題と修正案](articles/2026-11-17-author-awsauthmanager-saml.md) — unverified / 投稿者はパッチと95件の認証マネージャーテスト通過を報告していますが、これは投稿者の申告であり、独立した実測ではありません。issue上ではPRがまだ作成されていないと表示されています。
 - [Axion 1.0: Open Agent Foundation Models, Simplified](articles/2026-11-02-author-axion-1.0-open-agent-foundation-models-simplified.md) — unverified / ベンチマークでの性能に関する記述は著者らの報告であり、この確認では独立に検証していない。
 - [BEP 10: Extension Protocol](articles/2008-01-31-author-bep-10-extension-protocol.md) — unverified / 規格本文を根拠にした未検証の手順です。個別クライアントでの実用性や再現性は確認していません。
 - [BEP 29: uTorrent Transport Protocol](articles/2009-06-22-author-bep-29-utorrent-transport-protocol.md) — unverified / unverified。仕様文書の説明と公開情報を確認したもので、現在のクライアントでの挙動や実用上の効果、再現性は独立に確認していない。
@@ -12176,6 +12181,7 @@
 - [The Book of Shaders](entries/link-inspiration/patriciogonzalezvivo-thebookofshaders.md) — unverified / READMEの記載に基づく紹介。LICENSE欄は「All rights reserved」と記載されており、再利用条件の詳細は不明。 GitHub APIでライセンスを確認できていません。
 - [Awesome English](entries/link-inspiration/yvoronoy-awesome-english.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Awesome Gamedev](entries/link-inspiration/calinou-awesome-gamedev.md) — unverified / 投稿者はClaude Code向けスキル、Unity/Godot/Blender MCP、Phaser、three.js、ComfyUI、TRELLIS.2などが並ぶと述べているが、提供されたREADME抜粋では該当項目を照合できない。リスト全体の内容、各リンクの現在の状態および各項目の利用条件はこの確認では不明。
+- [顶会论文主图灵感画廊 / FigureForge](entries/link-inspiration/qwdwqfwq-topconf-paper-figure-gallery.md) — unverified / 確認結果（公式READMEとの相違）: 投稿本文の収録数3,452枚に対しREADMEは5,595枚（FigureForge検索対象は5,705枚）。また投稿本文はFigureForgeがブラウザー内で完結しモデルキーはローカルのみとするが、READMEは意味検索にバックエンドサービス、モデル機能にオンラインAPIが必要とする。投稿本文のSVG出力のみという説明に対しREADMEはpptx、vsdx、svg、draw.ioを列挙する。GitHub APIのlicense値unknownに対しREADMEにはコードMITバッジがある。 投稿本文とREADMEで収録数が異なります（投稿は3,452枚、READMEは5,595枚。FigureForgeの検索対象は5,705枚と記載）。投稿本文はFigureForgeがブラウザー内で完結し、モデルキーがローカルにのみ保存されると説明していますが、READMEは意味検索にバックエンドサービス、論文解析・参考図分析・画像生成にオンラインAPIが必要としています。READMEはエクスポート形式としてpptx、vsdx、svg、draw.ioを挙げています。GitHub APIのライセンス値はunknownですが、READMEにはコードのMITバッジがあります。各食い違いの確定条件は未確認です。 GitHub APIでライセンスを確認できていません。
 - [Open UI](entries/link-inspiration/21ar-open-ui.md) — unverified / READMEからはライセンス条件を確認できず、APIメタデータでもライセンスはunknown。記録、画像、ブランド素材などの再利用条件は不明。 GitHub APIでライセンスを確認できていません。
 - [awesome-jev](entries/link-inspiration/yibie-awesome-jev.md) — unverified / unverified。掲載先の動作・性能・安全性・ライセンス適合性は独立確認されていない。実用性と再現性は利用者による確認が必要。 GitHub APIでライセンスを確認できていません。
 - [Awesome Fable 5.2](entries/link-inspiration/fengyiqicoder-awesome-fable-5.2.md) — unverified / 309件の公開作品、179件の動画デモ、リンク確認日などの件数・状態はREADME記載の管理者による説明。個々のリンクの現在の稼働状況は独立確認していない。
@@ -14103,6 +14109,7 @@
 - [PyTopo3D](entries/other/jihoonkim888-pytopo3d.md) — unverified / 一次資料で未確認: 依存関係。
 - [Source of Mana](entries/other/sourceofmana-sourceofmana.md) — unverified / 開発初期段階。READMEはコードをMIT、アートとデザインをCC BY-SA 4.0と記載し、個別素材の詳細はLICENSE.mdを参照としているが、個別素材の条件は今回の資料では確認できない。 GitHub APIでライセンスを確認できていません。
 - [iso-native](entries/other/samg-coder-iso-native.md) — unverified / README記載のGeForce RTX 5080での性能値（1920×1080時のフレーム時間1.2 msなど）は作者の報告で、独立した実測・再現性は未確認。
+- [cf-node-launcher](entries/other/0xkaka-cf-node-launcher.md) — unverified / 作者はCloudflareの専用アカウント利用を強く推奨している。READMEによると、公開ProxyIPは共有で随時入れ替わり、Cloudflare経由のサイトにのみ適用される。実機での動作や作者の性能・検出精度に関する主張は独立検証していない。
 - [Fosfora](entries/other/kevinraymond-fosfora.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [morphin](entries/other/javierbyte-morphin.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Godot RPG Creator](entries/other/newold3-godot-rpg-creator.md) — unverified / 作者は現状をAlphaと説明し、現時点では本格的なRPG制作には使えず、プロジェクト開始も安全ではないとしています。READMEの対象バージョンはGodot 4.6以降です。
