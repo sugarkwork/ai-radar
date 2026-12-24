@@ -1,5 +1,5 @@
 {
-  "count": 7954,
+  "count": 7967,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8261,6 +8261,37 @@
       "fetched_at": "2026-11-30T00:18:44.590421+00:00",
       "path": "entries/3d-motion/anteloc-ldraw-nova.md",
       "summary": "自然言語の指示を受けたエージェントが、構築ガイドや作例を参照し、JSONプランと既存のツールを使ってLDraw形式のLEGOモデルを作成する。レンダリング画像を確認して配置や見た目を反復調整し、LDrawのMPDモデル、各段階の時間情報、X線ボードや複数視点の画像を出力する。追加形式のエクスポートや動画は要求時のみ作成"
+    },
+    {
+      "name": "blueprint",
+      "genre": "3d-motion",
+      "url": "https://github.com/Nyxera0x/blueprint",
+      "repo": "Nyxera0x/blueprint",
+      "license": "MIT",
+      "stars": 561,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-11-24",
+      "forks": 74,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 23986,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・作例・動作条件は作者の説明に基づくもので、独立した実機検証は未実施。投稿の「Opus 5.6」や「19 free skills」という主張は、このREADMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2136159544203939858"
+      ],
+      "fetched_at": "2026-12-24T21:32:00.394537+00:00",
+      "path": "entries/3d-motion/nyxera0x-blueprint.md",
+      "summary": "Claude Code skillとして、手描きスケッチ、販売資料の間取り図、または参考画像から、部屋・壁・開口部などを寸法化してBlenderスクリプトを作成するとREADMEは説明している。各部材を個別オブジェクトとして作り、参照画像とレンダーを見比べて修正する手順、入力上で部材が組み上がる映像や室内ウォークスルー"
     },
     {
       "name": "MVDream-threestudio",
@@ -54840,6 +54871,24 @@
       "path": "articles/2026-11-22-author-recursive-self-editing-llms-program-their-own-weight-edits-for-self-improvement.md"
     },
     {
+      "name": "Red'sMiniMaxOutpaint：MiniMax H3で動画の枠を広げるComfyUIノード",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/redsminimaxoutpaint",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の記載では、ノードの導入と生成は未実施で、短いクリップでの品質も作者未確認。実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/VFXDESK/status/2133729186988839329"
+      ],
+      "fetched_at": "2026-12-24T21:29:05.122022+00:00",
+      "path": "articles/2026-12-14-author-red-sminimaxoutpaint-minimax-h3-comfyui.md"
+    },
+    {
       "name": "Redesigning source control at Anthropic",
       "genre": "article",
       "url": "https://www.anthropic.com/research/redesigning-source-control",
@@ -74213,6 +74262,37 @@
       "summary": "READMEによると、Claude向けスキルとして、スクロールに連動するWebページ制作を支援する。12個のビルド例、スクロールパターンのコード、スタイル資料、Playwrightによるチェック用スクリプトを同梱すると説明している。Claudeにコードの代わりに他のAIビルダー向けプロンプトを作らせる使い方も記載されて"
     },
     {
+      "name": "Design Motion Principles",
+      "genre": "coding-agent",
+      "url": "https://github.com/kylezantos/design-motion-principles",
+      "repo": "kylezantos/design-motion-principles",
+      "license": "MIT",
+      "stars": 1781,
+      "language": "HTML",
+      "created": "2026-01-14",
+      "updated": "2026-05-30",
+      "forks": 146,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 286,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2136159544203939858"
+      ],
+      "fetched_at": "2026-12-24T21:33:58.250631+00:00",
+      "path": "entries/coding-agent/kylezantos-design-motion-principles.md",
+      "summary": "インタラクティブなUI部品をモーション付きで作成する「Create」と、既存のモーション設計を監査する「Audit」の2モードを提供する。READMEによると、CreateはReact、Framer Motion、CSS、HTMLでの生成に対応し、Auditはアニメーション不足や一般的な品質上の問題を調べ、HTMLレポ"
+    },
+    {
       "name": "deja-vu",
       "genre": "coding-agent",
       "url": "https://github.com/vshulcz/deja-vu",
@@ -74335,6 +74415,37 @@
       "fetched_at": "2026-12-23T19:34:00.649696+00:00",
       "path": "entries/coding-agent/pyckamil-skyfall.md",
       "summary": "macOSのメニューバーからテキストまたは音声で依頼し、画面を読み取って操作を計画するコンピューター操作エージェントです。操作前に確認を求め、画面を再確認しながら次の手順を計画するとREADMEは説明しています。推論は端末内で実行し、ホスト型モデルAPIを使わない設計とされています。"
+    },
+    {
+      "name": "ghost-editor",
+      "genre": "coding-agent",
+      "url": "https://github.com/kurbaitaev/ghost-editor",
+      "repo": "kurbaitaev/ghost-editor",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-09-24",
+      "updated": "2026-12-21",
+      "forks": 273,
+      "open_issues": 9,
+      "commit_cadence": "weekly",
+      "size_kb": 47666,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は19個のスキルがショット作成、キャラクター造形、セット構築、アニメーション等を行うと述べる。一方、対象リポジトリREADMEは話者動画をリールへ編集する機能を説明し、投稿記載のアニメーション制作機能を確認できない。 元投稿は19個のスキルで脚本からキャラクター造形・アニメーションまで行うと説明していますが、対象リポジトリのREADMEは、話者の動画を縦型リールに編集するスキルとして説明しています。元投稿のアニメーション機能はこのリポジトリのREADMEでは確認できません。README記載の機能・性能は独立検証していません。",
+      "stars": 1566,
+      "commits_30d": 10,
+      "commits_90d": 19,
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2136159544203939858"
+      ],
+      "fetched_at": "2026-12-24T21:34:32.398600+00:00",
+      "path": "entries/coding-agent/kurbaitaev-ghost-editor.md",
+      "summary": "READMEによると、スマートフォンで撮影した話者動画を1080×1920のリールに編集し、単語単位のタイミング付き字幕やモーショングラフィックスを加えます。README記載のスタイルは21種類です。"
     },
     {
       "name": "pi-gui",
@@ -83432,6 +83543,37 @@
       "fetched_at": "2026-11-30T01:35:54.843460+00:00",
       "path": "entries/coding-agent/jasontitus-loopedqwen.md",
       "summary": "READMEによると、Qwen3.8-27Bに内部ループ推論を加え、MLX-ServeまたはvLLMで提供する実装です。Claude Code、Cursor、Clineなどから接続する手順も記載されています。"
+    },
+    {
+      "name": "Character Factory — Claude Code skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/luccacerfz/character-factory-skills",
+      "repo": "luccacerfz/character-factory-skills",
+      "license": "MIT",
+      "stars": 60,
+      "language": "Python",
+      "created": "2026-11-14",
+      "updated": "2026-12-05",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 15,
+      "size_kb": 327,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2136159544203939858"
+      ],
+      "fetched_at": "2026-12-24T21:30:26.934015+00:00",
+      "path": "entries/coding-agent/luccacerfz-character-factory-skills.md",
+      "summary": "READMEによると、7つのClaude Codeスキルで、キャラクターの1ページブリーフから、デザイン、Blenderでのリギングとクリップ制作、レビュー、FBX出力、Unityへのインポートまでを扱います。複数キャラクターのゲーム内ラウンド構成も対象です。各段階に、ポーズ時のメッシュ伸び、床との貫通、ループ誤差、F"
     },
     {
       "name": "Terrarium",
@@ -105474,6 +105616,37 @@
       "summary": "ComfyUIでKrea 2 Identity Editを使う際、画像全体で初期ステップを実行し、モデルの予測と元画像の差から編集領域を検出して、その領域のクロップ上で残りのステップを実行するノードです。作者の説明では、クロップを元画像へ貼り戻し、編集領域外は元画像のまま保つ設計です。領域が検出されない場合や、領域が設"
     },
     {
+      "name": "Panova 1.0",
+      "genre": "image-gen",
+      "url": "https://github.com/fyting/Panova",
+      "repo": "fyting/Panova",
+      "license": "MIT",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-20",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 26144,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2133730716378611873"
+      ],
+      "fetched_at": "2026-12-24T21:28:24.928674+00:00",
+      "path": "entries/image-gen/fyting-panova.md",
+      "summary": "公式READMEは、FLUX.2-klein-base-9Bを基盤とする360°パノラマ生成、8-step生成、パノラマのinpainting・outpainting、高解像度detail enhancementを記載している。推論用コードとPanobenchのプロンプトセットを公開。学習コードとPanobenchの評"
+    },
+    {
       "name": "pixel-cat",
       "genre": "image-gen",
       "url": "https://github.com/pyros-projects/pixel-cat",
@@ -115202,6 +115375,37 @@
       "fetched_at": "2026-12-24T16:45:05.349010+00:00",
       "path": "entries/link-service/dev-armaan-satellites.md",
       "summary": "地点を指定し、過去7日間に上空を通過した衛星と公開画像を確認できます。衛星の通過を再生し、1980年代以降の画像によるタイムラプスを動画として保存できるとREADMEに記載されています。"
+    },
+    {
+      "name": "cf-workers-nav",
+      "genre": "link-service",
+      "url": "https://github.com/lineagett/cf-workers-nav",
+      "repo": "lineagett/cf-workers-nav",
+      "license": "unknown",
+      "stars": 417,
+      "language": "JavaScript",
+      "created": "2025-05-25",
+      "updated": "2026-12-19",
+      "forks": 212,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 668,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンスの記載を確認できず、利用・再配布条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123308039293788169"
+      ],
+      "fetched_at": "2026-12-24T21:34:22.126986+00:00",
+      "path": "entries/link-service/lineagett-cf-workers-nav.md",
+      "summary": "Cloudflare Workers上で動作する個人用ナビゲーションページ。リンクの追加・編集・削除、Chrome／EdgeのHTMLブックマーク取り込み、JSONのインポート・エクスポートと自動バックアップに対応するとREADMEに記載。アイコン取得、ドラッグ並べ替え、ログイン後のみ表示するプライベートリンク、検索、"
     },
     {
       "name": "K7",
@@ -177855,6 +178059,37 @@
       "summary": "3Dラリーゲーム。内蔵トラックエディターでトラックを作成・変更し、保存後にゲーム内でテストできる。READMEは3.3の内容として232トラック、40のsceneries、33車両を記載。マルチプレイと画面分割は最大6人で、公式サーバーはない。"
     },
     {
+      "name": "Print Farm Manager",
+      "genre": "other",
+      "url": "https://github.com/joeltelling/print-farm-manager",
+      "repo": "joeltelling/print-farm-manager",
+      "license": "MIT",
+      "stars": 237,
+      "language": "JavaScript",
+      "created": "2026-03-30",
+      "updated": "2026-12-24",
+      "forks": 83,
+      "open_issues": 63,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 1307,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "組み込み認証はなく、READMEは信頼できるローカルネットワーク内での利用を指定している。インターネットに公開すると、到達可能なクライアントにプリンターAPIキーが配信されると記載。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2133699252790689813"
+      ],
+      "fetched_at": "2026-12-24T21:25:47.126012+00:00",
+      "path": "entries/other/joeltelling-print-farm-manager.md",
+      "summary": "複数ブランドの3Dプリンターをまとめて管理するセルフホスト型Webアプリ。READMEでは、プリンターの状態・進捗・残り時間の表示、プロジェクトとパーツに登録したG-codeのアイドル機への自動割り当て、印刷完了後に次のジョブを送る前の作業者確認、CSVによる一括登録、TV向けダッシュボード、設定とジョブ履歴のバックア"
+    },
+    {
       "name": "Parametric Topdown Pixel Architecture",
       "genre": "other",
       "url": "https://github.com/Zengkailin/parametric-topdown-pixel-architecture",
@@ -179392,6 +179627,37 @@
       "fetched_at": "2026-12-21T00:28:04.373263+00:00",
       "path": "entries/other/kevinliss-apeadmin.md",
       "summary": "FastAPI＋Vue 3の管理基盤。READMEによると、ユーザー・役割・メニュー・部門の管理、RBAC、操作ログを提供する。MCPのStreamable HTTPと旧SSEをサポートし、権限に応じたツール表示と呼び出し監査を行う。業務機能はプラグインとして追加できる。"
+    },
+    {
+      "name": "InstantGS",
+      "genre": "other",
+      "url": "https://github.com/jonggul2/InstantGS",
+      "repo": "jonggul2/InstantGS",
+      "stars": 136,
+      "forks": 12,
+      "open_issues": 1,
+      "size_kb": 3020,
+      "language": "C++",
+      "created": "2026-11-25",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/unclear_obscura/status/2136082532777296227"
+      ],
+      "fetched_at": "2026-12-24T21:27:09.344991+00:00",
+      "path": "entries/other/jonggul2-instantgs.md",
+      "summary": "3D Gaussian Splattingでシーンを学習し、評価・レンダリングする。学習済みシーンを対話型Vulkanビューアで表示できる。READMEはRTX 5090でのベンチマーク結果を掲載している。"
     },
     {
       "repo": "christianmat/jev-pokemon",
@@ -210218,6 +210484,37 @@
       "summary": "公式READMEでは、色付きキーフレーム画像と選択したフレームのスケッチを入力し、動画を生成するツールとして説明されています。黒いブラシ領域をモーションマスクとして指定できるとも記載されています。これはREADMEの機能説明で、出力品質や効果は独立検証していません。"
     },
     {
+      "name": "Take One",
+      "genre": "video-gen",
+      "url": "https://github.com/talsiach/take-one",
+      "repo": "talsiach/take-one",
+      "license": "MIT",
+      "stars": 584,
+      "language": "HTML",
+      "created": "2026-10-13",
+      "updated": "2026-12-12",
+      "forks": 81,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 24,
+      "size_kb": 7085,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の制作機能・品質評価・実績は作者による説明で、独立した動作確認ではない。一部の画像・動画・音声機能は外部サービスとアカウント、利用クレジットに依存する。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2136159544203939858"
+      ],
+      "fetched_at": "2026-12-24T21:29:48.390900+00:00",
+      "path": "entries/video-gen/talsiach-take-one.md",
+      "summary": "READMEによると、Claude Codeから短い指示を受け、企画、台本、絵コンテ、映像、音声、編集を含む短編動画の制作を進めるスキル。コードのみでの制作に加え、利用者が承認した場合に画像・動画モデルや音声サービスを使う選択肢がある。作者はMP4出力やレビュー工程などを説明しているが、これらはREADME上の説明であ"
+    },
+    {
       "name": "Vidu S3",
       "genre": "video-gen",
       "url": "https://github.com/shengshu-ai/Vidu-S3",
@@ -211269,6 +211566,37 @@
       "fetched_at": "2026-11-10T11:18:09Z",
       "path": "entries/video-gen/wj-sidiss-otopilot.md",
       "summary": "台本に沿って素材を探し、音声と字幕を組み合わせてMP4、SRT、JPGサムネイル、YouTube用の投稿資料を生成する。YouTubeへの投稿は手動。"
+    },
+    {
+      "name": "Remotion Superpowers",
+      "genre": "video-gen",
+      "url": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は19個の無料skillsやBlender Skillsを含む制作一式として紹介しているが、このリポジトリのREADMEは15 skillsと記載し、Remotion向け動画制作を説明している。Blender用skillsや3Dキャラクター制作機能はREADMEに記載されていない。 READMEでは15 skillsと記載。Remotion向け動画制作ツールであり、Blender用スキルや3D制作機能はREADMEで確認できない。任意の外部APIキーが必要で、利用料金や各サービスの条件はREADME本文だけでは確定できない。READMEの機能説明は作者の記載で、独立した実機検証ではない。",
+      "repo": "DojoCodingLabs/remotion-superpowers",
+      "stars": 229,
+      "forks": 44,
+      "open_issues": 4,
+      "size_kb": 431,
+      "language": "Shell",
+      "created": "2026-02-09",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 11,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2136159544203939858"
+      ],
+      "fetched_at": "2026-12-24T21:34:36.667651+00:00",
+      "path": "entries/video-gen/dojocodinglabs-remotion-superpowers.md",
+      "summary": "READMEによると、Remotion上の動画制作をコーディングエージェントから支援する。音声合成、音楽・効果音、ストック映像・写真、AI画像・動画クリップ、映像解析、字幕、トランジション、生成動画のAIレビューを組み合わせる。作者は「One prompt in, a finished MP4 out」と説明しているが"
     },
     {
       "repo": "veda-sparse/Veda-on-ComfyUI",
@@ -214281,6 +214609,37 @@
       "summary": "公式READMEによると、DirectCutはAI制作と4K60動画編集をまとめたデスクトップアプリで、Start、Assets、Compose、Produce、Edit、Deliverの6段階を備える。編集用プロジェクトとAI制作データを単一の.dcut v2ファイルに格納し、.roomおよび旧.dst​​udio形"
     },
     {
+      "name": "PanDWM: Panoramic 4D Driving World Models",
+      "genre": "video-gen",
+      "url": "https://github.com/AIGeeksGroup/PanDWM",
+      "repo": "AIGeeksGroup/PanDWM",
+      "license": "MIT",
+      "stars": 18,
+      "language": "Python",
+      "created": "2026-07-19",
+      "updated": "2026-11-29",
+      "forks": 0,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 29,
+      "size_kb": 482364,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは論文結果を再現したコードと説明しているが、記載された速度・品質は著者の評価報告であり、独立実測ではない。実行にはnuScenes等のデータ、複数のチェックポイント、指定環境、SLURM向け設定が必要。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123317855278002553"
+      ],
+      "fetched_at": "2026-12-24T21:27:19.246858+00:00",
+      "path": "entries/video-gen/aigeeksgroup-pandwm.md",
+      "summary": "6台のピンホールカメラ映像を、重なりを持つ2分割の単一360°パノラマ帯にまとめて生成する。各ウィンドウは履歴3フレームと生成対象16フレームで構成され、4ステップのstudentモデルで因果的に生成する。別段階のGaussian liftingでは、校正済みカメラ光線に沿って各フレームを3D Gaussianに変換し"
+    },
+    {
       "name": "motion-lab",
       "genre": "video-gen",
       "url": "https://github.com/berlinify/motion-lab",
@@ -215916,6 +216275,24 @@
       ],
       "fetched_at": "2026-12-24T20:35:38.673914+00:00",
       "path": "articles/2026-12-18-author-comfyui-minimax-h3.md"
+    },
+    {
+      "name": "ComfyUI×MiniMaxで実写動画を生成し4倍アップスケールする手順",
+      "genre": "video-gen",
+      "url": "https://note.com/ai_hakase/n/n29e7c4171386",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の続きとワークフロー/Jupyterファイルの配布はNoteメンバーシップ限定です。ちらつき抑制や画質向上などの効果は著者の説明で、独立検証ではありません。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123296842473525585"
+      ],
+      "fetched_at": "2026-12-24T21:29:25.149657+00:00",
+      "path": "articles/2026-11-19-author-comfyui-minimax-4.md"
     },
     {
       "name": "ComfyUIで低解像度の下書きから1080pアニメ動画へ仕上げるワークフロー",
