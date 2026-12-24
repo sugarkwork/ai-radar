@@ -1,5 +1,5 @@
 {
-  "count": 7925,
+  "count": 7952,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9154,6 +9154,35 @@
       "summary": "パターンの閲覧・アップロード、描画進捗の表示、プレイリスト、LED同期、静音時間の設定、複数テーブル制御、MQTT経由のHome Assistant連携をREADMEが説明している。"
     },
     {
+      "name": "Next.js Creative Portfolio Website",
+      "genre": "3d-motion",
+      "url": "https://github.com/codebucks27/Next.js-Creative-Portfolio-Website",
+      "repo": "codebucks27/Next.js-Creative-Portfolio-Website",
+      "license": "MIT",
+      "stars": 401,
+      "language": "JavaScript",
+      "created": "2024-03-06",
+      "updated": "2026-11-15",
+      "forks": 117,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 12580,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2123317856561471810"
+      ],
+      "fetched_at": "2026-12-24T20:37:33.998473+00:00",
+      "path": "entries/3d-motion/codebucks27-next.js-creative-portfolio-website.md",
+      "summary": "Next.jsとThree.jsを使ったクリエイティブポートフォリオの最終コードを参照できます。READMEではHome、About、Projects、Contactのページとモバイル版の画像を案内しています。デモと制作チュートリアルへのリンクもあります。"
+    },
+    {
       "repo": "carson-katri/geometry-script",
       "name": "Geometry Script",
       "genre": "3d-motion",
@@ -14193,6 +14222,37 @@
       "summary": "Google GNMの3D頭部を顔に追従させ、ランドマーク、クローム素材、表情による表面変化を表示する。Adaptiveは頭部フィッティングや独自エフェクト向け。Pulseは表情に伴うしわや複数視点からの再構成向け。"
     },
     {
+      "name": "Three.js 日式三渲二微缩场景合集",
+      "genre": "3d-motion",
+      "url": "https://github.com/iamdevindeng/threejs-anime-dioramas",
+      "repo": "iamdevindeng/threejs-anime-dioramas",
+      "license": "unknown",
+      "stars": 24,
+      "language": "JavaScript",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 17696,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは提示された情報では不明。コードや同梱素材の利用・再配布条件は確認できない。README記載の機能・品質は作者の説明で、独立した動作確認は未実施。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133714107526152301"
+      ],
+      "fetched_at": "2026-12-24T20:37:21.648390+00:00",
+      "path": "entries/3d-motion/iamdevindeng-threejs-anime-dioramas.md",
+      "summary": "Three.jsで作られた、雨夜のコンビニ街角と小さな漁港の2つのインタラクティブな日式三渲二シーンを閲覧できます。READMEによると、形状・Canvasテクスチャ・シェーダー・アニメーションはコード生成で、外部3Dモデルや画像素材は使用していません。各シーンにはブラウザーで開ける単一HTML、モジュール化ソース、設"
+    },
+    {
       "name": "Polymour",
       "genre": "3d-motion",
       "url": "https://github.com/xirtus/polymour",
@@ -17510,6 +17570,40 @@
       ],
       "fetched_at": "2026-12-24T16:26:39.673249+00:00",
       "path": "articles/2026-12-24-author-claude-opus-5.6-extra-high-3d.md"
+    },
+    {
+      "name": "Comet: Growing Full-Body Motion from Egocentric Observations",
+      "genre": "3d-motion",
+      "url": "https://research.nvidia.com/labs/dair/comet/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プロジェクトページではコードが「coming soon」とされており、利用可能な実装や再現手順は確認できていない。論文記載の評価結果は著者らの報告であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/jiefengli_jeff/status/2133717836510208333"
+      ],
+      "fetched_at": "2026-12-24T20:48:34.632336+00:00",
+      "path": "articles/2026-12-16-author-comet-growing-full-body-motion-from-egocentric-observations-14391cefd694316f.md"
+    },
+    {
+      "name": "Comet: Growing Full-Body Motion from Egocentric Observations",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.25656",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/jiefengli_jeff/status/2133717836510208333"
+      ],
+      "fetched_at": "2026-12-24T20:48:22.669254+00:00",
+      "path": "articles/2026-12-16-author-comet-growing-full-body-motion-from-egocentric-observations.md"
     },
     {
       "name": "ComfyUI-InstantHMR 用 InstantHMR 重量",
@@ -37856,6 +37950,24 @@
       "path": "articles/2026-12-20-author-ai-tetris.md"
     },
     {
+      "name": "AIツールをガンガン使って研究する（2026年版）",
+      "genre": "article",
+      "url": "https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や効果に関する記述は著者の経験・評価であり、独立した動作検証や効果測定は確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Masashi_T_nlp/status/2133720306946859346"
+      ],
+      "fetched_at": "2026-12-24T20:41:43.904418+00:00",
+      "path": "articles/2026-12-18-author-ai-2026.md"
+    },
+    {
       "name": "AIバブル崩壊間近な現状、AIが人類を滅ぼせるわけねーだろ",
       "genre": "article",
       "url": "https://kei-1010.hatenablog.com/entry/2026/11/16/120828",
@@ -46153,6 +46265,24 @@
       ],
       "fetched_at": "2026-12-23T03:57:41.083057+00:00",
       "path": "articles/2026-12-19-author-google-gemini-helium-hydrogen.md"
+    },
+    {
+      "name": "Googleが発表した「Gemma 4 12B」というAIに、正直鳥肌が立った",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2062344367097135528",
+      "published": "2026-06-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「情報が絶対に漏洩しない」「ゼロレイテンシ」「ChatGPT並み」「無料で使い放題」は一般的な保証として確認できない。Googleの公式資料は12Bをローカル実行可能なモデルとして説明し、音声・画像入力に対応するとしているが、実行速度・必要資源は環境や実装に依存する。ローカル実行だけでは、利用アプリやOSを含む通信・データ取扱い全体の安全性は保証されない。投稿者の説明と公式資料の仕様を区別して読むこと。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tetumemo/status/2133706346851975596"
+      ],
+      "fetched_at": "2026-12-24T20:47:30.665989+00:00",
+      "path": "articles/2026-06-04-author-google-gemma-4-12b-ai.md"
     },
     {
       "name": "GoogleのLiteRT新バックエンドによるGemma 4のGPU・NPU推論高速化",
@@ -69585,6 +69715,37 @@
       "summary": "長い会話の履歴を階層的に圧縮し、コーディングエージェントのコンテキストを管理する。"
     },
     {
+      "name": "Fast Anything",
+      "genre": "coding-agent",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "repo": "EL4CTEO/fast-anything",
+      "license": "Apache-2.0",
+      "stars": 8225,
+      "language": "Rust",
+      "created": "2026-11-21",
+      "updated": "2026-12-24",
+      "forks": 661,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5789,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿にあるRustへの関数変換、Python・JavaScript・TypeScript・Go・Java対応、4.91秒から42ミリ秒への改善例は、添付READMEでは確認できません。README掲載のベンチマークは別の4ワークロードで、記載された数値はそれらの個別条件に限られます。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2133710584004678036"
+      ],
+      "fetched_at": "2026-12-24T20:45:57.426438+00:00",
+      "path": "entries/coding-agent/el4cteo-fast-anything.md",
+      "summary": "遅いと感じる処理を指定して実行を計測し、変更をプライベートコピーで試す。差分、短縮時間、メモリコストを確認できる。READMEには、出力の一致や測定結果の不確かさも検証に関わると記載されています。"
+    },
+    {
       "name": "OpenScreen",
       "genre": "coding-agent",
       "url": "https://github.com/getopenscreen/openscreen",
@@ -73988,6 +74149,37 @@
       "fetched_at": "2026-12-10T23:45:43.308893+00:00",
       "path": "entries/coding-agent/kunobi-ninja-kache.md",
       "summary": "Rust、C/C++、CUDAのコンパイルキャッシュ。worktreeやCI間で一致するコンパイラ出力を復元し、ローカルキャッシュに加えてS3互換ストレージ、Google Cloud Storage、共有ファイルシステム、OCIレジストリで作業を共有できる。READMEによると、対応するビルド処理の自動キャッシュ、同じ"
+    },
+    {
+      "name": "CC Desk Tunnel",
+      "genre": "coding-agent",
+      "url": "https://github.com/sun168567/cc-desk-tunnel",
+      "repo": "sun168567/cc-desk-tunnel",
+      "license": "Apache-2.0",
+      "stars": 1851,
+      "language": "TypeScript",
+      "created": "2026-10-07",
+      "updated": "2026-12-24",
+      "forks": 305,
+      "open_issues": 30,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 10308,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると本プロジェクトは主にAIで作成され、個人保守で専門的なセキュリティ監査を受けていません。また、サーバーは接続中の各コンピューター上でユーザー権限の任意コマンドを実行できます。安全性や実用性は独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xGky/status/2133715114079420864"
+      ],
+      "fetched_at": "2026-12-24T20:35:19.342238+00:00",
+      "path": "entries/coding-agent/sun168567-cc-desk-tunnel.md",
+      "summary": "READMEでは、Claude Codeを自分のLinuxサーバーで動かし、セッションやコンテキストを集約して、Windows・macOS・Linuxの端末を実行先として接続する構成を説明しています。端末側からWSS暗号化トンネルを張り、Claude Codeが端末上のプロジェクトでファイル操作やコマンド実行を行います"
     },
     {
       "name": "Scrolltide AI Studio",
@@ -79058,6 +79250,37 @@
       "fetched_at": "2026-12-21T20:48:37.928926+00:00",
       "path": "entries/coding-agent/jonwheatley-pixel-path.md",
       "summary": "Claude Codeスキルとして、指定した2地点間の実在道路をもとにピクセルアートのドライブ画面を生成する。READMEによると、OpenStreetMapと標高データから道路沿いの建物、地表、ランドマーク、地形を構成し、スクロールやタッチ操作で速度と進行方向を変えられる。生成物は静的ウェブサーバーで表示できる in"
+    },
+    {
+      "name": "Sakana Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/SakanaAI/SakanaCode",
+      "repo": "SakanaAI/SakanaCode",
+      "license": "Apache-2.0",
+      "stars": 345,
+      "language": "Rust",
+      "created": "2026-12-10",
+      "updated": "2026-12-24",
+      "forks": 44,
+      "open_issues": 66,
+      "commits_30d": 42,
+      "commit_cadence": "daily",
+      "commits_90d": 42,
+      "size_kb": 3057,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるベンチマーク結果、タスク単価、WASMプラグイン、多モデルスケジューリング、障害時の自動切替は、添付READMEでは確認できない。投稿者はベンチマークをメーカー自測値としているが、条件や結果は未検証。READMEはソフトウェアを実験的と説明している。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/TiagerBao/status/2133719546112651431"
+      ],
+      "fetched_at": "2026-12-24T20:48:42.496339+00:00",
+      "path": "entries/coding-agent/sakanaai-sakanacode.md",
+      "summary": "公式READMEは、拡張性を備えたオープンソースのコーディングAgentで、sakana CLIと sakanacode-core Rustライブラリを含むと説明している。対話型CLI、ヘッドレス実行、権限設定、設定方法のユーザーガイドを案内している。投稿にあるベンチマーク値や追加機能はREADMEから確認できていない"
     },
     {
       "repo": "xai-org/plugin-marketplace",
@@ -88888,6 +89111,30 @@
       "fetched_at": "2026-12-16T18:43:02Z",
       "path": "models/coding-agent/unsloth-minimax-m2.7-gguf.md",
       "summary": "MiniMax-M2.7をGGUF形式で量子化したモデル。配布ページにはモデル規模229Bパラメータと記載。モデル提供元はMiniMax-M2.7のCoding Agent能力やベンチマーク結果を説明しているが、これらは提供元の報告であり、この量子化版での独立した性能確認ではない。"
+    },
+    {
+      "name": "Mistral 5 Flash Preview",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "model": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "license": "other",
+      "downloads": 9847,
+      "likes": 950,
+      "created": "2026-12-16",
+      "updated": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ダウンロード数・likesは取得元表示間に差がある。提供済みの2026-12-24取得スナップショットは9,847・950だが、今回開いた公式API応答は7,771・884、モデルページ表示は9,847・950だった。数値の不一致が解消されていないため、時点や取得元に依存する値として扱う。ベンチマーク値はモデルカード掲載の評価結果で、利用環境での性能や一般的な優位性を保証しない。公式カード記載の推論要件は8xH100、4xH200、2xB200または2xB300。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/alfredplpl/status/2133718398744117737"
+      ],
+      "fetched_at": "2026-12-24T20:42:23Z",
+      "path": "models/coding-agent/mistralai-nemochonk-flash-422b-a24b-preview.md",
+      "summary": "Mistralのモデルカードは、コーディングや複数段階のツール利用を含むエージェント用途、100万トークンのコンテキスト、テキスト・画像入力とテキスト出力、low/high/maxの推論努力設定を説明している。カード掲載のArtificial Analysis Intelligence IndexではMistral 5"
     },
     {
       "name": "Muse Glimmer 1.5 30B",
@@ -104493,6 +104740,37 @@
       "last_release_at": "",
       "path": "entries/image-gen/camenduru-tostai-sprite-sheet-studio.md",
       "summary": "動画から背景を除去してスプライトシートを生成し、サイドカーJSON、プレビュー、GIFを作成する。既存のシートではピボット調整、マット修正、色抜き、再グリッド化、タイミング調整、再出力ができる。背景除去にはVRMBG-3.0、任意のマスク動画、または元動画のアルファを使う選択肢がある。出典: README（https:"
+    },
+    {
+      "name": "ComfyUI-H3-Image-EasyFix",
+      "genre": "image-gen",
+      "url": "https://github.com/PedroMarinhoDev/ComfyUI-H3-Image-EasyFix",
+      "repo": "PedroMarinhoDev/ComfyUI-H3-Image-EasyFix",
+      "license": "Apache-2.0",
+      "stars": 83,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-11-19",
+      "forks": 8,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 10283,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "粒状感を抑える効果は作者の説明と掲載例に基づくもので、独立した実機検証は未確認。64 MPは作者のテストで動作したとの記載があるが、それより大きいサイズは未テスト。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123317575832760757"
+      ],
+      "fetched_at": "2026-12-24T20:43:14.036782+00:00",
+      "path": "entries/image-gen/pedromarinhodev-comfyui-h3-image-easyfix.md",
+      "summary": "MiniMax-H3-Image向けのSteeringノード、Re-Noise Samplerノード、最大256 MPの解像度選択ノードをComfyUIで利用できます。READMEには各ノードの設定項目とテキストから画像を生成するワークフローが記載されています。粒状感のある細部を改善するという効果は作者の説明です。"
     },
     {
       "name": "BEN3: Background Erase Network",
@@ -130371,6 +130649,37 @@
       "summary": "READMEによると、Qwen3.5／Qwen3.8の全精度モデルを、行・列スケール付きの三値重み（−1、0、+1）へ変換し、任意で低ランクアダプターや追加桁の残差を扱う。変換処理はこのリポジトリにあり、ttf-coreのモデル構造、レイヤー、カーネルを利用してチェックポイントを作成する。"
     },
     {
+      "name": "Colab Notebooks",
+      "genre": "model-serving",
+      "url": "https://github.com/donvito/notebooks",
+      "repo": "donvito/notebooks",
+      "license": "unknown",
+      "stars": 13,
+      "language": "Jupyter Notebook",
+      "created": "2025-12-06",
+      "updated": "2026-12-13",
+      "forks": 3,
+      "open_issues": 14,
+      "commits_30d": 24,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3611,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の9件の一覧と「今週」「すべて無料T4 GPUでテスト済み」という主張は、確認できたREADME記載だけでは個別に照合できない。READMEは無料Colabランタイムの説明と各ノートブックの実行環境を掲載しているが、投稿文の検証結果を独立に裏付けるものではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/melvindvivas/status/2123320875348861095"
+      ],
+      "fetched_at": "2026-12-24T20:47:08.581007+00:00",
+      "path": "entries/model-serving/donvito-notebooks.md",
+      "summary": "オープンモデルをGoogle Colabで試すためのノートブック集。READMEにはチャット、ツール利用、翻訳、音声認識、音声合成、画像認識などの用途が掲載されている。各項目にColab実行環境とモデルのダウンロードサイズが示されているものがある。"
+    },
+    {
       "name": "Shelf",
       "genre": "model-serving",
       "url": "https://github.com/kusuriya-labs/shelf",
@@ -133150,6 +133459,24 @@
       "fetched_at": "2026-12-23T00:04:55Z",
       "path": "models/model-serving/liquidai-lfm3-1.7b-dspark-gguf.md",
       "summary": "LiquidAIの公式モデルカードは、LFM3-1.7B用のDSparkドラフターをGGUF形式で提供し、llama.cppで利用できると説明している。カード記載のM5 Maxでの小規模確認では、F16ターゲットにQ4_0ドラフターを組み合わせたgreedy decodingで128から239 tokens/sとなり、"
+    },
+    {
+      "name": "LINEヤフーのAgent RouterによるマルチテナントLLM推論基盤の構成とトークンベースレート制限",
+      "genre": "model-serving",
+      "url": "https://thinkit.co.jp/article/39835",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の構成・利用状況・選定理由・設定例は、登壇者の説明を記事が紹介したもの。独立した実測や再現性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/thinkitcojp/status/2133712597115363342"
+      ],
+      "fetched_at": "2026-12-24T20:44:57.092669+00:00",
+      "path": "articles/2026-12-18-author-line-agent-router-llm.md"
     },
     {
       "name": "LLM推論システムを段階的に自作して学ぶ手順",
@@ -149915,6 +150242,37 @@
       "summary": "公式READMEによると、Shapefile、ラスター画像、GeoTIFF DEM、OpenStreetMap XMLなどのGISデータをBlenderに取り込めます。Blender内でWeb地図を表示し、OpenStreetMapの建物や道路などのデータ、NASA SRTMの標高データを取得する機能も説明されています"
     },
     {
+      "name": "Gyroflow",
+      "genre": "other",
+      "url": "https://github.com/gyroflow/gyroflow",
+      "repo": "gyroflow/gyroflow",
+      "stars": 9898,
+      "forks": 565,
+      "open_issues": 110,
+      "size_kb": 126037,
+      "language": "Rust",
+      "created": "2021-11-11",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 13,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136164438495445090"
+      ],
+      "fetched_at": "2026-12-24T20:49:40.858338+00:00",
+      "path": "entries/other/gyroflow-gyroflow.md",
+      "summary": "ジャイロデータ（任意で加速度計データも）を使って動画を手ぶれ補正するアプリ。Betaflight blackboxログ（.bfl、.bbl、.csv）をジャイロソースとして扱える。"
+    },
+    {
       "name": "Rough Notation",
       "genre": "other",
       "url": "https://github.com/rough-stuff/rough-notation",
@@ -154774,6 +155132,37 @@
       "summary": "ブラウザーでWebページをハイライトして取り込み、保存した内容をMarkdownファイルとしてオフラインで読めるようにします。テンプレート、変数、フィルターの機能については公式ドキュメントを参照できます。"
     },
     {
+      "name": "ExpressLRS",
+      "genre": "other",
+      "url": "https://github.com/ExpressLRS/ExpressLRS",
+      "repo": "ExpressLRS/ExpressLRS",
+      "stars": 5604,
+      "forks": 1636,
+      "open_issues": 66,
+      "size_kb": 371408,
+      "language": "C",
+      "created": "2018-10-01",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136164438495445090"
+      ],
+      "fetched_at": "2026-12-24T20:48:25.626571+00:00",
+      "path": "entries/other/expresslrs-expresslrs.md",
+      "summary": "RC用途の無線リンクを提供するファームウェア。READMEでは900 MHz、2.4 GHz、デュアルバンド、テレメトリー、Wi-Fi更新、BluetoothまたはWi-Fi経由のシムジョイスティック、複数の受信機プロトコルなどを機能として挙げている。"
+    },
+    {
       "name": "Raspberry Pi firmware",
       "genre": "other",
       "url": "https://github.com/raspberrypi/firmware",
@@ -155204,6 +155593,37 @@
       "fetched_at": "2026-12-07T13:34:11.162202+00:00",
       "path": "entries/other/bryceyuuu-run.md",
       "summary": "READMEでは、欧州36か国を含む地域別の移住情報、移住ルートの比較、ルート選択ガイド、書類準備ガイドを案内している。デジタルノマド、技術職、留学後の就労、起業・自営業、受動所得、投資などの経路を扱うとしている。"
+    },
+    {
+      "name": "QGroundControl",
+      "genre": "other",
+      "url": "https://github.com/mavlink/qgroundcontrol",
+      "repo": "mavlink/qgroundcontrol",
+      "license": "Apache-2.0",
+      "stars": 5215,
+      "language": "C++",
+      "created": "2011-10-13",
+      "updated": "2026-12-23",
+      "forks": 5245,
+      "open_issues": 449,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 574650,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136164438495445090"
+      ],
+      "fetched_at": "2026-12-24T20:49:27.270982+00:00",
+      "path": "entries/other/mavlink-qgroundcontrol.md",
+      "summary": "MAVLink対応ドローン向けの地上管制ステーション。自律ウェイポイント、測量、構造物スキャンのミッション計画・編集・実行、地図や計器とテレメトリのリアルタイム表示、センサー較正・無線・フライトモード・電源の機体設定、パラメーターの確認と編集、映像ストリーミングと録画、複数機の同時接続・監視、MAVLink Inspe"
     },
     {
       "name": "LDtk (Level Designer Toolkit)",
@@ -156657,6 +157077,37 @@
       "fetched_at": "2026-12-24T02:14:53.180818+00:00",
       "path": "entries/other/cavi-au-consent-o-matic.md",
       "summary": "公式READMEによると、Consent-O-Maticはウェブサイトの同意バナーを自動処理するブラウザー拡張機能。利用者が設定した希望を一般的なCMPバナーに適用し、処理後は拡張機能アイコン横のチェックマークで確認できる。READMEは200以上のCMPに対応すると記載している。"
+    },
+    {
+      "name": "INAV",
+      "genre": "other",
+      "url": "https://github.com/iNavFlight/inav",
+      "repo": "iNavFlight/inav",
+      "license": "GPL-3.0",
+      "stars": 4370,
+      "language": "C",
+      "created": "2015-03-13",
+      "updated": "2026-12-23",
+      "forks": 1995,
+      "open_issues": 534,
+      "commits_30d": 51,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 696854,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、INAV 9.0.0以降はUBLOX GPSのProtocol version 15.00以上が必要です。STM32 F411向けはINAV 7が最後の公式リリースで、INAV 8は公式提供・テスト対象外です。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136164438495445090"
+      ],
+      "fetched_at": "2026-12-24T20:47:26.137967+00:00",
+      "path": "entries/other/inavflight-inav.md",
+      "summary": "公式READMEでは、INAVは固定翼機、マルチローター、ローバー、ボートなどに使えるフライトコントローラーファームウェアと説明されています。Position Hold、Altitude Hold、Return To Home、Waypoint Missions、OSD、Blackbox記録、各種センサーおよびテレメト"
     },
     {
       "name": "Unity Catalog",
@@ -160504,6 +160955,37 @@
       "summary": "Liquid AIのオープンウェイトLFMを使う例、チュートリアル、アプリケーションを参照できる。READMEには、請求書画像からの情報抽出、音声文字起こし、ツール呼び出し、ブラウザー内の音声・動画アプリ、Android／iOSアプリ、ファインチューニング用ノートブックなどが列挙されている。各例の効果はREADMEの説"
     },
     {
+      "name": "EGO-Planner",
+      "genre": "other",
+      "url": "https://github.com/ZJU-FAST-Lab/ego-planner",
+      "repo": "ZJU-FAST-Lab/ego-planner",
+      "license": "GPL-3.0",
+      "stars": 2792,
+      "language": "C++",
+      "created": "2020-05-10",
+      "updated": "2025-03-08",
+      "forks": 425,
+      "open_issues": 41,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 55535,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはUbuntu 16.04/18.04/20.04とROSを前提に案内し、ROS 2版はego-planner-swarmの別ブランチを参照するよう記載。READMEは後継のEGO-Swarmをより推奨している。リポジトリ情報では最終更新が2025-03-08、直近30日・90日のコミットは0件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136164438495445090"
+      ],
+      "fetched_at": "2026-12-24T20:49:20.005851+00:00",
+      "path": "entries/other/zju-fast-lab-ego-planner.md",
+      "summary": "公式READMEでは、ESDF構築を行わない勾配ベースのクアッドローター向けローカルプランナーとして説明されている。シミュレーション実行手順があり、local_sensingはCPU版とGPU版を切り替えられる。"
+    },
+    {
       "name": "Rhubarb Lip Sync",
       "genre": "other",
       "url": "https://github.com/DanielSWolf/rhubarb-lip-sync",
@@ -160661,6 +161143,35 @@
       "summary": "MuJoCo物理エンジンを使ったロボット学習向けシミュレーションとベンチマーク環境を提供する。標準化された操作タスク、環境・タスクを組み立てるモジュラーAPI、関節速度制御・逆運動学・操作空間制御・全身制御、キーボードやSpaceMouseなどによるテレオペレーション、物理状態・RGB・深度・固有受容感覚などのセンサー"
     },
     {
+      "name": "OpenHD",
+      "genre": "other",
+      "url": "https://github.com/OpenHD/OpenHD",
+      "repo": "OpenHD/OpenHD",
+      "license": "GPL-3.0",
+      "stars": 2751,
+      "language": "C++",
+      "created": "2018-12-09",
+      "updated": "2026-12-21",
+      "forks": 447,
+      "open_issues": 8,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 281784,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136164438495445090"
+      ],
+      "fetched_at": "2026-12-24T20:49:13.941797+00:00",
+      "path": "entries/other/openhd-openhd.md",
+      "summary": "公式READMEによると、市販のWi-Fiアダプターを独自の方式で設定し、HD映像、双方向UAVテレメトリー、音声、RC制御信号を単一の伝送チャネルで送信する。ライブ映像とカスタマイズ可能なOSDを表示するマルチプラットフォームアプリも案内されている。"
+    },
+    {
       "name": "Ydisks Xianyu Helper",
       "genre": "other",
       "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
@@ -160721,6 +161232,37 @@
       "fetched_at": "2026-11-25T17:32:53.541417+00:00",
       "path": "entries/other/ytwsy-opensurge-for-mac.md",
       "summary": "READMEによると、macOSをSurge風のネットワークゲートウェイ兼コントロール面として使い、登録デバイスごとに出口ポリシーを設定できる。旁路由モード、LAN DHCP接管、独立下流LANの3方式があり、Web GUIではデバイスの通信状況や出口チェーンを確認できる。IPv6接管は実験的機能として説明されている。"
+    },
+    {
+      "name": "ESP-Drone",
+      "genre": "other",
+      "url": "https://github.com/espressif/esp-drone",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Height-hold/Position-holdには拡張ボードが必要。ESP32-P4は無線なしの診断用プロファイルで、P4/S31の飛行ハードウェアにはボード固有のピン設定と検証が必要。READMEは2022年12月以降のサポートを限定的としている。",
+      "repo": "espressif/esp-drone",
+      "stars": 2706,
+      "forks": 598,
+      "open_issues": 36,
+      "size_kb": 48187,
+      "language": "C",
+      "created": "2020-06-22",
+      "updated": "2026-10-26",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136164438495445090"
+      ],
+      "fetched_at": "2026-12-24T20:48:00.222011+00:00",
+      "path": "entries/other/espressif-esp-drone.md",
+      "summary": "READMEでは、Stabilize、Height-hold、Position-holdの各モード、モバイルアプリまたはゲームパッドからのWi-Fi操作、cfclient対応、ESP-BOX-3のESP-NOWジョイスティック操作を案内している。Height-hold/Position-holdには拡張ボードが必要。"
     },
     {
       "name": "Oh My PPT",
@@ -161062,6 +161604,37 @@
       "summary": "READMEによると、HTML5 Canvas 2Dでインタラクティブなグラフィックスを作成できる。描画ループ、ポインターイベントの処理と配信、テクスチャアトラス、スプライト、画像の事前読み込み、コンポーネントツリー、配置、トランジションを提供する。"
     },
     {
+      "name": "ha-bambulab",
+      "genre": "other",
+      "url": "https://github.com/greghesp/ha-bambulab",
+      "repo": "greghesp/ha-bambulab",
+      "stars": 2570,
+      "forks": 322,
+      "open_issues": 13,
+      "size_kb": 51963,
+      "language": "Python",
+      "created": "2023-01-13",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2136012186317422740"
+      ],
+      "fetched_at": "2026-12-24T20:37:30.497976+00:00",
+      "path": "entries/other/greghesp-ha-bambulab.md",
+      "summary": "Bambu Labプリンターの印刷状態、進捗、温度、ファン、AMS・外部スプール、カメラ、印刷操作、HMSエラーなどをHome Assistantへ連携する。READMEにはダッシュボードカードや自動化用機能も記載されている。モデルにより利用できるエンティティは異なる。"
+    },
+    {
       "name": "3DGRUT",
       "genre": "other",
       "url": "https://github.com/nv-tlabs/3dgrut",
@@ -161091,6 +161664,37 @@
       "fetched_at": "2026-12-21T23:03:40.362279+00:00",
       "path": "entries/other/nv-tlabs-3dgrut.md",
       "summary": "公式READMEによると、このリポジトリは3D Gaussian Ray Tracing（3DGRT）と3D Gaussian Unscented Transform（3DGUT）の公式実装を提供する。3DGRTはボリュームGaussian粒子をレイトレーシングし、rolling shutterなど時間依存の歪んだカメ"
+    },
+    {
+      "name": "EdgeTX",
+      "genre": "other",
+      "url": "https://github.com/EdgeTX/edgetx",
+      "repo": "EdgeTX/edgetx",
+      "stars": 2542,
+      "forks": 715,
+      "open_issues": 822,
+      "size_kb": 481997,
+      "language": "C",
+      "created": "2021-05-06",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "GPL-2.0",
+      "commits_30d": 97,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136164438495445090"
+      ],
+      "fetched_at": "2026-12-24T20:48:33.807093+00:00",
+      "path": "entries/other/edgetx-edgetx.md",
+      "summary": "R/Cラジオ向けファームウェア。READMEでは、OpenTXを基にしたコミュニティプロジェクトと説明されている。"
     },
     {
       "name": "Status Trio",
@@ -161339,6 +161943,37 @@
       "fetched_at": "2026-12-06T05:44:12.571259+00:00",
       "path": "entries/other/javierbyte-img2css.md",
       "summary": "画像を、単一の1ピクセル div の box-shadow として表現する純粋なCSS、または画像ファイルをbase64で埋め込んだ <img> タグに変換します。CSS出力では img タグや background-image は不要です。"
+    },
+    {
+      "name": "glTF Viewer",
+      "genre": "other",
+      "url": "https://github.com/donmccurdy/three-gltf-viewer",
+      "repo": "donmccurdy/three-gltf-viewer",
+      "license": "MIT",
+      "stars": 2501,
+      "language": "JavaScript",
+      "created": "2017-04-15",
+      "updated": "2026-12-22",
+      "forks": 596,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 22955,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123295207185915966"
+      ],
+      "fetched_at": "2026-12-24T20:35:35.126364+00:00",
+      "path": "entries/other/donmccurdy-three-gltf-viewer.md",
+      "summary": "glTF 2.0モデルをthree.jsを使ってWebGL上でプレビューできる。ドラッグ＆ドロップに対応するが、Safariでは対応が限定的。"
     },
     {
       "name": "Siri 大模型（Siri 大模型）",
@@ -165124,6 +165759,37 @@
       "summary": "ComfyUIの公式ワークフローテンプレートと再利用可能なサブグラフを収録。テンプレート閲覧サイトも提供する。"
     },
     {
+      "name": "Crazyflie Firmware",
+      "genre": "other",
+      "url": "https://github.com/bitcraze/crazyflie-firmware",
+      "repo": "bitcraze/crazyflie-firmware",
+      "license": "GPL-3.0",
+      "stars": 1612,
+      "language": "C",
+      "created": "2014-02-21",
+      "updated": "2026-12-23",
+      "forks": 1331,
+      "open_issues": 90,
+      "commits_30d": 63,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 99305,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHub APIのライセンス測定値はGPL-3.0だが、READMEはコードをLGPL-3.0としている。ライセンス表記が食い違う。 ライセンス表記に食い違いがあります。GitHub APIの測定値はGPL-3.0、READMEはLGPL-3.0と記載しています。適用ライセンスは確定できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136164438495445090"
+      ],
+      "fetched_at": "2026-12-24T20:47:45.981707+00:00",
+      "path": "entries/other/bitcraze-crazyflie-firmware.md",
+      "summary": "Crazyflie 2.xおよびRoadrunner向けファームウェアのソースコードを提供する。READMEはビルドと書き込みの手順、公式ドキュメント、APIドキュメント生成方法を案内している。"
+    },
+    {
       "name": "100 Days 100 IoT Projects",
       "genre": "other",
       "url": "https://github.com/kritishmohapatra/100_Days_100_IoT_Projects",
@@ -166362,6 +167028,37 @@
       "fetched_at": "2026-12-22T00:05:49.987462+00:00",
       "path": "entries/other/marl-crepe.md",
       "summary": "時間領域の音声波形を入力とする単旋律向けピッチトラッカー。コマンドラインからWAVを処理し、時刻、基本周波数（Hz）、有声音の信頼度をCSVに出力できる。投稿者はハミングからのピッチ抽出用途を挙げているが、READMEはハミングでの性能を個別に述べていない。"
+    },
+    {
+      "name": "gdlv",
+      "genre": "other",
+      "url": "https://github.com/aarzilli/gdlv",
+      "repo": "aarzilli/gdlv",
+      "license": "unknown",
+      "stars": 1429,
+      "language": "Go",
+      "created": "2016-08-29",
+      "updated": "2026-12-19",
+      "forks": 56,
+      "open_issues": 6,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 31191,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはライセンスの記載がなく、measured値もunknown。ライセンスは未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2133715952978301204"
+      ],
+      "fetched_at": "2026-12-24T20:42:30.748397+00:00",
+      "path": "entries/other/aarzilli-gdlv.md",
+      "summary": "Delveのグラフィカルフロントエンド。watchpoint、ブレークポイントのヒット回数条件、core dump作成、reverse step/next/stepoutなどを備えるとREADMEに記載されています。"
     },
     {
       "name": "ascii.rest",
@@ -215148,6 +215845,24 @@
       "summary": "Whisperと単語単位の強制アライメントで動画を文字起こしし、文字起こしから選択した単語を残す・削除する・復元する操作ができる。カット位置は無音付近への自動調整やフレーム単位の微調整に対応。カット部分を飛ばす音声付きプレビュー、字幕の修正・焼き込み、VIDEO・IMAGE・AUDIO・SRTテキストの出力を提供すると"
     },
     {
+      "name": "ComfyUI×MiniMax H3 時間方向アップスケーラーによる動画のにじみ修復解説",
+      "genre": "video-gen",
+      "url": "https://x.com/ai_hakase_/status/2133715056848212272",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "補正後ににじみが減ること、静止部分や音声同期が保たれること、処理時間などは記事内の著者による説明・報告で、独立した実測や再現確認は未実施。実際のワークフロー手順はメンバー限定部分に含まれる。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133715056848212272"
+      ],
+      "fetched_at": "2026-12-24T20:35:38.673914+00:00",
+      "path": "articles/2026-12-18-author-comfyui-minimax-h3.md"
+    },
+    {
       "name": "ComfyUIで低解像度の下書きから1080pアニメ動画へ仕上げるワークフロー",
       "genre": "video-gen",
       "url": "https://note.com/ai_hakase/n/n76e8064494e6",
@@ -217317,6 +218032,30 @@
       "fetched_at": "2026-12-15T07:40:27Z",
       "path": "models/video-gen/lucidml-gta.md",
       "summary": "公式モデルカードによると、開始画像1枚とキー入力から動画を1フレームずつ生成し、ブラウザーへ配信する対話型ワールドモデル。GTAモデルにはテキスト入力がなく、ゲームエンジンではなくモデルがフレームを生成すると作者は説明している。実用性能や再現性は独立検証していない。"
+    },
+    {
+      "name": "pi-H3 1.5",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Lakonik/pi-H3",
+      "model": "Lakonik/pi-H3",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MiniMax H3 Community License Agreementの適用地域は米国、EU、英国、韓国を除く地域と記載されている。利用前に対象地域・利用条件を原文で確認すること。",
+      "downloads": 341309,
+      "likes": 405,
+      "created": "2026-11-12",
+      "updated": "2026-12-03",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/x_sanjin/status/2133728962148962593"
+      ],
+      "fetched_at": "2026-12-25T00:00:00+09:00",
+      "path": "models/video-gen/lakonik-pi-h3.md",
+      "summary": "MiniMax H3用の2ステップまたは4ステップの動画生成アダプター。作者の説明では、DWD版は最終ステップで動画フレームを直接予測し、動画VAEデコーダーを省略する。テキスト、先頭フレーム、末尾フレームで条件付けできる。"
     },
     {
       "name": "pi-video — NoTensorStrata fork",
