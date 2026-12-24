@@ -1,5 +1,5 @@
 {
-  "count": 7502,
+  "count": 7517,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6505,6 +6505,37 @@
       "summary": "Blender内でMediaPipeの姿勢・手・顔・全身の検出結果を扱い、検出結果から回転データを計算してリグを駆動します。また、FreeMoCapのMediaPipeセッションデータを読み込み、検出結果をリグへ転送できます。公式READMEによると、転送用のプリセットは生成したRigify人型リグに対応しています。"
     },
     {
+      "name": "SPAR3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/Stability-AI/stable-point-aware-3d",
+      "repo": "Stability-AI/stable-point-aware-3d",
+      "license": "unknown",
+      "stars": 1103,
+      "language": "Python",
+      "created": "2024-12-03",
+      "updated": "2025-05-05",
+      "forks": 111,
+      "open_issues": 39,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 29153,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べる推論時間約0.7秒、GLBのUV展開、点群予測でカメラから見えない部分を推定する詳細は、添付READMEでは確認できない。READMEの手動推論欄は単一画像入力で約6GB VRAM、低VRAM欄は既定で10.5GB・低VRAMモードで約7GBと記載しており、条件の違いは説明されていない。リポジトリのライセンスも確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133789364421333060"
+      ],
+      "fetched_at": "2026-12-24T10:46:50.345044+00:00",
+      "path": "entries/3d-motion/stability-ai-stable-point-aware-3d.md",
+      "summary": "単一画像から3Dメッシュを再構成し、点群を使ってメッシュの品質を改善する公式コードベース。点群は外部ツールまたは付属のGradioデモで編集できる。手動推論はGLBを出力し、テクスチャ解像度とリメッシュ方式（なし、三角形、四角形）を指定できる。"
+    },
+    {
       "name": "Animatable Gaussians",
       "genre": "3d-motion",
       "url": "https://github.com/lizhe00/AnimatableGaussians",
@@ -8687,6 +8718,35 @@
       "fetched_at": "2026-12-21T07:34:13.801799+00:00",
       "path": "entries/3d-motion/google-nerfactor.md",
       "summary": "未知の照明下で形状と反射特性を分離するNeRFactorの著者実装。公開済みの事前学習モデルを利用でき、自前の合成データ生成や実撮影データの処理への導線もある。"
+    },
+    {
+      "name": "C++ Motion Guide",
+      "genre": "3d-motion",
+      "url": "https://github.com/cth9191/cpp-motion-guide",
+      "repo": "cth9191/cpp-motion-guide",
+      "license": "MIT",
+      "stars": 450,
+      "language": "C++",
+      "created": "2026-12-13",
+      "updated": "2026-12-14",
+      "forks": 58,
+      "open_issues": 3,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 2219,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136040463203278851"
+      ],
+      "fetched_at": "2026-12-24T10:45:23.555622+00:00",
+      "path": "entries/3d-motion/cth9191-cpp-motion-guide.md",
+      "summary": "カメラ移動やカットをAI動画生成の前にテストし、ローカルで無音の1080p MP4を出力する。MacではMetalを既定で使用し、利用できない場合は理由を表示してCPUで再試行する。Windows x64ではDirect3D 11 GPUで描画するとREADMEに記載。動画モデルへタイミング用MP4と見た目用の静止画を"
     },
     {
       "name": "FLiTo",
@@ -38822,6 +38882,24 @@
       "path": "articles/2026-12-22-author-crows-a-multilingual-speech-corpus-and-a-curation-framework-for-adversarially-in.md"
     },
     {
+      "name": "CS自学指南",
+      "genre": "article",
+      "url": "https://csdiy.wiki/",
+      "published": "2022-10-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の学習経験に基づく評価や、学習順序・所要時間の目安は第三者による検証済みとは確認できない。選択したコースや外部資料の公開状況・内容は変わる場合がある。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Manorgw/status/2133784571342987598"
+      ],
+      "fetched_at": "2026-12-24T10:48:57.297155+00:00",
+      "path": "articles/2022-10-24-author-cs.md"
+    },
+    {
       "name": "CUDAが20周年　AlexNetからAlphaFoldまで、GPUを「科学の道具」に変えた20年をNVIDIAが振り返る",
       "genre": "article",
       "url": "https://www.techno-edge.net/article/2026/11/17/5743.html",
@@ -40106,6 +40184,24 @@
       "path": "articles/2026-11-18-author-claude-unreal-engine-gta-manila.md"
     },
     {
+      "name": "ClaudeのQuick write・ライブ翻訳・音声モードの更新",
+      "genre": "article",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された手順・機能の実機での動作や再現性は独立確認していません。機能説明と効果はAnthropicによる記述です。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/masahirochaen/status/2133800102154399989"
+      ],
+      "fetched_at": "2026-12-24T10:37:25.736954+00:00",
+      "path": "articles/2026-12-17-author-claude-quick-write.md"
+    },
+    {
       "name": "Claudeのモバイルアプリ利用時にIP・言語・時刻設定を合わせるという投稿",
       "genre": "article",
       "url": "https://x.com/wquguru/status/2121802674127642752",
@@ -40940,6 +41036,24 @@
       ],
       "fetched_at": "2026-12-23T12:18:56.336507+00:00",
       "path": "articles/2026-03-09-author-darc-disagreement-aware-alignment-via-risk-constrained-decoding.md"
+    },
+    {
+      "name": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.22714",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "圧縮率・速度向上・品質評価は論文著者による報告で、独立した再現確認は未実施。実用環境での動作・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2133784703606108547"
+      ],
+      "fetched_at": "2026-12-24T10:48:54.155896+00:00",
+      "path": "articles/2026-12-14-author-defect-query-calibrated-mixed-precision-kv-cache-compression-for-long-context-ll.md"
     },
     {
       "name": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
@@ -65533,6 +65647,37 @@
       "summary": "READMEによると、AIエージェントでプレゼン資料を生成し、ブラウザー上でテキスト、画像、レイアウト、配色などを編集できます。HTMLオフラインパッケージ、PDF、編集可能なPPTXへの出力に対応すると説明されています。出典: https://github.com/chuspeeism/dashi-ppt-skill"
     },
     {
+      "name": "Pixel Agents",
+      "genre": "coding-agent",
+      "url": "https://github.com/pixel-agents-hq/pixel-agents",
+      "repo": "pixel-agents-hq/pixel-agents",
+      "license": "MIT",
+      "stars": 10765,
+      "language": "TypeScript",
+      "created": "2026-02-08",
+      "updated": "2026-12-14",
+      "forks": 1829,
+      "open_issues": 119,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 41,
+      "size_kb": 7827,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEは「Office assets」節の途中で終わっており、追加機能や条件は未確認。README記載の機能は作者の説明で、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123212157852512395"
+      ],
+      "fetched_at": "2026-12-24T10:38:00.491744+00:00",
+      "path": "entries/coding-agent/pixel-agents-hq-pixel-agents.md",
+      "summary": "Claude Codeのエージェント端末ごとにキャラクターを表示し、ファイル編集・検索・コマンド実行などの活動に応じてアニメーションする。サブエージェントやチームメイトも別キャラクターで表示。入力・権限待ちを吹き出し、ターン終了を任意の通知音で知らせる。残りコンテキストやプラン上限の表示にも対応。ブラウザーで動くSta"
+    },
+    {
       "name": "awesome-gamedev-agent-skills",
       "genre": "coding-agent",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
@@ -81289,6 +81434,37 @@
       "summary": "既存動画や生成済みクリップから、透明GIF、APNG、MP4、スプライトシートを作るCLIと、Codex／Claude Code向けskill。READMEでは、絵コンテ・動き・タイミングの計画、音楽のビート分析、ローカル動画編集、ピクセルアート出力、品質レポート作成も説明している。作者の説明では複雑な結果にレビューや"
     },
     {
+      "name": "character-modeling-skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/GF007/character-modeling-skill",
+      "repo": "GF007/character-modeling-skill",
+      "license": "unknown",
+      "stars": 15,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 4533,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではキャラクターモデル、元のBlender工程、完全なテクスチャ一式はリポジトリに含まれないと記載。デモや返修測定値は配布者の説明であり、独立検証はしていない。ライセンスはGitHub API上で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133789361753723350"
+      ],
+      "fetched_at": "2026-12-24T10:42:55.968836+00:00",
+      "path": "entries/coding-agent/gf007-character-modeling-skill.md",
+      "summary": "READMEの説明では、キャラクター設定文・立ち絵・既存のリグ付きモデルから、必要な工程を選んでゲームキャラクターを制作・修正する。工程例は素体と高ポリゴンモデル、低ポリゴンのトポロジー、UVとPBR、リギングとアニメーション、エクスポート後の確認。任意のGLB清点スクリプトはメッシュ、三角面、位置属性、形状キー、スキ"
+    },
+    {
       "name": "giff",
       "genre": "coding-agent",
       "url": "https://github.com/sukechannnn/giff",
@@ -84215,6 +84391,30 @@
       "fetched_at": "2026-12-15T08:14:42.743132+00:00",
       "path": "models/coding-agent/qwen-qwen3-coder-next-gguf.md",
       "summary": "Qwenは、コーディングエージェントやローカル開発向けのオープンウェイトモデルとして説明しています。総パラメータ数は80B、活性化パラメータ数は3Bで、ツール呼び出しにも対応するとしています。これらの性能・用途の説明は配布者の記述です。"
+    },
+    {
+      "name": "Qwen3.8-27B-NariQ-GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+      "model": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "BF16との比較値と実行性能は配布者による報告で、独立した再現確認はしていない。配布者の評価ではDeepSWE v1.1（113課題×3回）の平均完了課題数はBF16 45.0、3-bit 46.3、2.5-bit 47.3、2-bit 32.3。元投稿の44/47/46/33とは一致せず、カード記載の評価条件・値を採用した。実行にはNariQ対応の作者版llama.cppが必要で、通常版llama.cpp、Ollama、LM Studioは新しいテンソル型をまだ読み込めないと記載。必要VRAMはコンテキスト長等で変わり、カードの例では24 GB GPUで3-bit約135K、2.5-bit約160K、2-bit約184Kコンテキスト。",
+      "downloads": 67527,
+      "likes": 261,
+      "created": "2026-11-20",
+      "updated": "2026-11-25",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2133785571843768572"
+      ],
+      "fetched_at": "2026-12-24T10:43:33.928823+00:00",
+      "path": "models/coding-agent/nari-labs-qwen3.8-27b-nariq-gguf.md",
+      "summary": "Qwen3.8-27BをNariQ方式で3、2.5、2 bits per weightに量子化したGGUFモデルを配布。作者の評価では3-bitと2.5-bitが複数の長時間エージェント課題等でBF16相当のスコアを示し、2-bitは低下。"
     },
     {
       "name": "Qwen3.8-27B-pi-adapted",
@@ -101987,6 +102187,30 @@
       "summary": "投稿者は、画像を入力すると髪色・靴下・姿勢などに言及する文章を生成し、画像なしのチャットにも使えると説明している。これらの機能説明は投稿者によるもので、実動作は未確認。"
     },
     {
+      "name": "SPAR3D (Stable Point-Aware Reconstruction of 3D Objects from Single Images)",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/stabilityai/stable-point-aware-3d",
+      "model": "stabilityai/stable-point-aware-3d",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "推論時間約0.7秒は投稿者が紹介する研究評価の値で、実機での再現性は未確認。公式READMEの既定VRAM使用量は約10.5GBで、低VRAMモードは約7GB・処理低速化と記載。利用にはHugging Faceでのアクセス申請と認証が必要。",
+      "downloads": 4951,
+      "likes": 518,
+      "created": "2024-12-28",
+      "updated": "2025-04-08",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133789364421333060"
+      ],
+      "fetched_at": "2026-12-24T10:46:21Z",
+      "path": "models/image-gen/stabilityai-stable-point-aware-3d.md",
+      "summary": "単一画像を入力して、テクスチャ付き・UV展開済みの3Dメッシュを生成する画像から3Dへのモデル。点群を中間表現として使い、点群を編集してからメッシュを再生成できる。GLB出力ではテクスチャ解像度を指定でき、三角形または四角形のリメッシュを選べる。四角形メッシュはGLB出力時に三角形へ分割される。"
+    },
+    {
       "name": "SenseNova U1（ComfyUI向け配布版）",
       "genre": "image-gen",
       "url": "https://huggingface.co/Comfy-Org/SenseNova-U1",
@@ -106182,6 +106406,37 @@
       "summary": "ゲーム開発向けの素材、制作ツール、ゲームエンジンやフレームワーク、学習資料などをカテゴリ別に探せるリソース集です。"
     },
     {
+      "name": "Beautify GitHub Profile",
+      "genre": "link-inspiration",
+      "url": "https://github.com/rzashakeri/beautify-github-profile",
+      "repo": "rzashakeri/beautify-github-profile",
+      "license": "CC0-1.0",
+      "stars": 12655,
+      "language": "unknown",
+      "created": "2022-05-13",
+      "updated": "2026-12-23",
+      "forks": 698,
+      "open_issues": 8,
+      "commits_30d": 33,
+      "commit_cadence": "daily",
+      "commits_90d": 83,
+      "size_kb": 3170,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに依存関係と実行環境の記載はありません。掲載された外部サービスやツールの現行仕様・利用条件は個別に確認していません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123215931786846709"
+      ],
+      "fetched_at": "2026-12-24T10:44:26.069348+00:00",
+      "path": "entries/link-inspiration/rzashakeri-beautify-github-profile.md",
+      "summary": "READMEは、GitHubプロフィールを整えるための参考例とリソース集として、バッジ、プロフィール表示用ウィジェット、アイコン、プロフィール生成ツールなどを案内しています。例としてShieldsのバッジやプロフィール閲覧数カウンターを挙げています。"
+    },
+    {
       "name": "Chronicles of the Realm · 江山时序",
       "genre": "link-inspiration",
       "url": "https://github.com/DeanChensj/jiangshan-map",
@@ -109346,6 +109601,27 @@
       "fetched_at": "2026-12-19T09:11:44Z",
       "path": "links/link-service/elevenlabs.io-elevenlabs-elevencreative.md",
       "summary": "ElevenLabs ElevenCreativeのプラン料金と各プランの機能・クレジットを確認する公式ページ。"
+    },
+    {
+      "name": "FLUX Agent",
+      "genre": "link-service",
+      "url": "https://flux.bfl.ai/studio/agent",
+      "pricing": "unknown",
+      "pricing_detail": "公式のFLUX Agent案内ページに料金記載なし。",
+      "signup_required": "はい。ページではウェイトリスト参加を案内し、Agentのデモ利用にはサインインが示されている。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベータ版で、公式ページは順次招待としている。利用開始時期や料金は当該ページに記載がなく不明。投稿者が示唆する「制作の後工程まで含めた設計」は投稿者の所感であり、機能として確認できた範囲は計画・生成・確認・スタイル記憶。",
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133790116480978998"
+      ],
+      "fetched_at": "2026-12-24T00:00:00+09:00",
+      "path": "links/link-service/flux.bfl.ai-flux-agent.md",
+      "summary": "画像・動画制作のブリーフを計画し、生成結果を確認しながら制作するFLUX Agentの案内ページ。ベータ版で、公式ページは新規利用者を順次受け入れるとしている。"
     },
     {
       "name": "Free Proxy Airport Clash订阅",
@@ -121220,6 +121496,37 @@
       "fetched_at": "2026-12-14T07:37:36.131146+00:00",
       "path": "entries/model-serving/tryingtobeingnikhil-vllm_inference_engine.md",
       "summary": "READMEはPageServeをPyTorch製LLM推論エンジンとして説明し、連続バッチ処理、ページ化KVキャッシュ、チャンク化prefill、prefix caching、preemption、speculative decoding、ストリーミングAPIを機能として挙げています。READMEによるとAPIはネイ"
+    },
+    {
+      "name": "Ocak",
+      "genre": "model-serving",
+      "url": "https://github.com/Mechres/ocak",
+      "repo": "Mechres/ocak",
+      "license": "MIT",
+      "stars": 129,
+      "language": "Rust",
+      "created": "2026-11-26",
+      "updated": "2026-12-24",
+      "forks": 10,
+      "open_issues": 5,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5933,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・対応環境・モデル規模などの性能情報はREADMEの作者記載で、独立実測ではありません。投稿の76 tokens/s対36 tokens/sという比較条件・結果は、添付READMEからは確認できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2133787084867748335"
+      ],
+      "fetched_at": "2026-12-24T10:42:35.385479+00:00",
+      "path": "entries/model-serving/mechres-ocak.md",
+      "summary": "GGUFモデルをGPU上で動かすRust製の推論エンジン兼APIサーバー。独自のVulkan computeカーネルを使い、任意のHIPバックエンドとx86-64 CPUフォールバックも提供するとREADMEに記載されています。OpenAI互換のchat、completions、embeddings、audio API"
     },
     {
       "name": "Tencent Hy4 flash",
@@ -152493,6 +152800,37 @@
       "summary": "Web向けのJavaScriptアニメーションエンジン。READMEでは、CSSプロパティ、HTML属性、SVGのtransform・stroke描画・path morphing、テキストや数値のアニメーションなどのコンポーネントを説明している。全18コンポーネントのうち、すべてが標準配布パッケージに含まれるわけではな"
     },
     {
+      "name": "译幕 Zimoo",
+      "genre": "other",
+      "url": "https://github.com/1c7/Translate-Subtitle-File",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンスの記載を確認できず、ライセンス条件は不明です。対応言語は利用する翻訳サービスに依存するとされており、日本語の対応状況はREADMEから個別に確認できません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "1c7/Translate-Subtitle-File",
+      "stars": 2643,
+      "forks": 195,
+      "open_issues": 2,
+      "size_kb": 17740,
+      "language": "unknown",
+      "created": "2017-12-17",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/oom_survivor/status/2133788597774078006"
+      ],
+      "fetched_at": "2026-12-24T10:42:54.960447+00:00",
+      "path": "entries/other/1c7-translate-subtitle-file.md",
+      "summary": "字幕ファイル（.srt / .ass / .vtt）を別の言語に翻訳し、中英の二言語字幕または訳文のみを出力できます。READMEは複数のAI大規模モデル・機械翻訳サービスを選択できると説明しています。"
+    },
+    {
       "name": "LÖVR",
       "genre": "other",
       "url": "https://github.com/bjornbytes/lovr",
@@ -176775,6 +177113,30 @@
       "summary": "READMEでは、雪の中を歩いてキツネを追い、雪玉を転がして雪だるまに届けること、湖の氷に埋まった光を雪かきで解放することなどを紹介しています。スケートリンクの雪かき、雪上への描画、雪の天使作り、雪玉投げも案内されています。これらはREADMEの説明であり、ここでは実機での動作を確認していません。"
     },
     {
+      "name": "Blink-4.3M",
+      "genre": "other",
+      "url": "https://huggingface.co/Igorblinkk/Blink-4.3M",
+      "model": "Igorblinkk/Blink-4.3M",
+      "license": "other",
+      "downloads": 0,
+      "likes": 289,
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンス表示はproprietaryですが、利用条件の詳細は確認できません。ページにはDownloads are not trackedとあり、downloadsの値0は実ダウンロード数を示すものではありません。検出漏れの可能性もREADMEに記載されています。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133789861094080707"
+      ],
+      "fetched_at": "2026-12-24T10:44:57.024888+00:00",
+      "path": "models/other/igorblinkk-blink-4.3m.md",
+      "summary": "配布元は、ライブ配信や画面共有の映像フレームからパスワード、配信キー、ログインコード、住所などの機微なテキストを検出し、画面上の文脈やレイアウトを使って通常のテキストと区別する小型ビジョンモデルと説明しています。配布元によれば動画は端末内に留まります。検出漏れがあり得ることも明記されています。"
+    },
+    {
       "name": "CellGemma E4B",
       "genre": "other",
       "url": "https://huggingface.co/google/cellgemma-e4b",
@@ -183113,6 +183475,25 @@
       "risk_notes": "承認前停止は指示でありファイル書込ロックではないと本人も注記。完全な原文をここでは取得していないためpromptを創作せず記事として残す。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-07",
       "path": "articles/2026-11-09-https-x.com-codex_lab_-status-2119117120554557668.md"
+    },
+    {
+      "name": "Director’s Lookbook",
+      "genre": "prompt-design",
+      "url": "https://directorslookbook.app/",
+      "pricing": "free",
+      "pricing_detail": "公式サイトは無料と記載。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/CY160909/status/2123181706119430609"
+      ],
+      "fetched_at": "2026-12-24T00:00:00+09:00",
+      "path": "links/prompt-design/directorslookbook.app-director-s-lookbook.md",
+      "summary": "画像や動画などの生成向けに、映画撮影の見た目を参照したプロンプトを組み立てる。"
     },
     {
       "name": "GPT-6.3 Astra - how to get 101% of the best OpenAI model (full prompting course)",
