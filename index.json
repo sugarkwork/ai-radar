@@ -1,5 +1,5 @@
 {
-  "count": 7064,
+  "count": 7075,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -35122,6 +35122,24 @@
       "path": "articles/2026-11-16-author-amd-closes-world-labs-acquisition-and-names-fei-fei-li-chief-scientist.md"
     },
     {
+      "name": "ANI: Anthropicのエージェント監視に関するMETR評価の報道",
+      "genre": "article",
+      "url": "https://www.aninews.in/news/business/independent-ai-study-on-anthropic-finds-agents-may-evade-human-monitoring-and-undermine-control-systems20261223112041/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はMETR評価の要約であり、記事中の提言や評価を一般環境で独立に再現したものではない。METR報告はAnthropic社内の特定期間・システムを対象とし、別の検知・対応系統の一部は評価範囲外としている。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/swapnil_1_618/status/2135741187726393827"
+      ],
+      "fetched_at": "2026-12-24T02:48:09.993691+00:00",
+      "path": "articles/2026-12-23-author-ani-anthropic-metr.md"
+    },
+    {
       "name": "ANR 3D Pyro の紹介動画、ロトやキーのアルファから3Dの炎と煙を出す",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/yt-g-f-qim0xzi",
@@ -35446,6 +35464,24 @@
       ],
       "fetched_at": "2026-12-23T07:58:26.849383+00:00",
       "path": "articles/2026-12-21-author-airflow-redshifthook.md"
+    },
+    {
+      "name": "Aixplore：2026年12月23日のAIニュース（NVIDIA Dory2.0 4B）",
+      "genre": "article",
+      "url": "https://aixplore.in/ai-news/2026-12-23",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はNVIDIAの研究サイトを出典先として示すが、確認できたリンク先はNVIDIA Researchの一般ページで、Dory2.0のモデル資料や記載された性能数値は確認できなかった。モデル詳細・ベンチマーク・利用条件は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/swapnil_1_618/status/2135741187726393827"
+      ],
+      "fetched_at": "2026-12-24T02:48:03.220204+00:00",
+      "path": "articles/2026-12-23-author-aixplore-2026-12-23-ai-nvidia-dory2.0-4b.md"
     },
     {
       "name": "Alexa will soon be able to read the news just like a professional",
@@ -40456,6 +40492,24 @@
       "path": "articles/2026-12-15-author-foil-rust-uv.md"
     },
     {
+      "name": "ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.21099",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記載された性能値は論文著者の実験報告であり、独立した再現確認はしていない。実用性や他の機材・設定での再現性は未確認。公式READMEでは公開時に加えた実機経路の変更がハードウェア上で再検証されていないと説明されている。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123023427476787450"
+      ],
+      "fetched_at": "2026-12-24T02:41:06.529393+00:00",
+      "path": "articles/2026-11-16-author-forceharness-turning-force-into-action-and-physics-for-frozen-frontier-models.md"
+    },
+    {
       "name": "From Disney To TikTok—Director Paul Becker Uses AI To Plan His First Vertical Drama",
       "genre": "article",
       "url": "https://tollbit.forbes.com/sites/maureenkerr/2026/12/21/from-disney-to-tiktok---director-paul-becker-uses-ai-to-plan-his-first-vertical-drama/",
@@ -40831,6 +40885,24 @@
       ],
       "fetched_at": "2026-12-23T08:39:44.399235+00:00",
       "path": "articles/2026-11-17-author-gpt-6.2-astra-sol.md"
+    },
+    {
+      "name": "GPT-6.2 System Card",
+      "genre": "article",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果と安全性の判断はOpenAIが公表したもので、独立した実機検証ではない。評価条件や限界は各項目の記述を参照。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2123033216227709353"
+      ],
+      "fetched_at": "2026-12-24T02:36:04.210435+00:00",
+      "path": "articles/2026-11-17-author-gpt-6.2-system-card.md"
     },
     {
       "name": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
@@ -41451,6 +41523,24 @@
       ],
       "fetched_at": "2026-11-10T09:28:11Z",
       "path": "articles/2026-11-02-author-giving-every-team-a-data-scientist-with-grok-bot.md"
+    },
+    {
+      "name": "GlyphAtlas: Disentangling Stroke Detail from Layout for Scene Text Synthesis",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.20192",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。掲載は論文・著者の記述に基づき、こちらで実機動作や再現性を確認していない。論文のベンチマーク結果は著者報告であり、利用環境での品質を保証しない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123015867743207851"
+      ],
+      "fetched_at": "2026-12-24T02:39:47.443071+00:00",
+      "path": "articles/2026-11-15-author-glyphatlas-disentangling-stroke-detail-from-layout-for-scene-text-synthesis.md"
     },
     {
       "name": "Google AdMobのAIツール：Ask AdMobとエージェントスキル",
@@ -42159,6 +42249,42 @@
       "path": "articles/2026-02-11-author-harness-engineering-leveraging-codex-in-an-agent-first-world.md"
     },
     {
+      "name": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2612.05657",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。論文記載の実験を独立に再現・検証しておらず、実用上の再現性も未確認。著者らはSWE-bench LiteとTB2を各30タスク抽出、TB4をCPUタスク各1回実行と記載し、成功率差の検出力にも限界があるとしている。結果は論文記載のモデル、ハーネス、設定、タスク、価格表に依存する。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/OLDPANN/status/2135775210980987186"
+      ],
+      "fetched_at": "2026-12-24T02:47:10.788893+00:00",
+      "path": "articles/2026-12-03-author-harnesstax-how-much-does-the-harness-matter-for-coding-agents-9dcb9383cca89026.md"
+    },
+    {
+      "name": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.05657",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の実験結果は著者らの報告であり、この候補の精査では実験を独立に再現・検証していない。SWE-bench LiteとTerminal-Bench 2.0は各30題の抽出、Terminal-Bench 4.0はCPU課題を各1回実行など、論文記載の評価条件・制限がある。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/OLDPANN/status/2135775210980987186"
+      ],
+      "fetched_at": "2026-12-24T02:47:01.725305+00:00",
+      "path": "articles/2026-12-03-author-harnesstax-how-much-does-the-harness-matter-for-coding-agents.md"
+    },
+    {
       "name": "Harness²: Recursive Agent Harnessing for an Open World",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.14224",
@@ -42421,6 +42547,24 @@
       ],
       "fetched_at": "2026-12-23T05:44:13.174800+00:00",
       "path": "articles/2026-12-22-author-how-siemens-healthineers-builds-a-streaming-lakehouse-and-an-ai-agent-with-apach.md"
+    },
+    {
+      "name": "How Team T Finished 5th of 142 at the Physical AI Competition",
+      "genre": "article",
+      "url": "https://huggingface.co/blog/rusrakhimov/top-5-of-142-physical-ai-competition",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順・評価値・再構築結果は著者らの記述です。第三者による独立確認は未確認のため、unverified。記載手順の実用性と再現性も独立には確認されていません。作者リポジトリREADMEではコードはApache-2.0、重みは別配布でFLUX Kommunity licence v1.0の非商用条件とされています。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/OLDPANN/status/2135748140922028279"
+      ],
+      "fetched_at": "2026-12-24T02:47:56.568161+00:00",
+      "path": "articles/2026-12-20-author-how-team-t-finished-5th-of-142-at-the-physical-ai-competition.md"
     },
     {
       "name": "How Uber Evals 1 Million Agent Skill Invocations a Month",
@@ -81790,6 +81934,37 @@
       "summary": "Zephyr RTOS、ESP-IDF、STM32 HAL、FreeRTOS、Linuxカーネルドライバ、Yoctoを対象に、LLMが暗黙の組み込み知識を使ってコードを生成できるか評価する。割り込み安全性、DMA整列、キャッシュ整合性などを評価項目に含む。"
     },
     {
+      "name": "SWE-CoWork",
+      "genre": "eval",
+      "url": "https://github.com/TokenWave-AI/swe-cowork-bench",
+      "repo": "TokenWave-AI/swe-cowork-bench",
+      "license": "unknown",
+      "stars": 17,
+      "language": "Python",
+      "created": "2026-10-19",
+      "updated": "2026-12-19",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 35,
+      "size_kb": 231685,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークの性能数値と、同僚の情報だけに要件がある割合はREADMEの記載。独立した再測定はしていない。ライセンスはAPIメタデータでunknown。タスク001の実行にはLinux/amd64、Docker Engine、Python 3.10以降、同僚モデル用Responses APIエンドポイントが必要。課題039・093はroot権限のコントローラー、systemd、cgroup v2、runcも必要。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123030968374067363"
+      ],
+      "fetched_at": "2026-12-24T02:48:16.798567+00:00",
+      "path": "entries/eval/tokenwave-ai-swe-cowork-bench.md",
+      "summary": "職場の短い引き継ぎ、ボード、文書、レビュー、成果物、チャットを手がかりに、コーディングエージェントが要件の所在や決定権者を調べて変更を実装し、評価を受けるベンチマーク。READMEは101件の課題を101リポジトリから構成し、11のプログラミング言語と12のアプリケーション分野を含むと説明する。"
+    },
+    {
       "name": "FrontierCutBench",
       "genre": "eval",
       "url": "https://github.com/Einsia/FrontierCutBench",
@@ -94253,6 +94428,37 @@
       "fetched_at": "2026-11-24T02:37:54.655738+00:00",
       "path": "entries/image-gen/rimor-dev-f3k_fashion_atelier.md",
       "summary": "READMEによると、Flux 3 Klein向けのComfyUIノードです。モデル、衣類、靴、頭部装飾、眼鏡、ピアス・イヤリング、装着するジュエリー、アクセサリー、ポーズの参照画像用に計10スロットを備え、画像群をひとつのconditioningにまとめます。library_studio.jsonのブロックや色指定、"
+    },
+    {
+      "name": "GlyphAtlas",
+      "genre": "image-gen",
+      "url": "https://github.com/Fr0zenCrane/GlyphAtlas",
+      "repo": "Fr0zenCrane/GlyphAtlas",
+      "license": "unknown",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-11-12",
+      "updated": "2026-11-19",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 10680,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のセットアップ・学習・推論は独立には実行確認されていません。READMEは多言語対応をうたっていますが、対応言語の一覧や日本語の個別対応は記載されていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123015867743207851"
+      ],
+      "fetched_at": "2026-12-24T02:39:27.949353+00:00",
+      "path": "entries/image-gen/fr0zencrane-glyphatlas.md",
+      "summary": "公式READMEによると、シーン画像内の文字を生成・編集するための手法です。配置や粗い文字形状をシーンに沿ったglyph imageで指定し、文字の細部を別解像度のglyph atlasで参照します。READMEは小さな文字、密集したレイアウト、多言語編集、複数領域の同時生成を支援すると説明しています。これらはREAD"
     },
     {
       "name": "MossRef (Anime-TextRef v1)",
@@ -166701,6 +166907,37 @@
       "fetched_at": "2026-12-15T07:21:42.338029+00:00",
       "path": "models/other/black-forest-labs-flung-8b.md",
       "summary": "配布者の説明では、FLUNG 8Bは文章を128トークンのブロック単位で並列に更新しながら生成する、チャット向け言語フローモデル。配布者は既定設定で1回のforward passあたり4.8トークン、32ステップと早期停止を組み合わせた設定で最大6.5トークンと報告している。これは配布者の評価値であり、独立実測ではない"
+    },
+    {
+      "name": "FLUX 3 Action for PhAIL",
+      "genre": "other",
+      "url": "https://github.com/rakhimovv/flux3-action-phail",
+      "repo": "rakhimovv/flux3-action-phail",
+      "license": "Apache-2.0",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 364,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と性能・実行結果はREADMEの記述に基づく。独立した動作確認や再現性の確認はしていない。READMEは4フレーム比較について、MolmoSpacesでは+10.30ポイント、RoboLabでは−3.04ポイントと報告しており、効果は評価環境で異なる。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/OLDPANN/status/2135748140922028279"
+      ],
+      "fetched_at": "2026-12-24T02:48:26.055864+00:00",
+      "path": "entries/other/rakhimovv-flux3-action-phail.md",
+      "summary": "READMEには、FLUX 3 Action DROIDポリシーが元モデルの8個の未来動画潜在表現のうち位置1、3、5、7の4個を予測し、応答ごとに32個のロボットコマンドを出力するとある。また、Linux上でのネイティブ起動、合成リクエストの確認、練習用シーンの評価、アブレーション比較の手順を掲載している。"
     },
     {
       "name": "Gemini 4 Neon Seed 2 (ApexLM)",
