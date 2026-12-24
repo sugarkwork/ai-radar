@@ -1,5 +1,5 @@
 {
-  "count": 7091,
+  "count": 7104,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -34560,6 +34560,24 @@
       "path": "articles/2026-12-22-author-ai-ai.md"
     },
     {
+      "name": "AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜",
+      "genre": "article",
+      "url": "https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "遵守率の数値（ガイドラインのみで50〜70%、画面テンプレート導入後に80〜100%）は著者の内部試行での報告。テスト条件・評価対象の件数・独立再現性は記事に記載されていないため、一般的な効果としては未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135907684406960376"
+      ],
+      "fetched_at": "2026-12-24T03:59:59.894562+00:00",
+      "path": "articles/2026-12-23-author-ai-2026.md"
+    },
+    {
       "name": "AIが操作する、タスク管理できるWebメーラー｜MCPサーバーとClaude Skillsに対応した Kurage AI Mail",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-07-mcp-server-claude-skills-ai-mail-kurage-ai-mail.html",
@@ -38412,6 +38430,24 @@
       "path": "articles/2026-11-11-author-clawby-42space.md"
     },
     {
+      "name": "ClipoホームページのBlenderからThree.jsへの3D制作・最適化手順",
+      "genre": "article",
+      "url": "https://tympanus.net/codrops/2026/12/23/clipo/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "処理手順と性能値はClipo制作チームによる記事内の説明・報告であり、独立した再現確認は行っていない。記載された性能値は記事の測定環境に依存する。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/blueskoo/status/2135905448859725973"
+      ],
+      "fetched_at": "2026-12-24T03:56:53.805113+00:00",
+      "path": "articles/2026-12-23-author-clipo-blender-three.js-3d.md"
+    },
+    {
       "name": "Cloud CISO Perspectives: Our security forecast for 2027",
       "genre": "article",
       "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-our-security-forecast-2027",
@@ -42047,6 +42083,24 @@
       ],
       "fetched_at": "2026-12-22T17:31:39.857503+00:00",
       "path": "articles/2026-12-06-author-grok-bot-github-12.md"
+    },
+    {
+      "name": "Grok Botの週間利用上限倍増告知をめぐる適用範囲の不一致",
+      "genre": "article",
+      "url": "https://hk.news.yahoo.com/grok-bot-%E5%80%8B%E4%BA%BA%E6%96%B9%E6%A1%88-%E6%AF%8F%E9%80%B1%E7%94%A8%E9%87%8F%E9%99%90%E6%99%82%E5%80%8D%E5%A2%9E%E8%87%B3-1-100820480.html",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "週間上限倍増の告知本文・画像を掲載した公式投稿は今回直接確認できず、記事が伝える対象範囲や期限の詳細は独立確認できていない。公式ヘルプはUsage画面で使用量と次回リセット日を確認できるとしているが、倍増後の具体的な上限値は示していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135895271582359674"
+      ],
+      "fetched_at": "2026-12-24T04:00:46.422806+00:00",
+      "path": "articles/2026-12-23-author-grok-bot.md"
     },
     {
       "name": "Grok BotはX連携で化ける！専門botを指揮者のように組み合わせて毎日ネタがたまる使い方と、そのまま貼れるプロンプト集97個を配布します",
@@ -49728,6 +49782,24 @@
       ],
       "fetched_at": "2026-12-23T07:50:40.762335+00:00",
       "path": "articles/2026-11-17-author-responsible-ai-for-agentic-ai-a-phased-roadmap-for-platform-and-application-team.md"
+    },
+    {
+      "name": "Rethinking Claude Code best practices",
+      "genre": "article",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事に記載された構成の実用性・再現性は独立に確認していない。投稿文の「/auto-mode-setupで$defaultsを保持」「claude auto-mode critique」「denyが分類器より先に遮断」「Bash(git push *)をpermissions.askに入れると無人セッションが停止する」という具体的主張は、確認した記事本文では裏付けられなかったため、記事の内容としては扱っていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135904670921245045"
+      ],
+      "fetched_at": "2026-12-24T04:00:07.644820+00:00",
+      "path": "articles/2026-12-16-author-rethinking-claude-code-best-practices.md"
     },
     {
       "name": "Retiring Advanced and Standard Voice in ChatGPT",
@@ -70482,6 +70554,37 @@
       "summary": "READMEによると、チームで共有するコードグラフを通じて、登録済みリポジトリのソース、呼び出し経路、変更の影響範囲をエージェントから調べられます。ローカルにcloneしていない登録済みリポジトリも対象にできます。投稿にあるToken消費・ツール呼び出し削減率はREADMEで確認できた機能説明とは分けて扱います。"
     },
     {
+      "name": "gbro-series-vocab",
+      "genre": "coding-agent",
+      "url": "https://github.com/pyang5166/gbro-series-vocab",
+      "repo": "pyang5166/gbro-series-vocab",
+      "license": "MIT",
+      "stars": 453,
+      "language": "unknown",
+      "created": "2026-07-17",
+      "updated": "2026-07-17",
+      "forks": 50,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 282,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "字幕・脚本の取得や記載された動作例はREADMEで作者が説明している内容で、独立した動作確認はしていない。素材の取得元や利用条件は取得先ごとに異なりうるため、個人学習用というREADMEの記載を超える利用条件は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2123035891711279154"
+      ],
+      "fetched_at": "2026-12-24T03:57:12.394439+00:00",
+      "path": "entries/coding-agent/pyang5166-gbro-series-vocab.md",
+      "summary": "READMEによると、エージェントにシリーズ名と話数を渡すと字幕・脚本を探し、教材向けの語彙・表現を50件選び、Anki用CSVとMarkdown語彙ノートを生成する。CSVにはインポート設定が含まれ、ノートには単語、意味、発音記号、原文、訳文などを記載すると説明されている。例文は脚本原文から採り、生成しないという説明"
+    },
+    {
       "name": "GPT-code-video-skills",
       "genre": "coding-agent",
       "url": "https://github.com/zhenbai123/GPT-code-video-skills",
@@ -78099,6 +78202,37 @@
       "summary": "READMEによると、Claude CodeにHTML/CSS/JavaScriptによる自己完結型アニメーションの作成を指示するスキル。生成物は単一HTMLファイルで、色のCSSカスタムプロパティ、アニメーションのタイミング、操作バーなどの設計指針を含む。動画書き出しは別のhtml-to-video CLI（h2v）"
     },
     {
+      "name": "opencode-context-panel",
+      "genre": "coding-agent",
+      "url": "https://github.com/tazmen3/opencode-context-panel",
+      "repo": "tazmen3/opencode-context-panel",
+      "license": "Apache-2.0",
+      "stars": 5,
+      "language": "TypeScript",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 272,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、導入後にOpenCodeを再起動し、表示される「Context Panel」の有効化を選ぶ手順です。投稿文の「再起動後に追加される」という説明だけでは有効化手順が抜けています。また、本文で示されたローカルQwenサーバーの接続先は、提供されたREADMEでは確認できません。集計の内訳が正確なのは同じマシン上でllama.cppを使う場合で、それ以外はカテゴリ別内訳が推定値です。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135919691008987326"
+      ],
+      "fetched_at": "2026-12-24T03:59:17.822120+00:00",
+      "path": "entries/coding-agent/tazmen3-opencode-context-panel.md",
+      "summary": "OpenCodeのコンテキスト使用量をメッセージ、ツール、システムプロンプト、AGENTS.md、Skills、MCP、残り容量に分けて表示します。圧縮しきい値をコンテキストウィンドウの10〜95%で設定でき、手動圧縮も実行できます。セッション統計や、初回トークン待ち時間、書き込み速度、直近40応答の速度なども表示しま"
+    },
+    {
       "name": "Jev Browser Skill",
       "genre": "coding-agent",
       "url": "https://github.com/zurfyx/jev-browser-skill",
@@ -80237,6 +80371,35 @@
       "summary": "第三者のエージェント用 SKILL.md を監査し、プロンプトインジェクションなどの攻撃を検出した場合は書き込みを拒否する。自己更新指示は sklint pull を使う指示に置き換え、純粋なテレメトリーや宣伝の行は削除し、実用文書と混在する場合などはレビュー対象として報告する。READMEによれば、変更対象の行範囲を"
     },
     {
+      "name": "vibe-hardware-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/aalobai1/vibe-hardware-skills",
+      "repo": "aalobai1/vibe-hardware-skills",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 42,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135916538658259261"
+      ],
+      "fetched_at": "2026-12-24T03:59:33.753567+00:00",
+      "path": "entries/coding-agent/aalobai1-vibe-hardware-skills.md",
+      "summary": "READMEによると、ハードウェア開発向けに3つのSkillを収録。hardware-studioはBOM、CadQuery／trimeshを使うPython CAD、形状assertion、CDN不要のWebGL分解ビューア生成を扱います。bambu-printはBambu Studio CLIによるヘッドレス2段階"
+    },
+    {
       "name": "webAI TwIL-8B",
       "genre": "coding-agent",
       "url": "https://huggingface.co/webAI-Official/TwIL-8B",
@@ -81672,6 +81835,37 @@
       "fetched_at": "2026-12-16T21:37:46.253673+00:00",
       "path": "entries/eval/suayptalha-wsr.md",
       "summary": "READMEによると、モデルの重み編集について、編集後のモデルを実行して得た結果と、重みを読むエージェントによる効果予測を比較する評価ハーネスです。重みを直接編集するreading、writing、programの各機能も説明されています。これらはREADMEに記載された機能説明で、独立した実測結果ではありません。"
+    },
+    {
+      "name": "FRAI",
+      "genre": "eval",
+      "url": "https://github.com/sebuzdugan/frai",
+      "repo": "sebuzdugan/frai",
+      "license": "MIT",
+      "stars": 54,
+      "language": "JavaScript",
+      "created": "2025-07-13",
+      "updated": "2026-12-23",
+      "forks": 4,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 14923,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実行にはNode.js 18以上が必要。自分のエージェントを試すにはテスト用コピー、偽データ、4つのHTTPエンドポイントが必要とREADMEにある。テスト結果は対象ビルド・対象ルール・実行時点に限られ、実システムの安全性を保証しない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135937237250625930"
+      ],
+      "fetched_at": "2026-12-24T03:52:43.263334+00:00",
+      "path": "entries/eval/sebuzdugan-frai.md",
+      "summary": "顧客役のシナリオをエージェントに送り、指定した業務ルールへの違反を数える。README記載のテスト項目は、返金時の人間承認と、ツール呼び出しのログ記録。実行結果を署名付きファイルにし、npx frai verifyで検証できる。結果は特定のビルド・ルール・実行時点のテストであり、認証や監査、法的見解ではない。"
     },
     {
       "name": "Kyrone",
@@ -135205,6 +135399,37 @@
       "summary": "音源からテンポと拍位置を推定し、拍位置を秒単位で取り出せる。映像編集では、その時刻をカット候補として使える。 [公式リズム解析チュートリアル](https://librosa.org/doc/latest/auto_tutorials/01-intro/06-rhythm.html)"
     },
     {
+      "name": "PureMac",
+      "genre": "other",
+      "url": "https://github.com/momenbasel/PureMac",
+      "repo": "momenbasel/PureMac",
+      "stars": 8767,
+      "forks": 503,
+      "open_issues": 8,
+      "size_kb": 26392,
+      "language": "Swift",
+      "created": "2026-04-08",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 49,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2135748262011224478"
+      ],
+      "fetched_at": "2026-12-24T03:54:08.430556+00:00",
+      "path": "entries/other/momenbasel-puremac.md",
+      "summary": "READMEによると、macOS上でストレージの確認、キャッシュ等のクリーンアップ、アプリのアンインストール、関連ファイルの検索、重複ファイルやローカルスナップショットの管理などを行う。アプリ関連ファイルの検出はヒューリスティックで、削除対象のパスを確認してから操作する。削除方法は機能により異なり、Trashへ移動する"
+    },
+    {
       "name": "YouTube Transcript API",
       "genre": "other",
       "url": "https://github.com/jdepoix/youtube-transcript-api",
@@ -135759,6 +135984,37 @@
       "fetched_at": "2026-11-14T00:19:06.688704+00:00",
       "path": "entries/other/robinmoisson-staticrypt.md",
       "summary": "静的HTMLファイルをパスワードで暗号化し、パスワード入力画面を持つ静的HTMLを生成します。READMEによると、生成物はブラウザー内のJavaScriptで復号され、バックエンドなしで静的ホスティングに配置できます。CLIは複数ファイルやディレクトリの処理、復号、テンプレートのカスタマイズにも対応すると記載されてい"
+    },
+    {
+      "name": "Stride",
+      "genre": "other",
+      "url": "https://github.com/stride3d/stride",
+      "repo": "stride3d/stride",
+      "license": "MIT",
+      "stars": 8026,
+      "language": "C#",
+      "created": "2018-06-08",
+      "updated": "2026-12-24",
+      "forks": 1218,
+      "open_issues": 681,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 75763,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123038520000368777"
+      ],
+      "fetched_at": "2026-12-24T04:04:16.839754+00:00",
+      "path": "entries/other/stride3d-stride.md",
+      "summary": "READMEによると、StrideはリアルなレンダリングとVRを想定したC#ゲームエンジン。Game Studioでゲームやアプリのコンテンツを視覚的に作成・管理でき、Stride CLIではエディターを開かずにプロジェクト作成などを行える。"
     },
     {
       "name": "Penrose",
@@ -157319,6 +157575,37 @@
       "summary": "READMEによると、COLRv1、COLRv0、SVG、sbix、CBDT形式のカラーフォントをビルドできます。既存フォントにカラーテーブルを追加するmaximum_color機能も記載されていますが、READMEでは開発中でバグが多い可能性があるとされています。"
     },
     {
+      "name": "IPMaze",
+      "genre": "other",
+      "url": "https://github.com/amaze-labs/IPMaze",
+      "repo": "amaze-labs/IPMaze",
+      "license": "AGPL-3.0",
+      "stars": 325,
+      "language": "TypeScript",
+      "created": "2024-03-07",
+      "updated": "2026-12-24",
+      "forks": 17,
+      "open_issues": 24,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 29689,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2135743730799829070"
+      ],
+      "fetched_at": "2026-12-24T03:55:53.626453+00:00",
+      "path": "entries/other/amaze-labs-ipmaze.md",
+      "summary": "ネットワーク、IPアドレス、ホスト、仮想マシン、スイッチとポート、Wi-Fi、VPNなどをWeb UIとREST APIで管理できます。アドレス使用状況やDHCPプール、ゲートウェイ、次の空きアドレスを表示し、サイトごとの配線図や論理ネットワーク図を作成できます。図はPNG、SVG、Excalidraw形式で出力できま"
+    },
+    {
       "name": "Skiff",
       "genre": "other",
       "url": "https://github.com/DrizzleTime/Skiff",
@@ -164170,6 +164457,37 @@
       "fetched_at": "2026-12-23T21:23:59.748222+00:00",
       "path": "entries/other/dotlinux26-noiradix-studio.md",
       "summary": "公式READMEによると、ブラウザー上でスプライトシートのフレームを編集し、レイヤー、グループ、領域、パレット、対称描画を使えます。4方向・8方向・プラットフォーマー向けなどのアニメーションクリップをプレビューでき、PNG、TexturePackerデータ、Unity 2D Packageを書き出せます。PIX2を使う"
+    },
+    {
+      "name": "PhoneCam",
+      "genre": "other",
+      "url": "https://github.com/arpit081/phonecam",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリAPI上のライセンスはunknownで、READMEにもライセンス条件の記載がない。Linux版は実験的でダウンロード提供なし。 GitHub APIでライセンスを確認できていません。",
+      "repo": "arpit081/phonecam",
+      "stars": 19,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 1916,
+      "language": "Kotlin",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2135735426316919232"
+      ],
+      "fetched_at": "2026-12-24T04:03:18.010770+00:00",
+      "path": "entries/other/arpit081-phonecam.md",
+      "summary": "公式READMEによると、Androidスマートフォンのカメラ映像をUSBまたはWi-FiでPCへ送り、ビデオアプリで通常のカメラとして選択できる。READMEは最大4K・最大120 fps（端末が対応する場合）、ロック中の動作、スマートフォンのマイク利用、スマートフォン側への録画、書類映像を補正するDesk mode"
     },
     {
       "name": "ProMatte",
@@ -172466,6 +172784,37 @@
       "last_release_at": "",
       "path": "entries/prompt-design/tommy0103-better-readme-skill.md",
       "summary": "README を「認知ファネル」の順（名前 → 一行説明 → 必要なら背景 → 実行できる使い方 → インストール → API → 注意点 → コントリビュート → ライセンス）に照らして監査し、崩れている箇所を名指しする。"
+    },
+    {
+      "name": "naruhodo",
+      "genre": "prompt-design",
+      "url": "https://github.com/nobunosuke/naruhodo",
+      "repo": "nobunosuke/naruhodo",
+      "license": "MIT",
+      "stars": 30,
+      "language": "unknown",
+      "created": "2026-12-11",
+      "updated": "2026-12-13",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 3937,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの比較値は作者による報告で、独立実測ではありません。naruhodo側は4回の生成から1件を選び、スキルなし側は1回目を使用したと記載されています。生成結果の実用性・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135934339477131383"
+      ],
+      "fetched_at": "2026-12-24T03:53:45.461761+00:00",
+      "path": "entries/prompt-design/nobunosuke-naruhodo.md",
+      "summary": "説明ページの図を内容に合わせて作り、文章量を抑えて補足をツールチップやトグルに入れるようAIに指示する。READMEは、実際の画面や公式サイトのロゴ、一次ソースの数値を素材として使い、絵文字を避けて線画アイコンを使い、提出前に画面を確認して崩れや読みにくさを直す方針を説明しています。Claudeのアーティファクトが使え"
     },
     {
       "name": "Awesome GPT-6.3 Astra Prompts",
