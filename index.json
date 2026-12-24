@@ -1,5 +1,5 @@
 {
-  "count": 7561,
+  "count": 7564,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -24231,6 +24231,37 @@
       "summary": "13本のスキルで構成: outlier-post-finder / transcript-intelligence / comment-mining / competitor-social-research / ad-library-teardown / trend-discovery / influencer-pro"
     },
     {
+      "name": "TrueForge",
+      "genre": "agent-framework",
+      "url": "https://github.com/truefoundry/trueforge",
+      "repo": "truefoundry/trueforge",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはローカルモードを本番・インターネット公開向けではないとし、localhostでの利用を案内しています。機能の説明はREADMEに記載された作者側の説明であり、独立した実機検証ではありません。",
+      "stars": 7365,
+      "forks": 634,
+      "open_issues": 198,
+      "size_kb": 80463,
+      "language": "TypeScript",
+      "created": "2026-07-23",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xGky/status/2133774505348870405"
+      ],
+      "fetched_at": "2026-12-24T12:00:52.070758+00:00",
+      "path": "entries/agent-framework/truefoundry-trueforge.md",
+      "summary": "公式READMEによると、モデル呼び出し、MCPツール、skills、サンドボックス実行、承認、コンテキスト管理、セッション状態を扱うエージェント実行環境です。チャットUI、HTTP APIとTypeScript SDK、埋め込み用UI SDKを提供すると説明されています。サンドボックスは必要時にプロビジョニングされ、"
+    },
+    {
       "name": "Suparagent",
       "genre": "agent-framework",
       "url": "https://github.com/Anil-matcha/suparagent",
@@ -38582,6 +38613,24 @@
       ],
       "fetched_at": "2026-12-11T15:15:37.733591+00:00",
       "path": "articles/2026-11-08-author-blender-ai-filmmaking-experiments.md"
+    },
+    {
+      "name": "BlenderFORGE: Blenderシーン編集エージェントの学習フレームワーク",
+      "genre": "article",
+      "url": "https://sensetime-fvg.github.io/BlenderFORGE/",
+      "published": "2026-11-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開リポジトリのREADMEでは、Blenderサンドボックス、学習コード、チェックポイント、データセット等がリリースチェックリスト上の項目として記載されており、公開状況を記事の説明だけから利用可能と判断できない。記事・論文の評価結果は著者らの報告であり、独立した実測ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123234808524386376"
+      ],
+      "fetched_at": "2026-12-24T11:55:26.970676+00:00",
+      "path": "articles/2026-11-07-author-blenderforge-blender.md"
     },
     {
       "name": "Blenderでショットを事前にブロッキングするAI映像制作の投稿",
@@ -83910,6 +83959,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/du8866-nice-jobfit.md",
       "summary": "求人票の要件を必須・歓迎に分け、履歴書との一致を「一致・一部一致・不足」で整理する。該当箇所の引用、求人票にあって履歴書にない語、既存の記述に基づく編集案、就労資格に関するフラグを表示する。英語・中国語に対応するとREADMEに記載。モデルの引用は履歴書内に存在するかコードで検証し、見つからない引用は除去する。"
+    },
+    {
+      "name": "Slow",
+      "genre": "coding-agent",
+      "url": "https://github.com/sprice/slow",
+      "repo": "sprice/slow",
+      "license": "unknown",
+      "language": "unknown",
+      "created": "2026-11-19",
+      "updated": "2026-11-20",
+      "archived": false,
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commits_90d": 16,
+      "commit_cadence": "monthly",
+      "size_kb": 269,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/sprice/status/2123234152053174301"
+      ],
+      "fetched_at": "2026-12-24T12:03:23.271016+00:00",
+      "path": "entries/coding-agent/sprice-slow.md",
+      "summary": "READMEでは、cogsec は考えを証拠と有力な別の説明に照らして検討し、level は判断を左右する事実を含む直接的な回答や推奨を返し、sift は主張の根拠や各部分の確かさ、説明となる考えを整理すると説明されています。各スキルは名前を指定して呼び出します。"
     },
     {
       "name": "Berth",
