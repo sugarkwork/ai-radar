@@ -1,5 +1,5 @@
 {
-  "count": 7621,
+  "count": 7623,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -180351,6 +180351,30 @@
       "summary": "Qwen/Qwen3.8-27Bをベースに配布者がabliterationを適用したGGUFモデル。モデルカードは画像・テキスト入力のタスク情報を掲載し、安全フィルタリングが低減されたモデルとして説明している。これは配布者の説明であり、効果を独立検証した結果ではない。"
     },
     {
+      "name": "Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Merged-abliterated-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Merged-abliterated-GGUF",
+      "model": "huihui-ai/Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Merged-abliterated-GGUF",
+      "license": "apache-2.0",
+      "downloads": 30599,
+      "likes": 23,
+      "created": "2026-12-16",
+      "updated": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/support_huihui/status/2133742453618549070"
+      ],
+      "fetched_at": "2026-12-24T14:14:32.236832+00:00",
+      "path": "models/other/huihui-ai-huihui-qwen4-35b-a3b-zhstyle-mlfix-merged-abliterated-gguf.md",
+      "summary": "配布者は、ベースとなるhuihui-ai/Huihui-Qwen4-35B-A3B-ZhStyle-MLFix-Mergedにabliterationを施し、モデルの拒否応答を取り除くことを目的としたGGUF版と説明しています。これは配布者の説明であり、拒否応答の変化や生成品質を独立に確認した結果ではありません。"
+    },
+    {
       "name": "Hy-MT3-30B-A3B GGUF",
       "genre": "other",
       "url": "https://huggingface.co/Xylolabs/Hy-MT3-30B-A3B-GGUF",
@@ -204884,6 +204908,37 @@
       "commits_90d": 6,
       "path": "entries/video-gen/chendaryen-nitrofusion2.md",
       "summary": "テキストプロンプトから 1024×1024 の画像を 1〜4 ステップで生成する（inference.py は 1/2/3/4 step のみ許可、step ごとに scheduler shift を 3.0/6.0/8.0/9.0 へ自動切替）"
+    },
+    {
+      "name": "Geometry as Address (GEAR)",
+      "genre": "video-gen",
+      "url": "https://github.com/zju3dv/geometry-as-address",
+      "repo": "zju3dv/geometry-as-address",
+      "license": "unknown",
+      "stars": 49,
+      "language": "Python",
+      "created": "2026-09-28",
+      "updated": "2026-12-17",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 47484,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133744059315589477"
+      ],
+      "fetched_at": "2026-12-24T14:14:49.405964+00:00",
+      "path": "entries/video-gen/zju3dv-geometry-as-address.md",
+      "summary": "カメラ制御動画生成の推論パイプラインを提供する。各ターゲット区間について、フレームごとの幾何情報から履歴フレームとのパッチ対応を作り、Invisible Octreeで遮蔽された対応を除外し、Geometric Correspondence Attention（GCA）でノイズ除去中のターゲット特徴に履歴特徴を注入する"
     },
     {
       "name": "绘本英语短动画 Skill",
