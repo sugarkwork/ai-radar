@@ -1,5 +1,5 @@
 {
-  "count": 7478,
+  "count": 7483,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -48455,6 +48455,24 @@
       "path": "articles/2026-12-21-author-miniskydive-pc.md"
     },
     {
+      "name": "Minimax H3 Imageのサンプラー62種・スケジューラー16種の比較",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1xzn1zn/i_compared_62_samplers_and_16_schedulers_for/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "画質評価は投稿者自身による主観的な比較で、投稿者はコメントでランダム変動を統制していないと説明している。プロンプトや生成設定などの詳細も記事本文では確認できず、別環境や別タスクでの再現性は不明。色分けは赤から緑の順に評価が高く、数値は投稿者のRTX 5090での生成秒数とされる。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123208104066347377"
+      ],
+      "fetched_at": "2026-12-24T09:57:43.918058+00:00",
+      "path": "articles/2026-11-18-author-minimax-h3-image-62-16.md"
+    },
+    {
       "name": "Mistral 5 Architecture Notes",
       "genre": "article",
       "url": "https://x.com/i/article/2133689806500581376",
@@ -57565,6 +57583,24 @@
       ],
       "fetched_at": "2026-12-24T04:10:32.563493+00:00",
       "path": "articles/2026-12-22-author-rails.md"
+    },
+    {
+      "name": "なぜ正本という表現は好ましくないか",
+      "genre": "article",
+      "url": "https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「正本」が実際に開発現場へもたらす影響や、提案された書き方の効果について独立した検証は確認していない。本文の議論は著者の見解として扱う。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/nuits_jp/status/2135849783365660851"
+      ],
+      "fetched_at": "2026-12-24T09:53:10.574013+00:00",
+      "path": "articles/2026-12-24-author-9fe9f181.md"
     },
     {
       "name": "めーぷるのMuseライフログ構成を紹介する投稿",
@@ -175698,6 +175734,37 @@
       "summary": "作者の説明によれば、スプライトの現フレームをせん断・圧縮して地面に投影し、歩行やスライムの変形に影を追従させる。時刻、影色、合成方法、解像度を切り替え、乗算と黒の半透明重ね合わせなどを比較できる。"
     },
     {
+      "name": "Pixel-Art Potion Liquid Slosh Lab",
+      "genre": "other",
+      "url": "https://github.com/kumi0708/pixel-art-liquid-slosh-lab",
+      "repo": "kumi0708/pixel-art-liquid-slosh-lab",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 957,
+      "language": "JavaScript",
+      "created": "2026-11-28",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2135842895303459123"
+      ],
+      "fetched_at": "2026-12-24T09:50:05.417334+00:00",
+      "path": "entries/other/kumi0708-pixel-art-liquid-slosh-lab.md",
+      "summary": "ブラウザ上で瓶をドラッグしたり棚を叩いたりして、ピクセルアートの液体の揺れを操作できる。READMEによると、瓶の絵は回転させず、固定マスク内の液体ピクセルを毎フレーム分類して描画する。バネ周波数や減衰比、充填率などを画面上で調整できる。"
+    },
+    {
       "name": "RattleFX",
       "genre": "other",
       "url": "https://github.com/codejunkie99/rattlefx",
@@ -182369,6 +182436,37 @@
       "fetched_at": "2026-11-17T06:22:14.736750+00:00",
       "path": "entries/prompt-design/doublesq97-ui-su-motion-top12.md",
       "summary": "README では、12 種の高頻度 Motion について選定、実装、検証の指針を提供すると説明されています。各 Motion には意図、トリガー、反例、時間、イージング、低機能時の代替策が含まれると記載されています。Web は CSS、Web Animations API、GSAP、Motion、Canvas など"
+    },
+    {
+      "name": "ComfyUI-PLaMo-Prompt-Translator",
+      "genre": "prompt-design",
+      "url": "https://github.com/ukr8b3g-cmyk/ComfyUI-PLaMo-Prompt-Translator",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub API上でunknown。READMEに対応言語の一覧や日本語の翻訳対応範囲は明記されていないため不明。記載された手順・機能はREADMEに基づくもので、独立した実機検証は未実施。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ukr8b3g-cmyk/ComfyUI-PLaMo-Prompt-Translator",
+      "stars": 3,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 559,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-11-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 11,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123207313314189396"
+      ],
+      "fetched_at": "2026-12-24T09:53:25.376478+00:00",
+      "path": "entries/prompt-design/ukr8b3g-cmyk-comfyui-plamo-prompt-translator.md",
+      "summary": "PLaMo 3 Translate 0.8Bでプロンプトと通常のテキストを翻訳するComfyUIカスタムノード。原文と翻訳を並べて編集し、結果をSTRINGとして別ノードに渡せる。READMEにはLocal版とLM Studio版の2種類が記載されている。"
     },
     {
       "name": "ComfyUI Lighting Prompt Palette",
@@ -204711,6 +204809,30 @@
       "fetched_at": "2026-12-24T08:33:06Z",
       "path": "models/video-gen/prithivmlmods-minimax-h3-facial-realism-closeup.md",
       "summary": "MiniMax H3向けの顔表現LoRA／Adapter。モデルカードは、顔のディテールや微細な表情を扱う実験的なアダプターと説明している。投稿者は、アップスケール後の黒い斑点や粗い毛穴を抑える目的で使用したと報告しているが、この効果は独立検証されていない。"
+    },
+    {
+      "name": "MiniMax-H3-Fun-ControlNet-Union-2.0（akhaliq配布）",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/akhaliq/MiniMax-H3-Image-Fun-Controlnet-Union-2.0",
+      "model": "akhaliq/MiniMax-H3-Image-Fun-Controlnet-Union-2.0",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MiniMax H3 Community License Agreementには適用地域の制限があり、米国・EU・英国・韓国は除外地域と記載。商用利用条件や利用制限を含むため、利用前にライセンス本文を確認すること。配布者が記載する再現・性能結果は独立に確認していない。",
+      "downloads": 131,
+      "likes": 24,
+      "created": "2026-11-17",
+      "updated": "2026-11-19",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123207972188987811"
+      ],
+      "fetched_at": "2026-12-24T09:54:41.458135+00:00",
+      "path": "models/video-gen/akhaliq-minimax-h3-image-fun-controlnet-union-2.0.md",
+      "summary": "配布者のREADMEでは、MiniMax-H3動画モデルにCanny、Depth、HED、MLSD、Pose、Scribble、Layout、Grayの制御動画を入力するControlNet-Union-2.0として説明されている。動画インペイントにも対応すると記載。READMEはH3-Image DiTでは制御信号が"
     },
     {
       "name": "Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA",
