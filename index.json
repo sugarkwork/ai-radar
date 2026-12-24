@@ -1,5 +1,5 @@
 {
-  "count": 7406,
+  "count": 7416,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9822,6 +9822,37 @@
       "summary": "密度場からGaussian splatsをその場で生成し、地球規模の惑星から小石まで描画するWebGPUエンジンです。作者は、事前の撮影・学習を使わず、地面の三角形や描画時のソートも使わないと説明しています。これらの機能・性能の説明は公式READMEに記載された内容です。"
     },
     {
+      "name": "Code Any Shape",
+      "genre": "3d-motion",
+      "url": "https://github.com/dyfcalid/code-any-shape",
+      "repo": "dyfcalid/code-any-shape",
+      "license": "Apache-2.0",
+      "stars": 286,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-24",
+      "forks": 17,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 10659,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく情報で、実用性・再現性は独立検証していない。README記載の推奨実行環境はLinux、Python 3.11以上、NVIDIA GPU 16 GB。Blender 5.0.1を既定とし、別経路ではPython 3.13とBlender 5.2.6のbpyを利用する。Blender版によって生成メッシュにわずかな差があり得るとREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2135793299965489210"
+      ],
+      "fetched_at": "2026-12-24T07:46:13.843001+00:00",
+      "path": "entries/3d-motion/dyfcalid-code-any-shape.md",
+      "summary": "1枚の物体画像から、編集可能なGeoFuncプログラムを生成します。READMEでは、4B vision-language modelが単一のforward passでプログラムを出力し、Blenderが形状を再構築すると説明しています。生成物は固定メッシュではなくコードで編集でき、定数を変更して再実行できます。機械部"
+    },
+    {
       "name": "Blender Game Skills",
       "genre": "3d-motion",
       "url": "https://github.com/majidmanzarpour/blender-game-skills",
@@ -16177,6 +16208,30 @@
       "fetched_at": "2026-11-07T12:38:04Z",
       "path": "links/3d-motion/4danyone.github.io-4danyone.md",
       "summary": "スマートフォンなどで撮った1本の手持ち動画から、カメラ内部・外部パラメータや撮影リグなしで多視点動画を生成し、そのまま 4D Gaussian Splatting (4DGS) の再構成に渡せるようにする研究プロジェクト（SIGGRAPH Asia 2026、Zhejiang University / Ant Grou"
+    },
+    {
+      "name": "ABot-Recon",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/acvlab/ABot-Recon",
+      "model": "acvlab/ABot-Recon",
+      "license": "apache-2.0",
+      "downloads": 551,
+      "likes": 30,
+      "created": "2026-08-26",
+      "updated": "2026-09-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "KITTI-02の24.45 FPS・6.71 GiBは作者README記載の評価値で、設定は504×280・NVIDIA H100、入力保存領域を除外。独立実測ではない。READMEによるとコードはApache-2.0だが、重みは別のMODEL_LICENSE.mdに従うため、重みの利用条件は同ファイルで要確認。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123154778926514371"
+      ],
+      "fetched_at": "2026-12-24T07:44:11Z",
+      "path": "models/3d-motion/acvlab-abot-recon.md",
+      "summary": "固定12フレームの局所コンテキストで、動画から各フレームの点群と隣接フレーム間の相対姿勢を推定し、順次合成して全体のカメラ軌跡と3D再構成を得る。作者READMEはKITTI-02のストリーミング効率を24.45 FPS・6.71 GiBと報告している（504×280、NVIDIA H100、入力保存領域を除外）。"
     },
     {
       "name": "AHOY! Animatable Humans under Occlusion from YouTube Videos",
@@ -43222,6 +43277,24 @@
       "path": "articles/2026-12-19-author-google-spannercg-ai.md"
     },
     {
+      "name": "Google Vidsの無料AI動画生成枠が2027年1月31日まで最大25本に",
+      "genre": "article",
+      "url": "https://promptsjourney.com/news/google-vids-25-free-ai-videos/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は「25本/月」と説明するが、Google公式発表は「最大25本」と期間を示す一方、月ごとのリセット方法や2月以降の枠は明記していない。記事が述べるリセット時刻の適用や各アカウントでの実際の利用可能数は未確認。Google公式発表のモデル名はOmni 2.1 Flashで、記事本文のモデル名に関する整理と食い違うため、モデル名は公式発表の記述に従う。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/xiaoguai236/status/2135995220450029901"
+      ],
+      "fetched_at": "2026-12-24T07:43:59.193395+00:00",
+      "path": "articles/2026-12-23-author-google-vids-ai-2027-1-31-25.md"
+    },
+    {
       "name": "Google expands access to Gemini Tasks, which can help with calls, purchases",
       "genre": "article",
       "url": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
@@ -43255,6 +43328,24 @@
       ],
       "fetched_at": "2026-12-22T20:12:21.834118+00:00",
       "path": "articles/2026-12-21-author-google-now-allows-users-to-bring-their-memories-and-chat-history-from-other-ai-a.md"
+    },
+    {
+      "name": "Google prepares Antigravity /stats and holiday usage reset",
+      "genre": "article",
+      "url": "https://www.testingcatalog.com/google-prepares-antigravity-stats-and-holiday-usage-reset/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "holiday resetの表示は記事著者が早期プレビューで確認したもの。Googleによる告知、対象プラン、実施時期は確認できない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/xiaoguai236/status/2135995220450029901"
+      ],
+      "fetched_at": "2026-12-24T07:44:21.524410+00:00",
+      "path": "articles/2026-12-23-author-google-prepares-antigravity-stats-and-holiday-usage-reset.md"
     },
     {
       "name": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
@@ -43479,6 +43570,24 @@
       ],
       "fetched_at": "2026-12-05T13:24:06.401218+00:00",
       "path": "articles/2026-11-12-author-grok-bot-chatcut.md"
+    },
+    {
+      "name": "Grok Botの使用量リセットの使い方｜データ共有でも戻る？何回できるか",
+      "genre": "article",
+      "url": "https://cg-method.com/ai/grok-bot-usage-reset/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "データ共有によるリセットの回数・適用条件・再現性は公式資料で確認できず、記事も許可後のリセットを実機検証していない。0%に戻ったという記述はX利用者の報告として扱う。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/xiaoguai236/status/2135995220450029901"
+      ],
+      "fetched_at": "2026-12-24T07:44:45.589211+00:00",
+      "path": "articles/2026-12-21-author-grok-bot.md"
     },
     {
       "name": "Grok Botの夜間監視ワークフローと関連GitHubプロジェクト12件",
@@ -64667,6 +64776,37 @@
       "summary": "READMEによると、12のゲームエンジン向けに79個のゲーム開発用Agent Skillsとルーターを提供します。利用者が作りたいものを自然文で伝えると、ルーターがエンジンとタスクを判定し、該当するスキルを読み込む仕組みです。READMEには、Godot、Unity、Unreal、Ebitengine、Phaser、"
     },
     {
+      "name": "SoduWork",
+      "genre": "coding-agent",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿抜粋はSoduWorkをMITライセンスと説明しているが、READMEはMITNC-1.0のライセンスバッジを表示している。ライセンス条件の主張が食い違う。 投稿抜粋は末尾が途中で切れており、そこで述べられた内容は確認できない。READMEは public beta とし、本番利用前の評価を勧めている。ライセンスは投稿のMITという説明とREADMEのMITNC-1.0表示が食い違うため、利用条件をREADMEおよびLICENSEで確認すること。 GitHub APIでライセンスを確認できていません。",
+      "repo": "mdiri-ai/SoduWork",
+      "stars": 10356,
+      "forks": 1054,
+      "open_issues": 94,
+      "size_kb": 128652,
+      "language": "JavaScript",
+      "created": "2026-10-29",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123159319000809563"
+      ],
+      "fetched_at": "2026-12-24T07:45:16.234423+00:00",
+      "path": "entries/coding-agent/mdiri-ai-soduwork.md",
+      "summary": "READMEによると、依頼ごとに受け入れ基準を設定し、作業エージェントと別のレビューエージェントを選び、レビュー不合格時には理由を添えて差し戻せる。依頼者が最終承認するワークフローを提供する。Pi、OpenCode、DeepSeek Harness、Qwen Code、Kimi Code、Codex Harness、C"
+    },
+    {
       "name": "Claude Code Action",
       "genre": "coding-agent",
       "url": "https://github.com/anthropics/claude-code-action",
@@ -85580,6 +85720,37 @@
       "fetched_at": "2026-11-22T13:22:56.685661+00:00",
       "path": "entries/eval/zseven-w-dsh-qa.md",
       "summary": "DeepSeek Harness向けに、エージェントがアプリを操作して調査し、証拠に基づく確認結果を記録する。探索した操作経路を決定的なReplayシナリオとして書き出し、各ステップの再観察とアサーションを行う。レポートはJSON、Markdown、JSONL形式。Browser、Computer、iOS、Androi"
+    },
+    {
+      "name": "Llama-V-JEPA-LM",
+      "genre": "eval",
+      "url": "https://github.com/kkt94/Llama-V-JEPA-LM",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値や比較結果はREADMEの作者側報告で、独立した再測定は確認していない。提示されたREADME範囲には依存関係、実行環境、具体的な実行手順の記載がないため不明。",
+      "repo": "kkt94/Llama-V-JEPA-LM",
+      "stars": 13,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 695,
+      "language": "Python",
+      "created": "2026-11-13",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 12,
+      "commits_90d": 22,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123151760605032516"
+      ],
+      "fetched_at": "2026-12-24T07:44:17.105011+00:00",
+      "path": "entries/eval/kkt94-llama-v-jepa-lm.md",
+      "summary": "READMEによると、固定したV-JEPA 2.1動画エンコーダとQwenまたはLlama系言語モデルを組み合わせ、動画内の動きの方向・速度・順序・カメラ移動・状態変化を扱う動画言語モデルを学習する。学習では通常のキャプション・質問応答データに加え、動画の反転、ミラー、速度変更、イベント順序変更などから作る反実仮想例を"
     },
     {
       "name": "Decision Arena",
@@ -117420,6 +117591,37 @@
       "summary": "READMEでは、USBまたはローカルディスク上にモデルと実行環境を置き、Windows、macOS、LinuxでローカルLLMを起動する構成を説明している。AndroidではTermuxを使う手順も記載。モデルは共有フォルダに配置し、同一Wi-Fi上のスマートフォンやタブレットからUIにアクセスできるとしている。これ"
     },
     {
+      "name": "vLLM Metal",
+      "genre": "model-serving",
+      "url": "https://github.com/vllm-project/vllm-metal",
+      "repo": "vllm-project/vllm-metal",
+      "license": "Apache-2.0",
+      "stars": 2115,
+      "language": "Python",
+      "created": "2025-12-12",
+      "updated": "2026-12-24",
+      "forks": 416,
+      "open_issues": 89,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9125,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのNews欄にある速度・性能の数値はプロジェクト側の報告であり、独立実測としては確認していない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2135828292796342395"
+      ],
+      "fetched_at": "2026-12-24T07:45:57.437382+00:00",
+      "path": "entries/model-serving/vllm-project-vllm-metal.md",
+      "summary": "READMEによると、Apple Silicon Mac上でvLLMを実行するプラグインで、MLXを主要バックエンドとしてMLXとPyTorchを単一のlowering pathに統合する。READMEは、上流vLLMがAPIサーバー、スケジューラー、paged block managerを提供し、mlx_lmがモデル"
+    },
+    {
       "name": "Lyra-326M",
       "genre": "model-serving",
       "url": "https://github.com/luka0x12/Lyra",
@@ -141746,6 +141948,37 @@
       "summary": "静的HTMLファイルをパスワードで暗号化し、パスワード入力画面を持つ静的HTMLを生成します。READMEによると、生成物はブラウザー内のJavaScriptで復号され、バックエンドなしで静的ホスティングに配置できます。CLIは複数ファイルやディレクトリの処理、復号、テンプレートのカスタマイズにも対応すると記載されてい"
     },
     {
+      "name": "Blood",
+      "genre": "other",
+      "url": "https://github.com/anomalyco/blood",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとpre-alphaで、1.0以前は後方互換性がなく、所有権チェッカーには既知の抜けがある。暗号機能とTLSは未監査で本番利用しないよう記載されている。READMEにある機能・性能の説明は作者側の記述で、独立した実測ではない。",
+      "repo": "anomalyco/blood",
+      "stars": 8053,
+      "forks": 254,
+      "open_issues": 1596,
+      "size_kb": 105583,
+      "language": "C",
+      "created": "2026-12-12",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2135811843822363022"
+      ],
+      "fetched_at": "2026-12-24T07:46:33.743891+00:00",
+      "path": "entries/other/anomalyco-blood.md",
+      "summary": "BloodはネイティブコードとWebAssemblyにコンパイルするシステムプログラミング言語。READMEは、ガベージコレクタなしのコンパイル時所有権検査、プロパティベーステスト、有限モデルのモデル検査、構造化並行処理、コンパイル時コード生成を説明している。リポジトリにはUI、SQL、HTTPなどのライブラリも含まれ"
+    },
+    {
       "name": "Stride",
       "genre": "other",
       "url": "https://github.com/stride3d/stride",
@@ -157228,6 +157461,37 @@
       "fetched_at": "2026-12-22T01:58:33.732984+00:00",
       "path": "entries/other/zuhairhalawa-advisoryguard.md",
       "summary": "READMEによると、GitHub Security Advisory／OSVレコードのJSONを編集前後で比較し、severityの削除やpackage名の変更など、確認を要する差分を表示するCLI。OSV JSON schemaでの検証、JSONとYAML入力、Gitオブジェクトから変更ファイルを比較するgit-d"
+    },
+    {
+      "name": "Support Fins",
+      "genre": "other",
+      "url": "https://github.com/gittrahan/support-fins",
+      "repo": "gittrahan/support-fins",
+      "license": "MIT",
+      "stars": 1212,
+      "language": "JavaScript",
+      "created": "2026-07-25",
+      "updated": "2026-12-24",
+      "forks": 170,
+      "open_issues": 22,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 24924,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・検証状況・強度に関する記述は作者による説明で、独立した実機検証ではない。特に「最大約3倍強い」という記述の条件や再現性はREADME内で確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2135847094523252792"
+      ],
+      "fetched_at": "2026-12-24T07:45:40.648413+00:00",
+      "path": "entries/other/gittrahan-support-fins.md",
+      "summary": "STL、3MF、STEP、OBJを読み込み、モデルの向きを調整して、ブレークアウェイ式のサポートフィンを追加し、STLまたは3MFで出力するブラウザアプリ。READMEによると、向き候補の評価、オーバーハング検出、ベッド到達性の表示、Sway bracesなども備える。READMEはブラウザ内で処理し、アップロード・イ"
     },
     {
       "name": "Alipay Easy SDK",
