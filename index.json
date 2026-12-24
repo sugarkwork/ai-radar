@@ -1,5 +1,5 @@
 {
-  "count": 7281,
+  "count": 7290,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13209,6 +13209,37 @@
       "summary": "READMEによると、参照画像をもとに、画像を扱えるモデルがBlender Pythonコードを段階的に作成し、ヘッドレスBlenderで実行します。結果を複数方向からレンダリングして参照画像と比較し、その情報をモデルへ返して調整します。Web UIで生成過程を確認でき、生成後もチャットで変更を依頼できます。空間補助機"
     },
     {
+      "name": "Live2D風 キャラクタービューア",
+      "genre": "3d-motion",
+      "url": "https://github.com/kumi0708/Live2D-like",
+      "repo": "kumi0708/Live2D-like",
+      "license": "unknown",
+      "stars": 26,
+      "language": "JavaScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 8726,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、目・口・揺れの根元などの座標は作例イラストに合わせて手動設定され、別のイラストでは調整が必要と説明されている。動作や再現性は独立確認していないため、未検証。Nano Banana 3によるパーツ分割の説明もREADME記載に基づく。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133849765360402493"
+      ],
+      "fetched_at": "2026-12-24T05:46:37.923193+00:00",
+      "path": "entries/3d-motion/kumi0708-live2d-like.md",
+      "summary": "パーツに分割したイラストをブラウザ上で三角形メッシュにして動かす。READMEの説明では、マウスに合わせて顔と目が動き、まばたき・呼吸・髪や羽の揺れが自動で加わる。クリックで跳ね、ドラッグでキャラクターを引っぱり、配置編集モードでパーツの移動・拡大縮小・回転もできる。Cubism SDKは使わず、Cubismモデルファ"
+    },
+    {
       "name": "Posewright",
       "genre": "3d-motion",
       "url": "https://github.com/Rightey/posewright",
@@ -24134,6 +24165,37 @@
       "last_release_at": "2026-11-22",
       "path": "entries/agent-framework/bowenliang123-dsh-context.md",
       "summary": "DSHのコンテキスト管理を補助すると紹介されたdsh-context。"
+    },
+    {
+      "name": "Monid",
+      "genre": "agent-framework",
+      "url": "https://github.com/monid-ai/monid",
+      "repo": "monid-ai/monid",
+      "license": "MIT",
+      "stars": 5433,
+      "language": "TypeScript",
+      "created": "2026-08-26",
+      "updated": "2026-12-24",
+      "forks": 780,
+      "open_issues": 264,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5586,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xGky/status/2133856042274422872"
+      ],
+      "fetched_at": "2026-12-24T05:42:30.231688+00:00",
+      "path": "entries/agent-framework/monid-ai-monid.md",
+      "summary": "READMEによると、Monidは複数プロバイダーのツールを共通の接続層から扱う仕組みです。discoverはタスクに応じてツール候補を並べ、各候補の価格、稼働状況、観測されたp50・p95レイテンシーと、より安価または適合する候補のヒントを返すと説明されています。READMEは2,000超のツールと72超のプロバイダ"
     },
     {
       "name": "Exact",
@@ -67098,6 +67160,37 @@
       "summary": "CodexとClaude Code向けの共有スキル群を使い、Three.jsのブラウザーゲーム制作を支援する。ディレクタースキルがゲームプレイ、グラフィックス、UI、アセット生成、音声、デバッグ、リリース検証を適宜振り分ける。ゲーム用の雛形、決定論的テストフック、seed付き乱数、Playwrightのテストテンプレー"
     },
     {
+      "name": "TeaQL Agent Kit",
+      "genre": "coding-agent",
+      "url": "https://github.com/teaql/teaql-agent-kit",
+      "repo": "teaql/teaql-agent-kit",
+      "license": "MIT",
+      "stars": 2832,
+      "language": "TypeScript",
+      "created": "2018-12-17",
+      "updated": "2026-12-23",
+      "forks": 955,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 37,
+      "size_kb": 40375,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの利点に関する記述は作者による説明で、独立した実測結果として確認したものではない。実行時の制御機能は使用するアダプターと入口に依存し、標準ワークフローではネットワーク接続が必要で、モデル内容が設定済みサービスに送信されるとREADMEに記載されている。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2133857292668018795"
+      ],
+      "fetched_at": "2026-12-24T05:43:37.798410+00:00",
+      "path": "entries/coding-agent/teaql-teaql-agent-kit.md",
+      "summary": "READMEでは、KSMLでドメインモデルを定義し、評価・修復後に型付きクエリ／式APIなどを生成してアプリケーションを実装・検証するワークフローを説明している。別コンポーネントとして、エージェントのコンテキスト寿命、ファイルアクセス方針、制御されたツール、ホストアダプターを提供するAgent Context Kitも"
+    },
+    {
       "name": "Pixel2Motion",
       "genre": "coding-agent",
       "url": "https://github.com/nolangz/pixel2motion",
@@ -100626,6 +100719,37 @@
       "summary": "READMEには、物理学・数学などの講義動画コースが分野別に掲載されています。例として、MIT OpenCourseWare、Yale、Stanford、Caltechなどのコースや動画プレイリストへのリンクがあります。"
     },
     {
+      "name": "90s Cursor Effects",
+      "genre": "link-asset",
+      "url": "https://github.com/tholman/cursor-effects",
+      "repo": "tholman/cursor-effects",
+      "license": "unknown",
+      "stars": 4117,
+      "language": "JavaScript",
+      "created": "2016-01-15",
+      "updated": "2026-12-23",
+      "forks": 273,
+      "open_issues": 18,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 201,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/awe0_io/status/2135597067469025577"
+      ],
+      "fetched_at": "2026-12-24T05:49:56.843499+00:00",
+      "path": "entries/link-asset/tholman-cursor-effects.md",
+      "summary": "Webページ上で、Rainbow Cursor、Emoji Rain、Elastic Emoji、Ghost Following、Trailing Cursor、Text Flag Cursor、Following Dot、Bubbles Particles、Snowflake Particles、Fairy Dust"
+    },
+    {
       "name": "Recursive Sans & Mono",
       "genre": "link-asset",
       "url": "https://github.com/arrowtype/recursive",
@@ -100870,6 +100994,37 @@
       "fetched_at": "2026-12-22T22:46:42.654977+00:00",
       "path": "entries/link-asset/tameemsafi-typewriterjs.md",
       "summary": "文字列を1文字ずつ表示・削除するタイプライター風アニメーションをWebページに追加できます。文字列のループ、カーソル表示、入力・削除速度の設定、文字列のHTML表示、絵文字などを分割するカスタム関数に対応します。READMEでは、SafariでArabicやThaiなどのスクリプトの文字整形を改善する設定も説明されてい"
+    },
+    {
+      "name": "Cursify",
+      "genre": "link-asset",
+      "url": "https://github.com/ui-layouts/cursify",
+      "repo": "ui-layouts/cursify",
+      "license": "unknown",
+      "stars": 2156,
+      "language": "TypeScript",
+      "created": "2024-11-24",
+      "updated": "2026-12-19",
+      "forks": 106,
+      "open_issues": 11,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 2949,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでライセンス、商用利用条件、帰属表示、対応形式・バージョンは確認できない。元投稿が述べるカーソルライブラリとしての内容もREADMEからは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/awe0_io/status/2135597067469025577"
+      ],
+      "fetched_at": "2026-12-24T05:49:56.651399+00:00",
+      "path": "entries/link-asset/ui-layouts-cursify.md",
+      "summary": "READMEのフォルダ構成には、ボタン、カード、フッター、スクロールアニメーションなどのUIコンポーネントが記載されている。README上でカーソルライブラリは確認できない。"
     },
     {
       "name": "React CountUp",
@@ -110486,6 +110641,37 @@
       "fetched_at": "2026-12-21T03:22:36.090011+00:00",
       "path": "entries/mcp-server/kyanitelabs-kinocut.md",
       "summary": "公式READMEは、Kinocutをローカルで動く動画編集MCPサーバー、Pythonクライアント、kino CLIとして説明しています。動画のトリミング、結合、字幕付け、リサイズ、変換、音声処理、品質確認などの操作をエージェントから利用できます。編集内容を確認してから実行する計画機能も案内されています。これらはREA"
+    },
+    {
+      "name": "svgdiagram",
+      "genre": "mcp-server",
+      "url": "https://github.com/tonyzedginidze/svgdiagram",
+      "repo": "tonyzedginidze/svgdiagram",
+      "license": "unknown",
+      "stars": 316,
+      "language": "JavaScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-24",
+      "forks": 21,
+      "open_issues": 1,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 17880,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはAGPL-3.0と「Free Outputs」を掲げているが、LICENSE本文が提示されていないため、出力物の商用利用条件や帰属要否は確認できていない。投稿にあるPNG・PDF出力とMCPツール数も、確認できたREADME本文では裏付けられていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2133846673583378890"
+      ],
+      "fetched_at": "2026-12-24T05:48:41.410300+00:00",
+      "path": "entries/mcp-server/tonyzedginidze-svgdiagram.md",
+      "summary": "READMEによると、1,073種類のSVG図テンプレートをJSONからローカルで描画する。テンプレートは27カテゴリに分類され、レイアウトコードがフォント計測を使って配置し、フォントを埋め込んだSVGを生成する。スタイル、明暗表示、カラーパレット、透明背景を設定できると説明されている。"
     },
     {
       "type": "repo",
@@ -122033,6 +122219,30 @@
       "fetched_at": "2026-12-15T08:36:00.769705+00:00",
       "path": "models/model-serving/ressl-gemma-4-31b-it-uncensored-gguf.md",
       "summary": "Gemma 4 31B instructをabliterationしたテキスト専用GGUFモデル。配布ページは量子化版をq8_0からq2_kまで掲載し、llama.cpp、Ollama、LM Studioでの利用を案内している。配布者は拒答テストの結果を報告しているが、独立実測として確認した値ではない。"
+    },
+    {
+      "name": "Gemma-4-12B-Heretic-Abliterated-iMatrix-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/culturerevolt/gemma-4-12b-heretic-abliterated-GGUF",
+      "model": "culturerevolt/gemma-4-12b-heretic-abliterated-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者は推論・多モーダル能力の維持を説明しているが、この派生版での独立評価は確認できない。配布ページのVRAM推奨値も配布者の目安であり、実機での必要量はコンテキスト長や実行環境に左右される。投稿の「12GBで余裕」は一律には確認できない。",
+      "downloads": 277301,
+      "likes": 141,
+      "created": "2026-06-05",
+      "updated": "2026-06-05",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mingzi206/status/2123081535914213723"
+      ],
+      "fetched_at": "2026-12-24T05:46:35Z",
+      "path": "models/model-serving/culturerevolt-gemma-4-12b-heretic-abliterated-gguf.md",
+      "summary": "Gemma 4 12Bを基にした、複数サイズの量子化GGUFモデルをローカル推論に利用できる。配布ページには拒答を抑えるための重み編集を行った派生版と説明されている。"
     },
     {
       "name": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
@@ -170741,6 +170951,37 @@
       "summary": "ゲームマップの平面配置を編集し、3D表示で高さなどを確認できます。マップは layout.json（任意で plants.json も使用）で管理され、重なりやドアの塞がりを警告するfit checkがあります。Applyボタンはプロジェクト固有のビルド手順を実行できます。"
     },
     {
+      "name": "Patalight",
+      "genre": "other",
+      "url": "https://github.com/Slyre/patalight",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにリポジトリのライセンス記載がなく、API上もライセンスはunknownです。コードや素材の利用条件は確認できていません。READMEの測定例は作者の報告で、実際のモデル出力に対する閾値の有効性は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Slyre/patalight",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 470637,
+      "language": "TypeScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 15,
+      "commits_90d": 15,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133857303182934105"
+      ],
+      "fetched_at": "2026-12-24T05:42:07.062313+00:00",
+      "path": "entries/other/slyre-patalight.md",
+      "summary": "READMEによると、Patalightは収集した光を持つ生き物5体で自動戦闘するオフライン対応ゲームです。16系統・48体の生き物が登場します。リポジトリには、Nano Banana 3のスプライト画像を整形・検査するCLIツールも含まれます。"
+    },
+    {
       "name": "Pay Small Check",
       "genre": "other",
       "url": "https://github.com/ahmardchain/pay-small-check",
@@ -194962,6 +195203,37 @@
       "fetched_at": "2026-12-07T03:53:45.474291+00:00",
       "path": "entries/video-gen/ifm-ai-pan2.md",
       "summary": "READMEでは、現在の観測（任意の画像とテキスト）とテキストで記述した行動をもとに、最大20秒の動画として世界の変化をシミュレートする汎用世界モデルと説明されている。リポジトリには知覚推論バックボーンの学習コード、推論コード、概念推論器のプロンプトとエージェントスキルが含まれる。"
+    },
+    {
+      "name": "qm-muse-skill",
+      "genre": "video-gen",
+      "url": "https://github.com/hiwise/qm-muse-skill",
+      "repo": "hiwise/qm-muse-skill",
+      "license": "MIT",
+      "stars": 130,
+      "language": "unknown",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "forks": 30,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 20,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者はMuse Agentでの一連の自動処理を述べているが、このリポジトリのREADMEだけでは投稿の実行環境や再現結果を確認できない。各Skillの実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2133859834583810534"
+      ],
+      "fetched_at": "2026-12-24T05:43:39.659032+00:00",
+      "path": "entries/video-gen/hiwise-qm-muse-skill.md",
+      "summary": "READMEによると、rea-videoは参考動画のカット分けや制作方式の判定、分镜表と复刻方案の作成を支援する。ai-video-replicaは规格確認、人物デザインの固定、カットごとの生成、拼装、抽帧確認、偏差の報告を扱う。volcengine-doubaoは旁白・効果音・背景音楽を混合した音声生成、固定音色や参"
     },
     {
       "name": "Vidu S3 Avatar",
