@@ -1,5 +1,5 @@
 {
-  "count": 7036,
+  "count": 7041,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -36163,6 +36163,24 @@
       "path": "articles/2023-08-10-author-audioldm-2-learning-holistic-audio-generation-with-self-supervised-pretraining.md"
     },
     {
+      "name": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2612.31345v1",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順の実用性・再現性は独立に確認されていない。論文の記述に基づく内容であり、性能値や実機結果も著者らの報告である。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/itarutomy/status/2135880635839328566"
+      ],
+      "fetched_at": "2026-12-24T01:15:04.052612+00:00",
+      "path": "articles/2026-12-18-author-aurorua-training-vlms-into-open-source-robot-use-agents-with-reflective-fine-tun.md"
+    },
+    {
       "name": "Axion 1.0: Open Agent Foundation Models, Simplified",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.03233",
@@ -42325,6 +42343,24 @@
       "path": "articles/2026-12-18-author-how-we-built-hologram-our-most-powerful-way-to-connect.md"
     },
     {
+      "name": "How We Built Muse Network",
+      "genre": "article",
+      "url": "https://muse.ai/blog/how-we-built-muse-network",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-12-21公開の著者による設計説明であり、記載された安全性や動作を独立に検証した資料ではありません。実用性・再現性も未確認です。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Maxy0524/status/2135725815937827179"
+      ],
+      "fetched_at": "2026-12-24T01:18:16.902261+00:00",
+      "path": "articles/2026-12-21-author-how-we-built-muse-network.md"
+    },
+    {
       "name": "How a deepfake of Marco Rubio exposed the alarming ease of AI voice scams",
       "genre": "article",
       "url": "https://fortune.com/2025/07/10/deepfake-marco-rubio-ai-voice-scams/",
@@ -43287,6 +43323,24 @@
       ],
       "fetched_at": "2026-12-23T22:24:05.306166+00:00",
       "path": "articles/2026-11-17-author-introducing-chatgpt-for-sales.md"
+    },
+    {
+      "name": "Introducing Claude 3D Builds, now in beta",
+      "genre": "article",
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式記事の説明に基づく登録で、実用性・再現性は独立に確認していない。荷重や安全に関わる部品について、シミュレーションは初期推定にすぎず、実物での試験が必要と記事に記載。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Maxy0524/status/2135725815937827179"
+      ],
+      "fetched_at": "2026-12-24T01:18:53.031979+00:00",
+      "path": "articles/2026-12-21-author-introducing-claude-3d-builds-now-in-beta.md"
     },
     {
       "name": "Introducing EmbeddingGemma for Biomedicine",
@@ -140709,6 +140763,37 @@
       "summary": "READMEによると、唐詩・宋詞・元曲など近40万首を収録する中国古詩詞APIサービス。REST、GraphQL、MCPを提供し、全文・タイトル・本文・作者検索、作者・朝代・体裁による分類、ランダム取得、簡体字と繁体字の切替に対応すると説明されている。意味検索はオプションで、ベクトルファイルと埋め込みAPIが必要。"
     },
     {
+      "name": "fheroes2",
+      "genre": "other",
+      "url": "https://github.com/ihhub/fheroes2",
+      "repo": "ihhub/fheroes2",
+      "license": "GPL-2.0",
+      "stars": 3776,
+      "language": "C++",
+      "created": "2019-08-30",
+      "updated": "2026-12-22",
+      "forks": 552,
+      "open_issues": 442,
+      "commits_30d": 24,
+      "commit_cadence": "daily",
+      "commits_90d": 98,
+      "size_kb": 189232,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "OS別の実行条件や導入手順の詳細は、添付READMEでは確認できていない。原作ゲームとそのリソースの権利はUbisoftに移転したとREADMEに記載されており、プロジェクトは原作の購入または無料デモの利用を案内している。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123023430152810995"
+      ],
+      "fetched_at": "2026-12-24T01:17:49.837602+00:00",
+      "path": "entries/other/ihhub-fheroes2.md",
+      "summary": "Heroes of Might and Magic IIのゲームエンジンを一から再実装したプロジェクト。高解像度グラフィックス、AI、ゲームプレイやロジックの改善、修正、UI改善をREADMEで機能として説明している。"
+    },
+    {
       "name": "HeroUI Native",
       "genre": "other",
       "url": "https://github.com/heroui-inc/heroui-native",
@@ -147695,6 +147780,37 @@
       "fetched_at": "2026-11-17T23:19:26.106033+00:00",
       "path": "entries/other/requests-cache-requests-cache.md",
       "summary": "requestsのSessionに近い使い方でHTTP応答をキャッシュし、SQLite、Redis、MongoDB、DynamoDBなどの保存先に対応するとREADMEは説明しています。Cache-Controlヘッダーや独自の有効期限を設定できます。キャッシュ済み応答の速度はREADMEで「sub-milliseco"
+    },
+    {
+      "name": "AI Engineering: Hands-on",
+      "genre": "other",
+      "url": "https://github.com/Ramakm/AI-Engineering",
+      "repo": "Ramakm/AI-Engineering",
+      "license": "MIT",
+      "stars": 1503,
+      "language": "Jupyter Notebook",
+      "created": "2025-11-24",
+      "updated": "2026-12-14",
+      "forks": 315,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 114953,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載内容はREADMEに記載された作者の説明に基づく。実用性や手順の再現性は未確認。実行環境・依存関係の詳細はREADME本文から確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135872076443537848"
+      ],
+      "fetched_at": "2026-12-24T01:19:43.741906+00:00",
+      "path": "entries/other/ramakm-ai-engineering.md",
+      "summary": "READMEでは、数学とPyTorchの基礎、ニューラルネットワークの構築、Transformerの注意機構、RAG、OCRを扱うと説明されている。追加資料としてLLMの基礎、ファインチューニング、機械学習モデル実装、深層学習プロジェクト、YouTube字幕取得用MCPサーバーなども掲載されている。"
     },
     {
       "name": "WrapPin",
