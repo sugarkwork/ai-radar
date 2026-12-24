@@ -1,5 +1,5 @@
 {
-  "count": 7612,
+  "count": 7617,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -23207,6 +23207,37 @@
       "summary": "公式READMEの説明では、企業の探索、企業サイト上の購買シグナル確認、意思決定者の探索、メールアドレスの確認、個別メールの作成・送信、返信対応を行うアウトリーチ用パイプライン。確認後に止めて、sellbird exportでCSVを書き出す使い方も説明されている。Claude Code、Claude desktop、"
     },
     {
+      "name": "Cloudflare OS",
+      "genre": "agent-framework",
+      "url": "https://github.com/cloudflare/cloudflare-os",
+      "repo": "cloudflare/cloudflare-os",
+      "license": "Apache-2.0",
+      "stars": 12200,
+      "language": "TypeScript",
+      "created": "2026-04-15",
+      "updated": "2026-12-24",
+      "forks": 1543,
+      "open_issues": 288,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 113728,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはearly accessと説明し、v2は開発中でrough edgesがあるとしている。セキュリティ上の効果や実用性はREADME記載の説明であり、独立検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xGky/status/2133747074214613346"
+      ],
+      "fetched_at": "2026-12-24T13:40:54.588314+00:00",
+      "path": "entries/agent-framework/cloudflare-cloudflare-os.md",
+      "summary": "公式READMEによると、会社の運用知識を事前に含めたAgentチャットUI、Agentで小規模アプリ（gadgets）を作成して共有するためのサンドボックス環境、Agentとアプリに制約を適用するGatekeepersを提供する。Gatekeepersは外部サービスへのアクセスを仲介し、認可、対象リソースへのアクセス"
+    },
+    {
       "name": "Ekko Studio",
       "genre": "agent-framework",
       "url": "https://github.com/EKKOLearnAI/ekko-studio",
@@ -38809,6 +38840,22 @@
       "path": "articles/2026-12-18-author-beyond-traditional-production-the-filmmaker-embracing-artificial-intelligence.md"
     },
     {
+      "name": "Big Ideas 2027: Part 1",
+      "genre": "article",
+      "url": "https://a16z.com/newsletter/big-ideas-2027-part-1/",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2133744083785171005"
+      ],
+      "fetched_at": "2026-12-24T13:43:15.100204+00:00",
+      "path": "articles/2026-12-16-author-big-ideas-2027-part-1.md"
+    },
+    {
       "name": "BioNeMo Inference Runtime 0.3.0 リリースノート",
       "genre": "article",
       "url": "https://docs.nvidia.com/bionemo/inference-runtime/release-notes/0.3.0",
@@ -50810,6 +50857,24 @@
       ],
       "fetched_at": "2026-12-22T06:36:56.605979+00:00",
       "path": "articles/2026-11-12-author-only-as-safe-as-the-weakest-agent-a-break-that-appears-only-when-the-system-is-m.md"
+    },
+    {
+      "name": "Open Source Inference Engine Is Dead",
+      "genre": "article",
+      "url": "https://x.com/i/article/2133489373236846593",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X記事本文は取得できず、記事中の具体的な論拠・事例・技術的主張は未確認です。公式ブログの掲載情報から確認できるのはタイトル、公開日、主題の概要までです。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/kenz4788/status/2133739754776850636"
+      ],
+      "fetched_at": "2026-12-24T13:49:02.756233+00:00",
+      "path": "articles/2026-12-17-author-open-source-inference-engine-is-dead.md"
     },
     {
       "name": "Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer",
@@ -102373,6 +102438,37 @@
       ],
       "fetched_at": "2026-12-23T22:13:12.320710+00:00",
       "path": "articles/2026-12-18-author-comfyui.md"
+    },
+    {
+      "name": "ComfyUI-H3Image-SmallRefs",
+      "genre": "image-gen",
+      "url": "https://github.com/sepiablue-ai/ComfyUI-H3Image-SmallRefs",
+      "repo": "sepiablue-ai/ComfyUI-H3Image-SmallRefs",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度と出力品質の比較はREADME記載の作者による各条件1回の計測・確認で、独立検証は未実施。ref_long_edgeは512 pxのみ確認済み。作者はComfyUI内部のminimax_refs形式に依存し、ComfyUI側の仕様変更で動作しなくなる可能性を記載。",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 26,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-11-17",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2123247596684898349"
+      ],
+      "fetched_at": "2026-12-24T13:46:33.178354+00:00",
+      "path": "entries/image-gen/sepiablue-ai-comfyui-h3image-smallrefs.md",
+      "summary": "MiniMax-H3-Image用の非公式ComfyUIカスタムノード。1枚目の参照画像は標準ノードと同様に処理し、2枚目以降はref_long_edgeで指定した長辺サイズに縦横比を保って調整します。既定値は512 px。"
     },
     {
       "name": "DepthDriver",
@@ -165863,6 +165959,37 @@
       "fetched_at": "2026-12-21T08:27:36.785752+00:00",
       "path": "entries/other/aicodedecode-awesome-muse-skills.md",
       "summary": "Muse向けのエージェントスキルをカテゴリ別に探し、SKILL.mdを閲覧・コピーする。輸入スキルは個別の出典とライセンスを確認する。"
+    },
+    {
+      "name": "MeshPy",
+      "genre": "other",
+      "url": "https://github.com/inducer/meshpy",
+      "repo": "inducer/meshpy",
+      "license": "unknown",
+      "stars": 593,
+      "language": "C++",
+      "created": "2011-11-11",
+      "updated": "2026-12-18",
+      "forks": 115,
+      "open_issues": 19,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 1688,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではTriangleとTetGenの同梱を確認できるが、ライセンス条件、依存関係、実行条件、具体的な利用手順は提示された資料から確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2133748787399340096"
+      ],
+      "fetched_at": "2026-12-24T13:44:52.862415+00:00",
+      "path": "entries/other/inducer-meshpy.md",
+      "summary": "Pythonインターフェースを通じて、Triangleで2D三角形メッシュ、TetGenで3D四面体メッシュを生成する。READMEによると、両ツールは若干変更された版がパッケージに含まれる。"
     },
     {
       "name": "Robotic",
