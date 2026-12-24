@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 7623 件 — リポジトリ 5109, リンク集 217, モデル 510, 記事 1770, プロンプト 17 / ⚑ 要確認 6537 件
+収録 7628 件 — リポジトリ 5112, リンク集 217, モデル 511, 記事 1771, プロンプト 17 / ⚑ 要確認 6542 件
 
-## リポジトリ（5109）
+## リポジトリ（5112）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1556）
+### その他（1558）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -256,6 +256,7 @@
 | [Radix Primitives](entries/other/radix-ui-primitives.md) ⚑ | 19,556 | 1,332 | 月次 | 0 | 2026-10-14 | 2026-11-24 | 2026-12-24 | MIT |
 | [Kap](entries/other/wulkano-kap.md) ⚑ | 19,432 | 901 | 停滞 | 0 | 2024-11-12 | 2026-11-22 | 2026-12-24 | MIT |
 | [Audacity](entries/other/audacity-audacity.md) ⚑ | 19,374 | 2,793 | 毎日 | 100+ | 2026-12-18 | 2026-12-19 | 2026-12-24 | unknown |
+| [OpenCore Legacy Patcher](entries/other/dortania-opencore-legacy-patcher.md) ⚑ | 19,370 | 2,111 | 週次 | 14 | 2026-12-24 | 2026-12-24 | 2026-12-24 | unknown |
 | [Open source games](entries/other/bobeff-open-source-games.md) ⚑ | 19,177 | 1,943 | 停滞 | 0 | 2026-02-25 | 2026-12-24 | 2026-12-24 | CC0-1.0 |
 | [ai-goofish-monitor](entries/other/usagi-org-ai-goofish-monitor.md) ⚑ | 19,101 | 3,116 | 月次 | 0 | 2026-10-10 | 2026-11-10 | 2026-12-24 | MIT |
 | [Screenity](entries/other/alyssaxuu-screenity.md) ⚑ | 19,006 | 1,552 | 月次 | 2 | 2026-11-20 | 2026-11-22 | 2026-12-24 | GPL-3.0 |
@@ -1297,6 +1298,7 @@
 | [开口小岛 · Speaking Island](entries/other/modengsir-speaking-island.md) ⚑ | 171 | 27 | 停滞 | 0 | 2026-10-22 | 2026-12-23 | 2026-12-24 | MIT |
 | [remove-accents](entries/other/tyxla-remove-accents.md) ⚑ | 170 | 34 | 停滞 | 0 | 2025-07-21 | 2026-12-20 | 2026-12-24 | MIT |
 | [Diorama](entries/other/carlesrojas-ha-diorama.md) ⚑ | 163 | 23 | 毎日 | 71 | 2026-11-17 | 2026-11-30 | 2026-12-24 | MIT |
+| [喵扑（Miaopu）](entries/other/kiritoxdone-miaopu.md) ⚑ | 161 | 6 | 週次 | 14 | 2026-12-18 | 2026-12-24 | 2026-12-24 | GPL-3.0 |
 | [py5](entries/other/py5coding-py5.md) | 160 | 12 | 停滞 | 0 | 2026-10-13 | 2026-12-12 | 2026-12-24 | LGPL-2.1 |
 | [AI Engineering Fundamentals](entries/other/elrincondeldev-ai-engineering-fundamentals.md) | 156 | 16 | 月次 | 0 | 2026-11-12 | 2026-12-23 | 2026-12-24 | MIT |
 | [DeepSearch](entries/other/techenthusiast167-deepsearch.md) ⚑ | 156 | 24 | 停滞 | 0 | 2025-12-24 | 2026-11-19 | 2026-12-24 | unknown |
@@ -2849,7 +2851,7 @@
 | [VRM Motion Engine](entries/3d-motion/takago-vrm-motion-engine.md) ⚑ | 0 | 0 | 毎日 | 44 | 2026-12-20 | 2026-12-23 | 2026-12-24 | MIT |
 | [realtime-3d-reconstruction](entries/3d-motion/amitkuma-1234-realtime-3d-reconstruction.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-12-17 | 2026-12-23 | 2026-12-24 | MIT |
 
-### エージェント基盤・スキル集（503）
+### エージェント基盤・スキル集（504）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3200,6 +3202,7 @@
 | [BotArk](entries/agent-framework/qybaihe-botark.md) ⚑ | 416 | 61 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-24 | MIT |
 | [Oh My Hermes (OMH)](entries/agent-framework/witt3rd-oh-my-hermes.md) ⚑ | 412 | 38 | 停滞 | 0 | 2026-09-27 | 2026-12-21 | 2026-12-24 | MIT |
 | [LLM Consortium](entries/agent-framework/irthomasthomas-llm-consortium.md) ⚑ | 410 | 42 | 停滞 | 0 | 2026-09-05 | 2026-11-27 | 2026-12-24 | Apache-2.0 |
+| [build-ai-agents-free](entries/agent-framework/moh4696-build-ai-agents-free.md) ⚑ | 406 | 117 | 停滞 | 0 | 2026-07-08 | 2026-12-24 | 2026-12-24 | MIT |
 | [Bot HQ](entries/agent-framework/nickvasilescu-bot-hq.md) ⚑ | 398 | 169 | 週次 | 13 | 2026-11-21 | 2026-12-17 | 2026-12-24 | MIT |
 | [Alibaba Cloud AutoWonder](entries/agent-framework/aliyun-alibabacloud-autowonder.md) ⚑ | 396 | 74 | 毎日 | 23 | 2026-12-21 | 2026-12-21 | 2026-12-24 | MIT |
 | [pi-workflow](entries/agent-framework/agwab-pi-workflow.md) ⚑ | 393 | 16 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-24 | MIT |
@@ -5757,7 +5760,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（510）
+## モデル（511）
 
 ### モデル推論・配信（179）
 
@@ -6549,10 +6552,12 @@
 - **[lucidml/gta](models/video-gen/lucidml-gta.md)**
   - 公式モデルカードによると、開始画像1枚とキー入力から動画を1フレームずつ生成し、ブラウザーへ配信する対話型ワールドモデル。GTAモデルにはテキスト入力がなく、ゲームエンジンではなくモデルがフレームを生成すると作者は説明している。実用性能や再現性は独立検証していない。
 
-### 音声・TTS（42）
+### 音声・TTS（43）
 
 - **[ACE Music V1 Flash](models/tts-audio/ace-music-ace-music-v1-flash.md)** ⚑
   - 説明文と任意の歌詞から、最大10分・48 kHzステレオの楽曲を生成するモデルとして紹介されている。歌唱またはインストゥルメンタルに対応し、ABC記譜による旋律・コードの作成や、既存曲のカバー機能もREADMEに記載。
+- **[AI Maid K2-3481 Multilingual](models/tts-audio/uezo-maid-k2-3481-multilingual.md)** ⚑
+  - 日本語・英語・中国語のテキスト音声合成用モデル。作者はStyle-Bert-VITS2 2.7.0の通常版向けと説明しています。
 - **[Chotu-TTS v0.3](models/tts-audio/kingnish-chotu-tts-v0.3.md)** ⚑
   - 英語テキストから24 kHzモノラル音声を生成するTTSモデル。モデルカードには8種類の米国・英国英語の音声と、音声チャンクを生成するストリーミング機能が記載されています。作者の記載ではINT8 ONNX版の一つは0.973 MB、約96倍速、別のINT8版は1.282 MB、125倍速です。これらは作者側の提示値です
 - **[Cohere Transcribe 2 Nano](models/tts-audio/coherelabs-cohere-transcribe-2.0-nano.md)**
@@ -6818,9 +6823,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1770）
+## 記事（1771）
 
-### 記事（1502）
+### 記事（1503）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -7143,6 +7148,7 @@
 - **[ComfyUI で監督ごとの撮り方を試す Director Storyboard ノードの解説](articles/2026-11-13-author-comfyui-director-storyboard.md)** ⚑
 - **[ComfyUI ノード ObsSplat 動画拡大とコマ補間](articles/2026-12-18-author-comfyui-obssplat.md)**
 - **[ComfyUI-Easy-Useの脆弱性と対処法](articles/2026-11-13-author-comfyui-easy-use.md)** ⚑
+- **[ComfyUIで複数人物を入れ替える動画ワークフローの紹介](articles/2026-11-19-author-comfyui.md)** ⚑
 - **[ComfyUIノード Hunyuan-Trellis2-ROCm：既存メッシュにTRELLIS.2でPBRテクスチャを生成する手順](articles/2026-12-15-author-comfyui-hunyuan-trellis2-rocm-trellis.2-pbr.md)** ⚑
 - **[Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription](articles/2026-11-04-author-confucius4-r2t2-a-stable-prefix-streaming-asr-model-for-real-real-time-transcrip.md)** ⚑
 - **[Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression](articles/2026-12-17-author-contention-aware-on-device-llm-inference-with-quality-predicted-kv-cache-compres.md)** ⚑
@@ -9467,6 +9473,7 @@
 - [BotArk](entries/agent-framework/qybaihe-botark.md) — unverified / アカウント分離、プロキシの障害時遮断、暗号化、重複送信防止の保証は作者の説明。各サービスの利用規約への適合性は未確認。
 - [Oh My Hermes (OMH)](entries/agent-framework/witt3rd-oh-my-hermes.md) — unverified / unverified。READMEに記載された機能・手順の実用性と再現性は未確認。READMEの要件はHermes Agent v0.7.0以上。任意のプラグインにはPython 3.10以上とpyyamlが必要。
 - [LLM Consortium](entries/agent-framework/irthomasthomas-llm-consortium.md) — unverified / 一次資料で未確認: 実行条件。
+- [build-ai-agents-free](entries/agent-framework/moh4696-build-ai-agents-free.md) — unverified / GroqやGeminiの無料枠、カード要否、モデルの提供状況は変わる可能性がある。README記載の料金・利用条件は公式の料金表やAPI文書で独立確認していないため、現行条件は不明。
 - [Bot HQ](entries/agent-framework/nickvasilescu-bot-hq.md) — unverified / 実用性・再現性は独立確認していない。README記載の導入にはOrgo上のLinuxコンピューター、Hermes、Node.js 22以上、Googleサインイン設定、および設定に応じたxAI・Composio等の認証情報が必要。README記載の仕様・機能は作者側の説明であり、独立実測ではない。
 - [Alibaba Cloud AutoWonder](entries/agent-framework/aliyun-alibabacloud-autowonder.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [pi-workflow](entries/agent-framework/agwab-pi-workflow.md) — unverified / 一次資料で未確認: 実行条件。
@@ -9883,6 +9890,7 @@
 - [Comfy Tatami: Open-weight PBR Material Estimation, Free for Commercial Use](articles/2026-12-16-author-comfy-tatami-open-weight-pbr-material-estimation-free-for-commercial-use.md) — unverified / 記事に記載された機能、商用利用条件、手順はComfyの説明に基づきます。独立した動作確認や実用性・再現性は未確認です。
 - [ComfyUI で監督ごとの撮り方を試す Director Storyboard ノードの解説](articles/2026-11-13-author-comfyui-director-storyboard.md) — unverified / unverified。記事にある実行時間・出力例は独立に再現確認していない。実用性と再現性は利用環境や接続するモデルに依存し、未確認。
 - [ComfyUI-Easy-Useの脆弱性と対処法](articles/2026-11-13-author-comfyui-easy-use.md) — unverified / 記事は2026年11月13日公開。CERT/CCはバージョン1.4.1以前が影響を受けるとし、拡張機能の削除または信頼できる利用者のみにネットワークアクセスを制限することを案内している。修正はmainブランチのcommit 8a0f2fc412として示されている。READMEのv1.4.2変更履歴には関連するプレビュー経路の修正が記載されているが、CERT/CC資料が修正版として指定するのはcommitであり、記事は公開下書きの別資料ではない。脆弱性の実機再現や対処の動作確認はしていない。
+- [ComfyUIで複数人物を入れ替える動画ワークフローの紹介](articles/2026-11-19-author-comfyui.md) — unverified / 処理時間・品質・人物追跡の挙動は投稿者の報告で、独立した実測や再現確認はない。投稿者自身も、人物が近接する場合などの制限を挙げている。
 - [ComfyUIノード Hunyuan-Trellis2-ROCm：既存メッシュにTRELLIS.2でPBRテクスチャを生成する手順](articles/2026-12-15-author-comfyui-hunyuan-trellis2-rocm-trellis.2-pbr.md) — unverified / AMD RX 7800 XT・Windows 11の1環境での作者報告であり、記事側では実機検証していない。NVIDIA・Linuxでの動作や他の形状での結果は未確認。処理時間も作者の1画像での計測。モデルの利用条件は個別に異なるため、利用前に各モデルの条件を確認すること。
 - [Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription](articles/2026-11-04-author-confucius4-r2t2-a-stable-prefix-streaming-asr-model-for-real-real-time-transcrip.md) — unverified / 論文の評価結果は記載されたデータセットと設定に基づく。実運用環境での性能は確認していない。
 - [Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression](articles/2026-12-17-author-contention-aware-on-device-llm-inference-with-quality-predicted-kv-cache-compres.md) — unverified / Galaxy S25上の性能値とOOM回避は論文著者による評価報告であり、独立した実測・再現確認はしていない。実用環境での再現性は未確認。
@@ -13119,6 +13127,7 @@
 - [Radix Primitives](entries/other/radix-ui-primitives.md) — unverified / 一次資料で未確認: 実行条件。
 - [Kap](entries/other/wulkano-kap.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Audacity](entries/other/audacity-audacity.md) — unverified / 投稿者の「AIエージェントを音楽制作スタジオにする」という説明は投稿者の主張。READMEが確認するのは音声編集・録音機能で、AIエージェント連携や投稿記載の制作機能群はREADMEでは確認できない。ライセンスはREADME上でGPLv3を基本とし、コードの多くはGPLv2以降、例外もあるとされる。 GitHub APIでライセンスを確認できていません。
+- [OpenCore Legacy Patcher](entries/other/dortania-opencore-legacy-patcher.md) — unverified / READMEでは公式サポート対象をBig SurからTahoeまでとしている。個々のMacの対応状況は異なり、READMEも問題へのサポートを保証していない。導入条件や機種別の手順は公式ガイドで確認すること。 GitHub APIでライセンスを確認できていません。
 - [Open source games](entries/other/bobeff-open-source-games.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [ai-goofish-monitor](entries/other/usagi-org-ai-goofish-monitor.md) — unverified / 判定精度、通知遅延、現行の闲鱼環境での動作、モデルAPIの実利用料金、最新リリースの公開日時は未確認。プラットフォームの利用条件への適合性は利用形態に依存する。
 - [Screenity](entries/other/alyssaxuu-screenity.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
@@ -14074,6 +14083,7 @@
 - [开口小岛 · Speaking Island](entries/other/modengsir-speaking-island.md) — unverified / 無料とする投稿に対し、READMEはオンライン音声プロキシを有料と記載。具体的な料金は不明。学習効果を示す実児童の試験データは提供されていない。
 - [remove-accents](entries/other/tyxla-remove-accents.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [Diorama](entries/other/carlesrojas-ha-diorama.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
+- [喵扑（Miaopu）](entries/other/kiritoxdone-miaopu.md) — unverified / 虎扑の赛事データ、ユーザーコメント、画像内の头像・队标など第三者コンテンツはプロジェクトのライセンス対象外。権利条件は各権利者に帰属する。
 - [DeepSearch](entries/other/techenthusiast167-deepsearch.md) — unverified / READMEから確認できるのは検索URLの生成・保存とブラウザー起動機能です。広範な情報収集やリスク発見などの効果は独立に確認されていません。スクリプトの配布先はREADME記載のGistで、今回その内容は確認していません。 GitHub APIでライセンスを確認できていません。
 - [source-recomp](entries/other/kanapitsas-source-recomp.md) — unverified / README記載の動作状況はプロジェクト側の報告であり、独立した実機検証ではない。
 - [trueform](entries/other/polydera-trueform.md) — unverified / README掲載の性能比較は作者側の報告で、独立実測ではありません。提示されたREADME抜粋ではベンチマークの実行環境や測定条件を確認できません。licenseは取得済みのリポジトリ情報でunknownです。 GitHub APIでライセンスを確認できていません。
@@ -14727,6 +14737,7 @@
 - [PobSense](entries/tts-audio/jqlong17-pobsense.md) — unverified / 確認結果（公式READMEとの相違）: 元投稿のv0.1.0・3.72 MBに対し、添付READMEはv0.1.3・3.76 MBと記載。対象版の記載をREADMEに合わせた。 商用クライアント本体のライセンス範囲は不明。価格・性能・通信量は作者の説明であり独立検証していない。
 - [ACE Music](links/tts-audio/acemusic.ai-ace-music.md) — unverified / 投稿者が紹介したACE Music v1の重み公開時期「数週間以内」は、確認した公式ページでは裏付けられない。公式ページは別モデルのACE Music v1 Flashを2026年後半に公開予定としている。ランキングは公式説明上、AA-Music-Vocal v1.1のブラインド聴取評価であり、全ジャンル・全機能の優位を示すものではない。
 - [ACE Music V1 Flash](models/tts-audio/ace-music-ace-music-v1-flash.md) — unverified / モデルカードとREADMEの説明・ベンチマーク値は作者側の記述で、独立した実機検証は行っていない。重みのライセンスはApache-2.0ではなくACE Music v1 Flash Community License Agreement。商用利用は条件付きで、年間売上50万米ドル超では通知と別途ライセンスが必要となる場合があり、音楽生成を主目的とするサービスの提供には売上にかかわらず別途書面ライセンスが必要。
+- [AI Maid K2-3481 Multilingual](models/tts-audio/uezo-maid-k2-3481-multilingual.md) — unverified / モデルと学習データはApache-2.0と記載されていますが、CMU ARCTIC由来の英語プロンプトと該当する学習リスト内の行は元ライセンスに従います。再配布時はNOTICEの保持も必要です。作者は英語・中国語の学習音声を未確認と記載しており、読み誤り等が含まれる可能性があります。
 - [Chotu-TTS v0.3](models/tts-audio/kingnish-chotu-tts-v0.3.md) — unverified / モデルカードと作者のリポジトリが示す性能値・品質値は作者側の記載であり、独立実測ではありません。記載された実行環境・評価条件の詳細は十分に確認できず、実用性と再現性は未確認です。
 - [Cohere Transcribe 2 公式発表と音声文字起こし手順](articles/2026-12-07-author-cohere-transcribe-2.md) — unverified / 記事に記載されたベンチマークや性能・機能の主張はCohereによる報告で、独立に検証していない。API例およびローカル実行手順の実用性・再現性も未確認。OpenRouterの秒単価は記事公開時の記載であり、現在の料金とは限らない。
 - [ComfyUI MultiTrack Audio](entries/tts-audio/supermind-poster-comfyui-multitrackaudio.md) — unverified / 話者検出にはpyannote.audioとHugging Face上のモデル利用条件への同意、アクセストークンによるモデル取得が必要。READMEに記載された機能説明であり、独立した動作確認はしていない。

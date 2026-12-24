@@ -1,5 +1,5 @@
 {
-  "count": 7623,
+  "count": 7628,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -29947,6 +29947,37 @@
       "summary": "複数モデルの応答を並列で集め、指定したarbiterモデルで評価・統合する。信頼度しきい値や最大反復回数を設定でき、semantic戦略では応答埋め込みのクラスタリングを利用する。幾何学的信頼度は応答の類似度を表し、回答の事実性を証明しない。"
     },
     {
+      "name": "build-ai-agents-free",
+      "genre": "agent-framework",
+      "url": "https://github.com/Moh4696/build-ai-agents-free",
+      "repo": "Moh4696/build-ai-agents-free",
+      "license": "MIT",
+      "stars": 406,
+      "language": "Python",
+      "created": "2026-07-08",
+      "updated": "2026-07-08",
+      "forks": 117,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 15,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GroqやGeminiの無料枠、カード要否、モデルの提供状況は変わる可能性がある。README記載の料金・利用条件は公式の料金表やAPI文書で独立確認していないため、現行条件は不明。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2136056039044739427"
+      ],
+      "fetched_at": "2026-12-24T14:32:06.773066+00:00",
+      "path": "entries/agent-framework/moh4696-build-ai-agents-free.md",
+      "summary": "LangChainのcreate_agentを使ったエージェントの作成、DuckDuckGo検索ツールと自作関数の追加、会話の記憶などを段階的に扱う。READMEには、モデルがツールを選んで呼び出し、結果を見て次の処理を決める流れの説明とコード例がある。READMEの説明に基づく内容で、実際の動作は独立検証していない。"
+    },
+    {
       "name": "Bot HQ",
       "genre": "agent-framework",
       "url": "https://github.com/nickvasilescu/bot-hq",
@@ -41346,6 +41377,24 @@
       ],
       "fetched_at": "2026-12-13T21:20:17.534848+00:00",
       "path": "articles/2026-11-13-author-comfyui-easy-use.md"
+    },
+    {
+      "name": "ComfyUIで複数人物を入れ替える動画ワークフローの紹介",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/comfyui/comments/1xzrra6/put_yourself_into_any_dance_video_swap_up_to_5/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "処理時間・品質・人物追跡の挙動は投稿者の報告で、独立した実測や再現確認はない。投稿者自身も、人物が近接する場合などの制限を挙げている。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123254845927047359"
+      ],
+      "fetched_at": "2026-12-24T14:23:02.475961+00:00",
+      "path": "articles/2026-11-19-author-comfyui.md"
     },
     {
       "name": "ComfyUIノード Hunyuan-Trellis2-ROCm：既存メッシュにTRELLIS.2でPBRテクスチャを生成する手順",
@@ -139270,6 +139319,37 @@
       "summary": "公式READMEによると、Audacityはマルチトラック音声の編集・録音ソフト。Windows、macOS、GNU/Linuxなどに対応する。投稿者はAIエージェント向け音楽制作ツール群の一つとして挙げているが、READMEはAIエージェント連携を説明していない。"
     },
     {
+      "name": "OpenCore Legacy Patcher",
+      "genre": "other",
+      "url": "https://github.com/dortania/OpenCore-Legacy-Patcher",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは公式サポート対象をBig SurからTahoeまでとしている。個々のMacの対応状況は異なり、READMEも問題へのサポートを保証していない。導入条件や機種別の手順は公式ガイドで確認すること。 GitHub APIでライセンスを確認できていません。",
+      "repo": "dortania/OpenCore-Legacy-Patcher",
+      "stars": 19370,
+      "forks": 2111,
+      "open_issues": 22,
+      "size_kb": 886226,
+      "language": "Python",
+      "created": "2020-11-24",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 14,
+      "commits_90d": 88,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2136071390264525232"
+      ],
+      "fetched_at": "2026-12-24T14:29:32.781505+00:00",
+      "path": "entries/other/dortania-opencore-legacy-patcher.md",
+      "summary": "公式READMEによると、対応する未サポートMacでmacOS Big SurからTahoeまでを実行できるようにするプロジェクト。Penryn世代以降のMac、ネイティブOTAシステム更新、対応するWi-FiチップセットでのWPA Wi-FiとPersonal Hotspot、Metalおよび非Metal GPUのグ"
+    },
+    {
       "name": "Open source games",
       "genre": "other",
       "url": "https://github.com/bobeff/open-source-games",
@@ -171521,6 +171601,37 @@
       "summary": "Home Assistantのカード内で家の間取りを描き、家具やデバイスを表す要素を配置して、Home Assistantのエンティティに紐付けられます。READMEでは、照明状態の表示とクリックによる操作、部屋ごとの照明、時間に応じた太陽の移動、3Dビュー横または単独で使えるデバイスウィジェットを紹介しています。"
     },
     {
+      "name": "喵扑（Miaopu）",
+      "genre": "other",
+      "url": "https://github.com/KiritoXDone/Miaopu",
+      "repo": "KiritoXDone/Miaopu",
+      "license": "GPL-3.0",
+      "stars": 161,
+      "language": "Kotlin",
+      "created": "2026-08-24",
+      "updated": "2026-12-18",
+      "forks": 6,
+      "open_issues": 2,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 99,
+      "size_kb": 12586,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "虎扑の赛事データ、ユーザーコメント、画像内の头像・队标など第三者コンテンツはプロジェクトのライセンス対象外。権利条件は各権利者に帰属する。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Manorgw/status/2136066608410104282"
+      ],
+      "fetched_at": "2026-12-24T14:29:52.601181+00:00",
+      "path": "entries/other/kiritoxdone-miaopu.md",
+      "summary": "虎扑赛事の赛程、比分、选手评分、技术统计、评论を閲覧できるAndroid向けクライアント。赛事の購読、赛程検索、选手評価の閲覧、评论への返信・点赞に対応。閲覧はログイン不要で、评分・评论・回复・点赞には虎扑アカウントでのログインが必要。ホーム画面ウィジェットは近期赛程用の4×2と単场赛况用の2×2を備える。"
+    },
+    {
       "name": "py5",
       "genre": "other",
       "url": "https://github.com/py5coding/py5",
@@ -194290,6 +194401,30 @@
       "fetched_at": "2026-12-15T07:06:08Z",
       "path": "models/tts-audio/ace-music-ace-music-v1-flash.md",
       "summary": "説明文と任意の歌詞から、最大10分・48 kHzステレオの楽曲を生成するモデルとして紹介されている。歌唱またはインストゥルメンタルに対応し、ABC記譜による旋律・コードの作成や、既存曲のカバー機能もREADMEに記載。"
+    },
+    {
+      "name": "AI Maid K2-3481 Multilingual",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/uezo/maid-k2-3481-multilingual",
+      "model": "uezo/maid-k2-3481-multilingual",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルと学習データはApache-2.0と記載されていますが、CMU ARCTIC由来の英語プロンプトと該当する学習リスト内の行は元ライセンスに従います。再配布時はNOTICEの保持も必要です。作者は英語・中国語の学習音声を未確認と記載しており、読み誤り等が含まれる可能性があります。",
+      "downloads": 0,
+      "likes": 9,
+      "created": "2026-11-17",
+      "updated": "2026-11-17",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Aruc_N/status/2123254845687955903"
+      ],
+      "fetched_at": "2026-12-24T14:22:15.338020+00:00",
+      "path": "models/tts-audio/uezo-maid-k2-3481-multilingual.md",
+      "summary": "日本語・英語・中国語のテキスト音声合成用モデル。作者はStyle-Bert-VITS2 2.7.0の通常版向けと説明しています。"
     },
     {
       "name": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
