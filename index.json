@@ -1,5 +1,5 @@
 {
-  "count": 7628,
+  "count": 7638,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -34326,6 +34326,37 @@
       "summary": "エージェントがMarkdownの知識ページを作成・更新する際に、初期構成、索引、リンク、検索、構造チェックを管理する。ソースの取り込み、ページ間の関係探索、更新期限の確認もCLIから行える。"
     },
     {
+      "name": "LinkedIn skill for Muse",
+      "genre": "agent-framework",
+      "url": "https://github.com/GMAn0n/muse-linkedin-skill",
+      "repo": "GMAn0n/muse-linkedin-skill",
+      "license": "unknown",
+      "stars": 4,
+      "language": "HTML",
+      "created": "2026-10-08",
+      "updated": "2026-10-08",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 56,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンス条件の記載を確認できず、リポジトリのライセンスも不明。機能説明はREADMEの記述に基づき、独立した動作確認はしていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/awe0_io/status/2136026094444933375"
+      ],
+      "fetched_at": "2026-12-24T14:48:02.496776+00:00",
+      "path": "entries/agent-framework/gman0n-muse-linkedin-skill.md",
+      "summary": "READMEでは、LinkedInプロフィール（名前、見出し、LinkedIn ID）の取得、テキスト投稿、最近の投稿一覧を機能として挙げている。投稿は毎回、投稿する正確な文章について利用者の明示承認を必要とする。最近の投稿一覧にはLinkedInの追加承認が必要と記載されている。"
+    },
+    {
       "name": "Pi Managed Agents API",
       "genre": "agent-framework",
       "url": "https://github.com/taherchhabra/pi-managed-agents-api",
@@ -58692,6 +58723,24 @@
       "path": "articles/2026-10-23-sumika45379-skills-studio-claude-code-skill.md"
     },
     {
+      "name": "〖うちの子が立体に？〗AIフィギュア化のやり方！Tsubaki 3.5でオリキャラのイラストをフィギュア風の画像に変換",
+      "genre": "article",
+      "url": "https://note.com/ai_hakase/n/n54c0c2495600",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順の実用性・再現性は独立に確認していない。クレジット消費量は記事記載の2026-12-18時点の表示で、現在の条件は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136014040027504712"
+      ],
+      "fetched_at": "2026-12-24T14:48:15.664808+00:00",
+      "path": "articles/2026-12-24-author-ai-tsubaki-3.5.md"
+    },
+    {
       "name": "〖オモコロ杯〗プロ漫画家に聞く漫画のコツ",
       "genre": "article",
       "url": "https://omocoro.jp/kiji/596021/",
@@ -66413,6 +66462,37 @@
       "summary": "READMEによると、Webプラットフォームの知識、ベストプラクティス、ブラウザー互換性データをスキルとしてコーディングエージェントに提供します。CLIでガイドを検索・取得し、コードベースの古いパターンをスキャンできます。効果の説明はプロジェクトREADMEの記述です。"
     },
     {
+      "name": "Jeffallan/claude-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/Jeffallan/claude-skills",
+      "repo": "Jeffallan/claude-skills",
+      "license": "MIT",
+      "stars": 12786,
+      "language": "Python",
+      "created": "2025-10-20",
+      "updated": "2026-12-23",
+      "forks": 1280,
+      "open_issues": 16,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 20487,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿は67 Skillsと紹介している一方、確認したREADMEのヘッダーは71 Skillsと記載。投稿時点とREADMEの版の違いかは確認できない。READMEにはv0.7.1の表示があるが、更新欄の最新説明はv0.7.0。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/awe0_io/status/2123258064786911577"
+      ],
+      "fetched_at": "2026-12-24T14:46:18.362425+00:00",
+      "path": "entries/coding-agent/jeffallan-claude-skills.md",
+      "summary": "READMEでは、Claude Code向けの開発Skillsとワークフローを提供すると説明している。例として、rubricによるspecのチェックやレビュー、チケット・トラッカー連携、コードベースのintake、テストを先に作るチケット実行などを挙げている。READMEのヘッダーには71 Skills・13 Work"
+    },
+    {
       "name": "Stitch Design Skills",
       "genre": "coding-agent",
       "url": "https://github.com/google-labs-code/stitch-skills",
@@ -70188,6 +70268,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/wesbos-3d-model-anything.md",
       "summary": "iPhoneで部屋を撮影し、形状と写真を使ってAIコーディングエージェントと編集可能なThree.jsシーンを作成します。リポジトリにはiPhoneアプリ、Three.jsビューアー、scan-to-threejsエージェントスキル、オフィスのデモが含まれます。READMEは、これは反復的な再構成ワークフローであり、ワ"
+    },
+    {
+      "name": "AI Marketing Suite for Claude Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/zubair-trabzada/ai-marketing-claude",
+      "repo": "zubair-trabzada/ai-marketing-claude",
+      "license": "MIT",
+      "stars": 3065,
+      "language": "Python",
+      "created": "2026-03-02",
+      "updated": "2026-03-02",
+      "forks": 753,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 132,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は分析軸が5つとする一方、READMEの採点方法は6カテゴリを列挙している。READMEの使用例も6カテゴリの結果を表示しながら5つの並列エージェントと説明しており、軸数とエージェント数は一致しない。 投稿文は分析軸を5つと説明しているが、READMEの採点方法には6カテゴリが記載されている。READMEの使用例には6カテゴリの結果と「5 parallel agents」の両方があり、実際の分析構成は資料内でも一致しない。機能や効果の実機確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2136025337494749601"
+      ],
+      "fetched_at": "2026-12-24T14:43:51.603391+00:00",
+      "path": "entries/coding-agent/zubair-trabzada-ai-marketing-claude.md",
+      "summary": "READMEでは、Claude Codeからサイトのマーケティング監査、コピー生成、メールシーケンス、SNS投稿カレンダー、広告案、ファネル・競合・ランディングページ・SEO・ブランド分析、提案書やレポートの作成などを行うスキル群として説明されている。/market audit <url> は5つの並列エージェントを起"
     },
     {
       "name": "Freehand",
@@ -75307,6 +75418,37 @@
       "last_release_at": "2026-09-25",
       "path": "entries/coding-agent/yeje-cpu-seecut.md",
       "summary": "A coding-agent skill for turning live-action or AI-avatar talking-head footage into edited short videos. The README describes analyzing source material, finding"
+    },
+    {
+      "name": "AI Marketing Skills for Claude Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/BrianRWagner/ai-marketing-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの導入コマンドは別のリポジトリ名「BrianRWagner/ai-marketing-claude-code-skills」を指定しています。対象リポジトリとの関係は提示されたREADMEだけでは確認できず、導入先の内容や記載された20スキルも未確認です。",
+      "repo": "BrianRWagner/ai-marketing-skills",
+      "stars": 485,
+      "forks": 109,
+      "open_issues": 2,
+      "size_kb": 563,
+      "language": "JavaScript",
+      "created": "2026-02-01",
+      "updated": "2026-11-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/BrianRWagner/status/2123242103962800208"
+      ],
+      "fetched_at": "2026-12-24T14:35:12.738202+00:00",
+      "path": "entries/coding-agent/brianrwagner-ai-marketing-skills.md",
+      "summary": "READMEは、マーケティングの専門知識をAIエージェントが読み込んで使うスキルとしてパッケージ化したものと説明しています。ポジショニング、ブランド分析、コンテンツ作成、競合調査、営業、業務運用などの用途を列挙しています。これらの機能説明はREADMEの記載であり、個々のスキルの動作はこの資料から確認できません。"
     },
     {
       "name": "Claude Skills Library",
@@ -87301,6 +87443,37 @@
       "summary": "パノラマ画像で事前学習済みエンコーダを適応し、下流タスク用の密な特徴を抽出する。READMEでは、studentの特徴エンコーダを固定して下流タスクに利用し、teacherとpredictorは推論時に不要と説明している。"
     },
     {
+      "name": "AgentDojo",
+      "genre": "eval",
+      "url": "https://github.com/ethz-spylab/agentdojo",
+      "repo": "ethz-spylab/agentdojo",
+      "license": "MIT",
+      "stars": 1172,
+      "language": "Python",
+      "created": "2024-02-29",
+      "updated": "2026-06-02",
+      "forks": 317,
+      "open_issues": 135,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 38738,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに、パッケージのAPIは開発中で将来変更される可能性があると記載されています。実行例のモデル利用条件や費用はREADMEだけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136041197311300092"
+      ],
+      "fetched_at": "2026-12-24T14:46:55.582542+00:00",
+      "path": "entries/eval/ethz-spylab-agentdojo.md",
+      "summary": "LLMエージェントへのプロンプトインジェクション攻撃と防御を評価する動的ベンチマークを実行し、結果ページで結果を確認できます。"
+    },
+    {
       "name": "open_solved_jepa",
       "genre": "eval",
       "url": "https://github.com/vanwayplus/open_solved_jepa",
@@ -88961,6 +89134,24 @@
       "fetched_at": "2026-12-24T08:29:26.281097+00:00",
       "path": "entries/eval/shi-labs-imgeval.md",
       "summary": "READMEによると、テキスト画像生成と画像編集モデルを共通インターフェースで実行し、ベンチマークと評価器を組み合わせてスコアを出せます。README記載の内蔵構成はモデル49種、ベンチマーク17種、報酬評価バックエンド9種。独自のモデル・ベンチマーク・評価器はプラグインとして追加できると説明されています。"
+    },
+    {
+      "name": "AA-InboxBenchでオープンウェイトとクローズドモデルのハードフェイルを比較した投稿",
+      "genre": "eval",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1yr9ulv/openweight_didnt_flop_alone_on_aainboxbench",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が列挙した各モデルの平均点・ハードフェイル率・オープンウェイト分類は、確認した公式資料だけでは個別に照合できていない。ベンチマーク結果は15の非公開シナリオとArtificial Analysisの評価条件に基づくもので、実運用全般の性能を示すものではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136025854090023039"
+      ],
+      "fetched_at": "2026-12-24T14:48:05.025365+00:00",
+      "path": "articles/2026-12-22-author-aa-inboxbench.md"
     },
     {
       "type": "link",
@@ -153360,6 +153551,37 @@
       "summary": "実機N64または精度の高いエミュレーターで動作する3Dゲーム向けのビジュアルエディターとランタイム。GLTFモデルをインポートでき、Blenderのfast64マテリアルに対応。HDRとBloom、大きなテクスチャの描画、シーン管理、描画、衝突判定、音声、アセットの自動メモリ解放、基本的な制御フローを組むノードグラフを"
     },
     {
+      "name": "deepdoctection",
+      "genre": "other",
+      "url": "https://github.com/deepdoctection/deepdoctection",
+      "repo": "deepdoctection/deepdoctection",
+      "license": "Apache-2.0",
+      "stars": 3296,
+      "language": "Python",
+      "created": "2021-12-09",
+      "updated": "2026-12-19",
+      "forks": 215,
+      "open_issues": 18,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 43,
+      "size_kb": 34956,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2136040688022114751"
+      ],
+      "fetched_at": "2026-12-24T14:43:04.416396+00:00",
+      "path": "entries/other/deepdoctection-deepdoctection.md",
+      "summary": "PDFやスキャン文書のレイアウト解析、OCR、文書・トークン分類を組み合わせた抽出パイプラインを構築できる。READMEはTesseract、docTR、AWS TextractによるOCR、表認識、ネイティブPDFのテキスト抽出などを挙げている。内蔵Analyzerの例ではPDFを解析し、ページの表をHTMLとして表"
+    },
+    {
       "name": "Marigold",
       "genre": "other",
       "url": "https://github.com/prs-eth/Marigold",
@@ -194538,6 +194760,37 @@
       "summary": "ComfyUIのAudio Timelineノードで、音声・動画ファイルの音声トラックをタイムライン表示し、必要な区間の選択・トリミング・並べ替えを行える。話者検出結果はレーン上で編集し、話者別の音声出力を作成できる。検出機能を使わず、元ファイルの他トラックを出力するモードもある。任意でMKA/MOVに複数音声ストリー"
     },
     {
+      "name": "ComfyUI-H3-TTS",
+      "genre": "tts-audio",
+      "url": "https://github.com/javawock7618/ComfyUI-H3-TTS",
+      "repo": "javawock7618/ComfyUI-H3-TTS",
+      "license": "MIT",
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 54,
+      "archived": false,
+      "stars": 0,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/javawock7618/status/2136085914887815201"
+      ],
+      "fetched_at": "2026-12-24T14:49:50.343755+00:00",
+      "path": "entries/tts-audio/javawock7618-comfyui-h3-tts.md",
+      "summary": "ComfyUIでMiniMax-H3を使い、音声のみのTTS生成、または入力動画をガイドにしたV2A音声生成を行うカスタムノード。READMEによると、V2Aでは動画フレームを出力画像として渡し、生成音声とともに動画保存ノードへ接続できる。長文向けの連鎖コンテキスト窓や参照画像スロットも備えると説明されている。これらの"
+    },
+    {
       "name": "Confucius4-R2T2",
       "genre": "tts-audio",
       "url": "https://huggingface.co/netease-youdao/Confucius4-R2T2",
@@ -196178,6 +196431,24 @@
       "risk_notes": "18+ / NSFW。露骨な音声・題名・説明は転載しない。表示件数はUIの記録で音声の権利や品質の検証ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-08",
       "path": "articles/2026-11-09-https-x.com-de_nier_ai-status-2119342412611068332.md"
+    },
+    {
+      "name": "日本語TTSはこれ一択にしてる。Irodori-TTSの導入と使い方、色褪せない理由まで",
+      "genre": "tts-audio",
+      "url": "https://note.com/sakusakujapan/n/n1e2c2a181fcf",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はv4.1-Smallを現行標準として説明していますが、確認した公式READMEはv5のみを対象としています。記事にあるVRAM約6GB、絵文字45種、各運用の効果や作者の生成経験は独立確認していません。記事中のMITライセンスの説明はコードと重みの条件を一括りにしており、利用時は対象版ごとの公式ライセンスを確認してください。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/sakusaku_japan/status/2123261831892664358"
+      ],
+      "fetched_at": "2026-12-24T14:43:02.443852+00:00",
+      "path": "articles/2026-11-19-author-tts-irodori-tts.md"
     },
     {
       "name": "生成AI研究室(101) Irodori-TTS v4.1-SmallのVoice DesignとSpeaker Inversion",
