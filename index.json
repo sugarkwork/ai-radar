@@ -1,5 +1,5 @@
 {
-  "count": 7731,
+  "count": 7747,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37494,6 +37494,24 @@
       "path": "articles/2026-11-12-author-ai-9cdf71a067003e4c.md"
     },
     {
+      "name": "AI漫剧导演 有人为圆梦卖房 有人三个月就得转型",
+      "genre": "article",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkczkzc4922278.shtml",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作手順と時間配分は記事中で泫九が紹介した本人の方法・説明であり、独立検証はありません。再現性や他の制作環境での実用性は未確認です。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133809804103872584"
+      ],
+      "fetched_at": "2026-12-24T17:47:24.597140+00:00",
+      "path": "articles/2026-12-14-author-ai.md"
+    },
+    {
       "name": "AI漫画制作に使えるGitHubツール20選とCodexへの環境構築依頼例",
       "genre": "article",
       "url": "https://x.com/shimotti_ai/status/2135156342021329009",
@@ -37529,6 +37547,24 @@
       ],
       "fetched_at": "2026-11-10T03:33:05Z",
       "path": "articles/2026-10-23-jarvis11x-ai.md"
+    },
+    {
+      "name": "AI生成デジタル俳優の声・外見・性格・しぐさを遺族が確認した事例",
+      "genre": "article",
+      "url": "https://ew.com/ai-generated-clark-gable-bettie-page-star-online-microdrama-12377999",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認手順の詳細や評価基準、再現性は記事に記載されていない。確認したという説明は遺族へのインタビューに基づき、独立した技術検証ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133809804103872584"
+      ],
+      "fetched_at": "2026-12-24T17:47:11.532673+00:00",
+      "path": "articles/2026-12-16-author-ai.md"
     },
     {
       "name": "AI生成動画『熱病の忍者』制作の舞台裏：制作者インタビュー",
@@ -39373,6 +39409,24 @@
       ],
       "fetched_at": "2026-12-14T00:33:17.491709+00:00",
       "path": "articles/2026-11-11-author-botpsy-on-device-personal-assistant-with-a-sub-billion-parameter-agentic-languag.md"
+    },
+    {
+      "name": "Brad Bird reveals the animation secrets behind Netflix's Ray Gunn and why he's taking risks",
+      "genre": "article",
+      "url": "https://www.creativebloq.com/features/brad-bird-thinks-big-budget-animation-has-become-too-samey-and-ray-gunn-is-his-answer",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿要約は「人物をどこまで誇張するかを先に決め、その後に光と構図を決める」と説明しているが、記事本文ではその順序の手順は確認できない。記事から確認できるのは、キャラクターの思考・感情に応じて動きを設計する考え方や、街の美術設定と照明の例。実用上の効果や再現性は独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133809804103872584"
+      ],
+      "fetched_at": "2026-12-24T17:47:06.396728+00:00",
+      "path": "articles/2026-12-14-author-brad-bird-reveals-the-animation-secrets-behind-netflix-s-ray-gunn-and-why-he-s-t.md"
     },
     {
       "name": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
@@ -59288,6 +59342,22 @@
       "path": "articles/2026-12-21-author-1-ai-anime-studio.md"
     },
     {
+      "name": "アニメーション短編の制作技法と舞台裏",
+      "genre": "article",
+      "url": "https://www.creativebloq.com/art/animation/see-the-creative-tricks-and-techniques-behind-this-years-best-animation-oscar-candidates",
+      "published": "2026-03-03",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133809804103872584"
+      ],
+      "fetched_at": "2026-12-24T17:47:48.963887+00:00",
+      "path": "articles/2026-03-03-author-34ac0495.md"
+    },
+    {
       "name": "アブダビ政府とOpenAIのAI導入合意とMachine-Readable Government",
       "genre": "article",
       "url": "https://www.thenationalnews.com/news/uae/2026/11/02/abu-dhabi-agrees-openai-deals-to-boost-government-services-and-education/",
@@ -61411,6 +61481,24 @@
       ],
       "fetched_at": "2026-11-27T13:26:43.264130+00:00",
       "path": "articles/2026-10-21-author-96a3e4e5.md"
+    },
+    {
+      "name": "没有摄像、没有演员，一部AI生成短剧是如何诞生的？",
+      "genre": "article",
+      "url": "https://finance.sina.com.cn/jjxw/2026-04-29/doc-inhwcqxn6864069.shtml",
+      "published": "2026-04-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順は記事中の取材対象者・制作チームの説明に基づく。実用性や再現性は独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133809804103872584"
+      ],
+      "fetched_at": "2026-12-24T17:47:34.463290+00:00",
+      "path": "articles/2026-04-29-author-ai.md"
     },
     {
       "name": "津エアポートラインのWEB予約サービスに関する情報漏えいのおそれ",
@@ -104244,6 +104332,25 @@
       "summary": "画像をアップスケール・精細化するMagnific。原チェックではFreepik傘下のmagnific.comへの転送を確認。"
     },
     {
+      "name": "Midjourney",
+      "genre": "image-gen",
+      "url": "https://midjourney.com/",
+      "pricing": "paid",
+      "pricing_detail": "Basicは月額$10（月払い）または年払い月換算$8、Standardは$30または$24、Proは$60または$48、Megaは$120または$96。公式料金ページでは年払い20%割引を表示。ウェブサイトとDiscordでの生成に有効なサブスクリプションが必要。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/TechByKillian/status/2123261638061224336"
+      ],
+      "fetched_at": "2026-12-24T17:48:43Z",
+      "path": "links/image-gen/midjourney.com-midjourney.md",
+      "summary": "テキストプロンプトから画像を生成するオンラインサービス。"
+    },
+    {
       "name": "MiniMax H3 Image 360° Equirectangular Panorama LoRA",
       "genre": "image-gen",
       "url": "https://huggingface.co/mickmumpitz/MiniMax-H3-Image-360-ERP-LoRA",
@@ -106994,6 +107101,37 @@
       "summary": "READMEはRadix Colorsを「A gorgeous, accessible color system」と説明している。投稿者はライト／ダーク向けの配色パレットを用意できると紹介している。"
     },
     {
+      "name": "Meteocons",
+      "genre": "link-asset",
+      "url": "https://github.com/basmilius/meteocons",
+      "repo": "basmilius/meteocons",
+      "stars": 1719,
+      "forks": 176,
+      "open_issues": 10,
+      "size_kb": 171250,
+      "language": "TypeScript",
+      "created": "2019-02-19",
+      "updated": "2026-04-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/awe0_io/status/2135983423227658336"
+      ],
+      "fetched_at": "2026-12-24T17:36:42.773224+00:00",
+      "path": "entries/link-asset/basmilius-meteocons.md",
+      "summary": "天気アイコン475点以上を4スタイル（Fill、Flat、Line、Monochrome）で提供。アニメーションSVG、静的SVG、Lottie JSONの各パッケージがある。"
+    },
+    {
       "name": "Capso",
       "genre": "link-asset",
       "url": "https://github.com/lzhgus/Capso",
@@ -107657,6 +107795,37 @@
       "fetched_at": "2026-12-23T21:33:59.192120+00:00",
       "path": "entries/link-asset/xin-yuxiao-awesome-ai-for-astronomy.md",
       "summary": "天文学、天体物理学、宇宙論、太陽圏物理学、惑星科学におけるAI関連の論文、モデル、データセット、ベンチマーク、ソフトウェアを一覧できる。READMEによると、Webページでは論文とソフトウェアを分野、年、掲載種別、公開コード、モデル重み・データの有無、データ形式で絞り込め、各論文の短い要約も表示する。JSONとCSVの"
+    },
+    {
+      "name": "Material Line Icons (line-md)",
+      "genre": "link-asset",
+      "url": "https://github.com/cyberalien/line-md",
+      "repo": "cyberalien/line-md",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは2025年末時点で、SVG+CSSアニメーションはSafariのpath() CSS関数未対応により本番利用できないと説明している。2026年時点のSafari対応状況はこの資料だけでは確認できない。",
+      "stars": 389,
+      "forks": 15,
+      "open_issues": 5,
+      "size_kb": 55983,
+      "language": "SVG",
+      "created": "2020-09-20",
+      "updated": "2026-03-03",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/awe0_io/status/2135983423227658336"
+      ],
+      "fetched_at": "2026-12-24T17:37:34.437685+00:00",
+      "path": "entries/link-asset/cyberalien-line-md.md",
+      "summary": "Material DesignのRound／TwoTone系ガイドラインに沿ったアイコンを収録。静的SVG、SVG仕様によるアニメーション、CSSアニメーション付きSVG、SVGとCSSを分けたJSON、120fpsで書き出されたアニメーションフレームがある。アイコン一覧から利用コードを確認できる。"
     },
     {
       "type": "repo",
@@ -136497,6 +136666,37 @@
       "summary": "PHPインタプリタの実装を調査し、ソースからビルドしてテストを実行できる。READMEには開発用ビルドとテスト対象の指定方法が記載されている。"
     },
     {
+      "name": "Aseprite",
+      "genre": "other",
+      "url": "https://github.com/aseprite/aseprite",
+      "repo": "aseprite/aseprite",
+      "license": "unknown",
+      "stars": 41784,
+      "language": "C++",
+      "created": "2014-08-19",
+      "updated": "2026-12-23",
+      "forks": 9806,
+      "open_issues": 2061,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 36,
+      "size_kb": 48842,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xclayo/status/2135707074554204225"
+      ],
+      "fetched_at": "2026-12-24T17:35:44.288919+00:00",
+      "path": "entries/other/aseprite-aseprite.md",
+      "summary": "アニメーションスプライトを作成する。レイヤーとフレーム、RGBA・インデックスカラー（最大256色）・グレースケール、アニメーションのリアルタイムプレビューとオニオンスキンに対応。スプライトシートやGIF、PNG連番などの読み込み・書き出し、タイル描画、Luaスクリプト、CLIもREADMEに記載されている。"
+    },
+    {
       "name": "PostHog",
       "genre": "other",
       "url": "https://github.com/PostHog/posthog",
@@ -146913,6 +147113,37 @@
       "summary": "READMEでは、ビジュアルキャンバスによるサイト編集、コンテンツ・メディア・フォームの管理、プラグイン、ページ公開を備えた自己ホスト型CMSと説明されています。ビジュアルコンポーネントやテンプレート、静的サイトのインポート、AIエージェントによる編集機能も紹介されています。これらは配布者の説明で、独立した動作確認はし"
     },
     {
+      "name": "LÖVE",
+      "genre": "other",
+      "url": "https://github.com/love2d/love",
+      "repo": "love2d/love",
+      "license": "unknown",
+      "stars": 9099,
+      "language": "C++",
+      "created": "2019-05-25",
+      "updated": "2026-12-22",
+      "forks": 698,
+      "open_issues": 139,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 31,
+      "size_kb": 94262,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはライセンス条件を示していないため、ライセンスは不明。READMEはmainブランチを次のメジャーリリース向けの開発ブランチとし、安定版とみなさないよう記載している。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xclayo/status/2135707074554204225"
+      ],
+      "fetched_at": "2026-12-24T17:37:04.945257+00:00",
+      "path": "entries/other/love2d-love.md",
+      "summary": "Luaを使って2Dゲームを作るためのフレームワーク。READMEにはWindows、macOS、Linux、Android、iOSで動作すると記載されている。"
+    },
+    {
       "name": "tsParticles",
       "genre": "other",
       "url": "https://github.com/tsparticles/tsparticles",
@@ -148832,6 +149063,37 @@
       "fetched_at": "2026-12-14T16:41:16.665845+00:00",
       "path": "entries/other/ibelick-motion-primitives.md",
       "summary": "公式READMEは、MotionとTailwind CSSで作られたモーションコンポーネント集と説明しています。コンポーネントの種類やReact対応、CLIの有無は添付READMEからは確認できません。"
+    },
+    {
+      "name": "Ren'Py Visual Novel Engine",
+      "genre": "other",
+      "url": "https://github.com/renpy/renpy",
+      "repo": "renpy/renpy",
+      "license": "unknown",
+      "stars": 7177,
+      "language": "Ren'Py",
+      "created": "2012-06-28",
+      "updated": "2026-12-24",
+      "forks": 983,
+      "open_issues": 299,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 236104,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「コードを一行も知らなくてよい」という主張はREADMEで確認できない。READMEにある手順はRen'Py本体の開発向けで、一般利用者がゲームを作る手順やコード不要の制作方法はこの資料から確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xclayo/status/2135707074554204225"
+      ],
+      "fetched_at": "2026-12-24T17:36:53.468599+00:00",
+      "path": "entries/other/renpy-renpy.md",
+      "summary": "Ren'Pyはビジュアルノベルおよび類似形式のゲーム制作を支援するエンジン。READMEは、開発版のチェックアウト、依存関係の導入、モジュールのコンパイルと実行に関する手順を案内している。"
     },
     {
       "name": "SandDance",
@@ -151492,6 +151754,37 @@
       "fetched_at": "2026-12-16T03:46:34.142278+00:00",
       "path": "entries/other/deepnight-ldtk.md",
       "summary": "公式READMEはLDtkを、使いやすさを重視したオープンソースの2Dレベルエディターと説明しています。Electronアプリとして実行でき、Hideのエディタープラグインとしての組み込みや、NW.jsでの実行方法も記載されています。"
+    },
+    {
+      "name": "Ink",
+      "genre": "other",
+      "url": "https://github.com/inkle/ink",
+      "repo": "inkle/ink",
+      "license": "MIT",
+      "stars": 5172,
+      "language": "C#",
+      "created": "2016-01-23",
+      "updated": "2026-11-16",
+      "forks": 560,
+      "open_issues": 374,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 9072,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「コードを一行も知らなくてよい」という一般化や、AIがゲーム全体を生成するという説明は、READMEでは確認できない。READMEはInkをスクリプト言語として説明し、Inkyを使う非技術者向けチュートリアルも案内している。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xclayo/status/2135707074554204225"
+      ],
+      "fetched_at": "2026-12-24T17:36:31.042286+00:00",
+      "path": "entries/other/inkle-ink.md",
+      "summary": "分岐のあるインタラクティブな物語をInkで記述し、コンパイルしてゲームに組み込める。READMEでは、Inkyを使った執筆、Unity連携、inklecateによるコマンドラインでのコンパイルを案内している。"
     },
     {
       "name": "TailRemote",
@@ -163239,6 +163532,35 @@
       "summary": "ポストアポカリプス世界を探索し、生存を目指すSF要素のあるローグライクゲーム。READMEでは、ゲーム内の「?」キーから文書を開く方法、キー割り当ての変更、ワールド作成、サウンドパックや第三者Modの導入、手動更新の手順を案内している。"
     },
     {
+      "name": "react-useanimations",
+      "genre": "other",
+      "url": "https://github.com/useAnimations/react-useanimations",
+      "repo": "useAnimations/react-useanimations",
+      "license": "MIT",
+      "stars": 1313,
+      "language": "TypeScript",
+      "created": "2019-10-02",
+      "updated": "2026-12-16",
+      "forks": 55,
+      "open_issues": 3,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 87,
+      "size_kb": 6563,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/awe0_io/status/2135983423227658336"
+      ],
+      "fetched_at": "2026-12-24T17:38:11.599213+00:00",
+      "path": "entries/other/useanimations-react-useanimations.md",
+      "summary": "Reactで使えるアニメーション付きSVGアイコンを提供する。READMEでは300個のアイコン、hover・click・loopの操作、独自Lottieアニメーションの利用を説明している。"
+    },
+    {
       "name": "HentaiPark",
       "genre": "other",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
@@ -169497,6 +169819,35 @@
       "summary": "READMEでは、出生日時・場所から八字命盤を作成し、人生の運勢をK線図として表示する機能を説明しています。AIによる命理分析、名人事例、知識コンテンツも記載されています。これらはREADMEに記載された機能説明であり、予測の正確さを示すものではありません。"
     },
     {
+      "name": "moving icons",
+      "genre": "other",
+      "url": "https://github.com/jis3r/icons",
+      "repo": "jis3r/icons",
+      "license": "MIT",
+      "stars": 478,
+      "language": "Svelte",
+      "created": "2024-11-05",
+      "updated": "2026-12-23",
+      "forks": 13,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 27,
+      "size_kb": 4644,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/awe0_io/status/2135983423227658336"
+      ],
+      "fetched_at": "2026-12-24T17:36:52.286354+00:00",
+      "path": "entries/other/jis3r-icons.md",
+      "summary": "Lucide由来の500種類以上のアイコンをSvelteコンポーネントとして利用できます。READMEでは、アイコンはホバー時に自動でアニメーションし、animate propでも外部からアニメーションを制御できると説明されています。"
+    },
+    {
       "name": "LINEJS",
       "genre": "other",
       "url": "https://github.com/evex-dev/linejs",
@@ -173389,6 +173740,37 @@
       "fetched_at": "2026-12-02T23:19:36.088662+00:00",
       "path": "entries/other/zwhy149-bead-grid-studio.md",
       "summary": "READMEによると、画像をフューズビーズ図案に変換し、色合わせ、セル単位の色コード、盤面ガイド、材料数の算出を行う。図案はブラシ・消しゴム・スポイト・反転・回転などで編集でき、PNGの組み立てシート、編集可能なJSONプロジェクト、CSV材料リストを出力できる。変換と編集はブラウザー内で行うと説明されている。"
+    },
+    {
+      "name": "heroicons-animated",
+      "genre": "other",
+      "url": "https://github.com/Aniket-508/heroicons-animated",
+      "repo": "Aniket-508/heroicons-animated",
+      "license": "MIT",
+      "stars": 219,
+      "language": "TypeScript",
+      "created": "2026-01-03",
+      "updated": "2026-12-24",
+      "forks": 6,
+      "open_issues": 3,
+      "commits_30d": 35,
+      "commit_cadence": "daily",
+      "commits_90d": 35,
+      "size_kb": 9771,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/awe0_io/status/2135983423227658336"
+      ],
+      "fetched_at": "2026-12-24T17:36:38.975586+00:00",
+      "path": "entries/other/aniket-508-heroicons-animated.md",
+      "summary": "Heroiconsをアニメーション付きアイコンとして、React、Vue、Svelte、Solid、Angular、React Native、Preact、Astro、Hono、SwiftUI、Jetpack Compose、Flutterなどで利用できます。READMEではWeb向けにCSSとMotion/各プラット"
     },
     {
       "name": "ESP-DECT",
@@ -189015,6 +189397,24 @@
       "risk_notes": "【主張】投稿は「Grok のボットチームでリークがあった」として、Grok Bot 用の記憶アーキテクチャのシステムプロンプト（second-brain.xml、15セクション）を動画末尾に全文掲載している。【確認できた】①投稿と動画の実体（2026-10-24T12:35:02Z、26.05秒、最終フレームに15セクション全文が判読可能）②プロンプトの設計内容（4ボット／raw/・wiki/・rules.md の3層／conflict_rules 6条／毎時 attention list／夜間チェック等）③Grok Bot 側の前提機能（Bot ごとのメモリ、グループチャット、routine、共有コンピュータ上のファイル）は xAI 公式ドキュメントで確認。【未確認・誤り】①リーク主張は裏付けなし。xAI 公式（x.ai/news、docs.x.ai/grok-bot）にも報道にも「ボットチームのリーク」の発表は見つからない。動画の文面は xAI の内部プロンプトではなく、ユーザーが Grok Bot に与える指示文（\"You are my chief of staff and memory architect.\" で始まる）。同名で実在する Grok Bot 製品プロンプト（asgeirtj/system_prompts_leaks、2026-10-24 更新、211,184 bytes、\"You are Grok Bot, a warm, concise desktop assistant.\"）とは別物で、同日更新のため混同しやすい。②動画は実画面の録画ではなくモック UI。SOURCES 230／PAGES 126→150／UNSOURCED 0→1／STATUS BUILT→CHECK→LIVE とフレーム間で数値が変わり、グループチャットのログも演出。画面の数字は実測値ではない。③投稿の「証拠が無ければ即座に記憶から破棄」はプロンプト本文と不一致。本文は UNSOURCED として人間に確認し、対象外は \"skipped\" に移して「削除しない」と指示しており、投稿の要約のほうが過激。④技術的妥当性は「製品機能の範囲で組める」まで。指示文に強制力はなく、ボットが raw/ を書き換えない保証も出典照合の実行保証もない。公式ドキュメント自身が「メモリは権威ある情報源の代替ではない」「変わる数値は取り直せ」と警告している。⑤毎時の受信箱・Slack・カレンダー走査と夜間の全 wiki 走査の負荷・トークン消費は未測定。Telegram への1日1通は公式の接続先として確認できず未確認。⑥エンゲージメント設計が強い。「insanely dangerous」「leak」のフック、プロンプトを動画最後に置く構成、\"Bookmark this post\"、引用先はログインウォールの X 記事（307 でログイン画面へ、本文到達不可）。同アカウントは 2026-10-26 にも \"It is becoming f*cking dangerous … $16,400\" と同型の投稿をしており、返信欄にも「露出＝公式リークではない」「アフィリエイト投稿」との批判がある。プロンプト自体にアフィリエイトリンクは無い。",
       "fetched_at": "2026-11-09T12:22:24Z",
       "path": "articles/2026-10-24-bober_smart-grok-bot-4-raw-rules.md"
+    },
+    {
+      "name": "Joe Carnahan drafted Bad Boys 5 in three and a half weeks with Claude as his researcher, never his writer",
+      "genre": "prompt-design",
+      "url": "https://thegenerated.com/stories/joe-carnahan-claude-bad-boys-5-20261214",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が紹介する制作手順の実用性・再現性は独立検証されていない。Carnahanが使ったClaudeのプラン、脚本の扱いに関するSonyの同意、および本件がWriters Guild対象の仕事かは記事中でも未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133809804103872584"
+      ],
+      "fetched_at": "2026-12-24T17:47:24.850530+00:00",
+      "path": "articles/2026-12-14-author-joe-carnahan-drafted-bad-boys-5-in-three-and-a-half-weeks-with-claude-as-his-res.md"
     },
     {
       "name": "Mind Your Tone: Does Tone Alter LLM Performance?",
