@@ -1,5 +1,5 @@
 {
-  "count": 8035,
+  "count": 8046,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42114,6 +42114,22 @@
       "path": "articles/2026-04-22-author-claude-design.md"
     },
     {
+      "name": "Claude Desktop Quick Writeの使い方",
+      "genre": "article",
+      "url": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GAZELLE3360/status/2133694465248473387"
+      ],
+      "fetched_at": "2026-12-24T23:36:42.665434+00:00",
+      "path": "articles/2026-12-17-author-claude-desktop-quick-write.md"
+    },
+    {
       "name": "Claude Fable 5.2 brings big gains in coding and robotics at a lower price",
       "genre": "article",
       "url": "https://www.androidauthority.com/anthropic-fable-5-2-mythos-5-2-released-3733161/",
@@ -49392,6 +49408,22 @@
       ],
       "fetched_at": "2026-12-21T02:02:05.060799+00:00",
       "path": "articles/2026-12-15-author-jpyc-ai-x402.md"
+    },
+    {
+      "name": "JVN#57662308: ASTEMPO SMART plusの認証情報保護不備",
+      "genre": "article",
+      "url": "https://jvn.jp/en/jp/JVN57662308/index.html",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136103237375918260"
+      ],
+      "fetched_at": "2026-12-24T23:49:25.946071+00:00",
+      "path": "articles/2026-12-24-author-jvn-57662308-astempo-smart-plus.md"
     },
     {
       "name": "JVN#87281170: Movable Typeにおける複数の脆弱性",
@@ -64251,6 +64283,24 @@
       ],
       "fetched_at": "2026-12-24T08:32:37.776080+00:00",
       "path": "articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md"
+    },
+    {
+      "name": "生成AI研究室(221): tela v0.5.24のLiteCa step cacheとTaoMate-RefVSR 2Kアップスケーラ",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/18/genai-lab-221-tela-v0-5-24-dec-18-liteca-step-cache-low-rank-adaln-1-70x-to-1-88x-dit-euler-25-step-base-h3-native-taomate-refvsr-2k-upscaler-73f-576x1024-to-1152x2048-rtx-4090-32-6s-rtx-3090-73-1s-1/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の実機検証は未実施。DiT 1.70〜1.88倍、TaoMate-RefVSRのGPU別処理時間・VRAM値などは記事が参照する作者資料に基づく報告であり、独立実測ではない。再現条件や環境差による変動を含め、実用性能は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2133686836656767406"
+      ],
+      "fetched_at": "2026-12-24T23:34:35.549813+00:00",
+      "path": "articles/2026-12-18-author-ai-221-tela-v0.5.24-liteca-step-cache-taomate-refvsr-2k.md"
     },
     {
       "name": "生成AI研究室(225) NVIDIA SoloSpec——LoRAによる自己投機的デコーディングの仕組みと公表ベンチマーク",
@@ -90038,6 +90088,54 @@
       ],
       "fetched_at": "2026-12-08T06:42:37.659440+00:00",
       "path": "articles/2026-11-10-author-how-to-master-fable-5.2-builder-s-guide.md"
+    },
+    {
+      "name": "Huihui Qwen3 Coder 30B A3B Instruct Abliterated",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated",
+      "model": "huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated",
+      "license": "apache-2.0",
+      "downloads": 5197,
+      "likes": 114,
+      "created": "2025-08-02",
+      "updated": "2025-08-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある24GB GPU・32GBメモリのMacでのQ4動作、速度・品質、クラウドAPIログがないという主張は、モデルカードでは確認できません。モデルカードは安全フィルタが大幅に低減したと説明し、出力の監視と確認を推奨しています。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mingzi206/status/2123344435975250292"
+      ],
+      "fetched_at": "2026-12-24T23:46:24Z",
+      "path": "models/coding-agent/huihui-ai-huihui-qwen3-coder-30b-a3b-instruct-abliterated.md",
+      "summary": "コード生成向けのQwen3-Coder派生モデルです。作者はabliterationを適用し、拒否応答を減らしたモデルと説明しています。モデルカードにTransformersでのロード例とOllamaでの実行例が掲載されています。"
+    },
+    {
+      "name": "Huihui Qwen3 Coder 30B A3B Instruct Abliterated GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF",
+      "model": "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある24 GB GPUや32 GB Macでの実行可否、生成速度、コード生成品質、クラウド通信やログが発生しないという主張は、この配布ページでは確認できない。量子化ファイルのサイズだけでは実行時の必要メモリは確定しない。",
+      "downloads": 163313,
+      "likes": 20,
+      "created": "2025-08-03",
+      "updated": "2025-08-03",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mingzi206/status/2123344435975250292"
+      ],
+      "fetched_at": "2026-12-24T23:45:56Z",
+      "path": "models/coding-agent/mradermacher-huihui-qwen3-coder-30b-a3b-instruct-abliterated-gguf.md",
+      "summary": "コード生成向けのQwen3-Coder派生モデルをGGUF量子化版で利用できる。配布ページには複数の量子化形式とファイルサイズが掲載されており、llama.cpp、Ollama、Docker Model Runnerなどの利用例がある。"
     },
     {
       "name": "INTELLECT-4",
@@ -141959,6 +142057,37 @@
       "summary": "公式READMEによると、PDF、画像、PPTX、DOCX、XLSX、HTML、EPUBをMarkdown、JSON、chunks、HTMLに変換する。表、フォーム、数式、リンク、参照、コードブロックを整形し、画像の抽出・保存やヘッダー／フッターなどの除去にも対応すると説明されている。GPU、CPU、MPSで動作し、L"
     },
     {
+      "name": "Fiber",
+      "genre": "other",
+      "url": "https://github.com/gofiber/fiber",
+      "repo": "gofiber/fiber",
+      "license": "MIT",
+      "stars": 41191,
+      "language": "Go",
+      "created": "2020-01-16",
+      "updated": "2026-12-24",
+      "forks": 2203,
+      "open_issues": 28,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 62976,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEはGo 1.26以上を要求する。投稿の「go run .」だけではREADMEにあるプロジェクト初期化、依存導入、アプリ実装の手順を省略しているため、投稿記載の3ステップはそのままでは完結した導入手順ではない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133694980992451002"
+      ],
+      "fetched_at": "2026-12-24T23:47:30.379871+00:00",
+      "path": "entries/other/gofiber-fiber.md",
+      "summary": "GoでHTTP Webアプリケーションやマイクロサービスを構築するフレームワーク。READMEはルーティング、静的ファイル配信、APIエンドポイント、ミドルウェア、テンプレートエンジン、WebSocket、Server-Sent Eventsなどを機能として挙げている。性能・低メモリ使用量はREADMEの説明であり、こ"
+    },
+    {
       "name": "Vuetify",
       "genre": "other",
       "url": "https://github.com/vuetifyjs/vuetify",
@@ -145817,6 +145946,37 @@
       "fetched_at": "2026-11-30T07:42:29.603924+00:00",
       "path": "entries/other/google-filament.md",
       "summary": "Filamentはリアルタイム物理ベースレンダリングエンジンです。READMEには、クラスタードフォワードレンダラー、物理ベースのライティングやマテリアル、影、スクリーンスペース反射・屈折、ポストプロセス処理などが挙げられています。glTF 2.0の読み込み機能も記載されており、対応するプリミティブ、アニメーション、拡"
+    },
+    {
+      "name": "ty",
+      "genre": "other",
+      "url": "https://github.com/astral-sh/ty",
+      "repo": "astral-sh/ty",
+      "license": "MIT",
+      "stars": 20747,
+      "language": "Python",
+      "created": "2025-05-02",
+      "updated": "2026-12-22",
+      "forks": 373,
+      "open_issues": 1088,
+      "commits_30d": 68,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9113,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの速度比較（mypyおよびPyright比10〜100倍）はプロジェクト側の主張であり、独立測定ではない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2133683070402502909"
+      ],
+      "fetched_at": "2026-12-24T23:45:41.233935+00:00",
+      "path": "entries/other/astral-sh-ty.md",
+      "summary": "Pythonコードの型チェックを行い、診断を提示する。Language Serverはコードナビゲーション、補完、コードアクション、自動import、inlay hints、ホバー時のヘルプなどを提供し、VS Code・PyCharm・Neovim等のエディター連携が案内されている。"
     },
     {
       "name": "bettercap",
@@ -173693,6 +173853,37 @@
       "summary": "コードでブラウザー向けの3Dモデルを作るライブラリです。READMEでは、Webアプリへのモデリング機能の統合にも使えると説明されています。"
     },
     {
+      "name": "Anvil Level Design",
+      "genre": "other",
+      "url": "https://github.com/alexjhetherington/anvil-level-design",
+      "repo": "alexjhetherington/anvil-level-design",
+      "license": "GPL-3.0",
+      "stars": 728,
+      "language": "Python",
+      "created": "2026-01-03",
+      "updated": "2026-11-26",
+      "forks": 27,
+      "open_issues": 28,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 17,
+      "size_kb": 11644,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133683666769637721"
+      ],
+      "fetched_at": "2026-12-24T23:43:24.588031+00:00",
+      "path": "entries/other/alexjhetherington-anvil-level-design.md",
+      "summary": "公式READMEによると、AnvilはBlender上でゲームレベル制作を支援するアドオン。ブロックアウト用の形状補助、マテリアルの適用・調整、3Dビューのナビゲーション、マテリアル／プレハブブラウザーなどをまとめている。エンジン非依存で、レベルはFBXまたはglTF/GLBへの書き出しを想定し、現時点でGLB書き出し"
+    },
+    {
       "name": "Orfeo",
       "genre": "other",
       "url": "https://github.com/Squarebow/Orfeo",
@@ -176555,6 +176746,37 @@
       "fetched_at": "2026-12-24T19:15:23.384745+00:00",
       "path": "entries/other/smoovplay-smoovplay.md",
       "summary": "コンソールからPCへ送られる映像に対して、RIFEで中間フレームを生成し、30 fpsの映像を60、90、最大120 fpsで表示する機能を提供するとREADMEは説明している。AMD FSR 1またはExperimentalのNVIDIA RTX Video Super Resolutionによる拡大・鮮明化にも対応"
+    },
+    {
+      "name": "Remiqora",
+      "genre": "other",
+      "url": "https://github.com/inikolax/remiqora",
+      "repo": "inikolax/remiqora",
+      "license": "MIT",
+      "stars": 419,
+      "language": "TypeScript",
+      "created": "2026-09-17",
+      "updated": "2026-12-19",
+      "forks": 59,
+      "open_issues": 14,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 97915,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは開発中で、破壊的変更・不具合・未完成な部分があり、安定版ではないと明記しています。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133684701688647968"
+      ],
+      "fetched_at": "2026-12-24T23:44:42.789714+00:00",
+      "path": "entries/other/inikolax-remiqora.md",
+      "summary": "READMEによると、YuE2-3B、ACE-Step 1.5、Stable Audio 3、ACE Music V1 Flashなどを一つのUIから扱い、生成トラックの管理、ステム分離、マルチトラック編集、エフェクト処理、書き出しを行う構成です。楽譜編集、AIアレンジャー、ACE-Step向けLoRA学習、ローカルで"
     },
     {
       "name": "Garlic LLM",
@@ -188509,6 +188731,35 @@
       "fetched_at": "2026-12-23T18:30:27.818303+00:00",
       "path": "entries/other/codejunkie99-rattlefx.md",
       "summary": "READMEでは、モーショングラフィックス、VFX合成、3Dアニメーション向けの制作環境として説明されている。ネイティブデスクトップUI、CLIレンダラー／自動化ツール、ループバックTCP制御サーバー、stdio MCPサーバーを提供すると記載。CLIの例としてプロジェクト作成、ショーケース生成、情報表示、コマンド実行"
+    },
+    {
+      "name": "Sticky × XIAO Robot Kit",
+      "genre": "other",
+      "url": "https://github.com/AYproject/XIAO-Robot-Kit-Sticky",
+      "repo": "AYproject/XIAO-Robot-Kit-Sticky",
+      "license": "Apache-2.0",
+      "stars": 1,
+      "language": "C",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 4318,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahm3dhub/status/2133681140363821132"
+      ],
+      "fetched_at": "2026-12-24T23:44:55.225876+00:00",
+      "path": "entries/other/ayproject-xiao-robot-kit-sticky.md",
+      "summary": "reTerminal StickyからXIAO Robot KitのローバーをBLEで操作できます。コントローラーにはタッチ操縦、プリセットアクション、オフライン中国語音声コマンドの3モードがあり、別のStickyをローバーの表情表示用ヘッドとして使えます。READMEでは、ヘッド側の6軸IMUによる動作連動表情や、画"
     },
     {
       "name": "Subgraph Navigator",
@@ -212135,6 +212386,37 @@
       "fetched_at": "2026-12-08T10:42:45.012597+00:00",
       "path": "entries/video-gen/shengshu-ai-vidu-s3.md",
       "summary": "公式READMEによると、Avatarは肖像を口の動きや身体の動きと合わせてアニメーション化し、話しかけたり小道具を持つよう指示したりできます。Editingはテキストや参照画像を使い、カメラ映像または録画映像の外見・小道具・周囲をリアルタイムに編集します。ProとMiniのバックボーンおよびタスク別Refinerが記"
+    },
+    {
+      "name": "Code World Model 2.0 / Invoker-Render",
+      "genre": "video-gen",
+      "url": "https://github.com/inclusionAI/CodeWorldModel",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは推論にLinux、Python 3.11または3.12、NVIDIA CUDA、および単一ノード上の96 GiB以上のGPU 8基が必要とされている。モデル等のダウンロード総量は約216 GBで、MiniMax-H3とStreamRender-H3には各配布ページでCommunity Licenseへの同意が必要と記載されている。READMEのデモや性能評価は独立実測ではない。",
+      "repo": "inclusionAI/CodeWorldModel",
+      "stars": 553,
+      "forks": 10,
+      "open_issues": 7,
+      "size_kb": 359529,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 11,
+      "commits_90d": 12,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123340508949061916"
+      ],
+      "fetched_at": "2026-12-24T23:37:12.629659+00:00",
+      "path": "entries/video-gen/inclusionai-codeworldmodel.md",
+      "summary": "Invoker-Renderは、構造プロキシ動画、外観参照画像1枚、テキストを入力として動画をレンダリングする。READMEによると、プロキシはカメラ経路・シーン配置・物体の動きを指定し、セマンティックマップ、疎な3Dボックス、対象マスク、シェーディング済み形状など詳細度の異なる形式を扱う。オフライン生成と、4 den"
     },
     {
       "name": "ai-video-marker",
