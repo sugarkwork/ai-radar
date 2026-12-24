@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 8013 件 — リポジトリ 5344, リンク集 219, モデル 530, 記事 1903, プロンプト 17 / ⚑ 要確認 6886 件
+収録 8014 件 — リポジトリ 5344, リンク集 219, モデル 530, 記事 1904, プロンプト 17 / ⚑ 要確認 6887 件
 
 ## リポジトリ（5344）
 
@@ -7097,7 +7097,7 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1903）
+## 記事（1904）
 
 ### 記事（1595）
 
@@ -8697,7 +8697,7 @@
 - **[黄仁勋掌舵 33 年突然卸任：一个做 3D 游戏显卡的人，给「一人开发时代」留下了什么？](articles/2026-11-13-author-33-3d.md)** ⚑
 - **[세무사 수석 ‘AI 부정’ 자백…인력공단, 국가자격시험 전수조사 [종합]](articles/2026-11-15-author-ai.md)** ⚑
 
-### 動画生成パイプライン（57）
+### 動画生成パイプライン（58）
 
 - **[AIアニメ動画を「作って終わり」にしない。0→1で作品を作り、最初の売上につなげる完全ロードマップ](articles/2026-10-23-8fa0ce29-ai-0-1-ac6dbbe07b.md)** ⚑  paid / おかぴ
 - **[AIインフルエンサー量産術：Higgsfield AI Influencer＋Genjutsuで作る架空キャラ](articles/2026-10-11-y0urdumble-ai-higgsfield-ai-influencer-genjutsu.md)** ⚑  @Y0urDumble
@@ -8737,6 +8737,7 @@
 - **[Muse Video 2 × dots トークン節約動画制作の教科書](articles/2026-12-19-author-muse-video-2-dots.md)** ⚑
 - **[Muse Videoで参照画像から予告編を作る事例](articles/2026-10-22-jarvis11x-muse-video.md)** ⚑  @jarvis11x
 - **[Museに外部の無料GPU（Modal／Kaggle／Colab）を割り当てる手順](articles/2026-11-07-taki_auto-muse-free-gpu.md)** ⚑  @taki_auto
+- **[PAN 2 for Forge Neo: 生成例と構造化プロンプトの工夫](articles/2026-12-15-author-pan-2-for-forge-neo.md)** ⚑
 - **[PhospheneでMiniMax H3とLTX-2.5をMac上で動かす方法・対応メモリと利用者集計ベンチマーク](articles/2026-11-19-author-phosphene-minimax-h3-ltx-2.5-mac.md)** ⚑
 - **[PhysAnimator: Physics-Guided Generative Cartoon Animation](articles/2025-01-27-author-physanimator-physics-guided-generative-cartoon-animation.md)** ⚑
 - **[SEIIIRU「Seedance 2.6の特徴」](articles/2026-12-18-author-seiiiru-seedance-2.6.md)** ⚑
@@ -15906,6 +15907,7 @@
 - [PAN 2](models/video-gen/ifm-pan2.md) — unverified / Hugging FaceのページはDiffusersの簡単な実行例を掲載している一方、必要なGPUメモリなどの実行条件はこの確認範囲で特定できない。公式ブログの評価値や作例はIFMの報告であり、独立検証ではない。
 - [PAN 2 (Comfy-Org)](models/video-gen/comfy-org-pan2.md) — unverified / Comfy-OrgのREADMEは配置先を示すが、ComfyUIの必要バージョン、ハードウェア要件、実行手順の詳細は記載していない。ComfyUI上での再現性と実用性は未確認。IFMはPAN 2のシミュレーションについて、長い計画の失敗、プロンプト感度、物理制約違反の可能性を記載している。
 - [PAN 2 for Forge Neo](entries/video-gen/eduardoabreu81-pan2-forge-neo.md) — unverified / READMEではWork in progressとされている。PAN 2は29 billion parametersで、大容量GPUメモリとシステムRAMが必要と記載されているが、必要量は示されていない。実機での動作は未確認。
+- [PAN 2 for Forge Neo: 生成例と構造化プロンプトの工夫](articles/2026-12-15-author-pan-2-for-forge-neo.md) — unverified / 生成例の設定・所要時間・出力品質は記事の著者による報告で、独立した実機検証は未確認。環境やモデルファイルの変更後に同じ結果を再現できるかも未確認。
 - [PhospheneでMiniMax H3とLTX-2.5をMac上で動かす方法・対応メモリと利用者集計ベンチマーク](articles/2026-11-19-author-phosphene-minimax-h3-ltx-2.5-mac.md) — unverified / 記事は2026-11-19公開で、参照先のPhosphene READMEは現在更新されています。記事中のバージョン・対応条件・機能は記事公開時点の記述として扱ってください。利用者集計の方法は記事の著者が未確認としており、同じ環境での再現性も確認されていません。
 - [PhysAnimator: Physics-Guided Generative Cartoon Animation](articles/2025-01-27-author-physanimator-physics-guided-generative-cartoon-animation.md) — unverified / unverified：公開された説明・論文記載に基づく内容で、こちらでは実用性および再現性を独立に確認していません。
 - [Pika H3 Flex Turbo LoRA](models/video-gen/pika-labs-pika-h3-flex-turbo-lora.md) — unverified / 123秒という値は投稿者測定。HyperFlow等の別モデルと解像度やサンプラをそろえず速度優位を一般化しない。 今回の動作・推論・生成・性能は未検証。

@@ -1,5 +1,5 @@
 {
-  "count": 8013,
+  "count": 8014,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -218867,6 +218867,24 @@
       "fetched_at": "2026-12-24T22:47:13.749368+00:00",
       "path": "entries/video-gen/eduardoabreu81-pan2-forge-neo.md",
       "summary": "Forge NeoまたはreForge上でPAN 2とFastPAN2を使い、テキストから、または画像を先頭フレームとして動画を生成する拡張。READMEは最大20秒、24 FPS、MP4出力を説明している。FastPAN2は8ステップで動作すると記載。"
+    },
+    {
+      "name": "PAN 2 for Forge Neo: 生成例と構造化プロンプトの工夫",
+      "genre": "video-gen",
+      "url": "https://github.com/eduardoabreu81/pan2-forge-neo/wiki/Examples",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成例の設定・所要時間・出力品質は記事の著者による報告で、独立した実機検証は未確認。環境やモデルファイルの変更後に同じ結果を再現できるかも未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123313582259499190"
+      ],
+      "fetched_at": "2026-12-24T22:49:15.097511+00:00",
+      "path": "articles/2026-12-15-author-pan-2-for-forge-neo.md"
     },
     {
       "name": "PhospheneでMiniMax H3とLTX-2.5をMac上で動かす方法・対応メモリと利用者集計ベンチマーク",
