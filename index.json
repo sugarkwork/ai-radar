@@ -1,5 +1,5 @@
 {
-  "count": 7600,
+  "count": 7612,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -33926,6 +33926,37 @@
       "summary": "公式READMEでは、StoaをHermes Agent向けの軽量CRMプラグインと説明しています。チャットやSlackなどから営業パイプラインの記録・更新、候補企業の市場マップ作成、入力リストの取り込み、承認待ちの提案、Google Sheetsとの同期などを行えるとしています。これらはREADMEに記載された機能説"
     },
     {
+      "name": "Open Voice Harness (OVH)",
+      "genre": "agent-framework",
+      "url": "https://github.com/oborchers/open-voice-harness",
+      "repo": "oborchers/open-voice-harness",
+      "license": "MIT",
+      "stars": 14,
+      "language": "TypeScript",
+      "created": "2026-12-13",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 23686,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはEarly alphaと明記し、設定・API・保存データの変更や不具合の可能性を案内しています。投稿ではWindows対応をうたっていますが、READMEの対応OS表示はmacOSとLinuxです。Windows対応はこの資料から確認できません。READMEによれば音声通話や委任作業で料金が発生する場合があります。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133819573686145429"
+      ],
+      "fetched_at": "2026-12-24T13:30:05.689458+00:00",
+      "path": "entries/agent-framework/oborchers-open-voice-harness.md",
+      "summary": "READMEによると、OVHはローカルで会話状態を管理し、音声モデル、ローカルツール、MCP接続、ACPエージェントをつなぐ音声ハーネスです。音声でエージェントへ作業を委任し、進捗報告や質問を受け取れます。Claude Code、Codex、PiはACP経由で接続でき、組み込みのタスクループも利用できます。"
+    },
+    {
       "name": "OpenClaw Extension",
       "genre": "agent-framework",
       "url": "https://github.com/BofAI/openclaw-extension",
@@ -66849,6 +66880,37 @@
       "summary": "Pi のローカル設定・セッションファイルを共有するブラウザーUI。プロジェクトごとの会話の閲覧・再開・分岐、コンテキスト使用量や費用の表示、ファイル閲覧・アップロード、Git差分やworktreeの確認、モデル・プラグインパッケージ・スキルの設定ができるとREADMEに記載。UIは英語、簡体字・繁体字中国語、韓国語、ロ"
     },
     {
+      "name": "PI-Desktop",
+      "genre": "coding-agent",
+      "url": "https://github.com/vastsa/PI-Desktop",
+      "repo": "vastsa/PI-Desktop",
+      "license": "LGPL-3.0",
+      "stars": 8727,
+      "forks": 904,
+      "open_issues": 245,
+      "size_kb": 252316,
+      "language": "TypeScript",
+      "created": "2023-03-22",
+      "updated": "2026-12-24",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133819573686145429"
+      ],
+      "fetched_at": "2026-12-24T13:29:53.039475+00:00",
+      "path": "entries/coding-agent/vastsa-pi-desktop.md",
+      "summary": "プロジェクト、セッション、エージェント、モデル、プラグイン、ワークフローをまとめるデスクトップ作業環境。エージェントツール、スキル、パネル、ウィジェット、MCPサーバー、バックグラウンドサービスなどをプラグインで追加できる。README記載の機能であり、個別環境での動作を独立検証したものではない。"
+    },
+    {
       "name": "ThinkRail",
       "genre": "coding-agent",
       "url": "https://github.com/JetBrains/thinkrail",
@@ -84175,6 +84237,37 @@
       "summary": "コーディングエージェント向けに、設計レビュー、認知負荷の分析、情報源の検証、技術文書の文章規律、TOC思考プロセス、TRIZによるトレードオフ解決などのプラグインを提供する。"
     },
     {
+      "name": "pi-persistent",
+      "genre": "coding-agent",
+      "url": "https://github.com/amidrent/pi-persistent",
+      "repo": "amidrent/pi-persistent",
+      "license": "MIT",
+      "stars": 3,
+      "language": "TypeScript",
+      "created": "2026-12-17",
+      "updated": "2026-12-20",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 7869,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133819573686145429"
+      ],
+      "fetched_at": "2026-12-24T13:30:12.624018+00:00",
+      "path": "entries/coding-agent/amidrent-pi-persistent.md",
+      "summary": "Piに目標、検証方法、成果物を指定し、ターンをまたいで作業を続ける拡張。停止時にチェックを実行し、失敗時はその証拠を次のターンへ渡す。検証が通り、ワークスペースの変更または指定成果物も確認できた場合に目標を自動完了する。対応Astraモデル向けの永続推論モードも備える。これらはREADMEに記載された機能説明であり、独"
+    },
+    {
       "name": "rpn-gpt",
       "genre": "coding-agent",
       "url": "https://github.com/markab21/rpn-gpt",
@@ -84400,6 +84493,37 @@
       "summary": "READMEでは、cogsec は考えを証拠と有力な別の説明に照らして検討し、level は判断を左右する事実を含む直接的な回答や推奨を返し、sift は主張の根拠や各部分の確かさ、説明となる考えを整理すると説明されています。各スキルは名前を指定して呼び出します。"
     },
     {
+      "name": "pi-a2ui",
+      "genre": "coding-agent",
+      "url": "https://github.com/Pratnomenis/pi-a2ui",
+      "repo": "Pratnomenis/pi-a2ui",
+      "license": "Apache-2.0",
+      "stars": 2,
+      "language": "TypeScript",
+      "created": "2026-12-11",
+      "updated": "2026-12-18",
+      "forks": 0,
+      "open_issues": 5,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 23,
+      "size_kb": 724,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはフォームにパスワードやAPIキーを入力しないよう案内しており、Piがツールの入力と結果を履歴に保持する場合があると説明している。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133819573686145429"
+      ],
+      "fetched_at": "2026-12-24T13:30:13.438533+00:00",
+      "path": "entries/coding-agent/pratnomenis-pi-a2ui.md",
+      "summary": "Piのターミナル内で、関連する質問をまとめたフォームを表示し、回答を次の処理に渡せる。READMEではNode.jsのバージョン、OS、テストランナーを選んでCIワークフロー作成前に指定する例を挙げている。フォームのほか、表示を維持するウィジェットと読み取り専用ビューアーも提供する。"
+    },
+    {
       "name": "Berth",
       "genre": "coding-agent",
       "url": "https://github.com/maxzyma/berth",
@@ -84613,6 +84737,37 @@
       "fetched_at": "2026-12-22T12:27:12.666358+00:00",
       "path": "entries/coding-agent/ziotino-pi-clipboard.md",
       "summary": "Pi coding agentでクリップボードの画像を貼り付け、メッセージに画像添付として含める拡張機能。READMEでは、WSL、Linux、macOS、Windowsに対応し、貼り付け画像のプレビュー、複数画像、画像の削除、Windowsクリップボード履歴の利用などを説明している。これらはREADMEに記載された機"
+    },
+    {
+      "name": "pi-feishu-bridge",
+      "genre": "coding-agent",
+      "url": "https://github.com/EzioSweet/pi-feishu-bridge",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンスの記載がなく、ライセンスは不明です。依存パッケージや必要なバージョンもREADMEからは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "EzioSweet/pi-feishu-bridge",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 491,
+      "language": "JavaScript",
+      "created": "2026-12-05",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133819573686145429"
+      ],
+      "fetched_at": "2026-12-24T13:30:08.844973+00:00",
+      "path": "entries/coding-agent/eziosweet-pi-feishu-bridge.md",
+      "summary": "READMEでは、Piを飛書/Larkのボットに接続し、個別チャット・グループ・話題ごとにPiのセッションを扱えると説明しています。メッセージやカードの内容をPiに渡す機能、モデル・作業場所・履歴・思考強度の切り替え、返信のストリーミング表示なども挙げています。グループで@なしに返信させるには、グループ方針をopenに"
     },
     {
       "name": "saas-skills",
@@ -87012,6 +87167,37 @@
       "fetched_at": "2026-12-22T12:19:07.091789+00:00",
       "path": "entries/eval/deepcybo-physai-360-jepa.md",
       "summary": "パノラマ画像で事前学習済みエンコーダを適応し、下流タスク用の密な特徴を抽出する。READMEでは、studentの特徴エンコーダを固定して下流タスクに利用し、teacherとpredictorは推論時に不要と説明している。"
+    },
+    {
+      "name": "open_solved_jepa",
+      "genre": "eval",
+      "url": "https://github.com/vanwayplus/open_solved_jepa",
+      "repo": "vanwayplus/open_solved_jepa",
+      "license": "MIT",
+      "language": "Python",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "原作者の公式コードではなく、READMEによると公式コードと論文は未公開。ベンチマーク値や技術的主張はリポジトリ作者の報告で、独立実測として確認していない。提供されたREADME本文はQuick Startの詳細より前で途切れており、依存関係と実行条件は確認できない。",
+      "stars": 954,
+      "forks": 179,
+      "open_issues": 4,
+      "size_kb": 37679,
+      "created": "2026-12-14",
+      "updated": "2026-12-24",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133815776855601662"
+      ],
+      "fetched_at": "2026-12-24T13:31:42.229380+00:00",
+      "path": "entries/eval/vanwayplus-open_solved_jepa.md",
+      "summary": "READMEでは、ゼロテンプレートのCentered Δzアラインメントを用いたJEPA/INTACTの独立再現とストレステストを説明している。LIBERO 40タスクと、MuJoCo上の3D双方向タスクのベンチマーク用JSON、評価プロトコル、リーダーボードを掲載。"
     },
     {
       "name": "EasyJailbreak",
@@ -132179,6 +132365,37 @@
       "summary": "PDF・画像から構造化MarkdownまたはJSONを作る文書解析と、複数言語の文字認識を提供するとREADMEは説明している。投稿者はDocling、PaddleOCR、n8n、Supabase、OpenRefineを使う請求書処理の構成案を挙げているが、各ツールの具体的な接続手順や請求書フィールド抽出の実装は示して"
     },
     {
+      "name": "uv",
+      "genre": "other",
+      "url": "https://github.com/astral-sh/uv",
+      "repo": "astral-sh/uv",
+      "license": "Apache-2.0",
+      "stars": 93755,
+      "language": "Rust",
+      "created": "2023-10-02",
+      "updated": "2026-12-24",
+      "forks": 3964,
+      "open_issues": 3163,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 241540,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123212253692387502"
+      ],
+      "fetched_at": "2026-12-24T13:31:19.212172+00:00",
+      "path": "entries/other/astral-sh-uv.md",
+      "summary": "uvはPythonのパッケージとプロジェクトを管理するツールです。READMEでは、プロジェクト依存関係とロックファイルの管理、単一ファイルスクリプトの依存関係管理と実行、Pythonバージョン管理、Pythonパッケージで提供されるCLIツールの実行・インストール、pip互換インターフェースを紹介しています。READ"
+    },
+    {
       "name": "OpenCV",
       "genre": "other",
       "url": "https://github.com/opencv/opencv",
@@ -133399,6 +133616,37 @@
       "fetched_at": "2026-11-22T14:24:40.815380+00:00",
       "path": "entries/other/gathin23-cleanyourtv.md",
       "summary": "Android TV／Google TVのADB経由で、メーカーのテレメトリー、広告サービス、コンテンツ行、プリインストールアプリ等を無効化し、独自ランチャーをホーム画面に設定する。READMEによると、アプリはアンインストールせず、無効化を戻す復元スクリプトを用意する。独自ランチャーはドック、アプリ一覧、テーマなどを"
+    },
+    {
+      "name": "jQuery",
+      "genre": "other",
+      "url": "https://github.com/jquery/jquery",
+      "repo": "jquery/jquery",
+      "license": "MIT",
+      "stars": 60188,
+      "language": "JavaScript",
+      "created": "2009-04-03",
+      "updated": "2026-12-07",
+      "forks": 20616,
+      "open_issues": 103,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 36857,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123212253692387502"
+      ],
+      "fetched_at": "2026-12-24T13:30:57.347826+00:00",
+      "path": "entries/other/jquery-jquery.md",
+      "summary": "公式READMEには、jQueryの通常ビルドと全バリアントのビルド、必要なモジュールだけを含めるカスタムビルドの手順があります。ビルド成果物には通常版・minified版・source mapが含まれ、全バリアントのビルドではESM版なども生成できます。"
     },
     {
       "name": "Jellyfin Server",
@@ -152949,6 +153197,38 @@
       "summary": "READMEは、OPPO Pad Mini (OPD2515) 上でmacOSを起動するプロジェクトとして説明し、ゼロ書き込みのメモリ起動やAndroidとのデュアルブートを案内している。タッチ、スタイラス、画面回転などの対応もREADME上の作者の説明であり、独立確認はしていない。"
     },
     {
+      "name": "echo-dot-assist",
+      "genre": "other",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "repo": "Gamer92000/echo-dot-assist",
+      "license": "MIT",
+      "stars": 3271,
+      "language": "C",
+      "created": "2026-09-21",
+      "updated": "2026-12-24",
+      "forks": 297,
+      "open_issues": 131,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17995,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "公式READMEが「Vibecoded, unaudited, your risk」と明記し、コード未監査、無保証・無サポート、誤操作による機器の起動不能やネットワーク露出の可能性を警告している。 READMEはコード・手順がAIとの対話で作成され、未監査で保証・サポートなしと明記。ブートローダー解除とシステムパーティション書き込みによりEchoを起動不能にする可能性があり、ファイアウォールや更新の誤りでAmazon接続を遮断できない、またはネットワーク上に公開される可能性も説明されている。READMEの試用記述は各対応機種1台での作者側の確認であり、独立検証ではない。投稿の「プライバシー満点」等の効果は独立に確認されていない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2135895757517443303"
+      ],
+      "fetched_at": "2026-12-24T13:28:22.605893+00:00",
+      "path": "entries/other/gamer92000-echo-dot-assist.md",
+      "summary": "READMEの説明では、対応するAmazon EchoをHome Assistantの音声衛星として利用し、Alexaクライアントを置き換える。音声処理とウェイクワード機能はEcho側に残し、Home AssistantとはESPHomeデバイスとして通信する構成。READMEはAmazonクラウドへの通信をファイアウ"
+    },
+    {
       "name": "麦田（麦田发布助手と連携する自媒体向け配信・分析ワークスペース）",
       "genre": "other",
       "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
@@ -158162,6 +158442,37 @@
       "fetched_at": "2026-12-22T03:43:22.411350+00:00",
       "path": "entries/other/wynter-yaxley-atrium-desktop.md",
       "summary": "公式READMEでは、Windowsデスクトップ上にタスクバー、メニューバー、スタートメニュー、ランチャー、検索、通知、コントロールセンター、ウィジェットなどを提供すると説明している。液体・すりガラスの材質や透明度、ぼかし、屈折などを設定でき、タスクバーやランチャーなど一部の画面は個別の材質設定にも対応すると記載。"
+    },
+    {
+      "name": "grad",
+      "genre": "other",
+      "url": "https://github.com/Gradiated/grad",
+      "repo": "Gradiated/grad",
+      "license": "MIT",
+      "stars": 1676,
+      "language": "Python",
+      "created": "2026-11-26",
+      "updated": "2026-12-24",
+      "forks": 101,
+      "open_issues": 32,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 25639,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはベータ版と明記し、API、CLIフラグ、レシピがリリース間で変更される可能性を説明しています。READMEの効果・費用に関する記述は作者側の説明で、独立した実測としては確認していません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133815776855601662"
+      ],
+      "fetched_at": "2026-12-24T13:31:42.226835+00:00",
+      "path": "entries/other/gradiated-grad.md",
+      "summary": "READMEによると、gradはタスク特化モデルを作るためのオープンソースのポストトレーニングスタックです。CLIで学習ジョブを管理し、レシピを使ってデータからモデルを学習できます。ローカルUI、Kubernetesでのセルフホスト、Gradiatedのサービス利用が案内されています。"
     },
     {
       "name": "Scweet",
@@ -178934,6 +179245,54 @@
       "fetched_at": "2026-12-20T07:31:25.260136+00:00",
       "path": "entries/other/yueyuanzhilai-star-aistoragemap.md",
       "summary": "READMEによると、macOSとWindowsでAIデスクトップアプリ、コーディングCLI、IDEエージェント、ローカルモデルランタイムのディスク使用状況を調査するネイティブデスクトップツール。既定の調査はディレクトリやファイルのメタデータを読む読み取り専用方式で、会話データベースを開かず、シンボリックリンクや再解析"
+    },
+    {
+      "name": "AngelSlim/Hy-MT3-1.8B-1.25bit-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/AngelSlim/Hy-MT3-1.8B-1.25bit-GGUF",
+      "model": "AngelSlim/Hy-MT3-1.8B-1.25bit-GGUF",
+      "license": "apache-2.0",
+      "downloads": 909,
+      "likes": 4,
+      "created": "2026-12-17",
+      "updated": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード記載の速度はApple Silicon Mac・CPU 8スレッドで作者が測定した値であり、独立検証ではない。1.25bit版のベンチマーク表の指標・条件は、このカード内では十分に説明されていない。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133760438076633421"
+      ],
+      "fetched_at": "2026-12-24T13:23:29.749778+00:00",
+      "path": "models/other/angelslim-hy-mt3-1.8b-1.25bit-gguf.md",
+      "summary": "多言語翻訳モデルHy-MT3 1.8Bの1.25bit相当GGUF量子化版を、llama.cppなど対応アプリでローカル実行するための配布物。モデルカードはHy-MT3の対応言語を102言語とし、日本語も一覧に含めている。"
+    },
+    {
+      "name": "AngelSlim/Hy-MT3-1.8B-2bit",
+      "genre": "other",
+      "url": "https://huggingface.co/AngelSlim/Hy-MT3-1.8B-2bit",
+      "model": "AngelSlim/Hy-MT3-1.8B-2bit",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "この配布物は実パック済みGGUFではなく、BF16のQDQチェックポイントです。作者の手順では、llama.cppのPR #19357のブランチを使ってビルド・変換する必要があり、masterへの未統合状態と説明されています。作者掲載の量子化再現・翻訳品質は独立検証していません。",
+      "downloads": 64,
+      "likes": 1,
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133760438076633421"
+      ],
+      "fetched_at": "2026-12-24T13:24:13.302889+00:00",
+      "path": "models/other/angelslim-hy-mt3-1.8b-2bit.md",
+      "summary": "Tencent Hy-MT3-1.8Bを基にした多言語翻訳モデルの2bit量子化QDQチェックポイントです。作者のモデルカードには、重みを4段階の値（ブロックごとのスケール適用）に制約してBF16で保存したものとあり、Q2_0C GGUFへ変換してllama.cppで推論する手順が掲載されています。"
     },
     {
       "name": "Apex-35B-V1.0",
