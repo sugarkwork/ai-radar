@@ -1,5 +1,5 @@
 {
-  "count": 7379,
+  "count": 7393,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5539,6 +5539,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/3d-motion/livliv-dev-player.md",
       "summary": "WebGL2でLivLiv/VRM/PNGtuberを共通APIで再生し、音声リップシンクやMediaPipe顔追従、OBS向けiframeを案内するプレイヤー。"
+    },
+    {
+      "name": "INTACT-JEPA",
+      "genre": "3d-motion",
+      "url": "https://github.com/zju3dv/INTACT-JEPA",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿抜粋はINTACT-zeroに言及していますが、このリポジトリのREADMEが説明するのはINTACTです。両者の関係や、投稿で触れたINTACT-zeroの主張は、このREADMEからは確認できません。README記載の成功率などは著者の報告であり、独立実測ではありません。",
+      "repo": "zju3dv/INTACT-JEPA",
+      "stars": 1546,
+      "forks": 264,
+      "open_issues": 1,
+      "size_kb": 188145,
+      "language": "Python",
+      "created": "2026-07-28",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/masahirochaen/status/2135938160941289756"
+      ],
+      "fetched_at": "2026-12-24T07:16:58.889427+00:00",
+      "path": "entries/3d-motion/zju3dv-intact-jepa.md",
+      "summary": "行動ラベル付き・報酬なしの軌跡から、目標条件付きロボット制御に使う世界モデルを学習する実装。READMEによると、条件付き演算子で観測された物理変化と実行可能な目標意図を扱い、条件付き平均を使った探索なしの制御に対応します。学習、Direct/CEM/Guarded-A推論、評価アダプターなどを含みます。"
     },
     {
       "name": "Camera to 3D",
@@ -15729,6 +15760,37 @@
       "fetched_at": "2026-11-22T16:00:50.072961+00:00",
       "path": "entries/3d-motion/majordavidzhang-playgen-2.md",
       "summary": "学習済みモデルでワールド状態を推論し、別のRGBレンダラーでビューを生成するローカルデモです。Globalモードは静的マップ全体を読み込んで固定し、Localモードは書き出された近傍領域のみで初期化します。セッションAPIではresetでスポーン地点・モード・シードを選び、advance(action)で生成ビューと明"
+    },
+    {
+      "name": "ComfyUI-2T3-Mocap",
+      "genre": "3d-motion",
+      "url": "https://github.com/DavidSchobl/ComfyUI-2T3-Mocap",
+      "repo": "DavidSchobl/ComfyUI-2T3-Mocap",
+      "license": "MIT",
+      "stars": 3,
+      "language": "HTML",
+      "created": "2026-12-06",
+      "updated": "2026-12-06",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 15950,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133804456726720858"
+      ],
+      "fetched_at": "2026-12-24T07:10:04.765355+00:00",
+      "path": "entries/3d-motion/davidschobl-comfyui-2t3-mocap.md",
+      "summary": "ComfyUI内で動画の人物姿勢をフレーム間で処理し、BVHまたはスキニング済みGLBとして出力します。READMEによると、足の接地固定、複数人物の共通床面、手や指の動きの再構成、任意設定でのカメラ移動補正や手持ち物体の追跡に対応します。出力はBlender、Unreal、Unity、Godotで使えると作者は説明し"
     },
     {
       "name": "assets-kaykit-3d-characters",
@@ -37390,6 +37452,24 @@
       "path": "articles/2026-11-28-author-bi-ai-ai-kurage-bi-base.md"
     },
     {
+      "name": "BVHMesh: Face-First Mesh Generation on a Bounding Volume Hierarchy",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.33031",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成品質や実運用での再現性は独立に確認していない。ベンチマーク値と性能の説明は論文著者による報告であり、実機での独立測定ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ssh4net/status/2135589351509856318"
+      ],
+      "fetched_at": "2026-12-24T07:15:26.960398+00:00",
+      "path": "articles/2026-12-20-author-bvhmesh-face-first-mesh-generation-on-a-bounding-volume-hierarchy.md"
+    },
+    {
       "name": "Back to Pixels: Lifting Latent Video Diffusion into Pixel Space",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.17336",
@@ -42188,6 +42268,24 @@
       ],
       "fetched_at": "2026-12-21T18:15:58.871100+00:00",
       "path": "articles/2026-12-19-author-gpt-6.3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in.md"
+    },
+    {
+      "name": "GPT-6.3 Astra: how to build a realistic 3D Studio (full prompting course)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2133215250677669889",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の制作時間、品質、モデルの能力などは著者または引用された投稿者の報告で、独立検証は確認できていない。再現性や実用性も未確認。紹介される3D Studioリポジトリは記事とは別の配布物。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Jackmudr/status/2135608398347657584"
+      ],
+      "fetched_at": "2026-12-24T07:14:58.593823+00:00",
+      "path": "articles/2026-12-19-author-gpt-6.3-astra-how-to-build-a-realistic-3d-studio-full-prompting-course.md"
     },
     {
       "name": "GPT-6.3 Astraでローンチ動画を制作した手順",
@@ -59842,6 +59940,24 @@
       "path": "articles/2026-12-12-author-101-ai.md"
     },
     {
+      "name": "週刊AIニュース（2026/12/14〜12/21）：Claude Desktopのquick writeなど",
+      "genre": "article",
+      "url": "https://note.com/chaen_channel/n/nb3d1a8c543ef",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の続きは有料（記事単体¥1,480）で、今回確認できた公開範囲は一部。本文全体の内容や有料範囲にある各ニュースの詳細は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/masahirochaen/status/2135842638775607390"
+      ],
+      "fetched_at": "2026-12-24T07:11:24.600687+00:00",
+      "path": "articles/2026-12-23-author-ai-2026-12-14-12-21-claude-desktop-quick-write.md"
+    },
+    {
       "name": "遮熱・断熱塗料「ダンネスト」とガラス用「グラコート」、エアレス塗装機の紹介",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-19-shanetsu-toryo-danest-glacoat-seiwa-airless.html",
@@ -67576,6 +67692,37 @@
       "fetched_at": "2026-12-22T17:38:12.473010+00:00",
       "path": "entries/coding-agent/signerlabs-shipswift.md",
       "summary": "READMEでは、SwiftUIのアニメーション、チャート、UIコンポーネントなどをAIコーディングツールから利用する方法を案内している。作者は、AIにコンポーネントやスキル、コンテキストを提供しアプリ開発に使えると説明している。品質や実用性は独立に確認されていない。"
+    },
+    {
+      "name": "Harness Books",
+      "genre": "coding-agent",
+      "url": "https://github.com/wquguru/harness-books",
+      "repo": "wquguru/harness-books",
+      "license": "unknown",
+      "stars": 3303,
+      "language": "Python",
+      "created": "2026-04-01",
+      "updated": "2026-04-19",
+      "forks": 396,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6403,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは確認できていないため、書籍の利用・再配布条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135994886184980868"
+      ],
+      "fetched_at": "2026-12-24T07:17:48.156434+00:00",
+      "path": "entries/coding-agent/wquguru-harness-books.md",
+      "summary": "Claude Codeのランタイム構造を解説する書籍と、Claude Code・Codexの設計思想を比較する書籍を収録。権限、コンテキスト管理、復旧、検証、チーム内ルールなどを扱う。"
     },
     {
       "name": "OhMyGame",
@@ -77786,6 +77933,37 @@
       "fetched_at": "2026-12-22T21:37:35.359250+00:00",
       "path": "entries/coding-agent/mantou132-browser4agent.md",
       "summary": "Chrome、Edge、Firefoxの既存タブやログイン済みセッションを、MCPまたはCLI Skill経由でAI Agentから利用するブラウザー拡張機能とNative Host。ページ内容、Cookie、localStorage、エラー、スクリーンショットの取得や、タブ上でのスクリプト実行、Chromium CD"
+    },
+    {
+      "name": "KritaRelay",
+      "genre": "coding-agent",
+      "url": "https://github.com/enhengX/krita-relay",
+      "repo": "enhengX/krita-relay",
+      "license": "MIT",
+      "stars": 53,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 6045,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿本文はmacOSのみ・version 0.1.0と述べていますが、添付READMEはmacOSとWindows x64に対応とし、Windowsでは0.2.0以降が必要としています。投稿の対応OSとバージョン情報はREADMEと一致しません。 投稿本文の「mac only」「version 0.1.0」は、添付READMEの対応条件と食い違います。READMEではmacOSとWindows x64に対応し、Windowsは0.2.0以降が必要とされています。README掲載の作例は作者の説明であり、独立した動作検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NMbuilds/status/2135996647272292654"
+      ],
+      "fetched_at": "2026-12-24T07:19:55.943146+00:00",
+      "path": "entries/coding-agent/enhengx-krita-relay.md",
+      "summary": "READMEによると、CodexやClaude Codeなどの画像を扱えるエージェントからKrita上の画像を編集できます。CLIとKritaプラグインを介してキャンバスを確認し、レイヤーや画像の編集、注釈、書き出し、Undo/Redoなどを行う構成です。"
     },
     {
       "name": "Agents Pixel Dungeon",
@@ -92865,6 +93043,24 @@
       "path": "articles/2026-11-09-author-water-and-cooling-in-the-u.s.-data-center-buildout.md"
     },
     {
+      "name": "Were these UK value stocks a good place to shelter from the AI meltdown? Checking up on a value stock screener",
+      "genre": "finance-quant",
+      "url": "https://www.home.saxo/en-gb/content/articles/equities/uk-value-screen-update-2mo-18112026?cmpid=disp_piq_article",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はマーケティング資料で投資助言ではないと明記。スクリーニングとリターンは著者の記述で、独立検証は確認できていない。リターン表の計算条件（配当、費用、基準価格等）は記事内で明確でなく、掲載結果から手法の有効性や将来の成績は確認できない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/PiQMarkets/status/2123124579790880952"
+      ],
+      "fetched_at": "2026-12-24T07:13:25.732020+00:00",
+      "path": "articles/2026-11-18-author-were-these-uk-value-stocks-a-good-place-to-shelter-from-the-ai-meltdown-checking-b0f408f6b9.md"
+    },
+    {
       "repo": "truongxxxx/jev-polymarket-test",
       "name": "jev-polymarket-test",
       "genre": "finance-quant",
@@ -105560,6 +105756,27 @@
       "summary": "実在の場所・実在の群集が写る映像に、AIで作ったキャラクターを1体だけ合成し、その場に居合わせたように見せるショート動画フォーマットの実例。生成モデルの手順書ではなく、完成して回っている運用アカウントを観察するための参照先として使う。"
     },
     {
+      "name": "INTACT-zero: Zero-Shot Sim-to-Real Robot Demonstrations",
+      "genre": "link-inspiration",
+      "url": "https://roboparty.github.io/INTACT-Zero/",
+      "pricing": "unknown",
+      "pricing_detail": "不明。ページに料金情報の記載を確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "成功率の定量値、評価条件の詳細、独立再現の根拠はページで確認できない。モデル重みや学習コードの配布もこのページでは確認できない。投稿者もINTACT-zeroの実機デモを未試験と述べている。",
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/masahirochaen/status/2135938160941289756"
+      ],
+      "fetched_at": "2026-12-24T07:17:16Z",
+      "path": "links/link-inspiration/roboparty.github.io-intact-zero-zero-shot-sim-to-real-robot-demonstrations.md",
+      "summary": "RoboPartyがINTACT-zeroのゼロショット・シミュレーションから実機への転移を紹介し、ロボット操作の実演動画をまとめたページ。"
+    },
+    {
       "name": "Iconly",
       "genre": "link-inspiration",
       "url": "https://iconly.design/",
@@ -117116,6 +117333,37 @@
       "fetched_at": "2026-12-20T21:17:42.164544+00:00",
       "path": "entries/model-serving/intentee-paddler.md",
       "summary": "llama.cppを内蔵したLLM推論、負荷分散、トークン・埋め込み生成を提供する。READMEではエージェントの動的追加、リクエストのバッファリング、モデルの動的切り替え、管理画面、可観測性メトリクスを説明している。"
+    },
+    {
+      "name": "Respan Gateway",
+      "genre": "model-serving",
+      "url": "https://github.com/respanai/respan-gateway",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHub APIのリポジトリライセンス表記はApache-2.0だが、READMEのバッジはMIT / Apache-2.0と案内している。適用条件は提供されたREADME情報だけでは確定できない。 ライセンス表記に差があります。GitHub APIのリポジトリ情報はApache-2.0ですが、READMEはMITまたはApache-2.0と記載しています。適用条件はLICENSE等で要確認です。機能説明はREADMEに基づき、独立した実機検証は行っていません。",
+      "repo": "respanai/respan-gateway",
+      "stars": 1624,
+      "forks": 254,
+      "open_issues": 85,
+      "size_kb": 16438,
+      "language": "Rust",
+      "created": "2026-09-25",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 95,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Av1dlive/status/2123125798358196381"
+      ],
+      "fetched_at": "2026-12-24T07:14:54.301728+00:00",
+      "path": "entries/model-serving/respanai-respan-gateway.md",
+      "summary": "READMEによると、OpenAI・Anthropic・Geminiのクライアントから各種チャットモデルを呼び出せます。ストリーミング、ツール、画像、推論の変換に加え、音声、動画、音声認識、埋め込み、セグメンテーション等のマルチモーダル機能を掲げています。フォールバック、再試行、遅いプロバイダーとのヘッジ、コスト・遅延"
     },
     {
       "name": "MUSE2API",
@@ -157525,6 +157773,37 @@
       "summary": "用户主动点击浏览器工具栏图标后，扩展会识别当前页面中的影片番号，并展示可对应的 JavRanking 榜单资料。README 还说明，扩展读取 JavRanking 已发布的静态搜索索引来查找匹配项。"
     },
     {
+      "name": "3DTopia-XL",
+      "genre": "other",
+      "url": "https://github.com/3DTopia/3DTopia-XL",
+      "repo": "3DTopia/3DTopia-XL",
+      "stars": 1049,
+      "forks": 40,
+      "open_issues": 6,
+      "size_kb": 75830,
+      "language": "Python",
+      "created": "2024-07-31",
+      "updated": "2025-07-14",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135993886397108328"
+      ],
+      "fetched_at": "2026-12-24T07:18:40.675032+00:00",
+      "path": "entries/other/3dtopia-3dtopia-xl.md",
+      "summary": "単一画像またはテキストから、滑らかな形状とPBR素材を持つ3Dアセットを生成できます。推論後にテクスチャ付きメッシュをGLB形式で出力する設定があります。"
+    },
+    {
       "name": "Sumatra PDF Plus",
       "genre": "other",
       "url": "https://github.com/dengxibo/sumatrapdf-plus",
@@ -162076,6 +162355,37 @@
       "last_release_at": "2026-11-13",
       "path": "entries/other/evex-dev-linejs.md",
       "summary": "LINE SelfBotを作成するJavaScriptライブラリ。READMEでは、Client、BaseClient、通話制御・メディア補助、Thrift読み書き、ストレージ、型定義などのパッケージを案内している。"
+    },
+    {
+      "name": "Materializr",
+      "genre": "other",
+      "url": "https://github.com/materializr-cad/materializr",
+      "repo": "materializr-cad/materializr",
+      "license": "GPL-3.0",
+      "stars": 477,
+      "language": "C++",
+      "created": "2026-05-27",
+      "updated": "2026-12-24",
+      "forks": 56,
+      "open_issues": 14,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 20908,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文の「Mac」には条件がある。READMEによるとmacOS版はApple Silicon（M1以降）専用で、macOS 15以降が必要。ソフトウェアは若く、未発見の不具合があり得ると作者が明記している。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123129112101274001"
+      ],
+      "fetched_at": "2026-12-24T07:18:02.817488+00:00",
+      "path": "entries/other/materializr-cad-materializr.md",
+      "summary": "制約付きスケッチからソリッドを作成し、押し出し、回転、ロフト、ブーリアン、フィレット、面取り、シェル、パターンなどを編集できる。ねじ山の作成や、スケッチの平面・曲面への刻印／エンボスにも対応するとREADMEに記載。STEP、IGES、BREP、STL、glTF、OBJ、3MF、SVG、DXFなどの入出力に対応し、独自"
     },
     {
       "name": "FluentYTDL",
@@ -170445,6 +170755,35 @@
       "fetched_at": "2026-12-01T23:16:16.864741+00:00",
       "path": "entries/other/asad-albadi-pixelcraft.md",
       "summary": "ピクセル単位の描画、塗りつぶし、図形、選択、レイヤーやグループの編集、アニメーションのプレビューやループ再生、タイルを使った作画に対応するとREADMEは説明しています。デスクトップとAndroidでRust製の編集エンジンを共有するとしています。"
+    },
+    {
+      "name": "BvhMesh",
+      "genre": "other",
+      "url": "https://github.com/sig-pku/BvhMesh",
+      "repo": "sig-pku/BvhMesh",
+      "license": "MIT",
+      "stars": 26,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 5007,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ssh4net/status/2135589351509856318"
+      ],
+      "fetched_at": "2026-12-24T07:15:55.667510+00:00",
+      "path": "entries/other/sig-pku-bvhmesh.md",
+      "summary": "公式READMEによると、画像または点群を入力して、アーティストスタイルの3Dメッシュを生成します。画像入力と点群入力のPython推論例があり、最終メッシュと、ステッチ前のtriangle soupをOBJ形式で出力する例が示されています。READMEは、10,000面を超える場合も含め約15秒で生成できること、非多"
     },
     {
       "name": "USTM-1 — Ultra Small Tsundere Model v1",
@@ -201378,6 +201717,22 @@
       "fetched_at": "2026-12-23T08:35:06Z",
       "path": "models/video-gen/apple-fastframes-s.md",
       "summary": "テキストから832×480、81フレーム、16 fpsの動画を生成する。Appleは自己回帰型の2ステップ拡散モデルと説明している。[公式モデルカード](https://huggingface.co/apple/FastFrames-S)"
+    },
+    {
+      "name": "FastFrames: Video Generation at Interactive Latency",
+      "genre": "video-gen",
+      "url": "https://arxiv.org/abs/2611.23226",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123083820887089217"
+      ],
+      "fetched_at": "2026-12-24T07:12:26.176643+00:00",
+      "path": "articles/2026-11-17-author-fastframes-video-generation-at-interactive-latency.md"
     },
     {
       "name": "GPT-6.3 Astra＋Blender＋HappyWanで一鏡到底動画を作る手順",
