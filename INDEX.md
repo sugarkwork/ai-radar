@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 7674 件 — リポジトリ 5149, リンク集 218, モデル 512, 記事 1778, プロンプト 17 / ⚑ 要確認 6587 件
+収録 7681 件 — リポジトリ 5154, リンク集 218, モデル 513, 記事 1779, プロンプト 17 / ⚑ 要確認 6594 件
 
-## リポジトリ（5149）
+## リポジトリ（5154）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1575）
+### その他（1579）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -460,6 +460,7 @@
 | [Atlas](entries/other/ariga-atlas.md) ⚑ | 8,884 | 389 | 週次 | 4 | 2026-12-20 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [Ever Gauzy Platform](entries/other/ever-co-ever-gauzy.md) ⚑ | 8,853 | 1,349 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-24 | AGPL-3.0 |
 | [librosa](entries/other/librosa-librosa.md) ⚑ | 8,830 | 1,105 | 毎日 | 59 | 2026-11-09 | 2026-11-10 | 2026-12-24 | ISC |
+| [Testcontainers](entries/other/testcontainers-testcontainers-java.md) ⚑ | 8,803 | 1,991 | 週次 | 6 | 2026-12-21 | 2026-12-24 | 2026-12-24 | MIT |
 | [PureMac](entries/other/momenbasel-puremac.md) ⚑ | 8,767 | 503 | 毎日 | 49 | 2026-12-23 | 2026-12-24 | 2026-12-24 | MIT |
 | [YouTube Transcript API](entries/other/jdepoix-youtube-transcript-api.md) | 8,748 | 890 | 週次 | 13 | 2026-12-03 | 2026-12-23 | 2026-12-24 | MIT |
 | [深入理解 AI Infra：量化分析与系统设计](entries/other/bojieli-ai-infra-book.md) ⚑ | 8,742 | 743 | 毎日 | 30 | 2026-12-04 | 2026-12-11 | 2026-12-24 | Apache-2.0 |
@@ -1226,6 +1227,7 @@
 | [MailCraft](entries/other/zidan44-mailcraft.md) ⚑ | 334 | 64 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-24 | Apache-2.0 |
 | [nanoemoji](entries/other/googlefonts-nanoemoji.md) ⚑ | 331 | 31 | 月次 | 1 | 2026-11-10 | 2026-11-29 | 2026-12-24 | Apache-2.0 |
 | [IPMaze](entries/other/amaze-labs-ipmaze.md) ⚑ | 325 | 17 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-24 | AGPL-3.0 |
+| [VROOOM](entries/other/google-vrooom.md) ⚑ | 322 | 24 | 毎日 | 44 | 2026-12-24 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [Skiff](entries/other/drizzletime-skiff.md) ⚑ | 319 | 16 | 停滞 | 0 | 2026-06-29 | 2026-12-08 | 2026-12-24 | MIT |
 | [p5.capture](entries/other/tapioca24-p5.capture.md) ⚑ | 318 | 9 | 停滞 | 0 | 2026-04-15 | 2026-11-18 | 2026-12-24 | MIT |
 | [Homescape](entries/other/muratozturkdev-homescape.md) ⚑ | 314 | 50 | 週次 | 14 | 2026-12-21 | 2026-12-21 | 2026-12-24 | GPL-3.0 |
@@ -1437,6 +1439,7 @@
 | [Pixprite](entries/other/vicimpa-pixprite.md) ⚑ | 36 | 3 | 毎日 | 58 | 2026-11-09 | 2026-11-22 | 2026-12-24 | MIT |
 | [SoMarkDown](entries/other/somarkai-somarkdown.md) ⚑ | 34 | 2 | 停滞 | 0 | 2026-09-09 | 2026-11-19 | 2026-12-24 | MIT |
 | [AstrobotanyJS](entries/other/adamjsturrock-astrobotanyjs.md) ⚑ | 32 | 8 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-24 | MIT |
+| [LLScenes](entries/other/lllab-org-llscenes.md) ⚑ | 32 | 1 | 週次 | 5 | 2026-12-23 | 2026-12-24 | 2026-12-24 | unknown |
 | [OpenMill](entries/other/charlatanshost-openmill.md) ⚑ | 32 | 4 | 停滞 | 0 | 2026-07-25 | 2026-12-24 | 2026-12-24 | unknown |
 | [apkscope](entries/other/suffixing-apkscope.md) ⚑ | 32 | 4 | 毎日 | 79 | 2026-12-10 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
 | [partway](entries/other/tostechbr-partway.md) | 32 | 4 | 月次 | 0 | 2026-09-24 | 2026-12-19 | 2026-12-24 | MIT |
@@ -1507,6 +1510,7 @@
 | [Haas Dictation](entries/other/foxn2000-haas-dictation.md) ⚑ | 8 | 1 | 月次 | 1 | 2026-11-30 | 2026-12-04 | 2026-12-24 | MIT |
 | [MLX STQ Trainer](entries/other/jasontitus-mlx-stq-trainer.md) ⚑ | 8 | 5 | 毎日 | 100+ | 2026-12-02 | 2026-12-03 | 2026-12-24 | MIT |
 | [URP Retro Stylized PostFX](entries/other/infamousssss-urp-retro-stylized-postfx.md) ⚑ | 8 | 0 | 週次 | 10 | 2026-12-17 | 2026-12-21 | 2026-12-24 | MIT |
+| [pymecari](entries/other/ayutaz-pymecari.md) ⚑ | 8 | 1 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [ComfyUI-3DPrintNodes](entries/other/bentay85-comfyui-3dprintnodes.md) ⚑ | 7 | 2 | 月次 | 2 | 2026-12-11 | 2026-12-24 | 2026-12-24 | MIT |
 | [Gannitto World](entries/other/gannitto-gannitto-world.md) | 7 | 0 | 毎日 | 100+ | 2026-12-22 | 2026-12-24 | 2026-12-24 | GPL-3.0 |
 | [Jev Grand Prix](entries/other/enoyola-jev-grand-prix.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-09-21 | 2026-11-16 | 2026-12-24 | MIT |
@@ -3390,7 +3394,7 @@
 | [Grok Bot Telegram Bridge](entries/agent-framework/ashe-oro-grokbot-telegram-bridge.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-11-12 | 2026-12-23 | 2026-12-24 | MIT |
 | [typryx](entries/agent-framework/taipanbox-typryx.md) ⚑ | 0 | 0 | 毎日 | 22 | 2026-12-20 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
 
-### 動画生成パイプライン（352）
+### 動画生成パイプライン（353）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3683,6 +3687,7 @@
 | [Continuo](entries/video-gen/realartsbro-continuo.md) ⚑ | 39 | 7 | 週次 | 12 | 2026-12-10 | 2026-12-13 | 2026-12-24 | MIT |
 | [H3MD Director](entries/video-gen/1113800942-comfy-h3md-director.md) ⚑ | 39 | 9 | 毎日 | 100+ | 2026-11-23 | 2026-11-24 | 2026-12-24 | AGPL-3.0 |
 | [WorldFlow](entries/video-gen/klingairesearch-worldflow.md) ⚑ | 37 | 0 | 月次 | 2 | 2026-12-23 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
+| [H3-Causal-Upsampler](entries/video-gen/willwu111-h3-causal-upsampler.md) ⚑ | 35 | 3 | 週次 | 17 | 2026-12-24 | 2026-12-24 | 2026-12-24 | MIT |
 | [Universal Video Skills](entries/video-gen/svenkatreddy-universal-video-skills.md) ⚑ | 34 | 5 | 毎日 | 21 | 2026-12-24 | 2026-12-24 | 2026-12-24 | MIT |
 | [StereoGraft](entries/video-gen/israelbendavid-stereograft.md) ⚑ | 32 | 1 | 月次 | 2 | 2026-12-18 | 2026-12-23 | 2026-12-24 | MIT |
 | [ChatGPT Launch Video](entries/video-gen/51bodila-chatgpt-launch-video.md) ⚑ | 31 | 0 | 週次 | 19 | 2026-12-13 | 2026-12-22 | 2026-12-24 | MIT |
@@ -5799,7 +5804,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（512）
+## モデル（513）
 
 ### モデル推論・配信（180）
 
@@ -6379,7 +6384,7 @@
 - **[mradermacher/gemma-4-31B-it-ARA-heretic-GGUF](models/other/mradermacher-gemma-4-31b-it-ara-heretic-gguf.md)** ⚑  free / mradermacher
   - gemma-4-31B-it-ARA-hereticのmradermacherによるGGUF配布。Sophon記事の引用にあるが別のテキストモデル。
 
-### 画像生成・編集（54）
+### 画像生成・編集（55）
 
 - **[AmaFloat版 FLUX.2-klein-4B](models/image-gen/amals367-flux.2-klein-4b-amafloat.md)** ⚑
   - 投稿者の評価記事では、FLUX.2 Klein 4Bの重みをAmaFloatで圧縮し、推論中に展開する構成を紹介している。著者報告のColab Tesla T4測定ではモデル常駐VRAMが7.22 GiBから5.32 GiBになり、512²のforward passは585 msから681 ms、1024²では2361
@@ -6457,6 +6462,8 @@
   - テキストから画像を生成する、拡散モデルではない masked generative image transformer（MGIT）のプレビュー版です。モデルカードでは1024×1024画像を既定30ステップで生成すると説明しています。
 - **[P-Q-Image-2.1-Outpaint](models/image-gen/prunaai-p-q-image-2.1-outpaint.md)** ⚑
   - 写真を大きなキャンバス上に配置し、生成したい部分をフラットグレー (128, 128, 128) にすると、グレー領域を周囲のシーンに続く画像で補完するoutpainting用LoRA。モデルカードは、元写真を配置したまま保持しグレー部分を埋める用途と説明している。6-step、8-step、Turbo用8-step、
+- **[P-Q-Image-2.1-Outpaint-Comfy](models/image-gen/prunaai-p-q-image-2.1-outpaint-comfy.md)** ⚑
+  - Qwen-Image-2.1向けLoRAで、写真の外側にキャンバスを広げ、追加領域を生成するoutpainting用配布物。配布元の説明では、元画像を位置・サイズを保って残すことを狙い、6または8ステップ（Turbo版は8ステップ、base版は40ステップ）で実行します。
 - **[P-Q-Image-2.1-Remove-Object-Comfy](models/image-gen/prunaai-p-q-image-2.1-remove-object-comfy.md)** ⚑
   - Qwen-Image-2.1用の物体除去LoRAとComfyUIワークフローを収録。配布者の説明では、マスクまたは指示文で指定した物体を除去し、背後を補完する用途。6または8ステップ版では対応する蒸留LoRAと組み合わせて使用する。記載された効果は配布者の説明であり、独立検証していない。
 - **[Quality LoRA and ID LoRA for Qwen-Image 2.1](models/image-gen/mayradai-qwen2.1_quality_lora.md)** ⚑
@@ -6864,9 +6871,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1778）
+## 記事（1779）
 
-### 記事（1506）
+### 記事（1507）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -7146,6 +7153,7 @@
 - **[Claude For Dummies](articles/2026-04-19-author-claude-for-dummies.md)** ⚑
 - **[Claude Motion と Claude Dashboards の使い方](articles/2026-10-14-ruben-hassid-claude-motion-claude-dashboards.md)** ⚑  Ruben Hassid
 - **[Claude MythosによるAMD GPU向け移植の短縮をAnthropicが報告](articles/2026-11-16-author-claude-mythos-amd-gpu-anthropic.md)** ⚑
+- **[Claude Opus 5.5とTripoで3Dモデルを作り、Blenderで仕上げる手順](articles/2026-12-23-author-claude-opus-5.5-tripo-3d-blender.md)** ⚑
 - **[Claude Opus 5.5公式プロンプトガイドの要点](articles/2026-10-28-author-claude-opus-5.5.md)**
 - **[Claude Opus 5.6 and Sonnet 5.6 System Card](articles/2026-12-21-author-claude-opus-5.6-and-sonnet-5.6-system-card.md)** ⚑
 - **[Claude Opus 5.6 と Claude Sonnet 5.6 の紹介](articles/2026-12-21-author-claude-opus-5.6-claude-sonnet-5.6.md)** ⚑
@@ -9906,6 +9914,7 @@
 - [Claude For Dummies](articles/2026-04-19-author-claude-for-dummies.md) — unverified / 記事にはClaudeのプラン料金、モデル名、機能や他サービスとの比較など、変更されうる記述が含まれます。現在の提供状況や価格はこの記事では確認していません。
 - [Claude Motion と Claude Dashboards の使い方](articles/2026-10-14-ruben-hassid-claude-motion-claude-dashboards.md) — unverified / 記事中の「Pro・MaxでMotionとDashboardsが使える」という記述は、AnthropicのMotion公式ヘルプではMotionはTeam・Enterprise向けとされており一致しない。Claude Codeからの公開手順や著者の作成時間・分析値は独立検証されていない。
 - [Claude MythosによるAMD GPU向け移植の短縮をAnthropicが報告](articles/2026-11-16-author-claude-mythos-amd-gpu-anthropic.md) — unverified / 約3日という報告は1モデルのプロンプト処理が対象。独立実測やNVIDIA GPUとの性能比較は未確認。
+- [Claude Opus 5.5とTripoで3Dモデルを作り、Blenderで仕上げる手順](articles/2026-12-23-author-claude-opus-5.5-tripo-3d-blender.md) — unverified / 記事はTripo提供元による説明と作例であり、手順や比較結果の独立検証は確認していない。記載された効果・品質評価は同社の説明として扱う。実用性や再現性は未確認。
 - [Claude Opus 5.6 and Sonnet 5.6 System Card](articles/2026-12-21-author-claude-opus-5.6-and-sonnet-5.6-system-card.md) — unverified / 評価結果はAnthropicによるリリース前評価であり、利用者環境での動作や実運用上の効果を独立に確認したものではない。評価条件やセーフガードを踏まえて解釈する必要がある。
 - [Claude Opus 5.6 と Claude Sonnet 5.6 の紹介](articles/2026-12-21-author-claude-opus-5.6-claude-sonnet-5.6.md) — unverified / ベンチマークや利用例の数値はAnthropicが記事内で報告したもので、独立検証済みとは限らない。投稿のAA Intelligence Index比較（Sonnet 5.6の59対Opus 5.5の55）は公式記事で確認できない。記事のMedium effort比較はOpus 5.6が59、Opus 5.5が45、Sonnet 5.6が49。
 - [Claude Opus 5.6・Sonnet 5.6とClaude 3D Buildsの紹介・試作記事](articles/2026-12-22-author-claude-opus-5.6-sonnet-5.6-claude-3d-builds.md) — unverified / 3dnchu筆者のSuzanne試作は筆者による報告で、独立した実測ではない。実物への出力・組み立ては記事の試作に含まれず、実用性と再現性は未確認。
@@ -12118,6 +12127,7 @@
 - [Ostris MGIT (preview)](models/image-gen/ostris-ostris_mgit_preview.md) — unverified / 作者はこのモデルを学習継続中のプレビューと説明し、品質・プロンプト追従・文字描画は未完成で失敗例があると記載しています。RTX 5090での速度とVRAM使用量は作者記載の値で、独立した実測は確認していません。
 - [P-H3の成人向け利用レポート（18+）](articles/2026-11-08-taki_auto-p-h3-adult-report.md) — unverified, low-quality / 18+ / NSFW。成人向けのP-H3利用レポート。本文は露骨な内容を含むため、当エントリでは内容を転載・詳細化しない。投稿はLINE登録と『12大特典』へ誘導する販促色が強く、技術的な検証は示されていない。P-H3-Image自体は既出（models/video-gen/prunaai-p-h3-image.md）。
 - [P-Q-Image-2.1-Outpaint](models/image-gen/prunaai-p-q-image-2.1-outpaint.md) — unverified / 投稿はComfyUI workflow readyと述べるが、確認したモデルカードの手順はDiffusers向けで、表示された配布ファイル一覧にもComfyUIワークフローは見当たらない。ComfyUIでの利用手順・対応状況は未確認。モデルカード記載の保持領域の画素差などは配布者による20枚・各1 seedの評価で、独立実測ではない。
+- [P-Q-Image-2.1-Outpaint-Comfy](models/image-gen/prunaai-p-q-image-2.1-outpaint-comfy.md) — unverified / 配布元はQwen Research License Agreementに従うと記載しています。商用利用を含む利用・再配布条件は同ライセンスと必要な基盤モデルの規約を確認してください。品質や他の環境での再現性は独立検証していません。
 - [P-Q-Image-2.1-Remove-Object-Comfy](models/image-gen/prunaai-p-q-image-2.1-remove-object-comfy.md) — unverified / unverified。配布者が説明する効果や手順の実用性・再現性は独立検証していない。Qwen RESEARCH LICENSE AGREEMENTの利用制限が適用され、6/8ステップ版には別途PrunaAIの蒸留LoRAも必要で、その条件も確認すること。
 - [Pixel Art Lighter](links/image-gen/https-www.moonfell-rpg.com-pixel-lighter.html.md) — unverified / 生成上限2048×2048。法線は推定で手直し前提、キャストシャドウ・物理オクルージョンは非対応。原チェックはMIT表記を確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Quality LoRA and ID LoRA for Qwen-Image 2.1](models/image-gen/mayradai-qwen2.1_quality_lora.md) — unverified / モデルカードの生成例と評価値は作者による限定的なテスト報告で、独立検証ではない。作者は非Turboモデルでの推論、他のステップ数、他のLoRAとの併用を未テストとしている。モデルカードはQwen Research Licenseに基づく研究・評価用途のみ、商用利用不可と記載。
@@ -13380,6 +13390,7 @@
 - [Atlas](entries/other/ariga-atlas.md) — unverified / READMEはApache-2.0と記載していますが、添付資料だけではライセンス本文や追加条件までは確認できません。公開プルリクエストを受け付けない方針がREADMEに記載されています。
 - [Ever Gauzy Platform](entries/other/ever-co-ever-gauzy.md) — unverified / READMEの提示内容が途中で終わっているため、依存関係、実行条件、最短手順は確認できません。
 - [librosa](entries/other/librosa-librosa.md) — unverified / GitHub の latest は 1.0.0 に転送されたが、GitHub 上の公開日は未確認。PyPI の公開日は 2026-08-11。手順は公式資料に基づき、独立した実行・精度測定は行っていない。
+- [Testcontainers](entries/other/testcontainers-testcontainers-java.md) — unverified / 一次資料で未確認: 依存関係。
 - [PureMac](entries/other/momenbasel-puremac.md) — unverified / 一次資料で未確認: 技術背景。
 - [深入理解 AI Infra：量化分析与系统设计](entries/other/bojieli-ai-infra-book.md) — unverified / 书稿仍是初稿并持续修订。README 所述估算与实验结果未在本次审查中独立复现；使用时需核对书稿版本、模型、硬件及输入参数。
 - [Recast Navigation](entries/other/recastnavigation-recastnavigation.md) — unverified / 投稿の「壁で詰まる問題を完全に解消」や大作級の品質・効果はREADMEで確認できず、保証されません。Zlibライセンスは確認しましたが、商用利用の具体的な条件は添付READMEの記載だけでは確認していません。
@@ -14089,6 +14100,7 @@
 - [MailCraft](entries/other/zidan44-mailcraft.md) — unverified / 確認結果（公式READMEとの相違）: READMEはライセンスをMIT OR Apache-2.0のデュアルライセンスと記載する一方、GitHub APIのlicense値はApache-2.0のみ。API値だけではREADMEにあるMITの選択肢が表れない。 投稿の「MIT / Apache-2.0 双许可」とREADMEは一致しますが、GitHub APIのlicense値はApache-2.0です。APIの単一値だけではMIT側の扱いを確定できないため、ライセンス表記はREADMEに基づきます。対応する自然言語の一覧はREADME本文で確認できず、日本語対応は不明です。
 - [nanoemoji](entries/other/googlefonts-nanoemoji.md) — unverified / 既存フォントへのカラーテーブル追加機能はREADMEで「under active development, doubtless full of bugs」と説明されています。
 - [IPMaze](entries/other/amaze-labs-ipmaze.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
+- [VROOOM](entries/other/google-vrooom.md) — unverified / READMEの機能・対応範囲はプロジェクトの説明に基づく。独立した動作確認や性能比較は未確認で、投稿文もゲーム性能比較は未公開としている。
 - [Skiff](entries/other/drizzletime-skiff.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は重要データが誤削除されないと述べるが、READMEはキャッシュ内容の削除やパッケージアンインストールを説明し、Flatpakアプリデータ削除を高リスクとしている。投稿の危険度表示もREADMEでは確認できない。 投稿者は各項目の高危険度・低危険度表示と、重要データが誤削除されない旨を述べているが、READMEではその表示や安全性は確認できない。READMEはFlatpakアプリデータの削除を高リスクとし、キャッシュ内容の削除やパッケージアンインストール等の実操作を説明している。macOS・Windows向け配布物は署名されていない。
 - [p5.capture](entries/other/tapioca24-p5.capture.md) — unverified / 一次資料で未確認: 有効性。
 - [Homescape](entries/other/muratozturkdev-homescape.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -14279,6 +14291,7 @@
 - [Pixprite](entries/other/vicimpa-pixprite.md) — unverified / READMEでは「Early development」とされ、最新リリースは0.0.8と記載されています。
 - [SoMarkDown](entries/other/somarkai-somarkdown.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [AstrobotanyJS](entries/other/adamjsturrock-astrobotanyjs.md) — unverified / READMEはAPIが0.1より前に変更される可能性がある早期版と説明しています。記載された機能の実用性・再現性は独立確認していません。
+- [LLScenes](entries/other/lllab-org-llscenes.md) — unverified / データセットはHugging Faceでアクセス申請が必要です。READMEはLLLab Research License 1.0を示していますが、提供資料では条項の詳細を確認できないため、利用条件の詳細は不明です。品質指標と全2,000シーケンスの人手確認はREADMEにある作者の報告で、独立検証ではありません。物理シミュレーション用の質量、衝突形状、ヒンジ制限は体系的に付与されていません。 GitHub APIでライセンスを確認できていません。
 - [OpenMill](entries/other/charlatanshost-openmill.md) — unverified / ライセンスはGitHub API上でunknown。READMEに記載された機能の実装状況・実用性、依存関係、実行条件はこの資料だけでは確認できない。 GitHub APIでライセンスを確認できていません。
 - [apkscope](entries/other/suffixing-apkscope.md) — unverified / 性能比較と解析結果は作者の報告。提供されたREADMEの範囲では測定条件、OS別対応、ビルド依存関係の詳細を確認できない。
 - [Unlist](entries/other/shawnyeager-unlist.md) — unverified / READMEはBotがオプトアウトフォームを送信すると説明する一方、リポジトリのスクリプト自体はフォームを送信せず、ブラウザー操作も行わないと明記している。サイトごとの手順の現在の有効性や実用性は未確認。READMEではGrok Botの利用条件も説明されていない。
@@ -14341,6 +14354,7 @@
 - [Haas Dictation](entries/other/foxn2000-haas-dictation.md) — unverified / 一次資料で未確認: 有効性。
 - [MLX STQ Trainer](entries/other/jasontitus-mlx-stq-trainer.md) — unverified / 一次資料で未確認: 有効性。
 - [URP Retro Stylized PostFX](entries/other/infamousssss-urp-retro-stylized-postfx.md) — unverified / READMEではDeferred renderingは正式なベンチマーク未実施とされている。日本語対応の記載は確認できず不明。
+- [pymecari](entries/other/ayutaz-pymecari.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はpymecari v0.4.0の公開とParquet / Arrow並列処理を告知しているが、READMEはv0.4.0を未公開とし、Parquet / Arrowファイルの複数プロセス処理を開発版の機能としている。 投稿はv0.4.0公開済みと述べていますが、READMEではv0.4.0は未公開と記載されています。Parquet / Arrowの複数プロセス処理は開発版の機能と説明されているため、投稿記載のv0.4.0機能や「GPUなしで1,000万行を約6分」の処理実績は、このREADMEからは確認できません。
 - [ComfyUI-3DPrintNodes](entries/other/bentay85-comfyui-3dprintnodes.md) — unverified / READMEにある約40秒での修復例や形状・色に関する説明は作者の記述で、独立した実測ではありません。胸像向けの前段Remesh手順はREADMEで「Not yet tested end to end」とされています。
 - [Jev Grand Prix](entries/other/enoyola-jev-grand-prix.md) — unverified / 作者の試走結果は独立再現していない。TypeSafe APIの現在の料金、利用規約、キーの発行条件は未確認。
 - [PC Shader](entries/other/schani-pc-shader.md) — unverified / ライセンスは取得済み情報では不明。再配布・利用条件は要確認。 GitHub APIでライセンスを確認できていません。
@@ -15133,6 +15147,7 @@
 - [Continuo](entries/video-gen/realartsbro-continuo.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [H3MD Director](entries/video-gen/1113800942-comfy-h3md-director.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [WorldFlow](entries/video-gen/klingairesearch-worldflow.md) — unverified / READMEによると実行にはBF16対応CUDA GPUが必要で、テキスト動画生成ではWorldFlow重みに加えてLTX-2.3とGemma 3 12Bのモデルファイルが必要です。Gemmaの利用にはモデルページでのライセンス同意と、読み取り権限付きHugging Faceトークンでのログインが必要と記載されています。モデルのライセンス条件や実際の実行結果はこのREADMEだけでは確認していません。
+- [H3-Causal-Upsampler](entries/video-gen/willwu111-h3-causal-upsampler.md) — unverified / 画質やリファイナー負荷低減の効果はREADME内の作者の説明・比較例によるもので、独立した実測は未確認。
 - [Universal Video Skills](entries/video-gen/svenkatreddy-universal-video-skills.md) — unverified / モデル別仕様は古くなる可能性があるとREADMEに記載。計画に数値やモデル仕様を使う前に確認が必要。
 - [StereoGraft](entries/video-gen/israelbendavid-stereograft.md) — unverified / 一次資料で未確認: 実行条件。
 - [ChatGPT Launch Video](entries/video-gen/51bodila-chatgpt-launch-video.md) — unverified / README記載の機能・手順は独立検証していません。実用性と再現性は未確認です。GPT-6.3 Astraや動画生成の品質に関する記述はREADME作者の説明です。
