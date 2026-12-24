@@ -1,5 +1,5 @@
 {
-  "count": 7417,
+  "count": 7430,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15855,6 +15855,37 @@
       "summary": "ComfyUI内で動画の人物姿勢をフレーム間で処理し、BVHまたはスキニング済みGLBとして出力します。READMEによると、足の接地固定、複数人物の共通床面、手や指の動きの再構成、任意設定でのカメラ移動補正や手持ち物体の追跡に対応します。出力はBlender、Unreal、Unity、Godotで使えると作者は説明し"
     },
     {
+      "name": "Particle Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/TheIrumStudio/particle-studio",
+      "repo": "TheIrumStudio/particle-studio",
+      "license": "unknown",
+      "stars": 3,
+      "language": "JavaScript",
+      "created": "2026-12-17",
+      "updated": "2026-12-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 13576,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには「Noncommercial license」とある一方、取得済みのリポジトリ情報ではライセンスが特定できない。利用条件の詳細は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/CY160909/status/2133814008973078730"
+      ],
+      "fetched_at": "2026-12-24T08:34:43.169706+00:00",
+      "path": "entries/3d-motion/theirumstudio-particle-studio.md",
+      "summary": "READMEによると、GLBの三角形表面をサンプリングして粒子座標に変換し、Three.jsのWebGL 2・GLSLによる粒子ギャラリーで表示できる。作品の回転、停止、再生や、シーン間のモーフィングを閲覧できる。VFX用の独立HTMLプレイヤーも用意されている。"
+    },
+    {
       "name": "assets-kaykit-3d-characters",
       "genre": "3d-motion",
       "url": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
@@ -16861,6 +16892,28 @@
       ],
       "fetched_at": "2026-12-23T07:49:48.563850+00:00",
       "path": "articles/2026-11-17-author-genesis-ai-raises-500m-to-deploy-glove-wearing-robots.md"
+    },
+    {
+      "name": "Google GMR v4 (GNM Mesh Regressor)",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/google/gmr-v4",
+      "model": "google/gmr-v4",
+      "license": "apache-2.0",
+      "downloads": 116328,
+      "likes": 208,
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133827103393296435"
+      ],
+      "fetched_at": "2026-12-24T08:33:20Z",
+      "path": "models/3d-motion/google-gmr-v4.md",
+      "summary": "顔のクロップ画像から、GNM v4頭部モデル用のidentity係数（253個）、expression係数（383個）、4関節の回転、カメラ空間の位置を推定する。単一画像の推定結果はGNM頭部メッシュの生成・再構成に利用できる。Googleは、動画で人物ごとのidentityを一貫させたり時間方向の滑らかさを加えたりす"
     },
     {
       "name": "Google GNM v4",
@@ -41837,6 +41890,24 @@
       "path": "articles/2024-05-21-author-five-ways-criminals-are-using-ai.md"
     },
     {
+      "name": "Fixing shiny skin in MiniMax H3 close-ups: one LoRA and a lighting rewrite (same seed)",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1ynedxw/fixing_shiny_skin_in_minimax_h3_closeups_one_lora/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の比較は1キャラクター・2シードに限られ、LoRAと照明プロンプトを同時に変更しているため、各変更の効果を分離して確認した結果ではない。投稿者はLoRAで暗く・寒色寄りになり、額に光沢が残るとも報告している。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133825436119687324"
+      ],
+      "fetched_at": "2026-12-24T08:33:35.834900+00:00",
+      "path": "articles/2026-12-17-author-fixing-shiny-skin-in-minimax-h3-close-ups-one-lora-and-a-lighting-rewrite-same-s.md"
+    },
+    {
       "name": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.30011v1",
@@ -54249,6 +54320,22 @@
       "path": "articles/2022-03-29-author-training-compute-optimal-large-language-models.md"
     },
     {
+      "name": "Training Standalone Speculative Decoding Drafts for Fast Inference on Groq 3 LPX",
+      "genre": "article",
+      "url": "https://nvidia.github.io/Model-Optimizer/announcements/20261117-qwen38-27b-external-drafts-lpx.html",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123091364590076333"
+      ],
+      "fetched_at": "2026-12-24T08:32:19.117879+00:00",
+      "path": "articles/2026-11-17-author-training-standalone-speculative-decoding-drafts-for-fast-inference-on-groq-3-lpx.md"
+    },
+    {
       "name": "Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.30830",
@@ -59434,6 +59521,24 @@
       ],
       "fetched_at": "2026-12-21T12:08:38.898866+00:00",
       "path": "articles/2026-01-20-author-ai-24-991.md"
+    },
+    {
+      "name": "生成AI研究室(106) Xの推薦アルゴリズム・続報——「リンクをコピー」の重みが4日で20→0→20に戻った。「見た履歴を送る」設定もOFFへ。新しい採点方式は追加されたが既定は従来のまま",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/11/19/genai-lab-106-x-algorithm-follow-up-share-via-copy-link-weight-back-to-20-nov-17-2026-dpp-history-flag-off-again-nov-16-value-model-mode-multiplicative-added-weights-table-what-changed-in-4-days/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は本番環境で実際に使われている値や掛け算型の係数を確認できないと明記している。したがって、コード上の既定値や変更が全利用者に適用されたこと、本番での推薦効果は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2123161706730029495"
+      ],
+      "fetched_at": "2026-12-24T08:32:37.776080+00:00",
+      "path": "articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md"
     },
     {
       "name": "生成AI研究室(230) Mistral 5 Nano を 32GB で——専門家を半分に削った GGUF と低ビット量子化",
@@ -84421,6 +84526,37 @@
       "summary": "生成AIシステムのセキュリティ・安全性上の弱点を見つけるための評価を支援する。CLIから再現可能な評価を実行するScanner、ブラウザーで結果を確認できるCoPyRIT GUI、独自のレッドチームワークフローを組み立てて拡張するPython frameworkを備える。OpenAI、Anthropic、Azure O"
     },
     {
+      "name": "LMMs-Eval",
+      "genre": "eval",
+      "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval",
+      "repo": "EvolvingLMMs-Lab/lmms-eval",
+      "license": "unknown",
+      "stars": 4537,
+      "language": "Python",
+      "created": "2024-03-07",
+      "updated": "2026-12-16",
+      "forks": 763,
+      "open_issues": 124,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 22306,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得済みのリポジトリ情報でunknownです。利用条件は確認できていません。READMEの性能・再現性に関する記述は作者側の説明で、独立実測ではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/JialuoLi1007/status/2133826440701620252"
+      ],
+      "fetched_at": "2026-12-24T08:29:22.228790+00:00",
+      "path": "entries/eval/evolvinglmms-lab-lmms-eval.md",
+      "summary": "公式READMEでは、マルチモーダルモデルの評価ツールキットとして紹介されています。導入後、モデル・タスク・バッチサイズ・サンプル数を指定して評価を実行するQuickstartが掲載されています。"
+    },
+    {
       "name": "Bombadil",
       "genre": "eval",
       "url": "https://github.com/antithesishq/bombadil",
@@ -86174,6 +86310,37 @@
       "fetched_at": "2026-12-21T20:13:12.922739+00:00",
       "path": "entries/eval/markjacksonfishing-decision-model-canary.md",
       "summary": "ホスト型の意思決定モデルに対し、長い入力中の既知の事実を読めるかを調べるカナリア検査と、正解確率が分かるトークン袋の問題で確率回答を評価するテストを提供します。READMEでは4モデルを同一入力で比較した結果を報告しています。"
+    },
+    {
+      "name": "ImgEval",
+      "genre": "eval",
+      "url": "https://github.com/SHI-Labs/ImgEval",
+      "repo": "SHI-Labs/ImgEval",
+      "license": "Apache-2.0",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 622,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/JialuoLi1007/status/2133826440701620252"
+      ],
+      "fetched_at": "2026-12-24T08:29:26.281097+00:00",
+      "path": "entries/eval/shi-labs-imgeval.md",
+      "summary": "READMEによると、テキスト画像生成と画像編集モデルを共通インターフェースで実行し、ベンチマークと評価器を組み合わせてスコアを出せます。README記載の内蔵構成はモデル49種、ベンチマーク17種、報酬評価バックエンド9種。独自のモデル・ベンチマーク・評価器はプラグインとして追加できると説明されています。"
     },
     {
       "type": "link",
@@ -110465,6 +110632,37 @@
       "summary": "既存の@21st-dev/magic設定からMCPメッセージを21st MCPへ転送するstdio互換プロキシとして動作します。21st MCPでは、アカウントで利用可能なツールが提供され、READMEにはコンポーネント等の検索、コード取得、ブックマーク、チームライブラリ、UI生成などが記載されています。AI生成ツール"
     },
     {
+      "name": "Ghidra MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/bethington/ghidra-mcp",
+      "repo": "bethington/ghidra-mcp",
+      "license": "Apache-2.0",
+      "stars": 6566,
+      "language": "Java",
+      "created": "2025-08-30",
+      "updated": "2026-12-23",
+      "forks": 431,
+      "open_issues": 27,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17820,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿のツール数227に対し、公式READMEは229 MCP toolsと記載しています。 投稿はツール数を227としていますが、確認したREADMEには229とあります。READMEはバッチ操作によるAPI呼び出し93%削減やSHA-256による文書転送も主張していますが、独立した実測ではありません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2135776921028071457"
+      ],
+      "fetched_at": "2026-12-24T08:28:09.918326+00:00",
+      "path": "entries/mcp-server/bethington-ghidra-mcp.md",
+      "summary": "READMEは229個のMCPツールを掲げ、Ghidraでの読み取りに加え、リネーム、型付け、コメント、構造作成、スクリプト実行、P-codeエミュレーション、ライブデバッグなどを説明しています。また、バッチ操作、SHA-256関数ハッシュによるバイナリ間のドキュメント転送、Ghidra Server連携、GUI/he"
+    },
+    {
       "name": "agy-fast",
       "genre": "mcp-server",
       "url": "https://github.com/INK-Q/agy-fast",
@@ -125813,6 +126011,30 @@
       "signup_required": "unknown",
       "path": "links/model-serving/https-build.nvidia.com.md",
       "summary": "NVIDIA API Catalogで公開モデルのホスト推論エンドポイントを探す案内。原チェックはKimi K3.1 Pro、DeepSeek V4.1 Flash、GLM-5.3-FlashのFree Endpoint表示を確認。"
+    },
+    {
+      "name": "NVIDIA Llama-3.2-1B-Qwen3.8-27B-Draft",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/nvidia/Llama-3.2-1B-Qwen3.8-27B-Draft",
+      "model": "nvidia/Llama-3.2-1B-Qwen3.8-27B-Draft",
+      "license": "other",
+      "downloads": 3030,
+      "likes": 2,
+      "created": "2026-11-11",
+      "updated": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "NVIDIAの評価では、draft長16で平均3.42 tokens/verification step。MTP headはライブ測定、単体draftはライブMTP実行で生成した系列を使ったオフライン評価であり、実運用の速度向上を示す独立した実測ではない。モデルカードはvLLMとNVIDIA Blackwellを記載する一方、NVIDIA技術記事はGroq 3 LPX Runtimeを想定している。投稿記載のSGLangおよびTensorRT-LLM対応は、このモデルカードでは確認できない。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123091364590076333"
+      ],
+      "fetched_at": "2026-12-24T08:31:42.036438+00:00",
+      "path": "models/model-serving/nvidia-llama-3.2-1b-qwen3.8-27b-draft.md",
+      "summary": "Qwen3.8-27Bが検証する候補トークン列を提案する、独立して動作するdraftモデル。対象モデルとトークナイザー・語彙を共有し、rejection samplingで候補を検証する。NVIDIAは、この方式が出力分布を変えずにデコード遅延を減らす設計だと説明している。"
     },
     {
       "name": "NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB GGUF",
@@ -164820,6 +165042,37 @@
       "summary": "Home Assistantのエリアとエンティティを基に、ブラウザー内に家の3D表示を作成し、3D空間で部屋や壁などを編集して家具・機器を配置し、エンティティに紐付けられます。照明、空調、カバー、メディアプレーヤーなどの状態表示や操作に対応するとREADMEは説明しています。Home Assistant経由でローカルに"
     },
     {
+      "name": "iptv-cd-telecom",
+      "genre": "other",
+      "url": "https://github.com/suzukua/iptv-cd-telecom",
+      "repo": "suzukua/iptv-cd-telecom",
+      "license": "unknown",
+      "stars": 309,
+      "language": "Python",
+      "created": "2024-01-11",
+      "updated": "2026-12-23",
+      "forks": 39,
+      "open_issues": 0,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 58,
+      "size_kb": 3935,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プレイリストやチャンネル情報の権利・利用条件、配信元の継続性、各設定例の実機での動作は確認していない。READMEは学習・交流目的と合法的な範囲での利用を案内している。READMEにはMITライセンスのバッジがあるが、ライセンス本文は今回の資料に含まれず条件を確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123112500044693710"
+      ],
+      "fetched_at": "2026-12-24T08:34:23.847255+00:00",
+      "path": "entries/other/suzukua-iptv-cd-telecom.md",
+      "summary": "READMEによると、成都・四川の電信、移動、聯通向けIPTVチャンネル情報を扱い、tvbox、KODI、fileball、APTV、mytv-androidなどのプレーヤー用にプレイリストを案内する。固定の単播プレイリストと、udpxyなどのローカルプロキシアドレスを指定する動的プレイリストの例がある。exclude"
+    },
+    {
       "name": "Blue Editor",
       "genre": "other",
       "url": "https://github.com/betterblueblue/blue-editor",
@@ -166183,6 +166436,37 @@
       "fetched_at": "2026-12-22T11:04:40.165659+00:00",
       "path": "entries/other/elicdavis-polyform.md",
       "summary": "公式READMEによると、開発者やアーティスト向けのツールキットで、3Dジオメトリの読み込み、生成、編集、書き出しを扱う。2D形状からのジオメトリ生成、メッシュ変換、GLTF・OBJ・PLYなどの形式、COLMAP・OpenSFM再構成データ用ユーティリティを含む。ブラウザーで試せるデモもREADMEに案内されている。"
+    },
+    {
+      "name": "Chronos",
+      "genre": "other",
+      "url": "https://github.com/Toolbloxindex/Chronos-OSINT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではmacOSでのテストが記載されていますが、他OSでの実行条件は確認できません。評価結果はREADME記載の各データセット・条件に限られ、通常のスマートフォン動画では判定を保留した例が多いとされています。ライセンスは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Toolbloxindex/Chronos-OSINT",
+      "stars": 244,
+      "forks": 26,
+      "open_issues": 1,
+      "size_kb": 36314,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 19,
+      "commits_90d": 19,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2135816459976901024"
+      ],
+      "fetched_at": "2026-12-24T08:29:06.513372+00:00",
+      "path": "entries/other/toolbloxindex-chronos-osint.md",
+      "summary": "電力網の周波数の微細な変化を過去の測定値と照合し、録音・録画ファイルの開始時刻を推定するツールです。READMEによると、音声の電気的なハム音に加えて、音声トラックを除いた動画の光変化も解析できます。結果はファイルの真正性を証明せず、候補が不適切な場合は動画の日時特定に使えないと説明されています。"
     },
     {
       "name": "gym-hil",
@@ -170191,6 +170475,37 @@
       "fetched_at": "2026-12-23T04:36:09.757275+00:00",
       "path": "entries/other/for-real-labs-brickbuilder-ai.md",
       "summary": "テキストや画像のプロンプトからLEGOモデルを生成し、組み立てをチェックする。3Dプレビュー、組み立て説明書、パーツ一覧、ダウンロード可能なLDrawファイルを提供し、生成後のモデル変更も依頼できる。"
+    },
+    {
+      "name": "NVIDIA Product Security Repository",
+      "genre": "other",
+      "url": "https://github.com/NVIDIA/product-security",
+      "repo": "NVIDIA/product-security",
+      "license": "unknown",
+      "stars": 46,
+      "language": "HTML",
+      "created": "2024-06-18",
+      "updated": "2026-12-22",
+      "forks": 10,
+      "open_issues": 3,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 3704,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには、2026年10月1日以降の公開形式と過去の告知の追加方針が記載されています。投稿に挙げられた個別の脆弱性がこのリポジトリに掲載されているかは、添付READMEから確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135741132596195680"
+      ],
+      "fetched_at": "2026-12-24T08:25:07.026141+00:00",
+      "path": "entries/other/nvidia-product-security.md",
+      "summary": "NVIDIAのセキュリティ告知を、人が読めるMarkdown、機械処理向けのCSAF、詳細情報を含むCVE Record形式で参照できます。"
     },
     {
       "name": "Pokémon Survivors",
@@ -203143,6 +203458,30 @@
       "fetched_at": "2026-12-21T01:59:12Z",
       "path": "models/video-gen/dataifyresearch-minimax-h3_singularity_v3.md",
       "summary": "MiniMax-H3を基にした画像条件付き動画生成モデル。モデルカードは、動き、映像の質感、複数参照画像、音声参照との互換性を意図した調整内容として説明している。これらは配布者の説明であり、独立検証済みの性能を意味しない。"
+    },
+    {
+      "name": "MiniMax-H3-Facial-Realism-CloseUp",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/prithivMLmods/MiniMax-H3-Facial-Realism-CloseUp",
+      "model": "prithivMLmods/MiniMax-H3-Facial-Realism-CloseUp",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者はLoRAを実験的とし、生成結果にアーティファクトが生じる可能性を記載。投稿者の照明・肌質の効果報告は独立検証されていない。ライセンスはMiniMax H3 Community Licenseに従うとされるが、利用条件の詳細はこの確認では特定していない。",
+      "downloads": 24610,
+      "likes": 100,
+      "created": "2026-08-31",
+      "updated": "2026-08-31",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133825436119687324"
+      ],
+      "fetched_at": "2026-12-24T08:33:06Z",
+      "path": "models/video-gen/prithivmlmods-minimax-h3-facial-realism-closeup.md",
+      "summary": "MiniMax H3向けの顔表現LoRA／Adapter。モデルカードは、顔のディテールや微細な表情を扱う実験的なアダプターと説明している。投稿者は、アップスケール後の黒い斑点や粗い毛穴を抑える目的で使用したと報告しているが、この効果は独立検証されていない。"
     },
     {
       "name": "Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA",
