@@ -1,5 +1,5 @@
 {
-  "count": 7551,
+  "count": 7561,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15131,6 +15131,37 @@
       "summary": "動画の顔をGoogle GNM v4の3D頭部メッシュにフィットし、黒背景や元動画への重ね描画を行う。動画の動きを参照画像に転写し、頭部形状の交換、顔写真のUVテクスチャ化、複数人物の追跡、SAM 3D Bodyの身体と頭部の結合も扱う。"
     },
     {
+      "name": "DiffStyle3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/yangyt46/DiffStyle3D",
+      "repo": "yangyt46/DiffStyle3D",
+      "license": "unknown",
+      "stars": 11,
+      "language": "Python",
+      "created": "2026-05-25",
+      "updated": "2026-06-13",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2633,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはAPI上で不明で、READMEにもライセンス条件の記載がない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135948585430905022"
+      ],
+      "fetched_at": "2026-12-24T11:39:40.321278+00:00",
+      "path": "entries/3d-motion/yangyt46-diffstyle3d.md",
+      "summary": "再構成済みの3D Gaussian Splatting（3DGS）シーンとスタイル参照画像を使い、シーンの見た目をスタイライズする。READMEでは、Stable Diffusion v1.5をスタイル事前分布として使い、潜在空間で最適化すると説明している。"
+    },
+    {
       "name": "Flexodeal",
       "genre": "3d-motion",
       "url": "https://github.com/sfu-nml/flexodeal",
@@ -15346,6 +15377,37 @@
       "fetched_at": "2026-12-22T08:31:27.592162+00:00",
       "path": "entries/3d-motion/kolyan1414-comfyui-meshaxiom-base.md",
       "summary": "READMEによると、画像1枚と目標面数を条件に三角形メッシュを生成します。ComfyUIのネイティブMESH出力をSaveGLBへ渡せます。これらはREADMEの説明であり、実機確認はしていません。"
+    },
+    {
+      "name": "HY Motion Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/wa-ys/HY-Motion-Pipeline",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、HY-Motion 1.0のライセンスはEU・英国・韓国を対象地域から除外し、GVHMRおよびSMPL-Xは非商用・研究利用のみです。モデルごとの原ライセンス確認が必要です。",
+      "repo": "wa-ys/HY-Motion-Pipeline",
+      "stars": 9,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 2931,
+      "language": "Python",
+      "created": "2026-09-23",
+      "updated": "2026-09-23",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135888195489591703"
+      ],
+      "fetched_at": "2026-12-24T11:43:43.213309+00:00",
+      "path": "entries/3d-motion/wa-ys-hy-motion-pipeline.md",
+      "summary": "文章からのモーション生成、動画からのモーションキャプチャ、FBXキャラクターへのリターゲット、手のポーズ指定、2キャラクターの配置、Blender・Cascadeur・Unity向けの受け渡し機能をREADMEが説明しています。動画入力は全身が映った1人の映像を対象とする記載です。これらはREADMEに記載された機能で"
     },
     {
       "name": "KokoroNui",
@@ -35318,6 +35380,24 @@
       "path": "articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md"
     },
     {
+      "name": "16GBのGPUで一番賢いローカルLLMはどれか——Hugging Face Local LLM LeaderboardをVRAM別に整理",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2135830020757328326",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の一次ページは検索結果から内容の一部を確認したが、ページを直接開けなかった。Leaderboardの評価条件や数値の詳細は記事本文および参照先で確認が必要。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2135830020757328326"
+      ],
+      "fetched_at": "2026-12-24T11:44:40.750327+00:00",
+      "path": "articles/2026-12-24-author-16gb-gpu-llm-hugging-face-local-llm-leaderboard-vram.md"
+    },
+    {
       "type": "article",
       "name": "1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）",
       "genre": "article",
@@ -45934,6 +46014,22 @@
       ],
       "fetched_at": "2026-12-22T06:40:25.520070+00:00",
       "path": "articles/2026-11-14-author-indiaai-backed-chariot-launches-speech-ai-model-that-understands-context-across.md"
+    },
+    {
+      "name": "Inside the Codex sandbox",
+      "genre": "article",
+      "url": "https://openai.com/index/inside-the-codex-sandbox/",
+      "published": "2026-11-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/neuronxwhite/status/2123230497430200487"
+      ],
+      "fetched_at": "2026-12-24T11:44:46.057036+00:00",
+      "path": "articles/2026-11-18-author-inside-the-codex-sandbox.md"
     },
     {
       "name": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training",
@@ -73371,6 +73467,37 @@
       "fetched_at": "2026-12-19T17:13:35.748625+00:00",
       "path": "entries/coding-agent/ming-h-yinyuan-skills.md",
       "summary": "READMEによると、八字合婚、生肖配对、紫微夫妻宫、求签问姻缘、桃花运势、红线测算の6モードを提供するとされる。必要情報はモードごとに異なり、双方の生年月日・出生時刻・性別、生肖または出生年、質問内容、現在の感情状況などを指定している。機能と結果の正確性は独立確認されていない。"
+    },
+    {
+      "name": "Official n8n Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/n8n-io/skills",
+      "repo": "n8n-io/skills",
+      "license": "Apache-2.0",
+      "stars": 684,
+      "language": "Shell",
+      "created": "2026-04-20",
+      "updated": "2026-12-24",
+      "forks": 108,
+      "open_issues": 29,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 29,
+      "size_kb": 630,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はAntigravity用に15個の公式SkillとNode.js実行時依存なし、node .antigravity-plugin/build.mjsなどのコマンドを主張する。READMEもスキル数を15個とするが、内訳は14個の機能スキルと1個のメタスキル。ビルド手順はpnpm build:antigravityであり、Node.js実行時依存なしや投稿のコマンド列はREADMEに記載がなく、これらの主張を確認できない。 READMEのGoogle Antigravity手順は投稿の「15個の公式Skill」「Node.js実行時依存なし」という説明を裏付けていない。READMEは14個の機能スキルと1個のメタスキルを説明し、手順はpnpm build:antigravityとしている。投稿記載のコマンド列と依存の主張は未確認。n8nインスタンスでの実動作も独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Jonnyhlkw/status/2136054281036091888"
+      ],
+      "fetched_at": "2026-12-24T11:49:41.747072+00:00",
+      "path": "entries/coding-agent/n8n-io-skills.md",
+      "summary": "READMEによると、n8nのインスタンス単位MCPサーバーを介してコーディングエージェントからワークフローの作成・編集、フォルダーやプロジェクトへの整理、n8n Agentsの構築を行える。14個の機能スキル、50以上の参照文書と実例を含む。Antigravity用バンドルには15個のスキルとMCP接続が含まれると説"
     },
     {
       "name": "堪舆子 · 传统风水与八字顾问",
@@ -106270,6 +106397,27 @@
       "summary": "PLATEAUの東京23区・大阪・横浜・名古屋・札幌の中心部をGLBへ変換した3D都市素材。"
     },
     {
+      "name": "Plenoxels — Radiance Fields without Neural Networks",
+      "genre": "link-asset",
+      "url": "https://alexyu.net/plenoxels/",
+      "pricing": "free",
+      "pricing_detail": "公式ページから公開GitHub実装へリンク。リポジトリはBSD-2-Clauseライセンス。ページに有料プランの記載なし。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEではLinuxのみテスト済みで、Windowsは未サポート。11分・NeRF比約100倍は著者らが報告した実験上の値で、手元の環境での所要時間や品質は未確認。",
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135842891582865684"
+      ],
+      "fetched_at": "2026-12-24T11:44:44Z",
+      "path": "links/link-asset/alexyu.net-plenoxels-radiance-fields-without-neural-networks.md",
+      "summary": "校正済みの複数画像から疎なボクセルグリッドの放射場を最適化し、撮影画像にない視点の描画を行う研究手法と実装を紹介する。"
+    },
+    {
       "name": "Poly Haven",
       "genre": "link-asset",
       "url": "https://polyhaven.com/",
@@ -114016,6 +114164,37 @@
       "fetched_at": "2026-12-22T11:27:49.575967+00:00",
       "path": "entries/mcp-server/yurineko73-godot-mcp-native.md",
       "summary": "公式READMEによると、Godot内で動作するMCPプラグインを通じ、AIアシスタントからスクリプト、シーン、ノード、リソースの読み取り・変更ができる。READMEはノードや信号、GDScript/C#、シーン、デバッグ、プロジェクト設定などのツールを挙げている。gdmcp CLIはドメイン別コマンドと追加ツールのオ"
+    },
+    {
+      "name": "CAD-MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/daobataotie/CAD-MCP",
+      "repo": "daobataotie/CAD-MCP",
+      "license": "MIT",
+      "stars": 807,
+      "language": "Python",
+      "created": "2025-03-24",
+      "updated": "2026-10-27",
+      "forks": 124,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 5723,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2136055754096619697"
+      ],
+      "fetched_at": "2026-12-24T11:47:50.835034+00:00",
+      "path": "entries/mcp-server/daobataotie-cad-mcp.md",
+      "summary": "AutoCAD、GstarCAD、ZWCADをMCP経由で操作するCAD制御サーバーです。READMEでは、線・円・弧・楕円・矩形・ポリライン・文字・ハッチ・寸法の作成、レイヤー管理、図面の新規作成・開閉・保存、ブロック操作など35ツールを説明しています。エンティティ一覧からハンドルを取得し、ハンドルで詳細プロパティを"
     },
     {
       "name": "GemBridge",
@@ -169065,6 +169244,37 @@
       "summary": "READMEでは、Claude Code、Cursor、CodexなどのMCPクライアントで利用できる記憶MCPサーバー25件を比較している。各項目について、ホスト型かローカル実行か、記憶の保存形式、取り込み方法、チーム共有、ライセンスや料金を整理している。"
     },
     {
+      "name": "Stunt Rally 3",
+      "genre": "other",
+      "url": "https://github.com/stuntrally/stuntrally3",
+      "repo": "stuntrally/stuntrally3",
+      "license": "GPL-3.0",
+      "stars": 240,
+      "language": "C++",
+      "created": "2022-10-24",
+      "updated": "2026-12-24",
+      "forks": 38,
+      "open_issues": 12,
+      "commits_30d": 55,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1522536,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはゲームのデータ（アート・データ）のライセンスをdata/内の各種 _*.txt と docs/data.md に委ねており、このREADMEだけでは個々の素材の利用条件は確認できない。READMEには編集時にundoがないと記載。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123227256336388599"
+      ],
+      "fetched_at": "2026-12-24T11:41:01.172971+00:00",
+      "path": "entries/other/stuntrally-stuntrally3.md",
+      "summary": "3Dラリーゲーム。内蔵トラックエディターでトラックを作成・変更し、保存後にゲーム内でテストできる。READMEは3.3の内容として232トラック、40のsceneries、33車両を記載。マルチプレイと画面分割は最大6人で、公式サーバーはない。"
+    },
+    {
       "name": "Parametric Topdown Pixel Architecture",
       "genre": "other",
       "url": "https://github.com/Zengkailin/parametric-topdown-pixel-architecture",
@@ -176223,6 +176433,37 @@
       "summary": "READMEによると、26種類の描画ツール、12種類のエフェクト、365個の追加JASC PALパレットを備える。対称描画、レイヤー編集、フレームアニメーション、GIF・PNG・スプライトシートの書き出しに対応する。"
     },
     {
+      "name": "ResWAM",
+      "genre": "other",
+      "url": "https://github.com/OPTML-Group/ResWAM",
+      "repo": "OPTML-Group/ResWAM",
+      "stars": 5,
+      "forks": 0,
+      "open_issues": 2,
+      "size_kb": 1918,
+      "language": "Python",
+      "created": "2026-11-03",
+      "updated": "2026-11-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123227259402059927"
+      ],
+      "fetched_at": "2026-12-24T11:42:31.674327+00:00",
+      "path": "entries/other/optml-group-reswam.md",
+      "summary": "ロボットの行動チャンクと、現在の画像から将来画像への視覚特徴の変化を学習するResidual World-Action Model。READMEには学習・評価コード、LIBERO-Plus／RoboTwin 2.0／RoboDojo向け設定、公式チェックポイントの案内がある。"
+    },
+    {
       "name": "anthropic-firewall",
       "genre": "other",
       "url": "https://github.com/Learnmore-smart/anthropic-firewall",
@@ -176500,6 +176741,37 @@
       "fetched_at": "2026-12-24T07:04:19.366886+00:00",
       "path": "entries/other/mendbox-skinready-lite.md",
       "summary": "キャラクターメッシュとアーマチュアを指定してAuto Skinを実行し、頂点にスキンウェイトを設定する。READMEによると、頂点あたり最大4ボーンで、各頂点のウェイト合計は1。複数メッシュにも対応し、身体に近い衣服には下の身体のウェイトを割り当て、ボタン等の小さな部品は一体として動かす。1回の実行で合計15,000頂"
+    },
+    {
+      "name": "Terraformer",
+      "genre": "other",
+      "url": "https://github.com/hawkins-m/terraformer-3d",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CUDAは未テストとREADMEに記載。掲載されたテスト・実行時間・環境での結果はREADMEの作者報告で、独立検証ではない。",
+      "repo": "hawkins-m/terraformer-3d",
+      "stars": 4,
+      "forks": 2,
+      "open_issues": 4,
+      "size_kb": 49272,
+      "language": "Python",
+      "created": "2026-10-04",
+      "updated": "2026-11-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135858001865032076"
+      ],
+      "fetched_at": "2026-12-24T11:44:38.549651+00:00",
+      "path": "entries/other/hawkins-m-terraformer-3d.md",
+      "summary": "都市の道路・地区・ランドマークなどのレイアウトからBlenderのグレーボックスを作成し、カメラごとの制御パスをレンダリング。ComfyUIとFLUX.1-devでコンセプト画像を生成し、アセットを構築・配置してUnreal Engine 5.8のライティング済みシーンにするローカル向けパイプライン。"
     },
     {
       "name": "Voksa Pixel",
