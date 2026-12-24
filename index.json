@@ -1,5 +1,5 @@
 {
-  "count": 7491,
+  "count": 7502,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -32659,6 +32659,37 @@
       "summary": "READMEによると、Lecture 5に沿ってDSPy、LangGraph、Temporalを使うコードをノートブックで実行できる。tinycalはエージェントが操作するカレンダーアプリで、ブラウザーUIとPython SDKを備えると説明されている。"
     },
     {
+      "name": "AURA 2.0",
+      "genre": "agent-framework",
+      "url": "https://github.com/aurateam2026/Aura2.0",
+      "repo": "aurateam2026/Aura2.0",
+      "license": "Apache-2.0",
+      "stars": 49,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-11-20",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 48225,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載の検証構成はLinux x86_64、80 GBアクセラレータ2基（または単一基用構成）に限られる。他のアクセラレータでの互換性・メモリ要件は別途確認が必要。単一基構成の詳細な検証状況は提示されたREADME抜粋では確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2123177679679615063"
+      ],
+      "fetched_at": "2026-12-24T10:20:52.242435+00:00",
+      "path": "entries/agent-framework/aurateam2026-aura2.0.md",
+      "summary": "READMEは、連続したカメラ映像を受け取り、応答するタイミングを判断し、ストリーミング音声で返答する構成を説明している。ブラウザー画面、ツール実行機能、デプロイスクリプトを含む。利用者は映像について質問し、画面上に描画する操作もできる。これらはREADMEの説明に基づく機能で、独立した実機検証はしていない。"
+    },
+    {
       "name": "Auto-xhs",
       "genre": "agent-framework",
       "url": "https://github.com/zr9959/auto-xhs",
@@ -37839,6 +37870,24 @@
       "path": "articles/2026-12-18-author-aurorua-training-vlms-into-open-source-robot-use-agents-with-reflective-fine-tun.md"
     },
     {
+      "name": "Automate Anything with Grok Bot",
+      "genre": "article",
+      "url": "https://x.com/i/article/2122921713864171520",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Xの原記事URLは今回の取得環境では直接開けなかった。著者名義の記事アーカイブで本文と公開日を照合したが、各手順の実用性や再現性は独立検証していない。Grok Botの機能・効果に関する記述は著者の説明として扱う。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2123208382098391412"
+      ],
+      "fetched_at": "2026-12-24T10:27:40.683866+00:00",
+      "path": "articles/2026-11-18-author-automate-anything-with-grok-bot.md"
+    },
+    {
       "name": "Axion 1.0: Open Agent Foundation Models, Simplified",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.03233",
@@ -42652,6 +42701,24 @@
       "path": "articles/2026-12-21-author-gguf.md"
     },
     {
+      "name": "GLM-5.4 Uncensoredの拒否動作を低ランク編集で変更する方法",
+      "genre": "article",
+      "url": "https://openuncensored.com/blog/glm-5-4-uncensored",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "技術手順と評価値は記事の著者による説明・報告であり、独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135835429048095151"
+      ],
+      "fetched_at": "2026-12-24T10:31:27.275926+00:00",
+      "path": "articles/2026-12-23-author-glm-5.4-uncensored.md"
+    },
+    {
       "name": "GMO不正アクセスから考える中小企業ホームページの踏み台化対策",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-10-27-gmo-fusei-access-chusho-homepage-fumidai.html",
@@ -42917,6 +42984,24 @@
       ],
       "fetched_at": "2026-12-23T09:50:51.984014+00:00",
       "path": "articles/2026-12-21-author-gpt-ada.md"
+    },
+    {
+      "name": "GPT-Ada：Unreal Engine製ゲーム2本の制作事例と3Dアセット作例",
+      "genre": "article",
+      "url": "https://3dnchu.com/archives/gpt-ada/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ゲーム制作の期間やモデルの作業内容・効果はOpenAIおよび記事の記述に基づく。独立した制作検証ではない。公式記事ではゲームをリサーチプレビューとし、性能は環境により異なり一部端末で動作しない可能性があるとしている。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ymt3d/status/2135957690484707778"
+      ],
+      "fetched_at": "2026-12-24T10:27:04.908638+00:00",
+      "path": "articles/2026-12-23-author-gpt-ada-unreal-engine-2-3d.md"
     },
     {
       "name": "GPT‑6 Cyber の公式発表",
@@ -45530,6 +45615,24 @@
       ],
       "fetched_at": "2026-12-22T04:16:08.476591+00:00",
       "path": "articles/2026-12-17-author-instantgs-redesigning-3d-gaussian-splatting-for-subsecond-training.md"
+    },
+    {
+      "name": "InstantGS：3D Gaussian Splattingのサブ秒学習技術",
+      "genre": "article",
+      "url": "https://3dnchu.com/archives/instantgs/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文は取得できず、掲載内容の詳細はサイトの検索インデックスとarXiv論文で確認。0.31〜0.60秒などの性能値は著者らの論文報告であり、独立実測ではない。公式実装の配布先・実行条件は今回確認できていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ymt3d/status/2135958954073296979"
+      ],
+      "fetched_at": "2026-12-24T10:26:48.044851+00:00",
+      "path": "articles/2026-12-24-author-instantgs-3d-gaussian-splatting.md"
     },
     {
       "name": "InstantHMR: Real-Time Human Mesh Recovery on Your Phone",
@@ -52088,6 +52191,24 @@
       "path": "articles/2026-11-08-author-review-the-episodes-refine-the-lessons-simple-memory-evolution-for-embodied-agen.md"
     },
     {
+      "name": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "データセット作成手順とベンチマーク結果は論文著者の報告。独立した再現・実用性の確認は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135852531658129689"
+      ],
+      "fetched_at": "2026-12-24T10:29:07.879505+00:00",
+      "path": "articles/2026-12-19-author-riemann-8k-mining-a-riemann-hypothesis-formalization-for-high-quality-verified-t.md"
+    },
+    {
       "name": "Riley Brown「Claude Fable 5.2でBlender映像を制作した事例」",
       "genre": "article",
       "url": "https://x.com/rileybrown/status/2119902109709537708",
@@ -53142,6 +53263,24 @@
       ],
       "fetched_at": "2026-12-22T19:11:26.267114+00:00",
       "path": "articles/2026-12-21-author-some-users-unable-to-sign-in-with-apple-on-the-claude-ios-app.md"
+    },
+    {
+      "name": "Sound System Card",
+      "genre": "article",
+      "url": "https://deploymentsafety.openai.com/sound",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値はOpenAIが作成した評価セットでの結果であり、資料には典型的な利用を反映しない可能性があると記載されている。非常に短いクリップや他の音と混合した音声ではSynthID透かしの検出が難しくなる場合がある。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2135932009524687039"
+      ],
+      "fetched_at": "2026-12-24T10:29:35.432093+00:00",
+      "path": "articles/2026-12-23-author-sound-system-card.md"
     },
     {
       "name": "Spaghetti Splatting：3D Gaussian Splattingを曲線表現へ拡張する研究",
@@ -55191,6 +55330,24 @@
       ],
       "fetched_at": "2026-12-22T03:46:36.313439+00:00",
       "path": "articles/2026-12-14-author-uni-stereox-metric-point-clouds-as-shared-state-for-robot-use-agents.md"
+    },
+    {
+      "name": "Uniform 2.0：iPad・iPhone向け3D制作アプリの無料化と機能紹介",
+      "genre": "article",
+      "url": "https://3dnchu.com/archives/uniform-2-0/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "3dnchuの記事ページ本文を直接取得できず、記事の公開日は同サイトの検索表示から確認。Sparseal公式ページは無料提供を示すが、今後オプションの有料アドオンが追加される可能性を記載している。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ymt3d/status/2135958596492152897"
+      ],
+      "fetched_at": "2026-12-24T10:26:59.340664+00:00",
+      "path": "articles/2026-12-22-author-uniform-2.0-ipad-iphone-3d.md"
     },
     {
       "name": "Unity OpenXR Plugin: Application SpaceWarpを有効化して使うワークフロー",
@@ -86601,6 +86758,37 @@
       "summary": "READMEによると、固定したV-JEPA 2.1動画エンコーダとQwenまたはLlama系言語モデルを組み合わせ、動画内の動きの方向・速度・順序・カメラ移動・状態変化を扱う動画言語モデルを学習する。学習では通常のキャプション・質問応答データに加え、動画の反転、ミラー、速度変更、イベント順序変更などから作る反実仮想例を"
     },
     {
+      "name": "Riemann-8K",
+      "genre": "eval",
+      "url": "https://github.com/waltonfuture/Riemann-8K",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではQwen3.8-27Bの結果を確認できるが、投稿にある「3モデルで平均pass@1が倍増」「改善の75%以上が新規問題による」という主張は確認できない。リポジトリのライセンスはREADMEに記載がなく、APIメタデータでも不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "waltonfuture/Riemann-8K",
+      "stars": 12,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 7,
+      "language": "unknown",
+      "created": "2026-12-15",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135852531658129689"
+      ],
+      "fetched_at": "2026-12-24T10:28:53.966574+00:00",
+      "path": "entries/eval/waltonfuture-riemann-8k.md",
+      "summary": "Riemann-8Kは、リーマン予想のLean形式化に含まれる中間定理から作成した、8,058件の証明デモを収録するデータセットです。READMEによると、4,782問の演習が4,139個の中間定理に由来し、各デモには教師モデルの推論とLeanで検査した形式的解答が含まれます。学習データとQwen3.8-27Bのファイ"
+    },
+    {
       "name": "Decision Arena",
       "genre": "eval",
       "url": "https://github.com/MatinSenPai/decision-arena",
@@ -91074,6 +91262,37 @@
       "fetched_at": "2026-12-24T05:19:13.181033+00:00",
       "path": "entries/finance-quant/stefan-jansen-zipline-reloaded.md",
       "summary": "Pythonでイベント駆動型の取引戦略をバックテストする。READMEは、Pandas DataFrameによる過去データ入力とパフォーマンス統計の出力、移動平均などの統計へのアクセス、外部の統計・機械学習ライブラリとの利用を説明している。"
+    },
+    {
+      "name": "stock-api",
+      "genre": "finance-quant",
+      "url": "https://github.com/zhangxiangliang/stock-api",
+      "repo": "zhangxiangliang/stock-api",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "第三者の公開行情接口をデータ源としており、READMEはデータの正確性・完全性・リアルタイム性・継続利用を保証しないと明記。商用・高頻度・本番利用では各データ源の規約、許諾、コンプライアンス確認が必要。独立した実機検証は未実施。",
+      "stars": 2039,
+      "forks": 229,
+      "open_issues": 0,
+      "size_kb": 32935,
+      "language": "TypeScript",
+      "created": "2020-07-21",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/_zheergen/status/2135903865342201888"
+      ],
+      "fetched_at": "2026-12-24T10:28:40.175924+00:00",
+      "path": "entries/finance-quant/zhangxiangliang-stock-api.md",
+      "summary": "READMEによると、A株・香港株・米国株の行情、複数銘柄の一括取得、K線、銘柄検索を扱うTypeScriptツール。Node.js API、ブラウザー、CLI、MCPに対応し、腾讯・新浪・东方财富のデータ源を自動選択または指定できる。MCPの内蔵ツールはget_stock、get_stocks、get_klines、"
     },
     {
       "name": "global-stock-data",
@@ -173094,6 +173313,37 @@
       "fetched_at": "2026-12-01T09:50:47.154203+00:00",
       "path": "entries/other/lrriver-aippt.md",
       "summary": "論文・文書などの資料をMarkdownに変換し、構成案とページごとのデザイン案を確認・編集してからスライドを生成する。スライド単位の再編集、履歴管理、PDF・画像ベースPPTX・編集可能なPPTXへの出力に対応するとREADMEは説明している。編集可能PPTXではOCRテキストを編集可能なテキストボックスにし、単純な線"
+    },
+    {
+      "name": "GameDev-AI",
+      "genre": "other",
+      "url": "https://github.com/csdjk/GameDev-AI",
+      "repo": "csdjk/GameDev-AI",
+      "license": "MIT",
+      "stars": 25,
+      "language": "TypeScript",
+      "created": "2026-12-06",
+      "updated": "2026-12-22",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 86,
+      "commit_cadence": "daily",
+      "commits_90d": 86,
+      "size_kb": 833190,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはNode.js 22.12以降をリプレイキット実行条件、Node.js 24をギャラリーのローカル実行条件として記載。各デモの個別依存関係、収録素材の個別ライセンス条件、および投稿にある「2.5Dのミニレーシング」用途との対応は、このREADMEだけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2135933230071050402"
+      ],
+      "fetched_at": "2026-12-24T10:28:27.944092+00:00",
+      "path": "entries/other/csdjk-gamedev-ai.md",
+      "summary": "シェーダー、視覚効果、ツール、エンジンプラグインのデモ集。ブラウザーで効果を試し、パラメーターを調整できる。画像をテクスチャとして差し替え、GLB、GLTF、FBX、OBJの静的メッシュをプレビューに読み込める。元のマテリアルとスケルトンアニメーションは適用されない。効果ごとのソースとSkillへのリンクも掲載されてい"
     },
     {
       "name": "jev-mail-classifier",
