@@ -1,5 +1,5 @@
 {
-  "count": 7659,
+  "count": 7670,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -133890,6 +133890,37 @@
       "summary": "ffmpegで映像・音声の変換やストリームの抽出を行い、ffprobeで出力の形式やストリームを検査できる。"
     },
     {
+      "name": "Docusaurus",
+      "genre": "other",
+      "url": "https://github.com/meta/docusaurus",
+      "repo": "meta/docusaurus",
+      "license": "MIT",
+      "stars": 66998,
+      "language": "TypeScript",
+      "created": "2017-06-20",
+      "updated": "2026-12-23",
+      "forks": 10160,
+      "open_issues": 486,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1772138,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136107628979966311"
+      ],
+      "fetched_at": "2026-12-24T15:42:21.891046+00:00",
+      "path": "entries/other/meta-docusaurus.md",
+      "summary": "オープンソースプロジェクトのウェブサイトを構築、公開、保守する。READMEでは、ドキュメント、ブログ、ホームページ、サポートページの用意や、CrowdIn経由のローカライズ対応、ページやスタイルのカスタマイズを説明している。"
+    },
+    {
       "name": "openpilot",
       "genre": "other",
       "url": "https://github.com/commaai/openpilot",
@@ -134696,6 +134727,37 @@
       "fetched_at": "2026-12-24T05:29:15.547035+00:00",
       "path": "entries/other/jesseduffield-lazydocker.md",
       "summary": "Docker と docker-compose をターミナル上のテキストUIから操作するツール。"
+    },
+    {
+      "name": "DBeaver Community",
+      "genre": "other",
+      "url": "https://github.com/dbeaver/dbeaver",
+      "repo": "dbeaver/dbeaver",
+      "license": "Apache-2.0",
+      "stars": 52807,
+      "language": "Java",
+      "created": "2015-10-21",
+      "updated": "2026-12-24",
+      "forks": 4526,
+      "open_issues": 3241,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 243504,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136099583470309501"
+      ],
+      "fetched_at": "2026-12-24T15:43:19.901073+00:00",
+      "path": "entries/other/dbeaver-dbeaver.md",
+      "summary": "SQLエディター、データエディター、スキーマエディター、ER図、データのエクスポート・インポート・移行、SQL実行計画、データベース管理ツールなどを備えると公式READMEに記載されています。Community版は350以上のデータベースドライバーを標準サポートし、JDBCまたはODBCドライバーを持つデータベースにも"
     },
     {
       "name": "Supervision",
@@ -137855,6 +137917,37 @@
       "summary": "Reactアプリでチャートを作成するためのライブラリ。READMEでは、Reactコンポーネントで扱えること、SVG対応、宣言的なコンポーネント構成を主な特徴として挙げている。チャートを軸・ツールチップ・グリッド・系列などの独立したコンポーネントで組み立てる例がある。"
     },
     {
+      "name": "Material for MkDocs",
+      "genre": "other",
+      "url": "https://github.com/squidfunk/mkdocs-material",
+      "repo": "squidfunk/mkdocs-material",
+      "license": "MIT",
+      "stars": 27697,
+      "language": "Python",
+      "created": "2016-01-28",
+      "updated": "2026-12-17",
+      "forks": 4143,
+      "open_issues": 1,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 37,
+      "size_kb": 148152,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると2027年5月5日にEOL予定で、それまでは重大な修正とセキュリティ更新を継続。Zensicalを後継として案内している。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136107628979966311"
+      ],
+      "fetched_at": "2026-12-24T15:40:42.949107+00:00",
+      "path": "entries/other/squidfunk-mkdocs-material.md",
+      "summary": "Markdownで文書を書き、検索可能でカスタマイズできる静的ドキュメントサイトを作成できる。READMEは60以上の言語への対応と、オープンソースおよび商用プロジェクトでの利用を説明している。"
+    },
+    {
       "name": "Apktool",
       "genre": "other",
       "url": "https://github.com/iBotPeaches/Apktool",
@@ -138624,6 +138717,37 @@
       "fetched_at": "2026-11-17T23:16:01.623437+00:00",
       "path": "entries/other/prefecthq-prefect.md",
       "summary": "Pythonのデータパイプラインをワークフローとして構築・実行し、スケジュール、キャッシュ、リトライ、イベント連動の自動化を利用できます。ワークフローの活動はセルフホストのPrefect serverまたはPrefect Cloudで監視できます。"
+    },
+    {
+      "name": "Beekeeper Studio",
+      "genre": "other",
+      "url": "https://github.com/beekeeper-studio/beekeeper-studio",
+      "repo": "beekeeper-studio/beekeeper-studio",
+      "license": "unknown",
+      "stars": 24008,
+      "language": "TypeScript",
+      "created": "2019-07-23",
+      "updated": "2026-12-24",
+      "forks": 1712,
+      "open_issues": 1270,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 164325,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンス欄はunknown。READMEではコードの大部分がGPLv3、プレミアム機能は商用のソース公開ライセンスと説明されているため、利用対象ごとの条件確認が必要。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136099583470309501"
+      ],
+      "fetched_at": "2026-12-24T15:43:08.112148+00:00",
+      "path": "entries/other/beekeeper-studio-beekeeper-studio.md",
+      "summary": "SQLクエリエディターとデータベース管理機能を提供。READMEにはSQL補完・シンタックスハイライト、タブ、テーブルデータのソートとフィルター、クエリ保存・実行履歴、インポート／エクスポート、バックアップ／復元、JSON表示が記載されています。対応データベースはREADMEの一覧に記載され、コミュニティ版と有料版で利"
     },
     {
       "name": "CodexBar",
@@ -139924,6 +140048,68 @@
       "summary": "公式READMEによると、対応する未サポートMacでmacOS Big SurからTahoeまでを実行できるようにするプロジェクト。Penryn世代以降のMac、ネイティブOTAシステム更新、対応するWi-FiチップセットでのWPA Wi-FiとPersonal Hotspot、Metalおよび非Metal GPUのグ"
     },
     {
+      "name": "Windmill",
+      "genre": "other",
+      "url": "https://github.com/windmill-labs/windmill",
+      "repo": "windmill-labs/windmill",
+      "license": "unknown",
+      "stars": 19240,
+      "language": "Rust",
+      "created": "2022-05-05",
+      "updated": "2026-12-24",
+      "forks": 1214,
+      "open_issues": 891,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 602721,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136116185339249037"
+      ],
+      "fetched_at": "2026-12-24T15:37:13.054794+00:00",
+      "path": "entries/other/windmill-labs-windmill.md",
+      "summary": "Python、TypeScript、Go、Bashなどで書いたスクリプトを、共有可能なUI、API、cronジョブとして利用できます。スクリプトを組み合わせてフロー、データパイプライン、AIエージェントを作成でき、ReactやSvelteによるアプリにも構成できます。実行の起点としてスケジュール、Webhook、HTT"
+    },
+    {
+      "name": "BookStack",
+      "genre": "other",
+      "url": "https://github.com/BookStackApp/BookStack",
+      "repo": "BookStackApp/BookStack",
+      "license": "MIT",
+      "stars": 19187,
+      "language": "PHP",
+      "created": "2015-08-29",
+      "updated": "2026-12-24",
+      "forks": 2435,
+      "open_issues": 3,
+      "commits_30d": 46,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 54729,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136107628979966311"
+      ],
+      "fetched_at": "2026-12-24T15:40:45.253581+00:00",
+      "path": "entries/other/bookstackapp-bookstack.md",
+      "summary": "情報やドキュメントを保存・整理するプラットフォーム。公式READMEでは、基本的なワープロ操作の知識でコンテンツ作成に参加できる、シンプルな初期体験を設計方針としている。"
+    },
+    {
       "name": "Open source games",
       "genre": "other",
       "url": "https://github.com/bobeff/open-source-games",
@@ -140204,6 +140390,37 @@
       "summary": "READMEによると、言語モデルの基礎、大規模言語モデルの構造、Prompt工程、パラメータ効率のよい微調整、モデル編集、検索拡張生成（RAG）を学べます。各章のPDFと関連論文リストも案内されています。"
     },
     {
+      "name": "sqlc",
+      "genre": "other",
+      "url": "https://github.com/sqlc-dev/sqlc",
+      "repo": "sqlc-dev/sqlc",
+      "license": "MIT",
+      "stars": 18656,
+      "language": "Go",
+      "created": "2019-06-21",
+      "updated": "2026-12-24",
+      "forks": 1160,
+      "open_issues": 712,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 33,
+      "size_kb": 25484,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136099583470309501"
+      ],
+      "fetched_at": "2026-12-24T15:44:01.136267+00:00",
+      "path": "entries/other/sqlc-dev-sqlc.md",
+      "summary": "SQLクエリから、そのクエリを呼び出すための型安全なインターフェースを持つコードを生成します。"
+    },
+    {
       "name": "AirSim",
       "genre": "other",
       "url": "https://github.com/microsoft/AirSim",
@@ -140233,6 +140450,37 @@
       "fetched_at": "2026-11-25T10:17:25.047169+00:00",
       "path": "entries/other/microsoft-airsim.md",
       "summary": "ドローンや車などのシミュレーションを行い、APIから画像や状態を取得して車両を制御できる。記録ボタンまたはAPIを使った学習データ収集、Computer Visionモードでの画像・深度・視差・法線・物体セグメンテーションの収集にも対応するとREADMEに記載されている。"
+    },
+    {
+      "name": "VitePress",
+      "genre": "other",
+      "url": "https://github.com/vuejs/vitepress",
+      "repo": "vuejs/vitepress",
+      "license": "MIT",
+      "stars": 18615,
+      "language": "TypeScript",
+      "created": "2020-04-30",
+      "updated": "2026-12-22",
+      "forks": 2787,
+      "open_issues": 388,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 40,
+      "size_kb": 19971,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEには具体的な導入手順、実行条件、依存関係の詳細は記載されていません。READMEに記載がない項目は不明です。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136107628979966311"
+      ],
+      "fetched_at": "2026-12-24T15:40:49.978217+00:00",
+      "path": "entries/other/vuejs-vitepress.md",
+      "summary": "VueとViteを基盤にした静的サイトジェネレーターです。公式READMEはVuePressの後継と説明しています。"
     },
     {
       "name": "Semgrep",
@@ -145819,6 +146067,37 @@
       "fetched_at": "2026-12-21T19:29:38.238580+00:00",
       "path": "entries/other/isaac-sim-isaaclab.md",
       "summary": "ロボットの強化学習、模倣学習、ポストトレーニング向けのGPU加速フレームワーク。Newton、OVRTX、OVPhysX、NVIDIA Isaac Simを使う物理・レンダリングの複数バックエンドに対応するとREADMEに記載されています。ロボットモデル、学習環境、剛体・多関節系・変形物体、カメラ・IMU・接触センサー"
+    },
+    {
+      "name": "Atlas",
+      "genre": "other",
+      "url": "https://github.com/ariga/atlas",
+      "repo": "ariga/atlas",
+      "license": "Apache-2.0",
+      "stars": 8884,
+      "language": "Go",
+      "created": "2021-04-30",
+      "updated": "2026-12-20",
+      "forks": 389,
+      "open_issues": 285,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 17456,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはApache-2.0と記載していますが、添付資料だけではライセンス本文や追加条件までは確認できません。公開プルリクエストを受け付けない方針がREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136099583470309501"
+      ],
+      "fetched_at": "2026-12-24T15:44:12.925867+00:00",
+      "path": "entries/other/ariga-atlas.md",
+      "summary": "データベーススキーマをコードとして管理し、宣言的またはバージョン管理型のマイグレーションを計画・適用する。READMEは、マイグレーションのlint、スキーマテスト、権限や行レベルセキュリティ、シードデータ、ドリフト検知なども機能として挙げている。"
     },
     {
       "name": "Ever Gauzy Platform",
@@ -205664,6 +205943,37 @@
       "summary": "置換音声に合わせて動画の発話動作を編集する、音声駆動の動画吹き替えシステム。READMEでは、人物の外見・動き・シーンを保ちながら発話を置き換える設計、2ステップ推論、長尺動画向けの重複窓処理を説明している。"
     },
     {
+      "name": "minimax-h3-mac",
+      "genre": "video-gen",
+      "url": "https://github.com/Argus-AiTeam/minimax-h3-mac",
+      "repo": "Argus-AiTeam/minimax-h3-mac",
+      "license": "Apache-2.0",
+      "stars": 61,
+      "language": "Python",
+      "created": "2026-08-10",
+      "updated": "2026-08-12",
+      "forks": 10,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 13575,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の生成結果、速度、メモリ使用量、チェックサム等はリポジトリ作者の報告であり、独立した再現確認はしていない。記載の実行条件はApple Silicon Mac、Python 3.12、Hugging Face CLI認証、ffmpeg等。MiniMax-H3 Licenseの確認・受諾が必要とREADMEに記載されている。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136086141191193019"
+      ],
+      "fetched_at": "2026-12-24T15:37:13.059794+00:00",
+      "path": "entries/video-gen/argus-aiteam-minimax-h3-mac.md",
+      "summary": "Apple Silicon Mac上でMiniMax-H3をMLXで動かし、テキストから音声付き動画を生成する手順を提供する。READMEでは、原始BF16重みをブロック単位でストリーミングする経路と、校准INT8 DiTを使う経路を説明している。"
+    },
+    {
       "name": "ComfyUI Open-H3-Regenerate-2K-IC",
       "genre": "video-gen",
       "url": "https://github.com/slmonker/ComfyUI-OpenH3Regenerate2KIC",
@@ -207808,6 +208118,37 @@
       "fetched_at": "2026-12-23T06:47:00.111130+00:00",
       "path": "entries/video-gen/arturogpj-crisalida-studio.md",
       "summary": "公式READMEでは、HeliconをローカルPCで映画制作に使う4ツールのセットと説明。Irisはショットにフィルム風の見た目を与えて調整するツールとされる。"
+    },
+    {
+      "name": "MiniMax-H3 for Mac",
+      "genre": "video-gen",
+      "url": "https://github.com/akari-sora/minimax-h3-mac",
+      "repo": "akari-sora/minimax-h3-mac",
+      "license": "Apache-2.0",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 37372,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル重みにはコードと別のMiniMax H3 Community Licenseが適用され、対象地域に制限があり、公開するAI生成メディアには開示が必要とREADMEに記載。高速経路はロスありで、同じseedでも標準経路と異なる動画になる。READMEのベンチマークはM6 24 GBとM5 Ultra 256 GBに限られ、M1〜M4および24 GB未満のMacの比較値はない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136086141191193019"
+      ],
+      "fetched_at": "2026-12-24T15:36:10.537443+00:00",
+      "path": "entries/video-gen/akari-sora-minimax-h3-mac.md",
+      "summary": "Apple Silicon上でMiniMax H3をローカル実行し、ステレオ音声付き動画を生成する。READMEには、キーフレーム、参照画像、音声生成、リップシンク、画像生成・編集の案内がある。高速経路は任意選択の2段階pDMD方式で、INT8およびW8A8重みを使い、標準経路に対してロスがあると説明されている。"
     },
     {
       "name": "Video Understanding Kit",
