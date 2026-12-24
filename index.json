@@ -1,5 +1,5 @@
 {
-  "count": 7163,
+  "count": 7188,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13840,6 +13840,37 @@
       "fetched_at": "2026-12-21T19:41:18.030647+00:00",
       "path": "entries/3d-motion/vanessik-neuralhaircut.md",
       "summary": "公式READMEは、このリポジトリをNeural Haircutの公式推論コードと説明し、複数視点画像または単眼動画からストランド形式の髪型を作成するとしています。README上の説明であり、ここでは独立した実行確認をしていません。"
+    },
+    {
+      "name": "On-Set Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/IsItDanOrAi/ComfyUI-On-Set-Studio",
+      "repo": "IsItDanOrAi/ComfyUI-On-Set-Studio",
+      "license": "unknown",
+      "stars": 16,
+      "language": "Python",
+      "created": "2026-08-01",
+      "updated": "2026-12-08",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 3826,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub API上でunknown。READMEに利用条件の記載が確認できないため、利用許諾は不明。入力されたREADME本文は途中で終わっており、依存関係や実行条件の詳細は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2135704440737050789"
+      ],
+      "fetched_at": "2026-12-24T05:01:13.815234+00:00",
+      "path": "entries/3d-motion/isitdanorai-comfyui-on-set-studio.md",
+      "summary": "READMEによると、FBX / OBJ / GLBオブジェクトの読み込みと基本3D形状の作成、Mixamoリグのキャラクター操作、FK/IKによるポーズ編集、キーフレームアニメーション、カメラと照明の設定ができる。ComfyUIへ各種パスやJSON構造を送信する機能も記載されている。ARDY連携によるテキストからのモ"
     },
     {
       "repo": "camenduru/VRMExMR",
@@ -34170,6 +34201,22 @@
       "path": "articles/2026-11-06-author-a-proof-of-the-aaronson-ambainis-conjecture.md"
     },
     {
+      "name": "A sonnet for another machine: EIM-1エージェントの予想外の行動に関する報告",
+      "genre": "article",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135937189024608445"
+      ],
+      "fetched_at": "2026-12-24T04:54:14.013420+00:00",
+      "path": "articles/2026-12-23-author-a-sonnet-for-another-machine-eim-1.md"
+    },
+    {
       "name": "A thousand fewer paths to root",
       "genre": "article",
       "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
@@ -36004,6 +36051,24 @@
       "path": "articles/2026-11-03-russell-brandom-anthropic-is-working-on-a-system-to-prove-ai-models-identity.md"
     },
     {
+      "name": "Anthropic says AI agents now handle about half its AI research workstreams",
+      "genre": "article",
+      "url": "https://www.nextfor.ai/news/anthropic-ai-agents-research-work",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "主要な数値はAnthropic社内データに基づく同社の推計で、同社は未調整の近似値としている。外部による独立検証ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135933636927164536"
+      ],
+      "fetched_at": "2026-12-24T05:02:44.733716+00:00",
+      "path": "articles/2026-12-23-author-anthropic-says-ai-agents-now-handle-about-half-its-ai-research-workstreams.md"
+    },
+    {
       "name": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
       "genre": "article",
       "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
@@ -36375,6 +36440,24 @@
       ],
       "fetched_at": "2026-12-06T01:36:22.583364+00:00",
       "path": "articles/2026-12-04-author-atomic-chat-qwen-4-35b-uncensored.md"
+    },
+    {
+      "name": "Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches",
+      "genre": "article",
+      "url": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はTrellixの報告とENISAの記録を報じていますが、この確認ではそれらの独立した一次資料を照合していません。更新内容や侵害状況は記事の記述として扱い、環境ごとの適用条件はTrellixの案内で確認してください。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135937273556517314"
+      ],
+      "fetched_at": "2026-12-24T04:49:44.491716+00:00",
+      "path": "articles/2026-12-23-author-attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.md"
     },
     {
       "name": "Atto: Rethinking Compact Embedding Models",
@@ -37365,6 +37448,24 @@
       "path": "articles/2026-11-17-author-cuda-20-alexnet-alphafold-gpu-20-nvidia.md"
     },
     {
+      "name": "CVE-2026-125615: Movable Type の OSコマンドインジェクション記録",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-125615",
+      "published": "2026-12-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿が述べる2026-12-23のCISA KEV追加と対応期限は、このCVE記録では確認できていない。本ページで確認できた初回公開日は2026-12-01。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135933686323507542"
+      ],
+      "fetched_at": "2026-12-24T05:00:58.573921+00:00",
+      "path": "articles/2026-12-01-author-cve-2026-125615-movable-type-os-f60e37c654.md"
+    },
+    {
       "name": "CVE-2026-127227 — Red Hat Customer Portal",
       "genre": "article",
       "url": "https://access.redhat.com/security/cve/CVE-2026-127227",
@@ -37419,6 +37520,24 @@
       "path": "articles/2026-12-22-author-cve-2026-140450-hitachi-replication-manager-09bb9c30a7.md"
     },
     {
+      "name": "CVE-2026-144980: Movable TypeのObservable Discrepancy脆弱性",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-144980",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文はこのCVEがCISA KEVに追加されたと述べるが、今回確認したCISA検索結果では該当項目を確認できなかった。KEV掲載の有無は未確認。ベンダーはCVE-2026-144980を悪用する攻撃を観測したと公表している。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135933686323507542"
+      ],
+      "fetched_at": "2026-12-24T05:01:41.769535+00:00",
+      "path": "articles/2026-12-23-author-cve-2026-144980-movable-type-observable-discrepancy-c235c1ebc0.md"
+    },
+    {
       "name": "CVE-2026-152231: Apache Syncope: RCE via Groovy sandbox bypass in implementation management",
       "genre": "article",
       "url": "https://lists.apache.org/thread/mgsp44k175j6v0kk3cnckgn3shcty5f5",
@@ -37433,6 +37552,24 @@
       ],
       "fetched_at": "2026-12-23T09:16:32.456642+00:00",
       "path": "articles/2026-12-21-author-cve-2026-152231-apache-syncope-rce-via-groovy-sandbox-bypass-in-implementation-m.md"
+    },
+    {
+      "name": "CVE-2026-155101：MongoDB Ops Managerのパスワード再設定における大文字・小文字処理の不一致",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-155101",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE記録は2026-12-24に更新され、対象範囲を8.0.29未満および9.0.3未満と記載している。投稿本文の「修正版の版数は示されず」という記述は、今回確認した記録の対象範囲表記と食い違うため、本文では訂正する。独立した実機検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135933686323507542"
+      ],
+      "fetched_at": "2026-12-24T05:01:53.677318+00:00",
+      "path": "articles/2026-12-22-author-cve-2026-155101-mongodb-ops-manager-be0c20efea.md"
     },
     {
       "name": "CVE-2026-155469 — GROWIの情報漏えい脆弱性",
@@ -37559,6 +37696,38 @@
       "path": "articles/2026-12-22-author-cve-2026-156591-d-link-dcs-1100-dcs-1130l-3f5e3f2e8c.md"
     },
     {
+      "name": "CVE-2026-158924：Mitel MiCollab AWVのコマンドインジェクション脆弱性",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-158924",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135933686323507542"
+      ],
+      "fetched_at": "2026-12-24T05:01:57.364853+00:00",
+      "path": "articles/2026-12-23-author-cve-2026-158924-mitel-micollab-awv-318be09440.md"
+    },
+    {
+      "name": "CVE-2026-159138: eloquent-power-joins の orderByPowerJoins() 集計引数に関するSQLインジェクション",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-159138",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135937273556517314"
+      ],
+      "fetched_at": "2026-12-24T04:50:12.178915+00:00",
+      "path": "articles/2026-12-23-author-cve-2026-159138-eloquent-power-joins-orderbypowerjoins-sql-bce450a890.md"
+    },
+    {
       "name": "CVE-2026-159194：Forgejoのpull_request_targetワークフロー実行",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-159194",
@@ -37643,6 +37812,24 @@
       ],
       "fetched_at": "2026-12-22T22:27:15.832148+00:00",
       "path": "articles/2026-12-18-author-capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service.md"
+    },
+    {
+      "name": "Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.34081",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文はプレプリントであり、記載された効果は著者らの実験報告。独立した再現・実用条件は未確認。投稿文の「推論能力がさらに向上するケース」について、論文要旨は既存タスクを損なわず新規タスクの性能を高めたと報告しているが、投稿文の表現どおりの一般的な推論能力向上を示すとは限らない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/YuYoshimuta/status/2135630402240823690"
+      ],
+      "fetched_at": "2026-12-24T04:50:43.263957+00:00",
+      "path": "articles/2026-12-21-author-catalyzed-finetuning-simulating-pretrained-models-improves-continual-learning-fo.md"
     },
     {
       "name": "Cerebras secures Microsoft as a customer",
@@ -39660,6 +39847,24 @@
       ],
       "fetched_at": "2026-11-10T11:18:42Z",
       "path": "articles/2026-11-06-author-design-the-muse-app-just-for-you.md"
+    },
+    {
+      "name": "Devin AI Lands on iPhone and iPad: What Changes for Developers",
+      "genre": "article",
+      "url": "https://www.techrepublic.com/article/news-devin-ai-coding-app-iphone-ipad/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された手順の実用性・再現性は独立に確認していません。アプリの機能や料金などは記事内の記述として扱い、独立した実測結果とは区別してください。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135933636927164536"
+      ],
+      "fetched_at": "2026-12-24T05:04:04.898120+00:00",
+      "path": "articles/2026-12-23-author-devin-ai-lands-on-iphone-and-ipad-what-changes-for-developers.md"
     },
     {
       "name": "Diffusion Handles: Enabling 3D Edits for Diffusion Models by Lifting Activations to 3D",
@@ -46674,6 +46879,24 @@
       "path": "articles/2026-12-21-author-mistral-launches-voxtral-3.1-transcription-and-voice-models.md"
     },
     {
+      "name": "Mitel MiCollab コマンドインジェクション脆弱性アドバイザリ MISA-2026-0006",
+      "genre": "article",
+      "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0006",
+      "published": "2026-07-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載のCVE-2026-158924と公開日（12月23日）は公式アドバイザリと一致しない。Mitelのページは公開日を2026-07-22とし、CVEは未割当で申請中と記載。修正版は10.3 (10.3.0.18)以降に加え、10.2 SP1 FP2および9.8 SP3 FP2向けパッチも案内されている。投稿のCVE番号・日付の根拠はこの資料では確認できない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135933686323507542"
+      ],
+      "fetched_at": "2026-12-24T05:02:39.989320+00:00",
+      "path": "articles/2026-07-22-author-mitel-micollab-misa-2026-0006.md"
+    },
+    {
       "name": "Mixture of experts enables efficient, effective and interpretable protein representation",
       "genre": "article",
       "url": "https://www.nature.com/articles/s41592-026-03410-5",
@@ -50488,6 +50711,42 @@
       "path": "articles/2026-12-02-author-salesforce-openai-chatgptforce.md"
     },
     {
+      "name": "Sam Altman’s proposal for a US federal AI regulator and capability limits",
+      "genre": "article",
+      "url": "https://www.moneycontrol.com/news/business/sam-altman-wants-us-to-cap-ai-capabilities-proposes-new-federal-regulator-14110478.html",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The article does not establish whether the proposal will be adopted or how capability limits, safety cases, or inspections would work in practice. Its statements that OpenAI slowed capability improvements and that models are smarter than people in some ways are attributed to Altman and are not independently measured in the article.",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135937189024608445"
+      ],
+      "fetched_at": "2026-12-24T04:54:53.865703+00:00",
+      "path": "articles/2026-12-24-author-sam-altman-s-proposal-for-a-us-federal-ai-regulator-and-capability-limits.md"
+    },
+    {
+      "name": "Sam AltmanのAI規制案：連邦機関と5つの原則",
+      "genre": "article",
+      "url": "https://www.ndtvprofit.com/business/urgent-moment-for-ai-sam-altman-says-models-are-smarter-than-people-lays-out-five-principles-for-regulation-12506454",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はAltmanの提案を報じたもので、提案の妥当性や実効性を検証したものではない。記事中に連邦機関の設置や能力上限の法制化が決定したとの記載はない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135937189024608445"
+      ],
+      "fetched_at": "2026-12-24T04:54:56.600793+00:00",
+      "path": "articles/2026-12-24-author-sam-altman-ai-5.md"
+    },
+    {
       "name": "Same model, different agent: what forty harnesses do between your prompt and the model, part 2",
       "genre": "article",
       "url": "https://x.com/i/article/2120485219958444032",
@@ -50782,6 +51041,22 @@
       ],
       "fetched_at": "2026-12-13T13:33:10.893120+00:00",
       "path": "articles/2026-11-03-author-search-console.md"
+    },
+    {
+      "name": "Security Update for Trellix HX Appliances",
+      "genre": "article",
+      "url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+      "published": "2026-12-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135937273556517314"
+      ],
+      "fetched_at": "2026-12-24T04:49:38.631733+00:00",
+      "path": "articles/2026-12-14-author-security-update-for-trellix-hx-appliances.md"
     },
     {
       "name": "Security incident of 19–20 December 2026",
@@ -55023,6 +55298,24 @@
       ],
       "fetched_at": "2026-12-24T02:31:46.938737+00:00",
       "path": "articles/2026-12-23-author-cartes-sur-tables-fran-ois-hollande-d-voile-un-jeu-pour-affronter-les-questions.md"
+    },
+    {
+      "name": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+      "genre": "article",
+      "url": "https://sakana.ai/dena-marlin/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "約70人の利用、調査品質や時間短縮などは記事内の取材対象者・提供者の説明であり、独立した実測や効果検証として確認されたものではない。記事にある利用上の所感を一般化できるか、実用・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2135534157065490465"
+      ],
+      "fetched_at": "2026-12-24T04:59:14.788369+00:00",
+      "path": "articles/2026-12-23-author-ai-dena-sakana-marlin.md"
     },
     {
       "name": "「Discover Your Favorite」への不正アクセスに関するお知らせ",
@@ -80069,6 +80362,24 @@
       "path": "articles/2026-11-12-author-claude-code-lt.md"
     },
     {
+      "name": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "genre": "coding-agent",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Pro/Maxのアプリ内月額料金とWeb契約料金の比較はTechCrunchの記事に記載された情報で、今回確認したCognition公式ページでは料金を照合できていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135933636927164536"
+      ],
+      "fetched_at": "2026-12-24T05:04:03.236154+00:00",
+      "path": "articles/2026-12-22-author-cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad.md"
+    },
+    {
       "name": "Flint",
       "genre": "coding-agent",
       "url": "https://huggingface.co/RecursiveSI/flint",
@@ -90302,6 +90613,24 @@
       "fetched_at": "2026-12-21T09:09:54.255242+00:00",
       "path": "entries/finance-quant/dino1x-trimtab.md",
       "summary": "READMEによると、USDC vaultでNEAR Intents経由の現物ETHと同額のショートを組み合わせ、資金調達率の受払いを利用する設計。NEAR契約がヘッジ許容範囲やドローダウン等を制限する。MCPサーバー、日次収益表示、検証CLIも含む。"
+    },
+    {
+      "name": "Water and Cooling in the U.S. Data-Center Buildout",
+      "genre": "finance-quant",
+      "url": "https://naveraresearch.substack.com/p/us-data-center-water-cooling-buildout",
+      "published": "2026-11-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はSubstack上で有料表示があり、確認できた本文は要旨部分に限られる。投稿文のVertiv・Modineの比較数値や、記事内の根拠・計算方法は確認できていない。Vertivの公式Q3 2026資料では調整後営業利益率25.2%、前年同期比290bp増と記載されており、投稿文の294bpとは一致しない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NaveraResearch/status/2123068714010714547"
+      ],
+      "fetched_at": "2026-12-24T04:55:55.489071+00:00",
+      "path": "articles/2026-11-09-author-water-and-cooling-in-the-u.s.-data-center-buildout.md"
     },
     {
       "repo": "truongxxxx/jev-polymarket-test",
@@ -111555,6 +111884,24 @@
       "path": "articles/2026-11-10-author-mcp.md"
     },
     {
+      "name": "ユーザーが何もしなくても、AIエージェントがMCPサーバーの改善点を教えてくれる仕組み",
+      "genre": "mcp-server",
+      "url": "https://engineering.dena.com/blog/2026/12/mcp-tool-feedback-cycle/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文は今回の確認手段では取得できず、具体的な手順・設定・実装条件は未確認。記事の効果や再現性も確認できていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/DeNAxTech/status/2135601297877549175"
+      ],
+      "fetched_at": "2026-12-24T04:51:37.133332+00:00",
+      "path": "articles/2026-12-23-author-ai-mcp.md"
+    },
+    {
       "name": "Ollama",
       "genre": "model-serving",
       "url": "https://github.com/ollama/ollama",
@@ -132425,6 +132772,37 @@
       "fetched_at": "2026-12-21T19:27:44.476032+00:00",
       "path": "entries/other/carla-simulator-carla.md",
       "summary": "自動運転システムの開発・学習・検証向けシミュレーション基盤です。センサー構成や環境条件を指定でき、都市レイアウト、建物、車両のデジタルアセットを提供するとREADMEに記載されています。"
+    },
+    {
+      "name": "Mitosis",
+      "genre": "other",
+      "url": "https://github.com/BuilderIO/mitosis",
+      "repo": "BuilderIO/mitosis",
+      "license": "MIT",
+      "stars": 14501,
+      "language": "TypeScript",
+      "created": "2020-11-06",
+      "updated": "2026-12-17",
+      "forks": 682,
+      "open_issues": 181,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 31028,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123068460426989643"
+      ],
+      "fetched_at": "2026-12-24T04:54:57.123872+00:00",
+      "path": "entries/other/builderio-mitosis.md",
+      "summary": "単一のコンポーネントコードベースをReact、Vue、Angular、Svelte、Solid、Alpine、Qwikなど複数のフレームワーク向けにコンパイルする。READMEでは、複数フレームワーク間でのデザインシステム維持、Figmaデザインとコードの同期、npmでの公開も案内されています。これらはREADMEに記"
     },
     {
       "name": "Open3D",
@@ -157232,6 +157610,37 @@
       "fetched_at": "2026-12-02T18:46:27.941828+00:00",
       "path": "entries/other/quantumorb-quantorb.md",
       "summary": "READMEによると、Solanaトークンの上位保有者をスキャンし、実際の流通量に対する保有割合、関連ウォレットの統合表示、関連・新規・送金されたウォレットが現在の流動性に売却した場合の価格シナリオを表示します。Mint・Freeze権限、変更可能なメタデータ、Token-2022の送金手数料、流動性を引き出せる主体も"
+    },
+    {
+      "name": "CupO-X",
+      "genre": "other",
+      "url": "https://github.com/kbykb/CupO-X",
+      "repo": "kbykb/CupO-X",
+      "language": "Dart",
+      "updated": "2026-12-23",
+      "open_issues": 8,
+      "size_kb": 8867,
+      "commit_cadence": "daily",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の再生機能、対応形式、4Kハードウェアデコード、各種ソース解析・網盤連携などは独立検証していない。公開版には映像・ライブ配信ソースが含まれず、利用者が設定を取り込む必要がある。32ビットAndroid TVでは対応APKの選択が必要。",
+      "stars": 440,
+      "forks": 45,
+      "created": "2026-12-03",
+      "license": "MIT",
+      "commits_30d": 69,
+      "commits_90d": 69,
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2135713515336040934"
+      ],
+      "fetched_at": "2026-12-24T04:53:42.745177+00:00",
+      "path": "entries/other/kbykb-cupo-x.md",
+      "summary": "公式READMEによると、CupO-XはmacOS、Windows、iOS、Android、Android TV向けのFlutterアプリで、media_kit（libmpv）を使う。作者は、複数の動画・ライブソース形式の解析、字幕・音声トラック切替、再生速度変更、再生位置の再開、検索、網盤連携などを説明している。公開"
     },
     {
       "name": "use-count-up",
@@ -183269,6 +183678,30 @@
       "path": "articles/2026-11-14-author-qwen3-tts.md"
     },
     {
+      "name": "Reson8/Rumble-2-Flash",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/Reson8/Rumble-2-Flash",
+      "model": "Reson8/Rumble-2-Flash",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度や速度の数値は配布者が記載した評価結果で、独立実測ではありません。モデルカードに全45言語の一覧は見当たらず、公式ドキュメントの言語一覧はRumble-2 Flashの対応範囲と明示されていないため、対応言語の全範囲は未確認です。",
+      "downloads": 4105,
+      "likes": 203,
+      "created": "2026-10-14",
+      "updated": "2026-11-19",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/rezkhere/status/2123062314945655042"
+      ],
+      "fetched_at": "2026-12-24T05:00:00Z",
+      "path": "models/tts-audio/reson8-rumble-2-flash.md",
+      "summary": "音声を文字起こしする自動音声認識モデル。モデルカードでは45言語対応を掲げ、自動言語判定または言語の指定、数字を数字表記または単語表記にする設定、フィラーを残す設定、繰り返し語を保持する設定を説明しています。"
+    },
+    {
       "name": "SOV-Transcribe-1",
       "genre": "tts-audio",
       "url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Transcribe-1",
@@ -183703,6 +184136,27 @@
     {
       "name": "ZONOS3-Small",
       "genre": "tts-audio",
+      "url": "https://www.zyphra.com/our-work/zonos3-small",
+      "pricing": "unknown",
+      "pricing_detail": "公式記事に価格の記載なし。Zyphra Inference CloudのAPI提供と自前GPUでの実行に言及。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金は確認した公式ページに記載なし。日本語を含む機能別の対応言語は同ページでは明確に確認できない。推論性能・比較結果はZyphraによる評価で、独立実測ではない。",
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135933636927164536"
+      ],
+      "fetched_at": "2026-12-24T05:04:49Z",
+      "path": "links/tts-audio/zyphra.com-zonos3-small.md",
+      "summary": "Zyphraが公開したZONOS3-Smallの紹介と技術解説。TTS、音声認識（ASR）、音声理解を1つの音声言語モデルで扱う。"
+    },
+    {
+      "name": "ZONOS3-Small",
+      "genre": "tts-audio",
       "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
       "model": "Zyphra/ZONOS3-Small",
       "license": "apache-2.0",
@@ -183741,6 +184195,24 @@
       ],
       "fetched_at": "2026-12-23T23:34:13.558025+00:00",
       "path": "articles/2026-12-22-author-zonos3-small-advanced-tts-asr-and-omni-model.md"
+    },
+    {
+      "name": "ZONOS3-Smallの機能・評価・推論要件をまとめた解説",
+      "genre": "tts-audio",
+      "url": "https://neuralbrew.ai/en/articles/2026/12/zyphra-zonos3-small-open-source-audio-61b-moe-apache-2/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はbf16推論にH100を3基必要と記載する一方、公式READMEはbf16モードにH100を2基と記載しており、必要台数の範囲に差がある。利用構成の詳細は記事とREADMEだけでは確定できない。記事中の性能値はZyphra自身の評価を含み、独立した再現確認ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2135933636927164536"
+      ],
+      "fetched_at": "2026-12-24T05:04:00.200719+00:00",
+      "path": "articles/2026-12-23-author-zonos3-small.md"
     },
     {
       "name": "Zyphra/ZONOS3-Mini",
@@ -192871,6 +193343,37 @@
       "fetched_at": "2026-12-18T06:17:08.865118+00:00",
       "path": "entries/video-gen/kopperx-recavsr.md",
       "summary": "公式READMEによると、ReCaVSRはWan2.2を基盤とするワンステップのストリーミング動画超解像方式で、過去ブロックの生成済み高解像度潜在表現を再利用し、低解像度入力で条件付けしたFlashDecoderで復号します。READMEは4倍出力例を掲載し、推論時に倍率を2倍または1.5倍へ変更できると記載しています"
+    },
+    {
+      "name": "Better Muse Vid Gen",
+      "genre": "video-gen",
+      "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill",
+      "repo": "realyoking/Better-Muse-Video-Generate-Skill",
+      "license": "MIT",
+      "stars": 45,
+      "language": "Shell",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 71,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「無料」「APIキー不要」「品質向上」はREADMEで確認できません。READMEにある機能・効果は作者の説明であり、独立した実機検証ではありません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/beautysheep1/status/2135765373735845992"
+      ],
+      "fetched_at": "2026-12-24T04:59:43.187796+00:00",
+      "path": "entries/video-gen/realyoking-better-muse-video-generate-skill.md",
+      "summary": "READMEによると、動画生成前に台本、各ビートの時間、各ショットのカメラ移動を提示して承認を求めます。参照画像がない場合は先に確認し、正面・側面・背面のキャラクターシートと声・衣装・キャラクター情報を作成すると説明しています。10秒を超える動画は約10秒のパートに分け、直前パートの最終フレームとテキストプロンプトを使"
     },
     {
       "name": "Meta Muse API examples",
