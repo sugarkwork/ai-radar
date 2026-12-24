@@ -1,5 +1,5 @@
 {
-  "count": 7697,
+  "count": 7707,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -90160,6 +90160,24 @@
       "path": "articles/2026-11-16-author-ratead-supporting-audio-description-quality-control-through-structured-review.md"
     },
     {
+      "name": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations",
+      "genre": "eval",
+      "url": "https://paperswithcode.com/paper/swe-cowork-evaluating-coding-agents-as",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値・評価結果は論文著者の報告であり、独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123280614925189531"
+      ],
+      "fetched_at": "2026-12-24T17:15:41.238219+00:00",
+      "path": "articles/2026-11-15-author-swe-cowork-benchmarking-coding-agents-as-digital-employees-in-organizations.md"
+    },
+    {
       "name": "Stanford CS329Z 講義13「Evaluation Fundamentals & Benchmark Design」スライド",
       "genre": "eval",
       "url": "https://web.stanford.edu/class/cs329z/slides/lecture13.pdf",
@@ -102108,6 +102126,37 @@
       "summary": "P-H3で漫画の各コマの指示文を組み立てるComfyUIノード。2〜6コマ196種、人物最大3人、吹き出し編集、日本語縦書き・ルビ等を案内。"
     },
     {
+      "name": "anima-cpu",
+      "genre": "image-gen",
+      "url": "https://github.com/sepiablue-ai/anima-cpu",
+      "repo": "sepiablue-ai/anima-cpu",
+      "license": "MIT",
+      "stars": 13,
+      "language": "Shell",
+      "created": "2026-12-13",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 2841,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・画質の数値はREADME記載の作者による測定で、独立実測ではない。Q3/Q4比較の画質・メモリ値は自作Q4での測定であり、install.shが取得する公開Q4_K_Mでは比較項目が未計測。Museは共有CPUで測定値が変動するとREADMEに記載されている。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2135908077841092709"
+      ],
+      "fetched_at": "2026-12-24T16:50:51.861002+00:00",
+      "path": "entries/image-gen/sepiablue-ai-anima-cpu.md",
+      "summary": "READMEによると、stable-diffusion.cpp由来のCPU向けsd-cliと最小構成モデルを使い、Animaのイラストを生成する。キャラクターLoRAの変換・適用、SnapRefによる参照画像からのキャラクター再現、二段階生成の手順も案内している。"
+    },
+    {
       "name": "ComfyUI-Krea2Edit-Advanced",
       "genre": "image-gen",
       "url": "https://github.com/FurrySphere/comfyui-krea2edit-advanced",
@@ -103506,6 +103555,30 @@
       "fetched_at": "2026-12-21T14:47:51Z",
       "path": "models/image-gen/ideogram-ai-ideogram-4.6-dev.md",
       "summary": "[公式モデルカード](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)によると、文章からの画像生成、参照画像を使った編集、複数画像の要素の合成に対応。編集結果を次の参照画像にして連続編集できる。非編集部分の維持を目指すが、完全な保持は保証されない。"
+    },
+    {
+      "name": "Ideogram 4.6 Dev TurboTime",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/akhaliq/Ideogram-4.6-dev-TurboTime",
+      "model": "akhaliq/Ideogram-4.6-dev-TurboTime",
+      "license": "other",
+      "downloads": 49406,
+      "likes": 38,
+      "created": "2026-12-09",
+      "updated": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の記述では、評価は少数のプロンプト・編集例に限られ、ComfyUIでの推論は独立ベンチマークされていない。2ステップは実験的品質で、参照画像編集では意図より大きく変更される場合がある。配布物にはIdeogram 4.6およびIdeogram 4の非商用モデル契約が適用されるため、利用・再配布前に両契約とNOTICE.txtを確認すること。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2135918823660527873"
+      ],
+      "fetched_at": "2026-12-24T16:50:00Z",
+      "path": "models/image-gen/akhaliq-ideogram-4.6-dev-turbotime.md",
+      "summary": "作者は、Ideogram 4.6 Dev向けにTurboTimeの少ステップ転送を配布し、テキストからの画像生成と参照画像を使った画像編集に利用できると説明している。4ステップを一般的な開始設定として推奨し、2ステップは実験的としている。"
     },
     {
       "name": "Ideogram 4.6 Dev を ComfyUI で使う解説動画、同じ画像を20回・50回続けて直す比較とワークフローの組み方",
@@ -106733,6 +106806,35 @@
       "fetched_at": "2026-12-17T04:31:54.214454+00:00",
       "path": "entries/link-asset/kepano-clipper-templates.md",
       "summary": "Obsidian Web Clipper 向けに、汎用・スキーマベースのレシピ／商品テンプレートと、Arxiv、Goodreads、Google Maps、IMDb、Letterboxd、Redfin、Wikipedia、YouTubeなどのサイト別テンプレートを提供する。READMEではIMDbのreference "
+    },
+    {
+      "name": "AnimateIcons",
+      "genre": "link-asset",
+      "url": "https://github.com/Avijit07x/animateicons",
+      "repo": "Avijit07x/animateicons",
+      "license": "MIT",
+      "stars": 1600,
+      "language": "TypeScript",
+      "created": "2025-07-29",
+      "updated": "2026-12-03",
+      "forks": 86,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 31322,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/awe0_io/status/2135983423227658336"
+      ],
+      "fetched_at": "2026-12-24T17:18:34.918672+00:00",
+      "path": "entries/link-asset/avijit07x-animateicons.md",
+      "summary": "React、Vue、Angular、素のJavaScript向けのアニメーション付きアイコンを利用できる。READMEではホバーなどのトリガー、サイズ・色・再生時間の設定、アイコン単体をプロジェクトへコピーするCLIを案内している。"
     },
     {
       "name": "Arc",
@@ -130610,6 +130712,24 @@
       "summary": "4Bのテキスト生成モデル。共有層を推論時に1〜4回反復し、計算量を調整できる。最大256Kトークンのコンテキストを公称する。NVIDIAの評価では1回から4回でAIME25が74.8から94.6、SWE-bench Verifiedが47.1から65.5に上昇した。各設定は単一実行であり、独立実測ではない。"
     },
     {
+      "name": "NVIDIAと組んだ「Mistral 5」、Nanoでも95Bで594B級を上回る",
+      "genre": "model-serving",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165899.html",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値と比較結果は記事が紹介するベンチマークの報告値であり、独立した再測定ではありません。記事中には内部ベンチマークも含まれます。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/pc_watch/status/2133740310094397509"
+      ],
+      "fetched_at": "2026-12-24T16:52:51.781739+00:00",
+      "path": "articles/2026-12-18-author-nvidia-mistral-5-nano-95b-594b.md"
+    },
+    {
       "name": "Nanbeige4.3-3B-Chiseled",
       "genre": "model-serving",
       "url": "https://huggingface.co/WarCollarIndustries/Nanbeige4.3-3B-Chiseled",
@@ -145706,6 +145826,37 @@
       "fetched_at": "2026-12-21T13:43:45.157610+00:00",
       "path": "entries/other/rough-stuff-rough-notation.md",
       "summary": "Web要素に下線、囲み、ハイライトなどの手描き風注釈を表示する。注釈の色、線幅、描画時間を設定でき、グループ化して順番に描画できる。"
+    },
+    {
+      "name": "Crawlee for Python",
+      "genre": "other",
+      "url": "https://github.com/apify/crawlee-python",
+      "repo": "apify/crawlee-python",
+      "license": "Apache-2.0",
+      "stars": 9736,
+      "language": "Python",
+      "created": "2024-01-10",
+      "updated": "2026-12-23",
+      "forks": 872,
+      "open_issues": 166,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 63364,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは既定設定でもボット対策を回避し「almost human-like」に動作すると主張しているが、独立した検証は確認できない。実環境での有効性は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136005204013175209"
+      ],
+      "fetched_at": "2026-12-24T17:20:04.815019+00:00",
+      "path": "entries/other/apify-crawlee-python.md",
+      "summary": "HTTPクライアントまたはヘッドレスブラウザーを使ったクロール、ページからのデータ抽出、リンクのキュー投入、データ保存を行う。READMEにはBeautifulSoupCrawlerとPlaywrightCrawlerの例がある。"
     },
     {
       "name": "Cybersecurity Projects",
@@ -171572,6 +171723,37 @@
       "summary": ".geo宣言または.rhaiスクリプトから形状を生成し、GLB・OBJ・STL、PNGプレビュー、JSON検査結果、HTML閲覧用ファイルを出力する。READMEは固定seedで同じメッシュと測定値を生成できると説明している。これらはREADMEの記述であり、独立した動作確認ではない。"
     },
     {
+      "name": "pixel-scaler",
+      "genre": "other",
+      "url": "https://github.com/irokaru/pixel-scaler",
+      "repo": "irokaru/pixel-scaler",
+      "stars": 264,
+      "forks": 27,
+      "open_issues": 11,
+      "size_kb": 17029,
+      "language": "TypeScript",
+      "created": "2020-11-04",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 9,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123265007358296357"
+      ],
+      "fetched_at": "2026-12-24T17:05:19.823049+00:00",
+      "path": "entries/other/irokaru-pixel-scaler.md",
+      "summary": "READMEでは、ピクセルアートの拡大ツールと説明されています。スケーリングライブラリとしてxBRjsを挙げ、Sharp modeにはcleanEdgeを挙げています。"
+    },
+    {
       "name": "Mars Editor（火星编辑器）",
       "genre": "other",
       "url": "https://github.com/whyubel1eve/Mars-Editor-Web",
@@ -195878,6 +196060,37 @@
       "summary": "録音やライブ音声を話者ごとの時間区間に分割する。ストリーミングと非ストリーミングに対応し、複数録音間の話者の紐付けも作者が説明している。公開デモは事前計算済みの5会話の再生。ライブ推論は自身のGPU環境で実行する。"
     },
     {
+      "name": "Sophon Voice Call for SillyTavern",
+      "genre": "tts-audio",
+      "url": "https://github.com/adventists-ai/sophon-sillytavern",
+      "repo": "adventists-ai/sophon-sillytavern",
+      "license": "Apache-2.0",
+      "stars": 12,
+      "language": "JavaScript",
+      "created": "2026-11-19",
+      "updated": "2026-12-15",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 8389,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語を含む対応言語の範囲はREADMEから確認できない。APIの無料利用は新規アカウント向け3時間と記載されているが、提供期間やアカウント作成時のカード要否は不明。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/BKJinAI/status/2123275865257807933"
+      ],
+      "fetched_at": "2026-12-24T17:15:24.910967+00:00",
+      "path": "entries/tts-audio/adventists-ai-sophon-sillytavern.md",
+      "summary": "SillyTavernのキャラクターとリアルタイムの全二重音声通話を行う拡張。通話中に割り込むとキャラクターが応答を止め、キャラクターカードや直近のチャットを通話に引き継ぐ。内蔵音声またはクローン音声を使え、キャラクターの発話をチャットへ書き戻す設定もある。"
+    },
+    {
       "type": "repo",
       "repo": "kgmkm/muse-irodori-voice",
       "name": "muse-irodori-voice — CPUで固有音声を作るIrodoriキット",
@@ -197050,6 +197263,30 @@
       "fetched_at": "2026-12-21T07:06:24Z",
       "path": "models/tts-audio/neuphonic-neudecide.md",
       "summary": "音声とJSON Schema形式のツール定義から、ツール名と引数を生成する。文字起こしを経由せず、重み取得後はオフラインで実行できると公式カードは説明している。"
+    },
+    {
+      "name": "NeuTTS Mini 1",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "model": "neuphonic/neutts-mini-1",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・誤り率の比較値は配布者による報告で、独立検証ではない。性能表は43台のAndroid端末で短い英語文5件を測定し、旧版の16M音声デコーダーを使用したと記載されている。",
+      "downloads": 3506,
+      "likes": 174,
+      "created": "2026-12-15",
+      "updated": "2026-12-22",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2135999190866006319"
+      ],
+      "fetched_at": "2026-12-24T17:16:40Z",
+      "path": "models/tts-audio/neuphonic-neutts-mini-1.md",
+      "summary": "テキストから音声を合成する。公式モデルカードには、音声ストリーミング、単語ごとのタイミング出力、短い録音からの音声クローニングが記載されている。音声出力はモノラル24 kHz。"
     },
     {
       "name": "No-Shot Text-to-Speech: Limitations of Zero-Shot TTS and its Evaluation Methods in Representing Queer and Transgender Voices",
@@ -210205,6 +210442,24 @@
       "fetched_at": "2026-12-15T08:26:50.975695+00:00",
       "path": "models/video-gen/colinb83-magi-2-preview-nvfp4.md",
       "summary": "MAGI-2-previewの動画生成モデルをNVFP4形式の重みで利用できます。READMEによるとComfyUI用ファイルがあり、テキストからの動画生成、画像を使った動画生成、音声・動画の個別ガイダンスに対応するワークフローがノードパック側に用意されています。モデル作者はRTX PRO 6000 Blackwell"
+    },
+    {
+      "name": "MPEG-Diffusion: Mixed-Resolution Video Generation",
+      "genre": "video-gen",
+      "url": "https://dennismenn.github.io/mpeg-diffusion/",
+      "published": "2026-11-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・品質の数値は著者らが掲載した評価結果で、独立検証は未確認。実用環境での再現性も未確認。記事には高速移動する背景で解像度境界が目立つ場合があるとの制約が記載されている。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2123259216890614158"
+      ],
+      "fetched_at": "2026-12-24T17:04:29.574105+00:00",
+      "path": "articles/2026-11-09-author-mpeg-diffusion-mixed-resolution-video-generation.md"
     },
     {
       "name": "MiniMax H3 2GPU版ComfyUIのメモリ保護による停止と対策（生成AI研究室234）",
