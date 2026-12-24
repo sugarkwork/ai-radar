@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 7416 件 — リポジトリ 4985, リンク集 210, モデル 489, 記事 1715, プロンプト 17 / ⚑ 要確認 6349 件
+収録 7417 件 — リポジトリ 4985, リンク集 210, モデル 489, 記事 1716, プロンプト 17 / ⚑ 要確認 6350 件
 
 ## リポジトリ（4985）
 
@@ -6638,9 +6638,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1715）
+## 記事（1716）
 
-### 記事（1453）
+### 記事（1454）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -7652,6 +7652,7 @@
 - **[Skill Engineering + Hooks: Why Claude Ignores Your CLAUDE.md and the Fix It Can't Skip](articles/2026-11-27-author-skill-engineering-hooks-why-claude-ignores-your-claude.md-and-the-fix-it-can-t-s.md)** ⚑
 - **[Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement](articles/2026-10-31-author-skill-towards-lifelong-agents-via-routing-aware-skill-refinement.md)** ⚑
 - **[Softimageを中心に振り返る3DCGソフトの歴史と変遷](articles/2026-12-16-author-softimage-3dcg.md)**
+- **[Software Design 2027年1月号 第2特集「イメージでつかむ線形代数」への寄稿告知](articles/2026-12-23-author-software-design-2027-1-2.md)** ⚑
 - **[Some Potential Financial Stability Implications of Artificial Intelligence](articles/2026-11-16-author-some-potential-financial-stability-implications-of-artificial-intelligence-44e8a816c0d7dcf0.md)** ⚑
 - **[Some Potential Financial Stability Implications of Artificial Intelligence](articles/2026-11-16-author-some-potential-financial-stability-implications-of-artificial-intelligence.md)** ⚑
 - **[Some users unable to sign in with Apple on the Claude iOS app](articles/2026-12-21-author-some-users-unable-to-sign-in-with-apple-on-the-claude-ios-app.md)**
@@ -10164,6 +10165,7 @@
 - [Sierra Releases Poppy 1.0 With Shopify and Meta Muse Support](articles/2026-11-13-author-sierra-releases-poppy-1.0-with-shopify-and-meta-muse-support.md) — unverified / unverified。実用性・再現性は未確認。Shopify全店舗とMuseでの有効化はSierraの発表によるもので、各社の全対象環境での提供状況は独立確認していない。
 - [Skill Engineering + Hooks: Why Claude Ignores Your CLAUDE.md and the Fix It Can't Skip](articles/2026-11-27-author-skill-engineering-hooks-why-claude-ignores-your-claude.md-and-the-fix-it-can-t-s.md) — unverified / 記事URLは閲覧ツールで直接取得できず、検索で確認できた作者記事のミラーを参照した。記事内のコードおよび作者が報告する21日間の集計値は独立検証していない。
 - [Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement](articles/2026-10-31-author-skill-towards-lifelong-agents-via-routing-aware-skill-refinement.md) — unverified / 手順と数値結果は論文著者の記述。独立した再現・実用性確認は未実施で、適用環境での再現性は未確認。
+- [Software Design 2027年1月号 第2特集「イメージでつかむ線形代数」への寄稿告知](articles/2026-12-23-author-software-design-2027-1-2.md) — unverified / 告知ページには章の具体的な手順や内容の詳細は掲載されていない。誌面の詳細な説明・実用性・再現性は未確認。
 - [Some Potential Financial Stability Implications of Artificial Intelligence](articles/2026-11-16-author-some-potential-financial-stability-implications-of-artificial-intelligence-44e8a816c0d7dcf0.md) — unverified / 銀行名や個別事例の詳細は演説に記載されていない。挙げられた事例は大手銀行からの報告として著者が述べたもので、独立確認された件数や完了した不正送金を示すものではない。
 - [Some Potential Financial Stability Implications of Artificial Intelligence](articles/2026-11-16-author-some-potential-financial-stability-implications-of-artificial-intelligence.md) — unverified / Barr氏は「大手銀行が報告している」と述べるが、銀行名や事例数、個別事例の詳細は演説に記載されていない。挙げられたガードレールは演説内の提言であり、規則の制定や独立した実効性検証を示すものではない。
 - [Spaghetti Splatting：3D Gaussian Splattingを曲線表現へ拡張する研究](articles/2026-11-11-author-spaghetti-splatting-3d-gaussian-splatting.md) — unverified / 髪の再構成の比較値は論文記載のデータセットと評価条件による。論文は実際の髪の撮影を未解決課題としており、細かなテクスチャには多数の短い線分が必要としている。記事はコード公開予定日を2026-11-23としているが、今回確認した論文資料から公開状況は確認できない。

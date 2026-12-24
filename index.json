@@ -1,5 +1,5 @@
 {
-  "count": 7416,
+  "count": 7417,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -52592,6 +52592,24 @@
       ],
       "fetched_at": "2026-12-21T09:39:19.105763+00:00",
       "path": "articles/2026-12-16-author-softimage-3dcg.md"
+    },
+    {
+      "name": "Software Design 2027年1月号 第2特集「イメージでつかむ線形代数」への寄稿告知",
+      "genre": "article",
+      "url": "https://www.elith.ai/news/software-design-202701-contribution-20261223",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "告知ページには章の具体的な手順や内容の詳細は掲載されていない。誌面の詳細な説明・実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/elith_pr/status/2135660419125776713"
+      ],
+      "fetched_at": "2026-12-24T08:16:24.692483+00:00",
+      "path": "articles/2026-12-23-author-software-design-2027-1-2.md"
     },
     {
       "name": "Some Potential Financial Stability Implications of Artificial Intelligence",
