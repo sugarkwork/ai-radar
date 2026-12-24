@@ -1,5 +1,5 @@
 {
-  "count": 7913,
+  "count": 7925,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -55007,6 +55007,24 @@
       "path": "articles/2026-12-20-author-reuters-eurostar-reports-data-security-incident-involving-supplier-app.md"
     },
     {
+      "name": "RevenueCat PaywallsのExit Offerの設定方法とApp Review上の注意",
+      "genre": "article",
+      "url": "https://www.revenuecat.com/blog/engineering/exit-offers-in-revenuecat-paywalls",
+      "published": "2026-03-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はRevenueCatによる説明で、コンバージョンや収益の改善効果を独立に実測した資料ではない。元投稿にある「一度だけ50%割引」「5分後の再通知」「イラクでの初回購入」などの個別設定・結果は、この記事では確認できない。iOSの審査リスクは記事公開時点の著者の説明であり、審査結果を保証しない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136045374062416230"
+      ],
+      "fetched_at": "2026-12-24T20:24:31.917652+00:00",
+      "path": "articles/2026-03-06-author-revenuecat-paywalls-exit-offer-app-review.md"
+    },
+    {
       "name": "Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.11509",
@@ -59262,6 +59280,24 @@
       "path": "articles/2026-10-14-author-what-are-vector-embeddings-an-interactive-guide.md"
     },
     {
+      "name": "What is a good median play time for a demo? [Benchmark]",
+      "genre": "article",
+      "url": "https://howtomarketagame.com/2022/10/26/what-is-a-good-median-play-time-for-a-demo-benchmark/",
+      "published": "2022-10-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値は著者が開発者への3件のアンケートで集めた130作品分の自己申告データ。公開資料上で個々の回答や集計を独立に検証できず、収益区分もレビュー数からの推定とされるため、各作品や市場全体にそのまま当てはまる基準とは確認できない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2136039789757599796"
+      ],
+      "fetched_at": "2026-12-24T20:26:44.418502+00:00",
+      "path": "articles/2022-10-26-author-what-is-a-good-median-play-time-for-a-demo-benchmark.md"
+    },
+    {
       "name": "What’s next for AI and math",
       "genre": "article",
       "url": "https://www.technologyreview.com/2025/06/04/1117753/whats-next-for-ai-and-math/",
@@ -60419,6 +60455,24 @@
       ],
       "fetched_at": "2026-12-22T22:10:49.828974+00:00",
       "path": "articles/2026-12-21-author-skills.sh-ai-skill.md"
+    },
+    {
+      "name": "ufakzeka-2：1.51Bトルコ語優先モデルの構築・学習・評価",
+      "genre": "article",
+      "url": "https://ufakai.com/research/ufakzeka-2",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された手順や数値は作者の説明・評価結果であり、独立検証済みとは確認できていない。公式READMEによると、公開リポジトリは実行記録でありターンキーの学習パイプラインではなく、学習データや重み、一部の評価データも含まれないため、記事の手順の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136036417268756642"
+      ],
+      "fetched_at": "2026-12-24T20:27:28.700512+00:00",
+      "path": "articles/2026-12-23-author-ufakzeka-2-1.51b.md"
     },
     {
       "name": "zml/llmd: a fast and universal inference server",
@@ -74279,6 +74333,37 @@
       "summary": "Claude Code、Codex、Gemini CLIなど複数のエージェントハーネスを、それぞれ独立したtmuxセッションで起動・一覧管理できます。セッションへの切替、セッション間の作業引き継ぎ、Git worktree・MCPサーバー・skillsのセッション別設定、ブラウザー用Web UIもREADMEに記載され"
     },
     {
+      "name": "Shift",
+      "genre": "coding-agent",
+      "url": "https://github.com/chen9965/shift",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のSWE-bench Pro V2 HARD-51の48/51件は過去の実行結果で、v0.4.0では再実行されていません。現在の性能を示す実測値としては扱えません。",
+      "repo": "chen9965/shift",
+      "stars": 1418,
+      "forks": 203,
+      "open_issues": 5,
+      "size_kb": 39480,
+      "language": "JavaScript",
+      "created": "2026-11-30",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 20,
+      "commits_90d": 20,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2136072451918533015"
+      ],
+      "fetched_at": "2026-12-24T20:24:06.525186+00:00",
+      "path": "entries/coding-agent/chen9965-shift.md",
+      "summary": "ShiftはClaude Code、Codex、ターミナルまたはローカルワークスペース向けのコーディングエージェント用ハーネスです。Arena Fastは2候補、Arenaは3候補のパッチを比較し、Arenaでは要件から独立にチェックを設計するワーカーも加わります。CLI、MCP、Web、デスクトップの利用方法がREA"
+    },
+    {
       "repo": "wilwaldon/Claude-Code-Frontend-Design-Toolkit",
       "name": "Claude Code Frontend Design Toolkit",
       "genre": "coding-agent",
@@ -82907,6 +82992,37 @@
       "fetched_at": "2026-12-22T09:35:20.973264+00:00",
       "path": "entries/coding-agent/opengamehq-game-ui-database.md",
       "summary": "READMEによると、ゲームに着想を得たUI画面を、ゲーム名・画面種別・描画スタイルなどで検索できます。画面の検索・詳細取得、セット内の全画面取得、セットに付属するゲームプレイ動画の取得をMCPサーバーから利用できます。CLIと読み取り専用HTTP APIも案内されています。README記載の収録数は15,112画面、"
+    },
+    {
+      "name": "Own Everything",
+      "genre": "coding-agent",
+      "url": "https://github.com/makermate/own_everything",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは初回リリースをmacOSでテスト済み、Linux手順はエンドツーエンド未実行としている。例の基板の重量は一部推定値で、発注前に設計ページの未解決項目を確認するよう記載されている。",
+      "repo": "makermate/own_everything",
+      "stars": 65,
+      "forks": 12,
+      "open_issues": 0,
+      "size_kb": 33059,
+      "language": "HTML",
+      "created": "2026-12-16",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/CY160909/status/2133718599403806982"
+      ],
+      "fetched_at": "2026-12-24T20:34:16.365630+00:00",
+      "path": "entries/coding-agent/makermate-own_everything.md",
+      "summary": "ローカルのブラウザー画面でプロジェクトを管理し、Claude Agent SDK経由のClaudeまたはCodexエージェントにCAD作成を依頼する。READMEによると、エージェントはPythonのCadQueryでCADを書き、検査を実行する。部品の製造方法や仕入先・価格、図面、組立ガイドもプロジェクトで扱う。"
     },
     {
       "name": "Ramulus",
@@ -92103,6 +92219,37 @@
       "summary": "作者の説明では、PhysicalAI-AVの6カメラ映像と自車運動履歴を入力し、Alpamayo 2 Edgeの軌道候補、推論テキスト、BEVレーダー、速度・操舵曲率・推論遅延を可視化する。各時点で記録済みの観測に戻るため、誤差の累積や動的な衝突は評価できない。"
     },
     {
+      "name": "VisualArtifactSpec",
+      "genre": "eval",
+      "url": "https://github.com/Accio-Lab/VisualArtifactSpec",
+      "repo": "Accio-Lab/VisualArtifactSpec",
+      "license": "unknown",
+      "stars": 7,
+      "language": "Python",
+      "created": "2026-11-14",
+      "updated": "2026-11-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 728,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク結果・評価手法の妥当性および手順の実行再現性は独立確認していない。README記載はプロジェクト側の説明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123295206799724719"
+      ],
+      "fetched_at": "2026-12-24T20:22:11.069239+00:00",
+      "path": "entries/eval/accio-lab-visualartifactspec.md",
+      "summary": "READMEによると、プレゼンテーション、静止画、アニメーション・動画、Webインターフェースの計211タスクを対象に、仕様への適合度（Task Fulfillment）と成果物の品質・目的への適合性（Artifact Performance）を分けて評価する。Task Fulfillmentは要件と該当する機能性を確"
+    },
+    {
       "name": "JFinBench",
       "genre": "eval",
       "url": "https://github.com/SakanaAI/JFinBench",
@@ -92349,6 +92496,37 @@
       "fetched_at": "2026-12-24T08:29:26.281097+00:00",
       "path": "entries/eval/shi-labs-imgeval.md",
       "summary": "READMEによると、テキスト画像生成と画像編集モデルを共通インターフェースで実行し、ベンチマークと評価器を組み合わせてスコアを出せます。README記載の内蔵構成はモデル49種、ベンチマーク17種、報酬評価バックエンド9種。独自のモデル・ベンチマーク・評価器はプラグインとして追加できると説明されています。"
+    },
+    {
+      "name": "grok-bot-evals",
+      "genre": "eval",
+      "url": "https://github.com/jasonblurie/grok-bot-evals",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの結果は、意図的に難しい既知の失敗例を集めたケースに対する評価で、一般的な精度や本番環境での性能を示すものではない。また、2026-12-06の結果は25件を独立したチャットで実行したものではないとREADMEに記載されている。",
+      "repo": "jasonblurie/grok-bot-evals",
+      "stars": 1,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 49,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-06",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Bober_smart/status/2136183482946904393"
+      ],
+      "fetched_at": "2026-12-24T20:32:54.401499+00:00",
+      "path": "entries/eval/jasonblurie-grok-bot-evals.md",
+      "summary": "Grok Botのルーチンを、実際の過去事例、PASS/FAIL形式の採点基準、保留ケースを使って評価する方法とサンプルを提供する。変更を一度に一つにして、変更前後のケース・保留ケースの得点を比較する構成。"
     },
     {
       "name": "AA-InboxBenchでオープンウェイトとクローズドモデルのハードフェイルを比較した投稿",
@@ -118391,6 +118569,37 @@
       "summary": "公式READMEは、Tavily MCP Serverが検索、ウェブページからの情報抽出、ウェブサイトの構造化マップ作成、サイトのクロール用ツールを提供すると説明している。検索ツールはリアルタイムのウェブ検索に対応すると記載されている。"
     },
     {
+      "name": "mcp2cli",
+      "genre": "mcp-server",
+      "url": "https://github.com/knowsuchagency/mcp2cli",
+      "repo": "knowsuchagency/mcp2cli",
+      "license": "MIT",
+      "stars": 2463,
+      "language": "Go",
+      "created": "2026-03-09",
+      "updated": "2026-12-24",
+      "forks": 199,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 35999,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2136165114411892921"
+      ],
+      "fetched_at": "2026-12-24T20:22:16.087870+00:00",
+      "path": "entries/mcp-server/knowsuchagency-mcp2cli.md",
+      "summary": "READMEでは、MCPサーバー、OpenAPI仕様、GraphQLエンドポイントをコード生成なしで実行時にCLIとして利用できると説明している。ツール一覧・検索・呼び出し、HTTP/SSE接続、OAuth認証、環境変数やファイルからのシークレット読み込みの例がある。"
+    },
+    {
       "name": "gflow-cli",
       "genre": "mcp-server",
       "url": "https://github.com/ffroliva/gflow-cli",
@@ -120005,6 +120214,37 @@
       "fetched_at": "2026-12-22T13:37:10.840228+00:00",
       "path": "entries/mcp-server/clickhouse-loom.md",
       "summary": "READMEによると、MCP経由でコーディングエージェントがメモリ、コード索引、文書検索、意思決定記録、実行履歴を利用できる。Claude CodeとCodexのプラグインは編集前に関連メモリを表示する。Cursorには同等のフックがなく、コードツール経由で読む。"
+    },
+    {
+      "name": "Tables",
+      "genre": "mcp-server",
+      "url": "https://github.com/taylorotwell/tables",
+      "repo": "taylorotwell/tables",
+      "license": "unknown",
+      "stars": 370,
+      "language": "Rust",
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "forks": 34,
+      "open_issues": 0,
+      "commits_30d": 42,
+      "commit_cadence": "daily",
+      "commits_90d": 42,
+      "size_kb": 5262,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはライセンスの記載がなく、API取得値もunknownです。利用・再配布条件は確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136178847712489490"
+      ],
+      "fetched_at": "2026-12-24T20:34:21.898297+00:00",
+      "path": "entries/mcp-server/taylorotwell-tables.md",
+      "summary": "macOS向けのネイティブな表計算アプリです。READMEによると、SUM・IF・XLOOKUPなど100超の関数、通貨・パーセント・日付の表示形式、テキスト装飾、セル色、並べ替え、フィル、取り消し、CSVのインポート・エクスポートに対応します。内蔵MCPサーバー経由でエージェントが表を読み取り・作成・編集でき、エージ"
     },
     {
       "name": "System One Connector",
@@ -122457,6 +122697,37 @@
       "fetched_at": "2026-12-23T10:54:05.687411+00:00",
       "path": "entries/mcp-server/clockgrove-assetgrove.md",
       "summary": "ゲーム用の静止画、スプライト列、3Dモデル、音声を生成し、仕様チェックと出所記録を伴ってリポジトリに保存する。CLIとMCPサーバーを提供する。READMEによればMCPではconfirm以外のコマンドをツールとして公開する。候補の比較、選択、人による承認を行える。"
+    },
+    {
+      "name": "GeminiAgent",
+      "genre": "mcp-server",
+      "url": "https://github.com/judygirlsuper/GeminiAgent",
+      "repo": "judygirlsuper/GeminiAgent",
+      "license": "MIT",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 1011,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・安全性の説明は作者による記述で、独立した実機検証は確認していません。Gemini.appのサインイン、Task Mode、ローカルフォルダアクセス、およびmacOSアクセシビリティ権限が必要です。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136018492155670779"
+      ],
+      "fetched_at": "2026-12-24T20:30:32.406476+00:00",
+      "path": "entries/mcp-server/judygirlsuper-geminiagent.md",
+      "summary": "READMEによると、GeminiAgentはmacOSネイティブのGemini.app（Task Mode）をローカルのバックグラウンドサブエージェントとして扱うMCPサーバーです。非同期タスクの送信・状態確認・結果取得などのツールを公開し、ホスト切断後もデーモンがタスクを管理すると説明されています。Git work"
     },
     {
       "name": "Oryn Works",
@@ -184918,6 +185189,37 @@
       "summary": "READMEによると、Anthropic関連ドメインをDNS sinkholeおよびフィルターリストでブロックする用途のリポジトリ。coreはAnthropicとClaude関連、extendedはそれらに加えてBun、Stainlessなどの関連会社を含む任意選択のリスト。AdGuard Home、uBlock Or"
     },
     {
+      "name": "ufakzeka-2",
+      "genre": "other",
+      "url": "https://github.com/ufakai/ufakzeka-2",
+      "repo": "ufakai/ufakzeka-2",
+      "license": "Apache-2.0",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1058,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、公開スクリプトを実行時の記録として位置づけ、ターンキーの学習パイプラインではないと明記しています。一部の入力、隣接フォルダの補助コード、データ、重みはリポジトリに含まれません。投稿にあるTurkishMMLUの数値は、提供されたREADME本文では確認できないため掲載していません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136036417268756642"
+      ],
+      "fetched_at": "2026-12-24T20:27:44.825002+00:00",
+      "path": "entries/other/ufakai-ufakzeka-2.md",
+      "summary": "トルコ語を主対象とする1.51Bパラメータモデルの構築に使ったコードを公開しています。READMEによると、語彙再構築、継続事前学習データの処理と学習、SFT・DPO・GRPO・量子化対応蒸留、重みブレンド、評価ハーネス、llama.cpp量子化器のPyTorch移植とGGUF検証コードを含みます。"
+    },
+    {
       "name": "AI PM Job Radar",
       "genre": "other",
       "url": "https://github.com/aakashg/ai-pm-job-radar",
@@ -201485,6 +201787,37 @@
       "fetched_at": "2026-12-24T05:26:11.327026+00:00",
       "path": "models/tts-audio/coder543-fluid-speech-pro-glade.md",
       "summary": "Fluid Speech ProをApple Core AI向けに変換したGlade用の自動音声認識モデル。Cleanはフィラーや反復を除いた編集済み書き起こし、Verbatimはフィラーや反復を残した逐語書き起こしを行うと配布者が説明している。"
+    },
+    {
+      "name": "Gove Mac Skill",
+      "genre": "tts-audio",
+      "url": "https://github.com/Omnitopia/gove-mac-tts",
+      "repo": "Omnitopia/gove-mac-tts",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Shell",
+      "created": "2026-11-18",
+      "updated": "2026-11-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 111,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはクリーンなApple Silicon Macでの実行成功を述べているが、ここでは実機で独立検証していない。音声モデルとGPT-SoVITSには各上流のライセンスが適用される。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/FoliaMadleaf/status/2123312328045420658"
+      ],
+      "fetched_at": "2026-12-24T20:34:32.593799+00:00",
+      "path": "entries/tts-audio/omnitopia-gove-mac-tts.md",
+      "summary": "READMEによると、AIエージェント向けSkillがGoveの音声モデルをApple Silicon Mac上でローカル合成する環境を構築し、WAVの試音を行う。中国語・英語・日本語・広東語の台詞を指定でき、音声ファイルが空でないことと無音でないことを確認すると説明されている。これらはREADMEの説明であり、独立し"
     },
     {
       "type": "model",
