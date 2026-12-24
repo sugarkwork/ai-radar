@@ -1,5 +1,5 @@
 {
-  "count": 8014,
+  "count": 8023,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5309,6 +5309,35 @@
       "last_release_at": "2025-11-03",
       "path": "entries/3d-motion/pmndrs-react-three-rapier.md",
       "summary": "Rapier の WASM 物理エンジンを react-three/fiber のシーンに組み込み、剛体、形状コライダー、衝突イベント、センサー、ジョイントを扱えます。メッシュ形状に基づく自動コライダー生成や、インスタンスごとの剛体作成にも対応するとREADMEに記載されています。"
+    },
+    {
+      "name": "@shapeshift-labs/ink-studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/siliconjungle/shapeshift-labs-ink-studio",
+      "repo": "siliconjungle/shapeshift-labs-ink-studio",
+      "stars": 1739,
+      "forks": 135,
+      "open_issues": 3,
+      "size_kb": 38843,
+      "language": "JavaScript",
+      "created": "2026-11-16",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2123348055185572327"
+      ],
+      "fetched_at": "2026-12-24T23:13:28.615500+00:00",
+      "path": "entries/3d-motion/siliconjungle-shapeshift-labs-ink-studio.md",
+      "summary": "JavaScript製ツールキット。signed-distance solidを作成し、pixel-art Gaussian splatへベイクして動かせる。形状・マテリアル・ライティング・アニメーション・キャラクター操作・パーティクル・物理・プロシージャル生成などを含む。JavaScriptまたはJSONでシーンを記"
     },
     {
       "name": "Deep-motion-editing",
@@ -56161,6 +56190,24 @@
       "path": "articles/2026-11-10-author-saranagati-teaser-iskcon-founder-s-life-to-be-presented-on-screen-in-a-hybrid-ai.md"
     },
     {
+      "name": "Sarashina3.2v embedding: 日本語に強い国産マルチモーダル埋め込みモデル",
+      "genre": "article",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/24/130212",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能評価は著者による報告。評価条件や結果を独立に再検証していないため、記載された性能を独立実測済みの結果として扱わないこと。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/sbintuitions/status/2135957070675669394"
+      ],
+      "fetched_at": "2026-12-24T23:06:23.204503+00:00",
+      "path": "articles/2026-12-24-author-sarashina3.2v-embedding.md"
+    },
+    {
       "name": "Scaling Git at OpenAI",
       "genre": "article",
       "url": "https://openai.com/index/scaling-git-at-openai/",
@@ -59271,6 +59318,22 @@
       ],
       "fetched_at": "2026-12-10T08:36:51.008855+00:00",
       "path": "articles/2026-11-10-author-using-voltage-glitching-to-unleash-the-a100-in-my-mining-card.md"
+    },
+    {
+      "name": "VAE Rhythm: Temporal Decoding Traces for AI-Generated Video Detection",
+      "genre": "article",
+      "url": "https://showlab.github.io/vae-rhythm/",
+      "published": "2026-11-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123325404932985175"
+      ],
+      "fetched_at": "2026-12-24T23:14:32.246403+00:00",
+      "path": "articles/2026-11-16-author-vae-rhythm-temporal-decoding-traces-for-ai-generated-video-detection.md"
     },
     {
       "name": "VFX DESK: ReelNode Recast — 演者差し替え・合成とカメラのBlender再構成",
@@ -73677,6 +73740,38 @@
       "fetched_at": "2026-12-03T10:17:25.911999+00:00",
       "path": "entries/coding-agent/iart-ai-motion-skills.md",
       "summary": "AIコーディングエージェントにモーショングラフィックス、アニメーション、動画制作のワークフローを教えるスキル群。READMEでは全56スキル、19パックを挙げ、キネティックタイポグラフィ、データ可視化、解説動画、縦型短編、3D/WebGL、Manim、生成イラスト、JavaScript Canvasアニメーション、透明"
+    },
+    {
+      "name": "Claude-Guardian",
+      "genre": "coding-agent",
+      "url": "https://github.com/Claude-Guardian/Claude-Guardian",
+      "repo": "Claude-Guardian/Claude-Guardian",
+      "license": "GPL-3.0",
+      "stars": 2565,
+      "language": "Python",
+      "created": "2026-10-15",
+      "updated": "2026-12-16",
+      "forks": 284,
+      "open_issues": 8,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 49645,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "READMEの広告欄はAdsPowerについて「有效降低封号风险」（アカウント停止リスクを効果的に下げる）と効果を主張しているが、このREADME内に独立した根拠は示されていない。 READMEにはアカウントのリスク低減や各種環境での実測・検証に関する作者の説明があるが、独立した検証結果は確認していない。パートナー広告と割引・紹介リンクを含む。READMEは購入前に公式ページを確認するよう案内している。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123348056812728375"
+      ],
+      "fetched_at": "2026-12-24T23:14:14.186262+00:00",
+      "path": "entries/coding-agent/claude-guardian-claude-guardian.md",
+      "summary": "READMEでは、Agentが参照資料とスクリプトを使い、ネットワーク出口やDNS、IPv4/IPv6、ファイアウォールを含む利用環境の確認・準備を支援すると説明している。Mac、Windows、VM、VPSの経路案内、403/429/529エラーや資格情報の診断、SSH転送やBBRの調整手順も案内する。これらはREA"
     },
     {
       "name": "Agent Client Plugin for Obsidian",
@@ -93326,6 +93421,37 @@
       "fetched_at": "2026-12-23T09:38:39.276458+00:00",
       "path": "entries/eval/imfarsi-alpamayo2-edge-simulation.md",
       "summary": "作者の説明では、PhysicalAI-AVの6カメラ映像と自車運動履歴を入力し、Alpamayo 2 Edgeの軌道候補、推論テキスト、BEVレーダー、速度・操舵曲率・推論遅延を可視化する。各時点で記録済みの観測に戻るため、誤差の累積や動的な衝突は評価できない。"
+    },
+    {
+      "name": "VAE Rhythm",
+      "genre": "eval",
+      "url": "https://github.com/showlab/vae-rhythm",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の精度や比較結果は作者側の報告で、独立した実測としては確認していない。低モーション、フレームレート変換、アップスケーリング、強い再エンコードで信号が弱まるとREADMEに記載。",
+      "repo": "showlab/vae-rhythm",
+      "stars": 7,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 32759,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-11-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 6,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123325404932985175"
+      ],
+      "fetched_at": "2026-12-24T23:15:03.093914+00:00",
+      "path": "entries/eval/showlab-vae-rhythm.md",
+      "summary": "動画をWan2.1のVAEで複数の開始オフセットから再構成し、再構成誤差に現れる周期性を測る。READMEでは、学習なしのスコア計算、既存検出器スコアへの追加、実動画とVAE再構成動画のペア生成、CaDetによる判定の各機能を案内している。精度や既存手法との比較はREADMEに掲載された作者側の評価結果。"
     },
     {
       "name": "VisualArtifactSpec",
@@ -113054,6 +113180,37 @@
       "fetched_at": "2026-12-21T03:27:44Z",
       "path": "links/link-asset/uiverse.io-uiverse.md",
       "summary": "Web制作で再利用できるコミュニティ投稿のUI要素を探すためのライブラリ。"
+    },
+    {
+      "name": "Vuena Free Game Assets Mega Starter (76 GLB素材)",
+      "genre": "link-asset",
+      "url": "https://github.com/Vuena/free-game-assets-mega-starter-cc0",
+      "repo": "Vuena/free-game-assets-mega-starter-cc0",
+      "license": "CC0-1.0",
+      "stars": 0,
+      "language": "unknown",
+      "created": "2026-11-12",
+      "updated": "2026-11-27",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 21852,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2136039186981339296"
+      ],
+      "fetched_at": "2026-12-24T23:18:56.016922+00:00",
+      "path": "entries/link-asset/vuena-free-game-assets-mega-starter-cc0.md",
+      "summary": "76点のGLB素材を配布。READMEによると、キャラクター、動物、モンスターなどのリグ付きモデルとアニメーション、静的な小物、PBR系のシミュレーター用素材、PS1風素材を含む。BlenderではGLBファイルを直接利用できる。"
     },
     {
       "name": "Weight Paint Box",
@@ -190058,6 +190215,37 @@
       "summary": "テキスト生成向けの日本語中心の実験モデル。作者のモデルカードによる説明であり、独立した性能評価ではない。"
     },
     {
+      "name": "Midnight Pagoda Archive",
+      "genre": "other",
+      "url": "https://github.com/dominonotesexpert/pixel-midnight-pagoda",
+      "repo": "dominonotesexpert/pixel-midnight-pagoda",
+      "license": "MIT",
+      "stars": 0,
+      "language": "HTML",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 45477,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能、修正内容、生成物は作者の説明。実機での動作、効果、ローカル再現性は独立確認していない。README記載のモデル識別子や関連プロジェクトの仕様も、このリポジトリの手順からは独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2136100871221981318"
+      ],
+      "fetched_at": "2026-12-24T23:16:01.333777+00:00",
+      "path": "entries/other/dominonotesexpert-pixel-midnight-pagoda.md",
+      "summary": "READMEでは、480×270のピクセル画面を4倍整数拡大し、6レイヤー構成のブラウザー向けリアルタイム照明・影ラボを提供すると説明している。5種類の表示モード、レイヤー別の表示切替、提灯のマウス操作、ディザスライダーの操作を挙げている。"
+    },
+    {
       "name": "Molmo3-4B-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/mu2solutions/Molmo3-4B-GGUF",
@@ -214624,6 +214812,37 @@
       "summary": "Muse Video 2向けの中英プロンプト作成、4〜30秒の多ショット構成や長回しの設計、画像・動画・音声参照の指定、参考動画の分析を支援する。READMEでは三段階のレビューと分鏡の連続性検査を説明している。"
     },
     {
+      "name": "ComfyUI-H3-FaceRefine-Plus",
+      "genre": "video-gen",
+      "url": "https://github.com/AnniCodex/ComfyUI-H3-FaceRefine-Plus",
+      "repo": "AnniCodex/ComfyUI-H3-FaceRefine-Plus",
+      "license": "MIT",
+      "stars": 54,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-11-18",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 167130,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・画質・安定性の測定値は作者による報告で、独立した再現確認はしていない。特定の素材・設定・RTX 5090等の条件に基づく結果であり、他の環境での効果は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123323657229680696"
+      ],
+      "fetched_at": "2026-12-24T23:14:01.883707+00:00",
+      "path": "entries/video-gen/annicodex-comfyui-h3-facerefine-plus.md",
+      "summary": "ComfyUI-H3-FaceRefineに追加ノードを加え、顔のちらつき抑制、顔のスティッチ、クロップのアップスケール、色調整、リファイン強度の設定、V1/V2モード選択などを行う。READMEには、V1はフレーム全体のアップスケールと顔の再描画等を組み合わせ、V2はSAM3マスクを使って顔または顔と髪を再描画すると"
+    },
+    {
       "name": "Digital Human Koubo · 本地 ComfyUI 数字人口播",
       "genre": "video-gen",
       "url": "https://github.com/walkskysu/digital-human-koubo-comfyui",
@@ -218157,6 +218376,24 @@
       ],
       "fetched_at": "2026-12-24T17:04:29.574105+00:00",
       "path": "articles/2026-11-09-author-mpeg-diffusion-mixed-resolution-video-generation.md"
+    },
+    {
+      "name": "MiniMax H3 + H3-Image 本地部署实战：从 4K 参考图到写意武侠短片，8GB 显卡就能跑！（附完整工作流）",
+      "genre": "video-gen",
+      "url": "https://x.com/i/article/2122744091620593664",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の実行時間・VRAM使用量・生成結果は著者のRTX 5060 8GB環境での報告で、独立した再現確認はない。他のGPUでの動作や結果は確認できていない。検索で読めた同題記事のミラーURLは対象URLと記事ID表記が異なり、対象のX記事URL自体は取得できなかった。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/gaoren7716/status/2123346794029727915"
+      ],
+      "fetched_at": "2026-12-24T23:07:53.374507+00:00",
+      "path": "articles/2026-11-18-author-minimax-h3-h3-image-4k-8gb.md"
     },
     {
       "name": "MiniMax H3 2GPU版ComfyUIのメモリ保護による停止と対策（生成AI研究室234）",
