@@ -82,6 +82,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: tokufxug の投稿](https://x.com/tokufxug/status/2135906428741414972)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: tkz_aiart の投稿](https://x.com/tkz_aiart/status/2123161946380022227)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/pmndrs/react-postprocessing>。
 - [X: thegreatest_sv の投稿](https://x.com/thegreatest_sv/status/2136088121846419955)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2133729025873072244)
@@ -417,6 +419,7 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/BitTorrent/status/2090290729134252313>。
 - [X: joejossy_12 の投稿](https://x.com/joejossy_12/status/2136070824360604107)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/BitTorrent/status/2090290729134252313>。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/BitTorrent/status/2125837729472847979>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/BitTorrent/status/2090290729134252313>。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/BitTorrent/status/2133450444336943276>。
 - [X: joejossy_12 の投稿](https://x.com/joejossy_12/status/2136066931648028989)
@@ -569,6 +572,8 @@
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2135983423227658336)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/itshover/itshover>。
+- [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2136162009703973189)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2136160358981071092)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 記事。
 - [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2136155518615896194)
@@ -806,6 +811,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2136050501938504126)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2136027852747505722)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/eli__berman/status/2135720233524670958>。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2136005204059332930)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2133755378965868766)
@@ -815,6 +822,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2133702532295696453)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/dreddsy/status/2133209556121723327>。
+- [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2123321628482523365)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2123314078542372899)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: RoundtableSpace の投稿](https://x.com/RoundtableSpace/status/2123276329718079977)
