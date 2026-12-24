@@ -1,5 +1,5 @@
 {
-  "count": 7483,
+  "count": 7491,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -46685,6 +46685,24 @@
       "path": "articles/2026-12-22-author-llm-quantization.md"
     },
     {
+      "name": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.35488",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "PPA、DRC、実行時間などの性能値は論文著者による報告であり、独立した再現・実機確認は未確認。投稿文の「全面跑赢」等は対象条件に依存するため、論文の評価範囲を超えて一般化しない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135939231050850505"
+      ],
+      "fetched_at": "2026-12-24T10:13:38.744882+00:00",
+      "path": "articles/2026-12-21-author-llm-agents-can-beat-commercial-eda-tool-from-scratch.md"
+    },
+    {
       "name": "LLM UI Smells & How to Avoid Them",
       "genre": "article",
       "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
@@ -55643,6 +55661,22 @@
       ],
       "fetched_at": "2026-11-22T04:40:36.298670+00:00",
       "path": "articles/2026-09-10-author-vidu-s2-real-time-interactive-editable-and-spatial-video-generation.md"
+    },
+    {
+      "name": "Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2506.04225",
+      "published": "2025-06-04",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133796904567988233"
+      ],
+      "fetched_at": "2026-12-24T10:15:17.538690+00:00",
+      "path": "articles/2025-06-04-author-voyager-long-range-and-world-consistent-video-diffusion-for-explorable-3d-scene.md"
     },
     {
       "name": "VulDB: D-Link DAP-2310 1.00_o772 Web Backend ExeShell OS command injection (CVE-2026-156216)",
@@ -72448,6 +72482,37 @@
       "summary": "PRの目的との整合性、影響範囲、検証の証拠、ロールバックの負担、障害検知のしやすさを評価し、総合リスクを低・中・高で返す。各観点ではリスクを高める不足点を挙げる。"
     },
     {
+      "name": "design.how",
+      "genre": "coding-agent",
+      "url": "https://github.com/arla6ka/design.how",
+      "repo": "arla6ka/design.how",
+      "license": "MIT",
+      "stars": 722,
+      "language": "TypeScript",
+      "created": "2026-09-28",
+      "updated": "2026-11-18",
+      "forks": 52,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 36,
+      "size_kb": 9030,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/CY160909/status/2123209703664533703"
+      ],
+      "fetched_at": "2026-12-24T10:14:58.857366+00:00",
+      "path": "entries/coding-agent/arla6ka-design.how.md",
+      "summary": "コーディングエージェント向けに、デザインシステム構築・移行、トークン対応付け、コンポーネント文書化、画面レビュー、フォント・モーション動画・ロゴ制作のスキルを提供する。Glaze、Lime、Quartz、Sodiumのデザインシステムと、ページに組み込めるビジュアル素材も案内している。"
+    },
+    {
       "name": "Diorama",
       "genre": "coding-agent",
       "url": "https://github.com/sloemo01/diorama",
@@ -79063,6 +79128,37 @@
       "fetched_at": "2026-12-23T01:39:25.795447+00:00",
       "path": "entries/coding-agent/josevalencia125-agents-pixel-dungeon.md",
       "summary": "Herdr上で動作するコーディングエージェントを、macOS・Linux・Windowsのメニューバーまたはシステムトレイから確認するネイティブアプリ。エージェントの状態を部屋の表示で示し、チャットへの返信、許可要求の承認・拒否、新しいエージェントの起動ができる。通知、統合ターミナル、変更ファイルと差分の表示、ブランチ"
+    },
+    {
+      "name": "Agentic-EDA",
+      "genre": "coding-agent",
+      "url": "https://github.com/lamda-bbo/Agentic-EDA",
+      "repo": "lamda-bbo/Agentic-EDA",
+      "license": "MIT",
+      "stars": 50,
+      "language": "C++",
+      "created": "2026-12-18",
+      "updated": "2026-12-22",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 36587,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは投稿の主要な性能主張を著者らの報告として記載しているが、独立実測ではない。投稿に挙げられたDeepSeek、Kimi、MiniMax等のモデル名は提供されたREADME本文では確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135939231050850505"
+      ],
+      "fetched_at": "2026-12-24T10:14:03.468852+00:00",
+      "path": "entries/coding-agent/lamda-bbo-agentic-eda.md",
+      "summary": "READMEによると、LLMエージェントが既存の配置・配線エンジンに依存せず、C++の物理設計ツールを一から開発する研究プロジェクト。配置、クロックツリー合成（CTS）、配線を含むフルチップ物理設計を扱う。リポジトリには進化したツールコード、エンジニアリングガイド、評価・検証コード、成果物が含まれる。"
     },
     {
       "name": "pi-background-tasks",
@@ -105407,6 +105503,27 @@
       "summary": "Figma 形式の Web サイトデザイン集を買い切りで販売する。デザイナー／開発者が一から設計せずにサイトを立ち上げるための素材。"
     },
     {
+      "name": "design.how",
+      "genre": "link-asset",
+      "url": "https://design.how",
+      "pricing": "free",
+      "pricing_detail": "公式ホームページはデザインシステムを「Free」と案内。Skillsの個別利用条件や有料プランの有無は確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式Skillsページにインストールコマンドのプレースホルダー（`npx blah@blah add blahs://blah.blah`）と未完成のチュートリアル文（「Blah blah...」）が表示され、実際の導入手順や投稿記載の段階的な移行手順は同ページでは確認できない。利用方法の再現性は未確認。",
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/CY160909/status/2123209699285684651"
+      ],
+      "fetched_at": "2026-12-24T00:00:00Z",
+      "path": "links/link-asset/design.how-design.how.md",
+      "summary": "AIエージェント向けのデザインシステムと、Web UIの設計・文書化・レビュー・移行などを支援するSkillsを案内するサイト。"
+    },
+    {
       "name": "live.zhi35.com IPTV 播放源・EPG・FM 配布ページ",
       "genre": "link-asset",
       "url": "https://live.zhi35.com/",
@@ -127359,6 +127476,30 @@
       "summary": "Qwen3.8-27Bを変換したテキスト生成モデル。配布者は、262,144トークン時のKVキャッシュを3.32 GB、UD-Q4_K_XLの重みとキャッシュの合計を実行時バッファを除いて約20.7 GBと記載。これは配布者の説明値で、GPU上での独立実測ではない。配布者の比較表ではMMLU-Proが80.8から83."
     },
     {
+      "name": "OpenUncensored/GLM-5.4-Uncensored",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/OpenUncensored/GLM-5.4-Uncensored",
+      "model": "OpenUncensored/GLM-5.4-Uncensored",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "拒否率・回答数・MMLUなどの比較結果は配布者が記載した測定値で、独立検証は確認できていません。作者の記載では重みは780 GBで、掲載された実行例は4基のB300 GPUを使用しています。手元の環境での実用性・再現性は未確認です。",
+      "downloads": 0,
+      "likes": 64,
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/OpenUncensored/status/2135763223638868262"
+      ],
+      "fetched_at": "2026-12-24T10:07:43.117076+00:00",
+      "path": "models/model-serving/openuncensored-glm-5.4-uncensored.md",
+      "summary": "配布者の説明では、GLM-5.4の重みの一部にrank-4の変更を加えたモデルです。Hugging FaceのモデルカードにはTransformers、vLLM、SGLangを使ったテキスト生成とサーバー起動の例があります。作者は96件の有害な依頼を使った比較結果も掲載していますが、これは作者報告であり独立検証ではあり"
+    },
+    {
       "name": "OrcaRouter Qwen4-35B-A3B-abliterated",
       "genre": "model-serving",
       "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated",
@@ -129222,6 +129363,37 @@
       "last_release_at": "",
       "path": "entries/other/ebookfoundation-free-programming-books.md",
       "summary": "プログラミング書籍などの無料学習リソースを、英語のプログラミング言語別・分野別、および複数言語の一覧から探せます。READMEは検索サイトと静的サイトも案内しています。"
+    },
+    {
+      "name": "React",
+      "genre": "other",
+      "url": "https://github.com/react/react",
+      "repo": "react/react",
+      "license": "MIT",
+      "language": "JavaScript",
+      "stars": 251512,
+      "forks": 51935,
+      "open_issues": 1777,
+      "size_kb": 1185494,
+      "created": "2013-05-24",
+      "updated": "2026-12-24",
+      "archived": false,
+      "commits_30d": 79,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2123117785115214268"
+      ],
+      "fetched_at": "2026-12-24T10:13:18.710804+00:00",
+      "path": "entries/other/react-react.md",
+      "summary": "JavaScriptでユーザーインターフェースを構築するライブラリ。状態に応じた画面の描画や、状態を管理するコンポーネントの組み合わせに使える。"
     },
     {
       "name": "OSSU Computer Science",
@@ -132333,6 +132505,37 @@
       "fetched_at": "2026-12-23T08:08:45.759167+00:00",
       "path": "entries/other/php-php-src.md",
       "summary": "PHPインタプリタの実装を調査し、ソースからビルドしてテストを実行できる。READMEには開発用ビルドとテスト対象の指定方法が記載されている。"
+    },
+    {
+      "name": "PostHog",
+      "genre": "other",
+      "url": "https://github.com/PostHog/posthog",
+      "repo": "PostHog/posthog",
+      "license": "unknown",
+      "stars": 41750,
+      "language": "Python",
+      "created": "2020-01-23",
+      "updated": "2026-12-22",
+      "forks": 3867,
+      "open_issues": 2946,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7966733,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリAPIではライセンスを確認できず、提示されたREADMEにもライセンス条件の記載がありません。利用条件は不明です。GTA 6の金策情報やクールダウンを追跡する専用機能は確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2123117785115214268"
+      ],
+      "fetched_at": "2026-12-24T10:13:33.003632+00:00",
+      "path": "entries/other/posthog-posthog.md",
+      "summary": "READMEでは、イベントベースの製品分析、Web分析、ユーザーセッションのリプレイ、エラー追跡、ログ分析などを説明しています。イベントは自動取得または手動計測でき、可視化やSQLで分析できます。"
     },
     {
       "name": "Postiz",
