@@ -1,5 +1,5 @@
 {
-  "count": 7045,
+  "count": 7047,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -36439,6 +36439,24 @@
       "path": "articles/2026-12-17-author-better-agent-memory-starts-before-retrieval.md"
     },
     {
+      "name": "Beyond Bitwidth: Deployment-Constrained Mixed-Precision Quantization for Multilingual LLM Inference on NVIDIA Blackwell",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.21974",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者報告の実験結果であり、独立した再現確認はない。著者によると最終チェックポイントは保存されておらず、bitwise再現性は未確認。評価はQwen3-8BとNVIDIA B200の条件に限られる。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/CsIR_papers/status/2122999028275138696"
+      ],
+      "fetched_at": "2026-12-24T01:43:44.691112+00:00",
+      "path": "articles/2026-11-16-author-beyond-bitwidth-deployment-constrained-mixed-precision-quantization-for-multilin.md"
+    },
+    {
       "name": "Beyond traditional production: the filmmaker embracing artificial intelligence",
       "genre": "article",
       "url": "https://www.tvbeurope.com/artificial-intelligence/beyond-traditional-production-the-filmmaker-embracing-artificial-intelligence",
@@ -39914,6 +39932,24 @@
       ],
       "fetched_at": "2026-12-22T14:19:11.362066+00:00",
       "path": "articles/2026-11-16-zack-whittaker-fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-thre.md"
+    },
+    {
+      "name": "FGear Vehicle Physics 2（Unreal Engine版）の機能とFab出品情報",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/fab-unreal-engine-fgear-vehicle-physics-2",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での動作と記事記載の再現性は未確認。対応エンジン版は記事内で配布ファイル名から推定されている一方、Fabの取得情報では対応版欄が空とされており、確定できない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/VFXDESK/status/2135171613406765079"
+      ],
+      "fetched_at": "2026-12-24T01:43:36.520961+00:00",
+      "path": "articles/2026-12-17-author-fgear-vehicle-physics-2-unreal-engine-fab.md"
     },
     {
       "name": "FLUX3D: High-Fidelity 3D Gaussian Generation with Diffusion-Aligned Sparse Representation",
