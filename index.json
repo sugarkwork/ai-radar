@@ -1,5 +1,5 @@
 {
-  "count": 7895,
+  "count": 7902,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42932,6 +42932,22 @@
       ],
       "fetched_at": "2026-11-19T03:07:45.312773+00:00",
       "path": "articles/2026-11-16-author-dneo-your-parallel-draft-model-needs-better-target-feature-encoding.md"
+    },
+    {
+      "name": "Daniel Zambriniの「動画からプレイ可能なゲームへ」ワークフロー",
+      "genre": "article",
+      "url": "https://x.com/DanielZambrini/status/2135886080750637205",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2135997060939915344"
+      ],
+      "fetched_at": "2026-12-24T19:51:58.650212+00:00",
+      "path": "articles/2026-12-25-author-daniel-zambrini.md"
     },
     {
       "name": "Data on thousands of Valais public employees stolen in cyberattack",
@@ -99634,6 +99650,24 @@
       "path": "articles/2026-11-17-author-ai.md"
     },
     {
+      "name": "BingX CFD Trading Risk Control",
+      "genre": "finance-quant",
+      "url": "https://bingxservice.zendesk.com/hc/en-001/articles/17246483375631-CFD-Trading-Risk-Control",
+      "published": "2026-08-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はBingXによる自社CFDルールの説明。記載条件は市場状況等により変更され得るため、実際の取引条件は取引画面と最新告知で確認すること。CFDの利用可能地域にも制限がある。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/joejossy_12/status/2123307688650031304"
+      ],
+      "fetched_at": "2026-12-24T20:01:52.703578+00:00",
+      "path": "articles/2026-08-19-author-bingx-cfd-trading-risk-control.md"
+    },
+    {
       "name": "BitTorrent BTT Buyback and Burn Announcements",
       "genre": "finance-quant",
       "url": "https://www.bittorrent.com/btt/buyback-burn/announcements/",
@@ -149119,6 +149153,37 @@
       "summary": "READMEによると、Moondream 2Bは画像キャプション生成、画像に関する質問応答、物体検出を対象とする。0.5Bはエッジ機器向けの小型モデル。"
     },
     {
+      "name": "ClickStack",
+      "genre": "other",
+      "url": "https://github.com/ClickHouse/ClickStack",
+      "repo": "ClickHouse/ClickStack",
+      "license": "MIT",
+      "stars": 10179,
+      "forks": 549,
+      "open_issues": 283,
+      "size_kb": 89871,
+      "language": "TypeScript",
+      "created": "2023-09-13",
+      "updated": "2026-12-24",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133728255668572637"
+      ],
+      "fetched_at": "2026-12-24T19:57:42.409027+00:00",
+      "path": "entries/other/clickhouse-clickstack.md",
+      "summary": "ClickHouse上のログ、メトリクス、セッションリプレイ、トレースを相関・検索し、可視化できます。READMEには、アラート、ダッシュボード、ライブテール、APM、OpenTelemetry対応も記載されています。"
+    },
+    {
       "name": "Tilt",
       "genre": "other",
       "url": "https://github.com/tilt-dev/tilt",
@@ -171346,6 +171411,37 @@
       "summary": "作者のREADMEによると、縦横のスクロールキャプチャ、画像のデスクトップ固定、MP4/GIF録画、ライブ注釈とトリミング、オフラインOCR、数式のLaTeX変換、画像内翻訳、ローカルでの機密情報のマスキングに対応する。"
     },
     {
+      "name": "numpy-stl",
+      "genre": "other",
+      "url": "https://github.com/wolph/numpy-stl",
+      "repo": "wolph/numpy-stl",
+      "license": "BSD-3-Clause",
+      "stars": 690,
+      "language": "Python",
+      "created": "2014-10-16",
+      "updated": "2026-12-21",
+      "forks": 123,
+      "open_issues": 7,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 79,
+      "size_kb": 4580,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2133732446244114507"
+      ],
+      "fetched_at": "2026-12-24T19:49:50.648151+00:00",
+      "path": "entries/other/wolph-numpy-stl.md",
+      "summary": "NumPyを使ってSTLを読み書き・変更するPythonライブラリです。READMEではバイナリ/ASCII STLの読み書き、PLYの読み書き、実験的な読み込み専用3MF、回転・平行移動・4×4行列変換、表面積・体積・重心・慣性テンソル・凸性の取得、メッシュ結合、形式変換CLIを案内しています。"
+    },
+    {
       "name": "xAI Python SDK",
       "genre": "other",
       "url": "https://github.com/xai-org/xai-sdk-python",
@@ -183128,6 +183224,37 @@
       "summary": "SQLから二値判定、候補ラベルへの分類、順序付き尺度での採点を行う。テキスト、JSON、DuckDBのSTRUCT・LIST・ARRAYを入力にできる。"
     },
     {
+      "name": "Quackwell General",
+      "genre": "other",
+      "url": "https://github.com/WebWalker3D/Quackwell-General",
+      "repo": "WebWalker3D/Quackwell-General",
+      "license": "unknown",
+      "stars": 12,
+      "language": "TypeScript",
+      "created": "2026-11-23",
+      "updated": "2026-12-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 40,
+      "size_kb": 6021,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133721405065773177"
+      ],
+      "fetched_at": "2026-12-24T20:03:25.981533+00:00",
+      "path": "entries/other/webwalker3d-quackwell-general.md",
+      "summary": "ブラウザーで遊ぶ病院経営ゲーム。部屋の建設、スタッフ雇用、患者の診断・治療、研究による設備の解放、5つの病院を巡るキャンペーン、サンドボックスモードを備える。READMEによると、スマートフォンやタブレットのタッチ操作にも対応する。"
+    },
+    {
       "name": "DIYPets",
       "genre": "other",
       "url": "https://github.com/smresponsibilities/diypets",
@@ -184174,6 +184301,37 @@
       "fetched_at": "2026-12-22T12:14:25.097641+00:00",
       "path": "entries/other/learnmore-smart-anthropic-firewall.md",
       "summary": "READMEによると、AnthropicのIP範囲データをファイアウォール設定へ変換し、nftables、ipset、ufw、pf、Cloudflare WAF、AWS WAF、nginx、Caddy、HAProxy向けの出力を生成します。READMEはデータセットをIPv4 83プレフィックス、IPv6 2プレフィッ"
+    },
+    {
+      "name": "ship-gen",
+      "genre": "other",
+      "url": "https://github.com/pradvan/ship-gen",
+      "repo": "pradvan/ship-gen",
+      "license": "MIT",
+      "language": "JavaScript",
+      "stars": 5,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 23295,
+      "created": "2026-12-09",
+      "updated": "2026-12-24",
+      "archived": false,
+      "commits_30d": 49,
+      "commits_90d": 49,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133728957065289892"
+      ],
+      "fetched_at": "2026-12-24T19:57:42.403849+00:00",
+      "path": "entries/other/pradvan-ship-gen.md",
+      "summary": "seedからピクセルアートの宇宙船を生成し、船体・内部の部屋・フレームを持つデータを扱う。READMEには、被弾で船体から部屋、フレームへ損傷が進み、部屋の空気や火災にも影響し、切り離された部分が破片になる例が記載されている。"
     },
     {
       "name": "tiny68k: TINY 2.1 on an Amiga 500",
@@ -208388,6 +208546,37 @@
       "fetched_at": "2026-12-18T17:12:30.643203+00:00",
       "path": "entries/video-gen/openstory-so-openstory.md",
       "summary": "公式READMEによると、脚本や短い概要から映画を生成し、キャラクター参照シート、シーンごとの台詞音声とリップシンク、音楽を扱います。ショットごとのモデル切り替え、静止画・動画・音声・プロンプトのバージョン保存、ブラウザー再生とファイルのダウンロードにも対応すると説明されています。"
+    },
+    {
+      "name": "lemo-animi",
+      "genre": "video-gen",
+      "url": "https://github.com/lemomo-ai/lemo-animi",
+      "repo": "lemomo-ai/lemo-animi",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提示されたREADME範囲ではリポジトリのライセンス条件を確認できません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 730,
+      "forks": 79,
+      "open_issues": 0,
+      "size_kb": 83792,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-11-23",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 17,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2123304802616832101"
+      ],
+      "fetched_at": "2026-12-24T20:03:25.793564+00:00",
+      "path": "entries/video-gen/lemomo-ai-lemo-animi.md",
+      "summary": "一文の指示から、ストーリーとショット表の作成、キャラクター・背景・アクションシートの画像生成、画像の切り出しとコードによるコマ撮り風アニメーション、音声の追加、ローカルレビュー画面での修正を行うストップモーション短編制作スキル。READMEでは動画生成モデルを使わず、画像とコードで動きを作ると説明している。"
     },
     {
       "name": "Tahoma2D",
