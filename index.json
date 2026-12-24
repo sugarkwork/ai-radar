@@ -1,5 +1,5 @@
 {
-  "count": 7454,
+  "count": 7467,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -46836,6 +46836,24 @@
       "path": "articles/2026-12-22-author-libvncserver-tight.md"
     },
     {
+      "name": "LilysAIで情報収集から記事・画像を作成する手順",
+      "genre": "article",
+      "url": "https://note.com/tetumemo/n/n004edcc067f2",
+      "published": "2025-05-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順・生成結果は著者の報告であり、独立した再現確認はしていない。記事公開後にサービス名や画面・機能が変わっているため、現行環境で同じ操作や出力になるかは未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Tecco0902/status/2135910013126517241"
+      ],
+      "fetched_at": "2026-12-24T09:30:11.818442+00:00",
+      "path": "articles/2025-05-20-author-lilysai.md"
+    },
+    {
       "name": "Limits.",
       "genre": "article",
       "url": "https://ruben.substack.com/p/limitless",
@@ -47392,6 +47410,24 @@
       ],
       "fetched_at": "2026-12-22T19:33:26.781534+00:00",
       "path": "articles/2026-12-21-author-machines-i-built-in-my-sleep.md"
+    },
+    {
+      "name": "Mac向けPhospheneのメモリ別機能・利用者ベンチマークとMiniMax H3ライセンスを整理した記事",
+      "genre": "article",
+      "url": "https://x.com/Phantom_202601/status/2123186078610055596",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中のベンチマークはPhosphene README等に基づく利用者集計として紹介されているが、集計方法は記事著者も未確認としている。実機での再現性や個々の環境での所要時間は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2123186078610055596"
+      ],
+      "fetched_at": "2026-12-24T09:24:27.561203+00:00",
+      "path": "articles/2026-11-19-author-mac-phosphene-minimax-h3.md"
     },
     {
       "name": "Making Local LLMs Usable on 8GB GPUs",
@@ -57238,6 +57274,24 @@
       ],
       "fetched_at": "2026-12-22T22:09:28.925664+00:00",
       "path": "articles/2026-12-18-author-the-debut-robert-nassau.md"
+    },
+    {
+      "name": "『刃牙』シリーズのSNSなどでの二次利用ガイドライン公開",
+      "genre": "article",
+      "url": "https://www.famitsu.com/article/202612/98406",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ファミ通記事の本文とKADOKAWA発表でガイドライン公開は確認できたが、ガイドライン本文の個別条件は今回確認できていない。利用範囲・制限は公式ガイドラインで確認すること。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2135977854555103651"
+      ],
+      "fetched_at": "2026-12-24T09:33:27.732488+00:00",
+      "path": "articles/2026-12-24-author-sns.md"
     },
     {
       "name": "【公式】Claude Codeの「直しました」で終わらせない。画面の確認まで任せるSkillの作り方",
@@ -87370,6 +87424,30 @@
       "summary": "16 kHzの音声から音素ラベル列を認識する。発音評価システムの音素転写部分に利用できる。"
     },
     {
+      "name": "edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+      "genre": "eval",
+      "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+      "model": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者のRTX 5060 Ti 16GBでの速度値と20ターン会話評価は、この確認では再現できていない。モデルカード掲載の評価値も配布者による記載で、独立実測ではない。",
+      "downloads": 375,
+      "likes": 25,
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/JukaStudiousdev/status/2135932794132111466"
+      ],
+      "fetched_at": "2026-12-24T09:28:05.292379+00:00",
+      "path": "models/eval/studioyebisu-ship-it-edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja.md",
+      "summary": "日本語キャラクターロールプレイ向けの31Bモデルと、独自の口調データから個別キャラクターLoRAを作成するキットを配布。外付けEngram記憶の編集にも対応するとモデルカードに記載されています。"
+    },
+    {
       "type": "model",
       "name": "kakaocorp/kanana-2-v-decide-3b-2611",
       "genre": "eval",
@@ -115250,6 +115328,37 @@
       "summary": "YouTube CLI「ytk」とMCPサーバーを提供。READMEによると、チャンネル分析、字幕取得、動画の取得・アップロード・メタデータ編集、コメントの確認・返信・モデレーション、プレイリスト操作、チャンネル情報、検索などを扱う。対応範囲として、ローカライズ、ライブ配信、チャンネルメンバーシップは対象外と記載されて"
     },
     {
+      "name": "Pixel Smoke MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/littledungeons/pixel-smoke-mcp",
+      "repo": "littledungeons/pixel-smoke-mcp",
+      "license": "MIT",
+      "language": "JavaScript",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 43,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Claude Desktop向け配布について、READMEは「アプリ内では未テスト」と記載。その他の実機での動作・再現性も独立確認していない。",
+      "stars": 6,
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2135918386810929354"
+      ],
+      "fetched_at": "2026-12-24T09:29:35.269344+00:00",
+      "path": "entries/mcp-server/littledungeons-pixel-smoke-mcp.md",
+      "summary": "MCPツール make_pixel_effect で、煙・炎・爆発のピクセルアート用スプライトシートを作成し、透明背景のPNGと、指定時にはアニメーションGIFを保存する。エフェクト、パレット、フレームサイズ、フレーム数、乱数seed、風などを設定でき、stripまたはgrid配置を選べる。READMEの作者説明では、"
+    },
+    {
       "repo": "SachinyadavAug20/kosh",
       "name": "Kosh",
       "genre": "mcp-server",
@@ -137331,6 +137440,37 @@
       "summary": "公式READMEは、3Dプリント用スライサーとして、キャリブレーション、壁やシーム、インフィル、オーバーハングとサポート、印刷速度・レイヤー高・圧力・温度の調整を紹介している。Klipper、PrusaLink、OctoPrintとのネットワーク連携や、Bambu Lab、Prusa、Creality、Voronなどの"
     },
     {
+      "name": "Quickemu",
+      "genre": "other",
+      "url": "https://github.com/quickemu-project/quickemu",
+      "repo": "quickemu-project/quickemu",
+      "license": "MIT",
+      "stars": 16946,
+      "language": "Shell",
+      "created": "2020-03-15",
+      "updated": "2026-12-24",
+      "forks": 773,
+      "open_issues": 13,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3457,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はWindowsもホストOSとして対応すると読めるが、公式READMEの「Host support for Linux and macOS」はホストをLinuxとmacOSに限定して列挙し、Windowsはゲストとして対応記載がある。 投稿はWindows・macOS・LinuxをホストOSとして挙げているように読めるが、READMEに記載されたホスト対応はLinuxとmacOS。Windowsはゲストとしての対応が記載されている。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123200580730687926"
+      ],
+      "fetched_at": "2026-12-24T09:31:07.345858+00:00",
+      "path": "entries/other/quickemu-project-quickemu.md",
+      "summary": "QEMUを包むツールとして、OSイメージの取得と仮想マシン設定の生成をquickgetで行い、quickemuでホストのハードウェアを列挙して構成を選び起動する。READMEはWindows 10/11（TPM 2.0を含む）、macOS、BSD系などのゲスト対応と、約1000種類のOSエディションへの対応を掲げている"
+    },
+    {
       "repo": "AgriciDaniel/claude-obsidian",
       "name": "claude-obsidian",
       "genre": "other",
@@ -156398,6 +156538,37 @@
       "summary": "VoxelCoreは、OpenGLを使ったボクセルゲーム向けC++エンジン。公式READMEはLinux、macOS、Windowsでのビルドと、Dockerを使ったビルド・起動方法を案内している。"
     },
     {
+      "name": "usb-rea",
+      "genre": "other",
+      "url": "https://github.com/emirmrkaljevic/usb-rea",
+      "repo": "emirmrkaljevic/usb-rea",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-10-13",
+      "updated": "2026-12-24",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではalpha（v0.7.27）とされている。作者は既存実装との比較やCI検証、実機キャプチャでの検証例を述べているが、記載内容は独立実測ではない。READMEも、USB IDの一致だけでは同一プロトコルの証明にならないと注意している。",
+      "stars": 1515,
+      "forks": 161,
+      "open_issues": 0,
+      "size_kb": 3064,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mathfournity/status/2135519261363970265"
+      ],
+      "fetched_at": "2026-12-24T09:29:06.618166+00:00",
+      "path": "entries/other/emirmrkaljevic-usb-rea.md",
+      "summary": "USBキャプチャ（pcap/pcapng）とラベル付き操作からコマンド・プロトコル構造を推定し、Wiresharkフレーム番号に紐づくMarkdownレポートとpyusbドライバーを生成する。USBPcapまたはusbmon由来のキャプチャに対応するとREADMEに記載。"
+    },
+    {
       "name": "requests-cache",
       "genre": "other",
       "url": "https://github.com/requests-cache/requests-cache",
@@ -166860,6 +167031,38 @@
       "summary": "企画、原稿、カバー画像・短尺動画、公開、分析の工程別に、小紅書、抖音、WeChat、Bilibili、X、YouTube、TikTok、LinkedInなどの候補を探せる。確認したREADMEにはスキル189件とMCPツール・オープンソース基盤27件が記載されている（メタデータ更新日2026-11-05）。"
     },
     {
+      "name": "WPAForge",
+      "genre": "other",
+      "url": "https://github.com/wlmosv-png/wpaforge",
+      "repo": "wlmosv-png/wpaforge",
+      "license": "Apache-2.0",
+      "stars": 252,
+      "language": "Java",
+      "created": "2026-10-10",
+      "updated": "2026-12-20",
+      "forks": 18,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 71702,
+      "archived": false,
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "READMEに、候補を使ったWPAパスワード試行と、ASUSの権限昇格・GL.iNet WebDAV越権・TP-Link管理者認証情報回復を含む脆弱性利用モジュールの記載がある。READMEは自分が所有するか、許可を得たネットワークだけで使うよう明記している。 確認結果（公式READMEとの相違）: 元投稿はAndroid 8.0以上を条件としている。READMEは、関連付けによる試行とWPSにはAndroid 11以上が必要と明記しており、この機能条件について食い違う。Android 8〜10で使えるとREADMEが説明する機能は観測、.hc22000/.22000のオフライン照合、辞書管理。 元投稿はAndroid 8.0+を条件として挙げるが、READMEでは関連付けによる試行とWPSにはAndroid 11以上が必要と明記している。Android 8〜10で利用可能とREADMEが説明する機能は観測、.hc22000/.22000のオフライン照合、辞書管理。README記載の機能・効果は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123198315865211007"
+      ],
+      "fetched_at": "2026-12-24T09:32:19.990073+00:00",
+      "path": "entries/other/wlmosv-png-wpaforge.md",
+      "summary": "READMEでは、SSIDや入力した手掛かりからの候補生成、内蔵または独自辞書を使った接続試行、複数辞書の連続実行、ロック画面中の継続実行、.hc22000/.22000形式のオフライン照合を説明している。WPS候補機能も記載されているが、README自身が実験的で独立検証できないとしている。"
+    },
+    {
       "name": "Download Anything (DA)",
       "genre": "other",
       "url": "https://github.com/nengong/download-anything",
@@ -172353,6 +172556,37 @@
       "summary": "公式READMEによると、画像または点群を入力して、アーティストスタイルの3Dメッシュを生成します。画像入力と点群入力のPython推論例があり、最終メッシュと、ステッチ前のtriangle soupをOBJ形式で出力する例が示されています。READMEは、10,000面を超える場合も含め約15秒で生成できること、非多"
     },
     {
+      "name": "Tencent Hy4.1 flash",
+      "genre": "other",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "repo": "Tencent-Hunyuan/Hy4.1-flash",
+      "license": "unknown",
+      "stars": 26,
+      "language": "unknown",
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1732,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはTencent Hy Licenseへの言及がありますが、利用条件の本文は提示資料で確認できません。ライセンス条件は不明です。READMEの提示範囲にQuickstart以降の実行手順は含まれていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135960917397610601"
+      ],
+      "fetched_at": "2026-12-24T09:33:51.953902+00:00",
+      "path": "entries/other/tencent-hunyuan-hy4.1-flash.md",
+      "summary": "公式READMEによると、テキストと画像を入力し、テキストを生成するモデルです。コンテキスト長は最大1,048,576トークンと記載されています。モデル構成はMoEで、総パラメータ数はREADME本文冒頭で220B（Engramを含む）と説明されています。"
+    },
+    {
       "name": "USTM-1 — Ultra Small Tsundere Model v1",
       "genre": "other",
       "url": "https://github.com/Mingaycat/USTM-1",
@@ -173925,6 +174159,37 @@
       "fetched_at": "2026-11-24T06:31:01.818380+00:00",
       "path": "entries/other/taruma-scriptflow.md",
       "summary": "Auteur Scriptのプレーンテキスト脚本を編集・可視化・監査・書き出しできる。READMEでは、ライブ編集とソース編集、シーンの読み取り専用グラフ表示、決定的なScript Supervisor診断、ローカルの脚本ライブラリと版履歴、JSON IRの操作を説明している。任意のブラウザ内AIアシスタントも備え、B"
+    },
+    {
+      "name": "Tinyplanet",
+      "genre": "other",
+      "url": "https://github.com/lasseastrup/Tinyplanet",
+      "repo": "lasseastrup/Tinyplanet",
+      "license": "unknown",
+      "language": "TypeScript",
+      "created": "2026-10-15",
+      "updated": "2026-11-23",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 1479,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは取得済みメタデータで不明です。利用・再配布条件は確認できません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 7,
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2135963683561853075"
+      ],
+      "fetched_at": "2026-12-24T09:25:41.929124+00:00",
+      "path": "entries/other/lasseastrup-tinyplanet.md",
+      "summary": "ブラウザー上でシードからスタイライズドな3D惑星を生成し、海面・気温・湿度などを編集できます。地形、バイオーム、海、雲、リング、月、森林や村などの要素を含む惑星を作成でき、パラメーターをURLで共有できます。惑星をGLBまたはJSONとして書き出せます。READMEではGLBに地形、海、設定に応じた小物・雲・リング・月"
     },
     {
       "name": "Unity Focus Texture",
@@ -182286,6 +182551,24 @@
       "path": "articles/2026-11-15-author-muse-ui.md"
     },
     {
+      "name": "Museのトークン消費を内部記録から調べる手順とプロンプト",
+      "genre": "prompt-design",
+      "url": "https://x.com/tetumemo/status/2135888239412347217",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "トークン量や自動作業の内訳、Muse側の仕組みに関する数値・説明は投稿者の環境での報告で、独立した確認はできていない。投稿者自身も対策の効果は翌週に測るとしており、一般化や削減効果は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tetumemo/status/2135985070691500177"
+      ],
+      "fetched_at": "2026-12-24T09:30:55.393848+00:00",
+      "path": "articles/2026-12-24-author-muse.md"
+    },
+    {
       "name": "P-H3-Image Workflows",
       "genre": "prompt-design",
       "url": "https://github.com/sepiablue-ai/p-h3-image-workflows",
@@ -185581,6 +185864,24 @@
       ],
       "fetched_at": "2026-12-23T04:15:06.103386+00:00",
       "path": "articles/2026-12-20-author-large-scale-unified-integration-and-structural-archive-of-solid-state-electrolyt.md"
+    },
+    {
+      "name": "MEM-SQL: Memory-Empowered Text-to-SQL",
+      "genre": "rag",
+      "url": "https://arxiv.org/abs/2611.18338",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度・トークン数・遅延の数値は論文著者によるHARE上の評価報告であり、独立実測ではない。実運用での効果や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123197058027008029"
+      ],
+      "fetched_at": "2026-12-24T09:29:58.375381+00:00",
+      "path": "articles/2026-11-13-author-mem-sql-memory-empowered-text-to-sql.md"
     },
     {
       "type": "model",
@@ -204404,6 +204705,24 @@
       "fetched_at": "2026-12-22T04:13:50Z",
       "path": "models/video-gen/comfy-org-pan2.md",
       "summary": "X投稿者は、PAN 2をComfyUIで利用できるようになったと述べ、画像とテキストによる観測（画像は任意）とテキストで記述した行動から、行動後の状態を動画としてシミュレーションすること、概念推論にLLM、知覚推論に29B MMDiTを使うことを紹介している。IFMのモデルカードも、任意の開始画像とテキスト記述の行動を"
+    },
+    {
+      "name": "PhospheneでMiniMax H3とLTX-2.5をMac上で動かす方法・対応メモリと利用者集計ベンチマーク",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/19/genai-lab-107-phosphene-mac-app-minimax-h3-ltx-2-5-mlx-apple-silicon-m1-m5-from-16gb-h3-draft-standard-16gb-high-18gb-user-median-5s-ltx-m4-16gb-10m40s-m4-max-64gb-3m-h3-licence-excludes-eu-uk-korea-u/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-11-19公開で、参照先のPhosphene READMEは現在更新されています。記事中のバージョン・対応条件・機能は記事公開時点の記述として扱ってください。利用者集計の方法は記事の著者が未確認としており、同じ環境での再現性も確認されていません。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2123185156219613473"
+      ],
+      "fetched_at": "2026-12-24T09:23:24.857268+00:00",
+      "path": "articles/2026-11-19-author-phosphene-minimax-h3-ltx-2.5-mac.md"
     },
     {
       "name": "PhysAnimator: Physics-Guided Generative Cartoon Animation",
