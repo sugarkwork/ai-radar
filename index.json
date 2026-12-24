@@ -1,5 +1,5 @@
 {
-  "count": 7081,
+  "count": 7091,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14208,6 +14208,37 @@
       "fetched_at": "2026-12-22T14:35:26.466427+00:00",
       "path": "entries/3d-motion/hamsterjiang23-reseam-skill.md",
       "summary": "パーツ単位のUV展開、島の配置、テクスチャ再ベイクをアシスタント経由で指示できる。READMEの青いドラゴン例では121島を18島に整理し、対応する翼面の共有により11領域を使用したと作者は説明している。"
+    },
+    {
+      "name": "ComfyUI-JointedDoll",
+      "genre": "3d-motion",
+      "url": "https://github.com/1113800942/ComfyUI-JointedDoll",
+      "repo": "1113800942/ComfyUI-JointedDoll",
+      "license": "AGPL-3.0",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 133526,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・品質・追跡の説明はREADMEの記述に基づき、独立した実機検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2135823506063638637"
+      ],
+      "fetched_at": "2026-12-24T03:46:50.931520+00:00",
+      "path": "entries/3d-motion/1113800942-comfyui-jointeddoll.md",
+      "summary": "動画または画像の人物をボールジョイント人形に置き換えるComfyUIノード群。動画処理では人物の追跡・ポーズ推定から人形映像の生成まで行い、元動画の音声も保持するとREADMEに記載。人物ごとの番号と色をカット後も維持する機能や、背景・人形の外観・表示対象の設定がある。"
     },
     {
       "name": "ComfyUI-PoseDepth",
@@ -88920,6 +88951,37 @@
       "summary": "公式READMEでは、時系列モデルをリアルタイム環境で利用するためのエコシステムとして説明されている。予測の評価・可視化、データ・ビンテージをまたいだモデル実行、予測の組み合わせ、nowcastの水準や改訂をニュース等に分解する機能が挙げられている。"
     },
     {
+      "name": "Grok Trading",
+      "genre": "finance-quant",
+      "url": "https://github.com/iiiichigo0/awesome-grok-trading",
+      "repo": "iiiichigo0/awesome-grok-trading",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは利益や優位性を主張していますが、提示された資料だけでは主張の独立検証、バックテスト結果の具体的な数値・検証条件、実取引での実績を確認できません。取引機能・効果は作者の説明として扱ってください。",
+      "stars": 3,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 3295,
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135825058400748023"
+      ],
+      "fetched_at": "2026-12-24T03:46:11.131939+00:00",
+      "path": "entries/finance-quant/iiiichigo0-awesome-grok-trading.md",
+      "summary": "READMEによると、Grok APIを使う取引ボット6種、4エージェント構成の分析デスク、19個の決定論的リスクルール、24の戦略プレイブック、8種のバックテストを含む。README記載の機能・構成であり、実運用での有効性や収益性は確認されていない。"
+    },
+    {
       "repo": "MojoAI-King/jev-paper-trader",
       "name": "Jev Paper Trader",
       "genre": "finance-quant",
@@ -144216,6 +144278,37 @@
       "summary": "Goからraylibを利用してゲームを開発するためのバインディングです。READMEには、基本ウィンドウを開いて描画するGoコード例、追加例、Android・iOS・Wasmの例への案内があります。"
     },
     {
+      "name": "LinuxCNC",
+      "genre": "other",
+      "url": "https://github.com/LinuxCNC/linuxcnc",
+      "repo": "LinuxCNC/linuxcnc",
+      "license": "GPL-2.0",
+      "stars": 2585,
+      "language": "Python",
+      "created": "2012-03-08",
+      "updated": "2026-12-24",
+      "forks": 1365,
+      "open_issues": 375,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 893059,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHub APIのライセンス表示はGPL-2.0だが、READMEはソフトウェアの大部分がLGPL 3で一部がGPL 2と説明しており、リポジトリ単位の表示とREADMEの説明が異なる。 READMEは機械制御ソフトウェア単独で安全性に依存しないよう明記し、危険区域に人が入る前にモーター等の電源を完全に遮断できる仕組みと、法令・安全基準への適合を求めています。ライセンスはGitHub APIのGPL-2.0表示とREADMEの「大部分はLGPL 3、一部はGPL 2」が一致しないため、構成部分ごとの条件を確認してください。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/everyonebpup/status/2135761279956447303"
+      ],
+      "fetched_at": "2026-12-24T03:37:51.424197+00:00",
+      "path": "entries/other/linuxcnc-linuxcnc.md",
+      "summary": "READMEによると、LinuxCNCはフライス盤、旋盤、3Dプリンター、レーザーカッター、プラズマカッター、ロボットアーム、ヘキサポッドなどを制御できます。"
+    },
+    {
       "name": "Stage.js",
       "genre": "other",
       "url": "https://github.com/piqnt/stage.js",
@@ -145217,6 +145310,37 @@
       "fetched_at": "2026-11-25T12:15:25.682952+00:00",
       "path": "entries/other/daimon3332-address.md",
       "summary": "実在する住所の生成、地域・郵便番号による絞り込み、結果のコピー・エクスポート・お気に入り保存に対応するとREADMEに記載。住所の出典・精度・座標を付与し、Web画面とBearer認証付きJSON APIを提供する。READMEによると、対応地域は27か国・地域。"
+    },
+    {
+      "name": "Universal G-Code Sender",
+      "genre": "other",
+      "url": "https://github.com/winder/Universal-G-Code-Sender",
+      "repo": "winder/Universal-G-Code-Sender",
+      "license": "GPL-3.0",
+      "stars": 2307,
+      "language": "Java",
+      "created": "2012-06-26",
+      "updated": "2026-12-16",
+      "forks": 830,
+      "open_issues": 200,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 42,
+      "size_kb": 164751,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文のAIエージェント連携、応力シミュレーション、5軸CNCツールパス生成について、対象リポジトリのREADMEでは確認できない。READMEが説明するのはGコード送信、対応コントローラー、基本的なエディターやツールパス用デザイナー等。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/everyonebpup/status/2135761279956447303"
+      ],
+      "fetched_at": "2026-12-24T03:37:51.098875+00:00",
+      "path": "entries/other/winder-universal-g-code-sender.md",
+      "summary": "Java製のクロスプラットフォームなGコード送信ソフト。READMEにはGRBL、TinyG、g2core、Smoothiewareとの互換性、基本的なGコードエディター、プラグイン、Gコードツールパス生成用のベクターデザイナーが記載されている。"
     },
     {
       "name": "nvdiffrec",
@@ -151722,6 +151846,37 @@
       "summary": "MAVLink向けの高水準APIを提供するライブラリ群です。READMEでは、同期・非同期API、Linux・macOS・Windows・iOS・Androidへの対応、C++コアとC・Python・Kotlinバインディングを説明しています。Pythonには同期APIとasyncio APIがあります。"
     },
     {
+      "name": "Grid.Space Applications (Kiri:Moto / Mesh:Tool)",
+      "genre": "other",
+      "url": "https://github.com/GridSpace/grid-apps",
+      "repo": "GridSpace/grid-apps",
+      "license": "MIT",
+      "stars": 965,
+      "language": "JavaScript",
+      "created": "2017-04-18",
+      "updated": "2026-12-23",
+      "forks": 239,
+      "open_issues": 150,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 68999,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/everyonebpup/status/2135761279956447303"
+      ],
+      "fetched_at": "2026-12-24T03:34:35.948828+00:00",
+      "path": "entries/other/gridspace-grid-apps.md",
+      "summary": "READMEでは、Kiri:Motoを3Dプリンター、CNCミル、レーザーカッター向けのブラウザベースのスライサー、Mesh:Toolをブラウザベースのメッシュ修復・編集ツールと説明している。Kiri:MotoのスライスおよびG-code生成機能を非同期実行するJavaScript APIと、iframe内のKiri:"
+    },
+    {
       "name": "Gately",
       "genre": "other",
       "url": "https://github.com/wangwanjie/gately",
@@ -154683,6 +154838,37 @@
       "fetched_at": "2026-12-22T06:05:03.074161+00:00",
       "path": "entries/other/opennookorg-betterwispr.md",
       "summary": "公式READMEによると、macOS上でショートカットを押しながら話し、離すと入力中のアプリに文字を貼り付ける音声入力ツール。Whisper、NVIDIA Parakeet、Cohere Transcribe、Apple speechに対応すると記載されている。口述した英語文をClaude Code、Codex、API"
+    },
+    {
+      "name": "OpenCAMLib",
+      "genre": "other",
+      "url": "https://github.com/aewallin/opencamlib",
+      "repo": "aewallin/opencamlib",
+      "license": "LGPL-2.1",
+      "stars": 570,
+      "language": "C++",
+      "created": "2011-07-14",
+      "updated": "2026-10-17",
+      "forks": 181,
+      "open_issues": 23,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 12730,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文はこのリポジトリを「12 GitHub repos」からなるAI機械設計ワークフローの一部として紹介していますが、添付READMEで確認できるのはOpenCAMLibのツールパス生成機能です。Claudeとの連携、5軸加工、応力シミュレーション、G-code出力の対応はREADMEから確認できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/everyonebpup/status/2135761279956447303"
+      ],
+      "fetched_at": "2026-12-24T03:35:09.954582+00:00",
+      "path": "entries/other/aewallin-opencamlib.md",
+      "summary": "CNCミルや旋盤向けの3Dツールパス生成ライブラリです。READMEでは、指定した(x,y)位置からカッターをモデルに接触するまで下げるDrop-cutterと、一定のz高さでモデル形状に沿ってxy平面上を進むWaterlineツールパスを作るPush-cutterを説明しています。対応カッターとして円筒、ボール、ブル"
     },
     {
       "name": "chrome-capture",
@@ -157722,6 +157908,37 @@
       "fetched_at": "2026-12-07T06:45:06.089608+00:00",
       "path": "entries/other/tsora1603-pixora-icons.md",
       "summary": "Linuxデスクトップ向けのピクセル風アイコンテーマです。Pixoraは固定色、Pixora Darkは同じアートワークにダークテーマ向けフォールバックを使います。Pixora Accentはフォルダーの本体部分をKDEのアクセントカラーに合わせ、グリフは形状と細部を保ちながらその色の暗い色合いで表示するとREADME"
+    },
+    {
+      "name": "CalculiX",
+      "genre": "other",
+      "url": "https://github.com/Dhondtguido/CalculiX",
+      "repo": "Dhondtguido/CalculiX",
+      "license": "GPL-2.0",
+      "stars": 276,
+      "language": "Fortran",
+      "created": "2022-09-12",
+      "updated": "2026-12-22",
+      "forks": 101,
+      "open_issues": 236,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 57,
+      "size_kb": 30951,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEには導入・実行手順、対応OS、依存関係の記載がないため不明。投稿にある応力シミュレーションでの利用例は、このREADMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/everyonebpup/status/2135761279956447303"
+      ],
+      "fetched_at": "2026-12-24T03:35:31.876205+00:00",
+      "path": "entries/other/dhondtguido-calculix.md",
+      "summary": "公式READMEはCalculiXを「A Free Software Three-Dimensional Structural Finite Element Program」と説明している。構造有限要素解析用のソフトウェアである。"
     },
     {
       "name": "Signls",
@@ -171010,6 +171227,37 @@
       "fetched_at": "2026-12-15T10:43:34.393510+00:00",
       "path": "entries/prompt-design/dodaios-ste80-humanizer.md",
       "summary": "公式READMEによると、Wikipediaの「Signs of AI writing」にある26の特徴を取り除く処理と、文をASD-STE100の「80%」相当に組み直す処理を組み合わせ、文章を読みやすく整える。既定のHumanize、Light、Strict STEのモードがある。READMEは、AI検出器を回避す"
+    },
+    {
+      "name": "Spaceship IDE",
+      "genre": "prompt-design",
+      "url": "https://github.com/chuanqisun/spaceship",
+      "repo": "chuanqisun/spaceship",
+      "license": "MIT",
+      "stars": 1329,
+      "language": "HTML",
+      "created": "2026-11-16",
+      "updated": "2026-12-13",
+      "forks": 156,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 30475,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライブ実行ではCerebrasとGeminiのAPIキーを使い、キーはブラウザーのlocal storageに保存されるとREADMEに記載。作者は自己責任で試すよう注意している。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2123024880656343280"
+      ],
+      "fetched_at": "2026-12-24T03:45:43.534035+00:00",
+      "path": "entries/prompt-design/chuanqisun-spaceship.md",
+      "summary": "LLMの注目箇所を可視化して利用者の注意を誘導する「Focus monitor」、特定フレーズへの注意を促して後続の挙動に影響させる「Attention lock」、タスクをベクトルに分解・調整して再構成する「Future Vector Steering」、スクラブ操作で生成の別展開を探る「Realtime re-ge"
     },
     {
       "name": "Prompt Engineering and Agentic Software Development",
@@ -191003,6 +191251,37 @@
       "summary": "ComfyUI上でMiniMax H3を使った長尺・複数ショット動画を生成するカスタムノードです。READMEでは、続きのショットを連続したタイムラインで描画するCCW、完成動画の一部を再描画する機能、参照動画の動きを使うモーションコピー、実動画内の人物を置き換える機能を紹介しています。これらの効果は配布者の説明です。"
     },
     {
+      "name": "WorldFlow",
+      "genre": "video-gen",
+      "url": "https://github.com/KlingAIResearch/WorldFlow",
+      "repo": "KlingAIResearch/WorldFlow",
+      "license": "Apache-2.0",
+      "stars": 37,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 13466,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると実行にはBF16対応CUDA GPUが必要で、テキスト動画生成ではWorldFlow重みに加えてLTX-2.3とGemma 3 12Bのモデルファイルが必要です。Gemmaの利用にはモデルページでのライセンス同意と、読み取り権限付きHugging Faceトークンでのログインが必要と記載されています。モデルのライセンス条件や実際の実行結果はこのREADMEだけでは確認していません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2135784247613108698"
+      ],
+      "fetched_at": "2026-12-24T03:49:28.376676+00:00",
+      "path": "entries/video-gen/klingairesearch-worldflow.md",
+      "summary": "READMEはWorldFlowを、シーンで「何が起きるか」を描画前にモデル化し、その後に見た目を生成するテキスト動画生成システムと説明しています。Stage 1のState GeneratorがテキストからV-JEPA 2.1表現のトークン列を生成し、Stage 2のVisual Rendererが状態と同じプロンプ"
+    },
+    {
       "name": "StereoGraft",
       "genre": "video-gen",
       "url": "https://github.com/IsraelBenDavid/StereoGraft",
@@ -192372,6 +192651,37 @@
       "fetched_at": "2026-12-23T20:17:30.792849+00:00",
       "path": "entries/video-gen/dheeai-comfyui-h3-crispvae.md",
       "summary": "MiniMax-H3の動画潜在表現をデコードするComfyUIノード。INT8またはBF16の重みを選択し、標準VAE Decodeまたは専用CrispVAE Decodeへ接続して使う。動画と音声のネストされた潜在表現では動画部分をデコードし、T=1の静止画にも対応するとREADMEに記載。エンコードと音声には標準V"
+    },
+    {
+      "name": "EverWorld-Omni",
+      "genre": "video-gen",
+      "url": "https://github.com/everworld-games/EverWorld-Omni",
+      "repo": "everworld-games/EverWorld-Omni",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能・ベンチマーク結果は作者の報告で、独立検証は確認できていない。重みの取得にはライセンスへの同意が必要と記載されているが、そのライセンス条件の詳細はこのREADME抜粋から確認できない。",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 76739,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 36,
+      "commits_90d": 36,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2135861256070267161"
+      ],
+      "fetched_at": "2026-12-24T03:43:10.056437+00:00",
+      "path": "entries/video-gen/everworld-games-everworld-omni.md",
+      "summary": "READMEによると、33Bの単一モデルでテキスト、最初のフレーム、最初と最後のフレーム、複数の参照素材を入力し、映像と音声を生成する。作者は24 fpsの映像と32 kHzステレオ音声を一度の処理で出力すると説明している。"
     },
     {
       "name": "Helicon（Crisálida Studio）",
