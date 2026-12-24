@@ -1,5 +1,5 @@
 {
-  "count": 7589,
+  "count": 7595,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -51895,6 +51895,42 @@
       "path": "articles/2024-02-22-author-porphyre-ex-g-te-d-hom-re-dition-traduction-et-commentaire-des-quaestiones-homer.md"
     },
     {
+      "name": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+      "genre": "article",
+      "url": "https://zju3dv.github.io/PoseSpecGS/",
+      "published": "2026-12-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較値は著者らが掲載したベンチマーク結果であり、独立実測ではない。コードは公式ページで「Coming soon」とされており、実用・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133759163406877163"
+      ],
+      "fetched_at": "2026-12-24T12:55:25.566466+00:00",
+      "path": "articles/2026-12-01-author-posespecgs-pose-aligned-multimodal-gaussian-splatting-with-spectrum-response-ren.md"
+    },
+    {
+      "name": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.22300",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実装コードはプロジェクトページで「coming soon」とされており、再現性や実用時の動作は未確認。PSNR等の結果は論文著者による評価報告で、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133759163406877163"
+      ],
+      "fetched_at": "2026-12-24T12:55:35.141702+00:00",
+      "path": "articles/2026-12-14-author-posespecgs-pose-aligned-multimodal-gaussian-splatting-with-spectrum-response-ren.md"
+    },
+    {
       "name": "Post-mortem: Unauthorized Cline CLI npm publish on February 17, 2026",
       "genre": "article",
       "url": "https://cline.bot/blog/post-mortem-unauthorized-cline-cli-npm",
@@ -87853,6 +87889,37 @@
       "summary": "37個のアプリ再構築タスクを使い、コーディングエージェントのGUIアプリ再構築能力を評価する。エージェントは実行中の参照アプリを調べ、ソースコードや機能一覧を見ずに実装する。評価は画面上の動作に加えて、API、CLI、ファイル、永続状態などを含む利用シナリオで行う。"
     },
     {
+      "name": "WebArena-Pro",
+      "genre": "eval",
+      "url": "https://github.com/McGill-NLP/webarena-pro",
+      "repo": "McGill-NLP/webarena-pro",
+      "license": "MIT",
+      "stars": 19,
+      "language": "PHP",
+      "created": "2026-11-11",
+      "updated": "2026-12-11",
+      "forks": 1,
+      "open_issues": 4,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 163475,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある6カテゴリ、タスク実行ごとの初期状態へのリセット、途中要件の評価、およびCodexとClaude Codeの62.3という結果は、添付READMEでは確認できない。READMEが明記する評価方式はtiered DAG evaluation。これらの投稿上の詳細は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123242359085248962"
+      ],
+      "fetched_at": "2026-12-24T13:00:37.663219+00:00",
+      "path": "entries/eval/mcgill-nlp-webarena-pro.md",
+      "summary": "ブラウザーエージェントを評価する自己ホスト型ベンチマーク。公式READMEによると、20のWebサイトにまたがる400タスク（dev 100件、test 300件）を含み、マルチモーダル操作とtiered DAG評価に対応する。BrowserGym/AgentLab、Harbor、またはブラウザー・メディア用MCPサー"
+    },
+    {
       "type": "repo",
       "name": "kodasdream/gamefeel-benchmark",
       "genre": "eval",
@@ -110045,6 +110112,37 @@
       "fetched_at": "2026-12-15T19:27:54.003070+00:00",
       "path": "entries/link-service/jelosus2-bd2-l2d-viewer.md",
       "summary": "Brown Dust 2のキャラクターアニメーションをブラウザーで確認するウェブサイト。投稿者はLive2DとSpineへの対応を説明している。"
+    },
+    {
+      "name": "不想看片",
+      "genre": "link-service",
+      "url": "https://github.com/kanpianer/bxkp.org",
+      "repo": "kanpianer/bxkp.org",
+      "license": "unknown",
+      "stars": 604,
+      "language": "HTML",
+      "created": "2026-01-15",
+      "updated": "2026-12-23",
+      "forks": 48,
+      "open_issues": 2,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 61,
+      "size_kb": 6842,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは視聴先の適法性、各サイトの安全性・稼働状況、紹介された画質や広告の実態を裏付けていない。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123206117128048882"
+      ],
+      "fetched_at": "2026-12-24T13:02:20.545845+00:00",
+      "path": "entries/link-service/kanpianer-bxkp.org.md",
+      "summary": "映画・ドラマ等の視聴先を探すためのサイト集。READMEは、画質を基準に掲載先を選ぶとしている。"
     },
     {
       "name": "awesome-free-ai",
@@ -138684,6 +138782,37 @@
       "fetched_at": "2026-12-19T02:21:29.208317+00:00",
       "path": "entries/other/audacity-audacity.md",
       "summary": "公式READMEによると、Audacityはマルチトラック音声の編集・録音ソフト。Windows、macOS、GNU/Linuxなどに対応する。投稿者はAIエージェント向け音楽制作ツール群の一つとして挙げているが、READMEはAIエージェント連携を説明していない。"
+    },
+    {
+      "name": "Open source games",
+      "genre": "other",
+      "url": "https://github.com/bobeff/open-source-games",
+      "repo": "bobeff/open-source-games",
+      "license": "CC0-1.0",
+      "stars": 19177,
+      "language": "Python",
+      "created": "2021-09-15",
+      "updated": "2026-02-25",
+      "forks": 1943,
+      "open_issues": 77,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 94,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xGky/status/2123242357256814674"
+      ],
+      "fetched_at": "2026-12-24T12:59:52.760802+00:00",
+      "path": "entries/other/bobeff-open-source-games.md",
+      "summary": "オープンソースのビデオゲームと、商用ゲームをオープンソースで再実装したプロジェクトをジャンル別に一覧できる。READMEにはアクション、アドベンチャー、街づくり、FPS、レース、リアルタイム戦略、RPGなど17分類があり、各項目から公式サイトやソースリポジトリへ進める。"
     },
     {
       "repo": "Usagi-org/ai-goofish-monitor",
@@ -175837,6 +175966,37 @@
       "fetched_at": "2026-12-22T12:12:10.804753+00:00",
       "path": "entries/other/no-claude-guard.md",
       "summary": "READMEでは、npx no-anthropic CLI、POSIX shellスクリプト、Webジェネレーター、GitHub Actionを使い、リポジトリ等にClaude Code向け設定やクローラー向け設定を加える方法を紹介しています。例として、npx no-anthropic on --mode soft、n"
+    },
+    {
+      "name": "100DaysOfCode",
+      "genre": "other",
+      "url": "https://github.com/DhanushNehru/100DaysOfCode",
+      "repo": "DhanushNehru/100DaysOfCode",
+      "license": "unknown",
+      "stars": 15,
+      "language": "JavaScript",
+      "created": "2020-08-30",
+      "updated": "2025-09-29",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 502,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上のライセンスはunknownで、READMEにもライセンス条件の記載がない。投稿者は全プロジェクトがオープンソースと述べているが、利用・再配布条件は確認できない。READMEには各プロジェクトの全手順や実行条件が揃っているとは限らない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Dhanush_Nehru/status/2123242863161118923"
+      ],
+      "fetched_at": "2026-12-24T13:00:39.048602+00:00",
+      "path": "entries/other/dhanushnehru-100daysofcode.md",
+      "summary": "READMEによると、Denoでページ更新ごとにランダムな活動を生成する例、chessboard.jsを使った静的チェス盤、Pythonのサイコロ、画像・動画の顔検出、pyttsx3を使ったテキスト音声合成、Chrome拡張などを収録。"
     },
     {
       "name": "FossFLOW",
