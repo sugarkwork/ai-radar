@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 7104 件 — リポジトリ 4775, リンク集 202, 記事 1638, モデル 472, プロンプト 17 / ⚑ 要確認 6076 件
+収録 7125 件 — リポジトリ 4787, リンク集 203, 記事 1646, モデル 472, プロンプト 17 / ⚑ 要確認 6095 件
 
-## リポジトリ（4775）
+## リポジトリ（4787）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1435）
+### その他（1438）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1157,6 +1157,7 @@
 | [AI 科研入门指南](entries/other/takamatsu-hikaru-ai-research-guide.md) ⚑ | 269 | 15 | 月次 | 0 | 2026-11-01 | 2026-12-20 | 2026-12-24 | unknown |
 | [Hyra Results](entries/other/tencent-hunyuan-hyra-results.md) ⚑ | 268 | 17 | 毎日 | 22 | 2026-11-14 | 2026-11-27 | 2026-12-24 | unknown |
 | [RealWorldMC](entries/other/teddy563-realworldmc.md) ⚑ | 266 | 12 | 月次 | 0 | 2026-10-27 | 2026-12-06 | 2026-12-24 | Apache-2.0 |
+| [GeoMeshy](entries/other/lucasluchetta-geomeshy.md) ⚑ | 265 | 33 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-24 | MIT |
 | [Mars Editor（火星编辑器）](entries/other/whyubel1eve-mars-editor-web.md) ⚑ | 263 | 48 | 停滞 | 0 | 2026-09-10 | 2026-12-19 | 2026-12-24 | unknown |
 | [Pixelium Design](entries/other/shika-works-pixelium-design.md) ⚑ | 262 | 14 | 週次 | 4 | 2026-11-30 | 2026-12-21 | 2026-12-24 | MIT |
 | [UiUi](entries/other/ktiays-uiui.md) ⚑ | 260 | 13 | 月次 | 2 | 2026-12-22 | 2026-12-22 | 2026-12-24 | MIT |
@@ -1361,6 +1362,7 @@
 | [no-claude/guard (no-anthropic)](entries/other/no-claude-guard.md) | 16 | 0 | 週次 | 9 | 2026-12-20 | 2026-12-22 | 2026-12-24 | MIT |
 | [FossFLOW](entries/other/grujowmi-fossflow.md) ⚑ | 15 | 3 | 停滞 | 0 | 2026-05-22 | 2026-11-16 | 2026-12-24 | MIT |
 | [LatentFlow](entries/other/alisson-anjos-latentflow.md) ⚑ | 15 | 2 | 毎日 | 100+ | 2026-12-20 | 2026-12-21 | 2026-12-24 | MIT |
+| [PixilUI Icons](entries/other/pixilui-pixilui-icons.md) ⚑ | 15 | 0 | 月次 | 3 | 2026-12-24 | 2026-12-24 | 2026-12-24 | MIT |
 | [PlayBridge](entries/other/ramalhoboss-playbridge.md) ⚑ | 15 | 1 | 週次 | 17 | 2026-11-06 | 2026-11-11 | 2026-12-24 | GPL-3.0 |
 | [Tree-Ising](entries/other/thequantumgoat-tree-ising.md) ⚑ | 15 | 1 | 月次 | 3 | 2026-11-11 | 2026-12-05 | 2026-12-24 | unknown |
 | [Game Workshop（游戏工坊）](entries/other/95276657ccc-game-workshop.md) ⚑ | 14 | 4 | 月次 | 2 | 2026-12-13 | 2026-12-22 | 2026-12-24 | MIT |
@@ -1416,6 +1418,7 @@
 | [RYŪMON · 竜門](entries/other/florencvv-ryumon.md) ⚑ | 2 | 0 | 月次 | 2 | 2026-11-05 | 2026-11-24 | 2026-12-24 | MIT |
 | [SoMarkDown Viewer](entries/other/somarkai-somarkdownviewer.md) ⚑ | 2 | 0 | 停滞 | 0 | 2026-09-09 | 2026-11-19 | 2026-12-24 | MIT |
 | [环球寻物](entries/other/aehyok-tripo.md) ⚑ | 2 | 0 | 週次 | 15 | 2026-11-05 | 2026-12-01 | 2026-12-24 | unknown |
+| [ARTEX Guard](entries/other/andymunro-gif-artex-guard.md) ⚑ | 1 | 0 | 週次 | 6 | 2026-12-21 | 2026-12-24 | 2026-12-24 | MIT |
 | [Centurion](entries/other/robertodure-centurion.md) ⚑ | 1 | 0 | 週次 | 12 | 2026-11-25 | 2026-11-25 | 2026-12-24 | unknown |
 | [CoreHostCP](entries/other/dt2bapps-corehostcp.md) ⚑ | 1 | 0 | 月次 | 1 | 2026-12-07 | 2026-12-23 | 2026-12-24 | unknown |
 | [Directed Workbench](entries/other/directed-games-workbench.md) ⚑ | 1 | 1 | 毎日 | 100+ | 2026-12-20 | 2026-12-21 | 2026-12-24 | GPL-3.0 |
@@ -1448,7 +1451,7 @@
 | [meow](entries/other/sachinyadavaug20-meow.md) ⚑ | 0 | 0 | 毎日 | 92 | 2026-12-19 | 2026-12-20 | 2026-12-24 | MIT |
 | [no-claude-middleware](entries/other/learnmore-smart-no-claude-middleware.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-24 | unknown |
 
-### コーディングエージェント（667）
+### コーディングエージェント（670）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1760,6 +1763,7 @@
 | [PiG](entries/coding-agent/pi-in-go-pig.md) ⚑ | 986 | 87 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-24 | MIT |
 | [Antigravity Panel](entries/coding-agent/n2ns-antigravity-panel.md) ⚑ | 983 | 49 | 毎日 | 20 | 2026-12-09 | 2026-12-18 | 2026-12-24 | Apache-2.0 |
 | [antialgorithm](entries/coding-agent/mankidev-antialgorithm.md) ⚑ | 975 | 62 | 毎日 | 84 | 2026-11-26 | 2026-11-29 | 2026-12-24 | MIT |
+| [MiniSkydive](entries/coding-agent/mig-nju-miniskydive.md) ⚑ | 973 | 108 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [AgentPhone for Claude Code](entries/coding-agent/agentphone-ai-skills.md) ⚑ | 969 | 66 | 停滞 | 0 | 2026-11-13 | 2026-12-21 | 2026-12-24 | unknown |
 | [公文 Skills · dyz-gongwen-skills](entries/coding-agent/duyunzhoudyz-dyz-gongwen-skills.md) ⚑ | 964 | 43 | 毎日 | 26 | 2026-11-22 | 2026-11-23 | 2026-12-24 | unknown |
 | [Hermes HUD](entries/coding-agent/joeynyc-hermes-hud.md) | 961 | 69 | 月次 | 0 | 2026-11-19 | 2026-12-22 | 2026-12-24 | MIT |
@@ -2086,6 +2090,7 @@
 | [claude-html-animation-skill](entries/coding-agent/drewharvey-claude-html-animation-skill.md) ⚑ | 5 | 1 | 月次 | 0 | 2026-10-21 | 2026-12-12 | 2026-12-24 | MIT |
 | [opencode-context-panel](entries/coding-agent/tazmen3-opencode-context-panel.md) ⚑ | 5 | 0 | 月次 | 2 | 2026-12-22 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [Jev Browser Skill](entries/coding-agent/zurfyx-jev-browser-skill.md) | 4 | 2 | 月次 | 1 | 2026-12-19 | 2026-12-20 | 2026-12-24 | MIT |
+| [Usage Harbor](entries/coding-agent/arittra-bag-usageharbor.md) ⚑ | 4 | 0 | 毎日 | 100+ | 2026-12-23 | 2026-12-24 | 2026-12-24 | MIT |
 | [ny-pi](entries/coding-agent/marcioazam-ny-pi.md) ⚑ | 4 | 1 | 月次 | 0 | 2026-11-22 | 2026-12-23 | 2026-12-24 | MIT |
 | [BRAIN](entries/coding-agent/vinipx-brain.md) ⚑ | 3 | 1 | 停滞 | 0 | 2026-03-31 | 2026-11-26 | 2026-12-24 | MIT |
 | [Claude Code SaaS Studio](entries/coding-agent/evgenii-studitskikh-claude-code-saas-studio.md) | 3 | 1 | 停滞 | 0 | 2026-06-11 | 2026-12-22 | 2026-12-24 | MIT |
@@ -2105,6 +2110,7 @@
 | [Berth](entries/coding-agent/maxzyma-berth.md) ⚑ | 1 | 0 | 毎日 | 100+ | 2026-11-19 | 2026-11-23 | 2026-12-24 | MIT |
 | [Builder](entries/coding-agent/j-reed700-builder.md) | 1 | 0 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-24 | MIT |
 | [CSM Local](entries/coding-agent/novasplace-csm-local.md) ⚑ | 1 | 0 | 週次 | 16 | 2026-12-13 | 2026-12-22 | 2026-12-24 | MIT |
+| [Glide](entries/coding-agent/siddhant-kashyap-heimdall.md) ⚑ | 1 | 0 | 毎日 | 45 | 2026-12-22 | 2026-12-24 | 2026-12-24 | MIT |
 | [Taaruu](entries/coding-agent/nosleepman1-taaruu.md) | 1 | 0 | 毎日 | 25 | 2026-12-20 | 2026-12-21 | 2026-12-24 | MIT |
 | [model-effort-router](entries/coding-agent/cmdaltctr-model-effort-router.md) ⚑ | 1 | 0 | 週次 | 15 | 2026-11-18 | 2026-11-25 | 2026-12-24 | MIT |
 | [pi-clipboard](entries/coding-agent/ziotino-pi-clipboard.md) ⚑ | 1 | 0 | 毎日 | 41 | 2026-12-18 | 2026-12-22 | 2026-12-24 | MIT |
@@ -2626,7 +2632,7 @@
 | [VRM Motion Engine](entries/3d-motion/takago-vrm-motion-engine.md) ⚑ | 0 | 0 | 毎日 | 44 | 2026-12-20 | 2026-12-23 | 2026-12-24 | MIT |
 | [realtime-3d-reconstruction](entries/3d-motion/amitkuma-1234-realtime-3d-reconstruction.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-12-17 | 2026-12-23 | 2026-12-24 | MIT |
 
-### エージェント基盤・スキル集（481）
+### エージェント基盤・スキル集（482）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3047,6 +3053,7 @@
 | [Glide](entries/agent-framework/wrong-nebula-glide.md) ⚑ | 75 | 7 | 週次 | 8 | 2026-12-21 | 2026-12-21 | 2026-12-24 | MIT |
 | [multiBot](entries/agent-framework/simo255-multibot.md) ⚑ | 73 | 17 | 停滞 | 0 | 2026-09-02 | 2026-12-19 | 2026-12-24 | MIT |
 | [foreman](entries/agent-framework/archive228-foreman.md) ⚑ | 72 | 17 | 停滞 | 0 | 2026-09-01 | 2026-12-19 | 2026-12-24 | MIT |
+| [GenesysBrain](entries/agent-framework/genesysbrainlld-brain_core.md) ⚑ | 71 | 0 | 週次 | 7 | 2026-12-23 | 2026-12-24 | 2026-12-24 | unknown |
 | [Grok Bot Profiles](entries/agent-framework/haegong-grok-bot-profiles.md) ⚑ | 71 | 16 | 停滞 | 0 | 2026-08-27 | 2026-12-19 | 2026-12-24 | CC-BY-4.0 |
 | [Grok Bot Architecture](entries/agent-framework/tiagovilasboas-grok-bot-architecture.md) ⚑ | 69 | 19 | 月次 | 0 | 2026-11-10 | 2026-12-19 | 2026-12-24 | MIT |
 | [muse-skill-manager](entries/agent-framework/zhenbai123-muse-skill-manager.md) | 69 | 9 | 週次 | 10 | 2026-12-15 | 2026-12-21 | 2026-12-24 | MIT |
@@ -3454,7 +3461,7 @@
 | [pi-video — NoTensorStrata fork](entries/video-gen/fgroo-pi-video.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-19 | 2026-12-21 | 2026-12-24 | MIT |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-24 | unknown |
 
-### モデル推論・配信（243）
+### モデル推論・配信（245）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3640,6 +3647,7 @@
 | [ttf-home](entries/model-serving/oguzeldereli-ttf-home.md) ⚑ | 30 | 4 | 毎日 | 100+ | 2026-11-20 | 2026-11-23 | 2026-12-24 | unknown |
 | [D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding](entries/model-serving/fudan-generative-vision-d3d.md) ⚑ | 29 | 2 | 毎日 | 20 | 2026-11-08 | 2026-11-23 | 2026-12-24 | MIT |
 | [FLACT](entries/model-serving/fashffffffff-flact.md) ⚑ | 28 | 2 | 週次 | 6 | 2026-12-16 | 2026-12-17 | 2026-12-24 | MIT |
+| [Local AI field notes](entries/model-serving/pratikgx-local-ai-field-notes.md) ⚑ | 27 | 1 | 毎日 | 39 | 2026-12-23 | 2026-12-24 | 2026-12-24 | unknown |
 | [Pusula](entries/model-serving/ferhat-yasinoglu-pusula.md) ⚑ | 27 | 0 | 毎日 | 70 | 2026-12-21 | 2026-12-22 | 2026-12-24 | MIT |
 | [Shifter](entries/model-serving/yufenghuang-shifter.md) ⚑ | 27 | 3 | 月次 | 2 | 2026-11-28 | 2026-11-30 | 2026-12-24 | Apache-2.0 |
 | [Volta Max uPLIft: DeepSeek-V4.1-Flash-1017 on 8×V100-SXM2](entries/model-serving/proprietarylegal-volta-max-uplift-fp4-deepseek-v4.1-flash-1017-nvfp4-8xv100-sxm2.md) ⚑ | 27 | 0 | 月次 | 3 | 2026-11-19 | 2026-12-13 | 2026-12-24 | Apache-2.0 |
@@ -3688,6 +3696,7 @@
 | [automoe](entries/model-serving/grumd-automoe.md) ⚑ | 3 | 1 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-24 | unknown |
 | [dr-triton](entries/model-serving/grawnchtoader-dr-triton.md) ⚑ | 3 | 0 | 週次 | 8 | 2026-11-14 | 2026-11-23 | 2026-12-24 | unknown |
 | [octoling](entries/model-serving/mikan-919-octoling.md) ⚑ | 3 | 0 | 毎日 | 55 | 2026-11-24 | 2026-11-25 | 2026-12-24 | MIT |
+| [ummInfer](entries/model-serving/thinkseek-umminfer.md) ⚑ | 3 | 0 | 毎日 | 100+ | 2026-12-23 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [Mistral5-NemoChonk-Preview](entries/model-serving/shisa-ai-mistral5-nemochonk-preview.md) ⚑ | 2 | 0 | 毎日 | 22 | 2026-12-20 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
 | [routeLLM](entries/model-serving/ampersandru-routellm.md) | 2 | 0 | 毎日 | 25 | 2026-12-23 | 2026-12-23 | 2026-12-24 | MIT |
 | [sculptattention-executorch](entries/model-serving/fsn007fsn007-sculptattention-executorch.md) ⚑ | 2 | 1 | 週次 | 6 | 2026-12-19 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
@@ -4274,7 +4283,7 @@
 | [pixelbanana skills](entries/image-gen/moulru-pixelbanana-skills.md) | 0 | 0 | 週次 | 6 | 2026-12-14 | 2026-12-20 | 2026-12-24 | MIT |
 | [snapgrid](entries/image-gen/raktikoo-snapgrid.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-23 | 2026-12-23 | 2026-12-24 | MIT |
 
-### 音声・TTS（134）
+### 音声・TTS（135）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4380,6 +4389,7 @@
 | [chibi-tts](entries/tts-audio/simulacra-inc-chibi-tts.md) ⚑ | 133 | 4 | 週次 | 16 | 2026-12-20 | 2026-12-20 | 2026-12-24 | Apache-2.0 |
 | [Chotu-TTS](entries/tts-audio/zhu-j-faceonlive-chotu-tts.md) ⚑ | 116 | 3 | 月次 | 2 | 2026-12-20 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
 | [irodori-cpu](entries/tts-audio/nyosegawa-irodori-cpu.md) ⚑ | 110 | 8 | 毎日 | 30 | 2026-12-13 | 2026-12-13 | 2026-12-24 | Apache-2.0 |
+| [Pokka](entries/tts-audio/bgub-pokka.md) ⚑ | 98 | 10 | 毎日 | 37 | 2026-12-23 | 2026-12-24 | 2026-12-24 | unknown |
 | [Persian ASR: Nemotron streaming, fine-tuned for Persian (Farsi)](entries/tts-audio/mallahyari-nemotron-asr-streaming-farsi.md) ⚑ | 96 | 9 | 月次 | 0 | 2026-10-03 | 2026-11-18 | 2026-12-24 | Apache-2.0 |
 | [HachiMic（哈基麦）](entries/tts-audio/hajimi0721owo-hachimic.md) ⚑ | 89 | 2 | 週次 | 11 | 2026-12-21 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
 | [WaveGen](entries/tts-audio/sh-lee-prml-wavegen.md) ⚑ | 86 | 4 | 毎日 | 29 | 2026-11-12 | 2026-12-04 | 2026-12-24 | unknown |
@@ -4413,7 +4423,7 @@
 | [ComfyUI MultiTrack Audio](entries/tts-audio/supermind-poster-comfyui-multitrackaudio.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-22 | 2026-11-23 | 2026-12-24 | MIT |
 | [VST3-TSE-CPU](entries/tts-audio/agczsz-vst3-tse-cpu.md) ⚑ | 0 | 0 | 週次 | 7 | 2026-12-23 | 2026-12-23 | 2026-12-24 | MIT |
 
-### プロンプト（デザイン/UI）（98）
+### プロンプト（デザイン/UI）（99）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4508,6 +4518,7 @@
 | [Awesome GPT-6.3 Astra Prompts](entries/prompt-design/beatapi-awesome-gpt-6-3-astra-prompts.md) ⚑ | 27 | 4 | 月次 | 3 | 2026-12-13 | 2026-12-22 | 2026-12-24 | unknown |
 | [Grok Bot Teams](entries/prompt-design/ellelion-botteams.md) ⚑ | 26 | 6 | 月次 | 0 | 2026-09-08 | 2026-11-10 | 2026-12-24 | MIT |
 | [Awesome Astra Video Prompts](entries/prompt-design/luxrealgrowth-awesome-astra-video-prompts.md) ⚑ | 23 | 2 | 停滞 | 0 | 2026-09-10 | 2026-12-22 | 2026-12-24 | unknown |
+| [douyin-ai-ecommerce-skill](entries/prompt-design/allenzhan0707-douyin-ai-ecommerce-skill.md) ⚑ | 16 | 6 | 月次 | 3 | 2026-12-22 | 2026-12-24 | 2026-12-24 | MIT |
 | [pi-promptimize](entries/prompt-design/dimitritholen-pi-promptimize.md) ⚑ | 14 | 2 | 月次 | 1 | 2026-12-01 | 2026-12-23 | 2026-12-24 | MIT |
 | [GUntilB/Anima-Prompt-Generator](entries/prompt-design/guntilb-anima-prompt-generator.md) ⚑ | 13 | 1 | 月次 | 3 | 2026-11-08 | 2026-11-09 | 2026-12-24 | GPL-3.0 |
 | [BotKits](entries/prompt-design/botkitsdev-botkits.md) ⚑ | 11 | 3 | 毎日 | 68 | 2026-11-29 | 2026-12-01 | 2026-12-24 | MIT |
@@ -4602,6 +4613,88 @@
 | [SSE Conductivity Dataset & Pipeline](entries/rag/iwakirito-sse-conductivity-pipeline.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-09 | 2026-12-23 | 2026-12-24 | MIT |
 | [Second Brain Kit](entries/rag/flamingpanda101-second-brain-kit.md) | 0 | 2 | 停滞 | 0 | 2026-10-26 | 2026-11-26 | 2026-12-24 | MIT |
 
+### 評価・ベンチマーク（77）
+
+| 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
+|---|---:|---:|---|---:|---|---|---|---|
+| [Langfuse](entries/eval/langfuse-langfuse.md) ⚑ | 37,758 | 4,303 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-24 | unknown |
+| [CLIP](entries/eval/openai-clip.md) ⚑ | 34,733 | 4,069 | 停滞 | 0 | 2026-03-25 | 2026-12-16 | 2026-12-24 | MIT |
+| [Lighthouse](entries/eval/googlechrome-lighthouse.md) | 31,338 | 9,816 | 毎日 | 84 | 2026-12-08 | 2026-12-08 | 2026-12-24 | Apache-2.0 |
+| [promptfoo](entries/eval/promptfoo-promptfoo.md) ⚑ | 27,591 | 2,826 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-24 | MIT |
+| [DeepEval](entries/eval/confident-ai-deepeval.md) ⚑ | 20,407 | 2,506 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-24 | Apache-2.0 |
+| [OpenAI Evals](entries/eval/openai-evals.md) ⚑ | 19,914 | 3,145 | 停滞 | 0 | 2026-04-14 | 2026-12-14 | 2026-12-24 | unknown |
+| [Arize Phoenix](entries/eval/arize-ai-phoenix.md) ⚑ | 12,387 | 1,324 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-24 | unknown |
+| [garak (Generative AI Red-teaming and Assessment Kit)](entries/eval/nvidia-garak.md) ⚑ | 10,143 | 1,508 | 毎日 | 67 | 2026-11-23 | 2026-11-23 | 2026-12-24 | Apache-2.0 |
+| [axe-core](entries/eval/dequelabs-axe-core.md) ⚑ | 7,994 | 1,026 | 週次 | 18 | 2026-12-08 | 2026-12-08 | 2026-12-24 | MPL-2.0 |
+| [AI-Infra-Guard (A.I.G)](entries/eval/tencent-ai-infra-guard.md) | 7,622 | 790 | 毎日 | 80 | 2026-11-23 | 2026-11-23 | 2026-12-24 | Apache-2.0 |
+| [pixelmatch](entries/eval/mapbox-pixelmatch.md) ⚑ | 7,054 | 338 | 月次 | 1 | 2026-11-24 | 2026-12-21 | 2026-12-24 | ISC |
+| [Dubias](entries/eval/ikaleio-dubias.md) ⚑ | 6,229 | 192 | 毎日 | 82 | 2026-12-21 | 2026-12-21 | 2026-12-24 | MIT |
+| [mobile-agent-testers](entries/eval/pierridotite-mobile-agent-testers.md) | 5,255 | 637 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-24 | MIT |
+| [OpenAI Model Craft Challenge: Parameter Golf](entries/eval/openai-parameter-golf.md) ⚑ | 5,203 | 3,213 | 停滞 | 0 | 2026-10-22 | 2026-12-02 | 2026-12-24 | MIT |
+| [Goochbeater/Spiritual-Spell-Red-Teaming](entries/eval/goochbeater-spiritual-spell-red-teaming.md) ⚑ | 5,186 | 908 | 毎日 | 63 | 2026-11-20 | 2026-11-23 | 2026-12-24 | unknown |
+| [NVIDIA SkillEvaluator](entries/eval/nvidia-skillevaluator.md) ⚑ | 5,055 | 483 | 毎日 | 100+ | 2026-12-19 | 2026-12-20 | 2026-12-24 | Apache-2.0 |
+| [PyRIT (Python Risk Identification Tool for generative AI)](entries/eval/microsoft-pyrit.md) ⚑ | 5,038 | 1,117 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-24 | MIT |
+| [Bombadil](entries/eval/antithesishq-bombadil.md) ⚑ | 4,299 | 143 | 毎日 | 80 | 2026-12-21 | 2026-12-23 | 2026-12-24 | MIT |
+| [τ²-bench](entries/eval/sierra-research-tau2-bench.md) ⚑ | 2,665 | 735 | 毎日 | 29 | 2026-12-20 | 2026-12-21 | 2026-12-24 | MIT |
+| [Awesome-Jailbreak-on-LLMs](entries/eval/yueliu1999-awesome-jailbreak-on-llms.md) ⚑ | 2,065 | 253 | 月次 | 3 | 2026-11-08 | 2026-12-05 | 2026-12-24 | MIT |
+| [MLE-bench](entries/eval/openai-mle-bench.md) ⚑ | 1,825 | 272 | 月次 | 1 | 2026-12-09 | 2026-12-21 | 2026-12-24 | unknown |
+| [TLA-ts](entries/eval/aidenybai-tla-ts.md) ⚑ | 1,355 | 39 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-24 | unknown |
+| [Logs: LLMs can understand and write neural network weights](entries/eval/rikiyat-lm_understand-logs.md) ⚑ | 1,308 | 172 | 停滞 | 0 | 2026-10-29 | 2026-11-29 | 2026-12-24 | unknown |
+| [360°-JEPA](entries/eval/deepcybo-physai-360-jepa.md) ⚑ | 1,260 | 215 | 毎日 | 43 | 2026-12-21 | 2026-12-22 | 2026-12-24 | MIT |
+| [EasyJailbreak](entries/eval/easyjailbreak-easyjailbreak.md) ⚑ | 949 | 96 | 停滞 | 0 | 2026-09-01 | 2026-11-23 | 2026-12-24 | GPL-3.0 |
+| [Jailbreaking Black Box Large Language Models in Twenty Queries (PAIR)](entries/eval/patrickrchao-jailbreakingllms.md) ⚑ | 821 | 128 | 停滞 | 0 | 2025-07-02 | 2026-11-23 | 2026-12-24 | MIT |
+| [Repo2RLEnv](entries/eval/huggingface-repo2rlenv.md) ⚑ | 808 | 127 | 毎日 | 48 | 2026-11-23 | 2026-11-23 | 2026-12-24 | Apache-2.0 |
+| [PatchScope](entries/eval/brunnojob-patchscope.md) | 558 | 103 | 毎日 | 32 | 2026-12-20 | 2026-12-23 | 2026-12-24 | MIT |
+| [jev-align](entries/eval/sutro-sh-jev-align.md) ⚑ | 323 | 26 | 月次 | 0 | 2026-11-04 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
+| [SWE-sweep](entries/eval/facebookresearch-swe-sweep.md) ⚑ | 275 | 32 | 月次 | 1 | 2026-12-06 | 2026-12-14 | 2026-12-24 | unknown |
+| [g-harness-evals](entries/eval/garrytan-g-harness-evals.md) ⚑ | 198 | 13 | 毎日 | 100+ | 2026-12-18 | 2026-12-18 | 2026-12-24 | MIT |
+| [PrevisWorld](entries/eval/previsworld-previsworld.md) ⚑ | 187 | 5 | 月次 | 3 | 2026-12-02 | 2026-12-06 | 2026-12-24 | unknown |
+| [Supercov](entries/eval/supercorp-ai-supercov.md) ⚑ | 182 | 8 | 毎日 | 100+ | 2026-12-10 | 2026-12-10 | 2026-12-24 | MIT |
+| [WorldAtlas](entries/eval/openenvision-worldatlas.md) ⚑ | 181 | 1 | 週次 | 9 | 2026-12-08 | 2026-12-22 | 2026-12-24 | MIT |
+| [CORTEX Studio — Artificial Cognition](entries/eval/jacksonjp0311-gif-cortex-artificial-cognition.md) ⚑ | 158 | 39 | 毎日 | 100+ | 2026-12-22 | 2026-12-23 | 2026-12-24 | MIT |
+| [Deletion Tuning: LLM post-training by deleting weights](entries/eval/agentic-learning-ai-lab-deleting-weights.md) | 140 | 12 | 月次 | 1 | 2026-11-10 | 2026-12-02 | 2026-12-24 | MIT |
+| [BVB: Benchmarking Agentic Video Understanding via Programmatic Reconstruction in Blender](entries/eval/yoloytang-bvb.md) ⚑ | 130 | 9 | 週次 | 6 | 2026-11-20 | 2026-12-11 | 2026-12-24 | MIT |
+| [gguf-neuron-explorer](entries/eval/balaena01-gguf-neuron-explorer.md) | 117 | 14 | 毎日 | 34 | 2026-12-08 | 2026-12-21 | 2026-12-24 | MIT |
+| [jev-curate](entries/eval/akashpriyadarshii-jev-curate.md) ⚑ | 117 | 16 | 毎日 | 48 | 2026-12-18 | 2026-12-23 | 2026-12-24 | MIT |
+| [801-30B — No Second Run: Does RSI Stop at Frontier Pre-training?](entries/eval/gair-nlp-801-30b.md) ⚑ | 101 | 9 | 月次 | 0 | 2026-11-04 | 2026-12-22 | 2026-12-24 | Apache-2.0 |
+| [weight-xray](entries/eval/aktor-lab-weight-xray.md) ⚑ | 91 | 12 | 毎日 | 23 | 2026-12-22 | 2026-12-23 | 2026-12-24 | MIT |
+| [CS329Z Assignment 2: Building an Evaluation Task](entries/eval/cs329z-assignment2-evals.md) ⚑ | 61 | 31 | 月次 | 0 | 2026-11-10 | 2026-12-21 | 2026-12-24 | unknown |
+| [DeepSeek-V4.1 Looped Reasoning R5-A@300 — Loop Eval Kit](entries/eval/jasontitus-dsv41-loop-eval.md) ⚑ | 55 | 5 | 週次 | 9 | 2026-12-02 | 2026-12-03 | 2026-12-24 | MIT |
+| [MagicQuant](entries/eval/magiccodingman-magicquant.md) ⚑ | 55 | 3 | 毎日 | 100+ | 2026-12-20 | 2026-12-20 | 2026-12-24 | AGPL-3.0 |
+| [wsr: weight-space reading and programming](entries/eval/suayptalha-wsr.md) ⚑ | 55 | 6 | 月次 | 2 | 2026-11-23 | 2026-12-16 | 2026-12-24 | Apache-2.0 |
+| [FRAI](entries/eval/sebuzdugan-frai.md) ⚑ | 54 | 4 | 毎日 | 100+ | 2026-12-23 | 2026-12-24 | 2026-12-24 | MIT |
+| [Kyrone](entries/eval/kyronelabs-kyrone.md) ⚑ | 52 | 0 | 週次 | 5 | 2026-12-21 | 2026-12-22 | 2026-12-24 | MIT |
+| [rattle-anything](entries/eval/fatihuzuntas-rattle-anything.md) ⚑ | 42 | 8 | 毎日 | 100+ | 2026-12-20 | 2026-12-21 | 2026-12-24 | MIT |
+| [Armor](entries/eval/hg552-magpie-armor.md) ⚑ | 39 | 11 | 毎日 | 32 | 2026-12-13 | 2026-12-14 | 2026-12-24 | MIT |
+| [TruthBenchmark](entries/eval/yunjingyu-truthbenchmark.md) ⚑ | 37 | 2 | 毎日 | 23 | 2026-12-22 | 2026-12-22 | 2026-12-24 | MIT |
+| [porism](entries/eval/yusuftayman-porism.md) ⚑ | 35 | 2 | 月次 | 3 | 2026-12-20 | 2026-12-21 | 2026-12-24 | MIT |
+| [jev-calibrate](entries/eval/smkrv-jev-calibrate.md) ⚑ | 33 | 1 | 月次 | 0 | 2026-10-19 | 2026-11-23 | 2026-12-24 | MIT |
+| [Agent Studio](entries/eval/a2sys-ai-agent-studio.md) ⚑ | 30 | 6 | 月次 | 1 | 2026-12-18 | 2026-12-22 | 2026-12-24 | Apache-2.0 |
+| [ProgramBench Pro](entries/eval/einsia-programbench-pro.md) ⚑ | 20 | 0 | 月次 | 2 | 2026-12-22 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
+| [kodasdream/gamefeel-benchmark](entries/eval/kodasdream-gamefeel-benchmark.md) ⚑ | 18 | 0 | 毎日 | 82 | 2026-11-23 | 2026-11-23 | 2026-12-24 | unknown |
+| [EmbedEval](entries/eval/ecro-embedeval.md) ⚑ | 17 | 3 | 毎日 | 63 | 2026-12-22 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
+| [SWE-CoWork](entries/eval/tokenwave-ai-swe-cowork-bench.md) ⚑ | 17 | 1 | 週次 | 6 | 2026-12-19 | 2026-12-24 | 2026-12-24 | unknown |
+| [FrontierCutBench](entries/eval/einsia-frontiercutbench.md) ⚑ | 14 | 0 | 月次 | 2 | 2026-12-18 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
+| [DSH QA](entries/eval/zseven-w-dsh-qa.md) ⚑ | 13 | 0 | 月次 | 0 | 2026-09-24 | 2026-11-22 | 2026-12-24 | MIT |
+| [Decision Arena](entries/eval/matinsenpai-decision-arena.md) ⚑ | 11 | 0 | 週次 | 6 | 2026-12-04 | 2026-12-23 | 2026-12-24 | MIT |
+| [JevLight](entries/eval/usail-hkust-jevlight.md) ⚑ | 11 | 3 | 週次 | 9 | 2026-11-23 | 2026-11-23 | 2026-12-24 | unknown |
+| [SLM Factory](entries/eval/evanly-gh-slm_factory.md) ⚑ | 11 | 2 | 月次 | 0 | 2026-12-02 | 2026-12-23 | 2026-12-24 | MIT |
+| [GameRecon](entries/eval/learnmorezhan-gamerecon.md) ⚑ | 10 | 2 | 月次 | 2 | 2026-12-04 | 2026-12-14 | 2026-12-24 | Apache-2.0 |
+| [Swift-Qwen4-35B-A3B evaluation logs](entries/eval/ukisai-swift-qwen4-35b-a3b-evals.md) ⚑ | 10 | 2 | 週次 | 11 | 2026-12-11 | 2026-12-14 | 2026-12-24 | unknown |
+| [ViRA](entries/eval/huawei-lin-vira.md) ⚑ | 10 | 1 | 月次 | 1 | 2026-12-21 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
+| [Alpamayo 2 Edge Continuous Policy Evaluation](entries/eval/imfarsi-alpamayo2-edge-simulation.md) ⚑ | 8 | 4 | 月次 | 0 | 2026-11-13 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
+| [JFinBench](entries/eval/sakanaai-jfinbench.md) ⚑ | 6 | 0 | 月次 | 0 | 2026-11-16 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
+| [Validation Bench](entries/eval/greptileai-validation-bench.md) ⚑ | 5 | 2 | 月次 | 2 | 2026-12-23 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
+| [FM-Pochi-32B IMO26 proof harness](entries/eval/fieldsmodelorg-pochi-imo26.md) ⚑ | 4 | 3 | 月次 | 0 | 2026-11-10 | 2026-12-14 | 2026-12-24 | unknown |
+| [Adaptive Entropy-Sparing for Efficient Reasoning](entries/eval/mobiusdai-aes.md) ⚑ | 2 | 0 | 月次 | 1 | 2026-12-18 | 2026-12-22 | 2026-12-24 | unknown |
+| [OpenImageQC](entries/eval/nobodyexists66-openimageqc.md) ⚑ | 2 | 0 | 週次 | 6 | 2026-12-15 | 2026-12-22 | 2026-12-24 | MIT |
+| [decision-model-canary](entries/eval/markjacksonfishing-decision-model-canary.md) ⚑ | 2 | 0 | 月次 | 1 | 2026-12-09 | 2026-12-21 | 2026-12-24 | unknown |
+| [ComfyUI Quantization Bench community kit](entries/eval/lsdjesus-comfyui-quant-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-10 | 2026-12-06 | 2026-12-24 | unknown |
+| [Termination Lag: Coding Agents Solve Early but Stop Late](entries/eval/musacim-termination-lag.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-11-19 | 2026-12-24 | 2026-12-24 | MIT |
+| [llm-psicotest](entries/eval/msalsas-llm-psicotest.md) ⚑ | 0 | 0 | 毎日 | 31 | 2026-11-10 | 2026-11-26 | 2026-12-24 | MIT |
+| [sparse-decode-bench](entries/eval/topppg-sparse-decode-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-23 | 2026-12-22 | 2026-12-24 | CC-BY-4.0 |
+| [公開情報からSGFを作って、通常の検索と比べた](entries/eval/lore-ailabs-sgf-approximate-reproduction.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-12-19 | 2026-12-21 | 2026-12-24 | unknown |
+
 ### リンク（素材・アイコン・3D）（77）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
@@ -4683,87 +4776,6 @@
 | [Awesome GPT-6.3 Astra](entries/link-asset/chloemflowers-awesome-gpt-6.3-astra-game.md) ⚑ | 19 | 4 | 毎日 | 39 | 2026-12-20 | 2026-12-21 | 2026-12-24 | unknown |
 | [Free pixel UI for Godot 4 and RPG Maker MZ/MV](entries/link-asset/dlate-1201-free-pixel-ui-godot-rpgmaker.md) ⚑ | 9 | 0 | 毎日 | 51 | 2026-12-19 | 2026-12-21 | 2026-12-24 | unknown |
 | [Awesome Grok Bot](entries/link-asset/dimpurr-awesome-grok-bot-zeropoint.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-10-06 | 2026-12-22 | 2026-12-24 | unknown |
-
-### 評価・ベンチマーク（76）
-
-| 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
-|---|---:|---:|---|---:|---|---|---|---|
-| [Langfuse](entries/eval/langfuse-langfuse.md) ⚑ | 37,758 | 4,303 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-24 | unknown |
-| [CLIP](entries/eval/openai-clip.md) ⚑ | 34,733 | 4,069 | 停滞 | 0 | 2026-03-25 | 2026-12-16 | 2026-12-24 | MIT |
-| [Lighthouse](entries/eval/googlechrome-lighthouse.md) | 31,338 | 9,816 | 毎日 | 84 | 2026-12-08 | 2026-12-08 | 2026-12-24 | Apache-2.0 |
-| [promptfoo](entries/eval/promptfoo-promptfoo.md) ⚑ | 27,591 | 2,826 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-24 | MIT |
-| [DeepEval](entries/eval/confident-ai-deepeval.md) ⚑ | 20,407 | 2,506 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-24 | Apache-2.0 |
-| [OpenAI Evals](entries/eval/openai-evals.md) ⚑ | 19,914 | 3,145 | 停滞 | 0 | 2026-04-14 | 2026-12-14 | 2026-12-24 | unknown |
-| [Arize Phoenix](entries/eval/arize-ai-phoenix.md) ⚑ | 12,387 | 1,324 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-24 | unknown |
-| [garak (Generative AI Red-teaming and Assessment Kit)](entries/eval/nvidia-garak.md) ⚑ | 10,143 | 1,508 | 毎日 | 67 | 2026-11-23 | 2026-11-23 | 2026-12-24 | Apache-2.0 |
-| [axe-core](entries/eval/dequelabs-axe-core.md) ⚑ | 7,994 | 1,026 | 週次 | 18 | 2026-12-08 | 2026-12-08 | 2026-12-24 | MPL-2.0 |
-| [AI-Infra-Guard (A.I.G)](entries/eval/tencent-ai-infra-guard.md) | 7,622 | 790 | 毎日 | 80 | 2026-11-23 | 2026-11-23 | 2026-12-24 | Apache-2.0 |
-| [pixelmatch](entries/eval/mapbox-pixelmatch.md) ⚑ | 7,054 | 338 | 月次 | 1 | 2026-11-24 | 2026-12-21 | 2026-12-24 | ISC |
-| [Dubias](entries/eval/ikaleio-dubias.md) ⚑ | 6,229 | 192 | 毎日 | 82 | 2026-12-21 | 2026-12-21 | 2026-12-24 | MIT |
-| [mobile-agent-testers](entries/eval/pierridotite-mobile-agent-testers.md) | 5,255 | 637 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-24 | MIT |
-| [OpenAI Model Craft Challenge: Parameter Golf](entries/eval/openai-parameter-golf.md) ⚑ | 5,203 | 3,213 | 停滞 | 0 | 2026-10-22 | 2026-12-02 | 2026-12-24 | MIT |
-| [Goochbeater/Spiritual-Spell-Red-Teaming](entries/eval/goochbeater-spiritual-spell-red-teaming.md) ⚑ | 5,186 | 908 | 毎日 | 63 | 2026-11-20 | 2026-11-23 | 2026-12-24 | unknown |
-| [NVIDIA SkillEvaluator](entries/eval/nvidia-skillevaluator.md) ⚑ | 5,055 | 483 | 毎日 | 100+ | 2026-12-19 | 2026-12-20 | 2026-12-24 | Apache-2.0 |
-| [PyRIT (Python Risk Identification Tool for generative AI)](entries/eval/microsoft-pyrit.md) ⚑ | 5,038 | 1,117 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-24 | MIT |
-| [Bombadil](entries/eval/antithesishq-bombadil.md) ⚑ | 4,299 | 143 | 毎日 | 80 | 2026-12-21 | 2026-12-23 | 2026-12-24 | MIT |
-| [τ²-bench](entries/eval/sierra-research-tau2-bench.md) ⚑ | 2,665 | 735 | 毎日 | 29 | 2026-12-20 | 2026-12-21 | 2026-12-24 | MIT |
-| [Awesome-Jailbreak-on-LLMs](entries/eval/yueliu1999-awesome-jailbreak-on-llms.md) ⚑ | 2,065 | 253 | 月次 | 3 | 2026-11-08 | 2026-12-05 | 2026-12-24 | MIT |
-| [MLE-bench](entries/eval/openai-mle-bench.md) ⚑ | 1,825 | 272 | 月次 | 1 | 2026-12-09 | 2026-12-21 | 2026-12-24 | unknown |
-| [TLA-ts](entries/eval/aidenybai-tla-ts.md) ⚑ | 1,355 | 39 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-24 | unknown |
-| [Logs: LLMs can understand and write neural network weights](entries/eval/rikiyat-lm_understand-logs.md) ⚑ | 1,308 | 172 | 停滞 | 0 | 2026-10-29 | 2026-11-29 | 2026-12-24 | unknown |
-| [360°-JEPA](entries/eval/deepcybo-physai-360-jepa.md) ⚑ | 1,260 | 215 | 毎日 | 43 | 2026-12-21 | 2026-12-22 | 2026-12-24 | MIT |
-| [EasyJailbreak](entries/eval/easyjailbreak-easyjailbreak.md) ⚑ | 949 | 96 | 停滞 | 0 | 2026-09-01 | 2026-11-23 | 2026-12-24 | GPL-3.0 |
-| [Jailbreaking Black Box Large Language Models in Twenty Queries (PAIR)](entries/eval/patrickrchao-jailbreakingllms.md) ⚑ | 821 | 128 | 停滞 | 0 | 2025-07-02 | 2026-11-23 | 2026-12-24 | MIT |
-| [Repo2RLEnv](entries/eval/huggingface-repo2rlenv.md) ⚑ | 808 | 127 | 毎日 | 48 | 2026-11-23 | 2026-11-23 | 2026-12-24 | Apache-2.0 |
-| [PatchScope](entries/eval/brunnojob-patchscope.md) | 558 | 103 | 毎日 | 32 | 2026-12-20 | 2026-12-23 | 2026-12-24 | MIT |
-| [jev-align](entries/eval/sutro-sh-jev-align.md) ⚑ | 323 | 26 | 月次 | 0 | 2026-11-04 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
-| [SWE-sweep](entries/eval/facebookresearch-swe-sweep.md) ⚑ | 275 | 32 | 月次 | 1 | 2026-12-06 | 2026-12-14 | 2026-12-24 | unknown |
-| [g-harness-evals](entries/eval/garrytan-g-harness-evals.md) ⚑ | 198 | 13 | 毎日 | 100+ | 2026-12-18 | 2026-12-18 | 2026-12-24 | MIT |
-| [PrevisWorld](entries/eval/previsworld-previsworld.md) ⚑ | 187 | 5 | 月次 | 3 | 2026-12-02 | 2026-12-06 | 2026-12-24 | unknown |
-| [Supercov](entries/eval/supercorp-ai-supercov.md) ⚑ | 182 | 8 | 毎日 | 100+ | 2026-12-10 | 2026-12-10 | 2026-12-24 | MIT |
-| [WorldAtlas](entries/eval/openenvision-worldatlas.md) ⚑ | 181 | 1 | 週次 | 9 | 2026-12-08 | 2026-12-22 | 2026-12-24 | MIT |
-| [CORTEX Studio — Artificial Cognition](entries/eval/jacksonjp0311-gif-cortex-artificial-cognition.md) ⚑ | 158 | 39 | 毎日 | 100+ | 2026-12-22 | 2026-12-23 | 2026-12-24 | MIT |
-| [Deletion Tuning: LLM post-training by deleting weights](entries/eval/agentic-learning-ai-lab-deleting-weights.md) | 140 | 12 | 月次 | 1 | 2026-11-10 | 2026-12-02 | 2026-12-24 | MIT |
-| [BVB: Benchmarking Agentic Video Understanding via Programmatic Reconstruction in Blender](entries/eval/yoloytang-bvb.md) ⚑ | 130 | 9 | 週次 | 6 | 2026-11-20 | 2026-12-11 | 2026-12-24 | MIT |
-| [gguf-neuron-explorer](entries/eval/balaena01-gguf-neuron-explorer.md) | 117 | 14 | 毎日 | 34 | 2026-12-08 | 2026-12-21 | 2026-12-24 | MIT |
-| [jev-curate](entries/eval/akashpriyadarshii-jev-curate.md) ⚑ | 117 | 16 | 毎日 | 48 | 2026-12-18 | 2026-12-23 | 2026-12-24 | MIT |
-| [801-30B — No Second Run: Does RSI Stop at Frontier Pre-training?](entries/eval/gair-nlp-801-30b.md) ⚑ | 101 | 9 | 月次 | 0 | 2026-11-04 | 2026-12-22 | 2026-12-24 | Apache-2.0 |
-| [weight-xray](entries/eval/aktor-lab-weight-xray.md) ⚑ | 91 | 12 | 毎日 | 23 | 2026-12-22 | 2026-12-23 | 2026-12-24 | MIT |
-| [CS329Z Assignment 2: Building an Evaluation Task](entries/eval/cs329z-assignment2-evals.md) ⚑ | 61 | 31 | 月次 | 0 | 2026-11-10 | 2026-12-21 | 2026-12-24 | unknown |
-| [DeepSeek-V4.1 Looped Reasoning R5-A@300 — Loop Eval Kit](entries/eval/jasontitus-dsv41-loop-eval.md) ⚑ | 55 | 5 | 週次 | 9 | 2026-12-02 | 2026-12-03 | 2026-12-24 | MIT |
-| [MagicQuant](entries/eval/magiccodingman-magicquant.md) ⚑ | 55 | 3 | 毎日 | 100+ | 2026-12-20 | 2026-12-20 | 2026-12-24 | AGPL-3.0 |
-| [wsr: weight-space reading and programming](entries/eval/suayptalha-wsr.md) ⚑ | 55 | 6 | 月次 | 2 | 2026-11-23 | 2026-12-16 | 2026-12-24 | Apache-2.0 |
-| [FRAI](entries/eval/sebuzdugan-frai.md) ⚑ | 54 | 4 | 毎日 | 100+ | 2026-12-23 | 2026-12-24 | 2026-12-24 | MIT |
-| [Kyrone](entries/eval/kyronelabs-kyrone.md) ⚑ | 52 | 0 | 週次 | 5 | 2026-12-21 | 2026-12-22 | 2026-12-24 | MIT |
-| [rattle-anything](entries/eval/fatihuzuntas-rattle-anything.md) ⚑ | 42 | 8 | 毎日 | 100+ | 2026-12-20 | 2026-12-21 | 2026-12-24 | MIT |
-| [Armor](entries/eval/hg552-magpie-armor.md) ⚑ | 39 | 11 | 毎日 | 32 | 2026-12-13 | 2026-12-14 | 2026-12-24 | MIT |
-| [TruthBenchmark](entries/eval/yunjingyu-truthbenchmark.md) ⚑ | 37 | 2 | 毎日 | 23 | 2026-12-22 | 2026-12-22 | 2026-12-24 | MIT |
-| [porism](entries/eval/yusuftayman-porism.md) ⚑ | 35 | 2 | 月次 | 3 | 2026-12-20 | 2026-12-21 | 2026-12-24 | MIT |
-| [jev-calibrate](entries/eval/smkrv-jev-calibrate.md) ⚑ | 33 | 1 | 月次 | 0 | 2026-10-19 | 2026-11-23 | 2026-12-24 | MIT |
-| [Agent Studio](entries/eval/a2sys-ai-agent-studio.md) ⚑ | 30 | 6 | 月次 | 1 | 2026-12-18 | 2026-12-22 | 2026-12-24 | Apache-2.0 |
-| [ProgramBench Pro](entries/eval/einsia-programbench-pro.md) ⚑ | 20 | 0 | 月次 | 2 | 2026-12-22 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
-| [kodasdream/gamefeel-benchmark](entries/eval/kodasdream-gamefeel-benchmark.md) ⚑ | 18 | 0 | 毎日 | 82 | 2026-11-23 | 2026-11-23 | 2026-12-24 | unknown |
-| [EmbedEval](entries/eval/ecro-embedeval.md) ⚑ | 17 | 3 | 毎日 | 63 | 2026-12-22 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
-| [SWE-CoWork](entries/eval/tokenwave-ai-swe-cowork-bench.md) ⚑ | 17 | 1 | 週次 | 6 | 2026-12-19 | 2026-12-24 | 2026-12-24 | unknown |
-| [FrontierCutBench](entries/eval/einsia-frontiercutbench.md) ⚑ | 14 | 0 | 月次 | 2 | 2026-12-18 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
-| [DSH QA](entries/eval/zseven-w-dsh-qa.md) ⚑ | 13 | 0 | 月次 | 0 | 2026-09-24 | 2026-11-22 | 2026-12-24 | MIT |
-| [Decision Arena](entries/eval/matinsenpai-decision-arena.md) ⚑ | 11 | 0 | 週次 | 6 | 2026-12-04 | 2026-12-23 | 2026-12-24 | MIT |
-| [JevLight](entries/eval/usail-hkust-jevlight.md) ⚑ | 11 | 3 | 週次 | 9 | 2026-11-23 | 2026-11-23 | 2026-12-24 | unknown |
-| [SLM Factory](entries/eval/evanly-gh-slm_factory.md) ⚑ | 11 | 2 | 月次 | 0 | 2026-12-02 | 2026-12-23 | 2026-12-24 | MIT |
-| [GameRecon](entries/eval/learnmorezhan-gamerecon.md) ⚑ | 10 | 2 | 月次 | 2 | 2026-12-04 | 2026-12-14 | 2026-12-24 | Apache-2.0 |
-| [Swift-Qwen4-35B-A3B evaluation logs](entries/eval/ukisai-swift-qwen4-35b-a3b-evals.md) ⚑ | 10 | 2 | 週次 | 11 | 2026-12-11 | 2026-12-14 | 2026-12-24 | unknown |
-| [ViRA](entries/eval/huawei-lin-vira.md) ⚑ | 10 | 1 | 月次 | 1 | 2026-12-21 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
-| [Alpamayo 2 Edge Continuous Policy Evaluation](entries/eval/imfarsi-alpamayo2-edge-simulation.md) ⚑ | 8 | 4 | 月次 | 0 | 2026-11-13 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
-| [JFinBench](entries/eval/sakanaai-jfinbench.md) ⚑ | 6 | 0 | 月次 | 0 | 2026-11-16 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
-| [FM-Pochi-32B IMO26 proof harness](entries/eval/fieldsmodelorg-pochi-imo26.md) ⚑ | 4 | 3 | 月次 | 0 | 2026-11-10 | 2026-12-14 | 2026-12-24 | unknown |
-| [Adaptive Entropy-Sparing for Efficient Reasoning](entries/eval/mobiusdai-aes.md) ⚑ | 2 | 0 | 月次 | 1 | 2026-12-18 | 2026-12-22 | 2026-12-24 | unknown |
-| [OpenImageQC](entries/eval/nobodyexists66-openimageqc.md) ⚑ | 2 | 0 | 週次 | 6 | 2026-12-15 | 2026-12-22 | 2026-12-24 | MIT |
-| [decision-model-canary](entries/eval/markjacksonfishing-decision-model-canary.md) ⚑ | 2 | 0 | 月次 | 1 | 2026-12-09 | 2026-12-21 | 2026-12-24 | unknown |
-| [ComfyUI Quantization Bench community kit](entries/eval/lsdjesus-comfyui-quant-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-10 | 2026-12-06 | 2026-12-24 | unknown |
-| [Termination Lag: Coding Agents Solve Early but Stop Late](entries/eval/musacim-termination-lag.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-11-19 | 2026-12-24 | 2026-12-24 | MIT |
-| [llm-psicotest](entries/eval/msalsas-llm-psicotest.md) ⚑ | 0 | 0 | 毎日 | 31 | 2026-11-10 | 2026-11-26 | 2026-12-24 | MIT |
-| [sparse-decode-bench](entries/eval/topppg-sparse-decode-bench.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-11-23 | 2026-12-22 | 2026-12-24 | CC-BY-4.0 |
-| [公開情報からSGFを作って、通常の検索と比べた](entries/eval/lore-ailabs-sgf-approximate-reproduction.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-12-19 | 2026-12-21 | 2026-12-24 | unknown |
 
 ### リンク（作例・インスピレーション）（39）
 
@@ -4936,7 +4948,7 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（202）
+## リンク集（203）
 
 ### リンク（サービス・ツール）（68）
 
@@ -5077,7 +5089,7 @@
 - **[江山时序 · 中国历史地图时间轴](links/link-service/deanchen.me.md)**  free
   - 中国の歴史的な疆域や行政区画の変遷を、地図と時間軸で閲覧するWebサービス。
 
-### リンク（作例・インスピレーション）（32）
+### リンク（作例・インスピレーション）（33）
 
 - **[Agent Skills](links/link-inspiration/agentskills.io-agent-skills.md)**
   - AIエージェントに専門知識や作業手順を追加するための、軽量なオープン形式。公式仕様では、スキルは最低限SKILL.mdを含むディレクトリとして定義されている。
@@ -5099,6 +5111,8 @@
   - 有名ブランドなどのロゴに使われている書体を探すためのオンラインディレクトリ。
 - **[Greg1（@greg13e）— 実在の群集映像にAIキャラを1体だけ合成するTikTokアカウント](links/link-inspiration/tiktok.com-greg1-greg13e-ai-1-tiktok.md)** ⚑  free / TikTok @greg13e（紹介したX投稿は @Y0urDumble）
   - 実在の場所・実在の群集が写る映像に、AIで作ったキャラクターを1体だけ合成し、その場に居合わせたように見せるショート動画フォーマットの実例。生成モデルの手順書ではなく、完成して回っている運用アカウントを観察するための参照先として使う。
+- **[Iconly](links/link-inspiration/iconly.design-iconly.md)**  freemium
+  - アプリ、ゲーム、Webアプリの実在アイコンをデザイン参考用に閲覧するライブラリ。
 - **[Inspora](links/link-inspiration/inspora-design.md)**  Inspora
   - 最近のビジュアルデザイン／クリエイティブワークを厳選して並べる作例アーカイブ。Web、ブランディング、プロダクト、モーション、イラスト、3D、印刷までを1つのブラウズ形式で扱う。
 - **[Kurage フォロワーポータル](links/link-inspiration/exbridge.jp-kurage.md)** ⚑  free
@@ -6378,9 +6392,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1638）
+## 記事（1646）
 
-### 記事（1390）
+### 記事（1398）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[15 things you can do with Grok Bot while you're busy doing something else](articles/2026-10-23-author-15-things-you-can-do-with-grok-bot-while-you-re-busy-doing-something-else.md)** ⚑
@@ -6444,6 +6458,7 @@
 - **[AIを使ったSEOと動画サイトの収益報告](articles/2026-10-23-jarvis11x-ai-seo.md)** ⚑  @jarvis11x
 - **[AIアニメ動画を「作って終わり」にしない。0→1で作品を作り、最初の売上につなげる完全ロードマップ](articles/2026-10-23-8fa0ce29-ai-0-1.md)** ⚑  おかぴ
 - **[AIエージェントによるファイル削除を防ぐ対策のまとめ](articles/2026-11-01-author-ai.md)** ⚑
+- **[AIエージェントの誤削除事故から学ぶ、削除防止と復旧の手順](articles/2026-11-04-author-ai.md)** ⚑
 - **[AIコンサルタントとシステムコンサルの違い｜経営コンサルにも開発会社にも届かないところを、経営コンサルAIエンジニアがやる](articles/2026-12-07-author-ai-ai.md)** ⚑
 - **[AIシステム基盤の作り方｜会社の業務をAIで自動化する — MCP対応の業務システムとAI手順書](articles/2026-12-14-author-ai-ai-mcp-ai.md)** ⚑
 - **[AIスキャンへの誘引としてサーバー側Tetrisを置いた事例](articles/2026-12-20-author-ai-tetris.md)** ⚑
@@ -6815,6 +6830,7 @@
 - **[Gemini Heliumの性能・コスト・思考レベル比較](articles/2026-12-18-author-gemini-helium.md)** ⚑
 - **[Gemini Notebook API Quickstart: コーディングエージェントでノートブックとソースを追加](articles/2026-11-19-author-gemini-notebook-api-quickstart.md)** ⚑
 - **[Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips](articles/2026-11-05-author-gemini-omni-1.2-flash-fast-and-cost-effective-with-longer-clips.md)** ⚑
+- **[Gemma 4 E4B-it tokenizer の glitch token を BPE merge pruning で修正する提案](articles/2026-10-06-author-gemma-4-e4b-it-tokenizer-glitch-token-bpe-merge-pruning.md)** ⚑
 - **[Generalized Tensor Factor Networks](articles/2026-12-18-author-generalized-tensor-factor-networks.md)**
 - **[Generate up to 25 free AI videos in Google Vids](articles/2026-12-16-author-generate-up-to-25-free-ai-videos-in-google-vids.md)** ⚑
 - **[Genesis Agent Skillsの公開発表](articles/2026-10-15-u.s.-department-of-energy-office-of-science-genesis-agent-skills.md)** ⚑  U.S. Department of Energy Office of Science
@@ -7096,6 +7112,7 @@
 - **[MiniMax H3で全身動画の顔を保つための設定と補正](articles/2026-12-18-author-minimax-h3.md)**
 - **[MiniMax H3の脹脛表現を調整する中間調プロンプトと見下ろしカメラの検証](articles/2026-11-08-author-minimax-h3.md)** ⚑
 - **[MiniMax-H3-Imageで線画化・着色する手順](articles/2026-11-13-author-minimax-h3-image.md)** ⚑
+- **[MiniSkydive: リアルタイムPC操作エージェントの技術報告](articles/2026-12-21-author-miniskydive-pc.md)** ⚑
 - **[Mistral 5 Architecture Notes](articles/2026-12-18-author-mistral-5-architecture-notes.md)**
 - **[Mistral 5 Flash and Nano — Artificial Analysis](articles/2026-12-17-author-mistral-5-flash-and-nano-artificial-analysis.md)**
 - **[Mistral AI introduces Voxtral 3.1 multilingual transcription and speech models](articles/2026-12-21-author-mistral-ai-introduces-voxtral-3.1-multilingual-transcription-and-speech-models.md)** ⚑
@@ -7298,6 +7315,7 @@
 - **[Riley Brown「Claude Fable 5.2でBlender映像を制作した事例」](articles/2026-11-09-author-riley-brown-claude-fable-5.2-blender.md)** ⚑
 - **[RoboParty RPO・RP1の歩行学習の仕組み - 強化学習でヒューマノイドはどうやって歩けるようになるのか](articles/2026-11-17-author-roboparty-rpo-rp1-23267dabdb02f313.md)** ⚑
 - **[Robotics Special: Xiaomi’s humanoid robots clock in for a full 8-hour factory shift](articles/2026-11-07-author-robotics-special-xiaomi-s-humanoid-robots-clock-in-for-a-full-8-hour-factory-shi.md)** ⚑
+- **[RubyMineからClaude Codeが快適に使えるようになっていた — ACPという仕組みのおかげ](articles/2026-12-21-author-rubymine-claude-code-acp.md)** ⚑
 - **[Rumba 3.0 リグ機能と Unreal 連携](articles/2026-12-18-author-rumba-3.0-unreal.md)** ⚑
 - **[Run Any Inference Engine in Its Own Container with a More Modular Dynamo](articles/2026-12-18-author-run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo.md)** ⚑
 - **[Run Gemma 4 faster on desktop with new LiteRT accelerators](articles/2026-12-17-author-run-gemma-4-faster-on-desktop-with-new-litert-accelerators.md)** ⚑
@@ -7566,6 +7584,7 @@
 - **[mackerel-agent Linux版の一時ディレクトリ脆弱性と対応方法（JVNVU#96673373）](articles/2026-12-21-author-mackerel-agent-linux-jvnvu-96673373.md)**
 - **[mise + gh skill で、dotfiles から Agent Skills を管理する](articles/2026-11-17-author-mise-gh-skill-dotfiles-agent-skills.md)** ⚑
 - **[pi-H3: Video Generation in 2–4 Steps Without a VAE Decoder](articles/2026-11-10-author-pi-h3-video-generation-in-2-4-steps-without-a-vae-decoder.md)** ⚑
+- **[pymilvus Compromised on PyPI: Version 3.0.6 Ships a Credential Stealer Through the Project's Own Release Pipeline](articles/2026-12-22-author-pymilvus-compromised-on-pypi-version-3.0.6-ships-a-credential-stealer-through-th.md)** ⚑
 - **[skills.shに掲載された悪意あるAIエージェントSkillの調査と確認手順](articles/2026-12-21-author-skills.sh-ai-skill.md)** ⚑
 - **[zml/llmd: a fast and universal inference server](articles/2026-11-07-author-zml-llmd-a-fast-and-universal-inference-server.md)** ⚑
 - **[~3x faster Krea2 edits, with less drift](articles/2026-12-20-author-3x-faster-krea2-edits-with-less-drift.md)** ⚑
@@ -7591,6 +7610,7 @@
 - **[いのり「VTuber制作キット」Modeling Agentの紹介](articles/2026-12-13-author-vtuber-modeling-agent.md)** ⚑
 - **[お名前.com デスクトップクラウドの不正アクセスとFX口座の不正利用](articles/2026-10-23-author-com-fx.md)**
 - **[お名前.com デスクトップクラウド不正アクセスと能動的サイバー防御要請を考察する記事](articles/2026-10-24-author-com.md)** ⚑
+- **[さようならRails](articles/2026-12-22-author-rails.md)** ⚑
 - **[めーぷるのMuseライフログ構成を紹介する投稿](articles/2026-11-11-author-muse.md)** ⚑
 - **[やり方がわからなくても目的を完遂できる、めちゃくちゃヤバいAIツール](articles/2026-12-19-author-ai.md)** ⚑
 - **[アイデア1つでアニメが作れるAIツール、その名も「Anime Studio」登場](articles/2026-12-21-author-1-ai-anime-studio.md)** ⚑
@@ -7627,6 +7647,8 @@
 - **[マイクロソフト障害（2026年11月13日）——Microsoft 365・Outlook・Teamsがつながらない原因と、復旧までの経過](articles/2026-11-13-author-2026-11-13-microsoft-365-outlook-teams.md)** ⚑
 - **[マジで詰む、AIがCドライブを勝手に削除した。「削除禁止」では止まらなかった理由と、Claude Code・Codex・dots・Muse・Grok Botにそのまま貼れる「消させない」ルール集を作った](articles/2026-11-04-author-ai-c-claude-code-codex-dots-muse-grok-bot-cb424550bf.md)** ⚑
 - **[マジで詰む、AIがCドライブを勝手に削除した。「削除禁止」では止まらなかった理由と、Claude Code・Codex・dots・Muse・Grok Botにそのまま貼れる「消させない」ルール集を作った](articles/2026-11-04-author-ai-c-claude-code-codex-dots-muse-grok-bot.md)** ⚑
+- **[マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで](articles/2026-12-22-author-claude-code-e2e-url.md)** ⚑
+- **[メルカリ、パーソナルAIエージェント「Muse」で「メルカリ」の商品検索と出品が可能に](articles/2026-12-22-author-ai-muse.md)**
 - **[メール共有システム比較｜DragApp にない「手順書」。AI を会社のやり方どおりに進めさせる Kurage AI Mail](articles/2026-12-08-author-dragapp-ai-kurage-ai-mail.md)** ⚑
 - **[モデルの能力とハーネスの適合を考える](articles/2026-10-12-bernat-vadell-d5322e77.md)** ⚑  Bernat Vadell
 - **[ユナイテッド航空、外部のAIアシスタントによる航空券の予約などを禁止へ](articles/2026-11-12-author-ai.md)** ⚑
@@ -8924,6 +8946,7 @@
 - [Glide](entries/agent-framework/wrong-nebula-glide.md) — unverified / unverified。実用・再現性は未確認。速度とテスト件数はREADMEの作者報告。配布版は未公証で、更新後にアクセシビリティ・画面収録権限の再許可が必要になる場合がある。
 - [multiBot](entries/agent-framework/simo255-multibot.md) — unverified / 記載された構成・対応CLI・セットアップ手順は公式READMEの説明に基づきます。実用性や再現性は独立に確認していません。
 - [foreman](entries/agent-framework/archive228-foreman.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
+- [GenesysBrain](entries/agent-framework/genesysbrainlld-brain_core.md) — unverified / ライセンス欄は取得データ上 unknown です。READMEは brain_core License としていますが、ライセンス本文は今回の資料に含まれていないため、条件は確認できていません。 GitHub APIでライセンスを確認できていません。
 - [Grok Bot Profiles](entries/agent-framework/haegong-grok-bot-profiles.md) — unverified / 投稿の「146 templates」「$28,700相当」「700超がGitHubで稼働」という主張はREADMEでは確認できない。READMEのQuick startに掲載されているプロフィールは4件。投稿者の価格・稼働数の主張は未確認。
 - [Grok Bot Architecture](entries/agent-framework/tiagovilasboas-grok-bot-architecture.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はSpaceXAIが146個のGrok Botテンプレートを配布し、通常価格28,700ドルと主張するが、このリポジトリのREADMEは独立したMITライセンスの参照アーキテクチャで、Grok Bot製品のソースコードを含まず、xAIと非提携と説明している。 このリポジトリはGrok Bot製品のソースコードやテンプレート配布物ではなく、xAIやCursorとも非提携とREADMEに記載。README記載の手順・機能の実用性は独立検証していない。
 - [Spring AI TypeSafe](entries/agent-framework/spring-ai-community-spring-ai-typesafe.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -9048,6 +9071,7 @@
 - [AIを使ったSEOと動画サイトの収益報告](articles/2026-10-23-jarvis11x-ai-seo.md) — unverified / 収益は自己申告。決済原票、施策の詳細と因果関係は未確認。
 - [AIアニメ動画を「作って終わり」にしない。0→1で作品を作り、最初の売上につなげる完全ロードマップ](articles/2026-10-23-8fa0ce29-ai-0-1.md) — unverified / 有料部分の具体的な手順、使用モデルや実行条件、テンプレートの再配布条件、特典の内容と受取期限、制作手法の再現性と売上への効果は未確認。
 - [AIエージェントによるファイル削除を防ぐ対策のまとめ](articles/2026-11-01-author-ai.md) — unverified / 対策の順位や言及数は投稿者による集計で、各対策の有効性を独立に検証したものではない。Xの元投稿は閲覧時に403となり、投稿内容と日付は同投稿のアーカイブ表示で確認した。
+- [AIエージェントの誤削除事故から学ぶ、削除防止と復旧の手順](articles/2026-11-04-author-ai.md) — unverified / 指定されたX記事ページは取得できなかった。記事内容と公開日は著者本人のニュースレター掲載ページで確認した。事故原因や復旧状況は著者の報告であり、独立した検証は確認できていない。著者は画面・手順がWindows 11のもので、Macでは確認していないと記載。
 - [AIコンサルタントとシステムコンサルの違い｜経営コンサルにも開発会社にも届かないところを、経営コンサルAIエンジニアがやる](articles/2026-12-07-author-ai-ai.md) — unverified / unverified。記事に記載された手順・運用例・実績について、独立した実用性や再現性は未確認。
 - [AIシステム基盤の作り方｜会社の業務をAIで自動化する — MCP対応の業務システムとAI手順書](articles/2026-12-14-author-ai-ai-mcp-ai.md) — unverified / 導入後に記載どおり動作するか、著者が述べる業務自動化の実績・効果を独立に確認したものではありません。
 - [AIスキャンへの誘引としてサーバー側Tetrisを置いた事例](articles/2026-12-20-author-ai-tetris.md) — unverified / 作者の投稿に基づく事例で、運用上の安全性、再現性、トークン消費の規模、実際の防御効果は独立に確認されていない。作者はNemesIISに脆弱に見せたことにも触れているが、それがスキャンを招いたかは不明としている。
@@ -9343,6 +9367,7 @@
 - [Gemini Heliumの性能・コスト・思考レベル比較](articles/2026-12-18-author-gemini-helium.md) — unverified / 記事外で行ったとするYouTube等の追加実測について、再現条件や検証記録はこの記事では確認できない。投稿にある追加実測値は独立に確認された結果として扱わない。
 - [Gemini Notebook API Quickstart: コーディングエージェントでノートブックとソースを追加](articles/2026-11-19-author-gemini-notebook-api-quickstart.md) — unverified / 投稿者の例にある3つのウェブページとYouTube動画をまとめて追加する流れは、Quickstartの実例では確認できない。Quickstartが実演する追加例は1つのウェブページ。MCP接続や7つのツールは別の公式資料に記載されており、このQuickstart自体の記載として扱わない。投稿者は未実行と明記している。
 - [Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips](articles/2026-11-05-author-gemini-omni-1.2-flash-fast-and-cost-effective-with-longer-clips.md) — unverified / Google Vidsの「毎月無料で3本」およびGeminiアプリの「全Google AI契約者が多輪編集可能」という条件は、確認した公式記事では裏付けられません。利用条件・無料枠は本文の根拠として採用していません。
+- [Gemma 4 E4B-it tokenizer の glitch token を BPE merge pruning で修正する提案](articles/2026-10-06-author-gemma-4-e4b-it-tokenizer-glitch-token-bpe-merge-pruning.md) — unverified / 219個のglitch tokenの特定根拠、通常テキストのベンチマーク、出力例、回帰評価はPR投稿者の記述。独立した再現・実用効果は確認していないため、効果と再現性は未確認。
 - [Generate up to 25 free AI videos in Google Vids](articles/2026-12-16-author-generate-up-to-25-free-ai-videos-in-google-vids.md) — unverified / 公式記事は2027年1月31日まで最大25本と説明していますが、25本が月ごとの上限か期間中の総数かは明記していません。アカウントごとの適用条件や実際の利用可否も未確認です。
 - [Genesis Agent Skillsの公開発表](articles/2026-10-15-u.s.-department-of-energy-office-of-science-genesis-agent-skills.md) — unverified / 元のX投稿と短縮URLの転送先は未確認。機能は発表元の説明に基づき、対応する実行環境、導入手順、性能や再現性への効果は未検証。
 - [Genome Gazing: Inside the AI Experiment That Produced 270 Biology Conjectures](articles/2026-12-18-author-genome-gazing-inside-the-ai-experiment-that-produced-270-biology-conjectures.md) — unverified / 記事には「いずれも実験で確認されていない」と読める記述があるが、Anthropicの技術論文は4件を実験的に検証したと述べている。記事も冒頭では4件に予備的な実験的裏付けがあるとしており、記述が一貫しない。4件の結果はAnthropicによる報告であり、独立検証済みとは確認できない。
@@ -9566,6 +9591,7 @@
 - [MiniMax H3-Image: Bringing 4K Image Generation into the 10-Second Era](articles/2026-11-11-author-minimax-h3-image-bringing-4k-image-generation-into-the-10-second-era.md) — unverified / 4K生成時間、代替モデルとの速度比較、画質・プロンプト追従性は記事中のMiniMaxによる説明で、この記事だけでは独立した実測結果や比較条件を確認できない。
 - [MiniMax H3の脹脛表現を調整する中間調プロンプトと見下ろしカメラの検証](articles/2026-11-08-author-minimax-h3.md) — unverified / 記事は同一seedでの反復と著者の目視評価に基づく。00023では白動画、縦横比、プロンプトを同時に変更しており、各変更の寄与は分離されていない。他のseed・人物への一般化は未確認。投稿元Xは閲覧できず、記事へのリンク関係は確認できなかった。
 - [MiniMax-H3-Imageで線画化・着色する手順](articles/2026-11-13-author-minimax-h3-image.md) — unverified / 記事で実演・報告された手順や生成結果は著者の説明であり、独立した再現確認はしていない。投稿にある背景透過、ベクター線画化、鉛筆ブラシ化、色トレスの具体的な操作は、確認した記事本文からは確認できない。
+- [MiniSkydive: リアルタイムPC操作エージェントの技術報告](articles/2026-12-21-author-miniskydive-pc.md) — unverified / 性能値は論文著者による実験報告であり、この確認では独立再現していない。論文の主張と独立実測を区別して読むこと。
 - [Mistral AI introduces Voxtral 3.1 multilingual transcription and speech models](articles/2026-12-21-author-mistral-ai-introduces-voxtral-3.1-multilingual-transcription-and-speech-models.md) — unverified / 記事の「ElevenLabs Scribe v3よりエラーが37%少ない」などの比較結果は、確認した公式リリースノートでは裏付けられず、記事中にも評価条件が示されていない。記事のセルフホスト可能という記述も、公式リリースノートの「Mistral-Hosted (API & AI Studio)」という提供形態からは確認できない。これらは記事の主張として扱い、独立確認済みの事実と区別する。
 - [Mistral Discovery: Frontier AI in the hands of scientists](articles/2026-12-22-author-mistral-discovery-frontier-ai-in-the-hands-of-scientists.md) — unverified / 記事はMistralによる発表・説明。WebGPU可視化の具体的な構築手順、コード、環境条件は記事に記載されておらず、実用性と再現性は未確認。モデルの性能・費用・効果に関する記述も独立に検証していない。
 - [Mistral Multimodal Embed（Clipstral）](articles/2026-11-30-author-mistral-multimodal-embed-clipstral.md) — unverified / 投稿者が述べる量子化GGUFの容量、必要RAM、精度保持率、およびEmbeddingGemma 2との比較は、この記事の一次資料では確認できていない。
@@ -9723,6 +9749,7 @@
 - [Riley Brown「Claude Fable 5.2でBlender映像を制作した事例」](articles/2026-11-09-author-riley-brown-claude-fable-5.2-blender.md) — unverified / 投稿に具体的なプロンプト全文、環境設定、再現手順は含まれていない。映像の制作時間・GPU数・費用・生成内容は投稿者の報告であり、独立検証されていない。
 - [RoboParty RPO・RP1の歩行学習の仕組み - 強化学習でヒューマノイドはどうやって歩けるようになるのか](articles/2026-11-17-author-roboparty-rpo-rp1-23267dabdb02f313.md) — unverified / 公式資料と記事でタスク名の表記が異なる。現行READMEはRP1-Flat、公式RP1チュートリアルはRP1.3-Flatを使用する。対象版の環境一覧で確認が必要。学習時間や安定歩行の成功率は確認できない。
 - [Robotics Special: Xiaomi’s humanoid robots clock in for a full 8-hour factory shift](articles/2026-11-07-author-robotics-special-xiaomi-s-humanoid-robots-clock-in-for-a-full-8-hour-factory-shi.md) — unverified / 記事は、8時間作業、自律的な異常検知・修正、作業所の1日分の生産需要への対応をXiaomiの主張として紹介しています。稼働率や作業精度などを独立して評価できる数値は記事に示されていません。Xiaomiの投資家向け資料も8時間の安定稼働を記載していますが、同社による報告です。
+- [RubyMineからClaude Codeが快適に使えるようになっていた — ACPという仕組みのおかげ](articles/2026-12-21-author-rubymine-claude-code-acp.md) — unverified / ACPの相互運用性や各エージェントの機能範囲は、記事中でも実装・アダプターに依存する。本文の個人体験や快適さの評価は著者の報告であり、独立した動作・効果測定ではない。
 - [Rumba 3.0 リグ機能と Unreal 連携](articles/2026-12-18-author-rumba-3.0-unreal.md) — unverified / 未検証。Rumbaの実機での操作やUnreal連携の再現性は確認していない。公式資料でもUnreal 5.4連携はベータ扱い。
 - [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](articles/2026-12-18-author-run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo.md) — unverified / スループットや性能向上の数値はNVIDIA記事内のベンチマーク報告であり、ここでは独立検証していない。記事はAgentX負荷やGB200 NVL72など条件を記載しているため、一般環境での効果としては扱わない。
 - [Run Gemma 4 faster on desktop with new LiteRT accelerators](articles/2026-12-17-author-run-gemma-4-faster-on-desktop-with-new-litert-accelerators.md) — unverified / 性能・電力値はGoogle社内ベンチマークの報告で、記載された機器・モデル・設定・比較対象に依存する。記事外での再現性や他環境での効果は未確認。
@@ -9926,6 +9953,7 @@
 - [iPhoneから自宅のMacへTaildropでファイルを送る](articles/2026-12-20-author-iphone-mac-taildrop.md) — unverified / 投稿者が述べるエージェント用途での利便性は独立に確認されていない。Taildropは公式資料でalphaとされ、利用にはtailnetでの有効化と送受信両端でのTailscale実行が必要。Mac・WindowsのDownloads保存、Linuxでの受信箱と取り出しコマンド、フォルダを直接送れないという投稿の説明は今回確認した公式資料の取得範囲では裏付けられず、未確認。
 - [mise + gh skill で、dotfiles から Agent Skills を管理する](articles/2026-11-17-author-mise-gh-skill-dotfiles-agent-skills.md) — unverified / 手順と22件から21件への減少、途中失敗時に配置先が保たれたという結果は著者の報告であり、独立した再現確認はしていない。記事はgh 2.104.0およびmise v2026.7.4以降を前提とし、gh skillはGitHub CLI公式マニュアルでもpreview・仕様変更の可能性ありとされる。
 - [pi-H3: Video Generation in 2–4 Steps Without a VAE Decoder](articles/2026-11-10-author-pi-h3-video-generation-in-2-4-steps-without-a-vae-decoder.md) — unverified / 性能比較と画質・音質の評価は記事著者らによる報告。4GB RAM・6GB VRAMやVulkan GPU対応など、投稿文にあるnihuiのncnn実装の要件・機能はこの記事では確認できない。記事はpi-H3の評価環境としてNVIDIA B200/H100を記載し、速度向上の要因にFP8量子化を含めている。DWDは記事中で実験的と説明されている。
+- [pymilvus Compromised on PyPI: Version 3.0.6 Ships a Credential Stealer Through the Project's Own Release Pipeline](articles/2026-12-22-author-pymilvus-compromised-on-pypi-version-3.0.6-ships-a-credential-stealer-through-th.md) — unverified / 記事はStepSecurityによる分析・調査結果を記載している。配布コードが資格情報を外部送信した実例は確認されておらず、記事とPyMilvusのセキュリティ報告はいずれも、配布されたコードは送信前に失敗したとしている。
 - [skills.shに掲載された悪意あるAIエージェントSkillの調査と確認手順](articles/2026-12-21-author-skills.sh-ai-skill.md) — unverified / 感染被害は確認されていないと記事は報告している。カウントや検体解析には調査範囲の限界があり、全件を個別検証した結果ではない。掲載された状況は2026年12月21〜22日時点の報告で、その後の現況はこの記事からは確認できない。
 - [zml/llmd: a fast and universal inference server](articles/2026-11-07-author-zml-llmd-a-fast-and-universal-inference-server.md) — unverified / 記事の対応機種・モデル一覧やコンテナイメージ容量は投稿者の説明で、独立した動作確認や性能測定としては確認していない。公式GitHub READMEで確認できたLLM Quickstartのモデル一覧はLlama 3.1/3.2、Qwen 3.5、LFM 2.5で、投稿の列挙とは範囲が異なる。
 - [~3x faster Krea2 edits, with less drift](articles/2026-12-20-author-3x-faster-krea2-edits-with-less-drift.md) — unverified / 速度・画質・編集領域外の画素保持に関する結果は投稿者およびリポジトリ作者の報告で、独立した実機検証は未確認。READMEが試験済みとする設定以外のsampler・設定は未テストと記載されている。
@@ -9947,6 +9975,7 @@
 - [あっすん逮捕の風営法違反（無許可営業）とは｜「接待の許可」と午前1時の壁、罰則は5年以下・1,000万円以下に](articles/2026-11-16-author-1-5-1-000.md) — unverified / 記事が報道をもとに述べる逮捕容疑・店舗の営業実態・午前1時までの地域規制は、今回確認した法令・国会資料では個別事案まで裏付けていない。記事中の国会委員会答弁の日付は2025年4月1日とされるが、記事にリンクされた答弁資料は2025年5月14日開催の記録で、日付の食い違いがある。
 - [いのり「VTuber制作キット」Modeling Agentの紹介](articles/2026-12-13-author-vtuber-modeling-agent.md) — unverified / 作者はWindows対応、macOS・Linux版は開発中と述べている。利用可能なα版はXサブスク限定の先行公開との説明で、オープンソース公開は予定として述べられている。実用性・再現性や公開状況は独立確認していない。
 - [お名前.com デスクトップクラウド不正アクセスと能動的サイバー防御要請を考察する記事](articles/2026-10-24-author-com.md) — unverified / 全VPS共通の管理アカウントやRDPドライブ共有などの設計上の指摘は、記事内でも攻撃者を名乗る者の主張として扱われており、GMOの公表資料で確認された原因ではない。記事の能動的サイバー防御に関する制度解釈は著者の見解であり、参議院資料は質疑の開催を確認する資料であって、記事中の引用答弁全文の照合には至っていない。
+- [さようならRails](articles/2026-12-22-author-rails.md) — unverified / 移行手順と性能・コストの数値は記事著者の報告であり、独立した再現・検証は未確認。CPU・メモリ使用量の比較は異なる日の各8時間で、アクセス量や処理内容も異なると記事内で説明されている。
 - [めーぷるのMuseライフログ構成を紹介する投稿](articles/2026-11-11-author-muse.md) — unverified / 機密性の高い会話・位置・健康・金融等の記録を扱う構成。投稿に記された各連携や自動処理の実用性・再現性は独立確認していない。
 - [やり方がわからなくても目的を完遂できる、めちゃくちゃヤバいAIツール](articles/2026-12-19-author-ai.md) — unverified / 記事の続きは有料で、公開範囲から確認できるのは導入部分のみ。著者が試した具体的な作業や結果、詳細な手順は確認できない。著者の感想は独立した動作検証ではない。
 - [アイデア1つでアニメが作れるAIツール、その名も「Anime Studio」登場](articles/2026-12-21-author-1-ai-anime-studio.md) — unverified / unverified。記事および公式ガイドに記載された生成機能・品質・再現性は実機で確認していません。料金やプラン条件は変更される可能性があります。
@@ -9977,6 +10006,7 @@
 - [マイクロソフト障害（2026年11月13日）——Microsoft 365・Outlook・Teamsがつながらない原因と、復旧までの経過](articles/2026-11-13-author-2026-11-13-microsoft-365-outlook-teams.md) — unverified / 障害の経過はMicrosoftの発表の翻訳・要約、影響サービスなどは報道に基づく。著者は障害の中身を独自に確認していないと明記しており、詳細な事後報告が公開されたかもこの記事では未確認。
 - [マジで詰む、AIがCドライブを勝手に削除した。「削除禁止」では止まらなかった理由と、Claude Code・Codex・dots・Muse・Grok Botにそのまま貼れる「消させない」ルール集を作った](articles/2026-11-04-author-ai-c-claude-code-codex-dots-muse-grok-bot-cb424550bf.md) — unverified / 記事は有料として掲載されています。記事内の事故経緯や対策後の結果は作者の報告であり、独立した実測ではありません。
 - [マジで詰む、AIがCドライブを勝手に削除した。「削除禁止」では止まらなかった理由と、Claude Code・Codex・dots・Muse・Grok Botにそのまま貼れる「消させない」ルール集を作った](articles/2026-11-04-author-ai-c-claude-code-codex-dots-muse-grok-bot.md) — unverified / 有料部分のルール集とチェックリストは閲覧できておらず、記事の表示では購読料は月額¥980（税込み）、バックナンバーは別途購入。掲載の手順は作者のWindows 11環境を対象とし、Macでは未確認。事故や復旧、対策の有効性は作者の報告であり、独立検証ではない。
+- [マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで](articles/2026-12-22-author-claude-code-e2e-url.md) — unverified / クラウド環境での実行、所要時間、運用効果は著者の報告であり、独立した実測や他環境での再現性は確認されていない。
 - [メール共有システム比較｜DragApp にない「手順書」。AI を会社のやり方どおりに進めさせる Kurage AI Mail](articles/2026-12-08-author-dragapp-ai-kurage-ai-mail.md) — unverified / Kurage AI Mailの機能・利用例は記事著者の説明であり、独立した動作確認はしていない。DragAppとの比較は記事が参照した公式情報の2026-12-08時点の内容で、現行仕様は変わっている可能性がある。
 - [モデルの能力とハーネスの適合を考える](articles/2026-10-12-bernat-vadell-d5322e77.md) — unverified / 投稿自体にベンチマークや導入効果の測定はない。
 - [ユナイテッド航空、外部のAIアシスタントによる航空券の予約などを禁止へ](articles/2026-11-12-author-ai.md) — unverified / 記事によると、対象となるエージェントの具体例と制限の適用開始時期は発表時点で明らかにされていない。
@@ -10379,6 +10409,7 @@
 - [PiG](entries/coding-agent/pi-in-go-pig.md) — unverified / 確認結果（公式READMEとの相違）: 投稿はPiGが上流TypeScriptコードベースの特性に追随すると述べるが、READMEは固定したPi 1.10.0を参照先とし、上流のすべての変更が移植済みとは主張しないとしている。投稿の追随表現を、全機能の移植済みという意味には扱えない。 READMEはPiGをpre-stableの0.xリリースと説明し、Windows対応はpreviewとしています。投稿の「上流TypeScriptコードベースの特性に追随」という説明は、READMEが「上流の変更をすべて移植済みとは主張しない」としている点と範囲が異なります。README記載の現在の対象範囲と制約を本文に反映しています。
 - [Antigravity Panel](entries/coding-agent/n2ns-antigravity-panel.md) — unverified / クォータ監視はローカルAntigravity環境が公開する内部メトリクスに依存する実験的機能で、READMEでも現状有姿での提供とされている。投稿が述べる「使い方の傾向」の表示は、提示されたREADME本文では確認できなかった。
 - [antialgorithm](entries/coding-agent/mankidev-antialgorithm.md) — unverified / 機能の対応言語はREADMEに記載がありません。READMEの翻訳は機能の言語対応を示す根拠ではありません。
+- [MiniSkydive](entries/coding-agent/mig-nju-miniskydive.md) — unverified / README記載のベンチマーク値と機能説明は作者による報告で、ここでは独立した実測・動作確認をしていません。READMEによるとmacOSが最も完成度の高いネイティブ体験で、Windows・Linux・Android版はプレビューです。
 - [AgentPhone for Claude Code](entries/coding-agent/agentphone-ai-skills.md) — unverified / 元投稿の無料米国番号取得、贈与クレジット限定、カード不要、期限についてREADMEでは確認できない。対象はClaude Code用で、Museでの利用条件も不明。READMEは番号購入機能を説明している。 GitHub APIでライセンスを確認できていません。
 - [公文 Skills · dyz-gongwen-skills](entries/coding-agent/duyunzhoudyz-dyz-gongwen-skills.md) — unverified / GitHub APIのlicense値はunknownですが、READMEのバッジはPolyForm NC 1.0を示しています。ライセンス本文の条件はこの資料では確認できません。 GitHub APIでライセンスを確認できていません。
 - [Cinematic Skill](entries/coding-agent/moh4696-cinematic-skill.md) — unverified / 無料の下書き音声としてmacOSのsayまたはespeak-ngを使用し、最終音声は任意のTTSまたは録音音声と記載。Wikimedia Commonsから素材を取得する手順がある。最終音声サービスの料金・利用条件はREADMEに記載なし。
@@ -10673,6 +10704,7 @@
 - [Shopify Builds](entries/coding-agent/domocarroll-shopify-builds.md) — unverified / 作者は実クライアント案件で未検証と記載している。実用性・再現性は未確認。READMEはShopify 2025–2026年の調査に基づくとするが、個々の記載の正確性はこの資料だけでは独立確認していない。 GitHub APIでライセンスを確認できていません。
 - [claude-html-animation-skill](entries/coding-agent/drewharvey-claude-html-animation-skill.md) — unverified / READMEのインストール・利用手順を掲載。記載された動作や動画出力の実用性・再現性は未確認（unverified）。READMEではmacOS/LinuxとPOSIX shellを前提とし、WindowsではWSLまたはPowerShell相当のコマンドを案内。h2vの導入条件・利用条件の詳細はこのREADME抜粋からは確認できない。
 - [opencode-context-panel](entries/coding-agent/tazmen3-opencode-context-panel.md) — unverified / READMEでは、導入後にOpenCodeを再起動し、表示される「Context Panel」の有効化を選ぶ手順です。投稿文の「再起動後に追加される」という説明だけでは有効化手順が抜けています。また、本文で示されたローカルQwenサーバーの接続先は、提供されたREADMEでは確認できません。集計の内訳が正確なのは同じマシン上でllama.cppを使う場合で、それ以外はカテゴリ別内訳が推定値です。
+- [Usage Harbor](entries/coding-agent/arittra-bag-usageharbor.md) — unverified / 投稿にある「35のソース」、既存ファイルを上書きしないこと、復帰コマンドの提示、未署名インストーラーおよびmacOSでの初回許可手順は、添付READMEの確認範囲では確認できません。READMEは45のAIコーディングツールのログを読むと記載していますが、35ソースという内訳は示していません。
 - [ny-pi](entries/coding-agent/marcioazam-ny-pi.md) — unverified / READMEによればNycodeのコアに統合済み。比較結果は作者の報告であり独立検証は未確認。ガードは一部の間接的なシェル実行を検知せず、サンドボックスとして扱えない。添付範囲ではインストール手順と依存関係の全容は不明。
 - [BRAIN](entries/coding-agent/vinipx-brain.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [DSH Computer](entries/coding-agent/zseven-w-dsh-computer.md) — unverified / 一次資料で未確認: 技術背景・有効性・実行条件。
@@ -10688,6 +10720,7 @@
 - [JobFit](entries/coding-agent/du8866-nice-jobfit.md) — unverified / 実モデル利用時は履歴書が選択したAIプロバイダーに送信される。READMEにはプロバイダーへの送信をページ上で案内するとあるが、実際の公開デモでの設定やデータ処理は確認していない。
 - [Berth](entries/coding-agent/maxzyma-berth.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [CSM Local](entries/coding-agent/novasplace-csm-local.md) — unverified / 確認結果（公式READMEとの相違）: 元投稿はCSM Local 0.3.0と記載する一方、公式READMEは0.5.0を対象としている。READMEの0.5.0の記述を元投稿の対象版の仕様として扱えない。 元投稿は0.3.0、確認できた公式READMEは0.5.0です。READMEの0.5.0の説明を元投稿の0.3.0にそのまま適用できるかは未確認です。README記載のWindows 11 x64でのテストは配布者の説明であり、独立した動作確認ではありません。
+- [Glide](entries/coding-agent/siddhant-kashyap-heimdall.md) — unverified / READMEによると、Androidの画面操作はアプリが付けたボタン名を手掛かりに危険操作を判定するため、誤った名前のボタンは検出をすり抜ける可能性がある。また、一部のアプリはアクセシビリティ操作を拒否したり画面情報を隠したりする。いずれもREADMEの説明であり、独立した動作検証は未実施。
 - [model-effort-router](entries/coding-agent/cmdaltctr-model-effort-router.md) — unverified / READMEは機能と設定手順を説明していますが、実機での動作や効果は独立に確認していません。TypeSafe APIキーなしで使う組み込み分類器はeffortを上げるだけで、下げないとREADMEに記載されています。
 - [pi-clipboard](entries/coding-agent/ziotino-pi-clipboard.md) — unverified / READMEに記載された機能・性能・テスト件数は作者の説明であり、独立した実機検証は未確認。実用性と再現性も未確認。
 - [saas-skills](entries/coding-agent/naveen-95-saas-skills.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
@@ -10806,6 +10839,7 @@
 - [ViRA](entries/eval/huawei-lin-vira.md) — unverified / 一次資料で未確認: 有効性。
 - [Alpamayo 2 Edge Continuous Policy Evaluation](entries/eval/imfarsi-alpamayo2-edge-simulation.md) — unverified / READMEの取得範囲はインストールコマンド途中まで。完全な依存関係と実行コマンドは確認できない。T4での速度や精度維持は作者の主張。
 - [JFinBench](entries/eval/sakanaai-jfinbench.md) — unverified / Hugging Face上のデータセットは利用条件への同意とログインが必要。試験問題・解答・画像は各出版社に権利があり、データセットおよび生成タスクの再配布は禁止とREADMEに記載されています。
+- [Validation Bench](entries/eval/greptileai-validation-bench.md) — unverified / 評価データは2026年7月1日〜10月22日にマージされたPRで構成され、公開GitHub上のPRや修正への事前露出可能性がある。READMEはClaude Sonnet 5.6とOpus 5.6の結果を別掲すると説明している。評価を再実行する場合はPython 3.12以降、Harbor 0.30、コンテナ環境、採点器用のANTHROPIC_API_KEYが必要で、評価対象レビューアーには各自のAPIキーが必要。ベンチマークデータ等にはコードと異なるCC BY 4.0が適用される。
 - [FM-Pochi-32B IMO26 proof harness](entries/eval/fieldsmodelorg-pochi-imo26.md) — unverified / READMEは評価ハーネスの使い方を説明していますが、投稿にあるIMO 2025/2026の得点、人手採点、重み公開時期、学習データや中間チェックポイント等の公開状況を裏付ける資料ではありません。ライセンスは確認できていません。 GitHub APIでライセンスを確認できていません。
 - [Adaptive Entropy-Sparing for Efficient Reasoning](entries/eval/mobiusdai-aes.md) — unverified / ライセンスは不明。推論・評価の実機動作と効率改善の再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [OpenImageQC](entries/eval/nobodyexists66-openimageqc.md) — unverified / READMEのHTMLダウンロード先は matekate1995/OpenImageQC で、対象リポジトリの所有者と異なる。配布物と対象リポジトリの同一性は不明。画像比較の推薦は参考値であり、精細度・人体構造・権利・販売先の審査通過は保証されない。
@@ -11805,6 +11839,7 @@
 - [ttf-home](entries/model-serving/oguzeldereli-ttf-home.md) — unverified / README сообщает о скоростях, точности и качестве аудио, но это заявления автора; независимая проверка не проводилась. Лицензия репозитория не указана в измеренных данных. GitHub APIでライセンスを確認できていません。
 - [D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding](entries/model-serving/fudan-generative-vision-d3d.md) — unverified / ベンチマーク表の性能値はREADME記載の条件下での報告であり、独立検証はしていない。GPUやモデルの必要容量など、README抜粋で確認できない実行条件は不明。
 - [FLACT](entries/model-serving/fashffffffff-flact.md) — unverified / README記載の性能値と動作条件は作者の報告。独立した再現性確認は未実施。
+- [Local AI field notes](entries/model-serving/pratikgx-local-ai-field-notes.md) — unverified / 投稿文のGemma 4 E2B、LiteRTのApple Core AI/Metal比較値は、添付READMEでは確認できないため、リポジトリの検証結果としては扱わない。README記載のベンチマーク手順も独立実測ではない。ライセンスはGitHub測定値でunknown。 GitHub APIでライセンスを確認できていません。
 - [Pusula](entries/model-serving/ferhat-yasinoglu-pusula.md) — unverified / READMEの対応プロバイダー数、無料枠の規模、圧縮による節約率などは作者の記載であり、独立確認していない。実際の無料枠や利用可否はプロバイダーの条件に依存する。
 - [Shifter](entries/model-serving/yufenghuang-shifter.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Volta Max uPLIft: DeepSeek-V4.1-Flash-1017 on 8×V100-SXM2](entries/model-serving/proprietarylegal-volta-max-uplift-fp4-deepseek-v4.1-flash-1017-nvfp4-8xv100-sxm2.md) — unverified / 性能・品質の測定値はREADMEに記載された作者側の報告であり、独立検証はしていない。READMEが案内する配布パッケージの内容・取得条件、および記載構成の第三者環境での再現性は未確認。
@@ -11850,6 +11885,7 @@
 - [automoe](entries/model-serving/grumd-automoe.md) — unverified / ライセンスはGitHub APIで不明。利用・再配布条件は確認できない。 GitHub APIでライセンスを確認できていません。
 - [dr-triton](entries/model-serving/grawnchtoader-dr-triton.md) — unverified / READMEに記載された機能・性能は配布者の説明で、独立検証はしていません。ライセンスはGitHub API上で不明です。 GitHub APIでライセンスを確認できていません。
 - [octoling](entries/model-serving/mikan-919-octoling.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [ummInfer](entries/model-serving/thinkseek-umminfer.md) — unverified / README記載の性能値、デモ、ベンチマーク結果は作者による主張であり、独立検証していない。提示されたREADME抜粋では、依存関係と実行条件を確認できない。
 - [Mistral5-NemoChonk-Preview](entries/model-serving/shisa-ai-mistral5-nemochonk-preview.md) — unverified / README記載のベンチマーク、品質評価、正確性確認はリポジトリ作者の報告であり、独立に検証されていません。記載された手順の実用性・再現性も未確認です。
 - [sculptattention-executorch](entries/model-serving/fsn007fsn007-sculptattention-executorch.md) — unverified / 研究版。速度・品質は作者の測定報告。既定設定では複数needle検索で品質低下が報告され、260Kの品質は未測定。128K付近はRTX 4090、1M付近はH100での測定のため倍率の直接比較には注意。
 - [Basalt Ampere Next](entries/model-serving/nevern1y-basalt-ampere-next.md) — unverified / READMEのベンチマークは作者側の報告で、per-request測定データは公開リリース前のエンジンによるものと明記されている。公開版で同じ性能が得られるかは確認できない。
@@ -13074,6 +13110,7 @@
 - [AI 科研入门指南](entries/other/takamatsu-hikaru-ai-research-guide.md) — unverified / ライセンスはREADMEから確認できず、利用・再配布条件は不明。 GitHub APIでライセンスを確認できていません。
 - [Hyra Results](entries/other/tencent-hunyuan-hyra-results.md) — unverified / READMEでライセンス情報を確認できず、API上のライセンス値もunknown。利用・再配布条件は不明。各成果の独立再現や記載結果の妥当性は、このREADMEだけでは確認できない。 GitHub APIでライセンスを確認できていません。
 - [RealWorldMC](entries/other/teddy563-realworldmc.md) — unverified / Google/Cesium等の認証情報が必要で、地図利用に費用が発生する場合があります。料金・利用上限はプロバイダーや利用状況に依存します。READMEによるとmacOS/LinuxではNode.js 22以上が必要で、これらのOSでのゲームプレイ試験は未完了です。他のMinecraftビルドは実験的で機能が少なく、Bedrock・モバイル・Forge・NeoForgeは非対応です。
+- [GeoMeshy](entries/other/lucasluchetta-geomeshy.md) — unverified / 一次資料で未確認: 技術背景・有効性・実行条件。
 - [Mars Editor（火星编辑器）](entries/other/whyubel1eve-mars-editor-web.md) — unverified / ライセンスは確認できていない。日本語を含む対応言語はREADMEから確認できない。公众号への画像貼り付け時に原状が保たれるという記述は作者の実測報告で、独立検証は未確認。 GitHub APIでライセンスを確認できていません。
 - [Pixelium Design](entries/other/shika-works-pixelium-design.md) — unverified / READMEには必要なVue・Node.jsのバージョンなど具体的な実行条件の記載がありません。
 - [UiUi](entries/other/ktiays-uiui.md) — unverified / 一次資料で未確認: 技術背景。
@@ -13253,6 +13290,7 @@
 - [VibeTextureDesigner](entries/other/vinicortez-vibetexturedesigner.md) — unverified / 依存パッケージの詳細と完全なインストール手順は取得範囲では確認できない。品質やチェック結果は作者の報告に基づき、独立検証は未実施。
 - [FossFLOW](entries/other/grujowmi-fossflow.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [LatentFlow](entries/other/alisson-anjos-latentflow.md) — unverified / READMEではearly previewとされ、マルチGPU検証表は6モデルファミリーの2×A40構成を対象としています。3～8 GPU構成とRTX 5090でのマルチGPU動作は未検証と記載されています。その他の機能・性能の説明もREADMEの記述として扱い、独立確認済みとはしていません。
+- [PixilUI Icons](entries/other/pixilui-pixilui-icons.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [PlayBridge](entries/other/ramalhoboss-playbridge.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Tree-Ising](entries/other/thequantumgoat-tree-ising.md) — unverified / ライセンスは取得情報でunknownです。READMEの参照結果は掲載された実験値であり、この確認では再実行・独立検証していません。 GitHub APIでライセンスを確認できていません。
 - [Game Workshop（游戏工坊）](entries/other/95276657ccc-game-workshop.md) — unverified / READMEでは、剣の例に使われている朱雀テクスチャの提供元ライセンスは未確認とされています。商用利用前に条件を確認するか、自分のテクスチャに置き換えてください。
@@ -13303,6 +13341,7 @@
 - [RYŪMON · 竜門](entries/other/florencvv-ryumon.md) — unverified / READMEに記載された描画速度・所要時間・成果物のサイズなどは投稿者の説明であり、独立実測ではない。
 - [SoMarkDown Viewer](entries/other/somarkai-somarkdownviewer.md) — unverified / 一次資料で未確認: 有効性。
 - [环球寻物](entries/other/aehyok-tripo.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [ARTEX Guard](entries/other/andymunro-gif-artex-guard.md) — unverified / Windowsの--liveは、作者によると模擬出力を使った単体テストでのみ検証され、実機では未実行です。検出結果はARTEX感染の確定を意味せず、ポートなどの一致には正常なソフトウェアが含まれる可能性があります。
 - [Centurion](entries/other/robertodure-centurion.md) — unverified / READMEにはライセンス表示がなく、API計測値もlicense=unknown。Jevの評価品質や実環境での効果は独立確認していない。 GitHub APIでライセンスを確認できていません。
 - [CoreHostCP](entries/other/dt2bapps-corehostcp.md) — unverified / 更新前スナップショット、ヘルスチェック、ワンクリックでの復元などは公式READMEの説明に基づくもので、独立した実用性・再現性の確認はありません。投稿者はプロジェクトを初期のコミュニティ共同開発段階と述べていますが、READMEだけでは安定性を確認できません。 GitHub APIでライセンスを確認できていません。
 - [Directed Workbench](entries/other/directed-games-workbench.md) — unverified / 一次資料で未確認: 技術背景。
@@ -13500,6 +13539,7 @@
 - [Awesome GPT-6.3 Astra Prompts](entries/prompt-design/beatapi-awesome-gpt-6-3-astra-prompts.md) — unverified / ライセンスはGitHub APIでunknown。READMEが「verified finished-frame preview」「reproducible engineering blueprints」と述べる内容の独立確認、および設計例の実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [Grok Bot Teams](entries/prompt-design/ellelion-botteams.md) — unverified / ['Grok Bot上での導入成功率、生成結果、実行時の料金、最新リリースは未確認。コネクタごとの動作も実機では確認していない。']
 - [Awesome Astra Video Prompts](entries/prompt-design/luxrealgrowth-awesome-astra-video-prompts.md) — unverified / README記載のプロンプトや制作手順について、実用性・再現性は独立に確認していない。READMEは配布ライセンスをCC BY 4.0と表示しているが、LICENSEファイルとの照合は未実施。 GitHub APIでライセンスを確認できていません。
+- [douyin-ai-ecommerce-skill](entries/prompt-design/allenzhan0707-douyin-ai-ecommerce-skill.md) — unverified / READMEは「跨品类验证」と説明するが、検証方法や結果は提示されていない。生成内容の実用性・再現性は独立確認されていないため、商品情報、価格、効果、規約適合性は利用者が確認する必要がある。動画生成・編集・公開は別ツールで行う。
 - [pi-promptimize](entries/prompt-design/dimitritholen-pi-promptimize.md) — unverified / READMEによると非公開リポジトリのため、Gitのアクセス権が必要。実用性・再現性は未確認（unverified）。モデル利用料金は未確認。
 - [GUntilB/Anima-Prompt-Generator](entries/prompt-design/guntilb-anima-prompt-generator.md) — unverified / 33.8kタグ/7.5k別名はREADME自己申告で未検証。原チェック時は作成直後の小規模プロジェクト。GPL-3.0と使用モデルの条件を分ける。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [BotKits](entries/prompt-design/botkitsdev-botkits.md) — unverified / 一次資料で未確認: 本文に記載した事項。
@@ -13685,6 +13725,7 @@
 - [chibi-tts](entries/tts-audio/simulacra-inc-chibi-tts.md) — unverified / 投稿者が述べるv0.2.0での約1.5倍の高速化、CPU環境、音声が変わらないという比較は、提示されたREADMEでは確認できない。READMEのブラウザ実行は別リポジトリのchibi-runtimeに言及しており、投稿のデモやMecari検証用ボタンの詳細も確認できない。
 - [Chotu-TTS](entries/tts-audio/zhu-j-faceonlive-chotu-tts.md) — unverified / unverified。速度・初回音声遅延は作者の報告値。実用性と再現性は未確認。日本語対応は添付READMEから確認できない。
 - [irodori-cpu](entries/tts-audio/nyosegawa-irodori-cpu.md) — unverified / READMEでは、本人の同意なく他人の声をまねること、および人をだます音声の作成を禁止しています。モデルの利用前に各モデルカードの倫理上の制限を確認してください。
+- [Pokka](entries/tts-audio/bgub-pokka.md) — unverified / リポジトリのライセンスは確認できず、投稿文の「コードと重みはApache-2.0」という主張はREADMEで裏付けられていない。重みの利用条件も不明。 GitHub APIでライセンスを確認できていません。
 - [Persian ASR: Nemotron streaming, fine-tuned for Persian (Farsi)](entries/tts-audio/mallahyari-nemotron-asr-streaming-farsi.md) — unverified / 評価値はREADMEに記載された作者報告であり、独立に再測定していない。モデル重みはApache-2.0ではなく、README記載のOpenMDW-1.1。
 - [HachiMic（哈基麦）](entries/tts-audio/hajimi0721owo-hachimic.md) — unverified / Apache-2.0は独自コードに適用。参考音声には別の利用条件があり、音色販売・有料合成・代配には書面同意が必要。Windows 11一般事務用PCのCPU速度、Windows 1.7B、他のGPU、完全なオンライン初回インストール、実マイク・スピーカーの体験はREADMEで検証待ちとされる。
 - [WaveGen](entries/tts-audio/sh-lee-prml-wavegen.md) — unverified / ライセンスはGitHub APIでunknown。READMEの確認できた範囲にもライセンス条件の記載がないため、利用条件は不明。 GitHub APIでライセンスを確認できていません。
