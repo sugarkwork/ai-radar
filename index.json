@@ -1,5 +1,5 @@
 {
-  "count": 7883,
+  "count": 7895,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17286,6 +17286,24 @@
       ],
       "fetched_at": "2026-12-21T22:58:47.689468+00:00",
       "path": "articles/2026-12-19-author-blender-3d.md"
+    },
+    {
+      "name": "Blenderで軽量化・ベイクし、WebGL2で描くミニチュア配達ゲームの制作記録",
+      "genre": "3d-motion",
+      "url": "https://x.com/fuzzwaa/status/2135855222354546728",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ポリゴン数やiPhone 17での動作、描画性能は著者の投稿に記載された内容で、独立した実測・再現確認はしていない。投稿時点ではレベル1の試作で、低性能端末向けの最適化中とされる。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2136096091473162429"
+      ],
+      "fetched_at": "2026-12-24T19:35:17.876141+00:00",
+      "path": "articles/2026-12-23-author-blender-webgl2.md"
     },
     {
       "name": "BlenderとClaude Opus 5.5でスタイライズドキャラクターを作成・アニメーションする手順",
@@ -51414,6 +51432,24 @@
       "path": "articles/2026-12-18-author-muse-glimmer-1.5.md"
     },
     {
+      "name": "Muse 互联玩法全解析：多人 Spaces 与多人聊天室（附开源实测教程）",
+      "genre": "article",
+      "url": "https://x.com/i/article/2135691856163831808",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "接続・共有Space・商談の効果や同期の様子は著者による報告で、独立検証は未確認。記事記載の手順の実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/wolverheeheeine/status/2135915847499805116"
+      ],
+      "fetched_at": "2026-12-24T19:42:50.921480+00:00",
+      "path": "articles/2026-12-23-author-muse-spaces.md"
+    },
+    {
       "name": "Muse×LINEで通知に埋もれた情報を拾う方法",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2118866547133632560",
@@ -78197,6 +78233,35 @@
       "summary": "エージェントとモデルサーバーの間にローカルプロキシを置き、ツール呼び出しを検査する。未宣言ツールや会話に現れないホストへのアクセスなどを確認し、atif-scanの検知結果や任意の判定モデルに基づいて遮断できる。--log-onlyでは遮断候補を記録する。軌跡データの資格情報や指定した秘密値などをマスクするscrub、"
     },
     {
+      "name": "whatsmyagentdoing",
+      "genre": "coding-agent",
+      "url": "https://github.com/Charonyuu/whatsmyagentdoing",
+      "repo": "Charonyuu/whatsmyagentdoing",
+      "license": "MIT",
+      "stars": 415,
+      "language": "JavaScript",
+      "created": "2026-10-23",
+      "updated": "2026-12-23",
+      "forks": 77,
+      "open_issues": 0,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 15324,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2123302754978537686"
+      ],
+      "fetched_at": "2026-12-24T19:47:19.295514+00:00",
+      "path": "entries/coding-agent/charonyuu-whatsmyagentdoing.md",
+      "summary": "Claude Code、Codex、Gemini CLIなどのローカルセッションを読み取り、状態、実行中のツール、最近の会話、利用状況をブラウザー上のオフィス画面に表示する。通知、停滞表示、セッション再開コマンドのコピー、日次レポートにも対応するとREADMEに記載。"
+    },
+    {
       "name": "Video Studio Skill",
       "genre": "coding-agent",
       "url": "https://github.com/aaitor/skill-video-studio",
@@ -78561,6 +78626,37 @@
       "fetched_at": "2026-12-24T04:23:07.761110+00:00",
       "path": "entries/coding-agent/smokeeaasd-flawless-ui-ux.md",
       "summary": "READMEでは、製品の対象ユーザー、コンテンツ、アイデンティティに沿って、Web・ネイティブモバイル・デスクトップの画面を作成、再設計、改善、レビューするためのUI/UX設計スキルと説明されています。ローカルCLIは選択したソースファイルやブラウザー画面を調べ、問題の発見や修正確認に使える観察結果を提供します。"
+    },
+    {
+      "name": "HD-2D 地图工坊（HD-2D World Builder）",
+      "genre": "coding-agent",
+      "url": "https://github.com/Return7-T/hd2d-world-builder",
+      "repo": "Return7-T/hd2d-world-builder",
+      "license": "MIT",
+      "stars": 377,
+      "language": "JavaScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-24",
+      "forks": 47,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 3208,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README称浏览器白模和Godot场景已测试，完整场景在Godot桌面端通过；Unity与Unreal完整流程尚未验证。README列出的Godot条件为4.8 Forward+。实际环境中的复现性及独立效果未确认。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2136136756970111073"
+      ],
+      "fetched_at": "2026-12-24T19:41:58.272223+00:00",
+      "path": "entries/coding-agent/return7-t-hd2d-world-builder.md",
+      "summary": "AIプログラミング助手向けのSkillで、自然言語の要望から屋外マップの複数ルート案を比較し、選んだ案を歩行可能な3D白模にできます。生成物はブラウザーで試走でき、GLBとGodotプロジェクトも出力します。地図データの検査、視点・遮蔽チェック、Blenderでの地面支持と頭上空間の確認用スクリプトも含みます。READ"
     },
     {
       "name": "v2",
@@ -83330,6 +83426,37 @@
       "summary": "Diorama SVG、Worlds、Pixel、Ditherの4種類のエージェントスキルを提供する。説明をもとに、インタラクティブなSVGイラスト、人物が動くミニチュアの物語、ディザ処理したピクセルアートなどを作成し、オフラインで開ける単一HTMLにする。READMEは各スキルの描画方式や出力サイズの目安も説明してい"
     },
     {
+      "name": "Game Localizer",
+      "genre": "coding-agent",
+      "url": "https://github.com/AllenXiao95/Game-Localizer",
+      "repo": "AllenXiao95/Game-Localizer",
+      "license": "GPL-3.0",
+      "stars": 45,
+      "language": "Python",
+      "created": "2026-08-10",
+      "updated": "2026-12-24",
+      "forks": 1,
+      "open_issues": 11,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 39,
+      "size_kb": 3759,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2136105827367100863"
+      ],
+      "fetched_at": "2026-12-24T19:35:30.082958+00:00",
+      "path": "entries/coding-agent/allenxiao95-game-localizer.md",
+      "summary": "ゲーム更新時にSQLite翻訳メモリと新しいリソースを照合し、既存のレビュー済み訳を再利用します。注意が必要な項目を表示し、元の形式でローカライズ済みファイルを生成します。CLI、Webダッシュボード、Windowsアプリで利用でき、Gettext PO/MO、ParaTranz JSON、Paradox YAMLに対"
+    },
+    {
       "name": "Pixel Worlds",
       "genre": "coding-agent",
       "url": "https://github.com/aimrdy/pixel-worlds",
@@ -88081,6 +88208,24 @@
       "fetched_at": "2026-11-09T12:08:41Z",
       "path": "links/coding-agent/code.claude.com-claude-code-dynamic-workflows.md",
       "summary": "1つの会話では捌ききれない規模の作業（コードベース全体のバグ掃討、500ファイルの移行、出典を突き合わせる調査）を、JavaScript のワークフロースクリプトに計画として持たせて実行するための Claude Code の機能。"
+    },
+    {
+      "name": "Claude Code×AIで月100万円の動画編集外注費を０円にした方法｜４ヶ月磨いた「3つの秘伝スキル」をコードごと全部公開｜AI編集の鍵は「ルール・工程・コード〖Codexにも対応〗",
+      "genre": "coding-agent",
+      "url": "https://note.com/chaen_channel/n/n832727984d27",
+      "published": "2026-09-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布ZIPの内容や記事記載の動作確認は独立検証していない。著者はWindows／Linux、有料API生成、実音声のMLX文字起こし、長尺での追加スキル全工程などが未検証と記載。外注費削減額などの効果は著者の報告であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/masahirochaen/status/2136028729143087212"
+      ],
+      "fetched_at": "2026-12-24T19:44:11.443835+00:00",
+      "path": "articles/2026-09-29-author-claude-code-ai-100-3-ai-codex.md"
     },
     {
       "name": "Claude CodeをDocker Sandboxesとherdrで動かし、GitHub認証情報を代理注入する手順",
@@ -99700,6 +99845,42 @@
       ],
       "fetched_at": "2026-12-24T16:23:44.538500+00:00",
       "path": "articles/2026-12-18-author-tron-dao-arabic-bittorrent-2027-1.md"
+    },
+    {
+      "name": "TradingView AI Copilotの使い方と主な用途",
+      "genre": "finance-quant",
+      "url": "https://www.tradingview.com/blog/en/ai-copilot-now-on-tradingview-61231/",
+      "published": "2026-09-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のAI ScreenerやMCP Serverに関するプラン条件・日次上限・ベータ状況、およびモデル選択と「effort」設定は、対象記事では確認できない。AI Copilot自体は公式記事によると有料プランに追加する別料金のアドオン。記事内の機能・効果説明はTradingViewの記述であり、独立した実機検証ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/DeLucaSolange/status/2123288128202973428"
+      ],
+      "fetched_at": "2026-12-24T19:42:50.478231+00:00",
+      "path": "articles/2026-09-28-author-tradingview-ai-copilot.md"
+    },
+    {
+      "name": "TradingView MCP now speaks Pine Script® and introduces MCP daily usage limits",
+      "genre": "finance-quant",
+      "url": "https://www.tradingview.com/blog/en/tradingview-mcp-pine-script-and-daily-limits-62532/",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はCopilot・Screener・MCPの利用条件を一括して有料プラン必須と説明しているが、確認した公式記事が説明するのはMCPの日次枠とAI subscriptionの扱い。各機能の全提供条件をこの記事だけでは確認できない。バックテストやAI出力は独立した成績検証ではなく、公式記事もAI出力が誤る可能性を明記している。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/DeLucaSolange/status/2123288128202973428"
+      ],
+      "fetched_at": "2026-12-24T19:43:41.134733+00:00",
+      "path": "articles/2026-11-16-author-tradingview-mcp-now-speaks-pine-script-and-introduces-mcp-daily-usage-limits.md"
     },
     {
       "name": "TriTaP-Bench: Loss Alignment and Cross-Country Generalisation in Effective Tax Rate Forecasting",
@@ -124441,6 +124622,37 @@
       "summary": "LLMルーターの配信と評価を行うフレームワーク。READMEによると、OpenAIクライアントの置き換えやOpenAI互換サーバーとして利用でき、クエリを強力なモデルと低コストなモデルの間で振り分ける。ルーターの追加や複数ベンチマークでの比較にも対応する。コスト削減や性能に関する数値はプロジェクト側のベンチマーク報告で"
     },
     {
+      "name": "Splash",
+      "genre": "model-serving",
+      "url": "https://github.com/incoai/splash",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「無料」「何もマシン外へ出ない」はREADMEだけでは確認できない。初回実行ではモデルと対応するdraftをダウンロードすると記載されており、エージェント全体の通信や料金条件もREADMEからは確定できない。",
+      "repo": "incoai/splash",
+      "stars": 4914,
+      "forks": 537,
+      "open_issues": 410,
+      "size_kb": 23598,
+      "language": "C++",
+      "created": "2026-09-18",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2123298979274203354"
+      ],
+      "fetched_at": "2026-12-24T19:37:07.071571+00:00",
+      "path": "entries/model-serving/incoai-splash.md",
+      "summary": "Apple silicon向けのローカル推論エンジン。READMEでは、OpenAI互換・Anthropic互換APIやClaude Code、Codexなどのコーディングエージェントから利用できるとしている。"
+    },
+    {
       "name": "Locally Uncensored",
       "genre": "model-serving",
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
@@ -145883,6 +146095,37 @@
       "summary": "自動運転システムの開発・学習・検証向けシミュレーション基盤です。センサー構成や環境条件を指定でき、都市レイアウト、建物、車両のデジタルアセットを提供するとREADMEに記載されています。"
     },
     {
+      "name": "Google OR-Tools",
+      "genre": "other",
+      "url": "https://github.com/google/or-tools",
+      "repo": "google/or-tools",
+      "license": "Apache-2.0",
+      "stars": 14747,
+      "language": "C++",
+      "created": "2015-02-21",
+      "updated": "2026-12-24",
+      "forks": 2632,
+      "open_issues": 134,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1321377,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「生成した面の解なし判定」ワークフローは投稿者の説明であり、このリポジトリの公式資料でゲーム面の例や再現結果までは確認できていない。解の有無を調べる手法としての実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2136077072611308021"
+      ],
+      "fetched_at": "2026-12-24T19:45:24.877905+00:00",
+      "path": "entries/other/google-or-tools.md",
+      "summary": "組合せ最適化のためのソフトウェア群。公式READMEはCP-SATを含む制約プログラミングソルバー、線形計画ソルバー、ナップサックや経路探索などのアルゴリズムを挙げている。投稿者は、ゲーム面の空間占有・障害物・クリア条件を数理制約にし、CP-SATで解のない面を検査する使い方を提案している。"
+    },
+    {
       "name": "Mitosis",
       "genre": "other",
       "url": "https://github.com/BuilderIO/mitosis",
@@ -156730,6 +156973,37 @@
       "fetched_at": "2026-12-23T15:01:16.832385+00:00",
       "path": "entries/other/openwebgal-webgal.md",
       "summary": "公式READMEは、WebGALスクリプトまたは可視化エディターを使ってビジュアルノベルを制作できると説明しています。オンラインデモ、ゲーム例、開発ドキュメント、可視化エディターのダウンロード先が案内されています。VS Code用プラグインでスクリプトの構文ハイライトを有効にでき、Pixi.jsでゲームにカスタム効果を"
+    },
+    {
+      "name": "Dialogue Manager 4",
+      "genre": "other",
+      "url": "https://github.com/nathanhoad/godot_dialogue_manager",
+      "repo": "nathanhoad/godot_dialogue_manager",
+      "license": "MIT",
+      "stars": 4069,
+      "language": "GDScript",
+      "created": "2022-01-26",
+      "updated": "2026-12-24",
+      "forks": 299,
+      "open_issues": 2,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 49,
+      "size_kb": 10207,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「stateless branching dialogue editor and runtime」と説明しつつ、Variables & State、Conditions & Mutationsの公式ドキュメントも案内している。このREADMEだけでは、投稿にあるNPCの記憶やタスク・好感度との具体的な連携手順までは確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2136057054754378120"
+      ],
+      "fetched_at": "2026-12-24T19:36:28.606884+00:00",
+      "path": "entries/other/nathanhoad-godot_dialogue_manager.md",
+      "summary": "Godot 4.6以降向けのアドオン。READMEは、ステートレスな分岐対話エディター兼ランタイムで、スクリプト風に対話を書いてゲームへ統合できると説明している。"
     },
     {
       "name": "GNM",
@@ -215680,6 +215954,24 @@
       "fetched_at": "2026-12-15T08:38:43Z",
       "path": "models/video-gen/sulphurai-sulphur-3.md",
       "summary": "公式READMEはSulphur 3をMiniMax H3ベースの動画生成モデルと説明している。投稿者はNSFW向けの全量微調整モデルで、特定の表現を改善したと述べているが、その効果は独立に確認していない。"
+    },
+    {
+      "name": "Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos",
+      "genre": "video-gen",
+      "url": "https://eyeline-labs.github.io/Swivel",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プロジェクトページは取得できず、記事の技術内容と公開日はarXiv掲載情報で確認。性能向上や人手評価の結果は論文著者の報告であり、独立検証ではない。論文は剛体部分を中心に扱い、多くの物体クリップを除外し、カメラ制御には対応しないと記載している。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ziyuchen_/status/2135829389678195199"
+      ],
+      "fetched_at": "2026-12-24T19:46:07.073202+00:00",
+      "path": "articles/2026-12-22-author-swivel-learning-rotation-aware-video-motion-control-from-real-world-videos.md"
     },
     {
       "name": "SyncStream: Implicit Two-View Video Streaming",
