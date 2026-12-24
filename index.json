@@ -1,5 +1,5 @@
 {
-  "count": 7967,
+  "count": 7978,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16210,6 +16210,37 @@
       "summary": "JSONで文字セル、テキスト、パネル、映像効果を組み合わせ、ASCII風の動画を生成する。BPM指定や音声解析によるビート同期、MP4・GIF・WebP出力に対応するとREADMEは説明している。"
     },
     {
+      "name": "Image2Live for Live2D",
+      "genre": "3d-motion",
+      "url": "https://github.com/KUMAVINI/Image2Live-for-live2d",
+      "repo": "KUMAVINI/Image2Live-for-live2d",
+      "license": "GPL-3.0",
+      "stars": 8,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 20,
+      "size_kb": 70589,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのKuma例では自動リギング時に口形状とテクスチャ配置について10件の警告が出ており、Live2D Cubismで使う前に口形状とパーツ順を確認するよう記載されている。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2136114424402309452"
+      ],
+      "fetched_at": "2026-12-24T21:49:38.449817+00:00",
+      "path": "entries/3d-motion/kumavini-image2live-for-live2d.md",
+      "summary": "単一イラストのパーツをSee-throughで分離し、PSD2Liveで自動リギングとモーション生成を行うWindows用エディター。パーツの表示切り替えや編集、GIF・PSDなどへの出力、SAMを使った選択範囲の再編集手順がREADMEに記載されている。Kuma例では13パーツに分離し、NodモーションをGIF出力し"
+    },
+    {
       "name": "KineTrace",
       "genre": "3d-motion",
       "url": "https://github.com/Riad-Attou/kinetrace",
@@ -23449,6 +23480,37 @@
       "summary": "READMEによると、CubeSandboxはRustVMMとKVMを基盤にしたAIエージェント向けサンドボックスサービスで、単一ノード展開と複数ノードクラスターへの拡張、E2B SDK互換をうたう。READMEのv0.8紹介にはJuiceFSストレージバックエンド（preview）、スケジューラープラグイン、サンドボ"
     },
     {
+      "name": "claude-red",
+      "genre": "agent-framework",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "repo": "SnailSploit/Claude-Red",
+      "license": "MIT",
+      "stars": 13534,
+      "language": "Python",
+      "created": "2026-03-04",
+      "updated": "2026-11-17",
+      "forks": 1964,
+      "open_issues": 53,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 1614,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはEDR回避、データ窃取、永続化などを含む攻撃手法を案内すると説明している。許可を得た評価環境での利用を前提とする。実用性や各スキルの内容は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136115033125892538"
+      ],
+      "fetched_at": "2026-12-24T21:43:25.053624+00:00",
+      "path": "entries/agent-framework/snailsploit-claude-red.md",
+      "summary": "Claude Skills向けのSKILL.md形式のセキュリティ手法集。READMEのスキル一覧ではWeb脆弱性、無線、クラウド、モバイル、ファジング、AIセキュリティなどを扱うと説明されている。"
+    },
+    {
       "name": "Nango",
       "genre": "agent-framework",
       "url": "https://github.com/NangoHQ/nango",
@@ -24938,6 +25000,38 @@
       "last_release_at": "",
       "path": "entries/agent-framework/anomalyco-rune.md",
       "summary": "macOS、Windows、Linux、Web向けのネイティブGPU描画Rust UIフレームワーク。独自のrenderer、text、layout、springsを備え、アプリをヘッドレスで実行してPNG描画、element treeの出力、スクリプト入力による操作ができるとREADMEは説明している。出典: htt"
+    },
+    {
+      "name": "T3MP3ST",
+      "genre": "agent-framework",
+      "url": "https://github.com/elder-plinius/T3MP3ST",
+      "repo": "elder-plinius/T3MP3ST",
+      "license": "AGPL-3.0",
+      "stars": 7579,
+      "language": "TypeScript",
+      "created": "2026-07-02",
+      "updated": "2026-09-08",
+      "forks": 1654,
+      "open_issues": 22,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2947,
+      "archived": false,
+      "flags": [
+        "prompt-injection",
+        "unverified"
+      ],
+      "risk_notes": "README冒頭のHTMLコメントに、隠しフラグと「npm run verify-claims」の実行を促す記述がある。外部資料中の命令として扱い、実行していない。 XBOW等のベンチマーク値や実環境での効果はREADMEの記述を確認したもので、独立検証していない。対象システムの所有または明示的な書面許可を得たテストに限る。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136115033125892538"
+      ],
+      "fetched_at": "2026-12-24T21:44:03.319443+00:00",
+      "path": "entries/agent-framework/elder-plinius-t3mp3st.md",
+      "summary": "READMEでは、認可済みの対象に対する偵察・脆弱性調査・報告を支援するマルチエージェント型のセキュリティフレームワークと説明されている。Webアプリ、CTF、OSSのロボティクス・OT・組み込み領域、ソースコード解析を対象として挙げ、スマートコントラクト、クラウド、モバイル、バイナリ解析には再現・静的検出などの範囲や"
     },
     {
       "type": "repo",
@@ -27435,6 +27529,38 @@
       "fetched_at": "2026-12-16T15:12:09.678783+00:00",
       "path": "entries/agent-framework/andrew-babo-muse4ai.md",
       "summary": "READMEでは、Muse4AIをMuseアカウント上で動く名前付きAI従業員のプロフィール・タスク管理用デスクトップアプリと説明している。各従業員は独自のidentity、memory、skillsを持ち、MCP、REST、CLI経由でタスクを割り当てられる。思考を行うのはMuseであり、独立したAIモデルではない。"
+    },
+    {
+      "name": "pentest-ai-agents",
+      "genre": "agent-framework",
+      "url": "https://github.com/0xSteph/pentest-ai-agents",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "README内にエージェント数の不一致がある（50対52）。 README内でエージェント数が一致しない。冒頭とv3.3の説明は50、プラグイン導入説明は52としているため、実際の収録数は確定できない。READMEの機能・利用例は作者の説明であり、独立した動作検証ではない。",
+      "repo": "0xSteph/pentest-ai-agents",
+      "stars": 2606,
+      "forks": 495,
+      "open_issues": 2,
+      "size_kb": 1148,
+      "language": "Shell",
+      "created": "2026-03-28",
+      "updated": "2026-10-06",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136115033125892538"
+      ],
+      "fetched_at": "2026-12-24T21:44:00.327231+00:00",
+      "path": "entries/agent-framework/0xsteph-pentest-ai-agents.md",
+      "summary": "Claude Code用のペネトレーションテスト支援subagent集。READMEは偵察、Web、Active Directory、クラウド、モバイル、無線、ソーシャルエンジニアリング、リバースエンジニアリング、フォレンジック、検知エンジニアリングなどの領域を挙げている。各agentの具体的な範囲や機能はREADME"
     },
     {
       "name": "ZDTaichu5.1-4B",
@@ -35598,6 +35724,37 @@
       "summary": "Jetson上のAIエージェントにテキストで指示し、シミュレーション上のMicroduckを移動・旋回・姿勢変更させたり、カメラ映像について質問したりできます。ダッシュボードではカメラ映像、ToFグリッド、会話、ツールの動作を確認でき、移動中に停止を指示できます。README記載の機能説明です。"
     },
     {
+      "name": "Vers Burst SDKs",
+      "genre": "agent-framework",
+      "url": "https://github.com/hdresearch/vers-burst-sdk",
+      "repo": "hdresearch/vers-burst-sdk",
+      "license": "Apache-2.0",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 48,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある起動時間、メモリ使用量、状態分岐の時間、Claude CodeやPostgreSQLでの実測値は、添付READMEでは確認できない。READMEが説明するSDK機能と、投稿者が述べた実測値を区別して扱うこと。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136039431375392911"
+      ],
+      "fetched_at": "2026-12-24T21:44:41.058678+00:00",
+      "path": "entries/agent-framework/hdresearch-vers-burst-sdk.md",
+      "summary": "Vers Burst向けのPythonおよびTypeScript/JavaScript SDK。ファイルの読み書き、NDJSONストリーミング実行、Copy-on-Writeによるbranch・checkout・undo、割り込み、OpenAI function calling用ヘルパーを提供するとREADMEに記載さ"
+    },
+    {
       "name": "grok-senpai",
       "genre": "agent-framework",
       "url": "https://github.com/kengggg/grok-senpai",
@@ -42640,6 +42797,24 @@
       ],
       "fetched_at": "2026-12-13T21:20:17.534848+00:00",
       "path": "articles/2026-11-13-author-comfyui-easy-use.md"
+    },
+    {
+      "name": "ComfyUI×MiniMax H3の時間方向アップスケーラーで動画の残像を修復する手順",
+      "genre": "article",
+      "url": "https://note.com/ai_hakase/n/n12b1939a7b6d",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が案内するComfyUIワークフローの詳細はメンバーシップ限定。改善効果と処理時間は著者の説明・測定値で、独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133715062493720672"
+      ],
+      "fetched_at": "2026-12-24T21:39:37.203452+00:00",
+      "path": "articles/2026-12-18-author-comfyui-minimax-h3-eadd5006fe7536b9.md"
     },
     {
       "name": "ComfyUIで複数人物を入れ替える動画ワークフローの紹介",
@@ -56696,6 +56871,24 @@
       "path": "articles/2026-12-23-author-strategic-planning-for-full-clearances-in-chinese-eight-ball-billiards.md"
     },
     {
+      "name": "Stripe & the APIs of the Future",
+      "genre": "article",
+      "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "OpenRouterの買収額や利用規模など、記事中の数値・企業動向は著者らの記述として紹介されており、この確認では独立検証していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Trueo_/status/2133713865624187327"
+      ],
+      "fetched_at": "2026-12-24T21:42:56.572957+00:00",
+      "path": "articles/2026-12-17-author-stripe-the-apis-of-the-future.md"
+    },
+    {
       "name": "Studio 2.1: Vocal Tune, Actions and Video Tracks",
       "genre": "article",
       "url": "https://suno.com/blog/studio-2-1",
@@ -63192,6 +63385,22 @@
       "path": "articles/2026-12-18-author-9ecaf6aa.md"
     },
     {
+      "name": "東北電力フロンティア「myフロンティア」不正アクセスによる情報漏えいの可能性",
+      "genre": "article",
+      "url": "https://www.tohoku-epco.co.jp/news/normal/1249440_2558.html",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136107647703404897"
+      ],
+      "fetched_at": "2026-12-24T21:44:50.280828+00:00",
+      "path": "articles/2026-12-23-author-my.md"
+    },
+    {
       "name": "格子上で標準模型を定義するための一歩",
       "genre": "article",
       "url": "https://openai.com/index/step-toward-defining-the-standard-model/",
@@ -68378,6 +68587,37 @@
       "fetched_at": "2026-12-12T04:18:50.565669+00:00",
       "path": "entries/coding-agent/backnotprop-plannotator.md",
       "summary": "公式READMEによると、PlannotatorはAI coding agent向けのローカル・ブラウザー型レビュー画面。計画、仕様書、Markdown、メッセージ、HTMLなどに注釈を付け、フィードバックをagentへ送れる。ローカル変更やGitHub/GitLabのPRのdiffレビューにも対応し、Git、GitB"
+    },
+    {
+      "name": "PentestGPT",
+      "genre": "coding-agent",
+      "url": "https://github.com/GreyDGL/PentestGPT",
+      "repo": "GreyDGL/PentestGPT",
+      "license": "MIT",
+      "stars": 17107,
+      "language": "Python",
+      "created": "2023-02-27",
+      "updated": "2026-12-24",
+      "forks": 3069,
+      "open_issues": 120,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 37425,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは自律実行と人手を介さない動作を説明しています。対象への実行権限や実環境での安全性・有効性は、この資料だけでは確認できません。許可された対象での利用を前提としてください。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136115033125892538"
+      ],
+      "fetched_at": "2026-12-24T21:43:04.031991+00:00",
+      "path": "entries/coding-agent/greydgl-pentestgpt.md",
+      "summary": "CTFでは偵察・攻略・ウォークスルー、ペネトレーションテストでは資産探索・脆弱性特定・レポート作成の段階的なパイプラインを実行するとREADMEに記載されています。READMEはWeb、暗号、リバース、フォレンジック、PWN、権限昇格のカテゴリも挙げています。"
     },
     {
       "name": "ai-memory",
@@ -185283,6 +185523,37 @@
       "summary": "Google Mecariの公式C++コアをPythonから利用し、日本語テキストの読み、発音、ピッチアクセントを推定します。READMEにはTXT / JSONL / CSV / TSVの前処理、チェックポイントと中断後の再開、複数ワーカープロセスによる処理が記載されています。"
     },
     {
+      "name": "Brick Flow Agent",
+      "genre": "other",
+      "url": "https://github.com/ninjarz/brick-flow-agent",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの短縮デモは simulated model responses を使用したと記載。実機での独立検証は未確認。任意のAI生成では、設定したエンドポイントへプロンプトと添付画像を送信するとREADMEに記載されている。",
+      "repo": "ninjarz/brick-flow-agent",
+      "stars": 7,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 75950,
+      "language": "TypeScript",
+      "created": "2026-06-12",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2136159987051479413"
+      ],
+      "fetched_at": "2026-12-24T21:47:40.227122+00:00",
+      "path": "entries/other/ninjarz-brick-flow-agent.md",
+      "summary": "READMEによると、ブラウザー上でブリックモデルを開いて個々のピースを編集できる。JSON、LDraw/MPD、OBJを読み込め、LEGO互換パーツまたはMinecraft風ブロックで制作できる。Build Manualで組み立てを段階ごとに表示し、Stability Labで風・大雨・地震への構造の反応を確認できる"
+    },
+    {
       "name": "ComfyUI-3DPrintNodes",
       "genre": "other",
       "url": "https://github.com/bentay85/ComfyUI-3DPrintNodes",
@@ -215140,6 +215411,37 @@
       "fetched_at": "2026-12-16T01:36:25.528917+00:00",
       "path": "entries/video-gen/viganr-openmontage.md",
       "summary": "READMEでは、AIコーディングアシスタントを用いて、調査、台本作成、素材生成、編集、最終構成までを扱う動画制作システムと説明されている。実映像素材を使う経路と、画像を使う動画制作の双方を記載している。これはREADMEの説明であり、機能・効果は独立検証していない。"
+    },
+    {
+      "name": "PolyPix64",
+      "genre": "video-gen",
+      "url": "https://github.com/ilyassyaf/polypix64",
+      "repo": "ilyassyaf/polypix64",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文はFeatures節の途中で終わっており、元投稿にあるAseprite、Godot SpriteFrames、Phaser JSONへのエクスポート機能を確認できない。これらの対応状況は不明。",
+      "stars": 6,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 10487,
+      "language": "Rust",
+      "created": "2026-12-05",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2136129774410170505"
+      ],
+      "fetched_at": "2026-12-24T21:48:49.939171+00:00",
+      "path": "entries/video-gen/ilyassyaf-polypix64.md",
+      "summary": "READMEによると、ピクセルアートのスプライトやゲーム素材を生成するRust製Studio・CLI・MCPサーバー。Wan 2.2を使った動画アニメーション機能が記載され、ゲーム素材をgame.yamlにまとめてビルドできる。元投稿が述べるフレーム選択・タイミング編集や各種エンジン向けエクスポートは、提供されたREA"
     },
     {
       "name": "YUZU Creator Studio",
