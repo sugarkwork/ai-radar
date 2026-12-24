@@ -1494,7 +1494,7 @@
 - [X: benzyfun の投稿](https://x.com/benzyfun/status/2123088484118184446)
   - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/librosa/librosa>。
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
-  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
+  - 公開に必須の根拠がそろっていません。
 - [X: bdsqlsz の投稿](https://x.com/bdsqlsz/status/2133844554252210389)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: bdsqlsz の投稿](https://x.com/bdsqlsz/status/2133844550653452699)
@@ -1539,6 +1539,8 @@
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
 - [X: awe0_io の投稿](https://x.com/awe0_io/status/2133860621389287743)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/shanraisshan/claude-code-best-practice>。
+- [X: awe0_io の投稿](https://x.com/awe0_io/status/2133803555979170065)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: aryarya の投稿](https://x.com/aryarya/status/2135573002117173732)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2135921904758263911)
@@ -2176,6 +2178,8 @@
   - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: PiQMarkets の投稿](https://x.com/PiQMarkets/status/2123034144158736691)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: Phantom_202601 の投稿](https://x.com/Phantom_202601/status/2123162021676110200)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: PREVERStudio の投稿](https://x.com/PREVERStudio/status/2135858425347428577)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: OrcaCyberHQ の投稿](https://x.com/OrcaCyberHQ/status/2133805440433783129)
