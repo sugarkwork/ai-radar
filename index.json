@@ -1,5 +1,5 @@
 {
-  "count": 7747,
+  "count": 7762,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -33477,6 +33477,37 @@
       "summary": "READMEは、連続したカメラ映像を受け取り、応答するタイミングを判断し、ストリーミング音声で返答する構成を説明している。ブラウザー画面、ツール実行機能、デプロイスクリプトを含む。利用者は映像について質問し、画面上に描画する操作もできる。これらはREADMEの説明に基づく機能で、独立した実機検証はしていない。"
     },
     {
+      "name": "Agent-Venus",
+      "genre": "agent-framework",
+      "url": "https://github.com/inclusionAI/Agent-Venus",
+      "repo": "inclusionAI/Agent-Venus",
+      "license": "Apache-2.0",
+      "stars": 47,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 331869,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは起動例を設定確認に基づくものとし、GPUでのエンドツーエンド推論は未検証としている。投稿文のベンチマーク数値・比較結果は、提示されたREADME本文では確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Yudian_Zero/status/2135968281844707605"
+      ],
+      "fetched_at": "2026-12-24T18:01:00.780135+00:00",
+      "path": "entries/agent-framework/inclusionai-agent-venus.md",
+      "summary": "公式READMEは、Agent-Venusをツール、ファイル、ブラウザー、デスクトップアプリを扱うマルチモーダルMoEエージェントモデル群と説明している。35B/3B active と125B/6B activeのモデル重みへのリンクを案内している。"
+    },
+    {
       "name": "Auto-xhs",
       "genre": "agent-framework",
       "url": "https://github.com/zr9959/auto-xhs",
@@ -36501,6 +36532,22 @@
       ],
       "fetched_at": "2026-12-22T06:49:34.669263+00:00",
       "path": "articles/2026-10-06-author-a-gauge-invariant-measure-for-lattice-chiral-fermions.md"
+    },
+    {
+      "name": "A harmonised multiscale dataset of human and Earth systems across political jurisdictions",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38928",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136146274285981734"
+      ],
+      "fetched_at": "2026-12-24T18:00:57.525732+00:00",
+      "path": "articles/2026-12-23-author-a-harmonised-multiscale-dataset-of-human-and-earth-systems-across-political-juri.md"
     },
     {
       "name": "A proof of the Aaronson-Ambainis conjecture",
@@ -43344,6 +43391,24 @@
       "path": "articles/2023-03-24-author-fantasia3d-disentangling-geometry-and-appearance-for-high-quality-text-to-3d-con.md"
     },
     {
+      "name": "Farsight: A Database-Native Framework for LLM-Backed Query Processing",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38503",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。論文に記載された機能・性能・正確性の主張について、独立した実装確認や再現性は未確認。正確性の主張には、モデル出力が列に宣言したドメイン内にあるという条件が付く。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136148132572397896"
+      ],
+      "fetched_at": "2026-12-24T17:55:59.776359+00:00",
+      "path": "articles/2026-12-23-author-farsight-a-database-native-framework-for-llm-backed-query-processing.md"
+    },
+    {
       "name": "Farther the Shift, Sparser the Representation: Analyzing OOD Mechanisms in LLMs",
       "genre": "article",
       "url": "https://arxiv.org/abs/2603.03415",
@@ -43554,6 +43619,24 @@
       "path": "articles/2026-12-18-author-flash4dgs-fast-and-compact-4d-gaussian-splatting-for-dynamic-scene-rendering.md"
     },
     {
+      "name": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.39343",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文記載の性能値・効果は著者らの報告で、独立した実測としては確認していない。実用環境での動作および再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136146228291186735"
+      ],
+      "fetched_at": "2026-12-24T18:01:37.855158+00:00",
+      "path": "articles/2026-12-23-author-flashadapter-kv-post-training-cross-layer-latent-indexing-for-ssd-based-sparse-a.md"
+    },
+    {
       "name": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
       "genre": "article",
       "url": "https://arxiv.org/abs/2307.08691",
@@ -43622,6 +43705,24 @@
       ],
       "fetched_at": "2026-12-23T02:28:24.009045+00:00",
       "path": "articles/2026-11-06-author-flex-rsi-benchmarking-recursive-self-improvement-of-frontier-agents.md"
+    },
+    {
+      "name": "Flexible Flows for Biological Sequence Design",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2606.10543",
+      "published": "2026-06-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能評価は著者らの論文内の報告であり、独立した再現・検証は未確認。実用性や再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136147868117291162"
+      ],
+      "fetched_at": "2026-12-24T17:59:16.685359+00:00",
+      "path": "articles/2026-06-09-author-flexible-flows-for-biological-sequence-design.md"
     },
     {
       "name": "FlowTranslator: Training-Free In-Image Machine Translation with Flow-Based Editing",
@@ -43711,6 +43812,40 @@
       "path": "articles/2026-11-16-author-forceharness-turning-force-into-action-and-physics-for-frozen-frontier-models.md"
     },
     {
+      "name": "FortranからJAXへのGEOSルーチン変換におけるATOM-Translateの評価",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.33732",
+      "published": "2026-12-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136147465594105885"
+      ],
+      "fetched_at": "2026-12-24T17:59:40.495712+00:00",
+      "path": "articles/2026-12-20-author-fortran-jax-geos-atom-translate.md"
+    },
+    {
+      "name": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金、利用者数、推論コスト、製品機能は記事中で創業者が述べた内容を含み、独立した実測結果ではありません。記事公開時点では新製品は販売開始前と記載されています。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/OLDPANN/status/2136077818262061209"
+      ],
+      "fetched_at": "2026-12-24T17:53:59.928302+00:00",
+      "path": "articles/2026-12-22-author-friend-s-ai-pendant-now-does-errands-for-a-whopping-999-a-month.md"
+    },
+    {
       "name": "From Disney To TikTok—Director Paul Becker Uses AI To Plan His First Vertical Drama",
       "genre": "article",
       "url": "https://tollbit.forbes.com/sites/maureenkerr/2026/12/21/from-disney-to-tiktok---director-paul-becker-uses-ai-to-plan-his-first-vertical-drama/",
@@ -43779,6 +43914,24 @@
       ],
       "fetched_at": "2026-12-21T16:21:22.232081+00:00",
       "path": "articles/2026-12-07-author-from-raw-text-to-universal-dependencies-revisited-monolingual-versus-multilingua.md"
+    },
+    {
+      "name": "From Uncertain to Safe: Conformal Adaptation of Diffusion Models for Safe PDE Control",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2502.02205",
+      "published": "2025-02-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "安全制約の充足や他手法との性能比較は論文著者による評価結果であり、独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136146412794466799"
+      ],
+      "fetched_at": "2026-12-24T18:00:59.441970+00:00",
+      "path": "articles/2025-02-04-author-from-uncertain-to-safe-conformal-adaptation-of-diffusion-models-for-safe-pde-con.md"
     },
     {
       "name": "From better models to faster inference with Etched",
@@ -54601,6 +54754,24 @@
       "path": "articles/2026-11-27-author-skill-engineering-hooks-why-claude-ignores-your-claude.md-and-the-fix-it-can-t-s.md"
     },
     {
+      "name": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38463",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された数値は論文の実験条件下での著者報告であり、独立した再現・実用環境での有効性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136145574076223748"
+      ],
+      "fetched_at": "2026-12-24T18:02:14.578703+00:00",
+      "path": "articles/2026-12-23-author-skill-lock-in-silent-retirement-failures-in-self-evolving-llm-skill-libraries.md"
+    },
+    {
       "name": "Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.00544",
@@ -55545,6 +55716,22 @@
       ],
       "fetched_at": "2026-12-23T04:23:56.975353+00:00",
       "path": "articles/2026-12-16-author-the-modular-geometric-brain-weights-only-frontier-mri-cortex-paper-iii-v49.0.md"
+    },
+    {
+      "name": "The Price of Noise in Online Imitation Learning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38141",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136147973004243043"
+      ],
+      "fetched_at": "2026-12-24T17:57:13.152652+00:00",
+      "path": "articles/2026-12-23-author-the-price-of-noise-in-online-imitation-learning.md"
     },
     {
       "name": "The RSI Tax: When Recursive Self-Improvement Is Not Worth the Cost",
@@ -57222,6 +57409,24 @@
       ],
       "fetched_at": "2026-12-22T07:06:44.925958+00:00",
       "path": "articles/2026-12-21-author-vercel-skills.sh.md"
+    },
+    {
+      "name": "Verifiable Agentic Traffic Class: A Policed Quality-of-Service Mechanism for Agentic AI Traffic, Evaluated from Simulation to Real-Kernel Adversarial Testing",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.14211",
+      "published": "2026-11-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果は合成トラフィックまたはサンドボックス規模の評価に基づく。論文自身も、エージェントらしい通信パターンを模倣するスプーファーを分類器が見逃した例や、ネットワーク遅延を加えるとタイミング特徴が識別に使えなくなった例を報告している。一般環境での有効性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136145938682929638"
+      ],
+      "fetched_at": "2026-12-24T18:02:05.290641+00:00",
+      "path": "articles/2026-11-10-author-verifiable-agentic-traffic-class-a-policed-quality-of-service-mechanism-for-agen.md"
     },
     {
       "name": "Veritas: A Verifier Generation Harness for Agent Tasks",
@@ -90512,6 +90717,24 @@
       ],
       "fetched_at": "2026-12-24T17:15:41.238219+00:00",
       "path": "articles/2026-11-15-author-swe-cowork-benchmarking-coding-agents-as-digital-employees-in-organizations.md"
+    },
+    {
+      "name": "Scaling Batch API: reliable and half-price inference at scale",
+      "genre": "eval",
+      "url": "https://openrouter.ai/blog/announcements/batch-api-update/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "料金削減率、処理時間、利用規模などの数値はOpenRouterによる自社サービスの報告で、独立検証は未確認。料金や性能はモデル・プロバイダー・キャッシュ条件などで変わる。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/OLDPANN/status/2136073494450581690"
+      ],
+      "fetched_at": "2026-12-24T17:54:04.497448+00:00",
+      "path": "articles/2026-12-21-author-scaling-batch-api-reliable-and-half-price-inference-at-scale.md"
     },
     {
       "name": "Stanford CS329Z 講義13「Evaluation Fundamentals & Benchmark Design」スライド",
@@ -129429,6 +129652,24 @@
       "summary": "GLM-5.4をベースに、拒否応答を減らす編集を施したと配布者が説明するテキスト専用GGUFモデル。モデルカードにはIQ1_M量子化版をllama.cppで起動する手順がある。画像入力には対応しない。"
     },
     {
+      "name": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+      "genre": "model-serving",
+      "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GB300上の性能値は記事記載の構成・AgentX条件に依存する。投機デコードの受理長はSPEED-Benchの合成コーディング条件で測定され、再生トラフィック上の測定ではない。RLの一致結果も記事著者の報告であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/OLDPANN/status/2136116788790169678"
+      ],
+      "fetched_at": "2026-12-24T17:53:25.162817+00:00",
+      "path": "articles/2026-12-23-author-glm-5.4-on-vllm-day-0-support-for-large-looped-model.md"
+    },
+    {
       "name": "GPUのメモリに収まらない巨大AIを高速化、CPUとメインメモリを活用する「FreeToken」が登場",
       "genre": "model-serving",
       "url": "https://xenospectrum.com/freetoken-glm-single-gpu-inference/",
@@ -130429,6 +130670,24 @@
       "fetched_at": "2026-12-23T22:05:51Z",
       "path": "models/model-serving/schlambo-mistral-5-nano-95b-a7b-unbound-ninfer.md",
       "summary": "nokeepのUnboundチェックポイントをNInfer v4形式に変換した配布物。NInferでローカル推論サーバーを起動し、OpenAI互換の /v1 エンドポイントからテキスト生成に利用できると配布元は説明している。配布者はRTX 3090 24 GB・RAM 32 GBで、コンテキスト上限262,144を設定"
+    },
+    {
+      "name": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving",
+      "genre": "model-serving",
+      "url": "https://vllm.ai/blog/2026-12-07-mixfusion",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は記事の著者による特定構成での測定報告であり、独立した実測ではありません。実際の効果は解像度構成や環境に依存するため、記事の手順に沿った再現測定が必要です。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/OLDPANN/status/2136123470866243627"
+      ],
+      "fetched_at": "2026-12-24T17:53:10.772200+00:00",
+      "path": "articles/2026-12-07-author-mixfusion-in-vllm-omni-mixed-resolution-batching-for-diffusion-serving.md"
     },
     {
       "name": "Mubit-Qwen4-35B-A3B-NGram-Memory-512",
@@ -177380,6 +177639,37 @@
       "fetched_at": "2026-12-23T14:55:34.741274+00:00",
       "path": "entries/other/benjilx-cli-kit.md",
       "summary": "公式READMEによると、入力された文字だけで端末向けの進捗表示24種とエージェント向けスピナー23種を表示できる。Python（tqdmあり・なし）、Node.js、Plop 3/4、Shellでの使用例が掲載されている。"
+    },
+    {
+      "name": "TapDrop",
+      "genre": "other",
+      "url": "https://github.com/0x1p0/TapDrop",
+      "repo": "0x1p0/TapDrop",
+      "license": "MIT",
+      "stars": 49,
+      "language": "Kotlin",
+      "created": "2026-11-05",
+      "updated": "2026-11-19",
+      "forks": 10,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 77,
+      "size_kb": 176114,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはmacOS 15以降、Apple silicon搭載Mac（ノッチまたはNFCステッカー）とAndroid 13以降を要件として掲げている。これらの機能・暗号化・動作に関する記述は作者の説明であり、独立検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2123283879477805058"
+      ],
+      "fetched_at": "2026-12-24T18:01:22.366979+00:00",
+      "path": "entries/other/0x1p0-tapdrop.md",
+      "summary": "AndroidとMac間で、画面上のページ、PDF、写真、動画、テキストなどを送信できるとREADMEは説明している。AndroidとMacの共有シート、共有クリップボード、ワンタイムコード、アプリごとの送信方法設定にも対応するとしている。転送は同一Wi-Fi上で行い、エンドツーエンド暗号化されるとの説明もある。"
     },
     {
       "name": "Terrace Lab",
