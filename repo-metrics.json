@@ -717,16 +717,16 @@
     "aaryan1524/visualize": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 52,
+      "commits_30d": 53,
       "commits_90d": 100,
-      "fetched_at": "2026-12-23T12:09:45Z",
-      "forks": 299,
+      "fetched_at": "2026-12-24T12:41:36Z",
+      "forks": 318,
       "last_release": "v4.0.0",
       "last_release_at": "2026-12-12",
-      "open_issues": 33,
-      "size_kb": 144214,
-      "stars": 2613,
-      "updated": "2026-12-23"
+      "open_issues": 43,
+      "size_kb": 176136,
+      "stars": 2758,
+      "updated": "2026-12-24"
     },
     "abdosarmini/claude-usage-widget-for-windows-taskbar": {
       "archived": false,
