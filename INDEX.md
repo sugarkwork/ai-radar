@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 7595 件 — リポジトリ 5087, リンク集 217, モデル 507, 記事 1767, プロンプト 17 / ⚑ 要確認 6511 件
+収録 7600 件 — リポジトリ 5092, リンク集 217, モデル 507, 記事 1767, プロンプト 17 / ⚑ 要確認 6516 件
 
-## リポジトリ（5087）
+## リポジトリ（5092）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1547）
+### その他（1549）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -966,6 +966,7 @@
 | [LLaVA-OneVision-2.5](entries/other/evolvinglmms-lab-llava-onevision-2.5.md) ⚑ | 1,256 | 80 | 毎日 | 62 | 2026-11-18 | 2026-11-29 | 2026-12-24 | Apache-2.0 |
 | [Cursor shaders for Ghostty and Kitty](entries/other/sahaj-b-cursor-shaders.md) | 1,254 | 20 | 停滞 | 0 | 2026-10-03 | 2026-12-24 | 2026-12-24 | MIT |
 | [vision-demos](entries/other/jeremyipark-vision-demos.md) ⚑ | 1,253 | 206 | 週次 | 12 | 2026-12-22 | 2026-12-23 | 2026-12-24 | Apache-2.0 |
+| [Opusetta](entries/other/shintokosei-opusetta.md) ⚑ | 1,250 | 118 | 毎日 | 30 | 2026-12-23 | 2026-12-24 | 2026-12-24 | unknown |
 | [Favicons](entries/other/itgalaxy-favicons.md) ⚑ | 1,240 | 164 | 月次 | 0 | 2026-10-15 | 2026-11-29 | 2026-12-24 | MIT |
 | [One IP](entries/other/zhihui-hu-one-ip.md) ⚑ | 1,235 | 1,388 | 週次 | 18 | 2026-11-12 | 2026-11-12 | 2026-12-24 | AGPL-3.0 |
 | [pixi-viewport](entries/other/pixijs-userland-pixi-viewport.md) ⚑ | 1,222 | 184 | 毎日 | 27 | 2026-11-14 | 2026-11-18 | 2026-12-24 | MIT |
@@ -1314,6 +1315,7 @@
 | [英语刷题机](entries/other/wssfk12138-english-multiple-choice-practice-machine.md) ⚑ | 130 | 18 | 月次 | 1 | 2026-12-03 | 2026-12-05 | 2026-12-24 | GPL-3.0 |
 | [VictorLoad](entries/other/victor-go-victorload.md) ⚑ | 125 | 8 | 週次 | 13 | 2026-11-28 | 2026-11-28 | 2026-12-24 | MIT |
 | [CADFit](entries/other/ghadinehme-cadfit.md) ⚑ | 122 | 17 | 月次 | 1 | 2026-12-04 | 2026-12-23 | 2026-12-24 | unknown |
+| [South+ 第三方 Android 客户端](entries/other/lisarkn-south-_app.md) ⚑ | 122 | 0 | 月次 | 0 | 2026-11-02 | 2026-12-24 | 2026-12-24 | unknown |
 | [jevmeter](entries/other/chetaslua-jevmeter.md) ⚑ | 119 | 14 | 月次 | 0 | 2026-09-17 | 2026-12-11 | 2026-12-24 | MIT |
 | [DNA Factory](entries/other/dnotitia-dna-factory.md) ⚑ | 118 | 19 | 毎日 | 52 | 2026-11-19 | 2026-12-02 | 2026-12-24 | Apache-2.0 |
 | [RCO: Riemannian Constrained Optimization](entries/other/ist-daslab-rco.md) ⚑ | 117 | 15 | 停滞 | 0 | 2026-06-13 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
@@ -2293,7 +2295,7 @@
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-24 | MIT |
 | [vibe-hardware-skills](entries/coding-agent/aalobai1-vibe-hardware-skills.md) | 0 | 0 | 月次 | 3 | 2026-12-23 | 2026-12-24 | 2026-12-24 | MIT |
 
-### 3D・モーション（536）
+### 3D・モーション（538）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2557,6 +2559,7 @@
 | [Déjà View (DVLT)](entries/3d-motion/nv-tlabs-dvlt.md) ⚑ | 602 | 36 | 停滞 | 0 | 2026-11-13 | 2026-12-22 | 2026-12-24 | unknown |
 | [EDGE (Editable Dance Generation From Music)](entries/3d-motion/stanford-tml-edge.md) ⚑ | 593 | 103 | 停滞 | 0 | 2024-01-05 | 2026-12-19 | 2026-12-24 | MIT |
 | [ldraw-nova](entries/3d-motion/anteloc-ldraw-nova.md) ⚑ | 574 | 56 | 毎日 | 27 | 2026-11-22 | 2026-11-30 | 2026-12-24 | AGPL-3.0 |
+| [MVDream-threestudio](entries/3d-motion/bytedance-mvdream-threestudio.md) ⚑ | 546 | 39 | 停滞 | 0 | 2024-05-13 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [N8AO](entries/3d-motion/n8python-n8ao.md) | 535 | 37 | 週次 | 4 | 2026-12-17 | 2026-12-21 | 2026-12-24 | CC0-1.0 |
 | [Roll-JEPA](entries/3d-motion/teee000-roll-jepa.md) ⚑ | 526 | 95 | 週次 | 8 | 2026-12-19 | 2026-12-20 | 2026-12-24 | unknown |
 | [Robust Weight Transfer for Blender](entries/3d-motion/sentfromspacevr-robust-weight-transfer.md) ⚑ | 510 | 35 | 停滞 | 0 | 2026-03-27 | 2026-12-06 | 2026-12-24 | GPL-3.0 |
@@ -2829,6 +2832,7 @@
 | [PhysPony](entries/3d-motion/yh2371-physpony.md) ⚑ | 1 | 0 | 停滞 | 0 | 2026-11-02 | 2026-12-23 | 2026-12-24 | unknown |
 | [Tech2Mov](entries/3d-motion/dextune-tech2mov.md) | 1 | 0 | 週次 | 12 | 2026-12-22 | 2026-12-22 | 2026-12-24 | MIT |
 | [DWatch](entries/3d-motion/woongq-dwatch.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-15 | 2026-12-22 | 2026-12-24 | unknown |
+| [FURU Animation Studio](entries/3d-motion/furuyan1234-furu-animation-studio.md) ⚑ | 0 | 0 | 毎日 | 76 | 2026-12-24 | 2026-12-24 | 2026-12-24 | unknown |
 | [Macro Recorder for Houdini](entries/3d-motion/nabiljabour-houdini-macro-recorder.md) ⚑ | 0 | 0 | 週次 | 10 | 2026-12-22 | 2026-12-23 | 2026-12-24 | MIT |
 | [Musical Fountain](entries/3d-motion/themrboyd-musical-fountain.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-01-09 | 2026-12-22 | 2026-12-24 | unknown |
 | [VRM Motion Engine](entries/3d-motion/takago-vrm-motion-engine.md) ⚑ | 0 | 0 | 毎日 | 44 | 2026-12-20 | 2026-12-23 | 2026-12-24 | MIT |
@@ -4372,7 +4376,7 @@
 | [gmail-browser-mcp](entries/mcp-server/sparsh101sparsh-gmail-browser-mcp.md) ⚑ | 0 | 0 | 毎日 | 88 | 2026-11-13 | 2026-11-23 | 2026-12-24 | unknown |
 | [mcp-no-anthropic](entries/mcp-server/learnmore-smart-mcp-no-anthropic.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-24 | unknown |
 
-### 画像生成・編集（182）
+### 画像生成・編集（183）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4459,6 +4463,7 @@
 | [Nano Banana 3 Pixel Character Craft V3](entries/image-gen/cayden970207-nb3-pixel-character-craft.md) ⚑ | 1,300 | 147 | 週次 | 11 | 2026-12-18 | 2026-12-21 | 2026-12-24 | unknown |
 | [KwaiMind](entries/image-gen/kwaimmu-kwaimind.md) ⚑ | 1,212 | 68 | 月次 | 0 | 2026-09-29 | 2026-12-22 | 2026-12-24 | Apache-2.0 |
 | [EnlightenGAN](entries/image-gen/vita-group-enlightengan.md) ⚑ | 1,100 | 209 | 停滞 | 0 | 2024-04-25 | 2026-12-22 | 2026-12-24 | unknown |
+| [MVDream](entries/image-gen/bytedance-mvdream.md) ⚑ | 983 | 73 | 停滞 | 0 | 2023-10-07 | 2026-12-24 | 2026-12-24 | MIT |
 | [DiffSensei](entries/image-gen/jianzongwu-diffsensei.md) ⚑ | 934 | 104 | 停滞 | 0 | 2025-02-05 | 2026-12-20 | 2026-12-24 | unknown |
 | [ComfyUI-Krea2Edit](entries/image-gen/lbouaraba-comfyui-krea2edit.md) ⚑ | 845 | 71 | 停滞 | 0 | 2026-10-16 | 2026-12-22 | 2026-12-24 | Apache-2.0 |
 | [Paint3D](entries/image-gen/opentexture-paint3d.md) | 817 | 44 | 停滞 | 0 | 2024-11-05 | 2026-12-19 | 2026-12-24 | Apache-2.0 |
@@ -8840,6 +8845,7 @@
 - [Déjà View (DVLT)](entries/3d-motion/nv-tlabs-dvlt.md) — unverified / 投稿の117Mパラメータという数値は取得済みREADMEでは確認できない。性能比較は作者の報告であり、独立実測は未確認。ライセンスは取得情報から確定できない。 GitHub APIでライセンスを確認できていません。
 - [EDGE (Editable Dance Generation From Music)](entries/3d-motion/stanford-tml-edge.md) — unverified / X投稿が述べる「独自の3Dエディターへの統合」「ビートに合わせたカット」「動きに応じたカメラ制御」は、確認したREADMEでは裏付けられません。投稿者の説明として扱い、このリポジトリの機能としては記載しません。実用上の動作と再現性は未確認です。
 - [ldraw-nova](entries/3d-motion/anteloc-ldraw-nova.md) — unverified / READMEでは、生成モデルは正しいとみなせる水準に達していない場合があったと作者が述べている。TypeSafe APIキーがない場合は再ランキング検索が使えず、全文検索に切り替わり、作者の見立てではモデル品質が下がる可能性がある。Webアプリにはログイン機能がないため、信頼できるネットワークでのみ実行するようREADMEが案内している。
+- [MVDream-threestudio](entries/3d-motion/bytedance-mvdream-threestudio.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Roll-JEPA](entries/3d-motion/teee000-roll-jepa.md) — unverified / 成功率と学習時間は作者報告。実用・再現性は未検証。ライセンスは取得済み情報では不明。元投稿の真機動作・ミリ秒推論・ABPolicyは添付READMEで確認できないため除外。 GitHub APIでライセンスを確認できていません。
 - [Robust Weight Transfer for Blender](entries/3d-motion/sentfromspacevr-robust-weight-transfer.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Blender to Web](entries/3d-motion/cth9191-blender-to-web.md) — unverified / 一次資料で未確認: 有効性。
@@ -9096,6 +9102,7 @@
 - [Dust for ComfyUI (dust-research-v1-comfyui)](models/3d-motion/sandflow-dust-research-v1-comfyui.md) — unverified / Hugging Faceのモデルカードではテキスト入力例を英語として説明している。ComfyUI拡張READMEは任意言語のアイデアをローカルLLMで書き換える経路を記載するが、日本語をDustへ直接入力した場合の対応は確認できない。
 - [Dust — Sandflowコレクション](links/3d-motion/huggingface.co-dust-sandflow.md) — unverified / Dustの重みはCC BY-NC 4.0。利用条件を確認すること。生成物の品質や実用性は独立検証していない。
 - [FLiTo: Fast High-Fidelity 3D Generation via Image Supervision](articles/2026-12-17-dorian-chan-niki-nezakati-muhammed-kocabas-vishwanath-saragadam-oncel-tuzel-jen-flito-fast-high-fide.md) — unverified / unverified。実用性・再現性は未確認。論文の公開日にはarXivの初回投稿日を使用。プロジェクトページ自体の公開日は不明。
+- [FURU Animation Studio](entries/3d-motion/furuyan1234-furu-animation-studio.md) — unverified / READMEからは3D機能の具体的な実行条件や依存関係を確認できません。リポジトリのライセンスも不明です。 GitHub APIでライセンスを確認できていません。
 - [Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告](articles/2026-11-11-author-fable-5.2-tripo-blender-mcp.md) — unverified / 所要時間「3時間未満」と工程・仕上がりは作者の報告で、独立した実用性・再現性の確認はない。
 - [GPT-6.3 AstraとTripoで3DダンスMVを制作した事例](articles/2026-12-15-author-gpt-6.3-astra-tripo-3d-mv.md) — unverified / 約3時間という制作時間、Astraが大半を制作したという分担、口周りの修正品質は作者の報告で、独立検証はされていない。投稿には再現できる詳細な手順やプロンプトは記載されていない。
 - [Genesis AI raises $500M to deploy glove-wearing robots](articles/2026-11-17-author-genesis-ai-raises-500m-to-deploy-glove-wearing-robots.md) — unverified / 汎用操作能力や耐久性について独立した評価条件・定量結果は確認できない。実演では再試行時に操作失敗があり、配置を変更した試験は許可されなかった。
@@ -11869,6 +11876,7 @@
 - [Nano Banana 3 Pixel Character Craft V3](entries/image-gen/cayden970207-nb3-pixel-character-craft.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [KwaiMind](entries/image-gen/kwaimmu-kwaimind.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [EnlightenGAN](entries/image-gen/vita-group-enlightengan.md) — unverified / READMEからライセンスを確認できず、ライセンス条件は不明です。README記載の手順や効果は独立検証していません。 GitHub APIでライセンスを確認できていません。
+- [MVDream](entries/image-gen/bytedance-mvdream.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文は画像から3Dへつなげる利用を説明しているが、このリポジトリのREADMEは収録内容を拡散モデルと2D画像生成コードに限定し、3D生成コードは別リポジトリとして案内している。 リポジトリのMITライセンスと、Hugging Faceで配布されるモデルのOpenRAILライセンスは別です。モデルの利用条件は配布ページで確認してください。READMEの推論例はCUDAを使いますが、対応環境や必要GPUなどの詳細はREADMEに記載されていません。
 - [DiffSensei](entries/image-gen/jianzongwu-diffsensei.md) — unverified / READMEは参照学習コードについて「still in the testing phase」「cannot be guaranteed to run without adjustments」と説明している。実用性・再現性は独立確認していない。 GitHub APIでライセンスを確認できていません。
 - [ComfyUI-Krea2Edit](entries/image-gen/lbouaraba-comfyui-krea2edit.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [MangaNinja](entries/image-gen/ali-vilab-manganinjia.md) — unverified / READMEのライセンスバッジはCC BY-NC 4.0を示していますが、GitHub API上のライセンス値はunknownです。適用されるライセンス条件は一次資料間で確認できていません。README記載の手順や効果は独立検証していません。 GitHub APIでライセンスを確認できていません。
@@ -13718,6 +13726,7 @@
 - [Rive C++ runtime](entries/other/rive-app-rive-runtime.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [LLaVA-OneVision-2.5](entries/other/evolvinglmms-lab-llava-onevision-2.5.md) — unverified / 実行に必要なハードウェア、依存関係、セットアップ手順は、確認できたREADME本文では特定できません。2.5の技術レポートは「coming soon」と記載されています。
 - [vision-demos](entries/other/jeremyipark-vision-demos.md) — unverified / 各デモの精度、モデルAPIの料金・認証条件、必要なハードウェアは添付READMEでは確認できない。
+- [Opusetta](entries/other/shintokosei-opusetta.md) — malicious, unverified / READMEはアプリごとの端末・ネットワーク環境シグナル偽装、プロキシ/VPN痕跡の隠蔽、起動前の漏えい防止を掲げている。これらはサービス側の環境判定や不正対策の回避に転用され得る。 READMEによると、公開リポジトリには管理UI・データ層と入口スタブが含まれる一方、環境信号の隔離と起動前ネットワークガードを担う実行時コアは非公開で、公式APKは私有ビルドで作成される。公開ソースだけで投稿記載の全機能を再現できるか、また機能の実動作は独立確認していない。 GitHub APIでライセンスを確認できていません。
 - [Favicons](entries/other/itgalaxy-favicons.md) — unverified / 一次資料で未確認: 技術背景。
 - [One IP](entries/other/zhihui-hu-one-ip.md) — unverified / 結果は第三者サービスに依存し、レート制限やクロスオリジン制約の影響を受ける場合がある。READMEはIP種別と評判スコアを参考情報としている。
 - [pixi-viewport](entries/other/pixijs-userland-pixi-viewport.md) — unverified / READMEによると、2026年10月以降、Claudeがコード編集を支援し、メンテナーが各変更をリリース前にレビューしている。
@@ -14042,6 +14051,7 @@
 - [英语刷题机](entries/other/wssfk12138-english-multiple-choice-practice-machine.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文は対象ソフトがWindowsとAndroidの両方にあると主張するが、このリポジトリのREADMEはWindowsアプリとして説明し、Android版は別リポジトリに案内している。 投稿文はWindowsとAndroidの両対応を述べていますが、このリポジトリのREADMEが案内する対象はWindows 10/11で、Android版は別リポジトリへのリンクです。このリポジトリ自体のAndroid対応は確認できません。記載された機能・効果はREADMEの説明に基づき、独立した実機検証ではありません。
 - [VictorLoad](entries/other/victor-go-victorload.md) — unverified / 一次資料で未確認: 依存関係。
 - [CADFit](entries/other/ghadinehme-cadfit.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [South+ 第三方 Android 客户端](entries/other/lisarkn-south-_app.md) — unverified / READMEはライセンスを明記しておらず、GitHub APIでもライセンスはunknownです。利用条件は不明です。 GitHub APIでライセンスを確認できていません。
 - [jevmeter](entries/other/chetaslua-jevmeter.md) — unverified / 採点値はJevの確率であり、発言の事実確認を示すものではない。プリセットの精度や実行コストはREADME記載の作者報告で、独立した検証ではない。
 - [DNA Factory](entries/other/dnotitia-dna-factory.md) — unverified / 一次資料で未確認: 有効性。
 - [RCO: Riemannian Constrained Optimization](entries/other/ist-daslab-rco.md) — unverified / 性能比較（進化的探索より3〜16倍低い実行時間など）はREADMEが論文の報告として記載した主張で、独立実測ではありません。

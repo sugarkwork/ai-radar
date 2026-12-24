@@ -1,5 +1,5 @@
 {
-  "count": 7595,
+  "count": 7600,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8230,6 +8230,37 @@
       "fetched_at": "2026-11-30T00:18:44.590421+00:00",
       "path": "entries/3d-motion/anteloc-ldraw-nova.md",
       "summary": "自然言語の指示を受けたエージェントが、構築ガイドや作例を参照し、JSONプランと既存のツールを使ってLDraw形式のLEGOモデルを作成する。レンダリング画像を確認して配置や見た目を反復調整し、LDrawのMPDモデル、各段階の時間情報、X線ボードや複数視点の画像を出力する。追加形式のエクスポートや動画は要求時のみ作成"
+    },
+    {
+      "name": "MVDream-threestudio",
+      "genre": "3d-motion",
+      "url": "https://github.com/bytedance/MVDream-threestudio",
+      "repo": "bytedance/MVDream-threestudio",
+      "license": "Apache-2.0",
+      "stars": 546,
+      "language": "Python",
+      "created": "2023-10-03",
+      "updated": "2024-05-13",
+      "forks": 39,
+      "open_issues": 24,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 16668,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133804460971598173"
+      ],
+      "fetched_at": "2026-12-24T13:16:00.830550+00:00",
+      "path": "entries/3d-motion/bytedance-mvdream-threestudio.md",
+      "summary": "threestudioを基盤に、MVDreamを用いたSDSによるテキスト条件付き3D生成を実行できます。READMEにはsoft-shadingなしの省メモリ・高速設定と、論文で使用したsoft-shading設定が案内されています。作者は大きなCFG guidanceで生じるテクスチャの過飽和を緩和するrescal"
     },
     {
       "name": "N8AO",
@@ -17297,6 +17328,37 @@
       ],
       "fetched_at": "2026-12-23T11:09:54.059089+00:00",
       "path": "articles/2026-12-17-dorian-chan-niki-nezakati-muhammed-kocabas-vishwanath-saragadam-oncel-tuzel-jen-flito-fast-high-fide.md"
+    },
+    {
+      "name": "FURU Animation Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/FURUYAN1234/furu-animation-studio",
+      "repo": "FURUYAN1234/furu-animation-studio",
+      "license": "unknown",
+      "stars": 0,
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 76,
+      "commit_cadence": "daily",
+      "commits_90d": 76,
+      "size_kb": 15299,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEからは3D機能の具体的な実行条件や依存関係を確認できません。リポジトリのライセンスも不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2133823520916246538"
+      ],
+      "fetched_at": "2026-12-24T13:05:16.871431+00:00",
+      "path": "entries/3d-motion/furuyan1234-furu-animation-studio.md",
+      "summary": "漫画ページを読み込み、シナリオや演技、音声、効果音を編集して動画を書き出すWindows向けローカルアプリです。3D背景を作成する用途では、街並みを作るか手持ちのGLBを使い、カメラを試写して背景をMP4として保存したり、編集に取り込んだりできます。"
     },
     {
       "name": "Fable 5.2・Tripo・Blender MCPによるゲームキャラクター制作の作者報告",
@@ -98882,6 +98944,37 @@
       "summary": "公式READMEは、ペア画像による教師なしで低照度画像を補正する手法として紹介しています。READMEには代表的な結果画像へのリンクがありますが、ここでは効果を独立検証していません。"
     },
     {
+      "name": "MVDream",
+      "genre": "image-gen",
+      "url": "https://github.com/bytedance/MVDream",
+      "repo": "bytedance/MVDream",
+      "license": "MIT",
+      "stars": 983,
+      "language": "Python",
+      "created": "2023-10-03",
+      "updated": "2023-10-07",
+      "forks": 73,
+      "open_issues": 31,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 55,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は画像から3Dへつなげる利用を説明しているが、このリポジトリのREADMEは収録内容を拡散モデルと2D画像生成コードに限定し、3D生成コードは別リポジトリとして案内している。 リポジトリのMITライセンスと、Hugging Faceで配布されるモデルのOpenRAILライセンスは別です。モデルの利用条件は配布ページで確認してください。READMEの推論例はCUDAを使いますが、対応環境や必要GPUなどの詳細はREADMEに記載されていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133804460971598173"
+      ],
+      "fetched_at": "2026-12-24T13:16:13.542927+00:00",
+      "path": "entries/image-gen/bytedance-mvdream.md",
+      "summary": "カメラ条件付きで4視点の画像を生成する拡散モデルと2D画像生成コードを提供。モデルはStable Diffusion 2.1 Base版とStable Diffusion 1.5版があり、どちらも4枚・各256×256。READMEは3D生成コードを別リポジトリに案内している。"
+    },
+    {
       "name": "DiffSensei",
       "genre": "image-gen",
       "url": "https://github.com/jianzongwu/DiffSensei",
@@ -160817,6 +160910,38 @@
       "summary": "作者の説明では、懸垂・腕立て伏せ・デッドリフトの回数や動作を分析できる。ダンスの同期度、クライミングの使用ホールド、バスケットボールのシュート結果などを扱うデモもある。"
     },
     {
+      "name": "Opusetta",
+      "genre": "other",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "repo": "ShintoKosei/Opusetta",
+      "license": "unknown",
+      "stars": 1250,
+      "language": "Kotlin",
+      "created": "2026-12-11",
+      "updated": "2026-12-23",
+      "forks": 118,
+      "open_issues": 0,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 30,
+      "size_kb": 1165,
+      "archived": false,
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "READMEはアプリごとの端末・ネットワーク環境シグナル偽装、プロキシ/VPN痕跡の隠蔽、起動前の漏えい防止を掲げている。これらはサービス側の環境判定や不正対策の回避に転用され得る。 READMEによると、公開リポジトリには管理UI・データ層と入口スタブが含まれる一方、環境信号の隔離と起動前ネットワークガードを担う実行時コアは非公開で、公式APKは私有ビルドで作成される。公開ソースだけで投稿記載の全機能を再現できるか、また機能の実動作は独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2135891202511872282"
+      ],
+      "fetched_at": "2026-12-24T13:13:57.983887+00:00",
+      "path": "entries/other/shintokosei-opusetta.md",
+      "summary": "READMEでは、LSPosed向けAndroid環境設定モジュールとして、アプリ単位で通信事業者/SIM、時区、言語、位置情報、端末モデル、ANDROID_ID、Wi-Fi、ネットワーク等を設定できると説明している。起動前ネットワークガード、本機IP・環境チェック、地区プリセット、設定のJSON入出力も挙げている。こ"
+    },
+    {
       "name": "Favicons",
       "genre": "other",
       "url": "https://github.com/itgalaxy/favicons",
@@ -171617,6 +171742,37 @@
       "fetched_at": "2026-12-23T18:30:57.108739+00:00",
       "path": "entries/other/ghadinehme-cadfit.md",
       "summary": "公式READMEは、watertight meshから幾何フィードバックを使って編集可能なCAD構築手順を復元する最適化フレームワークと説明している。Extrude、Revolve、Fillet、Chamfer、Union、Cutを挙げ、STL、point cloud、画像から生成されたmeshを扱うとしている。これら"
+    },
+    {
+      "name": "South+ 第三方 Android 客户端",
+      "genre": "other",
+      "url": "https://github.com/lisarkn/South-_APP",
+      "repo": "lisarkn/South-_APP",
+      "license": "unknown",
+      "stars": 122,
+      "language": "Kotlin",
+      "created": "2026-10-16",
+      "updated": "2026-11-02",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 234,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはライセンスを明記しておらず、GitHub APIでもライセンスはunknownです。利用条件は不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123213918336127283"
+      ],
+      "fetched_at": "2026-12-24T13:18:55.658325+00:00",
+      "path": "entries/other/lisarkn-south-_app.md",
+      "summary": "READMEでは、ホーム・版块・帖子の閲覧、検索、ログイン（验证码を含む）、返信・新規投稿・編集、收藏、短消息、付费贴购买、附件・种子のダウンロードを機能として挙げています。また、複数ミラー切替、Cloudflare対応、深色模式、低流量模式、屏蔽规则、離線キャッシュも記載されています。いずれもREADME上の説明であ"
     },
     {
       "name": "jevmeter",
