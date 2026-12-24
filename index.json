@@ -1,5 +1,5 @@
 {
-  "count": 7443,
+  "count": 7454,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15259,6 +15259,37 @@
       "summary": "READMEによると、Webデモでアニメーションを選んで再生し、スライダーでポーズを調整できる。キャンバスのドラッグでパン、スクロールでズームでき、対応モデルではカメラ顔追跡を試せる。Open modelから独自のINP1パペットを読み込める。"
     },
     {
+      "name": "pixel-diorama",
+      "genre": "3d-motion",
+      "url": "https://github.com/Zyl857857/pixel-diorama",
+      "repo": "Zyl857857/pixel-diorama",
+      "license": "unknown",
+      "stars": 9,
+      "language": "HTML",
+      "created": "2026-11-20",
+      "updated": "2026-11-22",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 45756,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された手順・機能は独立に動作確認していない。リポジトリのライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133796902496002320"
+      ],
+      "fetched_at": "2026-12-24T09:15:06.148376+00:00",
+      "path": "entries/3d-motion/zyl857857-pixel-diorama.md",
+      "summary": "READMEによると、JavaScriptで作られた3Dピクセルシーン9点を含み、各シーンはオフラインで開けるHTMLファイル。ドラッグで視点を回転し、スクロールでズームできる。フル3D操作にはWebGL 2が必要。シーン生成ツール、プレビュー生成、チェック用スクリプトも含む。"
+    },
+    {
       "repo": "fletcherholt/3dmodel-skill",
       "name": "3dmodel",
       "genre": "3d-motion",
@@ -17164,6 +17195,24 @@
       ],
       "fetched_at": "2026-11-18T15:34:05.193639+00:00",
       "path": "articles/2026-11-05-author-instanthand-feed-forward-3d-gaussian-splatting-for-animatable-hand-avatar-recons.md"
+    },
+    {
+      "name": "MAVE: Reconstructing Editable 3D Blockouts from Film Shots",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2611.22464",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スコアやAPI費用などの数値は著者による評価報告で、独立実測ではない。元投稿時点の「コードとデータセットの公開待ち」という説明は現状と異なり、公式リポジトリではコードとMAVEBench注釈が公開済み。映画映像は研究用途の申請制で、MAVEData-3Kは未公開。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123174417781977382"
+      ],
+      "fetched_at": "2026-12-24T09:14:49.169520+00:00",
+      "path": "articles/2026-11-17-author-mave-reconstructing-editable-3d-blockouts-from-film-shots.md"
     },
     {
       "name": "Macro Recorder for Houdini",
@@ -58860,6 +58909,24 @@
       "path": "articles/2026-12-21-author-243.md"
     },
     {
+      "name": "大規模言語モデル（Noetra-226B-A20）の開発：事後学習と生成の高速化",
+      "genre": "article",
+      "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークや最大2.15倍の高速化、RLの安定稼働は記事中の著者報告で、今回独立に再測定していない。実用時の結果はモデル、ハードウェア、負荷、設定に依存する。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hillbig/status/2133801279940071781"
+      ],
+      "fetched_at": "2026-12-24T09:17:00.160520+00:00",
+      "path": "articles/2026-12-18-author-noetra-226b-a20.md"
+    },
+    {
       "name": "大阪市行政オンラインシステムのメールアドレス流出と利用者向け確認・注意点",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-13-osaka-shi-gyosei-online-system-mail-address-ryushutsu-arara.html",
@@ -64905,6 +64972,37 @@
       "fetched_at": "2026-11-30T03:34:29.671301+00:00",
       "path": "entries/coding-agent/zubair-trabzada-geo-seo-claude.md",
       "summary": "Claude CodeからWebサイトのGEO・SEO分析を実行するスキル。README記載のコマンドには、サイト監査、短時間の可視性確認、AI引用されやすさの評価、AIクローラーのrobots.txt確認、llms.txtの分析・生成、構造化データや技術SEO・コンテンツの分析、Markdown/PDFレポート生成が"
+    },
+    {
+      "name": "drawio-skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/Agents365-ai/drawio-skill",
+      "repo": "Agents365-ai/drawio-skill",
+      "license": "unknown",
+      "stars": 11470,
+      "language": "Python",
+      "created": "2026-03-03",
+      "updated": "2026-12-24",
+      "forks": 795,
+      "open_issues": 1,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 49,
+      "size_kb": 7784,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はAI/LLMロゴを321個と述べるが、READMEは311個と記載。本文ではREADME記載の311個に訂正。 投稿はAI/LLMロゴ321個と述べるが、確認したREADMEは311個としている。READMEのライセンスバッジはMITNC-1.0を示す一方、提供されたAPI測定値はunknown。ライセンス本文の条件はこの資料だけでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123097149244391746"
+      ],
+      "fetched_at": "2026-12-24T09:16:11.280845+00:00",
+      "path": "entries/coding-agent/agents365-ai-drawio-skill.md",
+      "summary": "自然言語の指示から、編集可能な.drawio図を生成するとREADMEは説明している。UML、シーケンス、C4、アーキテクチャ、ネットワークトポロジーなど11種の図型プリセットを掲載。Python/JS-TS/Go/Rustのコードベース、Terraform、Kubernetes、docker-compose、SQL "
     },
     {
       "repo": "ibelick/ui-skills",
@@ -74669,6 +74767,37 @@
       "fetched_at": "2026-12-01T11:47:37.715824+00:00",
       "path": "entries/coding-agent/lcoutodemos-chums.md",
       "summary": "Apple WatchとiPhoneから、Mac上のClaude CodeまたはCodexを操作する。Watchでは音声で指示し、エージェントの状態やツール呼び出しを見たり、権限要求を承認・拒否したりできる。短い音声応答、スクリーンショット等の画像受信、複数エージェントの切り替えにも対応するとREADMEに記載。iPh"
+    },
+    {
+      "name": "Anime Character Studio",
+      "genre": "coding-agent",
+      "url": "https://github.com/ycwdjb599-hub/anime-character-studio",
+      "repo": "ycwdjb599-hub/anime-character-studio",
+      "license": "unknown",
+      "stars": 324,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-21",
+      "forks": 24,
+      "open_issues": 2,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 3738,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上のリポジトリライセンスは不明です。READMEではSkill内の説明・プロンプト・スクリプト・起稿用パラメータをMITとしていますが、デモ画像・動画・モデル・衣装・docs/media/・第三者素材は対象外とされています。各素材の個別利用条件はREADMEから確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xCheshire/status/2134904008498422236"
+      ],
+      "fetched_at": "2026-12-24T09:17:23.303384+00:00",
+      "path": "entries/coding-agent/ycwdjb599-hub-anime-character-studio.md",
+      "summary": "Codex向けSkillで、参照画像や動画を手がかりに編集可能なBlenderキャラクターを作る手順を案内します。READMEは、正面・斜め・側面の確認、連続回転での形状確認、身体・衣装・リグの作業、視点ごとの修正と未完了項目の記録を説明しています。"
     },
     {
       "name": "Claude Blender Skills",
@@ -91209,6 +91338,37 @@
       "fetched_at": "2026-12-21T03:44:50.993274+00:00",
       "path": "entries/finance-quant/11charts-11charts-app.md",
       "summary": "公式READMEは、Footprint、delta clusters、CVD、volume profile、TPO、DOM ladder、big trades、liquidationsを挙げています。また、チャートを開いている間に受信したtickをディスクへ記録し、tick replayで再生できると説明しています。p"
+    },
+    {
+      "name": "Awesome Stock Trading",
+      "genre": "finance-quant",
+      "url": "https://github.com/shi-rudo/awesome-stock-trading",
+      "repo": "shi-rudo/awesome-stock-trading",
+      "license": "unknown",
+      "stars": 993,
+      "language": "unknown",
+      "created": "2023-04-11",
+      "updated": "2026-10-13",
+      "forks": 155,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 1611,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文は「13カテゴリ、140以上」と説明していますが、確認したREADMEの目次には14カテゴリがあり、掲載件数は確認できません。リスト掲載先の現在の機能や利用条件も、このREADMEだけでは未確認です。投資判断や成果を保証する資料ではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123175163542028358"
+      ],
+      "fetched_at": "2026-12-24T09:15:23.867704+00:00",
+      "path": "entries/finance-quant/shi-rudo-awesome-stock-trading.md",
+      "summary": "READMEでは、株式調査、マーケット分析、スクリーナー、チャート、ニュース、ポートフォリオ管理、戦略バックテスト、株式API、学習資料や書籍などのリソースをカテゴリ別に紹介しています。"
     },
     {
       "name": "DSGE.jl — New York Fed DSGE Model",
@@ -111487,6 +111647,37 @@
       "summary": "Apps SDKで使うUIコンポーネントと、それらをツールとして公開するMCPサーバーの実例を提供します。READMEには、リスト・カルーセル・地図・ショッピングとチェックアウトのUI、3D太陽系、認証付きツール、ウィジェット状態の共有、別のMCPツール呼び出しやホストAPI利用の例が記載されています。これらはリポジト"
     },
     {
+      "name": "MCPJam Inspector",
+      "genre": "mcp-server",
+      "url": "https://github.com/MCPJam/inspector",
+      "repo": "MCPJam/inspector",
+      "license": "unknown",
+      "stars": 2397,
+      "language": "TypeScript",
+      "created": "2025-05-23",
+      "updated": "2026-12-24",
+      "forks": 335,
+      "open_issues": 585,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 472727,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/hsianghui/status/2133800872031498449"
+      ],
+      "fetched_at": "2026-12-24T09:17:21.835471+00:00",
+      "path": "entries/mcp-server/mcpjam-inspector.md",
+      "summary": "MCPサーバーのtools、resources、resource templates、prompts、elicitation flowsを手動実行し、JSON-RPCログを確認できる。PlaygroundではLLMを使ったサーバー操作、Chat/Trace/Raw表示、OpenAI Apps SDKとMCP app U"
+    },
+    {
       "name": "Doop",
       "genre": "mcp-server",
       "url": "https://github.com/kgoedecke/doop",
@@ -119623,6 +119814,37 @@
       "summary": "README作者は、Windows上でRTX 3060 8 GB、RAM 32 GBの環境にQwen4-35B-A3BのUnsloth UD-IQ4_XS GGUFを配置し、Strataで推論する構成を記載しています。READMEの測定環境はStrata 0.1.74、CUDA 13版です。作者報告値は自然文のコーディ"
     },
     {
+      "name": "tandem.cpp",
+      "genre": "model-serving",
+      "url": "https://github.com/ewhacc/tandem.cpp",
+      "repo": "ewhacc/tandem.cpp",
+      "license": "MIT",
+      "stars": 300,
+      "language": "C++",
+      "created": "2026-11-01",
+      "updated": "2026-12-18",
+      "forks": 43,
+      "open_issues": 6,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 459805,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「GTX 1070 / i5-6500 / 16GB DDR4でQwen4-35B-A3B、初期30 tokens/s・32Kコンテキストで23 tokens/s、GSQ-RCO-IQ3_XXS」という構成・数値は、提示されたREADMEの測定表では確認できない。README記載のベンチマークは別の構成・モデルファイル・条件による。投稿数値は投稿者側の報告として扱い、独立確認済みの実測としない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2133791113056292959"
+      ],
+      "fetched_at": "2026-12-24T09:16:29.235409+00:00",
+      "path": "entries/model-serving/ewhacc-tandem.cpp.md",
+      "summary": "READMEによると、tandem.cppはllama.cppのforkで、MoEモデルの専門家重みをVRAMキャッシュに置き、CPUでキャッシュミスの一部を処理し、残りをRAMまたはSSDから読むことで、GPUやRAMより大きなモデルを実行する。READMEはllama.cpp対応のMoEモデルを対象としていると説明"
+    },
+    {
       "name": "awesome-free-ai-coding",
       "genre": "model-serving",
       "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
@@ -120276,6 +120498,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/model-serving/turbo-tan-tqllm.md",
       "summary": "Qwen系モデルとTurboQuant GGUF重みをNVIDIA GPU（CUDA）およびApple Silicon（Metal）で推論し、OpenAI互換HTTPサーバーとして提供する。READMEは、対応モデルの一覧、ローカル実行、複数GPU・複数マシン利用、リクエスト状況を表示するモニターを案内している。"
+    },
+    {
+      "name": "NanoQuant",
+      "genre": "model-serving",
+      "url": "https://github.com/SamsungLabs/NanoQuant",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるRTX 3050・8GB VRAMでのLlama 2 70B実行、およびperplexity値は添付READMEでは確認できない。READMEの性能・メモリ削減値も著者による主張で、独立実測は未確認。",
+      "repo": "SamsungLabs/NanoQuant",
+      "stars": 134,
+      "forks": 14,
+      "open_issues": 1,
+      "size_kb": 2351,
+      "language": "Python",
+      "created": "2026-05-28",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2133797732678770772"
+      ],
+      "fetched_at": "2026-12-24T09:14:56.902440+00:00",
+      "path": "entries/model-serving/samsunglabs-nanoquant.md",
+      "summary": "事前学習済みLLMの重みをサブ1ビット水準に量子化するNanoQuantを提供。READMEはOPT、Llama 1/2/3、Qwen 2.5/3、Gemma 2/3、Rnj-1を対応アーキテクチャとして挙げる。"
     },
     {
       "name": "PageServe",
@@ -147987,6 +148240,37 @@
       "summary": "Apache NuttXは、規格準拠と小さなフットプリントを重視するリアルタイムOS（RTOS）です。8ビットから64ビットのマイクロコントローラー環境まで拡張可能とREADMEに記載されています。"
     },
     {
+      "name": "Code Box",
+      "genre": "other",
+      "url": "https://github.com/027xiguapi/code-box",
+      "repo": "027xiguapi/code-box",
+      "license": "GPL-3.0",
+      "stars": 4173,
+      "forks": 293,
+      "open_issues": 16,
+      "size_kb": 3530,
+      "language": "TypeScript",
+      "created": "2024-07-09",
+      "updated": "2026-11-18",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133800678112026654"
+      ],
+      "fetched_at": "2026-12-24T09:14:09.511836+00:00",
+      "path": "entries/other/027xiguapi-code-box.md",
+      "summary": "READMEでは、対応サイトの記事をHTMLまたはMarkdownで保存し、コードをコピーできるブラウザー拡張として紹介されています。ログインポップアップやアプリへの誘導表示の抑制、「フォロー後に全文を読める」といった表示への対応も記載されています。記事同期機能は29以上のプラットフォームに対応すると作者が説明し、既定"
+    },
+    {
       "name": "Pebrel",
       "genre": "other",
       "url": "https://github.com/Kuddev/pebrel",
@@ -170457,6 +170741,37 @@
       "fetched_at": "2026-12-05T09:39:53.633436+00:00",
       "path": "entries/other/abdosarmini-claude-usage-widget-for-windows-taskbar.md",
       "summary": "READMEでは、Windows 11のタスクバーにClaude Codeの5時間・週間利用状況を表示し、複数アカウント、表示のカスタマイズ、利用状況の詳細表示、任意の更新確認を利用できると説明されている。色は使用率75%超でオレンジ、95%超で赤に変わるとの説明。これらは作者の記述で、独立検証されていない。"
+    },
+    {
+      "name": "chat-in-dsh",
+      "genre": "other",
+      "url": "https://github.com/YinkaiYu/chat-in-dsh",
+      "repo": "YinkaiYu/chat-in-dsh",
+      "license": "MIT",
+      "stars": 58,
+      "language": "JavaScript",
+      "created": "2026-11-18",
+      "updated": "2026-12-13",
+      "forks": 6,
+      "open_issues": 3,
+      "commits_30d": 51,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 10950,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明・効果は作者による記述で、独立した動作確認は未実施。DeepSeek公式Web版に近い応答になること、公式サイトの利用制限を回避できること、検索・深度思考などの各機能が実際に利用できることは未検証。READMEではAPI経由の従量課金とされるが、料金・上限・アカウント条件の詳細はこの資料から確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2123163607177593217"
+      ],
+      "fetched_at": "2026-12-24T09:05:57.963630+00:00",
+      "path": "entries/other/yinkaiyu-chat-in-dsh.md",
+      "summary": "DeepSeek Harness（DSH）に独立したチャットパネルを追加し、DeepSeekのWeb版に似た画面・操作でチャットできます。READMEによると、DSHでログイン済みのDeepSeekアカウントを利用し、API経由でリクエストします。DeepSeek公式のchat-demoを基にし、会話検索、会話管理、長"
     },
     {
       "name": "OpenFX",
