@@ -1,5 +1,5 @@
 {
-  "count": 7541,
+  "count": 7551,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10775,6 +10775,35 @@
       "fetched_at": "2026-12-21T03:12:51.623600+00:00",
       "path": "entries/3d-motion/michaelrubloff-splat-walkthrough.md",
       "summary": "Gaussian splatの場所スキャン（.ply）から、歩行者がスマートフォンを持って歩くような動画を作るAIコーディングエージェント向けスキル。READMEでは、カメラのフォーカスや被写界深度、音声、画面比率、エフェクト、スキャン内のグラフィックスを扱えると説明されています。これらはREADMEの説明であり、個別"
+    },
+    {
+      "name": "HOI-Diff",
+      "genre": "3d-motion",
+      "url": "https://github.com/neu-3dvi/HOI-Diff",
+      "repo": "neu-3dvi/HOI-Diff",
+      "license": "MIT",
+      "stars": 173,
+      "language": "Python",
+      "created": "2023-11-29",
+      "updated": "2025-11-22",
+      "forks": 13,
+      "open_issues": 22,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 20496,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136016534107455841"
+      ],
+      "fetched_at": "2026-12-24T11:24:19.416777+00:00",
+      "path": "entries/3d-motion/neu-3dvi-hoi-diff.md",
+      "summary": "READMEでは、テキストから3D人物・物体のインタラクションを生成する手順を案内しています。事前学習済みモデルを使った生成例として、テストセットのプロンプトまたはテキストファイルを入力するコマンドが掲載されています。SMPLメッシュの可視化・レンダリング手順もあります。"
     },
     {
       "name": "ROS-Industrial Motoman",
@@ -33652,6 +33681,37 @@
       "summary": "Oxylabs の Web API をコーディングエージェントから使うためのスキル集。3本構成:"
     },
     {
+      "name": "LLM-NPC-Agents",
+      "genre": "agent-framework",
+      "url": "https://github.com/lschiweck/LLM-NPC-Agents",
+      "repo": "lschiweck/LLM-NPC-Agents",
+      "license": "Apache-2.0",
+      "stars": 12,
+      "language": "Python",
+      "created": "2025-12-09",
+      "updated": "2026-09-04",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 33029,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「Early Release」「under active development」と記載する一方、取得済みリポジトリ指標では2026-09-25から12-24までのコミットが0件。READMEの開発状況表記が現在も当てはまるかは未確認。READMEに示された研究評価・効果も独立に検証していない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135963684535140449"
+      ],
+      "fetched_at": "2026-12-24T11:27:34.266544+00:00",
+      "path": "entries/agent-framework/lschiweck-llm-npc-agents.md",
+      "summary": "公式READMEによると、Python/FastAPIの音声バックエンドとUnityクライアントを組み合わせ、プレイヤーとNPCの音声対話、NPC同士の短い会話、ゲーム状態に応じたコンテキスト注入を扱う。キャラクターごとの人格・知識・役割や、会話の起動・相手指定も構成できると説明されている。プレイヤーが話し始めた際の自"
+    },
+    {
       "name": "BeatCMO",
       "genre": "agent-framework",
       "url": "https://github.com/BeatAPI/BeatCMO",
@@ -35383,6 +35443,24 @@
       "path": "articles/2026-12-14-author-360-jepa-latent-prediction-is-all-you-need.md"
     },
     {
+      "name": "3Dモデルも、解説動画も、Astraが作った",
+      "genre": "article",
+      "url": "https://x.com/manaimovie/status/2132791365281120381",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作の詳細は作者がAstraに作らせた解説動画および紹介投稿の記述に基づく。独立した再現・実機検証は確認していないため、手順の実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tetumemo/status/2133789407824237008"
+      ],
+      "fetched_at": "2026-12-24T11:28:02.051143+00:00",
+      "path": "articles/2026-12-15-author-3d-astra.md"
+    },
+    {
       "name": "4-Bit Training, Tested on a Real B200",
       "genre": "article",
       "url": "https://4bit.vizuara.ai/",
@@ -36812,6 +36890,22 @@
       ],
       "fetched_at": "2026-11-19T03:13:23.029951+00:00",
       "path": "articles/2026-11-04-author-ap-voter-poll-2026.md"
+    },
+    {
+      "name": "ASU Open Sources Open4DGS for Genlock-Free 4D Gaussian Splatting",
+      "genre": "article",
+      "url": "https://radiancefields.com/asu-open-sources-open4dgs-for-genlock-free-4d-gaussian-splatting",
+      "published": "2026-11-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tokufxug/status/2123225409496158608"
+      ],
+      "fetched_at": "2026-12-24T11:31:08.679358+00:00",
+      "path": "articles/2026-11-18-author-asu-open-sources-open4dgs-for-genlock-free-4d-gaussian-splatting.md"
     },
     {
       "name": "AWS Labs Timestream for InfluxDB MCP Server の CVE-2026-126681",
@@ -41656,6 +41750,24 @@
       "path": "articles/2026-09-28-author-draft-in-parallel-condition-through-depth-adjacent-causal-injection-for-speculat.md"
     },
     {
+      "name": "DreamHuman: テキストから生成するアニメーション可能な3Dアバター",
+      "genre": "article",
+      "url": "https://dream-human.github.io/",
+      "published": "2023-06-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開ページで確認できるのは論文とレンダリング・アニメーション例。一般利用者向けの生成ツールや学習済み重みの公開はページ上で確認できない。品質や既存手法との比較は著者らの報告であり、独立評価ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136039178160742717"
+      ],
+      "fetched_at": "2026-12-24T11:22:23.745640+00:00",
+      "path": "articles/2023-06-15-author-dreamhuman-3d.md"
+    },
+    {
       "name": "Dreaming with a dynamic workflow",
       "genre": "article",
       "url": "https://platform.claude.com/cookbook/managed-agents-cma-dreaming-with-a-dynamic-workflow",
@@ -44234,6 +44346,24 @@
       ],
       "fetched_at": "2026-12-13T22:28:08.986439+00:00",
       "path": "articles/2026-08-31-author-grok-bot-s-second-brain-how-to-run-a-business-through-it.md"
+    },
+    {
+      "name": "Grok BotでXのフォロワー変動を毎朝確認",
+      "genre": "article",
+      "url": "https://x.com/joseph_mugen/status/2134295331835727934",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "分類方法、必要なX連携権限、凍結アカウントを識別できる条件や精度は投稿に記載されておらず、手順の再現性と分類結果は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2136024266835468421"
+      ],
+      "fetched_at": "2026-12-24T11:29:06.663399+00:00",
+      "path": "articles/2026-12-19-author-grok-bot-x.md"
     },
     {
       "name": "Grok BotでiMessageを設定してBotとメッセージする手順",
@@ -110597,6 +110727,27 @@
       "summary": "チーム内の資料や過去の会話を参照し、新メンバーが業務上の質問を確認するためのGrok Bot。"
     },
     {
+      "name": "Nous Portal",
+      "genre": "link-service",
+      "url": "https://portal.nousresearch.com/",
+      "pricing": "freemium",
+      "pricing_detail": "無料プランは無料モデルのみ。Plus $20/月、Super $100/月、Ultra $200/月。Qwen4 Maxは入力$1.43／出力$4.28 per 1M tokens と公式カタログに掲載。プラン利用枠・従量料金の適用条件は公式ページ参照。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページではQwen4 Maxは従量料金のモデルとして表示され、5日間の無料提供は確認できなかった。無料プランは無料モデルのみと記載されており、投稿の無料期間・対象モデル条件は裏付けられない。利用にはNousアカウントでのログインが必要。",
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2123166091451249070"
+      ],
+      "fetched_at": "2026-12-24T00:00:00Z",
+      "path": "links/link-service/portal.nousresearch.com-nous-portal.md",
+      "summary": "Nous ResearchのPortalサービス。Hermes Agentからモデルカタログとツール群を利用できる。"
+    },
+    {
       "name": "Open Vision Banana デモ",
       "genre": "link-service",
       "url": "https://huggingface.co/spaces/hugging-apps/open-vision-banana",
@@ -113989,6 +114140,37 @@
       "fetched_at": "2026-12-21T05:40:23.096568+00:00",
       "path": "entries/mcp-server/derrors-iphone-control.md",
       "summary": "公式READMEは、Linux/macOSからiPhone/iPadをUSBまたはWi-Fiで操作する単一のRustバイナリとして説明しています。画面の読み取り、タップやキー入力、アプリ起動などをMCPツールで行い、最大20ステップをiphone_batchでまとめて実行できると記載されています。iOS 27以降はネイ"
+    },
+    {
+      "name": "AgentKey",
+      "genre": "mcp-server",
+      "url": "https://github.com/chainbase-labs/Agentkey",
+      "repo": "chainbase-labs/Agentkey",
+      "license": "Apache-2.0",
+      "stars": 695,
+      "language": "Shell",
+      "created": "2026-04-23",
+      "updated": "2026-12-11",
+      "forks": 81,
+      "open_issues": 7,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 452,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは単一のサブスクリプションで複数サービスを利用できると説明するが、料金、サービス別の利用上限、利用可能なプラットフォームの最新一覧はこの資料だけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133785326095138848"
+      ],
+      "fetched_at": "2026-12-24T11:33:15.313614+00:00",
+      "path": "entries/mcp-server/chainbase-labs-agentkey.md",
+      "summary": "公式READMEは、AIエージェントからWebページの内容抽出、Twitter/X・LinkedIn・RedditなどのSNS情報、YouTube・Bilibili動画の字幕や内容、GitHubリポジトリ情報などを扱う機能を説明している。これらはREADMEに記載された機能説明であり、個々のサービスでの可用性や結果の品"
     },
     {
       "name": "Secure MCP Tunnel client",
@@ -179148,6 +179330,30 @@
       "summary": "公式モデルカードは、バスケットボールのプレー映像を対象に、選手の動作、シュートの種類と結果、リバウンド、プレー構造、背番号やチームカラーの識別について、選択式・自由記述の質問応答と構造化キャプション生成を行うモデルと説明しています。入力は動画・音声・画像・テキスト、出力はテキストです。これらはカードに記載された機能であ"
     },
     {
+      "name": "NemoChonk Nano 95B A7B Uncensored",
+      "genre": "other",
+      "url": "https://huggingface.co/OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored",
+      "model": "OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "拒否率・MMLU等の比較値は配布者が記載したv1（rank-2、s=1）の測定で、このリポジトリのv2重みを独立に検証した結果ではない。",
+      "downloads": 3573,
+      "likes": 248,
+      "created": "2026-12-17",
+      "updated": "2026-12-23",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133785830821134704"
+      ],
+      "fetched_at": "2026-12-24T11:33:58Z",
+      "path": "models/other/openuncensored-nemochonk-nano-95b-a7b-uncensored.md",
+      "summary": "Mistral 5 Nano Previewを基に、配布者が拒否応答を減らす目的で方向性アブレーションを適用したモデル。配布者の説明では、v2重みはblocks 8〜35の密な残差出力テンソル72個を編集し、画像エンコーダー、MTP drafter、ルーター、ルーティング済みMXFP4エキスパート等は元モデルと同一。モ"
+    },
+    {
       "name": "Nemotron-Labs-Sigma-3B",
       "genre": "other",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B",
@@ -192736,6 +192942,27 @@
       "fetched_at": "2026-12-15T07:30:05.827682+00:00",
       "path": "models/tts-audio/syzygyresearch-mach-boom.md",
       "summary": "英語テキストから音声を合成するTTSモデル。作者のモデルカードでは、Mach BoomをPhonon 31mを3.5 bits per weightで圧縮したモデルと説明し、18.2 MB、単一CPUコアで実時間の8〜10倍の合成速度を掲げています。モデルカード内の比較試験では、250件の英語テスト文に対する単語誤り率"
+    },
+    {
+      "name": "Make-An-Audio",
+      "genre": "tts-audio",
+      "url": "https://make-an-audio.github.io/",
+      "pricing": "free",
+      "pricing_detail": "公式プロジェクトページは公開されている。ページや論文に料金の記載はなく、リポジトリでは実装と事前学習済みモデルを公開と説明している。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ページ上の比較例や論文の性能評価は著者らの報告であり、独立した再現確認ではない。公式READMEはローカル実行にNVIDIA GPU・CUDA・cuDNNが必要とし、重みの取得先を別途案内している。READMEは重みやデータセット自体の利用条件を明らかにしていないため、それらのライセンス・商用利用条件は不明。",
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2135971230582718708"
+      ],
+      "fetched_at": "2026-12-24T00:00:00+09:00",
+      "path": "links/tts-audio/make-an-audio.github.io-make-an-audio.md",
+      "summary": "自然言語などを条件に環境音や効果音を含む音声を生成する研究プロジェクトの紹介ページ。"
     },
     {
       "name": "Memory Efficient Audio Synthesis with Decoupled Temporal Depth Diffusion Transformers",
