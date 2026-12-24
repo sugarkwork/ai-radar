@@ -1,5 +1,5 @@
 {
-  "count": 7527,
+  "count": 7541,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -26574,6 +26574,37 @@
       "summary": "READMEでは、Muse4AIをMuseアカウント上で動く名前付きAI従業員のプロフィール・タスク管理用デスクトップアプリと説明している。各従業員は独自のidentity、memory、skillsを持ち、MCP、REST、CLI経由でタスクを割り当てられる。思考を行うのはMuseであり、独立したAIモデルではない。"
     },
     {
+      "name": "ZDTaichu5.1-4B",
+      "genre": "agent-framework",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "repo": "Taichu-AI/ZDTaichu5.1-4B",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "commit_cadence": "monthly",
+      "open_issues": 0,
+      "size_kb": 111372,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載されたベンチマーク値や実機デモの結果は作者の報告で、独立検証は未確認。提示されたREADME本文は末尾が途中で切れているため、依存関係と実行条件は確認できない。",
+      "stars": 2516,
+      "forks": 2,
+      "created": "2026-12-18",
+      "updated": "2026-12-20",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Ryrenz/status/2135949854593466810"
+      ],
+      "fetched_at": "2026-12-24T11:06:28.226549+00:00",
+      "path": "entries/agent-framework/taichu-ai-zdtaichu5.1-4b.md",
+      "summary": "READMEによると、テキスト・画像・動画を入力し、自然言語の推論、構造化された行動計画、Python形式のロボット制御プログラムを生成する4Bマルチモーダルモデル。PyRUAハーネスを通じてVLAツールまたは直接EEF制御を使い、複数のシミュレーション環境と実機ロボットに対応すると説明されている。"
+    },
+    {
       "name": "agentes.chat",
       "genre": "agent-framework",
       "url": "https://github.com/agentes-chat/agentes-chat",
@@ -29888,6 +29919,37 @@
       "fetched_at": "2026-12-22T13:30:04.487350+00:00",
       "path": "entries/agent-framework/brekkylab-ailoy.md",
       "summary": "Python、Node.js、Rustから共通のAPIでエージェントを構築するSDK。公式READMEによると、モデルプロバイダーを選択でき、各エージェントにLinux microVMを割り当て、シェル・ファイル操作やコード実行を行える。GPU利用はVulkan経由。ゲスト内CUDAには非対応。"
+    },
+    {
+      "name": "Skill2Env",
+      "genre": "agent-framework",
+      "url": "https://github.com/NVlabs/Skill2Env",
+      "repo": "NVlabs/Skill2Env",
+      "license": "Apache-2.0",
+      "stars": 330,
+      "language": "Python",
+      "created": "2026-09-16",
+      "updated": "2026-12-22",
+      "forks": 37,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 67670,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が言及する「Game Balance Check」について、添付READMEでは機能や収録を確認できない。Skill2Env自体の機能としては記載しない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/xulijian1994/status/2135637682143547488"
+      ],
+      "fetched_at": "2026-12-24T11:15:08.959730+00:00",
+      "path": "entries/agent-framework/nvlabs-skill2env.md",
+      "summary": "Agent Skillsを、Harbor形式のRL向けターミナルタスクに変換する。READMEにはHarbor Hubで公開されるデータセットとして、7496件のタスクを含むskill2envと、1508件のeasy-to-medium部分集合skill2env-liteが記載されている。"
     },
     {
       "name": "Orgo Teammates",
@@ -50781,6 +50843,24 @@
       "path": "articles/2026-11-11-author-opus-5.5-fable-5.2-claude-code-advisor.md"
     },
     {
+      "name": "Opus 5.6's safeguards block even it's own /security-review now",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yr26m1/opus_56s_safeguards_block_even_its_own/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "遮断の発生条件や再現性は未確認。記事内には同様の遮断報告がある一方、security reviewを問題なく実行できたというコメントもあり、利用者や条件による差が示唆される。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/kiyoshi_shin/status/2135648669290680788"
+      ],
+      "fetched_at": "2026-12-24T11:13:48.081608+00:00",
+      "path": "articles/2026-12-22-author-opus-5.6-s-safeguards-block-even-it-s-own-security-review-now.md"
+    },
+    {
       "name": "Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.29861",
@@ -53552,6 +53632,24 @@
       ],
       "fetched_at": "2026-12-04T11:30:11.703682+00:00",
       "path": "articles/2026-11-21-author-speech-emotion-recognition-across-languages-prosodic-patterns-and-self-supervise.md"
+    },
+    {
+      "name": "SpillKV: GPUメモリを一定に抑えるハイブリッドLLMの長文脈メモリ方式",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.24831",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用環境での動作および再現性は未確認。記載された性能・効果は著者らの実験報告であり、独立検証済みの結果ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2133788603084108205"
+      ],
+      "fetched_at": "2026-12-24T11:09:40.359450+00:00",
+      "path": "articles/2026-12-15-author-spillkv-gpu-llm.md"
     },
     {
       "name": "Staking Mechanism of the BTTC Network",
@@ -77361,6 +77459,37 @@
       "summary": "Python版はリトライ、コンテキスト圧縮、シェル出力の切り詰めを備える。Go、Clojure、PHPにも基本ループの実装がある。モデルが要求したコマンドはshで直接実行される。"
     },
     {
+      "name": "BuildAtScale Claude Code Plugins",
+      "genre": "coding-agent",
+      "url": "https://github.com/buildatscale-tv/claude-code-plugins",
+      "repo": "buildatscale-tv/claude-code-plugins",
+      "license": "unknown",
+      "stars": 141,
+      "language": "Python",
+      "created": "2025-10-13",
+      "updated": "2026-12-16",
+      "forks": 25,
+      "open_issues": 2,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 12013,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub API上で不明。README記載の「royalty-free」音楽の個別利用条件や、動画作成の品質・再現性はここでは確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/X1Kafadzhy/status/2123137414768042128"
+      ],
+      "fetched_at": "2026-12-24T11:13:57.694020+00:00",
+      "path": "entries/coding-agent/buildatscale-tv-claude-code-plugins.md",
+      "summary": "BuildAtScaleのClaude Code向けプラグイン集。READMEでは、git作業向けのスラッシュコマンドやフック、Geminiモデルで画像を生成・編集するスキル、Remotionを使ってAI音声と背景音楽付きのプロモーション動画を作るpromo-videoスキルを案内している。promo-videoは製品"
+    },
+    {
       "name": "Open Space",
       "genre": "coding-agent",
       "url": "https://github.com/Fantomiald/open-space",
@@ -81942,6 +82071,37 @@
       "summary": "Turbo Vision風のデスクトップ上でClaude CodeやAntigravity CLI（agy）のセッションを複数のウィンドウとして扱う。ウィンドウのタイル表示・カスケード表示、複数ワークスペース、セッション一覧や状態表示、テーマ変更、会話の再開に対応するとREADMEに記載されている。デスクトップの状態は"
     },
     {
+      "name": "Headless Game Balance",
+      "genre": "coding-agent",
+      "url": "https://github.com/nitzangames/headless-game-balance",
+      "repo": "nitzangames/headless-game-balance",
+      "license": "MIT",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-08-18",
+      "updated": "2026-08-18",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文は自動シミュレーションによるバランス検証を紹介しているが、このリポジトリのSKILL.mdはゲーム固有のシミュレーターや自動でゲームを検証する機能を提供すると確認できない。READMEはリポジトリのファイル一覧に見当たらず、READMEに基づくOS・依存関係・実行条件の確認はできない。Skillの手順が個別ゲームで実用・再現できるかは未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/xulijian1994/status/2135637682143547488"
+      ],
+      "fetched_at": "2026-12-24T11:20:00Z",
+      "path": "entries/coding-agent/nitzangames-headless-game-balance.md",
+      "summary": "固定seedと明示したプレイポリシーでゲームのheadless simulationを行い、勝敗、到達ステージ、スコアや資源などをrunごとに記録して、バランス変更の前後を比較するための手順を示す。ゲーム本体と同じゲームロジックをシミュレーターから呼び出すこと、seedをrun中に変更しないこと、率にはサンプル数とポリ"
+    },
+    {
       "repo": "davekiss/mods",
       "name": "davekiss/mods（leaks）",
       "genre": "coding-agent",
@@ -82131,6 +82291,37 @@
       "fetched_at": "2026-12-22T03:57:31.000298+00:00",
       "path": "entries/coding-agent/garychen21-unbloat.md",
       "summary": "ログ・ファイル・ツール出力を短い行番号付きダイジェストに折りたたみ、原文はローカルの保管領域に保持して、必要な行を取得する仕組みを提供します。READMEではAgent Skill、MCPサーバー、stdioプロキシ、HTTP APIプロキシ、CLI、エージェント用フックを案内しています。"
+    },
+    {
+      "name": "broomva/skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/broomva/skills",
+      "repo": "broomva/skills",
+      "license": "MIT",
+      "stars": 10,
+      "language": "Python",
+      "created": "2026-03-17",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 3,
+      "commits_30d": 60,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 113805,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/X1Kafadzhy/status/2123137414768042128"
+      ],
+      "fetched_at": "2026-12-24T11:16:08.487269+00:00",
+      "path": "entries/coding-agent/broomva-skills.md",
+      "summary": "Agent Skills仕様に沿ったスキルを収録し、skills.sh CLIから個別または一括で導入できる。Claude CodeおよびCodex向けのプラグインマーケットプレイスとしても利用できる。READMEでは126個のTier-2スキルとショーケース用レンダラーを収録すると説明している。"
     },
     {
       "name": "system-design-skill",
@@ -116158,6 +116349,37 @@
       "summary": "公式READMEによると、brickcadはAIエージェントがLEGOモデルを設計するためのCADで、部品の接続や衝突のフィードバック、機構の動作確認、組み立て説明書・部品リスト・LDrawファイルの出力を提供する。MCPサーバーとして動作し、Claude Code、CodexなどMCP対応エージェントから利用できる。"
     },
     {
+      "name": "mechflow",
+      "genre": "mcp-server",
+      "url": "https://github.com/Yalton/mechflow",
+      "repo": "Yalton/mechflow",
+      "license": "MIT",
+      "stars": 19,
+      "language": "TypeScript",
+      "created": "2026-11-01",
+      "updated": "2026-12-14",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 646,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/xulijian1994/status/2135637682143547488"
+      ],
+      "fetched_at": "2026-12-24T11:15:57.325510+00:00",
+      "path": "entries/mcp-server/yalton-mechflow.md",
+      "summary": "YAMLでゲーム経済モデルやメカニクスマップを記述し、ローカルWebアプリでグラフとして確認できる。READMEによると、フィードバックループ、ボトルネック、サブシステム間の結合、未接続の相互作用候補などを分析できる。経済モデルのステップ実行・一括実行や、モンテカルロシミュレーション、境界値探索、戦略の組み合わせの検査"
+    },
+    {
       "name": "PULSE8.ai Cortex",
       "genre": "mcp-server",
       "url": "https://github.com/synpulse8-opensource/pulse8-ai-cortex-knowledge-vault",
@@ -124811,6 +125033,37 @@
       "last_release_at": "",
       "path": "entries/model-serving/xananthium-qwen3.8-weight-space-programming.md",
       "summary": "Qwen3.8 27Bのモデル重みに固定の疎な補正を加えたCalmer V1/V2を紹介し、V2のモデル配布先、研究報告、実行パッケージ、フィッティングコード、マージ済みエクスポートの記録へ案内している。README記載の評価は探索的な小規模パネルで、一般的なベンチマーク結果ではない。"
+    },
+    {
+      "name": "SpillKV",
+      "genre": "model-serving",
+      "url": "https://github.com/Yingming-Mao/SpillKV",
+      "repo": "Yingming-Mao/SpillKV",
+      "license": "unknown",
+      "stars": 4,
+      "language": "unknown",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 765,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは訓練・推論コード、アダプター、ルーター重みを「coming soon」としており、現時点で実行可能な実装一式は確認できません。評価値はREADME記載の著者報告で、独立した再現確認はありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2133788603084108205"
+      ],
+      "fetched_at": "2026-12-24T11:06:58.326287+00:00",
+      "path": "entries/model-serving/yingming-mao-spillkv.md",
+      "summary": "READMEでは、ハイブリッドのrecurrent–attention LLMに対し、固定長のGPU上の作業メモリ、連想メモリ、選択的な逐語メモリ、およびホストRAM上の会話履歴検索を組み合わせるSpillKVを説明しています。外部メモリから抜粋を取得して作業メモリに追加する構成です。"
     },
     {
       "name": "Strata-Coder fork: local AI runtime with tiered MoE model support",
@@ -174988,6 +175241,37 @@
       "summary": "細胞と核、腎臓と腫瘍など、入れ子構造の物体を2D画像・3Dボリュームで分割する。READMEによれば、各物体のマスクと子から親への対応を出力する。"
     },
     {
+      "name": "GEEvo: Game Economy Evolution",
+      "genre": "other",
+      "url": "https://github.com/FlorianRupp/GEEvo-game-economies",
+      "repo": "FlorianRupp/GEEvo-game-economies",
+      "license": "MIT",
+      "stars": 10,
+      "language": "Jupyter Notebook",
+      "created": "2024-04-09",
+      "updated": "2024-10-30",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 997,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、正のフィードバックループは未対応です。また、資源が足りるとノードが再帰的に常時発火する仕様で、スパム的なプレイスタイルを想定すると説明されています。READMEには依存関係と実行条件の記載が確認できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/xulijian1994/status/2135637682143547488"
+      ],
+      "fetched_at": "2026-12-24T11:15:52.396333+00:00",
+      "path": "entries/other/florianrupp-geevo-game-economies.md",
+      "summary": "ゲーム経済をグラフとして生成し、シミュレーションに基づいてバランス調整できます。READMEでは、資源を伝播・変換するノードと制約を使い、指定ノードの資源量を指定ステップ後に目標値へ近づける経済グラフの生成を説明しています。"
+    },
+    {
       "name": "Gridvana",
       "genre": "other",
       "url": "https://github.com/osdodo/gridvana",
@@ -180003,6 +180287,30 @@
       "summary": "TencentのREADMEはHy-MT3を多言語テキスト翻訳モデルと説明し、用語や文体を指定する翻訳例、プレースホルダー等を含むゲーム翻訳の評価項目、OCRを介した画像翻訳への適用を紹介しています。GGUF配布READMEにはllama.cppのサーバーおよびCLIで使う手順があります。画像翻訳への言及はOCRを介す"
     },
     {
+      "name": "Tencent Hy4.1 flash",
+      "genre": "other",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "model": "tencent/Hy4.1-flash",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEのvLLM/SGLang起動例はINT4版に8 GPU並列を指定しているが、対象環境での必要VRAMや実行可否は未確認。Tencent Hy Licenseの具体的な利用条件はLICENSE本文の確認が必要。",
+      "downloads": 6,
+      "likes": 188,
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/_ryu15_/status/2135952956583456828"
+      ],
+      "fetched_at": "2026-12-24T11:13:16.636624+00:00",
+      "path": "models/other/tencent-hy4.1-flash.md",
+      "summary": "Tencentの説明では、テキストと画像を入力してテキストを生成する指示追従モデル。総パラメータ数220B、トークンあたりの有効パラメータ数は約12B、コンテキスト長は最大1,048,576トークン。Tencentは日常業務、フロントエンド開発、PC操作の改善を主張している。"
+    },
+    {
       "name": "Weekly CEO Letter by Avid",
       "genre": "other",
       "url": "https://x.ai/bot/Y973DvqudqHrT9ZNEFyTy",
@@ -183719,6 +184027,24 @@
       "prompt_sha1": "e1e267bd756d36384835e6ebfb6dd2b97702b890",
       "path": "prompts/prompt-design/claude-code-ui-design-rules.md",
       "summary": "生成 AI が作る UI が「同じ見た目・同じ質感」に寄る問題に対して、数値と制約で縛るためのプロンプト。色の役割、セマンティックトークン、タップ領域の実寸、既定値の選び方、応答時間のしきい値、画面ごとのレビュー観点を19条にまとめている。"
+    },
+    {
+      "name": "Claude Opus/Sonnet 5.6 roleplay discussion and prompt advice",
+      "genre": "prompt-design",
+      "url": "https://www.reddit.com/r/SillyTavernAI/comments/1yrcu12/claude_opussonnet_56_discussion_thread/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルの品質・拒否傾向に関する記述はスレッド参加者の個別報告で、統制された比較や独立検証ではない。助言の効果や他の設定での再現性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/kiyoshi_shin/status/2135648669290680788"
+      ],
+      "fetched_at": "2026-12-24T11:14:11.376599+00:00",
+      "path": "articles/2026-12-22-author-claude-opus-sonnet-5.6-roleplay-discussion-and-prompt-advice.md"
     },
     {
       "type": "prompt",
@@ -191723,6 +192049,37 @@
       "fetched_at": "2026-12-22T14:44:40.139713+00:00",
       "path": "entries/tts-audio/jungwon-choi-duplexkv.md",
       "summary": "MiniCPM-o 4.5とRaon-SpeechChatを対象に、固定トークン予算でKVキャッシュを管理する。作者によると、L0-Gateのスコア、attention、recencyを使って破棄対象を選び、JETで生成応答に対するLLM判定を利用してゲートを調整する。"
+    },
+    {
+      "name": "audiogen.cpp",
+      "genre": "tts-audio",
+      "url": "https://github.com/audiohacking/audiogen.cpp",
+      "repo": "audiohacking/audiogen.cpp",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実験的プロジェクトと明記。README掲載の性能比較は測定環境や手順の詳細が示されておらず、独立した再現確認もないため、速度差は作者側の報告として扱う。 GitHub APIでライセンスを確認できていません。",
+      "stars": 5,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 514,
+      "language": "Python",
+      "created": "2026-06-23",
+      "updated": "2026-06-24",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136054291148456212"
+      ],
+      "fetched_at": "2026-12-24T11:17:49.919438+00:00",
+      "path": "entries/tts-audio/audiohacking-audiogen.cpp.md",
+      "summary": "Dasheng-AudioGenのGGUF重みを使い、テキストから音声を生成するC++17/GGML推論エンジン。READMEでは、音声、音楽、効果音、環境音を生成できるモデルとして説明されている。caption、speech、asr、sfx、music、envの各プロンプトタグ、生成時間、拡散ステップ数、guidan"
     },
     {
       "name": "ComfyUI-IrodoriTTS",
@@ -202512,6 +202869,37 @@
       "fetched_at": "2026-12-24T04:59:43.187796+00:00",
       "path": "entries/video-gen/realyoking-better-muse-video-generate-skill.md",
       "summary": "READMEによると、動画生成前に台本、各ビートの時間、各ショットのカメラ移動を提示して承認を求めます。参照画像がない場合は先に確認し、正面・側面・背面のキャラクターシートと声・衣装・キャラクター情報を作成すると説明しています。10秒を超える動画は約10秒のパートに分け、直前パートの最終フレームとテキストプロンプトを使"
+    },
+    {
+      "name": "Claude Video",
+      "genre": "video-gen",
+      "url": "https://github.com/AgriciDaniel/claude-video",
+      "repo": "AgriciDaniel/claude-video",
+      "license": "MIT",
+      "stars": 44,
+      "language": "Python",
+      "created": "2026-03-31",
+      "updated": "2026-04-06",
+      "forks": 17,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1483,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/X1Kafadzhy/status/2123137414768042128"
+      ],
+      "fetched_at": "2026-12-24T11:16:22.159747+00:00",
+      "path": "entries/video-gen/agricidaniel-claude-video.md",
+      "summary": "READMEでは、Claude Codeから動画のトリミング・分割・結合・速度変更・クロップ・オーバーレイ・手ぶれ補正・トランジション、H.264/H.265/AV1/VP9/ProResへの変換、Whisperによる音声認識と字幕生成、FFprobeによる解析、Veo 3.xによる動画生成、Gemini・FLUX.2"
     },
     {
       "name": "Meta Muse API examples",
