@@ -1,5 +1,5 @@
 {
-  "count": 7707,
+  "count": 7731,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5944,6 +5944,37 @@
       "summary": "公式READMEによると、文章や画像から3Dモデルを作成し、ゲーム向けの調整、骨格と動作の追加を行い、GLBとして出力できる。既存モデルを持ち込んでリグ付けする手順も説明されている。これらはREADMEに記載された機能説明であり、独立した実機検証ではない。"
     },
     {
+      "name": "web-ocean",
+      "genre": "3d-motion",
+      "url": "https://github.com/Noniv/web-ocean",
+      "repo": "Noniv/web-ocean",
+      "license": "MIT",
+      "stars": 1347,
+      "language": "HTML",
+      "created": "2026-10-16",
+      "updated": "2026-10-17",
+      "forks": 178,
+      "open_issues": 10,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 714,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "2560×1440でのGPU時間はREADME作者によるRTX 5070 Ti上の報告で、独立測定ではない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136028356365762708"
+      ],
+      "fetched_at": "2026-12-24T17:31:44.648370+00:00",
+      "path": "entries/3d-motion/noniv-web-ocean.md",
+      "summary": "READMEによると、WebGPUでリアルタイムに海面と空を描画する。波、白波、太陽の反射、雲を含み、フリーカメラで移動できる。設定パネルでは風、うねり、泡、太陽、雲、露出などを調整できる。"
+    },
+    {
       "name": "Camera Shakify",
       "genre": "3d-motion",
       "url": "https://github.com/EatTheFuture/camera_shakify",
@@ -8352,6 +8383,37 @@
       "fetched_at": "2026-12-06T06:46:04.382195+00:00",
       "path": "entries/3d-motion/sentfromspacevr-robust-weight-transfer.md",
       "summary": "公式READMEは、Blenderアドオンが体からウェイトを転送し、脚の間・胸部・脇などの問題箇所で追加のウェイトペイントによる平滑化作業をせずに滑らかな結果を得られると説明しています。これはREADMEに記載された機能・効果で、独立した実機検証ではありません。"
+    },
+    {
+      "name": "LibreCorsa",
+      "genre": "3d-motion",
+      "url": "https://github.com/librecorsa/librecorsa",
+      "repo": "librecorsa/librecorsa",
+      "license": "AGPL-3.0",
+      "stars": 509,
+      "language": "TypeScript",
+      "created": "2026-10-14",
+      "updated": "2026-12-24",
+      "forks": 138,
+      "open_issues": 77,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 493331,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明はリポジトリ作者による記述で、独立した動作検証は未実施。README抜粋が途中で切れているため、実行手順や依存関係の詳細は確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136028356365762708"
+      ],
+      "fetched_at": "2026-12-24T17:30:33.648537+00:00",
+      "path": "entries/3d-motion/librecorsa-librecorsa.md",
+      "summary": "READMEによると、LibreCorsaはブラウザーで動くレーシングシミュレーター。車両物理は500 Hz固定ステップ（2 kHzのサブステップ4回）で計算し、タイヤの熱・摩耗、サスペンション、空力、天候などを扱う。複数の車種と24コース（40レイアウト）、ヒルクライム2コースを収録し、キャリア、タイムトライアル、A"
     },
     {
       "name": "Live2D Forge",
@@ -11329,6 +11391,37 @@
       "summary": "READMEはリアルタイム布料シミュレーションを紹介し、オンライン裁布デモと走行・風場デモを案内している。服装接入用の資料もリンクされている。"
     },
     {
+      "name": "Warehouse digital twin",
+      "genre": "3d-motion",
+      "url": "https://github.com/Erol444/warehouse-digital-twin",
+      "repo": "Erol444/warehouse-digital-twin",
+      "license": "MIT",
+      "stars": 144,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "forks": 30,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 30071,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の処理速度・追跡性能は作者による報告で、独立実測ではない。利用環境での再現性や精度は未確認。Roboflow Cloud Streamingの利用は従量課金で、料金はREADME記載の標準レートを参照。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tokufxug/status/2135909592358125829"
+      ],
+      "fetched_at": "2026-12-24T17:20:15.520202+00:00",
+      "path": "entries/3d-motion/erol444-warehouse-digital-twin.md",
+      "summary": "倉庫の複数の天井魚眼カメラ映像を使い、人物とフォークリフトを検出してカメラ間で追跡するデモ。録画映像を再生速度で処理するほか、RTSP/RTSPS入力に対応するとREADMEに記載。Blenderでシーンを構築し、Rerunで追跡結果を表示する。"
+    },
+    {
       "name": "Landscape Combinator",
       "genre": "3d-motion",
       "url": "https://github.com/LandscapeCombinator/LandscapeCombinator",
@@ -14071,6 +14164,37 @@
       "summary": "部品IDと色を入力し、各部品の姿勢を生成する。画像条件付きモデルも用意され、LDraw形式に出力できる。接続性や衝突を評価する機能がある。"
     },
     {
+      "name": "MOTOR",
+      "genre": "3d-motion",
+      "url": "https://github.com/Babon-Innovations-b-v/motor",
+      "repo": "Babon-Innovations-b-v/motor",
+      "license": "MIT",
+      "stars": 22,
+      "language": "Python",
+      "created": "2026-11-08",
+      "updated": "2026-12-22",
+      "forks": 4,
+      "open_issues": 23,
+      "commits_30d": 71,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 78870,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README掲載の精度・実行時間はリポジトリ作者が報告した評価値で、独立実測ではない。READMEは検証を進行中と説明し、掲載デモと論文の試験は旧モデルによるものとしている。身体モデルはコードと別のライセンス条件を持つ。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tokufxug/status/2135907397655023998"
+      ],
+      "fetched_at": "2026-12-24T17:21:06.778729+00:00",
+      "path": "entries/3d-motion/babon-innovations-b-v-motor.md",
+      "summary": "SOMA形式の身体データをMyoFullBody筋骨格モデルに合わせ、関節角度・関節モーメント・床反力・筋活性と筋張力を出力する。READMEでは、全記録をまとめて解くwhole-trial solveも任意機能として説明されている。残差力は計測・記録するが適用せず、時間方向に前進シミュレーションする方式ではない。"
+    },
+    {
       "name": "Spectral",
       "genre": "3d-motion",
       "url": "https://github.com/gokayfem/spectral",
@@ -15687,6 +15811,37 @@
       "fetched_at": "2026-11-23T21:27:04Z",
       "path": "entries/3d-motion/fletcherholt-3dmodel-skill.md",
       "summary": "Blenderでのメッシュ制作とGLB出力、Three.jsでの回転・分解表示や透視表示、FusionでのパラメトリックCADを用途別に案内する。"
+    },
+    {
+      "name": "BREATH",
+      "genre": "3d-motion",
+      "url": "https://github.com/Babon-Innovations-b-v/breath",
+      "repo": "Babon-Innovations-b-v/breath",
+      "license": "MIT",
+      "stars": 8,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-12",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3644,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明と動画への案内は確認できましたが、実機での再現性・出力品質は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tokufxug/status/2135907397655023998"
+      ],
+      "fetched_at": "2026-12-24T17:20:14.999521+00:00",
+      "path": "entries/3d-motion/babon-innovations-b-v-breath.md",
+      "summary": "READMEによると、1枚の写真から人物の身体・肌・顔・髪を作り、服を縫製・ドレープし、靴を合わせ、歩行用にリグ設定するパイプラインです。編集可能な状態でプレーンファイルとして保持すると説明されています。Blender Cyclesで人物の歩行を描画し、同じ動きをMOTORの骨格・筋肉表示へ切り替える例も掲載されていま"
     },
     {
       "name": "Cadra",
@@ -68413,6 +68568,37 @@
       "summary": "エージェント向けに、x86-64、AArch64、WebAssemblyの機械語を16進バイト列で直接編集・検証するCLI。バイト範囲の観察、書き込み、テスト、トレース、ファジング、変更履歴の確認を提供する。WebAssemblyは検証・実行に対応するが、プロジェクト作成・編集コマンドのwasmターゲットは未対応。"
     },
     {
+      "name": "Botasaurus",
+      "genre": "coding-agent",
+      "url": "https://github.com/omkarcloud/botasaurus",
+      "repo": "omkarcloud/botasaurus",
+      "license": "MIT",
+      "stars": 5911,
+      "language": "TypeScript",
+      "created": "2023-05-09",
+      "updated": "2026-12-21",
+      "forks": 512,
+      "open_issues": 59,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 14,
+      "size_kb": 91851,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ボット検出回避やアクセス成功に関するREADMEの効果主張は作者の記述であり、独立検証されていない。サイトや環境による実用性・再現性も未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136005204013175209"
+      ],
+      "fetched_at": "2026-12-24T17:20:15.000531+00:00",
+      "path": "entries/coding-agent/omkarcloud-botasaurus.md",
+      "summary": "READMEでは、ブラウザー操作やHTTPリクエストによるスクレイピング、並列処理、プロキシ設定、キャッシュ、サイトマップ、データ整形などを備えるフレームワークと説明されている。作者は複数のボット検出システムを回避できると主張しているが、その効果は独立に確認されていない。"
+    },
+    {
       "name": "Skill Recorder",
       "genre": "coding-agent",
       "url": "https://github.com/microsoft/skill-recorder",
@@ -71737,6 +71923,37 @@
       "fetched_at": "2026-12-22T03:59:20.774131+00:00",
       "path": "entries/coding-agent/openartifactsai-open-artifacts.md",
       "summary": "公式READMEの説明では、Claude Code、Codex、Cursorなどのコーディングエージェントが成果物のファイルを作成し、ローカルページ上で編集・コメント・書き出しできる。コメントをエージェントのセッションへ戻す機能も説明されている。対象はスライド、デザイン、デザインシステム、ホワイトボード、表計算、データ"
+    },
+    {
+      "name": "Academic Presentations Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/Gabberflast/academic-pptx-skill",
+      "repo": "Gabberflast/academic-pptx-skill",
+      "license": "MIT",
+      "stars": 1938,
+      "language": "unknown",
+      "created": "2026-02-28",
+      "updated": "2026-07-14",
+      "forks": 182,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 210,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/HadiATG666/status/2133835758100418972"
+      ],
+      "fetched_at": "2026-12-24T17:26:24.949478+00:00",
+      "path": "entries/coding-agent/gabberflast-academic-pptx-skill.md",
+      "summary": "学術・分析系プレゼンテーション向けの指針をClaudeに適用するSkill。各スライドのタイトルを要点を述べる完全文にする、状況・問題・解決の論理展開にする、タイトルだけを順に読んでもストーリーが伝わるか確認する、結果スライドに図表を1点置いて主要な発見を図表上に注釈する、借用した図には出典を記載して末尾にRefere"
     },
     {
       "name": "CyberPPT",
@@ -76907,6 +77124,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/xai-org-plugin-marketplace.md",
       "summary": "Grok Build 向けプラグインの取得元をカタログで探し、生成済みの索引でスキル、コマンド、サブエージェント、フック、MCP・LSP サーバーなどの同梱機能を導入前に確認できる。 [README](https://raw.githubusercontent.com/xai-org/plugin-marketplac"
+    },
+    {
+      "name": "MARP Slides",
+      "genre": "coding-agent",
+      "url": "https://github.com/robonuggets/marp-slides",
+      "repo": "robonuggets/marp-slides",
+      "license": "unknown",
+      "stars": 336,
+      "language": "unknown",
+      "created": "2026-04-08",
+      "updated": "2026-04-08",
+      "forks": 58,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 76,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はMuse・Claude・Codexに対応すると述べるが、READMEが説明するのはClaude Code向けスキルであり、MuseとCodexへの対応は記載されていない。 元投稿はMuse・Claude・Codexで利用できると述べているが、READMEが明記する対象はClaude Code。ほかの環境での対応はREADMEから確認できない。README記載の手順・機能は独立実測していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/HadiATG666/status/2133835758100418972"
+      ],
+      "fetched_at": "2026-12-24T17:26:44.309904+00:00",
+      "path": "entries/coding-agent/robonuggets-marp-slides.md",
+      "summary": "READMEによると、Claude Code向けのスキルで、MARPプレゼンの作成を支援する。SVGチャート、メトリックカード、ゲージ、スパークライン、進捗バー、テーマ、レイアウト要素などの例を含む。PDF、PowerPoint、HTMLへの出力コマンドも掲載されている。"
     },
     {
       "name": "Chums",
@@ -115022,6 +115270,37 @@
       "summary": "DaVinci Resolve Studioを公式Scripting API経由で操作するMCPサーバー。編集、メディアプール整理、レンダー設定、レビュー用マーカー、カラーグレーディング、Fusion、Fairlight、プロジェクト管理などの操作を提供する。README記載では標準モードは37ツール、全APIメソッド"
     },
     {
+      "name": "KiCAD MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+      "repo": "mixelpixx/KiCAD-MCP-Server",
+      "license": "MIT",
+      "stars": 4106,
+      "language": "Python",
+      "created": "2025-04-26",
+      "updated": "2026-12-24",
+      "forks": 538,
+      "open_issues": 39,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 6494,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・効果は作者の説明で、独立した実機検証は未確認です。READMEではKiCad 9/10対応とあります。投稿内の「無料・オープンソース」は対象リポジトリについてMITライセンスとの記載を確認しましたが、無料利用条件の詳細はREADME抜粋から確認できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133853527344890266"
+      ],
+      "fetched_at": "2026-12-24T17:25:25.140177+00:00",
+      "path": "entries/mcp-server/mixelpixx-kicad-mcp-server.md",
+      "summary": "KiCad向けのMCPサーバーとして、プロジェクト設定、回路図編集、部品配置、配線、DRC/ERC、製造用ファイルの出力に対応するとREADMEに記載されています。カスタムシンボル・フットプリントの生成、個人ライブラリ管理、JLCPCB連携、Freerouting連携、スナップショットとセッションログによる可視化も挙げ"
+    },
+    {
       "name": "FreeCAD MCP",
       "genre": "mcp-server",
       "url": "https://github.com/neka-nat/freecad-mcp",
@@ -118962,6 +119241,37 @@
       "last_release_at": "",
       "path": "entries/mcp-server/codejunkie99-iphone-control.md",
       "summary": "Claude Code・Codex向けMCPサーバーとGrok Bot向けCLIを通じて、Mac上のiPhone Mirroringに表示されたiPhoneを操作する。接続・端末・セッション状態や機能の確認、スクリーンショット取得とOCR、タップ、文字入力、キー入力、スクロール、最大20ステップのバッチ操作を提供する。"
+    },
+    {
+      "name": "Muse Connectors",
+      "genre": "mcp-server",
+      "url": "https://github.com/bluman1/muse-connectors",
+      "repo": "bluman1/muse-connectors",
+      "license": "MIT",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-09-16",
+      "updated": "2026-10-25",
+      "forks": 7,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 3761,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/bi_9527zx/status/2133735119546659132"
+      ],
+      "fetched_at": "2026-12-24T17:29:10.244064+00:00",
+      "path": "entries/mcp-server/bluman1-muse-connectors.md",
+      "summary": "READMEによると、Museに導入できる151個のコネクタスキルをカタログで検索し、各コネクタのインストール用プロンプトをコピーして導入できる。スキルのファイルはリポジトリ内で確認でき、各スキルは許可する接続先ホストをSKILL.mdに記載する。"
     },
     {
       "name": "youtube-kit",
@@ -126711,6 +127021,37 @@
       "summary": "AMD RDNA4 GPU（R9700）向けの軽量推論エンジン。READMEでは、R9700 1枚で4並列・コンテキストサイズ131072を確保し、DFlash2利用時に実用的な速度で動作すると説明している。性能は配布者の説明であり、この精査では独立に測定していない。"
     },
     {
+      "name": "Edama Studio",
+      "genre": "model-serving",
+      "url": "https://github.com/yebisu0529-ship-it/edama-studio",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能値・VRAM使用量・出力一致は作者による報告で、独立した実機検証は未確認です。リポジトリのライセンスは取得済み情報で不明です。 GitHub APIでライセンスを確認できていません。",
+      "repo": "yebisu0529-ship-it/edama-studio",
+      "stars": 12,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 6795,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2135915449498137010"
+      ],
+      "fetched_at": "2026-12-24T17:32:17.467844+00:00",
+      "path": "entries/model-serving/yebisu0529-ship-it-edama-studio.md",
+      "summary": "READMEでは、対象の31.2Bモデル向けに、外付け条件付きメモリとLooped LoRAを扱う省VRAMハイブリッド推論エンジン、OpenAI互換HTTP/SSEサーバー、日本語小説執筆・キャラクターロールプレイ用Webスタジオを提供すると説明しています。小説スタジオは構成案を編集してから本文を生成する手順、縦書き"
+    },
+    {
       "type": "repo",
       "name": "ausboss/ComfyUI-AusBoss-Model-Downloader",
       "genre": "model-serving",
@@ -134157,6 +134498,37 @@
       "fetched_at": "2026-12-22T23:15:45.616912+00:00",
       "path": "entries/other/apache-superset.md",
       "summary": "公式READMEによると、Supersetはデータ探索・可視化のためのWebアプリケーションで、ノーコードのチャート作成、SQLエディター、ダッシュボード、APIを提供する。投稿者は、コンテンツの成果を追跡する分析用ダッシュボードとして挙げている。"
+    },
+    {
+      "name": "Vaultwarden",
+      "genre": "other",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "repo": "dani-garcia/vaultwarden",
+      "license": "AGPL-3.0",
+      "stars": 73240,
+      "language": "Rust",
+      "created": "2018-02-17",
+      "updated": "2026-12-24",
+      "forks": 3687,
+      "open_issues": 55,
+      "commits_30d": 50,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 12903,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「free ones」という表現について、READMEは利用料金やセルフホストの運用コストを明記していません。無料で使えることや総コストは確認できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2135778711165178062"
+      ],
+      "fetched_at": "2026-12-24T17:34:23.197934+00:00",
+      "path": "entries/other/dani-garcia-vaultwarden.md",
+      "summary": "Bitwarden Client APIの代替サーバー実装として、公式Bitwardenクライアントとの互換性をうたっています。READMEにはPersonal Vault、Send、添付ファイル、組織機能、二要素認証などが機能として列挙されています。"
     },
     {
       "name": "FlClash",
@@ -142129,6 +142501,37 @@
       "summary": "READMEによると、6軸ロボットアームの運動学計算、関節運動の計画、CAN接続したモーターの同期制御を行うファームウェアが含まれる。順次実行、リアルタイム指令、軌跡追従の3つの指令モードが説明されている。作者は視覚抓取・パレタイジング、動作同期、3Dプリント・彫刻・描画などを用途例として挙げている。性能や用途適合性の"
     },
     {
+      "name": "GenOffice",
+      "genre": "other",
+      "url": "https://github.com/genspark-ai/genoffice",
+      "repo": "genspark-ai/genoffice",
+      "license": "Apache-2.0",
+      "stars": 15857,
+      "language": "TypeScript",
+      "created": "2026-07-31",
+      "updated": "2026-12-24",
+      "forks": 2103,
+      "open_issues": 137,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 131847,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ODF、旧形式のOfficeファイル、Hancom文書は読み込み専用で、保存時はOOXML形式になる。AI呼び出しは選択したプロバイダーに送信される。READMEの日本語リンクはREADME翻訳の存在を示すもので、機能の日本語対応は確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/HadiATG666/status/2133835758100418972"
+      ],
+      "fetched_at": "2026-12-24T17:25:53.696932+00:00",
+      "path": "entries/other/genspark-ai-genoffice.md",
+      "summary": "macOS、Windows、Linux向けのオープンソースOfficeスイート。.docx、.xlsx、.pptxを開いて編集・保存でき、PDF、Markdown、HTMLも編集できる。AIエージェントによる編集は変更履歴や差分で確認でき、取り消しも可能とREADMEに記載されている。CLIとエージェント向けスキルも提"
+    },
+    {
       "name": "pre-commit",
       "genre": "other",
       "url": "https://github.com/pre-commit/pre-commit",
@@ -143757,6 +144160,38 @@
       "fetched_at": "2026-12-12T09:47:17.460359+00:00",
       "path": "entries/other/sonic-pi-net-sonic-pi.md",
       "summary": "コードをライブ実行して音楽を作るオープンソースのプログラミング環境。READMEでは、教育用途に加えて、プロのアーティストやDJ向けのライブコーディング楽器としても説明されている。"
+    },
+    {
+      "name": "Crawlab",
+      "genre": "other",
+      "url": "https://github.com/crawlab-team/crawlab",
+      "repo": "crawlab-team/crawlab",
+      "license": "BSD-3-Clause",
+      "stars": 12310,
+      "language": "Go",
+      "created": "2019-02-10",
+      "updated": "2026-12-07",
+      "forks": 1882,
+      "open_issues": 168,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 24943,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "公式READMEがアーカイブ状態と未修正の既知セキュリティ問題を明記し、信頼できないネットワークへの公開を避けるよう警告している。 確認結果（公式READMEとの相違）: 投稿はCrawlabを現行の選択肢として紹介しているが、公式READMEはオープンソース版がアーカイブ済みで読み取り専用、修正や新リリースを受けないと明記している。 公式READMEによると、このオープンソースリポジトリはアーカイブ済みで読み取り専用となり、バグ・セキュリティ修正と新リリースは提供されない。READMEは既知の未修正セキュリティ問題を挙げ、信頼できないネットワークに公開しないよう警告している。READMEにはQuick Startとしてdocker-composeの事前インストールを求める手順があるが、実行条件や依存関係の全容はここで提供された資料だけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136005204013175209"
+      ],
+      "fetched_at": "2026-12-24T17:20:46.215037+00:00",
+      "path": "entries/other/crawlab-team-crawlab.md",
+      "summary": "公式READMEは、CrawlabをGolangベースの分散Webクローラー管理プラットフォームと説明している。Python、NodeJS、Go、Java、PHPなどの言語や、Scrapy、Puppeteer、Seleniumなどのクローラーフレームワークをサポートすると記載。masterノードがタスクをスケジュールし"
     },
     {
       "name": "Git Plugin for Obsidian",
@@ -148150,6 +148585,37 @@
       "summary": "READMEは、個人情報がインターネット上で広く伝播したデータの一部に含まれる状態を「泄漏」と「检测」と定義しています。利用者が実際に検索・確認する機能や操作手順はREADMEから確認できません。"
     },
     {
+      "name": "Trafilatura",
+      "genre": "other",
+      "url": "https://github.com/adbar/trafilatura",
+      "repo": "adbar/trafilatura",
+      "license": "Apache-2.0",
+      "stars": 7374,
+      "language": "Python",
+      "created": "2019-04-08",
+      "updated": "2026-12-22",
+      "forks": 556,
+      "open_issues": 55,
+      "commits_30d": 33,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 62136,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136005204013175209"
+      ],
+      "fetched_at": "2026-12-24T17:20:26.118731+00:00",
+      "path": "entries/other/adbar-trafilatura.md",
+      "summary": "Webから本文、メタデータ、コメントを収集・抽出するPythonパッケージ兼コマンドラインツール。サイトマップやフィードを使った発見、URLのフィルタリングと重複排除、並列処理、本文抽出に対応し、TXT、Markdown、CSV、JSON、HTML、XML、XML-TEI形式へ出力できるとREADMEに記載されている。"
+    },
+    {
       "name": "iSponsorBlockTV",
       "genre": "other",
       "url": "https://github.com/dmunozv04/iSponsorBlockTV",
@@ -149885,6 +150351,37 @@
       "summary": "READMEは、微信视频号の動画、ライブ配信、ライブ回放のダウンロード、動画のダウンロードリンク取得、自動監視に対応すると説明している。更新履歴には、ライブ配信のMP4形式での保存、分割録画、区間選択と一括ダウンロードなども記載されている。"
     },
     {
+      "name": "Ferret",
+      "genre": "other",
+      "url": "https://github.com/MontFerret/ferret",
+      "repo": "MontFerret/ferret",
+      "license": "Apache-2.0",
+      "stars": 6025,
+      "language": "Go",
+      "created": "2018-08-23",
+      "updated": "2026-12-23",
+      "forks": 332,
+      "open_issues": 120,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 53,
+      "size_kb": 89113,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると対象ブランチのFerret v2はalphaで、APIや言語機能が変更される可能性がある。安定版v1とは区別が必要。大規模クローリング向けの性能や実運用上の効果はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136005204013175209"
+      ],
+      "fetched_at": "2026-12-24T17:22:45.440692+00:00",
+      "path": "entries/other/montferret-ferret.md",
+      "summary": "構造化データの照会、変換、同期、自動化を行う宣言型の組み込み言語とGoランタイム。ブラウザー、API、データベース、ドキュメント、独自データソースを共通のクエリモデルで扱い、ホスト側から公開する機能や外部操作を制御できる。"
+    },
+    {
       "name": "FluxDown",
       "genre": "other",
       "url": "https://github.com/zerx-lab/FluxDown",
@@ -151369,6 +151866,37 @@
       "fetched_at": "2026-12-22T23:33:06.991639+00:00",
       "path": "entries/other/apirrone-open_duck_mini.md",
       "summary": "READMEでは、DisneyのBDX Droidを小型化した高さ約42 cmのロボットを製作するプロジェクトとして紹介されている。CAD、部品表（BOM）、印刷・組立ガイドへの案内があり、MuJoCoでのシミュレーションや歩行ポリシー関連の資料もまとめられている。作者はシミュレーションから実機への進捗を紹介している。"
+    },
+    {
+      "name": "MechanicalSoup",
+      "genre": "other",
+      "url": "https://github.com/MechanicalSoup/MechanicalSoup",
+      "repo": "MechanicalSoup/MechanicalSoup",
+      "license": "MIT",
+      "stars": 4899,
+      "language": "Python",
+      "created": "2014-05-26",
+      "updated": "2026-10-07",
+      "forks": 414,
+      "open_issues": 47,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 778,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136005204013175209"
+      ],
+      "fetched_at": "2026-12-24T17:22:02.944234+00:00",
+      "path": "entries/other/mechanicalsoup-mechanicalsoup.md",
+      "summary": "PythonライブラリとしてWebサイトとのやり取りを自動化します。Cookieを保存・送信し、リダイレクトを追い、リンクの追跡やフォーム送信ができます。JavaScriptは実行しません。"
     },
     {
       "name": "Dagu",
@@ -155830,6 +156358,37 @@
       "summary": "React NativeアプリにMapboxマップを組み込むライブラリ。READMEにはMapView、カメラ制御、ユーザー位置、地形・大気、ベクター・図形・ラスターソース、シンボル・ヒートマップなどのレイヤー、オフライン管理、スナップショット管理が記載されています。"
     },
     {
+      "name": "Spider",
+      "genre": "other",
+      "url": "https://github.com/spider-rs/spider",
+      "repo": "spider-rs/spider",
+      "license": "MIT",
+      "stars": 2904,
+      "language": "Rust",
+      "created": "2018-01-07",
+      "updated": "2026-12-20",
+      "forks": 335,
+      "open_issues": 0,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 70,
+      "size_kb": 15171,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の「Apple M1 Maxでloopback上の10万ページを3.9秒でクロール」は作者側のベンチマーク主張で、独立した再測定ではない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136005204013175209"
+      ],
+      "fetched_at": "2026-12-24T17:20:37.542905+00:00",
+      "path": "entries/other/spider-rs-spider.md",
+      "summary": "Webサイトを並行してクロールし、取得したページを順次受け取れる。通常はHTTPで取得し、chrome機能を有効にするとヘッドレスChromeでJavaScriptが必要なページを描画できる。ページ数・深さ・遅延・並行数・リトライなどの制限、robots.txt対応、キャッシュ、サイトマップ検出、WARC出力、複数ホス"
+    },
+    {
       "name": "ioquake3",
       "genre": "other",
       "url": "https://github.com/ioquake/ioq3",
@@ -160053,6 +160612,37 @@
       "summary": "READMEによると、リポジトリにはChromeブラウザー拡張版とWindows向けのバッチ版コンソールがある。拡張版はブラウザーから利用する構成。バッチ版はアカウントの一括取り込み、ブラウザー操作、決済設定、購読操作を自動化する構成として説明されている。READMEは成功や無料利用を保証していない。出典: https"
     },
     {
+      "name": "selectolax",
+      "genre": "other",
+      "url": "https://github.com/rushter/selectolax",
+      "repo": "rushter/selectolax",
+      "license": "MIT",
+      "stars": 1723,
+      "language": "Python",
+      "created": "2017-11-26",
+      "updated": "2026-12-23",
+      "forks": 102,
+      "open_issues": 4,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 737,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README掲載のベンチマークは作者による記載で、独立した再測定ではありません。対象環境や再現条件の詳細もREADMEの記載範囲では確認できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136005204013175209"
+      ],
+      "fetched_at": "2026-12-24T17:22:16.716998+00:00",
+      "path": "entries/other/rushter-selectolax.md",
+      "summary": "HTMLを解析し、CSSセレクターで要素を検索してテキスト、属性、HTML、親要素などを取得できます。READMEには通常のCSSセレクターに加え、:has() や :lexbor-contains() を使う例も掲載されています。"
+    },
+    {
       "name": "yaml",
       "genre": "other",
       "url": "https://github.com/eemeli/yaml",
@@ -161657,6 +162247,37 @@
       "fetched_at": "2026-12-24T05:13:16.484892+00:00",
       "path": "entries/other/playcanvas-splat-transform.md",
       "summary": "PLY、Compressed PLY、SOG、Streamed SOG、SPZ、CSV、SPLAT、KSPLAT、LCC、LCC2などのGaussian Splat形式を読み込み、形式変換、統計要約、複数Splatの結合、変換適用、Gaussianや球面調和バンドのフィルタリング、並べ替えができる。出力形式にはPLY、"
+    },
+    {
+      "name": "scrapy-playwright",
+      "genre": "other",
+      "url": "https://github.com/scrapy-plugins/scrapy-playwright",
+      "repo": "scrapy-plugins/scrapy-playwright",
+      "license": "BSD-3-Clause",
+      "stars": 1476,
+      "forks": 173,
+      "open_issues": 25,
+      "size_kb": 1200,
+      "language": "Python",
+      "created": "2020-11-10",
+      "updated": "2026-12-08",
+      "archived": false,
+      "commits_30d": 4,
+      "commits_90d": 12,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136005204013175209"
+      ],
+      "fetched_at": "2026-12-24T17:21:50.183003+00:00",
+      "path": "entries/other/scrapy-plugins-scrapy-playwright.md",
+      "summary": "ScrapyのダウンロードハンドラーとしてPlaywright for Pythonを使ってリクエストを実行する。JavaScriptが必要なページなどに利用でき、通常のScrapyワークフロー（リクエストのスケジューリングやアイテム処理など）に沿うとREADMEに記載されている。"
     },
     {
       "name": "OpenTESArena",
@@ -182164,6 +182785,54 @@
       "summary": "作者は、DeepSeek-V4.1-Flash-1214の2.5-bit MLX量子化モデルの重みを直接編集し、推論時の過剰な自己反省を抑える試みとして公開しています。ベンチマークのトークン削減率や性能への影響は作者の報告であり、独立実測ではありません。"
     },
     {
+      "name": "Edama Petit 0.1 31B A3B Roleplay JA W4A8",
+      "genre": "other",
+      "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-w4a8",
+      "model": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-w4a8",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "15 GiB T4対応は配布者の説明で、独立した実機検証は確認できていません。対象リポジトリの全ファイル一覧と固有のロード手順は直接確認できていません。",
+      "downloads": 276,
+      "likes": 1,
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2135915449498137010"
+      ],
+      "fetched_at": "2026-12-24T17:33:28Z",
+      "path": "models/other/studioyebisu-ship-it-edama-petit-0.1-31b-a3b-roleplay-ja-w4a8.md",
+      "summary": "配布者は本モデルを日本語キャラクターロールプレイ向けのPyTorch W4A8版として案内しています。"
+    },
+    {
+      "name": "Edama Petit 0.1 31B-A3B Roleplay JA GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf",
+      "model": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf",
+      "license": "apache-2.0",
+      "downloads": 6025,
+      "likes": 2,
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象リポジトリのREADMEおよびファイル一覧を取得できず、実際の収録ファイル、実行条件、ロード手順は確認できていません。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2135915449498137010"
+      ],
+      "fetched_at": "2026-12-24T17:32:29.491999+00:00",
+      "path": "models/other/studioyebisu-ship-it-edama-petit-0.1-31b-a3b-roleplay-ja-gguf.md",
+      "summary": "配布者は日本語ロールプレイ向けモデルのGGUF配布物として案内しています。対象リポジトリのREADMEを取得できず、具体的な機能説明は確認できていません。"
+    },
+    {
       "name": "FLUNG 8B",
       "genre": "other",
       "url": "https://huggingface.co/black-forest-labs/flung-8b",
@@ -184578,6 +185247,30 @@
       "fetched_at": "2026-12-23T01:43:06.015945+00:00",
       "path": "models/other/simulacra-inc-chibi-asr.md",
       "summary": "公式READMEによると、16 kHz音声から漢字かな交じりの表示テキストとカタカナの読みを出力する日本語音声認識モデル。発話中は0.64秒ごとに途中のテキストを出力し、発話後に全体を再認識して確定する。ブラウザ用int8重みは30.0 MB、WebAssemblyメモリは61.3 MBと記載されている。精度・速度の数"
+    },
+    {
+      "name": "edama-petit-0.1-31b-a3b-roleplay-ja-ternary",
+      "genre": "other",
+      "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-ternary",
+      "model": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-ternary",
+      "license": "apache-2.0",
+      "downloads": 316,
+      "likes": 2,
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象モデルページを直接取得できず、必要VRAM・対応ランタイム・対象モデル固有の推論手順は確認できていない。投稿の「VRAM 5.1GiB / T4対応」は対象モデルの条件として一次資料で確認できず、関連ページではT4対応はW4A8版、対象の3値化版は23/23 MoE GPU常駐として区別されている。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2135915449498137010"
+      ],
+      "fetched_at": "2026-12-24T17:33:38Z",
+      "path": "models/other/studioyebisu-ship-it-edama-petit-0.1-31b-a3b-roleplay-ja-ternary.md",
+      "summary": "日本語キャラクターロールプレイ向けモデルの厳密3値化版として配布されている。配布者の関連ページによると、重みは3シャード・12.20 GiBで、値は{-1, 0, +1}、推論時は23/23のMoEエキスパートをGPUに常駐させる構成。"
     },
     {
       "name": "gemma-3-270m-it-heretic",
@@ -203358,6 +204051,37 @@
       "fetched_at": "2026-12-22T00:54:13.462148+00:00",
       "path": "entries/video-gen/hzwer-practical-rife.md",
       "summary": "動画または連番PNGから補間フレームを生成する。READMEには補間倍率、出力FPS、出力形式、スケールなどの指定方法がある。作者は2024年8月時点で、4.24以降が一部の拡散モデル生成動画の後処理に適すると記載している。これは作者の説明で、独立した効果検証ではない。"
+    },
+    {
+      "name": "ContentSkills",
+      "genre": "video-gen",
+      "url": "https://github.com/blotato/contentskills",
+      "repo": "blotato/contentskills",
+      "license": "MIT",
+      "stars": 1076,
+      "language": "JavaScript",
+      "created": "2026-11-21",
+      "updated": "2026-12-22",
+      "forks": 270,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 71722,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2135808910883987631"
+      ],
+      "fetched_at": "2026-12-24T17:28:01.845045+00:00",
+      "path": "entries/video-gen/blotato-contentskills.md",
+      "summary": "AIエージェントを使って縦型動画を作成・編集し、Webアプリでライブプレビューを確認できます。ストーリーボードへの修正コメント、承認後の動画生成、追加修正に対応するとREADMEに記載されています。テーマ、パーツ、エフェクト、トランジション、サウンド、テンプレート、スキルもリポジトリに含まれます。"
     },
     {
       "name": "Timeline Studio",
