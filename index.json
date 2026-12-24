@@ -1,5 +1,5 @@
 {
-  "count": 7978,
+  "count": 7989,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9466,6 +9466,37 @@
       "fetched_at": "2026-12-23T22:04:05.214755+00:00",
       "path": "entries/3d-motion/nvlabs-usdcraft.md",
       "summary": "READMEによると、テキスト、参考画像、またはメッシュと写真から3D資産を生成・再構築し、URDF・USD・USDZに出力する。v2は布、柔軟体、ケーブル、液体などを扱い、PhysXによるアクションテストとビューアーを提供する。"
+    },
+    {
+      "name": "ProceduralMeshDemos",
+      "genre": "3d-motion",
+      "url": "https://github.com/SiggiG/ProceduralMeshDemos",
+      "repo": "SiggiG/ProceduralMeshDemos",
+      "license": "MIT",
+      "stars": 367,
+      "language": "C++",
+      "created": "2016-05-20",
+      "updated": "2026-10-20",
+      "forks": 73,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 4624,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではUnreal Engine 5.8、Shader Model 6 (DX12)への更新を記載。既知の制限として、一部例の接線がUV方向と合わず、法線マップで回転・反転して見える場合がある。複製時に大きなメッシュデータがクリップボードへ入る問題や、一部の継ぎ目・折れも記載されている。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2136084491370406337"
+      ],
+      "fetched_at": "2026-12-24T22:00:21.784983+00:00",
+      "path": "entries/3d-motion/siggig-proceduralmeshdemos.md",
+      "summary": "Unreal Engine向けにC++で手続き的にメッシュを生成する例を収録。シンプルな立方体・円柱、UV球・icosphere・正規化キューブ方式の球、円柱ストリップ、Sierpinski系フラクタル、Menger spongeなどがある。頂点・三角形・UV・法線・接線の基本説明も掲載。"
     },
     {
       "name": "Kiln",
@@ -36314,6 +36345,28 @@
       "path": "articles/2026-11-09-https-research.meta.ai-blog-specialized-models-for-muse-and-metaai.md"
     },
     {
+      "name": "Sage-NCP-Preview-9B-Agent",
+      "genre": "agent-framework",
+      "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
+      "model": "internlm/Sage-NCP-Preview-9B-Agent",
+      "license": "apache-2.0",
+      "downloads": 29,
+      "likes": 0,
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136104470924677438"
+      ],
+      "fetched_at": "2026-12-24T21:58:18Z",
+      "path": "models/agent-framework/internlm-sage-ncp-preview-9b-agent.md",
+      "summary": "複数段階のタスクでツール呼び出しを要求し、ツール結果を受けて次の処理を決めるテキスト生成モデル。呼び出しの検証と実行は利用側のアプリケーションが行います。"
+    },
+    {
       "type": "link",
       "name": "Saver Bot",
       "genre": "agent-framework",
@@ -48375,6 +48428,24 @@
       "path": "articles/2023-03-22-author-instruct-nerf2nerf-editing-3d-scenes-with-instructions.md"
     },
     {
+      "name": "InternLM Sage-NCP-Preview: 9BモデルのNext Concept Prediction解説",
+      "genre": "article",
+      "url": "https://tpsreport.news/news/internlm-sage-ncp-preview-9b-next-concept-prediction",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "推論速度・メモリ・ベンチマークの数値は記事が紹介するInternLM自身の測定で、独立評価は確認できていない。記事はチェックポイント選定にも評価指標を使ったと記載している。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136104470924677438"
+      ],
+      "fetched_at": "2026-12-24T21:58:25.091815+00:00",
+      "path": "articles/2026-12-24-author-internlm-sage-ncp-preview-9b-next-concept-prediction.md"
+    },
+    {
       "name": "Introducing Arete-27B: Qwen3.8-27B Post-Trained To Reinforce Western Values",
       "genre": "article",
       "url": "https://nousresearch.com/arete",
@@ -49917,6 +49988,24 @@
       ],
       "fetched_at": "2026-12-23T09:15:54.421866+00:00",
       "path": "articles/2026-12-22-author-libvncserver-tight.md"
+    },
+    {
+      "name": "LightManip-0: The Shape of Physical Intelligence",
+      "genre": "article",
+      "url": "https://www.lightorigins.com/en/blog/lightmanip-0",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文は今回の取得環境では開けず、公式ブログの掲載情報で確認できた範囲に限る。モデルの性能・効果に関する説明は著者側の主張で、独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136104470924677438"
+      ],
+      "fetched_at": "2026-12-24T21:58:32.156364+00:00",
+      "path": "articles/2026-12-24-author-lightmanip-0-the-shape-of-physical-intelligence.md"
     },
     {
       "name": "LilysAIで情報収集から記事・画像を作成する手順",
@@ -58208,6 +58297,22 @@
       ],
       "fetched_at": "2026-11-10T04:08:08Z",
       "path": "articles/2026-10-13-tokenspeed-team-tokenspeed-qwen3.8-flash-next.md"
+    },
+    {
+      "name": "Tools for building a golden library for all of mathematics",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2136065612187353272"
+      ],
+      "fetched_at": "2026-12-24T22:02:26.135871+00:00",
+      "path": "articles/2026-12-23-author-tools-for-building-a-golden-library-for-all-of-mathematics.md"
     },
     {
       "name": "Top Chinese Frontier AI Models Carry the Fingerprint of Export-Controlled NVIDIA Blackwell GPUs",
@@ -84430,6 +84535,37 @@
       "fetched_at": "2026-12-24T16:04:49.885785+00:00",
       "path": "entries/coding-agent/reblox01-learnmuse.md",
       "summary": "Muse.ai上で、完了セッションの振り返りから再利用可能なSkill案を作り、提案をステージングして別の検証役で確認する学習ループを追加する。既存Skillの更新を優先し、Skill案は利用者の承認後に適用する設計。メモリとSkillの用途を分け、利用状況を台帳に記録し、週次のCuratorで古いSkillを削除せず"
+    },
+    {
+      "name": "VoxaGame",
+      "genre": "coding-agent",
+      "url": "https://github.com/VoxaAILabs/VoxaGame",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "自動プレイテストや各機能の実用性は独立検証していません。READMEでは設定画面の言語切替を英語・簡体字中国語と説明していますが、日本語UIの有無は確認できません。",
+      "repo": "VoxaAILabs/VoxaGame",
+      "stars": 44,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 178026,
+      "language": "TypeScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133713862474043396"
+      ],
+      "fetched_at": "2026-12-24T22:03:40.789910+00:00",
+      "path": "entries/coding-agent/voxaailabs-voxagame.md",
+      "summary": "Three.jsの3Dゲーム、Phaserの2Dゲームを制作・調整するローカル向けスタジオです。Godot 4は任意連携として記載されています。READMEによると、ライブプレビュー、操作感の調整、LAN用QRコードでのスマートフォン共有に対応し、GLB最適化、テクスチャ、Voxa3Dの自動リギング・アニメーション、a"
     },
     {
       "name": "pi-lsp-extension",
@@ -111810,6 +111946,37 @@
       "summary": "GPT-6.3 Astraが制作または制作に参加したとREADMEが説明するゲームのリンクを一覧から探し、各リンク先を開けます。READMEには作品名、種類、作者、X投稿への出典が掲載されています。"
     },
     {
+      "name": "PixelFX for Unity",
+      "genre": "link-asset",
+      "url": "https://github.com/BaronCyrus/PixelEffects",
+      "repo": "BaronCyrus/PixelEffects",
+      "license": "MIT",
+      "language": "C#",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の動作確認・互換性は作者による報告で、独立した実機検証ではありません。READMEでは200種が8 MB未満、中央値約2.7 MBとする一方、全効果を参照するPixelFxLibraryは1.7 GBになると説明しています。大容量の天候効果もあるため、利用対象のメモリ量は個別に確認してください。",
+      "stars": 11,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 182742,
+      "created": "2026-11-10",
+      "updated": "2026-11-10",
+      "commits_30d": 0,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2136099590365646912"
+      ],
+      "fetched_at": "2026-12-24T21:50:26.878396+00:00",
+      "path": "entries/link-asset/baroncyrus-pixeleffects.md",
+      "summary": "READMEによると、244種のピクセルアート効果をUnityで使えます。各効果に切り出し済みスプライト、PixelFxAsset、Prefabが用意され、編集画面のギャラリーから配置できます。ループまたは一回再生、速度、色相、明るさを調整でき、Hitイベントで命中時刻や定格時間などを受け取れます。"
+    },
+    {
       "name": "Free pixel UI for Godot 4 and RPG Maker MZ/MV",
       "genre": "link-asset",
       "url": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker",
@@ -136708,6 +136875,24 @@
       "fetched_at": "2026-12-24T06:45:58Z",
       "path": "models/model-serving/tencent-hy4-flash.md",
       "summary": "公式モデルカードによると、Hy4-flashはテキストと画像を入力として受け取り、テキストを生成するモデル。コンテキスト長は最大1,048,576トークンと記載されている。公式カードにはTransformers、vLLM、SGLangなどを使う例がある。"
+    },
+    {
+      "name": "Tencent Hy4.1 Flash: 配布状況・ライセンス・推論環境を整理した記事",
+      "genre": "model-serving",
+      "url": "https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された配布状況、価格、ライセンス条件、ベンチマーク値および推論手順は、この記事の記述として収録。独立した再現・実用性確認は未確認で、記事中でも一部の性能主張はTencent自身の評価とされている。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136104470924677438"
+      ],
+      "fetched_at": "2026-12-24T21:58:24.987676+00:00",
+      "path": "articles/2026-12-24-author-tencent-hy4.1-flash.md"
     },
     {
       "name": "Tencent Hy4.1 flash-INT4",
@@ -168209,6 +168394,35 @@
       "summary": "READMEによると、右クリックメニュー、スタートアップ、サービス、タスクスケジューラ、ブラウザー拡張、ファイル関連付けなどをスキャンして管理するWindows向けツール。スキャン結果の表示、レポート出力、清理前のバックアップ、復元センターからのロールバックについても説明されています。これらはREADMEに記載された機"
     },
     {
+      "name": "映间 MARGIN",
+      "genre": "other",
+      "url": "https://github.com/jiuyang5354/bilibili-margin",
+      "repo": "jiuyang5354/bilibili-margin",
+      "license": "MIT",
+      "stars": 1328,
+      "language": "TypeScript",
+      "created": "2026-10-27",
+      "updated": "2026-12-24",
+      "forks": 85,
+      "open_issues": 6,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 41043,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Ryrenz/status/2123326926999740485"
+      ],
+      "fetched_at": "2026-12-24T22:00:59.429926+00:00",
+      "path": "entries/other/jiuyang5354-bilibili-margin.md",
+      "summary": "公式READMEによると、Bilibiliのホーム、検索、動画、読書ページを再設計するブラウザー拡張。ホームと検索にはキーワード、UP主、再生数、長さによるフィルターがあり、無限読み込みにも対応する。動画ページはBilibiliのネイティブプレーヤー、弾幕、コメントを維持し、聆听模式（リスニングモード）では動画／弾幕表"
+    },
+    {
       "name": "Darkline",
       "genre": "other",
       "url": "https://github.com/anomalyco/darkline",
@@ -182246,6 +182460,37 @@
       "summary": "READMEでは、重みを {-1, 0, +1} の三値で保持し、全精度のマスター重みを使わずに言語モデルを学習する手法として説明されている。TTFはAdam正規化勾配を低ランクのリーキー積算器に通し、閾値を越えたときに重みを一段階変える仕組みとされる。Llama系、Qwen3.5/3.8、BitNet b1.58など"
     },
     {
+      "name": "Summer Harbor — 6-Layer Pixel Water & Cozywater Wake Lab",
+      "genre": "other",
+      "url": "https://github.com/dominonotesexpert/pixel-summer-harbor",
+      "repo": "dominonotesexpert/pixel-summer-harbor",
+      "license": "unknown",
+      "stars": 52,
+      "language": "HTML",
+      "created": "2026-12-20",
+      "updated": "2026-12-21",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 6941,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・性能・再現性は独立検証していません。リポジトリのライセンス欄はunknownですが、READMEはプロジェクトコードとWebGL2デモをMITと記載しています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2136069394052559003"
+      ],
+      "fetched_at": "2026-12-24T22:00:44.490027+00:00",
+      "path": "entries/other/dominonotesexpert-pixel-summer-harbor.md",
+      "summary": "WebGL2ブラウザーラボとGLSLフラグメントシェーダーを提供。水面を6つのピクセル固定レイヤー（深度・Voronoiコースティクス、ピクセル波紋と日光グリント、反射、岸・桟橋の泡、4点浮力、航跡と飛沫）で描画し、レイヤー切替、ベース水面との分割比較、船の操舵、シェーダーのコピーができるとREADMEに記載。"
+    },
+    {
       "name": "StepRefine: Step-Aware Diffusion Decoding",
       "genre": "other",
       "url": "https://github.com/mdlm-steprefine/mdlm-steprefine",
@@ -186197,6 +186442,38 @@
       "fetched_at": "2026-12-03T05:30:23.772523+00:00",
       "path": "entries/other/maximbilan-walkman.md",
       "summary": "カセットの街を走り、電池を集めて障害物やボスを避ける、終わりのないターミナル向けプラットフォーマーです。READMEによると、開発用ボットは2回先までのジャンプを探索し、レベル生成のテストにも使われます。"
+    },
+    {
+      "name": "Blender-Blood",
+      "genre": "other",
+      "url": "https://github.com/codejunkie99/blender-blood",
+      "repo": "codejunkie99/blender-blood",
+      "license": "unknown",
+      "stars": 4,
+      "language": "Objective-C",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 28764,
+      "archived": false,
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "READMEは非常に広範な機能と性能を主張しているが、この候補で確認できた一次資料はREADMEのみで、独立した裏付けはない。主張は作者の記述として扱う。 README記載の機能、fixture検証、ベンチマーク値は作者の報告で、独立した動作確認は未確認。ライセンスはGitHub APIでunknown、READMEにも記載がないため利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Av1dlive/status/2136131022978949565"
+      ],
+      "fetched_at": "2026-12-24T21:52:42.030598+00:00",
+      "path": "entries/other/codejunkie99-blender-blood.md",
+      "summary": "READMEによると、モデリング、スカルプト、シェーダー／Geometry Nodes、アーマチュアとIK、物理、Grease Pencil、Pythonスクリプト、VSE、各種形式の読み書き、レンダリング機能を備えるとされる。READMEには2.83〜5.0.3の.blend対応と、5件の.blend fixture"
     },
     {
       "name": "Block-Anthropic-IPs",
