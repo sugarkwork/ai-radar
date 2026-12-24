@@ -1,5 +1,5 @@
 {
-  "count": 7902,
+  "count": 7913,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11021,6 +11021,37 @@
       "fetched_at": "2026-12-21T18:53:55.723146+00:00",
       "path": "entries/3d-motion/roblox-flashtex.md",
       "summary": "テキストプロンプトと入力メッシュからテクスチャを生成する研究実装。READMEではLightControlNetを使うPBR手順で、テクスチャ画像に加えてroughness、metallic、normalの各マップを出力すると説明している。"
+    },
+    {
+      "name": "Nightglass · Afterstrike",
+      "genre": "3d-motion",
+      "url": "https://github.com/kevintngo/nightglass-afterstrike",
+      "repo": "kevintngo/nightglass-afterstrike",
+      "license": "MIT",
+      "stars": 171,
+      "language": "JavaScript",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "forks": 30,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 6152,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2133722831666229567"
+      ],
+      "fetched_at": "2026-12-24T20:12:11.882805+00:00",
+      "path": "entries/3d-motion/kevintngo-nightglass-afterstrike.md",
+      "summary": "Three.jsとWebGL 2向けの11種類のキャラクターなし攻撃エフェクトを収録。編集可能なGLSL、合成ステレオ音声、タイミング付きヒットマーカーがあり、オフラインビューアで再生・停止・シーン操作ができるとREADMEに記載。ゲームに組み込む場合は、ビルドしたモジュールを使い、利用側がシーン、カメラ、描画ループを"
     },
     {
       "name": "animaJS",
@@ -31527,6 +31558,37 @@
       "summary": "READMEでは、中国の小中高・大学の課程を対象にした知識グラフ、階層ブラウザー、動的学生シミュレーター、MCP Server、Agent Skills、教学評価器を提供すると説明されています。ブラウザーで使えるオンライン体験も案内されています。"
     },
     {
+      "name": "VoxLock",
+      "genre": "agent-framework",
+      "url": "https://github.com/arbazsiddiqui/voxlock",
+      "repo": "arbazsiddiqui/voxlock",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "created": "2026-10-11",
+      "updated": "2026-11-17",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Krispベンチマーク等の数値はリポジトリ作者による報告で、独立した再測定は確認していない。README記載の結果として扱う。",
+      "stars": 212,
+      "forks": 19,
+      "open_issues": 3,
+      "size_kb": 4759,
+      "commits_30d": 0,
+      "commits_90d": 41,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Yuxing39/status/2136011229055549494"
+      ],
+      "fetched_at": "2026-12-24T20:07:59.544772+00:00",
+      "path": "entries/agent-framework/arbazsiddiqui-voxlock.md",
+      "summary": "通話音声から通話相手の声を分離し、音声認識に渡す前に室内の他の人の声を抑える音声分離モデル。READMEには、CPUでのストリーミング、Pipecat・LiveKit連携、C++のsherpa-onnx利用、ファイル処理の手順が掲載されている。"
+    },
+    {
       "name": "Iris",
       "genre": "agent-framework",
       "url": "https://github.com/JLSteenwyk/iris",
@@ -37031,6 +37093,24 @@
       ],
       "fetched_at": "2026-12-23T23:51:53.354226+00:00",
       "path": "articles/2026-12-17-author-ace-music-v1-flash-comfyui.md"
+    },
+    {
+      "name": "ACE Music v1 Flashの音声コードをYuE2でレンダリングする手順",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1yms9uo/you_can_render_ace_music_v1_flash_audio_codes/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "音質が大幅に向上するという比較評価は投稿者の報告で、独立した実測ではない。投稿者自身が例示ワークフローを初心者向けではなく、開発中ノードを使うため動作保証がないと記載。公式PRのレビューには、長い入力でのGPUメモリ不足やスケジュール付きconditioningの扱いに関する指摘があるため、実用性・再現性と長尺入力時の挙動は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/aiaicreate/status/2133725181151703550"
+      ],
+      "fetched_at": "2026-12-24T20:10:29.208324+00:00",
+      "path": "articles/2026-12-17-author-ace-music-v1-flash-yue2.md"
     },
     {
       "name": "AEGEAN — Three.jsで描く海辺の3D体験",
@@ -48540,6 +48620,24 @@
       "path": "articles/2026-11-17-author-irodori-tts-v4.1-small-windows.md"
     },
     {
+      "name": "Is anyone using local LLM to write prompts? What works best?",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1yn4a5p/is_anyone_using_local_llm_to_write_prompts_what/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿内のローカル実行、VRAM使用、生成速度、画像入力や拒否挙動に関する説明は投稿者・コメント投稿者の報告で、環境やモデル構成に依存しうる。ComfyUIのノード接続方法についてもコメント間で説明が食い違っており、再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/aiaicreate/status/2133726120952672283"
+      ],
+      "fetched_at": "2026-12-24T20:07:44.073864+00:00",
+      "path": "articles/2026-12-17-author-is-anyone-using-local-llm-to-write-prompts-what-works-best.md"
+    },
+    {
       "name": "Ivanti ITSM Cloudの認証情報流出と顧客側の対応",
       "genre": "article",
       "url": "https://threatticker.com/news/ivanti-pulls-itsm-cloud-offline-after-attackers-used-stolen-integration-secrets",
@@ -53484,6 +53582,22 @@
       ],
       "fetched_at": "2026-12-22T01:27:21.232290+00:00",
       "path": "articles/2026-12-19-author-perch-ai-deepseek-v4.1-flash-1214.md"
+    },
+    {
+      "name": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
+      "genre": "article",
+      "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/OLDPANN/status/2136026560885100927"
+      ],
+      "fetched_at": "2026-12-24T20:13:30.986332+00:00",
+      "path": "articles/2026-12-16-author-performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer.md"
     },
     {
       "name": "Perplexity Launches Frontier Research With 10,000+ GPUs",
@@ -79549,6 +79663,37 @@
       "summary": "公式READMEはNovaをAIエンジニアリングワークスペースと説明し、コーディングエージェントCLI、リポジトリの調査・変更、差分やプルリクエストのレビュー、接続アプリの利用を挙げている。機能の説明はREADME記載に基づき、独立した評価ではない。"
     },
     {
+      "name": "Agent Skills by Google Creative Lab",
+      "genre": "coding-agent",
+      "url": "https://github.com/googlecreativelab/agent-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある8個のスキル、録音分析、和音分析、サンプル数や各機能の具体的な手順は、提供されたREADMEでは確認できない。READMEはGemJamコレクションの個別READMEを参照するよう案内している。各機能の実用性・再現性は未確認。",
+      "repo": "googlecreativelab/agent-skills",
+      "stars": 259,
+      "forks": 14,
+      "open_issues": 0,
+      "size_kb": 8313,
+      "language": "TypeScript",
+      "created": "2026-12-11",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/qinghaiwu9527/status/2135917941120254108"
+      ],
+      "fetched_at": "2026-12-24T20:04:39.267644+00:00",
+      "path": "entries/coding-agent/googlecreativelab-agent-skills.md",
+      "summary": "READMEは、音楽理論、楽譜、Web Audio、MIDI、一般的な音楽的推論に関するエージェントスキルを掲載していると説明している。各スキルには構造化された指示、参考資料、補助スクリプトが含まれると記載されている。"
+    },
+    {
       "name": "Susuki",
       "genre": "coding-agent",
       "url": "https://github.com/Baylel-Games/susuki",
@@ -87644,6 +87789,37 @@
       "summary": "公式READMEでは、AntigravityとClaude Code向けのモジュール式AI開発・デザイン支援スイートと説明されている。常時適用ルール、必要時に読み込む12スキル、6つの専門エージェント、スタック検出や一部コード・UIパターンへの注意喚起を行う3つのフックを含む。React、Next.js App Rou"
     },
     {
+      "name": "devpool",
+      "genre": "coding-agent",
+      "url": "https://github.com/SuguruOoki/devpool",
+      "repo": "SuguruOoki/devpool",
+      "license": "unknown",
+      "stars": 1,
+      "language": "Go",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 678,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではライセンスが確認できず、利用条件は不明です。投稿にあるPATH shim、Singleflightによる重複要求の統合、swapoutsを使った動的な実行制御は、添付READMEでは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136120767335285170"
+      ],
+      "fetched_at": "2026-12-24T20:14:52.119445+00:00",
+      "path": "entries/coding-agent/suguruooki-devpool.md",
+      "summary": "複数のターミナルやGit worktreeから実行するビルドやテストを、1台のMac上の共通キューで管理するCLIです。devpool run -- <command>でコマンドを実行でき、--asyncではジョブIDを受け取って、別のターミナルから状態確認、ログ追跡、取り消しができます。リポジトリを登録すると、dev"
+    },
+    {
       "name": "model-effort-router",
       "genre": "coding-agent",
       "url": "https://github.com/cmdaltctr/model-effort-router",
@@ -92659,6 +92835,24 @@
       "fetched_at": "2026-12-15T08:31:25.597054+00:00",
       "path": "models/eval/kaitchup-inkling-2-mini-chimachima-kaiptq.md",
       "summary": "Thinking MachinesのInkling 2 Miniを低ビット量子化した複数のチェックポイントを提供する。モデル作者は、自然文・コードの評価で19個の他社量子化チェックポイントとBF16を比較したほか、別途GPQA Diamondの結果も掲載している。ページ記載の評価結果であり、独立評価ではない。"
+    },
+    {
+      "name": "Introducing Hurdle: Run agent evals on your API, skills, and docs",
+      "genre": "eval",
+      "url": "https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・手順はTogether AIの記事の説明に基づく。ここでは実機での動作や再現性を独立確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136063337045836164"
+      ],
+      "fetched_at": "2026-12-24T20:15:14.630833+00:00",
+      "path": "articles/2026-11-25-author-introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs.md"
     },
     {
       "name": "MIRIX-2.0: Multi-Agent Memory System",
@@ -126599,6 +126793,37 @@
       "summary": "Linux上で異世代のNVIDIA GPUやNVIDIAとAMD Radeon／Intel Arcの組み合わせによるGPU間メモリ転送を扱う。作者はllama.cpp、PyTorch、vLLMでの利用を報告している。"
     },
     {
+      "name": "AMDA",
+      "genre": "model-serving",
+      "url": "https://github.com/cleett/amda",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿本文は内蔵済みGPUカーネルを42個と記載するが、公式READMEは51個と記載している。 投稿本文は内蔵済みGPUカーネルを42個とする一方、READMEは51個（7 ISA targets）と記載しており、個数が一致しない。",
+      "repo": "cleett/amda",
+      "stars": 339,
+      "forks": 30,
+      "open_issues": 20,
+      "size_kb": 38996,
+      "language": "Rust",
+      "created": "2026-11-20",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/OLDPANN/status/2135929749801439381"
+      ],
+      "fetched_at": "2026-12-24T20:14:19.744988+00:00",
+      "path": "entries/model-serving/cleett-amda.md",
+      "summary": "READMEによると、AMDAはAMD GPU上で未改変のCUDAバイナリを動かすRust製GPUランタイム兼コンパイラ。LD_LIBRARY_PATHを設定するかamda-runでコマンドを包み、CUDA、cuBLAS、cuBLASLt、NCCL、NVML等の互換ライブラリを介してLinuxカーネルに接続する。既存の"
+    },
+    {
       "name": "OneJev",
       "genre": "model-serving",
       "url": "https://github.com/OmniJev/OneJev",
@@ -134285,6 +134510,24 @@
       "fetched_at": "2026-12-24T10:07:43.117076+00:00",
       "path": "models/model-serving/openuncensored-glm-5.4-uncensored.md",
       "summary": "配布者の説明では、GLM-5.4の重みの一部にrank-4の変更を加えたモデルです。Hugging FaceのモデルカードにはTransformers、vLLM、SGLangを使ったテキスト生成とサーバー起動の例があります。作者は96件の有害な依頼を使った比較結果も掲載していますが、これは作者報告であり独立検証ではあり"
+    },
+    {
+      "name": "Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300",
+      "genre": "model-serving",
+      "url": "https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値や改善幅は記事著者がSemiAnalysis AgentX／InferenceXの結果として報告したもの。独立した再測定はこの確認では行っていない。記事が説明するベンチマーク条件を離れた環境での再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/OLDPANN/status/2136118738244210949"
+      ],
+      "fetched_at": "2026-12-24T20:07:49.138827+00:00",
+      "path": "articles/2026-12-10-author-optimizing-kimi-k3.1-pro-on-nvidia-vera-rubin-up-to-8-the-throughput-of-gb300.md"
     },
     {
       "name": "OrcaRouter Qwen4-35B-A3B-abliterated",
@@ -195787,6 +196030,37 @@
       "fetched_at": "2026-12-20T20:59:59.519146+00:00",
       "path": "entries/rag/words-stemmer.md",
       "summary": "Porter stemming algorithmで文字列から語幹を抽出する。例では considerations を consider に変換する。検索システム全体の実装はREADMEに示されていない。"
+    },
+    {
+      "name": "Meeting Me",
+      "genre": "rag",
+      "url": "https://github.com/Zonghang-FU/Meeting-Me",
+      "repo": "Zonghang-FU/Meeting-Me",
+      "license": "GPL-3.0",
+      "stars": 106,
+      "language": "Swift",
+      "created": "2026-12-07",
+      "updated": "2026-12-23",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 4165,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「near-human」等の翻訳品質や性能の表現はREADME上の作者の説明で、独立検証ではありません。画面共有保護はmacOSおよび会議アプリに依存し、READMEも全状況での不可視性を保証しないとしています。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2133729273919799506"
+      ],
+      "fetched_at": "2026-12-24T20:06:23.571168+00:00",
+      "path": "entries/rag/zonghang-fu-meeting-me.md",
+      "summary": "READMEによると、macOS上でリアルタイム文字起こし、翻訳、会議中のAI質問応答、ローカル文書や過去の会議を使うMicro-RAG、ウェブ検索を利用できる会議アシスタントです。文字起こし・翻訳・RAGにはローカルエンジンやオンラインサービスなど複数の選択肢があります。"
     },
     {
       "name": "Omnitome",
