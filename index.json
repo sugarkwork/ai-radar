@@ -1,5 +1,5 @@
 {
-  "count": 7570,
+  "count": 7589,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4950,6 +4950,37 @@
       "summary": "READMEによると、Unreal EngineにVRMファイルをインポートできる。骨、MorphTarget・BlendShapeGroup、揺れ骨・コリジョンを生成し、Humanoid用Rigも生成する。MToonを再現するマテリアルを備える。"
     },
     {
+      "name": "FLIP Fluids",
+      "genre": "3d-motion",
+      "url": "https://github.com/rlguy/Blender-FLIP-Fluids",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アドオンコードはGPL、シミュレーションエンジンはMIT、一部コンテンツはStandard Royalty FreeとREADMEに記載。Standard Royalty Free対象コンテンツの利用条件の詳細はREADMEだけでは確定できない。全機能版の購入条件は公式マーケットプレイスの案内を参照。",
+      "repo": "rlguy/Blender-FLIP-Fluids",
+      "stars": 2011,
+      "forks": 219,
+      "open_issues": 4,
+      "size_kb": 78453,
+      "language": "C++",
+      "created": "2017-08-31",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 3,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123242355834970291"
+      ],
+      "fetched_at": "2026-12-24T12:48:32.418726+00:00",
+      "path": "entries/3d-motion/rlguy-blender-flip-fluids.md",
+      "summary": "Blender内で液体シミュレーションの設定、実行、レンダリングを行うアドオン。独自の流体エンジンはFLIPシミュレーション技法に基づく。無料のデモアドオンがあり、ライセンス購入で全機能とコンテンツ、ツールサポートを利用できるとREADMEに記載。"
+    },
+    {
       "name": "SPlisHSPlasH",
       "genre": "3d-motion",
       "url": "https://github.com/InteractiveComputerGraphics/SPlisHSPlasH",
@@ -7687,6 +7718,37 @@
       "type": "repo",
       "path": "entries/3d-motion/humpalumps-ultra-water.md",
       "summary": "three.js（WebGL2）向けのリアルタイム海レンダラ。FFT による波、岸の砕波、泡、スワッシュ、コースティクス、水中表現、浮力、島のデモシーンをまとめて実装。"
+    },
+    {
+      "name": "Mixar",
+      "genre": "3d-motion",
+      "url": "https://github.com/Mixar-AI/mixar-app",
+      "repo": "Mixar-AI/mixar-app",
+      "license": "GPL-3.0",
+      "stars": 675,
+      "language": "Python",
+      "created": "2026-05-18",
+      "updated": "2026-12-24",
+      "forks": 107,
+      "open_issues": 13,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 353112,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 対象はMixar-AI/mixar-appだが、READMEのQuickstartはMixar-AI/mixar-texture-paintingをcloneしてそのディレクトリへ移動するよう指示しており、対象リポジトリ用の手順か確認できない。 READMEのQuickstartは対象リポジトリ（Mixar-AI/mixar-app）ではなく、mixar-texture-paintingをcloneするよう記載しています。対象リポジトリの手順として適用できるかは不明です。AI機能にはMixarアカウントとホスト型バックエンド接続が必要とREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133758902181511628"
+      ],
+      "fetched_at": "2026-12-24T12:48:51.033872+00:00",
+      "path": "entries/3d-motion/mixar-ai-mixar-app.md",
+      "summary": "Blender 5.3を基盤とするデスクトップアプリ。READMEによると、Mixieエージェントがシーン上の複数段階の作業を計画・実行し、モデリング、テクスチャペイント、マテリアル設定、UV修正などを行います。レイヤー式ペイントはマスク、モディファイア、ベイク、UDIM、プロシージャルマテリアル、デカール、アセット書"
     },
     {
       "name": "Microduck-kissqy",
@@ -16467,6 +16529,37 @@
       "fetched_at": "2026-12-22T14:37:55.680375+00:00",
       "path": "entries/3d-motion/agibottech-x2-perception.md",
       "summary": "READMEによると、FFSまたはLiteAnyStereoV2 LAS2-Hでステレオ深度を生成し、局所標高地図と占有格子を出力する。YOLOによるセグメンテーション画像と人物マーカーも扱う。"
+    },
+    {
+      "name": "OrganUI Ear",
+      "genre": "3d-motion",
+      "url": "https://github.com/organui/ear-3d",
+      "repo": "organui/ear-3d",
+      "license": "MIT",
+      "stars": 1,
+      "language": "TypeScript",
+      "created": "2026-10-16",
+      "updated": "2026-10-16",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 1003,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にある220 Hzから880 Hzへの音の変化、実際の音声に基づく波形・周波数スペクトル、および音から神経信号への変換を示すアニメーションは、READMEでは確認できません。リポジトリがその投稿動画の機能を実装するかは未確認です。READMEによれば、公開デプロイと専門家による解剖学レビューは未完了です。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2135802220662939850"
+      ],
+      "fetched_at": "2026-12-24T12:26:58.299342+00:00",
+      "path": "entries/3d-motion/organui-ear-3d.md",
+      "summary": "READMEによると、耳の外耳・中耳・内耳の16構造を選択できる3Dエクスプローラーです。モデルの回転・拡大縮小、前方・側方・上方の視点切り替え、構造の選択・分離・非表示、5か所のガイドツアーに対応します。選択した構造を強調し、ほかを薄く表示します。"
     },
     {
       "name": "Pelican Cyclist",
@@ -35489,6 +35582,24 @@
       "path": "articles/2026-12-24-author-16gb-gpu-llm-hugging-face-local-llm-leaderboard-vram.md"
     },
     {
+      "name": "1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を",
+      "genre": "article",
+      "url": "https://ascii.jp/elem/000/004/462/4462158/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Terra Securityによる脆弱性の説明と修正後の確認は同社の報告に基づく。独立した再現・検証は行っていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/asciijpeditors/status/2133766709320491335"
+      ],
+      "fetched_at": "2026-12-24T12:43:49.728409+00:00",
+      "path": "articles/2026-12-18-author-1password.md"
+    },
+    {
       "type": "article",
       "name": "1枚の参照画像からプロ級 PBR テクスチャを作る（Blender + Claude）",
       "genre": "article",
@@ -53324,6 +53435,24 @@
     {
       "name": "Scaling agentic discovery reveals anomalous biological phenomena",
       "genre": "article",
+      "url": "https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者らは実験検証した4件を報告しているが、この論文の記述を独立した再現結果とは扱わない。その他の候補は検証待ちのconjectureを含む。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tetumemo/status/2133762976771629248"
+      ],
+      "fetched_at": "2026-12-24T12:48:47.162030+00:00",
+      "path": "articles/2026-12-18-author-scaling-agentic-discovery-reveals-anomalous-biological-phenomena-6e822ff41322b35d.md"
+    },
+    {
+      "name": "Scaling agentic discovery reveals anomalous biological phenomena",
+      "genre": "article",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1",
       "published": "2026-12-18",
       "flags": [
@@ -58102,6 +58231,24 @@
       "path": "articles/2026-12-22-author-dgx-spark-1.md"
     },
     {
+      "name": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク性能はNoetraによる評価・説明として紹介されており、独立した実測結果ではない。利用には事前申請・審査が必要で、国内の法人・団体による非商用利用に限られる。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/itm_aiplus/status/2133762986414370877"
+      ],
+      "fetched_at": "2026-12-24T12:48:41.752774+00:00",
+      "path": "articles/2026-12-18-author-ai-noetra-llm2.md"
+    },
+    {
       "name": "「好機が来た」――なぜ今Sakana AIは、イチからAIモデルを作るのか　“新たな一手”のねらいを聞いた",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/aiplus/article/2611/13/2000003141/",
@@ -59952,6 +60099,24 @@
       "path": "articles/2026-12-21-author-243.md"
     },
     {
+      "name": "大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応",
+      "genre": "article",
+      "url": "https://zenn.dev/noetra_techblog/articles/8636c4606ff271",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果、学習条件および効果は記事に記載された著者の報告で、独立した再現・検証は未確認。長文評価はRULERの小規模版（100問）を含み、公開提供モデルで同じ結果になるかも独立確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/peony__snow/status/2133769558590898577"
+      ],
+      "fetched_at": "2026-12-24T12:43:00.969182+00:00",
+      "path": "articles/2026-12-18-author-noetra-110b.md"
+    },
+    {
       "name": "大規模言語モデル（Noetra-226B-A20）の開発：事後学習と生成の高速化",
       "genre": "article",
       "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
@@ -60789,6 +60954,42 @@
       ],
       "fetched_at": "2026-12-24T08:32:37.776080+00:00",
       "path": "articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md"
+    },
+    {
+      "name": "生成AI研究室(225) NVIDIA SoloSpec——LoRAによる自己投機的デコーディングの仕組みと公表ベンチマーク",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/18/genai-lab-225-nvidia-solospec-dec-12-weights-llm-drafts-itself-with-lora-no-separate-draft-model-qwen3-8-27b-two-pass-92m-3-07x-rtx-pro-6000-2-45x-gb300-3-32x-dgx-spark-one-pass-402m-3-65x-nvfp4-sglan/",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載の速度向上値はNVIDIAのベンチマーク報告であり、この記事の筆者による独立実測ではない。記事公開時点と現在の一次資料ではチェックポイントの公開状況に差があるため、Qwen3-8B等の配布状況はNVIDIAの更新ページを参照。個別環境での再現性・実用性能は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2133767087697092961"
+      ],
+      "fetched_at": "2026-12-24T12:43:17.202028+00:00",
+      "path": "articles/2026-12-19-author-ai-225-nvidia-solospec-lora.md"
+    },
+    {
+      "name": "生成AI研究室(226)：Mistral 5 Nano / Flashの仕様・評価・ローカル実行条件",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/18/genai-lab-226-mistral-5-nano-flash-nemochonk-preview-dec-17-nano-95b-a7b-mxfp4-63gb-1m-context-image-input-flash-422b-a24b-258gb-aa-intelligence-index-35-7-40-4-nvidia-nemotron-coalition-mistral-5-eco/",
+      "published": "2026-12-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GGUFの各量子化サイズ、専用llama.cppフォークの要件、記事記載の16GB×2+64GB環境での実行条件は、今回確認したMistral一次資料では裏付けていない。記事も手元での実測は未実施としているため、これらは記事著者の記述として扱う。評価値も記事が参照するモデルカード記載値であり、独立した再測定ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2133770821848248448"
+      ],
+      "fetched_at": "2026-12-24T12:42:06.636730+00:00",
+      "path": "articles/2026-12-20-author-ai-226-mistral-5-nano-flash.md"
     },
     {
       "name": "生成AI研究室(230) Mistral 5 Nano を 32GB で——専門家を半分に削った GGUF と低ビット量子化",
@@ -76089,6 +76290,37 @@
       "fetched_at": "2026-12-15T15:34:47.249210+00:00",
       "path": "entries/coding-agent/miuuyy-astra-ares.md",
       "summary": "READMEによると、Codexタスク実行中にJevがタスク文脈を読み、GPT-6 Astra、Sol、Lunaの次の生成に使う推論 effort と、その設定を維持する生成数を選ぶ。選択モデルは固定され、Codexが設定を反映する。作者は、次の処理に合わせて推論の深さを調整しトークン使用量を減らすことを目的としている"
+    },
+    {
+      "name": "Creator Studio Document Format",
+      "genre": "coding-agent",
+      "url": "https://github.com/apple/creator-studio-doc-format",
+      "repo": "apple/creator-studio-doc-format",
+      "stars": 315,
+      "forks": 8,
+      "open_issues": 1,
+      "size_kb": 1808,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-11-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/giginet/status/2123239448741880244"
+      ],
+      "fetched_at": "2026-12-24T12:49:59.367040+00:00",
+      "path": "entries/coding-agent/apple-creator-studio-doc-format.md",
+      "summary": "Keynoteから書き出した.keyxファイルのスライド、テキスト、画像、表、グラフ、スタイルなどを読み取れる。プレゼンテーションの新規作成、編集、保存前の形式ルール検証にも対応するとREADMEに記載。コーディングエージェント向けスキルも提供される。"
     },
     {
       "name": "P&ID to Knowledge Graph",
@@ -102943,6 +103175,30 @@
       "summary": "ピクセルアートのアルベド・法線・ライトマスクを生成編集し、点光源をリアルタイムに確認するブラウザツール。"
     },
     {
+      "name": "Quality LoRA and ID LoRA for Qwen-Image 2.1",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Mayradai/Qwen2.1_quality_lora",
+      "model": "Mayradai/Qwen2.1_quality_lora",
+      "license": "other",
+      "downloads": 0,
+      "likes": 40,
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードの生成例と評価値は作者による限定的なテスト報告で、独立検証ではない。作者は非Turboモデルでの推論、他のステップ数、他のLoRAとの併用を未テストとしている。モデルカードはQwen Research Licenseに基づく研究・評価用途のみ、商用利用不可と記載。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/SlipperyGem/status/2133767594373235186"
+      ],
+      "fetched_at": "2026-12-24T12:45:18.383961+00:00",
+      "path": "models/image-gen/mayradai-qwen2.1_quality_lora.md",
+      "summary": "配布されているQuality LoRAはテキストからの画像生成と一般的な画像編集向け、ID LoRAはQuality LoRAと併用する顔・頭部置換向け。作者はComfyUI用ワークフローと設定済みプロンプト例も掲載している。"
+    },
+    {
       "name": "Qwen-Image 2.1 (ComfyUI Repackaged)",
       "genre": "image-gen",
       "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1",
@@ -110362,6 +110618,25 @@
       "fetched_at": "2026-12-12T00:00:00Z",
       "path": "links/link-service/cal.com-cal.com.md",
       "summary": "個人・チーム向けの予約スケジューリングサービス。投稿者は、複数のツールを組み合わせてリードを取得し、フォローアップして予約へ案内するシステムを提案している。"
+    },
+    {
+      "name": "Claude Community Ambassadors Directory",
+      "genre": "link-service",
+      "url": "https://claude.com/community/ambassadors#directory",
+      "pricing": "free",
+      "pricing_detail": "アンバサダー参加に費用はかからない。参加者には月次APIクレジット、イベント支援、グッズ、リソース等が提供されると公式FAQに記載。",
+      "signup_required": "ディレクトリ閲覧に登録は不要。アンバサダーになるには応募が必要で、候補者はチームとの短い面談を受ける場合がある。",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/moeyangogo/status/2123188011517305338"
+      ],
+      "fetched_at": "2026-12-24T12:29:28Z",
+      "path": "links/link-service/claude.com-claude-community-ambassadors-directory.md",
+      "summary": "Claudeを使う開発者・ビルダーの地域コミュニティを運営するアンバサダーを紹介し、探せる公式ページ。"
     },
     {
       "name": "Claude Duet",
@@ -137237,6 +137512,37 @@
       "summary": "顔画像2枚の照合（verify）、画像群からの人物検索（find）、年齢・性別・感情・人種の属性推定を提供する。作者によれば、DBに登録した埋め込みを使う identify と search も利用できる。"
     },
     {
+      "name": "witr",
+      "genre": "other",
+      "url": "https://github.com/pranshuparmar/witr",
+      "repo": "pranshuparmar/witr",
+      "license": "Apache-2.0",
+      "stars": 23744,
+      "language": "Go",
+      "created": "2025-12-20",
+      "updated": "2026-12-24",
+      "forks": 839,
+      "open_issues": 9,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11535,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2133760161349333498"
+      ],
+      "fetched_at": "2026-12-24T12:47:49.742264+00:00",
+      "path": "entries/other/pranshuparmar-witr.md",
+      "summary": "プロセス、ポート、コンテナ、ファイルをPIDに結び付け、起動までの親子関係や、サービス・コンテナ・シェルなどの管理コンテキストを調べる。人向けレポート、JSON出力、対話型TUIを提供するとREADMEは説明している。"
+    },
+    {
       "name": "Renovate",
       "genre": "other",
       "url": "https://github.com/renovatebot/renovate",
@@ -141959,6 +142265,37 @@
       "fetched_at": "2026-11-22T14:10:03.506450+00:00",
       "path": "entries/other/minireel-hghub.md",
       "summary": "HGhubはプラグインを通じてコンテンツを接続する動画プレイヤーです。READMEによると、複数ソースの閲覧・検索、HLSおよび通常動画の再生、再生経路・画質・解析器の切替、ローカルのお気に入り・視聴履歴・続きから再生する位置の管理に対応します。プラグイン経由でライブ配信、情報フィード、画像・文章コンテンツも接続できま"
+    },
+    {
+      "name": "Everything Project",
+      "genre": "other",
+      "url": "https://github.com/HeyPuter/everything",
+      "repo": "HeyPuter/everything",
+      "license": "MIT",
+      "stars": 11355,
+      "language": "JavaScript",
+      "created": "2026-10-13",
+      "updated": "2026-12-18",
+      "forks": 1276,
+      "open_issues": 77,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 490224,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは各アプリを既存製品の代替として紹介していますが、個々の機能範囲や既存製品との同等性、各アプリの動作状況はここで確認できた資料だけでは確定できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123237574340989438"
+      ],
+      "fetched_at": "2026-12-24T12:32:04.733565+00:00",
+      "path": "entries/other/heyputer-everything.md",
+      "summary": "READMEでは、Office、共同作業、クリエイティブツール、エンジニアリング、業務などのカテゴリで、独自に開発するオープンソース代替アプリを紹介しています。例としてSpreadsheet、Documents、Presentation、PDF、Photo Studioなどが挙げられています。個別アプリの機能や完成度は"
     },
     {
       "name": "OpenAI TypeScript and JavaScript API Library",
@@ -155833,6 +156170,37 @@
       "fetched_at": "2026-12-24T05:50:38.361569+00:00",
       "path": "entries/other/sphamba-smear-cursor.nvim.md",
       "summary": "Neovimのカーソルをスミア効果付きでアニメーション表示する。バッファ間・ウィンドウ間や近接行への移動、挿入モードでのスミアを設定できる。スミアを使わずカーソル移動を滑らかにする設定例もある。"
+    },
+    {
+      "name": "Snug",
+      "genre": "other",
+      "url": "https://github.com/zephyr4123/snug",
+      "repo": "zephyr4123/snug",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「800款手机机型」に対し、READMEには「785 款手机」と記載されています。また投稿では縦画面のみとありますが、READMEはスマートフォンの縦・横画面に加えて平板・电脑も案内しています。投稿とREADMEの記載差があり、投稿の数値・制限はREADMEで確認できません。",
+      "stars": 2104,
+      "forks": 151,
+      "open_issues": 7,
+      "size_kb": 36349,
+      "language": "Swift",
+      "created": "2026-11-13",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Ryrenz/status/2123235753262031185"
+      ],
+      "fetched_at": "2026-12-24T12:30:22.229215+00:00",
+      "path": "entries/other/zephyr4123-snug.md",
+      "summary": "Macに端末ごとの専用画面を追加し、対応する遠隔操作ソフトから選んで使うmacOSアプリです。READMEはスマートフォン、平板、电脑向け画面と、触摸・桌面の2モードを案内しています。スマートフォン画面は機種と遠隔操作ソフトに合わせて比率・サイズを計算し、2倍HiDPIと説明されています。"
     },
     {
       "name": "DownVid",
@@ -170626,6 +170994,37 @@
       "fetched_at": "2026-11-09T21:41:09Z",
       "path": "entries/other/leepokai-jev-guard.md",
       "summary": "ツール実行前に Jev へ risk / approval / user_requested / from_untrusted の型付き質問を投げ、deny・ask・allow を判定する。判定は src/guard.js の閾値で決まり、risk 2.5 以上で拒否、1.5 以上または承認確率 0.75 以上で承認要"
+    },
+    {
+      "name": "CARFAC",
+      "genre": "other",
+      "url": "https://github.com/google/carfac",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のアニメーション制作でこのリポジトリが使われたこと、動画内の波形・周波数スペクトルが実際の音声から計算されたこと、解剖学的動作の表示方法はREADMEでは確認できない。",
+      "repo": "google/carfac",
+      "stars": 149,
+      "forks": 50,
+      "open_issues": 10,
+      "size_kb": 37293,
+      "language": "Jupyter Notebook",
+      "created": "2013-07-18",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 3,
+      "commits_90d": 10,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2135802220662939850"
+      ],
+      "fetched_at": "2026-12-24T12:26:23.612421+00:00",
+      "path": "entries/other/google-carfac.md",
+      "summary": "蝸牛モデルCARFACを、モノラル・ステレオ・マルチチャンネル入力向けの効率的な音声処理器として実装する。MatlabとC++の実装に加え、Stabilized Auditory Image（SAI）とpitchogram表現の計算コードを含む。"
     },
     {
       "name": "OpenHouse 3D",
@@ -192711,6 +193110,37 @@
       "summary": "Qwen3-TTS 1.7B VoiceDesignで文章の指示から合成参照音声を作り、0.6B Baseでその声を使って別の文を読み上げる。Audio8などと発音、長文での安定性、休止を比較できる。"
     },
     {
+      "name": "speech.cpp",
+      "genre": "tts-audio",
+      "url": "https://github.com/foxn2000/speech.cpp",
+      "repo": "foxn2000/speech.cpp",
+      "license": "MIT",
+      "stars": 8,
+      "language": "C++",
+      "created": "2026-10-30",
+      "updated": "2026-12-18",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 43,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7631,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Holy_fox_LLM/status/2133780521650204857"
+      ],
+      "fetched_at": "2026-12-24T12:26:58.146327+00:00",
+      "path": "entries/tts-audio/foxn2000-speech.cpp.md",
+      "summary": "C++製のspeech.cppで、テキスト音声合成、録音・マイク音声の認識、音声区間検出、話者ダイアライゼーション、音声強調を行う。READMEのモデル一覧には、日本語対応のHaas認識モデルとhaas-ja-v1.5（ファイル指定）が掲載されている。"
+    },
+    {
       "name": "Voxarium",
       "genre": "tts-audio",
       "url": "https://github.com/AhmadMansy/voxarium",
@@ -193174,6 +193604,30 @@
       "signup_required": false,
       "path": "models/tts-audio/third-intelligence-haas-ja-v1-0.md",
       "summary": "**日本語音声認識（ASR）モデル**。NVIDIA Parakeet-TDT 系の構成（FastConformer エンコーダ＋ TDT デコーダ）で、予測ネットワークの LSTM を **Kimi Delta Attention（KDA）** に置き換えている。"
+    },
+    {
+      "name": "Haas-ja-v1.5 GGUF",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/Holy-fox/haas-ja-v1.5-GGUF",
+      "model": "Holy-fox/haas-ja-v1.5-GGUF",
+      "license": "apache-2.0",
+      "downloads": 1712,
+      "likes": 0,
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Holy_fox_LLM/status/2133780521650204857"
+      ],
+      "fetched_at": "2026-12-24T12:26:09.871485+00:00",
+      "path": "models/tts-audio/holy-fox-haas-ja-v1.5-gguf.md",
+      "summary": "Third Intelligenceの日本語音声認識モデル Haas-ja-v1.5 をGGUF形式で利用するためのモデル配布ページ。"
     },
     {
       "name": "Haru-122B-A10B-Preview",
@@ -203889,6 +204343,37 @@
       "fetched_at": "2026-12-24T03:49:28.376676+00:00",
       "path": "entries/video-gen/klingairesearch-worldflow.md",
       "summary": "READMEはWorldFlowを、シーンで「何が起きるか」を描画前にモデル化し、その後に見た目を生成するテキスト動画生成システムと説明しています。Stage 1のState GeneratorがテキストからV-JEPA 2.1表現のトークン列を生成し、Stage 2のVisual Rendererが状態と同じプロンプ"
+    },
+    {
+      "name": "Universal Video Skills",
+      "genre": "video-gen",
+      "url": "https://github.com/svenkatreddy/universal-video-skills",
+      "repo": "svenkatreddy/universal-video-skills",
+      "license": "MIT",
+      "stars": 34,
+      "language": "Python",
+      "created": "2026-10-09",
+      "updated": "2026-12-24",
+      "forks": 5,
+      "open_issues": 2,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 42,
+      "size_kb": 2676,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル別仕様は古くなる可能性があるとREADMEに記載。計画に数値やモデル仕様を使う前に確認が必要。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/joganicpe/status/2135874203006230860"
+      ],
+      "fetched_at": "2026-12-24T12:24:53.222059+00:00",
+      "path": "entries/video-gen/svenkatreddy-universal-video-skills.md",
+      "summary": "READMEによると、動画制作向けの12スキルを収録。企画の振り分け、ショット設計、カメラ・照明の指示、キャラクター一貫性、音声・字幕、既存映像の編集、動画の結合と納品、ショット単位のQA、VeoのWebワークフロー、Muse Video 2のワークフローを扱う。モデル別アダプターでMuse、Veo、Sora、Klin"
     },
     {
       "name": "StereoGraft",
