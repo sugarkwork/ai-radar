@@ -1,5 +1,5 @@
 {
-  "count": 7670,
+  "count": 7674,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41977,6 +41977,24 @@
       "path": "articles/2026-10-30-author-dmtp-mtp-draft.md"
     },
     {
+      "name": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+      "genre": "article",
+      "url": "https://dmap.observer/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プロジェクトページ本文は今回取得できず、記事自体の手順・記載内容は直接確認できていない。技術概要と公開日は著者らのarXiv論文で確認。性能値は論文著者のベンチマーク報告で、独立実測ではない。公式READMEではLinux、NVIDIA GPU、Python 3.12以降、CUDA版PyTorch 2.13以降、Triton 3.7以降を要求し、モデル・重み・matcherには個別の非商用ライセンスがあると記載されている。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tokufxug/status/2135911499990446423"
+      ],
+      "fetched_at": "2026-12-24T16:00:37.061507+00:00",
+      "path": "articles/2026-12-21-author-dmap-efficient-dense-matching-and-bundle-adjustment-for-accurate-3d-reconstructi.md"
+    },
+    {
       "name": "DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding",
       "genre": "article",
       "url": "https://www.alphaxiv.org/pdf/2611.21925",
@@ -77618,6 +77636,37 @@
       "summary": "READMEでは、Claude Codeが自然言語の指示からMotion.devを使ったTypeScript/JSXのアニメーションコードを生成するスキルと説明されています。例として、ヒーロー要素の登場、スクロール効果、ホバー、ドラッグ並べ替え、ボタンのマイクロインタラクションが挙げられています。README記載の性能"
     },
     {
+      "name": "TokenTV",
+      "genre": "coding-agent",
+      "url": "https://github.com/click6067-ship-it/token-tv",
+      "repo": "click6067-ship-it/token-tv",
+      "license": "MIT",
+      "stars": 241,
+      "language": "Python",
+      "created": "2026-10-02",
+      "updated": "2026-12-23",
+      "forks": 29,
+      "open_issues": 11,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 85,
+      "size_kb": 39177,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123272557310996584"
+      ],
+      "fetched_at": "2026-12-24T15:53:36.275776+00:00",
+      "path": "entries/coding-agent/click6067-ship-it-token-tv.md",
+      "summary": "GeekMagic SmallTVにClaude CodeやCodexなどのエージェント活動を示す画面を表示する。READMEでは、Claude Codeが注意を求める際のClawdの反応や、Codexの活動に応じて庭が育つArcadeモードを紹介している。時計なし・ログインなしでライブデモを試せる。"
+    },
+    {
       "name": "oppi",
       "genre": "coding-agent",
       "url": "https://github.com/huggingface/oppi",
@@ -81292,6 +81341,37 @@
       "fetched_at": "2026-12-24T07:27:08.391027+00:00",
       "path": "entries/coding-agent/zakariaf-cinecode.md",
       "summary": "JSON形式のストーリーボードをもとに、セット、キャラクター、カメラ、字幕、音声を含むアニメーション映画をMP4にレンダリングするツールキット。READMEによると、コードで描画・合成し、音声にはGemini TTSを使う。各ショットのコンタクトシート、ステージングや編集上の問題を調べるlint、音声付きアニマティック"
+    },
+    {
+      "name": "LearnMuse",
+      "genre": "coding-agent",
+      "url": "https://github.com/reblox01/LearnMuse",
+      "repo": "reblox01/LearnMuse",
+      "license": "MIT",
+      "stars": 44,
+      "language": "Python",
+      "created": "2026-11-09",
+      "updated": "2026-12-17",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 61,
+      "size_kb": 1635,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や効果の説明と例はREADMEの作者による記述であり、独立した実運用・再現性の確認は未実施。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/awe0_io/status/2135726486615441908"
+      ],
+      "fetched_at": "2026-12-24T16:04:49.885785+00:00",
+      "path": "entries/coding-agent/reblox01-learnmuse.md",
+      "summary": "Muse.ai上で、完了セッションの振り返りから再利用可能なSkill案を作り、提案をステージングして別の検証役で確認する学習ループを追加する。既存Skillの更新を優先し、Skill案は利用者の承認後に適用する設計。メモリとSkillの用途を分け、利用状況を台帳に記録し、週次のCuratorで古いSkillを削除せず"
     },
     {
       "name": "pi-lsp-extension",
@@ -128429,6 +128509,30 @@
       "fetched_at": "2026-12-15T08:01:00.388817+00:00",
       "path": "models/model-serving/aj9o9-glm-5.3-flash-gguf.md",
       "summary": "配布者は、GLM-5.3-Flashを手動でテンソル別に量子化したGGUFとして、AJ-IQ2_XXS（87.35 GB、2.23 bpw）とAJ-IQ3_XXS（112.40 GB、2.80 bpw）を掲載しています。READMEでは、テキスト生成モデルとしての実行例とllama.cpp等からの利用方法を案内していま"
+    },
+    {
+      "name": "GLM-5.4 Uncensored Abliterated GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/aimlapi/GLM-5.4-Uncensored-Abliterated-GGUF",
+      "model": "aimlapi/GLM-5.4-Uncensored-Abliterated-GGUF",
+      "license": "other",
+      "downloads": 543,
+      "likes": 28,
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード記載の拒否率・MMLU値は配布者が提示した結果で、再実施していないと明記されている。長文脈とツール呼び出しは未テスト。8枚のA100での実行記載から、個人環境での実用速度は判断できない。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136097064945701240"
+      ],
+      "fetched_at": "2026-12-24T16:01:59+00:00",
+      "path": "models/model-serving/aimlapi-glm-5.4-uncensored-abliterated-gguf.md",
+      "summary": "GLM-5.4をベースに、拒否応答を減らす編集を施したと配布者が説明するテキスト専用GGUFモデル。モデルカードにはIQ1_M量子化版をllama.cppで起動する手順がある。画像入力には対応しない。"
     },
     {
       "name": "GPUのメモリに収まらない巨大AIを高速化、CPUとメインメモリを活用する「FreeToken」が登場",
