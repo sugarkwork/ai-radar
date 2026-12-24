@@ -1,5 +1,5 @@
 {
-  "count": 7638,
+  "count": 7647,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -32405,6 +32405,37 @@
       "fetched_at": "2026-12-23T01:32:24.910067+00:00",
       "path": "entries/agent-framework/lispmachinelab-lispm-agent.md",
       "summary": "公式READMEによると、Emacs内でAIエージェントを動かし、Org文書を会話とモデルのコンテキストに使い、Elisp関数をツールとして扱う。承認はTODO状態、メモリはGit管理下のOrgファイルで管理し、フックによる起動やエージェント間の委任にも対応すると説明されている。"
+    },
+    {
+      "name": "Muse Hub",
+      "genre": "agent-framework",
+      "url": "https://github.com/Mengv0320/muse-hub",
+      "repo": "Mengv0320/muse-hub",
+      "stars": 79,
+      "forks": 22,
+      "open_issues": 9,
+      "size_kb": 2666,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 25,
+      "commits_90d": 25,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2136004997829869941"
+      ],
+      "fetched_at": "2026-12-24T15:04:24.136694+00:00",
+      "path": "entries/agent-framework/mengv0320-muse-hub.md",
+      "summary": "複数のMeta Museアカウント、外部MCPエージェント、またはOpenAI互換エージェントを同じサイトに接続し、群聊での役割分担、共有タスク看板、クラウドVMの画面共有と操作引き継ぎを行う。READMEでは、SOULや記憶ファイルの編集、承認設定、OpenAI互換の/v1ゲートウェイなども説明されている。これらは作"
     },
     {
       "name": "Local Agents",
@@ -70785,6 +70816,37 @@
       "summary": "プロジェクトの設定や成果物と、対応ホストで取得できるセッションの証拠を整理し、優先度付きの指摘と検証方法をレポートにまとめる。"
     },
     {
+      "name": "Logo Generator",
+      "genre": "coding-agent",
+      "url": "https://github.com/op7418/logo-generator-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "6種類以上のSVG案や展示画像の生成などはREADMEに記載された作者の説明で、独立した実行確認はない。実用性・再現性は未確認。READMEはMIT Licenseと記載しているが、GitHub APIのライセンス情報はunknown。 GitHub APIでライセンスを確認できていません。",
+      "repo": "op7418/logo-generator-skill",
+      "stars": 2473,
+      "forks": 187,
+      "open_issues": 4,
+      "size_kb": 55,
+      "language": "HTML",
+      "created": "2026-04-15",
+      "updated": "2026-04-15",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2136010237555724514"
+      ],
+      "fetched_at": "2026-12-24T14:51:59.047112+00:00",
+      "path": "entries/coding-agent/op7418-logo-generator-skill.md",
+      "summary": "READMEによると、製品名や特徴をもとに幾何学的なSVGロゴ案を複数作り、各案のデザイン理由を示す。点のパターン、線、混合構成に対応すると説明されている。また、12種類の背景スタイルによる展示用画像や、インタラクティブなHTMLプレビューを作る機能も記載されている。これらはREADME上の機能説明であり、独立した動作"
+    },
+    {
       "name": "Agents From Scratch",
       "genre": "coding-agent",
       "url": "https://github.com/langchain-ai/agents-from-scratch",
@@ -70845,6 +70907,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/deusyu-translate-book.md",
       "summary": "PDF/DOCX/EPUBまたはMarkdownの書籍をチャンクに分け、既定で8並列のサブエージェントに翻訳させる。隣接チャンクの短い抜粋を参照でき、マニフェストのハッシュ検証、再開・選択的な再翻訳、結合後のHTML・DOCX・EPUB・PDF出力に対応するとREADMEに記載されている。"
+    },
+    {
+      "name": "YouTube Clipper Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/op7418/Youtube-clipper-skill",
+      "repo": "op7418/Youtube-clipper-skill",
+      "license": "MIT",
+      "stars": 2459,
+      "language": "Python",
+      "created": "2026-01-22",
+      "updated": "2026-01-22",
+      "forks": 345,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 56,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある字幕翻訳の「API呼び出し95%削減」「10倍高速」などの数値は作者側の記載で、独立した検証結果は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135933492059930896"
+      ],
+      "fetched_at": "2026-12-24T14:59:00.948836+00:00",
+      "path": "entries/coding-agent/op7418-youtube-clipper-skill.md",
+      "summary": "YouTube動画から字幕を取得し、Claudeによる内容分析で話題ごとの章を作成して、選んだ区間を切り出す。字幕の中英翻訳、動画への字幕焼き込み、章ごとの要約生成にも対応するとREADMEに記載されている。"
     },
     {
       "name": "dimensional-drawing",
@@ -89452,6 +89545,24 @@
       ],
       "fetched_at": "2026-12-23T09:38:05.760405+00:00",
       "path": "articles/2026-12-17-author-generative-verification-of-evolving-code-states-for-early-feedback-and-rl-reward.md"
+    },
+    {
+      "name": "How we got Gemini back to the frontier",
+      "genre": "eval",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較値や評価結果はGoogleが記事内で述べる社内評価・テストの報告であり、独立検証ではない。評価手順や対象タスクなど、再現性の判断に必要な詳細は記事に示されていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/TiagerBao/status/2135942666844278866"
+      ],
+      "fetched_at": "2026-12-24T14:59:55.827072+00:00",
+      "path": "articles/2026-12-22-author-how-we-got-gemini-back-to-the-frontier.md"
     },
     {
       "name": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
@@ -114330,6 +114441,37 @@
       "summary": "FreeCADをClaude DesktopなどのMCPクライアントから操作し、モデルの作成・編集、Pythonスクリプトの実行、ドキュメントの検査、FEM解析を行えます。"
     },
     {
+      "name": "Stealth Browser MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/vibheksoni/stealth-browser-mcp",
+      "repo": "vibheksoni/stealth-browser-mcp",
+      "license": "MIT",
+      "stars": 3451,
+      "language": "Python",
+      "created": "2025-08-09",
+      "updated": "2026-12-23",
+      "forks": 420,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 38,
+      "size_kb": 23294,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は97ツール・最小20ツールとしているが、確認した公式READMEは101ツール・最小21ツールと記載。 投稿では97ツール・最小20ツールと説明されているが、確認したREADMEは101ツール・最小21ツールと記載。Cloudflare等への対応はREADME上の作者報告で、サイトや環境によって結果が異なるとされており、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135933229920088299"
+      ],
+      "fetched_at": "2026-12-24T15:01:10.067391+00:00",
+      "path": "entries/mcp-server/vibheksoni-stealth-browser-mcp.md",
+      "summary": "MCP互換のAIエージェントからChrome系ブラウザーを操作するサーバー。READMEによると、ナビゲーション、CDP実行、要素操作、ネットワーク調査など101個のツールを提供し、最小構成では21個を読み込める。CloudflareやQueue-It形式の課題をテストで通過したとの作者報告があるが、サイト、地域、ブラ"
+    },
+    {
       "name": "obsidian-local-rest-api",
       "genre": "mcp-server",
       "url": "https://github.com/coddingtonbear/obsidian-local-rest-api",
@@ -136756,6 +136898,37 @@
       "fetched_at": "2026-12-21T19:30:44.536726+00:00",
       "path": "entries/other/atsushisakai-pythonrobotics.md",
       "summary": "ロボティクスアルゴリズムのPythonコード集と教科書を提供する。READMEは、拡張カルマンフィルタによる位置推定、GPS/IMU融合、パーティクルフィルタ、経路計画、経路追従、アーム・空中・二足歩行の例を挙げている。"
+    },
+    {
+      "name": "watermarks-remover",
+      "genre": "other",
+      "url": "https://github.com/guillaumemeyer/watermarks-remover",
+      "repo": "guillaumemeyer/watermarks-remover",
+      "license": "MIT",
+      "stars": 31119,
+      "language": "Python",
+      "created": "2026-08-11",
+      "updated": "2026-12-21",
+      "forks": 3439,
+      "open_issues": 50,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 38,
+      "size_kb": 2222,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135979535099367567"
+      ],
+      "fetched_at": "2026-12-24T14:55:13.419187+00:00",
+      "path": "entries/other/guillaumemeyer-watermarks-remover.md",
+      "summary": "READMEの説明では、不可視Unicode文字・特殊な空白・双方向制御文字・タグ文字をPythonスクリプトで処理し、統計的なテキスト水印にはエージェントによる書き換えと任意のフックを使う。ファイルについてはC2PA、EXIF、XMP、文書プロパティを対象に挙げ、PNG、JPEG、WebP、AVIF、HEIC、BMP"
     },
     {
       "name": "Genesis World",
@@ -159941,6 +160114,37 @@
       "summary": "USBキャプチャ（pcap/pcapng）とラベル付き操作からコマンド・プロトコル構造を推定し、Wiresharkフレーム番号に紐づくMarkdownレポートとpyusbドライバーを生成する。USBPcapまたはusbmon由来のキャプチャに対応するとREADMEに記載。"
     },
     {
+      "name": "OBS-web",
+      "genre": "other",
+      "url": "https://github.com/Niek/obs-web",
+      "repo": "Niek/obs-web",
+      "license": "GPL-3.0",
+      "stars": 1513,
+      "language": "Svelte",
+      "created": "2020-06-10",
+      "updated": "2026-12-24",
+      "forks": 180,
+      "open_issues": 5,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 47,
+      "size_kb": 4362,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135964183950741629"
+      ],
+      "fetched_at": "2026-12-24T14:56:50.888875+00:00",
+      "path": "entries/other/niek-obs-web.md",
+      "summary": "公式READMEによると、モダンブラウザーからOBSのシーン切替、配信・録画の開始停止、Studio Modeのプレビュー・出力シーン操作、Virtual Camera、Replay Buffer操作ができます。プレビューと出力のライブ表示は1 fpsで更新されます。プロフィールやシーンコレクションの切替、カスタムトラ"
+    },
+    {
       "name": "requests-cache",
       "genre": "other",
       "url": "https://github.com/requests-cache/requests-cache",
@@ -165340,6 +165544,37 @@
       "fetched_at": "2026-11-17T19:13:02.988532+00:00",
       "path": "entries/other/mofan6-moect.md",
       "summary": "Windows上で微信の好友・群聊、朋友圈、收藏表情、微信收藏を整理してエクスポートする。HTML、JSON、JSONL、TXT、CSV、Markdown、Excel形式に対応し、HTMLはオフラインで閲覧・検索・時間指定ができる。ZIPとAES-256による暗号化も選べる。READMEによると、メディアの保存可否はロ"
+    },
+    {
+      "name": "RustyRAR",
+      "genre": "other",
+      "url": "https://github.com/Sujalx77/Rustyrar",
+      "repo": "Sujalx77/Rustyrar",
+      "license": "MIT",
+      "stars": 744,
+      "language": "Rust",
+      "created": "2026-12-20",
+      "updated": "2026-12-24",
+      "forks": 53,
+      "open_issues": 8,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 39,
+      "size_kb": 556,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「圧縮・解凍の多线程」はREADMEで一律には確認できない。READMEが明記するのは、圧縮・解凍等をUIスレッド外で処理すること、RayonとマルチスレッドZstdの利用。Linux GUIはWindows版Tauriアプリと異なるeframe製ネイティブアプリで、Windows Explorer連携とインストーラー更新はLinuxでは利用できない。広告・ポップアップ・テレメトリなしという記述はREADME上の作者側の説明で、独立監査結果ではない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/TiagerBao/status/2135993520540340684"
+      ],
+      "fetched_at": "2026-12-24T14:52:38.462388+00:00",
+      "path": "entries/other/sujalx77-rustyrar.md",
+      "summary": "ZIP、7Z、RAR、TAR、TAR.GZ/TGZ、TAR.ZST/TZST、GZ、ZSTの閲覧・プレビュー・展開に対応し、RAR以外は作成にも対応するとREADMEに記載。ZIP・7ZはAES-256暗号化アーカイブの作成と展開、RARは展開のみ。GUIではアーカイブ内のテキスト、ソースコード、画像、バイナリのプレビ"
     },
     {
       "name": "SplitType",
@@ -204386,6 +204621,37 @@
       "fetched_at": "2026-12-16T18:46:10.202066+00:00",
       "path": "entries/video-gen/hruiccc-ruic-pixel-explainer.md",
       "summary": "公式READMEでは、口播文案（一句一行）から、配音付きの20秒級MP4（1920×1080、30fps）、編集可能な工程、キーフレームを生成するパイプラインとして説明されている。コード描画ルートでは、Canvas上でシーンや字幕を時間に応じて描き、逐フレームで出力する。画像生成ルートでは、参照画像からキャラクター素材"
+    },
+    {
+      "name": "Guanmo Studio",
+      "genre": "video-gen",
+      "url": "https://github.com/guanmo-ai/guanmo-studio",
+      "repo": "guanmo-ai/guanmo-studio",
+      "license": "MIT",
+      "stars": 122,
+      "forks": 25,
+      "open_issues": 1,
+      "size_kb": 60917,
+      "language": "HTML",
+      "created": "2026-11-18",
+      "updated": "2026-11-22",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 11,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2123257982008119583"
+      ],
+      "fetched_at": "2026-12-24T14:58:17.651490+00:00",
+      "path": "entries/video-gen/guanmo-ai-guanmo-studio.md",
+      "summary": "動画テンプレートを使い、設定や素材を差し替えて短編動画を制作できる。READMEは、カードが展開・回転して主役に焦点を当てる15秒のテンプレート、7秒の「デジタル地平線」テンプレートを紹介している。プレビュー、キーフレーム確認、草稿・高解像度動画の書き出し、編集用の画面・音声素材パック出力にも対応すると説明されている。"
     },
     {
       "name": "Chaojifeng Video Content Creator",
