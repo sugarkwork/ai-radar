@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 7953 件 — リポジトリ 5297, リンク集 219, モデル 528, 記事 1892, プロンプト 17 / ⚑ 要確認 6833 件
+収録 7954 件 — リポジトリ 5297, リンク集 219, モデル 529, 記事 1892, プロンプト 17 / ⚑ 要確認 6834 件
 
 ## リポジトリ（5297）
 
@@ -5949,9 +5949,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（528）
+## モデル（529）
 
-### モデル推論・配信（181）
+### モデル推論・配信（182）
 
 - **[6block/GLM-5.3-Flash-GGUF](models/model-serving/6block-glm-5.3-flash-gguf.md)** ⚑
   - GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。
@@ -6271,6 +6271,8 @@
   - Swift-Qwen4-35B-A3Bを基にした、QUASAR-QATによるGGUF量子化モデル。モデルカードでは1-bitから8-bitまで12種類の量子化を案内し、Vision用mmprojとMTPドラフトヘッドについても記載している。配布者の評価では、Q4_K_M（21.54 GB）はAIME 2025 avg@
 - **[Tencent Hy4-flash](models/model-serving/tencent-hy4-flash.md)** ⚑
   - 公式モデルカードによると、Hy4-flashはテキストと画像を入力として受け取り、テキストを生成するモデル。コンテキスト長は最大1,048,576トークンと記載されている。公式カードにはTransformers、vLLM、SGLangなどを使う例がある。
+- **[Tencent Hy4.1 flash-INT4](models/model-serving/tencent-hy4.1-flash-int4.md)** ⚑
+  - テキストと画像を入力し、テキストを生成するINT4量子化モデルです。TencentのREADMEは最大1Mトークンのコンテキスト長と、Transformersでのローカル推論、vLLMまたはSGLangを使ったサーバー運用を案内しています。Computer useのOSWorld 2.1成功率74.9%はTencent
 - **[TensorFold Hy4-flash MLX 4-bit with DFly2](models/model-serving/tensorfold-hy4-flash-mlx-4bit-mtp.md)** ⚑
   - Tencent Hy4-flashをMLX affine 4-bit safetensors形式に変換したモデル配布物。テキストと画像を入力するマルチモーダルモデルとして説明されている。DFly2ドラフターと設定を含む。
 - **[Ternary Bonsai 2 27B GGUF](models/model-serving/prism-ml-ternary-bonsai-2-27b-gguf.md)** ⚑
@@ -13421,6 +13423,7 @@
 - [Strata実験的control vectorの対象と制限](articles/2026-11-09-topic-strata-experimental-speed-projection.md) — unverified / すべてのモデルへ一般化できない。速度・品質への効果と指定以外のモデルでの互換性は未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [Swift-Qwen4-35B-A3B-GGUF (QUASAR-QAT)](models/model-serving/quasar-qat-swift-qwen4-35b-a3b-gguf.md) — unverified / 評価値と速度は配布者が記載した測定結果で、独立した再現は確認できていない。個別の環境での実用性・再現性は未確認。
 - [Tencent Hy4-flash](models/model-serving/tencent-hy4-flash.md) — unverified / 公式モデルカードは1Mトークンのコンテキストを説明しているが、元投稿の量子化GGUFを使う手順例は-c 32768（32K）。64GB Macでの約49GB構成と実行条件はAtomicChat側の報告であり、公式モデルカードによる実機確認ではない。AtomicChatはCUDA機での計測値を示し、Macでは未計測としている。
+- [Tencent Hy4.1 flash-INT4](models/model-serving/tencent-hy4.1-flash-int4.md) — unverified / Hugging Faceの対象ページは92B paramsと表示していますが、必要な実行メモリ量の具体値は確認できません。OSWorld 2.1の74.9%はTencentが報告した評価値です。
 - [TensorFold Hy4-flash MLX 4-bit with DFly2](models/model-serving/tensorfold-hy4-flash-mlx-4bit-mtp.md) — unverified / モデルカードにはmlx-vlmのロード例とmlx-lmサーバー手順が掲載されている一方、TensorFold 1.2.9は起動時にこのアーキテクチャを拒否すると記載。生成、DFly2有効時の動作・同等性、実行時メモリ要件は未検証。重みファイルは129.86 GB。
 - [Ternary Bonsai 2 27B GGUF](models/model-serving/prism-ml-ternary-bonsai-2-27b-gguf.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [Tiiny/Qwen4-35B-A3B-Q4_0-QAT](models/model-serving/tiiny-qwen4-35b-a3b-q4_0-qat.md) — unverified / QATによる品質維持や性能に関する記述は配布者の説明であり、独立した再現・実用確認はしていない。GGUF配布先のREADMEにはllama.cppの必要ビルド条件やVRAM等の説明があるが、対象のBF16モデルカードには具体的な実行環境要件の記載が限られる。

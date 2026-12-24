@@ -1,5 +1,5 @@
 {
-  "count": 7953,
+  "count": 7954,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -136264,6 +136264,30 @@
       "fetched_at": "2026-12-24T06:45:58Z",
       "path": "models/model-serving/tencent-hy4-flash.md",
       "summary": "公式モデルカードによると、Hy4-flashはテキストと画像を入力として受け取り、テキストを生成するモデル。コンテキスト長は最大1,048,576トークンと記載されている。公式カードにはTransformers、vLLM、SGLangなどを使う例がある。"
+    },
+    {
+      "name": "Tencent Hy4.1 flash-INT4",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+      "model": "tencent/Hy4.1-flash-INT4",
+      "license": "other",
+      "downloads": 145,
+      "likes": 25,
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hugging Faceの対象ページは92B paramsと表示していますが、必要な実行メモリ量の具体値は確認できません。OSWorld 2.1の74.9%はTencentが報告した評価値です。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136009863792869625"
+      ],
+      "fetched_at": "2026-12-24T21:14:19Z",
+      "path": "models/model-serving/tencent-hy4.1-flash-int4.md",
+      "summary": "テキストと画像を入力し、テキストを生成するINT4量子化モデルです。TencentのREADMEは最大1Mトークンのコンテキスト長と、Transformersでのローカル推論、vLLMまたはSGLangを使ったサーバー運用を案内しています。Computer useのOSWorld 2.1成功率74.9%はTencent"
     },
     {
       "name": "TensorFold Hy4-flash MLX 4-bit with DFly2",
