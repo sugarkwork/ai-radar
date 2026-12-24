@@ -1,5 +1,5 @@
 {
-  "count": 7125,
+  "count": 7141,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -36218,6 +36218,22 @@
       "path": "articles/2026-11-10-author-apple-mac-harbor.md"
     },
     {
+      "name": "AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.36316",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2135759839284601176"
+      ],
+      "fetched_at": "2026-12-24T04:28:50.204256+00:00",
+      "path": "articles/2026-12-22-author-aquapic-boosting-on-device-llm-quantization-via-prefetching-input-wise-compensat.md"
+    },
+    {
       "name": "ArtexPot: the honeypots that hack Artex back",
       "genre": "article",
       "url": "https://nebusec.ai/research/artexpot/",
@@ -38298,6 +38314,24 @@
       ],
       "fetched_at": "2026-12-21T08:38:26.605711+00:00",
       "path": "articles/2026-11-13-author-claude-locked-users-out-for-two-hours-and-anthropic-hasn-t-said-why.md"
+    },
+    {
+      "name": "Claude 認定・AWS 認定の無料問題集を公開：全10試験、100問ずつ",
+      "genre": "article",
+      "url": "https://zenn.dev/akito1212/articles/claude-aws-cert-free-questions",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "問題は著者がオリジナルと説明しており、実際の試験問題ではない。またAnthropicおよびAWSから承認を受けていないと記事に明記されている。各問題の正確性・試験範囲への適合性、外部の問題集ページでの機能や利用条件は独立確認していない。AWS DVA-C02向けの掲載問題は記事の記載上、2026-12-01に切り替わったDVA-C03向けのAI範囲を含まない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2135928514817986563"
+      ],
+      "fetched_at": "2026-12-24T04:24:21.122022+00:00",
+      "path": "articles/2026-12-23-author-claude-aws-10-100.md"
     },
     {
       "name": "Claude’s next upgrade will block some AI research",
@@ -51904,6 +51938,24 @@
       ],
       "fetched_at": "2026-11-10T05:45:12Z",
       "path": "articles/2026-10-23-oliver-jensen-mateo-wang-litellm-the-attack-chain-behind-the-v1.107.0-litellm-release.md"
+    },
+    {
+      "name": "The best free AI in 2026",
+      "genre": "article",
+      "url": "https://aipricecompare.org/best/best-free-ai.html",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載された機能・上限・価格は記事の著者による記述であり、各提供元の現行条件として独立には確認していない。投稿文のGitHub Copilotの月2,000回補完など、投稿にある個別の主張がこの記事で裏付けられているとは確認できない。条件は変更される可能性がある。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/zawe6hWtCAEkHHe/status/2135898522688045497"
+      ],
+      "fetched_at": "2026-12-24T04:32:23.878952+00:00",
+      "path": "articles/2026-12-23-author-the-best-free-ai-in-2026.md"
     },
     {
       "name": "The companies ahead use Claude",
@@ -71380,6 +71432,35 @@
       "summary": "READMEでは、Agent Skillの作成、監査、改善、比較を支援する標準として説明されている。監査では四層のP0/P1/P2スキャンとNot-To-Doチェックを行い、発見事項に証拠行番号と優先度を付けたレポートを作る。改善では監査レポートに紐づく対象を絞ったパッチと前後比較、比較では五つの指標による対照表を提示"
     },
     {
+      "name": "flawless-ui-ux",
+      "genre": "coding-agent",
+      "url": "https://github.com/smokeeaasd/flawless-ui-ux",
+      "repo": "smokeeaasd/flawless-ui-ux",
+      "license": "MIT",
+      "stars": 379,
+      "language": "JavaScript",
+      "created": "2026-11-03",
+      "updated": "2026-11-27",
+      "forks": 19,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 42,
+      "size_kb": 1382,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123016010366144917"
+      ],
+      "fetched_at": "2026-12-24T04:23:07.761110+00:00",
+      "path": "entries/coding-agent/smokeeaasd-flawless-ui-ux.md",
+      "summary": "READMEでは、製品の対象ユーザー、コンテンツ、アイデンティティに沿って、Web・ネイティブモバイル・デスクトップの画面を作成、再設計、改善、レビューするためのUI/UX設計スキルと説明されています。ローカルCLIは選択したソースファイルやブラウザー画面を調べ、問題の発見や修正確認に使える観察結果を提供します。"
+    },
+    {
       "name": "v2",
       "genre": "coding-agent",
       "url": "https://github.com/agentnativeinc/v2",
@@ -74605,6 +74686,37 @@
       "fetched_at": "2026-12-22T03:45:09.794558+00:00",
       "path": "entries/coding-agent/guojinchuan22-glitch-advisor-writing.md",
       "summary": "READMEでは、导师または课题组の中国語論文を参照して初稿を改稿し、修訂全文、主要な変更点の対照、次回以降に使える「中文写法档案」を作る手順を説明しています。記載された利用範囲は、与えられた論文に見える書面表現の整理です。导师本人の執筆箇所や評価を特定・予測するものではないとREADMEは説明しています。"
+    },
+    {
+      "name": "Motion Library Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/ronkenx9/motion-library-skill",
+      "repo": "ronkenx9/motion-library-skill",
+      "license": "MIT",
+      "stars": 86,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-12-18",
+      "forks": 17,
+      "open_issues": 2,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 1871,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはffmpeg、yt-dlp、python3、numpy、node、Blender、Chromeを不足時に案内するが、各ワークフローで必要となる依存関係の詳細や実行条件は未確認。README記載の制作効果や機能は作者の説明であり、独立した実用性・再現性の確認はない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135830804446294079"
+      ],
+      "fetched_at": "2026-12-24T04:20:39.496403+00:00",
+      "path": "entries/coding-agent/ronkenx9-motion-library-skill.md",
+      "summary": "CodexまたはClaude Codeにリンクして使う映像制作向けスキル。READMEでは、映像の取得とフレーム・カット・音量・音の分析、参照場面をつないだripomaticの作成、技法インデックスの再構築と検索、Blenderを使ったテキスト演出などの補助スクリプトを説明している。"
     },
     {
       "name": "Three Agent Skills",
@@ -111511,6 +111623,37 @@
       "summary": "READMEによると、複数プロバイダーの無料枠と、利用者が追加するOpenAI互換のチャット・埋め込み・画像・音声エンドポイントを、単一の /v1 APIの背後にまとめる。プロジェクトは、利用可能なモデルへのルーティング、レート制限時の次プロバイダーへの切り替え、キーごとの利用量追跡を説明している。"
     },
     {
+      "name": "New API",
+      "genre": "model-serving",
+      "url": "https://github.com/QuantumNous/new-api",
+      "repo": "QuantumNous/new-api",
+      "license": "AGPL-3.0",
+      "stars": 54114,
+      "language": "Go",
+      "created": "2023-11-10",
+      "updated": "2026-12-23",
+      "forks": 13262,
+      "open_issues": 1324,
+      "commits_30d": 96,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 104819,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Museとの具体的な接続手順、設定値、および投稿者が述べる導入のしやすさは、提示されたREADMEでは確認できない。上流サービスのAPIキー・アカウント・利用権限は利用者が正当に取得する必要があり、モデルAPIの費用は別途発生しうる。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mnscz133680/status/2135772606582386718"
+      ],
+      "fetched_at": "2026-12-24T04:21:01.777433+00:00",
+      "path": "entries/model-serving/quantumnous-new-api.md",
+      "summary": "公式READMEによると、New APIはアプリ、エージェント、チーム向けのセルフホスト型AIゲートウェイ。OpenAI Chat Completions／Responses、Anthropic Messages、Gemini APIなどのインターフェースを提供し、上流サービスへの接続、モデルマッピング、チャネルの優先"
+    },
+    {
       "name": "LocalAI",
       "genre": "model-serving",
       "url": "https://github.com/mudler/LocalAI",
@@ -114326,6 +114469,35 @@
       "summary": "**Ampere 世代の NVIDIA GPU（RTX 3090 / 3090 Ti など）向けに最適化した llama.cpp のフォーク**。"
     },
     {
+      "name": "Inferrax",
+      "genre": "model-serving",
+      "url": "https://github.com/erfanzar/inferrax",
+      "repo": "erfanzar/inferrax",
+      "license": "MIT",
+      "stars": 412,
+      "language": "Rust",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "forks": 18,
+      "open_issues": 9,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 7489,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2135863011151888427"
+      ],
+      "fetched_at": "2026-12-24T04:28:29.105237+00:00",
+      "path": "entries/model-serving/erfanzar-inferrax.md",
+      "summary": "Apple Silicon上でMLX SafeTensorsチェックポイントを読み込む推論専用LLMエンジン。READMEはOpenAI／Anthropic互換のHTTP/SSEサーバー、チャット、生成、モデル検査、ベンチマーク用CLIを説明しています。README記載のベンチマークでは、Mistral 5 95B-A"
+    },
+    {
       "name": "TensorFold for iPhone",
       "genre": "model-serving",
       "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
@@ -114830,6 +115002,37 @@
       "commits_90d": 3,
       "path": "entries/model-serving/stargazerx0-specpilot.md",
       "summary": "投機的デコーディング構成6通り（Qwen3.8-27B BF16 + DFlash2 / + DSpark を H100 と RTX PRO 6000 で、Qwen3.8-27B FP8 の batching 2通り、Muse-Glimmer-30B + DFlash2）について、最適化済みエンジン（settings/"
+    },
+    {
+      "name": "Inference Gateway",
+      "genre": "model-serving",
+      "url": "https://github.com/inference-gateway/inference-gateway",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Museとの接続手順や、各プロバイダーのAPIキー・料金などの利用条件は、確認したREADMEの範囲では不明。",
+      "repo": "inference-gateway/inference-gateway",
+      "stars": 212,
+      "forks": 46,
+      "open_issues": 0,
+      "size_kb": 6926,
+      "language": "Go",
+      "created": "2025-01-08",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 57,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mnscz133680/status/2135772606582386718"
+      ],
+      "fetched_at": "2026-12-24T04:20:56.829252+00:00",
+      "path": "entries/model-serving/inference-gateway-inference-gateway.md",
+      "summary": "公式READMEによると、複数のLLMプロバイダーへのリクエストを単一のOpenAI互換APIで中継する。対応機能として、プロバイダー横断のツール利用、ストリーミング、画像を含むマルチモーダル処理、MCP連携、ガードレール、メトリクス・OpenTelemetryなどを記載。READMEは対応プロバイダーとしてOpenA"
     },
     {
       "name": "capy-flash",
@@ -116189,6 +116392,37 @@
       "fetched_at": "2026-12-20T22:06:52.055291+00:00",
       "path": "entries/model-serving/joshuaswarren-neuralsplice.md",
       "summary": "READMEによると、稼働中のローカル推論エンジンを検出し、OpenAI互換の単一ポートで公開する。KVキャッシュのエンジン間共有、経路生成、応答トークンの一致検査も提供すると説明されている。"
+    },
+    {
+      "name": "Nested-MoE",
+      "genre": "model-serving",
+      "url": "https://github.com/Transl9/Nested-MoE",
+      "repo": "Transl9/Nested-MoE",
+      "license": "Apache-2.0",
+      "stars": 47,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 23092,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値はREADME記載の9ベンチマーク平均で、個別ベンチマークの変化や評価条件の詳細はこの資料だけでは確認できない。重み、Expert順序、データセットにはコードと別の利用条件がある。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2135729641415753985"
+      ],
+      "fetched_at": "2026-12-24T04:29:25.293663+00:00",
+      "path": "entries/model-serving/transl9-nested-moe.md",
+      "summary": "事前学習済みMoEモデルを1回の学習で複数のメモリ予算に適応させ、エクスポート時に各層で保持するExpert数を選べる。トークンあたりに有効化するExpert数は維持するとREADMEにある。Qwen3.5-35B-A3Bでは、256個中128個を保持したモデルが、9ベンチマーク平均で元モデルの97.1%を維持したと報"
     },
     {
       "name": "Qwen4-35B-A3B 在 Mac 上的推理配方与实测",
@@ -137358,6 +137592,37 @@
       "summary": "Reka UI・Tailwind CSS・Tailwind Variants の上に作られた、型付きでアクセシブルな Vue コンポーネント集。Nuxt ではモジュールとして、素の Vue アプリでは Vite プラグインとして動く（README 冒頭）。"
     },
     {
+      "name": "Awesome Android Root",
+      "genre": "other",
+      "url": "https://github.com/awesome-android-root/awesome-android-root",
+      "repo": "awesome-android-root/awesome-android-root",
+      "license": "MIT",
+      "language": "TypeScript",
+      "archived": false,
+      "commit_cadence": "daily",
+      "open_issues": 5,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "size_kb": 27663,
+      "stars": 7016,
+      "forks": 481,
+      "created": "2024-07-22",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2135688617733525936"
+      ],
+      "fetched_at": "2026-12-24T04:34:52.693125+00:00",
+      "path": "entries/other/awesome-android-root-awesome-android-root.md",
+      "summary": "Androidのroot化とroot権限の活用に関するコミュニティ編集のナレッジベース。READMEによると、Magisk・KernelSU・APatch・LSPosedのモジュール、端末別root化ガイド、アプリ・モジュール一覧、FAQ、広告ブロック、不要アプリ削除、Play Integrity、起動不能からの復旧な"
+    },
+    {
       "name": "MangoDisk",
       "genre": "other",
       "url": "https://github.com/harry0703/MangoDisk",
@@ -137604,6 +137869,37 @@
       "fetched_at": "2026-12-23T11:08:08.730875+00:00",
       "path": "entries/other/electronicarts-cnc_red_alert.md",
       "summary": "Red Alertのソースコードを参照できる。公式READMEはSteam Workshop対応を説明している。"
+    },
+    {
+      "name": "GIMP",
+      "genre": "other",
+      "url": "https://github.com/GNOME/gimp",
+      "repo": "GNOME/gimp",
+      "license": "unknown",
+      "stars": 6685,
+      "language": "C",
+      "created": "2012-06-03",
+      "updated": "2026-12-24",
+      "forks": 944,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 892097,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEはGIMP 3.3の不安定な開発版と明記している。ライセンスは取得済み情報で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135807148726628481"
+      ],
+      "fetched_at": "2026-12-24T04:21:46.179229+00:00",
+      "path": "entries/other/gnome-gimp.md",
+      "summary": "画像編集・グラフィック制作に使うソフトウェアとして投稿で紹介されている。READMEはGIMPを「GNU Image Manipulation Program」と記載している。"
     },
     {
       "name": "Pastel",
@@ -141467,6 +141763,37 @@
       "fetched_at": "2026-11-29T02:41:31.911684+00:00",
       "path": "entries/other/linebender-resvg.md",
       "summary": "静的SVGファイルをレンダリングするRustライブラリで、CライブラリおよびCLIとしても利用できます。READMEではSVG 1.1のエッジケースを含む対応を目指し、約1,600件のSVGからPNGへの回帰テストを備えると説明しています。SVG 2対応は作業中です。"
+    },
+    {
+      "name": "Inkscape",
+      "genre": "other",
+      "url": "https://github.com/inkscape/inkscape",
+      "repo": "inkscape/inkscape",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは開発先をGitLabと案内している。添付READMEには具体的なライセンス名の記載がなく、測定値もunknownのため、ライセンス条件は確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 4227,
+      "forks": 332,
+      "open_issues": 2,
+      "size_kb": 100367,
+      "language": "unknown",
+      "created": "2014-08-20",
+      "updated": "2022-03-03",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135807148726628481"
+      ],
+      "fetched_at": "2026-12-24T04:21:55.773229+00:00",
+      "path": "entries/other/inkscape-inkscape.md",
+      "summary": "Windows、Mac OS X、Linuxで動作するベクターグラフィックソフトウェア。SVGをネイティブ形式として、イラスト、アイコン、ロゴ、図表、地図、Webグラフィックなどを作成できます。"
     },
     {
       "name": "React Loading Skeleton",
@@ -168729,6 +169056,56 @@
       "summary": "テキストと画像を入力し、テキストを出力する推論モデル。言語モデル部分は39.1Bパラメータ、画像エンコーダーは0.46Bパラメータ。作者はツール呼び出しや複数段階のコーディングタスクにも対応すると説明している。動画入力には対応しない。"
     },
     {
+      "name": "Maxwell-V1.0-Flash Heretic SmoothQuant + GPTQ W8A8 INT8",
+      "genre": "other",
+      "url": "https://huggingface.co/akumaburn/Maxwell-V1-Flash-heretic-SmoothQuant-W8A8-INT8",
+      "model": "akumaburn/Maxwell-V1-Flash-heretic-SmoothQuant-W8A8-INT8",
+      "license": "apache-2.0",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "モデルカードに安全性調整を意図的に除去し、有害・危険・違法・非倫理的な要求にも応答し、モデレーションがないと明記。 安全性調整を意図的に除去したモデルで、モデルカードは有害・違法・危険な要求にも応答し、コンテンツモデレーションがないと説明している。vLLMでの当該ビルドの実機ロードは未実施。タスクベンチマークの維持も確認されていない。",
+      "downloads": 79,
+      "likes": 1,
+      "created": "2026-11-17",
+      "updated": "2026-11-17",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123024814134743515"
+      ],
+      "fetched_at": "2026-12-24T04:24:12.883332+00:00",
+      "path": "models/other/akumaburn-maxwell-v1-flash-heretic-smoothquant-w8a8-int8.md",
+      "summary": "Maxwell-V1-Flash-hereticのBF16版を基に、SmoothQuantをBF16重みに折り込んでからGPTQ W8A8 INT8量子化したモデル。モデルカードでは、Ampere世代（SM 8.0）のGPUでネイティブFP8が使えない場合のサービング向けとしている。重みはチャネル単位対称INT8、活性"
+    },
+    {
+      "name": "Maxwell-V1.0-Flash — Heretic Abliterated (BF16)",
+      "genre": "other",
+      "url": "https://huggingface.co/akumaburn/Maxwell-V1-Flash-heretic",
+      "model": "akumaburn/Maxwell-V1-Flash-heretic",
+      "license": "apache-2.0",
+      "downloads": 131,
+      "likes": 1,
+      "created": "2026-11-17",
+      "updated": "2026-11-17",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "モデルカードは安全調整を意図的に除去し、危険・違法・非倫理的な依頼にも応答しうると明記。配布者が示す100件の有害指示テスト結果も、作者による測定値であり独立検証ではない。 配布者の評価値はモデルカードに記載された作者自身の測定で、独立検証ではない。元モデルのタスクベンチマークはこの派生版で再実行されておらず、その性能が保たれるとは確認されていない。配布者は有害な依頼にも応答しうると述べ、無断で人に届く環境への配備を避けるよう記載している。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123024814134743515"
+      ],
+      "fetched_at": "2026-12-24T04:23:54.425695+00:00",
+      "path": "models/other/akumaburn-maxwell-v1-flash-heretic.md",
+      "summary": "配布者の説明では、Maxwell-V1-Flashを基に拒否方向をdirectional ablationで除去したBF16の派生モデル。35B総パラメータ、3BアクティブのMoE構成を引き継ぐ。作者は安全調整を除いた結果、元モデルが拒否する危険・違法・非倫理的な依頼にも応答しうるとしている。"
+    },
+    {
       "name": "Meguru-2-6B-A0.1B",
       "genre": "other",
       "url": "https://huggingface.co/alfredplpl/Meguru-2-6B-A0.1B",
@@ -177322,6 +177699,30 @@
       "fetched_at": "2026-11-26T07:20:41.366937+00:00",
       "path": "entries/rag/flamingpanda101-second-brain-kit.md",
       "summary": "Claude Code の過去セッション、Obsidian の保管庫、任意の Gmail をローカルの SQLite 知識ベースに取り込み、キーワード検索で過去の作業やノートを探す。回答時に元の情報源へリンクする設計。Obsidian のノートはMarkdownファイルとして保管し、AIの書き込み先を 90 Agent"
+    },
+    {
+      "name": "Total-Recall-8B-GGUF",
+      "genre": "rag",
+      "url": "https://huggingface.co/mradermacher/Total-Recall-8B-GGUF",
+      "model": "mradermacher/Total-Recall-8B-GGUF",
+      "license": "other",
+      "downloads": 0,
+      "likes": 1,
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布ページ本文およびREADMEを取得できず、日本語対応、64バイトの候補絞り込み方式、563GBから2.25GBへの削減、BEIRでの精度維持は一次資料で未確認。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2135933488650187188"
+      ],
+      "fetched_at": "2026-12-24T04:27:29.288250+00:00",
+      "path": "models/rag/mradermacher-total-recall-8b-gguf.md",
+      "summary": "Hugging Faceのモデル一覧では、Total-Recall-8B-GGUFが8Bモデルとして掲載されている。投稿者は、この埋め込みモデルを使った文書検索について、日本語対応とメモリ使用量削減を説明しているが、配布ページ本文を確認できず、機能や効果は未検証。"
     },
     {
       "name": "Unsloth EmbeddingGemma 2 GGUF",
@@ -189772,6 +190173,37 @@
       "fetched_at": "2026-11-28T22:33:50.711165+00:00",
       "path": "entries/video-gen/tugrawork-creator-saas-motion-kit.md",
       "summary": "ソフトウェア製品向けのプロモーション動画やモーション動画を企画・制作するためのキット。READMEによると、101種類のビジュアルテーマ、24種類のトランジション資料、ストーリーボードの反復を検出する variety audit を備える。参照動画のショット分解ツールや、参照元のクレジット確認も説明されている。"
+    },
+    {
+      "name": "Motion Design",
+      "genre": "video-gen",
+      "url": "https://github.com/cth9191/motion-design",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提示されたREADME本文ではライセンスを確認できず、リポジトリのライセンス情報もunknown。利用条件は不明。提示されたREADME本文は途中で終わっており、後半の記載は確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "cth9191/motion-design",
+      "stars": 309,
+      "forks": 27,
+      "open_issues": 3,
+      "size_kb": 2148,
+      "language": "HTML",
+      "created": "2026-09-04",
+      "updated": "2026-09-06",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135830804446294079"
+      ],
+      "fetched_at": "2026-12-24T04:20:43.580220+00:00",
+      "path": "entries/video-gen/cth9191-motion-design.md",
+      "summary": "READMEによると、商品・ウェブサイト・アイデアを題材に、10種類のモーションスタイル例を参考にした動画生成用プロンプトを作成し、Higgsfield MCP経由で動画生成できる。CodexとClaude Code向けの共有スキルを提供する。ギャラリーではスタイル例と元プロンプトを確認できる。"
     },
     {
       "repo": "SwotAtmk/infinite-creation",
