@@ -1,5 +1,5 @@
 {
-  "count": 7467,
+  "count": 7478,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15385,6 +15385,37 @@
       "summary": "ComfyUI上で1枚の画像からGaussian splatを生成し、binary Gaussian PLYとして出力する。ComfyUI標準ノードを使ったsplatからのメッシュ変換とGLB保存に加え、Apple SDF MeshノードでSDFメッシュを生成する経路もREADMEに記載されている。SDF経路はfine"
     },
     {
+      "name": "FoodsJS",
+      "genre": "3d-motion",
+      "url": "https://github.com/maxliebscher/FoodsJS",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEの範囲にはQuick startの手順全体と詳細な実行条件が含まれていないため、導入・再現性は未確認。歴史的な料理の整合性テストや調理・劣化表現の説明はREADME上の作者の記述で、独立検証ではない。",
+      "repo": "maxliebscher/FoodsJS",
+      "stars": 8,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 52026,
+      "language": "JavaScript",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 9,
+      "commits_90d": 9,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2136024080507707874"
+      ],
+      "fetched_at": "2026-12-24T09:43:36.329473+00:00",
+      "path": "entries/3d-motion/maxliebscher-foodsjs.md",
+      "summary": "READMEによると、34,000年の食文化を題材に、289品を46のテーブルで表示するThree.js向けライブラリ。料理の形状はコードで生成され、時間を進める調理や劣化の表現を含む。"
+    },
+    {
       "name": "Fysiverse-3D-SimReady",
       "genre": "3d-motion",
       "url": "https://github.com/Fysics-AI/Fysiverse-3D-SimReady",
@@ -15503,6 +15534,37 @@
       "fetched_at": "2026-12-22T08:35:29.224916+00:00",
       "path": "entries/3d-motion/dominonotesexpert-hd2d-nano-banana-3-pipeline.md",
       "summary": "READMEによると、2Dコンセプト画像からGodot 4用シーンとオフライン再生可能なWebGL2プレビューを生成するパイプラインです。深度・法線・背景プレート画像を追加すると、建物ごとのパララックスや法線を使ったライティングを有効にできると作者は説明しています。性能や画質の独立検証はありません。"
+    },
+    {
+      "name": "VRRT Mesh Gaussian Renderer",
+      "genre": "3d-motion",
+      "url": "https://github.com/uns1k1s/VRRT-Mesh-Gaussian-Renderer",
+      "repo": "uns1k1s/VRRT-Mesh-Gaussian-Renderer",
+      "license": "MIT",
+      "stars": 8,
+      "language": "C++",
+      "created": "2026-12-18",
+      "updated": "2026-12-19",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 52757,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README reports performance measurements on a GeForce RTX 5080 under specified settings; these are author-reported results, not independently verified. Bistro and Sponza demos use prepared scenes; the README identifies downloadable packages for Hybrid Garden.",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2135873099073552750"
+      ],
+      "fetched_at": "2026-12-24T09:49:23.065664+00:00",
+      "path": "entries/3d-motion/uns1k1s-vrrt-mesh-gaussian-renderer.md",
+      "summary": "Windows x64向けのDirectX 12レンダラー。三角形メッシュと、リライティング可能なGaussianを組み合わせたハイブリッドシーンを描画し、単体の3D Gaussian Splattingビューアーも備える。READMEによると、VRRTでピクセルごとにレイ予算を配分し、レイ方向ごとに処理をまとめる。リ"
     },
     {
       "name": "AssetForge",
@@ -16619,6 +16681,22 @@
       "fetched_at": "2026-12-15T07:50:00Z",
       "path": "models/3d-motion/ccore-qwen3-1.7b-glb-3d-coder.md",
       "summary": "作者の説明では、自然言語で3Dアセットを指定すると、インタラクティブなプレビューとGLB書き出しボタンを含むThree.jsのHTMLを生成する。生成したGLBをGodotなどの3Dエディタに取り込む用途。出力品質やエディタ上での利用可能性は独立検証していない。"
+    },
+    {
+      "name": "CFGComposer: Compositional Audio-Text-to-Motion Generation via Copula Score Correction",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2611.15101",
+      "published": "2026-11-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123204617689514280"
+      ],
+      "fetched_at": "2026-12-24T09:41:33.920209+00:00",
+      "path": "articles/2026-11-11-author-cfgcomposer-compositional-audio-text-to-motion-generation-via-copula-score-corre.md"
     },
     {
       "type": "article",
@@ -35012,6 +35090,24 @@
       "path": "articles/2026-10-28-mukadeshinigami-pbr-textures.md"
     },
     {
+      "name": "1枚の静止画から歌舞伎町の3D空間と25秒ナレーション動画を制作した事例",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2131661720955609225",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事記載の約23万点から42.8万面への変換、3回の指示での完成、Google AI Pro内でAPI追加費用なしに利用できたこと、生成結果の品質は作者の報告であり独立検証していない。Depth Anything V2公式READMEは深度マップ推定を説明しているが、この投稿のメッシュ化や動画制作全体を裏付けるものではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tetumemo/status/2135904570077544641"
+      ],
+      "fetched_at": "2026-12-24T09:44:52.057563+00:00",
+      "path": "articles/2026-12-12-author-1-3d-25.md"
+    },
+    {
       "name": "1通貨から取引できるFX会社4社比較｜松井証券FX・SBI FXトレードなど",
       "genre": "article",
       "url": "https://snowkeyfx.com/fxcompany-comparison/22052/",
@@ -39945,6 +40041,22 @@
       "path": "articles/2026-11-10-author-claude-blender-pc.md"
     },
     {
+      "name": "ClaudeとUnreal EngineでGTA Manilaを試作した記録",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1xz9anh/i_tried_building_gta_manila_before_gta_6_using/",
+      "published": "2026-11-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2123200832313413832"
+      ],
+      "fetched_at": "2026-12-24T09:41:01.021921+00:00",
+      "path": "articles/2026-11-18-author-claude-unreal-engine-gta-manila.md"
+    },
+    {
       "name": "Claudeのモバイルアプリ利用時にIP・言語・時刻設定を合わせるという投稿",
       "genre": "article",
       "url": "https://x.com/wquguru/status/2121802674127642752",
@@ -40229,6 +40341,24 @@
       ],
       "fetched_at": "2026-12-22T04:13:10.350722+00:00",
       "path": "articles/2026-04-16-author-codex-for-almost-everything.md"
+    },
+    {
+      "name": "Codexの枠が0%でも止まらない！月3,000円のChatGPT Plusで「dots×GPT-6.2 Astra」並列エージェントを回す実録と専用スキル",
+      "genre": "article",
+      "url": "https://tetumemo.m-newsletter.com/posts/75dae706a13d553e",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文を開けなかったため、専用Skillの内容、再現手順、対応条件、Plus契約での利用枠の仕組みは未確認です。並列実行・画像100枚超・動画制作は著者の告知上の主張で、独立した動作確認ではありません。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tetumemo/status/2135935820062421390"
+      ],
+      "fetched_at": "2026-12-24T09:46:12.100672+00:00",
+      "path": "articles/2026-12-23-author-codex-0-3-000-chatgpt-plus-dots-gpt-6.2-astra.md"
     },
     {
       "name": "Coding Agents Build for the Grader They Imagine, Not the User: Speculative Reward Hacking in DeepSWE",
@@ -43105,6 +43235,24 @@
       ],
       "fetched_at": "2026-11-14T20:11:42.102311+00:00",
       "path": "articles/2026-11-05-author-gemini-omni-1.2-flash-fast-and-cost-effective-with-longer-clips.md"
+    },
+    {
+      "name": "Gemini TasksとNano Banana 3で絵コンテ18カットを生成した事例",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2131675540386091314",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "18カットの生成実績と使用ツールは著者の報告であり、独立した動作確認や再現性は未確認。投稿本文からはプロンプト、設定、各ツールの役割分担の詳細を確認できない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tetumemo/status/2135904558329237918"
+      ],
+      "fetched_at": "2026-12-24T09:47:32.072666+00:00",
+      "path": "articles/2026-12-12-author-gemini-tasks-nano-banana-3-18.md"
     },
     {
       "name": "Gemma 4 E4B-it tokenizer の glitch token を BPE merge pruning で修正する提案",
@@ -93592,6 +93740,37 @@
       "fetched_at": "2026-12-23T22:40:20.778601+00:00",
       "path": "entries/finance-quant/srarr-proea-indicators.md",
       "summary": "過去の日中価格を使い、指定したエントリー・損切り・利確のうち、どちらの決済水準に先に到達したかを集計する。時間帯別の比較や自身の価格データの読み込みが可能と著者は説明している。"
+    },
+    {
+      "name": "TickView",
+      "genre": "finance-quant",
+      "url": "https://github.com/svopex/TickView",
+      "repo": "svopex/TickView",
+      "license": "Apache-2.0",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-12-23",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 69,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3352,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/_zheergen/status/2135976732096335948"
+      ],
+      "fetched_at": "2026-12-24T09:42:04.268703+00:00",
+      "path": "entries/finance-quant/svopex-tickview.md",
+      "summary": "公式READMEによると、株式、ETF、為替、先物、暗号資産などのチャートを表示でき、1〜16枚のチャート配置、29種の組み込み指標、COTレポート、Pythonによる独自指標、描画ツール、最大40銘柄のスキャナー、価格・描画線・指標シグナルのアラートを備えます。履歴リプレイでは手動取引のバックテスト、損切り・利確、ス"
     },
     {
       "name": "ICT — Liquidity Sweep · MSS · FVG",
@@ -176529,6 +176708,30 @@
       "summary": "READMEには、FLUX 3 Action DROIDポリシーが元モデルの8個の未来動画潜在表現のうち位置1、3、5、7の4個を予測し、応答ごとに32個のロボットコマンドを出力するとある。また、Linux上でのネイティブ起動、合成リクエストの確認、練習用シーンの評価、アブレーション比較の手順を掲載している。"
     },
     {
+      "name": "GLM-5.4 Uncensored GSQ-RCO GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
+      "model": "AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「16 GB GPUで動く」という主張はモデルカードで確認できない。カードでは12 GB GPUとRAM/NVMeへのオフロードを想定した実行は未検証とされている。IQ1_Mの容量は185.00 GBで、GPUメモリだけでの実行可否を示す資料ではない。",
+      "downloads": 0,
+      "likes": 73,
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2135903051630383515"
+      ],
+      "fetched_at": "2026-12-24T09:47:38.608196+00:00",
+      "path": "models/other/atomicchat-glm-5.4-uncensored-gsq-rco-gguf.md",
+      "summary": "GLM-5.4をベースにしたGGUFテキスト生成モデル。配布者はIQ1_MとIQ2_XXSの2種類を掲載し、llama.cpp、vLLM、Ollamaなどでの利用例を案内している。モデルカード掲載の短文評価では、IQ1_M版は英語の拒否応答が未編集版25/32から編集版1/32に減ったと報告されている。これは配布者によ"
+    },
+    {
       "name": "Gemini 4 Neon Seed 2 (ApexLM)",
       "genre": "other",
       "url": "https://huggingface.co/PreTrainBench/gemini-4-neon-seed2",
@@ -178466,6 +178669,37 @@
       "fetched_at": "2026-12-23T11:27:22Z",
       "path": "models/other/huggingfacetb-smolvlm2-256m-video-instruct.md",
       "summary": "画像、複数画像、動画とテキストを入力し、説明文や質問への回答をテキストで生成する。画像・動画の生成には対応しない。"
+    },
+    {
+      "name": "SpriteCalibrator",
+      "genre": "other",
+      "url": "https://github.com/SkybirdCity/sprite-calibrator",
+      "repo": "SkybirdCity/sprite-calibrator",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 1454,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2135993887302779119"
+      ],
+      "fetched_at": "2026-12-24T09:44:04.417835+00:00",
+      "path": "entries/other/skybirdcity-sprite-calibrator.md",
+      "summary": "スプライトシートまたは個別フレーム画像を入力し、外周からのflood-fillで背景を除去しながら、キャラクターの共通スケールと torso/head/center の基準による位置合わせを行う。出力は透過ストリップで、比較GIFやCSS steps() keyframesも生成できる。"
     },
     {
       "name": "Stapes (stapes-nl)",
@@ -190865,6 +191099,30 @@
       "fetched_at": "2026-12-20T21:48:22Z",
       "path": "models/tts-audio/mahiatlinux-liquidlilly1-int8.md",
       "summary": "作者のREADMEによると、音声入力と再生済み音声を80msごとに処理し、発話中の割り込みに対応する。独立した文字起こしサービスは使用しない。短い挨拶の取りこぼし、質問の反復、語尾の欠落が起こり得る。"
+    },
+    {
+      "name": "LongTail-TTS",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/SakanaAI/longtail-tts",
+      "model": "SakanaAI/longtail-tts",
+      "license": "other",
+      "downloads": 0,
+      "likes": 9,
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "読み精度の数値は作者がREADMEで示した評価結果で、独立した実測ではありません。READMEはサンプリングやハードウェアにより結果が変わり得ると記載しています。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2135889877686509755"
+      ],
+      "fetched_at": "2026-12-24T09:45:08.902941+00:00",
+      "path": "models/tts-audio/sakanaai-longtail-tts.md",
+      "summary": "日本語の文章を音声合成し、書き言葉ではよく使われる一方で読みが難しい漢字語の読み上げを狙ったモデル。公式READMEでは、推論時にルビや読みのヒントを与えず平文を入力できると説明されています。"
     },
     {
       "name": "M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction",
