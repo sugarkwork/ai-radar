@@ -1,5 +1,5 @@
 {
-  "count": 7430,
+  "count": 7443,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7820,6 +7820,37 @@
       "fetched_at": "2026-12-15T08:48:27.689885+00:00",
       "path": "entries/3d-motion/samg-coder-procthreetree.md",
       "summary": "READMEによると、TreeGen StudioはWebGL2対応ブラウザー内で樹木のジオメトリとテクスチャをローカル生成します。樹木の形状・シェーダーグラフを編集し、LOD、風データ、各種モデル形式を出力できます。README記載の対応先はUnity、Unreal Engine、Godot、Blender、Thre"
+    },
+    {
+      "name": "π⁴ (Pi4)",
+      "genre": "3d-motion",
+      "url": "https://github.com/yyfz/Pi4",
+      "repo": "yyfz/Pi4",
+      "stars": 638,
+      "forks": 26,
+      "open_issues": 3,
+      "size_kb": 23642,
+      "language": "Python",
+      "created": "2026-11-12",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 4,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2123100672405217396"
+      ],
+      "fetched_at": "2026-12-24T08:45:02.921910+00:00",
+      "path": "entries/3d-motion/yyfz-pi4.md",
+      "summary": "単一画像、順不同の画像集合、カメラ校正情報のない動画を入力し、共有3Dシーン表現、カメラ姿勢、点トラックなどを推定するモデルとしてREADMEで紹介されている。READMEによると、モデルは約0.5Bパラメータで、形状と動きを1回のforward passで処理する。これらはREADME上の説明であり、独立した実測結果"
     },
     {
       "name": "MonoSDF",
@@ -22277,6 +22308,37 @@
       "summary": "Web・モバイルアプリのエンドツーエンドテストを作成できる。テスト内で自然言語の目標をエージェントに実行させ、locatorやassertionで結果を確認する。エージェントの操作を後続assertionが検証した場合、次回実行ではアプリに変化がない限り操作を記録から再生し、モデル呼び出しを行わないとREADMEは説明"
     },
     {
+      "name": "Browserless",
+      "genre": "agent-framework",
+      "url": "https://github.com/browserless/browserless",
+      "repo": "browserless/browserless",
+      "license": "unknown",
+      "stars": 14055,
+      "language": "TypeScript",
+      "created": "2017-11-17",
+      "updated": "2026-12-24",
+      "forks": 1067,
+      "open_issues": 23,
+      "commits_30d": 67,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 106338,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文ではライセンス条件を確認できず、licenseはunknown。利用前に公式リポジトリのライセンス条件を確認すること。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/stretchcloud/status/2135795824248721840"
+      ],
+      "fetched_at": "2026-12-24T08:44:52.092452+00:00",
+      "path": "entries/agent-framework/browserless-browserless.md",
+      "summary": "READMEでは、Browserless上の実ブラウザーをPuppeteerまたはPlaywrightから操作する方法を掲載している。HTTP/WebSocket経由のBrowserQL操作や、ChromiumをJSONコマンドで操作するAgent WebSocketも説明されている。READMEによると、Agent "
+    },
+    {
       "name": "Hugging Face Speech To Speech",
       "genre": "agent-framework",
       "url": "https://github.com/huggingface/speech-to-speech",
@@ -27024,6 +27086,37 @@
       "summary": "TypeScriptでAIエージェントの挙動、ツール利用、オーケストレーションをコードで定義できます。READMEは、逐次・並列・ループ・ルーティング型のワークフロー、MCPサーバー接続、Google Search・Google Maps・Vertex AI Search・URL contextの組み込みツール、開発用"
     },
     {
+      "name": "AgentQL",
+      "genre": "agent-framework",
+      "url": "https://github.com/tinyfish-io/agentql",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは再訪時のキャッシュ動作、ページ確認ごとの料金、利用上限を確認できません。元投稿のFirecrawlとの料金比較やAgentQLの費用面への効果は未確認です。",
+      "repo": "tinyfish-io/agentql",
+      "stars": 1528,
+      "forks": 183,
+      "open_issues": 17,
+      "size_kb": 1090,
+      "language": "Python",
+      "created": "2024-02-20",
+      "updated": "2026-12-01",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 19,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/stretchcloud/status/2135795824248721840"
+      ],
+      "fetched_at": "2026-12-24T08:45:31.984733+00:00",
+      "path": "entries/agent-framework/tinyfish-io-agentql.md",
+      "summary": "自然言語クエリでWebページ上の要素やデータを指定し、クエリの形に沿った構造化出力を抽出できます。Python・JavaScript SDKはPlaywrightと連携し、REST APIからもクエリを実行できます。公式READMEは認証済みページや動的コンテンツにも対応すると説明しています。"
+    },
+    {
       "name": "Airhand",
       "genre": "agent-framework",
       "url": "https://github.com/sqlpxc/airhand",
@@ -27179,6 +27272,37 @@
       "fetched_at": "2026-12-16T15:24:28.414565+00:00",
       "path": "entries/agent-framework/coinbase-agentkit.md",
       "summary": "READMEでは、AIエージェントに暗号資産ウォレットとオンチェーン操作を提供するツールキットと説明されている。Python/TypeScriptの複数パッケージ、ウォレットプロバイダー、アクションプロバイダー、フレームワーク拡張と作例を含む。添付READMEからは、投稿にあるウォレット監視やコントラクト確認の機能は確"
+    },
+    {
+      "name": "AutoContext",
+      "genre": "agent-framework",
+      "url": "https://github.com/greyhaven-ai/autocontext",
+      "repo": "greyhaven-ai/autocontext",
+      "license": "Apache-2.0",
+      "stars": 1356,
+      "language": "Python",
+      "created": "2026-02-11",
+      "updated": "2026-12-23",
+      "forks": 114,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 36021,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のQwen重み空間再現はlive reproductionがpendingで、GPU実行も未完了です。CPU実験についても、READMEは構成されたタスクによる結果がベンチマーク向上を立証するものではないと記載しています。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2135994106551656509"
+      ],
+      "fetched_at": "2026-12-24T08:47:13.161935+00:00",
+      "path": "entries/agent-framework/greyhaven-ai-autocontext.md",
+      "summary": "エージェントに目標を与え、評価を伴うタスク実行を行い、有用な学びを次回に残すハーネスです。READMEによると、実行の記録、レポート、プレイブック、データセット、任意のローカルモデル学習用成果物を生成します。"
     },
     {
       "name": "Songe",
@@ -37867,6 +37991,22 @@
       ],
       "fetched_at": "2026-12-21T16:24:08.155409+00:00",
       "path": "articles/2026-12-17-author-bionemo-inference-runtime-0.3.0.md"
+    },
+    {
+      "name": "Bit Faceの公開モデル索引プラットフォームが正式ローンチ",
+      "genre": "article",
+      "url": "https://www.techflowpost.com/en-US/newsletter/150397/bit-face-launches-bai-bittorrent-open-model-index-platform",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/joejossy_12/status/2135783151104340096"
+      ],
+      "fetched_at": "2026-12-24T08:48:37.140336+00:00",
+      "path": "articles/2026-12-18-author-bit-face.md"
     },
     {
       "name": "BleepingComputer: Hackers use AntiFox AI agents in AWS credential-theft attacks",
@@ -65207,6 +65347,35 @@
       "summary": "Pi のローカル設定・セッションファイルを共有するブラウザーUI。プロジェクトごとの会話の閲覧・再開・分岐、コンテキスト使用量や費用の表示、ファイル閲覧・アップロード、Git差分やworktreeの確認、モデル・プラグインパッケージ・スキルの設定ができるとREADMEに記載。UIは英語、簡体字・繁体字中国語、韓国語、ロ"
     },
     {
+      "name": "ThinkRail",
+      "genre": "coding-agent",
+      "url": "https://github.com/JetBrains/thinkrail",
+      "repo": "JetBrains/thinkrail",
+      "license": "Apache-2.0",
+      "stars": 8625,
+      "language": "TypeScript",
+      "created": "2026-07-08",
+      "updated": "2026-12-24",
+      "forks": 569,
+      "open_issues": 244,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 162999,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2135994106551656509"
+      ],
+      "fetched_at": "2026-12-24T08:46:47.589320+00:00",
+      "path": "entries/coding-agent/jetbrains-thinkrail.md",
+      "summary": "Pi coding agentを中心に、エディタ、ファイルツリー、ターミナル、差分表示を備えたagentic IDE。gitリポジトリから独立したgit worktreeワークスペースを作成し、エージェントを並行作業させられる。READMEは、プロジェクトのspec graphと再利用可能なskillsによる永続的なプ"
+    },
+    {
       "name": "The Instagram agent skill",
       "genre": "coding-agent",
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
@@ -68040,6 +68209,68 @@
       "type": "repo",
       "path": "entries/coding-agent/oh-my-mermaid-oh-my-mermaid.md",
       "summary": "AI エージェントにコードベースを読ませ、**アーキテクチャ図**を Mermaid で書かせる。エージェント側では /omm-scan を呼ぶ。"
+    },
+    {
+      "name": "claude-tap",
+      "genre": "coding-agent",
+      "url": "https://github.com/liaohch3/claude-tap",
+      "repo": "liaohch3/claude-tap",
+      "license": "MIT",
+      "stars": 3397,
+      "language": "Python",
+      "created": "2026-02-15",
+      "updated": "2026-12-23",
+      "forks": 302,
+      "open_issues": 48,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 129137,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、認証ヘッダーは記録前に置換される一方、リクエスト／レスポンス本文、URL、診断テキストはその対象外。記録内容の取り扱いに注意。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2135994106551656509"
+      ],
+      "fetched_at": "2026-12-24T08:47:03.681953+00:00",
+      "path": "entries/coding-agent/liaohch3-claude-tap.md",
+      "summary": "READMEでは、ローカルプロキシまたはローカルアプリのトランスクリプト監視を通じて、API通信とエージェントのコンテキストを閲覧できると説明されています。システムプロンプト、会話履歴、ツール定義・呼び出し、ストリーミング応答、トークン使用量、リクエスト差分を確認でき、実行ごとのトレースを自己完結型HTMLとして書き出"
+    },
+    {
+      "name": "Token Optimizer",
+      "genre": "coding-agent",
+      "url": "https://github.com/alexgreensh/token-optimizer",
+      "repo": "alexgreensh/token-optimizer",
+      "license": "unknown",
+      "stars": 3393,
+      "language": "Python",
+      "created": "2026-02-26",
+      "updated": "2026-12-24",
+      "forks": 268,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 51399,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの提供本文が途中で切れているため、インストール手順、依存関係、実行条件、ライセンス本文の条件は確認できない。投稿にある「3.3k stars」は取得済み値と概ね一致するが、投稿の「Pi専属適配」および効果の独立確認はない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2135994106551656509"
+      ],
+      "fetched_at": "2026-12-24T08:47:08.784206+00:00",
+      "path": "entries/coding-agent/alexgreensh-token-optimizer.md",
+      "summary": "READMEは、AIコーディングツール向けにセッションのチェックポイントと再開、出力の圧縮・アーカイブ、コンテキスト品質スコア、SQLiteセッションDB、モデル選択の補助、監査コマンドやダッシュボードを掲げる。Pi Coding Agentは対応ツール一覧に含まれる。これらはREADMEの説明であり、効果の独立測定は"
     },
     {
       "name": "Microsoft Agent Skills",
@@ -92691,6 +92922,37 @@
       "summary": "適応型RSI、SMC構造分析、VWAP、出来高プロファイル、相対強度ランキング、複数時間足のSupertrendなどのソースを収録。流動性反転戦略はリスク割合による数量計算と成績表示を備えると作者は説明している。"
     },
     {
+      "name": "Impulse MACD の Python 移植版",
+      "genre": "finance-quant",
+      "url": "https://github.com/edyatl/impulse-macd",
+      "repo": "edyatl/impulse-macd",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はFTSの3つのICT TradingView指標、Pine Script v6、関連資料を紹介しているが、対象リポジトリのREADMEはImpulse MACD [LazyBear]のPython移植と説明している。 投稿文が説明するFTSの3指標、Pine Script v6、ICT機能、PDF資料は、このリポジトリのREADMEでは確認できません。README記載の売買シグナルや効果は独立検証されていません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 19,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 10,
+      "language": "Jupyter Notebook",
+      "created": "2023-03-06",
+      "updated": "2023-03-06",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/_zheergen/status/2133801414799606173"
+      ],
+      "fetched_at": "2026-12-24T08:47:37.992306+00:00",
+      "path": "entries/finance-quant/edyatl-impulse-macd.md",
+      "summary": "README掲載のPythonコードは、Impulse MACDの計算例としてSMMA、ZLEMA、MACD系の値とシグナルを算出し、TradingView形式のプロット処理を示しています。"
+    },
+    {
       "name": "pumpclaw",
       "genre": "finance-quant",
       "url": "https://github.com/chainstacklabs/pumpclaw",
@@ -98003,6 +98265,37 @@
       "fetched_at": "2026-12-23T00:03:44.886337+00:00",
       "path": "entries/image-gen/chatrlabs-qwen-image-2.1-uncensored-omni.md",
       "summary": "Qwen-Image-2.1を基にしたrank-128アダプターを強度1.0でマージし量子化したモデル。READMEは、同一モデルでテキストからの画像生成と画像編集に対応すると説明している。GGUFはComfyUIで両方の用途に使える。"
+    },
+    {
+      "name": "SR Upscale",
+      "genre": "image-gen",
+      "url": "https://github.com/aoleg/SR-Upscale",
+      "repo": "aoleg/SR-Upscale",
+      "license": "MIT",
+      "stars": 44,
+      "language": "C++",
+      "created": "2026-12-16",
+      "updated": "2026-12-24",
+      "forks": 4,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 20870,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はSageAttention-2対応を挙げていますが、確認できたREADMEにはSageAttention-2の記載がありません。READMEはFlashAttention-2と任意のINT8 attentionを記載しています。これは記載の有無であり、明示的な反証とは扱っていません。速度・VRAM値はREADMEにある作者の報告です。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133807216482521263"
+      ],
+      "fetched_at": "2026-12-24T08:36:21.151696+00:00",
+      "path": "entries/image-gen/aoleg-sr-upscale.md",
+      "summary": "Kandinsky ImageSR 2.0のBF16／INT8チェックポイントと、Kandinsky ImageSR 2.0 Flash（2B）のINT8（ConvRot）で画像をアップスケールできます。READMEには動画処理、色の復元・白黒画像の着色・階調復元向けアダプターも記載されています。FlashAttent"
     },
     {
       "repo": "sepiablue-ai/ComfyUI-MossPanelDataset",
@@ -157982,6 +158275,37 @@
       "summary": "公式READMEによると、3D Gaussian Splatting（3DGS）とMeshを描画するレンダラーです。巨大な3DGSを扱うためChunked Streaming LOD方式を使うと説明されています。アセット変換、ESZ chunk LOD、voxel colliderについては別のREADMEやマニュアル"
     },
     {
+      "name": "Newspaper4k",
+      "genre": "other",
+      "url": "https://github.com/AndyTheFactory/newspaper4k",
+      "repo": "AndyTheFactory/newspaper4k",
+      "stars": 1180,
+      "forks": 129,
+      "open_issues": 140,
+      "size_kb": 26244,
+      "language": "Python",
+      "created": "2023-10-22",
+      "updated": "2026-11-01",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/stretchcloud/status/2135795824248721840"
+      ],
+      "fetched_at": "2026-12-24T08:46:10.250823+00:00",
+      "path": "entries/other/andythefactory-newspaper4k.md",
+      "summary": "HTMLから記事本文、タイトル、著者、公開日、画像などを抽出し、キーワード生成や要約を行うPythonライブラリです。ニュースサイトのカテゴリ検出や記事URL収集、Google News連携、CLI、JSON・CSV・テキスト形式の出力もREADMEに記載されています。これらはREADMEの説明であり、個別サイトでの抽"
+    },
+    {
       "name": "RetroAssembly",
       "genre": "other",
       "url": "https://github.com/arianrhodsandlot/retroassembly",
@@ -183101,6 +183425,37 @@
       "summary": "公式READMEによると、エージェント間で記憶を共有し、Markdownで閲覧・編集できる。テキスト、画像、PDF、音声、Officeファイルの取り込みも説明されている。"
     },
     {
+      "name": "Reader",
+      "genre": "rag",
+      "url": "https://github.com/jina-ai/reader",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはAPIの利用を無料と説明していますが、料金・レート制限の具体的な条件は添付範囲にありません。READMEは最新の既定値と検証ルールをライブAPI文書で確認するよう案内しています。",
+      "repo": "jina-ai/reader",
+      "stars": 12353,
+      "forks": 914,
+      "open_issues": 68,
+      "size_kb": 1767,
+      "language": "TypeScript",
+      "created": "2024-04-10",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/stretchcloud/status/2135795824248721840"
+      ],
+      "fetched_at": "2026-12-24T08:44:22.235160+00:00",
+      "path": "entries/rag/jina-ai-reader.md",
+      "summary": "公式READMEによると、ReaderはURLをLLM向けの入力に変換するRead機能と、検索語でWebを検索して結果ページの内容を取得するSearch機能を提供します。Webページ、PDF、Word・Excel・PowerPoint文書、画像を扱うと説明されています。"
+    },
+    {
       "name": "FlagEmbedding (BGE)",
       "genre": "rag",
       "url": "https://github.com/FlagOpen/FlagEmbedding",
@@ -204134,6 +204489,30 @@
       "license_name": "minimax-h3-community",
       "path": "models/video-gen/taoliveaigc-taomate-hd-preview.md",
       "summary": "TaoMate-HDのpreview LoRA。rank128/alpha128のadapter_model.safetensors約2.48GBが紹介対象。"
+    },
+    {
+      "name": "TaoMate-RefVSR",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/TaoLiveAIGC/TaoMate-RefVSR",
+      "model": "TaoLiveAIGC/TaoMate-RefVSR",
+      "license": "other",
+      "downloads": 27753,
+      "likes": 20,
+      "created": "2026-12-10",
+      "updated": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布ページはMiniMax H3 Community Licenseに従うと記載し、利用告知では学術研究・デモ用途向け、商用利用不可、地域および用途の制限ありとしている。利用前に同ライセンスの条件を確認すること。独立した実機検証は確認していない。",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2133823862588784837"
+      ],
+      "fetched_at": "2026-12-24T08:44:11.068952+00:00",
+      "path": "models/video-gen/taoliveaigc-taomate-refvsr.md",
+      "summary": "参照画像で見た目や細部を導きながら動画を2Kへ超解像するモデル。配布ページでは、480pから2560×1440への3倍処理や、720pから2Kへの2倍処理を例示している。"
     },
     {
       "name": "TaoMate-RefVSR の ComfyUI ワークフローと作例一式（18MB）を開発チームが配布、参照画像2枚で 480p の AI 動画を2ステップで 2K に上げる",
