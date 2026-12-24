@@ -1,5 +1,5 @@
 {
-  "count": 7564,
+  "count": 7570,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12445,6 +12445,37 @@
       "summary": "写真フォルダーや動画からカメラ位置を推定し、3D Gaussian Splatモデル、GeoTIFF形式のオルソ画像・表面モデルを生成する。距離・面積・体積の測定、CSV・GeoJSON出力、カメラ経路に沿ったMP4記録もREADMEに記載されている。"
     },
     {
+      "name": "fal-3d-unreal",
+      "genre": "3d-motion",
+      "url": "https://github.com/blendi-remade/fal-3d-unreal",
+      "repo": "blendi-remade/fal-3d-unreal",
+      "license": "unknown",
+      "stars": 68,
+      "language": "C++",
+      "created": "2026-03-04",
+      "updated": "2026-09-02",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4812,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub API上で不明。READMEにもライセンス条件の記載がないため、利用・改変・再配布の条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136001430872117423"
+      ],
+      "fetched_at": "2026-12-24T12:14:22.518514+00:00",
+      "path": "entries/3d-motion/blendi-remade-fal-3d-unreal.md",
+      "summary": "Unreal Engine 5.5の実行中にテキストまたは画像からキャラクターを生成し、fal.ai経由でMeshy-7の3D生成・リギング・アニメーションを呼び出す構成。生成したGLBをglTFRuntimeで読み込み、プレイヤーキャラクターのメッシュと移動アニメーションを切り替える。READMEには歩行、走行、ジャ"
+    },
+    {
       "name": "Bakery Tour",
       "genre": "3d-motion",
       "url": "https://github.com/Motionsites-AI/bakery-tour",
@@ -14036,6 +14067,35 @@
       "fetched_at": "2026-12-23T11:06:51.410955+00:00",
       "path": "entries/3d-motion/zjy1325-pixel-proctoon-3d.md",
       "summary": "作者によると、手続き生成のミニチュア都市を使った物理サンドボックス。シーンへのユニットや小物の配置、JSONによるレベルの入出力、16:9・9:16の画角切替、WebM動画とPNG画像の出力に対応する。"
+    },
+    {
+      "name": "carKit",
+      "genre": "3d-motion",
+      "url": "https://github.com/octopodas/carKit",
+      "repo": "octopodas/carKit",
+      "license": "MIT",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-22",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 22583,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133774947973804112"
+      ],
+      "fetched_at": "2026-12-24T12:17:04.471400+00:00",
+      "path": "entries/3d-motion/octopodas-carkit.md",
+      "summary": "車両の寸法や形状を編集し、Blenderでモデルをビルドできます。ビューアで形状を確認して、GLB、接触影、Blenderファイルを出力できます。出力にはメッシュ、マテリアル、テクスチャが含まれます。READMEによると、アセットにはドライバー、スケルトン、アニメーションクリップ、ゲームコードは含まれません。"
     },
     {
       "name": "Feather Engine",
@@ -35516,6 +35576,24 @@
       ],
       "fetched_at": "2026-12-21T14:02:02.767313+00:00",
       "path": "articles/2026-02-15-author-2026-x.md"
+    },
+    {
+      "name": "2026年のローカルLLMまとめ",
+      "genre": "article",
+      "url": "https://nowokay.hatenablog.com/entry/2026/12/18/030822",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルの性能評価、価格推移、技術の効果に関する記述は著者の所感・報告であり、この確認では独立に検証していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/kis/status/2133772756378656891"
+      ],
+      "fetched_at": "2026-12-24T12:07:19.634728+00:00",
+      "path": "articles/2026-12-18-author-2026-llm.md"
     },
     {
       "name": "21 篇 X 运营好文推荐：从起号、内容创作到增长复盘",
@@ -102783,6 +102861,30 @@
       "source_post": "https://x.com/taki_auto/status/2119361830271512581",
       "amplifiers": [],
       "path": "articles/2026-11-08-taki_auto-p-h3-adult-report.md"
+    },
+    {
+      "name": "P-Q-Image-2.1-Outpaint",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/PrunaAI/P-Q-Image-2.1-Outpaint",
+      "model": "PrunaAI/P-Q-Image-2.1-Outpaint",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はComfyUI workflow readyと述べるが、確認したモデルカードの手順はDiffusers向けで、表示された配布ファイル一覧にもComfyUIワークフローは見当たらない。ComfyUIでの利用手順・対応状況は未確認。モデルカード記載の保持領域の画素差などは配布者による20枚・各1 seedの評価で、独立実測ではない。",
+      "downloads": 499,
+      "likes": 15,
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/NO8D_2026/status/2135552230958715198"
+      ],
+      "fetched_at": "2026-12-24T12:16:53Z",
+      "path": "models/image-gen/prunaai-p-q-image-2.1-outpaint.md",
+      "summary": "写真を大きなキャンバス上に配置し、生成したい部分をフラットグレー (128, 128, 128) にすると、グレー領域を周囲のシーンに続く画像で補完するoutpainting用LoRA。モデルカードは、元写真を配置したまま保持しグレー部分を埋める用途と説明している。6-step、8-step、Turbo用8-step、"
     },
     {
       "name": "P-Q-Image-2.1-Remove-Object-Comfy",
@@ -176391,6 +176493,37 @@
       "summary": "村の住人と話し、地図を使って探索し、商人から剣・ポーション・道具を購入できます。村の外のクモやカニなどと戦い、木・クマ・カニの村を訪れて井戸の部品を集めるゲームです。ゲームパッドに対応し、Androidでは仮想ジョイスティックとアクションボタンによるタッチ操作が使えます。"
     },
     {
+      "name": "Pixel Biosphere",
+      "genre": "other",
+      "url": "https://github.com/monancho/pixel-biosphere",
+      "repo": "monancho/pixel-biosphere",
+      "license": "unknown",
+      "language": "TypeScript",
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "forks": 5,
+      "open_issues": 0,
+      "commit_cadence": "weekly",
+      "size_kb": 19151,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではコードはMITとされる一方、画像・スプライト等のアート素材はAll rights reservedで、再利用には許可が必要とされている。コードのライセンスをアート素材に適用しないこと。 GitHub APIでライセンスを確認できていません。",
+      "stars": 6,
+      "commits_30d": 9,
+      "commits_90d": 9,
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2133774259147452850"
+      ],
+      "fetched_at": "2026-12-24T12:18:42.389331+00:00",
+      "path": "entries/other/monancho-pixel-biosphere.md",
+      "summary": "READMEによると、単一seedから地形、河川、気候帯、植生を決定論的に生成し、WebGPUで惑星を球体・地図・地上視点へ切り替えて探索できる。天候、昼夜、雲、環境音も説明されている。これはREADMEの機能説明であり、独立した動作検証結果ではない。"
+    },
+    {
       "name": "4-bit training, tested on one NVIDIA B200",
       "genre": "other",
       "url": "https://github.com/VizuaraAI/4bit-training-b200",
@@ -190883,6 +191016,37 @@
       "fetched_at": "2026-12-21T13:43:08.697852+00:00",
       "path": "entries/tts-audio/hvianna-audiomotion-analyzer.md",
       "summary": "音声スペクトラムをリアルタイムに描画する。対数・線形・知覚周波数尺度、最大240帯域、左右チャンネル、放射状表示、色のグラデーションを設定できる。"
+    },
+    {
+      "name": "MicMask",
+      "genre": "tts-audio",
+      "url": "https://github.com/Taocrypt/MicMask",
+      "repo": "Taocrypt/MicMask",
+      "license": "GPL-3.0",
+      "stars": 962,
+      "language": "Kotlin",
+      "created": "2026-11-19",
+      "updated": "2026-12-23",
+      "forks": 85,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17107,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "实时注入需要 Shizuku；仅支持 arm64-v8a。延迟和设备表现为 README 所述作者实测，未独立验证；NPU 支持部分仍标为测试中。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Ryrenz/status/2133775520529514526"
+      ],
+      "fetched_at": "2026-12-24T12:04:55.104811+00:00",
+      "path": "entries/tts-audio/taocrypt-micmask.md",
+      "summary": "READMEによると、Android端末上でRVC音色変換を使ったリアルタイム変声を行い、変換音声をQQ、WeChat、ゲームなどのアプリのマイクへ送る。音色の導入、ピッチや推論設定の調整、ファイル音声の変換、ローカル中国語TTSにも対応すると説明されている。NPU推論は一部機能がテスト中。"
     },
     {
       "name": "WhisperSubTranslate",
