@@ -1,5 +1,5 @@
 {
-  "count": 7779,
+  "count": 7826,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17235,6 +17235,30 @@
       "summary": "作者の説明では、自然言語で3Dアセットを指定すると、インタラクティブなプレビューとGLB書き出しボタンを含むThree.jsのHTMLを生成する。生成したGLBをGodotなどの3Dエディタに取り込む用途。出力品質やエディタ上での利用可能性は独立検証していない。"
     },
     {
+      "name": "CCORE Qwen3.5-4B-GLB-3D-Coder",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/ccore/Qwen3.5-4B-GLB-3D-Coder",
+      "model": "ccore/Qwen3.5-4B-GLB-3D-Coder",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布元の説明では、生成結果に再試行やコード修正が必要な場合があり、ブラウザ表示とエクスポート後の素材でマテリアル・照明・アニメーションが異なることがある。生成品質の独立検証は未確認。",
+      "downloads": 57690,
+      "likes": 358,
+      "created": "2026-11-01",
+      "updated": "2026-11-06",
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123268820039045453"
+      ],
+      "fetched_at": "2026-12-24T18:33:11Z",
+      "path": "models/3d-motion/ccore-qwen3.5-4b-glb-3d-coder.md",
+      "summary": "テキスト指示から、プレビューと「Export GLB」ボタンを備えたThree.jsのHTML/JavaScriptページを生成するモデル。生成したページをブラウザで開いてシーンを確認し、GLBを書き出してGodotなどGLB対応エディタへ取り込む使い方が案内されている。アニメーションが必要な場合は指示に含め、書き出し"
+    },
+    {
       "name": "CFGComposer: Compositional Audio-Text-to-Motion Generation via Copula Score Correction",
       "genre": "3d-motion",
       "url": "https://arxiv.org/abs/2611.15101",
@@ -29904,6 +29928,37 @@
       "summary": "READMEによると、NexusはChatGPT、DeepSeekなどのAIアシスタントとローカルワークステーションをMCP経由で接続するデスクトップアプリ、サーバー、実行デーモンからなる構成です。ローカルファイル操作、コマンド実行、Git、ブラウザー操作、Windowsのコンピューター操作、LSP連携などの機能を掲げ"
     },
     {
+      "name": "world-taste",
+      "genre": "agent-framework",
+      "url": "https://github.com/StarKnightt/world-taste",
+      "repo": "StarKnightt/world-taste",
+      "license": "MIT",
+      "stars": 471,
+      "language": "JavaScript",
+      "created": "2026-11-17",
+      "updated": "2026-12-24",
+      "forks": 61,
+      "open_issues": 3,
+      "commits_30d": 46,
+      "commit_cadence": "daily",
+      "commits_90d": 51,
+      "size_kb": 10270,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xclayo/status/2135860446355767718"
+      ],
+      "fetched_at": "2026-12-24T18:28:44.617207+00:00",
+      "path": "entries/agent-framework/starknightt-world-taste.md",
+      "summary": "READMEでは、three.js、react-three-fiber、WebGPUを使うブラウザ上の3D世界やゲーム、環境、ジオラマ、映像的なライドの制作を支援するAgent Skillと説明されています。地形、空・光、水、草木、プロップ、キャラクター、音声などを順に構築し、固定カメラからの画面を参照写真と比較する手"
+    },
+    {
       "name": "Dodaios",
       "genre": "agent-framework",
       "url": "https://github.com/Dodaios/Dodaios",
@@ -34316,6 +34371,37 @@
       "summary": "READMEでは、Meta Muse AIアシスタントをTelegramおよびWeChatから操作するブリッジとして説明されています。2つの構成モードがあり、VPS向けモードは複数アカウント、オンデマンド起動・停止、承認カード、ブラウザー画面の取得・ライブプレビューなどを掲げています。これらはREADMEに記載された機"
     },
     {
+      "name": "Hermes Super Agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/JerryLiu369/hermes-super-agent",
+      "repo": "JerryLiu369/hermes-super-agent",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンスバッジはMITNC-1.0を示していますが、ライセンス本文が確認できていないため、利用条件の詳細は不明です。 GitHub APIでライセンスを確認できていません。",
+      "stars": 14,
+      "forks": 1,
+      "open_issues": 3,
+      "size_kb": 4553,
+      "language": "Python",
+      "created": "2026-11-03",
+      "updated": "2026-12-20",
+      "archived": false,
+      "commits_30d": 6,
+      "commits_90d": 73,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123265032553124275"
+      ],
+      "fetched_at": "2026-12-24T18:28:43.296100+00:00",
+      "path": "entries/agent-framework/jerryliu369-hermes-super-agent.md",
+      "summary": "READMEの説明では、Hermes Agent内で動くプラグインとして、メインエージェントがチャットに応答できる状態を保ちながら、時間のかかる作業をサブエージェントへ委譲します。委譲結果はメインエージェントが確認して利用者に伝え、記録します。READMEは、追加のLLM呼び出しや外部デーモンを使わず、チャットへ直接書"
+    },
+    {
       "name": "Open Voice Harness (OVH)",
       "genre": "agent-framework",
       "url": "https://github.com/oborchers/open-voice-harness",
@@ -34470,6 +34556,37 @@
       "fetched_at": "2026-11-29T03:34:32.821242+00:00",
       "path": "entries/agent-framework/beatapi-beatcmo.md",
       "summary": "Claude Code、Codex、Cursor、Gemini CLIなどのエージェント向けに、マーケティング調査・戦略策定・施策作成を行う29の専門CMOスキルと制御用の/start-hereを提供する。READMEではWeb検索、JavaScript描画ページの読み取り、SEOデータ取得、複数ソーシャルプラットフォ"
+    },
+    {
+      "name": "lampstand",
+      "genre": "agent-framework",
+      "url": "https://github.com/vincitamore/lampstand",
+      "repo": "vincitamore/lampstand",
+      "license": "MIT",
+      "stars": 11,
+      "language": "JavaScript",
+      "created": "2026-11-03",
+      "updated": "2026-11-07",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 1585,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123265032553124275"
+      ],
+      "fetched_at": "2026-12-24T18:28:43.131148+00:00",
+      "path": "entries/agent-framework/vincitamore-lampstand.md",
+      "summary": "Hermes AgentとOMPにプラグインとして導入でき、CLIも提供する。作業原則、ルール、タスク、決定、知識などをGitリポジトリ内で共有し、各チャットの開始時にhouseの内容から短いkernelを読み込む。共有ルームを介したチャット間の連携、Hermesのメッセージアプリ経由のルームrelay、サブエージェン"
     },
     {
       "name": "Studio C",
@@ -34776,6 +34893,37 @@
       "fetched_at": "2026-12-22T11:33:36.452453+00:00",
       "path": "entries/agent-framework/agent-command-agent-command.md",
       "summary": "作者のREADMEによると、Agent Commandはブラウザー上で遊ぶ、4層のリアルタイムストラテジーゲームです。組み込みボットや独自のAIエージェントを指揮役として接続でき、READMEでは決定論的な20 Hzシミュレーションと対称な陣営ローテーションをエージェントのベンチマーク用途として紹介しています。これらは"
+    },
+    {
+      "name": "Hermes64",
+      "genre": "agent-framework",
+      "url": "https://github.com/Qhantom-Labs/hermes64",
+      "repo": "Qhantom-Labs/hermes64",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-11-08",
+      "updated": "2026-11-13",
+      "commit_cadence": "monthly",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のWindows・Linux実行はexperimental。実行記録は作者が添付しているが、作者本人によるプレイテストは未実施と明記されている。",
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 45022,
+      "commits_30d": 0,
+      "commits_90d": 14,
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123265032553124275"
+      ],
+      "fetched_at": "2026-12-24T18:29:37.535414+00:00",
+      "path": "entries/agent-framework/qhantom-labs-hermes64.md",
+      "summary": "HermesエージェントからGodotを使い、1990年代後半の家庭用ゲーム機風の小規模な部屋型3Dアドベンチャーを作成・編集するプラグイン。部屋、オブジェクト、ストーリー、会話、ゲート、エンディングなどを扱い、ボットによるプレイテストやmacOS・Windows・Web向けのエクスポートにも対応するとREADMEは説"
     },
     {
       "name": "Muse 连接QQ skill",
@@ -36614,6 +36762,24 @@
       ],
       "fetched_at": "2026-11-16T08:19:15.765245+00:00",
       "path": "articles/2026-11-14-author-a-timeline-of-trump-administration-s-response-to-faa-ground-stop.md"
+    },
+    {
+      "name": "AC-DiT: Adaptive Coordination Diffusion Transformer for Mobile Manipulation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2507.01961",
+      "published": "2025-07-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "シミュレーションおよび実環境での検証結果は論文著者の報告であり、独立した再現確認ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136160631413785052"
+      ],
+      "fetched_at": "2026-12-24T18:30:08.847150+00:00",
+      "path": "articles/2025-07-02-author-ac-dit-adaptive-coordination-diffusion-transformer-for-mobile-manipulation.md"
     },
     {
       "name": "ACE Music V1 FlashをComfyUIで使う公式テンプレートの設定と手順",
@@ -38856,6 +39022,24 @@
       "path": "articles/2026-12-22-author-aquapic-boosting-on-device-llm-quantization-via-prefetching-input-wise-compensat.md"
     },
     {
+      "name": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.39477",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果に関する記述は著者らの報告であり、独立検証ではない。比較実験は著者らの大学の学生41人を対象としており、他の集団や状況への一般化は確認されていない。記事内に公開実装や利用条件の記載は確認できない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136158828034924853"
+      ],
+      "fetched_at": "2026-12-24T18:31:37.013296+00:00",
+      "path": "articles/2026-12-23-author-arguing-with-a-peer-or-an-ai-designing-an-llm-driven-argumentation-agent-to-fost.md"
+    },
+    {
       "name": "ArtexPot: the honeypots that hack Artex back",
       "genre": "article",
       "url": "https://nebusec.ai/research/artexpot/",
@@ -39330,6 +39514,22 @@
       ],
       "fetched_at": "2026-12-24T01:43:44.691112+00:00",
       "path": "articles/2026-11-16-author-beyond-bitwidth-deployment-constrained-mixed-precision-quantization-for-multilin.md"
+    },
+    {
+      "name": "Beyond permission prompts: making Claude Code more secure and autonomous",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/claude-code-sandboxing",
+      "published": "2025-10-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:34:15.794002+00:00",
+      "path": "articles/2025-10-20-author-beyond-permission-prompts-making-claude-code-more-secure-and-autonomous.md"
     },
     {
       "name": "Beyond traditional production: the filmmaker embracing artificial intelligence",
@@ -39823,6 +40023,24 @@
       ],
       "fetched_at": "2026-12-23T09:24:26.878324+00:00",
       "path": "articles/2026-11-16-author-building-an-accounting-team-with-grok-bot.md"
+    },
+    {
+      "name": "Building effective agents",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "published": "2024-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2024年12月公開。Anthropicは、記載されたツール環境の多くが公開後に変化したと明記している。ここに記載された個別手法の現行環境での実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:26:34.846849+00:00",
+      "path": "articles/2024-12-19-author-building-effective-agents.md"
     },
     {
       "name": "Building games with Astra",
@@ -41948,6 +42166,24 @@
       "path": "articles/2026-12-17-author-contention-aware-on-device-llm-inference-with-quality-predicted-kv-cache-compres.md"
     },
     {
+      "name": "Context Has a Price: Adding and Removing Context for LLM Coding Agents under Prefix Caching",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.22238",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験結果とKFET-1の効果は著者らの報告で、独立した再現確認はしていない。評価は記載されたオープンモデル、エージェント、ベンチマークおよび課金条件に基づくため、別のモデルや提供者、実運用での費用削減を保証しない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136158051904192917"
+      ],
+      "fetched_at": "2026-12-24T18:32:19.464524+00:00",
+      "path": "articles/2026-11-17-author-context-has-a-price-adding-and-removing-context-for-llm-coding-agents-under-pref.md"
+    },
+    {
       "name": "Context Length Alone Hurts LLM Performance Despite Perfect Retrieval",
       "genre": "article",
       "url": "https://arxiv.org/abs/2510.05381",
@@ -43003,6 +43239,42 @@
       "path": "articles/2026-12-22-author-edit-descript-projects-inside-chatgpt.md"
     },
     {
+      "name": "Effective context engineering for AI agents",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "published": "2025-09-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された手法や効果はAnthropicの記事内で説明されている内容で、ここでは独立した実機検証をしていない。利用環境での実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:26:42.214238+00:00",
+      "path": "articles/2025-09-29-author-effective-context-engineering-for-ai-agents.md"
+    },
+    {
+      "name": "Effective harnesses for long-running agents",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+      "published": "2025-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はAnthropicによる内部実験と特定のWebアプリ開発デモを説明するもので、記載された手法の一般的な実用性や再現性は独立に確認されていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:27:32.538888+00:00",
+      "path": "articles/2025-11-26-author-effective-harnesses-for-long-running-agents.md"
+    },
+    {
       "name": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
       "genre": "article",
       "url": "https://arxiv.org/abs/2309.06180",
@@ -43090,6 +43362,22 @@
       ],
       "fetched_at": "2026-12-21T16:28:41.494363+00:00",
       "path": "articles/2026-12-16-author-environment-aware-partial-charges-for-relative-binding-free-energy-calculations.md"
+    },
+    {
+      "name": "Equipping agents for the real world with Agent Skills",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+      "published": "2025-10-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:27:29.657710+00:00",
+      "path": "articles/2025-10-16-author-equipping-agents-for-the-real-world-with-agent-skills.md"
     },
     {
       "name": "Eurostar Breach: Supplier App Intrusion May Expose Customer Data",
@@ -46557,6 +46845,24 @@
       "path": "articles/2026-09-30-author-how-to-set-up-claude.md"
     },
     {
+      "name": "How we built Claude Code auto mode: a safer way to skip permissions",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/claude-code-auto-mode",
+      "published": "2026-03-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値はAnthropicが社内・合成データセットで報告したもので、独立評価ではない。記事は実利用時の残余リスクに注意を促している。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:34:16.208900+00:00",
+      "path": "articles/2026-03-25-author-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.md"
+    },
+    {
       "name": "How we built Intelligent UI in ChatGPT",
       "genre": "article",
       "url": "https://openai.com/index/how-we-built-intelligent-ui/",
@@ -46573,6 +46879,42 @@
       ],
       "fetched_at": "2026-12-21T18:15:52.925374+00:00",
       "path": "articles/2026-12-18-author-how-we-built-intelligent-ui-in-chatgpt.md"
+    },
+    {
+      "name": "How we built our multi-agent research system",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/multi-agent-research-system",
+      "published": "2025-06-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能や時間短縮に関する数値はAnthropicによる内部評価・報告であり、独立検証ではない。記事に記載された手法の再現性や、別環境での実用効果は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:26:44.485926+00:00",
+      "path": "articles/2025-06-13-author-how-we-built-our-multi-agent-research-system.md"
+    },
+    {
+      "name": "How we contain Claude across products",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/how-we-contain-claude",
+      "published": "2026-05-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の脆弱性事例、社内テレメトリー、攻撃成功率などの数値はAnthropicによる報告であり、独立検証は確認していない。Claude Codeの挙動や設定は記事公開時点の説明。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:34:36.158017+00:00",
+      "path": "articles/2026-05-25-author-how-we-contain-claude-across-products.md"
     },
     {
       "name": "How we prove a test payment happened without revealing who paid",
@@ -47679,6 +48021,24 @@
       "path": "articles/2026-12-22-author-introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale.md"
     },
     {
+      "name": "Introducing advanced tool use on the Claude Developer Platform",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/advanced-tool-use",
+      "published": "2025-11-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果・精度の数値はAnthropicによる内部テストの報告であり、独立検証された結果ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:27:18.339894+00:00",
+      "path": "articles/2025-11-24-author-introducing-advanced-tool-use-on-the-claude-developer-platform.md"
+    },
+    {
       "name": "Introducing global rate limiting",
       "genre": "article",
       "url": "https://blog.cloudflare.com/global-rate-limiting/",
@@ -48269,6 +48629,24 @@
       "path": "articles/2026-12-21-author-kronos-btc-sol-883-rankic-93-24.md"
     },
     {
+      "name": "LACRM: LLM-Guided Mining of Directed Advertiser Competition Relationships in E-Commerce Advertising",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2610.13959",
+      "published": "2026-08-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "オフライン評価と本番A/Bテストの数値は論文著者の報告であり、独立した再現・検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136158584865984815"
+      ],
+      "fetched_at": "2026-12-24T18:30:57.632951+00:00",
+      "path": "articles/2026-08-26-author-lacrm-llm-guided-mining-of-directed-advertiser-competition-relationships-in-e-co.md"
+    },
+    {
       "name": "LFM3-DFlash2: Hardware-Aware Draft Trees for Edge Devices",
       "genre": "article",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -48588,6 +48966,24 @@
       ],
       "fetched_at": "2026-12-23T17:44:26.893626+00:00",
       "path": "articles/2026-12-16-author-learn-to-think-with-ai-stanford-opens-lectures-from-its-new-ai-course-to-everyon.md"
+    },
+    {
+      "name": "Learning Actions from Few Demonstrations: Evidence Sufficiency, Prediction Certification, and Representational Limits",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38138",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果は著者が報告した合成タスク上の実験で、実環境での独立検証ではない。保証は記号入力とラベルが正確で、真の規則が仮説クラスに含まれる条件に依存する。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136160130571936180"
+      ],
+      "fetched_at": "2026-12-24T18:31:21.443507+00:00",
+      "path": "articles/2026-12-23-author-learning-actions-from-few-demonstrations-evidence-sufficiency-prediction-certifi.md"
     },
     {
       "name": "Learning Skeletal Articulations with Neural Blend Shapes",
@@ -49195,6 +49591,24 @@
       ],
       "fetched_at": "2026-12-21T21:02:00.554786+00:00",
       "path": "articles/2026-12-18-author-mac-mini-ai.md"
+    },
+    {
+      "name": "Machine learning holomorphic modular forms via eta products",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.39526",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "予測精度や有効性に関する記述は論文著者による報告です。独立した再現・検証は確認していません。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136158291910676505"
+      ],
+      "fetched_at": "2026-12-24T18:31:04.625550+00:00",
+      "path": "articles/2026-12-23-author-machine-learning-holomorphic-modular-forms-via-eta-products.md"
     },
     {
       "name": "Machine-Readable Training Preference Signal",
@@ -51431,6 +51845,24 @@
       "path": "articles/2026-11-11-author-nvidia-s-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang.md"
     },
     {
+      "name": "OPT-Zero: Data-Free Fine-Tuning of Language Models for Optimization Modeling",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2609.34205",
+      "published": "2026-09-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・汎化に関する記述は論文著者らの実験結果の報告であり、独立検証は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136160618851811491"
+      ],
+      "fetched_at": "2026-12-24T18:29:48.678814+00:00",
+      "path": "articles/2026-09-28-author-opt-zero-data-free-fine-tuning-of-language-models-for-optimization-modeling.md"
+    },
+    {
       "name": "OROCHI5 v5.3.0 一般公開と利用開始手順",
       "genre": "article",
       "url": "https://gamemakers.jp/article/2026_12_15_154130/",
@@ -51565,6 +51997,24 @@
       ],
       "fetched_at": "2026-12-21T09:28:48.196121+00:00",
       "path": "articles/2026-11-10-author-on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery.md"
+    },
+    {
+      "name": "One Signal for All: Repurposing Photoplethysmography for Disease Risk Assessment Across the Clinical Spectrum",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.37758",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された性能比較や臨床的意義は著者らの論文内の報告であり、独立した実測や臨床での有効性を確認したものではありません。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136160358981071092"
+      ],
+      "fetched_at": "2026-12-24T18:29:56.791477+00:00",
+      "path": "articles/2026-12-22-author-one-signal-for-all-repurposing-photoplethysmography-for-disease-risk-assessment.md"
     },
     {
       "name": "Only as Safe as the Weakest Agent: A Break That Appears Only When the System Is Multi-Agent",
@@ -52899,6 +53349,24 @@
       ],
       "fetched_at": "2026-12-23T11:41:43.993712+00:00",
       "path": "articles/2026-12-12-dagny-taggart-posthog-s-breach-public-code.md"
+    },
+    {
+      "name": "Power-Flexible AI Data Centers: A New Paradigm for Grid-Responsive Compute",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2606.25098",
+      "published": "2026-06-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験結果や効果は論文著者の報告であり、ここでは独立検証していない。記載の構成・条件は論文中の実験環境に基づくため、他環境での実用性や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136162271369867652"
+      ],
+      "fetched_at": "2026-12-24T18:28:35.315968+00:00",
+      "path": "articles/2026-06-23-author-power-flexible-ai-data-centers-a-new-paradigm-for-grid-responsive-compute.md"
     },
     {
       "name": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
@@ -54369,6 +54837,22 @@
       "path": "articles/2026-11-11-author-same-model-different-agent-what-forty-harnesses-do-between-your-prompt-and-the-m.md"
     },
     {
+      "name": "Sampling by Target-Neighborhood Sensitivity for Accelerated Implicit Neural Representations",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38443",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136161218708549807"
+      ],
+      "fetched_at": "2026-12-24T18:29:18.674485+00:00",
+      "path": "articles/2026-12-23-author-sampling-by-target-neighborhood-sensitivity-for-accelerated-implicit-neural-repr.md"
+    },
+    {
       "name": "Saranagati teaser: ISKCON founder’s life to be presented on screen in a hybrid AI format",
       "genre": "article",
       "url": "https://indianexpress.com/article/entertainment/saranagati-teaser-film-on-iskcon-founder-swami-prabhupada-life-hybrid-ai-format-10957673/",
@@ -54421,6 +54905,22 @@
       ],
       "fetched_at": "2026-12-21T18:34:33.968957+00:00",
       "path": "articles/2026-09-30-author-scaling-laws-for-looped-mixture-of-experts.md"
+    },
+    {
+      "name": "Scaling Managed Agents: Decoupling the brain from the hands",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/managed-agents",
+      "published": "2026-04-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:34:02.661750+00:00",
+      "path": "articles/2026-04-08-author-scaling-managed-agents-decoupling-the-brain-from-the-hands.md"
     },
     {
       "name": "Scaling agentic discovery reveals anomalous biological phenomena",
@@ -55014,6 +55514,22 @@
       ],
       "fetched_at": "2026-12-24T10:29:35.432093+00:00",
       "path": "articles/2026-12-23-author-sound-system-card.md"
+    },
+    {
+      "name": "Sound and Complete Proof Certification of Constraint Programming Solvers",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38733",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136160908430741736"
+      ],
+      "fetched_at": "2026-12-24T18:29:26.832182+00:00",
+      "path": "articles/2026-12-23-author-sound-and-complete-proof-certification-of-constraint-programming-solvers.md"
     },
     {
       "name": "Spaghetti Splatting：3D Gaussian Splattingを曲線表現へ拡張する研究",
@@ -56651,6 +57167,24 @@
       ],
       "fetched_at": "2026-11-19T07:14:09.708336+00:00",
       "path": "articles/2026-11-05-author-towards-foundation-decision-models-drex.md"
+    },
+    {
+      "name": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.37660",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能と計算資源に関する数値は著者らの報告で、独立検証済みではありません。arXivページでは論文はNature Communications誌で審査中とされています。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136160338034716741"
+      ],
+      "fetched_at": "2026-12-24T18:30:48.913334+00:00",
+      "path": "articles/2026-12-22-author-towards-lightweight-federated-distillation-via-post-hoc-out-of-distribution-dete.md"
     },
     {
       "name": "Towards RL for Superhuman Text: Unslopping AI",
@@ -58445,6 +58979,24 @@
       "path": "articles/2026-12-16-author-worth-noticing-14.md"
     },
     {
+      "name": "Writing effective tools for AI agents — with agents",
+      "genre": "article",
+      "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+      "published": "2025-09-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載された効果や評価結果はAnthropicの説明に基づく。この記事の手順の実用性・再現性は独立に確認していない（unverified）。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:27:05.785556+00:00",
+      "path": "articles/2025-09-11-author-writing-effective-tools-for-ai-agents-with-agents.md"
+    },
+    {
       "name": "X API：トレンド取得レスポンスの地点情報",
       "genre": "article",
       "url": "https://docs.x.com/changelog#nov-17-2026",
@@ -58479,6 +59031,24 @@
       ],
       "fetched_at": "2026-12-21T01:34:55.811009+00:00",
       "path": "articles/2026-12-20-author-x-direct-kurage-mind.md"
+    },
+    {
+      "name": "XGB-DDPM: Noise-Refreshed Gradient Boosting for Scalable Diffusion on the CPU",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2603.06904",
+      "published": "2026-03-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効率、スケーラビリティ、生成品質、記憶・会員情報漏えいリスクに関する結果は論文著者の報告であり、独立した実測や再現性は確認していない。論文本文は手法の根拠として確認したが、実用上の性能は未検証。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136158647495344287"
+      ],
+      "fetched_at": "2026-12-24T18:31:47.339475+00:00",
+      "path": "articles/2026-03-06-author-xgb-ddpm-noise-refreshed-gradient-boosting-for-scalable-diffusion-on-the-cpu.md"
     },
     {
       "name": "Xing-Audio Technical Report",
@@ -66485,6 +67055,37 @@
       "summary": "Rust 製のコーディングエージェント用ハーネス（CLI）。複数エージェントの並列実行を前提に、メモリ消費を抑える設計。"
     },
     {
+      "name": "LifeOS",
+      "genre": "coding-agent",
+      "url": "https://github.com/danielmiessler/LifeOS",
+      "repo": "danielmiessler/LifeOS",
+      "license": "MIT",
+      "stars": 21062,
+      "language": "TypeScript",
+      "created": "2025-09-08",
+      "updated": "2026-12-13",
+      "forks": 2620,
+      "open_issues": 357,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 520490,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133838427204514025"
+      ],
+      "fetched_at": "2026-12-24T18:30:34.468753+00:00",
+      "path": "entries/coding-agent/danielmiessler-lifeos.md",
+      "summary": "利用者の目標や関心などの意図を記録し、AIに各タスクの方向性として渡すAI用の仕組み。READMEでは、出力を意図に照らして検証する機能も説明されている。これらの効果は作者による説明で、独立した実測ではない。"
+    },
+    {
       "name": "notebooklm-py",
       "genre": "coding-agent",
       "url": "https://github.com/teng-lin/notebooklm-py",
@@ -67473,6 +68074,37 @@
       "fetched_at": "2026-12-24T09:16:11.280845+00:00",
       "path": "entries/coding-agent/agents365-ai-drawio-skill.md",
       "summary": "自然言語の指示から、編集可能な.drawio図を生成するとREADMEは説明している。UML、シーケンス、C4、アーキテクチャ、ネットワークトポロジーなど11種の図型プリセットを掲載。Python/JS-TS/Go/Rustのコードベース、Terraform、Kubernetes、docker-compose、SQL "
+    },
+    {
+      "name": "The Minimalist Entrepreneur — Claude Code Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/slavingia/skills",
+      "repo": "slavingia/skills",
+      "license": "unknown",
+      "stars": 11369,
+      "language": "unknown",
+      "created": "2026-03-23",
+      "updated": "2026-04-14",
+      "forks": 1137,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 29,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得済み情報で不明。READMEに記載がなく、利用・再配布条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133838427204514025"
+      ],
+      "fetched_at": "2026-12-24T18:32:04.833622+00:00",
+      "path": "entries/coding-agent/slavingia-skills.md",
+      "summary": "READMEによると、事業アイデアの発見・検証、MVPの範囲決め、手作業での価値提供、初期顧客獲得、価格設定、マーケティング、持続的成長、企業文化、事業判断のレビューを支援する10個のClaude Codeスキルを提供する。"
     },
     {
       "repo": "ibelick/ui-skills",
@@ -79487,6 +80119,37 @@
       "summary": "アニメーション作成のベストプラクティスを提供する。エージェントがMotionのドキュメントを検索でき、CSSのlinear() easingを使うspring animationを生成できる。Motion+では、アニメーションやコンポーネント、ページの静的コード・実行時解析によるMotionScore監査と、Motio"
     },
     {
+      "name": "AI Antigravity Video Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/monu564100/ai-antigravity-video-skill",
+      "repo": "monu564100/ai-antigravity-video-skill",
+      "license": "unknown",
+      "stars": 143,
+      "language": "JavaScript",
+      "created": "2026-11-09",
+      "updated": "2026-11-09",
+      "forks": 39,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 8447,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上のリポジトリライセンスはunknownです。READMEはコード等を動画内で自由に使えると述べていますが、リポジトリ自体のライセンス条件は確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135795452389802279"
+      ],
+      "fetched_at": "2026-12-24T18:25:16.089434+00:00",
+      "path": "entries/coding-agent/monu564100-ai-antigravity-video-skill.md",
+      "summary": "READMEによると、スクリプト、ローカル音声合成、単語単位の字幕タイミング、コードによるショット描画、効果音・音楽、Chromeでのフレーム取得、ffmpegによるMP4出力を組み合わせ、ナレーション付き短尺動画を作成します。6種類のスタイルと、完成例を含むプロジェクトが案内されています。READMEはAI動画生成を"
+    },
+    {
       "name": "Web Animation Skills",
       "genre": "coding-agent",
       "url": "https://github.com/iart-ai/web-animation-skills",
@@ -84879,6 +85542,37 @@
       "summary": "Tern内でPiの会話をMarkdown、ツールカード、差分、サブエージェント行として表示する。READMEによると、モデル・推論強度・セッションの選択、承認パネル、入力履歴にも対応する。Tern外では通常のPiを起動する。"
     },
     {
+      "name": "Hermes Pilot",
+      "genre": "coding-agent",
+      "url": "https://github.com/LangerSword/hermes-pilot",
+      "repo": "LangerSword/hermes-pilot",
+      "stars": 7,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 5596,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-11-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 27,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123265032553124275"
+      ],
+      "fetched_at": "2026-12-24T18:28:41.781014+00:00",
+      "path": "entries/coding-agent/langersword-hermes-pilot.md",
+      "summary": "Hermesから永続的なtmuxセッションを開き、画面をテキストで読み、文字やキーを送り、パターン待ちを行う。セッションはツール呼び出しをまたいで維持され、人が同じpaneに接続して引き継げる。READMEには24個のツールと、terminal backendを永続シェルに切り替える機能が記載されている。画面をピクセル"
+    },
+    {
       "name": "LangSmith Pi Extension",
       "genre": "coding-agent",
       "url": "https://github.com/langchain-ai/langsmith-pi-extension",
@@ -87173,6 +87867,28 @@
       "fetched_at": "2026-12-15T08:14:42.743132+00:00",
       "path": "models/coding-agent/qwen-qwen3-coder-next-gguf.md",
       "summary": "Qwenは、コーディングエージェントやローカル開発向けのオープンウェイトモデルとして説明しています。総パラメータ数は80B、活性化パラメータ数は3Bで、ツール呼び出しにも対応するとしています。これらの性能・用途の説明は配布者の記述です。"
+    },
+    {
+      "name": "Qwen3.5-4B-3D-Coder",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder",
+      "model": "ccore/Qwen3.5-4B-3D-Coder",
+      "license": "apache-2.0",
+      "downloads": 613685,
+      "likes": 1071,
+      "created": "2026-10-25",
+      "updated": "2026-11-06",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123268820039045453"
+      ],
+      "fetched_at": "2026-12-24T18:33:08Z",
+      "path": "models/coding-agent/ccore-qwen3.5-4b-3d-coder.md",
+      "summary": "Three.jsを使ったインタラクティブな3Dシーンを含むコード生成向けのモデル。公式モデルカードには、建築・庭園・ボクセル環境・家具などの生成例が掲載されている。画像入力を使ったシーン生成は、Q4_K_MまたはQ8_0のGGUFとQwen3.5-4Bのvision encoder/projectorを組み合わせる方法"
     },
     {
       "name": "Qwen3.8-27B-NariQ-GGUF",
@@ -90207,6 +90923,37 @@
       "summary": "公式READMEによると、generate-verify-refine方式の証明探索ハーネスをDockerイメージとして提供し、IMO-2026問題を実行して submission.csv を出力します。実行時に外部採点器は呼び出しません。"
     },
     {
+      "name": "No Cap",
+      "genre": "eval",
+      "url": "https://github.com/jedbrnth-eng/no-cap",
+      "repo": "jedbrnth-eng/no-cap",
+      "license": "Apache-2.0",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-11-05",
+      "updated": "2026-12-04",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 33,
+      "size_kb": 32516,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123265032553124275"
+      ],
+      "fetched_at": "2026-12-24T18:29:33.112411+00:00",
+      "path": "entries/eval/jedbrnth-eng-no-cap.md",
+      "summary": "Hermes Agentのプラグインとして、ツール結果をターンごとの台帳に記録し、最終返信の主張を照合して「NO CAP（結果が裏付け）」「CAP（結果と矛盾）」などの印を付ける。READMEでは、テスト集計、push参照、PR状態、HTTP状態などを記録対象として挙げている。strict modeでは、ファイルを編集"
+    },
+    {
       "name": "Adaptive Entropy-Sparing for Efficient Reasoning",
       "genre": "eval",
       "url": "https://github.com/MobiusDai/AES",
@@ -90440,6 +91187,24 @@
       "path": "articles/2026-12-17-author-auditing-vlm-written-novelty-labels-behind-an-agent-s-tool-reuse-measurement.md"
     },
     {
+      "name": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.39366",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークのデータ・コード・実行結果は論文ページで今後公開予定とされており、今回その配布物や独立再現は確認していない。17モデルでの傾向は論文著者の報告で、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136159785007398940"
+      ],
+      "fetched_at": "2026-12-24T18:30:29.387319+00:00",
+      "path": "articles/2026-12-23-author-benchmarking-tool-grounded-intent-classification-of-multimodal-agents-with-every.md"
+    },
+    {
       "name": "Chonk Nano vs Glimmer 1.5 vs Qwen4 35b",
       "genre": "eval",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yoyjqo/chonk_nano_vs_glimmer_15_vs_qwen4_35b_create/",
@@ -90548,6 +91313,22 @@
       "fetched_at": "2026-12-06T21:19:19.970522+00:00",
       "path": "entries/eval/lsdjesus-comfyui-quant-bench.md",
       "summary": "READMEによると、Anima、Z-Image、MOSS-Image、Krea 2、SDXL/Illustriousの各モデルファミリーについて、利用可能な量子化形式とbf16原版を読み込み、ウォームアップ後に1024×1024画像を1枚生成して時間、モデルのGPU搭載量、ステップごとの精度チェックを記録する。REA"
+    },
+    {
+      "name": "Demystifying evals for AI agents",
+      "genre": "eval",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "published": "2026-01-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:34:11.141682+00:00",
+      "path": "articles/2026-01-09-author-demystifying-evals-for-ai-agents.md"
     },
     {
       "name": "ELEPHANT: Measuring and understanding social sycophancy in LLMs",
@@ -90909,6 +91690,24 @@
       ],
       "fetched_at": "2026-12-23T12:19:36.266303+00:00",
       "path": "articles/2026-11-16-author-ratead-supporting-audio-description-quality-control-through-structured-review.md"
+    },
+    {
+      "name": "Razavi-Bench: Tracking AI Progress in Analog Circuit Reasoning",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2611.20935",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スコアやモデル評価は論文著者の報告。独立した再現・検証はこの確認では行っていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136162682432635253"
+      ],
+      "fetched_at": "2026-12-24T18:32:03.367896+00:00",
+      "path": "articles/2026-11-16-author-razavi-bench-tracking-ai-progress-in-analog-circuit-reasoning.md"
     },
     {
       "name": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations",
@@ -120518,6 +121317,24 @@
       "summary": "Claude CodeをModel Context Protocol（MCP）経由で外部ツール、データソース、データベース、APIへ接続するための公式リファレンス。"
     },
     {
+      "name": "Code execution with MCP: Building more efficient agents",
+      "genre": "mcp-server",
+      "url": "https://www.anthropic.com/research/code-execution-with-mcp",
+      "published": "2025-11-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "トークン削減率（150,000から2,000、98.7%）などの数値は記事中の例・著者の説明であり、独立実測としては確認していない。PIIのトークナイズ例を含むが、実装上の保証や安全性を別途検証したものではない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:27:19.367636+00:00",
+      "path": "articles/2025-11-04-author-code-execution-with-mcp-building-more-efficient-agents.md"
+    },
+    {
       "name": "Content MCP",
       "genre": "mcp-server",
       "url": "https://github.com/wolffe/content-mcp",
@@ -139366,6 +140183,37 @@
       "summary": "公式READMEによると、TanStack Tableはマークアップ、スタイル、動作を利用側で制御できるヘッドレスのテーブルライブラリ。React、Vue、Angular、Svelteなどのフレームワーク向けバインディングを掲げ、ソート、フィルタリング、グループ化、集計、行選択に対応すると説明している。"
     },
     {
+      "name": "Spleeter",
+      "genre": "other",
+      "url": "https://github.com/deezer/spleeter",
+      "repo": "deezer/spleeter",
+      "license": "MIT",
+      "language": "Python",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには、事前学習済みモデルのライセンス条件が明記されていません。コードのMITライセンスとモデルの利用条件は区別してください。Apple M1ではTensorFlow互換性に関する既知の問題が記載されています。",
+      "stars": 28583,
+      "forks": 3043,
+      "open_issues": 284,
+      "size_kb": 9633,
+      "created": "2019-09-26",
+      "updated": "2026-10-28",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135795452389802279"
+      ],
+      "fetched_at": "2026-12-24T18:28:35.070593+00:00",
+      "path": "entries/other/deezer-spleeter.md",
+      "summary": "音声をボーカルと伴奏の2ステム、ボーカル・ドラム・ベース・その他の4ステム、またはボーカル・ドラム・ベース・ピアノ・その他の5ステムに分離できます。CLIまたはPythonライブラリとして利用できます。"
+    },
+    {
       "name": "Taichi Lang",
       "genre": "other",
       "url": "https://github.com/taichi-dev/taichi",
@@ -144462,6 +145310,37 @@
       "summary": "ドローンや無人車両向けの自動操縦スタック。マルチコプター、固定翼、VTOL、ローバーなどをサポートし、MAVLinkおよびDDS / ROS 2連携、SITLシミュレーション、ハードウェア・イン・ザ・ループ試験、飛行ログ解析のツールを備えるとREADMEに記載されています。"
     },
     {
+      "name": "LLM",
+      "genre": "other",
+      "url": "https://github.com/simonw/llm",
+      "repo": "simonw/llm",
+      "license": "Apache-2.0",
+      "stars": 12988,
+      "language": "Python",
+      "created": "2023-04-01",
+      "updated": "2026-12-14",
+      "forks": 1216,
+      "open_issues": 968,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 82,
+      "size_kb": 3031,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の抜粋は複数の「second brain」リポジトリを紹介していますが、対象として指定されたsimonw/llmとの関係は抜粋から確認できません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133838427204514025"
+      ],
+      "fetched_at": "2026-12-24T18:32:13.461242+00:00",
+      "path": "entries/other/simonw-llm.md",
+      "summary": "CLIツールおよびPythonライブラリとして、リモートAPI経由またはローカルで実行する多数の大規模言語モデルを利用できます。プロンプト実行、プロンプトと応答のSQLite保存、埋め込み生成、テキストや画像からの構造化データ抽出、モデルへのツール実行権限付与がREADMEに記載されています。"
+    },
+    {
       "name": "Gymnasium",
       "genre": "other",
       "url": "https://github.com/Farama-Foundation/Gymnasium",
@@ -145266,6 +146145,35 @@
       "fetched_at": "2026-11-22T16:38:17.506624+00:00",
       "path": "entries/other/getagentseal-codeburn.md",
       "summary": "ローカルのセッションファイルからトークンやモデル呼び出しを読み取り、支出をツール・モデル・プロジェクト・タスク別に表示する。デスクトップ、ターミナル、ブラウザーでの表示に加え、期間比較、セッションやターン単位の内訳、プルリクエストに紐づく支出表示を案内している。codeburn optimize はセッションと設定を確"
+    },
+    {
+      "name": "Datasette",
+      "genre": "other",
+      "url": "https://github.com/simonw/datasette",
+      "repo": "simonw/datasette",
+      "license": "Apache-2.0",
+      "stars": 11853,
+      "language": "Python",
+      "created": "2017-10-23",
+      "updated": "2026-12-24",
+      "forks": 1051,
+      "open_issues": 717,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 16928,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133838427204514025"
+      ],
+      "fetched_at": "2026-12-24T18:32:56.386017+00:00",
+      "path": "entries/other/simonw-datasette.md",
+      "summary": "データを対話的に探索できるウェブサイトとAPIとして公開する。READMEではSQLiteデータベースを指定してローカルで閲覧する方法、およびHerokuやGoogle Cloud Runへ公開する方法を案内している。"
     },
     {
       "name": "Betaflight",
@@ -159177,6 +160085,37 @@
       "summary": "Terrariaのマップを編集する単体型のオープンソースエディターです。公式READMEは、ペイントに近い操作感でマップを編集できると説明しています。"
     },
     {
+      "name": "Magenta RealTime",
+      "genre": "other",
+      "url": "https://github.com/magenta/magenta-realtime",
+      "repo": "magenta/magenta-realtime",
+      "license": "Apache-2.0",
+      "stars": 2284,
+      "language": "Python",
+      "created": "2025-06-12",
+      "updated": "2026-12-18",
+      "forks": 263,
+      "open_issues": 51,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 17856,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル重みはコードと別ライセンス（CC BY 4.0）で、利用条件の詳細はREADMEが案内する各モデルカードで確認が必要。README記載のリアルタイム対応機種・性能は独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135795452389802279"
+      ],
+      "fetched_at": "2026-12-24T18:25:21.269489+00:00",
+      "path": "entries/other/magenta-magenta-realtime.md",
+      "summary": "MRT2はテキスト、音声プロンプト、MIDIで制御する音楽生成、MRT3は入力トラックに伴奏を生成する音声間モデル。Python推論ライブラリ（JAX / MLX）、Apple Silicon向けC++推論エンジン、サンプルアプリを提供する。DAWプラグインやアプリへの組み込みにも利用できる。"
+    },
+    {
       "name": "Vital",
       "genre": "other",
       "url": "https://github.com/mtytel/vital",
@@ -162978,6 +163917,37 @@
       "fetched_at": "2026-12-21T03:15:18.528433+00:00",
       "path": "entries/other/improbable-ai-walk-these-ways.md",
       "summary": "READMEによると、Go1向けにPPO、Isaac Gym、ドメインランダム化、Multiplicity of Behavior（MoB）を使った強化学習ポリシーを学習でき、学習済みMoBポリシーをシミュレーションで評価し、unitree_legged_sdkを使ってGo1へ展開できます。これはREADMEに記載され"
+    },
+    {
+      "name": "Simon Willison’s Today I Learned (TIL)",
+      "genre": "other",
+      "url": "https://github.com/simonw/til",
+      "repo": "simonw/til",
+      "license": "Apache-2.0",
+      "stars": 1479,
+      "language": "HTML",
+      "created": "2020-04-19",
+      "updated": "2026-10-06",
+      "forks": 121,
+      "open_issues": 35,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 4796,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認したのは添付READMEのみ。個々の記事の手順、依存関係、実行条件は確認していないため、READMEにある一覧以上の機能や再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133838427204514025"
+      ],
+      "fetched_at": "2026-12-24T18:30:24.789040+00:00",
+      "path": "entries/other/simonw-til.md",
+      "summary": "READMEによると、技術的な小ネタや手順を集めたTILリポジトリで、583件の項目が掲載されています。GitHub ActionsやPythonなどのカテゴリがREADMEの一覧にあります。"
     },
     {
       "name": "PEAR",
@@ -186786,6 +187756,37 @@
       "summary": "AI生成UIの『それっぽさ』を名指しで禁止する。Floor は16条で無効化不可：紫→青グラデ、transition: all、ローマン見出し中のイタリック1語、eyebrow（見出し上の小ラベル）、字間を開けた大文字ラベル、絵文字アイコン、カード内カード、100vw、捏造したメトリクス/ testimonial / "
     },
     {
+      "name": "Fabric",
+      "genre": "prompt-design",
+      "url": "https://github.com/danielmiessler/Fabric",
+      "repo": "danielmiessler/Fabric",
+      "license": "MIT",
+      "stars": 45016,
+      "language": "Go",
+      "created": "2024-01-03",
+      "updated": "2026-12-24",
+      "forks": 4440,
+      "open_issues": 29,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 175930,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "依存関係、実行条件、具体的な導入・実行コマンドは、提供されたREADME本文に該当記載がなく未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133838427204514025"
+      ],
+      "fetched_at": "2026-12-24T18:30:38.699554+00:00",
+      "path": "entries/prompt-design/danielmiessler-fabric.md",
+      "summary": "タスク別に整理されたプロンプトを作成・収集・管理し、普段使うツールやFabricのCLIから利用できます。READMEはFabricを、AIを使って人間の能力を拡張するフレームワークと説明しています。"
+    },
+    {
       "name": "Anthropic's Prompt Engineering Interactive Tutorial",
       "genre": "prompt-design",
       "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
@@ -193373,6 +194374,22 @@
       ],
       "fetched_at": "2026-12-23T12:18:34.394431+00:00",
       "path": "articles/2026-12-22-author-gubrag-graph-unified-bridge-for-retrieval-augmented-generation-in-process-indust.md"
+    },
+    {
+      "name": "Introducing Contextual Retrieval",
+      "genre": "rag",
+      "url": "https://www.anthropic.com/research/contextual-retrieval",
+      "published": "2024-09-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133885142175261009"
+      ],
+      "fetched_at": "2026-12-24T18:27:22+00:00",
+      "path": "articles/2024-09-19-author-introducing-contextual-retrieval.md"
     },
     {
       "name": "LSLM-1",
@@ -206750,6 +207767,37 @@
       "fetched_at": "2026-12-12T09:54:14.682585+00:00",
       "path": "entries/video-gen/inclusionai-duo.md",
       "summary": "Duo v1は、音声・映像の会話を扱う研究者向けプレビュー版。READMEによると、オフラインパイプラインではユーザーの録画映像とASRテキストをIntentに入力し、その状態をRealizationに渡して応答メディアを生成する。READMEは、リアルタイムのオンライン配信には別途vLLM-OmniまたはSGLang"
+    },
+    {
+      "name": "OpenReels",
+      "genre": "video-gen",
+      "url": "https://github.com/tsensei/OpenReels",
+      "repo": "tsensei/OpenReels",
+      "license": "MIT",
+      "stars": 276,
+      "language": "TypeScript",
+      "created": "2026-03-28",
+      "updated": "2026-04-10",
+      "forks": 61,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 65635,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2135795452389802279"
+      ],
+      "fetched_at": "2026-12-24T18:26:13.526322+00:00",
+      "path": "entries/video-gen/tsensei-openreels.md",
+      "summary": "トピックを入力し、調査、台本、音声、映像、音楽、字幕、編集を経て縦型MP4を生成するAIパイプライン。READMEではWeb UI、REST API、Docker、CLIを案内し、LLM・検索・TTS・画像・動画・音楽・ストック素材の各プロバイダーを選択できると説明している。"
     },
     {
       "repo": "chanon/comfyui-obvpm-timeline",
