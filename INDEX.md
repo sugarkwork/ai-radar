@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 7651 件 — リポジトリ 5128, リンク集 218, モデル 511, 記事 1777, プロンプト 17 / ⚑ 要確認 6564 件
+収録 7659 件 — リポジトリ 5136, リンク集 218, モデル 511, 記事 1777, プロンプト 17 / ⚑ 要確認 6572 件
 
-## リポジトリ（5128）
+## リポジトリ（5136）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1563）
+### その他（1566）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1340,6 +1340,7 @@
 | [Pixel Art Water VFX Demo](entries/other/winkidney-pixel-art-water-vfx-demo.md) | 105 | 26 | 月次 | 2 | 2026-12-06 | 2026-12-18 | 2026-12-24 | MIT |
 | [pixi-ease](entries/other/davidfig-pixi-ease.md) | 105 | 11 | 週次 | 6 | 2026-11-06 | 2026-11-18 | 2026-12-24 | MIT |
 | [SPL Open Data](entries/other/sport-performance-lab-spl-open-data.md) ⚑ | 100 | 30 | 月次 | 1 | 2026-11-10 | 2026-11-30 | 2026-12-24 | unknown |
+| [Muse Gadget Everywhere](entries/other/hypery11-muse-gadget-everywhere.md) ⚑ | 99 | 24 | 毎日 | 100+ | 2026-12-23 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [RattleCraft](entries/other/codejunkie99-rattlecraft.md) ⚑ | 99 | 11 | 毎日 | 100+ | 2026-12-22 | 2026-12-23 | 2026-12-24 | unknown |
 | [LivLiv Stage](entries/other/livliv-dev-stage.md) ⚑ | 97 | 14 | 毎日 | 100+ | 2026-12-18 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
 | [ModelAudit](entries/other/promptfoo-modelaudit.md) ⚑ | 97 | 23 | 毎日 | 100+ | 2026-11-28 | 2026-11-28 | 2026-12-24 | MIT |
@@ -1382,6 +1383,7 @@
 | [Zephyr for Hermes Desktop](entries/other/peteryhs-zephyr.md) ⚑ | 66 | 4 | 週次 | 11 | 2026-12-15 | 2026-12-22 | 2026-12-24 | MIT |
 | [Borealis](entries/other/adolanium-hermes-borealis.md) | 64 | 8 | 週次 | 7 | 2026-12-08 | 2026-12-23 | 2026-12-24 | MIT |
 | [IDPFold2](entries/other/junjie-zhu-idpfold2.md) ⚑ | 63 | 6 | 月次 | 1 | 2026-12-18 | 2026-12-21 | 2026-12-24 | MIT |
+| [Muse Pocket](entries/other/viticci-muse-pocket.md) ⚑ | 63 | 11 | 月次 | 0 | 2026-10-02 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [Noxe Pixel Engine](entries/other/danieljan-design-noxe-pixel-engine.md) ⚑ | 63 | 9 | 週次 | 8 | 2026-11-08 | 2026-11-22 | 2026-12-24 | MIT |
 | [BofAI x402](entries/other/bofai-x402.md) ⚑ | 62 | 17 | 毎日 | 21 | 2026-12-02 | 2026-12-23 | 2026-12-24 | MIT |
 | [skia-pathops](entries/other/fonttools-skia-pathops.md) ⚑ | 62 | 17 | 停滞 | 0 | 2026-02-16 | 2026-11-29 | 2026-12-24 | BSD-3-Clause |
@@ -1461,6 +1463,7 @@
 | [Agent Bounties](entries/other/daydreamsai-agent-bounties.md) ⚑ | 20 | 80 | 停滞 | 0 | 2025-10-30 | 2026-12-22 | 2026-12-24 | unknown |
 | [SoPDF](entries/other/somarkai-sopdf.md) ⚑ | 20 | 3 | 停滞 | 0 | 2026-04-14 | 2026-11-19 | 2026-12-24 | unknown |
 | [Metrix.Bar Dashboards](entries/other/baranwang-metrix-bar.md) ⚑ | 19 | 0 | 週次 | 7 | 2026-11-13 | 2026-11-26 | 2026-12-24 | unknown |
+| [Muse Local Gateway](entries/other/toddoward-muse-local-gateway.md) ⚑ | 19 | 3 | 月次 | 0 | 2026-10-12 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [NOIRADIX Studio](entries/other/dotlinux26-noiradix-studio.md) ⚑ | 19 | 7 | 月次 | 0 | 2026-11-16 | 2026-12-23 | 2026-12-24 | unknown |
 | [PhoneCam](entries/other/arpit081-phonecam.md) ⚑ | 19 | 2 | 週次 | 4 | 2026-12-23 | 2026-12-24 | 2026-12-24 | unknown |
 | [Open City Streets](entries/other/rami-maalouf-open-city-streets.md) ⚑ | 18 | 2 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-24 | MIT |
@@ -1576,7 +1579,7 @@
 | [meow](entries/other/sachinyadavaug20-meow.md) ⚑ | 0 | 0 | 毎日 | 92 | 2026-12-19 | 2026-12-20 | 2026-12-24 | MIT |
 | [no-claude-middleware](entries/other/learnmore-smart-no-claude-middleware.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-24 | unknown |
 
-### コーディングエージェント（737）
+### コーディングエージェント（738）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2231,6 +2234,7 @@
 | [@getpipher/vision](entries/coding-agent/getpipher-vision.md) ⚑ | 17 | 13 | 停滞 | 0 | 2026-09-02 | 2026-12-21 | 2026-12-24 | MIT |
 | [Agent Skills](entries/coding-agent/alwaysmavs-agent-skills.md) ⚑ | 17 | 2 | 停滞 | 0 | 2026-07-13 | 2026-11-22 | 2026-12-24 | MIT |
 | [Codesk](entries/coding-agent/latent-spaces-codesk.md) ⚑ | 17 | 2 | 週次 | 8 | 2026-11-20 | 2026-12-05 | 2026-12-24 | MIT |
+| [animation-skills](entries/coding-agent/hmzbo-animation-skills.md) ⚑ | 17 | 4 | 月次 | 0 | 2026-10-08 | 2026-12-24 | 2026-12-24 | MIT |
 | [BeeCode](entries/coding-agent/egorvasile-beecode.md) ⚑ | 16 | 1 | 週次 | 6 | 2026-11-24 | 2026-12-01 | 2026-12-24 | GPL-3.0 |
 | [Muse-Engram](entries/coding-agent/lna-lab-muse-engram.md) ⚑ | 16 | 2 | 週次 | 7 | 2026-12-22 | 2026-12-23 | 2026-12-24 | MIT |
 | [Video GIF Studio](entries/coding-agent/miles990-video-gif-studio.md) | 16 | 0 | 週次 | 12 | 2026-12-05 | 2026-12-23 | 2026-12-24 | MIT |
@@ -2318,7 +2322,7 @@
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-24 | MIT |
 | [vibe-hardware-skills](entries/coding-agent/aalobai1-vibe-hardware-skills.md) | 0 | 0 | 月次 | 3 | 2026-12-23 | 2026-12-24 | 2026-12-24 | MIT |
 
-### 3D・モーション（538）
+### 3D・モーション（539）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2817,6 +2821,7 @@
 | [PolyWeaver](entries/3d-motion/sakib2263-polyweaver.md) ⚑ | 10 | 0 | 週次 | 8 | 2026-12-16 | 2026-12-23 | 2026-12-24 | unknown |
 | [VRM InstantHMR](entries/3d-motion/camenduru-vrminstanthmr.md) ⚑ | 10 | 1 | 月次 | 0 | 2026-11-14 | 2026-12-18 | 2026-12-24 | unknown |
 | [ComfyUI MeshAxiom Base](entries/3d-motion/kolyan1414-comfyui-meshaxiom-base.md) ⚑ | 9 | 1 | 月次 | 1 | 2026-12-19 | 2026-12-22 | 2026-12-24 | unknown |
+| [DepthLive3D](entries/3d-motion/wake-82-depthlive3d.md) ⚑ | 9 | 0 | 毎日 | 37 | 2026-12-23 | 2026-12-24 | 2026-12-24 | MIT |
 | [HY Motion Studio](entries/3d-motion/wa-ys-hy-motion-pipeline.md) ⚑ | 9 | 1 | 停滞 | 0 | 2026-09-23 | 2026-12-24 | 2026-12-24 | GPL-3.0 |
 | [KokoroNui](entries/3d-motion/tingwei628-kokoronui.md) ⚑ | 9 | 0 | 週次 | 19 | 2026-12-20 | 2026-12-23 | 2026-12-24 | MIT |
 | [pixel-diorama](entries/3d-motion/zyl857857-pixel-diorama.md) ⚑ | 9 | 1 | 月次 | 0 | 2026-11-22 | 2026-12-24 | 2026-12-24 | unknown |
@@ -2861,7 +2866,7 @@
 | [VRM Motion Engine](entries/3d-motion/takago-vrm-motion-engine.md) ⚑ | 0 | 0 | 毎日 | 44 | 2026-12-20 | 2026-12-23 | 2026-12-24 | MIT |
 | [realtime-3d-reconstruction](entries/3d-motion/amitkuma-1234-realtime-3d-reconstruction.md) ⚑ | 0 | 0 | 月次 | 3 | 2026-12-17 | 2026-12-23 | 2026-12-24 | MIT |
 
-### エージェント基盤・スキル集（506）
+### エージェント基盤・スキル集（508）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3340,9 +3345,11 @@
 | [Muse Local Agent](entries/agent-framework/haoyu8717-ship-it-muse-local-agent.md) | 19 | 2 | 月次 | 0 | 2026-11-19 | 2026-12-23 | 2026-12-24 | MIT |
 | [CPM-o Desktop](entries/agent-framework/openbmb-cpm-o-desktop.md) ⚑ | 18 | 0 | 毎日 | 25 | 2026-12-24 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [Paper Demo Agent](entries/agent-framework/wshuai190-paperdemoagent.md) ⚑ | 18 | 1 | 停滞 | 0 | 2026-03-21 | 2026-12-07 | 2026-12-24 | MIT |
+| [burner](entries/agent-framework/useburner-burner.md) ⚑ | 18 | 2 | 月次 | 0 | 2026-10-09 | 2026-12-24 | 2026-12-24 | MIT |
 | [Angelo](entries/agent-framework/call-me-sensei-app-angelo.md) ⚑ | 16 | 3 | 週次 | 9 | 2026-11-25 | 2026-11-25 | 2026-12-24 | GPL-3.0 |
 | [CyberHand](entries/agent-framework/moyeranqianzhi-cyberhand.md) ⚑ | 15 | 2 | 毎日 | 100+ | 2026-12-19 | 2026-12-21 | 2026-12-24 | MIT |
 | [Stoa](entries/agent-framework/jarrett-del-hermes-stoa.md) ⚑ | 15 | 1 | 毎日 | 70 | 2026-12-17 | 2026-12-17 | 2026-12-24 | MIT |
+| [Telegram & WeChat Muse Bridge](entries/agent-framework/z1010223zero-pixel-telegram-muse-bridge.md) ⚑ | 15 | 1 | 毎日 | 100+ | 2026-12-23 | 2026-12-24 | 2026-12-24 | MIT |
 | [Open Voice Harness (OVH)](entries/agent-framework/oborchers-open-voice-harness.md) ⚑ | 14 | 0 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-24 | MIT |
 | [OpenClaw Extension](entries/agent-framework/bofai-openclaw-extension.md) ⚑ | 14 | 4 | 停滞 | 0 | 2026-10-22 | 2026-11-23 | 2026-12-24 | unknown |
 | [web-api-skills](entries/agent-framework/oxylabs-web-api-skills.md) | 14 | 1 | 毎日 | 22 | 2026-11-23 | 2026-11-23 | 2026-12-24 | MIT |
@@ -4202,7 +4209,7 @@
 | [Trimtab](entries/finance-quant/dino1x-trimtab.md) ⚑ | 0 | 1 | 月次 | 0 | 2026-11-14 | 2026-12-21 | 2026-12-24 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-24 | MIT |
 
-### MCPサーバー（200）
+### MCPサーバー（201）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4304,6 +4311,7 @@
 | [TouchDesigner MCP](entries/mcp-server/8beeeaaat-touchdesigner-mcp.md) ⚑ | 642 | 63 | 週次 | 6 | 2026-11-28 | 2026-11-28 | 2026-12-24 | MIT |
 | [Graphicle（コードグラフと記憶を1つのMCPサーバでエージェントに渡すRust製ツール）](entries/mcp-server/graphicle-ai-graphicle.md) | 624 | 46 | 毎日 | 100+ | 2026-11-21 | 2026-11-23 | 2026-12-24 | Apache-2.0 |
 | [MCP SuperAssistant G](entries/mcp-server/andrewngcanton-gif-mcp-superassistant-g.md) ⚑ | 563 | 61 | 毎日 | 75 | 2026-12-07 | 2026-12-07 | 2026-12-24 | GPL-3.0 |
+| [trip-deals](entries/mcp-server/trip-com-group-trip-deals-plugin.md) ⚑ | 552 | 23 | 毎日 | 27 | 2026-12-23 | 2026-12-24 | 2026-12-24 | Apache-2.0 |
 | [Godot MCP - Full Control](entries/mcp-server/tugcantopaloglu-godot-mcp.md) ⚑ | 545 | 78 | 月次 | 3 | 2026-11-28 | 2026-11-30 | 2026-12-24 | MIT |
 | [IFClite](entries/mcp-server/ltplus-ag-ifc-lite.md) ⚑ | 541 | 142 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-24 | MPL-2.0 |
 | [freee-mcp](entries/mcp-server/freee-freee-mcp.md) ⚑ | 533 | 58 | 毎日 | 100+ | 2026-12-18 | 2026-12-21 | 2026-12-24 | Apache-2.0 |
@@ -9100,6 +9108,7 @@
 - [PolyWeaver](entries/3d-motion/sakib2263-polyweaver.md) — unverified / unverified：生成品質、接地精度、トークン削減率などの実用性・再現性は未確認。Unity 6による認証は任意。ライセンスはREADMEによると個人・非商用利用向けで、商用利用および改変版・派生版は禁止。 GitHub APIでライセンスを確認できていません。
 - [VRM InstantHMR](entries/3d-motion/camenduru-vrminstanthmr.md) — unverified / ライセンスは取得済みリポジトリ情報でunknown。利用条件は確認できない。READMEに記載された手順・機能の実機での動作や再現性は未確認。 GitHub APIでライセンスを確認できていません。
 - [ComfyUI MeshAxiom Base](entries/3d-motion/kolyan1414-comfyui-meshaxiom-base.md) — unverified / README記載の機能・設定・VRAM目安は配布者の説明です。実機での動作や再現性は未確認です。添付READMEはVRAM表の途中で途切れており、後続の記載は確認できていません。ライセンスはGitHub API上で不明です。 GitHub APIでライセンスを確認できていません。
+- [DepthLive3D](entries/3d-motion/wake-82-depthlive3d.md) — unverified / READMEに記載された機能・速度や画質に関する説明は作者の記述であり、独立した実機検証結果ではありません。
 - [HY Motion Studio](entries/3d-motion/wa-ys-hy-motion-pipeline.md) — unverified / READMEによると、HY-Motion 1.0のライセンスはEU・英国・韓国を対象地域から除外し、GVHMRおよびSMPL-Xは非商用・研究利用のみです。モデルごとの原ライセンス確認が必要です。
 - [KokoroNui](entries/3d-motion/tingwei628-kokoronui.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [pixel-diorama](entries/3d-motion/zyl857857-pixel-diorama.md) — unverified / READMEに記載された手順・機能は独立に動作確認していない。リポジトリのライセンスは不明。 GitHub APIでライセンスを確認できていません。
@@ -9610,9 +9619,11 @@
 - [DeepUnity](entries/agent-framework/smtmradu-deepunity.md) — unverified / READMEにある機能・性能の記述は独立に検証していないため、実用性と再現性は未確認。特にRTFや初回音声生成時間などの性能値は、記載された条件の範囲での作者側の主張。
 - [CPM-o Desktop](entries/agent-framework/openbmb-cpm-o-desktop.md) — unverified / 投稿にある「42.4 GiBから7.58 GiB」「P95 2.28秒から0.88秒」などの数値、およびAPI提供状況は、このリポジトリのREADMEでは確認できない。リポジトリはMiniCPM-o 5.5向けデスクトップエージェント基盤として説明されており、投稿のモデル性能・APIに関する主張の裏付けとは区別する。
 - [Paper Demo Agent](entries/agent-framework/wshuai190-paperdemoagent.md) — unverified / READMEの機能・品質に関する説明は作者の記述であり、独立した動作・実用性の確認はない。API利用料金、利用上限、アカウントやカードの要件はREADMEから確認できない。
+- [burner](entries/agent-framework/useburner-burner.md) — unverified / プライバシー、アクセス制御、購入・送信・投稿の確認動作はREADMEの説明であり、独立した検証は未確認。
 - [Angelo](entries/agent-framework/call-me-sensei-app-angelo.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [CyberHand](entries/agent-framework/moyeranqianzhi-cyberhand.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [Stoa](entries/agent-framework/jarrett-del-hermes-stoa.md) — unverified / READMEに記載された機能・効果の実用性と再現性は未確認。READMEに対応言語の記載がないため、日本語対応は不明。
+- [Telegram & WeChat Muse Bridge](entries/agent-framework/z1010223zero-pixel-telegram-muse-bridge.md) — unverified / 一次資料で未確認: 依存関係。
 - [Open Voice Harness (OVH)](entries/agent-framework/oborchers-open-voice-harness.md) — unverified / READMEはEarly alphaと明記し、設定・API・保存データの変更や不具合の可能性を案内しています。投稿ではWindows対応をうたっていますが、READMEの対応OS表示はmacOSとLinuxです。Windows対応はこの資料から確認できません。READMEによれば音声通話や委任作業で料金が発生する場合があります。
 - [OpenClaw Extension](entries/agent-framework/bofai-openclaw-extension.md) — low-quality, unverified / READMEの「Use at your own risk」で、実験段階、厳密なテスト未実施、保証なしと説明されている。 インストーラーは通常モードでもAgentWalletの初期化やMCP・スキル設定を行い、クリーンモードは既存のAgentWalletデータ、MCP設定、導入済みスキルを削除するとREADMEに記載。bnbchain-mcpはPRIVATE_KEYを必要とし、AgentWallet非対応。秘密鍵をAIエージェントに扱わせる危険性と資産損失の可能性がREADMEで明記されている。ライセンスはGitHub API上でunknown。 GitHub APIでライセンスを確認できていません。
 - [LLM-NPC-Agents](entries/agent-framework/lschiweck-llm-npc-agents.md) — unverified / READMEは「Early Release」「under active development」と記載する一方、取得済みリポジトリ指標では2026-09-25から12-24までのコミットが0件。READMEの開発状況表記が現在も当てはまるかは未確認。READMEに示された研究評価・効果も独立に検証していない。
@@ -11446,6 +11457,7 @@
 - [@getpipher/vision](entries/coding-agent/getpipher-vision.md) — unverified / unverified。実用・再現性は未確認。機能と効果はREADMEの説明に基づく。画像の外部送信先は設定したモデル提供元に依存する。
 - [Agent Skills](entries/coding-agent/alwaysmavs-agent-skills.md) — unverified / 動画字幕スキルの言語対応範囲や日本語対応の詳細は、提示されたルートREADMEだけでは確認できない。
 - [Codesk](entries/coding-agent/latent-spaces-codesk.md) — unverified / READMEではmacOSでテスト済み、WindowsとLinuxはエンドツーエンド未検証とされている。ウィンドウはローカルコードとしてコマンド実行を含むマシンへのフルアクセスを持つため、信頼できるものだけを導入するようREADMEが案内している。
+- [animation-skills](entries/coding-agent/hmzbo-animation-skills.md) — unverified / READMEではsource-availableのRemotionにRemotion License、proprietary-freeのGSAPにGSAP Standard License（競業避止条項あり）が適用されると説明している。各スキルのライセンス条件を確認して利用すること。READMEの記述だけでは各スキルの実用性や再現性は確認できない。
 - [BeeCode](entries/coding-agent/egorvasile-beecode.md) — unverified / 対応する自然言語はREADMEで確認できず不明。利用可能なモデルや料金はプロバイダーによって異なる。
 - [Muse-Engram](entries/coding-agent/lna-lab-muse-engram.md) — unverified / 投稿者は自作ベンチのスコア向上を報告していますが、独立した実測としては確認していません。README記載の小規模な合成テストでも、広範な推論改善は未確認とされています。
 - [character-modeling-skill](entries/coding-agent/gf007-character-modeling-skill.md) — unverified / READMEではキャラクターモデル、元のBlender工程、完全なテクスチャ一式はリポジトリに含まれないと記載。デモや返修測定値は配布者の説明であり、独立検証はしていない。ライセンスはGitHub API上で不明。 GitHub APIでライセンスを確認できていません。
@@ -12445,6 +12457,7 @@
 - [Cloud Run MCP server](entries/mcp-server/googlecloudplatform-cloud-run-mcp.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [TouchDesigner MCP](entries/mcp-server/8beeeaaat-touchdesigner-mcp.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [MCP SuperAssistant G](entries/mcp-server/andrewngcanton-gif-mcp-superassistant-g.md) — unverified / README上で説明されている機能・効果は作者の記述であり、独立した実機検証は確認していない。WebCodex利用時はWebCodex DesktopまたはサービスとRunnerの起動、ログイン、対象プロジェクトの追加が前提とREADMEに記載。
+- [trip-deals](entries/mcp-server/trip-com-group-trip-deals-plugin.md) — unverified / READMEは検索機能が一時停止中で、記載のインストール・利用手順は参考用と明記している。検索サービスの再開時期は不明。
 - [Godot MCP - Full Control](entries/mcp-server/tugcantopaloglu-godot-mcp.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [IFClite](entries/mcp-server/ltplus-ag-ifc-lite.md) — unverified / 一次資料で未確認: 依存関係。
 - [freee-mcp](entries/mcp-server/freee-freee-mcp.md) — unverified / 元投稿が案内する解説先（t.co/IC5h7tvS65）は未確認です。以下の手順は公式READMEの記載に基づき、実用性・再現性は独立に確認していません。
@@ -14157,6 +14170,7 @@
 - [myradio](entries/other/monoradio102-myradio.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [OHRRPGCE (Official Hamster Republic RPG Construction Engine)](entries/other/ohrrpgce-ohrrpgce.md) — unverified / 投稿文の「Web・Androidビルド」「クロスプラットフォーム」の説明はREADMEで確認できる一方、実機での動作や投稿記載の試験状況は独立確認していない。READMEのWeb記述はEmscriptenとEmscripten対応FreeBASICのforkを要求する。 GitHub APIでライセンスを確認できていません。
 - [SPL Open Data](entries/other/sport-performance-lab-spl-open-data.md) — unverified / READMEはライセンスをCC BY-NC-SA 4.0と記載する一方、取得済みGitHub API情報ではlicenseがunknown。適用条件はLICENSEで確認が必要。 GitHub APIでライセンスを確認できていません。
+- [Muse Gadget Everywhere](entries/other/hypery11-muse-gadget-everywhere.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [RattleCraft](entries/other/codejunkie99-rattlecraft.md) — unverified / READMEによると実ペン・実プリンターでの検証は未実施。Windowsの直接印刷は非対応。一部機能は部分実装。READMEはApache-2.0と記載するが、取得済みGitHubメタデータのライセンスはunknown。 GitHub APIでライセンスを確認できていません。
 - [LivLiv Stage](entries/other/livliv-dev-stage.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [ModelAudit](entries/other/promptfoo-modelaudit.md) — unverified / スキャン結果やエラーには元の認証情報が含まれることがあり、JSONやSARIFなどの出力にも残る場合がある。既存の出力ファイルを再利用する場合は閲覧権限を確認する。
@@ -14194,6 +14208,7 @@
 - [GA-SDK-GODOT](entries/other/gameanalytics-ga-sdk-godot.md) — unverified / READMEによるとデスクトップでは広告イベントが破棄され、外部ユーザーIDはinit前のみ設定可能。投稿にある失敗回数などの個別指標の集計仕様は添付READMEでは確認できない。
 - [Zephyr for Hermes Desktop](entries/other/peteryhs-zephyr.md) — unverified / READMEではHermes Desktopの厳密な対応バージョンとOS要件は確認できない。WebGL非対応時は描画効果が制限される。
 - [IDPFold2](entries/other/junjie-zhu-idpfold2.md) — unverified / 一次資料で未確認: 技術背景。
+- [Muse Pocket](entries/other/viticci-muse-pocket.md) — unverified / READMEによると、物理機で確認されたのはSSD1677搭載リーダーで、UC8179・UC8279のパネルドライバーは実機未確認。画面のテキストはASCIIフォントで、アクセント付き文字や絵文字は「?」になる。
 - [Noxe Pixel Engine](entries/other/danieljan-design-noxe-pixel-engine.md) — unverified / 記載された機能・条件はREADME上の説明。実機での動作や書き出し品質は独立確認していない。READMEの末尾が途中で切れているため、そこで説明が続く内容は確認対象外。
 - [BofAI x402](entries/other/bofai-x402.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [skia-pathops](entries/other/fonttools-skia-pathops.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
@@ -14263,6 +14278,7 @@
 - [Agent Bounties](entries/other/daydreamsai-agent-bounties.md) — unverified / READMEは報酬を1件1,000ドルと説明している。実際の支払い実績と各案件の現在の募集状況は添付資料では確認できない。ライセンスは不明。 GitHub APIでライセンスを確認できていません。
 - [SoPDF](entries/other/somarkai-sopdf.md) — unverified / README記載の性能値と精度比較は配布者による報告で、独立した実測ではない。GitHub APIでライセンスはunknownと確認した一方、READMEはApache 2.0と記載しているため、ライセンスファイルの内容は未確認。 GitHub APIでライセンスを確認できていません。
 - [Metrix.Bar Dashboards](entries/other/baranwang-metrix-bar.md) — unverified / READMEの記載に基づく説明で、各ダッシュボードの実機動作や外部サービス接続は独立確認していない。 GitHub APIでライセンスを確認できていません。
+- [Muse Local Gateway](entries/other/toddoward-muse-local-gateway.md) — unverified / READMEはWindows 11 + Docker Desktopで15項目のスモークチェック済み、LinuxはCIで確認と記載。これらは作者の報告であり、独立実測ではない。macOSのファイル・シェル対応とLinuxの対応はREADMEに記載があるが、個別環境での動作は未確認。
 - [NOIRADIX Studio](entries/other/dotlinux26-noiradix-studio.md) — unverified / 投稿はプロンプトツールがPIX2の全コンテキストを含められると述べていますが、READMEで確認できるのは、任意のソースコンテキストを含むプロンプトをコピーして外部AIに渡す機能までです。全コンテキストの範囲や実用性は確認できていません。 GitHub APIでライセンスを確認できていません。
 - [PhoneCam](entries/other/arpit081-phonecam.md) — unverified / リポジトリAPI上のライセンスはunknownで、READMEにもライセンス条件の記載がない。Linux版は実験的でダウンロード提供なし。 GitHub APIでライセンスを確認できていません。
 - [Open City Streets](entries/other/rami-maalouf-open-city-streets.md) — unverified / 投稿にある徒歩探索とスマートフォンをコントローラーとして使う機能は、提供されたREADME本文では確認できない。READMEではソフトウェアと文書をMITライセンスの対象とし、地図・モデルなど第三者素材には別条件があるとしている。

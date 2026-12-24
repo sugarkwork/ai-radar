@@ -1,5 +1,5 @@
 {
-  "count": 7651,
+  "count": 7659,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15530,6 +15530,37 @@
       "fetched_at": "2026-12-22T08:31:27.592162+00:00",
       "path": "entries/3d-motion/kolyan1414-comfyui-meshaxiom-base.md",
       "summary": "READMEによると、画像1枚と目標面数を条件に三角形メッシュを生成します。ComfyUIのネイティブMESH出力をSaveGLBへ渡せます。これらはREADMEの説明であり、実機確認はしていません。"
+    },
+    {
+      "name": "DepthLive3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/wake-82/DepthLive3D",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・速度や画質に関する説明は作者の記述であり、独立した実機検証結果ではありません。",
+      "repo": "wake-82/DepthLive3D",
+      "stars": 9,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 57551,
+      "language": "Python",
+      "created": "2026-08-21",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 37,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/awe0_io/status/2136037168724558058"
+      ],
+      "fetched_at": "2026-12-24T15:22:40.398358+00:00",
+      "path": "entries/3d-motion/wake-82-depthlive3d.md",
+      "summary": "READMEによると、AIベースの深度マッピングでPC画面をリアルタイムに3D変換でき、2D動画ファイルの変換にも対応します。出力先としてOpenXR、Half SBS、Full SBS、Top-and-Bottom、アナグリフを挙げています。VR、3Dテレビ、ARグラス、3Dモニター向けの各出力についても説明されてい"
     },
     {
       "name": "HY Motion Studio",
@@ -33926,6 +33957,37 @@
       "summary": "公式READMEでは、論文を解析し、Gradio／Streamlitアプリ、HTMLスライド・PowerPoint・LaTeX、プロジェクトページ・README・ブログ、Mermaid・Cytoscape.js・Graphviz図などを生成すると説明されています。arXiv、URL、ローカルPDF、テキストを入力として"
     },
     {
+      "name": "burner",
+      "genre": "agent-framework",
+      "url": "https://github.com/useburner/burner",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プライバシー、アクセス制御、購入・送信・投稿の確認動作はREADMEの説明であり、独立した検証は未確認。",
+      "repo": "useburner/burner",
+      "stars": 18,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 4628,
+      "language": "Python",
+      "created": "2026-10-01",
+      "updated": "2026-10-09",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/WillyK09174840/status/2136101347883897247"
+      ],
+      "fetched_at": "2026-12-24T15:30:19.249727+00:00",
+      "path": "entries/agent-framework/useburner-burner.md",
+      "summary": "AIアシスタントが自宅の予備Android端末を使い、画面の読み取り、タップ、文字入力、アプリやリンクの起動、スクリーンショット取得を行うCLIツール。READMEはアプリ操作やBluetooth機器の利用例を挙げている。"
+    },
+    {
       "name": "Angelo",
       "genre": "agent-framework",
       "url": "https://github.com/call-me-sensei-app/angelo",
@@ -34017,6 +34079,37 @@
       "fetched_at": "2026-12-17T10:16:34.322156+00:00",
       "path": "entries/agent-framework/jarrett-del-hermes-stoa.md",
       "summary": "公式READMEでは、StoaをHermes Agent向けの軽量CRMプラグインと説明しています。チャットやSlackなどから営業パイプラインの記録・更新、候補企業の市場マップ作成、入力リストの取り込み、承認待ちの提案、Google Sheetsとの同期などを行えるとしています。これらはREADMEに記載された機能説"
+    },
+    {
+      "name": "Telegram & WeChat Muse Bridge",
+      "genre": "agent-framework",
+      "url": "https://github.com/z1010223zero-pixel/telegram-muse-bridge",
+      "repo": "z1010223zero-pixel/telegram-muse-bridge",
+      "license": "MIT",
+      "stars": 15,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 2523,
+      "language": "Python",
+      "created": "2026-11-04",
+      "updated": "2026-12-23",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/WillyK09174840/status/2136101347883897247"
+      ],
+      "fetched_at": "2026-12-24T15:31:12.687476+00:00",
+      "path": "entries/agent-framework/z1010223zero-pixel-telegram-muse-bridge.md",
+      "summary": "READMEでは、Meta Muse AIアシスタントをTelegramおよびWeChatから操作するブリッジとして説明されています。2つの構成モードがあり、VPS向けモードは複数アカウント、オンデマンド起動・停止、承認カード、ブラウザー画面の取得・ライブプレビューなどを掲げています。これらはREADMEに記載された機"
     },
     {
       "name": "Open Voice Harness (OVH)",
@@ -82835,6 +82928,37 @@
       "summary": "READMEによると、CodeskはClaude Code、Codexなどのコーディングエージェントをブラウザー上で使うローカルインターフェース。Agent Client Protocol（ACP）対応エージェントを追加でき、チャットの複数タブ、ウィンドウやスキンのカスタマイズ、ローカルコマンドを実行するウィンドウを利"
     },
     {
+      "name": "animation-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/Hmzbo/animation-skills",
+      "repo": "Hmzbo/animation-skills",
+      "license": "MIT",
+      "stars": 17,
+      "language": "Python",
+      "created": "2026-08-22",
+      "updated": "2026-10-08",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 107,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではsource-availableのRemotionにRemotion License、proprietary-freeのGSAPにGSAP Standard License（競業避止条項あり）が適用されると説明している。各スキルのライセンス条件を確認して利用すること。READMEの記述だけでは各スキルの実用性や再現性は確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/awe0_io/status/2136060302622122489"
+      ],
+      "fetched_at": "2026-12-24T15:27:40.596486+00:00",
+      "path": "entries/coding-agent/hmzbo-animation-skills.md",
+      "summary": "READMEでは、Manimによる数理・物理・CS解説動画、Motion CanvasによるTypeScript解説動画やアニメーショングラフ、Three.jsによるGPU 3D、wgpuによるGPUシェーダー、RemotionによるReact動画、GSAPによるWeb UIモーションの6スキルを案内している。READ"
+    },
+    {
       "name": "BeeCode",
       "genre": "coding-agent",
       "url": "https://github.com/egorVasile/beecode",
@@ -115953,6 +116077,37 @@
       "fetched_at": "2026-12-07T06:40:39.832955+00:00",
       "path": "entries/mcp-server/andrewngcanton-gif-mcp-superassistant-g.md",
       "summary": "公式READMEによると、Geminiウェブ版またはGoogle AI StudioとMCPサーバーを接続するChrome拡張。MCPサーバーのツール呼び出しをウェブ上のAIとの会話に組み込み、作者は複数回のツール利用を通じた読み取り・編集・ビルド・テストの一連の作業に対応すると説明している。WebCodexを接続する"
+    },
+    {
+      "name": "trip-deals",
+      "genre": "mcp-server",
+      "url": "https://github.com/Trip-com-Group/trip-deals-plugin",
+      "repo": "Trip-com-Group/trip-deals-plugin",
+      "license": "Apache-2.0",
+      "stars": 552,
+      "language": "unknown",
+      "created": "2026-12-07",
+      "updated": "2026-12-23",
+      "forks": 23,
+      "open_issues": 4,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 27,
+      "size_kb": 103,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは検索機能が一時停止中で、記載のインストール・利用手順は参考用と明記している。検索サービスの再開時期は不明。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/TiagerBao/status/2135977495145197916"
+      ],
+      "fetched_at": "2026-12-24T15:28:46.148303+00:00",
+      "path": "entries/mcp-server/trip-com-group-trip-deals-plugin.md",
+      "summary": "Trip.comのリモートMCPサーバーを通じて、ホテル、航空券、列車、レンタカーを検索する。README記載の接続先は https://ext-agent-api.trip.com/mcp。OpenClaw、Hermes Agent、Gemini CLI、Antigravity、Muse、Claude、Grok、およ"
     },
     {
       "name": "Godot MCP - Full Control",
@@ -173284,6 +173439,37 @@
       "summary": "スポーツのマーカーレス・モーションキャプチャデータを閲覧・分析用に取得できる。READMEのデータ概要には、バスケットボールのフリースロー（参加者5人、試行583件、セッション2件）とホッケーのゴールキーパーセーブ（参加者1人、試行81件、セッション1件）が掲載されている。"
     },
     {
+      "name": "Muse Gadget Everywhere",
+      "genre": "other",
+      "url": "https://github.com/hypery11/muse-gadget-everywhere",
+      "repo": "hypery11/muse-gadget-everywhere",
+      "stars": 99,
+      "forks": 24,
+      "open_issues": 4,
+      "size_kb": 4160,
+      "language": "Kotlin",
+      "created": "2026-10-04",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/WillyK09174840/status/2136101347883897247"
+      ],
+      "fetched_at": "2026-12-24T15:30:03.504820+00:00",
+      "path": "entries/other/hypery11-muse-gadget-everywhere.md",
+      "summary": "READMEによると、Android端末でアラーム、タイマー、カード表示、Museとの音声・ビデオ通話、チャット、Home Assistant、MQTTなどを利用できます。端末の機能と許可した権限によって使える内容は異なります。"
+    },
+    {
       "name": "RattleCraft",
       "genre": "other",
       "url": "https://github.com/codejunkie99/rattlecraft",
@@ -174578,6 +174764,37 @@
       "fetched_at": "2026-12-21T16:23:01.977444+00:00",
       "path": "entries/other/junjie-zhu-idpfold2.md",
       "summary": "READMEによると、IDPFold2はMixture-of-Expertsとflow matchingを組み合わせた生成フレームワークで、タンパク質の構造アンサンブルをモデル化する。単量体と多量体の推論に対応し、学習・推論コードと評価用スクリプトを含む。性能や予測精度の独立検証はここでは行っていない。"
+    },
+    {
+      "name": "Muse Pocket",
+      "genre": "other",
+      "url": "https://github.com/viticci/muse-pocket",
+      "repo": "viticci/muse-pocket",
+      "license": "Apache-2.0",
+      "stars": 63,
+      "language": "C",
+      "created": "2026-10-02",
+      "updated": "2026-10-02",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1189,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、物理機で確認されたのはSSD1677搭載リーダーで、UC8179・UC8279のパネルドライバーは実機未確認。画面のテキストはASCIIフォントで、アクセント付き文字や絵文字は「?」になる。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/WillyK09174840/status/2136101347883897247"
+      ],
+      "fetched_at": "2026-12-24T15:30:59.769085+00:00",
+      "path": "entries/other/viticci-muse-pocket.md",
+      "summary": "Xteink X4 ProにMuseのキャラクター画像、名前、短いステータス、バッテリー残量を電子ペーパー表示する。明るさ、色味、リフレッシュ速度、向き、スリープを設定できる。Museがガジェットのコマンドを呼び出して表示を更新する。"
     },
     {
       "name": "Noxe Pixel Engine",
@@ -177015,6 +177232,37 @@
       "fetched_at": "2026-11-26T20:14:23.750922+00:00",
       "path": "entries/other/baranwang-metrix-bar.md",
       "summary": "READMEでは、Komariダッシュボードは複数サーバーの状態、リアルタイム帯域、通信量上限、負荷とpingの履歴を表示すると説明されています。TokensダッシュボードはAIコーディングのトークン使用量と日次支出、アカウント接続、3サイズのデスクトップウィジェット、共有可能な日次明細、複数デバイスからの投稿を掲げて"
+    },
+    {
+      "name": "Muse Local Gateway",
+      "genre": "other",
+      "url": "https://github.com/Toddoward/muse-local-gateway",
+      "repo": "Toddoward/muse-local-gateway",
+      "license": "Apache-2.0",
+      "stars": 19,
+      "language": "Python",
+      "created": "2026-10-12",
+      "updated": "2026-10-12",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 16,
+      "size_kb": 191,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはWindows 11 + Docker Desktopで15項目のスモークチェック済み、LinuxはCIで確認と記載。これらは作者の報告であり、独立実測ではない。macOSのファイル・シェル対応とLinuxの対応はREADMEに記載があるが、個別環境での動作は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/WillyK09174840/status/2136101347883897247"
+      ],
+      "fetched_at": "2026-12-24T15:30:24.604915+00:00",
+      "path": "entries/other/toddoward-muse-local-gateway.md",
+      "summary": "MuseがプライベートなTailscaleネットワークを通じて、ローカルPC上で指定した共有フォルダにファイルを置き、サンドボックス化されたシェルでコマンドを実行できるようにする。READMEでは、シェルはコンテナ内で動作し、既定ではインターネットへプロキシ経由で接続し、LANやtailnet、ホストへの接続を遮断する"
     },
     {
       "name": "NOIRADIX Studio",
