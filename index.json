@@ -1,5 +1,5 @@
 {
-  "count": 7857,
+  "count": 7871,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11937,6 +11937,37 @@
       "fetched_at": "2026-12-21T21:48:55.553317+00:00",
       "path": "entries/3d-motion/facebookresearch-actionmeshv2.md",
       "summary": "動画からメッシュまたは3D Gaussianのアニメーションを生成できます。動画と既存の3Dアセットを入力して、動画に合わせてそのアセットをアニメーションさせる使い方もREADMEに示されています。"
+    },
+    {
+      "name": "Blender Cinematic Loops",
+      "genre": "3d-motion",
+      "url": "https://github.com/amirmushichge/blender-cinematic-loops",
+      "repo": "amirmushichge/blender-cinematic-loops",
+      "license": "unknown",
+      "stars": 108,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 7184,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の手順・機能は独立した実機検証をしていない。レンダリング時間とメモリ使用量はシーンおよびハードウェアに依存する。リポジトリのライセンスはAPI上unknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/0xluffy_eth/status/2136026846332608801"
+      ],
+      "fetched_at": "2026-12-24T19:17:37.977587+00:00",
+      "path": "entries/3d-motion/amirmushichge-blender-cinematic-loops.md",
+      "summary": "CodexからBlenderのショット演出、シームレスなループ制作、制作過程の提示を支援するスキル。READMEは、タイミング、シルエット、カメラ移動、接地、ループ境界の演出資料、Cyclesの実行例、カメラリグ、再開可能なレンダリング、動画検査、深度を考慮したトラッキング、仕上げと納品確認を案内している。"
     },
     {
       "name": "character-3d",
@@ -46485,6 +46516,24 @@
       "path": "articles/2026-12-22-author-hitachi-replication-manager.md"
     },
     {
+      "name": "How AGI became the most consequential conspiracy theory of our time",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2025/10/30/1127057/agi-conspiracy-theory-artifcial-general-intelligence/",
+      "published": "2025-10-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AGIを陰謀論になぞらえるのは著者の論旨・解釈。記事内の取材相手の発言や評価と、独立に検証された結論を混同しないこと。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2123269807600533805"
+      ],
+      "fetched_at": "2026-12-24T19:17:24.494160+00:00",
+      "path": "articles/2025-10-30-author-how-agi-became-the-most-consequential-conspiracy-theory-of-our-time.md"
+    },
+    {
       "name": "How AI Is Opening a Window to a 1,000-Year-Old World",
       "genre": "article",
       "url": "https://www.japan.go.jp/topics/2026/11/ai_is_opening_a_window.html",
@@ -53611,6 +53660,24 @@
       "path": "articles/2026-12-12-dagny-taggart-posthog-s-breach-public-code.md"
     },
     {
+      "name": "Power to the people: How LLMs flip the script on technology diffusion",
+      "genre": "article",
+      "url": "https://karpathy.bearblog.dev/power-to-the-people/",
+      "published": "2025-04-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "個人と組織での効果の差、利用者数や性能・費用に関する記述は記事中の著者の主張であり、この確認では独立した裏付けを得ていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2123269807600533805"
+      ],
+      "fetched_at": "2026-12-24T19:17:52.233381+00:00",
+      "path": "articles/2025-04-07-author-power-to-the-people-how-llms-flip-the-script-on-technology-diffusion.md"
+    },
+    {
       "name": "Power-Flexible AI Data Centers: A New Paradigm for Grid-Responsive Compute",
       "genre": "article",
       "url": "https://arxiv.org/abs/2606.25098",
@@ -57161,6 +57228,24 @@
       "path": "articles/2026-12-19-openai-the-rank-conjecture-of-birch-and-swinnerton-dyer-for-elliptic-curves-over-q.md"
     },
     {
+      "name": "The second wave of AI coding is here",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2025/01/20/1110180/the-second-wave-of-ai-coding-is-here/",
+      "published": "2025-01-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各社の機能・性能・効果に関する記述には、記事中で企業関係者が述べた主張が含まれる。記事内で独立した比較検証は示されていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2123269807600533805"
+      ],
+      "fetched_at": "2026-12-24T19:16:03.237329+00:00",
+      "path": "articles/2025-01-20-author-the-second-wave-of-ai-coding-is-here.md"
+    },
+    {
       "name": "The software factory is the next extinct wrapper",
       "genre": "article",
       "url": "https://x.com/i/article/2119166757625843712",
@@ -58867,6 +58952,24 @@
       ],
       "fetched_at": "2026-11-13T01:14:12.517595+00:00",
       "path": "articles/2026-10-14-author-what-are-vector-embeddings-an-interactive-guide.md"
+    },
+    {
+      "name": "What’s next for AI and math",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2025/06/04/1117753/whats-next-for-ai-and-math/",
+      "published": "2025-06-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入力に含まれる投稿本文は、指定URLの記事（AIと数学）ではなく、2025年のAI業界の失望を論じる別記事の本文と一致しない。ここではidentityで指定されたURLの記事を対象にした。記事中の研究成果・効果の説明は著者による報告であり、この確認では独立に実測・検証していない。手法の実用性や再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2123269807600533805"
+      ],
+      "fetched_at": "2026-12-24T19:16:20.064542+00:00",
+      "path": "articles/2025-06-04-author-what-s-next-for-ai-and-math.md"
     },
     {
       "name": "When Does Subspace Direction Matter for LoRA? Regime Analysis of the Magnitude Principle in Few-Shot Adaptation",
@@ -83823,6 +83926,37 @@
       "summary": "idea はワークフロー、データ源、競合、価格の仮定を検討して概要を保存する。build は MCP サーバーの作成・拡張とツール、認可、配信のテストを支援する。publish はデプロイ先とリリースを確認し、掲載内容をレビューして告知資料の下書きを作成する。"
     },
     {
+      "name": "copy-any-ui",
+      "genre": "coding-agent",
+      "url": "https://github.com/poyrazavsever/copy-any-ui",
+      "repo": "poyrazavsever/copy-any-ui",
+      "license": "MIT",
+      "stars": 31,
+      "language": "Rust",
+      "created": "2026-12-18",
+      "updated": "2026-12-23",
+      "forks": 1,
+      "open_issues": 16,
+      "commits_30d": 72,
+      "commit_cadence": "daily",
+      "commits_90d": 72,
+      "size_kb": 92176,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「4つのSkills」「110種の動效」と `npx skills add poyrazavsever/copy-any-ui` は、確認したREADMEでは説明されていない。READMEには130ブロック、90テーマ、各ブロックに動きがあるとの記述があるが、動效数やSkillsの構成は確認できない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/CY160909/status/2136092355149127686"
+      ],
+      "fetched_at": "2026-12-24T19:19:53.512772+00:00",
+      "path": "entries/coding-agent/poyrazavsever-copy-any-ui.md",
+      "summary": "公式READMEによると、130個のWebサイト用ブロック（ランディングページ30、ヒーロー20、セクション80）と90個のテーマを提供する。npx copy-any-ui add <名前> でページやセクションを追加し、npx copy-any-ui apply <テーマ> でUIキットにテーマを適用する。ブロックは"
+    },
+    {
       "name": "pi-harnessmm",
       "genre": "coding-agent",
       "url": "https://github.com/jlon/pi-harnessmm",
@@ -85371,6 +85505,37 @@
       "summary": "READMEでは、Thinking Machines LabのTinker Python APIを使い、手元のMarkdown・テキスト文章から文章モデルをLoRAで教師あり微調整し、続けてDPOで選好調整するスターターキットと説明している。データ準備、学習、スタイル指標とコピー重複チェック、ローカルのブラインドA/B"
     },
     {
+      "name": "Wingmode",
+      "genre": "coding-agent",
+      "url": "https://github.com/fursonek/wingmode",
+      "repo": "fursonek/wingmode",
+      "license": "Apache-2.0",
+      "stars": 11,
+      "language": "Rust",
+      "created": "2026-12-19",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5663,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "安全機能、性能値、対応モデル等はREADMEに記載された作者側の説明。独立した実機検証は確認していない。README自身も、保護ルールは一度に1ステップを判断し、モデルが誤ることがあるとしている。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136069291174994120"
+      ],
+      "fetched_at": "2026-12-24T19:13:28.324230+00:00",
+      "path": "entries/coding-agent/fursonek-wingmode.md",
+      "summary": "READMEによると、WingmodeはWindowsデスクトップの画面を読み、マウスとキーボードを操作するエージェント。選択したモデルサービスまたはローカルモデルを利用でき、既存エージェント向けのMCPサーバー・クライアント機能も説明されている。送信、支払い、完全削除、コマンド実行、パスワード欄への入力は、実ユーザー"
+    },
+    {
       "name": "manim-skill",
       "genre": "coding-agent",
       "url": "https://github.com/vumichien/manim-skill",
@@ -85619,6 +85784,37 @@
       "fetched_at": "2026-12-21T16:42:34.180123+00:00",
       "path": "entries/coding-agent/raihankhan-rk-diffjury.md",
       "summary": "READMEによると、公開GitHub PRのURLを入力してAnalyzeを実行すると、PRのタイトル・本文・差分・貢献者情報を取得し、TypeSafe JevのsystemOne判定を実行する。リスクスコア、レビュー深度、設計・セキュリティ確認の要否、テスト不足、影響範囲、判定などを表示する。大きなPRはJevの約"
+    },
+    {
+      "name": "DistilCode",
+      "genre": "coding-agent",
+      "url": "https://github.com/DistilCode/DistilCode",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは同一モデル・AgencyBench V2タスクで、標準OpenCodeハーネス比77% fewer tokens、66% lower costと記載し、研究へのリンクを示す。投稿者の述べる「Token消費が77%と58%減少」「一部タスクで品質低下」とは比較値・指標の対応をREADMEだけでは確定できず、品質評価の詳細もこの資料からは確認できない。",
+      "repo": "DistilCode/DistilCode",
+      "stars": 9,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 2604,
+      "language": "TypeScript",
+      "created": "2026-12-01",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/CY160909/status/2136040725737336887"
+      ],
+      "fetched_at": "2026-12-24T19:19:46.735675+00:00",
+      "path": "entries/coding-agent/distilcode-distilcode.md",
+      "summary": "ターミナルで使うAIコーディングエージェント。READMEは、完了タスクの記録を要約に置き換えるsmartCompact、タスクごとにモデルクラスを選ぶAutoJev、冗長なシェル出力や検索結果などの圧縮、コードベースのメモリ、待機中にプロンプトキャッシュを維持する機能を説明している。Claude Codeモードも記載"
     },
     {
       "name": "pi-openai-compat",
@@ -86295,6 +86491,37 @@
       "fetched_at": "2026-12-24T03:59:17.822120+00:00",
       "path": "entries/coding-agent/tazmen3-opencode-context-panel.md",
       "summary": "OpenCodeのコンテキスト使用量をメッセージ、ツール、システムプロンプト、AGENTS.md、Skills、MCP、残り容量に分けて表示します。圧縮しきい値をコンテキストウィンドウの10〜95%で設定でき、手動圧縮も実行できます。セッション統計や、初回トークン待ち時間、書き込み速度、直近40応答の速度なども表示しま"
+    },
+    {
+      "name": "Atlas Agent Readiness",
+      "genre": "coding-agent",
+      "url": "https://github.com/deboste/agent-readiness",
+      "repo": "deboste/agent-readiness",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 9409,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 43,
+      "commits_90d": 43,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136066158105424102"
+      ],
+      "fetched_at": "2026-12-24T19:16:05.174825+00:00",
+      "path": "entries/coding-agent/deboste-agent-readiness.md",
+      "summary": "リポジトリのエージェント対応度を0〜5で採点し、確認できた証拠と優先して直す項目を示す。Audit、Explain、Plan、Fix、Compareの各モードがあり、HTMLレポート内のシミュレーターでは改善項目を選んで到達レベルを試算できる。READMEによるとシミュレーションはオフラインで動作し、監査結果は変更しな"
     },
     {
       "name": "Jev Browser Skill",
@@ -87225,6 +87452,37 @@
       "fetched_at": "2026-12-22T14:48:27.627006+00:00",
       "path": "entries/coding-agent/naveen-95-saas-skills.md",
       "summary": "READMEによると、product-blueprintは機能・画面・オンボーディング・設定を設計し、saas-builderは仕様策定から実装・公開準備までを扱う。saas-maintainerは不具合の再現、安全な修正、稼働中のデータ移行を扱う。各スキルは単独でも連携しても利用できる。"
+    },
+    {
+      "name": "temper-cli",
+      "genre": "coding-agent",
+      "url": "https://github.com/A-1Art/temper-cli",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値はREADMEに記載された作者公表値で、独立検証および評価条件の詳細は未確認です。",
+      "repo": "A-1Art/temper-cli",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 365,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136075668714860972"
+      ],
+      "fetched_at": "2026-12-24T19:13:18.504288+00:00",
+      "path": "entries/coding-agent/a-1art-temper-cli.md",
+      "summary": "READMEによると、候補Python実装をk個生成し（既定では1件をgreedy、残りをsampling）、公開pytestで候補ごとに評価します。失敗候補にはTracebackを使った修復を1回行い、テストに通った候補をAST正規化後の多数決で選びます。READMEはHumanEval+、LiveCodeBench"
     },
     {
       "name": "Éclair Skills",
@@ -88184,6 +88442,37 @@
       "fetched_at": "2026-12-22T10:06:07.505272+00:00",
       "path": "models/coding-agent/perplexity-ai-hydra-1-flash.md",
       "summary": "モデルカードは、Hydra 1 Flashを単一エージェントおよび複数エージェントによるウェブ調査向けのモデルと説明しています。HydraのCLIと組み合わせ、複数のpeerがメッセージボードを共有して非同期に協調する構成が記載されています。WANDRなどの評価値は提供者の報告です。"
+    },
+    {
+      "name": "Pet Stones",
+      "genre": "coding-agent",
+      "url": "https://github.com/priyupadhyay/pet-stones",
+      "repo": "priyupadhyay/pet-stones",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとWindowsは非対応。iPhoneでの利用は未テスト。エージェントのログ形式は各ツールで文書化されておらず、更新で動作しなくなる可能性がある。",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 388,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136087704928432369"
+      ],
+      "fetched_at": "2026-12-24T19:05:18.832010+00:00",
+      "path": "entries/coding-agent/priyupadhyay-pet-stones.md",
+      "summary": "Claude Code、Antigravity CLI、Codex、Piのセッション状態を、ブラウザー上の小さな3Dワールドに表示する。キャラクターはエージェントセッション、赤い岩はプロジェクトと当日のトークン量、箱はPRやTo-doなど、赤旗は対応が必要な状態を表す。"
     },
     {
       "name": "Qwen3-Coder-Next-GGUF",
@@ -92305,6 +92594,24 @@
       ],
       "fetched_at": "2026-12-21T09:31:15.657256+00:00",
       "path": "articles/2026-12-20-author-unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safet.md"
+    },
+    {
+      "name": "UpBench: A Dynamically Evolving Real-World Labor-Market Agentic Benchmark Framework Built for Human-Centric AI",
+      "genre": "eval",
+      "url": "https://www.upwork.com/static/webflow/assets/webflow-human-agent-productivity-index/upbench_paper.pdf",
+      "published": "2025-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の評価対象は初期版の322件で、固定価格の単一マイルストーン案件に限定される。著者らは、データ規模・カテゴリ構成による一般化の限界、評価者間一致度を測定していない点、AI単独での再試行との比較がない点などを記載している。論文中の結果やUpworkの主張は独立実測として確認していない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2123269807600533805"
+      ],
+      "fetched_at": "2026-12-24T19:17:52.104205+00:00",
+      "path": "articles/2025-11-15-author-upbench-a-dynamically-evolving-real-world-labor-market-agentic-benchmark-framewo.md"
     },
     {
       "name": "Verify by Doing: Co-Evolving Agent Execution and Evaluation without External Feedback",
@@ -122091,6 +122398,37 @@
       "fetched_at": "2026-12-04T04:34:09.803709+00:00",
       "path": "entries/mcp-server/arthurcolle-yc-graphql-mcp.md",
       "summary": "YC GraphQL APIに接続するローカルMCPサーバー。README記載では、申請内容や創業者プロフィールの読み取り、編集可能項目の確認、変更案の差分プレビュー、変更の送信、保存後の回答の読み戻し検証を提供する。スキーマ調査、操作の登録・実行、ミューテーションのプレビューやレシート確認にも対応する。READMEは"
+    },
+    {
+      "name": "cadence-noca-adapter",
+      "genre": "mcp-server",
+      "url": "https://github.com/happypeepo/cadence-noca-adapter",
+      "repo": "happypeepo/cadence-noca-adapter",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではmacOS Apple SiliconのCadence 0.3.0をテスト済みとしている。Linux / Windows x64向けのCadence 0.2.2 portable buildはエンドツーエンド未テスト。README記載の音声認識ウェイトはPolyForm Noncommercial 1.0.0で、商用利用条件の詳細は添付資料から確認できない。",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 312,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-22",
+      "archived": false,
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136078724961275948"
+      ],
+      "fetched_at": "2026-12-24T19:05:44.156869+00:00",
+      "path": "entries/mcp-server/happypeepo-cadence-noca-adapter.md",
+      "summary": "READMEによると、NOCA向けにローカルASR、HTTP/SSE転写サービス、stdio MCPサーバー、Python SDKを提供する。MCP経由で公開するツールはvoice_listenとvoice_confirmの2つ。音声認識とマイク取得はオペレーターのホスト上で動作し、HTTP/SSEはループバック以外の"
     },
     {
       "name": "gmail-browser-mcp",
@@ -172689,6 +173027,37 @@
       "fetched_at": "2026-11-17T23:18:17.509830+00:00",
       "path": "entries/other/karpetrosyan-hishel.md",
       "summary": "PythonでHTTPキャッシュを追加するライブラリ。READMEによるとHTTPX、HTTPX2、Requests、ASGIアプリケーションに少ないコード変更で統合でき、FastAPIにも対応。RFC 9111に従うモード、SQLite・Redisまたは独自ストレージ、同期・非同期処理、TTL・TTI・サイズ制限、リ"
+    },
+    {
+      "name": "SmoovPlay",
+      "genre": "other",
+      "url": "https://github.com/smoovplay/smoovplay",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはearly releaseと明記。実機での動作・性能は開発者、協力者、利用者の報告に基づく範囲があり、独立した実測ではない。AMD/Intel、キャプチャカード、HDR、Xbox等はExperimentalと記載されている。",
+      "repo": "smoovplay/smoovplay",
+      "stars": 420,
+      "forks": 33,
+      "open_issues": 16,
+      "size_kb": 4751,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 37,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2123291429086896159"
+      ],
+      "fetched_at": "2026-12-24T19:15:23.384745+00:00",
+      "path": "entries/other/smoovplay-smoovplay.md",
+      "summary": "コンソールからPCへ送られる映像に対して、RIFEで中間フレームを生成し、30 fpsの映像を60、90、最大120 fpsで表示する機能を提供するとREADMEは説明している。AMD FSR 1またはExperimentalのNVIDIA RTX Video Super Resolutionによる拡大・鮮明化にも対応"
     },
     {
       "name": "Garlic LLM",
