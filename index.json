@@ -1,5 +1,5 @@
 {
-  "count": 7989,
+  "count": 8013,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5530,6 +5530,37 @@
       "summary": "AIエージェントがシーンをコードで記述し、GPUで3D/VFXをレンダリングするエンジン。READMEによると、シーンプログラムでマテリアル、カメラ、光の伝播、シミュレーション、コンポジットを定義できる。"
     },
     {
+      "name": "AnyMachine",
+      "genre": "3d-motion",
+      "url": "https://github.com/apekshik/anymachine",
+      "repo": "apekshik/anymachine",
+      "license": "MIT",
+      "stars": 1700,
+      "language": "Python",
+      "created": "2026-11-04",
+      "updated": "2026-12-09",
+      "forks": 178,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 28,
+      "size_kb": 287144,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行結果・検証値は作者側の報告で、独立した再現確認はしていない。リポジトリ内の実験には、形状が参照画像より簡素な例や、制御の組み合わせで検証に失敗する例も含まれる。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ShipOnGamejam/status/2123341639896945087"
+      ],
+      "fetched_at": "2026-12-24T22:46:20.131561+00:00",
+      "path": "entries/3d-motion/apekshik-anymachine.md",
+      "summary": "Blender Pythonスクリプトで、参照画像から機械の形状・部品・リグ・アニメーションを組み立てる例や、参照シートを使って複雑な静的オブジェクトを部品ごとに作る方法を掲載。生成メッシュを皮膚として扱い、可動部を作り直してパラメーター化・検査する実験も含む。ハードサーフェス向けの関数ライブラリ hardsurfac"
+    },
+    {
       "type": "repo",
       "name": "livliv-dev/player",
       "genre": "3d-motion",
@@ -6906,6 +6937,37 @@
       "fetched_at": "2026-12-21T21:42:12.702824+00:00",
       "path": "entries/3d-motion/williamliu-1997-gaussian-splat-lite.md",
       "summary": "Three.js向けの3D Gaussian Splattingレンダラー。READMEはWebGPU/WebGL2での描画、PLY・SPZ・SOG・RAD形式の読み込み、RAD・SOG・LCC2のストリーミングLODを説明しています。ほかに深度ぼけ、GPU picking、オフスクリーンキャプチャ、SDF編集、シェー"
+    },
+    {
+      "name": "Cloud Lab",
+      "genre": "3d-motion",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "repo": "lovisdotio/cloud-lab",
+      "license": "MIT",
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-14",
+      "forks": 100,
+      "open_issues": 4,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 3556,
+      "archived": false,
+      "stars": 1000,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133725180367385046"
+      ],
+      "fetched_at": "2026-12-24T22:21:33.186336+00:00",
+      "path": "entries/3d-motion/lovisdotio-cloud-lab.md",
+      "summary": "WebGL 2で体積雲をリアルタイム描画する。8種類の雲形状と7種類のライティングを組み合わせられ、seed、カメラ、風の位相を保ったまま照明を変更できる。時間、風、shear、lift、swirlを指定して雲の動きを調整できる。断面表示、直接光と合成結果の比較表示にも対応。READMEは複数散乱を減衰項と3Dライティ"
     },
     {
       "name": "MotionDiffuse",
@@ -16808,6 +16870,37 @@
       "summary": "READMEによると、GLBの三角形表面をサンプリングして粒子座標に変換し、Three.jsのWebGL 2・GLSLによる粒子ギャラリーで表示できる。作品の回転、停止、再生や、シーン間のモーフィングを閲覧できる。VFX用の独立HTMLプレイヤーも用意されている。"
     },
     {
+      "name": "SNOW GLOBE",
+      "genre": "3d-motion",
+      "url": "https://github.com/anstapnever/snow-globe",
+      "repo": "anstapnever/snow-globe",
+      "license": "MIT",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 41881,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある4ファイルのThree.jsスターターキットは、READMEの説明・レイアウトから確認できない。README記載の制作数値やRTX 3060 Tiでの所要時間は作者の報告で、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136051040973979959"
+      ],
+      "fetched_at": "2026-12-24T22:19:41.048637+00:00",
+      "path": "entries/3d-motion/anstapnever-snow-globe.md",
+      "summary": "READMEでは、Blender 5.2 CyclesとPythonで、720フレーム・24 fps・1920×1080の30秒アニメーションをコードから制作する構成を紹介。キャラクター、部屋、町、雪、音をコードで作り、各フレームを時間の純粋関数として扱うため、任意順でレンダリングでき、中断後の再開も可能と説明している"
+    },
+    {
       "name": "assets-kaykit-3d-characters",
       "genre": "3d-motion",
       "url": "https://github.com/GeorgeQLe/assets-kaykit-3d-characters",
@@ -21634,6 +21727,37 @@
       "fetched_at": "2026-12-20T21:31:32.413776+00:00",
       "path": "entries/agent-framework/mastra-ai-mastra.md",
       "summary": "READMEによると、LLMとツールを使うエージェント、グラフベースのワークフロー、承認待ちと再開、会話履歴や検索によるコンテキスト管理を実装できる。React、Next.js、Node.jsとの統合やMCPサーバーの作成にも対応する。"
+    },
+    {
+      "name": "MLflow",
+      "genre": "agent-framework",
+      "url": "https://github.com/mlflow/mlflow",
+      "repo": "mlflow/mlflow",
+      "stars": 30062,
+      "forks": 6830,
+      "open_issues": 1308,
+      "size_kb": 1542337,
+      "language": "Python",
+      "created": "2018-06-05",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136124782240231642"
+      ],
+      "fetched_at": "2026-12-24T22:14:13.818646+00:00",
+      "path": "entries/agent-framework/mlflow-mlflow.md",
+      "summary": "LLMアプリやエージェントのトレース記録・監視、評価、プロンプトの管理と最適化、AI Gatewayによるモデルアクセス管理に対応するとREADMEに記載されています。機械学習向けには、実験追跡、モデル評価、モデルレジストリ、デプロイ機能も案内されています。これらの機能・効果はREADMEの説明に基づき、独立した動作確"
     },
     {
       "name": "Page Agent",
@@ -42657,6 +42781,24 @@
     {
       "name": "Codexの枠が0%でも止まらない！月3,000円のChatGPT Plusで「dots×GPT-6.2 Astra」並列エージェントを回す実録と専用スキル",
       "genre": "article",
+      "url": "https://x.com/tetumemo/status/2135756942018789820",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Plusでの利用枠、モデルの利用可否、並列数、画像生成上限などの説明は著者の環境での報告であり、一般提供条件として独立確認されたものではない。記事中でもdotsと画像生成には別々の上限があると説明されており、利用条件は変わる可能性がある。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tetumemo/status/2136065683486392628"
+      ],
+      "fetched_at": "2026-12-24T22:15:50.707640+00:00",
+      "path": "articles/2026-12-23-author-codex-0-3-000-chatgpt-plus-dots-gpt-6.2-astra-318fd37bf649cb04.md"
+    },
+    {
+      "name": "Codexの枠が0%でも止まらない！月3,000円のChatGPT Plusで「dots×GPT-6.2 Astra」並列エージェントを回す実録と専用スキル",
+      "genre": "article",
       "url": "https://tetumemo.m-newsletter.com/posts/75dae706a13d553e",
       "published": "2026-12-23",
       "flags": [
@@ -46698,6 +46840,24 @@
       ],
       "fetched_at": "2026-12-05T13:24:06.401218+00:00",
       "path": "articles/2026-11-12-author-grok-bot-chatcut.md"
+    },
+    {
+      "name": "Grok Botによる誤削除を受けた対策会議と、AIエージェントの削除事故対策",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2116378929284215036",
+      "published": "2026-10-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "事故の原因・復旧状況・対策効果は作者の報告で、独立した実機検証は確認できていない。",
+      "type": "article",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tetumemo/status/2123325442044338593"
+      ],
+      "fetched_at": "2026-12-24T22:04:24.378384+00:00",
+      "path": "articles/2026-10-31-author-grok-bot-ai.md"
     },
     {
       "name": "Grok Botの使用量リセットの使い方｜データ共有でも戻る？何回できるか",
@@ -81049,6 +81209,37 @@
       "summary": "Rust製のコーディングエージェント。CLI、Ratatui TUI、Tauri v2 Desktop、MCP、ACP、複数エージェントの /swarm を提供するとREADMEは説明する。LINE#HASH による編集とチェックポイント、プロバイダー接続に対応するとされる。性能値は作者の測定報告で、独立検証は未実施。"
     },
     {
+      "name": "kicad-pcb-workflow",
+      "genre": "coding-agent",
+      "url": "https://github.com/hminhphi/kicad-pcb-workflow",
+      "repo": "hminhphi/kicad-pcb-workflow",
+      "license": "MIT",
+      "stars": 189,
+      "language": "JavaScript",
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1193,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "4層基板では未検証です。電流チェック値は実測ではなく計算値です。READMEの事例は単一基板に基づくと記載されています。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136101849740505126"
+      ],
+      "fetched_at": "2026-12-24T22:29:22.399282+00:00",
+      "path": "entries/coding-agent/hminhphi-kicad-pcb-workflow.md",
+      "summary": "KiCadでのPCB設計を、仕様からGerber出力までエージェントと進めるためのスキル群とスクリプトを提供します。回路図、配置、配線、ERC/DRC等の検証、電流チェック、製造用ファイル出力を扱います。READMEの事例では、2層基板の再配置・配線後にDRC 0 errors、unrouted 0を報告しています。"
+    },
+    {
       "name": "jianying-editor-skill",
       "genre": "coding-agent",
       "url": "https://github.com/harveyzhang/jianying-editor-skill",
@@ -86015,6 +86206,37 @@
       "summary": "Claude Code、OpenCode、Codex、Antigravity向けのエージェントスキルを提供します。掲載スキル「anatomy-asset」は、ランディングページや製品サイト向けのアイソメトリックSVGイラストを作るものと説明されています。"
     },
     {
+      "name": "pi-superagent",
+      "genre": "coding-agent",
+      "url": "https://github.com/aicodewith-team/pi-superagent",
+      "repo": "aicodewith-team/pi-superagent",
+      "license": "unknown",
+      "stars": 20,
+      "language": "TypeScript",
+      "created": "2026-10-31",
+      "updated": "2026-10-31",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 53,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは研究段階のコードと説明し、workerは承認プロンプトなしでOSユーザー権限により動作、tool_call guardはサンドボックスではないと明記している。README記載の機能は独立に動作確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123310342616862854"
+      ],
+      "fetched_at": "2026-12-24T22:27:12.455235+00:00",
+      "path": "entries/coding-agent/aicodewith-team-pi-superagent.md",
+      "summary": "READMEによると、リポジトリのissueおよびPRコメントでボットへのメンションを監視し、許可リストと .pi/superagent.yml のルールを確認する。対象ごとにworktreeとブランチを作成し、新しい pi -p セッションで処理する。変更をcommitした場合はブランチをpushしてPRを作成し、元"
+    },
+    {
       "name": "Cold Email 2027 — Clay GTM Skill Pack",
       "genre": "coding-agent",
       "url": "https://github.com/ericnowoslawski-clay/cold-email-2027-skills",
@@ -86568,6 +86790,35 @@
       "summary": "Pi coding agent向けに、変更ごとの短い契約（charter）を作成・承認し、実装、プロジェクトのチェック、独立監査、任意の整理を順に進めるワークフローを提供します。READMEの説明では、承認後に契約を変更できないようにし、受け入れ基準ごとの証拠を要求し、チェック結果や判断記録からレポートを生成します。こ"
     },
     {
+      "name": "pi-percy",
+      "genre": "coding-agent",
+      "url": "https://github.com/ghoseb/pi-percy",
+      "repo": "ghoseb/pi-percy",
+      "license": "MIT",
+      "stars": 14,
+      "language": "TypeScript",
+      "created": "2026-10-30",
+      "updated": "2026-12-10",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 96,
+      "size_kb": 823,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123310342616862854"
+      ],
+      "fetched_at": "2026-12-24T22:27:20.002276+00:00",
+      "path": "entries/coding-agent/ghoseb-pi-percy.md",
+      "summary": "Piのコンテキストが満杯になる前に、古いツール出力を短い参照に置き換えたり、古いメッセージ範囲を短いノートにまとめたりできる。元のメッセージはセッションに残り、recallで検索して読み直せる。READMEによると、圧縮対象はエージェントが選び、適用前に各圧縮を検査する。"
+    },
+    {
       "name": "Fermion Collider",
       "genre": "coding-agent",
       "url": "https://github.com/fermionresearch/collider",
@@ -86757,6 +87008,37 @@
       "fetched_at": "2026-11-23T21:39:06Z",
       "path": "entries/coding-agent/davekiss-mods.md",
       "summary": "直近7日間の会話ログを分析し、長い会話の再読み込みやキャッシュ期限切れ後の再書き込みなどを、削減見込みと対処法付きで表示する。期間は /leaks --days 30 で変更できる。"
+    },
+    {
+      "name": "Claude-sentry",
+      "genre": "coding-agent",
+      "url": "https://github.com/EmberQiu/Claude-sentry",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは確認できず、利用・再配布条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "EmberQiu/Claude-sentry",
+      "stars": 11,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 13,
+      "language": "Shell",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136033503414468702"
+      ],
+      "fetched_at": "2026-12-24T22:19:56.395479+00:00",
+      "path": "entries/coding-agent/emberqiu-claude-sentry.md",
+      "summary": "READMEによると、出口チェックを3層で行う。全体向けフックとプロジェクト向けフックは許可国や取得失敗を判定し、セッション開始・メッセージ送信・ツール実行前に確認する。macOSのバックグラウンドスクリプトはClaude Desktop、端末版、任意登録の専用ブラウザー起動中に4つの公開出口照会サイトを順に確認し、断"
     },
     {
       "name": "Phaser Game Agent",
@@ -87625,6 +87907,37 @@
       "summary": "READMEによると、CadQueryによるパラメトリックなコードCAD向けに、要件分析と部品分解、CadQueryコード生成、Assemblyの拘束配置、STL・STEPなどへのエクスポート、Gitによる設計版管理を支援する5つのスキルを含む。README記載の機能説明であり、実機での生成品質や製造適合性は確認してい"
     },
     {
+      "name": "pi-unhappy-index",
+      "genre": "coding-agent",
+      "url": "https://github.com/G36maid/pi-unhappy-index",
+      "repo": "G36maid/pi-unhappy-index",
+      "license": "unknown",
+      "stars": 6,
+      "language": "TypeScript",
+      "created": "2026-11-16",
+      "updated": "2026-12-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 30,
+      "size_kb": 57,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README中の誤検知率などの数値と挙動説明は作者のセッションでの計測・説明であり、独立検証ではない。ライセンスは確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123310342616862854"
+      ],
+      "fetched_at": "2026-12-24T22:27:34.877126+00:00",
+      "path": "entries/coding-agent/g36maid-pi-unhappy-index.md",
+      "summary": "Piのtool_resultフックで、bashによるcatからのリダイレクト書き込みやPythonによるファイル編集を検知して注意を送り、成功したeditまたはwriteで未解決の注意カウントを減らす。別拡張のedit復旧ラダーは、edit失敗時にreadを促し、同じパスで連続失敗するとread後にwriteで上書きす"
+    },
+    {
       "name": "Blip",
       "genre": "coding-agent",
       "url": "https://github.com/DoubleV840/blip",
@@ -87898,6 +88211,37 @@
       "fetched_at": "2026-12-24T04:14:36.796430+00:00",
       "path": "entries/coding-agent/arittra-bag-usageharbor.md",
       "summary": "Claude Code、Codex、Copilot CLIなどのプラン制限をアカウント別に表示し、制限のリセット時刻や現在の消費ペースで上限に達する見込みを確認できます。Claude Code、Codex、Gemini CLIの最新セッションを別アカウントのフォルダへコピーして続行する機能、通知、利用費の内訳、Reso"
+    },
+    {
+      "name": "cfgredact-cli",
+      "genre": "coding-agent",
+      "url": "https://github.com/ivaltryek/cfgredact-cli",
+      "repo": "ivaltryek/cfgredact-cli",
+      "license": "MIT",
+      "language": "Go",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはマスキングを best effort とし、YAMLのブロックスカラー、秘密情報キー配下のJSONオブジェクト、二重エスケープされたJSONなどを未対応としています。画像などの非テキスト、プロンプトに直接含めた秘密情報、未フィルタのツール出力も保護対象外です。Claude Codeではフックがクラッシュまたはタイムアウトすると元の出力が保持されます。README記載の機能・制約であり、独立した実機検証は行っていません。",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 22,
+      "created": "2026-10-29",
+      "updated": "2026-10-29",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123310342616862854"
+      ],
+      "fetched_at": "2026-12-24T22:27:29.897307+00:00",
+      "path": "entries/coding-agent/ivaltryek-cfgredact-cli.md",
+      "summary": "標準入力のテキストを読み、キーやトークンの形状に基づくマスクを適用して標準出力へ出します。JSONとYAMLには cfgredact による部分木の秘匿処理も適用します。Pi拡張はツール結果にCLIを実行し、CLIの失敗やタイムアウト時はテキスト出力を隠します。Claude Code用フックも用意されています。"
     },
     {
       "name": "ny-pi",
@@ -100345,6 +100689,37 @@
       "summary": "READMEによると、時間帯、上位足の方向、相関銘柄とのSMTダイバージェンス、IFVGへの戻りを条件に売買をシミュレーションする。部分決済と残りのポジションのストップ調整を設定できる。"
     },
     {
+      "name": "edyatl/qqe-mod",
+      "genre": "finance-quant",
+      "url": "https://github.com/edyatl/qqe-mod",
+      "repo": "edyatl/qqe-mod",
+      "license": "unknown",
+      "stars": 8,
+      "language": "Jupyter Notebook",
+      "created": "2023-03-05",
+      "updated": "2023-03-05",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 45,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはTA-Lib用Python wrapperの使用を記載しているが、インストール手順、対応環境、ライセンス条件、TradingView版との一致、実運用上の有効性はこの資料から確認できない。売買シグナルの効果は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/_zheergen/status/2133728414993625426"
+      ],
+      "fetched_at": "2026-12-24T22:05:42.740795+00:00",
+      "path": "entries/finance-quant/edyatl-qqe-mod.md",
+      "summary": "READMEに掲載されたQQE MODの説明では、RSIを平滑化して2組のQQE系列と適応型トレンドラインを計算し、RSI平滑値とボリンジャーバンドの条件を組み合わせて、条件一致時に青または赤のバーを表示する。READMEはPython portとTA-Lib用Python wrapperの利用を述べている。"
+    },
+    {
       "name": "Ghost Days / Proea Indicators",
       "genre": "finance-quant",
       "url": "https://github.com/srarr/proea-indicators",
@@ -100717,6 +101092,37 @@
       "fetched_at": "2026-12-24T19:28:55.446253+00:00",
       "path": "entries/finance-quant/episode-lab-tradingview-edge-pack.md",
       "summary": "READMEによると、暗号資産チャート向けのPine Script v6インジケーター8種類を収録。反転候補、出来高・値幅、複数時間足の圧力、現物と無期限先物のフロー、清算密度、注文ブロックや需給ゾーン、マクロ指標のリスクスコア、エントリー・損切り・利確ラインとアラートを扱う。これは作者が説明する機能で、分析の正確さや"
+    },
+    {
+      "name": "Waddah Attar Explosion V2 [SHK] の Python 移植",
+      "genre": "finance-quant",
+      "url": "https://github.com/edyatl/waddah-attar-explosion",
+      "repo": "edyatl/waddah-attar-explosion",
+      "license": "unknown",
+      "stars": 2,
+      "language": "Jupyter Notebook",
+      "created": "2023-04-18",
+      "updated": "2023-04-18",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 13,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは30分足向けと述べ、売買条件やパラメータ調整を説明していますが、バックテスト期間・手数料・検証条件・実績は確認できません。売買成績や利益を示す根拠として扱えません。ライセンスは不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/_zheergen/status/2133728414993625426"
+      ],
+      "fetched_at": "2026-12-24T22:06:59.063330+00:00",
+      "path": "entries/finance-quant/edyatl-waddah-attar-explosion.md",
+      "summary": "Waddah Attar Explosion V2 [SHK] 指標をPythonに移植したリポジトリです。README掲載の指標コードでは、MACDの変化を感度係数で調整した値、ボリンジャーバンド幅、ATR由来のDead Zoneを計算し、上昇・下降側の値と各ラインを出力します。READMEはこれらをトレンド方向や強"
     },
     {
       "name": "agentic-trader",
@@ -106280,6 +106686,37 @@
       "fetched_at": "2026-12-23T18:48:16.311742+00:00",
       "path": "entries/image-gen/thalismind-comfyui-pixel-art-nodes.md",
       "summary": "READMEによると、Solstice 62MまたはNyx Image 36Mで32×32の透過スプライトを生成できる。LoRAの読み込み、16タイルの地形セット生成、スプライトの整理用ノードも含む。リージョングリッド、アウトペイント、プロンプトブレンド、パレット指定、編集用ノードも紹介されている。"
+    },
+    {
+      "name": "Regional Boxes for Forge Neo",
+      "genre": "image-gen",
+      "url": "https://github.com/eduardoabreu81/sd-regional-boxes-neo",
+      "repo": "eduardoabreu81/sd-regional-boxes-neo",
+      "license": "AGPL-3.0",
+      "stars": 11,
+      "language": "JavaScript",
+      "created": "2026-10-15",
+      "updated": "2026-12-21",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 37,
+      "commit_cadence": "daily",
+      "commits_90d": 75,
+      "size_kb": 2206,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123313582259499190"
+      ],
+      "fetched_at": "2026-12-24T22:47:25.196553+00:00",
+      "path": "entries/image-gen/eduardoabreu81-sd-regional-boxes-neo.md",
+      "summary": "Forge Neo／reForge上で、画像モデル向けに領域ボックスを描き、モデルごとの形式に合わせたプロンプトを作成する。READMEでは、FLUX 3向け座標、Qwen-Image 2.1向け画像上のマーク、MOSS-Image向けレイアウト、Ming-Image向けレイヤー、Ideogram向けJSON capt"
     },
     {
       "name": "WhiteBox Live2D",
@@ -128918,6 +129355,37 @@
       "summary": "GGUFモデルをGPU上で動かすRust製の推論エンジン兼APIサーバー。独自のVulkan computeカーネルを使い、任意のHIPバックエンドとx86-64 CPUフォールバックも提供するとREADMEに記載されています。OpenAI互換のchat、completions、embeddings、audio API"
     },
     {
+      "name": "TokenWing",
+      "genre": "model-serving",
+      "url": "https://github.com/runmyai/tokenwing",
+      "repo": "runmyai/tokenwing",
+      "license": "MIT",
+      "stars": 123,
+      "language": "C++",
+      "created": "2026-11-09",
+      "updated": "2026-12-24",
+      "forks": 9,
+      "open_issues": 10,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 95,
+      "size_kb": 37037,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度やllama.cppとの出力差に関する記述はREADME作者の説明で、独立した実測としては確認していない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123320410809004320"
+      ],
+      "fetched_at": "2026-12-24T22:23:17.928185+00:00",
+      "path": "entries/model-serving/runmyai-tokenwing.md",
+      "summary": "READMEによると、Mixture-of-Experts（MoE）モデルの次層で使う専門家を予測し、NVMeからRAM/VRAMへ先読みして、メモリ容量を超えるモデルを実行する仕組みを提供する。README記載の機能には、専門家キャッシュ、空きRAMの弾力的利用、VRAMへの専門家保持、GPUレイヤー配置、複数GPU"
+    },
+    {
       "name": "Tencent Hy4 flash",
       "genre": "model-serving",
       "url": "https://github.com/Tencent-Hunyuan/Hy4-flash",
@@ -128947,6 +129415,35 @@
       "fetched_at": "2026-12-23T15:32:17.297222+00:00",
       "path": "entries/model-serving/tencent-hunyuan-hy4-flash.md",
       "summary": "公式READMEは、テキストと画像を入力として受け付け、テキストを生成するモデルと説明している。最大コンテキスト長は1,048,576トークンと記載。性能表や費用効率に関する記述は作者側の評価・主張であり、ここでは独立に確認していない。"
+    },
+    {
+      "name": "LLM Optimization Handbook",
+      "genre": "model-serving",
+      "url": "https://github.com/TensorTonic/llm-optimization-handbook",
+      "repo": "TensorTonic/llm-optimization-handbook",
+      "stars": 106,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 54,
+      "language": "unknown",
+      "created": "2026-10-21",
+      "updated": "2026-12-01",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2123344278537527719"
+      ],
+      "fetched_at": "2026-12-24T22:47:13.759392+00:00",
+      "path": "entries/model-serving/tensortonic-llm-optimization-handbook.md",
+      "summary": "LLM推論の基礎、量子化、KVキャッシュとAttention、GPUカーネル、バッチ処理、並列化、本番サービングまでの48トピックを案内する。各トピックに短い解説と、Python・CUDA・Tritonで実装してテストで確認する練習問題へのリンクがあるとREADMEに記載。"
     },
     {
       "name": "DMTP: A Better First Token for Block Drafting via MTP",
@@ -156279,6 +156776,37 @@
       "summary": "MAVLink対応ドローン向けの地上管制ステーション。自律ウェイポイント、測量、構造物スキャンのミッション計画・編集・実行、地図や計器とテレメトリのリアルタイム表示、センサー較正・無線・フライトモード・電源の機体設定、パラメーターの確認と編集、映像ストリーミングと録画、複数機の同時接続・監視、MAVLink Inspe"
     },
     {
+      "name": "SpatialLM",
+      "genre": "other",
+      "url": "https://github.com/manycore-research/SpatialLM",
+      "repo": "manycore-research/SpatialLM",
+      "license": "unknown",
+      "stars": 5214,
+      "language": "Python",
+      "created": "2025-03-14",
+      "updated": "2026-06-26",
+      "forks": 448,
+      "open_issues": 6,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 10367,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHubの取得済み情報でunknown。利用・再配布条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123332956492075230"
+      ],
+      "fetched_at": "2026-12-24T22:32:35.288464+00:00",
+      "path": "entries/other/manycore-research-spatiallm.md",
+      "summary": "3D点群を入力し、壁・ドア・窓などの建築要素や、カテゴリ付きの向き付き3D物体ボックスを含む構造化シーン情報を生成する。READMEでは、SpatialLM1.1のタスクとして構造化再構成、レイアウト推定、3D物体検出を案内し、物体ボックス推定では59種類の家具カテゴリから検出対象を指定できるとしている。"
+    },
+    {
       "name": "LDtk (Level Designer Toolkit)",
       "genre": "other",
       "url": "https://github.com/deepnight/ldtk",
@@ -158040,6 +158568,37 @@
       "fetched_at": "2026-12-14T10:47:54.594187+00:00",
       "path": "entries/other/rizinorg-rizin.md",
       "summary": "公式READMEによると、Rizinはバイナリ解析、コードの逆アセンブル、プログラムのデバッグ、フォレンジック、ディスクファイルを開けるスクリプト可能なコマンドライン16進エディタなどに使えるリバースエンジニアリングフレームワーク。rz-bin、rz-asm、rz-diff、rz-hash、rz-findなど用途別ツー"
+    },
+    {
+      "name": "LetRecovery",
+      "genre": "other",
+      "url": "https://github.com/NORMAL-EX/LetRecovery",
+      "repo": "NORMAL-EX/LetRecovery",
+      "license": "unknown",
+      "stars": 4301,
+      "language": "Rust",
+      "created": "2026-01-02",
+      "updated": "2026-12-12",
+      "forks": 440,
+      "open_issues": 6,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 16,
+      "size_kb": 31337,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "商用利用は禁止されています。実際の再インストールやディスク操作の安全性・動作は独立検証していません。READMEはCIで実ディスクへの書き込みや再起動を行わず、隔離環境での別途検証が必要としています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123323389758624057"
+      ],
+      "fetched_at": "2026-12-24T22:21:47.155572+00:00",
+      "path": "entries/other/normal-ex-letrecovery.md",
+      "summary": "公式READMEによると、Windowsの再インストール、システムバックアップ、オンラインでのシステムイメージ取得、ドライバーのエクスポート・インポート、ブート修復などを提供します。WIM、ESD、SWM、GHO、ISO形式を扱い、デスクトップ環境とWinPEに対応すると説明されています。"
     },
     {
       "name": "Yogurt",
@@ -177214,6 +177773,37 @@
       "summary": "READMEでは、SteamVRのLighthouseドライバーの置き換えとして動作し、SteamVRのほかMonado/WiVRn経由で利用できると説明されています。複数デバイスで共通のルーム情報を使うこと、追跡復帰、反射光や不良な光ヒットへの対処、高速移動時の追跡処理などの変更が挙げられています。Lighthous"
     },
     {
+      "name": "Rocky",
+      "genre": "other",
+      "url": "https://github.com/pelicanmapping/rocky",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "地図データの利用条件はデータソースごとに確認してください。READMEではOpenStreetMapの例に帰属表示を設定しています。",
+      "repo": "pelicanmapping/rocky",
+      "stars": 293,
+      "forks": 61,
+      "open_issues": 10,
+      "size_kb": 23787,
+      "language": "C++",
+      "created": "2022-11-10",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 8,
+      "commits_90d": 98,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/dextune/status/2123340504977092991"
+      ],
+      "fetched_at": "2026-12-24T22:44:20.877277+00:00",
+      "path": "entries/other/pelicanmapping-rocky.md",
+      "summary": "地理画像と標高データを使って2Dまたは3Dの地図を描画します。READMEにはTMS/XYZタイル、ローカルGeoTIFF、標高グリッド、複数画像レイヤーの合成、地物データの読み込み、座標系の変換・照会の例があります。"
+    },
+    {
       "name": "Vara",
       "genre": "other",
       "url": "https://github.com/akzhy/Vara",
@@ -187741,6 +188331,37 @@
       "fetched_at": "2026-12-21T20:12:18.042226+00:00",
       "path": "entries/other/copyleftdev-gavel.md",
       "summary": "READMEによると、jifは各レコードについてJevに質問し、yes/no判定、選択肢の分類、段階スコアを出力するコマンドです。選択肢ごとのファイル分割や、確率付き出力にも対応すると説明されています。作者は、入力順を保つこと、明示した上限を使うこと、判定不能時にレコードを通さないこと、判定の記録を残すことを設計上の性"
+    },
+    {
+      "name": "manga-panel-dataset-maker",
+      "genre": "other",
+      "url": "https://github.com/tori29umai0123/manga-panel-dataset-maker",
+      "repo": "tori29umai0123/manga-panel-dataset-maker",
+      "license": "MIT-0",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 15154,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/tori29umai/status/2133710978131066884"
+      ],
+      "fetched_at": "2026-12-24T22:09:12.546899+00:00",
+      "path": "entries/other/tori29umai0123-manga-panel-dataset-maker.md",
+      "summary": "漫画のコマを合成し、レイヤー分解と領域・bbox検出に使える学習データを生成する。完成画像、透過レイヤー、ラベル、重なりと話者の関係を出力する。"
     },
     {
       "name": "no-anthropic-headers",
@@ -202839,6 +203460,35 @@
       "summary": "C++製のspeech.cppで、テキスト音声合成、録音・マイク音声の認識、音声区間検出、話者ダイアライゼーション、音声強調を行う。READMEのモデル一覧には、日本語対応のHaas認識モデルとhaas-ja-v1.5（ファイル指定）が掲載されている。"
     },
     {
+      "name": "Gentle Voice",
+      "genre": "tts-audio",
+      "url": "https://github.com/efolchmontiel/gentle-voice",
+      "repo": "efolchmontiel/gentle-voice",
+      "stars": 7,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 2064,
+      "language": "TypeScript",
+      "created": "2026-10-19",
+      "updated": "2026-10-29",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 72,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123310342616862854"
+      ],
+      "fetched_at": "2026-12-24T22:27:15.152740+00:00",
+      "path": "entries/tts-audio/efolchmontiel-gentle-voice.md",
+      "summary": "Piでマイク入力、音声認識、返答の読み上げを使う会話用パッケージです。会話、ディクテーション、読み上げ専用の3モードがREADMEに記載されています。"
+    },
+    {
       "name": "Voxarium",
       "genre": "tts-audio",
       "url": "https://github.com/AhmadMansy/voxarium",
@@ -215312,6 +215962,37 @@
       "summary": "HTML/CSSで16:9の図カードを作成し、HyperFrames/GSAPまたは他のWebレンダリング方式で簡単な動きを付け、FFmpegで映像と音声を合成してMP4動画を作成する。音声ファイルがない場合は無音の仮音声で手順を試せる。"
     },
     {
+      "name": "ComfyUI LongCat Avatar 1.6 (PixelAI Labs)",
+      "genre": "video-gen",
+      "url": "https://github.com/Pixelailabs/ComfyUI-LongCat-Avatar-PixelAILabs",
+      "repo": "Pixelailabs/ComfyUI-LongCat-Avatar-PixelAILabs",
+      "license": "MIT",
+      "stars": 16,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-11-18",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 13629,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "RTX 5090での速度・メモリ値、低VRAM/RAM時の挙動、未テストGPUでの動作は作者のREADME記載であり、独立確認されていない。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/toyxyz3/status/2123334489371988452"
+      ],
+      "fetched_at": "2026-12-24T22:36:56.467455+00:00",
+      "path": "entries/video-gen/pixelailabs-comfyui-longcat-avatar-pixelailabs.md",
+      "summary": "ComfyUIにLongCat-Video-Avatar 1.6用ノードを追加し、写真1枚と音声からリップシンクするアバター動画を生成するワークフローを提供。READMEには1.5/1.6、INT8/bf16の読み込み、音声特徴量化、任意のボーカル抽出、ウィンドウ単位の動画生成が記載されている。"
+    },
+    {
       "name": "Kawaii Shorts",
       "genre": "video-gen",
       "url": "https://github.com/Fukahi/kawaii-shorts",
@@ -218155,6 +218836,37 @@
       "fetched_at": "2026-12-22T04:13:50Z",
       "path": "models/video-gen/comfy-org-pan2.md",
       "summary": "X投稿者は、PAN 2をComfyUIで利用できるようになったと述べ、画像とテキストによる観測（画像は任意）とテキストで記述した行動から、行動後の状態を動画としてシミュレーションすること、概念推論にLLM、知覚推論に29B MMDiTを使うことを紹介している。IFMのモデルカードも、任意の開始画像とテキスト記述の行動を"
+    },
+    {
+      "name": "PAN 2 for Forge Neo",
+      "genre": "video-gen",
+      "url": "https://github.com/eduardoabreu81/pan2-forge-neo",
+      "repo": "eduardoabreu81/pan2-forge-neo",
+      "license": "AGPL-3.0",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-12",
+      "updated": "2026-12-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 23,
+      "size_kb": 10186,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではWork in progressとされている。PAN 2は29 billion parametersで、大容量GPUメモリとシステムRAMが必要と記載されているが、必要量は示されていない。実機での動作は未確認。",
+      "type": "repo",
+      "added": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123313582259499190"
+      ],
+      "fetched_at": "2026-12-24T22:47:13.749368+00:00",
+      "path": "entries/video-gen/eduardoabreu81-pan2-forge-neo.md",
+      "summary": "Forge NeoまたはreForge上でPAN 2とFastPAN2を使い、テキストから、または画像を先頭フレームとして動画を生成する拡張。READMEは最大20秒、24 FPS、MP4出力を説明している。FastPAN2は8ステップで動作すると記載。"
     },
     {
       "name": "PhospheneでMiniMax H3とLTX-2.5をMac上で動かす方法・対応メモリと利用者集計ベンチマーク",
