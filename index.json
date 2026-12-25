@@ -1,5 +1,5 @@
 {
-  "count": 8806,
+  "count": 8822,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -28032,6 +28032,37 @@
       "fetched_at": "2026-12-16T18:47:57.389017+00:00",
       "path": "entries/agent-framework/tencent-loopforge.md",
       "summary": "公式READMEによると、LoopForgeはセルフホスト型のコーディングエージェント用ワークスペースです。チャット経由でMain Botに依頼する方法と、Agent・Script・Human-gate・sub-LOOPのノードを順に実行する再利用可能なLOOPの方法があります。READMEは、Dockerサンドボック"
+    },
+    {
+      "name": "AgentScope Java 2.0",
+      "genre": "agent-framework",
+      "url": "https://github.com/agentscope-ai/agentscope-java",
+      "license": "Apache-2.0",
+      "stars": 6738,
+      "language": "Java",
+      "created": "2025-09-23",
+      "updated": "2026-12-25",
+      "forks": 1762,
+      "open_issues": 1394,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 77037,
+      "archived": false,
+      "repo": "agentscope-ai/agentscope-java",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2136332738273980469"
+      ],
+      "fetched_at": "2026-12-25T11:33:59.959649+00:00",
+      "path": "entries/agent-framework/agentscope-ai-agentscope-java.md",
+      "summary": "Javaで分散型・エンタープライズ向けエージェントを構築するためのフレームワーク。READMEによると、型付きイベントストリームによるリアルタイムUI連携とHuman-in-the-loop、ツール呼び出しの許可・ユーザー承認要求・拒否、Middlewareによるフック処理、ローカル・Docker・Kubernetes"
     },
     {
       "name": "Genkit",
@@ -58352,6 +58383,22 @@
       "path": "articles/2026-12-18-author-nuke-nuke-flow.md"
     },
     {
+      "name": "Nuke プラグイン NSVFX-Matte: 点や箱で選んだ物体を SAM 2・SAM 3.1 で追跡し、ロトスコープのマットを作る",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/nsvfx-matte",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136325660922818997"
+      ],
+      "fetched_at": "2026-12-25T11:34:19.965749+00:00",
+      "path": "articles/2026-12-21-author-nuke-nsvfx-matte-sam-2-sam-3.1.md"
+    },
+    {
       "name": "Nuke 用ノード Generation Fill：Mac 上の FLUX.2 [klein] 4B によるインペインティング",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/yt-och67qi2cue",
@@ -79702,6 +79749,37 @@
       "summary": "READMEによると、documd-visualsは31の目的領域、183のシナリオ、242の図表例を案内するAgent Skills形式のパッケージです。PlantUML、Vega/Vega-Lite、ECharts、Infographic、HTMLを使う作図例を示し、Markdown内の図表ソースを編集できる形で記"
     },
     {
+      "name": "Alma",
+      "genre": "coding-agent",
+      "url": "https://github.com/yetone/alma",
+      "repo": "yetone/alma",
+      "license": "MIT",
+      "stars": 3428,
+      "language": "Go",
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "forks": 556,
+      "open_issues": 88,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 403704,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿ではiOS・Android対応と説明されている。READMEはiPhoneとAndroidを挙げ、iPhone版はTestFlight betaと記載。対応状況の詳細はREADMEの範囲で確認。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2136295878394552586"
+      ],
+      "fetched_at": "2026-12-25T11:29:11.683161+00:00",
+      "path": "entries/coding-agent/yetone-alma.md",
+      "summary": "Claude Code、Codex、pi agentをチャットとして表示し、どのエージェントが応答を必要としているかを知らせる。デスクトップまたはスマートフォンから応答できる。独自エージェント、主要モデルプロバイダー、Skills、MCP、内蔵ブラウザー、ローカルメモリーも備えるとREADMEに記載。"
+    },
+    {
       "name": "Antigravity CLI",
       "genre": "coding-agent",
       "url": "https://github.com/google-antigravity/antigravity-cli",
@@ -84060,6 +84138,35 @@
       "last_release_at": "",
       "path": "entries/coding-agent/nicholasspisak-second-brain.md",
       "summary": "raw/フォルダの素材をエージェントが構造化Wikiページにまとめ、相互参照とインデックスを維持する。Obsidianで閲覧し、クエリやWikiの健全性確認を行うための4つのスキルを提供する。"
+    },
+    {
+      "name": "Computer Repair Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/88lin/computer-repair-skill",
+      "repo": "88lin/computer-repair-skill",
+      "license": "AGPL-3.0",
+      "stars": 775,
+      "language": "Python",
+      "created": "2026-07-26",
+      "updated": "2026-12-24",
+      "forks": 76,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 852,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123665143766933990"
+      ],
+      "fetched_at": "2026-12-25T11:29:10.257123+00:00",
+      "path": "entries/coding-agent/88lin-computer-repair-skill.md",
+      "summary": "READMEでは、Windows・macOS・Linuxおよび複数OS共通のコンピューター診断・修復手順を提供すると説明されています。ネットワーク、性能、ストレージ、アプリ、起動、セキュリティなどの領域を対象とし、64個の専門Playbookを問題に応じて読み込む構成とされています。作者の説明では、証拠を先に確認し、変"
     },
     {
       "name": "Product Engineering",
@@ -96650,6 +96757,37 @@
       "summary": "Piのコンテキストを管理する拡張。標準のAdaptiveモードはコンテキストの増加量に応じて要約の開始時点を調整する。任意のFreehandモードでは、モデルが選んだシェル出力やプレーンテキストの応答を要約・非表示・復元できる。元の出力はログに残るため、機密情報の削除には使えない。"
     },
     {
+      "name": "Pocket Studio",
+      "genre": "coding-agent",
+      "url": "https://github.com/wazzapsenk/pocket-studio",
+      "repo": "wazzapsenk/pocket-studio",
+      "license": "unknown",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 3,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 32135,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEではライセンス条件を確認できず、GitHub API上のライセンスもunknown。投稿のMIT表記は確認できていない。約100分・約21 USDはREADMEにある作者の制作例で、独立実測ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/CY160909/status/2136298888936169593"
+      ],
+      "fetched_at": "2026-12-25T11:29:22.418988+00:00",
+      "path": "entries/coding-agent/wazzapsenk-pocket-studio.md",
+      "summary": "Claude Code内でゲーム制作の依頼を計画に分解し、28の専門ロールへ割り当て、報告と証拠を確認する。READMEは証拠の例としてスクリーンショット、動画、テスト実行結果、ログを挙げ、成果物を作成していない別ロールによるレビューも説明している。"
+    },
+    {
       "name": "Taaruu",
       "genre": "coding-agent",
       "url": "https://github.com/nosleepman1/taaruu",
@@ -102688,6 +102826,24 @@
       "path": "articles/2026-11-25-author-introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs.md"
     },
     {
+      "name": "Kotoba音声モデルの性能を「グッドアンサー」で比較した投稿",
+      "genre": "eval",
+      "url": "https://x.com/hirok10ka/status/2123665461619605855",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較したモデル・APIの版、音声データ、評価方法、具体的な処理時間・単価は投稿に記載がなく、結果の再現性や一般化可能性は未確認。投稿者の評価・予想として扱う。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hirok10ka/status/2123665461619605855"
+      ],
+      "fetched_at": "2026-12-25T11:29:47.391274+00:00",
+      "path": "articles/2026-11-20-author-kotoba.md"
+    },
+    {
       "name": "LLMは令和8年の税金を計算できるか — 正解を計算エンジンに作らせた120問のベンチマーク",
       "genre": "eval",
       "url": "https://zenn.dev/aioneautopilot/articles/jp-tax-bench-reiwa8",
@@ -106439,6 +106595,37 @@
       "summary": "株価、チャート、財務情報、提出書類、オプション、ニュース、ポートフォリオをキーボード操作で扱う金融端末です。端末、デスクトップアプリ、ブラウザで利用できます。出典: https://github.com/gloom-sh/gloomberb"
     },
     {
+      "name": "FinGenius",
+      "genre": "finance-quant",
+      "url": "https://github.com/HuaYaoAI/FinGenius",
+      "repo": "HuaYaoAI/FinGenius",
+      "license": "GPL-3.0",
+      "stars": 2759,
+      "language": "Python",
+      "created": "2025-05-20",
+      "updated": "2025-08-06",
+      "forks": 763,
+      "open_issues": 44,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3046,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿本文はChartDeskというTradingView系チャート端末の機能を主張していますが、対象リポジトリのREADMEはFinGeniusというA株向けAI金融分析プラットフォームを説明しています。投稿にあるチャート端末の機能はこのREADMEから確認できません。 投稿本文はChartDeskというTradingView系チャート端末を説明していますが、対象リポジトリのREADMEはFinGeniusというA株向けAI金融分析プラットフォームを説明しています。投稿にあるチャート機能、対応市場、価格アラート、オプション分析、財務情報、マクロデータ、ポートフォリオ機能は、このREADMEでは確認できません。README記載のAI分析出力は投資助言ではなく、README自身が学習・研究用途としています。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/_zheergen/status/2136339077225971953"
+      ],
+      "fetched_at": "2026-12-25T11:33:44.611993+00:00",
+      "path": "entries/finance-quant/huayaoai-fingenius.md",
+      "summary": "READMEによると、FinGeniusはA株向けのAI金融分析プラットフォームです。Research環境で複数の分析エージェントが調査し、Battle環境で複数ラウンドの議論と投票を行い、HTMLレポートを生成すると説明されています。READMEは、舆情・游资・風控・技術・チップ・大口注文の異動を扱う6エージェントを"
+    },
+    {
       "repo": "skfolio/skfolio",
       "name": "skfolio",
       "genre": "finance-quant",
@@ -109327,6 +109514,37 @@
       "fetched_at": "2026-12-23T22:21:57.199744+00:00",
       "path": "entries/finance-quant/chris-c-thomas-chrd-tradingview-pine-scripts.md",
       "summary": "READMEによると、Trend Compassでトレンドの段階、Bottom Level Finderで調整時の価格水準、Market Monitorで複数銘柄の方向性スコアを表示する。Intraday Analystには株式・ETF向けと現物指数向けの構成がある。"
+    },
+    {
+      "name": "ChartDesk",
+      "genre": "finance-quant",
+      "url": "https://github.com/0xh0ll0w/ChartDesk",
+      "repo": "0xh0ll0w/ChartDesk",
+      "license": "AGPL-3.0",
+      "stars": 34,
+      "language": "JavaScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-13",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 18333,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、この版のネイティブWindows/Linux動作とデスクトップインストールは未検証です。市場データの一部に遅延があるという投稿者の説明は、添付READMEからは確認できません。金融データの正確性や分析結果の有効性も独立検証されていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/_zheergen/status/2136339077225971953"
+      ],
+      "fetched_at": "2026-12-25T11:33:30.063703+00:00",
+      "path": "entries/finance-quant/0xh0ll0w-chartdesk.md",
+      "summary": "チャート（11種類、テクニカル指標29種、描画ツール18種、同期チャート最大4面）、最大200件のアラート、ポートフォリオ管理、オプション情報、ファンダメンタルズ、マクロ指標、ニュース、カレンダー、リスク分析、売買記録を一つのアプリで扱うとREADMEに記載されています。アラートのTelegram通知は任意設定です。ブ"
     },
     {
       "name": "Forecast Evaluation Package",
@@ -130035,6 +130253,37 @@
       "summary": "READMEでは、知識をMarkdownファイルとして保存し、AIと人間が同じファイルを読み書きできると説明されています。観察記録とwikilinksによる知識グラフ、意味検索、任意のcross-encoder reranking、MCP経由のAIクライアント連携を提供します。"
     },
     {
+      "name": "API Anything",
+      "genre": "mcp-server",
+      "url": "https://github.com/goodnight000/api-anything",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、同梱サイトの一部の操作にはブラウザーまたはサインインが必要。掲載された機能や例の実機での再現性は独立確認していない。",
+      "repo": "goodnight000/api-anything",
+      "stars": 4687,
+      "forks": 615,
+      "open_issues": 7,
+      "size_kb": 20044,
+      "language": "TypeScript",
+      "created": "2026-09-27",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2136349124417188139"
+      ],
+      "fetched_at": "2026-12-25T11:25:05.979986+00:00",
+      "path": "entries/mcp-server/goodnight000-api-anything.md",
+      "summary": "公式READMEは、Webサイト自身がデータ取得に使うリクエストを学習し、エージェント、ターミナル、コードから呼び出してJSONを得るツールと説明している。Google Maps、Flights、YouTube、Xなどの同梱サイト例を掲載。新しいサイトの学習ではChromiumブラウザーを使うと記載されている。"
+    },
+    {
       "name": "Excel MCP Server",
       "genre": "mcp-server",
       "url": "https://github.com/haris-musa/excel-mcp-server",
@@ -132733,6 +132982,37 @@
       "fetched_at": "2026-12-14T11:03:04.066965+00:00",
       "path": "entries/mcp-server/hyunseob-droidpod.md",
       "summary": "公式READMEでは、予備のAndroid端末をリモートMCPサーバーにし、エージェントからネイティブアプリを開く、画面を読む、通知に返信する、といった操作を行う用途が説明されています。通知Webhookで選択したアプリの通知を指定先へ転送する機能も記載されています。これらはREADMEの説明であり、独立した動作確認で"
+    },
+    {
+      "name": "trace-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/nikolai-vysotskyi/trace-mcp",
+      "repo": "nikolai-vysotskyi/trace-mcp",
+      "license": "MIT",
+      "stars": 212,
+      "language": "TypeScript",
+      "created": "2026-04-03",
+      "updated": "2026-12-25",
+      "forks": 3,
+      "open_issues": 13,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 62924,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の86.9%削減は作者側が報告した測定値。品質評価は別の古いプロンプトセットで実施され、現行の再梱包コンテキストでは再測定されていないとREADMEに注記がある。リンク先の方法・再現条件は今回の添付資料に含まれず未確認。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2136406986346643592"
+      ],
+      "fetched_at": "2026-12-25T11:26:48.178413+00:00",
+      "path": "entries/mcp-server/nikolai-vysotskyi-trace-mcp.md",
+      "summary": "READMEによると、trace-mcpはコードベースをインデックス化し、エージェントが参照する依存関係の回答をMCPサーバーとして提供する。READMEは183 tools、81 languages、91 framework integrationsを掲げている。デスクトップアプリは同じインデックスをGPUグラフエク"
     },
     {
       "name": "Moodle-MCP",
@@ -145423,6 +145703,30 @@
       "fetched_at": "2026-12-15T08:43:22Z",
       "path": "models/model-serving/axion1-0-axion-1.0-35b.md",
       "summary": "モデルカードは、科学的推論、情報探索、ツールを用いた問題解決向けのモデルと説明している。モデルカード記載のベンチマーク比較では、Axion 1.0-35Bの reproduction checkpoint の結果としてHLE 52.8、BMB 35.3、SEAL-0 60.4、HiPhO 45.9、FS Olympia"
+    },
+    {
+      "name": "BackBox LLM 1.0 9B GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/backbox-labs/BackBox-LLM-1.0-9B-GGUF",
+      "model": "backbox-labs/BackBox-LLM-1.0-9B-GGUF",
+      "license": "cc-by-nd-4.0",
+      "downloads": 1,
+      "likes": 6,
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CyberMetric-500などのベンチマーク値はBackBox Labsの報告で、独立再測定ではない。知識問題の結果であり、実際のセキュリティ診断での有効性を示すものではない。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2136326080613290280"
+      ],
+      "fetched_at": "2026-12-25T11:19:29Z",
+      "path": "models/model-serving/backbox-labs-backbox-llm-1.0-9b-gguf.md",
+      "summary": "BackBox Labsは、端末でのセキュリティ作業向けの約9Bモデルとして公開。OpenAI Chat Completions APIのネイティブtool callsに対応し、エージェントクライアントがツールを渡すと、モデルがtool callを返す。実行するかどうかはクライアントが判断し、実行結果をモデルに戻して次"
     },
     {
       "name": "Blackfrost-AI/Cyber-Frost-35B",
@@ -196784,6 +197088,37 @@
       "summary": "READMEによると、英語の客観式問題を練習し、年別の問題やランダムな篇目を解いて採点できます。誤答の記録・再演習、単語帳、モデルを使った誤答分析や単語翻訳、Word/PDFの問題草稿取り込み、ESQ形式での問題共有を備えています。モデルを使わない基本的な練習と採点も可能と説明されています。"
     },
     {
+      "name": "playload",
+      "genre": "other",
+      "url": "https://github.com/kitao/playload",
+      "repo": "kitao/playload",
+      "license": "MIT",
+      "stars": 128,
+      "language": "JavaScript",
+      "created": "2026-10-06",
+      "updated": "2026-12-19",
+      "forks": 6,
+      "open_issues": 1,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 63555,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは対応環境・実行条件・依存関係の詳細を確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123665141896302682"
+      ],
+      "fetched_at": "2026-12-25T11:19:45.823734+00:00",
+      "path": "entries/other/kitao-playload.md",
+      "summary": "ゲームをURLとして共有できる小型ゲームエンジン。READMEにはコードエディターと実行中のGlyph Questの画面例、ゲームAPIとZX 128 PLAYサウンドのチートシート、URL内にソースを含むプレイ可能なゲーム・サウンド例が示されている。入力は4方向と2ボタン。"
+    },
+    {
       "name": "VictorLoad",
       "genre": "other",
       "url": "https://github.com/Victor-Go/VictorLoad",
@@ -198638,6 +198973,37 @@
       "summary": "アイコンの編集と複数サイズでのプレビュー、切り取り・コピー・貼り付け、操作の取り消し・やり直しが可能。アイコンセットを.rgiで保存・読み込みでき、.hまたは白黒PNGに書き出せる。コマンドラインによる一括変換もREADMEに記載されている。"
     },
     {
+      "name": "ratnes",
+      "genre": "other",
+      "url": "https://github.com/mikolalysenko/ratnes",
+      "repo": "mikolalysenko/ratnes",
+      "license": "MIT",
+      "stars": 68,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 29,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 29077,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "検証数値や実機との一致、掲載された最速記録はREADMEにある作者側の主張であり、ここでは独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2136325209808633879"
+      ],
+      "fetched_at": "2026-12-25T11:34:41.189231+00:00",
+      "path": "entries/other/mikolalysenko-ratnes.md",
+      "summary": "READMEによると、NES全体をCPUサイクルとPPUドット単位で進める形式モデルおよびエミュレーターを提供する。探索には任意の未信頼ツールを使い、下限証明の受理には形式検証済みチェッカーを使う構成を説明している。"
+    },
+    {
       "name": "GA-SDK-GODOT",
       "genre": "other",
       "url": "https://github.com/GameAnalytics/GA-SDK-GODOT",
@@ -200426,6 +200792,37 @@
       "fetched_at": "2026-12-19T06:20:49.972459+00:00",
       "path": "entries/other/shawnyeager-unlist.md",
       "summary": "people-searchサイトへのオプトアウト依頼を進めるための手順、サイト一覧、状態管理用スクリプトを提供する。READMEによると、Grok Botが手順に従ってフォームを送信し、送信内容を記録する。スクリプト自体はフォーム送信やサイト閲覧を行わず、手紙の生成と進捗管理を担う。"
+    },
+    {
+      "name": "Atrio",
+      "genre": "other",
+      "url": "https://github.com/Unity-Technologies/Unity-Atrio-Demo",
+      "repo": "Unity-Technologies/Unity-Atrio-Demo",
+      "license": "unknown",
+      "stars": 30,
+      "language": "C#",
+      "created": "2026-11-04",
+      "updated": "2026-12-10",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 5459,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上のライセンス情報はunknown。READMEにあるBuilding Blocksコンポーネントはearly previewで、名称・API・ワークフローが変更される可能性がある。README記載の機能説明は作者による説明であり、独立した実機検証ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123665393638396222"
+      ],
+      "fetched_at": "2026-12-25T11:30:02.384524+00:00",
+      "path": "entries/other/unity-technologies-unity-atrio-demo.md",
+      "summary": "READMEでは、Unity URPのSurface Cache Global Illumination（SCGI）、Screen Space Reflections（SSR）、Ground Truth Ambient Occlusion（GTAO）、Slope-Scale Depth Biasを使うサンプルシーンと説"
     },
     {
       "name": "DRAW",
@@ -208607,6 +209004,30 @@
       "fetched_at": "2026-12-25T07:27:11Z",
       "path": "models/other/internlm-sage-s2.1-flash.md",
       "summary": "公式カードによると、科学データと自然言語指示を組み合わせ、分子グラフ、結晶構造、タンパク質配列・三次元構造などを扱う。予測、分類、部位の特定、定量分析、構造推論を想定。検索・プログラミング・外部ツールを組み合わせた研究作業も対象とする。"
+    },
+    {
+      "name": "Sage-NCP-Preview-9B-Base",
+      "genre": "other",
+      "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base",
+      "model": "internlm/Sage-NCP-Preview-9B-Base",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿で触れている192K・256K入力の測定値は、公式資料が示すBaseの学習済みコンテキスト長8,192トークンを大きく超える。公式資料はこの長さでの測定を報告しているが、Baseをその長さで使う際の性能・品質は保証されていない。",
+      "downloads": 22,
+      "likes": 2,
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2136261895984189595"
+      ],
+      "fetched_at": "2026-12-25T11:30:38Z",
+      "path": "models/other/internlm-sage-ncp-preview-9b-base.md",
+      "summary": "テキスト生成と追加学習向けのBaseモデル。InternLMのモデル資料によると、次トークン予測に加え、続く4トークンの概念表現を予測するNext Concept Prediction（NCP）を採用している。"
     },
     {
       "type": "model",
@@ -234750,6 +235171,37 @@
       "fetched_at": "2026-12-23T11:07:41.633982+00:00",
       "path": "entries/video-gen/pixverseai-enterprise.md",
       "summary": "テキスト、画像、複数の参照素材から動画を生成できる。READMEでは首尾フレーム指定と動画延長の既定モデルはV6。DSH、CLI、MCPから利用する手順がある。"
+    },
+    {
+      "name": "H3Remover",
+      "genre": "video-gen",
+      "url": "https://github.com/chenkangjie1123/H3Remover",
+      "repo": "chenkangjie1123/H3Remover",
+      "license": "unknown",
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-11-28",
+      "open_issues": 1,
+      "commit_cadence": "weekly",
+      "size_kb": 76941,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はMiniMax-H3ベースと説明するが、READMEの推論用ベース重みはRef2VAと記載されている。READMEの記述に合わせて本文を修正。 READMEではアダプターとRef2VAベースモデルの配布ページでライセンスへの同意が必要になる場合があると記載。リポジトリ自体のコードライセンスはREADMEに記載がなく、利用条件は不明。投稿文の「MiniMax-H3-based」という説明はREADMEのRef2VAベースモデル記載と食い違う。README記載の手順・機能は独立実測されていない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 29,
+      "forks": 0,
+      "commits_30d": 8,
+      "commits_90d": 27,
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123672697422958662"
+      ],
+      "fetched_at": "2026-12-25T11:33:34.038985+00:00",
+      "path": "entries/video-gen/chenkangjie1123-h3remover.md",
+      "summary": "動画と白黒マスクを入力し、白で指定した物体を除去してMP4を出力する推論コードを含む。READMEは、物体と関連する視覚効果を除去し、周囲のシーンを保つことを目的・機能として説明している。ローカルGradioエディター、例動画とマスク、任意の自動マスク機能も案内されている。これらの効果はREADMEの説明であり、独立実"
     },
     {
       "type": "repo",
