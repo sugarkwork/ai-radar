@@ -1,5 +1,5 @@
 {
-  "count": 8614,
+  "count": 8632,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14818,6 +14818,38 @@
       "summary": "公式READMEによると、コーディングエージェント向けのスキルとして、パーツごとのボクセル素材を使うアニメーション可能な3Dピクセルアートを作成するためのレシピを提供します。READMEはWebGL2 / Three.js、Godot 4、Unity 6 URP、Blender 5向けのアダプターを挙げています。これら"
     },
     {
+      "name": "ComfyUI Blender Toolbox",
+      "genre": "3d-motion",
+      "url": "https://github.com/GeekatplayStudio/ComfyUI_Blender_toolbox",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "READMEは生成コードの非隔離実行を明示している。悪意あるコードの存在は確認していないため、悪性判定には実装確認が必要。 AI Scene Builderは生成したPythonをBlender内で実行し、サンドボックスはない。READMEによればdry_runで事前確認でき、開いているBlenderへの実行は初期状態で無効。CHORDは別途ライセンスへの同意が必要なゲート付きモデル。",
+      "repo": "GeekatplayStudio/ComfyUI_Blender_toolbox",
+      "stars": 39,
+      "forks": 2,
+      "open_issues": 1,
+      "size_kb": 2685,
+      "language": "Python",
+      "created": "2026-01-05",
+      "updated": "2026-09-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133442067040698591"
+      ],
+      "fetched_at": "2026-12-25T07:32:55.303136+00:00",
+      "path": "entries/3d-motion/geekatplaystudio-comfyui_blender_toolbox.md",
+      "summary": "READMEによれば、BlenderとComfyUI間のメッシュ・UV転送、PBRマップ抽出、360度画像の継ぎ目補修、HDRIや地形のプレビューに対応する。Tripo3D経由のリグ・アニメーションと、ローカルのメッシュ処理・FBX書き出しも紹介している。"
+    },
+    {
       "name": "Create Blender Story Video",
       "genre": "3d-motion",
       "url": "https://github.com/yoruuuchan/create-blender-story-video",
@@ -19914,6 +19946,37 @@
       "fetched_at": "2026-11-06T21:06:07Z",
       "path": "links/3d-motion/hyzcluster.github.io-hairdeck.md",
       "summary": "ゲームやアバターの髪を作る「ヘアカード」(アーティストが配置するリボン状メッシュ) を、キャラクター画像1枚から自動生成する研究プロジェクト。"
+    },
+    {
+      "name": "Homunculus",
+      "genre": "3d-motion",
+      "url": "https://github.com/So-bonkers/Homunculus",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはv2.0を記載。UltraTexで使用するFLUX.2 Kleinのベースモデルは非商用ライセンスとされる。各外部モデルの利用条件と必要なGPUメモリの詳細は添付範囲では未確認。",
+      "repo": "So-bonkers/Homunculus",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 53572,
+      "language": "Python",
+      "created": "2026-10-06",
+      "updated": "2026-11-16",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133426970679468125"
+      ],
+      "fetched_at": "2026-12-25T07:33:20.383296+00:00",
+      "path": "entries/3d-motion/so-bonkers-homunculus.md",
+      "summary": "キャラクター画像、正面・左・背面・右の4面図、またはSTL・OBJ・PLY・GLB・FBXの3Dモデルを入力できる。READMEによると、52ボーンのMixamo形式の骨格とスキンウェイトを付与し、動画やテキストから動作を設定する。指のポーズ編集、部分的な形状修復、再テクスチャにも対応する。"
     },
     {
       "name": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
@@ -42401,6 +42464,22 @@
       "path": "articles/2026-12-21-author-anthropic-ships-claude-opus-5.6-and-sonnet-5.6-amid-backlash-over-its-pretrainin.md"
     },
     {
+      "name": "Anthropic, PBC 最終目論見書（Form 424B4）",
+      "genre": "article",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2123561098360094781"
+      ],
+      "fetched_at": "2026-12-25T07:28:37.085646+00:00",
+      "path": "articles/2026-11-19-author-anthropic-pbc-form-424b4.md"
+    },
+    {
       "name": "Anthropic’s IPO Is Said to Be Multiple Times Oversubscribed",
       "genre": "article",
       "url": "https://www.bloomberg.com/news/articles/2026-11-11/anthropic-s-mega-ipo-is-said-to-be-multiple-times-oversubscribed",
@@ -42774,6 +42853,22 @@
       ],
       "fetched_at": "2026-12-21T01:34:54.194340+00:00",
       "path": "articles/2026-12-18-author-artificial-analysis-releases-intelligence-index-v5.1.md"
+    },
+    {
+      "name": "As Meta bets big on Muse AI agent, early safety mishaps surface",
+      "genre": "article",
+      "url": "https://www.fidelity.com/news/article/company-news/202611180600RTRSNEWSCOMBINED_L6N46Y1DP_1",
+      "published": "2026-11-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2123561098360094781"
+      ],
+      "fetched_at": "2026-12-25T07:23:13.555732+00:00",
+      "path": "articles/2026-11-18-author-as-meta-bets-big-on-muse-ai-agent-early-safety-mishaps-surface.md"
     },
     {
       "name": "As decision model use skyrockets, is customization the next frontier?",
@@ -48751,6 +48846,22 @@
       "path": "articles/2026-12-22-author-fusespec-draft-and-verify-in-parallel-with-a-unified-model-for-efficient-self-sp.md"
     },
     {
+      "name": "GC26/9: Cyber risk and resilience management",
+      "genre": "article",
+      "url": "https://www.fca.org.uk/publication/guidance-consultation/gc26-9.pdf",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2123561098360094781"
+      ],
+      "fetched_at": "2026-12-25T07:24:50.611650+00:00",
+      "path": "articles/2026-11-19-author-gc26-9-cyber-risk-and-resilience-management.md"
+    },
+    {
       "name": "GCSA Insight: How 10.39 million USDC from Lighter flowed out through public pools",
       "genre": "article",
       "url": "https://media.gcsa.com/en-US/news-3731141",
@@ -49999,6 +50110,24 @@
       "path": "articles/2026-11-17-lucas-ropek-google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases.md"
     },
     {
+      "name": "Google gives Gemini the ability to use your Mac for you",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "TechCrunchは発表時の対象を米国・英語としている。確認時のGoogleヘルプでは日本を含む6か国・英語と記載されている。日本語での操作対応は確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Romka2x/status/2123561098360094781"
+      ],
+      "fetched_at": "2026-12-25T07:23:38.849036+00:00",
+      "path": "articles/2026-11-19-author-google-gives-gemini-the-ability-to-use-your-mac-for-you.md"
+    },
+    {
       "name": "Google now allows users to bring their memories and chat history from other AI apps to Gemini",
       "genre": "article",
       "url": "https://www.thetechoutlook.com/news/apps/google-now-allows-users-to-bring-their-memories-and-chat-history-from-other-ai-apps-to-gemini/",
@@ -50511,6 +50640,22 @@
       ],
       "fetched_at": "2026-12-22T10:12:01.057691+00:00",
       "path": "articles/2026-11-13-author-h3gif-1-gif-comfyui.md"
+    },
+    {
+      "name": "HMPPS: Risk of Reoffending Tools",
+      "genre": "article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/hmpps-risk-of-reoffending-tools",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2123561098360094781"
+      ],
+      "fetched_at": "2026-12-25T07:23:57.350274+00:00",
+      "path": "articles/2026-11-19-author-hmpps-risk-of-reoffending-tools.md"
     },
     {
       "name": "HSBC、第三者AIエージェントによる口座アクセスを認めず",
@@ -52599,6 +52744,24 @@
       "path": "articles/2026-11-16-author-introducing-sarvam-token-factory.md"
     },
     {
+      "name": "Introducing Scale for Hospital Operations",
+      "genre": "article",
+      "url": "https://scale.com/blog/scaleforhospitaloperations",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能、任意モデルへの対応、院内環境への配置はScaleの説明。具体的な対応モデル一覧、導入条件、料金、各製品の独立した性能評価は記事から確認できない。記事中の燃え尽き率の改善は別の研究への言及であり、今回の5製品の実績として扱わない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Romka2x/status/2123561098360094781"
+      ],
+      "fetched_at": "2026-12-25T07:25:21.984511+00:00",
+      "path": "articles/2026-11-16-author-introducing-scale-for-hospital-operations.md"
+    },
+    {
       "name": "Introducing System One Models & Jev",
       "genre": "article",
       "url": "https://x.com/i/article/2103570915359346688",
@@ -53858,6 +54021,23 @@
       "path": "articles/2026-12-23-author-less-precision-less-forgetting-how-weight-precision-shapes-skill-retention-durin.md"
     },
     {
+      "name": "Let Gemini tackle repetitive chores on your Mac",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+      "published": "2026-11-19",
+      "author": "Michael Friedman",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2123561098360094781"
+      ],
+      "fetched_at": "2026-12-25T07:23:22.649818+00:00",
+      "path": "articles/2026-11-19-michael-friedman-let-gemini-tackle-repetitive-chores-on-your-mac.md"
+    },
+    {
       "name": "LibVNCServer の Tight エンコーダーにおけるヒープ破壊",
       "genre": "article",
       "url": "https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4",
@@ -54896,6 +55076,22 @@
       ],
       "fetched_at": "2026-12-05T11:23:43.693632+00:00",
       "path": "articles/2026-10-15-author-memorilla-latent-semantic-memory-for-llms.md"
+    },
+    {
+      "name": "MeshSync の K8SService における nil チェックと panic 防止",
+      "genre": "article",
+      "url": "https://github.com/meshery/meshsync/issues/825",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/samtagon38824/status/2136339087917535522"
+      ],
+      "fetched_at": "2026-12-25T07:27:16.423358+00:00",
+      "path": "articles/2026-12-24-author-meshsync-k8sservice-nil-panic.md"
     },
     {
       "name": "Meshery: processOrgData panics when OrganizationsPage is nil",
@@ -60103,6 +60299,24 @@
       "path": "articles/2026-09-18-author-sakana-ai-frontier-intelligence-group-fig.md"
     },
     {
+      "name": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
+      "genre": "article",
+      "url": "https://sakana.ai/nedo-sawara/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "採択はSakana AIの公式発表で確認。今回の検索ではNEDO側の当該採択結果を特定できなかった。モデル性能、評価手法の公開時期、利用条件は未確定。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2136326068600516739"
+      ],
+      "fetched_at": "2026-12-25T07:31:53.480929+00:00",
+      "path": "articles/2026-12-25-author-sakana-ai-nedo-sakana-sawara.md"
+    },
+    {
       "name": "Sakana Code と Fugu Max v2：進化するエージェントのループを閉じる",
       "genre": "article",
       "url": "https://sakana.ai/sakana-code-release/",
@@ -60676,6 +60890,22 @@
       ],
       "fetched_at": "2026-12-13T15:23:36.591891+00:00",
       "path": "articles/2024-03-16-author-selfie-self-interpretation-of-large-language-model-embeddings.md"
+    },
+    {
+      "name": "SenseNova Loop-9B Official Release: Deeper Computation with Fewer Parameters",
+      "genre": "article",
+      "url": "https://sensetime.com/en/news/sensenova-loop-9b-release-20261118-1435",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2123561098360094781"
+      ],
+      "fetched_at": "2026-12-25T07:27:17.731221+00:00",
+      "path": "articles/2026-11-17-author-sensenova-loop-9b-official-release-deeper-computation-with-fewer-parameters.md"
     },
     {
       "name": "Sergey Brin (Google & Alphabet) – Google Origins and AI Futures",
@@ -74165,6 +74395,35 @@
       "fetched_at": "2026-11-30T03:34:29.671301+00:00",
       "path": "entries/coding-agent/zubair-trabzada-geo-seo-claude.md",
       "summary": "Claude CodeからWebサイトのGEO・SEO分析を実行するスキル。README記載のコマンドには、サイト監査、短時間の可視性確認、AI引用されやすさの評価、AIクローラーのrobots.txt確認、llms.txtの分析・生成、構造化データや技術SEO・コンテンツの分析、Markdown/PDFレポート生成が"
+    },
+    {
+      "name": "Loop Engineering",
+      "genre": "coding-agent",
+      "url": "https://github.com/cobusgreyling/loop-engineering",
+      "repo": "cobusgreyling/loop-engineering",
+      "stars": 11959,
+      "forks": 1591,
+      "open_issues": 60,
+      "size_kb": 8777,
+      "language": "TypeScript",
+      "created": "2026-06-09",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 59,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2133399805347148170"
+      ],
+      "fetched_at": "2026-12-25T07:32:07.247130+00:00",
+      "path": "entries/coding-agent/cobusgreyling-loop-engineering.md",
+      "summary": "READMEでは、日次トリアージ、PR監視、CI・依存関係の点検、変更履歴の下書きなどのパターンを提供する。CLIには init、doctor、status、audit、cost がある。Claude Code、Codex、Grok、Opencode、OpenClaw、GitHub Actionsの利用例を掲載している"
     },
     {
       "name": "drawio-skill",
@@ -107131,6 +107390,37 @@
       "summary": "公式READMEによると、PolymarketとKalshiに接続し、市場をスキャンしてニュース等の情報を集め、Claudeに結果確率を推定させ、市場価格と比較して手数料控除後に優位性がある場合に取引する構成。確率校正、複数のリスクチェック、Kelly方式のポジションサイズ計算、取引所ごとの手数料調整などを備えると作者"
     },
     {
+      "name": "FVG Validated Order Blocks",
+      "genre": "finance-quant",
+      "url": "https://github.com/0xSHAK1B/FVG-VALIDATED-ORDER-BLOCKS",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は同花順公式の金融データAPI、Python SDK、MCP対応を主張するが、指定リポジトリのREADMEはTradingView Pine Script v5の指標と明記している。 元投稿は同花順のFinancial-APIを紹介しているが、指定リポジトリはTradingView用Pine Script指標。対象の同一性は確認できず、投稿のAPI・SDK・MCP対応は本件に適用できない。売買成績や収益性の検証条件はREADMEに記載されていない。",
+      "repo": "0xSHAK1B/FVG-VALIDATED-ORDER-BLOCKS",
+      "stars": 15,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 29,
+      "language": "unknown",
+      "created": "2026-06-26",
+      "updated": "2026-06-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/_zheergen/status/2123581508443382023"
+      ],
+      "fetched_at": "2026-12-25T07:28:45.397763+00:00",
+      "path": "entries/finance-quant/0xshak1b-fvg-validated-order-blocks.md",
+      "summary": "FVGの起点となる足をオーダーブロックとして表示する。スイング直後の最初のFVGを使う方式と、構造のブレイク（BOS）確定後に探す方式を選べる。無効化条件は終値通過、ヒゲ接触、50%接触から選択できる。"
+    },
+    {
       "name": "Order Flow Heatmap",
       "genre": "finance-quant",
       "url": "https://github.com/grzresearch/Order-Flow-Heatmap",
@@ -130571,6 +130861,35 @@
       "summary": "ローカルMCPサーバー。packは検索結果の周辺コード、複数ファイル、git statusをまとめて返し、秘密ファイルをマスクする。shipは複数ファイルの編集後に指定テストを実行し、失敗時に編集を復元して出力を返す。batchはリポジトリ上で短い読み取り専用スクリプトを実行する。"
     },
     {
+      "name": "Aseprite MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/asugan/aseprite-mcp-rust",
+      "repo": "asugan/aseprite-mcp-rust",
+      "stars": 68,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 623,
+      "language": "Rust",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 10,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133404318707655166"
+      ],
+      "fetched_at": "2026-12-25T07:33:56.943051+00:00",
+      "path": "entries/mcp-server/asugan-aseprite-mcp-rust.md",
+      "summary": "144個のMCPツールでスプライト作成、ピクセル描画、レイヤー・フレーム・タグ編集、パレットによる陰影付け、アニメーション検査、スプライトシート・JSON・GIFの書き出しを行う。画像プレビューやコンタクトシートの取得、最大128件の一括編集、スナップショットによる復元にも対応するとREADMEは説明している。"
+    },
+    {
       "name": "figma-mcp-free",
       "genre": "mcp-server",
       "url": "https://github.com/superdoccimo/figma-mcp-free",
@@ -153645,6 +153964,37 @@
       "fetched_at": "2026-12-10T23:42:03.777492+00:00",
       "path": "entries/other/xiaoyouchr-ghost-downloader-3.md",
       "summary": "公式READMEはHTTP、Magnet/BT、FTP、M3U8、MPEG-DASH、eD2k、YouTube、Bilibili、GitHub、HuggingFaceからのダウンロード機能を列挙し、ダウンロード中のURL・ヘッダー・プロキシ変更と進捗保持を説明している。READMEでは「aria2」互換RPC APIに"
+    },
+    {
+      "name": "BongoCat",
+      "genre": "other",
+      "url": "https://github.com/ayangweb/BongoCat",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はLinux対応も挙げているが、添付READMEで対応OSとして明記されているのはmacOSとWindows。Linux対応は確認できない。オフライン動作とユーザーデータを収集しないという説明は作者の記述であり、独立検証は行っていない。モデルの導入手順と詳細なシステム要件はREADMEに記載がない。",
+      "repo": "ayangweb/BongoCat",
+      "stars": 25343,
+      "forks": 1275,
+      "open_issues": 33,
+      "size_kb": 24619,
+      "language": "Rust",
+      "created": "2025-03-28",
+      "updated": "2026-10-28",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133400290137104743"
+      ],
+      "fetched_at": "2026-12-25T07:29:37.476942+00:00",
+      "path": "entries/other/ayangweb-bongocat.md",
+      "summary": "Live2Dの猫がマウスに合わせて目や前足を動かし、キー・マウスボタン・ゲームパッドのボタンに応じて反応する。独自のLive2Dモデルを利用でき、ウィンドウの位置も変更できる。"
     },
     {
       "name": "listmonk",
@@ -204667,6 +205017,30 @@
       "summary": "ローカル serving: リポジトリ同梱の inference/server/serve.py（SGLang 0.5.19 ベース）で OpenAI 互換の /v1/chat/completions を立てられる。tools / tool_choice による関数呼び出し、message.reasoning_cont"
     },
     {
+      "name": "Sage S2.1 Flash",
+      "genre": "other",
+      "url": "https://huggingface.co/internlm/Sage-S2.1-Flash",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式配備ガイドによると、vLLMでは並列ツール呼び出し時の画像対応付けに修正パッチが必要。非ストリーミング応答にも推論区切りやツール呼び出しの既知の問題がある。科学入力には別途エンコーダー等の設定が必要。ベンチマークは作者側の報告で独立検証は未確認。",
+      "model": "internlm/Sage-S2.1-Flash",
+      "downloads": 3153,
+      "likes": 147,
+      "created": "2026-11-15",
+      "updated": "2026-12-23",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Romka2x/status/2123561098360094781"
+      ],
+      "fetched_at": "2026-12-25T07:27:11Z",
+      "path": "models/other/internlm-sage-s2.1-flash.md",
+      "summary": "公式カードによると、科学データと自然言語指示を組み合わせ、分子グラフ、結晶構造、タンパク質配列・三次元構造などを扱う。予測、分類、部位の特定、定量分析、構造推論を想定。検索・プログラミング・外部ツールを組み合わせた研究作業も対象とする。"
+    },
+    {
       "type": "model",
       "name": "SargeDev/Arete-27B-Uncensored",
       "genre": "other",
@@ -230173,6 +230547,37 @@
       "fetched_at": "2026-12-24T16:19:34.258031+00:00",
       "path": "entries/video-gen/willwu111-h3-causal-upsampler.md",
       "summary": "MiniMax H3の正規化済みlatentフレームをストリーミング処理し、各フレームの幅と高さを2倍にして細部を生成する。現在フレームと過去の文脈を使い、フレーム単位または1回最大5フレームのチャンク単位で処理できる。READMEでは、生成器からVAEデコードとピクセル拡大を経ずlatent空間で接続し、軽量リファイ"
+    },
+    {
+      "name": "Ricks Clips Style Kit",
+      "genre": "video-gen",
+      "url": "https://github.com/Nbill27/StyleRicksClipskit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "19本・約33,000フレームの分析は作者の報告。参考資料はスタイル研究用とされ、元動画の権利は各制作者に帰属する。素材の利用条件はTHIRD_PARTY_NOTICES.md等の確認が必要。GPU要件や各依存ソフトの対応バージョンはREADMEでは不明。",
+      "repo": "Nbill27/StyleRicksClipskit",
+      "stars": 35,
+      "forks": 9,
+      "open_issues": 0,
+      "size_kb": 23226,
+      "language": "JavaScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 26,
+      "commits_90d": 26,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133396514353336376"
+      ],
+      "fetched_at": "2026-12-25T07:30:56.878005+00:00",
+      "path": "entries/video-gen/nbill27-stylericksclipskit.md",
+      "summary": "2DキャラクターをBlender製の3Dセットに配置し、連続したカメラ移動、ナレーション、単語単位の字幕、効果音を組み合わせた縦型動画を制作する構成。READMEではEEVEEによるGPUレンダリングとffmpegによる仕上げを説明している。"
     },
     {
       "name": "Universal Video Skills",
