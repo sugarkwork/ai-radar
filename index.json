@@ -1,5 +1,5 @@
 {
-  "count": 8842,
+  "count": 8857,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18190,6 +18190,37 @@
       "fetched_at": "2026-12-21T07:12:52.911367+00:00",
       "path": "entries/3d-motion/fysics-ai-fysiverse-3d-simready.md",
       "summary": "作者の説明では、RGB画像への物体アノテーションからセグメンテーション、シーングラフ生成、3Dシーン再構成を行う。物理目標をシミュレーション計画に変換し、SAPIEN/Blenderランナーでの実行も選択できる。任意の3DGS背景生成とWebビューアーを備える。効果と動作は独立検証していない。"
+    },
+    {
+      "name": "GNM Live",
+      "genre": "3d-motion",
+      "url": "https://github.com/obraia/gnm-live",
+      "repo": "obraia/gnm-live",
+      "license": "Apache-2.0",
+      "stars": 8,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-19",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 31414,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・精度の数値はREADME記載の作者測定（RTX 4070 Ti SUPER、GNMサンプル映像）で、独立検証は未確認。実用環境での再現性も未確認。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136330843023171789"
+      ],
+      "fetched_at": "2026-12-25T12:18:29.549661+00:00",
+      "path": "entries/3d-motion/obraia-gnm-live.md",
+      "summary": "ブラウザでカメラ、動画ファイル、サンプル映像を入力し、顔の3Dメッシュを映像に重ねて表示する。68個のOpenXR表情値をフレームごとに記録し、頭部の回転・移動情報もJSONに保存できる。録画映像はMP4またはWebM、表情値はJSONとCSVで保存する。"
     },
     {
       "name": "Glyphmotion",
@@ -44458,6 +44489,24 @@
       "path": "articles/2026-11-08-author-blender-ai-filmmaking-experiments.md"
     },
     {
+      "name": "Blender アドオン Dynamic Fire、火元と広がり方を決めてメッシュを燃やす手順と調整項目",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/dynamic-fire-and-smoke-for-blender-simulation-addon",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベイク時間やキャッシュ容量の具体値、実機での動作・見た目は独立確認していない。解像度48・112などの手順と効果は公式ドキュメントの記載に基づく。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136334041226092909"
+      ],
+      "fetched_at": "2026-12-25T12:17:39.419248+00:00",
+      "path": "articles/2026-12-21-author-blender-dynamic-fire.md"
+    },
+    {
       "name": "BlenderFORGE: Blenderシーン編集エージェントの学習フレームワーク",
       "genre": "article",
       "url": "https://sensetime-fvg.github.io/BlenderFORGE/",
@@ -44494,6 +44543,40 @@
       "path": "articles/2026-12-19-author-blender-ai.md"
     },
     {
+      "name": "Blenderアドオン Obake Smearのスミア自動生成と調整手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/obake-smear",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順や効果は記事および配布元の商品ページの説明に基づく。記事で実機検証は確認できず、再現性や実用性は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136336635742847258"
+      ],
+      "fetched_at": "2026-12-25T12:17:05.668279+00:00",
+      "path": "articles/2026-12-21-author-blender-obake-smear.md"
+    },
+    {
+      "name": "Blenderアドオン RGC：GPU布シミュレーションの機能・使い方・制約",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/rgc-real-time-gpu-cloth",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136335265694187552"
+      ],
+      "fetched_at": "2026-12-25T12:17:20.830167+00:00",
+      "path": "articles/2026-12-21-author-blender-rgc-gpu.md"
+    },
+    {
       "name": "Blenderアドオン SnugPressの接触変形とシェイプキーへのベイク手順",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/snugpress",
@@ -44510,6 +44593,24 @@
       ],
       "fetched_at": "2026-12-25T11:17:44.701142+00:00",
       "path": "articles/2026-12-21-author-blender-snugpress.md"
+    },
+    {
+      "name": "Blenderアドオン6本の解説動画：三宅智之さんが草木の配置・UV・トラッキング・カット管理を実演",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-z-ntfcb6atk",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載された操作手順はCGWORLD動画の自動字幕と4コマを基に記事がまとめたもので、アドオン自体の操作検証はしていない。GeoTrackerとPolychaseの精度差は登壇者の感想で、数値比較はない。価格・対応版は記事が2026-12-25に確認した販売ページの記載であり、Shot Managerの対応版には同一ページ内で不一致がある。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136340743841280417"
+      ],
+      "fetched_at": "2026-12-25T12:16:22.689413+00:00",
+      "path": "articles/2026-12-21-author-blender-6-uv.md"
     },
     {
       "name": "BlenderアドオンRigPicker：自作SVGピッカーとRigifyのIK/FK切り替え",
@@ -50300,6 +50401,24 @@
       ],
       "fetched_at": "2026-12-04T11:20:42.173143+00:00",
       "path": "articles/2026-11-02-author-gmo-.com.md"
+    },
+    {
+      "name": "GNM Live 顔トラッキングツール",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/gnm-live",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事およびGNM Live READMEの手順に沿った実機動作は未確認。作者のベンチマーク値は独立実測ではなく、実写映像での結果や3Dソフトのリグへの接続手順は確認されていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136330843023171789"
+      ],
+      "fetched_at": "2026-12-25T12:18:01.746491+00:00",
+      "path": "articles/2026-12-21-author-gnm-live.md"
     },
     {
       "name": "GPT 6.3 AstraとLive2DでAIコンパニオンの外観を構築する試み",
@@ -56248,6 +56367,24 @@
       "path": "articles/2026-11-08-ry-heyhaigh-material-painter.md"
     },
     {
+      "name": "Maya GeoTracker Mesh Warp 面トラッキング",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-bx4myshnp00",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順は記事と作者の説明に基づく。記事執筆者によるMaya上での動作確認や追跡精度の独立実測は確認できず、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136344301370253406"
+      ],
+      "fetched_at": "2026-12-25T12:15:09.661787+00:00",
+      "path": "articles/2026-12-21-author-maya-geotracker-mesh-warp.md"
+    },
+    {
       "name": "Measuring how AI agents handle everyday wet-lab science",
       "genre": "article",
       "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/",
@@ -58434,6 +58571,22 @@
       "path": "articles/2026-12-21-author-now-hacked.md"
     },
     {
+      "name": "Nuke の中で ComfyUI を動かす無料ツール",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-eggjkl9r8ie",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136345455298793581"
+      ],
+      "fetched_at": "2026-12-25T12:13:37.112636+00:00",
+      "path": "articles/2026-12-21-author-nuke-comfyui.md"
+    },
+    {
       "name": "Nuke ツール Nuke Flow イージングと物理の動き",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/nukepedia-nuke-flow",
@@ -59962,6 +60115,24 @@
       ],
       "fetched_at": "2026-12-21T06:29:35.911232+00:00",
       "path": "articles/2026-12-18-author-physics-informed-neural-networks-for-gibbs-energy-minimization-from-single-phase.md"
+    },
+    {
+      "name": "Physika と Blender 標準の剛体を7場面で比較",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-wicwpptowkm",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・崩れ方の数値は記事投稿者による計測で、独立実測ではない。比較対象はPhysika 0.2.1であり、記事は0.3.0で同じ7場面を再計測した結果を確認していない。Physika公式READMEではBlender 4.5以上が対応条件として示されている。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136339838412771695"
+      ],
+      "fetched_at": "2026-12-25T12:16:47.056123+00:00",
+      "path": "articles/2026-12-21-author-physika-blender-7.md"
     },
     {
       "name": "Piloting a speed limit on AI self-improvement",
@@ -63550,6 +63721,22 @@
       ],
       "fetched_at": "2026-12-21T07:33:34.903532+00:00",
       "path": "articles/2023-11-21-author-text-guided-texturing-by-synchronized-multi-view-diffusion.md"
+    },
+    {
+      "name": "Text2Motionを使い、英文からBlenderのキャラクターアニメーションを作る手順と機能を紹介する記事",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/text2motion",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136350704096731441"
+      ],
+      "fetched_at": "2026-12-25T12:18:20.090957+00:00",
+      "path": "articles/2026-12-21-author-text2motion-blender.md"
     },
     {
       "name": "Text2Room: Extracting Textured 3D Meshes from 2D Text-to-Image Models",
@@ -68505,6 +68692,24 @@
       ],
       "fetched_at": "2026-11-10T06:23:19Z",
       "path": "articles/2025-07-13-cnn-cnn-ai.md"
+    },
+    {
+      "name": "スマホ動画から部屋を Blender に作る手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-gvdww3smbmy",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スキルの導入・実行や再構築結果は独立に確認されていない。精度と所要時間は作者・動画投稿者の報告で、実測による検証ではない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136341783554773008"
+      ],
+      "fetched_at": "2026-12-25T12:16:14.724975+00:00",
+      "path": "articles/2026-12-21-author-blender.md"
     },
     {
       "name": "スマホ操作をLLMに任せよう：LLMに「押させる」前に決めたこと",
@@ -122866,6 +123071,37 @@
       "summary": "READMEでは、64×64 pxのピクセルキャラクター素材と、256×128 px（4列×2行）の左右向きSprite Sheetを提供すると説明しています。掲載済みのGemini娘にはWalk/Idleの素材とプレビューがあります。ローカルプレビューアーでは、キャラクター・動作・方向・拡大率・背景を切り替えられ、ペ"
     },
     {
+      "name": "KayKit Dungeon Remastered 1.0",
+      "genre": "link-asset",
+      "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "repo": "KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "license": "unknown",
+      "stars": 39,
+      "language": "unknown",
+      "created": "2023-09-13",
+      "updated": "2023-09-29",
+      "forks": 9,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 26453,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記述に基づく登録です。素材の実利用やファイル内容は独立確認していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2136343543908302900"
+      ],
+      "fetched_at": "2026-12-25T12:15:52.488109+00:00",
+      "path": "entries/link-asset/kaykit-game-assets-kaykit-dungeon-remastered-1.0.md",
+      "summary": "200点超の様式化された3Dダンジョン素材を収録。壁、床、階段、扉などのモジュール式パーツと、宝箱、樽、椅子、テーブル、箱、罠、旗などの小物を含む。READMEは低ポリゴンで、単一の1024×1024グラデーションアトラスでテクスチャリングされ、128×128への縮小も可能と説明しています。"
+    },
+    {
       "name": "Pixel Flags",
       "genre": "link-asset",
       "url": "https://github.com/igor-couto/pixel-flags",
@@ -134817,6 +135053,37 @@
       "fetched_at": "2026-12-22T08:02:20.609061+00:00",
       "path": "entries/mcp-server/yuezhouhu-brickcad.md",
       "summary": "公式READMEによると、brickcadはAIエージェントがLEGOモデルを設計するためのCADで、部品の接続や衝突のフィードバック、機構の動作確認、組み立て説明書・部品リスト・LDrawファイルの出力を提供する。MCPサーバーとして動作し、Claude Code、CodexなどMCP対応エージェントから利用できる。"
+    },
+    {
+      "name": "game-assets",
+      "genre": "mcp-server",
+      "url": "https://github.com/Rare-Works/game-assets",
+      "repo": "Rare-Works/game-assets",
+      "license": "MIT",
+      "stars": 22,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-25",
+      "forks": 2,
+      "open_issues": 5,
+      "commits_30d": 81,
+      "commit_cadence": "daily",
+      "commits_90d": 81,
+      "size_kb": 12719,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは対応素材元や各エディタ拡張の機能を作者が説明している。素材の個別ライセンス条件は素材ごとに確認が必要。実機での動作および作者が述べる効果は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2136343543908302900"
+      ],
+      "fetched_at": "2026-12-25T12:15:34.759687+00:00",
+      "path": "entries/mcp-server/rare-works-game-assets.md",
+      "summary": "AIエージェントがゲーム用アート素材を検索し、候補を表示して、選んだ素材をプロジェクトに配置するMCPサーバー。READMEには3Dモデル、スプライト、タイルセット、テクスチャ、UI、音声などの素材を扱うと記載されている。配置素材のライセンスと出典を記録し、完成素材への置き換え時にも同じパスを使えると作者は説明している"
     },
     {
       "name": "mechflow",
@@ -225317,6 +225584,24 @@
       "path": "articles/2026-11-17-author-ai-101-irodori-tts-v4.1-small-voice-design-speaker-inversion.md"
     },
     {
+      "name": "生成AI研究室(219)：Gradium Phonon小型TTSモデルの比較・仕組み・導入手順",
+      "genre": "tts-audio",
+      "url": "https://make-profit.net/2026/12/17/genai-lab-219-gradium-phonon-small-tts-dec-15-three-english-models-4-5m-9-voices-6-8m-13m-11-5mb-to-22-1mb-q8-codec-2-7m-cpu-webgpu-browser-iphone-pi-5-blind-test-2851-votes-vs-kokoro-magpie-cc-by-nc/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "音質・誤り率・速度の数値はGradiumの公式ブログに掲載された作者側の評価・計測で、独立実測ではない。本文の「13M」は公式モデルカードでは13.3Mパラメータと表記。英語3モデルの重みはCC BY-NC 4.0。日本語モデルは別の40Mモデルとして記載されている。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2133322402771902546"
+      ],
+      "fetched_at": "2026-12-25T12:10:40.256753+00:00",
+      "path": "articles/2026-12-17-author-ai-219-gradium-phonon-tts.md"
+    },
+    {
       "name": "生成AI研究室(232) Irodori-TTS Fast-Decoder の比較と導入条件",
       "genre": "tts-audio",
       "url": "https://make-profit.net/2026/12/20/genai-lab-232-aratako-semantic-dacvae-japanese-32dim-fast-decoder-dec-19-irodori-tts-drop-in-decoder-9-2m-vs-65-3m-params-24khz-mit-jvs-dcer-0-37-pct-cpu-1-thread-5s-audio-8307ms-to-61-8ms-gpu-h200-5s/",
@@ -239162,6 +239447,24 @@
       ],
       "fetched_at": "2026-12-22T00:08:26.911854+00:00",
       "path": "articles/2026-11-16-author-minimax-h3-comfyui-h3-08-1080p-10.md"
+    },
+    {
+      "name": "MiniMax H3の生成時間を縮める3方式の比較とComfyUI設定",
+      "genre": "video-gen",
+      "url": "https://vfx-desk.com/articles/yt-oes1elpmcqm",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "時間・メモリ・画質・台詞の結果は動画投稿者の環境での報告で、独立実測ではない。画質評価は投稿者1人による。記事は10プロンプト×2シードとしつつ22行の内訳を示しており、差分の説明がない。UltraFrameの潜在アップスケーラーの個別ライセンスは記事で特定できていない。記事記載の生成物利用条件はMiniMax H3のライセンスに依存する。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136343007934939644"
+      ],
+      "fetched_at": "2026-12-25T12:15:42.019505+00:00",
+      "path": "articles/2026-12-21-author-minimax-h3-3-comfyui.md"
     },
     {
       "name": "MiniMax H3向け3Dブロッキングによる動画生成ワークフロー",
