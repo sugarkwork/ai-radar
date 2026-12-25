@@ -1,5 +1,5 @@
 {
-  "count": 8292,
+  "count": 8303,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3878,6 +3878,35 @@
       "fetched_at": "2026-11-24T04:29:13.553876+00:00",
       "path": "entries/3d-motion/aigc3d-lhm.md",
       "summary": "READMEでは、LHMを人間の3D表現を扱う公式PyTorch実装として紹介し、モーション系列入力による推論、Hugging FaceとModelScopeで配布する複数のモデル重み、ComfyUI向けモーション抽出・アニメーション推論ノードを案内している。モデル表の推論時間はLHM-MINI 1.41秒、LHM-5"
+    },
+    {
+      "name": "xatlas",
+      "genre": "3d-motion",
+      "url": "https://github.com/jpcy/xatlas",
+      "repo": "jpcy/xatlas",
+      "stars": 2669,
+      "forks": 289,
+      "open_issues": 50,
+      "size_kb": 17988,
+      "language": "C++",
+      "created": "2018-07-11",
+      "updated": "2024-06-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133561733608575184"
+      ],
+      "fetched_at": "2026-12-25T03:42:29.947551+00:00",
+      "path": "entries/3d-motion/jpcy-xatlas.md",
+      "summary": "メッシュからライトマップのベイクやテクスチャペイント向けの固有のUV座標を生成する。チャート生成とパッキングを個別に実行でき、解像度やテクセル尺度を調整して再生成できる。"
     },
     {
       "name": "Mesh Avatar Studio",
@@ -25569,6 +25598,37 @@
       "summary": "自然言語の指示を、監査可能なセキュリティ操作に変換して実行する。単一エージェントに加え Deep / Plan-Execute / Supervisor のマルチエージェント編成を持つ。"
     },
     {
+      "name": "geo-sleuth",
+      "genre": "agent-framework",
+      "url": "https://github.com/Oldcircle/geo-sleuth",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "定位精度は作者が掲載した個別実行の報告。2 mは一般的な精度保証ではなく、モデルや検索判断によって結果が変わる。独立した動作確認は行っていない。",
+      "repo": "Oldcircle/geo-sleuth",
+      "stars": 8958,
+      "forks": 1054,
+      "open_issues": 27,
+      "size_kb": 18306,
+      "language": "Python",
+      "created": "2026-09-18",
+      "updated": "2026-12-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 9,
+      "commits_90d": 95,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123427326390104066"
+      ],
+      "fetched_at": "2026-12-25T03:40:40.171110+00:00",
+      "path": "entries/agent-framework/oldcircle-geo-sleuth.md",
+      "summary": "写真から撮影位置、カメラの向き、誤差半径、衛星画像による根拠、信頼度を出力する。作者は橋脚間隔や稜線、影などを手掛かりに候補を絞る方式を説明している。"
+    },
+    {
       "name": "Claude Agent SDK for Python",
       "genre": "agent-framework",
       "url": "https://github.com/anthropics/claude-agent-sdk-python",
@@ -39750,6 +39810,24 @@
       "path": "articles/2026-12-20-author-ai-anthropic.md"
     },
     {
+      "name": "AI駆動 出店・商圏分析の始め方",
+      "genre": "article",
+      "url": "https://www.exdirect.net/mind/shoken",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開ページで確認できるのは紹介・目次・導入例。書籍本文は購入者限定で、本文の詳細手順と著者が報告する検証結果は未確認。売上予測や出店可否の判断は対象外。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2133732398504550672"
+      ],
+      "fetched_at": "2026-12-25T03:34:58.508468+00:00",
+      "path": "articles/2026-12-18-author-ai-259b0eed5c6bd836.md"
+    },
+    {
       "name": "AI駆動メールとは｜メール・タスク管理・AI をひとつに。メールで来た仕事を、手順書どおりに AI が進める Kurage AI Mail",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-08-ai-kudo-mail-kurage-ai-mail.html",
@@ -41780,6 +41858,23 @@
       ],
       "fetched_at": "2026-12-24T17:47:06.396728+00:00",
       "path": "articles/2026-12-14-author-brad-bird-reveals-the-animation-secrets-behind-netflix-s-ray-gunn-and-why-he-s-t.md"
+    },
+    {
+      "name": "Brain でコンテンツ販売を始める前に読む本を、下書き 0.5版から売る仕組み｜規約を日付つきで読んで書き、要約を Brain に660円で出品した",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-18-brain-hanbai-book-mind-de-han-wo-kasaneru.html",
+      "published": "2026-12-18",
+      "author": "小嶋 篤（BittensorMan）・株式会社エクスブリッジ",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2133704066048082038"
+      ],
+      "fetched_at": "2026-12-25T03:44:24.423563+00:00",
+      "path": "articles/2026-12-18-bittensorman-brain-0.5-brain-660.md"
     },
     {
       "name": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
@@ -51507,6 +51602,22 @@
       ],
       "fetched_at": "2026-11-19T00:11:37.056497+00:00",
       "path": "articles/2026-10-02-author-large-language-continuous-diffusion-models.md"
+    },
+    {
+      "name": "Large language models and data protection",
+      "genre": "article",
+      "url": "https://privacyinternational.org/explainer/5353/large-language-models-and-data-protection",
+      "published": "2024-08-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ecobard/status/2136160454296965439"
+      ],
+      "fetched_at": "2026-12-25T03:43:27.211812+00:00",
+      "path": "articles/2024-08-14-author-large-language-models-and-data-protection.md"
     },
     {
       "name": "Large language models can do jaw-dropping things. But nobody knows exactly why.",
@@ -101757,6 +101868,37 @@
       "fetched_at": "2026-12-22T20:36:14.598578+00:00",
       "path": "entries/finance-quant/thebiggavin-marketingdashboard.md",
       "summary": "公式READMEは、A株・香港株・米国株指数、商品・暗号資産、米国債利回り、セクターランキングと資金流入、産業チェーンのウォッチリスト、金融ニュースを一画面に表示するダッシュボードとして説明しています。AI cockpitではOpenRouterのランキングAPIを使ったトークン消費動向、LLM価格比較、モデルの価値比"
+    },
+    {
+      "name": "Augur",
+      "genre": "finance-quant",
+      "url": "https://github.com/BruceLanLan/augur",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はAI株式分析として紹介するが、READMEは採点時に大規模言語モデルを呼び出さないと明記する。規則ベースの分析として記載した。 作者のバックテストでは6銘柄中4銘柄で共識に従う戦略が買い持ちに劣った。予測優位性は確認されていない。投稿にあるTelegram・飛書連携、定時分析、レーダー図は添付READMEの取得範囲では確認できない。",
+      "repo": "BruceLanLan/augur",
+      "stars": 727,
+      "forks": 119,
+      "open_issues": 1,
+      "size_kb": 227505,
+      "language": "Python",
+      "created": "2026-04-07",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 12,
+      "commits_90d": 17,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123430344875708750"
+      ],
+      "fetched_at": "2026-12-25T03:41:01.231620+00:00",
+      "path": "entries/finance-quant/brucelanlan-augur.md",
+      "summary": "READMEによると、18種類の投資方針を明文化した規則で採点し、加重共識を表示する。採点に大規模言語モデルは使用しない。米国株、ETF、指数、暗号資産を扱う。中国本土株・香港株の時点分析は技術面の4規則のみを使用し、企業財務を使う14規則は棄権する。過去時点の分析、レポート出力、MCP接続にも対応すると説明されている"
     },
     {
       "name": "pybit",
@@ -180389,6 +180531,35 @@
       "summary": "録音音声からMIDIを書き出し、楽器ごとのトラックとドラムトラックを作成するツール。READMEでは、CLIがMIDIとトラック・音符数・チューニング推定などを含むJSONを出力すると説明されています。"
     },
     {
+      "name": "OpenPE",
+      "genre": "other",
+      "url": "https://github.com/Open-Power-Electronics/OpenPE",
+      "repo": "Open-Power-Electronics/OpenPE",
+      "stars": 500,
+      "forks": 45,
+      "open_issues": 7,
+      "size_kb": 56136,
+      "language": "JavaScript",
+      "created": "2026-11-21",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 87,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136106119424553250"
+      ],
+      "fetched_at": "2026-12-25T03:49:04.310042+00:00",
+      "path": "entries/other/open-power-electronics-openpe.md",
+      "summary": "READMEによると、KiCad 10のネイティブプロジェクトを用いた回路図・PCB・Assembly・Source編集が可能。ngspiceによる過渡解析、Pulsimによるサンプル化制御ループのシミュレーション、ERC・DRC・ARC、Gerber X2・Excellon・基板外形DXFの出力に対応する。Agent"
+    },
+    {
       "name": "d3-interpolate",
       "genre": "other",
       "url": "https://github.com/d3/d3-interpolate",
@@ -185673,6 +185844,37 @@
       "fetched_at": "2026-11-19T21:10:40.323521+00:00",
       "path": "entries/other/techenthusiast167-deepsearch.md",
       "summary": "READMEによると、25以上のGoogle検索演算子を使って、入力したユーザー名に関する検索URLを生成します。演算子を選択でき、生成したURLをテキストファイルに保存したり、任意でブラウザーのタブに開いたりできます。実際の検索結果や情報収集の網羅性は確認していません。"
+    },
+    {
+      "name": "Claude Link",
+      "genre": "other",
+      "url": "https://github.com/slobys/ClaudeLink",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿の終了後にネットワーク設定が自動的に元に戻るという断定に対し、READMEは復元を試みると説明し、デスクトップ利用後の切断操作を案内している。 アカウント停止の防止効果は保証されない。READMEでは復元は試行とされ、成功は保証されていない。",
+      "repo": "slobys/ClaudeLink",
+      "stars": 153,
+      "forks": 37,
+      "open_issues": 2,
+      "size_kb": 3753,
+      "language": "C#",
+      "created": "2026-11-11",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 25,
+      "commits_90d": 93,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136152172064837990"
+      ],
+      "fetched_at": "2026-12-25T03:43:39.679182+00:00",
+      "path": "entries/other/slobys-claudelink.md",
+      "summary": "選択したノードでローカルプロキシまたはTUN接続を構成し、設定に応じてIPv6を一時無効化、出口のタイムゾーンに合わせ、CLIと専用確認ブラウザーの言語を設定する。接続を確認してClaude Codeを起動する。終了時は記録に基づき一時設定の復元を試みる。"
     },
     {
       "name": "source-recomp",
@@ -199415,6 +199617,37 @@
       "summary": "デザイントークン、コンポーネント規則、アクセシビリティ制約などを含むエージェント向け指示を取得できる。各スキルには設計意図や実装上の説明を記したDESIGN.mdも付属するとREADMEは説明している。"
     },
     {
+      "name": "Monocolor Editorial Print",
+      "genre": "prompt-design",
+      "url": "https://github.com/yanliudesign/mono-color-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応OS、必要な実行環境、画像生成モデル、依存パッケージは取得済みREADMEの範囲では不明。生成品質は独立検証していない。",
+      "repo": "yanliudesign/mono-color-skill",
+      "stars": 3903,
+      "forks": 129,
+      "open_issues": 5,
+      "size_kb": 73967,
+      "language": "Python",
+      "created": "2026-08-19",
+      "updated": "2026-09-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/CY160909/status/2123438246499672302"
+      ],
+      "fetched_at": "2026-12-25T03:45:10.174981+00:00",
+      "path": "entries/prompt-design/yanliudesign-mono-color-skill.md",
+      "summary": "テーマ、文章、物体、写真を入力として、ポスター、ZINE、肖像、包装などの編集画像を設計する。標準は主版とアクセント版の2色構成で、明示的に単色を指定すると単色を維持する。網点、リソグラフの粒状感、シアノタイプ、コピー風の質感を扱い、生成ラスター画像、制作プロンプト、短い制作レシピを出力するとREADMEは説明する。"
+    },
+    {
       "type": "repo",
       "name": "kepano/flexoki",
       "genre": "prompt-design",
@@ -205384,6 +205617,22 @@
       "summary": "配布者の説明では、テキスト・画像・動画を正規化された1,024次元ベクトルにし、内積でテキストと画像・動画の類似度を計算する。配布者が示す評価では、Q3_KはFlickr30kのtext→image R@1が80.14%、MSR-VTTのtext→video R@1が63.67%。これは配布者の評価結果であり、独立実測"
     },
     {
+      "name": "BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation",
+      "genre": "rag",
+      "url": "https://arxiv.org/abs/2612.38516",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136153316451078642"
+      ],
+      "fetched_at": "2026-12-25T03:45:27.680400+00:00",
+      "path": "articles/2026-12-23-author-bayesianrag-community-grounded-belief-propagation-for-adaptive-multi-hop-retriev.md"
+    },
+    {
       "name": "DR-Tulu2-4B",
       "genre": "rag",
       "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
@@ -205636,6 +205885,22 @@
       ],
       "fetched_at": "2026-12-17T03:10:31.661342+00:00",
       "path": "articles/2026-11-04-author-recall-how-a-skill-became-our-company-brain.md"
+    },
+    {
+      "name": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+      "genre": "rag",
+      "url": "https://arxiv.org/abs/2411.08891",
+      "published": "2024-10-28",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136185483038187619"
+      ],
+      "fetched_at": "2026-12-25T03:41:16.164059+00:00",
+      "path": "articles/2024-10-28-author-reliable-decision-making-via-calibration-oriented-retrieval-augmented-generation.md"
     },
     {
       "name": "SAG2: Embedding-Free Multi-Hop Retrieval with BM25 and Decision Models",
