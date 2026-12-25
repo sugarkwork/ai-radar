@@ -1,5 +1,5 @@
 {
-  "count": 9095,
+  "count": 9108,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -30719,6 +30719,37 @@
       "summary": "会話などを追加して、Core、Episodic、Semantic、Procedural、Resource、Knowledge Vaultの各メモリを管理し、会話文脈を使って検索できます。READMEには画面活動の記録、テキスト・画像・音声・画面キャプチャの入力、PostgreSQLの全文検索とベクトル類似検索も記載され"
     },
     {
+      "name": "It's a Plan",
+      "genre": "agent-framework",
+      "url": "https://github.com/croffasia/itsaplan",
+      "repo": "croffasia/itsaplan",
+      "license": "AGPL-3.0",
+      "stars": 3488,
+      "language": "TypeScript",
+      "created": "2026-07-14",
+      "updated": "2026-12-25",
+      "forks": 471,
+      "open_issues": 81,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 32704,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるDockerとBunによるセットアップ手順、およびPro版の年額と機能は、提供されたREADME本文では確認できない。README本文が途中で終わっているため、記載がないことを反証とは扱わない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/xxxdemo9/status/2123749557871706482"
+      ],
+      "fetched_at": "2026-12-25T20:49:58.246729+00:00",
+      "path": "entries/agent-framework/croffasia-itsaplan.md",
+      "summary": "Issueトラッカーとして、カンバン・表・タイムライン・カレンダー表示、サイクル、ドキュメント、ノートボードなどを提供するとREADMEは説明している。AIエージェントをプロジェクトメンバーとして登録し、Issueやドキュメントへのメンション、割り当て、スケジュールを契機に実行できる。外部エージェントは自分のマシン上で"
+    },
+    {
       "name": "Nod",
       "genre": "agent-framework",
       "url": "https://github.com/n8n-io/nod",
@@ -49711,6 +49742,24 @@
       ],
       "fetched_at": "2026-11-29T05:33:38.157268+00:00",
       "path": "articles/2026-10-19-author-deepseek-v4.1-flash-1017.md"
+    },
+    {
+      "name": "DeepSeek-V4.1-FlashがローカルVLMでThree.jsの描画を自己確認した事例",
+      "genre": "article",
+      "url": "https://x.com/analogalok/status/2133189652370829714",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "SmolVLMの導入・切り替え、91回の呼び出し、Three.js修正、エラーなしという結果は投稿者の報告で、実用性と再現性は未確認。投稿で示された実行環境や完全な手順、成果物の独立確認もできていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/analogalok/status/2133189652370829714"
+      ],
+      "fetched_at": "2026-12-25T20:39:39.794151+00:00",
+      "path": "articles/2026-12-16-author-deepseek-v4.1-flash-vlm-three.js.md"
     },
     {
       "name": "DeepSeek-V4.1-Flashのローカル実行速度と実用性をめぐる議論",
@@ -77258,6 +77307,37 @@
       "summary": "既存の文章・コメント・文書にある空話、重複、定型的な表現を編集し、事実、確実性、作者の文体を保つことを目的とするAgent向け編集指針。入力は文章またはファイルで、既定では最終稿を出力し、問題のない文は変更しなくてもよい。著者の特定やAI検出器の通過は保証しない。"
     },
     {
+      "name": "Khazix Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "repo": "KKKKhazix/khazix-skills",
+      "license": "MIT",
+      "stars": 24672,
+      "language": "Python",
+      "created": "2026-04-06",
+      "updated": "2026-12-09",
+      "forks": 2545,
+      "open_issues": 25,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 21,
+      "size_kb": 521,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・互換性・実機テストに関する説明はリポジトリ作者の記述であり、独立検証ではない。リポジトリ全体の機能詳細はREADMEの後半が入力に含まれていないため未確認。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/yuqiongxi/status/2133185386234982755"
+      ],
+      "fetched_at": "2026-12-25T20:49:08.029608+00:00",
+      "path": "entries/coding-agent/kkkkhazix-khazix-skills.md",
+      "summary": "Claude Code、CodexなどAgent Skills標準対応エージェントに導入できる、7種の構造化スキルを収録。READMEでは、複数AIツールを呼び分けて協業する agent-cast、曖昧な依頼を目標タスク書にする leader、ディスク分析を行う storage-analyzer、文書やエージェント記憶"
+    },
+    {
       "name": "Watch（claude-video）",
       "genre": "coding-agent",
       "url": "https://github.com/bradautomates/claude-video",
@@ -100489,6 +100569,37 @@
       "fetched_at": "2026-12-15T07:30:43.393355+00:00",
       "path": "models/coding-agent/atomicchat-qwen4-35b-a3b-pi-lora.md",
       "summary": "Qwen4-35B-A3BをPiコーディングエージェント用に調整したLoRAと、アダプターを統合済みのGGUFを提供する。モデルカード記載のUltraTerminal評価では、32タスクを3シードずつ実行し、アダプター版が96試行中85件、ベースモデルが79件を解決した。SWE-bench ProのOpen Libra"
+    },
+    {
+      "name": "Awesome Agent Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/hiddentao/awesome-agent-skills",
+      "repo": "hiddentao/awesome-agent-skills",
+      "license": "CC0-1.0",
+      "stars": 0,
+      "language": "unknown",
+      "created": "2026-11-20",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 12,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/taoofdev/status/2123748503398805859"
+      ],
+      "fetched_at": "2026-12-25T20:46:06.925785+00:00",
+      "path": "entries/coding-agent/hiddentao-awesome-agent-skills.md",
+      "summary": "READMEには、作者が公開したAgent SkillsとClaude Code用slash commandsが掲載されています。3Dグラフィックス・ゲーム制作向けの項目には、コンセプト画像から3Dオブジェクトやシーンを作る手順、Web向け3Dシーンの性能、ゲーム制作の原則を扱うSkillがあります。ほかにコードレビュ"
     },
     {
       "name": "Capy Free",
@@ -135452,6 +135563,35 @@
       "summary": "公式READMEによると、Godot内で動作するMCPプラグインを通じ、AIアシスタントからスクリプト、シーン、ノード、リソースの読み取り・変更ができる。READMEはノードや信号、GDScript/C#、シーン、デバッグ、プロジェクト設定などのツールを挙げている。gdmcp CLIはドメイン別コマンドと追加ツールのオ"
     },
     {
+      "name": "Linker",
+      "genre": "mcp-server",
+      "url": "https://github.com/chenhg5/linker",
+      "repo": "chenhg5/linker",
+      "license": "GPL-3.0",
+      "stars": 852,
+      "language": "Go",
+      "created": "2026-11-30",
+      "updated": "2026-12-25",
+      "forks": 85,
+      "open_issues": 9,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 43753,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133186572443156633"
+      ],
+      "fetched_at": "2026-12-25T20:44:24.376065+00:00",
+      "path": "entries/mcp-server/chenhg5-linker.md",
+      "summary": "sing-boxを利用するプロキシクライアント。共有リンクやサブスクリプション、Clash/mihomo設定などを取り込み、アプリやサイトごとに接続先を指定できます。通信状況や、リクエストに適用されるルールとノードを確認できます。CLI、ローカルHTTP API、MCPサーバー、インストール可能なスキルを提供します。"
+    },
+    {
       "name": "CAD-MCP Server",
       "genre": "mcp-server",
       "url": "https://github.com/daobataotie/CAD-MCP",
@@ -138085,6 +138225,37 @@
       "last_release_at": "2026-11-21",
       "path": "entries/mcp-server/shefq-blendrelay-mcp.md",
       "summary": "Blenderの開いているシーンをAIエージェントから確認・更新する。シーンやオブジェクトの生成、選択オブジェクトやEdit Modeで選択したメッシュ要素の編集、参照画像・ビューポートのスケッチ・対象領域の指定、マテリアルやライティング、カメラ、モディファイア、Geometry Nodes、アニメーション、レンダーの"
+    },
+    {
+      "name": "Open VFX Studio",
+      "genre": "mcp-server",
+      "url": "https://github.com/OpenVFXStudio/Open-VFX-Studio",
+      "repo": "OpenVFXStudio/Open-VFX-Studio",
+      "license": "AGPL-3.0",
+      "stars": 41,
+      "language": "Rust",
+      "created": "2026-12-12",
+      "updated": "2026-12-25",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 42023,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載は作者による説明。機能の実用性・再現性は独立確認していない。対応環境の説明は取得済みREADMEの範囲に限る。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2136352958627627317"
+      ],
+      "fetched_at": "2026-12-25T20:45:46.746523+00:00",
+      "path": "entries/mcp-server/openvfxstudio-open-vfx-studio.md",
+      "summary": "READMEによると、タイムライン編集、字幕・タイトル、色調整、音声ミキサー、手ぶれ補正、被写体追跡、書き起こしを使った検索などを備える動画編集ソフト。AIエージェントが同じタイムラインを操作でき、タイトルや3D、シーンなどをコードで作成して配置できると説明されている。"
     },
     {
       "name": "rive-mcp",
@@ -149460,6 +149631,37 @@
       "fetched_at": "2026-12-25T04:07:34.901579+00:00",
       "path": "entries/model-serving/dgalli1-llama.cpp.md",
       "summary": "SenseNova-LoopのHIP推論向けにSinkhorn、ルーティング、残差マージを融合する。GGUFの重みは変更しない。作者のRX 6900 XT、Q4_K_Mでの測定では、tg128が6.0から40.5 tokens/s、pp128が556から758 tokens/s。全最適化時の平均KLダイバージェンスは0"
+    },
+    {
+      "name": "vllm-fitq-a100",
+      "genre": "model-serving",
+      "url": "https://github.com/circuitbreaker77/vllm-fitq-a100",
+      "repo": "circuitbreaker77/vllm-fitq-a100",
+      "license": "Apache-2.0",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 23,
+      "size_kb": 571,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・精度の数値はREADME記載の作者側測定で、独立検証ではない。READMEはFITQ 2.0対応を進行中とし、記載モデルでのテスト済みと説明している。vLLM内部APIを使う部分があり、記載以外の版では変更が必要な場合がある。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136335636718112804"
+      ],
+      "fetched_at": "2026-12-25T20:46:33.340820+00:00",
+      "path": "entries/model-serving/circuitbreaker77-vllm-fitq-a100.md",
+      "summary": "FITQ 1.0の単一.fitqファイルとFITQ 2.0のsafetensors群＋fitq_manifest.jsonを、vLLM起動時に--quantization fitq --load-format fitqで読み込むプラグイン。READMEによるとvLLM本体のモデルコード、drafting、tool ca"
     },
     {
       "name": "6block/GLM-5.3-Flash-GGUF",
@@ -181372,6 +181574,37 @@
       "summary": "書籍や長文を翻訳するデスクトップアプリ、CLI、セルフホストWebワークスペースを提供。EPUB、DOCX、HTML、FB2、TXT、Markdownなどを扱い、翻訳、推敲、全体の校正、各種形式へのエクスポートを行う。EPUBは元のスタイル、画像、目次、リンクを可能な範囲で保持するとREADMEに記載。"
     },
     {
+      "name": "API Dash",
+      "genre": "other",
+      "url": "https://github.com/foss42/apidash",
+      "repo": "foss42/apidash",
+      "license": "Apache-2.0",
+      "stars": 3049,
+      "language": "Dart",
+      "created": "2023-03-04",
+      "updated": "2026-12-21",
+      "forks": 1176,
+      "open_issues": 298,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 18,
+      "size_kb": 292886,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133183707905425755"
+      ],
+      "fetched_at": "2026-12-25T20:49:34.162195+00:00",
+      "path": "entries/other/foss42-apidash.md",
+      "summary": "HTTP、GraphQL、SSE/ストリーミング、WebSocket、MQTT、gRPCのリクエストを扱える。Postman、cURL、Insomnia、OpenAPI、HAR形式からコレクションをインポートできる。レスポンスの状態コード、ヘッダー、本文などを確認でき、JSON、XML、YAML、HTML、SQLなどの"
+    },
+    {
       "name": "DreamCraft3D",
       "genre": "other",
       "url": "https://github.com/deepseek-ai/DreamCraft3D",
@@ -193951,6 +194184,37 @@
       "summary": "READMEによると、二手取引の用語・変異形・分類・存活状態・解説をJSON形式で提供する。買い手向けの取引語句の説明と注意点も掲載している。データの取得例として、READMEはdata/slang-dictionary.jsonのraw URLをcurlで取得する手順を示している。"
     },
     {
+      "name": "iOS Backup",
+      "genre": "other",
+      "url": "https://github.com/razeencheng/iosbackup",
+      "repo": "razeencheng/iosbackup",
+      "license": "AGPL-3.0",
+      "stars": 798,
+      "language": "Go",
+      "created": "2026-08-31",
+      "updated": "2026-12-22",
+      "forks": 83,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 14811,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コンテナに --privileged と host network などを要求します。READMEは信頼できるホスト・ネットワークでの実行と、Web UIを公開インターネットへ直接公開しないことを推奨しています。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133188472378933690"
+      ],
+      "fetched_at": "2026-12-25T20:42:25.369440+00:00",
+      "path": "entries/other/razeencheng-iosbackup.md",
+      "summary": "iPhone/iPadのバックアップをブラウザーから自分のLinuxホストまたはNASへ保存するツールです。USB検出、手動・スケジュール・Wi-Fiバックアップ、バックアップ暗号化、読み取り専用のバックアップ検査に対応するとREADMEにあります。通知は任意設定で、Telegramなどを利用できます。"
+    },
+    {
       "name": "vt-py",
       "genre": "other",
       "url": "https://github.com/VirusTotal/vt-py",
@@ -199880,6 +200144,37 @@
       "summary": "公式READMEでは、Chrome・Edge・Firefox向けのブラウザー拡張機能として、ウェブページ上の動画・音声・画像・HLS/DASHなどのストリームを検出し、パネル内でプレビュー、複数項目の一括ダウンロード、URLコピーを行えると説明されている。M3U8/DASHのマニフェスト解析、フィルター、タブごとの検出"
     },
     {
+      "name": "Cromaleta",
+      "genre": "other",
+      "url": "https://github.com/sleepyyhctrr/cromaleta",
+      "repo": "sleepyyhctrr/cromaleta",
+      "license": "MIT",
+      "stars": 289,
+      "language": "C#",
+      "created": "2026-12-13",
+      "updated": "2026-12-25",
+      "forks": 11,
+      "open_issues": 2,
+      "commits_30d": 57,
+      "commit_cadence": "daily",
+      "commits_90d": 57,
+      "size_kb": 41029,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は110種のデザインと364個の記号と述べるが、READMEは109 shapes、4,200+ stickers and every emojiと記載。数の主張が一致しない。 READMEでは109形状・4,200超のステッカー/記号と説明されており、投稿の110種・364個とは数が異なる。Windows 10の実機テストは未完了とREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133189151629385995"
+      ],
+      "fetched_at": "2026-12-25T20:39:53.331976+00:00",
+      "path": "entries/other/sleepyyhctrr-cromaleta.md",
+      "summary": "Windows向けのフォルダーアイコン編集ツール。READMEでは、109形状、13テクスチャ、9種類の照明付き素材、4,200超の検索可能なステッカー/記号、絵文字、写真の取り込み、グラデーション調整、最大8個のステッカー配置、Explorer表示のプレビューを案内している。PNG・JPEG・ICO・静的SVGを読み"
+    },
+    {
       "name": "miditoolkit",
       "genre": "other",
       "url": "https://github.com/YatingMusic/miditoolkit",
@@ -202130,6 +202425,37 @@
       "fetched_at": "2026-11-10T09:45:32+00:00",
       "path": "entries/other/scriptedalchemy-grok-bot-cli.md",
       "summary": "ボットとグループの作成・更新・削除、メッセージ送信、スレッド取得を CLI で行う。"
+    },
+    {
+      "name": "Earth 64",
+      "genre": "other",
+      "url": "https://github.com/supermochi64/earth64",
+      "repo": "supermochi64/earth64",
+      "license": "unknown",
+      "stars": 177,
+      "language": "C",
+      "created": "2026-12-06",
+      "updated": "2026-12-15",
+      "forks": 18,
+      "open_issues": 5,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 384152,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub API上でunknownです。READMEだけではソフトウェアの利用条件を確定できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133185373308350561"
+      ],
+      "fetched_at": "2026-12-25T20:48:35.827619+00:00",
+      "path": "entries/other/supermochi64-earth64.md",
+      "summary": "地図上で実在の場所を選び、建物、道路、木、水域、地形を衛星写真でテクスチャ化したSuper Mario 64用レベルを生成します。生成したROMはブラウザーで遊ぶか.z64としてダウンロードでき、N64エミュレーターでの実行方法もREADMEに記載されています。READMEによると、車の運転やジェット機の操縦、街中の人"
     },
     {
       "name": "RedDownloader",
@@ -220615,6 +220941,24 @@
       "path": "articles/2026-11-15-author-muse-ui.md"
     },
     {
+      "name": "Muse×PixAI APIで画像一括生成・キャラクターLoRA作成・AI漫画制作を進める手順",
+      "genre": "prompt-design",
+      "url": "https://note.com/ai_hakase/n/n4e213cf07476",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MuseとPixAI APIを組み合わせた手順の実用性・再現性は独立検証していない。生成結果、クレジット消費、記事内の効果に関する記述は著者の報告として扱う。記事が参照する前回記事や外部ツールの現行仕様・利用条件は、この登録では確認対象に含めていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123748407969788302"
+      ],
+      "fetched_at": "2026-12-25T20:46:19.276830+00:00",
+      "path": "articles/2026-11-20-author-muse-pixai-api-lora-ai.md"
+    },
+    {
       "name": "Museのトークン消費を内部記録から調べる手順とプロンプト",
       "genre": "prompt-design",
       "url": "https://x.com/tetumemo/status/2135888239412347217",
@@ -234373,6 +234717,37 @@
       "last_release_at": "2026-11-09",
       "path": "entries/video-gen/openselena-omniget.md",
       "summary": "yt-dlp/FFmpegを用いた約1800サイトの動画・音声の一括取得・再開・音声抽出を案内するOmniGet派生アプリ。"
+    },
+    {
+      "name": "html-video",
+      "genre": "video-gen",
+      "url": "https://github.com/nexu-io/html-video",
+      "repo": "nexu-io/html-video",
+      "license": "Apache-2.0",
+      "stars": 5067,
+      "language": "HTML",
+      "created": "2026-05-27",
+      "updated": "2026-12-23",
+      "forks": 623,
+      "open_issues": 61,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 9600,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123748194441933013"
+      ],
+      "fetched_at": "2026-12-25T20:37:20.907647+00:00",
+      "path": "entries/video-gen/nexu-io-html-video.md",
+      "summary": "プロンプト、記事URL、GitHubリポジトリを入力して、複数フレームのアニメーション動画を作成し、MP4として出力する。READMEでは21種類のテンプレート、フレームごとのテキスト編集、並べ替え、任意のAIサウンドトラックとナレーションを説明している。現行のレンダリングエンジンはHyperframes。"
     },
     {
       "name": "魔因漫创 Moyin Creator",
