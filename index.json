@@ -1,5 +1,5 @@
 {
-  "count": 8880,
+  "count": 8887,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18631,6 +18631,37 @@
       "last_release_at": "2026-10-17",
       "path": "entries/3d-motion/lida-v-lidaangeltoon.md",
       "summary": "Blenderでキャラクターをトゥーン調に仕上げるLidaAngelToonのシェーダー/アドオン。"
+    },
+    {
+      "name": "LightHarness",
+      "genre": "3d-motion",
+      "url": "https://github.com/lyf1212/LightHarness_Code",
+      "repo": "lyf1212/LightHarness_Code",
+      "license": "unknown",
+      "stars": 7,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-11-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 21805,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の定量比較はリポジトリ作者による報告で、独立検証ではありません。実際の再構成には4つのモデル環境と重み、設定したAPIエンドポイントへのアクセスが必要です。ライセンスはGitHub API上で不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123657601762111558"
+      ],
+      "fetched_at": "2026-12-25T13:49:22.716894+00:00",
+      "path": "entries/3d-motion/lyf1212-lightharness_code.md",
+      "summary": "単一画像から、オブジェクト・マテリアル・照明を持つ編集可能なBlenderシーンを生成する研究用システム。READMEは、生成器と検証器を反復する構成、明示的な光源配置のための照明推論メモリ、形状・マテリアル・照明の証拠を挙げています。作者報告の比較表ではLightHarnessのPSNR 15.03、SSIM 0.4"
     },
     {
       "name": "DuoFlow",
@@ -84432,6 +84463,37 @@
       "summary": "コーディングエージェントにスライド、UIデザイン、デザインシステム、ホワイトボード、表計算、ダッシュボード、文書、短いアニメーションなどを作らせ、ローカルのエディターで編集・コメント・エクスポートできます。ページから送ったコメントをエージェントのセッションに返す機能も説明されています。対応する成果物の種類や形式はREA"
     },
     {
+      "name": "Video to Game",
+      "genre": "coding-agent",
+      "url": "https://github.com/lovisdotio/video-to-game",
+      "repo": "lovisdotio/video-to-game",
+      "license": "MIT",
+      "stars": 854,
+      "language": "HTML",
+      "created": "2026-10-29",
+      "updated": "2026-10-29",
+      "forks": 114,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 25306,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/songsong/status/2123688060122804270"
+      ],
+      "fetched_at": "2026-12-25T13:45:47.624842+00:00",
+      "path": "entries/coding-agent/lovisdotio-video-to-game.md",
+      "summary": "ゲームプレイ動画をゲームの設計資料として分析し、見た目・カメラ・中心となる仕掛けをまとめて、ブラウザーで遊べるゲームを作るためのcoding-agent向けスキル。READMEの説明では、動画をフレーム、コンタクトシート、色パレット、カット時刻に分解し、画像・3Dモデル・効果音・音楽をfalで生成、Three.jsでゲ"
+    },
+    {
       "name": "DSH Game Studio",
       "genre": "coding-agent",
       "url": "https://github.com/ZSeven-W/dsh-game-studio",
@@ -93746,6 +93808,37 @@
       "fetched_at": "2026-12-24T19:19:53.512772+00:00",
       "path": "entries/coding-agent/poyrazavsever-copy-any-ui.md",
       "summary": "公式READMEによると、130個のWebサイト用ブロック（ランディングページ30、ヒーロー20、セクション80）と90個のテーマを提供する。npx copy-any-ui add <名前> でページやセクションを追加し、npx copy-any-ui apply <テーマ> でUIキットにテーマを適用する。ブロックは"
+    },
+    {
+      "name": "film-director",
+      "genre": "coding-agent",
+      "url": "https://github.com/nocodehack/film-director",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではWindows 11でのみテストしたと記載されている。Mac/LinuxやClaude Code以外のエージェントでの動作は未確認。約37分での生成などの制作結果は作者の報告で、独立検証されていない。",
+      "repo": "nocodehack/film-director",
+      "stars": 31,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 3090,
+      "language": "GLSL",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2136280782989566205"
+      ],
+      "fetched_at": "2026-12-25T13:35:38.820961+00:00",
+      "path": "entries/coding-agent/nocodehack-film-director.md",
+      "summary": "Claude Codeで、アイデアと音声からコード描画の3D映画を制作するためのスキル。READMEでは脚本・音声、絵コンテ、キャラクター、照明、動き、カメラ、音の7工程を案内し、スターター作品と制作・検査用スクリプトを収録すると説明している。Blenderやダウンロードする3Dモデルは使わず、Chromeで各フレーム"
     },
     {
       "name": "pi-harnessmm",
@@ -117160,6 +117253,37 @@
       "fetched_at": "2026-12-24T16:50:51.861002+00:00",
       "path": "entries/image-gen/sepiablue-ai-anima-cpu.md",
       "summary": "READMEによると、stable-diffusion.cpp由来のCPU向けsd-cliと最小構成モデルを使い、Animaのイラストを生成する。キャラクターLoRAの変換・適用、SnapRefによる参照画像からのキャラクター再現、二段階生成の手順も案内している。"
+    },
+    {
+      "name": "SpaceLemon Studio",
+      "genre": "image-gen",
+      "url": "https://github.com/edgeofsanity76/SpaceLemon",
+      "repo": "edgeofsanity76/SpaceLemon",
+      "license": "unknown",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-25",
+      "forks": 7,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 52914,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "18歳以上向けで、READMEは標準設定に中程度のヌードを含むと記載しています。Windows 10/11、NVIDIA GTX 16またはRTX 20以降、VRAM 8 GB以上、ドライバー580以降が必要です。READMEにライセンス表記がなく、利用許諾は確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2136295617739600070"
+      ],
+      "fetched_at": "2026-12-25T13:35:38.789225+00:00",
+      "path": "entries/image-gen/edgeofsanity76-spacelemon.md",
+      "summary": "アニメキャラクターの作成、キャラクターの顔や服装を保存して新しい画像に反映する生成、既定ポーズ・タグ・曲げられる棒人間・画像参照によるポーズ指定に対応。正面・側面・背面、4種類の表情、色、プロフィールを1ページにまとめたキャラクターカードも作成できます。"
     },
     {
       "name": "ComfyUI-Krea2Edit-Advanced",
@@ -198663,6 +198787,37 @@
       "summary": "台本JSONと音声をリポジトリに置き、GitHub Pagesでキャラクター付きのHTML番組を公開する。音声に合わせてスライド・字幕・キャラクター・リンクカードを動かし、見出し移動、記事リンク、台本の閲覧に対応する。天気表示、SNS共有カード、埋め込み、コメント欄の機能もREADMEに記載されている。"
     },
     {
+      "name": "Frostfire Forge",
+      "genre": "other",
+      "url": "https://github.com/Frostfire-Interactive/Frostfire-Forge",
+      "repo": "Frostfire-Interactive/Frostfire-Forge",
+      "license": "unknown",
+      "stars": 106,
+      "language": "TypeScript",
+      "created": "2024-04-13",
+      "updated": "2026-12-24",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 92,
+      "size_kb": 48671,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、全デプロイでBun、MySQL、別配布のGatewayとAssetsサーバーが必要。チャット翻訳はLanguage ServiceサブモジュールとGit LFS上のモデルファイルに依存し、Python環境がない場合は原文のまま送信される。LICENSEは取得情報でunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123695342432506007"
+      ],
+      "fetched_at": "2026-12-25T13:47:46.567907+00:00",
+      "path": "entries/other/frostfire-interactive-frostfire-forge.md",
+      "summary": "作者のREADMEでは、Frostfire Forgeをベータの2D MMOゲームエンジンプラットフォームと説明している。ゲームサーバーはGatewayに登録し、Assetsサーバーからマップ、スプライト、ゲーム資源を取得する。Assetsサーバーはタイルエディターによるリアルタイムのマップ更新にも対応すると記載されて"
+    },
+    {
       "name": "OHRRPGCE (Official Hamster Republic RPG Construction Engine)",
       "genre": "other",
       "url": "https://github.com/ohrrpgce/ohrrpgce",
@@ -198750,6 +198905,37 @@
       "fetched_at": "2026-11-18T14:08:42.955105+00:00",
       "path": "entries/other/davidfig-pixi-ease.md",
       "summary": "PixiJSのパラメーターを補間してアニメーションできます。READMEによると、tintを含む任意のPixiJSパラメーター、数値パラメーター、scaleやskewの一括変更、Penner関数やユーザー定義関数、反復・反転、イベントを扱えます。shakeパラメーターも含まれます。"
+    },
+    {
+      "name": "Pixel Atelier",
+      "genre": "other",
+      "url": "https://github.com/jinxingtaire/pixel-atelier",
+      "repo": "jinxingtaire/pixel-atelier",
+      "license": "MIT",
+      "stars": 104,
+      "language": "Python",
+      "created": "2026-11-22",
+      "updated": "2026-11-22",
+      "forks": 20,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 639,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "新しいアクションの生成には、内蔵画像生成に対応したCodex CLIのインストールとログインが必要。READMEではCLIのモデルや画像生成方式の詳細は確認できない。ゲーム内でのキャラクターの見た目、攻撃範囲、打撃感は別途確認が必要と記載されている。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2136235476612726861"
+      ],
+      "fetched_at": "2026-12-25T13:48:02.371023+00:00",
+      "path": "entries/other/jinxingtaire-pixel-atelier.md",
+      "summary": "参照画像をもとに、待機・奔走・閃身・連段・蓄力・跳躍・被弾・倒地の8種類の動作を制作する。逐次制作では各段階で再生し、フレーム時間と位置の調整、候補の比較ができる。托管モードでは8動作を順に生成し、各段階で一時停止、微調整、やり直しが可能。待機から選んだ1フレームを後続動作の基準にでき、既存の待機GIFの読み込み、原生"
     },
     {
       "name": "SPL Open Data",
@@ -201718,6 +201904,37 @@
       "fetched_at": "2026-11-22T04:54:55.163612+00:00",
       "path": "entries/other/vicimpa-pixprite.md",
       "summary": "ブラウザーまたはデスクトップで動くピクセルアート編集ソフトです。描画、アニメーション、レイヤーや変形を使った編集、タイルマップ作成に対応し、.pixprite、.aseprite、PNG、GIF、APNG、WebM、スプライトシート、ZIP形式でファイルを扱えます。ローカルMCPサーバー経由で、対応クライアントからドキ"
+    },
+    {
+      "name": "DeskLoaf",
+      "genre": "other",
+      "url": "https://github.com/freakme83/deskloaf",
+      "repo": "freakme83/deskloaf",
+      "license": "MIT",
+      "stars": 34,
+      "language": "Swift",
+      "created": "2026-12-06",
+      "updated": "2026-12-09",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 24658,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式に保守される実行環境はmacOSです。Windows向けのC#・WPF移植は実験的なコミュニティ版で、公式保守対象ではありません。AIツールで生成したキャラクターの似姿や利用可能なアニメーションは保証されないとREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2136250822434721839"
+      ],
+      "fetched_at": "2026-12-25T13:47:46.727401+00:00",
+      "path": "entries/other/freakme83-deskloaf.md",
+      "summary": "macOS上で動くデスクトップペットアプリと、独自キャラクター制作のためのツールキット。付属のデモ猫Yokoのアニメーションを試せます。独自キャラクターはペットの写真または文章の説明から制作する案内があり、基本のアニメーションは座った状態の待機、左歩き、右歩きです。立ち上がり・座る遷移や追加ポーズは任意です。"
     },
     {
       "name": "SoMarkDown",
