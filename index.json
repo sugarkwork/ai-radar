@@ -1,5 +1,5 @@
 {
-  "count": 8087,
+  "count": 8104,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12181,6 +12181,37 @@
       "summary": "READMEによると、AirPodsをBluetoothアダプター経由で接続し、各イヤホンのモーションセンサーからSteamVR向けの仮想トラッカーを作ります。内蔵ソルバーではヘッドセットとイヤホンから腰・膝・足を推定し、VMTを通じてSteamVRへ送ります。AirPodsは1組で1トラッカーです。2組では両すねに装"
     },
     {
+      "name": "NeILF++",
+      "genre": "3d-motion",
+      "url": "https://github.com/apple-aiml-research/ml-neilfpp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはコードと合成データセットのライセンス文書を別々に参照している。各文書の具体的な利用条件は添付READMEのみでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "apple-aiml-research/ml-neilfpp",
+      "stars": 109,
+      "forks": 9,
+      "open_issues": 0,
+      "size_kb": 266,
+      "language": "Python",
+      "created": "2023-08-07",
+      "updated": "2026-09-11",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136129778419663153"
+      ],
+      "fetched_at": "2026-12-25T01:18:50.379719+00:00",
+      "path": "entries/3d-motion/apple-aiml-research-ml-neilfpp.md",
+      "summary": "複数視点画像から形状・材質・照明を同時に推定する微分可能レンダリング。位置アトラスがあればBRDFテクスチャを出力できる。新規視点レンダリングの評価と、正解BRDFがある場合の材質評価にも対応するとREADMEは説明している。"
+    },
+    {
       "name": "ActionMeshV2",
       "genre": "3d-motion",
       "url": "https://github.com/facebookresearch/actionmeshv2",
@@ -12458,6 +12489,35 @@
       "fetched_at": "2026-12-24T07:01:10.437285+00:00",
       "path": "entries/3d-motion/yan-k-avatartoolbox.md",
       "summary": "Unityエディター内でVRChatアバターを操作するツール群。Pose EditorはIK/FKによるポーズ編集とアニメーションクリップ保存、Material Converterは各種シェーダー間のマテリアル変換、Physics Converterはボーン物理とConstraintの変換に対応する。Blendshap"
+    },
+    {
+      "name": "Open3DStudio",
+      "genre": "3d-motion",
+      "url": "https://github.com/FishWoWater/Open3DStudio",
+      "repo": "FishWoWater/Open3DStudio",
+      "stars": 94,
+      "forks": 17,
+      "open_issues": 2,
+      "size_kb": 136654,
+      "language": "TypeScript",
+      "created": "2025-07-14",
+      "updated": "2026-01-18",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136069391892766844"
+      ],
+      "fetched_at": "2026-12-25T01:20:10.171558+00:00",
+      "path": "entries/3d-motion/fishwowater-open3dstudio.md",
+      "summary": "テキスト・画像からのメッシュ生成とペイント、メッシュ分割、パーツ補完、自動リグ、リトポロジー、UV展開、メッシュ編集に対応するとREADMEは説明する。前のタスクのメッシュを次の入力に再利用できる。GLB・OBJ・FBXのサポート、ワイヤーフレームや骨格の表示、タスク履歴も記載されている。利用可能なモデルはAPIバック"
     },
     {
       "name": "Tripo 3D Blender Plugin",
@@ -14840,6 +14900,37 @@
       "fetched_at": "2026-12-20T20:13:32.842446+00:00",
       "path": "entries/3d-motion/hiwise-qm-video-baimo.md",
       "summary": "READMEの説明では、動画から人物検出・全身ポーズ推定とSAM 3D Body MHR抽出を行い、形状やリグを調整してBlenderで白い粘土風の人物映像をレンダリングし、FFmpegで動画にまとめるローカル向けパイプライン。白い粘土風の人物、衣服、髪、グリーンスクリーンなどを扱う。"
+    },
+    {
+      "name": "OpenTopos",
+      "genre": "3d-motion",
+      "url": "https://github.com/gaoypeng/opentopos",
+      "repo": "gaoypeng/opentopos",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "研究プレビュー段階で、作者は形状生成の不安定さを明記している。ライセンスは取得資料から確認できず、利用・再配布条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "stars": 18,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 11950,
+      "language": "Python",
+      "created": "2026-05-30",
+      "updated": "2026-06-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136084489616974305"
+      ],
+      "fetched_at": "2026-12-25T01:19:54.014696+00:00",
+      "path": "entries/3d-motion/gaoypeng-opentopos.md",
+      "summary": "テキストと任意の参照画像から、Blenderで実行する複数ファイルのPythonプロジェクトを生成する。部品別の形状、関節定義、組み立てコードを出力し、ヘッドレス実行で多視点レンダー、GLB、URDFを生成する。部品の境界ボックスを検査する topos inspect と、画像モデルの採点に基づく修正ループを備えるとR"
     },
     {
       "name": "Stained Glass Animals (three.js)",
@@ -17988,6 +18079,22 @@
       "fetched_at": "2026-12-15T07:00:49Z",
       "path": "models/3d-motion/comfy-org-direct3d-v3.md",
       "summary": "ComfyUI向けに再パッケージされたDirect3D-v3モデル。ページはImage-to-3Dモデルとして分類している。"
+    },
+    {
+      "name": "DreamBooth3D: Subject-Driven Text-to-3D Generation",
+      "genre": "3d-motion",
+      "url": "https://dreambooth3d.github.io/",
+      "published": "2023-03-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136220375776469435"
+      ],
+      "fetched_at": "2026-12-25T01:12:03.350653+00:00",
+      "path": "articles/2023-03-23-author-dreambooth3d-subject-driven-text-to-3d-generation.md"
     },
     {
       "name": "DreamFusion: Text-to-3D using 2D Diffusion",
@@ -29539,6 +29646,37 @@
       "fetched_at": "2026-12-23T03:09:43.589709+00:00",
       "path": "entries/agent-framework/cayu-dev-cayu.md",
       "summary": "公式READMEによると、Cayuは長時間稼働するエージェント向けのPython実行基盤。耐久セッションと復旧、ツール実行前の承認、モデル呼び出しごとの予算上限チェック、タイマーやバックグラウンド処理、複数エージェント連携を提供する。Claude CodeやCodexをアプリケーションのステップとして実行する機能も記載"
+    },
+    {
+      "name": "MeshGen",
+      "genre": "agent-framework",
+      "url": "https://github.com/huggingface/meshgen",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには対応OSの完全な一覧、Blenderの対応バージョン、各バックエンドの依存パッケージ一覧は記載されていない。Hyper3Dの無料利用条件はREADMEの記述のみで、上限や有効期間は不明。",
+      "repo": "huggingface/meshgen",
+      "stars": 959,
+      "forks": 86,
+      "open_issues": 25,
+      "size_kb": 16066,
+      "language": "Python",
+      "created": "2024-10-14",
+      "updated": "2026-10-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136061832561398100"
+      ],
+      "fetched_at": "2026-12-25T01:20:25.984239+00:00",
+      "path": "entries/agent-framework/huggingface-meshgen.md",
+      "summary": "Blender内で自然言語の指示をエージェントに渡せる。READMEによると、llama.cpp、Ollama、Hugging Face、Anthropic、OpenAIをバックエンドとして選択できる。LLaMA-Meshによるローカルのメッシュ理解・生成と、Hyper3Dによるメッシュ生成を任意で有効化できる。"
     },
     {
       "name": "Hermes Voice",
@@ -41839,6 +41977,24 @@
       ],
       "fetched_at": "2026-12-24T23:54:43.435338+00:00",
       "path": "articles/2026-12-23-author-cve-2026-159160-libopenapi-validator-e33da13fdc.md"
+    },
+    {
+      "name": "CVE-2026-159174 — local-content-share のパストラバーサル",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-159174",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE記録に修正版の指定はない。関連PR #57は確認時点でOpenであり、修正版の正式リリースは確認できない。v37のREADMEは認証機構がないことを明記している。CVE記録の公開日はUTCで12月23日、NVDの掲載日は12月24日。実際の悪用状況とCISA KEVへの掲載有無は今回確認できていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136057514911482219"
+      ],
+      "fetched_at": "2026-12-25T01:19:31.421916+00:00",
+      "path": "articles/2026-12-23-author-cve-2026-159174-local-content-share-5ced008d8f.md"
     },
     {
       "name": "CVE-2026-159194：Forgejoのpull_request_targetワークフロー実行",
@@ -55996,6 +56152,22 @@
       "path": "articles/2026-12-18-author-res-jepa-residual-prediction-for-latent-world-modeling.md"
     },
     {
+      "name": "Researchers hijack Hugging Face account for popular Kokoro AI model",
+      "genre": "article",
+      "url": "https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/sgegaed/status/2123360489539289166"
+      ],
+      "fetched_at": "2026-12-25T01:16:24.067348+00:00",
+      "path": "articles/2026-11-17-author-researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model.md"
+    },
+    {
       "name": "Responsible AI for agentic AI: A phased roadmap for platform and application teams",
       "genre": "article",
       "url": "https://aws.amazon.com/blogs/machine-learning/responsible-ai-for-agentic-ai-a-phased-roadmap-for-platform-and-application-teams/",
@@ -61372,6 +61544,22 @@
       ],
       "fetched_at": "2026-12-23T22:26:48.348018+00:00",
       "path": "articles/2026-11-13-author-ediar-training-free-open-speaker-streaming-diarization-for-long-meetings-and-lar.md"
+    },
+    {
+      "name": "esm.sh のパストラバーサル脆弱性 CVE-2026-102883",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-102883",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136057514911482219"
+      ],
+      "fetched_at": "2026-12-25T01:19:33.086674+00:00",
+      "path": "articles/2026-12-24-author-esm.sh-cve-2026-102883-e2fdbf6175.md"
     },
     {
       "name": "fastforks 0.5でComfyUIの画像・映像処理ノードを高速化する手順",
@@ -110266,6 +110454,30 @@
       "fetched_at": "2026-12-15T07:25:34.351599+00:00",
       "path": "models/image-gen/baidu-unlimited-svg.md",
       "summary": "画像を構造化された編集可能なSVGとして生成するマルチモーダルモデル。公式資料は2048×2048の画像をタイル分割せずに処理する推論例を示しています。細部の再現性や生成品質は入力画像や設定に左右され、ここでは独立に検証していません。"
+    },
+    {
+      "name": "WAI NSFW Illustrious v8.0 SDXL",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/John6666/wai-nsfw-illustrious-v80-sdxl",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿のカスタムキャラクター生成の品質・一貫性はモデルカードに検証結果がない。必要VRAMと対応OSの詳細は記載されていない。ローカル実行時の月額・画像単位の料金は配布元資料で確認できず、機器・電力等の費用は別途発生しうる。元作者のCivitaiページは取得できず、作者側の追加条件は確認できなかった。",
+      "model": "John6666/wai-nsfw-illustrious-v80-sdxl",
+      "downloads": 55903,
+      "likes": 61,
+      "created": "2024-12-20",
+      "updated": "2024-12-20",
+      "license": "other",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/0xSWYAM/status/2136039851971772824"
+      ],
+      "fetched_at": "2026-12-25T01:12:59+00:00",
+      "path": "models/image-gen/john6666-wai-nsfw-illustrious-v80-sdxl.md",
+      "summary": "テキストプロンプトから画像を生成するSDXL系モデル。配布カードはanime、girls、illustriousのタグを付け、NSFWを含むセンシティブな内容への注意を表示している。画質やキャラクター再現性の定量評価は掲載されていない。"
     },
     {
       "type": "link",
@@ -159655,6 +159867,37 @@
       "summary": "公式READMEによると、Windowsの再インストール、システムバックアップ、オンラインでのシステムイメージ取得、ドライバーのエクスポート・インポート、ブート修復などを提供します。WIM、ESD、SWM、GHO、ISO形式を扱い、デスクトップ環境とWinPEに対応すると説明されています。"
     },
     {
+      "name": "Paper Shaders",
+      "genre": "other",
+      "url": "https://github.com/paper-design/shaders",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能とブラウザー・端末対応の範囲はREADMEで目標として示されており、具体的な測定結果や対応バージョンは記載されていない。0.0.xでも破壊的変更があり得る。",
+      "repo": "paper-design/shaders",
+      "stars": 4281,
+      "forks": 206,
+      "open_issues": 17,
+      "size_kb": 224279,
+      "language": "TypeScript",
+      "created": "2024-10-09",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 6,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136040328511553695"
+      ],
+      "fetched_at": "2026-12-25T01:14:58.643684+00:00",
+      "path": "entries/other/paper-design-shaders.md",
+      "summary": "Webサイトの背景に質感を加えたり、形状や文字でマスクしたりするHTML canvasシェーダーを提供する。アニメーションの有無を選択でき、Reactの例ではMeshGradientとDotOrbitの色や設定を変更できる。"
+    },
+    {
       "name": "Yogurt",
       "genre": "other",
       "url": "https://github.com/FrigadeHQ/yogurt",
@@ -170403,6 +170646,37 @@
       "summary": "M PLUS 1、M PLUS 2、M PLUS 3、M PLUS U、M PLUS 1 Code、M PLUS Code Latinのフォントをビルドできます。全ファミリーの一括ビルドのほか、ファミリー別のビルドも用意されています。"
     },
     {
+      "name": "wx-cli",
+      "genre": "other",
+      "url": "https://github.com/pandorafuture/wx-cli",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは全文検索のsearchは非表示設定を自動適用しない。元投稿のローカル保持という説明には、Agentへの出力や明示的なネットワーク公開時のデータ取り扱いまで保証する根拠はない。鍵抽出にはSIP無効化が必要と記載され、macOSの保護機能が低下する。",
+      "repo": "pandorafuture/wx-cli",
+      "stars": 1291,
+      "forks": 572,
+      "open_issues": 9,
+      "size_kb": 502,
+      "language": "Rust",
+      "created": "2026-06-04",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/0xGky/status/2123364695629578544"
+      ],
+      "fetched_at": "2026-12-25T01:12:14.258172+00:00",
+      "path": "entries/other/pandorafuture-wx-cli.md",
+      "summary": "WeChatのローカル履歴を連絡先・グループ・日時・種別で検索し、会話をJSONやテキストに出力するCLI。新着メッセージのwatch/SSE購読、画像・音声・動画の処理、REST API、Claude Code・Codex・Cursor向けAgent Skillを提供するとREADMEに記載。送受信機能はなく、既存の"
+    },
+    {
       "name": "Inochi Creator",
       "genre": "other",
       "url": "https://github.com/Inochi2D/inochi-creator",
@@ -175198,6 +175472,37 @@
       "summary": "著者によると、DWG/DXFの読み取り、ブロック数・線長・正味面積の集計、CSV/JSON出力、寸法偽装チェック、改訂図面の差分表示、検索可能なベクターPDFへの変換が可能。AIによる作図・編集は新規ファイルに書き出す。天正図面の複雑な要素は一部解析できず、警告が出る。"
     },
     {
+      "name": "Point-MAE",
+      "genre": "other",
+      "url": "https://github.com/Pang-Yatian/Point-MAE",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載精度は作者の報告値。独立した再現性・実行性能の検証は未実施。READMEにWindows対応の明記はない。",
+      "repo": "Pang-Yatian/Point-MAE",
+      "stars": 653,
+      "forks": 76,
+      "open_issues": 3,
+      "size_kb": 1353,
+      "language": "Python",
+      "created": "2022-03-09",
+      "updated": "2025-03-31",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136122225300492361"
+      ],
+      "fetched_at": "2026-12-25T01:18:49.648435+00:00",
+      "path": "entries/other/pang-yatian-point-mae.md",
+      "summary": "点群の一部をマスクし、可視部分から欠けた点群を復元する自己教師あり学習を扱う。事前学習、ScanObjectNN・ModelNet40での分類、ShapeNetPartでのパーツ分割用の設定と学習済み重みへのリンクがある。READMEではScanObjectNNのhardest設定で85.18%、ModelNet40の"
+    },
+    {
       "name": "2D Game Development: From Zero To Hero",
       "genre": "other",
       "url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
@@ -175227,6 +175532,37 @@
       "fetched_at": "2026-12-22T14:52:54.067141+00:00",
       "path": "entries/other/2dgd-f0th-2dgd_f0th.md",
       "summary": "ゲーム設計・開発に関する知識、アルゴリズム、経験者の工夫を学ぶ教材。作者は500ページを超える内容があると述べている。"
+    },
+    {
+      "name": "WildDet3D",
+      "genre": "other",
+      "url": "https://github.com/allenai/WildDet3D",
+      "repo": "allenai/WildDet3D",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 公開先を現行の保守対象として扱うとREADMEと食い違う。作者はこのリポジトリの保守終了とWildTrack3Dへの移行を明記している。 元リポジトリは保守終了。論文版のコードと重みは残る。添付READMEの範囲では依存パッケージ、実行環境、ライセンス、定量性能の条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "stars": 648,
+      "forks": 44,
+      "open_issues": 19,
+      "size_kb": 163742,
+      "language": "Python",
+      "created": "2026-04-03",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136175075787182320"
+      ],
+      "fetched_at": "2026-12-25T01:12:35.494882+00:00",
+      "path": "entries/other/allenai-wilddet3d.md",
+      "summary": "単一画像の3Dグラウンディングと物体検出を扱う。Hugging Faceデモはテキスト・点・矩形のプロンプトに対応するとREADMEに記載。"
     },
     {
       "name": "VoxCity",
@@ -183244,6 +183580,37 @@
       "summary": "公式READMEによると、Anker soundcore Work（D3200／Feishu AI Recording Bean）の暗号化BLEライブ音声ストリームをデコードし、BlackHole 2chへ送るmacOSメニューバーアプリです。READMEは、BlackHole 2chを音声入力として選ぶことで、音声入"
     },
     {
+      "name": "AssetCat",
+      "genre": "other",
+      "url": "https://github.com/digitalhobbit/assetcat",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると特定の素材ライブラリを中心に設計されており、他の構成ではフォルダー分類の修正が必要になる場合がある。",
+      "repo": "digitalhobbit/assetcat",
+      "stars": 78,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 3344,
+      "language": "Python",
+      "created": "2026-11-08",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 6,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123363155481108914"
+      ],
+      "fetched_at": "2026-12-25T01:10:42.374752+00:00",
+      "path": "entries/other/digitalhobbit-assetcat.md",
+      "summary": "素材名・フォルダー名・ファイル名・READMEを検索し、画像を自然言語で探せる。3Dモデルの表示やアニメーションクリップの再生、リグの有無による絞り込みにも対応すると説明されている。ライセンスやAI生成の有無をパック単位で管理し、素材とクレジットをプロジェクトへコピーできる。"
+    },
+    {
       "name": "Metrocity",
       "genre": "other",
       "url": "https://github.com/Itz-Agasta/metrocity",
@@ -189418,6 +189785,37 @@
       "fetched_at": "2026-12-24T04:16:54.349403+00:00",
       "path": "entries/other/andymunro-gif-artex-guard.md",
       "summary": "公式READMEによると、指定したファイル、ログ、シェル履歴、エージェントまたはMCP設定をローカルで調べ、公開レポート由来のARTEX指標や挙動パターンに一致する項目を報告します。--liveでは実行中プロセスのコマンドラインとTCP待受ポートも検査します。検出結果は調査の手掛かりであり、感染の確定ではありません。"
+    },
+    {
+      "name": "AutoGarmentCode",
+      "genre": "other",
+      "url": "https://github.com/HaiLin545/AutoGarmentCode",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEの見出しと内部リンクは上流のGarmentCodeを指している。対象リポジトリ固有のファイル構成との一致は確認できていない。APIの利用料金・対応モデル・利用条件は不明。",
+      "repo": "HaiLin545/AutoGarmentCode",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 28428,
+      "language": "Python",
+      "created": "2026-03-01",
+      "updated": "2026-03-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136137325587620042"
+      ],
+      "fetched_at": "2026-12-25T01:19:02.891890+00:00",
+      "path": "entries/other/hailin545-autogarmentcode.md",
+      "summary": "添付READMEによると、衣服画像からSMPLの体型計測をsmpl.yamlに、VLM/LLMによる設計パラメータをdesign.yamlに出力する。両ファイルから型紙を生成し、任意でシミュレーションを実行できる。"
     },
     {
       "name": "Centurion",
@@ -221719,6 +222117,24 @@
       "path": "articles/2026-11-17-author-ai-102-minimax-h3-1-freevideo.md"
     },
     {
+      "name": "生成AI研究室(108) MiniMax H3の「版」と派生の地図",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/19/genai-lab-108-minimax-h3-derivatives-map-203-loras-230-finetunes-94-quantized-base-weights-unchanged-since-aug-5-2026-fl2va-ref2va-context-ir-regenerate-2k-categories-speed-realism-motion-camera-studi/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "派生数・順位は著者による2026年11月19日の集計で、現在値ではない。記事には12月13日の追記があり、基盤履歴にも11月20日以降の変更がある。分類は名称・配布説明に基づき、効果と学習ツールの動作は未確認（unverified、実用・再現性未確認）。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2123365819593920608"
+      ],
+      "fetched_at": "2026-12-25T01:14:54.046421+00:00",
+      "path": "articles/2026-11-19-author-ai-108-minimax-h3.md"
+    },
+    {
       "name": "生成AI研究室(165) NVIDIAの4ステップ——AnyFlow 2.0のH3向けLoRAと、telaが4日でv0.4.2→v0.5.6",
       "genre": "video-gen",
       "url": "https://make-profit.net/2026/12/08/genai-lab-165-nvidia-anyflow-2-0-4-step-lora-minimax-h3-ref2va-t2va-33b-distributional-trajectory-regression-apache-2-0-vs-pi-h3-tela-v0-5-6-anyflow2-preset-rtx-4090-19-7s-to-45-4s-dec-2026/",
@@ -221787,6 +222203,24 @@
       ],
       "fetched_at": "2026-12-23T08:00:43.187622+00:00",
       "path": "articles/2026-12-19-author-ai-227-h3-pro-v0.9.0-fast-sampling-comfyui.md"
+    },
+    {
+      "name": "生成AI研究室(258) MiniMax H3 の VAE 12 種類の使い分け",
+      "genre": "video-gen",
+      "url": "https://x.com/Phantom_202601/status/2136261500029522226",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。速度・画質・VRAM の数値は記事が引用する作者や第三者の計測で、条件が異なる比較もある。各環境での実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2136261500029522226"
+      ],
+      "fetched_at": "2026-12-25T01:17:24.385289+00:00",
+      "path": "articles/2026-12-25-author-ai-258-minimax-h3-vae-12.md"
     },
     {
       "name": "錬金学総論(62) 走る女性の顔クローズアップ",
