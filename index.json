@@ -1,5 +1,5 @@
 {
-  "count": 8785,
+  "count": 8788,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -67544,6 +67544,24 @@
       "path": "articles/2026-12-13-author-vtuber-modeling-agent.md"
     },
     {
+      "name": "おちゃのこネットをやめて、自社のネットショップへ｜AIで運用するECサイト「Kurage Vibe-Cart」に移行しました",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-15-ochanoko-net-kurage-vibe-cart.html",
+      "published": "2026-11-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "価格改定件数、運用効果、機能および動作条件は記事著者による説明・自社事例で、独立した実測や第三者検証は確認していない。記事ではPHP 8とSQLiteがあれば動くと説明されるが、配布版や環境別の再現性は確認していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2123630385150173556"
+      ],
+      "fetched_at": "2026-12-25T10:47:46+00:00",
+      "path": "articles/2026-11-15-author-ai-ec-kurage-vibe-cart.md"
+    },
+    {
       "name": "お名前.com デスクトップクラウドの不正アクセスとFX口座の不正利用",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2113469220021514408",
@@ -68100,6 +68118,24 @@
       ],
       "fetched_at": "2026-12-10T10:27:03.145739+00:00",
       "path": "articles/2026-11-13-author-7.md"
+    },
+    {
+      "name": "サプライチェーン攻撃とWordPressの脆弱性、情報漏洩の原因はどこにあるのか｜30年前の大手の常駐開発と、いまの中小のWeb開発を比べて",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-16-supply-chain-kogeki-joho-roei-genin.html",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "情報漏洩件数の推移や増加原因、AIによる攻撃の説明は著者の記述であり、この記事内では独立した裏付けを確認していない。対策の効果や実用性も独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2123630385150173556"
+      ],
+      "fetched_at": "2026-12-25T10:47:13.025190+00:00",
+      "path": "articles/2026-11-16-author-wordpress-30-web.md"
     },
     {
       "name": "ジェンスン・フアンがCNNで語ったAIを使った学習と回答の比較",
@@ -69468,6 +69504,24 @@
       ],
       "fetched_at": "2026-12-21T16:06:46.344546+00:00",
       "path": "articles/2026-11-15-author-5c9392ae.md"
+    },
+    {
+      "name": "富士コンプレッサーの売れ筋と選び方｜X-Direct",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-11-20-fuji-compressor-x-direct.html",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "シリーズ別の適性や省エネ・機械負担に関する効果は記事の説明に基づく。メーカー仕様や現場条件との独立照合はしていないため、機種選定時はメーカー資料と必要空気量・圧力・電源を確認すること。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2123639553458372922"
+      ],
+      "fetched_at": "2026-12-25T10:47:22.809049+00:00",
+      "path": "articles/2026-11-20-author-x-direct.md"
     },
     {
       "name": "富士フイルムBIの認証情報流出可能性と管理者対応をまとめた記事",
