@@ -1,5 +1,5 @@
 {
-  "count": 9202,
+  "count": 9214,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -36133,6 +36133,37 @@
       "summary": "Agenteroの文献庫、ノート、PDF閲覧機能をDeepSeek Harness（dsh）内で利用するプラグイン。文献の検索・タグ付け・インポート、PDFの閲覧・検索・ハイライト・注釈、選択箇所の翻訳や対話への追加ができる。dshで設定したDeepSeekモデルを使う全文翻訳、Agentによる文献・ノートの検索やノー"
     },
     {
+      "name": "Yichen Research",
+      "genre": "agent-framework",
+      "url": "https://github.com/mcncarl/yichen-research-skill",
+      "repo": "mcncarl/yichen-research-skill",
+      "license": "MIT",
+      "stars": 247,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-24",
+      "forks": 37,
+      "open_issues": 0,
+      "commits_30d": 85,
+      "commit_cadence": "daily",
+      "commits_90d": 85,
+      "size_kb": 2303,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはXを対応プラットフォームに挙げているが、Xで利用できる具体的な操作や取得条件は、提示されたREADMEだけでは確認できない。元投稿の各ツールの性能値・制限は独立に確認していない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/yttySs/status/2136439112400011510"
+      ],
+      "fetched_at": "2026-12-25T23:18:02.707824+00:00",
+      "path": "entries/agent-framework/mcncarl-yichen-research-skill.md",
+      "summary": "Claude Code、CodexなどのAIエージェント向け調査Skill。READMEによると、対応するソーシャルプラットフォームの投稿・コメントを調べ、競合価格や財務・業界レポートなどの市場情報も調査してレポートを作成する。主な調査結果には元投稿へのリンクを付ける。対応プラットフォーム一覧にはXが含まれる。"
+    },
+    {
       "name": "Jev-Interaction",
       "genre": "agent-framework",
       "url": "https://github.com/native-bond-lab/Jev-Interaction",
@@ -42288,6 +42319,24 @@
       ],
       "fetched_at": "2026-12-21T18:41:49.961169+00:00",
       "path": "articles/2026-12-18-author-a-frontier-de-sitter-model-in-m-theory.md"
+    },
+    {
+      "name": "A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.41297",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "abstractに記された性質は論文著者による主張。独立検証や実装の有無は、このページの確認範囲では不明。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136582616358777261"
+      ],
+      "fetched_at": "2026-12-25T23:11:17.575279+00:00",
+      "path": "articles/2026-12-24-author-a-polynomial-time-proportional-and-committee-monotone-rule-for-ranked-ballots-wi.md"
     },
     {
       "name": "A Potent Lariat Peptide that Selectively Inhibits the SARS-CoV-2 Papain-Like Protease",
@@ -104041,6 +104090,35 @@
       "summary": "プロンプト・モデル/プロバイダ・テストケースを YAML のマトリクスで宣言し、1コマンドで全組み合わせを評価する。結果はローカル Web UI（promptfoo view）で横並び比較できる。"
     },
     {
+      "name": "SHAP",
+      "genre": "eval",
+      "url": "https://github.com/shap/shap",
+      "repo": "shap/shap",
+      "license": "MIT",
+      "stars": 25950,
+      "language": "Jupyter Notebook",
+      "created": "2016-11-22",
+      "updated": "2026-12-25",
+      "forks": 3854,
+      "open_issues": 1080,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 99,
+      "size_kb": 292819,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136556083590443018"
+      ],
+      "fetched_at": "2026-12-25T23:05:51.268809+00:00",
+      "path": "entries/eval/shap-shap.md",
+      "summary": "機械学習モデルの出力を、ゲーム理論のShapley値とその拡張を使って説明する。公式READMEには、特徴量ごとの寄与を示すwaterfall、force、scatter、beeswarm、barなどの可視化例がある。"
+    },
+    {
       "name": "DeepEval",
       "genre": "eval",
       "url": "https://github.com/confident-ai/deepeval",
@@ -109454,6 +109532,37 @@
       "fetched_at": "2026-12-21T23:41:45.994075+00:00",
       "path": "entries/finance-quant/scipy-scipy.md",
       "summary": "数学・科学・工学向けのオープンソースソフトウェア。統計、最適化、積分、線形代数、フーリエ変換、信号・画像処理、ODEソルバーなどのモジュールを含む。投稿では統計・数値最適化を金融リサーチの用途例として挙げている。"
+    },
+    {
+      "name": "Optuna",
+      "genre": "finance-quant",
+      "url": "https://github.com/optuna/optuna",
+      "repo": "optuna/optuna",
+      "license": "MIT",
+      "stars": 15290,
+      "language": "Python",
+      "created": "2018-02-21",
+      "updated": "2026-12-11",
+      "forks": 1550,
+      "open_issues": 55,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 24386,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136556083590443018"
+      ],
+      "fetched_at": "2026-12-25T23:05:35.322555+00:00",
+      "path": "entries/finance-quant/optuna-optuna.md",
+      "summary": "機械学習向けのハイパーパラメータ最適化フレームワーク。目的関数を定義し、trialごとに探索する値を提案して複数回実行する。探索空間はPythonの条件分岐やループを使って定義でき、サンプリング、見込みの薄いtrialの枝刈り、並列化、最適化履歴の可視化に対応するとREADMEは説明している。"
     },
     {
       "name": "J.P. Morgan Python Training",
@@ -129493,6 +129602,37 @@
       "fetched_at": "2026-12-13T16:34:09.493233+00:00",
       "path": "entries/link-inspiration/syxanash-awesome-web-desktops.md",
       "summary": "デスクトップOSの外観や機能を模したウェブサイト、アプリ、ポートフォリオ、実験を集めたディレクトリ。READMEでは掲載項目を「Websites」と「Archived」に分けている。掲載サイトの動作確認や品質評価はこの資料からは確認できない。"
+    },
+    {
+      "name": "LOOPY",
+      "genre": "link-inspiration",
+      "url": "https://github.com/ncase/loopy",
+      "repo": "ncase/loopy",
+      "license": "CC0-1.0",
+      "stars": 1811,
+      "language": "JavaScript",
+      "created": "2017-02-28",
+      "updated": "2024-07-08",
+      "forks": 254,
+      "open_issues": 29,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2805,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「フィードバックが次の行動につながると長く遊べる」という見立てや、ゲーム評価への有効性は独立に確認されていない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NkaNkOMG/status/2133166498713874851"
+      ],
+      "fetched_at": "2026-12-25T23:14:20.554687+00:00",
+      "path": "entries/link-inspiration/ncase-loopy.md",
+      "summary": "システム思考の図を作るツールとしてREADMEに記載されている。投稿者はゲーム内の反復行動とその後のフィードバックを図にする用途を提案している。"
     },
     {
       "name": "Make Money With AI",
@@ -156520,6 +156660,28 @@
       "summary": "READMEでは、C/C++によるLLMおよびVLM推論、量子化、複数のCPU・GPUバックエンド、CPUとGPUを併用する推論を説明している。ページ単位スパースdecodeはREADMEで確認できず、投稿者が示したブランチの機能として未確認。"
     },
     {
+      "name": "llm-jp-4.2-8b-thinking",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+      "model": "llm-jp/llm-jp-4.2-8b-thinking",
+      "license": "apache-2.0",
+      "downloads": 82,
+      "likes": 11,
+      "created": "2026-12-22",
+      "updated": "2026-12-25",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136598324975382994"
+      ],
+      "fetched_at": "2026-12-25T23:15:41Z",
+      "path": "models/model-serving/llm-jp-llm-jp-4.2-8b-thinking.md",
+      "summary": "日本語・英語のテキスト生成向け8B Denseモデル。公式モデルカードにTransformersでの読み込みと生成、vLLMでのサーバー起動例が掲載されている。チャットテンプレートはOpenAI Harmony形式と互換だが、tokenizerは異なるためモデル付属のものを使う必要がある。"
+    },
+    {
       "type": "model",
       "name": "pentacoxian-dev/Qwen3.8-Flash-Next-IQ3E-Q8D-MTP-GGUF",
       "genre": "model-serving",
@@ -166302,6 +166464,37 @@
       "summary": "公式READMEでは、Semgrepをコードを検索してバグを見つけ、セキュリティ対策やコーディング規約を適用する静的解析ツールと説明している。Semgrep Codeは30以上の言語に対応すると記載されている。Community Editionは単一関数またはファイル内の解析に限られ、セキュリティ用途では多くの真陽性を"
     },
     {
+      "name": "Wazuh",
+      "genre": "other",
+      "url": "https://github.com/wazuh/wazuh",
+      "repo": "wazuh/wazuh",
+      "license": "unknown",
+      "stars": 18418,
+      "language": "C++",
+      "created": "2015-08-11",
+      "updated": "2026-12-24",
+      "forks": 2727,
+      "open_issues": 2952,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 601853,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはライセンス名、実行条件、依存関係の全体をこの入力内で確認できる形では示していないため、それらの詳細は不明。投稿にある「AI支援の防御ラボ」という位置づけや、本番ワークフローとしての有効性は独立に確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136491910743351784"
+      ],
+      "fetched_at": "2026-12-25T23:18:48.774797+00:00",
+      "path": "entries/other/wazuh-wazuh.md",
+      "summary": "エンドポイントエージェントと管理サーバーを組み合わせ、オンプレミス、仮想化、コンテナ、クラウド環境のセキュリティ情報を収集・分析する。READMEには、ログ分析、侵入検知、ファイル整合性監視、脆弱性検出、設定評価、インシデント対応、クラウドおよびコンテナの監視が挙げられている。"
+    },
+    {
       "name": "Plotly.js",
       "genre": "other",
       "url": "https://github.com/plotly/plotly.js",
@@ -167414,6 +167607,37 @@
       "fetched_at": "2026-12-23T20:32:22.207885+00:00",
       "path": "entries/other/crowdsecurity-crowdsec.md",
       "summary": "公式READMEでは、CrowdSec Security EngineをIDS/IPSおよびWAFとして紹介しています。ログやHTTPリクエストを分析して不審な挙動を検出し、Remediation Componentsで対処します。コミュニティブロックリストは悪意があると識別されたIPアドレスのリストとして説明されてい"
+    },
+    {
+      "name": "OpenMetadata",
+      "genre": "other",
+      "url": "https://github.com/open-metadata/OpenMetadata",
+      "repo": "open-metadata/OpenMetadata",
+      "license": "Apache-2.0",
+      "stars": 16183,
+      "language": "Java",
+      "created": "2021-08-01",
+      "updated": "2026-12-25",
+      "forks": 2603,
+      "open_issues": 847,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3887181,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136507010380132387"
+      ],
+      "fetched_at": "2026-12-25T23:16:52.430441+00:00",
+      "path": "entries/other/open-metadata-openmetadata.md",
+      "summary": "READMEでは、技術メタデータ、データ品質、リネージ、所有者、利用状況、ポリシー、用語集、指標、データ契約、会話やメモリーを統合して管理し、Semantic Search、MCP、API、SDK、イベント、ワークフローから利用できると説明している。"
     },
     {
       "name": "Horizon",
@@ -169256,6 +169480,37 @@
       "fetched_at": "2026-12-16T03:45:33.362670+00:00",
       "path": "entries/other/mapeditor-tiled.md",
       "summary": "公式READMEによると、TiledはRPG、プラットフォーマー、Breakoutクローンなど、タイルベースのゲーム向けの汎用マップエディターです。マップのサイズ、タイルサイズ、レイヤー数、タイル数に制限はなく、マップ・レイヤー・タイル・オブジェクトに任意のプロパティを設定できます。独自のTMXマップ形式は複数のタイル"
+    },
+    {
+      "name": "DataHub",
+      "genre": "other",
+      "url": "https://github.com/datahub-project/datahub",
+      "repo": "datahub-project/datahub",
+      "stars": 13152,
+      "forks": 3790,
+      "open_issues": 1518,
+      "size_kb": 685809,
+      "language": "Python",
+      "created": "2015-11-18",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136507010380132387"
+      ],
+      "fetched_at": "2026-12-25T23:16:52.796225+00:00",
+      "path": "entries/other/datahub-project-datahub.md",
+      "summary": "READMEでは、データの検索・理解・ガバナンスに使うコンテキスト基盤と説明されています。150以上の連携機能でデータスタックの情報を集め、MCP経由でAIエージェントに提供するとしています。"
     },
     {
       "repo": "Thysrael/Horizon",
@@ -172030,6 +172285,37 @@
       "summary": "テキストまたはバイナリのパターンと真偽式を組み合わせたルールを作成し、ファイルを識別・分類できます。ワイルドカード、大文字小文字を区別しない文字列、正規表現、特殊演算子などを利用できます。出典: https://github.com/VirusTotal/yara"
     },
     {
+      "name": "Godot Demo Projects",
+      "genre": "other",
+      "url": "https://github.com/godotengine/godot-demo-projects",
+      "repo": "godotengine/godot-demo-projects",
+      "license": "MIT",
+      "stars": 10031,
+      "language": "GDScript",
+      "created": "2016-06-03",
+      "updated": "2026-12-11",
+      "forks": 2342,
+      "open_issues": 85,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 436312,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "masterブランチはGodotのmaster開発ブランチ向けで、安定版との互換性は対応するブランチを選ぶ必要があります。READMEはブラウザー実行の性能がデスクトップ・モバイルのネイティブ実行より低いと説明しています。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NkaNkOMG/status/2133166498713874851"
+      ],
+      "fetched_at": "2026-12-25T23:14:24.186282+00:00",
+      "path": "entries/other/godotengine-godot-demo-projects.md",
+      "summary": "Godot Engineで使うデモプロジェクトを提供しています。各フォルダー内にproject.godotファイルがあるものがデモプロジェクトです。多くはGitHub Pagesでブラウザーから閲覧できます。"
+    },
+    {
       "name": "DevilutionX",
       "genre": "other",
       "url": "https://github.com/diasurgical/DevilutionX",
@@ -172241,6 +172527,37 @@
       "fetched_at": "2026-12-21T13:43:45.157610+00:00",
       "path": "entries/other/rough-stuff-rough-notation.md",
       "summary": "Web要素に下線、囲み、ハイライトなどの手描き風注釈を表示する。注釈の色、線幅、描画時間を設定でき、グループ化して順番に描画できる。"
+    },
+    {
+      "name": "Falco",
+      "genre": "other",
+      "url": "https://github.com/falcosecurity/falco",
+      "repo": "falcosecurity/falco",
+      "license": "Apache-2.0",
+      "stars": 9750,
+      "language": "C++",
+      "created": "2016-01-19",
+      "updated": "2026-12-21",
+      "forks": 1140,
+      "open_issues": 67,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 38,
+      "size_kb": 22908,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136491910743351784"
+      ],
+      "fetched_at": "2026-12-25T23:19:47.222487+00:00",
+      "path": "entries/other/falcosecurity-falco.md",
+      "summary": "Linux上でカーネルイベント（システムコールなど）を監視し、カスタムルールに基づいて異常な挙動や潜在的なセキュリティ脅威を検知・通知します。コンテナランタイムやKubernetesのメタデータをイベントに加えられ、収集したイベントをSIEMやデータレイクで分析できます。"
     },
     {
       "name": "Crawlee for Python",
@@ -225293,6 +225610,37 @@
       "fetched_at": "2026-11-17T23:14:21.014185+00:00",
       "path": "entries/rag/feyninc-chonkie.md",
       "summary": "RAG向けにテキストをトークン数、文、再帰的な規則、意味的類似性、コード構造などに基づいて分割できます。Pipelineで分割や重なり付与、埋め込み処理を連結でき、READMEには再利用可能なパイプラインを扱うAPIサーバーも記載されています。これらはREADMEの説明であり、性能値や効果は独立に検証していません。"
+    },
+    {
+      "name": "Infinity",
+      "genre": "rag",
+      "url": "https://github.com/infiniflow/infinity",
+      "repo": "infiniflow/infinity",
+      "license": "Apache-2.0",
+      "stars": 4805,
+      "language": "C++",
+      "created": "2022-07-18",
+      "updated": "2026-12-25",
+      "forks": 465,
+      "open_issues": 20,
+      "commits_30d": 67,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 94610,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のクエリ遅延・QPSは作者側の主張です。README本文には測定条件の詳細がなく、独立した性能検証は確認していません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136500999359488172"
+      ],
+      "fetched_at": "2026-12-25T23:18:32.437897+00:00",
+      "path": "entries/rag/infiniflow-infinity.md",
+      "summary": "密ベクトル、疎ベクトル、テンソル、全文、構造化データを扱う検索機能を備え、フィルタリングやRRF・weighted sum・ColBERTによる再ランキングをサポートするとREADMEに記載されています。"
     },
     {
       "type": "repo",
