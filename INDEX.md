@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 9071 件 — リポジトリ 5962, リンク集 225, モデル 610, 記事 2255, プロンプト 19 / ⚑ 要確認 7687 件
+収録 9075 件 — リポジトリ 5963, リンク集 226, モデル 610, 記事 2257, プロンプト 19 / ⚑ 要確認 7690 件
 
-## リポジトリ（5962）
+## リポジトリ（5963）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -5648,7 +5648,7 @@
 | [ComfyUI Lighting Prompt Palette](entries/prompt-design/palealloy2999-prog-comfyui-lighting-prompt-palette.md) ⚑ | 1 | 0 | 月次 | 0 | 2026-10-23 | 2026-11-24 | 2026-12-25 | MIT |
 | [P-H3-Image Workflows](entries/prompt-design/sepiablue-ai-p-h3-image-workflows.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-11-07 | 2026-11-17 | 2026-12-25 | unknown |
 
-### 評価・ベンチマーク（99）
+### 評価・ベンチマーク（100）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5703,6 +5703,7 @@
 | [jev-curate](entries/eval/akashpriyadarshii-jev-curate.md) ⚑ | 117 | 16 | 毎日 | 48 | 2026-12-18 | 2026-12-23 | 2026-12-25 | MIT |
 | [801-30B — No Second Run: Does RSI Stop at Frontier Pre-training?](entries/eval/gair-nlp-801-30b.md) ⚑ | 101 | 9 | 月次 | 0 | 2026-11-04 | 2026-12-22 | 2026-12-25 | Apache-2.0 |
 | [weight-xray](entries/eval/aktor-lab-weight-xray.md) ⚑ | 91 | 12 | 毎日 | 23 | 2026-12-22 | 2026-12-23 | 2026-12-25 | MIT |
+| [Weight-Space Programming Doesn't Need Transformers](entries/eval/effl-lab-weight-space-programming.md) ⚑ | 65 | 5 | 月次 | 0 | 2026-11-21 | 2026-12-25 | 2026-12-25 | MIT |
 | [CS329Z Assignment 2: Building an Evaluation Task](entries/eval/cs329z-assignment2-evals.md) ⚑ | 61 | 31 | 月次 | 0 | 2026-11-10 | 2026-12-21 | 2026-12-25 | unknown |
 | [DeepSeek-V4.1 Looped Reasoning R5-A@300 — Loop Eval Kit](entries/eval/jasontitus-dsv41-loop-eval.md) ⚑ | 55 | 5 | 週次 | 9 | 2026-12-02 | 2026-12-03 | 2026-12-25 | MIT |
 | [MagicQuant](entries/eval/magiccodingman-magicquant.md) ⚑ | 55 | 3 | 毎日 | 100+ | 2026-12-20 | 2026-12-20 | 2026-12-25 | AGPL-3.0 |
@@ -6127,7 +6128,7 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（225）
+## リンク集（226）
 
 ### リンク（サービス・ツール）（75）
 
@@ -6282,7 +6283,7 @@
 - **[江山时序 · 中国历史地图时间轴](links/link-service/deanchen.me.md)**  free
   - 中国の歴史的な疆域や行政区画の変遷を、地図と時間軸で閲覧するWebサービス。
 
-### リンク（作例・インスピレーション）（37）
+### リンク（作例・インスピレーション）（38）
 
 - **[60fps](links/link-inspiration/60fps.design-60fps.md)**  freemium
   - iOSアプリのUIアニメーションやインタラクションを、デザイン制作時の参考として探す。
@@ -6352,6 +6353,8 @@
   - Web・ブランド・モーション・印刷の作例と求人を掲載するrecent.design。
 - **[shadcn/ui](links/link-inspiration/ui.shadcn.com-shadcn-ui.md)**  free
   - デザインシステムを構築するためのUIコンポーネントと、プロジェクトへコンポーネントを配布する仕組みを提供する。
+- **[strata-jbench: Strata 0.2.32 の GSQ-RCO K-quant ベンチマーク（RTX 5090）](links/link-inspiration/jun76.github.io-strata-jbench-strata-0.2.32-gsq-rco-k-quant-rtx-5090-e8c45e2825.md)** ⚑  free
+  - ローカルLLM推論エンジンStrataで、Qwen4-35B-A3BのGSQ-RCO K-quant 4種を同一環境・条件で測ったベンチマーク結果を参照する。
 - **[uilabs — 動きのあるUI部品集](links/link-inspiration/uilabs.dev.md)** ⚑  uilabs — 動きのあるUI部品集
   - React UIの操作とモーションの実装例を調べる小さな部品集。
 - **[〖週刊〗今日から始めるAI生活](links/link-inspiration/tetumemo.m-newsletter.com-ai.md)** ⚑
@@ -7894,9 +7897,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（2255）
+## 記事（2257）
 
-### 記事（1848）
+### 記事（1849）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
@@ -8509,6 +8512,7 @@
 - **[Garry Tanの個人向けAIエージェント運用事例](articles/2026-11-02-author-garry-tan-ai.md)** ⚑
 - **[GeForce RTX 4090を2基搭載した「AI給湯器」発表。お湯を沸かしつつお金も稼げる“ハイエンドモデル”、月額レンタル料は約13万円](articles/2026-12-17-author-geforce-rtx-4090-2-ai-13.md)** ⚑
 - **[Gemini 3.8 FlashをCodex・Claude Codeから使う方法と検証記録](articles/2026-09-16-author-gemini-3.8-flash-codex-claude-code.md)** ⚑
+- **[Gemini Decision 2: A frontier decision model](articles/2026-12-15-author-gemini-decision-2-a-frontier-decision-model.md)** ⚑
 - **[Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev](articles/2026-12-17-author-gemini-decision-2-from-early-access-testing-to-production-on-codingcat.dev.md)** ⚑
 - **[Gemini Helium Benchmark Results for Data Analysis](articles/2026-12-18-author-gemini-helium-benchmark-results-for-data-analysis.md)** ⚑
 - **[Gemini Heliumの性能・コスト・思考レベル比較](articles/2026-12-18-author-gemini-helium.md)** ⚑
@@ -9831,7 +9835,7 @@
 - **[錬金学総論(62) 走る女性の顔クローズアップ](articles/2026-11-08-author-62.md)** ⚑
 - **[錬金学総論58 MiniMax H3のLoRA一覧](articles/2026-11-09-topic-phantom_202601-h3-lora-list-58.md)** ⚑  @Phantom_202601
 
-### 3D・モーション（72）
+### 3D・モーション（73）
 
 - **[AHOY! Animatable Humans under Occlusion from YouTube Videos](articles/2026-03-18-author-ahoy-animatable-humans-under-occlusion-from-youtube-videos.md)**
 - **[AIでLive2D風キャラを作る方法](articles/2026-12-17-author-ai-live2d.md)** ⚑
@@ -9901,6 +9905,7 @@
 - **[Toward Richer Material Generation via Procedural Data Enhancement](articles/2026-06-12-author-toward-richer-material-generation-via-procedural-data-enhancement.md)**
 - **[Tripoで作った3DキャラをAIで磨く反復制作の事例](articles/2026-12-16-author-tripo-3d-ai.md)** ⚑
 - **[VKPivot Pro：Blender の原点移動・位置合わせ解説](articles/2026-12-18-author-vkpivot-pro-blender.md)** ⚑
+- **[Waifu2D: We Animate Illustrations For You](articles/2026-12-12-author-waifu2d-we-animate-illustrations-for-you.md)**
 - **[『Spider-Man: Brand New Day』CGハルクの制作工程](articles/2026-12-18-author-spider-man-brand-new-day-cg.md)**
 - **[〖モンストの裏側〗クリエイティブチームが生成AIで135秒のオラゴン3D動画を作った話](articles/2026-07-03-author-ai-135-3d.md)**
 - **[物理世界とAIをつなぐ：可視化で学ぶカメラ・座標系・運動制御入門](articles/2026-11-16-author-ai-188096ca81c9393b.md)**
@@ -11811,6 +11816,7 @@
 - [Garry Tanの個人向けAIエージェント運用事例](articles/2026-11-02-author-garry-tan-ai.md) — unverified / 支出は本人の概算。番組公式ページで該当回の掲載を確認したが、発言はTechCrunchの引用に基づく。使用モデル、データ連携時の権限設定、データ保持条件、作業効果の実測値は未確認。
 - [GeForce RTX 4090を2基搭載した「AI給湯器」発表。お湯を沸かしつつお金も稼げる“ハイエンドモデル”、月額レンタル料は約13万円](articles/2026-12-17-author-geforce-rtx-4090-2-ai-13.md) — unverified / 収益は記事が紹介するメーカー試算で、稼働率や演算性能に依存する。実際の収益、通常稼働時の消費電力、製品版の最終仕様は未確認。月額料金と収益の具体額は確認したメーカーのプレスリリースには記載されていない。
 - [Gemini 3.8 FlashをCodex・Claude Codeから使う方法と検証記録](articles/2026-09-16-author-gemini-3.8-flash-codex-claude-code.md) — unverified / 記事ではGoogleログイン経由で第三者ツールからAntigravityを利用する方法を紹介しているが、記事中の説明によればGoogleの現行FAQ・利用規約はこの利用を規約違反とし、利用停止の可能性を示している。利用を検討する際は公式資料を確認すること。作者の効果・動作報告は独立した実測ではなく、実用性・再現性も未確認。
+- [Gemini Decision 2: A frontier decision model](articles/2026-12-15-author-gemini-decision-2-a-frontier-decision-model.md) — unverified / Decision Index 79、レイテンシー120–170 ms、実用上の改善例はGoogleが記事内で述べた評価・主張で、独立した実測として確認したものではない。投稿にある旧版の信頼度閾値の再調整については、確認した公式記事に記載がない。
 - [Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev](articles/2026-12-17-author-gemini-decision-2-from-early-access-testing-to-production-on-codingcat.dev.md) — unverified / 記事掲載の手順は著者による説明であり、ここでは実行・再現していない。性能値、精度、料金、無料枠などの主張も著者の記載で、独立検証はしていない。
 - [Gemini Helium Benchmark Results for Data Analysis](articles/2026-12-18-author-gemini-helium-benchmark-results-for-data-analysis.md) — unverified / unverified。非公開の試験を各モデル1回ずつ実施した結果であり、独立した再現性や実用環境での費用は未確認。
 - [Gemini Heliumの性能・コスト・思考レベル比較](articles/2026-12-18-author-gemini-helium.md) — unverified / 記事外で行ったとするYouTube等の追加実測について、再現条件や検証記録はこの記事では確認できない。投稿にある追加実測値は独立に確認された結果として扱わない。
@@ -13639,6 +13645,7 @@
 - [jev-curate](entries/eval/akashpriyadarshii-jev-curate.md) — unverified / READMEでは v0.3.0-beta.1 を実験的なベータ版と説明し、粗い部分があり得るとしています。選別品質や実運用での効果は独立に確認していません。README記載の性能・コストに関する主張は作者の説明です。
 - [801-30B — No Second Run: Does RSI Stop at Frontier Pre-training?](entries/eval/gair-nlp-801-30b.md) — unverified / READMEでは801-30B-A3B-Baseは「coming soon」。モデル本体の入手可否や、README記載の手法・結果の独立再現性は確認できない。性能値・改善幅はプロジェクト側の報告。
 - [weight-xray](entries/eval/aktor-lab-weight-xray.md) — unverified / 投稿にある422B MoEモデルの死神経元75.46%という結果は、添付READMEでは確認できません。READMEに記載された個別モデルの読取量の例と、この投稿の測定結果は区別してください。
+- [Weight-Space Programming Doesn't Need Transformers](entries/eval/effl-lab-weight-space-programming.md) — unverified / README記載の精度・速度などの結果は作者の報告で、独立実測ではありません。READMEに測定・分析・プロットコードはほぼ含まれず、記載どおりの再現性は未確認です。
 - [CS329Z Assignment 2: Building an Evaluation Task](entries/eval/cs329z-assignment2-evals.md) — unverified / 授業課題用リポジトリです。READMEでは提出先をGradescope、リポジトリをprivateにするよう案内しています。 GitHub APIでライセンスを確認できていません。
 - [DeepSeek-V4.1 Looped Reasoning R5-A@300 — Loop Eval Kit](entries/eval/jasontitus-dsv41-loop-eval.md) — unverified / 推論品質や性能に関する数値・効果は配布者の説明であり、READMEから独立した評価結果は確認できない。
 - [MagicQuant](entries/eval/magiccodingman-magicquant.md) — unverified / READMEによるとLinuxがキャンペーンでテストされたプラットフォームで、Windowsはビルド・回帰・CLIの自動チェックがある一方、Windowsでの全キャンペーンは未検証。対応状況はモデル、テンソル群マッピング、導入済みllama.cppツールチェーンに依存する。READMEは実機での本候補の動作確認を示すものではない。
@@ -14420,6 +14427,7 @@
 - [Ripplix](links/link-inspiration/ripplix.com.md) — unverified / 件数と80–90%再現という表現はサイト側の主張で、全件数や生成品質は未検証。参照動画の転載権と、コードを自作することは別。 当方では導入・生成・操作の実行検証をしていない。
 - [UIAble](links/link-inspiration/uiable.com-uiable.md) — unverified / 有料プランの価格表示に不一致あり。公式PricingページはStandard $69、Enterprise $199と表示する一方、公式MCPページはそれぞれ$99、$299と表示している（2026-12-22確認）。価格は確定できないため、購入前に公式Pricingページで要確認。
 - [recent.design](links/link-inspiration/https-recent.design.md) — unverified / 各作例の模倣・再配布は別途権利確認が必要。現在の有料条件と利用規約は未確認。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [strata-jbench: Strata 0.2.32 の GSQ-RCO K-quant ベンチマーク（RTX 5090）](links/link-inspiration/jun76.github.io-strata-jbench-strata-0.2.32-gsq-rco-k-quant-rtx-5090-e8c45e2825.md) — unverified / 測定は作者のRTX 5090環境における報告であり、他環境での再現性や独立検証は未確認。掲載ページにはRTX 5070環境の表示も含まれるため、比較時は環境切替と対象条件を確認すること。
 - [uilabs — 動きのあるUI部品集](links/link-inspiration/uilabs.dev.md) — unverified / 投稿の12部品という総数は今回独立に数えていない。コードをプロジェクトに組み込む前に各部品の配布・利用条件を確認する。 当方では導入・生成・操作の実行検証をしていない。
 - [〖週刊〗今日から始めるAI生活](links/link-inspiration/tetumemo.m-newsletter.com-ai.md) — unverified / ニュースレター購読自体の料金と購読登録の条件は、確認したページからは判断できない。投稿者は無料で読めると案内しているが、公式ページに有料記事の表示があるため、購読と個別記事の料金を区別して確認できていない。
 - [ヒト型ロボットが新幹線「出張」　席に座って移動　乗車には特別許可](articles/2026-12-15-author-bf1429c3.md) — unverified / 記事本文は有料で、確認できた公開部分は概要に限られる。運行上の条件やロボットの操作・技術構成など、詳細は確認できていない。投稿者の補足にある重量制限等は、記事の確認済み情報として扱っていない。

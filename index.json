@@ -1,5 +1,5 @@
 {
-  "count": 9071,
+  "count": 9075,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -22233,6 +22233,22 @@
       "fetched_at": "2026-12-23T10:39:43.765691+00:00",
       "path": "entries/3d-motion/takago-vrm-motion-engine.md",
       "summary": "READMEによると、文章・音声指示からVRMAを生成し、VRMAや骨格データから動作を認識できる。現在姿勢を考慮した生成、連続再生、カメラやネットワーク映像のキャプチャに対応。REST、SSE、WebSocket、MCPを提供する。LLMによる自律行動は開発中。"
+    },
+    {
+      "name": "Waifu2D: We Animate Illustrations For You",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.20310",
+      "published": "2026-12-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133192924934623327"
+      ],
+      "fetched_at": "2026-12-25T20:03:01.533335+00:00",
+      "path": "articles/2026-12-12-author-waifu2d-we-animate-illustrations-for-you.md"
     },
     {
       "name": "Zero123++ v1.2",
@@ -52043,6 +52059,24 @@
       ],
       "fetched_at": "2026-12-19T22:16:43.800649+00:00",
       "path": "articles/2026-09-16-author-gemini-3.8-flash-codex-claude-code.md"
+    },
+    {
+      "name": "Gemini Decision 2: A frontier decision model",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Decision Index 79、レイテンシー120–170 ms、実用上の改善例はGoogleが記事内で述べた評価・主張で、独立した実測として確認したものではない。投稿にある旧版の信頼度閾値の再調整については、確認した公式記事に記載がない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/TiagerBao/status/2133190888306479284"
+      ],
+      "fetched_at": "2026-12-25T20:00:47.672227+00:00",
+      "path": "articles/2026-12-15-author-gemini-decision-2-a-frontier-decision-model.md"
     },
     {
       "name": "Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev",
@@ -103924,6 +103958,37 @@
       "summary": "公式READMEでは、公開モデルをHTTP Rangeで部分読み込みして行う7項目のhealth診断、監査・差分比較、ローカル重みのpruneとverify、ローカルWeb UIを案内しています。作者はGPUや全シャードのダウンロードなしで実行できると説明しています。EXL3とFITQでは量子化重みから死神経元を測定で"
     },
     {
+      "name": "Weight-Space Programming Doesn't Need Transformers",
+      "genre": "eval",
+      "url": "https://github.com/effl-lab/Weight-Space-Programming",
+      "repo": "effl-lab/Weight-Space-Programming",
+      "license": "MIT",
+      "stars": 65,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-11-21",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 12928,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の精度・速度などの結果は作者の報告で、独立実測ではありません。READMEに測定・分析・プロットコードはほぼ含まれず、記載どおりの再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123733092720603588"
+      ],
+      "fetched_at": "2026-12-25T20:04:11.388841+00:00",
+      "path": "entries/eval/effl-lab-weight-space-programming.md",
+      "summary": "LLMが重みを手書きしてモデルを構成するweight-space programming（WSP）の研究コード。ARCタスク用のモデル構築・実行・採点、サンドボックス、ベースライン、公開済みモデル例を含む。"
+    },
+    {
       "name": "CS329Z Assignment 2: Building an Evaluation Task",
       "genre": "eval",
       "url": "https://github.com/cs329z/assignment2-evals",
@@ -129202,6 +129267,27 @@
       "fetched_at": "2026-12-22T00:00:00Z",
       "path": "links/link-inspiration/ui.shadcn.com-shadcn-ui.md",
       "summary": "デザインシステムを構築するためのUIコンポーネントと、プロジェクトへコンポーネントを配布する仕組みを提供する。"
+    },
+    {
+      "name": "strata-jbench: Strata 0.2.32 の GSQ-RCO K-quant ベンチマーク（RTX 5090）",
+      "genre": "link-inspiration",
+      "url": "https://jun76.github.io/strata-jbench/snapshots/plain/rtx5090-128g/2026-12-16-kquants/?env=rtx5090-128g#tab-t1",
+      "pricing": "free",
+      "pricing_detail": "公開ベンチマーク結果ページ。料金の記載なし。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "測定は作者のRTX 5090環境における報告であり、他環境での再現性や独立検証は未確認。掲載ページにはRTX 5070環境の表示も含まれるため、比較時は環境切替と対象条件を確認すること。",
+      "type": "link",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133193908083716208"
+      ],
+      "fetched_at": "2026-12-25T20:00:45Z",
+      "path": "links/link-inspiration/jun76.github.io-strata-jbench-strata-0.2.32-gsq-rco-k-quant-rtx-5090-e8c45e2825.md",
+      "summary": "ローカルLLM推論エンジンStrataで、Qwen4-35B-A3BのGSQ-RCO K-quant 4種を同一環境・条件で測ったベンチマーク結果を参照する。"
     },
     {
       "type": "link",
