@@ -1,5 +1,5 @@
 {
-  "count": 8892,
+  "count": 8905,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42633,6 +42633,24 @@
       "path": "articles/2026-11-04-author-ap-voter-poll-2026.md"
     },
     {
+      "name": "API不要！記事を漫画にして5分の解説アニメへ。Gemini TasksとNotebookで追加課金0円で作る仕組みと専用スキルをシェアします",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2131314250203451731",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Gemini Tasksでの生成結果、利用枠、API追加課金なしという条件は記事中の著者の説明・報告。独立した再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2133319588381360190"
+      ],
+      "fetched_at": "2026-12-25T14:33:03.749331+00:00",
+      "path": "articles/2026-12-17-author-api-5-gemini-tasks-notebook-0-e582d1d04c6449c2.md"
+    },
+    {
       "name": "ARTEX Unmasked | The Rise of AI-Powered ARTEX in Cybercrime & Espionage",
       "genre": "article",
       "url": "https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/",
@@ -49738,6 +49756,24 @@
       ],
       "fetched_at": "2026-12-02T17:46:48.867851+00:00",
       "path": "articles/2026-11-11-author-fable-5.2-fps.md"
+    },
+    {
+      "name": "Fake WinRust site winrust.com drops XMRig miner and keylogger",
+      "genre": "article",
+      "url": "https://hol.org/blog/winrust-fake-site-malware",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "検出指標や感染事例はHOL記事およびリポジトリissueの利用者報告に基づく。独立した実機検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2136298789443170742"
+      ],
+      "fetched_at": "2026-12-25T14:13:17.675404+00:00",
+      "path": "articles/2026-12-24-author-fake-winrust-site-winrust.com-drops-xmrig-miner-and-keylogger.md"
     },
     {
       "name": "Fantasia3D: Disentangling Geometry and Appearance for High-quality Text-to-3D Content Creation",
@@ -58053,6 +58089,24 @@
       "path": "articles/2026-11-15-author-muse-x.md"
     },
     {
+      "name": "Museで無料トークン枠内にホーム画面を作った事例と進め方",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2135510759065227711",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料トークン枠内で完成したこと、残量38%、推定4〜5時間という数値は著者が紹介した事例・見積もりであり、独立検証されていない。個別のプロンプトや実装手順の詳細は本文にない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2136390261639164186"
+      ],
+      "fetched_at": "2026-12-25T14:30:01.538607+00:00",
+      "path": "articles/2026-12-22-author-muse-800de838c6232d12.md"
+    },
+    {
       "name": "Museで試作し入力素材をSeedanceへ引き継ぐ動画制作案",
       "genre": "article",
       "url": "https://x.com/jarvis11x/status/2114567165361766655",
@@ -58070,6 +58124,24 @@
       ],
       "fetched_at": "2026-11-10T13:19:00+09:00",
       "path": "articles/2026-10-26-jarvis11x-muse-seedance.md"
+    },
+    {
+      "name": "Museにホーム画面を作らせた制作例とコツ",
+      "genre": "article",
+      "url": "https://x.com/wims_Tea/status/2135206460003147882",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作時間や無料枠内での完成、ホーム画面の機能は投稿者の報告で、独立した実測・再現確認はない。投稿には手順の要点があるが、完全な操作手順や設定値は示されていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2136390261639164186"
+      ],
+      "fetched_at": "2026-12-25T14:29:56.507391+00:00",
+      "path": "articles/2026-12-22-author-muse-24663be081cc8c9c.md"
     },
     {
       "name": "Museに全振りしてみた",
@@ -69794,6 +69866,24 @@
       "path": "articles/2026-12-18-author-wg.md"
     },
     {
+      "name": "写真1枚から3Dアセットを作るツール DrakeMesh、TripoSG の形に元写真の色を4Kで焼き込み Blender で編集できる",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/drakemesh",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事にある実行時間・GPUメモリ・作例の品質値は作者の計測または記述で、独立実測ではない。公式READMEも手順と仕様を説明する資料であり、この登録では実機動作や実用性を独立検証していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136328616854339801"
+      ],
+      "fetched_at": "2026-12-25T14:33:28.911175+00:00",
+      "path": "articles/2026-12-21-author-1-3d-drakemesh-triposg-4k-blender.md"
+    },
+    {
       "name": "写真からBlenderで鍵を再現したという投稿",
       "genre": "article",
       "url": "https://x.com/skalskip92/status/2133621869232160816",
@@ -71719,6 +71809,24 @@
       ],
       "fetched_at": "2026-12-22T10:04:49.530521+00:00",
       "path": "articles/2026-11-16-author-ai.md"
+    },
+    {
+      "name": "米国下院外交委員会による中国向けAIチップ輸出許可情報の公開発表",
+      "genre": "article",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式発表本文で確認できるのは全体集計まで。元投稿にある企業別数量や「5月11日時点」の詳細は、発表からリンクされた資料が閲覧ツールでは取得できず確認できていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2123697220402786379"
+      ],
+      "fetched_at": "2026-12-25T14:04:32.407018+00:00",
+      "path": "articles/2026-11-19-author-ai.md"
     },
     {
       "name": "米情報機関はAlice Huangの中国スパイ活動を確認できていないとCNN報道",
@@ -78628,6 +78736,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/coding-agent/microsoft-skill-recorder.md",
       "summary": "画面上の作業セッションを記録し、GitHub Copilot CLIで全体の意図と順序付きの手順を再構成する。承認した分析から、オンデマンドで実行するSKILL.md形式のSkill、またはスケジュールやトリガーで実行するAutomationを作成できる。生成物はUIクリックの再生より、gh CLIやweb_fetch"
+    },
+    {
+      "name": "Mistral Vibe",
+      "genre": "coding-agent",
+      "url": "https://github.com/mistralai/mistral-vibe",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるArtificial Analysis Coding Agent Indexの点数変化と、v3.2.9の具体的な変更内容は、添付READMEでは確認できていない。",
+      "repo": "mistralai/mistral-vibe",
+      "stars": 5760,
+      "forks": 865,
+      "open_issues": 459,
+      "size_kb": 52291,
+      "language": "Python",
+      "created": "2025-12-08",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 10,
+      "commits_90d": 26,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/superloulougo/status/2136462076382253259"
+      ],
+      "fetched_at": "2026-12-25T14:18:57.453886+00:00",
+      "path": "entries/coding-agent/mistralai-mistral-vibe.md",
+      "summary": "ターミナル上で指示を受け、コードを読み、ファイルを編集し、コマンドを実行するコーディングエージェント。READMEでは、リスクのある操作の前に確認を求めると説明されている。"
     },
     {
       "name": "Agentation",
@@ -97962,6 +98101,30 @@
       ],
       "fetched_at": "2026-12-21T07:37:42.045698+00:00",
       "path": "articles/2026-11-14-author-anthropic-upgrades-claude-code-projects-the-coordinator-now-reports-in-chat-whil.md"
+    },
+    {
+      "name": "Apex-Qwen4-35B-A3B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/unreal36/Apex-Qwen4-35B-A3B",
+      "model": "unreal36/Apex-Qwen4-35B-A3B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "RTX 5090での最大776.9 tok/s、ベンチマーク結果、学習・再現性に関する記述は作者が公開した報告であり、独立した実測ではありません。モデルカードは評価スクリプトの誤りやベンチマーク選定との重複を訂正・開示しており、更新後の比較でも一部の信頼区間はゼロ差をまたぎます。実用環境での性能は未確認です。",
+      "downloads": 117,
+      "likes": 2,
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133325742935277987"
+      ],
+      "fetched_at": "2026-12-25T14:12:02Z",
+      "path": "models/coding-agent/unreal36-apex-qwen4-35b-a3b.md",
+      "summary": "Qwen4-35B-A3Bをベースに作者が追加学習した、画像入力対応のモデル。モデルカードにはBF16重みのほか、RTX 50系向けBasalt MXFP8/NVFP4、FP8、GGUF、Apple Silicon向けMLX形式が案内されています。作者はカスタムDFlash 2推測デコーダーと各種評価結果も公開していま"
     },
     {
       "type": "article",
@@ -128024,6 +128187,27 @@
       "summary": "無料枠のあるAI・LLM推論サービスを一覧し、テキスト、音声認識、音声合成、コード、画像理解、推論などの用途から候補を探せます。READMEにはプロバイダー表、機械可読JSON、OpenAIカタログ形式のエンドポイント、RSS/Atomフィード、Agent Skillへの案内があります。"
     },
     {
+      "name": "Agent Use Cases",
+      "genre": "link-service",
+      "url": "https://agentusecases.ai/",
+      "pricing": "free",
+      "pricing_detail": "ディレクトリの事例は公開閲覧可能。ページ上にスポンサー掲載の案内もあるが、掲載料金は確認できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が紹介する月間収益約1,800ドル、購読者数約6,000人、作業時間約25分は、紹介動画内のAlex Finnの報告として把握。収益の内訳・費用・継続性や作業時間は独立確認できていない。",
+      "type": "link",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2136403335708135852"
+      ],
+      "fetched_at": "2026-12-25T14:32:06Z",
+      "path": "links/link-service/agentusecases.ai-agent-use-cases.md",
+      "summary": "AIエージェントの実用例を探し、エージェントや用途のカテゴリから参照するためのディレクトリ。"
+    },
+    {
       "name": "AlternativeTo",
       "genre": "link-service",
       "url": "https://alternativeto.net/",
@@ -146145,6 +146329,37 @@
       "summary": "ExecuTorch CUDAのglobal-attention 13層にSculptAttentionを組み込むパッチとTriton演算を提供する。Muse-Glimmer-1.5-30B INT4のprefillを対象とし、decode、sliding-window層、draftモデルは変更しない。作者報告ではRT"
     },
     {
+      "name": "Apex-Qwen4-35B-A3B",
+      "genre": "model-serving",
+      "url": "https://github.com/KarlMagenDavid/Apex-Qwen4-35B-A3B",
+      "repo": "KarlMagenDavid/Apex-Qwen4-35B-A3B",
+      "license": "unknown",
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 1525,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは初期評価の手法上の問題を明示し、AIME/GPQAなどの初期差分を撤回・訂正しています。ここに示されたREADME本文は途中で切れているため、末尾の節やLICENSE本文は確認できていません。測定値・性能改善は配布者の報告で、独立検証は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133325742935277987"
+      ],
+      "fetched_at": "2026-12-25T14:12:09.485280+00:00",
+      "path": "entries/model-serving/karlmagendavid-apex-qwen4-35b-a3b.md",
+      "summary": "READMEによると、Qwen4-35B-A3Bを基にしたBF16 post-trainingモデルと、MXFP8/NVFP4の.basalt、FP8、GGUF、MLX形式の重みを提供します。学習・評価・マージ・DFlash 2関連のスクリプトも収録すると説明されています。"
+    },
+    {
       "name": "Basalt Ampere Next",
       "genre": "model-serving",
       "url": "https://github.com/Nevern1y/Basalt-Ampere-Next",
@@ -163767,6 +163982,37 @@
       "fetched_at": "2026-11-16T00:34:44.953711+00:00",
       "path": "entries/other/papermc-paper.md",
       "summary": "READMEはPaperを、Minecraftサーバーとして、ゲームプレイやメカニクスの不整合の修正を目指すプロジェクトと説明しています。Paperclip jarをサーバー上で実行する方法と、プラグイン開発向けAPIを案内しています。"
+    },
+    {
+      "name": "TypeWords",
+      "genre": "other",
+      "url": "https://github.com/zyronon/TypeWords",
+      "repo": "zyronon/TypeWords",
+      "license": "GPL-3.0",
+      "stars": 12794,
+      "language": "Vue",
+      "created": "2023-08-03",
+      "updated": "2026-12-16",
+      "forks": 1557,
+      "open_issues": 75,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 20264,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明は作者による記載で、学習効果は独立検証されていません。内蔵語彙ライブラリは公式サイトのみとREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123678731088859289"
+      ],
+      "fetched_at": "2026-12-25T14:14:01.121465+00:00",
+      "path": "entries/other/zyronon-typewords.md",
+      "summary": "単語練習は追従入力、ディクテーション、セルフテスト、記憶からのスペル入力に対応。スマートモードは記憶曲線に基づいて学習語を算出し、ディクテーションで復習するとREADMEに記載されています。発音記号、米英音声、例文、熟語、類義語、語根、語源、誤答統計も提供。英文練習では記事の追加・インポート、翻訳と二言語比較、文ごとの"
     },
     {
       "name": "Thaw",
@@ -230130,6 +230376,37 @@
       "summary": "edit-video：1本のトーキングヘッド素材を「ffprobe → 文字起こし → 無音カット → 言い間違い候補のレビュー → ビートシート → HyperFrames 合成 → lint/preflight → ドラフトレンダー」まで一気通貫で進める親スキル。各段は単独スキルとしても呼べる"
     },
     {
+      "name": "story-to-handdrawn-video",
+      "genre": "video-gen",
+      "url": "https://github.com/gnipbao/story-to-handdrawn-video",
+      "repo": "gnipbao/story-to-handdrawn-video",
+      "license": "MIT",
+      "stars": 2644,
+      "language": "HTML",
+      "created": "2026-07-21",
+      "updated": "2026-09-22",
+      "forks": 361,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 643548,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・手順を出典とした登録。実用性・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/CY160909/status/2123681413853540408"
+      ],
+      "fetched_at": "2026-12-25T14:16:33.850054+00:00",
+      "path": "entries/video-gen/gnipbao-story-to-handdrawn-video.md",
+      "summary": "中文故事または順序付き画像から、3:4縦型・無音の手描き風アニメーションを作成する。Agent Skillが分镜や生图ツールの呼び出しを担い、ローカルのスクリプトが素材を処理し、Remotionでレンダリングする。アニメーションは文字・白黒画稿・カラー画像を順に表示する方式と、ページ全体を右下からめくる方式を選べる。既"
+    },
+    {
       "name": "Stable Video Infinity",
       "genre": "video-gen",
       "url": "https://github.com/vita-epfl/Stable-Video-Infinity",
@@ -236363,6 +236640,37 @@
       "fetched_at": "2026-12-24T11:16:22.159747+00:00",
       "path": "entries/video-gen/agricidaniel-claude-video.md",
       "summary": "READMEでは、Claude Codeから動画のトリミング・分割・結合・速度変更・クロップ・オーバーレイ・手ぶれ補正・トランジション、H.264/H.265/AV1/VP9/ProResへの変換、Whisperによる音声認識と字幕生成、FFprobeによる解析、Veo 3.xによる動画生成、Gemini・FLUX.2"
+    },
+    {
+      "name": "Geiru Cutting Room",
+      "genre": "video-gen",
+      "url": "https://github.com/roycho87/geiru_cutting_room",
+      "repo": "roycho87/geiru_cutting_room",
+      "license": "GPL-3.0",
+      "stars": 42,
+      "language": "JavaScript",
+      "created": "2026-12-13",
+      "updated": "2026-12-25",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 48,
+      "commit_cadence": "daily",
+      "commits_90d": 48,
+      "size_kb": 6413,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にある音声の部分再生成、音声Latentの直接出力、ChatterBoxによる声質変換、Whisper文字起こしの各機能は、確認できたREADME本文では個別に確認できない。READMEの記載範囲を超える機能としては未確認。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2133323851987873982"
+      ],
+      "fetched_at": "2026-12-25T14:13:07.560143+00:00",
+      "path": "entries/video-gen/roycho87-geiru_cutting_room.md",
+      "summary": "READMEでは、ComfyUIでMiniMax H3の長い動画をショットまたはウィンドウ単位で制作するノード群として紹介されている。Geiru Audio Splitterは長い音声トラックの読み込み・録音・編集・分割に対応し、Video Splitterは長い動画のトリミング、クロップ、マスク、分割に対応する。Cl"
     },
     {
       "name": "Meta Muse API examples",
