@@ -1,5 +1,5 @@
 {
-  "count": 8788,
+  "count": 8796,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14060,6 +14060,37 @@
       "fetched_at": "2026-12-24T12:14:22.518514+00:00",
       "path": "entries/3d-motion/blendi-remade-fal-3d-unreal.md",
       "summary": "Unreal Engine 5.5の実行中にテキストまたは画像からキャラクターを生成し、fal.ai経由でMeshy-7の3D生成・リギング・アニメーションを呼び出す構成。生成したGLBをglTFRuntimeで読み込み、プレイヤーキャラクターのメッシュと移動アニメーションを切り替える。READMEには歩行、走行、ジャ"
+    },
+    {
+      "name": "Live2D-LLM-Chat",
+      "genre": "3d-motion",
+      "url": "https://github.com/suzuran0y/Live2D-LLM-Chat",
+      "repo": "suzuran0y/Live2D-LLM-Chat",
+      "license": "Apache-2.0",
+      "stars": 67,
+      "language": "JavaScript",
+      "created": "2025-02-28",
+      "updated": "2026-11-03",
+      "forks": 9,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 6208,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README入力が途中で終わっているため、後半の設定手順・実行条件は確認できていない。README記載の機能・制限は独立実測ではなく、実用性や再現性は未確認。Windows x64プレビューは署名・一般公開前と投稿者が述べている。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123657594027774396"
+      ],
+      "fetched_at": "2026-12-25T11:01:21.887998+00:00",
+      "path": "entries/3d-motion/suzuran0y-live2d-llm-chat.md",
+      "summary": "Live2Dアバター、音声認識（SenseVoice）、ローカルLLM、音声合成（Windows音声または任意のCosyVoice3）を組み合わせたキャラクター対話を提供する。音声入力とテキストチャットに対応し、音声再生に連動するリップシンク、視線、まばたき、呼吸、物理演算をREADMEが説明している。会話はSQLit"
     },
     {
       "name": "Bakery Tour",
@@ -48994,6 +49025,24 @@
       "path": "articles/2026-12-16-author-exploring-decision-models-part-2-testing-gemini-decision-2.md"
     },
     {
+      "name": "FAX・電話注文をWeb受注に移す際、商社と決めた5つの設計事項",
+      "genre": "article",
+      "url": "https://note.com/tokoname/n/n1c7a8d2656ba",
+      "published": "2026-10-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能、導入条件、買い切り・月額なし等の費用説明は著者による記述。記事中のデモや独立した稼働検証による裏付けは確認していないため、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2123639553458372922"
+      ],
+      "fetched_at": "2026-12-25T10:52:51.704768+00:00",
+      "path": "articles/2026-10-04-author-fax-web-5.md"
+    },
+    {
       "name": "FBI says Artex AI open source hacking tool used to breach networks in ‘under three hours’",
       "genre": "article",
       "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
@@ -71530,6 +71579,24 @@
       ],
       "fetched_at": "2026-11-16T08:17:37.913372+00:00",
       "path": "articles/2026-11-15-author-ai.md"
+    },
+    {
+      "name": "ＤＮホールディングス株式会社×ちょる子氏対談動画文字起こし（2026年12月25日公開）（3）",
+      "genre": "article",
+      "url": "https://www.47news.jp/15431344.html",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "47NEWSの指定URLは取得制限で本文を直接確認できず、公開本文は同じフィスコ配信記事を掲載するみんかぶで確認。技術内容は対談中のDNホールディングス担当者の説明であり、工程や効果の独立検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/OitaXross/status/2136385228029730956"
+      ],
+      "fetched_at": "2026-12-25T11:03:45.650776+00:00",
+      "path": "articles/2026-12-25-author-2026-12-25-3.md"
     },
     {
       "name": "ECC",
@@ -98425,6 +98492,30 @@
       "fetched_at": "2026-12-24T18:44:33+00:00",
       "path": "models/coding-agent/imprintlabs-swift-qwen4-35b-a3b-mlx-imprint.md",
       "summary": "Qwen4-35B-A3Bを基にしたMLX形式のローカル推論用モデル。モデルカードにはテキスト生成と画像入力の利用例があり、Splashを使う構成では画像入力を有効にできると配布者が説明している。コーディング、推論などの性能値も掲載されているが、いずれも配布者の測定報告。"
+    },
+    {
+      "name": "Tencent Hy4",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/tencent/Hy4",
+      "model": "tencent/Hy4",
+      "license": "other",
+      "downloads": 15520,
+      "likes": 203,
+      "created": "2026-10-29",
+      "updated": "2026-11-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Tencent Hy LicenseはApache 2.0そのものではなく、MaaS事業者に対する追加条件を含む。全世界の総売上が任意の連続12か月で5,000万米ドル超、または提供製品・サービスが月間アクティブユーザー1億超の場合、別途書面ライセンスが必要と記載。導入先のGPU要件・実用性能はここでは独立確認していない。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/TencentAI_News/status/2123639913174417711"
+      ],
+      "fetched_at": "2026-12-25T11:00:09.143293+00:00",
+      "path": "models/coding-agent/tencent-hy4.md",
+      "summary": "Tencentのモデルカードによると、テキストと画像を扱う770B総パラメータ・49B/token稼働のMoEモデル。画像の細部や図表の理解、CLI/GUI上のコンピューター操作、長期タスク、コーディング、調査などを用途として挙げている。性能・ベンチマークの記述は配布者の自己報告で、独立評価ではない。"
     },
     {
       "name": "Tess-4.5-26B-A3B",
@@ -134125,6 +134216,37 @@
       "summary": "READMEによると、URLを調査して、可能なら元ページを埋め込み再利用し、難しい場合は取得したDOM・HTML・スタイル・画像などを使ってオフラインHTMLスナップショットまたは範囲を限定した再構築を行います。スクリーンショット、DOM、計算済みスタイル、操作状態、レスポンシブ表示を検証する機能も記載されています。"
     },
     {
+      "name": "Affinity MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/aboalrejalai/affinity-mcp",
+      "repo": "aboalrejalai/affinity-mcp",
+      "stars": 14,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 374,
+      "language": "JavaScript",
+      "created": "2026-10-18",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 8,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/CY160909/status/2136354521831870944"
+      ],
+      "fetched_at": "2026-12-25T11:02:38.560797+00:00",
+      "path": "entries/mcp-server/aboalrejalai-affinity-mcp.md",
+      "summary": "READMEによると、Affinity by Canvaの内蔵MCPサーバーとJavaScript SDKを通じ、エージェントから写真編集、ベクターデザイン、文字・レイアウト、書き出しなどを操作するSkillを提供する。Claude Code、Cursor、Codex向けプラグインを同梱。画像生成系の一部コマンドはRE"
+    },
+    {
       "name": "Material Maker MCP",
       "genre": "mcp-server",
       "url": "https://github.com/graysonchalmers/Tool-MaterialMaker-MCP",
@@ -137757,6 +137879,37 @@
       "fetched_at": "2026-12-09T01:31:42.489039+00:00",
       "path": "entries/model-serving/atomicbot-ai-atomic-chat.md",
       "summary": "公式READMEによると、Hugging FaceのオープンウェイトLLMをローカルで実行でき、llama.cppやatomic-engineなど複数の推論エンジンを利用できる。OpenAI互換のローカルAPIも提供する。"
+    },
+    {
+      "name": "SGLang-Omni",
+      "genre": "model-serving",
+      "url": "https://github.com/sgl-project/sglang-omni",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の画像・動画生成対応、およびIntel Arc（XPU）・Apple Silicon（MPS）対応は、提供された公式README本文では確認できないため未確認。H100のスループット向上値はREADMEがブログの報告として掲載しており、独立実測ではない。",
+      "repo": "sgl-project/sglang-omni",
+      "stars": 2445,
+      "forks": 1016,
+      "open_issues": 1601,
+      "size_kb": 427761,
+      "language": "Python",
+      "created": "2026-01-07",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/xxxdemo9/status/2136384240593903666"
+      ],
+      "fetched_at": "2026-12-25T11:00:32.927796+00:00",
+      "path": "entries/model-serving/sgl-project-sglang-omni.md",
+      "summary": "マルチモーダル対話、音声生成・文字起こし、ストリーミング音声、バッチ音声などをOpenAI互換APIで提供する推論ランタイム。READMEはQwen3-Omni、MiniCPM-o 4.5などの対話・音声モデル、ネイティブ全二重会話、ASR→LLM→TTSのカスケード構成を案内している。"
     },
     {
       "name": "TensorFold",
@@ -144914,6 +145067,30 @@
       "fetched_at": "2026-12-17T08:22:00Z",
       "path": "models/model-serving/169pi-alpie_seed_gguf.md",
       "summary": "169Piの配布ページでは、Alpie Seedを9BパラメータのGGUFモデルとして掲載し、Q2_K・Q3_K_M・Q4_K_MとIQ1_Mの量子化ファイルを案内している。配布者の説明では、互換性のある実行環境でローカル推論ができ、画像入力には対応するマルチモーダル実行環境とvision projectorが必要。量"
+    },
+    {
+      "name": "AngelSlim Hy4-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/AngelSlim/Hy4-GGUF",
+      "model": "AngelSlim/Hy4-GGUF",
+      "license": "Tencent Hy License（元モデルの公式README記載。量子化配布物への適用条件は要確認）",
+      "downloads": 14968,
+      "likes": 21,
+      "created": "2026-11-16",
+      "updated": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Tencent公式READMEはHy4をTencent Hy Licenseで公開するとしていますが、この量子化配布物への適用条件は配布ページから確認できません。元モデルのライセンスと配布物に適用される条件を確認してください。ファイル容量とVRAM目安は配布者の記載です。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/TencentAI_News/status/2123639913174417711"
+      ],
+      "fetched_at": "2026-12-25T11:01:38Z",
+      "path": "models/model-serving/angelslim-hy4-gguf.md",
+      "summary": "Hy4 VLをGGUF形式で利用できる量子化モデル群です。配布ページにはテキスト実行例と、別ファイルのmmprojを組み合わせた画像入力例が掲載されています。llama.cppでの利用方法が案内されています。"
     },
     {
       "name": "Apriel-Agent-26B-A4B-Preview",
@@ -220417,6 +220594,37 @@
       "fetched_at": "2026-12-15T11:42:10.948672+00:00",
       "path": "entries/tts-audio/fishaudio-fish-realtime.md",
       "summary": "READMEによると、Realtime1-Mini-Thinkerは音声を中間のASR文字起こしなしで逐次処理し、応答文やツール呼び出しを出力する。ATDは320 msごとに会話ターンの状態を判定する。READMEは、これらを用いる小規模な全二重音声エージェントの参照実装をrealtime/に案内している。"
+    },
+    {
+      "name": "Marmalade STT",
+      "genre": "tts-audio",
+      "url": "https://github.com/maxwhipw/marmalade-stt-android",
+      "repo": "maxwhipw/marmalade-stt-android",
+      "license": "Apache-2.0",
+      "stars": 137,
+      "language": "Kotlin",
+      "created": "2026-10-11",
+      "updated": "2026-12-23",
+      "forks": 14,
+      "open_issues": 38,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 75732,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/DejaVuGPT/status/2136381148972405157"
+      ],
+      "fetched_at": "2026-12-25T11:00:57.383590+00:00",
+      "path": "entries/tts-audio/maxwhipw-marmalade-stt-android.md",
+      "summary": "READMEによると、Android上で端末内音声認識を行い、音声入力キーボードおよび他アプリ向けのAndroid音声認識サービスとして利用できます。リアルタイム文字表示（多くのエンジン）、フィラー語除去、数字整形、独自置換、音声ファイルの転写に対応すると説明されています。音声認識は端末内で行い、音声を保存・アップロー"
     },
     {
       "name": "chibi-tts",
