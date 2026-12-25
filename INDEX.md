@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 9075 件 — リポジトリ 5963, リンク集 226, モデル 610, 記事 2257, プロンプト 19 / ⚑ 要確認 7690 件
+収録 9089 件 — リポジトリ 5971, リンク集 226, 記事 2261, モデル 612, プロンプト 19 / ⚑ 要確認 7704 件
 
-## リポジトリ（5963）
+## リポジトリ（5971）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1873）
+### その他（1878）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -126,9 +126,11 @@
 | [LosslessCut](entries/other/mifi-lossless-cut.md) ⚑ | 45,884 | 2,317 | 毎日 | 100+ | 2026-11-09 | 2026-11-10 | 2026-12-25 | GPL-2.0 |
 | [fd](entries/other/sharkdp-fd.md) ⚑ | 45,539 | 1,336 | 毎日 | 36 | 2026-12-21 | 2026-12-22 | 2026-12-25 | Apache-2.0 |
 | [Puter](entries/other/heyputer-puter.md) ⚑ | 44,330 | 4,173 | 毎日 | 100+ | 2026-12-07 | 2026-12-07 | 2026-12-25 | AGPL-3.0 |
+| [Stats](entries/other/exelban-stats.md) ⚑ | 44,236 | 1,722 | 毎日 | 47 | 2026-12-24 | 2026-12-25 | 2026-12-25 | MIT |
 | [Sniffnet](entries/other/gyulyvgc-sniffnet.md) ⚑ | 44,153 | 2,017 | 週次 | 13 | 2026-12-19 | 2026-12-22 | 2026-12-25 | Apache-2.0 |
 | [DuckDB](entries/other/duckdb-duckdb.md) | 43,113 | 4,212 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-25 | MIT |
 | [daisyUI 5](entries/other/saadeghi-daisyui.md) ⚑ | 42,964 | 1,727 | 週次 | 16 | 2026-11-20 | 2026-11-24 | 2026-12-25 | MIT |
+| [ShareX](entries/other/sharex-sharex.md) ⚑ | 42,670 | 4,195 | 毎日 | 33 | 2026-12-25 | 2026-12-25 | 2026-12-25 | GPL-3.0 |
 | [PHP Interpreter](entries/other/php-php-src.md) | 42,051 | 8,582 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-25 | BSD-3-Clause |
 | [Aseprite](entries/other/aseprite-aseprite.md) ⚑ | 41,784 | 9,806 | 毎日 | 25 | 2026-12-23 | 2026-12-24 | 2026-12-25 | unknown |
 | [PostHog](entries/other/posthog-posthog.md) ⚑ | 41,750 | 3,867 | 毎日 | 100+ | 2026-12-22 | 2026-12-24 | 2026-12-25 | unknown |
@@ -193,6 +195,7 @@
 | [llm.c](entries/other/karpathy-llm.c.md) ⚑ | 31,421 | 3,814 | 停滞 | 0 | 2025-06-26 | 2026-11-10 | 2026-12-25 | MIT |
 | [PythonRobotics](entries/other/atsushisakai-pythonrobotics.md) ⚑ | 31,163 | 7,478 | 月次 | 0 | 2026-12-21 | 2026-12-21 | 2026-12-25 | unknown |
 | [watermarks-remover](entries/other/guillaumemeyer-watermarks-remover.md) ⚑ | 31,119 | 3,439 | 毎日 | 23 | 2026-12-21 | 2026-12-24 | 2026-12-25 | MIT |
+| [Rectangle](entries/other/rxhanson-rectangle.md) ⚑ | 30,565 | 1,081 | 毎日 | 27 | 2026-12-22 | 2026-12-25 | 2026-12-25 | unknown |
 | [Genesis World](entries/other/genesis-embodied-ai-genesis-world.md) ⚑ | 30,497 | 2,977 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-25 | Apache-2.0 |
 | [InsightFace](entries/other/deepinsight-insightface.md) ⚑ | 30,474 | 6,146 | 月次 | 2 | 2026-12-17 | 2026-12-23 | 2026-12-25 | unknown |
 | [Karakeep](entries/other/karakeep-app-karakeep.md) ⚑ | 30,436 | 1,630 | 毎日 | 100+ | 2026-11-10 | 2026-11-10 | 2026-12-25 | AGPL-3.0 |
@@ -270,6 +273,7 @@
 | [GPUI Kit](entries/other/longbridge-gpui-kit.md) ⚑ | 23,052 | 1,444 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-25 | unknown |
 | [SVGO](entries/other/svg-svgo.md) | 22,845 | 1,505 | 月次 | 1 | 2026-11-08 | 2026-11-29 | 2026-12-25 | MIT |
 | [Frida](entries/other/frida-frida.md) ⚑ | 22,842 | 2,351 | 毎日 | 54 | 2026-11-18 | 2026-11-19 | 2026-12-25 | unknown |
+| [Maccy](entries/other/p0deje-maccy.md) ⚑ | 22,787 | 1,372 | 月次 | 2 | 2026-12-06 | 2026-12-25 | 2026-12-25 | MIT |
 | [NewsNow](entries/other/newsnext-newsnow.md) ⚑ | 22,787 | 6,222 | 月次 | 3 | 2026-11-27 | 2026-12-21 | 2026-12-25 | MIT |
 | [Tabler Icons](entries/other/tabler-tabler-icons.md) ⚑ | 22,779 | 1,288 | 毎日 | 62 | 2026-11-23 | 2026-11-24 | 2026-12-25 | MIT |
 | [MicroPython](entries/other/micropython-micropython.md) ⚑ | 22,205 | 9,062 | 毎日 | 100+ | 2026-11-17 | 2026-11-17 | 2026-12-25 | unknown |
@@ -1691,6 +1695,7 @@
 | [OpenMill](entries/other/charlatanshost-openmill.md) ⚑ | 32 | 4 | 停滞 | 0 | 2026-07-25 | 2026-12-24 | 2026-12-25 | unknown |
 | [apkscope](entries/other/suffixing-apkscope.md) ⚑ | 32 | 4 | 毎日 | 79 | 2026-12-10 | 2026-12-21 | 2026-12-25 | Apache-2.0 |
 | [partway](entries/other/tostechbr-partway.md) | 32 | 4 | 月次 | 0 | 2026-09-24 | 2026-12-19 | 2026-12-25 | MIT |
+| [MVCHead](entries/other/humansensinglab-mvchead.md) ⚑ | 31 | 1 | 停滞 | 0 | 2026-06-01 | 2026-12-25 | 2026-12-25 | unknown |
 | [Unlist](entries/other/shawnyeager-unlist.md) ⚑ | 31 | 11 | 停滞 | 0 | 2026-09-01 | 2026-12-19 | 2026-12-25 | MIT |
 | [Atrio](entries/other/unity-technologies-unity-atrio-demo.md) ⚑ | 30 | 3 | 月次 | 1 | 2026-12-10 | 2026-12-25 | 2026-12-25 | unknown |
 | [DRAW](entries/other/grymmjack-draw.md) ⚑ | 30 | 3 | 毎日 | 100+ | 2026-12-19 | 2026-12-19 | 2026-12-25 | MIT |
@@ -2743,7 +2748,7 @@
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-25 | MIT |
 | [vibe-hardware-skills](entries/coding-agent/aalobai1-vibe-hardware-skills.md) | 0 | 0 | 月次 | 3 | 2026-12-23 | 2026-12-24 | 2026-12-25 | MIT |
 
-### 3D・モーション（644）
+### 3D・モーション（647）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3326,6 +3331,7 @@
 | [Kinetik](entries/3d-motion/enesyilmazcode-kinetik.md) ⚑ | 10 | 1 | 月次 | 0 | 2026-10-21 | 2026-12-22 | 2026-12-25 | unknown |
 | [PolyWeaver](entries/3d-motion/sakib2263-polyweaver.md) ⚑ | 10 | 0 | 週次 | 8 | 2026-12-16 | 2026-12-23 | 2026-12-25 | unknown |
 | [VRM InstantHMR](entries/3d-motion/camenduru-vrminstanthmr.md) ⚑ | 10 | 1 | 月次 | 0 | 2026-11-14 | 2026-12-18 | 2026-12-25 | unknown |
+| [4DGS-Fixer](entries/3d-motion/gtk-lab-sw-4dgs-fixer.md) ⚑ | 9 | 4 | 週次 | 4 | 2026-12-14 | 2026-12-25 | 2026-12-25 | MIT |
 | [ComfyUI MeshAxiom Base](entries/3d-motion/kolyan1414-comfyui-meshaxiom-base.md) ⚑ | 9 | 1 | 月次 | 1 | 2026-12-19 | 2026-12-22 | 2026-12-25 | unknown |
 | [DepthLive3D](entries/3d-motion/wake-82-depthlive3d.md) ⚑ | 9 | 0 | 毎日 | 37 | 2026-12-23 | 2026-12-24 | 2026-12-25 | MIT |
 | [HY Motion Studio](entries/3d-motion/wa-ys-hy-motion-pipeline.md) ⚑ | 9 | 1 | 停滞 | 0 | 2026-09-23 | 2026-12-24 | 2026-12-25 | GPL-3.0 |
@@ -3360,6 +3366,7 @@
 | [Lida Retopo & Bake](entries/3d-motion/lida-v-lida-retopo-bake-skills.md) ⚑ | 6 | 0 | 週次 | 5 | 2026-11-27 | 2026-12-17 | 2026-12-25 | GPL-3.0 |
 | [Reality Origami](entries/3d-motion/deadinternetstudios-three-js-claude-splatting-demo.md) | 6 | 0 | 月次 | 0 | 2026-11-16 | 2026-12-25 | 2026-12-25 | MIT |
 | [Free Low-Poly Characters (CC0): 8 rigged blocky characters](entries/3d-motion/vuena-free-low-poly-characters-cc0.md) ⚑ | 5 | 0 | 月次 | 1 | 2026-11-26 | 2026-12-22 | 2026-12-25 | CC0-1.0 |
+| [RLGS: Gaussian Splatting向け適応型ハイパーパラメータ調整](entries/3d-motion/gtk-lab-sw-rlgs.md) ⚑ | 5 | 2 | 週次 | 7 | 2026-12-21 | 2026-12-25 | 2026-12-25 | MIT |
 | [CodeSculpt](entries/3d-motion/amchuri-codesculpt.md) ⚑ | 4 | 1 | 毎日 | 100+ | 2026-12-19 | 2026-12-23 | 2026-12-25 | GPL-3.0 |
 | [JR Orrery](entries/3d-motion/jonathanriger-jrorrery.md) ⚑ | 4 | 0 | 月次 | 0 | 2026-11-17 | 2026-12-25 | 2026-12-25 | MIT |
 | [PhyState](entries/3d-motion/yuqunw-phystate.md) ⚑ | 4 | 0 | 月次 | 1 | 2026-12-18 | 2026-12-22 | 2026-12-25 | unknown |
@@ -3382,6 +3389,7 @@
 | [PhysPony](entries/3d-motion/yh2371-physpony.md) ⚑ | 1 | 0 | 停滞 | 0 | 2026-11-02 | 2026-12-23 | 2026-12-25 | unknown |
 | [RT 3D VP Studio](entries/3d-motion/rtvisual-rt_3d_vp_studio.md) ⚑ | 1 | 3 | 毎日 | 20 | 2026-12-25 | 2026-12-25 | 2026-12-25 | AGPL-3.0 |
 | [Tech2Mov](entries/3d-motion/dextune-tech2mov.md) | 1 | 0 | 週次 | 12 | 2026-12-22 | 2026-12-22 | 2026-12-25 | MIT |
+| [AnyGarment](entries/3d-motion/dumoulina-anygarment.md) ⚑ | 0 | 0 | 月次 | 2 | 2026-12-15 | 2026-12-25 | 2026-12-25 | unknown |
 | [Blender LLM Autoresearch Pipeline](entries/3d-motion/liamlaverty-blender-llm-pipeline.md) ⚑ | 0 | 0 | 月次 | 2 | 2026-12-11 | 2026-12-25 | 2026-12-25 | unknown |
 | [DWatch](entries/3d-motion/woongq-dwatch.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-03-15 | 2026-12-22 | 2026-12-25 | unknown |
 | [FURU Animation Studio](entries/3d-motion/furuyan1234-furu-animation-studio.md) ⚑ | 0 | 0 | 毎日 | 76 | 2026-12-24 | 2026-12-24 | 2026-12-25 | unknown |
@@ -6636,7 +6644,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（610）
+## モデル（612）
 
 ### モデル推論・配信（197）
 
@@ -7437,7 +7445,7 @@
 - **[sensenova/SenseNova-U1.5-8B-MoT-TailSteer](models/image-gen/sensenova-sensenova-u1.5-8b-mot-tailsteer.md)** ⚑  free / sensenova
   - SenseNova-U1.5-8B-MoTにTailSteerを適用した画像編集重み。
 
-### 動画生成パイプライン（60）
+### 動画生成パイプライン（61）
 
 - **[10Eros-Max v1.0 Ref2VA Orthfix](models/video-gen/tenstrip-10eros-max.md)** ⚑
   - モデルカードでは、v1.0を複数画像参照、または単一画像の開始・終了フレーム入力を主な用途とする動画生成モデルとして説明している。音声を参照して声質を扱うオプションにも言及がある。複数参照画像の反映精度向上とキャラクター間の衣装混在抑制は投稿者の告知内容であり、独立した比較結果は確認できていない。
@@ -7499,6 +7507,8 @@
   - 配布者のREADMEでは、MiniMax-H3動画モデルにCanny、Depth、HED、MLSD、Pose、Scribble、Layout、Grayの制御動画を入力するControlNet-Union-2.0として説明されている。動画インペイントにも対応すると記載。READMEはH3-Image DiTでは制御信号が
 - **[Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA](models/video-gen/oliviarossi-minimax-h3-singularityv3-x-10erosmax-ref2va.md)** ⚑
   - 配布者は、MiniMax-H3 ref2vaの2チェックポイントをPRISM手法でマージし、ComfyUI向けのBF16版とINT8 ConvRot版を提供すると説明している。モデルカードでは、元モデル由来の動き・映像表現・音声映像同期や、人体・ポーズ・動きの特性を組み合わせたとしているが、品質向上は配布者の説明であり
+- **[Minimax-h3_Singularity](models/video-gen/warmbloodaban-minimax-h3_singularity.md)** ⚑
+  - 作者のモデルカードによると、ComfyUIでText-to-Video、Image-to-Video、Reference-to-Video、Video-to-Videoに対応するMiniMax-H3派生モデルです。作者はV2について、プロンプト追従や動作の幅、画風表現の改善を説明しています。これらの品質・効果は作者の説
 - **[Minimax-h3_Singularity-x-10Eros-Max_PRISM](models/video-gen/oliviarossi-minimax-h3_singularity-x-10eros-max_prism.md)** ⚑
   - MiniMax H3 Ref2VAのファインチューニング済み重みをマージしたモデル。配布者はPRISM_DMAD_PDMD_int8を8ステップ・Turbo LoRA不要の設定で紹介している。低VRAM向けとしてw6a8_g32版も配布している。
 - **[NVIDIA NemotronLabs AI for Media Sports Tennis](models/video-gen/nvidia-nvidia-nemotronlabs-ai-for-media-sports-tennis.md)** ⚑
@@ -7766,7 +7776,7 @@
 - **[webAI TwIL-8B](models/coding-agent/webai-official-twil-8b.md)** ⚑
   - 配布元のモデルカードは、数学、コード、指示追従向けの8.8Bテキスト生成・推論モデルと説明している。balancedとverboseの2種類があり、balancedは短めの推論、verboseは難しい問題で長めに推論する用途として案内されている。性能値は配布元の評価であり、GGUF版は評価に使われたbf16重みと小さな
 
-### 3D・モーション（28）
+### 3D・モーション（29）
 
 - **[ABot-Recon](models/3d-motion/acvlab-abot-recon.md)** ⚑
   - 固定12フレームの局所コンテキストで、動画から各フレームの点群と隣接フレーム間の相対姿勢を推定し、順次合成して全体のカメラ軌跡と3D再構成を得る。作者READMEはKITTI-02のストリーミング効率を24.45 FPS・6.71 GiBと報告している（504×280、NVIDIA H100、入力保存領域を除外）。
@@ -7818,6 +7828,8 @@
   - 1本の連続した動画ショットを解析し、カメラの高さ・角度・レンズ・移動、手持ち撮影かどうか、人物等の位置や動き、背景セットをJSONのショットシートとして出力する。キャプション、検索タグ、信頼度も含む。モデルカードはBlender等で再構築可能な形式と説明しているが、再構築の品質を保証するものではない。
 - **[Stable Video 3D (SV3D)](models/3d-motion/stabilityai-sv3d.md)** ⚑
   - 単一の物体画像から576×576、21フレームの周回動画を生成する。SV3D_uはカメラ条件なし、SV3D_pは指定したカメラ経路に対応する。
+- **[UniBody](models/3d-motion/darav-unibody.md)** ⚑
+  - 単一の写真から人物ごとの全身3Dメッシュを推定し、手を含むメッシュ、3D・2Dキーポイント、検出情報、画像への重ね合わせを出力する。複数人物をまとめて処理できる。作者らのページではA100上の評価結果として、1人画像でUniBody 57〜58 ms、16人ではteacherのFast SAM 3D Body比3.1倍
 - **[UniMate チェックポイント](models/3d-motion/linzhan-unimate.md)**  free / Linzhan Mou ほか（Princeton / UC Berkeley / MIT / NTU）
   - [UniMate](https://github.com/Friedrich-M/UniMate)（任意骨格向けテキスト→モーション）の**学習済みチェックポイント配布**。設定 JSON・正規化統計（.npy）・各ステップの .pt が入る。
 - **[Zero123++ v1.2](models/3d-motion/sudo-ai-zero123plus-v1.2.md)**
@@ -7897,9 +7909,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（2257）
+## 記事（2261）
 
-### 記事（1849）
+### 記事（1851）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
@@ -8084,6 +8096,7 @@
 - **[Anthropicの「Project Panama」と韓国・日本・台湾の書籍調達](articles/2026-10-19-author-anthropic-project-panama.md)** ⚑
 - **[Antigravityの場面別スラッシュコマンドまとめ](articles/2026-11-07-author-antigravity.md)** ⚑
 - **[Any Model Suggestion for making seamless-loop gif](articles/2026-12-21-author-any-model-suggestion-for-making-seamless-loop-gif.md)** ⚑
+- **[AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](articles/2026-12-03-author-anyflow-2.0-large-scale-video-diffusion-distillation-with-distributional-traject.md)** ⚑
 - **[Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic](articles/2026-12-07-author-anydev-auto-a-self-improving-system-for-ai-inference-from-human-in-the-loop-to-f.md)** ⚑
 - **[Anymatix 1.2のキーフレームUIと動画生成機能の紹介](articles/2026-12-22-author-anymatix-1.2-ui.md)** ⚑
 - **[Apache Roller CVE-2026-134176：インストーラーのページタイトルを介した式言語インジェクション](articles/2026-12-21-author-apache-roller-cve-2026-134176-7f394ff0f8.md)** ⚑
@@ -8812,6 +8825,7 @@
 - **[MOSS-Image SFTを4ステップで使うeDMD蒸留LoRAの手順と評価](articles/2026-11-19-author-moss-image-sft-4-edmd-lora.md)** ⚑
 - **[MOS一部サーバーへの不正アクセスと緊急メンテナンスに関する公式発表](articles/2026-12-21-author-mos.md)** ⚑
 - **[MS-SWIFT 5.0の非同期RL・TrainBenchとModelScopeリモートLoRA学習](articles/2026-12-21-author-ms-swift-5.0-rl-trainbench-modelscope-lora.md)** ⚑
+- **[MVCHead: Multi-view Consistent 3D Gaussian Head Avatars “without” Multi-view Generation](articles/2026-05-24-author-mvchead-multi-view-consistent-3d-gaussian-head-avatars-without-multi-view-genera.md)** ⚑
 - **[MVTrack4Gen: Multi-View Point Tracking for Persistent 4D Video Generation](articles/2026-06-24-author-mvtrack4gen-multi-view-point-tracking-for-persistent-4d-video-generation.md)** ⚑
 - **[MY GROK BOT CREATES VIRAL X POSTS FOR ME (FREE TOOL)](articles/2026-11-12-author-my-grok-bot-creates-viral-x-posts-for-me-free-tool.md)** ⚑
 - **[Mac miniを自宅の常時稼働拠点にしてスマホからAI作業を指示する運用例](articles/2026-12-18-author-mac-mini-ai.md)** ⚑
@@ -9835,14 +9849,16 @@
 - **[錬金学総論(62) 走る女性の顔クローズアップ](articles/2026-11-08-author-62.md)** ⚑
 - **[錬金学総論58 MiniMax H3のLoRA一覧](articles/2026-11-09-topic-phantom_202601-h3-lora-list-58.md)** ⚑  @Phantom_202601
 
-### 3D・モーション（73）
+### 3D・モーション（75）
 
+- **[4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors](articles/2026-09-18-author-4dgs-fixer-generative-sparse-view-4d-gaussian-splatting-with-iterative-refinemen.md)** ⚑
 - **[AHOY! Animatable Humans under Occlusion from YouTube Videos](articles/2026-03-18-author-ahoy-animatable-humans-under-occlusion-from-youtube-videos.md)**
 - **[AIでLive2D風キャラを作る方法](articles/2026-12-17-author-ai-live2d.md)** ⚑
 - **[AiDeNierのLive2D風スタジオ制作事例](articles/2026-12-10-author-aidenier-live2d.md)**
 - **[Animatica Marionette – 手足をドラッグするだけで全身のポーズを調整！Blender・Maya用アニメーション編集ツール](articles/2026-12-07-author-animatica-marionette-blender-maya.md)** ⚑
 - **[Animating worlds](articles/2026-12-23-author-animating-worlds.md)** ⚑
 - **[Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video](articles/2026-12-15-author-anneal-hand-pose-camera-trajectory-and-action-language-from-a-single-world-model.md)**
+- **[AnyGarment: Physics-Grounded Dynamics for Arbitrary 3D Garments via UV Diffusion Transformers](articles/2026-09-16-author-anygarment-physics-grounded-dynamics-for-arbitrary-3d-garments-via-uv-diffusion.md)** ⚑
 - **[Astraでキャラクター動画からゲーム用アニメーションを作る手順](articles/2026-12-13-author-astra.md)** ⚑
 - **[AuraWorld: An Agent Harness for Self-Evolving Code to World](articles/2026-12-16-author-auraworld-an-agent-harness-for-self-evolving-code-to-world.md)**
 - **[Blender の Cycles 拡張ビルド「Reblend」](articles/2026-12-18-author-blender-cycles-reblend.md)** ⚑
@@ -10705,6 +10721,7 @@
 - [Kinetik](entries/3d-motion/enesyilmazcode-kinetik.md) — unverified / ライセンスは確認できず、利用条件は不明です。 GitHub APIでライセンスを確認できていません。
 - [PolyWeaver](entries/3d-motion/sakib2263-polyweaver.md) — unverified / unverified：生成品質、接地精度、トークン削減率などの実用性・再現性は未確認。Unity 6による認証は任意。ライセンスはREADMEによると個人・非商用利用向けで、商用利用および改変版・派生版は禁止。 GitHub APIでライセンスを確認できていません。
 - [VRM InstantHMR](entries/3d-motion/camenduru-vrminstanthmr.md) — unverified / ライセンスは取得済みリポジトリ情報でunknown。利用条件は確認できない。READMEに記載された手順・機能の実機での動作や再現性は未確認。 GitHub APIでライセンスを確認できていません。
+- [4DGS-Fixer](entries/3d-motion/gtk-lab-sw-4dgs-fixer.md) — unverified / READMEは提供された範囲で確認。READMEは一部コンポーネントに非商用研究用途の制限があると記載しているため、利用前に各コンポーネントの条件確認が必要。PSNR改善値はREADMEが示す論文結果であり、独立実測ではない。
 - [ComfyUI MeshAxiom Base](entries/3d-motion/kolyan1414-comfyui-meshaxiom-base.md) — unverified / README記載の機能・設定・VRAM目安は配布者の説明です。実機での動作や再現性は未確認です。添付READMEはVRAM表の途中で途切れており、後続の記載は確認できていません。ライセンスはGitHub API上で不明です。 GitHub APIでライセンスを確認できていません。
 - [DepthLive3D](entries/3d-motion/wake-82-depthlive3d.md) — unverified / READMEに記載された機能・速度や画質に関する説明は作者の記述であり、独立した実機検証結果ではありません。
 - [HY Motion Studio](entries/3d-motion/wa-ys-hy-motion-pipeline.md) — unverified / READMEによると、HY-Motion 1.0のライセンスはEU・英国・韓国を対象地域から除外し、GVHMRおよびSMPL-Xは非商用・研究利用のみです。モデルごとの原ライセンス確認が必要です。
@@ -10734,6 +10751,7 @@
 - [Gobkit Free 3D Assets](entries/3d-motion/ariescar-gobkit-free-assets.md) — unverified / READMEはCC0 1.0と記載していますが、LICENSE本文は今回の確認資料に含まれていないため、ライセンス条文との照合は未確認です。 GitHub APIでライセンスを確認できていません。
 - [Lida Retopo & Bake](entries/3d-motion/lida-v-lida-retopo-bake-skills.md) — unverified / 投稿が述べる「目の形状補正」の具体的な手順や機能はREADMEで確認できません。口周りの頂点補正は投稿上、新バージョンで実装予定とされています。README記載の動作確認は作者による記述であり、独立した実機検証ではありません。
 - [Free Low-Poly Characters (CC0): 8 rigged blocky characters](entries/3d-motion/vuena-free-low-poly-characters-cc0.md) — unverified / READMEによるとGodotサンプルプロジェクトはGodotエディタで未テストです。README記載の機能・利用条件は配布者の説明に基づき、独立した動作確認はありません。
+- [RLGS: Gaussian Splatting向け適応型ハイパーパラメータ調整](entries/3d-motion/gtk-lab-sw-rlgs.md) — unverified / READMEによると、全手法で新規環境への依存関係導入を含む一連の検証は未完了です。また、リポジトリAPIのMIT表示に対し、READMEは実装ごとに適用ライセンスが異なり、上流コード・素材・依存関係は各自の条件に従うとしています。利用前に各実装のライセンスと同梱通知を確認してください。
 - [CodeSculpt](entries/3d-motion/amchuri-codesculpt.md) — unverified / 性能比較と印刷検証は作者の報告。独立した実測は未確認。MCP・Claude Code・Codexとの連携は添付READMEでは確認できない。
 - [JR Orrery](entries/3d-motion/jonathanriger-jrorrery.md) — unverified / 一次資料で未確認: 技術背景。
 - [PhyState](entries/3d-motion/yuqunw-phystate.md) — unverified / RGBデコーダーには非商用利用制限がある。チェックポイントごとにライセンスが異なる。 GitHub APIでライセンスを確認できていません。
@@ -10755,11 +10773,14 @@
 - [RT 3D VP Studio](entries/3d-motion/rtvisual-rt_3d_vp_studio.md) — unverified / READMEの機能説明と手順を確認した。実機での動作や記載された効果は独立検証していない。READMEはAGPL-3.0と商用ライセンスの併記を示すが、商用条件の詳細は確認できていない。
 - [1枚絵からローカル3D空間を生成するデモ（LUCIAN）](links/3d-motion/lucianlamp-1image-3d-demo.md) — unverified, low-quality / 投稿はデモ動画と主張のみで、コード・重み・手順・配布リンクが無い。『Claude Opus 5.5 と gptimage だけで1枚の画像から歩ける3D空間をローカル生成、LOD/ストリーミング対応、外部アセット・生成3Dモデルなし』は本人の説明で、第三者の再現・検証は無い。投稿を引用した cat_SI1 の称賛のみで、一次情報は追加されていない。カタログの再現可能な配布物には該当しないため、情報としてのみ収録。
 - [4DAnyone](links/3d-motion/4danyone.github.io-4danyone.md) — unverified / 投稿は Faltwerk という4DGS圧縮・配信ツール（1.4GB→5〜7MB、Quest 3 で25〜40Mbps配信、AIアバターへの影付け）を名乗るが、対象ページに Faltwerk の記載は一切なく、実体は別プロジェクト 4DAnyone（SIGGRAPH Asia 2026）。投稿の圧縮率・配信帯域・実演は一次情報で確認できず本項目には採用していない。James C. Kane はページ内で 4DGS プレイヤー作者として謝辞に出るのみ。リポジトリは Apache-2.0 だが third_party（GVHMR 等）は別ライセンスで、パイプライン全体の商用利用は要確認。推論には 22GB 級 VRAM の GPU が必要。
+- [4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors](articles/2026-09-18-author-4dgs-fixer-generative-sparse-view-4d-gaussian-splatting-with-iterative-refinemen.md) — unverified / 論文の手法・評価値は著者らの報告であり、独立した再現確認はしていない。著者らは精緻化段階の計算コストが高く、生成結果の不完全さの影響を受ける可能性も記載している。
 - [ABot-Recon](models/3d-motion/acvlab-abot-recon.md) — unverified / KITTI-02の24.45 FPS・6.71 GiBは作者README記載の評価値で、設定は504×280・NVIDIA H100、入力保存領域を除外。独立実測ではない。READMEによるとコードはApache-2.0だが、重みは別のMODEL_LICENSE.mdに従うため、重みの利用条件は同ファイルで要確認。
 - [AIでLive2D風キャラを作る方法](articles/2026-12-17-author-ai-live2d.md) — unverified / Live2D風の表現を扱う資料で、Live2D Cubismの使用は確認できない。動画全編の手順の再現性と、Astraの具体的なモデル仕様は未確認。
 - [ActionMeshV2](models/3d-motion/facebook-actionmeshv2.md) — unverified / モデルカードの表示ではInference Providersに未デプロイ。投稿者が案内するWebサンプルの実行可否・再現性は今回確認していない。
 - [Animatica Marionette – 手足をドラッグするだけで全身のポーズを調整！Blender・Maya用アニメーション編集ツール](articles/2026-12-07-author-animatica-marionette-blender-maya.md) — unverified / 記事の7分20秒対1分18秒は、公式製品ページが操作回数と各操作の割当時間から算出した推定値で、独立した実作業時間の測定ではない。
 - [Animating worlds](articles/2026-12-23-author-animating-worlds.md) — unverified / 記事内のシミュレーション性能や制作効果はOpenAIの説明であり、独立に検証された結果ではない。記事のコード断片だけでは、再現に必要な全コードや実行条件は確認できない。
+- [AnyGarment](entries/3d-motion/dumoulina-anygarment.md) — unverified / 衣服の変形予測や新しい形状・素材への対応はREADMEおよび論文題名に示された開発者側の説明です。独立した実機検証は未確認です。 GitHub APIでライセンスを確認できていません。
+- [AnyGarment: Physics-Grounded Dynamics for Arbitrary 3D Garments via UV Diffusion Transformers](articles/2026-09-16-author-anygarment-physics-grounded-dynamics-for-arbitrary-3d-garments-via-uv-diffusion.md) — unverified / 論文の手法・評価結果は著者らの報告であり、独立した実用性や再現性は未確認。論文は衝突回避やエネルギー保存などの物理制約を明示的には強制せず、非現実的な変形が生じる場合があると述べている。
 - [Apple Depth Pro 2 H+ (DepthPro2-H)](models/3d-motion/apple-depthpro2-h.md) — unverified / 投稿者の品質評価は独立に検証されていない。H+は872Mパラメータで、配布重みは3.49 GB。公式モデルカードはApple Machine Learning Research Model Licenseに基づく非商用の科学研究・学術開発用途と説明している。実用時の性能はハードウェアや入力条件に依存する。
 - [Apple FLiTo](models/3d-motion/apple-flito.md) — unverified / 投稿者が報告したM3 Maxで10.17秒・882,112 splatsという結果は独立確認していない。公式READMEの速度値は別の実行環境・測定条件での記載。モデル重みのライセンス条件は、確認したREADMEのコードライセンス説明だけでは特定できない。
 - [Astraでキャラクター動画からゲーム用アニメーションを作る手順](articles/2026-12-13-author-astra.md) — unverified / 投稿者はAstraが全工程を実行できると述べているが、Astra・H3・AnyMoveを組み合わせた動作、必要なGPU条件、ゲームへの取り込み結果は独立確認していない。
@@ -10832,6 +10853,7 @@
 - [TailorRig Dataset](links/3d-motion/huggingface-tencent-tailorrig-dataset.md) — unverified / カードは学術研究専用・商用および製品用途不可と記載。添付LICENSEのTailorRigの定義はコード・重みであり、データへの適用範囲や第三者由来素材の条件は配布元に確認。データ内容やダウンロード後の動作は未検証。
 - [Taming Diffusion Probabilistic Models for Character Control](articles/2024-04-23-author-taming-diffusion-probabilistic-models-for-character-control.md) — unverified / リアルタイム性や60 fps超などの性能・品質は著者らの報告であり、独立した実機検証ではない。READMEではRTX 3060・既定設定で60 fps超とするが、ここでは再現性を確認していない。カスタムキャラクター向けのリギング・リターゲット手順は追加文書待ちと記載されている。
 - [Tripoで作った3DキャラをAIで磨く反復制作の事例](articles/2026-12-16-author-tripo-3d-ai.md) — unverified / unverified。著者が述べるモデルの調整値・動作数・検証フレーム数や改善効果は独立確認しておらず、手順の実用性・再現性も未確認。
+- [UniBody](models/3d-motion/darav-unibody.md) — unverified / UniBodyの重みはSAM 3D Bodyの重みとDINOv3エンコーダに依存し、それぞれのライセンス条件が適用される。SAM 3D BodyのチェックポイントはHugging Face上でアクセス申請が必要とREADMEに記載。実機での動作は未確認。
 - [VKPivot Pro：Blender の原点移動・位置合わせ解説](articles/2026-12-18-author-vkpivot-pro-blender.md) — unverified / 商品ページは今回アクセスできず、価格・対応版・機能は記事の記録に依拠する。ライセンスと利用条件は不明。
 - [VRM Motion Engine](entries/3d-motion/takago-vrm-motion-engine.md) — unverified / 確認結果（公式READMEとの相違）: 投稿のMotion Studioという名称に対し、READMEの現行操作案内はWebConsoleで、画像は旧名称時のものと明記。 自律行動は開発中。バックエンド、学習済みモデル、素材には個別の利用条件がある。
 - [facebook/sam-3d-body-dinov3](models/3d-motion/facebook-sam-3d-body-dinov3.md) — unverified / 独自SAM Licenseの条件と人物の権利を確認する。SAM3.1の分割モデルとは別であり、映像全体のモーション品質は単独重みの保証ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。
@@ -11492,6 +11514,7 @@
 - [Anthropicの「Project Panama」と韓国・日本・台湾の書籍調達](articles/2026-10-19-author-anthropic-project-panama.md) — unverified / 輸出重量・契約状況などは記事が裁判資料や貿易データをもとに報じた内容であり、ここでは基礎資料そのものとの照合や独立検証はしていない。記事自身も一部取引の性質を確認できなかったとしている。
 - [Antigravityの場面別スラッシュコマンドまとめ](articles/2026-11-07-author-antigravity.md) — unverified / 投稿者による翻訳・要約と利用上の評価を含む。コマンドの公式な説明は確認できた範囲で公式資料に照合したが、投稿内の手順全体の実用性・再現性は独立確認していない。/boostを使う際の「コードを変更しない」という指示は投稿者の使い方の提案であり、動作保証ではない。
 - [Any Model Suggestion for making seamless-loop gif](articles/2026-12-21-author-any-model-suggestion-for-making-seamless-loop-gif.md) — unverified / 5070 12GB・16GB RAMでの実用性や、Q4_K_M/Q5_K_M GGUF構成の適合性は独立に確認されていない。Wan公式READMEはFLF2Vと480P・81フレーム等を説明しているが、このコメントの具体的なComfyUI/GGUF構成や、同一画像を両端に指定した際のシームレス性を保証してはいない。
+- [AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](articles/2026-12-03-author-anyflow-2.0-large-scale-video-diffusion-distillation-with-distributional-traject.md) — unverified / 性能比較と効果は著者らの実験報告。独立した再現・実測は確認していない。
 - [Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic](articles/2026-12-07-author-anydev-auto-a-self-improving-system-for-ai-inference-from-human-in-the-loop-to-f.md) — unverified / 速度向上や評価結果は論文著者の報告であり、独立に再現・検証していない。LingBot-VAとJetson AGX Thorでの測定条件は論文本文に依存する。
 - [Anymatix 1.2のキーフレームUIと動画生成機能の紹介](articles/2026-12-22-author-anymatix-1.2-ui.md) — unverified / 手順と機能の記述は開発者本人の説明に基づく。アプリの実用性・再現性および各機能の独立した動作確認は未確認。
 - [Apache Roller CVE-2026-134176：インストーラーのページタイトルを介した式言語インジェクション](articles/2026-12-21-author-apache-roller-cve-2026-134176-7f394ff0f8.md) — unverified / 投稿本文の見える範囲では本CVEへの言及を確認できず、投稿とこのCVE記録の対応は未確認。CVE記録の説明に基づく情報であり、独立した実機検証ではない。
@@ -12046,6 +12069,7 @@
 - [MOSS-Image SFTを4ステップで使うeDMD蒸留LoRAの手順と評価](articles/2026-11-19-author-moss-image-sft-4-edmd-lora.md) — unverified / 生成速度・画質・文字描画の数値は記事および配布者が述べた測定結果で、独立した包括的検証ではない。記事は限定的なユーザー比較にも触れるが、その条件や再現性はここでは確認できていない。
 - [MOS一部サーバーへの不正アクセスと緊急メンテナンスに関する公式発表](articles/2026-12-21-author-mos.md) — unverified / 記事は2026-12-24 11:30時点の更新を含む。情報漏えいの有無や影響範囲について、この告知で確認できる範囲を超えて断定しない。
 - [MS-SWIFT 5.0の非同期RL・TrainBenchとModelScopeリモートLoRA学習](articles/2026-12-21-author-ms-swift-5.0-rl-trainbench-modelscope-lora.md) — unverified / 記事はModelScope Training Serviceを無料APIとして紹介しているが、無料利用の上限・継続条件・アカウントやトークン発行に関する追加要件、現時点のモデル提供状況は独立したサービス資料で確認できていない。記事記載の手順と性能・実験結果は著者側の説明であり、こちらで実行・独立検証していない。
+- [MVCHead: Multi-view Consistent 3D Gaussian Head Avatars “without” Multi-view Generation](articles/2026-05-24-author-mvchead-multi-view-consistent-3d-gaussian-head-avatars-without-multi-view-genera.md) — unverified / コード、重み、FaceGS-10Kデータセットは公式READMEで「Coming Soon」とされており、現時点で配布物の利用可能性は確認できません。論文の手法・評価値は著者の報告で、独立した実機検証ではありません。
 - [MVTrack4Gen: Multi-View Point Tracking for Persistent 4D Video Generation](articles/2026-06-24-author-mvtrack4gen-multi-view-point-tracking-for-persistent-4d-video-generation.md) — unverified / 公開コードは記事上で「Coming Soon」とされ、再現可能な実行手順や実用時の条件は確認できていない。数値・効果は著者らが改訂原稿に基づいて掲載した報告で、独立検証ではない。
 - [MY GROK BOT CREATES VIRAL X POSTS FOR ME (FREE TOOL)](articles/2026-11-12-author-my-grok-bot-creates-viral-x-posts-for-me-free-tool.md) — unverified / 作者は投稿の表示数や作業時間などの成果を述べているが、独立した実測としては確認していない。公式READMEではwatchlistを約15〜30アカウントとしており、記事関連投稿の「18アカウント」とは粒度が異なる。公開ボードはデモ／例示用と説明されているため、実運用の証明とは扱わない。
 - [Mac miniを自宅の常時稼働拠点にしてスマホからAI作業を指示する運用例](articles/2026-12-18-author-mac-mini-ai.md) — unverified / unverified。構成・操作手順・作業継続や費用に関する記述は著者の説明であり、こちらで実用性・再現性や価格を独立確認していない。必要な設定手順、各サービスの条件、セキュリティ構成も投稿内では詳述されていない。
@@ -15307,8 +15331,10 @@
 - [LosslessCut](entries/other/mifi-lossless-cut.md) — unverified / 実ファイルでの処理速度、カット位置、CLIとHTTP APIの動作は未実測。公開リリースページで最新タグは確認したが、公開日時の年とタイムゾーンは未確認。
 - [fd](entries/other/sharkdp-fd.md) — unverified / 元投稿の「サイズで絞る」という説明は、確認できたREADMEの記載では裏付けられないため掲載しない。
 - [Puter](entries/other/heyputer-puter.md) — unverified / README記載の機能と手順を掲載。実環境での起動・動作および再現性は未確認（unverified）。
+- [Stats](entries/other/exelban-stats.md) — unverified / 一次資料で未確認: 実行条件。
 - [Sniffnet](entries/other/gyulyvgc-sniffnet.md) — unverified / 提供READMEはFeatures末尾で途切れており、通知設定の詳細とOS別の必須依存関係は不明。Wiresharkの完全な代替や低リソース消費は確認できないため、掲載しない。
 - [daisyUI 5](entries/other/saadeghi-daisyui.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
+- [ShareX](entries/other/sharex-sharex.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Aseprite](entries/other/aseprite-aseprite.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [PostHog](entries/other/posthog-posthog.md) — unverified / リポジトリAPIではライセンスを確認できず、提示されたREADMEにもライセンス条件の記載がありません。利用条件は不明です。GTA 6の金策情報やクールダウンを追跡する専用機能は確認できていません。 GitHub APIでライセンスを確認できていません。
 - [Postiz](entries/other/gitroomhq-postiz-app.md) — unverified / README記載のAGPL-3.0以外の利用条件や、セルフホストに必要な具体的な設定・環境条件は確認していない。
@@ -15363,6 +15389,7 @@
 - [llm.c](entries/other/karpathy-llm.c.md) — unverified / 最新リリースの版と日時は未確認。CPUデモの実行、PyTorchとの照合、CUDA版の速度と学習費用は独立に検証していない。外部の重みとデータの利用条件は未確認。
 - [PythonRobotics](entries/other/atsushisakai-pythonrobotics.md) — unverified / README記載の手順に沿った実行結果はこの確認では検証していない。ライセンスは取得済みのリポジトリ情報で不明。 GitHub APIでライセンスを確認できていません。
 - [watermarks-remover](entries/other/guillaumemeyer-watermarks-remover.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
+- [Rectangle](entries/other/rxhanson-rectangle.md) — unverified / ライセンスは提供された情報から確認できません。 GitHub APIでライセンスを確認できていません。
 - [Genesis World](entries/other/genesis-embodied-ai-genesis-world.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [InsightFace](entries/other/deepinsight-insightface.md) — unverified / コードはMIT。学習データとそれを用いたモデルは非商用研究目的に限定されるとREADMEに記載。個別モデルの商用利用は別途ライセンス確認が必要。サーバーの検索性能は作者の報告で、独立実測は未確認。 GitHub APIでライセンスを確認できていません。
 - [Karakeep](entries/other/karakeep-app-karakeep.md) — unverified / リリースの公開日時は未確定。タグ付け・要約の精度、検索品質、処理時間、MCP 接続の実動作は未測定。発見投稿の Grok Bot との連携は未確認。
@@ -15432,6 +15459,7 @@
 - [Yjs](entries/other/yjs-yjs.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [GPUI Kit](entries/other/longbridge-gpui-kit.md) — unverified / ライセンスは取得済みのリポジトリ情報で不明。 GitHub APIでライセンスを確認できていません。
 - [Frida](entries/other/frida-frida.md) — unverified / GitHub APIでライセンスを確認できていません。
+- [Maccy](entries/other/p0deje-maccy.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [NewsNow](entries/other/newsnext-newsnow.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [Tabler Icons](entries/other/tabler-tabler-icons.md) — unverified / 一次資料で未確認: 技術背景。
 - [MicroPython](entries/other/micropython-micropython.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -16723,6 +16751,7 @@
 - [LLScenes](entries/other/lllab-org-llscenes.md) — unverified / データセットはHugging Faceでアクセス申請が必要です。READMEはLLLab Research License 1.0を示していますが、提供資料では条項の詳細を確認できないため、利用条件の詳細は不明です。品質指標と全2,000シーケンスの人手確認はREADMEにある作者の報告で、独立検証ではありません。物理シミュレーション用の質量、衝突形状、ヒンジ制限は体系的に付与されていません。 GitHub APIでライセンスを確認できていません。
 - [OpenMill](entries/other/charlatanshost-openmill.md) — unverified / ライセンスはGitHub API上でunknown。READMEに記載された機能の実装状況・実用性、依存関係、実行条件はこの資料だけでは確認できない。 GitHub APIでライセンスを確認できていません。
 - [apkscope](entries/other/suffixing-apkscope.md) — unverified / 性能比較と解析結果は作者の報告。提供されたREADMEの範囲では測定条件、OS別対応、ビルド依存関係の詳細を確認できない。
+- [MVCHead](entries/other/humansensinglab-mvchead.md) — unverified / READMEではコード、重み、FaceGS-10Kデータセットは「Coming Soon」とされており、現時点でこのリポジトリから利用可能かは確認できない。README記載のCC BY-NC 4.0は研究成果のライセンスであり、将来公開されるコード・重み・データセット個別の利用条件は不明。 GitHub APIでライセンスを確認できていません。
 - [Unlist](entries/other/shawnyeager-unlist.md) — unverified / READMEはBotがオプトアウトフォームを送信すると説明する一方、リポジトリのスクリプト自体はフォームを送信せず、ブラウザー操作も行わないと明記している。サイトごとの手順の現在の有効性や実用性は未確認。READMEではGrok Botの利用条件も説明されていない。
 - [Atrio](entries/other/unity-technologies-unity-atrio-demo.md) — unverified / GitHub API上のライセンス情報はunknown。READMEにあるBuilding Blocksコンポーネントはearly previewで、名称・API・ワークフローが変更される可能性がある。README記載の機能説明は作者による説明であり、独立した実機検証ではない。 GitHub APIでライセンスを確認できていません。
 - [DRAW](entries/other/grymmjack-draw.md) — unverified / 投稿に記載されたパレットサイクル、パネル配置、PNGへのレイヤー保持の各機能は、提示されたREADME本文では確認できず。
@@ -17842,6 +17871,7 @@
 - [MiniMax-H3-Facial-Realism-CloseUp](models/video-gen/prithivmlmods-minimax-h3-facial-realism-closeup.md) — unverified / 配布者はLoRAを実験的とし、生成結果にアーティファクトが生じる可能性を記載。投稿者の照明・肌質の効果報告は独立検証されていない。ライセンスはMiniMax H3 Community Licenseに従うとされるが、利用条件の詳細はこの確認では特定していない。
 - [MiniMax-H3-Fun-ControlNet-Union-2.0（akhaliq配布）](models/video-gen/akhaliq-minimax-h3-image-fun-controlnet-union-2.0.md) — unverified / MiniMax H3 Community License Agreementには適用地域の制限があり、米国・EU・英国・韓国は除外地域と記載。商用利用条件や利用制限を含むため、利用前にライセンス本文を確認すること。配布者が記載する再現・性能結果は独立に確認していない。
 - [Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA](models/video-gen/oliviarossi-minimax-h3-singularityv3-x-10erosmax-ref2va.md) — unverified / 作者の生成品質に関する主張は独立検証されていない。利用前にMiniMax-H3 Community Licenseの条件を確認すること。モデルカードによるとEU、英国、米国、韓国で利用・配布の制限がある。
+- [Minimax-h3_Singularity](models/video-gen/warmbloodaban-minimax-h3_singularity.md) — unverified / モデルページのライセンス表示はApache-2.0ですが、基盤のMiniMax H3公式資料はCommunity License Agreementを示しています。派生モデルへの適用条件や地域・商用利用条件はこの配布ページだけでは確定できないため、利用前に両方の条件を確認してください。V3の更新先は別リポジトリへ移ったと配布者が案内しています。
 - [Minimax-h3_Singularity-x-10Eros-Max_PRISM](models/video-gen/oliviarossi-minimax-h3_singularity-x-10eros-max_prism.md) — unverified / ライセンスはotherで、元モデルの条件に従うとの記載。具体的な利用許諾条件は元モデルで確認が必要。投稿の速度・画質・VRAM測定値は投稿者の報告で、独立確認できていない。16GB/24GB GPUでの動作保証や必要な全依存関係はモデルカードに明記されていない。
 - [Muse Video 2 × dots トークン節約動画制作の教科書](articles/2026-12-19-author-muse-video-2-dots.md) — unverified / 動画生成の週間上限、プラン別の挙動、アンカー画像や時間軸プロンプトの効果は記事の著者報告であり、独立検証されていない。著者は上限値・単位・リセット時刻が非公開としており、記事記載の仕様や手順の再現性も未確認。
 - [Muse Videoで参照画像から予告編を作る事例](articles/2026-10-22-jarvis11x-muse-video.md) — unverified / 一括生成か編集か、再現性、画像と音楽の利用許諾は未確認。

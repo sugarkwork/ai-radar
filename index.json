@@ -1,5 +1,5 @@
 {
-  "count": 9075,
+  "count": 9089,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18101,6 +18101,37 @@
       "summary": "READMEでは、動画またはカメラ映像を入力し、InstantHMRによるリアルタイム3D身体再構成を使ってVRMアバターを動かす小規模な単体アプリと説明されている。ページ上で入力の選択、VRMの読み込み、動作追従、足の接地補正、複数方式のスムージングを設定できる。これらはREADMEの説明であり、独立した実機検証結果"
     },
     {
+      "name": "4DGS-Fixer",
+      "genre": "3d-motion",
+      "url": "https://github.com/GTK-LAB-SW/4DGS-Fixer",
+      "repo": "GTK-LAB-SW/4DGS-Fixer",
+      "license": "MIT",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-14",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 4938,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは提供された範囲で確認。READMEは一部コンポーネントに非商用研究用途の制限があると記載しているため、利用前に各コンポーネントの条件確認が必要。PSNR改善値はREADMEが示す論文結果であり、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133245776188879291"
+      ],
+      "fetched_at": "2026-12-25T20:11:52.522446+00:00",
+      "path": "entries/3d-motion/gtk-lab-sw-4dgs-fixer.md",
+      "summary": "疎な実カメラ映像から動的シーンの4D Gaussian Splattingを初期化し、新規視点の短い映像列を動画拡散モデルで修復した結果を使って反復的に改善する研究実装。"
+    },
+    {
       "name": "ComfyUI MeshAxiom Base",
       "genre": "3d-motion",
       "url": "https://github.com/Kolyan1414/ComfyUI-MeshAxiom-Base",
@@ -19158,6 +19189,37 @@
       "summary": "8体のローポリキャラクター（Hero、Knight、Wizard、Pirate、Astronaut、Robot、Zombie、Princess）を収録。全キャラクターが共通の22ボーン人型骨格とMixamo互換のボーン名を使い、idle、walk、run、jump、fall、wave、cheer、dance、punch"
     },
     {
+      "name": "RLGS: Gaussian Splatting向け適応型ハイパーパラメータ調整",
+      "genre": "3d-motion",
+      "url": "https://github.com/GTK-LAB-SW/RLGS",
+      "repo": "GTK-LAB-SW/RLGS",
+      "license": "MIT",
+      "stars": 5,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-21",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 13497,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、全手法で新規環境への依存関係導入を含む一連の検証は未完了です。また、リポジトリAPIのMIT表示に対し、READMEは実装ごとに適用ライセンスが異なり、上流コード・素材・依存関係は各自の条件に従うとしています。利用前に各実装のライセンスと同梱通知を確認してください。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133260881521938645"
+      ],
+      "fetched_at": "2026-12-25T20:07:47.022245+00:00",
+      "path": "entries/3d-motion/gtk-lab-sw-rlgs.md",
+      "summary": "Gaussian Splattingの再構成中にハイパーパラメータを調整する研究実装です。READMEでは、RLLRが学習率を、RLDSが対応バックボーンのデンシフィケーション関連ハイパーパラメータを適応させると説明されています。Taming-3DGS、AsymGS-EMA、3DGS-MCMC、LichtFeld St"
+    },
+    {
       "name": "CodeSculpt",
       "genre": "3d-motion",
       "url": "https://github.com/AmChuri/codesculpt",
@@ -19883,6 +19945,24 @@
       "summary": "スマートフォンなどで撮った1本の手持ち動画から、カメラ内部・外部パラメータや撮影リグなしで多視点動画を生成し、そのまま 4D Gaussian Splatting (4DGS) の再構成に渡せるようにする研究プロジェクト（SIGGRAPH Asia 2026、Zhejiang University / Ant Grou"
     },
     {
+      "name": "4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2609.21176",
+      "published": "2026-09-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の手法・評価値は著者らの報告であり、独立した再現確認はしていない。著者らは精緻化段階の計算コストが高く、生成結果の不完全さの影響を受ける可能性も記載している。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133245776188879291"
+      ],
+      "fetched_at": "2026-12-25T20:12:10.428791+00:00",
+      "path": "articles/2026-09-18-author-4dgs-fixer-generative-sparse-view-4d-gaussian-splatting-with-iterative-refinemen.md"
+    },
+    {
       "name": "ABot-Recon",
       "genre": "3d-motion",
       "url": "https://huggingface.co/acvlab/ABot-Recon",
@@ -20031,6 +20111,55 @@
       ],
       "fetched_at": "2026-12-25T08:53:37.135729+00:00",
       "path": "articles/2026-12-15-author-anneal-hand-pose-camera-trajectory-and-action-language-from-a-single-world-model.md"
+    },
+    {
+      "name": "AnyGarment",
+      "genre": "3d-motion",
+      "url": "https://github.com/dumoulina/anygarment",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "衣服の変形予測や新しい形状・素材への対応はREADMEおよび論文題名に示された開発者側の説明です。独立した実機検証は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "repo": "dumoulina/anygarment",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 48577,
+      "language": "JavaScript",
+      "created": "2026-12-04",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133238226672554122"
+      ],
+      "fetched_at": "2026-12-25T20:13:34.337935+00:00",
+      "path": "entries/3d-motion/dumoulina-anygarment.md",
+      "summary": "開発者の説明では、UVパラメータ付きの衣服テンプレートから動的な衣服を生成します。READMEにはサンプルデータを使う実行例があります。"
+    },
+    {
+      "name": "AnyGarment: Physics-Grounded Dynamics for Arbitrary 3D Garments via UV Diffusion Transformers",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2609.18510",
+      "published": "2026-09-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の手法・評価結果は著者らの報告であり、独立した実用性や再現性は未確認。論文は衝突回避やエネルギー保存などの物理制約を明示的には強制せず、非現実的な変形が生じる場合があると述べている。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133238226672554122"
+      ],
+      "fetched_at": "2026-12-25T20:13:27.526858+00:00",
+      "path": "articles/2026-09-16-author-anygarment-physics-grounded-dynamics-for-arbitrary-3d-garments-via-uv-diffusion.md"
     },
     {
       "name": "Apple Depth Pro 2 H+ (DepthPro2-H)",
@@ -22156,6 +22285,30 @@
       ],
       "fetched_at": "2026-12-21T03:29:23.378298+00:00",
       "path": "articles/2026-12-16-author-tripo-3d-ai.md"
+    },
+    {
+      "name": "UniBody",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/DaraV/UniBody",
+      "model": "DaraV/UniBody",
+      "license": "other",
+      "downloads": 0,
+      "likes": 5,
+      "created": "2026-12-08",
+      "updated": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "UniBodyの重みはSAM 3D Bodyの重みとDINOv3エンコーダに依存し、それぞれのライセンス条件が適用される。SAM 3D BodyのチェックポイントはHugging Face上でアクセス申請が必要とREADMEに記載。実機での動作は未確認。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133230680721309942"
+      ],
+      "fetched_at": "2026-12-25T20:13:48Z",
+      "path": "models/3d-motion/darav-unibody.md",
+      "summary": "単一の写真から人物ごとの全身3Dメッシュを推定し、手を含むメッシュ、3D・2Dキーポイント、検出情報、画像への重ね合わせを出力する。複数人物をまとめて処理できる。作者らのページではA100上の評価結果として、1人画像でUniBody 57〜58 ms、16人ではteacherのFast SAM 3D Body比3.1倍"
     },
     {
       "type": "model",
@@ -44528,6 +44681,24 @@
       "path": "articles/2026-12-21-author-any-model-suggestion-for-making-seamless-loop-gif.md"
     },
     {
+      "name": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "genre": "article",
+      "url": "https://nvlabs.github.io/AnyFlow/2.0/",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能比較と効果は著者らの実験報告。独立した再現・実測は確認していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136371228302770530"
+      ],
+      "fetched_at": "2026-12-25T20:19:27.971368+00:00",
+      "path": "articles/2026-12-03-author-anyflow-2.0-large-scale-video-diffusion-distillation-with-distributional-traject.md"
+    },
+    {
       "name": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.10445",
@@ -57360,6 +57531,24 @@
       ],
       "fetched_at": "2026-12-22T03:57:43.394682+00:00",
       "path": "articles/2026-12-21-author-ms-swift-5.0-rl-trainbench-modelscope-lora.md"
+    },
+    {
+      "name": "MVCHead: Multi-view Consistent 3D Gaussian Head Avatars “without” Multi-view Generation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2605.25220",
+      "published": "2026-05-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コード、重み、FaceGS-10Kデータセットは公式READMEで「Coming Soon」とされており、現時点で配布物の利用可能性は確認できません。論文の手法・評価値は著者の報告で、独立した実機検証ではありません。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133268421118988648"
+      ],
+      "fetched_at": "2026-12-25T20:06:59.516117+00:00",
+      "path": "articles/2026-05-24-author-mvchead-multi-view-consistent-3d-gaussian-head-avatars-without-multi-view-genera.md"
     },
     {
       "name": "MVTrack4Gen: Multi-View Point Tracking for Persistent 4D Video Generation",
@@ -158132,6 +158321,37 @@
       "summary": "公式READMEは、Puterをオープンソースでセルフホスト可能なインターネットコンピューターと説明し、利用者向けにNotepad、Office Suite、AI Builderなどを紹介している。投稿者はファイル管理、アプリのウィンドウ、メモ帳、表計算、アプリストアを備えると述べている。"
     },
     {
+      "name": "Stats",
+      "genre": "other",
+      "url": "https://github.com/exelban/stats",
+      "repo": "exelban/stats",
+      "license": "MIT",
+      "stars": 44236,
+      "language": "Swift",
+      "created": "2019-05-29",
+      "updated": "2026-12-24",
+      "forks": 1722,
+      "open_issues": 26,
+      "commits_30d": 47,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 63180,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136329843071746084"
+      ],
+      "fetched_at": "2026-12-25T20:17:46.767447+00:00",
+      "path": "entries/other/exelban-stats.md",
+      "summary": "macOSのメニューバーでCPU・GPU使用率、メモリ、ディスク、ネットワーク、バッテリー、センサー情報、Bluetooth機器、複数タイムゾーンの時計を表示できる。ファン制御機能もあるが、READMEでは保守対象外のレガシー機能と説明されている。"
+    },
+    {
       "name": "Sniffnet",
       "genre": "other",
       "url": "https://github.com/GyulyVGC/sniffnet",
@@ -158224,6 +158444,37 @@
       "fetched_at": "2026-11-24T09:32:54.200740+00:00",
       "path": "entries/other/saadeghi-daisyui.md",
       "summary": "Tailwind CSS向けのコンポーネントライブラリ。公式サイトとREADMEからコンポーネント一覧および導入手順を参照できる。"
+    },
+    {
+      "name": "ShareX",
+      "genre": "other",
+      "url": "https://github.com/ShareX/ShareX",
+      "repo": "ShareX/ShareX",
+      "license": "GPL-3.0",
+      "stars": 42670,
+      "language": "C#",
+      "created": "2013-10-08",
+      "updated": "2026-12-25",
+      "forks": 4195,
+      "open_issues": 477,
+      "commits_30d": 33,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 167392,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136329843071746084"
+      ],
+      "fetched_at": "2026-12-25T20:17:47.750825+00:00",
+      "path": "entries/other/sharex-sharex.md",
+      "summary": "公式READMEによると、画面の全体・ウィンドウ・モニター・範囲のキャプチャ、スクロールキャプチャ、画面録画、GIF録画に対応。注釈付き画像の編集、ファイル等のアップロード、OCR、QRコード読み取り、色取得、ホットキーやカスタムワークフローも備える。"
     },
     {
       "name": "PHP Interpreter",
@@ -160194,6 +160445,37 @@
       "fetched_at": "2026-12-24T14:55:13.419187+00:00",
       "path": "entries/other/guillaumemeyer-watermarks-remover.md",
       "summary": "READMEの説明では、不可視Unicode文字・特殊な空白・双方向制御文字・タグ文字をPythonスクリプトで処理し、統計的なテキスト水印にはエージェントによる書き換えと任意のフックを使う。ファイルについてはC2PA、EXIF、XMP、文書プロパティを対象に挙げ、PNG、JPEG、WebP、AVIF、HEIC、BMP"
+    },
+    {
+      "name": "Rectangle",
+      "genre": "other",
+      "url": "https://github.com/rxhanson/Rectangle",
+      "repo": "rxhanson/Rectangle",
+      "license": "unknown",
+      "stars": 30565,
+      "language": "Swift",
+      "created": "2019-06-21",
+      "updated": "2026-12-22",
+      "forks": 1081,
+      "open_issues": 31,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7128,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは提供された情報から確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136329843071746084"
+      ],
+      "fetched_at": "2026-12-25T20:18:00.453555+00:00",
+      "path": "entries/other/rxhanson-rectangle.md",
+      "summary": "画面端や角へウィンドウをドラッグして、左右半分、最大化、四分割、三分割などの配置にスナップできます。追加ショートカットではウィンドウを行または列に並べられます。同じ領域に重なったウィンドウを順に前面へ出す機能や、マウスボタンへのショートカット割り当てもREADMEに記載されています。"
     },
     {
       "name": "Genesis World",
@@ -162572,6 +162854,37 @@
       "fetched_at": "2026-11-19T07:26:32.308615+00:00",
       "path": "entries/other/frida-frida.md",
       "summary": "開発者、リバースエンジニア、セキュリティ研究者向けの動的計装ツールキットです。CLIツールとして frida、frida-trace、frida-discover などが挙げられています。"
+    },
+    {
+      "name": "Maccy",
+      "genre": "other",
+      "url": "https://github.com/p0deje/Maccy",
+      "repo": "p0deje/Maccy",
+      "license": "MIT",
+      "stars": 22787,
+      "language": "Swift",
+      "created": "2018-01-31",
+      "updated": "2026-12-06",
+      "forks": 1372,
+      "open_issues": 269,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 64,
+      "size_kb": 86975,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136329843071746084"
+      ],
+      "fetched_at": "2026-12-25T20:18:05.729879+00:00",
+      "path": "entries/other/p0deje-maccy.md",
+      "summary": "macOSのクリップボード履歴を保存し、検索して以前の内容を選択・コピー・貼り付けできます。項目の固定、削除、履歴の一括消去、コピー内容の記録停止にも対応するとREADMEに記載されています。"
     },
     {
       "name": "NewsNow",
@@ -206541,6 +206854,37 @@
       "summary": "macOSで音声からアプリ起動、新規ノート作成、ウェブサイトを開く、検索、テキスト入力を行う。READMEによると、発話途中の部分書き起こしをJevに送り、アプリ名が明確になった場合は発話途中に起動し、検索や入力などは発話の間を待つ。複数の指示を続けて話すこともできる。これらはREADME記載の説明であり、独立した実機"
     },
     {
+      "name": "MVCHead",
+      "genre": "other",
+      "url": "https://github.com/humansensinglab/MVCHead",
+      "repo": "humansensinglab/MVCHead",
+      "license": "unknown",
+      "stars": 31,
+      "language": "unknown",
+      "created": "2026-03-27",
+      "updated": "2026-06-01",
+      "forks": 1,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 49045,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではコード、重み、FaceGS-10Kデータセットは「Coming Soon」とされており、現時点でこのリポジトリから利用可能かは確認できない。README記載のCC BY-NC 4.0は研究成果のライセンスであり、将来公開されるコード・重み・データセット個別の利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133268421118988648"
+      ],
+      "fetched_at": "2026-12-25T20:07:10.710272+00:00",
+      "path": "entries/other/humansensinglab-mvchead.md",
+      "summary": "READMEでは、単一の入力から高精細で複数視点間の整合性を持つ3D Gaussian head avatarを生成する研究手法として紹介されている。コード、重み、FaceGS-10KデータセットはREADME上で公開予定とされている。"
+    },
+    {
       "name": "Unlist",
       "genre": "other",
       "url": "https://github.com/shawnyeager/unlist",
@@ -245421,6 +245765,30 @@
       "fetched_at": "2026-12-21T04:05:02+00:00",
       "path": "models/video-gen/oliviarossi-minimax-h3-singularityv3-x-10erosmax-ref2va.md",
       "summary": "配布者は、MiniMax-H3 ref2vaの2チェックポイントをPRISM手法でマージし、ComfyUI向けのBF16版とINT8 ConvRot版を提供すると説明している。モデルカードでは、元モデル由来の動き・映像表現・音声映像同期や、人体・ポーズ・動きの特性を組み合わせたとしているが、品質向上は配布者の説明であり"
+    },
+    {
+      "name": "Minimax-h3_Singularity",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/WarmBloodAban/Minimax-h3_Singularity",
+      "model": "WarmBloodAban/Minimax-h3_Singularity",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルページのライセンス表示はApache-2.0ですが、基盤のMiniMax H3公式資料はCommunity License Agreementを示しています。派生モデルへの適用条件や地域・商用利用条件はこの配布ページだけでは確定できないため、利用前に両方の条件を確認してください。V3の更新先は別リポジトリへ移ったと配布者が案内しています。",
+      "downloads": 1018743,
+      "likes": 1005,
+      "created": "2026-09-05",
+      "updated": "2026-12-19",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136371228302770530"
+      ],
+      "fetched_at": "2026-12-25T20:19:18Z",
+      "path": "models/video-gen/warmbloodaban-minimax-h3_singularity.md",
+      "summary": "作者のモデルカードによると、ComfyUIでText-to-Video、Image-to-Video、Reference-to-Video、Video-to-Videoに対応するMiniMax-H3派生モデルです。作者はV2について、プロンプト追従や動作の幅、画風表現の改善を説明しています。これらの品質・効果は作者の説"
     },
     {
       "name": "Minimax-h3_Singularity-x-10Eros-Max_PRISM",
