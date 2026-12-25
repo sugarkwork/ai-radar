@@ -1,5 +1,5 @@
 {
-  "count": 8857,
+  "count": 8869,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41183,6 +41183,24 @@
       "path": "articles/2026-12-17-author-ai-10x-acceleration-in-2027.md"
     },
     {
+      "name": "AI 2027の未来シナリオ要約",
+      "genre": "article",
+      "url": "https://ai-2027.com/summary",
+      "published": "2025-04-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は未来についてのシナリオで、記載された展開が実際に起きることを示すものではない。記事自身も「The evidence is speculative」と記している。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/twryunosuke/status/2136395526035681620"
+      ],
+      "fetched_at": "2026-12-25T12:30:15.651387+00:00",
+      "path": "articles/2025-04-03-author-ai-2027.md"
+    },
+    {
       "name": "AI API price changes — Dec 18, 2026",
       "genre": "article",
       "url": "https://infkey.com/changes/2026-12-18",
@@ -44543,6 +44561,24 @@
       "path": "articles/2026-12-19-author-blender-ai.md"
     },
     {
+      "name": "Blenderの灰色モデルをLTXで仕上げるスキル",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/blender-ltx-layout-to-render",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事記載の手順・設定・必要条件は実行して確認していない。再現性や実用上の結果は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136332681273393440"
+      ],
+      "fetched_at": "2026-12-25T12:24:04.290535+00:00",
+      "path": "articles/2026-12-21-author-blender-ltx.md"
+    },
+    {
       "name": "Blenderアドオン Obake Smearのスミア自動生成と調整手順",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/obake-smear",
@@ -45994,6 +46030,42 @@
       ],
       "fetched_at": "2026-11-16T16:25:45.203442+00:00",
       "path": "articles/2026-11-04-author-chatgpt-images-2.6-gif.md"
+    },
+    {
+      "name": "ChatGPT for Marketingでブランド情報を活用したキャンペーンを作る",
+      "genre": "article",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用可否はプラン、地域、ワークスペース設定によって異なると公式記事に記載。記事内の利用例や時間短縮などの効果は掲載企業・利用者の報告であり、独立した実測ではない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/twryunosuke/status/2136395526035681620"
+      ],
+      "fetched_at": "2026-12-25T12:22:53.145684+00:00",
+      "path": "articles/2026-12-18-author-chatgpt-for-marketing.md"
+    },
+    {
+      "name": "ChatGPT for Marketingを使ったブランド設定と広告制作の紹介",
+      "genre": "article",
+      "url": "https://www.youtube.com/watch?v=TjQjNBFBHRA",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画内の個々の実演結果は独立に確認していないため未検証。実際の操作性・再現性は利用環境や接続権限などに左右され、未確認。OpenAIの公式資料はMarketingの機能と設定手順を説明しているが、動画の実演そのものを検証する資料ではない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/twryunosuke/status/2136395526035681620"
+      ],
+      "fetched_at": "2026-12-25T12:23:51.443988+00:00",
+      "path": "articles/2026-12-24-author-chatgpt-for-marketing-438e6b7694.md"
     },
     {
       "name": "ChatGPT is everywhere. Here’s where it came from",
@@ -52454,6 +52526,24 @@
       "path": "articles/2026-11-17-author-how-arisglobal-scaled-generative-ai-inference-on-amazon-bedrock.md"
     },
     {
+      "name": "How Far Can You Take Claude Opus 5.6? My 11 Favorite Demos",
+      "genre": "article",
+      "url": "https://www.youtube.com/watch?v=0wNT9Y_y7Ms",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The creator reports that one outro took 6 minutes and the other 96 minutes. The video description does not establish repeatability or comparable conditions beyond saying they used the same prompt; treat the timing as a single creator-reported example.",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/twryunosuke/status/2136395526035681620"
+      ],
+      "fetched_at": "2026-12-25T12:30:19.994637+00:00",
+      "path": "articles/2026-12-24-author-how-far-can-you-take-claude-opus-5.6-my-11-favorite-demos-d5fd35c52a.md"
+    },
+    {
       "name": "How Far Should Unlearning Go? Reference-Calibrated Unlearning for Large Language Models",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.03711",
@@ -58587,6 +58677,24 @@
       "path": "articles/2026-12-21-author-nuke-comfyui.md"
     },
     {
+      "name": "Nuke の中で霞除去モデルを動かす手順と検証上の注意点",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-9pw3eyaky0s",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": ".cat の配布先は確認できず、ファイルの入手性・ライセンス・内容は未確認。記事内でもモデル名が ADAM-Dehaze と AOD-Net の両方で示され、どちらの重みが .cat に含まれるか確定していない。Nuke 17 以上という条件と効果は動画投稿者の説明として扱う。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136338547527589925"
+      ],
+      "fetched_at": "2026-12-25T12:23:01.343649+00:00",
+      "path": "articles/2026-12-21-author-nuke.md"
+    },
+    {
       "name": "Nuke ツール Nuke Flow イージングと物理の動き",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/nukepedia-nuke-flow",
@@ -58669,6 +58777,24 @@
       ],
       "fetched_at": "2026-12-25T11:15:36.881109+00:00",
       "path": "articles/2026-12-21-author-nuke-gizmo-volumetrics.md"
+    },
+    {
+      "name": "Nuke用ギズモ ArcX の紹介動画：3つの点で雷の通り道を決め、枝分かれ・発光・煙への照り返しまで1つのノードで調整する",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/yt-6rpz0rz7v-y",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の操作説明は紹介動画と配布元の記載に基づく。ArcX本体を用いた実機動作や再現性は独立に確認されていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136346586418733209"
+      ],
+      "fetched_at": "2026-12-25T12:23:13.355102+00:00",
+      "path": "articles/2026-12-21-author-nuke-arcx-3-1.md"
     },
     {
       "name": "Nuke用ノードSmartGradeの機能と使い方",
@@ -67128,6 +67254,24 @@
       ],
       "fetched_at": "2026-12-24T06:30:22.992258+00:00",
       "path": "articles/2026-12-22-author-cotta-now-hacked.md"
+    },
+    {
+      "name": "cutroomで動画レビュー用HTMLを作成し、タイムコード付き修正メモをCSVで受け取る",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/cutroom-review-html",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事で確認したのはREADMEとコードの記述までで、ページ操作やCSV書き出しの実用・再現性は未確認。日本語メモのCSVをExcelで文字化けせず開けるかも未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136349907024060661"
+      ],
+      "fetched_at": "2026-12-25T12:20:23.062883+00:00",
+      "path": "articles/2026-12-21-author-cutroom-html-csv.md"
     },
     {
       "name": "daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently",
@@ -139156,6 +139300,37 @@
       "summary": "公式READMEによると、ExLlamaV3はNVIDIA CUDAまたはAMD ROCm対応GPUでローカルLLMを推論するライブラリ。量子化、テンソル並列・エキスパート並列、CPUオフロード、連続・動的バッチ処理、投機的デコード、マルチモーダルに対応する。READMEは大規模MoEモデルを限られたGPUリソースで実"
     },
     {
+      "name": "openset-llm",
+      "genre": "model-serving",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "repo": "opensetlabs/openset-llm",
+      "license": "MIT",
+      "stars": 1981,
+      "language": "Python",
+      "created": "2026-11-13",
+      "updated": "2026-12-09",
+      "forks": 310,
+      "open_issues": 38,
+      "commits_30d": 99,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7805,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の速度・品質ベンチマークは作者側の測定結果で、独立検証は確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/twryunosuke/status/2136395526035681620"
+      ],
+      "fetched_at": "2026-12-25T12:24:56.400549+00:00",
+      "path": "entries/model-serving/opensetlabs-openset-llm.md",
+      "summary": "CPUのみの環境でPrismMLのternary Bonsaiモデルを実行し、OpenAI互換APIとして提供する。READMEでは27B、9B、4B、2B、27B-2.5のモデルを案内しています。"
+    },
+    {
       "name": "Llama",
       "genre": "model-serving",
       "url": "https://github.com/ggml-org/Llama-macOS",
@@ -194804,6 +194979,37 @@
       "summary": "作曲やライブ演奏向けの、ターミナルで動作する非線形の生成 MIDI シーケンサーです。グリッド上のノードを操作し、再生・停止、ミュート、テンポや音階の変更などができます。キー割り当てや配色テーマを変更でき、バンクファイルにグリッドを保存できます。"
     },
     {
+      "name": "灵录 Capwise",
+      "genre": "other",
+      "url": "https://github.com/joeseesun/capwise",
+      "repo": "joeseesun/capwise",
+      "license": "unknown",
+      "stars": 276,
+      "language": "Rust",
+      "created": "2026-11-05",
+      "updated": "2026-12-25",
+      "forks": 59,
+      "open_issues": 25,
+      "commits_30d": 67,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 597084,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿ではIntel Mac・Windows・Linuxをプレビュー版としていますが、READMEのダウンロード表ではWindows x64とLinux x64（Debian/Ubuntu）が0.3.27プレビュー版、Intel Macが0.3.26プレビュー版です。READMEは投稿記載のモデルサービスの料金条件を特定していません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Talonrav7m/status/2136393353994375369"
+      ],
+      "fetched_at": "2026-12-25T12:29:13.225654+00:00",
+      "path": "entries/other/joeseesun-capwise.md",
+      "summary": "画面・ウィンドウ・範囲の録画や既存動画の取り込み、字幕の編集・翻訳、文字に基づく音声と映像のカット、拡大表示、タイムライン編集、MP4・GIF・SRT・VTTへの出力に対応するとREADMEに記載されています。字幕認識や翻訳などのAI機能はモデル設定が必要です。CLIではプロジェクト検証、字幕書き出し、複数プロジェクト"
+    },
+    {
       "name": "GlassForSlabs（直板也要玻璃）",
       "genre": "other",
       "url": "https://github.com/VincentGan260/GlassForSlabs",
@@ -223793,6 +223999,22 @@
       "path": "articles/2026-12-16-author-gemini-notebook-immersive-audio-overviews.md"
     },
     {
+      "name": "Google AI StudioでGemini Liveに英語の誤りを会話中に直させる実演",
+      "genre": "tts-audio",
+      "url": "https://www.youtube.com/watch?v=hqSc9qB7Ljk",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/twryunosuke/status/2136395526035681620"
+      ],
+      "fetched_at": "2026-12-25T12:29:20.881950+00:00",
+      "path": "articles/2026-12-24-author-google-ai-studio-gemini-live-3490909524.md"
+    },
+    {
       "name": "Gove Mac Skill",
       "genre": "tts-audio",
       "url": "https://github.com/Omnitopia/gove-mac-tts",
@@ -237759,6 +237981,37 @@
       "fetched_at": "2026-12-23T10:29:10.734526+00:00",
       "path": "entries/video-gen/khalil-alturk-mbc2.md",
       "summary": "動画から指定条件に該当するショットを検出し、確認後の削除、自動削除、クリップ抽出を行うGUI・CLI。喫煙や血液などの判定条件と閾値を編集できる。元動画は保持される。"
+    },
+    {
+      "name": "Blender LTX Layout to Render",
+      "genre": "video-gen",
+      "url": "https://github.com/amirmushichge/blender-ltx-layout-to-render",
+      "repo": "amirmushichge/blender-ltx-layout-to-render",
+      "license": "MIT",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 32589,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136332681273393440"
+      ],
+      "fetched_at": "2026-12-25T12:23:32.436776+00:00",
+      "path": "entries/video-gen/amirmushichge-blender-ltx-layout-to-render.md",
+      "summary": "Blenderでグレーの箱を使ったシーンとカメラ移動を作り、レイアウト動画の形状・動きを保ちながら、スタイル画像で指定した見た目の動画を生成する構成。READMEは出力解像度を2048×1152と説明している。"
     },
     {
       "name": "OrbitX2V",
