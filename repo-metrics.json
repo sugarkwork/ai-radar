@@ -75,13 +75,13 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-24T03:13:56Z",
-      "forks": 583,
+      "fetched_at": "2026-12-25T04:38:59Z",
+      "forks": 589,
       "last_release": "v0.2.18",
       "last_release_at": "2026-12-13",
       "open_issues": 15,
       "size_kb": 125756,
-      "stars": 3754,
+      "stars": 3782,
       "updated": "2026-12-21"
     },
     "0xsojalsec/free-voice-clone": {
@@ -215,14 +215,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-24T03:14:00Z",
-      "forks": 2790,
+      "fetched_at": "2026-12-25T04:39:03Z",
+      "forks": 2800,
       "last_release": "v1.11.7",
       "last_release_at": "2026-12-19",
-      "open_issues": 1257,
-      "size_kb": 492956,
-      "stars": 23968,
-      "updated": "2026-12-24"
+      "open_issues": 1266,
+      "size_kb": 492942,
+      "stars": 24017,
+      "updated": "2026-12-25"
     },
     "1weiho/skills": {
       "archived": false,
@@ -521,16 +521,16 @@
     "88lin/workbuddy-auto-signin": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 31,
-      "commits_90d": 77,
-      "fetched_at": "2026-12-24T03:14:03Z",
+      "commits_30d": 36,
+      "commits_90d": 81,
+      "fetched_at": "2026-12-25T04:39:06Z",
       "forks": 283,
       "last_release": "v1.8.9",
       "last_release_at": "2026-12-13",
-      "open_issues": 7,
-      "size_kb": 641,
-      "stars": 3323,
-      "updated": "2026-12-21"
+      "open_issues": 5,
+      "size_kb": 959,
+      "stars": 3346,
+      "updated": "2026-12-24"
     },
     "8beeeaaat/touchdesigner-mcp": {
       "archived": false,
@@ -12843,13 +12843,13 @@
       "commit_cadence": "daily",
       "commits_30d": 25,
       "commits_90d": 71,
-      "fetched_at": "2026-12-24T03:13:46Z",
-      "forks": 10008,
+      "fetched_at": "2026-12-25T04:38:51Z",
+      "forks": 10018,
       "last_release": "v2",
       "last_release_at": "2025-10-21",
-      "open_issues": 86,
+      "open_issues": 85,
       "size_kb": 39641,
-      "stars": 77761,
+      "stars": 77829,
       "updated": "2026-12-17"
     },
     "jizizr/mhub": {
@@ -12913,14 +12913,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-24T03:13:52Z",
+      "fetched_at": "2026-12-25T04:38:56Z",
       "forks": 35,
       "last_release": "v3.0.3",
       "last_release_at": "2026-11-09",
-      "open_issues": 5,
-      "size_kb": 187801,
+      "open_issues": 6,
+      "size_kb": 187813,
       "stars": 721,
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     "jongko54/webembedding": {
       "archived": false,
@@ -12969,14 +12969,14 @@
       "commit_cadence": "daily",
       "commits_30d": 100,
       "commits_90d": 100,
-      "fetched_at": "2026-12-24T03:14:06Z",
-      "forks": 401,
+      "fetched_at": "2026-12-25T04:39:10Z",
+      "forks": 409,
       "last_release": "app-0.5.5",
       "last_release_at": "2026-12-18",
-      "open_issues": 274,
-      "size_kb": 161486,
-      "stars": 2916,
-      "updated": "2026-12-22"
+      "open_issues": 277,
+      "size_kb": 160403,
+      "stars": 2933,
+      "updated": "2026-12-24"
     },
     "jpbouza/blenrig": {
       "archived": false,
@@ -14983,16 +14983,16 @@
     "lmy414/ai-chan-sheets": {
       "archived": false,
       "commit_cadence": "daily",
-      "commits_30d": 36,
-      "commits_90d": 62,
-      "fetched_at": "2026-12-24T03:13:49Z",
-      "forks": 129,
+      "commits_30d": 38,
+      "commits_90d": 64,
+      "fetched_at": "2026-12-25T04:38:54Z",
+      "forks": 131,
       "last_release": "",
       "last_release_at": "",
       "open_issues": 0,
-      "size_kb": 1575562,
-      "stars": 1949,
-      "updated": "2026-12-23"
+      "size_kb": 1575944,
+      "stars": 1999,
+      "updated": "2026-12-24"
     },
     "lobehub/awesome-rsi": {
       "archived": false,
