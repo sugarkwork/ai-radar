@@ -1,5 +1,5 @@
 {
-  "count": 8559,
+  "count": 8578,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4433,6 +4433,35 @@
       "fetched_at": "2026-12-21T13:28:45.274860+00:00",
       "path": "entries/3d-motion/tonyzhaozh-act.md",
       "summary": "ACTを学習・評価できる。Transfer CubeとBimanual Insertionのシミュレーション環境を収録。実機利用にはALOHAの追加インストールが必要。"
+    },
+    {
+      "name": "ModernGL",
+      "genre": "3d-motion",
+      "url": "https://github.com/moderngl/moderngl",
+      "repo": "moderngl/moderngl",
+      "stars": 2379,
+      "forks": 242,
+      "open_issues": 2,
+      "size_kb": 10541,
+      "language": "C",
+      "created": "2016-03-03",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 71,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133526536619803035"
+      ],
+      "fetched_at": "2026-12-25T06:40:18.561197+00:00",
+      "path": "entries/3d-motion/moderngl-moderngl.md",
+      "summary": "PythonからOpenGLを操作し、GPUバッファやテクスチャを扱える。OpenGL 4.3または対応するARB拡張では、コンピュートシェーダー、ストレージバッファ、ストレージイメージ、間接描画を利用できるとREADMEに記載されている。"
     },
     {
       "name": "Ucupaint",
@@ -12733,6 +12762,37 @@
       "summary": "公式READMEによると、ソースメッシュのシェイプキーを1つ以上のターゲットメッシュへ転送できます。全キーを転送するほか、リストで選択したキーだけを転送できます。転送キーをソース側の値とドライバーで連動させる機能、変形のないキーの削除、転送後のキーのスムージングも説明されています。"
     },
     {
+      "name": "NanoLive2D Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/Return7-T/nano-live2d-studio",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Geminiのモデル名とAPI識別子はREADMEの記載。対象モデルの提供状況、料金、利用条件は添付資料だけでは確認できない。",
+      "repo": "Return7-T/nano-live2d-studio",
+      "stars": 126,
+      "forks": 21,
+      "open_issues": 2,
+      "size_kb": 17426,
+      "language": "JavaScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133426968519475562"
+      ],
+      "fetched_at": "2026-12-25T06:49:48.934275+00:00",
+      "path": "entries/3d-motion/return7-t-nano-live2d-studio.md",
+      "summary": "作者によると、イラストをGeminiで38のRGBA部品に分割し、隠れた領域を補完できる。WebGL2の変形機構、レイヤー表示、髪の位置調整、表情操作、PSD・ZIPの入出力を備える。MediaPipeによるブラウザー内の顔追跡、マイクやMP3・WAVによる口パク、Electronの透明デスクトップ表示、OBSの透明ブ"
+    },
+    {
       "name": "PhysicsVAE",
       "genre": "3d-motion",
       "url": "https://github.com/facebookresearch/PhysicsVAE",
@@ -19756,6 +19816,22 @@
       "source_post": "https://x.com/tokufxug/status/2118171681437175920",
       "path": "links/3d-motion/gracia.ai-gracia-gracia-ai.md",
       "summary": "同期済みのマルチカメラ実写素材から、自由視点で見られる4D（3DGS＋時間軸）表現を作り、Web・VR・エンジン上で再生するための商用プラットフォーム。"
+    },
+    {
+      "name": "HI3D 3.0 (Twinkle3D): Object-specific 3D Asset Generation with High Resolution",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2610.11685",
+      "published": "2026-10-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123551907629432986"
+      ],
+      "fetched_at": "2026-12-25T06:42:17.741677+00:00",
+      "path": "articles/2026-10-08-author-hi3d-3.0-twinkle3d-object-specific-3d-asset-generation-with-high-resolution.md"
     },
     {
       "type": "link",
@@ -30285,6 +30361,37 @@
       "summary": "READMEでは、MarkdownファイルとAIエージェントを使う「self-evolving second brain」と説明されている。49個のスキル、6個のワーカー、4個の検証エージェントを含む構成や、知識の記録・整理、チーム情報の集約、プロダクト管理ワークフロー向けのスキルが紹介されている。これらはREADME"
     },
     {
+      "name": "ConnectOnion",
+      "genre": "agent-framework",
+      "url": "https://github.com/openonion/connectonion",
+      "repo": "openonion/connectonion",
+      "stars": 1576,
+      "forks": 245,
+      "open_issues": 770,
+      "size_kb": 213933,
+      "language": "Python",
+      "created": "2025-07-28",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2133435154333126719"
+      ],
+      "fetched_at": "2026-12-25T06:46:52.662390+00:00",
+      "path": "entries/agent-framework/openonion-connectonion.md",
+      "summary": "READMEでは、CLIの co からGmail、Outlook、ログイン済みブラウザー、ファイル、チャットアプリなどをエージェントに接続できると説明している。co rem は作業のコンテキストをローカルに保持し、次のタスクへ引き継ぐ機能として紹介されている。"
+    },
+    {
       "name": "Agent Development Kit (ADK) for TypeScript",
       "genre": "agent-framework",
       "url": "https://github.com/google/adk-js",
@@ -37619,6 +37726,37 @@
       "fetched_at": "2026-12-23T06:42:59.749015+00:00",
       "path": "entries/agent-framework/asimawdah-pentestizer.md",
       "summary": "公式READMEは、計画・実施・検証・報告のワークフローを提供するAgent Skills集と説明している。認可・スコープ設定、偵察、各種アプリや基盤のセキュリティ評価、レポート作成などを扱う。作者の説明では、スキャナーやエクスプロイトフレームワークではなく、専門家の判断に代わるものでもない。"
+    },
+    {
+      "name": "pimux",
+      "genre": "agent-framework",
+      "url": "https://github.com/20chan/pimux",
+      "repo": "20chan/pimux",
+      "stars": 7,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 16710,
+      "language": "TypeScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133457292523721176"
+      ],
+      "fetched_at": "2026-12-25T06:41:42.564054+00:00",
+      "path": "entries/agent-framework/20chan-pimux.md",
+      "summary": "READMEによると、接続したマシンのpiセッションを一覧表示し、会話やツール呼び出しをライブで閲覧できる。Webからの指示、モデル切り替え、通知、チーム共有に対応する。任意のホストデーモンを使うと、端末を開かずにセッションを開始・停止できる。"
     },
     {
       "name": "autowiki",
@@ -94151,6 +94289,37 @@
       "summary": "既存のClaude Code、Codex、ローカルモデル、OpenAI互換またはAnthropic互換APIを、音声入力とデスクトップ操作で利用するRust製の音声レイヤー。音声認識にはローカルのParakeet TDT 0.6Bを使い、音声出力にはEdge TTSを使う。GNOMEのアクセシビリティ情報を読み、操作対"
     },
     {
+      "name": "Pi, but it compacts",
+      "genre": "coding-agent",
+      "url": "https://github.com/ISevenDev7/pi-but-it-compacts",
+      "repo": "ISevenDev7/pi-but-it-compacts",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Astraでの性能比較は未実施とREADMEに明記されている。トークン削減率や費用削減効果は不明。",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 51,
+      "language": "JavaScript",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133457292523721176"
+      ],
+      "fetched_at": "2026-12-25T06:42:13.714943+00:00",
+      "path": "entries/coding-agent/isevendev7-pi-but-it-compacts.md",
+      "summary": "Piのコンテキストを管理する拡張。標準のAdaptiveモードはコンテキストの増加量に応じて要約の開始時点を調整する。任意のFreehandモードでは、モデルが選んだシェル出力やプレーンテキストの応答を要約・非表示・復元できる。元の出力はログに残るため、機密情報の削除には使えない。"
+    },
+    {
       "name": "Taaruu",
       "genre": "coding-agent",
       "url": "https://github.com/nosleepman1/taaruu",
@@ -94302,6 +94471,35 @@
       "fetched_at": "2026-12-24T13:30:08.844973+00:00",
       "path": "entries/coding-agent/eziosweet-pi-feishu-bridge.md",
       "summary": "READMEでは、Piを飛書/Larkのボットに接続し、個別チャット・グループ・話題ごとにPiのセッションを扱えると説明しています。メッセージやカードの内容をPiに渡す機能、モデル・作業場所・履歴・思考強度の切り替え、返信のストリーミング表示なども挙げています。グループで@なしに返信させるには、グループ方針をopenに"
+    },
+    {
+      "name": "pi-lull",
+      "genre": "coding-agent",
+      "url": "https://github.com/ajsait/pi-lull",
+      "repo": "ajsait/pi-lull",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 53,
+      "language": "TypeScript",
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133457292523721176"
+      ],
+      "fetched_at": "2026-12-25T06:42:17.396612+00:00",
+      "path": "entries/coding-agent/ajsait-pi-lull.md",
+      "summary": "作者のREADMEによると、Piのツール呼び出しを1行にまとめ、連続する3件以上の成功を折りたたむ。失敗時は終了コードとエラー末尾3行を表示する。クリックやCtrl+Oで詳細を展開できる。思考ブロックの表示切り替えや、作業中の庭・振り子・木のアニメーションも備える。作者は、モデルに渡る結果や保存済みセッションは変更しな"
     },
     {
       "name": "saas-skills",
@@ -104653,6 +104851,37 @@
       "summary": "READMEはpybitをBybitのHTTPおよびWebSocket API向けPythonコネクターと説明しています。例では注文板の取得と、USDCオプションの一括注文送信を示しています。これらはREADME記載の機能と例であり、実際の接続や取引結果は確認していません。"
     },
     {
+      "name": "AlphaPurify",
+      "genre": "finance-quant",
+      "url": "https://github.com/eliasswu/AlphaPurify",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿の対象説明はTradingViewのPine Script指標6種だが、指定リポジトリのREADMEはAlphaPurifyを因子研究用Pythonライブラリと説明する。 元投稿はtiprolinのTradingView/Pine Script指標6種を紹介しているが、指定リポジトリのREADMEはElias WuのPythonライブラリを説明している。元投稿の指標との対応は確認できない。高速性の記載は作者の主張であり、独立実測条件の詳細は不明。",
+      "repo": "eliasswu/AlphaPurify",
+      "stars": 656,
+      "forks": 109,
+      "open_issues": 6,
+      "size_kb": 10271,
+      "language": "Python",
+      "created": "2026-02-26",
+      "updated": "2026-11-30",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/_zheergen/status/2133440313394135395"
+      ],
+      "fetched_at": "2026-12-25T06:42:55.096103+00:00",
+      "path": "entries/finance-quant/eliasswu-alphapurify.md",
+      "summary": "因子の外れ値処理・中立化・標準化、IC/Rank IC分析、ロング・ショート・ロングショートの分位別バックテスト、因子別の収益寄与分析を行う。READMEでは手数料、スリッページ、リバランス、ウェイト変動のモデル化とPlotlyによる可視化を説明している。"
+    },
+    {
       "name": "Nasdaq Data Link Python Client",
       "genre": "finance-quant",
       "url": "https://github.com/Nasdaq/data-link-python",
@@ -106980,6 +107209,37 @@
       "fetched_at": "2026-12-22T05:52:29.992691+00:00",
       "path": "entries/finance-quant/bank-of-england-opera-eco.md",
       "summary": "公式READMEでは、時系列モデルをリアルタイム環境で利用するためのエコシステムとして説明されている。予測の評価・可視化、データ・ビンテージをまたいだモデル実行、予測の組み合わせ、nowcastの水準や改訂をニュース等に分解する機能が挙げられている。"
+    },
+    {
+      "name": "TradingView Indicators",
+      "genre": "finance-quant",
+      "url": "https://github.com/tiprolin/tradingview-indicators",
+      "repo": "tiprolin/tradingview-indicators",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとCandle Volume POCは価格帯別出来高の近似であり、ティック単位の実測値ではない。Weekend High/Low Magnet以外の5本にはライセンスヘッダーがなく、適用条件はREADMEから確定できない。",
+      "stars": 4,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 27,
+      "language": "unknown",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/_zheergen/status/2133440313394135395"
+      ],
+      "fetched_at": "2026-12-25T06:42:51.638640+00:00",
+      "path": "entries/finance-quant/tiprolin-tradingview-indicators.md",
+      "summary": "作者tiprolinによる6種類のTradingView指標を収録。TPO Untapped nPOCsは再訪されていないPOCを日・週・月単位で表示し、通知に対応する。Candle Volume POCは下位時間足の出来高から各ローソク足のPOCを推定する。Volume Z-Scoreは出来高の標準偏差に応じて足を着"
     },
     {
       "name": "Grok Trading",
@@ -111718,6 +111978,37 @@
       "summary": "技術記事向けの図を作る3つのSkillを収録。xg-tech-diagramsは生图モデルを使う技術イラスト、xg-drawioは編集可能な.drawio図、xg-svgは数字や線を細かく制御するSVG図を作る用途。READMEのローカル図鑑には21種類の画風があると記載されている。"
     },
     {
+      "name": "xpixel-flux2",
+      "genre": "image-gen",
+      "url": "https://github.com/rhinoc/xpixel-flux2",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "処理速度・画質・メモリ使用量は作者の報告値で、独立検証は未実施。学習データセットは再配布されていない。コードと学習済み重みのライセンスは異なる。 GitHub APIでライセンスを確認できていません。",
+      "repo": "rhinoc/xpixel-flux2",
+      "stars": 123,
+      "forks": 10,
+      "open_issues": 0,
+      "size_kb": 248,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2133438753645744272"
+      ],
+      "fetched_at": "2026-12-25T06:43:21.523489+00:00",
+      "path": "entries/image-gen/rhinoc-xpixel-flux2.md",
+      "summary": "写真、3Dレンダー、アニメ調イラスト、ベクター画像をネイティブ解像度のピクセルアートPNGに変換する。透過RGBA出力、輪郭モード、出力サイズ指定、プレビュー拡大に対応するとREADMEに記載されている。CLI、Python API、ローカルHTTPサーバーの使用例がある。"
+    },
+    {
       "name": "Gradient Descent for a Face",
       "genre": "image-gen",
       "url": "https://github.com/sirioberati/gradient-descent-for-a-face",
@@ -114838,6 +115129,30 @@
       ],
       "fetched_at": "2026-11-10T05:47:18Z",
       "path": "articles/2026-11-05-ciclosporin-moss-image-base-comfyui.md"
+    },
+    {
+      "name": "MOSS-SFT-Distill-4step-LoRA",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/lvladikov/MOSS-SFT-Distill-4step-LoRA",
+      "model": "lvladikov/MOSS-SFT-Distill-4step-LoRA",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の速度・画質比較は Comfy Cloud 上の報告で、独立検証は未実施。MOSS-Image SFT 専用。Diffusers のカスタムパイプラインではリモートコードの確認が必要。追加の編集用 LoRA や PiD は別ライセンス。",
+      "downloads": 25866,
+      "likes": 90,
+      "created": "2026-11-19",
+      "updated": "2026-12-04",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123561525927649280"
+      ],
+      "fetched_at": "2026-12-25T06:47:21Z",
+      "path": "models/image-gen/lvladikov-moss-sft-distill-4step-lora.md",
+      "summary": "MOSS-Image SFT の画像生成を4ステップ、CFG 1で行うための蒸留 LoRA。作者によれば、50ステップ・CFG 3の教師モデルの100回に対し、モデル呼び出しは4回。テキスト画像生成、レイアウト指定、画像編集などの ComfyUI ワークフローも配布。作者は22画像の Comfy Cloud 実行で G"
     },
     {
       "name": "MOSSFET",
@@ -142058,6 +142373,30 @@
       "fetched_at": "2026-12-24T05:06:23.277233+00:00",
       "path": "models/model-serving/tensorfold-hy4-flash-mlx-8bit-mtp.md",
       "summary": "TensorFoldによるHy4 FlashのMLX affine 8-bit変換モデル。配布者の説明では、TencentのDFly2 drafterを元の精度で同梱し、テキストと画像を入力するマルチモーダルモデルとして構成されている。"
+    },
+    {
+      "name": "Hy4-flash-NVFP4 for Basalt",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/jesdga/Hy4-flash-Basalt",
+      "model": "jesdga/Hy4-flash-Basalt",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度と検索成功は開発者の測定報告。1,015,207トークンの検索成功は入力中央の情報を使った例で、長文全般の精度は未確認。最低必要RAM量は構成・コンテキスト長に依存し、固定値は不明。",
+      "downloads": 333468,
+      "likes": 22,
+      "created": "2026-11-19",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123550991853523200"
+      ],
+      "fetched_at": "2026-12-25T06:48:28Z",
+      "path": "models/model-serving/jesdga-hy4-flash-basalt.md",
+      "summary": "Tencent Hy4-flashの重みをBasalt向けに量子化・再梱包したモデル。配布元とBasalt 0.5.0のリリースでは、チャット、ツール呼び出し、画像入力、最大1,048,576トークンのコンテキストへの対応を説明している。OpenAI・Anthropic互換APIはBasalt側の機能。Hy4-flas"
     },
     {
       "name": "Hyperflare MoE Offload Predictors",
@@ -193175,6 +193514,37 @@
       "summary": "公式READMEによると、Anker soundcore Work（D3200／Feishu AI Recording Bean）の暗号化BLEライブ音声ストリームをデコードし、BlackHole 2chへ送るmacOSメニューバーアプリです。READMEは、BlackHole 2chを音声入力として選ぶことで、音声入"
     },
     {
+      "name": "agentrouter-auto-signin",
+      "genre": "other",
+      "url": "https://github.com/88lin/agentrouter-auto-signin",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが説明する補実行は、電源断などで逃した定期タスクの再実行。過去の日付の签到を遡って取得できるとは確認できない。無料额度の金額・継続条件はREADMEのスポンサー記載のみで、公式料金条件としては未確認。",
+      "repo": "88lin/agentrouter-auto-signin",
+      "stars": 80,
+      "forks": 6,
+      "open_issues": 3,
+      "size_kb": 630,
+      "language": "Python",
+      "created": "2026-09-10",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133446091357983008"
+      ],
+      "fetched_at": "2026-12-25T06:35:36.161327+00:00",
+      "path": "entries/other/88lin-agentrouter-auto-signin.md",
+      "summary": "作者のREADMEによると、AgentRouterとAny Routerの签到処理と残高照会を共通の入口から実行できる。複数アカウントの設定、サイト別プロセス、JSON形式の結果集計、ログ出力を備える。手動のautoと、当日処理済みのサイトをスキップするsilentを使い分ける。AgentRouterではログイン成功が"
+    },
+    {
       "name": "AssetCat",
       "genre": "other",
       "url": "https://github.com/digitalhobbit/assetcat",
@@ -197461,6 +197831,37 @@
       "fetched_at": "2026-12-25T04:25:09.015650+00:00",
       "path": "entries/other/dfolloni82-x-filter.md",
       "summary": "Xのホームタイムラインで、見たい話題と見たくない話題・人物を指定し、Jevの判定に応じて投稿を折りたたむ。折りたたんだ投稿はクリックで再表示できる。検索・プロフィール・会話は対象外。"
+    },
+    {
+      "name": "Baku Circuit",
+      "genre": "other",
+      "url": "https://github.com/huseynovvusal/baku-circuit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは不明。READMEにゲーム本体の利用・再配布条件やNode.jsの対応バージョンの記載はない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "huseynovvusal/baku-circuit",
+      "stars": 12,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 214978,
+      "language": "TypeScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133434515687428503"
+      ],
+      "fetched_at": "2026-12-25T06:44:54.593225+00:00",
+      "path": "entries/other/huseynovvusal-baku-circuit.md",
+      "summary": "READMEによると、バクー市街地コースを再現したボクセル調のレースゲーム。20台のレース、練習・予選・スプリント・決勝、6ラウンドの選手権、タイヤ戦略、セーフティカー、赤旗、リプレイに対応する。キーボードとゲームパッドで操作できる。"
     },
     {
       "name": "Quackwell General",
@@ -203439,6 +203840,30 @@
       "fetched_at": "2026-12-15T15:26:28+00:00",
       "path": "models/other/soyaakinohara-qwen4-35ba3b-uncensored-deepseek-distilled-enpitsu-ja-v2.md",
       "summary": "モデルカードは、日本語の中国語文字混入や翻訳調、助詞の誤りを減らす目的で調整したモデルと説明しています。Thinking ON/OFFの両モードやツール呼び出しに対応すると作者は述べています。50件の日本語プロンプトを用いた内部評価では、推奨設定と組み合わせた条件の中国語混入が2/50、総合評価が7.42/10と報告さ"
+    },
+    {
+      "name": "Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced",
+      "genre": "other",
+      "url": "https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced",
+      "model": "HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "拒否率や速度向上は作者の報告。利用環境ごとの速度向上幅は不明。コンテキスト長によってメモリ消費が増える。",
+      "downloads": 1020662,
+      "likes": 309,
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133443585278120249"
+      ],
+      "fetched_at": "2026-12-25T06:41:26Z",
+      "path": "models/other/hauhaucs-qwen4-35b-a3b-uncensored-hauhaucs-balanced.md",
+      "summary": "Qwen4-35B-A3Bを基にしたGGUF形式のモデル。作者は文章生成、推論、エージェント型コーディング、画像入力に対応すると説明している。画像入力には別売ではなく別ファイルのF16プロジェクターを使用する。"
     },
     {
       "name": "Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF",
@@ -211658,6 +212083,37 @@
       "summary": "凍結した4bit量子化のGemma 4 26B-A4Bに、文書埋め込みと質問から作る16個のソフトトークンを入力前置し、文書コレクションを利用するMemorilla方式を試す移植プロジェクト。READMEでは8つのベンチマークすべてで、メモリなしの条件よりスコアが上がったと報告する一方、PV4・PMv2・PubMedQ"
     },
     {
+      "name": "Pi-SearXNG",
+      "genre": "rag",
+      "url": "https://github.com/PeasKeeper/Pi-SearXNG",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得済み情報では不明。READMEによるとページ取得時のDNS解決後のIPは検査せず、プライベートネットワークへのアクセスは既定で許可される。不要なら allowPrivateNetwork を false に設定する。 GitHub APIでライセンスを確認できていません。",
+      "repo": "PeasKeeper/Pi-SearXNG",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 70,
+      "language": "TypeScript",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 3,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133457292523721176"
+      ],
+      "fetched_at": "2026-12-25T06:41:58.192928+00:00",
+      "path": "entries/rag/peaskeeper-pi-searxng.md",
+      "summary": "Pi の現行モデルを使う web_research が、SearXNG 検索と HTML ページの読取を独立した一時コンテキストで行い、出典リンク付きの回答を主セッションに返す。/research で手動実行でき、steps は 1～10、既定値は 6。"
+    },
+    {
       "name": "Second Brain Template",
       "genre": "rag",
       "url": "https://github.com/Nowhitestar/second-brain-template",
@@ -218235,6 +218691,24 @@
       "fetched_at": "2026-12-23T22:27:45.853781+00:00",
       "path": "entries/tts-audio/agczsz-vst3-tse-cpu.md",
       "summary": "作者によると、Stream TSE Burst / Channel はマイク入力から指定話者を抽出する Windows x64 CPU 向け VST3 の構成を提供する。Wet、Output、Bypass を操作できる。"
+    },
+    {
+      "name": "Voxtral 3.1 audio model family in Public Preview",
+      "genre": "tts-audio",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "3.1各モデルの日本語対応範囲、無料枠、カード要否、アカウント別の利用上限は確認できない。料金は地域別推論などで変わる場合がある。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/OLDPANN/status/2136328347890389165"
+      ],
+      "fetched_at": "2026-12-25T06:35:54.903481+00:00",
+      "path": "articles/2026-12-21-author-voxtral-3.1-audio-model-family-in-public-preview.md"
     },
     {
       "name": "WavJourney：LLMで構成するストーリー音声生成の研究デモページ",
@@ -226505,6 +226979,35 @@
       "summary": "READMEによると、人物の顔と声を設定した映像生成、画像・音声・音楽の制作、字幕や音声を含む編集と書き出しが可能。部分画像編集、動画の破損フレーム修復、MCP経由の操作も説明されている。効果は作者の説明に基づく。"
     },
     {
+      "name": "True Story Video",
+      "genre": "video-gen",
+      "url": "https://github.com/EH-bitcoin/true-story-video",
+      "repo": "EH-bitcoin/true-story-video",
+      "stars": 200,
+      "forks": 13,
+      "open_issues": 0,
+      "size_kb": 206251,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133525330707046693"
+      ],
+      "fetched_at": "2026-12-25T06:45:45.139304+00:00",
+      "path": "entries/video-gen/eh-bitcoin-true-story-video.md",
+      "summary": "一次資料を基にAIエージェントで短編ドキュメンタリーを制作するスキル。冒頭の問い、視聴者が確認できる細部、書き出した映像の検査方法を扱う。標準出力はMP4と編集用ZIP。MotionHarness Proの編集可能なプロジェクトも追加依頼できる。"
+    },
+    {
       "name": "LocAvatar",
       "genre": "video-gen",
       "url": "https://github.com/locraftapp/locavatar",
@@ -231816,6 +232319,25 @@
       ],
       "fetched_at": "2026-11-10T17:12:19Z",
       "path": "articles/2026-11-02-author-history-forcing-distilling-history-dependent-continuations-for-long-horizon-vide.md"
+    },
+    {
+      "name": "HyperFlow H3 Flash Faster Generation with 6GB of Vram",
+      "genre": "video-gen",
+      "url": "https://www.reddit.com/r/comfyui/comments/1y0antl/hyperflow_h3_flash_faster_generation_with_6gb_of/",
+      "published": "2026-11-19",
+      "author": "cgpixel23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "6GB環境のGPU型番、システムRAM、比較元の設定、動画の長さは投稿本文に明記されていない。約20分という報告の再現条件は不明。モデル重みにはMiniMax H3独自の利用条件があり、コードのGPL-3.0とは異なる。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123561013228511338"
+      ],
+      "fetched_at": "2026-12-25T06:47:02.524799+00:00",
+      "path": "articles/2026-11-19-cgpixel23-hyperflow-h3-flash-faster-generation-with-6gb-of-vram.md"
     },
     {
       "type": "article",
