@@ -1,5 +1,5 @@
 {
-  "count": 8239,
+  "count": 8256,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12183,6 +12183,37 @@
       "summary": "架空の27関節骨格の歩き・小走り・歩きと小走りの切り替えをBVHとして生成し、接地や膝角度などのCSVも出力します。READMEの例ではBlenderにBVHを読み込み、骨格の動きをプレビューできます。作者は医療用の歩行解析には使えないと明記しています。足裏の圧力、靴の変形、水平滑り、筋力などは計算対象外です。"
     },
     {
+      "name": "open-annie",
+      "genre": "3d-motion",
+      "url": "https://github.com/rehan-remade/open-annie",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "遅延・費用・衝突判定の数値は作者の報告。実機での再現性は未確認。GPT-Live-1の利用には対応するOpenAI APIキー、JevにはTypeSafeキーが必要。コードと素材のライセンスは異なる。Windows向けの起動手順はREADMEに記載がない。",
+      "repo": "rehan-remade/open-annie",
+      "stars": 132,
+      "forks": 29,
+      "open_issues": 0,
+      "size_kb": 68874,
+      "language": "Python",
+      "created": "2026-10-07",
+      "updated": "2026-10-07",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/TiagerBao/status/2133559214308217178"
+      ],
+      "fetched_at": "2026-12-25T02:52:37.111345+00:00",
+      "path": "entries/3d-motion/rehan-remade-open-annie.md",
+      "summary": "ブラウザ内の3Dキャラクターと音声で対話できる。GPT-Live-1がWebRTCで音声を担当し、Jevが会話の文字起こしから表情・ジェスチャー・身体動作を選択する。音声から口形を推定し、Jevの応答が失敗した場合はローカルのルールに切り替える。アバター、衣装、口パク方式をURLパラメーターで変更できる。"
+    },
+    {
       "name": "GenDoP",
       "genre": "3d-motion",
       "url": "https://github.com/3DTopia/GenDoP",
@@ -13516,6 +13547,35 @@
       "fetched_at": "2026-12-21T08:29:19.177820+00:00",
       "path": "entries/3d-motion/crisprintsstuff-oxybrush.md",
       "summary": "ブラシによる造形、ストロークの安定化、マスク、頂点ペイント、対称操作、細分化、ボクセル再メッシュ、リトポロジーを提供するとREADMEに記載。"
+    },
+    {
+      "name": "VolumeCraft",
+      "genre": "3d-motion",
+      "url": "https://github.com/achrefelouafi/building-configurator-threejs",
+      "repo": "achrefelouafi/building-configurator-threejs",
+      "stars": 62,
+      "forks": 13,
+      "open_issues": 0,
+      "size_kb": 48551,
+      "language": "TypeScript",
+      "created": "2026-11-21",
+      "updated": "2026-11-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133562873053847713"
+      ],
+      "fetched_at": "2026-12-25T02:52:11.718154+00:00",
+      "path": "entries/3d-motion/achrefelouafi-building-configurator-threejs.md",
+      "summary": "READMEによると、面を選択して矢印をドラッグし、押し出し・彫り込み・分割・インセット・セットバックを編集できる。右側のビューポートにはPBR建築表示が連動する。箱型、段状タワー、片持ち、中庭のプリセットがあり、高さ・階数・延べ床面積・露出面数の表示と50ステップの取り消し／やり直しを備える。WebGPUを使用し、W"
     },
     {
       "name": "gvrm",
@@ -29728,6 +29788,37 @@
       "fetched_at": "2026-12-22T21:30:52.114781+00:00",
       "path": "entries/agent-framework/kostja94-marketing-skills.md",
       "summary": "AIエージェント向けの再利用可能なマーケティング・SEOワークフローを提供する。READMEでは、SEO、リサーチ、コンテンツ、各種チャネル、有料広告、ローンチ、商業戦略、プラットフォームなどを対象としている。"
+    },
+    {
+      "name": "PaperDraw",
+      "genre": "agent-framework",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの作例では初稿4案に合計約870万入力トークン、約20万出力トークンを使用したと著者が報告している。一般的な消費量や費用は不明。論文・データは利用するモデルサービスに送信され得る。",
+      "repo": "xzx34/PaperDraw",
+      "stars": 1165,
+      "forks": 65,
+      "open_issues": 1,
+      "size_kb": 2744,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2133562396640002340"
+      ],
+      "fetched_at": "2026-12-25T02:54:25.753047+00:00",
+      "path": "entries/agent-framework/xzx34-paperdraw.md",
+      "summary": "論文のFigure 1、説明図、実験図、実験表、付録の図表を作成する。Figure 1は4つの描画担当が独立して設計し、著者が選択する。本文の残りの図表は計画後に各2案を作成する。READMEによれば、校正後にフォント埋め込み済みのベクターPDFを出力し、キャプションと再構築コマンドをLaTeXに組み込む。"
     },
     {
       "name": "Reformed Agent",
@@ -56693,6 +56784,25 @@
       "path": "articles/2026-10-21-jacob-cooper-railway-railway-api.md"
     },
     {
+      "name": "Ramp at $78B: The company of tomorrow",
+      "genre": "article",
+      "url": "https://x.com/i/article/2133191090479996929",
+      "published": "2026-12-16",
+      "author": "Eric Glyman",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Xの記事本文は直接取得できず、著者本人名義のRamp公式ブログ版で照合した。費用削減率、PR比率、15分の修正事例は著者の報告であり、独立した測定条件や再現手順は未確認。製品紹介と資金調達の記述を含む。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2133558850414612989"
+      ],
+      "fetched_at": "2026-12-25T02:58:33.417084+00:00",
+      "path": "articles/2026-12-16-eric-glyman-ramp-at-78b-the-company-of-tomorrow.md"
+    },
+    {
       "name": "Raster to Pixel | 画像をピクセルアートに変換！グリッド自動検出や減色＆輪郭補修にも対応した無料＆オープンソースツール！",
       "genre": "article",
       "url": "https://3dnchu.com/archives/raster-to-pixel/",
@@ -66677,6 +66787,24 @@
       ],
       "fetched_at": "2026-12-02T10:19:57.417242+00:00",
       "path": "articles/2026-11-10-author-85-3000.md"
+    },
+    {
+      "name": "阿里CEO吴泳铭：正使用自研芯片训练下一款新模型",
+      "genre": "article",
+      "url": "https://original.ifeng.com/c/8yBdSgGtWCH",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "V900の量産・大規模販売時期と最大50万カードのクラスタ規模はAlibaba側の計画・説明。実稼働規模や性能の独立検証は確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2123403195661840550"
+      ],
+      "fetched_at": "2026-12-25T02:53:56.153714+00:00",
+      "path": "articles/2026-11-19-author-ceo.md"
     },
     {
       "name": "難しいことはMuseに丸投げ！ 無料で始めるStable Diffusion入門",
@@ -80241,6 +80369,35 @@
       "summary": "作者のREADMEによると、文章・題目・大綱からPPTを生成したり、既存のPPTを参考画像に合わせて美化したり、会社の.pptx/.potxテンプレート上に出稿したりできるAgent Skill。出力は編集可能な.pptxで、テキスト、表、PowerPointネイティブのグラフとして組み立てると説明されている。美化では"
     },
     {
+      "name": "Codixel",
+      "genre": "coding-agent",
+      "url": "https://github.com/mankidev/codixel",
+      "repo": "mankidev/codixel",
+      "stars": 553,
+      "forks": 34,
+      "open_issues": 0,
+      "size_kb": 71238,
+      "language": "JavaScript",
+      "created": "2026-10-31",
+      "updated": "2026-11-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 71,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123378351846887799"
+      ],
+      "fetched_at": "2026-12-25T02:51:35.426436+00:00",
+      "path": "entries/coding-agent/mankidev-codixel.md",
+      "summary": "Claude Code向けのピクセルアート制作Skill。ゲーム用スプライト、キャラクター、アニメーション、火・煙・ビームなどのエフェクトの制作手順を収録する。色の境界だけにディザを使う方法、色相シフト、輪郭線とリムライトの扱いも説明している。"
+    },
+    {
       "name": "simcraft",
       "genre": "coding-agent",
       "url": "https://github.com/dotslashsimran/simcraft",
@@ -81647,6 +81804,37 @@
       "fetched_at": "2026-11-23T12:35:21.133793+00:00",
       "path": "entries/coding-agent/openai-sign-in-with-chatgpt-devkit.md",
       "summary": "@siwc/localでローカルNode.jsプロセス上のサインイン、認証情報保存、アカウントプロフィール、モデル検出、Responsesのストリーミングを利用できる。@siwc/reactはサインイン、接続状態、ChatGPTプラン利用状況を表示するReactコンポーネントを提供する。macOS向けサンプルアプリPa"
+    },
+    {
+      "name": "deepseek-stack",
+      "genre": "coding-agent",
+      "url": "https://github.com/aicodeking/deepseek-stack",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "高価なモデル相当の性能を得られるという主張は作者の説明であり、比較評価の根拠はREADMEにない。",
+      "repo": "aicodeking/deepseek-stack",
+      "stars": 388,
+      "forks": 54,
+      "open_issues": 0,
+      "size_kb": 39,
+      "language": "Python",
+      "created": "2026-10-28",
+      "updated": "2026-10-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123378351846887799"
+      ],
+      "fetched_at": "2026-12-25T02:51:31.346208+00:00",
+      "path": "entries/coding-agent/aicodeking-deepseek-stack.md",
+      "summary": "SKILL.mdを利用するコーディングエージェント向けのスキル集。計画と検証、失敗時の方針変更、レビュー、並列試行、UI設計、PR作成などの手順を提供する。"
     },
     {
       "name": "jillclimb",
@@ -83635,6 +83823,37 @@
       "fetched_at": "2026-12-21T23:00:46.037388+00:00",
       "path": "entries/coding-agent/dennisonbertram-free-pi-cli.md",
       "summary": "READMEによると、Freepiはターミナルで動くAIコーディングエージェントで、作業フォルダ内のファイルを読み書きし、コマンドを実行する。サインインしたCLI利用者にはDeepSeek V4.1 Flashの無料無制限利用（期間限定）を案内し、その他のモデルには日ごとの無料利用枠があるとしている。モデル一覧は変動す"
+    },
+    {
+      "name": "Codex SEO",
+      "genre": "coding-agent",
+      "url": "https://github.com/zhtyyx/codex-seo",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、Google APIキーがない場合、Core Web Vitalsは実験的な推定値、インデックス登録状態はページからの推測となる。スクロールやクリックで主要コンテンツを読み込むページでは結果にノイズが生じる可能性がある。全サイト監査は複数の役割を実行するため、単ページ監査よりトークン消費が多い。",
+      "repo": "zhtyyx/codex-seo",
+      "stars": 165,
+      "forks": 39,
+      "open_issues": 5,
+      "size_kb": 8364,
+      "language": "Python",
+      "created": "2026-10-27",
+      "updated": "2026-11-09",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 73,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123378351846887799"
+      ],
+      "fetched_at": "2026-12-25T02:51:59.342060+00:00",
+      "path": "entries/coding-agent/zhtyyx-codex-seo.md",
+      "summary": "Codex CLIからサイト全体や単一ページのSEO監査を実行する。技術SEO、コンテンツ品質、構造化データ、AI検索への対応、ローカル・EC SEOを分析し、優先順位付きの改善計画をMarkdownで出力する。"
     },
     {
       "name": "brepjs",
@@ -92000,6 +92219,24 @@
       "path": "articles/2026-12-13-author-gpt-6.3-astra-from-0-to-100-full-setup-guide-in-10-steps.md"
     },
     {
+      "name": "Gemini Task機能の仮想マシンとネットワーク設定",
+      "genre": "coding-agent",
+      "url": "https://x.com/tetumemo/status/2129765344877367496",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CPU・メモリ・ディスク容量とCLI起動は投稿者の実測報告。固定仕様や全利用者への提供は未確認。Antigravityとの利用枠の独立性は今回の公式資料では確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2133563218098585889"
+      ],
+      "fetched_at": "2026-12-25T02:53:47.269612+00:00",
+      "path": "articles/2026-12-07-author-gemini-task.md"
+    },
+    {
       "name": "Google Antigravity Ships Dynamic Workflows to Run Parallel AI Coding Agents",
       "genre": "coding-agent",
       "url": "https://alphasignal.ai/news/google-antigravity-ships-dynamic-workflows-to-run-parallel-ai-coding-agents",
@@ -94021,6 +94258,37 @@
       "fetched_at": "2026-12-21T01:44:00.567715+00:00",
       "path": "entries/eval/openai-mle-bench.md",
       "summary": "機械学習エンジニアリング課題でエージェントを評価するためのデータセット構築コードと評価ロジックを公開しています。READMEには複雑度別のリーダーボードと追加投稿の結果が掲載されています。"
+    },
+    {
+      "name": "P-Accept",
+      "genre": "eval",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はPaperDrawによる論文図の生成を紹介するが、対象READMEはP-Acceptによる採択推定と査読を主要機能として説明する。 元投稿はPaperDrawの図生成を紹介しているが、対象READMEはP-Acceptの論文評価を説明する。4並列の図生成やLaTeXへの自動挿入は確認できない。未公開論文は設定次第でクラウドに送信され、有料API枠を消費する。",
+      "repo": "mikutyan4/P-Accept",
+      "stars": 1696,
+      "forks": 100,
+      "open_issues": 13,
+      "size_kb": 39797,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2133562396640002340"
+      ],
+      "fetched_at": "2026-12-25T02:54:29.346959+00:00",
+      "path": "entries/eval/mikutyan4-p-accept.md",
+      "summary": "論文を同会議の採択論文と比較し、採択確率の推定と修正優先点を出力する。PDF・Markdown・JSONの査読結果を生成する。図表検査では文字サイズ、コントラスト、画像解像度、色覚への配慮、Type 3フォントを報告する。"
     },
     {
       "name": "TLA-ts",
@@ -106455,6 +106723,37 @@
       "fetched_at": "2026-12-23T04:30:38.636076+00:00",
       "path": "entries/image-gen/tachibanayoshino-animegan.md",
       "summary": "READMEでは、写真をアニメ風に変換する推論、動画変換、モデル学習を案内している。写真・動画変換の効果や掲載作例は作者による説明・提示であり、独立した実測ではない。"
+    },
+    {
+      "name": "GPT Image Playground",
+      "genre": "image-gen",
+      "url": "https://github.com/CookSleep/gpt_image_playground",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとWindows配布インストーラーはコード署名なし。画像形式などの一部機能はモデルの対応能力に依存する。APIの料金・利用条件は添付READMEでは確定できない。",
+      "repo": "CookSleep/gpt_image_playground",
+      "stars": 4285,
+      "forks": 1037,
+      "open_issues": 3,
+      "size_kb": 53438,
+      "language": "TypeScript",
+      "created": "2026-04-23",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123408455671423148"
+      ],
+      "fetched_at": "2026-12-25T02:58:00.295212+00:00",
+      "path": "entries/image-gen/cooksleep-gpt_image_playground.md",
+      "summary": "GPT Image、Gemini、Grok、Seedreamなどを設定して画像を生成・編集できるとREADMEは説明している。複数の参照画像、局所マスク、画板での注釈を利用できる。Agentは生成結果を参照した多輪編集と会話分岐の切り替えに対応する。複数プロンプトのキュー実行・並列実行、進捗表示、失敗時の再試行、履歴の"
     },
     {
       "name": "sprite-gen",
@@ -132499,6 +132798,37 @@
       "summary": "GGUFモデルをGPU上で動かすRust製の推論エンジン兼APIサーバー。独自のVulkan computeカーネルを使い、任意のHIPバックエンドとx86-64 CPUフォールバックも提供するとREADMEに記載されています。OpenAI互換のchat、completions、embeddings、audio API"
     },
     {
+      "name": "warpgrid",
+      "genre": "model-serving",
+      "url": "https://github.com/cglab-public/warpgrid",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。性能値はREADMEの作者報告であり、独立した再現性は未確認。ライセンスは取得情報から確定できない。具体的なビルド手順とOSバージョン要件は提供されたREADME範囲では確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "cglab-public/warpgrid",
+      "stars": 125,
+      "forks": 22,
+      "open_issues": 22,
+      "size_kb": 16357,
+      "language": "C++",
+      "created": "2026-11-24",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136228934588994000"
+      ],
+      "fetched_at": "2026-12-25T02:50:07.023054+00:00",
+      "path": "entries/model-serving/cglab-public-warpgrid.md",
+      "summary": "READMEによると、CUDA、ROCm/HIP、Apple Metal 4の各バックエンドを持つLLM推論エンジン。EXL3の1.5～8.0 bpw対応、DFlash2、MoE、HTTP/SSE、SSDキャッシュを説明している。対応モデルとGPUの組み合わせは版ごとに異なる。"
+    },
+    {
       "name": "TokenWing",
       "genre": "model-serving",
       "url": "https://github.com/runmyai/tokenwing",
@@ -139324,6 +139654,28 @@
       "fetched_at": "2026-12-22T14:02:33Z",
       "path": "models/model-serving/v3sr-nemochonk-nano-95b-a7b-chonk-gguf.md",
       "summary": "NemoChonk 95BのGGUF重みをローカル推論に利用できる。作者のchonk.cppは頻繁に使うMoEのexpertをVRAMに置き、残りをシステムRAMに保持する。画像入力には別途対応するmmprojが必要とREADMEは説明している。"
+    },
+    {
+      "name": "NemoChonk-Nano-95B-Warp-EXL3-2.52bpw",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/cglab-org/NemoChonk-Nano-95B-Warp-EXL3-2.52bpw",
+      "model": "cglab-org/NemoChonk-Nano-95B-Warp-EXL3-2.52bpw",
+      "license": "other",
+      "downloads": 96,
+      "likes": 0,
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136228934588994000"
+      ],
+      "fetched_at": "2026-12-25T02:49:38Z",
+      "path": "models/model-serving/cglab-org-nemochonk-nano-95b-warp-exl3-2.52bpw.md",
+      "summary": "NemoChonk-Nano-95Bのテキスト生成用EXL3量子化版。モデルカードによると、512のルーティング対象エキスパートを保持し、約2.52 bpw、31.0 GiBに圧縮。コード生成、推論、ツール呼び出しを重視した較正を実施。提供者の評価では元のMXFP4版に対し、TEB Hardmodeは91→92、IFE"
     },
     {
       "name": "Nex-N2.6",
@@ -170656,6 +171008,37 @@
       "fetched_at": "2026-12-21T23:50:00.945665+00:00",
       "path": "entries/other/allskyteam-allsky.md",
       "summary": "公式READMEによると、カメラ画像の撮影、タイムラプス、ミニタイムラプス、ケオグラム、ケオラプス、スタートレイルの生成に対応する。Web UIで撮影画像や生成物の確認、撮影・画像処理設定の操作、サービス管理ができる。画像をリモートのWebサイトまたはサーバーへ自動アップロードする機能も記載されている。モジュールとして"
+    },
+    {
+      "name": "Prusa-Firmware-Buddy",
+      "genre": "other",
+      "url": "https://github.com/prusa3d/Prusa-Firmware-Buddy",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ファームウェアのソースはGPLv3、グラフィックとデザインはCC BY-NC-SA 4.0。フォントは別ライセンス。カスタムファームウェアの実機への導入には基板のappendixを破断する必要があるとREADMEに記載されている。 GitHub APIでライセンスを確認できていません。",
+      "repo": "prusa3d/Prusa-Firmware-Buddy",
+      "stars": 1661,
+      "forks": 440,
+      "open_issues": 465,
+      "size_kb": 214254,
+      "language": "C",
+      "created": "2019-12-19",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2133551360465616905"
+      ],
+      "fetched_at": "2026-12-25T03:03:14.284086+00:00",
+      "path": "entries/other/prusa3d-prusa-firmware-buddy.md",
+      "summary": "Original Prusa MINI/MINI+、MK3.5、MK3.9、MK4、XL、CORE One向けのファームウェアソースとリリースを収録。プリンターとビルド構成を選び、CMakeを利用してファームウェアをビルドできる。"
     },
     {
       "name": "Window Sweaters",
@@ -208607,6 +208990,37 @@
       "summary": "英語テキストを音素列に変換する、tiny-voca音声合成モデルのフロントエンド。数値・日付・金額・単位・略語・チャット語の読み上げ、文脈に応じた同形異音語の処理、辞書にない単語の推定、単語ごとの発音上書きに対応するとREADMEに記載。作者の説明では約4,400文/秒。"
     },
     {
+      "name": "霞笛 Kasumibue",
+      "genre": "tts-audio",
+      "url": "https://github.com/yuzokoshiro/Kasumibue-Releases",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベータ版はDAWのクラッシュや未保存データの消失の可能性がある。重要なプロジェクトは事前にバックアップすること。無料公開は投稿者の説明。READMEには利用許諾や商用利用条件の明記がない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "yuzokoshiro/Kasumibue-Releases",
+      "stars": 24,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 4,
+      "language": "unknown",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/yuzokoshiro/status/2133562312619598304"
+      ],
+      "fetched_at": "2026-12-25T02:54:34.778648+00:00",
+      "path": "entries/tts-audio/yuzokoshiro-kasumibue-releases.md",
+      "summary": "笙・篳篥・龍笛の音を物理モデルで合成するVST3音源。作者の説明ではMIDI鍵盤で演奏でき、JAMのFreeで三管の即興演奏を開始、Offで停止できる。"
+    },
+    {
       "name": "MaAI-Synth",
       "genre": "tts-audio",
       "url": "https://github.com/MaAI-Kyoto/MaAI-Synth",
@@ -215775,6 +216189,37 @@
       "fetched_at": "2026-12-05T23:20:40.493083+00:00",
       "path": "entries/video-gen/vincentsch-explainroo.md",
       "summary": "公式READMEによると、explainrooはAIエージェント向けの解説動画ツール。エージェントがscript.mdにナレーション原稿、scenes.jsに描画内容を書くと、音声・タイミング・描画を組み合わせたMP4を生成する。READMEは、字幕ファイル、YouTubeチャプター、カバー画像の出力、レイアウトや音声"
+    },
+    {
+      "name": "Pallaidium",
+      "genre": "video-gen",
+      "url": "https://github.com/tin2tin/Pallaidium",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Linuxは限定的なサポートと明記されている。VRAM要件はREADMEに6–16 GBと記載されているが、モデル別の必要量は提示部分では不明。",
+      "repo": "tin2tin/Pallaidium",
+      "stars": 1578,
+      "forks": 163,
+      "open_issues": 7,
+      "size_kb": 41616,
+      "language": "Python",
+      "created": "2023-03-20",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 14,
+      "commits_90d": 26,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123416000611643864"
+      ],
+      "fetched_at": "2026-12-25T03:03:04.168197+00:00",
+      "path": "entries/video-gen/tin2tin-pallaidium.md",
+      "summary": "READMEでは、テキスト・画像・動画を入力とした画像、動画、テキスト、音声の生成を対応表で示している。テキストからの音声合成・音楽生成、ControlNet、OpenPose、Canny、LoRA、バッチ処理、非同期レンダーキューも掲載されている。生成物は指定ディレクトリに保存され、VSEの新しいチャンネルに追加され"
     },
     {
       "repo": "showheyohtaki/motion-prompt",
@@ -223488,6 +223933,28 @@
       "fetched_at": "2026-12-23T08:35:06Z",
       "path": "models/video-gen/apple-fastframes-s.md",
       "summary": "テキストから832×480、81フレーム、16 fpsの動画を生成する。Appleは自己回帰型の2ステップ拡散モデルと説明している。[公式モデルカード](https://huggingface.co/apple/FastFrames-S)"
+    },
+    {
+      "name": "FastFrames-S-MLX",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/pratikgx/FastFrames-S-MLX",
+      "model": "pratikgx/FastFrames-S-MLX",
+      "license": "mit",
+      "downloads": 0,
+      "likes": 4,
+      "created": "2026-11-18",
+      "updated": "2026-11-18",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123400902237405276"
+      ],
+      "fetched_at": "2026-12-25T03:03:24Z",
+      "path": "models/video-gen/pratikgx-fastframes-s-mlx.md",
+      "summary": "AppleのFastFrames-S（1.3B）のテキスト動画生成推論をApple Silicon上で実行する非公式MLX移植。READMEでは標準出力を832×480、81フレーム、16 fps（約5秒）と説明している。重みは実行時に取得し、メモリ上でMLX用に変換する。FastFrames-L、LingBotのカメ"
     },
     {
       "name": "FastFrames: Video Generation at Interactive Latency",
