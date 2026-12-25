@@ -1,5 +1,5 @@
 {
-  "count": 8917,
+  "count": 8918,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -57165,6 +57165,24 @@
       ],
       "fetched_at": "2026-12-21T09:13:05.391331+00:00",
       "path": "articles/2026-12-21-author-meta-ai-muse.md"
+    },
+    {
+      "name": "MetaのAIエージェントMuse専用メールアドレスの作成と利用",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/20/2000003372/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事公開時点では無料ユーザーを含む全ユーザーに提供と報じられているが、地域ごとの提供状況や現在の利用条件は変わる可能性がある。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123695572637057407"
+      ],
+      "fetched_at": "2026-12-25T15:37:26.141723+00:00",
+      "path": "articles/2026-11-20-author-meta-ai-muse.md"
     },
     {
       "name": "MetaのAIエージェント向けフロンティアモデル「Muse Wonder」発表と公称ベンチマーク",

@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 8917 件 — リポジトリ 5860, リンク集 223, モデル 598, 記事 2217, プロンプト 19 / ⚑ 要確認 7546 件
+収録 8918 件 — リポジトリ 5860, リンク集 223, モデル 598, 記事 2218, プロンプト 19 / ⚑ 要確認 7547 件
 
 ## リポジトリ（5860）
 
@@ -7764,9 +7764,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（2217）
+## 記事（2218）
 
-### 記事（1819）
+### 記事（1820）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
@@ -8706,6 +8706,7 @@
 - **[Meta’s Muse can now make your phone calls, but it won’t do it for free](articles/2026-11-13-sudhanshu-kumar-mangalam-meta-s-muse-can-now-make-your-phone-calls-but-it-won-t-do-it-for-free.md)** ⚑  Sudhanshu Kumar Mangalam
 - **[Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos](articles/2026-11-15-author-meta-s-muse-how-we-launched-the-most-successful-consumer-product-this-year-mona.md)** ⚑
 - **[Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性](articles/2026-12-21-author-meta-ai-muse.md)** ⚑
+- **[MetaのAIエージェントMuse専用メールアドレスの作成と利用](articles/2026-11-20-author-meta-ai-muse.md)** ⚑
 - **[MetaのAIエージェント向けフロンティアモデル「Muse Wonder」発表と公称ベンチマーク](articles/2026-10-13-author-meta-ai-muse-wonder.md)** ⚑
 - **[Meta製AIスマートグラスの販売・個人情報処理に関する仮処分判決](articles/2026-12-24-author-meta-ai.md)**
 - **[MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction](articles/2026-11-05-author-metrictrail-revisiting-the-power-of-metric-depth-and-local-optimization-for-long.md)** ⚑
@@ -11877,6 +11878,7 @@
 - [Meta’s Muse can now make your phone calls, but it won’t do it for free](articles/2026-11-13-sudhanshu-kumar-mangalam-meta-s-muse-can-now-make-your-phone-calls-but-it-won-t-do-it-for-free.md) — unverified / 料金・利用条件は記事掲載時点の報道。現行版で人間の委託者が電話を担当するか、利用者への開示方法は記事では不明。
 - [Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos](articles/2026-11-15-author-meta-s-muse-how-we-launched-the-most-successful-consumer-product-this-year-mona.md) — unverified / 記事ページは有料購読者向けで、takeaways本文は今回確認できた公開範囲に含まれていない。公開ページが紹介する「fastest-growing AI consumer product」等は記事側の説明であり、独立検証された実績としては扱わない。
 - [Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性](articles/2026-12-21-author-meta-ai-muse.md) — unverified / 共有停止後の既存情報の利用継続については、指定記事本文を直接取得できず、提供元の発表でも条件を確認できなかった。
+- [MetaのAIエージェントMuse専用メールアドレスの作成と利用](articles/2026-11-20-author-meta-ai-muse.md) — unverified / 記事公開時点では無料ユーザーを含む全ユーザーに提供と報じられているが、地域ごとの提供状況や現在の利用条件は変わる可能性がある。
 - [MetaのAIエージェント向けフロンティアモデル「Muse Wonder」発表と公称ベンチマーク](articles/2026-10-13-author-meta-ai-muse-wonder.md) — unverified / ベンチマーク値はMetaが掲載した比較結果であり、独立した再現評価ではない。
 - [MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction](articles/2026-11-05-author-metrictrail-revisiting-the-power-of-metric-depth-and-local-optimization-for-long.md) — unverified / 評価結果は著者らが論文で報告したもので、独立した再現確認ではない。
 - [Micro1 Is Buying OpenHands for $100 Million. The Real Prize Isn’t the Platform](articles/2026-12-21-author-micro1-is-buying-openhands-for-100-million.-the-real-prize-isn-t-the-platform.md) — unverified / Incの見出しと本文は「$100 million」と記載する一方、micro1の公式発表は保持報酬を含め「more than $100 million」と説明している。金額は公式発表の表現に従って読むこと。契約は買収合意の発表であり、完了済みとは確認できない。
