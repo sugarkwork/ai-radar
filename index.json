@@ -1,5 +1,5 @@
 {
-  "count": 8632,
+  "count": 8648,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16119,6 +16119,37 @@
       "fetched_at": "2026-12-22T14:21:33.041099+00:00",
       "path": "entries/3d-motion/mohammadfarooqi140-ux-veltris-studio.md",
       "summary": "READMEによると、名前付きオブジェクト、マテリアル、メッシュ、アニメーショントラックの確認・変更、シーンの検証・保存・再読込・書き出しが可能。手続き的な形状をその場で再構築する機能も説明されている。"
+    },
+    {
+      "name": "local-3d-character-pipeline",
+      "genre": "3d-motion",
+      "url": "https://github.com/donk569/local-3d-character-pipeline",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実行には複数の外部コンポーネントとモデルが必要。コードはMITだが、FLUX.1 [dev] はREADME上で非商用限定、混元3Dには別の重み利用条件がある。商用利用条件は使用する重みごとに確認が必要。",
+      "repo": "donk569/local-3d-character-pipeline",
+      "stars": 19,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 3204,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133389217396892148"
+      ],
+      "fetched_at": "2026-12-25T07:36:26.550001+00:00",
+      "path": "entries/3d-motion/donk569-local-3d-character-pipeline.md",
+      "summary": "ComfyUIのFluxで画像を生成し、Hunyuan3Dでメッシュ化、Blenderで人型のリギングと歩行アニメーションを処理する。最終段階で材質整理、減面、GLB出力を行う。四足・黏連体型と判定された場合はリグとアニメーションを省略する。頂点色は既定で無効。正面投影による色移りやポーズ変更時のずれがあるため、作者は"
     },
     {
       "name": "qm-video-baimo — Local 3D Sculptural White-Clay Video Pipeline",
@@ -46938,6 +46969,22 @@
       "path": "articles/2026-09-14-author-dena-ai-link-ai.md"
     },
     {
+      "name": "DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化",
+      "genre": "article",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165629.html",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/pc_watch/status/2133420444938330367"
+      ],
+      "fetched_at": "2026-12-25T07:44:57.099543+00:00",
+      "path": "articles/2026-12-17-author-dena-tts-irodori-tts-7.4.md"
+    },
+    {
       "name": "Decoding Looped Transformers Better for (Almost) Free",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.02185",
@@ -59199,6 +59246,24 @@
       ],
       "fetched_at": "2026-12-22T10:37:15.478099+00:00",
       "path": "articles/2024-06-16-author-quest-query-aware-sparsity-for-efficient-long-context-llm-inference.md"
+    },
+    {
+      "name": "Qwen 4 27B Before Release: What the Code Already Shows",
+      "genre": "article",
+      "url": "https://lowvramlab.com/notes/qwen-4-27b-before-release",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サイトの About は掲載記事を例示用とし、完了した研究ではないと明記している。記事はQwen 4 27Bを実行しておらず、正式なモデル構成・公開予定・ライセンスは未確認。PR原本とアーカイブは今回取得できなかった。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133427485098267019"
+      ],
+      "fetched_at": "2026-12-25T07:47:57.285853+00:00",
+      "path": "articles/2026-12-15-author-qwen-4-27b-before-release-what-the-code-already-shows.md"
     },
     {
       "name": "Qwen 4 Is Looped! — Qwen4-35B-A3Bのrecurrent-depth手法と利用手順",
@@ -95608,6 +95673,30 @@
       "path": "articles/2026-12-22-author-cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad.md"
     },
     {
+      "name": "DeepSeek V4.1 Flash Coding GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/nace-ai/DeepSeek-V4.1-Flash-Coding-GGUF",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者は48 GB Macでの実行を報告しているが、主重みとEngram表の合計は182.4 GB。必要RAM、ディスク配置、速度の条件はカードでは明確でない。カード本文の763BとHF表示の291Bの関係も明示されていない。評価結果は配布者の報告。",
+      "model": "nace-ai/DeepSeek-V4.1-Flash-Coding-GGUF",
+      "downloads": 38292,
+      "likes": 29,
+      "created": "2026-11-18",
+      "updated": "2026-11-20",
+      "license": "mit",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123568057079463952"
+      ],
+      "fetched_at": "2026-12-25T07:37:00Z",
+      "path": "models/coding-agent/nace-ai-deepseek-v4.1-flash-coding-gguf.md",
+      "summary": "コード生成やリポジトリ修正などのエージェント作業を想定したGGUF量子化モデル。配布者はコードに使われるエキスパートの選別と層ごとの混合精度を採用したと説明している。"
+    },
+    {
       "name": "Flint",
       "genre": "coding-agent",
       "url": "https://huggingface.co/RecursiveSI/flint",
@@ -99395,6 +99484,37 @@
       "fetched_at": "2026-12-21T19:01:54.671765+00:00",
       "path": "entries/eval/einsia-frontiercutbench.md",
       "summary": "READMEによると、動画編集・生成を行う自律エージェントを、実写素材を使う225タスク・9カテゴリ・3段階の決定性で評価するベンチマーク。評価用コード一式、コンテナのベース仕様、タスクメタデータ索引、順位表、文書を含む。タスクパッケージと素材はHugging Faceで配布される。"
+    },
+    {
+      "name": "mirobody-gen",
+      "genre": "eval",
+      "url": "https://github.com/thetahealth/mirobody-gen",
+      "repo": "thetahealth/mirobody-gen",
+      "stars": 14,
+      "forks": 3,
+      "open_issues": 1,
+      "size_kb": 2376,
+      "language": "Python",
+      "created": "2026-08-14",
+      "updated": "2026-12-08",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 12,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cgnot996/status/2123572429478146347"
+      ],
+      "fetched_at": "2026-12-25T07:48:35.038549+00:00",
+      "path": "entries/eval/thetahealth-mirobody-gen.md",
+      "summary": "架空の人物について、検査報告書、ウェアラブル記録、スマートフォンの健康データ、遺伝子データなどを生成する。同一人物の複数年の記録を各形式で対応付け、文書に印字された値と指標の意味を正解情報として保持する。PDF・XLSX・CSV、画像化した文書、Apple HealthやGarminなどの形式を扱う。"
     },
     {
       "name": "DSH QA",
@@ -104748,6 +104868,37 @@
       "summary": "READMEでは、基金コードから単位純価値・推定純価値・盤中の推定騰落率を表示し、基金上位10銘柄の盤中値動きを追跡すると説明している。持ち分・取得原価、売買記録、定投計画の管理、自選・グループ分け、並べ替え、JSONのインポート／エクスポート、更新間隔設定（5〜300秒）にも対応すると記載。Supabase連携を構成"
     },
     {
+      "name": "郑希观点库 Skill",
+      "genre": "finance-quant",
+      "url": "https://github.com/lyra81604/zhengxi-views",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのデータ網羅性、引用の正確性、スコアの妥当性、各AI環境での動作は独立検証していない。MITバッジがあるが、取得済みGitHubメタデータのライセンスはunknownで、適用条件は未確認。基金の評価は投資助言や将来の収益予測を保証しない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "lyra81604/zhengxi-views",
+      "stars": 1797,
+      "forks": 197,
+      "open_issues": 0,
+      "size_kb": 5081,
+      "language": "Python",
+      "created": "2026-06-20",
+      "updated": "2026-10-12",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133392487729320296"
+      ],
+      "fetched_at": "2026-12-25T07:35:41.598940+00:00",
+      "path": "entries/finance-quant/lyra81604-zhengxi-views.md",
+      "summary": "READMEによると、基金管理者の公開発言を原文の出典付きで検索し、見解の変化や投資方法を整理できる。基金の保有銘柄・実績と発言の比較、方法論に基づく推論、六次元のスコアカードも説明されている。推論は本人の発言と区別する。スコアは本人の投資傾向との類似度を表すという。"
+    },
+    {
       "name": "TradingView Screener API (tvscreener)",
       "genre": "finance-quant",
       "url": "https://github.com/deepentropy/tvscreener",
@@ -108289,6 +108440,24 @@
       "fetched_at": "2026-12-19T18:14:13.117265+00:00",
       "path": "entries/finance-quant/dylanmccavitt-agentic-trader.md",
       "summary": "READMEによると、ヘッドレスのClaude CodeセッションからRobinhood MCPを使って注文を確認・発注し、注文前に決定論的なPreToolUseフックで制御する構成。株式とオプションに別々のゲートがあり、ドライラン設定、銘柄・口座の許可リスト、注文上限、日次注文数制限、市場時間、ドローダウン停止などを"
+    },
+    {
+      "name": "+60%、+55%、+54%涨幅：这些被AI选中的低估股票有望跑赢美联储加息",
+      "genre": "finance-quant",
+      "url": "https://cn.investing.com/news/stock-market-news/article-3676632",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載された上昇余地は公正価値に基づく推計。累積リターンは提供者の自己報告で、手数料、配当、売買執行条件、独立検証の詳細は記事から確認できない。全銘柄一覧は有料会員向けと記載され、料金は地域等で変動する。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ahmed21_aw0073/status/2123597836931813653"
+      ],
+      "fetched_at": "2026-12-25T07:44:07.884515+00:00",
+      "path": "articles/2026-11-20-author-60-55-54-ai.md"
     },
     {
       "name": "11月18日 ドル円・ユーロドル・ゴールドの今日の見通し",
@@ -114113,6 +114282,37 @@
       "summary": "作者によると、キャラクター画像から透明レイヤーを作成・整列し、分層PSDを生成する。READMEではCubism 5の.moc3出力にPSD2Liveを利用する構成を紹介している。付属デモにはMediaPipeによる顔追跡、マイク連動の口形、OBS向け背景切替、WebGL2によるマスコット表示が記載されている。"
     },
     {
+      "name": "Banana Canvas",
+      "genre": "image-gen",
+      "url": "https://github.com/x007xyz/banana-canvas",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能と効果は作者の説明に基づく。Nano Banana 3のAPI対応、透明出力、マスク外の画素保持の保証、API料金・利用上限は未確認。ライセンスはREADMEに記載がなく、利用・再配布条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "x007xyz/banana-canvas",
+      "stars": 9,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 9294,
+      "language": "TypeScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133381669033844963"
+      ],
+      "fetched_at": "2026-12-25T07:46:29.414122+00:00",
+      "path": "entries/image-gen/x007xyz-banana-canvas.md",
+      "summary": "作者によると、無限キャンバス上で画像生成、透明素材生成、複数箇所への描画注釈による編集、ブラシや投げ縄を使った局所再描画ができる。画像のレイヤー分解、深度・法線マップを利用したぼかしと再照明、透明GIFの作成、SVG編集も紹介されている。"
+    },
+    {
       "name": "ComfyUI-BEN3",
       "genre": "image-gen",
       "url": "https://github.com/yebisu0529-ship-it/ComfyUI-BEN3",
@@ -115226,6 +115426,30 @@
       "path": "articles/2026-12-08-katie-nguyen-developer-s-guide-to-nano-banana-3.md"
     },
     {
+      "name": "Dreamlet 1.0",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/butterfly-ai-labs/Dreamlet-1.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成品質の比較は作者の評価。モデルカードによると、人体、細かな顔、細部、文字描画はシードによって不安定。学習用の第三者データと外部モデルにはそれぞれの利用条件が適用される。",
+      "model": "butterfly-ai-labs/Dreamlet-1.0",
+      "downloads": 0,
+      "likes": 4,
+      "created": "2026-12-11",
+      "updated": "2026-12-16",
+      "license": "apache-2.0",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133383192291750312"
+      ],
+      "fetched_at": "2026-12-25T07:43:12Z",
+      "path": "models/image-gen/butterfly-ai-labs-dreamlet-1.0.md",
+      "summary": "ButterFly AI Labsによる実験的な約150Mパラメータのテキスト画像生成モデル。DiT-B/2とFlow Matchingを採用し、Flan-T5-baseでテキストを条件付け、SD 1.5のVAEで画像を復号する。配布コードには256×256・512×512の生成設定とGradio UIがある。"
+    },
+    {
       "name": "FLUX.2 Klein 4B 2×2 Sprite Sheet LoRA",
       "genre": "image-gen",
       "url": "https://huggingface.co/fal/flux-2-klein-4b-spritesheet-lora",
@@ -115414,6 +115638,24 @@
       "fetched_at": "2026-12-15T07:57:14.901600+00:00",
       "path": "models/image-gen/jujohotaru-breedseriesforanima.md",
       "summary": "Animaベースのチェックポイントで、二次元イラスト生成向け。Basic、Soft、Animeの3種類が公開されています。作者は、複数の自作LoRAをマージして画質・色味・陰影・目の形などを調整したと説明しています。画風が強く固定され、プロンプトで画風を変える効果は限定的との注意もあります。"
+    },
+    {
+      "name": "Hy Image3.5 正式版发布",
+      "genre": "image-gen",
+      "url": "https://hy.tencent.com/research/hy-image35",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "正式版APIは単輪編集。複数ターンの履歴入力はpreview版の仕様で、画質が劣化しないという投稿の保証は確認できない。深度図・法線図は記事中の素材分解用途であり、専用の出力パラメータはAPI文書で確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/TencentAI_News/status/2133389217845616959"
+      ],
+      "fetched_at": "2026-12-25T07:49:08.902342+00:00",
+      "path": "articles/2026-12-17-author-hy-image3.5.md"
     },
     {
       "name": "Ideogram 4.6 Dev",
@@ -128066,6 +128308,37 @@
       "fetched_at": "2026-12-18T14:08:44.455283+00:00",
       "path": "entries/mcp-server/chongdashu-unreal-mcp.md",
       "summary": "READMEによると、Unreal EngineをAIアシスタントからMCP経由で操作し、アクターの作成・削除・変形・検索、Blueprintやノードグラフの作成・編集、ビューポート操作を行うためのツールを提供する。作者は自然言語コマンドでこれらの操作ができると説明している。"
+    },
+    {
+      "name": "Mirobody",
+      "genre": "mcp-server",
+      "url": "https://github.com/thetahealth/mirobody",
+      "repo": "thetahealth/mirobody",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある生成時間・件数とuvxでの実行結果は添付READMEでは確認できない。クラウドモデルを使う構成では文書をクラウドモデルが読み取る。",
+      "stars": 2025,
+      "forks": 311,
+      "open_issues": 15,
+      "size_kb": 116268,
+      "language": "Python",
+      "created": "2025-11-29",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cgnot996/status/2123572429478146347"
+      ],
+      "fetched_at": "2026-12-25T07:48:41.370465+00:00",
+      "path": "entries/mcp-server/thetahealth-mirobody.md",
+      "summary": "検査報告のPDF・写真・表計算ファイルを履歴にまとめ、各数値から元のページを参照できる。名称と単位を共通化し、推移を表示する。Apple HealthのエクスポートやGarmin、Oura、Whoopとの連携、家族の記録の共有権限管理、MCP経由でのClaude Code・Codex・Cursor接続もREADMEに記"
     },
     {
       "name": "MCP Unity Editor",
@@ -140883,6 +141156,37 @@
       "fetched_at": "2026-12-25T05:15:02.610855+00:00",
       "path": "entries/model-serving/bakiatmaca-fpga-llm-inference-arty.md",
       "summary": "Digilent Arty A7-100T上でMicroBlaze V（RV32IMF）と専用アクセラレータを使い、stories15MとSmolLM2-135M-Instructを推論する。READMEによると40ステップ測定でそれぞれ約53 token/s、約5.2 token/s。SmolLM2はChatMLによ"
+    },
+    {
+      "name": "HOT ROD Development Preview",
+      "genre": "model-serving",
+      "url": "https://github.com/ronnyplayplace-bot/overlkd-hot-rod",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは取得済みメタデータでは不明。コード・モデルの利用条件は別途確認が必要。Windowsは非対応。性能値は作者の報告で、長文やサンプリング時の性能には未評価の部分がある。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ronnyplayplace-bot/overlkd-hot-rod",
+      "stars": 7,
+      "forks": 2,
+      "open_issues": 2,
+      "size_kb": 3680,
+      "language": "C++",
+      "created": "2026-12-09",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 23,
+      "commits_90d": 23,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2133376511034155061"
+      ],
+      "fetched_at": "2026-12-25T07:49:13.544195+00:00",
+      "path": "entries/model-serving/ronnyplayplace-bot-overlkd-hot-rod.md",
+      "summary": "AMD BC-250上でVulkanを使いHOTROD-CODER v2 Largeをローカル実行する構成。Piクライアントはソース行の引用とスクリーンショット処理に対応するとREADMEに記載されている。ベンチマーク集計と投機的デコードの検証用ツールも公開されている。"
     },
     {
       "name": "gem16",
@@ -203216,6 +203520,30 @@
       "summary": "Tencent/Hy4-flashを基にしたGGUFモデル。配布者は複数の量子化形式と、llama.cppなどでの利用手順を掲載している。"
     },
     {
+      "name": "Hy4-flash-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/nace-ai/Hy4-flash-GGUF",
+      "model": "nace-ai/Hy4-flash-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "LICENSE本文は取得できず、商用利用条件の詳細は未確認。モデルカードは大規模Model-as-a-Service事業者に関する第10条を案内している。",
+      "downloads": 5651,
+      "likes": 10,
+      "created": "2026-11-18",
+      "updated": "2026-11-23",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123568057079463952"
+      ],
+      "fetched_at": "2026-12-25T07:36:43Z",
+      "path": "models/other/nace-ai-hy4-flash-gguf.md",
+      "summary": "Tencent Hy4-flashのGGUF量子化版。テキスト生成に利用する。配布元は量子化方式ごとのサイズと評価結果を掲載している。IQ3_XXSのLiveCodeBenchは配布元の報告で39/100。"
+    },
+    {
       "name": "Hy4-preview-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/AngelSlim/Hy4-preview-GGUF",
@@ -218604,6 +218932,24 @@
       "path": "articles/2026-12-17-author-duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-speech-mode.md"
     },
     {
+      "name": "Fish Audio Automatic Turn Detection Technical Report",
+      "genre": "tts-audio",
+      "url": "https://arxiv.org/abs/2612.21921",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は著者の内部評価と専用サービングエンジンによる報告。一般環境での再現性は未確認。320 msは入力チャンク長であり、7.5 msおよび53.3 msは応答全体の遅延を示さない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133427730372850076"
+      ],
+      "fetched_at": "2026-12-25T07:46:44.798526+00:00",
+      "path": "articles/2026-12-14-author-fish-audio-automatic-turn-detection-technical-report.md"
+    },
+    {
       "name": "Fish Audio Drama 3 MLX 4-bit",
       "genre": "tts-audio",
       "url": "https://huggingface.co/mlx-community/fish-audio-drama-3-4bit",
@@ -218626,6 +218972,28 @@
       "fetched_at": "2026-12-22T14:03:41Z",
       "path": "models/tts-audio/mlx-community-fish-audio-drama-3-4bit.md",
       "summary": "配布者によれば、参照音声を使った音声合成、複数話者、ストリーミング生成に対応する。"
+    },
+    {
+      "name": "Fish Audio Realtime1-Mini-ATD",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/fishaudio/realtime1-mini-atd",
+      "model": "fishaudio/realtime1-mini-atd",
+      "license": "other",
+      "downloads": 2916,
+      "likes": 350,
+      "created": "2026-12-11",
+      "updated": "2026-12-25",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133427730372850076"
+      ],
+      "fetched_at": "2026-12-25T07:46:45Z",
+      "path": "models/tts-audio/fishaudio-realtime1-mini-atd.md",
+      "summary": "16 kHzのユーザー音声とアシスタントの再生状態を入力し、320 msごとに発話状態・ターンイベントの8クラスの確率を出力する。割り込み、相づち、発話終了候補、発話再開、確定した終了を区別し、音声エージェントの応答制御に利用できる。音声合成や回答生成には別のモデルが必要。"
     },
     {
       "name": "Fluid Speech Pro",
@@ -233379,6 +233747,24 @@
       ],
       "fetched_at": "2026-12-21T03:37:51.338077+00:00",
       "path": "articles/2026-12-17-author-gpt-6.3-astra-blender-happywan.md"
+    },
+    {
+      "name": "Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片",
+      "genre": "video-gen",
+      "url": "https://x.com/i/article/2129842780746944512",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。記事の手順の実用性・再現性は未確認。Google Flowの無料枠は公式資料で確認できるが、記事の1本50〜100クレジットという実績は作者報告。利用条件や生成回数によって費用は変わる。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/369Serena/status/2133389215891128720"
+      ],
+      "fetched_at": "2026-12-25T07:38:22.153716+00:00",
+      "path": "articles/2026-12-07-author-gemini-4-neon-google-flow-tvc.md"
     },
     {
       "name": "GoShortのAI短編ドラマ制作・配信構想",
