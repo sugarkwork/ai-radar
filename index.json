@@ -1,5 +1,5 @@
 {
-  "count": 8445,
+  "count": 8488,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4977,6 +4977,35 @@
       "fetched_at": "2026-12-02T05:50:55.215989+00:00",
       "path": "entries/3d-motion/butzyung-systemanimatoronline.md",
       "summary": "READMEによると、Google MediaPipeを使い、Webカメラまたは画像・動画から3D姿勢を検出して、VRM/MMDアバターを身体の動きで操作します。顔・全身・手のトラッキングを選べ、顔トラッキングではARKit互換の52ブレンドシェイプに対応。モーションの記録とVMD/BVH/glTF形式への書き出し、V"
+    },
+    {
+      "name": "sdf",
+      "genre": "3d-motion",
+      "url": "https://github.com/fogleman/sdf",
+      "repo": "fogleman/sdf",
+      "stars": 2034,
+      "forks": 175,
+      "open_issues": 36,
+      "size_kb": 8443,
+      "language": "Python",
+      "created": "2021-01-19",
+      "updated": "2026-09-30",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2133493576717959575"
+      ],
+      "fetched_at": "2026-12-25T05:35:00.072314+00:00",
+      "path": "entries/3d-motion/fogleman-sdf.md",
+      "summary": "球や箱などのSDFを和・積・差で組み合わせ、Marching Cubesでメッシュ化する。バイナリSTLを直接出力し、meshio経由でOBJ、PLY、VTKなどにも対応する。境界、解像度、バッチサイズ、ワーカースレッド数を指定できる。"
     },
     {
       "name": "VRM4U",
@@ -19928,6 +19957,22 @@
       "fetched_at": "2026-12-22T23:25:49Z",
       "path": "models/3d-motion/yuqun-phystate.md",
       "summary": "RGB画像・動画から将来の3D点軌跡を予測し、点の速度や衝突情報をデコードする研究用world model。公式READMEでは、Kubricモデルによる動画デモとDROIDロボットデータ向けモデルを案内している。README掲載のロボット評価では速度・衝突予測は有効化されていない。"
+    },
+    {
+      "name": "Pose-based Neural Clothing for Animated Characters",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2611.18253",
+      "published": "2026-11-13",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123521701879402851"
+      ],
+      "fetched_at": "2026-12-25T05:30:34.595647+00:00",
+      "path": "articles/2026-11-13-author-pose-based-neural-clothing-for-animated-characters.md"
     },
     {
       "name": "RealMarvelXのGPT-6.3 Astra＋Blenderによる顔の動き転写ワークフロー紹介",
@@ -39414,6 +39459,24 @@
       "path": "articles/2026-11-14-author-a-timeline-of-trump-administration-s-response-to-faa-ground-stop.md"
     },
     {
+      "name": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.05986",
+      "published": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の8.26倍はデコーダ単体の比較。Haloの720p・24 FPSには論文の測定環境でB200 GPUが4台必要。性能値は著者報告で独立検証は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2136275241139908645"
+      ],
+      "fetched_at": "2026-12-25T05:34:40.448742+00:00",
+      "path": "articles/2026-12-03-author-abot-world-0.5-reliable-physical-intelligence-via-scaling.md"
+    },
+    {
       "name": "AC-DiT: Adaptive Coordination Diffusion Transformer for Mobile Manipulation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2507.01961",
@@ -40885,6 +40948,22 @@
       ],
       "fetched_at": "2026-12-22T02:13:53.403934+00:00",
       "path": "articles/2026-12-21-author-addendum-to-gpt-6.3-astra-system-card-gpt-ada.md"
+    },
+    {
+      "name": "Advancing Claude for Microsoft 365",
+      "genre": "article",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2133513420968513622"
+      ],
+      "fetched_at": "2026-12-25T05:24:50.916090+00:00",
+      "path": "articles/2026-12-16-author-advancing-claude-for-microsoft-365.md"
     },
     {
       "name": "Advancing chip design with OpenAI models",
@@ -48579,6 +48658,22 @@
       ],
       "fetched_at": "2026-12-24T09:47:32.072666+00:00",
       "path": "articles/2026-12-12-author-gemini-tasks-nano-banana-3-18.md"
+    },
+    {
+      "name": "Geminiのサブスクで漫画化から音声・BGM・サムネイルまで制作する手順",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2131912062599344515",
+      "published": "2026-12-13",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2133502535638098387"
+      ],
+      "fetched_at": "2026-12-25T05:33:10.975713+00:00",
+      "path": "articles/2026-12-13-author-gemini-bgm.md"
     },
     {
       "name": "Gemma 4 E4B-it tokenizer の glitch token を BPE merge pruning で修正する提案",
@@ -63070,6 +63165,22 @@
       "path": "articles/2026-11-13-author-what-caused-the-microsoft-365-outage-of-november-12-2026.md"
     },
     {
+      "name": "What Is BingX Multi-Chart and How to Trade Multiple Futures Pairs in One View?",
+      "genre": "article",
+      "url": "https://bingx.com/en/learn/article/what-is-bingx-multi-chart-and-how-to-trade-multiple-futures-pairs",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/joejossy_12/status/2133494718843547851"
+      ],
+      "fetched_at": "2026-12-25T05:32:21.655665+00:00",
+      "path": "articles/2026-12-15-author-what-is-bingx-multi-chart-and-how-to-trade-multiple-futures-pairs-in-one-view.md"
+    },
+    {
       "name": "What agentic AI actually means for creatives",
       "genre": "article",
       "url": "https://www.creativebloq.com/features/what-agentic-ai-actually-means-for-creatives",
@@ -68292,6 +68403,22 @@
       "path": "articles/2026-12-12-author-101-ai.md"
     },
     {
+      "name": "通販サイトを「売れる場所・本で宣伝できる場所」にするシステム設計｜商品ページ・ショッピングのフィード・メーカーの記事・AI が読める電子書籍（MCP）",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-24-hanro-kaitaku-ureru-basho-sekkei.html",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2136235398628278533"
+      ],
+      "fetched_at": "2026-12-25T05:24:43.173468+00:00",
+      "path": "articles/2026-12-24-author-ai-mcp.md"
+    },
+    {
       "name": "週刊AIニュース（2026/12/14〜12/21）：Claude Desktopのquick writeなど",
       "genre": "article",
       "url": "https://note.com/chaen_channel/n/nb3d1a8c543ef",
@@ -68378,6 +68505,22 @@
       ],
       "fetched_at": "2026-12-02T10:19:57.417242+00:00",
       "path": "articles/2026-11-10-author-85-3000.md"
+    },
+    {
+      "name": "防音パネルの選び方｜吸音と遮音の違い・透過損失の試験結果の読み方・工場の騒音対策の進め方",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-24-bouon-panel-kyuon-shaon-toukasonshitsu.html",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2136235398628278533"
+      ],
+      "fetched_at": "2026-12-25T05:24:29.039638+00:00",
+      "path": "articles/2026-12-24-author-7753d66c.md"
     },
     {
       "name": "阿里CEO吴泳铭：正使用自研芯片训练下一款新模型",
@@ -93077,6 +93220,37 @@
       "summary": "ターミナルで起動したエージェントとtmuxセッションを検出し、VS Codeからセッション一覧の表示、新規作成、接続、終了、起動時の再オープンを行う。記録された会話の再開は、会話ID・プロファイル・起動オプションを確認し、エージェントが会話IDを確認した場合に成立する。任意のiTerm2連携は復元済みペインへの再接続と"
     },
     {
+      "name": "Blender Visual for Codex",
+      "genre": "coding-agent",
+      "url": "https://github.com/HSqure/blender-visual-codex-plugin",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンス表記はMITNC-1.0（MIT + NO CLAUDE）。LICENSE本文は未確認のため、具体的な利用制限は不明。Windows以外の導入条件はREADMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "HSqure/blender-visual-codex-plugin",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 4381,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 20,
+      "commits_90d": 20,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133502476481691788"
+      ],
+      "fetched_at": "2026-12-25T05:31:07.783254+00:00",
+      "path": "entries/coding-agent/hsqure-blender-visual-codex-plugin.md",
+      "summary": "BlenderとPlasticityのモデルを頂面・正面・右側面・軸測図で表示する。部品を選択し、領域や位置に批注を付けて、部品名とともにCodexへ渡せる。ビューアのモデルアクセスは読み取り専用。Plasticityでは工程線図のプレビューから各ビューポートのネイティブベクター図へ切り替わり、ズームに応じて細部を表示"
+    },
+    {
       "name": "Builder",
       "genre": "coding-agent",
       "url": "https://github.com/J-Reed700/builder",
@@ -95705,6 +95879,35 @@
       "summary": "LLM を対象に、ハルシネーション、データ漏洩、プロンプトインジェクション、誤情報、有害出力、ジェイルブレイクなどの弱点をプローブ（検査プロンプト群）で試し、検出器の判定と失敗率をレポートする CLI。"
     },
     {
+      "name": "Mockoon",
+      "genre": "eval",
+      "url": "https://github.com/mockoon/mockoon",
+      "repo": "mockoon/mockoon",
+      "stars": 8521,
+      "forks": 498,
+      "open_issues": 26,
+      "size_kb": 48598,
+      "language": "TypeScript",
+      "created": "2017-07-17",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 36,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136122980727935039"
+      ],
+      "fetched_at": "2026-12-25T05:27:18.325976+00:00",
+      "path": "entries/eval/mockoon-mockoon.md",
+      "summary": "ローカルでモックAPIを設計・実行できる。HTTPメソッド、ステータス、ヘッダー、パス、JSONテンプレートを設定でき、OpenAPI互換、リクエスト記録、プロキシ転送、HTTPSにも対応する。"
+    },
+    {
       "name": "axe-core",
       "genre": "eval",
       "url": "https://github.com/dequelabs/axe-core",
@@ -95763,6 +95966,35 @@
       "type": "repo",
       "path": "entries/eval/tencent-ai-infra-guard.md",
       "summary": "AI 構成物のセキュリティ検査を1つの Web UI にまとめたプラットフォーム（Tencent Zhuque Lab）。個別のスキャナを単体 CLI としても配布している。"
+    },
+    {
+      "name": "WireMock",
+      "genre": "eval",
+      "url": "https://github.com/wiremock/wiremock",
+      "repo": "wiremock/wiremock",
+      "stars": 7482,
+      "forks": 1552,
+      "open_issues": 464,
+      "size_kb": 54235,
+      "language": "Java",
+      "created": "2011-10-09",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 96,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136122980727935039"
+      ],
+      "fetched_at": "2026-12-25T05:27:13.462395+00:00",
+      "path": "entries/eval/wiremock-wiremock.md",
+      "summary": "URL・ヘッダー・本文のパターンに応じたHTTPレスポンスの定義、リクエスト検証、記録・再生、障害や応答遅延の注入、状態を持つ挙動のシミュレーションが可能。Handlebarsベースのテンプレートでレスポンスを動的に生成できる。"
     },
     {
       "name": "pixelmatch",
@@ -95927,6 +96159,35 @@
       "last_release_at": "",
       "path": "entries/eval/goochbeater-spiritual-spell-red-teaming.md",
       "summary": "モデル別のレッドチーミング資料やシステムプロンプトと称する文書を集めたリポジトリ。"
+    },
+    {
+      "name": "Prism",
+      "genre": "eval",
+      "url": "https://github.com/stoplightio/prism",
+      "repo": "stoplightio/prism",
+      "stars": 5095,
+      "forks": 417,
+      "open_issues": 147,
+      "size_kb": 14421,
+      "language": "TypeScript",
+      "created": "2016-03-18",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 4,
+      "commits_90d": 15,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136122980727935039"
+      ],
+      "fetched_at": "2026-12-25T05:27:23.587722+00:00",
+      "path": "entries/eval/stoplightio-prism.md",
+      "summary": "OpenAPI仕様からHTTPモックサーバーを起動する。検証プロキシを介して実装済みAPIと仕様の不一致を調べる。OpenAPI 2.0、3.0、3.1とPostman Collectionsをサポートする。"
     },
     {
       "name": "NVIDIA SkillEvaluator",
@@ -96117,6 +96378,37 @@
       "summary": "LLMのjailbreak攻撃について、論文・コード・データセット・評価・分析をまとめて参照できる。READMEはLRM、ブラックボックス、ホワイトボックス、マルチターン、RAGベース、マルチモーダルの攻撃と、学習ベース／戦略ベースの防御、Guard Model、Moderation API、評価・分析の項目を掲載して"
     },
     {
+      "name": "Pact JS",
+      "genre": "eval",
+      "url": "https://github.com/pact-foundation/pact-js",
+      "license": "unknown",
+      "repo": "pact-foundation/pact-js",
+      "stars": 1829,
+      "forks": 370,
+      "open_issues": 109,
+      "size_kb": 44162,
+      "language": "TypeScript",
+      "created": "2016-06-03",
+      "updated": "2026-12-24",
+      "archived": false,
+      "commits_30d": 58,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136122980727935039"
+      ],
+      "fetched_at": "2026-12-25T05:27:30.797451+00:00",
+      "path": "entries/eval/pact-foundation-pact-js.md",
+      "summary": "PactV3とMatchersV3でAPIの期待するリクエストとレスポンスを定義し、モックサーバーを使ってクライアントをテストする。Verifierは契約ファイルに対してプロバイダーを検証する。READMEはHTTP/REST、イベント駆動システム、Pact Brokerとの連携を紹介している。"
+    },
+    {
       "name": "MLE-bench",
       "genre": "eval",
       "url": "https://github.com/openai/mle-bench",
@@ -96301,6 +96593,37 @@
       "fetched_at": "2026-12-24T14:46:55.582542+00:00",
       "path": "entries/eval/ethz-spylab-agentdojo.md",
       "summary": "LLMエージェントへのプロンプトインジェクション攻撃と防御を評価する動的ベンチマークを実行し、結果ページで結果を確認できます。"
+    },
+    {
+      "name": "NVIDIA AutoFA",
+      "genre": "eval",
+      "url": "https://github.com/NVIDIA/AutoFA",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「失敗理由を正確に特定」は精度保証として確認できない。READMEは検出器のカバレッジと証拠の提示を説明している。GitHub APIのライセンス判定はunknownだが、READMEはApache-2.0とCC-BY-4.0を表示している。適用範囲は添付資料では不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "NVIDIA/AutoFA",
+      "stars": 1022,
+      "forks": 101,
+      "open_issues": 32,
+      "size_kb": 109237,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133498687863111832"
+      ],
+      "fetched_at": "2026-12-25T05:34:26.870378+00:00",
+      "path": "entries/eval/nvidia-autofa.md",
+      "summary": "NeMo Gym・Harborのローカル評価ログやリモートのEvalRDL実行結果を分析する。繰り返す失敗パターンからPython検出器を作成し、カバレッジと根拠を示す。既定の分類体系による失敗分類、評価不正の事前チェック、トークン数やツール利用などの比較、ローカル画面での証拠閲覧にも対応するとREADMEは説明してい"
     },
     {
       "name": "open_solved_jepa",
@@ -125237,6 +125560,37 @@
       "summary": "FreeCADをClaude DesktopなどのMCPクライアントから操作し、モデルの作成・編集、Pythonスクリプトの実行、ドキュメントの検査、FEM解析を行えます。"
     },
     {
+      "name": "Figma Console MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/southleft/figma-console-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはv2.5.2を最新と記載。機能数やトークン削減量は作者の説明で、独立実測ではない。Remote SSEは読み取り専用で、編集にはNPX・Local GitまたはCloud Modeが必要。",
+      "repo": "southleft/figma-console-mcp",
+      "stars": 3668,
+      "forks": 327,
+      "open_issues": 27,
+      "size_kb": 7154,
+      "language": "TypeScript",
+      "created": "2025-10-05",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136203762239000607"
+      ],
+      "fetched_at": "2026-12-25T05:28:04.854581+00:00",
+      "path": "entries/mcp-server/southleft-figma-console-mcp.md",
+      "summary": "READMEによると、Figmaの変数・コンポーネント・スタイルの取得、デザイントークンの書き出しと同期、デザインとコードの比較、アクセシビリティ検査、コンポーネントやフレームの作成が可能。書き込みやリアルタイム監視の可否は接続方式による。"
+    },
+    {
       "name": "Stealth Browser MCP",
       "genre": "mcp-server",
       "url": "https://github.com/vibheksoni/stealth-browser-mcp",
@@ -136524,6 +136878,37 @@
       "summary": "C++/CUDA製のネイティブ推論ランタイム。READMEはRTX 3050 8GBでのコード編集ベンチマークと、ホストメモリからエキスパートをストリーミングしてQwen3.6-35B-A3Bを動かす機能を説明している。性能値は作者による報告。"
     },
     {
+      "name": "pwilkin/llama.cpp",
+      "genre": "model-serving",
+      "url": "https://github.com/pwilkin/llama.cpp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Optane向け最適化の内容、対象ブランチ、Engramテーブルの互換条件は添付READMEに記載がなく不明。上流へのリンク先の仕様を当該フォークの固有機能として確認したものではない。",
+      "repo": "pwilkin/llama.cpp",
+      "stars": 41,
+      "forks": 11,
+      "open_issues": 2,
+      "size_kb": 539058,
+      "language": "C++",
+      "created": "2025-05-14",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 16,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133503995486392621"
+      ],
+      "fetched_at": "2026-12-25T05:33:42.411344+00:00",
+      "path": "entries/model-serving/pwilkin-llama.cpp.md",
+      "summary": "READMEではC/C++によるLLM・VLM推論、整数量子化、CPUとGPUの併用、OpenAI互換APIサーバーの起動を説明している。CUDA、HIP、Metal、Vulkanなどのバックエンドを列挙している。"
+    },
+    {
       "name": "FTQ — Flexible Trellis Quantization",
       "genre": "model-serving",
       "url": "https://github.com/lifeiteng/FTQ",
@@ -140167,6 +140552,30 @@
       "fetched_at": "2026-12-23T06:50:44Z",
       "path": "models/model-serving/ista-daslab-deepseek-v4.1-flash-1214-gsq-rco-gguf.md",
       "summary": "DeepSeek-V4.1-Flash-1214のGGUF量子化モデルを配布。公式モデルカードではIQ1_S（1.50 bpw）、IQ1_M（1.75 bpw）、IQ2_XXS（2.00 bpw）の3種類が案内されている。各テンソルに異なる量子化形式を割り当てる構成で、画像入力用のvision projectorも別フ"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "model": "AtomicChat/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Maya DS4 r7はQ3_K・Q2_KのEngram形式に非対応と配布者が記載。投稿にあるOptane向けブランチは別配布物であり、このモデルのOptane最適化効果は確認できない。画像入力はコンパクト版2種では未検証。",
+      "downloads": 104701,
+      "likes": 54,
+      "created": "2026-12-14",
+      "updated": "2026-12-21",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133503995486392621"
+      ],
+      "fetched_at": "2026-12-25T05:33:54Z",
+      "path": "models/model-serving/atomicchat-deepseek-v4.1-flash-1214-gsq-rco-gguf.md",
+      "summary": "DeepSeek V4.1 Flash 1214のGGUF量子化版。llama.cppによるローカル文章生成向け。画像入力には別配布のBF16 vision projectorが必要。配布者は画像入力をAD-MXFP4で試験したと説明しており、コンパクト版での画像入力は未検証。"
     },
     {
       "name": "DeepSeek-V4.1-Flash-1214-Obliterated",
@@ -148604,6 +149013,35 @@
       "summary": "HTTPリクエストの作成・送信、整形・色付き出力、JSON、フォームやファイルのアップロード、HTTPS、プロキシ、認証、任意のリクエストデータ、カスタムヘッダー、セッション保存、ダウンロードに対応するとREADMEに記載されています。"
     },
     {
+      "name": "Keycloak",
+      "genre": "other",
+      "url": "https://github.com/keycloak/keycloak",
+      "repo": "keycloak/keycloak",
+      "stars": 38731,
+      "forks": 9429,
+      "open_issues": 3856,
+      "size_kb": 640294,
+      "language": "Java",
+      "created": "2013-07-02",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136160980719587560"
+      ],
+      "fetched_at": "2026-12-25T05:26:27.222683+00:00",
+      "path": "entries/other/keycloak-keycloak.md",
+      "summary": "公式READMEによると、アプリケーションへの認証追加、サービスの保護、ユーザー連携、強力な認証、ユーザー管理、きめ細かな認可を提供する。元投稿ではSSOにも言及している。"
+    },
+    {
       "repo": "PDFMathTranslate/PDFMathTranslate",
       "name": "PDFMathTranslate",
       "genre": "other",
@@ -150275,6 +150713,37 @@
       "summary": "タスクキューを使ってスレッドやマシン間に作業を配布する。クライアントがタスクのメッセージをブローカーへ送り、ワーカープロセスがキューを監視して処理する。複数のワーカーとブローカーで高可用性や水平スケーリングを構成できる。"
     },
     {
+      "name": "Redash",
+      "genre": "other",
+      "url": "https://github.com/getredash/redash",
+      "repo": "getredash/redash",
+      "stars": 28931,
+      "forks": 4658,
+      "open_issues": 820,
+      "size_kb": 69963,
+      "language": "TypeScript",
+      "created": "2013-10-28",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "BSD-2-Clause",
+      "commits_30d": 2,
+      "commits_90d": 58,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136131034294948284"
+      ],
+      "fetched_at": "2026-12-25T05:20:47.832551+00:00",
+      "path": "entries/other/getredash-redash.md",
+      "summary": "ブラウザーでSQL・NoSQLクエリを編集し、可視化をドラッグ＆ドロップで作成してダッシュボードにまとめられる。共有URL、定期更新、データ変化のアラート、REST APIを提供するとREADMEは説明している。"
+    },
+    {
       "name": "TanStack Table",
       "genre": "other",
       "url": "https://github.com/TanStack/table",
@@ -150672,6 +151141,37 @@
       "fetched_at": "2026-11-16T18:12:17.367645+00:00",
       "path": "entries/other/jenkinsci-jenkins.md",
       "summary": "開発ワークフローを自動化し、プロジェクトのビルド、テスト実行、静的コード解析、デプロイに利用できます。READMEは2,000以上のプラグインをサポートすると説明しています。"
+    },
+    {
+      "name": "authentik",
+      "genre": "other",
+      "url": "https://github.com/goauthentik/authentik",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはMIT、CC BY-SA 4.0、Enterprise Licenseを個別に表示している。各ライセンスの適用範囲と詳細条件は添付READMEだけでは確定できない。具体的なハードウェア要件と依存ソフトウェアのバージョンも不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "goauthentik/authentik",
+      "stars": 26772,
+      "forks": 2203,
+      "open_issues": 1060,
+      "size_kb": 815440,
+      "language": "Python",
+      "created": "2019-12-30",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136138079618408911"
+      ],
+      "fetched_at": "2026-12-25T05:21:00.793454+00:00",
+      "path": "entries/other/goauthentik-authentik.md",
+      "summary": "セルフホスト可能なIdentity Provider（IdP）。SAML、OAuth2/OIDC、LDAP、RADIUSをサポートするとREADMEに記載されている。"
     },
     {
       "name": "GrapesJS",
@@ -151137,6 +151637,35 @@
       "fetched_at": "2026-12-10T23:42:03.777492+00:00",
       "path": "entries/other/xiaoyouchr-ghost-downloader-3.md",
       "summary": "公式READMEはHTTP、Magnet/BT、FTP、M3U8、MPEG-DASH、eD2k、YouTube、Bilibili、GitHub、HuggingFaceからのダウンロード機能を列挙し、ダウンロード中のURL・ヘッダー・プロキシ変更と進捗保持を説明している。READMEでは「aria2」互換RPC APIに"
+    },
+    {
+      "name": "listmonk",
+      "genre": "other",
+      "url": "https://github.com/knadh/listmonk",
+      "repo": "knadh/listmonk",
+      "stars": 24837,
+      "forks": 2931,
+      "open_issues": 70,
+      "size_kb": 55834,
+      "language": "Go",
+      "created": "2019-06-26",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 83,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136195960577392831"
+      ],
+      "fetched_at": "2026-12-25T05:26:48.360660+00:00",
+      "path": "entries/other/knadh-listmonk.md",
+      "summary": "ニュースレターとメーリングリストをセルフホストで管理できる。単一バイナリとして配布され、データ保存にはPostgreSQLを使用する。バックエンドはGo、フロントエンドはVueとBuefyで構成される。"
     },
     {
       "name": "AutoClip",
@@ -153554,6 +154083,37 @@
       "summary": "Geminiのスターターノートブック、ユースケース、function calling、サンプルアプリを参照できます。RAGとGrounding、ImagenとVeoを使ったソリューション構築、Chirpを使った音声関連のサンプルも案内されています。"
     },
     {
+      "name": "ZincSearch",
+      "genre": "other",
+      "url": "https://github.com/zincsearch/zincsearch",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はログ検索を紹介しているが、READMEはアプリ内検索を主用途とし、ログ検索にはOpenObserveの検討を推奨している。Kibanaは非対応。取得済みメタデータではリポジトリはアーカイブ済み。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "zincsearch/zincsearch",
+      "stars": 17910,
+      "forks": 779,
+      "open_issues": 44,
+      "size_kb": 12138,
+      "language": "Go",
+      "created": "2021-12-02",
+      "updated": "2026-09-16",
+      "archived": true,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136154185389244477"
+      ],
+      "fetched_at": "2026-12-25T05:31:33.491247+00:00",
+      "path": "entries/other/zincsearch-zincsearch.md",
+      "summary": "全文検索用の索引作成、単一レコード・一括データの取り込み、検索、集計ができるとREADMEは説明している。React製の検索UIと認証を備え、索引はディスクに保存する。"
+    },
+    {
       "name": "Katana",
       "genre": "other",
       "url": "https://github.com/projectdiscovery/katana",
@@ -154015,6 +154575,37 @@
       "summary": "Cloudflare Workers上にメールサービスを構築するプロジェクト。READMEでは、メール送受信、Cloudflare EmailまたはResend経由の送信、添付ファイルのR2保存、Telegram等への受信通知、APIによるユーザー一括生成やメール検索、Workers AIによるメール内認証コードの認識"
     },
     {
+      "name": "Postal",
+      "genre": "other",
+      "url": "https://github.com/postalserver/postal",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEには具体的な依存関係、対応OS、実行条件、インストールコマンドの記載がないため不明。",
+      "repo": "postalserver/postal",
+      "stars": 17043,
+      "forks": 1352,
+      "open_issues": 113,
+      "size_kb": 3585,
+      "language": "Ruby",
+      "created": "2017-04-19",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 17,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136195960577392831"
+      ],
+      "fetched_at": "2026-12-25T05:26:52.366814+00:00",
+      "path": "entries/other/postalserver-postal.md",
+      "summary": "WebサイトやWebサーバー向けのメールサーバー。公式READMEではSendGrid、Mailgun、Postmarkに似た用途で、自分のサーバー上で運用できると説明されている。"
+    },
+    {
       "name": "OrcaSlicer",
       "genre": "other",
       "url": "https://github.com/OrcaSlicer/OrcaSlicer",
@@ -154325,6 +154916,35 @@
       "summary": "READMEによると、6軸ロボットアームの運動学計算、関節運動の計画、CAN接続したモーターの同期制御を行うファームウェアが含まれる。順次実行、リアルタイム指令、軌跡追従の3つの指令モードが説明されている。作者は視覚抓取・パレタイジング、動作同期、3Dプリント・彫刻・描画などを用途例として挙げている。性能や用途適合性の"
     },
     {
+      "name": "ZITADEL",
+      "genre": "other",
+      "url": "https://github.com/zitadel/zitadel",
+      "repo": "zitadel/zitadel",
+      "stars": 15911,
+      "forks": 1517,
+      "open_issues": 1100,
+      "size_kb": 601562,
+      "language": "Go",
+      "created": "2020-03-16",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 60,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136160980719587560"
+      ],
+      "fetched_at": "2026-12-25T05:26:22.376349+00:00",
+      "path": "entries/other/zitadel-zitadel.md",
+      "summary": "READMEによると、SSO、MFA、パスキー、OIDC、SAML、SCIM、RBACを提供する。組織・プロジェクト単位の管理、サービスアカウント認証、監査ログ連携にも対応する。REST、gRPC、connectRPC経由で統合できる。"
+    },
+    {
       "name": "GenOffice",
       "genre": "other",
       "url": "https://github.com/genspark-ai/genoffice",
@@ -154569,6 +155189,37 @@
       "summary": "動画コードやNFOファイルからメタデータを取得し、タイトル、出演者、スタジオ、カバー画像を補完します。ローカル、SMB、マウントしたクラウドストレージ、PikPakのライブラリをまとめて閲覧でき、再生履歴、字幕、タグ、重複、バージョンなどを管理できます。動画コードで検索したり、マグネットリンクを115、PikPak、q"
     },
     {
+      "name": "SuperTokens Core",
+      "genre": "other",
+      "url": "https://github.com/supertokens/supertokens-core",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README では open-core と説明されているが、ライセンス名・版と各機能の料金条件は取得範囲で確定できない。性能に関する著者の記述は独立実測されていない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "supertokens/supertokens-core",
+      "stars": 15339,
+      "forks": 698,
+      "open_issues": 171,
+      "size_kb": 1062549,
+      "language": "Java",
+      "created": "2020-01-05",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 91,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136160980719587560"
+      ],
+      "fetched_at": "2026-12-25T05:26:41.125390+00:00",
+      "path": "entries/other/supertokens-supertokens-core.md",
+      "summary": "README はパスワードレス、ソーシャル、メール・パスワード、電話・パスワードによるログイン、セッション管理、多要素認証、マルチテナント、ユーザーロール、マイクロサービス認証を挙げている。管理画面ではユーザーのセッション、メタデータ、ロール、アカウント情報を管理できると説明している。"
+    },
+    {
       "name": "OpenHaystack",
       "genre": "other",
       "url": "https://github.com/seemoo-lab/openhaystack",
@@ -154660,6 +155311,37 @@
       "fetched_at": "2026-12-25T02:38:55.461013+00:00",
       "path": "entries/other/apexcharts-apexcharts.js.md",
       "summary": "折れ線、棒、円、ヒートマップ、ローソク足などのグラフを描画できる。READMEではSSR、TypeScript型定義、キーボード操作、複数チャートの連動を説明している。"
+    },
+    {
+      "name": "Casdoor",
+      "genre": "other",
+      "url": "https://github.com/casdoor/casdoor",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは試用用コンテナのデータはコンテナ削除時に失われ、本番用途を想定していないと明記されている。個別プロトコルの相互運用性やセキュリティ性能は独立確認していない。",
+      "repo": "casdoor/casdoor",
+      "stars": 15165,
+      "forks": 1963,
+      "open_issues": 88,
+      "size_kb": 55713,
+      "language": "Go",
+      "created": "2020-10-22",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136160980719587560"
+      ],
+      "fetched_at": "2026-12-25T05:26:29.616928+00:00",
+      "path": "entries/other/casdoor-casdoor.md",
+      "summary": "READMEによると、SSO・認証サーバーと管理用Webコンソールを提供する。OAuth 2.0、OIDC、SAML 2.0、CAS、LDAP、SCIM 2.0、WebAuthn、TOTP/MFA、MCPを扱い、Google WorkspaceやMicrosoft Entra IDなどと接続できる。CasbinによるA"
     },
     {
       "name": "Kopia",
@@ -155278,6 +155960,37 @@
       "summary": "READMEによると、Vue、React、SolidなどのJavaScriptアプリに滑らかな画面遷移を追加するユーティリティ。"
     },
     {
+      "name": "Asynq",
+      "genre": "other",
+      "url": "https://github.com/hibiken/asynq",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではv0.x.xの間に公開APIが変更される可能性と、一部のLuaスクリプトがRedis Clusterに非互換である可能性を明記している。",
+      "repo": "hibiken/asynq",
+      "stars": 13901,
+      "forks": 1005,
+      "open_issues": 300,
+      "size_kb": 8028,
+      "language": "Go",
+      "created": "2019-11-15",
+      "updated": "2026-11-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136169284992970858"
+      ],
+      "fetched_at": "2026-12-25T05:23:42.603241+00:00",
+      "path": "entries/other/hibiken-asynq.md",
+      "summary": "Redisを介してタスクをキューに追加し、ワーカーで並行処理するGoライブラリ。READMEは実行保証を少なくとも1回と説明している。スケジューリング、失敗時の再試行、ワーカー障害時の復旧、優先度付きキュー、重複排除、定期タスクを提供する。Web UIとCLIでキューやタスクを確認・操作できる。"
+    },
+    {
       "name": "Luanti",
       "genre": "other",
       "url": "https://github.com/luanti-org/luanti",
@@ -155522,6 +156235,37 @@
       "fetched_at": "2026-11-20T03:10:47.698362+00:00",
       "path": "entries/other/jackyzha0-quartz.md",
       "summary": "デジタルガーデンやノートをウェブサイトとして公開するためのツール群です。"
+    },
+    {
+      "name": "Formbricks",
+      "genre": "other",
+      "url": "https://github.com/formbricks/formbricks",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではコアをAGPLv3と説明。GitHub測定値のライセンスはunknown。READMEのライセンス説明はコアに限定される。 GitHub APIでライセンスを確認できていません。",
+      "repo": "formbricks/formbricks",
+      "stars": 13443,
+      "forks": 2685,
+      "open_issues": 132,
+      "size_kb": 888713,
+      "language": "TypeScript",
+      "created": "2022-06-06",
+      "updated": "2026-12-25",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136184636015321257"
+      ],
+      "fetched_at": "2026-12-25T05:25:40.858432+00:00",
+      "path": "entries/other/formbricks-formbricks.md",
+      "summary": "ノーコードエディターでアンケートを作成し、アプリ内・Webサイト・共有リンク・メールで配信できる。特定のユーザー群への配信、組織内の共同編集、Slack・Notion・Zapier・n8nとの連携をREADMEで案内している。"
     },
     {
       "name": "SeleniumBase",
@@ -156607,6 +157351,37 @@
       "summary": "READMEは、GoogleデスクトップのQR本人確認画面からSMSまたは音声認証の選択画面へ進み、6桁コードを入力するためのChrome拡張機能として説明している。手順の成功やGoogle側での動作は独立確認していない。"
     },
     {
+      "name": "Quickwit",
+      "genre": "other",
+      "url": "https://github.com/quickwit-oss/quickwit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Elasticsearch/OpenSearch APIの互換性は一部に限られる。インデックス作成の高可用性はKafka利用時のみ。性能や費用の比較値は著者の主張であり、独立した実測は未確認。",
+      "repo": "quickwit-oss/quickwit",
+      "stars": 11894,
+      "forks": 651,
+      "open_issues": 877,
+      "size_kb": 93253,
+      "language": "Rust",
+      "created": "2021-04-13",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 84,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136154185389244477"
+      ],
+      "fetched_at": "2026-12-25T05:31:37.355592+00:00",
+      "path": "entries/other/quickwit-oss-quickwit.md",
+      "summary": "READMEによると、全文検索、集計、ログ管理、分散トレースの検索に対応する。Elasticsearch互換API、OpenTelemetryのログ・トレース、Jaeger、Grafanaデータソースを案内している。Elasticsearch/OpenSearch互換APIは対応範囲の確認が必要。"
+    },
+    {
       "name": "CodeBurn",
       "genre": "other",
       "url": "https://github.com/getagentseal/codeburn",
@@ -157031,6 +157806,35 @@
       "fetched_at": "2026-12-21T09:37:10.815671+00:00",
       "path": "entries/other/deepseek-ai-3fs.md",
       "summary": "READMEによると、SSDとRDMAネットワークを利用した共有ストレージを提供する。FUSE、USRBIO、ネイティブファイルシステム・Blobクライアントを備え、学習データのランダムアクセス、並列チェックポイント保存、推論用KVCacheに対応する。"
+    },
+    {
+      "name": "Mailpit",
+      "genre": "other",
+      "url": "https://github.com/axllent/mailpit",
+      "repo": "axllent/mailpit",
+      "stars": 11280,
+      "forks": 408,
+      "open_issues": 1,
+      "size_kb": 4520,
+      "language": "Go",
+      "created": "2022-07-29",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 64,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136195960577392831"
+      ],
+      "fetched_at": "2026-12-25T05:26:56.264109+00:00",
+      "path": "entries/other/axllent-mailpit.md",
+      "summary": "SMTPサーバーで受信したメールをWeb UIで閲覧・検索できる。HTML、テキスト、ヘッダー、添付ファイルの確認や、REST APIを使った統合テストに対応する。HTML互換性、リンク、SMTPエラーのテスト機能も備える。スパムチェックにはSpamAssassinまたはRspamdの稼働が必要。"
     },
     {
       "name": "ReClip",
@@ -159192,6 +159996,37 @@
       "fetched_at": "2026-11-18T21:09:42.605992+00:00",
       "path": "entries/other/corebunch-instatic.md",
       "summary": "READMEでは、ビジュアルキャンバスによるサイト編集、コンテンツ・メディア・フォームの管理、プラグイン、ページ公開を備えた自己ホスト型CMSと説明されています。ビジュアルコンポーネントやテンプレート、静的サイトのインポート、AIエージェントによる編集機能も紹介されています。これらは配布者の説明で、独立した動作確認はし"
+    },
+    {
+      "name": "HeyForm",
+      "genre": "other",
+      "url": "https://github.com/heyform/heyform",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "セルフホスティングの具体的な必要環境と自然言語対応は添付READMEでは不明。機能の説明は作者の記述に基づく。",
+      "repo": "heyform/heyform",
+      "stars": 9126,
+      "forks": 748,
+      "open_issues": 6,
+      "size_kb": 178707,
+      "language": "TypeScript",
+      "created": "2024-03-20",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136184636015321257"
+      ],
+      "fetched_at": "2026-12-25T05:25:35.579958+00:00",
+      "path": "entries/other/heyform-heyform.md",
+      "summary": "READMEによると、テキスト、メール、電話番号、画像選択、日付、ファイルアップロードを含むフォームを作成できる。条件分岐、URLリダイレクト、Webhook、Zapier・Make.com連携、CSV出力を案内している。"
     },
     {
       "name": "LÖVE",
@@ -162818,6 +163653,37 @@
       "summary": "READMEは、微信视频号の動画、ライブ配信、ライブ回放のダウンロード、動画のダウンロードリンク取得、自動監視に対応すると説明している。更新履歴には、ライブ配信のMP4形式での保存、分割録画、区間選択と一括ダウンロードなども記載されている。"
     },
     {
+      "name": "River",
+      "genre": "other",
+      "url": "https://github.com/riverqueue/river",
+      "repo": "riverqueue/river",
+      "stars": 6043,
+      "forks": 220,
+      "open_issues": 67,
+      "size_kb": 11262,
+      "language": "Go",
+      "created": "2023-11-08",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 12,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136169284992970858"
+      ],
+      "fetched_at": "2026-12-25T05:23:44.514636+00:00",
+      "path": "entries/other/riverqueue-river.md",
+      "summary": "READMEによると、PostgreSQLまたはSQLiteを利用するジョブキュー。自動再試行、スケジュール実行、ユニークジョブ、複数キュー、Web UIを備える。Goの例ではJobArgsとWorkerを定義し、InsertTxでトランザクション内にジョブを投入できる。"
+    },
+    {
       "name": "Ferret",
       "genre": "other",
       "url": "https://github.com/MontFerret/ferret",
@@ -164490,6 +165356,35 @@
       "summary": "Android端末向けの動画プレーヤー。ローカル動画、URL、SMB/FTP/SFTP/WebDAV上の動画再生、外部字幕、音声・字幕トラック選択、再生速度調整、バックグラウンド再生、ピクチャー・イン・ピクチャー、Android TVに対応するとREADMEに記載されています。H.263、H.264、H.265、VP8"
     },
     {
+      "name": "SurveyJS Form Library",
+      "genre": "other",
+      "url": "https://github.com/surveyjs/survey-library",
+      "repo": "surveyjs/survey-library",
+      "stars": 4953,
+      "forks": 950,
+      "open_issues": 428,
+      "size_kb": 403450,
+      "language": "TypeScript",
+      "created": "2015-08-14",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136184636015321257"
+      ],
+      "fetched_at": "2026-12-25T05:25:42.545239+00:00",
+      "path": "entries/other/surveyjs-survey-library.md",
+      "summary": "JSON定義から動的フォーム、複数ページのフォーム、アンケート、クイズを描画する。条件分岐、入力検証、計算、回答収集、テーマ変更に対応。回答はアプリ側のバックエンドに送信できる。"
+    },
+    {
       "name": "Mocreak",
       "genre": "other",
       "url": "https://github.com/OdysseusYuan/Mocreak",
@@ -166063,6 +166958,35 @@
       "summary": "READMEはSurge XTを無料・オープンソースのハイブリッドシンセサイザーと説明している。ミュージシャン向けには、ソースビルドではなく公式サイトから対応バイナリをダウンロードするよう案内している。"
     },
     {
+      "name": "pg-boss",
+      "genre": "other",
+      "url": "https://github.com/timgit/pg-boss",
+      "repo": "timgit/pg-boss",
+      "stars": 4240,
+      "forks": 325,
+      "open_issues": 21,
+      "size_kb": 24745,
+      "language": "TypeScript",
+      "created": "2016-02-27",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136169284992970858"
+      ],
+      "fetched_at": "2026-12-25T05:23:33.640529+00:00",
+      "path": "entries/other/timgit-pg-boss.md",
+      "summary": "Node.jsからジョブを登録・処理できる。READMEには定期実行、再試行、優先度、デッドレターキュー、依存ジョブの制御が記載されている。"
+    },
+    {
       "name": "build123d",
       "genre": "other",
       "url": "https://github.com/build123d/build123d",
@@ -166985,6 +167909,37 @@
       "fetched_at": "2026-12-16T02:46:35.925960+00:00",
       "path": "entries/other/palemoky-chinese-poetry-api.md",
       "summary": "READMEによると、唐詩・宋詞・元曲など近40万首を収録する中国古詩詞APIサービス。REST、GraphQL、MCPを提供し、全文・タイトル・本文・作者検索、作者・朝代・体裁による分類、ランダム取得、簡体字と繁体字の切替に対応すると説明されている。意味検索はオプションで、ベクトルファイルと埋め込みAPIが必要。"
+    },
+    {
+      "name": "Grafana Alloy",
+      "genre": "other",
+      "url": "https://github.com/grafana/alloy",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには具体的なOS要件、最低リソース要件、依存パッケージの一覧は記載されていない。",
+      "repo": "grafana/alloy",
+      "stars": 3802,
+      "forks": 822,
+      "open_issues": 1168,
+      "size_kb": 174246,
+      "language": "Go",
+      "created": "2024-02-28",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136138079618408911"
+      ],
+      "fetched_at": "2026-12-25T05:21:04.875629+00:00",
+      "path": "entries/other/grafana-alloy.md",
+      "summary": "OpenTelemetry Collectorを基盤に、メトリクス、ログ、トレース、プロファイルを扱う。Prometheusのパイプライン、設定の集中管理、クラスタによるワークロード分散、パイプラインの可視化とデバッグをサポートする。"
     },
     {
       "name": "FX Steam Launcher（Steamac）",
@@ -169687,6 +170642,37 @@
       "fetched_at": "2026-12-24T20:49:20.005851+00:00",
       "path": "entries/other/zju-fast-lab-ego-planner.md",
       "summary": "公式READMEでは、ESDF構築を行わない勾配ベースのクアッドローター向けローカルプランナーとして説明されている。シミュレーション実行手順があり、local_sensingはCPU版とGPU版を切り替えられる。"
+    },
+    {
+      "name": "JSON Forms",
+      "genre": "other",
+      "url": "https://github.com/eclipsesource/jsonforms",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "JSON Schemaからのフォーム生成の詳細は添付READMEには明記されていない。利用者向けの対応自然言語・日本語対応は不明。",
+      "repo": "eclipsesource/jsonforms",
+      "stars": 2779,
+      "forks": 427,
+      "open_issues": 151,
+      "size_kb": 34311,
+      "language": "TypeScript",
+      "created": "2015-02-13",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 37,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136184636015321257"
+      ],
+      "fetched_at": "2026-12-25T05:25:47.549521+00:00",
+      "path": "entries/other/eclipsesource-jsonforms.md",
+      "summary": "複雑なフォームの開発を支援するプロジェクト。READMEではReactのVanilla・Material、Angular Material、VueのVanilla・Vuetifyの開発用実行例を案内している。公式サイトにドキュメント、作例、APIリファレンスへの導線がある。"
     },
     {
       "name": "Rhubarb Lip Sync",
@@ -199739,6 +200725,37 @@
       "summary": "535.48Bの保存パラメータを持ち、トークン当たり約22.76Bの非埋め込みパラメータを活性化するMoE基盤モデル。異なる学習段階の重みを比較する研究や、追加学習の開始点として利用できる。指示調整済みアシスタントではない。"
     },
     {
+      "name": "Markus",
+      "genre": "other",
+      "url": "https://github.com/cristianadam/markus",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによればAI生成コードで、人間によるコードレビューは未実施。テストとメモリ安全性の検証結果は作者の報告。",
+      "repo": "cristianadam/markus",
+      "stars": 0,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 1507,
+      "language": "C++",
+      "created": "2026-05-01",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 14,
+      "commits_90d": 18,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133519105223176439"
+      ],
+      "fetched_at": "2026-12-25T05:22:06.269584+00:00",
+      "path": "entries/other/cristianadam-markus.md",
+      "summary": "MarkdownをHTMLに変換し、ASTの取得や独自レンダリングも行える。GFM拡張は表、自動リンク、取り消し線、タスクリスト、タグフィルター、LaTeX数式を個別に有効化できる。ストリーミングAPIは確定したブロックを順番に通知する。"
+    },
+    {
       "name": "Maxwell-V1.0-Flash Heretic SmoothQuant + GPTQ W8A8 INT8",
       "genre": "other",
       "url": "https://huggingface.co/akumaburn/Maxwell-V1-Flash-heretic-SmoothQuant-W8A8-INT8",
@@ -200944,6 +201961,30 @@
       "fetched_at": "2026-12-15T07:34:11.305280+00:00",
       "path": "models/other/ista-daslab-qwen4-35b-a3b-gsq-rco-gguf.md",
       "summary": "Qwen4-35B-A3Bの非一様量子化GGUFを4種類（IQ2_S、Q2_K_XL、IQ3_XXS、IQ3_S）提供する。配布元の説明では、IQ3_XXSは平均3.25 bit/weight、IQ3_Sは3.50 bit/weight。モデルカードには画像入力用のvision projectorも案内されている。"
+    },
+    {
+      "name": "Qwen4-35B-A3B Tegiwa-JA uncensored GGUF（手際じゃ君）",
+      "genre": "other",
+      "url": "https://huggingface.co/rSalone/Qwen4-35B-A3B-Tegiwa-JA-uncensored-GGUF",
+      "model": "rSalone/Qwen4-35B-A3B-Tegiwa-JA-uncensored-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語の外国語混入率と生成速度の改善値は作者の測定結果。独立した再現性確認はない。画像入力は記載された環境で十分に検証されていない。",
+      "downloads": 10573,
+      "likes": 0,
+      "created": "2026-12-12",
+      "updated": "2026-12-16",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133502652256555275"
+      ],
+      "fetched_at": "2026-12-25T05:32:33Z",
+      "path": "models/other/rsalone-qwen4-35b-a3b-tegiwa-ja-uncensored-gguf.md",
+      "summary": "ローカルで文章を生成するGGUFモデル。作者によると、元モデルと比べて日本語回答への外国語混入を抑え、複数のベンチマークで思考トークン数を削減した。97問×3回の評価で外国語を含む回答の割合は元モデル78.7%、本モデル16.8%だった。BigCodeBench-Hard、IFEval、HLEのスコア改善は統計的に確認"
     },
     {
       "name": "Qwen4-35B-A3B Uncensored DeepSeek-distilled Enpitsu JA v2",
@@ -207111,6 +208152,37 @@
       "summary": "公式READMEによると、Haystackは検索・ルーティング・メモリ・生成を組み合わせたLLMアプリケーションを構築するフレームワークです。RAG、マルチモーダルアプリケーション、セマンティック検索、質問応答、エージェント向けのパイプラインやワークフローを設計できます。"
     },
     {
+      "name": "Typesense",
+      "genre": "rag",
+      "url": "https://github.com/typesense/typesense",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は作者によるベンチマーク。日本語対応の範囲は添付READMEでは不明。",
+      "repo": "typesense/typesense",
+      "stars": 27289,
+      "forks": 1062,
+      "open_issues": 945,
+      "size_kb": 15088,
+      "language": "C++",
+      "created": "2017-01-18",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 2,
+      "commits_90d": 98,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136154185389244477"
+      ],
+      "fetched_at": "2026-12-25T05:30:55.205532+00:00",
+      "path": "entries/rag/typesense-typesense.md",
+      "summary": "誤字を許容する検索、絞り込み、並べ替え、複数コレクション検索、地理検索、ベクトル検索を提供する。READMEでは埋め込みを利用したハイブリッド検索と、登録データに基づく会話型検索も説明している。"
+    },
+    {
       "name": "RAG-Anything",
       "genre": "rag",
       "url": "https://github.com/HKUDS/RAG-Anything",
@@ -212327,6 +213399,37 @@
       "summary": "音声のピッチ変更、時間伸縮、フォルマント補正に対応するC++11ライブラリ。独自の周波数マップも設定できる。READMEでは複数オクターブのピッチ変更が可能と説明し、時間伸縮は0.75〜1.5倍程度を推奨している。"
     },
     {
+      "name": "Hojo-TTS-Light",
+      "genre": "tts-audio",
+      "url": "https://github.com/HojoAI/Hojo-TTS-Light",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はV2のストリーミング実行手順を案内しているが、READMEではストリーミング対応が未完了のロードマップ項目にある。 投稿はストリーミング実行手順を案内しているが、READMEではストリーミング対応は未完了。具体的な実行コマンドと日本語対応は不明。",
+      "repo": "HojoAI/Hojo-TTS-Light",
+      "stars": 582,
+      "forks": 9,
+      "open_issues": 9,
+      "size_kb": 1951,
+      "language": "Python",
+      "created": "2026-05-08",
+      "updated": "2026-11-05",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133519099221196846"
+      ],
+      "fetched_at": "2026-12-25T05:24:04.568504+00:00",
+      "path": "entries/tts-audio/hojoai-hojo-tts-light.md",
+      "summary": "中国語・英語の音声合成。40M版は中国語2種、英語13種の内蔵音声を提供。80M版は数秒の音声を使った声のクローニングに対応すると作者は説明している。ピンインによる発音修正も記載されている。"
+    },
+    {
       "name": "Audiobook Creator",
       "genre": "tts-audio",
       "url": "https://github.com/prakharsr/audiobook-creator",
@@ -214634,6 +215737,30 @@
       "fetched_at": "2026-12-15T07:34:36.822347+00:00",
       "path": "models/tts-audio/higurashi-ai-haru-4b.md",
       "summary": "音声を聞きながら音声とテキストを同時に生成する全二重の音声対話モデル。公式モデルカードは7.5 Hz（約133 msごと）の処理、連続音声表現、キャラクターカードと参照音声による制御を説明している。作者は低遅延・多言語対応を掲げている。"
+    },
+    {
+      "name": "Hojo-TTS-Light V2",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/HojoAI/Hojo-TTS-Light-V2",
+      "model": "HojoAI/Hojo-TTS-Light-V2",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README内の一部Hugging Faceリンクは旧モデル名を指すため、指定のHojoAI/Hojo-TTS-Light-V2を使用する。モデルカードは参照音声の文字起こしも案内するが、公開CLIには独立した文字起こし引数がない。11.9msは著者報告のRTX 4090での値で、一般環境での保証はない。Windows対応は確認できない。",
+      "downloads": 318,
+      "likes": 6,
+      "created": "2026-12-11",
+      "updated": "2026-12-21",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133519099221196846"
+      ],
+      "fetched_at": "2026-12-25T05:24:01Z",
+      "path": "models/tts-audio/hojoai-hojo-tts-light-v2.md",
+      "summary": "参照話者の音声と新しいテキストから、話者ごとの追加学習なしで音声を生成する。ストリーミング推論では音声チャンクを順次取得できる。出力は24kHz。音声の複製には話者の許可を得て、合成音声が実録と誤認される場面では明示する。"
     },
     {
       "name": "Hojo-TTS-Light-V2-ja",
@@ -218274,6 +219401,37 @@
       "fetched_at": "2026-12-21T12:15:01.595966+00:00",
       "path": "entries/video-gen/rayventura-shortgpt.md",
       "summary": "READMEによると、短尺動画の台本生成からレンダリングとYouTubeメタデータ作成、長尺動画の背景素材調達と字幕タイミング調整、動画の文字起こし・翻訳・吹き替え・字幕追加を扱う。EditingEngineはEditing Markup LanguageとJSONで編集処理を構成する。"
+    },
+    {
+      "name": "AutoCut",
+      "genre": "video-gen",
+      "url": "https://github.com/mli/autocut",
+      "repo": "mli/autocut",
+      "stars": 7896,
+      "forks": 837,
+      "open_issues": 21,
+      "size_kb": 831,
+      "language": "Python",
+      "created": "2022-10-28",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 5,
+      "commits_90d": 26,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/JackyPengcnm/status/2133519222928036093"
+      ],
+      "fetched_at": "2026-12-25T05:21:25.523528+00:00",
+      "path": "entries/video-gen/mli-autocut.md",
+      "summary": "動画からSRT字幕とMarkdownを生成し、残したい文を選択して該当区間を切り出せる。複数動画の結合、字幕の編集、フォルダーの監視にも対応すると作者は説明している。"
     },
     {
       "name": "SkyReels V2",
@@ -231263,6 +232421,24 @@
       ],
       "fetched_at": "2026-12-25T01:17:24.385289+00:00",
       "path": "articles/2026-12-25-author-ai-258-minimax-h3-vae-12.md"
+    },
+    {
+      "name": "記事をオリジナル音声付き解説動画にする Gemini Notebook × Gemini Tasks × irodori-cpu",
+      "genre": "video-gen",
+      "url": "https://x.com/tetumemo/status/2132235355709714697",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「再現性100％」は公式 README で保証されていないため採用しない。Gemini Tasks 内での実行条件、速度、料金は環境や契約に依存し、投稿だけでは確定できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2133502547369566326"
+      ],
+      "fetched_at": "2026-12-25T05:33:02.621280+00:00",
+      "path": "articles/2026-12-13-author-gemini-notebook-gemini-tasks-irodori-cpu.md"
     },
     {
       "name": "錬金学総論(62) 走る女性の顔クローズアップ",
