@@ -1,5 +1,5 @@
 {
-  "count": 8768,
+  "count": 8776,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14970,6 +14970,37 @@
       "fetched_at": "2026-12-25T07:32:55.303136+00:00",
       "path": "entries/3d-motion/geekatplaystudio-comfyui_blender_toolbox.md",
       "summary": "READMEによれば、BlenderとComfyUI間のメッシュ・UV転送、PBRマップ抽出、360度画像の継ぎ目補修、HDRIや地形のプレビューに対応する。Tripo3D経由のリグ・アニメーションと、ローカルのメッシュ処理・FBX書き出しも紹介している。"
+    },
+    {
+      "name": "VIZOR Hermes Suite",
+      "genre": "3d-motion",
+      "url": "https://github.com/sjq148632-ai/vizor-hermes-suite",
+      "repo": "sjq148632-ai/vizor-hermes-suite",
+      "license": "MIT",
+      "stars": 39,
+      "language": "HTML",
+      "created": "2026-12-11",
+      "updated": "2026-12-12",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 21549,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の対応OS、Hermes Desktop版、音声遅延などは作者の説明。実機での動作・性能は未確認。音声機能にはSenseVoiceモデルとMiniMax API Keyの設定が必要とREADMEに記載されている。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133411925295784044"
+      ],
+      "fetched_at": "2026-12-25T09:52:46.835232+00:00",
+      "path": "entries/3d-motion/sjq148632-ai-vizor-hermes-suite.md",
+      "summary": "Hermes Desktop向けのテーマとプラグイン群。READMEでは、WebGL2の3D Möbiusガラスコアを備えるテーマ、起動アニメーション、SenseVoiceを使うローカルSTTとMiniMax Speechを使うTTSの音声プラグイン、動画用オーバーレイ素材と書き出しツールを案内している。"
     },
     {
       "name": "3d-artist-skill",
@@ -38516,6 +38547,37 @@
       "summary": "エージェントがMarkdownの知識ページを作成・更新する際に、初期構成、索引、リンク、検索、構造チェックを管理する。ソースの取り込み、ページ間の関係探索、更新期限の確認もCLIから行える。"
     },
     {
+      "name": "hermes-team-admin",
+      "genre": "agent-framework",
+      "url": "https://github.com/4ndychu/hermes-team-admin",
+      "repo": "4ndychu/hermes-team-admin",
+      "stars": 5,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 495,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133411925295784044"
+      ],
+      "fetched_at": "2026-12-25T09:52:55.186355+00:00",
+      "path": "entries/agent-framework/4ndychu-hermes-team-admin.md",
+      "summary": "Hermes Agentのグループチャット（ルーム）の作成、メンバー変更、名称・設定の管理、退出・解散、およびエージェントの作成、改名、画像・表示設定、削除をCLIで行う。チャット内でメインエージェントに依頼して操作するスキルも含む。READMEでは、変更前のバックアップ、変更ログ、削除時の確認動作を説明している。"
+    },
+    {
       "name": "LinkedIn skill for Muse",
       "genre": "agent-framework",
       "url": "https://github.com/GMAn0n/muse-linkedin-skill",
@@ -41969,6 +42031,22 @@
       "path": "articles/2026-05-22-author-ai-9f2dcc4615.md"
     },
     {
+      "name": "AI経営の答えは「Brain は AI に任せて、経営者は Mind を売る」｜クラゲに脳はない",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-17-ai-keiei-brain-ai-mind-uru.html",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2133405063783838201"
+      ],
+      "fetched_at": "2026-12-25T09:49:48.112149+00:00",
+      "path": "articles/2026-12-17-author-ai-brain-ai-mind.md"
+    },
+    {
       "name": "AI規制・Anthropicのロビー活動をめぐる投稿",
       "genre": "article",
       "url": "https://x.com/CaptG2/status/2134484016875131291",
@@ -42403,6 +42481,24 @@
       ],
       "fetched_at": "2026-12-25T04:29:52.114811+00:00",
       "path": "articles/2026-11-19-author-advancing-the-future-of-finance-from-foundation-to-scale.md"
+    },
+    {
+      "name": "Aflac breach exposes personal and health data of more than 22M people",
+      "genre": "article",
+      "url": "https://siliconangle.com/2025/12/24/aflac-breach-exposes-personal-health-data-22m-people/",
+      "published": "2025-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Scattered Spiderの関与はAflacが特定したものではなく、記事中でも研究者や過去報道による関連付けとして扱われています。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136294106146156595"
+      ],
+      "fetched_at": "2026-12-25T10:01:06.929775+00:00",
+      "path": "articles/2025-12-24-author-aflac-breach-exposes-personal-and-health-data-of-more-than-22m-people.md"
     },
     {
       "name": "After courting Trump, corporate America faces a Democratic reckoning",
@@ -66598,6 +66694,24 @@
       "path": "articles/2026-12-21-author-ferret-one.md"
     },
     {
+      "name": "ferret Oneへの2度目の不正アクセスとSalesforce連携への影響",
+      "genre": "article",
+      "url": "https://coki.jp/article/column/104263/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が根拠とするベーシックの2026年12月24日第二報（1万4507人、110サイト等）は、今回確認できたベーシック公式ページでは照合できなかった。公式の第一報では12月21日時点の情報が掲載されており、記事中の第二報の数値・更新状況は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136294106146156595"
+      ],
+      "fetched_at": "2026-12-25T09:54:59.150554+00:00",
+      "path": "articles/2026-12-24-author-ferret-one-2-salesforce.md"
+    },
+    {
       "name": "freee会計とMeta Museの連携による確定申告準備",
       "genre": "article",
       "url": "https://corp.freee.co.jp/news/20261223personal-business_accounting.html",
@@ -67503,6 +67617,24 @@
       ],
       "fetched_at": "2026-12-21T18:51:17.267749+00:00",
       "path": "articles/2026-12-21-author-1-ai-anime-studio.md"
+    },
+    {
+      "name": "アイリスプラザECサイトへの不正アクセス：第3報",
+      "genre": "article",
+      "url": "https://www.irisohyama.co.jp/news/2026/?date=1224",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "件数は漏えいの可能性がある対象者の最大数で、実際の漏えい人数とは異なる場合がある。会社発表では実際に漏えいした情報項目・対象人数は確定していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136294106146156595"
+      ],
+      "fetched_at": "2026-12-25T09:49:27.109790+00:00",
+      "path": "articles/2026-12-24-author-ec-3-e2ace6b062.md"
     },
     {
       "name": "アドビ、「Photoshop」などで生成AI機能を一括オフ　AIを使わない選択肢も提示",
@@ -141818,6 +141950,37 @@
       "last_release_at": "2026-11-11",
       "path": "entries/model-serving/dphnai-nf12.md",
       "summary": "BF16重み行列を固定長12-bit形式で符号化・復号し、PyTorch APIでlinear、embedding、MoE演算を利用できる。NVIDIA CUDA、AMD RDNA4 HIP、Apple Silicon Metalに対応し、Apple SiliconではMLX APIも提供する。README記載のベンチ"
+    },
+    {
+      "name": "DGX Spark上で動かすマルチモーダルAI制作スタックの参照レシピ",
+      "genre": "model-serving",
+      "url": "https://github.com/Digital-Peak-AI/dgx-spark-multimodal-stack",
+      "repo": "Digital-Peak-AI/dgx-spark-multimodal-stack",
+      "license": "unknown",
+      "stars": 33,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-19",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 108,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された性能値は運用者の環境での報告であり、独立実測ではない。READMEは共有メモリ構成の完全なセットアップについてクリーンな環境での試験が未実施と明記している。リポジトリのライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133411925295784044"
+      ],
+      "fetched_at": "2026-12-25T09:53:07.403345+00:00",
+      "path": "entries/model-serving/digital-peak-ai-dgx-spark-multimodal-stack.md",
+      "summary": "DGX Sparkの共有メモリ上で、言語モデル、画像生成、音声認識・合成、FastH3 Omni動画生成、Hermesエージェントを連携させる構成を解説する。READMEにはサービスの起動順、メモリ・ルーティング設定、Hermes用設定例、ジョブYAML、ランチャー、キューの案内がある。Python 3.11以降でモデ"
     },
     {
       "name": "EvoEngine",
@@ -235429,6 +235592,37 @@
       "fetched_at": "2026-12-24T03:43:10.056437+00:00",
       "path": "entries/video-gen/everworld-games-everworld-omni.md",
       "summary": "READMEによると、33Bの単一モデルでテキスト、最初のフレーム、最初と最後のフレーム、複数の参照素材を入力し、映像と音声を生成する。作者は24 fpsの映像と32 kHzステレオ音声を一度の処理で出力すると説明している。"
+    },
+    {
+      "name": "HMVB50 (Hermes Music Video B50)",
+      "genre": "video-gen",
+      "url": "https://github.com/meatposes/HMVB50",
+      "repo": "meatposes/HMVB50",
+      "license": "MIT",
+      "stars": 4,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-12",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 80,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の16 GB Intel Arc Pro B50での所要時間・性能値は作者の環境での報告であり、独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133411925295784044"
+      ],
+      "fetched_at": "2026-12-25T09:52:05.480427+00:00",
+      "path": "entries/video-gen/meatposes-hmvb50.md",
+      "summary": "Hermes Agent向けスキルが、楽曲または持ち込み音源を使ったミュージックビデオ制作を進行する。READMEでは、YuE2による楽曲生成、コンセプトとセットの作成、Qwen-Image 2.1による歌手画像・背景プレート作成とコンタクトシート承認、MiniMax-H3またはInfiniteTalkによるショット生"
     },
     {
       "name": "Helicon（Crisálida Studio）",
