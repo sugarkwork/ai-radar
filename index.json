@@ -1,5 +1,5 @@
 {
-  "count": 8796,
+  "count": 8806,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19998,6 +19998,24 @@
       "summary": "配布者の説明では、画像・動画中の人物についてポーズ、体形、2D/3Dの70キーポイント、MHRボディメッシュを推定するComfyUI向け重み。ノードREADMEでは、出力をComfyUI標準のSAM 3D Body系ノードで平滑化・描画・アニメーション書き出しに利用できるとしている。これらは配布者・ノード作者の説明であ"
     },
     {
+      "name": "ComfyUIノード「3D Poser」の複数人物ポーズ制御と出力手順",
+      "genre": "3d-motion",
+      "url": "https://vfx-desk.com/articles/comfyui-poser3d",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・検証結果は記事および作者のREADMEに記載された内容で、独立した実機検証は未実施。実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136327672448028986"
+      ],
+      "fetched_at": "2026-12-25T11:18:41.863248+00:00",
+      "path": "articles/2026-12-21-author-comfyui-3d-poser.md"
+    },
+    {
       "name": "DWatch",
       "genre": "3d-motion",
       "url": "https://github.com/WoongQ/DWatch",
@@ -38396,6 +38414,37 @@
       "summary": "Hermes AgentとOMPにプラグインとして導入でき、CLIも提供する。作業原則、ルール、タスク、決定、知識などをGitリポジトリ内で共有し、各チャットの開始時にhouseの内容から短いkernelを読み込む。共有ルームを介したチャット間の連携、Hermesのメッセージアプリ経由のルームrelay、サブエージェン"
     },
     {
+      "name": "Relay",
+      "genre": "agent-framework",
+      "url": "https://github.com/startup-engineer/relay",
+      "repo": "startup-engineer/relay",
+      "license": "unknown",
+      "stars": 9,
+      "language": "Objective-C++",
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 8,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1486,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/twryunosuke/status/2136402825047376285"
+      ],
+      "fetched_at": "2026-12-25T11:15:56.911329+00:00",
+      "path": "entries/agent-framework/startup-engineer-relay.md",
+      "summary": "macOSデスクトップ音楽制作ホスト。AUv2楽器・エフェクト、MIDI入力、サンプル再生、最大32トラックのミキサー、シーケンサー、プロジェクト保存に対応。README記載の機能。"
+    },
+    {
       "name": "Studio C",
       "genre": "agent-framework",
       "url": "https://github.com/HeyChengC/studioc",
@@ -44089,6 +44138,22 @@
       "path": "articles/2026-12-19-author-best-free-llm-api-with-no-credit-card-december-2026-5-providers-ranked-by-real-l.md"
     },
     {
+      "name": "Best Practices To Securely Buy Your Ledger Signer",
+      "genre": "article",
+      "url": "https://www.ledger.com/academy/topics/ledgersolutions/best-practices-to-securely-buy-ledger-signer",
+      "published": "2026-03-06",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136337392680268178"
+      ],
+      "fetched_at": "2026-12-25T11:17:51.975201+00:00",
+      "path": "articles/2026-03-06-author-best-practices-to-securely-buy-your-ledger-signer.md"
+    },
+    {
       "name": "Beta 10: strict isolation by default, scheduled tasks, and Linux support",
       "genre": "article",
       "url": "https://kinhin.dev/blog/beta-10",
@@ -44365,6 +44430,24 @@
       ],
       "fetched_at": "2026-12-22T22:06:07.049869+00:00",
       "path": "articles/2026-12-19-author-blender-ai.md"
+    },
+    {
+      "name": "Blenderアドオン SnugPressの接触変形とシェイプキーへのベイク手順",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/snugpress",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順、機能、計測値は記事および記事が紹介する作者・配布者の説明に基づく。アドオンの実機動作や計測値の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136337498628624873"
+      ],
+      "fetched_at": "2026-12-25T11:17:44.701142+00:00",
+      "path": "articles/2026-12-21-author-blender-snugpress.md"
     },
     {
       "name": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
@@ -47232,6 +47315,22 @@
       ],
       "fetched_at": "2026-12-23T02:53:25.008339+00:00",
       "path": "articles/2026-12-15-author-comfyui-hunyuan-trellis2-rocm-trellis.2-pbr.md"
+    },
+    {
+      "name": "ComfyUIノード TelaBridge、動画の間をMiniMax H3で生成",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/comfyui-telabridge",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136331858002731184"
+      ],
+      "fetched_at": "2026-12-25T11:18:07.207216+00:00",
+      "path": "articles/2026-12-21-author-comfyui-telabridge-minimax-h3.md"
     },
     {
       "name": "Confidential Inference via Trusted Virtual Machines",
@@ -51415,6 +51514,24 @@
       ],
       "fetched_at": "2026-12-23T19:43:58.729102+00:00",
       "path": "articles/2026-11-18-author-google.md"
+    },
+    {
+      "name": "GradeLink：スマホのブラウザからDaVinci Resolveを操作する方法",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/gradelink",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に掲載された手順の実用性・再現性は独立確認されていない。記事では、DaVinci Resolveの対応バージョンと無償版・Studio版の違いを確認できていないとしている。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136347630687121688"
+      ],
+      "fetched_at": "2026-12-25T11:16:58.766021+00:00",
+      "path": "articles/2026-12-21-author-gradelink-davinci-resolve.md"
     },
     {
       "name": "Gradient-Free Weight Editing Reduces Overthinking in Qwen3.8-27B",
@@ -58269,6 +58386,24 @@
       "path": "articles/2026-12-18-author-nuke-nuke-hevc-reader-windows-nuke-15.1-17.1-h.265-hevc-read-mit.md"
     },
     {
+      "name": "Nuke用gizmo「Volumetrics」：光の筋の作成と光源選択",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/nukepedia-volumetrics",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・導入手順とNuke 16.0／17.1での動作確認は作者による配布ページの記載。独立した実機検証は未実施。掲載ページの記載ではWindows対応で、macOS・Linuxの対応は不明。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136356022445133974"
+      ],
+      "fetched_at": "2026-12-25T11:15:36.881109+00:00",
+      "path": "articles/2026-12-21-author-nuke-gizmo-volumetrics.md"
+    },
+    {
       "name": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
       "genre": "article",
       "url": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/",
@@ -64149,6 +64284,22 @@
       "path": "articles/2026-11-13-author-threat-overview-of-artex-autonomous-penetration-testing-framework.md"
     },
     {
+      "name": "Three.js 用ライブラリ three-cinematic-dof の被写界深度とボケ設定解説",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/three-cinematic-dof",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136348783818809583"
+      ],
+      "fetched_at": "2026-12-25T11:16:28.260691+00:00",
+      "path": "articles/2026-12-21-author-three.js-three-cinematic-dof.md"
+    },
+    {
       "name": "TinkerBench-AA：AIエージェントによる小型モデル微調整の評価",
       "genre": "article",
       "url": "https://artificialanalysis.ai/evaluations/tinkerbench-aa",
@@ -69327,6 +69478,24 @@
       ],
       "fetched_at": "2026-12-22T23:04:31.230920+00:00",
       "path": "articles/2026-12-22-author-llm-edama-petit-0.1-31b-a3b.md"
+    },
+    {
+      "name": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
+      "genre": "article",
+      "url": "https://sakana.ai/nii-press-release/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は協定と今後の開発計画を発表したもので、連携システムの完成や性能・安全性は確認されていない。試験提供は2027年の予定として記載されている。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/twryunosuke/status/2136402825047376285"
+      ],
+      "fetched_at": "2026-12-25T11:17:03.809710+00:00",
+      "path": "articles/2026-12-25-author-sakana-ai-ai.md"
     },
     {
       "name": "地域掲示板の投稿審査を、さくらの AI Engine で行う",
@@ -110556,6 +110725,24 @@
       "fetched_at": "2026-12-23T11:52:25.518109+00:00",
       "path": "entries/finance-quant/wafaa-alhayek-masroufi.md",
       "summary": "銀行明細の取り込み、支出分類、低信頼度の項目の確認、繰り返し支出の検出を行う。作者によれば、Jevは分類などの判断を担当し、パターン検出は算術処理で行う。確認済みの店舗分類はモデルで上書きしない。"
+    },
+    {
+      "name": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
+      "genre": "finance-quant",
+      "url": "https://arxiv.org/abs/2612.22068",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載の結果は論文著者による実験報告であり、独立した再現確認ではない。評価は同論文のデータ、5つのエージェント・モデル系、各ケース12か月のアウト・オブ・サンプル評価などの条件に基づく。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/FieldToFuture/status/2136348717716492541"
+      ],
+      "fetched_at": "2026-12-25T11:16:46.789015+00:00",
+      "path": "articles/2026-12-14-author-quantmodelbench-can-ai-agents-build-financial-models-that-generalize.md"
     },
     {
       "name": "Robinhood Agentic Trading Review: AI Can Trade for You Now. Here’s the Catch.",
