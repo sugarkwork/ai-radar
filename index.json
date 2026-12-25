@@ -1,5 +1,5 @@
 {
-  "count": 8665,
+  "count": 8695,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15714,6 +15714,37 @@
       "summary": "Three.jsで作られた、雨夜のコンビニ街角と小さな漁港の2つのインタラクティブな日式三渲二シーンを閲覧できます。READMEによると、形状・Canvasテクスチャ・シェーダー・アニメーションはコード生成で、外部3Dモデルや画像素材は使用していません。各シーンにはブラウザーで開ける単一HTML、モジュール化ソース、設"
     },
     {
+      "name": "3D Style Atlas",
+      "genre": "3d-motion",
+      "url": "https://github.com/az9713/fable-5.2-3d-animations",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは不明。コードや生成素材の利用・再配布条件は確認できない。README記載のテスト結果は作者の報告。 GitHub APIでライセンスを確認できていません。",
+      "repo": "az9713/fable-5.2-3d-animations",
+      "stars": 23,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 9290,
+      "language": "JavaScript",
+      "created": "2026-11-13",
+      "updated": "2026-11-14",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 40,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/CY160909/status/2123606505484079197"
+      ],
+      "fetched_at": "2026-12-25T08:12:59.413773+00:00",
+      "path": "entries/3d-motion/az9713-fable-5.2-3d-animations.md",
+      "summary": "13系列の100種類のThree.jsアニメーションと100種類の芸術表現を閲覧できる。アニメーションの短いサンプルは音付き。テーマを入力してCopy promptを押すと、スタイルのソース、描画用・音響用のコードを含むプロンプトをコピーできる。プレイヤーにはSRTによるタイミング調整、WebM録画、WAV保存の機能が"
+    },
+    {
       "name": "Polymour",
       "genre": "3d-motion",
       "url": "https://github.com/xirtus/polymour",
@@ -15776,6 +15807,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/alton47-threejs-skills.md",
       "summary": "ブラウザー向け3Dシーンの実装時に、レンダラー、カメラ、照明、GLTF読み込み、GLSLシェーダー、描画負荷の計測などのガイドを参照できる。"
+    },
+    {
+      "name": "pixel-stack-skill",
+      "genre": "3d-motion",
+      "url": "https://github.com/nativejie/pixel-stack-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者が一通りの動作を確認した環境はClaude Codeのみ。Codexなど他のエージェントでの動作はREADME上で未確認。作者は人物の顔がブロック状になりやすいと説明している。",
+      "repo": "nativejie/pixel-stack-skill",
+      "stars": 23,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 10761,
+      "language": "JavaScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133374116854136906"
+      ],
+      "fetched_at": "2026-12-25T08:13:51.896081+00:00",
+      "path": "entries/3d-motion/nativejie-pixel-stack-skill.md",
+      "summary": "レシピから16方向のスプライトシート、6視点の確認画像、積層画像、メタデータを生成する。地面の影シートや発光レイヤーも扱う。既存のOBJと非圧縮GLBも入力できる。"
     },
     {
       "name": "BrickFlow",
@@ -44150,6 +44212,22 @@
       "path": "articles/2026-11-02-author-care-grounded-recursive-self-improvement-for-production-customer-service-agents.md"
     },
     {
+      "name": "CARGO: Capacity-Aligned Routing via Generated Orders for the k-Delivery Traveling Salesman Problem",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.40635",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136369197294723195"
+      ],
+      "fetched_at": "2026-12-25T08:05:24.327407+00:00",
+      "path": "articles/2026-12-24-author-cargo-capacity-aligned-routing-via-generated-orders-for-the-k-delivery-traveling.md"
+    },
+    {
       "name": "CAT4D: Create Anything in 4D with Multi-View Video Diffusion Models",
       "genre": "article",
       "url": "https://arxiv.org/abs/2411.18613",
@@ -46562,6 +46640,22 @@
       "path": "articles/2026-12-07-author-copilot-ai-claude-code.md"
     },
     {
+      "name": "CoreCalc: A Core Sequent Calculus Tool",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.41391",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136369067535548420"
+      ],
+      "fetched_at": "2026-12-25T08:05:33.474085+00:00",
+      "path": "articles/2026-12-24-author-corecalc-a-core-sequent-calculus-tool.md"
+    },
+    {
       "name": "Covert underperformance on safety research tasks",
       "genre": "article",
       "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
@@ -46791,6 +46885,22 @@
       ],
       "fetched_at": "2026-12-23T12:16:13.204454+00:00",
       "path": "articles/2026-12-22-author-dagl-direction-aware-global-local-modeling-for-atmospheric-temporal-super-resolu.md"
+    },
+    {
+      "name": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.41086",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136367268179177929"
+      ],
+      "fetched_at": "2026-12-25T08:06:31.969838+00:00",
+      "path": "articles/2026-12-24-author-daimon-label-free-transfer-learning-for-interatomic-potentials-and-electronic-co.md"
     },
     {
       "name": "DARC: Disagreement-Aware Alignment via Risk-Constrained Decoding",
@@ -47434,6 +47544,22 @@
       "path": "articles/2026-08-12-author-do-you-see-what-you-draw-a-semantic-closed-loop-framework-for-holistic-evaluatio.md"
     },
     {
+      "name": "Do not Abstain! Identify and Solve the Uncertainty",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2506.00780",
+      "published": "2025-06-01",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136365405757231149"
+      ],
+      "fetched_at": "2026-12-25T08:07:53.703555+00:00",
+      "path": "articles/2025-06-01-author-do-not-abstain-identify-and-solve-the-uncertainty.md"
+    },
+    {
       "name": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
       "genre": "article",
       "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
@@ -47628,6 +47754,22 @@
       ],
       "fetched_at": "2026-12-21T19:41:08.548778+00:00",
       "path": "articles/2026-08-22-author-ep223-ollama-vs-vllm-vs-sglang.md"
+    },
+    {
+      "name": "ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.40333",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136365623835828525"
+      ],
+      "fetched_at": "2026-12-25T08:07:42.832214+00:00",
+      "path": "articles/2026-12-24-author-era-rail-training-free-rail-surface-defect-segmentation-with-independent-region.md"
     },
     {
       "name": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
@@ -48078,6 +48220,24 @@
       ],
       "fetched_at": "2026-12-23T20:14:46.022636+00:00",
       "path": "articles/2026-12-21-author-exploited-behind-cursor-and-all-major-ai-ides-are-vulnerable-to-zero-click-rce.md"
+    },
+    {
+      "name": "Exploring Decision Models, Part 2: Testing Gemini Decision 2",
+      "genre": "article",
+      "url": "https://dev.to/googleai/exploring-decision-models-part-2-testing-gemini-decision-2-j47",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者の実験結果の再現性は未確認。評価データ全体や実行コードは記事本文では確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133452681427705928"
+      ],
+      "fetched_at": "2026-12-25T08:18:18.187817+00:00",
+      "path": "articles/2026-12-16-author-exploring-decision-models-part-2-testing-gemini-decision-2.md"
     },
     {
       "name": "FBI says Artex AI open source hacking tool used to breach networks in ‘under three hours’",
@@ -57306,6 +57466,24 @@
       "path": "articles/2026-11-11-author-nvidia-s-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang.md"
     },
     {
+      "name": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.39938",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。報告された報酬改善は代理評価モデルによる測定を含む。実際の読者行動への効果は未確認で、著者もオンラインA/Bテストの必要性を指摘している。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136368551774589267"
+      ],
+      "fetched_at": "2026-12-25T08:06:05.422567+00:00",
+      "path": "articles/2026-12-23-author-ooco-objective-oriented-content-optimization-on-discrete-symbolic-manifolds.md"
+    },
+    {
       "name": "OPT-Zero: Data-Free Fine-Tuning of Language Models for Optimization Modeling",
       "genre": "article",
       "url": "https://arxiv.org/abs/2609.34205",
@@ -59637,6 +59815,22 @@
       "path": "articles/2026-11-12-author-raster-to-pixel.md"
     },
     {
+      "name": "Rate, class, and the missing conserved quantity in language models: contraction, metastability and a measured memory horizon",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.07486",
+      "published": "2026-12-04",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136368895434936418"
+      ],
+      "fetched_at": "2026-12-25T08:05:45.575990+00:00",
+      "path": "articles/2026-12-04-author-rate-class-and-the-missing-conserved-quantity-in-language-models-contraction-met.md"
+    },
+    {
       "name": "Reason over time-series data with OpenTSLM on Amazon SageMaker JumpStart",
       "genre": "article",
       "url": "https://aws.amazon.com/blogs/machine-learning/reason-over-time-series-data-with-opentslm-on-amazon-sagemaker-jumpstart/",
@@ -60072,6 +60266,22 @@
       ],
       "fetched_at": "2026-12-24T20:24:31.917652+00:00",
       "path": "articles/2026-03-06-author-revenuecat-paywalls-exit-offer-app-review.md"
+    },
+    {
+      "name": "Reversing the Matthew Split in KV Retention",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.41245",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136370493686948243"
+      ],
+      "fetched_at": "2026-12-25T08:05:08.759954+00:00",
+      "path": "articles/2026-12-24-author-reversing-the-matthew-split-in-kv-retention.md"
     },
     {
       "name": "Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents",
@@ -61058,6 +61268,22 @@
       "path": "articles/2026-11-13-author-self-improvement-memory-enables-continual-recursive-self-improvement.md"
     },
     {
+      "name": "Self-Supervised Discovery of Useful Theorems in Formal Axiomatic Systems",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2606.28747",
+      "published": "2026-06-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136366370317029475"
+      ],
+      "fetched_at": "2026-12-25T08:06:51.580414+00:00",
+      "path": "articles/2026-06-27-author-self-supervised-discovery-of-useful-theorems-in-formal-axiomatic-systems.md"
+    },
+    {
       "name": "SelfIE: Self-Interpretation of Large Language Model Embeddings",
       "genre": "article",
       "url": "https://arxiv.org/html/2403.10949v2",
@@ -61090,6 +61316,22 @@
       ],
       "fetched_at": "2026-12-25T07:27:17.731221+00:00",
       "path": "articles/2026-11-17-author-sensenova-loop-9b-official-release-deeper-computation-with-fewer-parameters.md"
+    },
+    {
+      "name": "Sequential Lossy Compression with Self-Adaptive Perception Loss Function",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2502.10628",
+      "published": "2025-02-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136365233711038565"
+      ],
+      "fetched_at": "2026-12-25T08:08:04.247257+00:00",
+      "path": "articles/2025-02-15-author-sequential-lossy-compression-with-self-adaptive-perception-loss-function.md"
     },
     {
       "name": "Sergey Brin (Google & Alphabet) – Google Origins and AI Futures",
@@ -61426,6 +61668,22 @@
       "path": "articles/2026-11-02-author-sparks-of-weight-space-programming-llms-can-natively-read-write-neural-network-w.md"
     },
     {
+      "name": "Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.12081",
+      "published": "2026-12-07",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136364839652020270"
+      ],
+      "fetched_at": "2026-12-25T08:08:11.640425+00:00",
+      "path": "articles/2026-12-07-author-spartan-an-io-aware-block-sparse-kernel-for-transformer-mlp-inference-on-a100-an.md"
+    },
+    {
       "name": "SpecOPD: Branch-Parallel On-Policy Distillation for Speculative Decoding",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.02846",
@@ -61496,6 +61754,22 @@
       ],
       "fetched_at": "2026-12-24T11:09:40.359450+00:00",
       "path": "articles/2026-12-15-author-spillkv-gpu-llm.md"
+    },
+    {
+      "name": "Stabilizing Off-Policy Training for Long-Horizon LLM Agents via Turn-Level Importance Sampling and Clipping-Triggered Normalization",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2511.20718",
+      "published": "2025-11-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136368727654285314"
+      ],
+      "fetched_at": "2026-12-25T08:05:55.261260+00:00",
+      "path": "articles/2025-11-25-author-stabilizing-off-policy-training-for-long-horizon-llm-agents-via-turn-level-impor.md"
     },
     {
       "name": "Staking Mechanism of the BTTC Network",
@@ -66868,6 +67142,22 @@
       ],
       "fetched_at": "2026-12-03T22:23:29.292211+00:00",
       "path": "articles/2026-11-11-author-ai.md"
+    },
+    {
+      "name": "グループウェアをオンプレミスで構築する｜データベースなしの PHP で自社サーバーに置く設計",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-17-groupware-on-premise-jisha-server-php.html",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2133451154201706625"
+      ],
+      "fetched_at": "2026-12-25T08:18:51.046048+00:00",
+      "path": "articles/2026-12-17-author-php.md"
     },
     {
       "name": "ゲームNPCに会話・記憶・音声を加えるための8つのオープンソースプロジェクト",
@@ -100355,6 +100645,22 @@
       "summary": "画像の追加編集を重ねつつ未編集部分を保つ能力を測るAdd-and-Preserveベンチマークデータ。"
     },
     {
+      "name": "Addressed as an AI: The Input Format Decides Whether Language Models Describe Themselves as AI",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2609.25021",
+      "published": "2026-08-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136366358078087189"
+      ],
+      "fetched_at": "2026-12-25T08:07:09.801277+00:00",
+      "path": "articles/2026-08-09-author-addressed-as-an-ai-the-input-format-decides-whether-language-models-describe-the.md"
+    },
+    {
       "name": "AgentSafeEvo-Defender-Qwen3-14B-GGUF",
       "genre": "eval",
       "url": "https://huggingface.co/mradermacher/AgentSafeEvo-Defender-Qwen3-14B-GGUF",
@@ -100612,6 +100918,22 @@
       "fetched_at": "2026-12-15T06:56:33Z",
       "path": "models/eval/fieldsmodelorg-fm-pochi-32b-imo26.md",
       "summary": "数学の証明作成を目的とした32Bモデル。モデルカードは、IMO 2026の6問で21/42点、元IMO参加者による人手採点と報告している。これは作者側の評価報告で、独立実測ではない。"
+    },
+    {
+      "name": "Fine-Tuning Creates Confident Errors: Clarification Failure in Bengali - English Agricultural Question Answering",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.41120",
+      "published": "2026-11-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136366856927662087"
+      ],
+      "fetched_at": "2026-12-25T08:06:43.547701+00:00",
+      "path": "articles/2026-11-15-author-fine-tuning-creates-confident-errors-clarification-failure-in-bengali-english-ag.md"
     },
     {
       "name": "GLM-5.4-OBLITERATED",
@@ -100941,6 +101263,22 @@
       ],
       "fetched_at": "2026-12-21T13:16:22.621655+00:00",
       "path": "articles/2026-12-18-author-mistral-5-nano-vs-qfn3.8-merlin-w4a16-three.js-test.md"
+    },
+    {
+      "name": "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.41301",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136367431782211607"
+      ],
+      "fetched_at": "2026-12-25T08:06:24.192534+00:00",
+      "path": "articles/2026-12-24-author-murdokubench-interactive-multimodal-reasoning-with-verifiable-solutions.md"
     },
     {
       "name": "NemoChonk Mistral Nano bench：M5Uでのベンチマーク報告",
@@ -115707,6 +116045,30 @@
       "summary": "テキストプロンプトから画像を生成する（モデルカードの例は1024×1024、4ステップ、guidance_scale=1.0）。"
     },
     {
+      "name": "FLUX.2 [klein] 9B-KV",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-kv",
+      "model": "black-forest-labs/FLUX.2-klein-9b-kv",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度比は公式リポジトリの掲載値であり、測定機器や測定方法の詳細は当該解説に記載されていない。モデル利用にはHugging Faceのアクセス条件への同意が必要。商用・本番用途には別途ライセンスが必要。",
+      "downloads": 2928,
+      "likes": 245,
+      "created": "2026-03-09",
+      "updated": "2026-11-19",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133382949915562140"
+      ],
+      "fetched_at": "2026-12-25T08:16:14Z",
+      "path": "models/image-gen/black-forest-labs-flux.2-klein-9b-kv.md",
+      "summary": "公式カードによると、テキストからの画像生成と参照画像を使った編集に対応する。初回のノイズ除去で参照画像のKey/Valueを保存し、後続ステップで再利用する。9Bのフローモデルに8BのQwen3テキスト埋め込みモデルを組み合わせ、4推論ステップに蒸留されている。出力文字の歪みや指示との不一致が起こり得る。出典 http"
+    },
+    {
       "name": "G-STAR",
       "genre": "image-gen",
       "url": "https://huggingface.co/DAGroup-PKU/G-star",
@@ -116142,6 +116504,30 @@
       ],
       "fetched_at": "2026-12-25T01:46:04.303430+00:00",
       "path": "articles/2026-11-18-author-krea2-vs-minimax-h3-vs-z-image-turbo.md"
+    },
+    {
+      "name": "LiliPixel-V1-190M",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Pinkstack/LiliPixel-V1-190M",
+      "model": "Pinkstack/LiliPixel-V1-190M",
+      "license": "openmdw-1.1",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者のモデルカードではBF16推論に約1GBのメモリと説明。別途ダウンロードされるテキストエンコーダーやバッチサイズを含む総メモリ使用量は不明。",
+      "downloads": 1467,
+      "likes": 78,
+      "created": "2026-11-19",
+      "updated": "2026-12-03",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123610404601655807"
+      ],
+      "fetched_at": "2026-12-25T08:12:00Z",
+      "path": "models/image-gen/pinkstack-lilipixel-v1-190m.md",
+      "summary": "テキストから16×16、32×32、64×64のピクセルアートを生成。16・32pxは透過スプライト、64pxはRGBの場面画像に対応。64pxではプロンプト先頭に realistic photo, を付けるモードもある。作者は複雑な場面や多くの対象、文字生成に制約があると説明している。"
     },
     {
       "type": "model",
@@ -116929,6 +117315,22 @@
       "summary": "Qwen-Image-2.1用の物体除去LoRAとComfyUIワークフローを収録。配布者の説明では、マスクまたは指示文で指定した物体を除去し、背後を補完する用途。6または8ステップ版では対応する蒸留LoRAと組み合わせて使用する。記載された効果は配布者の説明であり、独立検証していない。"
     },
     {
+      "name": "PhotoPeel: Decomposing Photos into Multiple Layers",
+      "genre": "image-gen",
+      "url": "https://arxiv.org/abs/2612.11925",
+      "published": "2026-12-07",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133452681427705928"
+      ],
+      "fetched_at": "2026-12-25T08:18:33.957537+00:00",
+      "path": "articles/2026-12-07-author-photopeel-decomposing-photos-into-multiple-layers.md"
+    },
+    {
       "type": "link",
       "name": "Pixel Art Lighter",
       "genre": "image-gen",
@@ -117053,6 +117455,22 @@
       "fetched_at": "2026-12-21T23:11:46Z",
       "path": "models/image-gen/nomadoor-qwen-image-2.1-360-panorama-outpaint-lora.md",
       "summary": "配布者の説明では、Qwen-Image-2.1用の画像編集LoRA。2:1の正距円筒図法（ERP）キャンバスに配置した写真をもとに、緑色の領域を補完して360°パノラマを作り、左右の端がつながる出力を目指す。配布者のテストでは、ベースモデル単体でも緑色領域は補完でき、このLoRAの主な効果は左右の継ぎ目をより自然につな"
+    },
+    {
+      "name": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+      "genre": "image-gen",
+      "url": "https://arxiv.org/html/2612.18943v1",
+      "published": "2026-12-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133382949915562140"
+      ],
+      "fetched_at": "2026-12-25T08:15:53.428611+00:00",
+      "path": "articles/2026-12-11-author-qwen-image-2.1-a-general-fast-and-strong-open-image-generation-foundation-model.md"
     },
     {
       "type": "link",
@@ -147450,6 +147868,37 @@
       "fetched_at": "2026-12-20T19:39:14.932660+00:00",
       "path": "entries/model-serving/firelzrd-hiattn.md",
       "summary": "READMEによると、llama.cppのCUDAバックエンドにHIA（Hierarchical Indexed Attention）を加え、長いコンテキストの生成を高速化する構成です。古いKVキャッシュを索引化し、関連するセルを読み、それ以外は要約で代用すると説明されています。VRAMが不足する場合は古いセルをRAM"
+    },
+    {
+      "name": "huytd/llama.cpp",
+      "genre": "model-serving",
+      "url": "https://github.com/huytd/llama.cpp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEにはmoe-optの記載がなく、対象ブランチの変更内容、性能改善幅、実験条件は不明。READMEの手順は一般的なllama.cppの利用手順。",
+      "repo": "huytd/llama.cpp",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 427601,
+      "language": "C++",
+      "created": "2026-11-18",
+      "updated": "2026-11-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123598705232138613"
+      ],
+      "fetched_at": "2026-12-25T08:16:37.542444+00:00",
+      "path": "entries/model-serving/huytd-llama.cpp.md",
+      "summary": "READMEによると、LLM・VLMの推論、CLI実行、OpenAI互換APIサーバーの起動に対応する。整数量子化やCPUとGPUの混合推論も説明されている。"
     },
     {
       "name": "inferencekit-engines",
@@ -206532,6 +206981,24 @@
       "summary": "READMEによると、Anthropicのクローラー、Claude-Agent、Claude Code、および記載されたAnthropic IP範囲を対象にするL7 HTTP・エッジミドルウェア。User-Agent、CIDR、Signature-Agent、Originを判定でき、Express、Next.js Ed"
     },
     {
+      "name": "π1: Expanding the Horizon of Physical Autonomy",
+      "genre": "other",
+      "url": "https://www.pi.website/blog/pi1",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値は開発元の測定結果。π1の重みの公開条件は当該記事では確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/masahirochaen/status/2133396541910200454"
+      ],
+      "fetched_at": "2026-12-25T08:08:39.583338+00:00",
+      "path": "articles/2026-12-16-author-1-expanding-the-horizon-of-physical-autonomy.md"
+    },
+    {
       "type": "repo",
       "repo": "sp-yduck/overlaysubs",
       "name": "OverlaySubs — PC音声のリアルタイム翻訳オーバーレイ字幕",
@@ -218618,6 +219085,35 @@
       "summary": "LLMで二者の会話シナリオと台本を作成し、発話ごとに音声合成した後、MaAIで発話開始時刻や相づちを配置して、話者別チャンネルのステレオ音声と時間情報付き書き起こしを生成する。READMEは、生成物を全二重音声対話モデルの学習データに直接利用できると説明している。"
     },
     {
+      "name": "miskal",
+      "genre": "tts-audio",
+      "url": "https://github.com/freyavoiceai/miskal",
+      "repo": "freyavoiceai/miskal",
+      "stars": 18,
+      "forks": 3,
+      "open_issues": 1,
+      "size_kb": 237,
+      "language": "Rust",
+      "created": "2026-12-16",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 18,
+      "commits_90d": 18,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133398286035763496"
+      ],
+      "fetched_at": "2026-12-25T08:07:16.365967+00:00",
+      "path": "entries/tts-audio/freyavoiceai-miskal.md",
+      "summary": "Rust製のCPU音声認識ランタイム。WAVの文字起こし、JSONLによる一括処理、速度・メモリ測定、C API経由の音声認識を提供する。READMEによると実行時にPython、PyTorch、ONNXは不要。"
+    },
+    {
       "name": "muse-talk",
       "genre": "tts-audio",
       "url": "https://github.com/nyosegawa/muse-talk",
@@ -219342,6 +219838,28 @@
       ],
       "fetched_at": "2026-12-22T14:44:26.032767+00:00",
       "path": "articles/2026-12-17-author-duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-speech-mode.md"
+    },
+    {
+      "name": "EdgeIn-Omni-2B",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/EdgeInstant/EdgeIn-Omni-2B",
+      "model": "EdgeInstant/EdgeIn-Omni-2B",
+      "license": "cc-by-nc-sa-4.0",
+      "downloads": 14747,
+      "likes": 31,
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2133371514720493729"
+      ],
+      "fetched_at": "2026-12-25T08:13:10Z",
+      "path": "models/tts-audio/edgeinstant-edgein-omni-2b.md",
+      "summary": "テキスト・音声・画像・動画を入力し、テキストや音声を出力するモデル。公式READMEでは、発話中も入力を処理する全二重会話と音声セッション中のツール呼び出しを説明している。"
     },
     {
       "name": "Fish Audio Automatic Turn Detection Technical Report",
@@ -221061,6 +221579,30 @@
       "signup_required": false,
       "path": "models/tts-audio/m-a-p-yue2-3b.md",
       "summary": "歌詞・スタイルからボーカル付き楽曲を生成し、ABC譜面によるメロディ/コード編集も案内するYuE2。"
+    },
+    {
+      "name": "miskal-en",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/freyavoice/miskal-en",
+      "model": "freyavoice/miskal-en",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hugging Faceのモデルカード本文は取得できなかったため、公式サイトと公式READMEを参照。精度・速度・RAMの数値は作者測定。公式サイトには旧形式の.lct2、現行READMEには.fryの例があり、配布ファイルの版に合わせた指定が必要。",
+      "downloads": 149,
+      "likes": 22,
+      "created": "2026-12-15",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133398286035763496"
+      ],
+      "fetched_at": "2026-12-25T08:07:14Z",
+      "path": "models/tts-audio/freyavoice-miskal-en.md",
+      "summary": "CPUで音声を文字起こしする小型ASRモデル。作者によると約5.9 MBで、7種類の英語テストセットの平均WER 11.34%、CER 6.30%。別配布の言語モデル付き版ではWER 10.67%、CER 6.15%と報告されている。"
     },
     {
       "type": "model",
@@ -226929,6 +227471,37 @@
       "fetched_at": "2026-12-02T20:27:49.011481+00:00",
       "path": "entries/video-gen/lbh-123-ai-comfyui_minimax_h3_latent_upscaler.md",
       "summary": "Minimax H3の24チャンネルVAE潜在表現を、ニューラルネットワークで空間方向に拡大するComfyUIノードを提供。2D畳み込み版と3D畳み込み版があり、時間方向の扱いや計算量が異なる。別の3ノード構成「MMH3 Split Upscale」は、H3の音声・映像潜在表現を時間分割・空間タイルに分け、拡大解像度で"
+    },
+    {
+      "name": "ComfyUI MiniMax H3 Timeline Director",
+      "genre": "video-gen",
+      "url": "https://github.com/Songssx/ComfyUI-MiniMaxH3-TimelineDirector",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・画質・音声保持率は作者の報告で、独立実測は未確認。元投稿にあるWindowsのUTF-8パス対応と分段交接の調整は、提供READMEの範囲では確認できない。",
+      "repo": "Songssx/ComfyUI-MiniMaxH3-TimelineDirector",
+      "stars": 844,
+      "forks": 88,
+      "open_issues": 24,
+      "size_kb": 989,
+      "language": "Python",
+      "created": "2026-08-22",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 9,
+      "commits_90d": 15,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133452681427705928"
+      ],
+      "fetched_at": "2026-12-25T08:17:08.917840+00:00",
+      "path": "entries/video-gen/songssx-comfyui-minimaxh3-timelinedirector.md",
+      "summary": "MiniMax H3のテキスト・画像・音声参照による動画生成、動画編集、人物置換、動作転送、リップシンク、分割長尺生成を一つのワークフローで扱う。SelfLift二段階サンプリングとTela推論エンジンの利用にも対応するとREADMEは説明している。"
     },
     {
       "repo": "konlu/story-studio",
@@ -233435,6 +234008,22 @@
       "fetched_at": "2026-12-15T08:17:13.539234+00:00",
       "path": "models/video-gen/tenstrip-10eros-max.md",
       "summary": "モデルカードでは、v1.0を複数画像参照、または単一画像の開始・終了フレーム入力を主な用途とする動画生成モデルとして説明している。音声を参照して声質を扱うオプションにも言及がある。複数参照画像の反映精度向上とキャラクター間の衣装混在抑制は投稿者の告知内容であり、独立した比較結果は確認できていない。"
+    },
+    {
+      "name": "A more helpful creative agent in Google Flow",
+      "genre": "video-gen",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133452681427705928"
+      ],
+      "fetched_at": "2026-12-25T08:18:30.037753+00:00",
+      "path": "articles/2026-12-15-author-a-more-helpful-creative-agent-in-google-flow.md"
     },
     {
       "name": "AI Comic Builder",
