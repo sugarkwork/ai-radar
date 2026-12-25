@@ -1,5 +1,5 @@
 {
-  "count": 8137,
+  "count": 8160,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -2075,6 +2075,37 @@
       "fetched_at": "2026-12-12T09:46:37.835470+00:00",
       "path": "entries/3d-motion/patriciogonzalezvivo-glslviewer.md",
       "summary": "公式READMEによると、glslViewerはUIなしで2D/3DのGLSLシェーダーを表示するコンソールベースのOpenGLサンドボックス。シェーダーの#include依存解決、PNG・BMP・JPG・TGA・HDR・GIF・MP4・MOVなどのテクスチャ読み込み、LST・PLY・OBJ・GLTFモデルの読み込み、"
+    },
+    {
+      "name": "TiXL (Tooll3)",
+      "genre": "3d-motion",
+      "url": "https://github.com/tixl3d/tixl",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには詳細な依存関係、最低ハードウェア要件、OS別の導入条件の記載がない。",
+      "repo": "tixl3d/tixl",
+      "stars": 5288,
+      "forks": 293,
+      "open_issues": 152,
+      "size_kb": 995991,
+      "language": "C#",
+      "created": "2017-06-17",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/0xCarrera/status/2136235598083981460"
+      ],
+      "fetched_at": "2026-12-25T01:55:36.831813+00:00",
+      "path": "entries/3d-motion/tixl3d-tixl.md",
+      "summary": "リアルタイム描画、ノードベースの手続き型コンテンツ生成、キーフレームアニメーションと編集を組み合わせる。作者は音声連動VJ素材の制作、フラグメント・コンピュートシェーダー開発、MIDI・OSC・Spout等の入力、色補正、スコープ、トーンマッピング、単独実行ファイルの書き出しを紹介している。"
     },
     {
       "name": "CoTracker3",
@@ -7809,6 +7840,37 @@
       "summary": "境界のない3D都市の生成を目的とする構成モデル。READMEは、レイアウト、背景要素、個々の建物向けの学習済みジェネレーターと、OSM／GoogleEarthデータセットを案内している。反復デモまたはCLIで推論でき、どちらも画像をパッチに分割する引数を備える。"
     },
     {
+      "name": "CRM — Convolutional Reconstruction Model",
+      "genre": "3d-motion",
+      "url": "https://github.com/thu-ml/CRM",
+      "repo": "thu-ml/CRM",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "約10秒という投稿の記述について、READMEは10秒と説明するが、GPUや計測範囲は明記していない。READMEではローカル版のUVテクスチャ処理はデモより生成時間が長いと説明されている。低メモリGPU向け推論最適化は未完了と記載。",
+      "stars": 705,
+      "forks": 54,
+      "open_issues": 26,
+      "size_kb": 4594,
+      "language": "Python",
+      "created": "2024-03-10",
+      "updated": "2024-11-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133645911133724690"
+      ],
+      "fetched_at": "2026-12-25T01:56:38.319086+00:00",
+      "path": "entries/3d-motion/thu-ml-crm.md",
+      "summary": "画像からテクスチャ付き3Dメッシュを生成する。CLIは前処理画像、生成した6視点画像とCCM、OBJ形式の3Dモデルを出力する。公式実装はUVテクスチャを使用する。著者によればHugging Faceデモは頂点色を使用し、公式実装のUV処理には追加の生成時間がかかる。多視点画像生成とCCM生成の学習スクリプトも提供する"
+    },
+    {
       "name": "Cycles",
       "genre": "3d-motion",
       "url": "https://github.com/blender/cycles",
@@ -8288,6 +8350,35 @@
       "fetched_at": "2026-12-23T22:07:27.927004+00:00",
       "path": "entries/3d-motion/macad3d-macad3d.md",
       "summary": "模型の設計・配置、透視図の出力、印刷・レーザー切断・切削・フォトエッチング用の元データ生成。公式READMEが説明する機能で、加工結果の再現性は未確認。"
+    },
+    {
+      "name": "Fabric",
+      "genre": "3d-motion",
+      "url": "https://github.com/Fabric-Project/Fabric",
+      "repo": "Fabric-Project/Fabric",
+      "stars": 617,
+      "forks": 35,
+      "open_issues": 80,
+      "size_kb": 183616,
+      "language": "Swift",
+      "created": "2025-04-28",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "commits_30d": 61,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2123385810959413378"
+      ],
+      "fetched_at": "2026-12-25T01:53:22.196322+00:00",
+      "path": "entries/3d-motion/fabric-project-fabric.md",
+      "summary": "READMEでは、ノードを組み合わせた3Dグラフィックス、画像処理、音声反応型シーン、画像・動画解析の制作を紹介している。PBR、シェーダーのライブ編集、GPU Compute、画像ベース照明、3Dモデル読み込み、ローカルLLM呼び出しなどを挙げている。制作したシーンはSDKを通じて他のアプリに組み込めるとしている。"
     },
     {
       "name": "Physika",
@@ -14030,6 +14121,35 @@
       "fetched_at": "2026-12-23T22:49:15.304935+00:00",
       "path": "entries/3d-motion/fanegg-nanorelive.md",
       "summary": "READMEによると、動画から編集可能な4D Gaussianシーンを構築し、撮影後に視点と再生時刻を独立して変更できる。ブラウザビューアには録画、物体編集、MP4出力の案内がある。デモの出力は無音の832×480動画。"
+    },
+    {
+      "name": "WrapFit Rig",
+      "genre": "3d-motion",
+      "url": "https://github.com/criel2019/wrapfit-rig",
+      "repo": "criel2019/wrapfit-rig",
+      "stars": 33,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 8478,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 13,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133593070574715188"
+      ],
+      "fetched_at": "2026-12-25T02:03:57.636942+00:00",
+      "path": "entries/3d-motion/criel2019-wrapfit-rig.md",
+      "summary": "原本リグの体のスキニングを人型GLBへ転写し、編集可能なBlenderリグとベイク済みglTFアニメーション1本を生成する。標準人型ボーン名は自動対応付けされる。Blender内で関節を移動した後、指定位置を維持してウェイトと補正を再計算できる。補助ボーンとポーズ補正シェイプキーの転写も設定可能。衣服衝突、布シミュレー"
     },
     {
       "name": "ZeroChrome",
@@ -49284,6 +49404,24 @@
       "path": "articles/2026-11-14-author-indiaai-backed-chariot-launches-speech-ai-model-that-understands-context-across.md"
     },
     {
+      "name": "Inside India’s scramble for AI independence",
+      "genre": "article",
+      "url": "https://www.technologyreview.com/2025/07/04/1119705/inside-indias-scramble-for-ai-independence/",
+      "published": "2025-07-04",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル性能や学習費用の比較は記事中の報告・発言に基づく。独立した再現性検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2123361657405538804"
+      ],
+      "fetched_at": "2026-12-25T01:53:50.820286+00:00",
+      "path": "articles/2025-07-04-author-inside-india-s-scramble-for-ai-independence.md"
+    },
+    {
       "name": "Inside the Codex sandbox",
       "genre": "article",
       "url": "https://openai.com/index/inside-the-codex-sandbox/",
@@ -61645,6 +61783,22 @@
       "path": "articles/2026-12-21-author-zotero-11.md"
     },
     {
+      "name": "[Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud",
+      "genre": "article",
+      "url": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133623267785372070"
+      ],
+      "fetched_at": "2026-12-25T02:00:53.099816+00:00",
+      "path": "articles/2026-12-16-author-full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud.md"
+    },
+    {
       "name": "[MiniMax H3] Emotions",
       "genre": "article",
       "url": "https://www.reddit.com/r/StableDiffusion/comments/1ypoud7/minimax_h3_emotions/",
@@ -73050,6 +73204,35 @@
       "summary": "READMEでは、DeepSeek HarnessにIMボットを接続し、1つのプラグイン設定画面で複数チャネルのボットを管理すると説明されている。組み込みチャネルとして、飛書、微信、钉钉、企業微信、企業微信アプリ、QQ、Slack、Telegram、Discord、WhatsApp、iMessageを列挙。各チャネルの"
     },
     {
+      "name": "claude-devtools",
+      "genre": "coding-agent",
+      "url": "https://github.com/matt1398/claude-devtools",
+      "repo": "matt1398/claude-devtools",
+      "stars": 4102,
+      "forks": 318,
+      "open_issues": 54,
+      "size_kb": 108150,
+      "language": "TypeScript",
+      "created": "2026-02-07",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 6,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2133614613564694634"
+      ],
+      "fetched_at": "2026-12-25T01:55:21.253911+00:00",
+      "path": "entries/coding-agent/matt1398-claude-devtools.md",
+      "summary": "README によると、ファイルパスと内容、検索結果、編集差分、ツール入出力、サブエージェントの実行ツリーを表示できる。ターンごとのトークン内訳、プロジェクトメモリの閲覧、Markdown・JSON・プレーンテキストへのエクスポート、SSH 経由のリモートセッション閲覧にも対応する。API キーやラッパーは不要とされる"
+    },
+    {
       "name": "container-use",
       "genre": "coding-agent",
       "url": "https://github.com/dagger/container-use",
@@ -76607,6 +76790,35 @@
       "fetched_at": "2026-12-22T05:12:21.616318+00:00",
       "path": "entries/coding-agent/seo-skills-seo-audit-skill.md",
       "summary": "公式READMEによると、CLI、Electronデスクトップアプリ、Claude Code Skillとして提供され、398ルール・20カテゴリでSEO監査を行う。出力形式はConsole、JSON、HTML、Markdown、LLM向けXML。Core Web Vitalsの測定にはPlaywrightを使う。監査"
+    },
+    {
+      "name": "cook",
+      "genre": "coding-agent",
+      "url": "https://github.com/Leonxlnx/cook",
+      "repo": "Leonxlnx/cook",
+      "stars": 1274,
+      "forks": 94,
+      "open_issues": 1,
+      "size_kb": 28,
+      "language": "JavaScript",
+      "created": "2026-10-31",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xCarrera/status/2136235598083981460"
+      ],
+      "fetched_at": "2026-12-25T01:54:14.177303+00:00",
+      "path": "entries/coding-agent/leonxlnx-cook.md",
+      "summary": "Claude CodeやCodex向けのスキル。参照画像をショットごとに整理し、制作、静止画レンダリング、比較、評価、修正を反復する手順を提供する。READMEでは3D世界、映像、ゲーム、UIなどを用途として挙げている。各ラウンドで静止画を提示し、最終動画は利用者の承認後にレンダリングする設計。"
     },
     {
       "name": "Mini-Coding-Agent",
@@ -110142,6 +110354,24 @@
       "fetched_at": "2026-12-15T07:04:15Z",
       "path": "models/image-gen/felldude-minimaximage_hdr_diffusers_vae.md",
       "summary": "MiniMax-H3の画像再構成・強調向けHDR VAEとして配布されている。モデルカードは、ベースVAEとの比較で勾配エネルギーや高周波成分の保持が増えたと説明する一方、画素誤差や色差はベースVAEの方が小さいと報告している。これらは配布者掲載の評価結果であり、独立検証済みの効果ではない。"
+    },
+    {
+      "name": "Minimax H3 Image Model filter finally added to Civitai",
+      "genre": "image-gen",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1y05mo5/minimax_h3_image_model_filter_finally_added_to/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "フィルター追加時期は返信で異論がある。Civitaiのモデル一覧は取得できず、追加日時と現行の分類状態は公式資料で確認できなかった。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123379303463481699"
+      ],
+      "fetched_at": "2026-12-25T01:54:04.905746+00:00",
+      "path": "articles/2026-11-19-author-minimax-h3-image-model-filter-finally-added-to-civitai.md"
     },
     {
       "name": "Moss Image NSFW Uncensored LoRA",
@@ -163034,6 +163264,37 @@
       "summary": "CT画像またはMR画像から解剖学的構造をセグメンテーションする。READMEでは、標準タスク total は117クラス、total_mr はMR画像の50クラスと説明されている。"
     },
     {
+      "name": "Stream Tube",
+      "genre": "other",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のメモリ使用量比較は添付READMEでは確認できず、掲載内容から除外。広告非表示などの動作は作者の説明に基づく。コメント投稿にはブラウザーセッションの接続が必要とREADMEに記載されている。",
+      "repo": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "stars": 3174,
+      "forks": 341,
+      "open_issues": 165,
+      "size_kb": 18305,
+      "language": "Rust",
+      "created": "2026-11-22",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2133627284850634809"
+      ],
+      "fetched_at": "2026-12-25T01:51:32.383071+00:00",
+      "path": "entries/other/avaneesh-inamdar-stream-tube-desktop.md",
+      "summary": "作者の説明によると、4Kまでの動画再生、画中画、バックグラウンド再生、動画・Shortsのダウンロード、字幕設定、SponsorBlockによるスポンサー区間のスキップに対応する。"
+    },
+    {
       "name": "Open Source Face Recognition SDK",
       "genre": "other",
       "url": "https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK",
@@ -163221,6 +163482,37 @@
       "fetched_at": "2026-12-15T20:22:07.356062+00:00",
       "path": "entries/other/bigdawnghost-wenyi.md",
       "summary": "書籍や長文を翻訳するデスクトップアプリ、CLI、セルフホストWebワークスペースを提供。EPUB、DOCX、HTML、FB2、TXT、Markdownなどを扱い、翻訳、推敲、全体の校正、各種形式へのエクスポートを行う。EPUBは元のスタイル、画像、目次、リンクを可能な範囲で保持するとREADMEに記載。"
+    },
+    {
+      "name": "DreamCraft3D",
+      "genre": "other",
+      "url": "https://github.com/deepseek-ai/DreamCraft3D",
+      "repo": "deepseek-ai/DreamCraft3D",
+      "stars": 3046,
+      "forks": 363,
+      "open_issues": 35,
+      "size_kb": 69474,
+      "language": "Python",
+      "created": "2023-10-23",
+      "updated": "2025-04-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133638367992533028"
+      ],
+      "fetched_at": "2026-12-25T02:01:00.935571+00:00",
+      "path": "entries/other/deepseek-ai-dreamcraft3d.md",
+      "summary": "参照画像とプロンプトを入力し、形状の生成、形状の精 refinement、テクスチャの精 refinement を段階的に行う。テクスチャ付きメッシュをOBJとMTLとして出力できる。著者は視点依存の拡散モデルとシーン専用のDreamBoothを使い、視点間の整合性と表面の品質を改善すると説明している。"
     },
     {
       "name": "Comic Translate",
@@ -168952,6 +169244,37 @@
       "fetched_at": "2026-11-25T10:18:51.837325+00:00",
       "path": "entries/other/gazebosim-gz-sim.md",
       "summary": "ロボットや環境のシミュレーション向けに、複数の物理エンジン、3D描画、レーザー・カメラ・IMU・GPSなどのセンサーとノイズモデル、プラグイン、GUI、コマンドライン操作を提供するとREADMEに記載されています。"
+    },
+    {
+      "name": "free-vpn-anti-rkn",
+      "genre": "other",
+      "url": "https://github.com/Hidashimora/free-vpn-anti-rkn",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとリスト31は更新停止した最終成功コピーで、stale扱い。公開ノードの稼働率・信頼性・安全性は確認できない。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Hidashimora/free-vpn-anti-rkn",
+      "stars": 1580,
+      "forks": 181,
+      "open_issues": 4,
+      "size_kb": 1772095,
+      "language": "HTML",
+      "created": "2026-02-11",
+      "updated": "2026-11-09",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123384543243653228"
+      ],
+      "fetched_at": "2026-12-25T02:01:12.870199+00:00",
+      "path": "entries/other/hidashimora-free-vpn-anti-rkn.md",
+      "summary": "VLESS、Trojan、VMess、Shadowsocks、Hysteriaの設定を対象に、重複を除き、元リスト全体から均等に選んだ購読リストを提供する。短縮版は最大300件、拡張版は対象ソースで最大500件。GitHub PagesまたはREADMEの一覧から購読URLを取得できる。"
     },
     {
       "name": "HomeTube",
@@ -175033,6 +175356,37 @@
       "fetched_at": "2026-12-08T21:48:35.331184+00:00",
       "path": "entries/other/thisal-d-pytube-downloader.md",
       "summary": "公式READMEによると、YouTubeの単体動画またはプレイリストのダウンロードを行うデスクトップアプリ。複数形式（MP4、MP3など）と144p〜8Kの画質選択、進捗表示、同時ダウンロード、設定に基づく自動ダウンロード、保存ファイルのフォルダ整理を機能として挙げている。これらはREADMEの説明であり、独立した動作"
+    },
+    {
+      "name": "Skyward",
+      "genre": "other",
+      "url": "https://github.com/kirklin/skyward",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Recovery中のadbは端末側の認証不要でrootシェルにアクセスできる。READMEによれば設定で無効化可能。ブートローダーの事前解錠が必要。構築中の18機種は実機未確認と作者が明記している。",
+      "repo": "kirklin/skyward",
+      "stars": 781,
+      "forks": 334,
+      "open_issues": 71,
+      "size_kb": 42326,
+      "language": "Rust",
+      "created": "2026-10-25",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 40,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Ryrenz/status/2123388070338740349"
+      ],
+      "fetched_at": "2026-12-25T02:00:09.066139+00:00",
+      "path": "entries/other/kirklin-skyward.md",
+      "summary": "Rust製のAndroid Recovery。デュアルブート、データ復号、パッケージ導入、バックアップと復元、ファイル管理、root端末、オンライン更新を備えるとREADMEに記載。対応端末表にはXiaomi 17 Ultra、13 Ultra、15 Pro、REDMI K60 Proのテスト済みシステム版が掲載されて"
     },
     {
       "name": "HarmoChrono",
@@ -189483,6 +189837,37 @@
       "summary": "READMEによると、既知のAnthropic関連ネットワークをnftablesまたはCloudflare WAFで遮断する設定を提供する。プレーンテキストのIP一覧、nftables設定、Cloudflare向けルールとIPリスト用CSVが含まれる。READMEはnftables設定について、ホスト宛ての全ポート・プ"
     },
     {
+      "name": "ElasticDino",
+      "genre": "other",
+      "url": "https://github.com/odusseys/ElasticDino",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "DINOv3の利用にはMetaのアクセス条件への同意と認証が必要。リポジトリのライセンスは取得済み情報では不明。no-reg版は本番利用非推奨と作者が記載。 GitHub APIでライセンスを確認できていません。",
+      "repo": "odusseys/ElasticDino",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 79821,
+      "language": "Jupyter Notebook",
+      "created": "2025-05-14",
+      "updated": "2026-11-13",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123363655974572171"
+      ],
+      "fetched_at": "2026-12-25T02:05:11.541722+00:00",
+      "path": "entries/other/odusseys-elasticdino.md",
+      "summary": "READMEではDINOv2・DINOv3のSmall版を使った画像特徴の取得例を提供する。掲載例の出力形状は (1, 384, 256, 256)。RGB画像またはPyTorchテンソルを入力でき、出力には常にバッチ次元が残る。"
+    },
+    {
       "name": "Hands-On Large Language Models",
       "genre": "other",
       "url": "https://github.com/Sumanth077/Hands-On-Large-Language-Models",
@@ -191814,6 +192199,30 @@
       "fetched_at": "2026-12-24T17:32:29.491999+00:00",
       "path": "models/other/studioyebisu-ship-it-edama-petit-0.1-31b-a3b-roleplay-ja-gguf.md",
       "summary": "配布者は日本語ロールプレイ向けモデルのGGUF配布物として案内しています。対象リポジトリのREADMEを取得できず、具体的な機能説明は確認できていません。"
+    },
+    {
+      "name": "ElasticDino 3 32-S",
+      "genre": "other",
+      "url": "https://huggingface.co/odusseys/elasticdino-3-32-S",
+      "model": "odusseys/elasticdino-3-32-S",
+      "license": "ElasticDinoの配布ライセンスは不明。基盤モデルはDINOv3 License。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ElasticDino自体の配布ライセンスはモデルカードと公式READMEに明記されていない。基盤のDINOv3には別途Metaのライセンスとアクセス条件がある。論文の性能比較は著者による報告であり、このDINOv3版で同じ速度・メモリ使用量が得られるかは未確認。",
+      "downloads": 8,
+      "likes": 1,
+      "created": "2026-11-06",
+      "updated": "2026-11-08",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123363655974572171"
+      ],
+      "fetched_at": "2026-12-25T02:05:16Z",
+      "path": "models/other/odusseys-elasticdino-3-32-s.md",
+      "summary": "RGB画像から256×256の密な特徴マップを生成するDINOv3 ViT-S/16-plus用アダプター。公式READMEの出力例は形状 (1, 384, 256, 256)。特徴マップはセグメンテーションや深度推定などの後段処理に利用できる。配布物自体がクラスラベルや深度画像を直接出力するとは記載されていない。[モ"
     },
     {
       "name": "FLUNG 8B",
@@ -194149,6 +194558,30 @@
       "fetched_at": "2026-12-24T11:13:16.636624+00:00",
       "path": "models/other/tencent-hy4.1-flash.md",
       "summary": "Tencentの説明では、テキストと画像を入力してテキストを生成する指示追従モデル。総パラメータ数220B、トークンあたりの有効パラメータ数は約12B、コンテキスト長は最大1,048,576トークン。Tencentは日常業務、フロントエンド開発、PC操作の改善を主張している。"
+    },
+    {
+      "name": "Voltron-1.3 Mini",
+      "genre": "other",
+      "url": "https://huggingface.co/Akahsizrr/voltron-1.3-mini",
+      "model": "Akahsizrr/voltron-1.3-mini",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は1.2比の改善と1.4の開発に言及しているが、指定配布先は1.3 Mini。性能値は配布者の報告であり独立検証は未実施。ライセンスはカードにLFM Open Licenseと記載されるが、この配布ツリーに独立したLICENSEファイルは見当たらず、具体的な利用条件は未確定。",
+      "downloads": 1130,
+      "likes": 27,
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133589285236519230"
+      ],
+      "fetched_at": "2026-12-25T02:04:36Z",
+      "path": "models/other/akahsizrr-voltron-1.3-mini.md",
+      "summary": "テキスト生成とチャット向けのモデル。配布者は競技プログラミング、数学、科学の質問応答、指示追従を用途として挙げている。BF16・thinking有効・16K出力予算での報告値はHumanEval pass@1 95.12%、MATH-500 94.40%、LiveCodeBench test6 pass@1 38.97"
     },
     {
       "name": "Weekly CEO Letter by Avid",
@@ -206998,6 +207431,30 @@
       "path": "articles/2026-12-20-author-irodori-tts-fast-decoder-rtx-5060-ti-cpu.md"
     },
     {
+      "name": "King Balance Preview",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/longyu1315/king-balance-preview",
+      "model": "longyu1315/king-balance-preview",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「Suno v6.1の2倍」は、作者が単一プロンプトで各5生成を比較したMuQ埋め込みの平均コサイン距離の比（King Balance 0.1867、Suno 0.0921、2.03倍）に対応する。編曲の多様性全般が2倍とする証拠は確認できない。音質改善は作者の報告であり、WildSongBenchの各指標はベースと近い値。ライセンスは独自条件のため利用前にLICENSEを確認。",
+      "downloads": 202,
+      "likes": 16,
+      "created": "2026-12-16",
+      "updated": "2026-12-17",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/SlipperyGem/status/2133620038104195561"
+      ],
+      "fetched_at": "2026-12-25T01:56:00Z",
+      "path": "models/tts-audio/longyu1315-king-balance-preview.md",
+      "summary": "音楽の説明文と歌詞を入力し、ボーカルを含む楽曲を生成するモデル。作者は空間的な音場、声の質感、楽器の忠実度を重視した追加学習と説明している。"
+    },
+    {
       "name": "KittenTTS 2",
       "genre": "tts-audio",
       "url": "https://huggingface.co/KittenML/kitten-tts-2",
@@ -207560,6 +208017,28 @@
       "fetched_at": "2026-12-17T02:46:41Z",
       "path": "models/tts-audio/salesforce-sovereign-intelligence-sov-transcribe-1.md",
       "summary": "モデルカードは、非ストリーミング音声認識（ASR）用として、音声の文字起こしに加え、自然言語の指示で逐語・整文、句読点、大文字小文字、数値表記などを制御できると説明している。名前や専門用語などの文脈情報を与える使い方も記載されている。これらは提供者の説明であり、独立した性能評価ではない。"
+    },
+    {
+      "name": "Sirocco-ASR-v1",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/AI71ai/Sirocco-ASR-v1",
+      "model": "AI71ai/Sirocco-ASR-v1",
+      "license": "cc-by-nc-4.0",
+      "downloads": 6446,
+      "likes": 31,
+      "created": "2026-11-23",
+      "updated": "2026-12-09",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai71official/status/2133658540321743289"
+      ],
+      "fetched_at": "2026-12-25T02:01:27Z",
+      "path": "models/tts-audio/ai71ai-sirocco-asr-v1.md",
+      "summary": "録音されたアラビア語を句読点付きテキストに変換する。単語タイムスタンプ、信頼度スコア、数字表記、外国語のラテン文字表記を指定できる。話者分離、翻訳、ライブストリーミングは対象外。作者は6テストセット平均WER 19.35%、CER 6.91%と報告している。長い無音・雑音から存在しない語が生成される場合があり、短い音声"
     },
     {
       "name": "Sophon-Realtime v1",
@@ -213437,6 +213916,35 @@
       "summary": "知識系ショート動画（抖音で流行した「バイブ知識大賞」形式）を作るスキル。2モード: 「夜曲」＝抽象的で難解な知識を語る／「寓言」＝心理・行動のロジックを物語として見せる。"
     },
     {
+      "name": "RIFE ncnn Vulkan",
+      "genre": "video-gen",
+      "url": "https://github.com/nihui/rife-ncnn-vulkan",
+      "repo": "nihui/rife-ncnn-vulkan",
+      "stars": 1171,
+      "forks": 101,
+      "open_issues": 48,
+      "size_kb": 445084,
+      "language": "C",
+      "created": "2020-11-22",
+      "updated": "2024-01-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/softagencyxyz/status/2136233840314061249"
+      ],
+      "fetched_at": "2026-12-25T02:05:57.075370+00:00",
+      "path": "entries/video-gen/nihui-rife-ncnn-vulkan.md",
+      "summary": "2枚の画像から中間フレームを生成し、画像ディレクトリ単位の補間も行える。フレーム数、補間時刻、モデル、GPU、スレッド数を指定できる。READMEではFFmpegを使った動画補間手順も紹介している。"
+    },
+    {
       "name": "twigl",
       "genre": "video-gen",
       "url": "https://github.com/doxas/twigl",
@@ -215271,6 +215779,37 @@
       "summary": "小説・脚本を入力すると、Agent がストーリー分解 → 人物設定 → シーン素材 → 絵コンテ（分镜）まで自動生成する。"
     },
     {
+      "name": "Stickman Video Director（Muse 16画風版）",
+      "genre": "video-gen",
+      "url": "https://github.com/CryptoYuyyy02/stickman-video-director",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはMuse向け適配版。元投稿が述べるCodex・Claude Codeへの正式対応は、このREADMEだけでは対応範囲を確定できない。動画生成モデルの具体名、必須依存パッケージ、OS要件、API料金条件は不明。実用・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "CryptoYuyyy02/stickman-video-director",
+      "stars": 287,
+      "forks": 49,
+      "open_issues": 0,
+      "size_kb": 37730,
+      "language": "unknown",
+      "created": "2026-11-20",
+      "updated": "2026-11-28",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 6,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tutuMochi/status/2136233458003570737"
+      ],
+      "fetched_at": "2026-12-25T01:54:10.038140+00:00",
+      "path": "entries/video-gen/cryptoyuyyy02-stickman-video-director.md",
+      "summary": "Muse向けに、棒人間動画を場面ごとに生成し、ナレーション、BGM、編集まで進めるSkill。READMEでは動画モデルを使うA1–A8と、素材をレイヤー化してコードで動かすB1–B8の計16画風を紹介している。字幕の区間合わせやFFmpegによる連結も制作例に含まれる。"
+    },
+    {
       "name": "Duo",
       "genre": "video-gen",
       "url": "https://github.com/inclusionAI/Duo",
@@ -216579,6 +217118,35 @@
       "fetched_at": "2026-12-16T18:46:10.202066+00:00",
       "path": "entries/video-gen/hruiccc-ruic-pixel-explainer.md",
       "summary": "公式READMEでは、口播文案（一句一行）から、配音付きの20秒級MP4（1920×1080、30fps）、編集可能な工程、キーフレームを生成するパイプラインとして説明されている。コード描画ルートでは、Canvas上でシーンや字幕を時間に応じて描き、逐フレームで出力する。画像生成ルートでは、参照画像からキャラクター素材"
+    },
+    {
+      "name": "ComfyUI-MoBack",
+      "genre": "video-gen",
+      "url": "https://github.com/ShaoDingBao/ComfyUI-MoBack",
+      "repo": "ShaoDingBao/ComfyUI-MoBack",
+      "stars": 122,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 771,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 18,
+      "commits_90d": 18,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2133589605589164118"
+      ],
+      "fetched_at": "2026-12-25T02:06:23.895130+00:00",
+      "path": "entries/video-gen/shaodingbao-comfyui-moback.md",
+      "summary": "READMEによると、MoBack-Turbo Video Edit はテキスト、背景参照画像、編集済みキーフレームを使って動画背景を置換する。マスク不要と説明され、テキスト方式では被写体の再照明も行う。Task Aはテキスト、Task Bは背景画像1～3枚、Task Cは編集済みキーフレーム1～3枚を使用する。"
     },
     {
       "name": "Guanmo Studio",
@@ -218467,6 +219035,37 @@
       "fetched_at": "2026-12-22T11:19:48.529454+00:00",
       "path": "entries/video-gen/roycho87-nerdnotes.md",
       "summary": "MiniMax H3の長尺動画実験について、日付ごとの設定・プロンプト・結果、比較、うまくいかなかった実験を参照できる。READMEは、長い単一シーンでのドリフト対策として、各ショットに最初のクリップのフレームを固定する方法や、終盤だけ最後のフレームを加える方法などを紹介している。"
+    },
+    {
+      "name": "PixVerse-Omni",
+      "genre": "video-gen",
+      "url": "https://github.com/DAGroup-PKU/PixVerse-Omni",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはモデル重み、実行コード、インストール手順、依存関係、ハードウェア要件の記載がない。MITライセンス表記のモデル重みへの適用範囲は不明。投稿にある60秒の公開ベータ制限、音声生成、参照素材の上限は添付READMEでは確認できない。",
+      "repo": "DAGroup-PKU/PixVerse-Omni",
+      "stars": 22,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 7,
+      "language": "unknown",
+      "created": "2026-12-16",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133630808858542262"
+      ],
+      "fetched_at": "2026-12-25T02:01:00.188323+00:00",
+      "path": "entries/video-gen/dagroup-pku-pixverse-omni.md",
+      "summary": "作者のREADMEでは、テキスト・画像・複数形式の参照素材を用いた動画生成と編集に対応し、2Kで90秒のネイティブ生成が可能と説明している。公開サービスへのリンクも掲載されている。評価図の説明では、信頼区間の重なりや丸めた同点から統計的に有意な優位性は判断できないとしている。"
     },
     {
       "name": "cinematic-video",
@@ -221482,6 +222081,30 @@
       "fetched_at": "2026-12-21T01:59:12Z",
       "path": "models/video-gen/dataifyresearch-minimax-h3_singularity_v3.md",
       "summary": "MiniMax-H3を基にした画像条件付き動画生成モデル。モデルカードは、動き、映像の質感、複数参照画像、音声参照との互換性を意図した調整内容として説明している。これらは配布者の説明であり、独立検証済みの性能を意味しない。"
+    },
+    {
+      "name": "MiniMax-H3-AmaFloat",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/AmaLS367/MiniMax-H3-AmaFloat",
+      "model": "AmaLS367/MiniMax-H3-AmaFloat",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の比較結果は独立実測ではない。27.9%の削減はデノイズ中のピークVRAM（70.0→50.5 GB）に限定される。VAEをGPUに置くDiffusers例のピークは56.8 GB。24 GB A10ではシステムRAMからの転送を利用しており、GPUだけに収まることを意味しない。",
+      "downloads": 0,
+      "likes": 5,
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136224891947102635"
+      ],
+      "fetched_at": "2026-12-25T01:55:08Z",
+      "path": "models/video-gen/amals367-minimax-h3-amafloat.md",
+      "summary": "MiniMax H3のテキスト・先頭／末尾フレームからの音声付き動画生成用Transformerを、可逆圧縮した重みで実行できる。ComfyUI版とDiffusers版の2形式を配布。作者は両形式の全テンソルを復元して元の重みと一致したと報告している。Ref2VA用の重みは含まれない。"
     },
     {
       "name": "MiniMax-H3-Facial-Realism-CloseUp",
