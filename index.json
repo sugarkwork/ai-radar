@@ -1,5 +1,5 @@
 {
-  "count": 8945,
+  "count": 8963,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6896,6 +6896,37 @@
       "summary": "公式READMEによると、Web向けのリアルタイム3Dエンジンで、WebGL2ラスタライザー、パストレーサー、地形・植生・キャラクター・液体・車両・メディア出力のアドオン、MCPサーバーを備えます。エージェントはMCPサーバーを通じてJSON形式のシーンレシピ、ライト、フォグ、GLBアセット、モーションを扱い、PNGプ"
     },
     {
+      "name": "Spann3R",
+      "genre": "3d-motion",
+      "url": "https://github.com/HengyiWang/spann3r",
+      "repo": "HengyiWang/spann3r",
+      "license": "unknown",
+      "stars": 1150,
+      "language": "Python",
+      "created": "2024-09-11",
+      "updated": "2025-02-25",
+      "forks": 56,
+      "open_issues": 42,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 15368,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIではライセンスが不明。READMEに素材・コードのライセンス条件は記載されていない。実機での動作およびREADME記載の評価値は独立検証されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136409120886362170"
+      ],
+      "fetched_at": "2026-12-25T17:02:08.367575+00:00",
+      "path": "entries/3d-motion/hengyiwang-spann3r.md",
+      "summary": "READMEによると、画像列を処理して逐次的に3Dシーンを再構成し、カメラパラメータ推定にも対応する。Nerfstudio向け出力を作成し、READMEではsplatfactoでの学習とレンダリング手順も案内している。v1.01のChamfer distanceはREADMEに作者報告の表として掲載されている。"
+    },
+    {
       "name": "Three.js Awesome Graphics Agent Skills",
       "genre": "3d-motion",
       "url": "https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills",
@@ -9111,6 +9142,37 @@
       "fetched_at": "2026-12-20T22:14:29.208419+00:00",
       "path": "entries/3d-motion/teee000-roll-jepa.md",
       "summary": "手首カメラ画像、エンドエフェクタ姿勢、タスクIDから操作を予測する方策を学習する。LIBEROの40タスクを共同学習し、作者は最良チェックポイントで1,934/2,000回（96.70%）の成功を報告。推論経路は19.88M、学習モデル全体は23.18Mパラメータ。"
+    },
+    {
+      "name": "Any6D",
+      "genre": "3d-motion",
+      "url": "https://github.com/taeyeopl/Any6D",
+      "repo": "taeyeopl/Any6D",
+      "license": "unknown",
+      "stars": 524,
+      "language": "Jupyter Notebook",
+      "created": "2025-03-21",
+      "updated": "2025-08-31",
+      "forks": 48,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 105792,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub API上でunknownです。利用条件は確認できません。README記載の性能評価・頑健性は著者の説明で、独立した実測ではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136333617689506070"
+      ],
+      "fetched_at": "2026-12-25T17:17:29.871484+00:00",
+      "path": "entries/3d-motion/taeyeopl-any6d.md",
+      "summary": "単一のRGB-Dアンカー画像を使い、未知物体について新しいシーンでの6D姿勢とサイズを推定するフレームワークです。著者は、遮蔽、重なりのない視点、照明や環境の大きな違いを含む条件で評価したと説明しています。"
     },
     {
       "name": "Robust Weight Transfer for Blender",
@@ -11532,6 +11594,37 @@
       "summary": "公式READMEの説明では、複数の参照写真からリグ付き・テクスチャ付きの3Dキャラクターを作成し、GLB、FBX、USD形式などで出力する。対象出力先としてThree.js / WebGPU、Blender / Cycles、Unreal Engine、Directed Workbenchを挙げている。これらはREAD"
     },
     {
+      "name": "PhaseBetweener",
+      "genre": "3d-motion",
+      "url": "https://github.com/paulstarke/PhaseBetweener",
+      "repo": "paulstarke/PhaseBetweener",
+      "license": "unknown",
+      "stars": 219,
+      "language": "C++",
+      "created": "2023-05-22",
+      "updated": "2024-05-23",
+      "forks": 33,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 42240,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは研究・教育目的のみで、商用利用および再配布不可とされています。実行条件、依存関係、具体的な導入手順は添付READMEに記載がなく不明です。実機での動作確認は未実施です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136371389762281947"
+      ],
+      "fetched_at": "2026-12-25T17:13:26.421359+00:00",
+      "path": "entries/3d-motion/paulstarke-phasebetweener.md",
+      "summary": "キャラクターの現在姿勢から目標姿勢までのモーションを生成する手法です。READMEによると、周期オートエンコーダーが学習した位相信号で動きを分類し、複数のモーション専門家を組み合わせたネットワークが姿勢列を逐次予測します。"
+    },
+    {
       "name": "ESCAPEMENT — BlenderをPythonで駆動して制作した36秒の短編映像と再現用ツール群",
       "genre": "3d-motion",
       "url": "https://github.com/Leonxlnx/escapement",
@@ -13004,6 +13097,37 @@
       "fetched_at": "2026-12-25T06:49:48.934275+00:00",
       "path": "entries/3d-motion/return7-t-nano-live2d-studio.md",
       "summary": "作者によると、イラストをGeminiで38のRGBA部品に分割し、隠れた領域を補完できる。WebGL2の変形機構、レイヤー表示、髪の位置調整、表情操作、PSD・ZIPの入出力を備える。MediaPipeによるブラウザー内の顔追跡、マイクやMP3・WAVによる口パク、Electronの透明デスクトップ表示、OBSの透明ブ"
+    },
+    {
+      "name": "Motion Puzzle: Arbitrary Motion Style Transfer by Body Part",
+      "genre": "3d-motion",
+      "url": "https://github.com/DK-Jang/motion_puzzle",
+      "repo": "DK-Jang/motion_puzzle",
+      "license": "MIT",
+      "stars": 125,
+      "language": "Python",
+      "created": "2022-02-09",
+      "updated": "2022-09-28",
+      "forks": 16,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 19604,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは定量評価がTodoとして残っています。デモ実行にはデータセットと事前学習済みパラメータの取得が必要です。README記載の機能・効果は独立実測していません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136280781374853321"
+      ],
+      "fetched_at": "2026-12-25T17:19:42.435428+00:00",
+      "path": "entries/3d-motion/dk-jang-motion_puzzle.md",
+      "summary": "BVH形式のcontentモーションを保ちながら、styleモーションの特徴を全身または脚・胴・腕などの部位へ転送する手法です。READMEには、異なるstyleを部位ごとに指定する例と、2つのstyle間を補間する例があります。出力はBVH形式です。"
     },
     {
       "name": "PhysicsVAE",
@@ -16580,6 +16704,37 @@
       "fetched_at": "2026-12-22T14:21:33.041099+00:00",
       "path": "entries/3d-motion/mohammadfarooqi140-ux-veltris-studio.md",
       "summary": "READMEによると、名前付きオブジェクト、マテリアル、メッシュ、アニメーショントラックの確認・変更、シーンの検証・保存・再読込・書き出しが可能。手続き的な形状をその場で再構築する機能も説明されている。"
+    },
+    {
+      "name": "WorldBuilder",
+      "genre": "3d-motion",
+      "url": "https://github.com/AdamRolander/WorldBuilder",
+      "repo": "AdamRolander/WorldBuilder",
+      "license": "unknown",
+      "stars": 19,
+      "language": "Python",
+      "created": "2025-08-31",
+      "updated": "2026-11-23",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 79,
+      "size_kb": 100622,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはブラウザー表示例が数回の手直し後の結果と説明している。生成品質やBlender上での再現性は独立検証されていない。README本文がQuick Start途中までのため、具体的なセットアップ条件・依存関係・手順の詳細はこの資料から確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136356278767100216"
+      ],
+      "fetched_at": "2026-12-25T17:15:44.060330+00:00",
+      "path": "entries/3d-motion/adamrolander-worldbuilder.md",
+      "summary": "READMEによると、室内写真1枚を入力し、家具や物体ごとのテクスチャ付きメッシュと、写真に合わせた床・壁・天井を含む3Dシーンを生成する。物体は融合されず個別のメッシュとして扱われ、移動・削除・物理設定が可能と説明されている。Blenderアドオン、MuJoCo向け出力、GLB出力、ブラウザー表示に対応すると記載され"
     },
     {
       "name": "local-3d-character-pipeline",
@@ -21260,6 +21415,22 @@
       "fetched_at": "2026-12-19T16:19:32+00:00",
       "path": "models/3d-motion/yakimask-partlock-cmu.md",
       "summary": "公式モデルカードでは、短い英語キャプションから全身の3Dモーションを継続生成し、生成中にキャプションを切り替えられると説明されています。切り替えは4フレームごとの次のステップで反映され、それまでの動きを文脈として保つ設計です。出力は30 fpsの22関節スケルトンで、キャラクターリグへのリターゲットは利用者側で行います"
+    },
+    {
+      "name": "PhyCAGE: Physically Plausible Compositional 3D Asset Generation from a Single Image",
+      "genre": "3d-motion",
+      "url": "https://wolfball.github.io/phycage/",
+      "published": "2024-11-27",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136401586276729313"
+      ],
+      "fetched_at": "2026-12-25T17:01:54.432832+00:00",
+      "path": "articles/2024-11-27-author-phycage-physically-plausible-compositional-3d-asset-generation-from-a-single-ima.md"
     },
     {
       "name": "PhyState",
@@ -31508,6 +31679,37 @@
       "fetched_at": "2026-11-23T18:15:51.582133+00:00",
       "path": "entries/agent-framework/sqlpxc-airhand.md",
       "summary": "QUICを使って画面を遠隔操作するデスクトップアプリ。Windows、macOS、Linux、Android、iOS/iPadOSをホストまたは操作側として利用でき、ブラウザーのWebコンソールは操作側に対応する。画面・音声の転送、クリップボード同期、複数画面の操作などを備える。ホストと操作側は自己ホスト型リレーを介し"
+    },
+    {
+      "name": "WorldClaw: Agentic 3D Open-world Generation at Scale",
+      "genre": "agent-framework",
+      "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw",
+      "repo": "Tencent-Hunyuan/Hunyuan3D-WorldClaw",
+      "license": "unknown",
+      "stars": 1504,
+      "language": "unknown",
+      "created": "2026-08-05",
+      "updated": "2026-08-13",
+      "forks": 98,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 180845,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには利用手順、依存関係、実行条件、ライセンスの記載を確認できず、投稿本文の詳細な生成手順も独立には確認していない。実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136431789589909814"
+      ],
+      "fetched_at": "2026-12-25T17:00:18.548361+00:00",
+      "path": "entries/agent-framework/tencent-hunyuan-hunyuan3d-worldclaw.md",
+      "summary": "READMEでは、大規模なエージェント型3Dオープンワールド生成プロジェクトとして紹介されている。投稿本文は、構造化した世界計画、共有地形、周辺地形を考慮した領域ごとの詳細生成、配置や接地の調整を説明している。後者は投稿者の説明であり、READMEから手順や実行結果を独立確認できていない。"
     },
     {
       "name": "Yuka",
@@ -62467,6 +62669,24 @@
       "path": "articles/2025-10-09-author-svim3d-stable-video-material-diffusion-for-single-image-3d-generation.md"
     },
     {
+      "name": "Safe Superintelligenceの商標出願と商業化の可能性",
+      "genre": "article",
+      "url": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が述べる英国・EUでの出願やNvidiaとの提携・投資額は、この確認では一次資料まで照合していない。商業化準備という見立ては記事の解釈であり、製品や顧客向けサービスの発売を示す確認情報ではない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2136418384556290155"
+      ],
+      "fetched_at": "2026-12-25T17:01:09.910442+00:00",
+      "path": "articles/2026-12-24-author-safe-superintelligence.md"
+    },
+    {
       "name": "Sage-A1.5: From Long-Horizon Execution to Scientific Exploration with Capability Composition",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.28578",
@@ -90373,6 +90593,37 @@
       "summary": "Chromiumベースのブラウザー。サイドバー、Spaces、コマンドバー、Peek、分割表示、サイト別TypeScript/CSS、DevToolsなどを備える。READMEは、Coding agents設定でローカルMCPサーバーを有効にすると、Claude CodeやCursorなどからタブ一覧、ページ内容、コン"
     },
     {
+      "name": "text-to-3d-asset",
+      "genre": "coding-agent",
+      "url": "https://github.com/LaurentiuGabriel/unreal-game-assets-creation-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには、SKILL.mdとスクリプト内の絶対パスを利用環境に合わせて修正する必要があると記載。リポジトリのライセンスはGitHub APIで不明。READMEの動作例と検証環境は作者の報告であり、独立検証ではない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "LaurentiuGabriel/unreal-game-assets-creation-skill",
+      "stars": 148,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 821,
+      "language": "Python",
+      "created": "2026-07-24",
+      "updated": "2026-07-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136446875523768645"
+      ],
+      "fetched_at": "2026-12-25T16:58:21.498478+00:00",
+      "path": "entries/coding-agent/laurentiugabriel-unreal-game-assets-creation-skill.md",
+      "summary": "テキストからFooocus/SDXLでコンセプト画像を生成し、Hunyuan3D-2でテクスチャ付きGLBを作成、Blender 4.xでテクスチャを埋め込んだFBXへ変換する流れをまとめたClaude Codeスキル。写真がある場合は画像から3D生成を始められる。Unreal MCPを設定したUnrealプロジェクト"
+    },
+    {
       "name": "Creating Oneshot Hero Landing Pages",
       "genre": "coding-agent",
       "url": "https://github.com/nroadley/Creating-Oneshot-Hero-Landing-Pages",
@@ -91497,6 +91748,37 @@
       "fetched_at": "2026-12-23T01:30:49.245699+00:00",
       "path": "entries/coding-agent/51bodila-multi-model-cheat-codes.md",
       "summary": "Claude Code、Codex、Antigravity向けに、強いモデルを助言・計画役、比較的安価なモデルを作業役にする構成例と設定ファイルを提供する。Anthropic・OpenAI・Googleの資料から引用したプロンプト、制限事項、数値例も収録。"
+    },
+    {
+      "name": "Awesome AI Design Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/LinklyAI/awesome-ai-design-skills",
+      "repo": "LinklyAI/awesome-ai-design-skills",
+      "license": "CC0-1.0",
+      "stars": 113,
+      "language": "unknown",
+      "created": "2026-12-10",
+      "updated": "2026-12-21",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 3292,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136434036859953638"
+      ],
+      "fetched_at": "2026-12-25T17:03:57.841722+00:00",
+      "path": "entries/coding-agent/linklyai-awesome-ai-design-skills.md",
+      "summary": "Webサイト、UI、スライド、図表、画像、動画、3Dなどのデザイン向けスキルを一覧から探せます。各項目には説明やデモへのリンクがあり、READMEには3Dモデルの仕上げを変更するデモも掲載されています。"
     },
     {
       "name": "GameDev Craft",
@@ -102055,6 +102337,37 @@
       "fetched_at": "2026-12-22T16:20:49.691786+00:00",
       "path": "entries/eval/openenvision-worldatlas.md",
       "summary": "READMEでは、動画・3D・4D・インタラクティブなworld generation systemを共通の評価枠組みで評価するベンチマークと説明されている。画像条件付き生成（image_static、image_dynamic）と、30秒・60秒のclosed-loop memory trackを扱い、世界の描画、視"
+    },
+    {
+      "name": "GameDevBench",
+      "genre": "eval",
+      "url": "https://github.com/waynchi/gamedevbench",
+      "repo": "waynchi/gamedevbench",
+      "stars": 174,
+      "forks": 13,
+      "open_issues": 5,
+      "size_kb": 1215151,
+      "language": "Python",
+      "created": "2026-02-10",
+      "updated": "2026-10-19",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136477086269558886"
+      ],
+      "fetched_at": "2026-12-25T17:00:36.774008+00:00",
+      "path": "entries/eval/waynchi-gamedevbench.md",
+      "summary": "Godot上のゲーム開発タスク333件を使い、LLMエージェントのタスク完了能力を評価する。タスクは2Dグラフィックス・アニメーション、3Dグラフィックス・アニメーション、UI、ゲームプレイロジックの4カテゴリ。シーン、スクリプト、シェーダー、スプライト、アニメーションなど複数種類の要素を扱う。"
     },
     {
       "name": "CORTEX Studio — Artificial Cognition",
@@ -116242,6 +116555,35 @@
       "summary": "Animaに参照画像を与え、プロンプトで指定した場面に合わせてキャラクターの外見や画風を保つことを目指す。参照画像2枚を並べて、1枚の画像に2キャラクターを出す手順もREADMEに記載されている。これらは作者の説明であり、独立した実測結果ではない。"
     },
     {
+      "name": "MooshieUI",
+      "genre": "image-gen",
+      "url": "https://github.com/Mooshieblob1/MooshieUI",
+      "repo": "Mooshieblob1/MooshieUI",
+      "license": "AGPL-3.0",
+      "stars": 237,
+      "language": "TypeScript",
+      "created": "2026-03-16",
+      "updated": "2026-12-25",
+      "forks": 24,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 38935,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136424218481041807"
+      ],
+      "fetched_at": "2026-12-25T17:01:22.969824+00:00",
+      "path": "entries/image-gen/mooshieblob1-mooshieui.md",
+      "summary": "ComfyUIを通じた画像・動画・音楽・3D生成を、ノードグラフを直接編集せずに使うためのインターフェース。画像からPixal3Dでテクスチャ付きメッシュ（GLB）、IdolでGaussian splatを作成する実験的機能があり、READMEでは既定で無効と説明されている。3D出力は内蔵ビューアーで確認でき、GLB・"
+    },
+    {
       "name": "Nano Banana 3 Pixel Scene Craft",
       "genre": "image-gen",
       "url": "https://github.com/cayden970207/nb3-pixel-scene-craft",
@@ -124711,6 +125053,27 @@
       "type": "link",
       "path": "links/link-asset/github.com-lead-research-assistant-composiohq.md",
       "summary": "自社製品・ICPを入力に、対象企業の候補、適合スコア、意思決定者の役割、接触時の切り口を整理するSkill。営業・BD・マーケティングの下調べを短縮する用途。"
+    },
+    {
+      "name": "Local Multimodal LLM",
+      "genre": "link-asset",
+      "url": "https://www.fab.com/listings/1efdd798-6cb0-4df0-b795-b19c995e79fe",
+      "pricing": "free",
+      "pricing_detail": "Fab掲載価格はFree。CUDAアクセラレーターとMetaHuman Live Link companionはStarter Coreに含まれず、別途提供。",
+      "signup_required": "不明。FabページにDownloadおよびAdd to My Libraryの表示はあるが、取得にアカウント登録が必要かは確認できなかった。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Fabからの取得にアカウント登録が必要かは、確認したページに記載がなく不明。",
+      "type": "link",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136363818175656214"
+      ],
+      "fetched_at": "2026-12-26T00:00:00+09:00",
+      "path": "links/link-asset/fab.com-local-multimodal-llm.md",
+      "summary": "Unreal Engineで、音声またはテキスト入力に応答するローカル実行のNPC会話を組み込むためのWin64 C++プラグイン。Fabページはクラウド推論サービスなしで使えると説明している。"
     },
     {
       "type": "link",
@@ -191157,6 +191520,37 @@
       "summary": "公式READMEによると、AnvilはBlender上でゲームレベル制作を支援するアドオン。ブロックアウト用の形状補助、マテリアルの適用・調整、3Dビューのナビゲーション、マテリアル／プレハブブラウザーなどをまとめている。エンジン非依存で、レベルはFBXまたはglTF/GLBへの書き出しを想定し、現時点でGLB書き出し"
     },
     {
+      "name": "Oracle Cloud Infrastructure CLI",
+      "genre": "other",
+      "url": "https://github.com/oracle/oci-cli",
+      "repo": "oracle/oci-cli",
+      "license": "unknown",
+      "stars": 725,
+      "language": "Python",
+      "created": "2016-11-04",
+      "updated": "2026-12-22",
+      "forks": 240,
+      "open_issues": 209,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 26,
+      "size_kb": 49032,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mingzi206/status/2123699482613428367"
+      ],
+      "fetched_at": "2026-12-25T17:03:29.439136+00:00",
+      "path": "entries/other/oracle-oci-cli.md",
+      "summary": "Oracle Cloud Infrastructure（OCI）向けのコマンドラインインターフェース。READMEでは、oci -i で対話機能を起動し、コマンド候補やパラメーターの説明を参照できると案内している。"
+    },
+    {
       "name": "Skypro",
       "genre": "other",
       "url": "https://github.com/tu95/Skypro",
@@ -194979,6 +195373,37 @@
       "fetched_at": "2026-12-21T21:11:17.403914+00:00",
       "path": "entries/other/bamboostrip-handwriting-simulator.md",
       "summary": "公式READMEによると、テキスト、DOCX、Markdownを読み込み、手書きフォントと背景を選んでPNGまたはPDFへ出力できる。字間・行間・文字サイズ・筆画位置・回転にランダムな変化を加える機能や、誤字を取り消して書き直す設定も記載されている。GUIとCLIを提供。これらはREADMEに記載された機能であり、実機"
+    },
+    {
+      "name": "Kanka",
+      "genre": "other",
+      "url": "https://github.com/owlchester/kanka",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはsource availableと説明していますが、ライセンス名や利用条件は記載されていません。インストール手順の詳細はREADMEからリンクされた別資料にあり、ここでは未確認です。 GitHub APIでライセンスを確認できていません。",
+      "repo": "owlchester/kanka",
+      "stars": 376,
+      "forks": 86,
+      "open_issues": 2,
+      "size_kb": 226416,
+      "language": "PHP",
+      "created": "2017-10-26",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123702910777500088"
+      ],
+      "fetched_at": "2026-12-25T17:02:07.000706+00:00",
+      "path": "entries/other/owlchester-kanka.md",
+      "summary": "卓上RPGのプレイヤーやストーリーテラー向けに、共同で世界設定を構築し、キャンペーンを管理するWebアプリケーションです。"
     },
     {
       "name": "Pi4J",
@@ -203657,6 +204082,37 @@
       "summary": "シード値と設定から、街路網、交差点、区画、歩道、車線・横断歩道などの道路標示、建物、木を含む街のレイアウトを生成する。既定の建物はプロシージャルなボックスで、独自モデルへの置き換えにも対応するとREADMEに記載。コアは道路中心線や区画、建物位置などのデータを返し、three.js以外の描画やUnity・Blender"
     },
     {
+      "name": "BrainToken",
+      "genre": "other",
+      "url": "https://github.com/BAAI-Brain-Inspired-Group/braintoken",
+      "repo": "BAAI-Brain-Inspired-Group/braintoken",
+      "license": "Apache-2.0",
+      "stars": 29,
+      "language": "Python",
+      "created": "2026-12-19",
+      "updated": "2026-12-21",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 12379,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると体系的評価は進行中で、完全な結果はBrainMU 1.0 Technical Reportで公開予定。README内の予備評価やデモの効果は独立実測ではない。例示録音はコード・モデル重みと別のライセンスおよび帰属条件が適用される。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/happy20250912/status/2136458352704000153"
+      ],
+      "fetched_at": "2026-12-25T17:04:43.173913+00:00",
+      "path": "entries/other/baai-brain-inspired-group-braintoken.md",
+      "summary": "人間・サル・マウスの神経活動および行動・生理記録を、時空間位置を保った離散トークンに符号化し、トークンから各モダリティの信号を復元する。README記載の対象はEEG、iEEG、MEG、fNIRS、fMRI、スパイク、カルシウム記録、行動・生理データ。"
+    },
+    {
       "name": "FigSmith",
       "genre": "other",
       "url": "https://github.com/jameshyojaelee/FigSmith",
@@ -204240,6 +204696,37 @@
       "fetched_at": "2026-12-24T06:25:17.855989+00:00",
       "path": "entries/other/parth-kp-jev-mail-classifier.md",
       "summary": "IMAPメールの件名と本文をJevに送り、設定した各カテゴリについて個別のyes/no判定と確率を一度の呼び出しで取得する。カテゴリごとの閾値を超えた場合、タグ付け、メール移動、フラグ、既読化、Webhook通知などの設定済みアクションを実行する。端末UIから認証情報、メールボックス、カテゴリを設定でき、run、run"
+    },
+    {
+      "name": "Brainmu Tokenizer (Brainmu0)",
+      "genre": "other",
+      "url": "https://github.com/BAAI-Brain-Inspired-Group/Brainmu0",
+      "repo": "BAAI-Brain-Inspired-Group/Brainmu0",
+      "license": "Apache-2.0",
+      "stars": 24,
+      "language": "Jupyter Notebook",
+      "created": "2026-05-20",
+      "updated": "2026-08-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 4293,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は人類・マカク・マウスを対象に挙げ、病院のfMRIなども例示している。対象リポジトリのREADMEは公開チェックポイントをマウス記録専用と明記し、対象モダリティとしてEEG/EMG、2光子カルシウム記録、Neuropixelsスパイク数を列挙している。READMEにMCPの記載がないことは、明示的な反証として扱っていない。 公開チェックポイントはマウス記録のみで学習されたとREADMEに記載。人間・サルなど他種や、READMEに列挙されていない記録技術への適用には独立検証が必要。チェックポイントはゲート付きで、Hugging Faceでアクセス申請と認証が必要。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/happy20250912/status/2136458352704000153"
+      ],
+      "fetched_at": "2026-12-25T17:06:54.486960+00:00",
+      "path": "entries/other/baai-brain-inspired-group-brainmu0.md",
+      "summary": "マウスのEEG/EMG、2光子カルシウムΔF/Fまたはデコンボリューション済みイベント、ビン化したNeuropixelsスパイク数から離散トークンを抽出する。量子化または連続トークン特徴の取得、凍結特徴を使った小規模な分類・回帰ヘッドの学習、トークンからの信号再構成にも対応するとREADMEに記載されている。"
     },
     {
       "name": "Creeklight 2D",
@@ -233379,6 +233866,37 @@
       "fetched_at": "2026-12-23T10:12:58.028952+00:00",
       "path": "entries/video-gen/tencent-hunyuan-movieroll.md",
       "summary": "テキストからの動画生成（T2V）、画像からの動画生成（I2V）、単一プロンプトまたは順序付きイベントプロンプトによる生成を提供する。Baseは50ステップ、Distilledは5ステップ。DistilledにはINT8推論用モデルもある。"
+    },
+    {
+      "name": "Steerable Motion",
+      "genre": "video-gen",
+      "url": "https://github.com/banodoco/Steerable-Motion",
+      "repo": "banodoco/Steerable-Motion",
+      "license": "Apache-2.0",
+      "stars": 974,
+      "language": "Python",
+      "created": "2023-11-11",
+      "updated": "2026-12-24",
+      "forks": 48,
+      "open_issues": 20,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 192232,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは動きや仕上がりについて作者の説明として記述しており、独立した実測結果ではない。README自身も試行錯誤が必要で、すべての入力に適するわけではないと説明している。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136341169085051228"
+      ],
+      "fetched_at": "2026-12-25T17:16:39.647510+00:00",
+      "path": "entries/video-gen/banodoco-steerable-motion.md",
+      "summary": "ComfyUIで複数の画像をアンカーとして使い、画像間を移動する動画生成向けのカスタムノードとワークフローを提供する。READMEでは、WanのワークフローはVACEでアンカー画像と前の画像からの続きの区間を生成して最後に連結すると説明。AnimateDiffのワークフローはIP-AdapterとSparseCtrlを"
     },
     {
       "name": "claude-motion",
