@@ -1,5 +1,5 @@
 {
-  "count": 9007,
+  "count": 9017,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -20964,6 +20964,24 @@
       "summary": "キャラクター画像、正面・左・背面・右の4面図、またはSTL・OBJ・PLY・GLB・FBXの3Dモデルを入力できる。READMEによると、52ボーンのMixamo形式の骨格とスキンウェイトを付与し、動画やテキストから動作を設定する。指のポーズ編集、部分的な形状修復、再テクスチャにも対応する。"
     },
     {
+      "name": "How BlendAnything Transfers Motion Between Different Character Rigs",
+      "genre": "3d-motion",
+      "url": "https://80.lv/articles/how-blendanything-transfers-motion-between-different-character-rigs",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動作や品質に関する記述は記事の著者である研究者の報告で、独立した実機検証ではありません。実用・再現性は未確認です。著者も大きく異なる骨格間では接地やジッターに課題があると述べています。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/80Level/status/2133285719032365403"
+      ],
+      "fetched_at": "2026-12-25T18:33:49.789938+00:00",
+      "path": "articles/2026-12-16-author-how-blendanything-transfers-motion-between-different-character-rigs.md"
+    },
+    {
       "name": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
       "genre": "3d-motion",
       "url": "https://arxiv.org/abs/2612.34622",
@@ -40048,6 +40066,22 @@
       "fetched_at": "2026-12-23T07:37:56.313846+00:00",
       "path": "entries/agent-framework/thomsendrake-agent-skills.md",
       "summary": "AIエージェント向けの再利用可能なスキル集。Omi API利用の指針、設計・実装ワークフローのpstack、対人文章の推敲を支援するno-slop-grenade、第一原理と証拠に基づく検討を促すa-bit-delusionalを収録する。用途はREADMEの説明に基づく。"
+    },
+    {
+      "name": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+      "genre": "agent-framework",
+      "url": "https://microsoft.github.io/DKI_LLM/boxbox/",
+      "published": "2026-11-06",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2136324054667886997"
+      ],
+      "fetched_at": "2026-12-25T18:19:46.240644+00:00",
+      "path": "articles/2026-11-06-author-boxbox-recursive-harness-self-improvement-for-long-running-performance-optimizat.md"
     },
     {
       "type": "link",
@@ -170289,6 +170323,37 @@
       "summary": "中国語のピンイン入力、文単位の変換、入力補正、五筆などに対応すると作者は説明している。候補の右側に英語・日本語・スペイン語・ベトナム語・ドイツ語の訳語を表示でき、非表示にもできる。"
     },
     {
+      "name": "大麦抢票自动化系统",
+      "genre": "other",
+      "url": "https://github.com/WECENG/ticket-purchase",
+      "repo": "WECENG/ticket-purchase",
+      "license": "unknown",
+      "stars": 8557,
+      "language": "Python",
+      "created": "2023-10-12",
+      "updated": "2026-05-14",
+      "forks": 1038,
+      "open_issues": 60,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1232,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは学習・研究用途のみ、商用利用不可と記載。README末尾の最終更新表記は2024年10月だが、リポジトリの最終pushは2026-05-14。実際の動作や成功率は独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/momoai_daily/status/2123697889591627928"
+      ],
+      "fetched_at": "2026-12-25T18:32:32.140483+00:00",
+      "path": "entries/other/weceng-ticket-purchase.md",
+      "summary": "READMEはSeleniumを使うWeb操作とAppiumを使うAndroid操作に対応すると説明。都市、日付、価格、観覧者などを設定し、自動選択と再試行を行う機能を掲げている。成功率向上などの効果は作者の説明であり、独立検証されていない。"
+    },
+    {
       "name": "NVIDIA Isaac GR00T",
       "genre": "other",
       "url": "https://github.com/NVIDIA/Isaac-GR00T",
@@ -175268,6 +175333,37 @@
       "fetched_at": "2026-12-16T15:25:42.245481+00:00",
       "path": "entries/other/blockscout-blockscout.md",
       "summary": "公式READMEによると、BlockscoutはEVMチェーンのトランザクションを検索し、アカウントと残高を閲覧し、スマートコントラクトを検証・操作できるブロックチェーンエクスプローラー。複数のEVMチェーン、L2、サイドチェーン、テストネットなどを対象としている。"
+    },
+    {
+      "name": "MicYou",
+      "genre": "other",
+      "url": "https://github.com/MicYou-Dev/MicYou",
+      "repo": "MicYou-Dev/MicYou",
+      "license": "unknown",
+      "stars": 4796,
+      "language": "Rust",
+      "created": "2026-02-10",
+      "updated": "2026-12-22",
+      "forks": 254,
+      "open_issues": 19,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 80951,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123709936970695134"
+      ],
+      "fetched_at": "2026-12-25T18:22:54.438908+00:00",
+      "path": "entries/other/micyou-dev-micyou.md",
+      "summary": "スマートフォンをPC用マイクとして使うアプリ。AndroidはWi-FiまたはUSB（ADB）、iOSはWi-FiまたはUSB、モバイルブラウザーはQRコードを使うWeb接続に対応するとREADMEに記載されています。デスクトップサーバーはWindows、Linux、macOS向けで、GUI、CLI、TUIを用意。音声"
     },
     {
       "name": "YTSage",
@@ -181552,6 +181648,37 @@
       "fetched_at": "2026-12-22T13:43:36.837745+00:00",
       "path": "entries/other/crownengine-crown.md",
       "summary": "クロスプラットフォームのゲーム開発に利用できるエンジン。READMEにはレベルエディターとサンプルが掲載され、物理と車両のブラウザー向けサンプルへのリンクもある。"
+    },
+    {
+      "name": "Videdown",
+      "genre": "other",
+      "url": "https://github.com/cshuangyy/videdown",
+      "repo": "cshuangyy/videdown",
+      "license": "MIT",
+      "stars": 2480,
+      "language": "TypeScript",
+      "created": "2026-04-14",
+      "updated": "2026-11-25",
+      "forks": 263,
+      "open_issues": 87,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 895,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "1000+サイト対応や個別サービスでの動作はREADME上の作者側の説明で、各サービスの現時点での動作は独立確認していない。READMEは開発中としている。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133308937042801013"
+      ],
+      "fetched_at": "2026-12-25T18:33:25.924683+00:00",
+      "path": "entries/other/cshuangyy-videdown.md",
+      "summary": "READMEでは、yt-dlpを使って動画・音声をダウンロードし、動画の画質や形式を選択できるほか、音声のみのダウンロード、Cookieの取り込み、ダウンロードの一時停止・再開・再試行、進捗表示に対応すると説明している。YouTube、抖音、Bilibili、小紅書、Instagramなどを例示し、1000以上のサイト"
     },
     {
       "name": "vphone-windows",
@@ -195116,6 +195243,37 @@
       "summary": "公式READMEによると、GeoJSはGIS・科学可視化・情報可視化をつなぐJavaScriptライブラリ。GeoJSONファイルおよびWMSサーバーのデータを読み込んで描画し、点・線・ポリゴンのほか、ピクセルマップ、等値線、ヒートマップ、コロプレスを扱う。注釈、凡例、アニメーション遷移、ウィジェットも備える。READ"
     },
     {
+      "name": "EasyConcertKorea",
+      "genre": "other",
+      "url": "https://github.com/brokenleg13/selfuse-ticket-bot",
+      "repo": "brokenleg13/selfuse-ticket-bot",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はタイ・韓国の票務平台向けと紹介しているが、READMEではThaiTicketは2026-11から保守停止としてarchiveへ移動済みと説明している。 作者は自動予約により各プラットフォームでアカウント停止となる可能性を明記している。READMEではThaiTicketは2026-11から保守停止とされる。リポジトリのライセンスは確認できず、利用・再配布条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "stars": 471,
+      "forks": 64,
+      "open_issues": 4,
+      "size_kb": 10080,
+      "language": "JavaScript",
+      "created": "2025-06-26",
+      "updated": "2026-11-16",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/momoai_daily/status/2123697889591627928"
+      ],
+      "fetched_at": "2026-12-25T18:32:32.363027+00:00",
+      "path": "entries/other/brokenleg13-selfuse-ticket-bot.md",
+      "summary": "作者によると、Interpark、YES24、Melon向けのチケット取得補助プラグイン。公演リンク、日時、区域、枚数などを設定し、ページ上で開始・一時的な手動操作への切替・再開・停止を行う手順がREADMEに記載されている。作者は商用級の抢票能力ではなく、余ったチケットを拾う用途向けとしている。"
+    },
+    {
       "name": "Bield",
       "genre": "other",
       "url": "https://github.com/manasseh-fikadu/bield",
@@ -204409,6 +204567,37 @@
       "fetched_at": "2026-11-23T12:18:54.113112+00:00",
       "path": "entries/other/edgesentry-ontographia.md",
       "summary": "オントロジー定義とIntent JSONからCypher 25とパラメータを生成します。READMEによると、LLMまたは人がIntentを作成し、Rustコアがオントロジーに対して検証した後、クエリを出力します。Cypherをモデルに直接書かせる設計ではありません。"
+    },
+    {
+      "name": "OpenFrontier-10K",
+      "genre": "other",
+      "url": "https://github.com/ProjectAI00/OpenFrontier-10K",
+      "repo": "ProjectAI00/OpenFrontier-10K",
+      "license": "MIT",
+      "stars": 39,
+      "language": "unknown",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "forks": 9,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 7,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには検証済み件数、推論軌跡の割合、ベンチマーク汚染除去、学習後の性能改善などの主張があるが、この資料だけでは独立に検証できない。READMEはデータセット本体をHugging Face上で案内しているため、GitHubリポジトリだけではデータ取得・利用条件の全容を確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2136366600790196601"
+      ],
+      "fetched_at": "2026-12-25T18:31:52.285691+00:00",
+      "path": "entries/other/projectai00-openfrontier-10k.md",
+      "summary": "READMEでは、デフォルト設定の10,051件をSFTおよびon-policy distillation向け、preferences_cleanの642組をDPO系の選好学習向け、rolloutsの2,084件をGRPO/RLVR/RLOO向けとして案内している。各データの件数・検証状況・学習効果はREADMEの説明"
     },
     {
       "name": "Unreal Engine 5.9 — Low-Spec Mobile & Unreal-as-a-Library Fork",
@@ -216312,6 +216501,37 @@
       "summary": "画像生成用のスタイル指示をstyle.jsonとして整理したライブラリです。READMEではChatGPT、Claude、Nano Banana ProなどのLLM画像生成ワークフローで利用する方法を説明しています。"
     },
     {
+      "name": "Agent Demos",
+      "genre": "prompt-design",
+      "url": "https://github.com/RezAIT00/agent-demos",
+      "repo": "RezAIT00/agent-demos",
+      "license": "unknown",
+      "stars": 902,
+      "language": "HTML",
+      "created": "2026-11-25",
+      "updated": "2026-12-25",
+      "forks": 116,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11360389,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提示されたREADMEでは、投稿にある「114組」「prompts/backyard-pov/briefs/ の20件」の記載を確認できません。ライセンスも不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/wquguru/status/2136426635612344410"
+      ],
+      "fetched_at": "2026-12-25T18:25:22.275724+00:00",
+      "path": "entries/prompt-design/rezait00-agent-demos.md",
+      "summary": "コーディングエージェント向けの固定プロンプトと、そのプロンプトから各モデルが作った成果物を掲載しています。READMEには、同一のプロンプトを使って結果を横並びで比較するとあります。ブラウザーでデモを試せるページも案内されています。"
+    },
+    {
       "name": "Muse Video Prompts",
       "genre": "prompt-design",
       "url": "https://github.com/apimodels/muse-video-prompts",
@@ -227675,6 +227895,30 @@
       ],
       "fetched_at": "2026-12-21T08:05:10.217406+00:00",
       "path": "articles/2026-12-17-author-introducing-realtime-stt-1.5.md"
+    },
+    {
+      "name": "Inworld Voice Isolator v1",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "model": "inworld/voice-isolator",
+      "license": "apache-2.0",
+      "downloads": 108162,
+      "likes": 923,
+      "created": "2026-11-14",
+      "updated": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "v1のオフラインモデルはv1.5に置き換えられており、現行の既定オフラインモデルではない。投稿の64Mパラメータ、8秒窓、2出力の説明はv1の記述として扱う。配布元の説明に基づく内容で、独立した実機検証はしていない。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123718001878806633"
+      ],
+      "fetched_at": "2026-12-25T18:28:52Z",
+      "path": "models/tts-audio/inworld-voice-isolator.md",
+      "summary": "録音音声やライブ音声から話者の声を分離する音声ノイズ抑制モデル。v1のオフライン版は主話者を残し、背景音を別出力する。公式カードのv1説明では、2つの48 kHz float32 WAVは入力に整列し、合計するとモノラル入力に戻る。リアルタイム版はモノラル音声をストリーミング処理し、声を出力する。"
     },
     {
       "name": "Irodori-TTS Fast-Decoder の RTX 5060 Ti・CPU 実測と導入時の注意",
@@ -240199,6 +240443,37 @@
       "fetched_at": "2026-12-10T12:25:34.788870+00:00",
       "path": "entries/video-gen/relic-studios-comfyui-dwd-ultraframe.md",
       "summary": "公式READMEは、MiniMax H3 Ref2VA向けの2.55 GiBアダプターとComfyUIノードパックとして、音声付き動画の生成に対応すると説明しています。対応ワークフローとしてT2V、I2V、F2L、1〜9枚の画像を使うR2Vを挙げています。これらの機能説明と画質・速度に関する主張はREADMEの記述であ"
+    },
+    {
+      "name": "ComfyUI-H3AltAngle",
+      "genre": "video-gen",
+      "url": "https://github.com/CCpt5/ComfyUI-H3AltAngle",
+      "repo": "CCpt5/ComfyUI-H3AltAngle",
+      "license": "MIT",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 17353,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "同一シーンの別視点生成、同期、品質、および通常の約3〜4倍という所要時間はREADMEの説明・報告で、独立した実測ではありません。READMEには追加Pythonパッケージ不要とありますが、ComfyUIのMiniMax H3組み込み対応と、README記載の4つのH3モデルファイルが必要です。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136359069107769355"
+      ],
+      "fetched_at": "2026-12-25T18:20:00.455173+00:00",
+      "path": "entries/video-gen/ccpt5-comfyui-h3altangle.md",
+      "summary": "入力動画の片側を固定し、MiniMax H3で同じシーンの別カメラ視点をもう片側に生成するComfyUI用ノードとワークフローです。逆アングル、回り込み、横顔、俯瞰、クローズアップなどを指定でき、出力は新視点のみと両視点の動画です。機能や同期に関する説明はREADMEの記載で、独立実測はありません。"
     },
     {
       "name": "code-history-short",
