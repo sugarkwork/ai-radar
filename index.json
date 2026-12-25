@@ -1,5 +1,5 @@
 {
-  "count": 8303,
+  "count": 8320,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41718,6 +41718,24 @@
       "path": "articles/2026-12-18-author-bit-face.md"
     },
     {
+      "name": "BitTorrent Brings Neo to Windows as It Celebrates 25 Years of Peer-to-Peer File Sharing",
+      "genre": "article",
+      "url": "https://www.globenewswire.com/news-release/2026-12-22/3426300/0/en/bittorrent-brings-neo-to-windows-as-it-celebrates-25-years-of-peer-to-peer-file-sharing.html",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "発表記事と製品ページではBit Face専用の統合機能を確認できない。公式サポートではBasicは同時ダウンロード最大3件、タスク別速度制限はPlus以上。Bit Faceとの組み合わせの実用・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/joejossy_12/status/2136232552968958056"
+      ],
+      "fetched_at": "2026-12-25T04:02:15.922474+00:00",
+      "path": "articles/2026-12-22-author-bittorrent-brings-neo-to-windows-as-it-celebrates-25-years-of-peer-to-peer-file.md"
+    },
+    {
       "name": "Bitter Lessons for Robotics",
       "genre": "article",
       "url": "https://x.com/i/article/2133256195213537281",
@@ -46927,6 +46945,24 @@
       ],
       "fetched_at": "2026-12-23T22:03:22.904093+00:00",
       "path": "articles/2026-11-17-author-gcsa-insight-how-10.39-million-usdc-from-lighter-flowed-out-through-public-pools.md"
+    },
+    {
+      "name": "GCSA Insight：楽天証券のテスト環境への不正アクセスと顧客情報漏えい",
+      "genre": "article",
+      "url": "https://media.gcsa.com/en-US/news-3731231",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GCSAは独立したフォレンジック調査を実施していない。記事中の正式な社内手続に従ったという説明は、楽天証券の12月4日第3報で例外申請未実施と判明したため、そのまま採用しない。記事には口座数を合算した推計もあるが、重複関係を独自に確認できていないため合計値は掲載しない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/wquguru/status/2123428747995209844"
+      ],
+      "fetched_at": "2026-12-25T03:59:07.895859+00:00",
+      "path": "articles/2026-11-19-author-gcsa-insight.md"
     },
     {
       "name": "GCSA：ロボット製品の脆弱性と実機での最高権限取得を報告",
@@ -55880,6 +55916,22 @@
       ],
       "fetched_at": "2026-12-18T03:16:37.358949+00:00",
       "path": "articles/2026-11-08-author-plateau-blender-muse.md"
+    },
+    {
+      "name": "PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.11318",
+      "published": "2026-11-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123431102559719430"
+      ],
+      "fetched_at": "2026-12-25T03:55:38.832346+00:00",
+      "path": "articles/2026-11-08-author-prola-principal-orthogonal-low-rank-adaptation-for-predictive-spatiotemporal-wea.md"
     },
     {
       "name": "PROPEL: Global Evolutionary Latents for Autoregressive Protein Language Models",
@@ -79547,6 +79599,37 @@
       "summary": "コーディングエージェントを使い、最初のアイデアから実ユーザー向けの製品開発、リリース、運用まで進めるためのエージェントスキルを提供する。READMEではClaude Code、Codex、Cursor、Gemini CLI、OpenCode、GitHub Copilotなどで利用できると説明されている。"
     },
     {
+      "name": "stick-scene",
+      "genre": "coding-agent",
+      "url": "https://github.com/nilbuild/stick-scene",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実用性・再現性は独立に未確認。描画の重なりや切れを検査する機能はREADMEの説明に基づく。",
+      "repo": "nilbuild/stick-scene",
+      "stars": 772,
+      "forks": 82,
+      "open_issues": 0,
+      "size_kb": 14416,
+      "language": "JavaScript",
+      "created": "2026-11-15",
+      "updated": "2026-11-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 28,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136293352169779644"
+      ],
+      "fetched_at": "2026-12-25T03:59:31.679134+00:00",
+      "path": "entries/coding-agent/nilbuild-stick-scene.md",
+      "summary": "READMEによると、プロジェクトを読み取り、棒人間の場面案を2〜3件提示し、選んだ案の描画、フレーム確認、ページへの追加を行う。クリック、ホバー、画面への表示時などに再生できる。"
+    },
+    {
       "name": "Aletheore",
       "genre": "coding-agent",
       "url": "https://github.com/Aletheore/Aletheore",
@@ -97217,6 +97300,22 @@
       ],
       "fetched_at": "2026-12-24T06:15:28.924850+00:00",
       "path": "articles/2026-11-09-author-mirix-2.0-multi-agent-memory-system.md"
+    },
+    {
+      "name": "MInfoVisQA: A Multilingual Benchmark for Information-Rich Visual Question Answering",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2611.21644",
+      "published": "2026-10-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123438652349153502"
+      ],
+      "fetched_at": "2026-12-25T03:55:40.511286+00:00",
+      "path": "articles/2026-10-14-author-minfovisqa-a-multilingual-benchmark-for-information-rich-visual-question-answeri.md"
     },
     {
       "name": "Mistral 5 Nano vs qfn3.8 Merlin W4A16 · Three.js test",
@@ -125453,6 +125552,37 @@
       "summary": "3DモデルのPBRテクスチャをレイヤーとマスクで編集し、ローカルMCPからアプリ機能を呼び出せる。"
     },
     {
+      "name": "wxkit",
+      "genre": "mcp-server",
+      "url": "https://github.com/liusheng22/wxkit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「38個のMCPツール」は添付READMEでは確認できない。MCP起動時には平文のチャットDBコピーが生成される。Agentへの結果送信や年報の絵文字取得では外部通信が発生し得る。",
+      "repo": "liusheng22/wxkit",
+      "stars": 340,
+      "forks": 140,
+      "open_issues": 1,
+      "size_kb": 1612,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 56,
+      "commits_90d": 56,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133541274313429392"
+      ],
+      "fetched_at": "2026-12-25T04:05:08.340516+00:00",
+      "path": "entries/mcp-server/liusheng22-wxkit.md",
+      "summary": "微信のチャット、連絡先、朋友圈、公式アカウント、收藏の検索・統計、メディア抽出、データ出力、容量管理を提供すると作者は説明している。CLIとMCPから利用でき、CodexやClaude Codeなどとの連携例がある。清掃対象の事前確認と隔離後の復元に対応し、完全削除後は復元できない。"
+    },
+    {
       "repo": "stretchcloud/deepscrape",
       "name": "DeepScrape",
       "genre": "mcp-server",
@@ -126566,6 +126696,37 @@
       "fetched_at": "2026-12-16T21:36:07.592934+00:00",
       "path": "entries/mcp-server/dcc-mcp-dcc-mcp-blender.md",
       "summary": "公式READMEによると、Blender内で動作するアドオンを通じて、MCP対応クライアントからメッシュ編集、マテリアル設定、シーンのレンダリングを行える。READMEにはBlenderのシーンを調べるエージェントへの依頼例もある。"
+    },
+    {
+      "name": "CutVoke",
+      "genre": "mcp-server",
+      "url": "https://github.com/frankShan001/CutVoke",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「画質150%向上」「5万ドル超の制作水準」「ほぼリアルタイム生成」はREADMEで確認できないため掲載しない。v0.3.6のmacOS配布物は未公証。字幕の書き出しや再生操作に既知の問題があり、外部AIサービスには別途費用やアカウントが必要な場合がある。",
+      "repo": "frankShan001/CutVoke",
+      "stars": 77,
+      "forks": 10,
+      "open_issues": 25,
+      "size_kb": 231337,
+      "language": "Python",
+      "created": "2026-09-15",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/genneelcool/status/2133697723006071072"
+      ],
+      "fetched_at": "2026-12-25T04:04:02.589289+00:00",
+      "path": "entries/mcp-server/frankshan001-cutvoke.md",
+      "summary": "MCPクライアントからカット、字幕、エフェクトを操作し、同じ非破壊のマルチトラックタイムラインをデスクトップアプリで編集できると作者は説明している。字幕の分割・装飾や、パラメーター付きトランジションの適用にも対応するとされる。"
     },
     {
       "name": "Oxylabs Web API — MCP Server",
@@ -154499,6 +154660,35 @@
       "summary": "公式READMEは、Base UIをアクセシブルなユーザーインターフェース構築向けのunstyled UIコンポーネントライブラリと説明しています。"
     },
     {
+      "name": "RapidRAW",
+      "genre": "other",
+      "url": "https://github.com/CyberTimon/RapidRAW",
+      "repo": "CyberTimon/RapidRAW",
+      "stars": 11685,
+      "forks": 745,
+      "open_issues": 612,
+      "size_kb": 386850,
+      "language": "Rust",
+      "created": "2025-06-13",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2123446204399079433"
+      ],
+      "fetched_at": "2026-12-25T04:05:03.076757+00:00",
+      "path": "entries/other/cybertimon-rapidraw.md",
+      "summary": "GPUアクセラレーションを用いた非破壊RAW画像編集。READMEにはマスキング、AI Denoise、写真ライブラリ、動画編集などの追加機能が記載されている。機能は作者の説明に基づく。"
+    },
+    {
       "name": "dnSpyEx",
       "genre": "other",
       "url": "https://github.com/dnSpyEx/dnSpy",
@@ -169181,6 +169371,37 @@
       "summary": "XGO-Duckのロボット構造を3Dプリントし、電子部品と組み合わせて組み立てるためのハードウェア資料を提供。READMEにはV5（音声・映像設計）とV2（従来設計）の3MFプロジェクト、個別STL、部品表、拡張基板資料への案内がある。"
     },
     {
+      "name": "Coda",
+      "genre": "other",
+      "url": "https://github.com/Wow-CaiCai/Coda",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "オンライン検索・再生にはプラグインの追加が必要。Mac版は未公証のad-hoc署名、iOS・iPadOS版は未署名IPAとして案内されている。AutoMixの接続品質は独立評価していない。",
+      "repo": "Wow-CaiCai/Coda",
+      "stars": 2250,
+      "forks": 224,
+      "open_issues": 63,
+      "size_kb": 68749,
+      "language": "Swift",
+      "created": "2026-11-10",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133545875691737291"
+      ],
+      "fetched_at": "2026-12-25T03:58:01.253080+00:00",
+      "path": "entries/other/wow-caicai-coda.md",
+      "summary": "作者の説明では、アルバム画像に基づく流動背景、行・文字単位の同期歌詞、歌詞翻訳、日本語歌詞のローマ字・仮名注音を表示できる。iPhone横画面ではCover Flowを利用できる。端末内の拍・小節分析によるAutoMix、固定クロスフェード、曲のダウンロードとキャッシュ、再生統計、iCloud同期も紹介されている。"
+    },
+    {
       "name": "eSIM Tools",
       "genre": "other",
       "url": "https://github.com/Silentely/eSIM-Tools",
@@ -172641,6 +172862,37 @@
       "summary": "サウンド・音楽コンピューティングシステム。公式READMEによると、リポジトリにはCsoundコアライブラリとコマンドラインフロントエンドが含まれ、組み込み・モバイル・Webプラットフォーム向けのコードもある。"
     },
     {
+      "name": "VibeOffice",
+      "genre": "other",
+      "url": "https://github.com/tcchen2026/VibeOffice",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Chrome・EdgeへのインストールはREADMEに記載されているが、完全なオフライン動作の条件は記載されていない。互換性と内容保持は作者の報告であり、個別ファイルでの再現性は未確認。",
+      "repo": "tcchen2026/VibeOffice",
+      "stars": 1537,
+      "forks": 224,
+      "open_issues": 24,
+      "size_kb": 11392,
+      "language": "JavaScript",
+      "created": "2026-10-08",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 23,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123443682699599934"
+      ],
+      "fetched_at": "2026-12-25T03:58:29.846317+00:00",
+      "path": "entries/other/tcchen2026-vibeoffice.md",
+      "summary": "Quireで.docxなどの文書、Ledgerで.xlsxなどの表計算、Lecternで.pptxなどのスライドを開いて保存できる。作者によると、編集非対応のマクロや埋め込みオブジェクトなどは保存時に保持し、失われる可能性がある内容は互換性チェッカーで警告する。"
+    },
+    {
       "name": "Kohi Game Engine",
       "genre": "other",
       "url": "https://github.com/travisvroman/kohi",
@@ -172889,6 +173141,37 @@
       "fetched_at": "2026-12-24T01:19:43.741906+00:00",
       "path": "entries/other/ramakm-ai-engineering.md",
       "summary": "READMEでは、数学とPyTorchの基礎、ニューラルネットワークの構築、Transformerの注意機構、RAG、OCRを扱うと説明されている。追加資料としてLLMの基礎、ファインチューニング、機械学習モデル実装、深層学習プロジェクト、YouTube字幕取得用MCPサーバーなども掲載されている。"
+    },
+    {
+      "name": "glTF Sample Viewer",
+      "genre": "other",
+      "url": "https://github.com/KhronosGroup/glTF-Sample-Viewer",
+      "repo": "KhronosGroup/glTF-Sample-Viewer",
+      "license": "Apache-2.0",
+      "stars": 1502,
+      "language": "JavaScript",
+      "created": "2017-05-31",
+      "updated": "2026-12-20",
+      "forks": 268,
+      "open_issues": 14,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 903469,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEのSetup節は途中で切れているため、ローカル構築手順と依存パッケージの詳細は不明。WebGL 2.0ではfloat64のメッシュ属性とスキンは非対応と記載されている。元投稿のBlender実験は本ビューアの操作手順ではない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133573233098047495"
+      ],
+      "fetched_at": "2026-12-25T04:01:41.400843+00:00",
+      "path": "entries/other/khronosgroup-gltf-sample-viewer.md",
+      "summary": "glTF 2.0/2.1を表示し、材質バリアント、照明、トーンマッピングを切り替えられる。独自のglTF/glbとHDRをドラッグ＆ドロップで読み込み、検証エラーやデバッグチャンネルを確認できる。"
     },
     {
       "name": "Mac解锁助手（MacOverseas）",
@@ -175357,6 +175640,37 @@
       "fetched_at": "2026-12-24T04:35:38.683819+00:00",
       "path": "entries/other/unvanquished-unvanquished.md",
       "summary": "建築要素を含むアリーナゲーム「Unvanquished」のゲームロジックのソースコードを取得し、変更への貢献や独自ゲームロジックを使うMODの作成に利用できる。ゲームをプレイするためのビルド済みダウンロードは別途案内されている。"
+    },
+    {
+      "name": "115Master",
+      "genre": "other",
+      "url": "https://github.com/cbingb666/115master",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるMKV・ISO、倍速、画中画は添付READMEでは確認できない。MIT表記に加え、READMEには商用利用禁止・明示的な権限取得の条件が記載されている。",
+      "repo": "cbingb666/115master",
+      "stars": 1124,
+      "forks": 18,
+      "open_issues": 7,
+      "size_kb": 137423,
+      "language": "TypeScript",
+      "created": "2025-01-24",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133545495016645107"
+      ],
+      "fetched_at": "2026-12-25T03:58:11.399396+00:00",
+      "path": "entries/other/cbingb666-115master.md",
+      "summary": "作者によると、115網盤の原画動画再生、オンライン字幕検索、連続再生、独立したファイル管理画面、離線ダウンロードの登録が可能。macOSでは事前にIINAを導入すると外部再生できる。別パッケージの @115master/mcp を介したAIアシスタントからのファイル検索・離線タスク管理も紹介されている。"
     },
     {
       "name": "Editkin",
@@ -182940,6 +183254,37 @@
       "fetched_at": "2026-11-18T14:17:41.269915+00:00",
       "path": "entries/other/tapioca24-p5.capture.md",
       "summary": "p5.jsのdraw関数にフックして描画フレームを記録し、WebM、GIF、MP4、PNG、JPG、WebPとして書き出せる。GUIでの録画開始・停止のほか、APIで録画を制御できる。READMEでは、画面録画に比べてフレームレートが不安定になりにくいと説明しているが、これは作者の説明であり独立実測ではない。"
+    },
+    {
+      "name": "AirBridge",
+      "genre": "other",
+      "url": "https://github.com/ShazanZaidii/AirBridge",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者によると、iPhoneではバックグラウンド動作と遠隔操作に制約があり、新しい機能の多くは実機未確認。Linuxは仮想マシンでのみ試験。第三者によるセキュリティ検証は未実施。Androidの遠隔操作には強い権限を持つアクセシビリティ許可が必要。",
+      "repo": "ShazanZaidii/AirBridge",
+      "stars": 316,
+      "forks": 22,
+      "open_issues": 29,
+      "size_kb": 93645,
+      "language": "Swift",
+      "created": "2026-06-23",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133544777350000663"
+      ],
+      "fetched_at": "2026-12-25T03:58:16.059121+00:00",
+      "path": "entries/other/shazanzaidii-airbridge.md",
+      "summary": "READMEによると、Android、iPhone、macOS、Windows、Linux間でクリップボード共有やファイル転送ができる。PCとAndroidでマウス・キーボードを共有でき、Android画面の表示・操作、通知や着信の処理、MacのTouch IDによるAndroidのロック解除も説明されている。対応機能"
     },
     {
       "name": "Homescape",
@@ -191960,6 +192305,35 @@
       "summary": "文書画像と質問ごとの候補を入力し、各質問について選択した候補と候補ごとの確率を出力します。READMEは文書分類、項目間の関係確認、完全性確認、ルールに基づく判定・振り分けを用途として挙げています。"
     },
     {
+      "name": "PROLA",
+      "genre": "other",
+      "url": "https://github.com/mlvlab/PROLA",
+      "repo": "mlvlab/PROLA",
+      "stars": 11,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1039,
+      "language": "Python",
+      "created": "2026-11-08",
+      "updated": "2026-11-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123431102559719430"
+      ],
+      "fetched_at": "2026-12-25T03:55:53.482479+00:00",
+      "path": "entries/other/mlvlab-prola.md",
+      "summary": "粗い気象データから高解像度の気象場を予測するPSWDと、事前学習済みモデルを適応させるPROLAを実装。全球予測、ERA5からCERRAへの地域ダウンスケーリング、地域降水量予測を扱う。著者は主要設定で392万の学習可能パラメータを使用し、評価した低ランク手法より低いRMSEを報告している。"
+    },
+    {
       "name": "AiWorldEd",
       "genre": "other",
       "url": "https://github.com/Henry00IS/AiWorldEd",
@@ -196930,6 +197304,30 @@
       "summary": "公式モデルカードによると、265.4B総パラメータ、トークンあたり13.8B活性化パラメータのMoEベースモデルで、最大1,048,576トークンのコンテキスト長に対応する。指示調整済みの会話モデルではなく、カードは後段のSFT/RLや評価用途を挙げている。"
     },
     {
+      "name": "Olala-v1.0-mini-7A1B",
+      "genre": "other",
+      "url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B",
+      "model": "OVHaiLLM/Olala-v1.0-mini-7A1B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Qwantの速度・資源削減は提供元による導入報告で、独立検証は未確認。一般的な推論エンジンの最新版での互換性は保証されず、公式カードは専用forkを指定している。",
+      "downloads": 6736,
+      "likes": 169,
+      "created": "2026-10-30",
+      "updated": "2026-12-09",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123423551873294770"
+      ],
+      "fetched_at": "2026-12-25T03:49:58Z",
+      "path": "models/other/ovhaillm-olala-v1.0-mini-7a1b.md",
+      "summary": "テキストの対話、指示への応答、推論、ツール呼び出し向けの学習済みモデル。総6.8B、トークン当たり約1Bのパラメータを使用し、入力と出力の合計で32Kトークンを扱う。"
+    },
+    {
       "name": "OpenSkydive-9B v0.2 preview",
       "genre": "other",
       "url": "https://huggingface.co/approximatelabs/OpenSkydive-9B-preview",
@@ -198003,6 +198401,30 @@
       "fetched_at": "2026-12-24T11:13:16.636624+00:00",
       "path": "models/other/tencent-hy4.1-flash.md",
       "summary": "Tencentの説明では、テキストと画像を入力してテキストを生成する指示追従モデル。総パラメータ数220B、トークンあたりの有効パラメータ数は約12B、コンテキスト長は最大1,048,576トークン。Tencentは日常業務、フロントエンド開発、PC操作の改善を主張している。"
+    },
+    {
+      "name": "Tyche-1",
+      "genre": "other",
+      "url": "https://huggingface.co/tyche-space/tyche-1",
+      "model": "tyche-space/tyche-1",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・速度は配布者の報告。生成コードの実行には外部実行環境が必要。必要メモリはコンテキスト長や推論環境に依存する。",
+      "downloads": 184,
+      "likes": 2,
+      "created": "2026-12-16",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133545496102989878"
+      ],
+      "fetched_at": "2026-12-25T03:57:58Z",
+      "path": "models/other/tyche-space-tyche-1.md",
+      "summary": "観測データ解析用のPythonコードを生成する天文学特化モデル。配布者は外部実行環境と組み合わせたコード実行・修正を説明している。Astro2Method-50では43/50、86.0%、36.7秒と報告。Sentinel-2 EO OSCDでは基盤モデル94.4%に対し37.5%と報告され、他分野への適用には注意が必"
     },
     {
       "name": "Voltron-1.3 Mini",
@@ -216329,6 +216751,37 @@
       "fetched_at": "2026-12-22T13:24:12.973967+00:00",
       "path": "entries/video-gen/lightricks-ltx-desktop.md",
       "summary": "テキスト・画像・音声から動画を生成する。Retakeで指定区間を再生成し、Extendで前後にフレームを追加する。IC-LoRAによる映像効果、LoRAによるスタイルやカメラ移動の指定にも対応する。生成ジョブは共有キューで管理し、結果はAssetsに保存する。"
+    },
+    {
+      "name": "REAL Video Enhancer",
+      "genre": "video-gen",
+      "url": "https://github.com/TNTwise/REAL-Video-Enhancer",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではMacOSのFeatures欄が15+、要件表が14+で一致しないため、最低対応版は不明。高速性や画質向上の程度は独立測定されていない。Windows実行ファイルのトロイの木馬検出について、作者はPyInstallerによる誤検知と説明しているが、安全性は未確認。",
+      "repo": "TNTwise/REAL-Video-Enhancer",
+      "stars": 2531,
+      "forks": 179,
+      "open_issues": 42,
+      "size_kb": 121949,
+      "language": "Python",
+      "created": "2023-02-09",
+      "updated": "2026-11-17",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/genneelcool/status/2133697723006071072"
+      ],
+      "fetched_at": "2026-12-25T04:03:23.049907+00:00",
+      "path": "entries/video-gen/tntwise-real-video-enhancer.md",
+      "summary": "動画のフレーム補間とアップスケーリングをGUIから利用できる。READMEでは24→48 FPS、1920→3840の例を示す。シーン切り替え検出、レンダリング済み最新フレームのプレビューを備えると作者は説明している。RIFE、GMFSS、IFRNetなどの補間モデルと、SPAN系、AnimeSRなどの拡大モデルを掲載"
     },
     {
       "name": "EduLab",

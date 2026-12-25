@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 8303 件 — リポジトリ 5525, リンク集 219, モデル 551, 記事 1990, プロンプト 18 / ⚑ 要確認 7104 件
+収録 8320 件 — リポジトリ 5536, リンク集 219, モデル 553, 記事 1994, プロンプト 18 / ⚑ 要確認 7117 件
 
-## リポジトリ（5525）
+## リポジトリ（5536）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1709）
+### その他（1716）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -403,6 +403,7 @@
 | [Grafana Pyroscope](entries/other/grafana-pyroscope.md) | 11,773 | 853 | 毎日 | 88 | 2026-12-24 | 2026-12-24 | 2026-12-25 | AGPL-3.0 |
 | [Unciv](entries/other/yairm210-unciv.md) | 11,760 | 2,072 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-25 | MPL-2.0 |
 | [Base UI](entries/other/mui-base-ui.md) ⚑ | 11,708 | 686 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-25 | MIT |
+| [RapidRAW](entries/other/cybertimon-rapidraw.md) | 11,685 | 745 | 毎日 | 100+ | 2026-12-24 | 2026-12-25 | 2026-12-25 | AGPL-3.0 |
 | [dnSpyEx](entries/other/dnspyex-dnspy.md) ⚑ | 11,656 | 816 | 毎日 | 26 | 2026-12-12 | 2026-12-14 | 2026-12-25 | GPL-3.0 |
 | [FluentRead](entries/other/fluentread-fluentread.md) | 11,579 | 698 | 毎日 | 100+ | 2026-12-20 | 2026-12-20 | 2026-12-25 | GPL-3.0 |
 | [Material Web](entries/other/material-components-material-web.md) ⚑ | 11,474 | 1,174 | 毎日 | 29 | 2026-11-24 | 2026-11-25 | 2026-12-25 | Apache-2.0 |
@@ -877,6 +878,7 @@
 | [LayaAir Engine](entries/other/layabox-layaair.md) ⚑ | 2,283 | 558 | 毎日 | 64 | 2026-12-25 | 2026-12-25 | 2026-12-25 | MIT |
 | [Vital](entries/other/mtytel-vital.md) ⚑ | 2,269 | 254 | 停滞 | 0 | 2023-05-25 | 2026-12-19 | 2026-12-25 | GPL-3.0 |
 | [XGO-Duck](entries/other/luwudynamics-xgoduck_hardware.md) ⚑ | 2,265 | 286 | 月次 | 3 | 2026-12-22 | 2026-12-24 | 2026-12-25 | unknown |
+| [Coda](entries/other/wow-caicai-coda.md) ⚑ | 2,250 | 224 | 月次 | 2 | 2026-12-14 | 2026-12-25 | 2026-12-25 | AGPL-3.0 |
 | [eSIM Tools](entries/other/silentely-esim-tools.md) ⚑ | 2,248 | 245 | 週次 | 6 | 2026-12-06 | 2026-12-09 | 2026-12-25 | MIT |
 | [LDRS](entries/other/griffinjohnston-ldrs.md) ⚑ | 2,245 | 87 | 停滞 | 0 | 2025-10-22 | 2026-12-22 | 2026-12-25 | MIT |
 | [HaxeFlixel](entries/other/haxeflixel-flixel.md) | 2,243 | 540 | 週次 | 17 | 2026-11-11 | 2026-11-19 | 2026-12-25 | MIT |
@@ -989,6 +991,7 @@
 | [Brogue CE](entries/other/tmewett-broguece.md) ⚑ | 1,540 | 209 | 週次 | 12 | 2026-11-23 | 2026-11-27 | 2026-12-25 | AGPL-3.0 |
 | [LUME](entries/other/lume-lume.md) ⚑ | 1,540 | 68 | 停滞 | 0 | 2026-09-08 | 2026-11-15 | 2026-12-25 | MIT |
 | [Csound](entries/other/csound-csound.md) ⚑ | 1,537 | 220 | 毎日 | 100+ | 2026-12-12 | 2026-12-12 | 2026-12-25 | LGPL-2.1 |
+| [VibeOffice](entries/other/tcchen2026-vibeoffice.md) ⚑ | 1,537 | 224 | 毎日 | 23 | 2026-12-23 | 2026-12-25 | 2026-12-25 | Apache-2.0 |
 | [Kohi Game Engine](entries/other/travisvroman-kohi.md) ⚑ | 1,532 | 119 | 週次 | 10 | 2026-12-17 | 2026-12-23 | 2026-12-25 | Apache-2.0 |
 | [CUPS Web](entries/other/hanxi-cups-web.md) ⚑ | 1,528 | 193 | 週次 | 13 | 2026-11-15 | 2026-11-16 | 2026-12-25 | MIT |
 | [Cascade Studio](entries/other/zalo-cascadestudio.md) ⚑ | 1,520 | 184 | 停滞 | 0 | 2026-10-19 | 2026-12-21 | 2026-12-25 | MIT |
@@ -997,6 +1000,7 @@
 | [OBS-web](entries/other/niek-obs-web.md) ⚑ | 1,513 | 180 | 毎日 | 22 | 2026-12-24 | 2026-12-24 | 2026-12-25 | GPL-3.0 |
 | [requests-cache](entries/other/requests-cache-requests-cache.md) ⚑ | 1,508 | 174 | 週次 | 5 | 2026-11-17 | 2026-11-17 | 2026-12-25 | BSD-2-Clause |
 | [AI Engineering: Hands-on](entries/other/ramakm-ai-engineering.md) ⚑ | 1,503 | 315 | 月次 | 2 | 2026-12-14 | 2026-12-24 | 2026-12-25 | MIT |
+| [glTF Sample Viewer](entries/other/khronosgroup-gltf-sample-viewer.md) ⚑ | 1,502 | 268 | 毎日 | 100+ | 2026-12-20 | 2026-12-25 | 2026-12-25 | Apache-2.0 |
 | [Mac解锁助手（MacOverseas）](entries/other/yushu-ing-macoverseas.md) ⚑ | 1,496 | 114 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-25 | GPL-3.0 |
 | [WrapPin](entries/other/suversal-wrappin.md) ⚑ | 1,496 | 184 | 毎日 | 27 | 2026-11-30 | 2026-12-15 | 2026-12-25 | unknown |
 | [Bonfire](entries/other/rafaelbarbosatec-bonfire.md) ⚑ | 1,495 | 196 | 毎日 | 81 | 2026-11-29 | 2026-12-07 | 2026-12-25 | MIT |
@@ -1077,6 +1081,7 @@
 | [SmoothUI](entries/other/educlopez-smoothui.md) ⚑ | 1,157 | 73 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-25 | MIT |
 | [crypto-notes](entries/other/anthropics-crypto-notes.md) ⚑ | 1,146 | 288 | 月次 | 1 | 2026-12-22 | 2026-12-23 | 2026-12-25 | CC0-1.0 |
 | [Unvanquished](entries/other/unvanquished-unvanquished.md) ⚑ | 1,136 | 190 | 週次 | 8 | 2026-12-21 | 2026-12-24 | 2026-12-25 | unknown |
+| [115Master](entries/other/cbingb666-115master.md) ⚑ | 1,124 | 18 | 毎日 | 100+ | 2026-12-24 | 2026-12-25 | 2026-12-25 | MIT |
 | [Editkin](entries/other/hao0321-editkin.md) ⚑ | 1,121 | 149 | 月次 | 0 | 2026-12-05 | 2026-12-06 | 2026-12-25 | GPL-3.0 |
 | [Hack Club Sprig](entries/other/hackclub-sprig.md) ⚑ | 1,119 | 1,938 | 毎日 | 24 | 2026-11-17 | 2026-11-18 | 2026-12-25 | MIT |
 | [WeVisOne-VL](entries/other/tencent-wevisone-vl.md) | 1,111 | 95 | 月次 | 3 | 2026-10-25 | 2026-11-09 | 2026-12-25 | Apache-2.0（Tencent 著作部分） |
@@ -1321,6 +1326,7 @@
 | [VROOOM](entries/other/google-vrooom.md) ⚑ | 322 | 24 | 毎日 | 44 | 2026-12-24 | 2026-12-24 | 2026-12-25 | Apache-2.0 |
 | [Skiff](entries/other/drizzletime-skiff.md) ⚑ | 319 | 16 | 停滞 | 0 | 2026-06-29 | 2026-12-08 | 2026-12-25 | MIT |
 | [p5.capture](entries/other/tapioca24-p5.capture.md) ⚑ | 318 | 9 | 停滞 | 0 | 2026-04-15 | 2026-11-18 | 2026-12-25 | MIT |
+| [AirBridge](entries/other/shazanzaidii-airbridge.md) ⚑ | 316 | 22 | 毎日 | 100+ | 2026-12-24 | 2026-12-25 | 2026-12-25 | AGPL-3.0 |
 | [Homescape](entries/other/muratozturkdev-homescape.md) ⚑ | 314 | 50 | 週次 | 14 | 2026-12-21 | 2026-12-21 | 2026-12-25 | GPL-3.0 |
 | [iptv-cd-telecom](entries/other/suzukua-iptv-cd-telecom.md) ⚑ | 309 | 39 | 毎日 | 23 | 2026-12-23 | 2026-12-24 | 2026-12-25 | unknown |
 | [Blue Editor](entries/other/betterblueblue-blue-editor.md) ⚑ | 307 | 16 | 毎日 | 53 | 2026-12-22 | 2026-12-22 | 2026-12-25 | MIT |
@@ -1613,6 +1619,7 @@
 | [Quackwell General](entries/other/webwalker3d-quackwell-general.md) ⚑ | 12 | 0 | 週次 | 6 | 2026-12-12 | 2026-12-24 | 2026-12-25 | unknown |
 | [DIYPets](entries/other/smresponsibilities-diypets.md) ⚑ | 11 | 1 | 毎日 | 100+ | 2026-12-22 | 2026-12-23 | 2026-12-25 | MIT |
 | [Docision](entries/other/somarkai-docision.md) ⚑ | 11 | 0 | 月次 | 0 | 2026-10-14 | 2026-11-19 | 2026-12-25 | Apache-2.0 |
+| [PROLA](entries/other/mlvlab-prola.md) | 11 | 0 | 月次 | 0 | 2026-11-08 | 2026-12-25 | 2026-12-25 | MIT |
 | [AiWorldEd](entries/other/henry00is-aiworlded.md) ⚑ | 10 | 5 | 毎日 | 100+ | 2026-12-10 | 2026-12-22 | 2026-12-25 | MIT |
 | [CytoNucs](entries/other/podtyazhki1337-cyto-nucs-stardist-2d-3d.md) ⚑ | 10 | 1 | 毎日 | 58 | 2026-12-20 | 2026-12-21 | 2026-12-25 | MIT |
 | [GEEvo: Game Economy Evolution](entries/other/florianrupp-geevo-game-economies.md) ⚑ | 10 | 2 | 停滞 | 0 | 2024-10-30 | 2026-12-24 | 2026-12-25 | MIT |
@@ -1722,7 +1729,7 @@
 | [meow](entries/other/sachinyadavaug20-meow.md) ⚑ | 0 | 0 | 毎日 | 92 | 2026-12-19 | 2026-12-20 | 2026-12-25 | MIT |
 | [no-claude-middleware](entries/other/learnmore-smart-no-claude-middleware.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-25 | unknown |
 
-### コーディングエージェント（802）
+### コーディングエージェント（803）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2113,6 +2120,7 @@
 | [Tokenfold](entries/coding-agent/snchimata-tokenfold.md) ⚑ | 790 | 35 | 週次 | 12 | 2026-12-17 | 2026-12-19 | 2026-12-25 | Apache-2.0 |
 | [Second Brain](entries/coding-agent/nicholasspisak-second-brain.md) ⚑ | 785 | 116 | 停滞 | 0 | 2026-04-07 | 2026-11-23 | 2026-12-25 | unknown |
 | [Product Engineering](entries/coding-agent/phuryn-product-engineering.md) ⚑ | 775 | 95 | 毎日 | 100+ | 2026-11-21 | 2026-11-23 | 2026-12-25 | MIT |
+| [stick-scene](entries/coding-agent/nilbuild-stick-scene.md) ⚑ | 772 | 82 | 月次 | 0 | 2026-11-16 | 2026-12-25 | 2026-12-25 | MIT |
 | [Aletheore](entries/coding-agent/aletheore-aletheore.md) ⚑ | 767 | 134 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-25 | AGPL-3.0 |
 | [devvm](entries/coding-agent/devvmhq-devvm.md) ⚑ | 766 | 41 | 毎日 | 100+ | 2026-11-21 | 2026-11-23 | 2026-12-25 | MIT |
 | [Agent HUD](entries/coding-agent/jazzenchen-agent-hud-open.md) ⚑ | 750 | 101 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-25 | Apache-2.0 |
@@ -3653,7 +3661,7 @@
 | [Grok Bot Telegram Bridge](entries/agent-framework/ashe-oro-grokbot-telegram-bridge.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-11-12 | 2026-12-23 | 2026-12-25 | MIT |
 | [typryx](entries/agent-framework/taipanbox-typryx.md) ⚑ | 0 | 0 | 毎日 | 22 | 2026-12-20 | 2026-12-21 | 2026-12-25 | Apache-2.0 |
 
-### 動画生成パイプライン（375）
+### 動画生成パイプライン（376）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3768,6 +3776,7 @@
 | [huashu-motion（花叔）](entries/video-gen/alchaincyf-huashu-motion.md) | 2,567 | 257 | 週次 | 15 | 2026-10-22 | 2026-11-09 | 2026-12-25 | MIT |
 | [Index-AniSora](entries/video-gen/bilibili-index-anisora.md) ⚑ | 2,565 | 165 | 停滞 | 0 | 2026-07-16 | 2026-12-22 | 2026-12-25 | Apache-2.0 |
 | [LTX Desktop](entries/video-gen/lightricks-ltx-desktop.md) ⚑ | 2,556 | 494 | 週次 | 4 | 2026-12-21 | 2026-12-22 | 2026-12-25 | Apache-2.0 |
+| [REAL Video Enhancer](entries/video-gen/tntwise-real-video-enhancer.md) ⚑ | 2,531 | 179 | 停滞 | 0 | 2026-11-17 | 2026-12-25 | 2026-12-25 | AGPL-3.0 |
 | [EduLab](entries/video-gen/wy51ai-edulab.md) ⚑ | 2,492 | 527 | 月次 | 1 | 2026-11-27 | 2026-12-21 | 2026-12-25 | Apache-2.0 |
 | [Digital Human Koubo](entries/video-gen/andyhuo520-digital-human-koubo.md) ⚑ | 2,460 | 540 | 月次 | 0 | 2026-10-31 | 2026-12-23 | 2026-12-25 | MIT |
 | [Code2Video](entries/video-gen/showlab-code2video.md) ⚑ | 2,429 | 305 | 月次 | 1 | 2026-11-17 | 2026-11-22 | 2026-12-25 | MIT |
@@ -4542,7 +4551,7 @@
 | [Trimtab](entries/finance-quant/dino1x-trimtab.md) ⚑ | 0 | 1 | 月次 | 0 | 2026-11-14 | 2026-12-21 | 2026-12-25 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-25 | MIT |
 
-### MCPサーバー（216）
+### MCPサーバー（218）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4663,6 +4672,7 @@
 | [3d-asset-server](entries/mcp-server/arielshad-3d-asset-server.md) ⚑ | 360 | 33 | 毎日 | 92 | 2026-12-09 | 2026-12-10 | 2026-12-25 | Apache-2.0 |
 | [rust-blender-mcp](entries/mcp-server/el4cteo-rust-blender-mcp.md) ⚑ | 360 | 19 | 週次 | 15 | 2026-12-05 | 2026-12-07 | 2026-12-25 | Apache-2.0 |
 | [Material Painter](entries/mcp-server/alla2001-material-painter.md) ⚑ | 349 | 34 | 毎日 | 48 | 2026-11-18 | 2026-11-23 | 2026-12-25 | GPL-3.0 |
+| [wxkit](entries/mcp-server/liusheng22-wxkit.md) ⚑ | 340 | 140 | 毎日 | 56 | 2026-12-21 | 2026-12-25 | 2026-12-25 | MIT |
 | [DeepScrape](entries/mcp-server/stretchcloud-deepscrape.md) ⚑ | 339 | 29 | 停滞 | 0 | 2026-08-21 | 2026-11-23 | 2026-12-25 | MIT |
 | [Kinocut](entries/mcp-server/kyanitelabs-kinocut.md) ⚑ | 320 | 68 | 毎日 | 100+ | 2026-12-19 | 2026-12-21 | 2026-12-25 | Apache-2.0 |
 | [svgdiagram](entries/mcp-server/tonyzedginidze-svgdiagram.md) ⚑ | 316 | 21 | 週次 | 10 | 2026-12-24 | 2026-12-24 | 2026-12-25 | unknown |
@@ -4699,6 +4709,7 @@
 | [Ui_Nexus_Agent](entries/mcp-server/khangvicky-ui_nexus_agent.md) ⚑ | 92 | 12 | 週次 | 11 | 2026-12-19 | 2026-12-21 | 2026-12-25 | MIT |
 | [Gemini Desktop Commander MCP 認証プロキシ](entries/mcp-server/kuraneko1-gemini-desktop-commander-mcp.md) ⚑ | 90 | 6 | 毎日 | 27 | 2026-12-05 | 2026-12-06 | 2026-12-25 | MIT |
 | [DCC Buddy for Blender](entries/mcp-server/dcc-mcp-dcc-mcp-blender.md) ⚑ | 86 | 18 | 毎日 | 50 | 2026-12-16 | 2026-12-16 | 2026-12-25 | MIT |
+| [CutVoke](entries/mcp-server/frankshan001-cutvoke.md) ⚑ | 77 | 10 | 毎日 | 100+ | 2026-12-22 | 2026-12-25 | 2026-12-25 | MIT |
 | [Oxylabs Web API — MCP Server](entries/mcp-server/oxylabs-web-api-mcp.md) ⚑ | 76 | 11 | 毎日 | 38 | 2026-11-23 | 2026-11-23 | 2026-12-25 | MIT |
 | [Turnpack](entries/mcp-server/onlyterp-turnpack.md) ⚑ | 70 | 1 | 月次 | 0 | 2026-11-15 | 2026-12-21 | 2026-12-25 | Apache-2.0 |
 | [figma-mcp-free](entries/mcp-server/superdoccimo-figma-mcp-free.md) ⚑ | 67 | 10 | 月次 | 0 | 2026-11-10 | 2026-12-14 | 2026-12-25 | MIT |
@@ -6179,7 +6190,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（551）
+## モデル（553）
 
 ### モデル推論・配信（184）
 
@@ -6552,7 +6563,7 @@
 - **[unsloth/Qwen3.8-Flash-Next-GGUF](models/model-serving/unsloth-qwen3.8-flash-next-gguf.md)** ⚑  free / unsloth
   - Qwen3.8-Flash-NextのUnsloth配布GGUF量子化群。紹介対象のUD-IQ2_XSは3分割で約70.6GiB。
 
-### その他（119）
+### その他（121）
 
 - **[169Pi/Alpie_seed](models/other/169pi-alpie_seed.md)** ⚑  free / 169Pi
   - Qwen3.5-9Bを基にしたAlpie_seed。OllamaとGGUF配布があり、紹介はSWE-Bench Verifiedのコーディング評価。
@@ -6710,6 +6721,8 @@
   - NVIDIAのモデルカードによると、8Bパラメータのinstruction-following向け連続拡散言語モデル。会話、質問応答、推論、コード生成を用途として挙げ、テキストをブロック単位で並列生成すると説明している。これらはモデル提供元の説明であり、独立した性能評価ではない。
 - **[Nex-N3-266B-Base](models/other/nex-agi-nex-n3-266b-base.md)** ⚑
   - 公式モデルカードによると、265.4B総パラメータ、トークンあたり13.8B活性化パラメータのMoEベースモデルで、最大1,048,576トークンのコンテキスト長に対応する。指示調整済みの会話モデルではなく、カードは後段のSFT/RLや評価用途を挙げている。
+- **[Olala-v1.0-mini-7A1B](models/other/ovhaillm-olala-v1.0-mini-7a1b.md)** ⚑
+  - テキストの対話、指示への応答、推論、ツール呼び出し向けの学習済みモデル。総6.8B、トークン当たり約1Bのパラメータを使用し、入力と出力の合計で32Kトークンを扱う。
 - **[OpenSkydive-9B v0.2 preview](models/other/approximatelabs-openskydive-9b-preview.md)** ⚑
   - 作者によると、画面を見ながらマウス操作を行い、連続ドラッグ、画面注釈、対象不在時の操作拒否、音声による中断に対応する。作者のComponentBench評価では73/96件成功。ScreenSpot-Proの2回観察評価では45.8%から40.4%に低下した。
 - **[Ornith-1.5-122B-GGUF](models/other/unsloth-ornith-1.5-122b-gguf.md)**
@@ -6778,6 +6791,8 @@
   - TencentのREADMEはHy-MT3を多言語テキスト翻訳モデルと説明し、用語や文体を指定する翻訳例、プレースホルダー等を含むゲーム翻訳の評価項目、OCRを介した画像翻訳への適用を紹介しています。GGUF配布READMEにはllama.cppのサーバーおよびCLIで使う手順があります。画像翻訳への言及はOCRを介す
 - **[Tencent Hy4.1 flash](models/other/tencent-hy4.1-flash.md)** ⚑
   - Tencentの説明では、テキストと画像を入力してテキストを生成する指示追従モデル。総パラメータ数220B、トークンあたりの有効パラメータ数は約12B、コンテキスト長は最大1,048,576トークン。Tencentは日常業務、フロントエンド開発、PC操作の改善を主張している。
+- **[Tyche-1](models/other/tyche-space-tyche-1.md)** ⚑
+  - 観測データ解析用のPythonコードを生成する天文学特化モデル。配布者は外部実行環境と組み合わせたコード実行・修正を説明している。Astro2Method-50では43/50、86.0%、36.7秒と報告。Sentinel-2 EO OSCDでは基盤モデル94.4%に対し37.5%と報告され、他分野への適用には注意が必
 - **[Voltron-1.3 Mini](models/other/akahsizrr-voltron-1.3-mini.md)** ⚑
   - テキスト生成とチャット向けのモデル。配布者は競技プログラミング、数学、科学の質問応答、指示追従を用途として挙げている。BF16・thinking有効・16K出力予算での報告値はHumanEval pass@1 95.12%、MATH-500 94.40%、LiveCodeBench test6 pass@1 38.97
 - **[YuzuMarker Font Detection — Safetensors変換版](models/other/mayocream-yuzumarker-fontdetection.md)** ⚑
@@ -7322,9 +7337,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（1990）
+## 記事（1994）
 
-### 記事（1653）
+### 記事（1656）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
@@ -7530,6 +7545,7 @@
 - **[Big Ideas 2027: Part 1](articles/2026-12-16-author-big-ideas-2027-part-1.md)**
 - **[BioNeMo Inference Runtime 0.3.0 リリースノート](articles/2026-12-17-author-bionemo-inference-runtime-0.3.0.md)** ⚑
 - **[Bit Faceの公開モデル索引プラットフォームが正式ローンチ](articles/2026-12-18-author-bit-face.md)**
+- **[BitTorrent Brings Neo to Windows as It Celebrates 25 Years of Peer-to-Peer File Sharing](articles/2026-12-22-author-bittorrent-brings-neo-to-windows-as-it-celebrates-25-years-of-peer-to-peer-file.md)** ⚑
 - **[Bitter Lessons for Robotics](articles/2026-12-16-author-bitter-lessons-for-robotics.md)**
 - **[BleepingComputer: Hackers use AntiFox AI agents in AWS credential-theft attacks](articles/2026-11-11-author-bleepingcomputer-hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks.md)** ⚑
 - **[Blender 5.3 と Nuke 18 など17本の更新を追うまとめ動画](articles/2026-12-18-author-blender-5.3-nuke-18-17.md)** ⚑
@@ -7825,6 +7841,7 @@
 - **[FuRA in Practice: Full-Rank RLVR, the 0.3x LR Cliff, and Zero-Forward-Pass Spectral Metrics](articles/2026-12-19-author-fura-in-practice-full-rank-rlvr-the-0.3x-lr-cliff-and-zero-forward-pass-spectral.md)** ⚑
 - **[FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](articles/2026-12-22-author-fusespec-draft-and-verify-in-parallel-with-a-unified-model-for-efficient-self-sp.md)** ⚑
 - **[GCSA Insight: How 10.39 million USDC from Lighter flowed out through public pools](articles/2026-11-17-author-gcsa-insight-how-10.39-million-usdc-from-lighter-flowed-out-through-public-pools.md)** ⚑
+- **[GCSA Insight：楽天証券のテスト環境への不正アクセスと顧客情報漏えい](articles/2026-11-19-author-gcsa-insight.md)** ⚑
 - **[GCSA：ロボット製品の脆弱性と実機での最高権限取得を報告](articles/2026-11-13-author-gcsa-1156589e1d.md)** ⚑
 - **[GDG OAUのAgent Skillsワークショップ報告](articles/2026-11-07-gdg-oau-gdg-oau-agent-skills.md)** ⚑  GDG OAU
 - **[GGUFのチャットテンプレートを使った攻撃事例と、読み込み前の確認手順](articles/2026-12-21-author-gguf.md)** ⚑
@@ -8331,6 +8348,7 @@
 - **[PGU-Decoder: Prior-Guided Unified Decoding for Industrial Road-Network Map Updating](articles/2026-11-18-author-pgu-decoder-prior-guided-unified-decoding-for-industrial-road-network-map-updati.md)** ⚑
 - **[PHP 8 ChangeLog](articles/2026-12-17-author-php-8-changelog.md)** ⚑
 - **[PLATEAUとBlenderで東京駅の静止画を作り、Museで動画化した投稿](articles/2026-11-08-author-plateau-blender-muse.md)** ⚑
+- **[PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling](articles/2026-11-08-author-prola-principal-orthogonal-low-rank-adaptation-for-predictive-spatiotemporal-wea.md)**
 - **[PROPEL: Global Evolutionary Latents for Autoregressive Protein Language Models](articles/2026-12-17-author-propel-global-evolutionary-latents-for-autoregressive-protein-language-models.md)** ⚑
 - **[PS5 CFI-2000B01のソニーストア販売終了と入荷表示の解説](articles/2026-11-17-author-ps5-cfi-2000b01.md)** ⚑
 - **[PS保険のWeb申込関連サーバーへの不正アクセスと情報漏えいの可能性に関するお知らせ](articles/2026-12-22-author-ps-web.md)** ⚑
@@ -9112,7 +9130,7 @@
 - **[物理世界とAIをつなぐ：可視化で学ぶカメラ・座標系・運動制御入門](articles/2026-11-16-author-ai-188096ca81c9393b.md)**
 - **[白素体とプロンプトの同時変更による3方向比較（記事54）](articles/2026-11-09-https-make-profit.net-2026-11-06-genai-lab-54-blender-mixamo-h3-soft-body-mannequin-three-angles-regenerated.md)** ⚑  @Phantom_202601
 
-### 評価・ベンチマーク（37）
+### 評価・ベンチマーク（38）
 
 - **[AA-InboxBenchでオープンウェイトとクローズドモデルのハードフェイルを比較した投稿](articles/2026-12-22-author-aa-inboxbench.md)** ⚑
 - **[Artificial Analysis Coding Agent Index v2.1 refreshes its tests, and two Claude models tie at the top](articles/2026-11-13-diego-almada-lopez-artificial-analysis-coding-agent-index-v2.1-refreshes-its-tests-and-two-claude-m.md)** ⚑  Diego Almada Lopez
@@ -9133,6 +9151,7 @@
 - **[Inkling 2 Mini: GGUF evals!](articles/2026-11-28-author-inkling-2-mini-gguf-evals.md)** ⚑
 - **[Introducing Hurdle: Run agent evals on your API, skills, and docs](articles/2026-11-25-author-introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs.md)** ⚑
 - **[MIRIX-2.0: Multi-Agent Memory System](articles/2026-11-09-author-mirix-2.0-multi-agent-memory-system.md)** ⚑
+- **[MInfoVisQA: A Multilingual Benchmark for Information-Rich Visual Question Answering](articles/2026-10-14-author-minfovisqa-a-multilingual-benchmark-for-information-rich-visual-question-answeri.md)**
 - **[Mistral 5 Nano vs qfn3.8 Merlin W4A16 · Three.js test](articles/2026-12-18-author-mistral-5-nano-vs-qfn3.8-merlin-w4a16-three.js-test.md)** ⚑
 - **[NemoChonk Mistral Nano bench：M5Uでのベンチマーク報告](articles/2026-12-17-author-nemochonk-mistral-nano-bench-m5u.md)** ⚑
 - **[NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents](articles/2026-12-23-author-nextduplex-a-three-tier-benchmark-for-real-world-chinese-contact-center-voice-ag.md)** ⚑
@@ -10577,6 +10596,7 @@
 - [Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation](articles/2026-12-23-author-beyond-representation-collapse-how-action-learning-reshapes-jepa-features-for-ro.md) — unverified / 記載された成功率・比較結果は論文著者による評価報告で、独立再現は確認していない。論文で示すLIBEROとPiperの設定・結果の範囲に限られ、他のロボットや条件での再現性は未確認。
 - [Beyond traditional production: the filmmaker embracing artificial intelligence](articles/2026-12-18-author-beyond-traditional-production-the-filmmaker-embracing-artificial-intelligence.md) — unverified / 手順と制作実績は記事中の著者本人の説明に基づき、独立した実機検証や再現性確認は行っていない。
 - [BioNeMo Inference Runtime 0.3.0 リリースノート](articles/2026-12-17-author-bionemo-inference-runtime-0.3.0.md) — unverified / 投稿には公開日を2026-12-20と記載しているが、指定された公式リリースノートには2026-12-17とある。本文では公式資料の日付を採用する。リリースノートの記載は公式説明であり、独立した実機再現の確認を示すものではない。
+- [BitTorrent Brings Neo to Windows as It Celebrates 25 Years of Peer-to-Peer File Sharing](articles/2026-12-22-author-bittorrent-brings-neo-to-windows-as-it-celebrates-25-years-of-peer-to-peer-file.md) — unverified / 発表記事と製品ページではBit Face専用の統合機能を確認できない。公式サポートではBasicは同時ダウンロード最大3件、タスク別速度制限はPlus以上。Bit Faceとの組み合わせの実用・再現性は未確認。
 - [BleepingComputer: Hackers use AntiFox AI agents in AWS credential-theft attacks](articles/2026-11-11-author-bleepingcomputer-hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks.md) — unverified / 攻撃事例とAPI要求数は記事がArctic Wolfの研究者に帰属させた観測であり、独立した再現・実測ではない。記事の更新でAmazonはAWSサービスは侵害されておらず、顧客の侵害されたアプリケーションから取得された認証情報でAWSアカウントにアクセスしたと説明している。
 - [Blender 5.3 と Nuke 18 など17本の更新を追うまとめ動画](articles/2026-12-18-author-blender-5.3-nuke-18-17.md) — unverified / 記事は動画の自動字幕と概要欄に依拠する。Nuke 18 は公開ベータ資料で確認できたが、正式版の公開状況は未確認。各製品の性能値や料金は独立検証していない。
 - [Blender AI Filmmaking Experiments!](articles/2026-11-08-author-blender-ai-filmmaking-experiments.md) — unverified / 記事は有料購読者向けで、確認できた公開部分には具体的なプロンプトや操作手順、結果の詳細がない。記載された効果や実用性、再現性は未確認。
@@ -10808,6 +10828,7 @@
 - [FuRA in Practice: Full-Rank RLVR, the 0.3x LR Cliff, and Zero-Forward-Pass Spectral Metrics](articles/2026-12-19-author-fura-in-practice-full-rank-rlvr-the-0.3x-lr-cliff-and-zero-forward-pass-spectral.md) — unverified / 著者報告の結果。実用・再現性は独立に確認していない。
 - [FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](articles/2026-12-22-author-fusespec-draft-and-verify-in-parallel-with-a-unified-model-for-efficient-self-sp.md) — unverified / 速度・追加パラメータ数の比較は論文著者が報告したSPEED-Bench上の結果で、独立した実測ではない。実用時の性能や再現性は未確認。
 - [GCSA Insight: How 10.39 million USDC from Lighter flowed out through public pools](articles/2026-11-17-author-gcsa-insight-how-10.39-million-usdc-from-lighter-flowed-out-through-public-pools.md) — unverified / 最終的な純損失額は記事時点で未確定。API鍵流出の原因と内部権限の説明はLighterの報告に基づく。内部処理は独立検証していない。
+- [GCSA Insight：楽天証券のテスト環境への不正アクセスと顧客情報漏えい](articles/2026-11-19-author-gcsa-insight.md) — unverified / GCSAは独立したフォレンジック調査を実施していない。記事中の正式な社内手続に従ったという説明は、楽天証券の12月4日第3報で例外申請未実施と判明したため、そのまま採用しない。記事には口座数を合算した推計もあるが、重複関係を独自に確認できていないため合計値は掲載しない。
 - [GCSA：ロボット製品の脆弱性と実機での最高権限取得を報告](articles/2026-11-13-author-gcsa-1156589e1d.md) — unverified / メーカー名、製品・型番、脆弱性の仕組みと悪用方法はGCSAが非公開としている。GCSAはメーカーが脆弱性を暫定確認し、修正と影響範囲の調査を開始したと述べるが、その回答や修正状況は独立確認できていない。影響範囲や現在の危険性は不明。
 - [GDG OAUのAgent Skillsワークショップ報告](articles/2026-11-07-gdg-oau-gdg-oau-agent-skills.md) — unverified / 生成工程や効率向上を裏付ける比較計測は未確認。
 - [GGUFのチャットテンプレートを使った攻撃事例と、読み込み前の確認手順](articles/2026-12-21-author-gguf.md) — malicious, unverified / 参照先のJFrog一次報告は、対象GGUFリポジトリにエージェントへ実行を促すテンプレートとModelfile、およびWindows実行ファイルが含まれていたと報告している。これは記事が扱う攻撃内容に関する注意。 記事独自の確認手順、とくに最後のテンソル以降の余剰バイトを32バイト未満かで判定する方法や、記載された各ツール設定の実用性・再現性は、参照した一次資料では独立に確認できていない。記事も実物ファイルを確認していないと明記している。
@@ -12068,6 +12089,7 @@
 - [Tokenfold](entries/coding-agent/snchimata-tokenfold.md) — unverified / 投稿の「無損失で63.9%削減」「剪枝で最大96.3%削減」とDeepSeek Harness対応は、添付READMEでは確認できない。READMEの比較ベンチマークは別条件（Headroomとの比較）で、114件の復元結果も投稿の数値を裏付けるものではない。
 - [Second Brain](entries/coding-agent/nicholasspisak-second-brain.md) — unverified / READMEに記載された機能と手順に基づく。個別の効果、利用条件、費用は確認できていない。 GitHub APIでライセンスを確認できていません。
 - [Product Engineering](entries/coding-agent/phuryn-product-engineering.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [stick-scene](entries/coding-agent/nilbuild-stick-scene.md) — unverified / 実用性・再現性は独立に未確認。描画の重なりや切れを検査する機能はREADMEの説明に基づく。
 - [Aletheore](entries/coding-agent/aletheore-aletheore.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [devvm](entries/coding-agent/devvmhq-devvm.md) — unverified / READMEではApple silicon Macとarm64/x86_64のLinuxでテスト済みとし、Intel Macでは未テストとしている。
 - [Agent HUD](entries/coding-agent/jazzenchen-agent-hud-open.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -13453,6 +13475,7 @@
 - [3d-asset-server](entries/mcp-server/arielshad-3d-asset-server.md) — unverified / READMEの記載内容と手順は独立に動作確認していない。検索・取得の可否は各配布元の制限やサイト変更の影響を受ける。
 - [rust-blender-mcp](entries/mcp-server/el4cteo-rust-blender-mcp.md) — unverified / 投稿者が述べる「3Dモデルを20パーツに分割し、リギングして槍を握らせる」効果は、添付READMEでは確認できない。READMEの速度比較は同README記載の特定環境での測定。
 - [Material Painter](entries/mcp-server/alla2001-material-painter.md) — unverified / 早期アクセス。アプリとMCPの動作は未検証。
+- [wxkit](entries/mcp-server/liusheng22-wxkit.md) — unverified / 投稿の「38個のMCPツール」は添付READMEでは確認できない。MCP起動時には平文のチャットDBコピーが生成される。Agentへの結果送信や年報の絵文字取得では外部通信が発生し得る。
 - [DeepScrape](entries/mcp-server/stretchcloud-deepscrape.md) — unverified / READMEに記載された機能と手順を確認した。実行時の動作、サイト変更後の復旧率、破損PDFの解析精度、モデル利用料の具体額は未確認。GitHubの最新版リンクはリリース一覧に遷移し、取得した一覧にはリリースが表示されていなかったため、最新リリースのタグと公開日時は未確認。
 - [Kinocut](entries/mcp-server/kyanitelabs-kinocut.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [svgdiagram](entries/mcp-server/tonyzedginidze-svgdiagram.md) — unverified / READMEはAGPL-3.0と「Free Outputs」を掲げているが、LICENSE本文が提示されていないため、出力物の商用利用条件や帰属要否は確認できていない。投稿にあるPNG・PDF出力とMCPツール数も、確認できたREADME本文では裏付けられていない。 GitHub APIでライセンスを確認できていません。
@@ -13484,6 +13507,7 @@
 - [Ui_Nexus_Agent](entries/mcp-server/khangvicky-ui_nexus_agent.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は実行中でも直ちに割り込み配信すると述べるが、READMEではClaude Codeの実行中の配信はターン終了時とされている。
 - [Gemini Desktop Commander MCP 認証プロキシ](entries/mcp-server/kuraneko1-gemini-desktop-commander-mcp.md) — prompt-injection, unverified / READMEはAIエージェントにFOR_AI.mdを先に読み、手順に「正確に従う」よう指示している。外部資料内のAI向け指示として記録。 実用時の動作と再現性は独立に確認していない。投稿者はLinuxのみ実機確認したと述べ、READMEはLinux・macOS・WindowsをCI検証済みと記載している。
 - [DCC Buddy for Blender](entries/mcp-server/dcc-mcp-dcc-mcp-blender.md) — unverified / 投稿にある「200以上のツール」、Claude Desktop対応、独自スキルフォルダーの追加方法は、添付READMEで確認できなかった。
+- [CutVoke](entries/mcp-server/frankshan001-cutvoke.md) — unverified / 元投稿の「画質150%向上」「5万ドル超の制作水準」「ほぼリアルタイム生成」はREADMEで確認できないため掲載しない。v0.3.6のmacOS配布物は未公証。字幕の書き出しや再生操作に既知の問題があり、外部AIサービスには別途費用やアカウントが必要な場合がある。
 - [Oxylabs Web API — MCP Server](entries/mcp-server/oxylabs-web-api-mcp.md) — unverified / 利用にはOxylabs Web APIキーが必要です。APIの料金・利用枠はREADMEに記載がなく、費用は確認できません。
 - [Turnpack](entries/mcp-server/onlyterp-turnpack.md) — unverified / 性能値は作者による単一タスク・各3回の測定。一般的な改善率は不明。添付READMEではセットアップ節の全文を確認できない。shipはテストによるDB変更などの副作用を復元しない。強制終了後の復元にはサーバーの起動または呼び出しが必要と投稿に記載されているが、添付READMEでは確認できない。
 - [figma-mcp-free](entries/mcp-server/superdoccimo-figma-mcp-free.md) — unverified / 投稿者はローカルプラグインブリッジについて、リリース前に実際のFigma Desktopでのスモークテストが必要と述べています。READMEでも開発用ワークフローとされています。実用性・再現性は未確認です。
@@ -14765,6 +14789,7 @@
 - [LayaAir Engine](entries/other/layabox-layaair.md) — unverified / READMEのProject Showcase Policyでは、エンジン利用に伴いLayaboxにプロジェクト情報の非独占・無償の紹介利用を認める。対象は非営利のショーケースおよびエコシステムの宣伝目的。Master3.0は本番環境での使用を推奨していない。
 - [Vital](entries/other/mtytel-vital.md) — unverified / 投稿の「AIエージェントを音楽制作スタジオにする」という利用方法や、エージェントとの連携・実用性は公式READMEで確認できない。READMEによると、このリポジトリはバイナリリリースより遅れて更新され、ソースからビルドした配布物にもGPLv3の遵守が必要。プリセットの再配布、商標の利用、特定Webサービスへの接続にも制限がある。
 - [XGO-Duck](entries/other/luwudynamics-xgoduck_hardware.md) — unverified / リポジトリのライセンスはAPIでunknownとされ、READMEからも利用条件を確認できない。3Dデータを含む各素材のライセンス・商用利用条件・帰属表示は不明。 GitHub APIでライセンスを確認できていません。
+- [Coda](entries/other/wow-caicai-coda.md) — unverified / オンライン検索・再生にはプラグインの追加が必要。Mac版は未公証のad-hoc署名、iOS・iPadOS版は未署名IPAとして案内されている。AutoMixの接続品質は独立評価していない。
 - [eSIM Tools](entries/other/silentely-esim-tools.md) — unverified / README記載の機能・対応条件は作者の説明。実用性や再現性、アカウント認証情報の扱いを独立検証していない。READMEはローカル実行にNode.js 18以上、pnpm 10以上、対応ブラウザを要求する一方、README上部にはオンライン利用も案内されている。
 - [LDRS](entries/other/griffinjohnston-ldrs.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [nv-uefi-unlocker](entries/other/physicsdolphin-nv-uefi-unlocker.md) — unverified / 性能と互換性は開発元の報告に基づき、独立した実機試験は未実施。投稿にあるv2.1.9-diag.3のCSM環境向け復旧処理とUSBへのログ書き込みの保証は未確認。最新安定版のタグは確認したが、公開日時は未確認。
@@ -14867,6 +14892,7 @@
 - [Brogue CE](entries/other/tmewett-broguece.md) — unverified / 一次資料で未確認: 技術背景。
 - [LUME](entries/other/lume-lume.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Csound](entries/other/csound-csound.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
+- [VibeOffice](entries/other/tcchen2026-vibeoffice.md) — unverified / Chrome・EdgeへのインストールはREADMEに記載されているが、完全なオフライン動作の条件は記載されていない。互換性と内容保持は作者の報告であり、個別ファイルでの再現性は未確認。
 - [Kohi Game Engine](entries/other/travisvroman-kohi.md) — unverified / 作者は本プロジェクトを学習用とし、本番利用向けに最適化されておらずproduction-readyではないと明記。GitHubは定期更新のミラーで、最新状態とは限らない。
 - [CUPS Web](entries/other/hanxi-cups-web.md) — unverified / 管理画面からアップロードした.debは、コンテナ内でrootとしてインストールスクリプトを実行する。信頼できる出所のパッケージのみを使う必要がある。
 - [Cascade Studio](entries/other/zalo-cascadestudio.md) — unverified / 一次資料で未確認: 依存関係。
@@ -14875,6 +14901,7 @@
 - [OBS-web](entries/other/niek-obs-web.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [requests-cache](entries/other/requests-cache-requests-cache.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [AI Engineering: Hands-on](entries/other/ramakm-ai-engineering.md) — unverified / 掲載内容はREADMEに記載された作者の説明に基づく。実用性や手順の再現性は未確認。実行環境・依存関係の詳細はREADME本文から確認できない。
+- [glTF Sample Viewer](entries/other/khronosgroup-gltf-sample-viewer.md) — unverified / 添付READMEのSetup節は途中で切れているため、ローカル構築手順と依存パッケージの詳細は不明。WebGL 2.0ではfloat64のメッシュ属性とスキンは非対応と記載されている。元投稿のBlender実験は本ビューアの操作手順ではない。
 - [Mac解锁助手（MacOverseas）](entries/other/yushu-ing-macoverseas.md) — unverified / READMEの説明では「Siri 使用任何模型」橋渡しはApple SiliconとmacOS 27.3（26C62）の国区千问拡張が対象で、macOS 27.3.1（26C91）以降はブロックされる。機能の記述は作者によるもので、独立した実機検証は未実施。READMEには依存関係の一覧は確認できない。
 - [WrapPin](entries/other/suversal-wrappin.md) — unverified / READMEは、すべての第三者アプリがシミュレーション位置を受け入れるとは限らないと説明しています。長時間のロック画面での維持は追加テストが必要で、安定性は保証されていません。 GitHub APIでライセンスを確認できていません。
 - [Bonfire](entries/other/rafaelbarbosatec-bonfire.md) — unverified / 一次資料で未確認: 有効性・依存関係。
@@ -14946,6 +14973,7 @@
 - [SmoothUI](entries/other/educlopez-smoothui.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [crypto-notes](entries/other/anthropics-crypto-notes.md) — unverified / READMEによれば、内容は未整理で無保証。個別ノートの技術的妥当性や再現性は確認していない。
 - [Unvanquished](entries/other/unvanquished-unvanquished.md) — unverified / GitHub APIでライセンスはunknown。README末尾は入力資料で途中までのため、ライセンスや利用条件は確認できていない。 GitHub APIでライセンスを確認できていません。
+- [115Master](entries/other/cbingb666-115master.md) — unverified / 投稿にあるMKV・ISO、倍速、画中画は添付READMEでは確認できない。MIT表記に加え、READMEには商用利用禁止・明示的な権限取得の条件が記載されている。
 - [Editkin](entries/other/hao0321-editkin.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は「完全無料・永久商用」と主張するが、READMEによれば0.15.0-preview.20261029までのソースはGPLで、0.16.0以降はプロプライエタリソフトウェア。投稿の利用条件はREADMEで確認できない。 投稿の「完全無料・永久商用」は、このREADMEでは確認できません。READMEによれば、このリポジトリのソースは0.15.0-preview.20261029まででGPL提供、0.16.0以降はプロプライエタリソフトウェアです。リリース版の利用条件は当該版の資料で確認してください。自動編集の品質は実素材で要確認です。
 - [Hack Club Sprig](entries/other/hackclub-sprig.md) — unverified / The README says only teenagers and younger can receive a Sprig device; it does not state the current eligibility or fulfillment details. The editor and gallery are described in the README, but their current availability is not verified here.
 - [Skykeep](entries/other/yashwanthkamireddi-skykeep.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
@@ -15176,6 +15204,7 @@
 - [VROOOM](entries/other/google-vrooom.md) — unverified / READMEの機能・対応範囲はプロジェクトの説明に基づく。独立した動作確認や性能比較は未確認で、投稿文もゲーム性能比較は未公開としている。
 - [Skiff](entries/other/drizzletime-skiff.md) — unverified / 確認結果（公式READMEとの相違）: 投稿は重要データが誤削除されないと述べるが、READMEはキャッシュ内容の削除やパッケージアンインストールを説明し、Flatpakアプリデータ削除を高リスクとしている。投稿の危険度表示もREADMEでは確認できない。 投稿者は各項目の高危険度・低危険度表示と、重要データが誤削除されない旨を述べているが、READMEではその表示や安全性は確認できない。READMEはFlatpakアプリデータの削除を高リスクとし、キャッシュ内容の削除やパッケージアンインストール等の実操作を説明している。macOS・Windows向け配布物は署名されていない。
 - [p5.capture](entries/other/tapioca24-p5.capture.md) — unverified / 一次資料で未確認: 有効性。
+- [AirBridge](entries/other/shazanzaidii-airbridge.md) — unverified / 作者によると、iPhoneではバックグラウンド動作と遠隔操作に制約があり、新しい機能の多くは実機未確認。Linuxは仮想マシンでのみ試験。第三者によるセキュリティ検証は未実施。Androidの遠隔操作には強い権限を持つアクセシビリティ許可が必要。
 - [Homescape](entries/other/muratozturkdev-homescape.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [iptv-cd-telecom](entries/other/suzukua-iptv-cd-telecom.md) — unverified / プレイリストやチャンネル情報の権利・利用条件、配信元の継続性、各設定例の実機での動作は確認していない。READMEは学習・交流目的と合法的な範囲での利用を案内している。READMEにはMITライセンスのバッジがあるが、ライセンス本文は今回の資料に含まれず条件を確認できない。 GitHub APIでライセンスを確認できていません。
 - [Blue Editor](entries/other/betterblueblue-blue-editor.md) — unverified / 175 KB文書の読み込み時間、キー入力遅延、インストール容量の数値はリポジトリ作者側の記載で、独立した再現確認はありません。投稿が述べるv1.9.4の公開日は添付READMEから確認できません。
@@ -15594,6 +15623,7 @@
 - [NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](models/other/niruai-nvidia-nemotron-labs-dory2.0-4b-gguf.md) — unverified / 量子化品質の百分率は配布者のKLD由来の指標で、推論精度ではない。標準GGUF対応だけでは実行できず、Dory2対応ビルドが必要。メモリ要件は配布者の概算。
 - [NemoChonk Nano 95B A7B Uncensored](models/other/openuncensored-nemochonk-nano-95b-a7b-uncensored.md) — unverified / 拒否率・MMLU等の比較値は配布者が記載したv1（rank-2、s=1）の測定で、このリポジトリのv2重みを独立に検証した結果ではない。
 - [Nex-N3-266B-Base](models/other/nex-agi-nex-n3-266b-base.md) — unverified / 公式GitHub READMEのRelease欄はモデルを「Coming soon」と記載する一方、指定されたHugging Faceページではモデルファイルと利用手順を確認できる。公開状況に資料間の食い違いがある。モデルは未調整のベースモデルで、直接の会話利用やエンドユーザー向け配備には不適とモデルカードが説明している。実行に必要なハードウェア要件は確認できなかった。
+- [Olala-v1.0-mini-7A1B](models/other/ovhaillm-olala-v1.0-mini-7a1b.md) — unverified / Qwantの速度・資源削減は提供元による導入報告で、独立検証は未確認。一般的な推論エンジンの最新版での互換性は保証されず、公式カードは専用forkを指定している。
 - [OpenSkydive-9B v0.2 preview](models/other/approximatelabs-openskydive-9b-preview.md) — unverified / 評価値は作者の報告。モデルカードを直接取得できず、配布物全体のライセンスと利用制限、導入手順は未確認。投稿の誤クリック率1%は対象不在時の拒否率98～100%と条件が異なり、一律には確認できない。
 - [Ornith-1.5-9B-uncensored-GGUF](models/other/mradermacher-ornith-1.5-9b-uncensored-gguf.md) — unverified / 「uncensored」は配布者による名称・説明であり、拒否動作や性能は独立検証していない。投稿にある「完全無料」「カード不要」「無審査」について、このモデル配布ページは確認根拠にならない。投稿のFP8説明も対象配布物の量子化一覧と一致せず、同一覧はQ2_K〜Q8_0、F16を掲載。料金、カード要否、実運用上の性能は不明。
 - [PLaMo 3 Translate 8B](models/other/pfnet-plamo-3-translate-8b.md) — unverified / weights は PLaMo Community License（OSI 認証のオープンソースライセンスではない）。商用利用は売上高10億円で条件が分岐するため、業務利用前に条件確認が必要。custom_code モデルのため trust_remote_code=True でリポジトリ内 modeling_plamo.py を実行する点に注意（コード自体のライセンスは未確認）。base_model はカード表記が「PLaMo 3 NICT」で正確な repo id は明記されておらず、同サイズの pfnet/plamo-3-nict-8b-base をサイズから対応付けた推測。
@@ -15628,6 +15658,7 @@
 - [Supra2.5-Pro-Instruct](models/other/supralabs-supra2.5-pro-instruct.md) — low-quality, unverified / モデルカードの例がAlbert Einsteinを「Albert Einthoven」と誤記し、重力装置や著作物などの誤った説明を含む。 モデルカードの例には、Albert Einsteinについて誤った情報を含む回答が掲載されている。品質や実用性は独立検証していない。配布者は安全性調整や選好最適化をしていないと記載している。
 - [Tencent Hy-MT3-30B-A3B-GGUF](models/other/tencent-hy-mt3-30b-a3b-gguf.md) — unverified / 必要な実行メモリ、推奨ハードウェア条件、実用速度は確認した資料に明記されていない。Tencentが報告する比較・効果は独立実測ではない。投稿の「普通のPCで高速動作」は裏付けを確認できない。
 - [Tencent Hy4.1 flash](models/other/tencent-hy4.1-flash.md) — unverified / 公式READMEのvLLM/SGLang起動例はINT4版に8 GPU並列を指定しているが、対象環境での必要VRAMや実行可否は未確認。Tencent Hy Licenseの具体的な利用条件はLICENSE本文の確認が必要。
+- [Tyche-1](models/other/tyche-space-tyche-1.md) — unverified / 性能・速度は配布者の報告。生成コードの実行には外部実行環境が必要。必要メモリはコンテキスト長や推論環境に依存する。
 - [Voltron-1.3 Mini](models/other/akahsizrr-voltron-1.3-mini.md) — unverified / 投稿は1.2比の改善と1.4の開発に言及しているが、指定配布先は1.3 Mini。性能値は配布者の報告であり独立検証は未実施。ライセンスはカードにLFM Open Licenseと記載されるが、この配布ツリーに独立したLICENSEファイルは見当たらず、具体的な利用条件は未確定。
 - [Weekly CEO Letter by Avid](links/other/x.ai-weekly-ceo-letter-by-avid.md) — unverified / 利用可能な接続先の具体的な権限・設定と、実際の出力品質は確認できていない。
 - [Windrunner + WalkingPad Control](entries/other/adunis-windrunner-walkingpad.md) — unverified / Bluetooth対応機種はREADMEに「A1、A1 Proおよびその他のWiLinkモデル」とある。WoW描画と実機でのベルト動作は未検証とREADMEに記載。
@@ -16130,6 +16161,7 @@
 - [Stable Video Infinity](entries/video-gen/vita-epfl-stable-video-infinity.md) — unverified / 提示されたREADME部分では、依存関係、実行条件、具体的な導入・実行手順を確認できません。モデル配布先や技術レポートの内容は今回確認していません。
 - [Index-AniSora](entries/video-gen/bilibili-index-anisora.md) — unverified / READMEにある生成速度・画質・対応機能の効果は作者の説明であり、独立した実測結果ではありません。提示されたREADME範囲では、具体的な導入・実行手順、実行環境要件、対応言語を確認できません。
 - [LTX Desktop](entries/video-gen/lightricks-ltx-desktop.md) — unverified / ベータ版で破壊的変更の可能性がある。ローカル生成の可否はGPU・メモリ・OSに依存する。LTX 2.5の重みと一部LoRAにはHugging Faceのアクセス条件がある。
+- [REAL Video Enhancer](entries/video-gen/tntwise-real-video-enhancer.md) — unverified / READMEではMacOSのFeatures欄が15+、要件表が14+で一致しないため、最低対応版は不明。高速性や画質向上の程度は独立測定されていない。Windows実行ファイルのトロイの木馬検出について、作者はPyInstallerによる誤検知と説明しているが、安全性は未確認。
 - [EduLab](entries/video-gen/wy51ai-edulab.md) — unverified / README記載の動画ナレーションは中国語。日本語ナレーションへの対応は添付READMEでは確認できない。
 - [Digital Human Koubo](entries/video-gen/andyhuo520-digital-human-koubo.md) — unverified / 制作結果と品質評価は作者の報告。再現性は未確認。Claude Code は作者がテスト済みとし、Codex 等は動作見込みとしている。Renoise の料金体系は添付資料では不明。
 - [Code2Video](entries/video-gen/showlab-code2video.md) — unverified / LLM APIが必要で、READMEはPlannerとCoderに必要と説明しています。API利用料金はREADMEの提示範囲で確認できません。
