@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 9152 件 — リポジトリ 6009, リンク集 228, 記事 2279, モデル 617, プロンプト 19 / ⚑ 要確認 7760 件
+収録 9158 件 — リポジトリ 6011, リンク集 228, 記事 2283, モデル 617, プロンプト 19 / ⚑ 要確認 7763 件
 
-## リポジトリ（6009）
+## リポジトリ（6011）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1903,7 +1903,7 @@
 | [no-claude-middleware](entries/other/learnmore-smart-no-claude-middleware.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-25 | unknown |
 | [notion-lite](entries/other/mayobimu-notion-lite.md) | 0 | 1 | 月次 | 2 | 2026-12-25 | 2026-12-25 | 2026-12-25 | MIT |
 
-### コーディングエージェント（865）
+### コーディングエージェント（866）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2551,6 +2551,7 @@
 | [loom-skills](entries/coding-agent/loom-fun-loom-skills.md) ⚑ | 80 | 17 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-25 | MIT |
 | [no-slop-design](entries/coding-agent/agshinrajabov-no-slop-design.md) ⚑ | 79 | 7 | 停滞 | 0 | 2026-09-25 | 2026-12-25 | 2026-12-25 | MIT |
 | [Talking Explainer](entries/coding-agent/brewed-ops-talking-explainer.md) ⚑ | 78 | 20 | 月次 | 2 | 2026-11-02 | 2026-11-22 | 2026-12-25 | unknown |
+| [UE VFX Skill](entries/coding-agent/daxingvfx-ue-vfx-skill.md) ⚑ | 77 | 8 | 週次 | 17 | 2026-12-22 | 2026-12-25 | 2026-12-25 | MIT |
 | [pi-swarm](entries/coding-agent/huggingface-pi-swarm.md) | 76 | 10 | 毎日 | 37 | 2026-12-18 | 2026-12-22 | 2026-12-25 | Apache-2.0 |
 | [Codex Agents/Subagents Library](entries/coding-agent/proflead-codex-agents-library.md) ⚑ | 75 | 10 | 停滞 | 0 | 2026-07-29 | 2026-12-21 | 2026-12-25 | MIT |
 | [animated-svg](entries/coding-agent/omkamal-animated-diagrams-skill.md) ⚑ | 72 | 15 | 停滞 | 0 | 2026-06-12 | 2026-11-28 | 2026-12-25 | Apache-2.0 |
@@ -2773,7 +2774,7 @@
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-25 | MIT |
 | [vibe-hardware-skills](entries/coding-agent/aalobai1-vibe-hardware-skills.md) | 0 | 0 | 月次 | 3 | 2026-12-23 | 2026-12-24 | 2026-12-25 | MIT |
 
-### 3D・モーション（648）
+### 3D・モーション（649）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3407,6 +3408,7 @@
 | [Forma Studio · Web Blender](entries/3d-motion/ugnoguchigxp-web-blender.md) ⚑ | 2 | 0 | 週次 | 15 | 2026-12-20 | 2026-12-25 | 2026-12-25 | MIT |
 | [Glint](entries/3d-motion/flxrnc-glint.md) ⚑ | 2 | 0 | 月次 | 3 | 2026-12-20 | 2026-12-21 | 2026-12-25 | MIT |
 | [Highwater](entries/3d-motion/0xcodez-highwater.md) ⚑ | 2 | 1 | 週次 | 5 | 2026-12-17 | 2026-12-21 | 2026-12-25 | unknown |
+| [Neural Motion Path (NMP)](entries/3d-motion/keasyone-nmp.md) ⚑ | 2 | 0 | 停滞 | 0 | 2026-05-27 | 2026-12-25 | 2026-12-25 | MIT |
 | [SOG Gaussian Splat I/O for Blender](entries/3d-motion/ollihuttunen-blender-sog-io.md) ⚑ | 2 | 0 | 週次 | 6 | 2026-12-13 | 2026-12-21 | 2026-12-25 | GPL-3.0 |
 | [VideoNeuMat](entries/3d-motion/bowenxueai-videoneumatcode.md) ⚑ | 2 | 0 | 月次 | 0 | 2026-10-31 | 2026-12-21 | 2026-12-25 | unknown |
 | [X2-perception](entries/3d-motion/agibottech-x2-perception.md) ⚑ | 2 | 1 | 月次 | 1 | 2026-12-17 | 2026-12-22 | 2026-12-25 | unknown |
@@ -7961,9 +7963,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（2279）
+## 記事（2283）
 
-### 記事（1863）
+### 記事（1866）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
@@ -8460,6 +8462,7 @@
 - **[Dune: Part Three’s Beauty Team Spills Their Trailer Secrets](articles/2026-12-14-author-dune-part-three-s-beauty-team-spills-their-trailer-secrets.md)** ⚑
 - **[Dust: Small Open Models That Write 3D Assets as Code](articles/2026-12-13-author-dust-small-open-models-that-write-3d-assets-as-code.md)** ⚑
 - **[DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation](articles/2026-12-23-author-dynai-coupled-dynamic-behavior-synthesis-for-frontier-llm-system-simulation.md)** ⚑
+- **[Dynamic Weird Machine Programming](articles/2026-12-15-author-dynamic-weird-machine-programming.md)**
 - **[D進は正解だったのか](articles/2026-12-20-author-d.md)** ⚑
 - **[EDGE POKERにおけるエクスプロイト戦略AI実現への挑戦](articles/2026-10-26-author-edge-poker-ai.md)** ⚑
 - **[EP223: Ollama vs vLLM vs SGLang](articles/2026-08-22-author-ep223-ollama-vs-vllm-vs-sglang.md)** ⚑
@@ -9382,6 +9385,7 @@
 - **[These are the Copilot skills GitHub employees use every day](articles/2026-12-21-author-these-are-the-copilot-skills-github-employees-use-every-day.md)** ⚑
 - **[Theta: A Foundation Model of Neural Networks](articles/2026-12-08-author-theta-a-foundation-model-of-neural-networks.md)** ⚑
 - **[Things That Go Beep in the Night: Agentic AI Joins the Search for Extraterrestrial Signals](articles/2026-10-30-chris-porter-nvidia-things-that-go-beep-in-the-night-agentic-ai-joins-the-search-for-extraterrestria.md)** ⚑  Chris Porter（NVIDIA）
+- **[Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow](articles/2026-11-18-author-thinking-fast-anywhere-one-system-1-for-the-decision-points-of-any-agent-workflo-304b17aeb28256cd.md)**
 - **[Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow](articles/2026-11-18-author-thinking-fast-anywhere-one-system-1-for-the-decision-points-of-any-agent-workflo.md)** ⚑
 - **[Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs](articles/2026-12-18-author-thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversationa.md)** ⚑
 - **[This Week's Sky at a Glance, November 20–29](articles/2026-11-20-author-this-week-s-sky-at-a-glance-november-20-29.md)** ⚑
@@ -9484,6 +9488,7 @@
 - **[What are vector embeddings? An interactive guide](articles/2026-10-14-author-what-are-vector-embeddings-an-interactive-guide.md)**
 - **[What could AI help us discover?](articles/2026-12-11-author-what-could-ai-help-us-discover.md)** ⚑
 - **[What is a good median play time for a demo? [Benchmark]](articles/2022-10-26-author-what-is-a-good-median-play-time-for-a-demo-benchmark.md)** ⚑
+- **[What's new in Azure Container Apps at Ignite'26](articles/2026-11-17-author-what-s-new-in-azure-container-apps-at-ignite-26.md)**
 - **[What’s next for AI and math](articles/2025-06-04-author-what-s-next-for-ai-and-math.md)** ⚑
 - **[When Does Subspace Direction Matter for LoRA? Regime Analysis of the Magnitude Principle in Few-Shot Adaptation](articles/2026-11-17-author-when-does-subspace-direction-matter-for-lora-regime-analysis-of-the-magnitude-pr.md)**
 - **[When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary](articles/2026-08-03-author-when-memory-becomes-authority-benchmarking-authority-collapse-at-the-memory-cons.md)**
@@ -9913,7 +9918,7 @@
 - **[錬金学総論(62) 走る女性の顔クローズアップ](articles/2026-11-08-author-62.md)** ⚑
 - **[錬金学総論58 MiniMax H3のLoRA一覧](articles/2026-11-09-topic-phantom_202601-h3-lora-list-58.md)** ⚑  @Phantom_202601
 
-### 3D・モーション（75）
+### 3D・モーション（76）
 
 - **[4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors](articles/2026-09-18-author-4dgs-fixer-generative-sparse-view-4d-gaussian-splatting-with-iterative-refinemen.md)** ⚑
 - **[AHOY! Animatable Humans under Occlusion from YouTube Videos](articles/2026-03-18-author-ahoy-animatable-humans-under-occlusion-from-youtube-videos.md)**
@@ -9969,6 +9974,7 @@
 - **[PLATEAU × Blender × Museで実在空間を映像にする。自動化の中身と応用の入口](articles/2026-11-09-author-plateau-blender-muse.md)**
 - **[PhyCAGE: Physically Plausible Compositional 3D Asset Generation from a Single Image](articles/2024-11-27-author-phycage-physically-plausible-compositional-3d-asset-generation-from-a-single-ima.md)**
 - **[PhysSkin++: Real-Time and Generalizable Physics-Based Animation](articles/2026-10-19-author-physskin-real-time-and-generalizable-physics-based-animation.md)** ⚑
+- **[Pianoid: MIDIからのピアニスト全身3Dモーション生成](articles/2026-07-29-author-pianoid-midi-3d.md)** ⚑
 - **[Pose-based Neural Clothing for Animated Characters](articles/2026-11-13-author-pose-based-neural-clothing-for-animated-characters.md)**
 - **[RealMarvelXのGPT-6.3 Astra＋Blenderによる顔の動き転写ワークフロー紹介](articles/2026-12-19-author-realmarvelx-gpt-6.3-astra-blender.md)** ⚑
 - **[Research Preview: Pika Enact](articles/2026-11-18-author-research-preview-pika-enact.md)** ⚑
@@ -10836,6 +10842,7 @@
 - [Forma Studio · Web Blender](entries/3d-motion/ugnoguchigxp-web-blender.md) — unverified / READMEのCLI編集例ではJSON末尾に余分な } がある。掲載する最短手順ではこの例を省いた。サーバーには認証機能がなく、作者は外部へのポート転送を避けるよう案内している。AI連携機能の直接利用では設計情報や画像等がOpenAIに送信され、複数回のAPI呼び出しが発生する。
 - [Glint](entries/3d-motion/flxrnc-glint.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [Highwater](entries/3d-motion/0xcodez-highwater.md) — unverified / ライセンスの詳細は添付READMEから確定できない。CREDITS.mdへの参照あり。自然言語の対応範囲は不明。動作・再現性は未確認。 GitHub APIでライセンスを確認できていません。
+- [Neural Motion Path (NMP)](entries/3d-motion/keasyone-nmp.md) — unverified / READMEでは、コードはMITライセンス、事前学習済み重みはLaFAN1（CC BY-NC-ND 4.0）で学習され非商用研究用途を想定と記載。重みの個別の利用規約や配布条件はこのREADMEだけでは確認できない。約58 fps、編集から応答まで0.016秒という値はREADME記載であり、独立実測ではない。
 - [SOG Gaussian Splat I/O for Blender](entries/3d-motion/ollihuttunen-blender-sog-io.md) — unverified / 一次資料で未確認: 本文に記載した事項。
 - [VideoNeuMat](entries/3d-motion/bowenxueai-videoneumatcode.md) — unverified / unverified。実用性・再現性は未確認。GPUメモリ要件は添付READMEに記載なし。 GitHub APIでライセンスを確認できていません。
 - [X2-perception](entries/3d-motion/agibottech-x2-perception.md) — unverified / 認識精度、人物検出、障害物検出の保証はない。出力を衝突判断の唯一の根拠にしてはならない。FFSのネイティブコードは非商用研究用途に制限され、UltralyticsはAGPL v3。現場評価・校正・受入試験が必要。 GitHub APIでライセンスを確認できていません。
@@ -10908,6 +10915,7 @@
 - [PartLock-CMU](models/3d-motion/yakimask-partlock-cmu.md) — unverified / リアルタイム実行にはNVIDIA GPUとCUDAが必要とモデルカードに記載されています。CMUにない動作や複数動作を一つのキャプションに混ぜた場合の生成品質、リターゲット結果、実用上の再現性は独立に確認していません。CMUデータは商用製品に含められる一方、変換後を含めデータ自体の再販売は禁止とモデルカードが説明しています。
 - [PhyState](models/3d-motion/yuqun-phystate.md) — unverified / 性能・再現性は独立確認していない。READMEによれば、速度・衝突の出力はロボット実験ではデータ不足のため有効化されていない。
 - [PhysSkin++: Real-Time and Generalizable Physics-Based Animation](articles/2026-10-19-author-physskin-real-time-and-generalizable-physics-based-animation.md) — unverified / unverified。ページは手法とデモを説明するが、再現可能な実装手順やPhysSkin++本体の配布を確認できない。リンク先の共有GitHub READMEが説明する推論・重みはPhysSkin向けであり、PhysSkin++の実装・動作根拠として扱っていない。実用性・再現性は未確認。
+- [Pianoid: MIDIからのピアニスト全身3Dモーション生成](articles/2026-07-29-author-pianoid-midi-3d.md) — unverified / 記載された評価結果は論文著者による報告で、独立した再現確認は未確認です。実用時の再現性も未確認です。
 - [RealMarvelXのGPT-6.3 Astra＋Blenderによる顔の動き転写ワークフロー紹介](articles/2026-12-19-author-realmarvelx-gpt-6.3-astra-blender.md) — unverified / 投稿者は表情ごとに動きが追従すると述べているが、使用したAI機能、モデル構成、設定、入力素材、具体的な転写手順は投稿本文に記載されていない。手順の再現性と出力品質は未確認。
 - [Research Preview: Pika Enact](articles/2026-11-18-author-research-preview-pika-enact.md) — unverified / リアルタイム速度や生成品質に関する数値・効果はPikaの自己報告で、独立検証は確認できない。記事によればEnactは研究プレビュー段階で、一般利用はできない。
 - [RoMo Hands](links/3d-motion/romodataset.github.io-romo-hands.md) — unverified / データはCC BY-NC 4.0で非商用研究利用に限定。データファイルへのアクセスにはHugging Faceでの認証と条件への同意が必要。3D手モデルの再構成には別ライセンスのMANOモデルが必要。データの料金は公式資料で明記を確認できず。
@@ -13463,6 +13471,7 @@
 - [loom-skills](entries/coding-agent/loom-fun-loom-skills.md) — unverified / READMEは50超のモデルカードがllama.cppのベースラインを改善したと述べていますが、その性能主張は独立に確認していません。記載の手順の実用性・再現性も未確認です。
 - [no-slop-design](entries/coding-agent/agshinrajabov-no-slop-design.md) — unverified / 成果の品質や改善効果に関する記述はREADME上の作者の説明・自己評価で、独立した実測としては確認していません。
 - [Talking Explainer](entries/coding-agent/brewed-ops-talking-explainer.md) — unverified / READMEは「任意の言語を指定できる」と述べていますが、対応言語の個別確認や日本語での動作確認は示されていません。ライセンスは取得済みのリポジトリ情報で不明です。 GitHub APIでライセンスを確認できていません。
+- [UE VFX Skill](entries/coding-agent/daxingvfx-ue-vfx-skill.md) — unverified / README は Unreal VFX v4.1.0 を UE 5.9.0 で一度制作・検収したと記載し、使用前に現行エディタのツールとパラメータ確認を求めている。これは他バージョンでの互換性や再現性を保証しない。Astra 14.2 はプレビュー版で、README はピークと消散の手動視点確認が必要としている。
 - [Codex Agents/Subagents Library](entries/coding-agent/proflead-codex-agents-library.md) — unverified / 一次資料で未確認: 依存関係。
 - [animated-svg](entries/coding-agent/omkamal-animated-diagrams-skill.md) — unverified / 一次資料で未確認: 技術背景・有効性・実行条件。
 - [ilogs — agentログの圧縮・分類・検索用Pythonパッケージ](entries/coding-agent/voyage-ai-ilogs.md) — unverified / 圧縮比・速度・分類性能・検索性能はREADME掲載の説明値で、独立した実測として確認していない。圧縮はLinux/macOS、Python 3.11以上とCコンパイラが必要。

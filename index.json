@@ -1,5 +1,5 @@
 {
-  "count": 9152,
+  "count": 9158,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19683,6 +19683,37 @@
       "summary": "READMEによると、WebGL 2で動く3Dゲーム。移動、乗り物、会話、試練、地図、音声を含む。srcにシーンや操作、public/worldに地形と形状、public/castにリグ付きキャラクターとアニメーションクリップを収録。"
     },
     {
+      "name": "Neural Motion Path (NMP)",
+      "genre": "3d-motion",
+      "url": "https://github.com/keasyone/NMP",
+      "repo": "keasyone/NMP",
+      "license": "MIT",
+      "stars": 2,
+      "language": "unknown",
+      "created": "2026-05-27",
+      "updated": "2026-05-27",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 129,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、コードはMITライセンス、事前学習済み重みはLaFAN1（CC BY-NC-ND 4.0）で学習され非商用研究用途を想定と記載。重みの個別の利用規約や配布条件はこのREADMEだけでは確認できない。約58 fps、編集から応答まで0.016秒という値はREADME記載であり、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133170278196728308"
+      ],
+      "fetched_at": "2026-12-25T22:04:55.693301+00:00",
+      "path": "entries/3d-motion/keasyone-nmp.md",
+      "summary": "3D関節軌道（motion paths）を操作し、回転を直接指定せずに全身のポーズ列を生成する。READMEによると、Motion Generatorがポーズを合成し、Constraint Imposerが指定した手足などのエンドエフェクターに補正を適用する。README記載の実行環境はRTX 3070とi5-1360"
+    },
+    {
       "name": "SOG Gaussian Splat I/O for Blender",
       "genre": "3d-motion",
       "url": "https://github.com/ollihuttunen/blender-sog-io",
@@ -21879,6 +21910,24 @@
       ],
       "fetched_at": "2026-12-25T16:17:10.563162+00:00",
       "path": "articles/2026-10-19-author-physskin-real-time-and-generalizable-physics-based-animation.md"
+    },
+    {
+      "name": "Pianoid: MIDIからのピアニスト全身3Dモーション生成",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.22597",
+      "published": "2026-07-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された評価結果は論文著者による報告で、独立した再現確認は未確認です。実用時の再現性も未確認です。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133177823917735940"
+      ],
+      "fetched_at": "2026-12-25T21:52:35.772580+00:00",
+      "path": "articles/2026-07-29-author-pianoid-midi-3d.md"
     },
     {
       "name": "Pose-based Neural Clothing for Animated Characters",
@@ -50286,6 +50335,22 @@
       "path": "articles/2026-12-23-author-dynai-coupled-dynamic-behavior-synthesis-for-frontier-llm-system-simulation.md"
     },
     {
+      "name": "Dynamic Weird Machine Programming",
+      "genre": "article",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/OrcaCyberHQ/status/2133168597895975143"
+      ],
+      "fetched_at": "2026-12-25T22:00:22.475142+00:00",
+      "path": "articles/2026-12-15-author-dynamic-weird-machine-programming.md"
+    },
+    {
       "name": "D進は正解だったのか",
       "genre": "article",
       "url": "https://yuiga.dev/blog/ja/posts/phd-and-axioms/",
@@ -66530,6 +66595,22 @@
     {
       "name": "Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow",
       "genre": "article",
+      "url": "https://arxiv.org/html/2611.23751v1",
+      "published": "2026-11-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/itarutomy/status/2123755742104596895"
+      ],
+      "fetched_at": "2026-12-25T21:49:09.867872+00:00",
+      "path": "articles/2026-11-18-author-thinking-fast-anywhere-one-system-1-for-the-decision-points-of-any-agent-workflo-304b17aeb28256cd.md"
+    },
+    {
+      "name": "Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow",
+      "genre": "article",
       "url": "https://arxiv.org/abs/2611.23751",
       "published": "2026-11-18",
       "flags": [
@@ -68318,6 +68399,22 @@
       ],
       "fetched_at": "2026-12-24T20:26:44.418502+00:00",
       "path": "articles/2022-10-26-author-what-is-a-good-median-play-time-for-a-demo-benchmark.md"
+    },
+    {
+      "name": "What's new in Azure Container Apps at Ignite'26",
+      "genre": "article",
+      "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-container-apps-at-ignite26/4573042",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tomonari_q/status/2123755946396766232"
+      ],
+      "fetched_at": "2026-12-25T21:51:15.543235+00:00",
+      "path": "articles/2026-11-17-author-what-s-new-in-azure-container-apps-at-ignite-26.md"
     },
     {
       "name": "What’s next for AI and math",
@@ -94652,6 +94749,37 @@
       "fetched_at": "2026-11-22T14:27:33.743355+00:00",
       "path": "entries/coding-agent/brewed-ops-talking-explainer.md",
       "summary": "Claude Codeのスキルとして、話題の調査とナレーション原稿作成、録音音声の単語単位のタイミング抽出、絵コンテ作成、場面アニメーション、プレゼンターの口の動き・ポーズ・まばたきの同期、動画のレンダリングと同期確認を行うとREADMEは説明しています。1920×1080・60fpsの動画と、依頼時の縦長版を案内して"
+    },
+    {
+      "name": "UE VFX Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/DaxingVFX/UE-VFX-Skill",
+      "repo": "DaxingVFX/UE-VFX-Skill",
+      "license": "MIT",
+      "stars": 77,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-22",
+      "forks": 8,
+      "open_issues": 1,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 2391,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README は Unreal VFX v4.1.0 を UE 5.9.0 で一度制作・検収したと記載し、使用前に現行エディタのツールとパラメータ確認を求めている。これは他バージョンでの互換性や再現性を保証しない。Astra 14.2 はプレビュー版で、README はピークと消散の手動視点確認が必要としている。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/CY160909/status/2133171741232975935"
+      ],
+      "fetched_at": "2026-12-25T21:59:17.154673+00:00",
+      "path": "entries/coding-agent/daxingvfx-ue-vfx-skill.md",
+      "summary": "README によると、Unreal Engine Niagara 向けに次の Skill を提供する。Unreal VFX は参考動画の分解、Niagara 特效の制作、Sequencer のカメラ編成、工程変更と完成映像の確認を支援する。Handoff は原画や絵コンテから空間レイヤー、動きのリズム、材質変化を整理"
     },
     {
       "name": "pi-swarm",
