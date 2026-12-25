@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 8784 件 — リポジトリ 5794, リンク集 220, モデル 590, 記事 2162, プロンプト 18 / ⚑ 要確認 7426 件
+収録 8785 件 — リポジトリ 5795, リンク集 220, モデル 590, 記事 2162, プロンプト 18 / ⚑ 要確認 7427 件
 
-## リポジトリ（5794）
+## リポジトリ（5795）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1803）
+### その他（1804）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -111,6 +111,7 @@
 | [LibreChat](entries/other/librechat-ai-librechat.md) ⚑ | 48,413 | 9,990 | 毎日 | 100+ | 2026-12-20 | 2026-12-20 | 2026-12-25 | MIT |
 | [Apache Airflow](entries/other/apache-airflow.md) ⚑ | 48,044 | 18,700 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-25 | Apache-2.0 |
 | [Paperless-ngx](entries/other/paperless-ngx-paperless-ngx.md) ⚑ | 47,969 | 3,372 | 毎日 | 100+ | 2026-11-10 | 2026-11-10 | 2026-12-25 | GPL-3.0 |
+| [RSSHub](entries/other/diygod-rsshub.md) ⚑ | 47,794 | 10,339 | 毎日 | 100+ | 2026-12-25 | 2026-12-25 | 2026-12-25 | AGPL-3.0 |
 | [SiYuan](entries/other/siyuan-note-siyuan.md) ⚑ | 47,217 | 3,115 | 毎日 | 100+ | 2026-11-14 | 2026-11-14 | 2026-12-25 | AGPL-3.0 |
 | [mitmproxy](entries/other/mitmproxy-mitmproxy.md) ⚑ | 47,080 | 4,996 | 毎日 | 48 | 2026-11-14 | 2026-11-19 | 2026-12-25 | MIT |
 | [cobalt](entries/other/imputnet-cobalt.md) ⚑ | 46,984 | 4,214 | 停滞 | 0 | 2026-04-06 | 2026-11-23 | 2026-12-25 | AGPL-3.0 |
@@ -14801,6 +14802,7 @@
 - [LibreChat](entries/other/librechat-ai-librechat.md) — unverified / 各プロバイダーの利用料金や認証条件は添付READMEでは確認できない。既存のChatGPT等の有料契約を代替できるかは不明。具体的なインストール手順とOS要件も添付範囲では未確認。
 - [Apache Airflow](entries/other/apache-airflow.md) — unverified / 投稿本文からApache Airflowが紹介対象であることは確認できない。READMEの確認範囲では具体的なインストール・実行手順を確認できず、実行条件や依存関係も特定できない。
 - [Paperless-ngx](entries/other/paperless-ngx-paperless-ngx.md) — unverified / OCR精度、検索性能、外部AIからの接続は実機で未検証。最新リリースのタグと公開日時は /releases/latest で未確認。コミット数は両期間とも取得上限のため100件以上。
+- [RSSHub](entries/other/diygod-rsshub.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [SiYuan](entries/other/siyuan-note-siyuan.md) — unverified / 一部機能は有料会員限定。機能ごとの利用条件や料金の詳細はREADMEから確認できない。
 - [mitmproxy](entries/other/mitmproxy-mitmproxy.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [cobalt](entries/other/imputnet-cobalt.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。

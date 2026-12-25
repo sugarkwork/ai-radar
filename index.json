@@ -1,5 +1,5 @@
 {
-  "count": 8784,
+  "count": 8785,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -152962,6 +152962,37 @@
       "fetched_at": "2026-11-10T11:14:04+00:00",
       "path": "entries/other/paperless-ngx-paperless-ngx.md",
       "summary": "領収書、請求書、契約書などを取り込み、OCRで抽出したテキストをWeb UIやREST APIから全文検索できる。"
+    },
+    {
+      "name": "RSSHub",
+      "genre": "other",
+      "url": "https://github.com/DIYgod/RSSHub",
+      "repo": "DIYgod/RSSHub",
+      "license": "AGPL-3.0",
+      "stars": 47794,
+      "language": "TypeScript",
+      "created": "2018-04-02",
+      "updated": "2026-12-25",
+      "forks": 10339,
+      "open_issues": 21,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1443453,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/jinzai99/status/2133398330256560303"
+      ],
+      "fetched_at": "2026-12-25T10:26:44.988143+00:00",
+      "path": "entries/other/diygod-rsshub.md",
+      "summary": "READMEは、さまざまな情報源のコンテンツを集約するRSSネットワークとしてRSSHubを説明しています。RSSHub Radarなど、フィードの発見・購読を支援する関連プロジェクトも紹介されています。"
     },
     {
       "name": "SiYuan",
