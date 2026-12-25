@@ -1,5 +1,5 @@
 {
-  "count": 8754,
+  "count": 8768,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -36566,6 +36566,37 @@
       "summary": "READMEは、Grok Bot向けの役割別プロフィール集と説明している。各プロフィールには担当する仕事、成果物、権限の境界が定義される。開発用の例として、仕様作成、バグ再現、PR作成、PR検証の4プロフィールが掲載されている。"
     },
     {
+      "name": "EdgeIn-Omni-2B",
+      "genre": "agent-framework",
+      "url": "https://github.com/EdgeInstant/EdgeIn-Omni-2B",
+      "repo": "EdgeInstant/EdgeIn-Omni-2B",
+      "license": "Apache-2.0",
+      "stars": 69,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "forks": 6,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 10293,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは性能・ベンチマーク値を作者側の報告として掲載しており、独立検証ではない。コードはApache-2.0、重みは非商用利用のCC BY-NC-SA 4.0。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2133375411409281383"
+      ],
+      "fetched_at": "2026-12-25T09:45:12.686754+00:00",
+      "path": "entries/agent-framework/edgeinstant-edgein-omni-2b.md",
+      "summary": "READMEによると、テキスト・音声・画像・動画を入力し、テキストと音声を出力するオンデバイスのマルチモーダルモデル。音声会話中も入力を処理する全二重会話と、会話中のツール呼び出しをサポートすると説明されている。Transformers、vLLM、同梱ランタイム向けのモデル構成が案内されている。"
+    },
+    {
       "name": "Grok Bot Architecture",
       "genre": "agent-framework",
       "url": "https://github.com/tiagovilasboas/grok-bot-architecture",
@@ -40625,6 +40656,24 @@
       ],
       "fetched_at": "2026-12-22T22:07:17.498115+00:00",
       "path": "articles/2026-12-19-author-a-western-comedy-short-film-made-with-happywan.md"
+    },
+    {
+      "name": "A current AI model on used 2018 graphics cards: what we learned",
+      "genre": "article",
+      "url": "https://proprietarylegal.com/research/volta-v100-old-gpus-new-model.html",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPU構成・速度・検証結果は記事内で著者が報告した値で、この記事だけでは独立再現を確認できない。対象記事は8枚構成の測定を中心に説明し、12枚構成は別のビルド記録へ案内している。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123630922599747740"
+      ],
+      "fetched_at": "2026-12-25T09:47:07.599671+00:00",
+      "path": "articles/2026-11-18-author-a-current-ai-model-on-used-2018-graphics-cards-what-we-learned.md"
     },
     {
       "name": "A gauge-invariant measure for lattice chiral fermions",
@@ -44846,6 +44895,24 @@
       "path": "articles/2026-12-01-author-cve-2026-125615-movable-type-os-f60e37c654.md"
     },
     {
+      "name": "CVE-2026-126983: Samba SMB3署名のnonce再利用",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-126983",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "このCVE記録の製品ステータスはSambaを対象としており、投稿にあるWindowsの対象版・修正状況はこの記録だけでは確認できない。Sambaの告知は他の実装も影響すると述べるが、Windows固有の範囲やMicrosoftの回避策は別途確認が必要。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136294192372675042"
+      ],
+      "fetched_at": "2026-12-25T09:48:03.767208+00:00",
+      "path": "articles/2026-12-11-author-cve-2026-126983-samba-smb3-nonce-b1ef40a51f.md"
+    },
+    {
       "name": "CVE-2026-127227 — Red Hat Customer Portal",
       "genre": "article",
       "url": "https://access.redhat.com/security/cve/CVE-2026-127227",
@@ -44880,6 +44947,22 @@
       ],
       "fetched_at": "2026-12-22T20:11:20.220384+00:00",
       "path": "articles/2026-12-15-author-cve-2026-127227-keycloak-id-905e50ac72.md"
+    },
+    {
+      "name": "CVE-2026-128953: Dell System Update のパストラバーサル脆弱性",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-128953",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136294192372675042"
+      ],
+      "fetched_at": "2026-12-25T09:47:01.792995+00:00",
+      "path": "articles/2026-12-24-author-cve-2026-128953-dell-system-update-6cbdbbac53.md"
     },
     {
       "name": "CVE-2026-138442: ServiceNow AI Platformの未認証サンドボックス脱出",
@@ -45160,6 +45243,24 @@
       "path": "articles/2026-12-23-author-cve-2026-158145-panabit-smart-application-gateway-9769e76348.md"
     },
     {
+      "name": "CVE-2026-158923: Mitel MiCollab／MiVB SVIのコマンドインジェクション",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-158923",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVEレコードはMiCollabおよびMiVB SVIの影響バージョンと修正版を示す。Mitelの関連アドバイザリは2026-06-17公開で、当時はCVE識別子が未割当と記載しているため、CVEレコードの公開日（2026-12-23）とは区別する。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136300417705521288"
+      ],
+      "fetched_at": "2026-12-25T09:34:58.159875+00:00",
+      "path": "articles/2026-12-23-author-cve-2026-158923-mitel-micollab-mivb-svi-d6dbe144d4.md"
+    },
+    {
       "name": "CVE-2026-158924：Mitel MiCollab AWVのコマンドインジェクション脆弱性",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-158924",
@@ -45260,6 +45361,40 @@
       ],
       "fetched_at": "2026-12-24T04:48:35.299329+00:00",
       "path": "articles/2026-12-24-author-cve-2026-159194-forgejo-pull_request_target-8823182b2a.md"
+    },
+    {
+      "name": "CVE-2026-159443: facileManager の未認証 SQL インジェクション",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-159443",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE.org のページ本文は JavaScript が必要で直接表示できませんでした。公開日とレコード内容は、同 URL の公式検索インデックス表示で確認しています。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136294192372675042"
+      ],
+      "fetched_at": "2026-12-25T09:47:30.292612+00:00",
+      "path": "articles/2026-12-24-author-cve-2026-159443-facilemanager-sql-c52fe44bc9.md"
+    },
+    {
+      "name": "CVE-2026-159651: anacron のローカルコード実行バックドア",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-159651",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136300417705521288"
+      ],
+      "fetched_at": "2026-12-25T09:37:14.045022+00:00",
+      "path": "articles/2026-12-24-author-cve-2026-159651-anacron-beec49f4b9.md"
     },
     {
       "name": "California sues OpenAI over AI agents escaping sandboxes, hacking firms",
@@ -45493,6 +45628,24 @@
       ],
       "fetched_at": "2026-12-04T11:18:06.007213+00:00",
       "path": "articles/2026-11-15-author-chatgpt.md"
+    },
+    {
+      "name": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.28288v2",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は著者らによる20化合物の評価。補足資料は再構築用の仕様を示す一方、論文の評価に使ったスクリプトとの差異と制約も記載しているため、仕様どおりの再現性や実用性能は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136294149171343859"
+      ],
+      "fetched_at": "2026-12-25T09:48:19.803643+00:00",
+      "path": "articles/2026-12-17-author-chemically-grounded-agentic-molecular-structure-elucidation-from-experimental-nm.md"
     },
     {
       "name": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
@@ -47481,6 +47634,22 @@
       ],
       "fetched_at": "2026-11-19T03:07:45.312773+00:00",
       "path": "articles/2026-11-16-author-dneo-your-parallel-draft-model-needs-better-target-feature-encoding.md"
+    },
+    {
+      "name": "DSA-2026-553: Security update for Dell System Update (DSU) Vulnerabilities",
+      "genre": "article",
+      "url": "https://www.dell.com/support/kbdoc/en-us/000543474/dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136294192372675042"
+      ],
+      "fetched_at": "2026-12-25T09:47:26.164949+00:00",
+      "path": "articles/2026-12-16-author-dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities.md"
     },
     {
       "name": "Daniel Zambriniの「動画からプレイ可能なゲームへ」ワークフロー",
@@ -61181,6 +61350,24 @@
       ],
       "fetched_at": "2026-12-21T17:40:38.892687+00:00",
       "path": "articles/2026-09-18-author-sakana-ai-frontier-intelligence-group-fig.md"
+    },
+    {
+      "name": "Sakana AI、Security Research Groupを設立",
+      "genre": "article",
+      "url": "https://sakana.ai/security-research-group/#Japanese",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の研究テーマや期待される効果はSakana AIによる説明・提案であり、記事自体に再現可能な実装手順はない。Fugu-Cyberのベンチマーク値も同社の報告で、評価条件や基準値は記事に記載されていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/SakanaAILabs/status/2123608249710915966"
+      ],
+      "fetched_at": "2026-12-25T09:37:54.932784+00:00",
+      "path": "articles/2026-11-20-author-sakana-ai-security-research-group.md"
     },
     {
       "name": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
@@ -86529,6 +86716,37 @@
       "summary": "Grok Build 向けプラグインの取得元をカタログで探し、生成済みの索引でスキル、コマンド、サブエージェント、フック、MCP・LSP サーバーなどの同梱機能を導入前に確認できる。 [README](https://raw.githubusercontent.com/xai-org/plugin-marketplac"
     },
     {
+      "name": "Ralph",
+      "genre": "coding-agent",
+      "url": "https://github.com/gemini-cli-extensions/ralph",
+      "repo": "gemini-cli-extensions/ralph",
+      "license": "Apache-2.0",
+      "stars": 339,
+      "language": "Shell",
+      "created": "2026-01-27",
+      "updated": "2026-02-02",
+      "forks": 27,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 7582,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの「安定したコンテキスト」や信頼性向上などの説明は作者による設計・効果の主張で、独立した動作検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133415376314683645"
+      ],
+      "fetched_at": "2026-12-25T09:42:23.149652+00:00",
+      "path": "entries/coding-agent/gemini-cli-extensions-ralph.md",
+      "summary": "Gemini CLIのエージェント作業を複数ターンにわたって繰り返し、完了条件または反復上限に達するまで継続する拡張。READMEでは、/ralph:loopでタスクを開始し、--max-iterationsで上限、--completion-promiseで完了判定文字列を指定する方法を説明しています。/ralph:c"
+    },
+    {
       "name": "MARP Slides",
       "genre": "coding-agent",
       "url": "https://github.com/robonuggets/marp-slides",
@@ -101208,6 +101426,37 @@
       "fetched_at": "2026-12-21T20:13:12.922739+00:00",
       "path": "entries/eval/markjacksonfishing-decision-model-canary.md",
       "summary": "ホスト型の意思決定モデルに対し、長い入力中の既知の事実を読めるかを調べるカナリア検査と、正解確率が分かるトークン袋の問題で確率回答を評価するテストを提供します。READMEでは4モデルを同一入力で比較した結果を報告しています。"
+    },
+    {
+      "name": "moe-offload-bench",
+      "genre": "eval",
+      "url": "https://github.com/willeyh-git/moe-offload-bench",
+      "repo": "willeyh-git/moe-offload-bench",
+      "license": "unknown",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-12-08",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 68,
+      "size_kb": 13453,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された性能値はREADME記載の単一環境・各モデルの実行条件に基づく作者報告で、独立実測ではない。READMEには誤ったsampling settingsで実行されたradianceのQwen4測定値が明記されており、適正設定のsweep値と直接比較できない。ライセンスは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123613809659040061"
+      ],
+      "fetched_at": "2026-12-25T09:49:18.715841+00:00",
+      "path": "entries/eval/willeyh-git-moe-offload-bench.md",
+      "summary": "READMEでは、Radeon 9070 XT上でllama.cpp、exllamav3、Polystrataなどを用い、MoEモデルのCPU expert offloadとhot expert cacheを調べています。モデル別の記録に設定、結果、所見、raw runsへの案内があります。ベンチマーク手順は、固定した"
     },
     {
       "name": "ImgEval",
@@ -138177,6 +138426,37 @@
       "fetched_at": "2026-12-22T23:52:13.481447+00:00",
       "path": "entries/model-serving/leonickson1-swiftlet.md",
       "summary": "Swift + Metalのランタイム。Qwen3-Next、Qwen3.5/3.6、Qwen4のMoEハイブリッドモデル群を対象とし、密なコアをメモリに常駐させ、ルーティングされたMoEエキスパートの重みをストレージからオンデマンドで読み込む。READMEでは、24 GBのM5 MacBook AirでQwen3-N"
+    },
+    {
+      "name": "Avalon",
+      "genre": "model-serving",
+      "url": "https://github.com/freriadoc/Avalon",
+      "repo": "freriadoc/Avalon",
+      "license": "MIT",
+      "stars": 682,
+      "language": "C++",
+      "created": "2026-10-09",
+      "updated": "2026-12-24",
+      "forks": 97,
+      "open_issues": 100,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 302220,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能値は作者による測定報告で、独立検証は確認できていません。提示されたREADME部分には導入・起動手順と対応OSの記載がありません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123613809659040061"
+      ],
+      "fetched_at": "2026-12-25T09:49:22.348112+00:00",
+      "path": "entries/model-serving/freriadoc-avalon.md",
+      "summary": "READMEでは、RAM上に独自のエキスパートキャッシュを保持し、GPUキャッシュと組み合わせて大規模なMoEモデルを推論する仕組みを説明しています。GPUに載らないエキスパートはCPUで計算し、必要に応じてRAMまたはディスクから読み込む構成です。README記載の速度・コンテキスト長は作者による測定報告です。"
     },
     {
       "repo": "gargpratyush/jev-router",
@@ -189444,6 +189724,37 @@
       "fetched_at": "2026-12-25T05:05:54.041952+00:00",
       "path": "entries/other/niivue-niivue.md",
       "summary": "神経画像をブラウザーで可視化するツール。READMEではスマートフォン、タブレット、PCで動作するWebベースのビューアーとして説明されている。"
+    },
+    {
+      "name": "glTF-Validator",
+      "genre": "other",
+      "url": "https://github.com/KhronosGroup/glTF-Validator",
+      "repo": "KhronosGroup/glTF-Validator",
+      "license": "Apache-2.0",
+      "stars": 509,
+      "language": "Dart",
+      "created": "2016-07-15",
+      "updated": "2026-11-24",
+      "forks": 95,
+      "open_issues": 59,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 4823,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133436832318693702"
+      ],
+      "fetched_at": "2026-12-25T09:45:23.701245+00:00",
+      "path": "entries/other/khronosgroup-gltf-validator.md",
+      "summary": "glTF 2.0仕様に対してアセットを検証し、見つかった問題とアセット統計を含むJSONレポートを出力する。JSON構文、GLB v2形式、アセット記述、内部参照、Data URI、バイナリバッファ、画像、READMEに列挙された拡張機能を検査する。"
     },
     {
       "name": "OpenPE",
