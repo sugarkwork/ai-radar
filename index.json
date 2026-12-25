@@ -1,5 +1,5 @@
 {
-  "count": 9108,
+  "count": 9113,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -45277,6 +45277,22 @@
       "path": "articles/2026-11-28-author-bi-ai-ai-kurage-bi-base.md"
     },
     {
+      "name": "BRAVER: Animating RGB References into Reusable RGBA Videos",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.16112",
+      "published": "2026-12-10",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133185385844875537"
+      ],
+      "fetched_at": "2026-12-25T21:00:22.127662+00:00",
+      "path": "articles/2026-12-10-author-braver-animating-rgb-references-into-reusable-rgba-videos.md"
+    },
+    {
       "name": "BVHMesh: Face-First Mesh Generation on a Bounding Volume Hierarchy",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.33031",
@@ -49570,6 +49586,24 @@
       ],
       "fetched_at": "2026-12-04T11:31:22.405226+00:00",
       "path": "articles/2026-10-01-author-decoding-looped-transformers-better-for-almost-free.md"
+    },
+    {
+      "name": "Decoding Without a Decoder: Direct Pixel Prediction from Diffusion Transformers",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.22287",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値と比較結果は論文著者による報告で、ここでは独立実測していない。プロジェクトページではコードは「coming soon」とされ、手元での再現性は未確認。MiniMax-H3への適用も論文中で予備的結果と明記されている。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123740639804207248"
+      ],
+      "fetched_at": "2026-12-25T20:52:46.836978+00:00",
+      "path": "articles/2026-11-17-author-decoding-without-a-decoder-direct-pixel-prediction-from-diffusion-transformers-aba452e572c572ab.md"
     },
     {
       "name": "Decoding Without a Decoder: Direct Pixel Prediction from Diffusion Transformers",
@@ -62735,6 +62769,24 @@
       "path": "articles/2026-10-09-author-racknerd-adminbolt-vps-adminbolt.md"
     },
     {
+      "name": "Radeon 780M／890M向けAMD Loomプログラムの作成と性能比較",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yljhd5/made_some_speedy_qwen4_35b_and_inkling_2_mini/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・動作条件は投稿者と配布ページの報告に基づく。比較値は同一条件での独立実測ではない。配布ページの比較は両エンジンで投機的デコードを使用し、ドラフト深度も異なる。投稿の「GPUに27GB」は配布ページの現行手順と一致せず、配布ページではGTTを24GiBに設定し、Loomのメモリ上限を25GBと記載している。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133185375564607997"
+      ],
+      "fetched_at": "2026-12-25T21:00:41.617133+00:00",
+      "path": "articles/2026-12-15-author-radeon-780m-890m-amd-loom.md"
+    },
+    {
       "name": "Railway公式セキュリティ告知：環境変数に保存したAPIキーへの対応",
       "genre": "article",
       "url": "https://blog.railway.com/p/security-disclosure-wednesday-october-21st",
@@ -69023,6 +69075,24 @@
       ],
       "fetched_at": "2026-12-23T12:10:07.245294+00:00",
       "path": "articles/2026-12-17-author-davinci-searcher-eliciting-deep-research-capabilities-data-efficiently.md"
+    },
+    {
+      "name": "dots×GPT-6.3 Astra Ultraの並列利用とPlusの利用枠に関する投稿",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2132805144198910254",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用枠の挙動は投稿者のアカウントでの報告であり、一般化や現在の提供状況は確認できていない。別の利用者からは後日、GPT-6.3 Astraの新規dotsサブエージェント起動が拒否されたとの報告もあるため、現行の可用性を示す情報としては扱わないこと。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2133186451919765538"
+      ],
+      "fetched_at": "2026-12-25T20:50:49.247319+00:00",
+      "path": "articles/2026-12-15-author-dots-gpt-6.3-astra-ultra-plus.md"
     },
     {
       "name": "dotsの依頼をカンバン式ダッシュボードで見渡す考え方",
@@ -99665,6 +99735,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/codejunkie99-cracked-engineer.md",
       "summary": "設計上の決定を SYSTEM.md のルールにし、各ルールについて故障を仕込んだテストを作る Claude Code skill。READMEには intake、audit、change、incident の4モードが記載されています。出典: https://github.com/codejunkie99/cracke"
+    },
+    {
+      "name": "Creator Brand Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/AlbertAZ1992/creator-brand-skills",
+      "repo": "AlbertAZ1992/creator-brand-skills",
+      "license": "MIT",
+      "stars": 2,
+      "language": "TypeScript",
+      "created": "2026-08-29",
+      "updated": "2026-10-26",
+      "forks": 0,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 61852,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README verification claims and example outputs are repository-provided; independent execution and practical reproducibility were not verified. README excerpt is truncated after the Versions section, so remaining documentation was unavailable.",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/CY160909/status/2123740530509013134"
+      ],
+      "fetched_at": "2026-12-25T20:52:35.830628+00:00",
+      "path": "entries/coding-agent/albertaz1992-creator-brand-skills.md",
+      "summary": "READMEによると、4つのAgent Skillsを収録。ロゴを粘土風レンダーとOBJ/MTLメッシュにする、画像から透明PNGステッカーを作る、機能名から編集可能なアニメーションSVGアイコン群を作る、製品情報から5ポーズのマスコットシステムを作る用途を説明している。出力例・検証用マニフェストもREADMEに掲載さ"
     },
     {
       "name": "Easy SaaS",
