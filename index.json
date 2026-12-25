@@ -1,5 +1,5 @@
 {
-  "count": 9038,
+  "count": 9046,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -43467,6 +43467,24 @@
       "path": "articles/2026-11-18-author-advancing-chip-design-with-openai-models.md"
     },
     {
+      "name": "Advancing frontier cyber defense with Gemini Titanium",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能数値や評価結果はGoogleおよび記事中で紹介された組織の報告で、独立検証済みとは確認できない。利用は審査済みのFairwind Beacon参加組織などに限定されると記事に記載。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2133262930875757021"
+      ],
+      "fetched_at": "2026-12-25T19:14:29.954844+00:00",
+      "path": "articles/2026-12-16-author-advancing-frontier-cyber-defense-with-gemini-titanium.md"
+    },
+    {
       "name": "Advancing science & engineering with Antigravity’s /teamwork",
       "genre": "article",
       "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
@@ -57621,6 +57639,22 @@
       ],
       "fetched_at": "2026-12-05T11:23:43.693632+00:00",
       "path": "articles/2026-10-15-author-memorilla-latent-semantic-memory-for-llms.md"
+    },
+    {
+      "name": "MeshKitのError系メソッドでnilレシーバーによるpanicを防ぐ",
+      "genre": "article",
+      "url": "https://github.com/meshery/meshkit/issues/1406",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/samtagon38824/status/2136495571188011320"
+      ],
+      "fetched_at": "2026-12-25T19:15:47.246016+00:00",
+      "path": "articles/2026-12-25-author-meshkit-error-nil-panic.md"
     },
     {
       "name": "MeshSync の K8SService における nil チェックと panic 防止",
@@ -83132,6 +83166,35 @@
       "summary": "Google Antigravity向けに、技術プレイブック、専門エージェント、複数段階の手順を含む307個のAgent Skillsを提供する。npm CLIでスキルを検索し、名前・タグ・キュレーション済みバンドルを指定して導入できる。"
     },
     {
+      "name": "Turb GPT Free Register",
+      "genre": "coding-agent",
+      "url": "https://github.com/myfanhua/turb-gpt-free-register",
+      "repo": "myfanhua/turb-gpt-free-register",
+      "license": "MIT",
+      "stars": 2186,
+      "forks": 718,
+      "open_issues": 3,
+      "size_kb": 2292,
+      "language": "Python",
+      "created": "2026-07-10",
+      "updated": "2026-12-21",
+      "archived": false,
+      "commits_30d": 15,
+      "commits_90d": 57,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136308200244986355"
+      ],
+      "fetched_at": "2026-12-25T19:13:42.153007+00:00",
+      "path": "entries/coding-agent/myfanhua-turb-gpt-free-register.md",
+      "summary": "ChatGPTアカウント登録とCodex OAuth認可を自動化するツール。READMEではprotocol、RoxyBrowser、CloakBrowser、Browser Use Cloud、Skyvernの登録ドライバーと、CLI・ローカルWebUIを案内しています。WebUIはタスクの起動、ログ表示、アカウント"
+    },
+    {
       "name": "run-gemini-cli",
       "genre": "coding-agent",
       "url": "https://github.com/google-github-actions/run-gemini-cli",
@@ -86787,6 +86850,37 @@
       "fetched_at": "2026-12-19T17:14:13.037712+00:00",
       "path": "entries/coding-agent/voidforall-fengshui.skill.md",
       "summary": "READMEでは、玄空飛星・八宅による住宅相談、择日、八字の解釈、城市五行地图、典籍の引用付き問答を機能として説明している。盤面・地図の英語版も生成すると記載。これらはプロジェクト作者の説明であり、効果を独立検証したものではない。"
+    },
+    {
+      "name": "Octomind",
+      "genre": "coding-agent",
+      "url": "https://github.com/Muvon/octomind",
+      "repo": "Muvon/octomind",
+      "license": "Apache-2.0",
+      "stars": 679,
+      "language": "Rust",
+      "created": "2025-06-01",
+      "updated": "2026-12-25",
+      "forks": 105,
+      "open_issues": 9,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 25516,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はRust製、CI pipe・daemon・WebSocket・ACP実行、承認ポップアップなしと主張するが、提供されたREADME抜粋ではこれらの実行形態や言語を確認できない。READMEはターミナル向けエージェントと説明し、guardrailsファイルがない既定状態では役割が許す全ツールを使えるとしている。 投稿にあるRust製、CI pipe・daemon・WebSocket・ACPでの実行、承認ポップアップなしという各主張は、提供されたREADME抜粋では確認できない。READMEは「既定ではguardrailsファイルがなく、役割が許す全ツールを使える」と記載しており、無人実行時はルールを設定する前提を示している。README抜粋が途中で終わるため、未掲載部分の仕様は未確認。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2133258720373330229"
+      ],
+      "fetched_at": "2026-12-25T19:15:31.937778+00:00",
+      "path": "entries/coding-agent/muvon-octomind.md",
+      "summary": "READMEによると、Octomindはターミナルで動作するコーディングエージェントで、コードの読み書き、コマンド実行、リポジトリ検索を行う。OpenAI、Anthropic、OpenRouter、DeepSeek、Ollamaなどのプロバイダーに対応すると記載されている。ツール呼び出しごとの承認を求めず、.agent"
     },
     {
       "name": "Charles' skills",
@@ -146065,6 +146159,37 @@
       "summary": "READMEによると、学習済みTransformerやGGUFモデルのベース重みを凍結したまま、階層型KV圧縮、動的Raw復元、CUDAGraphデコードを行う推論エンジンです。GGUFおよび分割HF Safetensorsからの推論、GGUF解析・変換、HuggingFaceモデルへの可逆アタッチなどを説明しています"
     },
     {
+      "name": "Uni-merge",
+      "genre": "model-serving",
+      "url": "https://github.com/inclusionAI/Uni-merge",
+      "repo": "inclusionAI/Uni-merge",
+      "license": "Apache-2.0",
+      "stars": 30,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-25",
+      "forks": 3,
+      "open_issues": 2,
+      "commits_30d": 48,
+      "commit_cadence": "daily",
+      "commits_90d": 48,
+      "size_kb": 3370,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値や推論オーバーヘッドに関する記述は開発元の報告であり、独立検証は確認していません。添付READMEの確認範囲では、具体的な依存関係・実行条件・最短手順を確認できません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136467610858651837"
+      ],
+      "fetched_at": "2026-12-25T19:16:18.148618+00:00",
+      "path": "entries/model-serving/inclusionai-uni-merge.md",
+      "summary": "LLM・MLLMの専門モデルを統合する、再学習不要のモデルマージ用ツールキット。READMEはツールキットに17種類のベースラインがあると案内しています。"
+    },
+    {
       "name": "qwen4-35B-lang-output",
       "genre": "model-serving",
       "url": "https://github.com/Burntgogi/qwen4-35B-lang-output",
@@ -165290,6 +165415,37 @@
       "summary": "組合せ最適化のためのソフトウェア群。公式READMEはCP-SATを含む制約プログラミングソルバー、線形計画ソルバー、ナップサックや経路探索などのアルゴリズムを挙げている。投稿者は、ゲーム面の空間占有・障害物・クリア条件を数理制約にし、CP-SATで解のない面を検査する使い方を提案している。"
     },
     {
+      "name": "Hacker101",
+      "genre": "other",
+      "url": "https://github.com/Hacker0x01/hacker101",
+      "repo": "Hacker0x01/hacker101",
+      "license": "unknown",
+      "stars": 14692,
+      "language": "SCSS",
+      "created": "2017-11-27",
+      "updated": "2025-02-22",
+      "forks": 2657,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 27356,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub API上でunknownです。READMEのセットアップ手順はRubyとBundlerを前提にしています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136435791085687233"
+      ],
+      "fetched_at": "2026-12-25T19:19:54.472473+00:00",
+      "path": "entries/other/hacker0x01-hacker101.md",
+      "summary": "READMEによると、Webセキュリティを学ぶ無料のクラスです。バグバウンティに関心のあるプログラマーや、経験豊富なセキュリティ専門家を対象にしています。"
+    },
+    {
       "name": "Bitwarden Client Applications",
       "genre": "other",
       "url": "https://github.com/bitwarden/clients",
@@ -174027,6 +174183,37 @@
       "fetched_at": "2026-12-06T00:19:03.291505+00:00",
       "path": "entries/other/pagefaultgames-pokerogue.md",
       "summary": "公式READMEでは、ローグライトに着想を得たブラウザー向けポケモンファンゲームと説明されている。アイテムを集めて効果を重ね、複数のバイオームを探索し、トレーナーやボスと戦いながらバトルを続けるゲーム。"
+    },
+    {
+      "name": "RustNet",
+      "genre": "other",
+      "url": "https://github.com/domcyrus/rustnet",
+      "repo": "domcyrus/rustnet",
+      "license": "Apache-2.0",
+      "stars": 5960,
+      "language": "Rust",
+      "created": "2025-04-27",
+      "updated": "2026-12-25",
+      "forks": 282,
+      "open_issues": 34,
+      "commits_30d": 56,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 64064,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The X excerpt claims automatic network-path fault diagnosis. The README describes built-in passive diagnostics for listed connection, DNS, and HTTP conditions, but does not establish automatic diagnosis of arbitrary network-path faults. README also lists Docker and Kubernetes attribution; broader container support is described for Docker, Podman, LXC, and Kubernetes. No independent runtime verification is provided.",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136497447379628150"
+      ],
+      "fetched_at": "2026-12-25T19:04:13.154166+00:00",
+      "path": "entries/other/domcyrus-rustnet.md",
+      "summary": "READMEによると、Linux、macOS、Windows、FreeBSDでTCP・UDP・QUICの接続をパッシブに監視し、プロセスやコンテナとの対応付け、HTTP/TLS・DNSなどのプロトコル情報表示、接続フィルタリング、PCAP/PCAPNG出力に対応します。ヘッドレスモードではJSON/JSONLの差分を出"
     },
     {
       "name": "freebie-radar（资源雷达）",
@@ -191705,6 +191892,37 @@
       "fetched_at": "2026-12-24T06:11:59.355008+00:00",
       "path": "entries/other/uuvsimulator-uuv_simulator.md",
       "summary": "Gazebo上での無人潜水機シミュレーション向けROSパッケージ群。水中ビークルの運動方程式、スラスタ、フィンの揚力・抗力、海流、センサーのプラグインを備える。AUV・ROV向けコントローラー、遠隔操縦ノード、海洋波シェーダーやシナリオ、車両モデルもREADMEに列挙されている。"
+    },
+    {
+      "name": "Cueaxis",
+      "genre": "other",
+      "url": "https://github.com/Blue-B/Cueaxis",
+      "repo": "Blue-B/Cueaxis",
+      "license": "GPL-3.0",
+      "stars": 890,
+      "language": "JavaScript",
+      "created": "2025-08-11",
+      "updated": "2026-12-25",
+      "forks": 73,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 43930,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はオフライン翻訳モデルをHy-MT2と記載しているが、添付READMEはHy-MT3と記載。元投稿の「100% local」という説明に対し、READMEはオンライン翻訳エンジンも利用できるとしており、すべての構成でローカル完結するとは確認できない。 元投稿のHy-MT2は添付READMEのHy-MT3と異なる。翻訳エンジンにはオンライン方式もあり、全処理がローカルで完結するとは限らない。対応言語一覧と日本語の入出力対応範囲は、添付READMEで確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123726295146414239"
+      ],
+      "fetched_at": "2026-12-25T19:07:23.613782+00:00",
+      "path": "entries/other/blue-b-cueaxis.md",
+      "summary": "動画・音声の音声認識からSRT字幕を作成し、字幕の翻訳、編集、同期、書き出しができる。認識にはWhisperを使うほか、WindowsではCohere Transcribe 2も選択可能。翻訳はHy-MT3によるオフライン方式またはオンラインエンジンに対応する。出力形式はSRT、VTT、ASS、動画への焼き込み、切替可"
     },
     {
       "name": "ros2_controllers",
