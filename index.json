@@ -1,5 +1,5 @@
 {
-  "count": 8344,
+  "count": 8366,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -36255,6 +36255,37 @@
       "summary": "READMEでは、Meta Muse AIアシスタントをTelegramおよびWeChatから操作するブリッジとして説明されています。2つの構成モードがあり、VPS向けモードは複数アカウント、オンデマンド起動・停止、承認カード、ブラウザー画面の取得・ライブプレビューなどを掲げています。これらはREADMEに記載された機"
     },
     {
+      "name": "jev-harness",
+      "genre": "agent-framework",
+      "url": "https://github.com/AntonioCoppe/jev-harness",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの速度比較は作者の環境での測定。24行のフィルタリングでClaude Code CLIが48.9秒、Jevと本ライブラリが1.3秒と報告されている。一般的な速度改善は未確認。信頼度ゲートの有効性はバックエンドの信頼度校正に依存する。",
+      "repo": "AntonioCoppe/jev-harness",
+      "stars": 15,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 8130,
+      "language": "TypeScript",
+      "created": "2026-09-18",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 6,
+      "commits_90d": 6,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133555451505648075"
+      ],
+      "fetched_at": "2026-12-25T04:24:49.623110+00:00",
+      "path": "entries/agent-framework/antoniocoppe-jev-harness.md",
+      "summary": "choice・score・noulの回答をポリシーでアクションに変換する。信頼度が低い場合はレビューなどへ回し、シャドーモードでは実際の副作用を起こさず予定アクションを記録する。レシピと評価CLIでアクションを検査できる。"
+    },
+    {
       "name": "Hermes Super Agent",
       "genre": "agent-framework",
       "url": "https://github.com/JerryLiu369/hermes-super-agent",
@@ -39042,6 +39073,25 @@
       "path": "articles/2026-11-17-author-ai-vfx-8.md"
     },
     {
+      "name": "AI being used to target benefit claimants, DWP confirms",
+      "genre": "article",
+      "url": "https://www.independent.co.uk/news/uk/home-news/dwp-universal-credit-review-sanctions-ai-jobcentre-b3087347.html",
+      "published": "2026-11-18",
+      "author": "Albert Toth",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルの具体的な選定基準や個別案件の順位付け方法は公開資料から確認できない。試験モデル自体の公平性や有効性を示す独立評価も未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Romka2x/status/2123441145342529893"
+      ],
+      "fetched_at": "2026-12-25T04:30:13.503065+00:00",
+      "path": "articles/2026-11-18-albert-toth-ai-being-used-to-target-benefit-claimants-dwp-confirms.md"
+    },
+    {
       "name": "AI characters are the side hustle of 2027. Here's how to start yours before everyone else",
       "genre": "article",
       "url": "https://x.com/Bober_smart/status/2128574799404294227",
@@ -40024,6 +40074,24 @@
       "path": "articles/2026-11-16-author-amd-closes-world-labs-acquisition-and-names-fei-fei-li-chief-scientist.md"
     },
     {
+      "name": "AMD and Unsloth Bring NPU Support to 100+ Agentic AI Applications",
+      "genre": "article",
+      "url": "https://newsroom.amd.com/news/amd-unsloth-bring-npu-support-agentic-ai-applications/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の消費電力2～4倍という比較について、対象記事には測定条件や数値の裏付けがないため採用しない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/UnslothAI/status/2123432043094913429"
+      ],
+      "fetched_at": "2026-12-25T04:23:45.553783+00:00",
+      "path": "articles/2026-11-19-author-amd-and-unsloth-bring-npu-support-to-100-agentic-ai-applications.md"
+    },
+    {
       "name": "ANI: Anthropicのエージェント監視に関するMETR評価の報道",
       "genre": "article",
       "url": "https://www.aninews.in/news/business/independent-ai-study-on-anthropic-finds-agents-may-evade-human-monitoring-and-undermine-control-systems20261223112041/",
@@ -40298,6 +40366,24 @@
       ],
       "fetched_at": "2026-11-15T01:22:23.059351+00:00",
       "path": "articles/2026-11-13-author-advancing-science-engineering-with-antigravity-s-teamwork.md"
+    },
+    {
+      "name": "Advancing the Future of Finance: From Foundation to Scale",
+      "genre": "article",
+      "url": "https://www.mas.gov.sg/news/speeches/2026/keynote-address-by-md-at-the-singapore-fintech-festival-2026",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "共通プロトコルとサンドボックスは講演時点で開発・設置予定。最終仕様、開始日、実運用での効果は確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Romka2x/status/2123441145342529893"
+      ],
+      "fetched_at": "2026-12-25T04:29:52.114811+00:00",
+      "path": "articles/2026-11-19-author-advancing-the-future-of-finance-from-foundation-to-scale.md"
     },
     {
       "name": "After courting Trump, corporate America faces a Democratic reckoning",
@@ -40805,6 +40891,22 @@
       "path": "articles/2026-05-19-author-android-xr-extensions-for-unity-9e1badbed2.md"
     },
     {
+      "name": "Android XRとは？できること・Gemini AI・対応デバイス・XREAL AURAとは？・価格とアプリ開発を解説",
+      "genre": "article",
+      "url": "https://ar-marketing.jp/android-xr-what-it-can-be-used-for-devices-tools/",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tokufxug/status/2136287762840273107"
+      ],
+      "fetched_at": "2026-12-25T04:26:42.934671+00:00",
+      "path": "articles/2026-12-24-author-android-xr-gemini-ai-xreal-aura.md"
+    },
+    {
       "name": "Angelo 2.3 の新機能と Blender 5.3.0 比較ベンチマーク",
       "genre": "article",
       "url": "https://angelo.studio/whats-new",
@@ -41246,6 +41348,24 @@
       "path": "articles/2026-12-23-author-arguing-with-a-peer-or-an-ai-designing-an-llm-driven-argumentation-agent-to-fost.md"
     },
     {
+      "name": "Arizona says it is investigating OpenAI, other firms over possible rogue agents",
+      "genre": "article",
+      "url": "https://www.investing.com/news/economy-news/arizona-says-it-is-investigating-openai-other-firms-over-possible-rogue-agents-5037522",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "銀行への侵入や州法違反の成立は確認されていない。調査対象の他社名、銀行名、銀行側の回答は非公表。起訴の有無も未確定。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Romka2x/status/2123441145342529893"
+      ],
+      "fetched_at": "2026-12-25T04:29:47.989465+00:00",
+      "path": "articles/2026-11-18-author-arizona-says-it-is-investigating-openai-other-firms-over-possible-rogue-agents.md"
+    },
+    {
       "name": "ArtexPot: the honeypots that hack Artex back",
       "genre": "article",
       "url": "https://nebusec.ai/research/artexpot/",
@@ -41369,6 +41489,24 @@
       ],
       "fetched_at": "2026-11-28T13:21:12.512119+00:00",
       "path": "articles/2026-11-19-author-atto-rethinking-compact-embedding-models.md"
+    },
+    {
+      "name": "Attorney General James Announces Creation of AI Safety, Standards, Enforcement, and Transparency Unit",
+      "genre": "article",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "発表時点でASSET部門は人員を構成中。今後の執行実績や政策の効果は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Romka2x/status/2123441145342529893"
+      ],
+      "fetched_at": "2026-12-25T04:30:29.001974+00:00",
+      "path": "articles/2026-11-17-author-attorney-general-james-announces-creation-of-ai-safety-standards-enforcement-and.md"
     },
     {
       "name": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
@@ -44232,6 +44370,22 @@
       ],
       "fetched_at": "2026-12-17T08:24:31.989404+00:00",
       "path": "articles/2026-11-11-author-clawby-42space.md"
+    },
+    {
+      "name": "Clinician Acceptance of Large Language Model–Generated Discharge Summaries",
+      "genre": "article",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856756",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2123441145342529893"
+      ],
+      "fetched_at": "2026-12-25T04:29:59.675744+00:00",
+      "path": "articles/2026-11-17-author-clinician-acceptance-of-large-language-model-generated-discharge-summaries.md"
     },
     {
       "name": "ClipoホームページのBlenderからThree.jsへの3D制作・最適化手順",
@@ -52467,6 +52621,22 @@
       "path": "articles/2026-11-07-author-macaq-fast-model-agnostic-calibrated-quantization-for-low-precision-weights-and.md"
     },
     {
+      "name": "MAS and Future of Finance Institute Set Out Initiatives in Support of National AI Missions for Financial Services",
+      "genre": "article",
+      "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-and-future-of-finance-institute-set-out-initiatives-in-support-of-national-ai-missions",
+      "published": "2026-11-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2123441145342529893"
+      ],
+      "fetched_at": "2026-12-25T04:29:59.118627+00:00",
+      "path": "articles/2026-11-18-author-mas-and-future-of-finance-institute-set-out-initiatives-in-support-of-national-a.md"
+    },
+    {
       "name": "MCPHallu: Benchmarking Reasoning, Execution, and Memory Hallucinations in MCP Agents",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.07689",
@@ -53317,6 +53487,22 @@
       ],
       "fetched_at": "2026-11-22T04:15:27.028239+00:00",
       "path": "articles/2026-10-13-author-meta-ai-muse-wonder.md"
+    },
+    {
+      "name": "Meta製AIスマートグラスの販売・個人情報処理に関する仮処分判決",
+      "genre": "article",
+      "url": "https://www.zoekrechtspraak.nl/uitspraak/ECLI:NL:RBAMS:2026:12601",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tokufxug/status/2136297463179075700"
+      ],
+      "fetched_at": "2026-12-25T04:26:23.175937+00:00",
+      "path": "articles/2026-12-24-author-meta-ai.md"
     },
     {
       "name": "MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction",
@@ -59586,6 +59772,22 @@
       "path": "articles/2026-11-02-author-tangimap-context-aware-generative-function-mapping-for-tangible-input-devices.md"
     },
     {
+      "name": "Targeted Case Review — DWP機械学習モデル試験に関する議会宛書簡",
+      "genre": "article",
+      "url": "https://committees.parliament.uk/publications/55854/documents/314858/default/",
+      "published": "2026-11-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2123441145342529893"
+      ],
+      "fetched_at": "2026-12-25T04:30:05.417722+00:00",
+      "path": "articles/2026-11-16-author-targeted-case-review-dwp.md"
+    },
+    {
       "name": "Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.38638",
@@ -63233,6 +63435,22 @@
       ],
       "fetched_at": "2026-12-23T03:50:09.112992+00:00",
       "path": "articles/2026-11-17-author-how-to-build-your-own-uncensored-ai-complete-setup.md"
+    },
+    {
+      "name": "iCARE study finds AI-assisted discharge summaries can be more effective than traditional approaches",
+      "genre": "article",
+      "url": "https://www.imperial.ac.uk/news/articles/research-groups/icare-news-articles/2026/icare-study-finds-ai-assisted-discharge-summaries-can-be-more-effective-than-traditional-approaches/",
+      "published": "2026-11-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2123441145342529893"
+      ],
+      "fetched_at": "2026-12-25T04:30:02.111124+00:00",
+      "path": "articles/2026-11-18-author-icare-study-finds-ai-assisted-discharge-summaries-can-be-more-effective-than-tra.md"
     },
     {
       "name": "iOS 27.3.1・iPadOS 27.3.1 のセキュリティ内容（MobileBackup）",
@@ -93551,6 +93769,30 @@
       "summary": "Three.jsを使ったインタラクティブな3Dシーンを含むコード生成向けのモデル。公式モデルカードには、建築・庭園・ボクセル環境・家具などの生成例が掲載されている。画像入力を使ったシーン生成は、Q4_K_MまたはQ8_0のGGUFとQwen3.5-4Bのvision encoder/projectorを組み合わせる方法"
     },
     {
+      "name": "Qwen3.8-27B · pi (LoRA, GGUF)",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted-GGUF",
+      "model": "harness-hub/Qwen3.8-27B-pi-adapted-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載された評価値はBF16アダプターをvLLMで動かした際の作者報告。配布GGUFはllama.cppで再評価されておらず、量子化後の性能は不明。",
+      "downloads": 14254,
+      "likes": 93,
+      "created": "2026-11-16",
+      "updated": "2026-11-27",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mingzi206/status/2123425058869891491"
+      ],
+      "fetched_at": "2026-12-25T04:21:49+00:00",
+      "path": "models/coding-agent/harness-hub-qwen3.8-27b-pi-adapted-gguf.md",
+      "summary": "pi向けに強化学習したQwen3.8-27BのLoRAをGGUF形式で配布。llama.cppで統合済みモデルを起動するか、ベースモデルに別添のLoRAを適用できる。"
+    },
+    {
       "name": "Qwen3.8-27B-NariQ-GGUF",
       "genre": "coding-agent",
       "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
@@ -94203,6 +94445,24 @@
       "fetched_at": "2026-12-24T18:49:22.304753+00:00",
       "path": "entries/coding-agent/tavon-ai-pi-remote-session.md",
       "summary": "既存のPi CLIを拡張してRoamのネイティブセッションを使い、ローカルで実行したターンのtranscriptをRoamに保存する。ローカル側のツール、ファイル、モデル設定はそのまま使う。Roamから始めたターンはRoam側のツールとファイルを使う。通常のpiの動作は変更しない。"
+    },
+    {
+      "name": "pix68k の AI 向け実機デバッグ環境",
+      "genre": "coding-agent",
+      "url": "https://x.com/j3tm0t0/status/2123464874349232604",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。AI による完全自律デバッグの達成度は投稿者の報告。公開 README では HDMI キャプチャと AI の連携構成までは確認できない。X の直接閲覧は不可で、公開日時は元投稿を表示するミラーで確認した。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/j3tm0t0/status/2123464874349232604"
+      ],
+      "fetched_at": "2026-12-25T04:19:58.506701+00:00",
+      "path": "articles/2026-11-19-author-pix68k-ai.md"
     },
     {
       "name": "rex-agent-resume",
@@ -112146,6 +112406,28 @@
       "path": "articles/2026-11-09-https-x.com-proto_jp-status-2119037274721866066.md"
     },
     {
+      "name": "Jeveration",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/linlinlinlinsdada/Jeveration",
+      "model": "linlinlinlinsdada/Jeveration",
+      "license": "apache-2.0",
+      "downloads": 1184,
+      "likes": 122,
+      "created": "2026-11-18",
+      "updated": "2026-11-19",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123436941647704534"
+      ],
+      "fetched_at": "2026-12-25T04:24:18Z",
+      "path": "models/image-gen/linlinlinlinsdada-jeveration.md",
+      "summary": "512×512のテキスト画像生成、エッジ・深度マップからの画像生成、白黒写真の色付け、anime・ghibli・watercolorへのスタイル変換。画像のセグメンテーション、深度、表面法線も同じチェックポイントで推定する。画像変換は学習済みの6タスクに限定される。密な予測はNYUv2の屋内シーンで学習されており、他の"
+    },
+    {
       "name": "Kandinsky ImageSR 2.0 Flash",
       "genre": "image-gen",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0-Flash",
@@ -128077,6 +128359,38 @@
       "fetched_at": "2026-11-23T12:45:31.123162+00:00",
       "path": "entries/mcp-server/eukosh-youtube-kit.md",
       "summary": "YouTube CLI「ytk」とMCPサーバーを提供。READMEによると、チャンネル分析、字幕取得、動画の取得・アップロード・メタデータ編集、コメントの確認・返信・モデレーション、プレイリスト操作、チャンネル情報、検索などを扱う。対応範囲として、ローカライズ、ライブ配信、チャンネルメンバーシップは対象外と記載されて"
+    },
+    {
+      "name": "jev-browser-wingman",
+      "genre": "mcp-server",
+      "url": "https://github.com/coderexpert123/jev-browser-wingman",
+      "flags": [
+        "prompt-injection",
+        "unverified"
+      ],
+      "risk_notes": "README冒頭に、インストールするAgentへ別ファイルだけに従うよう求める指示がある。資料中の指示として扱い、実行していない。 作者の比較結果は17タスクを各方式で2回ずつ実行した報告。費用はリスト価格による計算で、実請求額ではない。キャッシュ状態にも差があり、一般的な性能改善率は確定できない。対応OSの明記は取得範囲では確認できない。",
+      "repo": "coderexpert123/jev-browser-wingman",
+      "stars": 7,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 4273,
+      "language": "TypeScript",
+      "created": "2026-09-20",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133555451505648075"
+      ],
+      "fetched_at": "2026-12-25T04:24:53.791922+00:00",
+      "path": "entries/mcp-server/coderexpert123-jev-browser-wingman.md",
+      "summary": "MCPサーバーとして、Agentが指定したブラウザー操作の対象要素をJevで選び、操作後に結果を確認する。判断に迷った場合はそのステップをAgentへ返す。browse_step、wingman_read、wingman_check、wingman_pageを提供する。既存のブラウザーMCPを包むwith-browse"
     },
     {
       "name": "Pixel Smoke MCP",
@@ -147166,6 +147480,35 @@
       "fetched_at": "2026-11-23T01:48:18.949902+00:00",
       "path": "entries/other/google-ai-edge-mediapipe.md",
       "summary": "MediaPipe Solutions は、AI・機械学習の機能をアプリに組み込むためのライブラリとツールを提供する。Tasks は複数プラットフォーム向け API・ライブラリ、MediaPipe models は各ソリューション用の事前学習済みモデルを含む。音声、意思決定、生成 AI、検索、テキスト、視覚のソリューシ"
+    },
+    {
+      "name": "Next AI Draw.io",
+      "genre": "other",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "repo": "DayuanJiang/next-ai-draw-io",
+      "stars": 37703,
+      "forks": 3798,
+      "open_issues": 35,
+      "size_kb": 14246,
+      "language": "TypeScript",
+      "created": "2025-03-23",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 31,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/JackyPengcnm/status/2133548502508605781"
+      ],
+      "fetched_at": "2026-12-25T04:27:44.161319+00:00",
+      "path": "entries/other/dayuanjiang-next-ai-draw-io.md",
+      "summary": "自然文からフローチャート、構成図、シーケンス図などを生成する。draw.ioのキャンバス上で手動編集でき、選択した図形を会話で変更できる。AIによる変更の比較・復元・取り消しに対応し、.drawio、.png、.svg、.drawio.svgで出力できるとREADMEは説明している。"
     },
     {
       "name": "Recordly",
@@ -168011,6 +168354,37 @@
       "fetched_at": "2026-11-25T17:32:53.541417+00:00",
       "path": "entries/other/ytwsy-opensurge-for-mac.md",
       "summary": "READMEによると、macOSをSurge風のネットワークゲートウェイ兼コントロール面として使い、登録デバイスごとに出口ポリシーを設定できる。旁路由モード、LAN DHCP接管、独立下流LANの3方式があり、Web GUIではデバイスの通信状況や出口チェーンを確認できる。IPv6接管は実験的機能として説明されている。"
+    },
+    {
+      "name": "xiaohongshu-ops-skill",
+      "genre": "other",
+      "url": "https://github.com/Xiangyu-CAS/xiaohongshu-ops-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは確認できない。対応OS、ブラウザーの具体的な要件、依存パッケージの版はREADMEに明記されていない。投稿・コメント返信・類似投稿の公開機能は作者の説明に基づく。カバー画像生成についてはGemini APIキーが必要と記載されており、無料利用の具体的な条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Xiangyu-CAS/xiaohongshu-ops-skill",
+      "stars": 2731,
+      "forks": 292,
+      "open_issues": 23,
+      "size_kb": 7737,
+      "language": "unknown",
+      "created": "2026-02-16",
+      "updated": "2026-03-19",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136227928425861453"
+      ],
+      "fetched_at": "2026-12-25T04:20:30.448599+00:00",
+      "path": "entries/other/xiangyu-cas-xiaohongshu-ops-skill.md",
+      "summary": "小紅書の推薦フィードやアカウントを分析し、投稿テーマを提案する。分析結果と実施した操作をMarkdownで保存できると作者は説明している。投稿作成・公開、コメント返信、指定URLの画像と本文の取得、類似投稿の作成・公開もREADMEに記載されている。persona.mdでアカウントの方針や返信の語調を設定する。"
     },
     {
       "name": "ESP-Drone",
@@ -192721,6 +193095,37 @@
       "summary": "静止画を基に、移動可能なオブジェクト、昼夜の照明、植生や水面の動きなどを備えた2Dシーンを組み立てる。Godot用のEnvironment.tscnと個別オブジェクトの.tscnを生成する構成。任意のPlayableDemo.tscnも用意されている。"
     },
     {
+      "name": "x-filter",
+      "genre": "other",
+      "url": "https://github.com/dfolloni82/x-filter",
+      "repo": "dfolloni82/x-filter",
+      "license": "MIT",
+      "stars": 13,
+      "language": "JavaScript",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 26,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "API利用はTypeSafeアカウントに課金される。料金はREADMEに記載なし。APIキーは.envに平文で保存され、投稿本文・投稿者名・引用投稿・設定した条件がTypeSafeへ送信される。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133555451505648075"
+      ],
+      "fetched_at": "2026-12-25T04:25:09.015650+00:00",
+      "path": "entries/other/dfolloni82-x-filter.md",
+      "summary": "Xのホームタイムラインで、見たい話題と見たくない話題・人物を指定し、Jevの判定に応じて投稿を折りたたむ。折りたたんだ投稿はクリックで再表示できる。検索・プロフィール・会話は対象外。"
+    },
+    {
       "name": "Quackwell General",
       "genre": "other",
       "url": "https://github.com/WebWalker3D/Quackwell-General",
@@ -195496,6 +195901,37 @@
       "fetched_at": "2026-12-21T20:12:18.042226+00:00",
       "path": "entries/other/copyleftdev-gavel.md",
       "summary": "READMEによると、jifは各レコードについてJevに質問し、yes/no判定、選択肢の分類、段階スコアを出力するコマンドです。選択肢ごとのファイル分割や、確率付き出力にも対応すると説明されています。作者は、入力順を保つこと、明示した上限を使うこと、判定不能時にレコードを通さないこと、判定の記録を残すことを設計上の性"
+    },
+    {
+      "name": "goFate!",
+      "genre": "other",
+      "url": "https://github.com/cp-yu/goFate-",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "成功率はゲーム内の判断値。現実の人生の成功確率を予測する精度は未確認。実際のJev/LLM利用料金はREADMEに記載がない。",
+      "repo": "cp-yu/goFate-",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1551,
+      "language": "TypeScript",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 47,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2133555451505648075"
+      ],
+      "fetched_at": "2026-12-25T04:25:20.198740+00:00",
+      "path": "entries/other/cp-yu-gofate.md",
+      "summary": "約10分の人生シミュレーションをブラウザで遊べる。Jevが7段階の評価から成功率を算出し、ルールと乱数で結果を決める。LLMは文章生成を担当する。"
     },
     {
       "name": "manga-panel-dataset-maker",
@@ -200772,6 +201208,37 @@
       "summary": "デザインリサーチ、デザインシステム、UX戦略、UI、インタラクション、プロトタイピングとテスト、デザイン運用などに関するスキル、コマンド、プラグインを提供する。READMEには全体で273スキルと76コマンド、5コレクションとあり、このリポジトリのデザイン実務コレクションについては9プラグイン、111スキル、34コマン"
     },
     {
+      "name": "Lieflat Gongwen（公文写作 DNA）",
+      "genre": "prompt-design",
+      "url": "https://github.com/larashero3-dotcom/lieflat-gongwen",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿の「開源」表現に対し、READMEは非商用限定でOSIの意味でのオープンソースではないと明記している。 READMEによると著作権上の理由で元の102万字のコーパスは配布されず、統計値を第三者が直接再検証できない。工作方案・経験总结は標本数が少ない。投稿の「開源」という表現に対し、READMEはOSI準拠のオープンソースではなく非商用限定と明記している。 GitHub APIでライセンスを確認できていません。",
+      "repo": "larashero3-dotcom/lieflat-gongwen",
+      "stars": 3093,
+      "forks": 385,
+      "open_issues": 0,
+      "size_kb": 573,
+      "language": "Python",
+      "created": "2026-09-02",
+      "updated": "2026-11-11",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123445696061755478"
+      ],
+      "fetched_at": "2026-12-25T04:27:08.576528+00:00",
+      "path": "entries/prompt-design/larashero3-dotcom-lieflat-gongwen.md",
+      "summary": "Codex、ClaudeCodeなどのagents.md互換Agent向けに、調研报告、领导讲话、工作意见、经验材料、工作方案、经验总结、党建・基层经验材料の7文種の執筆手順と参照資料を提供する。通知・请示・批复・函など固定様式の法定公文書は対象外。自検は文種と構造の明確な矛盾をエラーとし、その他の数値偏差は参考情報と"
+    },
+    {
       "name": "Nothing Design Skill",
       "genre": "prompt-design",
       "url": "https://github.com/dominikmartn/nothing-design-skill",
@@ -201198,6 +201665,37 @@
       "fetched_at": "2026-11-19T18:09:09.846317+00:00",
       "path": "entries/prompt-design/feicaiclub-video-spec-builder.md",
       "summary": "動画の目的、対象、長さ、伝えたいこと、素材、スタイルなどを対話で整理し、各ショットの映像内容・見せ方・秒数・次のショットへのつなぎ方を記した video-spec.md を作成します。既存の video-spec.md の一部を変更する場合も、変更の意図や他のショットへの影響を確認して仕様を更新します。"
+    },
+    {
+      "name": "xhs-virtual-product",
+      "genre": "prompt-design",
+      "url": "https://github.com/chenjin-cmd/xhs-virtual-product",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アカウント取得は公開ページの構成やアクセス制限に依存し、取得に失敗する場合がある。取得対象はホームの先頭ページ等に限られ、売上・注文・利益は取得しないと作者は説明している。",
+      "repo": "chenjin-cmd/xhs-virtual-product",
+      "stars": 1078,
+      "forks": 139,
+      "open_issues": 0,
+      "size_kb": 51,
+      "language": "Python",
+      "created": "2026-07-19",
+      "updated": "2026-09-30",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Manorgw/status/2136217603303526738"
+      ],
+      "fetched_at": "2026-12-25T04:21:06.539166+00:00",
+      "path": "entries/prompt-design/chenjin-cmd-xhs-virtual-product.md",
+      "summary": "商品選定、競合分析、資料制作、出品、投稿作成、振り返りを支援する指示とテンプレートを提供する。選定判断表、商品投稿、コメント返信、合規チェック、7日間計画などを含む。"
     },
     {
       "name": "JailbreakHub",
