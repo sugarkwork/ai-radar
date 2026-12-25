@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 8887 件 — リポジトリ 5846, リンク集 222, モデル 595, 記事 2205, プロンプト 19 / ⚑ 要確認 7517 件
+収録 8892 件 — リポジトリ 5848, リンク集 222, モデル 596, 記事 2207, プロンプト 19 / ⚑ 要確認 7522 件
 
-## リポジトリ（5846）
+## リポジトリ（5848）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1821）
+### その他（1823）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -990,6 +990,7 @@
 | [ESP32-CAM_MJPEG2SD](entries/other/s60sc-esp32-cam_mjpeg2sd.md) ⚑ | 1,822 | 384 | 毎日 | 39 | 2026-12-16 | 2026-12-18 | 2026-12-25 | AGPL-3.0 |
 | [TVBox Desktop](entries/other/hgtuj5688-tvbox-desktop.md) ⚑ | 1,818 | 211 | 月次 | 2 | 2026-12-12 | 2026-12-18 | 2026-12-25 | MIT |
 | [HaloTV](entries/other/null9797-halo-tv.md) ⚑ | 1,817 | 119 | 毎日 | 43 | 2026-12-21 | 2026-12-21 | 2026-12-25 | unknown |
+| [Seal Plus](entries/other/maheshtechnicals-sealplus.md) ⚑ | 1,786 | 58 | 週次 | 14 | 2026-12-25 | 2026-12-25 | 2026-12-25 | GPL-3.0 |
 | [Universal Brain Model](entries/other/facebookresearch-universal-brain.md) ⚑ | 1,786 | 261 | 月次 | 1 | 2026-12-15 | 2026-12-21 | 2026-12-25 | MIT |
 | [Qwen-SVG](entries/other/qwenlm-qwen-svg.md) ⚑ | 1,784 | 63 | 週次 | 18 | 2026-12-11 | 2026-12-11 | 2026-12-25 | unknown |
 | [IngeTrazo](entries/other/ingelibre-ingetrazo.md) ⚑ | 1,771 | 292 | 毎日 | 100+ | 2026-12-18 | 2026-12-18 | 2026-12-25 | GPL-3.0 |
@@ -1515,6 +1516,7 @@
 | [Crivo](entries/other/ravelroot-pixel-art-matrix-editor.md) ⚑ | 137 | 4 | 毎日 | 21 | 2026-12-12 | 2026-12-13 | 2026-12-25 | unknown |
 | [ApeAdmin](entries/other/kevinliss-apeadmin.md) ⚑ | 136 | 21 | 週次 | 16 | 2026-11-26 | 2026-12-21 | 2026-12-25 | unknown |
 | [InstantGS](entries/other/jonggul2-instantgs.md) ⚑ | 136 | 12 | 月次 | 3 | 2026-12-24 | 2026-12-24 | 2026-12-25 | Apache-2.0 |
+| [Particles4All](entries/other/matsuoka-601-particles4all.md) ⚑ | 136 | 9 | 停滞 | 0 | 2026-08-24 | 2026-12-25 | 2026-12-25 | MIT |
 | [Jev Plays Pokémon Red](entries/other/christianmat-jev-pokemon.md) ⚑ | 134 | 11 | 月次 | 0 | 2026-09-28 | 2026-11-16 | 2026-12-25 | GPL-2.0 |
 | [luci-app-sidestore-loopback](entries/other/taney-luci-app-sidestore-loopback.md) ⚑ | 134 | 12 | 月次 | 1 | 2026-12-21 | 2026-12-22 | 2026-12-25 | Apache-2.0 |
 | [OpenWorld RPG](entries/other/sihanxu-openworld.md) ⚑ | 131 | 13 | 毎日 | 100+ | 2026-11-19 | 2026-11-20 | 2026-12-25 | unknown |
@@ -6511,7 +6513,7 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（595）
+## モデル（596）
 
 ### モデル推論・配信（192）
 
@@ -7617,7 +7619,7 @@
 - **[webAI TwIL-8B](models/coding-agent/webai-official-twil-8b.md)** ⚑
   - 配布元のモデルカードは、数学、コード、指示追従向けの8.8Bテキスト生成・推論モデルと説明している。balancedとverboseの2種類があり、balancedは短めの推論、verboseは難しい問題で長めに推論する用途として案内されている。性能値は配布元の評価であり、GGUF版は評価に使われたbf16重みと小さな
 
-### 3D・モーション（26）
+### 3D・モーション（27）
 
 - **[ABot-Recon](models/3d-motion/acvlab-abot-recon.md)** ⚑
   - 固定12フレームの局所コンテキストで、動画から各フレームの点群と隣接フレーム間の相対姿勢を推定し、順次合成して全体のカメラ軌跡と3D再構成を得る。作者READMEはKITTI-02のストリーミング効率を24.45 FPS・6.71 GiBと報告している（504×280、NVIDIA H100、入力保存領域を除外）。
@@ -7649,6 +7651,8 @@
   - 配布者は、文章からThree.jsのインタラクティブなシーンを生成し、ブラウザーで開ける単体HTMLを出力するモデルと説明している。LoRAとベースモデルの比較では、19シーン・75組の同一プロンプト/seedで平均34.7%の生成トークン削減を報告している。これは配布者の評価結果であり、シーンごとに差があり、プロンプ
 - **[InstantHMR](models/3d-motion/momolesang-instanthmr.md)**
   - 単一画像から人物の3D姿勢・形状を推定し、70個の2D/3DキーポイントやMHRパラメータを出力するモデル。モデルカードはONNXグラフがMHRパラメータ等を返し、別のmhr-body.onnxが70個の3Dキーポイントと18,439頂点のメッシュを生成すると説明している。
+- **[Kimodo Qwen3-0.6B Text Encoder Adapter](models/3d-motion/ubaada-kimodo-qwen3-0.6b-adapter.md)** ⚑
+  - NVIDIA KimodoのテキストエンコーダーをQwen3-Embedding-0.6Bとこのアダプターに置き換え、英語の動作指示から人型3Dキャラクターのモーションを生成する。READMEには、リグ付きGLBに生成モーションを適用してアニメーション付きGLBを書き出す例がある。モーションを一度生成してファイルに保存
 - **[MetricTrail 1.0 (DINO-DPVO チェックポイント)](models/3d-motion/nvidia-metrictrail.md)**  free / NVIDIA
   - 時系列 RGB 画像列からカメラ軌跡 (c2w / w2c, [N,4,4]) とフレーム毎のメートル深度を推定する。視覚オドメトリ (VO) と 3D 再構成の研究向け。
 - **[MiniMax H3 LoRAs for ComfyUI — Face Motion v1.0](models/3d-motion/alissonerdx-minimax-h3-comfyui.md)** ⚑
@@ -7742,7 +7746,7 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（2205）
+## 記事（2207）
 
 ### 記事（1809）
 
@@ -9638,7 +9642,7 @@
 - **[錬金学総論(62) 走る女性の顔クローズアップ](articles/2026-11-08-author-62.md)** ⚑
 - **[錬金学総論58 MiniMax H3のLoRA一覧](articles/2026-11-09-topic-phantom_202601-h3-lora-list-58.md)** ⚑  @Phantom_202601
 
-### 3D・モーション（67）
+### 3D・モーション（68）
 
 - **[AHOY! Animatable Humans under Occlusion from YouTube Videos](articles/2026-03-18-author-ahoy-animatable-humans-under-occlusion-from-youtube-videos.md)**
 - **[AIでLive2D風キャラを作る方法](articles/2026-12-17-author-ai-live2d.md)** ⚑
@@ -9678,6 +9682,7 @@
 - **[Hydra とは何かを4分で説明する Foundry の解説動画](articles/2026-12-18-author-hydra-4-foundry.md)**
 - **[InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image](articles/2026-11-05-author-instanthand-feed-forward-3d-gaussian-splatting-for-animatable-hand-avatar-recons.md)** ⚑
 - **[Introducing Anneal: one model annotates egocentric video](articles/2026-11-26-author-introducing-anneal-one-model-annotates-egocentric-video.md)**
+- **[Kimodo Qwen：Qwen3-0.6BでKimodoのテキストエンコーダを置き換え、GLBキャラクターへモーションを適用する手順](articles/2026-12-21-author-kimodo-qwen-qwen3-0.6b-kimodo-glb.md)** ⚑
 - **[Lilo & Scratch BTS reveal the workings of Disney's new animation technique](articles/2026-12-08-author-lilo-scratch-bts-reveal-the-workings-of-disney-s-new-animation-technique.md)**
 - **[MAVE: Reconstructing Editable 3D Blockouts from Film Shots](articles/2026-11-17-author-mave-reconstructing-editable-3d-blockouts-from-film-shots.md)** ⚑
 - **[Making Beyond the Diceverse in Blender](articles/2026-12-17-cgi-nerd-making-beyond-the-diceverse-in-blender.md)**  CGI Nerd
@@ -9836,7 +9841,7 @@
 - **[重回帰分析のモデル比較をベイズ統計で行う ～ 株価の予測にはどの指標が効くのか？](articles/2026-11-18-c3acb3a0-d239b7fa.md)** ⚑  羽山博
 - **[高盛如何用政策文本分析构建中国股票组合：十五五规划解读](articles/2026-11-16-author-530050f0.md)** ⚑
 
-### コーディングエージェント（24）
+### コーディングエージェント（25）
 
 - **[Anthropic Upgrades Claude Code Projects to Run Parallel AI Workers Hands-Free](articles/2026-11-13-alphasignal-newsroom-anthropic-upgrades-claude-code-projects-to-run-parallel-ai-workers-hands-free.md)** ⚑  AlphaSignal newsroom
 - **[Anthropic upgrades Claude Code Projects: the coordinator now reports in chat while parallel AI workers run hands-free](articles/2026-11-14-author-anthropic-upgrades-claude-code-projects-the-coordinator-now-reports-in-chat-whil.md)** ⚑
@@ -9848,6 +9853,7 @@
 - **[Claude Codeの/clearと/compactの使い分け｜会話が長くなったときの片づけ方と使用量の確かめ方](articles/2026-12-17-author-claude-code-clear-compact.md)**
 - **[Claude CodeをDocker Sandboxesとherdrで動かし、GitHub認証情報を代理注入する手順](articles/2026-12-18-author-claude-code-docker-sandboxes-herdr-github.md)** ⚑
 - **[Claude Codeミートアップ札幌 LT：使い捨てガントチャートでタスクを一括更新](articles/2026-11-12-author-claude-code-lt.md)** ⚑
+- **[Codexに「最大128体のサブエージェント」を解禁する頼み方](articles/2026-12-14-author-codex-128.md)** ⚑
 - **[Cognition brings its AI coding agent Devin to iPhone and iPad](articles/2026-12-22-author-cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad.md)** ⚑
 - **[GPT-6.3 Astra: From 0 to 100% (Full Setup Guide in 10 Steps)](articles/2026-12-13-author-gpt-6.3-astra-from-0-to-100-full-setup-guide-in-10-steps.md)** ⚑
 - **[Gemini Task機能の仮想マシンとネットワーク設定](articles/2026-12-07-author-gemini-task.md)** ⚑
@@ -10577,6 +10583,8 @@
 - [Homunculus](entries/3d-motion/so-bonkers-homunculus.md) — unverified / READMEはv2.0を記載。UltraTexで使用するFLUX.2 Kleinのベースモデルは非商用ライセンスとされる。各外部モデルの利用条件と必要なGPUメモリの詳細は添付範囲では未確認。
 - [ISO-GLOW](links/3d-motion/isoglow.dev-iso-glow.md) — unverified / 3D実装（three.js 0.160.0、OrbitControls、正射影のIso view、.glb取り込み、3D作例12点）は配布zip内のSKILL.mdとgallery-3d.html、および投稿動画のフレームで確認した。ただしClaude上で実際に図を生成する再現テストは未実施で、出力品質や.glbの仕上がりは未検証。バージョン番号・変更履歴は公開されておらず、「更新版」の版を特定できない。配布物は14ファイル約455KBで、サイトの「Six text files, about 300 KB」という説明とは一致しない（機能面への影響は不明）。公式GitHubリポジトリは無く、配布はisoglow.devのzip/tar.gz/.skillのみ。
 - [InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image](articles/2026-11-05-author-instanthand-feed-forward-3d-gaussian-splatting-for-animatable-hand-avatar-recons.md) — unverified / 公式実装のREADMEは、改変版diff-gaussian-rasterizationと事前学習済みチェックポイントが非商用研究用途に制限されるため、リポジトリ全体も非商用研究用途のみと記載。
+- [Kimodo Qwen3-0.6B Text Encoder Adapter](models/3d-motion/ubaada-kimodo-qwen3-0.6b-adapter.md) — unverified / VRAM 2.43 GB、64件の評価結果、一般的な人型リグへの自動リターゲット対応はいずれも配布者の記述。こちらで実行・独立検証していない。
+- [Kimodo Qwen：Qwen3-0.6BでKimodoのテキストエンコーダを置き換え、GLBキャラクターへモーションを適用する手順](articles/2026-12-21-author-kimodo-qwen-qwen3-0.6b-kimodo-glb.md) — unverified / VRAMおよび一致度の数値は記事と作者のREADMEに記載された作者側の計測値で、独立実測ではない。記事はインストールや生成物の再生を実行していないと明記している。
 - [MAVE: Reconstructing Editable 3D Blockouts from Film Shots](articles/2026-11-17-author-mave-reconstructing-editable-3d-blockouts-from-film-shots.md) — unverified / スコアやAPI費用などの数値は著者による評価報告で、独立実測ではない。元投稿時点の「コードとデータセットの公開待ち」という説明は現状と異なり、公式リポジトリではコードとMAVEBench注釈が公開済み。映画映像は研究用途の申請制で、MAVEData-3Kは未公開。
 - [Macro Recorder for Houdini](entries/3d-motion/nabiljabour-houdini-macro-recorder.md) — unverified / 作者はHoudini 22.0のWindows環境でテストしたと記載。以前の対応候補バージョン、Linux、macOSでの動作は作者も未確認。
 - [Meshroom の新機能を開発者が話す解説動画、プラグインを画面から入れる管理画面、動く人物を外して追うカメラトラッキング、3DGS と SAM 3 のマスクまで（23分・フランス語）](articles/2026-12-18-author-meshroom-3dgs-sam-3-23.md) — unverified / 記事は自動翻訳字幕に基づく講演要約。SAM 3 と Cryptomatte の連携がどの配布版に含まれるか、人物 ID の追跡精度、LiDAR 追加による改善幅は未確認。公式開発版マニュアルでは LiDAR 対応は実験的とされる。
@@ -13249,6 +13257,7 @@
 - [Claude Code×AIで月100万円の動画編集外注費を０円にした方法｜４ヶ月磨いた「3つの秘伝スキル」をコードごと全部公開｜AI編集の鍵は「ルール・工程・コード〖Codexにも対応〗](articles/2026-09-29-author-claude-code-ai-100-3-ai-codex.md) — unverified / 配布ZIPの内容や記事記載の動作確認は独立検証していない。著者はWindows／Linux、有料API生成、実音声のMLX文字起こし、長尺での追加スキル全工程などが未検証と記載。外注費削減額などの効果は著者の報告であり、独立実測ではない。
 - [Claude CodeをDocker Sandboxesとherdrで動かし、GitHub認証情報を代理注入する手順](articles/2026-12-18-author-claude-code-docker-sandboxes-herdr-github.md) — unverified / 通信拒否92件、gh auth tokenがプレースホルダーを返しgh api userが通ったこと、5時間半の接続維持は著者の報告で、独立した実測ではありません。環境ごとの再現性は未確認です。
 - [Claude Codeミートアップ札幌 LT：使い捨てガントチャートでタスクを一括更新](articles/2026-11-12-author-claude-code-lt.md) — unverified / 掲載手順の実用性と再現性は独立に確認していない。トークン消費の削減やハルシネーション抑制などの効果は著者の説明であり、独立した測定結果ではない。
+- [Codexに「最大128体のサブエージェント」を解禁する頼み方](articles/2026-12-14-author-codex-128.md) — unverified / 最大128体の利用可否や持続モードの動作、並列化による速度・成功率への影響は独立検証していない。記事中の成功率に関する記述も、比較条件や出典を確認できていない。
 - [Cognition brings its AI coding agent Devin to iPhone and iPad](articles/2026-12-22-author-cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad.md) — unverified / Pro/Maxのアプリ内月額料金とWeb契約料金の比較はTechCrunchの記事に記載された情報で、今回確認したCognition公式ページでは料金を照合できていない。
 - [DeepSeek V4.1 Flash Coding GGUF](models/coding-agent/nace-ai-deepseek-v4.1-flash-coding-gguf.md) — unverified / 配布者は48 GB Macでの実行を報告しているが、主重みとEngram表の合計は182.4 GB。必要RAM、ディスク配置、速度の条件はカードでは明確でない。カード本文の763BとHF表示の291Bの関係も明示されていない。評価結果は配布者の報告。
 - [Flint](models/coding-agent/recursivesi-flint.md) — unverified / 実機での動作・再現性は未確認。評価値は開発者の報告を含み、評価条件は資料ごとに異なる。掲載された性能値は独立実測として扱わない。
@@ -15762,6 +15771,7 @@
 - [ESP32-CAM_MJPEG2SD](entries/other/s60sc-esp32-cam_mjpeg2sd.md) — unverified / READMEに記載された機能・性能・手順は作者の説明です。独立した動作確認や実用上の再現性は未確認です。
 - [TVBox Desktop](entries/other/hgtuj5688-tvbox-desktop.md) — unverified / 公開ソースの稼働状況や再生可能性、記載された動作・自検結果は独立確認していない。配布元や各ソースの継続性も未確認。
 - [HaloTV](entries/other/null9797-halo-tv.md) — unverified / 確認結果（公式READMEとの相違）: 投稿の「無料开源」という包括的な表現に対し、READMEは無料利用を個人・家庭に限定し、HaloTV追加内容の改変・再配布・商用利用・ブランド利用に別条件があると説明している。 個人・家庭での無料利用と未改変公式パッケージの共有はREADMEに記載されています。追加機能の改変・再配布・商用利用・ブランド利用の詳細条件はリンク先の適用範囲とライセンス全文を参照してください。 GitHub APIでライセンスを確認できていません。
+- [Seal Plus](entries/other/maheshtechnicals-sealplus.md) — unverified / 機能・性能はREADME上の説明で、独立した動作確認は未実施。READMEの言語欄はREADME翻訳の一覧であり、アプリUIの対応言語は確認できない。
 - [Universal Brain Model](entries/other/facebookresearch-universal-brain.md) — unverified / 公開チェックポイントv0.1は事前学習研究の一部を使用。READMEのベンチマーク順位や効果が公開重みでも再現するかは未確認。実用・再現性は未検証（unverified）。コードはMIT、重みはCC BY-NC 4.0とREADMEに記載。
 - [Qwen-SVG](entries/other/qwenlm-qwen-svg.md) — unverified / READMEではライセンスとモデルの実行条件が確認できません。掲載されたサンプル手順はSVGをブラウザーで開くもので、モデルによる生成手順や実用性は確認できていません。 GitHub APIでライセンスを確認できていません。
 - [IngeTrazo](entries/other/ingelibre-ingetrazo.md) — unverified / 投稿者は地理参照サイト上での作図、ベースマップタイル、地形、測量点、写真測量メッシュの読み込みを説明しているが、提供されたREADME部分ではこれらを確認できない。実用・再現性は独立確認していない。
@@ -16245,6 +16255,7 @@
 - [Crivo](entries/other/ravelroot-pixel-art-matrix-editor.md) — unverified / 投稿にある「12種類の用意済み動作」、作成・アラーム・衝突イベントの具体例、および.onion skinの説明は、提供されたREADME本文では確認できない。投稿者の記述として扱い、READMEでの裏付けは未確認。ライセンスはGitHub APIでunknown。 GitHub APIでライセンスを確認できていません。
 - [ApeAdmin](entries/other/kevinliss-apeadmin.md) — unverified / 機能の説明はREADMEに基づく。実用性・再現性は未確認。データ範囲による絞り込みはユーザー一覧に実装済みで、他のリソースは順次対応と記載されている。 GitHub APIでライセンスを確認できていません。
 - [InstantGS](entries/other/jonggul2-instantgs.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
+- [Particles4All](entries/other/matsuoka-601-particles4all.md) — unverified / シミュレーションとレンダリングの技術詳細はREADME内でTODOとなっており、実用性や再現性は未確認です。
 - [Jev Plays Pokémon Red](entries/other/christianmat-jev-pokemon.md) — unverified / クリア結果、所要時間、費用は作者の報告。独立再現、現行の Gateway 料金、別環境での動作は未確認。GitHub の公開 Releases ページにリリースは掲載されていなかった。
 - [luci-app-sidestore-loopback](entries/other/taney-luci-app-sidestore-loopback.md) — unverified / READMEの説明に基づく登録で、記載された効果やパケット動作は独立検証していない。実際の利用環境での動作・再現性は未確認。
 - [OpenWorld RPG](entries/other/sihanxu-openworld.md) — unverified / READMEにライセンスの説明はあるものの、取得済みの情報ではライセンスを確認できない。 GitHub APIでライセンスを確認できていません。

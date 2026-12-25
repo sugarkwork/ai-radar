@@ -1,5 +1,5 @@
 {
-  "count": 8887,
+  "count": 8892,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -20794,6 +20794,48 @@
       ],
       "fetched_at": "2026-12-25T08:53:31.868258+00:00",
       "path": "articles/2026-11-26-author-introducing-anneal-one-model-annotates-egocentric-video.md"
+    },
+    {
+      "name": "Kimodo Qwen3-0.6B Text Encoder Adapter",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/ubaada/kimodo-qwen3-0.6b-adapter",
+      "model": "ubaada/kimodo-qwen3-0.6b-adapter",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 16,
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "VRAM 2.43 GB、64件の評価結果、一般的な人型リグへの自動リターゲット対応はいずれも配布者の記述。こちらで実行・独立検証していない。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136329573746786745"
+      ],
+      "fetched_at": "2026-12-25T13:50:29.551182+00:00",
+      "path": "models/3d-motion/ubaada-kimodo-qwen3-0.6b-adapter.md",
+      "summary": "NVIDIA KimodoのテキストエンコーダーをQwen3-Embedding-0.6Bとこのアダプターに置き換え、英語の動作指示から人型3Dキャラクターのモーションを生成する。READMEには、リグ付きGLBに生成モーションを適用してアニメーション付きGLBを書き出す例がある。モーションを一度生成してファイルに保存"
+    },
+    {
+      "name": "Kimodo Qwen：Qwen3-0.6BでKimodoのテキストエンコーダを置き換え、GLBキャラクターへモーションを適用する手順",
+      "genre": "3d-motion",
+      "url": "https://vfx-desk.com/articles/kimodo-qwen-adapter",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "VRAMおよび一致度の数値は記事と作者のREADMEに記載された作者側の計測値で、独立実測ではない。記事はインストールや生成物の再生を実行していないと明記している。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136329573746786745"
+      ],
+      "fetched_at": "2026-12-25T13:50:47.606909+00:00",
+      "path": "articles/2026-12-21-author-kimodo-qwen-qwen3-0.6b-kimodo-glb.md"
     },
     {
       "name": "Lilo & Scratch BTS reveal the workings of Disney's new animation technique",
@@ -98279,6 +98321,24 @@
       ],
       "fetched_at": "2026-12-08T19:44:32.378789+00:00",
       "path": "articles/2026-11-12-author-claude-code-lt.md"
+    },
+    {
+      "name": "Codexに「最大128体のサブエージェント」を解禁する頼み方",
+      "genre": "coding-agent",
+      "url": "https://x.com/tetumemo/status/2132400458497192109",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "最大128体の利用可否や持続モードの動作、並列化による速度・成功率への影響は独立検証していない。記事中の成功率に関する記述も、比較条件や出典を確認できていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2136409159524622662"
+      ],
+      "fetched_at": "2026-12-25T13:53:21.361723+00:00",
+      "path": "articles/2026-12-14-author-codex-128.md"
     },
     {
       "name": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -181875,6 +181935,37 @@
       "summary": "公式READMEによると、Android TV向けホーム画面として、アプリを並べるドック、壁紙・スクリーンセーバー、時計、設定用コントロールセンター、家族向け制限機能などを提供します。READMEにはスマートフォンからの設定機能も記載されています。これらはREADMEの機能説明であり、独立した動作検証ではありません。"
     },
     {
+      "name": "Seal Plus",
+      "genre": "other",
+      "url": "https://github.com/MaheshTechnicals/Sealplus",
+      "repo": "MaheshTechnicals/Sealplus",
+      "license": "GPL-3.0",
+      "stars": 1786,
+      "language": "Kotlin",
+      "created": "2026-01-04",
+      "updated": "2026-12-25",
+      "forks": 58,
+      "open_issues": 3,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 26,
+      "size_kb": 33995,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・性能はREADME上の説明で、独立した動作確認は未実施。READMEの言語欄はREADME翻訳の一覧であり、アプリUIの対応言語は確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123695592740466930"
+      ],
+      "fetched_at": "2026-12-25T14:04:08.253972+00:00",
+      "path": "entries/other/maheshtechnicals-sealplus.md",
+      "summary": "READMEはyt-dlp経由で1,000以上のプラットフォームからの動画・音声ダウンロードを掲げ、YouTube、Instagram、TikTok、Xなどを例示しています。音声抽出形式としてMP3、M4A、OPUS、FLAC、WAV、プレイリストの一括取得、字幕の埋め込みまたは個別取得、aria2cによる並列ダウンロ"
+    },
+    {
       "name": "Universal Brain Model",
       "genre": "other",
       "url": "https://github.com/facebookresearch/universal-brain",
@@ -198132,6 +198223,37 @@
       "fetched_at": "2026-12-24T21:27:09.344991+00:00",
       "path": "entries/other/jonggul2-instantgs.md",
       "summary": "3D Gaussian Splattingでシーンを学習し、評価・レンダリングする。学習済みシーンを対話型Vulkanビューアで表示できる。READMEはRTX 5090でのベンチマーク結果を掲載している。"
+    },
+    {
+      "name": "Particles4All",
+      "genre": "other",
+      "url": "https://github.com/matsuoka-601/Particles4All",
+      "repo": "matsuoka-601/Particles4All",
+      "license": "MIT",
+      "stars": 136,
+      "language": "JavaScript",
+      "created": "2026-08-20",
+      "updated": "2026-08-24",
+      "forks": 9,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1852,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "シミュレーションとレンダリングの技術詳細はREADME内でTODOとなっており、実用性や再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2136235366302785863"
+      ],
+      "fetched_at": "2026-12-25T13:50:24.851357+00:00",
+      "path": "entries/other/matsuoka-601-particles4all.md",
+      "summary": "READMEによると、WebGPU上で流体と剛体を粒子として同じソルバーで扱い、浮力を実現します。異方性カーネルで流体表面を再構成し、狭い範囲のフィルターでスクリーンスペース上の表面を平滑化する構成と、表面張力の実装を説明しています。これらはREADMEに記載された機能説明で、独立した動作確認はありません。"
     },
     {
       "repo": "christianmat/jev-pokemon",
