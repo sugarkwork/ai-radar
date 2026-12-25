@@ -44,10 +44,10 @@ fetched_at: "2026-12-24T23:18:56.016922+00:00"
 
 対応言語: 不明（確認資料に明記なし）。
 日本語対応: 不明（確認資料に明記なし）。
-素材ライセンス: 不明（確認資料に明記なし）。
-商用利用: 不明（確認資料に明記なし）。
-クレジット表記: 不明（確認資料に明記なし）。
-対応ファイル形式: 不明（確認資料に明記なし）。
+素材ライセンス: 配布モデルはCC0 1.0 Universal。（確認日: 2026-12-25、出典: https://github.com/Vuena/free-game-assets-mega-starter-cc0）
+商用利用: 商用作品への利用・改変・再配布可。（確認日: 2026-12-25、出典: https://github.com/Vuena/free-game-assets-mega-starter-cc0）
+クレジット表記: 不要。配布元は事前の許可も不要と明記。（確認日: 2026-12-25、出典: https://github.com/Vuena/free-game-assets-mega-starter-cc0）
+対応ファイル形式: リポジトリはGLB（.glb）。別配布のitch.io版にはFBXも含まれる。（確認日: 2026-12-25、出典: https://github.com/Vuena/free-game-assets-mega-starter-cc0）
 
 ## 最短手順
 

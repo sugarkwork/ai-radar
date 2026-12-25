@@ -44,10 +44,10 @@ fetched_at: "2026-12-24T17:18:34.918672+00:00"
 
 対応言語: 不明（確認資料に明記なし）。
 日本語対応: 不明（確認資料に明記なし）。
-素材ライセンス: 不明（確認資料に明記なし）。
-商用利用: 不明（確認資料に明記なし）。
-クレジット表記: 不明（確認資料に明記なし）。
-対応ファイル形式: 不明（確認資料に明記なし）。
+素材ライセンス: Animateiconsの実装はMIT。Lucide・Hugeicons由来の形状はTHIRD_PARTY_NOTICES.mdの条件も確認。（確認日: 2026-12-25、出典: https://github.com/Avijit07x/animateicons）
+商用利用: MITの対象部分は商用利用・改変・再配布可。（確認日: 2026-12-25、出典: https://github.com/Avijit07x/animateicons）
+クレジット表記: 複製または重要部分に著作権表示と許諾文を含める。画面上の作者名表示とは別。（確認日: 2026-12-25、出典: https://github.com/Avijit07x/animateicons）
+対応ファイル形式: React・Vue・Angular向けコンポーネントとJavaScript。（確認日: 2026-12-25、出典: https://github.com/Avijit07x/animateicons）
 
 ## 最短手順
 

@@ -44,10 +44,10 @@ fetched_at: "2026-12-24T16:09:06.325772+00:00"
 
 対応言語: 不明（確認資料に明記なし）。
 日本語対応: 不明（確認資料に明記なし）。
-素材ライセンス: 不明（確認資料に明記なし）。
-商用利用: 不明（確認資料に明記なし）。
-クレジット表記: 不明（確認資料に明記なし）。
-対応ファイル形式: 各シーンフォルダーにはBlenderプロジェクト（scene.blend）、静的glTF（model.glb）、カメラ情報（track.json）、レンダリング動画（render_540.mp4）があるとREADMEに記載されています。対応ソフト版の記載はありません。（出典: https://github.com/lllab-org/llscenes）
+素材ライセンス: LLLab Research License 1.0。非商用研究向け。別ライセンスの構成物は各条件に従う。（確認日: 2026-12-25、出典: https://github.com/lllab-org/llscenes/blob/main/LICENSE）
+商用利用: 素材・改変版・出力の商用利用にはLLLabの事前の書面許可が必要。（確認日: 2026-12-25、出典: https://github.com/lllab-org/llscenes/blob/main/LICENSE）
+クレジット表記: 再配布時は著作権表示・規約全文を同梱し、READMEまたはモデルカードにLLLabのクレジットと元プロジェクトへのリンクを掲載。（確認日: 2026-12-25、出典: https://github.com/lllab-org/llscenes/blob/main/LICENSE）
+対応ファイル形式: 編集用 .blend、静的 .glb、カメラ情報 .json、動画 .mp4。（確認日: 2026-12-25、出典: https://github.com/lllab-org/llscenes）
 
 ## 最短手順
 

@@ -26,10 +26,10 @@ fetched_at: "2026-12-24T06:13:23Z"
 
 対応言語: 不明（確認資料に明記なし）。
 日本語対応: 不明（確認資料に明記なし）。
-素材ライセンス: 不明（確認資料に明記なし）。
-商用利用: 不明（確認資料に明記なし）。
-クレジット表記: 不明（確認資料に明記なし）。
-対応ファイル形式: 不明（確認資料に明記なし）。
+素材ライセンス: データセット提供者が権利を持つ範囲はMIT。第三者の権利は対象外。（確認日: 2026-12-25、出典: https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2）
+商用利用: MITの対象部分は商用利用・改変・再配布可。（確認日: 2026-12-25、出典: https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2）
+クレジット表記: 複製または重要部分に著作権表示と許諾文を含める。画面上の作者名表示とは別。（確認日: 2026-12-25、出典: https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2）
+対応ファイル形式: 学習用会話データはParquet。GLB素材集とは別。（確認日: 2026-12-25、出典: https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2）
 
 ## 料金
 

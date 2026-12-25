@@ -44,10 +44,10 @@ fetched_at: "2026-12-24T21:50:26.878396+00:00"
 
 対応言語: 不明（確認資料に明記なし）。
 日本語対応: 不明（確認資料に明記なし）。
-素材ライセンス: 不明（確認資料に明記なし）。
-商用利用: 不明（確認資料に明記なし）。
-クレジット表記: 不明（確認資料に明記なし）。
-対応ファイル形式: 不明（確認資料に明記なし）。
+素材ライセンス: Unity移植コードと収録エフェクトはMIT。原作者Patchや派生元の表示はNOTICE.mdも確認。（確認日: 2026-12-25、出典: https://github.com/BaronCyrus/PixelEffects）
+商用利用: MITの対象部分は商用利用・改変・再配布可。（確認日: 2026-12-25、出典: https://github.com/BaronCyrus/PixelEffects）
+クレジット表記: 複製または重要部分に著作権表示と許諾文を含める。画面上の作者名表示とは別。（確認日: 2026-12-25、出典: https://github.com/BaronCyrus/PixelEffects）
+対応ファイル形式: Unity用 .png、.asset、.prefab。（確認日: 2026-12-25、出典: https://github.com/BaronCyrus/PixelEffects）
 
 ## 最短手順
 
