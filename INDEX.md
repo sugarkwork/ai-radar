@@ -2,7 +2,7 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 8916 件 — リポジトリ 5860, リンク集 223, モデル 598, 記事 2216, プロンプト 19 / ⚑ 要確認 7545 件
+収録 8917 件 — リポジトリ 5860, リンク集 223, モデル 598, 記事 2217, プロンプト 19 / ⚑ 要確認 7546 件
 
 ## リポジトリ（5860）
 
@@ -7764,9 +7764,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（2216）
+## 記事（2217）
 
-### 記事（1818）
+### 記事（1819）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
@@ -9007,6 +9007,7 @@
 - **[Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜](articles/2026-12-25-author-sakana-ai-nedo-sakana-sawara.md)** ⚑
 - **[Sakana Code と Fugu Max v2：進化するエージェントのループを閉じる](articles/2026-12-15-author-sakana-code-fugu-max-v2.md)** ⚑
 - **[Salesforce SOV-Transcribe-1 ローンチ記事](articles/2026-11-12-author-salesforce-sov-transcribe-1.md)** ⚑
+- **[Salesforce in Claudeの一般提供とマーケティング・Revenue・Commerce向け機能](articles/2026-12-15-author-salesforce-in-claude-revenue-commerce.md)** ⚑
 - **[SalesforceとOpenAI、ChatGPTforceを発表](articles/2026-12-02-author-salesforce-openai-chatgptforce.md)** ⚑
 - **[Sam Altman’s proposal for a US federal AI regulator and capability limits](articles/2026-12-24-author-sam-altman-s-proposal-for-a-us-federal-ai-regulator-and-capability-limits.md)** ⚑
 - **[Sam AltmanのAI規制案：連邦機関と5つの原則](articles/2026-12-24-author-sam-altman-ai-5.md)** ⚑
@@ -12109,6 +12110,7 @@
 - [Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜](articles/2026-12-25-author-sakana-ai-nedo-sakana-sawara.md) — unverified / 採択はSakana AIの公式発表で確認。今回の検索ではNEDO側の当該採択結果を特定できなかった。モデル性能、評価手法の公開時期、利用条件は未確定。
 - [Sakana Code と Fugu Max v2：進化するエージェントのループを閉じる](articles/2026-12-15-author-sakana-code-fugu-max-v2.md) — unverified / 実用性・再現性は未確認（unverified）。ベンチマーク値、費用、比較結果はSakana AIの報告であり、記事記載の条件では他モデルの比較値は各提供元の評価に基づく。独立した再測定ではない。
 - [Salesforce SOV-Transcribe-1 ローンチ記事](articles/2026-11-12-author-salesforce-sov-transcribe-1.md) — unverified / 日本語が機能の対応言語に含まれるかは記事およびモデルカードで確認できない。記事の性能・評価結果は著者らの報告であり、独立した再現性は未確認。
+- [Salesforce in Claudeの一般提供とマーケティング・Revenue・Commerce向け機能](articles/2026-12-15-author-salesforce-in-claude-revenue-commerce.md) — unverified / 提供地域は顧客契約により異なると記載されていますが、日本での提供可否はこの記事では確認できません。
 - [SalesforceとOpenAI、ChatGPTforceを発表](articles/2026-12-02-author-salesforce-openai-chatgptforce.md) — unverified / Salesforceの発表によれば、Salesforce in ChatGPTプラグインはベータ版で、利用可否はOpenAIアカウントのプランやワークスペースによる。年間1.3万時間超の削減や2,400万ドルの案件発見はWest Monroe幹部の発言として紹介されているが、独立した検証結果ではない。Slackbotの音声機能は対象ワークスペース向けに2027年初めの提供予定。
 - [Sam Altman’s proposal for a US federal AI regulator and capability limits](articles/2026-12-24-author-sam-altman-s-proposal-for-a-us-federal-ai-regulator-and-capability-limits.md) — unverified / The article does not establish whether the proposal will be adopted or how capability limits, safety cases, or inspections would work in practice. Its statements that OpenAI slowed capability improvements and that models are smarter than people in some ways are attributed to Altman and are not independently measured in the article.
 - [Sam AltmanのAI規制案：連邦機関と5つの原則](articles/2026-12-24-author-sam-altman-ai-5.md) — unverified / 記事はAltmanの提案を報じたもので、提案の妥当性や実効性を検証したものではない。記事中に連邦機関の設置や能力上限の法制化が決定したとの記載はない。

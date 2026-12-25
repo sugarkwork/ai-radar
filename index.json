@@ -1,5 +1,5 @@
 {
-  "count": 8916,
+  "count": 8917,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -62467,6 +62467,24 @@
       ],
       "fetched_at": "2026-12-17T02:46:50.211166+00:00",
       "path": "articles/2026-11-12-author-salesforce-sov-transcribe-1.md"
+    },
+    {
+      "name": "Salesforce in Claudeの一般提供とマーケティング・Revenue・Commerce向け機能",
+      "genre": "article",
+      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供地域は顧客契約により異なると記載されていますが、日本での提供可否はこの記事では確認できません。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/masahirochaen/status/2133322303295619286"
+      ],
+      "fetched_at": "2026-12-25T15:33:03.615708+00:00",
+      "path": "articles/2026-12-15-author-salesforce-in-claude-revenue-commerce.md"
     },
     {
       "name": "SalesforceとOpenAI、ChatGPTforceを発表",
