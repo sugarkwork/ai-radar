@@ -1,5 +1,5 @@
 {
-  "count": 8123,
+  "count": 8137,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9210,6 +9210,37 @@
       "fetched_at": "2026-11-22T14:34:26.850096+00:00",
       "path": "entries/3d-motion/storytold-materialcraft.md",
       "summary": "ノードグラフからプロシージャル素材を作成し、2D表示と3Dモデル上で更新を確認できます。ベースカラー、ノーマル、ラフネス、メタリック、ハイト、アンビエントオクルージョンの各マップをPNG、JPEG、TGA、BMP、WEBP、EXR、HDRで出力できます。CLI、JSON制御チャネル、MCPサーバーからメニュー操作や編集"
+    },
+    {
+      "name": "GauHuman",
+      "genre": "3d-motion",
+      "url": "https://github.com/skhu101/GauHuman",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度は作者の報告値であり、測定条件はREADMEに記載されていない。ライセンスはS-Lab Licenseと記載されているが、具体的な利用条件は添付READMEだけでは確定できない。任意の単眼動画を直接入力する手順や対応OSもREADMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "skhu101/GauHuman",
+      "stars": 426,
+      "forks": 42,
+      "open_issues": 2,
+      "size_kb": 28469,
+      "language": "Python",
+      "created": "2023-11-29",
+      "updated": "2024-07-04",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133653205816910045"
+      ],
+      "fetched_at": "2026-12-25T01:49:06.562306+00:00",
+      "path": "entries/3d-motion/skhu101-gauhuman.md",
+      "summary": "単眼人物動画から関節付きGaussian Splattingを学習する公式研究実装。ZJU-Mocap-RefineとMonoCapでの学習・評価手順を提供する。作者は学習1〜2分、描画最大189 FPSと報告している。"
     },
     {
       "name": "PyGeM",
@@ -29102,6 +29133,35 @@
       "summary": "公式READMEは、音声またはテキストでデスクトップを操作し、アプリを開く、ボタンを指す、クリックする、スクロールする、入力する機能を説明している。ChatGPTをCodex経由で使う、Gemini Liveで画面を共有する、OllamaとWhisperでオフライン利用する接続方法も案内されている。これらはREADME"
     },
     {
+      "name": "AntOmniEvo",
+      "genre": "agent-framework",
+      "url": "https://github.com/inclusionAI/AntOmniEvo",
+      "repo": "inclusionAI/AntOmniEvo",
+      "stars": 1232,
+      "forks": 124,
+      "open_issues": 1,
+      "size_kb": 46666,
+      "language": "Python",
+      "created": "2026-09-15",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 75,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2133664061498032564"
+      ],
+      "fetched_at": "2026-12-25T01:45:06.558390+00:00",
+      "path": "entries/agent-framework/inclusionai-antomnievo.md",
+      "summary": "SKILL.md、プロンプト、ワークフロー設定、パイプラインコードなどを最適化対象として扱う。コーディングエージェントのProposerが失敗軌跡を読み、対象ファイルを編集する。フレームワークは候補の選択や予算管理、実行履歴の保存を担当する。最良候補のファイル一式と変更の根拠を取得できるとREADMEは説明している。"
+    },
+    {
       "name": "Dive Makeup",
       "genre": "agent-framework",
       "url": "https://github.com/web-casa/divemakeup",
@@ -44950,6 +45010,24 @@
       "path": "articles/2026-10-12-shahir-embeddinggemma-2.md"
     },
     {
+      "name": "Emotion Concepts and their Function in a Large Language Model",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2604.07729",
+      "published": "2026-04-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "脅迫の結果は未公開の初期チェックポイントを用いた特定の架空シナリオに限られる。公開版や実運用で同じ発生率になるとは確認されていない。主観的な感情体験の存在も論文は主張していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123370717681234158"
+      ],
+      "fetched_at": "2026-12-25T01:39:04.326086+00:00",
+      "path": "articles/2026-04-09-author-emotion-concepts-and-their-function-in-a-large-language-model.md"
+    },
+    {
       "name": "End-to-End 4-Bit Training",
       "genre": "article",
       "url": "https://thinkingmachines.ai/blog/end-to-end-4-bit-training/",
@@ -52415,6 +52493,24 @@
       "path": "articles/2026-11-11-author-minimax-h3-image-bringing-4k-image-generation-into-the-10-second-era.md"
     },
     {
+      "name": "MiniMax H3: 20 Steps vs. 5 + Turbo LoRAs — I Wasn’t Expecting These Results",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1ys9pai/minimax_h3_20_steps_vs_5_turbo_loras_i_wasnt/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。速度と品質は投稿者の報告。比較ではカスタム音声を使用しており、生成音声の品質は評価できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/aiaicreate/status/2136111219342033008"
+      ],
+      "fetched_at": "2026-12-25T01:39:21.773031+00:00",
+      "path": "articles/2026-12-24-author-minimax-h3-20-steps-vs.-5-turbo-loras-i-wasn-t-expecting-these-results.md"
+    },
+    {
       "name": "MiniMax H3で全身動画の顔を保つための設定と補正",
       "genre": "article",
       "url": "https://www.reddit.com/r/comfyui/comments/1ynt9x3/how_are_you_guys_getting_clean_fullbody_shots/",
@@ -53873,6 +53969,22 @@
       ],
       "fetched_at": "2026-12-21T21:02:11.327311+00:00",
       "path": "articles/2026-11-15-author-oakland-workers-bargained-for-ai-protections.md"
+    },
+    {
+      "name": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "genre": "article",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/claudeai/status/2133640163351777650"
+      ],
+      "fetched_at": "2026-12-25T01:47:54.773862+00:00",
+      "path": "articles/2026-12-17-author-offer-zero-data-retention-with-enterprise-frontier-safeguards-to-your-eligible-c.md"
     },
     {
       "name": "OhioHealthのデータセキュリティ事案と対象者向け案内",
@@ -90874,6 +90986,24 @@
       "summary": "Z.aiはGLM-5.4をLoop Transformerアーキテクチャに基づくモデルと説明し、コードを基盤として幅広いタスクを解く「Generalized Coding」を掲げている。これは提供元の説明であり、独立した性能検証を示すものではない。"
     },
     {
+      "name": "GPT-6.3 Astra: From 0 to 100% (Full Setup Guide in 10 Steps)",
+      "genre": "coding-agent",
+      "url": "https://x.com/i/article/2132200162542198784",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の設定による品質向上や費用削減の再現性は未確認。元の引用投稿にあるClaude Codeの三モデル構成とJEV連携は、この記事の対象とは別。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/xsmryze/status/2133655275668463732"
+      ],
+      "fetched_at": "2026-12-25T01:47:08.408258+00:00",
+      "path": "articles/2026-12-13-author-gpt-6.3-astra-from-0-to-100-full-setup-guide-in-10-steps.md"
+    },
+    {
       "name": "Google Antigravity Ships Dynamic Workflows to Run Parallel AI Coding Agents",
       "genre": "coding-agent",
       "url": "https://alphasignal.ai/news/google-antigravity-ships-dynamic-workflows-to-run-parallel-ai-coding-agents",
@@ -102837,6 +102967,24 @@
       "path": "articles/2026-11-17-panding-11-17-1.10.md"
     },
     {
+      "name": "もえの金融プログラミング勉強日記 — Investing for Programmers 第8章",
+      "genre": "finance-quant",
+      "url": "https://x.com/k_koga555/status/2133637915322503482",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X投稿の再取得はできず、公開日は提供された取得済み本文の表記に基づく。予測精度や投資収益の実証結果は確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/k_koga555/status/2133637915322503482"
+      ],
+      "fetched_at": "2026-12-25T01:44:41.288796+00:00",
+      "path": "articles/2026-12-18-author-investing-for-programmers-8.md"
+    },
+    {
       "name": "もえの金融プログラミング勉強日記 — 第9章「AIエージェント」",
       "genre": "finance-quant",
       "url": "https://x.com/k_koga555/status/2133955549687677193",
@@ -109554,6 +109702,24 @@
       "summary": "作者は、人物写真を別の場面・ポーズ・服装・照明へ再配置する用途を説明している。人物の合成やキャラクターシート作成にも対応するとしている。これは作者の説明であり、独立した性能評価ではない。"
     },
     {
+      "name": "Krea2 vs Minimax H3 vs Z-Image Turbo",
+      "genre": "image-gen",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1xzml7h/krea2_vs_minimax_h3_vs_zimage_turbo/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。比較結果は著者の主観的評価。リンク先のワークフロー本文は取得できず、具体的な設定と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123370417213821361"
+      ],
+      "fetched_at": "2026-12-25T01:46:04.303430+00:00",
+      "path": "articles/2026-11-18-author-krea2-vs-minimax-h3-vs-z-image-turbo.md"
+    },
+    {
       "type": "model",
       "name": "Lyricccco/FLUX.2-klein-base-9B-TailSteer",
       "genre": "image-gen",
@@ -113277,6 +113443,37 @@
       "fetched_at": "2026-12-13T22:28:11.930315+00:00",
       "path": "entries/link-asset/kydlikebtc-awesome-grokbot.md",
       "summary": "READMEによると、Grok Botの公開設定を検索・閲覧するための索引で、サイト上で検索とカテゴリ絞り込みができる。リポジトリ自体はGrok Botやインストーラー、ソースコードではない。"
+    },
+    {
+      "name": "Physically Based API",
+      "genre": "link-asset",
+      "url": "https://github.com/AntonPalmqvist/physically-based-api",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "レンダリング用Shader ballは別途CC BY 4.0。データベースのCC0とは利用条件が異なる。lenses.jsonはREADMEではv2.3予定とされている。",
+      "repo": "AntonPalmqvist/physically-based-api",
+      "stars": 494,
+      "forks": 20,
+      "open_issues": 8,
+      "size_kb": 337875,
+      "language": "JavaScript",
+      "created": "2021-11-17",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "CC0-1.0",
+      "commits_30d": 11,
+      "commits_90d": 48,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123370719664820667"
+      ],
+      "fetched_at": "2026-12-25T01:39:30.315724+00:00",
+      "path": "entries/link-asset/antonpalmqvist-physically-based-api.md",
+      "summary": "材質、カメラ、光源の物理ベース値をJSONプリセットとして利用できる。APIからデータベースの更新にアクセスできる。"
     },
     {
       "name": "Awesome AI for Astronomy",
@@ -126324,6 +126521,37 @@
       "summary": "C/C++でLLMおよびVLMの推論を実行する。量子化、CPU・GPUハイブリッド推論、複数のハードウェア向けバックエンドに対応するとREADMEは説明している。llama cliによるモデル実行と、OpenAI互換APIサーバーのllama serveを利用できる。"
     },
     {
+      "name": "Our Free Model (OFM)",
+      "genre": "model-serving",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料枠の上限と継続提供は上流サービス次第。Kilo無料池ではプロンプトが記録される可能性があり、EACのリクエスト保存・学習・削除方針は未確認。READMEはMITバッジを表示するが、GitHubのライセンス判定はunknown。ライセンス本文は今回未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "stars": 101596,
+      "forks": 2980,
+      "open_issues": 93,
+      "size_kb": 379607,
+      "language": "JavaScript",
+      "created": "2026-09-24",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123379259209048177"
+      ],
+      "fetched_at": "2026-12-25T01:46:12.454150+00:00",
+      "path": "entries/model-serving/ebony-vinyl-dsh-our-free-model.md",
+      "summary": "OpenAI Chat Completions、Responses、Anthropic Messages向けのローカル共通インターフェースを提供するとREADMEに記載。無料車道、既存アカウント、自分のAPI Keyやローカル端点を接続できる。自動降級の設定や、管理画面での使用量・速度・初回応答遅延の表示を案内している"
+    },
+    {
       "name": "vLLM",
       "genre": "model-serving",
       "url": "https://github.com/vllm-project/vllm",
@@ -133284,6 +133512,37 @@
       "fetched_at": "2026-11-25T16:43:51.092402+00:00",
       "path": "entries/model-serving/continuum-ai-corp-orcabonsai2.5-27b-uncensored.md",
       "summary": "元のTernary Bonsai 2.5 27Bの重みを変更せず、推論時に残差寄与から拒否方向の成分を取り除く。READMEはMLX、PrismML版llama.cpp、PyTorch向けに実装経路を説明し、アブレーション強度を調整できるとしている。"
+    },
+    {
+      "name": "PocketKV",
+      "genre": "model-serving",
+      "url": "https://github.com/karankulshrestha/Pocketkv",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "研究プレビュー。検証済みモデルはQwen2.5-1.5B-Instructのみで、他のfull-attention Qwen2チェックポイントは実験的対応。性能値は作者の測定結果。",
+      "repo": "karankulshrestha/Pocketkv",
+      "stars": 11,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 1414,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2133645538323243443"
+      ],
+      "fetched_at": "2026-12-25T01:47:55.352669+00:00",
+      "path": "entries/model-serving/karankulshrestha-pocketkv.md",
+      "summary": "モデル重みをGPUに保持し、古いKVキャッシュブロックをSSDへ移す。CLIとPython APIで生成・会話を実行できる。CPU上でGPU・RAM・SSDのキャッシュ動作をシミュレーションできる。作者は約32Kトークンの試験でKV用VRAMが896 MiBから262 MiBになったと報告している。速度は低下する。適応"
     },
     {
       "name": "Qwen3.5-0.8B in x86-64 assembly",
@@ -190986,6 +191245,28 @@
       "summary": "Nous Researchは、Arete-27Bを一般的なアシスタント用途やエージェント作業、および追加学習による価値観・振る舞いの変化を調べる研究向けと説明している。Qwen3.8-27Bをベースに、自由な表現、国家イデオロギー、国家と市場、教育、プライバシーと監視、民主主義、環境政策の7カテゴリを対象に教師あり微調"
     },
     {
+      "name": "Aurora2-400M-A20M",
+      "genre": "other",
+      "url": "https://huggingface.co/AuroraAI-Research/Aurora2-400M-A20M",
+      "license": "apache-2.0",
+      "model": "AuroraAI-Research/Aurora2-400M-A20M",
+      "downloads": 1319,
+      "likes": 48,
+      "created": "2026-11-18",
+      "updated": "2026-11-18",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123369711438278789"
+      ],
+      "fetched_at": "2026-12-25T01:40:52Z",
+      "path": "models/other/auroraai-research-aurora2-400m-a20m.md",
+      "summary": "因果的な文章生成を行うベース言語モデル。作者によると総約4億パラメータのうち、トークンごとに約1,905万が有効となる。指示追従向けの教師あり調整やRLHFは未実施。作者は100Bトークンで事前学習し、HellaSwagの正規化精度38.36%、PIQAの正規化精度66.92%を報告している。評価値は作者の報告。"
+    },
+    {
       "name": "BEN3（Background Erase Network）",
       "genre": "other",
       "url": "https://huggingface.co/PramaLLC/BEN3",
@@ -197107,6 +197388,37 @@
       "summary": "LLMとの対話で要件を明確にし、BluePrint記法の仕様を作成し、設計上の抜けやエッジケースを検討し、設計を検証するテスト記述を導出できます。準備ができた段階でコード生成にも使えます。OpenSCAD設計、電子回路、物理モデル、実験、データベース設計、セキュリティ要件などのプロンプトが含まれます。"
     },
     {
+      "name": "ComfyUI-Character-Helper",
+      "genre": "prompt-design",
+      "url": "https://github.com/Adamovix/ComfyUI-Character-Helper",
+      "repo": "Adamovix/ComfyUI-Character-Helper",
+      "stars": 37,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 13420,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-11-18",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 7,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123370013277250030"
+      ],
+      "fetched_at": "2026-12-25T01:42:16.707922+00:00",
+      "path": "entries/prompt-design/adamovix-comfyui-character-helper.md",
+      "summary": "キャラクター名の補完、髪・目・衣装などの定番タグの入力、フィールド別のタグ編集・候補表示・ランダム選択ができるとREADMEは説明する。フィールドのロックと変更の取り消しに対応し、カンマ区切りのタグ文字列を出力する。候補とランダム選択に使うDanbooruのレーティング上限を設定できる。"
+    },
+    {
       "name": "Prompt Majelis AI",
       "genre": "prompt-design",
       "url": "https://github.com/happyhut1708/majelis-ai",
@@ -197694,6 +198006,25 @@
       ],
       "fetched_at": "2026-12-09T00:39:39.662830+00:00",
       "path": "articles/2026-11-08-author-ai.md"
+    },
+    {
+      "name": "AI个人财务顾问",
+      "genre": "prompt-design",
+      "url": "https://x.com/AIExplorerTim/status/2135892473415336332",
+      "prompt_sha1": "9bb2825412a9c2db43ac730fccfdf1478c2d725a",
+      "target": "ChatGPT",
+      "transcribed_from": "image",
+      "flags": [],
+      "type": "prompt",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2135892473415336332"
+      ],
+      "fetched_at": "2026-12-25T01:38:16.775957+00:00",
+      "path": "prompts/prompt-design/ai-9bb2825412.md",
+      "summary": "収支の整理、貯蓄計画、債務返済の検討、投資教育、財務目標の設定を支援する。"
     },
     {
       "name": "API COST CO. — 出荷前のAPI費用見積もりプロンプト",
