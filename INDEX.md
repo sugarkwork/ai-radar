@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 8921 件 — リポジトリ 5862, リンク集 223, モデル 598, 記事 2219, プロンプト 19 / ⚑ 要確認 7550 件
+収録 8925 件 — リポジトリ 5865, リンク集 223, モデル 598, 記事 2220, プロンプト 19 / ⚑ 要確認 7554 件
 
-## リポジトリ（5862）
+## リポジトリ（5865）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -1842,7 +1842,7 @@
 | [no-claude-middleware](entries/other/learnmore-smart-no-claude-middleware.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-25 | unknown |
 | [notion-lite](entries/other/mayobimu-notion-lite.md) | 0 | 1 | 月次 | 2 | 2026-12-25 | 2026-12-25 | 2026-12-25 | MIT |
 
-### コーディングエージェント（829）
+### コーディングエージェント（830）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2351,6 +2351,7 @@
 | [P&ID to Knowledge Graph](entries/coding-agent/scottduncanai-pid-to-knowledge-graph.md) ⚑ | 314 | 67 | 月次 | 3 | 2026-11-08 | 2026-11-23 | 2026-12-25 | MIT |
 | [Compose Skill (Compose Kit)](entries/coding-agent/meet-miyani-compose-skill.md) ⚑ | 305 | 25 | 月次 | 2 | 2026-11-08 | 2026-11-26 | 2026-12-25 | MIT |
 | [lencx-skills](entries/coding-agent/lencx-skills.md) ⚑ | 301 | 24 | 停滞 | 0 | 2026-08-21 | 2026-11-29 | 2026-12-25 | MIT |
+| [Pi Emphasis](entries/coding-agent/johnlindquist-pi-emphasis.md) ⚑ | 297 | 19 | 月次 | 0 | 2026-11-16 | 2026-12-25 | 2026-12-25 | MIT |
 | [vox-explainer](entries/coding-agent/ck42bb-vox-explainer-skill.md) ⚑ | 297 | 40 | 停滞 | 0 | 2026-07-11 | 2026-11-22 | 2026-12-25 | MIT |
 | [PandaDOS](entries/coding-agent/uniquechao-pandados.md) ⚑ | 289 | 0 | 週次 | 10 | 2026-11-17 | 2026-11-22 | 2026-12-25 | Apache-2.0 |
 | [Fin 2x skills — incident-tools / five-whys](entries/coding-agent/intercom-2x-skills.md) ⚑ | 288 | 16 | 週次 | 8 | 2026-12-12 | 2026-12-17 | 2026-12-25 | MIT |
@@ -4276,7 +4277,7 @@
 | [pi-video — NoTensorStrata fork](entries/video-gen/fgroo-pi-video.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-19 | 2026-12-21 | 2026-12-25 | MIT |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-25 | unknown |
 
-### モデル推論・配信（296）
+### モデル推論・配信（297）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4379,6 +4380,7 @@
 | [Confucius4-R2T2](entries/model-serving/netease-youdao-confucius4-r2t2.md) ⚑ | 924 | 91 | 月次 | 2 | 2026-11-16 | 2026-12-02 | 2026-12-25 | unknown |
 | [Kapitsa](entries/model-serving/nace-ai-kapitsa.md) ⚑ | 861 | 120 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-25 | Apache-2.0 |
 | [Locals](entries/model-serving/generated-computers-locals.md) ⚑ | 810 | 57 | 毎日 | 64 | 2026-11-23 | 2026-11-23 | 2026-12-25 | Apache-2.0 |
+| [Hybrid CLS-v2](entries/model-serving/symbolia-assurance-hybrid-cls-v2.md) ⚑ | 730 | 67 | 週次 | 10 | 2026-12-25 | 2026-12-25 | 2026-12-25 | unknown |
 | [Swiftlet](entries/model-serving/leonickson1-swiftlet.md) ⚑ | 690 | 45 | 週次 | 16 | 2026-12-22 | 2026-12-22 | 2026-12-25 | Apache-2.0 |
 | [Avalon](entries/model-serving/freriadoc-avalon.md) ⚑ | 682 | 97 | 毎日 | 100+ | 2026-12-24 | 2026-12-25 | 2026-12-25 | MIT |
 | [jev-router](entries/model-serving/gargpratyush-jev-router.md) ⚑ | 673 | 102 | 月次 | 0 | 2026-09-19 | 2026-11-23 | 2026-12-25 | MIT |
@@ -4577,7 +4579,7 @@
 | [inferencekit-engines](entries/model-serving/kittenml-inferencekit-engines.md) ⚑ | 0 | 1 | 月次 | 2 | 2026-11-24 | 2026-12-12 | 2026-12-25 | Apache-2.0 |
 | [llama.cpp（topppg fork）](entries/model-serving/topppg-llama.cpp.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-12-01 | 2026-12-22 | 2026-12-25 | MIT |
 
-### MCPサーバー（238）
+### MCPサーバー（239）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4801,6 +4803,7 @@
 | [Oryn Works](entries/mcp-server/orynworks-orynworks.md) ⚑ | 2 | 0 | 停滞 | 0 | 2026-05-31 | 2026-12-22 | 2026-12-25 | unknown |
 | [Tollbooth DPYC](entries/mcp-server/lonniev-tollbooth-dpyc.md) ⚑ | 2 | 0 | 毎日 | 48 | 2026-12-21 | 2026-12-21 | 2026-12-25 | Apache-2.0 |
 | [WebSearchActions](entries/mcp-server/aaire-agents-ai-and-retrieval-websearchactions.md) ⚑ | 2 | 0 | 月次 | 1 | 2026-12-17 | 2026-12-23 | 2026-12-25 | MIT |
+| [pi-mcp-events](entries/mcp-server/pratikgajjar-pi-mcp-events.md) ⚑ | 2 | 0 | 月次 | 3 | 2026-12-25 | 2026-12-25 | 2026-12-25 | MIT |
 | [Blender AI Bridge](entries/mcp-server/welizard-blender-ai-bridge.md) ⚑ | 1 | 1 | 毎日 | 25 | 2026-12-18 | 2026-12-23 | 2026-12-25 | GPL-3.0 |
 | [Monetize MCP](entries/mcp-server/ritterbeckaj-monetize-mcp.md) | 1 | 0 | 停滞 | 0 | 2026-09-28 | 2026-12-22 | 2026-12-25 | MIT |
 | [Open CRM](entries/mcp-server/housewithbricks-open-crm.md) ⚑ | 1 | 1 | 毎日 | 23 | 2026-11-10 | 2026-11-28 | 2026-12-25 | MIT |
@@ -7766,9 +7769,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（2219）
+## 記事（2220）
 
-### 記事（1820）
+### 記事（1821）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
@@ -8037,6 +8040,7 @@
 - **[Building effective agents](articles/2024-12-19-author-building-effective-agents.md)** ⚑
 - **[Building games with Astra](articles/2026-09-04-author-building-games-with-astra.md)** ⚑
 - **[Building the interaction layer for AI: Everything announced at ElevenLabs Summit NYC](articles/2026-11-11-author-building-the-interaction-layer-for-ai-everything-announced-at-elevenlabs-summit.md)** ⚑
+- **[Building vgpu, a WebGPU library designed by and for agents](articles/2026-12-24-author-building-vgpu-a-webgpu-library-designed-by-and-for-agents.md)** ⚑
 - **[B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练](articles/2026-12-18-author-b-npu-indextts-2.5.md)** ⚑
 - **[CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents](articles/2026-11-02-author-care-grounded-recursive-self-improvement-for-production-customer-service-agents.md)** ⚑
 - **[CARGO: Capacity-Aligned Routing via Generated Orders for the k-Delivery Traveling Salesman Problem](articles/2026-12-24-author-cargo-capacity-aligned-routing-via-generated-orders-for-the-k-delivery-traveling.md)**
@@ -11367,6 +11371,7 @@
 - [Building effective agents](articles/2024-12-19-author-building-effective-agents.md) — unverified / 記事は2024年12月公開。Anthropicは、記載されたツール環境の多くが公開後に変化したと明記している。ここに記載された個別手法の現行環境での実用性・再現性は未確認。
 - [Building games with Astra](articles/2026-09-04-author-building-games-with-astra.md) — unverified / 効果や測定値は記事著者による報告で、独立した再現・検証は未確認。掲載されたフレーム間隔の比較はheadless ChromiumとSwiftShaderによる過去の船モデルのテスト環境の値であり、実機GPUの性能を示さない。記事中のゲームや手順の実用性・再現性も未確認。
 - [Building the interaction layer for AI: Everything announced at ElevenLabs Summit NYC](articles/2026-11-11-author-building-the-interaction-layer-for-ai-everything-announced-at-elevenlabs-summit.md) — unverified / unverified。各機能の実用性・再現性は未確認。元投稿のKPNにおける本人確認精度約50%から90%への改善について、対象記事では数値や評価条件を確認できなかった。ファインチューニングやInteraction Engineなどは発表時点で提供予定・プレビューの説明を含み、一般提供条件は不明。
+- [Building vgpu, a WebGPU library designed by and for agents](articles/2026-12-24-author-building-vgpu-a-webgpu-library-designed-by-and-for-agents.md) — unverified / 機能説明、評価結果、LinuxでGPUなしに使えるという記述はいずれも記事著者の説明で、独立した実機検証は未確認。記事内のエージェント評価は記載された試行条件の範囲に限られ、一般的な再現性を示すものではない。
 - [B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练](articles/2026-12-18-author-b-npu-indextts-2.5.md) — unverified / 训练指标为文章转述的团队数据；可用资料未给出完整复现实验条件，不能据此推断其他硬件、任务或语音生成推理性能。训练结果及其实用性未独立验证。
 - [CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents](articles/2026-11-02-author-care-grounded-recursive-self-improvement-for-production-customer-service-agents.md) — unverified / 論文の設計と著者らの報告に基づく内容。独立した実用性・再現性は未確認であり、記載された評価結果を独立実測として扱わない。
 - [CAT4D: Create Anything in 4D with Multi-View Video Diffusion Models](articles/2024-11-27-author-cat4d-create-anything-in-4d-with-multi-view-video-diffusion-models.md) — unverified / 論文記載の実験結果であり、ここでは配布物による再現や実用性を独立確認していない（unverified）。
@@ -13013,6 +13018,7 @@
 - [P&ID to Knowledge Graph](entries/coding-agent/scottduncanai-pid-to-knowledge-graph.md) — unverified / Python 3.13以降ではOCRによる照合と自動ページ方向調整が利用できない。抽出品質は図面の判読性に依存し、制御説明文や原因・結果分析にのみあるロジックは抽出対象外とREADMEに記載されている。
 - [Compose Skill (Compose Kit)](entries/coding-agent/meet-miyani-compose-skill.md) — unverified / README記載のスコアや評価結果は作者が報告したもので、この確認では評価データや独立した再現結果を確認していない。READMEはDeepSeekの追加評価モデル群と他モデル群の比較には注意が必要としている。
 - [lencx-skills](entries/coding-agent/lencx-skills.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
+- [Pi Emphasis](entries/coding-agent/johnlindquist-pi-emphasis.md) — unverified / 投稿の「零成本」は利用料金が発生しない意味とは限らない。READMEでは返信スタイル指示がプロンプトに約1,500トークン追加されると説明されており、モデル利用時の料金への影響は利用するモデルや料金条件による。READMEの動作確認はmacOSのみ。
 - [vox-explainer](entries/coding-agent/ck42bb-vox-explainer-skill.md) — unverified / READMEの費用目安（60秒動画あたり約3〜8ドル）は2026年7月時点のAtlas Cloud価格に基づく記載で、現行価格や実際の生成費用は未確認。配布手順のclone URLはYOURUSERを含むため、README記載のままでは有効な導入先を示していない。
 - [PandaDOS](entries/coding-agent/uniquechao-pandados.md) — unverified / 特定の導入環境での動作や効果は独立検証していない。運用にはBun、Git、tmux、認証済みClaude CodeまたはCodex CLIが必要。
 - [Fin 2x skills — incident-tools / five-whys](entries/coding-agent/intercom-2x-skills.md) — unverified / 投稿者は小規模なプロンプト等とのベンチマークで有用性を確認したと述べているが、READMEには比較条件や結果の詳細がなく、独立検証もしていない。手順の実用性・再現性は未確認。
@@ -14465,6 +14471,7 @@
 - [Oryn Works](entries/mcp-server/orynworks-orynworks.md) — unverified / READMEではメインネット契約の配備済みと公開サービスのローンチ待ちが併記されている。公開サービスの利用可否、決済実績、収益性は未確認。READMEはMITと記載するが、GitHubのライセンス判定はunknown。LICENSE本文は未確認。 GitHub APIでライセンスを確認できていません。
 - [Tollbooth DPYC](entries/mcp-server/lonniev-tollbooth-dpyc.md) — unverified / 課金フロー、暗号化、決済、デプロイを含むREADME記載の機能・手順は独立に検証していない。実用性と再現性は未確認。
 - [WebSearchActions](entries/mcp-server/aaire-agents-ai-and-retrieval-websearchactions.md) — unverified / 確認結果（公式READMEとの相違）: 元投稿は約671万ドメインと記載。READMEは7,941,993ウェブサイトと記載しており、数値と集計単位が異なる。 READMEの登録サイト数は7,941,993件、確認・注釈済みコアは130,484件。元投稿の約671万ドメインとは数値が異なる。
+- [pi-mcp-events](entries/mcp-server/pratikgajjar-pi-mcp-events.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [Blender AI Bridge](entries/mcp-server/welizard-blender-ai-bridge.md) — unverified / READMEによると、execute_bpy_scriptはセキュリティ境界となるサンドボックスではない。信頼するAgentのみ接続するよう案内されている。
 - [Open CRM](entries/mcp-server/housewithbricks-open-crm.md) — unverified / READMEで機能と手順は確認できるが、実機での動作は未検証。MCP利用先のURLなど一部の接続例は提示資料で省略されている。対応言語はREADMEから確認できない。
 - [Sidelane](entries/mcp-server/imblanker-sidelane.md) — unverified / WindowsのMSAA実装とNode 20+・Chrome/Edge 116+という要件は、添付READMEの取得範囲では確認できない。
@@ -14579,6 +14586,7 @@
 - [Confucius4-R2T2](entries/model-serving/netease-youdao-confucius4-r2t2.md) — unverified / READMEは中国語・英語以外の10言語の評価セットにもストリーミング改善が及ぶと述べていますが、この資料には言語名がありません。日本語への対応は確認できません。認識率と遅延はプロジェクト報告値で、独立実測ではありません。報告された発話遅延にはサービングとネットワーク時間が含まれません。 GitHub APIでライセンスを確認できていません。
 - [Kapitsa](entries/model-serving/nace-ai-kapitsa.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Locals](entries/model-serving/generated-computers-locals.md) — unverified / 速度・処理性能に関する数値はREADME記載の作者による測定報告です。READMEに示された機種・メモリ・比較条件の範囲での報告であり、独立実測ではありません。
+- [Hybrid CLS-v2](entries/model-serving/symbolia-assurance-hybrid-cls-v2.md) — unverified / READMEのベンチマーク値と効果は作者による報告で、独立検証は確認できていません。投稿の「誰でもローカルで実行」という主張について、READMEが示す実測環境は48 GB NVIDIA L40Sであり、16 GB端末での実行結果は確認できません。 GitHub APIでライセンスを確認できていません。
 - [Swiftlet](entries/model-serving/leonickson1-swiftlet.md) — unverified / README記載の性能・メモリ値は作者の測定報告であり、独立した実機検証や第三者による再現性は未確認。
 - [Avalon](entries/model-serving/freriadoc-avalon.md) — unverified / READMEの性能値は作者による測定報告で、独立検証は確認できていません。提示されたREADME部分には導入・起動手順と対応OSの記載がありません。
 - [jev-router](entries/model-serving/gargpratyush-jev-router.md) — unverified / README にベンチマークが無く、ルーティング精度やコスト削減額は作者の設計主張と自己計測コメントのみで第三者検証が無い。2026-09-19 以降コミットが無く open issue は 54 件。Claude Code / Codex の非公開リクエスト形式に依存するため上流仕様の変更で壊れうる（README も JEV_DUMP での診断を案内）。プロンプト本文はルーティング判定のため TypeSafe に送信される。

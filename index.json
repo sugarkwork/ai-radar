@@ -1,5 +1,5 @@
 {
-  "count": 8921,
+  "count": 8925,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -45340,6 +45340,24 @@
       "path": "articles/2026-11-11-author-building-the-interaction-layer-for-ai-everything-announced-at-elevenlabs-summit.md"
     },
     {
+      "name": "Building vgpu, a WebGPU library designed by and for agents",
+      "genre": "article",
+      "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明、評価結果、LinuxでGPUなしに使えるという記述はいずれも記事著者の説明で、独立した実機検証は未確認。記事内のエージェント評価は記載された試行条件の範囲に限られ、一般的な再現性を示すものではない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/paseriINU/status/2136303330636788020"
+      ],
+      "fetched_at": "2026-12-25T16:29:47.111529+00:00",
+      "path": "articles/2026-12-24-author-building-vgpu-a-webgpu-library-designed-by-and-for-agents.md"
+    },
+    {
       "name": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
       "genre": "article",
       "url": "https://www.ithome.com/1/044/341.htm",
@@ -88627,6 +88645,37 @@
       "fetched_at": "2026-11-29T02:43:14.262264+00:00",
       "path": "entries/coding-agent/lencx-skills.md",
       "summary": "READMEによると、keelは新規・既存システムのアーキテクチャ設計、レビュー、ガバナンスを扱い、権限、所有者、契約、依存関係や状態の境界、復旧、構造変更、ドリフト、ガード、移行、削除を対象とする。coding-protocolは、リポジトリ作業をリスクに応じて進めるための手順と、コード根拠に基づくガードレールを扱う"
+    },
+    {
+      "name": "Pi Emphasis",
+      "genre": "coding-agent",
+      "url": "https://github.com/johnlindquist/pi-emphasis",
+      "repo": "johnlindquist/pi-emphasis",
+      "license": "MIT",
+      "stars": 297,
+      "language": "TypeScript",
+      "created": "2026-11-15",
+      "updated": "2026-11-16",
+      "forks": 19,
+      "open_issues": 10,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 309,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「零成本」は利用料金が発生しない意味とは限らない。READMEでは返信スタイル指示がプロンプトに約1,500トークン追加されると説明されており、モデル利用時の料金への影響は利用するモデルや料金条件による。READMEの動作確認はmacOSのみ。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123672739886100489"
+      ],
+      "fetched_at": "2026-12-25T16:34:00.567451+00:00",
+      "path": "entries/coding-agent/johnlindquist-pi-emphasis.md",
+      "summary": "Piのターミナル表示で、[[Done]]、[[Failed]]、[[Needs you]]などのラベルを色付きのアイコン付きピルとして描画し、見出しや行頭ラベル、太字、矢印、ツリー線にも装飾を加える。保存メッセージ、コピーしたテキスト、HTMLエクスポートは元のMarkdownのまま。Piのターミナル実行では、返信スタ"
     },
     {
       "name": "vox-explainer",
@@ -136828,6 +136877,37 @@
       "summary": "select_sites(query, k, genre, language) で情報要求に合うコアサイトを順位付けする。search_site(site_id_or_url, query) はサイトの検索URLテンプレートを使い、検索結果ページのテキストとリンクを返す。READMEによると取得テキストは信頼できない外"
     },
     {
+      "name": "pi-mcp-events",
+      "genre": "mcp-server",
+      "url": "https://github.com/pratikgajjar/pi-mcp-events",
+      "repo": "pratikgajjar/pi-mcp-events",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 516,
+      "language": "TypeScript",
+      "created": "2026-11-17",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 3,
+      "commits_90d": 14,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123672739886100489"
+      ],
+      "fetched_at": "2026-12-25T16:34:55.443307+00:00",
+      "path": "entries/mcp-server/pratikgajjar-pi-mcp-events.md",
+      "summary": "MCPサーバーが送るイベントを受けてPiセッションを起動する拡張。READMEによると、イベントデータはモデルに未信頼入力として渡され、ユーザー指示として扱わないよう明示される。イベント配信はexactly-onceではなく、クラッシュ時に重複再生される場合がある。"
+    },
+    {
       "name": "Blender AI Bridge",
       "genre": "mcp-server",
       "url": "https://github.com/WeLizard/Blender-AI-Bridge",
@@ -140834,6 +140914,37 @@
       "last_release_at": "",
       "path": "entries/model-serving/generated-computers-locals.md",
       "summary": "AIモデルをMac上で動かし、複数エージェントからの要求、会話の継続、ツール呼び出しやスキーマに沿ったJSON応答を扱うローカルサーバーです。READMEではOpenCode、Cline、Aider、OpenHands、Claude Codeなどとの連携を説明しています。速度の数値はREADMEに記載された作者の測定報"
+    },
+    {
+      "name": "Hybrid CLS-v2",
+      "genre": "model-serving",
+      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+      "repo": "Symbolia-Assurance/hybrid-cls-v2",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのベンチマーク値と効果は作者による報告で、独立検証は確認できていません。投稿の「誰でもローカルで実行」という主張について、READMEが示す実測環境は48 GB NVIDIA L40Sであり、16 GB端末での実行結果は確認できません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 730,
+      "forks": 67,
+      "open_issues": 2,
+      "size_kb": 11954,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "archived": false,
+      "commits_30d": 10,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/BJeremijenko/status/2136287489811992845"
+      ],
+      "fetched_at": "2026-12-25T16:21:18.143269+00:00",
+      "path": "entries/model-serving/symbolia-assurance-hybrid-cls-v2.md",
+      "summary": "READMEは、長文脈LLMのKV-cacheを固定サイズのserving stateに置き換えるPyTorch実装と、任意のpure-std Rust実装を説明しています。intrinsicモードは確率分布に基づくneural salience選択、hybridモードは任意の決定的extractorも利用する構成です"
     },
     {
       "name": "Swiftlet",
