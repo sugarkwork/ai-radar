@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 9089 件 — リポジトリ 5971, リンク集 226, 記事 2261, モデル 612, プロンプト 19 / ⚑ 要確認 7704 件
+収録 9095 件 — リポジトリ 5975, リンク集 227, 記事 2262, モデル 612, プロンプト 19 / ⚑ 要確認 7708 件
 
-## リポジトリ（5971）
+## リポジトリ（5975）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1878）
+### その他（1879）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1849,6 +1849,7 @@
 | [CoreHostCP](entries/other/dt2bapps-corehostcp.md) ⚑ | 1 | 0 | 月次 | 1 | 2026-12-07 | 2026-12-23 | 2026-12-25 | unknown |
 | [CriticNPU](entries/other/bruno686-criticnpu.md) ⚑ | 1 | 0 | 月次 | 0 | 2026-11-19 | 2026-12-25 | 2026-12-25 | unknown |
 | [Directed Workbench](entries/other/directed-games-workbench.md) ⚑ | 1 | 1 | 毎日 | 100+ | 2026-12-20 | 2026-12-21 | 2026-12-25 | GPL-3.0 |
+| [Hy4.1-flash Engram tables: BF16 to FP8 変換スクリプト](entries/other/imraf-hy4.1-engrams-quantization.md) ⚑ | 1 | 0 | 月次 | 3 | 2026-12-24 | 2026-12-25 | 2026-12-25 | MIT |
 | [Patalight](entries/other/slyre-patalight.md) ⚑ | 1 | 0 | 週次 | 15 | 2026-12-13 | 2026-12-24 | 2026-12-25 | unknown |
 | [Pay Small Check](entries/other/ahmardchain-pay-small-check.md) ⚑ | 1 | 0 | 毎日 | 32 | 2026-11-07 | 2026-11-23 | 2026-12-25 | MIT |
 | [Pixel Art Cast Shadow Lab](entries/other/kumi0708-pixel-art-cast-shadow-lab.md) | 1 | 0 | 月次 | 2 | 2026-12-14 | 2026-12-23 | 2026-12-25 | MIT |
@@ -1891,7 +1892,7 @@
 | [no-claude-middleware](entries/other/learnmore-smart-no-claude-middleware.md) ⚑ | 0 | 0 | 月次 | 1 | 2026-12-20 | 2026-12-22 | 2026-12-25 | unknown |
 | [notion-lite](entries/other/mayobimu-notion-lite.md) | 0 | 1 | 月次 | 2 | 2026-12-25 | 2026-12-25 | 2026-12-25 | MIT |
 
-### コーディングエージェント（852）
+### コーディングエージェント（853）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -2238,6 +2239,7 @@
 | [sleepytoken](entries/coding-agent/erkamyaman-sleepytoken.md) ⚑ | 1,341 | 128 | 毎日 | 100+ | 2026-12-14 | 2026-12-14 | 2026-12-25 | MIT |
 | [Codex GitHub Action](entries/coding-agent/openai-codex-action.md) | 1,340 | 198 | 週次 | 9 | 2026-12-18 | 2026-12-21 | 2026-12-25 | Apache-2.0 |
 | [EvoSkill](entries/coding-agent/sentient-agi-evoskill.md) ⚑ | 1,314 | 136 | 停滞 | 0 | 2026-10-26 | 2026-11-23 | 2026-12-25 | Apache-2.0 |
+| [cf](entries/coding-agent/cloudflare-cf.md) ⚑ | 1,307 | 106 | 毎日 | 100+ | 2026-12-25 | 2026-12-25 | 2026-12-25 | Apache-2.0 |
 | [SeeCode](entries/coding-agent/aryanutkarsh-seecode.md) ⚑ | 1,299 | 106 | 週次 | 5 | 2026-11-24 | 2026-12-24 | 2026-12-25 | MIT |
 | [WebGPU Three.js TSL Skill](entries/coding-agent/dgreenheck-webgpu-claude-skill.md) ⚑ | 1,293 | 124 | 停滞 | 0 | 2026-04-10 | 2026-11-22 | 2026-12-25 | unknown |
 | [Claude Remotion Skill](entries/coding-agent/haidrrrry-claude-remotion-skill.md) ⚑ | 1,288 | 176 | 停滞 | 0 | 2026-08-12 | 2026-11-23 | 2026-12-25 | MIT |
@@ -4374,7 +4376,7 @@
 | [pi-video — NoTensorStrata fork](entries/video-gen/fgroo-pi-video.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-19 | 2026-12-21 | 2026-12-25 | MIT |
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-25 | unknown |
 
-### モデル推論・配信（302）
+### モデル推論・配信（303）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4466,6 +4468,7 @@
 | [wllama](entries/model-serving/ngxson-wllama.md) | 1,416 | 142 | 毎日 | 59 | 2026-11-23 | 2026-11-26 | 2026-12-25 | MIT |
 | [llama-modchip](entries/model-serving/synchopate-llama-modchip.md) ⚑ | 1,404 | 138 | 毎日 | 100+ | 2026-11-22 | 2026-11-23 | 2026-12-25 | Apache-2.0 |
 | [fanzha-ai-proxy](entries/model-serving/lfzk550-fanzha-ai-proxy.md) ⚑ | 1,281 | 497 | 停滞 | 0 | 2026-09-07 | 2026-12-22 | 2026-12-25 | unknown |
+| [RustingStrata](entries/model-serving/rustingstudio-rustingstrata.md) ⚑ | 1,273 | 189 | 毎日 | 100+ | 2026-12-25 | 2026-12-25 | 2026-12-25 | unknown |
 | [NVIDIA Kubernetes Engine (NVKE)](entries/model-serving/dsx-ai-factory-nvke.md) ⚑ | 1,252 | 176 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-25 | Apache-2.0 |
 | [smolmaxxing](entries/model-serving/hyperionaidev-smolmaxxing.md) ⚑ | 1,236 | 90 | 毎日 | 100+ | 2026-12-06 | 2026-12-10 | 2026-12-25 | MIT |
 | [InferSSD](entries/model-serving/wici-ai-inferssd.md) ⚑ | 1,228 | 136 | 毎日 | 100+ | 2026-12-09 | 2026-12-09 | 2026-12-25 | Apache-2.0 |
@@ -4681,7 +4684,7 @@
 | [inferencekit-engines](entries/model-serving/kittenml-inferencekit-engines.md) ⚑ | 0 | 1 | 月次 | 2 | 2026-11-24 | 2026-12-12 | 2026-12-25 | Apache-2.0 |
 | [llama.cpp（topppg fork）](entries/model-serving/topppg-llama.cpp.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-12-01 | 2026-12-22 | 2026-12-25 | MIT |
 
-### MCPサーバー（239）
+### MCPサーバー（240）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -4768,6 +4771,7 @@
 | [mcpfs](entries/mcp-server/openai-mcpfs.md) ⚑ | 1,770 | 88 | 月次 | 1 | 2026-12-01 | 2026-12-06 | 2026-12-25 | Apache-2.0 |
 | [Zword](entries/mcp-server/sai2fast-zword.md) ⚑ | 1,737 | 208 | 週次 | 6 | 2026-12-09 | 2026-12-09 | 2026-12-25 | Apache-2.0 |
 | [MCP PHP SDK](entries/mcp-server/modelcontextprotocol-php-sdk.md) ⚑ | 1,693 | 215 | 毎日 | 85 | 2026-11-27 | 2026-12-03 | 2026-12-25 | unknown |
+| [Rustyard](entries/mcp-server/rustyardorg-rustyard.md) ⚑ | 1,648 | 151 | 毎日 | 100+ | 2026-12-25 | 2026-12-25 | 2026-12-25 | MIT |
 | [RustXNG](entries/mcp-server/rustxng-rustxng.md) ⚑ | 1,622 | 127 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-25 | AGPL-3.0 |
 | [ROS MCP Server](entries/mcp-server/robotmcp-ros-mcp-server.md) ⚑ | 1,594 | 230 | 停滞 | 0 | 2026-12-20 | 2026-12-20 | 2026-12-25 | Apache-2.0 |
 | [Baku](entries/mcp-server/anomalyco-baku.md) ⚑ | 1,483 | 79 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-25 | unknown |
@@ -6136,9 +6140,9 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（226）
+## リンク集（227）
 
-### リンク（サービス・ツール）（75）
+### リンク（サービス・ツール）（76）
 
 - **[Agent Use Cases](links/link-service/agentusecases.ai-agent-use-cases.md)** ⚑  free
   - AIエージェントの実用例を探し、エージェントや用途のカテゴリから参照するためのディレクトリ。
@@ -6168,6 +6172,8 @@
   - 業務上対応が必要な項目の通知と、依頼作業のバックグラウンド処理。
 - **[Claude SMB Workshop with Lotos AI Labs Inc - Virtual](links/link-service/luma.com-claude-smb-workshop-with-lotos-ai-labs-inc-virtual.md)** ⚑  free
   - 小規模事業者がClaudeを業務に活用する方法を学ぶ、オンラインの実践ワークショップ。
+- **[Cloudflare Changelog](links/link-service/developers.cloudflare.com-cloudflare-changelog.md)**
+  - Cloudflare製品の更新情報と変更履歴を確認する公式ページ。
 - **[Code Beautify](links/link-service/codebeautify.org-code-beautify.md)**
   - ブラウザー上でコードやデータを整形、検証、変換する開発者向けツール集。
 - **[Codex for Open Source](links/link-service/openai.com-codex-for-open-source.md)** ⚑  free
@@ -7909,9 +7915,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（2261）
+## 記事（2262）
 
-### 記事（1851）
+### 記事（1852）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
@@ -8246,6 +8252,7 @@
 - **[ChatGPT retires GPT-5.6 Sol today: What to save before it goes](articles/2026-12-23-steffen-zahn-chatgpt-retires-gpt-5.6-sol-today-what-to-save-before-it-goes.md)** ⚑  Steffen Zahn
 - **[ChatGPT’s new Wallet lets AI agents shop and check out for you](articles/2026-11-13-author-chatgpt-s-new-wallet-lets-ai-agents-shop-and-check-out-for-you.md)** ⚑
 - **[ChatGPTが国会議員の「実績」を確かめる時代へ｜国政報告の話は、国会の記録と照らされる](articles/2026-11-15-author-chatgpt.md)** ⚑
+- **[ChatGPTのデスクトップ操作アプリ「Skydive」にWindows版が追加](articles/2026-12-21-author-chatgpt-skydive-windows.md)**
 - **[Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data](articles/2026-12-17-author-chemically-grounded-agentic-molecular-structure-elucidation-from-experimental-nm.md)** ⚑
 - **[China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix](articles/2026-12-17-author-china-s-ai-giants-push-to-shrink-memory-chip-deals-with-samsung-sk-hynix.md)** ⚑
 - **[Classical Energies Learn to Reason 1,000× Faster than Looped Models](articles/2026-11-12-author-classical-energies-learn-to-reason-1-000-faster-than-looped-models.md)**
@@ -13101,6 +13108,7 @@
 - [Unslop Godot](entries/coding-agent/deadinternetstudios-unslop-godot.md) — unverified / READMEにある検出例や効果は配布者の説明。独立した実用性・再現性の確認はしていない。
 - [sleepytoken](entries/coding-agent/erkamyaman-sleepytoken.md) — unverified / READMEに記載された機能・手順の実用性と再現性は未確認。
 - [EvoSkill](entries/coding-agent/sentient-agi-evoskill.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [cf](entries/coding-agent/cloudflare-cf.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [SeeCode](entries/coding-agent/aryanutkarsh-seecode.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
 - [WebGPU Three.js TSL Skill](entries/coding-agent/dgreenheck-webgpu-claude-skill.md) — low-quality, unverified / READMEには推奨Three.js r171+と記載される一方、「Last updated」はr183+への更新を示し、バージョン情報が一致していない。 README記載の互換性・ブラウザー条件は配布者の説明であり、独立確認していない。ライセンスはGitHub APIでunknownと計測されている一方、READMEはMIT Licenseと記載しており、登録上のライセンス状態に不一致がある。 GitHub APIでライセンスを確認できていません。
 - [Claude Remotion Skill](entries/coding-agent/haidrrrry-claude-remotion-skill.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
@@ -14611,6 +14619,7 @@
 - [mcpfs](entries/mcp-server/openai-mcpfs.md) — unverified / READMEはmcpfsを開発者向けデモとし、本番利用向けではないと明記している。また、信頼できるMCPサーバーのみを使うよう注意している。
 - [Zword](entries/mcp-server/sai2fast-zword.md) — unverified / 速度・品質・正確性に関する数値はREADMEに記載されたプロジェクト側の報告です。独立した再測定や再現性は確認していません。
 - [MCP PHP SDK](entries/mcp-server/modelcontextprotocol-php-sdk.md) — unverified / READMEには必要なPHPバージョンの記載がなく、ライセンスは新規貢献分がApache-2.0、既存コードがMITとされている。 GitHub APIでライセンスを確認できていません。
+- [Rustyard](entries/mcp-server/rustyardorg-rustyard.md) — unverified / 投稿はMCPサーバーでエージェントがツールを検索・インストールできると述べていますが、提供されたREADME本文ではMCPの具体的な操作範囲を確認できません。
 - [RustXNG](entries/mcp-server/rustxng-rustxng.md) — unverified / 投稿にあるSearXNGとの起動時間・メモリ・サイズ・検索時間の比較、検索結果の92%削減、オフライン索引の中央値42.7 msは、添付READMEでは確認できない。READMEは標準プロファイルに35件のAPI・RSS・JSON検索元を記載しているが、各検索元の利用条件は別途確認が必要。
 - [ROS MCP Server](entries/mcp-server/robotmcp-ros-mcp-server.md) — unverified / READMEの機能・利用例はプロジェクト側の説明であり、独立した実機検証ではありません。個別環境での動作、再現性、詳細な導入手順は未確認です。
 - [Baku](entries/mcp-server/anomalyco-baku.md) — unverified / GitHub API上のライセンス表示はunknownです。商用利用条件を含むLICENSE原文は今回の入力資料では確認できません。投稿にある機能説明は投稿者の記述とREADMEの説明を区別してください。 GitHub APIでライセンスを確認できていません。
@@ -14835,6 +14844,7 @@
 - [Ollaya](entries/model-serving/ollaya-dev-ollaya.md) — unverified / 速度・精度は開発元の公開測定で、今回の調査では再実行していない。個別ワークロードでの精度、遅延、費用削減、各モデルの利用条件は未確認。GitHubの最新版リンクはv0.18.0を返したが、mainのREADMEには0.19.0の測定への言及があり、最新リリースのタグと公開日時は確定していない。
 - [llama-modchip](entries/model-serving/synchopate-llama-modchip.md) — unverified / README記載の各種ベンチマーク値、モデル適合性、対応バックエンドの動作は独立に検証していない。
 - [fanzha-ai-proxy](entries/model-serving/lfzk550-fanzha-ai-proxy.md) — malicious, unverified / READMEはADB経由のアプリ私有データベース読み出し、WebViewのNetworkタブや通信傍受によるAuthorizationトークン取得を案内している。認証情報の不正取得・利用につながり得る。 確認結果（公式READMEとの相違）: 対象リポジトリは lfzk550/fanzha-ai-proxy と特定済みだが、READMEのclone手順は Mai-xiyu/fanzha-ai-proxy を指定している。両リポジトリが同一内容・同一版かは確認できない。 READMEのclone手順は別のリポジトリ Mai-xiyu/fanzha-ai-proxy を指定しており、対象リポジトリ lfzk550/fanzha-ai-proxy との関係や手順の対象版は確認できない。README記載のトークン取得方法はアプリの認証情報を抽出・複製する手順を含む。許可された自分の環境でのみ扱うこと。 GitHub APIでライセンスを確認できていません。
+- [RustingStrata](entries/model-serving/rustingstudio-rustingstrata.md) — unverified / README掲載の速度比較はリポジトリ作者による報告で、独立した実測ではありません。ライセンスはGitHub API上でunknownです。 GitHub APIでライセンスを確認できていません。
 - [NVIDIA Kubernetes Engine (NVKE)](entries/model-serving/dsx-ai-factory-nvke.md) — unverified / Preview版で、本番ワークロードには推奨されていません。PreviewではAPI認証が初期状態で無効、インストール後のAPIは平文HTTPです。利用前に認証と保護されたアクセスを設定してください。管理クラスターのアップグレード・スケール・置換、および管理プレーンのアップグレード・バックアップ／復元手順はありません。
 - [smolmaxxing](entries/model-serving/hyperionaidev-smolmaxxing.md) — unverified / 掲載ベンチマークの一部は投稿者やコントリビューターの報告で、各端末での再現条件や独立検証は未確認。READMEの提示範囲ではTVボックスガイドの具体的なコマンド、必要なモデルファイルの入手先・サイズ、iPad手順の詳細は確認できない。
 - [InferSSD](entries/model-serving/wici-ai-inferssd.md) — unverified / 投稿者は特定のMacBook ProとDGX Sparkでの速度を報告しているが、添付READMEで該当する測定条件・結果を確認できていないため未確認。モデルの実用性・再現性も未確認。README記載の対応状況は、macOSがMetal、Windows 10/11がCUDA（Vulkan・ROCmは開発中）、LinuxがCUDA（ROCm・Vulkanは開発中）。
@@ -16890,6 +16900,7 @@
 - [CoreHostCP](entries/other/dt2bapps-corehostcp.md) — unverified / 更新前スナップショット、ヘルスチェック、ワンクリックでの復元などは公式READMEの説明に基づくもので、独立した実用性・再現性の確認はありません。投稿者はプロジェクトを初期のコミュニティ共同開発段階と述べていますが、READMEだけでは安定性を確認できません。 GitHub APIでライセンスを確認できていません。
 - [CriticNPU](entries/other/bruno686-criticnpu.md) — unverified / ライセンスと対応OSは添付READMEでは確認できない。性能値は作者報告であり、独立検証は未実施。 GitHub APIでライセンスを確認できていません。
 - [Directed Workbench](entries/other/directed-games-workbench.md) — unverified / 一次資料で未確認: 技術背景。
+- [Hy4.1-flash Engram tables: BF16 to FP8 変換スクリプト](entries/other/imraf-hy4.1-engrams-quantization.md) — unverified / vLLMで正しく回答するとの記述はREADME作者の報告であり、独立検証ではない。元のBF16テーブルとの出力品質比較は未計測。
 - [Patalight](entries/other/slyre-patalight.md) — unverified / READMEにリポジトリのライセンス記載がなく、API上もライセンスはunknownです。コードや素材の利用条件は確認できていません。READMEの測定例は作者の報告で、実際のモデル出力に対する閾値の有効性は未確認です。 GitHub APIでライセンスを確認できていません。
 - [Pay Small Check](entries/other/ahmardchain-pay-small-check.md) — unverified / 判定の正確さや詐欺被害を防ぐ効果は確認できない。README記載の購入者価格は1チェックあたり$0.08。
 - [Pixel-Art Potion Liquid Slosh Lab](entries/other/kumi0708-pixel-art-liquid-slosh-lab.md) — unverified / 一次資料で未確認: 技術背景・有効性。

@@ -1,5 +1,5 @@
 {
-  "count": 9089,
+  "count": 9095,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -47316,6 +47316,22 @@
       "path": "articles/2026-11-15-author-chatgpt.md"
     },
     {
+      "name": "ChatGPTのデスクトップ操作アプリ「Skydive」にWindows版が追加",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/pcuser/spv/2612/21/news074.html",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136371228302770530"
+      ],
+      "fetched_at": "2026-12-25T20:19:32.019161+00:00",
+      "path": "articles/2026-12-21-author-chatgpt-skydive-windows.md"
+    },
+    {
       "name": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.28288v2",
@@ -84926,6 +84942,37 @@
       "last_release_at": "2026-10-26",
       "path": "entries/coding-agent/sentient-agi-evoskill.md",
       "summary": "ベンチマーク上で複数のスキルやプロンプトの変更案を評価し、新しいエージェントプログラムを作成する。READMEではClaude Code、OpenCode、OpenHands、Goose、Codex CLI、Harborへの対応を挙げている。README: https://github.com/sentient-agi"
+    },
+    {
+      "name": "cf",
+      "genre": "coding-agent",
+      "url": "https://github.com/cloudflare/cf",
+      "repo": "cloudflare/cf",
+      "license": "Apache-2.0",
+      "stars": 1307,
+      "language": "TypeScript",
+      "created": "2026-09-21",
+      "updated": "2026-12-25",
+      "forks": 106,
+      "open_issues": 80,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 209289,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mingzi206/status/2123721328935235787"
+      ],
+      "fetched_at": "2026-12-25T20:31:52.696860+00:00",
+      "path": "entries/coding-agent/cloudflare-cf.md",
+      "summary": "Cloudflare APIを操作するCLI。READMEでは、エージェントが必要なコマンドを検索・選択できること、JSONが既定のインターフェースで人間向け整形とエージェント向け圧縮出力を備えること、Workersから始まるTypeScript設定形式 cloudflare.config.ts、既定のVite開発環境"
     },
     {
       "name": "SeeCode",
@@ -130992,6 +131039,25 @@
       "summary": "小規模事業者がClaudeを業務に活用する方法を学ぶ、オンラインの実践ワークショップ。"
     },
     {
+      "name": "Cloudflare Changelog",
+      "genre": "link-service",
+      "url": "https://developers.cloudflare.com/changelog/",
+      "pricing": "unknown",
+      "pricing_detail": "変更履歴ページの閲覧に関する料金情報は確認できず。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mingzi206/status/2123721328935235787"
+      ],
+      "fetched_at": "2026-12-25T20:32:42Z",
+      "path": "links/link-service/developers.cloudflare.com-cloudflare-changelog.md",
+      "summary": "Cloudflare製品の更新情報と変更履歴を確認する公式ページ。"
+    },
+    {
       "name": "Code Beautify",
       "genre": "link-service",
       "url": "https://codebeautify.org/",
@@ -134887,6 +134953,37 @@
       "fetched_at": "2026-12-03T07:16:19.128766+00:00",
       "path": "entries/mcp-server/modelcontextprotocol-php-sdk.md",
       "summary": "MCPサーバーとクライアントをPHPで実装するための、フレームワーク非依存SDK。サーバー機能としてツール、リソース、プロンプト、STDIO・HTTPトランスポート、セッション、認可などを提供するとREADMEに記載されている。クライアントからサーバーへ接続し、ツール一覧取得やツール呼び出しを行う例も掲載されている。"
+    },
+    {
+      "name": "Rustyard",
+      "genre": "mcp-server",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "repo": "rustyardorg/rustyard",
+      "license": "MIT",
+      "stars": 1648,
+      "language": "Rust",
+      "created": "2026-12-14",
+      "updated": "2026-12-25",
+      "forks": 151,
+      "open_issues": 49,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 15146,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はMCPサーバーでエージェントがツールを検索・インストールできると述べていますが、提供されたREADME本文ではMCPの具体的な操作範囲を確認できません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2136473146920489329"
+      ],
+      "fetched_at": "2026-12-25T20:32:49.781024+00:00",
+      "path": "entries/mcp-server/rustyardorg-rustyard.md",
+      "summary": "Rust製アプリを検索し、インストール・更新するアプリストア兼パッケージマネージャー。READMEによると、Windows・macOS・Linuxに対応し、ダウンロード時に公開チェックサムを照合する。ローカル・リモートのMCPサーバー、REST API、JSON形式のレジストリも案内されている。"
     },
     {
       "name": "RustXNG",
@@ -142830,6 +142927,37 @@
       "fetched_at": "2026-12-22T10:59:26.582728+00:00",
       "path": "entries/model-serving/lfzk550-fanzha-ai-proxy.md",
       "summary": "READMEは、国家反诈AIをOpenAI互換の /v1/chat/completions と /v1/models を提供するプロキシとして説明し、SSEストリーミング、非ストリーミング応答、Authorizationヘッダーまたは環境変数による認証設定、Access TokenとRefresh Tokenの更新機能"
+    },
+    {
+      "name": "RustingStrata",
+      "genre": "model-serving",
+      "url": "https://github.com/RustingStudio/RustingStrata",
+      "repo": "RustingStudio/RustingStrata",
+      "license": "unknown",
+      "stars": 1273,
+      "language": "Rust",
+      "created": "2026-10-10",
+      "updated": "2026-12-25",
+      "forks": 189,
+      "open_issues": 135,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 53903,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README掲載の速度比較はリポジトリ作者による報告で、独立した実測ではありません。ライセンスはGitHub API上でunknownです。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136418186194997710"
+      ],
+      "fetched_at": "2026-12-25T20:33:02.408230+00:00",
+      "path": "entries/model-serving/rustingstudio-rustingstrata.md",
+      "summary": "READMEによると、GGUFモデル向けの推論エンジンで、MoEモデルのうちVRAMに収まらないエキスパートをCPUで実行しながらGPU処理を行います。CUDAとVulkanに対応し、チャットページとOpenAI互換サーバーを備えます。対応モデル名はREADME記載の一覧を参照してください。"
     },
     {
       "name": "NVIDIA Kubernetes Engine (NVKE)",
@@ -211604,6 +211732,37 @@
       "fetched_at": "2026-12-21T17:53:17.967053+00:00",
       "path": "entries/other/directed-games-workbench.md",
       "summary": "ゲームマップの平面配置を編集し、3D表示で高さなどを確認できます。マップは layout.json（任意で plants.json も使用）で管理され、重なりやドアの塞がりを警告するfit checkがあります。Applyボタンはプロジェクト固有のビルド手順を実行できます。"
+    },
+    {
+      "name": "Hy4.1-flash Engram tables: BF16 to FP8 変換スクリプト",
+      "genre": "other",
+      "url": "https://github.com/imraf/Hy4.1-Engrams-Quantization",
+      "repo": "imraf/Hy4.1-Engrams-Quantization",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 6,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "vLLMで正しく回答するとの記述はREADME作者の報告であり、独立検証ではない。元のBF16テーブルとの出力品質比較は未計測。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136403588406493522"
+      ],
+      "fetched_at": "2026-12-25T20:33:50.844099+00:00",
+      "path": "entries/other/imraf-hy4.1-engrams-quantization.md",
+      "summary": "Hy4.1-flash-INT4の4つのEngram埋め込みテーブルをBF16からFP8（float8_e4m3fn）に変換する。READMEでは、テーブル容量が118 GiBから60 GiBになるとしている。"
     },
     {
       "name": "Patalight",
