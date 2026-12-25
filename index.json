@@ -1,5 +1,5 @@
 {
-  "count": 8833,
+  "count": 8842,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -58518,6 +58518,24 @@
       "path": "articles/2026-12-21-author-nuke-gizmo-volumetrics.md"
     },
     {
+      "name": "Nuke用ノードSmartGradeの機能と使い方",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/nukepedia-smartgrade",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載されたSmartGradeの機能・対応条件・利用条件は、記事内で配布元の説明として紹介されている内容。配布物を取得しての動作確認や独立検証は未実施で、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136354771783327826"
+      ],
+      "fetched_at": "2026-12-25T11:51:27.144205+00:00",
+      "path": "articles/2026-12-21-author-nuke-smartgrade.md"
+    },
+    {
       "name": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
       "genre": "article",
       "url": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/",
@@ -95635,6 +95653,37 @@
       "summary": "公式READMEによると、securepubはコミット済み履歴を隔離環境からエクスポートし、ホストのSSH認証で公開するための承認ゲートです。承認画面にはコミット数、ブランチ、リポジトリ、変更ファイル名が表示され、Vでdiffを確認し、Yまたはyesで承認します。"
     },
     {
+      "name": "3D Icons",
+      "genre": "coding-agent",
+      "url": "https://github.com/Jaksenc/3d-icons",
+      "repo": "Jaksenc/3d-icons",
+      "license": "MIT",
+      "stars": 6,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 9496,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/CY160909/status/2133322778707476792"
+      ],
+      "fetched_at": "2026-12-25T12:01:39.943218+00:00",
+      "path": "entries/coding-agent/jaksenc-3d-icons.md",
+      "summary": "編集可能な.mjsのThree.jsシーンからミニチュア3Dアイコンを作成し、共有のicons.jsonでカメラ、照明、配色、出力サイズを設定する。ローカルレンダラーで透過画像を書き出し、ライト・色付き・ダーク背景やテキストの横に並べたギャラリーで表示を確認できる。READMEではPNG、WebP、AVIFの出力例を案"
+    },
+    {
       "name": "Hermes House Rules",
       "genre": "coding-agent",
       "url": "https://github.com/AIverflow/hermes-house-rules",
@@ -123448,6 +123497,25 @@
       "summary": "Remotion（React コンポーネントを MP4 に書き出す動画フレームワーク）の公式 Agent Skills。Claude Code / Codex / Kimi Code / Cursor などに読み込ませ、動画コードを自己流で書かせず、フレームワークの作法どおりに生成させるために使う。"
     },
     {
+      "name": "RigPicker – Visual Rig Control",
+      "genre": "link-asset",
+      "url": "https://superhivemarket.com/products/rigpicker",
+      "pricing": "paid",
+      "pricing_detail": "Superhiveの商品ページ掲載価格 $5。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136351718896242701"
+      ],
+      "fetched_at": "2026-12-25T11:51:01.865506+00:00",
+      "path": "links/link-asset/superhivemarket.com-rigpicker-visual-rig-control.md",
+      "summary": "Blender上でリグやシーン内オブジェクトを視覚的なボタンから操作するアドオン。"
+    },
+    {
       "name": "Scenario Blender Animation（scenario-labs）",
       "genre": "link-asset",
       "url": "https://www.typingmind.com/skills/scenario-labs-scenario-blender-animation",
@@ -125185,6 +125253,27 @@
       "fetched_at": "2026-12-24T00:00:00+09:00",
       "path": "links/link-inspiration/60fps.design-60fps.md",
       "summary": "iOSアプリのUIアニメーションやインタラクションを、デザイン制作時の参考として探す。"
+    },
+    {
+      "name": "AGIBOT X2 Ultra（新バージョン）",
+      "genre": "link-inspiration",
+      "url": "https://www.agibot.com/products/X2",
+      "pricing": "paid",
+      "pricing_detail": "公式ストアでは価格は問い合わせ制（Price on request）。金額は掲載されていない。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "価格は公式ストアで「Price on request」とされ、金額や構成別の条件は不明。",
+      "type": "link",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/masahirochaen/status/2136385621883224415"
+      ],
+      "fetched_at": "2026-12-25T00:00:00Z",
+      "path": "links/link-inspiration/agibot.com-agibot-x2-ultra.md",
+      "summary": "AGIBOT X2 Ultra（新バージョン）の製品情報と動作デモを確認する公式ページ。"
     },
     {
       "name": "Agent Skills",
@@ -185691,6 +185780,37 @@
       "summary": "ブラウザー上のエディターでJavaScriptを使ったタイルベースのゲームを作り、コミュニティギャラリーで共有できます。Sprigはそのゲームを実行するカスタム携帯ゲーム機で、READMEによると、同じJavaScriptゲームをデスクトップとマイクロコントローラーで実行できるよう独自システムを構築しています。ハードウ"
     },
     {
+      "name": "Nebula engine",
+      "genre": "other",
+      "url": "https://github.com/gscept/nebula",
+      "repo": "gscept/nebula",
+      "license": "unknown",
+      "stars": 1119,
+      "language": "C++",
+      "created": "2019-01-09",
+      "updated": "2026-12-23",
+      "forks": 67,
+      "open_issues": 30,
+      "commits_30d": 52,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 236233,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではLinuxをWIPとし、GPU/ドライバーにVulkan 1.2以上、C++20対応コンパイラー、CMake 3.21以上、Python 3を要求している。リポジトリのライセンスはGitHub APIでunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123687800033669336"
+      ],
+      "fetched_at": "2026-12-25T12:03:22.752880+00:00",
+      "path": "entries/other/gscept-nebula.md",
+      "summary": "データ駆動型のゲームエンジンとして、ECS、マルチスレッド、C# scripting、レンダリングフレームワークとシェーダーを提供するとREADMEに記載。レンダリング機能にはPBR、ボリュメトリックフォグ、スキニングとアニメーション、バーチャルテクスチャリング、Vulkanなどが含まれる。テストベンチ、ベンチマーク、"
+    },
+    {
       "repo": "Tencent/WeVisOne-VL",
       "name": "WeVisOne-VL",
       "genre": "other",
@@ -196148,6 +196268,37 @@
       "summary": "符号付き32-bit整数座標の2D点群を三角形分割するC++17ライブラリ。制約線分や穴を含むポリゴン領域を扱い、出力三角形には元入力のインデックスが含まれる。READMEは整数入力に対するexact predicates、逐次・共有メモリ並列実行、決定的出力を機能として説明している。浮動小数点入力は別途quantiz"
     },
     {
+      "name": "Scalable Vector Shapes 2D",
+      "genre": "other",
+      "url": "https://github.com/Teaching-myself-Godot/ez-curved-lines-2d",
+      "repo": "Teaching-myself-Godot/ez-curved-lines-2d",
+      "license": "MIT",
+      "stars": 198,
+      "language": "GDScript",
+      "created": "2025-03-25",
+      "updated": "2026-12-23",
+      "forks": 13,
+      "open_issues": 39,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 60833,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "SVGは仕様全体ではなく一部のみ対応とREADMEに記載。X投稿にあるSkeleton2Dへの点の割り当てやスプライトフレームへのベイクについては、提示されたREADME本文から手順・条件を確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123680242254442588"
+      ],
+      "fetched_at": "2026-12-25T11:55:29.236619+00:00",
+      "path": "entries/other/teaching-myself-godot-ez-curved-lines-2d.md",
+      "summary": "Godot 4用プラグイン。READMEによると、専用Path Editorで継ぎ目のないベクター形状を描画し、AnimationPlayerのプロパティトラックで曲線をキーフレームアニメーションできる。また、SVGをラスタ画像ではなくベクター形状としてインポートできる。"
+    },
+    {
       "name": "World Models 101",
       "genre": "other",
       "url": "https://github.com/NiluK/worldmodels101",
@@ -197505,6 +197656,37 @@
       "fetched_at": "2026-12-11T13:23:04.026847+00:00",
       "path": "entries/other/chetaslua-jevmeter.md",
       "summary": "動画の音声を文字起こしし、各文をJevに問い合わせて採点する。ハイライト抽出と全編メーター表示の編集モードがあり、字幕・スコア表示・話者に合わせたカメラ演出・スコアボードを含む動画を書き出す。READMEは、表示されるメーターがJevの確率でありファクトチェックではないと明記している。"
+    },
+    {
+      "name": "Bluemira",
+      "genre": "other",
+      "url": "https://github.com/Fusion-Power-Plant-Framework/bluemira",
+      "repo": "Fusion-Power-Plant-Framework/bluemira",
+      "license": "LGPL-2.1",
+      "stars": 118,
+      "language": "Python",
+      "created": "2021-04-07",
+      "updated": "2026-12-22",
+      "forks": 34,
+      "open_issues": 177,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 50,
+      "size_kb": 85361,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "放射線・移流輸送ソルバーはREADMEでWIPとされている。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123680243202531459"
+      ],
+      "fetched_at": "2026-12-25T12:00:40.536698+00:00",
+      "path": "entries/other/fusion-power-plant-framework-bluemira.md",
+      "summary": "READMEによると、Bluemiraは将来の核融合炉の学際的な概念設計を支援する統合設計ツール。電力収支、燃料サイクル、外部コード連携、平衡ソルバー、形状、最適化、磁気静力学、0次元プラズマ物理、材料、ビーム有限要素構造解析などのモジュールを備える。放射線・移流輸送ソルバーはWIP。"
     },
     {
       "name": "DNA Factory",
@@ -202935,6 +203117,37 @@
       "fetched_at": "2026-12-25T06:50:35.415617+00:00",
       "path": "entries/other/dandanitman-nations-reforged.md",
       "summary": "13の国家から選び、都市建設、交易、技術研究を進める3Dリアルタイム戦略ゲーム。5つの時代を収録し、AIとの対戦、チュートリアル、マルチプレイに対応するとREADMEに記載されている。"
+    },
+    {
+      "name": "Woodwork for Blender",
+      "genre": "other",
+      "url": "https://github.com/andriitech/blender-woodwork",
+      "repo": "andriitech/blender-woodwork",
+      "stars": 14,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 7604,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133321274386763889"
+      ],
+      "fetched_at": "2026-12-25T12:03:05.329010+00:00",
+      "path": "entries/other/andriitech-blender-woodwork.md",
+      "summary": "Blenderでキャビネットやキッチンを設計し、部材のカットリスト、切り出し図、A3ショップ図面、穴あけシート、費用見積もりを作成する。CSV・印刷用HTML・シートごとのDXFを書き出せる。README記載の機能で、実機での動作は独立確認していない。"
     },
     {
       "repo": "prasanthj/duckdb-jev",
@@ -214596,6 +214809,25 @@
       ],
       "fetched_at": "2026-12-23T07:47:41.521542+00:00",
       "path": "articles/2026-11-16-5f0eee2a-ai.md"
+    },
+    {
+      "name": "院内掲示を日英にする画像入力プロンプト",
+      "genre": "prompt-design",
+      "url": "https://x.com/keikuno_saka/status/2123647707160142040",
+      "target": "公開用の院内掲示を画像から文字起こしし、短い英訳の下書きを作成する",
+      "transcribed_from": "image",
+      "prompt_sha1": "9c25a189bfcec445f387fa13f955f3c8d0cd85d2",
+      "flags": [],
+      "type": "prompt",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/keikuno_saka/status/2123647707160142040"
+      ],
+      "fetched_at": "2026-12-25T11:50:07.278429+00:00",
+      "path": "prompts/prompt-design/2386af6a-9c25a189bf.md",
+      "summary": "公開用の院内掲示を画像から文字起こしし、短い英訳の下書きを作る。"
     },
     {
       "name": "Architecture Diagram Generator",
