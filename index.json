@@ -1,5 +1,5 @@
 {
-  "count": 9123,
+  "count": 9139,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14898,6 +14898,37 @@
       "fetched_at": "2026-12-16T00:43:16.380400+00:00",
       "path": "entries/3d-motion/sandflow-ai-comfyui-dust.md",
       "summary": "Dustを使い、短いテキストまたは同じ物体の1〜4枚の画像から、編集可能なPythonプログラム（sand3dプログラム）を生成する。ComfyUI拡張がプログラムを別プロセスで実行し、GLBを出力する。READMEによると、出力できるのは色とマテリアルを含むモデルで、画像テクスチャには対応しない。動物・人物・生物、大"
+    },
+    {
+      "name": "SeqTex",
+      "genre": "3d-motion",
+      "url": "https://github.com/VAST-AI-Research/SeqTex",
+      "repo": "VAST-AI-Research/SeqTex",
+      "license": "unknown",
+      "stars": 52,
+      "language": "Python",
+      "created": "2025-12-12",
+      "updated": "2025-12-12",
+      "forks": 4,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 85153,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではNVIDIA A100 80GB GPUでテストしたとされ、学習には80GB GPUを8基以上推奨。記載のコマンドや生成品質は独立に検証していない。リポジトリのライセンスはGitHub APIでunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133223128256127123"
+      ],
+      "fetched_at": "2026-12-25T21:22:30.845369+00:00",
+      "path": "entries/3d-motion/vast-ai-research-seqtex.md",
+      "summary": "既存の3DメッシュにUVテクスチャを生成する研究コード。READMEのテスト手順は画像条件付き生成で、system.use_generated_img_cond=trueを指定するとSDXLによるテキストからの画像条件生成も使えると説明されている。結果には複数視点画像、プロンプト情報、UVテクスチャ等が含まれる。"
     },
     {
       "name": "color-grade-ai",
@@ -43724,6 +43755,24 @@
       "path": "articles/2026-11-03-author-accelerating-engineering-for-the-physical-world.md"
     },
     {
+      "name": "Accelerating life sciences research",
+      "genre": "article",
+      "url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences/",
+      "published": "2025-08-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された性能・実験結果はOpenAIとRetro Biosciencesによる報告であり、独立した再現・評価は確認していない。GPT‑4b microは研究目的で開発され、一般提供されていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2136230642337903084"
+      ],
+      "fetched_at": "2026-12-25T21:31:42.369575+00:00",
+      "path": "articles/2025-08-22-author-accelerating-life-sciences-research.md"
+    },
+    {
       "name": "Adapter Pattern Tutorial",
       "genre": "article",
       "url": "https://www.visual-paradigm.com/tutorials/adapterdesignpattern.jsp",
@@ -49544,6 +49593,24 @@
       ],
       "fetched_at": "2026-11-10T04:07:51Z",
       "path": "articles/2026-10-13-vik-paruchuri-datalab-indra-ocr.md"
+    },
+    {
+      "name": "David Sinclair’s Age-Reversal Pill SL-100 Could Enter Human Trials in 2027",
+      "genre": "article",
+      "url": "https://www.nad.com/news/david-sinclairs-age-reversal-pill-sl-100-could-enter-human-trials-in-2027",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "SL-100の成分、マウス試験の詳細な条件・結果は公開資料で独立確認できず、2027年のヒト試験開始も計画段階。記事が引用するSinclairの発言・数値として扱う。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2136230642337903084"
+      ],
+      "fetched_at": "2026-12-25T21:31:49.351230+00:00",
+      "path": "articles/2026-12-10-author-david-sinclair-s-age-reversal-pill-sl-100-could-enter-human-trials-in-2027.md"
     },
     {
       "name": "Day 283: Something To Stand On — body contacts in an animation system",
@@ -57026,6 +57093,22 @@
       "path": "articles/2026-12-22-author-libvncserver-tight.md"
     },
     {
+      "name": "Life Biosciences: ER-100第I相試験の初期ヒトデータ発表",
+      "genre": "article",
+      "url": "https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/",
+      "published": "2026-10-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2136230642337903084"
+      ],
+      "fetched_at": "2026-12-25T21:31:39.275022+00:00",
+      "path": "articles/2026-10-08-author-life-biosciences-er-100-i.md"
+    },
+    {
       "name": "LightManip-0: The Shape of Physical Intelligence",
       "genre": "article",
       "url": "https://www.lightorigins.com/en/blog/lightmanip-0",
@@ -59537,6 +59620,24 @@
       "path": "articles/2026-11-18-author-muse-memory.md-agents.md.md"
     },
     {
+      "name": "MuseのVM入れ替わりの実測と、消失を前提にしたジョブ運用",
+      "genre": "article",
+      "url": "https://qiita.com/mryo0826/items/c05efd7ac228fe85ab44",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "入れ替わり頻度、永続性の範囲、性能比較などは著者の2026-11-17〜19の環境での報告であり、他環境での再現性や一般性は未確認。記事自身も5分未満の世代を数え落とす可能性を記載している。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2123744426216624588"
+      ],
+      "fetched_at": "2026-12-25T21:28:17.492180+00:00",
+      "path": "articles/2026-11-19-author-muse-vm.md"
+    },
+    {
       "name": "Museのサイドチャットで別作業を頼む手順",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2116072864302469483",
@@ -59641,6 +59742,24 @@
       ],
       "fetched_at": "2026-12-25T06:18:42.927720+00:00",
       "path": "articles/2026-12-15-author-muse-1-5.md"
+    },
+    {
+      "name": "MuseをTailscaleなしで自宅のLinuxマシンに接続した報告",
+      "genre": "article",
+      "url": "https://x.com/gosrum/status/2119388422435684734",
+      "published": "2026-11-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文は検索結果のインデックス表示で確認しましたが、Xの投稿ページ自体は取得できませんでした。接続方法の詳細やsudo権限の付与条件は投稿表示から確認できず、記載内容は作者本人の報告で独立検証ではありません。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2123751997681844603"
+      ],
+      "fetched_at": "2026-12-25T21:23:23.986055+00:00",
+      "path": "articles/2026-11-02-author-muse-tailscale-linux.md"
     },
     {
       "name": "Museを魔改造して通話ができるスペースを作った話",
@@ -104893,6 +105012,37 @@
       "fetched_at": "2026-12-14T03:38:05.262050+00:00",
       "path": "entries/eval/hg552-magpie-armor.md",
       "summary": "READMEによると、ArmorはMagpieとモデルサービスの間でリクエストを処理するプラグインです。設定に応じて質問文を書き換え、空応答・途中切れ・拒否への再試行や、拒否時の予備モデルへの切り替えを行います。モデル発見、ストリーミング応答、設定画面での書き換え記録確認にも対応すると説明されています。評価結果は作者に"
+    },
+    {
+      "name": "harbor-hf-jobs",
+      "genre": "eval",
+      "url": "https://github.com/NielsRogge/harbor-hf-jobs",
+      "repo": "NielsRogge/harbor-hf-jobs",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの実行例にはHugging Faceのトークン権限や課金設定が必要と記載されています。ライセンスは確認できていません。入力されたX投稿の説明（llama.cppのチャットテンプレート）と、このリポジトリの内容との関連は、添付READMEから確認できません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 39,
+      "forks": 7,
+      "open_issues": 9,
+      "size_kb": 4197,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-12-25",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136309467289473371"
+      ],
+      "fetched_at": "2026-12-25T21:27:49.225826+00:00",
+      "path": "entries/eval/nielsrogge-harbor-hf-jobs.md",
+      "summary": "Hugging Face Jobsをタスク用サンドボックスに、Inference Providersをモデル接続に使い、CPU Job上でHarborオーケストレーターを動かしてベンチマークを実行します。READMEではPLE、Long-Horizon Terminal-Bench 2.0、Terminal-Bench"
     },
     {
       "name": "TruthBenchmark",
@@ -151344,6 +151494,24 @@
       "summary": "Tencent Hy4-flashの重みをBasalt向けに量子化・再梱包したモデル。配布元とBasalt 0.5.0のリリースでは、チャット、ツール呼び出し、画像入力、最大1,048,576トークンのコンテキストへの対応を説明している。OpenAI・Anthropic互換APIはBasalt側の機能。Hy4-flas"
     },
     {
+      "name": "Hy4.1-flash Basalt版の構成と必要環境に関する投稿",
+      "genre": "model-serving",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysuicb/hy41flash_220b_a12b_basalt_for_the_128gb_ram/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿内のモデルカードURL（https://huggingface.co/Provider/Hy4.1-flash-Basalt）は取得できず、配布物と構成表を確認できていない。最低要件と速度は投稿者の記述であり、環境を揃えた再現性や実機での動作は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136452916407910727"
+      ],
+      "fetched_at": "2026-12-25T21:27:39.411187+00:00",
+      "path": "articles/2026-12-24-author-hy4.1-flash-basalt.md"
+    },
+    {
       "name": "Hy4.1-flash-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF",
@@ -151366,6 +151534,30 @@
       "fetched_at": "2026-12-25T08:24:19Z",
       "path": "models/model-serving/angelslim-hy4.1-flash-gguf.md",
       "summary": "TencentのHy4.1-flashをGGUF形式でローカル推論に利用するための量子化重み。元モデルはテキストと画像を入力し、テキストを生成するMoEモデル。画像入力には対応ランタイムと対応する画像プロジェクターが必要。配布元はllama.cppなどの利用例を掲載している。"
+    },
+    {
+      "name": "Hy4.1-flash-Unbound-v1.0-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/nokeepai/Hy4.1-flash-Unbound-v1.0-GGUF",
+      "model": "nokeepai/Hy4.1-flash-Unbound-v1.0-GGUF",
+      "license": "other",
+      "downloads": 9076,
+      "likes": 5,
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者はNKQ量子化の誤差やperplexity改善を報告していますが、独立した再測定ではありません。配布者は安全レイヤーが再適用されていないモデルと説明し、エンドユーザー向けに公開する場合は独自のモデレーションが必要と記載しています。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136448805935472783"
+      ],
+      "fetched_at": "2026-12-25T21:29:28Z",
+      "path": "models/model-serving/nokeepai-hy4.1-flash-unbound-v1.0-gguf.md",
+      "summary": "配布ページでは、Tencent Hy4.1-flash由来のUnboundモデルをGGUF形式で提供。NKQ-Q6_K、NKQ-Q4_K_M、NKQ-IQ4_XS、NKQ-Q3_K_Mなどの量子化版に加え、Q8_0やIQ2_M、Vision projector、分割Engramファイルが案内されています。"
     },
     {
       "name": "Hyperflare MoE Offload Predictors",
@@ -153030,6 +153222,30 @@
       "fetched_at": "2026-12-21T13:16:15Z",
       "path": "models/model-serving/unsloth-nemochonk-nano-95b-a7b-preview-gguf.md",
       "summary": "テキスト・画像を入力し、テキストを生成するMoEモデルのGGUF量子化配布。カードではチャット、コード生成、要約、翻訳、長文処理を想定。推論強度はLow・High・Maxの3段階で、既定はHigh。"
+    },
+    {
+      "name": "NemoChonk Nano 95B-A7B Preview GSQ-RCO GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+      "model": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+      "license": "other",
+      "downloads": 114542,
+      "likes": 177,
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値は配布者による評価です。Terminal-Bench 2.1とDeepSWE 1.1は各モデル1回の実行で、小差はノイズの可能性があるとカードに記載されています。小さい2ビルドはエージェント系ベンチマークでベースモデルを下回る結果も報告されています。GPU配置時の重み容量に加えてコンテキスト用メモリが必要です。重みの利用はMistral 5 Ecosystem Open-Weight Licenseに従い、Model-as-a-Service事業者や一定規模を超える企業には追加のライセンス条件があります。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136327081436828049"
+      ],
+      "fetched_at": "2026-12-25T21:29:55Z",
+      "path": "models/model-serving/ista-daslab-nemochonk-nano-95b-a7b-preview-gsq-rco-gguf.md",
+      "summary": "NemoChonk Nanoの重みを5種類のサイズ・精度構成のGGUFとして利用できます。モデルカードは画像入力と1Mトークンのコンテキスト窓を記載し、llama.cpp、Docker、vLLMなどでの利用手順を掲載しています。画像入力には別ファイルのビジョンプロジェクターが必要です。"
     },
     {
       "name": "NemoChonk Nano 95B-A7B Preview MXFP4 for NInfer-all",
@@ -167622,6 +167838,37 @@
       "summary": "ノーコードエディターでアンケートを作成し、アプリ内・Webサイト・共有リンク・メールで配信できる。特定のユーザー群への配信、組織内の共同編集、Slack・Notion・Zapier・n8nとの連携をREADMEで案内している。"
     },
     {
+      "name": "EnTT",
+      "genre": "other",
+      "url": "https://github.com/skypjack/entt",
+      "repo": "skypjack/entt",
+      "license": "MIT",
+      "stars": 13346,
+      "language": "C++",
+      "created": "2017-03-27",
+      "updated": "2026-12-25",
+      "forks": 1127,
+      "open_issues": 13,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 42781,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある性能やメモリ使用量の優位性、Minecraftでの利用と全プラットフォームで十分にテスト済みという記述は作者側の説明で、独立した実測・検証は確認していません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133216901128200562"
+      ],
+      "fetched_at": "2026-12-25T21:24:51.391287+00:00",
+      "path": "entries/other/skypjack-entt.md",
+      "summary": "公式READMEによると、EnTTはC++のheader-onlyライブラリで、ECS、RTTI、実行グラフ構築、ランタイムリフレクション、リソース管理、デリゲート、シグナルハンドラー、イベントディスパッチャーなどを提供します。ECS API例ではregistryにentityを作成し、positionやvelocit"
+    },
+    {
       "name": "SeleniumBase",
       "genre": "other",
       "url": "https://github.com/seleniumbase/SeleniumBase",
@@ -171871,6 +172118,37 @@
       "fetched_at": "2026-12-21T19:29:38.238580+00:00",
       "path": "entries/other/isaac-sim-isaaclab.md",
       "summary": "ロボットの強化学習、模倣学習、ポストトレーニング向けのGPU加速フレームワーク。Newton、OVRTX、OVPhysX、NVIDIA Isaac Simを使う物理・レンダリングの複数バックエンドに対応するとREADMEに記載されています。ロボットモデル、学習環境、剛体・多関節系・変形物体、カメラ・IMU・接触センサー"
+    },
+    {
+      "name": "Flecs",
+      "genre": "other",
+      "url": "https://github.com/SanderMertens/flecs",
+      "repo": "SanderMertens/flecs",
+      "license": "unknown",
+      "stars": 8915,
+      "language": "C",
+      "created": "2018-08-26",
+      "updated": "2026-12-23",
+      "forks": 649,
+      "open_issues": 72,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 261077,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133216901128200562"
+      ],
+      "fetched_at": "2026-12-25T21:25:25.164817+00:00",
+      "path": "entries/other/sandermertens-flecs.md",
+      "summary": "C99 APIとC++17 APIでECSを実装できる。エンティティにコンポーネントを追加し、クエリに一致するエンティティへシステムを実行する。READMEには階層・prefab、エンティティ関係、リフレクションとJSON、統計、クエリ言語、複数CPUコア向けスケジューラ、Web UIなどの機能が挙げられている。"
     },
     {
       "name": "Atlas",
@@ -214450,6 +214728,54 @@
       "summary": "配布者は、Tencent Hy4-previewをGGUF形式に量子化したQ4_K_M、UD-IQ1_M、STQ1_0の3種を掲載している。用途としてローカル推論を案内し、Q4_K_Mを標準的な選択肢として説明している。"
     },
     {
+      "name": "Hy4.1-flash-Unbound-v1.0",
+      "genre": "other",
+      "url": "https://huggingface.co/nokeepai/Hy4.1-flash-Unbound-v1.0",
+      "model": "nokeepai/Hy4.1-flash-Unbound-v1.0",
+      "license": "other",
+      "downloads": 31,
+      "likes": 0,
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "拒否応答を抑制し、安全層を再適用していないと作者が明記している。利用者向けに提供する場合は独自のモデレーション層が必要。性能・量子化品質の数値は作者の報告で、独立した再現確認は未確認。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136448805935472783"
+      ],
+      "fetched_at": "2026-12-25T21:29:13Z",
+      "path": "models/other/nokeepai-hy4.1-flash-unbound-v1.0.md",
+      "summary": "Tencent Hy4.1-flash由来の220B（作者ページ表記では220B-A11.3B）モデルを利用できる。作者は拒否応答を抑制したモデルと説明し、安全層を再適用していないため、利用者向けに提供する場合は独自のモデレーション層を設けるよう案内している。"
+    },
+    {
+      "name": "Hy4.1-flash-Unbound-v1.0-Basalt",
+      "genre": "other",
+      "url": "https://huggingface.co/nokeepai/Hy4.1-flash-Unbound-v1.0-Basalt",
+      "model": "nokeepai/Hy4.1-flash-Unbound-v1.0-Basalt",
+      "license": "other",
+      "downloads": 12599,
+      "likes": 10,
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者はこのモデルがセンシティブな要求や敵対的な指示にも応答すると説明し、エンドユーザーに直接公開する場合は独自のモデレーション層を追加するよう記載している。記載されたベンチマークと量子化検証は配布者の報告であり、独立した再現確認はしていない。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136448805935472783"
+      ],
+      "fetched_at": "2026-12-25T21:28:50+00:00",
+      "path": "models/other/nokeepai-hy4.1-flash-unbound-v1.0-basalt.md",
+      "summary": "Tencent Hy4.1-flashを基にした、画像入力対応のUnbound派生モデルをBasalt形式で利用できる。配布ページは、センシティブな要求への応答、推論、コーディング、ツール呼び出し、画像認識などを挙げている。これらの機能や性能に関する評価は配布者の説明・報告。"
+    },
+    {
       "name": "Hy4.1-flash-abliterated-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/orcarouter/Hy4.1-flash-abliterated-GGUF",
@@ -230648,6 +230974,22 @@
       "path": "articles/2026-12-20-author-irodori-tts-fast-decoder-rtx-5060-ti-cpu.md"
     },
     {
+      "name": "Irodori-TTS decoderの蒸留手順と評価",
+      "genre": "tts-audio",
+      "url": "https://engineering.dena.com/blog/2026/12/irodori-decoder-distill/",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/gyakuse/status/2133207107877138551"
+      ],
+      "fetched_at": "2026-12-25T21:25:45.901950+00:00",
+      "path": "articles/2026-12-16-author-irodori-tts-decoder.md"
+    },
+    {
       "name": "King Balance Preview",
       "genre": "tts-audio",
       "url": "https://huggingface.co/longyu1315/king-balance-preview",
@@ -232131,6 +232473,24 @@
       "fetched_at": "2026-12-21T14:48:32Z",
       "path": "models/tts-audio/n4ze3m-tiny-voca.md",
       "summary": "英語テキストから24 kHzのモノラル音声を生成する。F2（女性声）とM2（男性声）の2種類を選択できる。PyTorch、ONNX Runtime、ブラウザ向けの実装が公開されている。音声クローニングとストリーミングには非対応。出典 https://huggingface.co/n4ze3m/tiny-voca 、ht"
+    },
+    {
+      "name": "劣化の少ない Irodori-TTS の 2・4 ステップ蒸留モデルを公開！最新の v5-Small にも対応",
+      "genre": "tts-audio",
+      "url": "https://engineering.dena.com/blog/2026/12/irodori-tts-pdd-distillation/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に示された学習・評価結果は著者による報告であり、独立した再現や実機での動作は未確認。記事の設定を用いた場合の実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/gyakuse/status/2133207107877138551"
+      ],
+      "fetched_at": "2026-12-25T21:25:38.695798+00:00",
+      "path": "articles/2026-12-16-author-irodori-tts-2-4-v5-small.md"
     },
     {
       "type": "article",
