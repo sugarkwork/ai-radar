@@ -1,5 +1,5 @@
 {
-  "count": 8695,
+  "count": 8712,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6426,6 +6426,37 @@
       "fetched_at": "2026-12-21T13:06:09.356032+00:00",
       "path": "entries/3d-motion/eatthefuture-camera_shakify.md",
       "summary": "Blenderのカメラにカメラシェイクを追加する。作者はリアルなカメラの揺れを追加できると説明している。"
+    },
+    {
+      "name": "threepp",
+      "genre": "3d-motion",
+      "url": "https://github.com/markaren/threepp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは研究・試作・教育向けとされ、API変更の可能性がある。Vulkanの機能はGPUのレイトレーシング対応に依存し、非対応時は一部機能が使えない。元投稿のArduPilot無改変・ロックステップ飛行は添付READMEで確認できない。",
+      "repo": "markaren/threepp",
+      "stars": 1304,
+      "forks": 170,
+      "open_issues": 0,
+      "size_kb": 348254,
+      "language": "C++",
+      "created": "2021-06-15",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123627396062724537"
+      ],
+      "fetched_at": "2026-12-25T08:24:50.058581+00:00",
+      "path": "entries/3d-motion/markaren-threepp.md",
+      "summary": "three.js r129を基準としたC++20の3D APIを提供する。OpenGLとVulkanでシーングラフを共有し、glTF/GLB、OBJ、STL、URDF/xacroなどを読み込める。PhysXによる剛体・関節・ケーブル等のシミュレーション、lidar・カメラ・IMU等のセンサー、画素単位の教師ラベルを扱う"
     },
     {
       "name": "three.quarks",
@@ -14850,6 +14881,35 @@
       "summary": "READMEによれば、BlenderとComfyUI間のメッシュ・UV転送、PBRマップ抽出、360度画像の継ぎ目補修、HDRIや地形のプレビューに対応する。Tripo3D経由のリグ・アニメーションと、ローカルのメッシュ処理・FBX書き出しも紹介している。"
     },
     {
+      "name": "3d-artist-skill",
+      "genre": "3d-motion",
+      "url": "https://github.com/studioigor/3d-artist-skill",
+      "repo": "studioigor/3d-artist-skill",
+      "stars": 37,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 190,
+      "language": "unknown",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133359017598545944"
+      ],
+      "fetched_at": "2026-12-25T08:35:12.045562+00:00",
+      "path": "entries/3d-motion/studioigor-3d-artist-skill.md",
+      "summary": "作者の説明では、参照画像からBlenderの3D環境やキャラクターを制作し、レンダーを参照画像と比較するためのエージェント向けスキル。配布内容は指示文のみ。スクリプト、アドオン、モデルは同梱されない。"
+    },
+    {
       "name": "Create Blender Story Video",
       "genre": "3d-motion",
       "url": "https://github.com/yoruuuchan/create-blender-story-video",
@@ -18420,6 +18480,37 @@
       "summary": "CodeSculpt-Pipeで形状を記述し、STL、3MF、Bambu用3MF、GLB、STEP、HTMLビューアー、レンダリング画像を出力できるとREADMEは説明する。色やグループを指定できる。作者は多色モデルのOrcaSlicerでのスライス結果を報告している。"
     },
     {
+      "name": "JR Orrery",
+      "genre": "3d-motion",
+      "url": "https://github.com/JonathanRiger/JrOrrery",
+      "repo": "JonathanRiger/JrOrrery",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 2621,
+      "language": "GDScript",
+      "created": "2026-11-10",
+      "updated": "2026-11-17",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 13,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123623897341833217"
+      ],
+      "fetched_at": "2026-12-25T08:23:38.303512+00:00",
+      "path": "entries/3d-motion/jonathanriger-jrorrery.md",
+      "summary": "ケプラー軌道を指定するJrRailOrbiter、重力や推力を扱うJrBallisticOrbiter、表示位置を同期するJrOrbiter2D・JrOrbiter3Dを提供する。READMEでは衛星の階層化、連星、複数天体の重力、GPUによる並列計算とCPUへの切り替えを説明している。"
+    },
+    {
       "name": "PhyState",
       "genre": "3d-motion",
       "url": "https://github.com/yuqunw/PhyState",
@@ -19412,6 +19503,22 @@
       ],
       "fetched_at": "2026-12-08T15:36:41.045641+00:00",
       "path": "articles/2026-11-12-author-blender-claude-opus-5.5.md"
+    },
+    {
+      "name": "BrickFlow: Connectivity-Guided Brick Reconstruction",
+      "genre": "3d-motion",
+      "url": "https://kulits.github.io/BrickFlow/",
+      "published": "2026-11-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123627397060948170"
+      ],
+      "fetched_at": "2026-12-25T08:29:16.723466+00:00",
+      "path": "articles/2026-11-12-author-brickflow-connectivity-guided-brick-reconstruction.md"
     },
     {
       "name": "CCORE GLB-3D-Coder 1.7B",
@@ -38979,6 +39086,24 @@
       "summary": "2026-11-09取得の第三者ボット配布ページの説明: ボットチームの仕事を夜間に振り返り、反復する修正や教訓を再利用可能なskill/記憶へまとめ、各ボットの継続目標を提案すると配布ページに記載。単なる発想用ボットではない。"
     },
     {
+      "name": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+      "genre": "agent-framework",
+      "url": "https://arxiv.org/abs/2612.41017",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用・再現性は独立に未確認。論文の表1では一部のデータセットで他手法が上回る。検証対象は出力フィールド単位であり、個々の誤った推論ステップの特定精度は示されていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136363702785847562"
+      ],
+      "fetched_at": "2026-12-25T08:29:42.482742+00:00",
+      "path": "articles/2026-12-24-author-gcl-mad-graph-guided-conflict-localization-for-llm-multi-agent-debate.md"
+    },
+    {
       "name": "Grok Bot Inc: build your agent harness in 10 steps",
       "genre": "agent-framework",
       "url": "https://x.com/0xMorlex/status/2122703423854281141",
@@ -43001,6 +43126,24 @@
       "path": "articles/2026-12-18-author-artificial-analysis-releases-intelligence-index-v5.1.md"
     },
     {
+      "name": "Artificial influence: Comparing the effects of AI and human source cues in reducing certainty in false beliefs",
+      "genre": "article",
+      "url": "https://doi.org/10.1093/pnasnexus/pgag399",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の専門家対ChatGPTの差0.401、p=0.004は掲載論文の差0.370、p=0.006と一致しない。ChatGPT対他の参加者の有意性は注意チェックによる除外基準に依存する。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136310213632286801"
+      ],
+      "fetched_at": "2026-12-25T08:22:40.112208+00:00",
+      "path": "articles/2026-12-22-author-artificial-influence-comparing-the-effects-of-ai-and-human-source-cues-in-reduci.md"
+    },
+    {
       "name": "As Meta bets big on Muse AI agent, early safety mishaps surface",
       "genre": "article",
       "url": "https://www.fidelity.com/news/article/company-news/202611180600RTRSNEWSCOMBINED_L6N46Y1DP_1",
@@ -46533,6 +46676,22 @@
       ],
       "fetched_at": "2026-12-02T22:21:12.015829+00:00",
       "path": "articles/2026-11-04-author-confucius4-r2t2-a-stable-prefix-streaming-asr-model-for-real-real-time-transcrip.md"
+    },
+    {
+      "name": "Constraint-Conditioned Policy Optimization for Versatile Safe Reinforcement Learning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2310.03718",
+      "published": "2023-10-05",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136363111451930830"
+      ],
+      "fetched_at": "2026-12-25T08:30:10.357813+00:00",
+      "path": "articles/2023-10-05-author-constraint-conditioned-policy-optimization-for-versatile-safe-reinforcement-lear.md"
     },
     {
       "name": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
@@ -58366,6 +58525,22 @@
       "path": "articles/2026-11-16-author-orcus2021-code-review-mcp-server-cve-2026-68934.md"
     },
     {
+      "name": "Organizational justice and quiet quitting among teachers: the mediating roles of occupational self-efficacy and burnout",
+      "genre": "article",
+      "url": "https://doi.org/10.3389/fpsyg.2026.2058376",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136325312891818398"
+      ],
+      "fetched_at": "2026-12-25T08:22:34.781543+00:00",
+      "path": "articles/2026-12-24-author-organizational-justice-and-quiet-quitting-among-teachers-the-mediating-roles-of.md"
+    },
+    {
       "name": "OstrisによるMiniMax H3 Image VAEのround-trip比較",
       "genre": "article",
       "url": "https://x.com/ostrisai/status/2120564773150711825",
@@ -59265,6 +59440,22 @@
       ],
       "fetched_at": "2026-12-24T03:23:09.370680+00:00",
       "path": "articles/2026-12-23-author-pr-sidentielle-2027-les-dates-de-l-lection-avanc-es-aux-11-et-25-avril-annonce-l.md"
+    },
+    {
+      "name": "Purified OPSD: On-Policy Self-Distillation Without Losing How to Think",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2607.02234",
+      "published": "2026-07-02",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136363442671943704"
+      ],
+      "fetched_at": "2026-12-25T08:29:55.765973+00:00",
+      "path": "articles/2026-07-02-author-purified-opsd-on-policy-self-distillation-without-losing-how-to-think.md"
     },
     {
       "name": "Put Gemini to work for you",
@@ -96500,6 +96691,37 @@
       "summary": "Claude CodeやCodexのターン終了時に変更差分を調べ、修正閾値を超えた新規違反のルールをエージェントに返す。stdio MCPからも差分を検査できる。"
     },
     {
+      "name": "Localsmith",
+      "genre": "coding-agent",
+      "url": "https://github.com/PranavSingla101/localsmith",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は攻撃テスト259件とするがREADMEは276件と記載。 確認結果（公式READMEとの相違）: 投稿のQwen 4 35B評価は10/8/10。READMEの現在の設定では9/9/8で、モデル量子化・実行条件も明記されている。 確認結果（公式READMEとの相違）: 投稿の通信に関する断定には例外がある。READMEはブラウザーとパッケージ関連の承認後の通信を明記。 投稿とREADMEで攻撃テスト数とモデル評価結果が異なるため、READMEの数値を採用。コードや会話が常にMac内に留まるという無条件の保証はできない。ブラウザーとパッケージ関連には承認後の通信がある。作者によると第三者のセキュリティレビューは未実施。動作と防御性能は独立検証していない。",
+      "repo": "PranavSingla101/localsmith",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 2611,
+      "language": "Rust",
+      "created": "2026-11-25",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136330318949085313"
+      ],
+      "fetched_at": "2026-12-25T08:30:55.213182+00:00",
+      "path": "entries/coding-agent/pranavsingla101-localsmith.md",
+      "summary": "READMEによると、ファイルの検索・編集、コマンド実行、プロジェクトのテストが可能。Manual、Plan、Accept editsの3モードがあり、変更前の承認方法が異なる。ファイルの変更は1日以内ならメッセージ単位で戻せるが、コマンドの副作用は戻せない。"
+    },
+    {
       "name": "MiniMax-M2.7-GGUF",
       "genre": "coding-agent",
       "url": "https://huggingface.co/unsloth/MiniMax-M2.7-GGUF",
@@ -100862,6 +101084,22 @@
       ],
       "fetched_at": "2026-12-24T18:34:11.141682+00:00",
       "path": "articles/2026-01-09-author-demystifying-evals-for-ai-agents.md"
+    },
+    {
+      "name": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.40356",
+      "published": "2026-12-24",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136364730453225484"
+      ],
+      "fetched_at": "2026-12-25T08:24:46.038898+00:00",
+      "path": "articles/2026-12-24-author-deterministic-by-design-building-and-evaluating-a-production-conversational-trav.md"
     },
     {
       "name": "Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems",
@@ -144253,6 +144491,30 @@
       "summary": "Tencent Hy4-flashの重みをBasalt向けに量子化・再梱包したモデル。配布元とBasalt 0.5.0のリリースでは、チャット、ツール呼び出し、画像入力、最大1,048,576トークンのコンテキストへの対応を説明している。OpenAI・Anthropic互換APIはBasalt側の機能。Hy4-flas"
     },
     {
+      "name": "Hy4.1-flash-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF",
+      "model": "AngelSlim/Hy4.1-flash-GGUF",
+      "license": "Tencent Hy License, Version 1.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはSPARK-4Bit-Fastの説明があるが、確認時のファイル一覧では該当ファイルを確認できない。逆に一覧にはREADME未記載のIQ2_CHがある。後半の実行例には旧Hy4-flashのファイル名が残っている。各実行環境の互換性と必要メモリの厳密な下限は不明。",
+      "downloads": 8,
+      "likes": 22,
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/TencentAI_News/status/2136040897888637336"
+      ],
+      "fetched_at": "2026-12-25T08:24:19Z",
+      "path": "models/model-serving/angelslim-hy4.1-flash-gguf.md",
+      "summary": "TencentのHy4.1-flashをGGUF形式でローカル推論に利用するための量子化重み。元モデルはテキストと画像を入力し、テキストを生成するMoEモデル。画像入力には対応ランタイムと対応する画像プロジェクターが必要。配布元はllama.cppなどの利用例を掲載している。"
+    },
+    {
       "name": "Hyperflare MoE Offload Predictors",
       "genre": "model-serving",
       "url": "https://huggingface.co/local-inference-lab/hyperflare-offload-predictors",
@@ -152627,6 +152889,37 @@
       "fetched_at": "2026-12-20T20:36:44.735245+00:00",
       "path": "entries/other/markedjs-marked.md",
       "summary": "公式READMEによると、MarkedはMarkdownを解析する低レベルのコンパイラーで、ブラウザー、サーバー、CLIで利用できます。READMEは速度と軽量さを特徴として挙げ、カスタム拡張に対応すると説明しています。"
+    },
+    {
+      "name": "SolidJS",
+      "genre": "other",
+      "url": "https://github.com/solidjs/solid",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの手順はSolid 2.0向け。元投稿の npm init solid@latest は添付READMEの手順には記載されていない。1.xは別ブランチと専用手順を使用する。",
+      "repo": "solidjs/solid",
+      "stars": 37282,
+      "forks": 1268,
+      "open_issues": 79,
+      "size_kb": 49485,
+      "language": "TypeScript",
+      "created": "2018-04-24",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2123623618705809905"
+      ],
+      "fetched_at": "2026-12-25T08:23:32.480156+00:00",
+      "path": "entries/other/solidjs-solid.md",
+      "summary": "JSXを実DOM操作にコンパイルし、状態に依存する箇所を更新するUIを構築できる。非同期処理、SSR、ハイドレーション、カスタムレンダラーも提供する。"
     },
     {
       "name": "just",
@@ -191250,6 +191543,37 @@
       "summary": "READMEによると、custom.x_threadとx_post_fetchは、ブラウザ・ログイン・APIキーなしで公開X投稿、スレッド、返信、引用、ノート、記事全文を読むためのコネクタとスキルです。Python標準ライブラリのみの単一ファイルとしてCLIでも利用できます。別のcustom.instagram_med"
     },
     {
+      "name": "Billiards",
+      "genre": "other",
+      "url": "https://github.com/tailuge/billiards",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿が述べる決定論的実行、Nodeでのヘッドレス実行、強化学習・合成データ生成用途は添付READMEでは確認できない。記録ショットから推定する具体的な手順も不明。",
+      "repo": "tailuge/billiards",
+      "stars": 291,
+      "forks": 77,
+      "open_issues": 13,
+      "size_kb": 45180,
+      "language": "TypeScript",
+      "created": "2015-01-31",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123619844734038031"
+      ],
+      "fetched_at": "2026-12-25T08:22:20.701113+00:00",
+      "path": "entries/other/tailuge-billiards.md",
+      "summary": "ブラウザでナインボール、スヌーカー、スリークッションなどをプレイできる。ブレイクの記録・再生、リプレイリンクの共有、物理図の表示、定数の調整に対応するとREADMEは説明している。スピン、クッション反射、球間摩擦による衝突時の進行方向のずれを扱う物理式も掲載されている。"
+    },
+    {
       "name": "Box3D for Unity",
       "genre": "other",
       "url": "https://github.com/Suvitruf/box3d-unity",
@@ -204206,6 +204530,30 @@
       "summary": "配布者は、zai-org/GLM-5.3をabliterationしたGGUFモデルと、Unsloth版GGUFへ適用するパッチを掲載しています。モデルカードには、入力モデルに応じた重みの選択、対象レイヤーの範囲（--start-layer、--end-layer）とexpert ablation（--ablate-e"
     },
     {
+      "name": "Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者は安全性フィルタリングの低減を警告し、研究・テストなどの管理された環境での利用を推奨している。パッチの対応範囲は配布者の記述に基づく。README の節見出しは UD-IQ1_M だが、実行例は UD-Q4_K_XL を指定している。",
+      "model": "huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF",
+      "downloads": 0,
+      "likes": 13,
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/support_huihui/status/2136357867615818048"
+      ],
+      "fetched_at": "2026-12-25T08:30:15Z",
+      "path": "models/other/huihui-ai-huihui-muse-glimmer-1.5-30b-abliterated-gguf.md",
+      "summary": "配布者によると、llama.cpp 上で abliteration を施した GGUF を利用できる。付属パッチは Unsloth 版の UD-IQ2_M から BF16、標準 llama-quantize 版、および ISTA-DASLab・ggml-org 版の量子化モデルにも対応すると説明されている。"
+    },
+    {
       "name": "Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
@@ -206979,6 +207327,35 @@
       "fetched_at": "2026-12-22T12:16:51.019703+00:00",
       "path": "entries/other/learnmore-smart-no-claude-middleware.md",
       "summary": "READMEによると、Anthropicのクローラー、Claude-Agent、Claude Code、および記載されたAnthropic IP範囲を対象にするL7 HTTP・エッジミドルウェア。User-Agent、CIDR、Signature-Agent、Originを判定でき、Express、Next.js Ed"
+    },
+    {
+      "name": "notion-lite",
+      "genre": "other",
+      "url": "https://github.com/mayobimu/notion-lite",
+      "repo": "mayobimu/notion-lite",
+      "stars": 0,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 11,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136326153711603720"
+      ],
+      "fetched_at": "2026-12-25T08:31:05.782641+00:00",
+      "path": "entries/other/mayobimu-notion-lite.md",
+      "summary": "Notionの読み取り結果から重複したラッパーを除き、指定列をTSV・Markdown・JSONLに変換するCLI。notion-cliの出力、rows／SQL結果、fetch形式、REST APIのページオブジェクトに対応する。ページ本文の取得、自動ページ送り、RESTの25件超の省略通知には対応しない。"
     },
     {
       "name": "π1: Expanding the Horizon of Physical Autonomy",
@@ -220167,6 +220544,22 @@
       "fetched_at": "2026-12-22T14:51:26Z",
       "path": "models/tts-audio/ayousanz-hojo-tts-light-v2-ja.md",
       "summary": "配布者によると、参照音声を使って話者の声に近い読み上げ音声を生成するゼロショットTTS。CUDAとCPU（ONNX）の推論経路を案内している。本人の明示的かつ適法な同意を得た声のみ使用する。"
+    },
+    {
+      "name": "Interspeech 2026でDeNAの音声開発者が見た音声技術の最前線",
+      "genre": "tts-audio",
+      "url": "https://engineering.dena.com/blog/2026/11/interspeech-2026/",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/DeNAxAI_NEWS/status/2136020935216132200"
+      ],
+      "fetched_at": "2026-12-25T08:32:31.717451+00:00",
+      "path": "articles/2026-11-17-author-interspeech-2026-dena.md"
     },
     {
       "name": "Introducing Chariot-1-TTS-Multilingual",
