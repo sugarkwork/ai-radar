@@ -1,5 +1,5 @@
 {
-  "count": 8046,
+  "count": 8057,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41414,6 +41414,22 @@
       "path": "articles/2026-12-19-author-cve-2026-156215-d-link-dir-1260-os.md"
     },
     {
+      "name": "CVE-2026-156441: Quantum CatDV Serverの認証不備",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-156441",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136103237375918260"
+      ],
+      "fetched_at": "2026-12-24T23:49:32.517154+00:00",
+      "path": "articles/2026-12-21-author-cve-2026-156441-quantum-catdv-server-4ee5d2a298.md"
+    },
+    {
       "name": "CVE-2026-156442: Quantum CatDV Serverの認証済み利用者による機密性・完全性への影響",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-156442",
@@ -41484,6 +41500,22 @@
       "path": "articles/2026-12-22-author-cve-2026-156591-d-link-dcs-1100-dcs-1130l-3f5e3f2e8c.md"
     },
     {
+      "name": "CVE-2026-158040: Amazon Deep Java Libraryのモデル読み込みにおけるコード実行",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-158040",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136103237375918260"
+      ],
+      "fetched_at": "2026-12-24T23:52:21.543801+00:00",
+      "path": "articles/2026-12-22-author-cve-2026-158040-amazon-deep-java-library-219d0dba82.md"
+    },
+    {
       "name": "CVE-2026-158145：Panabit Smart Application Gateway のコマンドインジェクション",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-158145",
@@ -41532,6 +41564,42 @@
       ],
       "fetched_at": "2026-12-24T04:50:12.178915+00:00",
       "path": "articles/2026-12-23-author-cve-2026-159138-eloquent-power-joins-orderbypowerjoins-sql-bce450a890.md"
+    },
+    {
+      "name": "CVE-2026-159153：Platypushの未認証パストラバーサル",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-159153",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE記録の説明では、ファイル読み取り後にセッショントークンを再利用してコマンド実行に至るとしているが、この連鎖の実用性や再現性は本確認では独立検証していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136103237375918260"
+      ],
+      "fetched_at": "2026-12-24T23:53:50.594629+00:00",
+      "path": "articles/2026-12-23-author-cve-2026-159153-platypush-5027c69562.md"
+    },
+    {
+      "name": "CVE-2026-159160: libopenapi-validatorのパス照合による認証要件回避",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-159160",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "深刻度の評価に資料間の差がある。CVEレコードはCVSS v4.0 9.3、v3.1 9.1を掲載する一方、作者のGitHubアドバイザリは7.4を表示している。実環境での再現や独立した実測は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136103237375918260"
+      ],
+      "fetched_at": "2026-12-24T23:54:43.435338+00:00",
+      "path": "articles/2026-12-23-author-cve-2026-159160-libopenapi-validator-e33da13fdc.md"
     },
     {
       "name": "CVE-2026-159194：Forgejoのpull_request_targetワークフロー実行",
@@ -43847,6 +43915,24 @@
       ],
       "fetched_at": "2026-11-29T05:33:38.157268+00:00",
       "path": "articles/2026-10-19-author-deepseek-v4.1-flash-1017.md"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flashのローカル実行速度と実用性をめぐる議論",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ylirh7/guys_for_the_love_of_god_stop_advertising_running/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値は投稿者やコメント投稿者による自己申告で、独立検証や統一条件での比較結果ではない。特定の用途での実用性は利用者の環境・設定・許容待ち時間に依存する。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133670123034529847"
+      ],
+      "fetched_at": "2026-12-24T23:49:57.026102+00:00",
+      "path": "articles/2026-12-15-author-deepseek-v4.1-flash.md"
     },
     {
       "name": "DeepSeekの料金プランとV4.1 Flash更新をめぐる観測記事",
@@ -49512,6 +49598,24 @@
       ],
       "fetched_at": "2026-12-23T14:09:41.895262+00:00",
       "path": "articles/2026-12-21-author-just-in-time-speculative-decoding.md"
+    },
+    {
+      "name": "KNR Systemsの2トン級ヒューマノイド、歩行テスト通過",
+      "genre": "article",
+      "url": "https://www.sidae.com/article/2026111810554254867",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "歩行テストの内容や機体仕様は記事がKNR Systemsの発表として伝えているもので、独立した実測・検証は確認できていない。時速3〜4kmは今後の目標として記載されている。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/masahirochaen/status/2136088273034649611"
+      ],
+      "fetched_at": "2026-12-25T00:00:52.902256+00:00",
+      "path": "articles/2026-11-18-author-knr-systems-2.md"
     },
     {
       "name": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
@@ -109585,6 +109689,30 @@
       "summary": "配布元はSenseNova U1.6を使うテキストからの画像生成と、参照画像への編集指示による画像編集のComfyUIワークフローを案内している。"
     },
     {
+      "name": "SenseNova-U1.6-8B-MoT",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT",
+      "model": "sensenova/SenseNova-U1.6-8B-MoT",
+      "license": "apache-2.0",
+      "downloads": 4205,
+      "likes": 118,
+      "created": "2026-11-16",
+      "updated": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "美的品質の改善や自己修正による文字精度向上はモデル提供者が説明する評価結果で、独立に検証していない。カードには複雑なレイアウト、密な文字、小さな人物ディテール、長文や複数参照画像を使う編集で信頼性が下がる場合があると記載。Seed 244での揺らぎ比較は未確認。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133670029145112695"
+      ],
+      "fetched_at": "2026-12-24T23:59:23+00:00",
+      "path": "models/image-gen/sensenova-sensenova-u1.6-8b-mot.md",
+      "summary": "公式モデルカードによると、同一モデルで画像理解、画像生成、画像編集ができ、テキストと画像を交互に含む出力にも対応する。U1.6の主な用途としてポートレート、ポスター、イラストを挙げ、画像内テキストの自己修正機能も説明している。これらの機能・効果の記載は提供者の説明であり、独立評価ではない。"
+    },
+    {
       "name": "ShadeNet-5",
       "genre": "image-gen",
       "url": "https://huggingface.co/singam96/ShadeNet-5-35M",
@@ -138074,6 +138202,24 @@
       "summary": "公式モデルカードとREADMEでは、画像内の対象検出・位置特定、表現に合う物体インスタンスの識別、領域単位のOCR・説明・質問応答、物体数カウント、一般的な画像質問応答を用途として説明。候補領域を作り、モデルが領域参照を出力する仕組み。提案領域の取りこぼしや、遮蔽・ぼけ・低解像度・曖昧な指示などで誤る可能性があり、誤検"
     },
     {
+      "name": "Vercel AI GatewayのAudited ZDR",
+      "genre": "model-serving",
+      "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はBasetenとModalを監査完了プロバイダーとして挙げているが、個々の監査レポートの範囲・例外や現在のプロバイダー一覧はこの記事だけでは確認していない。実際の切替動作も独立検証していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/orangercat/status/2133670037412360546"
+      ],
+      "fetched_at": "2026-12-24T23:50:08.620974+00:00",
+      "path": "articles/2026-12-17-author-vercel-ai-gateway-audited-zdr.md"
+    },
+    {
       "name": "Volta Max uPLIft · DeepSeek-V4.1-Flash-1017 on 8× V100-SXM2",
       "genre": "model-serving",
       "url": "https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4",
@@ -145977,6 +146123,37 @@
       "fetched_at": "2026-12-24T23:45:41.233935+00:00",
       "path": "entries/other/astral-sh-ty.md",
       "summary": "Pythonコードの型チェックを行い、診断を提示する。Language Serverはコードナビゲーション、補完、コードアクション、自動import、inlay hints、ホバー時のヘルプなどを提供し、VS Code・PyCharm・Neovim等のエディター連携が案内されている。"
+    },
+    {
+      "name": "iDroid",
+      "genre": "other",
+      "url": "https://github.com/tiann/iDroid",
+      "repo": "tiann/iDroid",
+      "license": "GPL-3.0",
+      "stars": 20621,
+      "language": "C++",
+      "created": "2026-12-09",
+      "updated": "2026-12-24",
+      "forks": 2316,
+      "open_issues": 566,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 21087,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはWork in progressと説明しています。記載された機能・性能・対応状況は作者の説明で、独立した実機検証は確認していません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133710081443143966"
+      ],
+      "fetched_at": "2026-12-25T00:03:56.241048+00:00",
+      "path": "entries/other/tiann-idroid.md",
+      "summary": "READMEによると、Android端末上でiOSやiPadOSなどを通常のアプリ内で動かし、ホーム画面やアプリを利用できます。iOSの未暗号化IPAファイルのインストールにも対応すると説明されています。作者は開発中で、未実装機能や不具合があると明記しています。"
     },
     {
       "name": "bettercap",
@@ -176349,6 +176526,37 @@
       "summary": "ReactまたはReact Nativeで、数値を指定した開始値から目標値までカウントアップ／ダウンするアニメーションを表示する。READMEにはコンポーネントとフック、開始・終了値、秒単位のduration、桁区切りや小数点の書式指定、完了時の繰り返し設定などが説明されている。"
     },
     {
+      "name": "WeChat Local Viewer",
+      "genre": "other",
+      "url": "https://github.com/ops120/wechat-local-viewer",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "64万件の表示や検索速度に関する記述はREADME内でも実測時間が未計測とされており、独立検証されていません。ツールは復号機能を含まず、利用者が準備したデータを必要とします。",
+      "repo": "ops120/wechat-local-viewer",
+      "stars": 437,
+      "forks": 197,
+      "open_issues": 1,
+      "size_kb": 142,
+      "language": "Python",
+      "created": "2026-09-07",
+      "updated": "2026-10-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123338740886094146"
+      ],
+      "fetched_at": "2026-12-25T00:00:22.471779+00:00",
+      "path": "entries/other/ops120-wechat-local-viewer.md",
+      "summary": "ローカルに用意した微信チャットデータを、会話・メッセージの閲覧、全文検索、CSV/JSON形式での連絡先エクスポートに利用できます。任意設定でOpenAI互換LLMに接続し、チャットの要約や質問応答を行う機能もREADMEに記載されています。"
+    },
+    {
       "name": "TheXTech",
       "genre": "other",
       "url": "https://github.com/TheXTech/TheXTech",
@@ -188082,6 +188290,37 @@
       "fetched_at": "2026-12-23T11:52:23.560140+00:00",
       "path": "entries/other/mustafab3irat-last-call.md",
       "summary": "開いているタブを整理候補に分類し、候補ごとに理由を表示する。重複タブの整理、リーディングリストへの移動、閉じたタブの復元に対応。現在のタブ、固定タブ、音声再生中のタブは整理候補から除外する。"
+    },
+    {
+      "name": "Sprite Reskin Lab",
+      "genre": "other",
+      "url": "https://github.com/kumi0708/2d-sprite-reskin-lab",
+      "repo": "kumi0708/2d-sprite-reskin-lab",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "近傍保存率などの数値はREADMEに記載されたデモ内評価で、独立した実測ではありません。READMEのローカル実行手順は入力で末尾が欠けており、完了した手順を確認できません。",
+      "stars": 3,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 1243,
+      "language": "JavaScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2135888196118700147"
+      ],
+      "fetched_at": "2026-12-25T00:01:11.715236+00:00",
+      "path": "entries/other/kumi0708-2d-sprite-reskin-lab.md",
+      "summary": "64×64のフレーム1を描き直し、8フレームの歩行アニメへ適用するブラウザラボ。スキンのペイント、PNG読込、ベイク設定の変更、UV表示や評価指標の確認、ルックアップ・スキン・リスキン済みスプライトシートの可逆PNG書き出しに対応するとREADMEに記載されています。"
     },
     {
       "name": "VibeHardware",
