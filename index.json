@@ -1,5 +1,5 @@
 {
-  "count": 8776,
+  "count": 8784,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11561,6 +11561,37 @@
       "fetched_at": "2026-12-06T06:46:54.446655+00:00",
       "path": "entries/3d-motion/waylow-bonewidget.md",
       "summary": "Blender用アドオン。カスタムボーン形状のライブラリを使ってリグに形状を適用し、ボーンカラーを管理できる。メッシュからライブラリ項目を追加し、サムネイルを自動生成・画像指定・プレースホルダーから選べる。"
+    },
+    {
+      "name": "Terrabanana",
+      "genre": "3d-motion",
+      "url": "https://github.com/xikhar/terrabanana",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは取得済み情報で不明です。利用・再配布条件は確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "xikhar/terrabanana",
+      "stars": 206,
+      "forks": 20,
+      "open_issues": 1,
+      "size_kb": 74224,
+      "language": "JavaScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133415376314683645"
+      ],
+      "fetched_at": "2026-12-25T10:13:24.418235+00:00",
+      "path": "entries/3d-motion/xikhar-terrabanana.md",
+      "summary": "レイアウトを塗り、Nano Banana 3で地形用マップを生成して3D表示します。地形を侵食処理し、6種類のタイル可能なPBR素材を適用できます。16-bit高さマップ（PNG、.r16）、ノーマルマップ、マスク、カラー、GLBメッシュ、スクリーンショットを出力できます。"
     },
     {
       "name": "SNUG: Self-Supervised Neural Dynamic Garments",
@@ -41666,6 +41697,24 @@
       ],
       "fetched_at": "2026-11-18T14:24:02.745406+00:00",
       "path": "articles/2026-11-01-author-ai.md"
+    },
+    {
+      "name": "AIエージェントに会社の仕事を任せる権限の分け方｜読む・下書き・確定を分けて、通販から会計・メールまで任せた設計",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-17-ai-agent-kengen-yomu-shitagaki-kakutei.html",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の導入事例や、境界を越えさせる試験で仕組みが停止したという結果は著者による報告であり、独立した実機検証は確認していない。記事に記載された方法の実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2133430698258440640"
+      ],
+      "fetched_at": "2026-12-25T10:17:26.667486+00:00",
+      "path": "articles/2026-12-17-author-ai.md"
     },
     {
       "name": "AIエージェントの誤削除事故から学ぶ、削除防止と復旧の手順",
@@ -84357,6 +84406,37 @@
       "summary": "公式READMEは、Claude Code skillとして、イラストからゲーム用2Dスプライトを作る機能を説明している。アイソメトリックまたは横スクロール視点、ペイント調またはピクセルアートに対応し、歩行・戦闘・詠唱などの動きや各フレームの影を作ると記載。これらはREADMEにある作者の説明で、独立した品質評価ではな"
     },
     {
+      "name": "Antigravity / Gemini CLI Skills Repository",
+      "genre": "coding-agent",
+      "url": "https://github.com/rominirani/antigravity-skills",
+      "repo": "rominirani/antigravity-skills",
+      "license": "unknown",
+      "stars": 651,
+      "language": "Python",
+      "created": "2026-01-14",
+      "updated": "2026-12-17",
+      "forks": 212,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 39,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはライセンスをApache 2.0と記載していますが、取得済みのリポジトリ情報ではライセンスがunknownです。LICENSEファイルの内容は確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133415376314683645"
+      ],
+      "fetched_at": "2026-12-25T10:07:15.677635+00:00",
+      "path": "entries/coding-agent/rominirani-antigravity-skills.md",
+      "summary": "Google AntigravityおよびGemini CLI向けのサンプルスキルを提供します。Antigravity向けには、自然言語の依頼を専門的な指示・ツール・コンテキストへ振り分ける「Agentic Command」パターンを、基本ルーティング、静的リソース利用、Few-Shot学習、ツール利用と検証の4段階で"
+    },
+    {
       "name": "code-video-showcase",
       "genre": "coding-agent",
       "url": "https://github.com/Moessif/code-video-showcase",
@@ -88749,6 +88829,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/coding-agent/lucianodiisouza-flecha-browser.md",
       "summary": "Chromiumベースのブラウザー。サイドバー、Spaces、コマンドバー、Peek、分割表示、サイト別TypeScript/CSS、DevToolsなどを備える。READMEは、Coding agents設定でローカルMCPサーバーを有効にすると、Claude CodeやCursorなどからタブ一覧、ページ内容、コン"
+    },
+    {
+      "name": "Creating Oneshot Hero Landing Pages",
+      "genre": "coding-agent",
+      "url": "https://github.com/nroadley/Creating-Oneshot-Hero-Landing-Pages",
+      "repo": "nroadley/Creating-Oneshot-Hero-Landing-Pages",
+      "license": "MIT",
+      "language": "unknown",
+      "created": "2026-08-14",
+      "updated": "2026-08-14",
+      "commit_cadence": "stale",
+      "open_issues": 0,
+      "size_kb": 15,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは動画生成にGemini APIキーが必要とされていますが、利用料金、利用上限、アカウント条件、モデルの利用可能性はREADMEから確認できません。",
+      "stars": 147,
+      "forks": 13,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133415376314683645"
+      ],
+      "fetched_at": "2026-12-25T10:13:23.784331+00:00",
+      "path": "entries/coding-agent/nroadley-creating-oneshot-hero-landing-pages.md",
+      "summary": "Antigravity向けスキルとして、動画生成素材を使った動画スクラブ式パララックス・ヒーローのランディングページを計画、設計、構築する手順を提供する。READMEによると、参照画像生成、10秒・16:9のMP4動画生成、400vhの固定表示と動画スクラブを組み合わせたindex.htmlの実装、ローカルプレビュー起"
     },
     {
       "name": "Hill Climb",
@@ -114587,6 +114698,37 @@
       "fetched_at": "2026-12-13T18:22:58.898663+00:00",
       "path": "entries/image-gen/sirioberati-gradient-descent-for-a-face.md",
       "summary": "READMEでは、1枚の写真を目標に、位置・大きさ・角度・色・強さを持つブロブを描画し、誤差が小さくなるよう勾配降下法で調整する仕組みを説明しています。学習済みの記録をWebGLページで再生できます。3D回転表示の深度はブロブから学習したものではなく、単一写真からDepth Anything V2 Smallが推定する"
+    },
+    {
+      "name": "Nanode AI Render Engine",
+      "genre": "image-gen",
+      "url": "https://github.com/Kovname/nano-banana-render",
+      "repo": "Kovname/nano-banana-render",
+      "license": "GPL-3.0",
+      "stars": 117,
+      "language": "Python",
+      "created": "2025-10-03",
+      "updated": "2026-12-21",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 26,
+      "size_kb": 226678,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133430937606094962"
+      ],
+      "fetched_at": "2026-12-25T10:04:13.027622+00:00",
+      "path": "entries/image-gen/kovname-nano-banana-render.md",
+      "summary": "READMEによると、BlenderのレンダーエンジンやエディターパネルからAI画像・動画生成、アップスケール、背景除去、テクスチャ生成、スタイル変換などを利用できる。Mist深度マップ、Eeveeレンダー、手描きの照明マスク、アニメーションガイドを入力として扱う機能も記載されている。Nano Banana 3による最"
     },
     {
       "name": "SpriteBrew",
@@ -209598,6 +209740,37 @@
       "summary": "作者は、恋愛相談において感情を整理し、関係やチャット記録を分析して次の行動を提案するCodex Skillと説明している。会話文の提案、誘い方、対話演習、チャットスクリーンショットや書き出しテキストの分析にも対応するとREADMEに記載。機能と効果は作者の説明で、独立検証はない。"
     },
     {
+      "name": "Awesome Nano Banana Pro",
+      "genre": "prompt-design",
+      "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+      "repo": "ZeroLu/awesome-nanobanana-pro",
+      "license": "MIT",
+      "stars": 10510,
+      "language": "unknown",
+      "created": "2025-11-10",
+      "updated": "2026-12-25",
+      "forks": 883,
+      "open_issues": 24,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 91,
+      "size_kb": 1052,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHub APIのlicense表示はMITだが、READMEのライセンスバッジはCC BY 4.0を示す。対象リポジトリのライセンス表示に食い違いがある。 GitHub APIのライセンス表示はMITだが、READMEのバッジはCC BY 4.0を示しており食い違う。適用されるライセンスはREADMEだけでは確定できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133430937606094962"
+      ],
+      "fetched_at": "2026-12-25T10:05:25.775486+00:00",
+      "path": "entries/prompt-design/zerolu-awesome-nanobanana-pro.md",
+      "summary": "Nano Banana向けの画像生成プロンプトや視覚表現の例を集めたリポジトリ。READMEには、群像構図、2000年代風の鏡越しセルフィー、ファッション撮影、1990年代風ポートレートなどのプロンプト例が掲載されている。"
+    },
+    {
       "name": "Jane Street Agent Skills — Socratic Tutor",
       "genre": "prompt-design",
       "url": "https://github.com/janestreet/agent_skills",
@@ -226900,6 +227073,37 @@
       "summary": "READMEでは、プロモーション動画、製品デモ、キネティックタイポグラフィ、解説動画などを、動画のように再生する単一のindex.htmlとして作成できると説明。任意のフレームからMP4を書き出す機能も記載されている。これらはREADMEの説明であり、独立した実動作確認はしていない。"
     },
     {
+      "name": "NanoBanana PPT Skills",
+      "genre": "video-gen",
+      "url": "https://github.com/op7418/NanoBanana-PPT-Skills",
+      "repo": "op7418/NanoBanana-PPT-Skills",
+      "license": "unknown",
+      "stars": 3458,
+      "language": "Python",
+      "created": "2026-01-09",
+      "updated": "2026-01-19",
+      "forks": 355,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2757,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上のライセンス表示はMITだが、取得済み資料にはライセンス本文がなく、利用条件の確認は未完了。2K生成時間などの性能記述は作者の説明で、独立実測ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133430937606094962"
+      ],
+      "fetched_at": "2026-12-25T10:04:31.161085+00:00",
+      "path": "entries/video-gen/op7418-nanobanana-ppt-skills.md",
+      "summary": "READMEによると、文書から要点とスライド構成を作り、Nano Banana Pro（Gemini 3 Pro Image Preview）でスライド画像を生成する。可灵 AIでページ間の転場動画を生成し、動画と静止画像を混ぜたインタラクティブ再生や、FFmpegを使った全体動画の合成もできると説明されている。これら"
+    },
+    {
       "name": "Editroom",
       "genre": "video-gen",
       "url": "https://github.com/robbietilton/Editroom",
@@ -229105,6 +229309,35 @@
       "fetched_at": "2026-12-24T17:28:01.845045+00:00",
       "path": "entries/video-gen/blotato-contentskills.md",
       "summary": "AIエージェントを使って縦型動画を作成・編集し、Webアプリでライブプレビューを確認できます。ストーリーボードへの修正コメント、承認後の動画生成、追加修正に対応するとREADMEに記載されています。テーマ、パーツ、エフェクト、トランジション、サウンド、テンプレート、スキルもリポジトリに含まれます。"
+    },
+    {
+      "name": "StoryGen Atelier",
+      "genre": "video-gen",
+      "url": "https://github.com/0xsline/StoryGen-Atelier",
+      "repo": "0xsline/StoryGen-Atelier",
+      "license": "Apache-2.0",
+      "stars": 1072,
+      "language": "JavaScript",
+      "created": "2025-12-03",
+      "updated": "2026-12-16",
+      "forks": 168,
+      "open_issues": 3,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 8399,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133415376314683645"
+      ],
+      "fetched_at": "2026-12-25T10:14:01.840247+00:00",
+      "path": "entries/video-gen/0xsline-storygen-atelier.md",
+      "summary": "ストーリーボードの作成・編集、静止画プレビュー、個別ショットのレンダリング、MP4の組み立てに対応。画像生成や動画生成のプロバイダーを選択でき、任意で音声・音楽のミックスや字幕付き音声の生成も行える。"
     },
     {
       "name": "Timeline Studio",
