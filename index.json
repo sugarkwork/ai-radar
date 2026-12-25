@@ -1,5 +1,5 @@
 {
-  "count": 8918,
+  "count": 8921,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -21284,6 +21284,24 @@
       "fetched_at": "2026-12-22T23:25:49Z",
       "path": "models/3d-motion/yuqun-phystate.md",
       "summary": "RGB画像・動画から将来の3D点軌跡を予測し、点の速度や衝突情報をデコードする研究用world model。公式READMEでは、Kubricモデルによる動画デモとDROIDロボットデータ向けモデルを案内している。README掲載のロボット評価では速度・衝突予測は有効化されていない。"
+    },
+    {
+      "name": "PhysSkin++: Real-Time and Generalizable Physics-Based Animation",
+      "genre": "3d-motion",
+      "url": "https://zju3dv.github.io/PhysSkin_plus/",
+      "published": "2026-10-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。ページは手法とデモを説明するが、再現可能な実装手順やPhysSkin++本体の配布を確認できない。リンク先の共有GitHub READMEが説明する推論・重みはPhysSkin向けであり、PhysSkin++の実装・動作根拠として扱っていない。実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136461972468310445"
+      ],
+      "fetched_at": "2026-12-25T16:17:10.563162+00:00",
+      "path": "articles/2026-10-19-author-physskin-real-time-and-generalizable-physics-based-animation.md"
     },
     {
       "name": "Pose-based Neural Clothing for Animated Characters",
@@ -93928,6 +93946,37 @@
       "summary": "公式READMEによると、ローカルファイル・フォルダ・リンクの整理、複数形式のプレビュー、Word・Excel・PowerPointの草稿編集、選択箇所をDSHの会話に渡す機能を提供する。対応形式や一部機能には変換要件・制限がある。"
     },
     {
+      "name": "Supertutor",
+      "genre": "coding-agent",
+      "url": "https://github.com/cskwork/supertutor-skill",
+      "repo": "cskwork/supertutor-skill",
+      "license": "MIT",
+      "stars": 34,
+      "language": "JavaScript",
+      "created": "2026-06-26",
+      "updated": "2026-12-04",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 310,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2123694338588971422"
+      ],
+      "fetched_at": "2026-12-25T15:50:40.036142+00:00",
+      "path": "entries/coding-agent/cskwork-supertutor-skill.md",
+      "summary": "学習者に自分の言葉で説明させ、説明の最初の不足点を6種類の基準で判定し、その点に絞ったソクラテス式の質問を返す。ヒントは「着眼点」「原理の説明」「回答提示」の順に段階化し、学習モードや学習の進行状態を扱うとREADMEに記載されている。"
+    },
+    {
       "name": "riffsheet",
       "genre": "coding-agent",
       "url": "https://github.com/riffkit/riffsheet",
@@ -95494,6 +95543,37 @@
       "fetched_at": "2026-12-24T22:27:20.002276+00:00",
       "path": "entries/coding-agent/ghoseb-pi-percy.md",
       "summary": "Piのコンテキストが満杯になる前に、古いツール出力を短い参照に置き換えたり、古いメッセージ範囲を短いノートにまとめたりできる。元のメッセージはセッションに残り、recallで検索して読み直せる。READMEによると、圧縮対象はエージェントが選び、適用前に各圧縮を検査する。"
+    },
+    {
+      "name": "Claude Skills Starter Kit",
+      "genre": "coding-agent",
+      "url": "https://github.com/lukasreese/claude-skills-starter-kit",
+      "repo": "lukasreese/claude-skills-starter-kit",
+      "license": "MIT",
+      "stars": 13,
+      "language": "unknown",
+      "created": "2026-03-19",
+      "updated": "2026-03-19",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 12,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「AIが毎日賢くなる」「同じ間違いを繰り返さない」などの効果はREADMEにある作者の説明で、独立した実用・再現性確認はない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2123694338588971422"
+      ],
+      "fetched_at": "2026-12-25T15:55:51.548826+00:00",
+      "path": "entries/coding-agent/lukasreese-claude-skills-starter-kit.md",
+      "summary": "READMEによると、Markdown形式の3つのスキル（Brand Identity、Learning Log、Session Memory）を提供する。ブランドの色・フォント・文体などの指示、修正や好みの記録、セッション内容の記録を扱う。"
     },
     {
       "name": "Fermion Collider",
