@@ -1,5 +1,5 @@
 {
-  "count": 8905,
+  "count": 8916,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7822,6 +7822,37 @@
       "fetched_at": "2026-12-25T02:16:26.955625+00:00",
       "path": "entries/3d-motion/polygonjs-polygonjs.md",
       "summary": "READMEによると、ノードを接続してWeb向け3Dシーンを非破壊的に編集できる。GLSLシェーダー、材質、アニメーション、手続き型モデリング、テクスチャ、音声用のノードを備える。APIやプラグインで拡張でき、Three.jsのオブジェクトにもアクセスできる。"
+    },
+    {
+      "name": "ICT-FaceKit",
+      "genre": "3d-motion",
+      "url": "https://github.com/USC-ICT/ICT-FaceKit",
+      "repo": "USC-ICT/ICT-FaceKit",
+      "license": "MIT",
+      "stars": 818,
+      "language": "Python",
+      "created": "2020-02-19",
+      "updated": "2020-12-01",
+      "forks": 124,
+      "open_issues": 15,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 227693,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEで確認できるのはICT-FaceKitとICT Face Model Lightの説明、およびMITライセンス表記。配布物ごとのライセンス適用範囲、利用条件、対応形式、導入手順、実行環境はREADME本文から確認できないため不明。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2136263243689767096"
+      ],
+      "fetched_at": "2026-12-25T14:45:23.586670+00:00",
+      "path": "entries/3d-motion/usc-ict-ict-facekit.md",
+      "summary": "READMEは、顔のベーストポロジー、顔のランドマーク、剛体・モーフ可能頂点、および共通トポロジーに登録したライトステージスキャンデータ由来の線形形状ベクトルを含む「ICT Face Model Light」とツールキットを説明している。顔、頭部・首、口、目、歯などの構成要素と頂点・ポリゴン数、UVレイアウト、Mult"
     },
     {
       "name": "3D Gen Studio",
@@ -59846,6 +59877,24 @@
       "path": "articles/2026-12-18-author-openrouter-rejects-mistral-5-calls-at-its-lowest-rates-if-you-block-training.md"
     },
     {
+      "name": "OpenTide UE5.8用の水と泡のプラグイン",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/opentide",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は配布資料の説明や作者の報告を紹介している。記事内でもプラグインの導入・描き出しは未実施とされており、実用性と再現性は独立確認されていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136326475762876645"
+      ],
+      "fetched_at": "2026-12-25T14:43:15.888819+00:00",
+      "path": "articles/2026-12-21-author-opentide-ue5.8.md"
+    },
+    {
       "name": "OpenUIで表データの取得をUI生成と分ける",
       "genre": "article",
       "url": "https://x.com/bernvadell/status/2112918558879449539",
@@ -68340,6 +68389,22 @@
       "path": "articles/2026-12-24-author-sns.md"
     },
     {
+      "name": "『社長失格』のハイパーネットでは何があったのか｜板倉雄一郎氏の1996年と1997年を、当時の記事で読み直した",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-22-itakura-yuichiro-shacho-shikkaku-hypernet-nani-ga-atta.html",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2136383056223379896"
+      ],
+      "fetched_at": "2026-12-25T14:49:02.912156+00:00",
+      "path": "articles/2026-12-22-author-1996-1997.md"
+    },
+    {
       "name": "【公式】Claude Codeの「直しました」で終わらせない。画面の確認まで任せるSkillの作り方",
       "genre": "article",
       "url": "https://x.com/i/article/2109537400099930112",
@@ -68741,6 +68806,24 @@
       ],
       "fetched_at": "2026-12-23T00:10:35.377896+00:00",
       "path": "articles/2026-11-17-author-ai-32.md"
+    },
+    {
+      "name": "イラストからの3Dキャラクター制作で、参照資料を準備する手順",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2136080711828508833",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と制作結果は投稿者らの報告であり、独立した再現確認はない。顔や髪の仕上がりは参照資料の品質に左右されると投稿者自身が述べており、記載された改善案も未検証。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2136397835558170885"
+      ],
+      "fetched_at": "2026-12-25T14:45:23.244173+00:00",
+      "path": "articles/2026-12-24-author-3d.md"
     },
     {
       "name": "イラスト・設定画・回転映像を使ったClaude Opus 5.6＋Blenderのキャラクター造形記録",
@@ -117248,6 +117331,37 @@
       "summary": "公式READMEによると、キャラクターの立ち絵から、部品分割とリグを使って待機・攻撃・被弾・倒れなどのアニメーションを組み立て、透明PNGのスプライトシート、マスク、モーションJSONを出力する。READMEは、各フレームの高さ・足元・色数・透明度・セル境界・アクションごとのフレーム数を検査し、dotomata ver"
     },
     {
+      "name": "ComfyUI-Workflow-Studio",
+      "genre": "image-gen",
+      "url": "https://github.com/ketle-man/ComfyUI-Workflow-Studio",
+      "repo": "ketle-man/ComfyUI-Workflow-Studio",
+      "license": "MIT",
+      "stars": 23,
+      "language": "JavaScript",
+      "created": "2026-03-18",
+      "updated": "2026-12-25",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 55,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 43215,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べるWFS-Games v0.5.0のGameタブ、8タイトル、クリア後の画像生成は、添付READMEでは確認できない。READMEにある対象リポジトリのバージョン表記はv0.13.1。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/kitou_yu/status/2123665656340230457"
+      ],
+      "fetched_at": "2026-12-25T14:35:21.058070+00:00",
+      "path": "entries/image-gen/ketle-man-comfyui-workflow-studio.md",
+      "summary": "ComfyUIのカスタムノードとして、ワークフロー、モデル、画像、プロンプトの管理、生成設定などの画像メタデータ確認、プロンプト支援、セマンティック画像検索、バッチ生成を行うUIを提供する。ワークフローをComfyUIキャンバスへ送る機能があり、UI形式とAPI形式に対応するとREADMEに記載されている。"
+    },
+    {
       "name": "Krea 2 Efficient Edit",
       "genre": "image-gen",
       "url": "https://github.com/BenDLH/comfyui-krea2-efficient-edit",
@@ -152208,6 +152322,37 @@
       "summary": "公式READMEによると、PowerToysはWindowsのカスタマイズと日常作業の効率化を助けるユーティリティ集で、30種類を超えるユーティリティを含む。READMEの一覧にはMouse Without Borders、Advanced Paste、Text Extractor、Always on Top、Powe"
     },
     {
+      "name": "RustDesk",
+      "genre": "other",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "repo": "rustdesk/rustdesk",
+      "license": "AGPL-3.0",
+      "stars": 137536,
+      "language": "Rust",
+      "created": "2020-09-28",
+      "updated": "2026-12-25",
+      "forks": 22751,
+      "open_issues": 287,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 93937,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136352492472693128"
+      ],
+      "fetched_at": "2026-12-25T14:48:38.843322+00:00",
+      "path": "entries/other/rustdesk-rustdesk.md",
+      "summary": "RustDeskはRust製のリモートデスクトップソフトウェア。公式READMEでは、公開の rendezvous/relay サーバーを使う方法、自分でサーバーを設定する方法、独自サーバーを書く方法を案内している。投稿者は、離れた場所から家族のPCを支援する用途を紹介している。"
+    },
+    {
       "name": "Excalidraw",
       "genre": "other",
       "url": "https://github.com/excalidraw/excalidraw",
@@ -153517,6 +153662,37 @@
       "fetched_at": "2026-11-17T02:22:22.975408+00:00",
       "path": "entries/other/docling-project-docling.md",
       "summary": "PDF、DOCX、PPTX、XLSX、HTML、画像、音声などの文書形式を解析し、Markdown、HTML、WebVTT、JSONなどへ出力する。PDFではページレイアウト、読み順、表構造、コード、数式などを扱う。OCR、音声認識、動画解析、MCPサーバー、APIサーバーもREADMEに記載されている。"
+    },
+    {
+      "name": "uBlock Origin (uBO)",
+      "genre": "other",
+      "url": "https://github.com/gorhill/uBlock",
+      "repo": "gorhill/uBlock",
+      "license": "GPL-3.0",
+      "stars": 70526,
+      "language": "JavaScript",
+      "created": "2015-04-01",
+      "updated": "2026-12-24",
+      "forks": 4507,
+      "open_issues": 17,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 160693,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が案内するuBlock Origin LiteはREADMEで関連プロジェクトとして別に示されている。Liteの機能・導入条件は、このリポジトリのREADMEからは確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136352492472693128"
+      ],
+      "fetched_at": "2026-12-25T14:49:14.602233+00:00",
+      "path": "entries/other/gorhill-ublock.md",
+      "summary": "READMEは、uBOをChromiumとFirefox向けのコンテンツブロッカーと説明し、既定のフィルターリストで広告、トラッカー、ポップアップ、マルウェアサイトなどをブロックすると記載。ホストファイルとカスタムルールもサポートする。"
     },
     {
       "name": "Coolify",
@@ -162942,6 +163118,37 @@
       "summary": "組合せ最適化のためのソフトウェア群。公式READMEはCP-SATを含む制約プログラミングソルバー、線形計画ソルバー、ナップサックや経路探索などのアルゴリズムを挙げている。投稿者は、ゲーム面の空間占有・障害物・クリア条件を数理制約にし、CP-SATで解のない面を検査する使い方を提案している。"
     },
     {
+      "name": "Bitwarden Client Applications",
+      "genre": "other",
+      "url": "https://github.com/bitwarden/clients",
+      "repo": "bitwarden/clients",
+      "license": "unknown",
+      "language": "TypeScript",
+      "created": "2016-03-09",
+      "updated": "2026-12-25",
+      "commit_cadence": "daily",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提示されたREADMEではライセンスの記載を確認できず、測定値もunknownです。具体的な利用手順やパスワード管理機能の詳細は、このREADMEからは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "stars": 14529,
+      "forks": 2353,
+      "open_issues": 1754,
+      "size_kb": 1612573,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136352492472693128"
+      ],
+      "fetched_at": "2026-12-25T14:47:58.449785+00:00",
+      "path": "entries/other/bitwarden-clients.md",
+      "summary": "元投稿ではBitwardenを、パスワードを付箋に書いておく代わりに使うツールとして紹介しています。公式READMEによると、このリポジトリにはBitwardenのクライアントアプリがあり、iOS・Androidアプリは別リポジトリです。"
+    },
+    {
       "name": "Mitosis",
       "genre": "other",
       "url": "https://github.com/BuilderIO/mitosis",
@@ -168831,6 +169038,37 @@
       "fetched_at": "2026-11-23T01:37:07.020665+00:00",
       "path": "entries/other/happycola233-tchmaterial-parser.md",
       "summary": "国家中小学智慧教育平台の電子教科書プレビューURLを解析し、複数の教科書ファイルを一括ダウンロードする。ファイル名の自動設定、ダウンロード済みファイルのスキップ、PDFへのしおり追加、進捗・エラーの確認、停止や再試行に対応するとREADMEに記載されている。"
+    },
+    {
+      "name": "BleachBit",
+      "genre": "other",
+      "url": "https://github.com/bleachbit/bleachbit",
+      "repo": "bleachbit/bleachbit",
+      "license": "GPL-3.0",
+      "stars": 7883,
+      "language": "Python",
+      "created": "2014-03-10",
+      "updated": "2026-12-24",
+      "forks": 498,
+      "open_issues": 235,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 40694,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136352492472693128"
+      ],
+      "fetched_at": "2026-12-25T14:48:42.210925+00:00",
+      "path": "entries/other/bleachbit-bleachbit.md",
+      "summary": "不要ファイルを削除してディスク容量を空け、プライバシーを維持するためのクリーンアップを行うとREADMEに記載されています。個々の効果や削除対象は設定に依存し、READMEだけでは詳細を確認できません。"
     },
     {
       "name": "HomeBox",
@@ -208217,6 +208455,37 @@
       "summary": "公式資料によると、平坦なテクスチャ画像からbase color、normal、height、roughness、ambient occlusion（AO）の5種類のPBRマップを推定する。metalnessはこのリリースでは推定しないため、金属を含む素材では別途作成が必要。作者はトップダウンのマテリアルテクスチャ向けで"
     },
     {
+      "name": "ComfyUI-WFS-Games",
+      "genre": "other",
+      "url": "https://github.com/ketle-man/ComfyUI-WFS-Games",
+      "repo": "ketle-man/ComfyUI-WFS-Games",
+      "license": "MIT",
+      "stars": 0,
+      "language": "JavaScript",
+      "created": "2026-11-17",
+      "updated": "2026-12-06",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 36,
+      "size_kb": 44208,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはComfyUI Workflow Studioへの依存が示されているが、必要なバージョン、導入手順、その他の実行条件は提示された範囲では確認できない。READMEはexperimentalと記載。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/kitou_yu/status/2123665656340230457"
+      ],
+      "fetched_at": "2026-12-25T14:35:15.591181+00:00",
+      "path": "entries/other/ketle-man-comfyui-wfs-games.md",
+      "summary": "ComfyUI Workflow StudioにGameタブを追加し、複数のゲームを遊べるようにするパック。ゲームのクリアやプレイ内容に応じたプロンプトを使い、Workflow Studioで画像を生成する。READMEにはシューティング、レース、タイピング、テニスなどのゲームが掲載されている。Prompt Typer"
+    },
+    {
       "name": "Confucius4-R2T2-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/netease-youdao/Confucius4-R2T2-GGUF",
@@ -239782,6 +240051,30 @@
       ],
       "fetched_at": "2026-12-22T14:15:03.659974+00:00",
       "path": "articles/2026-12-20-author-deepany-what-s-new-guided-edit.md"
+    },
+    {
+      "name": "EverWorld-Omni-1.0-ComfyUI",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0-ComfyUI",
+      "model": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
+      "license": "other",
+      "downloads": 7818,
+      "likes": 6,
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "重みはMiniMax H3 Community License Agreementの対象。公式READMEはEU、英国、韓国、米国を適用地域から除外している。対象のHugging Face配布ページ本文は取得できず、実際のファイル一覧とサイズは未確認。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/SlipperyGem/status/2136319650233458747"
+      ],
+      "fetched_at": "2026-12-25T14:36:37Z",
+      "path": "models/video-gen/everworld-everworld-omni-1.0-comfyui.md",
+      "summary": "作者の公式READMEによると、MiniMax-H3から調整した33Bモデルを単一の生成器として使い、テキスト、開始フレーム、開始・終了フレーム、画像・動画・音声などの参照入力に対応する4モードで、24 fpsの動画と同期した32 kHzステレオ音声を生成する。ComfyUI向けにbf16、fp8_scaled、int"
     },
     {
       "name": "FFmpeg",
