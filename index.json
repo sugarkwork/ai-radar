@@ -1,5 +1,5 @@
 {
-  "count": 8578,
+  "count": 8590,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37018,6 +37018,37 @@
       "summary": "ツール出力をLLMに渡す前に、保存内容を参照できるCCRマーカーと構造化プレビューに置き換える。必要時に全文を取得できる。自動展開、段階的取得、コンテキストの中間ターンの退避を設定できる。"
     },
     {
+      "name": "Hermes Workstation OS",
+      "genre": "agent-framework",
+      "url": "https://github.com/CoeusInstitute/hermes-workstation-os",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はMITと述べるが、対象リポジトリのREADMEはMITNC-1.0と表記している。LICENSE本文の条件は添付資料では確認できない。 元投稿はMITと記載しているが、READMEのバッジはMITNC-1.0。LICENSE本文は添付資料に含まれず、具体的な利用条件は未確認。既存バックエンドやSQLite会話データの共有について、添付範囲では詳細な接続条件を確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "CoeusInstitute/hermes-workstation-os",
+      "stars": 21,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 21038,
+      "language": "TypeScript",
+      "created": "2026-12-15",
+      "updated": "2026-12-24",
+      "archived": false,
+      "commits_30d": 8,
+      "commits_90d": 8,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/TiagerBao/status/2133415659271033243"
+      ],
+      "fetched_at": "2026-12-25T06:51:41.750634+00:00",
+      "path": "entries/agent-framework/coeusinstitute-hermes-workstation-os.md",
+      "summary": "Hermes Agent向けの3カラムのデスクトップ操作画面。READMEでは、セッション一覧、Chromiumブラウザー、3D知識グローブ、Model Lab、Obsidian vault閲覧、Office・メディア閲覧、PowerShell、ライブチャット、並列サブエージェント、2×2のメトリクス表示を紹介している"
+    },
+    {
       "name": "Salt's Secrets",
       "genre": "agent-framework",
       "url": "https://github.com/dotv-7/salts-secrets-plugin",
@@ -47017,6 +47048,24 @@
       ],
       "fetched_at": "2026-12-22T22:20:46.522283+00:00",
       "path": "articles/2026-12-17-author-ding-dong-merrily-ai-six-questions-to-ask-before-signing-off-a-christmas-ad.md"
+    },
+    {
+      "name": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "genre": "article",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "人数や活動目的はAnthropicの調査結果。少なくとも15人についてはロシアへの渡航を示唆する証拠があるとされるが、軍への編入は確定していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/0xGky/status/2133421428452045153"
+      ],
+      "fetched_at": "2026-12-25T06:50:12.110953+00:00",
+      "path": "articles/2026-12-15-author-disrupting-the-use-of-claude-in-a-deceptive-recruitment-operation-for-russia-s-w.md"
     },
     {
       "name": "Do You See What You Draw? A Semantic Closed-Loop Framework for Holistic Evaluation of Unified Multimodal Models",
@@ -58382,6 +58431,24 @@
       ],
       "fetched_at": "2026-12-21T07:14:21.154317+00:00",
       "path": "articles/2026-12-14-author-programmatic-inference-compiling-requests-into-self-verifying-programs.md"
+    },
+    {
+      "name": "Programmatic’s supply chain falls short of buyers’ demands as agencies seek to tighten control",
+      "genre": "article",
+      "url": "https://digiday.jp/agencies/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "指定された日本版URLは取得できなかった。公開日と内容は同題のDigiday英語原記事で確認した。調査結果はJounce Mediaによるもので、独立再集計は行っていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/DIGIDAYJAPAN/status/2136314743493185638"
+      ],
+      "fetched_at": "2026-12-25T07:04:20.013278+00:00",
+      "path": "articles/2026-12-15-author-programmatic-s-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-ti.md"
     },
     {
       "name": "Project Suncatcher試作衛星からの初応答",
@@ -95940,6 +96007,28 @@
       "summary": "Piコーディングエージェント向けのLoRAをQwen4-35B-A3Bのベース重みにマージした、llama.cpp用のテキストモデル。low・high・xhighで同じ重みを使える。著者のBF16評価ではSWE-bench Pro Hardのhighでベースと同じ69.3%を記録し、ベースのlow比で成功試行当たりの出"
     },
     {
+      "name": "RadixArk_DaisyRose-27B-GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/bartowski/RadixArk_DaisyRose-27B-GGUF",
+      "model": "bartowski/RadixArk_DaisyRose-27B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 16710,
+      "likes": 32,
+      "created": "2026-11-18",
+      "updated": "2026-11-18",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123561641853981048"
+      ],
+      "fetched_at": "2026-12-25T06:52:17Z",
+      "path": "models/coding-agent/bartowski-radixark_daisyrose-27b-gguf.md",
+      "summary": "RadixArkのDaisyRose-27Bをローカル推論向けにGGUF量子化した配布物。テキスト生成、ツール呼び出し形式の出力、対応する画像プロジェクターを使用した画像入力を扱えると配布者は説明している。MTP層も収録されている。"
+    },
+    {
       "name": "Replit",
       "genre": "coding-agent",
       "url": "https://replit.com/",
@@ -114637,6 +114726,24 @@
       "path": "articles/2026-11-14-author-h3-image-character-swap-multiple-by-color-v0.1.md"
     },
     {
+      "name": "H3 Image Edit vs Qwen Image 2.1 Edit",
+      "genre": "image-gen",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1y0csoc/h3_image_edit_vs_qwen_image_21_edit/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "カスタムノードの完全な構成と再現性は未確認。作者によると一部の自作ノードは他環境で同様に動かない可能性がある。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123562200182964613"
+      ],
+      "fetched_at": "2026-12-25T07:02:35.110124+00:00",
+      "path": "articles/2026-11-19-author-h3-image-edit-vs-qwen-image-2.1-edit.md"
+    },
+    {
       "name": "HotaruBreedAnima v3.0",
       "genre": "image-gen",
       "url": "https://huggingface.co/JujoHotaru/BreedSeriesForAnima",
@@ -120877,6 +120984,37 @@
       "fetched_at": "2026-12-21T21:48:44.000873+00:00",
       "path": "entries/link-inspiration/heyjunpenn-awesome-jev.md",
       "summary": "Jevを使った公開GitHubプロジェクトを11カテゴリで一覧し、各項目についてJevが担う具体的な判断と公開証拠へのリンクを示すカタログです。READMEは997件のユニークな公開リポジトリを掲載すると説明しています。"
+    },
+    {
+      "name": "Open Paywall Gallery",
+      "genre": "link-inspiration",
+      "url": "https://github.com/paywallpro/paywall-gallery",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は1110件と述べるが、READMEの公開件数は1846件。 元投稿の1110件に対し、READMEは1846件と記載。公開版は厳選されたプレビューで、全履歴や詳細分析はPaywallPro側にあると説明されている。データの再利用ライセンスはREADMEでは確認できない。収益指標やコンバージョンへの効果は独立検証されていない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "paywallpro/paywall-gallery",
+      "stars": 985,
+      "forks": 135,
+      "open_issues": 4,
+      "size_kb": 260193,
+      "language": "unknown",
+      "created": "2026-05-18",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 9,
+      "commits_90d": 23,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133415640597971030"
+      ],
+      "fetched_at": "2026-12-25T06:55:23.523431+00:00",
+      "path": "entries/link-inspiration/paywallpro-paywall-gallery.md",
+      "summary": "課金画面の代表画像、利用可能なオンボーディングのプレビュー、価格体系、課金画面の分類を閲覧できる。カテゴリ別の索引や無料体験、月額・年額の比較資料もある。"
     },
     {
       "name": "CS 329Z Learning Wiki",
@@ -141164,6 +141302,24 @@
       ],
       "fetched_at": "2026-12-23T05:23:41.976142+00:00",
       "path": "articles/2026-11-17-author-amd-mi355x-deepseek-traffic-tuned-speculators.md"
+    },
+    {
+      "name": "AMD x Unsloth: Unlocking the World's First NPU for Unsloth Desktop",
+      "genre": "model-serving",
+      "url": "https://www.amd.com/en/blogs/2026/unlocking-the-amd-ryzen-ai-npu-for-unsloth-desktop.html",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPU比2〜4倍のエネルギー効率はUnslothの説明であり、比較機種・測定条件は確認できない。Linux対応とQ4NXの詳細はUnsloth公式ガイドに基づく。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123558027550916796"
+      ],
+      "fetched_at": "2026-12-25T06:57:06.817962+00:00",
+      "path": "articles/2026-11-19-author-amd-x-unsloth-unlocking-the-world-s-first-npu-for-unsloth-desktop.md"
     },
     {
       "name": "ARC-1.0",
@@ -172196,6 +172352,37 @@
       "summary": "オシレーターによる映像生成、回転・ピクセル化、テクスチャ合成、カメラ・動画・画像・画面入力、WebRTC経由の映像共有。p5.jsやThree.jsの描画結果も入力にできるとREADMEは説明している。"
     },
     {
+      "name": "Tirith",
+      "genre": "other",
+      "url": "https://github.com/sheeki03/tirith",
+      "repo": "sheeki03/tirith",
+      "stars": 2802,
+      "forks": 109,
+      "open_issues": 31,
+      "size_kb": 43422,
+      "language": "Rust",
+      "created": "2026-02-02",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 89,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2133417014182232109"
+      ],
+      "fetched_at": "2026-12-25T06:53:35.161734+00:00",
+      "path": "entries/other/sheeki03-tirith.md",
+      "summary": "READMEによると、シェルコマンドや貼り付け内容、ファイルを検査し、ホモグラフURL、パイプ経由のシェル実行、Base64の復号と実行、認証情報の持ち出しなどを検出する。危険度や実行環境によって警告またはブロックする。"
+    },
+    {
       "name": "Liquid AI Cookbook",
       "genre": "other",
       "url": "https://github.com/Liquid4All/cookbook",
@@ -197739,6 +197926,37 @@
       "summary": "READMEによると、ブラウザー上で2Dピクセルエフェクトやキャラクターアニメーションを編集し、PNG画像、アニメーション画像、ゲームエンジン向け形式などへ書き出せます。編集とレンダリングはローカルで行うと説明されています。"
     },
     {
+      "name": "Nations Reforged",
+      "genre": "other",
+      "url": "https://github.com/DandanITman/Nations-Reforged",
+      "repo": "DandanITman/Nations-Reforged",
+      "stars": 14,
+      "forks": 2,
+      "open_issues": 1,
+      "size_kb": 96067,
+      "language": "TypeScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 68,
+      "commits_90d": 68,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133419418063343718"
+      ],
+      "fetched_at": "2026-12-25T06:50:35.415617+00:00",
+      "path": "entries/other/dandanitman-nations-reforged.md",
+      "summary": "13の国家から選び、都市建設、交易、技術研究を進める3Dリアルタイム戦略ゲーム。5つの時代を収録し、AIとの対戦、チュートリアル、マルチプレイに対応するとREADMEに記載されている。"
+    },
+    {
       "repo": "prasanthj/duckdb-jev",
       "name": "duckdb-jev",
       "genre": "other",
@@ -217604,6 +217822,24 @@
       "summary": "Fluid Speech ProをApple Core AI向けに変換したGlade用の自動音声認識モデル。Cleanはフィラーや反復を除いた編集済み書き起こし、Verbatimはフィラーや反復を残した逐語書き起こしを行うと配布者が説明している。"
     },
     {
+      "name": "Gemini Notebook の Immersive Audio Overviews",
+      "genre": "tts-audio",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "段階的提供のため利用可否はアカウントによる。投稿にあるPro・Ultraの提供状況と最大10人という上限は、確認したブログとヘルプでは確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/JackyPengcnm/status/2133418160820822160"
+      ],
+      "fetched_at": "2026-12-25T06:50:47.450716+00:00",
+      "path": "articles/2026-12-16-author-gemini-notebook-immersive-audio-overviews.md"
+    },
+    {
       "name": "Gove Mac Skill",
       "genre": "tts-audio",
       "url": "https://github.com/Omnitopia/gove-mac-tts",
@@ -231863,6 +232099,28 @@
       "path": "articles/2026-11-08-kof97ai-codex-seedance-keyframe.md"
     },
     {
+      "name": "Comfy-Org/LongCat-Video-Avatar",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Comfy-Org/LongCat-Video-Avatar",
+      "model": "Comfy-Org/LongCat-Video-Avatar",
+      "license": "mit",
+      "downloads": 166244,
+      "likes": 31,
+      "created": "2026-11-18",
+      "updated": "2026-11-18",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123561707868242371"
+      ],
+      "fetched_at": "2026-12-25T06:52:41Z",
+      "path": "models/video-gen/comfy-org-longcat-video-avatar.md",
+      "summary": "音声に合わせて人物の動画を生成するLongCat-Video-Avatar 1.6をComfyUIで利用するための重みを配布。原版の作者は音声・テキストからの動画生成、参照画像を加えた生成、動画の継続生成を説明している。口の動きや長尺生成の安定性の改善は原版作者の報告で、当該再パッケージでの独立実測はない。"
+    },
+    {
       "name": "ComfyUI-WhispCut",
       "genre": "video-gen",
       "url": "https://github.com/id-fa/ComfyUI-WhispCut",
@@ -233468,6 +233726,30 @@
       "risk_notes": "123秒という値は投稿者測定。HyperFlow等の別モデルと解像度やサンプラをそろえず速度優位を一般化しない。 今回の動作・推論・生成・性能は未検証。",
       "path": "models/video-gen/pika-labs-pika-h3-flex-turbo-lora.md",
       "summary": "Pika のオープンウェイト動画モデル **Pika H3 Flex** に、数ステップ蒸留を合成した LoRA。**2ステップ下書き → 4ステップ本番 → 8ステップ高画質**を、それぞれ単体ファイルで提供する。"
+    },
+    {
+      "name": "ReDiverse-MiniMax-H3",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/ReDiverse/ReDiverse-MiniMax-H3",
+      "model": "ReDiverse/ReDiverse-MiniMax-H3",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "MiniMax H3 Community LicenseはEU、英国、韓国、米国を適用地域から除外する。商用売上などに追加条件がある。配布はアクセス条件への同意が必要。ReDiverse-TF併用時の結果はこのLoRA単独の効果として扱えない。",
+      "downloads": 198,
+      "likes": 43,
+      "created": "2026-11-16",
+      "updated": "2026-12-22",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123561942157828521"
+      ],
+      "fetched_at": "2026-12-25T06:53:15+00:00",
+      "path": "models/video-gen/rediverse-rediverse-minimax-h3.md",
+      "summary": "MiniMax-H3 Turboの4ステップ動画生成に適用するReDiverse-FT LoRA。作者は初回サンプリングステップだけに適用し、シード間の生成内容の多様性を改善する目的と説明している。モデルカード掲載のVBench DINO多様性はStudent 36.5、FT 44.1、FTとTF併用50.9、Teac"
     },
     {
       "name": "ReFrameVideo H3 LoRA",
