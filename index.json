@@ -1,5 +1,5 @@
 {
-  "count": 8590,
+  "count": 8614,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3072,6 +3072,37 @@
       "summary": "Unreal EngineのAnimGraphにKawaiiPhysicsノードを追加し、髪やスカートなど揺れるものを簡易物理でアニメーションさせるプラグイン。球・カプセル・平面の衝突、風や重力、カスタム力、ボーン制約、BlueprintまたはC++からのパラメータ操作などに対応するとREADMEが説明している。"
     },
     {
+      "name": "Shader Gradient",
+      "genre": "3d-motion",
+      "url": "https://github.com/ruucm/shadergradient",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはMITと記載しているが、取得済みGitHub APIのlicenseはunknown。パッケージごとの適用条件は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ruucm/shadergradient",
+      "stars": 3436,
+      "forks": 210,
+      "open_issues": 18,
+      "size_kb": 91584,
+      "language": "TypeScript",
+      "created": "2022-04-16",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133462551606305155"
+      ],
+      "fetched_at": "2026-12-25T07:09:45.529101+00:00",
+      "path": "entries/3d-motion/ruucm-shadergradient.md",
+      "summary": "Reactで動く3Dグラデーションを描画できる。色、速度、強度、形状、カメラなどを設定でき、URLのクエリから設定を読み込める。Vue 3向けパッケージも案内されている。"
+    },
+    {
       "name": "Blender Tools",
       "genre": "3d-motion",
       "url": "https://github.com/EpicGames/BlenderTools",
@@ -5378,6 +5409,35 @@
       "fetched_at": "2026-12-23T06:27:23.699590+00:00",
       "path": "entries/3d-motion/dgreenheck-ez-tree.md",
       "summary": "READMEでは、調整可能な多数のパラメーターを持つ手続き型樹木生成器として説明されています。生成コードはライブラリとしてアプリに取り込め、ブラウザー用アプリでは樹木を作成してPNGまたはGLBで書き出せるとされています。Three.jsのシーンへ生成した樹木を追加する例と、複数樹木向けにカメラ距離で詳細度を切り替える"
+    },
+    {
+      "name": "curtains.js",
+      "genre": "3d-motion",
+      "url": "https://github.com/martinlaxenaire/curtainsjs",
+      "repo": "martinlaxenaire/curtainsjs",
+      "stars": 1840,
+      "forks": 114,
+      "open_issues": 12,
+      "size_kb": 45752,
+      "language": "JavaScript",
+      "created": "2018-04-25",
+      "updated": "2025-04-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133462551606305155"
+      ],
+      "fetched_at": "2026-12-25T07:12:16.706750+00:00",
+      "path": "entries/3d-motion/martinlaxenaire-curtainsjs.md",
+      "summary": "画像や動画を含むHTML要素をWebGLのテクスチャ付き平面に変換し、シェーダーで動かせる。CSSで平面のサイズと位置を指定できる。RenderTargetやShaderPassによる後処理、FXAAによるアンチエイリアスのクラスもREADMEに記載されている。"
     },
     {
       "name": "fake-bpy-module",
@@ -20000,6 +20060,22 @@
       "path": "articles/2026-11-05-author-instanthand-feed-forward-3d-gaussian-splatting-for-animatable-hand-avatar-recons.md"
     },
     {
+      "name": "Lilo & Scratch BTS reveal the workings of Disney's new animation technique",
+      "genre": "3d-motion",
+      "url": "https://www.creativebloq.com/news/lilo-and-scratch-bts-show-the-workings-of-disneys-radical-new-animation-technique",
+      "published": "2026-12-08",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133452719474225651"
+      ],
+      "fetched_at": "2026-12-25T07:15:15.756844+00:00",
+      "path": "articles/2026-12-08-author-lilo-scratch-bts-reveal-the-workings-of-disney-s-new-animation-technique.md"
+    },
+    {
       "name": "MAVE: Reconstructing Editable 3D Blockouts from Film Shots",
       "genre": "3d-motion",
       "url": "https://arxiv.org/abs/2611.22464",
@@ -25205,6 +25281,35 @@
       "fetched_at": "2026-12-21T10:20:55.332654+00:00",
       "path": "entries/agent-framework/fathah-hermes-desktop.md",
       "summary": "Hermes Agentの導入・設定・チャットをGUIで操作する。READMEによれば、ストリーミング表示、セッション検索、プロファイル切替、モデル設定、メモリ編集、タスク予約、メッセージング接続を備える。ローカルとリモートのバックエンドを選べる。"
+    },
+    {
+      "name": "Nanobrowser",
+      "genre": "agent-framework",
+      "url": "https://github.com/nanobrowser/nanobrowser",
+      "repo": "nanobrowser/nanobrowser",
+      "stars": 14655,
+      "forks": 1585,
+      "open_issues": 121,
+      "size_kb": 2470,
+      "language": "TypeScript",
+      "created": "2024-12-31",
+      "updated": "2026-12-04",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 34,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133504228270178638"
+      ],
+      "fetched_at": "2026-12-25T07:17:53.684857+00:00",
+      "path": "entries/agent-framework/nanobrowser-nanobrowser.md",
+      "summary": "サイドパネルの自然言語指示でページの読み取り、クリック、入力、タブ移動を行う。タブグループごとの並行タスク、画像・ファイル添付、CSVやMarkdownの保存、音声入力、会話履歴の編集・書き出しに対応するとREADMEは説明する。Askモードでは送信・削除・アップロード等の前に確認を求め、Autoモードでは進行する。サ"
     },
     {
       "name": "e2e",
@@ -40537,6 +40642,24 @@
       "path": "articles/2026-12-23-author-ai-2026.md"
     },
     {
+      "name": "AIが作ったHTML、スマホで「コード」になって読めない問題。Cloudflare無料枠で非公開ページにして、自由に読める設定Skillsを配布します",
+      "genre": "article",
+      "url": "https://tetumemo.m-newsletter.com/posts/40a5ce8ff9470a27",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "詳細な初回設定とSkill一式は有料部分と明記されている。無料公開部分で確認できる手順と配布ファイルの内容は区別する。記事の運用件数は著者の報告。無料運用の可否は利用サービスと設定・利用量に依存する。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2133430839270854957"
+      ],
+      "fetched_at": "2026-12-25T07:07:01.977230+00:00",
+      "path": "articles/2026-12-09-author-ai-html-cloudflare-skills.md"
+    },
+    {
       "name": "AIが操作する、タスク管理できるWebメーラー｜MCPサーバーとClaude Skillsに対応した Kurage AI Mail",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-07-mcp-server-claude-skills-ai-mail-kurage-ai-mail.html",
@@ -41091,6 +41214,22 @@
       ],
       "fetched_at": "2026-12-13T13:30:25.617808+00:00",
       "path": "articles/2026-11-12-author-ai-9cdf71a067003e4c.md"
+    },
+    {
+      "name": "AI漫剧“抽卡师”：在“盲盒”里找镜头的人",
+      "genre": "article",
+      "url": "https://www.chinanews.com/cj/2026/12-16/10749420.shtml",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133452719474225651"
+      ],
+      "fetched_at": "2026-12-25T07:14:57.237593+00:00",
+      "path": "articles/2026-12-16-author-ai-556478d7b3cdb5b8.md"
     },
     {
       "name": "AI漫剧导演 有人为圆梦卖房 有人三个月就得转型",
@@ -48103,6 +48242,22 @@
       "path": "articles/2026-12-14-author-fish-audio-open-sources-realtime1-mini-full-duplex-voice-agent.md"
     },
     {
+      "name": "Five AI shorts that broke out of the AI-video bubble",
+      "genre": "article",
+      "url": "https://sloptvnews.com/ai-shorts-broke-out-december-2026/",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133452719474225651"
+      ],
+      "fetched_at": "2026-12-25T07:14:57.037962+00:00",
+      "path": "articles/2026-12-16-author-five-ai-shorts-that-broke-out-of-the-ai-video-bubble.md"
+    },
+    {
       "name": "Five ways criminals are using AI",
       "genre": "article",
       "url": "https://www.technologyreview.com/2024/05/21/1092625/five-ways-criminals-are-using-ai/",
@@ -51695,6 +51850,22 @@
       "path": "articles/2026-12-19-author-it-chatgpt-skydive-windows.md"
     },
     {
+      "name": "Ibai Abad Waited Years to Make The Child of the Sea",
+      "genre": "article",
+      "url": "https://www.thedaringcreatives.com/creator-stories/ibai-abad-child-of-the-sea-ai-animated-short/",
+      "published": "2026-12-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133452719474225651"
+      ],
+      "fetched_at": "2026-12-25T07:15:05.054428+00:00",
+      "path": "articles/2026-12-14-author-ibai-abad-waited-years-to-make-the-child-of-the-sea.md"
+    },
+    {
       "name": "Ignite 2026: Microsoft AI Announces 7 New Models",
       "genre": "article",
       "url": "https://www.thurrott.com/a-i/microsoft-ai/343999/ignite-2026-microsoft-ai-announces-7-new-models",
@@ -53337,6 +53508,22 @@
       ],
       "fetched_at": "2026-11-10T06:14:16Z",
       "path": "articles/2026-04-04-andrej-karpathy-llm-wiki.md"
+    },
+    {
+      "name": "LLMO 対策・AI検索 対策を自社サイトのコードで｜llms.txt、AI のクローラーを許可する robots.txt、構造化データ、5万件を超えたサイトマップの分け方",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-17-llmo-taisaku-llms-txt-robots-txt-kouzouka-data.html",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2133469931043991616"
+      ],
+      "fetched_at": "2026-12-25T07:06:03.655591+00:00",
+      "path": "articles/2026-12-17-author-llmo-ai-llms.txt-ai-robots.txt-5.md"
     },
     {
       "name": "LLMs を用いたブラックボックス最適化手法における事前情報の影響",
@@ -64525,6 +64712,22 @@
       ],
       "fetched_at": "2026-12-24T18:31:47.339475+00:00",
       "path": "articles/2026-03-06-author-xgb-ddpm-noise-refreshed-gradient-boosting-for-scalable-diffusion-on-the-cpu.md"
+    },
+    {
+      "name": "Xindi Zhang Trained AI on Her Own Drawings and the Cities She Left",
+      "genre": "article",
+      "url": "https://www.thedaringcreatives.com/creator-stories/xindi-zhang-song-of-drifters-comfyui/",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133452719474225651"
+      ],
+      "fetched_at": "2026-12-25T07:14:57.548597+00:00",
+      "path": "articles/2026-12-16-author-xindi-zhang-trained-ai-on-her-own-drawings-and-the-cities-she-left.md"
     },
     {
       "name": "Xing-Audio Technical Report",
@@ -102947,6 +103150,68 @@
       "summary": "財務諸表などのデータを取得し、財務指標やパフォーマンス・リスク指標を計算するPythonツールキット。READMEでは株式、オプション、通貨、暗号資産、ETF、投資信託、指数、マネーマーケット、コモディティ、経済指標などを対象として挙げている。売買や利益を保証するものではない。"
     },
     {
+      "name": "AData",
+      "genre": "finance-quant",
+      "url": "https://github.com/1nchaos/adata",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開APIには利用制限が生じる可能性がある。料金、登録要否、港米株対応は添付READMEでは確認できない。金融データの正確性や取得成功率は独立検証していない。",
+      "repo": "1nchaos/adata",
+      "stars": 5521,
+      "forks": 725,
+      "open_issues": 29,
+      "size_kb": 1722,
+      "language": "Python",
+      "created": "2023-05-23",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 8,
+      "commits_90d": 12,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/linlin454136/status/2133520906953855162"
+      ],
+      "fetched_at": "2026-12-25T07:10:10.582367+00:00",
+      "path": "entries/finance-quant/1nchaos-adata.md",
+      "summary": "READMEによると、A株の銘柄コード、日足・週足・月足、当日分時系列、指数構成銘柄、配当、概念銘柄などを取得できる。複数のデータ源を切り替える設計を説明している。"
+    },
+    {
+      "name": "easyquotation",
+      "genre": "finance-quant",
+      "url": "https://github.com/shidenggui/easyquotation",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "外部の行情提供元に依存する。READMEの速度表記はネットワーク正常時の著者の説明であり、現在の応答速度や取得成功率は不明。集思録の一部データはCookie未設定時に制限があり、指数ETFには金ETF・貨幣ETFが含まれないと記載されている。",
+      "repo": "shidenggui/easyquotation",
+      "stars": 5513,
+      "forks": 1520,
+      "open_issues": 7,
+      "size_kb": 236,
+      "language": "Python",
+      "created": "2015-12-23",
+      "updated": "2026-02-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/linlin454136/status/2133520906953855162"
+      ],
+      "fetched_at": "2026-12-25T07:10:31.889077+00:00",
+      "path": "entries/finance-quant/shidenggui-easyquotation.md",
+      "summary": "新浪・腾讯の行情取得、全市場の株価スナップショット、銘柄を指定した単数・複数の取得に対応する手順がある。腾讯の香港株リアルタイム行情と日足、集思録の指数ETF照会の使用例も掲載されている。"
+    },
+    {
       "name": "TradingMCP",
       "genre": "finance-quant",
       "url": "https://github.com/atilaahmettaner/tradingmcp",
@@ -103412,6 +103677,37 @@
       "summary": "READMEによれば、投資テーマを産業チェーンに分解し、供給制約や競争環境を調べ、企業・基金の研究優先順位を整理する。公告、財報、顧客、産能などの証拠とリスクを確認する研究手法を提供する。取引執行や利益保証は対象外。"
     },
     {
+      "name": "efinance",
+      "genre": "finance-quant",
+      "url": "https://github.com/Micro-sheep/efinance",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHubの測定済みライセンス表示はMITだが、READMEは商用利用を禁止している。適用される利用条件は確定できない。 READMEは学習・交流目的に限定し商用利用を禁止している。GitHubのMIT表示と利用制限の整合性は未確定。商用利用の可否は要確認。掲載例の現在の動作やデータの正確性は未確認。",
+      "repo": "Micro-sheep/efinance",
+      "stars": 4214,
+      "forks": 764,
+      "open_issues": 150,
+      "size_kb": 602,
+      "language": "Python",
+      "created": "2021-02-25",
+      "updated": "2026-07-17",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/linlin454136/status/2133520906953855162"
+      ],
+      "fetched_at": "2026-12-25T07:10:48.238185+00:00",
+      "path": "entries/finance-quant/micro-sheep-efinance.md",
+      "summary": "READMEでは株式・基金・先物のデータ取得を説明している。株価履歴取得の例にはA株、米国株、ETF、5分足があり、株式名による指定例もある。"
+    },
+    {
       "name": "TradingAgents-Astock",
       "genre": "finance-quant",
       "url": "https://github.com/simonlin1212/TradingAgents-astock",
@@ -103441,6 +103737,37 @@
       "fetched_at": "2026-12-05T12:19:58.888026+00:00",
       "path": "entries/finance-quant/simonlin1212-tradingagents-astock.md",
       "summary": "READMEによると、A株向けに7種類の分析エージェントを備え、強気・弱気の投研議論、リスク議論、Research ManagerとPortfolio Managerによる分析を行う構成。行情、ニュース、財務、政策、資金動向などを扱うと説明されている。これはREADMEの機能説明であり、独立した実用性や予測精度の確認で"
+    },
+    {
+      "name": "Ashare",
+      "genre": "finance-quant",
+      "url": "https://github.com/mpquant/Ashare",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "新浪・腾讯のデータ切替は作者の説明。現在の接続可否、データの正確性、実取引への適合性は未確認。対応OS、依存パッケージの全体、ライセンス条件は添付READMEから確定できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "mpquant/Ashare",
+      "stars": 3977,
+      "forks": 674,
+      "open_issues": 16,
+      "size_kb": 187,
+      "language": "Python",
+      "created": "2021-06-11",
+      "updated": "2025-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/linlin454136/status/2133520906953855162"
+      ],
+      "fetched_at": "2026-12-25T07:11:03.911405+00:00",
+      "path": "entries/finance-quant/mpquant-ashare.md",
+      "summary": "中国A株の株価を get_price() で取得し、DataFrame として扱う。READMEには日足・週足・月足および1分、5分、15分、30分、60分足の説明がある。証券コードは sh000001 や 000001.XSHG などの形式を例示している。"
     },
     {
       "name": "FinRL-X",
@@ -104285,6 +104612,37 @@
       "fetched_at": "2026-12-25T02:33:01.916426+00:00",
       "path": "entries/finance-quant/salesforceairesearch-uni2ts.md",
       "summary": "READMEによると、Moirai系列を用いた時系列のゼロショット予測、事前学習済みモデルの微調整、評価、事前学習を扱う。PandasのデータをGluonTS形式に変換し、ローリング評価用の窓を生成する例がある。"
+    },
+    {
+      "name": "investment_data",
+      "genre": "finance-quant",
+      "url": "https://github.com/chenditc/investment_data",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Tushare APIの利用権限によって取得できるデータが異なる。READMEでは指数構成銘柄の月次ウェイト補完にindex_weightの権限が必要とされる。料金条件は不明。",
+      "repo": "chenditc/investment_data",
+      "stars": 1618,
+      "forks": 198,
+      "open_issues": 16,
+      "size_kb": 1232,
+      "language": "Python",
+      "created": "2022-07-19",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 27,
+      "commits_90d": 53,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/linlin454136/status/2133520906953855162"
+      ],
+      "fetched_at": "2026-12-25T07:11:16.765139+00:00",
+      "path": "entries/finance-quant/chenditc-investment_data.md",
+      "summary": "Dolt上の金融データを取得し、Qlib形式に変換できる。日次更新では株価と指数データを扱い、指数構成銘柄の履歴や価格・調整係数の整合性を検証する。選択した銘柄と期間の株数ベースの出来高も出力できる。"
     },
     {
       "name": "FinanceDataReader",
@@ -130769,6 +131127,37 @@
       "summary": "Appleアプリのビルド、起動、画面・アクセシビリティツリーの確認を統合するMCPサーバー。標準プロファイルは15ツール、fullは49ツール。SSH経由のMacビルド、実機操作、UIフロー縮小、表示品質検査を扱う。"
     },
     {
+      "name": "EastmoneyMCP · 东方财富妙想 MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/ai-eastmoney/EastmoneyMCP",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは利用料金、無料枠の期間・上限、データ権限の詳細を確認できない。投稿の無料提供に関する主張は未確認。リポジトリ内容の著作権は东方财富に帰属し、許諾範囲を超える商用利用・再配布等には事前許可が必要。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ai-eastmoney/EastmoneyMCP",
+      "stars": 25,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 491,
+      "language": "unknown",
+      "created": "2026-10-31",
+      "updated": "2026-12-18",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 8,
+      "commits_90d": 19,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/linlin454136/status/2133520906953855162"
+      ],
+      "fetched_at": "2026-12-25T07:09:10.086675+00:00",
+      "path": "entries/mcp-server/ai-eastmoney-eastmoneymcp.md",
+      "summary": "READMEによると、A株・香港株・米国株、基金、債券、指数・板块、マクロ・産業データの照会、条件による銘柄筛選、ニュース・研究レポート・公告の検索をMCP経由で利用できる。実際の取得範囲はサービス権限、銘柄のカバレッジ、更新時点に依存する。"
+    },
+    {
       "name": "Kdenlive MCP",
       "genre": "mcp-server",
       "url": "https://github.com/AMMIROSOH/Kdenlive-mcp",
@@ -153196,6 +153585,37 @@
       "summary": "画面・カメラ・マイクを録画し、編集、共有、エクスポートできる。Instant Modeは録画中にアップロードして停止後に共有リンクを作成し、Studio Modeはローカル録画後に編集する。字幕・文字起こし、タイトル・要約・チャプター生成、コメントや視聴分析、チームワークスペースにも対応するとREADMEに記載。"
     },
     {
+      "name": "Dub Links",
+      "genre": "other",
+      "url": "https://github.com/dubinc/dub.link",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのライセンス説明ではコアはAGPLv3、/eeは商用ライセンス。リポジトリ全体がAGPLv3とは限らない。元投稿の取得済み抜粋にはDubへの具体的な言及がない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "dubinc/dub.link",
+      "stars": 25352,
+      "forks": 3447,
+      "open_issues": 69,
+      "size_kb": 87015,
+      "language": "TypeScript",
+      "created": "2022-08-27",
+      "updated": "2026-12-17",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133504228270178638"
+      ],
+      "fetched_at": "2026-12-25T07:18:31.114216+00:00",
+      "path": "entries/other/dubinc-dub.link.md",
+      "summary": "短縮リンクとコンバージョン追跡を扱う、オープンソースのリンクアトリビューション基盤。READMEではセルフホスティングも案内している。"
+    },
+    {
       "name": "Ghost Downloader 3",
       "genre": "other",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
@@ -154546,6 +154966,35 @@
       "last_release_at": "",
       "path": "entries/other/facebookresearch-sam2.md",
       "summary": "SAM 2は、画像と動画を対象とするプロンプト可能な視覚セグメンテーション用モデルです。画像予測、画像の自動マスク生成、動画内の複数オブジェクトのセグメンテーションと追跡に対応するAPIを提供します。READMEは、動画推論でプロンプトを追加し、動画フレームへマスクを伝播できると説明しています。"
+    },
+    {
+      "name": "React Email",
+      "genre": "other",
+      "url": "https://github.com/resend/react-email",
+      "repo": "resend/react-email",
+      "stars": 20091,
+      "forks": 1149,
+      "open_issues": 46,
+      "size_kb": 175754,
+      "language": "TypeScript",
+      "created": "2022-09-19",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 59,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133504228270178638"
+      ],
+      "fetched_at": "2026-12-25T07:18:24.920245+00:00",
+      "path": "entries/other/resend-react-email.md",
+      "summary": "ReactとTypeScriptでメールを作成できる。Button、Container、Markdown、Tailwindなどのコンポーネントを提供する。READMEによると、EditorはReact Emailコンポーネントへの変換とHTML・プレーンテキストの出力に対応する。"
     },
     {
       "name": "json-render",
@@ -200646,6 +201095,35 @@
       "summary": "作者の説明によれば、スプライトの現フレームをせん断・圧縮して地面に投影し、歩行やスライムの変形に影を追従させる。時刻、影色、合成方法、解像度を切り替え、乗算と黒の半透明重ね合わせなどを比較できる。"
     },
     {
+      "name": "Pixel Art Rotation Lab",
+      "genre": "other",
+      "url": "https://github.com/kumi0708/pixel-art-rotation-lab",
+      "repo": "kumi0708/pixel-art-rotation-lab",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 2000,
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133411867993473311"
+      ],
+      "fetched_at": "2026-12-25T07:11:39.699462+00:00",
+      "path": "entries/other/kumi0708-pixel-art-rotation-lab.md",
+      "summary": "ナイーブ回転、RotSprite、ベイク角度、スプライトスタッキングをブラウザで比較できる。角度、方向数、色の許容差、スライス間隔、輪郭線の付け方を調整できる。"
+    },
+    {
       "name": "Pixel-Art Potion Liquid Slosh Lab",
       "genre": "other",
       "url": "https://github.com/kumi0708/pixel-art-liquid-slosh-lab",
@@ -218095,6 +218573,30 @@
       "summary": "音楽の説明文と歌詞を入力し、ボーカルを含む楽曲を生成するモデル。作者は空間的な音場、声の質感、楽器の忠実度を重視した追加学習と説明している。"
     },
     {
+      "name": "Kitten TTS 2 Mini",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/KittenML/kitten-tts-2-mini",
+      "model": "KittenML/kitten-tts-2-mini",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード上部の使用例には旧パッケージ名 kittentts があるが、同カードのUsageと公式READMEは kittenml を使用している。現行の手順には kittenml を採用した。日本語の音質・読み精度について独立評価は確認していない。",
+      "downloads": 35388,
+      "likes": 76,
+      "created": "2026-11-13",
+      "updated": "2026-11-18",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123551142647095795"
+      ],
+      "fetched_at": "2026-12-25T07:08:06Z",
+      "path": "models/tts-audio/kittenml-kitten-tts-2-mini.md",
+      "summary": "入力テキストから24 kHzの音声を生成するTTSモデル。82Mパラメータ、16言語、118音声を収録すると公式モデルカードは説明している。日本語にはYuki、Sakura、Haruka、Aoi、Harutoの音声が掲載されている。ONNXのint8・int4とPyTorchのfloat32を選択できる。"
+    },
+    {
       "name": "KittenTTS 2",
       "genre": "tts-audio",
       "url": "https://huggingface.co/KittenML/kitten-tts-2",
@@ -218848,6 +219350,22 @@
       ],
       "fetched_at": "2026-12-19T10:05:46.848719+00:00",
       "path": "articles/2026-11-11-author-tts.md"
+    },
+    {
+      "name": "The music industry’s new virtual reality: Behind the making of K-pop's chart-topping AI ballad",
+      "genre": "tts-audio",
+      "url": "https://www.koreajoongangdaily.com/entertainment/the-music-industrys-new-virtual-reality-behind-the-making-of-kpops-charttopping-ai-ballad/12997823",
+      "published": "2026-12-03",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133452719474225651"
+      ],
+      "fetched_at": "2026-12-25T07:15:24.779204+00:00",
+      "path": "articles/2026-12-03-author-the-music-industry-s-new-virtual-reality-behind-the-making-of-k-pop-s-chart-topp.md"
     },
     {
       "name": "TontaubeV1.1",
@@ -221312,6 +221830,37 @@
       "fetched_at": "2026-12-17T05:19:51.972609+00:00",
       "path": "entries/video-gen/guoyww-animatediff.md",
       "summary": "公式READMEは、AnimateDiffをコミュニティのテキスト画像生成モデルに追加学習なしで適用し、アニメーション生成に使うモジュールと説明しています。コミュニティモデルによる生成、MotionLoRAによる動きの制御、SparseCtrlによるRGB画像またはスケッチ入力での制御例を掲載しています。READMEは"
+    },
+    {
+      "name": "NarratoAI",
+      "genre": "video-gen",
+      "url": "https://github.com/linyqh/NarratoAI",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "外部APIの利用料金・上限は添付READMEでは確定できない。音声エンジンの対応条件は版やOSによって異なる。",
+      "repo": "linyqh/NarratoAI",
+      "stars": 12227,
+      "forks": 1653,
+      "open_issues": 14,
+      "size_kb": 10858,
+      "language": "Python",
+      "created": "2024-08-12",
+      "updated": "2026-10-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133504228270178638"
+      ],
+      "fetched_at": "2026-12-25T07:18:13.780167+00:00",
+      "path": "entries/video-gen/linyqh-narratoai.md",
+      "summary": "READMEによると、LLMを利用した解説文作成、動画の自動編集、音声ナレーションと字幕生成をまとめて扱う。短編ドラマの編集、剪映の下書き出力、複数のTTSエンジンにも対応するとされる。"
     },
     {
       "name": "Open-Sora Plan",
@@ -232579,6 +233128,22 @@
       "path": "articles/2026-11-02-author-history-forcing-distilling-history-dependent-continuations-for-long-horizon-vide.md"
     },
     {
+      "name": "How to Make a Full AI Video from a Storyboard (Seedance 2.5)",
+      "genre": "video-gen",
+      "url": "https://www.kapwing.com/resources/how-to-make-a-full-ai-video-from-a-storyboard-seedance-2-5/",
+      "published": "2026-08-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133452719474225651"
+      ],
+      "fetched_at": "2026-12-25T07:15:33.908158+00:00",
+      "path": "articles/2026-08-20-author-how-to-make-a-full-ai-video-from-a-storyboard-seedance-2.5.md"
+    },
+    {
       "name": "HyperFlow H3 Flash Faster Generation with 6GB of Vram",
       "genre": "video-gen",
       "url": "https://www.reddit.com/r/comfyui/comments/1y0antl/hyperflow_h3_flash_faster_generation_with_6gb_of/",
@@ -233476,6 +234041,24 @@
       "fetched_at": "2026-12-20T09:22:57+00:00",
       "path": "models/video-gen/nvidia-nvidia-nemotronlabs-ai-for-media-sports-tennis.md",
       "summary": "NVIDIAは、テニスのポイント映像を中心としたマルチモーダル入力に対し、ショットやコート上の位置、選手の動き、試合情報、ルール、音声の手掛かりについて、選択式または自由回答の質問応答を行うモデルと説明している。動画はMP4で最長2分、音声はWAV/MP3、画像はJPEG/PNG、テキストにも対応すると記載。モデルカー"
+    },
+    {
+      "name": "One reference sheet. A whole animated story.",
+      "genre": "video-gen",
+      "url": "https://x.com/Kling_ai/status/2133200489345060985",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Kling 4.5 PreviewはOmni Reference非対応。参照シートを専用の参照画像機能に登録できるとは確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133452719474225651"
+      ],
+      "fetched_at": "2026-12-25T07:15:49.587446+00:00",
+      "path": "articles/2026-12-16-author-one-reference-sheet.-a-whole-animated-story.md"
     },
     {
       "name": "Open-H3-Regenerate-2K-IC",
