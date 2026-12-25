@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 9030 件 — リポジトリ 5936, リンク集 225, モデル 605, 記事 2245, プロンプト 19 / ⚑ 要確認 7650 件
+収録 9038 件 — リポジトリ 5939, リンク集 225, モデル 607, 記事 2248, プロンプト 19 / ⚑ 要確認 7657 件
 
-## リポジトリ（5936）
+## リポジトリ（5939）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1861）
+### その他（1863）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -598,6 +598,7 @@
 | [AntV Infographic](entries/other/antvis-infographic.md) ⚑ | 7,202 | 574 | 停滞 | 0 | 2026-10-20 | 2026-12-01 | 2026-12-25 | MIT |
 | [Motion Primitives](entries/other/ibelick-motion-primitives.md) ⚑ | 7,198 | 332 | 月次 | 0 | 2026-09-28 | 2026-12-14 | 2026-12-25 | MIT |
 | [Ren'Py Visual Novel Engine](entries/other/renpy-renpy.md) ⚑ | 7,177 | 983 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-25 | unknown |
+| [Koharu](entries/other/koharu-rs-koharu.md) ⚑ | 7,175 | 553 | 毎日 | 100+ | 2026-12-25 | 2026-12-25 | 2026-12-25 | Apache-2.0 |
 | [SandDance](entries/other/microsoft-sanddance.md) ⚑ | 7,167 | 581 | 週次 | 16 | 2026-12-05 | 2026-12-09 | 2026-12-25 | MIT |
 | [Flax Engine](entries/other/flaxengine-flaxengine.md) ⚑ | 7,148 | 739 | 毎日 | 100+ | 2026-12-06 | 2026-12-07 | 2026-12-25 | unknown |
 | [Rellax](entries/other/dixonandmoe-rellax.md) ⚑ | 7,113 | 823 | 停滞 | 0 | 2024-08-24 | 2026-12-21 | 2026-12-25 | MIT |
@@ -628,6 +629,7 @@
 | [Pedalboard](entries/other/spotify-pedalboard.md) ⚑ | 6,475 | 376 | 週次 | 11 | 2026-11-09 | 2026-11-11 | 2026-12-25 | GPL-3.0 |
 | [Telegram Media Downloader](entries/other/neet-nestor-telegram-media-downloader.md) ⚑ | 6,450 | 637 | 週次 | 19 | 2026-10-19 | 2026-11-13 | 2026-12-25 | GPL-3.0 |
 | [Slither](entries/other/crytic-slither.md) ⚑ | 6,427 | 1,189 | 週次 | 9 | 2026-12-11 | 2026-12-16 | 2026-12-25 | AGPL-3.0 |
+| [Awesome Telegram](entries/other/ebertti-awesome-telegram.md) ⚑ | 6,389 | 868 | 毎日 | 95 | 2026-12-14 | 2026-12-25 | 2026-12-25 | unknown |
 | [httpSMS](entries/other/ndolestudio-httpsms.md) ⚑ | 6,387 | 1,177 | 毎日 | 100+ | 2026-11-24 | 2026-11-26 | 2026-12-25 | AGPL-3.0 |
 | [Mammoth.js](entries/other/mwilliamson-mammoth.js.md) ⚑ | 6,365 | 670 | 週次 | 8 | 2026-12-13 | 2026-12-20 | 2026-12-25 | BSD-2-Clause |
 | [OpenReel Video](entries/other/augani-openreel-video.md) ⚑ | 6,362 | 955 | 週次 | 8 | 2026-11-23 | 2026-11-23 | 2026-12-25 | MIT |
@@ -2724,7 +2726,7 @@
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-25 | MIT |
 | [vibe-hardware-skills](entries/coding-agent/aalobai1-vibe-hardware-skills.md) | 0 | 0 | 月次 | 3 | 2026-12-23 | 2026-12-24 | 2026-12-25 | MIT |
 
-### 3D・モーション（642）
+### 3D・モーション（643）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3310,6 +3312,7 @@
 | [DepthLive3D](entries/3d-motion/wake-82-depthlive3d.md) ⚑ | 9 | 0 | 毎日 | 37 | 2026-12-23 | 2026-12-24 | 2026-12-25 | MIT |
 | [HY Motion Studio](entries/3d-motion/wa-ys-hy-motion-pipeline.md) ⚑ | 9 | 1 | 停滞 | 0 | 2026-09-23 | 2026-12-24 | 2026-12-25 | GPL-3.0 |
 | [KokoroNui](entries/3d-motion/tingwei628-kokoronui.md) ⚑ | 9 | 0 | 週次 | 19 | 2026-12-20 | 2026-12-23 | 2026-12-25 | MIT |
+| [PinchDrop_PSP](entries/3d-motion/unrealxu-pinchdrop_psp.md) ⚑ | 9 | 0 | 週次 | 5 | 2026-12-10 | 2026-12-25 | 2026-12-25 | unknown |
 | [Poseforge](entries/3d-motion/wolfgangjblack-poseforge.md) ⚑ | 9 | 2 | 停滞 | 0 | 2026-07-12 | 2026-12-25 | 2026-12-25 | MIT |
 | [Rust'o'rama](entries/3d-motion/jarnold93-rustoramagui.md) | 9 | 0 | 週次 | 13 | 2026-12-12 | 2026-12-25 | 2026-12-25 | MIT |
 | [SD Gundam Studio](entries/3d-motion/tombelieber-sd-gundam-studio.md) ⚑ | 9 | 2 | 毎日 | 100+ | 2026-12-24 | 2026-12-25 | 2026-12-25 | MIT |
@@ -6607,9 +6610,9 @@
 - **[Phind](links/rag/https-www.phind.com.md)** ⚑  @hey_Jessicaai
   - 開発者向け検索・回答サービスとして紹介されたPhind。
 
-## モデル（605）
+## モデル（607）
 
-### モデル推論・配信（195）
+### モデル推論・配信（196）
 
 - **[6block/GLM-5.3-Flash-GGUF](models/model-serving/6block-glm-5.3-flash-gguf.md)** ⚑
   - GLM-5.3-Flashをllama.cpp対応のGGUF形式で利用できる。モデルカードは総パラメータ320B・活性18B、最大コンテキスト長1Mと説明している。カード記載の量子化版はIQ1_M、IQ2_XS、IQ3_XXS、IQ4_XSで、各版は15個のシャードに分割されている。
@@ -6707,6 +6710,8 @@
   - 作者のモデルカードによると、本配布物はzai-org/GLM-5.3-FlashをabliterationしたGGUFで、拒否応答を取り除く概念実証として作成された。カードは安全フィルタの低減によるセンシティブ、物議を醸す、または不適切な出力の可能性を警告している。これらは作者の説明であり、独立した効果・品質評価ではな
 - **[Huihui-DeepSeek-V4.1-Flash-1214-GGUF](models/model-serving/huihui-ai-huihui-deepseek-v4.1-flash-1214-gguf.md)** ⚑
   - 作者は、DeepSeek-V4.1-Flash-1214をベースにabliterationを適用したGGUFモデルとして掲載しています。作者の説明によると、変更対象は0始まりのレイヤー8〜28で、expert部分には適用していません。これは作者の説明であり、拒否抑制の効果や実用性を独立に検証したものではありません。
+- **[Huihui-DeepSeek-V4.1-Flash-1214-abliterated-GGUF](models/model-serving/huihui-ai-huihui-deepseek-v4.1-flash-1214-abliterated-gguf.md)** ⚑
+  - 配布者は、DeepSeek-V4.1-Flash-1214をabliterationで加工し、拒否を減らしたGGUFモデルとして説明している。拒否低減の程度や能力・品質の独立評価は確認できない。
 - **[Hy4 Flash MLX 8-bit MTP](models/model-serving/tensorfold-hy4-flash-mlx-8bit-mtp.md)** ⚑
   - TensorFoldによるHy4 FlashのMLX affine 8-bit変換モデル。配布者の説明では、TencentのDFly2 drafterを元の精度で同梱し、テキストと画像を入力するマルチモーダルモデルとして構成されている。
 - **[Hy4-flash-NVFP4 for Basalt](models/model-serving/jesdga-hy4-flash-basalt.md)** ⚑
@@ -7002,7 +7007,7 @@
 - **[unsloth/Qwen3.8-Flash-Next-GGUF](models/model-serving/unsloth-qwen3.8-flash-next-gguf.md)** ⚑  free / unsloth
   - Qwen3.8-Flash-NextのUnsloth配布GGUF量子化群。紹介対象のUD-IQ2_XSは3分割で約70.6GiB。
 
-### その他（129）
+### その他（130）
 
 - **[169Pi/Alpie_seed](models/other/169pi-alpie_seed.md)** ⚑  free / 169Pi
   - Qwen3.5-9Bを基にしたAlpie_seed。OllamaとGGUF配布があり、紹介はSWE-Bench Verifiedのコーディング評価。
@@ -7150,6 +7155,8 @@
   - NVIDIAの説明では、Gemma-4-E2B-itを追加事後学習したテキスト入出力モデルで、複数ターンのツール利用、指示追従、入力へのグラウンディングを強化し、ローカルの音声・デバイスアシスタントや組み込み用途を想定しています。これは提供者による説明で、独立した性能確認ではありません。
 - **[NVIDIA Nemotron 3.5 Decision 8B BF16](models/other/nvidia-nvidia-nemotron-3.5-decision-8b-bf16.md)** ⚑
   - テキストまたはJSONの状態と質問を入力し、候補選択（choice）、真偽（noul）、順序尺度のスコア（score）を返す意思決定モデル。各質問の選択肢について確率を出し、文章を生成しない。モデルカードは、分類・トリアージ、モデルやツールの選択、ゲーティングなどを用途例として挙げる。これらは用途の説明であり、個別タス
+- **[NVIDIA Nemotron Labs Dory 2.0 4B GGUF (maternion配布)](models/other/maternion-nemotron-labs-dory2.0-4b-gguf.md)** ⚑
+  - 配布元の説明では、4Bパラメータのテキスト生成・推論モデルをGGUF形式で利用できる。量子化ファイルはQ4_K_MからBF16まで複数掲載されている。モデルカードはllama.cpp、Ollama、vLLM等での利用例を載せ、ローカルのOpenAI互換サーバーとして起動する例も示す。NVIDIAは推論時のループ数を1〜
 - **[NVIDIA NemotronLabs AI for Media Sports Basketball](models/other/nvidia-nvidia-nemotronlabs-ai-for-media-sports-basketball.md)** ⚑
   - 公式モデルカードは、バスケットボールのプレー映像を対象に、選手の動作、シュートの種類と結果、リバウンド、プレー構造、背番号やチームカラーの識別について、選択式・自由記述の質問応答と構造化キャプション生成を行うモデルと説明しています。入力は動画・音声・画像・テキスト、出力はテキストです。これらはカードに記載された機能であ
 - **[NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](models/other/niruai-nvidia-nemotron-labs-dory2.0-4b-gguf.md)** ⚑
@@ -7858,9 +7865,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（2245）
+## 記事（2248）
 
-### 記事（1838）
+### 記事（1841）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
@@ -8058,6 +8065,7 @@
 - **[Artificial influence: Comparing the effects of AI and human source cues in reducing certainty in false beliefs](articles/2026-12-22-author-artificial-influence-comparing-the-effects-of-ai-and-human-source-cues-in-reduci.md)** ⚑
 - **[As Meta bets big on Muse AI agent, early safety mishaps surface](articles/2026-11-18-author-as-meta-bets-big-on-muse-ai-agent-early-safety-mishaps-surface.md)**
 - **[As decision model use skyrockets, is customization the next frontier?](articles/2026-11-17-author-as-decision-model-use-skyrockets-is-customization-the-next-frontier.md)** ⚑
+- **[Ashをシミュレーションで学習させ、Jetson搭載の実機ロボットアームで動作させる手順](articles/2026-12-15-author-ash-jetson.md)** ⚑
 - **[Asia stocks crumble after AI rout hits US markets](articles/2026-11-06-author-asia-stocks-crumble-after-ai-rout-hits-us-markets.md)**
 - **[Atomic Chat: Qwen 4 35B Uncensoredをローカルで動かす手順](articles/2026-12-04-author-atomic-chat-qwen-4-35b-uncensored.md)** ⚑
 - **[Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches](articles/2026-12-23-author-attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.md)** ⚑
@@ -8282,6 +8290,7 @@
 - **[Context Length Alone Hurts LLM Performance Despite Perfect Retrieval](articles/2025-10-06-author-context-length-alone-hurts-llm-performance-despite-perfect-retrieval.md)**
 - **[Control Room](articles/2026-11-09-openai-control-room.md)** ⚑  OpenAI
 - **[ControlRoom3D: Room Generation using Semantic Proxy Rooms](articles/2023-12-08-author-controlroom3d-room-generation-using-semantic-proxy-rooms.md)**
+- **[Controllable Fluid Motion Synthesis with Video Diffusion Model（SketchFluid）](articles/2026-12-15-author-controllable-fluid-motion-synthesis-with-video-diffusion-model-sketchfluid.md)**
 - **[Copilotが使えないと感じたら｜契約しただけでは業務効率化にならない理由と、次に入れるもの（AIシステム基盤とClaude Code）](articles/2026-12-07-author-copilot-ai-claude-code.md)** ⚑
 - **[CoreCalc: A Core Sequent Calculus Tool](articles/2026-12-24-author-corecalc-a-core-sequent-calculus-tool.md)**
 - **[Covert underperformance on safety research tasks](articles/2026-11-04-author-covert-underperformance-on-safety-research-tasks.md)** ⚑
@@ -9428,6 +9437,7 @@
 - **[iOS 27.3.1・iPadOS 27.3.1 のセキュリティ内容（MobileBackup）](articles/2026-12-21-author-ios-27.3.1-ipados-27.3.1-mobilebackup.md)** ⚑
 - **[iPhone『削除済み写真173,521件』主張の検証（PhotoData/Thumbnails）](articles/2026-10-25-bober_smart-iphone-173-521-photodata-thumbnails.md)** ⚑  Bober_smart
 - **[iPhoneから自宅のMacへTaildropでファイルを送る](articles/2026-12-20-author-iphone-mac-taildrop.md)** ⚑
+- **[lemo-animi 使用小贴士](articles/2026-11-20-author-lemo-animi.md)** ⚑
 - **[llama.cpp v1.0.0: A stronger foundation for the local AI ecosystem](articles/2026-11-13-author-llama.cpp-v1.0.0-a-stronger-foundation-for-the-local-ai-ecosystem.md)**
 - **[llama.cppのQ2_0向けAVX-VNNI最適化に関する報告](articles/2026-11-15-author-llama.cpp-q2_0-avx-vnni.md)**
 - **[mackerel-agent Linux版の一時ディレクトリ脆弱性と対応方法（JVNVU#96673373）](articles/2026-12-21-author-mackerel-agent-linux-jvnvu-96673373.md)**
@@ -10657,6 +10667,7 @@
 - [DepthLive3D](entries/3d-motion/wake-82-depthlive3d.md) — unverified / READMEに記載された機能・速度や画質に関する説明は作者の記述であり、独立した実機検証結果ではありません。
 - [HY Motion Studio](entries/3d-motion/wa-ys-hy-motion-pipeline.md) — unverified / READMEによると、HY-Motion 1.0のライセンスはEU・英国・韓国を対象地域から除外し、GVHMRおよびSMPL-Xは非商用・研究利用のみです。モデルごとの原ライセンス確認が必要です。
 - [KokoroNui](entries/3d-motion/tingwei628-kokoronui.md) — unverified / 一次資料で未確認: 有効性・実行条件。
+- [PinchDrop_PSP](entries/3d-motion/unrealxu-pinchdrop_psp.md) — unverified / GitHub API上のリポジトリライセンスはunknownです。READMEは原作コードと文書についてPolyForm Noncommercial 1.0.0と記載し、第三者コンポーネントや追加写真には個別条件があるとしています。 GitHub APIでライセンスを確認できていません。
 - [Poseforge](entries/3d-motion/wolfgangjblack-poseforge.md) — unverified / README記載の機能・効果および利用条件は独立検証されていない。READMEではGeminiとMeshyのAPIキーが必要とされ、プロバイダー利用料は利用者負担と説明されている。
 - [SD Gundam Studio](entries/3d-motion/tombelieber-sd-gundam-studio.md) — unverified / 単独実行できるのはFold Studyのみ。各スタジオの再構築には専用リグ、名前付き部品、生成済みマニフェストが必要。MITは独自コードとサンプルのみを対象とし、公開ビューアーのモデルデータや画像・録画は対象外。
 - [Video Editing as Coding](entries/3d-motion/nagara214-video-editing-as-coding.md) — unverified / READMEはApache-2.0を表示しているが、取得済みGitHub APIのライセンス値はunknown。LICENSE本文は未取得。対応OS・Pythonのバージョン条件は添付範囲では不明。性能比較は作者の報告であり独立実測は未確認。 GitHub APIでライセンスを確認できていません。
@@ -11446,6 +11457,7 @@
 - [Artificial Analysis releases Intelligence Index v5.1](articles/2026-12-18-author-artificial-analysis-releases-intelligence-index-v5.1.md) — unverified / スレッドの投稿者・コメントによる評価の偏りやベンチマークの不適切さという指摘は、独立に確認された事実ではない。公式発表では v5.1 の評価項目の変更を確認できるが、それだけで批判の妥当性は確定しない。
 - [Artificial influence: Comparing the effects of AI and human source cues in reducing certainty in false beliefs](articles/2026-12-22-author-artificial-influence-comparing-the-effects-of-ai-and-human-source-cues-in-reduci.md) — unverified / 投稿の専門家対ChatGPTの差0.401、p=0.004は掲載論文の差0.370、p=0.006と一致しない。ChatGPT対他の参加者の有意性は注意チェックによる除外基準に依存する。
 - [As decision model use skyrockets, is customization the next frontier?](articles/2026-11-17-author-as-decision-model-use-skyrockets-is-customization-the-next-frontier.md) — unverified / 利用比率や性能に関する記述は記事および取材対象者の報告。独立した実測や再現性は未確認。
+- [Ashをシミュレーションで学習させ、Jetson搭載の実機ロボットアームで動作させる手順](articles/2026-12-15-author-ash-jetson.md) — unverified / 著者らはペンをマグカップに入れる作業とスナックバーを人に渡す作業を実機で実行したと報告しているが、成功率の多数試行評価は今後行うとしている。Jetsonの遅延・消費電力値は著者らの先行記事での測定値と記載。SO-101向け追加学習済みチェックポイントは未公開。
 - [Atomic Chat: Qwen 4 35B Uncensoredをローカルで動かす手順](articles/2026-12-04-author-atomic-chat-qwen-4-35b-uncensored.md) — unverified / 記事中の性能・拒否率・品質比較はAtomic Chatによる報告であり、独立検証ではない。特に「品質が15〜20%向上」という元投稿の主張はこの記事で裏付けられていない。記事は編集済みモデルの画像入力も未テストとしている。
 - [Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches](articles/2026-12-23-author-attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.md) — unverified / 記事はTrellixの報告とENISAの記録を報じていますが、この確認ではそれらの独立した一次資料を照合していません。更新内容や侵害状況は記事の記述として扱い、環境ごとの適用条件はTrellixの案内で確認してください。
 - [Atto: Rethinking Compact Embedding Models](articles/2026-11-19-author-atto-rethinking-compact-embedding-models.md) — unverified / 記事の評価値は記事内の報告で、独立した再現確認はしていない。学習基盤に英語Wikipediaを使ったとの記載はあるが、利用者の入力言語別の対応範囲はこの記事から確認できない。
@@ -12483,6 +12495,7 @@
 - [iOS 27.3.1・iPadOS 27.3.1 のセキュリティ内容（MobileBackup）](articles/2026-12-21-author-ios-27.3.1-ipados-27.3.1-mobilebackup.md) — unverified / 投稿にあるCVSS v3.1 7.0はリンク先のApple資料では確認できないため、ここでは採用していない。
 - [iPhone『削除済み写真173,521件』主張の検証（PhotoData/Thumbnails）](articles/2026-10-25-bober_smart-iphone-173-521-photodata-thumbnails.md) — unverified, low-quality / 投稿単体では裏取り不能。同一本文内で183,000超と173,521が矛盾し、ほぼ同文の投稿が他アカウントから145,763/147,863/152,000件など異なる数字で出回る（AI-generated engagement baitとのコミュニティノートあり）。PhotoData/Thumbnailsの存在とサムネイル残存は文献で確認できるが、原寸オリジナル4年分という記述と『Spotlight索引』という説明は不正確。『19アプリが自由に読めた』はAppleのサンドボックス仕様および返信者の検証画像（permission denied）と矛盾。引用X記事はログイン壁、添付動画はフレームの文字が判読不能で、手順・プロンプト・実測値はいずれも未確認。
 - [iPhoneから自宅のMacへTaildropでファイルを送る](articles/2026-12-20-author-iphone-mac-taildrop.md) — unverified / 投稿者が述べるエージェント用途での利便性は独立に確認されていない。Taildropは公式資料でalphaとされ、利用にはtailnetでの有効化と送受信両端でのTailscale実行が必要。Mac・WindowsのDownloads保存、Linuxでの受信箱と取り出しコマンド、フォルダを直接送れないという投稿の説明は今回確認した公式資料の取得範囲では裏付けられず、未確認。
+- [lemo-animi 使用小贴士](articles/2026-11-20-author-lemo-animi.md) — unverified / 官方当前安装说明要求 macOS 或 Linux、ffmpeg 及 Python 3.11–3.13 或 uv；因此原帖所称 Windows Codex App 可用与官方列出的运行环境不一致，Windows 支持条件需进一步确认。作者关于不同模型效果的描述属于个人经验，未见独立对比验证。
 - [mise + gh skill で、dotfiles から Agent Skills を管理する](articles/2026-11-17-author-mise-gh-skill-dotfiles-agent-skills.md) — unverified / 手順と22件から21件への減少、途中失敗時に配置先が保たれたという結果は著者の報告であり、独立した再現確認はしていない。記事はgh 2.104.0およびmise v2026.7.4以降を前提とし、gh skillはGitHub CLI公式マニュアルでもpreview・仕様変更の可能性ありとされる。
 - [pi-H3: Video Generation in 2–4 Steps Without a VAE Decoder](articles/2026-11-10-author-pi-h3-video-generation-in-2-4-steps-without-a-vae-decoder.md) — unverified / 性能比較と画質・音質の評価は記事著者らによる報告。4GB RAM・6GB VRAMやVulkan GPU対応など、投稿文にあるnihuiのncnn実装の要件・機能はこの記事では確認できない。記事はpi-H3の評価環境としてNVIDIA B200/H100を記載し、速度向上の要因にFP8量子化を含めている。DWDは記事中で実験的と説明されている。
 - [pymilvus Compromised on PyPI: Version 3.0.6 Ships a Credential Stealer Through the Project's Own Release Pipeline](articles/2026-12-22-author-pymilvus-compromised-on-pypi-version-3.0.6-ships-a-credential-stealer-through-th.md) — unverified / 記事はStepSecurityによる分析・調査結果を記載している。配布コードが資格情報を外部送信した実例は確認されておらず、記事とPyMilvusのセキュリティ報告はいずれも、配布されたコードは送信前に失敗したとしている。
@@ -14972,6 +14985,7 @@
 - [Huihui DeepSeek V4.1 Flash 1017 Abliterated GGUF](models/model-serving/huihui-ai-huihui-deepseek-v4.1-flash-1017-abliterated-gguf.md) — unverified / llama.cpp公式リリースb11870の記載から確認できるのはDeepSeek-V4.1-Flashアーキテクチャの追加までで、この配布物およびStrata/Unsloth各パッチを最新llama.cppで動作確認した記録は確認できない。配布者はStrata patchについて対象となるCoder版IQ2_XXSにユーザー自身で適用するよう記載している。モデルの実用性・再現性は未確認。
 - [Huihui GLM-5.3-Flash Abliterated GGUF](models/model-serving/huihui-ai-huihui-glm-5.3-flash-abliterated-gguf.md) — low-quality, unverified / 作者自身が「crude, proof-of-concept implementation」と説明し、安全フィルタが大幅に低減され、センシティブ・不適切な出力が生じうると警告している。 カードはllama.cppの実行例にUnslothのllama.cpp PRへの言及を残す一方、同カードの更新欄では最新llama.cppがベースモデルを公式サポートすると記載している。対象GGUFで必要な実装版・条件はカードから確定できない。必要メモリや実行性能も独立確認していない。
 - [Huihui-DeepSeek-V4.1-Flash-1214-GGUF](models/model-serving/huihui-ai-huihui-deepseek-v4.1-flash-1214-gguf.md) — unverified / 配布ページはモデルサイズを748B parametersと記載し、UD-IQ1_Mを250 GB、UD-IQ1_Sを233 GBとしています。必要な実メモリ、各環境での実行可否、生成品質や拒否抑制の程度は確認できていません。作者は低い量子化ほど警告が増えると述べています。
+- [Huihui-DeepSeek-V4.1-Flash-1214-abliterated-GGUF](models/model-serving/huihui-ai-huihui-deepseek-v4.1-flash-1214-abliterated-gguf.md) — unverified / 必要メモリや対応ハードウェア、拒否低減の程度、能力・品質の独立評価は確認できない。配布者は安全性フィルタが大幅に弱まったと説明しており、出力内容の確認が必要。
 - [Hy4 Flash MLX 8-bit MTP](models/model-serving/tensorfold-hy4-flash-mlx-8bit-mtp.md) — unverified / 配布者のモデルカードによると、TensorFold 1.2.9はこのアーキテクチャを起動時に拒否し、生成、DFly2との出力整合性、実行時メモリ要件は未検証。重みの変換チェック通過は記載されているが、この版での推論動作は確認されていない。保存時の重みサイズは239.30 GB。
 - [Hy4-flash-NVFP4 for Basalt](models/model-serving/jesdga-hy4-flash-basalt.md) — unverified / 速度と検索成功は開発者の測定報告。1,015,207トークンの検索成功は入力中央の情報を使った例で、長文全般の精度は未確認。最低必要RAM量は構成・コンテキスト長に依存し、固定値は不明。
 - [Hy4.1-flash-GGUF](models/model-serving/angelslim-hy4.1-flash-gguf.md) — unverified / READMEにはSPARK-4Bit-Fastの説明があるが、確認時のファイル一覧では該当ファイルを確認できない。逆に一覧にはREADME未記載のIQ2_CHがある。後半の実行例には旧Hy4-flashのファイル名が残っている。各実行環境の互換性と必要メモリの厳密な下限は不明。
@@ -15644,6 +15658,7 @@
 - [AntV Infographic](entries/other/antvis-infographic.md) — unverified / 一次資料で未確認: 技術背景。
 - [Motion Primitives](entries/other/ibelick-motion-primitives.md) — unverified / READMEによるとベータ版で、今後コンポーネントの追加や大幅な更新が予定されています。投稿にあるReact対応、CLI、掲載コンポーネントの詳細は添付READMEでは確認できません。
 - [Ren'Py Visual Novel Engine](entries/other/renpy-renpy.md) — unverified / 投稿の「コードを一行も知らなくてよい」という主張はREADMEで確認できない。READMEにある手順はRen'Py本体の開発向けで、一般利用者がゲームを作る手順やコード不要の制作方法はこの資料から確認できない。 GitHub APIでライセンスを確認できていません。
+- [Koharu](entries/other/koharu-rs-koharu.md) — unverified / 機能・対応形式・対応環境はREADMEの記載に基づく。実機での動作や性能は独立検証していない。README本文が途中で切れているため、記載のない条件は不明。
 - [SandDance](entries/other/microsoft-sanddance.md) — unverified / 一次資料で未確認: 技術背景・依存関係。
 - [Flax Engine](entries/other/flaxengine-flaxengine.md) — unverified / GitHub API上のlicenseはunknown。READMEは利用条件がFlax Engine EULAに従うと記載しているため、利用前にEULAの条件を確認すること。NDA対象プラットフォームのサポートはリポジトリに含まれない。 GitHub APIでライセンスを確認できていません。
 - [Rellax](entries/other/dixonandmoe-rellax.md) — unverified / 元投稿はMotionのlayoutIdによるタブ切り替えを説明している。対象リポジトリのRellaxはスクロール連動のパララックスライブラリで、当該手順への対応はREADMEで確認できない。
@@ -15670,6 +15685,7 @@
 - [Pedalboard](entries/other/spotify-pedalboard.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Telegram Media Downloader](entries/other/neet-nestor-telegram-media-downloader.md) — unverified / ダウンロード制限のあるコンテンツへの適用可否や利用条件は、Telegram側の権限・規約との関係をREADMEだけでは確認できない。
 - [Slither](entries/other/crytic-slither.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
+- [Awesome Telegram](entries/other/ebertti-awesome-telegram.md) — unverified / 掲載先の各リソースの現状や安全性は、このREADMEだけでは確認できない。リポジトリのライセンスは提示された情報で不明。 GitHub APIでライセンスを確認できていません。
 - [httpSMS](entries/other/ndolestudio-httpsms.md) — unverified / 暗号化や送信機能の実機検証は未実施。READMEはAES-256によるエンドツーエンド暗号化を説明しているが、その有効性は独立確認していない。
 - [Mammoth.js](entries/other/mwilliamson-mammoth.js.md) — unverified / READMEは、入力文書のサニタイズを行わないため、信頼できないユーザー入力には特に慎重に使うよう警告しています。
 - [OpenReel Video](entries/other/augani-openreel-video.md) — unverified / 一次資料で未確認: 有効性・実行条件。
@@ -16864,6 +16880,7 @@
 - [NVIDIA Kumo Tabular](models/other/nvidia-kumo-tabular.md) — unverified / 投稿の「8つの主要ベンチマークで1位」「TabArenaでLimiX-2より最大36倍高速」は今回確認した公式資料で裏付けを確認できない。ベンチマーク比較の条件・結果は未確認。
 - [NVIDIA Nemotron 3.5 Bolt E2B 2GB](models/other/nvidia-nvidia-nemotron-3.5-bolt-e2b-2gb.md) — unverified / リポジトリ名は「2GB」だが、カードのファイル情報ではQ4_K_M GGUFが4.09 GB。投稿の「軽量な2GB版」は実ファイルサイズとしては確認できず、本文では訂正して扱う。カードの利用手順は出典に基づく記載であり、実用・再現性は未確認。
 - [NVIDIA Nemotron 3.5 Decision 8B BF16](models/other/nvidia-nvidia-nemotron-3.5-decision-8b-bf16.md) — unverified / Transformers 5.23.0以降、PyTorch、CUDA GPUが必要。公式例ではBF16重みに約17 GBと推論オーバーヘッド分のGPUメモリを見込む。投稿の「128K」はモデルカードに記載された上限と一致する。スループット用の共有状態レイアウトでは予測が変わり精度が下がる場合があると公式資料が説明している。投稿にある用途・効果は投稿者の説明であり、特定ワークロードでの効果は未確認。
+- [NVIDIA Nemotron Labs Dory 2.0 4B GGUF (maternion配布)](models/other/maternion-nemotron-labs-dory2.0-4b-gguf.md) — unverified / この配布元のモデルカードでは、llama.cpp対応版は通常リリースに未収録で、指定ブランチとコミットでのビルドが必要とされている。記載された手順・配布ファイルの実機動作は独立検証していない。
 - [NVIDIA NemotronLabs AI for Media Sports Basketball](models/other/nvidia-nvidia-nemotronlabs-ai-for-media-sports-basketball.md) — unverified / カードはBF16の最低構成をA100 80GBまたはH100 80GBとする一方、対応ハードウェア欄にはL40Sも挙げています。L40Sでの必要メモリや実行条件は明記されていないため不明です。
 - [NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](models/other/niruai-nvidia-nemotron-labs-dory2.0-4b-gguf.md) — unverified / 量子化品質の百分率は配布者のKLD由来の指標で、推論精度ではない。標準GGUF対応だけでは実行できず、Dory2対応ビルドが必要。メモリ要件は配布者の概算。
 - [NemoChonk Nano 95B A7B Uncensored](models/other/openuncensored-nemochonk-nano-95b-a7b-uncensored.md) — unverified / 拒否率・MMLU等の比較値は配布者が記載したv1（rank-2、s=1）の測定で、このリポジトリのv2重みを独立に検証した結果ではない。

@@ -1,5 +1,5 @@
 {
-  "count": 9030,
+  "count": 9038,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18192,6 +18192,37 @@
       "fetched_at": "2026-12-23T18:47:00.026892+00:00",
       "path": "entries/3d-motion/tingwei628-kokoronui.md",
       "summary": "READMEによると、Webデモでアニメーションを選んで再生し、スライダーでポーズを調整できる。キャンバスのドラッグでパン、スクロールでズームでき、対応モデルではカメラ顔追跡を試せる。Open modelから独自のINP1パペットを読み込める。"
+    },
+    {
+      "name": "PinchDrop_PSP",
+      "genre": "3d-motion",
+      "url": "https://github.com/UnrealXu/PinchDrop_PSP",
+      "repo": "UnrealXu/PinchDrop_PSP",
+      "license": "unknown",
+      "stars": 9,
+      "language": "Kotlin",
+      "created": "2026-12-09",
+      "updated": "2026-12-10",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 372980,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上のリポジトリライセンスはunknownです。READMEは原作コードと文書についてPolyForm Noncommercial 1.0.0と記載し、第三者コンポーネントや追加写真には個別条件があるとしています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133260876912206060"
+      ],
+      "fetched_at": "2026-12-25T18:59:09.078718+00:00",
+      "path": "entries/3d-motion/unrealxu-pinchdrop_psp.md",
+      "summary": "PICO Space Pro向けの混合現実アプリです。スマートフォンに表示した対応写真をヘッドセットで認識し、手のピンチ操作で粒子を集め、手を開くと対応する3D Gaussian splatシーンを展開するとREADMEは説明しています。写真とモデルのペアをローカルで読み込み、写真の転送やモデル生成は行わないとしていま"
     },
     {
       "name": "Poseforge",
@@ -44593,6 +44624,24 @@
       "path": "articles/2026-11-17-author-as-decision-model-use-skyrockets-is-customization-the-next-frontier.md"
     },
     {
+      "name": "Ashをシミュレーションで学習させ、Jetson搭載の実機ロボットアームで動作させる手順",
+      "genre": "article",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者らはペンをマグカップに入れる作業とスナックバーを人に渡す作業を実機で実行したと報告しているが、成功率の多数試行評価は今後行うとしている。Jetsonの遅延・消費電力値は著者らの先行記事での測定値と記載。SO-101向け追加学習済みチェックポイントは未公開。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133248791033573492"
+      ],
+      "fetched_at": "2026-12-25T18:59:19.567347+00:00",
+      "path": "articles/2026-12-15-author-ash-jetson.md"
+    },
+    {
       "name": "Asia stocks crumble after AI rout hits US markets",
       "genre": "article",
       "url": "https://www.straitstimes.com/business/asia-stocks-crumble-after-ai-rout-rocks-us-markets",
@@ -48544,6 +48593,22 @@
       ],
       "fetched_at": "2026-12-21T07:32:40.322350+00:00",
       "path": "articles/2023-12-08-author-controlroom3d-room-generation-using-semantic-proxy-rooms.md"
+    },
+    {
+      "name": "Controllable Fluid Motion Synthesis with Video Diffusion Model（SketchFluid）",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2612.24213v1",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133253320966103176"
+      ],
+      "fetched_at": "2026-12-25T18:59:06.306316+00:00",
+      "path": "articles/2026-12-15-author-controllable-fluid-motion-synthesis-with-video-diffusion-model-sketchfluid.md"
     },
     {
       "name": "Copilotが使えないと感じたら｜契約しただけでは業務効率化にならない理由と、次に入れるもの（AIシステム基盤とClaude Code）",
@@ -68707,6 +68772,24 @@
       ],
       "fetched_at": "2026-12-21T22:15:27.913704+00:00",
       "path": "articles/2026-12-20-author-iphone-mac-taildrop.md"
+    },
+    {
+      "name": "lemo-animi 使用小贴士",
+      "genre": "article",
+      "url": "https://x.com/lemomo_ai/status/2123722979783926075",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "官方当前安装说明要求 macOS 或 Linux、ffmpeg 及 Python 3.11–3.13 或 uv；因此原帖所称 Windows Codex App 可用与官方列出的运行环境不一致，Windows 支持条件需进一步确认。作者关于不同模型效果的描述属于个人经验，未见独立对比验证。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/lemomo_ai/status/2123722979783926075"
+      ],
+      "fetched_at": "2026-12-25T18:54:47.203657+00:00",
+      "path": "articles/2026-11-20-author-lemo-animi.md"
     },
     {
       "name": "llama.cpp v1.0.0: A stronger foundation for the local AI ecosystem",
@@ -149745,6 +149828,30 @@
       "summary": "作者は、DeepSeek-V4.1-Flash-1214をベースにabliterationを適用したGGUFモデルとして掲載しています。作者の説明によると、変更対象は0始まりのレイヤー8〜28で、expert部分には適用していません。これは作者の説明であり、拒否抑制の効果や実用性を独立に検証したものではありません。"
     },
     {
+      "name": "Huihui-DeepSeek-V4.1-Flash-1214-abliterated-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4.1-Flash-1214-abliterated-GGUF",
+      "model": "huihui-ai/Huihui-DeepSeek-V4.1-Flash-1214-abliterated-GGUF",
+      "license": "mit",
+      "downloads": 21807,
+      "likes": 36,
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "必要メモリや対応ハードウェア、拒否低減の程度、能力・品質の独立評価は確認できない。配布者は安全性フィルタが大幅に弱まったと説明しており、出力内容の確認が必要。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/aiaicreate/status/2136271054322668024"
+      ],
+      "fetched_at": "2026-12-25T19:01:48+00:00",
+      "path": "models/model-serving/huihui-ai-huihui-deepseek-v4.1-flash-1214-abliterated-gguf.md",
+      "summary": "配布者は、DeepSeek-V4.1-Flash-1214をabliterationで加工し、拒否を減らしたGGUFモデルとして説明している。拒否低減の程度や能力・品質の独立評価は確認できない。"
+    },
+    {
       "name": "Hy4 Flash MLX 8-bit MTP",
       "genre": "model-serving",
       "url": "https://huggingface.co/TensorFold/Hy4-flash-MLX-8bit-MTP",
@@ -171942,6 +172049,37 @@
       "summary": "Ren'Pyはビジュアルノベルおよび類似形式のゲーム制作を支援するエンジン。READMEは、開発版のチェックアウト、依存関係の導入、モジュールのコンパイルと実行に関する手順を案内している。"
     },
     {
+      "name": "Koharu",
+      "genre": "other",
+      "url": "https://github.com/koharu-rs/koharu",
+      "repo": "koharu-rs/koharu",
+      "license": "Apache-2.0",
+      "stars": 7175,
+      "language": "Rust",
+      "created": "2025-04-09",
+      "updated": "2026-12-25",
+      "forks": 553,
+      "open_issues": 35,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 114301,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・対応形式・対応環境はREADMEの記載に基づく。実機での動作や性能は独立検証していない。README本文が途中で切れているため、記載のない条件は不明。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123703672169287949"
+      ],
+      "fetched_at": "2026-12-25T18:50:10.480606+00:00",
+      "path": "entries/other/koharu-rs-koharu.md",
+      "summary": "READMEによると、画像・アーカイブ・PDFをプロジェクトとして開き、検出、OCR、翻訳、インペインティングをページまたはプロジェクト単位で実行できる。校正、画像修正用キャンバス、多言語組版、画像・CBZ・PDF・レイヤー付きPSDへの書き出し、読書機能も記載されている。エージェント向けワークフローとMCPサーバーも"
+    },
+    {
       "name": "SandDance",
       "genre": "other",
       "url": "https://github.com/microsoft/SandDance",
@@ -172866,6 +173004,37 @@
       "fetched_at": "2026-12-16T15:27:15.043411+00:00",
       "path": "entries/other/crytic-slither.md",
       "summary": "Solidity・Vyperの静的解析フレームワーク。脆弱性検出器、コントラクト情報の表示、Pythonでカスタム解析を作成するAPIを備える。READMEは、検出結果の誤検知が少ないことや脆弱性発見への有用性も説明しているが、個別の検出結果や効果は対象コード・条件による。"
+    },
+    {
+      "name": "Awesome Telegram",
+      "genre": "other",
+      "url": "https://github.com/ebertti/awesome-telegram",
+      "repo": "ebertti/awesome-telegram",
+      "license": "unknown",
+      "stars": 6389,
+      "language": "unknown",
+      "created": "2016-07-01",
+      "updated": "2026-12-14",
+      "forks": 868,
+      "open_issues": 133,
+      "commits_30d": 95,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 901,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載先の各リソースの現状や安全性は、このREADMEだけでは確認できない。リポジトリのライセンスは提示された情報で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Manorgw/status/2133256088955043947"
+      ],
+      "fetched_at": "2026-12-25T18:59:16.735173+00:00",
+      "path": "entries/other/ebertti-awesome-telegram.md",
+      "summary": "TelegramのBot、Bot開発用ライブラリ、各種ツール、テーマ、グループ、チャンネル、Botストア、セキュリティ関連などのリソースを分類済みリストから探せる。"
     },
     {
       "name": "httpSMS",
@@ -212887,6 +213056,30 @@
       "fetched_at": "2026-12-16T15:15:48Z",
       "path": "models/other/nvidia-nvidia-nemotron-3.5-decision-8b-bf16.md",
       "summary": "テキストまたはJSONの状態と質問を入力し、候補選択（choice）、真偽（noul）、順序尺度のスコア（score）を返す意思決定モデル。各質問の選択肢について確率を出し、文章を生成しない。モデルカードは、分類・トリアージ、モデルやツールの選択、ゲーティングなどを用途例として挙げる。これらは用途の説明であり、個別タス"
+    },
+    {
+      "name": "NVIDIA Nemotron Labs Dory 2.0 4B GGUF (maternion配布)",
+      "genre": "other",
+      "url": "https://huggingface.co/maternion/Nemotron-Labs-Dory2.0-4B-GGUF",
+      "model": "maternion/Nemotron-Labs-Dory2.0-4B-GGUF",
+      "license": "other",
+      "downloads": 29470,
+      "likes": 18,
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "この配布元のモデルカードでは、llama.cpp対応版は通常リリースに未収録で、指定ブランチとコミットでのビルドが必要とされている。記載された手順・配布ファイルの実機動作は独立検証していない。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/aiaicreate/status/2136270986693820751"
+      ],
+      "fetched_at": "2026-12-25T19:01:37Z",
+      "path": "models/other/maternion-nemotron-labs-dory2.0-4b-gguf.md",
+      "summary": "配布元の説明では、4Bパラメータのテキスト生成・推論モデルをGGUF形式で利用できる。量子化ファイルはQ4_K_MからBF16まで複数掲載されている。モデルカードはllama.cpp、Ollama、vLLM等での利用例を載せ、ローカルのOpenAI互換サーバーとして起動する例も示す。NVIDIAは推論時のループ数を1〜"
     },
     {
       "name": "NVIDIA NemotronLabs AI for Media Sports Basketball",
