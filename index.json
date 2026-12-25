@@ -1,5 +1,5 @@
 {
-  "count": 8543,
+  "count": 8559,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -2946,6 +2946,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/lottiefiles-motion-design-skill.md",
       "summary": "カードの登場、画面遷移、読み込みやエラーのフィードバック、複数要素の表示順序について、AIエージェントに設計案や実装レビューを依頼できる。"
+    },
+    {
+      "name": "SuGaR",
+      "genre": "3d-motion",
+      "url": "https://github.com/Anttwo/SuGaR",
+      "repo": "Anttwo/SuGaR",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではWindows非対応と記載されている。元投稿のスマートフォン動画からの一括変換は添付READMEでは確認できない。ライセンスは取得済みメタデータでは不明。添付範囲ではGPU要件、導入コマンド、入力データの具体的な準備方法も確認できない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 3613,
+      "forks": 311,
+      "open_issues": 186,
+      "size_kb": 100378,
+      "language": "C++",
+      "created": "2023-11-27",
+      "updated": "2024-09-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133491138975973845"
+      ],
+      "fetched_at": "2026-12-25T06:24:41.185756+00:00",
+      "path": "entries/3d-motion/anttwo-sugar.md",
+      "summary": "3D Gaussian Splattingの再構成結果からメッシュを抽出する。メッシュとGaussiansを共同で最適化し、メッシュ操作を介した編集、リギング、アニメーションを可能にする構成を提供する。専用Blenderアドオンと、ハイブリッド表現・テクスチャ付きメッシュ・ワイヤーフレームを表示するビューアーへの案内が"
     },
     {
       "name": "OpenVDB",
@@ -15777,6 +15808,37 @@
       "summary": "車両の寸法や形状を編集し、Blenderでモデルをビルドできます。ビューアで形状を確認して、GLB、接触影、Blenderファイルを出力できます。出力にはメッシュ、マテリアル、テクスチャが含まれます。READMEによると、アセットにはドライバー、スケルトン、アニメーションクリップ、ゲームコードは含まれません。"
     },
     {
+      "name": "DeepSeek-chan 3D Motion Playground",
+      "genre": "3d-motion",
+      "url": "https://github.com/banipest/deepseek-chan-3d",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Blender・Python・ブラウザーの対応バージョンは添付READMEでは不明。",
+      "repo": "banipest/deepseek-chan-3d",
+      "stars": 20,
+      "forks": 1,
+      "open_issues": 1,
+      "size_kb": 14409,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 11,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133464716756545848"
+      ],
+      "fetched_at": "2026-12-25T06:21:40.891607+00:00",
+      "path": "entries/3d-motion/banipest-deepseek-chan-3d.md",
+      "summary": "READMEによると、Blender Pythonでアニメ調キャラクターを手続き的に生成し、16ボーンのリグでIdle・Walk・Runを補間できる。Three.jsのビューアーではマウスやタッチで歩行速度、視線、カメラを操作できる。圧縮GLBと描画用ライブラリを同梱している。"
+    },
+    {
       "name": "Feather Engine",
       "genre": "3d-motion",
       "url": "https://github.com/mariojgt/featherEngine",
@@ -18328,6 +18390,37 @@
       "summary": "キャラクター、リグ、アニメーション、スケルトンの素材を収録。READMEによると、manifest.jsonからファイルパス、プレビュー、出典パック、形式を調べられる。"
     },
     {
+      "name": "dsh-blender-HUD",
+      "genre": "3d-motion",
+      "url": "https://github.com/Hwayn-pixel/dsh-blender-HUD",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとBlender側のsocket橋は認証なし。9876番ポートを外部公開しないこと。段階的モデリングはプロンプトによる指示で、実行順序は保証されない。",
+      "repo": "Hwayn-pixel/dsh-blender-HUD",
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 1920,
+      "language": "C#",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133449616846631319"
+      ],
+      "fetched_at": "2026-12-25T06:34:58.186576+00:00",
+      "path": "entries/3d-motion/hwayn-pixel-dsh-blender-hud.md",
+      "summary": "Blenderに連動する会話・ツール実行履歴の浮動パネルと入力欄を表示する。DSHのモデルと推論強度を選択し、5段階のモデリング詳細度を指定できる。blender_exec はBlender主スレッドでPythonを実行し、blender_scene はシーンを読み取る。blender_screenshot はカメラか"
+    },
+    {
       "name": "AgiBot X2 SLAM",
       "genre": "3d-motion",
       "url": "https://github.com/AgibotTech/X2-SLAM",
@@ -20430,6 +20523,22 @@
       ],
       "fetched_at": "2026-12-23T09:38:35.194609+00:00",
       "path": "articles/2026-12-17-author-sceneroll-stable-unbounded-3d-gaussian-scene-generation-with-diffusion-forcing.md"
+    },
+    {
+      "name": "Sculpting a 3D DeepSeek-chan with Only Blender Python Code—and Shipping It to the Web",
+      "genre": "3d-motion",
+      "url": "https://banipest.com/posts/deepseek-chan-3d/en/",
+      "published": "2026-12-13",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133464716756545848"
+      ],
+      "fetched_at": "2026-12-25T06:20:51.575461+00:00",
+      "path": "articles/2026-12-13-author-sculpting-a-3d-deepseek-chan-with-only-blender-python-code-and-shipping-it-to-th.md"
     },
     {
       "name": "Shot Reader v2",
@@ -67115,6 +67224,22 @@
       "path": "articles/2026-12-22-author-llm-edama-petit-0.1-31b-a3b.md"
     },
     {
+      "name": "地域掲示板の投稿審査を、さくらの AI Engine で行う",
+      "genre": "article",
+      "url": "https://zenn.dev/tomiryu/articles/4e63a70dfbee3e",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/twryunosuke/status/2133537641648062665"
+      ],
+      "fetched_at": "2026-12-25T06:19:56.906272+00:00",
+      "path": "articles/2026-12-15-author-ai-engine.md"
+    },
+    {
       "name": "多地-32℃？ APP显示天气预报“离大谱”",
       "genre": "article",
       "url": "https://www2.xinhuanet.com/politics/20261104/04e824017f3843cbbf9362b9542d2995/c.html",
@@ -69081,6 +69206,24 @@
       ],
       "fetched_at": "2026-12-25T06:15:09.842133+00:00",
       "path": "articles/2026-12-17-author-fcfd65ec.md"
+    },
+    {
+      "name": "陸自「私的訓練」死亡事件と特別防衛監察｜報道・大臣の会見・国会の会議録を、判定せずに原文で並べる作り方",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-17-rikuji-shiteki-kunren-tokubetsu-boei-kansatsu.html",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者が報告する45件の引用一致や事件に関する個別報道の正確性は独立に確認していない。記事では防衛省の会見記録を取得できず、報道を出典にしたと説明している。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2133538054644072641"
+      ],
+      "fetched_at": "2026-12-25T06:30:07.948668+00:00",
+      "path": "articles/2026-12-17-author-0dc46a23.md"
     },
     {
       "name": "難しいことはMuseに丸投げ！ 無料で始めるStable Diffusion入門",
@@ -79291,6 +79434,37 @@
       "fetched_at": "2026-12-10T23:43:16.043582+00:00",
       "path": "entries/coding-agent/actionbook-rust-skills.md",
       "summary": "公式READMEはRust開発向けのClaude Codeプラグインとして、Domain → Design → Mechanicsの3層メタ認知フレームワーク、Cargo.tomlの依存関係からの動的なSkills生成、Rustの最新バージョンやcrate情報の取得、FinTech・ML・Cloud-Native・Io"
+    },
+    {
+      "name": "Dashboard Design",
+      "genre": "coding-agent",
+      "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+      "repo": "abdiraimov-otabek/dashboard-design-skill",
+      "stars": 1676,
+      "forks": 132,
+      "open_issues": 1,
+      "size_kb": 5284,
+      "language": "Shell",
+      "created": "2026-10-20",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 23,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/naka_1717/status/2133457172386152943"
+      ],
+      "fetched_at": "2026-12-25T06:23:41.306398+00:00",
+      "path": "entries/coding-agent/abdiraimov-otabek-dashboard-design-skill.md",
+      "summary": "分析・売上・運用・管理画面の指標選定、レイアウト提案、コンポーネントと状態の実装、スクリーンショットによる確認をエージェントに指示する。READMEでは8種類のレイアウトと10種類の用途別手順を紹介している。固定サンプルデータを使ったHTML例も掲載されている。"
     },
     {
       "name": "Crabbox",
@@ -99653,6 +99827,24 @@
       ],
       "fetched_at": "2026-12-24T20:15:14.630833+00:00",
       "path": "articles/2026-11-25-author-introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs.md"
+    },
+    {
+      "name": "LLMは令和8年の税金を計算できるか — 正解を計算エンジンに作らせた120問のベンチマーク",
+      "genre": "eval",
+      "url": "https://zenn.dev/aioneautopilot/articles/jp-tax-bench-reiwa8",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル別の正答率は記事に未掲載。全120問の検算結果は著者の報告であり、今回コード実行による独立検証は行っていない。API利用には利用者負担の料金が発生し得る。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/twryunosuke/status/2133537641648062665"
+      ],
+      "fetched_at": "2026-12-25T06:19:50.474142+00:00",
+      "path": "articles/2026-12-15-author-llm-8-120.md"
     },
     {
       "name": "Ling-3.1-flash-1019-singprobe",
@@ -125434,6 +125626,35 @@
       "summary": "公式READMEによると、WindowsのUI要素との対話、アプリの起動、ウィンドウ操作、キーボード・マウス入力、ウィンドウやUI状態の取得などを行うMCPサーバー。READMEは、ブラウザー自動化向けにChrome、Edge、FirefoxでState-Toolのuse_dom=Trueモードを説明している。"
     },
     {
+      "name": "Chrome MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/hangwin/mcp-chrome",
+      "repo": "hangwin/mcp-chrome",
+      "stars": 12603,
+      "forks": 1153,
+      "open_issues": 246,
+      "size_kb": 29346,
+      "language": "TypeScript",
+      "created": "2025-06-09",
+      "updated": "2026-01-06",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xclayo/status/2133564811107528738"
+      ],
+      "fetched_at": "2026-12-25T06:24:38.753616+00:00",
+      "path": "entries/mcp-server/hangwin-mcp-chrome.md",
+      "summary": "Chrome拡張機能を通じてMCPクライアントからブラウザーを操作する。READMEにはタブ操作、スクリーンショット、ページ内容の抽出、タブ横断の意味検索、ネットワーク監視、フォーム入力などが挙げられている。既存のChrome設定やログイン状態を利用できると作者は説明している。"
+    },
+    {
       "name": "ghidraMCP",
       "genre": "mcp-server",
       "url": "https://github.com/LaurieWired/GhidraMCP",
@@ -125465,6 +125686,37 @@
       "last_release_at": "2026-10-10",
       "path": "entries/mcp-server/lauriewired-ghidramcp.md",
       "summary": "README では、Ghidra のバイナリ解析・デコンパイル、メソッドやデータの自動リネーム、メソッド・クラス・インポート・エクスポートの一覧取得を MCP ツールとして提供すると説明されています。"
+    },
+    {
+      "name": "PAL MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/BeehiveInnovations/pal-mcp-server",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEではライセンス、料金、各プロバイダーの利用条件を確認できない。APIキー取得の説明は途中で途切れているため、完全なセットアップ手順は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "BeehiveInnovations/pal-mcp-server",
+      "stars": 11936,
+      "forks": 1040,
+      "open_issues": 155,
+      "size_kb": 4414,
+      "language": "Python",
+      "created": "2025-06-08",
+      "updated": "2026-11-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/0xclayo/status/2133564811107528738"
+      ],
+      "fetched_at": "2026-12-25T06:24:24.719844+00:00",
+      "path": "entries/mcp-server/beehiveinnovations-pal-mcp-server.md",
+      "summary": "READMEによると、MCP経由で複数のAIモデルにコード分析やレビューを依頼し、会話の文脈を引き継げる。clinkは外部CLIを呼び出し、別のコンテキストでレビューなどを行うためのツールとして説明されている。"
     },
     {
       "name": "MCP Inspector",
@@ -136199,6 +136451,35 @@
       "last_release_at": "",
       "path": "entries/model-serving/nace-ai-drex-decision-models.md",
       "summary": "状態と名前付きの型付き質問（はい／いいえ、複数選択、評価尺度）を渡すと、各選択肢の確率を返す意思決定モデル。READMEによると、Drex v2.0、v1.5、DLMはPythonで実行でき、Drex Maxは python -m drex_max で実行できる。llama.cppとOllamaにも対応し、モデルにより"
+    },
+    {
+      "name": "ALIVE",
+      "genre": "model-serving",
+      "url": "https://github.com/lijinzhao30/ALIVE",
+      "repo": "lijinzhao30/ALIVE",
+      "stars": 144,
+      "forks": 1,
+      "open_issues": 1,
+      "size_kb": 203174,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 2,
+      "commits_90d": 14,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2123540067629089236"
+      ],
+      "fetched_at": "2026-12-25T06:23:49.408380+00:00",
+      "path": "entries/model-serving/lijinzhao30-alive.md",
+      "summary": "作者の説明では、動画を継続的に監視し、指定条件が成立した際に応答する。複数の依頼を維持して指示変更に合わせて更新し、情報不足時には確認や具体的な操作をユーザーに求める。"
     },
     {
       "name": "tqLLM",
@@ -149552,6 +149833,35 @@
       "summary": "写真・動画の閲覧、整理、共有、検索を行うセルフホストまたはクラウド利用向けアプリ。READMEでは、写真への自動ラベル付け、顔認識、Exif・XMP等のメタデータ取り込み、WebDAV接続も説明されている。"
     },
     {
+      "name": "drawDB",
+      "genre": "other",
+      "url": "https://github.com/drawdb-io/drawdb",
+      "repo": "drawdb-io/drawdb",
+      "stars": 40533,
+      "forks": 3407,
+      "open_issues": 297,
+      "size_kb": 8043,
+      "language": "JavaScript",
+      "created": "2023-07-16",
+      "updated": "2026-12-19",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 18,
+      "commits_90d": 52,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xclayo/status/2133564811107528738"
+      ],
+      "fetched_at": "2026-12-25T06:25:20.068768+00:00",
+      "path": "entries/other/drawdb-io-drawdb.md",
+      "summary": "READMEによると、ブラウザーでデータベースのER図を編集し、SQLスクリプトのインポート・エクスポートやマイグレーション生成ができる。アカウント作成なしで利用できると説明されている。"
+    },
+    {
       "repo": "p-e-w/heretic",
       "name": "Heretic",
       "genre": "other",
@@ -156772,6 +157082,35 @@
       "fetched_at": "2026-12-21T10:52:23.421846+00:00",
       "path": "entries/other/formkit-auto-animate.md",
       "summary": "READMEによると、Vue、React、SolidなどのJavaScriptアプリに滑らかな画面遷移を追加するユーティリティ。"
+    },
+    {
+      "name": "Puck",
+      "genre": "other",
+      "url": "https://github.com/puckeditor/puck",
+      "repo": "puckeditor/puck",
+      "stars": 13902,
+      "forks": 1088,
+      "open_issues": 192,
+      "size_kb": 9864,
+      "language": "TypeScript",
+      "created": "2023-06-02",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 39,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xclayo/status/2133564811107528738"
+      ],
+      "fetched_at": "2026-12-25T06:25:56.642313+00:00",
+      "path": "entries/other/puckeditor-puck.md",
+      "summary": "Reactの独自コンポーネントを使ったドラッグ＆ドロップ式の編集画面を構築できる。既存アプリにReactコンポーネントとして組み込み、編集データをバックエンドに保存する処理を接続できる。"
     },
     {
       "name": "Asynq",
@@ -164618,6 +164957,37 @@
       "fetched_at": "2026-11-26T10:22:05.992721+00:00",
       "path": "entries/other/zerx-lab-fluxdown.md",
       "summary": "複数接続によるダウンロード、遅い区間へのワーカー再割当、HTTP/HTTPS・FTP・BitTorrent・eD2K・HLS・DASH、ブラウザー拡張、RSSやスケジュールによる自動化を備えるとREADMEは説明しています。デスクトップ、Android、iOS、Web、CLIのクライアントがあり、REST/OpenAP"
+    },
+    {
+      "name": "Godot Engine documentation",
+      "genre": "other",
+      "url": "https://github.com/godotengine/godot-docs",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿は2Dゲームの一般的な制作原理を説明しており、READMEには個別のSpriteや状態機械の実装手順は記載されていない。HTMLの再ビルドに必要な依存パッケージの版や実行コマンドはREADMEだけでは不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "godotengine/godot-docs",
+      "stars": 6010,
+      "forks": 3861,
+      "open_issues": 1127,
+      "size_kb": 670389,
+      "language": "reStructuredText",
+      "created": "2015-12-12",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 43,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2133476445485977726"
+      ],
+      "fetched_at": "2026-12-25T06:20:49.109388+00:00",
+      "path": "entries/other/godotengine-godot-docs.md",
+      "summary": "Godot Engineの公式ドキュメントのreStructuredTextソースを参照・編集できる。stable、latest、3.6のHTMLおよびePubを取得してオフラインで閲覧できる。"
     },
     {
       "name": "MeshLab",
@@ -173784,6 +174154,37 @@
       "fetched_at": "2026-12-22T12:51:19.043385+00:00",
       "path": "entries/other/steipete-repobar.md",
       "summary": "READMEによると、macOSのメニューバーでGitHubリポジトリのIssue、PR、CI、リリース、API制限を確認できる。ローカルチェックアウトを設定すると、ブランチや未コミット変更も表示する。"
+    },
+    {
+      "name": "Adobe Leonardo",
+      "genre": "other",
+      "url": "https://github.com/adobe/leonardo",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "目標コントラスト比と生成結果は厳密には一致しない場合がある。READMEではRGB色空間と補間に由来する制約として説明されている。",
+      "repo": "adobe/leonardo",
+      "stars": 2228,
+      "forks": 145,
+      "open_issues": 69,
+      "size_kb": 14660,
+      "language": "JavaScript",
+      "created": "2019-10-21",
+      "updated": "2026-07-08",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133546887277855174"
+      ],
+      "fetched_at": "2026-12-25T06:27:19.634352+00:00",
+      "path": "entries/other/adobe-leonardo.md",
+      "summary": "目標コントラスト比を指定して、UI向けの色のスケールを生成する。Webアプリでは基準色と目標比を調整し、URLで設定を共有できる。JavaScriptパッケージは generateContrastColors() を提供する。"
     },
     {
       "repo": "physicsdolphin/nv-uefi-unlocker",
@@ -219235,6 +219636,35 @@
       "fetched_at": "2026-11-11T08:19:22.224059+00:00",
       "path": "entries/video-gen/k4yt3x-video2x.md",
       "summary": "動画のアップスケーリング（filtering）とフレーム補間に対応します。READMEによると、Anime4K v4およびMPV互換GLSLシェーダー、Real-ESRGAN、Real-CUGAN、RIFEを利用できます。モデルや画質に関する説明はREADMEに記載された作者の説明です。"
+    },
+    {
+      "name": "VHS",
+      "genre": "video-gen",
+      "url": "https://github.com/charmbracelet/vhs",
+      "repo": "charmbracelet/vhs",
+      "stars": 21669,
+      "forks": 523,
+      "open_issues": 182,
+      "size_kb": 40594,
+      "language": "Go",
+      "created": "2022-07-19",
+      "updated": "2026-12-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 33,
+      "commits_90d": 41,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xclayo/status/2133564811107528738"
+      ],
+      "fetched_at": "2026-12-25T06:26:16.790192+00:00",
+      "path": "entries/video-gen/charmbracelet-vhs.md",
+      "summary": "端末操作を.tapeファイルに記述してGIFを生成する。READMEではMP4、WebM、PNG連番の出力、端末操作からのテープ記録、複数形式への同時出力も説明している。"
     },
     {
       "name": "/brag",
