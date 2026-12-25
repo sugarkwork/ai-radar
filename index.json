@@ -1,5 +1,5 @@
 {
-  "count": 8208,
+  "count": 8239,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18062,6 +18062,22 @@
       ],
       "fetched_at": "2026-12-15T01:38:26.443422+00:00",
       "path": "articles/2026-12-13-author-astra.md"
+    },
+    {
+      "name": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.26709",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133570914096718326"
+      ],
+      "fetched_at": "2026-12-25T02:45:26.807916+00:00",
+      "path": "articles/2026-12-16-author-auraworld-an-agent-harness-for-self-evolving-code-to-world.md"
     },
     {
       "name": "Blender",
@@ -40295,6 +40311,24 @@
       "path": "articles/2026-11-13-author-an-update-on-our-recent-security-incident.md"
     },
     {
+      "name": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
+      "genre": "article",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能比較はCloudflareの内部評価で、独立評価は未確認。Clairicのモデル個別ページには入力100万トークン当たり$0.10と記載され、料金表の$0.24と相違する。料金は2026-12-23更新の公式料金表を参照。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123378162906357903"
+      ],
+      "fetched_at": "2026-12-25T02:45:52.097211+00:00",
+      "path": "articles/2026-11-18-author-an-updated-clairic-and-clairic-flash-are-now-open-weight-from-the-new-workers-ai.md"
+    },
+    {
       "name": "Analysis of Hermitian Representations for Prediction on S²",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.06195",
@@ -41416,6 +41450,22 @@
       ],
       "fetched_at": "2026-12-24T08:48:37.140336+00:00",
       "path": "articles/2026-12-18-author-bit-face.md"
+    },
+    {
+      "name": "Bitter Lessons for Robotics",
+      "genre": "article",
+      "url": "https://x.com/i/article/2133256195213537281",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2133573313238880748"
+      ],
+      "fetched_at": "2026-12-25T02:47:27.354429+00:00",
+      "path": "articles/2026-12-16-author-bitter-lessons-for-robotics.md"
     },
     {
       "name": "BleepingComputer: Hackers use AntiFox AI agents in AWS credential-theft attacks",
@@ -42794,6 +42844,24 @@
       ],
       "fetched_at": "2026-12-04T11:18:06.007213+00:00",
       "path": "articles/2026-11-15-author-chatgpt.md"
+    },
+    {
+      "name": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
+      "genre": "article",
+      "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "契約交渉は匿名の関係者情報に基づく。契約変更の成立や最終条件は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2133571168523395374"
+      ],
+      "fetched_at": "2026-12-25T02:47:44.914549+00:00",
+      "path": "articles/2026-12-17-author-china-s-ai-giants-push-to-shrink-memory-chip-deals-with-samsung-sk-hynix.md"
     },
     {
       "name": "Classical Energies Learn to Reason 1,000× Faster than Looped Models",
@@ -64885,6 +64953,24 @@
       "path": "articles/2026-11-11-author-8ea2c98e.md"
     },
     {
+      "name": "失われた30年を政府の統計で確かめる｜IT革命で日本は幸せになったのかを、AI と一緒に数字と出どころで本にした作り方",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-24-it-kakumei-shiawase-ushinawareta-30nen-toukei.html",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "統計値と書籍のMCP機能は著者の報告。独立した再集計や購入者向け機能の動作確認は未実施。統計の定義・対象・分母が変わる系列は比較時に注意が必要。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2135946056638611847"
+      ],
+      "fetched_at": "2026-12-25T02:40:49.261717+00:00",
+      "path": "articles/2026-12-24-author-30-it-ai.md"
+    },
+    {
       "name": "好用的 Skill 怎么写？从 Matt Pocock 的热门案例，写出自己的工作方法",
       "genre": "article",
       "url": "https://x.com/i/article/2120715376086396928",
@@ -71316,6 +71402,37 @@
       "fetched_at": "2026-12-24T10:38:00.491744+00:00",
       "path": "entries/coding-agent/pixel-agents-hq-pixel-agents.md",
       "summary": "Claude Codeのエージェント端末ごとにキャラクターを表示し、ファイル編集・検索・コマンド実行などの活動に応じてアニメーションする。サブエージェントやチームメイトも別キャラクターで表示。入力・権限待ちを吹き出し、ターン終了を任意の通知音で知らせる。残りコンテキストやプラン上限の表示にも対応。ブラウザーで動くSta"
+    },
+    {
+      "name": "Skill Store",
+      "genre": "coding-agent",
+      "url": "https://github.com/anbeime/skill",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はStar数による整理を述べる。READMEでは機能・出典・Star数による分類と日次同期を説明するが、更新日時順の並べ替えは確認できない。Codexでの動作条件はREADMEでは明示されていない。第三者技能は個別ライセンスを確認する必要がある。 GitHub APIでライセンスを確認できていません。",
+      "repo": "anbeime/skill",
+      "stars": 10739,
+      "forks": 954,
+      "open_issues": 72,
+      "size_kb": 471739,
+      "language": "Python",
+      "created": "2026-02-02",
+      "updated": "2026-12-25",
+      "archived": false,
+      "commits_30d": 86,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133568398541889946"
+      ],
+      "fetched_at": "2026-12-25T02:45:57Z",
+      "path": "entries/coding-agent/anbeime-skill.md",
+      "summary": "技能をカテゴリや出典、Star数で探し、JSON・CSVで索引を利用できる。READMEはローカル技能106件、検索索引263件、待筛選を含む索引17,867件と区別している。全索引がインストール可能な技能という意味ではない。"
     },
     {
       "name": "awesome-gamedev-agent-skills",
@@ -99199,6 +99316,37 @@
       "summary": "公式READMEは、Claude、ChatGPT、Cursor、CopilotなどのMCPクライアント向けに、市場データ、テクニカル分析、バックテスト、オプション分析、ニュースセンチメントを提供すると説明している。対象として株式、ETF、指数、暗号資産、FX、金属を挙げている。作者の説明では、取引の執行や資金管理は行わ"
     },
     {
+      "name": "D-Tale",
+      "genre": "finance-quant",
+      "url": "https://github.com/man-group/dtale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "売買戦略の予測精度、バックテスト、実取引機能は添付READMEで確認できない。日本語対応は不明。",
+      "repo": "man-group/dtale",
+      "stars": 5304,
+      "forks": 456,
+      "open_issues": 50,
+      "size_kb": 133132,
+      "language": "TypeScript",
+      "created": "2019-07-15",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "LGPL-2.1",
+      "commits_30d": 13,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135956633935380598"
+      ],
+      "fetched_at": "2026-12-25T02:32:10.527643+00:00",
+      "path": "entries/finance-quant/man-group-dtale.md",
+      "summary": "PandasのDataFrame、Series、MultiIndex、DatetimeIndex、RangeIndexをブラウザで閲覧・分析できる。READMEには相関、欠損値分析、外れ値検出、フィルタ、グラフ、CSV出力などの項目がある。"
+    },
+    {
       "name": "Technical Analysis Library in Python (ta)",
       "genre": "finance-quant",
       "url": "https://github.com/bukosabino/ta",
@@ -100414,6 +100562,69 @@
       "summary": "公式READMEによると、回帰・分類・時系列について、conformalization datasetを使って予測区間または予測集合を計算できます。READMEは、予測区間は信用区間でも信頼区間でもないと明記しています。市場予測の精度や利益を示す根拠は確認できません。"
     },
     {
+      "name": "Alpaca-py",
+      "genre": "finance-quant",
+      "url": "https://github.com/alpacahq/alpaca-py",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "APIの料金・データ提供範囲の詳細は添付READMEでは確認できない。サービス利用には原則としてアカウントとAPIキーが必要。",
+      "repo": "alpacahq/alpaca-py",
+      "stars": 1649,
+      "forks": 444,
+      "open_issues": 63,
+      "size_kb": 4998,
+      "language": "Python",
+      "created": "2022-02-19",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 22,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135956633935380598"
+      ],
+      "fetched_at": "2026-12-25T02:35:15.468927+00:00",
+      "path": "entries/finance-quant/alpacahq-alpaca-py.md",
+      "summary": "AlpacaのREST・WebSocket・SSE APIにアクセスするPython SDK。株式・暗号資産・オプションの市場データ取得やストリーミング、Trading API、Broker APIへのアクセス用クライアントを提供する。履歴データ取得には銘柄別のリクエストモデルを使用する。"
+    },
+    {
+      "name": "Uni2TS",
+      "genre": "finance-quant",
+      "url": "https://github.com/SalesforceAIResearch/uni2ts",
+      "repo": "SalesforceAIResearch/uni2ts",
+      "flags": [
+        "low-quality",
+        "unverified"
+      ],
+      "risk_notes": "READMEの既定実行例で参照されるMoirai2ForecastとMoirai2Moduleのimportが掲載コードに見当たらない。 READMEのGetting Startedは既定値がmoirai2だが、掲載コードにはMoirai2ForecastとMoirai2Moduleのimportがない。掲載例をそのまま実行できるとは限らない。金融データでの予測精度や取引収益性は添付READMEから確認できない。",
+      "stars": 1645,
+      "forks": 225,
+      "open_issues": 52,
+      "size_kb": 8769,
+      "language": "Jupyter Notebook",
+      "created": "2024-02-07",
+      "updated": "2026-06-02",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135956633935380598"
+      ],
+      "fetched_at": "2026-12-25T02:33:01.916426+00:00",
+      "path": "entries/finance-quant/salesforceairesearch-uni2ts.md",
+      "summary": "READMEによると、Moirai系列を用いた時系列のゼロショット予測、事前学習済みモデルの微調整、評価、事前学習を扱う。PandasのデータをGluonTS形式に変換し、ローリング評価用の窓を生成する例がある。"
+    },
+    {
       "name": "FinanceDataReader",
       "genre": "finance-quant",
       "url": "https://github.com/FinanceData/FinanceDataReader",
@@ -100943,6 +101154,37 @@
       "summary": "READMEによると、このJuliaパッケージはNew York Fedの動学的確率的一般均衡（DSGE）モデルを実装し、利用者が指定する複数のDSGEモデルの推定に使える汎用コードも提供します。READMEは、モデルの最新バージョンの資料とコードのドキュメントを案内しています。"
     },
     {
+      "name": "Notebooker",
+      "genre": "finance-quant",
+      "url": "https://github.com/man-group/notebooker",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには依存ソフトウェアのバージョンや詳細な導入条件の記載がない。対応OSの記述は作者のテスト報告。金融予測の精度や取引収益についての根拠は記載されていない。",
+      "repo": "man-group/notebooker",
+      "stars": 942,
+      "forks": 94,
+      "open_issues": 42,
+      "size_kb": 3036,
+      "language": "Python",
+      "created": "2020-02-28",
+      "updated": "2026-09-13",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135956633935380598"
+      ],
+      "fetched_at": "2026-12-25T02:35:04.551585+00:00",
+      "path": "entries/finance-quant/man-group-notebooker.md",
+      "summary": "GitにコミットされたJupyter Notebookをパラメータ付きで実行し、スケジュール管理できるWebアプリ。Web画面またはコマンドラインから実行し、結果をMongoDBに保存して検索できる。出力は静的HTMLとして閲覧できる。"
+    },
+    {
       "name": "Market Research Cockpit",
       "genre": "finance-quant",
       "url": "https://github.com/theBigGavin/marketingdashboard",
@@ -101188,6 +101430,37 @@
       "type": "repo",
       "path": "entries/finance-quant/fadewalk-serenity-stock-choke.md",
       "summary": "「ボトルネック（卡脖子）選股」をエージェントのスキルとして実装したもの。Claude Code / Codex などコマンドを実行できるエージェントに入れて使う。Python 実装で外部依存はほぼ無い。"
+    },
+    {
+      "name": "Portfolio Optimization Powered by NVIDIA cuOpt",
+      "genre": "finance-quant",
+      "url": "https://github.com/NVIDIA-AI-Blueprints/portfolio-optimization",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの最大160倍・100倍という高速化は作者の報告であり、提示資料では比較条件や独立した測定結果を確認できない。投資収益の実績や実取引機能は確認できない。推奨ハードウェア構成は大規模処理向けで、最低動作要件は不明。",
+      "repo": "NVIDIA-AI-Blueprints/portfolio-optimization",
+      "stars": 522,
+      "forks": 128,
+      "open_issues": 7,
+      "size_kb": 26015,
+      "language": "Jupyter Notebook",
+      "created": "2025-10-27",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 1,
+      "commits_90d": 8,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135956633935380598"
+      ],
+      "fetched_at": "2026-12-25T02:34:30.021775+00:00",
+      "path": "entries/finance-quant/nvidia-ai-blueprints-portfolio-optimization.md",
+      "summary": "NVIDIA cuOptによるMean-CVaRポートフォリオ最適化、RAPIDS cuMLによるGPU上のKDEシナリオ生成、リバランス戦略のバックテストを学べる。効率的フロンティアのノートブックとStreamlitデモも案内されている。"
     },
     {
       "name": "Finance Quant Skills",
@@ -102279,6 +102552,37 @@
       "summary": "READMEによると、IFVG検出、方向バイアスのフィルター、高時間足の流動性スイープ検出、損切り位置の設定、建値追跡、リスクリワード比による目標投影、セッション別アラートに対応する。SMTは実装されていない。収益性を示す独立検証は確認できない。"
     },
     {
+      "name": "AladdinSDK",
+      "genre": "finance-quant",
+      "url": "https://github.com/blackrock/aladdinsdk",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Aladdinの接続先と認証情報が必要。利用資格や料金の詳細は添付READMEでは確認できない。金融予測や取引成績を示す資料ではない。",
+      "repo": "blackrock/aladdinsdk",
+      "stars": 73,
+      "forks": 38,
+      "open_issues": 5,
+      "size_kb": 2092,
+      "language": "Python",
+      "created": "2024-01-03",
+      "updated": "2026-09-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135956633935380598"
+      ],
+      "fetched_at": "2026-12-25T02:34:59.817336+00:00",
+      "path": "entries/finance-quant/blackrock-aladdinsdk.md",
+      "summary": "Aladdin APIとData Cloudへのアクセスを独自アプリに組み込める。追加プラグインでAPI機能を拡張でき、READMEは取引と投資調査のプラグインを例示している。"
+    },
+    {
       "name": "beaapi",
       "genre": "finance-quant",
       "url": "https://github.com/us-bea/beaapi",
@@ -103055,6 +103359,37 @@
       "summary": "READMEによると、時間帯、上位足の方向、相関銘柄とのSMTダイバージェンス、IFVGへの戻りを条件に売買をシミュレーションする。部分決済と残りのポジションのストップ調整を設定できる。"
     },
     {
+      "name": "Trade Plan Ladder",
+      "genre": "finance-quant",
+      "url": "https://github.com/imsoso/trade-plan-ladder",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はIndex Breadthの市場幅分析指標と説明するが、対象READMEはTrade Plan Ladderを利用者自身の取引計画を描画する指標として明示している。 元投稿のQQQ/SPY構成銘柄分析、VIX、thinkorswim対応、52銘柄・45,907回のバックテストは添付READMEで確認できない。対象リポジトリの機能として掲載しない。数量は満額計算で、口座条件との照合が必要。",
+      "repo": "imsoso/trade-plan-ladder",
+      "stars": 8,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 11,
+      "language": "unknown",
+      "created": "2026-11-20",
+      "updated": "2026-11-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 2,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/_zheergen/status/2133574755127378203"
+      ],
+      "fetched_at": "2026-12-25T02:47:31.503143+00:00",
+      "path": "entries/finance-quant/imsoso-trade-plan-ladder.md",
+      "summary": "自分で設定したA1/A2の指値ゾーン、Bの連続足終値による確認、Cの押し目、無効化ライン、硬いストップ、目標をチャートに表示する。各分割の数量とリスクリワードを計算し、数量付きアラートを出せると作者は説明している。外側・内側の自動トレンド線と遠方の水準を隠す表示も備える。注文は実行しない。"
+    },
+    {
       "name": "edyatl/qqe-mod",
       "genre": "finance-quant",
       "url": "https://github.com/edyatl/qqe-mod",
@@ -103177,6 +103512,37 @@
       "fetched_at": "2026-12-23T22:40:11.542180+00:00",
       "path": "entries/finance-quant/guillemustafa-ux-ict-sweep-mss-fvg.md",
       "summary": "TradingViewのPine Script v6戦略。流動性スイープ、MSS、FVGを段階的に判定し、指値エントリー、損切り、目標、日次損失ロック、時刻指定の決済をモデル化する。Webhook向けJSONアラートを出力する。注文重複防止やポジション同期は外部サーバー側の役割とされる。"
+    },
+    {
+      "name": "Index Breadth",
+      "genre": "finance-quant",
+      "url": "https://github.com/davidmartinblog/index-breadth-indicator",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ウェイトは2026-08-18時点のスナップショット。対象30銘柄はQQQの約75%、SPYの約54%をカバーする。バックテストと両環境の一致結果は作者の報告で、テストハーネスは同梱されていない。thinkorswim版はライブチャートでの使用実績がTradingView版より少ない。",
+      "repo": "davidmartinblog/index-breadth-indicator",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 19,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/_zheergen/status/2133574755127378203"
+      ],
+      "fetched_at": "2026-12-25T02:47:26.019756+00:00",
+      "path": "entries/finance-quant/davidmartinblog-index-breadth-indicator.md",
+      "summary": "QQQ・SPYの主要30銘柄について、上昇・下落に属するウェイト、チャート方向との一致、加重した値動き、寄与上位5銘柄の値動きに占める割合を表示する。TradingView版では売買代金、通常時との出来高比較、VIXも表示する。"
     },
     {
       "name": "OPERA: Open-Source Prediction Evaluation and Real-Time Analysis",
@@ -130421,6 +130787,37 @@
       "summary": "READMEによると、Muse Glimmer 1.5 30BのFQ4-G256 GGUFを使い、DFlash-2またはSoloSpecのdraftモデルと組み合わせて推論サーバーを起動できます。READMEは12 GB GPUでの利用と最大1,056,768 positionsのcontext capacityを説明"
     },
     {
+      "name": "SmolChat",
+      "genre": "model-serving",
+      "url": "https://github.com/shubham0204/SmolChat-Android",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "v18の変更点13項目と配布アプリ一覧は添付READMEでは確認できない。対応自然言語と日本語対応は不明。",
+      "repo": "shubham0204/SmolChat-Android",
+      "stars": 946,
+      "forks": 159,
+      "open_issues": 31,
+      "size_kb": 32370,
+      "language": "Kotlin",
+      "created": "2024-11-10",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 27,
+      "commits_90d": 47,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136248562262425822"
+      ],
+      "fetched_at": "2026-12-25T02:47:13.702254+00:00",
+      "path": "entries/model-serving/shubham0204-smolchat-android.md",
+      "summary": "READMEによると、Android上でGGUFモデルとオフラインチャットができる。Markdown表示、コードの構文強調、端末内音声認識、プロンプト処理・生成速度の測定に対応する。Hugging FaceのGGUF検索、RAM適合性の推定、選択テキストへの要約・書き換え等の操作も提供する。OpenAI互換ローカルサー"
+    },
+    {
       "name": "Confucius4-R2T2",
       "genre": "model-serving",
       "url": "https://github.com/netease-youdao/Confucius4-R2T2",
@@ -142173,6 +142570,37 @@
       "summary": "画面やウィンドウ、カメラなどをシーンに配置し、音声と合わせて録画・配信できる。[公式クイックスタート](https://obsproject.com/kb/quick-start-guide)"
     },
     {
+      "name": "Grafana",
+      "genre": "other",
+      "url": "https://github.com/grafana/grafana",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには具体的な実行環境や依存関係の記載がない。インストールガイドへのリンクを案内している。",
+      "repo": "grafana/grafana",
+      "stars": 78569,
+      "forks": 15120,
+      "open_issues": 3136,
+      "size_kb": 2282042,
+      "language": "Go",
+      "created": "2013-12-11",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135925427957088533"
+      ],
+      "fetched_at": "2026-12-25T02:39:25.497369+00:00",
+      "path": "entries/other/grafana-grafana.md",
+      "summary": "メトリクスやログを可視化し、ダッシュボードを作成・共有できる。テンプレート変数による再利用、クエリや時間範囲の並列比較、ログ検索、アラート設定、複数データソースの同一グラフ表示を提供する。"
+    },
+    {
       "name": "OpenAI Cookbook",
       "genre": "other",
       "url": "https://github.com/openai/openai-cookbook",
@@ -142494,6 +142922,37 @@
       "fetched_at": "2026-12-20T21:29:58.023692+00:00",
       "path": "entries/other/coollabsio-coolify.md",
       "summary": "公式READMEによると、GitリポジトリやDockerイメージからのデプロイ、データベースの配置、HTTPS付き独自ドメイン、ログ・メトリクス監視、バックアップ、REST API・CLI・MCP連携に対応する。"
+    },
+    {
+      "name": "Chart.js",
+      "genre": "other",
+      "url": "https://github.com/chartjs/Chart.js",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "具体的な導入コマンド、実行環境の要件、依存関係は添付READMEでは確認できない。AIエージェント専用機能の記載はない。",
+      "repo": "chartjs/Chart.js",
+      "stars": 67907,
+      "forks": 12036,
+      "open_issues": 554,
+      "size_kb": 45101,
+      "language": "JavaScript",
+      "created": "2013-03-17",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135925427957088533"
+      ],
+      "fetched_at": "2026-12-25T02:38:27.075385+00:00",
+      "path": "entries/other/chartjs-chart.js.md",
+      "summary": "JavaScriptでチャートを作成するためのライブラリ。READMEはチャート、軸、設定、サンプルの公式文書を案内している。"
     },
     {
       "name": "Prometheus",
@@ -143984,6 +144443,37 @@
       "fetched_at": "2026-11-23T18:19:50.658017+00:00",
       "path": "entries/other/imputnet-cobalt.md",
       "summary": "公開コンテンツのリンクからメディアファイルを取得するダウンローダー。READMEは、取得したコンテンツをキャッシュせず、プロキシのように動作すると説明している。"
+    },
+    {
+      "name": "Streamlit",
+      "genre": "other",
+      "url": "https://github.com/streamlit/streamlit",
+      "repo": "streamlit/streamlit",
+      "stars": 46959,
+      "forks": 4505,
+      "open_issues": 1205,
+      "size_kb": 1333091,
+      "language": "Python",
+      "created": "2019-08-24",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135925427957088533"
+      ],
+      "fetched_at": "2026-12-25T02:39:43.680278+00:00",
+      "path": "entries/other/streamlit-streamlit.md",
+      "summary": "Pythonでダッシュボード、予測アプリ、承認ワークフローを構築できる。READMEでは st.data_editor による表編集、st.line_chart による可視化、st.chat_input と st.write_stream によるチャット画面を紹介している。作者はMCPクライアントからアプリをツールとし"
     },
     {
       "name": "Leaflet",
@@ -148315,6 +148805,37 @@
       "summary": "READMEでは、Windows / macOS / Linux向けのリソースダウンロードツールとして紹介されています。動画、音声、画像、m3u8、ライブストリームなどを扱い、プロキシ経由でリソースを取得できます。対応プラットフォームとして微信视频号、小程序、抖音、快手、小红书、酷狗音乐、QQ音乐が挙げられています。出"
     },
     {
+      "name": "visx",
+      "genre": "other",
+      "url": "https://github.com/airbnb/visx",
+      "repo": "airbnb/visx",
+      "stars": 21149,
+      "forks": 787,
+      "open_issues": 177,
+      "size_kb": 16763,
+      "language": "TypeScript",
+      "created": "2017-03-15",
+      "updated": "2026-06-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135925427957088533"
+      ],
+      "fetched_at": "2026-12-25T02:38:46.596163+00:00",
+      "path": "entries/other/airbnb-visx.md",
+      "summary": "Reactで独自のチャートを構築するための低レベルな可視化コンポーネントを提供する。READMEでは、形状、グループ、スケール、サンプルデータを組み合わせたSVG棒グラフの実装を示している。"
+    },
+    {
       "name": "紫微斗数 · 开源排盘引擎",
       "genre": "other",
       "url": "https://github.com/Renhuai123/ziwei-doushu",
@@ -150761,6 +151282,37 @@
       "summary": "公式READMEによると、ソースコードのファイル数と行数を集計し、言語ごとにコード・コメント・空行を表示する。複数のディレクトリを一度に指定でき、個別ファイルの統計、JSON・YAML・CBOR形式の出力にも対応する。READMEは150以上の言語をサポートすると説明している。"
     },
     {
+      "name": "ApexCharts",
+      "genre": "other",
+      "url": "https://github.com/apexcharts/apexcharts.js",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはライセンスをRevenue-basedと表示している。具体的な収益条件は取得範囲では確認できない。v6の機能・性能は作者の説明であり、独立実測は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "apexcharts/apexcharts.js",
+      "stars": 15211,
+      "forks": 1395,
+      "open_issues": 257,
+      "size_kb": 250752,
+      "language": "JavaScript",
+      "created": "2018-07-24",
+      "updated": "2026-12-17",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135925427957088533"
+      ],
+      "fetched_at": "2026-12-25T02:38:55.461013+00:00",
+      "path": "entries/other/apexcharts-apexcharts.js.md",
+      "summary": "折れ線、棒、円、ヒートマップ、ローソク足などのグラフを描画できる。READMEではSSR、TypeScript型定義、キーボード操作、複数チャートの連動を説明している。"
+    },
+    {
       "name": "Kopia",
       "genre": "other",
       "url": "https://github.com/kopia/kopia",
@@ -150974,6 +151526,35 @@
       "fetched_at": "2026-11-16T06:25:08.839455+00:00",
       "path": "entries/other/tonejs-tone.js.md",
       "summary": "ブラウザー上の音楽アプリ向けに、シンセサイザーやエフェクト、サンプル再生、AudioContext時間に沿ったイベントのスケジューリングを提供する。Transportを使ってイベントやパートを同期できる。"
+    },
+    {
+      "name": "deck.gl",
+      "genre": "other",
+      "url": "https://github.com/visgl/deck.gl",
+      "repo": "visgl/deck.gl",
+      "stars": 14918,
+      "forks": 2332,
+      "open_issues": 530,
+      "size_kb": 3089433,
+      "language": "TypeScript",
+      "created": "2015-12-15",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135925427957088533"
+      ],
+      "fetched_at": "2026-12-25T02:39:11.080578+00:00",
+      "path": "entries/other/visgl-deck.gl.md",
+      "summary": "データをアイコン、ポリゴン、テキストなどのレイヤーに対応付け、地図・一人称・正投影のビューで表示できる。選択、強調表示、フィルタリングやカスタムレイヤーにも対応する。"
     },
     {
       "name": "DiPlay",
@@ -151191,6 +151772,37 @@
       "fetched_at": "2026-11-17T06:28:43.811227+00:00",
       "path": "entries/other/vercel-satori.md",
       "summary": "JSXまたはReact要素風オブジェクトを入力し、レイアウトやフォントを処理してSVG文字列を生成する。PNGなどの画像形式にする場合はSharpを使う方法がREADMEに記載されている。"
+    },
+    {
+      "name": "Nivo",
+      "genre": "other",
+      "url": "https://github.com/plouc/nivo",
+      "repo": "plouc/nivo",
+      "stars": 14150,
+      "forks": 1079,
+      "open_issues": 83,
+      "size_kb": 81104,
+      "language": "TypeScript",
+      "created": "2016-04-16",
+      "updated": "2026-07-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135925427957088533"
+      ],
+      "fetched_at": "2026-12-25T02:38:43.349525+00:00",
+      "path": "entries/other/plouc-nivo.md",
+      "summary": "D3を基盤とするReactコンポーネントでグラフを構築できる。READMEではSVG・HTML・Canvasのグラフ、レスポンシブ表示、テーマ設定、アニメーション、サーバーサイドレンダリングを機能として挙げている。"
     },
     {
       "name": "Pillow",
@@ -152332,6 +152944,37 @@
       "fetched_at": "2026-12-22T03:45:13.558531+00:00",
       "path": "entries/other/jiafeimiao-k-cat-discimagestudio.md",
       "summary": "CD、DVD、単層ブルーレイの盤面に、画像やSVGをもとに肉眼で見える図案を刻むツール。画像の配置や縮放・回転、抖动、ガンマ、明るさ、グレースケールを調整できる。盤面写真から内外半径とトラックピッチを推定して補正する機能があり、ISO・RAW・WAV+CUEへの出力、または生成しながらの直接書き込みに対応するとREAD"
+    },
+    {
+      "name": "kepler.gl",
+      "genre": "other",
+      "url": "https://github.com/keplergl/kepler.gl",
+      "repo": "keplergl/kepler.gl",
+      "stars": 12169,
+      "forks": 1971,
+      "open_issues": 222,
+      "size_kb": 90979,
+      "language": "TypeScript",
+      "created": "2018-02-28",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135925427957088533"
+      ],
+      "fetched_at": "2026-12-25T02:39:24.628670+00:00",
+      "path": "entries/other/keplergl-kepler.gl.md",
+      "summary": "地理座標データを地図上で探索し、空間集計を行う。READMEではCSVやGeoJSONから対話型HTML地図を作る方法と、kepler.gl Liveで編集可能なブラウザーセッションを開く方法を紹介している。Reactコンポーネントとしても利用できる。"
     },
     {
       "name": "Presenton",
@@ -156909,6 +157552,37 @@
       "summary": "READMEによると、LibreGetはWindows、macOS、Linux向けのデスクトップアプリです。URLやtorrentから動画・音声・コースなどをダウンロードし、保存したメディアの再生、PDF閲覧、音声文字起こし、変換、管理を行う機能を備えると説明されています。yt-dlpやFFmpegはアプリ内で導入・更"
     },
     {
+      "name": "Evidence",
+      "genre": "other",
+      "url": "https://github.com/evidence-dev/evidence",
+      "repo": "evidence-dev/evidence",
+      "stars": 7222,
+      "forks": 476,
+      "open_issues": 63,
+      "size_kb": 322582,
+      "language": "TypeScript",
+      "created": "2021-05-27",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 48,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135925427957088533"
+      ],
+      "fetched_at": "2026-12-25T02:39:40.071628+00:00",
+      "path": "entries/other/evidence-dev-evidence.md",
+      "summary": "SQLとMarkdownを使ってレポートを作成できる。EvidenceのAgentやClaude Code、Cursorなどを利用した開発にも対応すると公式READMEは説明している。生成した静的サイトは自前でホストでき、Evidence Studioでの公開も案内されている。"
+    },
+    {
       "name": "Veyra",
       "genre": "other",
       "url": "https://github.com/Likely7/Veyra-NRVideo",
@@ -159355,6 +160029,37 @@
       "summary": "Raspberry Pi のカーネルとモジュール、ユーザー空間ライブラリ、ブートローダー/GPUファームウェアのコンパイル済みバイナリを提供する。"
     },
     {
+      "name": "Vega-Lite",
+      "genre": "other",
+      "url": "https://github.com/vega/vega-lite",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEにはローカル実行時の依存関係・ランタイム要件の具体的な記載がない。",
+      "repo": "vega/vega-lite",
+      "stars": 5595,
+      "forks": 765,
+      "open_issues": 866,
+      "size_kb": 359070,
+      "language": "TypeScript",
+      "created": "2014-11-20",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "commits_30d": 4,
+      "commits_90d": 30,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135925427957088533"
+      ],
+      "fetched_at": "2026-12-25T02:38:55.061190+00:00",
+      "path": "entries/other/vega-vega-lite.md",
+      "summary": "可視化の高水準文法を使い、完全なVega仕様を生成する。オンラインのVega Editorで試せる。"
+    },
+    {
       "name": "web3.py",
       "genre": "other",
       "url": "https://github.com/ApeWorX/web3.py",
@@ -159415,6 +160120,37 @@
       "fetched_at": "2026-12-21T13:52:10.574997+00:00",
       "path": "entries/other/adam-cad-cadam.md",
       "summary": "READMEによると、自然言語や画像を使った3Dモデル生成、スライダーでの寸法調整、STL・SCAD・DXFへの書き出しが可能。Three.jsによるプレビューとBOSL・BOSL2・MCADライブラリに対応すると説明されている。"
+    },
+    {
+      "name": "Observable Plot",
+      "genre": "other",
+      "url": "https://github.com/observablehq/plot",
+      "repo": "observablehq/plot",
+      "stars": 5472,
+      "forks": 283,
+      "open_issues": 378,
+      "size_kb": 97749,
+      "language": "HTML",
+      "created": "2020-10-29",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "ISC",
+      "commits_30d": 2,
+      "commits_90d": 15,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2135925427957088533"
+      ],
+      "fetched_at": "2026-12-25T02:38:55.162135+00:00",
+      "path": "entries/other/observablehq-plot.md",
+      "summary": "表形式データを可視化するJavaScriptライブラリ。スケールとレイヤー化されたマークを備え、グラフィックスの文法に基づいて可視化を記述できる。"
     },
     {
       "name": "BallonsTranslator",
@@ -186615,6 +187351,35 @@
       "summary": "拡散モデルによる視点ごとの材料推定を3D Gaussian表現へ統合し、再照明可能な3Dアセットを作るフレームワーク。READMEではbase color、roughness、metallicの推定と、Gaussian ray tracing、Neural Mergerによる統合・調整を説明している。"
     },
     {
+      "name": "Workstation Fit（就位）",
+      "genre": "other",
+      "url": "https://github.com/BarryBarrywu/workstation-fit",
+      "repo": "BarryBarrywu/workstation-fit",
+      "stars": 60,
+      "forks": 5,
+      "open_issues": 2,
+      "size_kb": 36760,
+      "language": "TypeScript",
+      "created": "2026-08-01",
+      "updated": "2026-09-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123399894593319240"
+      ],
+      "fetched_at": "2026-12-25T02:45:22.460792+00:00",
+      "path": "entries/other/barrybarrywu-workstation-fit.md",
+      "summary": "身長から椅子の座面、座位・立位の机上面、画面上端の推奨開始範囲を算出する。座位・立位を切り替え、Three.jsの3D工位で各設定位置を確認できる。足裏、膝、肘、視線を確認して実際の機器を調整する。閲覧距離は50～75 cmを参考範囲とする。READMEによれば計算はブラウザー内で完結し、身長や校正進捗は端末内に保存さ"
+    },
+    {
       "name": "opensdmx",
       "genre": "other",
       "url": "https://github.com/ondata/opensdmx",
@@ -189455,6 +190220,35 @@
       "fetched_at": "2026-12-21T03:41:08.136838+00:00",
       "path": "entries/other/alisson-anjos-latentflow.md",
       "summary": "READMEによると、ノードベースの画面でAI学習パイプラインを組み立て、データセットを準備するPyTorch中心のスタジオです。LoRA/DoRA学習、ワークフローテンプレート、複数の拡散モデル系統、単一プロセスのPyTorchマルチGPU学習などを説明しています。記載された機能や検証結果はREADME上の説明です。"
+    },
+    {
+      "name": "NB3 Live2D",
+      "genre": "other",
+      "url": "https://github.com/ammosu/nb3-live2d",
+      "repo": "ammosu/nb3-live2d",
+      "stars": 15,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 239726,
+      "language": "TypeScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 13,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133570415410704594"
+      ],
+      "fetched_at": "2026-12-25T02:45:48.412846+00:00",
+      "path": "entries/other/ammosu-nb3-live2d.md",
+      "summary": "Nano Banana 3で生成した画像層から42層のリグを構築する。READMEによると、WebGL2で頭の回転、まばたき、表情変更、髪の動きを表示でき、Cubism SDKは不要。目や口の細部は scripts/build_rig.py が固定座標を使わずに切り分ける。"
     },
     {
       "name": "PixilUI Icons",
@@ -192945,6 +193739,52 @@
       "summary": "公式モデルカードによると、CellGemmaは基準となる細胞の遺伝子発現と摂動条件を入力し、平均シフトを基準とした残差の差次的発現遺伝子を順位付きで予測する。小分子薬、単一・組み合わせCRISPR摂動、サイトカイン、臨床研究データを含む10の公開摂動データセットで調整したと説明されている。連続的な発現量やlog-fol"
     },
     {
+      "name": "Clairic",
+      "genre": "other",
+      "url": "https://huggingface.co/Cloudflare/clairic",
+      "model": "Cloudflare/clairic",
+      "license": "apache-2.0",
+      "downloads": 1941,
+      "likes": 251,
+      "created": "2026-10-16",
+      "updated": "2026-11-18",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123378162906357903"
+      ],
+      "fetched_at": "2026-12-25T02:46:00Z",
+      "path": "models/other/cloudflare-clairic.md",
+      "summary": "テキスト・JSONと任意の画像やPDFを入力し、指定した型に従って値、リスト、数値推定、予測系列を返す。抽出の信頼度やnull確率、推定・予測の分位点を取得できる。出力の完全性と入力切り詰めの確認が必要。"
+    },
+    {
+      "name": "Clairic Flash",
+      "genre": "other",
+      "url": "https://huggingface.co/Cloudflare/clairic-flash",
+      "model": "Cloudflare/clairic-flash",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ローカル版の画像・PDFは合計4枚／ページまで。Workers AI版の公式文書には別の上限が記載されているため、利用形態ごとの仕様を確認すること。日本語の対応範囲は公式モデルカードでは明示されていない。",
+      "downloads": 2787,
+      "likes": 109,
+      "created": "2026-11-12",
+      "updated": "2026-11-18",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123378162906357903"
+      ],
+      "fetched_at": "2026-12-25T02:45:40Z",
+      "path": "models/other/cloudflare-clairic-flash.md",
+      "summary": "文章・JSON・画像・PDFを入力し、指定したフィールドの型に沿って値を抽出できる。数値、日付、真偽値、リスト、オブジェクトなどに対応し、数値推定や予測系列の出力も扱う。公式カードによれば、抽出結果には信頼度やnull確率が付く。テキスト内で一意に一致する根拠には文字位置が付く。"
+    },
+    {
       "type": "model",
       "model": "Diffuspace/Clover-35B-A3B-Preview",
       "name": "Clover 35B-A3B（拡散型 MoE）",
@@ -194513,6 +195353,30 @@
       "fetched_at": "2026-12-20T09:23:21Z",
       "path": "models/other/nvidia-nvidia-nemotronlabs-ai-for-media-sports-basketball.md",
       "summary": "公式モデルカードは、バスケットボールのプレー映像を対象に、選手の動作、シュートの種類と結果、リバウンド、プレー構造、背番号やチームカラーの識別について、選択式・自由記述の質問応答と構造化キャプション生成を行うモデルと説明しています。入力は動画・音声・画像・テキスト、出力はテキストです。これらはカードに記載された機能であ"
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "量子化品質の百分率は配布者のKLD由来の指標で、推論精度ではない。標準GGUF対応だけでは実行できず、Dory2対応ビルドが必要。メモリ要件は配布者の概算。",
+      "model": "niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "downloads": 12,
+      "likes": 10,
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136284803771126111"
+      ],
+      "fetched_at": "2026-12-25T02:34:24Z",
+      "path": "models/other/niruai-nvidia-nemotron-labs-dory2.0-4b-gguf.md",
+      "summary": "NVIDIAの4B言語モデルDory2.0を量子化したテキスト生成用GGUF。配布者によると、共有ブロックの反復回数を設定し、推論時の計算量を調整できる。"
     },
     {
       "name": "NemoChonk Nano 95B A7B Uncensored",
