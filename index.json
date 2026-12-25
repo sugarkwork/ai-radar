@@ -1,5 +1,5 @@
 {
-  "count": 8057,
+  "count": 8059,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -63095,6 +63095,24 @@
       ],
       "fetched_at": "2026-12-21T03:13:34.793387+00:00",
       "path": "articles/2026-12-18-author-wg.md"
+    },
+    {
+      "name": "写真からBlenderで鍵を再現したという投稿",
+      "genre": "article",
+      "url": "https://x.com/skalskip92/status/2133621869232160816",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "写真からの再現と錠前での動作は投稿者の報告であり、独立検証されていない。写真条件、寸法の取得方法、プリント条件、錠前の種類は不明。投稿は手順を示していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2133682465856422148"
+      ],
+      "fetched_at": "2026-12-25T00:08:20.077307+00:00",
+      "path": "articles/2026-12-17-author-blender.md"
     },
     {
       "name": "冬の停電に備える：正弦波インバーターとUPSバッテリー交換",
@@ -219306,6 +219324,24 @@
       "signup_required": "unknown",
       "path": "links/video-gen/https-civitai.com-models-3038677.md",
       "summary": "H3の4〜6秒クリップをつないで40〜50秒にするComfyUIワークフロー配布。"
+    },
+    {
+      "name": "MiniMax H3 の ComfyUI ワークフロー「Pika Remix」の使い方",
+      "genre": "video-gen",
+      "url": "https://vfx-desk.com/articles/3050155",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "8GB環境での動作条件や所要時間、生成結果は配布者の説明・計測として記事が紹介しており、記事執筆者によるワークフローの実行確認はない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2123333863657074997"
+      ],
+      "fetched_at": "2026-12-25T00:05:01.265914+00:00",
+      "path": "articles/2026-11-16-author-minimax-h3-comfyui-pika-remix.md"
     },
     {
       "name": "MiniMax H3とComfyUI Video BuilderによるMV制作手順",
