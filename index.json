@@ -1,5 +1,5 @@
 {
-  "count": 9139,
+  "count": 9152,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -31521,6 +31521,37 @@
       "summary": "公式READMEはPyGPTをLinux・Windows・macOS向けのデスクトップAIアシスタントと説明し、チャット、Agents、RAG、画像・動画生成、音声入出力、MCP、ファイル処理などの機能を列挙している。対応モデルや利用できる機能はプロバイダー、モデル、設定に依存する。"
     },
     {
+      "name": "WeChat-AI",
+      "genre": "agent-framework",
+      "url": "https://github.com/SMNETSTUDIO/WeChat-AI",
+      "repo": "SMNETSTUDIO/WeChat-AI",
+      "license": "Apache-2.0",
+      "stars": 2040,
+      "language": "TypeScript",
+      "created": "2026-08-10",
+      "updated": "2026-12-25",
+      "forks": 1292,
+      "open_issues": 1,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 89,
+      "size_kb": 1236,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README将许可证标为 Apache-2.0 with Commons Clause，并明确限制为个人/非商业用途，禁止收费、付费托管/支持及商业产品转售；使用前需核对 LICENSE 的完整条款。微信 iLink 协议基于实测行为且可能变化。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133178758945505708"
+      ],
+      "fetched_at": "2026-12-25T21:35:59.177461+00:00",
+      "path": "entries/agent-framework/smnetstudio-wechat-ai.md",
+      "summary": "READMEによると、Tencent iLink経由の自托管微信ロールプレイ対話、LINUX DO OAuth、QRコードによるBot追加、ユーザー承認、ペルソナ設定、遠端Redis保存、OpenAI互換LLM、日次Token統計、画像理解（VISION_ENABLED、既定で無効）、微信組み込み音声文字起こし、表情画"
+    },
+    {
       "name": "affectUI",
       "genre": "agent-framework",
       "url": "https://github.com/flohoeller/affectui",
@@ -46399,6 +46430,24 @@
       ],
       "fetched_at": "2026-12-22T22:26:55.600785+00:00",
       "path": "articles/2026-12-18-author-b-npu-indextts-2.5.md"
+    },
+    {
+      "name": "C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.23492v1",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "計算量40%削減とベンチマーク性能は論文著者らの報告であり、ここでは独立に再現・検証していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ArmorF23679/status/2133175792880513355"
+      ],
+      "fetched_at": "2026-12-25T21:49:00.328121+00:00",
+      "path": "articles/2026-12-15-author-c-looped-dits-compressed-looped-diffusion-transformers-for-efficient-text-to-ima.md"
     },
     {
       "name": "CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents",
@@ -88335,6 +88384,37 @@
       "summary": "READMEによると、CLAUDE.md、AGENTS.md、SKILL.mdなどのガードレールをlintし、シェルコマンド、ファイルの読み書き、MCPや各種ツール呼び出しをルールに基づいて制御する。ルールの強制レベルはshadow、warn、ask、enforce。READMEはClaude Code、Antigra"
     },
     {
+      "name": "Papilot",
+      "genre": "coding-agent",
+      "url": "https://github.com/PapilotAI/papilot",
+      "repo": "PapilotAI/papilot",
+      "license": "MIT",
+      "stars": 593,
+      "language": "TypeScript",
+      "created": "2026-10-26",
+      "updated": "2026-12-25",
+      "forks": 42,
+      "open_issues": 23,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 191584,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明は公式READMEの記載に基づき、独立した実機検証は未実施。README本文が途中で切れているため、依存関係・必要な実行条件の詳細は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133177629427810521"
+      ],
+      "fetched_at": "2026-12-25T21:38:42.317128+00:00",
+      "path": "entries/coding-agent/papilotai-papilot.md",
+      "summary": "PDFまたはレンダリング済みページ上で文章を選択し、数式や図を囲って変更内容を指示できる。READMEによると、エージェントには該当箇所のソース行が渡され、変更はPDF上の組版前後で確認して承認・却下・コメントできる。READMEはOverleafとの双方向ライブ同期、各タスクをGit worktreeで分離して承認済"
+    },
+    {
       "name": "AI tools for research",
       "genre": "coding-agent",
       "url": "https://github.com/claesbackman/AI-research-feedback",
@@ -94942,6 +95022,37 @@
       "summary": "複数のコーディングエージェントをプロジェクト単位で管理し、親エージェントの権限内で子エージェントへ再帰的に作業を委任できます。依存関係をグラフで設定し、独立タスクを並行実行、前提タスクの完了を待つタスクを定義できます。同じリポジトリを編集するエージェントには個別のGit worktreeを割り当てて変更を分けられます。"
     },
     {
+      "name": "vibe-bill",
+      "genre": "coding-agent",
+      "url": "https://github.com/globalmpc/vibe-bill",
+      "repo": "globalmpc/vibe-bill",
+      "stars": 64,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 1482,
+      "language": "TypeScript",
+      "created": "2026-11-12",
+      "updated": "2026-11-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123740803851780413"
+      ],
+      "fetched_at": "2026-12-25T21:38:11.796285+00:00",
+      "path": "entries/coding-agent/globalmpc-vibe-bill.md",
+      "summary": "Claude Codeで /vibe-bill を実行し、指定したユーザー数ごとの月額費用を推定します。費用を増やすコード上の要因を挙げ、各ユーザー数の推定額を含むレポートと、既定では10,000ユーザー分の共有用レシート画像を出力します。"
+    },
+    {
       "name": "ArchLayers",
       "genre": "coding-agent",
       "url": "https://github.com/wei-yuming/archlayers-skill",
@@ -95314,6 +95425,37 @@
       "fetched_at": "2026-12-22T21:37:35.359250+00:00",
       "path": "entries/coding-agent/mantou132-browser4agent.md",
       "summary": "Chrome、Edge、Firefoxの既存タブやログイン済みセッションを、MCPまたはCLI Skill経由でAI Agentから利用するブラウザー拡張機能とNative Host。ページ内容、Cookie、localStorage、エラー、スクリーンショットの取得や、タブ上でのスクリプト実行、Chromium CD"
+    },
+    {
+      "name": "lochness",
+      "genre": "coding-agent",
+      "url": "https://github.com/ronyfadel/lochness",
+      "repo": "ronyfadel/lochness",
+      "stars": 54,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 61,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-11-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 9,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123740803851780413"
+      ],
+      "fetched_at": "2026-12-25T21:42:31.032527+00:00",
+      "path": "entries/coding-agent/ronyfadel-lochness.md",
+      "summary": "AppleのmacOS、アプリ、選択したXcode、およびインストール済みシミュレータランタイムに含まれるローカライズファイルをスキャンしてSQLiteデータベースを作成します。文字列の検索、Appleの用例に基づくカタログ用候補の出力、既存翻訳とAppleの文字列の照合ができます。READMEによると、初回スキャンで"
     },
     {
       "name": "KritaRelay",
@@ -96420,6 +96562,37 @@
       "fetched_at": "2026-12-21T00:28:58.553433+00:00",
       "path": "entries/coding-agent/riffkit-riffsheet.md",
       "summary": "コーディングエージェントが動画をショット単位で分析する。カット時刻、字幕の表示・消失時刻、音量などを測定し、画像に基づく解釈を加える。riffsheet.mdとriffsheet.jsonを出力する。"
+    },
+    {
+      "name": "吸星大法 · Skill Siphon",
+      "genre": "coding-agent",
+      "url": "https://github.com/JL-GUO/skill-siphon",
+      "repo": "JL-GUO/skill-siphon",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが説明する機能・手順の記録であり、生成物の実用性や学習効果は独立に確認していない。",
+      "stars": 34,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 1129,
+      "language": "unknown",
+      "created": "2026-11-18",
+      "updated": "2026-12-08",
+      "archived": false,
+      "commits_30d": 14,
+      "commits_90d": 26,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123740803851780413"
+      ],
+      "fetched_at": "2026-12-25T21:42:31.040829+00:00",
+      "path": "entries/coding-agent/jl-guo-skill-siphon.md",
+      "summary": "READMEによると、学習目標を渡すと関連するskillの候補を3〜5件提示し、選ばれたskillを深く読み、作業経験を学習資料にまとめる。特定のskillを名前・パス・リンクで指定して直接分析する使い方も説明されている。既定の成果物は、学習ガイド、上手になるための実践資料、出典と境界を記録する資料のMarkdown "
     },
     {
       "name": "Conductor",
@@ -99779,6 +99952,37 @@
       "fetched_at": "2026-12-16T15:44:54.764891+00:00",
       "path": "entries/coding-agent/alexdmrx-twinseat.md",
       "summary": "READMEでは、VS Codeの各ウィンドウを別々のClaude Codeアカウントで動かし、プロジェクト設定で使うアカウントを固定できると説明している。アカウントごとの5時間・週間使用量とリセット時刻をパネルに表示し、会話を別アカウントへ履歴付きで移動する機能も記載されている。使用量はプール・移転されず、アカウント"
+    },
+    {
+      "name": "community-health-skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/ELOCollective/community-health-skill",
+      "repo": "ELOCollective/community-health-skill",
+      "license": "MIT",
+      "stars": 3,
+      "language": "unknown",
+      "created": "2026-12-16",
+      "updated": "2026-12-22",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 16,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コミュニティ分析の手法や精度、READMEに記載された監査項目の有効性は独立に確認していません。READMEには具体的な実行環境・依存関係の記載がありません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/roaldvanbuuren/status/2133175263756230761"
+      ],
+      "fetched_at": "2026-12-25T21:47:04.797561+00:00",
+      "path": "entries/coding-agent/elocollective-community-health-skill.md",
+      "summary": "READMEによると、エージェントにSKILL.mdを渡してコミュニティを監査できます。新規参加者、発言のないメンバー、会話が行われる場所、発言量、活動の集中度を調べると説明されています。"
     },
     {
       "name": "headroom (Rust port)",
@@ -107204,6 +107408,24 @@
       "fetched_at": "2026-12-22T14:01:42Z",
       "path": "models/eval/facebook-wav2vec2-lv-60-espeak-cv-ft.md",
       "summary": "16 kHzの音声から音素ラベル列を認識する。発音評価システムの音素転写部分に利用できる。"
+    },
+    {
+      "name": "WebCode 2.0: Search Evals for Coding Agents",
+      "genre": "eval",
+      "url": "https://exa.ai/blog/webcode-2-0",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価はExa自身によるもので、記事の結果は独立評価ではない。記事ではWebCode 2.0の600タスクはリクエストに応じて提供とされており、第三者による再現結果はこの記事では確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/TiagerBao/status/2133177873645367717"
+      ],
+      "fetched_at": "2026-12-25T21:44:10.743933+00:00",
+      "path": "articles/2026-12-14-author-webcode-2.0-search-evals-for-coding-agents.md"
     },
     {
       "name": "What pass@k Cannot Measure: Evaluating Diversity and Capability Retention after Post-Training",
@@ -135695,6 +135917,37 @@
       "fetched_at": "2026-12-02T05:58:14.782096+00:00",
       "path": "entries/mcp-server/openai-mcp-extensions.md",
       "summary": "OpenAI MCP Extensionsは、MCPにChatGPT固有の機能を追加するための拡張仕様とSDKを提供する。READMEでは、サイドバーからのアプリ起動、対応ファイル形式を開いたときの独自ビューア表示、Composerでのプラグインリソース検索とメッセージへの参照追加、サムネイル選択肢を使うフォームを紹介"
+    },
+    {
+      "name": "MP Manager",
+      "genre": "mcp-server",
+      "url": "https://github.com/AbdurazaaqMohammed/MP-Manager",
+      "repo": "AbdurazaaqMohammed/MP-Manager",
+      "license": "GPL-3.0",
+      "stars": 1192,
+      "language": "Java",
+      "created": "2026-06-23",
+      "updated": "2026-12-25",
+      "forks": 161,
+      "open_issues": 23,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 86156,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133176911555957227"
+      ],
+      "fetched_at": "2026-12-25T21:41:42.504645+00:00",
+      "path": "entries/mcp-server/abdurazaaqmohammed-mp-manager.md",
+      "summary": "公式READMEによると、2ペインのファイル管理、ローカル・root・ネットワークストレージへのアクセス、APKの署名・逆コンパイル・ビルド・DEX編集・リソース編集などを提供します。FTP/SFTPサーバーとクライアント、FTPS、WebDAV・SMBクライアント、SQLite閲覧・編集、OCR、音声・動画プレイヤー"
     },
     {
       "name": "Gmail AutoAuth MCP Server",
@@ -184947,6 +185200,37 @@
       "summary": "Teamsのチャットやチャネル、メッセージ操作、既読通知、オフライン全文検索、Ctrl+K切り替えなどを備えるとREADMEは説明している。通話・会議機能も列挙されているが、READMEは不安定とし、音声・映像の途切れ、参加失敗、クラッシュの可能性を挙げている。MCPサーバーは初期状態で無効で、許可したチャットの読み取"
     },
     {
+      "name": "Tools3000",
+      "genre": "other",
+      "url": "https://github.com/yuan278501381/Tools3000",
+      "repo": "yuan278501381/Tools3000",
+      "license": "GPL-3.0",
+      "stars": 2328,
+      "language": "C++",
+      "created": "2026-06-19",
+      "updated": "2026-12-25",
+      "forks": 163,
+      "open_issues": 27,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 380769,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "待機時メモリ約7.6MBという投稿の数値は、提示されたREADME本文で確認できない。実用時の性能や個々の機能の再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2136538970817220976"
+      ],
+      "fetched_at": "2026-12-25T21:42:34.202761+00:00",
+      "path": "entries/other/yuan278501381-tools3000.md",
+      "summary": "公式READMEは、ファイル・アプリ検索とプレビュー、OCR・翻訳、クリップボード履歴、テキスト展開、ウィンドウ管理、マウス・キーボード操作、画面キャプチャ・録画など28機能をまとめたWindows向けツールとして説明している。各モジュールは個別に切り替え可能と記載。"
+    },
+    {
       "name": "Address",
       "genre": "other",
       "url": "https://github.com/daimon3332/address",
@@ -195350,6 +195634,37 @@
       "fetched_at": "2026-12-13T05:22:00.073872+00:00",
       "path": "entries/other/sgenoud-replicad.md",
       "summary": "コードでブラウザー向けの3Dモデルを作るライブラリです。READMEでは、Webアプリへのモデリング機能の統合にも使えると説明されています。"
+    },
+    {
+      "name": "StellarHub",
+      "genre": "other",
+      "url": "https://github.com/estebanarosemena/StellarHub",
+      "repo": "estebanarosemena/StellarHub",
+      "license": "GPL-3.0",
+      "stars": 732,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-12-12",
+      "forks": 63,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 16723,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「150+ソフト」「無料・登録不要・広告なし・データ追跡なし」「中国語UI」は、添付README内で確認できない。READMEは設定に言語項目があることのみ記載しており、中国語対応は不明。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133176320104477023"
+      ],
+      "fetched_at": "2026-12-25T21:47:06.886007+00:00",
+      "path": "entries/other/estebanarosemena-stellarhub.md",
+      "summary": "PCのライブ状態監視、ドライバー・アプリの更新、プログラム削除、ディスク使用量分析、最適化、周辺機器テストなどをまとめるアプリ。HomeではPCの構成をタイルまたは回転できる3Dモデルで表示し、CPU・GPU・温度・メモリ・ディスク・ネットワーク・バッテリーの状態を確認できる。アプリカタログから複数アプリをまとめてイン"
     },
     {
       "name": "Anvil Level Design",
@@ -221828,6 +222143,24 @@
       "path": "articles/2024-02-22-author-should-we-respect-llms-llm.md"
     },
     {
+      "name": "Unhobbling agent harnesses",
+      "genre": "prompt-design",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の数値はAnthropicが設計したサポートデスク等のベンチマークに関する報告で、個別の利用環境で同じ結果になることは確認されていない。投稿文のカスタムハーネス向けコマンドは記事と異なる。記事は `/claude-api prompt-audit` を案内し、`/claude-api harness-audit` はハーネスコードの監査として別に記載している。投稿文にある「精度増ゼロ」は一部の個別比較に対応するが、監査コマンド全体の結果について記事は精度が約0.8ポイント上昇したと報告している。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/naka_1717/status/2133177831438078059"
+      ],
+      "fetched_at": "2026-12-25T21:37:01.246985+00:00",
+      "path": "articles/2026-12-08-author-unhobbling-agent-harnesses.md"
+    },
+    {
       "name": "shadcn 公式スキル（shadcn/ui agent skill）",
       "genre": "prompt-design",
       "url": "https://skills.sh/shadcn/ui",
@@ -230151,6 +230484,37 @@
       "fetched_at": "2026-12-22T14:44:40.139713+00:00",
       "path": "entries/tts-audio/jungwon-choi-duplexkv.md",
       "summary": "MiniCPM-o 4.5とRaon-SpeechChatを対象に、固定トークン予算でKVキャッシュを管理する。作者によると、L0-Gateのスコア、attention、recencyを使って破棄対象を選び、JETで生成応答に対するLLM判定を利用してゲートを調整する。"
+    },
+    {
+      "name": "ACE Radio",
+      "genre": "tts-audio",
+      "url": "https://github.com/old-pgmrs-will/AceRadio",
+      "repo": "old-pgmrs-will/AceRadio",
+      "license": "MIT",
+      "stars": 5,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 308,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは検証済み環境はmacOSのみとされている。Windows・Linuxでの起動、再生、生成は未確認。生成音声とACE MusicモデルはリポジトリのMITライセンスとは別扱いで、ACE Music v1 Flash Community Licenseが適用される。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/old_pgmrs_will/status/2133175170475151366"
+      ],
+      "fetched_at": "2026-12-25T21:47:44.940978+00:00",
+      "path": "entries/tts-audio/old-pgmrs-will-aceradio.md",
+      "summary": "ACE Music CLIで楽曲を生成しながら連続再生する、ターミナル上のラジオ風プレーヤー。プレイリスト操作、WinAmp風スペクトラム表示、10種類のスペクトラム配色テーマを備える。"
     },
     {
       "name": "audiogen.cpp",
