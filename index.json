@@ -1,5 +1,5 @@
 {
-  "count": 8104,
+  "count": 8123,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5588,6 +5588,37 @@
       "fetched_at": "2026-12-24T22:46:20.131561+00:00",
       "path": "entries/3d-motion/apekshik-anymachine.md",
       "summary": "Blender Pythonスクリプトで、参照画像から機械の形状・部品・リグ・アニメーションを組み立てる例や、参照シートを使って複雑な静的オブジェクトを部品ごとに作る方法を掲載。生成メッシュを皮膚として扱い、可動部を作り直してパラメーター化・検査する実験も含む。ハードサーフェス向けの関数ライブラリ hardsurfac"
+    },
+    {
+      "name": "StykAnimate",
+      "genre": "3d-motion",
+      "url": "https://github.com/filippocalippo/StykAnimate-App",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能はREADMEの記述に基づく。macOSのビルドターゲットは未テスト。",
+      "repo": "filippocalippo/StykAnimate-App",
+      "stars": 1679,
+      "forks": 264,
+      "open_issues": 33,
+      "size_kb": 63618,
+      "language": "JavaScript",
+      "created": "2026-09-09",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 33,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133721153546097117"
+      ],
+      "fetched_at": "2026-12-25T01:32:42.587576+00:00",
+      "path": "entries/3d-motion/filippocalippo-stykanimate-app.md",
+      "summary": "棒人間のポーズ編集、腕・脚のIK、奥行きのある3Dフィギュア、独自フィギュア作成に対応すると説明されている。レイヤー付きタイムライン、補間、オニオンスキン、カメラ移動、粒子エフェクトを備える。MP4、透過WebM、GIF、APNG、画像連番、編集可能な.piv/.stkへの書き出しを案内している。"
     },
     {
       "type": "repo",
@@ -34558,6 +34589,37 @@
       "summary": "公式READMEは、Agent-Venusをツール、ファイル、ブラウザー、デスクトップアプリを扱うマルチモーダルMoEエージェントモデル群と説明している。35B/3B active と125B/6B activeのモデル重みへのリンクを案内している。"
     },
     {
+      "name": "The Ecom skill",
+      "genre": "agent-framework",
+      "url": "https://github.com/Jakeschincariol/ecom-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "PostHog連携にはOAuthサインインが必要。README冒頭の登録不要という説明は、PostHog連携には当てはまらない。成約率や売上の改善数値は架空データを使った説明例であり、実績ではない。",
+      "repo": "Jakeschincariol/ecom-skill",
+      "stars": 47,
+      "forks": 4,
+      "open_issues": 1,
+      "size_kb": 206,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-06",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/yttySs/status/2135623779003097144"
+      ],
+      "fetched_at": "2026-12-25T01:29:47.190919+00:00",
+      "path": "entries/agent-framework/jakeschincariol-ecom-skill.md",
+      "summary": "商品候補の採点、公開広告やストアの調査、仕入れ原価と粗利の比較、価格・ROAS計算、静的ストア制作、商品説明の検査、広告台本作成、顧客対応案の作成、配送管理、帳簿管理を支援する。PostHog連携ではファネルや実験結果を読み、改善案を提示する。"
+    },
+    {
       "name": "Auto-xhs",
       "genre": "agent-framework",
       "url": "https://github.com/zr9959/auto-xhs",
@@ -36579,6 +36641,22 @@
       "signup_required": "unknown",
       "path": "links/agent-framework/https-x.ai-bot-8mdsbrnacooi_0nlcm2z3.md",
       "summary": "2026-11-09取得の第三者ボット配布ページの説明: ボットチームの仕事を夜間に振り返り、反復する修正や教訓を再利用可能なskill/記憶へまとめ、各ボットの継続目標を提案すると配布ページに記載。単なる発想用ボットではない。"
+    },
+    {
+      "name": "Grok Bot Inc: build your agent harness in 10 steps",
+      "genre": "agent-framework",
+      "url": "https://x.com/0xMorlex/status/2122703423854281141",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123340677366919535"
+      ],
+      "fetched_at": "2026-12-25T01:24:04.321000+00:00",
+      "path": "articles/2026-11-17-author-grok-bot-inc-build-your-agent-harness-in-10-steps.md"
     },
     {
       "name": "Grok Bot Telegram Bridge",
@@ -42734,6 +42812,22 @@
       "path": "articles/2026-12-21-author-claude-opus-5.6-and-sonnet-5.6-system-card.md"
     },
     {
+      "name": "Claude Opus 5.6 and data retention",
+      "genre": "article",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "published": "2026-12-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/yttySs/status/2135555464293486987"
+      ],
+      "fetched_at": "2026-12-25T01:31:53.372505+00:00",
+      "path": "articles/2026-12-21-author-claude-opus-5.6-and-data-retention.md"
+    },
+    {
       "name": "Claude Opus 5.6 と Claude Sonnet 5.6 の紹介",
       "genre": "article",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
@@ -44486,6 +44580,22 @@
       "path": "articles/2026-08-12-author-do-you-see-what-you-draw-a-semantic-closed-loop-framework-for-holistic-evaluatio.md"
     },
     {
+      "name": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "genre": "article",
+      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "published": "2026-12-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/yttySs/status/2135623779003097144"
+      ],
+      "fetched_at": "2026-12-25T01:29:21.946797+00:00",
+      "path": "articles/2026-12-22-author-dory2.0-4b-a-looped-language-model-that-teaches-itself.md"
+    },
+    {
       "name": "DotsでGPT-6.3 Astraが起動しない場合の短い応答テスト",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2133712422385168816",
@@ -44733,6 +44843,22 @@
       ],
       "fetched_at": "2026-12-23T09:11:20.953649+00:00",
       "path": "articles/2026-12-22-author-edit-descript-projects-inside-chatgpt.md"
+    },
+    {
+      "name": "Editing vs. Performance: What Can Editors Learn From Actors?",
+      "genre": "article",
+      "url": "https://blog.frame.io/2022/11/21/editing-vs-performance-what-can-editors-learn-from-actors/",
+      "published": "2022-11-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135984001475383323"
+      ],
+      "fetched_at": "2026-12-25T01:26:34.430499+00:00",
+      "path": "articles/2022-11-21-author-editing-vs.-performance-what-can-editors-learn-from-actors.md"
     },
     {
       "name": "Effective context engineering for AI agents",
@@ -48235,6 +48361,24 @@
       "path": "articles/2026-11-06-author-how-to-hand-your-entire-content-routine-to-grok-bot-and-stop-paying-for-it-full.md"
     },
     {
+      "name": "How to Make Viral AI Microdramas for X, TikTok & ReelShort in 2026",
+      "genre": "article",
+      "url": "https://plotparty.ai/blog/how-to-make-viral-ai-microdramas-for-x-tiktok-reelshort-2026",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。制作手順の実用性・再現性は未確認。記事が示すモデル性能や制作時間、拡散効果は著者の説明であり、独立した検証結果は確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135984001475383323"
+      ],
+      "fetched_at": "2026-12-25T01:25:03.772733+00:00",
+      "path": "articles/2026-12-21-author-how-to-make-viral-ai-microdramas-for-x-tiktok-reelshort-in-2026.md"
+    },
+    {
       "name": "How to Make a Short Film with No Money",
       "genre": "article",
       "url": "https://www.patreon.com/SilentEye/posts/how-to-make-film-141778571?l=en-GB",
@@ -48429,6 +48573,22 @@
       ],
       "fetched_at": "2026-12-24T23:28:05.002691+00:00",
       "path": "articles/2026-12-15-author-how-to-use-first-principles-thinking-to-solve-any-problem.md"
+    },
+    {
+      "name": "How to write dialogue",
+      "genre": "article",
+      "url": "https://johnaugust.com/2007/how-to-write-dialogue",
+      "published": "2007-02-07",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135984001475383323"
+      ],
+      "fetched_at": "2026-12-25T01:26:40.454908+00:00",
+      "path": "articles/2007-02-07-author-how-to-write-dialogue.md"
     },
     {
       "name": "How we built Claude Code auto mode: a safer way to skip permissions",
@@ -60683,6 +60843,22 @@
       "path": "articles/2026-08-03-author-when-memory-becomes-authority-benchmarking-authority-collapse-at-the-memory-cons.md"
     },
     {
+      "name": "When Nobody Calls “Action!”: The Life of a Screenwriter in the AI Age",
+      "genre": "article",
+      "url": "https://www.theworldofchinese.com/2026/09/english-mico-drama-screenwriter-life-ai-age/",
+      "published": "2026-09-30",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2135984001475383323"
+      ],
+      "fetched_at": "2026-12-25T01:25:59.209315+00:00",
+      "path": "articles/2026-09-30-author-when-nobody-calls-action-the-life-of-a-screenwriter-in-the-ai-age.md"
+    },
+    {
       "name": "When Should Agents Remember? Falsification-Gated Self-Evolution for LLM Agents",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.14326",
@@ -62239,6 +62415,22 @@
       ],
       "fetched_at": "2026-11-09T08:32:37Z",
       "path": "articles/2026-10-23-sumika45379-skills-studio-claude-code-skill.md"
+    },
+    {
+      "name": "〖ComfyUI〗WeVisOne-VLの使い方｜テキスト指定で画像セグメンテーション・背景切り抜き",
+      "genre": "article",
+      "url": "https://aiaicreate.com/comfyui-wevisone-vl/",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123369504147390499"
+      ],
+      "fetched_at": "2026-12-25T01:22:28.833893+00:00",
+      "path": "articles/2026-11-19-author-comfyui-wevisone-vl.md"
     },
     {
       "name": "〖うちの子が立体に？〗AIフィギュア化のやり方！Tsubaki 3.5でオリキャラのイラストをフィギュア風の画像に変換",
@@ -65113,6 +65305,24 @@
       ],
       "fetched_at": "2026-12-22T01:36:51.057301+00:00",
       "path": "articles/2026-12-22-author-ai-247-apple-flito-3d.md"
+    },
+    {
+      "name": "生成AI研究室(254) ComfyUI v0.50.0 に入ったもの——Kandinsky ImageSR 2.0、Muse Glimmer 1.5、ForecastCache、H3 静止画 VAE の高速化。あわせて CrispVAE v0.3.0 と 16GB での他者実測",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/25/genai-lab-254-comfyui-v0-50-0-release-notes-kandinsky-imagesr-2-0-pr-18511-muse-glimmer-1-5-30b-native-18589-forecastcache-18626-h3-still-vae-tile-batch-18572-dflash-qwen-crispvae-v0-3-0-16gb-rtx-5070/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "257.7→91.4秒は記事が紹介する第三者のTelaフォークとの比較。元の計測投稿と計測条件の全項目は独立確認できていない。CrispVAE単体による高速化率としては扱えない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2136254926758293557"
+      ],
+      "fetched_at": "2026-12-25T01:21:38.530862+00:00",
+      "path": "articles/2026-12-25-author-ai-254-comfyui-v0.50.0-kandinsky-imagesr-2.0-muse-glimmer-1.5-forecastcache-h3-v.md"
     },
     {
       "name": "生成AI研究室(96) NVIDIAのCEO交代・続報——クラウド経由のGPU利用と輸出規制の時系列",
@@ -82823,6 +83033,37 @@
       "fetched_at": "2026-12-20T21:51:38.836952+00:00",
       "path": "entries/coding-agent/smol-env-smol.md",
       "summary": "Python版はリトライ、コンテキスト圧縮、シェル出力の切り詰めを備える。Go、Clojure、PHPにも基本ループの実装がある。モデルが要求したコマンドはshで直接実行される。"
+    },
+    {
+      "name": "motiscope",
+      "genre": "coding-agent",
+      "url": "https://github.com/KumarSashank/motiscope",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応OSとバージョン別の制約は添付READMEの範囲では不明。計測精度・生成品質は作者の説明と作例に基づく。",
+      "repo": "KumarSashank/motiscope",
+      "stars": 142,
+      "forks": 8,
+      "open_issues": 1,
+      "size_kb": 10098,
+      "language": "Python",
+      "created": "2026-07-08",
+      "updated": "2026-07-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/yttySs/status/2135555464293486987"
+      ],
+      "fetched_at": "2026-12-25T01:31:59.341421+00:00",
+      "path": "entries/coding-agent/kumarsashank-motiscope.md",
+      "summary": "作者によると、画面録画から動きのタイミングを計測し、選択したキーフレームをコーディングエージェントに渡す。GSAP、CSS、Framer Motion、Lottie向けのコード生成と、録画からのランディングページ再構築を支援する。"
     },
     {
       "name": "BuildAtScale Claude Code Plugins",
@@ -178391,6 +178632,37 @@
       "summary": "READMEによると、このコミュニティプロジェクトはAntigravity AppとVS Code拡張にローカル中文パッチを適用し、バックアップと復元を行います。任意で中文の交互ルールと診断スキルを含むコミュニティプラグインも導入できます。デスクトップ版ではASAR内の界面スクリプト、VS Code拡張では清单・入口や"
     },
     {
+      "name": "PawMuse · 爪语",
+      "genre": "other",
+      "url": "https://github.com/ConnorAILaurent/PawMuse",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはREADMEから確認できない。機能、料金、写真処理速度、プライバシーに関する説明は作者の記載であり、独立検証はしていない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ConnorAILaurent/PawMuse",
+      "stars": 360,
+      "forks": 32,
+      "open_issues": 0,
+      "size_kb": 6237,
+      "language": "unknown",
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 15,
+      "commits_90d": 15,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/yttySs/status/2135910531345383607"
+      ],
+      "fetched_at": "2026-12-25T01:34:03.639837+00:00",
+      "path": "entries/other/connorailaurent-pawmuse.md",
+      "summary": "3D・2Dのデスクトップペットを表示し、マウスへの追従、タイピングに連動したピアノ音、集中タイマー、AIによる文章の推敲、日次の情報要約などを利用できると作者は説明している。写真からペットの外見を生成する機能や、複数人でペットを交流させる機能も紹介されている。"
+    },
+    {
       "name": "openfe",
       "genre": "other",
       "url": "https://github.com/OpenFreeEnergy/openfe",
@@ -186573,6 +186845,37 @@
       "summary": "シェーダー、視覚効果、ツール、エンジンプラグインのデモ集。ブラウザーで効果を試し、パラメーターを調整できる。画像をテクスチャとして差し替え、GLB、GLTF、FBX、OBJの静的メッシュをプレビューに読み込める。元のマテリアルとスケルトンアニメーションは適用されない。効果ごとのソースとSkillへのリンクも掲載されてい"
     },
     {
+      "name": "Stick",
+      "genre": "other",
+      "url": "https://github.com/blixvip/stick",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEの範囲では、ビルド依存パッケージや最低ハードウェア要件は不明。27言語という記載はUIの言語数で、日本語UI対応は明示されていない。",
+      "repo": "blixvip/stick",
+      "stars": 25,
+      "forks": 6,
+      "open_issues": 15,
+      "size_kb": 78369,
+      "language": "JavaScript",
+      "created": "2026-10-23",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 2,
+      "commits_90d": 25,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133721153546097117"
+      ],
+      "fetched_at": "2026-12-25T01:32:36.018086+00:00",
+      "path": "entries/other/blixvip-stick.md",
+      "summary": "棒人間の関節をドラッグしてポーズを付け、フレーム間の動きを補間できる。レイヤー付きタイムライン、オニオンスキン、手描きブラシ、カメラ操作、エフェクト、独自リグ作成を備えるとREADMEは説明している。MP4、WebM、GIF、APNG、PNG・JPEG・SVG連番への出力や、Pivot Animator・Stick N"
+    },
+    {
       "name": "jev-mail-classifier",
       "genre": "other",
       "url": "https://github.com/parth-kp/jev-mail-classifier",
@@ -187032,6 +187335,37 @@
       "fetched_at": "2026-12-24T04:03:18.010770+00:00",
       "path": "entries/other/arpit081-phonecam.md",
       "summary": "公式READMEによると、Androidスマートフォンのカメラ映像をUSBまたはWi-FiでPCへ送り、ビデオアプリで通常のカメラとして選択できる。READMEは最大4K・最大120 fps（端末が対応する場合）、ロック中の動作、スマートフォンのマイク利用、スマートフォン側への録画、書類映像を補正するDesk mode"
+    },
+    {
+      "name": "SAM - Stickman Animation Maker",
+      "genre": "other",
+      "url": "https://github.com/MvRicciutelli/SAM-Stickman-Animation-Maker",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ソース公開と無料利用の記載はあるが、ソフト本体のライセンス名称や再配布条件は添付READMEでは不明。WindowsのSmartScreenに関する安全性の説明は著者の主張であり、署名や配布物の安全性は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "MvRicciutelli/SAM-Stickman-Animation-Maker",
+      "stars": 19,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 75700,
+      "language": "C++",
+      "created": "2020-06-19",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 35,
+      "commits_90d": 69,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133721153546097117"
+      ],
+      "fetched_at": "2026-12-25T01:32:47.243313+00:00",
+      "path": "entries/other/mvricciutelli-sam-stickman-animation-maker.md",
+      "summary": "棒人間を描画し、親子構造や逆運動学でリグを設定してフレームごとにポーズを編集できる。オニオンスキン、中間フレーム生成、図形ライブラリを備えるとREADMEに記載されている。PNG連番とMotion-JPEG AVIを出力でき、WindowsではMP4にも対応するとされる。Pivot Animatorの.stkとStic"
     },
     {
       "name": "Open City Streets",
@@ -196649,6 +196983,37 @@
       "summary": "作者の説明では、商品名から中国語の短編販促ストーリーの企画、人物の選択や感情の転換を含む脚本作成、特定の一場面の修正を依頼できる。11本の参考作品の対照分析と12類型の展開・演技例へのリンクがある。原動画は含まれない。"
     },
     {
+      "name": "Agente de vagas",
+      "genre": "prompt-design",
+      "url": "https://github.com/arthcc/agente-de-vagas",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者によればLinkedInは自動化を制限しており、1回15件の応募制限でもアカウント制限のリスクは残る。実際の応募成功率や面接獲得実績はREADMEから確認できない。",
+      "repo": "arthcc/agente-de-vagas",
+      "stars": 78,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 11,
+      "language": "unknown",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/yttySs/status/2135555464293486987"
+      ],
+      "fetched_at": "2026-12-25T01:31:23.696603+00:00",
+      "path": "entries/prompt-design/arthcc-agente-de-vagas.md",
+      "summary": "履歴書に合う求人の検索・応募と、終了時のレポート作成を支援する。情報不足の応募は保留し、テストや動画は利用者が対応すると作者は説明している。"
+    },
+    {
       "name": "阿狸剧本Skill",
       "genre": "prompt-design",
       "url": "https://github.com/terese1993-lang/script-ali",
@@ -203362,6 +203727,35 @@
       "fetched_at": "2026-11-23T01:35:54.365568+00:00",
       "path": "entries/tts-audio/jamesondh-chimera-vocal-synth.md",
       "summary": "READMEによると、ブラウザー上で声道を物理シミュレーションして音声を生成します。舌・唇・顎を操作して演奏するPlay、英語・トルコ語の文章またはIPAから発話を作るSpeak、英語・トルコ語・韓国語・ロシア語の歌詞を歌わせるSing、口の動きによるビートボックス、鳥・アザラシ・ワニ・ゾウの音声モデルを備えます。CL"
+    },
+    {
+      "name": "OpenAI.fm",
+      "genre": "tts-audio",
+      "url": "https://github.com/openai/openai-fm",
+      "repo": "openai/openai-fm",
+      "stars": 2944,
+      "forks": 7942,
+      "open_issues": 6,
+      "size_kb": 1128,
+      "language": "TypeScript",
+      "created": "2025-04-15",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 38,
+      "commits_90d": 38,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133679126569533502"
+      ],
+      "fetched_at": "2026-12-25T01:28:50.310791+00:00",
+      "path": "entries/tts-audio/openai-openai-fm.md",
+      "summary": "音声と話し方を選び、台本から音声を生成・再生・WAV形式で保存できる。Python、TypeScript、C#、Java、Go、Ruby、cURLのコード例も表示できる。"
     },
     {
       "repo": "jianfch/stable-ts",
@@ -215262,6 +215656,37 @@
       "summary": "公式READMEはObsSplatを実写映像向けの連続空間・時間動画超解像モデルと説明し、単一の20.21Mパラメータモデルで空間スケール×2・×4・×6・×8、および2つの入力フレーム間の任意時刻のフレームをレンダリングすると記載。幾何処理にはIEEE FP32を使い、その後に学習済み残差を加えるという説明もある。×"
     },
     {
+      "name": "Stickman Skill",
+      "genre": "video-gen",
+      "url": "https://github.com/krishnagoswami52/stickman-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは無料プラン対応と説明する一方、長い動画では利用制限に達する可能性を記載している。生成時間・音声品質は作者の報告であり、独立実測は未実施。",
+      "repo": "krishnagoswami52/stickman-skill",
+      "stars": 164,
+      "forks": 36,
+      "open_issues": 2,
+      "size_kb": 1680,
+      "language": "Python",
+      "created": "2026-11-10",
+      "updated": "2026-11-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133721153546097117"
+      ],
+      "fetched_at": "2026-12-25T01:32:35.214955+00:00",
+      "path": "entries/video-gen/krishnagoswami52-stickman-skill.md",
+      "summary": "Claudeに題材や台本を渡し、2D・3Dの棒人間動画をMP4にレンダリングするスキル。絵コンテのプレビュー、効果音、ナレーションの組み込みを作者が説明している。音声はKokoroで生成でき、既存のMP3にも動画を合わせられる。"
+    },
+    {
       "repo": "KadoBOT/ComfyUI-H3-Continuity-Studio",
       "name": "H3 Continuity Studio",
       "genre": "video-gen",
@@ -218176,6 +218601,37 @@
       "fetched_at": "2026-12-07T14:29:53.053138+00:00",
       "path": "entries/video-gen/remotion-dev-template-render-server.md",
       "summary": "Express.jsサーバーでレンダリングジョブを開始し、進捗を取得し、実行中のジョブをキャンセルできる。エンドポイントは POST /renders、GET /renders/:id、DELETE /renders/:id。"
+    },
+    {
+      "name": "Stickman AI Video Generator",
+      "genre": "video-gen",
+      "url": "https://github.com/white-shadow-hash/Stickmen",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスの具体的な名称・条件は確認できない。対応 OS と日本語入力の対応範囲は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "white-shadow-hash/Stickmen",
+      "stars": 16,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 838,
+      "language": "Python",
+      "created": "2026-10-26",
+      "updated": "2026-10-26",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/AKhomssi/status/2133721153546097117"
+      ],
+      "fetched_at": "2026-12-25T01:32:32.688772+00:00",
+      "path": "entries/video-gen/white-shadow-hash-stickmen.md",
+      "summary": "README によると、2D の10関節を三角関数で計算し、歩く・走る・手を振るなどの動作と表情を描画する。Pillow と OpenCV で 720p・24 FPS の MP4 を生成する。"
     },
     {
       "type": "repo",
