@@ -1,5 +1,5 @@
 {
-  "count": 8822,
+  "count": 8833,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -37109,6 +37109,37 @@
       "summary": "READMEでは、Grok BuildとGrok Botを連携し、計画・実装・レビュー・記憶を複数のエージェントとモデルに分担させるツールとして説明されている。SentryやCIの通知からドラフトPRを作るワークフロー、PRレビュー、リポジトリ内の記憶、操作ガードなどを掲げている。これらはREADME上の機能説明で、独"
     },
     {
+      "name": "Taper",
+      "genre": "agent-framework",
+      "url": "https://github.com/kaitoi-labs/taper",
+      "repo": "kaitoi-labs/taper",
+      "license": "GPL-3.0",
+      "stars": 54,
+      "language": "Rust",
+      "created": "2026-12-20",
+      "updated": "2026-12-25",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 80,
+      "commit_cadence": "daily",
+      "commits_90d": 80,
+      "size_kb": 9403,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "写真や記述からのモデル作成、寸法変更、書き出しの説明は作者による記載です。実用性や再現性は独立に確認していません。Windowsのファイルプレビュー機能はREADMEでexperimentalとされています。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/CY160909/status/2136227699244892178"
+      ],
+      "fetched_at": "2026-12-25T11:44:56.229063+00:00",
+      "path": "entries/agent-framework/kaitoi-labs-taper.md",
+      "summary": "READMEによると、説明文や参照写真から編集可能なパラメトリック3Dモデルを作り、寸法を調整してSTEP、GLB、STLへ書き出せます。ネイティブCLIはOBJにも対応すると記載されています。スクリプトで部品と寸法の関係を定義し、例ではノブの寸法変更に合わせて5個のノブとベゼルの寸法関係を保つ手順が示されています。"
+    },
+    {
       "name": "BOTROSTER",
       "genre": "agent-framework",
       "url": "https://github.com/mandarwagh9/botroster",
@@ -44481,6 +44512,24 @@
       "path": "articles/2026-12-21-author-blender-snugpress.md"
     },
     {
+      "name": "BlenderアドオンRigPicker：自作SVGピッカーとRigifyのIK/FK切り替え",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/rigpicker",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-12-25時点の価格を$5と記載していますが、確認したSuperhive商品ページには$10と表示されています。価格は変動または表示条件の違いがあり得るため、購入前に配布ページで要確認。記事の手順に基づく実機動作は未確認です。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/VFXDESK/status/2136351718896242701"
+      ],
+      "fetched_at": "2026-12-25T11:49:24.202874+00:00",
+      "path": "articles/2026-12-21-author-blender-rigpicker-svg-rigify-ik-fk.md"
+    },
+    {
       "name": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
       "genre": "article",
       "url": "https://huggingface.co/blog/qvac/botpsy",
@@ -50590,6 +50639,24 @@
       ],
       "fetched_at": "2026-12-21T18:19:36.938312+00:00",
       "path": "articles/2026-04-20-author-gsq-gumbel-softmax-llm.md"
+    },
+    {
+      "name": "GTA 6でLuciaが使う6つの格闘技の操作手順",
+      "genre": "article",
+      "url": "https://x.com/RoundtableSpace/status/2136224147994796207",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "各操作手順の実用性・再現性、および公式仕様との一致は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136224147994796207"
+      ],
+      "fetched_at": "2026-12-25T11:44:32.236059+00:00",
+      "path": "articles/2026-12-24-author-gta-6-lucia-6.md"
     },
     {
       "name": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
@@ -67006,6 +67073,24 @@
       ],
       "fetched_at": "2026-12-25T09:54:59.150554+00:00",
       "path": "articles/2026-12-24-author-ferret-one-2-salesforce.md"
+    },
+    {
+      "name": "freee会計とMeta AIエージェント「Muse」の連携",
+      "genre": "article",
+      "url": "https://prtimes.com/main/html/rd/p/000002205.000006428.html",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果や提供予定はfreeeの発表内容であり、独立した動作確認ではない。申告書作成機能は記事公開時点で2027年1月中旬以降の提供予定、有料プランが必要とされている。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rootport/status/2136051961057427725"
+      ],
+      "fetched_at": "2026-12-25T11:46:44.543611+00:00",
+      "path": "articles/2026-12-23-author-freee-meta-ai-muse.md"
     },
     {
       "name": "freee会計とMeta Museの連携による確定申告準備",
@@ -103118,6 +103203,30 @@
       "path": "articles/2026-12-21-author-scaling-batch-api-reliable-and-half-price-inference-at-scale.md"
     },
     {
+      "name": "SenseNova-Decision-4B",
+      "genre": "eval",
+      "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+      "model": "sensenova/SenseNova-Decision-4B",
+      "license": "apache-2.0",
+      "downloads": 368,
+      "likes": 59,
+      "created": "2026-12-21",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Decision Index 0.4.1のスコアは配布者の公開結果で、独立再現は未確認。配布者は本番利用前に用途に合った独立データで精度と確率校正を評価するよう案内している。4bit版のVRAM約3.24GBおよび文章41ms・画像125msの実行時間は、確認した公式モデルカードでは裏付けられなかった。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2136225296693252524"
+      ],
+      "fetched_at": "2026-12-25T11:44:06.091885+00:00",
+      "path": "models/eval/sensenova-sensenova-decision-4b.md",
+      "summary": "SenseNovaのモデルカードによると、テキスト・画像・動画を入力として、最大255候補の選択肢判定、文の真偽確率、1〜10段階の評価、画像内の物体位置（bounding box）、動画内イベントの開始・終了時刻をJSONで出力する。用途例として意図分類、ツールへの振り分け、根拠選択、内容検証が挙げられている。自由形"
+    },
+    {
       "name": "Stanford CS329Z 講義13「Evaluation Fundamentals & Benchmark Design」スライド",
       "genre": "eval",
       "url": "https://web.stanford.edu/class/cs329z/slides/lecture13.pdf",
@@ -133141,6 +133250,37 @@
       "summary": "READMEによると、Antigravityから本機CodexやDeepSeek、OpenAI互換モデルを利用し、質問・コーディングタスクのモデル選択、タスク状態の追跡、モデル利用状況の表示を行うMCPサーバー。Model HubとTask Statusの画面も提供すると説明されている。"
     },
     {
+      "name": "Oh My Android",
+      "genre": "mcp-server",
+      "url": "https://github.com/ateymoori/oh-my-android",
+      "repo": "ateymoori/oh-my-android",
+      "license": "MIT",
+      "stars": 173,
+      "language": "Swift",
+      "created": "2026-09-24",
+      "updated": "2026-12-24",
+      "forks": 17,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 25,
+      "size_kb": 10267,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123672702107971716"
+      ],
+      "fetched_at": "2026-12-25T11:44:29.896530+00:00",
+      "path": "entries/mcp-server/ateymoori-oh-my-android.md",
+      "summary": "READMEによると、Androidエミュレーターと実機をGUIで操作し、ダークモード、文字・表示サイズ、言語・ロケール、TalkBack、ネットワーク状態などを切り替えられる。レイアウトをdpで計測し、Figmaの画像と重ねて比較する機能や、デバッグビルドのSharedPreferences・SQLite閲覧も記載さ"
+    },
+    {
       "name": "TDMCP",
       "genre": "mcp-server",
       "url": "https://github.com/TouchDesigner/TDMCP",
@@ -134125,6 +134265,37 @@
       "fetched_at": "2026-12-22T05:45:49.219078+00:00",
       "path": "entries/mcp-server/worldbank-data360-mcp.md",
       "summary": "READMEによると、World Bank Data360 Platformへのアクセスを提供するMCPサーバーです。指標検索、国別カバレッジ確認、メタデータ取得、国・期間・性別・年齢などの条件を使った時系列データ取得、指標ごとの利用可能なフィルター値の確認に対応すると説明されています。これらはREADMEの機能説明で"
+    },
+    {
+      "name": "OrbitScan Studio",
+      "genre": "mcp-server",
+      "url": "https://github.com/hone1er/orbitscan-studio",
+      "repo": "hone1er/orbitscan-studio",
+      "license": "AGPL-3.0",
+      "stars": 48,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-25",
+      "forks": 5,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 51260,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "自動化モーター付きリグと電子機器はREADMEで物理組立・実機テスト未了と明記。精度±0.1–0.3 mmは合成ベンチマーク上の目標値で、実環境での精度を示すものではない。添付READMEが途中で切れているため、依存関係・OS別の実行条件・最短手順の続きは確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2136316068058861588"
+      ],
+      "fetched_at": "2026-12-25T11:35:14.124877+00:00",
+      "path": "entries/mcp-server/hone1er-orbitscan-studio.md",
+      "summary": "公式READMEは、単一iPhoneを使うハンドヘルド（マットなし）またはArUco校正マットによるフォトグラメトリ、手動・モーター式ターンテーブルの印刷キット、CAD非依存のMesh-to-CAD機能を掲げる。bin/orbitscan-mcpには、メッシュ検査、断面取得、プリミティブ特徴検出、CADとスキャンの比較"
     },
     {
       "name": "Aseprite MCP",
@@ -165870,6 +166041,37 @@
       "summary": "単眼・ステレオ・RGB-DカメラによるVisual SLAM、Visual-Inertial SLAM、Multi-Map SLAMを提供する。ピンホールおよび魚眼レンズモデルに対応するとREADMEは説明する。"
     },
     {
+      "name": "OctoPrint",
+      "genre": "other",
+      "url": "https://github.com/OctoPrint/OctoPrint",
+      "repo": "OctoPrint/OctoPrint",
+      "license": "AGPL-3.0",
+      "stars": 9273,
+      "language": "Python",
+      "created": "2012-12-31",
+      "updated": "2026-12-16",
+      "forks": 1739,
+      "open_issues": 257,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 62751,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある2.0.3のセキュリティ修正内容と影響バージョンは、添付READMEでは確認できていない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2136277133651747247"
+      ],
+      "fetched_at": "2026-12-25T11:40:50.023105+00:00",
+      "path": "entries/other/octoprint-octoprint.md",
+      "summary": "一般向け3Dプリンターを操作するためのWebインターフェースを提供する。"
+    },
+    {
       "name": "JUCE",
       "genre": "other",
       "url": "https://github.com/juce-framework/JUCE",
@@ -189166,6 +189368,37 @@
       "summary": "READMEは、ステージ、描画ツール、レイヤー、キーフレーム、クラシック／シェイプトゥイーン、オニオンスキンを備える2Dベクターアニメーション編集ソフトと説明しています。Adobe Animate形式（.fla、.xfl、XFLフォルダー）を開き、SVGを読み込めます。PNG、GIF、SVGフレーム、スプライトシート、"
     },
     {
+      "name": "Gridfinity Layout Tool",
+      "genre": "other",
+      "url": "https://github.com/andymai/gridfinity-layout-tool",
+      "repo": "andymai/gridfinity-layout-tool",
+      "stars": 702,
+      "forks": 64,
+      "open_issues": 3,
+      "size_kb": 344976,
+      "language": "TypeScript",
+      "created": "2026-01-08",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2136293364773609661"
+      ],
+      "fetched_at": "2026-12-25T11:35:52.368970+00:00",
+      "path": "entries/other/andymai-gridfinity-layout-tool.md",
+      "summary": "引き出し内にビンをドラッグ＆ドロップで複数段配置し、色分けされたレイアウトを3Dプレビューできる。パラメトリックなビンをSTLで、ベースプレートをSTL・STEP・3MFで書き出せる。印刷リストにはフィラメント量・時間・費用の見積もりが含まれる。スライス機能はなく、書き出したデータを別のスライサーで処理する。"
+    },
+    {
       "name": "PyBreaker",
       "genre": "other",
       "url": "https://github.com/danielfm/pybreaker",
@@ -190658,6 +190891,37 @@
       "fetched_at": "2026-11-29T13:16:41.483128+00:00",
       "path": "entries/other/mitcad-mitcad.md",
       "summary": "Windows、Linux、macOS向けのパラメトリックなデスクトップCAD。寸法や拘束を使ったスケッチ、履歴に沿ったフィーチャー編集、パラメーター式に対応するとREADMEは説明している。FreeCAD、.f3d、SolidCraft、.iptなどの履歴付き読み込みや、STEP、IGES、BRep、STL、OBJ、"
+    },
+    {
+      "name": "prind",
+      "genre": "other",
+      "url": "https://github.com/mkuf/prind",
+      "repo": "mkuf/prind",
+      "license": "GPL-3.0",
+      "stars": 524,
+      "language": "Python",
+      "created": "2021-10-16",
+      "updated": "2026-12-25",
+      "forks": 106,
+      "open_issues": 1,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 734,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にはSpoolmanとObicoも記載されていますが、添付READMEの確認範囲では対応アプリ一覧に存在する一方、投稿文にある構成の詳細までは確認できません。実機での動作は未検証です。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2136210752218538357"
+      ],
+      "fetched_at": "2026-12-25T11:48:21.256930+00:00",
+      "path": "entries/other/mkuf-prind.md",
+      "summary": "3Dプリンター用ソフトウェアをDockerコンテナで実行し、単一のコマンドでKlipperと関連アプリを起動できます。READMEの対応アプリ一覧にはMoonraker、Fluidd、Mainsail、OctoPrint、Spoolman、Obicoなどが掲載されています。"
     },
     {
       "repo": "0xCodez/DuoDesk",
@@ -199428,6 +199692,37 @@
       "fetched_at": "2026-12-25T02:45:22.460792+00:00",
       "path": "entries/other/barrybarrywu-workstation-fit.md",
       "summary": "身長から椅子の座面、座位・立位の机上面、画面上端の推奨開始範囲を算出する。座位・立位を切り替え、Three.jsの3D工位で各設定位置を確認できる。足裏、膝、肘、視線を確認して実際の機器を調整する。閲覧距離は50～75 cmを参考範囲とする。READMEによれば計算はブラウザー内で完結し、身長や校正進捗は端末内に保存さ"
+    },
+    {
+      "name": "PrintView3D",
+      "genre": "other",
+      "url": "https://github.com/sevagjb/PrintView3D",
+      "repo": "sevagjb/PrintView3D",
+      "license": "MIT",
+      "stars": 59,
+      "language": "Python",
+      "created": "2026-10-19",
+      "updated": "2026-12-24",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 47,
+      "commit_cadence": "daily",
+      "commits_90d": 47,
+      "size_kb": 80998,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは途中で切れており、依存関係や一部の実行条件は確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2136260066902950313"
+      ],
+      "fetched_at": "2026-12-25T11:44:51.057570+00:00",
+      "path": "entries/other/sevagjb-printview3d.md",
+      "summary": "READMEによると、STL、3MF、G-code（PrusaのBG-codeを含む）、FreeCAD、STEP、OBJ、PLY、OFF、glTF/GLBを表示し、モデル寸法や形式ごとの情報を確認できる。G-codeではツールパスを種類別に色分けし、レイヤー表示、印刷時間、フィラメント使用量を表示する。ワンクリックで対"
     },
     {
       "name": "opensdmx",
