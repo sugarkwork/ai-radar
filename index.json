@@ -1,5 +1,5 @@
 {
-  "count": 8963,
+  "count": 8978,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9051,6 +9051,37 @@
       "fetched_at": "2026-12-24T21:32:00.394537+00:00",
       "path": "entries/3d-motion/nyxera0x-blueprint.md",
       "summary": "Claude Code skillとして、手描きスケッチ、販売資料の間取り図、または参考画像から、部屋・壁・開口部などを寸法化してBlenderスクリプトを作成するとREADMEは説明している。各部材を個別オブジェクトとして作り、参照画像とレンダーを見比べて修正する手順、入力上で部材が組み上がる映像や室内ウォークスルー"
+    },
+    {
+      "name": "MoCapAnything V2",
+      "genre": "3d-motion",
+      "url": "https://github.com/phongdaot/MocapAnything",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、本リリースは論文実験を生成した元研究コードではなくクリーンな再実装で、論文の結果との違いはRUN.mdに記載されている。ライセンスはリポジトリAPIでunknown。READMEだけでは利用条件を確定できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "phongdaot/MocapAnything",
+      "stars": 560,
+      "forks": 66,
+      "open_issues": 2,
+      "size_kb": 6195,
+      "language": "Python",
+      "created": "2026-04-11",
+      "updated": "2026-09-04",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2136265683055124534"
+      ],
+      "fetched_at": "2026-12-25T17:29:49.976857+00:00",
+      "path": "entries/3d-motion/phongdaot-mocapanything.md",
+      "summary": "READMEでは、単眼動画と参照スケルトンから関節回転を直接予測し、BVH向けの回転を出力するV2モデルとして説明されている。人、動物、物体、独自リグを対象にし、テンプレート固有の人体モデルに依存しないとしている。video2pose2rotが主モデルで、内部のvideo2poseとpose2rotは個別にも実行できる"
     },
     {
       "name": "MVDream-threestudio",
@@ -23454,6 +23485,35 @@
       "summary": "公式READMEはAIRIを、AIキャラクターを現実世界に連れてくるためのプロジェクトと説明し、ブラウザーで試せるリンクとWindows・macOS・Linux向けリリース、モバイル向けリンクを案内しています。投稿者はブラウザー、デスクトップ、スマートフォンで使えるデジタルコンパニオンと説明していますが、投稿に挙げられ"
     },
     {
+      "name": "Huginn",
+      "genre": "agent-framework",
+      "url": "https://github.com/huginn/huginn",
+      "repo": "huginn/huginn",
+      "license": "MIT",
+      "stars": 50905,
+      "language": "Ruby",
+      "created": "2013-03-10",
+      "updated": "2026-12-25",
+      "forks": 4403,
+      "open_issues": 699,
+      "commits_30d": 53,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 12711,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2123691501301489809"
+      ],
+      "fetched_at": "2026-12-25T17:33:44.177028+00:00",
+      "path": "entries/agent-framework/huginn-huginn.md",
+      "summary": "WebサイトやRSS、IMAPメールボックス、webhook、MQTTなどを監視し、イベントをエージェント間で受け渡して処理する。通知、投稿、ファイルの取得・変換・保存、テキストの要約・分類・翻訳、画像や音声の生成などを、README記載の連携先やOpenAI互換APIを使って構成できる。個々の機能の条件や利用先は、各"
+    },
+    {
       "repo": "sickn33/agentic-awesome-skills",
       "name": "agentic-awesome-skills（AAS）",
       "genre": "agent-framework",
@@ -32430,6 +32490,37 @@
       "summary": "DSHのブラウザ操作を補助するdsh-browser。10選ではPlaywrightより高速と紹介。"
     },
     {
+      "name": "Open Workspace",
+      "genre": "agent-framework",
+      "url": "https://github.com/dream-num/openworkspace",
+      "repo": "dream-num/openworkspace",
+      "license": "Apache-2.0",
+      "stars": 1095,
+      "language": "TypeScript",
+      "created": "2026-11-20",
+      "updated": "2026-12-25",
+      "forks": 127,
+      "open_issues": 82,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 146656,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136281367595847783"
+      ],
+      "fetched_at": "2026-12-25T17:31:35.046098+00:00",
+      "path": "entries/agent-framework/dream-num-openworkspace.md",
+      "summary": "READMEでは、Officeアプリ、ファイル、コミュニケーション、会議、オートメーションを一か所にまとめ、人とAIエージェントが共有コンテキストと権限のもとで作業できるワークスペースと説明されています。プロジェクトではファイル、会話、タスク、カレンダー、承認を関連付け、Flowsではイベント、条件分岐、承認待ち、We"
+    },
+    {
       "name": "x-reader",
       "genre": "agent-framework",
       "url": "https://github.com/runesleo/x-reader",
@@ -32924,6 +33015,37 @@
       "fetched_at": "2026-12-18T01:20:42.773692+00:00",
       "path": "entries/agent-framework/zeekk0-openamika.md",
       "summary": "READMEはOpenAmikaを、Live2Dキャラクターとの音声・テキスト会話と長期記憶を備えるデスクトップAIコンパニオンとして説明しています。OpenRouterまたはローカルOllamaモデルを使う構成が記載されています。READMEの説明によると、OpenRouter利用時は会話の文字起こし、必要な記憶、カ"
+    },
+    {
+      "name": "Pirate Context Protocol (PCP)",
+      "genre": "agent-framework",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、リンクを知る人はその権限を利用できます。また書き込みにもGETを使うため、プリフェッチで最初の書き込みが発生する可能性があります。リンク共有時は権限を確認してください。",
+      "repo": "thom-heinrich/piratecontextprotocol",
+      "stars": 850,
+      "forks": 27,
+      "open_issues": 4,
+      "size_kb": 6155,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 27,
+      "commits_90d": 27,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136312235408396658"
+      ],
+      "fetched_at": "2026-12-25T17:23:14.539823+00:00",
+      "path": "entries/agent-framework/thom-heinrich-piratecontextprotocol.md",
+      "summary": "ブラウザーまたはWebツールから開けるHTTPSリンクを通じて、AIエージェントにアプリケーションのデータや操作を提供します。所有者がリンクごとに許可する読み取り・変更を決められます。READMEにはMCPサーバー接続、読み取り専用JSONエンドポイント接続、端末上のファイル共有、ダッシュボードでのリンクとアクセス管理"
     },
     {
       "name": "Nakama",
@@ -43994,6 +44116,24 @@
       "path": "articles/2026-12-20-author-anthropic-rattle.md"
     },
     {
+      "name": "Anthropicの「Project Panama」と韓国・日本・台湾の書籍調達",
+      "genre": "article",
+      "url": "https://www.koreajoongangdaily.com/lifestyle/korean-japanese-taiwanese-books-targeted-in-anthropics-project-panama-hunt-for-ai-training-material/12925754",
+      "published": "2026-10-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "輸出重量・契約状況などは記事が裁判資料や貿易データをもとに報じた内容であり、ここでは基礎資料そのものとの照合や独立検証はしていない。記事自身も一部取引の性質を確認できなかったとしている。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2136293240458686607"
+      ],
+      "fetched_at": "2026-12-25T17:31:10.057956+00:00",
+      "path": "articles/2026-10-19-author-anthropic-project-panama.md"
+    },
+    {
       "name": "Antigravityの場面別スラッシュコマンドまとめ",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2119007018048704541",
@@ -47983,6 +48123,24 @@
       ],
       "fetched_at": "2026-12-13T21:20:17.534848+00:00",
       "path": "articles/2026-11-13-author-comfyui-easy-use.md"
+    },
+    {
+      "name": "ComfyUI-Mie-Tela 0.19.4〜0.20.1の更新内容とV2ワークフロー例",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/17/genai-lab-217-comfyui-mie-tela-0-19-4-to-0-20-1-dec-16-tela-0-5-22-default-runtime-guidance-settings-v2-cfg-negative-slg-gpu-limit-text-refiner-host-taeh3-native-preview-0-20-1-ten-workflows-ideogram/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は当方未実測と明記している。記載された各ワークフローや手順の実用性・再現性は未確認。記事の対象版は0.19.4〜0.20.1で、参照した公式READMEは後続版の現行内容を含むため、後続版の説明を対象版の独立した動作証明とは扱わない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2133318835554128057"
+      ],
+      "fetched_at": "2026-12-25T17:33:35.742075+00:00",
+      "path": "articles/2026-12-18-author-comfyui-mie-tela-0.19.4-0.20.1-v2.md"
     },
     {
       "name": "ComfyUI×MiniMax H3の時間方向アップスケーラーで動画の残像を修復する手順",
@@ -66364,6 +66522,24 @@
       "path": "articles/2026-11-16-author-vae-rhythm-temporal-decoding-traces-for-ai-generated-video-detection.md"
     },
     {
+      "name": "VALIGN: 多言語LLMの価値応答を予測するコーパス・行動フレームワーク",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.03227",
+      "published": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文記載の実験結果であり、ここでは独立に再現・実測していない。著者ら自身も、対応コーパス間の一致が高く、マッチしたコーパスの優位差がほぼ見られないため、この比較では学習元の特定性を検証できないと報告している。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2135994339939487856"
+      ],
+      "fetched_at": "2026-12-25T17:31:59.626479+00:00",
+      "path": "articles/2026-12-02-author-valign-llm.md"
+    },
+    {
       "name": "VFX DESK: ReelNode Recast — 演者差し替え・合成とカメラのBlender再構成",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/reelnode-recast",
@@ -69659,6 +69835,24 @@
       ],
       "fetched_at": "2026-11-27T14:24:27.506188+00:00",
       "path": "articles/2026-10-23-author-90-ai-qa-daaq.md"
+    },
+    {
+      "name": "テンセント、旗艦モデル「Hy4」の重みを公開——770BのMoE、100万トークンに対応",
+      "genre": "article",
+      "url": "https://luna-lab.jp/ai-robo/tencent-hy4-open-weights/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の技術情報はTencent Hy Teamのモデルカードと照合した。記事にある利用手順やモデルの効果について、独立した実機検証は確認していない。ベンチマーク等の効果はTencent側の説明・評価として扱う。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/LUNAlab_jp/status/2123708442326212883"
+      ],
+      "fetched_at": "2026-12-25T17:32:20.810713+00:00",
+      "path": "articles/2026-11-20-author-hy4-770b-moe-100.md"
     },
     {
       "name": "デジタルゲームの体験への生成AI実装の動向とELSI（倫理的・法的・社会的課題）の論点整理",
@@ -89907,6 +90101,37 @@
       "summary": "EleventyとNunjucksで構成されたサイトのページをJSONのブロック設定から生成する。READMEではCopilotによるホームページ、仕様一覧、デモ一覧の更新と画像の代替テキスト作成を説明している。"
     },
     {
+      "name": "teach-me-everything",
+      "genre": "coding-agent",
+      "url": "https://github.com/atharva557/teach-me-everything",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではClaudeで作成・テストしたとされる一方、Codex、Antigravityなど他ツール向けの手順は未テストと明記されています。",
+      "repo": "atharva557/teach-me-everything",
+      "stars": 215,
+      "forks": 30,
+      "open_issues": 0,
+      "size_kb": 4504,
+      "language": "HTML",
+      "created": "2026-12-15",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 10,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136372884654215214"
+      ],
+      "fetched_at": "2026-12-25T17:20:16.060458+00:00",
+      "path": "entries/coding-agent/atharva557-teach-me-everything.md",
+      "summary": "任意のトピックや学習資料から、説明レベル切替、解答付き例題、インタラクティブ要素、小テスト、フラッシュカード、要約などを含むHTML形式の学習用書籍を作るスキル。READMEによると、完成した書籍は単一ファイルで、オフライン利用にも対応する設計です。"
+    },
+    {
       "name": "muse-guardian",
       "genre": "coding-agent",
       "url": "https://github.com/bytehola/muse-guardian",
@@ -104074,6 +104299,24 @@
       ],
       "fetched_at": "2026-12-24T18:30:29.387319+00:00",
       "path": "articles/2026-12-23-author-benchmarking-tool-grounded-intent-classification-of-multimodal-agents-with-every.md"
+    },
+    {
+      "name": "Capabilities of Gemini 4 in Medicine",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.38225",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文著者による報告で、独立した再現や実用上の効果は未確認。本文は評価を臨床導入前の段階と位置付け、前向きの臨床医参加試験は今後の課題としている。事例研究も探索的評価であり、臨床現場での安全性や有効性を確立した結果ではない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2136381393618006079"
+      ],
+      "fetched_at": "2026-12-25T17:20:07.067847+00:00",
+      "path": "articles/2026-12-23-author-capabilities-of-gemini-4-in-medicine.md"
     },
     {
       "name": "Chonk Nano vs Glimmer 1.5 vs Qwen4 35b",
@@ -138946,6 +139189,37 @@
       "summary": "ローカルLLMのダウンロードと実行、OpenAI・Anthropicなどのクラウドモデル接続、タスク別アシスタントの作成、localhost:1337でのOpenAI互換API提供、MCP連携に対応するとREADMEに記載されています。ローカル実行は利用者が選択できます。"
     },
     {
+      "name": "bitnet.cpp",
+      "genre": "model-serving",
+      "url": "https://github.com/microsoft/BitNet",
+      "repo": "microsoft/BitNet",
+      "license": "MIT",
+      "stars": 42968,
+      "language": "C++",
+      "created": "2024-08-05",
+      "updated": "2026-07-27",
+      "forks": 4079,
+      "open_issues": 384,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 8729,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能・省電力値は同リポジトリの報告であり、独立実測ではない。提示されたREADME抜粋ではOS・依存関係・実行条件の該当記述を確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123703668738318369"
+      ],
+      "fetched_at": "2026-12-25T17:22:11.010888+00:00",
+      "path": "entries/model-serving/microsoft-bitnet.md",
+      "summary": "1.58-bitモデル向けの推論フレームワークで、CPUとGPU向け最適化カーネルを提供するとREADMEは説明している。公式対応モデルとしてBitNet-b1.58-2B-4Tと2種の埋め込みモデルを掲載し、モデルごとのCPUアーキテクチャおよびI2_S/TL1/TL2カーネル対応表を示す。READMEはCPUでの速"
+    },
+    {
       "name": "SGLang",
       "genre": "model-serving",
       "url": "https://github.com/sgl-project/sglang",
@@ -149297,6 +149571,30 @@
       "summary": "配布者によると、テキスト・画像・動画を入力できるネイティブマルチモーダルMoEモデルで、総パラメータ数560B、トークンあたりの有効パラメータ数25B、コンテキスト長は最大1Mトークン。配布者はコーディング、科学ワークフロー、文書処理のベンチマーク結果も報告しているが、独立実測としては確認していない。"
     },
     {
+      "name": "Ling-3.3-flash",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク結果の独立再現は未確認。公式カードではSGLangの8×H200/B200構成と4×GB300構成、vLLMの手順を案内しているが、利用環境での実用性は環境依存。",
+      "model": "inclusionAI/Ling-3.3-flash",
+      "downloads": 0,
+      "likes": 129,
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "license": "mit",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/petercat721/status/2136464156337291671"
+      ],
+      "fetched_at": "2026-12-25T17:30:25Z",
+      "path": "models/model-serving/inclusionai-ling-3.3-flash.md",
+      "summary": "公式モデルカードによると、テキスト・画像・動画入力に対応し、コンテキスト長は100万トークン。SGLangまたはvLLMでのローカル推論手順が掲載されている。"
+    },
+    {
       "name": "Llama App",
       "genre": "model-serving",
       "url": "https://llama.app/",
@@ -155395,6 +155693,37 @@
       "fetched_at": "2026-12-14T10:46:58.255546+00:00",
       "path": "entries/other/werwolv-imhex.md",
       "summary": "作者のREADMEによると、バイト編集・パッチ管理・検索・各種数値や文字列としての表示に対応する16進ビュー、ファイル内容を解析・可視化するC++風パターン言語、データ検査、ノード式の前処理機能がある。ローカルファイル、raw disk、GDB Server、UDP、プロセスメモリ、SSH/SFTP上のファイルなどをデ"
+    },
+    {
+      "name": "Ghost",
+      "genre": "other",
+      "url": "https://github.com/TryGhost/Ghost",
+      "repo": "TryGhost/Ghost",
+      "license": "MIT",
+      "stars": 56100,
+      "language": "TypeScript",
+      "created": "2013-05-04",
+      "updated": "2026-12-25",
+      "forks": 12097,
+      "open_issues": 389,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 677967,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるAIエージェント群、分析、動画編集、記憶、承認フローは複数リポジトリを組み合わせた構成の説明であり、Ghost単体の機能としては確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2123691501301489809"
+      ],
+      "fetched_at": "2026-12-25T17:33:10.236626+00:00",
+      "path": "entries/other/tryghost-ghost.md",
+      "summary": "GhostはオープンソースのヘッドレスNode.js CMSとして紹介されている。READMEはGhost(Pro)を管理型サービスとして案内し、自前インスタンスのインストール方法も示す。"
     },
     {
       "name": "whisper.cpp",
@@ -176298,6 +176627,37 @@
       "fetched_at": "2026-12-23T10:44:21.968036+00:00",
       "path": "entries/other/hwdsl2-wireguard-install.md",
       "summary": "READMEによると、WireGuardサーバーの自動構築、Windows・macOS・iOS・Android向け設定の生成、QRコード表示、ユーザー管理に対応する。sysctl設定の最適化とIPv4・IPv6の併用も説明されている。"
+    },
+    {
+      "name": "Mixpost Lite",
+      "genre": "other",
+      "url": "https://github.com/inovector/mixpost",
+      "repo": "inovector/mixpost",
+      "license": "AGPL-3.0",
+      "stars": 4077,
+      "language": "Vue",
+      "created": "2022-07-22",
+      "updated": "2026-12-18",
+      "forks": 628,
+      "open_issues": 32,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 54,
+      "size_kb": 24253,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文は18件のリポジトリを使うAI運用構成として紹介しているが、このREADMEではAI AssistantはProの機能とされている。Mixpost Lite自体が投稿文にあるAIエージェント機能を提供するとは確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2123691501301489809"
+      ],
+      "fetched_at": "2026-12-25T17:33:57.056093+00:00",
+      "path": "entries/other/inovector-mixpost.md",
+      "summary": "公式READMEによると、Facebook Pages、X、Mastodon、Bluesky、Pixelfed向けに投稿を作成・予約公開できる。カレンダー、メディアライブラリ、タグ、接続アカウントの基本分析も備える。"
     },
     {
       "name": "WebGAL",
@@ -210522,6 +210882,31 @@
       "fetched_at": "2026-12-20T03:29:09Z",
       "path": "models/other/angelslim-hy4-preview-gguf.md",
       "summary": "配布者は、Tencent Hy4-previewをGGUF形式に量子化したQ4_K_M、UD-IQ1_M、STQ1_0の3種を掲載している。用途としてローカル推論を案内し、Q4_K_Mを標準的な選択肢として説明している。"
+    },
+    {
+      "name": "Hy4.1-flash-abliterated-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/orcarouter/Hy4.1-flash-abliterated-GGUF",
+      "model": "orcarouter/Hy4.1-flash-abliterated-GGUF",
+      "license": "other",
+      "downloads": 1045,
+      "likes": 10,
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "配布元が安全性調整を大幅に弱めたモデルであり、元モデルが拒否する有害・違法な依頼にも応じる場合があると明記している。 配布元は、このモデルの安全性調整が大幅に弱められ、有害な依頼にも応じる場合があると説明している。用途は正当な研究に限定するとしている。Mix-128G/Mix-256GのGGUFファイル自体は拒否率・ベンチマークを再評価していない。Hugging Face上のファイルと内容の閲覧には、アカウント情報共有条件への同意が必要。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/OrcaCyberHQ/status/2136031695430435142"
+      ],
+      "fetched_at": "2026-12-25T17:31:48Z",
+      "path": "models/other/orcarouter-hy4.1-flash-abliterated-gguf.md",
+      "summary": "Hy4.1-flashをabliterationしたGGUFモデルをローカルで実行できる。配布者はMix-128GとMix-256Gの2構成を掲載し、llama.cppのOpenAI互換サーバー経由でチャット補完APIを使う例を示している。配布者の説明では、安全性調整が大幅に弱められている。"
     },
     {
       "name": "InfiX-V1-base",
