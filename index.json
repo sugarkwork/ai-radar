@@ -1,5 +1,5 @@
 {
-  "count": 8712,
+  "count": 8729,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1825,6 +1825,37 @@
       "last_release_at": "2025-07-04",
       "path": "entries/3d-motion/nerfstudio-project-gsplat.md",
       "summary": "Pythonバインディング付きのCUDA高速Gaussian Splattingラスタライズライブラリ。READMEは、3DGS/3DGUTのラスタライズ、疎なラスタライズ、複数GPU対応、各種カメラ・センサー、学習および事前学習済みGaussianシーンの推論レンダリング機能を挙げている。推論レンダリングはexper"
+    },
+    {
+      "name": "Galacean Engine",
+      "genre": "3d-motion",
+      "url": "https://github.com/galacean/engine",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のglTF対応は添付READMEでは確認できないため、本文の機能説明から省いた。",
+      "repo": "galacean/engine",
+      "stars": 5936,
+      "forks": 414,
+      "open_issues": 288,
+      "size_kb": 545204,
+      "language": "TypeScript",
+      "created": "2020-12-08",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123634946321346769"
+      ],
+      "fetched_at": "2026-12-25T08:40:32.340655+00:00",
+      "path": "entries/3d-motion/galacean-engine.md",
+      "summary": "2D/3D描画、アニメーション、物理、GUI、入力処理を扱える。ビジュアルエディターまたはTypeScriptコードで制作でき、HTML5とWeChatミニゲームを対象としている。"
     },
     {
       "repo": "diffusionstudio/lottie",
@@ -11195,6 +11226,35 @@
       "summary": "ComfyUIの「Mesh2Motion Explore」カスタムノード内で、リグ、アニメーション、カメラプリセットを選んで3Dシーンを編集できます。カメラ移動を調整し、現在の再生位置のIMAGEと、カメラ移動全体をレンダリングしたVIDEOを出力します。READMEではカメラプリセット116種、8カテゴリと説明されて"
     },
     {
+      "name": "NVIDIA 3D Object Reconstruction Framework",
+      "genre": "3d-motion",
+      "url": "https://github.com/NVIDIA/3DObjectReconstruction",
+      "repo": "NVIDIA/3DObjectReconstruction",
+      "stars": 259,
+      "forks": 25,
+      "open_issues": 0,
+      "size_kb": 12468,
+      "language": "Python",
+      "created": "2025-07-18",
+      "updated": "2026-07-06",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133351468560441489"
+      ],
+      "fetched_at": "2026-12-25T08:47:24.476054+00:00",
+      "path": "entries/3d-motion/nvidia-3dobjectreconstruction.md",
+      "summary": "READMEによると、FoundationStereoでステレオ深度を推定し、SAM2で対象物を分割する。姿勢推定と特徴点対応を利用して複数視点を整合させ、Neural SDFで表面を再構成する。テクスチャ付きOBJの出力を説明しており、2026年6月の更新ではUSD/USDZ出力も追加された。OBJはBlenderへ"
+    },
+    {
       "name": "Handcraft",
       "genre": "3d-motion",
       "url": "https://github.com/kevintngo/handcraft",
@@ -14435,6 +14495,37 @@
       "fetched_at": "2026-12-21T11:44:17.556447+00:00",
       "path": "entries/3d-motion/burgstall-labs-comfyui-merita.md",
       "summary": "4方向のキャラクターシートからテクスチャ付きのリグ済み3Dモデルを生成する。動作動画を使って骨格にアニメーションを転写し、GLBに出力する。作者によると約70万三角面、221関節、4096pxテクスチャに対応する。表情アニメーションと衣服の物理演算には未対応。足の接地補正や腕と胴体の干渉軽減を行うが、脇付近の重なりや布"
+    },
+    {
+      "name": "Lamina",
+      "genre": "3d-motion",
+      "url": "https://github.com/marcelfarres/lamina",
+      "repo": "marcelfarres/lamina",
+      "stars": 53,
+      "forks": 13,
+      "open_issues": 2,
+      "size_kb": 313942,
+      "language": "Python",
+      "created": "2026-09-10",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2133355739674730975"
+      ],
+      "fetched_at": "2026-12-25T08:40:34.031216+00:00",
+      "path": "entries/3d-motion/marcelfarres-lamina.md",
+      "summary": "READMEによると、3Dモデルを積層、差し込み式、放射状、曲線リブ、折り曲げ、壁面レリーフ、帯状格子などの部品に変換する。薄すぎる部品、スロットで分断された部品、支持のない部品、材料寸法を超える部品をチェックする。SVG、DXF、PDF、EPSの加工用ファイルや、3Dプリンター向けの3MFプレートを出力する。3MFか"
     },
     {
       "name": "OpenEmber",
@@ -29865,6 +29956,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/agent-framework/diygod-pinky.md",
       "summary": "MCP対応エージェントからiPhoneやAndroid端末を操作でき、画面を見ながら危険な操作を承認したり、操作を引き継いだりできる。Pinkyアプリ単独で、利用者が選んだAIモデルを使ってタスクを実行する機能もREADMEに記載されている。銀行・ウォレット・パスワード管理アプリは既定でエージェントから見えず、パスワー"
+    },
+    {
+      "name": "SEO Skills for Claude Code, Cursor, Codex & AI Agents",
+      "genre": "agent-framework",
+      "url": "https://github.com/Illyism/seo-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが説明するPR生成や検索順位・AI検索での引用への効果は独立検証していない。外部SEOサービスを使う場合の料金・利用条件は添付READMEから確定できない。",
+      "repo": "Illyism/seo-skills",
+      "stars": 2695,
+      "forks": 282,
+      "open_issues": 3,
+      "size_kb": 1937,
+      "language": "unknown",
+      "created": "2026-06-10",
+      "updated": "2026-12-15",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 13,
+      "commits_90d": 34,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136213577170096581"
+      ],
+      "fetched_at": "2026-12-25T08:37:26.439428+00:00",
+      "path": "entries/agent-framework/illyism-seo-skills.md",
+      "summary": "32種類のSKILL.mdを使い、技術SEO監査、Search Console分析、キーワード調査、内部リンク改善、競合比較ページ作成、コンテンツ更新などの作業をエージェントに指示できる。READMEでは修正差分やPRを成果物として説明している。"
     },
     {
       "name": "Muse4AI",
@@ -97109,6 +97231,76 @@
       "summary": "Qwen3.8-27BをNariQ方式で3、2.5、2 bits per weightに量子化したGGUFモデルを配布。作者の評価では3-bitと2.5-bitが複数の長時間エージェント課題等でBF16相当のスコアを示し、2-bitは低下。"
     },
     {
+      "name": "Qwen3.8-27B-hermes-adapted",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-hermes-adapted",
+      "model": "harness-hub/Qwen3.8-27B-hermes-adapted",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値は配布者の報告。SWE-bench Proの評価軌跡は51件中3件のみ保存され、全件の採点結果と区別が必要。GGUF版は再評価されていない。OS別の対応条件と推論時の最低GPUメモリはモデルカードに明記されていない。",
+      "downloads": 845,
+      "likes": 80,
+      "created": "2026-11-16",
+      "updated": "2026-11-27",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123598465523384741"
+      ],
+      "fetched_at": "2026-12-25T08:47:37Z",
+      "path": "models/coding-agent/harness-hub-qwen3.8-27b-hermes-adapted.md",
+      "summary": "Qwen/Qwen3.8-27Bに適用するLoRAアダプター。Hermes Agent経由のソフトウェア修正やターミナル操作向けに強化学習されている。配布者の評価では、思考モードを無効にした条件でSWE-bench Proの難問51件が29.4%から43.1%、Terminal-Bench 2.1の比較対象85件が44"
+    },
+    {
+      "name": "Qwen3.8-27B-hermes-adapted-GGUF",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-hermes-adapted-GGUF",
+      "model": "harness-hub/Qwen3.8-27B-hermes-adapted-GGUF",
+      "license": "apache-2.0",
+      "downloads": 1959,
+      "likes": 18,
+      "created": "2026-11-16",
+      "updated": "2026-11-27",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123598465523384741"
+      ],
+      "fetched_at": "2026-12-25T08:47:53Z",
+      "path": "models/coding-agent/harness-hub-qwen3.8-27b-hermes-adapted-gguf.md",
+      "summary": "Qwen3.8-27Bに適用するHermes Agent向けLoRAアダプター。llama.cppでベースモデルのGGUFと併用し、Hermes Agentの接続先として公開できる。単独で推論するフルモデルではない。"
+    },
+    {
+      "name": "Qwen3.8-27B-opencode-adapted",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-opencode-adapted",
+      "model": "harness-hub/Qwen3.8-27B-opencode-adapted",
+      "license": "apache-2.0",
+      "downloads": 1096,
+      "likes": 170,
+      "created": "2026-11-16",
+      "updated": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123598465523384741"
+      ],
+      "fetched_at": "2026-12-25T08:48:05Z",
+      "path": "models/coding-agent/harness-hub-qwen3.8-27b-opencode-adapted.md",
+      "summary": "Qwen3.8-27Bに適用するOpenCode向けLoRA。ソフトウェア開発や端末操作のエージェント作業向けに学習されている。配布者はOpenCode上の比較で、thinking無効時のSWE-bench Pro難問51件においてベース35.3%、適用後51.0%と報告している。評価はテキストのみ、各課題1試行、最大"
+    },
+    {
       "name": "Qwen3.8-27B-pi-adapted",
       "genre": "coding-agent",
       "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted",
@@ -127831,6 +128023,37 @@
       "summary": "READMEによると、MCP対応のコーディングエージェントから認証、PostgreSQL、S3互換ストレージ、エッジ関数、モデルゲートウェイなどを操作できる。スキーマやログの取得、マイグレーション、バケット作成などに対応すると説明されている。MCPはセルフホストとクラウド、CLI＋Skillsはクラウド限定。"
     },
     {
+      "name": "Ryze AI Open SEO MCP Claude Skills",
+      "genre": "mcp-server",
+      "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 対象URLのリポジトリ名は open-seo-mcp-claude-skills だが、READMEのclone例は ryze-open-seo-mcp-claude-skills を指定する。両者の同一性は不明。 READMEの導入例は Ryze-AI-Adgent/ryze-open-seo-mcp-claude-skills を参照しており、対象リポジトリ名と一致しない。導入先の同一性は未確認。ライブ接続にはRyzeのプランまたはトライアルと対象サービスの権限が必要。",
+      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "stars": 13152,
+      "forks": 432,
+      "open_issues": 5,
+      "size_kb": 16210,
+      "language": "Shell",
+      "created": "2026-08-29",
+      "updated": "2026-12-03",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 5,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136213577170096581"
+      ],
+      "fetched_at": "2026-12-25T08:37:13.849185+00:00",
+      "path": "entries/mcp-server/ryze-ai-adgent-open-seo-mcp-claude-skills.md",
+      "summary": "READMEによると、サイト監査、キーワード調査、順位比較、競合分析、被リンク確認、AI参照流入の確認、コンテンツ案作成、広告と自然検索の比較を行うスキルを収録する。Search ConsoleのエクスポートはRyzeなしでも確認できる。接続済みサービスからの取得にはRyze MCPを使用する。"
+    },
+    {
       "name": "Windows-MCP",
       "genre": "mcp-server",
       "url": "https://github.com/CursorTouch/Windows-MCP",
@@ -130039,6 +130262,37 @@
       "summary": "公式READMEによると、KelvinはKiCad 10プロジェクトを開いて保存するオープンソースのPCBエディタです。回路図、基板、Gerber、3Dなどのビューを備え、MCPサーバーとして接続すると、エージェントがプロジェクトを開き、編集操作を行い、チェックやレンダリングを実行できます。これらはREADMEに記載さ"
     },
     {
+      "name": "crawlseo",
+      "genre": "mcp-server",
+      "url": "https://github.com/crawlseo/crawlseo",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能と構成はREADMEに基づく。具体的なインストールコマンドとバージョン要件は添付範囲では確認できない。",
+      "repo": "crawlseo/crawlseo",
+      "stars": 758,
+      "forks": 116,
+      "open_issues": 6,
+      "size_kb": 6623,
+      "language": "TypeScript",
+      "created": "2026-04-06",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 14,
+      "commits_90d": 72,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136213577170096581"
+      ],
+      "fetched_at": "2026-12-25T08:38:13.419010+00:00",
+      "path": "entries/mcp-server/crawlseo-crawlseo.md",
+      "summary": "Search Consoleのクリック数・表示回数・掲載順位、Google AI検索の指標、サイトクロール結果、Core Web Vitalsを集約する。MCP経由でClaudeやCursorからデータを読み取れる。MCPの操作は読み取り専用と説明されている。"
+    },
+    {
       "name": "Open Reality",
       "genre": "mcp-server",
       "url": "https://github.com/reality-opened/openreality",
@@ -130786,6 +131040,35 @@
       "summary": "3DモデルのPBRテクスチャをレイヤーとマスクで編集し、ローカルMCPからアプリ機能を呼び出せる。"
     },
     {
+      "name": "Search Console MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/saurabhsharma2u/search-console-mcp",
+      "repo": "saurabhsharma2u/search-console-mcp",
+      "stars": 347,
+      "forks": 34,
+      "open_issues": 1,
+      "size_kb": 1072,
+      "language": "TypeScript",
+      "created": "2026-02-01",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 8,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136213577170096581"
+      ],
+      "fetched_at": "2026-12-25T08:38:26.823794+00:00",
+      "path": "entries/mcp-server/saurabhsharma2u-search-console-mcp.md",
+      "summary": "Google Search Console、Bing Webmaster Tools、GA4、AdSenseの情報をMCP対応AIクライアントから参照するためのサーバー。READMEでは、検索順位やCTRの分析、キーワードの競合、異常検出、収益分析を紹介している。Googleの生成AI検索データを扱う機能と、通常の検索"
+    },
+    {
       "name": "wxkit",
       "genre": "mcp-server",
       "url": "https://github.com/liusheng22/wxkit",
@@ -131035,6 +131318,37 @@
       "fetched_at": "2026-12-23T10:50:31.912740+00:00",
       "path": "entries/mcp-server/googleworkspace-developer-tools.md",
       "summary": "READMEによると、VS CodeでGoogle WorkspaceのOAuth2スコープを検査し、警告や提案を表示する。公式APIレジストリとの照合、機密・制限付きスコープの強調表示、ホバーでの説明表示に対応するとされる。MCPサーバーの統合サポートも記載されている。"
+    },
+    {
+      "name": "DataForSEO MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/dataforseo/mcp-server-typescript",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEではAPI利用料金や利用上限を確認できない。",
+      "repo": "dataforseo/mcp-server-typescript",
+      "stars": 275,
+      "forks": 119,
+      "open_issues": 6,
+      "size_kb": 801,
+      "language": "TypeScript",
+      "created": "2025-04-10",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 4,
+      "commits_90d": 11,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136213577170096581"
+      ],
+      "fetched_at": "2026-12-25T08:38:25.630194+00:00",
+      "path": "entries/mcp-server/dataforseo-mcp-server-typescript.md",
+      "summary": "DataForSEOのAPIドキュメント検索と認証付きAPIリクエストをMCPまたはCLIから利用できる。SERPや被リンクのAPIにアクセスでき、応答フィールドも設定で絞り込める。"
     },
     {
       "name": "Awesome Gaussian Skills",
@@ -133991,6 +134305,22 @@
       "summary": "MCP対応エージェントにWeb検索・ページ取得などの機能を提供するホスト型サーバー。"
     },
     {
+      "name": "Raycast v2.17 - Raycast Wrapped 2026",
+      "genre": "mcp-server",
+      "url": "https://www.raycast.com/changelog/macos/2-17",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AverageAiBro/status/2133349455143522628"
+      ],
+      "fetched_at": "2026-12-25T08:47:31.602873+00:00",
+      "path": "articles/2026-12-15-author-raycast-v2.17-raycast-wrapped-2026.md"
+    },
+    {
       "name": "SUN MCP Server",
       "genre": "mcp-server",
       "url": "https://github.com/sun-protocol/sun-mcp-server",
@@ -135648,6 +135978,37 @@
       "summary": "Qwen3.5/3.8を基にした判断モデル群。Yes/no、選択肢、スコアの質問を同一リクエストで処理する。TypeSafeのPython SDKをローカルサーバーに接続できるとREADMEは説明する。学習済み重みの利用とラベル付き例による追加学習に対応する。"
     },
     {
+      "name": "Paper2GUI",
+      "genre": "model-serving",
+      "url": "https://github.com/Baiyuetribe/paper2gui",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の音声認識・翻訳について、取得済みREADMEでは音声認識の具体的な配布物や字幕翻訳の実行手順を確認できない。全ツールが即時利用可能という投稿の主張は未確認。依存関係やハードウェア要件も取得範囲では不明。",
+      "repo": "Baiyuetribe/paper2gui",
+      "stars": 10680,
+      "forks": 863,
+      "open_issues": 16,
+      "size_kb": 138744,
+      "language": "Jupyter Notebook",
+      "created": "2021-10-10",
+      "updated": "2024-09-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/laogeai/status/2123631550382395843"
+      ],
+      "fetched_at": "2026-12-25T08:40:43.402476+00:00",
+      "path": "entries/model-serving/baiyuetribe-paper2gui.md",
+      "summary": "作者のREADMEは50以上のAIモデルへの対応を掲げ、音声合成、画像生成、動画超解像・補間、画像スタイル変換、人物切り抜き、顔修復、動画マッティング、物体検出のGUIを掲載している。対応OSはツールごとに異なる。"
+    },
+    {
       "name": "Magnitude",
       "genre": "model-serving",
       "url": "https://github.com/magnitudedev/magnitude",
@@ -136186,6 +136547,37 @@
       "fetched_at": "2026-12-21T11:05:50.025668+00:00",
       "path": "entries/model-serving/simplexai-labs-polystrata.md",
       "summary": "PC上で大規模AIモデルを動かし、チャット、コード生成、アプリやコーディングエージェントとの連携に利用できると作者は説明している。モデルによって画像入力にも対応する。"
+    },
+    {
+      "name": "PrivateLM",
+      "genre": "model-serving",
+      "url": "https://github.com/orailnoor/cross-platform-llm-client",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "完全オフラインはモデル取得後のローカル推論についての説明。クラウド接続とFirebase連携も記載されている。「未審査モデル」の安全性や検閲の有無はREADMEから確認できない。",
+      "repo": "orailnoor/cross-platform-llm-client",
+      "stars": 2989,
+      "forks": 568,
+      "open_issues": 56,
+      "size_kb": 100413,
+      "language": "C++",
+      "created": "2026-04-25",
+      "updated": "2026-11-04",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 31,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Manorgw/status/2133355997288611958"
+      ],
+      "fetched_at": "2026-12-25T08:39:53.984371+00:00",
+      "path": "entries/model-serving/orailnoor-cross-platform-llm-client.md",
+      "summary": "READMEによると、AndroidとiOSでローカル推論を利用できる。Webはクラウド専用。GGUFモデルの実行、画像を含む会話、履歴のローカル保存、RAMに応じたコンテキスト設定の推奨に対応する。OpenAI、Anthropic、Gemini、Kimiへの接続も選択できる。タスク管理機能は開発中。"
     },
     {
       "type": "repo",
@@ -139208,6 +139600,37 @@
       "fetched_at": "2026-12-03T08:18:21.746464+00:00",
       "path": "entries/model-serving/stepfun-ai-step-5-preview.md",
       "summary": "Step 5 Preview は、テキストと画像を入力し、テキストを出力するモデルとして記載されている。長いコンテキストを使った推論やツール利用、コードベースをまたぐソフトウェア開発、文書・図表・画像・動画の分析などがREADMEで説明されている。動画入力は紹介文に記載がある一方、仕様表の入力欄にはテキストと画像のみ記"
+    },
+    {
+      "name": "Hy4",
+      "genre": "model-serving",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "取得済みREADMEの範囲では具体的な起動コマンド、必要VRAM、ライセンス本文を確認できない。ライセンス名はバッジに記載されている。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Tencent-Hunyuan/Hy4",
+      "stars": 100,
+      "forks": 7,
+      "open_issues": 10,
+      "size_kb": 4409,
+      "language": "Python",
+      "created": "2026-10-28",
+      "updated": "2026-11-26",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 6,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2123635508375113765"
+      ],
+      "fetched_at": "2026-12-25T08:43:50.548310+00:00",
+      "path": "entries/model-serving/tencent-hunyuan-hy4.md",
+      "summary": "READMEによると、テキストと画像を理解し、画像・動画フレームの特徴を視覚トークンに変換して処理する。言語バックボーンは770B、トークン当たりの活性化パラメータは49B。文脈長は1,048,576トークンとされる。"
     },
     {
       "name": "Llama2.c64",
@@ -180250,6 +180673,35 @@
       "summary": "公式READMEによると、デスクトップ、スマートフォン、タブレット、テレビ向けの影音プレーヤー。线路の自動検出と手動切替、画質切替、HLS広告セグメントのフィルター、イントロ・エンディングのスキップ、弹幕表示、收藏、視聴進度のローカル保存に対応すると説明されています。桌面版は片名・拼音・拼音首字母で検索できると記載され"
     },
     {
+      "name": "GEO Optimizer",
+      "genre": "other",
+      "url": "https://github.com/Auriti-Labs/geo-optimizer-skill",
+      "repo": "Auriti-Labs/geo-optimizer-skill",
+      "stars": 1543,
+      "forks": 187,
+      "open_issues": 6,
+      "size_kb": 41139,
+      "language": "Python",
+      "created": "2026-02-18",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136213577170096581"
+      ],
+      "fetched_at": "2026-12-25T08:38:04.989536+00:00",
+      "path": "entries/other/auriti-labs-geo-optimizer-skill.md",
+      "summary": "Webサイトのクロール可否、構造化データ、コンテンツ、発見性の要素を監査し、0〜100点のスコアと優先修正項目を出力する。geo fix は robots.txt、llms.txt、JSON-LD、メタタグなどの修正案を生成する。通常はプレビューのみで、書き込みには --apply が必要。監査スコアは技術的な準備状況"
+    },
+    {
       "name": "Brogue CE",
       "genre": "other",
       "url": "https://github.com/tmewett/BrogueCE",
@@ -208892,6 +209344,35 @@
       "fetched_at": "2026-12-01T09:50:25.420576+00:00",
       "path": "entries/prompt-design/gordensun-gordensuperpptskills.md",
       "summary": "READMEによると、3つの独立したCodexスキルを提供します。GordenImagePPTGenはテーマや内容から各ページのPNGと画像型PPTXを生成し、GordenImage2PPTXは画像を背景・骨格・アイコン・テキストの層に分けて編集可能なPPTXに変換し、GordenSuperPPTSkillは前の2つを"
+    },
+    {
+      "name": "EveryInfra SEO Skills",
+      "genre": "prompt-design",
+      "url": "https://github.com/everyinfra/seo-skills",
+      "repo": "everyinfra/seo-skills",
+      "stars": 2257,
+      "forks": 30,
+      "open_issues": 3,
+      "size_kb": 10069,
+      "language": "Python",
+      "created": "2026-09-28",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 78,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136213577170096581"
+      ],
+      "fetched_at": "2026-12-25T08:37:47.566973+00:00",
+      "path": "entries/prompt-design/everyinfra-seo-skills.md",
+      "summary": "seo-suite はSEO/GEOの指示、参考資料、出力テンプレートを提供する。READMEでは18市場の調査資料、変更監視、SEO監視、CIゲート、サイト別の作業管理を説明している。順位・流入・AI引用の増加は保証していない。"
     },
     {
       "name": "GitReverse",
