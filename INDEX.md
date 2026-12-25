@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 8869 件 — リポジトリ 5830, リンク集 222, モデル 595, 記事 2203, プロンプト 19 / ⚑ 要確認 7500 件
+収録 8872 件 — リポジトリ 5833, リンク集 222, モデル 595, 記事 2203, プロンプト 19 / ⚑ 要確認 7503 件
 
-## リポジトリ（5830）
+## リポジトリ（5833）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -2657,7 +2657,7 @@
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-25 | MIT |
 | [vibe-hardware-skills](entries/coding-agent/aalobai1-vibe-hardware-skills.md) | 0 | 0 | 月次 | 3 | 2026-12-23 | 2026-12-24 | 2026-12-25 | MIT |
 
-### 3D・モーション（628）
+### 3D・モーション（630）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3109,6 +3109,7 @@
 | [CurioMesh](entries/3d-motion/curiocrafter-curiomesh.md) | 71 | 8 | 毎日 | 100+ | 2026-11-18 | 2026-11-23 | 2026-12-25 | GPL-3.0 |
 | [Blender Procedural Animation Skill](entries/3d-motion/remi-kailli-blender-procedural-animation-skill.md) ⚑ | 70 | 8 | 週次 | 5 | 2026-12-03 | 2026-12-06 | 2026-12-25 | unknown |
 | [Aertak Reality Studio](entries/3d-motion/miroravaproj-aertak-reality-studio.md) ⚑ | 69 | 6 | 毎日 | 100+ | 2026-12-20 | 2026-12-21 | 2026-12-25 | BSD-3-Clause |
+| [slashfx](entries/3d-motion/kanghyuckmoon-slashfx.md) ⚑ | 69 | 8 | 月次 | 3 | 2026-12-24 | 2026-12-25 | 2026-12-25 | MIT |
 | [fal-3d-unreal](entries/3d-motion/blendi-remade-fal-3d-unreal.md) ⚑ | 68 | 6 | 停滞 | 0 | 2026-09-02 | 2026-12-24 | 2026-12-25 | unknown |
 | [Live2D-LLM-Chat](entries/3d-motion/suzuran0y-live2d-llm-chat.md) ⚑ | 67 | 9 | 月次 | 0 | 2026-11-03 | 2026-12-25 | 2026-12-25 | Apache-2.0 |
 | [Bakery Tour](entries/3d-motion/motionsites-ai-bakery-tour.md) ⚑ | 66 | 14 | 月次 | 1 | 2026-12-17 | 2026-12-22 | 2026-12-25 | MIT |
@@ -3149,6 +3150,7 @@
 | [NanoRelive](entries/3d-motion/fanegg-nanorelive.md) ⚑ | 33 | 2 | 週次 | 6 | 2026-12-17 | 2026-12-23 | 2026-12-25 | Apache-2.0 |
 | [WrapFit Rig](entries/3d-motion/criel2019-wrapfit-rig.md) | 33 | 6 | 週次 | 13 | 2026-12-11 | 2026-12-25 | 2026-12-25 | MPL-2.0 |
 | [ZeroChrome](entries/3d-motion/codejunkie99-zerochrome.md) ⚑ | 33 | 3 | 月次 | 1 | 2026-12-20 | 2026-12-21 | 2026-12-25 | unknown |
+| [ImagineArt for Blender](entries/3d-motion/imagine-art-imagine-blender-plugin.md) ⚑ | 32 | 5 | 毎日 | 47 | 2026-12-24 | 2026-12-25 | 2026-12-25 | GPL-3.0 |
 | [Needle Image 3D](entries/3d-motion/needle-tools-image-3d.md) | 32 | 2 | 週次 | 13 | 2026-11-30 | 2026-12-21 | 2026-12-25 | MIT |
 | [ComfyUI-SAM3DBody-openpose-editor](entries/3d-motion/tori29umai0123-comfyui-sam3dbody-openpose-editor.md) ⚑ | 31 | 5 | 週次 | 16 | 2026-11-07 | 2026-11-23 | 2026-12-25 | GPL-3.0 |
 | [Voxel Bouquet](entries/3d-motion/ghxfo-voxel-bouquet.md) ⚑ | 31 | 24 | 週次 | 5 | 2026-12-01 | 2026-12-25 | 2026-12-25 | unknown |
@@ -5031,7 +5033,7 @@
 | [Trimtab](entries/finance-quant/dino1x-trimtab.md) ⚑ | 0 | 1 | 月次 | 0 | 2026-11-14 | 2026-12-21 | 2026-12-25 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-25 | MIT |
 
-### 画像生成・編集（199）
+### 画像生成・編集（200）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5206,6 +5208,7 @@
 | [comfy-sprite-lab](entries/image-gen/themessie-comfy-sprite-lab.md) ⚑ | 9 | 1 | 月次 | 0 | 2026-11-17 | 2026-12-23 | 2026-12-25 | unknown |
 | [Zuanfilm Emulsion](entries/image-gen/zuanfilm-zuanfilm-emulsion.md) ⚑ | 8 | 2 | 週次 | 7 | 2026-12-22 | 2026-12-22 | 2026-12-25 | unknown |
 | [OpenAITexGenSlateTool](entries/image-gen/aknkrstozkn-openaitexgenslatetool.md) ⚑ | 7 | 3 | 停滞 | 0 | 2023-07-26 | 2026-12-25 | 2026-12-25 | MIT |
+| [Pixagon](entries/image-gen/blkdmr-pixagon.md) ⚑ | 7 | 0 | 月次 | 0 | 2026-11-19 | 2026-12-25 | 2026-12-25 | Apache-2.0 |
 | [Pixel Grove](entries/image-gen/laat-pixel-grove.md) ⚑ | 6 | 0 | 月次 | 2 | 2026-12-16 | 2026-12-21 | 2026-12-25 | CC0-1.0 |
 | [Snow Meme](entries/image-gen/andrew-liu-snow-meme.md) ⚑ | 6 | 1 | 月次 | 3 | 2026-11-27 | 2026-12-02 | 2026-12-25 | MIT |
 | [PRISM-Flux](entries/image-gen/alaradirik-prism-flux.md) ⚑ | 5 | 0 | 週次 | 4 | 2026-12-24 | 2026-12-25 | 2026-12-25 | Apache-2.0 |
@@ -10367,6 +10370,7 @@
 - [Procedural Alpine Lake](entries/3d-motion/leonxlnx-procedural-alpine-lake.md) — unverified / READMEによるとWindows 11とAMD Radeon 780Mで開発・テストされています。Windows/Linuxの他のOpenGL 4.3ドライバーは未テスト、macOSはOpenGL 4.1のため実行不可と記載されています。記載された処理時間・メモリ使用量などはREADME上の説明で、独立確認はしていません。 GitHub APIでライセンスを確認できていません。
 - [Blender Procedural Animation Skill](entries/3d-motion/remi-kailli-blender-procedural-animation-skill.md) — unverified / ライセンスはGitHub API上でunknown。作者報告の制作時間・品質・作例の再現性は独立検証されていない。 GitHub APIでライセンスを確認できていません。
 - [Aertak Reality Studio](entries/3d-motion/miroravaproj-aertak-reality-studio.md) — unverified / READMEの速度例は作者の報告。性能と対応GPUの実動作は独立確認していない。
+- [slashfx](entries/3d-motion/kanghyuckmoon-slashfx.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [fal-3d-unreal](entries/3d-motion/blendi-remade-fal-3d-unreal.md) — unverified / リポジトリのライセンスはGitHub API上で不明。READMEにもライセンス条件の記載がないため、利用・改変・再配布の条件は不明。 GitHub APIでライセンスを確認できていません。
 - [Live2D-LLM-Chat](entries/3d-motion/suzuran0y-live2d-llm-chat.md) — unverified / README入力が途中で終わっているため、後半の設定手順・実行条件は確認できていない。README記載の機能・制限は独立実測ではなく、実用性や再現性は未確認。Windows x64プレビューは署名・一般公開前と投稿者が述べている。
 - [Bakery Tour](entries/3d-motion/motionsites-ai-bakery-tour.md) — unverified / 一次資料で未確認: 有効性・依存関係。
@@ -10399,6 +10403,7 @@
 - [Anchor4D](entries/3d-motion/tianhang-cheng-anchor4d.md) — unverified / READMEによると、コードはApache-2.0だが、重みには別条件がある。重みの利用条件は添付資料から確認できない。
 - [NanoRelive](entries/3d-motion/fanegg-nanorelive.md) — unverified / コードはApache-2.0。投稿が述べる重みの非商用条件は添付READMEの範囲では確認できない。重みの利用条件は不明。
 - [ZeroChrome](entries/3d-motion/codejunkie99-zerochrome.md) — unverified / 実験段階でLinux x86-64限定。CSS対応は一部に限られる。READMEは独自のMITライセンス制限を明記しており、具体的な制限条項は未確認。 GitHub APIでライセンスを確認できていません。
+- [ImagineArt for Blender](entries/3d-motion/imagine-art-imagine-blender-plugin.md) — unverified / 生成にはImagineArtアカウントが必要で、実行は選択した個人またはチーム組織のクレジットを消費するとREADMEに記載。空の生成には有料プランが必要との記載もある。機能と手順はREADMEの説明に基づくもので、実用・再現性は独立確認していない。
 - [ComfyUI-SAM3DBody-openpose-editor](entries/3d-motion/tori29umai0123-comfyui-sam3dbody-openpose-editor.md) — unverified / READMEでは必要モデルを初回使用時に自動ダウンロードすると説明しているが、モデルの配布条件・料金はREADMEから確認できない。
 - [Voxel Bouquet](entries/3d-motion/ghxfo-voxel-bouquet.md) — unverified / 素材・コードのライセンス条件は提供READMEから確認できない。requirements.txtの具体的な依存パッケージと必要なPythonバージョンも不明。 GitHub APIでライセンスを確認できていません。
 - [nekomu](entries/3d-motion/espresso3389-nekomu.md) — unverified / 元投稿にあるスローモーション、コマ送り、足先の接地表示、脚の骨格表示は、添付READMEの取得範囲では確認できない。依存パッケージと開発環境の要件も取得範囲では不明。
@@ -13816,6 +13821,7 @@
 - [comfy-sprite-lab](entries/image-gen/themessie-comfy-sprite-lab.md) — unverified / リポジトリ自体のライセンスは確認できていない。READMEはWanルートのモデルをApache-2.0と記載し、H3ルートについては特定地域で出力を表示できないライセンス制限を説明している。利用時は各モデルのライセンスを確認すること。 GitHub APIでライセンスを確認できていません。
 - [Zuanfilm Emulsion](entries/image-gen/zuanfilm-zuanfilm-emulsion.md) — unverified / READMEに記載された機能・過去のホストテスト結果は作者側の説明であり、独立した実機検証ではありません。記載されたワークフローは第三者製カスタムノードやモデル資産を必要とする場合があります。ライセンスは取得済み情報で不明です。 GitHub APIでライセンスを確認できていません。
 - [OpenAITexGenSlateTool](entries/image-gen/aknkrstozkn-openaitexgenslatetool.md) — unverified / READMEの料金・新規アカウント向けクレジットの記述は執筆時点の情報。現在の料金・クレジット提供状況およびAPI互換性は不明。
+- [Pixagon](entries/image-gen/blkdmr-pixagon.md) — unverified / READMEによると、ローカルモデルのWindows・macOSでの実機テストはまだ十分でない。LinuxでOpenRouterを使った一連の動作は実施済みと記載されている。
 - [Pixel Grove](entries/image-gen/laat-pixel-grove.md) — unverified / 一次資料で未確認: 有効性。
 - [Snow Meme](entries/image-gen/andrew-liu-snow-meme.md) — unverified / 生画像の生成はホストツールまたは設定した提供元に依存する。提供元やモデルにより利用できる機能が異なる。READMEの説明に基づく登録で、独立した動作確認はしていない。
 - [PRISM-Flux](entries/image-gen/alaradirik-prism-flux.md) — unverified / READMEのインストール手順では clone 先と cd 先のディレクトリ名が一致しない。ベンチマーク値はREADME掲載値で、独立検証は未実施。

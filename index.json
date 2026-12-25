@@ -1,5 +1,5 @@
 {
-  "count": 8869,
+  "count": 8872,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14031,6 +14031,37 @@
       "summary": "写真フォルダーや動画からカメラ位置を推定し、3D Gaussian Splatモデル、GeoTIFF形式のオルソ画像・表面モデルを生成する。距離・面積・体積の測定、CSV・GeoJSON出力、カメラ経路に沿ったMP4記録もREADMEに記載されている。"
     },
     {
+      "name": "slashfx",
+      "genre": "3d-motion",
+      "url": "https://github.com/KanghyuckMoon/slashfx",
+      "repo": "KanghyuckMoon/slashfx",
+      "license": "MIT",
+      "stars": 69,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1482,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2136401575505772601"
+      ],
+      "fetched_at": "2026-12-25T13:19:30.412552+00:00",
+      "path": "entries/3d-motion/kanghyuckmoon-slashfx.md",
+      "summary": "刃の位置列と素材特性（流動性、発光、乱流など）から剣撃エフェクトをコードで描画し、透過PNGのフリップブックとJSONメタデータを生成する。組み込み素材はfire、water、lightning、crystal、light、poison、shadow、軌跡はsweep、spin、rising、falling、overh"
+    },
+    {
       "name": "fal-3d-unreal",
       "genre": "3d-motion",
       "url": "https://github.com/blendi-remade/fal-3d-unreal",
@@ -15276,6 +15307,37 @@
       "fetched_at": "2026-12-21T06:44:44.204042+00:00",
       "path": "entries/3d-motion/codejunkie99-zerochrome.md",
       "summary": "作者によると、RemotionのTSXや.rsceneからChromiumを使わずにH.264/AACのMP4を生成する。Vulkan GPU合成、WASMプレイヤー、Studioも紹介されている。"
+    },
+    {
+      "name": "ImagineArt for Blender",
+      "genre": "3d-motion",
+      "url": "https://github.com/imagine-art/Imagine-Blender-Plugin",
+      "repo": "imagine-art/Imagine-Blender-Plugin",
+      "license": "GPL-3.0",
+      "stars": 32,
+      "language": "Python",
+      "created": "2026-12-22",
+      "updated": "2026-12-24",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 47,
+      "commit_cadence": "daily",
+      "commits_90d": 47,
+      "size_kb": 10327,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成にはImagineArtアカウントが必要で、実行は選択した個人またはチーム組織のクレジットを消費するとREADMEに記載。空の生成には有料プランが必要との記載もある。機能と手順はREADMEの説明に基づくもので、実用・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2136431772699406690"
+      ],
+      "fetched_at": "2026-12-25T13:07:53.483397+00:00",
+      "path": "entries/3d-motion/imagine-art-imagine-blender-plugin.md",
+      "summary": "READMEでは、Blender内からプロンプトや画像などを使って画像、動画、マテリアル、空、切り抜き、音声、3Dモデルを生成できると説明。生成結果はGenerationsギャラリーに保存され、メッシュへのテクスチャ適用、カメラへの参照画像設定、Shader Editor等へのドラッグ操作に対応するとしている。Stud"
     },
     {
       "name": "Needle Image 3D",
@@ -117308,6 +117370,37 @@
       "fetched_at": "2026-12-25T09:01:28.211530+00:00",
       "path": "entries/image-gen/aknkrstozkn-openaitexgenslatetool.md",
       "summary": "READMEによると、Unreal Engine 5のLevel EditorからDALL·Eを利用してテクスチャを生成できる。サイズ、名前、保存先を指定でき、成功時は選択したフォルダーに生成結果が表示される。失敗時はOutput Logで詳細を確認できる。"
+    },
+    {
+      "name": "Pixagon",
+      "genre": "image-gen",
+      "url": "https://github.com/blkdmr/pixagon",
+      "repo": "blkdmr/pixagon",
+      "license": "Apache-2.0",
+      "stars": 7,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-11-19",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 337,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、ローカルモデルのWindows・macOSでの実機テストはまだ十分でない。LinuxでOpenRouterを使った一連の動作は実施済みと記載されている。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2136416677327687936"
+      ],
+      "fetched_at": "2026-12-25T13:13:29.096691+00:00",
+      "path": "entries/image-gen/blkdmr-pixagon.md",
+      "summary": "Aseprite内で、テキストプロンプトからスプライトを生成し、既存画像を指示で編集し、選択範囲だけを描き直せます。同じ対象を別角度から生成する機能もあります。出力にはパレット量子化、背景除去、任意の左右対称処理、キャンバスへのフィットを行うとREADMEに記載されています。採用した結果は新しいレイヤーとして挿入され、"
     },
     {
       "name": "Pixel Grove",
