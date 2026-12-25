@@ -1,5 +1,5 @@
 {
-  "count": 8275,
+  "count": 8292,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19134,6 +19134,23 @@
       "fetched_at": "2026-12-23T22:49:24.815487+00:00",
       "path": "entries/3d-motion/nabiljabour-houdini-macro-recorder.md",
       "summary": "Houdiniのネットワーク編集を記録し、指定した類似ネットワークへ適用する。READMEによると、ノードの置換・挿入・削除、配線やパラメータの変更、相対値の加算に対応する。適用は1回のUndoで戻せる。曖昧な一致は変更せずログに残す。マクロを保存して別シーンで再利用できる。キーフレーム、追加したスペアパラメータ、ロッ"
+    },
+    {
+      "name": "Making Beyond the Diceverse in Blender",
+      "genre": "3d-motion",
+      "url": "https://www.cginerd.com/learn/making-beyond-the-diceverse/",
+      "published": "2026-12-17",
+      "author": "CGI Nerd",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/CGI_Nerd/status/2133562191865639330"
+      ],
+      "fetched_at": "2026-12-25T03:22:56.845982+00:00",
+      "path": "articles/2026-12-17-cgi-nerd-making-beyond-the-diceverse-in-blender.md"
     },
     {
       "name": "Meshroom の新機能を開発者が話す解説動画、プラグインを画面から入れる管理画面、動く人物を外して追うカメラトラッキング、3DGS と SAM 3 のマスクまで（23分・フランス語）",
@@ -39223,6 +39240,24 @@
       "path": "articles/2026-11-17-author-ai-chatgpt-claude-gemini-42.md"
     },
     {
+      "name": "AIに聞けば済む時代に、売れる電子書籍の条件",
+      "genre": "article",
+      "url": "https://www.exdirect.net/mind/ai-jidai-content",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開ページは電子書籍の紹介で、本文全体は購入者限定。検索件数や自社検索データは著者側の報告であり、独立検証は未実施。売上や販売成功を保証する資料ではない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2133764182151770351"
+      ],
+      "fetched_at": "2026-12-25T03:30:20.123869+00:00",
+      "path": "articles/2026-12-18-author-ai-a6905d75cc369ef1.md"
+    },
+    {
       "name": "AIに自分を改善させたら、テストが本体の9倍に膨らんだ話 ── 細かいルールより原則で1.0へ",
       "genre": "article",
       "url": "https://feelflow.net/blog/2026-12-ai-self-improvement-principles/",
@@ -58792,6 +58827,22 @@
       "path": "articles/2026-11-11-author-stanford-cs329z-lecture-15-llm-as-judge.md"
     },
     {
+      "name": "Start a Spin: a new way to create on Suno",
+      "genre": "article",
+      "url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133809766740738129"
+      ],
+      "fetched_at": "2026-12-25T03:26:37.320693+00:00",
+      "path": "articles/2026-12-17-author-start-a-spin-a-new-way-to-create-on-suno.md"
+    },
+    {
       "name": "Statistical Obstructions and Algorithms in Learning with Partial Missingness",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.36050",
@@ -74672,6 +74723,37 @@
       "fetched_at": "2026-12-24T05:16:53.723217+00:00",
       "path": "entries/coding-agent/seemseam-claude_codex_bridge.md",
       "summary": "公式READMEは、Codex、Claude、GeminiなどのCLIエージェントを、利用者が見て操作できるワークフローで連携する軽量なマルチエージェントTUIと説明しています。複数のCLIプロバイダーを同時に実行するHub機能や、モバイルからのリモート操作機能も記載されています。"
+    },
+    {
+      "name": "ChatGPT 橙皮书",
+      "genre": "coding-agent",
+      "url": "https://github.com/bozhouDev/codex-orange-book",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "非公式ガイド。機能、料金、アカウントで利用可能な範囲は変わるため、作者もOpenAI公式資料と現行版での確認を推奨している。",
+      "repo": "bozhouDev/codex-orange-book",
+      "stars": 3645,
+      "forks": 349,
+      "open_issues": 5,
+      "size_kb": 135986,
+      "language": "HTML",
+      "created": "2026-06-23",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133568396730208314"
+      ],
+      "fetched_at": "2026-12-25T03:21:30.708126+00:00",
+      "path": "entries/coding-agent/bozhoudev-codex-orange-book.md",
+      "summary": "CodexとChatGPT・Cursorの違い、App・CLI・IDE拡張・Web/Cloudの導入、Work、Sites、MCP、Skill、Git/GitHubなどを学べる。要件整理から検証・納品までの流れと、フロントエンドや管理画面の制作例を収録すると作者は説明している。"
     },
     {
       "name": "DS Harness Remote",
@@ -127404,6 +127486,37 @@
       "summary": "READMEでは、パラメトリックCAD、スカルプト、アニメーションを扱い、生成したメッシュをGLBとして取り出せるとしている。"
     },
     {
+      "name": "amazon-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/JanNafta/amazon-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "価格履歴の外部取得はCamelCamelCamelに接続できる場合に限られ、基本はローカルで蓄積した価格に基づく。アフィリエイト収益や購入判断の有効性は独立確認していない。",
+      "repo": "JanNafta/amazon-mcp",
+      "stars": 5,
+      "forks": 2,
+      "open_issues": 2,
+      "size_kb": 5458,
+      "language": "TypeScript",
+      "created": "2026-05-25",
+      "updated": "2026-07-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/KAIBLUEXK/status/2133775386077221236"
+      ],
+      "fetched_at": "2026-12-25T03:29:59.928687+00:00",
+      "path": "entries/mcp-server/jannafta-amazon-mcp.md",
+      "summary": "Amazonの商品検索、ASINによる詳細取得、価格履歴の集計、割引商品の検索、目標価格の監視、複数マーケットプレイスの比較をMCPツールとして提供する。価格監視はSQLiteに保存し、オンデマンドで再確認する。日本を含む12のマーケットプレイスを扱うとREADMEに記載されている。"
+    },
+    {
       "name": "pixelduet",
       "genre": "mcp-server",
       "url": "https://github.com/kimjungminn24/pixel-duet",
@@ -128080,6 +128193,37 @@
       "summary": "AIエージェント向けに日時計算を提供する。"
     },
     {
+      "name": "Freebies MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/jsh110119526-del/freebies-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "スタンドアロン版の同梱データは2026年12月10日時点のスナップショット。最新情報には稼働中の収集システムとの接続が必要。投稿にあるカード要否・中国国内での利用可否はREADMEではタグとして説明されており、専用フィルターや現在の利用資格は確認できない。",
+      "repo": "jsh110119526-del/freebies-mcp",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 22,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/KAIBLUEXK/status/2133775386077221236"
+      ],
+      "fetched_at": "2026-12-25T03:27:29.966776+00:00",
+      "path": "entries/mcp-server/jsh110119526-del-freebies-mcp.md",
+      "summary": "MCP経由でコンテスト、GPU、AI API枠、クラウド無料枠の情報を参照する。list_opportunitiesでカテゴリ・タグ・期限・検索語を組み合わせて絞り込み、get_alertsで直近のアラート、draft_entryで中国語の応募下書き、get_statsで件数や更新日時を取得する。"
+    },
+    {
       "name": "GameAnalytics MCP Server",
       "genre": "mcp-server",
       "url": "https://github.com/GameAnalytics/GA-MCP",
@@ -128143,6 +128287,37 @@
       ],
       "fetched_at": "2026-12-20T19:41:44.396725+00:00",
       "path": "articles/2026-12-17-author-justlend-mcp-server-full-read-write.md"
+    },
+    {
+      "name": "McClipFace plugin",
+      "genre": "mcp-server",
+      "url": "https://github.com/velhetica/mcclipface-plugin",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コードの利用許諾条件は不明。READMEには著作権表示のみがある。クーポンの有効性は保証されず、表示価格には税・送料・手数料が含まれない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "velhetica/mcclipface-plugin",
+      "stars": 0,
+      "forks": 1,
+      "open_issues": 1,
+      "size_kb": 556,
+      "language": "unknown",
+      "created": "2026-10-14",
+      "updated": "2026-12-03",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 2,
+      "commits_90d": 6,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/KAIBLUEXK/status/2133775386077221236"
+      ],
+      "fetched_at": "2026-12-25T03:29:59.683211+00:00",
+      "path": "entries/mcp-server/velhetica-mcclipface-plugin.md",
+      "summary": "作者によれば、店舗・商品ごとのクーポンやセールの検索、複数店舗の価格比較、ウィッシュリスト、値下げ通知、店舗での取り置きを支援する。追跡リンクにはアフィリエイト報酬が発生する。"
     },
     {
       "name": "OpenCode Browse",
@@ -128218,6 +128393,37 @@
       "summary": "READMEによると、TRON上のトークン価格、プール統計、流動性ポジション、ファーミング報酬を照会し、SUNSwap V2・V3・V4の交換経路と価格影響を見積もれる。ウォレット設定時は交換や流動性管理、コントラクトへの書き込みも可能とされる。公式ホスト版は読み取り専用。"
     },
     {
+      "name": "StackTheDeal Deals — MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/stackthedeal/stackthedeal-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "価格・在庫の再確認や失効検知の精度は独立検証していない。購入時の最終情報は小売店のページを確認する必要がある。",
+      "repo": "stackthedeal/stackthedeal-mcp",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "size_kb": 225,
+      "language": "unknown",
+      "created": "2026-10-20",
+      "updated": "2026-10-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 6,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/KAIBLUEXK/status/2133775386077221236"
+      ],
+      "fetched_at": "2026-12-25T03:29:59.932702+00:00",
+      "path": "entries/mcp-server/stackthedeal-stackthedeal-mcp.md",
+      "summary": "READMEによると、list_dealsでカテゴリ・店舗・割引率などから特売を閲覧できる。search_dealsはキーワード検索、get_dealは個別案件の詳細と有効・期限切れの状態、get_site_statsは掲載件数・店舗・更新情報を取得する。MCP Apps対応クライアントではカード表示、非対応クライアン"
+    },
+    {
       "name": "YC GraphQL MCP",
       "genre": "mcp-server",
       "url": "https://github.com/arthurcolle/yc-graphql-mcp",
@@ -128278,6 +128484,37 @@
       "fetched_at": "2026-12-24T19:05:44.156869+00:00",
       "path": "entries/mcp-server/happypeepo-cadence-noca-adapter.md",
       "summary": "READMEによると、NOCA向けにローカルASR、HTTP/SSE転写サービス、stdio MCPサーバー、Python SDKを提供する。MCP経由で公開するツールはvoice_listenとvoice_confirmの2つ。音声認識とマイク取得はオペレーターのホスト上で動作し、HTTP/SSEはループバック以外の"
+    },
+    {
+      "name": "freebie-radar-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/ppppppppairi/freebie-radar-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Resource Radarの非公式クライアント。READMEによると公開APIにはバージョン維持の保証がなく、応答形式の変更で動作しなくなる可能性がある。福利情報の有効性や品質は独立確認していない。",
+      "repo": "ppppppppairi/freebie-radar-mcp",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 7,
+      "language": "unknown",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/KAIBLUEXK/status/2133775386077221236"
+      ],
+      "fetched_at": "2026-12-25T03:27:57.111347+00:00",
+      "path": "entries/mcp-server/ppppppppairi-freebie-radar-mcp.md",
+      "summary": "list_dealsで最近の福利情報を日数・カテゴリ・種類・最低スコアなどで絞り込める。search_dealsで全体をキーワード検索でき、preset=\"verified\"やmin_scoreも指定できる。list_categories、list_sources、daily_digestで分類、収集元、編集者による日"
     },
     {
       "name": "gmail-browser-mcp",
@@ -133807,6 +134044,37 @@
       "fetched_at": "2026-12-23T20:29:59.007398+00:00",
       "path": "entries/model-serving/t-crypt-halocline.md",
       "summary": "READMEによると、NVIDIA Ada世代（compute capability 8.9）のGPU上でQwen4系モデルを推論するエンジンです。疎モデル向けと密モデル向けの実行経路があり、OpenAI Chat Completions / Responses APIとAnthropic Messages API、ス"
+    },
+    {
+      "name": "Token控制台（WorkBuddy Console）",
+      "genre": "model-serving",
+      "url": "https://github.com/walter-io/workbuddy-console",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはアカウント切り替え時にWorkBuddyプロセスを終了すること、会話コピーが次回起動時にクラウドへアップロードされることを説明している。対話タスク補完では無料モデルが使えない場合に有料モデルへ切り替わる。個別サービスの利用条件や無料枠の継続性は添付資料からは確認できない。",
+      "repo": "walter-io/workbuddy-console",
+      "stars": 65,
+      "forks": 10,
+      "open_issues": 0,
+      "size_kb": 4935,
+      "language": "JavaScript",
+      "created": "2026-10-13",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 24,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/KAIBLUEXK/status/2133775386077221236"
+      ],
+      "fetched_at": "2026-12-25T03:30:11.017337+00:00",
+      "path": "entries/model-serving/walter-io-workbuddy-console.md",
+      "summary": "READMEによると、WorkBuddyのアカウント切り替え、認証情報更新、会話コピー、Token・ポイント統計、無料モデルの検索と設定ができる。ローカルの逆プロキシはOpenAI Chat Completions、Anthropic Messages、OpenAI Responses、Geminiの各形式を提供すると"
     },
     {
       "name": "AI Panel",
@@ -149948,6 +150216,37 @@
       "fetched_at": "2026-12-13T03:33:22.377794+00:00",
       "path": "entries/other/kvcache-ai-ktransformers.md",
       "summary": "公式READMEは、CPU-GPU異種計算を用いた大規模言語モデルの効率的な推論とファインチューニングを研究対象として説明している。また、LlamaFactoryと連携するSFT機能と、ハードウェア確認、インストール、設定、LoRAおよびフルファインチューニングを扱うCookbookを案内している。"
+    },
+    {
+      "name": "PhoneBox",
+      "genre": "other",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Windows版はREADME記載時点で署名待ち。SmartScreen等による警告やブロックが発生する可能性がある。",
+      "repo": "ersinkoc/phonebox",
+      "stars": 19638,
+      "forks": 1881,
+      "open_issues": 9,
+      "size_kb": 74075,
+      "language": "JavaScript",
+      "created": "2026-11-07",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2123398831962509481"
+      ],
+      "fetched_at": "2026-12-25T03:22:23.083206+00:00",
+      "path": "entries/other/ersinkoc-phonebox.md",
+      "summary": "Android端末にCPU、GPU、RAM、ネットワークなどの情報を表示し、ショートカットやメディア操作を割り当てられる。AIコーディングセッションの情報表示や、対応ツールの許可要求への応答も作者が説明している。ブラウザー上の編集画面でパネルを構成できる。"
     },
     {
       "name": "自学是门手艺（The Craft of Selfteaching）",
@@ -190778,6 +191077,37 @@
       "summary": "READMEによると、日本語・英語・多言語・コード・数式が混在する入力向けのRust製サブワードトークナイザー。.ktok、kototok JSON、Hugging Face tokenizer.json／ディレクトリ、OpenAI .tiktoken、GPT-2形式を読み書きできる。strict／compressのモ"
     },
     {
+      "name": "京东青龙脚本仓库",
+      "genre": "other",
+      "url": "https://github.com/993052100-sketch/jd-qinglong",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者による2026年10月の報告では、淘宝の純HTTP方式は失効。京東の一部活動も旧APIが失効している。Cookieはログイン資格情報であり、難読化されたコミュニティJSを利用する場合は取り扱いに注意。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "993052100-sketch/jd-qinglong",
+      "stars": 17,
+      "forks": 13,
+      "open_issues": 1,
+      "size_kb": 210,
+      "language": "JavaScript",
+      "created": "2026-10-11",
+      "updated": "2026-10-11",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 19,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/KAIBLUEXK/status/2133775386077221236"
+      ],
+      "fetched_at": "2026-12-25T03:30:15.870788+00:00",
+      "path": "entries/other/993052100-sketch-jd-qinglong.md",
+      "summary": "京東の签到・京豆タスクの定時実行、活動の稼働状況の調査、Cookie取得用のローカル補助ツールを収録。作者は京東の签到を動作確認済みと報告している。淘宝の純HTTP方式は失効したと記載され、AndroidのApp内自動化への移行を案内している。"
+    },
+    {
       "name": "AI for Data – Data for AI",
       "genre": "other",
       "url": "https://github.com/worldbank/ai4data",
@@ -193988,6 +194318,37 @@
       "fetched_at": "2026-12-23T14:59:22.202561+00:00",
       "path": "entries/other/uma0v0-browser-remote-desktop.md",
       "summary": "公式READMEによると、Windows PCの画面をChromeやiPad・iPhoneのSafariなどで表示し、マウス・キーボード・タッチで操作できます。複数モニターの切り替え、PC音声の再生、画質と15/30/60fpsの切り替え、日本語入力、任意の4桁PIN、Tailscale経由のHTTPS接続に対応すると"
+    },
+    {
+      "name": "freebie-tracker",
+      "genre": "other",
+      "url": "https://github.com/wiskovic/freebie-tracker",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの本番稼働・コスト削減に関する記述は作者の報告。取得成功率や取りこぼし、実際の費用は独立確認していない。国別の利用資格や無料枠の現行条件は提供元で確認が必要。",
+      "repo": "wiskovic/freebie-tracker",
+      "stars": 1,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 442,
+      "language": "Python",
+      "created": "2026-11-11",
+      "updated": "2026-11-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 30,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/KAIBLUEXK/status/2133775386077221236"
+      ],
+      "fetched_at": "2026-12-25T03:29:32.993018+00:00",
+      "path": "entries/other/wiskovic-freebie-tracker.md",
+      "summary": "登録済み情報源を取得し、前回の取得結果との差分を state/last-diff.json に保存する。AI・GPU・クラウド・開発ツール等の情報を分類し、通知対象の変更がある場合にエージェントが提供元の条件を確認する構成。"
     },
     {
       "name": "gavel",
@@ -200174,6 +200535,37 @@
       "fetched_at": "2026-12-21T19:45:57.007500+00:00",
       "path": "entries/prompt-design/joasasantos-offensive-ai-agent-prompts.md",
       "summary": "READMEでは、セキュリティ分野別のプロンプト、8種類のインストール可能なSkills、Claude Codeとopencode向けのMCP設定を提供すると説明している。対象分野としてWeb/API、Active Directory、クラウド、リバースエンジニアリング、SOCなどを挙げている。"
+    },
+    {
+      "name": "AI Paper Checking",
+      "genre": "prompt-design",
+      "url": "https://github.com/zlab-princeton-internal/ai-paper-checking",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある複数Agentによる並列チェック、チェック対象の詳細、中英双語の審査報告書についてはREADMEに記載がなく、未確認。Claude Code以外のエージェントでの品質比較結果も記載されていない。",
+      "repo": "zlab-princeton-internal/ai-paper-checking",
+      "stars": 334,
+      "forks": 37,
+      "open_issues": 0,
+      "size_kb": 38,
+      "language": "unknown",
+      "created": "2026-04-05",
+      "updated": "2026-05-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2133629467398750530"
+      ],
+      "fetched_at": "2026-12-25T03:28:31.837001+00:00",
+      "path": "entries/prompt-design/zlab-princeton-internal-ai-paper-checking.md",
+      "summary": "学術的な機械学習論文をチェックするためのプロンプト集。Claude Codeから英語版と中国語版のプロンプトを読み込ませて利用する。"
     },
     {
       "name": "Moyu（摸鱼）",
@@ -224048,6 +224440,22 @@
       "path": "articles/2026-11-18-author-blender-minimax-h3-ic.md"
     },
     {
+      "name": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "genre": "video-gen",
+      "url": "https://arxiv.org/abs/2612.27215",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133558331033940378"
+      ],
+      "fetched_at": "2026-12-25T03:25:47.680633+00:00",
+      "path": "articles/2026-12-16-author-causal-parallel-decoding-distillation-for-few-step-autoregressive-video-generati.md"
+    },
+    {
       "name": "CinemaDrop 4.4.0–4.4.1 リリースノート",
       "genre": "video-gen",
       "url": "https://www.cinemadrop.com/release-notes",
@@ -225956,6 +226364,25 @@
       "summary": "公式READMEはSulphur 3をMiniMax H3ベースの動画生成モデルと説明している。投稿者はNSFW向けの全量微調整モデルで、特定の表現を改善したと述べているが、その効果は独立に確認していない。"
     },
     {
+      "name": "Suno adds Kling 4.5, HappyWan and Seedance 2.5 to its MCP",
+      "genre": "video-gen",
+      "url": "https://www.aimusicpreneur.com/ai-tools-news/suno-mcp-kling-4-5-happywan-seedance-2-5-video-models-december-2026/",
+      "published": "2026-12-16",
+      "author": "Christopher Wieduwilt",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル別の料金・歌唱同期の挙動・生成時間は著者が参照したMCPモデル一覧の報告。公開Suno公式ページでは各新モデルの詳細料金を確認できない。Web版での選択可否も未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133809766740738129"
+      ],
+      "fetched_at": "2026-12-25T03:27:11.777728+00:00",
+      "path": "articles/2026-12-16-christopher-wieduwilt-suno-adds-kling-4.5-happywan-and-seedance-2.5-to-its-mcp.md"
+    },
+    {
       "name": "Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos",
       "genre": "video-gen",
       "url": "https://eyeline-labs.github.io/Swivel",
@@ -226668,6 +227095,23 @@
       "source_post": "https://x.com/julienaiart/status/2118896078670143797",
       "amplifiers": [],
       "path": "articles/2026-11-07-julienaiart-1980s-ova-lora.md"
+    },
+    {
+      "name": "推出 Eleven Lipsync：我们的首个唇形同步模型",
+      "genre": "video-gen",
+      "url": "https://elevenlabs.io/zh/blog/eleven-lipsync",
+      "published": "2026-12-17",
+      "author": "Eric Michaelis",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2133809766740738129"
+      ],
+      "fetched_at": "2026-12-25T03:26:12.945930+00:00",
+      "path": "articles/2026-12-17-eric-michaelis-eleven-lipsync.md"
     },
     {
       "name": "物語からキービジュアルを作り、Kling 4.5で動かす制作例",
