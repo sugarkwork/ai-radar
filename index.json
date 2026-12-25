@@ -1,5 +1,5 @@
 {
-  "count": 8925,
+  "count": 8945,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41033,6 +41033,22 @@
       "path": "articles/2026-10-24-bober_smart-6-ai-832-x.md"
     },
     {
+      "name": "7 Simple, Yet Powerful, Video Editing Tricks for Every Editor",
+      "genre": "article",
+      "url": "https://blog.frame.io/2022/10/03/7-simple-video-editing-tricks/",
+      "published": "2022-10-03",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2136352954919837818"
+      ],
+      "fetched_at": "2026-12-25T16:47:16.788412+00:00",
+      "path": "articles/2022-10-03-author-7-simple-yet-powerful-video-editing-tricks-for-every-editor.md"
+    },
+    {
       "name": "96GB M5 UltraでQwen 3.8 Flash NextをSushiで実行した報告",
       "genre": "article",
       "url": "https://www.reddit.com/r/MacStudio/comments/1x3z21b/qwen_38_flash_next_on_m5u_96gb_at_90_tks_sushi/",
@@ -56109,6 +56125,24 @@
       "path": "articles/2026-12-21-author-logfire-mcp-ghsa-rgqf-mf77-7rcf.md"
     },
     {
+      "name": "LongCat Video Avatar 1.6をComfyUIで使う手順と構成",
+      "genre": "article",
+      "url": "https://comfyui-wiki.com/en/news/2026-11-19-longcat-avatar-comfyui",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ComfyUI Wikiは非公式のコミュニティ運営サイトです。記事中の導入・動作説明とRTX 4090の速度値は記事およびノード作者の記述であり、ここでは独立した実機再現をしていません。ノード作者のREADMEには、音声のボーカル分離がなく、音楽が混ざると口の同期が崩れる場合があること、2話者生成が未対応であることなど、記事にない制限も記載されています。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123682843134169215"
+      ],
+      "fetched_at": "2026-12-25T16:42:29.425926+00:00",
+      "path": "articles/2026-11-19-author-longcat-video-avatar-1.6-comfyui.md"
+    },
+    {
       "name": "Looking bad: The gaze of a neutral audience during blame receipt increases humiliation (but not other emotional responses) via social image threat",
       "genre": "article",
       "url": "https://doi.org/10.1371/journal.pone.0363969",
@@ -56432,6 +56466,24 @@
       ],
       "fetched_at": "2026-12-22T10:37:38.051203+00:00",
       "path": "articles/2026-10-03-author-moira-mass-oriented-indexing-with-ragged-attention-for-long-context-decoding.md"
+    },
+    {
+      "name": "MOSS-Image SFTを4ステップで使うeDMD蒸留LoRAの手順と評価",
+      "genre": "article",
+      "url": "https://comfyui-wiki.com/en/news/2026-11-19-moss-4step-edmd-lora",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成速度・画質・文字描画の数値は記事および配布者が述べた測定結果で、独立した包括的検証ではない。記事は限定的なユーザー比較にも触れるが、その条件や再現性はここでは確認できていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123682843134169215"
+      ],
+      "fetched_at": "2026-12-25T16:42:02.689065+00:00",
+      "path": "articles/2026-11-19-author-moss-image-sft-4-edmd-lora.md"
     },
     {
       "name": "MOS一部サーバーへの不正アクセスと緊急メンテナンスに関する公式発表",
@@ -60179,6 +60231,24 @@
       "path": "articles/2026-11-06-author-p-h3-image-comfyui.md"
     },
     {
+      "name": "PAN 2をComfyUIでネイティブ実行する手順と設定",
+      "genre": "article",
+      "url": "https://comfyui-wiki.com/en/news/2026-11-16-pan2-native-comfyui",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "RTX 5090での速度やメモリ削減などの数値は記事とPR投稿者の報告であり、独立した実測としては確認していない。記事は非公式のコミュニティWiki。記事本文には後日追加されたFastPAN2情報も含まれるため、PAN 2本体の手順と区別する。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123682843134169215"
+      ],
+      "fetched_at": "2026-12-25T16:43:19.476217+00:00",
+      "path": "articles/2026-11-16-author-pan-2-comfyui.md"
+    },
+    {
       "type": "article",
       "name": "PFNの翻訳特化LLM「PLaMo 3 Translate」をスマホ・Windows・Mac・Linuxに入れる方法",
       "genre": "article",
@@ -62887,6 +62957,22 @@
       ],
       "fetched_at": "2026-12-22T19:39:36.999714+00:00",
       "path": "articles/2018-10-11-author-scriptnotes-ep-370-two-things-at-the-same-time-transcript.md"
+    },
+    {
+      "name": "Scriptnotes, Ep 402: How Do You Like Your Stakes? Transcript",
+      "genre": "article",
+      "url": "https://johnaugust.com/2019/scriptnotes-ep-402-how-do-you-like-your-stakes-transcript",
+      "published": "2019-05-30",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2136352954919837818"
+      ],
+      "fetched_at": "2026-12-25T16:47:27.840284+00:00",
+      "path": "articles/2019-05-30-author-scriptnotes-ep-402-how-do-you-like-your-stakes-transcript.md"
     },
     {
       "name": "Scriptnotes, Ep 408: Rolling Dice, Transcript",
@@ -66455,6 +66541,24 @@
       ],
       "fetched_at": "2026-12-23T09:50:48.778133+00:00",
       "path": "articles/2026-08-05-author-winklink-a-decentralized-data-service-network-on-tron.md"
+    },
+    {
+      "name": "Watch: 4 Ways 'The Babadook' Brilliantly Uses Classic Techniques to Create Suspense",
+      "genre": "article",
+      "url": "https://nofilmschool.com/2018/06/how-build-tension-babadook",
+      "published": "2018-06-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の作品描写と効果の説明はNo Film Schoolによる分析。独立した検証や実用効果の測定は確認していない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ahab_developer/status/2136352954919837818"
+      ],
+      "fetched_at": "2026-12-25T16:46:48.855115+00:00",
+      "path": "articles/2018-06-18-author-watch-4-ways-the-babadook-brilliantly-uses-classic-techniques-to-create-suspense.md"
     },
     {
       "name": "We Benchmarked Coding Agent Harnesses. Thinking Harder Beat All of Them.",
@@ -95971,6 +96075,37 @@
       "summary": "Claude Codeの4役割のエージェントパイプラインで、トピック、研究論文、数学概念をもとにManim Communityでアニメーションを構成・レンダリングする。出力は動画に加え、ストーリーボード、シーンごとのPythonファイル、ナレーション原稿、summary.md。READMEではライブアクション映像、フレ"
     },
     {
+      "name": "Phimacs",
+      "genre": "coding-agent",
+      "url": "https://github.com/offline-ant/phimacs",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではLinuxのみ、Pi 1.5.2でテスト済みと説明されています。また、READMEの手順はmainブランチ向けで、v0.1.0リリースには掲載機能の一部がないと記載されています。実機での動作は独立確認していません。",
+      "repo": "offline-ant/phimacs",
+      "stars": 10,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 8451,
+      "language": "Emacs Lisp",
+      "created": "2026-11-17",
+      "updated": "2026-11-19",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 37,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123672739886100489"
+      ],
+      "fetched_at": "2026-12-25T16:35:54.620116+00:00",
+      "path": "entries/coding-agent/offline-ant-phimacs.md",
+      "summary": "Emacs上でPiコーディングエージェントを扱うための構成です。エージェントの継続実行、プロジェクトごとの作業スペース、workerへのタスク委任、共有ターミナルなどを追加します。任意機能としてブラウザー操作、音声入力・読み上げ等のパッケージも案内されています。"
+    },
+    {
       "name": "Pi Tavily Web Search & Extract Extension",
       "genre": "coding-agent",
       "url": "https://github.com/shaftoe/pi-tavily-tools",
@@ -96775,6 +96910,37 @@
       "summary": "READMEによると、CadQueryによるパラメトリックなコードCAD向けに、要件分析と部品分解、CadQueryコード生成、Assemblyの拘束配置、STL・STEPなどへのエクスポート、Gitによる設計版管理を支援する5つのスキルを含む。README記載の機能説明であり、実機での生成品質や製造適合性は確認してい"
     },
     {
+      "name": "hushface",
+      "genre": "coding-agent",
+      "url": "https://github.com/timqian/hushface",
+      "repo": "timqian/hushface",
+      "license": "MIT",
+      "stars": 6,
+      "language": "Shell",
+      "created": "2026-11-18",
+      "updated": "2026-11-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 76,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではモデルとLoRAの利用条件・ライセンスは確認できない。モデルの初回取得には約22 GBのダウンロードが必要で、記載の対応条件はApple Silicon搭載Mac、macOS 13以上、空きメモリ22 GB以上、モデル用ディスク容量と追加10 GB。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123672739886100489"
+      ],
+      "fetched_at": "2026-12-25T16:35:08.372306+00:00",
+      "path": "entries/coding-agent/timqian-hushface.md",
+      "summary": "READMEによると、PiとQwen3.8-27BのPi向けLoRAをllama.cppでローカル実行するコーディングエージェント環境を用意する。hushfaceで起動し、Piの引数も渡せる。サーバーの起動・停止・状態確認、ログ表示、診断、モデル取得元の選択などのコマンドがある。"
+    },
+    {
       "name": "pi-unhappy-index",
       "genre": "coding-agent",
       "url": "https://github.com/G36maid/pi-unhappy-index",
@@ -97416,6 +97582,37 @@
       "fetched_at": "2026-12-21T23:17:36.424499+00:00",
       "path": "entries/coding-agent/akurganow-pegboard.md",
       "summary": "コーディングエージェント向けに、設計レビュー、認知負荷の分析、情報源の検証、技術文書の文章規律、TOC思考プロセス、TRIZによるトレードオフ解決などのプラグインを提供する。"
+    },
+    {
+      "name": "pi-debugger",
+      "genre": "coding-agent",
+      "url": "https://github.com/yiyabo/pi-debugger",
+      "repo": "yiyabo/pi-debugger",
+      "license": "MIT",
+      "stars": 3,
+      "language": "TypeScript",
+      "created": "2026-11-17",
+      "updated": "2026-11-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 69,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・対応言語・設定例はリポジトリREADMEの記載に基づきます。独立した実機検証は確認していません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123672739886100489"
+      ],
+      "fetched_at": "2026-12-25T16:36:08.213995+00:00",
+      "path": "entries/coding-agent/yiyabo-pi-debugger.md",
+      "summary": "Pi coding agent向けのDAPおよびV8 Inspectorパッケージです。READMEは、JavaScript/TypeScript、Python、Go、Rust、C/C++、Swift、Zig、.NET、Rubyで、変数、条件付きブレークポイント、コールスタック、watch式、メモリ、逆アセンブルを調べ"
     },
     {
       "name": "pi-persistent",
@@ -120067,6 +120264,30 @@
       "summary": "ComfyUI向けのMiniMax H3 Imageモデルファイル一式。モデルカードはText-to-Imageモデルとして分類し、Image Edit、Text to Image、Character Swapのワークフローを掲載している。"
     },
     {
+      "name": "MiniMax H3-Image GGUF",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Hearthscale/MiniMax-H3-Image-GGUF",
+      "model": "Hearthscale/MiniMax-H3-Image-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布ページにある量子化別の品質評価と速度値は配布者の記載で、独立測定としては確認していない。元モデルのCommunity License Agreementには利用地域等の制限があると案内されているため、利用前に条件を確認する必要がある。",
+      "downloads": 720273,
+      "likes": 32,
+      "created": "2026-11-10",
+      "updated": "2026-11-10",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123682843134169215"
+      ],
+      "fetched_at": "2026-12-25T16:42:33+00:00",
+      "path": "models/image-gen/hearthscale-minimax-h3-image-gguf.md",
+      "summary": "配布ページでは、MiniMax H3-Imageのpruned diffusion transformerをGGUFに量子化したファイルとして案内。元モデルはテキストからの画像生成と画像編集に対応し、最大16メガピクセル、蒸留時の6ステップ利用と説明されている。"
+    },
+    {
       "name": "MiniMax-H3-Image",
       "genre": "image-gen",
       "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
@@ -129619,6 +129840,25 @@
       "risk_notes": "性能・価格優位の数値（467x cheaper 等）はベンダー自身の掲載で、独立した比較検証は確認していない",
       "path": "links/link-service/scaledown-ai.md",
       "summary": "分類・抽出・要約・圧縮という単機能に絞った小型モデル（SLM）を API で提供するサービス。フロンティアモデルに頼らず、決まった処理を大量に安く流す用途を狙う。"
+    },
+    {
+      "name": "SciSpace",
+      "genre": "link-service",
+      "url": "https://scispace.com/",
+      "pricing": "freemium",
+      "pricing_detail": "公式料金ページにBasic $0/月、Premiumは月払い$20/月または年払い換算$12/月と記載。料金・プラン内容は確認時点の表示。",
+      "signup_required": "不明。公式ページにSign up導線はあるが、無料機能の利用に登録が必須かは確認できず。",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rosemoni18/status/2123660823109501049"
+      ],
+      "fetched_at": "2026-12-25T16:37:46Z",
+      "path": "links/link-service/scispace.com-scispace.md",
+      "summary": "研究論文の発見、分析、執筆を支援するSciSpaceのウェブサービス。"
     },
     {
       "name": "StepThesis 阶跃科研助力计划",
@@ -157169,6 +157409,37 @@
       "summary": "READMEによると、サービスへのリンク、検索、天気や時刻などのウィジェットをまとめられる。Dockerコンテナの状態・統計表示とラベルによるサービス自動検出に対応する。テーマ、CSS・JavaScript、レイアウトを設定できる。"
     },
     {
+      "name": "Anki",
+      "genre": "other",
+      "url": "https://github.com/ankitects/anki",
+      "repo": "ankitects/anki",
+      "license": "unknown",
+      "stars": 33726,
+      "language": "Rust",
+      "created": "2012-12-21",
+      "updated": "2026-12-24",
+      "forks": 3533,
+      "open_issues": 673,
+      "commits_30d": 40,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 56246,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはLICENSEへのリンクを示すだけで、ライセンス条件は添付内容から確認できない。ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123694334302175540"
+      ],
+      "fetched_at": "2026-12-25T16:37:19.109587+00:00",
+      "path": "entries/other/ankitects-anki.md",
+      "summary": "公式READMEによると、Ankiは間隔反復プログラム。"
+    },
+    {
       "name": "Meetily",
       "genre": "other",
       "url": "https://github.com/Zackriya-Solutions/meetily",
@@ -158069,6 +158340,37 @@
       "summary": "リポジトリをAI向けの単一ファイルにまとめる。ファイル別・全体のトークン数を表示し、対象の絞り込みやTree-sitterによるコード圧縮を指定できる。"
     },
     {
+      "name": "Loyalsoldier/clash-rules",
+      "genre": "other",
+      "url": "https://github.com/Loyalsoldier/clash-rules",
+      "repo": "Loyalsoldier/clash-rules",
+      "license": "GPL-3.0",
+      "stars": 29874,
+      "language": "unknown",
+      "created": "2020-07-30",
+      "updated": "2026-12-24",
+      "forks": 2235,
+      "open_issues": 16,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 166806,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではルールセットの対象をClash Premiumカーネル利用環境としている。元投稿にあるSurgeなど他クライアントへの対応は、このリポジトリのREADMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123663128520958126"
+      ],
+      "fetched_at": "2026-12-25T16:40:19.723031+00:00",
+      "path": "entries/other/loyalsoldier-clash-rules.md",
+      "summary": "Clash Premium向けのルールセットを提供。READMEには直連、代理、広告、プライベートネットワーク、Apple、iCloud、Google、GFWList、TelegramのIPアドレスなどのルールファイルが記載されている。"
+    },
+    {
       "name": "LeRobot",
       "genre": "other",
       "url": "https://github.com/huggingface/lerobot",
@@ -158284,6 +158586,37 @@
       "fetched_at": "2026-12-25T05:20:47.832551+00:00",
       "path": "entries/other/getredash-redash.md",
       "summary": "ブラウザーでSQL・NoSQLクエリを編集し、可視化をドラッグ＆ドロップで作成してダッシュボードにまとめられる。共有URL、定期更新、データ変化のアラート、REST APIを提供するとREADMEは説明している。"
+    },
+    {
+      "name": "blackmatrix7/ios_rule_script",
+      "genre": "other",
+      "url": "https://github.com/blackmatrix7/ios_rule_script",
+      "repo": "blackmatrix7/ios_rule_script",
+      "license": "GPL-2.0",
+      "stars": 28783,
+      "language": "JavaScript",
+      "created": "2020-06-30",
+      "updated": "2026-10-27",
+      "forks": 4179,
+      "open_issues": 77,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 15,
+      "size_kb": 4561342,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは内容を学習・研究目的に限定し、利用後24時間以内の削除を求めています。API由来のGPL-2.0表示との関係を含め、利用条件は確認してください。READMEはルールの正確性・有効性を保証しないとしています。対象リポジトリはアーカイブ済みです。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123663128520958126"
+      ],
+      "fetched_at": "2026-12-25T16:40:47.630667+00:00",
+      "path": "entries/other/blackmatrix7-ios_rule_script.md",
+      "summary": "各プラットフォーム向けの分流ルール、書き換えルール、スクリプトを集約しています。READMEでは、ルールの分類例として分流ルールと書き換えルールを挙げ、スクリプト例としてアプリのサインインや広告関連などを掲載しています。"
     },
     {
       "name": "TanStack Table",
@@ -159762,6 +160095,37 @@
       "fetched_at": "2026-11-23T03:12:32.687808+00:00",
       "path": "entries/other/magicuidesign-magicui.md",
       "summary": "READMEでは、デザインエンジニア向けのUIライブラリと説明されています。機能や収録コンポーネントの詳細は、READMEからリンクされた公式ドキュメントを参照してください。"
+    },
+    {
+      "name": "中国程序员容易发音错误的单词",
+      "genre": "other",
+      "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation",
+      "repo": "shimohq/chinese-programmer-wrong-pronunciation",
+      "license": "unknown",
+      "stars": 23381,
+      "language": "JavaScript",
+      "created": "2017-02-15",
+      "updated": "2026-09-11",
+      "forks": 1585,
+      "open_issues": 141,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1112,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにはライセンスの記載が確認できず、GitHub APIでもライセンスはunknown。利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123694334302175540"
+      ],
+      "fetched_at": "2026-12-25T16:37:53.247410+00:00",
+      "path": "entries/other/shimohq-chinese-programmer-wrong-pronunciation.md",
+      "summary": "技術用語や一般語の英音・米音表記、誤りやすい発音、中文释义を一覧で参照できる。READMEには単語ごとの発音音声リンクもある。"
     },
     {
       "name": "ChartDB",
@@ -165499,6 +165863,37 @@
       "summary": "HGhubはプラグインを通じてコンテンツを接続する動画プレイヤーです。READMEによると、複数ソースの閲覧・検索、HLSおよび通常動画の再生、再生経路・画質・解析器の切替、ローカルのお気に入り・視聴履歴・続きから再生する位置の管理に対応します。プラグイン経由でライブ配信、情報フィード、画像・文章コンテンツも接続できま"
     },
     {
+      "name": "Earthworm",
+      "genre": "other",
+      "url": "https://github.com/cuixueshe/earthworm",
+      "repo": "cuixueshe/earthworm",
+      "license": "AGPL-3.0",
+      "stars": 11378,
+      "language": "TypeScript",
+      "created": "2024-01-11",
+      "updated": "2026-11-30",
+      "forks": 1383,
+      "open_issues": 9,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 217561,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123694334302175540"
+      ],
+      "fetched_at": "2026-12-25T16:37:59.843738+00:00",
+      "path": "entries/other/cuixueshe-earthworm.md",
+      "summary": "英文を文単位でタイピングし、ディクテーション形式で練習するオープンソースの英語学習Webアプリ。READMEは、単語単位ではなく文全体を入力する練習を中心機能として説明している。"
+    },
+    {
       "name": "Everything Project",
       "genre": "other",
       "url": "https://github.com/HeyPuter/everything",
@@ -170104,6 +170499,37 @@
       "summary": "スクロール位置に応じて要素を異なる速度で移動させる。要素別・画面幅別の速度、中央配置、横方向の動作、スクロール対象の指定を設定できる。"
     },
     {
+      "name": "ACL4SSR",
+      "genre": "other",
+      "url": "https://github.com/ACL4SSR/ACL4SSR",
+      "repo": "ACL4SSR/ACL4SSR",
+      "license": "CC-BY-SA-4.0",
+      "stars": 7109,
+      "language": "Python",
+      "created": "2023-03-23",
+      "updated": "2026-12-19",
+      "forks": 2043,
+      "open_issues": 123,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 50,
+      "size_kb": 42070,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはルールの効果や互換性を作者側の説明として記載しており、独立した動作確認は未実施。ルール適用時の実際の挙動は利用ソフトと設定に依存する。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123663128520958126"
+      ],
+      "fetched_at": "2026-12-25T16:39:53.136961+00:00",
+      "path": "entries/other/acl4ssr-acl4ssr.md",
+      "summary": "READMEによると、SSR向けACL、Clashルール断片、広告・追跡関連、国内外の接続先振り分けに使うルールを提供する。Clash、Quantumult、Loon、Surge、Surfboardなどを変換元・変換先として列挙している。"
+    },
+    {
       "repo": "nuxt/ui",
       "name": "Nuxt UI",
       "genre": "other",
@@ -170290,6 +170716,37 @@
       "fetched_at": "2026-11-11T20:08:22.531588+00:00",
       "path": "entries/other/veltman-flubber.md",
       "summary": "SVGパス文字列または[x, y]点列を入力に、形状間の補間関数を作成する。円・矩形への変形、単一形状と複数形状の分割・結合、複数形状同士の補間、点列からSVGパス文字列への変換などのAPIがある。READMEによれば、補間は「best-guess」であり、穴や複数形状を含むパス文字列では最初の外側形状以外は無視される"
+    },
+    {
+      "name": "Custom_OpenClash_Rules",
+      "genre": "other",
+      "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+      "repo": "Aethersailor/Custom_OpenClash_Rules",
+      "license": "CC-BY-SA-4.0",
+      "stars": 6955,
+      "language": "Shell",
+      "created": "2024-01-04",
+      "updated": "2026-12-25",
+      "forks": 1438,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 25418,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、中国本土でのアクセス・取得・利用を禁止すると記載。また、利用者は研究終了後24時間以内に素材を削除するよう求めている。DNS漏えい防止は設定だけで保証されず、README記載の条件下で実際にテストする必要がある。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123663128520958126"
+      ],
+      "fetched_at": "2026-12-25T16:40:19.668644+00:00",
+      "path": "entries/other/aethersailor-custom_openclash_rules.md",
+      "summary": "OpenClash向けの設定・拡張リソースを提供する。READMEは、セットアップ文書、サブスクリプション変換テンプレート、YAML設定、ルールファイル、リモート上書きモジュール、補助スクリプトを列挙している。各リソースは個別に利用できると説明されている。"
     },
     {
       "name": "Faraday",
@@ -171803,6 +172260,37 @@
       "fetched_at": "2026-11-26T21:13:19.771621+00:00",
       "path": "entries/other/scriptscat-scriptcat.md",
       "summary": "READMEでは、Tampermonkeyスクリプトとの互換性、スクリプトのクラウド同期と購読、バックグラウンド実行や定期実行、拡張API、コードエディターとデバッグ機能を案内している。隔離環境や権限管理も備えると配布者は説明している。これらはREADMEの記述であり、独立した動作検証ではない。"
+    },
+    {
+      "name": "MetaCubeX/meta-rules-dat",
+      "genre": "other",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat",
+      "repo": "MetaCubeX/meta-rules-dat",
+      "license": "GPL-3.0",
+      "stars": 5965,
+      "language": "Go",
+      "created": "2023-03-07",
+      "updated": "2026-12-25",
+      "forks": 834,
+      "open_issues": 105,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 113724,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは毎日更新と説明していますが、提示された取得情報では直近30日・90日のコミットはいずれも6件です。更新頻度の説明と取得時点の実績は区別してください。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123663128520958126"
+      ],
+      "fetched_at": "2026-12-25T16:39:58.877441+00:00",
+      "path": "entries/other/metacubex-meta-rules-dat.md",
+      "summary": "mihomo と sing-box 向けの GeoIP、GeoSite、ASN データベースおよびルールセットを自動構築する。READMEには配布ファイルとsha256sum検証ファイル、mihomoのrule-provider・DNS・ルール設定例が掲載されている。"
     },
     {
       "name": "PokéRogue",
@@ -173504,6 +173992,37 @@
       "fetched_at": "2026-12-21T18:47:02.619726+00:00",
       "path": "entries/other/stemdeckapp-stemdeck.md",
       "summary": "公式READMEによると、音源を最大6つ（ボーカル、ドラム、ベース、ギター、ピアノ、その他）のステムに分離し、各トラックのミュート・ソロ・速度変更・ループ・キー変更などを行えます。音声ファイルを読み込めます。設定の「Experimental」でオンライン検索を有効にすると、曲の検索やリンクの貼り付けもできます。READ"
+    },
+    {
+      "name": "Sukka Ruleset",
+      "genre": "other",
+      "url": "https://github.com/SukkaW/Surge",
+      "repo": "SukkaW/Surge",
+      "license": "AGPL-3.0",
+      "stars": 4846,
+      "language": "TypeScript",
+      "created": "2020-12-21",
+      "updated": "2026-12-24",
+      "forks": 341,
+      "open_issues": 4,
+      "commits_30d": 47,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7634,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、一部の公共プロキシサービスでは第三者ルールの利用によりSLAやサポートが失われる場合があるとして、各サービスの規約確認を求めています。また、List/ip/china_ip.confのみCC BY-SA 2.0で、その他はAGPL-3.0と記載されています。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123663128520958126"
+      ],
+      "fetched_at": "2026-12-25T16:41:02.194539+00:00",
+      "path": "entries/other/sukkaw-surge.md",
+      "summary": "Surge、Mihomo、Clash Premium、sing-box、Surfboard for Android、Stash向けのルールセットを提供。READMEには広告・プライバシー保護・マルウェア・フィッシング対策、速度測定、CDN、ストリーミングサービスなどのルール例があります。作者は広告ブロック用ルールについ"
     },
     {
       "name": "Aliens Eye",
