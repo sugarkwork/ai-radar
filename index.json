@@ -1,5 +1,5 @@
 {
-  "count": 9002,
+  "count": 9007,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -20577,6 +20577,24 @@
       "fetched_at": "2026-12-15T07:00:49Z",
       "path": "models/3d-motion/comfy-org-direct3d-v3.md",
       "summary": "ComfyUI向けに再パッケージされたDirect3D-v3モデル。ページはImage-to-3Dモデルとして分類している。"
+    },
+    {
+      "name": "DotsのサブエージェントとBlenderでキャラクターを3D化した事例",
+      "genre": "3d-motion",
+      "url": "https://x.com/tetumemo/status/2132595679222812946",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Dotsから指定モデルをサブエージェントで利用できること、Codex利用枠を消費しないこと、制作結果の品質は投稿者の報告であり、独立確認できていない。再現に必要な設定や制作手順も投稿からは確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2133317536955711777"
+      ],
+      "fetched_at": "2026-12-25T18:06:23.190802+00:00",
+      "path": "articles/2026-12-14-author-dots-blender-3d.md"
     },
     {
       "name": "DreamBooth3D: Subject-Driven Text-to-3D Generation",
@@ -74804,6 +74822,37 @@
       "summary": "Git の差分を読み、変更ファイルを設定可能な LLM に送り、行単位のレビューコメントを生成する CLI です。エージェントはファイル全体の読み取りやコードベース検索、他の変更ファイルの確認ができると README にあります。ocr scan ではファイル全体もレビューできます。"
     },
     {
+      "name": "Shannon",
+      "genre": "coding-agent",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "repo": "KeygraphHQ/shannon",
+      "license": "AGPL-3.0",
+      "stars": 55213,
+      "language": "TypeScript",
+      "created": "2025-09-27",
+      "updated": "2026-12-21",
+      "forks": 6510,
+      "open_issues": 32,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 46,
+      "size_kb": 96308,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Venomz0_/status/2133268876745924686"
+      ],
+      "fetched_at": "2026-12-25T18:04:39.745083+00:00",
+      "path": "entries/coding-agent/keygraphhq-shannon.md",
+      "summary": "WebアプリとそのAPIを対象に、ソースコードから攻撃経路を探し、ブラウザー自動化やコマンドラインツールを使って稼働中のアプリケーションへ実際の攻撃を試みる自律型AIペネトレーションテストエージェント。READMEでは、動作するPoCを得た脆弱性だけを最終レポートに含めると説明している。"
+    },
+    {
       "name": "Obsidian Agent Skills",
       "genre": "coding-agent",
       "url": "https://github.com/obsidianmd/obsidian-skills",
@@ -86556,6 +86605,37 @@
       "fetched_at": "2026-12-23T19:18:29.424089+00:00",
       "path": "entries/coding-agent/sunghwan0112-spritecast.md",
       "summary": "公式READMEは、Claude Code skillとして、イラストからゲーム用2Dスプライトを作る機能を説明している。アイソメトリックまたは横スクロール視点、ペイント調またはピクセルアートに対応し、歩行・戦闘・詠唱などの動きや各フレームの影を作ると記載。これらはREADMEにある作者の説明で、独立した品質評価ではな"
+    },
+    {
+      "name": "Claude photo sorter",
+      "genre": "coding-agent",
+      "url": "https://github.com/kairothq/claude-photo-sorter",
+      "repo": "kairothq/claude-photo-sorter",
+      "license": "MIT",
+      "stars": 656,
+      "language": "Python",
+      "created": "2026-11-03",
+      "updated": "2026-11-14",
+      "forks": 134,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 15221,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "1,000枚あたり約4分という速度はREADMEの記載で、独立した実測値ではありません。Jev利用時の料金は「ファイルごとに課金、約980トークン」とされますが、具体的な単価はREADMEにありません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Ryrenz/status/2123719251508822250"
+      ],
+      "fetched_at": "2026-12-25T18:17:03.253902+00:00",
+      "path": "entries/coding-agent/kairothq-claude-photo-sorter.md",
+      "summary": "写真・動画をフォルダーに分類し、同一コピー、連写、再保存されたスクリーンショットを_Reviewへ整理します。スクリーンショットはピクセル比較も行うとREADMEに記載されています。分類結果の閲覧・移動ができるローカルダッシュボードと、sorted.csv・duplicates.csvを出力します。"
     },
     {
       "name": "Antigravity / Gemini CLI Skills Repository",
@@ -151317,6 +151397,37 @@
       "fetched_at": "2026-12-15T07:51:32.439426+00:00",
       "path": "models/model-serving/nex-agi-nex-n2.6.md",
       "summary": "Nex-AGIは、Nex-N2.6をGLM-5.3-Flashを基にしたマルチモーダルなエージェント向けモデルと説明しており、コンピューター操作、コーディング、ツールを使う長いタスク向けとしている。ページ記載のOSWorldなどのスコアや内部評価は提供者の報告値であり、独立実測ではない。"
+    },
+    {
+      "name": "NexteraBERTv2.cpp",
+      "genre": "model-serving",
+      "url": "https://github.com/Rikka-Botan/NexteraBERTv2.cpp",
+      "repo": "Rikka-Botan/NexteraBERTv2.cpp",
+      "license": "MIT",
+      "stars": 0,
+      "language": "C++",
+      "created": "2026-12-18",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 482,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/peony__snow/status/2136056757114089475"
+      ],
+      "fetched_at": "2026-12-25T18:15:33.361723+00:00",
+      "path": "entries/model-serving/rikka-botan-nexterabertv2.cpp.md",
+      "summary": "NexteraBERT v2の量子化GGUFを使い、C++のCPUランタイムで推論できます。READMEには、masked-LM、GLUE/JGLUE分類、MS MARCO文埋め込みの各種モデルに対応するとあります。PythonバインディングやCLIから実行でき、分類ではclassify/logits、埋め込みではen"
     },
     {
       "name": "NousResearch Arete-27B GGUF",
@@ -234093,6 +234204,37 @@
       "fetched_at": "2026-12-25T03:03:04.168197+00:00",
       "path": "entries/video-gen/tin2tin-pallaidium.md",
       "summary": "READMEでは、テキスト・画像・動画を入力とした画像、動画、テキスト、音声の生成を対応表で示している。テキストからの音声合成・音楽生成、ControlNet、OpenPose、Canny、LoRA、バッチ処理、非同期レンダーキューも掲載されている。生成物は指定ディレクトリに保存され、VSEの新しいチャンネルに追加され"
+    },
+    {
+      "name": "H3 Motion Context",
+      "genre": "video-gen",
+      "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
+      "repo": "NikoDemon80/ComfyUI-H3-Motion-Context",
+      "license": "GPL-3.0",
+      "stars": 1572,
+      "language": "Python",
+      "created": "2026-08-07",
+      "updated": "2026-12-25",
+      "forks": 175,
+      "open_issues": 1,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 3707,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Nexusの一部機能（スクロール等）はNodes 2.0で動作しないとREADMEに記載されています。効果に関する記述はREADMEの説明であり、独立した実測結果ではありません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136430712547147781"
+      ],
+      "fetched_at": "2026-12-25T18:18:11.185196+00:00",
+      "path": "entries/video-gen/nikodemon80-comfyui-h3-motion-context.md",
+      "summary": "MiniMax H3のクリップ間で前クリップのlatentを引き継ぎ、映像と音声を連結するComfyUIカスタムノードです。READMEは、Nexusでモデル・プロンプト・クリップ連結・アップスケール・動画作成をまとめて扱えると説明しています。Storyモードでは、アイデアからLLMが連続するクリップ用の脚本・プロンプ"
     },
     {
       "repo": "showheyohtaki/motion-prompt",
