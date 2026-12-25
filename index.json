@@ -1,5 +1,5 @@
 {
-  "count": 9056,
+  "count": 9071,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -21944,6 +21944,30 @@
       "path": "articles/2026-12-13-author-sculpting-a-3d-deepseek-chan-with-only-blender-python-code-and-shipping-it-to-th.md"
     },
     {
+      "name": "Shot Reader 8B",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/voyager-so/shot-reader-8b",
+      "model": "voyager-so/shot-reader-8b",
+      "license": "apache-2.0",
+      "downloads": 953,
+      "likes": 56,
+      "created": "2026-11-19",
+      "updated": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "位置推定は実写で通常数メートル程度ずれ、イベントと経路は弱い項目と作者が説明している。速度やベンチマーク値は作者の掲載値で、独立検証済みの結果ではない。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123734715148714145"
+      ],
+      "fetched_at": "2026-12-25T19:38:19Z",
+      "path": "models/3d-motion/voyager-so-shot-reader-8b.md",
+      "summary": "動画の1ショットを入力し、カメラの高さ・角度・レンズ・動き、被写体の位置や動き、周囲のセット情報をJSONのショットシートとして出力する。3DツールやコーディングエージェントでBlenderシーンを組み立てるための情報として利用できる。"
+    },
+    {
       "name": "Shot Reader v2",
       "genre": "3d-motion",
       "url": "https://huggingface.co/voyager-so/shot-reader-v2",
@@ -33516,6 +33540,37 @@
       "fetched_at": "2026-12-23T09:01:56.298632+00:00",
       "path": "entries/agent-framework/jd-opensource-anydive.md",
       "summary": "READMEによると、音声・テキストでコンピューター操作やロボット操作のタスクを指示し、途中で一時停止・修正・再開できる。Android操作やロボットシミュレーションの手順も掲載されている。"
+    },
+    {
+      "name": "Interactive LLM Powered NPCs",
+      "genre": "agent-framework",
+      "url": "https://github.com/AkshitIreddy/Interactive-LLM-Powered-NPCs",
+      "repo": "AkshitIreddy/Interactive-LLM-Powered-NPCs",
+      "license": "MIT",
+      "stars": 747,
+      "language": "Rust",
+      "created": "2023-06-27",
+      "updated": "2026-10-16",
+      "forks": 74,
+      "open_issues": 11,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 25,
+      "size_kb": 119480,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: X投稿抜粋は2.0をネイティブランタイムとTauri UIの書き換えとして説明する一方、添付READMEの導入手順はPython環境、requirements.txt、SadTalkerのwebui.batを使う構成を示している。対象版の違いは確定できない。 X投稿の抜粋が述べる2.0のネイティブランタイム、Tauri UI、SQLite記憶、20件のプロフィールについて、添付READMEでは確認できません。READMEにはPython 3.10.6、依存パッケージ、SadTalkerの導入手順が記載されており、投稿の説明と実行条件が食い違う可能性があります。対象版の差異は確定できません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133215587761611243"
+      ],
+      "fetched_at": "2026-12-25T19:43:00.499558+00:00",
+      "path": "entries/agent-framework/akshitireddy-interactive-llm-powered-npcs.md",
+      "summary": "添付READMEによると、マイク音声をテキスト化し、キャラクター認識やキャラクター・世界情報を使ってLLM応答を生成し、応答を音声と顔アニメーションに変換してゲーム画面へ統合する構成です。READMEは、ゲーム本体のソース変更や複雑なmod手順なしで動作すると説明していますが、独立した動作確認はありません。"
     },
     {
       "name": "Jev Cookbook",
@@ -52506,6 +52561,24 @@
       "path": "articles/2026-11-06-author-google-gemini-business-profile-tools-are-coming-to-workspace.md"
     },
     {
+      "name": "Google Pro / Ultra 零额外付费跑 3 大开源视频模型：Colab L4 实测 LTX-2.3、MiniMax-H3 与 Wan 2.2",
+      "genre": "article",
+      "url": "https://x.com/i/article/2133209893603864576",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Colab L4での実行結果・速度・消費CCUは著者の報告で、独立検証は確認できていない。Google AIの契約料金や付与CCU、Colabの利用条件は変更される可能性があり、記事記載の金額・利用可能量を現行条件として確認できていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/agentbuff_dev/status/2133217716106666116"
+      ],
+      "fetched_at": "2026-12-25T19:36:53.647424+00:00",
+      "path": "articles/2026-12-16-author-google-pro-ultra-3-colab-l4-ltx-2.3-minimax-h3-wan-2.2.md"
+    },
+    {
       "name": "Google Registry、.eat・.fly・.hereの新ドメインを発表",
       "genre": "article",
       "url": "https://blog.google/products-and-platforms/products/registry/new-google-domains-eat-fly-here/",
@@ -58447,6 +58520,24 @@
       ],
       "fetched_at": "2026-12-24T04:14:07.000840+00:00",
       "path": "articles/2026-12-21-author-miniskydive-pc.md"
+    },
+    {
+      "name": "Minimax H3 Image: 品質画像にはComfyUI標準ノードだけで十分",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1y0mmkb/minimax_h3_image_for_quality_comfyui_builtin/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は18MP画像と4ステップ構成を報告しているが、同じ手順を再現できなかったというコメントも複数ある。品質向上の効果と再現性は独立検証されていない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123734936553472511"
+      ],
+      "fetched_at": "2026-12-25T19:39:20.784933+00:00",
+      "path": "articles/2026-11-19-author-minimax-h3-image-comfyui.md"
     },
     {
       "name": "Minimax H3 Imageのサンプラー62種・スケジューラー16種の比較",
@@ -65905,6 +65996,24 @@
       "path": "articles/2026-10-30-chris-porter-nvidia-things-that-go-beep-in-the-night-agentic-ai-joins-the-search-for-extraterrestria.md"
     },
     {
+      "name": "Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.23751",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "費用とモデル呼び出し時間の削減率、タスク信頼性の維持は論文著者による3つの未見ベンチマークでの報告。独立再現や実運用での一般化は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/gauravsmanola/status/2123737556369932738"
+      ],
+      "fetched_at": "2026-12-25T19:47:35.941120+00:00",
+      "path": "articles/2026-11-18-author-thinking-fast-anywhere-one-system-1-for-the-decision-points-of-any-agent-workflo.md"
+    },
+    {
       "name": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
       "genre": "article",
       "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
@@ -67362,6 +67471,24 @@
       ],
       "fetched_at": "2026-12-25T16:46:48.855115+00:00",
       "path": "articles/2018-06-18-author-watch-4-ways-the-babadook-brilliantly-uses-classic-techniques-to-create-suspense.md"
+    },
+    {
+      "name": "Way faster lossless compression with LLMs",
+      "genre": "article",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "圧縮率・速度・復元の正確性はVoyage AIが記事内で示した評価結果で、独立実測ではない。1GBあたりの時間の一部は小規模データからの推定で、記事は評価セットと実データでの条件も説明している。実利用時の効果や再現性は未確認。投稿の「gzipの約4分の1」は記事で同一条件の比較として確認できず、記事ではilogsが従来型圧縮より遅いこと、モデル約400MB分を圧縮率に含めていないことも記載されている。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133204249127653565"
+      ],
+      "fetched_at": "2026-12-25T19:49:18.732942+00:00",
+      "path": "articles/2026-12-15-author-way-faster-lossless-compression-with-llms.md"
     },
     {
       "name": "We Benchmarked Coding Agent Harnesses. Thinking Harder Beat All of Them.",
@@ -93851,6 +93978,37 @@
       "summary": "自然言語の説明や既存のPNG・SVG・Mermaid・PlantUML図から、GSAP 3タイムラインを使ったアニメーション図を作成するClaude Codeスキル。READMEはMP4、GIF、静的SVG、操作可能なHTMLを出力形式として挙げ、アーキテクチャ図、シーケンス図、フローチャート、概念図、Pythonコー"
     },
     {
+      "name": "ilogs — agentログの圧縮・分類・検索用Pythonパッケージ",
+      "genre": "coding-agent",
+      "url": "https://github.com/voyage-ai/ilogs",
+      "repo": "voyage-ai/ilogs",
+      "license": "Apache-2.0",
+      "stars": 72,
+      "language": "Python",
+      "created": "2026-12-02",
+      "updated": "2026-12-25",
+      "forks": 4,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 71530,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "圧縮比・速度・分類性能・検索性能はREADME掲載の説明値で、独立した実測として確認していない。圧縮はLinux/macOS、Python 3.11以上とCコンパイラが必要。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133204249127653565"
+      ],
+      "fetched_at": "2026-12-25T19:49:45.480135+00:00",
+      "path": "entries/coding-agent/voyage-ai-ilogs.md",
+      "summary": "AIエージェントのログをLLMベースの方式でロスレス圧縮し、元のバイト列に復元するCLIとPython APIを提供する。ログの分類機能もあり、prompt injection、phishingなどのカテゴリで行を抽出できる。検索は初期段階の研究として紹介されている。"
+    },
+    {
       "name": "echan",
       "genre": "coding-agent",
       "url": "https://github.com/shino369/echan",
@@ -97174,6 +97332,35 @@
       "fetched_at": "2026-12-24T10:55:20.076995+00:00",
       "path": "entries/coding-agent/fermionresearch-collider.md",
       "summary": "OpenAI互換サーバーに接続するエージェントCLI。対話セッションや単発タスクの実行、Pythonツールの追加、MCPサーバー接続に対応するとREADMEに記載されています。"
+    },
+    {
+      "name": "Funplay",
+      "genre": "coding-agent",
+      "url": "https://github.com/FunplayAI/Funplay",
+      "repo": "FunplayAI/Funplay",
+      "license": "MIT",
+      "stars": 13,
+      "language": "TypeScript",
+      "created": "2026-04-10",
+      "updated": "2026-07-31",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 8207,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133208024999158202"
+      ],
+      "fetched_at": "2026-12-25T19:44:18.544054+00:00",
+      "path": "entries/coding-agent/funplayai-funplay.md",
+      "summary": "ゲーム開発向けのローカル優先ElectronワークスペースとAIエージェント実行環境を提供する。プロジェクトファイルの読み取り・検索・編集、コマンド実行、永続ターミナル、チェックポイント、ログ確認、ブラウザプレビューを扱える。Unity、Cocos Creator、Cocos4/cocos-cli、Godot向けのエン"
     },
     {
       "name": "muse-doctor",
@@ -141134,6 +141321,37 @@
       "summary": "LiteRTを使ってLLMを実行するオーケストレーション層です。READMEではAndroid、iOS、Web、デスクトップ、IoTへの対応、GPU・NPUアクセラレーション、画像・音声入力、関数呼び出し、複数モデル系列への対応を説明しています。これらは公式READMEの説明であり、ここでは独立した性能検証を示していま"
     },
     {
+      "name": "FlashInfer",
+      "genre": "model-serving",
+      "url": "https://github.com/flashinfer-ai/flashinfer",
+      "repo": "flashinfer-ai/flashinfer",
+      "stars": 7180,
+      "forks": 2032,
+      "open_issues": 2025,
+      "size_kb": 409167,
+      "language": "Cuda",
+      "created": "2023-07-22",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2123718930019807354"
+      ],
+      "fetched_at": "2026-12-25T19:45:54.698786+00:00",
+      "path": "entries/model-serving/flashinfer-ai-flashinfer.md",
+      "summary": "Attention、GEMM、MoE向けの統一APIと複数バックエンドを提供します。READMEはprefill・decode・混合バッチ向けの最適化、KV cache対応、量子化演算、samplingなどを機能として説明しています。対応GPUでも機能ごとに対応状況が異なるとREADMEに注記があります。"
+    },
+    {
       "name": "all-uncensored-ai",
       "genre": "model-serving",
       "url": "https://github.com/51bodila/all-uncensored-ai",
@@ -152848,6 +153066,30 @@
       "summary": "Qwen4-35B-A3Bを基に、日本語回答で英語・中国語などが混ざりにくく、拒否しにくくなるよう改造したUD-Q4_K_XL GGUFモデル。画像用mmproj-BF16.ggufも任意ファイルとして掲載されている。混入抑制や拒否傾向の説明はモデル作者の記述であり、モデルカード記載の評価も作者自身による参考値。"
     },
     {
+      "name": "Qwen4-35B-A3B-FTQ-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/FIT17/Qwen4-35B-A3B-FTQ-GGUF",
+      "model": "FIT17/Qwen4-35B-A3B-FTQ-GGUF",
+      "license": "apache-2.0",
+      "downloads": 4074,
+      "likes": 5,
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード掲載の比較評価は配布者による測定報告で、独立した再現確認は未確認。投稿の「GGUFを全方位で上回る」という一般化は、カードの比較対象・指標・評価条件を超えるため採用説明では断定しない。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/FeitengLi/status/2133220479670374670"
+      ],
+      "fetched_at": "2026-12-25T19:41:34Z",
+      "path": "models/model-serving/fit17-qwen4-35b-a3b-ftq-gguf.md",
+      "summary": "Qwen4-35B-A3BをFTQ形式で量子化したGGUFモデルをローカル推論に利用できる。モデルカードはテキストチャットと画像入力に対応する構成を案内し、MTPによる投機的デコーディングの起動オプションも記載している。"
+    },
+    {
       "name": "Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
@@ -160675,6 +160917,37 @@
       "fetched_at": "2026-12-21T18:45:20.620998+00:00",
       "path": "entries/other/graphiteeditor-graphite.md",
       "summary": "公式READMEでは、ベクター・ラスター画像制作のためのグラフィックスエンジンとして紹介されています。レイヤー合成とノードベースのジェネレーティブデザインを組み合わせた、非破壊編集ワークフローを提供すると説明されています。写真編集、モーショングラフィックス、デジタルペイント、デスクトップパブリッシング、VFX合成はロー"
+    },
+    {
+      "name": "LibreTV",
+      "genre": "other",
+      "url": "https://github.com/LibreSpark/LibreTV",
+      "repo": "LibreSpark/LibreTV",
+      "license": "AGPL-3.0",
+      "stars": 28251,
+      "language": "TypeScript",
+      "created": "2025-04-06",
+      "updated": "2026-12-25",
+      "forks": 32600,
+      "open_issues": 26,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 4575,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある4K再生、広告なし、紹介された作品の視聴可否はREADMEから確認できません。READMEでは利用者が第三者の再生ソースを追加する方式で、コンテンツの合法性は各ソースに委ねると説明されています。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2136406095510073767"
+      ],
+      "fetched_at": "2026-12-25T19:47:02.381384+00:00",
+      "path": "entries/other/librespark-libretv.md",
+      "summary": "複数の動画ソースを検索して結果をまとめ、選んだソースを再生するWebアプリです。READMEにはHLS再生、視聴履歴と再生位置の保存、ライブ/IPTVのM3U購読・チャンネル検索・再生、XMLTV番組表への対応が記載されています。"
     },
     {
       "name": "ScreenToGif",
@@ -177902,6 +178175,37 @@
       "summary": "GPU描画の端末で分割ペイン、保存レイアウト、半透明テーマを利用できる。SSH/SFTP、Git/SVN、補完、AI CLIの活動表示やペイン単位の通知を備えるとREADMEは説明している。"
     },
     {
+      "name": "Linux on Android: GPU-Accelerated Desktop and Home Assistant, No Root",
+      "genre": "other",
+      "url": "https://github.com/mayukh4/linux-android",
+      "repo": "mayukh4/linux-android",
+      "license": "MIT",
+      "stars": 4149,
+      "language": "Shell",
+      "created": "2026-03-01",
+      "updated": "2026-12-09",
+      "forks": 310,
+      "open_issues": 2,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 7771,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Manorgw/status/2133206260895879528"
+      ],
+      "fetched_at": "2026-12-25T19:48:40.602199+00:00",
+      "path": "entries/other/mayukh4-linux-android.md",
+      "summary": "Termux上でAndroid端末にLinuxデスクトップ（XFCE4、LXQt、MATE、KDE Plasma）をセットアップし、Firefox、VLC、SSHなどを利用できます。READMEはSnapdragonのAdreno GPUでTurnipとZinkによるハードウェア加速を説明しています。別スクリプトでHo"
+    },
+    {
       "name": "GuppyLM",
       "genre": "other",
       "url": "https://github.com/arman-bd/guppylm",
@@ -182115,6 +182419,37 @@
       "fetched_at": "2026-12-24T20:37:30.497976+00:00",
       "path": "entries/other/greghesp-ha-bambulab.md",
       "summary": "Bambu Labプリンターの印刷状態、進捗、温度、ファン、AMS・外部スプール、カメラ、印刷操作、HMSエラーなどをHome Assistantへ連携する。READMEにはダッシュボードカードや自動化用機能も記載されている。モデルにより利用できるエンティティは異なる。"
+    },
+    {
+      "name": "Highball",
+      "genre": "other",
+      "url": "https://github.com/gauthierpiarrette/highball",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿ではCounter-Strike 2を含む4タイトルをverifiedとしているが、提供されたREADMEではCounter-Strike 2の個別判定を確認できない。投稿の記載とREADMEで確認できた範囲を区別して扱う。",
+      "repo": "gauthierpiarrette/highball",
+      "stars": 2558,
+      "forks": 119,
+      "open_issues": 132,
+      "size_kb": 23854,
+      "language": "Swift",
+      "created": "2026-08-23",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2123737981676605762"
+      ],
+      "fetched_at": "2026-12-25T19:45:56.735001+00:00",
+      "path": "entries/other/gauthierpiarrette-highball.md",
+      "summary": "Apple Silicon搭載MacでWindowsゲームを動かすため、Wineやグラフィックスエンジンをセットアップし、SteamやEpicのライブラリを扱うmacOSアプリとCLI。公開互換性データベースにはゲームごとの判定や推奨レンダラーが掲載され、READMEでは検証済み実行、コミュニティ報告、機械生成予測を区"
     },
     {
       "name": "3DGRUT",
@@ -191871,6 +192206,37 @@
       "fetched_at": "2026-12-23T02:10:30.231955+00:00",
       "path": "entries/other/harshsinghsv-swiftdl.md",
       "summary": "公式READMEによると、SwiftDLは複数接続でファイルをダウンロードするマネージャーです。ファイルあたり最大32接続、キュー、速度制限、一時停止・再開を備えると説明されています。Windows、macOS、Linux向けに配布されています。これらの機能説明はREADMEに基づくもので、独立した実機検証ではありませ"
+    },
+    {
+      "name": "CyberEther",
+      "genre": "other",
+      "url": "https://github.com/luigifcruz/CyberEther",
+      "repo": "luigifcruz/CyberEther",
+      "license": "MIT",
+      "stars": 916,
+      "language": "C++",
+      "created": "2021-03-16",
+      "updated": "2026-12-25",
+      "forks": 67,
+      "open_issues": 20,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 145803,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではAPIは安定しておらず変更される可能性があると説明されています。「CyberEther」の名称使用には事前許可が必要です。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123740647098077555"
+      ],
+      "fetched_at": "2026-12-25T19:47:35.453642+00:00",
+      "path": "entries/other/luigifcruz-cyberether.md",
+      "summary": "GPU加速によるリアルタイム信号の可視化とデータ処理を行うフレームワーク。フローグラフエディターでリアルタイム処理パイプラインを作成・実行でき、Python API「Superluminal」でカスタム信号可視化を作成できます。Web版はWebAssemblyとWebGPUを使い、インストールなしで利用できるとREAD"
     },
     {
       "name": "FuncGodot",
@@ -240869,6 +241235,37 @@
       "fetched_at": "2026-12-24T03:49:28.376676+00:00",
       "path": "entries/video-gen/klingairesearch-worldflow.md",
       "summary": "READMEはWorldFlowを、シーンで「何が起きるか」を描画前にモデル化し、その後に見た目を生成するテキスト動画生成システムと説明しています。Stage 1のState GeneratorがテキストからV-JEPA 2.1表現のトークン列を生成し、Stage 2のVisual Rendererが状態と同じプロンプ"
+    },
+    {
+      "name": "autoRecording",
+      "genre": "video-gen",
+      "url": "https://github.com/OrrrGE/autoRecording",
+      "repo": "OrrrGE/autoRecording",
+      "license": "MIT",
+      "stars": 36,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-11-24",
+      "forks": 6,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 4160,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・対応環境・対応言語・音声エンジンは作者の説明で、独立した動作検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123734233156075634"
+      ],
+      "fetched_at": "2026-12-25T19:36:53.649848+00:00",
+      "path": "entries/video-gen/orrrge-autorecording.md",
+      "summary": "Webアプリを操作してデモ動画を作成する。READMEによると、PlaywrightでヘッドレスChromiumを操作して画面を録画し、1920×1080・60 fpsでレンダリングする。カメラ移動、強調表示、手順番号、章、字幕に対応。ナレーションは任意で、ローカルのQwen3-TTS（NVIDIA GPU）、Koko"
     },
     {
       "name": "H3-Causal-Upsampler",
