@@ -1,5 +1,5 @@
 {
-  "count": 9113,
+  "count": 9123,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -20701,6 +20701,30 @@
       "fetched_at": "2026-12-22T23:12:55.398238+00:00",
       "path": "entries/3d-motion/woongq-dwatch.md",
       "summary": "ブラウザで3D機械式時計を表示し、マウスで回転できる。実時間とデモ時間を切り替え、Show Movementで文字盤を半透明にして歯車、テンプ、ひげゼンマイなどのムーブメントを表示する。これらは公式READMEの機能説明。"
+    },
+    {
+      "name": "Depth Pro 2",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/apple/DepthPro2",
+      "model": "apple/DepthPro2",
+      "license": "other",
+      "downloads": 0,
+      "likes": 693,
+      "created": "2026-11-03",
+      "updated": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデル重みのライセンスは非商用の科学研究・学術開発に限定。投稿の「free to download」は無償取得を示すが、商用利用可能という意味ではない。README記載の出力手順や効果は作者の説明で、独立した実機検証は未実施。",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2123751964529807479"
+      ],
+      "fetched_at": "2026-12-25T21:15:51Z",
+      "path": "models/3d-motion/apple-depthpro2.md",
+      "summary": "Appleのモデルカードは、通常のカメラで撮影した単一写真・動画・ライブ映像から、入力解像度のまま各画素のメートル単位の深度を推定すると説明している。動画では複数フレームを共同処理し、フレーム間の一貫性を狙う。公式READMEには16-bitグレースケール深度PNGの出力と、Blenderでの読み込み時にNon-Col"
     },
     {
       "name": "Designing Animatable Stylized Characters with Multi-Layer 3D Gaussians",
@@ -78704,6 +78728,37 @@
       "summary": "READMEでは、日次トリアージ、PR監視、CI・依存関係の点検、変更履歴の下書きなどのパターンを提供する。CLIには init、doctor、status、audit、cost がある。Claude Code、Codex、Grok、Opencode、OpenClaw、GitHub Actionsの利用例を掲載している"
     },
     {
+      "name": "Cindy",
+      "genre": "coding-agent",
+      "url": "https://github.com/makecindy/cindy",
+      "repo": "makecindy/cindy",
+      "license": "Apache-2.0",
+      "stars": 11571,
+      "language": "TypeScript",
+      "created": "2026-07-22",
+      "updated": "2026-12-25",
+      "forks": 1622,
+      "open_issues": 3300,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3985580,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "端末間アクセスには同一アカウントでのサインイン、接続先端末のオンライン状態、関連権限の有効化が必要。プロジェクトファイルは端末間で一括同期されず、リモートアクセスでも全ディスクは共有されない。クライアントは無料だが、モデル提供元やCindyのサービス利用料・制限が適用される。README記載の機能について独立した実機検証は行っていない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Manorgw/status/2136464228630311251"
+      ],
+      "fetched_at": "2026-12-25T21:17:22.072078+00:00",
+      "path": "entries/coding-agent/makecindy-cindy.md",
+      "summary": "Cindyは、PCとスマートフォンから同じ作業セッションを利用できるオープンソースのAIエージェント。Claude Code、Codex、Piを作業途中で切り替えられ、複数エージェントへの作業分担、レビュー役、Git worktreeを使った並列作業にも対応するとREADMEに記載されている。ファイル編集、ターミナル、"
+    },
+    {
       "name": "drawio-skill",
       "genre": "coding-agent",
       "url": "https://github.com/Agents365-ai/drawio-skill",
@@ -84875,6 +84930,37 @@
       "summary": "Claude Code、Codex、Gemini CLIなど複数のエージェントハーネスを、それぞれ独立したtmuxセッションで起動・一覧管理できます。セッションへの切替、セッション間の作業引き継ぎ、Git worktree・MCPサーバー・skillsのセッション別設定、ブラウザー用Web UIもREADMEに記載され"
     },
     {
+      "name": "capcut-cli",
+      "genre": "coding-agent",
+      "url": "https://github.com/renezander030/capcut-cli",
+      "repo": "renezander030/capcut-cli",
+      "license": "MIT",
+      "stars": 1428,
+      "language": "JavaScript",
+      "created": "2026-04-13",
+      "updated": "2026-12-25",
+      "forks": 183,
+      "open_issues": 3,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 76,
+      "size_kb": 17625,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは古いバージョン（0.17.2以前）のfixture bundleに安定した端末識別子が含まれる可能性、0.17.0以前のコマンド／フィルター注入等の問題を記載し、修正済みバージョンを案内している。利用時は現行版を確認すること。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Manorgw/status/2136480838338371991"
+      ],
+      "fetched_at": "2026-12-25T21:05:17.259369+00:00",
+      "path": "entries/coding-agent/renezander030-capcut-cli.md",
+      "summary": "CapCut／剪映のローカル草稿を端末から作成・編集するCLIおよびJavaScriptライブラリ。READMEによると、動画と字幕を編集可能なトラックとして含む草稿を作成し、CapCutまたは剪映で開いて調整できる。READMEは字幕生成、翻訳、長尺カット、静音区間を考慮したカット機能も列挙している。書き出しはエディ"
+    },
+    {
       "name": "Shift",
       "genre": "coding-agent",
       "url": "https://github.com/chen9965/shift",
@@ -87289,6 +87375,37 @@
       "fetched_at": "2026-12-24T10:14:58.857366+00:00",
       "path": "entries/coding-agent/arla6ka-design.how.md",
       "summary": "コーディングエージェント向けに、デザインシステム構築・移行、トークン対応付け、コンポーネント文書化、画面レビュー、フォント・モーション動画・ロゴ制作のスキルを提供する。Glaze、Lime、Quartz、Sodiumのデザインシステムと、ページに組み込めるビジュアル素材も案内している。"
+    },
+    {
+      "name": "Exam Cram Coach",
+      "genre": "coding-agent",
+      "url": "https://github.com/ZeKaiNie/universal-examprep-skill",
+      "repo": "ZeKaiNie/universal-examprep-skill",
+      "license": "MIT",
+      "stars": 721,
+      "language": "Python",
+      "created": "2026-06-24",
+      "updated": "2026-12-04",
+      "forks": 53,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 9807,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの学習効果やモデルテストの記述は作者による説明で、独立した実測ではない。対応モデルや実行環境による差があり得る。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133185045397709264"
+      ],
+      "fetched_at": "2026-12-25T21:17:43.195036+00:00",
+      "path": "entries/coding-agent/zekainie-universal-examprep-skill.md",
+      "summary": "READMEでは、講義資料・宿題・解答・過去問・公式集を使い、問題を一問ずつ解説する学習スキルと説明されている。各解答を資料中の公式または定義から始め、資料のファイル名とページを添える。条件を一つ変えた練習問題、短答の採点、記述解答の行ごとの採点、進捗や誤答の記録にも対応すると作者は説明している。"
     },
     {
       "name": "Diorama",
@@ -91617,6 +91734,37 @@
       "fetched_at": "2026-12-21T06:59:55.211604+00:00",
       "path": "entries/coding-agent/ftooling-fcode.md",
       "summary": "Rust製のコーディングエージェント。CLI、Ratatui TUI、Tauri v2 Desktop、MCP、ACP、複数エージェントの /swarm を提供するとREADMEは説明する。LINE#HASH による編集とチェックポイント、プロバイダー接続に対応するとされる。性能値は作者の測定報告で、独立検証は未実施。"
+    },
+    {
+      "name": "NestJS agent skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/nestjs/agent-skills",
+      "repo": "nestjs/agent-skills",
+      "license": "MIT",
+      "stars": 196,
+      "language": "JavaScript",
+      "created": "2026-11-20",
+      "updated": "2026-12-09",
+      "forks": 10,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 15,
+      "size_kb": 132,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/nestframework/status/2123741121482489930"
+      ],
+      "fetched_at": "2026-12-25T21:19:48.489588+00:00",
+      "path": "entries/coding-agent/nestjs-agent-skills.md",
+      "summary": "NestJSアプリの作成・拡張、エンドポイント、認証・認可、データ永続化、テスト、本番運用に関する6種類のAgent Skillsを提供する。READMEでは、現行APIやNestのfirst-party package、テストを通過しても起こりうる実装上の誤りにエージェントが対応するための資料として説明されている。"
     },
     {
       "name": "kicad-pcb-workflow",
@@ -130967,6 +131115,25 @@
       "summary": "無料枠のあるAI・LLM推論サービスを一覧し、テキスト、音声認識、音声合成、コード、画像理解、推論などの用途から候補を探せます。READMEにはプロバイダー表、機械可読JSON、OpenAIカタログ形式のエンドポイント、RSS/Atomフィード、Agent Skillへの案内があります。"
     },
     {
+      "name": "AI Filmmaking - CapCut AI（ADC 106th Annual Awards）",
+      "genre": "link-service",
+      "url": "https://adcawards.org/ai-filmmaking-capcut-ai/",
+      "pricing": "free",
+      "pricing_detail": "この部門の応募料は無料。公式ページは、CapCut Video Studioのアカウントも無料で作成できると案内。AI機能の利用に必要なクレジットについては、応募者が30,000クレジットを申請できると記載している。通常のAI機能利用料金や申請クレジットの付与条件全般は、この部門案内だけでは確定しない。",
+      "signup_required": true,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mingzi206/status/2136462334810034688"
+      ],
+      "fetched_at": "2026-12-25T21:13:55Z",
+      "path": "links/link-service/adcawards.org-ai-filmmaking-capcut-ai-adc-106th-annual-awards.md",
+      "summary": "ADC 106th Annual Awardsの「AI Filmmaking - CapCut AI」部門に応募するための公式案内。CapCut Video Studioを使って映画を制作し、ADCの応募システムから提出する。"
+    },
+    {
       "name": "Agent Use Cases",
       "genre": "link-service",
       "url": "https://agentusecases.ai/",
@@ -137461,6 +137628,37 @@
       "fetched_at": "2026-12-22T17:33:03.386416+00:00",
       "path": "entries/mcp-server/ttiimmaacc-cinema4d-mcp.md",
       "summary": "READMEでは、Cinema 4DをClaudeに接続し、シーン情報の取得、オブジェクト作成・変更、カメラや照明、マテリアル、MoGraph、物理、レンダリングなどを操作するツールを提供すると説明されています。これはREADME記載の機能説明であり、独立した動作確認ではありません。"
+    },
+    {
+      "name": "Excalimate",
+      "genre": "mcp-server",
+      "url": "https://github.com/excalimate/excalimate",
+      "repo": "excalimate/excalimate",
+      "license": "MIT",
+      "stars": 139,
+      "language": "TypeScript",
+      "created": "2026-03-13",
+      "updated": "2026-12-23",
+      "forks": 22,
+      "open_issues": 19,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 50638,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはコードベースの相当部分がAIで作られ、バグ修正と整理を継続中としている。機能の記述は作者による説明で、独立した動作検証は未実施。リポジトリの更新頻度は取得済み指標でstale。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/awe0_io/status/2136363273197076855"
+      ],
+      "fetched_at": "2026-12-25T21:15:46.254308+00:00",
+      "path": "entries/mcp-server/excalimate-excalimate.md",
+      "summary": "READMEによると、Excalidrawの図に透明度、位置、拡大縮小、回転、矢印の描画進行などのキーフレームアニメーションを設定でき、MP4、WebM、GIF、アニメーションSVG、Lottie、dotLottieに出力できる。MCPサーバーはAIエージェントから図を作成・アニメーション化でき、HTTPモードではアプ"
     },
     {
       "name": "MakeMyClip Editor",
@@ -174679,6 +174877,37 @@
       "summary": "オープンソースフォントを個別のNPMパッケージとして管理し、自サイトで配信できる。READMEはバージョン固定とオフライン読み込みを利点として挙げている。"
     },
     {
+      "name": "1Remote",
+      "genre": "other",
+      "url": "https://github.com/1Remote/1Remote",
+      "repo": "1Remote/1Remote",
+      "license": "GPL-3.0",
+      "stars": 6268,
+      "language": "C#",
+      "created": "2020-03-14",
+      "updated": "2026-12-24",
+      "forks": 519,
+      "open_issues": 31,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 84,
+      "size_kb": 31345,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133184427379626102"
+      ],
+      "fetched_at": "2026-12-25T21:18:47.016229+00:00",
+      "path": "entries/other/1remote-1remote.md",
+      "summary": "RDP、SSH、VNC、Telnet、(S)FTP、RemoteApp、NoMachineなどのリモートセッションを管理・起動できます。複数画面・HiDPIのRDP接続、タブ表示、接続設定へのタグ・アイコン・色・スクリプト設定、mRemoteNGからの接続情報インポート、プロトコルごとのカスタムrunnerに対応すると"
+    },
+    {
       "name": "dlt (data load tool)",
       "genre": "other",
       "url": "https://github.com/dlt-hub/dlt",
@@ -191513,6 +191742,37 @@
       "summary": "GEO衛星回線向けに、地上VMとの永続TCPキャリアを介してHTTP通信を中継するPython製ツールです。READMEによると、SOCKS5、HTTP CONNECT、HTTPリレーの入口を提供し、git／gh CLIの通信も経由できます。"
     },
     {
+      "name": "Depth Pro 2",
+      "genre": "other",
+      "url": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+      "repo": "apple-aiml-research/ml-depth-pro-2",
+      "license": "unknown",
+      "stars": 1102,
+      "language": "Python",
+      "created": "2026-11-03",
+      "updated": "2026-11-20",
+      "forks": 67,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 684139,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのREADMEでは、コードとモデル重みのライセンスおよび利用条件を確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123748201580610010"
+      ],
+      "fetched_at": "2026-12-25T21:17:54.388606+00:00",
+      "path": "entries/other/apple-aiml-research-ml-depth-pro-2.md",
+      "summary": "公式READMEによると、通常のカメラで撮影した写真、動画、ライブカメラ映像から、各画素の深度をメートル単位で推定します。動画ではフレームを共同処理し、深度を入力解像度で出力します。PNG、MP4、16-bit PNG、NPZ形式で結果を保存できます。"
+    },
+    {
       "name": "ros2_control",
       "genre": "other",
       "url": "https://github.com/ros-controls/ros2_control",
@@ -199006,6 +199266,37 @@
       "fetched_at": "2026-12-25T01:34:03.639837+00:00",
       "path": "entries/other/connorailaurent-pawmuse.md",
       "summary": "3D・2Dのデスクトップペットを表示し、マウスへの追従、タイピングに連動したピアノ音、集中タイマー、AIによる文章の推敲、日次の情報要約などを利用できると作者は説明している。写真からペットの外見を生成する機能や、複数人でペットを交流させる機能も紹介されている。"
+    },
+    {
+      "name": "awesome-competitive-olympiad-algorithms",
+      "genre": "other",
+      "url": "https://github.com/wzj52501/awesome-competitive-olympiad-algorithms",
+      "repo": "wzj52501/awesome-competitive-olympiad-algorithms",
+      "license": "MIT",
+      "stars": 360,
+      "language": "C++",
+      "created": "2026-09-08",
+      "updated": "2026-09-21",
+      "forks": 41,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 19876,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "講義スライドと解説は中国語とREADMEに記載。問題文・解説・講義資料はCC BY-NC-SA 4.0で、商用利用不可。コードはMIT。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Ryrenz/status/2123750462427943322"
+      ],
+      "fetched_at": "2026-12-25T21:05:30.460774+00:00",
+      "path": "entries/other/wzj52501-awesome-competitive-olympiad-algorithms.md",
+      "summary": "NOIP級からNOI・ACM-ICPC級までのオリジナル競技プログラミング問題、各問題の標準C++解答と、アルゴリズム・正しさ・計算量を説明する解説を参照できる。アルゴリズム講義スライドと難易度順の案内も収録。公式テストデータは別配布物として案内されている。"
     },
     {
       "name": "openfe",
