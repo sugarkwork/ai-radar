@@ -1,5 +1,5 @@
 {
-  "count": 8507,
+  "count": 8521,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -2013,6 +2013,35 @@
       "fetched_at": "2026-12-21T10:03:54.582487+00:00",
       "path": "entries/3d-motion/hku-mars-fast_lio.md",
       "summary": "LiDAR点群とIMUデータを反復拡張カルマンフィルタで融合し、自己位置を推定する。FAST-LIO2は生の点群を使うスキャン対地図の推定と逐次地図構築に対応すると作者は説明している。"
+    },
+    {
+      "name": "Wonder3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/xxlong0/Wonder3D",
+      "repo": "xxlong0/Wonder3D",
+      "stars": 5469,
+      "forks": 442,
+      "open_issues": 158,
+      "size_kb": 106180,
+      "language": "Python",
+      "created": "2023-10-14",
+      "updated": "2025-03-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133472277480308933"
+      ],
+      "fetched_at": "2026-12-25T05:56:18.398136+00:00",
+      "path": "entries/3d-motion/xxlong0-wonder3d.md",
+      "summary": "単一画像から複数視点の法線マップとカラー画像を生成し、法線融合によってテクスチャ付き3Dメッシュを復元する。法線・カラー画像のみを生成するローカルGradioデモと、復元まで行うデモも用意されている。"
     },
     {
       "name": "Animate UI",
@@ -8532,6 +8561,37 @@
       "last_release_at": "",
       "path": "entries/3d-motion/blendi-remade-prompt2rig.md",
       "summary": "テキストで動作を指定→動画モデルが演技→GPUで3Dボディ/指の動作を推定→Mixamo互換リグのキャラクターで再生→Blender/UnityへGLB出力。MediaPipeでブラウザ即時プレビュー、GVHMRでHQボディ、WiLoRで指。"
+    },
+    {
+      "name": "DreamGaussian4D",
+      "genre": "3d-motion",
+      "url": "https://github.com/jiawei-ren/dreamgaussian4d",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある動的最適化約4.5分という所要時間は添付READMEでは確認できない。対応OSと必要GPUメモリ量の明記もない。",
+      "repo": "jiawei-ren/dreamgaussian4d",
+      "stars": 621,
+      "forks": 36,
+      "open_issues": 11,
+      "size_kb": 744196,
+      "language": "Python",
+      "created": "2023-12-28",
+      "updated": "2026-12-10",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133479816070627554"
+      ],
+      "fetched_at": "2026-12-25T05:50:40.027799+00:00",
+      "path": "entries/3d-motion/jiawei-ren-dreamgaussian4d.md",
+      "summary": "公式READMEでは、画像から駆動動画を生成し、静的3D生成と動的生成を行う手順を案内している。動画を入力するVideo-to-4Dにも対応する。時間方向の最適化後にOBJを出力し、Stop-motion-OBJアドオンでBlenderにメッシュ連番を読み込める。"
     },
     {
       "name": "Macad|3D",
@@ -18115,6 +18175,35 @@
       "summary": "ComfyUI内で動画の人物姿勢をフレーム間で処理し、BVHまたはスキニング済みGLBとして出力します。READMEによると、足の接地固定、複数人物の共通床面、手や指の動きの再構成、任意設定でのカメラ移動補正や手持ち物体の追跡に対応します。出力はBlender、Unreal、Unity、Godotで使えると作者は説明し"
     },
     {
+      "name": "Idea to 3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/jackywest/idea-to-3d",
+      "repo": "jackywest/idea-to-3d",
+      "stars": 3,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 41818,
+      "language": "JavaScript",
+      "created": "2026-10-20",
+      "updated": "2026-10-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133457175473238450"
+      ],
+      "fetched_at": "2026-12-25T06:02:13.077895+00:00",
+      "path": "entries/3d-motion/jackywest-idea-to-3d.md",
+      "summary": "物語の指示からThree.jsの短いアニメーションシーンを構成するClaude Code用スキル。キャラクターの移動、物体の受け渡し、カメラの追従などを設定し、src/scene.jsで世界・タイムライン・ショットを編集できる。ASCII地図から街路を構成でき、独自のGLBも利用できる。ブラウザーではCキーで自由な周回"
+    },
+    {
       "name": "Particle Studio",
       "genre": "3d-motion",
       "url": "https://github.com/TheIrumStudio/particle-studio",
@@ -18237,6 +18326,37 @@
       "fetched_at": "2026-12-22T14:37:45.389951+00:00",
       "path": "entries/3d-motion/agibottech-x2-slam.md",
       "summary": "READMEによると、RTAB-Mapでステレオ画像とLiDARを利用し、DB、2D占有格子、PCDを出力する。同一地図を用いたコールドスタートの自己位置推定と、PCD / 3D-BBSによる大域的な再位置推定を提供する。経路計画や障害物回避は本モジュールの提供機能として示されておらず、下流のナビゲーション系と連携する"
+    },
+    {
+      "name": "Forma Studio · Web Blender",
+      "genre": "3d-motion",
+      "url": "https://github.com/ugnoguchigxp/web-blender",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのCLI編集例ではJSON末尾に余分な } がある。掲載する最短手順ではこの例を省いた。サーバーには認証機能がなく、作者は外部へのポート転送を避けるよう案内している。AI連携機能の直接利用では設計情報や画像等がOpenAIに送信され、複数回のAPI呼び出しが発生する。",
+      "repo": "ugnoguchigxp/web-blender",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 62309,
+      "language": "TypeScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 15,
+      "commits_90d": 15,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133457164815794446"
+      ],
+      "fetched_at": "2026-12-25T06:00:57.485760+00:00",
+      "path": "entries/3d-motion/ugnoguchigxp-web-blender.md",
+      "summary": "ブラウザとCLIで同じ3Dモデルを編集し、部品の寸法・接触・傾きを検査できる。READMEではGLB、PNG、STL、3MF、OBJ、STEPの出力、PNGによる質感設定、GLBアニメーションの再生を案内している。Blenderの.blendまたは未圧縮GLBから配布用GLBを作るコマンドもある。"
     },
     {
       "name": "Glint",
@@ -29264,6 +29384,37 @@
       "summary": "人間とAIが同じチャネルやDMで協働する。READMEによれば、各エージェントに役割・所有者・モデル・月次予算を設定でき、マージやデプロイなどは承認カードを経て一度だけ実行される。MCP接続、定期実行、メモリ、ブラウザー操作も提供。ブラウザー、メールボックス、デスクトップ・スマホアプリはBeta。Claude Code"
     },
     {
+      "name": "Index",
+      "genre": "agent-framework",
+      "url": "https://github.com/lmnr-ai/index",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のWebVoyager精度92%は添付READMEに根拠がなく、評価条件も不明。実機動作は未検証。リポジトリはアーカイブ済み。",
+      "repo": "lmnr-ai/index",
+      "stars": 2440,
+      "forks": 188,
+      "open_issues": 6,
+      "size_kb": 2503,
+      "language": "Python",
+      "created": "2024-11-30",
+      "updated": "2025-06-09",
+      "archived": true,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Manorgw/status/2133455654048432330"
+      ],
+      "fetched_at": "2026-12-25T06:00:55.785995+00:00",
+      "path": "entries/agent-framework/lmnr-ai-index.md",
+      "summary": "READMEによると、画像を扱える推論LLMでWeb操作を行い、Pydanticスキーマによる構造化出力に対応する。CLIにはブラウザー状態の保持と人への操作引き継ぎがあり、個人のChromeを指定して既存ログイン状態を利用できる。Laminarのトレースを初期化すると操作とブラウザー録画を同期して確認できる。"
+    },
+    {
       "name": "Hermes Paperclip Adapter",
       "genre": "agent-framework",
       "url": "https://github.com/NousResearch/hermes-paperclip-adapter",
@@ -31334,6 +31485,37 @@
       "fetched_at": "2026-12-18T22:16:05.055281+00:00",
       "path": "entries/agent-framework/bookleme-bookleme.md",
       "summary": "READMEでは、書籍等を「knowledge_pack」（構造化知識）または「behavior_skill」（手順・状態機械などを含むAgent Skill）に変換すると説明しています。PDF、EPUB、DOCX、MD、HTML、RTF、MOBIを入力形式として列挙し、Python標準ライブラリのみを使用するとしてい"
+    },
+    {
+      "name": "Mnemon",
+      "genre": "agent-framework",
+      "url": "https://github.com/mnemon-dev/mnemon",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の自動重複排除と意図に応じた検索の詳細は添付READMEでは確認できない。",
+      "repo": "mnemon-dev/mnemon",
+      "stars": 804,
+      "forks": 89,
+      "open_issues": 17,
+      "size_kb": 18088,
+      "language": "Go",
+      "created": "2026-02-20",
+      "updated": "2026-12-20",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 29,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2133459677929455939"
+      ],
+      "fetched_at": "2026-12-25T06:01:29.885639+00:00",
+      "path": "entries/agent-framework/mnemon-dev-mnemon.md",
+      "summary": "AIエージェントの判断や知識をセッション間で保存・関連付け・検索する。Memoryの主要操作は remember、link、recall。ローカルWeb画面で知識グラフを閲覧できる。別途提供されるIndexは全文検索と読み取り専用SQL、Horizonは版管理された記録の整理を担う。"
     },
     {
       "name": "Facade Code",
@@ -42900,6 +43082,22 @@
       "path": "articles/2026-12-18-bittensorman-brain-0.5-brain-660.md"
     },
     {
+      "name": "Brain の情報商材と何が違うのか｜買う前と買ったあとに AI で中身を確かめられる電子書籍 Mind の作り",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-18-brain-johoshozai-mind-ai-de-tashikameru.html",
+      "published": "2026-12-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2133655235981902141"
+      ],
+      "fetched_at": "2026-12-25T05:56:21.298242+00:00",
+      "path": "articles/2026-12-18-author-brain-ai-mind.md"
+    },
+    {
       "name": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.30423",
@@ -47964,6 +48162,24 @@
       "path": "articles/2026-12-17-author-frontiercutbench.md"
     },
     {
+      "name": "Frozen Memory Is Not Enough: Rethinking External Memory as Extraction",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2608.17050",
+      "published": "2026-08-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "独自用語集や対話記録への適用効果は未確認。報告された同等スコアは特定のモデル構成と評価条件に限られる。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Trtd6Trtd/status/2133459932171170035"
+      ],
+      "fetched_at": "2026-12-25T06:01:10.692337+00:00",
+      "path": "articles/2026-08-17-author-frozen-memory-is-not-enough-rethinking-external-memory-as-extraction.md"
+    },
+    {
       "name": "FuRA in Practice: Full-Rank RLVR, the 0.3x LR Cliff, and Zero-Forward-Pass Spectral Metrics",
       "genre": "article",
       "url": "https://dissecting-ai.dev/writing/fura-hands-on-rlvr-and-spectral-metrics",
@@ -51903,6 +52119,23 @@
       ],
       "fetched_at": "2026-12-23T02:03:01.531651+00:00",
       "path": "articles/2026-12-22-author-introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale.md"
+    },
+    {
+      "name": "Introducing Tool Retrieval in the Gemini API",
+      "genre": "article",
+      "url": "https://x.com/i/article/2123474524809121792",
+      "published": "2026-11-19",
+      "author": "Google AI Studio",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2123544412030722495"
+      ],
+      "fetched_at": "2026-12-25T05:54:45.979742+00:00",
+      "path": "articles/2026-11-19-google-ai-studio-introducing-tool-retrieval-in-the-gemini-api.md"
     },
     {
       "name": "Introducing advanced tool use on the Claude Developer Platform",
@@ -207040,6 +207273,24 @@
       "summary": "機能を出荷する前に、モデル呼び出しや周辺サービスの費用を項目別に見積もる。"
     },
     {
+      "name": "Adam氏のClaude Code動画編集手順",
+      "genre": "prompt-design",
+      "url": "https://x.com/adamgrag/status/2121744606543118474",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「Fable 5.2」は作者の呼称。該当モデルの正式名称・選択可否は公式資料で未確認。編集の自律性、所要時間、完成品質は作者の報告であり、投稿映像だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2123529272401031592"
+      ],
+      "fetched_at": "2026-12-25T05:51:10.272904+00:00",
+      "path": "articles/2026-11-14-author-adam-claude-code.md"
+    },
+    {
       "type": "prompt",
       "name": "Claude Code 向け UI 設計ルール19条",
       "genre": "prompt-design",
@@ -211031,6 +211282,22 @@
       "fetched_at": "2026-11-26T07:20:41.366937+00:00",
       "path": "entries/rag/flamingpanda101-second-brain-kit.md",
       "summary": "Claude Code の過去セッション、Obsidian の保管庫、任意の Gmail をローカルの SQLite 知識ベースに取り込み、キーワード検索で過去の作業やノートを探す。回答時に元の情報源へリンクする設計。Obsidian のノートはMarkdownファイルとして保管し、AIの書き込み先を 90 Agent"
+    },
+    {
+      "name": "Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering",
+      "genre": "rag",
+      "url": "https://arxiv.org/abs/2612.25581",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/CsIR_papers/status/2133500169253495046"
+      ],
+      "fetched_at": "2026-12-25T05:56:01.183470+00:00",
+      "path": "articles/2026-12-15-author-sentence-filtering-for-adaptive-retrieval-augmented-generation-in-multi-hop-ques.md"
     },
     {
       "name": "Total-Recall-8B-GGUF",
@@ -222990,6 +223257,37 @@
       "summary": "ComfyUI上で画像列にフレーム補間を適用するカスタムノード群です。READMEにはGMFSS Fortuna、IFRNet、IFUnet、M2M、RIFE、FILM、Sepconv、AMT、STMFNet、FLAVRなどのVFIノードが列挙されています。READMEの説明によると、VFIノードは入力画像列から中間フ"
     },
     {
+      "name": "Maya",
+      "genre": "video-gen",
+      "url": "https://github.com/ronaldo-avalos/Maya",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではタップ演出は手動配置。自動タップ検出は今後の機能案として記載されている。",
+      "repo": "ronaldo-avalos/Maya",
+      "stars": 1108,
+      "forks": 63,
+      "open_issues": 6,
+      "size_kb": 22436,
+      "language": "Swift",
+      "created": "2026-05-17",
+      "updated": "2026-08-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ruyi3699/status/2133461191045304784"
+      ],
+      "fetched_at": "2026-12-25T05:54:27.752914+00:00",
+      "path": "entries/video-gen/ronaldo-avalos-maya.md",
+      "summary": "画面録画をiPhone 15/16/17 Pro、iPad Pro 11インチ（横向き）、MacBook Pro 14のフレームで包める。汎用フレームや枠なしも選択可能。背景、トリミング、0.25〜4倍速、ズーム、手動配置のタップ演出を編集できる。背景付きはH.264のMP4、透過はHEVC＋アルファのMOVで書き出す"
+    },
+    {
       "name": "Practical-RIFE",
       "genre": "video-gen",
       "url": "https://github.com/hzwer/Practical-RIFE",
@@ -230634,6 +230932,30 @@
       "path": "articles/2026-11-09-https-x.com-deepforest_inc-status-2118808820013244894.md"
     },
     {
+      "name": "Invoker-Render 1.0",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/inclusionAI/invoker-render-1.0",
+      "model": "inclusionAI/invoker-render-1.0",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードはApache-2.0とCC BY-NC 4.0の両方を記載している。商用利用の可否はこの記載だけでは確定できない。追加モデルにはMiniMax H3 Community Licenseの同意が必要。24 FPSは入力動画のフレームレートであり、生成速度は保証されない。",
+      "downloads": 142528,
+      "likes": 29,
+      "created": "2026-11-16",
+      "updated": "2026-12-24",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2123502318796566588"
+      ],
+      "fetched_at": "2026-12-25T05:52:30Z",
+      "path": "models/video-gen/inclusionai-invoker-render-1.0.md",
+      "summary": "構造プロキシ動画、外観の参照画像1枚、テキストを入力し、映像を生成する。公式モデルカードによると、プロキシにはセマンティックマップ、疎な3Dボックス、被写体マスク、陰影付き形状、骨格付きボックスを使用できる。プロキシでカメラ経路・配置・動きを指定し、モデルが外観を生成する。入力が続く間、固定参照画像と有限の履歴を使って"
+    },
+    {
       "name": "Kling 4.5 Preview now available on AI Gateway",
       "genre": "video-gen",
       "url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
@@ -232422,6 +232744,22 @@
       "fetched_at": "2026-12-23T15:18:49Z",
       "path": "models/video-gen/wan-ai-wan2.2-ti2v-5b.md",
       "summary": "公式モデルカードによると、テキストからの動画生成と画像からの動画生成に対応し、720p・24fpsの出力をサポートします。単一のコンシューマー向けGPUで動作可能と説明されています。GPU性能の比較や「高速」といった評価は作者側の説明であり、ここでは独立に検証していません。"
+    },
+    {
+      "name": "WorldMax: Agentic Long Video Generation from a Code World",
+      "genre": "video-gen",
+      "url": "https://arxiv.org/abs/2612.25832",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/shumpeiMaxwell/status/2133459627002261649"
+      ],
+      "fetched_at": "2026-12-25T06:00:09.894340+00:00",
+      "path": "articles/2026-12-16-author-worldmax-agentic-long-video-generation-from-a-code-world.md"
     },
     {
       "name": "WorldVerse",
