@@ -1,5 +1,5 @@
 {
-  "count": 8256,
+  "count": 8275,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14460,6 +14460,37 @@
       "summary": "ComfyUIのAnalyzeノードで画像の人物姿勢を推定し、OpenPose互換のpose_keypointとbody_shape_keypointを出力する。動画フレームの解析・追跡と、参照画像に基づく人物ごとの体型比率調整にも対応するとREADMEに記載されている。RenderノードでOpenPose画像を生成で"
     },
     {
+      "name": "Voxel Bouquet",
+      "genre": "3d-motion",
+      "url": "https://github.com/ghxfo/voxel-bouquet",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "素材・コードのライセンス条件は提供READMEから確認できない。requirements.txtの具体的な依存パッケージと必要なPythonバージョンも不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ghxfo/voxel-bouquet",
+      "stars": 31,
+      "forks": 24,
+      "open_issues": 8,
+      "size_kb": 5095,
+      "language": "Python",
+      "created": "2026-11-26",
+      "updated": "2026-12-01",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133547774746689748"
+      ],
+      "fetched_at": "2026-12-25T03:10:11.666798+00:00",
+      "path": "entries/3d-motion/ghxfo-voxel-bouquet.md",
+      "summary": "バラ、花、チューリップ、デイジー、ラベンダーを組み合わせ、色、サイズ、包装、リボンを変更できる。8種類のプリセット、360度回転、ズーム、最大40文字の立体ピクセル文字タグを備えるとREADMEは説明する。ブラウザー版とデスクトップ版の起動方法が記載されている。"
+    },
+    {
       "name": "GraG — Grasp in Gaussians",
       "genre": "3d-motion",
       "url": "https://github.com/aidilayce/GraG",
@@ -14859,6 +14890,37 @@
       "fetched_at": "2026-12-23T19:34:55.983558+00:00",
       "path": "entries/3d-motion/ig-shadow-walker-openclothsim.md",
       "summary": "リグにスキニングされた衣服を対象に、制御点を用いて布の動きを計算し、身体や手との接触を扱うとREADMEは説明しています。衣服の全三角形を直接シミュレーションせず、最大640個のハンドルで動かす設計です。README記載の制約として、静的メッシュは対象外、衣服同士のゆるい部分や衣服自身との衝突には対応せず、衣服のモーフ"
+    },
+    {
+      "name": "Storm Run",
+      "genre": "3d-motion",
+      "url": "https://github.com/StarKnightt/storm-run",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリ全体のライセンスは不明。READMEに記載されたMITは一部の流用部品に関するもの。動作と映像品質は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "StarKnightt/storm-run",
+      "stars": 25,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 40520,
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2133577708265480194"
+      ],
+      "fetched_at": "2026-12-25T03:11:15.333580+00:00",
+      "path": "entries/3d-motion/starknightt-storm-run.md",
+      "summary": "ブラウザで木製漁船を操縦し、夜の嵐を抜けて港へ入る。作者の説明では、海面と船体の動き、白波、航跡、雨、雷光、合成音を組み合わせている。固定カメラやHUD非表示での表示、映像の再生成手順もある。"
     },
     {
       "name": "GNM Lens Studio",
@@ -43563,6 +43625,24 @@
       "path": "articles/2026-07-19-author-claude-second-brain-folder-workflow-the-complete-guide.md"
     },
     {
+      "name": "Claude Skills.",
+      "genre": "article",
+      "url": "https://ruben.substack.com/p/claude-skills",
+      "published": "2026-04-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事にある Cowork の画面操作やモデル指定は著者が使用した環境の説明。現行版での画面構成や利用条件は未確認。トークン削減量については記事内で検証条件を確認できない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/0xGky/status/2136094542810284099"
+      ],
+      "fetched_at": "2026-12-25T03:12:27.459145+00:00",
+      "path": "articles/2026-04-01-author-claude-skills.md"
+    },
+    {
       "name": "Claude Slidesでスライドを作成・編集・発表する",
       "genre": "article",
       "url": "https://x.com/okapi_fukugyo/status/2122476307170902209",
@@ -43633,6 +43713,22 @@
       ],
       "fetched_at": "2026-12-24T04:24:21.122022+00:00",
       "path": "articles/2026-12-23-author-claude-aws-10-100.md"
+    },
+    {
+      "name": "Claude.",
+      "genre": "article",
+      "url": "https://ruben.substack.com/p/claude",
+      "published": "2026-02-18",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2136094542810284099"
+      ],
+      "fetched_at": "2026-12-25T03:12:18.916272+00:00",
+      "path": "articles/2026-02-18-author-claude.md"
     },
     {
       "name": "Claude’s next upgrade will block some AI research",
@@ -49871,6 +49967,24 @@
       "path": "articles/2026-11-14-author-indiaai-backed-chariot-launches-speech-ai-model-that-understands-context-across.md"
     },
     {
+      "name": "Initial Pre-Training Checkpoints for Marin “Mochi” 535B-A23B",
+      "genre": "article",
+      "url": "https://marin.community/blog/2026/11/17/marin-mochi-pretraining-checkpoints/",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は未検証（unverified）。実用性・再現性は独立確認していない。元投稿の「最終チェックポイントもmainにある」は公式モデルカードと相違する。確認時のmainは65Kの平均化チェックポイントで、最終262K版はstep-393491。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123416009478471722"
+      ],
+      "fetched_at": "2026-12-25T03:10:56.164191+00:00",
+      "path": "articles/2026-11-17-author-initial-pre-training-checkpoints-for-marin-mochi-535b-a23b.md"
+    },
+    {
       "name": "Inside India’s scramble for AI independence",
       "genre": "article",
       "url": "https://www.technologyreview.com/2025/07/04/1119705/inside-indias-scramble-for-ai-independence/",
@@ -54419,6 +54533,22 @@
       "path": "articles/2026-11-07-author-no-second-run-does-rsi-stop-at-frontier-pre-training.md"
     },
     {
+      "name": "No Threadripper, no x8/x8: how I got NemoChonk Nano to 4700+ tok/s prefill on 2x 3090",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yrtccx/no_threadripper_no_x8x8_how_i_got_nemochonk_nano/",
+      "published": "2026-12-23",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136239504696516849"
+      ],
+      "fetched_at": "2026-12-25T03:06:41.068419+00:00",
+      "path": "articles/2026-12-23-author-no-threadripper-no-x8-x8-how-i-got-nemochonk-nano-to-4700-tok-s-prefill-on-2x-30.md"
+    },
+    {
       "name": "Node2Shell: Brotli Flaw Triggers Patching Across Microsoft, Node.js, Python Packages",
       "genre": "article",
       "url": "https://www.securityweek.com/node2shell-brotli-flaw-triggers-patching-across-microsoft-node-js-python-packages/",
@@ -58099,6 +58229,22 @@
       ],
       "fetched_at": "2026-12-13T13:33:10.893120+00:00",
       "path": "articles/2026-11-03-author-search-console.md"
+    },
+    {
+      "name": "Search.",
+      "genre": "article",
+      "url": "https://ruben.substack.com/p/grok-420",
+      "published": "2026-03-22",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2136094542810284099"
+      ],
+      "fetched_at": "2026-12-25T03:13:04.962771+00:00",
+      "path": "articles/2026-03-22-author-search.md"
     },
     {
       "name": "Security Update for Trellix HX Appliances",
@@ -91236,6 +91382,37 @@
       "summary": "READMEでは、cogsec は考えを証拠と有力な別の説明に照らして検討し、level は判断を左右する事実を含む直接的な回答や推奨を返し、sift は主張の根拠や各部分の確かさ、説明となる考えを整理すると説明されています。各スキルは名前を指定して呼び出します。"
     },
     {
+      "name": "Symphony",
+      "genre": "coding-agent",
+      "url": "https://github.com/Knoir-0/symphony",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のライセンスは Apache-2.0 または MIT の選択制。GitHub APIの検出値は Apache-2.0。機能・性能は作者の説明に基づき、500ms未満の中断時間や通信範囲などは独立実測していない。",
+      "repo": "Knoir-0/symphony",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 17247,
+      "language": "Rust",
+      "created": "2026-12-04",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133549776222175731"
+      ],
+      "fetched_at": "2026-12-25T03:07:20.230995+00:00",
+      "path": "entries/coding-agent/knoir-0-symphony.md",
+      "summary": "READMEによると、macOS・Linux・Android端末をmDNSまたは手動IP等で検出・ペアリングし、mTLSで接続する。Conductorがエージェントのツール呼び出し、サブエージェントへの委任、タスクDAG計画を管理する。SKILL.mdとローカルMCPサーバーを利用できる。定期実行、Git worktr"
+    },
+    {
       "name": "pi-a2ui",
       "genre": "coding-agent",
       "url": "https://github.com/Pratnomenis/pi-a2ui",
@@ -92031,6 +92208,22 @@
       "fetched_at": "2026-11-09T12:08:41Z",
       "path": "links/coding-agent/code.claude.com-claude-code-dynamic-workflows.md",
       "summary": "1つの会話では捌ききれない規模の作業（コードベース全体のバグ掃討、500ファイルの移行、出典を突き合わせる調査）を、JavaScript のワークフロースクリプトに計画として持たせて実行するための Claude Code の機能。"
+    },
+    {
+      "name": "Claude Code.",
+      "genre": "coding-agent",
+      "url": "https://ruben.substack.com/p/claude-code",
+      "published": "2026-03-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2136094542810284099"
+      ],
+      "fetched_at": "2026-12-25T03:12:19.334806+00:00",
+      "path": "articles/2026-03-19-author-claude-code.md"
     },
     {
       "name": "Claude Code×AIで月100万円の動画編集外注費を０円にした方法｜４ヶ月磨いた「3つの秘伝スキル」をコードごと全部公開｜AI編集の鍵は「ルール・工程・コード〖Codexにも対応〗",
@@ -112939,6 +113132,24 @@
       "path": "articles/2026-12-20-phantom-ai-231-kandinsky-imagesr-2.0-flash.md"
     },
     {
+      "name": "🍌 Banana. — Ruben Hassid",
+      "genre": "image-gen",
+      "url": "https://ruben.substack.com/p/banana-2-3bd",
+      "published": "2026-03-01",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者の試用例を含む。画質改善や解像度指定の再現性、無料利用の上限は未確認。記事のThinking指定はGoogleの発表時の対応範囲より限定的。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/0xGky/status/2136094542810284099"
+      ],
+      "fetched_at": "2026-12-25T03:12:57.177144+00:00",
+      "path": "articles/2026-03-01-author-banana.-ruben-hassid.md"
+    },
+    {
       "type": "repo",
       "repo": "7err4/fumika",
       "name": "Fumika — ローカル漫画・画像・LoRA学習スタジオ",
@@ -133042,6 +133253,37 @@
       "summary": "Step 5 Preview は、テキストと画像を入力し、テキストを出力するモデルとして記載されている。長いコンテキストを使った推論やツール利用、コードベースをまたぐソフトウェア開発、文書・図表・画像・動画の分析などがREADMEで説明されている。動画入力は紹介文に記載がある一方、仕様表の入力欄にはテキストと画像のみ記"
     },
     {
+      "name": "Llama2.c64",
+      "genre": "model-serving",
+      "url": "https://github.com/ytmytm/llama2.c64",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはMITと記載する一方、GitHub APIのライセンス測定値はunknown。作者が示す約8分/tokenは推定値で、attentionの計算量により遅くなると説明されている。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ytmytm/llama2.c64",
+      "stars": 98,
+      "forks": 7,
+      "open_issues": 2,
+      "size_kb": 1148,
+      "language": "C",
+      "created": "2025-04-27",
+      "updated": "2025-04-29",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123387319902196093"
+      ],
+      "fetched_at": "2026-12-25T03:08:45.035900+00:00",
+      "path": "entries/model-serving/ytmytm-llama2.c64.md",
+      "summary": "作者によると、Commodore 64で260K TinyStoriesモデルを実行し、入力に続く短い物語を生成する。チャット用に学習されたモデルではない。"
+    },
+    {
       "name": "UltraFast Embodied",
       "genre": "model-serving",
       "url": "https://github.com/ultrafast-embodied/ultrafast-embodied",
@@ -134609,6 +134851,37 @@
       "fetched_at": "2026-12-17T03:09:47.331676+00:00",
       "path": "entries/model-serving/fashffffffff-flact.md",
       "summary": "READMEでは、疎なMixture-of-Experts（MoE）言語モデル向けの推論エンジン兼重みコンパイラと説明されている。Qwen4向けエディションは30B〜40B級でVRAMとRAMに収まるモデル、3tierエディションはRAMを超える100B〜320B以上のモデルを対象とし、後者はNVMeストリーミングに対"
+    },
+    {
+      "name": "LLMPSP",
+      "genre": "model-serving",
+      "url": "https://github.com/thatblend/LLMPSP",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成速度やメモリ使用量は作者の報告。実機での再現性は未確認。コードはMIT、モデル重みは別のFalcon LLM Licenseが適用されるとREADMEに明記されている。",
+      "repo": "thatblend/LLMPSP",
+      "stars": 28,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 1049,
+      "language": "C",
+      "created": "2026-08-27",
+      "updated": "2026-11-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 6,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123387319902196093"
+      ],
+      "fetched_at": "2026-12-25T03:08:56.334205+00:00",
+      "path": "entries/model-serving/thatblend-llmpsp.md",
+      "summary": "PSPのCPU上でFalcon-H1-Tiny-90M-Instructの4bit量子化版を実行する。作者によれば推論は端末内で完結し、会話、質問応答、詩や短編の生成に対応する。作者報告ではCPUオーバークロック時に約2トークン/秒。READMEのプログラム生成例には動作しなかった旨の注記がある。"
     },
     {
       "name": "Local AI field notes",
@@ -139558,6 +139831,30 @@
       "fetched_at": "2026-12-21T23:05:32Z",
       "path": "models/model-serving/wavecut-nemochonk-nano-95b-a7b-preview-mxfp4-ninfer-all.md",
       "summary": "MistralとNVIDIAが共同事前学習したMistral 5 Nano PreviewのNInfer v4変換版です。モデルカードは画像入力、ツール呼び出し、構造化出力、MTPによる投機的デコードを説明しています。動画入力には対応しません。画像入力には --vision --vision-residency res"
+    },
+    {
+      "name": "NemoChonk Nano 95B-A7B Preview Strata",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata",
+      "model": "strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "長コンテキストのプリフィル修正効果は対象モデルカードでは確認できない。速度・品質の数値は配布者の測定。モデルの重みはMistral公式配布ではない。",
+      "downloads": 0,
+      "likes": 220,
+      "created": "2026-12-18",
+      "updated": "2026-12-19",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136239504696516849"
+      ],
+      "fetched_at": "2026-12-25T03:07:19+00:00",
+      "path": "models/model-serving/strata-engine-nemochonk-nano-95b-a7b-preview-strata.md",
+      "summary": "MistralのNemoChonk Nano PreviewをStrataでローカル推論するための量子化パック。95.2Bパラメータのうち、トークンごとに6.7Bが有効。配布者によると、任意のVisionファイルで画像入力、DMTP5ファイルでドラフト生成を利用できる。"
     },
     {
       "name": "NemoChonk-Nano-95B-A7B-Preview GGUF",
@@ -167440,6 +167737,37 @@
       "summary": "作者のREADMEでは、Surge、Loon、Quantumult X、Stash、Shadowrocket向けに、Siriの一般質問、作図、文章作成、視覚機能をカスタム大規模言語モデルへ接続できるとしている。Grok、Claude、GPT、Gemini、DeepSeek、およびOpenAI互換・Claude形式の中継"
     },
     {
+      "name": "OxideTerm",
+      "genre": "other",
+      "url": "https://github.com/AnalyseDeCircuit/oxideterm",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "メモリ使用量はREADME掲載の作者による比較値で、独立実測は未確認。投稿のGPUIによるネイティブ描画について、READMEではGPU描画と説明している。",
+      "repo": "AnalyseDeCircuit/oxideterm",
+      "stars": 2487,
+      "forks": 227,
+      "open_issues": 50,
+      "size_kb": 308053,
+      "language": "Rust",
+      "created": "2026-01-21",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133546743643922832"
+      ],
+      "fetched_at": "2026-12-25T03:10:38.293894+00:00",
+      "path": "entries/other/analysedecircuit-oxideterm.md",
+      "summary": "SSH、SFTP、Mosh、RDP/VNCなどの接続を管理し、端末・ファイル転送・リモートIDE・ポート転送を同じタブ内に配置できる。READMEによるとClaude CodeとCodexはACPで接続でき、MCP経由の端末アクセスには取り消し可能な権限がある。"
+    },
+    {
       "name": "Crown Engine",
       "genre": "other",
       "url": "https://github.com/crownengine/crown",
@@ -168317,6 +168645,37 @@
       "fetched_at": "2026-12-24T18:25:21.269489+00:00",
       "path": "entries/other/magenta-magenta-realtime.md",
       "summary": "MRT2はテキスト、音声プロンプト、MIDIで制御する音楽生成、MRT3は入力トラックに伴奏を生成する音声間モデル。Python推論ライブラリ（JAX / MLX）、Apple Silicon向けC++推論エンジン、サンプルアプリを提供する。DAWプラグインやアプリへの組み込みにも利用できる。"
+    },
+    {
+      "name": "LayaAir Engine",
+      "genre": "other",
+      "url": "https://github.com/layabox/LayaAir",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのProject Showcase Policyでは、エンジン利用に伴いLayaboxにプロジェクト情報の非独占・無償の紹介利用を認める。対象は非営利のショーケースおよびエコシステムの宣伝目的。Master3.0は本番環境での使用を推奨していない。",
+      "repo": "layabox/LayaAir",
+      "stars": 2283,
+      "forks": 558,
+      "open_issues": 9,
+      "size_kb": 556381,
+      "language": "TypeScript",
+      "created": "2019-09-02",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 64,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123423551386689762"
+      ],
+      "fetched_at": "2026-12-25T03:17:15.771398+00:00",
+      "path": "entries/other/layabox-layaair.md",
+      "summary": "3Dシーン、マテリアル、パーティクル、ブループリント、アニメーション、物理、UIの編集。WebGL・WebGPU・OpenGL・Vulkanに対応し、PBRやForward+などの描画機能を提供するとREADMEに記載されている。HTML5、Android、iOS、Mac、Windows、Linux、WeChat等のミ"
     },
     {
       "name": "Vital",
@@ -181714,6 +182073,37 @@
       "summary": "READMEでは、SpookyGhostを手続き型のスプライトアニメーションツールと説明している。"
     },
     {
+      "name": "iLoader X",
+      "genre": "other",
+      "url": "https://github.com/iamgasgass/iLoaderX",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は最新版を1.7.1としているが、取得済みREADMEの版は1.7.6。 投稿の最新版1.7.1に対し、取得済みREADMEは1.7.6。iOS 27以降の自己ペアリングにはsiboot X等の初期導入手段が必要。iOS 17.4〜26ではPCで作成したペアリングファイルを使用する。ライセンスはSideInstaller Licenseで、READMEはソース形式での共有とライセンス・クレジットの付記を条件としている。詳細な許諾範囲は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "iamgasgass/iLoaderX",
+      "stars": 350,
+      "forks": 26,
+      "open_issues": 2,
+      "size_kb": 25417,
+      "language": "Swift",
+      "created": "2026-11-23",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133547318347805073"
+      ],
+      "fetched_at": "2026-12-25T03:10:18.539926+00:00",
+      "path": "entries/other/iamgasgass-iloaderx.md",
+      "summary": "SideStore、LiveContainerなどのIPAの署名・インストール、証明書とプロビジョニングプロファイルの管理、App IDの残数表示、BariStoreの証明書・ペアリングファイルとの互換性を提供すると作者は説明している。"
+    },
+    {
       "name": "Hesiod",
       "genre": "other",
       "url": "https://github.com/ottolink-dev/Hesiod",
@@ -185853,6 +186243,37 @@
       "fetched_at": "2026-12-10T12:26:49.178286+00:00",
       "path": "entries/other/pithings-advocaat.md",
       "summary": "TypeSafe Jevを利用する型安全なTypeScriptクライアント。READMEの例では、同じデータへの分類、はい・いいえ判定、深刻度評価を1回のask呼び出しでまとめ、choice、boolean、chance、score、boxなどの回答を取得する。"
+    },
+    {
+      "name": "X-Battery",
+      "genre": "other",
+      "url": "https://github.com/youmikk/X-Battery",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者によると対応は一部の型番・接続方式に限られ、新規プロトコルの一部は全型番の実機検証が未完了。更新確認や任意のフィードバック送信には通信を伴う。",
+      "repo": "youmikk/X-Battery",
+      "stars": 108,
+      "forks": 14,
+      "open_issues": 30,
+      "size_kb": 11497,
+      "language": "Rust",
+      "created": "2026-10-21",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2133546996900487448"
+      ],
+      "fetched_at": "2026-12-25T03:10:29.184533+00:00",
+      "path": "entries/other/youmikk-x-battery.md",
+      "summary": "対応するマウス、キーボード、ヘッドセット、ゲームパッドの電量をタスクバーやトレイに表示する。機器によってDPI、ポーリングレート、音量なども調整できる。"
     },
     {
       "name": "muse-grok-x-search",
@@ -194043,6 +194464,30 @@
       "summary": "配布元は、トークン化、文分割、複数語トークンの展開、品詞タグ付け、形態素解析、依存構造解析、レンマ化を行うPython NLPパイプラインと説明しています。自動言語識別とコードスイッチングにも対応するとしています。これらは作者の説明で、独立検証済みの性能を示すものではありません。"
     },
     {
+      "name": "Bienenelfe-Mini",
+      "genre": "other",
+      "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+      "model": "Aleph-Alpha/Bienenelfe-Mini",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布元は本番利用・AIシステムへの組み込み・意思決定支援への使用を推奨していない。Apache 2.0の対象は当該リポジトリの重みと設定ファイル。GGUF版は別リポジトリ。",
+      "downloads": 5450,
+      "likes": 193,
+      "created": "2026-11-24",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133549777962885385"
+      ],
+      "fetched_at": "2026-12-25T03:06:33Z",
+      "path": "models/other/aleph-alpha-bienenelfe-mini.md",
+      "summary": "英語・ドイツ語のテキスト生成、推論モード、ツール呼び出しに対応すると配布元は説明。RAG、コード生成、MoEの解析や追加学習の研究に利用できる。ネイティブ文脈長は262,144トークン。最大1,048,576まで処理可能とされるが、複雑な課題では品質低下の可能性がある。"
+    },
+    {
       "name": "Black Ice",
       "genre": "other",
       "url": "https://github.com/flxrnc/black-ice",
@@ -195341,6 +195786,30 @@
       "fetched_at": "2026-12-21T04:11:55Z",
       "path": "models/other/maincode-matilda-quokka-1-40b.md",
       "summary": "テキストと画像を入力し、テキストを出力する推論モデル。言語モデル部分は39.1Bパラメータ、画像エンコーダーは0.46Bパラメータ。作者はツール呼び出しや複数段階のコーディングタスクにも対応すると説明している。動画入力には対応しない。"
+    },
+    {
+      "name": "Marin Mochi 535B-A23B",
+      "genre": "other",
+      "url": "https://huggingface.co/open-athena/Marin-Mochi-535B-A23B",
+      "model": "open-athena/Marin-Mochi-535B-A23B",
+      "license": "openmdw-1.1",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "mainは最終262K版ではなく平均化された65K版。最終版はstep-393491。262K版の推論には追加の実装対応が必要で、数値的一致は未検証。公式発表では一部ベンチマークの学習データ混入を報告しており、公平に比較できる評価には制約がある。",
+      "downloads": 1938,
+      "likes": 50,
+      "created": "2026-11-03",
+      "updated": "2026-11-20",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123416009478471722"
+      ],
+      "fetched_at": "2026-12-25T03:11:04Z",
+      "path": "models/other/open-athena-marin-mochi-535b-a23b.md",
+      "summary": "535.48Bの保存パラメータを持ち、トークン当たり約22.76Bの非埋め込みパラメータを活性化するMoE基盤モデル。異なる学習段階の重みを比較する研究や、追加学習の開始点として利用できる。指示調整済みアシスタントではない。"
     },
     {
       "name": "Maxwell-V1.0-Flash Heretic SmoothQuant + GPTQ W8A8 INT8",
