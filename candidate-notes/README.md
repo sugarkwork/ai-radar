@@ -152,10 +152,16 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: プロンプト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2133170341845577961)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/AmirMushich/status/2131158061243105457>。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2123763356163301428)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2123763319920365641)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2123759591561519453)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2123759582774464822)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: tetumemo の投稿](https://x.com/tetumemo/status/2123759570803933407)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: tetumemo の投稿](https://x.com/tetumemo/status/2123756910512079125)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
@@ -522,6 +528,20 @@
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: hsianghui の投稿](https://x.com/hsianghui/status/2133224982486675934)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: リポジトリ。 照合済み参照先: <https://github.com/TencentCloud/CubeSandbox>。
+- [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2136494913042911640)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2136494864061858281)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2136494792389624139)
+  - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2136494739583340728)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2136493922868404525)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2136390499225538973)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/0ppxnhximxr/SnapRef-Moss-v4>。
+- [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2136388330942341577)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2133206125533335783)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: hiwise_aigc の投稿](https://x.com/hiwise_aigc/status/2133192455130685468)
@@ -565,6 +585,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2133163635287662978)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
+- [X: ganfanren_ai の投稿](https://x.com/ganfanren_ai/status/2133157181596033433)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: fsoldera の投稿](https://x.com/fsoldera/status/2123754774038196452)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -590,6 +612,8 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: enju_world の投稿](https://x.com/enju_world/status/2123717996812116015)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: eng_khairallah1 の投稿](https://x.com/eng_khairallah1/status/2123764559332917348)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: eliasfrommw の投稿](https://x.com/eliasfrommw/status/2133203397490692226)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: eightma19109156 の投稿](https://x.com/eightma19109156/status/2123701003677479079)
@@ -1023,6 +1047,7 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: Yarad_ai の投稿](https://x.com/Yarad_ai/status/2136567391811158092)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。 確認できた対象種別: 外部サイト。
 - [X: Yarad_ai の投稿](https://x.com/Yarad_ai/status/2133282624328360067)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
@@ -1540,8 +1565,14 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: BeyondTheBoxCN の投稿](https://x.com/BeyondTheBoxCN/status/2136378917011566663)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/KimiProduct/status/2136031539461030058>。
+- [X: BeyondTheBoxCN の投稿](https://x.com/BeyondTheBoxCN/status/2136371385111077082)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。
 - [X: BeyondTheBoxCN の投稿](https://x.com/BeyondTheBoxCN/status/2136363818892833045)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/gf_t97/status/2136037326329638932>。
+- [X: BeyondTheBoxCN の投稿](https://x.com/BeyondTheBoxCN/status/2136356280230912441)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: BeyondTheBoxCN の投稿](https://x.com/BeyondTheBoxCN/status/2136348720560058809)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: BeyondTheBoxCN の投稿](https://x.com/BeyondTheBoxCN/status/2136341171571974243)
