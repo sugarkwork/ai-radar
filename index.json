@@ -1,5 +1,5 @@
 {
-  "count": 8872,
+  "count": 8880,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13935,6 +13935,37 @@
       "fetched_at": "2026-12-22T14:43:50.700786+00:00",
       "path": "entries/3d-motion/laszapens-atta.md",
       "summary": "JSON Spec v3から形状を生成し、寸法・体積・トポロジーなどを測定できます。検証結果はpass・degraded・failの3段階で、出力時に検証を適用します。GLB、3MF、STL、OBJなどに出力できます。STEPとDXFには追加依存関係が必要です。Blenderは標準機能には不要で、.blend出力やスタ"
+    },
+    {
+      "name": "Flexora",
+      "genre": "3d-motion",
+      "url": "https://github.com/recode2025/Flexora",
+      "repo": "recode2025/Flexora",
+      "license": "Apache-2.0",
+      "stars": 72,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 20,
+      "size_kb": 208278,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2136386474488566076"
+      ],
+      "fetched_at": "2026-12-25T13:26:43.525433+00:00",
+      "path": "entries/3d-motion/recode2025-flexora.md",
+      "summary": "READMEによると、既存の衣装メッシュに固定エッジ、グリップ領域、弱点領域を設定し、1つまたは2つの操作対象をアニメーションして布を破断させます。シート状の布に加え、ニットのループやフィッシュネットのストランド単位の破断、2層を一緒にベイクする機能を説明しています。ベイク結果は別オブジェクトになり、元メッシュ、シェイ"
     },
     {
       "repo": "CurioCrafter/CurioMesh",
@@ -63843,6 +63874,24 @@
       "path": "articles/2026-12-23-author-temporal-rules-and-model-explanations-for-threat-hunting-a-comparative-study.md"
     },
     {
+      "name": "Tencent: 米国のGPU遠隔アクセス規制が中国のAI開発に与える影響",
+      "genre": "article",
+      "url": "https://assets.theregister.com/2026/11/19/2026/?td=keepreading",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "規制の適用範囲や法的詳細はこの記事では説明されていない。中国製チップで推論需要を満たせることや国内供給網が発展することはLau氏の見解として報じられており、独立した性能評価・予測ではない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/awe0_io/status/2123689465260781670"
+      ],
+      "fetched_at": "2026-12-25T13:24:09.596545+00:00",
+      "path": "articles/2026-11-19-author-tencent-gpu-ai-1b45dd3302.md"
+    },
+    {
       "name": "Terminal-RSI: Recursive Self-Improving Terminal Agents via Recursive Self-Rewrite and Policy-Refine",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.22192",
@@ -68547,6 +68596,24 @@
       ],
       "fetched_at": "2026-12-23T00:10:35.377896+00:00",
       "path": "articles/2026-11-17-author-ai-32.md"
+    },
+    {
+      "name": "イラスト・設定画・回転映像を使ったClaude Opus 5.6＋Blenderのキャラクター造形記録",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2136397823474373021",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "完成モデルや作業手順の独立検証は確認できない。投稿時点では造形段階で、骨格を入れる作業は次の段階と著者が説明している。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2136397823474373021"
+      ],
+      "fetched_at": "2026-12-25T13:22:13.153408+00:00",
+      "path": "articles/2026-12-25-author-claude-opus-5.6-blender.md"
     },
     {
       "name": "インフルエンザの学級閉鎖が増える冬の換気｜CO2モニターで「換気が足りているか」を数字で見る",
@@ -80323,6 +80390,37 @@
       "fetched_at": "2026-12-03T01:15:35.645326+00:00",
       "path": "entries/coding-agent/google-antigravity-antigravity-cli.md",
       "summary": "READMEの説明では、コードベースを理解し、許可を得て編集し、コマンドを実行するターミナル向けCLI。複数ステップの推論、複数ファイル編集、ツール呼び出し、履歴の保持を挙げている。これらはREADME記載の機能説明であり、独立した動作確認ではない。"
+    },
+    {
+      "name": "AOCI-CODE",
+      "genre": "coding-agent",
+      "url": "https://github.com/aoci-spec/aoci-code",
+      "repo": "aoci-spec/aoci-code",
+      "license": "unknown",
+      "stars": 3417,
+      "language": "Go",
+      "created": "2026-08-08",
+      "updated": "2026-12-25",
+      "forks": 305,
+      "open_issues": 23,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11947,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能・性能・ローカル動作に関する記述は作者による説明で、独立した実機検証は未実施。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Ryrenz/status/2123689310478008785"
+      ],
+      "fetched_at": "2026-12-25T13:20:32.351174+00:00",
+      "path": "entries/coding-agent/aoci-spec-aoci-code.md",
+      "summary": "コードファイルやデータベーステーブルごとに、役割・関連先・外部インターフェース・守るべき制約などを記した索引を作成し、プロジェクト内に保存します。READMEによると、エージェントはMCPサーバー経由で索引を参照し、コード変更後に更新が必要な項目を検出します。対応データベースとしてMySQL、PostgreSQL、Mo"
     },
     {
       "type": "repo",
@@ -202695,6 +202793,35 @@
       "summary": "READMEの説明によると、KPixは静止画とアニメーション向けのピクセルアートエディタです。インデックスカラーを使用し、パラメータからカラーパレットの色階調を生成します。描画ツール、色ランプに基づくシェーディング、参照・シェーディング・ディザリング・グリッド／遠近補助レイヤー、フレームごとの表示時間やオニオンスキンに"
     },
     {
+      "name": "ZIPP",
+      "genre": "other",
+      "url": "https://github.com/xth430/zipp",
+      "repo": "xth430/zipp",
+      "stars": 23,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 4860,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2136326071922700411"
+      ],
+      "fetched_at": "2026-12-25T13:34:35.101393+00:00",
+      "path": "entries/other/xth430-zipp.md",
+      "summary": "画像群から初期再構成を推定するか、既存の再構成を入力し、画像上の点を予測位置の近傍で対応付けてカメラ姿勢、内部パラメータ、3D点を調整する。出力はCOLMAPモデルのカメラと疎な点で、READMEによると3D Gaussian splattingのコードから直接読み込める。"
+    },
+    {
       "name": "Hermes Marketing Dashboard",
       "genre": "other",
       "url": "https://github.com/tonbistudio/hermes-marketing-dashboard",
@@ -202786,6 +202913,37 @@
       "fetched_at": "2026-12-21T11:49:25.401732+00:00",
       "path": "entries/other/akumaburn-libershift.md",
       "summary": "作者によると、言語モデルの拒否に関係する重みを編集し、測定した受容方向へ振り向ける手法を実装する。Qwen系モデルについて拒否率、KL、パープレキシティなどの評価結果を掲載している。"
+    },
+    {
+      "name": "TabunKoko",
+      "genre": "other",
+      "url": "https://github.com/raspy135/TabunKoko",
+      "repo": "raspy135/TabunKoko",
+      "license": "unknown",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "forks": 6,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 246,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは商用利用不可と記載。視線機能はUniGazeに依存し、マルチモニター対応は作者が実機ではなくシミュレーションで試した実験的機能と説明している。READMEにある機能・プライバシーの記述は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2136358292070998476"
+      ],
+      "fetched_at": "2026-12-25T13:31:07.475482+00:00",
+      "path": "entries/other/raspy135-tabunkoko.md",
+      "summary": "READMEによると、通常のWebカメラを使って視線付近にクリック用の文字ヒントを表示し、Right Altに続けて文字キーを押すと対象をクリックする。手ジェスチャーではウィンドウ切替、Windows UI Automationで公開された編集可能フィールドへの移動、視線ポインター操作ができると説明されている。"
     },
     {
       "repo": "ktaletsk/jevframe",
@@ -233296,6 +233454,37 @@
       "summary": "**MiniMax H3 用の「タイムライン付きクリップ編集」ノード群**。生成したクリップをタイムラインに並べ、切る・繋ぐ・延ばす・間を埋めるを1つのUIで行う。タイムラインは簡易動画エディタとして動く。"
     },
     {
+      "name": "ComfyUI-Mie-Tela",
+      "genre": "video-gen",
+      "url": "https://github.com/MieMieeeee/ComfyUI-Mie-Tela",
+      "repo": "MieMieeeee/ComfyUI-Mie-Tela",
+      "license": "unknown",
+      "stars": 265,
+      "language": "Python",
+      "created": "2026-12-05",
+      "updated": "2026-12-24",
+      "forks": 24,
+      "open_issues": 26,
+      "commits_30d": 93,
+      "commit_cadence": "daily",
+      "commits_90d": 93,
+      "size_kb": 19643,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは不明。Viggleの人物置換ワークフローについて、READMEはチュートリアルへの案内を掲載しているが、具体的な操作手順やこの機能の個別検証結果は提示されたREADME範囲では確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2136371368635855261"
+      ],
+      "fetched_at": "2026-12-25T13:30:56.723886+00:00",
+      "path": "entries/video-gen/miemieeeee-comfyui-mie-tela.md",
+      "summary": "ComfyUI上で公式Tela runtimeを利用し、動画生成、画像編集、動画内の被写体置換、画像・動画のアップスケールを行うプラグイン。READMEはViggleのキャラクター置換を含む動画チュートリアルも案内している。Viggleの個別操作手順はチュートリアルへの案内まで確認でき、README範囲では詳細未確認。"
+    },
+    {
       "name": "ComfyUI-MiniMaxH3-PrefixStream",
       "genre": "video-gen",
       "url": "https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream",
@@ -237206,6 +237395,37 @@
       "fetched_at": "2026-12-25T04:53:19.826659+00:00",
       "path": "entries/video-gen/mvrl-track2view.md",
       "summary": "既存動画を指定したカメラ軌道に沿って再生成する。元視点と目標視点に投影した同じ3D点の軌跡を動画拡散モデルの条件に使う。著者は視点間の同期とカメラ精度の改善を報告している。"
+    },
+    {
+      "name": "Awsome_simple_any_movie_to_cartoon_creator",
+      "genre": "video-gen",
+      "url": "https://github.com/mechagdynia/Awsome_simple_any_movie_to_cartoon_creator",
+      "repo": "mechagdynia/Awsome_simple_any_movie_to_cartoon_creator",
+      "license": "MIT",
+      "stars": 10,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-13",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 115,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "出力品質、処理時間、VRAM要件、リップシンクや自動修復の効果はREADME記載の作者説明で、独立した実機検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2136356279190786099"
+      ],
+      "fetched_at": "2026-12-25T13:31:51.456940+00:00",
+      "path": "entries/video-gen/mechagdynia-awsome_simple_any_movie_to_cartoon_creator.md",
+      "summary": "READMEによると、ComfyUI、MiniMax-H3、Whisper、FFmpeg、RealESRGANを組み合わせ、ライブアクション動画を複数のアニメ風スタイルで処理してMP4にまとめるパイプライン。キャラクター・小道具・背景の参照素材を先に用意する工程、音声の文字起こしとリップシンク用マッピング、ショットのQ"
     },
     {
       "name": "Householder Motion Embedding (NoiseControl)",
