@@ -1,5 +1,5 @@
 {
-  "count": 9188,
+  "count": 9202,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -5068,6 +5068,37 @@
       "last_release_at": "2026-11-02",
       "path": "entries/3d-motion/gkjohnson-three-gpu-pathtracer.md",
       "summary": "既存の Three.js シーンとカメラを使い、物理ベースの材質、面光源、被写界深度を含むシーンを描画できる。"
+    },
+    {
+      "name": "MotionBricks",
+      "genre": "3d-motion",
+      "url": "https://github.com/NVlabs/motionbricks",
+      "repo": "NVlabs/motionbricks",
+      "license": "unknown",
+      "stars": 2055,
+      "language": "Python",
+      "created": "2026-04-21",
+      "updated": "2026-10-26",
+      "forks": 194,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 26895,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはApache 2.0と表示していますが、ライセンスファイル本文は今回の資料に含まれていないため、ライセンス条件の詳細は未確認です。README記載の動作環境はWindows/Linux（x86-64）、NVIDIA GeForce RTX 4090でのテスト例です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/tetumemo/status/2123759522733056044"
+      ],
+      "fetched_at": "2026-12-25T22:49:59.864453+00:00",
+      "path": "entries/3d-motion/nvlabs-motionbricks.md",
+      "summary": "READMEによると、MotionBricksはキャラクターとロボットをリアルタイムにアニメーションするモジュラー型の潜在生成モデル。直近4つのポーズと最大4つの目標ポーズの間を補間し、SOMA人体モデルとUnitree G1向けの事前学習済みモデル、Pythonランタイム、InbetweenerとScene Prev"
     },
     {
       "name": "TripoSG",
@@ -21959,6 +21990,24 @@
       ],
       "fetched_at": "2026-12-25T21:52:35.772580+00:00",
       "path": "articles/2026-07-29-author-pianoid-midi-3d.md"
+    },
+    {
+      "name": "PocketTAKE: Directing Whole-Body Motion in the Palm of Your Hand",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.20783",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の要旨と本文HTMLは、12種類の英語指示・各8 seedの評価でPocketTAKEが73/96、ARDYが64/96、Kimodoが68/96のcue checksに合格と記載。一方、公式プロジェクトページと連携GitHub READMEは同じ96件の比較をPocketTAKE 48/96と記載しており、数値が食い違う。対象となる評価版・集計の違いは確認できないため、性能比較の数値は論文とプロジェクトページで不一致と明記する。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133162729233846478"
+      ],
+      "fetched_at": "2026-12-25T22:53:03.845948+00:00",
+      "path": "articles/2026-12-13-author-pockettake-directing-whole-body-motion-in-the-palm-of-your-hand.md"
     },
     {
       "name": "Pose-based Neural Clothing for Animated Characters",
@@ -53225,6 +53274,22 @@
       "path": "articles/2026-12-22-author-google-antigravity.md"
     },
     {
+      "name": "Google Built a Giant ‘Mirror Dimension’ Internet to Test Its Chrome AI Agents",
+      "genre": "article",
+      "url": "https://www.wired.com/story/google-built-a-giant-mirror-dimension-internet-to-test-its-chrome-ai-agents/",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123763304552091955"
+      ],
+      "fetched_at": "2026-12-25T22:49:40.422261+00:00",
+      "path": "articles/2026-11-19-author-google-built-a-giant-mirror-dimension-internet-to-test-its-chrome-ai-agents.md"
+    },
+    {
       "name": "Google DeepMind、細胞応答を予測するCellGemmaを公開",
       "genre": "article",
       "url": "https://siliconangle.com/2026/12/01/google-deepmind-launches-lightweight-cellgemma-model-to-accelerate-cancer-treatment-research/",
@@ -54844,6 +54909,24 @@
       ],
       "fetched_at": "2026-12-22T19:42:26.517086+00:00",
       "path": "articles/2026-12-16-author-how-to-make-a-short-film-with-an-ai-agent-in-7-steps-using-muse-video-2.0-on-hig.md"
+    },
+    {
+      "name": "How to master the game of money — One page, one day a year, and a lifetime to compound",
+      "genre": "article",
+      "url": "https://x.com/i/article/2130338032037294080",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "原記事の本文を直接取得できず、本文内容と公開日は記事を転載・解説する FlowLab のページで確認した。掲載内容は著者の説明として扱い、方法の有効性や実用性は独立検証していない。記事中の投資数値・設定例は著者が例示したもので、個別の投資助言や成果保証ではない。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/ganfanren_ai/status/2133157181596033433"
+      ],
+      "fetched_at": "2026-12-25T23:01:08.138671+00:00",
+      "path": "articles/2026-12-09-author-how-to-master-the-game-of-money-one-page-one-day-a-year-and-a-lifetime-to-compou.md"
     },
     {
       "name": "How to set up Claude",
@@ -65536,6 +65619,24 @@
       ],
       "fetched_at": "2026-12-24T18:15:58.990311+00:00",
       "path": "articles/2026-12-23-author-strategic-planning-for-full-clearances-in-chinese-eight-ball-billiards.md"
+    },
+    {
+      "name": "StreamRender-H3：コードゲームエンジンとストリーミング拡散レンダリングによるインタラクティブな世界",
+      "genre": "article",
+      "url": "https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の実測値とデモは著者による報告であり、独立検証ではない。公開時点の評価対象はレースゲーム1シナリオで、レンダラー等もレースデータのみで学習したと記事に記載。一般のゲームへの適用範囲や再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2136243020613988705"
+      ],
+      "fetched_at": "2026-12-25T22:50:59.940077+00:00",
+      "path": "articles/2026-12-23-author-streamrender-h3.md"
     },
     {
       "name": "Stripe & the APIs of the Future",
@@ -140689,6 +140790,37 @@
       "summary": "READMEによると、GeminiAgentはmacOSネイティブのGemini.app（Task Mode）をローカルのバックグラウンドサブエージェントとして扱うMCPサーバーです。非同期タスクの送信・状態確認・結果取得などのツールを公開し、ホスト切断後もデーモンがタスクを管理すると説明されています。Git work"
     },
     {
+      "name": "Magpie",
+      "genre": "mcp-server",
+      "url": "https://github.com/akshaykrishh/magpie",
+      "repo": "akshaykrishh/magpie",
+      "license": "GPL-3.0",
+      "stars": 2,
+      "language": "Rust",
+      "created": "2026-07-30",
+      "updated": "2026-12-01",
+      "forks": 0,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 25,
+      "size_kb": 1645,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとLinuxの実機でデスクトップアプリを手動実行した確認はまだなく、macOSのリリースもコード署名待ちです。Linuxでの実機動作やmacOSの配布状況は未確認です。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/awe0_io/status/2123764314700235229"
+      ],
+      "fetched_at": "2026-12-25T23:01:08.434908+00:00",
+      "path": "entries/mcp-server/akshaykrishh-magpie.md",
+      "summary": "クリップボード内容をショートカットで保存し、スクリーンショットをOCR処理して全文検索可能にする機能をREADMEに記載。保存内容から利用者が項目を選んで作業キュー「Now」に移せます。MCPサーバーはキューの参照・項目取得・完了や失敗の記録・項目追加・検索を提供し、CLIからの操作やエージェントCLIへのキュー引き渡"
+    },
+    {
       "name": "Oryn Works",
       "genre": "mcp-server",
       "url": "https://github.com/orynworks/orynworks",
@@ -168080,6 +168212,37 @@
       "summary": "READMEによると、対応するBYD Android車載機でUSB有線・無線CarPlayを利用できる。無線はWi-Fi Direct、車載機のホットスポット、同一LANに対応。検証済みファームウェアではHUDへのナビ表示も提供する。"
     },
     {
+      "name": "CrossDesk",
+      "genre": "other",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "repo": "kunkundi/crossdesk",
+      "license": "GPL-3.0",
+      "stars": 14887,
+      "language": "C++",
+      "created": "2023-11-20",
+      "updated": "2026-12-25",
+      "forks": 1619,
+      "open_issues": 271,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 111810,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2123762294308090116"
+      ],
+      "fetched_at": "2026-12-25T23:03:25.983336+00:00",
+      "path": "entries/other/kunkundi-crossdesk.md",
+      "summary": "デスクトップ、ブラウザー、iOS／AndroidのクライアントからWindows・macOS・Linuxデスクトップを操作できます。LANではホストのIPアドレスまたはホスト名、ポート、パスワードを使って直接接続できます。セルフホスト、P2P接続、TURNリレーにも対応するとREADMEに記載されています。"
+    },
+    {
       "name": "CARLA Simulator",
       "genre": "other",
       "url": "https://github.com/carla-simulator/carla",
@@ -181199,6 +181362,37 @@
       "fetched_at": "2026-11-19T19:13:42.990946+00:00",
       "path": "entries/other/somarkai-oxr.md",
       "summary": "PDFや文書画像をMarkdownまたはJSONに変換し、レイアウト座標を含むデータを出力する。READMEでは、数式、表、化学式、化学構造、コードブロックなど13種類の文書要素を認識すると説明している。レイアウト解析モジュールは差し替え可能とされる。"
+    },
+    {
+      "name": "行测真题（原题副本・2025–2026）",
+      "genre": "other",
+      "url": "https://github.com/ERRRC/xingcezhenti",
+      "repo": "ERRRC/xingcezhenti",
+      "license": "unknown",
+      "stars": 3898,
+      "language": "unknown",
+      "created": "2026-09-16",
+      "updated": "2026-11-30",
+      "forks": 694,
+      "open_issues": 5,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 29074,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は2016～2026年、515套、58,890問、39,463枚と主張するが、対象リポジトリのREADMEは2025～2026年、72套、8,418問、4,595枚と記載している。 投稿文は2016～2026年・515套・58,890問と述べていますが、確認したREADMEは2025～2026年・72套・8,418問です。READMEには個人学習・受験準備のみ許可、商用利用と二次配布は禁止とあります。完全な条件はリポジトリのLICENSEで確認してください（今回の入力には含まれていません）。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2123763858255007785"
+      ],
+      "fetched_at": "2026-12-25T22:50:42.940416+00:00",
+      "path": "entries/other/errrc-xingcezhenti.md",
+      "summary": "READMEの範囲では、2025～2026年の行測問題72套・8,418問をMarkdownで閲覧できます。問題文、選択肢、解答、公式解説を収録し、画像はローカル化したと説明されています。ObsidianではフォルダをVaultとして開き、VS CodeやTyporaではMarkdownプレビューで閲覧する手順が記載さ"
     },
     {
       "name": "CCBaga",
@@ -194431,6 +194625,37 @@
       "summary": "Goをバックエンドとして、アプリのロジック、リアクティブグラフ、レイアウトを実行し、各プラットフォームのネイティブUIで描画するクロスプラットフォームUIエンジン。macOS、iOS、tvOS、watchOS、Android、Windows、Linux、Webに対応するとREADMEに記載。HarmonyOSはプレビュ"
     },
     {
+      "name": "小遇 Xiaoyu",
+      "genre": "other",
+      "url": "https://github.com/hsuehly/xiaoyu",
+      "repo": "hsuehly/xiaoyu",
+      "license": "AGPL-3.0",
+      "stars": 937,
+      "language": "Dart",
+      "created": "2026-11-13",
+      "updated": "2026-12-02",
+      "forks": 209,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 9907,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "内測中。実通話の費用や終了状態はVidu側の記録に依存する。豆包国内版は文字対話と通話中の音色変更に非対応。通話中はアプリを前面に置く必要がある。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2123761746385269144"
+      ],
+      "fetched_at": "2026-12-25T23:02:28.294465+00:00",
+      "path": "entries/other/hsuehly-xiaoyu.md",
+      "summary": "外見・設定・音声をカスタマイズしたデジタルヒューマンとのリアルタイム音声・ビデオ通話。写真アップロード、公式形象の選択、人設設定、音色選択、文字対話、分類済みの快捷動作、通話履歴の確認に対応するとREADMEに記載。豆包国内版では文字対話と通話中の音色変更は利用できない。"
+    },
+    {
       "name": "ClashX macOS 代理配置与使用教程",
       "genre": "other",
       "url": "https://github.com/githubvpn007/ClashX",
@@ -203674,6 +203899,37 @@
       "fetched_at": "2026-12-23T01:29:12.149694+00:00",
       "path": "entries/other/esp-dect-esp-dect.md",
       "summary": "公式READMEは、ESP32-S3の無線機能を使ってDECT基地局を実験的に構成し、GAP対応の子機を登録して通話する手順を掲載している。作者のステータス表では、登録、双方向音声、発着信、テスト音、インターネットラジオなどを記載。Home Assistant連携とSIPは任意機能で、SIP着信の音声など一部は実験中。"
+    },
+    {
+      "name": "Wanderer CAD",
+      "genre": "other",
+      "url": "https://github.com/Impressivetravel/wanderer-cad",
+      "repo": "Impressivetravel/wanderer-cad",
+      "license": "GPL-3.0",
+      "stars": 212,
+      "language": "Python",
+      "created": "2026-11-06",
+      "updated": "2026-12-19",
+      "forks": 23,
+      "open_issues": 14,
+      "commits_30d": 38,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 352183,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README添付資料では、対応するBlenderのバージョン、依存関係、実行条件の記載を確認できません。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2133158185129418940"
+      ],
+      "fetched_at": "2026-12-25T22:52:36.771149+00:00",
+      "path": "entries/other/impressivetravel-wanderer-cad.md",
+      "summary": "Blenderのビューポート内で、CAD風のコマンド入力による作図・モデリングを行うアドオン。READMEにはオブジェクトスナップ、寸法、ハッチ、ブロック、レイヤー、曲線・サーフェス・ソリッド編集、DXF入出力、レイアウトとPDF/SVG/DXF出力などが記載されています。"
     },
     {
       "name": "Geonkick",
@@ -214169,6 +214425,37 @@
       "fetched_at": "2026-12-14T00:25:37.988055+00:00",
       "path": "entries/other/pixelpainter-comfyui-subgraphnavigator.md",
       "summary": "ComfyUIのサイドバーから開くフローティングパネル。ワークフロー内の全Subgraphを深さに関係なくツリー表示し、選択したSubgraphへキャンバスを移動する。キャンバス上のグラフを実際の位置・サイズ・色で示すマップがあり、ドラッグでパン、スクロールでズーム、ノードのクリックで中央に移動できる。ノードのピン留め"
+    },
+    {
+      "name": "Sunset Lagoon Waves — ピクセルアート海岸シェーダー実験室",
+      "genre": "other",
+      "url": "https://github.com/kumi0708/pixel-art-beach-waves-lab",
+      "repo": "kumi0708/pixel-art-beach-waves-lab",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 6979,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではGodot 4版はGodot 4.3以降向けの手動移植とされ、この環境での動作確認は未実施と明記されている。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2136356280230912441"
+      ],
+      "fetched_at": "2026-12-25T22:59:39.766955+00:00",
+      "path": "entries/other/kumi0708-pixel-art-beach-waves-lab.md",
+      "summary": "256×256のピクセルアート海岸を、1パスのフラグメントシェーダーでアニメーション表示する。夕焼けと月夜の切り替え、海岸線に沿って進む波、濡れ砂への空の擬似反射、泡、海面の揺らぎ、たいまつ・星・鳥などを扱う。WebGL2のブラウザ版とGodot 4プロジェクトを収録。デバッグビューでSDFや各種マスクを可視化できる。"
     },
     {
       "name": "TypeSafe Use Case Lab",
@@ -243515,6 +243802,37 @@
       "summary": "置換音声に合わせて動画の発話動作を編集する、音声駆動の動画吹き替えシステム。READMEでは、人物の外見・動き・シーンを保ちながら発話を置き換える設計、2ステップ推論、長尺動画向けの重複窓処理を説明している。"
     },
     {
+      "name": "PixRenderer",
+      "genre": "video-gen",
+      "url": "https://github.com/Enderfga/PixRenderer",
+      "repo": "Enderfga/PixRenderer",
+      "license": "Apache-2.0",
+      "stars": 63,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 24384,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能比較・品質効果は独立検証されていない。ComfyUIの詳細な依存関係・実行条件は添付READMEでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2136548281870106965"
+      ],
+      "fetched_at": "2026-12-25T23:01:49.588217+00:00",
+      "path": "entries/video-gen/enderfga-pixrenderer.md",
+      "summary": "灰色のブロックアウト、セマンティックマップ、深度、線画、点群、スケルトン、ボディメッシュなどの構造動画を、プロンプトと任意の画像で指定した見た目の動画に変換する。12フレーム単位で出力するストリーミング方式に対応。READMEではComfyUI向けに3つのノードが案内されている。"
+    },
+    {
       "name": "minimax-h3-mac",
       "genre": "video-gen",
       "url": "https://github.com/Argus-AiTeam/minimax-h3-mac",
@@ -243606,6 +243924,37 @@
       "fetched_at": "2026-12-22T11:14:30.406733+00:00",
       "path": "entries/video-gen/zhoutimemachine-jvt.md",
       "summary": "動画をピクセル空間で生成するDiT形式のTransformer。READMEには無条件生成、クラス条件付き生成、カメラ条件付き生成が記載され、カメラ条件付き推論にはRGBのみとRGB-disparity同時生成の手順があります。"
+    },
+    {
+      "name": "VOVR",
+      "genre": "video-gen",
+      "url": "https://github.com/PolyU-VCLab/VOVR",
+      "repo": "PolyU-VCLab/VOVR",
+      "license": "MIT",
+      "stars": 56,
+      "language": "Python",
+      "created": "2026-12-17",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 43,
+      "commit_cadence": "daily",
+      "commits_90d": 43,
+      "size_kb": 42113,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能・画質に関する説明は著者の記述で、独立した実機検証は未確認。READMEでは学習コードは未公開とされている。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2136509023272800592"
+      ],
+      "fetched_at": "2026-12-25T22:55:14.662168+00:00",
+      "path": "entries/video-gen/polyu-vclab-vovr.md",
+      "summary": "低品質動画を視覚情報のみで1ステップ復元する動画超解像ツール。README記載の推論では、VOVR-Fastを使った4倍超解像、より大きなVAEデコーダーを使う設定、論文再現用の設定が示されている。画質・速度の説明は著者によるもので、独立実測ではない。"
     },
     {
       "name": "mmh3",
@@ -248034,6 +248383,30 @@
       "signup_required": "unknown",
       "path": "links/video-gen/https-civitai.com-models-3038677.md",
       "summary": "H3の4〜6秒クリップをつないで40〜50秒にするComfyUIワークフロー配布。"
+    },
+    {
+      "name": "MiniMax H3 · Singularity V3 LoRAs for ComfyUI",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/t8star/Minimax-h3_Singularity_V3_Loras",
+      "model": "t8star/Minimax-h3_Singularity_V3_Loras",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者の記載では、両ファイルはMiniMax H3 Community License Agreementの対象で、EU・英国・韓国・米国では使用・配布できません。利用前にLICENSEとNOTICEを確認してください。記載されたCPUロード・重みパッチ確認は配布者自身の報告で、動画生成の画質評価は未実施です。",
+      "downloads": 593,
+      "likes": 6,
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "type": "model",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2136494519608885743"
+      ],
+      "fetched_at": "2026-12-25T23:00:54Z",
+      "path": "models/video-gen/t8star-minimax-h3_singularity_v3_loras.md",
+      "summary": "既存のMiniMax H3ワークフローにLoRAを挿入し、Singularity V3由来の変化を試せます。配布者は、元のH3ベースモデルを維持し、Singularity V3の約34 GBのモデル全体を追加で読み込まずに使えると説明しています。これらは配布者による機能説明です。"
     },
     {
       "name": "MiniMax H3 の ComfyUI ワークフロー「Pika Remix」の使い方",
