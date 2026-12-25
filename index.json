@@ -1,5 +1,5 @@
 {
-  "count": 8729,
+  "count": 8749,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17760,6 +17760,35 @@
       "summary": "READMEによると、Webデモでアニメーションを選んで再生し、スライダーでポーズを調整できる。キャンバスのドラッグでパン、スクロールでズームでき、対応モデルではカメラ顔追跡を試せる。Open modelから独自のINP1パペットを読み込める。"
     },
     {
+      "name": "Rust'o'rama",
+      "genre": "3d-motion",
+      "url": "https://github.com/Jarnold93/RustORamaGUI",
+      "repo": "Jarnold93/RustORamaGUI",
+      "stars": 9,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 5156,
+      "language": "Rust",
+      "created": "2026-12-10",
+      "updated": "2026-12-12",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 13,
+      "commits_90d": 13,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2133343918674546937"
+      ],
+      "fetched_at": "2026-12-25T08:55:44.479838+00:00",
+      "path": "entries/3d-motion/jarnold93-rustoramagui.md",
+      "summary": "作者のREADMEによると、ブラケット露出のHDR合成、16Kの32-bit EXR／Radiance HDR出力、最大30K×15Kの16-bit TIFFバックプレート出力に対応する。塗りつぶし・クローン・クロップの編集をプロジェクトに保存し、書き出し時に再適用できる。VFXモードにはBlender用DomeLig"
+    },
+    {
       "name": "SD Gundam Studio",
       "genre": "3d-motion",
       "url": "https://github.com/tombelieber/sd-gundam-studio",
@@ -19368,6 +19397,22 @@
       "path": "articles/2026-12-23-author-animating-worlds.md"
     },
     {
+      "name": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.24835",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133396785687343459"
+      ],
+      "fetched_at": "2026-12-25T08:53:37.135729+00:00",
+      "path": "articles/2026-12-15-author-anneal-hand-pose-camera-trajectory-and-action-language-from-a-single-world-model.md"
+    },
+    {
       "name": "Apple Depth Pro 2 H+ (DepthPro2-H)",
       "genre": "3d-motion",
       "url": "https://huggingface.co/apple/DepthPro2-H",
@@ -20438,6 +20483,22 @@
       "path": "articles/2026-11-05-author-instanthand-feed-forward-3d-gaussian-splatting-for-animatable-hand-avatar-recons.md"
     },
     {
+      "name": "Introducing Anneal: one model annotates egocentric video",
+      "genre": "3d-motion",
+      "url": "https://dex-gem.ai/blog/introducing-anneal/",
+      "published": "2026-11-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133396785687343459"
+      ],
+      "fetched_at": "2026-12-25T08:53:31.868258+00:00",
+      "path": "articles/2026-11-26-author-introducing-anneal-one-model-annotates-egocentric-video.md"
+    },
+    {
       "name": "Lilo & Scratch BTS reveal the workings of Disney's new animation technique",
       "genre": "3d-motion",
       "url": "https://www.creativebloq.com/news/lilo-and-scratch-bts-show-the-workings-of-disneys-radical-new-animation-technique",
@@ -20774,6 +20835,37 @@
       ],
       "fetched_at": "2026-12-20T21:07:09.024150+00:00",
       "path": "articles/2026-11-09-author-plateau-blender-muse.md"
+    },
+    {
+      "name": "PSX Texture Prep Lite",
+      "genre": "3d-motion",
+      "url": "https://github.com/caleblunaxd123/psx-texture-prep-lite",
+      "repo": "caleblunaxd123/psx-texture-prep-lite",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 551,
+      "language": "GDScript",
+      "created": "2026-11-13",
+      "updated": "2026-11-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 11,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123650043244884132"
+      ],
+      "fetched_at": "2026-12-25T09:07:32.484030+00:00",
+      "path": "entries/3d-motion/caleblunaxd123-psx-texture-prep-lite.md",
+      "summary": "PNGなどの画像をフォルダー単位で処理し、PS1風のテクスチャをPNGとして出力する。READMEによると、2の累乗サイズへの調整、RGB555または2〜256色のパレットへの減色、4×4 Bayerディザの焼き込みに対応する。元画像は変更せず、エディターのメニューでは既存の出力ファイルをスキップする。メッシュやマテリ"
     },
     {
       "name": "PartLock-CMU",
@@ -50789,6 +50881,24 @@
       "path": "articles/2026-12-21-author-google-s-70-best-ai-tips-and-prompts-of-2026.md"
     },
     {
+      "name": "Google、Gmailなどへの他社AIのアクセスを規制　指定の接続方法を義務化",
+      "genre": "article",
+      "url": "https://japan.cnet.com/article/35256400/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CNET Japan の元ページは直接取得できなかった。公開日はチバテレ＋プラスに掲載された CNET Japan 表記で確認した。個別の ChatGPT・Claude 連携の移行状況は未確認。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/helpmanpe/status/2133342963426296132"
+      ],
+      "fetched_at": "2026-12-25T08:55:47.874614+00:00",
+      "path": "articles/2026-12-15-author-google-gmail-ai.md"
+    },
+    {
       "name": "Google、人間の関与なしに脆弱性を見つけて悪用するAIフレームワークを初めて観測　GTIGのAI脅威レポート",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/news/article/2611/16/2000003244/",
@@ -67141,6 +67251,24 @@
       "path": "articles/2026-12-21-author-1-ai-anime-studio.md"
     },
     {
+      "name": "アドビ、「Photoshop」などで生成AI機能を一括オフ　AIを使わない選択肢も提示",
+      "genre": "article",
+      "url": "https://japan.cnet.com/article/35256491/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CNET Japanの元記事は直接取得できなかった。公開日はCNET Japan名義のチバテレ＋プラス掲載版で確認した。機能の挙動はAdobe公式資料に基づく。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cnet_japan/status/2133334537782353921"
+      ],
+      "fetched_at": "2026-12-25T09:03:39.797672+00:00",
+      "path": "articles/2026-12-17-author-photoshop-ai-ai.md"
+    },
+    {
       "name": "アニメーション短編の制作技法と舞台裏",
       "genre": "article",
       "url": "https://www.creativebloq.com/art/animation/see-the-creative-tricks-and-techniques-behind-this-years-best-animation-oscar-candidates",
@@ -67471,6 +67599,22 @@
       ],
       "fetched_at": "2026-12-25T08:18:51.046048+00:00",
       "path": "articles/2026-12-17-author-php.md"
+    },
+    {
+      "name": "グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に",
+      "genre": "article",
+      "url": "https://ascii.jp/elem/000/004/455/4455142/",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2133328848070828444"
+      ],
+      "fetched_at": "2026-12-25T09:09:10.014395+00:00",
+      "path": "articles/2026-12-16-author-ai-339557f7a4d8009a.md"
     },
     {
       "name": "ゲームNPCに会話・記憶・音声を加えるための8つのオープンソースプロジェクト",
@@ -68729,6 +68873,24 @@
       ],
       "fetched_at": "2026-12-24T12:43:00.969182+00:00",
       "path": "articles/2026-12-18-author-noetra-110b.md"
+    },
+    {
+      "name": "大規模言語モデル「LLM-jp-4.2」シリーズの8Bモデルを公開",
+      "genre": "article",
+      "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の202〜208 tok/s、VRAM 8.3GB、各テストのPASSは投稿者の報告。測定ログと再現性は未確認。公式発表は利用条件を各モデルの公開ページで確認するよう案内し、学習データも公開可能なものに限定している。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/uep1up/status/2136336910339776555"
+      ],
+      "fetched_at": "2026-12-25T09:04:56.280570+00:00",
+      "path": "articles/2026-12-25-author-llm-jp-4.2-8b.md"
     },
     {
       "name": "大規模言語モデル（Noetra-226B-A20）の開発：事後学習と生成の高速化",
@@ -96357,6 +96519,22 @@
       "path": "articles/2026-09-29-author-claude-code-ai-100-3-ai-codex.md"
     },
     {
+      "name": "Claude Codeの/clearと/compactの使い分け｜会話が長くなったときの片づけ方と使用量の確かめ方",
+      "genre": "coding-agent",
+      "url": "https://note.com/ltb_blessing/n/ne0659fe50021",
+      "published": "2026-12-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/kazuki_blessing/status/2133344282870435914"
+      ],
+      "fetched_at": "2026-12-25T08:51:57.315912+00:00",
+      "path": "articles/2026-12-17-author-claude-code-clear-compact.md"
+    },
+    {
       "name": "Claude CodeをDocker Sandboxesとherdrで動かし、GitHub認証情報を代理注入する手順",
       "genre": "coding-agent",
       "url": "https://qiita.com/GawinGowin/items/58bc8f6a0a29d92d547d",
@@ -101260,6 +101438,24 @@
       "fetched_at": "2026-12-06T21:19:19.970522+00:00",
       "path": "entries/eval/lsdjesus-comfyui-quant-bench.md",
       "summary": "READMEによると、Anima、Z-Image、MOSS-Image、Krea 2、SDXL/Illustriousの各モデルファミリーについて、利用可能な量子化形式とbf16原版を読み込み、ウォームアップ後に1024×1024画像を1枚生成して時間、モデルのGPU搭載量、ステップごとの精度チェックを記録する。REA"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214 の Coding Agent Index 評価",
+      "genre": "eval",
+      "url": "https://x.com/ArtificialAnlys/status/2133008110524805444",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "月間利用上限が2〜3倍持つという元投稿の主張は確認できない。ベンチマークのAPI費用から定額プランの利用上限は推定できない。X本文は提供済みの引用と公開転載表示を参照した。",
+      "type": "article",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/naka_1717/status/2133343919257899288"
+      ],
+      "fetched_at": "2026-12-25T08:52:17.848776+00:00",
+      "path": "articles/2026-12-16-author-deepseek-v4.1-flash-1214-coding-agent-index.md"
     },
     {
       "name": "Demystifying evals for AI agents",
@@ -110168,6 +110364,37 @@
       "summary": "画像生成・編集の処理をノードで接続し、ワークフローとして再利用できる。公式テンプレートにはP-H3-Imageで参照画像を編集する例がある。[公式編集テンプレート](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_p_h"
     },
     {
+      "name": "PhotoCraft",
+      "genre": "image-gen",
+      "url": "https://github.com/storytold/photocraft",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはearly alphaと明記。PSDの307/309件という結果は作者側の報告で、複雑なPSD全般の互換性や商用納品への適合性は保証されていない。",
+      "repo": "storytold/photocraft",
+      "stars": 85899,
+      "forks": 14857,
+      "open_issues": 10871,
+      "size_kb": 348095,
+      "language": "Rust",
+      "created": "2026-09-30",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/LiuGuang710820/status/2133414880300732862"
+      ],
+      "fetched_at": "2026-12-25T08:50:36.559075+00:00",
+      "path": "entries/image-gen/storytold-photocraft.md",
+      "summary": "READMEによると、レイヤー、マスク、調整レイヤー、レイヤースタイル、文字、ベクターを編集し、PSDを保存できる。UI、CLI、JSON制御チャネル、MCPサーバーから共通のコマンドを利用できると説明されている。"
+    },
+    {
       "name": "FaceSwap",
       "genre": "image-gen",
       "url": "https://github.com/deepfakes/faceswap",
@@ -114408,6 +114635,37 @@
       "summary": "Apple Silicon 上で **Iris-3B のテキスト→画像生成をローカル実行**する推論エンジン。PyTorch MPS と自作の Metal カーネルで実装している。"
     },
     {
+      "name": "Ideogram 4.6 Character Sheet Designer",
+      "genre": "image-gen",
+      "url": "https://github.com/ukr8b3g-cmyk/ComfyUI-Ideogram-46-Character-Sheet-Designer",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿は13種類と述べるが、READMEは14種類のビューと明記している。本文はREADMEの14種類に合わせた。 コード・画像の利用条件はREADMEが参照するLICENSE・NOTICEの内容を今回確認できていない。モデルの利用条件も別途確認が必要。左右非対称の細部は生成後の確認を作者が推奨している。 GitHub APIでライセンスを確認できていません。",
+      "repo": "ukr8b3g-cmyk/ComfyUI-Ideogram-46-Character-Sheet-Designer",
+      "stars": 51,
+      "forks": 5,
+      "open_issues": 1,
+      "size_kb": 7033,
+      "language": "JavaScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 9,
+      "commits_90d": 9,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/CY160909/status/2133340386693115983"
+      ],
+      "fetched_at": "2026-12-25T08:56:35.887934+00:00",
+      "path": "entries/image-gen/ukr8b3g-cmyk-comfyui-ideogram-46-character-sheet-designer.md",
+      "summary": "キャラクター画像1枚から14種類のビューを選び、多視点設定画を1枚にまとめるComfyUIカスタムノード。正面の表情6種類の一覧も生成できる。全身四面図、頭部、左右の特徴や服装などを指定できる。"
+    },
+    {
       "name": "ChatR Labs Uncensored Omni — Quantized (Qwen-Image-2.1)",
       "genre": "image-gen",
       "url": "https://github.com/chatrlabs/Qwen-Image-2.1-Uncensored-Omni",
@@ -115354,6 +115612,37 @@
       "fetched_at": "2026-12-22T16:47:06.022310+00:00",
       "path": "entries/image-gen/zuanfilm-zuanfilm-emulsion.md",
       "summary": "ComfyUIで、VAEに合わせた写真調の色表現、Soft Focus、Textureを拡散サンプリング中のdenoised predictionに適用する。フィルム調の応答を選ぶほか、Film Strength、Anti-AI、Soft Focus、Textureを調整できる。内蔵AtlasコレクションとAtlas "
+    },
+    {
+      "name": "OpenAITexGenSlateTool",
+      "genre": "image-gen",
+      "url": "https://github.com/aknkrstozkn/OpenAITexGenSlateTool",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの料金・新規アカウント向けクレジットの記述は執筆時点の情報。現在の料金・クレジット提供状況およびAPI互換性は不明。",
+      "repo": "aknkrstozkn/OpenAITexGenSlateTool",
+      "stars": 7,
+      "forks": 3,
+      "open_issues": 0,
+      "size_kb": 1277,
+      "language": "C++",
+      "created": "2023-07-23",
+      "updated": "2023-07-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133336381699006595"
+      ],
+      "fetched_at": "2026-12-25T09:01:28.211530+00:00",
+      "path": "entries/image-gen/aknkrstozkn-openaitexgenslatetool.md",
+      "summary": "READMEによると、Unreal Engine 5のLevel EditorからDALL·Eを利用してテクスチャを生成できる。サイズ、名前、保存先を指定でき、成功時は選択したフォルダーに生成結果が表示される。失敗時はOutput Logで詳細を確認できる。"
     },
     {
       "name": "Pixel Grove",
@@ -120914,6 +121203,37 @@
       "fetched_at": "2026-12-23T21:33:59.192120+00:00",
       "path": "entries/link-asset/xin-yuxiao-awesome-ai-for-astronomy.md",
       "summary": "天文学、天体物理学、宇宙論、太陽圏物理学、惑星科学におけるAI関連の論文、モデル、データセット、ベンチマーク、ソフトウェアを一覧できる。READMEによると、Webページでは論文とソフトウェアを分野、年、掲載種別、公開コード、モデル重み・データの有無、データ形式で絞り込め、各論文の短い要約も表示する。JSONとCSVの"
+    },
+    {
+      "name": "The Communal Fire Emblem Graphics Repository",
+      "genre": "link-asset",
+      "url": "https://github.com/Klokinator/FE-Repo",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "素材ごとに編集許可が異なる。READMEでは戦闘アニメーションはF2E、その他にはF2Uのみの素材もあるとしている。未記載の場合は作者への確認を推奨。商用利用条件や統一ライセンスは添付READMEから確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Klokinator/FE-Repo",
+      "stars": 410,
+      "forks": 177,
+      "open_issues": 2,
+      "size_kb": 2336607,
+      "language": "HTML",
+      "created": "2021-04-07",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 14,
+      "commits_90d": 38,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123650043362128059"
+      ],
+      "fetched_at": "2026-12-25T09:08:11.077481+00:00",
+      "path": "entries/link-asset/klokinator-fe-repo.md",
+      "summary": "ポートレート、戦闘アニメーション、マップスプライト、クラスカード、アイコン、マップ、背景・UI素材を探せる。多くの画像素材にGitHub上のプレビューがあり、戦闘アニメーションの個別フォルダ末尾にはクレジットが掲載されている。音楽は別リポジトリで配布されている。"
     },
     {
       "name": "Material Line Icons (line-md)",
@@ -133518,6 +133838,37 @@
       "fetched_at": "2026-11-23T12:17:06.187398+00:00",
       "path": "entries/mcp-server/takinggg-watch-mcp.md",
       "summary": "READMEによると、動画ファイルから変化に応じて選んだキーフレームをラベル付きストーリーボードにまとめ、Whisperによるタイムスタンプ付き文字起こしを提供します。zoomで短い区間の連続フレームを確認し、frameで指定時刻の高解像度静止画や切り抜きを取得できます。MCPツールとしてwatch_video、zoo"
+    },
+    {
+      "name": "Leeway MCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/Leeway-mcp/Leeway-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者による説明では、エージェントが同じOSユーザーのシェルにアクセスできる場合、所有者キーだけでは支出総額を制限できない。実資金を扱う場合は分離環境と独立した承認者が必要とされる。",
+      "repo": "Leeway-mcp/Leeway-mcp",
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 10,
+      "size_kb": 100853,
+      "language": "JavaScript",
+      "created": "2026-11-25",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/IindigoKidd/status/2133346787599737136"
+      ],
+      "fetched_at": "2026-12-25T09:05:15.468350+00:00",
+      "path": "entries/mcp-server/leeway-mcp-leeway-mcp.md",
+      "summary": "READMEによると、36個のMCPツールで市場データ、リスク確認、取引シミュレーション、スワップ、x402決済、トークン化株式、支出分析、台帳の出力を扱う。ローカルJSON-RPCプロキシとして既存ウォレットの前段にも配置できる。"
     },
     {
       "name": "Loutre",
@@ -184044,6 +184395,37 @@
       "summary": "Urho3Dの実験的フォーク。C++ライブラリとして3Dゲームやアプリケーションを開発できる。サンプル構成では同じコードをエディターと単独実行の両方で使用できるとREADMEは説明する。"
     },
     {
+      "name": "BRL-CAD",
+      "genre": "other",
+      "url": "https://github.com/BRL-CAD/brlcad",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるSTEP・OpenSCADの入出力、NMGレイトレーシングの高速化、LGPLの具体的な適用範囲は添付READMEでは確認できない。ライセンス詳細はCOPYINGを参照する必要がある。 GitHub APIでライセンスを確認できていません。",
+      "repo": "BRL-CAD/brlcad",
+      "stars": 1061,
+      "forks": 257,
+      "open_issues": 96,
+      "size_kb": 621193,
+      "language": "Tcl",
+      "created": "2021-03-18",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/hsianghui/status/2133338910323601454"
+      ],
+      "fetched_at": "2026-12-25T09:02:22.693271+00:00",
+      "path": "entries/other/brl-cad-brlcad.md",
+      "summary": "3Dソリッド形状の編集、CSGの和・積・差による形状構成、レイトレーシングによる描画と幾何解析。NURBS、NMG、ポリゴンメッシュなどの形状表現を扱う。"
+    },
+    {
       "name": "Flutter Casual Games Toolkit",
       "genre": "other",
       "url": "https://github.com/flutter/games",
@@ -189772,6 +190154,37 @@
       "summary": "Canvasの2D/WebGL/WebGPU領域を、ブラウザー内またはファイルシステムへ記録できます。READMEにはMP4、WebM、MKV、MOV、GIF、PNG/JPGシーケンスへの出力が記載されています。WebCodecs、Wasm、MediaStreamなどを利用する複数のエンコーダーが案内されています。"
     },
     {
+      "name": "kgcheckin",
+      "genre": "other",
+      "url": "https://github.com/develop202/kgcheckin",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は毎日合計2日分のVIP取得を説明しているが、現在の付与条件や継続性は不明。READMEでは学習・技術研究用途に限定し、商用・違法利用を禁じている。ログイン情報とトークンを扱うため、フォーク先の権限管理に注意。正式なライセンス名は不明。 GitHub APIでライセンスを確認できていません。",
+      "repo": "develop202/kgcheckin",
+      "stars": 433,
+      "forks": 1475,
+      "open_issues": 5,
+      "size_kb": 1107,
+      "language": "JavaScript",
+      "created": "2025-04-12",
+      "updated": "2026-12-09",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 2,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123599710904520919"
+      ],
+      "fetched_at": "2026-12-25T09:07:24.181971+00:00",
+      "path": "entries/other/develop202-kgcheckin.md",
+      "summary": "作者によると、GitHub Actionsで酷狗概念VIPの签到を自動化する。QRコードまたは電話番号でログインでき、実行結果の通知先も設定できる。"
+    },
+    {
       "repo": "moritzkremb/jev-voice-browser",
       "name": "jev-voice-browser",
       "genre": "other",
@@ -193720,6 +194133,37 @@
       "fetched_at": "2026-12-22T00:13:36.211834+00:00",
       "path": "entries/other/quamplex-geonkick.md",
       "summary": "パーカッション音源を合成するソフトウェア音源です。キック、スネア、クラップ、ハイハット、シェイカーなどを生成できるとREADMEは説明しています。16楽器のキット、3レイヤー、レイヤーごとの3オシレーター、FM合成、エンベロープやフィルターを備え、JSON形式のプリセット・キットの読み書き、WAV・FLAC・Ogg・S"
+    },
+    {
+      "name": "Kokoro Engine",
+      "genre": "other",
+      "url": "https://github.com/chyinan/Kokoro-Engine",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コアコードはMITだが、内蔵VRM・Live2DモデルとSDKには別の利用条件がある。対応OS、具体的な依存バージョン、SQLite・llama.cpp・各API互換性の詳細は添付READMEでは確認できない。",
+      "repo": "chyinan/Kokoro-Engine",
+      "stars": 207,
+      "forks": 18,
+      "open_issues": 0,
+      "size_kb": 147537,
+      "language": "Rust",
+      "created": "2026-02-16",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "https://x.com/dextune/status/2123642495795974409"
+      ],
+      "fetched_at": "2026-12-25T08:51:48.352416+00:00",
+      "path": "entries/other/chyinan-kokoro-engine.md",
+      "summary": "Live2DのKokoro、VRMのTsumugi、自作キャラクターカードを選択できる。キャラクターごとに独立した会話と記憶を持ち、文字・音声での会話や画像共有に対応するとREADMEは説明している。設定の探索画面からキャラクター、テーマ、MODを取得できる。"
     },
     {
       "name": "Xrose",
@@ -217644,6 +218088,35 @@
       "summary": "音声の特徴をタグと測定値で記述し、文章との一致度を評価する。長い録音から条件に合う区間を探し、動画の音響タイムラインや改善候補も出力できる。"
     },
     {
+      "name": "EchoMusic",
+      "genre": "tts-audio",
+      "url": "https://github.com/hoowhoami/EchoMusic",
+      "repo": "hoowhoami/EchoMusic",
+      "stars": 4259,
+      "forks": 299,
+      "open_issues": 17,
+      "size_kb": 142271,
+      "language": "TypeScript",
+      "created": "2026-02-04",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123599710904520919"
+      ],
+      "fetched_at": "2026-12-25T09:08:18.950064+00:00",
+      "path": "entries/tts-audio/hoowhoami-echomusic.md",
+      "summary": "作者によると、macOS・Windows・Linux向けの音楽プレイヤー。楽曲検索、外部プレイリストのインポート、LRC/YRC歌詞表示、音声出力デバイス切替、DLNA/AirPlay投送、プラグイン追加に対応する。音声処理には10バンドEQ、LUFSラウドネス標準化、WAV/IRS空間音響、FFTスペクトル解析を備え"
+    },
+    {
       "name": "Seed-VC",
       "genre": "tts-audio",
       "url": "https://github.com/Plachtaa/seed-vc",
@@ -218408,6 +218881,35 @@
       "fetched_at": "2026-12-12T11:34:55.667915+00:00",
       "path": "entries/tts-audio/ace-music-ace-music-v1-flash.md",
       "summary": "READMEでは、テキストの説明と任意の歌詞から、最大10分・48 kHzステレオの歌唱曲またはインストゥルメンタルを生成すると説明している。30言語での歌唱、ABC記譜による旋律・コードの編集、既存曲のカバーにも対応するとしている。これらの機能説明と品質・速度の評価はプロジェクト側の記述。"
+    },
+    {
+      "name": "Voice Isolator",
+      "genre": "tts-audio",
+      "url": "https://github.com/inworld-ai/voice-isolator",
+      "repo": "inworld-ai/voice-isolator",
+      "stars": 737,
+      "forks": 64,
+      "open_issues": 3,
+      "size_kb": 32070,
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 5,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2123621604852670743"
+      ],
+      "fetched_at": "2026-12-25T08:54:43.034616+00:00",
+      "path": "entries/tts-audio/inworld-ai-voice-isolator.md",
+      "summary": "READMEによると、録音やライブ音声から背景ノイズ・音楽を分離できる。オフラインでは主話者、全話者、ステレオの歌声を選択できる。ストリーミングでは主話者を抽出し、先読みを0・20・40 msから選べる。20 ms先読みの例ではアルゴリズム遅延は63 ms。作者は、大きなドラム音の下で歌声の明瞭さが低下したり、持続音や"
     },
     {
       "name": "free-voice-clone",
