@@ -1,5 +1,5 @@
 {
-  "count": 10305,
+  "count": 10327,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11933,6 +11933,37 @@
       "fetched_at": "2026-12-23T02:14:52.448172+00:00",
       "path": "entries/3d-motion/salesforceairesearch-blip-3d.md",
       "summary": "READMEによると、同じモデルとサンプラーで、テキスト、単一画像、またはカメラ姿勢を与えない2〜4枚の画像から3Dアセットを生成する。出力はベースカラー・メタリック・ラフネスを含むテクスチャ付き full.glb と、形状のみの shape.glb / shape.obj。ブラウザー上のHugging Face Sp"
+    },
+    {
+      "name": "Mira-Scene",
+      "genre": "3d-motion",
+      "url": "https://github.com/VAST-AI-Research/Mira-Scene",
+      "repo": "VAST-AI-Research/Mira-Scene",
+      "license": "MIT",
+      "stars": 245,
+      "language": "Python",
+      "created": "2026-09-20",
+      "updated": "2026-11-06",
+      "forks": 16,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 47644,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、第三者コンポーネント・事前学習モデル・データセットにはそれぞれ別のライセンスと利用条件が適用されるとしています。個別の条件と実行環境の詳細は、ここで提供されたREADMEだけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132535473658888669"
+      ],
+      "fetched_at": "2026-12-26T14:44:00.527258+00:00",
+      "path": "entries/3d-motion/vast-ai-research-mira-scene.md",
+      "summary": "単一画像から編集可能な3Dシーンを再構成します。READMEによると、インスタンス分割、深度推定、正準座標とボクセルの予測、オブジェクトメッシュ生成、シーン組み立て、環境マップ生成を組み合わせます。推論パイプラインは複数の深度・メッシュバックエンドに対応し、処理の再開とケース単位の複数GPU分割をサポートすると説明され"
     },
     {
       "name": "JupyterCAD",
@@ -24825,6 +24856,30 @@
       "fetched_at": "2026-12-23T10:01:11Z",
       "path": "models/3d-motion/stabilityai-sv3d.md",
       "summary": "単一の物体画像から576×576、21フレームの周回動画を生成する。SV3D_uはカメラ条件なし、SV3D_pは指定したカメラ経路に対応する。"
+    },
+    {
+      "name": "TRELLIS.2 Turbo by Voyager",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo",
+      "model": "voyager-so/TRELLIS.2-Turbo",
+      "license": "mit",
+      "downloads": 7033,
+      "likes": 20,
+      "created": "2026-11-17",
+      "updated": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "最大4.5倍の速度向上や品質評価は配布者Voyagerの記載による自己評価で、独立検証ではない。記載された速度比較はComfyUI 0.45.5、H100またはL40S、9回のwarm runで、Turbo重みだけでなくVoyagerノードパックとVoyagerFastExportを含む構成。単体の重み差し替えではstock workflowの1アセット当たり速度向上はないとモデルカードに記載。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2136791017894314314"
+      ],
+      "fetched_at": "2026-12-26T14:44:40.451200+00:00",
+      "path": "models/3d-motion/voyager-so-trellis.2-turbo.md",
+      "summary": "画像を入力し、形状とPBRテクスチャを持つ3Dアセットを生成してGLBとして書き出す画像から3Dへのモデル。配布者はTRELLIS.2 TurboをTRELLIS.2の高速化派生と説明している。ComfyUI向けの重みとワークフロー、任意のVoyagerノードパックが配布されている。"
     },
     {
       "type": "link",
@@ -64003,6 +64058,22 @@
       "path": "articles/2026-11-05-author-lawyer-with-too-many-gpus-part-4-deepseek-v4.1-flash-on-eight-v100s.md"
     },
     {
+      "name": "Lean verification of the Riemann Hypothesis",
+      "genre": "article",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "published": "2026-11-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2124187758809993511"
+      ],
+      "fetched_at": "2026-12-26T14:48:15.342486+00:00",
+      "path": "articles/2026-11-21-author-lean-verification-of-the-riemann-hypothesis.md"
+    },
+    {
       "name": "Leantime 入門｜Excel の工程表をやめて案件管理を自社サーバーで日本語で回す本",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-15-leantime-nyumon-ebook.html",
@@ -73554,6 +73625,24 @@
       "path": "articles/2026-11-12-author-ttb-test-time-baking-for-efficient-rendering-of-decoder-only-view-synthesis-mode.md"
     },
     {
+      "name": "Taalas-Style On-Chip Weights on a $250 FPGA: a Language Model at 60k tok/s",
+      "genre": "article",
+      "url": "https://www.mikeayles.com/blog/on-chip-llm-kv260/",
+      "published": "2026-08-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・負荷試験・ビット一致などの測定値は記事著者の報告で、ここでは独立に再現・検証していない。集約約59,965 tok/sは16ストリーム・attention window 1の値で、通常の会話品質を示す値ではない。記事によれば、記事内デモはライブ接続ではなく録画。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2136693767424123333"
+      ],
+      "fetched_at": "2026-12-26T14:43:03.947833+00:00",
+      "path": "articles/2026-08-10-author-taalas-style-on-chip-weights-on-a-250-fpga-a-language-model-at-60k-tok-s.md"
+    },
+    {
       "name": "TaildropでiPhoneから自分のMacへファイルを送る手順",
       "genre": "article",
       "url": "https://x.com/twid/status/2134443869026885740/video/1",
@@ -82377,6 +82466,24 @@
       ],
       "fetched_at": "2026-11-13T04:04:05+00:00",
       "path": "articles/2026-10-29-aiwarper-df0864a0.md"
+    },
+    {
+      "name": "漫画ページをKling 4.5でアニメ化する手順",
+      "genre": "article",
+      "url": "https://x.com/sulfursz/status/2132538983020409120",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はHiggsfieldとの有料パートナーシップ表示がある。「市場で最安」という価格比較と、作業が容易になったという効果は投稿者側の主張で、独立に確認できていない。手順の再現性・実用性も未検証（unverified）。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/sulfursz/status/2132538983020409120"
+      ],
+      "fetched_at": "2026-12-26T14:40:40.870420+00:00",
+      "path": "articles/2026-12-14-author-kling-4.5.md"
     },
     {
       "name": "無印良品「21年までクレカ番号で顧客を識別していた」　“全ケタ保有＆漏えい“巡り謝罪　削除漏れなぜ発生",
@@ -107255,6 +107362,37 @@
       "summary": "AIの応答をストリーミング表示するMarkdownレンダラー。GitHub Markdownに加えて、手順、タブ、図表、コールアウト、ソース、図、数式、操作可能なコントロールを扱う。React、ターミナル、静的HTML、DOM、Web Components、Rust向けの利用先がREADMEに記載されている。"
     },
     {
+      "name": "Pixel Science Reel Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/10291124jcjc-dotcom/pixel-science-reel-skill",
+      "repo": "10291124jcjc-dotcom/pixel-science-reel-skill",
+      "license": "unknown",
+      "stars": 56,
+      "language": "Python",
+      "created": "2026-12-01",
+      "updated": "2026-12-01",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 9295,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・画質・出力仕様は配布者の説明に基づき、独立した実行確認は未実施。実用性と再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132536102208565335"
+      ],
+      "fetched_at": "2026-12-26T14:47:42.931800+00:00",
+      "path": "entries/coding-agent/10291124jcjc-dotcom-pixel-science-reel-skill.md",
+      "summary": "READMEによると、Antigravity向けスキルとして、1080×1920・30fpsの16-bit風ピクセルアートによる科学・医療解説Reelを制作する構成です。storyboard.jsonを使った4種の仕組みプリセット、フレーム合成、任意の外部動画クリップとの合成、内蔵BGMと効果音、コンタクトシート生成、"
+    },
+    {
       "name": "build-live2d",
       "genre": "coding-agent",
       "url": "https://github.com/stvlynn/build-live2d",
@@ -114386,6 +114524,30 @@
       "summary": "READMEでは、Godotエディター内のドックからプロジェクトのシーン、選択ノード、スクリプト、Input Map、直近の実行エラーを扱えると説明されています。スクリプトやリソースの編集、ノードやシーンの作成・変更、シグナル接続、入力アクション設定、ゲーム実行と診断、エディター表示やシーン・モデル・テクスチャのキャプ"
     },
     {
+      "name": "Adaptive-Harmonic-Inkling-2-Mini-4bit-MLX",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/rapid-mlx/Adaptive-Harmonic-Inkling-2-Mini-4bit-MLX",
+      "model": "rapid-mlx/Adaptive-Harmonic-Inkling-2-Mini-4bit-MLX",
+      "license": "apache-2.0",
+      "downloads": 1301,
+      "likes": 15,
+      "created": "2026-12-11",
+      "updated": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「16 GB RAMで実行」は条件付き。モデルカードは24 GB以上のApple Silicon統合メモリを要求し、16 GB機ではSSDオフロードを使う場合も動作すると記載している。ベンチマーク値と性能比較は配布者の報告であり、独立検証は未確認。サイドカーはApache-2.0とされる一方、ベースモデルの重みは上流モデルのライセンスに従うため、ベース側の利用条件はこのページだけでは確定できない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rapidmlx/status/2132545767051231299"
+      ],
+      "fetched_at": "2026-12-26T14:42:59.554124+00:00",
+      "path": "models/coding-agent/rapid-mlx-adaptive-harmonic-inkling-2-mini-4bit-mlx.md",
+      "summary": "Apple Silicon上でMLX版モデルを使ったテキスト生成ができる。モデルカードにはmlx-lmでのロード例、対話実行、OpenAI互換ローカルサーバーの起動例がある。配布者は推論時に48層相当から84層相当へ深さを切り替える方式と、複数ベンチマークの結果を報告している。性能値は配布者の報告として扱う。"
+    },
+    {
       "name": "Agent Assisted Coding",
       "genre": "coding-agent",
       "url": "https://github.com/ZS912719/agent-assisted-coding",
@@ -121161,6 +121323,24 @@
       ],
       "fetched_at": "2026-12-23T09:38:05.760405+00:00",
       "path": "articles/2026-12-17-author-generative-verification-of-evolving-code-states-for-early-feedback-and-rl-reward.md"
+    },
+    {
+      "name": "Hardening our codebase with Forge-cyber-1, a specialized model for vulnerability repair",
+      "genre": "eval",
+      "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Forge-cyber-1は公開配布されておらず、利用はFireworksの審査付きプライベートプレビューに限定される。70.1%はFireworks自身の評価結果、推定費用$0.073/試行は同社によるトークン使用量に基づく計算であり、いずれも独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132537354019832257"
+      ],
+      "fetched_at": "2026-12-26T14:41:02.785496+00:00",
+      "path": "articles/2026-12-10-author-hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability.md"
     },
     {
       "name": "How GitHub Copilot Fusion can save energy on coding agent tasks",
@@ -143672,6 +143852,27 @@
       "summary": "コールドメールの件名・本文・フォロー・配信ドメイン設定・LinkedIn/電話を含むマルチチャネル手順・返信分類を1つのSkillにまとめたもの。"
     },
     {
+      "name": "Creative Commons Attribution 4.0 International（CC BY 4.0）",
+      "genre": "link-asset",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "pricing": "free",
+      "pricing_detail": "CCライセンスは無料で利用可能。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は効果音をMattRuthSound作、CC BY 4.0、編集済みと説明しているが、指定URLはライセンスページであり、音源配布ページでの個別の適用条件はこのURLから確認していない。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2124148402472546756"
+      ],
+      "fetched_at": "2026-12-26T14:37:47.592841+00:00",
+      "path": "links/link-asset/creativecommons.org-creative-commons-attribution-4.0-international-cc-by-4.0.md",
+      "summary": "Creative Commons Attribution 4.0 International（CC BY 4.0）の条件を説明する公式ページ。"
+    },
+    {
       "name": "DeepSeek-R1 Collection",
       "genre": "link-asset",
       "url": "https://huggingface.co/collections/deepseek-ai/deepseek-r1",
@@ -144459,6 +144660,27 @@
       "risk_notes": "",
       "path": "links/link-asset/wonderlist-design.md",
       "summary": "Figma 形式の Web サイトデザイン集を買い切りで販売する。デザイナー／開発者が一から設計せずにサイトを立ち上げるための素材。"
+    },
+    {
+      "name": "Wood tapping drumsticks hitting 001.wav",
+      "genre": "link-asset",
+      "url": "https://freesound.org/people/MattRuthSound/sounds/562094/",
+      "pricing": "unknown",
+      "pricing_detail": "料金の有無・金額はページに記載なし。ログインしてダウンロードする案内あり。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ダウンロードにはログインが必要。料金の有無や金額は配布ページに記載がなく不明。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2124148402472546756"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/link-asset/freesound.org-wood-tapping-drumsticks-hitting-001.wav.md",
+      "summary": "ドラムスティックを叩く音の効果音素材。"
     },
     {
       "name": "beUI",
@@ -145653,6 +145875,37 @@
       "fetched_at": "2026-12-13T22:27:05.351836+00:00",
       "path": "entries/link-inspiration/ronglecat-awesome-grok-bot.md",
       "summary": "READMEは、Grok Botに関する公式リソース、チュートリアルとガイド、利用事例、Skills・Plugins・MCP、レビューと比較、オープンソース代替、コミュニティ情報、関連リストをまとめています。個別資料やプロジェクトを探すための索引として利用できます。"
+    },
+    {
+      "name": "Awesome GPT-6 Astra",
+      "genre": "link-inspiration",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は収録数を74件（ゲーム71件、インタラクティブ実験・アート作品3件）と説明するが、対象リポジトリのREADMEは「Explore 190 games and interactive projects」と記載している。投稿文の件数とREADMEの記載は一致しない。 投稿文は掲載数を74件（ゲーム71件、実験・アート作品3件）と述べている一方、READMEには190件とある。READMEの記載はカタログ更新日2026-12-26時点の掲載数で、個々の作品を改めてプレイ検証した日付ではない。件数は更新時点により異なる可能性がある。",
+      "repo": "MartinDelophy/awesome-gpt-6-astra",
+      "stars": 511,
+      "forks": 65,
+      "open_issues": 0,
+      "size_kb": 64244,
+      "language": "JavaScript",
+      "created": "2026-09-05",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "CC0-1.0",
+      "commits_30d": 28,
+      "commits_90d": 80,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ruyi3699/status/2124168961897939440"
+      ],
+      "fetched_at": "2026-12-26T14:35:17.685877+00:00",
+      "path": "entries/link-inspiration/martindelophy-awesome-gpt-6-astra.md",
+      "summary": "GPT-6 Astraを使って作られたゲームやインタラクティブ作品を探せる。READMEは作品タイトルからブラウザーで遊べると案内し、アクション、パズル、ストラテジー、RPG、レース、実験作品などを紹介している。作者または投稿者によるモデル利用の申告は各項目で確認する形式。"
     },
     {
       "name": "awesome-claude-certifications",
@@ -150992,6 +151245,37 @@
       "fetched_at": "2026-12-15T06:44:35.879122+00:00",
       "path": "entries/mcp-server/github-github-mcp-server.md",
       "summary": "READMEによると、AIツールからGitHubに接続し、リポジトリやコードの参照、issue・pull requestの管理、コード分析、GitHub Actionsの実行状況や失敗の調査などを行えます。これらはREADMEに記載された機能説明であり、独立した実機検証ではありません。"
+    },
+    {
+      "name": "FastMCP",
+      "genre": "mcp-server",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "repo": "PrefectHQ/fastmcp",
+      "license": "Apache-2.0",
+      "stars": 29130,
+      "language": "Python",
+      "created": "2024-11-30",
+      "updated": "2026-12-26",
+      "forks": 2823,
+      "open_issues": 103,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 89363,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは投稿にある最新リリース v4.2.9 とその日付を確認できないため、リリース情報は採用していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132542322852438051"
+      ],
+      "fetched_at": "2026-12-26T14:42:31.542675+00:00",
+      "path": "entries/mcp-server/prefecthq-fastmcp.md",
+      "summary": "MCPサーバー、クライアント、対話型アプリを作成できる。Python関数をMCPツールとして公開し、ツールのスキーマ、検証、ドキュメントを自動生成するとREADMEは説明している。"
     },
     {
       "repo": "every-app/open-seo",
@@ -160755,6 +161039,37 @@
       "summary": "作者のREADMEは50以上のAIモデルへの対応を掲げ、音声合成、画像生成、動画超解像・補間、画像スタイル変換、人物切り抜き、顔修復、動画マッティング、物体検出のGUIを掲載している。対応OSはツールごとに異なる。"
     },
     {
+      "name": "llm.asm",
+      "genre": "model-serving",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "repo": "alesha-pro/llm.asm",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README claims include running Qwen4-35B-A3B on an RTX 3090 and specific performance, memory, and runtime figures. These claims are unverified here. The README excerpt does not include the Quick Start procedure or license terms; the API reports the license as unknown. GitHub APIでライセンスを確認できていません。",
+      "stars": 9592,
+      "forks": 1421,
+      "open_issues": 73,
+      "size_kb": 9382,
+      "language": "Assembly",
+      "created": "2026-11-25",
+      "updated": "2026-12-26",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/HeLi8866/status/2132541989350703225"
+      ],
+      "fetched_at": "2026-12-26T14:42:44.740724+00:00",
+      "path": "entries/model-serving/alesha-pro-llm.asm.md",
+      "summary": "READMEでは、UEFIから起動するx86-64 Ring-0の推論エンジンとして説明されています。NVIDIA Ampere向けSASSカーネル、ローカルモデル推論、Tiny Cサブセットの実行環境、RAM-FS上のアプリのホットリロード、OpenAI互換HTTP/SSE APIを掲げています。これらの機能・性能は"
+    },
+    {
       "name": "Magnitude",
       "genre": "model-serving",
       "url": "https://github.com/magnitudedev/magnitude",
@@ -165806,6 +166121,37 @@
       "summary": "READMEによると、LFM3-1.7BおよびLFM3-VL-2B向けのMetal 4推論エンジンで、DFlash2投機的デコーディングに対応します。公開GGUFファイルを重みとして使い、バッチサイズ1向けに作られています。README掲載のベンチマークでは、M5 Maxでテキストのサンプリング実行が1,353 tok"
     },
     {
+      "name": "LLM-jp-4 Series Cookbook",
+      "genre": "model-serving",
+      "url": "https://github.com/llm-jp/llm-jp-4-cookbook",
+      "repo": "llm-jp/llm-jp-4-cookbook",
+      "license": "Apache-2.0",
+      "stars": 41,
+      "language": "Python",
+      "created": "2026-03-27",
+      "updated": "2026-12-25",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 19,
+      "size_kb": 575,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるM3 Ultraでの応答について、このREADMEの提示範囲からは該当環境での動作を確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/limegreenpeper1/status/2136778361750094166"
+      ],
+      "fetched_at": "2026-12-26T14:49:07.666855+00:00",
+      "path": "entries/model-serving/llm-jp-llm-jp-4-cookbook.md",
+      "summary": "LLM-jp-4.0/4.1/4.2の実行例を、Transformers、vLLM、llama.cpp向けに掲載。チャットテンプレート、推論出力、Harmonyメッセージの解析に加え、vLLMでのチャットAPI提供やツール呼び出しの例を扱う。"
+    },
+    {
       "name": "SonicBoom",
       "genre": "model-serving",
       "url": "https://github.com/hardenedlinux/SonicBoom",
@@ -166141,6 +166487,37 @@
       "fetched_at": "2026-12-22T14:50:26.424798+00:00",
       "path": "entries/model-serving/yassinsolim-caldera.md",
       "summary": "READMEによると、AMD ROCm/HIPでLLMを推論し、OpenAI互換APIと内蔵WebチャットUIを提供する。画像・動画入力に対応し、HIPでの動画フレームデコードにはCPU側のFFmpegを使う。性能表は作者による測定報告。"
+    },
+    {
+      "name": "Expert Streaming Engine (ESE)",
+      "genre": "model-serving",
+      "url": "https://github.com/xero00000/expert-streaming-engine",
+      "repo": "xero00000/expert-streaming-engine",
+      "license": "MIT",
+      "stars": 36,
+      "language": "C++",
+      "created": "2026-07-16",
+      "updated": "2026-12-26",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 148175,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能値・機能説明はプロジェクト側の記載。独立した検証結果は確認できていない。添付READMEの内容が末尾で途切れているため、そこに記載されていた可能性のある追加条件は確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2136690614255374741"
+      ],
+      "fetched_at": "2026-12-26T14:37:36.776630+00:00",
+      "path": "entries/model-serving/xero00000-expert-streaming-engine.md",
+      "summary": "READMEでは、NVIDIA GPU・システムRAM・NVMe SSDを使うローカル推論エンジンおよびデスクトップアプリと説明されている。CPU-only packagesも提供すると記載。READMEに掲載された性能値や対応範囲はプロジェクト側の主張で、独立検証は未確認。"
     },
     {
       "name": "ESPA",
@@ -230884,6 +231261,37 @@
       "summary": "公式READMEでは、PCM音声を解析して、音量やリズムに反応するカプセル状のスペクトラム表示を描画するコンポーネントと説明されています。SwiftUI、AppKit、HTML Canvas向けの表示方法が記載され、帯域数、色、幅、間隔、感度などを調整できます。"
     },
     {
+      "name": "Zorbash",
+      "genre": "other",
+      "url": "https://github.com/goblinhack/zorbash",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "依存関係と実行条件はREADMEに記載がなく不明。",
+      "repo": "goblinhack/zorbash",
+      "stars": 76,
+      "forks": 7,
+      "open_issues": 0,
+      "size_kb": 4566224,
+      "language": "C++",
+      "created": "2018-07-07",
+      "updated": "2026-11-09",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 17,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2124186081377566729"
+      ],
+      "fetched_at": "2026-12-26T14:47:09.444562+00:00",
+      "path": "entries/other/goblinhack-zorbash.md",
+      "summary": "ターン制ダンジョンクローラー。ゲーム中にTABキーを押してピクセルアート表示とASCII表示を切り替えられる。"
+    },
+    {
       "name": "TronCut",
       "genre": "other",
       "url": "https://github.com/Achuan-2/TronCut",
@@ -231587,6 +231995,37 @@
       "fetched_at": "2026-12-23T13:12:03.723114+00:00",
       "path": "entries/other/adolanium-hermes-borealis.md",
       "summary": "Hermes Desktopの背景に動く点描風の風景を表示するテーマ。READMEによると、ダークモードでは山並み、湖面の反射、オーロラ、時計から算出した月相を描画する。ライトモードではピンクと青緑の二色刷り風になる。WebGLが使えない場合は配色のみ表示する。CLI/TUI向けには静止画を含む borealis-cl"
+    },
+    {
+      "name": "Kevin on Kria",
+      "genre": "other",
+      "url": "https://github.com/MichaelAyles/kev-gpt",
+      "repo": "MichaelAyles/kev-gpt",
+      "license": "MIT",
+      "stars": 64,
+      "language": "SystemVerilog",
+      "created": "2026-05-31",
+      "updated": "2026-11-12",
+      "forks": 12,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 9439,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはFPGA上の速度や検証結果を実測済みと主張していますが、この審査では独立に再現していません。投稿の「$250」という価格はREADMEで確認できません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2136693767424123333"
+      ],
+      "fetched_at": "2026-12-26T14:43:27.248661+00:00",
+      "path": "entries/other/michaelayles-kev-gpt.md",
+      "summary": "KV260のFPGA fabric内で動作する小型GPTのRTLと、学習・サンプリング・INT4 QAT用コード、整数参照実装、RTL検証ハーネスを提供。READMEは、重みをオンチップメモリに置き、トークン処理中のDRAMアクセスをなくす構成を説明しています。"
     },
     {
       "name": "IDPFold2",
@@ -245912,6 +246351,37 @@
       "summary": "Obsidian向けのMinimalテーマ。"
     },
     {
+      "name": "POML (Prompt Orchestration Markup Language)",
+      "genre": "prompt-design",
+      "url": "https://github.com/microsoft/poml",
+      "repo": "microsoft/poml",
+      "license": "MIT",
+      "stars": 4963,
+      "language": "TypeScript",
+      "created": "2024-11-29",
+      "updated": "2026-12-21",
+      "forks": 256,
+      "open_issues": 73,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 28111,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124167955210698983"
+      ],
+      "fetched_at": "2026-12-26T14:35:13.582580+00:00",
+      "path": "entries/prompt-design/microsoft-poml.md",
+      "summary": "HTML風のタグ（<role>、<task>、<example>など）でプロンプトの要素を整理し、<document>、<table>、<img>で外部データを埋め込むか参照できる。<stylesheet>またはインライン属性で表示形式を設定し、変数、ループ、条件分岐、<let>による変数定義を使ったテンプレートを記述"
+    },
+    {
       "name": "Seedance 2.0 Prompt Writing Skills",
       "genre": "prompt-design",
       "url": "https://github.com/dexhunter/seedance2-skill",
@@ -252355,6 +252825,37 @@
       "summary": "公式READMEによると、PDFやOffice文書をMarkdownとJSONへ変換する。PDF解析では版面分析、文字認識、数式認識、表構造の復元、読み順の再構成を行う。DOC/DOCX、XLS/XLSX、PPT/PPTXはOfficeネイティブ解析に対応すると記載されている。"
     },
     {
+      "name": "Tangentry",
+      "genre": "rag",
+      "url": "https://github.com/mu-zi-lee/Tangentry",
+      "repo": "mu-zi-lee/Tangentry",
+      "license": "MIT",
+      "stars": 294,
+      "language": "Go",
+      "created": "2026-10-17",
+      "updated": "2026-12-19",
+      "forks": 35,
+      "open_issues": 3,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 18237,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはプロジェクトを0.xの早期段階と説明しており、インターフェースとデータ構造は変更される可能性がある。記載された機能や手順はREADME上の説明で、独立した実機検証はしていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124174246528405733"
+      ],
+      "fetched_at": "2026-12-26T14:36:50.234986+00:00",
+      "path": "entries/rag/mu-zi-lee-tangentry.md",
+      "summary": "B站、YouTube、小红书、抖音、小宇宙のポッドキャスト、RSS、ウェブ記事をまとめて扱うローカル優先の読書・ノートツール。公式READMEは、字幕の同期表示・検索・翻訳、字幕がない場合の転録、動画のフレームを添付した時間位置つきノート、本文やPDFの位置に紐づくノート、Markdown ZIP出力を機能として説明し"
+    },
+    {
       "name": "BYO-LLM-WIKI",
       "genre": "rag",
       "url": "https://github.com/Lyra-stellAI/BYO-LLM-WIKI",
@@ -255092,6 +255593,37 @@
       "last_release_at": "",
       "path": "entries/tts-audio/hexgrad-kokoro.md",
       "summary": "テキストから 24kHz モノラルの音声を生成する。KPipeline(lang_code=...) は (書記素, 音素, 音声) のタプルを順に返すジェネレータなので、長文は split_pattern で分割しながら逐次書き出せる"
+    },
+    {
+      "name": "Audiblez",
+      "genre": "tts-audio",
+      "url": "https://github.com/santinic/audiblez",
+      "repo": "santinic/audiblez",
+      "license": "MIT",
+      "stars": 9176,
+      "language": "Python",
+      "created": "2025-01-14",
+      "updated": "2026-02-27",
+      "forks": 811,
+      "open_issues": 69,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 12274,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "変換時間の数値はREADMEに記載された作者の報告であり、独立した実測ではありません。READMEではApple Silicon非対応とされています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2132523799723782216"
+      ],
+      "fetched_at": "2026-12-26T14:48:26.300356+00:00",
+      "path": "entries/tts-audio/santinic-audiblez.md",
+      "summary": "EPUB電子書籍を読み込み、Kokoroの音声合成を使って章ごとのWAVファイルと、全体をまとめたM4B形式のオーディオブックを生成します。GUI、音声の選択、速度変更（0.5〜2.0）、章の選択、CUDA指定に対応するとREADMEに記載されています。"
     },
     {
       "name": "MLX-Audio",
@@ -272882,6 +273414,37 @@
       "summary": "HyperFlow H3 FlashをComfyUIで利用する専用ノード。"
     },
     {
+      "name": "RH-H3-Infinite",
+      "genre": "video-gen",
+      "url": "https://github.com/RH-RunningHub/RH-H3-Infinite",
+      "repo": "RH-RunningHub/RH-H3-Infinite",
+      "license": "Apache-2.0",
+      "stars": 27,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-22",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 7447,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能値や比較結果は作者による報告で、独立した実測として確認したものではありません。README内のベンチマーク条件や主張の全項目は独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2136791017894314314"
+      ],
+      "fetched_at": "2026-12-26T14:45:19.685386+00:00",
+      "path": "entries/video-gen/rh-runninghub-rh-h3-infinite.md",
+      "summary": "READMEは、MiniMax-H3向けの音声・動画生成基盤として、複数GPUでのリアルタイムストリーミング、単一GPUでの長尺オフライン生成、複数画像・動画・音声参照を使うエージェント機能を説明しています。またSenseNova-Realitaとの互換性・高速化も掲げています。性能値はREADMEに記載された作者側の"
+    },
+    {
       "repo": "jdnichollsc/seam",
       "name": "Seam",
       "genre": "video-gen",
@@ -277628,6 +278191,37 @@
       ],
       "fetched_at": "2026-12-24T22:49:15.097511+00:00",
       "path": "articles/2026-12-15-author-pan-2-for-forge-neo.md"
+    },
+    {
+      "name": "PRISM H3 控制台",
+      "genre": "video-gen",
+      "url": "https://github.com/Mengedameng/PRISM-H3",
+      "repo": "Mengedameng/PRISM-H3",
+      "license": "MIT",
+      "stars": 0,
+      "language": "PowerShell",
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 33501,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは配布者による説明で、記載された動作や性能を独立に確認したものではありません。配布物の取得先にはGitHub Releasesと百度网盘が案内されていますが、同梱されるモデル・実行時コンポーネントの個別ライセンス条件はREADMEだけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ren_ai_coach/status/2136791017894314314"
+      ],
+      "fetched_at": "2026-12-26T14:46:18.640891+00:00",
+      "path": "entries/video-gen/mengedameng-prism-h3.md",
+      "summary": "READMEでは、ComfyUI H3バックエンドに接続するWindowsデスクトップクライアントとして説明されています。文生動画、首帧、首尾帧、全能参考图の4モード、キュー・履歴管理、生成後のRTX動画超解像、複数結果の同期比較などを案内しています。"
     },
     {
       "name": "PhospheneでMiniMax H3とLTX-2.5をMac上で動かす方法・対応メモリと利用者集計ベンチマーク",
