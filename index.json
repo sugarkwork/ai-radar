@@ -1,5 +1,5 @@
 {
-  "count": 10618,
+  "count": 10632,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15482,6 +15482,37 @@
       "fetched_at": "2026-12-22T08:46:25.399271+00:00",
       "path": "entries/3d-motion/motionsites-ai-bakery-tour.md",
       "summary": "READMEでは、架空のパリのベーカリー「Maison Levain」を歩いて見て回るインタラクティブな3Dサイトとして紹介されている。屋根を外したドールハウス表示から、部屋を選んで屋根を戻し、目線の高さで店内に入る。5か所の移動、ミニマップ、俯瞰表示、照明やオーブン等の切替、商品ドットを押してクロワッサンの箱を満たす"
+    },
+    {
+      "name": "Living Forest",
+      "genre": "3d-motion",
+      "url": "https://github.com/lovisdotio/living-trees",
+      "repo": "lovisdotio/living-trees",
+      "license": "unknown",
+      "stars": 66,
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-14",
+      "forks": 12,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 68191,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではライセンスが確認できず、利用条件は不明です。READMEの題名は「Living Forest」ですが、元投稿は「Living Trees」と呼んでいます。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132400218134253645"
+      ],
+      "fetched_at": "2026-12-26T18:26:25.018603+00:00",
+      "path": "entries/3d-motion/lovisdotio-living-trees.md",
+      "summary": "Three.jsライブラリおよびWebGL 2スタジオとして、レッドメープル、イングリッシュオーク、シルバーバーチ、シダレヤナギの風による動きを観察できる。READMEは、突風の伝播や葉同士の接触をスローモーションで調べる機能を説明している。"
     },
     {
       "name": "Afterfield",
@@ -33832,6 +33863,37 @@
       "summary": "公式READMEは、kagentをKubernetes上でAIエージェントを構築、デプロイ、管理するためのフレームワークと説明しています。Agentは動作と実行設定をまとめるKubernetesカスタムリソースです。AgentTemplateによる設定共有、複数の実行ハーネス、MCPツール接続、OpenTelemetr"
     },
     {
+      "name": "Claude Octopus",
+      "genre": "agent-framework",
+      "url": "https://github.com/nyldn/claude-octopus",
+      "repo": "nyldn/claude-octopus",
+      "license": "MIT",
+      "stars": 4616,
+      "language": "Shell",
+      "created": "2026-01-15",
+      "updated": "2026-12-26",
+      "forks": 428,
+      "open_issues": 12,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 28495,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "複数モデルの合意による品質向上や検出効果はREADME上の説明で、独立した実測としては確認していない。README掲載のベンチマークも自己申告・未検証。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2136868909966127398"
+      ],
+      "fetched_at": "2026-12-26T18:28:07.460894+00:00",
+      "path": "entries/agent-framework/nyldn-claude-octopus.md",
+      "summary": "Claude Codeをホストに、Codex、Antigravity CLI、Copilot、Qwen、Ollama、Perplexity、OpenRouter、OrcaRouter、OpenCode、Cursor CLI、Grok、Kimi Codeの12外部プロバイダーを統合するとREADMEに記載。/octo:r"
+    },
+    {
       "name": "gzh-design-skill",
       "genre": "agent-framework",
       "url": "https://github.com/isjiamu/gzh-design-skill",
@@ -49250,6 +49312,24 @@
       ],
       "fetched_at": "2026-12-04T11:17:08.214524+00:00",
       "path": "articles/2026-11-17-author-ai-ai.md"
+    },
+    {
+      "name": "AIで業務効率化・業務自動化を始める電子書籍『AIシステム基盤の作り方』｜X-Direct Kurage Mind で下書きから応援して読める",
+      "genre": "article",
+      "url": "https://www.exdirect.net/guide/ai-gyomu-kouritsuka-ebook-kurage-mind",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本に記載された15システムの導入可能性、MCP経由の読書・導入支援、および運営会社の業務自動化実績は、記事と著者の説明に基づく。独立した動作確認・実用性の確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2132450363794186436"
+      ],
+      "fetched_at": "2026-12-26T18:27:47.024875+00:00",
+      "path": "articles/2026-12-14-author-ai-ai-x-direct-kurage-mind.md"
     },
     {
       "name": "AIで業務自動化するには「AIシステム基盤」が要る",
@@ -76740,6 +76820,24 @@
       "path": "articles/2026-11-16-author-the-llm-api-free-tier-pack-what-s-in-it-and-how-to-use-it.md"
     },
     {
+      "name": "The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.18774",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値と推奨は論文著者の報告。GPU実機での独立再測定は未実施。エネルギー測定は7つのオープンウェイトモデルを単一A100ノードで評価した範囲に限られ、短いプロンプト・密な非推論モデル・GPUボード消費電力が中心で、他のモデルや運用環境にそのまま一般化できるとは確認されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/guifav/status/2132400669537517754"
+      ],
+      "fetched_at": "2026-12-26T18:25:47.164636+00:00",
+      "path": "articles/2026-12-11-author-the-language-energy-tax-tokenization-prompt-language-and-inference-cost-in-multi.md"
+    },
+    {
       "name": "The MisAnthropic Statement",
       "genre": "article",
       "url": "https://misanthropicstatement.com/",
@@ -86314,6 +86412,24 @@
       ],
       "fetched_at": "2026-12-10T01:24:12.681880+00:00",
       "path": "articles/2026-12-07-author-ai-ai-4-40.md"
+    },
+    {
+      "name": "経費精算システムをオンプレミスで｜領収書を撮ると日付と金額が入る Kurage 経費精算（デモあり）",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-10-keihi-seisan-system-on-premise-kurage-keihi-seisan.html",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・実装・約10秒の読み取り時間などは記事の著者による説明で、独立した実機検証は確認していない。記事自身が電子帳簿保存法のスキャナ保存要件を未確認としている。記事本文に示されたPHP 8.3・SQLiteという条件と、販売ページのPHP 8.3以上・必要拡張・OCR用の別環境という詳しい条件には記載範囲の差があるため、導入時は販売ページおよび同梱INSTALL.mdで確認が必要。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2132450363794186436"
+      ],
+      "fetched_at": "2026-12-26T18:28:36.437617+00:00",
+      "path": "articles/2026-12-10-author-kurage.md"
     },
     {
       "name": "縦型動画広告の冒頭3秒を目的別に整理した12パターン",
@@ -96733,6 +96849,37 @@
       "summary": "公式READMEでは、フロンティアモデルに約200語のランタイム説明とbashツールを与え、コマンドごとのタイムアウト設定やジョブの分離実行、コンテキストの管理をモデルに委ねるエージェントハーネスと説明されている。自動コンテキスト圧縮は任意機能で、既定では無効。READMEに記載されたベンチマーク結果は作者側の報告であ"
     },
     {
+      "name": "delegate-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/amElnagdy/delegate-skills",
+      "repo": "amElnagdy/delegate-skills",
+      "license": "MIT",
+      "stars": 2943,
+      "language": "JavaScript",
+      "created": "2026-06-14",
+      "updated": "2026-12-23",
+      "forks": 241,
+      "open_issues": 23,
+      "commits_30d": 50,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2923,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "書き込み権限やサンドボックスの有無は委譲先CLIと設定によって異なる。READMEの説明に基づく登録で、個々の環境での動作は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132402919962288342"
+      ],
+      "fetched_at": "2026-12-26T18:27:57.634191+00:00",
+      "path": "entries/coding-agent/amelnagdy-delegate-skills.md",
+      "summary": "READMEでは、導入済みの実装CLIを検出して feature、tests、ui などの作業レーンに割り当て、レーンまたはCLIを指定して作業を委譲できると説明している。委譲後は差分のレビューとコミットを利用者が行う構成。"
+    },
+    {
       "name": "Mantis",
       "genre": "coding-agent",
       "url": "https://github.com/google/mantis",
@@ -98484,6 +98631,37 @@
       "fetched_at": "2026-12-24T20:35:19.342238+00:00",
       "path": "entries/coding-agent/sun168567-cc-desk-tunnel.md",
       "summary": "READMEでは、Claude Codeを自分のLinuxサーバーで動かし、セッションやコンテキストを集約して、Windows・macOS・Linuxの端末を実行先として接続する構成を説明しています。端末側からWSS暗号化トンネルを張り、Claude Codeが端末上のプロジェクトでファイル操作やコマンド実行を行います"
+    },
+    {
+      "name": "Salesforce Skills and Plugins Library",
+      "genre": "coding-agent",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "repo": "forcedotcom/sf-skills",
+      "license": "Apache-2.0",
+      "stars": 1797,
+      "language": "Python",
+      "created": "2025-11-07",
+      "updated": "2026-12-15",
+      "forks": 486,
+      "open_issues": 119,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 53,
+      "size_kb": 49336,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはスキルやプラグインが頻繁に変更・改名・削除される可能性を明記。CodexでSalesforce Developmentプラグインを使うには、Codex manifestを含むリリースとCodex CLI 0.145.0以降が必要。単独スキルの利用とプラグイン全機能の対応範囲は異なる。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TiagerBao/status/2132394201627423002"
+      ],
+      "fetched_at": "2026-12-26T18:27:43.629574+00:00",
+      "path": "entries/coding-agent/forcedotcom-sf-skills.md",
+      "summary": "Agentforce agents、Lightning apps、Flow、Apex、SOQL、Lightning Web Components、UI bundles、オブジェクト・フィールド、権限セットなどのSalesforce開発向けスキルやプラグイン、サンプルアプリを提供する。READMEでは、スキルが実行可能な"
     },
     {
       "name": "Scrolltide AI Studio",
@@ -109117,6 +109295,37 @@
       "summary": "READMEによると、FigmaデザインをAndroid Compose/XMLおよびiOS SwiftUI/UIKitのネイティブUIへ変換するClaude Codeプラグイン。7-Stepパイプラインで、共通手順とプラットフォーム別のアセット処理・コード変換を組み合わせる。design-qaによる画面比較・調整、F"
     },
     {
+      "name": "Panda Panda Panda",
+      "genre": "coding-agent",
+      "url": "https://github.com/mvanhorn/panda-panda-panda",
+      "repo": "mvanhorn/panda-panda-panda",
+      "license": "MIT",
+      "stars": 111,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-23",
+      "forks": 14,
+      "open_issues": 4,
+      "commits_30d": 69,
+      "commit_cadence": "daily",
+      "commits_90d": 69,
+      "size_kb": 12260,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはv1.1.0の案内だが、候補投稿はv1.1.1を記載。ここで確認できたREADMEの手順・機能説明はv1.1.0の記載に基づく。ライブアシスタント連携、実Claudeエクスポート、Bambu Studio往復、物理的な適合はREADMEで未検証とされている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2136775575847264345"
+      ],
+      "fetched_at": "2026-12-26T18:33:23.829333+00:00",
+      "path": "entries/coding-agent/mvanhorn-panda-panda-panda.md",
+      "summary": "READMEでは、Bambu Labプリンター向けに、AMSのフィラメント情報確認、Gridfinity等の部品設計、HueForgeレリーフ作成、FDM印刷性チェック、ベッド配置、Bambu Studioでのスライス、組み立てガイド生成などを行うツールキットと説明されている。READMEは、ライブアシスタント連携や実"
+    },
+    {
       "name": "Xing4.0-29B-A4B",
       "genre": "coding-agent",
       "url": "https://github.com/XingChen-AGI/Xing4.0-29B-A4B",
@@ -118287,6 +118496,24 @@
       "fetched_at": "2026-12-26T14:42:59.554124+00:00",
       "path": "models/coding-agent/rapid-mlx-adaptive-harmonic-inkling-2-mini-4bit-mlx.md",
       "summary": "Apple Silicon上でMLX版モデルを使ったテキスト生成ができる。モデルカードにはmlx-lmでのロード例、対話実行、OpenAI互換ローカルサーバーの起動例がある。配布者は推論時に48層相当から84層相当へ深さを切り替える方式と、複数ベンチマークの結果を報告している。性能値は配布者の報告として扱う。"
+    },
+    {
+      "name": "Addy Osmani：Claude Codeの実験機能「Code Mode」紹介",
+      "genre": "coding-agent",
+      "url": "https://x.com/addyosmani/status/2124229492248019362",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は速度とコンテキスト効率の改善を述べているが、投稿および公式ドキュメントには独立した性能測定値は示されていない。公式ドキュメントでは現行要件としてClaude Codeのバージョン、利用可能なモデル、実行環境などが列挙されており、投稿時点の案内だけでは現在の利用条件を満たすか判断できない。実用上の効果は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124322062726578637"
+      ],
+      "fetched_at": "2026-12-26T18:31:01.607573+00:00",
+      "path": "articles/2026-11-21-author-addy-osmani-claude-code-code-mode.md"
     },
     {
       "name": "Agent Assisted Coding",
@@ -132033,6 +132260,37 @@
       "fetched_at": "2026-12-19T15:28:27.487157+00:00",
       "path": "entries/finance-quant/opentradeoss-opentrade.md",
       "summary": "READMEでは、macOSアプリ上でClaude CodeまたはCodexエージェントを動かし、Robinhoodの公式MCP経由で取引や市場調査を行う機能を説明しています。監視イベントやスケジュール、注文承認、エージェントごとの注文管理、バックグラウンドセッションを備えると記載されています。READMEの説明であり"
+    },
+    {
+      "name": "Pine Script Development Assistant for Claude Code",
+      "genre": "finance-quant",
+      "url": "https://github.com/TradersPost/pinescript-agents",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "動画からの戦略抽出、デバッグ、性能改善、バックテスト機能の実用性や結果は独立検証されていない。READMEはMIT Licenseと記載する一方、取得済みのリポジトリメタデータではライセンスがunknown。ライセンス条件は確定できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "TradersPost/pinescript-agents",
+      "stars": 266,
+      "forks": 80,
+      "open_issues": 2,
+      "size_kb": 2450,
+      "language": "Python",
+      "created": "2025-08-14",
+      "updated": "2026-07-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/_zheergen/status/2136779556925391289"
+      ],
+      "fetched_at": "2026-12-26T18:32:56.431066+00:00",
+      "path": "entries/finance-quant/traderspost-pinescript-agents.md",
+      "summary": "READMEによると、Claude CodeのSkillsを使ってPine Script v6の指標・ストラテジー作成、YouTube動画の分析、コードのデバッグ、バックテスト向け実装、最適化を支援する。RSIダイバージェンス、VWAP、サポート・レジスタンス、ブレイクアウト、平均回帰などのテンプレートも案内されている"
     },
     {
       "name": "PumpGrok",
@@ -150027,6 +150285,37 @@
       "last_release_at": "",
       "path": "entries/link-inspiration/yvoronoy-awesome-english.md",
       "summary": "READMEでは、英語学習向けのリソースを、学習方法、リスニング、スピーキング、動画視聴、読解、ライティング、AI活用、文法、語彙、ツール、練習問題などの項目に分けて紹介している。"
+    },
+    {
+      "name": "Awesome Repositories",
+      "genre": "link-inspiration",
+      "url": "https://github.com/pawelborkar/awesome-repos",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿で挙げられた個別の収録項目や「3.4K Star」以外の紹介内容は、添付READMEの確認範囲では照合できていない。",
+      "repo": "pawelborkar/awesome-repos",
+      "stars": 3594,
+      "forks": 315,
+      "open_issues": 15,
+      "size_kb": 457,
+      "language": "JavaScript",
+      "created": "2021-04-08",
+      "updated": "2026-11-08",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 42,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124340845272850828"
+      ],
+      "fetched_at": "2026-12-26T18:26:58.341249+00:00",
+      "path": "entries/link-inspiration/pawelborkar-awesome-repos.md",
+      "summary": "READMEによると、プログラミング学習やソフトウェア開発に役立つGitHubリポジトリを、カテゴリ別にまとめて探せる。検索可能なディレクトリへのリンクも案内されている。"
     },
     {
       "name": "Awesome Gamedev",
@@ -225551,6 +225840,37 @@
       "summary": "公式READMEによると、AnvilはBlender上でゲームレベル制作を支援するアドオン。ブロックアウト用の形状補助、マテリアルの適用・調整、3Dビューのナビゲーション、マテリアル／プレハブブラウザーなどをまとめている。エンジン非依存で、レベルはFBXまたはglTF/GLBへの書き出しを想定し、現時点でGLB書き出し"
     },
     {
+      "name": "Forge",
+      "genre": "other",
+      "url": "https://github.com/0xtlt/forge",
+      "repo": "0xtlt/forge",
+      "license": "Apache-2.0",
+      "stars": 725,
+      "language": "Rust",
+      "created": "2026-11-14",
+      "updated": "2026-12-26",
+      "forks": 57,
+      "open_issues": 57,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 27110,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHub APIのリポジトリライセンス表示はApache-2.0だが、READMEのライセンスバッジはMIT / Apache-2.0としている。 GitHub APIのライセンス表示はApache-2.0だが、READMEのバッジはMIT / Apache-2.0としている。適用されるライセンス条件はリポジトリ内のLICENSEを含めて確認が必要。投稿にあるビルド時間の比較は、提供されたREADME本文では確認できないため掲載しない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2136735373946699776"
+      ],
+      "fetched_at": "2026-12-26T18:33:38.967826+00:00",
+      "path": "entries/other/0xtlt-forge.md",
+      "summary": "READMEによると、Forgeはrustc向けのコード生成バックエンドで、独自のバックエンドを使ってLLVMの代わりにコードをコンパイルする。CargoをラップするCLIも提供し、Cargoのマニフェスト、ロックファイル、ワークスペースをそのまま使い、コンパイル済みクレートをコンテンツアドレス方式のストアで共有すると"
+    },
+    {
       "name": "Oracle Cloud Infrastructure CLI",
       "genre": "other",
       "url": "https://github.com/oracle/oci-cli",
@@ -234659,6 +234979,37 @@
       "summary": "手册介绍如何按物理上限、单节点系统瓶颈与排队延迟分层进行推理服务容量规划，涵盖 QPS、TTFT、TPOT、P95、KV Cache、压测及采购规划。README将这些内容描述为手册方法与算例，并非本次独立实测结论。"
     },
     {
+      "name": "rvt-rs",
+      "genre": "other",
+      "url": "https://github.com/DrunkOnJava/rvt-rs",
+      "repo": "DrunkOnJava/rvt-rs",
+      "license": "Apache-2.0",
+      "stars": 185,
+      "language": "Rust",
+      "created": "2026-04-19",
+      "updated": "2026-12-25",
+      "forks": 57,
+      "open_issues": 92,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 62486,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能の対応状況はRevitのリリース、ファイル種別、機能ごとに異なり、要素や形状を復元できるとは限りません。READMEは出力に近似または欠落があり得るため診断を確認するよう案内しています。READMEはmainの説明で、最新リリースv0.31.0より先行する場合があります。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2136719098000368080"
+      ],
+      "fetched_at": "2026-12-26T18:33:46.030734+00:00",
+      "path": "entries/other/drunkonjava-rvt-rs.md",
+      "summary": ".rvt、.rfa、.rte、.rftを読み、メタデータ、プレビュー画像、埋め込みスキーマを取得します。対応するRevitリリースでは、壁、床、屋根、ドア、窓、階段、カーテンウォール、家具、MEP、構造などの要素を復元し、IFC4、glTF、平面SVG、CSVへ出力できます。CLI、Rustライブラリ、Pythonバイ"
+    },
+    {
       "repo": "ScriptedAlchemy/grok-bot-cli",
       "name": "grok-bot-cli",
       "genre": "other",
@@ -242995,6 +243346,37 @@
       "fetched_at": "2026-12-26T10:23:55.990762+00:00",
       "path": "entries/other/goateddhleminh-idle-fishing.md",
       "summary": "READMEでは、手動のタイミング操作によるリールと、コインでアップグレードする自動リールを備えた釣りゲームと説明されている。魚65種、5つのバイオーム、30種の遺物、魚の変異、捕獲済み・未捕獲を示す図鑑を記載。"
+    },
+    {
+      "name": "Kingdom of Records",
+      "genre": "other",
+      "url": "https://github.com/abello-r/kingdom-of-records",
+      "repo": "abello-r/kingdom-of-records",
+      "license": "unknown",
+      "stars": 13,
+      "language": "TypeScript",
+      "created": "2026-11-20",
+      "updated": "2026-12-03",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 91,
+      "size_kb": 19134,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではゲームのコード・ストーリー・文章を© Alexander Bello、All rights reservedとしています。第三者素材には個別のライセンス条件があります。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132392650489888961"
+      ],
+      "fetched_at": "2026-12-26T18:31:08.773687+00:00",
+      "path": "entries/other/abello-r-kingdom-of-records.md",
+      "summary": "SQLの基本を学ぶピクセルアートのブラウザーゲーム。15レベル・3ステージで、SELECT、WHERE、集計、JOIN、サブクエリなどを扱う。SQLiteをブラウザー内で実行し、各レベルにヒントとSQLの式・例を示すスペルブックがある。"
     },
     {
       "name": "concept-to-godot-pixel-scene",
