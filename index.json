@@ -1,5 +1,5 @@
 {
-  "count": 9708,
+  "count": 9730,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16731,6 +16731,37 @@
       "summary": "READMEによると、SOPノードで形状生成・加工、地形生成と侵食、布・SPH流体シミュレーション、Voronoi破砕と剛体処理を行えます。VOPのビジュアルデータフローノードはVEXへコンパイルされ、LOPではUSDステージにプリミティブ、ライト、カメラ、マテリアル、バリアントを記述してUSDAへ出力します。READ"
     },
     {
+      "name": "DUDU · Live2D — Nano Banana 3 × WebGL Live2D & 9-Layer 3D Crystal Anatomy",
+      "genre": "3d-motion",
+      "url": "https://github.com/VITASID57/nanobanana3-live2d-playground",
+      "repo": "VITASID57/nanobanana3-live2d-playground",
+      "license": "MIT",
+      "stars": 24,
+      "language": "JavaScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 39130,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある「99%零走形還原」などの品質・効果は作者の主張で、測定方法や独立検証は確認できない。ローカル実行手順はREADME記載の内容であり、実用・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132951582925009389"
+      ],
+      "fetched_at": "2026-12-26T07:31:47.715901+00:00",
+      "path": "entries/3d-motion/vitasid57-nanobanana3-live2d-playground.md",
+      "summary": "READMEでは、RGBA画像レイヤーを用いたLive2D風の半身キャラクター操作と、9レイヤーのWebGL 3D解剖ギャラリーを紹介している。表情・動作・17項目のスライダー調整、マイク入力による口パク、視線追従、猫爪メッシュの変形、3Dレイヤーの回転表示などを備えると作者は説明している。"
+    },
+    {
       "name": "GNM Lens Studio",
       "genre": "3d-motion",
       "url": "https://github.com/boona13/GNM-Lens-Studio",
@@ -20963,6 +20994,24 @@
       "path": "articles/2026-12-17-author-ai-live2d.md"
     },
     {
+      "name": "AVM: Generating a scene as a stream of views",
+      "genre": "3d-motion",
+      "url": "https://autoregressive-view-model.github.io/main.html",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AVMは明示的な3Dシーン表現（メッシュ等）を構築しないと記事に記載。記載された機能・評価値は著者らの報告であり、独立した実機検証ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tokufxug/status/2123968686361051300"
+      ],
+      "fetched_at": "2026-12-26T07:28:25.347259+00:00",
+      "path": "articles/2026-11-17-author-avm-generating-a-scene-as-a-stream-of-views.md"
+    },
+    {
       "name": "ActionMeshV2",
       "genre": "3d-motion",
       "url": "https://huggingface.co/facebook/ActionMeshV2",
@@ -22798,6 +22847,28 @@
         "https://arxiv.org/abs/2611.05279"
       ],
       "path": "articles/3d-motion/2026-11-03-mobius-motion-language.md"
+    },
+    {
+      "name": "OpenComplex2 (OC2) v2.5",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/ocxlabs/OpenComplex2",
+      "model": "ocxlabs/OpenComplex2",
+      "license": "apache-2.0",
+      "downloads": 449,
+      "likes": 8,
+      "created": "2025-02-13",
+      "updated": "2026-12-24",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/wquguru/status/2133002733066326390"
+      ],
+      "fetched_at": "2026-12-26T07:27:10.031228+00:00",
+      "path": "models/3d-motion/ocxlabs-opencomplex2.md",
+      "summary": "公式説明では、ポリマー配列とリガンドSMILESを入力として、タンパク質・RNA・DNA・小分子および複合体の全原子3D構造をmmCIF形式で生成します。単一予測に加えて、独立した構造サンプルの集合を生成できます。公式READMEは、サンプル集合の比較が条件間の構造変化の解析に利用できると説明しています。"
     },
     {
       "name": "PLATEAU × Blender × Museで実在空間を映像にする。自動化の中身と応用の入口",
@@ -39176,6 +39247,37 @@
       "summary": "Hermes Agentをkanbanコントローラーとして、Claude Code、OpenCode、Codex CLI、MiMoなどの外部コーディングCLIを作業レーンで動かす構成例と運用プレイブックを提供します。READMEでは、各レーンを別々のgit worktreeで実行し、エージェントの自己申告を完了根拠にせ"
     },
     {
+      "name": "ArtRL",
+      "genre": "agent-framework",
+      "url": "https://github.com/facebookresearch/ArtRL",
+      "repo": "facebookresearch/ArtRL",
+      "license": "BSD-3-Clause",
+      "stars": 84,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-15",
+      "forks": 8,
+      "open_issues": 2,
+      "commits_30d": 85,
+      "commit_cadence": "daily",
+      "commits_90d": 85,
+      "size_kb": 10420,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに掲載されたベンチマーク結果・性能効果は著者の報告であり、独立検証は確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132961586017186243"
+      ],
+      "fetched_at": "2026-12-26T07:26:23.825225+00:00",
+      "path": "entries/agent-framework/facebookresearch-artrl.md",
+      "summary": "READMEによると、ArtRLはRL trainerの横でcoding agentを動かし、学習タスクを難しく／易しく書き換え、sandboxで検証して学習を止めずに更新する。失敗・成功rolloutを手掛かりにタスクを書き換える手法、別agentによるテスト作成、非同期処理が紹介されている。"
+    },
+    {
       "name": "Research Loop Skills",
       "genre": "agent-framework",
       "url": "https://github.com/wrencanfly/research-loop-skills",
@@ -47818,6 +47920,24 @@
       "path": "articles/2026-12-20-priestru-basalt-mistral-5.md"
     },
     {
+      "name": "Beal’s conjecture and primes of order three",
+      "genre": "article",
+      "url": "https://www.alphaxiv.org/abs/2612.beals-conjecture-and-primes-of-order-three",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Beal予想を証明したという内容は論文著者の主張であり、この確認では証明の正しさや第三者による検証状況を独立に確定していない。論文PDFは2026-12-14付だが、alphaXiv掲載ページの提出日は2026-12-15。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132974240181993752"
+      ],
+      "fetched_at": "2026-12-26T07:24:14.246635+00:00",
+      "path": "articles/2026-12-15-author-beal-s-conjecture-and-primes-of-order-three.md"
+    },
+    {
       "name": "Behind the Moving Image: The Cinematography of 12 Years a Slave",
       "genre": "article",
       "url": "https://time.com/3807491/behind-the-moving-image-the-cinematography-of-12-years-a-slave/",
@@ -50792,6 +50912,24 @@
       ],
       "fetched_at": "2026-11-15T03:25:24.169174+00:00",
       "path": "articles/2026-11-06-author-claude-solidworks.md"
+    },
+    {
+      "name": "Claudeでスマートフォンのホーム画面ウィジェットを作る",
+      "genre": "article",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にある「1台あたり1日最大30回」と、複数の接続アプリをスケジュールタスクでまとめてウィジェットに渡す手順は、対象記事では確認できない。記事は各ウィジェットが接続アプリ1つまたは承認済みウェブサイトを使えると説明している。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132943785445216624"
+      ],
+      "fetched_at": "2026-12-26T07:32:52.550143+00:00",
+      "path": "articles/2026-12-14-author-claude.md"
     },
     {
       "name": "ClaudeとBlenderで作った自作PCシミュレーターの紹介",
@@ -61926,6 +62064,24 @@
       ],
       "fetched_at": "2026-12-24T23:26:29.622106+00:00",
       "path": "articles/2026-11-16-author-minimax-h3-relight-12gb-comfyui.md"
+    },
+    {
+      "name": "MiniMax H3 Temporal Upscaler v2.0の仕組みとComfyUI導入手順",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/15/genai-lab-204-minimax-h3-temporal-upscaler-v2-0-dec-14-de-smear-de-rope-4x-temporal-latent-upscaler-fixes-fast-motion-ghost-trails-from-h3-vae-4x-time-compression-in-latent-space-comfyui-node-pack-3-w/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "処理方式の効果、性能値、画質改善は記事が整理する作者README等の主張で、独立検証は確認できていない。重みは記事記載でCC-BY-NC-4.0。ノードパック自体のライセンスは記事上で明記なし。実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132956619034227139"
+      ],
+      "fetched_at": "2026-12-26T07:29:39.106860+00:00",
+      "path": "articles/2026-12-18-author-minimax-h3-temporal-upscaler-v2.0-comfyui.md"
     },
     {
       "name": "MiniMax H3-Image: Bringing 4K Image Generation into the 10-Second Era",
@@ -73499,6 +73655,24 @@
       "path": "articles/2026-12-21-author-skills.sh-ai-skill.md"
     },
     {
+      "name": "tela の --preview・OpenAI互換serve・量子化v2とComfyUI-Mie-Tela 0.19.2/0.19.3",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/16/genai-lab-210-tela-master-dec-15-15-commits-after-v0-5-21-native-taeh3-live-preview-9-9mb-int8-unified-preview-flag-openai-images-videos-api-compliance-quant-v2-av-hessian-smoothquant-nvfp4-schur-repl/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の著者は当方未実測と明記している。記事にある細部の機能説明や自己監査の結果は記事および作者側の記述として扱い、独立した動作確認とは区別する。公式READMEは対象機能の概要を裏付けるが、記事中の全仕様を個別には確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132951197112045949"
+      ],
+      "fetched_at": "2026-12-26T07:34:07.901481+00:00",
+      "path": "articles/2026-12-16-author-tela-preview-openai-serve-v2-comfyui-mie-tela-0.19.2-0.19.3.md"
+    },
+    {
       "name": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
       "genre": "article",
       "url": "https://tufalabs.ai/research/tufazip/",
@@ -77245,6 +77419,24 @@
       ],
       "fetched_at": "2026-12-24T08:32:37.776080+00:00",
       "path": "articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md"
+    },
+    {
+      "name": "生成AI研究室(212) Plato’s Key 続報——MiniMax H3用 Qwen4-35B-A3B文章エンコーダv5の仕組みと作者検証",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/16/genai-lab-212-platos-key-te-pk-minimax-h3-qwen4-35b-a3b-w4a8-v5-joint-te-lora-248mb-forced-qwen-seg-10-layer-ridge-rank-32-text-encoder-45gb-dec-7-qwen3-vl-swap-roles-key-20-6mb-tara-h3-dec-15-apache/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布元モデルカードのQwen4 v5一覧表にはファイルサイズ268 MBとある一方、同カードの詳細説明および記事は248 MBと記載しています。サイズ表記に不一致があります。25秒会話などの結果は作者報告で、独立した実測ではありません。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132954376310542644"
+      ],
+      "fetched_at": "2026-12-26T07:33:25.298890+00:00",
+      "path": "articles/2026-12-16-author-ai-212-plato-s-key-minimax-h3-qwen4-35b-a3b-v5.md"
     },
     {
       "name": "生成AI研究室(221): tela v0.5.24のLiteCa step cacheとTaoMate-RefVSR 2Kアップスケーラ",
@@ -104419,6 +104611,37 @@
       "summary": "直近7日間の会話ログを分析し、長い会話の再読み込みやキャッシュ期限切れ後の再書き込みなどを、削減見込みと対処法付きで表示する。期間は /leaks --days 30 で変更できる。"
     },
     {
+      "name": "spatial-design-skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/666-qing/spatial-design-skill",
+      "repo": "666-qing/spatial-design-skill",
+      "license": "unknown",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 68610,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub API上でunknown。READMEに明示がなく、利用条件は確認できない。READMEに記載された手順や機能は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/CY160909/status/2132961397340549134"
+      ],
+      "fetched_at": "2026-12-26T07:26:40.047427+00:00",
+      "path": "entries/coding-agent/666-qing-spatial-design-skill.md",
+      "summary": "READMEでは、間取り図や要望から空間配置を検討し、編集可能なDXFと3Dモデルを作成する用途を説明している。室内・庭・景観に対応すると記載。投稿では同一の案データからBlenderまたはSketchUp向けの基礎モデルを出力できると紹介している。"
+    },
+    {
       "name": "微信秒回 Muse",
       "genre": "coding-agent",
       "url": "https://github.com/z7b2h5/muse-wechat-fast-reply",
@@ -106928,6 +107151,37 @@
       "summary": "既存のClaude Code、Codex、ローカルモデル、OpenAI互換またはAnthropic互換APIを、音声入力とデスクトップ操作で利用するRust製の音声レイヤー。音声認識にはローカルのParakeet TDT 0.6Bを使い、音声出力にはEdge TTSを使う。GNOMEのアクセシビリティ情報を読み、操作対"
     },
     {
+      "name": "HiAPI Brand Kit",
+      "genre": "coding-agent",
+      "url": "https://github.com/HiAPIAI/hiapi-brand-kit-skill",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モックアップ生成はHiAPIの有料API呼び出し。README記載の単価は執筆時点の値で、現在の料金は未確認。 GitHub APIでライセンスを確認できていません。",
+      "repo": "HiAPIAI/hiapi-brand-kit-skill",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 2274,
+      "language": "JavaScript",
+      "created": "2026-10-06",
+      "updated": "2026-12-02",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 1,
+      "commits_90d": 3,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/CY160909/status/2123969396586741815"
+      ],
+      "fetched_at": "2026-12-26T07:22:56.368414+00:00",
+      "path": "entries/coding-agent/hiapiai-hiapi-brand-kit-skill.md",
+      "summary": "事業紹介から、編集可能なSVGロゴ一式（PNGも出力）、ブランド情報をまとめたbrand.json、ロゴを使ったモックアップ、ブランドブックHTMLを生成する。READMEは、エージェントがロゴをSVGで描き、HiAPI上の画像モデルがそのレンダリング画像を基にモックアップを作る構成と説明している。"
+    },
+    {
       "name": "Personal Agent Skills",
       "genre": "coding-agent",
       "url": "https://github.com/eho/agent-skills",
@@ -107896,6 +108150,22 @@
       ],
       "fetched_at": "2026-12-24T05:04:03.236154+00:00",
       "path": "articles/2026-12-22-author-cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad.md"
+    },
+    {
+      "name": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "genre": "coding-agent",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "published": "2026-12-07",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/TiagerBao/status/2132970694246023386"
+      ],
+      "fetched_at": "2026-12-26T07:21:41.543234+00:00",
+      "path": "articles/2026-12-07-author-copilot-fusion-1-among-coding-agents-at-one-third-the-cost.md"
     },
     {
       "name": "DeepSeek V4.1 Flash Coding GGUF",
@@ -114519,6 +114789,24 @@
       ],
       "fetched_at": "2026-12-25T06:19:39.601614+00:00",
       "path": "articles/2026-12-15-matsu-search-engine-bench-llm.md"
+    },
+    {
+      "name": "生成AI研究室(211) DeepSeek-V4.1-Flash-1214——Terminal-Bench 39.2→61.1、並列ツール呼び出し、本体510GB・GGUF 1bitは233GB",
+      "genre": "eval",
+      "url": "https://make-profit.net/2026/12/16/genai-lab-211-deepseek-v4-1-flash-1214-dec-14-mit-510gb-fp8-40-layers-384-experts-6-active-1m-context-terminal-bench-4-1-39-2-to-61-1-parallel-tool-calls-gguf-1-bit-233gb-unsloth-claims-64gb-ram-with/",
+      "published": "2026-12-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "64GB RAMでの実行要件とGGUFの容量はUnsloth側の配布ページに記載された内容で、記事の独立測定ではない。記事本文には後日の実行記録への追記があるが、この記事自体の記述と分けて読む必要がある。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132952730906017895"
+      ],
+      "fetched_at": "2026-12-26T07:33:52.786399+00:00",
+      "path": "articles/2026-12-18-author-ai-211-deepseek-v4.1-flash-1214-terminal-bench-39.2-61.1-510gb-gguf-1bit-233gb.md"
     },
     {
       "repo": "TauricResearch/TradingAgents",
@@ -130467,6 +130755,30 @@
       "summary": "短い文章から画像の詳細な描写と推奨アスペクト比を生成する。SGLangの例では expanded_caption と aspect_ratio をJSONで受け取る。画像編集については、参照画像の順序と比率を含めて視覚言語モデルに渡すプロンプト例がある。編集PEは開発中。"
     },
     {
+      "name": "MiniMax-H3-Image-WarpBit-T2.5",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/Jugan1996/MiniMax-H3-Image-WarpBit-T2.5",
+      "model": "Jugan1996/MiniMax-H3-Image-WarpBit-T2.5",
+      "license": "apache-2.0",
+      "downloads": 66,
+      "likes": 1,
+      "created": "2026-12-14",
+      "updated": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードのライセンス表示はApache-2.0だが、本文ではモデル重みは上流ライセンスに従うとしており、重みの適用条件をこのページだけでは特定できない。WarpBitランタイムとCUDAカーネルはAGPL-3.0または商用ライセンスと記載。RTX 3060でのVRAM・速度等は配布者の計測報告で、独立検証は未確認。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2132959547530903573"
+      ],
+      "fetched_at": "2026-12-26T07:28:48.092553+00:00",
+      "path": "models/image-gen/jugan1996-minimax-h3-image-warpbit-t2.5.md",
+      "summary": "MiniMax-H3-Imageの画像生成用DiTを量子化したモデルを配布。モデルカードは、DiffusersのDiffusionPipeline.from_pretrainedを使う生成例を掲載している。"
+    },
+    {
       "name": "MiniMax-H3-ImageをRTX 4070 12GBで解像度別に生成した時間の記録",
       "genre": "image-gen",
       "url": "https://x.com/sep_is_heim/status/2120668479351325040",
@@ -136660,6 +136972,37 @@
       "fetched_at": "2026-12-22T20:34:13.426987+00:00",
       "path": "entries/link-inspiration/bohr109-cs329z-learning-notes.md",
       "summary": "AIエージェントに関する講義ガイド17本と、構築・テスト・デバッグの実践ノート60本超を読める。初学者向けの学習経路として、講義1のエージェントループを読み、ツールが新情報を返した後に次を誰が決めるか考える手順を案内する。小型モデルが2つのツールを呼ぶ記録例や、AIアシスタントと一緒に教材を読むプロンプトも掲載。これら"
+    },
+    {
+      "name": "Awesome AI Motion",
+      "genre": "link-inspiration",
+      "url": "https://github.com/guanmo-ai/awesome-ai-motion",
+      "repo": "guanmo-ai/awesome-ai-motion",
+      "license": "unknown",
+      "stars": 778,
+      "language": "JavaScript",
+      "created": "2026-09-27",
+      "updated": "2026-11-15",
+      "forks": 76,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 68,
+      "size_kb": 98716,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "The README says third-party works, assets, and prompts remain under their original authors’ rights. The repository license is unknown; do not infer reuse rights for individual items. GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2123967133294137546"
+      ],
+      "fetched_at": "2026-12-26T07:20:28.573471+00:00",
+      "path": "entries/link-inspiration/guanmo-ai-awesome-ai-motion.md",
+      "summary": "READMEによると、2,129件の作品をオンラインギャラリーで検索・閲覧でき、作品の動画再生や作者の元投稿へのリンクを確認できます。掲載作品にはBlender、Three.js、Canvasを使ったアニメーションが含まれると元投稿は説明しています。"
     },
     {
       "name": "Awesome Fly",
@@ -196403,6 +196746,37 @@
       "summary": "READMEによると、macOSのメニューバーでGitHubリポジトリのIssue、PR、CI、リリース、API制限を確認できる。ローカルチェックアウトを設定すると、ブランチや未コミット変更も表示する。"
     },
     {
+      "name": "USD BRep",
+      "genre": "other",
+      "url": "https://github.com/NVIDIA-Omniverse/usd-brep",
+      "repo": "NVIDIA-Omniverse/usd-brep",
+      "license": "Apache-2.0",
+      "stars": 2239,
+      "language": "C++",
+      "created": "2026-10-08",
+      "updated": "2026-12-19",
+      "forks": 342,
+      "open_issues": 42,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 25891,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132969450462949799"
+      ],
+      "fetched_at": "2026-12-26T07:28:24.075667+00:00",
+      "path": "entries/other/nvidia-omniverse-usd-brep.md",
+      "summary": "OpenUSD上でBRepソリッドを作成・編集し、PrelimBrep primとして読み書きできます。READMEにはブーリアン演算、フィレット、スイープ、オフセット、形状・トポロジー欠陥の修復、三角形メッシュへのテセレーション、OpenCASCADEとの変換が挙げられています。C++とPython APIを提供し、"
+    },
+    {
       "name": "Klipper Adaptive Meshing & Purging (KAMP)",
       "genre": "other",
       "url": "https://github.com/kyleisah/Klipper-Adaptive-Meshing-Purging",
@@ -202738,6 +203112,37 @@
       "summary": "IPv4/IPv6の所在・事業者・ASN・評判スコア・地図表示、DNS/WebRTC漏洩検出、AI・動画配信サービス等への接続診断、Cloudflareエッジネットワークを使った速度測定、WHOIS、Global Ping、ブラウザー指紋・環境検出、サービス状態確認を提供する。中英語、ライト/ダークテーマ、モバイル表示"
     },
     {
+      "name": "Media Downloader",
+      "genre": "other",
+      "url": "https://github.com/pixel-point/media-downloader",
+      "repo": "pixel-point/media-downloader",
+      "license": "unknown",
+      "stars": 1228,
+      "language": "Swift",
+      "created": "2026-05-06",
+      "updated": "2026-05-07",
+      "forks": 66,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 908,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能は作者の説明であり、実機での動作は未確認。対応サイトはインストールされているyt-dlpのバージョンに依存する。リポジトリのライセンスはAPI上unknownで、READMEにも利用条件の記載を確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2132991344478191617"
+      ],
+      "fetched_at": "2026-12-26T07:30:43.370076+00:00",
+      "path": "entries/other/pixel-point-media-downloader.md",
+      "summary": "READMEによると、yt-dlpが対応するサイトから動画をダウンロードし、可能な場合はH.264/AACのMP4に変換・結合できる。完了ファイルのコピー、保存先の指定、ダウンロード履歴の参照、Finderでの表示、動画のトリミングにも対応すると説明されている。"
+    },
+    {
       "name": "pixi-viewport",
       "genre": "other",
       "url": "https://github.com/pixijs-userland/pixi-viewport",
@@ -205313,6 +205718,37 @@
       "fetched_at": "2026-12-24T05:50:25.789614+00:00",
       "path": "entries/other/sqmw-mfcmouseeffect.md",
       "summary": "READMEでは、クリック・ドラッグ・スクロール等のデスクトップ入力を視覚化するツールとして紹介されています。クリック、カーソルの粒子軌跡、スクロール、長押し、ホバーの効果、キーボード・マウス入力の表示、入力をショートカットやURL等へ割り当てる自動化機能を説明しています。WASMで独自の効果やインジケーターを作る拡張"
+    },
+    {
+      "name": "Parry",
+      "genre": "other",
+      "url": "https://github.com/dimforge/parry",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にある「deformable polylines and meshes」「compound pseudo normals」「analytic ray-capsule test」は、添付READMEでは確認できないため記載していない。",
+      "repo": "dimforge/parry",
+      "stars": 908,
+      "forks": 198,
+      "open_issues": 97,
+      "size_kb": 2474,
+      "language": "Rust",
+      "created": "2020-12-17",
+      "updated": "2026-10-06",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132950433706766796"
+      ],
+      "fetched_at": "2026-12-26T07:34:09.780817+00:00",
+      "path": "entries/other/dimforge-parry.md",
+      "summary": "2D・3Dの幾何処理と衝突検出を行うRustライブラリ群。READMEに挙げられているcrateはparry2d、parry3d、parry2d-f64、parry3d-f64。"
     },
     {
       "name": "OSM2World",
@@ -211411,6 +211847,35 @@
       "summary": "卓上RPGのプレイヤーやストーリーテラー向けに、共同で世界設定を構築し、キャンペーンを管理するWebアプリケーションです。"
     },
     {
+      "name": "Kromacut",
+      "genre": "other",
+      "url": "https://github.com/vycdev/Kromacut",
+      "repo": "vycdev/Kromacut",
+      "license": "AGPL-3.0",
+      "stars": 376,
+      "language": "TypeScript",
+      "created": "2025-09-11",
+      "updated": "2026-12-24",
+      "forks": 44,
+      "open_issues": 8,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 307290,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/menrva33/status/2133129338614616170"
+      ],
+      "fetched_at": "2026-12-26T07:20:02.580333+00:00",
+      "path": "entries/other/vycdev-kromacut.md",
+      "summary": "READMEによると、画像の編集、色数削減、ノズル幅に対する細部の確認、フィラメント層の自動計画と手動設定、3Dプレビュー、STL／3MF出力に対応する。画像から多色の積層造形モデルを準備し、フィラメント交換の指示を含む出力を作成できる。"
+    },
+    {
       "name": "Pi4J",
       "genre": "other",
       "url": "https://github.com/Pi4J/pi4j",
@@ -213169,6 +213634,37 @@
       "fetched_at": "2026-12-24T03:35:31.876205+00:00",
       "path": "entries/other/dhondtguido-calculix.md",
       "summary": "公式READMEはCalculiXを「A Free Software Three-Dimensional Structural Finite Element Program」と説明している。構造有限要素解析用のソフトウェアである。"
+    },
+    {
+      "name": "Rubber Hose UI",
+      "genre": "other",
+      "url": "https://github.com/finktheartist/rubber-hose-ui",
+      "repo": "finktheartist/rubber-hose-ui",
+      "license": "MIT",
+      "stars": 276,
+      "language": "JavaScript",
+      "created": "2026-11-16",
+      "updated": "2026-11-28",
+      "forks": 22,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 2804,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/songsong/status/2123955658555052502"
+      ],
+      "fetched_at": "2026-12-26T07:32:59.455404+00:00",
+      "path": "entries/other/finktheartist-rubber-hose-ui.md",
+      "summary": "ボタン、トグル、スライダー、チェックボックス、ラジオ、入力欄、タブ、進捗、評価、トースト通知、ツールチップの11種類を、カスタム要素として利用できます。READMEによると各コントロールの下に実際のコントロールがあり、キーボード、スクリーンリーダー、フォームに対応する設計です。値を扱う要素はフォーム内でネイティブ要素と"
     },
     {
       "name": "Signls",
@@ -219902,6 +220398,37 @@
       "fetched_at": "2026-12-22T03:42:33.353610+00:00",
       "path": "entries/other/sujalx77-rustyrelay.md",
       "summary": "公式READMEによると、Windows PCの音声をAndroidアプリまたはブラウザーへ配信できます。ブラウザー接続はアプリのインストール不要で、PC側に表示されるQRコードを読み取る方式です。READMEはWi-FiとUSBでの利用、Android端末のマイク音声をPCへ送る機能も説明しています。"
+    },
+    {
+      "name": "OpenComplex2",
+      "genre": "other",
+      "url": "https://github.com/ocx-lab/OpenComplex2",
+      "repo": "ocx-lab/OpenComplex2",
+      "license": "Apache-2.0",
+      "stars": 45,
+      "language": "Python",
+      "created": "2024-11-28",
+      "updated": "2026-12-17",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 8,
+      "size_kb": 1864,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "推論にはHugging Face上のv2.5チェックポイントが必要で、READMEでは利用条件への同意が案内されています。承認は自動と記載されていますが、利用条件の内容はここでは確認していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/wquguru/status/2133002733066326390"
+      ],
+      "fetched_at": "2026-12-26T07:27:38.404410+00:00",
+      "path": "entries/other/ocx-lab-opencomplex2.md",
+      "summary": "READMEの説明では、OpenComplex2 v2.5はポリマー配列とリガンドSMILESを入力として、生体分子の全原子3D構造と構造アンサンブルをmmCIF形式で生成するモデルです。対象としてタンパク質、RNA、DNA、小分子リガンドおよびそれらの複合体を挙げています。"
     },
     {
       "name": "agent-caption",
@@ -245953,6 +246480,24 @@
       ],
       "fetched_at": "2026-12-19T10:05:46.848719+00:00",
       "path": "articles/2026-11-11-author-tts.md"
+    },
+    {
+      "name": "Tencent LIVoice-Simul-4B：日英中韓のストリーミング音声同時通訳を整理",
+      "genre": "tts-audio",
+      "url": "https://make-profit.net/2026/12/16/genai-lab-213-tencent-livoice-simul-4b-dec-15-streaming-speech-to-speech-simultaneous-translation-ja-en-zh-ko-10-directions-source-voice-24khz-qwen3-5-4b-thinker-0-6b-talker-voxtral-cosyvoice3-one-14g/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事ページは公開日を2026-12-16、更新日を2026-12-17と表示。公式モデルカードでは10方向、24kHz出力、約14GBの重み、アクセス承認が必要なgated配布、Apache-2.0およびEU内利用対象外の条件を確認。比較性能は公式評価の特定条件に基づき、比較系との遅延計測条件は同一ではない。記事のローカル実行・性能は筆者未実測。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132956007513063868"
+      ],
+      "fetched_at": "2026-12-26T07:29:50.106325+00:00",
+      "path": "articles/2026-12-16-author-tencent-livoice-simul-4b.md"
     },
     {
       "name": "The music industry’s new virtual reality: Behind the making of K-pop's chart-topping AI ballad",
