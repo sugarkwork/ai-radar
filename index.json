@@ -1,5 +1,5 @@
 {
-  "count": 9602,
+  "count": 9625,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12888,6 +12888,37 @@
       "fetched_at": "2026-12-20T07:27:39.811068+00:00",
       "path": "entries/3d-motion/tum-pbs-mantaflow.md",
       "summary": "流体シミュレーション研究向けのフレームワーク。並列化されたC++ソルバーコア、Pythonのシーン定義インターフェース、プラグインシステムを備える。流体を使った深層学習実験用のサンプルも含む。煙生成への具体的な手順はREADMEに記載されていない。"
+    },
+    {
+      "name": "Room Canvas · 空间画布",
+      "genre": "3d-motion",
+      "url": "https://github.com/wutiangangwtg-art/room-canvas-starter",
+      "repo": "wutiangangwtg-art/room-canvas-starter",
+      "license": "unknown",
+      "stars": 152,
+      "language": "JavaScript",
+      "created": "2026-12-14",
+      "updated": "2026-12-25",
+      "forks": 26,
+      "open_issues": 0,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 16,
+      "size_kb": 12944,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行条件はNode.js 22以上、WebGL 2対応ブラウザー。精緻化にはBlender 4.5が必要。ライセンスはREADMEに記載がなく、APIの計測値もunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2133019289737138273"
+      ],
+      "fetched_at": "2026-12-26T05:56:22.166026+00:00",
+      "path": "entries/3d-motion/wutiangangwtg-art-room-canvas-starter.md",
+      "summary": "自分の間取りを使って、壁塗装・床材・収納扉の仕上げや家具配置を試し、同じ視点から比較できる。昼光と照明の違いも確認できるとREADMEは説明している。材質をブランド、色番号、名前で探す機能も記載されている。"
     },
     {
       "name": "Eteru ThreeJS VFX",
@@ -41559,6 +41590,37 @@
       "summary": "Hermes Agentのグループチャット（ルーム）の作成、メンバー変更、名称・設定の管理、退出・解散、およびエージェントの作成、改名、画像・表示設定、削除をCLIで行う。チャット内でメインエージェントに依頼して操作するスキルも含む。READMEでは、変更前のバックアップ、変更ログ、削除時の確認動作を説明している。"
     },
     {
+      "name": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "genre": "agent-framework",
+      "url": "https://github.com/AIGeeksGroup/JevBot",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはRLBench-18で成功率59.1%と述べていますが、添付READMEの論文リンクは arXiv の `xxx` で、結果を独立確認できていません。実用性・再現性は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "repo": "AIGeeksGroup/JevBot",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 340795,
+      "language": "Python",
+      "created": "2026-10-05",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 6,
+      "commits_90d": 39,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2136558769954005227"
+      ],
+      "fetched_at": "2026-12-26T06:03:33.226230+00:00",
+      "path": "entries/agent-framework/aigeeksgroup-jevbot.md",
+      "summary": "READMEによると、次のロボットアームのキーフレームについて8つの選択式質問に1回の推論で回答し、モーションプランナーがアームを動かすロボット操作エージェントです。READMEはRLBench-18で成功率59.1%と報告していますが、この数値は作者側の記述です。"
+    },
+    {
       "name": "LinkedIn skill for Muse",
       "genre": "agent-framework",
       "url": "https://github.com/GMAn0n/muse-linkedin-skill",
@@ -43264,6 +43326,37 @@
       "fetched_at": "2026-12-23T16:41:46.621844+00:00",
       "path": "entries/article/ai-deal-radar-daily-manuals.md",
       "summary": "READMEは、AIサービスの特典情報と実用手順をまとめ、公式サイトや個別手順書へ案内する。投稿に挙げられたWorkBuddy混元Hy4 flash、阿里百炼、蚂蚁数科MaaS、秒悟Meooの各項目が掲載されている。"
+    },
+    {
+      "name": "Apollo 8 CHIC-8 photo timing reconstruction",
+      "genre": "article",
+      "url": "https://github.com/ankitpanda/Apollo8CHIC8",
+      "repo": "ankitpanda/Apollo8CHIC8",
+      "license": "unknown",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 12987,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README内の独立再構成では撮影時刻を07:30:24 UTCと報告し、著者の記事値07:30:17 UTCとの違いも示している。時刻推定はモデル設定に敏感で、識別自体は未確定。記載された解析結果はリポジトリ作者の報告であり、こちらで独立実行・検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2136645190689644850"
+      ],
+      "fetched_at": "2026-12-26T05:55:17.919887+00:00",
+      "path": "entries/article/ankitpanda-apollo8chic8.md",
+      "summary": "Apollo 8の写真AS08-16-2650に見える光点について、湖の位置と地球の明暗境界を照合して撮影時刻を推定し、複数のモデル設定で推定のばらつきを調べる。3枚のスキャンの位置合わせと局所コントラストの比較も扱う。READMEは、光点を位置合わせや時刻推定の制約に使っていないと説明している。"
     },
     {
       "name": "$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）",
@@ -56259,6 +56352,22 @@
       "path": "articles/2026-12-22-author-hitachi-replication-manager.md"
     },
     {
+      "name": "Houdiniで3Dマンデルブロ-マンデルバルブ",
+      "genre": "article",
+      "url": "https://qiita.com/jyouryuusui/items/94272d7b6e204a9e98c5",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/jyouryuusui/status/2136467916329762955"
+      ],
+      "fetched_at": "2026-12-26T05:51:10.604995+00:00",
+      "path": "articles/2026-12-25-author-houdini-3d.md"
+    },
+    {
       "name": "How AGI became the most consequential conspiracy theory of our time",
       "genre": "article",
       "url": "https://www.technologyreview.com/2025/10/30/1127057/agi-conspiracy-theory-artifcial-general-intelligence/",
@@ -57578,6 +57687,24 @@
       "path": "articles/2026-11-17-author-initial-pre-training-checkpoints-for-marin-mochi-535b-a23b.md"
     },
     {
+      "name": "Inkling 2 MiniをUnsloth・llama.cppでローカル実行するガイド",
+      "genre": "article",
+      "url": "https://unsloth.ai/docs/models/inkling-2-mini",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "冒頭では16GB RAMで実行可能としていますが、同ページの要件表は4-bitを17～18GB、推奨UD-Q4_K_XLを17.6GBと記載しています。長いコンテキスト、画像入力、他アプリの使用でさらにメモリが必要とも記載されているため、16GBでの実行条件はページ内で整合していません。性能・速度の数値はUnslothの記載であり、独立検証は確認していません。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/UnslothAI/status/2123873656069877899"
+      ],
+      "fetched_at": "2026-12-26T05:58:54.460913+00:00",
+      "path": "articles/2026-11-20-author-inkling-2-mini-unsloth-llama.cpp.md"
+    },
+    {
       "name": "Inside India’s scramble for AI independence",
       "genre": "article",
       "url": "https://www.technologyreview.com/2025/07/04/1119705/inside-indias-scramble-for-ai-independence/",
@@ -58612,6 +58739,42 @@
       ],
       "fetched_at": "2026-11-11T22:16:31Z",
       "path": "articles/2026-10-21-author-jetpack-compose-for-xr-1.0.0-beta02-d5c3bbee7c.md"
+    },
+    {
+      "name": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "genre": "article",
+      "url": "https://aigeeksgroup.github.io/JevBot/",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "成功率・処理時間などの数値は著者らの報告。ページの実験設定に基づく結果であり、独立した再現確認はしていない。実ロボット試行の動画は選択された例で、成功率を示すものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2136558769954005227"
+      ],
+      "fetched_at": "2026-12-26T06:03:05.542745+00:00",
+      "path": "articles/2026-12-23-author-jevbot-embodied-decision-models-as-efficient-robot-use-agents-cfec5358aed09efb.md"
+    },
+    {
+      "name": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38446",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値と実機試行結果は論文著者の報告。独立した再現・実用性の確認は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2136558769954005227"
+      ],
+      "fetched_at": "2026-12-26T06:02:49.504897+00:00",
+      "path": "articles/2026-12-23-author-jevbot-embodied-decision-models-as-efficient-robot-use-agents.md"
     },
     {
       "name": "Joshin「不正アクセスによるシステム障害に関する最終調査結果のご報告とお詫び（確報）」",
@@ -61498,6 +61661,24 @@
       ],
       "fetched_at": "2026-12-26T05:42:12.887764+00:00",
       "path": "articles/2026-11-20-author-minimax-h3.md"
+    },
+    {
+      "name": "MiniMax H3のネイティブ編集とTurbo LoRAを使った動画編集例",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1y1c950/no_ripple_or_viggle_needed_minimax_h3_native_edit/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は「簡単に何でも編集できる」と主張していますが、その効果や再現性は独立確認されていません。投稿は現在モデレーターにより削除されており、元ページでは詳細を確認できません。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123940987248820426"
+      ],
+      "fetched_at": "2026-12-26T06:02:51.902526+00:00",
+      "path": "articles/2026-11-20-author-minimax-h3-turbo-lora.md"
     },
     {
       "name": "MiniMax H3の脹脛表現を調整する中間調プロンプトと見下ろしカメラの検証",
@@ -67638,6 +67819,24 @@
       "path": "articles/2026-10-31-author-skill-towards-lifelong-agents-via-routing-aware-skill-refinement.md"
     },
     {
+      "name": "Skin Deepの制作事例：Houdiniの髪束IDをAlembic経由でBlenderのシェーディングに利用",
+      "genre": "article",
+      "url": "https://80.lv/articles/this-blender-animated-smoking-girl-looks-like-real-life-bratz-doll",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順とlookdev上の用途は記事中の作者説明に基づく。異なる環境での再現性や実用上の効果は独立に検証されていない（unverified）。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/DimmensCK/status/2136688457850532053"
+      ],
+      "fetched_at": "2026-12-26T06:01:49.783339+00:00",
+      "path": "articles/2026-12-23-author-skin-deep-houdini-id-alembic-blender.md"
+    },
+    {
       "name": "Softimageを中心に振り返る3DCGソフトの歴史と変遷",
       "genre": "article",
       "url": "https://3dnchu.com/archives/3dcg-software-history_h-subculture/",
@@ -70862,6 +71061,24 @@
       ],
       "fetched_at": "2026-12-26T05:37:32.408542+00:00",
       "path": "articles/2026-12-16-author-verification-of-the-alp-ge-anonymous-claude-lean-proofs.md"
+    },
+    {
+      "name": "Verifying If Apollo 8’s Crew Saw China’s 8th Nuclear Test From Space",
+      "genre": "article",
+      "url": "https://panda.substack.com/p/verifying-if-apollo-8s-crew-saw-chinas",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "露光時刻や核実験の閃光という解釈は記事著者の分析・結論であり、この記事だけでは独立に確認できない。著者はNASAのシャッター時刻データがないと記している。再現性と推定の安定性も未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2136645190689644850"
+      ],
+      "fetched_at": "2026-12-26T05:55:00.172484+00:00",
+      "path": "articles/2026-12-23-author-verifying-if-apollo-8-s-crew-saw-china-s-8th-nuclear-test-from-space.md"
     },
     {
       "name": "Veritas: A Verifier Generation Harness for Agent Tasks",
@@ -82337,6 +82554,37 @@
       "fetched_at": "2026-12-02T05:56:50.186088+00:00",
       "path": "entries/coding-agent/openai-codex-security.md",
       "summary": "READMEによると、リポジトリ、指定パス、Git変更をスキャンし、候補の検証、パッチ生成、修正確認を行える。スキャン結果の保存・閲覧、重大度評価、担当者候補の提案、SARIF・JSON・CSVへの出力や外部サービス連携にも対応する。"
+    },
+    {
+      "name": "Cangjie Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/kangarooking/cangjie-skill",
+      "repo": "kangarooking/cangjie-skill",
+      "license": "MIT",
+      "stars": 13958,
+      "language": "Python",
+      "created": "2026-04-16",
+      "updated": "2026-12-20",
+      "forks": 1637,
+      "open_issues": 22,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 75034,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・手順の独立した実用検証は確認していない。README上の説明として掲載する。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123938694327398909"
+      ],
+      "fetched_at": "2026-12-26T05:50:13.991998+00:00",
+      "path": "entries/coding-agent/kangarooking-cangjie-skill.md",
+      "summary": "公式READMEは、書籍、動画の字幕・文字起こし、ポッドキャスト、インタビュー、講演、コース、長文記事、文書集などから方法論を抽出し、再利用可能なCapability Bundleを経て、インストール可能なSkillへコンパイルする構成を説明している。READMEには単一のルーター型Skillまたはルーターと個別Ski"
     },
     {
       "name": "ccstatusline",
@@ -105734,6 +105982,37 @@
       "summary": "READMEによると、macOS・Linux・Android端末をmDNSまたは手動IP等で検出・ペアリングし、mTLSで接続する。Conductorがエージェントのツール呼び出し、サブエージェントへの委任、タスクDAG計画を管理する。SKILL.mdとローカルMCPサーバーを利用できる。定期実行、Git worktr"
     },
     {
+      "name": "create-logo-motion",
+      "genre": "coding-agent",
+      "url": "https://github.com/W-Boat/create-logo-motion",
+      "repo": "W-Boat/create-logo-motion",
+      "license": "MIT",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1346,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "4K・120fpsなどの出力仕様はREADMEの記載。実用性と再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/CY160909/status/2133021795217465502"
+      ],
+      "fetched_at": "2026-12-26T05:55:08.706593+00:00",
+      "path": "entries/coding-agent/w-boat-create-logo-motion.md",
+      "summary": "Codex向けSkillとして、ImageGenによるロゴ案の探索、編集可能なSVGの再構築、逐フレームレンダリング、ソース一式の納品をつなぐ制作手順を提供する。READMEでは、プレビューを1920×1080・60fps、高品質マスターを3840×2160・120fpsのMP4として記載。SVGと透明PNGの出力も説"
+    },
+    {
       "name": "pi-a2ui",
       "genre": "coding-agent",
       "url": "https://github.com/Pratnomenis/pi-a2ui",
@@ -107844,6 +108123,30 @@
       "fetched_at": "2026-12-23T06:24:15.503683+00:00",
       "path": "models/coding-agent/harness-hub-qwen3.8-27b-pi-adapted.md",
       "summary": "配布元は、このQwen/Qwen3.8-27B向けLoRAをpiコーディングエージェントのソフトウェア開発・ターミナル作業用に強化したものと説明している。公式モデルカード掲載のpi評価では、thinking off・同一条件で、SWE-bench Pro（Hard 51）が39.2%から64.7%、Terminal-B"
+    },
+    {
+      "name": "Qwen3.8-27B-super-adapter",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-super-adapter",
+      "model": "harness-hub/Qwen3.8-27B-super-adapter",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価値は配布者による記載で、独立実測ではない。SWE-bench Proはhard 51タスクを用い、1試行・100ステップ・131,072トークンの条件。単一エージェントでthinkingを無効にする場合は専用アダプターが有利との記載がある。GGUF版は再評価されていない。",
+      "downloads": 1232,
+      "likes": 79,
+      "created": "2026-11-16",
+      "updated": "2026-11-27",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123915800386167113"
+      ],
+      "fetched_at": "2026-12-26T05:58:31Z",
+      "path": "models/coding-agent/harness-hub-qwen3.8-27b-super-adapter.md",
+      "summary": "Qwen/Qwen3.8-27Bを基盤に、pi、Hermes Agent、OpenCodeの3環境向けに学習されたLoRAを結合したアダプター。モデルカードにはvLLMでの配信と各エージェントからの利用、llama.cpp向けGGUF版、PEFTで基盤モデルへマージする手順がある。"
     },
     {
       "name": "Qwen4-35B-A3B Fable-5 Coding Distill (GGUF)",
@@ -125421,6 +125724,37 @@
       "summary": "READMEによると、BlenderのレンダーエンジンやエディターパネルからAI画像・動画生成、アップスケール、背景除去、テクスチャ生成、スタイル変換などを利用できる。Mist深度マップ、Eeveeレンダー、手描きの照明マスク、アニメーションガイドを入力として扱う機能も記載されている。Nano Banana 3による最"
     },
     {
+      "name": "Mirra",
+      "genre": "image-gen",
+      "url": "https://github.com/yldm-ai/mirra",
+      "repo": "yldm-ai/mirra",
+      "license": "MIT",
+      "stars": 110,
+      "language": "Go",
+      "created": "2026-11-19",
+      "updated": "2026-12-25",
+      "forks": 21,
+      "open_issues": 26,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 80466,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、各プロバイダーAPIへのリクエストはフェイクを使ってテストされていますが、実サービスでの動作確認は全プロバイダーでは完了していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123940632549011879"
+      ],
+      "fetched_at": "2026-12-26T06:02:36.385807+00:00",
+      "path": "entries/image-gen/yldm-ai-mirra.md",
+      "summary": "顔、服、ポーズの参照画像を選び、画像モデルに人物画像を生成させるアプリです。任意で背景を選び、追加指示も指定できます。OpenAI、Google Gemini、Volcengine Ark、xAI、OpenRouter、EveryAPI、Alibaba Cloud Model Studio、Azure OpenAIのほ"
+    },
+    {
       "name": "SpriteBrew",
       "genre": "image-gen",
       "url": "https://github.com/GAlbanese09/spritebrew",
@@ -129554,6 +129888,30 @@
       "fetched_at": "2026-12-21T23:49:43+00:00",
       "path": "models/image-gen/ostris-ostris_mgit_preview.md",
       "summary": "テキストから画像を生成する、拡散モデルではない masked generative image transformer（MGIT）のプレビュー版です。モデルカードでは1024×1024画像を既定30ステップで生成すると説明しています。"
+    },
+    {
+      "name": "Ostris Tokenizer DI16 v1",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/ostris/ostris_tokenizer_di16_v1",
+      "model": "ostris/ostris_tokenizer_di16_v1",
+      "license": "apache-2.0",
+      "downloads": 253,
+      "likes": 4,
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "品質比較と速度・メモリに関する数値は配布者による記載で、独立検証は確認できていません。比較は単一画像であり、作者自身もベンチマークとして一般化できない旨を記載しています。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133020543292981481"
+      ],
+      "fetched_at": "2026-12-26T05:56:49.948892+00:00",
+      "path": "models/image-gen/ostris-ostris_tokenizer_di16_v1.md",
+      "summary": "画像を16×16ピクセル単位のトークン格子に符号化し、整数コード列から画像へ復元する離散画像トークナイザー。配布者の説明では1トークンあたり8個のコードを使い、各コードの語彙数は64,000。画像の縦横は16の倍数が必要。"
     },
     {
       "name": "P-H3の成人向け利用レポート（18+）",
@@ -145718,6 +146076,37 @@
       "fetched_at": "2026-12-21T11:41:06.728001+00:00",
       "path": "entries/mcp-server/onlyterp-turnpack.md",
       "summary": "ローカルMCPサーバー。packは検索結果の周辺コード、複数ファイル、git statusをまとめて返し、秘密ファイルをマスクする。shipは複数ファイルの編集後に指定テストを実行し、失敗時に編集を復元して出力を返す。batchはリポジトリ上で短い読み取り専用スクリプトを実行する。"
+    },
+    {
+      "name": "Vibe3D",
+      "genre": "mcp-server",
+      "url": "https://github.com/kevinpbuckley/Vibe3D",
+      "repo": "kevinpbuckley/Vibe3D",
+      "license": "MIT",
+      "stars": 70,
+      "language": "C++",
+      "created": "2026-08-29",
+      "updated": "2026-12-14",
+      "forks": 11,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 290,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・手順・テスト方法は独立に実行確認していない。実用性と再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/CY160909/status/2123938946044588208"
+      ],
+      "fetched_at": "2026-12-26T05:51:01.642570+00:00",
+      "path": "entries/mcp-server/kevinpbuckley-vibe3d.md",
+      "summary": "READMEでは、Unreal EngineのMCP endpointにModelingServiceを登録し、約120個のツールからプリミティブ作成、ポリゴン編集、UV、ベイク、リギング、コリジョン、LODなどを扱えると説明している。エディター内のメッシュを整数ハンドルで参照し、Pythonからも同じ関数を呼べる。"
     },
     {
       "name": "Aseprite MCP",
@@ -182072,6 +182461,37 @@
       "summary": "公式READMEは、近隣WiFi通信のキャプチャ、アクセスポイントに接続中のクライアントの検出、deauthentication攻撃、ハンドシェイクとPMKIDの取得、アクセスポイントのパスワード解析を機能として挙げています。READMEの記述であり、独立した実測結果ではありません。"
     },
     {
+      "name": "Go Music DL",
+      "genre": "other",
+      "url": "https://github.com/guohuiyuan/go-music-dl",
+      "repo": "guohuiyuan/go-music-dl",
+      "license": "AGPL-3.0",
+      "stars": 7797,
+      "language": "Go",
+      "created": "2026-01-18",
+      "updated": "2026-12-26",
+      "forks": 738,
+      "open_issues": 38,
+      "commits_30d": 71,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17026,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README describes access to music from multiple services, but the supplied materials do not establish the rights or availability conditions for each source or item. Treat download availability and audio quality as unverified; follow applicable service terms and rights. The README warns that the AI/player interface has no authentication by default and says not to expose the service directly to the public internet.",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2133025570036609323"
+      ],
+      "fetched_at": "2026-12-26T05:50:56.729391+00:00",
+      "path": "entries/other/guohuiyuan-go-music-dl.md",
+      "summary": "Web、TUI、デスクトップで音楽の検索・再生・ダウンロードを扱い、単曲、プレイリスト、アルバム、ランキング、本地音楽に対応するとREADMEに記載されています。READMEは複数サービスの検索、歌詞・カバー画像の取得、対応サービスでの高音質音源取得も説明していますが、各サービス・楽曲での利用可否や音質は独立確認してい"
+    },
+    {
       "name": "Kaggle CLI",
       "genre": "other",
       "url": "https://github.com/Kaggle/kaggle-cli",
@@ -214502,6 +214922,37 @@
       "summary": "予算制約付きの離散割当を、Riemannian Constrained Optimization（RCO）で探索するリファレンス実装です。READMEは、混合精度量子化（線形層に2〜8 bitを割り当て）とMoE専門家の枝刈りに適用するパイプラインを説明しています。処理段階は、GPTQデータベース作成、RCO探索、Hu"
     },
     {
+      "name": "YHMX · 个人终端",
+      "genre": "other",
+      "url": "https://github.com/Yhmx6/YHMX",
+      "repo": "Yhmx6/YHMX",
+      "license": "MIT",
+      "stars": 115,
+      "language": "JavaScript",
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "forks": 14,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 24411,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コードはMITライセンスですが、作者が権利を持つ視覚素材と文書本文はCC BY-NC 4.0で、非商用利用に限られます。素材パック内の個別素材については、添付READMEだけでは個別の利用条件を確認できません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2133026830101717083"
+      ],
+      "fetched_at": "2026-12-26T05:50:33.203778+00:00",
+      "path": "entries/other/yhmx6-yhmx.md",
+      "summary": "Three.jsとCanvasを使った、地形・列車・機械構造をブラウザーで表示する個人サイトです。駅ごとの白モデル表示、地層の展開、車両の部品分解、地形断面の確認、印刷用レイヤーの表示などをREADMEで紹介しています。オンライン美術資源庫には335件の資源と447件の設計記録があり、素材パックも配布されています。"
+    },
+    {
       "name": "2d-shadows-demo-godot",
       "genre": "other",
       "url": "https://github.com/jess-hammer/2d-shadows-demo-godot",
@@ -216873,6 +217324,37 @@
       "fetched_at": "2026-12-24T09:05:57.963630+00:00",
       "path": "entries/other/yinkaiyu-chat-in-dsh.md",
       "summary": "DeepSeek Harness（DSH）に独立したチャットパネルを追加し、DeepSeekのWeb版に似た画面・操作でチャットできます。READMEによると、DSHでログイン済みのDeepSeekアカウントを利用し、API経由でリクエストします。DeepSeek公式のchat-demoを基にし、会話検索、会話管理、長"
+    },
+    {
+      "name": "SoccerMap",
+      "genre": "other",
+      "url": "https://github.com/ivan-chongmx/SoccerMap",
+      "repo": "ivan-chongmx/SoccerMap",
+      "license": "unknown",
+      "stars": 55,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-15",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 33,
+      "commit_cadence": "daily",
+      "commits_90d": 33,
+      "size_kb": 49190,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のAUC 0.885などは作者による報告で、独立した再測定ではありません。データセットはHugging Face上で利用規約への同意とログインが必要です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tokufxug/status/2133021716561772903"
+      ],
+      "fetched_at": "2026-12-26T05:56:56.663280+00:00",
+      "path": "entries/other/ivan-chongmx-soccermap.md",
+      "summary": "実際のサッカー映像に、ボール保持、ピッチコントロール、チーム形状、モメンタムを同期表示します。選手をクリックすると、距離・パス・プレス等の累計、ヒートマップ、パスマップを表示します。ボールアクション後10秒以内にシュートが起きる確率を推定し、その確率の変化をxTとして算出します。READMEによると画面表示に試合の未来"
     },
     {
       "name": "OpenFX",
@@ -240642,6 +241124,37 @@
       "summary": "READMEによると、Apple Silicon Mac 上で、回答を再生しながら音声を聞く中国語音声アシスタントの試作。再生中に「嗯嗯」と話すと続行し、「停一下」または別の質問で中断できると説明されている。SwiftUIとAVAudioEngineが音声の収録、システム音声処理（エコーキャンセルを含む）、中断可能な再"
     },
     {
+      "name": "masis-dub",
+      "genre": "tts-audio",
+      "url": "https://github.com/masis-ai/masis-dub",
+      "repo": "masis-ai/masis-dub",
+      "license": "Apache-2.0",
+      "stars": 46,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-15",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 36,
+      "size_kb": 17174,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの添付本文が「Models and licences」節の途中で切れているため、後続のモデル条件は未確認。README記載の処理速度や対応機能は作者の説明で、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2133043689429897412"
+      ],
+      "fetched_at": "2026-12-26T05:53:19.845827+00:00",
+      "path": "entries/tts-audio/masis-ai-masis-dub.md",
+      "summary": "動画から台詞と背景音を分離し、単語ごとの時刻を含めて文字起こしする。台詞を翻訳し、元の話者の音声を参照して各行を音声合成し、元の長さに合わせて映像へミックスする。翻訳はClaude、OpenAI、Claude Code CLI、またはOpenAI互換のローカルモデルを選べる。音声モデルはOmniVoiceまたはQwen"
+    },
+    {
       "name": "FluentVoice Pro",
       "genre": "tts-audio",
       "url": "https://github.com/nickotmazgin/fluentvoice-pro",
@@ -241885,6 +242398,37 @@
       "fetched_at": "2026-12-24T14:49:50.343755+00:00",
       "path": "entries/tts-audio/javawock7618-comfyui-h3-tts.md",
       "summary": "ComfyUIでMiniMax-H3を使い、音声のみのTTS生成、または入力動画をガイドにしたV2A音声生成を行うカスタムノード。READMEによると、V2Aでは動画フレームを出力画像として渡し、生成音声とともに動画保存ノードへ接続できる。長文向けの連鎖コンテキスト窓や参照画像スロットも備えると説明されている。これらの"
+    },
+    {
+      "name": "ComfyUI-Reverb-TTS",
+      "genre": "tts-audio",
+      "url": "https://github.com/Wolfricbr/ComfyUI-Reverb-TTS",
+      "repo": "Wolfricbr/ComfyUI-Reverb-TTS",
+      "license": "Apache-2.0",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-20",
+      "updated": "2026-12-09",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 43,
+      "size_kb": 129,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・手順は作者による説明で、独立した動作確認や再現性は未確認です。モデル重みとHiggs Audio V2 tokenizer/codecは別途手動で用意する必要があります。Python依存関係が他のComfyUIカスタムノードと競合する可能性がREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123939059861184547"
+      ],
+      "fetched_at": "2026-12-26T05:57:24.331258+00:00",
+      "path": "entries/tts-audio/wolfricbr-comfyui-reverb-tts.md",
+      "summary": "READMEは、ComfyUI上でReverb-TTSのFP32/FP16/INT8/INT4重みをローカル読み込みし、テキストから音声を生成してPCM 24-bit、PCM 16-bitまたはfloatのWAVへ保存できると説明しています。参照音声とその正確な書き起こしを使った音声複製、ローカルのプリセット音声、.n"
     },
     {
       "name": "Confucius4-R2T2",
@@ -251515,6 +252059,37 @@
       "summary": "READMEによると、AIエージェント向けのスキルとCLI（tsrct）で、動画編集、モーショングラフィックス、3Dシーン、デザインを扱い、編集可能な.tsrctプロジェクトを作成・編集・レンダリングできる。"
     },
     {
+      "name": "VideoTurko",
+      "genre": "video-gen",
+      "url": "https://github.com/alexturkey/VideoTurko",
+      "repo": "alexturkey/VideoTurko",
+      "license": "MIT",
+      "stars": 363,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-12-21",
+      "forks": 67,
+      "open_issues": 0,
+      "commits_30d": 92,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2198,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明では、生成動画を含むモデルの利用・配布・表示に地域制限があり、商用利用にもライセンス条件があります。規約本文はこの確認で取得した資料に含まれないため、利用前にリポジトリ内の docs/LISANS_UYARISI.md を確認してください。クリーンなフォルダでのインストール一連の動作はREADME上で未検証です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aiaicreate/status/2123939945958289503"
+      ],
+      "fetched_at": "2026-12-26T05:58:11.996271+00:00",
+      "path": "entries/video-gen/alexturkey-videoturko.md",
+      "summary": "READMEによると、Windows 10/11でMiniMax H3を使ったテキストからの動画生成に対応し、画像を初期画像にする生成も案内されています。README記載の対象長は通常最大209フレーム（約8.7秒）、初期画像ありでは最大192フレーム（8秒）です。209フレームの生成時間約57分などは作者側の測定とし"
+    },
+    {
       "name": "showtime",
       "genre": "video-gen",
       "url": "https://github.com/FavioVazquez/showtime",
@@ -259809,6 +260384,37 @@
       "fetched_at": "2026-12-25T05:40:00Z",
       "path": "models/video-gen/solricks-silent-acting-minimax-h3.md",
       "summary": "MiniMax H3向けのモーションLoRA。作者は、自然な視線、まばたき、微細な表情を保ちながら、発話に似た唇・顎の動きを抑える用途を説明している。聞き手のアップ、静かなリアクション、表情を見せる接写が想定用途。効果はプロンプト、参照画像、シード、生成設定によって変わり、唇の動きや発話が残る場合がある。[モデルカード"
+    },
+    {
+      "name": "Spritix Showcase",
+      "genre": "video-gen",
+      "url": "https://github.com/Xer97/spritix-showcase",
+      "repo": "Xer97/spritix-showcase",
+      "license": "unknown",
+      "stars": 0,
+      "language": "unknown",
+      "created": "2026-11-06",
+      "updated": "2026-11-06",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 77,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "このリポジトリはデモ、事例、多言語紹介を集めたショーケースで、生成ツール本体の配布ではありません。掲載作品・動画・音楽・ブランド素材の包括的な再利用・再配布許諾はありません。READMEはショーケース動画をリアルタイム生成ベンチマークではないと説明しています。投稿本文の詳細機能（8方向、カスタムアクション、開始・終了ポーズ指定、Perfect Loop、2D sandbox）は添付READMEでは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133019282804261219"
+      ],
+      "fetched_at": "2026-12-26T05:58:09.350702+00:00",
+      "path": "entries/video-gen/xer97-spritix-showcase.md",
+      "summary": "全身のキャラクター参照画像、または新しいキャラクターの説明から、Idle、Walk、Run、Jump、Attackのアニメーションを生成できるとREADMEが紹介しています。タイミングやループを調整し、スプライトシート、GIF、Atlas JSON、個別PNGフレームとして書き出せると記載されています。"
     },
     {
       "name": "Stop Using Image Models To Make Images",
