@@ -1,5 +1,5 @@
 {
-  "count": 11045,
+  "count": 11057,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17382,6 +17382,37 @@
       "fetched_at": "2026-12-05T08:33:18.272012+00:00",
       "path": "entries/3d-motion/tianhang-cheng-anchor4d.md",
       "summary": "静的な三角形メッシュと動画フレーム列から、入力メッシュのトポロジーを保ったまま各フレームの頂点位置を生成する。出力は頂点位置の時系列で、制御可能な骨格ではない。"
+    },
+    {
+      "name": "Mixel Toolbox",
+      "genre": "3d-motion",
+      "url": "https://github.com/mixel-games/mixel-toolbox",
+      "repo": "mixel-games/mixel-toolbox",
+      "stars": 33,
+      "forks": 8,
+      "open_issues": 0,
+      "size_kb": 42599,
+      "language": "TypeScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 7,
+      "commits_90d": 7,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132128156756955521"
+      ],
+      "fetched_at": "2026-12-26T23:31:18.855337+00:00",
+      "path": "entries/3d-motion/mixel-games-mixel-toolbox.md",
+      "summary": "READMEによると、WebGL2ベースの2.5D VTuberスタジオで、イラストからのアバター制作、顔トラッキング、リップシンク、レイヤー付きPSDや動画の書き出し、OBS向けブラウザーソースに対応。スタンドアロンの再生SDKも含むとしています。機能・性能の記述はREADMEの説明です。"
     },
     {
       "name": "NanoRelive",
@@ -44527,6 +44558,37 @@
       "summary": "ブランド情報と文体ガイドを基に、SNSの企画、投稿文、動画台本、画像制作指示、投稿予約、分析を支援するとREADMEは説明している。投稿には利用者の明示的な承認が必要とされる。"
     },
     {
+      "name": "AgentSCAD",
+      "genre": "agent-framework",
+      "url": "https://github.com/Kevoyuan/AgentSCAD",
+      "repo": "Kevoyuan/AgentSCAD",
+      "license": "MIT",
+      "stars": 50,
+      "language": "TypeScript",
+      "created": "2026-04-25",
+      "updated": "2026-12-26",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 45423,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CADGenBenchのスコアはREADME記載の作者側報告で、手動検証は未完了とされている。構造的に有効なSTEPであることは、寸法精度や製造可能性を保証しない。READMEの提示範囲では自動修復の具体的な手順は確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132152175891742787"
+      ],
+      "fetched_at": "2026-12-26T23:23:45.882759+00:00",
+      "path": "entries/agent-framework/kevoyuan-agentscad.md",
+      "summary": "自然言語または寸法入りPNG/JPEG/WebP図面から、編集可能なOpenSCAD、STLメッシュ、STEPソリッド、PNGプレビューを生成する。既存STEPの一部編集、形状検証、アセンブリ検証にも対応するとREADMEに記載。ブラウザーのワークスペース、CLI、MCPサーバー、TypeScript SDKを提供する"
+    },
+    {
       "name": "CS329Z Lecture 5: Frameworks",
       "genre": "agent-framework",
       "url": "https://github.com/cs329z/lecture5-frameworks",
@@ -50037,6 +50099,24 @@
       ],
       "fetched_at": "2026-12-24T20:10:29.208324+00:00",
       "path": "articles/2026-12-17-author-ace-music-v1-flash-yue2.md"
+    },
+    {
+      "name": "ACE Music v1 Flash：在 ComfyUI 中开源生成歌曲",
+      "genre": "article",
+      "url": "https://comfyui-wiki.com/zh/news/2026-12-11-ace-music-v1-flash",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事のComfyUI手順は記事執筆者による説明で、独立した動作確認は未実施。記事内のベンチマーク値も記事および公式READMEの報告であり、独立実測ではない。記事の「INT8で8 GB」の説明は公式READMEの「8 GB GPU」記述と精度条件が一致するとは確認できず、公式インストール資料では8 GBモードにINT4言語モデルを使う説明がある。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xuliang198241/status/2132181256809123853"
+      ],
+      "fetched_at": "2026-12-26T23:32:45.465117+00:00",
+      "path": "articles/2026-12-11-author-ace-music-v1-flash-comfyui.md"
     },
     {
       "name": "ACE-to-YuE2 workflow introduction",
@@ -73636,6 +73716,24 @@
       ],
       "fetched_at": "2026-12-23T01:50:16.597273+00:00",
       "path": "articles/2026-12-22-author-openai-gpt-6.2-cyber.md"
+    },
+    {
+      "name": "OpenAIがChatGPTのdotに複数の個人メールアドレスを接続する機能を準備中",
+      "genre": "article",
+      "url": "https://x.com/testingcatalog/status/2135351136534056995",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は開発中の機能として紹介している。OpenAI公式資料では、dotのメールアドレスは1つだけ設定できると案内されており、複数アドレス接続は公式資料で確認できない。提供時期や最終仕様も未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2136741350779597244"
+      ],
+      "fetched_at": "2026-12-26T23:31:11.350556+00:00",
+      "path": "articles/2026-12-22-author-openai-chatgpt-dot.md"
     },
     {
       "name": "OpenAIが児童ポルノ検出ツールを開発し監視団体に提供開始",
@@ -207568,6 +207666,37 @@
       "summary": "READMEによると、macOS上でストレージの確認、キャッシュ等のクリーンアップ、アプリのアンインストール、関連ファイルの検索、重複ファイルやローカルスナップショットの管理などを行う。アプリ関連ファイルの検出はヒューリスティックで、削除対象のパスを確認してから操作する。削除方法は機能により異なり、Trashへ移動する"
     },
     {
+      "name": "workout.cool",
+      "genre": "other",
+      "url": "https://github.com/Snouzy/workout-cool",
+      "repo": "Snouzy/workout-cool",
+      "license": "MIT",
+      "stars": 8761,
+      "language": "TypeScript",
+      "created": "2025-06-11",
+      "updated": "2026-12-10",
+      "forks": 771,
+      "open_issues": 41,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 26,
+      "size_kb": 10172,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「器材や部位を選ぶと計画を自動生成」「動作を動画で解説」「一括で使えるDocker」といった詳細は、確認したREADMEでは裏付けられません。READMEには計画作成・進捗追跡、エクササイズの説明と動画デモ、CSVインポート、Dockerでの開発環境起動手順があります。投稿の「無料」はREADMEのオープンソース表記だけではサービス利用条件まで確認できないため、料金条件は不明です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2136951438702219398"
+      ],
+      "fetched_at": "2026-12-26T23:28:00.200241+00:00",
+      "path": "entries/other/snouzy-workout-cool.md",
+      "summary": "フィットネス向けのトレーニング計画作成と進捗追跡、説明や動画デモを含むエクササイズデータベースを備えるとREADMEに記載されています。CSV形式のエクササイズデータをインポートする手順もあります。"
+    },
+    {
       "name": "YouTube Transcript API",
       "genre": "other",
       "url": "https://github.com/jdepoix/youtube-transcript-api",
@@ -246828,6 +246957,37 @@
       "summary": "純Rustで3D CADのB-Rep形状を扱うジオメトリカーネル。円形断面のポリライン掃引、フィラメントの融合と平面カット、STEP出力、B-Repの三角形メッシュ化などをREADMEで案内している。WASM向けにコンパイルできるとも説明されている。"
     },
     {
+      "name": "ocp-freecad-cam",
+      "genre": "other",
+      "url": "https://github.com/voneiden/ocp-freecad-cam",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはプロジェクトを実験的とし、生成G-codeの確認を推奨している。Pocket3Dは動作せず、VCarveは不安定なツールパスを生成する場合があると記載。実機での動作は未確認。",
+      "repo": "voneiden/ocp-freecad-cam",
+      "stars": 79,
+      "forks": 7,
+      "open_issues": 10,
+      "size_kb": 492,
+      "language": "Python",
+      "created": "2023-06-06",
+      "updated": "2026-11-24",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 10,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132133846200315984"
+      ],
+      "fetched_at": "2026-12-26T23:32:09.591382+00:00",
+      "path": "entries/other/voneiden-ocp-freecad-cam.md",
+      "summary": "FreeCADのPath workbenchをfluentなPython APIで利用し、OCPのTopoDS_ShapeオブジェクトやCadQuery・Build123dのラッパーからパラメトリックなツールパスを生成する。これはREADMEの説明であり、生成結果の実機検証は行っていない。"
+    },
+    {
       "name": "AssetCat",
       "genre": "other",
       "url": "https://github.com/digitalhobbit/assetcat",
@@ -250997,6 +251157,37 @@
       "summary": "Godot 4.6でPath2Dを使って川筋を描き、ベジェハンドルで形状を調整し、経路に沿って幅を変えられる。流れは既定で経路の始点から終点へ進み、負のFlow Speedで逆向きにできる。クリックによる水しぶき・波紋、点が川内かの判定、指定位置の流れ取得を備える。READMEは、流速推定を浮遊物体の移動に利用できると"
     },
     {
+      "name": "QRArt",
+      "genre": "other",
+      "url": "https://github.com/sagarithm/qrart",
+      "repo": "sagarithm/qrart",
+      "license": "MIT",
+      "stars": 24,
+      "language": "TypeScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 2629,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132158620037181811"
+      ],
+      "fetched_at": "2026-12-26T23:21:31.403187+00:00",
+      "path": "entries/other/sagarithm-qrart.md",
+      "summary": "READMEによると、ブラウザー上で静的な誤り訂正レベルHのQRコードを生成し、画像の配置・明るさ・コントラスト・彩度・不透明度、色、ドット形状、被写体保護マスクなどを調整できます。リンク、Wi-Fi、連絡先、UPI決済、メール、テキストをQRコード化でき、コントラスト分析とBarcodeDetectorによる複数サイ"
+    },
+    {
       "name": "Simple Pixel Art",
       "genre": "other",
       "url": "https://github.com/comficker/simplepixelart",
@@ -253402,6 +253593,37 @@
       "fetched_at": "2026-12-25T04:40:30.973327+00:00",
       "path": "entries/other/ngquangtrung57-m3opd-reasoner.md",
       "summary": "Qwen3.5-9Bから画像STEM・画像知覚・動画のGSPO教師を訓練し、MOPDで単一の生徒モデルに蒸留した後、MixRLで追加学習する。学習設定、報酬関数、データ変換、チェックポイント統合スクリプトを提供する。"
+    },
+    {
+      "name": "Realtime topology optimization",
+      "genre": "other",
+      "url": "https://github.com/Janos95/realtime-topopt",
+      "repo": "Janos95/realtime-topopt",
+      "stars": 8,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 10822,
+      "language": "C++",
+      "created": "2026-12-08",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132143518089171127"
+      ],
+      "fetched_at": "2026-12-26T23:26:49.056216+00:00",
+      "path": "entries/other/janos95-realtime-topopt.md",
+      "summary": "READMEによると、2D・3Dのデモで荷重や形状を操作し、構造の変化を確認できる。両方とも同じソルバーをブラウザー上のWebGPUで実行する。2Dデモと3Dデモがあり、ネイティブウィンドウ向けの実行方法も掲載されている。"
     },
     {
       "name": "Story Maker v5.6.9 / AI物語メーカー",
@@ -269860,6 +270082,37 @@
       "summary": "公式READMEによると、ZoteroのPDFリーダー内で現在の論文、選択テキスト、図、スクリーンショット、追加ファイルについて質問・要約でき、回答の引用から元の箇所へ移動できる。回答や会話、研究ノートをZoteroのノートやローカルのMarkdownフォルダーへ保存できる。Agent Modeには、ライブラリ内の検索"
     },
     {
+      "name": "AI reads books, page by page",
+      "genre": "rag",
+      "url": "https://github.com/echohive42/AI-reads-books-page-by-page",
+      "repo": "echohive42/AI-reads-books-page-by-page",
+      "license": "MIT",
+      "stars": 3562,
+      "language": "Python",
+      "created": "2024-12-28",
+      "updated": "2026-10-30",
+      "forks": 354,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 6,
+      "size_kb": 12182,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記述に基づく紹介。実動作の確認範囲はREADME記載のとおりで、OpenAI・Anthropic・Gemini・xAI・OpenRouter APIではライブでの読書実行は未確認。READMEで「テスト済み」とされる内容は作者の報告であり、独立検証ではない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2132155587563499970"
+      ],
+      "fetched_at": "2026-12-26T23:21:44.319833+00:00",
+      "path": "entries/rag/echohive42-ai-reads-books-page-by-page.md",
+      "summary": "PDF、EPUB、DOCX、Markdown、プレーンテキストをページ単位で処理し、各ページの知識メモにページ番号を付けて保存する。20ページごとに理解内容を振り返り、全ページの処理後にメモと最新の理解内容から本全体の要約を作る。長い本は部分ごとに要約してからまとめる。"
+    },
+    {
       "name": "Open Ontologies",
       "genre": "rag",
       "url": "https://github.com/fabio-rovai/open-ontologies",
@@ -275272,6 +275525,37 @@
       "fetched_at": "2026-11-22T16:19:38.433409+00:00",
       "path": "entries/tts-audio/hamsanders-soundbox.md",
       "summary": "音響効果・環境音、インストゥルメンタル、歌詞付きの歌、音声、ボイスクローン、音声変換を生成する。タイムライン上で複数トラックを編集し、MIDIやミックスダウンも扱える。MCPサーバーには24個のツールがあるとREADMEに記載。"
+    },
+    {
+      "name": "ShuTing",
+      "genre": "tts-audio",
+      "url": "https://github.com/zanbinxu/shuting",
+      "repo": "zanbinxu/shuting",
+      "license": "MIT",
+      "stars": 172,
+      "language": "TypeScript",
+      "created": "2026-09-18",
+      "updated": "2026-09-18",
+      "forks": 13,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3772,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではスキャン版PDF（文字層なし）とHUFF/CDIC圧縮MOBIは未対応とされている。README中の性能・実測値はプロジェクト作者の報告で、独立検証は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124438235871166719"
+      ],
+      "fetched_at": "2026-12-26T23:21:50.236014+00:00",
+      "path": "entries/tts-audio/zanbinxu-shuting.md",
+      "summary": "ローカルの電子書籍を読み上げ、読書位置と聴取位置を別々に保存する。READMEではEPUB、TXT、PDF、MOBI、AZW3に対応し、逐句朗読、追従ハイライト、自動スクロール、速度調整、書籍全体のMP3出力を機能として挙げている。PDFは文字層のあるものが対象で、スキャン版は未対応。HUFF/CDIC圧縮MOBIも未"
     },
     {
       "name": "BarkLM",
@@ -285648,6 +285932,37 @@
       "summary": "短編映像の制作をエージェントに指示する。独自レンダラーと合成音声の制作、同期したタイムラインの構築、書き出し後の検査を工程に含む。"
     },
     {
+      "name": "Seedance 2.5 Video Director",
+      "genre": "video-gen",
+      "url": "https://github.com/liyue-aigc/seedance-2-5-video-director",
+      "repo": "liyue-aigc/seedance-2-5-video-director",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が述べる「通常一度で成功」「AIらしさを大幅に軽減」という効果はREADMEで裏付けられておらず、独立確認もありません。READMEは生成結果の完全な一貫性を保証しないと説明しています。",
+      "stars": 984,
+      "forks": 119,
+      "open_issues": 2,
+      "size_kb": 43,
+      "language": "Python",
+      "created": "2026-08-18",
+      "updated": "2026-08-26",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2132140236432093393"
+      ],
+      "fetched_at": "2026-12-26T23:27:13.748966+00:00",
+      "path": "entries/video-gen/liyue-aigc-seedance-2-5-video-director.md",
+      "summary": "Dreamina／即梦 Seedance 2.5向けに、動画の企画・素材・既存プロンプトなどを、実行可能な動画台本、演出案、診断結果、コピーして使えるプロンプトに整理するSkillです。READMEには通常動画、Long Video、動画の続き生成、Smart Edit、分鏡アニメーション、人物の一貫性、音声同期、プロ"
+    },
+    {
       "name": "VRGameDevGirl’s AI Video Builder for ComfyUI",
       "genre": "video-gen",
       "url": "https://github.com/vrgamegirl19/comfyui-vrgamedevgirl",
@@ -295613,6 +295928,24 @@
       ],
       "fetched_at": "2026-12-22T00:08:26.911854+00:00",
       "path": "articles/2026-11-16-author-minimax-h3-comfyui-h3-08-1080p-10.md"
+    },
+    {
+      "name": "MiniMax H3の動画生成で、固定シード時に出た左右の白帯がシード変更後に消えた事例と切り分け記録",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/11/22/genai-lab-116-minimax-h3-night-residential-street-b-roll-white-bands-on-both-sides-removed-by-changing-only-the-seed-same-prompt-same-graph-00119-to-00122-adopted-5s-no-reference-16gb/",
+      "published": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成結果や実行グラフの比較は記事内の作者報告で、独立した再現確認はない。白帯の原因特定や、他の生成条件でもシード変更が有効かは未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2124446407142875548"
+      ],
+      "fetched_at": "2026-12-26T23:32:27.439098+00:00",
+      "path": "articles/2026-11-22-author-minimax-h3.md"
     },
     {
       "name": "MiniMax H3の参照画像を看板の修正に絞り、夜景シーンを生成した記録",
