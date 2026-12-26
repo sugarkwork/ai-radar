@@ -1,5 +1,5 @@
 {
-  "count": 9839,
+  "count": 9853,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15363,6 +15363,37 @@
       "summary": "テキストプロンプトから2人の相互作用モーションを生成する。各人物の関節データをNPY形式、スティック人物のアニメーションを2視点のMP4形式で出力する。"
     },
     {
+      "name": "trellis2-cuda",
+      "genre": "3d-motion",
+      "url": "https://github.com/suvadityamuk/trellis2-cuda",
+      "repo": "suvadityamuk/trellis2-cuda",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "9.1倍などのベンチマーク値は作者がREADMEで報告したもので、独立検証は未確認。H200で5枚を処理し、モデル読み込みを除外した計測と記載されている。利用環境での再現性・実用性は未確認。",
+      "stars": 56,
+      "forks": 5,
+      "open_issues": 1,
+      "size_kb": 7526,
+      "language": "Cuda",
+      "created": "2026-10-07",
+      "updated": "2026-12-01",
+      "archived": false,
+      "commits_30d": 1,
+      "commits_90d": 23,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132822988668252162"
+      ],
+      "fetched_at": "2026-12-26T08:50:19.639147+00:00",
+      "path": "entries/3d-motion/suvadityamuk-trellis2-cuda.md",
+      "summary": "画像1枚から、リメッシュ・簡略化・UV展開・PBRテクスチャ焼き込みを行ったGLBを生成するCUDA C++実装。READMEには4096²テクスチャ、最大100万面の設定で公式example.pyと同じ出力設定を使うとある。通常の高速ビルドと、公式PyTorchパイプラインに対するbitwise一致をうたうparit"
+    },
+    {
       "name": "VFX Forge",
       "genre": "3d-motion",
       "url": "https://github.com/kevintngo/vfx-forge",
@@ -23136,6 +23167,22 @@
       "fetched_at": "2026-12-18T08:14:44.207175+00:00",
       "path": "models/3d-motion/microsoft-moge-3-vitg.md",
       "summary": "Microsoftのモデルカードと公式リポジトリは、単一画像からメトリック深度マップ、3Dポイントマップ、法線マップ、カメラ視野角を推定すると説明している。公式リポジトリでは出力にカメラ内部パラメータと有効画素マスクも含まれる。これらは公式資料の機能説明であり、本登録で実機検証した結果ではない。"
+    },
+    {
+      "name": "Motion Transfer v2.0：MiniMax H3向けガイド",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/Alissonerdx/Minimax-H3-ComfyUI/blob/main/docs/motion-transfer-v2.md",
+      "published": "2026-12-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Alissonerdx/status/2136696213718090081"
+      ],
+      "fetched_at": "2026-12-26T08:56:51.833409+00:00",
+      "path": "articles/2026-12-26-author-motion-transfer-v2.0-minimax-h3.md"
     },
     {
       "name": "Muse×Blender×PLATEAUで作る「日本の名所」3D化リスト",
@@ -33699,6 +33746,37 @@
       "summary": "作者のREADMEによると、Node.js製のAIライブ配信システム。無頭Chromeで16:9の配信画面を描画し、ffmpegでRTMP配信する。チャット応答、音声、デジタルアバター、価格表示、自動配信スケジュールなどを備えると説明されている。Binance Square以外にもRTMP受信先へ配信できるとのこと。各"
     },
     {
+      "name": "Inno Agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/hhyqhh/inno-agent",
+      "repo": "hhyqhh/inno-agent",
+      "license": "MIT",
+      "stars": 1820,
+      "language": "TypeScript",
+      "created": "2026-05-28",
+      "updated": "2026-12-17",
+      "forks": 285,
+      "open_issues": 12,
+      "commits_30d": 59,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 66884,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは個人利用向けとされ、複数ユーザーの同時利用や水平スケーリングには対応しないと説明されている。日本語UIは記載されておらず、UI言語として明記されているのは中国語・英語。利用にはプロバイダーのAPIキー設定が必要。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132819270480634191"
+      ],
+      "fetched_at": "2026-12-26T08:53:50.569782+00:00",
+      "path": "entries/agent-framework/hhyqhh-inno-agent.md",
+      "summary": "READMEの説明では、学習者プロフィール（L1）、ネイティブWiki知識ベース（L2）、会話記録の検索（L3）を使う個人向け学習エージェント。自然言語で作成できるcronジョブ、FeishuおよびWeChat連携、ワークスペース単位のブラウザー端末を備える。デスクトップアプリ、Web UI、ターミナルCLIの3形態が"
+    },
+    {
       "name": "LangMem",
       "genre": "agent-framework",
       "url": "https://github.com/langchain-ai/langmem",
@@ -35419,6 +35497,37 @@
       "fetched_at": "2026-12-21T06:00:51.953426+00:00",
       "path": "entries/agent-framework/hiveforensics-ai-knolo-core.md",
       "summary": "公式READMEによると、知識をKnowledge Imageというファイルにまとめ、digestで固定し、別のマシンでローカルにマウントして検証できる。クエリはreceipt IDとstate rootを返し、receiptファイルはクエリを実行したマシン上に残る。検証は整合性確認であり、主張が正しいことの証明ではな"
+    },
+    {
+      "name": "Shinsekai",
+      "genre": "agent-framework",
+      "url": "https://github.com/RachelForster/Shinsekai",
+      "repo": "RachelForster/Shinsekai",
+      "license": "unknown",
+      "stars": 944,
+      "language": "Python",
+      "created": "2026-04-27",
+      "updated": "2026-12-26",
+      "forks": 110,
+      "open_issues": 51,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 126698,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの提示範囲では、実行環境の詳細な要件や導入手順を確認できない。GitHub API上のライセンス表示はunknownで、利用条件は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2124012432540516428"
+      ],
+      "fetched_at": "2026-12-26T08:52:42.020572+00:00",
+      "path": "entries/agent-framework/rachelforster-shinsekai.md",
+      "summary": "公式READMEでは、Galgame・otome・ストーリー型RPG向けのデスクトップコンパニオン兼ビジュアルノベル演出環境として説明されている。LLMによる会話・ストーリー進行、背景・BGM・効果音の切り替え、分岐選択肢と親密度・ステータス更新、ComfyUIを使ったCG生成、画面共有とローカルOCRによる画面認識、"
     },
     {
       "name": "AntiFox",
@@ -76252,6 +76361,24 @@
       "path": "articles/2026-12-15-author-c4bd6c28.md"
     },
     {
+      "name": "トレンドマイクロの販売代理店向けサイトで情報漏えい",
+      "genre": "article",
+      "url": "https://news.jp/i/1505546185279979930?c=39550187727945729",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "漏えい件数と脆弱性の詳細はこの記事では明らかにされていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/kyodo_official/status/2132813689766174907"
+      ],
+      "fetched_at": "2026-12-26T08:58:13.633263+00:00",
+      "path": "articles/2026-12-15-author-200b4c48-52eef5e03c.md"
+    },
+    {
       "name": "ノートPC上のQwen4 35B・NVFP4＋DFlash 2の速度報告",
       "genre": "article",
       "url": "https://x.com/fawnunwrap/status/2129946536142688380",
@@ -102479,6 +102606,37 @@
       "fetched_at": "2026-12-23T03:13:31.569363+00:00",
       "path": "entries/coding-agent/aaldrich29-gridfinity-workshop.md",
       "summary": "作者のREADMEでは、Claudeに自然言語で指定してGridfinityのビンやベースプレートを生成し、STLを受け取れるとしている。写真から工具の輪郭をトレースして専用ポケットを作る手順も説明されている。工具の輪郭をSVG/DXFで出力する機能や、印刷前の1:1紙面フィット確認も記載されている。これらはREADM"
+    },
+    {
+      "name": "flowdown",
+      "genre": "coding-agent",
+      "url": "https://github.com/localixai/flowdown",
+      "repo": "localixai/flowdown",
+      "license": "MIT",
+      "stars": 57,
+      "language": "TypeScript",
+      "created": "2026-11-10",
+      "updated": "2026-12-26",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 95303,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの速度・サイズの数値は作者側の記載で、独立した検証結果ではありません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136666565659537481"
+      ],
+      "fetched_at": "2026-12-26T09:02:19.450326+00:00",
+      "path": "entries/coding-agent/localixai-flowdown.md",
+      "summary": "AIの応答をストリーミング表示するMarkdownレンダラー。GitHub Markdownに加えて、手順、タブ、図表、コールアウト、ソース、図、数式、操作可能なコントロールを扱う。React、ターミナル、静的HTML、DOM、Web Components、Rust向けの利用先がREADMEに記載されている。"
     },
     {
       "name": "build-live2d",
@@ -137131,6 +137289,27 @@
       "summary": "AI 動画のプロンプトに「映画の語彙」を持ち込むための事典。技法名から入って、意味・作例・そのまま使えるプロンプトを引く。"
     },
     {
+      "name": "MiniMax H3 Motion Transfer v2.0 ComfyUI workflow",
+      "genre": "link-asset",
+      "url": "https://huggingface.co/Alissonerdx/Minimax-H3-ComfyUI/blob/main/workflows/minimax_h3_motion_transfer_workflow_v2.0.json",
+      "pricing": "free",
+      "pricing_detail": "Hugging Face上でworkflow JSONを公開配布。ダウンロードリンクを掲載。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成品質や入力動画ごとの再現性は独立検証されていない。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Alissonerdx/status/2136696213718090081"
+      ],
+      "fetched_at": "2026-12-26T08:57:49.650572+00:00",
+      "path": "links/link-asset/huggingface.co-minimax-h3-motion-transfer-v2.0-comfyui-workflow.md",
+      "summary": "MiniMax H3向けのComfyUI workflow。参照画像の被写体にガイド動画の動きを反映する用途として作者が配布している。"
+    },
+    {
       "type": "link",
       "name": "Mio's Pose Designs Vol. 11",
       "genre": "link-asset",
@@ -161085,6 +161264,37 @@
       "summary": "READMEによると、ローカルで動作するC++/CUDA製の推論サーバーで、OpenAI互換のチャット・コーディング・推論APIと、画面・音声を扱う全二重制御を提供するとしている。画面制御では非同期ツール呼び出しや音声による割り込み・承認を説明している。"
     },
     {
+      "name": "Kvark Cocoon",
+      "genre": "model-serving",
+      "url": "https://github.com/Egzakta-AILab/kvark-cocoon",
+      "repo": "Egzakta-AILab/kvark-cocoon",
+      "license": "Apache-2.0",
+      "stars": 2,
+      "language": "Rust",
+      "created": "2026-12-07",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 13258,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値と再現性の評価はREADMEに記載された作者側の報告で、独立検証は未確認。README記載の対象構成はRTX 3090、RTX 4090、RTX 6000 Ada。RTX 50シリーズBlackwellや大規模ワークステーション構成は0.9.0の対象外とされる。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136661287606034823"
+      ],
+      "fetched_at": "2026-12-26T09:02:38.335461+00:00",
+      "path": "entries/model-serving/egzakta-ailab-kvark-cocoon.md",
+      "summary": "NVIDIA GPU上でLLM推論を提供するRust製バイナリ。READMEはOpenAI互換およびAnthropic Messages APIクライアント向けの接続、単一利用者・複数利用者のバッチ処理、KVキャッシュ、メトリクス、反復可能性の検査ツールを説明している。README記載の設計では、固定サイズのプロンプト"
+    },
+    {
       "name": "Mistral5-NemoChonk-Preview",
       "genre": "model-serving",
       "url": "https://github.com/shisa-ai/Mistral5-NemoChonk-Preview",
@@ -163228,6 +163438,30 @@
       "fetched_at": "2026-12-24T16:29:19Z",
       "path": "models/model-serving/lessthanthreeai-inkling-2-mini-humanlike-chat-gguf.md",
       "summary": "配布者の説明では、16GB GPU向けのGGUF量子化モデルを提供し、会話用途を想定している。投稿には利用手順と評価結果への案内があるが、評価値や条件はこの確認では取得できていない。"
+    },
+    {
+      "name": "Kvark-Sparkle-2.1-35B-A3B-FP8",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Egzakta/Kvark-Sparkle-2.1-35B-A3B-FP8",
+      "model": "Egzakta/Kvark-Sparkle-2.1-35B-A3B-FP8",
+      "license": "apache-2.0",
+      "downloads": 165,
+      "likes": 2,
+      "created": "2026-12-07",
+      "updated": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136707838827184342"
+      ],
+      "fetched_at": "2026-12-26T09:01:23.725839+00:00",
+      "path": "models/model-serving/egzakta-kvark-sparkle-2.1-35b-a3b-fp8.md",
+      "summary": "Egzakta AI Labのモデルカードは、このモデルをvLLMおよびSGLang向けのblock-scaled FP8重み（ディスク上60.2 GB）として案内し、推論サーバーの起動例とサンプリング設定を掲載しています。"
     },
     {
       "name": "LFM3-1.7B-DFlash2",
@@ -170699,6 +170933,37 @@
       "fetched_at": "2026-11-19T07:23:15.727050+00:00",
       "path": "entries/other/mitmproxy-mitmproxy.md",
       "summary": "SSL/TLS対応のインターセプトプロキシとして、HTTP/1、HTTP/2、WebSocketを扱う。対話型コンソールのmitmproxy、コマンドライン版のmitmdump、Webインターフェースのmitmwebがある。根拠: README（https://github.com/mitmproxy/mitmprox"
+    },
+    {
+      "name": "Kazumi",
+      "genre": "other",
+      "url": "https://github.com/Predidit/Kazumi",
+      "repo": "Predidit/Kazumi",
+      "license": "GPL-3.0",
+      "language": "Dart",
+      "created": "2024-05-09",
+      "updated": "2026-12-26",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "視聴できる作品や機能は利用する動画ソース・規則に依存します。READMEは利用に関する法的条件と、データ・キャッシュを24時間以内に削除するよう記載していますが、その法的見解や個別ソースの権利・安全性は独立確認していません。",
+      "stars": 47023,
+      "forks": 1637,
+      "open_issues": 723,
+      "size_kb": 34491,
+      "commits_30d": 43,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132823702106722578"
+      ],
+      "fetched_at": "2026-12-26T08:54:51.558658+00:00",
+      "path": "entries/other/predidit-kazumi.md",
+      "summary": "カスタム規則による番組の収集・検索とオンライン視聴を行うアプリ。READMEには、規則編集・共有、番組一覧・時間表、字幕、分集再生、複数動画ソース、弾幕、倍速再生、DLNA無線投屏、Anime4Kによるリアルタイム超解像などが記載されています。機能の実際の利用可否や画質・性能は動画ソース、端末、設定に依存します。"
     },
     {
       "name": "cobalt",
@@ -208083,6 +208348,37 @@
       "summary": "製造現場での生産完了、材料使用、品質、異常、作業時間、フォームの記録を収集し、MESへ検証済みイベントを送るための構成を示す。従業員アクセス申請と承認、勤怠、給与通知の確認、動的フォーム、冪等性を備えたMES出力の例を含む。READMEでは、効率比較は管理者の判断支援とし、配置や雇用の変更には人による確認を求めている。"
     },
     {
+      "name": "MailX",
+      "genre": "other",
+      "url": "https://github.com/GuqierMcl/MailX",
+      "repo": "GuqierMcl/MailX",
+      "license": "Apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは、macOS・Windows・Linuxのビルドについて「These builds have not been verified on every platform yet.」としています。どの環境で未確認かは特定されていません。",
+      "stars": 895,
+      "forks": 79,
+      "open_issues": 44,
+      "size_kb": 24405,
+      "language": "Rust",
+      "created": "2026-10-14",
+      "updated": "2026-12-26",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132823299319382204"
+      ],
+      "fetched_at": "2026-12-26T08:55:15.376827+00:00",
+      "path": "entries/other/guqiermcl-mailx.md",
+      "summary": "公式READMEによると、Gmail、iCloud、Outlook、Microsoft 365、QQ Mail、163 Mailなどのメールボックスをまとめて管理でき、IMAP/SMTPサーバーは手動設定で追加できます。組み込みAIアシスタントは、複数アカウントをまたいだ返信が必要なメールの検索、返信文の下書き、受信箱"
+    },
+    {
       "name": "UUV Simulator",
       "genre": "other",
       "url": "https://github.com/uuvsimulator/uuv_simulator",
@@ -212785,6 +213081,37 @@
       "fetched_at": "2026-12-21T07:24:05.148384+00:00",
       "path": "entries/other/audi-meshgpt.md",
       "summary": "著者によると、学習済みTransformerが幾何トークンを逐次生成し、デコーダーが三角形メッシュに変換する。椅子と机の事前学習モデルを用いた推論例がある。"
+    },
+    {
+      "name": "OnKey",
+      "genre": "other",
+      "url": "https://github.com/dsmurrell/onkey",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・プライバシー説明は作者のREADMEに基づくもので、独立した実機検証はしていない。動作環境はApple Silicon（M1以降）かつmacOS 14.2以降。READMEでは、音楽再生中の音声解析、Shazam等への限定的な通信、歌詞取得先への曲情報送信も説明されている。",
+      "repo": "dsmurrell/onkey",
+      "stars": 465,
+      "forks": 34,
+      "open_issues": 3,
+      "size_kb": 15178,
+      "language": "Rust",
+      "created": "2026-10-18",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 9,
+      "commits_90d": 20,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124011675296694705"
+      ],
+      "fetched_at": "2026-12-26T08:52:46.506335+00:00",
+      "path": "entries/other/dsmurrell-onkey.md",
+      "summary": "Mac上でSpotify、Apple Music、ブラウザーのYouTubeなどの音楽を再生しながら歌唱練習を行う。初回再生時に歌詞を表示し、曲の終了後に歌手のメロディを学習する。次回以降は音符に対する歌声の音程を表示し、採点と行ごとのレポートを出す。オクターブ下の歌唱は正解として扱い、少し遅れた歌唱は減点しないとRE"
     },
     {
       "name": "ipad-cursor",
@@ -219022,6 +219349,37 @@
       "fetched_at": "2026-12-21T07:21:01.553810+00:00",
       "path": "entries/other/oskargroth-zerokit.md",
       "summary": "macOS/iOS向けのMetal描画UI部品を提供する。READMEによれば、単一のNSViewまたはUIViewへの描画、アクセシビリティの投影、ヒット領域の検査を扱う。Markdown、カレンダー、表計算、Liquid Glassなどのデモを収録する。作者はアイドル時0 Hz、100 MB Markdown、36"
+    },
+    {
+      "name": "DetectRadar",
+      "genre": "other",
+      "url": "https://github.com/harrisonwang/detect-radar",
+      "repo": "harrisonwang/detect-radar",
+      "license": "MIT",
+      "stars": 144,
+      "language": "Go",
+      "created": "2026-01-21",
+      "updated": "2026-12-18",
+      "forks": 15,
+      "open_issues": 0,
+      "commits_30d": 58,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 13528,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "SS–D評価の妥当性、IP分類や漏えい検出の精度、投稿にある「無料・登録不要」の現在の提供条件は独立確認していない。READMEは「Free, zero-signup」と説明している。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132822935517995434"
+      ],
+      "fetched_at": "2026-12-26T08:56:03.067193+00:00",
+      "path": "entries/other/harrisonwang-detect-radar.md",
+      "summary": "公開READMEでは、現在の出口IPの属性（住宅ISP／データセンター等）、DNS・WebRTC・IPv6漏えい、複数宛先への分割ルーティング、ブラウザーのタイムゾーン・言語・Canvas／Audio／WebGLの整合性を調べ、SS〜Dの評価を表示すると説明されています。DNS、WebRTC、IPv6、分割ルーティング"
     },
     {
       "name": "NextBox",
@@ -247535,6 +247893,28 @@
       "fetched_at": "2026-12-26T04:51:04Z",
       "path": "models/tts-audio/notmax123-bluev3-onnx.md",
       "summary": "作者の公式READMEによると、BlueV3-onnxはONNX Runtimeで動く多言語TTSモデルで、参照音声からのゼロショット音声生成、文単位のチャンク配信、OpenAI互換のPOST /v1/audio/speechサーバーに対応する。作者は参照音声から声質やピッチ水準を取り込み、話し方・表現の再現は不安定と"
+    },
+    {
+      "name": "Breeze TTS 2",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/BreezeBlue/Breeze-TTS-2",
+      "model": "BreezeBlue/Breeze-TTS-2",
+      "license": "other",
+      "downloads": 18643,
+      "likes": 1041,
+      "created": "2026-08-25",
+      "updated": "2026-09-09",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123976197788914052"
+      ],
+      "fetched_at": "2026-12-26T08:52:27+00:00",
+      "path": "models/tts-audio/breezeblue-breeze-tts-2.md",
+      "summary": "英語・中国語の音声合成に対応するとモデルカードに記載。参照音声と正確な文字起こしを使うvoice clone、自然言語の指示から声を設計するvoice design、参照話者の声を保ちながら話し方を指示するvoice direction、テキスト内の記法による発声イベント、ストリーミング生成を案内している。速度・品質に"
     },
     {
       "name": "Chotu-TTS v0.3",
