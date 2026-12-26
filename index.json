@@ -1,5 +1,5 @@
 {
-  "count": 9338,
+  "count": 9358,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -10825,6 +10825,37 @@
       "fetched_at": "2026-12-21T20:28:30.788802+00:00",
       "path": "entries/3d-motion/movekit-dev-exercise-database.md",
       "summary": "READMEによると、697件の運動データをJSON・CSVで公開。運動名、別名、筋肉、器具、動作パターン、MET推定値などを含み、12言語の翻訳データと、旧ExerciseDBおよびfree-exercise-dbとのID対応表も提供する。3D動画・ポスターは開発・ステージング・評価用の透かし入りプレビューとして案内"
+    },
+    {
+      "name": "3D Vibe Coding 手册",
+      "genre": "3d-motion",
+      "url": "https://github.com/alchaincyf/3d-vibe-coding-handbook",
+      "repo": "alchaincyf/3d-vibe-coding-handbook",
+      "license": "unknown",
+      "stars": 325,
+      "language": "HTML",
+      "created": "2026-09-13",
+      "updated": "2026-09-15",
+      "forks": 55,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 72347,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順や実測の説明はREADME上で作者の記録として紹介されている。独立した再現確認は未実施。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Ryrenz/status/2133141357354987870"
+      ],
+      "fetched_at": "2026-12-26T02:48:09.262669+00:00",
+      "path": "entries/3d-motion/alchaincyf-3d-vibe-coding-handbook.md",
+      "summary": "READMEでは、図からGLBを作る流れ、生成後の作業、減面・リトポロジー、リギングとアニメーション、生成サービスのクレジットの使い方を章立てで案内。デモ3種のソース、11本のツールスクリプト、用途別の配布パックも記載されている。"
     },
     {
       "name": "mesh-2-hair",
@@ -48114,6 +48145,24 @@
       "path": "articles/2026-09-27-momoai_daily-momoai-chatgpt-obsidian.md"
     },
     {
+      "name": "ChatGPT Business release notes: Dots for ChatGPT Business Standard",
+      "genre": "article",
+      "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式資料ではPlusユーザーへのテストやモバイルアプリのDotタブ刷新は確認できなかったため、その点はこの資料の裏付けとして扱わない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123778388485886307"
+      ],
+      "fetched_at": "2026-12-26T02:41:16.271327+00:00",
+      "path": "articles/2026-11-19-author-chatgpt-business-release-notes-dots-for-chatgpt-business-standard.md"
+    },
+    {
       "name": "ChatGPT Images 2.6のGIF生成・参照画像機能",
       "genre": "article",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -74871,6 +74920,24 @@
       "path": "articles/2026-12-07-author-ai-ai-4-40.md"
     },
     {
+      "name": "縦型動画広告の冒頭3秒を目的別に整理した12パターン",
+      "genre": "article",
+      "url": "https://x.com/CMOAI_icra/status/2132723959254626325",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「最初の3秒でスワイプされる原因のほとんど」や「よく効く」という効果の主張について、投稿内に検証条件や独立した実測結果は示されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2133151405284475245"
+      ],
+      "fetched_at": "2026-12-26T02:39:45.667298+00:00",
+      "path": "articles/2026-12-15-author-3-12.md"
+    },
+    {
       "name": "自主制作AIドラマ《最后的巨魔》",
       "genre": "article",
       "url": "https://x.com/JiuYueAIGC/status/2113170993099526390",
@@ -88442,6 +88509,37 @@
       "summary": "Claude Code、Codex、Cursorなどのエージェントに追加する32種類のマーケティングスキルを提供。地域ビジネス向けの調査、ポジショニング、コピー、ページ作成、SEO、AI検索、広告、メール、コンテンツ制作などを扱います。READMEでは各スキルが有料ツールなしで動くと説明しています。"
     },
     {
+      "name": "agx",
+      "genre": "coding-agent",
+      "url": "https://github.com/xsser/agx",
+      "repo": "xsser/agx",
+      "license": "MIT",
+      "stars": 812,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-17",
+      "forks": 88,
+      "open_issues": 4,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 29,
+      "size_kb": 11845,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「利用枠を2倍にする」効果はREADMEおよび投稿者の説明に基づく主張で、独立した動作・利用枠の検証は未確認。README本文の提供範囲では依存関係と対応OSごとの実行条件を確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2133151684004331624"
+      ],
+      "fetched_at": "2026-12-26T02:43:22.873802+00:00",
+      "path": "entries/coding-agent/xsser-agx.md",
+      "summary": "READMEでは、Gemini Web AgentをローカルおよびリモートのMCPサーバーとして利用し、AntigravityのSubagentへタスクを委譲する方法を説明している。OpenAI・Anthropic・Gemini/Vertex AI互換のゲートウェイ、IDE/CLIのモデル選択への接続、Tailscal"
+    },
+    {
       "name": "Animation Principles Skill Marketplace",
       "genre": "coding-agent",
       "url": "https://github.com/dylantarre/animation-principles",
@@ -95621,6 +95719,37 @@
       "summary": "29B総パラメータ、トークンあたり4B活性のモデル。READMEは256Kのネイティブコンテキスト長と512Kへの拡張を記載している。マルチステップ計画やツール呼び出しを含むエージェント用途を想定し、README記載の評価結果にはSWE-bench Verified 75.0、Terminal-Bench 2.1 57"
     },
     {
+      "name": "carl-3d-ppt",
+      "genre": "coding-agent",
+      "url": "https://github.com/LearnPrompt/carl-3d-ppt",
+      "repo": "LearnPrompt/carl-3d-ppt",
+      "license": "MIT",
+      "language": "JavaScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-13",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 141132,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにあるオフライン動作、60 fps、画質や自動検証の効果は作者の説明で、独立した実機検証は未実施。再現性と実用性も未確認。",
+      "stars": 110,
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2133155193801871557"
+      ],
+      "fetched_at": "2026-12-26T02:38:53.561275+00:00",
+      "path": "entries/coding-agent/learnprompt-carl-3d-ppt.md",
+      "summary": "PPTや原稿から、3Dシーンを操作できる単一HTMLプレゼンを作るためのスキルと制作スクリプトを提供する。READMEはThree.js、GLBモデル、フォント、任意の音声をHTMLへ内包する構成、ページごとのシーン・照明、ドラッグ操作や自動再生を説明している。Blenderでモデルを作りCyclesで焼き込み、Mes"
+    },
+    {
       "name": "nomore",
       "genre": "coding-agent",
       "url": "https://github.com/globalmpc/nomore",
@@ -99915,6 +100044,37 @@
       "summary": "READMEによると、Jevの判定を使い、エージェントのツール実行前に意図・リスク・引数中の事実主張を確認し、ツール出力に含まれるAI向け指示や返信中の有害内容・注入指示を検査する。PiとClaude Codeは必要に応じて承認を求め、Codex CLIはレビューが必要な呼び出しを拒否する。READMEは、判定が表示中"
     },
     {
+      "name": "pi-vimify",
+      "genre": "coding-agent",
+      "url": "https://github.com/Bekaboo/pi-vimify",
+      "repo": "Bekaboo/pi-vimify",
+      "license": "MIT",
+      "stars": 15,
+      "language": "TypeScript",
+      "created": "2026-12-05",
+      "updated": "2026-12-24",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 70,
+      "commit_cadence": "daily",
+      "commits_90d": 70,
+      "size_kb": 2882,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「週2,000回超のダウンロード」は添付READMEから確認できません。利用実績としては未確認です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TiagerBao/status/2133143037681586203"
+      ],
+      "fetched_at": "2026-12-26T02:45:48.727817+00:00",
+      "path": "entries/coding-agent/bekaboo-pi-vimify.md",
+      "summary": "Piのプロンプト編集欄と会話履歴閲覧欄で、共通のVim操作を使えます。READMEでは、スマートケース検索、マークとジャンプリスト、ツール出力などの折りたたみ、ファイルやURLを開く操作、キー割り当てのカスタマイズを案内しています。"
+    },
+    {
       "name": "renky1025/agent-skills",
       "genre": "coding-agent",
       "url": "https://github.com/renky1025/agent-skills",
@@ -101946,6 +102106,37 @@
       "fetched_at": "2026-12-03T01:19:01.649651+00:00",
       "path": "entries/coding-agent/harness-harness-antigravity.md",
       "summary": "AntigravityからHarnessのMCPサーバーに接続し、パイプライン、デプロイ、セキュリティ、フィーチャーフラグ、プラットフォーム運用向けのワークフローを利用するためのプラグイン。READMEは71件の同梱ワークフローを案内しています。"
+    },
+    {
+      "name": "Syncfusion React UI Components Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/syncfusion/react-ui-components-skills",
+      "repo": "syncfusion/react-ui-components-skills",
+      "license": "unknown",
+      "stars": 3,
+      "language": "unknown",
+      "created": "2026-03-25",
+      "updated": "2026-12-23",
+      "forks": 10,
+      "open_issues": 1,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 4991,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「65個」という数はREADMEで確認できない。READMEの「production-ready」などの品質・効果表現は作者の説明であり、独立検証は未確認。リポジトリのライセンスも確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/CY160909/status/2133151589963599880"
+      ],
+      "fetched_at": "2026-12-26T02:40:10.669954+00:00",
+      "path": "entries/coding-agent/syncfusion-react-ui-components-skills.md",
+      "summary": "Syncfusion React UIコンポーネントのAPI、props、イベント、メソッド、テーマ設定、実装パターンやコード例をAIアシスタントが参照できるAgent Skillsを提供する、とREADMEに記載されています。共通・ユーティリティ用とコンポーネント別のSkillがあるとの説明です。"
     },
     {
       "name": "Twinseat",
@@ -130469,6 +130660,27 @@
       "summary": "Webサイトの背景やUIに使う、動きのあるWebGLシェーダー素材を探してプレビューし、コードまたは動画素材として利用する。"
     },
     {
+      "name": "Stylized Water for Godot 4",
+      "genre": "link-asset",
+      "url": "https://tinylanterndev.itch.io/stylized-water",
+      "pricing": "freemium",
+      "pricing_detail": "Lite版は無料。Full版は通常 $14.99 USD、確認時はセール価格 $11.99 USD以上。",
+      "signup_required": "不明",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ページには現在のセール価格と通常価格が併記されているため、価格は変動し得る。配布ページの記載を確認したもので、素材の実機動作や作者の機能・効果の独立検証は行っていない。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123801039933780418"
+      ],
+      "fetched_at": "2026-12-26T02:45:17Z",
+      "path": "links/link-asset/tinylanterndev.itch.io-stylized-water-for-godot-4.md",
+      "summary": "Godot 4向けのスタイライズド水表現アセット。作者の配布ページには、ブラウザデモと無料Lite版も掲載されている。"
+    },
+    {
       "type": "link",
       "name": "TailSteer-Source",
       "genre": "link-asset",
@@ -134667,6 +134879,27 @@
       "summary": "小規模事業者がClaudeを業務に活用する方法を学ぶ、オンラインの実践ワークショップ。"
     },
     {
+      "name": "Claude for Startups",
+      "genre": "link-service",
+      "url": "https://claude.com/programs/startups",
+      "pricing": "free",
+      "pricing_detail": "スタートアッププログラムへの参加・追加APIクレジットの金額や個別条件は審査・VC経由の適格性による。現在、新規申請受付停止。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページでは現在のコホートが定員に達し、新規申請を受け付けていないと案内されています。投稿の「最大10万ドル」は対象者向けの追加クレジット上限で、適用は保証されていません。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ShuaiMilo/status/2136589745945985299"
+      ],
+      "fetched_at": "2026-12-26T02:41:37Z",
+      "path": "links/link-service/claude.com-claude-for-startups.md",
+      "summary": "Anthropicのスタートアップ向けプログラム。参加者向けにツール特典、イベント、支援などを提供します。"
+    },
+    {
       "name": "Cloudflare Changelog",
       "genre": "link-service",
       "url": "https://developers.cloudflare.com/changelog/",
@@ -135614,6 +135847,27 @@
       "fetched_at": "2026-12-22T03:46:23Z",
       "path": "links/link-service/suno.com-suno.md",
       "summary": "文章や入力した歌詞から楽曲を生成するサービス。"
+    },
+    {
+      "name": "Sybil",
+      "genre": "link-service",
+      "url": "https://sybil.com/",
+      "pricing": "freemium",
+      "pricing_detail": "2026年12月26日確認時点では利用無料のプロモーション中。公式Termsでは2027年1月1日09:00 Pacific Timeから有料となり、無料プランはない。公式トップページ掲載プランはStarter $20/月、Pro $100/月、Max $200/月。",
+      "signup_required": "公式Docsではアカウント作成とAPIキー取得を案内。API利用にはAPIキーが必要。支払いカードの要否は公式資料で確認できず不明。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "無料利用は期間限定のプロモーションで、公式Termsによると2027年1月1日09:00 Pacific Timeから有料となり、その後は無料プランがない。公式トップページにはStarter $20/月、Pro $100/月、Max $200/月を掲載。無料期間中の利用量や制限はアカウント・容量等で変わる可能性がある。投稿にある「免绑卡」は公式資料で確認できず、カード不要とは断定できない。登録やAPI利用は未実施。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ShuaiMilo/status/2136589745945985299"
+      ],
+      "fetched_at": "2026-12-26T02:41:36Z",
+      "path": "links/link-service/sybil.com-sybil.md",
+      "summary": "sybil.comのチャットまたはOpenAI互換APIから、Sybilが提供するオープンウェイトAIモデルを利用するサービス。"
     },
     {
       "name": "Tavily",
@@ -138178,6 +138432,35 @@
       "last_release_at": "2026-11-16",
       "path": "entries/mcp-server/kgoedecke-doop.md",
       "summary": "人とAIエージェントが共有するデザインキャンバスを提供する。フレームはサンドボックス化されたiframe内でHTMLを表示し、AIエージェントは組み込みMCPサーバーからデザインを編集できる。READMEによると、ライブカーソル、プレゼンス、フレーム編集、エージェントの状態、アクティビティフィードを共有する。"
+    },
+    {
+      "name": "Skybridge",
+      "genre": "mcp-server",
+      "url": "https://github.com/alpic-ai/skybridge",
+      "repo": "alpic-ai/skybridge",
+      "license": "MIT",
+      "stars": 2229,
+      "language": "TypeScript",
+      "created": "2025-10-07",
+      "updated": "2026-12-24",
+      "forks": 148,
+      "open_issues": 44,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 55,
+      "size_kb": 50329,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/awe0_io/status/2123800413396938849"
+      ],
+      "fetched_at": "2026-12-26T02:41:19.234608+00:00",
+      "path": "entries/mcp-server/alpic-ai-skybridge.md",
+      "summary": "MCP AppsとMCPサーバーを構築するフルスタックReactフレームワークです。READMEでは、Claude、ChatGPT、VSCodeなどMCP Apps対応クライアント向けのアプリ、ローカルエミュレーター付き開発サーバー、ホットモジュールリロード、MCPサーバーからReactビューまでの型推論、React "
     },
     {
       "name": "mcp-memory-service",
@@ -149071,6 +149354,37 @@
       "fetched_at": "2026-12-24T22:23:17.928185+00:00",
       "path": "entries/model-serving/runmyai-tokenwing.md",
       "summary": "READMEによると、Mixture-of-Experts（MoE）モデルの次層で使う専門家を予測し、NVMeからRAM/VRAMへ先読みして、メモリ容量を超えるモデルを実行する仕組みを提供する。README記載の機能には、専門家キャッシュ、空きRAMの弾力的利用、VRAMへの専門家保持、GPUレイヤー配置、複数GPU"
+    },
+    {
+      "name": "lunarproxy",
+      "genre": "model-serving",
+      "url": "https://github.com/vbuterin/lunarproxy",
+      "repo": "vbuterin/lunarproxy",
+      "license": "unknown",
+      "stars": 118,
+      "language": "Go",
+      "created": "2026-12-12",
+      "updated": "2026-12-15",
+      "forks": 16,
+      "open_issues": 54,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 26,
+      "size_kb": 509,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「無料」「リクエストから身元が分からない」という主張はREADMEで確認できない。READMEはzkAPIを有料推論と説明し、プロンプト書き換えを任意機能としている。プライバシー効果は独立確認されていない。リポジトリのライセンスは取得情報で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2133143849505587596"
+      ],
+      "fetched_at": "2026-12-26T02:47:33.067858+00:00",
+      "path": "entries/model-serving/vbuterin-lunarproxy.md",
+      "summary": "zkAPI、Tor、ShadeNet向けに設定できるOpenAI互換APIプロキシ。チャット補完、モデル一覧、ストリーミングを中継し、任意のBearer認証、バックエンドプロセスの起動・監視、入金・ステーク用CLIの呼び出しを備える。任意のプロンプト書き換え設定もREADMEに記載されている。"
     },
     {
       "name": "Tencent Hy4 flash",
@@ -165866,6 +166180,37 @@
       "fetched_at": "2026-11-14T10:12:34.239777+00:00",
       "path": "entries/other/knifelemon-filee.md",
       "summary": "カーソル位置に形式メニューを表示し、ファイルを形式にドロップして変換するデスクトップアプリ。READMEは画像、文書、動画・音声、アーカイブ、CAD、3Dモデルなど270形式への対応、オフライン動作、元ファイルと同じ場所への保存を説明している。ほかに一括変換、監視フォルダー、トリミング、変換設定、ブラウザーからのファイ"
+    },
+    {
+      "name": "Komi Store",
+      "genre": "other",
+      "url": "https://github.com/komi-store/komi-store",
+      "repo": "komi-store/komi-store",
+      "license": "Apache-2.0",
+      "stars": 26895,
+      "language": "Kotlin",
+      "created": "2025-11-21",
+      "updated": "2026-12-19",
+      "forks": 985,
+      "open_issues": 146,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 107726,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アプリが取得する第三者配布物はプロジェクト側で審査・検証・安全保証されない。macOS版は未公証とREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Ryrenz/status/2123803590904971331"
+      ],
+      "fetched_at": "2026-12-26T02:46:08.886695+00:00",
+      "path": "entries/other/komi-store-komi-store.md",
+      "summary": "GitHub、Codeberg、Forgejo、Gitea上の公開リリースを閲覧・発見し、リリース資産をインストールできる。インストール済みアプリの管理、ダウンロードミラー、コレクション、ローカライズなどを備えるとREADMEに記載。プロジェクトは第三者の配布物を審査・検証せず、安全性を保証しないと明記している。"
     },
     {
       "name": "Crawlee",
@@ -201828,6 +202173,37 @@
       "summary": "Android向けのリアルタイム公交到着追跡アプリです。READMEでは、线路・站点の検索、到着までの時間と残り停留所数の表示、线路追跡、到着通知、デスクトップウィジェット、收藏、経路計画などを説明しています。高徳公交算路による経路計画は、利用可能なデータソースやKeyの設定に依存します。"
     },
     {
+      "name": "Magic Scraper",
+      "genre": "other",
+      "url": "https://github.com/Abomination81/magic-scraper",
+      "repo": "Abomination81/magic-scraper",
+      "license": "MIT",
+      "stars": 541,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 69,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 1973,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136450640301990371"
+      ],
+      "fetched_at": "2026-12-26T02:48:54.311347+00:00",
+      "path": "entries/other/abomination81-magic-scraper.md",
+      "summary": "READMEによると、Webページ、API、文書からJSONおよびCSVを作成できます。複数ページのカタログ収集、欠落行の確認、中断した実行の再開に対応すると説明されています。CLIでの実行と、MCP経由でAIアシスタントに接続する方法が案内されています。"
+    },
+    {
       "name": "FreeSubsCheck",
       "genre": "other",
       "url": "https://github.com/kooker/FreeSubsCheck",
@@ -206189,6 +206565,37 @@
       "summary": "ゲームのクリーチャーやアイテムなどのデータ、設定、テキストを編集できます。テキストの翻訳、Pokémon SDK（ゲームエンジンとスターターキット）の更新にも対応するとREADMEに記載されています。Tiledで管理するマップとマップリンクを専用コンバーターでPSDK形式に変換できます。イベント管理はversion 3"
     },
     {
+      "name": "Texture Set Neural Compression (TSNC) SDK",
+      "genre": "other",
+      "url": "https://github.com/intel/tsnc",
+      "repo": "intel/tsnc",
+      "license": "MIT",
+      "stars": 259,
+      "language": "C++",
+      "created": "2026-11-17",
+      "updated": "2026-12-09",
+      "forks": 26,
+      "open_issues": 12,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 1170,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではAMD GPUで学習するとテクスチャセットの品質が低下する既知の問題があると記載。具体的な影響範囲や回避策はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2133141868674445390"
+      ],
+      "fetched_at": "2026-12-26T02:47:38.807541+00:00",
+      "path": "entries/other/intel-tsnc.md",
+      "summary": "Texture Set Neural Compression (TSNC) SDK。READMEはSDKの詳細なドキュメントがdocsフォルダにあると案内している。"
+    },
+    {
       "name": "UpdateLock",
       "genre": "other",
       "url": "https://github.com/hhht110/UpdateLock",
@@ -206591,6 +206998,37 @@
       "fetched_at": "2026-12-22T06:05:19.014098+00:00",
       "path": "entries/other/k7airos-pasteplus.md",
       "summary": "クリップボード履歴、スクリーンショットと注釈、スクロールキャプチャ、範囲録画（MP4/GIF、システム音声とマイクのミックス、Auto-Zoom）、画面へのピン留め、コラージュ、ローカルTodo・QR機能を備えるとREADMEに記載。"
+    },
+    {
+      "name": "Nortantis",
+      "genre": "other",
+      "url": "https://github.com/jeheydorn/nortantis",
+      "repo": "jeheydorn/nortantis",
+      "license": "AGPL-3.0",
+      "stars": 245,
+      "language": "Java",
+      "created": "2015-08-29",
+      "updated": "2026-11-30",
+      "forks": 47,
+      "open_issues": 7,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 198256,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "インストーラーの対応OSや実行条件はREADMEに記載がありません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2133147624782127403"
+      ],
+      "fetched_at": "2026-12-26T02:45:01.907094+00:00",
+      "path": "entries/other/jeheydorn-nortantis.md",
+      "summary": "ランダムな世界を生成して編集するか、空のキャンバスから地形を描けます。陸地・水域、政治地域、川、道路、アイコン、文字、画像オーバーレイを編集でき、背景テクスチャ、配色テーマ、海の波も調整できます。"
     },
     {
       "name": "Polyform",
@@ -209062,6 +209500,37 @@
       "summary": "READMEによると、Hugging Face TRLとDeepSpeedを使い、SFT、DPO、GRPO、OPD、SDFTの学習を実行できます。YAMLまたはCLIで設定し、DDPやDeepSpeed ZeRO-1/3を使った複数GPU実行例もあります。チェックポイントごとのベンチマークをInspectで行い、W&B"
     },
     {
+      "name": "Aman Check",
+      "genre": "other",
+      "url": "https://github.com/MidZai/aman_check",
+      "repo": "MidZai/aman_check",
+      "license": "MIT",
+      "stars": 117,
+      "language": "Swift",
+      "created": "2026-10-12",
+      "updated": "2026-12-24",
+      "forks": 10,
+      "open_issues": 9,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 10008,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記述に基づく候補情報です。測定値やガイド付きテストの正確性・再現性は独立に確認していません。READMEではmacOS 13以降、Apple SiliconおよびIntel対応とされています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2136436219852824882"
+      ],
+      "fetched_at": "2026-12-26T02:49:30.137594+00:00",
+      "path": "entries/other/midzai-aman_check.md",
+      "summary": "中古Macのロック状態、バッテリー、内蔵SSD、構成、センサー情報を自動確認し、画面・キーボード・トラックパッド・スピーカー・カメラ・ポートなどのガイド付きテスト結果を記録します。PDFとJSONの状態レポート、診断ログを出力できます。READMEは、レポートを認証や保証ではなく、日付時点の自己診断として説明しています"
+    },
+    {
       "name": "RCO: Riemannian Constrained Optimization",
       "genre": "other",
       "url": "https://github.com/IST-DASLab/RCO",
@@ -211464,6 +211933,37 @@
       "fetched_at": "2026-12-05T18:18:43.511864+00:00",
       "path": "entries/other/oguzeldereli-ttf-ternary.md",
       "summary": "READMEでは、重みを {-1, 0, +1} の三値で保持し、全精度のマスター重みを使わずに言語モデルを学習する手法として説明されている。TTFはAdam正規化勾配を低ランクのリーキー積算器に通し、閾値を越えたときに重みを一段階変える仕組みとされる。Llama系、Qwen3.5/3.8、BitNet b1.58など"
+    },
+    {
+      "name": "zerorgb",
+      "genre": "other",
+      "url": "https://github.com/sao-coding/zerorgb",
+      "repo": "sao-coding/zerorgb",
+      "license": "AGPL-3.0",
+      "language": "Rust",
+      "created": "2026-12-05",
+      "updated": "2026-12-25",
+      "forks": 3,
+      "open_issues": 2,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 54,
+      "size_kb": 9463,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはLinux x64向けパッケージにも触れている一方、冒頭の製品説明はWindows向けとしている。Linuxでの機能範囲はREADMEが案内する別資料に委ねられており、ここでは確認できない。投稿にあるASUS/MSI製品全般への対応や、スリープ復帰後の復元などは機器・プラグインごとの条件を含め独立確認していない。",
+      "stars": 53,
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2136454665579708609"
+      ],
+      "fetched_at": "2026-12-26T02:48:43.752132+00:00",
+      "path": "entries/other/sao-coding-zerorgb.md",
+      "summary": "RGB照明の制御を中心に、対応プラグインを通じて照明、対応機器のファン曲線、LCD画面を操作できる。READMEには55種類の内蔵エフェクト、対応キーボードのキー単位の照明、MQTT・Home Assistant連携、HTTP/WebSocket API、CLIも記載されている。アプリにはプラグインが同梱されず、対応機"
     },
     {
       "name": "Summer Harbor — 6-Layer Pixel Water & Cozywater Wake Lab",
@@ -225733,6 +226233,37 @@
       "fetched_at": "2026-11-10T09:46:03+00:00",
       "path": "entries/prompt-design/ellelion-botteams.md",
       "summary": "チームのBot構成、グループチャット、定期処理をまとめたレシピから導入用プロンプトを生成できる。"
+    },
+    {
+      "name": "hajimetwi3 prompt okiba",
+      "genre": "prompt-design",
+      "url": "https://github.com/hajimetwi3/hajimetwi3-prompt-okiba",
+      "repo": "hajimetwi3/hajimetwi3-prompt-okiba",
+      "license": "MIT",
+      "stars": 25,
+      "language": "unknown",
+      "created": "2026-07-27",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 25,
+      "commit_cadence": "daily",
+      "commits_90d": 29,
+      "size_kb": 199,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではプロンプト本体の内容や利用手順、実用性を確認できない。掲載されたデモの結果も独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2133147674891468853"
+      ],
+      "fetched_at": "2026-12-26T02:43:35.796479+00:00",
+      "path": "entries/prompt-design/hajimetwi3-hajimetwi3-prompt-okiba.md",
+      "summary": "READMEによると、Codex GPT-6.3 Astra MaxとClaude Code Opus 5.6向けの一回実行用「AI slop 3D avatar」プロンプトを置いている。READMEにはデモ投稿へのリンクもある。"
     },
     {
       "name": "Awesome Astra Video Prompts",
@@ -244493,6 +245024,37 @@
       "fetched_at": "2026-12-25T04:19:53.783449+00:00",
       "path": "entries/video-gen/trustfuture-simon-skills.md",
       "summary": "調査長編（10分以上）と白板解説（約2分）の動画制作を支援する。README では資料調査、台本、音声合成、映像、字幕、横縦の表紙、投稿文案、品質確認までを扱う。自動投稿は行わない。"
+    },
+    {
+      "name": "ViralForge",
+      "genre": "video-gen",
+      "url": "https://github.com/fendouai/ViralForge",
+      "repo": "fendouai/ViralForge",
+      "license": "Apache-2.0",
+      "stars": 609,
+      "language": "TypeScript",
+      "created": "2026-11-11",
+      "updated": "2026-12-21",
+      "forks": 26,
+      "open_issues": 1,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 30,
+      "size_kb": 145673,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は公式例で動画の分析からVFML工程・バリエーションまで確認できると述べるが、READMEは掲載クリップが手作業で生成され、自動のViralForgeモデル連携を示すものではないと明記している。 READMEの動画例は手作業で生成され、自動のViralForgeモデル連携を示すものではないと記載されている。ケーススタディの指標は形式例のfixture値で、顧客実績ではない。READMEの説明する自動分析・生成機能は独立に確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/CY160909/status/2123796664842441125"
+      ],
+      "fetched_at": "2026-12-26T02:39:50.042279+00:00",
+      "path": "entries/video-gen/fendouai-viralforge.md",
+      "summary": "READMEは、動画リンクまたはローカルファイルから「Viral DNA report」を作成し、フック、ショットごとの構成、字幕スタイルなどを分析すると説明している。内容を差し替えて編集可能なVFMLプロジェクトを作り、10種類のバリエーションを生成する機能も掲げている。デモ動画は手作業で作成され、自動連携の実証では"
     },
     {
       "name": "H3 Prompt Journal：MiniMax H3舞蹈動作チェーンと動画プロンプト事例集",
