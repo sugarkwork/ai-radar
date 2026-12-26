@@ -1,5 +1,5 @@
 {
-  "count": 10511,
+  "count": 10538,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -43225,6 +43225,37 @@
       "summary": "商品候補の採点、公開広告やストアの調査、仕入れ原価と粗利の比較、価格・ROAS計算、静的ストア制作、商品説明の検査、広告台本作成、顧客対応案の作成、配送管理、帳簿管理を支援する。PostHog連携ではファネルや実験結果を読み、改善案を提示する。"
     },
     {
+      "name": "jev-harness",
+      "genre": "agent-framework",
+      "url": "https://github.com/TypeSafeAI/jev-harness",
+      "repo": "TypeSafeAI/jev-harness",
+      "license": "MIT",
+      "stars": 47,
+      "language": "TypeScript",
+      "created": "2026-09-22",
+      "updated": "2026-12-22",
+      "forks": 14,
+      "open_issues": 5,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 17,
+      "size_kb": 2061,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはresearch-stageと明記。パッケージ内にJevへのライブ接続、ホストの認可、提案の実行は実装されていない。ベンチマークの数値はスクリプト化されたモック値で、Jevの測定結果ではない。公式製品とは独立したコミュニティリポジトリ。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132468391872958507"
+      ],
+      "fetched_at": "2026-12-26T17:09:47.965106+00:00",
+      "path": "entries/agent-framework/typesafeai-jev-harness.md",
+      "summary": "提案のスキーマ、対象範囲、ファイルパス、差分を検証し、検証結果とJevレビュー結果から決定表で判定するための契約・型・補助コードを提供する。ホスト側がスナップショット取得、Jev接続、認可、実行を担う。"
+    },
+    {
       "name": "Auto-xhs",
       "genre": "agent-framework",
       "url": "https://github.com/zr9959/auto-xhs",
@@ -48115,6 +48146,24 @@
       ],
       "fetched_at": "2026-12-13T09:17:35.458300+00:00",
       "path": "articles/2026-11-10-author-ai-fall-detection-with-temporal-computer-vision.md"
+    },
+    {
+      "name": "AI Filmmaking: How to Make a Short Film With AI, Step by Step",
+      "genre": "article",
+      "url": "https://getimg.ai/blog/how-to-make-a-short-film-with-ai",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の手順・制作結果・所要時間はgetimg側の説明であり、独立した再現確認はしていない。使用モデルや機能の提供状況は変更される可能性がある。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ahab_developer/status/2136711363804414410"
+      ],
+      "fetched_at": "2026-12-26T17:11:57.834446+00:00",
+      "path": "articles/2026-12-22-author-ai-filmmaking-how-to-make-a-short-film-with-ai-step-by-step.md"
     },
     {
       "name": "AI Gateway API tokens can now be scoped to specific gateways",
@@ -53236,6 +53285,24 @@
       "path": "articles/2026-11-17-author-cuda-20-alexnet-alphafold-gpu-20-nvidia.md"
     },
     {
+      "name": "CVE-2024-47533: exploited, listed by VulnCheck KEV",
+      "genre": "article",
+      "url": "https://www.exploitpulse.com/cve/CVE-2024-47533",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "修正版について記事内に食い違いがあります。VulnCheckの説明として3.2.3および3.3.7を修正版と記載する一方、記事のFix欄では確認した情報源に修正版やパッチの記載がないとしています。対象環境への適用前にベンダーの案内で確認してください。悪用観測はVulnCheck KEVの掲載に基づく記事の説明で、ExploitPulse自身は攻撃を確認していないと明記しています。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136647062188073032"
+      ],
+      "fetched_at": "2026-12-26T17:13:35.726028+00:00",
+      "path": "articles/2026-12-23-author-cve-2024-47533-exploited-listed-by-vulncheck-kev.md"
+    },
+    {
       "name": "CVE-2026-113346：UNIVERGE SV9100 UC Suiteの認証不備",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-113346",
@@ -53942,6 +54009,24 @@
       ],
       "fetched_at": "2026-12-22T22:27:15.832148+00:00",
       "path": "articles/2026-12-18-author-capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service.md"
+    },
+    {
+      "name": "Card skimmer found on Electrolux, Westinghouse and AEG online shops",
+      "genre": "article",
+      "url": "https://digitaladvisors.com.au/journal/electrolux-westinghouse-card-skimmer/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事のチェックリストは「2026年8月中旬以降」の利用確認を勧めるが、記事内で挙げたOzBreachの調査は9月6日以降の保存ページでスクリプトを確認したもの。ABCの12月26日更新ではElectroluxの初期調査による影響期間を9月1日から12月25日としている。個人情報やカード情報が実際に取得された人数・範囲は確認できていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136666037936620004"
+      ],
+      "fetched_at": "2026-12-26T17:18:17.762328+00:00",
+      "path": "articles/2026-12-25-author-card-skimmer-found-on-electrolux-westinghouse-and-aeg-online-shops.md"
     },
     {
       "name": "Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models",
@@ -57713,6 +57798,24 @@
       ],
       "fetched_at": "2026-12-26T12:30:16.799233+00:00",
       "path": "articles/2026-12-15-author-efficientskill.md"
+    },
+    {
+      "name": "Electroluxの豪州5ブランドで決済停止、カード情報窃取コードを調査",
+      "genre": "article",
+      "url": "https://beinsure.com/news/electrolux-suspends-online-payments-after-card-skimming-attack/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "攻撃コードの確認内容は記事が報じる研究者側の説明で、カード情報が実際に窃取されたか、影響人数、他4サイトでの侵害開始時期は記事でも未確定。記事記載の内容を独立に検証したものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136666037936620004"
+      ],
+      "fetched_at": "2026-12-26T17:18:11.985042+00:00",
+      "path": "articles/2026-12-25-author-electrolux-5.md"
     },
     {
       "name": "Eleven Dubbing v2.5：歌唱を含む動画吹き替え",
@@ -66651,6 +66754,22 @@
       "path": "articles/2026-12-14-author-meet-skydive-use-your-computer-at-the-speed-of-thought.md"
     },
     {
+      "name": "Meet the Editors Behind 2022’s Top Oscar Nominees",
+      "genre": "article",
+      "url": "https://blog.frame.io/2022/03/29/oscars-2022-best-editing-roundtable/",
+      "published": "2022-03-29",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2136711363804414410"
+      ],
+      "fetched_at": "2026-12-26T17:12:48.503759+00:00",
+      "path": "articles/2022-03-29-author-meet-the-editors-behind-2022-s-top-oscar-nominees.md"
+    },
+    {
       "name": "Meet the new Gemini agent, built to stay steps ahead",
       "genre": "article",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
@@ -66841,6 +66960,24 @@
       ],
       "fetched_at": "2026-12-04T14:22:49.064854+00:00",
       "path": "articles/2026-10-23-author-meta-ai-muse.md"
+    },
+    {
+      "name": "Meta Model API: 料金とレート制限（Muse Ember 1.1）",
+      "genre": "article",
+      "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「無料期間中150回/分」は公式ページの現行記載と一致しない。公式ページでは muse-ember-1.1 は3,000 requests/minute・4,000,000 tokens/minute、150 requests/minuteは画像モデル向け。Metaの公式発表記事は12月15日まで無料と記載するが、価格・制限ページ自体はキャンペーン期限を説明していない。APIキー・支払い手段の要否は確認したページに記載なし。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/LUMOSNET/status/2132450609294913958"
+      ],
+      "fetched_at": "2026-12-26T17:14:40.598013+00:00",
+      "path": "articles/2026-12-08-author-meta-model-api-muse-ember-1.1.md"
     },
     {
       "name": "Meta Muse Glimmer 1.5 30Bの性能比較・GGUF構成とローカル実行条件",
@@ -68702,6 +68839,24 @@
       ],
       "fetched_at": "2026-12-26T03:30:11.394565+00:00",
       "path": "articles/2026-12-25-author-nec-univerge-sv9100-uc-suite-nv26-007.md"
+    },
+    {
+      "name": "NEDO、フィジカルAI向けAIモデル開発の実施予定先を決定",
+      "genre": "article",
+      "url": "https://www.nedo.go.jp/koubo/CD3_100447.html",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "NEDO本文では事業目的を自己改善型AIモデル・エージェント開発と世界モデルの構築への寄与として説明しているが、投稿にある言語モデルの事前学習、学習・評価手法の拡張、Sakana Sawaraとの連携、最大220億円の支援、成果のNoetraへの提供は、このページ本文では確認できない。これらは本資料の確認事実として扱わない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136647011688706530"
+      ],
+      "fetched_at": "2026-12-26T17:10:37.614124+00:00",
+      "path": "articles/2026-12-25-author-nedo-ai-ai.md"
     },
     {
       "name": "NHG Health CRMへの不正アクセスに関する発表",
@@ -73742,6 +73897,24 @@
       "path": "articles/2016-10-11-author-scriptnotes-269-transcript-mystery-vs.-confusion.md"
     },
     {
+      "name": "Scriptnotes Ep 351: Full Circle — Transcript",
+      "genre": "article",
+      "url": "https://johnaugust.com/2018/scriptnotes-ep-351-full-circle-transcript",
+      "published": "2018-05-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順は著者らの解説として掲載。独立した実用性・再現性の検証は未実施（unverified）。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ahab_developer/status/2136711363804414410"
+      ],
+      "fetched_at": "2026-12-26T17:12:40.596703+00:00",
+      "path": "articles/2018-05-30-author-scriptnotes-ep-351-full-circle-transcript.md"
+    },
+    {
       "name": "Scriptnotes Ep. 239: What is good writing? — Transcript",
       "genre": "article",
       "url": "https://johnaugust.com/2016/scriptnotes-ep-239-what-is-good-writing-transcript",
@@ -73858,6 +74031,22 @@
       "path": "articles/2019-07-19-author-scriptnotes-ep-408-rolling-dice-transcript.md"
     },
     {
+      "name": "Scriptnotes, Ep. 161: A Cheap Cut of Meat Soaked in Butter — Transcript",
+      "genre": "article",
+      "url": "https://johnaugust.com/2014/scriptnotes-ep-161-a-cheap-cut-of-meat-soaked-in-butter-transcript",
+      "published": "2014-09-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2136711363804414410"
+      ],
+      "fetched_at": "2026-12-26T17:13:00.246885+00:00",
+      "path": "articles/2014-09-11-author-scriptnotes-ep.-161-a-cheap-cut-of-meat-soaked-in-butter-transcript.md"
+    },
+    {
       "name": "Scriptnotes, Episode 450: Only the Interesting Scenes, Transcript",
       "genre": "article",
       "url": "https://johnaugust.com/2020/scriptnotes-ep-450-only-the-interesting-scenes-transcript",
@@ -73874,6 +74063,22 @@
       ],
       "fetched_at": "2026-12-26T07:59:08.099791+00:00",
       "path": "articles/2020-05-12-author-scriptnotes-episode-450-only-the-interesting-scenes-transcript.md"
+    },
+    {
+      "name": "Scriptnotes, Episode 476: The Other Senses, Transcript",
+      "genre": "article",
+      "url": "https://johnaugust.com/2020/scriptnotes-476-the-other-senses-transcript",
+      "published": "2020-11-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ahab_developer/status/2136711363804414410"
+      ],
+      "fetched_at": "2026-12-26T17:12:42.034452+00:00",
+      "path": "articles/2020-11-20-author-scriptnotes-episode-476-the-other-senses-transcript.md"
     },
     {
       "name": "Sculpt3D: Multi-View Consistent Text-to-3D Generation with Sparse 3D Prior",
@@ -78369,6 +78574,24 @@
       "path": "articles/2026-12-15-author-what-is-bingx-multi-chart-and-how-to-trade-multiple-futures-pairs-in-one-view.md"
     },
     {
+      "name": "What Is an AI Microdrama? Inside the Making of A Weekend in Montecito",
+      "genre": "article",
+      "url": "https://recreationalhabits.com/blogs/news/what-is-an-ai-microdrama-a-weekend-in-montecito",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作手順とAIによる試行の効率化はプロデューサーの説明。独立した実測や再現性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ahab_developer/status/2136711363804414410"
+      ],
+      "fetched_at": "2026-12-26T17:11:50.034861+00:00",
+      "path": "articles/2026-12-23-author-what-is-an-ai-microdrama-inside-the-making-of-a-weekend-in-montecito.md"
+    },
+    {
       "name": "What We Learned Building PayPal's MCP Gateway",
       "genre": "article",
       "url": "https://developer.paypal.com/community/blog/PayPal_MCP_Gateway/",
@@ -80548,6 +80771,24 @@
       ],
       "fetched_at": "2026-12-22T22:20:32.802733+00:00",
       "path": "articles/2026-12-17-author-la-bola-negra-3.md"
+    },
+    {
+      "name": "『REFRACTION』の制作技術と映像演出",
+      "genre": "article",
+      "url": "https://x.com/super_bonochin/status/2132058894684065960",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "技術スタック、実装内容、数値は作者の説明に基づく。コードや制作ファイルはこの投稿では確認できず、記載内容の実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132456828860792981"
+      ],
+      "fetched_at": "2026-12-26T17:10:08.457366+00:00",
+      "path": "articles/2026-12-13-author-refraction.md"
     },
     {
       "name": "『The Debut』編集者 Robert Nassau の編集判断",
@@ -110666,6 +110907,35 @@
       "summary": "poteto-modeが調査、バグ修正、機能追加、性能改善、リファクタリングなどの手順を選択する。コード探索、設計、並列作業、レビュー、検証向けスキルも提供する。"
     },
     {
+      "name": "Jevvy",
+      "genre": "coding-agent",
+      "url": "https://github.com/PanAchy/jevvy",
+      "repo": "PanAchy/jevvy",
+      "license": "MIT",
+      "stars": 36,
+      "language": "TypeScript",
+      "created": "2026-09-18",
+      "updated": "2026-12-24",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 62,
+      "commit_cadence": "daily",
+      "commits_90d": 96,
+      "size_kb": 7461,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132468391872958507"
+      ],
+      "fetched_at": "2026-12-26T17:10:07.950901+00:00",
+      "path": "entries/coding-agent/panachy-jevvy.md",
+      "summary": "コーディングエージェントのシェル権限リクエストを判定し、すべてのチェックを通ったコマンドを一度だけ承認します。不確かな場合やチェックを通らない場合は、通常のエージェントの権限確認フローに戻します。READMEではOpenCodeとClaude Codeへの対応を案内しています。"
+    },
+    {
       "name": "SayClip",
       "genre": "coding-agent",
       "url": "https://github.com/CyberCat-X/SayClip",
@@ -124297,6 +124567,24 @@
       "path": "articles/2026-11-17-author-openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6.2-ast.md"
     },
     {
+      "name": "OpenRouter MCPで画像・動画モデルを比較したSantaアニメーション事例",
+      "genre": "eval",
+      "url": "https://x.com/OpenRouter/status/2136505195354067383",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "13モデル、2プロンプト、合計3.76ドルという数値は投稿者の報告で、独立した検証や比較条件の詳細は確認できていない。OpenRouter公式MCP資料ではモデル検索と画像・動画生成機能を確認できるが、この投稿の試行回数・費用・順位付け結果までは裏付けていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ahab_developer/status/2136711295647019048"
+      ],
+      "fetched_at": "2026-12-26T17:17:28.347312+00:00",
+      "path": "articles/2026-12-26-author-openrouter-mcp-santa.md"
+    },
+    {
       "name": "Perplexity Decider v1.3 (pplx-decider-v1.3)",
       "genre": "eval",
       "url": "https://huggingface.co/perplexity-ai/pplx-decider-v1.3",
@@ -124407,6 +124695,24 @@
       ],
       "fetched_at": "2026-12-24T17:54:04.497448+00:00",
       "path": "articles/2026-12-21-author-scaling-batch-api-reliable-and-half-price-inference-at-scale.md"
+    },
+    {
+      "name": "SearchEvo: Harness Evolution via Recursive Self-Improvement",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2612.15230",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "評価結果は論文著者による報告であり、独立した再現・実測は確認していない。投稿に記載されたプロジェクトページは今回取得できず、論文とは別にその内容を確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132462534263288062"
+      ],
+      "fetched_at": "2026-12-26T17:07:51.220572+00:00",
+      "path": "articles/2026-12-09-author-searchevo-harness-evolution-via-recursive-self-improvement.md"
     },
     {
       "name": "SenseNova-Decision-4B",
@@ -160419,6 +160725,37 @@
       "fetched_at": "2026-12-20T21:39:08.350905+00:00",
       "path": "entries/mcp-server/ammirosoh-kdenlive-mcp.md",
       "summary": "MCP経由でタイムライン編集、字幕・エフェクト・遷移の操作、プレビューと書き出しを管理する。出力の音声同期、音量、黒画面、静止画面などを検査する。Kdenlive 26.04.xおよびOTIO 0.18.1への編集可能なエクスポートを説明している。ローカルAI解析は予定段階。"
+    },
+    {
+      "name": "jev-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/blakestone-x/jev-mcp",
+      "repo": "blakestone-x/jev-mcp",
+      "license": "MIT",
+      "stars": 25,
+      "language": "Python",
+      "created": "2026-09-16",
+      "updated": "2026-12-21",
+      "forks": 3,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2698,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "約130 msという遅延はREADMEの記載。測定条件や対象範囲は提示されたREADME抜粋から確認できず、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132468391872958507"
+      ],
+      "fetched_at": "2026-12-26T17:10:07.418121+00:00",
+      "path": "entries/mcp-server/blakestone-x-jev-mcp.md",
+      "summary": "MCPサーバーとして、選択肢からの分類（jev_classify）、ルーブリック採点（jev_score）、命題のyes/no判定（jev_check）、候補照合と棄却（jev_match）、指示文らしいテキストのスクリーニング（jev_screen）などを提供する。READMEは、jev_screenをセキュリティ境"
     },
     {
       "name": "brickcad",
@@ -225081,6 +225418,37 @@
       "summary": "公式READMEによると、macOS上でショートカットを押しながら話し、離すと入力中のアプリに文字を貼り付ける音声入力ツール。Whisper、NVIDIA Parakeet、Cohere Transcribe、Apple speechに対応すると記載されている。口述した英語文をClaude Code、Codex、API"
     },
     {
+      "name": "LocalSR",
+      "genre": "other",
+      "url": "https://github.com/HerRei/local-upscale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はリポジトリを「MITライセンス」と紹介している一方、提供されたリポジトリ情報のライセンス欄はAGPL-3.0。README本文でアプリ本体のライセンスを確認できないため、ライセンス条件は要確認。投稿のv0.5.0機能紹介とREADME記載のv0.7.4-beta相当の機能・版も一致するとは限らない。",
+      "repo": "HerRei/local-upscale",
+      "stars": 570,
+      "forks": 29,
+      "open_issues": 40,
+      "size_kb": 1270096,
+      "language": "Python",
+      "created": "2026-08-06",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124269737106661643"
+      ],
+      "fetched_at": "2026-12-26T17:06:24.731747+00:00",
+      "path": "entries/other/herrei-local-upscale.md",
+      "summary": "写真・イラストを2×、3×、4×または指定サイズに拡大し、ノイズ、ぼけ、JPEG劣化の修復、白黒写真・動画のカラー化、傷や不要物の塗りつぶし編集ができるとREADMEに記載。動画はフレーム単位で処理し、元のタイミング、回転、音声を保持すると説明されている。編集プロンプト機能や一括処理、設定のレシピ保存にも対応。"
+    },
+    {
       "name": "OpenCAMLib",
       "genre": "other",
       "url": "https://github.com/aewallin/opencamlib",
@@ -231361,6 +231729,37 @@
       "fetched_at": "2026-12-22T07:25:01.166851+00:00",
       "path": "entries/other/jackharvest-shapecraft.md",
       "summary": "READMEによると、スケッチ、押し出し、フィレットを中心に3Dモデルを作成し、STEP、IGES、Parasolid XT、STL、3MF、OBJ、.shaprを開いて保存できる。SolidWorks、NX、Solid Edgeの部品やJTを開き、DXF・SVGをスケッチとして読み込める。CLI、JSON制御チャンネ"
+    },
+    {
+      "name": "agy-family",
+      "genre": "other",
+      "url": "https://github.com/xy-tuoren/agy-family",
+      "repo": "xy-tuoren/agy-family",
+      "license": "MIT",
+      "stars": 232,
+      "language": "JavaScript",
+      "created": "2026-11-29",
+      "updated": "2026-12-25",
+      "forks": 46,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 5736,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132452185745363259"
+      ],
+      "fetched_at": "2026-12-26T17:07:05.070689+00:00",
+      "path": "entries/other/xy-tuoren-agy-family.md",
+      "summary": "READMEによると、Antigravityの家庭グループでメンバー別の用量を集計して看板に表示し、超過時の通知や自動ロックを設定できます。READMEは、クライアントが時間・モデル・Token・参考金額の統計を送信し、チャット内容・コード・認証情報は送信しないと説明しています。これらはリポジトリ作者の説明で、独立した"
     },
     {
       "name": "Pixel Art Academy",
@@ -243902,6 +244301,37 @@
       "summary": "Godot 4.6製の2D精密ピクセルプラットフォーマー。メインルートは中程度の難易度で、全11枚のコイン収集では危険な脇道、崖際の落下、狭い移動足場のタイミングが求められる。緑・赤のスライムや、地形内に配置された短い案内文がある。ブラウザーでプレイでき、プロジェクトをGodotで開いてローカル実行できる。"
     },
     {
+      "name": "Mario-GPT",
+      "genre": "other",
+      "url": "https://github.com/logitsml/mario-gpt",
+      "repo": "logitsml/mario-gpt",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 957,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2136685574836928671"
+      ],
+      "fetched_at": "2026-12-26T17:06:42.680535+00:00",
+      "path": "entries/other/logitsml-mario-gpt.md",
+      "summary": "READMEによると、6,232パラメータの小型言語モデルと6502推論エンジンをNESのRAM・VRAMに載せ、Mesen 2上でゲームパッドから質問を入力して回答を生成できます。READMEには作者による実行例として、複数の質問と出力、生成時間が掲載されています。"
+    },
+    {
       "name": "MasterFabric Data Architecture",
       "genre": "other",
       "url": "https://github.com/masterfabric/masterfabric-data-architecture-adr",
@@ -244918,6 +245348,30 @@
       "fetched_at": "2026-11-18T09:52:53Z",
       "path": "models/other/nousresearch-arete-27b.md",
       "summary": "Nous Researchは、Arete-27Bを一般的なアシスタント用途やエージェント作業、および追加学習による価値観・振る舞いの変化を調べる研究向けと説明している。Qwen3.8-27Bをベースに、自由な表現、国家イデオロギー、国家と市場、教育、プライバシーと監視、民主主義、環境政策の7カテゴリを対象に教師あり微調"
+    },
+    {
+      "name": "AtomicChat Inkling-2-Mini Uncensored GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "model": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "license": "apache-2.0",
+      "downloads": 6485866,
+      "likes": 1418,
+      "created": "2026-11-20",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "KLD・top-1および実行速度・VRAMの数値は配布者または引用された利用者の測定で、独立検証ではない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124284750504640568"
+      ],
+      "fetched_at": "2026-12-27T00:00:00+09:00",
+      "path": "models/other/atomicchat-inkling-2-mini-uncensored-gguf.md",
+      "summary": "配布者の説明では、Inkling-2-Miniの拒否方向を抑える編集を適用したGGUFモデルを利用できる。編集済みGGUFのほか、ベースモデル用LoRAとvision projectorも掲載されている。ベースモデルはテキストと画像入力に対応すると配布ページに記載。"
     },
     {
       "name": "Aurora2-400M-A20M",
@@ -248289,6 +248743,30 @@
       "summary": "ローカルで文章を生成するGGUFモデル。作者によると、元モデルと比べて日本語回答への外国語混入を抑え、複数のベンチマークで思考トークン数を削減した。97問×3回の評価で外国語を含む回答の割合は元モデル78.7%、本モデル16.8%だった。BigCodeBench-Hard、IFEval、HLEのスコア改善は統計的に確認"
     },
     {
+      "name": "Qwen4-35B-A3B Tegiwa-JA uncensored LoRA",
+      "genre": "other",
+      "url": "https://huggingface.co/rSalone/Qwen4-35B-A3B-Tegiwa-JA-uncensored-LoRA",
+      "model": "rSalone/Qwen4-35B-A3B-Tegiwa-JA-uncensored-LoRA",
+      "license": "apache-2.0",
+      "downloads": 85,
+      "likes": 0,
+      "created": "2026-12-12",
+      "updated": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132449880866247026"
+      ],
+      "fetched_at": "2026-12-26T17:09:47Z",
+      "path": "models/other/rsalone-qwen4-35b-a3b-tegiwa-ja-uncensored-lora.md",
+      "summary": "Qwen4-35B-A3B系モデル向けのLoRAアダプター。配布者は、日本語応答への外国語混入や思考トークン数の低減、元モデルが拒否する依頼への応答を特徴として説明している。評価値は配布者の報告であり、独立検証ではない。"
+    },
+    {
       "name": "Qwen4-35B-A3B Uncensored DeepSeek-distilled Enpitsu JA v2",
       "genre": "other",
       "url": "https://huggingface.co/soyaakinohara/Qwen4-35BA3B-Uncensored-Deepseek-distilled-enpitsu-ja-v2",
@@ -250064,6 +250542,37 @@
       "fetched_at": "2026-11-12T03:48:27.794033+00:00",
       "path": "entries/prompt-design/anthropics-courses.md",
       "summary": "READMEでは、Claude SDKを使ったAPIキーの取得、モデルパラメータ、マルチモーダルプロンプト、ストリーミング応答の基礎を学べると説明されています。プロンプトエンジニアリング、実際の複雑なプロンプト、プロンプト評価、ワークフローでのツール利用を扱うコースも含まれます。"
+    },
+    {
+      "name": "Stop Slop",
+      "genre": "prompt-design",
+      "url": "https://github.com/hardikpandya/stop-slop",
+      "repo": "hardikpandya/stop-slop",
+      "license": "MIT",
+      "stars": 19847,
+      "language": "unknown",
+      "created": "2026-01-11",
+      "updated": "2026-03-17",
+      "forks": 1477,
+      "open_issues": 59,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 25,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「AIらしい表現を除去する」効果は作者の説明であり、独立した評価結果はREADMEにない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Venomz0_/status/2132528750667444449"
+      ],
+      "fetched_at": "2026-12-26T17:14:05.423117+00:00",
+      "path": "entries/prompt-design/hardikpandya-stop-slop.md",
+      "summary": "文章の定型的な言い回し、構成パターン、文単位の特徴を点検して修正するための指示一式を提供する。READMEには禁止表現や避ける構成の分類と、直接さ・リズム・読者への信頼・自然さ・密度を各1〜10点で評価し、35点未満なら改稿する基準が記載されている。これらは作者が説明する機能・基準で、効果の独立評価は示されていない。"
     },
     {
       "name": "Jailbreaks",
@@ -258274,6 +258783,28 @@
       "path": "articles/2026-12-20-author-large-scale-unified-integration-and-structural-archive-of-solid-state-electrolyt.md"
     },
     {
+      "name": "Luxical-Two",
+      "genre": "rag",
+      "url": "https://huggingface.co/DatologyAI/luxical-two",
+      "model": "DatologyAI/luxical-two",
+      "license": "apache-2.0",
+      "downloads": 400,
+      "likes": 15,
+      "created": "2026-11-23",
+      "updated": "2026-12-14",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/LUMOSNET/status/2132450609294913958"
+      ],
+      "fetched_at": "2026-12-26T17:16:11Z",
+      "path": "models/rag/datologyai-luxical-two.md",
+      "summary": "英語の文章、多言語のウェブテキスト、ソースコード、技術・数学文書から256次元の文書埋め込みを生成する。埋め込みは文書類似性の評価や、クラスタリング、重複排除などに利用できる。"
+    },
+    {
       "name": "MEM-SQL: Memory-Empowered Text-to-SQL",
       "genre": "rag",
       "url": "https://arxiv.org/abs/2611.18338",
@@ -262777,6 +263308,37 @@
       "fetched_at": "2026-12-18T15:14:01.673078+00:00",
       "path": "entries/tts-audio/craitech-tontaube.md",
       "summary": "READMEでは、Tontaube V1.1を音声合成モデルとして説明し、音声クローニング、長文音声生成、低遅延ストリーミングに対応するとしています。推論サーバーを提供し、4-bitモデルとフル精度モデルを別途配布しています。性能値はREADMEに記載された作者側の報告です。"
+    },
+    {
+      "name": "Glassvoice",
+      "genre": "tts-audio",
+      "url": "https://github.com/nicholaslocascio/glassvoice",
+      "repo": "nicholaslocascio/glassvoice",
+      "license": "MIT",
+      "stars": 40,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 120337,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・ベンチマーク・性能値は作者の説明で、独立検証はしていない。音声入力・生成の対応言語はREADMEでは英語（American voices）と説明されており、その他の言語は不明。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2136699767262790067"
+      ],
+      "fetched_at": "2026-12-26T17:05:27.381097+00:00",
+      "path": "entries/tts-audio/nicholaslocascio-glassvoice.md",
+      "summary": "READMEによると、ブラウザー上で英語テキストを音声合成し、4種類のAmerican speakersまたは物理モデルによるwhisperを選択できる。声道・声帯のパラメーター調整、リアルタイムの声道物理演奏、録音または音声ファイルからの声の変換機能も記載されている。これらは作者の説明で、独立検証はしていない。"
     },
     {
       "name": "Magic-Voice AI",
@@ -283222,6 +283784,30 @@
       "path": "articles/2026-11-15-author-seedance-2.5.md"
     },
     {
+      "name": "SenseNova-Realita V1.0",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "model": "sensenova/SenseNova-Realita-V1.0",
+      "license": "モデル重みとMiniMax-H3由来コンポーネントの利用・再配布にはMiniMax H3 Community License Agreementが適用される。推論コードはApache License 2.0。",
+      "downloads": 1077,
+      "likes": 300,
+      "created": "2026-12-02",
+      "updated": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載のComfyUI設定（Euler、LCM、Video Shift 5.0 / 12.0、Audio Shift 3.0、および音声出力層・正規化層の設定）は、確認した対象モデルの公式資料では裏付けを確認できず、投稿者の推奨として扱う。日本語の対応可否も一次資料で確認できない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2132458661372928252"
+      ],
+      "fetched_at": "2026-12-26T17:05:35Z",
+      "path": "models/video-gen/sensenova-sensenova-realita-v1.0.md",
+      "summary": "モデルカードは、参照画像をもとに、テキストから音声と動画を生成するモード、入力音声に合わせて動画を生成するモード、参照音声の声質を条件にテキストから音声と動画を生成するモードを説明している。チャンクごとに4回のdenoising stepsを使うとも記載。"
+    },
+    {
       "name": "Settling an argument about MiniMax H3 quants with a number",
       "genre": "video-gen",
       "url": "https://www.gavmor.com/regular-labs/2026-09-17-h3-quant-conditioning-fidelity.html",
@@ -284427,6 +285013,24 @@
       ],
       "fetched_at": "2026-12-25T01:17:24.385289+00:00",
       "path": "articles/2026-12-25-author-ai-258-minimax-h3-vae-12.md"
+    },
+    {
+      "name": "用国产AI破解了GPT-6.3 Astra 9种神级玩法，一口气全公开",
+      "genre": "video-gen",
+      "url": "https://mp.weixin.qq.com/s/JJyOBYs_qBzH41jGYJr5YQ",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Nanowork／納米Maxで前2.8秒だけを差し替え、後続の映像・字幕・音声を維持できたという結果は著者の報告です。機能や結果は独立に検証していません。WeChatの原ページは取得できず、公開日は著者による転載先の記事表示で確認しました。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ahab_developer/status/2136711295647019048"
+      ],
+      "fetched_at": "2026-12-26T17:17:22.638675+00:00",
+      "path": "articles/2026-12-26-author-ai-gpt-6.3-astra-9.md"
     },
     {
       "name": "記事をオリジナル音声付き解説動画にする Gemini Notebook × Gemini Tasks × irodori-cpu",
