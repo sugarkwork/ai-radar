@@ -1,5 +1,5 @@
 {
-  "count": 9730,
+  "count": 9753,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -7946,6 +7946,37 @@
       "summary": "Blenderアドオンとして、ボーンの位置や回転にバネ状の動的効果を加えます。親ボーンを動かすと子ボーンが弾むように動くとREADMEは説明しています。"
     },
     {
+      "name": "Hi3D v1.0",
+      "genre": "3d-motion",
+      "url": "https://github.com/hi3d-official/Hi3Dv1.0",
+      "repo": "hi3d-official/Hi3Dv1.0",
+      "license": "unknown",
+      "stars": 837,
+      "language": "Python",
+      "created": "2026-10-16",
+      "updated": "2026-10-23",
+      "forks": 80,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 9,
+      "size_kb": 13502,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub APIで不明。1536³設定は96 GB NVIDIA H20でのみ検証済みで、小容量GPUでの実行可能性や必要メモリは未確立。README記載の機能・比較結果は独立した実機検証ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132922390489584119"
+      ],
+      "fetched_at": "2026-12-26T07:39:31.402533+00:00",
+      "path": "entries/3d-motion/hi3d-official-hi3dv1.0.md",
+      "summary": "同一物体の参照画像と粗いメッシュを入力し、形状を高解像度に精細化する推論用プロジェクト。APIとCLIで実行でき、出力はgeometry-onlyのtrimesh.Trimesh。対応解像度は512、1024、1536。学習コードと論文の評価ツールは含まれない。READMEの説明では、1536³は疎な抽出グリッドの解像"
+    },
+    {
       "name": "CraftsMan3D",
       "genre": "3d-motion",
       "url": "https://github.com/HKUST-SAIL/CraftsMan3D",
@@ -15421,6 +15452,37 @@
       "fetched_at": "2026-12-20T21:38:03.929712+00:00",
       "path": "entries/3d-motion/isaacrowntree-color-grade-ai.md",
       "summary": "映像フレームを分析して補正用の .cube 3D LUTを生成する。参照画像に合わせたショット補正、クリップ全体のサンプリング、ブラウザでの補正プレビューとLUT書き出しにも対応すると作者は説明している。DaVinci ResolveとAdobe Premiere Proでの適用手順が掲載されている。"
+    },
+    {
+      "name": "Motion Remix",
+      "genre": "3d-motion",
+      "url": "https://github.com/MaksZeD/motion-remix",
+      "repo": "MaksZeD/motion-remix",
+      "license": "MIT",
+      "stars": 51,
+      "language": "Python",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 13805,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿抜粋はAstraが32本の動画から104クリップを選んで混剪したと述べるが、対象リポジトリのREADMEは画像フォルダからモーションシーケンスを生成する説明であり、Astra連携や動画選択機能を記載していない。 元投稿の「GPT-6.3 Astraによる動画の選択・混剪」とREADMEの機能説明は一致しない。READMEが説明するのは画像フォルダからのモーションシーケンス生成で、Astra連携や32本の動画からの選択機能は記載されていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/wquguru/status/2133100376341582130"
+      ],
+      "fetched_at": "2026-12-26T07:46:20.939990+00:00",
+      "path": "entries/3d-motion/makszed-motion-remix.md",
+      "summary": "画像フォルダから、キネティックタイポグラフィ、検索バー、プリントのスタック、グラデーションのアウトロを含む29.48秒のモーションシーケンスを生成する。Pythonで各フレームを描画し、C++レンダラーでスタジオを描画、FFmpegで1920×1080・25fpsのMP4を書き出す。画像、テキスト、配色、音声、フレーム"
     },
     {
       "name": "Tressform",
@@ -43258,6 +43320,24 @@
       "summary": "2026-11-09取得の第三者ボット配布ページの説明: Grok Botの使用量、増加・スパイク・ループをダッシュボードで監視し、ワンタップの節約提案を示すと配布ページに記載。リンクや資料の保存ボットではない。"
     },
     {
+      "name": "TRAE Agent Team と Agent Flow の機能・ワークフロー解説",
+      "genre": "agent-framework",
+      "url": "https://www.gate.com/news/detail/trae-agent-team-launches-super-agent-coordinates-four-role-types-agent-flow-26282272",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明は記事がTRAE公式説明や第三者報道に基づくとしているが、該当する公式文書や報道への直接リンクは記事内に示されていない。機能と効果は記事の記述として扱い、独立検証済みとは扱わない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/StanXheX/status/2133095986201567551"
+      ],
+      "fetched_at": "2026-12-26T07:46:16.623184+00:00",
+      "path": "articles/2026-12-15-author-trae-agent-team-agent-flow.md"
+    },
+    {
       "name": "Taxonomy of multi-agent design patterns, anti-patterns, and lessons from manufacturing",
       "genre": "agent-framework",
       "url": "https://aws.amazon.com/blogs/machine-learning/taxonomy-of-multi-agent-design-patterns-anti-patterns-and-lessons-from-manufacturing/",
@@ -46743,6 +46823,24 @@
       "path": "articles/2026-12-21-author-an-openai-employee-let-experimental-eim1-agents-online-and-things-took-a-bizarre-70dac89e84.md"
     },
     {
+      "name": "An update on Blueprints and the path to UE6",
+      "genre": "article",
+      "url": "https://www.unrealengine.com/news/an-update-on-blueprints-and-the-path-to-ue6",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "FortniteのBlueprint変換はEpicが報告したプロトタイプで、記事公開時点でも性能・メモリ使用量・アーキテクチャの検証を進めている。一般のUE5プロジェクトでの変換コストや自動化の実用性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/UnrealEngineJP/status/2123980289534009475"
+      ],
+      "fetched_at": "2026-12-26T07:44:56.850081+00:00",
+      "path": "articles/2026-11-20-author-an-update-on-blueprints-and-the-path-to-ue6.md"
+    },
+    {
       "name": "An update on OpenAI’s approach to safety cases",
       "genre": "article",
       "url": "https://openai.com/index/openai-safety-cases-update/",
@@ -47284,6 +47382,24 @@
       ],
       "fetched_at": "2026-12-23T06:33:56.859554+00:00",
       "path": "articles/2026-12-22-author-anymatix-1.2-ui.md"
+    },
+    {
+      "name": "Apache Airflow AwsAuthManager の一括認可で entity_id=None のとき entityId が欠落する問題",
+      "genre": "article",
+      "url": "https://github.com/apache/airflow/issues/78961",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "不具合の再現・影響範囲および修正案の有効性は独立検証していない。issue本文では修正PRの提出希望が述べられているが、このページ上ではPRや修正の完了を確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/samtagon38824/status/2132904753516712131"
+      ],
+      "fetched_at": "2026-12-26T07:43:45.810242+00:00",
+      "path": "articles/2026-12-14-author-apache-airflow-awsauthmanager-entity_id-none-entityid.md"
     },
     {
       "name": "Apache Roller CVE-2026-134176：インストーラーのページタイトルを介した式言語インジェクション",
@@ -54901,6 +55017,24 @@
       "path": "articles/2026-12-18-author-gpt-6.3-astra.md"
     },
     {
+      "name": "GPT-6.3 Astraによる細断書類の再構成デモ",
+      "genre": "article",
+      "url": "https://x.com/thijs/status/2132926162313920640",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「4枚を約20分で完全に再構成した」という結果は投稿者の報告で、独立した再現確認は確認できていない。入力画像や完全な手順も確認できず、同じ結果を再現できるかは不明。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bluequbit/status/2132935906709614822"
+      ],
+      "fetched_at": "2026-12-26T07:37:20.912663+00:00",
+      "path": "articles/2026-12-15-author-gpt-6.3-astra.md"
+    },
+    {
       "name": "GPT-6.3 Astraに猫の動画を見せ、鳴き声や口の動き、仕草からセリフを想像させる投稿",
       "genre": "article",
       "url": "https://twitter.com/wtfdivyanshh/status/2133642691808579778/video/1",
@@ -59592,6 +59726,24 @@
       "path": "articles/2026-10-23-lniosytest-kiro.md"
     },
     {
+      "name": "Kling 4.5 Preview: 長尺動画・複雑な演出・多言語音声の新機能紹介",
+      "genre": "article",
+      "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "仕様と効果はKling公式記事の説明に基づく。記事内に独立した性能検証結果は示されておらず、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132928430295679197"
+      ],
+      "fetched_at": "2026-12-26T07:49:15.704800+00:00",
+      "path": "articles/2026-12-14-author-kling-4.5-preview.md"
+    },
+    {
       "name": "Kling 4.5 Previewが全クリエイター向けに正式公開された",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2133343944448860565",
@@ -62188,6 +62340,24 @@
       ],
       "fetched_at": "2026-12-04T11:38:40.762394+00:00",
       "path": "articles/2026-11-08-author-minimax-h3.md"
+    },
+    {
+      "name": "MiniMax H3向けTemporal Upscaler V2の3-pass構成と実行設定",
+      "genre": "article",
+      "url": "https://x.com/hiwise_aigc/status/2132850978860974434",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "3-pass構成、7.49–7.62 GBのピークVRAM、処理時間、画質比較は投稿者の報告で、独立した再現確認はできていない。投稿本文には各モデル・LoRAの配布元や版、ワークフローJSON、実行環境の詳細がなく、同条件での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2132902500680466540"
+      ],
+      "fetched_at": "2026-12-26T07:44:38.325738+00:00",
+      "path": "articles/2026-12-15-author-minimax-h3-temporal-upscaler-v2-3-pass.md"
     },
     {
       "name": "MiniMax-H3-Imageで線画化・着色する手順",
@@ -69774,6 +69944,24 @@
       "path": "articles/2026-06-19-author-the-take-home-test-ai-agent-driven-cloud-account-compromise-through-poisoned-cod.md"
     },
     {
+      "name": "The Top 100 AI Papers in 2026",
+      "genre": "article",
+      "url": "https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事ページの一覧本文を直接取得できず、選定基準・順位付けの詳細は確認できない。Gated DeltaNet-2の手法と評価結果は論文著者の報告であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ahatamiz1/status/2132970236165202246"
+      ],
+      "fetched_at": "2026-12-26T07:36:44.600424+00:00",
+      "path": "articles/2026-12-15-author-the-top-100-ai-papers-in-2026.md"
+    },
+    {
       "name": "The Ultimate LoRA Training Guide for KREA2",
       "genre": "article",
       "url": "https://promptdexter.com/blog/krea2-lora-training-guide",
@@ -76530,6 +76718,24 @@
       "path": "articles/2026-11-14-author-session.md"
     },
     {
+      "name": "宝玉：目标、验收、改进を軸にしたAgent自動化の進め方",
+      "genre": "article",
+      "url": "https://x.com/dotey/status/2123667995570413718",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Agentの実用性や品質向上の効果は著者の説明であり、独立した実測・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123959614874026316"
+      ],
+      "fetched_at": "2026-12-26T07:47:34.078262+00:00",
+      "path": "articles/2026-11-20-author-agent.md"
+    },
+    {
       "name": "実機SCC音源のウェーブテーブル切り替えノイズを抑える試み",
       "genre": "article",
       "url": "https://x.com/yuzokoshiro/status/2133215663078637932",
@@ -77419,6 +77625,22 @@
       ],
       "fetched_at": "2026-12-24T08:32:37.776080+00:00",
       "path": "articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md"
+    },
+    {
+      "name": "生成AI研究室(209) ComfyUI v0.49.0——Seamless Tiling、Chatノード、CUDA graphsなどの変更点解説",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/16/genai-lab-209-comfyui-v0-49-0-dec-15-45-commits-after-v0-48-0-seamless-tiling-nodes-support-minimax-h3-core-chat-and-chat-input-nodes-one-run-one-turn-cuda-graphs-ltxav-qwen-image-2-1-krea2-direct3d-v/",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132949632976363932"
+      ],
+      "fetched_at": "2026-12-26T07:34:34.349472+00:00",
+      "path": "articles/2026-12-16-author-ai-209-comfyui-v0.49.0-seamless-tiling-chat-cuda-graphs.md"
     },
     {
       "name": "生成AI研究室(212) Plato’s Key 続報——MiniMax H3用 Qwen4-35B-A3B文章エンコーダv5の仕組みと作者検証",
@@ -94745,6 +94967,37 @@
       "fetched_at": "2026-12-21T04:23:31.397577+00:00",
       "path": "entries/coding-agent/arpitg1304-robotics-agent-skills.md",
       "summary": "READMEによると、Claude CodeプラグインまたはSKILL.mdを読めるエージェント向けに、ROS 1/ROS 2、認識、テスト、デプロイ、セキュリティ、ロボット学習、シミュレーションなどのロボティクス知識スキルを提供する。実験的な「Code as policy」では、エージェントが名前付きの確認ステップを"
+    },
+    {
+      "name": "Skills Manager",
+      "genre": "coding-agent",
+      "url": "https://github.com/yibie/skills-manager",
+      "repo": "yibie/skills-manager",
+      "license": "MIT",
+      "stars": 481,
+      "language": "Swift",
+      "created": "2026-04-05",
+      "updated": "2026-12-23",
+      "forks": 46,
+      "open_issues": 0,
+      "commits_30d": 27,
+      "commit_cadence": "daily",
+      "commits_90d": 47,
+      "size_kb": 72815,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではskills.sh検索にオフラインキャッシュを使うと説明されているため、検索全体がオフラインで利用できるとは確認できない。LLMサンドボックスの利用にはClaude、OpenAI、OpenRouter、Ollama、LM Studioのいずれかを使うとされるが、各プロバイダーの接続条件や料金はREADMEからは分からない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2132929940412842021"
+      ],
+      "fetched_at": "2026-12-26T07:38:16.132708+00:00",
+      "path": "entries/coding-agent/yibie-skills-manager.md",
+      "summary": "ローカルのスキルライブラリをCollectionsに整理し、Claude Code、Codex、Cursor、Gemini CLIなどのエージェントや個別プロジェクトで利用するためのmacOSアプリ。READMEには、skills.shの検索、8言語の要約表示、LLMサンドボックスでの試用、インストール、エージェント別"
     },
     {
       "name": "qiaomu-seo",
@@ -113440,6 +113693,42 @@
       "path": "articles/2026-11-16-author-bv-sala-savings-layer-verifiable-measurement-of-cost-savings-in-large-language-m.md"
     },
     {
+      "name": "Benchmark Factory: Agentic Benchmark Creation via Dataset Curation and Label-Free Quality Anchors",
+      "genre": "eval",
+      "url": "https://academy.dair.ai/papers/benchmark-factory-agentic-benchmark-creation-via-dataset-curation-and-label-free-2611.18890",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者らは単一組織の5つの開発者コホートで評価したと報告。専門家レビューは30件の小規模サンプルで、未記述の要件を含むタスクなどの限界も本文に記載されている。記事の手順を他のコードベースで再現した独立確認はない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123959614874026316"
+      ],
+      "fetched_at": "2026-12-26T07:48:35.339516+00:00",
+      "path": "articles/2026-11-13-author-benchmark-factory-agentic-benchmark-creation-via-dataset-curation-and-label-free-77b64ec54ebb7c44.md"
+    },
+    {
+      "name": "Benchmark Factory: Agentic Benchmark Creation via Dataset Curation and Label-Free Quality Anchors",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2611.18890",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者らの報告では5つの開発者コホートで評価し、未使用構成の順位比較10件中9件が期待方向だった。品質基準の通過は妥当性の必要条件であって十分条件ではなく、タスクの不明確さなど人手確認が残る。結果は論文内の実験報告であり、独立検証ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123959614874026316"
+      ],
+      "fetched_at": "2026-12-26T07:48:26.321748+00:00",
+      "path": "articles/2026-11-13-author-benchmark-factory-agentic-benchmark-creation-via-dataset-curation-and-label-free.md"
+    },
+    {
       "name": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
       "genre": "eval",
       "url": "https://arxiv.org/abs/2612.39366",
@@ -122447,6 +122736,24 @@
       "fetched_at": "2026-12-23T11:52:25.518109+00:00",
       "path": "entries/finance-quant/wafaa-alhayek-masroufi.md",
       "summary": "銀行明細の取り込み、支出分類、低信頼度の項目の確認、繰り返し支出の検出を行う。作者によれば、Jevは分類などの判断を担当し、パターン検出は算術処理で行う。確認済みの店舗分類はモデルで上書きしない。"
+    },
+    {
+      "name": "Predictions, Supercharged: Introducing the Predict Protocol",
+      "genre": "finance-quant",
+      "url": "https://predict.fun/news/predictions-supercharged-introducing-the-predict-protocol",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "取引速度、約定成功率、ガス消費、耐性、ghost fill対策などの効果はPredictによる説明であり、独立した実測・検証は確認していない。記事では独自Combo作成と早期cash outは「Soon」とされ、今回の提供状況はこの記事から確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TC8880/status/2132887404826755560"
+      ],
+      "fetched_at": "2026-12-26T07:47:11.089787+00:00",
+      "path": "articles/2026-12-15-author-predictions-supercharged-introducing-the-predict-protocol.md"
     },
     {
       "name": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
@@ -145245,6 +145552,37 @@
       "fetched_at": "2026-12-25T08:38:13.419010+00:00",
       "path": "entries/mcp-server/crawlseo-crawlseo.md",
       "summary": "Search Consoleのクリック数・表示回数・掲載順位、Google AI検索の指標、サイトクロール結果、Core Web Vitalsを集約する。MCP経由でClaudeやCursorからデータを読み取れる。MCPの操作は読み取り専用と説明されている。"
+    },
+    {
+      "name": "AutoCAD MCP Pro",
+      "genre": "mcp-server",
+      "url": "https://github.com/U-C4N/Autocad-MCP",
+      "repo": "U-C4N/Autocad-MCP",
+      "stars": 713,
+      "forks": 138,
+      "open_issues": 0,
+      "size_kb": 14150,
+      "language": "Python",
+      "created": "2026-04-27",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 25,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132914735637225730"
+      ],
+      "fetched_at": "2026-12-26T07:41:19.069641+00:00",
+      "path": "entries/mcp-server/u-c4n-autocad-mcp.md",
+      "summary": "AIエージェント向けにAutoCAD図面を作成・編集するMCPサーバー。Windowsでは起動中または新規起動したAutoCADを操作し、macOS/LinuxではAutoCADなしでDXFを編集できる。READMEには機械部品、建築平面図、P&IDの作例と、作図、要件検証、批評、修正、納品のワークフローが掲載されてい"
     },
     {
       "name": "Open Reality",
@@ -169147,6 +169485,37 @@
       "summary": "**プロセス内で動く分析用SQLデータベース**。サーバーを立てず、Python/R/Java/Node/WASM から埋め込みで使う。列指向＋ベクトル化実行で、集計クエリが速い。"
     },
     {
+      "name": "qBittorrent",
+      "genre": "other",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "repo": "qbittorrent/qBittorrent",
+      "license": "unknown",
+      "stars": 43099,
+      "language": "C++",
+      "created": "2012-02-04",
+      "updated": "2026-12-26",
+      "forks": 5120,
+      "open_issues": 2833,
+      "commits_30d": 75,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 346260,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が述べる検索機能、リモート管理、広告の有無、および具体的なインストール・設定手順は添付READMEで確認できていない。ライセンスはREADMEがCOPYINGを参照しているが、その内容は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2132887159053209959"
+      ],
+      "fetched_at": "2026-12-26T07:47:11.814287+00:00",
+      "path": "entries/other/qbittorrent-qbittorrent.md",
+      "summary": "C++/Qtで実装されたBitTorrentクライアント。READMEはUnicode対応と多くの機能を備えると説明している。投稿者は高速ダウンロード、内蔵検索、リモート管理、広告なしを述べているが、これらの個別機能は添付READMEでは確認できていない。"
+    },
+    {
       "name": "daisyUI 5",
       "genre": "other",
       "url": "https://github.com/saadeghi/daisyui",
@@ -180400,6 +180769,37 @@
       "summary": "話者ダイアライゼーションを行うPythonツールキット。事前学習済みパイプラインを使い、音声中の話者ごとの発話区間を出力できる。README記載のベンチマークや性能評価はプロジェクト側の報告であり、ここで独立検証したものではない。"
     },
     {
+      "name": "NectarLink",
+      "genre": "other",
+      "url": "https://github.com/thtbee/nectarlink",
+      "repo": "thtbee/nectarlink",
+      "license": "GPL-3.0",
+      "stars": 10890,
+      "language": "Rust",
+      "created": "2026-10-04",
+      "updated": "2026-12-26",
+      "forks": 841,
+      "open_issues": 57,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 186742,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明に基づく登録で、機能の実機動作は独立確認していない。READMEではアプリのライセンスを GPL-3.0-or-later、Coreを MPL-2.0 としている一方、GitHub APIのリポジトリライセンス欄は GPL-3.0。対象コンポーネントごとの条件は公式ライセンス資料で確認すること。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2132886906442563589"
+      ],
+      "fetched_at": "2026-12-26T07:48:19.173674+00:00",
+      "path": "entries/other/thtbee-nectarlink.md",
+      "summary": "READMEによると、AndroidとWindows 10 (2004以降)/11、Linux、プレビュー版macOS間で、通知・メッセージ・通話、クリップボード、ファイル・写真、画面ミラーリング、PC上でのスマートフォンアプリ利用などを提供する。ローカル優先、エンドツーエンド暗号化、アカウント不要・クラウド不使用とも"
+    },
+    {
       "name": "AutoGluon",
       "genre": "other",
       "url": "https://github.com/autogluon/autogluon",
@@ -182158,6 +182558,37 @@
       "fetched_at": "2026-11-20T03:09:07.342058+00:00",
       "path": "entries/other/blacksmithgu-obsidian-dataview.md",
       "summary": "MarkdownのfrontmatterとDataview形式のインラインフィールドからデータを取り出し、Dataview Query Language（DQL）、インライン式、DataviewJS、インラインJS式で検索できます。READMEには、フォルダやタグによる絞り込み、評価順の表、未完了タスク一覧、JavaS"
+    },
+    {
+      "name": "Snow Shot",
+      "genre": "other",
+      "url": "https://github.com/mg-chao/snow-shot",
+      "repo": "mg-chao/snow-shot",
+      "license": "unknown",
+      "stars": 9352,
+      "language": "C++",
+      "created": "2025-02-26",
+      "updated": "2026-12-26",
+      "forks": 634,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 144930,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Ryrenz/status/2132908597428248807"
+      ],
+      "fetched_at": "2026-12-26T07:44:00.093393+00:00",
+      "path": "entries/other/mg-chao-snow-shot.md",
+      "summary": "範囲・フォーカス中のウィンドウ・モニター・スクロール画面をキャプチャし、矢印、図形、テキスト、番号、強調、ぼかしなどを追加できる。画像やクリップボード内容のピン留め、ローカルOCRとQRコード読み取り、画面録画、動画・GIF・APNG・WebPへの書き出し、画像の結合・分割、全画面キャンバスにも対応するとREADMEに"
     },
     {
       "name": "《这本书能让你连接互联网》",
@@ -195652,6 +196083,37 @@
       "fetched_at": "2026-12-22T01:42:42.675806+00:00",
       "path": "entries/other/atomsprout-vphone-windows.md",
       "summary": "公式READMEは、x86-64 Windows上でホストGPU描画を使い、iOS 27の仮想iPhoneを通常のウィンドウアプリとして実行すると説明している。マウスによるタップ・スワイプ・長押し、キーボード入力に対応。READMEではSafari、設定、ホーム画面などの動作と、複数のアプリ・ゲームを試した結果を報告し"
+    },
+    {
+      "name": "XMage",
+      "genre": "other",
+      "url": "https://github.com/magefree/mage",
+      "repo": "magefree/mage",
+      "license": "MIT",
+      "stars": 2443,
+      "language": "Java",
+      "created": "2012-04-27",
+      "updated": "2026-12-26",
+      "forks": 1032,
+      "open_issues": 1784,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1030254,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2123982231098282029"
+      ],
+      "fetched_at": "2026-12-26T07:47:11.652698+00:00",
+      "path": "entries/other/magefree-mage.md",
+      "summary": "Magicのルール適用付き対戦をオンラインまたは自分のサーバー上でプレイできる。2人対戦、最大10人のマルチプレイ、Commander、ドラフト、トーナメント、AIとの対戦に対応するとREADMEに記載。AIは対戦に加えてドラフトやデッキ構築にも対応。デッキエディターは複数のアプリやサービスからのデッキ取り込みに対応す"
     },
     {
       "repo": "Autumn-27/ScopeSentry",
@@ -212674,6 +213136,37 @@
       "summary": "READMEによると、Red Alert 2とYuri's Revengeをブラウザー上で起動できる。利用者が用意したゲーム素材を読み込み、スカーミッシュ、セーブデータ、マップパッケージを利用できる。WebSocket Relay経由のマルチプレイにも対応すると説明されている。Mental Omega 3.3.6は実験"
     },
     {
+      "name": "GraphiteThree",
+      "genre": "other",
+      "url": "https://github.com/BrunoLevy/GraphiteThree",
+      "repo": "BrunoLevy/GraphiteThree",
+      "license": "GPL-2.0",
+      "stars": 327,
+      "language": "C++",
+      "created": "2022-02-23",
+      "updated": "2026-12-09",
+      "forks": 29,
+      "open_issues": 13,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 21,
+      "size_kb": 49911,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEにはコンパイル方法や実行条件への案内リンクはありますが、具体的な依存関係・OS・手順は記載されていません。この確認ではリンク先を調査していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132898406196715916"
+      ],
+      "fetched_at": "2026-12-26T07:44:53.413704+00:00",
+      "path": "entries/other/brunolevy-graphitethree.md",
+      "summary": "実験的な3Dモデラーです。READMEでは、点群処理と再構成、サーフェスのリメッシュと修復、その他の機能を案内しています。詳細機能の一覧はMesh commands referenceにあるとされています。"
+    },
+    {
       "name": "IPMaze",
       "genre": "other",
       "url": "https://github.com/amaze-labs/IPMaze",
@@ -220491,6 +220984,37 @@
       "fetched_at": "2026-11-27T06:14:03.839074+00:00",
       "path": "entries/other/robbyant-lingbot-navi.md",
       "summary": "過去の観測、現在の画像、言語を空間記憶で結び、物体のグラウンディング、画像位置特定、空間質問応答、3D経路予測を行う構成です。READMEには空間記憶の構築、各タスクのデモ、局所プランナーによる経路実行の例があります。"
+    },
+    {
+      "name": "kitbash",
+      "genre": "other",
+      "url": "https://github.com/Ralpberry-Labs/kitbash",
+      "repo": "Ralpberry-Labs/kitbash",
+      "license": "MIT",
+      "stars": 42,
+      "language": "JavaScript",
+      "created": "2026-10-08",
+      "updated": "2026-12-02",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 280,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はコンポーネント数を「180+」とするが、READMEでは187個。READMEではNode.js 18+が開発サーバーとテストの条件で、静的サーバーからindex.htmlを開く方法も記載。自由配置フレームは固定ピクセル位置で、小画面では再配置されない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2123975244587376949"
+      ],
+      "fetched_at": "2026-12-26T07:38:25.152204+00:00",
+      "path": "entries/other/ralpberry-labs-kitbash.md",
+      "summary": "ブラウザ上のキャンバスに187個のコンポーネントを配置し、移動・サイズ変更・編集できます。レイヤーやページの管理、オートレイアウト、Tailwindクラス編集に対応。ページまたは選択範囲をHTML、React (JSX)、Vue SFC、HTMLページとして書き出せます。"
     },
     {
       "name": "32 UI Design Styles",
@@ -262059,6 +262583,24 @@
       "fetched_at": "2026-12-25T23:53:01Z",
       "path": "models/video-gen/kentskooking-minimax-h3-motion-loras.md",
       "summary": "配布者の説明では、MiniMax H3向けにアニメーション動作を付与するattention-only motion LoRAを収録。Anim2D Motion V1は2Dアニメ風の動き向けで、ComfyUI用ワークフローも含まれる。効果の独立検証は未確認。"
+    },
+    {
+      "name": "MiniMax H3 Pro v0.8.1例12とFilmCompによる人物合成・フィルム調整の手順",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/16/genai-lab-208-minimax-h3-pro-v0-8-1-dec-15-example-12-composite-santa-back-into-1949-film-filmcomp-0-5-1-same-author-character-swap-shadow-face-detail-prores-sam-3-1-multiplex-tracking-claude-or-qwen3/",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は当時のREADMEを整理したものと説明し、著者自身も未実測としている。現行の公式READMEには例12の人物合成とFilmCompの処理・出力手順が記載されているが、記事のv0.8.1時点の各設定や数値、生成結果が再現できることを独立に確認したものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132948110834118796"
+      ],
+      "fetched_at": "2026-12-26T07:35:11.802249+00:00",
+      "path": "articles/2026-12-17-author-minimax-h3-pro-v0.8.1-12-filmcomp.md"
     },
     {
       "name": "MiniMax H3 Temporal Upscaler 4x V2",
