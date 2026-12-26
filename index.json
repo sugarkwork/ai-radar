@@ -1,5 +1,5 @@
 {
-  "count": 10715,
+  "count": 10736,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -18651,6 +18651,37 @@
       "summary": "住宅のスケッチまたは部屋リストを入力し、Blenderで部屋・壁・ドア・窓・家具などを個別オブジェクトとして構築する。部屋ごとの静止画とドールハウス表示をレンダリングする。スケッチの読み取りを重ね描きで確認し、部屋の重なり、進入経路のない部屋、壁を貫通する家具、開閉を妨げるドアスイングを検査するとREADMEは説明して"
     },
     {
+      "name": "KineGen",
+      "genre": "3d-motion",
+      "url": "https://github.com/zpyc1oud/KineGen",
+      "repo": "zpyc1oud/KineGen",
+      "license": "Apache-2.0",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-09-30",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 48683,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの主な手順はWindows x64／Unreal Engine 5.8を前提とし、UE用C++ビルドツール、Git LFS、uvが必要。GPU学習ではCUDA 12.8ドライバーが任意で必要。安定した歩行は学習完了だけでは保証されず、READMEも書き出し前に録画を確認するよう案内している。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2136696005395681342"
+      ],
+      "fetched_at": "2026-12-26T20:21:37.313667+00:00",
+      "path": "entries/3d-motion/zpyc1oud-kinegen.md",
+      "summary": "Unreal Engine 5.8 Chaosで二足・四足・六足ロボット向け移動ポリシーを学習し、ONNXとして出力してゲーム内で実行するためのプロジェクト。READMEは、Blueprintで移動入力を渡し、ロボットPawnのDefault Behaviorにインポートしたポリシーを設定する流れを説明している。実行時"
+    },
+    {
       "name": "ProcToon-3D",
       "genre": "3d-motion",
       "url": "https://github.com/zjy1325-pixel/proctoon-3d",
@@ -20695,6 +20726,37 @@
       "summary": "文章からのモーション生成、動画からのモーションキャプチャ、FBXキャラクターへのリターゲット、手のポーズ指定、2キャラクターの配置、Blender・Cascadeur・Unity向けの受け渡し機能をREADMEが説明しています。動画入力は全身が映った1人の映像を対象とする記載です。これらはREADMEに記載された機能で"
     },
     {
+      "name": "Klieg",
+      "genre": "3d-motion",
+      "url": "https://github.com/LangerSword/hermes-klieg",
+      "repo": "LangerSword/hermes-klieg",
+      "license": "MIT",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-11-19",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 52,
+      "size_kb": 79551,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行結果は作者による報告で、独立実測ではありません。GUIアドオンはテスト対象外です。ライブブリッジはBlenderのみ対応し、Houdini・Nuke・After Effectsには各自のプロトコルが必要です。モーションのレンダーとプレビューには playwright と Chromium headless shell が必要です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124352205700346355"
+      ],
+      "fetched_at": "2026-12-26T20:27:53.208799+00:00",
+      "path": "entries/3d-motion/langersword-hermes-klieg.md",
+      "summary": "Hermes向けのモーションデザインツール群。シーン仕様、HTML+GSAP、またはテンプレートから2Dアニメーションを作り、MP4/GIFにレンダーできます。テンプレートにはタイトル表示、ローワーサード、キネティック引用、ロゴ演出があります。フレーム単位のプレビュー、ジョブの状態確認・検証、色設定の記録、生成物のハッ"
+    },
+    {
       "name": "KokoroNui",
       "genre": "3d-motion",
       "url": "https://github.com/tingwei628/KokoroNui",
@@ -22492,6 +22554,37 @@
       "fetched_at": "2026-12-26T04:32:14.273396+00:00",
       "path": "entries/3d-motion/aiwithfz-3d-shorts-skill-aiwithfz.md",
       "summary": "参照画像・動画から形状、素材感、光、カメラ、色のスタイルを読み取り、style.jsonに記録して、コードから新しいBlenderオブジェクトを作る。断面表現、落下・衝突する物体群、3D文字・矢印などにも対応するとREADMEに記載。縦型リール制作では台本、音声、ショット案、テスト画像、プレビュー、字幕・音付きMP4ま"
+    },
+    {
+      "name": "Astra Motion Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/monkeyteamvip/astra-motion-studio",
+      "repo": "monkeyteamvip/astra-motion-studio",
+      "license": "MIT",
+      "stars": 1,
+      "language": "CSS",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1065,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と機能説明はREADMEの記載に基づく未検証情報。実用性・再現性、個々のツールの現行仕様、依存関係の組み合わせは独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2136825106500628489"
+      ],
+      "fetched_at": "2026-12-26T20:23:48.258600+00:00",
+      "path": "entries/3d-motion/monkeyteamvip-astra-motion-studio.md",
+      "summary": "READMEでは、映像・アニメーション・3Dグラフィックス・VFX向けのツール群をエージェントから利用する個人用制作スタジオとして紹介。エージェントがツールを選び、導入し、シーンを書き、レンダリング結果を確認する構成を説明している。13の主要ツールと8つの追加ツールを掲載。これはリポジトリ作者による説明で、動作の独立検"
     },
     {
       "name": "OrganUI Ear",
@@ -44172,6 +44265,37 @@
       "summary": "キャラクター画像から、レイヤー化したRGBA PNG、骨・メッシュ・物理・表情・口形・ループ動作を含むrig.json、Cubism互換のグループ化PSDを作るエージェント手順とスクリプトを提供する。READMEには、位置合わせ検査、レイヤー分割、リグ監査、Studioへの公開と書き出しの工程も掲載されている。これらの"
     },
     {
+      "name": "hermes-commons",
+      "genre": "agent-framework",
+      "url": "https://github.com/Chrisyk/hermes-commons",
+      "repo": "Chrisyk/hermes-commons",
+      "license": "MIT",
+      "stars": 30,
+      "language": "Python",
+      "created": "2026-11-20",
+      "updated": "2026-11-24",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 73,
+      "size_kb": 1752,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある246技能・53バージョン・42件の競合という数値は作者自身の4 profileでの監査結果で、独立検証は確認できていません。READMEはWindowsのCI対応を記載していますが、Linuxと比べて実環境での利用実績は少ないとしています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124352205700346355"
+      ],
+      "fetched_at": "2026-12-26T20:27:40.680116+00:00",
+      "path": "entries/agent-framework/chrisyk-hermes-commons.md",
+      "summary": "複数のHermes profileから共通のskillsフォルダを使い、profile間で技能の変更を共有できます。導入時に技能の重複や競合を確認して統合案を作成し、適用前にバックアップを取る手順があります。Hermesの技能ツール経由の変更をprofile・セッション付きでgit記録し、技能ごとのログ確認や取り消し、"
+    },
+    {
       "name": "Grok Bot Gateway",
       "genre": "agent-framework",
       "url": "https://github.com/dimpurr/grok-bot-gateway",
@@ -45534,6 +45658,37 @@
       "fetched_at": "2026-12-23T21:24:29.133684+00:00",
       "path": "entries/agent-framework/mingzi206-gh-aetherhub.md",
       "summary": "公式READMEは、ローカルGPU、自前のSSH接続Linuxマシン、複数のクラウドGPUをまとめて管理し、推論エンジンを使ってオープンソースモデルをデプロイする統合ゲートウェイと説明しています。OpenAI Chat/Responses、Anthropic Messages、Embeddings、Rerank、Ima"
+    },
+    {
+      "name": "Hermes Guests",
+      "genre": "agent-framework",
+      "url": "https://github.com/tenuo-ai/hermes-guests",
+      "repo": "tenuo-ai/hermes-guests",
+      "license": "Apache-2.0",
+      "stars": 8,
+      "language": "Python",
+      "created": "2026-11-13",
+      "updated": "2026-12-04",
+      "forks": 1,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 11009,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のプレビュー対象は所有者1人・Telegramのプライベートなテキストチャット・Hermes 0.22.6以降。グループチャットと他のメッセージアプリは未対応。ゲストのプロセスとプロフィールは分離されるが、OSサンドボックスではない。機能・セキュリティの説明は作者のREADMEに基づき、独立した動作検証はしていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124352205700346355"
+      ],
+      "fetched_at": "2026-12-26T20:27:49.631138+00:00",
+      "path": "entries/agent-framework/tenuo-ai-hermes-guests.md",
+      "summary": "Hermes Agentに複数ユーザーのアクセスを追加し、ゲストごとに会話とメモリを分けて管理する。所有者は共有するツールと権限、期限を確認して承認でき、ゲストの追加要求を承認したり、アクセスを終了したりできる。ツールなしのチャット招待にも対応するとREADMEにある。"
     },
     {
       "name": "PlayCraft",
@@ -58781,6 +58936,42 @@
       "path": "articles/2026-10-12-shahir-embeddinggemma-2.md"
     },
     {
+      "name": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.39655",
+      "published": "2026-11-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実装コードは論文ページで「Code will be released」とされ、現時点で利用可能な配布物は確認できない。66.5% successと46.1 SPLなどの性能値は論文著者の実験報告であり、独立検証ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132324705814356420"
+      ],
+      "fetched_at": "2026-12-26T20:25:02.608802+00:00",
+      "path": "articles/2026-11-29-author-embodiedbrain-3d-visual-harness-for-embodied-agents-8195f0438a039fb5.md"
+    },
+    {
+      "name": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
+      "genre": "article",
+      "url": "https://aim-uofa.github.io/EmbodiedBrain/",
+      "published": "2026-11-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "コードはプロジェクトページで「Coming Soon」とされ、現時点で再現実行できる配布物は確認できない。GOAT-Benchの数値は論文著者らの報告で、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132324705814356420"
+      ],
+      "fetched_at": "2026-12-26T20:24:45.511367+00:00",
+      "path": "articles/2026-11-29-author-embodiedbrain-3d-visual-harness-for-embodied-agents.md"
+    },
+    {
       "name": "Emotion Concepts and their Function in a Large Language Model",
       "genre": "article",
       "url": "https://arxiv.org/abs/2604.07729",
@@ -69557,6 +69748,24 @@
       "path": "articles/2026-12-11-author-muse-renoise-mcp-45.md"
     },
     {
+      "name": "MuseにBlenderをインストールし、PLATEAUの東京駅データから動画を作った記録",
+      "genre": "article",
+      "url": "https://x.com/Zimo41650079726/status/2117924797967642861",
+      "published": "2026-11-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "具体的な操作コマンドや再現用ファイルは記事に掲載されておらず、第三者による再現確認もない。BlenderのEEVEEレンダリング時間やMuseのメモリ制約は著者がチャットから得た説明で、独立測定ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132317204364632220"
+      ],
+      "fetched_at": "2026-12-26T20:28:11.392352+00:00",
+      "path": "articles/2026-11-05-author-muse-blender-plateau.md"
+    },
+    {
       "name": "Museにホーム画面を作らせた制作例とコツ",
       "genre": "article",
       "url": "https://x.com/wims_Tea/status/2135206460003147882",
@@ -75514,6 +75723,24 @@
       ],
       "fetched_at": "2026-12-25T07:27:17.731221+00:00",
       "path": "articles/2026-11-17-author-sensenova-loop-9b-official-release-deeper-computation-with-fewer-parameters.md"
+    },
+    {
+      "name": "Seoul National University Hospital Patient Data Leaked in Vendor Hack",
+      "genre": "article",
+      "url": "https://en.sedaily.com/society/2026/12/24/seoul-national-university-hospital-patient-data-leaked-in",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は韓国語報道のAI翻訳で、原文引用が正確でない場合があると記事自身が注記。病院の公式告知本文は今回確認できていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136646911415431524"
+      ],
+      "fetched_at": "2026-12-26T20:20:04.335139+00:00",
+      "path": "articles/2026-12-24-author-seoul-national-university-hospital-patient-data-leaked-in-vendor-hack.md"
     },
     {
       "name": "Sequential Lossy Compression with Self-Adaptive Perception Loss Function",
@@ -81711,6 +81938,24 @@
       "path": "articles/2026-12-23-author-ufakzeka-2-1.51b.md"
     },
     {
+      "name": "vLLM RFC: INT4/INT2 量子化 KV キャッシュと prefix sharing の統合案",
+      "genre": "article",
+      "url": "https://github.com/vllm-project/vllm/issues/73088",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "4×のKV容量と1.78×のdecode高速化はRFC投稿者の報告であり、独立実測ではない。投稿ではNVIDIA T4・単一attention layerの条件が示され、詳細手順・ログとして作者のSTATUS.mdとKaggle実行が案内されているが、この確認では実行・再現していない。vLLMへの統合は提案段階。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2132315205522817519"
+      ],
+      "fetched_at": "2026-12-26T20:28:59.317280+00:00",
+      "path": "articles/2026-12-09-author-vllm-rfc-int4-int2-kv-prefix-sharing.md"
+    },
+    {
       "name": "x402でJPYC決済を実装する｜AIエージェントが払うしくみと、作るときに確かめたこと",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-15-x402-jpyc-jissou.html",
@@ -85082,6 +85327,22 @@
       ],
       "fetched_at": "2026-12-04T04:32:12.450376+00:00",
       "path": "articles/2026-12-04-author-fujitsu-kozuchi-photon-llm.md"
+    },
+    {
+      "name": "富山県道路維持管理クラウドサービスの個人情報漏えいに関する発表",
+      "genre": "article",
+      "url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136646911415431524"
+      ],
+      "fetched_at": "2026-12-26T20:19:59.322513+00:00",
+      "path": "articles/2026-12-25-author-b5652e1f.md"
     },
     {
       "name": "寒序科技のMRAM推論アーキテクチャ uHBM・uLPU",
@@ -112206,6 +112467,37 @@
       "summary": "作者によると、GodotのZivaパネルから依頼し、シーン、GDScript・C#、ノード、シグナル、リソースなどを編集できる。シーン実行時の入力、スクリーンショット、コンソール出力の確認にも対応する。自律的な目標付きプレイテストと並列実行はPro・Ultra限定。ローカルMCPサーバーからもシーン操作や実行が可能とさ"
     },
     {
+      "name": "use-ui-libraries",
+      "genre": "coding-agent",
+      "url": "https://github.com/cruzedevelopment/use-ui-libraries",
+      "repo": "cruzedevelopment/use-ui-libraries",
+      "license": "MIT",
+      "stars": 47,
+      "language": "unknown",
+      "created": "2026-03-13",
+      "updated": "2026-03-13",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2124352834263195791"
+      ],
+      "fetched_at": "2026-12-26T20:30:56.662416+00:00",
+      "path": "entries/coding-agent/cruzedevelopment-use-ui-libraries.md",
+      "summary": "Claude CodeがUIを作る際、プロジェクトですでに使われているライブラリを確認し、必要に応じてコンポーネントレジストリ、AI向けコンポーネント、企業のデザインシステムを調べてから、適切な既存コンポーネントを使うためのSkill。READMEはshadcn/ui、Chakra UI、Mantine、MUIなどのラ"
+    },
+    {
       "name": "Awesome Tested Design Skills",
       "genre": "coding-agent",
       "url": "https://github.com/komako-workshop/awesome-tested-design-skills",
@@ -118000,6 +118292,37 @@
       "fetched_at": "2026-11-28T09:33:36.869430+00:00",
       "path": "entries/coding-agent/sahenjp-headroom.md",
       "summary": "LLMアプリケーション向けに、JSON配列やログ、差分、HTMLなどの圧縮、ローカルプロキシ、CCRストア、節約額台帳、メモリ機能、MCPサーバー、CLIを提供するとREADMEに記載されています。プロキシはAnthropicおよびOpenAI系のエンドポイントを扱い、大きなツール出力を圧縮し、SSE応答は変更せず通す"
+    },
+    {
+      "name": "hermes-dsh",
+      "genre": "coding-agent",
+      "url": "https://github.com/haroon0x/hermes-dsh",
+      "repo": "haroon0x/hermes-dsh",
+      "license": "MIT",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-11-19",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 12,
+      "size_kb": 82,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124352205700346355"
+      ],
+      "fetched_at": "2026-12-26T20:28:06.735783+00:00",
+      "path": "entries/coding-agent/haroon0x-hermes-dsh.md",
+      "summary": "READMEでは、HermesからDeepSeek Harnessのエージェントを動かすプラグインとして説明されています。dsh_agentは一回実行、dsh_sessionはACPを既定の転送方式とする対話セッションに対応し、セッションの再開、進捗取得、キャンセル、モデル設定、複数エージェントへのタスク分配を行えます"
     },
     {
       "name": "opencode-compaction-anchor",
@@ -133834,6 +134157,37 @@
       "summary": "作者の説明では、4本足のスイープ構造、CISD、T-Spotゾーン、複数銘柄のSMTダイバージェンスを可視化する。最大4つの上位時間足を並列表示し、セッション区切りや残り時間を表示する。実際の売買執行や収益性は確認できない。"
     },
     {
+      "name": "Aurora-R1（学習・評価コード）",
+      "genre": "finance-quant",
+      "url": "https://github.com/austin-starks/halo",
+      "repo": "austin-starks/halo",
+      "license": "unknown",
+      "stars": 86,
+      "language": "Python",
+      "created": "2026-12-01",
+      "updated": "2026-12-13",
+      "forks": 23,
+      "open_issues": 0,
+      "commits_30d": 79,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 71168,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能・コスト数値は作者の報告で、独立検証は確認できていない。提示されたREADME範囲では、このリポジトリ自体のライセンス条件を確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132373286671532538"
+      ],
+      "fetched_at": "2026-12-26T20:29:28.395987+00:00",
+      "path": "entries/finance-quant/austin-starks-halo.md",
+      "summary": "READMEでは、Inkling-2-Mini向けLoRAアダプタAurora-R1の学習・評価と、取引戦略生成、ツール呼び出し、制約遵守の評価を扱う。ベンチマーク再現コマンドとして python aurora/scripts/reproduceBenchmarks.py --rebacktest を示している。"
+    },
+    {
       "name": "Stock-Picker",
       "genre": "finance-quant",
       "url": "https://github.com/cbzhang86/stock-picker",
@@ -135800,6 +136154,30 @@
       ],
       "fetched_at": "2026-12-25T04:57:40.940837+00:00",
       "path": "articles/2026-12-17-3ca7f824-ai-18.md"
+    },
+    {
+      "name": "Aurora-R1",
+      "genre": "finance-quant",
+      "url": "https://huggingface.co/austin-starks/Aurora-R1",
+      "model": "austin-starks/Aurora-R1",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値はモデル作者が公開したオフライン評価の報告で、独立した実測ではない。カード自身が平均リターン・アルファはマイナスと記載しており、実運用の収益性を示すものではない。",
+      "downloads": 736,
+      "likes": 58,
+      "created": "2026-12-08",
+      "updated": "2026-12-13",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132373286671532538"
+      ],
+      "fetched_at": "2026-12-26T20:28:35Z",
+      "path": "models/finance-quant/austin-starks-aurora-r1.md",
+      "summary": "作者の説明では、thinkingmachines/Inkling-2-MiniをベースにしたLoRAアダプタで、取引エージェントの計画JSON生成、ツール呼び出し、Python取引戦略の作成を行う。Hugging FaceのモデルカードはPEFTを使った読み込み例を掲載している。"
     },
     {
       "name": "BingX Account TP/SLの仕組みと先物取引での設定方法",
@@ -156475,6 +156853,27 @@
       "fetched_at": "2026-12-26T06:34:29Z",
       "path": "links/link-service/temp-mail.org-temp-mail.md",
       "summary": "一時的なメールアドレスを生成し、受信メールを確認するWebサービス。"
+    },
+    {
+      "name": "Tenstorrent TT-QuietBox 2 (Blackhole)",
+      "genre": "link-service",
+      "url": "https://tenstorrent.com/hardware/tt-quietbox",
+      "pricing": "paid",
+      "pricing_detail": "公式製品ページ掲載価格: $9,999（TT-QuietBox 2）",
+      "signup_required": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページには購入用の「Add to Cart」ボタンがあるが、購入にアカウント登録が必要かは確認できなかった。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2136742339393810632"
+      ],
+      "fetched_at": "2026-12-26T20:34:11Z",
+      "path": "links/link-service/tenstorrent.com-tenstorrent-tt-quietbox-2-blackhole.md",
+      "summary": "TenstorrentのTT-QuietBox 2は、自宅・オフィス・研究室でAIモデルをローカル実行し、AIアプリケーションやエージェントを開発するための液冷デスクトップワークステーション。"
     },
     {
       "name": "ToffeeShare",
@@ -238429,6 +238828,37 @@
       "summary": "Three.jsとCanvasを使った、地形・列車・機械構造をブラウザーで表示する個人サイトです。駅ごとの白モデル表示、地層の展開、車両の部品分解、地形断面の確認、印刷用レイヤーの表示などをREADMEで紹介しています。オンライン美術資源庫には335件の資源と447件の設計記録があり、素材パックも配布されています。"
     },
     {
+      "name": "OpenCities",
+      "genre": "other",
+      "url": "https://github.com/william-wei-zhu/opencities",
+      "repo": "william-wei-zhu/opencities",
+      "license": "MIT",
+      "stars": 114,
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "updated": "2026-12-26",
+      "forks": 70,
+      "open_issues": 143,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 457671,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは都市データの大半がODbLと説明しているが、場所ごとのデータ条件は一律とは限らない。利用時は対象データとクレジット・改変共有条件を確認すること。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2136658276272243128"
+      ],
+      "fetched_at": "2026-12-26T20:22:22.794832+00:00",
+      "path": "entries/other/william-wei-zhu-opencities.md",
+      "summary": "実在する都市・町・国立公園の3Dマップを表示し、Webページへ埋め込める。README記載の例ではmountCityで場所を指定し、ズーム、回転、傾き、移動、建物選択、天候、時刻の操作やクリック通知を利用できる。街区・建物などの追加や既存データの改善も案内されている。"
+    },
+    {
       "name": "2d-shadows-demo-godot",
       "genre": "other",
       "url": "https://github.com/jess-hammer/2d-shadows-demo-godot",
@@ -247383,6 +247813,37 @@
       "summary": "都市の道路・地区・ランドマークなどのレイアウトからBlenderのグレーボックスを作成し、カメラごとの制御パスをレンダリング。ComfyUIとFLUX.1-devでコンセプト画像を生成し、アセットを構築・配置してUnreal Engine 5.8のライティング済みシーンにするローカル向けパイプライン。"
     },
     {
+      "name": "UPKGBlend",
+      "genre": "other",
+      "url": "https://github.com/nightmar3-xyu/UPKGBlend",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明はリポジトリREADMEの記述に基づき、実機での動作は独立に確認していません。Prefab・シーン再構築はbest-effortで、すべてのUnityコンポーネントや機能を再現するものではありません。アニメーション変換は実験的で、ボーンアニメーション再構築には対応しないとREADMEに記載されています。",
+      "repo": "nightmar3-xyu/UPKGBlend",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 279,
+      "language": "Python",
+      "created": "2026-10-24",
+      "updated": "2026-12-05",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 11,
+      "commits_90d": 15,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2132322293326258274"
+      ],
+      "fetched_at": "2026-12-26T20:20:54.807291+00:00",
+      "path": "entries/other/nightmar3-xyu-upkgblend.md",
+      "summary": "READMEによると、.unitypackage内の対応モデル形式（FBX、OBJ、DAE、glTF、GLB）、テクスチャ、UnityマテリアルをBlenderへ取り込みます。マテリアル変換、Prefab階層やシーンの再構築、Unityアニメーションクリップの変換にも対応すると説明されています。音声などBlenderへ"
+    },
+    {
       "name": "Voksa Pixel",
       "genre": "other",
       "url": "https://github.com/danishadriansyah/VoksaPixel",
@@ -252636,6 +253097,37 @@
       "fetched_at": "2026-12-15T06:55:47.174692+00:00",
       "path": "models/other/aicodeking2-panda-1.md",
       "summary": "Qwen4-35B-A3BをベースにしたLoRAアダプターで、フォーラムや手紙のような文体で文章を生成する。モデルカードにはvLLMサーバー経由とTransformers + PEFTでの利用例がある。作者のPangramテスト結果はモデルカードに記載されているが、小規模な評価であり、汎用的な人間判定性能を示すものでは"
+    },
+    {
+      "name": "Petit Peuple",
+      "genre": "other",
+      "url": "https://github.com/Wifsimster/petit-peuple",
+      "repo": "Wifsimster/petit-peuple",
+      "license": "unknown",
+      "stars": 0,
+      "language": "TypeScript",
+      "created": "2026-12-13",
+      "updated": "2026-12-24",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 79,
+      "commit_cadence": "daily",
+      "commits_90d": 79,
+      "size_kb": 35959,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、ゲームの起動にはClaude、ChatGPT、GitHub CopilotのCLI接続、またはOllama、LM Studioなどのアシスタントが必要。アシスタントなしでは起動しない。各LLMの料金・利用条件や、元投稿にある大規模人口の動作例はREADMEで確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/BeyondTheBoxCN/status/2136718654717010154"
+      ],
+      "fetched_at": "2026-12-26T20:23:55.900423+00:00",
+      "path": "entries/other/wifsimster-petit-peuple.md",
+      "summary": "READMEは、住民が自分で学ぶ内容や発明を選び、LLMが住民の思考を担う文明シミュレーションとして紹介している。住民の個性・夢、村づくり、季節と時間の変化、集落から都市への発展、知識の記録などを備えると説明。1日のゲーム時間は15分。"
     },
     {
       "name": "Pixels",
@@ -258873,6 +259365,24 @@
       "path": "articles/2026-12-12-author-gpt-6.3-astra-how-to-get-101-of-the-best-openai-model-full-prompting-course.md"
     },
     {
+      "name": "GPT-6.3 Astraで1枚絵を動かすパーツ分けのコツ",
+      "genre": "prompt-design",
+      "url": "https://x.com/midori_tatsuta/status/2132243855445827810",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者の返信では「簡易的」と説明されている。投稿本文の詳細な手順や再現性は確認できていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132332261618135271"
+      ],
+      "fetched_at": "2026-12-26T20:26:25.570361+00:00",
+      "path": "articles/2026-12-13-author-gpt-6.3-astra-1.md"
+    },
+    {
       "name": "Gemma4-for-MiniMax-H3-Prompt-Extend",
       "genre": "prompt-design",
       "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
@@ -262920,6 +263430,37 @@
       "fetched_at": "2026-12-19T03:22:43.403296+00:00",
       "path": "entries/rag/summer110622-engramer.md",
       "summary": "READMEでは、Engramerを疎な次トークン補正メモリとして説明しています。Hugging Face Transformersで生成時に使う方法、意味検索による言い換えプロンプトのルーティング、PEFT向けの近似LoRA出力が記載されています。READMEによれば補正は出力ロジットに適用され、Transforme"
+    },
+    {
+      "name": "Scope Recall",
+      "genre": "rag",
+      "url": "https://github.com/c410979729-bit/scope-recall-hermes",
+      "repo": "c410979729-bit/scope-recall-hermes",
+      "license": "MIT",
+      "stars": 42,
+      "language": "Python",
+      "created": "2026-11-13",
+      "updated": "2026-12-24",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 16695,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはこのリポジトリをアーカイブ済みの一時的な開発スナップショット（4.2.2〜4.2.3.dev1）とし、現在の開発先を別の公式リポジトリとして案内しています。ベンチマーク値や性能はREADMEの作者側記載であり、独立実測として確認していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124352205700346355"
+      ],
+      "fetched_at": "2026-12-26T20:27:15.772569+00:00",
+      "path": "entries/rag/c410979729-bit-scope-recall-hermes.md",
+      "summary": "READMEによると、会話ターンをローカルSQLiteに保存し、語彙・構造化claim・日付・ベクトルの各検索経路を組み合わせて記憶を検索します。ベクトル検索とローカルONNX rerankerは任意。Hermes、Codex、Claude Code、MiniMax Code、Antigravity、WorkBuddy"
     },
     {
       "name": "MorrowCache",
