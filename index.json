@@ -1,5 +1,5 @@
 {
-  "count": 10599,
+  "count": 10615,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -12115,6 +12115,37 @@
       "fetched_at": "2026-12-24T05:19:47.338302+00:00",
       "path": "entries/3d-motion/maobao-ai-banana3-3d-poster.md",
       "summary": "静止した人物写真や商品画像から、景深に応じたRGBA画像レイヤーを作り、空間文字や前後のレイヤー配置を加えた動画ポスターを作るためのAgent Skill。READMEはNano Banana 3によるレイヤー分割と背景補完、HyperFramesによる動画レンダリングを説明し、出力例として60fpsのMP4を挙げてい"
+    },
+    {
+      "name": "cartoon-shorts-kit",
+      "genre": "3d-motion",
+      "url": "https://github.com/WinkLore/cartoon-shorts-kit",
+      "repo": "WinkLore/cartoon-shorts-kit",
+      "stars": 226,
+      "forks": 64,
+      "open_issues": 3,
+      "size_kb": 350,
+      "language": "TypeScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132407756527194441"
+      ],
+      "fetched_at": "2026-12-26T17:53:35.182651+00:00",
+      "path": "entries/3d-motion/winklore-cartoon-shorts-kit.md",
+      "summary": "Claudeを使った縦型アニメーション短編の制作手順とツール一式を提供する。three.jsで描画するペイント調の3D世界に、平面の2Dキャラクターを配置する構成。READMEでは、足を接地させる3D骨格、衣服の向き調整、照明に追従する顔の陰影、段階的な表情切り替え、単語タイミングに基づく口の動き、カメラと接触のチェッ"
     },
     {
       "name": "charbaby",
@@ -84562,6 +84593,24 @@
       "path": "articles/2026-12-15-author-final-aip2.md"
     },
     {
+      "name": "店頭販促物に「生成AIで作られたかも」と感じたことがある消費者は65.2％。そのうち、好印象が悪印象を上回る｜SPinno調査",
+      "genre": "article",
+      "url": "https://prtimes.jp/main/html/rd/p/000000021.000033773.html",
+      "published": "2026-10-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象は「生成AI」という言葉を知り、月2～3回以上実店舗を利用する23～65歳の男女224名へのインターネット調査。実際に見た販促物で生成AIが使われていたかは確認していない。結果を消費者全体の意見や、AI利用への拒否感が多数派でなくなったことの証明として一般化できるかは、この資料だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132407788622299300"
+      ],
+      "fetched_at": "2026-12-26T17:49:57.060784+00:00",
+      "path": "articles/2026-10-27-author-ai-65.2-spinno.md"
+    },
+    {
       "name": "当社が提供する金融機関向けアプリへの不正アクセスの原因判明について（第2報）",
       "genre": "article",
       "url": "https://www.sbineobanking.co.jp/news/20261218",
@@ -86355,6 +86404,24 @@
       ],
       "fetched_at": "2026-12-23T02:28:03.066520+00:00",
       "path": "articles/2026-11-05-author-8c97a33e.md"
+    },
+    {
+      "name": "自民党記事：耐量子計算機暗号（PQC）への早急な移行が不可欠",
+      "genre": "article",
+      "url": "https://www.jimin.jp/news/information/214845.html",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は会合内容や米国政府部局の声明を要約しているが、声明の原文や日本の移行目標の根拠資料はこの記事内に示されていない。これらの記述は本記事の報告として扱い、独立確認済みの事実とは区別する。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/jimin_koho/status/2132403137986413044"
+      ],
+      "fetched_at": "2026-12-26T17:53:53.299451+00:00",
+      "path": "articles/2026-12-14-author-pqc.md"
     },
     {
       "name": "英国CMA、MetaにWhatsAppでの競合AIエージェント利用を認める暫定措置",
@@ -92900,6 +92967,37 @@
       "summary": "AndroidアプリのMVVMアーキテクチャとRepositoryパターンの実装例を確認できます。READMEではUI層からユーザーイベントを送り、データ層がストリームとしてデータを公開する構成を説明しています。"
     },
     {
+      "name": "App Store & Google Play Screenshots Generator",
+      "genre": "coding-agent",
+      "url": "https://github.com/ParthJadhav/app-store-screenshots",
+      "repo": "ParthJadhav/app-store-screenshots",
+      "license": "MIT",
+      "stars": 8386,
+      "language": "TypeScript",
+      "created": "2026-03-07",
+      "updated": "2026-12-26",
+      "forks": 591,
+      "open_issues": 9,
+      "commits_30d": 58,
+      "commit_cadence": "daily",
+      "commits_90d": 89,
+      "size_kb": 32332,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xclayo/status/2132607885041426920"
+      ],
+      "fetched_at": "2026-12-26T17:59:49.666718+00:00",
+      "path": "entries/coding-agent/parthjadhav-app-store-screenshots.md",
+      "summary": "READMEによると、アプリのキャプチャ画像を使ったApp Store・Google Play向けスクリーンショット編集プロジェクトを生成します。接続キャンバス上でテキストや装飾を配置し、端末ごとの画面サイズに合わせたPNGを書き出せます。iPhone、iPad、Mac、Androidなどのデッキ、複数言語、テーマ、書"
+    },
+    {
       "type": "repo",
       "repo": "ranxianglei/billion-context",
       "name": "billion-context",
@@ -94414,6 +94512,37 @@
       "fetched_at": "2026-12-22T23:02:08.294626+00:00",
       "path": "entries/coding-agent/entireio-cli.md",
       "summary": "GitリポジトリでAIエージェントのセッションをチェックポイントとして記録し、コミットに関連付けます。READMEでは Claude Code、Codex、Cursor、Copilot CLI、OpenCode、Antigravity、Factory AI Droid、Pi などに対応すると説明しています。Entire"
+    },
+    {
+      "name": "Figma to Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/bernaferrari/FigmaToCode",
+      "repo": "bernaferrari/FigmaToCode",
+      "license": "GPL-3.0",
+      "stars": 5335,
+      "language": "TypeScript",
+      "created": "2020-06-19",
+      "updated": "2026-12-16",
+      "forks": 511,
+      "open_issues": 55,
+      "commits_30d": 18,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 17249,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはプラグインの変換機能を説明していますが、各出力の実用性や再現性は独立検証されていません。READMEではCLIの実行条件としてNode 24とpnpm 11が示されています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xclayo/status/2132607885041426920"
+      ],
+      "fetched_at": "2026-12-26T17:59:36.718439+00:00",
+      "path": "entries/coding-agent/bernaferrari-figmatocode.md",
+      "summary": "Figmaのframe、component、group、layerから、HTML、React（JSX）、Svelte、styled-components、Tailwind CSS、Flutter、SwiftUI、Jetpack Compose向けのコードを生成する。コードのコピーや、コードと画像素材を含むスタータープロ"
     },
     {
       "name": "ESP32 iPhone Agent",
@@ -99748,6 +99877,37 @@
       "fetched_at": "2026-12-22T06:34:40.274853+00:00",
       "path": "entries/coding-agent/johannesjo-parallel-code.md",
       "summary": "Claude Code、Codex、OpenCode、Copilot、AntigravityなどのCLIエージェントを同じボードで管理し、タスクごとにブランチとGit worktreeを作って作業を分離する。差分の確認、行単位のコメントをエージェントへ返す操作、変更のマージまたはプルリクエストへのプッシュに対応するとR"
+    },
+    {
+      "name": "StyleSeed",
+      "genre": "coding-agent",
+      "url": "https://github.com/bitjaru/styleseed",
+      "repo": "bitjaru/styleseed",
+      "license": "MIT",
+      "stars": 1119,
+      "language": "JavaScript",
+      "created": "2026-04-07",
+      "updated": "2026-12-18",
+      "forks": 104,
+      "open_issues": 27,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 79,
+      "size_kb": 83262,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された120セルのベンチマーク結果（ゲート使用時にCodex・Claude Codeとも+5.3ポイント）はREADME上の報告であり、ここでは独立検証していません。既定のインストールコマンドは可変のmainを参照するとREADMEに記載されています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xclayo/status/2132607885041426920"
+      ],
+      "fetched_at": "2026-12-26T17:57:28.316387+00:00",
+      "path": "entries/coding-agent/bitjaru-styleseed.md",
+      "summary": "READMEによると、StyleSeedは選択したデザインルールをまとめ、コーディングエージェントが画面ごとに参照できるようにします。画面をレンダリングして採点し、80点未満なら提示前に修正するよう促すゲートを備えています。チェック対象には色の役割、アイコン、カードの強弱、背景、文字サイズ、色のトークン利用などが含まれ"
     },
     {
       "name": "codex-universal",
@@ -146280,6 +146440,37 @@
       "summary": "ブランドロゴ、クラウド構成図用アイコン、国旗、独自のUIアイコンを収録する。READMEでは8,100以上のアイコンと15,100以上のバリエーションを掲げ、SVG、React、Vue、Svelte、CDN、CLI、MCPでの提供を説明している。"
     },
     {
+      "name": "MatCaps",
+      "genre": "link-asset",
+      "url": "https://github.com/nidorx/matcaps",
+      "repo": "nidorx/matcaps",
+      "license": "unknown",
+      "stars": 3432,
+      "language": "JavaScript",
+      "created": "2019-11-24",
+      "updated": "2025-10-13",
+      "forks": 287,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 884198,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると素材は複数のサイトから収集され、元作者との対応を維持できていないとのことです。素材ごとの利用許諾・商用利用・帰属条件は確認できません。リポジトリのライセンスも不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xclayo/status/2132607885041426920"
+      ],
+      "fetched_at": "2026-12-26T17:56:55.861154+00:00",
+      "path": "entries/link-asset/nidorx-matcaps.md",
+      "summary": "MatCap（Material Capture、LitSphereとも呼ばれる）テクスチャを収録しています。READMEではMatCapを、照明や反射を含む見た目を表現し、オブジェクトの法線に基づいて適用する素材として説明しています。"
+    },
+    {
       "name": "Legofy",
       "genre": "link-asset",
       "url": "https://github.com/JuanPotato/Legofy",
@@ -146402,6 +146593,37 @@
       "summary": "作者のREADMEによると、0xProtoはソースコードの判読性を重視したプログラミング用フォントです。似た字形の区別、小さいサイズでの視認性、空白の見た目のバランスを設計上の特徴として挙げています。意味や字形を大きく変えるプログラミング用合字は採用しない方針です。"
     },
     {
+      "name": "Lobe Icons",
+      "genre": "link-asset",
+      "url": "https://github.com/lobehub/lobe-icons",
+      "repo": "lobehub/lobe-icons",
+      "license": "MIT",
+      "stars": 2842,
+      "language": "TypeScript",
+      "created": "2024-01-30",
+      "updated": "2026-12-11",
+      "forks": 307,
+      "open_issues": 127,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 226924,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのMITライセンスは確認できますが、収録された各ブランドロゴ自体の利用条件はREADMEに記載されていません。ロゴの商用利用や再配布条件は不明です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xclayo/status/2132607885041426920"
+      ],
+      "fetched_at": "2026-12-26T17:58:04.824073+00:00",
+      "path": "entries/link-asset/lobehub-lobe-icons.md",
+      "summary": "AIモデル、プロバイダー、アプリのロゴをまとめたアイコンセットです。READMEはReact、React Native、静的SVG・PNG・WEBPで利用できると説明しています。モノクロ、カラー、テキスト、アバターの各スタイルや、IDからロゴを取得するコンポーネントも案内されています。"
+    },
+    {
       "name": "Its Hover",
       "genre": "link-asset",
       "url": "https://github.com/itshover/itshover",
@@ -146431,6 +146653,37 @@
       "fetched_at": "2026-12-19T02:27:45.217881+00:00",
       "path": "entries/link-asset/itshover-itshover.md",
       "summary": "READMEでは、React向けのアニメーションアイコンライブラリとして説明されている。ホバー時に動くアイコンをReactコンポーネントとして利用でき、ソース、アニメーション、線幅、色をカスタマイズできるとしている。アイコンはUI、SNS、技術、操作、通貨、ステータスなどのカテゴリを含む。これらはREADMEの説明であ"
+    },
+    {
+      "name": "map3d",
+      "genre": "link-asset",
+      "url": "https://github.com/cartesiancs/map3d",
+      "repo": "cartesiancs/map3d",
+      "license": "MIT",
+      "stars": 2749,
+      "language": "TypeScript",
+      "created": "2025-02-23",
+      "updated": "2026-12-21",
+      "forks": 444,
+      "open_issues": 6,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 33,
+      "size_kb": 2298,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "OpenStreetMap由来のため、建物の高さが欠落または誤っている場合があり、データ精度は保証されないとREADMEに記載されています。READMEでは建物テクスチャとマテリアルは未実装項目です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xclayo/status/2132607885041426920"
+      ],
+      "fetched_at": "2026-12-26T17:57:13.244185+00:00",
+      "path": "entries/link-asset/cartesiancs-map3d.md",
+      "summary": "OpenStreetMapデータを基に実世界の3D建物マップを作成し、GLBファイルとしてエクスポートできます。READMEには道路生成、建物の高さ調整、3D上での建物の形状変更・移動・削除・追加、heightmapの機能も記載されています。"
     },
     {
       "name": "TypewriterJS",
@@ -146927,6 +147180,37 @@
       "fetched_at": "2026-12-02T05:28:19.246702+00:00",
       "path": "entries/link-asset/theoephraim-awesome-cloudflare-selfhosted.md",
       "summary": "Cloudflareアカウント上で動かす、SaaSの代替となるオープンソースアプリを用途別に探せる一覧です。READMEには分析、認証、ブログ、業務、チャット、開発者ツール、メール、ファイル共有などの分類があります。"
+    },
+    {
+      "name": "中国伝統色ワークスペース",
+      "genre": "link-asset",
+      "url": "https://github.com/nevertoday/world-traditional-colors",
+      "repo": "nevertoday/world-traditional-colors",
+      "license": "GPL-3.0",
+      "stars": 1268,
+      "language": "HTML",
+      "created": "2026-06-03",
+      "updated": "2026-12-05",
+      "forks": 127,
+      "open_issues": 17,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 1078684,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "画像カードや配色データ自体のライセンス、商用利用、帰属表記の条件は添付READMEで確認できない。リポジトリのGPL-3.0表記を素材自体の利用条件とみなさないこと。印刷用途では媒体ごとの色確認が必要とREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xclayo/status/2132607885041426920"
+      ],
+      "fetched_at": "2026-12-26T17:58:01.472893+00:00",
+      "path": "entries/link-asset/nevertoday-world-traditional-colors.md",
+      "summary": "READMEによると、中国伝統色742色のカード、8,904件の配色セット、色名やHEXなどでの検索、5色パレット生成、実場面プレビュー、2色のコントラスト確認、shadcn向けテーマとターミナル配色の作成機能を備える。高解像度カードはPNGと説明されている。これらはREADMEの説明に基づく機能情報で、独立した動作確"
     },
     {
       "name": "glTF 2.0 Sample Assets",
@@ -153091,6 +153375,37 @@
       "fetched_at": "2026-12-22T00:04:35.751988+00:00",
       "path": "entries/link-service/surendranb-free-inference.md",
       "summary": "無料枠のあるAI・LLM推論サービスを一覧し、テキスト、音声認識、音声合成、コード、画像理解、推論などの用途から候補を探せます。READMEにはプロバイダー表、機械可読JSON、OpenAIカタログ形式のエンドポイント、RSS/Atomフィード、Agent Skillへの案内があります。"
+    },
+    {
+      "name": "AetherPlayer",
+      "genre": "link-service",
+      "url": "https://github.com/Tonyyyl1/Macos-video-player",
+      "repo": "Tonyyyl1/Macos-video-player",
+      "license": "LGPL-3.0",
+      "stars": 2,
+      "language": "Swift",
+      "created": "2026-08-17",
+      "updated": "2026-10-16",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 34827,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2132402102869577834"
+      ],
+      "fetched_at": "2026-12-26T17:54:46.548637+00:00",
+      "path": "entries/link-service/tonyyyl1-macos-video-player.md",
+      "summary": "READMEによると、動画・音声ファイルの再生、音声／字幕トラックの切り替え、タイムライン上でのライブサムネイルプレビュー、フル解像度でのフレーム保存に対応。macOSではFFmpeg経由の再生、DVD-Video／Blu-rayの復号済みISOのタイトル・チャプター選択なども記載。iOS/iPadOS版はローカルファ"
     },
     {
       "name": "AI Filmmaking - CapCut AI（ADC 106th Annual Awards）",
@@ -165458,6 +165773,37 @@
       "last_release_at": "",
       "path": "entries/model-serving/cactus-compute-cactus.md",
       "summary": "Mirage等のモデルを端末で実行するCactusの推論基盤。PythonパッケージとAPI例を公開。"
+    },
+    {
+      "name": "OpenVINO",
+      "genre": "model-serving",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "repo": "openvinotoolkit/openvino",
+      "license": "Apache-2.0",
+      "stars": 13943,
+      "language": "C++",
+      "created": "2018-10-15",
+      "updated": "2026-12-26",
+      "forks": 3941,
+      "open_issues": 1700,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1077968,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124299338415309254"
+      ],
+      "fetched_at": "2026-12-26T18:01:54.765888+00:00",
+      "path": "entries/model-serving/openvinotoolkit-openvino.md",
+      "summary": "深層学習モデルを最適化して推論に利用するツールキットです。READMEではCPU（x86、ARM）、Intel内蔵・独立GPU、Intel NPUでの推論に対応すると説明しています。PyTorch、TensorFlow、ONNX、TensorFlow Lite、PaddlePaddle、JAX/Flaxなどのモデル形式"
     },
     {
       "name": "NVIDIA TensorRT",
@@ -200020,6 +200366,37 @@
       "summary": "TypeScriptの構文でデータ型と制約を定義し、実行時に値を検証します。定義から推論される型はREADMEの例で1対1に対応すると説明されています。Standard Schemaを受け入れるライブラリとの連携にも対応します。"
     },
     {
+      "name": "ThreeUI Community",
+      "genre": "other",
+      "url": "https://github.com/MengTo/threeui",
+      "repo": "MengTo/threeui",
+      "license": "MIT",
+      "stars": 7921,
+      "language": "HTML",
+      "created": "2026-08-21",
+      "updated": "2026-11-17",
+      "forks": 734,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 48313,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xclayo/status/2132607885041426920"
+      ],
+      "fetched_at": "2026-12-26T17:59:20.005289+00:00",
+      "path": "entries/other/mengto-threeui.md",
+      "summary": "READMEによると、ThreeUI CommunityはReactコンポーネントの閲覧・利用向けライブラリ。50個のCommunity親コンポーネント、111ルート、141個の無料バリアント記録と23個の単体コンポーネントを収録し、検索、テーマ、レスポンシブ表示、ライブレンダラー、コントロール、バリアント選択、ソース"
+    },
+    {
       "name": "OpenTelemetry Collector",
       "genre": "other",
       "url": "https://github.com/open-telemetry/opentelemetry-collector",
@@ -209211,6 +209588,35 @@
       "summary": "実機N64または精度の高いエミュレーターで動作する3Dゲーム向けのビジュアルエディターとランタイム。GLTFモデルをインポートでき、Blenderのfast64マテリアルに対応。HDRとBloom、大きなテクスチャの描画、シーン管理、描画、衝突判定、音声、アセットの自動メモリ解放、基本的な制御フローを組むノードグラフを"
     },
     {
+      "name": "Takumi",
+      "genre": "other",
+      "url": "https://github.com/kane50613/takumi",
+      "repo": "kane50613/takumi",
+      "license": "Apache-2.0",
+      "stars": 3304,
+      "language": "Rust",
+      "created": "2025-06-01",
+      "updated": "2026-12-26",
+      "forks": 97,
+      "open_issues": 72,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 388711,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xclayo/status/2132607885041426920"
+      ],
+      "fetched_at": "2026-12-26T17:57:59.090223+00:00",
+      "path": "entries/other/kane50613-takumi.md",
+      "summary": "READMEでは、TakumiをRust製レイアウトエンジンとして説明し、JSX・HTML・CSSから画像、SVG、PDF、paint treeを生成できるとしています。画像形式にはPNG、JPEG、WebP、ICO、raw RGBA、SVGのほか、animated WebP、APNG、GIFが記載されています。PDF"
+    },
+    {
       "name": "deepdoctection",
       "genre": "other",
       "url": "https://github.com/deepdoctection/deepdoctection",
@@ -211099,6 +211505,37 @@
       "fetched_at": "2026-12-24T20:49:13.941797+00:00",
       "path": "entries/other/openhd-openhd.md",
       "summary": "公式READMEによると、市販のWi-Fiアダプターを独自の方式で設定し、HD映像、双方向UAVテレメトリー、音声、RC制御信号を単一の伝送チャネルで送信する。ライブ映像とカスタマイズ可能なOSDを表示するマルチプラットフォームアプリも案内されている。"
+    },
+    {
+      "name": "Grida",
+      "genre": "other",
+      "url": "https://github.com/gridaco/grida",
+      "repo": "gridaco/grida",
+      "license": "Apache-2.0",
+      "stars": 2750,
+      "language": "TypeScript",
+      "created": "2021-02-13",
+      "updated": "2026-12-23",
+      "forks": 168,
+      "open_issues": 177,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1092680,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2124336817835217055"
+      ],
+      "fetched_at": "2026-12-26T17:53:56.299450+00:00",
+      "path": "entries/other/gridaco-grida.md",
+      "summary": "画像・文字・ベクターをオープンキャンバス上で組み合わせてデザインできる。READMEは、AIによるスライド作成、技術プレビュー段階の動画作成・編集、ワークフローの利用、CLIからのメディア生成も案内している。"
     },
     {
       "name": "Ydisks Xianyu Helper",
@@ -256391,6 +256828,24 @@
       "risk_notes": "落合本人の公式指示や完全な記事通読として扱わない。原文プロンプトを創作せず二次解説として残す。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-07-20",
       "path": "articles/2026-11-09-https-x.com-kimuai08-article-2079212341250724250.md"
+    },
+    {
+      "name": "製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話",
+      "genre": "prompt-design",
+      "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「ちょっと読みやすい文章で出力される」という効果は著者の説明であり、独立した評価や再現性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132407771731747034"
+      ],
+      "fetched_at": "2026-12-26T17:53:15.050360+00:00",
+      "path": "articles/2026-12-09-author-ai-958067666652922e.md"
     },
     {
       "name": "解剖学の指示でジャンプと着地を比較",
