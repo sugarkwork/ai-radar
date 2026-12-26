@@ -1,5 +1,5 @@
 {
-  "count": 10252,
+  "count": 10254,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -81208,6 +81208,24 @@
       ],
       "fetched_at": "2026-12-26T09:52:29.284021+00:00",
       "path": "articles/2026-12-15-author-14-ai-0-1.md"
+    },
+    {
+      "name": "山桜削り出しとfinalの技術支援を紹介する有線イヤホン「AIP2」開発記事",
+      "genre": "article",
+      "url": "https://www.dtmstation.com/archives/82131.html",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "価格・予約状況・発売予定は記事公開時点の情報であり、現在の販売状況や価格はこの記事から確認できない。音質や試作5台の測定結果は記事中の取材対象者および著者の報告で、独立した再測定は確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Awed_Urshy/status/2132700210606616921"
+      ],
+      "fetched_at": "2026-12-26T13:27:09.632823+00:00",
+      "path": "articles/2026-12-15-author-final-aip2.md"
     },
     {
       "name": "当社が提供する金融機関向けアプリへの不正アクセスの原因判明について（第2報）",
@@ -184540,6 +184558,37 @@
       "fetched_at": "2026-12-24T15:40:49.978217+00:00",
       "path": "entries/other/vuejs-vitepress.md",
       "summary": "VueとViteを基盤にした静的サイトジェネレーターです。公式READMEはVuePressの後継と説明しています。"
+    },
+    {
+      "name": "OpenProject",
+      "genre": "other",
+      "url": "https://github.com/opf/openproject",
+      "repo": "opf/openproject",
+      "license": "GPL-3.0",
+      "stars": 18596,
+      "language": "Ruby",
+      "created": "2012-11-28",
+      "updated": "2026-12-26",
+      "forks": 4011,
+      "open_issues": 381,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3319866,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・特徴はプロジェクト側の説明で、独立した評価ではありません。インストール手順、実行条件、依存関係、対応言語は添付READMEから確認できません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/prajhub/status/2123853503319683168"
+      ],
+      "fetched_at": "2026-12-26T13:21:30.055420+00:00",
+      "path": "entries/other/opf-openproject.md",
+      "summary": "公式READMEは、プロジェクトやポートフォリオの管理、アジャイルボード（Kanban、Scrum、SAFe）、ガントチャートによる計画・スケジュール、製品・リリース計画、タスク管理、時間記録、コスト報告、予算管理、バグ追跡、チーム協業、会議管理を機能として挙げています。Nextcloud、XWiki、GitHub、G"
     },
     {
       "name": "Semgrep",
