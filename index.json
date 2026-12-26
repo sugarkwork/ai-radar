@@ -1,5 +1,5 @@
 {
-  "count": 10254,
+  "count": 10268,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -51240,6 +51240,24 @@
       "path": "articles/2026-11-13-author-build-a-chatbot.md"
     },
     {
+      "name": "Build a UE5 Swamp Town with GPT-6.3 Astra and Tripo",
+      "genre": "article",
+      "url": "https://www.tripo3d.ai/tutorials/build-ue5-swamp-town-gpt-6-3-astra-tripo",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順や比較値はTripo Teamによる説明・作例であり、独立した実機検証は未確認。再現性・実用性は環境や各サービスの利用条件に依存する。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ahab_developer/status/2132697847669875145"
+      ],
+      "fetched_at": "2026-12-26T13:47:03.353371+00:00",
+      "path": "articles/2026-12-13-author-build-a-ue5-swamp-town-with-gpt-6.3-astra-and-tripo.md"
+    },
+    {
       "name": "Build a WordPress MCP plugin from scratch",
       "genre": "article",
       "url": "https://getbutterfly.com/build-a-wordpress-mcp-plugin-from-scratch/",
@@ -70070,6 +70088,24 @@
       "path": "articles/2026-12-09-author-qwen4-35b-mtp.md"
     },
     {
+      "name": "Qwen4-35B-A3BのGSQ-RCO IQ3_XXS版をRTX 5060 Ti 16GB×2で動かす手順と速度・GPUメモリの比較",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/15/genai-lab-203-qwen4-35b-a3b-gsq-rco-iq3-xxs-ista-daslab-on-rtx-5060-ti-16gb-x2-ollama-77-1-to-81-2-tok-s-vs-q4-k-m-44-2-to-72-4-vram-14gb-vs-23gb-3-25-bit-per-weight-per-tensor-precision-n-gram-table/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "77.1〜81.2 tok/s、GPUメモリ約14GB、ロード13.4秒、2ファイルのSHA-256一致は記事著者の報告で、独立検証は未実施。速度比較は記載された日本語3問の範囲で、記事自身も精度比較ではないとしている。配布元評価の再現、長文・コード・思考あり、16GB GPU 1枚での動作は確認されていない。記事の表示日付には2026-12-20と2026-12-15の両方があるため、公開日は本文中の2026-12-15を採用。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132583000852574673"
+      ],
+      "fetched_at": "2026-12-26T13:43:43.724610+00:00",
+      "path": "articles/2026-12-15-author-qwen4-35b-a3b-gsq-rco-iq3_xxs-rtx-5060-ti-16gb-2-gpu.md"
+    },
+    {
       "name": "Qwen4-Max now available on AI Gateway",
       "genre": "article",
       "url": "https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway",
@@ -82064,6 +82100,42 @@
       ],
       "fetched_at": "2026-12-24T08:32:37.776080+00:00",
       "path": "articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md"
+    },
+    {
+      "name": "生成AI研究室(201) tela v0.5.21——動画延長・音声生成・guidance・ComfyUI連携の手順",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/15/genai-lab-201-tela-v0-5-21-dec-14-59-commits-in-2-days-extend-seamless-video-audio-continuation-dub-lossless-video-to-audio-guidance-cfg-zero-star-apg-tcfg-slg-unpruned-comfy-org-checkpoints-hf-civita/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の技術説明と性能・挙動の記述は、記事中で参照される作者側文書に基づく。この記事自体では実機検証していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132580251633164743"
+      ],
+      "fetched_at": "2026-12-26T13:45:24.917797+00:00",
+      "path": "articles/2026-12-16-author-ai-201-tela-v0.5.21-guidance-comfyui.md"
+    },
+    {
+      "name": "生成AI研究室(202) MiniMax H3 Pro v0.8.0——長尺動画のViggle Remake・窓分割処理とeditモード",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/15/genai-lab-202-minimax-h3-pro-v0-8-0-dec-14-viggle-remake-long-shots-remake-chunked-sampler-latent-hold-124-frame-windows-39-overlap-on-16gb-remake-prompt-claude-or-local-vlm-edit-mode-example-11-no-vi/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事著者は自身の環境で未実測と明記。16GBでの124フレーム窓、処理結果、画質・効果は記事内で整理されたREADME・作者の説明に基づき、独立検証は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132581734483169318"
+      ],
+      "fetched_at": "2026-12-26T13:44:47.576010+00:00",
+      "path": "articles/2026-12-15-author-ai-202-minimax-h3-pro-v0.8.0-viggle-remake-edit.md"
     },
     {
       "name": "生成AI研究室(205) ComfyUI-Mie-Tela 0.18.1→0.19.1の変更点",
@@ -97041,6 +97113,37 @@
       "summary": "Claude Code向けスキルとして、HTMLとPlaywrightで映像フレームを生成し、ffmpegでエンコードする手順を案内する。READMEは、映像を時間tから決まるseek(t)関数で描画し、サブフレームを合成してモーションブラーを加え、ビートマップに沿ってシーンや効果音を配置する構成を説明している。"
     },
     {
+      "name": "Best Agent Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/LinklyAI/best-skills",
+      "repo": "LinklyAI/best-skills",
+      "license": "unknown",
+      "stars": 869,
+      "language": "unknown",
+      "created": "2026-08-11",
+      "updated": "2026-12-26",
+      "forks": 30,
+      "open_issues": 0,
+      "commits_30d": 34,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 65879,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ランキングの集計・評価はリポジトリ作者の説明に基づきます。個々の掲載Skillの品質やランキングの妥当性を独立に検証したものではありません。GitHub API上のライセンス情報は不明ですが、READMEにはCC BY 4.0の表示があります。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2132608824163156263"
+      ],
+      "fetched_at": "2026-12-26T13:48:49.842754+00:00",
+      "path": "entries/coding-agent/linklyai-best-skills.md",
+      "summary": "skills.sh、ClawHub、Tencent SkillHub、GitHub、Xなどの情報を集約したAgent Skillsのランキングを参照できます。READMEは、インストール数、7日間の動向、ソーシャル上の言及などを扱う9種類のランキングと、各リストの全件を含むCSVを案内しています。CSVの数値を独自に確"
+    },
+    {
       "name": "vpngate-home：日韩家宽技能包",
       "genre": "coding-agent",
       "url": "https://github.com/erick-hj010/vpngate-auto-sub",
@@ -97607,6 +97710,37 @@
       "fetched_at": "2026-12-25T03:59:31.679134+00:00",
       "path": "entries/coding-agent/nilbuild-stick-scene.md",
       "summary": "READMEによると、プロジェクトを読み取り、棒人間の場面案を2〜3件提示し、選んだ案の描画、フレーム確認、ページへの追加を行う。クリック、ホバー、画面への表示時などに再生できる。"
+    },
+    {
+      "name": "Unity Agent Plugin",
+      "genre": "coding-agent",
+      "url": "https://github.com/Unity-Technologies/unity-agent-plugin",
+      "repo": "Unity-Technologies/unity-agent-plugin",
+      "license": "unknown",
+      "stars": 769,
+      "language": "C#",
+      "created": "2026-08-06",
+      "updated": "2026-12-19",
+      "forks": 83,
+      "open_issues": 5,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 54,
+      "size_kb": 2752,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、スキルがプロジェクトのスクリプト・シーン・アセットを直接変更し、Unity CLIが利用可能な場合はEditor内でC#を実行することがあると説明している。大きな変更の前にバージョン管理へコミットするよう案内している。README上のライセンス表記はUnity Companion Licenseへのリンクで、添付内容だけではライセンス条件を確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132581393574363148"
+      ],
+      "fetched_at": "2026-12-26T13:47:08.405233+00:00",
+      "path": "entries/coding-agent/unity-technologies-unity-agent-plugin.md",
+      "summary": "Unity向けの using-unity スキルをコーディングエージェントに追加し、依頼内容に合うUnityスキルを選んで参照させる。READMEはClaude Code、Codex、Grok、Antigravity、GitHub Copilot CLIへの導入方法と、設定画面、ピクセルアートの表示、広告、IAP、タイ"
     },
     {
       "name": "Aletheore",
@@ -109700,6 +109834,37 @@
       "summary": "自然言語でタスクを指示し、エージェントにファイルの確認・編集、プロジェクト内検索、コマンド実行をさせられる。ツール権限は設定可能。OpenAI互換プロバイダーまたは組み込みプロバイダーを選べる。スキル、プラグイン、MCPサーバーで拡張できる。デスクトップ版はプロジェクトごとにチャットやサブエージェントをまとめ、ツール呼"
     },
     {
+      "name": "Codex Design Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/jaxxchen003/awesome-codex-skills",
+      "repo": "jaxxchen003/awesome-codex-skills",
+      "license": "MIT",
+      "stars": 16,
+      "language": "HTML",
+      "created": "2026-11-07",
+      "updated": "2026-12-25",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 34,
+      "commit_cadence": "daily",
+      "commits_90d": 66,
+      "size_kb": 7014,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADME本文では、投稿で言及された carousel-skill の収録を確認できない。個別スキルの収録状況は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/jaxxchen003/status/2132616121912017303"
+      ],
+      "fetched_at": "2026-12-26T13:40:33.434371+00:00",
+      "path": "entries/coding-agent/jaxxchen003-awesome-codex-skills.md",
+      "summary": "READMEによると、ウェブデザイン、生画像、生動画、モーション、デザインシステムなどのCodex / Agent Skillsを集めたリポジトリ。収録スキル数はREADME記載時点で536。"
+    },
+    {
       "name": "Muse-Engram",
       "genre": "coding-agent",
       "url": "https://github.com/lna-lab/Muse-Engram",
@@ -113101,6 +113266,37 @@
       "fetched_at": "2026-12-22T08:46:06.360602+00:00",
       "path": "entries/coding-agent/novasplace-csm-local.md",
       "summary": "公式README（0.5.0）は、Claude CodeとCodexのセッション向けに、ローカルの活動記録、保存したメモリ、セッション開始・再開・圧縮時のブリーフィング、同一プロジェクト内のセッション間メッセージングを説明しています。MCPツールとホスト側フックを使う構成です。元投稿は0.3.0について、短い活動記録、"
+    },
+    {
+      "name": "Carousel skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/iang0h/carousel-skill",
+      "repo": "iang0h/carousel-skill",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 7193,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/jaxxchen003/status/2132616121912017303"
+      ],
+      "fetched_at": "2026-12-26T13:41:07.128460+00:00",
+      "path": "entries/coding-agent/iang0h-carousel-skill.md",
+      "summary": "READMEによると、トピックとブランドカラーを指定し、編集可能な単一HTML内にカルーセルを配置する。6枚投稿または参照カードセットを作成でき、検査スクリプトはコントラスト、余白、重なり、語数を確認する。エクスポーターはスライドをPNGに出力する。"
     },
     {
       "name": "Glide",
@@ -129669,6 +129865,27 @@
       "fetched_at": "2026-12-21T09:09:54.255242+00:00",
       "path": "entries/finance-quant/dino1x-trimtab.md",
       "summary": "READMEによると、USDC vaultでNEAR Intents経由の現物ETHと同額のショートを組み合わせ、資金調達率の受払いを利用する設計。NEAR契約がヘッジ許容範囲やドローダウン等を制限する。MCPサーバー、日次収益表示、検証CLIも含む。"
+    },
+    {
+      "name": "USDD",
+      "genre": "finance-quant",
+      "url": "https://usdd.io/",
+      "pricing": "unknown",
+      "pricing_detail": "公式ページでサービス利用料金の全体条件を確認できず。投稿はETH/WBTC Vaultの期間限定1% stability feeを述べるが、公式ページ上で未確認。",
+      "signup_required": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿のETH/WBTC 1% stability feeキャンペーンと2026年12月26日の期限は、確認した公式ページでは検証できなかった。公式アプリはJavaScript必須で条件を読み取れず、現在の料金・キャンペーン条件は不明。Vault利用には担保清算リスクがある。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/joejossy_12/status/2132572589361119608"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/finance-quant/usdd.io-usdd.md",
+      "summary": "暗号資産を担保にUSDDを発行し、担保を売却せずに流動性を得るためのステーブルコイン・Vaultサービス。"
     },
     {
       "name": "Water and Cooling in the U.S. Data-Center Buildout",
@@ -172539,6 +172756,24 @@
       "summary": "Qwen公式モデルカードによると、画像エンコーダーを備えた因果言語モデルで、総35BパラメータのMoE（3B活性化）に加え、20Bのn-gram埋め込みと2BのMTPを含む。ネイティブコンテキスト長は1,048,576トークン。Transformers、vLLM、SGLang、TokenSpeed等での利用方法が案内さ"
     },
     {
+      "name": "Qwen4-35B-A3B GSQ-RCO IQ3_XXSのOllama登録手順と実測記録",
+      "genre": "model-serving",
+      "url": "https://x.com/Phantom_202601/status/2132583199218012640",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・GPUメモリ・ロード時間とSHA-256照合は記事著者の報告であり、今回の独立実測ではない。著者自身も速度比較は3問の範囲で、配布元の評価値を再現した精度比較ではないと記載。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132583199218012640"
+      ],
+      "fetched_at": "2026-12-26T13:36:08.359312+00:00",
+      "path": "articles/2026-12-15-author-qwen4-35b-a3b-gsq-rco-iq3_xxs-ollama.md"
+    },
+    {
       "name": "Qwen4-35B-A3B MTP Q4_0 tables GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/DevParker/qwen4-35b-a3b-mtp-q4-tables-gguf",
@@ -193999,6 +194234,37 @@
       "summary": "READMEでは、MP4、MOV、WebM、MKV、HLS、WAVE、MP3などの読み書き、25種類以上の動画・音声・字幕コーデックのエンコードとデコード、トランスマックスやトランスコード、リサイズ、回転、クロップ、リサンプリング、トリミングなどを案内しています。ブラウザー内でのメディア処理を目的とするJavaScri"
     },
     {
+      "name": "yoinks",
+      "genre": "other",
+      "url": "https://github.com/pablostanley/yoinks",
+      "repo": "pablostanley/yoinks",
+      "license": "MIT",
+      "stars": 7543,
+      "language": "TypeScript",
+      "created": "2026-07-16",
+      "updated": "2026-07-17",
+      "forks": 616,
+      "open_issues": 46,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 342,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の「1,800以上のサイト対応」などの説明は独立検証されていない。READMEでは、初回にyt-dlpを取得し、既存のyt-dlpがあればそれを利用、ffmpegはPATH上のものまたは同梱のffmpeg-staticを使用すると説明されている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124150087479886020"
+      ],
+      "fetched_at": "2026-12-26T13:49:17.958205+00:00",
+      "path": "entries/other/pablostanley-yoinks.md",
+      "summary": "READMEによると、YouTube、X/Twitter、Instagram、Threads、TikTokなどのURLから動画を取得でき、フォーマット選択画面で解像度または音声のみのMP3を選べます。ターミナル画面では矢印キー、j/k、数字キー、マウスで選択でき、完了時に保存先のパスを表示します。既定の保存先は ~/D"
+    },
+    {
       "name": "OpenAuth",
       "genre": "other",
       "url": "https://github.com/anomalyco/openauth",
@@ -207782,6 +208048,35 @@
       "summary": "READMEでは、ESP8266/ESP8285およびESP32（original、pico、S2、S3、C3、C6）向けに、3Dプリンター、サンドテーブル、CNCで使用するファームウェアと説明されている。"
     },
     {
+      "name": "pythonocc-core",
+      "genre": "other",
+      "url": "https://github.com/tpaviot/pythonocc-core",
+      "repo": "tpaviot/pythonocc-core",
+      "license": "LGPL-3.0",
+      "stars": 2014,
+      "language": "SWIG",
+      "created": "2014-08-25",
+      "updated": "2026-12-01",
+      "forks": 409,
+      "open_issues": 298,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 50,
+      "size_kb": 109275,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2132583109724148050"
+      ],
+      "fetched_at": "2026-12-26T13:40:04.555085+00:00",
+      "path": "entries/other/tpaviot-pythonocc-core.md",
+      "summary": "OpenCascade Technologyのモデリングカーネルを基盤に、Pythonから3Dモデリングやデータ交換を行うためのライブラリです。READMEはPythonからOpenCascadeのC++クラスの大部分へアクセスできること、tkinter・PyQt・PySide・wxPython、Webブラウザー、Ju"
+    },
+    {
       "name": "题了个题 · StudyOnTV",
       "genre": "other",
       "url": "https://github.com/chadyi/StudyOnTV",
@@ -211834,6 +212129,37 @@
       "fetched_at": "2026-12-26T02:50:56.335639+00:00",
       "path": "entries/other/drawpile-drawpile.md",
       "summary": "同じキャンバス上で他の人と一緒に描画、ペイント、アニメーション制作ができる。"
+    },
+    {
+      "name": "WxCleaner",
+      "genre": "other",
+      "url": "https://github.com/yqxie1991/WxCleaner",
+      "repo": "yqxie1991/WxCleaner",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-01-06",
+      "updated": "2026-08-20",
+      "forks": 136,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 5778,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README 所称“确保 100% 准确率”及“极速”等效果未独立验证。X 投稿提及 v1.1.0 及 v1.0.0 启动崩溃，但所附 README 未提供版本对应信息，无法据此确认该版本提醒。",
+      "stars": 1376,
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124151849498378428"
+      ],
+      "fetched_at": "2026-12-26T13:49:39.932643+00:00",
+      "path": "entries/other/yqxie1991-wxcleaner.md",
+      "summary": "微信の受信ファイルを指定フォルダからスキャンし、ファイルサイズ、先頭部分のハッシュ、全体のハッシュを使って重複ファイルを識別するとREADMEに記載されています。結果にはパス、サイズ、更新日時などが表示され、削除候補は既定でパスの短いファイルを残すようにマークされます。選択したファイルはシステムのごみ箱へ移動します。こ"
     },
     {
       "name": "Spectral.js",
@@ -219283,6 +219609,37 @@
       "fetched_at": "2026-12-07T06:44:57.479050+00:00",
       "path": "entries/other/incldue-cineflow.md",
       "summary": "READMEでは、TVBox設定やJSON配列などから片源を取り込み、設定済みの複数片源を横断して検索する機能を説明している。映画・番組の推薦や自然言語検索、アプリ内再生、再生履歴・続きからの再生、片源の手動測速、局域網機器への投屏なども記載されている。これらはREADMEに記載された機能であり、独立した実機検証結果で"
+    },
+    {
+      "name": "gpucanvas",
+      "genre": "other",
+      "url": "https://github.com/berkantay/gpucanvas",
+      "repo": "berkantay/gpucanvas",
+      "stars": 610,
+      "forks": 47,
+      "open_issues": 0,
+      "size_kb": 13329,
+      "language": "TypeScript",
+      "created": "2026-11-12",
+      "updated": "2026-12-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 10,
+      "commits_90d": 83,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2124148330351702478"
+      ],
+      "fetched_at": "2026-12-26T13:43:58.228678+00:00",
+      "path": "entries/other/berkantay-gpucanvas.md",
+      "summary": "Reactまたは通常のDOM要素をキャンバス上に配置し、WebGPUとHTML-in-Canvasが使える環境ではGPUで描画する。編集機能で要素の選択・移動・リサイズができ、スナップガイドやシェーダー効果、スナップショット、遷移も備える。エージェント向けには、表示中の要素をID付きJSONツリーとして取得し、任意領域"
     },
     {
       "name": "Obsidian Hider",
