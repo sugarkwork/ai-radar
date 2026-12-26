@@ -1,5 +1,5 @@
 {
-  "count": 9536,
+  "count": 9556,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -16950,6 +16950,37 @@
       "summary": "公式READMEでは、Humanoidキャラクターで再生できるUnity向けアニメーションクリップ集と説明されている。READMEは86クリップを対象にしたリターゲット検証結果も報告しているが、これはリポジトリ作者側の測定報告。"
     },
     {
+      "name": "Dream House",
+      "genre": "3d-motion",
+      "url": "https://github.com/ranahaani/dream-house",
+      "repo": "ranahaani/dream-house",
+      "license": "unknown",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-14",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 26422,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは初版で、額縁や家具の選択には人の確認が必要と説明している。テストスイートはロードマップ上で未実装。README記載の動作例は作者による説明で、独立した実機検証ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2133049479586795853"
+      ],
+      "fetched_at": "2026-12-26T04:56:49.176180+00:00",
+      "path": "entries/3d-motion/ranahaani-dream-house.md",
+      "summary": "住宅のスケッチまたは部屋リストを入力し、Blenderで部屋・壁・ドア・窓・家具などを個別オブジェクトとして構築する。部屋ごとの静止画とドールハウス表示をレンダリングする。スケッチの読み取りを重ね描きで確認し、部屋の重なり、進入経路のない部屋、壁を貫通する家具、開閉を妨げるドアスイングを検査するとREADMEは説明して"
+    },
+    {
       "name": "ProcToon-3D",
       "genre": "3d-motion",
       "url": "https://github.com/zjy1325-pixel/proctoon-3d",
@@ -21959,6 +21990,42 @@
       "fetched_at": "2026-11-06T08:07:10Z",
       "path": "models/3d-motion/speridlabs-idol.md",
       "summary": "物体が写った1枚の画像 (写真・レンダリング・生成画像) から、最大 1,048,576 個の 3D Gaussian を生成し、標準的な 3DGS の .ply として出力する"
+    },
+    {
+      "name": "Inhabitant: long-horizon human-scene interaction",
+      "genre": "3d-motion",
+      "url": "https://ryenhails.github.io/Inhabitant/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "74/75タスク完了などの数値は著者によるInhabitベンチマーク上の報告で、各タスク1回の実行。一般の制作環境やBlenderでの効果・再現性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123899193794179216"
+      ],
+      "fetched_at": "2026-12-26T05:02:47.707251+00:00",
+      "path": "articles/2026-11-18-author-inhabitant-long-horizon-human-scene-interaction.md"
+    },
+    {
+      "name": "Inhabitant: 空間制御と定量フィードバックによる長期人間・シーン相互作用エージェント",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2611.25005",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク結果は著者らが論文で報告した値で、独立実測ではない。評価はInhabitの75タスク・31レイアウトと記載されたモデル条件に基づくため、他のシーンやアニメーション制作での実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123899193794179216"
+      ],
+      "fetched_at": "2026-12-26T05:03:03.906838+00:00",
+      "path": "articles/2026-11-18-author-inhabitant.md"
     },
     {
       "name": "Inkling 2 Mini-3D-Coder",
@@ -48225,6 +48292,22 @@
       "path": "articles/2026-11-10-author-cncf-openshell-sandbox-ai.md"
     },
     {
+      "name": "CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた",
+      "genre": "article",
+      "url": "https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tech_rem24/status/2133049718058217730"
+      ],
+      "fetched_at": "2026-12-26T04:57:43.844844+00:00",
+      "path": "articles/2026-12-15-author-cpu-ai-kanaria-v1.0-parakeet.md"
+    },
+    {
       "name": "CPython 0-Day Vulnerabilities Threaten the AI Supply Chain",
       "genre": "article",
       "url": "https://runsybil.com/blog/cpython-0-day-vulnerabilities-threaten-the-ai-supply-chain",
@@ -49042,6 +49125,24 @@
       ],
       "fetched_at": "2026-12-26T02:41:16.271327+00:00",
       "path": "articles/2026-11-19-author-chatgpt-business-release-notes-dots-for-chatgpt-business-standard.md"
+    },
+    {
+      "name": "ChatGPT Dotsのメールアドレス「dotmail」の取得案内",
+      "genre": "article",
+      "url": "https://x.com/Leviwoyun/status/2133050632844214705",
+      "published": "2026-06-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者のハンドル取得試行結果と、短縮URLの投稿時点での遷移先は確認できていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Leviwoyun/status/2133050632844214705"
+      ],
+      "fetched_at": "2026-12-26T04:55:22.923838+00:00",
+      "path": "articles/2026-06-26-author-chatgpt-dots-dotmail.md"
     },
     {
       "name": "ChatGPT Images 2.6のGIF生成・参照画像機能",
@@ -58225,6 +58326,24 @@
       "path": "articles/2026-12-24-author-joshin.md"
     },
     {
+      "name": "Juggernaut Moss TurboのComfyUIワークフローと設定例",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1yltyhf/juggernaut_moss_turbo_finetune_showcase_a_simple/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GTX 1650 4GB VRAM環境での動作と生成時間は投稿者の報告で、独立検証は未確認。テキストエンコーダーが品質を落とさないという説明も投稿者の主張。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aiaicreate/status/2133050972985606597"
+      ],
+      "fetched_at": "2026-12-26T04:57:15.661907+00:00",
+      "path": "articles/2026-12-15-author-juggernaut-moss-turbo-comfyui.md"
+    },
+    {
       "name": "Just-in-Time Skill Retrieval via Long-Horizon State Tracking",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.01701",
@@ -61938,6 +62057,24 @@
       "path": "articles/2026-11-11-author-muse-445-69-line.md"
     },
     {
+      "name": "Muse活用事例69件と、LINEを読み取り専用で接続する手順を紹介する記事",
+      "genre": "article",
+      "url": "https://tetumemo.m-newsletter.com/posts/7d38ccbc84e72def?promo=B94083",
+      "published": "2026-11-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "定期巡回やLINE接続の実用性・再現性は独立に確認していない。記事は一部が有料購読者向けで、配布されるHTMLレポートや手順セットの内容も公開部分からは全件確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/nodenodenode1/status/2133050491810488539"
+      ],
+      "fetched_at": "2026-12-26T04:55:28.237412+00:00",
+      "path": "articles/2026-11-11-author-muse-69-line-a5a651452a.md"
+    },
+    {
       "name": "Muse活用事例69件の調査レポートと、Beeper経由でLINEをMuseに読み取り専用接続する手順",
       "genre": "article",
       "url": "https://tetumemo.m-newsletter.com/posts/7d38ccbc84e72def",
@@ -64820,6 +64957,24 @@
       ],
       "fetched_at": "2026-12-22T11:00:16.546461+00:00",
       "path": "articles/2026-12-17-author-qmmr-quantum-inspired-redundancy-control-for-retrieval-augmented-generation.md"
+    },
+    {
+      "name": "QRコードの真贋判定｜TOPPAN「MaskTone」実証実験で発表されたこと・まだ分からないこと",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-23-qr-code-shingan-hantei-toppan-masktone-jisshou.html",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の一致度の例は著者が計算で作った図で、実際の印刷・測定結果ではない。印刷解像度やQRコード寸法の数値はScantrustの資料に基づく別製品の条件であり、MaskToneの条件ではないと記事に明記されている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2136355281999446100"
+      ],
+      "fetched_at": "2026-12-26T05:00:36.351635+00:00",
+      "path": "articles/2026-12-23-author-qr-toppan-masktone.md"
     },
     {
       "name": "QUASAR: Lowering the Loss Floor of Quantization-Aware Training with Loss-Aware Reconstruction",
@@ -72450,6 +72605,24 @@
       "path": "articles/2026-12-23-author-cartes-sur-tables-fran-ois-hollande-d-voile-un-jeu-pour-affronter-les-questions.md"
     },
     {
+      "name": "「4000個」のアプリを自作　最初は“全然興味ナシ“だった社員を巻き込んだ、老舗建設会社のDXがすごかった",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/business/articles/2611/20/news030.html",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "導入社の担当者への取材記事であり、アプリ数や削減額、AI顔認証を含む効果は記事中の説明に基づく。独立した実測や検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Awed_Urshy/status/2123900041433915612"
+      ],
+      "fetched_at": "2026-12-26T05:00:17.425657+00:00",
+      "path": "articles/2026-11-20-author-4000-dx.md"
+    },
+    {
       "name": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
       "genre": "article",
       "url": "https://sakana.ai/dena-marlin/",
@@ -73818,6 +73991,24 @@
       "path": "articles/2026-12-21-author-ec.md"
     },
     {
+      "name": "フルデュプレックスなモデルでAITuber同士の掛け合い動画を作ってみよう",
+      "genre": "article",
+      "url": "https://developers.cyberagent.co.jp/blog/archives/68429/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の手順や作者の所感は独立に実行・検証していないため、実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ca_developers/status/2133054324179980557"
+      ],
+      "fetched_at": "2026-12-26T04:51:48.236355+00:00",
+      "path": "articles/2026-12-16-author-aituber.md"
+    },
+    {
       "name": "フロン排出抑制法の見直しと冷媒回収・点検工具の紹介",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-19-freon-kaishu-kisei-asada.html",
@@ -74567,6 +74758,24 @@
       ],
       "fetched_at": "2026-12-10T00:33:24.657972+00:00",
       "path": "articles/2026-12-10-author-16c96002.md"
+    },
+    {
+      "name": "動画生成AIなしでCodexに15秒動画を作らせた制作例",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2132019450090340583",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GTX 1650 SUPERでの完走、4K・60fps・900フレームなどは投稿者の報告で、独立した実測・動作確認は未実施。コード、設定、詳細な再現手順は投稿本文に掲載されていないため、同じ成果を再現できるかは未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2133057062557077618"
+      ],
+      "fetched_at": "2026-12-26T04:51:01.505804+00:00",
+      "path": "articles/2026-12-13-author-ai-codex-15.md"
     },
     {
       "name": "動画生成AIを使わずにアニメを作ってみた｜Claude Codeが「タイムシートと撮影」を書くセルアニメ方式を再現",
@@ -84944,6 +85153,37 @@
       "fetched_at": "2026-12-21T07:28:08.785820+00:00",
       "path": "entries/coding-agent/letta-ai-letta-code.md",
       "summary": "エージェントの記憶とコンテキストをGitで管理し、メッセージ検索、スキル、サブエージェント、フック、定期実行を設定できる。CLIやブラウザ、Slack、Telegramなどから利用できる。"
+    },
+    {
+      "name": "Wondel.ai Agent Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/wondelai/skills",
+      "repo": "wondelai/skills",
+      "license": "MIT",
+      "stars": 4024,
+      "language": "Shell",
+      "created": "2026-01-29",
+      "updated": "2026-12-25",
+      "forks": 393,
+      "open_issues": 11,
+      "commits_30d": 28,
+      "commit_cadence": "daily",
+      "commits_90d": 36,
+      "size_kb": 4046,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/opensourcelab9/status/2136650713413611619"
+      ],
+      "fetched_at": "2026-12-26T05:01:12.178524+00:00",
+      "path": "entries/coding-agent/wondelai-skills.md",
+      "summary": "公式READMEによると、ベストセラー書籍や業界スタイルガイドをもとにした52のフレームワーク系スキルと、15のメタスキルを収録。14のガイド付き進行スキルは段階ごとに判断事項を質問し、進行状況をプロジェクトのdocs/に保存する。hillclimbは成果物やインターフェースを関連フレームワークに照らして0〜10点で評"
     },
     {
       "name": "Claude Code Hooks Mastery",
@@ -95519,6 +95759,37 @@
       "fetched_at": "2026-12-13T23:25:52.520272+00:00",
       "path": "entries/coding-agent/czottmann-pi-automode.md",
       "summary": "Piのエージェントによるツール呼び出しを実行前に検査し、権限拒否ルール、決定的な拒否チェック、または自動モード分類器の拒否判定に一致する操作を遮断する拡張機能です。READMEによると、ユーザーが入力する ! / !! シェルコマンドは対象外で、サンドボックスでもありません。"
+    },
+    {
+      "name": "NPCTalk",
+      "genre": "coding-agent",
+      "url": "https://github.com/christos-antono/NPCTalk",
+      "repo": "christos-antono/NPCTalk",
+      "license": "MIT",
+      "stars": 237,
+      "language": "Python",
+      "created": "2026-10-15",
+      "updated": "2026-11-12",
+      "forks": 22,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 271,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133079684401283539"
+      ],
+      "fetched_at": "2026-12-26T04:50:33.716456+00:00",
+      "path": "entries/coding-agent/christos-antono-npctalk.md",
+      "summary": "READMEでは、プレイヤーの音声を文字起こしし、NPCのペルソナや周辺状況を使って短い返答を生成し、Fish Audioの音声サーバーでNPCの声として再生し、ゲーム側のアクションも呼び出す構成を説明しています。ゲーム側に必要な接続点として、話しかけられたNPCの特定、関連するシーン情報の取得、NPC位置での音声再生"
     },
     {
       "name": "Rustify",
@@ -138432,6 +138703,27 @@
       "summary": "ベクトル類似検索とベクトルデータベースを提供するサービス。埋め込みベクトルとペイロードを保存・検索・管理できる。公式リポジトリはセマンティック検索や類似検索などの用途を挙げている。"
     },
     {
+      "name": "QuiverAI Arrow 2.5 — Vercel AI Gateway",
+      "genre": "link-service",
+      "url": "https://vercel.com/ai-gateway/models/quiverai/arrow-2.5",
+      "pricing": "paid",
+      "pricing_detail": "通常料金は入力$4/100万トークン、出力$20/100万トークン。Vercel公式ページは、未払いの無料ユーザーに30日ごと$5のクレジットを案内。Arrow 2.5の期間限定無料提供は2026年12月18日までと公式告知。",
+      "signup_required": "API利用はAI Gateway APIキーまたはOIDCトークンで認証。Playgroundの利用に必要なアカウント条件はページ記載から確定できない。",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が案内した2026年12月18日までの期間限定無料提供は終了。公式ページの現行表示では入力100万トークンあたり$4、出力100万トークンあたり$20で、未払いの無料ユーザー向けに30日ごと$5のクレジットが案内されている。投稿の「拡大してもぼやけない」という品質効果は独立確認していない。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Lengyunoi/status/2133076004197310742"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/link-service/vercel.com-quiverai-arrow-2.5-vercel-ai-gateway.md",
+      "summary": "小さなビットマップ画像から編集可能なSVGを作る用途向けに、Vercel AI Gateway上のQuiverAI Arrow 2.5を紹介するモデルページ。"
+    },
+    {
       "name": "QwenCloud Token Plan",
       "genre": "link-service",
       "url": "https://qwencloud.com/pricing/token-plan",
@@ -158209,6 +158501,54 @@
       "fetched_at": "2026-12-25T06:48:28Z",
       "path": "models/model-serving/jesdga-hy4-flash-basalt.md",
       "summary": "Tencent Hy4-flashの重みをBasalt向けに量子化・再梱包したモデル。配布元とBasalt 0.5.0のリリースでは、チャット、ツール呼び出し、画像入力、最大1,048,576トークンのコンテキストへの対応を説明している。OpenAI・Anthropic互換APIはBasalt側の機能。Hy4-flas"
+    },
+    {
+      "name": "Hy4.1-Flash Sushi STQ 2.25bpw",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/beamster/Hy4.1-Flash-Sushi-STQ-2.25bpw",
+      "model": "beamster/Hy4.1-Flash-Sushi-STQ-2.25bpw",
+      "license": "other",
+      "downloads": 1,
+      "likes": 2,
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象モデルカード本文を取得できず、対象packの利用ライセンス、ファイル内容、必要なSushi版、メモリ要件、top-1値の測定条件は不明。投稿者の説明ではpreview2が必要とされている。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Beamsters1/status/2136402536986722438"
+      ],
+      "fetched_at": "2026-12-26T04:53:09.494393+00:00",
+      "path": "models/model-serving/beamster-hy4.1-flash-sushi-stq-2.25bpw.md",
+      "summary": "Sushiで利用するHy4.1-FlashのSTQ 2.25bpw量子化pack。Sushi公式READMEは、SushiをApple Silicon向けのローカルAIサーバーとして説明し、STQ形式に対応するとしている。"
+    },
+    {
+      "name": "Hy4.1-Flash-Sushi-STQ",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/beamster/Hy4.1-Flash-Sushi-STQ",
+      "model": "beamster/Hy4.1-Flash-Sushi-STQ",
+      "license": "other",
+      "downloads": 1,
+      "likes": 0,
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象モデルのREADMEを取得できず、量子化形式の詳細、実行条件、利用ライセンスの具体的な条項、および投稿者が述べるtop-1・必要メモリの条件は確認できていない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Beamsters1/status/2136402536986722438"
+      ],
+      "fetched_at": "2026-12-26T04:53:04.519599+00:00",
+      "path": "models/model-serving/beamster-hy4.1-flash-sushi-stq.md",
+      "summary": "Hy4.1 FlashをSushi向けに量子化したモデルとして公開。作者の投稿では、Sushi 2.0.0-preview2での対応と、96GB以上の環境向けとして紹介されている。top-1約97%という数値は作者の説明。"
     },
     {
       "name": "Hy4.1-flash Basalt版の構成と必要環境に関する投稿",
@@ -224255,6 +224595,54 @@
       "summary": "配布者は、LiquidAI/LFM3-1.7Bを基に拒否方向を除去した1.7Bパラメータのテキスト生成モデルと説明しています。モデルカード掲載の評価では、有害プロンプトへの拒否率がベースモデルより低く、通常の能力評価ではGSM8KとCMMLUはほぼ同等、MMLUは低下したと報告されています。これは配布者の評価報告であり"
     },
     {
+      "name": "LLM-jp-4.2-8B Thinking GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking-GGUF",
+      "model": "llm-jp/llm-jp-4.2-8b-thinking-GGUF",
+      "license": "apache-2.0",
+      "downloads": 518,
+      "likes": 11,
+      "created": "2026-12-22",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布者は研究開発用モデルであり本番サービスへの直接利用を想定していないと説明している。回答の正確性・安全性は用途に応じた評価が必要。必要な実行資源は選ぶ量子化形式や実行環境によって異なり、特定環境での動作は未確認。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mei_dai7158/status/2136371072442437673"
+      ],
+      "fetched_at": "2026-12-26T04:54:11+00:00",
+      "path": "models/other/llm-jp-llm-jp-4.2-8b-thinking-gguf.md",
+      "summary": "LLM-jp-4.2-8b-thinkingのGGUF形式モデルを取得し、llama.cppなどを使ってローカルでテキスト生成を実行できる。モデルカードにはBF16およびQ4_K_Mのファイルが掲載されている。"
+    },
+    {
+      "name": "LLM-jp-4.2-8b-thinking-FP8",
+      "genre": "other",
+      "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking-FP8",
+      "model": "llm-jp/llm-jp-4.2-8b-thinking-FP8",
+      "license": "apache-2.0",
+      "downloads": 23,
+      "likes": 1,
+      "created": "2026-12-22",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードに必要なGPU・メモリなどの具体的なハードウェア要件は記載されていない。ローカル実行できる環境は利用者側で確認が必要。公式評価の数値は元の llm-jp-4.2-8b-thinking についての記載で、FP8版固有の独立評価とは確認できない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mei_dai7158/status/2136371072442437673"
+      ],
+      "fetched_at": "2026-12-26T05:00:00+00:00",
+      "path": "models/other/llm-jp-llm-jp-4.2-8b-thinking-fp8.md",
+      "summary": "テキスト生成用のLLM。モデルカードにはTransformersでの直接読み込み、pipeline利用、vLLMまたはSGLangでのサーバー起動例が掲載されている。"
+    },
+    {
       "name": "LapDraw",
       "genre": "other",
       "url": "https://github.com/SachinyadavAug20/lapdraw",
@@ -238544,6 +238932,37 @@
       "summary": "READMEは、VITSベースのニューラルTTS、8言語のG2P・音素化（日本語・英語・中国語・スペイン語・フランス語・ポルトガル語・スウェーデン語・韓国語）、現行の学習済みモデル6言語による合成を説明している。日本語向け機能としてOpenJTalk統合や韻律情報などを挙げる。Python、Rust、Go、C#、WAS"
     },
     {
+      "name": "BlueTTS",
+      "genre": "tts-audio",
+      "url": "https://github.com/maxmelichov/BlueTTS",
+      "repo": "maxmelichov/BlueTTS",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "音声品質やクローン類似度などの数値はREADME記載の作者による測定結果で、独立した実測ではありません。",
+      "stars": 244,
+      "forks": 31,
+      "open_issues": 0,
+      "size_kb": 6586,
+      "language": "Python",
+      "created": "2026-02-27",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 15,
+      "commits_90d": 69,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123861436136931508"
+      ],
+      "fetched_at": "2026-12-26T04:51:25.461424+00:00",
+      "path": "entries/tts-audio/maxmelichov-bluetts.md",
+      "summary": "ONNX Runtime上でテキスト音声合成を行います。READMEには、参照音声を使った声のクローン、音声チャンクを順次返すstream()、OpenAI互換の音声合成サーバーが記載されています。"
+    },
+    {
       "name": "Mirli (旧 Soundbox)",
       "genre": "tts-audio",
       "url": "https://github.com/HamSanders/soundbox",
@@ -240207,6 +240626,30 @@
       "fetched_at": "2026-12-24T18:50:39Z",
       "path": "models/tts-audio/audarai-audar-asr-v2-edge.md",
       "summary": "アラビア語音声認識をローカル環境で実行するモデル。AudarAIの公式記事は、Python MLX、ネイティブC++、PyTorchのランタイムとローカルWeb UIを案内している。記事の説明では、アラビア語の地域方言、英語、アラビア語と英語が混在する音声を対象としている。"
+    },
+    {
+      "name": "BlueV3-onnx v3.0.1",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/notmax123/BlueV3-onnx",
+      "model": "notmax123/BlueV3-onnx",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "日本語の対応可否は一次資料で確認できず不明。投稿記載のXeon 2 vCPUでの5.4×/9.5×という速度値は、確認した公式資料では裏付けられない。",
+      "downloads": 0,
+      "likes": 21,
+      "created": "2026-07-11",
+      "updated": "2026-12-01",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123861436136931508"
+      ],
+      "fetched_at": "2026-12-26T04:51:04Z",
+      "path": "models/tts-audio/notmax123-bluev3-onnx.md",
+      "summary": "作者の公式READMEによると、BlueV3-onnxはONNX Runtimeで動く多言語TTSモデルで、参照音声からのゼロショット音声生成、文単位のチャンク配信、OpenAI互換のPOST /v1/audio/speechサーバーに対応する。作者は参照音声から声質やピッチ水準を取り込み、話し方・表現の再現は不安定と"
     },
     {
       "name": "Chotu-TTS v0.3",
