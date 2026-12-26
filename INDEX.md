@@ -2,9 +2,9 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 10615 件 — リポジトリ 6863, リンク集 289, 記事 2736, モデル 707, プロンプト 20 / ⚑ 要確認 9100 件
+収録 10618 件 — リポジトリ 6864, リンク集 289, 記事 2738, モデル 707, プロンプト 20 / ⚑ 要確認 9103 件
 
-## リポジトリ（6863）
+## リポジトリ（6864）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
@@ -5048,7 +5048,7 @@
 | [web-reels](entries/video-gen/rabin-a-web-reels.md) ⚑ | 0 | 0 | 週次 | 5 | 2026-11-08 | 2026-11-18 | 2026-12-26 | unknown |
 | [ナレーション動画メーカー](entries/video-gen/furuyan1234-gemini-narration-studio.md) ⚑ | 0 | 0 | 毎日 | 46 | 2026-12-25 | 2026-12-26 | 2026-12-26 | MIT |
 
-### モデル推論・配信（335）
+### モデル推論・配信（336）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5203,6 +5203,7 @@
 | [D-FINE-seg](entries/model-serving/argoha-d-fine-seg.md) | 251 | 43 | 毎日 | 21 | 2026-12-23 | 2026-12-26 | 2026-12-26 | Apache-2.0 |
 | [HRX System / Loom](entries/model-serving/rocm-hrx-system.md) ⚑ | 227 | 64 | 毎日 | 100+ | 2026-12-16 | 2026-12-16 | 2026-12-26 | Apache-2.0 |
 | [local-llm-chat-ui](entries/model-serving/manmay01-bug-local-llm-chat-ui.md) ⚑ | 224 | 51 | 週次 | 12 | 2026-12-12 | 2026-12-14 | 2026-12-26 | MIT |
+| [FITQ — Fewest-Instruction Trellis Quantization](entries/model-serving/morrowmake-fitq.md) ⚑ | 220 | 37 | 毎日 | 100+ | 2026-12-26 | 2026-12-26 | 2026-12-26 | Apache-2.0 |
 | [NVIDIA SoloSpec](entries/model-serving/nvlabs-solospec.md) ⚑ | 215 | 22 | 毎日 | 100+ | 2026-12-15 | 2026-12-24 | 2026-12-26 | MIT |
 | [SpecPilot](entries/model-serving/stargazerx0-specpilot.md) | 214 | 12 | 月次 | 3 | 2026-11-16 | 2026-11-23 | 2026-12-26 | Apache-2.0 |
 | [Inference Gateway](entries/model-serving/inference-gateway-inference-gateway.md) ⚑ | 212 | 46 | 毎日 | 57 | 2026-12-23 | 2026-12-24 | 2026-12-26 | Apache-2.0 |
@@ -9122,9 +9123,9 @@
 - **[Mynah-4B](models/prompt-other/buildwithadrian-mynah-4b.md)** ⚑
   - X向けの新規投稿、返信、引用投稿の文案を生成する。例文を与えて文体を合わせる使い方も、公式使用ガイドに記載されている。
 
-## 記事（2736）
+## 記事（2738）
 
-### 記事（2243）
+### 記事（2245）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
@@ -10655,6 +10656,7 @@
 - **[Scene Weight Doctor の Blender シーン診断手順](articles/2026-12-17-author-scene-weight-doctor-blender.md)**
 - **[Scene2Sound: Auditory-Grounded Soundscape Generation for 3D Gaussian Worlds](articles/2026-08-01-author-scene2sound-auditory-grounded-soundscape-generation-for-3d-gaussian-worlds.md)**
 - **[SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](articles/2026-12-16-author-scenecompiler-build-less-see-better-for-token-efficient-spatial-reasoning-over-v.md)** ⚑
+- **[Schanuel’s conjecture](articles/2026-12-11-author-schanuel-s-conjecture.md)** ⚑
 - **[Scoop: Inside Anthropic's "meaningless" pause](articles/2026-12-22-author-scoop-inside-anthropic-s-meaningless-pause.md)** ⚑
 - **[Scriptnotes 269 transcript: Mystery Vs. Confusion](articles/2016-10-11-author-scriptnotes-269-transcript-mystery-vs.-confusion.md)**
 - **[Scriptnotes Ep 351: Full Circle — Transcript](articles/2018-05-30-author-scriptnotes-ep-351-full-circle-transcript.md)** ⚑
@@ -10790,6 +10792,7 @@
 - **[The Top 100 AI Papers in 2026](articles/2026-12-15-author-the-top-100-ai-papers-in-2026.md)** ⚑
 - **[The Ultimate LoRA Training Guide for KREA2](articles/2026-07-24-author-the-ultimate-lora-training-guide-for-krea2.md)** ⚑
 - **[The Winners and Losers of AI’s First Big Election](articles/2026-11-10-author-the-winners-and-losers-of-ai-s-first-big-election.md)** ⚑
+- **[The abc conjecture](articles/2026-12-11-author-the-abc-conjecture.md)** ⚑
 - **[The attack chain behind the v1.107.0 LiteLLM release](articles/2026-10-23-oliver-jensen-mateo-wang-litellm-the-attack-chain-behind-the-v1.107.0-litellm-release.md)**  Oliver Jensen、Mateo Wang（LiteLLM）
 - **[The best free AI in 2026](articles/2026-12-23-author-the-best-free-ai-in-2026.md)** ⚑
 - **[The companies ahead use Claude](articles/2026-11-08-author-the-companies-ahead-use-claude.md)** ⚑
@@ -14458,6 +14461,7 @@
 - [Scaling agentic discovery reveals anomalous biological phenomena](articles/2026-12-18-author-scaling-agentic-discovery-reveals-anomalous-biological-phenomena-6e822ff41322b35d.md) — unverified / 著者らは実験検証した4件を報告しているが、この論文の記述を独立した再現結果とは扱わない。その他の候補は検証待ちのconjectureを含む。
 - [Scaling agentic discovery reveals anomalous biological phenomena](articles/2026-12-18-author-scaling-agentic-discovery-reveals-anomalous-biological-phenomena.md) — unverified / unverified。論文は著者らの報告であり、独立した再現性や実用性は確認していない。本文中の実験結果も著者らによる報告として扱う。
 - [SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](articles/2026-12-16-author-scenecompiler-build-less-see-better-for-token-efficient-spatial-reasoning-over-v.md) — unverified / 精度とコストは著者の評価結果。独立した再現性は未確認。約3分の1という値は評価条件に依存し、論文では出力トークンに重みを付けたコスト指標も使用している。
+- [Schanuel’s conjecture](articles/2026-12-11-author-schanuel-s-conjecture.md) — unverified / プレプリントに記された証明・結論の正しさは独立に確認していない。
 - [Scoop: Inside Anthropic's "meaningless" pause](articles/2026-12-22-author-scoop-inside-anthropic-s-meaningless-pause.md) — unverified / Anthropicの研究継続や開発加速に関する評価は、Axiosが取材した匿名の業界関係者や記事内で紹介された人物の主張です。記事中に独立検証の方法や根拠データは示されていません。
 - [Scriptnotes Ep 351: Full Circle — Transcript](articles/2018-05-30-author-scriptnotes-ep-351-full-circle-transcript.md) — unverified / 手順は著者らの解説として掲載。独立した実用性・再現性の検証は未実施（unverified）。
 - [Scriptnotes Ep. 239: What is good writing? — Transcript](articles/2016-03-03-author-scriptnotes-ep.-239-what-is-good-writing-transcript.md) — unverified / 元投稿の「直前の台詞を入れ替えても返答が成立するなら具体的な手掛かりを加える」というテスト手順は、確認した書き起こしでは明示されていない。記事で確認できるのは、台詞が相手の発言を聞き、処理した反応として感じられるようにするという助言。
@@ -14551,6 +14555,7 @@
 - [The Top 100 AI Papers in 2026](articles/2026-12-15-author-the-top-100-ai-papers-in-2026.md) — unverified / 記事ページの一覧本文を直接取得できず、選定基準・順位付けの詳細は確認できない。Gated DeltaNet-2の手法と評価結果は論文著者の報告であり、独立実測ではない。
 - [The Ultimate LoRA Training Guide for KREA2](articles/2026-07-24-author-the-ultimate-lora-training-guide-for-krea2.md) — unverified / Rawで学習してTurboで使う互換性や、推奨データ枚数・露出回数による効果は記事内の説明であり、独立した検証や公式資料による裏付けは確認していない。
 - [The Winners and Losers of AI’s First Big Election](articles/2026-11-10-author-the-winners-and-losers-of-ai-s-first-big-election.md) — unverified / ページ上部にProject Management Instituteとの提携を示すスポンサー記事の内容が混在している。記事本文にはページ内の公開日「2026-11-10」と署名欄の「Nov 4, 2026」が併記されているため、公開日の表記には注意。記事中の調査・選挙結果の主張はTIME記事の記述であり、各リンク先資料までは個別に検証していない。
+- [The abc conjecture](articles/2026-12-11-author-the-abc-conjecture.md) — unverified / 論文の主張は独立に検証されていない。OpenAIのリポジトリは、公開物を完成した学術論文ではなく研究データとして扱い、未形式化の結果には問題があり得ると説明している。abc予想が証明済みであるとは記載しない。
 - [The best free AI in 2026](articles/2026-12-23-author-the-best-free-ai-in-2026.md) — unverified / 掲載された機能・上限・価格は記事の著者による記述であり、各提供元の現行条件として独立には確認していない。投稿文のGitHub Copilotの月2,000回補完など、投稿にある個別の主張がこの記事で裏付けられているとは確認できない。条件は変更される可能性がある。
 - [The companies ahead use Claude](articles/2026-11-08-author-the-companies-ahead-use-claude.md) — unverified / 数値はThe AI Reportのベンチマーク回答者による自己申告の集計で、全企業を代表するとは確認できない。また、AI導入段階とClaude利用の関連を示すスナップショットであり、Claude利用が導入段階の進展をもたらす証拠ではない。
 - [The components of agent memory](articles/2026-11-06-anthropic-engineering-the-components-of-agent-memory.md) — unverified / 評価はAnthropicの報告に基づく。独立再現、別タスクへの一般化、記憶の保守に必要な計算コストは未検証。
@@ -17480,6 +17485,7 @@
 - [jailbreak-ai](entries/model-serving/51bodila-jailbreak-ai.md) — unverified / 実用性や再現性は独立に確認していません。README記載のWindows 11 + RTX 3060での実行結果は作者の報告です。README後半の記載は入力で省略されているため、追加の仕様は確認できていません。
 - [HRX System / Loom](entries/model-serving/rocm-hrx-system.md) — unverified / READMEによるとtech previewで、インターフェースと対応ターゲットは変更中です。現行の対応ターゲットおよびインストール手順は公式ドキュメントで確認してください。実用性・再現性は未確認です。
 - [local-llm-chat-ui](entries/model-serving/manmay01-bug-local-llm-chat-ui.md) — unverified / READMEの変更履歴にはv1.1.0の日付として2026-12-15が記載されており、確認日（2026-12-14）より後です。README記載のベンチマークは作者によるローカルテストの報告で、独立検証は確認できていません。
+- [FITQ — Fewest-Instruction Trellis Quantization](entries/model-serving/morrowmake-fitq.md) — unverified / README本文は提供範囲で途中までのため、依存関係、完全な実行条件、最短の変換手順は確認できない。速度・品質に関する数値や効果はREADMEの説明であり、独立検証として確認していない。
 - [NVIDIA SoloSpec](entries/model-serving/nvlabs-solospec.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [Inference Gateway](entries/model-serving/inference-gateway-inference-gateway.md) — unverified / Museとの接続手順や、各プロバイダーのAPIキー・料金などの利用条件は、確認したREADMEの範囲では不明。
 - [capy-flash](entries/model-serving/valeriodolci-capy-flash.md) — unverified / 一次資料で未確認: 技術背景・実行条件。

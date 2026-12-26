@@ -1,5 +1,5 @@
 {
-  "count": 10615,
+  "count": 10618,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -74617,6 +74617,24 @@
       "path": "articles/2026-12-16-author-scenecompiler-build-less-see-better-for-token-efficient-spatial-reasoning-over-v.md"
     },
     {
+      "name": "Schanuel’s conjecture",
+      "genre": "article",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プレプリントに記された証明・結論の正しさは独立に確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/promptixAI/status/2132591459585163473"
+      ],
+      "fetched_at": "2026-12-26T18:17:13.514445+00:00",
+      "path": "articles/2026-12-11-author-schanuel-s-conjecture.md"
+    },
+    {
       "name": "Scoop: Inside Anthropic's \"meaningless\" pause",
       "genre": "article",
       "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
@@ -76964,6 +76982,24 @@
       ],
       "fetched_at": "2026-11-10T20:07:59Z",
       "path": "articles/2026-11-10-author-the-winners-and-losers-of-ai-s-first-big-election.md"
+    },
+    {
+      "name": "The abc conjecture",
+      "genre": "article",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文の主張は独立に検証されていない。OpenAIのリポジトリは、公開物を完成した学術論文ではなく研究データとして扱い、未形式化の結果には問題があり得ると説明している。abc予想が証明済みであるとは記載しない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/promptixAI/status/2132591459585163473"
+      ],
+      "fetched_at": "2026-12-26T18:16:59.043277+00:00",
+      "path": "articles/2026-12-11-author-the-abc-conjecture.md"
     },
     {
       "name": "The attack chain behind the v1.107.0 LiteLLM release",
@@ -169262,6 +169298,37 @@
       "fetched_at": "2026-12-14T11:02:34.575121+00:00",
       "path": "entries/model-serving/manmay01-bug-local-llm-chat-ui.md",
       "summary": "公式READMEによると、Windows上でGGUFモデルを読み込み、ブラウザーから操作するローカルAIエージェントです。複数段階の指示やブラウザー内のツール実行、Temperature・Top-P・Top-K・Context・Seedの調整、システムプロンプト設定、生成速度とレイテンシの表示を説明しています。これらは"
+    },
+    {
+      "name": "FITQ — Fewest-Instruction Trellis Quantization",
+      "genre": "model-serving",
+      "url": "https://github.com/Morrowmake/fitq",
+      "repo": "Morrowmake/fitq",
+      "license": "Apache-2.0",
+      "stars": 220,
+      "language": "Python",
+      "created": "2026-12-02",
+      "updated": "2026-12-26",
+      "forks": 37,
+      "open_issues": 21,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 144653,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README本文は提供範囲で途中までのため、依存関係、完全な実行条件、最短の変換手順は確認できない。速度・品質に関する数値や効果はREADMEの説明であり、独立検証として確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132431790979600780"
+      ],
+      "fetched_at": "2026-12-26T18:15:34.644242+00:00",
+      "path": "entries/model-serving/morrowmake-fitq.md",
+      "summary": "READMEによると、FITQ 2.0は圧縮ニューラルネットワーク重み用のバイナリ/safetensors形式仕様で、参照適合確認資料を含む。別プロジェクトのfitq量子化器はHugging FaceのdenseおよびMixture-of-ExpertsモデルからFITQ 2.0チェックポイントを作成、検証、評価する参"
     },
     {
       "name": "NVIDIA SoloSpec",
