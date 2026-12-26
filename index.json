@@ -1,5 +1,5 @@
 {
-  "count": 10632,
+  "count": 10658,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -8951,6 +8951,37 @@
       "summary": "READMEによると、TreeGen StudioはWebGL2対応ブラウザー内で樹木のジオメトリとテクスチャをローカル生成します。樹木の形状・シェーダーグラフを編集し、LOD、風データ、各種モデル形式を出力できます。README記載の対応先はUnity、Unreal Engine、Godot、Blender、Thre"
     },
     {
+      "name": "AniGen: Unified S³ Fields for Animatable 3D Asset Generation",
+      "genre": "3d-motion",
+      "url": "https://github.com/VAST-AI-Research/AniGen",
+      "repo": "VAST-AI-Research/AniGen",
+      "license": "unknown",
+      "stars": 639,
+      "language": "Python",
+      "created": "2026-02-27",
+      "updated": "2026-07-15",
+      "forks": 50,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 99510,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの主張と掲載例は著者による説明で、独立した動作検証ではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132422849327751427"
+      ],
+      "fetched_at": "2026-12-26T18:46:22.677099+00:00",
+      "path": "entries/3d-motion/vast-ai-research-anigen.md",
+      "summary": "READMEによると、単一画像を入力し、メッシュ・関節スケルトン・スキニングウェイトを含むアニメーション可能な3Dアセットを生成する。形状・骨格・スキンを共通の空間表現で扱い、まず疎な構造を生成してから詳細な形状と関節構造を生成する。動物、人型、機械などを対象例として挙げている。"
+    },
+    {
       "name": "π⁴ (Pi4)",
       "genre": "3d-motion",
       "url": "https://github.com/yyfz/Pi4",
@@ -11993,6 +12024,37 @@
       "fetched_at": "2026-12-23T02:14:52.448172+00:00",
       "path": "entries/3d-motion/salesforceairesearch-blip-3d.md",
       "summary": "READMEによると、同じモデルとサンプラーで、テキスト、単一画像、またはカメラ姿勢を与えない2〜4枚の画像から3Dアセットを生成する。出力はベースカラー・メタリック・ラフネスを含むテクスチャ付き full.glb と、形状のみの shape.glb / shape.obj。ブラウザー上のHugging Face Sp"
+    },
+    {
+      "name": "CUPID: Generative 3D Reconstruction via Joint Object and Pose Modeling",
+      "genre": "3d-motion",
+      "url": "https://github.com/cupid3d/Cupid",
+      "repo": "cupid3d/Cupid",
+      "license": "MIT",
+      "stars": 245,
+      "language": "Jupyter Notebook",
+      "created": "2025-10-27",
+      "updated": "2026-10-24",
+      "forks": 10,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 103322,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではコードとモデルの大部分がMITライセンスとされる一方、一部サブモジュールは異なるライセンスの場合がある。個々のサブモジュールの条件はこのREADME抜粋だけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2124344619395600670"
+      ],
+      "fetched_at": "2026-12-26T18:35:27.175222+00:00",
+      "path": "entries/3d-motion/cupid3d-cupid.md",
+      "summary": "入力画像からカメラ姿勢を推定し、テクスチャ付きメッシュを再構成して画像との比較レンダーを保存できる。複数オブジェクトではセグメンテーションマスクを使って個別に再構成し、シーン内で整列・合成する。GLBとカメラ情報を出力し、README記載の変換スクリプトで.blendシーンに変換する。複数オブジェクトの再構成は非遮蔽オ"
     },
     {
       "name": "Mira-Scene",
@@ -50353,6 +50415,22 @@
       "path": "articles/2026-11-18-author-asu-open-sources-open4dgs-for-genlock-free-4d-gaussian-splatting.md"
     },
     {
+      "name": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.17287",
+      "published": "2026-12-10",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/LenardReads/status/2132364967420834146"
+      ],
+      "fetched_at": "2026-12-26T18:45:41.803383+00:00",
+      "path": "articles/2026-12-10-author-atlas-agentic-asr-tuning-for-research-labor-scaling.md"
+    },
+    {
       "name": "AWS CDK における単体テストの使い所を学ぶ",
       "genre": "article",
       "url": "https://aws.amazon.com/jp/builders-flash/202411/learn-cdk-unit-test/",
@@ -52895,6 +52973,24 @@
       ],
       "fetched_at": "2026-12-22T22:06:07.049869+00:00",
       "path": "articles/2026-12-19-author-blender-ai.md"
+    },
+    {
+      "name": "BlenderとNano Banana 3で複数視点からキャラクターにテクスチャを投影する手順",
+      "genre": "article",
+      "url": "https://x.com/danikkk_wqs/status/2132375819536228455",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順の実用性・再現性は独立確認していない。作業時間やソフト費用を節約できるという効果は投稿者の主張で、裏付けは確認できていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/danikkk_wqs/status/2132375819536228455"
+      ],
+      "fetched_at": "2026-12-26T18:41:13.487787+00:00",
+      "path": "articles/2026-12-14-author-blender-nano-banana-3.md"
     },
     {
       "name": "Blenderの灰色モデルをLTXで仕上げるスキル",
@@ -65895,6 +65991,24 @@
       "path": "articles/2026-12-15-author-llms.md"
     },
     {
+      "name": "LLMエージェントの継続的自己改善 HarnessWeaver：モデルか配線かを切り分けて初回成功率31.5%→56.8%",
+      "genre": "article",
+      "url": "https://note.com/sort5691/n/n65dd1e3e60cf",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "成功率やコストの数値は論文著者の報告であり、独立した再現実験ではない。評価対象はALFWorldとOmni-MATHの2ベンチマークで、実務タスクへの適用性や長期運用での再現性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/kotaro_ai_eva/status/2132380428678090938"
+      ],
+      "fetched_at": "2026-12-26T18:40:12.330753+00:00",
+      "path": "articles/2026-12-14-author-llm-harnessweaver-31.5-56.8.md"
+    },
+    {
       "name": "LaBraM at Scale: Scaling Data and Models for EEG Pretraining",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.03165",
@@ -69373,6 +69487,22 @@
       ],
       "fetched_at": "2026-12-04T14:20:30.729805+00:00",
       "path": "articles/2026-11-11-author-muse-meta-ai.md"
+    },
+    {
+      "name": "Museのバグバウンティ報告：支払い総額約120万ドル",
+      "genre": "article",
+      "url": "https://muse.ai/blog/securing-muse",
+      "published": "2026-11-02",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2132385360592396406"
+      ],
+      "fetched_at": "2026-12-26T18:34:45.600222+00:00",
+      "path": "articles/2026-11-02-author-muse-120.md"
     },
     {
       "name": "Museのメモリを毎晩点検し、週1回の承認制で整理する運用例",
@@ -83007,6 +83137,22 @@
       ],
       "fetched_at": "2026-12-22T00:56:11.256747+00:00",
       "path": "articles/2026-12-19-author-ai-d17fcb19a3aaa2e5.md"
+    },
+    {
+      "name": "ハードウェアの研究開発-新しい体験作り",
+      "genre": "article",
+      "url": "https://zenn.dev/t_iwamoto/articles/50acd4e7ed9a01",
+      "published": "2026-12-13",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/baba5246/status/2132389755711356929"
+      ],
+      "fetched_at": "2026-12-26T18:42:28.197496+00:00",
+      "path": "articles/2026-12-13-author-8c10b196.md"
     },
     {
       "name": "バングラデシュ銀行がサイバー攻撃を受けた14機関を公表",
@@ -102971,6 +103117,37 @@
       "summary": "PDFまたはレンダリング済みページ上で文章を選択し、数式や図を囲って変更内容を指示できる。READMEによると、エージェントには該当箇所のソース行が渡され、変更はPDF上の組版前後で確認して承認・却下・コメントできる。READMEはOverleafとの双方向ライブ同期、各タスクをGit worktreeで分離して承認済"
     },
     {
+      "name": "SaturnCAD-Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/Haruhi764/SaturnCAD-Skill",
+      "repo": "Haruhi764/SaturnCAD-Skill",
+      "license": "MIT",
+      "stars": 586,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-12-25",
+      "forks": 73,
+      "open_issues": 7,
+      "commits_30d": 63,
+      "commit_cadence": "daily",
+      "commits_90d": 92,
+      "size_kb": 6076,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明・検証例は作者による記述。掲載内容から独立した動作確認はしていない。READMEは純Python DXFとWindows版AutoCADを使う原生DWG/PDFの経路を区別し、AutoCAD 2021以降の他バージョンやmacOSの一部経路は未検証としている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2136667471197417674"
+      ],
+      "fetched_at": "2026-12-26T18:37:32.697609+00:00",
+      "path": "entries/coding-agent/haruhi764-saturncad-skill.md",
+      "summary": "READMEによると、Codex向けの2D CAD作図支援スキルで、編集可能なDXFの生成、既存DXFの局所修正、幾何・寸法・寸法チェーンなどの検査を行う。純PythonのDXF作業はAutoCAD不要。Windows版AutoCADを使う別経路ではDWG保存やPDF出力に対応すると説明されている。"
+    },
+    {
       "name": "Personal Codex Vault",
       "genre": "coding-agent",
       "url": "https://github.com/jxnl/personal-monorepo-template",
@@ -116649,6 +116826,37 @@
       "summary": "OpenCodeのコンテキスト使用量をメッセージ、ツール、システムプロンプト、AGENTS.md、Skills、MCP、残り容量に分けて表示します。圧縮しきい値をコンテキストウィンドウの10〜95%で設定でき、手動圧縮も実行できます。セッション統計や、初回トークン待ち時間、書き込み速度、直近40応答の速度なども表示しま"
     },
     {
+      "name": "ts23d",
+      "genre": "coding-agent",
+      "url": "https://github.com/developerz-ai/ts23d",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・手順は公式READMEの記述に基づく。実機での実行や再現性は未確認。",
+      "repo": "developerz-ai/ts23d",
+      "stars": 5,
+      "forks": 2,
+      "open_issues": 0,
+      "size_kb": 259551,
+      "language": "TypeScript",
+      "created": "2026-10-26",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 43,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132430402916958249"
+      ],
+      "fetched_at": "2026-12-26T18:43:22.830157+00:00",
+      "path": "entries/coding-agent/developerz-ai-ts23d.md",
+      "summary": "TypeScriptのレシピからゲーム向けGLBを生成し、パーツ名、LOD、接触シート、QA結果を出力するツール。READMEではCPU上で動作し、GPU・クレジット・外部サービスを必要としないと説明している。"
+    },
+    {
       "name": "Atlas Agent Readiness",
       "genre": "coding-agent",
       "url": "https://github.com/deboste/agent-readiness",
@@ -127263,6 +127471,37 @@
       "summary": "READMEでは、金融分析、マーケット情報、株式リサーチ、ポートフォリオ、バックテスト、アルゴ取引、ニュース、経済情報、AIチャットなどを掲げている。Enterprise版についてはリアルタイムデータ、マルチエージェントAIリサーチ、ブローカー接続、バックテストおよびアルゴ実行を案内している。これらはREADME上の提"
     },
     {
+      "name": "TradingAgents-CN Community Edition",
+      "genre": "finance-quant",
+      "url": "https://github.com/hsliuping/TradingAgents-CN",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投資助言ではなく学習・研究用とREADMEに明記。分析結果や模擬取引の有効性、実運用での成績は独立確認していない。READMEではコミュニティ版を「コアエンジン Apache-2.0 + アプリケーション層 proprietary」の混合ライセンスとしている。 GitHub APIでライセンスを確認できていません。",
+      "repo": "hsliuping/TradingAgents-CN",
+      "stars": 33456,
+      "forks": 6920,
+      "open_issues": 139,
+      "size_kb": 102327,
+      "language": "Python",
+      "created": "2025-06-26",
+      "updated": "2026-12-02",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 13,
+      "commits_90d": 20,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/_zheergen/status/2136708515368759712"
+      ],
+      "fetched_at": "2026-12-26T18:36:57.362542+00:00",
+      "path": "entries/finance-quant/hsliuping-tradingagents-cn.md",
+      "summary": "公式READMEの説明では、A株の単一銘柄・一般テーマ研究、自然言語による株式スクリーニング、複数の分析役による研究、模擬取引、学習機能を備える。v3.0の主な機能として、自然言語選股、Agentによる分析経路の自動計画、Skillの生成・検証・登録を挙げている。これらはREADMEに記載された機能説明であり、分析精度"
+    },
+    {
       "name": "NautilusTrader",
       "genre": "finance-quant",
       "url": "https://github.com/nautechsystems/nautilus_trader",
@@ -134622,6 +134861,37 @@
       "summary": "READMEによると、暗号資産チャート向けのPine Script v6インジケーター8種類を収録。反転候補、出来高・値幅、複数時間足の圧力、現物と無期限先物のフロー、清算密度、注文ブロックや需給ゾーン、マクロ指標のリスクスコア、エントリー・損切り・利確ラインとアラートを扱う。これは作者が説明する機能で、分析の正確さや"
     },
     {
+      "name": "TradingView Indicators",
+      "genre": "finance-quant",
+      "url": "https://github.com/matt0733/tradingview-indicators",
+      "repo": "matt0733/tradingview-indicators",
+      "license": "unknown",
+      "language": "unknown",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者のREADMEに記載された機能・説明であり、独立した実機検証は未実施。SMT比較市場のリアルタイムデータがない場合、TradingViewで遅延し、ライブのSMT表示が遅れるか欠落することがある。ライセンスはCC BY-NC 4.0で、商用利用には許可が必要。 GitHub APIでライセンスを確認できていません。",
+      "stars": 2,
+      "forks": 1,
+      "open_issues": 0,
+      "size_kb": 281,
+      "created": "2026-09-30",
+      "updated": "2026-12-24",
+      "commits_30d": 9,
+      "commits_90d": 73,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/_zheergen/status/2136842438362980422"
+      ],
+      "fetched_at": "2026-12-26T18:39:02.938411+00:00",
+      "path": "entries/finance-quant/matt0733-tradingview-indicators.md",
+      "summary": "作者のREADMEによると、Pine Script v6のインジケーター9種を収録。SMT Divergenceはチャートと比較市場（既定はES、YM）の間の乖離を表示。ほかに、過去の月・週・日高安値やプレマーケット高安値、Quarterly Theoryのtrue open、NWOG/NDOG/RTHギャップと中間・"
+    },
+    {
       "name": "Waddah Attar Explosion V2 [SHK] の Python 移植",
       "genre": "finance-quant",
       "url": "https://github.com/edyatl/waddah-attar-explosion",
@@ -139722,6 +139992,37 @@
       "fetched_at": "2026-12-01T22:17:06.394739+00:00",
       "path": "entries/image-gen/rhinoc-xprite-pixelate.md",
       "summary": "AI生成のピクセルアートからピクセルグリッドを復元し、各セルを1ピクセルに整える。通常画像をピクセルアートに変換する用途にも使える。READMEにはブラウザーとNode.jsで動作するとある。"
+    },
+    {
+      "name": "Emotica",
+      "genre": "image-gen",
+      "url": "https://github.com/deepratna-awale/Emotica",
+      "repo": "deepratna-awale/Emotica",
+      "license": "MIT",
+      "stars": 100,
+      "language": "Python",
+      "created": "2023-12-29",
+      "updated": "2026-12-25",
+      "forks": 8,
+      "open_issues": 1,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 96,
+      "size_kb": 21727,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・効果は作者の説明であり、独立した実機検証ではない。再現性や実用性は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2124352170497626354"
+      ],
+      "fetched_at": "2026-12-26T18:49:09.481557+00:00",
+      "path": "entries/image-gen/deepratna-awale-emotica.md",
+      "summary": "キャラクター画像から28種類の表情を描き直し、ポーズ、衣装、背景、画風を維持する表情スプライトを作成する。AUTOMATIC1111、Forge、reForge、SD.Nextの拡張、ComfyUI／SwarmUIのカスタムノード、InvokeAIノード、各環境のAPIを使うスタンドアロンアプリ、SillyTavern"
     },
     {
       "name": "LiteCa",
@@ -151370,6 +151671,37 @@
       "fetched_at": "2026-12-22T12:27:22.355040+00:00",
       "path": "entries/link-inspiration/dataelement-awesome-gpt-6.3-astra.md",
       "summary": "GPT-6.3 Astraで作られた作品の動画デモを、プレビューと作者クレジット付きで閲覧できる。READMEは93件を掲載するとしている。"
+    },
+    {
+      "name": "Kehribar Kahve — Scroll-driven Coffee Scrollytelling Site",
+      "genre": "link-inspiration",
+      "url": "https://github.com/berkayozdmr21/coffee-scrollytelling-site",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは確認できず、利用・改変・再配布の条件は不明。READMEによるとページ本文はトルコ語で、ブランド情報・連絡先・住所はプレースホルダー。記載された機能や動作は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "berkayozdmr21/coffee-scrollytelling-site",
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 4872,
+      "language": "JavaScript",
+      "created": "2026-11-26",
+      "updated": "2026-11-26",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132370000228864335"
+      ],
+      "fetched_at": "2026-12-26T18:45:15.821643+00:00",
+      "path": "entries/link-inspiration/berkayozdmr21-coffee-scrollytelling-site.md",
+      "summary": "READMEによると、Canvas 2Dと素のJavaScriptで、豆が割れて挽かれ、抽出されてラテアートになる場面をスクロールに同期して描画する。進行に合わせて説明パネルを切り替え、粒子演出、低性能端末向けの軽量モード、prefers-reduced-motion時の静止画面とカード表示も備える。問い合わせフォーム"
     },
     {
       "name": "Awesome Indie Hacking",
@@ -176821,6 +177153,30 @@
       "summary": "Thinking Machines LabのInkling 2 MiniをBasaltで動かすための自己完結型パック。重み、画像エンコーダー、トークナイザー、チャットテンプレート、DSpark drafterを含み、画像入力、ツール呼び出し、reasoning effortに対応すると配布者が説明。最大1,048,57"
     },
     {
+      "name": "Inkling-2-Mini (UD-Q4_K_XL) for AMD Loom",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/loom-fun/unsloth-Inkling-2-Mini-loom",
+      "model": "loom-fun/unsloth-Inkling-2-Mini-loom",
+      "license": "apache-2.0",
+      "downloads": 2967,
+      "likes": 37,
+      "created": "2026-11-21",
+      "updated": "2026-12-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は配布者がAMD Ryzen AI Max+ 395／Radeon 8060S、Ubuntu 24.04上で測定した報告です。別環境での性能は確認されていません。正確性ゲートは、kernel_testsとlogitsに証拠がなく、他の掲載ゲートもこのパッケージでは未再実行（前ビルドでの結果のみ）と記載されています。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124323508859572285"
+      ],
+      "fetched_at": "2026-12-26T18:44:04+00:00",
+      "path": "models/model-serving/loom-fun-unsloth-inkling-2-mini-loom.md",
+      "summary": "配布ページの説明では、非変更のInkling-2-Mini GGUFチェックポイント向けに生成したLoomプログラムとmodel.jsonを含むパッケージ。OpenAI形式のチャット補完API、tool calling、思考出力の設定、投機的デコード、画像入力に対応すると記載されています。パッケージの設定値は1リクエス"
+    },
+    {
       "name": "Inkling-2-Mini GSQ-RCO GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -176891,6 +177247,30 @@
       "fetched_at": "2026-12-24T16:29:19Z",
       "path": "models/model-serving/lessthanthreeai-inkling-2-mini-humanlike-chat-gguf.md",
       "summary": "配布者の説明では、16GB GPU向けのGGUF量子化モデルを提供し、会話用途を想定している。投稿には利用手順と評価結果への案内があるが、評価値や条件はこの確認では取得できていない。"
+    },
+    {
+      "name": "Kanana-2-o-1.3b",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b",
+      "model": "kakaocorp/kanana-2-o-1.3b",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードにはスマートフォンでの実行条件や具体的なGPU・VRAM要件は示されていません。KoOCRBench 93.36はカードの表に記載されていますが、8B級の他社モデルを上回るという投稿の一般化は確認できません。比較表ではKoOCRBenchでHyperCLOVAX-SEED-Omni-8Bが54.25、Kananaが93.36です。韓国語・英語以外は評価されておらず、性能が低い可能性があるとされています。",
+      "downloads": 2254,
+      "likes": 23,
+      "created": "2026-12-10",
+      "updated": "2026-12-11",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ner0__chan/status/2132368154991231336"
+      ],
+      "fetched_at": "2026-12-26T18:48:38Z",
+      "path": "models/model-serving/kakaocorp-kanana-2-o-1.3b.md",
+      "summary": "Kakaoのモデルカードでは、テキスト・画像・音声を入力してテキストで応答するオムニモーダルモデルとして紹介されています。画像・文書の理解、音声認識、複数話者の文字起こし、音声による質問応答、ツール呼び出しに対応すると説明されています。ストリーミング音声認識と韓国語・英語間の翻訳例も掲載されています。KoOCRBenc"
     },
     {
       "name": "Kvark-Sparkle-2.1-35B-A3B-FP8",
@@ -220589,6 +220969,37 @@
       "summary": "手続き型の地形生成とテクスチャ作成を行うツール。READMEでは、OpenCL 2.0を使うGPU生成とCPU生成、40以上のノードを備えるノードエディター、侵食処理、テクスチャベイク、GLSLシェーダーの編集・出力、OBJ・GLTF・GLB・STLなどへの出力を紹介している。これらはREADMEに記載された機能で、独"
     },
     {
+      "name": "Mimi",
+      "genre": "other",
+      "url": "https://github.com/yuxino/Mimi",
+      "repo": "yuxino/Mimi",
+      "license": "MIT",
+      "stars": 1267,
+      "language": "Rust",
+      "created": "2026-07-22",
+      "updated": "2026-12-26",
+      "forks": 77,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 222103,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "音声認識・翻訳の対応言語や利用条件はサービスによって異なる。クラウドサービスでは利用料が発生する場合がある。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ruyi3699/status/2124347387158417473"
+      ],
+      "fetched_at": "2026-12-26T18:42:22.289893+00:00",
+      "path": "entries/other/yuxino-mimi.md",
+      "summary": "公式READMEによると、システム音声またはマイクの音声から字幕を表示し、原文と翻訳を同時表示、または片方だけの表示を選べます。macOS・Windows 11ではアプリ単位、Linuxでは再生ストリーム単位で音声入力を選べると記載されています。"
+    },
+    {
       "name": "WolvenKit",
       "genre": "other",
       "url": "https://github.com/WolvenKit/WolvenKit",
@@ -235380,6 +235791,37 @@
       "summary": "PythonからProcessingの機能を使ってスケッチや静止画を作成できるライブラリ。READMEには、setup/draw関数で図形を描き、マウスクリック時に色を変える基本例がある。module、class、imported、static、processingの各モードを説明している。"
     },
     {
+      "name": "Open Maker",
+      "genre": "other",
+      "url": "https://github.com/afterlight-engineering/open-maker",
+      "repo": "afterlight-engineering/open-maker",
+      "license": "AGPL-3.0",
+      "stars": 159,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-26",
+      "forks": 11,
+      "open_issues": 7,
+      "commits_30d": 88,
+      "commit_cadence": "daily",
+      "commits_90d": 88,
+      "size_kb": 19178,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではベータ版とされている。機能の説明は作者の記載に基づき、実機での動作や出力品質は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2136701909746766021"
+      ],
+      "fetched_at": "2026-12-26T18:37:20.569649+00:00",
+      "path": "entries/other/afterlight-engineering-open-maker.md",
+      "summary": "READMEによると、AIがパラメトリックCADモデルを作成し、STL・3MF・STEP形式で出力する。文章のほか写真、スケッチ、PDF、3Dファイルを入力でき、寸法変更、部品の分解表示、動作表示、印刷時に起きやすい問題の確認などを備えると作者は説明している。これらはREADME上の機能説明であり、独立した動作確認では"
+    },
+    {
       "name": "AI Engineering Fundamentals",
       "genre": "other",
       "url": "https://github.com/elrincondeldev/AI-Engineering-Fundamentals",
@@ -237791,6 +238233,35 @@
       "summary": "公式READMEは、深度推定、セグメンテーション、背景除去、OCR、フレーム補間、アップスケール、姿勢推定などの画像・映像系タスクを挙げています。SAM 3のテキスト概念によるセグメンテーションとFlorence-2のvision-language機能も記載されています。READMEによると、モデルIDを指定して読み込"
     },
     {
+      "name": "AnchorSCAD",
+      "genre": "other",
+      "url": "https://github.com/owebeeone/anchorscad",
+      "repo": "owebeeone/anchorscad",
+      "license": "LGPL-2.1",
+      "stars": 80,
+      "language": "Python",
+      "created": "2022-05-07",
+      "updated": "2026-12-26",
+      "forks": 2,
+      "open_issues": 2,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 36,
+      "size_kb": 4476,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2136852325851693100"
+      ],
+      "fetched_at": "2026-12-26T18:38:09.224647+00:00",
+      "path": "entries/other/owebeeone-anchorscad.md",
+      "summary": "Pythonでパラメトリックな3D形状を定義し、名前付きアンカーを使って部品を配置・組み立てる。STL、複数素材対応3MF、OpenSCADソースを生成できる。任意のデスクトップビューアーでは部品やアセンブリの確認、デザイン比較ができる。"
+    },
+    {
       "name": "BeanMic",
       "genre": "other",
       "url": "https://github.com/forrestchang/beanmic",
@@ -238101,6 +238572,37 @@
       "fetched_at": "2026-12-26T14:47:09.444562+00:00",
       "path": "entries/other/goblinhack-zorbash.md",
       "summary": "ターン制ダンジョンクローラー。ゲーム中にTABキーを押してピクセルアート表示とASCII表示を切り替えられる。"
+    },
+    {
+      "name": "freecad-web",
+      "genre": "other",
+      "url": "https://github.com/Virtastic/freecad-web",
+      "repo": "Virtastic/freecad-web",
+      "license": "LGPL-2.1",
+      "stars": 76,
+      "language": "Python",
+      "created": "2026-07-02",
+      "updated": "2026-12-23",
+      "forks": 10,
+      "open_issues": 7,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 25,
+      "size_kb": 9319,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・対応状況・精度の説明はリポジトリREADMEに記載された作者側の報告であり、独立検証ではない。共有セッションを有効にすると共有文書はディスク上に暗号化されず保存されるとREADMEに記載。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2136836061313847656"
+      ],
+      "fetched_at": "2026-12-26T18:39:26.064864+00:00",
+      "path": "entries/other/virtastic-freecad-web.md",
+      "summary": "READMEはFreeCAD 1.1.3をWebAssemblyとしてブラウザー内で実行する構成と説明している。作者の説明では、FreeCADのワークベンチ、OCCT形状カーネル、CPythonとPythonワークベンチを含む。READMEの機能一覧にはモデリング、FEM、ファイル入出力、Addon Manager、ブ"
     },
     {
       "name": "TronCut",
@@ -239826,6 +240328,37 @@
       "fetched_at": "2026-12-23T04:36:09.757275+00:00",
       "path": "entries/other/for-real-labs-brickbuilder-ai.md",
       "summary": "テキストや画像のプロンプトからLEGOモデルを生成し、組み立てをチェックする。3Dプレビュー、組み立て説明書、パーツ一覧、ダウンロード可能なLDrawファイルを提供し、生成後のモデル変更も依頼できる。"
+    },
+    {
+      "name": "Kerno",
+      "genre": "other",
+      "url": "https://github.com/jessegyger/kerno",
+      "repo": "jessegyger/kerno",
+      "license": "unknown",
+      "stars": 46,
+      "language": "TypeScript",
+      "created": "2026-12-01",
+      "updated": "2026-12-26",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 153027,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供されたREADMEは「3D-Printing-Native CAD」節の途中までで、投稿にあるApache-2.0ライセンスとライブMCPサーバーはこの資料範囲で確認できない。READMEはApache-2.0バッジを示すが、ライセンス本文は未提供。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2136809728693178610"
+      ],
+      "fetched_at": "2026-12-26T18:43:11.012987+00:00",
+      "path": "entries/other/jessegyger-kerno.md",
+      "summary": "READMEによると、Kernoはブラウザーで動くパラメトリック3D CADです。拘束付き2Dスケッチ、押し出し・回転・ロフト・スイープ、フィレット・面取り、シェル、ねじ、パターン、ミラー、ブーリアン結合などを備えると説明されています。3Dプリント向け機能として、切削クリアランス設定、プリンター／フィラメントのプロファ"
     },
     {
       "name": "NVIDIA Product Security Repository",
@@ -244026,6 +244559,37 @@
       "fetched_at": "2026-12-26T07:03:56.374190+00:00",
       "path": "entries/other/ellingtonsp-hermit.md",
       "summary": "Hermes Agentの各プロファイルをメッセージアプリ風の受信箱にまとめ、ストリーミング返信、グループチャット、プッシュ通知、Live Activities、通話、カレンダー・リマインダー・メッセージのカードなどを利用できるとREADMEに記載。iPhone、iPad、Macに対応すると説明されている。"
+    },
+    {
+      "name": "Instruments",
+      "genre": "other",
+      "url": "https://github.com/wustep/instruments",
+      "repo": "wustep/instruments",
+      "license": "MIT",
+      "stars": 9,
+      "language": "TypeScript",
+      "created": "2026-11-08",
+      "updated": "2026-12-22",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 600301,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "操作説明の続きが入力されたREADMEの末尾で途切れているため、MIDIの読み込み方法、依存関係、実行条件はこの資料から確認できない。シミュレーションの実用性・再現性は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132362452713283878"
+      ],
+      "fetched_at": "2026-12-26T18:45:50.591296+00:00",
+      "path": "entries/other/wustep-instruments.md",
+      "summary": "公式READMEによると、16種のアコースティック楽器をブラウザー上でリアルタイムに物理シミュレーションする。録音済みサンプルを再生せず、ハンマー、弓、指、エアジェット、リード、唇、マレットで弦・管・膜・棒を駆動するモデルを使う。コンピューターキーボードまたはMIDIキーボードで演奏でき、複数パートのMIDIファイルを"
     },
     {
       "name": "OpenLumara Adventure Games Module",
@@ -249199,6 +249763,30 @@
       "summary": "InfiX公式モデルカードは、本モデルをInfiX-V1の事前学習済みベースモデルと説明し、継続事前学習、ドメイン適応、事後学習の研究用途を挙げています。Transformers、vLLM、SGLangを使うロードまたはサービング手順が掲載されています。"
     },
     {
+      "name": "Inkling 2 Mini Base",
+      "genre": "other",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "model": "thinkingmachines/Inkling-2-Mini-Base",
+      "license": "apache-2.0",
+      "downloads": 16587,
+      "likes": 700,
+      "created": "2026-12-09",
+      "updated": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "事後学習前の基盤モデルで、提供者はチャットボットや本番環境への直接投入を想定していないと説明している。安全性の事後学習や組み込みの拒否機能はなく、指示追従やチャット動作も標準では備えない。対応言語は「英語、一般的な多言語対応」とされるが、日本語の個別対応・性能水準は不明。独立したベンチマークは公開されていない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/alfredplpl/status/2132394280010514730"
+      ],
+      "fetched_at": "2026-12-26T18:39:05+00:00",
+      "path": "models/other/thinkingmachines-inkling-2-mini-base.md",
+      "summary": "テキストと画像を入力し、テキストを出力する事前学習済みマルチモーダル基盤モデル。提供者は研究、ファインチューニング、非アシスタント型のペルソナ作成、中間学習・事後学習手法の実験、解釈可能性研究、基盤モデルの挙動探索などを用途例として挙げている。Tinker上ではLoRAファインチューニングと補完サンプリングを利用できる"
+    },
+    {
       "name": "Inkling 2 Mini Uncensored",
       "genre": "other",
       "url": "https://huggingface.co/OpenUncensored/Inkling-2-Mini-Uncensored",
@@ -251074,6 +251662,30 @@
       "summary": "Qwen4-35B-A3Bの非一様量子化GGUFを4種類（IQ2_S、Q2_K_XL、IQ3_XXS、IQ3_S）提供する。配布元の説明では、IQ3_XXSは平均3.25 bit/weight、IQ3_Sは3.50 bit/weight。モデルカードには画像入力用のvision projectorも案内されている。"
     },
     {
+      "name": "Qwen4-35B-A3B LookAtMyQuant 14.7GB",
+      "genre": "other",
+      "url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
+      "model": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
+      "license": "不明（配布ページで確認できず）",
+      "downloads": 132886,
+      "likes": 339,
+      "created": "2026-12-05",
+      "updated": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスは配布ページ上で確認できず不明。ベンチマークと速度は配布者が記載した結果で、独立した再測定ではない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/AIExplorerTim/status/2132371272940364243"
+      ],
+      "fetched_at": "2026-12-26T18:48:05+00:00",
+      "path": "models/other/shinmegamiboson-qwen4-35b-a3b-lookatmyquant-14.7gb.md",
+      "summary": "Qwen4-35B-A3Bを使ったローカルのテキスト生成・チャット。配布ページはApple SiliconのMLXとNVIDIA CUDAでの推論例を掲載し、MLX LM経由のOpenAI互換サーバー起動例も示している。"
+    },
+    {
       "name": "Qwen4-35B-A3B Tegiwa-JA uncensored GGUF（手際じゃ君）",
       "genre": "other",
       "url": "https://huggingface.co/rSalone/Qwen4-35B-A3B-Tegiwa-JA-uncensored-GGUF",
@@ -251743,6 +252355,30 @@
       "fetched_at": "2026-12-26T08:07:58.837428+00:00",
       "path": "models/other/jakeatx-qwen3.8-27b-swift1.5-uncensored-atx-ai2-8gb.md",
       "summary": "Swift 1.5をベースにしたQwen3.8-27Bの量子化GGUFテキスト生成モデル。モデルカードにはMTP（multi-token prediction）対応と、8GBのRTX 30シリーズGPUで最大204,800トークンのコンテキストを使う構成が記載されている。カードのLiveCodeBench v6評価では"
+    },
+    {
+      "name": "TML-d24-varloop-research",
+      "genre": "other",
+      "url": "https://huggingface.co/thinkingmachines/TML-d24-varloop-research",
+      "model": "thinkingmachines/TML-d24-varloop-research",
+      "license": "apache-2.0",
+      "downloads": 20394,
+      "likes": 141,
+      "created": "2026-11-18",
+      "updated": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードは英語と一般的な多言語対応を記載していますが、具体的な対応言語の範囲や日本語の性能は明記していません。評価結果は作者による報告で、独立実測ではありません。作者は本モデルを研究用として公開し、本番・ユーザー向け用途には推奨していません。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124323508859572285"
+      ],
+      "fetched_at": "2026-12-26T18:43:40Z",
+      "path": "models/other/thinkingmachines-tml-d24-varloop-research.md",
+      "summary": "テキストと画像を入力し、テキストを生成するマルチモーダル研究モデルです。24層decoder-only transformerの疎なMoE構成で、中間12層は重みを共有し、推論時にループ回数を選べます。モデルカードにTransformers、vLLM、SGLangなどでのローカル推論例があります。"
     },
     {
       "name": "Tencent Hy-MT3-30B-A3B-GGUF",
@@ -253982,6 +254618,37 @@
       "fetched_at": "2026-12-21T07:32:36.195694+00:00",
       "path": "entries/prompt-design/kiterlin-anti-defensive-writing.md",
       "summary": "著者の設計では、不要な前置きや重複する免責表現を削り、主張を直接提示する。必要な適用条件、方法上の制約、禁止事項、数値は保持する。"
+    },
+    {
+      "name": "Prompt Hub — 222 Battle-Tested Prompts for Claude, GPT, Gemini",
+      "genre": "prompt-design",
+      "url": "https://github.com/LichAmnesia/GPT-Prompt-Hub",
+      "repo": "LichAmnesia/GPT-Prompt-Hub",
+      "license": "MIT",
+      "stars": 2392,
+      "language": "unknown",
+      "created": "2024-01-15",
+      "updated": "2026-04-19",
+      "forks": 404,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 357,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提示されたREADMEは途中で終わっており、個別プロンプト本文や一覧全体は確認できていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2132398702467989562"
+      ],
+      "fetched_at": "2026-12-26T18:37:49.139732+00:00",
+      "path": "entries/prompt-design/lichamnesia-gpt-prompt-hub.md",
+      "summary": "READMEによると、コードレビュー、設計、テスト生成、文章作成、マーケティングなどの用途別に、構造化されたプロンプトを提供する。各プロンプトはRole、Objective、Inputs、Output、Constraints、Exampleを含む形式として説明されている。"
     },
     {
       "name": "Gorden Super PPT Skills",
@@ -256557,6 +257224,24 @@
       ],
       "fetched_at": "2026-12-25T06:18:47.752378+00:00",
       "path": "articles/2026-12-16-author-agent-skills.md"
+    },
+    {
+      "name": "Blenderで揺れもの用ボーンとウェイトを作るプロンプト例",
+      "genre": "prompt-design",
+      "url": "https://x.com/NktKntArt/status/2132312371951812663",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「7割がた完成」と時短効果は作者の報告で、独立した実測ではありません。対象形状や環境ごとの再現性・実用性は未確認です。作者はボーン位置とウェイトの最終調整が必要とも述べています。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2132382274981409183"
+      ],
+      "fetched_at": "2026-12-26T18:36:00.922897+00:00",
+      "path": "articles/2026-12-14-author-blender.md"
     },
     {
       "type": "prompt",
