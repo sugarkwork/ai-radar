@@ -1,5 +1,5 @@
 {
-  "count": 10469,
+  "count": 10493,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13682,6 +13682,37 @@
       "fetched_at": "2026-12-22T08:43:44.074632+00:00",
       "path": "entries/3d-motion/na-bey-gait-motion.md",
       "summary": "架空の27関節骨格の歩き・小走り・歩きと小走りの切り替えをBVHとして生成し、接地や膝角度などのCSVも出力します。READMEの例ではBlenderにBVHを読み込み、骨格の動きをプレビューできます。作者は医療用の歩行解析には使えないと明記しています。足裏の圧力、靴の変形、水平滑り、筋力などは計算対象外です。"
+    },
+    {
+      "name": "Patinel Shader",
+      "genre": "3d-motion",
+      "url": "https://github.com/egenbearo1986/patinel-shader",
+      "repo": "egenbearo1986/patinel-shader",
+      "license": "GPL-3.0",
+      "stars": 134,
+      "language": "unknown",
+      "created": "2026-12-08",
+      "updated": "2026-12-12",
+      "forks": 4,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 6207,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく機能・手順であり、実機での動作や素材品質は独立確認していない。配布素材自体の利用条件（商用利用、帰属表示、再配布）と素材形式の詳細はREADME抜粋から確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132460607932866623"
+      ],
+      "fetched_at": "2026-12-26T16:38:09.367367+00:00",
+      "path": "entries/3d-motion/egenbearo1986-patinel-shader.md",
+      "summary": "READMEによると、Blender内で124種のプロシージャルPBR素材を閲覧・適用でき、選択中の複数オブジェクトへの一括適用、UVなしモデル向けのBox（トライプラナー）マッピング、エッジ摩耗・高さベースの汚れ・埃などのノードプリセットを備える。素材は画像ファイルに依存しない通常のBlenderノードツリーとして編"
     },
     {
       "name": "Unsplat",
@@ -43729,6 +43760,37 @@
       "summary": "公式READMEでは、Hybroをエージェント相互運用プラットフォームとして説明しています。A2A経由でエージェントを接続し、互換MCPクライアントからエージェントの検索、メッセージ送信、セッションの読み取りができます。アプリ、MCP、APIから作業を送信する手順も掲載されています。"
     },
     {
+      "name": "draum",
+      "genre": "agent-framework",
+      "url": "https://github.com/prometheion/draum",
+      "repo": "prometheion/draum",
+      "license": "Apache-2.0",
+      "stars": 25,
+      "language": "TypeScript",
+      "created": "2026-12-06",
+      "updated": "2026-12-06",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1236,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明および実行例に基づく登録。実機での動作や再現性は独立確認していない。利用にはNode.js 20.19+または22.12+、Playwright Chromiumが必要。README記載では依存するskapはnpm未公開で、隣接するthreeforge checkoutが必要。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132460602929168591"
+      ],
+      "fetched_at": "2026-12-26T16:38:15.370781+00:00",
+      "path": "entries/agent-framework/prometheion-draum.md",
+      "summary": "Three.jsを基盤とする、AIエージェント向けのゲームエンジン。ゲームを通常のJavaScriptファイルで構成し、Godot風のノードツリー、シーン、スクリプト、シグナル、入力マッピングを利用できる。CLIはChromiumでヘッドレス実行し、スクリプト入力、状態出力・時間指定トレース、スクリーンショット、記録の"
+    },
+    {
       "name": "trc-8004-contracts",
       "genre": "agent-framework",
       "url": "https://github.com/BofAI/trc-8004-contracts",
@@ -53293,6 +53355,24 @@
       "path": "articles/2026-12-23-author-cve-2026-144980-movable-type-observable-discrepancy-c235c1ebc0.md"
     },
     {
+      "name": "CVE-2026-150062：Haivision Streamhubの認証バイパス",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-150062",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Haivisionの公式脆弱性ページは今回取得できず、修正状況やベンダーの追加説明は独立確認できていない。CVE記録の説明と影響範囲を超える詳細は不明。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136828923946365347"
+      ],
+      "fetched_at": "2026-12-26T16:47:15.042238+00:00",
+      "path": "articles/2026-12-25-author-cve-2026-150062-haivision-streamhub-90e9ea338d.md"
+    },
+    {
       "name": "CVE-2026-152231: Apache Syncope: RCE via Groovy sandbox bypass in implementation management",
       "genre": "article",
       "url": "https://lists.apache.org/thread/mgsp44k175j6v0kk3cnckgn3shcty5f5",
@@ -53517,6 +53597,22 @@
       ],
       "fetched_at": "2026-12-26T03:31:14.733726+00:00",
       "path": "articles/2026-12-23-author-cve-2026-158540-tenda-ac8-setwizard-stack-based-overflow-139e999ae4.md"
+    },
+    {
+      "name": "CVE-2026-158846：Sleipnir Mobile for iPhone / iPad のUI偽装脆弱性",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-158846",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136828923946365347"
+      ],
+      "fetched_at": "2026-12-26T16:46:04.148656+00:00",
+      "path": "articles/2026-12-25-author-cve-2026-158846-sleipnir-mobile-for-iphone-ipad-ui-2d4c616f58.md"
     },
     {
       "name": "CVE-2026-158923: Mitel MiCollab／MiVB SVIのコマンドインジェクション",
@@ -53843,6 +53939,24 @@
       ],
       "fetched_at": "2026-12-26T07:58:52.706396+00:00",
       "path": "articles/2026-12-14-author-charaspowerai-builds-a-christmas-short-with-firefly-boards-and-seedance-2.5.md"
+    },
+    {
+      "name": "Charts of the Week: There Is No Gen Z",
+      "genre": "article",
+      "url": "https://www.a16z.news/p/charts-of-the-week-there-is-no-gen",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はElectric TwinやPewなどのデータを紹介していますが、元データの方法・標本条件や、記事中の数値の独立検証はこの記事ページだけでは確認できません。Avaの問い合わせ約5倍・解決率約80%も著者がNavanのデータとして紹介した値です。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2124272902015234177"
+      ],
+      "fetched_at": "2026-12-26T16:36:49.763567+00:00",
+      "path": "articles/2026-11-20-author-charts-of-the-week-there-is-no-gen-z.md"
     },
     {
       "name": "ChatGPT + Obsidian で組む英語リスニング訓練システム",
@@ -56713,6 +56827,22 @@
       "path": "articles/2026-11-14-author-deepseek-api-1-12.md"
     },
     {
+      "name": "DeepSeek Computer Use セットアップガイド",
+      "genre": "article",
+      "url": "https://api-docs.deepseek.com/guides/computer_use/",
+      "published": "2026-12-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132464041641877832"
+      ],
+      "fetched_at": "2026-12-26T16:37:05.557008+00:00",
+      "path": "articles/2026-12-14-author-deepseek-computer-use.md"
+    },
+    {
       "name": "DeepSeek Opens Its App Tools to API Users",
       "genre": "article",
       "url": "https://ainewsway.com/news/deepseek-opens-its-app-tools-to-api-users",
@@ -59103,6 +59233,24 @@
       "path": "articles/2026-12-21-author-gpt-6.3-astra-live2d-ai.md"
     },
     {
+      "name": "GPT PlusのAstra利用量をAPI相当額から推定した投稿",
+      "genre": "article",
+      "url": "https://x.com/awe0_io/status/2132462356118516051",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の推定値（5時間約1,700万〜1,800万tokens／$13〜17、7日約1.1億〜1.15億tokens／$85〜120）は独立実測や公式の固定上限として確認されていない。OpenAI公式資料ではPlusに5時間・週次の共有利用枠があり、GPT-6.3 AstraはGPT-6.2 Astraより同一プラン・Standard速度で約3倍の利用量と説明されているが、投稿のトークン量・ドル換算額が一般のPlusアカウントに当てはまるかは不明。30日値は外挿。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2132462356118516051"
+      ],
+      "fetched_at": "2026-12-26T16:34:56.500752+00:00",
+      "path": "articles/2026-12-14-author-gpt-plus-astra-api.md"
+    },
+    {
       "name": "GPT-4 is bigger and better than ChatGPT—but OpenAI won’t say why",
       "genre": "article",
       "url": "https://www.technologyreview.com/2023/03/14/1069823/gpt-4-is-bigger-and-better-chatgpt-openai/",
@@ -61188,6 +61336,24 @@
       ],
       "fetched_at": "2026-12-26T12:17:37.768691+00:00",
       "path": "articles/2026-12-14-author-hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-secu.md"
+    },
+    {
+      "name": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
+      "genre": "article",
+      "url": "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "漏えいしたカード情報の詳細や対象となる顧客数は、確認した資料では明らかでない。認証強化で一部の決済を完了できないという説明はNexiの説明であり、独立した検証結果ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136832313476735464"
+      ],
+      "fetched_at": "2026-12-26T16:42:47.514377+00:00",
+      "path": "articles/2026-12-25-author-hackers-stole-payment-data-in-cyber-incident-at-italy-s-nexi-company-blog-says.md"
     },
     {
       "name": "Harness adapters: Safe RL for efficient agentic development",
@@ -63986,6 +64152,24 @@
       ],
       "fetched_at": "2026-12-26T10:57:47.395026+00:00",
       "path": "articles/2026-11-11-author-jabref-iso-690.md"
+    },
+    {
+      "name": "Japan medical board data breach: passwords kept unencrypted",
+      "genre": "article",
+      "url": "https://cybersixt.com/originals/japan-medical-specialty-board-data-breach",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が紹介する事実関係は、記事内で引用・参照された各機関の発表や資料に基づく報道内容。投稿本文の他の事案についてはこの対象記事の範囲外。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136832313476735464"
+      ],
+      "fetched_at": "2026-12-26T16:42:45.497598+00:00",
+      "path": "articles/2026-12-26-author-japan-medical-board-data-breach-passwords-kept-unencrypted.md"
     },
     {
       "name": "Japan’s informatics institute opens AI model and its data after earlier version called itself ChatGPT",
@@ -68499,6 +68683,24 @@
       "path": "articles/2026-11-12-author-nvidia-announces-ceo-transition.md"
     },
     {
+      "name": "NVIDIA DynamoのCVE-2026-67467と関連する脆弱性、修正情報",
+      "genre": "article",
+      "url": "https://forethreat.com/news/nvidia-dynamo-cve-2026-67467/",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は公開PoCの内容を紹介しているが、ForeThreatはコードをテストしていないと明記。NVIDIAの公式情報はCVE-2026-67467の修正を1.6.0、同じ告知内のCVE-2026-47474の修正を1.6.2としている。記事の1.6.2以降という一括更新案内は後者も含めたもの。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136828923946365347"
+      ],
+      "fetched_at": "2026-12-26T16:47:10.140377+00:00",
+      "path": "articles/2026-12-22-author-nvidia-dynamo-cve-2026-67467.md"
+    },
+    {
       "name": "NVIDIA PRQの低ビット重み形式とllama.cpp対応を調べた投稿",
       "genre": "article",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ytkuxg/nvidia_is_adding_1_to_35_bit_weight_formats_to/",
@@ -71847,6 +72049,24 @@
       "path": "articles/2026-10-12-author-rocm-10.1-on-wsl2-rx-9070-xt-hangs-with-an-integrated-gpu-present.md"
     },
     {
+      "name": "RSA Authentication ManagerのCT-KIP脆弱性（CVE-2026-103052）と検出・対策手順",
+      "genre": "article",
+      "url": "https://forethreat.com/news/rsa-authentication-manager-ct-kip-rce-cve-2026-103052/",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文を今回の取得では直接開けず、検索結果に表示された記事内容を確認した。記事の手順の実用性・再現性は未確認。悪用状況については、記事が参照するRSA勧告が当該脆弱性の悪用を報告していないという範囲で扱う。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136828923946365347"
+      ],
+      "fetched_at": "2026-12-26T16:47:40.697304+00:00",
+      "path": "articles/2026-12-26-author-rsa-authentication-manager-ct-kip-cve-2026-103052.md"
+    },
+    {
       "name": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.41450",
@@ -74018,6 +74238,24 @@
       ],
       "fetched_at": "2026-12-26T06:01:49.783339+00:00",
       "path": "articles/2026-12-23-author-skin-deep-houdini-id-alembic-blender.md"
+    },
+    {
+      "name": "Sleipnir Mobile for iPhone / iPadの偽アドレスバー表示脆弱性",
+      "genre": "article",
+      "url": "https://jvn.jp/en/vu/JVNVU92356658/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象版の表記がJVN日本語ページと英語ページで異なる。日本語ページは通常版を「5.1.1およびそれ以前」、英語ページは「3.9.05.1.1 and earlier」と記載しているため、通常版の対象バージョンは確定できない。開発元の案内で確認すること。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136828923946365347"
+      ],
+      "fetched_at": "2026-12-26T16:46:12.051816+00:00",
+      "path": "articles/2026-12-25-author-sleipnir-mobile-for-iphone-ipad.md"
     },
     {
       "name": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
@@ -79161,6 +79399,22 @@
       "path": "articles/2025-11-03-matthew-gault-arxiv-changes-rules-after-getting-spammed-with-ai-generated-research-papers.md"
     },
     {
+      "name": "authentik: フェデレーションJWTのユーザー名照合に関するセキュリティアドバイザリ",
+      "genre": "article",
+      "url": "https://github.com/goauthentik/authentik/security/advisories/GHSA-6v2c-352p-ghmw",
+      "published": "2026-11-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136828923946365347"
+      ],
+      "fetched_at": "2026-12-26T16:48:24.285330+00:00",
+      "path": "articles/2026-11-25-author-authentik-jwt.md"
+    },
+    {
       "name": "basal-omni-2.0-mini (preview): two-way reading and 0.811 on Werdykt",
       "genre": "article",
       "url": "https://basal.si5.pl/en/blog/basal-omni-2-0-mini/",
@@ -82016,6 +82270,22 @@
       "path": "articles/2026-12-20-author-x-direct-kurage-mind-f34d44d2a419bc1f.md"
     },
     {
+      "name": "住友生命「Vitalityコイン専用サイト」委託先システムへの不正アクセスに関するお詫びとお知らせ",
+      "genre": "article",
+      "url": "https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136832313476735464"
+      ],
+      "fetched_at": "2026-12-26T16:41:32.020853+00:00",
+      "path": "articles/2026-12-25-author-vitality.md"
+    },
+    {
       "name": "作業手順書・業務マニュアルを版で管理｜AIも人も1行ずつ記録する Kurage AI 手順書",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-12-11-sagyou-tejunsho-gyoumu-manual-kanri-kurage-ai-tejunsho.html",
@@ -83219,6 +83489,24 @@
       "path": "articles/2026-11-13-author-zabbix.md"
     },
     {
+      "name": "愛知県委託事業者のferret One不正アクセスに伴う個人情報漏えいの可能性",
+      "genre": "article",
+      "url": "https://www.pref.aichi.jp/press-release/unauthorized-access.html",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "県の発表は個人情報が漏えいした「可能性」としており、実際の漏えいは確定していない。対象は最大264名。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136832313476735464"
+      ],
+      "fetched_at": "2026-12-26T16:41:53.799354+00:00",
+      "path": "articles/2026-12-25-author-ferret-one.md"
+    },
+    {
       "name": "推特被封的50天，我给一家年营收千万的教育公司做AI化转型",
       "genre": "article",
       "url": "https://x.com/i/article/2121928810828283905",
@@ -83445,6 +83733,24 @@
       ],
       "fetched_at": "2026-12-26T09:09:26.524585+00:00",
       "path": "articles/2026-12-15-author-furu-voice-lens.md"
+    },
+    {
+      "name": "東京ガスネットワーク：業務委託先が利用する外部サービスへの不正アクセスによる個人情報流出の可能性について",
+      "genre": "article",
+      "url": "https://www.tokyo-gas.co.jp/network/news/press/20261225-02.html",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "問い合わせ対応履歴・メール送受信履歴に含まれる個人情報の詳細と件数は調査中。公表内容は2026年12月25日時点の確認状況。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136832313476735464"
+      ],
+      "fetched_at": "2026-12-26T16:42:04.104594+00:00",
+      "path": "articles/2026-12-25-author-e841604f.md"
     },
     {
       "name": "東京科学大学 情報基盤への不正アクセスによる個人情報漏えいのおそれについて（第二報）",
@@ -103921,6 +104227,37 @@
       "fetched_at": "2026-11-22T14:28:06.155473+00:00",
       "path": "entries/coding-agent/ck42bb-vox-explainer-skill.md",
       "summary": "Claude Codeのスキルとして、トピックの入力から解説動画を制作する。台本、ナレーション、キーフレーム画像、アニメーション、音楽を生成し、字幕・音声ミックスを含むMP4をローカルで組み立てる。READMEはAtlas Cloudの統合APIで生成し、ffmpegで組み立てる構成を説明している。"
+    },
+    {
+      "name": "Astra",
+      "genre": "coding-agent",
+      "url": "https://github.com/Echoxiawan/Astra",
+      "repo": "Echoxiawan/Astra",
+      "license": "Apache-2.0",
+      "stars": 294,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-12-23",
+      "forks": 26,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 4551,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132453764292620614"
+      ],
+      "fetched_at": "2026-12-26T16:44:25.939164+00:00",
+      "path": "entries/coding-agent/echoxiawan-astra.md",
+      "summary": "公式READMEによると、自然言語でテストの前提条件・操作・検証を記述し、AIとAppium 2でAndroid/iOSの実機およびHybrid H5、PlaywrightでWeb UIのテストを実行できます。READMEでは、成功した手動の単一ケース実行からpytest用のAppiumまたはPlaywrightスクリ"
     },
     {
       "name": "Sculptor",
@@ -191196,6 +191533,35 @@
       "summary": "公式READMEによると、Open3Dは3Dデータを扱うソフトウェア向けのライブラリで、3Dデータ構造、処理アルゴリズム、シーン再構成、表面位置合わせ、可視化、PBRレンダリング、PyTorchおよびTensorFlowによる3D機械学習支援、コア操作のGPUアクセラレーションを備え、C++とPythonから利用できま"
     },
     {
+      "name": "OpenTUI",
+      "genre": "other",
+      "url": "https://github.com/anomalyco/opentui",
+      "repo": "anomalyco/opentui",
+      "license": "MIT",
+      "stars": 14254,
+      "language": "TypeScript",
+      "created": "2025-07-21",
+      "updated": "2026-12-18",
+      "forks": 863,
+      "open_issues": 18,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 99244,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/hsianghui/status/2132455299604984126"
+      ],
+      "fetched_at": "2026-12-26T16:46:19.829319+00:00",
+      "path": "entries/other/anomalyco-opentui.md",
+      "summary": "ターミナルUIを構築するライブラリ。flexboxによるボックスとテキストの配置、キーボード・マウス操作に対応する選択UI、入力UI、スクロール領域を提供する。動画・音声の再生、画像表示、3Dグラフィックスの描画もREADMEに記載されている。"
+    },
+    {
       "name": "Aerial",
       "genre": "other",
       "url": "https://github.com/pengchujin/aerial-tv",
@@ -223795,6 +224161,37 @@
       "summary": "失業前、失業後7日、3か月、6か月、1年の段階別に、補償、失業金、医療保険・社会保険、住宅積立金、求職、家計の資金繰りに関する行動項目を案内する。READMEは、53項目のタスクリスト、北京・上海・広州の政策資料、キャッシュフロー計算器、13週資金繰り表、N/2Nの算術試算、HRとの会話テンプレートを掲載すると説明して"
     },
     {
+      "name": "轻哩 LiLite",
+      "genre": "other",
+      "url": "https://github.com/liuliuya2333/LiLite",
+      "repo": "liuliuya2333/LiLite",
+      "license": "unknown",
+      "stars": 626,
+      "language": "Swift",
+      "created": "2026-11-17",
+      "updated": "2026-12-20",
+      "forks": 42,
+      "open_issues": 11,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 95,
+      "size_kb": 15603,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はAnime4K画質強化に対応すると述べていますが、READMEの画面機能欄にはAnime4Kの記載がなく、SDRからHDRへの変換とフレーム補間が記載されています。 投稿はAnime4K画質強化を挙げていますが、READMEの機能表にはAnime4Kの記載がありません。READMEが示す画面機能はSDRからHDRへの変換とフレーム補間です。投稿の「無料IPA配布」はREADMEで確認できず、READMEが案内するiPhone/iPadの導入方法はTestFlightです。公開ソースの進捗はTestFlight版と異なる場合があります。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132452840409043322"
+      ],
+      "fetched_at": "2026-12-26T16:44:33.561034+00:00",
+      "path": "entries/other/liuliuya2333-lilite.md",
+      "summary": "iPhone・iPad向けのBilibili非公式クライアント。READMEには、mpv／AVPlayerの切り替え再生、複数画質・音声トラック、ASS字幕、弹幕、コメント、いいね・投げ銭・お気に入り、ピクチャ・イン・ピクチャ、DLNA投屏、バックグラウンド再生、オフラインキャッシュ、テーマ設定などが記載されています。"
+    },
+    {
       "name": "Hongguo Open Player",
       "genre": "other",
       "url": "https://github.com/zfdang/hongguo-open-player",
@@ -223824,6 +224221,37 @@
       "fetched_at": "2026-12-25T02:29:57.703616+00:00",
       "path": "entries/other/zfdang-hongguo-open-player.md",
       "summary": "作者によると、macOSとWindowsで紅果短劇をエミュレーターなしで再生できる。作品・俳優検索、ランキング、弾幕、連続再生、シリーズの季切替、收藏、視聴位置の保存に対応する。Pキーで現在のフレームと前後各5フレームを最大11枚のJPGとして保存できる。"
+    },
+    {
+      "name": "LearnGraph",
+      "genre": "other",
+      "url": "https://github.com/SunnyBoy-y/LearnGraph",
+      "repo": "SunnyBoy-y/LearnGraph",
+      "license": "MIT",
+      "stars": 614,
+      "language": "Python",
+      "created": "2026-07-25",
+      "updated": "2026-12-26",
+      "forks": 50,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 130079,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではearly developmentとされ、本番利用を避けるよう記載されています。投稿の「AIリアルタイム作図」「コードサンドボックス」などはREADMEに対応する記述がありますが、ここでは実機での動作を独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132454966740873413"
+      ],
+      "fetched_at": "2026-12-26T16:40:40.565673+00:00",
+      "path": "entries/other/sunnyboy-y-learngraph.md",
+      "summary": "学習目標やPDF・論文をもとに知識グラフと学習経路を作成し、ノード単位の対話学習、マインドマップ・フローチャート表示、インタラクティブな演習やクイズ、Dockerサンドボックスでのコード実行、進捗・習熟度の記録を行うとREADMEに記載されています。Windows版、Dockerでのセルフホスト、既存サーバーに接続する"
     },
     {
       "name": "浮屿 Fuyu",
@@ -224727,6 +225155,37 @@
       "fetched_at": "2026-12-26T11:42:57.976427+00:00",
       "path": "entries/other/erich666-mineways.md",
       "summary": "Minecraftマップを、3Dソフトウェアでの利用・印刷・レンダリング向けの3Dモデルとして書き出すGUIプログラム。Minecraft: Java Editionの多くのバージョンに対応し、書き出しを調整する設定を備えるとREADMEに記載されています。"
+    },
+    {
+      "name": "Wrappli",
+      "genre": "other",
+      "url": "https://github.com/arikw/wrappli",
+      "repo": "arikw/wrappli",
+      "license": "GPL-3.0",
+      "stars": 542,
+      "language": "Kotlin",
+      "created": "2026-11-29",
+      "updated": "2026-12-26",
+      "forks": 42,
+      "open_issues": 13,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 4830,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "アプリごとの保存領域やVPN経路などはREADMEに記載された作者側の説明で、独立した実機検証は未確認。VPN経路の分離にはアプリ単位で動作するVPNまたはファイアウォールが必要。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132455424087707810"
+      ],
+      "fetched_at": "2026-12-26T16:40:18.837974+00:00",
+      "path": "entries/other/arikw-wrappli.md",
+      "summary": "Webサイトまたは端末内のHTMLファイルを、それぞれ独立したAndroidアプリとして作成し、端末上でビルド・インストールする。サイトごとに保存領域とログイン状態を分け、同じサイトのアプリを複製して複数アカウントで使える。アプリ単位のVPN・ファイアウォール設定に対応するほか、広告ブロック、ユーザースクリプト、実験的"
     },
     {
       "name": "Magic Scraper",
@@ -228345,6 +228804,37 @@
       "fetched_at": "2026-12-21T03:15:10.081797+00:00",
       "path": "entries/other/improbable-ai-rapid-locomotion-rl.md",
       "summary": "READMEによると、MIT Mini CheetahとUnitree Go1をサポートし、論文「Rapid Locomotion via Reinforcement Learning」のGrid Adaptive Curriculumとteacher-student学習方式を実装している。学習には scripts/t"
+    },
+    {
+      "name": "YujuToolBox",
+      "genre": "other",
+      "url": "https://github.com/yuju520/YujuToolBox",
+      "repo": "yuju520/YujuToolBox",
+      "license": "GPL-3.0",
+      "stars": 304,
+      "language": "Rust",
+      "created": "2024-08-26",
+      "updated": "2026-12-22",
+      "forks": 32,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 1523,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README称各操作会先预览命令和配置差异并在确认后执行；这些行为及列出的功能未独立验证。工具会以root权限修改系统配置，测试功能调用的外部脚本由第三方维护。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132452501756743824"
+      ],
+      "fetched_at": "2026-12-26T16:49:43.479669+00:00",
+      "path": "entries/other/yuju520-yujutoolbox.md",
+      "summary": "READMEによると、Linuxサーバーの状態・リソース・通信量を表示し、システム設定、SSH安全設定、TCP/BBR調整、ネットワーク・ハードウェア・ディスクのテスト、Docker管理、AIサービスの利用可否検出とAI CLIツールの導入などを行う。コマンドラインから機能一覧・状態確認・実行計画・機能実行もできる。"
     },
     {
       "name": "Homecraft",
@@ -253162,6 +253652,24 @@
       "summary": "画像・動画・文章向けのプロンプトを探し、作例を参考にして利用するためのオンラインライブラリ。"
     },
     {
+      "name": "PixAI Tsubaki.3で試す日本語画像生成プロンプトの型と自然言語編集",
+      "genre": "prompt-design",
+      "url": "https://note.com/ai_hakase/n/n0326b6904687",
+      "published": "2026-11-29",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "プロンプト形式による生成結果の差、モデルの特性、クレジット節約効果などは著者の説明・作例に基づき、独立した再現確認はない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124279707264827437"
+      ],
+      "fetched_at": "2026-12-26T16:37:08.246298+00:00",
+      "path": "articles/2026-11-29-author-pixai-tsubaki.3.md"
+    },
+    {
       "name": "SKILL.md: Все що треба знати продакт-менеджерам та як автоматизувати свою рутину",
       "genre": "prompt-design",
       "url": "https://dou.ua/forums/topic/63281/",
@@ -263109,6 +263617,24 @@
       "fetched_at": "2026-12-15T08:01:10Z",
       "path": "models/tts-audio/netease-youdao-confucius4-r2t2.md",
       "summary": "公式モデルカードによると、中国語・英語を主対象とするストリーミング音声認識モデル。認識結果の確定済み接頭辞を後から書き換えない方式と、80 ms〜2 sのデコードチャンクを説明している。作者はリアルタイム字幕や後続処理でテキスト修正によるちらつきを減らせると述べているが、ここでは独立実測として扱わない。"
+    },
+    {
+      "name": "DeepSeek API：TTS・ASR公式ガイド",
+      "genre": "tts-audio",
+      "url": "https://api-docs.deepseek.com/zh-cn/",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式文書の機能説明と手順を掲載。実機での動作や出力品質は独立検証していない。APIキーが必要。TTSはテキスト10,000課金文字まで、ASRは音声120秒・8 MiBまでなどの制約がある。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2132461505497252093"
+      ],
+      "fetched_at": "2026-12-26T16:40:46.444521+00:00",
+      "path": "articles/2026-11-13-author-deepseek-api-tts-asr.md"
     },
     {
       "name": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
