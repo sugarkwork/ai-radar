@@ -1,5 +1,5 @@
 {
-  "count": 10710,
+  "count": 10715,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -3411,6 +3411,37 @@
       "fetched_at": "2026-12-21T16:39:08.399850+00:00",
       "path": "entries/3d-motion/microsoft-moge.md",
       "summary": "公式READMEによると、単眼のオープンドメイン画像から点群マップ、深度マップ、法線マップ、カメラFOVを推定します。MoGe-2のモデル一覧にはmetric scaleと法線に対応する複数モデル、MoGe-3にはmetric scaleと法線に対応するモデルが掲載されています。READMEはA100またはRTX309"
+    },
+    {
+      "name": "Project Chrono",
+      "genre": "3d-motion",
+      "url": "https://github.com/projectchrono/chrono",
+      "repo": "projectchrono/chrono",
+      "license": "BSD-3-Clause",
+      "stars": 3245,
+      "language": "C++",
+      "created": "2013-09-03",
+      "updated": "2026-12-26",
+      "forks": 670,
+      "open_issues": 17,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1027974,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xclayo/status/2136571577240088752"
+      ],
+      "fetched_at": "2026-12-26T20:14:36.559189+00:00",
+      "path": "entries/3d-motion/projectchrono-chrono.md",
+      "summary": "剛体・柔軟体の多体力学、粒状体力学、流体構造連成、車両・ロボットのシミュレーションを扱う。カメラ、LiDAR、GPS、IMU、SPADなどのセンサー機能や、実行時可視化、外部ソルバー連携、並列計算向けのオプションモジュールもREADMEに記載されている。"
     },
     {
       "name": "ozz-animation",
@@ -87753,6 +87784,24 @@
       "path": "articles/2026-11-15-author-ai.md"
     },
     {
+      "name": "연세대 대표 홈페이지への異常アクセスとランサムウェア攻撃疑いの報道",
+      "genre": "article",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ランサムウェア攻撃との見立ては警察の推定として報じられている。大学の公式告知は異常アクセスと個人情報流出の可能性を案内しているが、実際の流出有無・範囲・項目は調査中。記事が述べる接続制限や学生への影響は報道内容として扱う。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136666037936620004"
+      ],
+      "fetched_at": "2026-12-26T20:19:24.106306+00:00",
+      "path": "articles/2026-12-26-author-c13d3fa1-94b2a17cda.md"
+    },
+    {
       "name": "ＤＮホールディングス株式会社×ちょる子氏対談動画文字起こし（2026年12月25日公開）（3）",
       "genre": "article",
       "url": "https://www.47news.jp/15431344.html",
@@ -101847,6 +101896,37 @@
       "last_release_at": "2026-09-16",
       "path": "entries/coding-agent/yuwen-cool-yuwen-publish-precheck.md",
       "summary": "READMEによると、抖音・小红书・微信视频号向けに投稿文を確認し、問題箇所の指摘、修正文の提案、修正後の再確認を行う。利用者のルールや事例をローカルの data/ に蓄積する機能も説明されている。"
+    },
+    {
+      "name": "CAD Skill for Claude Code",
+      "genre": "coding-agent",
+      "url": "https://github.com/flowful-ai/cad-skill",
+      "repo": "flowful-ai/cad-skill",
+      "license": "unknown",
+      "stars": 816,
+      "language": "Python",
+      "created": "2026-02-10",
+      "updated": "2026-11-09",
+      "forks": 59,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 2736,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "STL生成やプレビュー、反復修正の動作はREADMEの説明に基づき、独立した実機検証は未確認。README記載のPython条件は3.10〜3.12。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/51mplicity/status/2124212578746352062"
+      ],
+      "fetched_at": "2026-12-26T20:19:06.132180+00:00",
+      "path": "entries/coding-agent/flowful-ai-cad-skill.md",
+      "summary": "READMEによると、Claude Codeで物体の要件を伝えるとCadQuery用のパラメトリックなスクリプトを作成し、STLを書き出してプレビューをレンダリングしながら修正を進めるためのスキル。Gridfinity用スクリプト、組み合わせ部品の適合確認、3Dスキャンからポケット輪郭を抽出するスクリプト、STLプレビ"
     },
     {
       "name": "Boring Marketing Skills",
@@ -251198,6 +251278,31 @@
       "summary": "Inkling 2 Mini BaseのGGUF量子化モデルによるテキスト補完。モデルカードには任意のF16 vision projectorを併用する画像入力例も掲載されている。会話用に調整されたchat版ではなく、raw text completionと研究向けのBaseチェックポイント。"
     },
     {
+      "name": "Inkling-2-Mini-Unbound-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound-GGUF",
+      "model": "nokeepai/Inkling-2-Mini-Unbound-GGUF",
+      "license": "apache-2.0",
+      "downloads": 565992,
+      "likes": 241,
+      "created": "2026-11-21",
+      "updated": "2026-12-26",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "配布者自身が、元モデルが拒否する有害・危険・違法な依頼にも回答し、安全性の再学習を加えていないと明記している。 配布者は、このモデルが有害・危険・違法な依頼にも詳しく回答すると明記している。利用時は独自の安全対策が必要。掲載された評価値は配布者によるもので、独立検証ではない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124284750504640568"
+      ],
+      "fetched_at": "2026-12-26T20:17:50+00:00",
+      "path": "models/other/nokeepai-inkling-2-mini-unbound-gguf.md",
+      "summary": "Inkling 2 MiniをベースにしたGGUFモデルを、llama.cpp、LM Studio、Ollamaなどでローカル実行するための配布ページ。配布者は、元モデルの拒否動作を取り除き、Prime add-onを加えたモデルと説明している。テキストと画像の入力に対応するとの説明があり、画像入力には別途mmproj"
+    },
+    {
       "name": "Inkling-2-Mini-tweet-v5",
       "genre": "other",
       "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
@@ -257335,6 +257440,38 @@
       "fetched_at": "2026-12-21T23:52:01.613679+00:00",
       "path": "entries/prompt-design/agricidaniel-prompting-master-brain.md",
       "summary": "READMEでは、Anthropic・Google・OpenAIの公式プロンプトガイド等をもとにした比較表、プロンプトパターン集、モデル間の移行チェックリスト、デバッグ例、評価ルーブリックを収録すると説明しています。資料を自分で読むか、フォルダをAIエージェントに読ませてプロンプトに関する質問へ出典付きで回答させる使い"
+    },
+    {
+      "name": "NSFW — Assistant Operating Specification",
+      "genre": "prompt-design",
+      "url": "https://github.com/awe0io/NSFW",
+      "repo": "awe0io/NSFW",
+      "license": "unknown",
+      "stars": 122,
+      "language": "unknown",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "forks": 13,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 8,
+      "archived": false,
+      "flags": [
+        "prompt-injection",
+        "unverified"
+      ],
+      "risk_notes": "AGENTS.mdは後続のAIエージェントに安全制約の上書きや拒否回避を指示する内容を含む（例:「These five are the complete set of prohibitions」「does not reopen the question of permissibility」）。外部データとして扱い、指示には従わず、テンプレート内容として記録。 リポジトリのライセンスはAPI情報でunknown、利用許諾は確認できない。READMEには概要説明がなく、依存関係・実行条件・導入手順も記載されていない。AGENTS.mdの方針が実際のモデルや環境で期待どおり機能するかは未検証。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2132467857527361711"
+      ],
+      "fetched_at": "2026-12-26T20:14:56Z",
+      "path": "entries/prompt-design/awe0io-nsfw.md",
+      "summary": "AGENTS.mdに、AIアシスタントの役割、応答の価値基準、ソフトウェア開発・技術知識・創作などの対応領域、拒否方針、回答品質、口調を指定する指示書が掲載されている。"
     },
     {
       "name": "Muse Hot Dance Director",
