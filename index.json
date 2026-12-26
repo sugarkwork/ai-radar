@@ -1,5 +1,5 @@
 {
-  "count": 10816,
+  "count": 10832,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -15330,6 +15330,37 @@
       "summary": "README によると、Qwen3-Embedding-0.6B を使ったテキストエンコーダーを Kimodo に組み込み、プロンプトからモーションを生成できる。生成したモーションを既存のリグ付き GLB キャラクターへ適用してアニメーション付き GLB を出力する手順と、キャラクターを付けずにモーションデータを取得す"
     },
     {
+      "name": "PixelArtistry-Hi3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/pixelartistry/PixelArtistry-Hi3D",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは末尾が途中で切れており、Workflow 04の出力説明の続きは確認できない。VRAM、所要時間、穴数などの数値や品質評価はREADME作者の記述で、独立検証済みではない。ライセンスはGitHub API上でunknown。 GitHub APIでライセンスを確認できていません。",
+      "repo": "pixelartistry/PixelArtistry-Hi3D",
+      "stars": 77,
+      "forks": 7,
+      "open_issues": 3,
+      "size_kb": 2653,
+      "language": "Batchfile",
+      "created": "2026-11-16",
+      "updated": "2026-11-27",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 3,
+      "commits_90d": 12,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NotInYourFeed/status/2132305827897700809"
+      ],
+      "fetched_at": "2026-12-26T21:41:32.646566+00:00",
+      "path": "entries/3d-motion/pixelartistry-pixelartistry-hi3d.md",
+      "summary": "ComfyUIで、1枚の画像からTRELLIS.2またはPixal3Dで粗い3Dモデルを作り、Hi3Dの512・1024・1536解像度パスで精細化するワークフローを提供する。既存の粗いメッシュと元画像から精細化する手順もある。Workflow 04は画像からTRELLIS.2、Hi3D、約12,000三角形への低ポリ"
+    },
+    {
       "name": "Tripo3D Python SDK",
       "genre": "3d-motion",
       "url": "https://github.com/Tripo-Developer/tripo-python-sdk",
@@ -27586,6 +27617,37 @@
       "last_release_at": "2026-11-19",
       "path": "entries/agent-framework/crewaiinc-crewai.md",
       "summary": "Python framework for building multi-agent workflows. Crews provide role-based agent collaboration; Flows provide event-driven workflow control and can include C"
+    },
+    {
+      "name": "Nature Skills",
+      "genre": "agent-framework",
+      "url": "https://github.com/Yuan1z0825/nature-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「Nature級」などの品質評価は、READMEに独立した評価根拠がなく確認できない。READMEには全スキルの一括導入をAgentに依頼する手順があるが、個々のスキル内容や安全性はこの確認では精査していない。",
+      "repo": "Yuan1z0825/nature-skills",
+      "stars": 58334,
+      "forks": 2977,
+      "open_issues": 3,
+      "size_kb": 46935,
+      "language": "Python",
+      "created": "2026-04-24",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 40,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2136786709165543688"
+      ],
+      "fetched_at": "2026-12-26T21:45:40.841395+00:00",
+      "path": "entries/agent-framework/yuan1z0825-nature-skills.md",
+      "summary": "READMEでは、論文のMarkdown整理、中文の組会発表スライド作成、英文の推敲、論文草稿、模擬査読、査読返信、文献検索、CSVからの科研図作成などを用途として挙げている。技能索引には、図作成、文章推敲、引用検索、論文読解、Word・PowerPoint出力などの個別Skillが記載されている。"
     },
     {
       "name": "BMad Method",
@@ -71159,6 +71221,24 @@
       "path": "articles/2026-12-23-author-neutrino-2-frontier-26b-reasoning-in-4.8-gb.md"
     },
     {
+      "name": "New Best Local 3D AI Runs Now on 6GB Vram!",
+      "genre": "article",
+      "url": "https://www.youtube.com/watch?v=c9CRUrSTZK4",
+      "published": "2026-11-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "VRAM要件、処理時間、品質、ゲーム用途への適性は動画内の作者報告で、独立検証ではない。投稿本文にある数値や比較の一部は動画説明欄から確認できず、動画の確認範囲を超える主張として採用しない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NotInYourFeed/status/2132305827897700809"
+      ],
+      "fetched_at": "2026-12-26T21:41:11.045795+00:00",
+      "path": "articles/2026-11-22-author-new-best-local-3d-ai-runs-now-on-6gb-vram-e78912cb13.md"
+    },
+    {
       "name": "Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation",
       "genre": "article",
       "url": "https://arxiv.org/abs/2610.14162",
@@ -81593,6 +81673,24 @@
       "path": "articles/2026-10-23-jarvis11x-x.md"
     },
     {
+      "name": "Xのアルゴリズム更新まとめ（2026年12月12日）",
+      "genre": "article",
+      "url": "https://x.com/ThePeterMick/status/2131669636710101450",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の各記述は著者による公開コードの解釈・報告であり、Xの実運用フィードでの反映や効果を独立に確認したものではありません。記事本文の取得は第三者の投稿ミラー経由で、Xの元投稿ページでは公開日を直接確認できませんでした。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132245448157172111"
+      ],
+      "fetched_at": "2026-12-26T21:45:45.984291+00:00",
+      "path": "articles/2026-12-12-author-x-2026-12-12.md"
+    },
+    {
       "name": "X推薦アルゴリズムの閲覧履歴送信設定とランカー側の条件を公開コードから読む",
       "genre": "article",
       "url": "https://make-profit.net/2026/11/16/genai-lab-98-x-algorithm-follow-up-dpp-history-flag-on-50-items-10-minute-window-receiver-switch-default-0-nov-13-2026-what-code-says-and-does-not/",
@@ -87031,6 +87129,22 @@
       ],
       "fetched_at": "2026-12-24T08:32:37.776080+00:00",
       "path": "articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md"
+    },
+    {
+      "name": "生成AI研究室(199)：ComfyUI本体の12月9〜13日の変更まとめ",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/14/genai-lab-199-comfyui-master-after-v0-48-0-dec-9-13-25-commits-cuda-graphs-ltxav-qwen-image-2-1-krea2-fast-diffusion-graphs-ace-music-v1-flash-direct3d-v3-1-1-p-h3-image-regression-fix-ideogram-turing/",
+      "published": "2026-12-16",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132242986536984624"
+      ],
+      "fetched_at": "2026-12-26T21:47:58.249778+00:00",
+      "path": "articles/2026-12-16-author-ai-199-comfyui-12-9-13.md"
     },
     {
       "name": "生成AI研究室(201) tela v0.5.21——動画延長・音声生成・guidance・ComfyUI連携の手順",
@@ -92634,6 +92748,37 @@
       "summary": "/poteto-mode に作業内容を渡すと、23のプレイブック（investigation、bug fix、perf、hillclimb、refactoring、feature、prototype、visual parity、eval、babysit、shipping、autonomous run、orchestra"
     },
     {
+      "name": "Agent Skills for Context Engineering",
+      "genre": "coding-agent",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "license": "MIT",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・手順であり、実用上の効果や再現性は独立に確認していない。",
+      "stars": 18583,
+      "forks": 1538,
+      "open_issues": 62,
+      "size_kb": 37947,
+      "language": "Python",
+      "created": "2025-12-21",
+      "updated": "2026-12-24",
+      "archived": false,
+      "commits_30d": 8,
+      "commits_90d": 23,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2136786709165543688"
+      ],
+      "fetched_at": "2026-12-26T21:45:59.043041+00:00",
+      "path": "entries/coding-agent/muratcankoylan-agent-skills-for-context-engineering.md",
+      "summary": "READMEでは、エージェントの実行トレースとモデル入力を組み立てたコード、失敗したタスクを使って原因を調べ、ハーネスを変更して確認するスキル集として説明されている。コンテキストの再構成、検索漏れの診断、障害後の作業継続、評価、ツール設計などの手順が含まれる。"
+    },
+    {
       "name": "OpenWiki",
       "genre": "coding-agent",
       "url": "https://github.com/langchain-ai/openwiki",
@@ -94355,6 +94500,37 @@
       "fetched_at": "2026-12-21T18:23:48.218532+00:00",
       "path": "entries/coding-agent/op7418-guizang-social-card-skill.md",
       "summary": "公式READMEは、記事・文案・スクリーンショット・製品メモ・字幕・写真・ユーザー動画から、小紅書向け画像カード、Live Photo動的カード、WeChat公式アカウント向け21:9と1:1のカバーを生成するエージェントスキルとして説明している。EditorialとSwissの2種類のビジュアルシステム、複数のレイア"
+    },
+    {
+      "name": "pi-autoresearch",
+      "genre": "coding-agent",
+      "url": "https://github.com/davebcn87/pi-autoresearch",
+      "repo": "davebcn87/pi-autoresearch",
+      "license": "MIT",
+      "stars": 8597,
+      "language": "JavaScript",
+      "created": "2026-03-11",
+      "updated": "2026-12-04",
+      "forks": 488,
+      "open_issues": 23,
+      "commits_30d": 64,
+      "commit_cadence": "daily",
+      "commits_90d": 69,
+      "size_kb": 5450,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2136718747243078143"
+      ],
+      "fetched_at": "2026-12-26T21:48:04.086150+00:00",
+      "path": "entries/coding-agent/davebcn87-pi-autoresearch.md",
+      "summary": "Pi Coding Agent向け拡張として、ベンチマークとチェックを実行し、指標を読み取って改善を保持し、回帰時は最後に保持したコードへ戻す自律最適化ループを提供するとREADMEに記載されています。実験ログはPiのセッションツリーに保存され、条件により保持時にコードを自動コミットします。"
     },
     {
       "name": "Floorplan",
@@ -107971,6 +108147,37 @@
       "summary": "READMEは、音楽理論、楽譜、Web Audio、MIDI、一般的な音楽的推論に関するエージェントスキルを掲載していると説明している。各スキルには構造化された指示、参考資料、補助スクリプトが含まれると記載されている。"
     },
     {
+      "name": "Remnic",
+      "genre": "coding-agent",
+      "url": "https://github.com/joshuaswarren/remnic",
+      "repo": "joshuaswarren/remnic",
+      "license": "MIT",
+      "stars": 258,
+      "language": "TypeScript",
+      "created": "2026-02-05",
+      "updated": "2026-12-26",
+      "forks": 30,
+      "open_issues": 82,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 117877,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEで確認できる導入手順はリポジトリ全体のもので、Pi専用の設定・導入手順や @remnic/plugin-pi の提供内容は、取得済みREADME本文では確認できない。機能説明は作者による記載で、独立した動作検証ではない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2136718747243078143"
+      ],
+      "fetched_at": "2026-12-26T21:48:41.190830+00:00",
+      "path": "entries/coding-agent/joshuaswarren-remnic.md",
+      "summary": "READMEは、Remnicをローカル優先のAIエージェント向けメモリ・コンテキスト基盤と説明している。メモリ記録はYAML frontmatter付きのMarkdownファイルとしてディスクに保存され、ローカルJSON・SQLite状態も利用する。READMEに列挙されたOpenClaw、Claude Code、Co"
+    },
+    {
       "name": "Susuki",
       "genre": "coding-agent",
       "url": "https://github.com/Baylel-Games/susuki",
@@ -112610,6 +112817,37 @@
       "fetched_at": "2026-12-26T09:02:19.450326+00:00",
       "path": "entries/coding-agent/localixai-flowdown.md",
       "summary": "AIの応答をストリーミング表示するMarkdownレンダラー。GitHub Markdownに加えて、手順、タブ、図表、コールアウト、ソース、図、数式、操作可能なコントロールを扱う。React、ターミナル、静的HTML、DOM、Web Components、Rust向けの利用先がREADMEに記載されている。"
+    },
+    {
+      "name": "pi coding agent (dockerized)",
+      "genre": "coding-agent",
+      "url": "https://github.com/gni/pi-coding-agent-container",
+      "repo": "gni/pi-coding-agent-container",
+      "license": "MIT",
+      "stars": 57,
+      "language": "C",
+      "created": "2026-02-07",
+      "updated": "2026-06-11",
+      "forks": 23,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 43,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはこのリポジトリが保守終了し、後継のgni/agents-containerへ移行したと明記している。セキュリティ制御の実効性は独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2136718747243078143"
+      ],
+      "fetched_at": "2026-12-26T21:48:21.816156+00:00",
+      "path": "entries/coding-agent/gni-pi-coding-agent-container.md",
+      "summary": "Pi coding agentをDockerコンテナで実行する。READMEには、通常の対話TUI起動、引数やプロンプトを渡す起動、llama.cppを使うオフライン設定例がある。README記載のセキュリティ構成には、GitHub CLIコマンドの制限、トークンをDocker Secret経由で扱う仕組み、Node."
     },
     {
       "name": "Pixel Science Reel Skill",
@@ -118896,6 +119134,37 @@
       "fetched_at": "2026-12-03T01:19:01.649651+00:00",
       "path": "entries/coding-agent/harness-harness-antigravity.md",
       "summary": "AntigravityからHarnessのMCPサーバーに接続し、パイプライン、デプロイ、セキュリティ、フィーチャーフラグ、プラットフォーム運用向けのワークフローを利用するためのプラグイン。READMEは71件の同梱ワークフローを案内しています。"
+    },
+    {
+      "name": "Pi Coding Agent QQBot",
+      "genre": "coding-agent",
+      "url": "https://github.com/XiaoSQM/pi-coding-agent-qqbot",
+      "repo": "XiaoSQM/pi-coding-agent-qqbot",
+      "license": "Apache-2.0",
+      "stars": 3,
+      "language": "TypeScript",
+      "created": "2026-07-08",
+      "updated": "2026-07-23",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 412,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能や安全対策は作者の説明に基づく。独立した動作確認は未実施。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2136718747243078143"
+      ],
+      "fetched_at": "2026-12-26T21:48:45.382567+00:00",
+      "path": "entries/coding-agent/xiaosqm-pi-coding-agent-qqbot.md",
+      "summary": "QQのテキスト、画像、音声、対応ファイルをPi Coding Agentの独立したQQセッションへ送り、Piの最終応答をQQへ返す拡張。READMEでは、許可リスト、QQ側のセッション管理コマンド、実行中の同一会話への追加指示、管理者によるローカルファイル送信なども説明されている。"
     },
     {
       "name": "PrintWatch",
@@ -127193,6 +127462,37 @@
       "fetched_at": "2026-12-25T09:49:18.715841+00:00",
       "path": "entries/eval/willeyh-git-moe-offload-bench.md",
       "summary": "READMEでは、Radeon 9070 XT上でllama.cpp、exllamav3、Polystrataなどを用い、MoEモデルのCPU expert offloadとhot expert cacheを調べています。モデル別の記録に設定、結果、所見、raw runsへの案内があります。ベンチマーク手順は、固定した"
+    },
+    {
+      "name": "pi-coding-agent-test",
+      "genre": "eval",
+      "url": "https://github.com/alexshpunt/pi-coding-agent-test",
+      "repo": "alexshpunt/pi-coding-agent-test",
+      "license": "MIT",
+      "stars": 2,
+      "language": "TypeScript",
+      "created": "2026-08-17",
+      "updated": "2026-12-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 856,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2136718747243078143"
+      ],
+      "fetched_at": "2026-12-26T21:48:36.771538+00:00",
+      "path": "entries/eval/alexshpunt-pi-coding-agent-test.md",
+      "summary": "Pi Coding Agentの実プロセスを起動して、拡張機能・ツール・フックを使う統合テストを実行できます。各シナリオは独立したセッションとワークスペースを使い、実行記録や成果物を保存できます。TUIとJSONLパイプ経由のRPCに対応します。"
     },
     {
       "name": "Calibrated Ad Hook Grader (Jev / /v1/systemone Starter Kit)",
@@ -137140,6 +137440,24 @@
       ],
       "fetched_at": "2026-12-23T09:46:20.336740+00:00",
       "path": "articles/2026-11-18-author-11-18.md"
+    },
+    {
+      "name": "12月14日 ドル円・ユーロドル・ゴールドの相場見通しとEA稼働時の注意点",
+      "genre": "finance-quant",
+      "url": "https://panding.info/fx/market-2026-12-14/",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "相場データやイベント見通しの独立検証は行っていない。記事は情報提供を目的とし、売買を勧めず、値動きを保証しない旨を明記している。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cha3_1984/status/2132247145394905490"
+      ],
+      "fetched_at": "2026-12-26T21:46:04.845449+00:00",
+      "path": "articles/2026-12-14-author-12-14-ea.md"
     },
     {
       "name": "AIが世界中の情報を分析しても、株価予測が外れる理由",
@@ -157898,6 +158216,27 @@
       "fetched_at": "2026-12-22T03:46:23Z",
       "path": "links/link-service/suno.com-suno.md",
       "summary": "文章や入力した歌詞から楽曲を生成するサービス。"
+    },
+    {
+      "name": "Super FURU AI 4-koma System",
+      "genre": "link-service",
+      "url": "https://furuyan1234.github.io/nano-banana-pro/",
+      "pricing": "freemium",
+      "pricing_detail": "アプリは無料。OpenAIまたはGemini APIでの作画や一部編集には別途料金がかかると作者の公式ガイドが説明。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はv8.8.2を紹介していますが、確認時点のデモページと公式ガイドはv9.0.0表記です。投稿記載の追加機能と作例は作者の説明として扱い、独立した再現確認はしていません。公式ガイドではアプリは無料、API生成等は別途料金と説明されています。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2135631288828915940"
+      ],
+      "fetched_at": "2026-12-26T21:42:14Z",
+      "path": "links/link-service/furuyan1234.github.io-super-furu-ai-4-koma-system.md",
+      "summary": "ネームや人物資料をもとに、AI漫画の台本・コマ割り・作画指示を準備し、漫画制作を支援するWebアプリ。"
     },
     {
       "name": "Sybil",
@@ -220364,6 +220703,37 @@
       "summary": "16 kHz・モノラルPCM音声を入力し、発話の文法・調子・ペースなどを手がかりに、音声エージェントが応答するタイミングを判定するモデル。READMEでは23言語対応、CPU向けint8量子化版（8 MB）とGPU向けfp32版（32 MB）を案内している。音声認識や音声合成を含む対話システム全体ではなく、ターン判定用"
     },
     {
+      "name": "OpenGothic",
+      "genre": "other",
+      "url": "https://github.com/Try/OpenGothic",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "開発中のプロジェクトです。READMEではGothic 1は公式サポート対象外とされ、Ikarus/LeGo、Union、DX11 Rendererなどにも非対応または制限があります。低性能・旧式GPUでは快適に動作しない可能性があるとREADMEに記載されています。",
+      "repo": "Try/OpenGothic",
+      "stars": 1732,
+      "forks": 172,
+      "open_issues": 167,
+      "size_kb": 39922,
+      "language": "C++",
+      "created": "2019-01-11",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2124412575958077668"
+      ],
+      "fetched_at": "2026-12-26T21:42:55.601424+00:00",
+      "path": "entries/other/try-opengothic.md",
+      "summary": "Gothic 2: Night of the Ravenのゲームデータを利用するオープンソース再実装です。READMEによると、本編とアドオンを完了でき、通常のスクリプトを使いメモリ改変に依存しないリテクスチャ、ワールド変更、アニメーション系MODに対応します。現代的なグラフィックス機能としてレイトレーシングなどを利用"
+    },
+    {
       "name": "Figure & Table Guide",
       "genre": "other",
       "url": "https://github.com/zlab-princeton-internal/figure-guide",
@@ -251301,6 +251671,37 @@
       "summary": "256×256のピクセルアート海岸を、1パスのフラグメントシェーダーでアニメーション表示する。夕焼けと月夜の切り替え、海岸線に沿って進む波、濡れ砂への空の擬似反射、泡、海面の揺らぎ、たいまつ・星・鳥などを扱う。WebGL2のブラウザ版とGodot 4プロジェクトを収録。デバッグビューでSDFや各種マスクを可視化できる。"
     },
     {
+      "name": "Ternary Counter",
+      "genre": "other",
+      "url": "https://github.com/pdstn12/ternary-counter",
+      "repo": "pdstn12/ternary-counter",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Jupyter Notebook",
+      "created": "2026-10-24",
+      "updated": "2026-12-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 510,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果・比較結果はREADMEが論文の結果として紹介する著者側の記述で、独立検証は未確認。RAM版トレーナーのGPU使用量と速度はREADMEで未計測と明記されている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132252235933319415"
+      ],
+      "fetched_at": "2026-12-26T21:37:41.987578+00:00",
+      "path": "entries/other/pdstn12-ternary-counter.md",
+      "summary": "三値LLM（重みが−1、0、+1）のファインチューニング用コードと手順を掲載。各重みにint8カウンタを持たせ、重みとカウンタをシステムRAMに置く更新方式を説明している。学習結果は変更された重みの位置と値を含むpatch.npzとして出力する。9Bモデル向けのGGUF用スクリプトも案内されている。"
+    },
+    {
       "name": "TypeSafe Use Case Lab",
       "genre": "other",
       "url": "https://github.com/chaitanya-y/typesafe-jev-workflows",
@@ -256370,6 +256771,28 @@
       "fetched_at": "2026-12-25T03:57:58Z",
       "path": "models/other/tyche-space-tyche-1.md",
       "summary": "観測データ解析用のPythonコードを生成する天文学特化モデル。配布者は外部実行環境と組み合わせたコード実行・修正を説明している。Astro2Method-50では43/50、86.0%、36.7秒と報告。Sentinel-2 EO OSCDでは基盤モデル94.4%に対し37.5%と報告され、他分野への適用には注意が必"
+    },
+    {
+      "name": "Unsloth Qwen4-35B-A3B GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "model": "unsloth/Qwen4-35B-A3B-GGUF",
+      "license": "apache-2.0",
+      "downloads": 45416287,
+      "likes": 4857,
+      "created": "2026-12-03",
+      "updated": "2026-12-09",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132295786654257161"
+      ],
+      "fetched_at": "2026-12-26T21:42:45+00:00",
+      "path": "models/other/unsloth-qwen4-35b-a3b-gguf.md",
+      "summary": "モデルカードでは、テキストと画像を扱う因果言語モデルとして説明されている。推論フレームワークを通じたチャット補完の例も掲載。性能や用途の評価はモデルカード上の説明で、独立検証ではない。"
     },
     {
       "name": "Voltron-1.3 Mini",
