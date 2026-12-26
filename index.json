@@ -1,5 +1,5 @@
 {
-  "count": 10223,
+  "count": 10240,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -13653,6 +13653,37 @@
       "fetched_at": "2026-12-23T06:52:29.827816+00:00",
       "path": "entries/3d-motion/3dtopia-gendop.md",
       "summary": "公式READMEは、テキスト条件からカメラ軌道を生成する推論例を、motion条件とdirectorial条件に分けて掲載しています。また、テキスト・画像・深度を条件にするRGB-D推論例と、生成された軌道の可視化手順も説明しています。"
+    },
+    {
+      "name": "Grog3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/facebookresearch/grog3d",
+      "repo": "facebookresearch/grog3d",
+      "license": "unknown",
+      "stars": 130,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-11",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 6598,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能比較は著者による報告で、独立した再現確認はしていない。モデル重みは約25 GBと記載されている。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2132599764361642216"
+      ],
+      "fetched_at": "2026-12-26T13:03:17.646092+00:00",
+      "path": "entries/3d-motion/facebookresearch-grog3d.md",
+      "summary": "1枚以上の未ポーズ画像から、見えている形状と未観測部分を含むシーンメッシュを生成する。任意でPBR材質を生成してメッシュにベイクし、テクスチャ付きGLBを書き出せるとREADMEに記載されている。メッシュ出力はPLY。"
     },
     {
       "name": "Jiggle Physics",
@@ -47203,6 +47234,24 @@
       "path": "articles/2026-10-21-author-ai-driven-large-scale-nation-state-campaign-using-artex-enables-supply-chain-com.md"
     },
     {
+      "name": "AI’s Jevons paradox may be losing steam",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Citadel Securitiesの調査を紹介するBloomberg記事は確認できず、TechCrunchの当該記述は独立に照合できていない。Rampの著者記事で確認できたのは、同社データに基づく支出傾向と著者の分析であり、市場全体への一般化や将来の収益見通しを確定するものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/_stakaya/status/2132593769245802613"
+      ],
+      "fetched_at": "2026-12-26T12:53:00.033480+00:00",
+      "path": "articles/2026-12-09-author-ai-s-jevons-paradox-may-be-losing-steam.md"
+    },
+    {
       "name": "AIからデータの操作が可能に。freee-mcpの始め方・できること",
       "genre": "article",
       "url": "https://tomurazeirishi.com/how-to-get-started-with-freee-mcp-and-what-you-can-do-with-it/",
@@ -54282,6 +54331,24 @@
       "path": "articles/2026-12-18-author-comfyui-mie-tela-0.19.4-0.20.1-v2.md"
     },
     {
+      "name": "ComfyUI×Ideogram 4.6で日本語指示による画像編集を行う2段階ワークフロー",
+      "genre": "article",
+      "url": "https://note.com/ai_hakase/n/n55076666c6ae",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内で紹介されるComfyUIワークフローとRunpodテンプレートの具体的な設定・配布物は会員向け部分にあり、公開範囲では確認できない。Snapbackの効果や記事の作例は作者の説明であり、独立した再現・実測は未確認。記事が紹介するIdeogram 4.6の重みは公式README上でゲート付きで、利用にはHugging Faceでのライセンス同意と認証が必要。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132619502093246515"
+      ],
+      "fetched_at": "2026-12-26T12:52:08.774574+00:00",
+      "path": "articles/2026-12-14-author-comfyui-ideogram-4.6-2.md"
+    },
+    {
       "name": "ComfyUI×MiniMax H3の時間方向アップスケーラーで動画の残像を修復する手順",
       "genre": "article",
       "url": "https://note.com/ai_hakase/n/n12b1939a7b6d",
@@ -57952,6 +58019,24 @@
       ],
       "fetched_at": "2026-12-21T18:19:36.938312+00:00",
       "path": "articles/2026-04-20-author-gsq-gumbel-softmax-llm.md"
+    },
+    {
+      "name": "GTA 6: ゲーム内で説明されない8つのヒント",
+      "genre": "article",
+      "url": "https://www.thebiglead.com/gta-6-tips-the-game-doesnt-tell-you/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "操作・効果は記事著者の記述で、独立した実機検証や公式資料による裏付けは確認していない。特に「爆発なら何でも金庫を開けられる」「濃青の建物はすべて入れる」などの一般化、記載された操作と効果の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2124137001079410803"
+      ],
+      "fetched_at": "2026-12-26T12:52:06.785736+00:00",
+      "path": "articles/2026-11-18-author-gta-6-8.md"
     },
     {
       "name": "GTA 6でLuciaが使う6つの格闘技の操作手順",
@@ -62111,6 +62196,24 @@
       ],
       "fetched_at": "2026-12-24T20:07:44.073864+00:00",
       "path": "articles/2026-12-17-author-is-anyone-using-local-llm-to-write-prompts-what-works-best.md"
+    },
+    {
+      "name": "Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた",
+      "genre": "article",
+      "url": "https://dev.classmethod.jp/articles/claude-code-skill-inventory-issue-to-pr/",
+      "published": "2026-11-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事のPR品質向上は著者の経験・評価として述べられており、独立した効果検証ではない。hookは仮のリポジトリで26通りの入力を試したと著者が報告する一方、実環境での確認はこれからとしている。rulesがチームメイトの実装担当に読み込まれるかも記事時点で未確認。手順の実用性・再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/light940/status/2132615618671092143"
+      ],
+      "fetched_at": "2026-12-26T12:53:33.448594+00:00",
+      "path": "articles/2026-11-09-author-issue-pr-claude-code.md"
     },
     {
       "name": "Ivanti ITSM Cloudの認証情報流出と顧客側の対応",
@@ -72438,6 +72541,24 @@
       "path": "articles/2026-11-11-author-stanford-cs329z-lecture-15-llm-as-judge.md"
     },
     {
+      "name": "Starlift：実プレイヤーのデータでGodotゲームを計測・改善した事例",
+      "genre": "article",
+      "url": "https://www.glitchless.gg/starlift-case-study.html",
+      "published": "2026-10-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "本記事はGlitchlessの開発チームが自社サービスを自社ゲームで評価した報告で、独立レビューではない。数値・改善結果は記事内の報告として扱い、独立した再現確認はしていない。記事はGodot 4.7.2でiPhoneのUIが欠ける問題も報告しており、Shader Baker利用時は新規インストール相当の実機確認を勧めている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132596501792931861"
+      ],
+      "fetched_at": "2026-12-26T12:53:22.302982+00:00",
+      "path": "articles/2026-10-27-author-starlift-godot.md"
+    },
+    {
       "name": "Start a Spin: a new way to create on Suno",
       "genre": "article",
       "url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
@@ -81805,6 +81926,40 @@
       ],
       "fetched_at": "2026-12-24T08:32:37.776080+00:00",
       "path": "articles/2026-11-19-author-ai-106-x-4-20-0-20-off.md"
+    },
+    {
+      "name": "生成AI研究室(205) ComfyUI-Mie-Tela 0.18.1→0.19.1の変更点",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/15/genai-lab-205-comfyui-mie-tela-0-18-1-to-0-19-1-dec-14-four-releases-dynamic-multi-lora-rows-strength-minus-10-to-10-audio-latents-on-40hz-tick-124-frames-207-audio-steps-examples-0-5mp-5s-pika-4-plus/",
+      "published": "2026-12-15",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132586104079724609"
+      ],
+      "fetched_at": "2026-12-26T13:00:17.303089+00:00",
+      "path": "articles/2026-12-15-author-ai-205-comfyui-mie-tela-0.18.1-0.19.1.md"
+    },
+    {
+      "name": "生成AI研究室(206) ローカルAIの重み118ファイルを点検した——ハッシュ照合、pickle検査、読み込み方法と会話テンプレートの確認",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/12/15/genai-lab-206-local-ai-model-security-check-118-files-ollama-15-models-comfyui-16-hf-cache-25-hash-match-all-picklescan-modelscan-0-dangerous-weights-only-load-chat-template-review-defender-clean-reru/",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "検査結果は著者の環境での報告で、独立検証ではありません。再実行用スクリプトは記事中でローカルパスが示されているものの、記事から取得できる配布物としては確認できません。記事自身も学習段階のバックドア、配布元の悪意、pip経由の攻撃を検査対象外としています。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132587488678146141"
+      ],
+      "fetched_at": "2026-12-26T12:59:57.142738+00:00",
+      "path": "articles/2026-12-21-author-ai-206-ai-118-pickle.md"
     },
     {
       "name": "生成AI研究室(209) ComfyUI v0.49.0——Seamless Tiling、Chatノード、CUDA graphsなどの変更点解説",
@@ -137745,6 +137900,22 @@
       "summary": "画像をアップスケール・精細化するMagnific。原チェックではFreepik傘下のmagnific.comへの転送を確認。"
     },
     {
+      "name": "Microsoft AI公式記事：MAI Image 2.7とCanvasの紹介",
+      "genre": "image-gen",
+      "url": "https://microsoft.ai/news/introducing-mai-image-2-7/",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124140781120188742"
+      ],
+      "fetched_at": "2026-12-26T13:00:53.389809+00:00",
+      "path": "articles/2026-11-17-author-microsoft-ai-mai-image-2.7-canvas.md"
+    },
+    {
       "name": "Midjourney",
       "genre": "image-gen",
       "url": "https://midjourney.com/",
@@ -145831,6 +146002,27 @@
       "summary": "ShadcnベースのUIコンポーネント、ブロック、テンプレートを使って、Webアプリの画面作成を支援するサービス。"
     },
     {
+      "name": "Uncensored AI Free",
+      "genre": "link-inspiration",
+      "url": "https://uncensored-ai-free.pages.dev/",
+      "pricing": "free",
+      "pricing_detail": "公式ページはディレクトリを「Free directory」と表示し、ローカル実行について「$0 to run on your machine」と説明。API利用や掲載モデルごとの料金は個別確認が必要。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サイトは「無料」「オフライン実行」などを掲げる一方、API利用可能なモデルも掲載している。掲載モデルごとの利用条件やAPI料金は各提供元で確認が必要。サイトはモデル作者とは無関係と明記している。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2124118421860433934"
+      ],
+      "fetched_at": "2026-12-26T12:51:01Z",
+      "path": "links/link-inspiration/uncensored-ai-free.pages.dev-uncensored-ai-free.md",
+      "summary": "無料のローカルモデルやAPI利用可能なモデルを探すための一覧サイト。"
+    },
+    {
       "name": "Zoom Earth",
       "genre": "link-inspiration",
       "url": "https://zoom.earth/",
@@ -148555,6 +148747,25 @@
       "fetched_at": "2026-12-25T16:37:46Z",
       "path": "links/link-service/scispace.com-scispace.md",
       "summary": "研究論文の発見、分析、執筆を支援するSciSpaceのウェブサービス。"
+    },
+    {
+      "name": "Shots",
+      "genre": "link-service",
+      "url": "https://shots.so/",
+      "pricing": "freemium",
+      "pricing_detail": "公式サイトは画像の作成・書き出しを無料とし、動画の書き出し、高画質、追加の制作機能は有料プランと案内。料金額は取得した公式ページ本文から確認できず。",
+      "signup_required": "公式サイトは「Free Mockups, Instantly」と案内するが、トップページ本文では登録不要かどうかを確認できず。",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132724442774073806"
+      ],
+      "fetched_at": "2026-12-26T12:58:51Z",
+      "path": "links/link-service/shots.so-shots.md",
+      "summary": "Webサイトやアプリのスクリーンショット、画面録画を端末・ブラウザーのモックアップやプロモーション用画像・動画に仕上げる。"
     },
     {
       "name": "SpriteCook",
@@ -155164,6 +155375,35 @@
       "fetched_at": "2026-12-14T18:39:31.465453+00:00",
       "path": "entries/mcp-server/superdoccimo-figma-mcp-free.md",
       "summary": "公式READMEによると、Figma REST APIまたはFigma Desktopのローカル開発プラグインブリッジから選択範囲などを読み取り、選択内容を調査してReact、Vue、Svelte、HTML向けのスターターコードを生成できます。REST経由ではファイル、ノード、コンポーネント、トークンを扱い、ローカルブ"
+    },
+    {
+      "name": "Glitchless",
+      "genre": "mcp-server",
+      "url": "https://github.com/glitchless-gg/glitchless",
+      "repo": "glitchless-gg/glitchless",
+      "stars": 66,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 42397,
+      "language": "JavaScript",
+      "created": "2026-10-21",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132596501792931861"
+      ],
+      "fetched_at": "2026-12-26T12:53:35.914417+00:00",
+      "path": "entries/mcp-server/glitchless-gg-glitchless.md",
+      "summary": "ゲームにSDKを組み込み、フレーム時間、スタッター、エラー、レベル進行、死亡地点、プレイヤー離脱などを収集・表示する。MCPサーバーから本番データを参照でき、実行中のゲームにはWebMCPツールを公開できる。対応対象としてUnity 6.0 LTS以降、Godot 4.5以降、Unreal Engine 5.8・5.9"
     },
     {
       "name": "Narrowband",
@@ -172099,6 +172339,30 @@
       "summary": "Qwen公式モデルカードによると、画像エンコーダーを備えた因果言語モデルで、総35BパラメータのMoE（3B活性化）に加え、20Bのn-gram埋め込みと2BのMTPを含む。ネイティブコンテキスト長は1,048,576トークン。Transformers、vLLM、SGLang、TokenSpeed等での利用方法が案内さ"
     },
     {
+      "name": "Qwen4-35B-A3B MTP Q4_0 tables GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/DevParker/qwen4-35b-a3b-mtp-q4-tables-gguf",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度比較はページ記載の特定のモデル構成・GPU・プロンプト・設定に限られる。別のチェックポイントや環境での互換性・性能は未確認で、作者も個別確認を案内している。",
+      "model": "DevParker/qwen4-35b-a3b-mtp-q4-tables-gguf",
+      "downloads": 849,
+      "likes": 2,
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132597640277725220"
+      ],
+      "fetched_at": "2026-12-26T13:02:12.968505+00:00",
+      "path": "models/model-serving/devparker-qwen4-35b-a3b-mtp-q4-tables-gguf.md",
+      "summary": "Qwen4-35B-A3B系チェックポイント向けの投機的生成用ドラフトGGUF。ページには、元のQwen4-35B-A3B UD-IQ4_XS、Heretic SMX4_L、Unbound v1.3 Q4_K_Mとの組み合わせが記載されている。対象モデル本体は別途必要。"
+    },
+    {
       "name": "Qwen4-35B-A3B Operator 1M iMatrix NVFP4 MTP GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF",
@@ -172752,6 +173016,30 @@
       "fetched_at": "2026-12-15T07:17:15Z",
       "path": "models/model-serving/internlm-sage-evolve-35b.md",
       "summary": "InternLMのモデルカードは、Sage-Evolve-35BをSage Evolve 1.0の自動ポストトレーニング自己進化フレームワークで開発された35BパラメータのMoE言語モデルと説明しています。配布元のデプロイガイドには、LMDeploy、vLLM、SGLangを使った推論サーバーの起動例とOpenAI互換"
+    },
+    {
+      "name": "Sagittarius-A",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Betelgeuse-AI/sagittarius-a",
+      "model": "Betelgeuse-AI/sagittarius-a",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度の数値は配布者が記載したRTX 3060 12 GB・i5-12400等の条件下での報告であり、独立実測ではない。動作対象はQwen4-35B-A3Bで、Betelgeuse側にもMXFP4ドラフト対応の現行ビルドが必要。",
+      "downloads": 7303,
+      "likes": 17,
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132597640277725220"
+      ],
+      "fetched_at": "2026-12-26T13:02:13.021637+00:00",
+      "path": "models/model-serving/betelgeuse-ai-sagittarius-a.md",
+      "summary": "Qwen4-35B-A3Bの推論で、DFlash2方式の投機的デコーディング用ドラフトヘッドとして使用する。配布者の説明ではドラフトがトークンブロックを提案し、ターゲットモデルが検証する。"
     },
     {
       "name": "SenseNova-Loop-9B 6GB GGUF",
@@ -185368,6 +185656,37 @@
       "fetched_at": "2026-12-25T19:31:13.436947+00:00",
       "path": "entries/other/horizon-rust-horizon.md",
       "summary": "READMEによると、Minecraft Java Editionのサバイバル、クリエイティブ、ハードコア、マルチプレイに対応し、既存ワールドを開ける。Horizon独自のmodシステム、シェーダーパック、専用サーバーも案内されている。HDR、コントローラー対応、動的ライトなどの機能もREADMEに記載されている。"
+    },
+    {
+      "name": "Stremio Web",
+      "genre": "other",
+      "url": "https://github.com/Stremio/stremio-web",
+      "repo": "Stremio/stremio-web",
+      "license": "GPL-2.0",
+      "stars": 16012,
+      "language": "TypeScript",
+      "created": "2018-06-04",
+      "updated": "2026-12-24",
+      "forks": 1934,
+      "open_issues": 57,
+      "commits_30d": 94,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2178271,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はMITライセンスと述べているが、対象リポジトリのREADMEはGPL-2.0と明記している。 投稿にあるTorrentioでの4K HDR再生、登録・購読不要、中央サーバー不使用という説明は、このリポジトリのREADMEでは確認できない。READMEはStremio APIとの接続と、ライブラリ・視聴継続情報のアカウント間同期を説明している。Torrentioや再生条件の詳細は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Manorgw/status/2132592466172010815"
+      ],
+      "fetched_at": "2026-12-26T12:56:06.829581+00:00",
+      "path": "entries/other/stremio-stremio-web.md",
+      "summary": "公式READMEによると、アドオンが提供するカタログの表示、アドオンまたはローカル字幕の利用と字幕スタイル調整、Chromecast再生、マウスを使わない再生操作、PWAとしてのインストールに対応する。ライブラリと視聴継続情報はStremioアカウントを通じてデバイス間で同期される。Torrentio、4K HDR、字"
     },
     {
       "name": "Dummy-Robot",
@@ -225478,6 +225797,37 @@
       "fetched_at": "2026-12-25T22:52:36.771149+00:00",
       "path": "entries/other/impressivetravel-wanderer-cad.md",
       "summary": "Blenderのビューポート内で、CAD風のコマンド入力による作図・モデリングを行うアドオン。READMEにはオブジェクトスナップ、寸法、ハッチ、ブロック、レイヤー、曲線・サーフェス・ソリッド編集、DXF入出力、レイアウトとPDF/SVG/DXF出力などが記載されています。"
+    },
+    {
+      "name": "City4CFD",
+      "genre": "other",
+      "url": "https://github.com/tudelft3d/City4CFD",
+      "repo": "tudelft3d/City4CFD",
+      "license": "AGPL-3.0",
+      "stars": 211,
+      "language": "C++",
+      "created": "2021-09-03",
+      "updated": "2026-11-15",
+      "forks": 37,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 186267,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2124140790255607812"
+      ],
+      "fetched_at": "2026-12-26T12:59:51.246038+00:00",
+      "path": "entries/other/tudelft3d-city4cfd.md",
+      "summary": "点群から地形を作成し、緑地・水域・道路などの面を加え、建物と地表面を統合したwatertightな都市形状を生成する。建物は2Dポリゴンと点群の組み合わせ、属性付きフットプリントの押し出し、既存建物モデルの読み込みから再構成できる。複雑さの調整や、影響範囲・計算領域境界の自動または手動設定にも対応。入力点群はLAS/L"
     },
     {
       "name": "Geonkick",
@@ -274536,6 +274886,24 @@
       ],
       "fetched_at": "2026-12-21T13:56:54.046680+00:00",
       "path": "articles/2026-12-20-author-minimax-h3-2gpu-comfyui-ai-234.md"
+    },
+    {
+      "name": "MiniMax H3 AnimateDiff モーション LoRA V2の設定・8枚ループ手順と学習資料",
+      "genre": "video-gen",
+      "url": "https://make-profit.net/2026/12/15/genai-lab-207-minimax-h3-animatediff-motion-loras-v2-768-kentskooking-95mb-mit-surreal-morphing-motion-keeps-photographic-realism-strength-0-75-to-1-5-trigger-animatediff-8-image-multi-image-flow-loop/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "写真らしさの維持や動きの効果は独立に確認されていない。記事およびモデルカードに記載された作者の説明として扱う。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2132588920550674784"
+      ],
+      "fetched_at": "2026-12-26T12:57:21.708496+00:00",
+      "path": "articles/2026-12-15-author-minimax-h3-animatediff-lora-v2-8.md"
     },
     {
       "name": "MiniMax H3 Mixed NVFP4 3-Step Fused",
