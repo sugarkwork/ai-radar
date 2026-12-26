@@ -1,5 +1,5 @@
 {
-  "count": 9886,
+  "count": 9918,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -45401,6 +45401,40 @@
       "path": "articles/2026-12-18-author-ai-api-price-changes-dec-18-2026.md"
     },
     {
+      "name": "AI Character Sheet Maker：人物設定と画風を比較してキャラクターシートを作る手順",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/neccbebd7d957",
+      "published": "2026-04-02",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:28:00.077493+00:00",
+      "path": "articles/2026-04-02-author-ai-character-sheet-maker.md"
+    },
+    {
+      "name": "AI Comic Translation Tool｜漫画を10言語で読み直せる翻訳アプリ",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/ne462dfc55ec8",
+      "published": "2026-04-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の翻訳品質や作例の結果は作者の説明・報告であり、独立した実測として確認したものではありません。画像生成により絵や文字が変化する場合があると記事も説明しており、出力の確認が必要です。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:28:11.251537+00:00",
+      "path": "articles/2026-04-08-author-ai-comic-translation-tool-10.md"
+    },
+    {
       "name": "AI Fall Detection with Temporal Computer Vision",
       "genre": "article",
       "url": "https://huseyntech.medium.com/ai-fall-detection-with-temporal-computer-vision-d65e18bc12f0",
@@ -45488,6 +45522,24 @@
       ],
       "fetched_at": "2026-12-22T20:58:26.208101+00:00",
       "path": "articles/2026-11-17-author-ai-vfx-8.md"
+    },
+    {
+      "name": "AI Voice Comic Maker：漫画画像を音声付き動画にする手順",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/ndc6533c1512f",
+      "published": "2026-05-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事本文には公開日（2026-05-16）より後の日付の更新履歴（2026-11-12以降）が記載されている。記事の更新状況と各記述が現在の配布版にも当てはまるかは未確認。手順の実用性・再現性も独立確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:28:35.614137+00:00",
+      "path": "articles/2026-05-16-author-ai-voice-comic-maker.md"
     },
     {
       "name": "AI being used to target benefit claimants, DWP confirms",
@@ -46253,6 +46305,24 @@
       ],
       "fetched_at": "2026-12-24T20:41:43.904418+00:00",
       "path": "articles/2026-12-18-author-ai-2026.md"
+    },
+    {
+      "name": "AIトレーサー なぞり君 v1.3.0｜口元の細い線をSVG・PSDに残す。クリスタで前髪を一本だけ動かす",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/n75301de9493a",
+      "published": "2026-11-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の動作例・測定値は著者による報告で、独立検証は未確認。実用性や他の原稿・環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:29:18.586145+00:00",
+      "path": "articles/2026-11-25-author-ai-v1.3.0-svg-psd.md"
     },
     {
       "name": "AIバブル崩壊間近な現状、AIが人類を滅ぼせるわけねーだろ",
@@ -52425,6 +52495,24 @@
       "path": "articles/2026-12-16-author-comfy-tatami-open-weight-pbr-material-estimation-free-for-commercial-use.md"
     },
     {
+      "name": "ComfyUI YuE2 Japanese v1.6.2：日本語歌詞からの作曲・MV素材生成と導入／復旧手順",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/n57df44cf7fd2",
+      "published": "2026-09-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順と著者が記載した試験結果は確認できますが、別環境での実用性・再現性は確認していません。YuE2モデル重みは記事によればCC BY-NC 4.0で、商用利用に制約があります。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:29:59.943486+00:00",
+      "path": "articles/2026-09-14-author-comfyui-yue2-japanese-v1.6.2-mv.md"
+    },
+    {
       "name": "ComfyUI で監督ごとの撮り方を試す Director Storyboard ノードの解説",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/yt-xw1c7vjukgm",
@@ -52529,6 +52617,24 @@
       ],
       "fetched_at": "2026-12-24T14:23:02.475961+00:00",
       "path": "articles/2026-11-19-author-comfyui.md"
+    },
+    {
+      "name": "ComfyUIで長尺動画を逐次アップスケールする手順",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/n0f190160e307",
+      "published": "2026-09-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の処理時間・メモリ使用量・音声維持などの検証値は作者による報告で、独立した実測ではありません。作者は各条件1回の測定であり、GPUや入力条件で変わると記載しています。手順の実用性・再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:29:55.897453+00:00",
+      "path": "articles/2026-09-13-author-comfyui.md"
     },
     {
       "name": "ComfyUIノード Hunyuan-Trellis2-ROCm：既存メッシュにTRELLIS.2でPBRテクスチャを生成する手順",
@@ -56925,6 +57031,22 @@
       ],
       "fetched_at": "2026-12-26T08:13:00.398670+00:00",
       "path": "articles/2026-12-16-author-google-workspace-studio-flows-ai-mcp-webhook.md"
+    },
+    {
+      "name": "Google adds live editing to its AI worlds",
+      "genre": "article",
+      "url": "https://newsletter.superpowerdaily.com/p/google-adds-live-editing-to-its-ai-worlds",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2124020001107759533"
+      ],
+      "fetched_at": "2026-12-26T09:34:22.805694+00:00",
+      "path": "articles/2026-11-19-author-google-adds-live-editing-to-its-ai-worlds.md"
     },
     {
       "name": "Google expands access to Gemini Tasks, which can help with calls, purchases",
@@ -75659,6 +75781,24 @@
       "path": "articles/2026-11-23-author-fd4c68b6.md"
     },
     {
+      "name": "〖無料・ソースコード公開〗Story Maker｜小説・脚本・漫画シナリオを作るAI物語メーカー v5.6.9",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/nd3d972922868",
+      "published": "2026-03-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・更新内容・動作確認の記述は記事の著者による説明。独立した再現確認はしていないため、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:27:37.222431+00:00",
+      "path": "articles/2026-03-27-author-story-maker-ai-v5.6.9.md"
+    },
+    {
       "name": "〖画像・動画生成AIニュース〗2026年12月17日号",
       "genre": "article",
       "url": "https://note.com/h_kitamura/n/ndc19239dccb1",
@@ -75991,6 +76131,24 @@
       "path": "articles/2026-12-24-author-3d.md"
     },
     {
+      "name": "イラストを漫画原稿風に。MangaScreenを日本語化し、入力画像のサイズで出力できるようにしました",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/n5c89a250fb82",
+      "published": "2026-10-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の実機確認・寸法一致は著者の報告で、独立した再現確認は未実施。環境、導入依存関係、モデル条件は記事とREADMEに記載された範囲で確認してください。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:30:09.974221+00:00",
+      "path": "articles/2026-10-20-author-mangascreen.md"
+    },
+    {
       "name": "イラスト・設定画・回転映像を使ったClaude Opus 5.6＋Blenderのキャラクター造形記録",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2136397823474373021",
@@ -76239,6 +76397,42 @@
       ],
       "fetched_at": "2026-12-03T22:23:29.292211+00:00",
       "path": "articles/2026-11-11-author-ai.md"
+    },
+    {
+      "name": "クリスタのレイヤーを文章で編集する AI Image Bridge v0.4.4",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/n6747a089fce7",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と動作確認の記述は記事作者による報告で、独立した再現確認はしていない。環境差を含む実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:27:30.492893+00:00",
+      "path": "articles/2026-11-14-author-ai-image-bridge-v0.4.4.md"
+    },
+    {
+      "name": "クリスタを持っていない人にCLIPが届いたら。「CLIP Drop」習作・ベータ版",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/n8a38199a75db",
+      "published": "2026-11-27",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事およびREADMEの検証結果は作者側が示した3件の線画サンプルと記載環境に限られ、独立した動作確認ではありません。記事は習作・ベータ版と説明し、2,400万画素・250レイヤー以内の静止画を対象とする一方、ブラシ質感、可変線幅、テキスト、コマ枠、調整レイヤー、マスク等の編集互換に制限があります。セルシスの個別見解は未確認と記事内で明記されています。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:30:11.192144+00:00",
+      "path": "articles/2026-11-27-author-clip-clip-drop.md"
     },
     {
       "name": "グループウェアをオンプレミスで構築する｜データベースなしの PHP で自社サーバーに置く設計",
@@ -76560,6 +76754,24 @@
       ],
       "fetched_at": "2026-12-26T08:58:13.633263+00:00",
       "path": "articles/2026-12-15-author-200b4c48-52eef5e03c.md"
+    },
+    {
+      "name": "ナレーション動画メーカー v2.0.5｜Gemini・OpenAI対応、Blenderで映像を演出",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/n97d49c1c98b1",
+      "published": "2026-10-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と機能説明は記事および作者の公式READMEに基づきます。こちらでは実機での動作や再現性を確認していません。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:29:08.219437+00:00",
+      "path": "articles/2026-10-10-author-v2.0.5-gemini-openai-blender.md"
     },
     {
       "name": "ネームからAIが漫画を自動制作｜Super FURU AI 4-koma System v8.8.3",
@@ -76938,6 +77150,22 @@
       ],
       "fetched_at": "2026-12-05T07:41:07.575376+00:00",
       "path": "articles/2026-11-12-author-saas-0-1.md"
+    },
+    {
+      "name": "一枚絵を背景ごと回す「KomaOrbit」｜ComfyUIで構図を探す",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/n3f68482d5edd",
+      "published": "2026-11-05",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:30:16+00:00",
+      "path": "articles/2026-11-05-author-komaorbit-comfyui.md"
     },
     {
       "name": "中国フィジカルAI、1〜11月の調達額4.5兆円　半数近くが25年以降に創業",
@@ -130066,6 +130294,37 @@
       "summary": "公式READMEによると、iris-360 Devはプロンプト、写真、または両方から360°パノラマ画像を生成する9Bパラメータのオープンウェイトモデルです。出力は3Kの正距円筒図法画像と説明されています。CLIでは写真を最大4枚（16GB GPUでは3枚）指定でき、dev、fast、baseの各variantがありま"
     },
     {
+      "name": "Super FURU AI 4コマシステム",
+      "genre": "image-gen",
+      "url": "https://github.com/FURUYAN1234/nano-banana-pro",
+      "repo": "FURUYAN1234/nano-banana-pro",
+      "license": "MIT",
+      "stars": 26,
+      "language": "JavaScript",
+      "created": "2026-01-22",
+      "updated": "2026-12-25",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 302232,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:27:57.907812+00:00",
+      "path": "entries/image-gen/furuyan1234-nano-banana-pro.md",
+      "summary": "キャラクター資料と題材から台本・演技・カメラ・画像用の指示を組み立て、各工程を作者が確認・編集できる漫画制作支援アプリ。READMEでは、カラー・白黒の自由配置4～8コマ、全自動での工程進行、キャラクター・小道具・背景のページ間引き継ぎ、PNG＋JSON保存を説明している。公開デモは通常の1ページ制作に対応し、MCPで"
+    },
+    {
       "name": "ComfyUI-Anima-DAVE",
       "genre": "image-gen",
       "url": "https://github.com/sorryhyun/ComfyUI-Anima-DAVE",
@@ -131067,6 +131326,37 @@
       "summary": "テキストからRGB画像と6種の固有マップを生成する。RGB画像をアルベド、法線、深度、放射照度、粗さ、金属度に分解し、固有マップの一部からRGBをレンダリングする。READMEでは再照明とマスク領域の編集にも対応すると説明している。"
     },
     {
+      "name": "AI Comic Translation Tool / AI漫画翻訳ツール",
+      "genre": "image-gen",
+      "url": "https://github.com/FURUYAN1234/comic-translation",
+      "repo": "FURUYAN1234/comic-translation",
+      "license": "MIT",
+      "stars": 4,
+      "language": "JavaScript",
+      "created": "2026-04-07",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 66,
+      "size_kb": 13402,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは実験的ツールと説明しています。機能や翻訳品質の効果はREADME上の説明であり、独立した実測結果は確認していません。API料金や第三者サービスの条件は別途適用されます。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:28:46.426787+00:00",
+      "path": "entries/image-gen/furuyan1234-comic-translation.md",
+      "summary": "公式READMEは、漫画画像からテキストを抽出して翻訳し、翻訳文字を配置した画像を生成する流れを説明しています。原画・訳文・生成画像を照合する自動査読と、問題が確認された場合に1回修正を試みる機能も記載されています。v2.2.6では保存済み原稿PNGのMCP経由読み込みに対応するとしています。"
+    },
+    {
       "name": "F3K Fashion Atelier",
       "genre": "image-gen",
       "url": "https://github.com/Rimor-dev/F3K_Fashion_Atelier",
@@ -131622,6 +131912,68 @@
       "fetched_at": "2026-12-23T22:04:41.852822+00:00",
       "path": "entries/image-gen/graydini-grayllama-chimera.md",
       "summary": "READMEによると、llama-server内でJeverationの画像生成を実行できる。text_to_image、image_to_image、denseを /generate または /v1/generate で利用できる。Teveration-2の単一GGUFにも対応する。"
+    },
+    {
+      "name": "360° AI Panorama Generator",
+      "genre": "image-gen",
+      "url": "https://github.com/FURUYAN1234/panoforge",
+      "repo": "FURUYAN1234/panoforge",
+      "license": "MIT",
+      "stars": 0,
+      "language": "JavaScript",
+      "created": "2026-05-13",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 50,
+      "size_kb": 2507,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿抜粋のFURU Voice Lensや漫画制作エコシステムの機能は、このREADMEでは確認できません。READMEが説明する対象は360度パノラマ生成ツールです。生成品質や記載された処理の実用性は独立検証されていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:29:02.760274+00:00",
+      "path": "entries/image-gen/furuyan1234-panoforge.md",
+      "summary": "テキストまたは1枚の画像から360度の正距円筒図法パノラマ画像を生成・拡張し、内蔵3Dビューワーで確認・キャプチャできます。READMEはGeminiとOpenAIの両方に対応すると説明しています。"
+    },
+    {
+      "name": "AI Image Bridge",
+      "genre": "image-gen",
+      "url": "https://github.com/FURUYAN1234/ai-image-bridge",
+      "repo": "FURUYAN1234/ai-image-bridge",
+      "license": "MIT",
+      "stars": 0,
+      "language": "C++",
+      "created": "2026-11-13",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 29,
+      "size_kb": 8970,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではWindows x64・CLIP STUDIO PAINT EXを対象とし、PRO、他OS、英語版ホストでの読み込みは未確認としている。実用性・再現性は独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:28:08.073295+00:00",
+      "path": "entries/image-gen/furuyan1234-ai-image-bridge.md",
+      "summary": "READMEによると、CLIP STUDIO PAINTの現在のカラーラスターレイヤーをOpenAIまたはGeminiの画像APIで編集する。人物や物の追加、置き換え、消去と周囲の背景補完を指示でき、必要に応じて位置の目安や見本画像を指定する。候補を確認してから適用またはPNG保存し、保持した候補間の移動は追加のAPI"
     },
     {
       "name": "AmaFloat版 FLUX.2-klein-4B",
@@ -133510,6 +133862,24 @@
       "fetched_at": "2026-12-15T07:13:49Z",
       "path": "models/image-gen/prunaai-p-q-image-2.1-remove-object-comfy.md",
       "summary": "Qwen-Image-2.1用の物体除去LoRAとComfyUIワークフローを収録。配布者の説明では、マスクまたは指示文で指定した物体を除去し、背後を補完する用途。6または8ステップ版では対応する蒸留LoRAと組み合わせて使用する。記載された効果は配布者の説明であり、独立検証していない。"
+    },
+    {
+      "name": "PanoForge / 360° AI Panorama Generator v1.6.0：360°背景の生成・確認・切り出し手順",
+      "genre": "image-gen",
+      "url": "https://note.com/happy_duck780/n/nb53b121fef88",
+      "published": "2026-05-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と機能説明は記事および同作者の公式READMEに基づく。独立した実用性・再現性の確認はしていない。記事の生成例・試行結果は作者の記述であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:28:23.122364+00:00",
+      "path": "articles/2026-05-14-author-panoforge-360-ai-panorama-generator-v1.6.0-360.md"
     },
     {
       "name": "PhotoPeel: Decomposing Photos into Multiple Layers",
@@ -151953,6 +152323,24 @@
       "summary": "UIモーション事例を検索し、動きの分解と実装コードをエージェントへ渡す60fps.designの有料MCP。"
     },
     {
+      "name": "AIを切り替えても作業は続く｜Local Handoff MCP v1.2.0",
+      "genre": "mcp-server",
+      "url": "https://note.com/happy_duck780/n/n806c7bc6de94",
+      "published": "2026-11-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はv1.2.0の配布版での検証結果を報告していますが、確認した公式READMEの一部の導入・機能説明はv1.1.7を対象としています。記事内の実機検証・テスト件数は作者の報告であり、独立検証ではありません。記事記載の手順の実用性・再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:30:43.770894+00:00",
+      "path": "articles/2026-11-23-author-ai-local-handoff-mcp-v1.2.0.md"
+    },
+    {
       "name": "AIエージェントがあなたのデータを求めている、第2回",
       "genre": "mcp-server",
       "url": "https://blogs.oracle.com/oracle4engineer/ja-your-ai-agent-wants-your-data-part-2",
@@ -157151,6 +157539,35 @@
       "fetched_at": "2026-12-14T11:02:03.030913+00:00",
       "path": "entries/model-serving/51bodila-jailbreak-ai.md",
       "summary": "公式READMEによると、オープンウェイトモデルの重みをローカルで変更し、GGUFへ変換してOllamaモデルを作成するCLIです。NVIDIA CUDA、Apple Silicon上のMLX、または無料Google Colab経由に対応するとREADMEは説明しています。組み込みプリセットには拒否応答、定型的な表現、"
+    },
+    {
+      "name": "D-FINE-seg",
+      "genre": "model-serving",
+      "url": "https://github.com/ArgoHA/D-FINE-seg",
+      "repo": "ArgoHA/D-FINE-seg",
+      "license": "Apache-2.0",
+      "stars": 251,
+      "forks": 43,
+      "open_issues": 0,
+      "size_kb": 16599,
+      "language": "Python",
+      "created": "2025-01-21",
+      "updated": "2026-12-23",
+      "archived": false,
+      "commits_30d": 21,
+      "commits_90d": 77,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2124019981893464570"
+      ],
+      "fetched_at": "2026-12-26T09:32:01.727669+00:00",
+      "path": "entries/model-serving/argoha-d-fine-seg.md",
+      "summary": "物体検出、キーポイント推定、インスタンスセグメンテーション、セマンティックセグメンテーションを同一コードベースで扱うフレームワーク。タスクは設定の task で選択でき、READMEには学習、エクスポート、複数バックエンドでの推論、RGBとthermal／depth／NIRを組み合わせた入力の説明がある。TensorR"
     },
     {
       "name": "HRX System / Loom",
@@ -163819,6 +164236,30 @@
       "fetched_at": "2026-12-25T08:24:19Z",
       "path": "models/model-serving/angelslim-hy4.1-flash-gguf.md",
       "summary": "TencentのHy4.1-flashをGGUF形式でローカル推論に利用するための量子化重み。元モデルはテキストと画像を入力し、テキストを生成するMoEモデル。画像入力には対応ランタイムと対応する画像プロジェクターが必要。配布元はllama.cppなどの利用例を掲載している。"
+    },
+    {
+      "name": "Hy4.1-flash-GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Xylolabs/Hy4.1-flash-GGUF",
+      "model": "Xylolabs/Hy4.1-flash-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿記載の必要メモリ（IQ2_M 59GB、Q4_K_M 100GB、Q8_0 168GBなど）は配布元カードのGGUFファイルサイズ（それぞれ91.9GB、133.5GB、201.5GB）と一致しない。投稿の必要メモリ値の算出条件はカード上で確認できず、実際の必要RAM・VRAM量としては未確認。カードも「-fitt 4096」でGPUあたり4GBを空け、残りをRAMに配置すると説明している。",
+      "downloads": 80517,
+      "likes": 10,
+      "created": "2026-12-24",
+      "updated": "2026-12-26",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136625004964143518"
+      ],
+      "fetched_at": "2026-12-26T09:33:54Z",
+      "path": "models/model-serving/xylolabs-hy4.1-flash-gguf.md",
+      "summary": "Tencent Hy4.1 flashをGGUF量子化形式で利用できる。配布元はテキストと画像の入力に対応すると説明している。量子化ごとの精度比較表も掲載されている。"
     },
     {
       "name": "Hy4.1-flash-Unbound-v1.0-GGUF",
@@ -227863,6 +228304,37 @@
       "summary": "Qwen3.5-9Bから画像STEM・画像知覚・動画のGSPO教師を訓練し、MOPDで単一の生徒モデルに蒸留した後、MixRLで追加学習する。学習設定、報酬関数、データ変換、チェックポイント統合スクリプトを提供する。"
     },
     {
+      "name": "Story Maker v5.6.9 / AI物語メーカー",
+      "genre": "other",
+      "url": "https://github.com/FURUYAN1234/story-maker",
+      "repo": "FURUYAN1234/story-maker",
+      "license": "MIT",
+      "language": "JavaScript",
+      "created": "2026-03-27",
+      "updated": "2026-12-26",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく登録。投稿本文にある12本のアプリ・プラグイン、7系統のワークフロー、FURU Voice LensおよびCLIP Dropは、このリポジトリREADMEでは確認できず、Story Makerの情報と混同しない。外部APIの最新料金・利用条件はREADME記載だけでは確定できない。",
+      "stars": 8,
+      "forks": 1,
+      "open_issues": 1,
+      "size_kb": 12652,
+      "commits_30d": 54,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:28:16.379469+00:00",
+      "path": "entries/other/furuyan1234-story-maker.md",
+      "summary": "Google Gemini APIまたはOpenAI APIを使った創作文生成アプリ。READMEでは15の出力モード、長編の直接生成、対応出力へのAI編集採点とブラッシュアップ、入力素材・画像・作風解析を組み合わせた生成を説明している。漫画アプリ向けの4〜8コマ台本連携、キャラクター設定の受け渡し手順も掲載。"
+    },
+    {
       "name": "URP Retro Stylized PostFX",
       "genre": "other",
       "url": "https://github.com/infamousssss/urp-retro-stylized-postfx",
@@ -229129,6 +229601,37 @@
       "summary": "Greenhouse、Ashby、Leverの公開求人を取得し、タイトル、給与範囲、リモート勤務などの事実をコードで処理します。Jevの判定モデルをVercel AI Gateway経由で呼び出し、PM職かどうか、AIとの関連性、シニアリティ、MLやエンジニアリングの経歴要件などを分類します。求人は4グループに分ける設"
     },
     {
+      "name": "AI Tracer Nazori-kun / AIトレーサー なぞり君",
+      "genre": "other",
+      "url": "https://github.com/FURUYAN1234/ai-tracer-nazori-kun",
+      "repo": "FURUYAN1234/ai-tracer-nazori-kun",
+      "license": "MIT",
+      "stars": 3,
+      "language": "JavaScript",
+      "created": "2026-11-25",
+      "updated": "2026-12-26",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 47,
+      "commit_cadence": "daily",
+      "commits_90d": 60,
+      "size_kb": 33795,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:29:46.338058+00:00",
+      "path": "entries/other/furuyan1234-ai-tracer-nazori-kun.md",
+      "summary": "画像を読み込んで線をトレスし、カラー原稿では元画像から色を拾って塗る機能があります。Windows版はCLIP STUDIO PAINT形式（.clip）で保存でき、SVG・PSDのベクター出力にも対応します。Web版はPNG・PSD・SVGなどをブラウザーから保存できます。"
+    },
+    {
       "name": "Compiler Toolchain",
       "genre": "other",
       "url": "https://github.com/call-me-sensei-app/compiler-toolchain",
@@ -229466,6 +229969,37 @@
       "fetched_at": "2026-12-26T02:09:42.250060+00:00",
       "path": "entries/other/mike201ai-gta-dubai.md",
       "summary": "Three.js製のブラウザー向け3Dゲーム。READMEによると、ドバイ中心部を車で走行し、6か所で活動を行える。車、プレイヤー、交通、歩行者などの3D要素を含む。"
+    },
+    {
+      "name": "AI Character Sheet Maker",
+      "genre": "other",
+      "url": "https://github.com/FURUYAN1234/character-sheet-maker",
+      "repo": "FURUYAN1234/character-sheet-maker",
+      "license": "MIT",
+      "stars": 2,
+      "language": "JavaScript",
+      "created": "2026-04-02",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 47,
+      "size_kb": 5140,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: README冒頭は現行仕様をv1.6.7と記す一方、機能一覧表はアプリ版を1.5.6と記載しており、版情報が一致しない。 README内で現行版をv1.6.7とする記載と、機能一覧表のアプリ版を1.5.6とする記載が食い違う。対象版をREADMEだけでは確定できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:28:46.599263+00:00",
+      "path": "entries/other/furuyan1234-character-sheet-maker.md",
+      "summary": "体型、顔立ち、衣装、役割、声質イメージなどの設計項目を編集し、プロバイダー向けプロンプトを組み立ててキャラクター参照シートを生成する。プリセット、ランダム化、項目ロック、テキスト詳細生成、Gemini/OpenAIによる画像生成に対応するとREADMEに記載。生成PNGは1120×1584で、設計JSONを埋め込んで後"
     },
     {
       "name": "AI Sprite Animator",
@@ -230824,6 +231358,37 @@
       "summary": "READMEによると、macOSとWindowsでAIデスクトップアプリ、コーディングCLI、IDEエージェント、ローカルモデルランタイムのディスク使用状況を調査するネイティブデスクトップツール。既定の調査はディレクトリやファイルのメタデータを読む読み取り専用方式で、会話データベースを開かず、シンボリックリンクや再解析"
     },
     {
+      "name": "AI Usage / 残量",
+      "genre": "other",
+      "url": "https://github.com/FURUYAN1234/codex-usage-overlay",
+      "repo": "FURUYAN1234/codex-usage-overlay",
+      "license": "unknown",
+      "stars": 0,
+      "language": "JavaScript",
+      "created": "2026-10-20",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 5619,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上でライセンスと素材・コードの利用条件を確認できません。投稿本文にある漫画制作エコシステムの説明は、このリポジトリの内容と一致しません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:31:06.487897+00:00",
+      "path": "entries/other/furuyan1234-codex-usage-overlay.md",
+      "summary": "Codex、Antigravity、Muse Code、Claudeの利用枠やリセット時刻、Codexのクレジット残高をWindowsの小型ウィンドウで表示します。サービスの折りたたみ・並べ替え、小型HUD表示、トレイの残量表示にも対応するとREADMEは説明しています。"
+    },
+    {
       "name": "AngelSlim/Hy-MT3-1.8B-1.25bit-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/AngelSlim/Hy-MT3-1.8B-1.25bit-GGUF",
@@ -231067,6 +231632,37 @@
       "fetched_at": "2026-12-24T10:44:57.024888+00:00",
       "path": "models/other/igorblinkk-blink-4.3m.md",
       "summary": "配布元は、ライブ配信や画面共有の映像フレームからパスワード、配信キー、ログインコード、住所などの機微なテキストを検出し、画面上の文脈やレイアウトを使って通常のテキストと区別する小型ビジョンモデルと説明しています。配布元によれば動画は端末内に留まります。検出漏れがあり得ることも明記されています。"
+    },
+    {
+      "name": "CLIP Drop",
+      "genre": "other",
+      "url": "https://github.com/FURUYAN1234/clip-drop",
+      "repo": "FURUYAN1234/clip-drop",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-26",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 13,
+      "size_kb": 25070,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリ自体のライセンスは確認できません。READMEが説明するMITライセンスはclipparseとpsdparseのものです。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:30:43.164377+00:00",
+      "path": "entries/other/furuyan1234-clip-drop.md",
+      "summary": "Windowsで保存済みの.clipファイルを読み取り、ベクター線から編集可能なSVGパスを抽出し、ラスター層の輪郭もSVGにできます。PSDは用紙と絵を別の画像レイヤーにし、対応するグループやレイヤー名・表示状態を引き継ぎます。PNGと、処理内容や近似・代替処理を記録するTXTも出力します。"
     },
     {
       "name": "CellGemma E4B",
@@ -232792,6 +233388,37 @@
       "fetched_at": "2026-12-16T18:39:56Z",
       "path": "models/other/mu2solutions-molmo3-4b-gguf.md",
       "summary": "配布者は、llama.cpp向けGGUF変換版として、画像の指示対象の指示、セグメンテーション、深度・3Dボックス・カメラ視野・表面法線などの出力、複数画像・複数ターン・動画入力に対応すると説明しています。動画は実験的機能とされています。量子化別の10例評価ではQ6_Kはpointingで8/10、Q4_K_Mは4/1"
+    },
+    {
+      "name": "Monogatari Buzz Maker（物語バズメーカー）",
+      "genre": "other",
+      "url": "https://github.com/FURUYAN1234/viral-radar",
+      "repo": "FURUYAN1234/viral-radar",
+      "license": "MIT",
+      "stars": 0,
+      "language": "JavaScript",
+      "created": "2026-06-25",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 23,
+      "commit_cadence": "daily",
+      "commits_90d": 62,
+      "size_kb": 2678,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿のFURU Voice Lens、CLIP Drop、12本のアプリ・プラグインと7系統のワークフローは、このリポジトリのREADMEでは確認できません。掲載対象はREADMEで確認できたMonogatari Buzz Makerの機能です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:29:31.425279+00:00",
+      "path": "entries/other/furuyan1234-viral-radar.md",
+      "summary": "公式READMEによると、公開Web/RSSから取得した話題候補と取得根拠・算出指標を整理し、漫画、ショート動画、解説動画、小説の制作案や本文生成用プロンプトを作成します。OpenAIまたはGeminiによる分析は、利用者が有効なAPIキーを入力した場合に実行できます。JSON、Markdown、DOCXに出力できます"
     },
     {
       "name": "Muse Glimmer 1.5 30B Uncensored GGUF",
@@ -251181,6 +251808,24 @@
       "path": "articles/2026-11-19-author-tts-irodori-tts.md"
     },
     {
+      "name": "日本語ナレーションを相談・手動で作る｜Irodori・Qwen・Gemini・ElevenLabs",
+      "genre": "tts-audio",
+      "url": "https://note.com/happy_duck780/n/nda7ed302d544",
+      "published": "2026-09-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事およびREADMEに記載された機能・手順の独立した実機検証は未実施。実用性と再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:30:07.049098+00:00",
+      "path": "articles/2026-09-15-author-irodori-qwen-gemini-elevenlabs.md"
+    },
+    {
       "name": "生成AI研究室(101) Irodori-TTS v4.1-SmallのVoice DesignとSpeaker Inversion",
       "genre": "tts-audio",
       "url": "https://make-profit.net/2026/11/17/genai-lab-101-irodori-tts-v4-1-voice-design-no-reference-japanese-dialogue-rtx-5060-ti-16gb-2s-per-line-5gb-vram-speaker-inversion-1000-steps-15min-voice-embedding-49kb-windows-torchcodec-ffmpeg8/",
@@ -264300,6 +264945,37 @@
       "summary": "動画を時間情報付きフレーム、ショット時間線、最大6フレームのグリッド、字幕領域の画像帯として整理し、index.jsonやpages.jsonとともに出力する。任意で内蔵ソフト字幕を抽出し、ローカル音声認識を実行できる。硬字幕はOCRせず画像帯として出力する。"
     },
     {
+      "name": "AI Voice Comic Maker",
+      "genre": "video-gen",
+      "url": "https://github.com/FURUYAN1234/ai-voice-comic-maker",
+      "repo": "FURUYAN1234/ai-voice-comic-maker",
+      "license": "MIT",
+      "stars": 3,
+      "language": "JavaScript",
+      "created": "2026-05-15",
+      "updated": "2026-12-25",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 54,
+      "size_kb": 275951,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文は12本のアプリ・プラグインを含むエコシステムとFURU Voice Lensを紹介していますが、このリポジトリのREADMEが説明する対象はAI Voice Comic Makerです。Voice Lensの機能、OpenAIへの音声送信条件、掲載された別アプリやワークフローは、このREADMEだけでは確認できません。投稿文中のそれらの説明を本リポジトリの機能として扱わないでください。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:29:14.031061+00:00",
+      "path": "entries/video-gen/furuyan1234-ai-voice-comic-maker.md",
+      "summary": "4コマ漫画画像1枚から、台詞を読み上げる縦型ショート動画を作成する。READMEは日本語または英語の判定と、漫画の言語およびTTS設定に応じた音声合成経路を説明している。"
+    },
+    {
       "type": "repo",
       "name": "BennyDaBall930/comfyui_hyperflow_int8_nodes",
       "genre": "video-gen",
@@ -266219,6 +266895,24 @@
       "path": "articles/2026-11-16-author-minimax-h3-comfyui-pika-remix.md"
     },
     {
+      "name": "MiniMax H3で動画を作る：T2V・I2V・Ref2Vを方式別に解説",
+      "genre": "video-gen",
+      "url": "https://note.com/happy_duck780/n/n15e732b3147b",
+      "published": "2026-09-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事記載の構成・設定・検証結果は著者の説明であり、独立した実機検証ではありません。必要なモデルやノード、環境が揃わない場合の再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:29:23.838241+00:00",
+      "path": "articles/2026-09-08-author-minimax-h3-t2v-i2v-ref2v.md"
+    },
+    {
       "name": "MiniMax H3とComfyUI Video BuilderによるMV制作手順",
       "genre": "video-gen",
       "url": "https://www.reddit.com/r/StableDiffusion/comments/1ypkeon/minimaxh3_impressed_again_made_in_comfyui_with_my/",
@@ -267821,6 +268515,24 @@
       "summary": "著者論文によると、単一画像や複数の参照画像から、指定したカメラ位置・姿勢に対応する新規視点画像や連続軌道の映像を生成する。点群や3D Gaussian Splatting（3DGS）によるガイドにも対応する。対象は静的シーンで、物体の動きや物理的相互作用は扱わない。"
     },
     {
+      "name": "YuE2の曲をMiniMax H3でMVにする｜複数キャラ・可変尺・字幕・元曲",
+      "genre": "video-gen",
+      "url": "https://note.com/happy_duck780/n/ne8a84cb6db37",
+      "published": "2026-09-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事記載の導入・生成手順の実用性と再現性は独立確認していない。60秒の生成結果やv1.2.2の検証内容は著者の報告であり、一般的な性能保証ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:29:39.541217+00:00",
+      "path": "articles/2026-09-22-author-yue2-minimax-h3-mv.md"
+    },
+    {
       "type": "model",
       "name": "akatz-ai/MiniMax-H3-Character-Swap-LoRA",
       "genre": "video-gen",
@@ -268081,6 +268793,37 @@
       ],
       "fetched_at": "2026-11-10T11:51:27+09:00",
       "path": "articles/2026-10-22-jarvis11x-0be72166.md"
+    },
+    {
+      "name": "ナレーション動画メーカー",
+      "genre": "video-gen",
+      "url": "https://github.com/FURUYAN1234/gemini-narration-studio",
+      "repo": "FURUYAN1234/gemini-narration-studio",
+      "license": "MIT",
+      "stars": 0,
+      "language": "JavaScript",
+      "created": "2026-10-03",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 46,
+      "commit_cadence": "daily",
+      "commits_90d": 94,
+      "size_kb": 50933,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Blender描画はProfessional以上の3D背景で使うとREADMEに記載されています。配布素材自体の利用条件や個々の外部サービスの詳細条件は、今回確認したREADMEの範囲では確定できません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:29:42.918756+00:00",
+      "path": "entries/video-gen/furuyan1234-gemini-narration-studio.md",
+      "summary": "参考資料や台本から、Windows上で日本語ナレーション、字幕、画像、動き、自動BGMを含む16:9動画を制作できます。READMEによると、Standardは字幕・ナレーション・持ち込み素材・BGM、Professional以上は3D背景などを扱います。新規の映像制作ではナレーションにGemini TTS、伴奏にAC"
     },
     {
       "name": "実写→1980s OVA調スタイルLoRAの学習レシピ（MiniMax H3 / AI Toolkit）",
