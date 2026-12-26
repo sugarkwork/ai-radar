@@ -229,6 +229,8 @@
 - [X: szw666888 の投稿](https://x.com/szw666888/status/2133392217448632551)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 対象外と判断する根拠が元投稿・元リンクに結びつきません。
 - [X: syattain の投稿](https://x.com/syattain/status/2123710654473437537)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
@@ -279,6 +281,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: studio_yebisu の投稿](https://x.com/studio_yebisu/status/2133267246831308993)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136597859328033134)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136565898374795453)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136560865445068889)
@@ -288,10 +293,16 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136545766009102440)
   - 確認結果（注記）: 候補の対象が複数あり、一意に特定できませんでした。
+- [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136540733637300695)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136535699620798730)
+  - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136506003843948555)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136495937983746546)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。 照合済み参照先: <https://x.com/perplexity_ai/status/2136174455386992741>。
+- [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136490904076849406)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: プロンプト。 照合済み参照先: <https://x.com/nykdotdev/status/2136442984086331469>。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136485872019079580)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136480838154178780)
@@ -463,6 +474,9 @@
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2133172638746824736)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+- [X: mingzi206 の投稿](https://x.com/mingzi206/status/2123770694752436304)
+  - 一次資料と候補の説明に、解消できない相違があります。 確認できた対象種別: 記事。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2123748871272812671)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: モデル。 照合済み参照先: <https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF>。
 - [X: mingzi206 の投稿](https://x.com/mingzi206/status/2123721328935235787)
@@ -886,6 +900,8 @@
 - [X: aura_uniiiii の投稿](https://x.com/aura_uniiiii/status/2133194550382637326)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: asakura_shumi の投稿](https://x.com/asakura_shumi/status/2123733011963510819)
+  - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2136596208848085452)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: alfredplpl の投稿](https://x.com/alfredplpl/status/2133202843247222854)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
