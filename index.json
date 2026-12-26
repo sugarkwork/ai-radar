@@ -1,5 +1,5 @@
 {
-  "count": 9625,
+  "count": 9642,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -45034,6 +45034,27 @@
       "path": "articles/2026-12-07-author-ai-ai.md"
     },
     {
+      "name": "AIシステム基盤の作り方",
+      "genre": "article",
+      "url": "https://www.exdirect.net/mind/ai-kiban",
+      "pricing": "paid",
+      "pricing_detail": "税込3,300円。購入後は下書き0.26版から完全版・改訂版まで追加料金なしで閲覧可能と記載。",
+      "signup_required": "不明",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "下書き0.26版。構築手順や業務自動化の効果は著者・販売者の説明に基づき、独立した実用性・再現性の確認はない。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2133257272642171303"
+      ],
+      "fetched_at": "2026-12-26T06:08:22Z",
+      "path": "links/article/exdirect.net-ai.md",
+      "summary": "業務システム、AIの入口（MCP）、AI手順書、記録と人の確認、稼働環境の5層で業務自動化の基盤を説明する電子書籍。著者は、自社の業務システムやAI手順書の構築方法を扱うとしている。"
+    },
+    {
       "name": "AIシステム基盤の作り方｜会社の業務をAIで自動化する — MCP対応の業務システムとAI手順書",
       "genre": "article",
       "url": "https://www.exdirect.net/mind/ai-kiban",
@@ -47128,6 +47149,24 @@
       ],
       "fetched_at": "2026-11-12T20:14:34Z",
       "path": "articles/2026-11-06-author-asia-stocks-crumble-after-ai-rout-hits-us-markets.md"
+    },
+    {
+      "name": "Astraによる3Dキャラクター初版制作の解説動画",
+      "genre": "article",
+      "url": "https://x.com/manaimovie/status/2132791365281120381/video/1",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順の詳細は紹介投稿の記述に基づく。動画内容を独立に検証しておらず、記述どおりの再現性や実用性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2133019301254942823"
+      ],
+      "fetched_at": "2026-12-26T06:18:01.174516+00:00",
+      "path": "articles/2026-12-15-author-astra-3d.md"
     },
     {
       "name": "Atomic Chat: Qwen 4 35B Uncensoredをローカルで動かす手順",
@@ -80826,6 +80865,35 @@
       "summary": "公式READMEによると、cmuxはlibghosttyを使うmacOS向けターミナルで、AIコーディングエージェント向けの通知リングと通知パネル、縦横タブ・分割、アプリ内ブラウザー、CLIとsocket APIを備えます。サイドバーにはGitブランチ、連携PR情報、作業ディレクトリ、待受ポート、最新通知文を表示できま"
     },
     {
+      "name": "create-t3-app",
+      "genre": "coding-agent",
+      "url": "https://github.com/t3-oss/create-t3-app",
+      "repo": "t3-oss/create-t3-app",
+      "license": "MIT",
+      "stars": 29279,
+      "language": "TypeScript",
+      "created": "2022-05-24",
+      "updated": "2025-12-13",
+      "forks": 1559,
+      "open_issues": 139,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 8482,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xTekki/status/2133351470850339117"
+      ],
+      "fetched_at": "2026-12-26T06:15:13.491298+00:00",
+      "path": "entries/coding-agent/t3-oss-create-t3-app.md",
+      "summary": "対話式CLIで、Next.jsを使うフルスタックかつ型安全なアプリの構成を生成する。Next.js、tRPC、Tailwind CSS、TypeScript、Prisma、Drizzle、NextAuth.jsを構成要素として挙げ、各要素を任意に選べるとしている。"
+    },
+    {
       "name": "Google Design.md",
       "genre": "coding-agent",
       "url": "https://github.com/google-labs-code/design.md",
@@ -94636,6 +94704,37 @@
       "summary": "Claude Code、Codex、Gemini CLIなどのローカルセッションを読み取り、状態、実行中のツール、最近の会話、利用状況をブラウザー上のオフィス画面に表示する。通知、停滞表示、セッション再開コマンドのコピー、日次レポートにも対応するとREADMEに記載。"
     },
     {
+      "name": "game-creator",
+      "genre": "coding-agent",
+      "url": "https://github.com/PlayableIntelligence/game-creator",
+      "repo": "PlayableIntelligence/game-creator",
+      "license": "unknown",
+      "stars": 408,
+      "language": "JavaScript",
+      "created": "2026-01-28",
+      "updated": "2026-11-04",
+      "forks": 53,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 245924,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「40+ AI coding agents」対応をうたう一方、記載されたインストール例と参照スキルの説明にはClaudeを中心とした記述もある。各エージェントでの対応範囲・再現性は未確認。ライセンスはGitHub API上でunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xTekki/status/2133351470850339117"
+      ],
+      "fetched_at": "2026-12-26T06:18:19.723306+00:00",
+      "path": "entries/coding-agent/playableintelligence-game-creator.md",
+      "summary": "READMEでは、AIコーディングエージェント向けのゲーム制作スキルとして、テンプレートからの2D/3Dブラウザーゲーム作成、ピクセルアート・演出・音声の追加、機能追加、レビュー、QA、デプロイ、Play.fun連携を案内している。/viral-gameは各コード変更工程の後にQAサブエージェントを実行すると説明されて"
+    },
+    {
       "name": "Video Studio Skill",
       "genre": "coding-agent",
       "url": "https://github.com/aaitor/skill-video-studio",
@@ -96777,6 +96876,37 @@
       "fetched_at": "2026-12-21T16:18:15.087291+00:00",
       "path": "entries/coding-agent/bytehola-muse-guardian.md",
       "summary": "READMEの説明では、Muse.aiサンドボックスにcf-probe探针、Hermes、三層の保活機構（watchdog、platform hook探针、起動時hook）、MuseAutoApproveを導入する。READMEはMuseAutoApproveについて、サンドボックスからの外部通信に関する承認カードを自"
+    },
+    {
+      "name": "agent-startup-kit",
+      "genre": "coding-agent",
+      "url": "https://github.com/Blink-h/agent-startup-kit",
+      "repo": "Blink-h/agent-startup-kit",
+      "license": "MIT",
+      "stars": 206,
+      "language": "unknown",
+      "created": "2026-04-17",
+      "updated": "2026-07-22",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1235,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・対応ツール・手順はリポジトリの説明に基づく。独立した動作検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xTekki/status/2133351470850339117"
+      ],
+      "fetched_at": "2026-12-26T06:19:20.022244+00:00",
+      "path": "entries/coding-agent/blink-h-agent-startup-kit.md",
+      "summary": "Claude Code と VS Code で利用するAIコーディング用ワークフローを収録。ship-auth（サインアップ、サインイン、パスワード再設定、メール確認、保護ページ）、ship-billing（料金ページ、チェックアウト、サブスクリプション状態、Webhook、完了・キャンセルページ）、ship-land"
     },
     {
       "name": "ELIJAH-1.5M",
@@ -107193,6 +107323,30 @@
       "summary": "コード生成やリポジトリ修正などのエージェント作業を想定したGGUF量子化モデル。配布者はコードに使われるエキスパートの選別と層ごとの混合精度を採用したと説明している。"
     },
     {
+      "name": "Dexter-1 0.8B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "model": "SteelmanLabs/Dexter-1-0.8B",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク結果はモデルカードに掲載された作者の報告で、独立検証は確認できていない。カードの記載ではDexterのGPU実行時間が費用に含まれず、詳細な評価条件も限定的。実用性能は利用環境やタスクにより異なる。",
+      "downloads": 6231,
+      "likes": 819,
+      "created": "2026-12-10",
+      "updated": "2026-12-18",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133035660579631450"
+      ],
+      "fetched_at": "2026-12-26T06:06:28Z",
+      "path": "models/coding-agent/steelmanlabs-dexter-1-0.8b.md",
+      "summary": "短い指示と画面情報を受け取り、カーソルの移動、クリック、ドラッグ、スクロールなどの操作を予測するGUI操作向けVision-Language-Actionモデル。モデルカードでは、LLMプランナーの操作役として使う構成と単体利用の両方を説明している。"
+    },
+    {
       "name": "Flint",
       "genre": "coding-agent",
       "url": "https://huggingface.co/RecursiveSI/flint",
@@ -108637,6 +108791,37 @@
       "fetched_at": "2026-12-20T03:26:57.429137+00:00",
       "path": "models/coding-agent/xiaomimimo-mimo-v2.6-distill-qwen-9b.md",
       "summary": "公式モデルカードでは、コーディング、汎用エージェントタスク、ビジュアルコーディング、サイバーセキュリティを扱う9Bモデルと説明されている。これは配布者による説明。カード掲載の評価値も配布者が技術報告書に基づいて示したもので、独立実測として確認したものではない。"
+    },
+    {
+      "name": "demo-video-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/amahpour/demo-video-skills",
+      "repo": "amahpour/demo-video-skills",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-10-16",
+      "updated": "2026-11-09",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 145,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FumiShingai/status/2123894703200592126"
+      ],
+      "fetched_at": "2026-12-26T06:10:28.354223+00:00",
+      "path": "entries/coding-agent/amahpour-demo-video-skills.md",
+      "summary": "READMEでは、実際のアプリ画面を録画し、タイムライン上のマークを使ってカット、字幕、ナレーション、音楽を加え、MP4とGIFを作る手順を案内している。Codex・Claude Codeなど向けに、全体の動画制作ワークフローを扱うdemo-videoと、Kokoroを使うローカルナレーション用のvoice-overを"
     },
     {
       "name": "edama-petit-0.1-31b-a3b",
@@ -144777,6 +144962,37 @@
       "summary": "WebページをMarkdownやHTMLなどに変換できる。Site → MCPは保存した抽出設定をサイト別のMCPツールとして公開する。"
     },
     {
+      "name": "Dexter-1",
+      "genre": "mcp-server",
+      "url": "https://github.com/Steelman-Labs/dexter",
+      "repo": "Steelman-Labs/dexter",
+      "license": "Apache-2.0",
+      "stars": 334,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-23",
+      "forks": 38,
+      "open_issues": 16,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1109,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが説明する機能・性能は作者側の記述で、独立した実機検証は未確認です。README自身もApple siliconのMLX経路について、往復遅延が700ms以上で一部ジェスチャーが失敗し得る、全体的な品質は高くないと説明しています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133035660579631450"
+      ],
+      "fetched_at": "2026-12-26T06:07:15.294814+00:00",
+      "path": "entries/mcp-server/steelman-labs-dexter.md",
+      "summary": "READMEによると、Dexter-1はGUI上でカーソル移動、クリック、ダブルクリック、ドラッグ＆ドロップ、スクロールを行う0.8Bのvision-language-actionモデルです。画面フレームとマウス状態を送るクライアント、および予測を返すサーバーを使います。MCP経由での利用に加え、dexter-clie"
+    },
+    {
       "name": "Kinocut",
       "genre": "mcp-server",
       "url": "https://github.com/KyaniteLabs/kinocut",
@@ -168484,6 +168700,37 @@
       "summary": "Composeファイルで1つ以上のコンテナの構成を定義し、docker compose upでアプリケーションをまとめて作成・起動できます。"
     },
     {
+      "name": "Dokploy",
+      "genre": "other",
+      "url": "https://github.com/Dokploy/dokploy",
+      "repo": "Dokploy/dokploy",
+      "license": "unknown",
+      "stars": 39209,
+      "language": "TypeScript",
+      "created": "2024-04-19",
+      "updated": "2026-12-25",
+      "forks": 3293,
+      "open_issues": 689,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 42606,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上でライセンスを確認できませんでした。READMEの記載だけではライセンス条件を確定できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xTekki/status/2133351470850339117"
+      ],
+      "fetched_at": "2026-12-26T06:19:42.733747+00:00",
+      "path": "entries/other/dokploy-dokploy.md",
+      "summary": "アプリケーション、データベース、サーバーのデプロイと管理を行うセルフホスト型PaaS。GitリポジトリやDockerイメージからのデプロイ、プレビュー環境、ロールバック、データベースのバックアップ、Docker ComposeとSwarmの管理、監視、ログ連携に対応するとREADMEに記載されています。AIアシスタント"
+    },
+    {
       "name": "Glance",
       "genre": "other",
       "url": "https://github.com/glanceapp/glance",
@@ -174877,6 +175124,37 @@
       "summary": "inbox/ に置いた資料の原本を保持し、出典をたどれるリンク付き Markdown ノートを作る。Wiki を読み取り専用で照会し、回答を必要に応じて保存できる。リンク切れや孤立ページも点検できる。"
     },
     {
+      "name": "Open SaaS",
+      "genre": "other",
+      "url": "https://github.com/wasp-lang/open-saas",
+      "repo": "wasp-lang/open-saas",
+      "license": "MIT",
+      "stars": 16648,
+      "language": "TypeScript",
+      "created": "2023-12-01",
+      "updated": "2026-12-23",
+      "forks": 2001,
+      "open_issues": 110,
+      "commits_30d": 13,
+      "commit_cadence": "weekly",
+      "commits_90d": 40,
+      "size_kb": 138154,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「AIエージェントが一晩でSaaSを完成」「24時間自律稼働」の効果は、添付READMEでは確認できません。テンプレートの無料利用・配布はREADMEの説明であり、外部サービスやデプロイ先の費用条件は確認していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xTekki/status/2133351470850339117"
+      ],
+      "fetched_at": "2026-12-26T06:15:02.016801+00:00",
+      "path": "entries/other/wasp-lang-open-saas.md",
+      "summary": "公式READMEでは、Waspを基盤とするSaaSテンプレートとして、認証、型安全なバックエンドとフロントエンド連携、バックグラウンドジョブ、デプロイ機能を紹介しています。決済、分析、メール、ファイルアップロードなどの連携例も挙げています。これらはREADME上の説明で、個別環境での動作は確認していません。"
+    },
+    {
       "repo": "dreammis/social-auto-upload",
       "name": "social-auto-upload",
       "genre": "other",
@@ -175030,6 +175308,35 @@
       "fetched_at": "2026-11-25T10:17:00.711247+00:00",
       "path": "entries/other/ardupilot-ardupilot.md",
       "summary": "READMEによると、飛行機、クアッドプレーン、マルチローター、ヘリコプター、ローバー、ボート、潜水艇などの機体を制御するオートパイロットソフトウェア。ArduCopter、ArduPlane、Rover、ArduSub、Antenna Trackerの各コードとWikiが案内されている。"
+    },
+    {
+      "name": "Next.js SaaS Starter",
+      "genre": "other",
+      "url": "https://github.com/nextjs/saas-starter",
+      "repo": "nextjs/saas-starter",
+      "license": "MIT",
+      "stars": 16302,
+      "language": "TypeScript",
+      "created": "2024-09-10",
+      "updated": "2025-12-11",
+      "forks": 2763,
+      "open_issues": 58,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 403,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xTekki/status/2133351470850339117"
+      ],
+      "fetched_at": "2026-12-26T06:16:34.060379+00:00",
+      "path": "entries/other/nextjs-saas-starter.md",
+      "summary": "Next.jsを使ったSaaSアプリのスターターテンプレート。READMEには、Stripe Checkoutにつながる料金ページ、ユーザーとチームのCRUDを備えたダッシュボード、Owner/Memberの基本的なRBAC、Stripe Customer Portalによるサブスクリプション管理、メールアドレスとパス"
     },
     {
       "name": "CrowdSec",
@@ -175551,6 +175858,37 @@
       "fetched_at": "2026-12-25T02:38:55.461013+00:00",
       "path": "entries/other/apexcharts-apexcharts.js.md",
       "summary": "折れ線、棒、円、ヒートマップ、ローソク足などのグラフを描画できる。READMEではSSR、TypeScript型定義、キーボード操作、複数チャートの連動を説明している。"
+    },
+    {
+      "name": "Midday",
+      "genre": "other",
+      "url": "https://github.com/midday-ai/midday",
+      "repo": "midday-ai/midday",
+      "license": "AGPL-3.0",
+      "stars": 15168,
+      "language": "TypeScript",
+      "created": "2023-09-18",
+      "updated": "2026-06-13",
+      "forks": 1881,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 324492,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとローカル開発向け導入ドキュメントは準備中です。商用利用またはセットアップ料金を伴う導入には商用ライセンスについて問い合わせるよう記載されています。READMEの機能説明は作者による記述で、独立した動作確認ではありません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xTekki/status/2133351470850339117"
+      ],
+      "fetched_at": "2026-12-26T06:15:55.230989+00:00",
+      "path": "entries/other/midday-ai-midday.md",
+      "summary": "時間追跡、受信請求書・レシートを対応する取引に照合する機能、重要ファイルの保管、財務データのCSV出力、支出傾向やコスト削減、書類検索を支援するAssistantを掲げています。Web請求書の作成機能はREADMEで開発予定とされています。これらはREADMEに記載された作者の機能説明です。"
     },
     {
       "name": "Casdoor",
@@ -182430,6 +182768,37 @@
       "summary": "家庭内の品目をカテゴリ・場所・タグで整理し、カスタム項目を追加できる。検索、品目画像のアップロード、書類・保証の記録、購入日・価格・保守予定の管理に対応するとREADMEに記載されている。"
     },
     {
+      "name": "next-forge",
+      "genre": "other",
+      "url": "https://github.com/vercel/next-forge",
+      "repo": "vercel/next-forge",
+      "license": "MIT",
+      "stars": 7825,
+      "language": "TypeScript",
+      "created": "2023-01-02",
+      "updated": "2026-12-08",
+      "forks": 747,
+      "open_issues": 48,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 20187,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Clerk、Stripe、Resendなどのサービスアカウント設定が必要とREADMEにあるが、各サービスの料金や無料利用条件はREADMEでは特定できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xTekki/status/2133351470850339117"
+      ],
+      "fetched_at": "2026-12-26T06:15:21.216666+00:00",
+      "path": "entries/other/vercel-next-forge.md",
+      "summary": "Next.jsアプリ向けのTurborepoテンプレート。READMEには、マーケティングサイト、認証・DB連携付きアプリ、REST API、ドキュメント、メールテンプレート、Storybookを含む構成と、認証、決済、分析、監視、CMS、AI連携ユーティリティなどの機能が記載されている。"
+    },
+    {
       "name": "Airgorah",
       "genre": "other",
       "url": "https://github.com/martin-olivier/airgorah",
@@ -183701,6 +184070,37 @@
       "fetched_at": "2026-12-22T13:59:07.735858+00:00",
       "path": "entries/other/librecad-librecad.md",
       "summary": "2D CAD図面の作成と編集。DXF・DWGからPDF、PNG、SVGへの変換やDXF・DWG間の変換をCLIで実行できる。ESRI Shapefileは読み込み専用。DWG入出力には対応ビルドが必要。"
+    },
+    {
+      "name": "vercel/platforms",
+      "genre": "other",
+      "url": "https://github.com/vercel/platforms",
+      "repo": "vercel/platforms",
+      "license": "unknown",
+      "stars": 6738,
+      "language": "TypeScript",
+      "created": "2022-01-20",
+      "updated": "2026-07-08",
+      "forks": 1059,
+      "open_issues": 23,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 7330,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の項目03は vercel/next-forge と記載されている一方、確認対象のリポジトリは vercel/platforms。投稿の説明とこのリポジトリの対応関係は確認できない。READMEにライセンスの記載は確認できず、ライセンスは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xTekki/status/2133351470850339117"
+      ],
+      "fetched_at": "2026-12-26T06:19:51.476684+00:00",
+      "path": "entries/other/vercel-platforms.md",
+      "summary": "READMEでは、テナントごとのカスタムサブドメイン、テナント別コンテンツ、共通コンポーネントとレイアウト、Redisでのテナントデータ保存、テナント管理用の管理画面を備えたNext.jsアプリ例として説明されている。"
     },
     {
       "name": "OpenDroneMap (ODM)",
@@ -197325,6 +197725,37 @@
       "fetched_at": "2026-11-27T18:14:06.036885+00:00",
       "path": "entries/other/rsamaium-rpg-js.md",
       "summary": "READMEによると、ブラウザー向けの2D RPGとMMORPGをTypeScriptで開発できます。マップ、イベント、会話、アイテム、スキル、戦闘、セーブ・ロード、GUI、マルチプレイヤー同期などを備え、単独プレイとMMORPGを同じコードで構成できます。"
+    },
+    {
+      "name": "ShipFree V2",
+      "genre": "other",
+      "url": "https://github.com/revokslab/ShipFree",
+      "repo": "revokslab/ShipFree",
+      "license": "MIT",
+      "stars": 1714,
+      "language": "TypeScript",
+      "created": "2025-02-01",
+      "updated": "2026-10-17",
+      "forks": 471,
+      "open_issues": 9,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3707,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく紹介で、実際の動作や再現性は未確認。READMEではテンプレート本体を無料と説明する一方、テンプレートのプレミアム版販売機能も記載されている。投稿文の「zero cost to start」は費用条件の詳細がREADMEから確認できないため、費用が一切かからないとは確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xTekki/status/2133351470850339117"
+      ],
+      "fetched_at": "2026-12-26T06:16:14.129711+00:00",
+      "path": "entries/other/revokslab-shipfree.md",
+      "summary": "READMEはShipFreeをShipFastの無料代替テンプレートと説明し、SEO、Better-Authによる認証、Stripe・Polar・Autumn Billing・Dodo Payments・Commet・Creemの決済連携、Resend・Postmark・Plunk・Nodemailerによるメール送"
     },
     {
       "name": "whapa",
@@ -225323,6 +225754,30 @@
       "fetched_at": "2026-12-26T02:58:24Z",
       "path": "models/other/ivanbanny-dirtflow-v0.md",
       "summary": "テキスト、観測済みブロック、編集範囲、読み取り専用の周辺コンテキストを条件に、Minecraftの建築を生成・編集する2段階モデル。形状を生成した後、候補位置に完全なブロック状態を割り当てる。build/replace、complete、repair、materialsの各タスクに対応するとモデルカードに記載されている"
+    },
+    {
+      "name": "Edama Petit 0.1 31B A3B Roleplay JA Abliterated GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf",
+      "model": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 1,
+      "created": "2026-12-25",
+      "updated": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象ページを直接取得できず、対象リポジトリのモデルカード本文、収録ファイル、実行条件、ライセンス、日本語対応の明示的根拠は確認できなかった。投稿者の「低拒否版」「RP」という説明は独立に検証していない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2136498811447218497"
+      ],
+      "fetched_at": "2026-12-26T06:04:24.580574+00:00",
+      "path": "models/other/studioyebisu-ship-it-edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf.md",
+      "summary": "投稿者は、日本語ロールプレイ向けの低拒否版GGUFとして紹介している。用途・効果の独立した確認はできていない。"
     },
     {
       "name": "Edama Petit 0.1 31B A3B Roleplay JA W4A8",
@@ -256147,6 +256602,37 @@
       "fetched_at": "2026-12-25T18:20:00.455173+00:00",
       "path": "entries/video-gen/ccpt5-comfyui-h3altangle.md",
       "summary": "入力動画の片側を固定し、MiniMax H3で同じシーンの別カメラ視点をもう片側に生成するComfyUI用ノードとワークフローです。逆アングル、回り込み、横顔、俯瞰、クローズアップなどを指定でき、出力は新視点のみと両視点の動画です。機能や同期に関する説明はREADMEの記載で、独立実測はありません。"
+    },
+    {
+      "name": "OBVPM Director",
+      "genre": "video-gen",
+      "url": "https://github.com/Jinx138/obvpm-h3-director",
+      "repo": "Jinx138/obvpm-h3-director",
+      "license": "GPL-3.0",
+      "stars": 21,
+      "language": "Python",
+      "created": "2026-11-08",
+      "updated": "2026-12-22",
+      "forks": 7,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 27,
+      "size_kb": 4874,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はMITライセンスと記す一方、取得済みリポジトリ情報のlicenseはGPL-3.0。README本文にライセンス表記がなく、READMEからは不一致を確定できない。 投稿文はMITライセンスと述べているが、取得済みリポジトリ情報はGPL-3.0。README本文にはライセンス条項の記載がなく、投稿とリポジトリ情報の食い違いをREADMEでは確定できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123916375551029291"
+      ],
+      "fetched_at": "2026-12-26T06:12:47.227892+00:00",
+      "path": "entries/video-gen/jinx138-obvpm-h3-director.md",
+      "summary": "ComfyUI上でMiniMax H3 Ref2VA向けのプロンプト作成を支援する。自然言語の指示や画像参照から、キャラクターの同一性、動き、演技、カメラ、雰囲気、台詞、連続性を考慮した構造化プロンプトを作り、ユーザーが確認・編集できる。READMEでは、OBVPMタイムラインの音声メタデータとユーザー指示を文脈として"
     },
     {
       "name": "code-history-short",
