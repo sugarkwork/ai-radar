@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 9287 件 — リポジトリ 6106, リンク集 229, 記事 2308, モデル 625, プロンプト 19 / ⚑ 要確認 7884 件
+収録 9292 件 — リポジトリ 6110, リンク集 230, 記事 2308, モデル 625, プロンプト 19 / ⚑ 要確認 7888 件
 
-## リポジトリ（6106）
+## リポジトリ（6110）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1924）
+### その他（1926）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -44,6 +44,7 @@
 | [Mermaid](entries/other/mermaid-js-mermaid.md) ⚑ | 91,193 | 9,519 | 毎日 | 100+ | 2026-11-22 | 2026-11-22 | 2026-12-26 | MIT |
 | [Syncthing](entries/other/syncthing-syncthing.md) ⚑ | 90,615 | 5,616 | 週次 | 8 | 2026-11-20 | 2026-11-20 | 2026-12-26 | MPL-2.0 |
 | [Svelte](entries/other/sveltejs-svelte.md) ⚑ | 90,341 | 5,467 | 毎日 | 100+ | 2026-12-23 | 2026-12-23 | 2026-12-26 | MIT |
+| [LLM Course — Maxime Labonne](entries/other/mlabonne-llm-course.md) ⚑ | 85,969 | 9,985 | 停滞 | 0 | 2026-02-05 | 2026-12-26 | 2026-12-26 | Apache-2.0 |
 | [MinerU](entries/other/opendatalab-mineru.md) ⚑ | 85,029 | 6,999 | 毎日 | 100+ | 2026-12-10 | 2026-12-10 | 2026-12-26 | unknown |
 | [lazygit](entries/other/jesseduffield-lazygit.md) ⚑ | 84,657 | 3,263 | 毎日 | 100+ | 2026-12-23 | 2026-12-24 | 2026-12-26 | MIT |
 | [Vite](entries/other/vitejs-vite.md) | 84,604 | 9,458 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-26 | MIT |
@@ -815,6 +816,7 @@
 | [Dialogue Manager 4](entries/other/nathanhoad-godot_dialogue_manager.md) ⚑ | 4,069 | 299 | 週次 | 13 | 2026-12-24 | 2026-12-24 | 2026-12-26 | MIT |
 | [GNM](entries/other/google-gnm.md) ⚑ | 4,040 | 377 | 毎日 | 87 | 2026-12-20 | 2026-12-20 | 2026-12-26 | Apache-2.0 |
 | [Code App](entries/other/thebaselab-codeapp.md) ⚑ | 4,020 | 407 | 週次 | 9 | 2026-12-23 | 2026-12-24 | 2026-12-26 | MIT |
+| [UI-Layout](entries/other/ui-layouts-uilayouts.md) ⚑ | 3,986 | 250 | 毎日 | 50 | 2026-12-21 | 2026-12-26 | 2026-12-26 | MIT |
 | [OpenBot](entries/other/ob-f-openbot.md) ⚑ | 3,975 | 719 | 週次 | 6 | 2026-12-22 | 2026-12-22 | 2026-12-26 | MIT |
 | [iPadn](entries/other/mengangs-ipadn.md) ⚑ | 3,969 | 307 | 毎日 | 29 | 2026-12-21 | 2026-12-21 | 2026-12-26 | GPL-2.0 |
 | [NOIR](entries/other/verlintas-noir.md) ⚑ | 3,965 | 343 | 毎日 | 26 | 2026-12-12 | 2026-12-19 | 2026-12-26 | MIT |
@@ -5492,7 +5494,7 @@
 | [pixelbanana skills](entries/image-gen/moulru-pixelbanana-skills.md) | 0 | 0 | 週次 | 6 | 2026-12-14 | 2026-12-20 | 2026-12-26 | MIT |
 | [snapgrid](entries/image-gen/raktikoo-snapgrid.md) ⚑ | 0 | 0 | 週次 | 4 | 2026-12-23 | 2026-12-23 | 2026-12-26 | MIT |
 
-### 音声・TTS（157）
+### 音声・TTS（158）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5502,6 +5504,7 @@
 | [Voicebox](entries/tts-audio/jamiepine-voicebox.md) ⚑ | 63,379 | 8,064 | 毎日 | 100+ | 2026-12-16 | 2026-12-21 | 2026-12-26 | MIT |
 | [microsoft/VibeVoice](entries/tts-audio/microsoft-vibevoice.md) ⚑ | 56,892 | 6,400 | 月次 | 0 | 2026-10-08 | 2026-11-09 | 2026-12-26 | MIT |
 | [Coqui TTS](entries/tts-audio/coqui-ai-tts.md) | 46,195 | 6,163 | 停滞 | 0 | 2024-08-16 | 2026-11-09 | 2026-12-26 | MPL-2.0 |
+| [Handy](entries/tts-audio/cjpais-handy.md) ⚑ | 43,882 | 4,270 | 毎日 | 20 | 2026-12-22 | 2026-12-26 | 2026-12-26 | MIT |
 | [OpenBMB/VoxCPM](entries/tts-audio/openbmb-voxcpm.md) ⚑ | 42,103 | 4,798 | 月次 | 3 | 2026-11-09 | 2026-11-09 | 2026-12-26 | Apache-2.0 |
 | [ChatTTS](entries/tts-audio/2noise-chattts.md) ⚑ | 40,071 | 4,245 | 停滞 | 0 | 2026-04-10 | 2026-12-22 | 2026-12-26 | AGPL-3.0 |
 | [Bark](entries/tts-audio/suno-ai-bark.md) | 39,332 | 4,659 | 停滞 | 0 | 2024-08-19 | 2026-11-09 | 2026-12-26 | MIT |
@@ -5985,7 +5988,7 @@
 | [Awesome Grok Bot](entries/link-asset/dimpurr-awesome-grok-bot-zeropoint.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-10-06 | 2026-12-22 | 2026-12-26 | unknown |
 | [Vuena Free Game Assets Mega Starter (76 GLB素材)](entries/link-asset/vuena-free-game-assets-mega-starter-cc0.md) ⚑ | 0 | 1 | 月次 | 2 | 2026-11-27 | 2026-12-24 | 2026-12-26 | CC0-1.0 |
 
-### RAG・検索（90）
+### RAG・検索（91）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5997,6 +6000,7 @@
 | [HKUDS/DeepTutor](entries/rag/hkuds-deeptutor.md) ⚑ | 57,584 | 7,020 | 毎日 | 100+ | 2026-11-07 | 2026-11-09 | 2026-12-26 | Apache-2.0 |
 | [LlamaIndex Framework](entries/rag/run-llama-llama_index.md) ⚑ | 52,924 | 8,570 | 週次 | 9 | 2026-11-14 | 2026-11-17 | 2026-12-26 | MIT |
 | [Milvus](entries/rag/milvus-io-milvus.md) ⚑ | 46,931 | 4,381 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-26 | Apache-2.0 |
+| [Open Notebook](entries/rag/lfnovo-open-notebook.md) ⚑ | 43,261 | 4,990 | 毎日 | 53 | 2026-12-25 | 2026-12-26 | 2026-12-26 | MIT |
 | [OpenViking](entries/rag/volcengine-openviking.md) ⚑ | 42,312 | 3,502 | 毎日 | 100+ | 2026-11-16 | 2026-11-16 | 2026-12-26 | AGPL-3.0 |
 | [Faiss](entries/rag/facebookresearch-faiss.md) | 42,041 | 4,700 | 毎日 | 79 | 2026-12-04 | 2026-12-05 | 2026-12-26 | MIT |
 | [PageIndex](entries/rag/vectifyai-pageindex.md) ⚑ | 40,965 | 3,512 | 毎日 | 64 | 2026-12-11 | 2026-12-12 | 2026-12-26 | MIT |
@@ -6271,7 +6275,7 @@
 - **[MiniMax H3：20種のダンスと音楽指定](prompts/video-gen/minimax-h3-20-dance-music.md)** ⚑  MiniMax H3 / EndFolding79421
   - キャラクターシートを参照し、6秒間の全身ダンスと音楽・環境音を指示するための投稿者のテンプレート。ダンス20種類の音楽指定例を含む。
 
-## リンク集（229）
+## リンク集（230）
 
 ### リンク（サービス・ツール）（77）
 
@@ -6430,7 +6434,7 @@
 - **[江山时序 · 中国历史地图时间轴](links/link-service/deanchen.me.md)**  free
   - 中国の歴史的な疆域や行政区画の変遷を、地図と時間軸で閲覧するWebサービス。
 
-### リンク（作例・インスピレーション）（38）
+### リンク（作例・インスピレーション）（39）
 
 - **[60fps](links/link-inspiration/60fps.design-60fps.md)**  freemium
   - iOSアプリのUIアニメーションやインタラクションを、デザイン制作時の参考として探す。
@@ -6476,6 +6480,8 @@
   - クリエイターの制作活動を支援する、厳選ウェブサイトのデザインインスピレーションギャラリー。
 - **[Mobbin](links/link-inspiration/mobbin.com-mobbin.md)**  freemium
   - アプリやWebサイトのデザインを調査するための参考ライブラリ。投稿者は実際のApp画面を探す用途として紹介している。
+- **[Modulify Templates](links/link-inspiration/modulify.ai-modulify-templates.md)**  free
+  - Webサイトのレイアウトや構成を参考にできる、Modulifyのテンプレート一覧ページ。
 - **[Mosquito Man — 段ボールとアルミホイルの即席マスクで撮った14秒一発撮り動画（@Bober_smart が紹介）](links/link-inspiration/x.com-mosquito-man-14-bober_smart.md)** ⚑  free / @Bober_smart（紹介者。映像の原作者は投稿に記載なし）
   - AI生成を使わず、家庭にある素材だけで作った「異形の見た目」で短尺動画の冒頭0.5秒を止める、という発想の参照例。@Bober_smart が2026-10-22に「ドイツの23歳が24時間で6M再生、費用$0、これはAIではなく実在の人物」と紹介して拡散した。
 - **[Nemotron 3.5 Bolt ローカル実行ガイド](links/link-inspiration/unsloth.ai-nemotron-3.5-bolt.md)** ⚑  free
@@ -15579,6 +15585,7 @@
 - [Mermaid](entries/other/mermaid-js-mermaid.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Syncthing](entries/other/syncthing-syncthing.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [Svelte](entries/other/sveltejs-svelte.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
+- [LLM Course — Maxime Labonne](entries/other/mlabonne-llm-course.md) — unverified / 一次資料で未確認: 依存関係・実行条件。
 - [MinerU](entries/other/opendatalab-mineru.md) — unverified / 投稿には複雑なPDFやスキャン資料の処理に関する説明がありますが、添付されたREADMEの範囲では、その効果を独立に確認できません。READMEに記載された機能・手順も実環境での動作は未確認です。 GitHub APIでライセンスを確認できていません。
 - [lazygit](entries/other/jesseduffield-lazygit.md) — unverified / 確認できたREADMEの範囲では、対応OS、必要な依存関係、実行条件の記載を確認できない。
 - [AFFiNE](entries/other/toeverything-affine.md) — unverified / AIエージェントの永続メモリとしての接続方法はREADMEに記載なし。ライセンスの詳細、具体的な実行環境、依存関係は添付READMEでは確認できない。 GitHub APIでライセンスを確認できていません。
@@ -16268,6 +16275,7 @@
 - [Dialogue Manager 4](entries/other/nathanhoad-godot_dialogue_manager.md) — unverified / READMEは「stateless branching dialogue editor and runtime」と説明しつつ、Variables & State、Conditions & Mutationsの公式ドキュメントも案内している。このREADMEだけでは、投稿にあるNPCの記憶やタスク・好感度との具体的な連携手順までは確認できない。
 - [GNM](entries/other/google-gnm.md) — unverified / 一次資料で未確認: 依存関係。
 - [Code App](entries/other/thebaselab-codeapp.md) — unverified / READMEは機能計画の完了項目として記載しているが、各機能の現行版での実用性や再現性は独立確認していない。投稿にある「VS Codeに近いUI」「オフライン開発」「Python/Javaのスマート補完」などの表現は投稿者の説明であり、READMEだけでは個別の動作条件や範囲を確認できない。
+- [UI-Layout](entries/other/ui-layouts-uilayouts.md) — unverified / 投稿の「GPT-6.3 Astraからデザイン制作に使える」という説明はREADMEで確認できず、GPT連携やその利用方法は不明です。READMEはTailwind CSSのインストールを必須とし、motion、clsx、tailwind-mergeの導入例を示しています。
 - [OpenBot](entries/other/ob-f-openbot.md) — unverified / READMEは小型電動車の費用を約50ドルと説明しているが、価格の確認時点や地域、部品調達条件は示されていない。
 - [iPadn](entries/other/mengangs-ipadn.md) — unverified / 確認結果（公式READMEとの相違）: 元投稿はGitHubからIPAを取得する手順を一般的に説明しているが、READMEでは公開配布はv2.3.5までで、以降はスポンサー経由と明記されている。 公開コードと公開配布は v2.3.5 で固定されている。READMEによれば v2.3.6以降の未署名IPAと同版ソースはスポンサー経由の配布。元投稿のX月額260元という価格や特定旧版の取得可否はREADMEでは確認できない。作者は非公式配布元でのApple ID・認証コード入力に警告している。
 - [NOIR](entries/other/verlintas-noir.md) — unverified / 投稿にある「Free」はREADMEで確認できません。READMEでは、権限とネットワーク端点の盤点対象を「ネットワーク権限＋敏感な権限」を持つアプリと説明しています。
@@ -17570,6 +17578,7 @@
 - [HKUDS/DeepTutor](entries/rag/hkuds-deeptutor.md) — unverified / Apache-2.0表記はコード側の条件。教示の正しさ・教育効果、API費用、デスクトップの実機動作は未検証。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [LlamaIndex Framework](entries/rag/run-llama-llama_index.md) — unverified / 一次資料で未確認: 有効性。
 - [Milvus](entries/rag/milvus-io-milvus.md) — unverified / 一次資料で未確認: 技術背景・実行条件。
+- [Open Notebook](entries/rag/lfnovo-open-notebook.md) — unverified / 一次資料で未確認: 有効性。
 - [OpenViking](entries/rag/volcengine-openviking.md) — unverified / README記載のLoCoMo・tau2-benchの評価値は作者による報告で、独立実測ではない。
 - [PageIndex](entries/rag/vectifyai-pageindex.md) — unverified / 投稿にあるFinanceBench 98.7%、Vector RAG約50%、ページあたり約$0.001という数値は、確認したREADMEでは裏付けられない。README記載の機能・手順も実用性や再現性は独立検証していない。
 - [Tencent WeKnora](entries/rag/tencent-weknora.md) — unverified / GitHub APIでライセンスを確認できていません。
@@ -17655,6 +17664,7 @@
 - [GPT-SoVITS](entries/tts-audio/bilibili-gpt-sovits.md) — unverified / 一次資料で未確認: 有効性。
 - [Voicebox](entries/tts-audio/jamiepine-voicebox.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [microsoft/VibeVoice](entries/tts-audio/microsoft-vibevoice.md) — unverified / 旧TTSコードは2025-09-05に削除され、Quick TryがDisabledの箇所もある。過去のTTSデモを現行でそのまま利用可能とは扱わない。 当方でインストール・推論・生成・ベンチ再現はしていない。
+- [Handy](entries/tts-audio/cjpais-handy.md) — unverified / READMEではWhisperモデル（Small/Medium/Turbo/Large）とParakeet V3を挙げているが、対応言語の具体的な一覧はこの資料にないため不明。Windows向けwingetとmacOS向けHomebrew caskは開発者が保守していない旨が記載されている。
 - [OpenBMB/VoxCPM](entries/tts-audio/openbmb-voxcpm.md) — unverified / RTX4090のRTF約0.3やVRAM約8GBは配布元の記述。トレンド1位は未確認。本人または許諾済み音声だけを利用し、コード・重み以外の権利も確認する。 当方でインストール・推論・生成・ベンチ再現はしていない。
 - [ChatTTS](entries/tts-audio/2noise-chattts.md) — unverified / 公開モデルはCC BY-NC 4.0で、READMEは教育・研究目的に限定し、商用利用を避けるよう明記している。コードのAGPLv3+とは利用条件が異なる。
 - [OpenVoice](entries/tts-audio/myshell-ai-openvoice.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。

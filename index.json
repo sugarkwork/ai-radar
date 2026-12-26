@@ -1,5 +1,5 @@
 {
-  "count": 9287,
+  "count": 9292,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -131915,6 +131915,25 @@
       "summary": "アプリやWebサイトのデザインを調査するための参考ライブラリ。投稿者は実際のApp画面を探す用途として紹介している。"
     },
     {
+      "name": "Modulify Templates",
+      "genre": "link-inspiration",
+      "url": "https://modulify.ai/templates",
+      "pricing": "free",
+      "pricing_detail": "公式ページはテンプレートを「Free to clone」と案内。複製先のサイト枠やプラン条件は別途適用される。",
+      "signup_required": "一覧の閲覧・プレビューはサインインなしで可能。複製には認証済みメールでサインインし、プランに空きサイト枠が必要。",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133167714998866006"
+      ],
+      "fetched_at": "2026-12-26T00:28:56Z",
+      "path": "links/link-inspiration/modulify.ai-modulify-templates.md",
+      "summary": "Webサイトのレイアウトや構成を参考にできる、Modulifyのテンプレート一覧ページ。"
+    },
+    {
       "name": "Mosquito Man — 段ボールとアルミホイルの即席マスクで撮った14秒一発撮り動画（@Bober_smart が紹介）",
       "genre": "link-inspiration",
       "url": "https://x.com/Bober_smart/status/2113354888625238349",
@@ -159027,6 +159046,37 @@
       "summary": "宣言的なコンポーネントを効率的なJavaScriptに変換し、DOMを更新するWebアプリケーション開発用コンパイラ。DOMを「surgically updates」すると公式READMEは説明しています。"
     },
     {
+      "name": "LLM Course — Maxime Labonne",
+      "genre": "other",
+      "url": "https://github.com/mlabonne/llm-course",
+      "repo": "mlabonne/llm-course",
+      "license": "Apache-2.0",
+      "language": "unknown",
+      "created": "2023-06-17",
+      "updated": "2026-02-05",
+      "forks": 9985,
+      "open_issues": 91,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 7637,
+      "archived": false,
+      "stars": 85969,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136525381490589701"
+      ],
+      "fetched_at": "2026-12-26T00:25:14.913173+00:00",
+      "path": "entries/other/mlabonne-llm-course.md",
+      "summary": "LLMの基礎知識、LLMの構築技術、LLMベースのアプリケーション作成とデプロイを学ぶコース。READMEには関連するノートブックや記事も掲載されている。"
+    },
+    {
       "name": "MinerU",
       "genre": "other",
       "url": "https://github.com/opendatalab/MinerU",
@@ -182855,6 +182905,37 @@
       "fetched_at": "2026-12-24T02:07:25.155001+00:00",
       "path": "entries/other/thebaselab-codeapp.md",
       "summary": "公式READMEは、Git clone・commit・diff・push・pull、70以上のコマンドを利用できる組み込みターミナル、Node.jsとPHPのローカルWeb開発環境、組み込みPython、WebAssemblyとclangによるC/C++ランタイム、OpenJDKによるJava、SSH、PythonとJ"
+    },
+    {
+      "name": "UI-Layout",
+      "genre": "other",
+      "url": "https://github.com/ui-layouts/uilayouts",
+      "repo": "ui-layouts/uilayouts",
+      "license": "MIT",
+      "stars": 3986,
+      "language": "TypeScript",
+      "created": "2024-08-11",
+      "updated": "2026-12-21",
+      "forks": 250,
+      "open_issues": 13,
+      "commits_30d": 50,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 196647,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「GPT-6.3 Astraからデザイン制作に使える」という説明はREADMEで確認できず、GPT連携やその利用方法は不明です。READMEはTailwind CSSのインストールを必須とし、motion、clsx、tailwind-mergeの導入例を示しています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2133222306436526375"
+      ],
+      "fetched_at": "2026-12-26T00:34:31.695955+00:00",
+      "path": "entries/other/ui-layouts-uilayouts.md",
+      "summary": "READMEでは、Webサイト制作向けのクリエイティブなUIコンポーネントライブラリとして紹介されています。R3F Blob Effect、Image Ripple Effect、Timeline Animationなどのコンポーネントへのリンクがあります。"
     },
     {
       "name": "OpenBot",
@@ -226170,6 +226251,37 @@
       "summary": "ベクトルデータベースとして、テキスト・画像などの非構造データのベクトルを整理して検索する。READMEでは、メタデータフィルタリングやハイブリッド検索、複数のベクトルインデックス種別にも対応すると説明されています。性能や規模に関する記述はREADMEの説明であり、ここでは独立に検証していません。"
     },
     {
+      "name": "Open Notebook",
+      "genre": "rag",
+      "url": "https://github.com/lfnovo/open-notebook",
+      "repo": "lfnovo/open-notebook",
+      "stars": 43261,
+      "forks": 4990,
+      "open_issues": 159,
+      "size_kb": 16839,
+      "language": "TypeScript",
+      "created": "2024-10-21",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 53,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136417924990832821"
+      ],
+      "fetched_at": "2026-12-26T00:33:24.288735+00:00",
+      "path": "entries/rag/lfnovo-open-notebook.md",
+      "summary": "PDF、動画、音声、Webページなどのマルチモーダルなコンテンツを整理し、全文・ベクトル検索、資料を参照するチャット、複数話者のポッドキャスト生成に利用できるとREADMEに記載されています。AIプロバイダーはクラウドとローカルを含む複数の選択肢があると説明されています。"
+    },
+    {
       "name": "OpenViking",
       "genre": "rag",
       "url": "https://github.com/volcengine/OpenViking",
@@ -229432,6 +229544,37 @@
       "type": "repo",
       "path": "entries/tts-audio/coqui-ai-tts.md",
       "summary": "多言語・多話者の TTS ツールキット。Tacotron2 / VITS / Glow-TTS / XTTS など複数アーキテクチャを同一 API で扱う。"
+    },
+    {
+      "name": "Handy",
+      "genre": "tts-audio",
+      "url": "https://github.com/cjpais/Handy",
+      "repo": "cjpais/Handy",
+      "license": "MIT",
+      "stars": 43882,
+      "language": "Rust",
+      "created": "2025-02-13",
+      "updated": "2026-12-22",
+      "forks": 4270,
+      "open_issues": 213,
+      "commits_30d": 20,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 27659,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではWhisperモデル（Small/Medium/Turbo/Large）とParakeet V3を挙げているが、対応言語の具体的な一覧はこの資料にないため不明。Windows向けwingetとmacOS向けHomebrew caskは開発者が保守していない旨が記載されている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136417924990832821"
+      ],
+      "fetched_at": "2026-12-26T00:34:01.309922+00:00",
+      "path": "entries/tts-audio/cjpais-handy.md",
+      "summary": "音声をローカルで文字起こしし、結果を現在使っているアプリのテキスト欄へ貼り付けるデスクトップアプリ。READMEはSileroによるVADで無音をフィルタし、Whisperモデル（Small/Medium/Turbo/Large、利用可能な場合はGPUアクセラレーション）またはCPU向けのParakeet V3を選べる"
     },
     {
       "type": "repo",
