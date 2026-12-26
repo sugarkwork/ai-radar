@@ -1,5 +1,5 @@
 {
-  "count": 9642,
+  "count": 9647,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -74661,6 +74661,24 @@
       "path": "articles/2026-11-19-author-14d98ddb.md"
     },
     {
+      "name": "ベンダーロックインはおかしい｜お客様がお金を出して作った基幹システムに、ベンダーが制限をかける異常",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-17-vendor-lockin-kikan-system-data-seigen.html",
+      "published": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンダー側の動機や企業損失に関する説明は著者の見解で、独立した裏付けは記事内に示されていません。記事に記載された技術案の実用性や個別環境での再現性も未確認です。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2133348268004540906"
+      ],
+      "fetched_at": "2026-12-26T06:20:13.522500+00:00",
+      "path": "articles/2026-12-17-author-be7b5666.md"
+    },
+    {
       "name": "マイクロソフト障害（2026年11月13日）——Microsoft 365・Outlook・Teamsがつながらない原因と、復旧までの経過",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-13-microsoft-365-shogai-outlook-teams-genin-fukkyu.html",
@@ -119029,6 +119047,37 @@
       "summary": "TradingViewのスクリーナーで市場時間中に15分ごとに米国株を走査し、Alpacaの過去データで候補を絞り込む。Gemini、GPT、またはOllamaを使った分析、ニュース、チャート画像を添えてDiscordやメールに通知する機能がREADMEに記載されている。"
     },
     {
+      "name": "Wind AliceMarket",
+      "genre": "finance-quant",
+      "url": "https://github.com/Wind-Alice/AliceMarket",
+      "repo": "Wind-Alice/AliceMarket",
+      "license": "unknown",
+      "stars": 284,
+      "language": "Python",
+      "created": "2026-04-07",
+      "updated": "2026-12-15",
+      "forks": 35,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1832,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "データ利用の契約・料金、認証条件、利用上限、対応環境などは添付READMEから確認できない。記載された分析機能や効果、バックテストの実用性・再現性も独立検証されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/_zheergen/status/2123943834623279566"
+      ],
+      "fetched_at": "2026-12-26T06:31:00.050167+00:00",
+      "path": "entries/finance-quant/wind-alice-alicemarket.md",
+      "summary": "READMEは、MCP経由でWind金融データをAI Agentに接続し、データ取得や金融分析用Skillを利用する構成を説明しています。記載例には、株式・基金/ETF・指数・債券・先物・マクロデータの取得、会社・財報・市場分析などがあります。これはREADME上の機能説明で、分析結果の正確性や投資成果を示す独立検証で"
+    },
+    {
       "name": "OpenTrade",
       "genre": "finance-quant",
       "url": "https://github.com/OpenTradeOSS/OpenTrade",
@@ -136862,6 +136911,27 @@
       "summary": "製品にある小さな遊び心・イースターエッグ・動きの事例集。"
     },
     {
+      "name": "DesignBookmark",
+      "genre": "link-inspiration",
+      "url": "https://designbookmark.com/",
+      "pricing": "freemium",
+      "pricing_detail": "閲覧は無料（公式ページに「No card, no account needed to look」と記載）。Motion Proは年額$59。ツール掲載のFast trackは一回$29。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載件数は確認時点の公式表示で変動する。Motion Proの料金は公式ページに$59/年と記載。ツール掲載のFast trackは一回$29。掲載先ごとの内容、料金、利用条件は各提供元で確認が必要。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133228582650380781"
+      ],
+      "fetched_at": "2026-12-26T06:26:36Z",
+      "path": "links/link-inspiration/designbookmark.com-designbookmark.md",
+      "summary": "デザインツール、ウェブサイト、クリエイティブ資源をカテゴリ別に探すディレクトリ。"
+    },
+    {
       "type": "link",
       "name": "Detail — UIの小さな設計判断集",
       "genre": "link-inspiration",
@@ -140182,6 +140252,27 @@
       "fetched_at": "2026-12-22T01:18:57Z",
       "path": "links/link-service/tavily.com-tavily.md",
       "summary": "AIアプリからWeb検索やページ内容の抽出を利用するためのTavily API料金案内。"
+    },
+    {
+      "name": "Temp Mail",
+      "genre": "link-service",
+      "url": "https://temp-mail.org/",
+      "pricing": "freemium",
+      "pricing_detail": "基本機能は無料。Web版Premiumは有料サブスクリプションで追加機能を提供。公式ページの取得内容では金額を確定できず。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用規約は、メール内容がシステム上で他の利用者から閲覧可能になり得ること、信頼性・目的適合性を保証しないこと、重要アカウントや機密情報に利用しないことを明記。サイト上の無料機能の利用回数・制限条件は確認できず。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/abir35627/status/2123922793666646105"
+      ],
+      "fetched_at": "2026-12-26T06:34:29Z",
+      "path": "links/link-service/temp-mail.org-temp-mail.md",
+      "summary": "一時的なメールアドレスを生成し、受信メールを確認するWebサービス。"
     },
     {
       "name": "ToffeeShare",
@@ -211614,6 +211705,37 @@
       "fetched_at": "2026-12-22T00:07:46.390080+00:00",
       "path": "entries/other/yatingmusic-miditoolkit.md",
       "summary": "公式READMEでは、MIDIのテンポ・拍子・調号・歌詞・マーカー、楽器イベント、コントロールチェンジ、ピッチベンドの読み書きや編集に対応すると説明されている。MIDIノートからpiano-rollへの変換、piano-rollからノートへの変換、chromagram、可視化機能も挙げられている。時間単位は秒ではなくM"
+    },
+    {
+      "name": "ArcGIS CityEngine for Unreal Engine",
+      "genre": "other",
+      "url": "https://github.com/Esri/cityengine_for_unreal",
+      "repo": "Esri/cityengine_for_unreal",
+      "license": "Apache-2.0",
+      "stars": 284,
+      "language": "C++",
+      "created": "2020-01-10",
+      "updated": "2026-11-20",
+      "forks": 50,
+      "open_issues": 8,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 21,
+      "size_kb": 62291,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "個人・教育・非商用利用は無料です。商用利用には組織内に最新CityEngineの商用ライセンスが少なくとも1つ必要です。再配布やWebサービス提供は、明示的な許可がない限り認められないとREADMEに記載されています。プラグイン全体は同梱CityEngine SDKと同じライセンスで、Apache-2.0の対象はCityEngine SDK、バイナリ、オブジェクトコードを含まないソースコードに限られます。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2123944495330865226"
+      ],
+      "fetched_at": "2026-12-26T06:29:12.455718+00:00",
+      "path": "entries/other/esri-cityengine_for_unreal.md",
+      "summary": "CityEngineのshape grammarルールを使ってUnreal Engine 5内でプロシージャルな建物を生成できます。パラメトリックなインターフェースから建物の高さ、スタイル、外観を調整でき、ランタイム生成にも対応するとREADMEに記載されています。建築スタイルはCityEngineで作成したRPK（C"
     },
     {
       "name": "Moondust Project",
