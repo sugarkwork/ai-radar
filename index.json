@@ -1,5 +1,5 @@
 {
-  "count": 9307,
+  "count": 9318,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -35916,6 +35916,37 @@
       "summary": "Windows上で音声指示を受け、開いているアプリやタブを操作する音声アシスタント。画面への描画、他のAIエージェントへの作業委任、定型操作やリマインダーなどをREADMEで紹介している。短いコマンドはAIモデルなしで動くと説明されている。"
     },
     {
+      "name": "SreAgentHarness",
+      "genre": "agent-framework",
+      "url": "https://github.com/rainyZhou2/SreAgentHarness",
+      "repo": "rainyZhou2/SreAgentHarness",
+      "license": "Apache-2.0",
+      "stars": 286,
+      "language": "Go",
+      "created": "2026-11-06",
+      "updated": "2026-12-26",
+      "forks": 16,
+      "open_issues": 1,
+      "commits_30d": 90,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 11744,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるClaude・Gemini対応はREADMEで確認できず、モデルプロバイダーの対応範囲は不明。READMEのWorkBench結果はシミュレーター上のエージェント動作評価であり、本番環境のレイテンシ測定ではない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Ryrenz/status/2123780660800151614"
+      ],
+      "fetched_at": "2026-12-26T02:18:31.641330+00:00",
+      "path": "entries/agent-framework/rainyzhou2-sreagentharness.md",
+      "summary": "アラート調査、変更の承認・実行、サービス指標による復旧確認を扱うSREエージェントランタイム。Workが復旧目標を複数回のRunや再起動をまたいで追跡する。承認は提案された変更に結び付けられ、古い承認で別の操作を許可しない設計と説明されている。"
+    },
+    {
       "name": "OpenAI Guardrails: Python",
       "genre": "agent-framework",
       "url": "https://github.com/openai/openai-guardrails-python",
@@ -62214,6 +62245,24 @@
       ],
       "fetched_at": "2026-12-24T11:13:48.081608+00:00",
       "path": "articles/2026-12-22-author-opus-5.6-s-safeguards-block-even-it-s-own-security-review-now.md"
+    },
+    {
+      "name": "Opus 5.6でApollo 16のJohn Youngのジャンプ映像を解析した投稿",
+      "genre": "article",
+      "url": "https://x.com/masahirochaen/status/2136598629318287427",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "1.75 m/s²、月面重力との比較、地球上でのジャンプ高と滞空時間は投稿者の報告であり、測定データや解析手順の詳細は確認できていない。投稿ページをWebから直接取得できず、公開日は投稿IDの時刻情報から2026-12-26とした。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/masahirochaen/status/2136598629318287427"
+      ],
+      "fetched_at": "2026-12-26T02:18:39.648476+00:00",
+      "path": "articles/2026-12-26-author-opus-5.6-apollo-16-john-young.md"
     },
     {
       "name": "Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models",
@@ -93486,6 +93535,37 @@
       "summary": "複数エージェントのSkills、MCP設定、AGENTS.mdやCLAUDE.mdなどの指示ファイルを一覧化。コピー間の差分比較と選択した基準からの同期、指示ファイルの読み込み順序確認、重複や無効な参照の検出を行えるとREADMEは説明している。"
     },
     {
+      "name": "ECX",
+      "genre": "coding-agent",
+      "url": "https://github.com/saksham10arora-dotcom/ecx",
+      "repo": "saksham10arora-dotcom/ecx",
+      "license": "MIT",
+      "stars": 180,
+      "language": "Python",
+      "created": "2026-10-28",
+      "updated": "2026-12-24",
+      "forks": 28,
+      "open_issues": 13,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 17662,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や安全ガードの効果はREADMEに記された作者側の説明であり、独立した動作確認はしていない。README本文は提供された抜粋の範囲で確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136465740660101492"
+      ],
+      "fetched_at": "2026-12-26T02:12:27.596359+00:00",
+      "path": "entries/coding-agent/saksham10arora-dotcom-ecx.md",
+      "summary": "READMEによると、Claude Code、Codex、Antigravity、OpenCode、Cursor / Grok Build、Copilot CLI、Cline、Ampで共有ノートフォルダーとhot.mdを利用できる。エージェント間メール、MCPクライアントからのメモリ利用、Claude Codeのシェル"
+    },
+    {
       "name": "Claude Repurpose",
       "genre": "coding-agent",
       "url": "https://github.com/AgriciDaniel/claude-repurpose",
@@ -98111,6 +98191,37 @@
       "fetched_at": "2026-12-13T13:31:23.539239+00:00",
       "path": "entries/coding-agent/capthvnsen-hermes-conductor.md",
       "summary": "Hermesを介して複数のコーディングエージェントを起動し、各実行を待機・監視して完了時に通知する。READMEではClaude Code、Codex、Hermes、Grok、Cursor、OpenCodeなどの端末エージェントに対応すると説明されている。各起動・操作はHermesの承認プロンプトを通り、承認回避フラグ"
+    },
+    {
+      "name": "Family History Starter",
+      "genre": "coding-agent",
+      "url": "https://github.com/IsaacGemal/family-history-starter",
+      "repo": "IsaacGemal/family-history-starter",
+      "license": "unknown",
+      "stars": 33,
+      "language": "HTML",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 3,
+      "open_issues": 1,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 20,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "調査アシスタントは渡したファイルを処理し、オンライン検索を使う場合があるとREADMEに記載。生存者の情報や資料を渡す前に内容を確認すること。Codexの利用可否、ツールアクセス、利用上限はセッションに依存する。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2136624283396747373"
+      ],
+      "fetched_at": "2026-12-26T02:17:30.516445+00:00",
+      "path": "entries/coding-agent/isaacgemal-family-history-starter.md",
+      "summary": "家族史調査で確認した主張と根拠を整理し、ブラウザーで開く家系図、年表・場所、出典、未確定の手掛かり、調査記録をまとめるためのキット。READMEでは、人物を選んで祖先や親族、根拠を確認できると説明している。"
     },
     {
       "name": "Diorama",
@@ -129383,6 +129494,27 @@
       "summary": "AI 動画の「カメラが止まって見える」問題を、動きの名前と定型プロンプトで解決する。動きの違いを並べて比較してから選べる。"
     },
     {
+      "name": "Animata",
+      "genre": "link-asset",
+      "url": "https://animata.design/",
+      "pricing": "free",
+      "pricing_detail": "公式サイトは無料・MITライセンスと案内。公式READMEは個人・商用プロジェクトで無料と記載。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "部品数の表示は公式サイトとREADMEで異なるため、件数は記載していません。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/okapi_fukugyo/status/2123762371168756023"
+      ],
+      "fetched_at": "2026-12-26T02:14:57.356316+00:00",
+      "path": "links/link-asset/animata.design-animata.md",
+      "summary": "Reactプロジェクトに組み込めるアニメーション、視覚効果、UI部品を探してコピー利用するための配布サイト。"
+    },
+    {
       "name": "Awesome Grok Bot",
       "genre": "link-asset",
       "url": "https://github.com/dimpurr/awesome-grok-bot-zeropoint",
@@ -131341,6 +131473,37 @@
       "summary": "Claude Opus 5.5で作られた動画やアニメーションを、元投稿、プロンプト、ワークフローとともに閲覧できるキュレーション集。商品広告、モーショングラフィックス、解説、キャラクター、3D、映像制作などのカテゴリがある。READMEは、プロンプトが公開された事例の完全な実装ガイドも案内している。"
     },
     {
+      "name": "Muse 实战案例库",
+      "genre": "link-inspiration",
+      "url": "https://github.com/jaxxchen003/muse-use-cases",
+      "repo": "jaxxchen003/muse-use-cases",
+      "license": "Apache-2.0",
+      "stars": 257,
+      "language": "unknown",
+      "created": "2026-10-11",
+      "updated": "2026-12-25",
+      "forks": 30,
+      "open_issues": 1361,
+      "commits_30d": 36,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 34567,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの検証基準では、✅は原投稿を確認した記録、🟡は投稿者とアーカイブの照合記録です。個々の成果や再現性は独立実測されていません。投稿本文の例に含まれる金額・効果は投稿者の申告として扱ってください。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/JunXunMind/status/2136601382111068200"
+      ],
+      "fetched_at": "2026-12-26T02:13:56.026154+00:00",
+      "path": "entries/link-inspiration/jaxxchen003-muse-use-cases.md",
+      "summary": "Museの活用事例をカテゴリ別に閲覧できます。READMEによると、X、Reddit、Instagram、Facebook、Threadsの利用者投稿を収録し、結果が明確で数値があり、再利用しやすい例を優先しています。記事中の金額や効果は各投稿者の申告として扱います。"
+    },
+    {
       "name": "Awesome Jev",
       "genre": "link-inspiration",
       "url": "https://github.com/fatwang2/awesome-jev",
@@ -131527,6 +131690,37 @@
       "summary": "GPT-6.3 Astraで作られたとREADMEが紹介する作品や動画デモをカテゴリ別に閲覧できる。掲載例にはゲーム、3Dワールド・シーン、Webページ・ツール、アニメーション・映像、モーショングラフィックスなどが含まれる。"
     },
     {
+      "name": "Awesome Muse",
+      "genre": "link-inspiration",
+      "url": "https://github.com/cszach/awesome-muse",
+      "repo": "cszach/awesome-muse",
+      "stars": 61,
+      "forks": 23,
+      "open_issues": 34,
+      "size_kb": 231,
+      "language": "unknown",
+      "created": "2026-09-26",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "CC0-1.0",
+      "commits_30d": 4,
+      "commits_90d": 55,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/JunXunMind/status/2136601382111068200"
+      ],
+      "fetched_at": "2026-12-26T02:14:48.766883+00:00",
+      "path": "entries/link-inspiration/cszach-awesome-muse.md",
+      "summary": "Muse向けのガイド、ユースケース、コネクター、コミュニティ製ツール、レビュー、ニュースなどを探せるキュレーションリスト。"
+    },
+    {
       "name": "Helans AI · 抖音 AI 短视频获客与带货",
       "genre": "link-inspiration",
       "url": "https://github.com/hahaxiang27/helans-douyin",
@@ -131649,6 +131843,37 @@
       "fetched_at": "2026-12-22T12:27:22.355040+00:00",
       "path": "entries/link-inspiration/dataelement-awesome-gpt-6.3-astra.md",
       "summary": "GPT-6.3 Astraで作られた作品の動画デモを、プレビューと作者クレジット付きで閲覧できる。READMEは93件を掲載するとしている。"
+    },
+    {
+      "name": "Awesome Indie Hacking",
+      "genre": "link-inspiration",
+      "url": "https://github.com/llm-ai-agents/awesome-indie-hacking",
+      "repo": "llm-ai-agents/awesome-indie-hacking",
+      "license": "MIT",
+      "stars": 1,
+      "language": "unknown",
+      "created": "2026-07-21",
+      "updated": "2026-07-22",
+      "forks": 2,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 46,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明や推奨、掲載リソースの効果はリポジトリ作者による記述で、個別に検証していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/JunXunMind/status/2136601382111068200"
+      ],
+      "fetched_at": "2026-12-26T02:14:20.162864+00:00",
+      "path": "entries/link-inspiration/llm-ai-agents-awesome-indie-hacking.md",
+      "summary": "個人開発者やソロ創業者向けに、アイデア検証、市場・需要調査、開発用スターターキット、公開・ローンチ、収益化、事例、コミュニティなどのリソースをまとめています。READMEには、需要シグナルを調べるツール「Idea Miner」も紹介されています。"
     },
     {
       "name": "60fps",
@@ -196586,6 +196811,37 @@
       "summary": "JavaScriptの短い記法で曲を作成し、ブラウザーエディターで編集・再生できる。曲はJSONスコアにコンパイルされ、WASMエンジンを使うブラウザーやRust・Cのネイティブ環境で再生できる。コマンドラインからWAVにレンダリングする手順もREADMEに記載されている。これらはREADMEの説明であり、この確認では"
     },
     {
+      "name": "OhMyShot",
+      "genre": "other",
+      "url": "https://github.com/MMFoundation/OhMyShot",
+      "repo": "MMFoundation/OhMyShot",
+      "license": "GPL-3.0",
+      "stars": 976,
+      "language": "Swift",
+      "created": "2026-10-09",
+      "updated": "2026-12-25",
+      "forks": 87,
+      "open_issues": 3,
+      "commits_30d": 99,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 25830,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能説明に基づく。独立した実機検証は未実施。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2136471778226479609"
+      ],
+      "fetched_at": "2026-12-26T02:10:56.498852+00:00",
+      "path": "entries/other/mmfoundation-ohmyshot.md",
+      "summary": "READMEによると、画面の範囲・ウィンドウ・ディスプレイのキャプチャ、画面録画、注釈、キャプチャ履歴、OCR、画像内テキスト検索、翻訳に対応する。OCRではテキスト抽出に加え、オプションのオンデバイスモデルパックでCJK認識の改善、数式のLaTeX変換、表やチャートの読み取りを行えると説明されている。録画はMP4また"
+    },
+    {
       "name": "three-bvh-csg",
       "genre": "other",
       "url": "https://github.com/gkjohnson/three-bvh-csg",
@@ -216143,6 +216399,37 @@
       "summary": "Python製のNLPパイプライン。トークン化、文分割、複数語トークン展開、品詞タグ付け、形態素解析、補題化、依存構造解析に対応するとREADMEに記載されています。ローカルモデルディレクトリまたはHugging Faceパイプラインから利用できます。"
     },
     {
+      "name": "201 · Dubai Drive",
+      "genre": "other",
+      "url": "https://github.com/mike201ai/gta-dubai",
+      "repo": "mike201ai/gta-dubai",
+      "license": "unknown",
+      "stars": 2,
+      "language": "JavaScript",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 28796,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にある制作時間、人数・車両数、個別の実装技巧、10.8 MBの単一HTML出力については、添付READMEでは確認できない。READMEでは単一ファイル出力を説明しているが、サイズは記載されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/KOF97AI/status/2136492631425524184"
+      ],
+      "fetched_at": "2026-12-26T02:09:42.250060+00:00",
+      "path": "entries/other/mike201ai-gta-dubai.md",
+      "summary": "Three.js製のブラウザー向け3Dゲーム。READMEによると、ドバイ中心部を車で走行し、6か所で活動を行える。車、プレイヤー、交通、歩行者などの3D要素を含む。"
+    },
+    {
       "name": "AI Sprite Animator",
       "genre": "other",
       "url": "https://github.com/zxc02621948-sketch/ai-sprite-animator",
@@ -225073,6 +225360,37 @@
       "fetched_at": "2026-12-01T11:39:13.764738+00:00",
       "path": "entries/prompt-design/botkitsdev-botkits.md",
       "summary": "READMEによると、文章、デザイン、コード、MCPサーバー、SEO、広告、YouTubeの調査・計画、動画、画像などの作業向けに、エージェントが実行する手順をSKILL.md形式で提供します。全44スキルと2つのbot packを収録。"
+    },
+    {
+      "name": "主人公3Dモデル制作の記録：33件の指示と画像",
+      "genre": "prompt-design",
+      "url": "https://github.com/N-Ritsu/Shared_repository",
+      "repo": "N-Ritsu/Shared_repository",
+      "license": "unknown",
+      "stars": 7,
+      "language": "HTML",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 43378,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2136624325642055742"
+      ],
+      "fetched_at": "2026-12-26T02:16:58.281711+00:00",
+      "path": "entries/prompt-design/n-ritsu-shared_repository.md",
+      "summary": "3Dキャラクター制作に出した33件の指示と、それぞれの結果画像を時系列で閲覧できる。指示例には、プロポーションとシルエットの調整、髪や羽根・布の形状修正、衣装や素材の作り込み、ポーズや動きの修正が含まれる。"
     },
     {
       "name": "Awesome GPT-6.3 Astra Games",
