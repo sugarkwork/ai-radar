@@ -1,5 +1,5 @@
 {
-  "count": 9585,
+  "count": 9602,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9882,6 +9882,37 @@
       "summary": "未知の照明下で形状と反射特性を分離するNeRFactorの著者実装。公開済みの事前学習モデルを利用でき、自前の合成データ生成や実撮影データの処理への導線もある。"
     },
     {
+      "name": "SnekStudio",
+      "genre": "3d-motion",
+      "url": "https://github.com/ExpiredPopsicle/SnekStudio",
+      "repo": "ExpiredPopsicle/SnekStudio",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は配信での使用を報告していますが、独立した動作確認ではありません。READMEにある「最小限のシステム要件」はプロジェクト目標で、実測要件は記載されていません。",
+      "stars": 451,
+      "forks": 55,
+      "open_issues": 43,
+      "size_kb": 185306,
+      "language": "GDScript",
+      "created": "2024-09-23",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 7,
+      "commits_90d": 57,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2123936936201015394"
+      ],
+      "fetched_at": "2026-12-26T05:46:15.045028+00:00",
+      "path": "entries/3d-motion/expiredpopsicle-snekstudio.md",
+      "summary": "3D VTuber向けの顔・モデル追跡アプリ。READMEではVRMとVMCへの対応をプロジェクト目標に挙げ、現在利用できるモデル形式はVRM 0.xのみと説明しています。VRM 1.xは深刻な問題が起きる可能性があるとしています。"
+    },
+    {
       "name": "C++ Motion Guide",
       "genre": "3d-motion",
       "url": "https://github.com/cth9191/cpp-motion-guide",
@@ -18438,6 +18469,37 @@
       "summary": "動画の顔をGoogle GNM v4の3D頭部メッシュにフィットし、黒背景や元動画への重ね描画を行う。動画の動きを参照画像に転写し、頭部形状の交換、顔写真のUVテクスチャ化、複数人物の追跡、SAM 3D Bodyの身体と頭部の結合も扱う。"
     },
     {
+      "name": "DeepSeek-chan Chibi",
+      "genre": "3d-motion",
+      "url": "https://github.com/maha0525/deepseek-chan-chibi-vrm",
+      "repo": "maha0525/deepseek-chan-chibi-vrm",
+      "license": "unknown",
+      "stars": 11,
+      "language": "unknown",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 124571,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは利用条件をCC BY-NC-SA 4.0とし、非営利での利用・改変・再配布を認めている。商用利用は許可されない。README記載の動作環境やポーズによる見え方は調整中で、アプリごとの実用性・再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Lize_san_suki/status/2136493414950854830"
+      ],
+      "fetched_at": "2026-12-26T05:44:16.415318+00:00",
+      "path": "entries/3d-motion/maha0525-deepseek-chan-chibi-vrm.md",
+      "summary": "身長約50cmのちびDeepSeekちゃんのVRMと、編集用のBlenderファイルを配布。5種類の表情、目・口・眉を個別に動かすカスタム表情、瞬き・口形状、および髪、アホ毛、耳ヒレ、スカート、しっぽのSpring BoneがREADMEに記載されている。"
+    },
+    {
       "name": "DiffStyle3D",
       "genre": "3d-motion",
       "url": "https://github.com/yangyt46/DiffStyle3D",
@@ -20663,6 +20725,24 @@
       "summary": "1枚の画像を入力に、歩けるローカル3D空間を生成するデモ。ゲーム・映像向けのシーン試作を、モデリングなしで行う発想の例。"
     },
     {
+      "name": "3D用の参考キャラ画像を仕上げた5工程の記録",
+      "genre": "3d-motion",
+      "url": "https://x.com/craftcapitallab/status/2135014779244925155",
+      "published": "2026-12-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順と仕上がりの説明は作者本人の報告で、独立した再現確認はない。各サービスのモデル名・機能や記述された効果も、この投稿以外の一次資料では確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2136639412708815108"
+      ],
+      "fetched_at": "2026-12-26T05:38:35.621571+00:00",
+      "path": "articles/2026-12-21-author-3d-5.md"
+    },
+    {
       "type": "link",
       "name": "4DAnyone",
       "genre": "3d-motion",
@@ -21797,6 +21877,27 @@
       ],
       "fetched_at": "2026-12-22T14:22:40.838654+00:00",
       "path": "articles/2026-12-22-author-gaussian-splat-lite-2.0-three.js-3dgs.md"
+    },
+    {
+      "name": "GenMap",
+      "genre": "3d-motion",
+      "url": "https://gen-map.github.io/",
+      "pricing": "free",
+      "pricing_detail": "公式ページ、コード、14Bチェックポイントへのリンクは公開されている。利用料金の記載は確認できない。外部バックボーンの取得・利用条件は別途確認が必要。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "推論にはWanバックボーンの重みも必要で、公式READMEは初回利用時にHugging Faceから自動取得すると説明している。GenMapのコード・重みとWanバックボーン等の利用条件は別であり、全コンポーネントの商用利用条件は確認した資料だけでは確定できない。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tokufxug/status/2133033461250412690"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/3d-motion/gen-map.github.io-genmap.md",
+      "summary": "疎な複数視点画像から、シーンの3D形状とカメラ情報を一度の推論で再構成する研究プロジェクト。"
     },
     {
       "name": "Genesis AI raises $500M to deploy glove-wearing robots",
@@ -58909,6 +59010,24 @@
       "path": "articles/2026-11-17-author-krea-2-edit.md"
     },
     {
+      "name": "Krisp Voice Isolation APIの紹介とベンチマーク手順",
+      "genre": "article",
+      "url": "https://krisp.ai/blog/introducing-voice-isolation-api/",
+      "published": "2026-12-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "WERの数値と比較結果はKrispが実施・記載したベンチマークであり、独立した再現確認ではない。公式料金ページではStarterが$0.18/音声時間、Growthが月額$400で$0.12/音声時間と記載。新規アカウントの$30クレジットは12か月有効で、トップアップにはクレジットカードを添付すると記載されている。登録やAPI呼び出しは行っていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ZenithYeAI/status/2133047789823144212"
+      ],
+      "fetched_at": "2026-12-26T05:34:21.758882+00:00",
+      "path": "articles/2026-12-19-author-krisp-voice-isolation-api.md"
+    },
+    {
       "name": "KronosのBTC・SOL・883日検証：「RankIC 93%」と24時間後の方向予測を比較",
       "genre": "article",
       "url": "https://make-profit.net/2026/12/21/genai-lab-245-kronos-candlestick-foundation-model-btc-sol-883-days-measured-24h-direction-hit-rate-49-8-pct-equals-always-up-rankic-0-000-small-0-011-base-volume-matters-6h-not-replicated-what-93-pct/",
@@ -61361,6 +61480,24 @@
       ],
       "fetched_at": "2026-12-22T15:00:02.244087+00:00",
       "path": "articles/2026-12-18-author-minimax-h3.md"
+    },
+    {
+      "name": "MiniMax H3で動画内の人物を差し替える投稿とコメント内のプロンプト例",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1y1c950/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Redditの投稿本文はモデレーターにより削除済み。コメントにある短い指示文例は利用者の報告であり、特定のモデル・設定での再現性や効果は確認できない。投稿者はワークフローをGitHubで後日共有すると述べているが、このページでは配布を確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2123923414469804163"
+      ],
+      "fetched_at": "2026-12-26T05:42:12.887764+00:00",
+      "path": "articles/2026-11-20-author-minimax-h3.md"
     },
     {
       "name": "MiniMax H3の脹脛表現を調整する中間調プロンプトと見下ろしカメラの検証",
@@ -65500,6 +65637,24 @@
       ],
       "fetched_at": "2026-12-22T17:49:39.485012+00:00",
       "path": "articles/2026-12-22-author-reality.md"
+    },
+    {
+      "name": "RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.18343",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "精度・安定性・実ロボットへの転移成績は論文著者の報告であり、ここでは独立に再現・検証していない。プロジェクトページではコードは「Coming soon」とされており、手法の実用・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133034401755775367"
+      ],
+      "fetched_at": "2026-12-26T05:48:03.249867+00:00",
+      "path": "articles/2026-12-11-author-risc-3d-reconstructing-interactive-3d-scenes-from-real-world-captures.md"
     },
     {
       "name": "RLVR²: Reinforcement Learning with Verifiable Rubric-based Ranking",
@@ -70689,6 +70844,24 @@
       ],
       "fetched_at": "2026-12-24T18:02:05.290641+00:00",
       "path": "articles/2026-11-10-author-verifiable-agentic-traffic-class-a-policed-quality-of-service-mechanism-for-agen.md"
+    },
+    {
+      "name": "Verification of the Alpöge–Anonymous–Claude Lean proofs",
+      "genre": "article",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載内容は著者が報告する検査結果で、ここでは独立に再実行していない。記事も、Leanが受理したことと形式化された主張が意図した数学的内容を表すことは別問題としている。検査結果や形式化の妥当性は未確認として扱う。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/AIcia_Solid/status/2133046265940426824"
+      ],
+      "fetched_at": "2026-12-26T05:37:32.408542+00:00",
+      "path": "articles/2026-12-16-author-verification-of-the-alp-ge-anonymous-claude-lean-proofs.md"
     },
     {
       "name": "Veritas: A Verifier Generation Harness for Agent Tasks",
@@ -101694,6 +101867,37 @@
       "summary": "チャットでゲーム内容を伝えると、アシスタントがGodot 4プロジェクトのコードを作成します。アプリ内でゲームを実行でき、内蔵テスト用MCPハーネスからゲーム実行、入力送信、スクリーンショット取得、ゲーム状態の照会ができるとREADMEに記載されています。2D・3Dアセット生成と、Godotの6プラットフォーム向けエク"
     },
     {
+      "name": "LLM-Assisted 3D Reconstruction in Blender for Digital Preservation",
+      "genre": "coding-agent",
+      "url": "https://github.com/Mistral-Yu/llm-assisted-3d-reconstruction-in-blender",
+      "repo": "Mistral-Yu/llm-assisted-3d-reconstruction-in-blender",
+      "license": "MIT",
+      "stars": 30,
+      "language": "Python",
+      "created": "2026-12-10",
+      "updated": "2026-12-24",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 38,
+      "commit_cadence": "daily",
+      "commits_90d": 38,
+      "size_kb": 17536,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEが説明する機能・手順の登録です。個別環境での再現性や、再構成結果の品質・精度は独立検証していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/CY160909/status/2133046206469390532"
+      ],
+      "fetched_at": "2026-12-26T05:35:03.883075+00:00",
+      "path": "entries/coding-agent/mistral-yu-llm-assisted-3d-reconstruction-in-blender.md",
+      "summary": "複数角度の写真やスキャン、利用可能な3D情報を手がかりに、Blenderで編集可能な形状とマテリアルを作るためのエージェント向けSkillです。対応する写真とレンダーを複数視点で比較し、形状のシルエットなどを確認する手順も案内します。これはREADMEに記載された機能説明で、個別の成果物の精度を独立に確認したものではあ"
+    },
+    {
       "name": "Blockout 2 Real",
       "genre": "coding-agent",
       "url": "https://github.com/gokayfem/blockout-to-real",
@@ -110490,6 +110694,37 @@
       "fetched_at": "2026-12-24T16:28:53.663648+00:00",
       "path": "entries/eval/ist-daslab-gsq-rco-eval.md",
       "summary": "ローカルのOpenAI互換サーバーに評価リクエストを送り、LightEvalでGPQA-DiamondとAIME25、LiveCodeBench runnerでv6のコード生成ベンチマークを実行する手順を提供します。READMEでは評価例のモデル名としてinkling-2-miniを使用しています。"
+    },
+    {
+      "name": "M5 Ultra benchmarks",
+      "genre": "eval",
+      "url": "https://github.com/LazyLocalLLM/m5-ultra-512-benchmarks",
+      "repo": "LazyLocalLLM/m5-ultra-512-benchmarks",
+      "license": "unknown",
+      "stars": 44,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-12-24",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 81,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 13659,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度は作者が1台のMacで測定した値です。READMEには独立した再測定を行っていない品質指標もあると記載されています。別環境での再現性や、計測結果の独立検証は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2133035898136567821"
+      ],
+      "fetched_at": "2026-12-26T05:42:51.807791+00:00",
+      "path": "entries/eval/lazylocalllm-m5-ultra-512-benchmarks.md",
+      "summary": "Mac Studio M5 Ultra 512 GB上で作者が計測したローカルAIモデルの速度や設定をまとめています。比較表にはモデルごとの計測値があり、個別のfindingフォルダにはレポート、チャート、生データが置かれるとREADMEに記載されています。"
     },
     {
       "name": "rattle-anything",
@@ -126644,6 +126879,37 @@
       "fetched_at": "2026-12-24T22:47:25.196553+00:00",
       "path": "entries/image-gen/eduardoabreu81-sd-regional-boxes-neo.md",
       "summary": "Forge Neo／reForge上で、画像モデル向けに領域ボックスを描き、モデルごとの形式に合わせたプロンプトを作成する。READMEでは、FLUX 3向け座標、Qwen-Image 2.1向け画像上のマーク、MOSS-Image向けレイアウト、Ming-Image向けレイヤー、Ideogram向けJSON capt"
+    },
+    {
+      "name": "Image Canvas",
+      "genre": "image-gen",
+      "url": "https://github.com/haelo-labs/image-canvas",
+      "repo": "haelo-labs/image-canvas",
+      "license": "MIT",
+      "stars": 10,
+      "language": "TypeScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-16",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 35,
+      "commit_cadence": "daily",
+      "commits_90d": 35,
+      "size_kb": 6276,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AI機能の利用にはGemini APIキーと有料プロジェクトが必要。README記載のGemini 4 NeonおよびNano Banana 3へのアクセス条件・料金は利用前に確認が必要。サンプルのローカル操作を含め、独立した実機検証は行っていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2133041933216026959"
+      ],
+      "fetched_at": "2026-12-26T05:36:26.860745+00:00",
+      "path": "entries/image-gen/haelo-labs-image-canvas.md",
+      "summary": "READMEによると、ブラウザー上で画像生成、写真のレイヤー分割、レイヤーの移動・サイズ変更・並べ替え、自然言語またはブラシによる部分編集ができる。写真から推定した3Dシーン内で被写体を移動し、Reframeで視点を変更できる。サンプルではAPIキーなしで20オブジェクトを試せる。PNGまたは編集継続用のレイヤー付きZ"
     },
     {
       "name": "WhiteBox Live2D",
@@ -196053,6 +196319,37 @@
       "summary": "公式READMEによると、Android TV向けホーム画面として、アプリを並べるドック、壁紙・スクリーンセーバー、時計、設定用コントロールセンター、家族向け制限機能などを提供します。READMEにはスマートフォンからの設定機能も記載されています。これらはREADMEの機能説明であり、独立した動作検証ではありません。"
     },
     {
+      "name": "VRM Add-on for Blender",
+      "genre": "other",
+      "url": "https://github.com/saturday06/VRM-Addon-for-Blender",
+      "repo": "saturday06/VRM-Addon-for-Blender",
+      "license": "MIT",
+      "stars": 1793,
+      "language": "Python",
+      "created": "2019-01-07",
+      "updated": "2026-12-26",
+      "forks": 176,
+      "open_issues": 94,
+      "commits_30d": 39,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 114468,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文はBlender 2.93〜5.3対応と述べていますが、READMEは2.93〜4.1向けと4.2以降向けの配布案内のみで、5.3対応を明記していません。対象バージョンごとの対応状況はこの資料だけでは確定できません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2123929634857492880"
+      ],
+      "fetched_at": "2026-12-26T05:41:23.180607+00:00",
+      "path": "entries/other/saturday06-vrm-addon-for-blender.md",
+      "summary": "VRMファイルのインポート、エクスポート、編集に対応し、VRM Humanoidの追加やMToonシェーダーの設定を行えます。Pythonスクリプトで自動化するためのAPIも提供されています。"
+    },
+    {
       "name": "Seal Plus",
       "genre": "other",
       "url": "https://github.com/MaheshTechnicals/Sealplus",
@@ -203725,6 +204022,37 @@
       "fetched_at": "2026-12-26T03:59:59.363447+00:00",
       "path": "entries/other/happyfox001-cleanjepa.md",
       "summary": "READMEによると、画像・動画・マルチモーダルのJEPAと行動条件付き潜在世界モデルを組み立てられるPyTorchフレームワークです。エンコーダー、マスキング、予測器、目的関数、プランナーなどをレジストリ経由で組み合わせ、学習レシピや評価用プローブ、検索、計画の機能を提供すると説明されています。公式重みの読み込みや分"
+    },
+    {
+      "name": "Bforartists",
+      "genre": "other",
+      "url": "https://github.com/Bforartists/Bforartists",
+      "repo": "Bforartists/Bforartists",
+      "license": "unknown",
+      "stars": 839,
+      "language": "C++",
+      "created": "2015-08-26",
+      "updated": "2026-12-25",
+      "forks": 96,
+      "open_issues": 194,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 3183618,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、GitHub ActionsのnightlyはCUDAとOptiXを欠き、実用を目的とせず、動作しない可能性もあります。READMEは個別ファイルに異なる互換ライセンスがあり得るとしています。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2133031160498549203"
+      ],
+      "fetched_at": "2026-12-26T05:47:22.552958+00:00",
+      "path": "entries/other/bforartists-bforartists.md",
+      "summary": "READMEによると、モデリング、リギング、アニメーション、シミュレーション、レンダリング、コンポジットを含む3D制作パイプラインを扱います。UI整理、独自キーマップ、メニュー項目の整理、ホットキー専用ツールのメニュー追加、改善された初期設定やツールチップなどを特徴として挙げています。"
     },
     {
       "name": "Terra",
@@ -214821,6 +215149,37 @@
       "summary": "広告らしいDOM要素を抽出し、Jevに広告かどうかを確率で判定させるChrome拡張。既定の閾値0.70以上で要素を削除する。ポップアップでハイライト表示への切り替え、閾値調整、再スキャンができる。"
     },
     {
+      "name": "Bambu Smart Tuner",
+      "genre": "other",
+      "url": "https://github.com/kcn771105/bambu-smart-tuner",
+      "repo": "kcn771105/bambu-smart-tuner",
+      "license": "unknown",
+      "stars": 94,
+      "language": "Python",
+      "created": "2026-11-24",
+      "updated": "2026-12-25",
+      "forks": 7,
+      "open_issues": 1,
+      "commits_30d": 41,
+      "commit_cadence": "daily",
+      "commits_90d": 49,
+      "size_kb": 4158,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、幾何補正などの有料モジュールは公開リポジトリ・無料版には含まれず、別途配布。リポジトリのライセンスはAPI情報で不明。実切片・テスト結果はREADME内の作者報告で、独立検証ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2133048121395757213"
+      ],
+      "fetched_at": "2026-12-26T05:37:53.514163+00:00",
+      "path": "entries/other/kcn771105-bambu-smart-tuner.md",
+      "summary": "Bambu Studioで保存した.3mfを読み込み、機種・耗材・ノズル・最適化モード・モデル形状に応じて切片設定を計算し、新しい.3mfに保存するWindows向け独立デスクトップアプリ。READMEでは、規則エンジンが工藝・ベッドファン・機械設定を扱い、保存後はBambu Studioで切片すると説明している。プラ"
+    },
+    {
       "name": "PyTopo3D",
       "genre": "other",
       "url": "https://github.com/jihoonkim888/PyTopo3D",
@@ -219693,6 +220052,37 @@
       "fetched_at": "2026-12-22T12:12:10.804753+00:00",
       "path": "entries/other/no-claude-guard.md",
       "summary": "READMEでは、npx no-anthropic CLI、POSIX shellスクリプト、Webジェネレーター、GitHub Actionを使い、リポジトリ等にClaude Code向け設定やクローラー向け設定を加える方法を紹介しています。例として、npx no-anthropic on --mode soft、n"
+    },
+    {
+      "name": "汴水小景·桥头花市",
+      "genre": "other",
+      "url": "https://github.com/xiaofolanyang-jpg/bianshui-flower-market",
+      "repo": "xiaofolanyang-jpg/bianshui-flower-market",
+      "license": "unknown",
+      "stars": 16,
+      "language": "HTML",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 1168,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub API上でunknown。利用・再配布条件は確認できていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2133034126580289782"
+      ],
+      "fetched_at": "2026-12-26T05:45:06.640686+00:00",
+      "path": "entries/other/xiaofolanyang-jpg-bianshui-flower-market.md",
+      "summary": "汴河沿いの北宋の町を作る遊び。道路や橋を配置し、住宅・商店・作坊の区画を設け、花市に戲場を追加できる。READMEでは公共サービスを整えて時間を加速し、建物の成長を観察する手順も案内している。"
     },
     {
       "name": "100DaysOfCode",
@@ -225806,6 +226196,30 @@
       "fetched_at": "2026-12-23T12:13:16Z",
       "path": "models/other/greasebird-myna-ocr.md",
       "summary": "PDFの既存テキスト層と画像領域のOCRを組み合わせ、読み順付きHTML、座標付きJSON、検索可能なPDFを出力する。表はHTML、数式はLaTeXとして取り出す設計。"
+    },
+    {
+      "name": "NVIDIA Kumo Labs Tabular Language Predictor (TLP)",
+      "genre": "other",
+      "url": "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor",
+      "model": "nvidia/Kumo-Labs-Tabular-Language-Predictor",
+      "license": "openmdw-1.1",
+      "downloads": 2117,
+      "likes": 27,
+      "created": "2026-11-11",
+      "updated": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値はNVIDIAの評価報告で、独立実測ではありません。公式資料で確認できる性能主張は、31データセットの評価で少数のラベル付き行を使う条件におけるAUROCの最大22%改善（TFM比）と、LLMが動作する最大コンテキスト条件での最大15倍の推論速度です。約71,000行はNVIDIA公式紹介記事のタイミング試験の説明であり、一般的な処理上限を示す値ではありません。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133041936466325829"
+      ],
+      "fetched_at": "2026-12-26T05:36:34Z",
+      "path": "models/other/nvidia-kumo-labs-tabular-language-predictor.md",
+      "summary": "ラベル付きの表データと任意の自然言語コンテキストを使い、クエリ行ごとに分類確率を出力する。数値・カテゴリ列に対応し、目的列はカテゴリ列1つ、最大10クラス。表・タスク・列・クラスの説明や、クエリ行ごとのテキストも加えられる。"
     },
     {
       "name": "NVIDIA Kumo Tabular",
@@ -241597,6 +242011,30 @@
       "fetched_at": "2026-12-25T07:46:45Z",
       "path": "models/tts-audio/fishaudio-realtime1-mini-atd.md",
       "summary": "16 kHzのユーザー音声とアシスタントの再生状態を入力し、320 msごとに発話状態・ターンイベントの8クラスの確率を出力する。割り込み、相づち、発話終了候補、発話再開、確定した終了を区別し、音声エージェントの応答制御に利用できる。音声合成や回答生成には別のモデルが必要。"
+    },
+    {
+      "name": "Fish Audio Realtime1-Mini-Thinker",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "model": "fishaudio/realtime1-mini-thinker",
+      "license": "other",
+      "downloads": 2939,
+      "likes": 612,
+      "created": "2026-12-11",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式モデルカードに記載された機能・性能は提供者の説明であり、独立した動作検証ではありません。標準 transformers.AutoModel ではそのまま読み込めず、FishOmniModelのカスタム実装またはサービングコードが必要です。モデル単体には音声合成・ターン検出がなく、エンドツーエンドの音声対話には別モデルが必要です。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Israfilv2/status/2133033194689544412"
+      ],
+      "fetched_at": "2026-12-26T05:44:53.358084+00:00",
+      "path": "models/tts-audio/fishaudio-realtime1-mini-thinker.md",
+      "summary": "Fish Audioの説明では、因果的なストリーミング音声エンコーダーで音声を直接受け取り、中間のASR文字起こしを挟まずに推論し、発話用テキストまたは構造化ツール呼び出しを出力するモデルです。重みは35B総パラメータ／トークン当たり3B有効のMoE構成とされています。モデル単体は音声入力・テキスト／ツール出力で、音声"
     },
     {
       "name": "Fluid Speech Pro",
