@@ -1,5 +1,5 @@
 {
-  "count": 10138,
+  "count": 10157,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11594,6 +11594,37 @@
       "fetched_at": "2026-12-25T05:12:00.368149+00:00",
       "path": "entries/3d-motion/chingswy-unrender.md",
       "summary": "写真1枚または複数枚から、Blender Pythonでシーンを構築するエージェントスキル。Cyclesで元写真のカメラに合わせたレンダリングや、ターンテーブル、カメラ周回、道路走行などの別視点の動画を制作する。作者は寝室、橋、カモメ、トンネルの制作例を掲載している。"
+    },
+    {
+      "name": "ComfyUI-SYSTMS-Pose",
+      "genre": "3d-motion",
+      "url": "https://github.com/systms-ai/ComfyUI-SYSTMS-Pose",
+      "repo": "systms-ai/ComfyUI-SYSTMS-Pose",
+      "stars": 278,
+      "forks": 25,
+      "open_issues": 2,
+      "size_kb": 21687,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 4,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aiaicreate/status/2132632069268492623"
+      ],
+      "fetched_at": "2026-12-26T11:58:25.623230+00:00",
+      "path": "entries/3d-motion/systms-ai-comfyui-systms-pose.md",
+      "summary": "作者のREADMEによると、Sapiens2 raw_308 顔ポーズを使い、表情ポーズの補間・合成、顔のコントロール、音声に合わせたリップシンク、顔の動き、カメラモーションを作るComfyUIカスタムノードです。Wan 2.2 Fun VACE、LTX 2.5、MiniMax H3などのポーズ条件付き動画モデルに使う"
     },
     {
       "name": "Godot Asset Placer",
@@ -47032,6 +47063,22 @@
       "path": "articles/2026-11-10-author-ai-10-figma-code.md"
     },
     {
+      "name": "AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise",
+      "genre": "article",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
+      "published": "2026-10-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2132638035812700390"
+      ],
+      "fetched_at": "2026-12-26T12:00:05.958864+00:00",
+      "path": "articles/2026-10-21-author-ai-driven-large-scale-nation-state-campaign-using-artex-enables-supply-chain-com.md"
+    },
+    {
       "name": "AIからデータの操作が可能に。freee-mcpの始め方・できること",
       "genre": "article",
       "url": "https://tomurazeirishi.com/how-to-get-started-with-freee-mcp-and-what-you-can-do-with-it/",
@@ -47547,6 +47594,24 @@
       ],
       "fetched_at": "2026-12-23T02:39:38.436849+00:00",
       "path": "articles/2026-12-20-author-ai-tetris.md"
+    },
+    {
+      "name": "AIセキュリティ短信 2026年12月号",
+      "genre": "article",
+      "url": "https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-6_1211.pdf",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "IPAは各事例の内容の正確性・妥当性を保証しないと明記している。記載は参照情報源に準じた要約であり、個別の主張は各出典と情報区分を確認すること。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132638023317955033"
+      ],
+      "fetched_at": "2026-12-26T11:49:46.944853+00:00",
+      "path": "articles/2026-12-11-author-ai-2026-12.md"
     },
     {
       "name": "AIツールをガンガン使って研究する（2026年版）",
@@ -49717,6 +49782,24 @@
       "path": "articles/2026-12-15-author-astra-3d.md"
     },
     {
+      "name": "Asuka-FM: A System-Architectural Co-Design Framework for Efficient Text-to-Image Pretraining on Consumer Hardware",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.26437",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "訓練時間、費用、ベンチマーク値、設計による効果は論文著者の報告であり、独立検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124082145970790798"
+      ],
+      "fetched_at": "2026-12-26T11:52:13.327629+00:00",
+      "path": "articles/2026-11-19-author-asuka-fm-a-system-architectural-co-design-framework-for-efficient-text-to-image.md"
+    },
+    {
       "name": "Atomic Chat: Qwen 4 35B Uncensoredをローカルで動かす手順",
       "genre": "article",
       "url": "https://atomic.chat/blog/guides/how-to-run-qwen-4-35b-uncensored-locally",
@@ -50017,6 +50100,22 @@
       ],
       "fetched_at": "2026-12-01T06:38:23.416141+00:00",
       "path": "articles/2026-11-28-author-bi-ai-ai-kurage-bi-base.md"
+    },
+    {
+      "name": "BOOTH「ショップ非表示機能」をリリースしました",
+      "genre": "article",
+      "url": "https://booth.pm/announcements/960",
+      "published": "2026-07-21",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ymt3d/status/2132658391319540183"
+      ],
+      "fetched_at": "2026-12-26T11:54:58.447509+00:00",
+      "path": "articles/2026-07-21-author-booth.md"
     },
     {
       "name": "BRAVER: Animating RGB References into Reusable RGBA Videos",
@@ -71459,6 +71558,22 @@
       ],
       "fetched_at": "2026-12-26T06:01:49.783339+00:00",
       "path": "articles/2026-12-23-author-skin-deep-houdini-id-alembic-blender.md"
+    },
+    {
+      "name": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "genre": "article",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "published": "2026-12-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132633486460965367"
+      ],
+      "fetched_at": "2026-12-26T11:52:54.284606+00:00",
+      "path": "articles/2026-12-14-author-small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-pe.md"
     },
     {
       "name": "Softimageを中心に振り返る3DCGソフトの歴史と変遷",
@@ -102688,6 +102803,37 @@
       "summary": "公式READMEによると、GSAPによるタイムラインやScrollTrigger、60/120fpsを意識したアニメーション、Next.jsのページ遷移、reduced-motion対応、マイクロインタラクション、SVG、Lottie、ASCIIアニメーションなどのスキルを含みます。これらはREADMEに記載された機能"
     },
     {
+      "name": "edu-radar：教育优惠与 edu 邮箱申请查询 Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/dingyi/dingyi-edu-radar-skill",
+      "repo": "dingyi/dingyi-edu-radar-skill",
+      "license": "MIT",
+      "stars": 143,
+      "language": "Shell",
+      "created": "2026-07-06",
+      "updated": "2026-07-06",
+      "forks": 14,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 794,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上の説明に基づく未検証情報。収録記事の最新性や各教育優惠・申請手順の現行有効性、実用性・再現性は独立確認していない。READMEは内容の出典をedumails.cnとしている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Manorgw/status/2132658149257564224"
+      ],
+      "fetched_at": "2026-12-26T11:55:29.227465+00:00",
+      "path": "entries/coding-agent/dingyi-dingyi-edu-radar-skill.md",
+      "summary": "249件の教育優惠・学生割引情報とeduメール申請方法の記事を索引し、製品の優惠の有無、eduメールで利用できる優惠、大学のeduメール申請方法を検索できる。READMEは、出典リンクを添えて収録内容に基づき回答し、情報は時間経過で失効する可能性があると説明している。"
+    },
+    {
       "repo": "UditAkhourii/quicksilver",
       "name": "quicksilver",
       "genre": "coding-agent",
@@ -103374,6 +103520,37 @@
       "fetched_at": "2026-11-25T17:27:30.332016+00:00",
       "path": "entries/coding-agent/nassim-arifette-jevgrep.md",
       "summary": "コードの動作を自然言語で質問すると、関連するソースコードの抜粋をファイルパス・行番号・スコアとともに返す。ターミナルから利用でき、Claude Code、CodexなどのMCPクライアントにも追加できる。READMEによると、検索対象の抜粋を外部へ送る前にリポジトリの利用者が許可し、送信対象を確認できる。"
+    },
+    {
+      "name": "SFX Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/owoevan-dev/sfx-skill",
+      "repo": "owoevan-dev/sfx-skill",
+      "license": "MIT",
+      "stars": 117,
+      "language": "Python",
+      "created": "2026-11-22",
+      "updated": "2026-12-25",
+      "forks": 10,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 17,
+      "size_kb": 2356,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実機での動作や独立した効果測定は未確認。READMEは入力された範囲で確認し、依存関係の詳細は含まれていなかったため不明。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132641795419119871"
+      ],
+      "fetched_at": "2026-12-26T11:54:56.389011+00:00",
+      "path": "entries/coding-agent/owoevan-dev-sfx-skill.md",
+      "summary": "AIエージェントがゲーム用効果音をセット全体として設計し、各音をアタック、ボディ、低音、テールなどのレイヤーに分けて編集するためのAgent Skill。合成音、フィールド録音、手持ちの音声ファイルを素材にできる。バリエーションやループを作成し、音量を揃えて書き出す。試聴ページでは各音やバリエーション、ループ、ゲーム音"
     },
     {
       "name": "Rig Hero",
@@ -108323,6 +108500,37 @@
       "summary": "READMEでは、Manimによる数理・物理・CS解説動画、Motion CanvasによるTypeScript解説動画やアニメーショングラフ、Three.jsによるGPU 3D、wgpuによるGPUシェーダー、RemotionによるReact動画、GSAPによるWeb UIモーションの6スキルを案内している。READ"
     },
     {
+      "name": "3D Explainer Shorts",
+      "genre": "coding-agent",
+      "url": "https://github.com/kevin-vaghasiya/3d-explainer-shorts",
+      "repo": "kevin-vaghasiya/3d-explainer-shorts",
+      "license": "unknown",
+      "stars": 16,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 10853,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub API上でunknownです。READMEは同梱MontserratフォントのSIL Open Font Licenseに触れていますが、これはプロジェクト全体のライセンスを示すものではありません。README記載のデモ実行条件・テスト環境は作者の説明で、独立した実行検証ではありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132634241444036662"
+      ],
+      "fetched_at": "2026-12-26T11:52:58.238397+00:00",
+      "path": "entries/coding-agent/kevin-vaghasiya-3d-explainer-shorts.md",
+      "summary": "Claude CodeまたはCodex向けのスキルとして、台本作成、Blenderアニメーション、音声制作、単語単位の字幕、書き出し確認を含む縦型3D解説動画の制作ワークフローを案内します。READMEにはYouTube Shorts、Reels、TikTok、X向けとあります。ローカルKokoroによる英語ナレーショ"
+    },
+    {
       "name": "BeeCode",
       "genre": "coding-agent",
       "url": "https://github.com/egorVasile/beecode",
@@ -112001,6 +112209,37 @@
       "fetched_at": "2026-12-24T20:14:52.119445+00:00",
       "path": "entries/coding-agent/suguruooki-devpool.md",
       "summary": "複数のターミナルやGit worktreeから実行するビルドやテストを、1台のMac上の共通キューで管理するCLIです。devpool run -- <command>でコマンドを実行でき、--asyncではジョブIDを受け取って、別のターミナルから状態確認、ログ追跡、取り消しができます。リポジトリを登録すると、dev"
+    },
+    {
+      "name": "krishamaze/skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/krishamaze/skills",
+      "repo": "krishamaze/skills",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-02-27",
+      "updated": "2026-04-10",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 398,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿で紹介されたGoogle Flow Promptingなど個別Skillの内容・効果は、添付READMEから確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/JamesDa55049936/status/2136477083102826521"
+      ],
+      "fetched_at": "2026-12-26T12:00:44.333209+00:00",
+      "path": "entries/coding-agent/krishamaze-skills.md",
+      "summary": "AIコーディングエージェント向けの、自己完結した指示セットをSkillとして提供するリポジトリ。各Skillはskills-lab/内のフォルダにSKILL.mdを置き、必要に応じて参照資料を追加する構成です。"
     },
     {
       "name": "model-effort-router",
@@ -135195,6 +135434,30 @@
       ],
       "fetched_at": "2026-12-23T07:45:40.933490+00:00",
       "path": "articles/2026-11-17-d106057e-apache-2.0-moss-image.md"
+    },
+    {
+      "name": "Asuka-FM Air",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/aipracticecafe/asuka-fm-air",
+      "model": "aipracticecafe/asuka-fm-air",
+      "license": "openrail++",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカードが案内するGitHubリポジトリは、README上ではSD 1.5をFlow Matchingで追加学習する別プロジェクトとして説明されており、この配布モデルの実装・再現手順としては照合できない。ベンチマーク値や学習コストは配布者・論文著者の報告で、独立実測や実用・再現性は未確認。",
+      "downloads": 0,
+      "likes": 3,
+      "created": "2026-10-15",
+      "updated": "2026-11-20",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124082145970790798"
+      ],
+      "fetched_at": "2026-12-26T11:52:14.629271+00:00",
+      "path": "models/image-gen/aipracticecafe-asuka-fm-air.md",
+      "summary": "テキストから画像を生成するDiffusion Transformerモデル。配布者は256px・512pxでのベンチマーク結果と、推論時のRoPE座標操作による画面のシフト・ズームを説明している。性能値やカメラ操作の効果は配布者の記述であり、ここでは独立検証していない。"
     },
     {
       "name": "AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
@@ -170003,6 +170266,30 @@
       "summary": "Qwen3.8-27Bを変換したテキスト生成モデル。配布者は、262,144トークン時のKVキャッシュを3.32 GB、UD-Q4_K_XLの重みとキャッシュの合計を実行時バッファを除いて約20.7 GBと記載。これは配布者の説明値で、GPU上での独立実測ではない。配布者の比較表ではMMLU-Proが80.8から83."
     },
     {
+      "name": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "model": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿のMMLU「89.0%→89.8%」はモデルカードの評価表と一致しない。カードでは300問・thinking off・greedyでベース83.7%、本モデル83.0%。100万トークンのコンテキストとツール呼び出し対応は、確認したモデルカード内に根拠を確認できなかった。APIの料金・利用上限も不明。",
+      "downloads": 11060,
+      "likes": 981,
+      "created": "2026-12-14",
+      "updated": "2026-12-23",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2132634900851490850"
+      ],
+      "fetched_at": "2026-12-26T11:49:58.881758+00:00",
+      "path": "models/model-serving/openuncensored-deepseek-v4.1-flash-1214-uncensored.md",
+      "summary": "DeepSeek-V4.1-Flash-1214をベースにしたモデル重み。モデルカードには、Transformersの画像・テキスト入力例、vLLMおよびSGLangでのサーバー起動例、OpenUncensored APIの利用例がある。カード掲載の開発元評価では、拒否率の低下や有害依頼への回答率を報告。一方、同カード"
+    },
+    {
       "name": "OpenUncensored/GLM-5.4-Uncensored",
       "genre": "model-serving",
       "url": "https://huggingface.co/OpenUncensored/GLM-5.4-Uncensored",
@@ -171129,6 +171416,30 @@
       "fetched_at": "2026-12-15T07:11:52Z",
       "path": "models/model-serving/sc117-qwen3.8-flash-next-gsq-rco-abliterated-gguf.md",
       "summary": "Qwen3.8-Flash-Nextを基にした、abliteration済みGGUF量子化モデル。モデルカードによると、拒否方向を除去した重みを既存のGSQ-RCO量子化へ移植したもので、IQ3_S、IQ3_XXS、IQ2_XS、Q2_0の各ティアを収録。配布者は、内蔵の安全ガードレールが信頼できず危険な要求に応じる可"
+    },
+    {
+      "name": "SLM4ALL-v1",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/slm4all/SLM4ALL-v1",
+      "model": "slm4all/SLM4ALL-v1",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "意図分類やAgentルーティングなど個別用途での精度・実用性は、モデルカードに独立した評価結果がなく未確認。投稿にあるvLLM、SGLang、MLX、Ollama互換版の対応は、このモデルカードで確認できた範囲に含めていない。",
+      "downloads": 93649,
+      "likes": 3,
+      "created": "2026-12-10",
+      "updated": "2026-12-14",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TiagerBao/status/2132631451703398418"
+      ],
+      "fetched_at": "2026-12-26T11:59:08.307053+00:00",
+      "path": "models/model-serving/slm4all-slm4all-v1.md",
+      "summary": "作者は、ローカル推論、エッジ展開、軽量なチャット・指示タスク向けのモデルと説明している。モデルカードにはTransformersを使うPythonの読み込み・生成例がある。用途ごとの精度や実用性は未確認。"
     },
     {
       "name": "SOV-Transcribe-1-DFlash",
@@ -235542,6 +235853,37 @@
       "summary": "ゲームマップの平面配置を編集し、3D表示で高さなどを確認できます。マップは layout.json（任意で plants.json も使用）で管理され、重なりやドアの塞がりを警告するfit checkがあります。Applyボタンはプロジェクト固有のビルド手順を実行できます。"
     },
     {
+      "name": "HalflingSwap",
+      "genre": "other",
+      "url": "https://github.com/YosAwed/HalflingSwap",
+      "repo": "YosAwed/HalflingSwap",
+      "license": "unknown",
+      "stars": 1,
+      "language": "Swift",
+      "created": "2026-12-15",
+      "updated": "2026-12-16",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 101,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Mac向け配布DMGはApple Silicon（arm64）向けで、Developer ID署名とApple公証はない。READMEではSwift実装とPython版の変換一致を3つのXDFで検証したと報告しているが、独立検証はしていない。リポジトリのライセンスはAPI情報で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Awed_Urshy/status/2132634136091431285"
+      ],
+      "fetched_at": "2026-12-26T11:53:57.473322+00:00",
+      "path": "entries/other/yosawed-halflingswap.md",
+      "summary": "標準2HD形式のXDF（1,261,568バイト）を、Halfling68k用の起動ディスクイメージへ変換する。ブートセクタを差し替え、HUMAN.SYSとCOMMAND.Xを除き、HALFLING.SYSを先頭クラスタから連続配置する。他のファイルとディレクトリは名前・属性・タイムスタンプを保って移行する。CONFI"
+    },
+    {
       "name": "Hy4.1-flash Engram tables: BF16 to FP8 変換スクリプト",
       "genre": "other",
       "url": "https://github.com/imraf/Hy4.1-Engrams-Quantization",
@@ -237643,6 +237985,37 @@
       "fetched_at": "2026-12-23T10:33:15Z",
       "path": "models/other/third-intelligence-haas-ja-v1.5.md",
       "summary": "日本語音声の文字起こし。配布元によると、録音の一括処理、ライブ文字起こし、発話を忠実に残す verbatim と言い直し等を省く intended の切り替え、登録話者への集中認識、固有名詞の辞書登録に対応する。話者ラベル付けには別のモデルが必要。実用性・再現性は未確認（unverified）。"
+    },
+    {
+      "name": "Halfling68k",
+      "genre": "other",
+      "url": "https://github.com/YosAwed/halfling68k",
+      "repo": "YosAwed/halfling68k",
+      "license": "unknown",
+      "stars": 0,
+      "language": "unknown",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 61,
+      "commit_cadence": "daily",
+      "commits_90d": 61,
+      "size_kb": 1495,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「デバドラには対応していない」という制限は、添付READMEでは確認できません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Awed_Urshy/status/2132627850272616699"
+      ],
+      "fetched_at": "2026-12-26T11:58:51.817834+00:00",
+      "path": "entries/other/yosawed-halfling68k.md",
+      "summary": "X68000向けの小型OS。フロッピーディスクから起動し、FATファイルシステム上のファイル操作、Human68k互換DOSコールによるプログラム実行、シェルコマンド、バッチファイル実行を提供するとREADMEに記載されています。リリースアーカイブには起動可能なサンプル入りXDFイメージと、XDF作成ツールが含まれます"
     },
     {
       "name": "HauhauCS Gemma4-12B QAT Uncensored Balanced",
@@ -244816,6 +245189,37 @@
       "fetched_at": "2026-12-01T11:39:13.764738+00:00",
       "path": "entries/prompt-design/botkitsdev-botkits.md",
       "summary": "READMEによると、文章、デザイン、コード、MCPサーバー、SEO、広告、YouTubeの調査・計画、動画、画像などの作業向けに、エージェントが実行する手順をSKILL.md形式で提供します。全44スキルと2つのbot packを収録。"
+    },
+    {
+      "name": "ai-video-prompting",
+      "genre": "prompt-design",
+      "url": "https://github.com/raphaelbgr/ai-video-prompting",
+      "repo": "raphaelbgr/ai-video-prompting",
+      "license": "MIT",
+      "stars": 9,
+      "language": "Python",
+      "created": "2026-08-27",
+      "updated": "2026-09-03",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 154,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はGoogle Flow向けの8つのオープンソースSkillsとして紹介しているが、READMEはGoogle Flow専用ではなく、Veo 3.1、Gemini Omni Flash、Seedance、Wan 3.0も対象に含む。投稿記載の各Skill説明とREADMEの説明が完全に一致するかは、添付されたREADMEだけでは確認できない。README中の効果・モデル挙動の記述はリポジトリ作者による説明で、独立検証済みとは確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/JamesDa55049936/status/2136477083102826521"
+      ],
+      "fetched_at": "2026-12-26T12:01:22.208853+00:00",
+      "path": "entries/prompt-design/raphaelbgr-ai-video-prompting.md",
+      "summary": "READMEでは、Veo 3.1、Gemini Omni Flash（Google Flow）、Seedance、Wan 3.0向けのプロンプト作成Skill、複数クリップの連続性確認、撮影設計、短尺動画の脚本設計、音声・台詞設計、プロンプト検査用スクリプトなどを案内している。作者は、各クリップのプロンプトを自己完結さ"
     },
     {
       "name": "主人公3Dモデル制作の記録：33件の指示と画像",
@@ -268105,6 +268509,37 @@
       "summary": "写真と音声を用いたデジタル人間の口播動画制作を支援する。READMEではQwen3-TTSで音声を生成し、MiniMax H3で音声に合わせた映像を生成する構成を説明している。場景画像、B-roll、字幕、配楽、Remotionによる編集を組み合わせ、MP4にまとめる。"
     },
     {
+      "name": "Google Flow and Veo Prompting Skill for Consistent AI Video",
+      "genre": "video-gen",
+      "url": "https://github.com/agbelemi/google-flow-scripting-skill",
+      "repo": "agbelemi/google-flow-scripting-skill",
+      "stars": 53,
+      "forks": 11,
+      "open_issues": 5,
+      "size_kb": 210,
+      "language": "Python",
+      "created": "2026-07-23",
+      "updated": "2026-07-29",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/JamesDa55049936/status/2136477083102826521"
+      ],
+      "fetched_at": "2026-12-26T12:01:28.530630+00:00",
+      "path": "entries/video-gen/agbelemi-google-flow-scripting-skill.md",
+      "summary": "Google Flow、Veo、Gemini Omni Flashを使う動画制作向けに、キャラクターや場所の参照管理、複数シーンの連続性設計、絵コンテ用プロンプト生成、動画プロンプトの検証を行うSkillを提供する。READMEでは、検証ツールがモデルや生成結果そのものの視覚確認・連続性判断を代替しないとしている。"
+    },
+    {
       "repo": "mo-akkakk/ComfyUI-MiniMaxH3-TemporalWindow-SpatialTiles",
       "name": "MiniMax H3 Temporal Window & Spatial Tiles",
       "genre": "video-gen",
@@ -270377,6 +270812,35 @@
       "summary": "READMEによると、画像生成・参照画像を使った編集、音声付き動画生成、音楽生成、読み上げ、画像と曲からのMV作成、物語文などからの短編動画作成、動画・画像・音楽の簡易編集ができます。ギャラリー、プリセット、プロンプト強化・作詞・物語づくりの機能も記載されています。これらはREADME上の説明であり、独立した動作確認で"
     },
     {
+      "name": "video-director",
+      "genre": "video-gen",
+      "url": "https://github.com/uniqaiapp/video-director",
+      "repo": "uniqaiapp/video-director",
+      "stars": 6,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 2030,
+      "language": "Python",
+      "created": "2026-10-28",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 10,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/JamesDa55049936/status/2136477083102826521"
+      ],
+      "fetched_at": "2026-12-26T12:01:52.606267+00:00",
+      "path": "entries/video-gen/uniqaiapp-video-director.md",
+      "summary": "1行のアイデアから2秒刻みのストーリーボードを作成し、Kling 3.0、Veo 3、Wan 2.5、Seedance 2.0、Runway Gen-4向けに形式を整えたプロンプトを出力する。カメラ移動、レンズ、照明、動き、音、ネガティブ項目などを扱う。READMEによると、構造やモデル上限を検査するが、品質スコアやベ"
+    },
+    {
       "name": "ComfyUI H3 AudioFirst X2 Stream",
       "genre": "video-gen",
       "url": "https://github.com/sepiablue-ai/ComfyUI-H3-AudioFirst-X2-Stream",
@@ -271573,6 +272037,30 @@
       ],
       "fetched_at": "2026-12-23T05:57:50.842576+00:00",
       "path": "articles/2026-11-18-author-blender-minimax-h3-ic.md"
+    },
+    {
+      "name": "CCP6/DopeRef",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/CCP6/DopeRef",
+      "model": "CCP6/DopeRef",
+      "license": "other",
+      "downloads": 59364,
+      "likes": 76,
+      "created": "2026-12-10",
+      "updated": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンス欄は「other」で、READMEは元のMiniMax H3ライセンスと利用規約に従うよう案内しているが、この配布ページだけでは適用条件の詳細を確定できない。画質改善の説明は配布者の記述および掲載比較に基づき、独立検証ではない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2132643552652107950"
+      ],
+      "fetched_at": "2026-12-26T12:00:30Z",
+      "path": "models/video-gen/ccp6-doperef.md",
+      "summary": "MiniMax H3のFL2VAとRef2VAを組み合わせたハイブリッドモデル。配布者は、FL2VA由来の動きの保全とRef2VA由来の参照追従を狙い、高速動作時のゴースト／折り目状アーティファクトを減らす設計と説明している。"
     },
     {
       "name": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
