@@ -1,5 +1,5 @@
 {
-  "count": 9574,
+  "count": 9585,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41245,6 +41245,37 @@
       "summary": "公式READMEは、ローカルGPU、自前のSSH接続Linuxマシン、複数のクラウドGPUをまとめて管理し、推論エンジンを使ってオープンソースモデルをデプロイする統合ゲートウェイと説明しています。OpenAI Chat/Responses、Anthropic Messages、Embeddings、Rerank、Ima"
     },
     {
+      "name": "PlayCraft",
+      "genre": "agent-framework",
+      "url": "https://github.com/xt4d/PlayCraft",
+      "repo": "xt4d/PlayCraft",
+      "license": "MIT",
+      "stars": 8,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-12-08",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 40,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にある10作品のブラウザー版や、3段階のエージェント能力設定で学習効果を測定したという説明は、確認したREADMEでは裏付けられていません。投稿文のこれらの説明は未確認です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123914290109563055"
+      ],
+      "fetched_at": "2026-12-26T05:33:09.391204+00:00",
+      "path": "entries/agent-framework/xt4d-playcraft.md",
+      "summary": "初期ゲームを繰り返しプレイするエージェントの経験を使い、初心者から熟達者への進行を意識してウェブゲームを改訂するフレームワークです。プレイヤーエージェントは画面を見て操作し、複数エピソードで目的に取り組みます。クラフターエージェントはその経験をもとにゲームを変更します。"
+    },
+    {
       "name": "ArcDirector",
       "genre": "agent-framework",
       "url": "https://github.com/danielsig/ArcDirector",
@@ -50568,6 +50599,40 @@
       ],
       "fetched_at": "2026-12-15T11:40:05.698998+00:00",
       "path": "articles/2026-12-07-author-coarse-to-sparse-diffusion-for-efficient-image-and-video-generation.md"
+    },
+    {
+      "name": "Coda-DaVinci: Reimagining Video Generation with Code2Video",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.26595",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果と比較結果は論文著者の報告で、独立した再現確認はしていない。論文内の評価では生成失敗を含まない比較や評価対象数の差があり、長尺生成では遷移安定性と場面設定への追従に課題が報告されている。これは研究記事の登録であり、実装の利用可能性を示すものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123907740724519329"
+      ],
+      "fetched_at": "2026-12-26T05:32:31.776857+00:00",
+      "path": "articles/2026-11-19-author-coda-davinci-reimagining-video-generation-with-code2video-bef5b2da1ce2596a.md"
+    },
+    {
+      "name": "Coda-DaVinci: Reimagining Video Generation with Code2Video",
+      "genre": "article",
+      "url": "https://coda-davinci.github.io/",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123907740724519329"
+      ],
+      "fetched_at": "2026-12-26T05:32:34.732751+00:00",
+      "path": "articles/2026-11-19-author-coda-davinci-reimagining-video-generation-with-code2video.md"
     },
     {
       "name": "Code Graph RAGのシンボリックリンク追跡によるパストラバーサル（CVE-2026-87008）",
@@ -88524,6 +88589,37 @@
       "summary": "READMEによると、Claude向けスキルとして、スクロールに連動するWebページ制作を支援する。12個のビルド例、スクロールパターンのコード、スタイル資料、Playwrightによるチェック用スクリプトを同梱すると説明している。Claudeにコードの代わりに他のAIビルダー向けプロンプトを作らせる使い方も記載されて"
     },
     {
+      "name": "claude-code-playground",
+      "genre": "coding-agent",
+      "url": "https://github.com/anthropics/claude-code-playground",
+      "repo": "anthropics/claude-code-playground",
+      "license": "Apache-2.0",
+      "stars": 1787,
+      "language": "JavaScript",
+      "created": "2026-09-25",
+      "updated": "2026-11-30",
+      "forks": 305,
+      "open_issues": 19,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 690,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは、これは公式Anthropic製品ではなく、掲載物は現状のまま提供され、サポートや動作保証がないと説明している。Claude Code、Claude API、モデルの変更で例が動かなくなる場合がある。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136643945803194877"
+      ],
+      "fetched_at": "2026-12-26T05:26:38.709809+00:00",
+      "path": "entries/coding-agent/anthropics-claude-code-playground.md",
+      "summary": "Claude Codeのhooks、CLAUDE.md、settings.json、個人用workflowの設定例、再利用可能なskills、デモを参照できる。各エントリには、構築方法や実行方法を説明するREADMEがあるとリポジトリREADMEに記載されている。"
+    },
+    {
       "name": "Design Motion Principles",
       "genre": "coding-agent",
       "url": "https://github.com/kylezantos/design-motion-principles",
@@ -89703,6 +89799,37 @@
       "fetched_at": "2026-12-25T18:44:49.232910+00:00",
       "path": "entries/coding-agent/opensec-git-pi-bolt.md",
       "summary": "Pi Coding AgentをAOTコンパイルし、ネイティブ実行ファイルとして動かす。READMEには、Piのコマンド、セッション、設定、プロバイダー、ログイン、拡張機能を引き継げると記載されている。サブエージェント、拡張機能のコンパイル、組み込み検索、ACP/MCP連携、AndroidアプリやLAN等を使ったリモー"
+    },
+    {
+      "name": "Adapty Paywall Expert",
+      "genre": "coding-agent",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "repo": "adaptyteam/paywall-expert",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "分析精度や推奨の実用性は独立検証されていません。READMEの例・効果説明は配布者の記述として扱い、再現性は未確認です。",
+      "stars": 1204,
+      "forks": 72,
+      "open_issues": 1,
+      "size_kb": 35,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 2,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Ryrenz/status/2136674626981761411"
+      ],
+      "fetched_at": "2026-12-26T05:31:23.069037+00:00",
+      "path": "entries/coding-agent/adaptyteam-paywall-expert.md",
+      "summary": "READMEによると、ペイウォール画像の監査、価格・A/Bテストの評価、必要サンプル数の提示、価格比較、ファネル上の弱点の指摘、App Review上のリスク確認、新しいペイウォール案の作成、過去の判断の記録を行うスキルです。通常の文章で質問する使い方も記載されています。"
     },
     {
       "name": "OpenAI CLI",
@@ -203414,6 +203541,37 @@
       "summary": "公式READMEによると、Humanoid/には腕・胴体・脚を含む人型ロボット設計とシミュレーション用URDFモデルがある。Arm/にはLeRobotとの統合、記録・学習・推論、1:1の関節対応による遠隔操作システムが記載されている。"
     },
     {
+      "name": "t3os",
+      "genre": "other",
+      "url": "https://github.com/pingdotgg/t3os",
+      "repo": "pingdotgg/t3os",
+      "license": "MIT",
+      "stars": 849,
+      "language": "Python",
+      "created": "2026-12-21",
+      "updated": "2026-12-26",
+      "forks": 51,
+      "open_issues": 33,
+      "commits_30d": 62,
+      "commit_cadence": "daily",
+      "commits_90d": 62,
+      "size_kb": 691,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはAlpha Release 0.0.6、2026-12-25時点の状態として説明している。作者による「日常作業のマシン起因エラーを約70%減らした」という記述は独立実測ではない。導入時は対象PCとUSBドライブを消去し、ディスク暗号化・バックアップ・ロールバックはない。READMEの提供範囲外の詳細は確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2136583812452860001"
+      ],
+      "fetched_at": "2026-12-26T05:28:40.786797+00:00",
+      "path": "entries/other/pingdotgg-t3os.md",
+      "summary": "エージェント向けに設定したUbuntu 26.04 Serverのインストール用USBを作成し、予備PCへ導入する。導入後はSSH鍵で接続し、Claude Code、Codex、T3 Codeなどを利用する構成をREADMEが案内している。"
+    },
+    {
       "name": "Minimal Theme Settings",
       "genre": "other",
       "url": "https://github.com/kepano/obsidian-minimal-settings",
@@ -212037,6 +212195,37 @@
       "summary": "公式READMEは、ESP32-S3の無線機能を使ってDECT基地局を実験的に構成し、GAP対応の子機を登録して通話する手順を掲載している。作者のステータス表では、登録、双方向音声、発着信、テスト音、インターネットラジオなどを記載。Home Assistant連携とSIPは任意機能で、SIP着信の音声など一部は実験中。"
     },
     {
+      "name": "Matsynth",
+      "genre": "other",
+      "url": "https://github.com/xirtus/Matsynth",
+      "repo": "xirtus/Matsynth",
+      "license": "MPL-2.0",
+      "stars": 212,
+      "language": "Rust",
+      "created": "2026-12-18",
+      "updated": "2026-12-25",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 31,
+      "commit_cadence": "daily",
+      "commits_90d": 31,
+      "size_kb": 12697,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された見た目や性能の比較値はリポジトリ作者の報告で、独立した再現確認はしていない。READMEの入力は「Snow and ice」節の途中で終わっているため、依存関係や実行条件の全容は確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2136629075511042313"
+      ],
+      "fetched_at": "2026-12-26T05:27:02.334836+00:00",
+      "path": "entries/other/xirtus-matsynth.md",
+      "summary": "数式に基づく表面形成のシミュレーションから、albedo、OpenGL normal、roughness、heightのマップを生成する。READMEでは、樹皮、岩、森林床、泥と落ち葉などの例を示し、512pxから4K以上の解像度とタイル可能性を説明している。プリセット生成のほか、参照スキャンに合わせたフィッティング、"
+    },
+    {
       "name": "Wanderer CAD",
       "genre": "other",
       "url": "https://github.com/Impressivetravel/wanderer-cad",
@@ -217505,6 +217694,37 @@
       "fetched_at": "2026-11-22T04:54:55.163612+00:00",
       "path": "entries/other/vicimpa-pixprite.md",
       "summary": "ブラウザーまたはデスクトップで動くピクセルアート編集ソフトです。描画、アニメーション、レイヤーや変形を使った編集、タイルマップ作成に対応し、.pixprite、.aseprite、PNG、GIF、APNG、WebM、スプライトシート、ZIP形式でファイルを扱えます。ローカルMCPサーバー経由で、対応クライアントからドキ"
+    },
+    {
+      "name": "WholeBoard",
+      "genre": "other",
+      "url": "https://github.com/DingoOz/WholeBoard",
+      "repo": "DingoOz/WholeBoard",
+      "license": "GPL-3.0",
+      "stars": 35,
+      "language": "Python",
+      "created": "2026-10-21",
+      "updated": "2026-11-28",
+      "forks": 4,
+      "open_issues": 10,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 21,
+      "size_kb": 40533,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは開発中と明記し、注文前に人の確認が必要としている。列挙された設計チェックやシミュレーション等の精度・実用性は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/VectorCrossProd/status/2123905283277934604"
+      ],
+      "fetched_at": "2026-12-26T05:26:45.619360+00:00",
+      "path": "entries/other/dingooz-wholeboard.md",
+      "summary": "自然文で希望する基板を説明し、設計エージェントが要件を確認して、実在するJLCPCB部品とKiCadフットプリントを使った回路図・基板を作成するとREADMEは説明している。TraceMakerによる配置・配線、KiCad DRC、ngspiceシミュレーション、部品・基板・送料の見積もり、FreeCADによる3Dプリ"
     },
     {
       "name": "DeskLoaf",
@@ -231164,6 +231384,37 @@
       "summary": "商品名・価格帯・卖点・买家顾虑などを入力し、抖音向けの定位、卖点の階層化、冒頭フック、秒単位の分镜脚本、合规チェック、動画生成向けの分割プロンプトや验收清单を作るMarkdownベースのAgent Skill。AI UGC形式と短剧形式を想定し、Kling 4.5、Muse Video 2、MAGI-2向けのプロンプト"
     },
     {
+      "name": "Viral Video Director · 爆款视频逆向导演 Skill",
+      "genre": "prompt-design",
+      "url": "https://github.com/ayi-ai/viral-video-director",
+      "repo": "ayi-ai/viral-video-director",
+      "license": "MIT",
+      "stars": 15,
+      "language": "unknown",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 6022,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの成片品質と費用（20秒・四鏡・$2.30）は作者の実測報告で、独立検証は確認できていない。実用性・再現性は未確認。README記載の推奨モデル名や挙動も本調査では独立確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/studio_yebisu/status/2136487437002330261"
+      ],
+      "fetched_at": "2026-12-26T05:32:04.150583+00:00",
+      "path": "entries/prompt-design/ayi-ai-viral-video-director.md",
+      "summary": "15〜30秒の動画を入力し、映像・音声の特徴を分解するプロンプトと、その分析から汎用のSKILL.mdを作成するプロンプトを提供。READMEは、作成したSkillを使って4枚の首フレーム用画像プロンプトと、各50語以下の4本分の動画・音響指示を生成する手順も説明している。"
+    },
+    {
       "name": "PromptMaker",
       "genre": "prompt-design",
       "url": "https://github.com/Kisahime/promptmaker",
@@ -232271,6 +232522,24 @@
       "risk_notes": "落合本人の公式指示や完全な記事通読として扱わない。原文プロンプトを創作せず二次解説として残す。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-07-20",
       "path": "articles/2026-11-09-https-x.com-kimuai08-article-2079212341250724250.md"
+    },
+    {
+      "name": "解剖学の指示でジャンプと着地を比較",
+      "genre": "prompt-design",
+      "url": "https://x.com/tetumemo/status/2135371048770269265",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "比較動画や生成条件の独立検証は未確認。記事内の差や条件統制に関する記述は著者の報告であり、指示の効果を独立に実証したものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2136643248856932761"
+      ],
+      "fetched_at": "2026-12-26T05:33:29.309119+00:00",
+      "path": "articles/2026-12-22-author-757ab88d.md"
     },
     {
       "name": "語尾を直しても抜けないAIっぽさ。本当に変えるべきは文章の「骨格」でした。",
@@ -258503,6 +258772,25 @@
       ],
       "fetched_at": "2026-12-22T10:35:00.798728+00:00",
       "path": "articles/2026-12-19-author-muse-video-2-dots.md"
+    },
+    {
+      "name": "Muse Video 2で解剖学の指示を使い、ダンス動作を比較した試行",
+      "genre": "video-gen",
+      "url": "https://x.com/tetumemo/status/2135280451837399493",
+      "published": "2026-12-22",
+      "author": "テツメモ (@tetumemo)",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果は投稿者による試行報告で、独立した再現確認は未確認。投稿者は衣装・背景・画角をそろえたと述べる一方、キャラクターの立ち位置にはばらつきが残ったとしている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2136643237117050997"
+      ],
+      "fetched_at": "2026-12-26T05:33:46.503643+00:00",
+      "path": "articles/2026-12-22-tetumemo-muse-video-2.md"
     },
     {
       "name": "Muse Videoで参照画像から予告編を作る事例",
