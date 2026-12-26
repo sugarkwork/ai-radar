@@ -1,5 +1,5 @@
 {
-  "count": 10446,
+  "count": 10457,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -48069,6 +48069,24 @@
       "path": "articles/2026-12-18-author-ai-coding-agents-can-rack-up-35-000-in-github-actions-bills-with-no-cap.md"
     },
     {
+      "name": "AI helps doctors develop personalized radiotherapy plans for cervical cancer",
+      "genre": "article",
+      "url": "https://www.cwi.nl/en/news/ai-helps-doctors-develop-personalized-radiotherapy-plans-for-cervical-cancer/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "計画作成時間や治療上の効果は記事内の関係者・組織による説明であり、この確認では独立検証していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132619292025717105"
+      ],
+      "fetched_at": "2026-12-26T16:17:24.946470+00:00",
+      "path": "articles/2026-12-09-author-ai-helps-doctors-develop-personalized-radiotherapy-plans-for-cervical-cancer.md"
+    },
+    {
       "name": "AI is dramatically accelerating AI research right now",
       "genre": "article",
       "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai",
@@ -48523,6 +48541,24 @@
       ],
       "fetched_at": "2026-12-22T13:57:27.054366+00:00",
       "path": "articles/2026-03-29-author-ai-20.md"
+    },
+    {
+      "name": "AIに仕事を全部任せられる仕組みを作った｜AIだけが仕事をする会社の財務会計・開発・メール・通販・広告",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-10-ai-ni-shigoto-wo-makaseru-shikumi-ai-dake-no-kaisha.html",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "導入事例、運用上の効果、AIによる作業実績は著者の説明であり、独立検証は確認できていない。記事には再現に必要な実装コードや詳細設定は掲載されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2132676390269210721"
+      ],
+      "fetched_at": "2026-12-26T16:11:54.221301+00:00",
+      "path": "articles/2026-12-10-author-ai-ai.md"
     },
     {
       "name": "AIに打ち明けた相談は“広告トラッカー”に筒抜け？　ChatGPT、Claude、Gemini含む42サービスを米大が調査",
@@ -50880,6 +50916,24 @@
       ],
       "fetched_at": "2026-12-24T06:42:26.036889+00:00",
       "path": "articles/2026-12-21-author-apache-roller-cve-2026-134176-7f394ff0f8.md"
+    },
+    {
+      "name": "Apple expands Siri AI to make it even more helpful, redesigns the Health app, brings new features to Safari, and more with the 27.3 software updates",
+      "genre": "article",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Siri AIはベータ版で、対応デバイス・言語・地域に条件があり、一部のサーバー機能には日次利用上限がある。記事の機能説明はAppleの公表内容であり、独立した実機検証ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132619292025717105"
+      ],
+      "fetched_at": "2026-12-26T16:16:40.306867+00:00",
+      "path": "articles/2026-12-14-author-apple-expands-siri-ai-to-make-it-even-more-helpful-redesigns-the-health-app-brin.md"
     },
     {
       "name": "Apple 智能现已面向中国用户推出",
@@ -60500,6 +60554,22 @@
       "path": "articles/2026-11-18-author-google.md"
     },
     {
+      "name": "Government of Canada launches free course to help Canadians understand and use AI with confidence",
+      "genre": "article",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html",
+      "published": "2026-12-14",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2132619292025717105"
+      ],
+      "fetched_at": "2026-12-26T16:17:42.886531+00:00",
+      "path": "articles/2026-12-14-author-government-of-canada-launches-free-course-to-help-canadians-understand-and-use-a.md"
+    },
+    {
       "name": "GradeLink：スマホのブラウザからDaVinci Resolveを操作する方法",
       "genre": "article",
       "url": "https://vfx-desk.com/articles/gradelink",
@@ -66181,6 +66251,24 @@
       "path": "articles/2026-12-14-author-meet-skydive.md"
     },
     {
+      "name": "Meet Skydive: Use your computer at the speed of thought",
+      "genre": "article",
+      "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提供地域・プランは記事公開後に変更された可能性がある。記事本文の初回告知ではmacOS向けの段階的提供と記載されているが、同じスレッドの後続投稿ではWindows対応や無料試用についても告知されているため、現在の利用条件は記事本文だけでは確定できない。記事記載の機能・速度はOpenAI側の説明であり、独立検証済みの測定結果ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132619292025717105"
+      ],
+      "fetched_at": "2026-12-26T16:17:09.590766+00:00",
+      "path": "articles/2026-12-14-author-meet-skydive-use-your-computer-at-the-speed-of-thought.md"
+    },
+    {
       "name": "Meet the new Gemini agent, built to stay steps ahead",
       "genre": "article",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
@@ -71204,6 +71292,22 @@
       ],
       "fetched_at": "2026-12-22T11:00:16.546461+00:00",
       "path": "articles/2026-12-17-author-qmmr-quantum-inspired-redundancy-control-for-retrieval-augmented-generation.md"
+    },
+    {
+      "name": "QRコードのスマホアプリ開発を2日で｜iPhone・Android両対応の設備点検アプリを、御社の設備に合わせてつくる Kurage 点検",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-09-qr-code-sumaho-app-kaihatsu-2days-kurage-tenken.html",
+      "published": "2026-12-09",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2132676390269210721"
+      ],
+      "fetched_at": "2026-12-26T16:11:58.634707+00:00",
+      "path": "articles/2026-12-09-author-qr-2-iphone-android-kurage.md"
     },
     {
       "name": "QRコードの真贋判定｜TOPPAN「MaskTone」実証実験で発表されたこと・まだ分からないこと",
@@ -79276,6 +79380,24 @@
       "path": "articles/2026-12-21-author-ios-27.3.1-ipados-27.3.1-mobilebackup.md"
     },
     {
+      "name": "iOS 27.3のSiri AI機能と利用上限",
+      "genre": "article",
+      "url": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はAppleのリリースノートを掲載した二次資料。投稿動画の「日次制限」の詳細な数値や、利用条件の全容はこの記事だけでは確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132619292025717105"
+      ],
+      "fetched_at": "2026-12-26T16:16:51.058589+00:00",
+      "path": "articles/2026-12-14-author-ios-27.3-siri-ai.md"
+    },
+    {
       "name": "iPhone『削除済み写真173,521件』主張の検証（PhotoData/Thumbnails）",
       "genre": "article",
       "url": "https://x.com/Bober_smart/status/2114352296913961208",
@@ -81767,6 +81889,24 @@
       "path": "articles/2026-12-20-author-x-direct-kurage-mind-f34d44d2a419bc1f.md"
     },
     {
+      "name": "作業手順書・業務マニュアルを版で管理｜AIも人も1行ずつ記録する Kurage AI 手順書",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-11-sagyou-tejunsho-gyoumu-manual-kanri-kurage-ai-tejunsho.html",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の機能・導入条件は著者の説明。記事掲載のデモは架空データで、独立した実機検証は行っていない。販売ページはプロトタイプで動作保証がないと明記しているため、導入環境での実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2132676390269210721"
+      ],
+      "fetched_at": "2026-12-26T16:11:57.691031+00:00",
+      "path": "articles/2026-12-11-author-ai-1-kurage-ai.md"
+    },
+    {
       "name": "価格.comのAI駆動による全面刷新の現在地と振り返り",
       "genre": "article",
       "url": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611",
@@ -82577,6 +82717,24 @@
       ],
       "fetched_at": "2026-11-27T15:17:05.413570+00:00",
       "path": "articles/2026-11-05-author-c33c3fe8.md"
+    },
+    {
+      "name": "子宮頸がん小線源治療の計画を支援するAIソフトウェア BRIGHT",
+      "genre": "article",
+      "url": "https://amsterdamumc.org/en/research/institutes/cancer-center-amsterdam/news/ai-speeds-up-personalized-radiation-treatment-planning-for-cervical-cancer",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・治療計画の品質に関する記述はAmsterdam UMCの記事および記事内で紹介された関係者・研究の説明に基づく。独立した再検証、対象研究の詳細、BRIGHTの入手方法・利用条件はこの記事では確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132619292025717105"
+      ],
+      "fetched_at": "2026-12-26T16:17:35.028350+00:00",
+      "path": "articles/2026-12-10-author-ai-bright.md"
     },
     {
       "name": "字节Seed3D 3.0上线：AI 3D生成再提速 “直接上岗”仍差临门一脚",
@@ -170229,6 +170387,37 @@
       "summary": "READMEでは、Mistral 5 Nano系の95B MXFP4 MoEモデルを単一のRTX 3090（24 GB VRAM）と32 GBシステムRAMで動かすための推論最適化を説明している。VRAMとRAMへのエキスパート配置、ホットエキスパートの固定、密行列の量子化、Ampere向けデコード・プリフィルカーネル"
     },
     {
+      "name": "Qwen3.8-27B on Intel Arc Pro B70",
+      "genre": "model-serving",
+      "url": "https://github.com/Danmoreng/intel-b70-qwen38-vllm",
+      "repo": "Danmoreng/intel-b70-qwen38-vllm",
+      "license": "MIT",
+      "stars": 10,
+      "language": "Python",
+      "created": "2026-09-12",
+      "updated": "2026-11-20",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 19238,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公開プロファイルは参照ホストで検証済みとREADMEに記載されているが、適格化済みDockerイメージとコンパイル済みバイナリはローカル成果物で、READMEに示された手順だけでは新規ホスト上で即時再現できない。READMEは散発的なBCS GPUメモリ障害が未解決と明記している。性能値は2026-11-14の特定構成・測定条件に限られ、一般的な性能や精度を保証しない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124247741639381115"
+      ],
+      "fetched_at": "2026-12-26T16:06:45.474838+00:00",
+      "path": "entries/model-serving/danmoreng-intel-b70-qwen38-vllm.md",
+      "summary": "単一の32 GB Intel Arc Pro B70でQwen3.8-27Bの推論サービスを構築し、OpenAI互換API経由でチャット、reasoning、tool calls、画像、動画を扱う構成を提供する。README記載の現行プロファイルはEXL3 4.00 bpw、vLLM 0.33.0、Torch 2.15"
+    },
+    {
       "name": "Radeon AI PRO R9700向けDeepSeek V4.1 Flash／Qwen Flash-Nextローカル推論構成",
       "genre": "model-serving",
       "url": "https://github.com/mikoskinen/r9700-exact-serving",
@@ -237429,6 +237618,37 @@
       "last_release_at": "",
       "path": "entries/other/256arts-sprite-pencil.md",
       "summary": "ピクセルアートのスプライト、アイコンなどの小さな画像を描画・編集するアプリ。鉛筆、消しゴム、塗りつぶし、ハイライト、シャドウ、対称描画、ディザリング、パレット選択・インポート、反転・回転・輪郭追加、取り消し・やり直しに対応するとREADMEに記載。スプライトはPNGファイルとして扱い、システムの書類ブラウザやiClou"
+    },
+    {
+      "name": "Strand · 3D Annotation",
+      "genre": "other",
+      "url": "https://github.com/aRySt0cat/3d-annotation",
+      "repo": "aRySt0cat/3d-annotation",
+      "license": "unknown",
+      "stars": 28,
+      "language": "TypeScript",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 629,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンスの記載がなく、利用・再配布条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/watasida_yoo/status/2136655860374098119"
+      ],
+      "fetched_at": "2026-12-26T16:18:04.005556+00:00",
+      "path": "entries/other/aryst0cat-3d-annotation.md",
+      "summary": "ブラウザ上で3Dモデルを表示し、ピンや線、ポリゴン選択などで注釈を付け、問題点と修正案を記録する。注釈には視点や表示設定も保存され、後から同じ状態を再確認できる。注釈JSONの書き出しと読み込みにも対応する。"
     },
     {
       "name": "kontemino",
