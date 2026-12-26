@@ -1,5 +1,5 @@
 {
-  "count": 10538,
+  "count": 10556,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17103,6 +17103,37 @@
       "summary": "ComfyUIのAnalyzeノードで画像の人物姿勢を推定し、OpenPose互換のpose_keypointとbody_shape_keypointを出力する。動画フレームの解析・追跡と、参照画像に基づく人物ごとの体型比率調整にも対応するとREADMEに記載されている。RenderノードでOpenPose画像を生成で"
     },
     {
+      "name": "Home Diorama",
+      "genre": "3d-motion",
+      "url": "https://github.com/danderik88/home-diorama",
+      "repo": "danderik88/home-diorama",
+      "license": "unknown",
+      "stars": 31,
+      "language": "unknown",
+      "created": "2026-10-31",
+      "updated": "2026-11-01",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 10,
+      "size_kb": 45546,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは確認できず不明。READMEではカード自体は未公開と説明されており、掲載手順の実用性や再現性は独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132430418037051899"
+      ],
+      "fetched_at": "2026-12-26T17:28:47.842289+00:00",
+      "path": "entries/3d-motion/danderik88-home-diorama.md",
+      "summary": "Blenderで住宅の俯瞰画像をあらかじめ作成し、Home Assistantの状態に応じて画像を重ねるダッシュボードを構成する手順を解説。READMEによると、昼の太陽位置別、夜、照明、開いたドアなどの画像を用意し、天候や動く要素をカード上に描画する。カード自体は公開されていない。"
+    },
+    {
       "name": "Voxel Bouquet",
       "genre": "3d-motion",
       "url": "https://github.com/ghxfo/voxel-bouquet",
@@ -17349,6 +17380,37 @@
       "fetched_at": "2026-12-23T11:05:30.695400+00:00",
       "path": "entries/3d-motion/zhouyuan888888-dmf.md",
       "summary": "人物の動作とテキストを入力し、相手の3Dリアクションを生成する。著者はInterHumanとInterXの評価結果および生成例を掲載している。"
+    },
+    {
+      "name": "OpenWorld / Protocol Chaos",
+      "genre": "3d-motion",
+      "url": "https://github.com/chaos-xxl/protocol-chaos",
+      "repo": "chaos-xxl/protocol-chaos",
+      "license": "Apache-2.0",
+      "stars": 28,
+      "language": "JavaScript",
+      "created": "2026-12-08",
+      "updated": "2026-12-22",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 79510,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は「自分のリポジトリの情報」を使うと説明しているが、READMEの手順ではProtocol Chaos内の記録を選択する。READMEでは「procedural triangles」「モデルや画像テクスチャを使わない」という実装詳細を確認できないため、これらは未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132422850485080311"
+      ],
+      "fetched_at": "2026-12-26T17:34:16.284916+00:00",
+      "path": "entries/3d-motion/chaos-xxl-protocol-chaos.md",
+      "summary": "選択したProtocol Chaosの記録をもとに、ローカルでオフラインのWebページとして3Dシーンを生成する。READMEによると、アシスタントが記録をグループ化して場所や物体を特定し、最大のグループが地形、ほかの2グループが詳細に反映される。three.jsでシーンを描画する。記録の検索、表示の変更、マーカーの表"
     },
     {
       "name": "Rootcause",
@@ -43660,6 +43722,37 @@
       "summary": "MCP経由でエージェントがゲーム向けエフェクトを作成し、レンダープレビューを見ながら修正できます。ローカルのブラウザスタジオで既存エフェクトをプレビューし、スライダーや再生速度を調整してJSONとして保存できます。Flipbookやデータパッケージへのエクスポートに対応し、READMEではUnreal Engine 5"
     },
     {
+      "name": "Kinetic2D Skill",
+      "genre": "agent-framework",
+      "url": "https://github.com/leozanee/kinetic2d-skill",
+      "repo": "leozanee/kinetic2d-skill",
+      "stars": 30,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 79,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 1,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132437957315338287"
+      ],
+      "fetched_at": "2026-12-26T17:24:27.342547+00:00",
+      "path": "entries/agent-framework/leozanee-kinetic2d-skill.md",
+      "summary": "キャラクター画像から、レイヤー化したRGBA PNG、骨・メッシュ・物理・表情・口形・ループ動作を含むrig.json、Cubism互換のグループ化PSDを作るエージェント手順とスクリプトを提供する。READMEには、位置合わせ検査、レイヤー分割、リグ監査、Studioへの公開と書き出しの工程も掲載されている。これらの"
+    },
+    {
       "name": "Grok Bot Gateway",
       "genre": "agent-framework",
       "url": "https://github.com/dimpurr/grok-bot-gateway",
@@ -48378,6 +48471,24 @@
       ],
       "fetched_at": "2026-11-19T22:09:16.001037+00:00",
       "path": "articles/2026-11-06-author-ai-is-dramatically-accelerating-ai-research-right-now.md"
+    },
+    {
+      "name": "AI is writing the equivalent of the public internet every 15 days",
+      "genre": "article",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "published": "2026-11-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事自身が数値を概算とし、知識労働者の文章量や中国のトークン量など複数の仮定に依存すると説明している。公開Webの推計には元研究の広い信頼区間が引き継がれ、公開Web規模を上限側の2.5Qトークンと置く感度分析では「15日ごと」は「62日ごと」に変わる。2026年の値は実績確定値ではなく記事の推計。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132419212945818097"
+      ],
+      "fetched_at": "2026-12-26T17:34:26.001773+00:00",
+      "path": "articles/2026-11-14-author-ai-is-writing-the-equivalent-of-the-public-internet-every-15-days.md"
     },
     {
       "name": "AI news, Sunday, December 13, 2026 — OpenAIの拡張リーマン予想証明案とLean検査",
@@ -53303,6 +53414,24 @@
       "path": "articles/2026-12-23-author-cve-2024-47533-exploited-listed-by-vulncheck-kev.md"
     },
     {
+      "name": "CVE-2026-110355: imperia CMSのテンプレートインジェクション脆弱性",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-110355",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "CVE記録は公開日を2026-12-25、CVSS v4.0を9.2としている。一方、参照先のRCE Security advisoryは公開日を2026-10-20、CVSS v4を10.0としており、日付と評価値が一致しない。ここではCVE記録の値を採用し、評価の相違を留意点として記載。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136662638637748634"
+      ],
+      "fetched_at": "2026-12-26T17:21:00.880729+00:00",
+      "path": "articles/2026-12-25-author-cve-2026-110355-imperia-cms-572dc98541.md"
+    },
+    {
       "name": "CVE-2026-113346：UNIVERGE SV9100 UC Suiteの認証不備",
       "genre": "article",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-113346",
@@ -57927,6 +58056,24 @@
       "path": "articles/2026-11-13-author-end-to-end-4-bit-training.md"
     },
     {
+      "name": "Endesaの委託先への攻撃で顧客の本人確認・連絡先情報が流出",
+      "genre": "article",
+      "url": "https://cybersixt.com/originals/endesa-supplier-data-breach",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Endesaは委託先名と影響人数を公表していないと記事は記載。ポルトガルのMy Endesaポータルの件がスペインの事案と同じ委託先・事件かは確認されていない。記事内の事件情報は、顧客通知の報道・引用に基づく。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136646911415431524"
+      ],
+      "fetched_at": "2026-12-26T17:27:04.151736+00:00",
+      "path": "articles/2026-12-23-author-endesa.md"
+    },
+    {
       "name": "Environment-Aware Partial Charges for Relative Binding Free Energy Calculations",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.27101",
@@ -60134,6 +60281,24 @@
       ],
       "fetched_at": "2026-12-26T07:50:42.443674+00:00",
       "path": "articles/2026-12-15-author-gemini-for-mac-computer-use.md"
+    },
+    {
+      "name": "GeminiのNano Banana 3画像生成・編集機能",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はGeminiアプリの機能を説明するもので、投稿にあるAPIのモデルID・レイヤー分割・価格、Google FlowやAdobe・Figmaでの提供については確認していない。記事が述べる機能や効果はGoogleの説明であり、独立した実測結果ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/JiangLiuer222/status/2132448105341636614"
+      ],
+      "fetched_at": "2026-12-26T17:27:21.726238+00:00",
+      "path": "articles/2026-12-08-author-gemini-nano-banana-3.md"
     },
     {
       "name": "Geminiのサブスクで漫画化から音声・BGM・サムネイルまで制作する手順",
@@ -62498,6 +62663,24 @@
       ],
       "fetched_at": "2026-11-18T21:09:55.391054+00:00",
       "path": "articles/2026-09-30-author-how-to-set-up-claude.md"
+    },
+    {
+      "name": "How to tell whether AI is safe",
+      "genre": "article",
+      "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52?shareType=nongift",
+      "published": "2026-12-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "FT記事本文は取得できず、内容の確認はFTが検索結果に表示した要約と著者公式サイトの掲載情報に限られる。詳細な論証や記事中の根拠は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/alfredplpl/status/2132438157174137304"
+      ],
+      "fetched_at": "2026-12-26T17:21:59.887387+00:00",
+      "path": "articles/2026-12-12-author-how-to-tell-whether-ai-is-safe-c18d744859.md"
     },
     {
       "name": "How to use First Principles Thinking to solve any problem",
@@ -69071,6 +69254,24 @@
       "path": "articles/2026-11-27-author-nablapo-ultra-efficient-policy-optimization-through-environment-gradients.md"
     },
     {
+      "name": "Nano Banana 3 brings precise creative control to your images",
+      "genre": "article",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるAPIの解像度別料金とBatch半額の数値は、今回確認した公式料金資料から対象モデルに結び付けて確認できなかったため記載対象外。Google公式記事は機能を説明しているが、独立した実機検証や再現性の確認は行っていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/JiangLiuer222/status/2132448105341636614"
+      ],
+      "fetched_at": "2026-12-26T17:27:21.553511+00:00",
+      "path": "articles/2026-12-08-author-nano-banana-3-brings-precise-creative-control-to-your-images.md"
+    },
+    {
       "name": "Nano Banana 3とAIエージェントでLive2D風モデルを作る手順",
       "genre": "article",
       "url": "https://x.com/SushiNFTart/status/2133526342532817001",
@@ -74392,6 +74593,24 @@
       "path": "articles/2026-11-08-author-shizuku-duplex-full-duplex.md"
     },
     {
+      "name": "Shotcut「Subtitles > Speech To Text」",
+      "genre": "article",
+      "url": "https://forum.shotcut.org/pub/speech-to-text-subtitles",
+      "published": "2024-10-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。実用性・再現性は未確認。記事は字幕の開始時刻が早まる場合や認識誤りがあると説明している。日本語を選択する具体的な操作は本文で確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/portfit_jp/status/2132446345457733977"
+      ],
+      "fetched_at": "2026-12-26T17:22:15.929547+00:00",
+      "path": "articles/2024-10-31-author-shotcut-subtitles-speech-to-text.md"
+    },
+    {
       "name": "Sierra Releases Poppy 1.0 With Shopify and Meta Muse Support",
       "genre": "article",
       "url": "https://www.unite.ai/sierra-releases-poppy-1-0-with-shopify-and-meta-muse-support/",
@@ -79642,6 +79861,24 @@
       "path": "articles/2026-12-14-author-zotero-mcp-server-0.18.1.md"
     },
     {
+      "name": "[Ace Music Flash v1] Come Jet Away With Me",
+      "genre": "article",
+      "url": "https://reddit.com/r/StableDiffusion/comments/1yjgu4s/ace_music_flash_v1_come_jet_away_with_me",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified。投稿者の環境での生成結果・再現性は未確認。OpenCodeの標準パイプラインや知識ベースの内容、各モデルの役割・設定の詳細は投稿内で十分に示されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132447323762421876"
+      ],
+      "fetched_at": "2026-12-26T17:23:11.017136+00:00",
+      "path": "articles/2026-12-13-author-ace-music-flash-v1-come-jet-away-with-me.md"
+    },
+    {
       "name": "[Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud",
       "genre": "article",
       "url": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325",
@@ -82103,6 +82340,24 @@
       "path": "articles/2026-12-21-author-ec.md"
     },
     {
+      "name": "フジッコ通信販売サイトへの不正アクセスと個人情報漏えいに関する公式発表",
+      "genre": "article",
+      "url": "https://www.fujicco.co.jp/upload/pr_261225.pdf",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "原因と侵入経路は調査中。2,434,597件は人数ではなくデータ件数で、実際に取得された項目・件数および対象人数は確認中。カード情報等は不正参照が確認された一方、外部への持ち出し記録は見つかっていないとされ、実際に閲覧されたかも確認中。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136646911415431524"
+      ],
+      "fetched_at": "2026-12-26T17:23:58.095968+00:00",
+      "path": "articles/2026-12-25-author-6e27594a.md"
+    },
+    {
       "name": "フルデュプレックスなモデルでAITuber同士の掛け合い動画を作ってみよう",
       "genre": "article",
       "url": "https://developers.cyberagent.co.jp/blog/archives/68429/",
@@ -83272,6 +83527,24 @@
       "path": "articles/2026-11-14-author-d2f62557.md"
     },
     {
+      "name": "国土交通省メールシステムへの不正アクセスと個人情報漏えいの可能性について",
+      "genre": "article",
+      "url": "https://www.mlit.go.jp/report/press/joho02_hh_000008.html",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象となる個人情報の項目・件数、原因、実際の漏えいの有無は発表時点で未確定。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136646911415431524"
+      ],
+      "fetched_at": "2026-12-26T17:25:17.870171+00:00",
+      "path": "articles/2026-12-25-author-2ec8a1bb.md"
+    },
+    {
       "name": "国産LLM、edama-petit-0.1-31b-a3bを試す。ここまでできるなら先がたのしみ",
       "genre": "article",
       "url": "https://nowokay.hatenablog.com/entry/2026/12/22/150339",
@@ -84009,6 +84282,24 @@
       ],
       "fetched_at": "2026-12-21T21:30:05.113007+00:00",
       "path": "articles/2026-12-21-author-fbfa8123.md"
+    },
+    {
+      "name": "新潟大学「スーパー英語 Academic Express 3」への不正アクセスと個人情報漏えいのおそれ",
+      "genre": "article",
+      "url": "https://www.niigata-u.ac.jp/news/2026/1312237/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "大学は利用者情報のデータベースから不正に読み出された痕跡を確認していない一方、漏えいの可能性を完全には否定できないとしている。列挙された情報が実際に漏えいしたことは確認されていない。再開は発表時点での予定。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136646911415431524"
+      ],
+      "fetched_at": "2026-12-26T17:24:42.597692+00:00",
+      "path": "articles/2026-12-25-author-academic-express-3.md"
     },
     {
       "name": "日本のクリエイティブコミュニティとともに、責任あるAIをつくる取り組み",
@@ -132602,6 +132893,37 @@
       "fetched_at": "2026-12-23T22:40:11.542180+00:00",
       "path": "entries/finance-quant/guillemustafa-ux-ict-sweep-mss-fvg.md",
       "summary": "TradingViewのPine Script v6戦略。流動性スイープ、MSS、FVGを段階的に判定し、指値エントリー、損切り、目標、日次損失ロック、時刻指定の決済をモデル化する。Webhook向けJSONアラートを出力する。注文重複防止やポジション同期は外部サーバー側の役割とされる。"
+    },
+    {
+      "name": "B-Xtrender Multi-Timeframe",
+      "genre": "finance-quant",
+      "url": "https://github.com/kratos-stack/bxtrender-multi-timeframe",
+      "repo": "kratos-stack/bxtrender-multi-timeframe",
+      "license": "MIT",
+      "stars": 4,
+      "language": "unknown",
+      "created": "2025-08-04",
+      "updated": "2025-08-04",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 29,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文はPine Script v6と主張するが、対象リポジトリのREADMEはv5と記載。 READMEが説明するシグナルの有効性や取引手法は独立検証されていない。投稿文のPine Script v6という主張はREADMEのv5表記と食い違う。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/_zheergen/status/2132429121389043962"
+      ],
+      "fetched_at": "2026-12-26T17:32:51.524267+00:00",
+      "path": "entries/finance-quant/kratos-stack-bxtrender-multi-timeframe.md",
+      "summary": "READMEによると、TradingView上で現在のチャート時間足から指定した時間足のB-Xtrenderを分析し、短期・長期のオシレーター、T3平滑化、反転シグナルを表示する。期間などのパラメータを変更できる。READMEは短期オシレーターをEMA差分のRSI、長期トレンドを単一EMAのRSIと説明している。シグナ"
     },
     {
       "name": "Index Breadth",
@@ -198489,6 +198811,37 @@
       "summary": "BloodはネイティブコードとWebAssemblyにコンパイルするシステムプログラミング言語。READMEは、ガベージコレクタなしのコンパイル時所有権検査、プロパティベーステスト、有限モデルのモデル検査、構造化並行処理、コンパイル時コード生成を説明している。リポジトリにはUI、SQL、HTTPなどのライブラリも含まれ"
     },
     {
+      "name": "Sourcery",
+      "genre": "other",
+      "url": "https://github.com/krzysztofzablocki/Sourcery",
+      "repo": "krzysztofzablocki/Sourcery",
+      "license": "MIT",
+      "stars": 8032,
+      "language": "Swift",
+      "created": "2016-12-11",
+      "updated": "2026-12-07",
+      "forks": 631,
+      "open_issues": 95,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 14,
+      "size_kb": 58925,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには利用者数や開発時間の節約など作者側の主張があるが、独立した検証は確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132437458516353516"
+      ],
+      "fetched_at": "2026-12-26T17:31:29.557854+00:00",
+      "path": "entries/other/krzysztofzablocki-sourcery.md",
+      "summary": "Swiftソースを解析し、テンプレートを使って定型コードを生成する。READMEではEquality/Hashing、enum cases、lenses、mocks/stubs、Codable関連などを用途として挙げている。"
+    },
+    {
       "name": "Stride",
       "genre": "other",
       "url": "https://github.com/stride3d/stride",
@@ -225292,6 +225645,37 @@
       "fetched_at": "2026-12-17T04:32:27.483768+00:00",
       "path": "entries/other/obsidianmd-obsidian-developer-docs.md",
       "summary": "Obsidian開発者向けドキュメントのVaultを提供する。READMEはホスト版として https://docs.obsidian.md/ を案内している。"
+    },
+    {
+      "name": "人间防骗指南",
+      "genre": "other",
+      "url": "https://github.com/QERSSD/HowToAvoidScams",
+      "repo": "QERSSD/HowToAvoidScams",
+      "license": "unknown",
+      "stars": 581,
+      "language": "HTML",
+      "created": "2026-10-19",
+      "updated": "2026-12-07",
+      "forks": 63,
+      "open_issues": 4,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 41,
+      "size_kb": 20564,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文の405篇・1,601件・刑責フィルター144篇という記載に対し、READMEは470篇・1,859件・181篇と記載。集計時点や条件の差は確認できない。 投稿文は405篇・1,601件・刑責フィルター144篇と述べるが、添付READMEは470篇・1,859件・181篇と記載。対象時点や集計条件の説明はREADME内で確認できないため、掲載数はREADMEの記載として扱う。防犯・法律上の説明や効果は独立検証していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Ryrenz/status/2124322481154503117"
+      ],
+      "fetched_at": "2026-12-26T17:30:06.037464+00:00",
+      "path": "entries/other/qerssd-howtoavoidscams.md",
+      "summary": "READMEの説明では、詐欺事例を分類して読むためのガイドに加え、45問の生活自查、詐欺を題材にしたゲーム、PDF・EPUB・Anki牌组などを提供。オフライン用の単一HTML版は検索、分類フィルター、記事への移動に対応すると記載されている。"
     },
     {
       "name": "KIKUmap",
@@ -255339,6 +255723,37 @@
       "fetched_at": "2026-11-17T02:24:05.373003+00:00",
       "path": "entries/rag/infiniflow-ragflow.md",
       "summary": "文書の知識抽出とテンプレートベースのチャンク分割、文書・データセット単位の知識コンパイル、複数段階の検索、根拠参照と引用の提示、複数形式のデータ取り込みを提供するとREADMEに記載されています。出典: https://github.com/infiniflow/ragflow#-key-features"
+    },
+    {
+      "name": "Elasticsearch",
+      "genre": "rag",
+      "url": "https://github.com/elastic/elasticsearch",
+      "repo": "elastic/elasticsearch",
+      "license": "unknown",
+      "stars": 79630,
+      "language": "Java",
+      "created": "2010-02-08",
+      "updated": "2026-12-26",
+      "forks": 26095,
+      "open_issues": 6952,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1954523,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのDocker手順はローカル開発・テスト用で、本番環境向けではない。手順には1か月のトライアルライセンス後にBasicへ移行する旨がある。リポジトリのライセンスは取得済み情報で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2132423352492958155"
+      ],
+      "fetched_at": "2026-12-26T17:34:03.181847+00:00",
+      "path": "entries/rag/elastic-elasticsearch.md",
+      "summary": "全文検索、ログやメトリクスの検索、集計分析、ベクトル検索に使える分散検索・分析エンジン。READMEは本番規模のワークロード、近リアルタイム検索、生成AIアプリケーションやRAGでの利用を用途として説明している。これらはREADMEに記載された機能・用途であり、個別環境での性能実測ではない。"
     },
     {
       "name": "AnythingLLM",
