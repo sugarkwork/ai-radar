@@ -1,5 +1,5 @@
 {
-  "count": 9358,
+  "count": 9375,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -19745,6 +19745,37 @@
       "summary": "READMEによると、RTAB-Mapでステレオ画像とLiDARを利用し、DB、2D占有格子、PCDを出力する。同一地図を用いたコールドスタートの自己位置推定と、PCD / 3D-BBSによる大域的な再位置推定を提供する。経路計画や障害物回避は本モジュールの提供機能として示されておらず、下流のナビゲーション系と連携する"
     },
     {
+      "name": "Dirtflow",
+      "genre": "3d-motion",
+      "url": "https://github.com/IvanBanny/dirtflow-v0",
+      "repo": "IvanBanny/dirtflow-v0",
+      "license": "Apache-2.0",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-11-06",
+      "updated": "2026-11-24",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 2800,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは学習用コーパスは再配布されないと説明されています。初回実行時にHugging Faceから9.3 GBの重み・モデル素材を取得します。実機での動作や生成品質は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133132530224112121"
+      ],
+      "fetched_at": "2026-12-26T02:58:56.238187+00:00",
+      "path": "entries/3d-motion/ivanbanny-dirtflow-v0.md",
+      "summary": "テキスト指示とMinecraftワールドのブロック情報から、建築物の生成や選択領域の編集を行うモデルの実装・学習コードです。READMEによると、64×64×64のグリッドに選択範囲と周辺情報を載せ、構造生成とブロック状態生成の2段階で出力します。サンプラーは予測後に選択範囲外の元ブロックを戻します。"
+    },
+    {
       "name": "Forma Studio · Web Blender",
       "genre": "3d-motion",
       "url": "https://github.com/ugnoguchigxp/web-blender",
@@ -22278,6 +22309,24 @@
       "risk_notes": "配布元の独自SAM Licenseと手動承認ゲート、元映像の人物の同意・プライバシーに注意。UI比較映像は精度・一貫性の独立測定ではない。 当方でインストール・推論・生成・ベンチ再現はしていない。",
       "published": "2026-11-08",
       "path": "articles/2026-11-09-https-x.com-l_arch_01-status-2119383964167409667.md"
+    },
+    {
+      "name": "SAM 3D-Video: Temporally Coherent Online Object Reconstruction",
+      "genre": "3d-motion",
+      "url": "https://arxiv.org/abs/2612.12129",
+      "published": "2026-12-07",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文に記載された比較結果・効果は著者らの報告で、独立実測ではありません。実用上の再現性は未確認です。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133140074762224066"
+      ],
+      "fetched_at": "2026-12-26T02:54:00.819402+00:00",
+      "path": "articles/2026-12-07-author-sam-3d-video-temporally-coherent-online-object-reconstruction.md"
     },
     {
       "name": "SC-GS: Sparse-Controlled Gaussian Splatting for Editable Dynamic Scenes",
@@ -36591,6 +36640,37 @@
       "summary": "Claude Code、Codex、Antigravity、GrokからDSHエージェントへ作業を振り分け、ホスト側ではネイティブなサブエージェントとして進捗を表示する。MCPツールでワーカーを起動し、flash/pro tier、effort、tier policy、失敗時の昇格再試行を設定できる。DSHハブ経由また"
     },
     {
+      "name": "OpenSkydive",
+      "genre": "agent-framework",
+      "url": "https://github.com/Steelman-Labs/open-skydive",
+      "repo": "Steelman-Labs/open-skydive",
+      "license": "Apache-2.0",
+      "stars": 219,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-19",
+      "forks": 25,
+      "open_issues": 7,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 396,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿はOpenAI Skydiveを「$500」とするが、対象リポジトリのREADMEは「no $200 subscription required」と記載している。投稿の金額主張と公式READMEの記述が食い違う。 投稿はOpenAI Skydiveを「$500」と表現するが、公式READMEは「no $200 subscription」と記載しており、金額が一致しない。投稿の「25言語・ロシア語対応」はParakeetの特定チェックポイント（mlx-community/parakeet-tdt-0.6b-v3）での説明で、README記載の既定チェックポイントは英語対応。公式READMEの記載を確認したもので、実機での動作や効果は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2133137599933956239"
+      ],
+      "fetched_at": "2026-12-26T02:53:20.885916+00:00",
+      "path": "entries/agent-framework/steelman-labs-open-skydive.md",
+      "summary": "Macで音声指示を受け、OpenAI互換のResponses APIエンドポイントに接続したLLMが計画し、Dexter-1 VLAがマウス操作を実行する。Dexter-1なしではピクセル座標でクリックする。Escapeキー2回で中断でき、不可逆操作には承認を求めるとREADMEに記載。"
+    },
+    {
       "name": "deepseek-harness-jev",
       "genre": "agent-framework",
       "url": "https://github.com/luobosibing2/dsh-jev-plugin",
@@ -45817,6 +45897,24 @@
       "path": "articles/2026-11-28-author-artexpot-the-honeypots-that-hack-artex-back.md"
     },
     {
+      "name": "ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2612.20635",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成データセット、BDLコード、アセット生成パイプライン、TINKERベンチマーク、インタラクティブビューアは、確認時点の公式GitHub READMEで公開予定と記載されている。論文・プロジェクトページに記された性能値は著者らの評価報告であり、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133155185115734350"
+      ],
+      "fetched_at": "2026-12-26T02:53:10.232427+00:00",
+      "path": "articles/2026-12-13-author-artilogic-manual-grounded-generation-of-3d-appliances-with-physically-executable.md"
+    },
+    {
       "name": "Artificial Analysis releases Intelligence Index v5.1",
       "genre": "article",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ynwwtw/artificial_analysis_releases_intelligence_index/",
@@ -46600,6 +46698,24 @@
       ],
       "fetched_at": "2026-12-11T15:15:37.733591+00:00",
       "path": "articles/2026-11-08-author-blender-ai-filmmaking-experiments.md"
+    },
+    {
+      "name": "Blender on Tablet: Path to Release",
+      "genre": "article",
+      "url": "https://code.blender.org/2026/11/tablet-path-to-release/",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は計画と試作案を説明するもので、安定版の提供時期や各機能の完成・実用性は確認されていない（unverified）。記事は初期段階ではキーボード・マウス等の接続を想定し、タッチ・ペン対応は後続と記載。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2123816140917047727"
+      ],
+      "fetched_at": "2026-12-26T03:01:38.044569+00:00",
+      "path": "articles/2026-11-18-author-blender-on-tablet-path-to-release.md"
     },
     {
       "name": "Blender アドオン Dynamic Fire、火元と広がり方を決めてメッシュを燃やす手順と調整項目",
@@ -58090,6 +58206,24 @@
       "path": "articles/2026-11-19-michael-friedman-let-gemini-tackle-repetitive-chores-on-your-mac.md"
     },
     {
+      "name": "Let a classifier pick your AI model: routing with Microsoft Decision-1",
+      "genre": "article",
+      "url": "https://dev.to/expecho/let-a-classifier-pick-your-llm-model-routing-with-microsoft-decision-1-l85",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified: 記事内のAgent42実装や分類精度・遅延・費用対効果は独立検証していない。記事が示す遅延や効果は著者の報告・説明であり、再現性や実環境での有効性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Peter_Bons/status/2133137889957409224"
+      ],
+      "fetched_at": "2026-12-26T02:52:22.672686+00:00",
+      "path": "articles/2026-12-09-author-let-a-classifier-pick-your-ai-model-routing-with-microsoft-decision-1.md"
+    },
+    {
       "name": "LibVNCServer の Tight エンコーダーにおけるヒープ破壊",
       "genre": "article",
       "url": "https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4",
@@ -58895,6 +59029,24 @@
       ],
       "fetched_at": "2026-12-24T09:24:27.561203+00:00",
       "path": "articles/2026-11-19-author-mac-phosphene-minimax-h3.md"
+    },
+    {
+      "name": "Making Claude Science easier to use and share",
+      "genre": "article",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "紹介された研究事例の数値・成果はAnthropicによる記述として掲載。今回、個別の研究資料による独立検証はしていない。実用・再現性も独立確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2133132546825486574"
+      ],
+      "fetched_at": "2026-12-26T02:52:56.556892+00:00",
+      "path": "articles/2026-12-15-author-making-claude-science-easier-to-use-and-share.md"
     },
     {
       "name": "Making Local LLMs Usable on 8GB GPUs",
@@ -66704,6 +66856,24 @@
       "path": "articles/2026-12-02-author-tencent-cloud-tokenhub.md"
     },
     {
+      "name": "Tencent Hyチームと姚顺雨によるHy4／Hy4 Flash AMA",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y15w4a/tencent_hy_team_shunyu_yao_here_ask_us_anything/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク結果やモデルの効果に関する記述は、AMA内のチームまたは参加者による報告であり、この確認では独立に検証していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2123815206270927153"
+      ],
+      "fetched_at": "2026-12-26T03:01:20.627438+00:00",
+      "path": "articles/2026-11-20-author-tencent-hy-hy4-hy4-flash-ama.md"
+    },
+    {
       "name": "Tencent: 米国のGPU遠隔アクセス規制が中国のAI開発に与える影響",
       "genre": "article",
       "url": "https://assets.theregister.com/2026/11/19/2026/?td=keepreading",
@@ -66754,6 +66924,24 @@
       ],
       "fetched_at": "2026-12-24T02:29:32.102427+00:00",
       "path": "articles/2026-11-11-author-termination-lag-coding-agents-solve-early-but-stop-late.md"
+    },
+    {
+      "name": "Tesla Shows New Tap-to-Park Feature Coming With FSD v15.2",
+      "genre": "article",
+      "url": "https://driveteslacanada.ca/news/tesla-fsd-v15-2-reality-view-tap-to-park/",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-12-24時点の予告を報じたもの。記事中のAI4（HW4）車への提供時期はDrive TeslaによるPhil Duanの説明の報道で、地域別の提供状況や実際の動作・展開完了は確認できていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/masahirochaen/status/2136583298692661384"
+      ],
+      "fetched_at": "2026-12-26T02:55:22.039231+00:00",
+      "path": "articles/2026-12-24-author-tesla-shows-new-tap-to-park-feature-coming-with-fsd-v15.2.md"
     },
     {
       "name": "Tessera: Unlocking Heterogeneous GPUs through Kernel-Granularity Disaggregation",
@@ -73010,6 +73198,24 @@
       ],
       "fetched_at": "2026-12-23T19:01:43.227734+00:00",
       "path": "articles/2026-11-25-author-ai-claude-code.md"
+    },
+    {
+      "name": "動画編集で使える、読みやすい字幕のルール",
+      "genre": "article",
+      "url": "https://x.com/midori_tatsuta/status/2130652992609374452",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "字幕ルールの有効性や読みやすさへの効果は独立検証されていない。投稿内の提案として扱う。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2133151441120629159"
+      ],
+      "fetched_at": "2026-12-26T02:57:35.054835+00:00",
+      "path": "articles/2026-12-09-author-4671383e.md"
     },
     {
       "name": "北京でロボットのコーヒーを注文。9元の一杯はどこから出てくる？",
@@ -136033,6 +136239,27 @@
       "summary": "Web上の動画、音声、写真、GIFを保存するためのサービス。"
     },
     {
+      "name": "i8K影视导航",
+      "genre": "link-service",
+      "url": "https://i8k.tv/",
+      "pricing": "free",
+      "pricing_detail": "公式ページは「免费分享」と説明。個別のリンク先では料金や利用条件が異なる可能性があり、本ページでは確認していない。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載先は第三者サイトで、リンク先の内容・利用条件は本ページでは確認していない。投稿文のオンライン再生・网盘・磁力の各方式を、掲載先全体の機能として独立確認したわけではない。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Manorgw/status/2133139822923428038"
+      ],
+      "fetched_at": "2026-12-26T03:04:33Z",
+      "path": "links/link-service/i8k.tv-i8k.md",
+      "summary": "映画・ドラマ・アニメなどの外部サイトを分類して探せる影视ナビゲーションサイト。"
+    },
+    {
       "name": "n8n",
       "genre": "link-service",
       "url": "https://n8n.io/",
@@ -139825,6 +140052,37 @@
       "fetched_at": "2026-12-07T06:40:39.832955+00:00",
       "path": "entries/mcp-server/andrewngcanton-gif-mcp-superassistant-g.md",
       "summary": "公式READMEによると、Geminiウェブ版またはGoogle AI StudioとMCPサーバーを接続するChrome拡張。MCPサーバーのツール呼び出しをウェブ上のAIとの会話に組み込み、作者は複数回のツール利用を通じた読み取り・編集・ビルド・テストの一連の作業に対応すると説明している。WebCodexを接続する"
+    },
+    {
+      "name": "bambu-printer-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/DMontgomery40/bambu-printer-mcp",
+      "repo": "DMontgomery40/bambu-printer-mcp",
+      "license": "GPL-2.0",
+      "stars": 553,
+      "language": "TypeScript",
+      "created": "2026-03-16",
+      "updated": "2026-12-25",
+      "forks": 94,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9211,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2123808592784494909"
+      ],
+      "fetched_at": "2026-12-26T02:52:28.130593+00:00",
+      "path": "entries/mcp-server/dmontgomery40-bambu-printer-mcp.md",
+      "summary": "READMEでは、Bambu Labプリンターの制御、STLファイルの操作、3MF印刷ワークフローをMCP互換クライアントから扱えると説明している。機能にはモデルのスケール・回転・ベッドへの配置、スライス、印刷状況や温度の確認、ジョブの一時停止・再開、AMS在庫とのフィラメント照合が含まれる。"
     },
     {
       "name": "trip-deals",
@@ -160319,6 +160577,37 @@
       "fetched_at": "2026-12-23T02:58:01.987271+00:00",
       "path": "entries/other/sveltejs-svelte.md",
       "summary": "宣言的なコンポーネントを効率的なJavaScriptに変換し、DOMを更新するWebアプリケーション開発用コンパイラ。DOMを「surgically updates」すると公式READMEは説明しています。"
+    },
+    {
+      "name": "ChinaTextbook",
+      "genre": "other",
+      "url": "https://github.com/TapXWorld/ChinaTextbook",
+      "repo": "TapXWorld/ChinaTextbook",
+      "license": "unknown",
+      "stars": 86210,
+      "language": "unknown",
+      "created": "2020-01-05",
+      "updated": "2026-10-26",
+      "forks": 19602,
+      "open_issues": 139,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 43543918,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには教材を集約して公開する意図と「开源」との説明がありますが、リポジトリのライセンスは確認できず、各教材の権利・再配布条件もREADMEからは確認できません。利用・再配布前に個別の条件を確認してください。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2133132021501153642"
+      ],
+      "fetched_at": "2026-12-26T02:57:29.254638+00:00",
+      "path": "entries/other/tapxworld-chinatextbook.md",
+      "summary": "READMEから、小学校・中学校・高校・大学の数学教材などをPDFで参照できます。50MBを超えて分割されたPDFについて、同じフォルダに置いたWindows用結合プログラムを実行して結合する手順も案内されています。"
     },
     {
       "name": "LLM Course — Maxime Labonne",
@@ -194658,6 +194947,37 @@
       "summary": "Home Assistantから、SmartThingsアプリに対応するSamsung家電を家庭内ネットワーク経由で操作・監視する。READMEでは洗濯機、乾燥機、冷蔵庫、エアコン、オーブンなどを挙げ、電源、運転モード、開始・一時停止・停止、温度、残り時間、ドア状態、エネルギー使用量など、家電が報告する情報に応じた操作"
     },
     {
+      "name": "Drawpile",
+      "genre": "other",
+      "url": "https://github.com/drawpile/Drawpile",
+      "repo": "drawpile/Drawpile",
+      "license": "GPL-3.0",
+      "stars": 1378,
+      "language": "C",
+      "created": "2010-11-02",
+      "updated": "2026-12-25",
+      "forks": 166,
+      "open_issues": 140,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 73986,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2133140092437074168"
+      ],
+      "fetched_at": "2026-12-26T02:50:56.335639+00:00",
+      "path": "entries/other/drawpile-drawpile.md",
+      "summary": "同じキャンバス上で他の人と一緒に描画、ペイント、アニメーション制作ができる。"
+    },
+    {
       "name": "Spectral.js",
       "genre": "other",
       "url": "https://github.com/rvanwijnen/spectral.js",
@@ -200863,6 +201183,37 @@
       "fetched_at": "2026-12-21T16:16:15.084871+00:00",
       "path": "entries/other/wyzowl-sfx-kit.md",
       "summary": "READMEによると、320種類のオリジナル効果音を収録。効果音はすべてWAV、48 kHz、24-bitで、合計67 MB。カテゴリ別に閲覧でき、各音声には用途、避ける用途、タグ、長さ、同期点、音量などの情報が付属します。"
+    },
+    {
+      "name": "HomeLab OS",
+      "genre": "other",
+      "url": "https://github.com/imetn/homelab-os",
+      "repo": "imetn/homelab-os",
+      "license": "unknown",
+      "stars": 693,
+      "language": "Go",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "forks": 71,
+      "open_issues": 8,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 2758,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "作者は自身の機器構成でのみ完全に検証したと記載しており、他のハードウェアやネットワークでの適合性は未確認。MITNC-1.0はREADME記載の独自条件付きライセンスで、Anthropicおよび関連会社への許諾を除外すると説明されている。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2136442755777786027"
+      ],
+      "fetched_at": "2026-12-26T02:51:45.572491+00:00",
+      "path": "entries/other/imetn-homelab-os.md",
+      "summary": "各ネットワークポートや端末のリアルタイム通信速度・遅延、Wi-Fi情報、ネットワークトポロジー、端末の通信停止・速度制限・スケジュール・日次上限、Mihomoのポリシーグループとノード計測、端末・国別プロキシ通信量、回線・LAN・プロキシの速度測定、ストレージ・Samba・Docker管理を提供するとREADMEに記載"
     },
     {
       "name": "MSnip",
@@ -219536,6 +219887,30 @@
       "fetched_at": "2026-12-22T23:50:34Z",
       "path": "models/other/cbncbn-deepseek-v4.1-flash-1214-oq2.5e-mtp-lessthink.md",
       "summary": "作者は、DeepSeek-V4.1-Flash-1214の2.5-bit MLX量子化モデルの重みを直接編集し、推論時の過剰な自己反省を抑える試みとして公開しています。ベンチマークのトークン削減率や性能への影響は作者の報告であり、独立実測ではありません。"
+    },
+    {
+      "name": "Dirtflow v0",
+      "genre": "other",
+      "url": "https://huggingface.co/IvanBanny/dirtflow-v0",
+      "model": "IvanBanny/dirtflow-v0",
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 3,
+      "created": "2026-11-06",
+      "updated": "2026-11-06",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2133132530224112121"
+      ],
+      "fetched_at": "2026-12-26T02:58:24Z",
+      "path": "models/other/ivanbanny-dirtflow-v0.md",
+      "summary": "テキスト、観測済みブロック、編集範囲、読み取り専用の周辺コンテキストを条件に、Minecraftの建築を生成・編集する2段階モデル。形状を生成した後、候補位置に完全なブロック状態を割り当てる。build/replace、complete、repair、materialsの各タスクに対応するとモデルカードに記載されている"
     },
     {
       "name": "Edama Petit 0.1 31B A3B Roleplay JA W4A8",
@@ -244806,6 +245181,37 @@
       "fetched_at": "2026-11-24T00:31:22.124448+00:00",
       "path": "entries/video-gen/stdstu12-yume.md",
       "summary": "テキスト、画像、動画を入力にしたインタラクティブな世界生成を目指すプロジェクト。READMEには、画像からの動画生成、テキスト条件付き動画生成、長尺動画生成、動画DiTの学習・蒸留、実世界のカメラ軌跡をキーボード操作へ変換するデータセット処理コードが記載されている。5Bモデルによるテキストから動画生成では、重みを配置し"
+    },
+    {
+      "name": "ComfyUI-MiniMax-H3-Turbo",
+      "genre": "video-gen",
+      "url": "https://github.com/Larryvrh/ComfyUI-MiniMax-H3-Turbo",
+      "repo": "Larryvrh/ComfyUI-MiniMax-H3-Turbo",
+      "license": "Apache-2.0",
+      "stars": 648,
+      "language": "Python",
+      "created": "2026-08-06",
+      "updated": "2026-08-14",
+      "forks": 52,
+      "open_issues": 18,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 6022,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は首尾フレーム入力、外側パネル調整、3通りの利用方法を備えた一体型ワークフローとして説明しているが、対象リポジトリのREADMEは公式t2v/i2vワークフローへ2ノードを追加する方式を案内する。READMEが案内する同梱JSONはt2v用で、投稿文の一体型JSONの内容は確認できない。 投稿文が説明する首尾フレーム入力、外側パネルでの調整、3通りの利用方法、5個のモデルファイルを含む一体型ワークフローは、このリポジトリのREADMEでは確認できない。READMEが案内するのは公式t2v/i2vワークフローに2ノードを追加する方式で、example_workflows内のJSONはt2v用。投稿文記載のJSON配布先の内容・条件も未確認。生成品質・VRAM要件の記述はREADMEにあるが、独立実測は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/octopusaia/status/2123784428053041480"
+      ],
+      "fetched_at": "2026-12-26T02:55:16.298784+00:00",
+      "path": "entries/video-gen/larryvrh-comfyui-minimax-h3-turbo.md",
+      "summary": "MiniMax-H3向けTurbo LoRAノードとTurbo SamplerノードをComfyUIに追加し、公式H3のtext-to-videoおよびimage-to-videoワークフローで使う方法をREADMEが説明する。READMEには同期音声、推奨4〜8 sampling steps、4 stepsで大きく速"
     },
     {
       "name": "ClipsAI",
