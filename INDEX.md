@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 9694 件 — リポジトリ 6337, リンク集 265, 記事 2422, モデル 650, プロンプト 20 / ⚑ 要確認 8257 件
+収録 9708 件 — リポジトリ 6351, リンク集 265, 記事 2422, モデル 650, プロンプト 20 / ⚑ 要確認 8269 件
 
-## リポジトリ（6337）
+## リポジトリ（6351）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1998）
+### その他（2008）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -457,6 +457,7 @@
 | [Git Plugin for Obsidian](entries/other/vinzent03-obsidian-git.md) ⚑ | 12,302 | 678 | 週次 | 16 | 2026-11-19 | 2026-11-20 | 2026-12-26 | MIT |
 | [Kavita](entries/other/kareadita-kavita.md) ⚑ | 12,274 | 717 | 毎日 | 21 | 2026-12-10 | 2026-12-10 | 2026-12-26 | GPL-3.0 |
 | [OpenRefine](entries/other/openrefine-openrefine.md) ⚑ | 12,234 | 2,237 | 毎日 | 37 | 2026-12-15 | 2026-12-16 | 2026-12-26 | BSD-3-Clause |
+| [Klipper](entries/other/klipper3d-klipper.md) ⚑ | 12,220 | 6,005 | 週次 | 17 | 2026-12-23 | 2026-12-26 | 2026-12-26 | GPL-3.0 |
 | [Disc Image Studio](entries/other/jiafeimiao-k-cat-discimagestudio.md) ⚑ | 12,212 | 489 | 毎日 | 47 | 2026-12-20 | 2026-12-22 | 2026-12-26 | GPL-3.0 |
 | [kepler.gl](entries/other/keplergl-kepler.gl.md) ⚑ | 12,169 | 1,971 | 毎日 | 100+ | 2026-12-25 | 2026-12-25 | 2026-12-26 | MIT |
 | [Presenton](entries/other/presenton-presenton.md) ⚑ | 12,104 | 1,818 | 毎日 | 34 | 2026-11-23 | 2026-12-01 | 2026-12-26 | Apache-2.0 |
@@ -560,6 +561,7 @@
 | [TotK Recomp](entries/other/valentderah-totk-pc-recomp.md) ⚑ | 9,254 | 736 | 毎日 | 100+ | 2026-12-17 | 2026-12-18 | 2026-12-26 | MIT |
 | [Anytype Desktop](entries/other/anyproto-anytype-ts.md) ⚑ | 9,241 | 620 | 毎日 | 87 | 2026-12-17 | 2026-12-24 | 2026-12-26 | unknown |
 | [Depth Anything V2](entries/other/depthanything-depth-anything-v2.md) | 9,218 | 950 | 停滞 | 0 | 2026-03-24 | 2026-11-25 | 2026-12-26 | Apache-2.0 |
+| [Olive Video Editor](entries/other/olive-editor-olive.md) ⚑ | 9,179 | 626 | 停滞 | 0 | 2024-12-05 | 2026-12-26 | 2026-12-26 | GPL-3.0 |
 | [Webstudio](entries/other/webstudio-is-webstudio.md) ⚑ | 9,170 | 1,639 | 毎日 | 57 | 2026-11-13 | 2026-11-14 | 2026-12-26 | AGPL-3.0 |
 | [Instatic](entries/other/corebunch-instatic.md) ⚑ | 9,140 | 873 | 毎日 | 83 | 2026-11-18 | 2026-11-18 | 2026-12-26 | MIT |
 | [HeyForm](entries/other/heyform-heyform.md) ⚑ | 9,126 | 748 | 毎日 | 100+ | 2026-12-25 | 2026-12-25 | 2026-12-26 | AGPL-3.0 |
@@ -598,6 +600,7 @@
 | [BoxPlayer](entries/other/gaozhangmin-boxplayer.md) ⚑ | 8,302 | 524 | 毎日 | 100+ | 2026-12-22 | 2026-12-23 | 2026-12-26 | GPL-3.0 |
 | [SnapDOM](entries/other/zumerlab-snapdom.md) ⚑ | 8,278 | 319 | 毎日 | 100+ | 2026-12-17 | 2026-12-19 | 2026-12-26 | MIT |
 | [OpenToonz](entries/other/opentoonz-opentoonz.md) ⚑ | 8,215 | 943 | 毎日 | 55 | 2026-11-12 | 2026-11-14 | 2026-12-26 | unknown |
+| [Awesome Blender](entries/other/agmmnn-awesome-blender.md) ⚑ | 8,168 | 544 | 毎日 | 100+ | 2026-12-25 | 2026-12-26 | 2026-12-26 | CC0-1.0 |
 | [CountUp.js](entries/other/inorganik-countup.js.md) ⚑ | 8,137 | 1,342 | 停滞 | 0 | 2026-10-17 | 2026-12-22 | 2026-12-26 | MIT |
 | [StatiCrypt](entries/other/robinmoisson-staticrypt.md) ⚑ | 8,074 | 502 | 停滞 | 0 | 2026-07-06 | 2026-11-14 | 2026-12-26 | MIT |
 | [Blood](entries/other/anomalyco-blood.md) ⚑ | 8,053 | 254 | 毎日 | 100+ | 2026-12-24 | 2026-12-24 | 2026-12-26 | MIT |
@@ -846,6 +849,7 @@
 | [行测真题（原题副本・2025–2026）](entries/other/errrc-xingcezhenti.md) ⚑ | 3,898 | 694 | 月次 | 3 | 2026-11-30 | 2026-12-25 | 2026-12-26 | unknown |
 | [CCBaga](entries/other/liseami-ccbaga.md) ⚑ | 3,841 | 388 | 月次 | 0 | 2026-11-15 | 2026-12-04 | 2026-12-26 | MIT |
 | [chinese-poetry-api](entries/other/palemoky-chinese-poetry-api.md) ⚑ | 3,839 | 509 | 月次 | 0 | 2026-12-01 | 2026-12-16 | 2026-12-26 | GPL-3.0 |
+| [AutoRemesher](entries/other/huxingyi-autoremesher.md) ⚑ | 3,828 | 270 | 月次 | 1 | 2026-12-07 | 2026-12-26 | 2026-12-26 | MIT |
 | [Grafana Alloy](entries/other/grafana-alloy.md) ⚑ | 3,802 | 822 | 毎日 | 100+ | 2026-12-24 | 2026-12-25 | 2026-12-26 | Apache-2.0 |
 | [FX Steam Launcher（Steamac）](entries/other/fxgl-steamac.md) ⚑ | 3,777 | 165 | 毎日 | 100+ | 2026-12-23 | 2026-12-24 | 2026-12-26 | Apache-2.0 |
 | [fheroes2](entries/other/ihhub-fheroes2.md) ⚑ | 3,776 | 552 | 毎日 | 24 | 2026-12-22 | 2026-12-24 | 2026-12-26 | GPL-2.0 |
@@ -878,6 +882,7 @@
 | [homelab-diagram](entries/other/goblinmine-homelab-diagram.md) ⚑ | 3,435 | 283 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-26 | MIT |
 | [Low-Cost Robot Arm](entries/other/alexanderkoch-koch-low_cost_robot.md) ⚑ | 3,434 | 303 | 停滞 | 0 | 2024-09-21 | 2026-12-22 | 2026-12-26 | MIT |
 | [Swarm Rebuild](entries/other/dhvanilpatel-swarm-cursors.md) ⚑ | 3,428 | 378 | 週次 | 7 | 2026-11-11 | 2026-11-16 | 2026-12-26 | unknown |
+| [RetopoFlow](entries/other/cgcookie-retopoflow.md) ⚑ | 3,421 | 307 | 停滞 | 0 | 2026-12-19 | 2026-12-26 | 2026-12-26 | unknown |
 | [Clypra](entries/other/aieradev-clypra.md) ⚑ | 3,419 | 355 | 毎日 | 100+ | 2026-12-23 | 2026-12-24 | 2026-12-26 | MIT |
 | [Tegaki](entries/other/gkurt-tegaki.md) | 3,403 | 140 | 月次 | 1 | 2026-11-05 | 2026-11-28 | 2026-12-26 | MIT |
 | [Tendedero](entries/other/alejandrobujan-tendedero.md) ⚑ | 3,402 | 303 | 毎日 | 63 | 2026-11-18 | 2026-11-23 | 2026-12-26 | unknown |
@@ -908,6 +913,7 @@
 | [fflate](entries/other/101arrowz-fflate.md) ⚑ | 3,140 | 149 | 毎日 | 22 | 2026-12-07 | 2026-12-20 | 2026-12-26 | MIT |
 | [tscircuit](entries/other/tscircuit-tscircuit.md) ⚑ | 3,126 | 365 | 毎日 | 100+ | 2026-12-02 | 2026-12-04 | 2026-12-26 | MIT |
 | [Flowblade](entries/other/jliljebl-flowblade.md) | 3,123 | 211 | 毎日 | 48 | 2026-12-21 | 2026-12-25 | 2026-12-26 | GPL-3.0 |
+| [IfcOpenShell](entries/other/ifcopenshell-ifcopenshell.md) ⚑ | 3,117 | 1,063 | 毎日 | 100+ | 2026-12-26 | 2026-12-26 | 2026-12-26 | LGPL-3.0 |
 | [Dungeon Crawl Stone Soup](entries/other/crawl-crawl.md) ⚑ | 3,081 | 1,763 | 毎日 | 100+ | 2026-11-19 | 2026-11-19 | 2026-12-26 | unknown |
 | [红果短剧 · 桌面版（hongguo-drama）](entries/other/jackotom-hongguo-drama.md) ⚑ | 3,077 | 520 | 毎日 | 100+ | 2026-12-05 | 2026-12-05 | 2026-12-26 | GPL-3.0 |
 | [文译（Wenyi）](entries/other/bigdawnghost-wenyi.md) ⚑ | 3,051 | 242 | 毎日 | 100+ | 2026-12-15 | 2026-12-15 | 2026-12-26 | GPL-3.0 |
@@ -1132,6 +1138,7 @@
 | [free-vpn-anti-rkn](entries/other/hidashimora-free-vpn-anti-rkn.md) ⚑ | 1,580 | 181 | 月次 | 0 | 2026-11-09 | 2026-12-25 | 2026-12-26 | unknown |
 | [HomeTube](entries/other/egalitarianmonkey-hometube.md) ⚑ | 1,576 | 103 | 週次 | 18 | 2026-11-24 | 2026-11-25 | 2026-12-26 | AGPL-3.0 |
 | [Shifty](entries/other/jeremyckahn-shifty.md) ⚑ | 1,569 | 88 | 週次 | 8 | 2026-11-14 | 2026-11-15 | 2026-12-26 | MIT |
+| [Building Tools](entries/other/ranjian0-building_tools.md) ⚑ | 1,568 | 158 | 停滞 | 0 | 2026-09-24 | 2026-12-26 | 2026-12-26 | MIT |
 | [LeKiwi](entries/other/sigrobotics-uiuc-lekiwi.md) ⚑ | 1,566 | 175 | 停滞 | 0 | 2026-08-05 | 2026-12-22 | 2026-12-26 | Apache-2.0 |
 | [Duckle](entries/other/slothflowlabs-duckle.md) ⚑ | 1,565 | 122 | 毎日 | 100+ | 2026-11-25 | 2026-11-27 | 2026-12-26 | Apache-2.0 |
 | [DevOps & SRE Interview Questions](entries/other/litu54-devops-interview-guide.md) ⚑ | 1,562 | 1,729 | 停滞 | 0 | 2026-09-29 | 2026-12-20 | 2026-12-26 | unknown |
@@ -1203,6 +1210,7 @@
 | [react-useanimations](entries/other/useanimations-react-useanimations.md) | 1,313 | 55 | 月次 | 2 | 2026-12-16 | 2026-12-24 | 2026-12-26 | MIT |
 | [HentaiPark](entries/other/twobirdsfly-hentai-park.md) | 1,310 | 118 | 毎日 | 78 | 2026-11-20 | 2026-11-28 | 2026-12-26 | AGPL-3.0 |
 | [pg-jev](entries/other/realzachi-pg-jev.md) ⚑ | 1,303 | 109 | 月次 | 0 | 2026-10-06 | 2026-11-10 | 2026-12-26 | unknown |
+| [3DGS Render for Blender](entries/other/kiri-innovation-3dgs-render-blender-addon.md) ⚑ | 1,299 | 70 | 停滞 | 0 | 2026-11-11 | 2026-12-26 | 2026-12-26 | GPL-2.0 |
 | [GLSL Studies](entries/other/gokayfem-glsl-studies.md) | 1,299 | 130 | 毎日 | 77 | 2026-11-30 | 2026-12-06 | 2026-12-26 | MIT |
 | [Maglev](entries/other/kaos599-maglev.md) ⚑ | 1,299 | 66 | 毎日 | 100+ | 2026-12-21 | 2026-12-21 | 2026-12-26 | GPL-3.0 |
 | [python-sounddevice](entries/other/spatialaudio-python-sounddevice.md) ⚑ | 1,296 | 171 | 月次 | 2 | 2026-12-14 | 2026-12-22 | 2026-12-26 | MIT |
@@ -1433,6 +1441,7 @@
 | [Viral Topic Distill](entries/other/lonely-dance-lab-viral-topic-distill.md) ⚑ | 536 | 79 | 週次 | 17 | 2026-12-18 | 2026-12-21 | 2026-12-26 | MIT |
 | [sfizz](entries/other/sfztools-sfizz.md) ⚑ | 535 | 104 | 毎日 | 100+ | 2026-12-21 | 2026-12-22 | 2026-12-26 | BSD-2-Clause |
 | [Pinyin Annotator](entries/other/tjsky-pinyin-annotator.md) ⚑ | 533 | 103 | 月次 | 3 | 2026-12-23 | 2026-12-23 | 2026-12-26 | MIT |
+| [VisionBlender](entries/other/cartucho-vision_blender.md) ⚑ | 530 | 28 | 停滞 | 0 | 2025-05-30 | 2026-12-26 | 2026-12-26 | Apache-2.0 |
 | [MitCad](entries/other/mitcad-mitcad.md) ⚑ | 528 | 45 | 毎日 | 40 | 2026-11-29 | 2026-11-29 | 2026-12-26 | MIT |
 | [prind](entries/other/mkuf-prind.md) ⚑ | 524 | 106 | 月次 | 3 | 2026-12-25 | 2026-12-25 | 2026-12-26 | GPL-3.0 |
 | [DuoDesk](entries/other/0xcodez-duodesk.md) ⚑ | 521 | 88 | 毎日 | 100+ | 2026-10-31 | 2026-11-23 | 2026-12-26 | GPL-3.0 |
@@ -1622,6 +1631,7 @@
 | [DiceFrame](entries/other/diceframe-diceframe.md) ⚑ | 201 | 38 | 毎日 | 100+ | 2026-12-20 | 2026-12-20 | 2026-12-26 | AGPL-3.0 |
 | [fuxi-pdf · 复习pdf](entries/other/stevensun1005-fuxi-pdf.md) ⚑ | 201 | 3 | 週次 | 12 | 2026-10-22 | 2026-11-11 | 2026-12-26 | unknown |
 | [Math](entries/other/kzoacn-math.md) ⚑ | 200 | 55 | 毎日 | 24 | 2026-12-17 | 2026-12-25 | 2026-12-26 | unknown |
+| [mesh2cad](entries/other/emirmrkaljevic-mesh2cad.md) ⚑ | 199 | 11 | 毎日 | 100+ | 2026-12-25 | 2026-12-26 | 2026-12-26 | MIT |
 | [Delaunay32](entries/other/morishuz-delaunay32.md) ⚑ | 198 | 8 | 毎日 | 28 | 2026-12-13 | 2026-12-23 | 2026-12-26 | MIT |
 | [Scalable Vector Shapes 2D](entries/other/teaching-myself-godot-ez-curved-lines-2d.md) ⚑ | 198 | 13 | 毎日 | 100+ | 2026-12-23 | 2026-12-25 | 2026-12-26 | MIT |
 | [World Models 101](entries/other/niluk-worldmodels101.md) | 196 | 136 | 停滞 | 0 | 2026-08-24 | 2026-12-20 | 2026-12-26 | CC-BY-SA-4.0 |
@@ -2951,7 +2961,7 @@
 | [sklint](entries/coding-agent/novarii-sklint.md) ⚑ | 0 | 0 | 毎日 | 96 | 2026-12-19 | 2026-12-21 | 2026-12-26 | MIT |
 | [vibe-hardware-skills](entries/coding-agent/aalobai1-vibe-hardware-skills.md) | 0 | 0 | 月次 | 3 | 2026-12-23 | 2026-12-24 | 2026-12-26 | MIT |
 
-### 3D・モーション（677）
+### 3D・モーション（678）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -3172,6 +3182,7 @@
 | [Rive React](entries/3d-motion/rive-app-rive-react.md) ⚑ | 1,204 | 63 | 週次 | 8 | 2026-12-18 | 2026-12-21 | 2026-12-26 | MIT |
 | [Idol (image-to-3D Gaussian splat SDK)](entries/3d-motion/speridlabs-idol-sdk.md) | 1,200 | 119 | 週次 | 5 | 2026-11-09 | 2026-11-23 | 2026-12-26 | Apache-2.0 |
 | [WHAM: Reconstructing World-grounded Humans with Accurate 3D Motion](entries/3d-motion/yohanshin-wham.md) ⚑ | 1,195 | 141 | 停滞 | 0 | 2024-04-18 | 2026-12-20 | 2026-12-26 | MIT |
+| [Inkworks](entries/3d-motion/moh4696-inkworks-skill.md) | 1,189 | 148 | 停滞 | 0 | 2026-11-25 | 2026-12-26 | 2026-12-26 | MIT |
 | [Interactive Particles with Three.js](entries/3d-motion/brunoimbrizi-interactive-particles.md) ⚑ | 1,187 | 302 | 停滞 | 0 | 2022-12-09 | 2026-12-22 | 2026-12-26 | unknown |
 | [LLaMA-Mesh](entries/3d-motion/nv-tlabs-llama-mesh.md) ⚑ | 1,187 | 74 | 停滞 | 0 | 2025-03-28 | 2026-12-23 | 2026-12-26 | unknown |
 | [PixiJS Filters](entries/3d-motion/pixijs-filters.md) ⚑ | 1,172 | 188 | 月次 | 3 | 2026-12-09 | 2026-12-21 | 2026-12-26 | MIT |
@@ -4978,7 +4989,7 @@
 | [inferencekit-engines](entries/model-serving/kittenml-inferencekit-engines.md) ⚑ | 0 | 1 | 月次 | 2 | 2026-11-24 | 2026-12-12 | 2026-12-26 | Apache-2.0 |
 | [llama.cpp（topppg fork）](entries/model-serving/topppg-llama.cpp.md) ⚑ | 0 | 0 | 月次 | 0 | 2026-12-01 | 2026-12-22 | 2026-12-26 | MIT |
 
-### MCPサーバー（254）
+### MCPサーバー（256）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5079,6 +5090,7 @@
 | [Alpaca MCP Server](entries/mcp-server/alpacahq-alpaca-mcp-server.md) ⚑ | 1,127 | 373 | 週次 | 5 | 2026-11-24 | 2026-11-29 | 2026-12-26 | MIT |
 | [EngineWire](entries/mcp-server/chir24-unreal_mcp.md) ⚑ | 1,119 | 190 | 毎日 | 100+ | 2026-12-22 | 2026-12-22 | 2026-12-26 | MIT |
 | [anymd](entries/mcp-server/sylphxai-anymd.md) ⚑ | 1,118 | 98 | 毎日 | 83 | 2026-12-26 | 2026-12-26 | 2026-12-26 | MIT |
+| [After Effects MCP Server](entries/mcp-server/daxperera-after-effects-mcp.md) ⚑ | 1,090 | 185 | 停滞 | 0 | 2026-04-01 | 2026-12-26 | 2026-12-26 | MIT |
 | [World Intelligence MCP](entries/mcp-server/marc-shade-world-intel-mcp.md) | 1,086 | 183 | 月次 | 0 | 2026-10-18 | 2026-11-23 | 2026-12-26 | MIT |
 | [pretrain-index](entries/mcp-server/sudhendra-pretrain-index.md) ⚑ | 1,064 | 299 | 毎日 | 42 | 2026-12-21 | 2026-12-21 | 2026-12-26 | unknown |
 | [Sentry Toolkit](entries/mcp-server/getsentry-toolkit.md) ⚑ | 1,013 | 209 | 毎日 | 100+ | 2026-12-25 | 2026-12-26 | 2026-12-26 | unknown |
@@ -5119,6 +5131,7 @@
 | [wxkit](entries/mcp-server/liusheng22-wxkit.md) ⚑ | 340 | 140 | 毎日 | 56 | 2026-12-21 | 2026-12-25 | 2026-12-26 | MIT |
 | [DeepScrape](entries/mcp-server/stretchcloud-deepscrape.md) ⚑ | 339 | 29 | 停滞 | 0 | 2026-08-21 | 2026-11-23 | 2026-12-26 | MIT |
 | [Dexter-1](entries/mcp-server/steelman-labs-dexter.md) ⚑ | 334 | 38 | 毎日 | 100+ | 2026-12-23 | 2026-12-26 | 2026-12-26 | Apache-2.0 |
+| [Kiln](entries/mcp-server/codeofaxel-kiln.md) ⚑ | 320 | 38 | 毎日 | 100+ | 2026-12-24 | 2026-12-26 | 2026-12-26 | AGPL-3.0 |
 | [Kinocut](entries/mcp-server/kyanitelabs-kinocut.md) ⚑ | 320 | 68 | 毎日 | 100+ | 2026-12-19 | 2026-12-21 | 2026-12-26 | Apache-2.0 |
 | [svgdiagram](entries/mcp-server/tonyzedginidze-svgdiagram.md) ⚑ | 316 | 21 | 週次 | 10 | 2026-12-24 | 2026-12-24 | 2026-12-26 | unknown |
 | [pagesift](entries/mcp-server/yolow92-pagesift.md) ⚑ | 308 | 38 | 毎日 | 100+ | 2026-11-23 | 2026-11-23 | 2026-12-26 | AGPL-3.0 |
@@ -5484,7 +5497,7 @@
 | [Trimtab](entries/finance-quant/dino1x-trimtab.md) ⚑ | 0 | 1 | 月次 | 0 | 2026-11-14 | 2026-12-21 | 2026-12-26 | MIT |
 | [jev-polymarket-test](entries/finance-quant/truongxxxx-jev-polymarket-test.md) ⚑ | 0 | 0 | 停滞 | 0 | 2026-10-10 | 2026-11-23 | 2026-12-26 | MIT |
 
-### 画像生成・編集（210）
+### 画像生成・編集（211）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -5573,6 +5586,7 @@
 | [In-Context LoRA](entries/image-gen/ali-vilab-in-context-lora.md) ⚑ | 2,073 | 94 | 停滞 | 0 | 2024-12-20 | 2026-12-23 | 2026-12-26 | unknown |
 | [anidoodle](entries/image-gen/alexgreensh-anidoodle.md) ⚑ | 1,985 | 172 | 毎日 | 34 | 2026-11-05 | 2026-11-23 | 2026-12-26 | Apache-2.0 |
 | [Nano Banana 3 Pixel Character Craft V3](entries/image-gen/cayden970207-nb3-pixel-character-craft.md) ⚑ | 1,300 | 147 | 週次 | 11 | 2026-12-18 | 2026-12-21 | 2026-12-26 | unknown |
+| [AI Render](entries/image-gen/benrugg-ai-render.md) | 1,239 | 90 | 停滞 | 0 | 2025-12-28 | 2026-12-26 | 2026-12-26 | MIT |
 | [KwaiMind](entries/image-gen/kwaimmu-kwaimind.md) ⚑ | 1,212 | 68 | 月次 | 0 | 2026-09-29 | 2026-12-22 | 2026-12-26 | Apache-2.0 |
 | [EnlightenGAN](entries/image-gen/vita-group-enlightengan.md) ⚑ | 1,100 | 209 | 停滞 | 0 | 2024-04-25 | 2026-12-22 | 2026-12-26 | unknown |
 | [MVDream](entries/image-gen/bytedance-mvdream.md) ⚑ | 983 | 73 | 停滞 | 0 | 2023-10-07 | 2026-12-24 | 2026-12-26 | MIT |
@@ -15638,6 +15652,7 @@
 - [Alpaca MCP Server](entries/mcp-server/alpacahq-alpaca-mcp-server.md) — unverified / 取引操作を提供するサーバーです。READMEはAlpaca APIキーの設定を案内しています。ChatGPTやClaude MobileなどリモートMCPが必要な環境では、このパッケージはリモートMCP認証を設定しないため、APIキーを設定したまま公開インターネットに直接公開しないようREADMEが注意しています。
 - [EngineWire](entries/mcp-server/chir24-unreal_mcp.md) — unverified / 確認結果（公式READMEとの相違）: 投稿の安定版UE対応範囲は5.0〜5.8だが、READMEはUE 5.0〜5.9と記載。投稿の記述とREADMEの版・時点の対応は確定できない。 投稿では安定版の対応範囲をUE 5.0〜5.8としていますが、READMEはUE 5.0〜5.9と記載しています。READMEではstable release 0.6.0と説明されているため、投稿の対象バージョンまたは対応範囲は確定できません。投稿の「400超」はREADMEの0.6.0の453 capabilitiesと矛盾しませんが、READMEはdevの全体を750超とも記載しており、版による差があります。
 - [anymd](entries/mcp-server/sylphxai-anymd.md) — unverified / ベンチマーク値や変換品質に関する説明はREADME上の作者の報告で、独立検証は確認していません。
+- [After Effects MCP Server](entries/mcp-server/daxperera-after-effects-mcp.md) — unverified / 確認結果（公式READMEとの相違）: 対象はDaxPerera/after-effects-mcpだが、READMEのクローン先はDakkshin/after-effects-mcpを指している。対象リポジトリとREADMEの対応関係を確定できない。 対象URLはDaxPerera/after-effects-mcpだが、READMEのクローン手順はDakkshin/after-effects-mcpを指しており、README内のリポジトリ参照に食い違いがある。対象リポジトリとREADMEの対応関係は確認できていない。
 - [pretrain-index](entries/mcp-server/sudhendra-pretrain-index.md) — unverified / 収録件数、出典の検証状況、性能や実用性はREADME上のプロジェクト側の説明であり、独立には確認していない。 GitHub APIでライセンスを確認できていません。
 - [Sentry Toolkit](entries/mcp-server/getsentry-toolkit.md) — unverified / 提供されたREADMEではリポジトリのライセンスが確認できない。AI検索ツールには対応するLLMプロバイダーの設定が必要で、利用にはSentry APIのレート制限が適用される。 GitHub APIでライセンスを確認できていません。
 - [comfyui-mcp](entries/mcp-server/artokun-comfyui-mcp.md) — unverified / 一次資料で未確認: 技術背景・有効性。
@@ -15673,6 +15688,7 @@
 - [wxkit](entries/mcp-server/liusheng22-wxkit.md) — unverified / 投稿の「38個のMCPツール」は添付READMEでは確認できない。MCP起動時には平文のチャットDBコピーが生成される。Agentへの結果送信や年報の絵文字取得では外部通信が発生し得る。
 - [DeepScrape](entries/mcp-server/stretchcloud-deepscrape.md) — unverified / READMEに記載された機能と手順を確認した。実行時の動作、サイト変更後の復旧率、破損PDFの解析精度、モデル利用料の具体額は未確認。GitHubの最新版リンクはリリース一覧に遷移し、取得した一覧にはリリースが表示されていなかったため、最新リリースのタグと公開日時は未確認。
 - [Dexter-1](entries/mcp-server/steelman-labs-dexter.md) — unverified / READMEが説明する機能・性能は作者側の記述で、独立した実機検証は未確認です。README自身もApple siliconのMLX経路について、往復遅延が700ms以上で一部ジェスチャーが失敗し得る、全体的な品質は高くないと説明しています。
+- [Kiln](entries/mcp-server/codeofaxel-kiln.md) — unverified / 一次資料で未確認: 有効性・実行条件。
 - [Kinocut](entries/mcp-server/kyanitelabs-kinocut.md) — unverified / 一次資料で未確認: 技術背景・有効性。
 - [svgdiagram](entries/mcp-server/tonyzedginidze-svgdiagram.md) — unverified / READMEはAGPL-3.0と「Free Outputs」を掲げているが、LICENSE本文が提示されていないため、出力物の商用利用条件や帰属要否は確認できていない。投稿にあるPNG・PDF出力とMCPツール数も、確認できたREADME本文では裏付けられていない。 GitHub APIでライセンスを確認できていません。
 - [pagesift](entries/mcp-server/yolow92-pagesift.md) — unverified / AGPL-3.0 のため、改変してネットワーク越しに提供する場合はソース開示義務。プロプライエタリ製品への組み込みは別途商用ライセンス。README のベンチマーク数値（2.4ms/ページ、20.49倍、32MB 等）はすべて著者自身の計測で第三者検証なし＝カタログの事実としては採用せず flag 扱い。リポジトリは 2026-10-20 作成で履歴が浅く、v1.1.3 は検証当日リリース。pip 版 CLI のサブコマンドは mcp/scrape/convert のみで、README が示す crawl/extract/doctor やローカル PDF/Office の直接パースは cargo ビルド版の機能（pip 版 scrape は http(s) のみ受け付け、ローカルファイルは convert で HTML のみ）。
@@ -16670,6 +16686,7 @@
 - [Git Plugin for Obsidian](entries/other/vinzent03-obsidian-git.md) — unverified / READMEはモバイル版を「very unstable」とし、クラッシュ、バッファーオーバーフロー、処理が終わらない場合があると説明している。モバイルではSSH認証、rebase、submoduleに制限があり、リポジトリサイズにも制約がある。LinuxのSnapは非対応、Flatpakは非推奨。
 - [Kavita](entries/other/kareadita-kavita.md) — unverified / 投稿者はMOBI対応、書庫の自動スキャン・シリーズ認識、表紙やメタデータの自動取得、読書進捗の記録を述べているが、添付READMEでは確認できない。投稿者の説明として扱い、ここでは独立確認済みの機能として扱わない。
 - [OpenRefine](entries/other/openrefine-openrefine.md) — unverified / 請求書の項目抽出や会計ワークフローへの連携がこの構成で実現できるかは、READMEでは確認できない。
+- [Klipper](entries/other/klipper3d-klipper.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Disc Image Studio](entries/other/jiafeimiao-k-cat-discimagestudio.md) — unverified / 一次資料で未確認: 依存関係。
 - [kepler.gl](entries/other/keplergl-kepler.gl.md) — unverified / 一次資料で未確認: 依存関係。
 - [Presenton](entries/other/presenton-presenton.md) — unverified / 一次資料で未確認: 有効性。
@@ -16758,6 +16775,7 @@
 - [JUCE](entries/other/juce-framework-juce.md) — unverified / GitHub APIのlicense値はunknownです。READMEはAGPLv3と商用ライセンスの両方を案内していますが、適用条件はLICENSE.mdの確認が必要です。投稿抜粋が途中で切れているため、投稿内でのJUCEの位置づけや紹介内容は確認できません。 GitHub APIでライセンスを確認できていません。
 - [TotK Recomp](entries/other/valentderah-totk-pc-recomp.md) — unverified / 記載された機能・動作状況・手順は公式README上の説明であり、独立した実機検証はしていない。READMEによると、利用者自身が所有するゲームのベースデータと更新データ1.1.0、1.2.1または1.4.3が必要。
 - [Anytype Desktop](entries/other/anyproto-anytype-ts.md) — unverified / AIエージェント拡張の具体的な使い方や機能は、提示されたREADMEでは説明されていない。 GitHub APIでライセンスを確認できていません。
+- [Olive Video Editor](entries/other/olive-editor-olive.md) — unverified / 公式READMEはOliveをalpha softwareかつhighly unstableとし、自己責任での利用を案内している。投稿の「heavy motion comps向けノードベース編集」はREADMEでは確認できず、機能の有無は不明。
 - [Webstudio](entries/other/webstudio-is-webstudio.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Instatic](entries/other/corebunch-instatic.md) — unverified / 機能・効果の説明はREADMEに記載された配布者の説明で、独立した動作確認はしていない。
 - [HeyForm](entries/other/heyform-heyform.md) — unverified / セルフホスティングの具体的な必要環境と自然言語対応は添付READMEでは不明。機能の説明は作者の記述に基づく。
@@ -16794,6 +16812,7 @@
 - [BoxPlayer](entries/other/gaozhangmin-boxplayer.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [SnapDOM](entries/other/zumerlab-snapdom.md) — unverified / READMEは英語と簡体字中国語へのリンクを掲載していますが、機能の日本語対応は確認できません。
 - [OpenToonz](entries/other/opentoonz-opentoonz.md) — unverified / The README directs users to official downloads and says third-party components and MyPaint brushes have separate licensing terms. API reports the repository license as unknown; confirm applicable license terms for specific files before reuse. GitHub APIでライセンスを確認できていません。
+- [Awesome Blender](entries/other/agmmnn-awesome-blender.md) — unverified / 個別掲載項目の現行性、説明の正確さ、配布条件はこのREADMEだけでは確認できない。掲載先ごとに確認が必要。
 - [CountUp.js](entries/other/inorganik-countup.js.md) — unverified / 一次資料で未確認: 有効性。
 - [StatiCrypt](entries/other/robinmoisson-staticrypt.md) — unverified / README says shareable links contain the hashed password and can auto-decrypt the file. Treat such links as credentials.
 - [Blood](entries/other/anomalyco-blood.md) — unverified / READMEによるとpre-alphaで、1.0以前は後方互換性がなく、所有権チェッカーには既知の抜けがある。暗号機能とTLSは未監査で本番利用しないよう記載されている。READMEにある機能・性能の説明は作者側の記述で、独立した実測ではない。
@@ -17019,6 +17038,7 @@
 - [行测真题（原题副本・2025–2026）](entries/other/errrc-xingcezhenti.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文は2016～2026年、515套、58,890問、39,463枚と主張するが、対象リポジトリのREADMEは2025～2026年、72套、8,418問、4,595枚と記載している。 投稿文は2016～2026年・515套・58,890問と述べていますが、確認したREADMEは2025～2026年・72套・8,418問です。READMEには個人学習・受験準備のみ許可、商用利用と二次配布は禁止とあります。完全な条件はリポジトリのLICENSEで確認してください（今回の入力には含まれていません）。 GitHub APIでライセンスを確認できていません。
 - [CCBaga](entries/other/liseami-ccbaga.md) — unverified / 投稿には「独立したブラウザーフィンガープリント」とあるが、READMEは付属のFingerprint Chromiumプロファイルのフィンガープリントを扱うと説明している。READMEで投稿の「一键切换」「言語・タイムゾーン調整」「ブラウザー・システム・ネットワーク出口の比較」に関連する機能は確認できる一方、投稿の全表現どおりの詳細や個々のチェック項目は添付範囲では確認できない。投稿の「近期高星」は投稿者の表現で、独立した評価ではない。
 - [chinese-poetry-api](entries/other/palemoky-chinese-poetry-api.md) — unverified / 収録件数、検索・変換機能、性能などはREADMEの記載に基づき、独立した実測は未確認。README記載の依存条件として、SQLite FTS5検索にはsqlite_fts5ビルドタグが必要。
+- [AutoRemesher](entries/other/huxingyi-autoremesher.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [Grafana Alloy](entries/other/grafana-alloy.md) — unverified / READMEには具体的なOS要件、最低リソース要件、依存パッケージの一覧は記載されていない。
 - [FX Steam Launcher（Steamac）](entries/other/fxgl-steamac.md) — unverified / 一次資料で未確認: 技術背景。
 - [fheroes2](entries/other/ihhub-fheroes2.md) — unverified / OS別の実行条件や導入手順の詳細は、添付READMEでは確認できていない。原作ゲームとそのリソースの権利はUbisoftに移転したとREADMEに記載されており、プロジェクトは原作の購入または無料デモの利用を案内している。
@@ -17050,6 +17070,7 @@
 - [homelab-diagram](entries/other/goblinmine-homelab-diagram.md) — unverified / 一次資料で未確認: 有効性・依存関係。
 - [Low-Cost Robot Arm](entries/other/alexanderkoch-koch-low_cost_robot.md) — unverified / 部品価格はREADME記載時点の目安で、現在の価格や入手性は未確認です。記載された組み立て・制御手順の実用性と再現性も未確認です。
 - [Swarm Rebuild](entries/other/dhvanilpatel-swarm-cursors.md) — unverified / READMEには「None yet」とあり、ライセンスは設定されていない。コードの再利用条件は権利者への確認が必要。 GitHub APIでライセンスを確認できていません。
+- [RetopoFlow](entries/other/cgcookie-retopoflow.md) — unverified / READMEではコードはGPL 3.0、リポジトリ内の非コード素材は同ライセンス対象外とされている。非コード素材の個別条件はREADMEから確認できない。 GitHub APIでライセンスを確認できていません。
 - [Clypra](entries/other/aieradev-clypra.md) — unverified / 確認結果（公式READMEとの相違）: 投稿の「クラウドに依存しない」という説明に対し、READMEは性能テレメトリを収集し、Clypra Studio Admin Consoleで分析すると記載しています。編集処理がローカルであることとは区別が必要で、テレメトリ送信の具体的条件はREADMEから確認できません。 投稿の「クラウドに依存しない」という説明は、編集処理がローカルで行われるという意味ではREADMEと整合しますが、READMEには性能テレメトリを収集し管理コンソールで分析するとあります。送信の具体的な条件はREADMEの記載範囲では確認できません。また、投稿にある自動保存はREADMEで確認できません。
 - [Tendedero](entries/other/alejandrobujan-tendedero.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [Kernarium](entries/other/imxieyi-kernarium.md) — unverified / 確認結果（公式READMEとの相違）: 投稿文はAndroidシミュレーターがTestFlightで公開中と述べるが、READMEではAndariumはApp Storeから削除され、現在App Storeで入手できないと記載。 投稿文の「AndroidシミュレーターがTestFlightで公開中」という記述は、READMEの「App Storeから削除され、現在ダウンロードできない」という説明と食い違う。READMEではAltStoreまたはSideStoreによるサイドロード手順を案内している。Docker、Linuxデスクトップ、Wine/Proton、Androidなどの動作・速度は作者の説明であり、独立した実機検証結果ではない。汎用Linuxアプリは開発初期で、リリース可能な状態ではないとREADMEに記載。
@@ -17078,6 +17099,7 @@
 - [Open Source Face Recognition SDK](entries/other/faceplugin-ltd-open-source-face-recognition-sdk.md) — low-quality, unverified / README заявляет «high accuracy», «real-time» и «completely free», но не приводит измерений точности или скорости; лицензионные условия не указаны. Эти заявления не представлены как независимо проверенные факты. README называет SDK бесплатным и открытым, но API указывает лицензию как unknown. Условия использования и лицензирования не подтверждены. GitHub APIでライセンスを確認できていません。
 - [fflate](entries/other/101arrowz-fflate.md) — unverified / 一次資料で未確認: 依存関係。
 - [tscircuit](entries/other/tscircuit-tscircuit.md) — unverified / 一次資料で未確認: 有効性・依存関係。
+- [IfcOpenShell](entries/other/ifcopenshell-ifcopenshell.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [Dungeon Crawl Stone Soup](entries/other/crawl-crawl.md) — unverified / GitHub APIでライセンスを確認できていません。
 - [红果短剧 · 桌面版（hongguo-drama）](entries/other/jackotom-hongguo-drama.md) — unverified / README記載の機能・対応環境・手順は作者側の説明であり、独立した実機検証ではない。配信元によって視聴・ダウンロード可能な作品や画質が異なり、全作品・全話の利用は保証されない。v8.6のmacOS版は未署名・未公証、Windows版EXEは未署名とREADMEに記載されている。
 - [文译（Wenyi）](entries/other/bigdawnghost-wenyi.md) — unverified / 翻訳品質は選択したモデルに依存し、重要な箇所は利用者が確認するようREADMEに記載。PDFは変換方法により追加のAPIキーが必要。
@@ -17285,6 +17307,7 @@
 - [free-vpn-anti-rkn](entries/other/hidashimora-free-vpn-anti-rkn.md) — unverified / READMEによるとリスト31は更新停止した最終成功コピーで、stale扱い。公開ノードの稼働率・信頼性・安全性は確認できない。ライセンスは不明。 GitHub APIでライセンスを確認できていません。
 - [HomeTube](entries/other/egalitarianmonkey-hometube.md) — unverified / クッキー認証が品質・信頼性・アクセスを向上させるという説明はREADME上の作者の主張で、独立検証はしていない。
 - [Shifty](entries/other/jeremyckahn-shifty.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
+- [Building Tools](entries/other/ranjian0-building_tools.md) — unverified / 一次資料で未確認: 依存関係。
 - [LeKiwi](entries/other/sigrobotics-uiuc-lekiwi.md) — unverified / 一次資料で未確認: 技術背景・依存関係・実行条件。
 - [Duckle](entries/other/slothflowlabs-duckle.md) — unverified / 一次資料で未確認: 実行条件。
 - [DevOps & SRE Interview Questions](entries/other/litu54-devops-interview-guide.md) — unverified / ライセンスは確認できていません。面接記録の正確性や、利用者の準備への効果は独立に確認していません。 GitHub APIでライセンスを確認できていません。
@@ -17349,6 +17372,7 @@
 - [Rigs of Rods](entries/other/rigsofrods-rigs-of-rods.md) — unverified / コミュニティ製の車両・地形などの追加コンテンツは個別の作者が提供・ライセンスし、プロジェクト本体のライセンス対象外。READMEでは詳細な実行条件や依存関係は確認できない。
 - [Cataclysm: Bright Nights](entries/other/cataclysmbn-cataclysm-bn.md) — unverified / READMEはCreative Commons Attribution-ShareAlike 3.0と説明する一方、一部の同梱コードには別ライセンスがあるとしている。個別ファイルのライセンス条件は未確認。 GitHub APIでライセンスを確認できていません。
 - [pg-jev](entries/other/realzachi-pg-jev.md) — unverified / 速度・精度・費用はREADMEの著者測定で、独立再現、別データでの精度、現行料金、ローカル互換サーバーの動作は未確認。最新リリースの公開ページでタグを確認したが、タイムゾーン付きの公開日時は未確認。 GitHub APIでライセンスを確認できていません。
+- [3DGS Render for Blender](entries/other/kiri-innovation-3dgs-render-blender-addon.md) — unverified / 対応するBlenderバージョンや既知の問題はリリースごとに異なり、READMEはGitHub Releasesの記載を参照するよう案内しています。
 - [Maglev](entries/other/kaos599-maglev.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [python-sounddevice](entries/other/spatialaudio-python-sounddevice.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係。
 - [youtube-comment-downloader](entries/other/egbertbouman-youtube-comment-downloader.md) — unverified / 一次資料で未確認: 依存関係。
@@ -17569,6 +17593,7 @@
 - [Viral Topic Distill](entries/other/lonely-dance-lab-viral-topic-distill.md) — unverified / unverified。実用性・再現性は未確認。料金・無料枠・Keyの非保存はREADMEの記載に基づく。元投稿にあるX・小紅書・抖音の扱いは有料対標として任意。抖音の取得結果には再生数が含まれない。
 - [sfizz](entries/other/sfztools-sfizz.md) — unverified / 一次資料で未確認: 有効性・依存関係・実行条件。
 - [Pinyin Annotator](entries/other/tjsky-pinyin-annotator.md) — unverified / README記載の精度指標は外部エンジンのベンチマークであり、本ツールの独立実測値ではない。完全オフライン時はオンライン字体やPDF結合ツールの初回読み込みに制約がある。
+- [VisionBlender](entries/other/cartucho-vision_blender.md) — unverified / READMEに対応するBlenderのバージョンは記載されていません。
 - [MitCad](entries/other/mitcad-mitcad.md) — unverified / 一次資料で未確認: 技術背景・有効性・依存関係・実行条件。
 - [prind](entries/other/mkuf-prind.md) — unverified / 投稿文にはSpoolmanとObicoも記載されていますが、添付READMEの確認範囲では対応アプリ一覧に存在する一方、投稿文にある構成の詳細までは確認できません。実機での動作は未検証です。
 - [DuoDesk](entries/other/0xcodez-duodesk.md) — unverified / 最新リリースの公開日時と配布物の署名状態は未確認。対応 OS の組み合わせ別の動作、転送性能、通信の安全性は独立検証していない。Claude Code と Opus 5.5 の利用および開発規模は、候補が指す X 投稿を直接取得できず未確認。
@@ -17742,6 +17767,7 @@
 - [DiceFrame](entries/other/diceframe-diceframe.md) — unverified / 一次資料で未確認: 有効性。
 - [fuxi-pdf · 复习pdf](entries/other/stevensun1005-fuxi-pdf.md) — unverified / READMEはSkill指示と構築・検証コードをMITと記載する一方、同梱の授業デモ、派生PDF、プレビューはCC BY-NC-SA 4.0と明記。第三者授業素材はコードのMITライセンスに含まれない。 GitHub APIでライセンスを確認できていません。
 - [Math](entries/other/kzoacn-math.md) — unverified / READMEによれば全プレプリントは独立査読待ち。楕円曲線の形式化定理では定数 c>0 が未指定で、√12 の上界は完全な形式検証を待っている。一般のECDLPが解決済み、またはBitcoinが危険になったとは確認できない。利用条件はLICENSEの内容未確認。 GitHub APIでライセンスを確認できていません。
+- [mesh2cad](entries/other/emirmrkaljevic-mesh2cad.md) — unverified / 対象はプレート、ブラケット、穴・スロット等を持つ単純な機械部品。スキャン、彫刻形状、自由曲面には対応しない。作者はOriginal Prusa i3 MK3Sの6部品で正確に変換できたと記載しているが、これは独立実測ではない。
 - [Delaunay32](entries/other/morishuz-delaunay32.md) — unverified / 一次資料で未確認: 技術背景。
 - [Scalable Vector Shapes 2D](entries/other/teaching-myself-godot-ez-curved-lines-2d.md) — unverified / SVGは仕様全体ではなく一部のみ対応とREADMEに記載。X投稿にあるSkeleton2Dへの点の割り当てやスプライトフレームへのベイクについては、提示されたREADME本文から手順・条件を確認できない。
 - [obliterate-model](entries/other/0xsero-obliterate-model.md) — unverified / READMEには対応形式やベンチマーク値の記載があるが、実行条件・依存関係の詳細は確認できない。評価値はREADME記載の作者報告であり、独立実測ではない。投稿にあるGSM8K 98.0%→98.0%はREADMEにも同じ値があるが、READMEではStock 50問、編集後50/50 exact matchと記載。

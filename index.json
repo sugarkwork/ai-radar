@@ -1,5 +1,5 @@
 {
-  "count": 9694,
+  "count": 9708,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -6863,6 +6863,35 @@
       "fetched_at": "2026-12-20T20:14:09.124485+00:00",
       "path": "entries/3d-motion/yohanshin-wham.md",
       "summary": "公式READMEは、動画から人間の3D動作を再構成する公式PyTorch実装と説明しています。README記載の効果に基づく説明で、独立した実機評価ではありません。"
+    },
+    {
+      "name": "Inkworks",
+      "genre": "3d-motion",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "repo": "Moh4696/inkworks-skill",
+      "license": "MIT",
+      "stars": 1189,
+      "language": "JavaScript",
+      "created": "2026-11-25",
+      "updated": "2026-11-25",
+      "forks": 148,
+      "open_issues": 5,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 3499,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133189183967527219"
+      ],
+      "fetched_at": "2026-12-26T07:12:14.547345+00:00",
+      "path": "entries/3d-motion/moh4696-inkworks-skill.md",
+      "summary": "作者のREADMEによると、コーディングエージェントに機械の仕組みを説明するインタラクティブな3Dページを作らせるためのスキル。three.jsのプリミティブで機構を組み立て、機構の動きを単一の駆動角に基づく関数で定義する設計を説明している。ページには一時停止、位相ごとのステップ、サイクルチャートのスクラブ、カメラのオ"
     },
     {
       "name": "Interactive Particles with Three.js",
@@ -125283,6 +125312,35 @@
       "summary": "READMEによると、8方向の人型・四足キャラクターや横スクロール用素材を扱う。スタイルスターター、2ボーンIKマネキン、画像抽出、安定化、スプライトシート組み立て用CLIを収録。作者は5方向を生成し、残り3方向を反転して補う方式を説明している。実用性・再現性は未確認。"
     },
     {
+      "name": "AI Render",
+      "genre": "image-gen",
+      "url": "https://github.com/benrugg/AI-Render",
+      "repo": "benrugg/AI-Render",
+      "stars": 1239,
+      "forks": 90,
+      "open_issues": 26,
+      "size_kb": 7406,
+      "language": "Python",
+      "created": "2022-09-28",
+      "updated": "2025-12-28",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/menrva33/status/2133129338614616170"
+      ],
+      "fetched_at": "2026-12-26T07:06:11.180534+00:00",
+      "path": "entries/image-gen/benrugg-ai-render.md",
+      "summary": "Blenderのシーンとテキストプロンプトに基づく画像をStable Diffusionで生成するアドオン。Blenderのアニメーション機能を使ったアニメーション出力や、設定・プロンプト文のアニメーション、複数設定やプロンプトのバッチ処理にも対応するとREADMEに記載されています。"
+    },
+    {
       "name": "KwaiMind",
       "genre": "image-gen",
       "url": "https://github.com/KwaiMmu/KwaiMind",
@@ -144477,6 +144535,37 @@
       "summary": "公式READMEによると、PDF、Word、PowerPoint、Excel、EPUB、HTML、Webページ、画像（OCR）、音声・動画（メタデータ、字幕、文字起こし）をMarkdownに変換します。CLIとローカル実行のMCPサーバーを提供し、APIキー不要と説明されています。READMEは、ページ単位の変換、フォ"
     },
     {
+      "name": "After Effects MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/DaxPerera/after-effects-mcp",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 対象はDaxPerera/after-effects-mcpだが、READMEのクローン先はDakkshin/after-effects-mcpを指している。対象リポジトリとREADMEの対応関係を確定できない。 対象URLはDaxPerera/after-effects-mcpだが、READMEのクローン手順はDakkshin/after-effects-mcpを指しており、README内のリポジトリ参照に食い違いがある。対象リポジトリとREADMEの対応関係は確認できていない。",
+      "repo": "DaxPerera/after-effects-mcp",
+      "stars": 1090,
+      "forks": 185,
+      "open_issues": 28,
+      "size_kb": 95,
+      "language": "JavaScript",
+      "created": "2025-04-12",
+      "updated": "2026-04-01",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2133189183967527219"
+      ],
+      "fetched_at": "2026-12-26T07:13:06.574702+00:00",
+      "path": "entries/mcp-server/daxperera-after-effects-mcp.md",
+      "summary": "READMEによると、MCP経由でAfter Effectsのコンポジション、レイヤー、マスク、キーフレーム、エクスプレッションなどを操作できる。テキスト・シェイプ・カメラ・ヌル等の作成や、レイヤーの複製・削除にも対応すると記載されている。"
+    },
+    {
       "repo": "marc-shade/world-intel-mcp",
       "name": "World Intelligence MCP",
       "genre": "mcp-server",
@@ -145715,6 +145804,37 @@
       "fetched_at": "2026-12-26T06:07:15.294814+00:00",
       "path": "entries/mcp-server/steelman-labs-dexter.md",
       "summary": "READMEによると、Dexter-1はGUI上でカーソル移動、クリック、ダブルクリック、ドラッグ＆ドロップ、スクロールを行う0.8Bのvision-language-actionモデルです。画面フレームとマウス状態を送るクライアント、および予測を返すサーバーを使います。MCP経由での利用に加え、dexter-clie"
+    },
+    {
+      "name": "Kiln",
+      "genre": "mcp-server",
+      "url": "https://github.com/codeofaxel/Kiln",
+      "repo": "codeofaxel/Kiln",
+      "license": "AGPL-3.0",
+      "stars": 320,
+      "language": "Python",
+      "created": "2026-02-10",
+      "updated": "2026-12-24",
+      "forks": 38,
+      "open_issues": 10,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 107559,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/menrva33/status/2133129338614616170"
+      ],
+      "fetched_at": "2026-12-26T07:19:52.098988+00:00",
+      "path": "entries/mcp-server/codeofaxel-kiln.md",
+      "summary": "公式READMEによると、AIアプリから文章、写真、スケッチ、CADファイル、既存モデルをもとに部品を設計し、オーバーハング、薄い壁、プリンタのベッドへの収まり、対応できない素材などを印刷前に確認できます。ローカルプリンタへの出力や、プリント業者への見積もり依頼にも対応すると説明されています。これらはREADMEに記載"
     },
     {
       "name": "Kinocut",
@@ -178707,6 +178827,37 @@
       "summary": "公式READMEによると、データを読み込み、内容を理解し、整理し、照合し、ウェブ上のデータで拡充できるJavaベースのツール。操作はブラウザーから行い、利用者のコンピューター上で動作する。投稿者はDocling、PaddleOCR、n8n、Supabaseとともに、請求書情報を抽出して会計ワークフローに送るアプリの構成"
     },
     {
+      "name": "Klipper",
+      "genre": "other",
+      "url": "https://github.com/Klipper3d/klipper",
+      "repo": "Klipper3d/klipper",
+      "license": "GPL-3.0",
+      "stars": 12220,
+      "language": "C",
+      "created": "2016-05-25",
+      "updated": "2026-12-23",
+      "forks": 6005,
+      "open_issues": 274,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 78,
+      "size_kb": 268759,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/menrva33/status/2133129338614616170"
+      ],
+      "fetched_at": "2026-12-26T07:19:02.532849+00:00",
+      "path": "entries/other/klipper3d-klipper.md",
+      "summary": "3Dプリンターを制御するファームウェア。READMEによると、汎用コンピューターと1つ以上のマイクロコントローラーを組み合わせて動作する。"
+    },
+    {
       "name": "Disc Image Studio",
       "genre": "other",
       "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio",
@@ -181881,6 +182032,37 @@
       "summary": "画像から相対深度マップを推定でき、READMEには画像・動画向けの実行スクリプトが案内されている。Small、Base、Largeの事前学習済みモデルが掲載されている。READMEはV2がV1より細部と頑健性で優れると説明している。"
     },
     {
+      "name": "Olive Video Editor",
+      "genre": "other",
+      "url": "https://github.com/olive-editor/olive",
+      "repo": "olive-editor/olive",
+      "license": "GPL-3.0",
+      "stars": 9179,
+      "language": "C++",
+      "created": "2017-12-25",
+      "updated": "2024-12-05",
+      "forks": 626,
+      "open_issues": 158,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 30609,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式READMEはOliveをalpha softwareかつhighly unstableとし、自己責任での利用を案内している。投稿の「heavy motion comps向けノードベース編集」はREADMEでは確認できず、機能の有無は不明。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Y0urDumble/status/2123936021872021506"
+      ],
+      "fetched_at": "2026-12-26T07:09:02.797607+00:00",
+      "path": "entries/other/olive-editor-olive.md",
+      "summary": "公式READMEは、Oliveを無料のノンリニア動画編集ソフトと説明している。"
+    },
+    {
       "name": "Webstudio",
       "genre": "other",
       "url": "https://github.com/webstudio-is/webstudio",
@@ -183056,6 +183238,37 @@
       "fetched_at": "2026-11-14T07:18:41.565976+00:00",
       "path": "entries/other/opentoonz-opentoonz.md",
       "summary": "OpenToonzはDWANGOが公開する2Dアニメーションソフトウェアです。Toonz Studio Ghibli Versionを基にしています。（README: https://github.com/opentoonz/opentoonz）"
+    },
+    {
+      "name": "Awesome Blender",
+      "genre": "other",
+      "url": "https://github.com/agmmnn/awesome-blender",
+      "repo": "agmmnn/awesome-blender",
+      "license": "CC0-1.0",
+      "stars": 8168,
+      "language": "TypeScript",
+      "created": "2020-01-19",
+      "updated": "2026-12-25",
+      "forks": 544,
+      "open_issues": 32,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7659,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "個別掲載項目の現行性、説明の正確さ、配布条件はこのREADMEだけでは確認できない。掲載先ごとに確認が必要。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/menrva33/status/2133129338614616170"
+      ],
+      "fetched_at": "2026-12-26T07:18:30.672650+00:00",
+      "path": "entries/other/agmmnn-awesome-blender.md",
+      "summary": "Blenderのアドオン、AI・MCPツール、3D素材、チュートリアル、その他のリソースをまとめたディレクトリとして案内されている。個別の掲載内容やリンク先の状態は別途確認が必要。"
     },
     {
       "name": "CountUp.js",
@@ -190724,6 +190937,37 @@
       "summary": "READMEによると、唐詩・宋詞・元曲など近40万首を収録する中国古詩詞APIサービス。REST、GraphQL、MCPを提供し、全文・タイトル・本文・作者検索、作者・朝代・体裁による分類、ランダム取得、簡体字と繁体字の切替に対応すると説明されている。意味検索はオプションで、ベクトルファイルと埋め込みAPIが必要。"
     },
     {
+      "name": "AutoRemesher",
+      "genre": "other",
+      "url": "https://github.com/huxingyi/autoremesher",
+      "repo": "huxingyi/autoremesher",
+      "stars": 3828,
+      "forks": 270,
+      "open_issues": 37,
+      "size_kb": 110328,
+      "language": "C++",
+      "created": "2020-06-17",
+      "updated": "2026-12-07",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 1,
+      "commits_90d": 2,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/menrva33/status/2133129338614616170"
+      ],
+      "fetched_at": "2026-12-26T07:17:57.160412+00:00",
+      "path": "entries/other/huxingyi-autoremesher.md",
+      "summary": "高ポリゴンメッシュをクリーンなクワッドベースのトポロジーに変換するクロスプラットフォームの自動リメッシュツール。READMEにはGUI版の配布案内と、--input、--output、--target-quads などを指定するCLI例がある。"
+    },
+    {
       "name": "Grafana Alloy",
       "genre": "other",
       "url": "https://github.com/grafana/alloy",
@@ -191722,6 +191966,37 @@
       "summary": "Chrome拡張機能として、ページを一時的に覆い、DOMのスナップショットをもとにテキスト、図形、線、メディア、重複要素をカーソル群が組み立てる様子を表示する。スクロールに追従し、速度変更、音、録画用の自動スクロール、再生・終了にも対応する。再構築は視覚表現で、元ページのスクリプトは再構築レイヤー内では動作しない。"
     },
     {
+      "name": "RetopoFlow",
+      "genre": "other",
+      "url": "https://github.com/CGCookie/retopoflow",
+      "repo": "CGCookie/retopoflow",
+      "license": "unknown",
+      "stars": 3421,
+      "language": "Python",
+      "created": "2014-11-21",
+      "updated": "2026-12-19",
+      "forks": 307,
+      "open_issues": 87,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 81914,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではコードはGPL 3.0、リポジトリ内の非コード素材は同ライセンス対象外とされている。非コード素材の個別条件はREADMEから確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/menrva33/status/2133129338614616170"
+      ],
+      "fetched_at": "2026-12-26T07:17:56.889244+00:00",
+      "path": "entries/other/cgcookie-retopoflow.md",
+      "summary": "Blender内で、ハイポリゴンのオブジェクト表面にスナップするジオメトリを描きながら生成する、スケッチベースのリトポロジーツール群。"
+    },
+    {
       "name": "Clypra",
       "genre": "other",
       "url": "https://github.com/AIEraDev/Clypra",
@@ -192652,6 +192927,37 @@
       "fetched_at": "2026-12-25T02:17:05.962018+00:00",
       "path": "entries/other/jliljebl-flowblade.md",
       "summary": "READMEによると、映像・音声・画像をタイムラインで編集できる。最大21の映像・音声トラック、キーフレームによる合成、50以上の画像フィルター、30以上の音声フィルター、バッチエンコードを備える。出力にはVaapi、NVENCや個別のFFmpeg引数を利用できる。"
+    },
+    {
+      "name": "IfcOpenShell",
+      "genre": "other",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell",
+      "repo": "IfcOpenShell/IfcOpenShell",
+      "license": "LGPL-3.0",
+      "stars": 3117,
+      "language": "C++",
+      "created": "2015-08-10",
+      "updated": "2026-12-26",
+      "forks": 1063,
+      "open_issues": 2280,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 400746,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/menrva33/status/2133129338614616170"
+      ],
+      "fetched_at": "2026-12-26T07:17:31.568307+00:00",
+      "path": "entries/other/ifcopenshell-ifcopenshell.md",
+      "summary": "IFCの読み書きや処理を行うC++・Pythonライブラリと関連ツールを提供。READMEでは、Blender用のIFC作成アドオンBonsai、IFC変換ツールIfcConvert、BCFやIDSを扱うツール群を紹介しています。"
     },
     {
       "name": "Dungeon Crawl Stone Soup",
@@ -199592,6 +199898,37 @@
       "summary": "TypeScript向けのtweenエンジン。個別tweenの再生制御、tweenのライフサイクルに対する拡張フック、Promiseを使ったasync/awaitに対応する。READMEは処理・メモリのオーバーヘッドを抑える設計と説明している。"
     },
     {
+      "name": "Building Tools",
+      "genre": "other",
+      "url": "https://github.com/ranjian0/building_tools",
+      "repo": "ranjian0/building_tools",
+      "license": "MIT",
+      "stars": 1568,
+      "language": "Python",
+      "created": "2018-03-02",
+      "updated": "2026-09-24",
+      "forks": 158,
+      "open_issues": 27,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 473217,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/menrva33/status/2133129338614616170"
+      ],
+      "fetched_at": "2026-12-26T07:17:35.536854+00:00",
+      "path": "entries/other/ranjian0-building_tools.md",
+      "summary": "Blenderで建物や環境のモデルを作るためのアドオン。公式READMEには床面図、階、ドア、窓、ドアと窓の組み合わせ、屋根、階段、バルコニーの機能が挙げられている。"
+    },
+    {
       "name": "LeKiwi",
       "genre": "other",
       "url": "https://github.com/SIGRobotics-UIUC/LeKiwi",
@@ -201782,6 +202119,37 @@
       "fetched_at": "2026-11-10T12:34:37+00:00",
       "path": "entries/other/realzachi-pg-jev.md",
       "summary": "jev()をWHERE句に置いて自然言語条件で行を絞り込む。jev_prob()で確率順に並べ、jev_choice()で指定した選択肢に分類できる。"
+    },
+    {
+      "name": "3DGS Render for Blender",
+      "genre": "other",
+      "url": "https://github.com/Kiri-Innovation/3dgs-render-blender-addon",
+      "repo": "Kiri-Innovation/3dgs-render-blender-addon",
+      "license": "GPL-2.0",
+      "stars": 1299,
+      "language": "Python",
+      "created": "2024-09-27",
+      "updated": "2026-11-11",
+      "forks": 70,
+      "open_issues": 10,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 62771,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応するBlenderバージョンや既知の問題はリリースごとに異なり、READMEはGitHub Releasesの記載を参照するよう案内しています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/menrva33/status/2133129338614616170"
+      ],
+      "fetched_at": "2026-12-26T07:18:05.447387+00:00",
+      "path": "entries/other/kiri-innovation-3dgs-render-blender-addon.md",
+      "summary": "3D Gaussian Splatting（3DGS）の.plyをBlenderに読み込み、選択・モディファイア・クロップ・色調整などで編集し、Blenderのシーン要素と合成して描画できます。編集用メッシュベースのモードと描画向けのモードがあり、編集した3DGSやアニメーション付き.plyシーケンスの書き出し、対応す"
     },
     {
       "name": "GLSL Studies",
@@ -208936,6 +209304,37 @@
       "summary": "READMEによると、中国語文章に拼音・注音符号などを付け、軽声、一・不の変調、儿化、多音字を調整できる。文字をクリックして読みや分かち方を修正できる。A4プレビュー、印刷・PDF出力、Word向けコピーに対応する。粤語版は粤拼による読みの注記を行い、翻訳は行わない。"
     },
     {
+      "name": "VisionBlender",
+      "genre": "other",
+      "url": "https://github.com/Cartucho/vision_blender",
+      "repo": "Cartucho/vision_blender",
+      "license": "Apache-2.0",
+      "stars": 530,
+      "language": "Python",
+      "created": "2019-12-03",
+      "updated": "2025-05-30",
+      "forks": 28,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1465,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに対応するBlenderのバージョンは記載されていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/menrva33/status/2133129338614616170"
+      ],
+      "fetched_at": "2026-12-26T07:18:14.922868+00:00",
+      "path": "entries/other/cartucho-vision_blender.md",
+      "summary": "BlenderにUIを追加し、単眼・ステレオ動画シーケンスと、深度・視差・セグメンテーションマスク・表面法線・オプティカルフロー・物体姿勢・カメラパラメータの正解データを生成する。READMEでは、セグメンテーションマスクとオプティカルフローにはCyclesを使い、それ以外は既定のEeveeを使う手順を説明している。"
+    },
+    {
       "name": "MitCad",
       "genre": "other",
       "url": "https://github.com/mitcad/Mitcad",
@@ -214778,6 +215177,37 @@
       "fetched_at": "2026-12-25T06:09:46.392487+00:00",
       "path": "entries/other/kzoacn-math.md",
       "summary": "楕円曲線、二元体、一般有限体の離散対数に関するプレプリントとLean 4形式化へのリンクを参照できる。READMEは二元体の多項式時間、一般有限体の重み付き計算量、楕円曲線の条件付き時間上界などを案内している。"
+    },
+    {
+      "name": "mesh2cad",
+      "genre": "other",
+      "url": "https://github.com/emirmrkaljevic/mesh2cad",
+      "repo": "emirmrkaljevic/mesh2cad",
+      "license": "MIT",
+      "stars": 199,
+      "language": "Python",
+      "created": "2026-10-13",
+      "updated": "2026-12-25",
+      "forks": 11,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2104,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象はプレート、ブラケット、穴・スロット等を持つ単純な機械部品。スキャン、彫刻形状、自由曲面には対応しない。作者はOriginal Prusa i3 MK3Sの6部品で正確に変換できたと記載しているが、これは独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/menrva33/status/2133129338614616170"
+      ],
+      "fetched_at": "2026-12-26T07:18:53.052115+00:00",
+      "path": "entries/other/emirmrkaljevic-mesh2cad.md",
+      "summary": "STL・OBJ・PLYの単純な機械部品メッシュから、編集可能なパラメトリックCADを生成する。STEPソリッドに加え、寸法を名前付きパラメータとして記したCadQuery、OpenSCAD、FreeCAD用スクリプトを出力する。MCPサーバーとしても動作する。"
     },
     {
       "name": "Delaunay32",
