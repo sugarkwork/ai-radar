@@ -1,5 +1,5 @@
 {
-  "count": 10457,
+  "count": 10469,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -4815,6 +4815,37 @@
       "summary": "DSHのエージェントをBlenderに接続し、シーンの確認・変更・検証・書き出しを行う。GUIでの対話操作のほか、GUIがない場合のheadlessジョブ、参照画像の計測、パラメトリック面の生成と検査、アセンブリの監査・修復、レンダー比較による受け入れ判定などをREADMEが説明している。"
     },
     {
+      "name": "Blosm for Blender",
+      "genre": "3d-motion",
+      "url": "https://github.com/vvoovv/blosm",
+      "repo": "vvoovv/blosm",
+      "license": "unknown",
+      "stars": 2257,
+      "language": "unknown",
+      "created": "2014-02-20",
+      "updated": "2026-12-10",
+      "forks": 240,
+      "open_issues": 95,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 6239,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "基本版とPro版で機能が異なります。READMEではコードがGPLとされていますが、アドオン本体の配布ページにある素材利用条件や、対応Blender版・実行条件は確認できていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xclayo/status/2136571577240088752"
+      ],
+      "fetched_at": "2026-12-26T16:26:17.161784+00:00",
+      "path": "entries/3d-motion/vvoovv-blosm.md",
+      "summary": "公式READMEでは、BlosmがOpenStreetMap、Google 3D都市、実世界の地形データをBlenderにダウンロードして読み込むアドオンと説明されています。基本版は建物、地形、GPXトラック、河川・湖・森林・植生、道路・歩道・鉄道を扱います。Pro版には、建物への既定マテリアルやテクスチャ適用、森林や"
+    },
+    {
       "name": "UnityGLTF",
       "genre": "3d-motion",
       "url": "https://github.com/KhronosGroup/UnityGLTF",
@@ -7882,6 +7913,35 @@
       "fetched_at": "2026-12-06T06:45:45.548334+00:00",
       "path": "entries/3d-motion/hjwdzh-quadriflow.md",
       "summary": "三角形メッシュを四角形メッシュへ変換するソフトウェア。出力する面数は指定した解像度に応じて線形に増えるとREADMEに記載されている。鋭いエッジの保持やSATによる反転除去などのオプションも説明されている。"
+    },
+    {
+      "name": "threejs-architecture-effects",
+      "genre": "3d-motion",
+      "url": "https://github.com/lhlGitHub/threejs-architecture-effects",
+      "repo": "lhlGitHub/threejs-architecture-effects",
+      "license": "MIT",
+      "stars": 895,
+      "language": "TypeScript",
+      "created": "2026-09-22",
+      "updated": "2026-09-22",
+      "forks": 95,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 66295,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/51mplicity/status/2124212578746352062"
+      ],
+      "fetched_at": "2026-12-26T16:23:52.611161+00:00",
+      "path": "entries/3d-motion/lhlgithub-threejs-architecture-effects.md",
+      "summary": "READMEによると、部材が組み上がる実際に操作可能なThree.js建築物を作成します。組み立て進捗を0〜1のタイムラインで再生・一時停止・スクラブでき、軌道操作、ズーム、細部確認用カメラを備えます。レンガ、木材、漆喰、瓦、石、青銅などのプロシージャル素材を扱います。"
     },
     {
       "name": "DragonBonesJS",
@@ -19547,6 +19607,37 @@
       "fetched_at": "2026-12-22T14:35:26.466427+00:00",
       "path": "entries/3d-motion/hamsterjiang23-reseam-skill.md",
       "summary": "パーツ単位のUV展開、島の配置、テクスチャ再ベイクをアシスタント経由で指示できる。READMEの青いドラゴン例では121島を18島に整理し、対応する翼面の共有により11領域を使用したと作者は説明している。"
+    },
+    {
+      "name": "Voyager TRELLIS.2 Turbo for ComfyUI",
+      "genre": "3d-motion",
+      "url": "https://github.com/voyager-so/comfyui-voyager-trellis",
+      "repo": "voyager-so/comfyui-voyager-trellis",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「最大4.5倍高速」はREADME記載の作者測定（700,000 triangles、2048² textures、各ワークフロー9回のwarm runsの中央値）に基づく主張で、独立検証は未確認。DINOv3の利用条件は別ライセンスとされるが、具体的な条件はこのREADMEでは不明。",
+      "stars": 13,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 84,
+      "language": "Python",
+      "created": "2026-12-16",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 5,
+      "commits_90d": 5,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2136837602460434539"
+      ],
+      "fetched_at": "2026-12-26T16:33:58.330017+00:00",
+      "path": "entries/3d-motion/voyager-so-comfyui-voyager-trellis.md",
+      "summary": "ComfyUI標準のTRELLIS.2コードを使う画像から3D生成用ノード群。10個の形状プレビューを一括生成し、選んだ形状をテクスチャ付きGLBに精細化するワークフローと、標準の7ノード出力処理を置き換える高速GLB出力ノードを提供するとREADMEに記載。"
     },
     {
       "name": "ComfyUI-JointedDoll",
@@ -47925,6 +48016,24 @@
       "path": "articles/2026-12-18-author-ai-gateway-api-tokens-can-now-be-scoped-to-specific-gateways.md"
     },
     {
+      "name": "AI Hulud：AIエージェント設定を悪用するGitHubキャンペーンの調査",
+      "genre": "article",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "キャンペーン規模や被害状況はAIRの調査報告に基づく記述で、この記事以外の独立した裏付けは今回確認していない。AIRはローダー6件を隔離環境で静的解析したと記載する一方、窃取データがサーバーへ到達した証拠はないとしている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TiagerBao/status/2132463209504260255"
+      ],
+      "fetched_at": "2026-12-26T16:33:56.283701+00:00",
+      "path": "articles/2026-12-10-author-ai-hulud-ai-github.md"
+    },
+    {
       "name": "AI Manga Creative Suite：アプリ・ComfyUIワークフローの使い方と3D背景制作手順",
       "genre": "article",
       "url": "https://note.com/happy_duck780/n/nbdf826604ce7",
@@ -74993,6 +75102,24 @@
       "path": "articles/2026-11-11-author-termination-lag-coding-agents-solve-early-but-stop-late.md"
     },
     {
+      "name": "Tesla FSD v15.2: Reality Viewから駐車位置を指定する機能の予告",
+      "genre": "article",
+      "url": "https://x.com/Tesla/status/2136175152350286205",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対応車種・地域・利用条件、および投稿時点での実際の提供状況は、この投稿からは確認できない。機能の説明はTeslaによる予告。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Eason__08/status/2136654613000667572"
+      ],
+      "fetched_at": "2026-12-26T16:33:19.544842+00:00",
+      "path": "articles/2026-12-24-author-tesla-fsd-v15.2-reality-view.md"
+    },
+    {
       "name": "Tesla Shows New Tap-to-Park Feature Coming With FSD v15.2",
       "genre": "article",
       "url": "https://driveteslacanada.ca/news/tesla-fsd-v15-2-reality-view-tap-to-park/",
@@ -84903,6 +85030,42 @@
       ],
       "fetched_at": "2026-12-21T19:39:10.524528+00:00",
       "path": "articles/2026-12-19-author-gemini-team-antigravity-remote-control.md"
+    },
+    {
+      "name": "豆包工作 Seed 2.2 Preview 新增音频输入",
+      "genre": "article",
+      "url": "https://www.itbear.com.cn/html/2026-12/1627362.html",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は技術的な手順や独立評価を掲載していない。専門業務向け能力や性能向上は公式の説明として記事が伝えているが、評価条件・実用性は確認できない。0.05xのサブスクリプション消費は「限時优惠」とされ、期間や適用条件は記事に記載がない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132619292025717105"
+      ],
+      "fetched_at": "2026-12-26T16:26:37.526567+00:00",
+      "path": "articles/2026-12-14-author-seed-2.2-preview-4be390b7e139c10d.md"
+    },
+    {
+      "name": "豆包工作上线 Seed 2.2 Preview 模型：增加音频输入，多模态理解能力进一步增强",
+      "genre": "article",
+      "url": "https://www.ithome.com/1/041/678.htm",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や性能の説明は記事が伝える公式発表の内容で、独立した実測や評価結果は記事に示されていない。音声入力の形式・長さなどの仕様、利用可能範囲、0.05xの期限後の条件は記事から確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132619292025717105"
+      ],
+      "fetched_at": "2026-12-26T16:26:18.237648+00:00",
+      "path": "articles/2026-12-14-author-seed-2.2-preview.md"
     },
     {
       "name": "豆包工作新功能「工作台」上线，首批覆盖金融、医疗、教育等 21 个专业场景",
@@ -99579,6 +99742,37 @@
       "fetched_at": "2026-12-25T03:59:31.679134+00:00",
       "path": "entries/coding-agent/nilbuild-stick-scene.md",
       "summary": "READMEによると、プロジェクトを読み取り、棒人間の場面案を2〜3件提示し、選んだ案の描画、フレーム確認、ページへの追加を行う。クリック、ホバー、画面への表示時などに再生できる。"
+    },
+    {
+      "name": "RuiC Card Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/HRuiCcc/RuiC-card-skill",
+      "repo": "HRuiCcc/RuiC-card-skill",
+      "license": "unknown",
+      "stars": 769,
+      "language": "JavaScript",
+      "created": "2026-09-07",
+      "updated": "2026-11-01",
+      "forks": 63,
+      "open_issues": 16,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 4049,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの演示はDeepSeek V4.1 Flashによるものと記載されていますが、手順や機能の独立検証は未実施です。README記載の依存条件はPython 3.9+、Pillow、Node.js/npm、多模態モデルです。验收スクリプトにはChromium系ブラウザーも必要です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/51mplicity/status/2124212578746352062"
+      ],
+      "fetched_at": "2026-12-26T16:23:57.460427+00:00",
+      "path": "entries/coding-agent/hruiccc-ruic-card-skill.md",
+      "summary": "READMEによると、自然言語の指示または参考画像から、主体・背景・線画・文字の4層画像を用意し、Blenderで層ごとの奥行きを持つカードシーンを作成して、Three.jsのブラウザー表示用ビューアへ出力します。成果物として card.blend、透明PNG、card-config.json、レンダー画像が記載されて"
     },
     {
       "name": "Unity Agent Plugin",
@@ -151706,6 +151900,27 @@
       "summary": "MiniMax-H3-Image APIでテキストから画像を生成し、または参照画像をもとに編集する方法を確認するための公式ガイド。"
     },
     {
+      "name": "ModelScope（魔搭社区）",
+      "genre": "link-service",
+      "url": "https://www.modelscope.cn/",
+      "pricing": "freemium",
+      "pricing_detail": "登録・ログインで毎日200魔粒、阿里云アカウント連携で追加50魔粒。魔粒はAPI推論、モデル訓練、AIGC生成等に利用可能。利用前に個人情報の補完（メール認証を含む）が必要。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「Notebook無料オンライン開発環境」「開源模型无限制下载」はトップページの記載だけでは利用条件や制限を確認できない。魔粒の利用には個人情報の補完（メール認証を含む）が必要と公式案内に記載されている。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/BeartwoHome/status/2132680064772997197"
+      ],
+      "fetched_at": "2026-12-26T16:30:06Z",
+      "path": "links/link-service/modelscope.cn-modelscope.md",
+      "summary": "ModelScope（魔搭社区）は、AIモデルやデータセット等を共有し、モデル推論や創作、訓練に利用できるプラットフォーム。"
+    },
+    {
       "name": "Muapi HappyWan API",
       "genre": "link-service",
       "url": "https://muapi.ai/happywan",
@@ -157646,6 +157861,37 @@
       "fetched_at": "2026-12-25T08:38:25.630194+00:00",
       "path": "entries/mcp-server/dataforseo-mcp-server-typescript.md",
       "summary": "DataForSEOのAPIドキュメント検索と認証付きAPIリクエストをMCPまたはCLIから利用できる。SERPや被リンクのAPIにアクセスでき、応答フィールドも設定で絞り込める。"
+    },
+    {
+      "name": "blenderwright",
+      "genre": "mcp-server",
+      "url": "https://github.com/HoldMyBeer-gg/blenderwright",
+      "repo": "HoldMyBeer-gg/blenderwright",
+      "stars": 267,
+      "forks": 28,
+      "open_issues": 0,
+      "size_kb": 41028,
+      "language": "Python",
+      "created": "2026-03-22",
+      "updated": "2026-11-23",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 100,
+      "commit_cadence": "monthly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/51mplicity/status/2124212578746352062"
+      ],
+      "fetched_at": "2026-12-26T16:21:28.937050+00:00",
+      "path": "entries/mcp-server/holdmybeer-gg-blenderwright.md",
+      "summary": "READMEによると、ClaudeなどのAIアシスタントからMCP経由でBlenderを操作し、モデリング、シーン設定、アニメーション、レンダリングなどを行える。モデリング、メッシュ編集、マテリアル、シェーダーノード、照明、カメラ、リギング、UV、ジオメトリノードなどを扱うツールを備える。作者は、専門プロンプトやワーク"
     },
     {
       "name": "Awesome Gaussian Skills",
@@ -203523,6 +203769,37 @@
       "summary": "公式READMEによると、HypoMuxはWindowsで複数の活動中ネットワークインターフェースに新しい接続を割り当てるツール。システムプロキシモードと仮想ネットワークインターフェースモードがあり、接続単位で有線、Wi-Fi、スマートフォンのテザリングなどを利用する。複数接続を使うダウンロード向けと説明されている。単"
     },
     {
+      "name": "Eclipse SUMO",
+      "genre": "other",
+      "url": "https://github.com/eclipse-sumo/sumo",
+      "repo": "eclipse-sumo/sumo",
+      "license": "EPL-2.0",
+      "stars": 4345,
+      "language": "Python",
+      "created": "2017-10-27",
+      "updated": "2026-12-24",
+      "forks": 1812,
+      "open_issues": 4887,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1585888,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではBlender連携や、Blenderの街並みに車両を取り込む手順は確認できない。投稿にある「fills the streets with traffic」がBlender上で直接実現できるかは未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xclayo/status/2136571577240088752"
+      ],
+      "fetched_at": "2026-12-26T16:26:48.179908+00:00",
+      "path": "entries/other/eclipse-sumo-sumo.md",
+      "summary": "道路ネットワークや複数の交通手段を扱う、移植性の高い微視的交通シミュレーションを行う。READMEは大規模道路ネットワークへの対応を説明している。"
+    },
+    {
       "name": "BongoCat",
       "genre": "other",
       "url": "https://github.com/vladelaina/BongoCat",
@@ -217945,6 +218222,37 @@
       "fetched_at": "2026-12-24T08:46:10.250823+00:00",
       "path": "entries/other/andythefactory-newspaper4k.md",
       "summary": "HTMLから記事本文、タイトル、著者、公開日、画像などを抽出し、キーワード生成や要約を行うPythonライブラリです。ニュースサイトのカテゴリ検出や記事URL収集、Google News連携、CLI、JSON・CSV・テキスト形式の出力もREADMEに記載されています。これらはREADMEの説明であり、個別サイトでの抽"
+    },
+    {
+      "name": "WeRead Book Exporter",
+      "genre": "other",
+      "url": "https://github.com/WANGXIN-567/weread-book-exporter",
+      "repo": "WANGXIN-567/weread-book-exporter",
+      "license": "MIT",
+      "stars": 1178,
+      "language": "Python",
+      "created": "2026-10-31",
+      "updated": "2026-12-21",
+      "forks": 135,
+      "open_issues": 2,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 11,
+      "size_kb": 719,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "全書を漏れなく取得できること、段落の修復精度、出力品質はREADME上の作者の説明であり、独立検証は未確認。READMEは個人学習・読書メモ・技術研究を用途とし、出力物の商用利用・公開配布をしないよう記載している。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2124277426587115707"
+      ],
+      "fetched_at": "2026-12-26T16:34:11.486343+00:00",
+      "path": "entries/other/wangxin-567-weread-book-exporter.md",
+      "summary": "READMEによると、微信读書Web版の書籍を取得してPDF・EPUB・Markdownへ出力する。作者は、目次や見出し階層、引用・強調段落、挿絵を保持し、ページ移動時の抜けや重複を抑える機能を説明している。これらの完全性・品質は独立検証されていない。"
     },
     {
       "name": "RetroAssembly",
