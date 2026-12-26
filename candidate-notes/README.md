@@ -82,6 +82,10 @@
   - 公開に必須の根拠がそろっていません。
 - [X: useautonomo の投稿](https://x.com/useautonomo/status/2133351476663840907)
   - 公開に必須の根拠がそろっていません。
+- [X: triggerkkk の投稿](https://x.com/triggerkkk/status/2133394665093333502)
+  - 元リンクと提案された掲載種別が一致しません。
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。
 - [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2136500212307050749)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: toyxyz3 の投稿](https://x.com/toyxyz3/status/2136497813542633671)
@@ -297,6 +301,8 @@
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136535699620798730)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
+- [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136511037247549750)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136506003843948555)
   - 確認結果（注記）: 元投稿と配布先が同一対象であることを裏付けられませんでした。
 - [X: stretchcloud の投稿](https://x.com/stretchcloud/status/2136495937983746546)
@@ -903,6 +909,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2136596208848085452)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
+- [X: arnaudmercier の投稿](https://x.com/arnaudmercier/status/2136588767632793795)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。
 - [X: alfredplpl の投稿](https://x.com/alfredplpl/status/2133202843247222854)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: airekeblz の投稿](https://x.com/airekeblz/status/2133180177593278847)
@@ -1053,6 +1061,8 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2133156525283680374)
   - 公開に必須の根拠がそろっていません。
+- [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2123764909301248499)
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2123764907749376137)
   - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
 - [X: ai_hakase_ の投稿](https://x.com/ai_hakase_/status/2123764890468790304)
@@ -1742,6 +1752,9 @@
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: Aruc_N の投稿](https://x.com/Aruc_N/status/2123751625210667501)
   - 公開に必須の根拠がそろっていません。 確認できた対象種別: 記事。 照合済み参照先: <https://x.com/kedaya/status/2123744415093334286>。
+- [X: Arina_sharmi の投稿](https://x.com/Arina_sharmi/status/2123754420370645417)
+  - 確認結果（注記）: 元リンクと提案された配布先が一致しません。同名の別物を採用していません。
+  - 公開に必須の根拠がそろっていません。 確認できた対象種別: 外部サイト。
 - [X: AnotherCodingX の投稿](https://x.com/AnotherCodingX/status/2123746355390636288)
   - 確認結果（注記）: 対象を裏付ける公開一次資料を確認できませんでした。
 - [X: AmirNik73 の投稿](https://x.com/AmirNik73/status/2123758623192944727)
