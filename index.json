@@ -1,5 +1,5 @@
 {
-  "count": 9292,
+  "count": 9304,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -1761,6 +1761,37 @@
       "fetched_at": "2026-12-23T07:46:33.854622+00:00",
       "path": "entries/3d-motion/shader-effects-inc-shaders.md",
       "summary": "READMEによると、200以上のWebGPUコンポーネントを重ね、マスクや合成でエフェクトを作成できる。React、Vue、Svelte、Solid、JavaScript向けの利用方法がある。"
+    },
+    {
+      "name": "Canvas UI",
+      "genre": "3d-motion",
+      "url": "https://github.com/DavidHDev/canvas-ui",
+      "repo": "DavidHDev/canvas-ui",
+      "license": "unknown",
+      "stars": 6113,
+      "language": "TypeScript",
+      "created": "2026-07-16",
+      "updated": "2026-12-02",
+      "forks": 309,
+      "open_issues": 6,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 27,
+      "size_kb": 37284,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2133222306436526375"
+      ],
+      "fetched_at": "2026-12-26T00:35:13.789744+00:00",
+      "path": "entries/3d-motion/davidhdev-canvas-ui.md",
+      "summary": "Canvas上で動く、フレームワーク非依存のインタラクティブなコンポーネント集。流体シミュレーション、シェーダー効果、3Dシーンなどを、既存のHTMLインターフェース上または単独で描画する。WebGL（GLSL）と、vgpu経由のWebGPU（WGSL）を選べる。"
     },
     {
       "name": "Git City",
@@ -45291,6 +45322,24 @@
       "path": "articles/2026-11-10-author-anthropic-ipo-2026-11-10-preliminary-prospectus.md"
     },
     {
+      "name": "AnthropicのNasdaq上場初日を、会社発表・取引データ・報道に分けて整理した記事",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/11/20/genai-lab-109-anthropic-ipo-breaking-ant-nasdaq-debut-nov-19-2026-opened-111-50-up-34-pct-from-83-high-115-10-low-95-05-980m-shares-81-3b-raised-largest-ipo-timeline-company-release-vs-reports/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "取引データや報道内容は記事中で出所が示されているが、各出典の独立確認はしていない。完全希薄化時価総額は記事も報道の計算として扱い、根拠株数を未確認としている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2123772908434755801"
+      ],
+      "fetched_at": "2026-12-26T00:49:10.333995+00:00",
+      "path": "articles/2026-11-20-author-anthropic-nasdaq.md"
+    },
+    {
       "name": "AnthropicのRattle言語が機械学習開発に与える制約についてのコード監査記事",
       "genre": "article",
       "url": "https://macintog.github.io/rattle-ml-audi",
@@ -57089,6 +57138,24 @@
       "path": "articles/2026-12-15-author-keycloak-26.8.3-released.md"
     },
     {
+      "name": "Kimi K3.2 Flash now available on AI Gateway",
+      "genre": "article",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の性能・用途に関する記述はVercelによる説明で、独立した評価ではない。記事はAPIキーやCLIのセットアップを案内するが、アカウント作成・支払い手段の詳細条件までは説明していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/yooztech/status/2136585577831301264"
+      ],
+      "fetched_at": "2026-12-26T00:48:18.924180+00:00",
+      "path": "articles/2026-12-25-author-kimi-k3.2-flash-now-available-on-ai-gateway.md"
+    },
+    {
       "name": "Kimi K3.2 Flash: Price, Benchmarks and Limits",
       "genre": "article",
       "url": "https://cellcog.ai/blog/kimi-k3-2-flash/",
@@ -66371,6 +66438,24 @@
       ],
       "fetched_at": "2026-12-24T18:15:47.859363+00:00",
       "path": "articles/2026-12-23-author-temporal-rules-and-model-explanations-for-threat-hunting-a-comparative-study.md"
+    },
+    {
+      "name": "Tencent Cloud TokenHub 新規ユーザー無料トライアルの利用条件",
+      "genre": "article",
+      "url": "https://www.tencentcloud.com/jp/document/product/1300/80423",
+      "published": "2026-12-02",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式文書は2026-12-02更新、キャンペーン期限は2026-12-31と記載。条件は変更される可能性があり、利用時点の公式ページとコンソール表示を確認すること。投稿にある「言語モデルの100万Token枠は主アカウントで共有」は、公式文書の共有対象の記述と整合するが、モデル別の上限配分は文書に明記されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/KowalPrato4o/status/2136552261618905403"
+      ],
+      "fetched_at": "2026-12-26T00:46:00.074013+00:00",
+      "path": "articles/2026-12-02-author-tencent-cloud-tokenhub.md"
     },
     {
       "name": "Tencent: 米国のGPU遠隔アクセス規制が中国のAI開発に与える影響",
@@ -81404,6 +81489,37 @@
       "fetched_at": "2026-12-23T03:40:01.153444+00:00",
       "path": "entries/coding-agent/czlonkowski-n8n-skills.md",
       "summary": "READMEによると、Claude Code向けに14個のスキル、常時有効なルータースキル、hooks enforcement layerを提供する。n8n-mcpを使ったワークフロー構築、式やノード設定、検証エラー対応、エラー処理、AIエージェント、サブワークフローなどを扱う。これらの機能説明はREADMEに記載され"
+    },
+    {
+      "name": "scroll-craft",
+      "genre": "coding-agent",
+      "url": "https://github.com/nateherkai/scroll-craft",
+      "repo": "nateherkai/scroll-craft",
+      "license": "MIT",
+      "stars": 6727,
+      "language": "JavaScript",
+      "created": "2026-08-22",
+      "updated": "2026-09-30",
+      "forks": 948,
+      "open_issues": 35,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 10220,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2133222306436526375"
+      ],
+      "fetched_at": "2026-12-26T00:34:53.130550+00:00",
+      "path": "entries/coding-agent/nateherkai-scroll-craft.md",
+      "summary": "スクロール位置に同期する動画再生、固定セクション、横移動レール、段階的な見出し表示などを組み込んだWebサイト制作を支援するエージェントスキル。8種類のページ構成、独自のインタラクション、タイポグラフィ・余白・色・奥行きの設計基準を含む。ヘッドレスブラウザでスクロール時の画面変化、コントラスト、動画デコードなどを確認し"
     },
     {
       "name": "OpenGame",
@@ -106710,6 +106826,37 @@
       "summary": "公式READMEによると、Kyroneは第三者AI APIとモデル提供元の参照APIに同じプローブを送り、応答を統計的に比較して判定をRobinhood Chainに記録する。CLIの kyrone verify はEpochBookからプローブセットのハッシュを取得し、公開されたセットのkeccak256を再計算して"
     },
     {
+      "name": "Rogue",
+      "genre": "eval",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "repo": "italianconcerto/roguelm",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの評価値はLLM判定を含む作者側の測定結果。READMEは、リンク先チェックポイントと評価対象の重みが完全一致するか未確認としており、新規実行やGGUF変換へ結果を一般化しないよう記載している。重み編集により安全性や精度が低下する可能性もREADMEに記載。",
+      "stars": 49,
+      "forks": 5,
+      "open_issues": 0,
+      "size_kb": 2500,
+      "language": "Python",
+      "created": "2026-12-09",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 14,
+      "commits_90d": 14,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2136585597364175359"
+      ],
+      "fetched_at": "2026-12-26T00:44:59.402836+00:00",
+      "path": "entries/eval/italianconcerto-roguelm.md",
+      "summary": "オープンウェイト言語モデルの重みを編集し、拒否応答に関与すると判定したMLPニューロンの出力方向を、静かな相手ニューロンに対して90度回転する手法を実装する。READMEによると、拒否方向ベクトルや勾配を使わず、編集行列の特異値を保つ設計。Hugging Face形式のチェックポイントを出力する。"
+    },
+    {
       "name": "3DSceneBench",
       "genre": "eval",
       "url": "https://github.com/PranaLabs/3DSceneBench",
@@ -127250,6 +127397,37 @@
       "summary": "READMEには、物理学・数学などの講義動画コースが分野別に掲載されています。例として、MIT OpenCourseWare、Yale、Stanford、Caltechなどのコースや動画プレイリストへのリンクがあります。"
     },
     {
+      "name": "Mona Sans",
+      "genre": "link-asset",
+      "url": "https://github.com/github/mona-sans",
+      "repo": "github/mona-sans",
+      "license": "OFL-1.1",
+      "stars": 4252,
+      "language": "Shell",
+      "created": "2022-08-15",
+      "updated": "2026-12-25",
+      "forks": 123,
+      "open_issues": 29,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 395343,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2133222306436526375"
+      ],
+      "fetched_at": "2026-12-26T00:38:35.531784+00:00",
+      "path": "entries/link-asset/github-mona-sans.md",
+      "summary": "Mona Sansは可変フォントです。READMEでは、ウェイト、幅、斜体、光学サイズの軸、10種類のスタイルセット、7種類の合字を案内しています。"
+    },
+    {
       "name": "90s Cursor Effects",
       "genre": "link-asset",
       "url": "https://github.com/tholman/cursor-effects",
@@ -127372,6 +127550,37 @@
       "fetched_at": "2026-12-13T03:35:52.965686+00:00",
       "path": "entries/link-asset/zhuyansen-awesome-claude-video-skills.md",
       "summary": "Claude Code、Codexなどのコーディングエージェント向けに、動画制作・編集やモーショングラフィックスのスキルとツールキットを収集する一覧。READMEはカテゴリ別の一覧とフィルター付きページを案内している。"
+    },
+    {
+      "name": "Departure Mono",
+      "genre": "link-asset",
+      "url": "https://github.com/rektdeckard/departure-mono",
+      "repo": "rektdeckard/departure-mono",
+      "license": "MIT",
+      "stars": 3762,
+      "language": "TypeScript",
+      "created": "2024-07-25",
+      "updated": "2026-09-13",
+      "forks": 51,
+      "open_issues": 12,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 12430,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2133222306436526375"
+      ],
+      "fetched_at": "2026-12-26T00:38:47.904424+00:00",
+      "path": "entries/link-asset/rektdeckard-departure-mono.md",
+      "summary": "初期のコマンドラインやGUI、1990年代後半〜2000年代初頭の小さなピクセルフォント、SF作品に着想を得た等幅ピクセルフォント。READMEは、サイズを11px刻みにするとピクセル単位で整った表示になりやすいと案内し、文字間隔の調整も勧めています。"
     },
     {
       "name": "theSVG",
@@ -129654,6 +129863,27 @@
       "fetched_at": "2026-11-08T20:07:36Z",
       "path": "links/link-asset/typingmind.com-scenario-blender-animation-scenario-labs.md",
       "summary": "Blender で Python 経由のキャラクター／物体アニメを作るとき、エージェントが「再生して目で見る」代わりに数値で判断できるようにするための SKILL.md。バウンシングボール、歩行・走行サイクル、ジャンプ、演技カット、リップシンク、目の動き、ステップドキーでのブロッキング、スプライン化、タイミングと間隔、"
+    },
+    {
+      "name": "Scroll Shaders",
+      "genre": "link-asset",
+      "url": "https://scrollshaders.com/",
+      "pricing": "paid",
+      "pricing_detail": "公式料金ページの表示では月額29 USD、年額129 USD、買い切り239 USD。プランにより利用できる素材・機能が異なる。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式トップページは「117 shaders」と表示する一方、料金欄は「All 164 shaders and components」と記載しており、掲載数の数え方または更新状況はページ間で一致しない。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Aruc_N/status/2123770494730088681"
+      ],
+      "fetched_at": "2026-12-26T00:46:51.326749+00:00",
+      "path": "links/link-asset/scrollshaders.com-scroll-shaders.md",
+      "summary": "Webサイトの背景やUIに使う、動きのあるWebGLシェーダー素材を探してプレビューし、コードまたは動画素材として利用する。"
     },
     {
       "type": "link",
@@ -193321,6 +193551,37 @@
       "summary": "Home Assistantから、SmartThingsアプリに対応するSamsung家電を家庭内ネットワーク経由で操作・監視する。READMEでは洗濯機、乾燥機、冷蔵庫、エアコン、オーブンなどを挙げ、電源、運転モード、開始・一時停止・停止、温度、残り時間、ドア状態、エネルギー使用量など、家電が報告する情報に応じた操作"
     },
     {
+      "name": "Spectral.js",
+      "genre": "other",
+      "url": "https://github.com/rvanwijnen/spectral.js",
+      "repo": "rvanwijnen/spectral.js",
+      "license": "MIT",
+      "language": "HTML",
+      "created": "2023-04-03",
+      "updated": "2026-01-01",
+      "archived": false,
+      "stars": 1371,
+      "forks": 35,
+      "open_issues": 4,
+      "size_kb": 1859,
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Yarad_ai/status/2133222306436526375"
+      ],
+      "fetched_at": "2026-12-26T00:37:41.064217+00:00",
+      "path": "entries/other/rvanwijnen-spectral.js.md",
+      "summary": "色をKubelka–Munk理論に基づいて混合するJavaScriptライブラリ。色の混合、2色間のパレット生成、複数色のグラデーション取得に加え、GLSL版では2〜4色の混合と色ごとのtinting strength設定を扱う。"
+    },
+    {
       "name": "Prowl",
       "genre": "other",
       "url": "https://github.com/ProwlEngine/Prowl",
@@ -200367,6 +200628,37 @@
       "fetched_at": "2026-12-24T03:35:09.954582+00:00",
       "path": "entries/other/aewallin-opencamlib.md",
       "summary": "CNCミルや旋盤向けの3Dツールパス生成ライブラリです。READMEでは、指定した(x,y)位置からカッターをモデルに接触するまで下げるDrop-cutterと、一定のz高さでモデル形状に沿ってxy平面上を進むWaterlineツールパスを作るPush-cutterを説明しています。対応カッターとして円筒、ボール、ブル"
+    },
+    {
+      "name": "Konode",
+      "genre": "other",
+      "url": "https://github.com/konabe-studio/konode",
+      "repo": "konabe-studio/konode",
+      "stars": 569,
+      "forks": 18,
+      "open_issues": 14,
+      "size_kb": 6943,
+      "language": "TypeScript",
+      "created": "2026-05-12",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MPL-2.0",
+      "commits_30d": 42,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ruyi3699/status/2123772097088663656"
+      ],
+      "fetched_at": "2026-12-26T00:45:38.524759+00:00",
+      "path": "entries/other/konabe-studio-konode.md",
+      "summary": "公式READMEによると、ブックマーク、開いているタブやセッション、履歴、インストール済み拡張機能の一覧をブラウザー間で同期できます。保存先としてGoogle Drive、GitHub、WebDAVを選べ、エンドツーエンド暗号化は任意です。"
     },
     {
       "name": "chrome-capture",
@@ -229296,6 +229588,30 @@
       "fetched_at": "2026-12-15T08:25:37.931260+00:00",
       "path": "models/rag/unsloth-embeddinggemma-2-gguf.md",
       "summary": "Google DeepMindのEmbeddingGemma 2をGGUF形式で利用できる。モデルカードはテキスト（コードを含む）、画像、動画、音声を768次元の共通ベクトル空間に埋め込むモデルと説明し、検索、RAG、分類、クラスタリングなどを用途例に挙げている。これらはモデルカードの説明であり、この登録での独立評価で"
+    },
+    {
+      "name": "XLaw-JP-4B",
+      "genre": "rag",
+      "url": "https://huggingface.co/X-LawJapan/xlaw-jp-4b",
+      "model": "X-LawJapan/xlaw-jp-4b",
+      "license": "apache-2.0",
+      "downloads": 42,
+      "likes": 0,
+      "created": "2026-12-24",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "司法試験の年度別スコア、Qwen3.5-4Bを基盤とすること、検索・追加学習の構成、GGUFのサイズ、Ollama／llama.cpp対応は公式モデルカード本文を取得できず確認できていない。これらは投稿者の報告として扱い、独立検証済みの性能とはみなさない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2136473288830533726"
+      ],
+      "fetched_at": "2026-12-26T00:48:22Z",
+      "path": "models/rag/x-lawjapan-xlaw-jp-4b.md",
+      "summary": "日本法に関する質問への回答を想定したモデル。公式API資料では、小型モデル xlaw-jp-4b による回答について、検索・出典つきで利用できると案内されている。"
     },
     {
       "type": "article",
