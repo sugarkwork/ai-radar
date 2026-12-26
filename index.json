@@ -1,5 +1,5 @@
 {
-  "count": 9647,
+  "count": 9664,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -11073,6 +11073,37 @@
       "summary": "テキストと3D人体動作をそれぞれ符号化し、類似度を計算して動作を検索する。READMEには、テキストと.npy形式の動作特徴量の類似度計算、および検索デモの起動手順がある。"
     },
     {
+      "name": "Direct3D-V3",
+      "genre": "3d-motion",
+      "url": "https://github.com/DreamTechAI/Direct3D-V3",
+      "repo": "DreamTechAI/Direct3D-V3",
+      "license": "MIT",
+      "stars": 316,
+      "language": "Python",
+      "created": "2026-11-18",
+      "updated": "2026-12-24",
+      "forks": 25,
+      "open_issues": 4,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 3012356,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではデモ環境をLinux、Python 3.12、PyTorch 2.14.1、CUDA 13.0としている。DINOv3 ViT-H+は承認済みアカウントでのアクセス申請が必要。既定の画像補助経路で使うQwen-Image-2.1-Turboは研究ライセンスで、商用利用には別途許可が必要。実行・生成品質は独立検証していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2123946243852554667"
+      ],
+      "fetched_at": "2026-12-26T06:43:05.398734+00:00",
+      "path": "entries/3d-motion/dreamtechai-direct3d-v3.md",
+      "summary": "画像と粗いメッシュを条件に、SDFボクセル領域でのlatent-free diffusion transformerを使ってメッシュを精細化する。READMEには既存のOBJ、GLB、PLYを粗いメッシュとして渡す方法、解像度512/1024/1536の段階的生成、任意のalbedoテクスチャ生成が記載されている。RE"
+    },
+    {
       "name": "AnyHair",
       "genre": "3d-motion",
       "url": "https://github.com/baitouwuya/any-hair",
@@ -14114,6 +14145,37 @@
       "fetched_at": "2026-12-05T13:20:17.665743+00:00",
       "path": "entries/3d-motion/toyxyz-toyxyz-blender-retargeter.md",
       "summary": "READMEによると、体型の異なるリグ間で人型モーションを転送し、ライブプレビュー後にBlender Actionへベイクできます。自動ボーン照合、手動マッピング、JSONプリセット、参照ポーズ・四肢のリーチ・ルート移動・足の接地の調整に対応します。手の接触制御には制限があり、荷重動作で手のひらを接地したままにする機能"
+    },
+    {
+      "name": "PlanTo3D",
+      "genre": "3d-motion",
+      "url": "https://github.com/23f2005639/planTo3D",
+      "repo": "23f2005639/planTo3D",
+      "license": "MIT",
+      "stars": 89,
+      "language": "Python",
+      "created": "2026-11-15",
+      "updated": "2026-12-04",
+      "forks": 17,
+      "open_issues": 0,
+      "commits_30d": 34,
+      "commit_cadence": "daily",
+      "commits_90d": 62,
+      "size_kb": 15211,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではLinuxで開発・テスト済みとされる。macOSとWindowsの手順は実行されていない。必要素材は別途取得が必要で、READMEはPoly Haven由来・CC0と説明しているが、素材配布条件の個別確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dogahack/status/2136613277018812875"
+      ],
+      "fetched_at": "2026-12-26T06:49:56.854410+00:00",
+      "path": "entries/3d-motion/23f2005639-planto3d.md",
+      "summary": "PDFの間取り図から壁・ドア・窓・部屋・階段などを検出し、確認画面で修正してから家具付きの3D住宅を生成します。ブラウザーで歩行、俯瞰表示、地図表示、計測、スクリーンショット、録画ができます。README記載の機能で、独立した実機検証は行っていません。"
     },
     {
       "type": "repo",
@@ -21469,6 +21531,22 @@
       ],
       "fetched_at": "2026-12-24T16:26:39.673249+00:00",
       "path": "articles/2026-12-24-author-claude-opus-5.6-extra-high-3d.md"
+    },
+    {
+      "name": "Claude Opus 5.6とヘッドレスBlenderでDuneの爆発4ショットを再現した制作記録",
+      "genre": "3d-motion",
+      "url": "https://karasukami.com/news/cranefomo-claude-opus-5-6-headless-blender-dune-explosion/",
+      "published": "2026-12-26",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/karasukami_ai/status/2136660631365488751"
+      ],
+      "fetched_at": "2026-12-26T06:40:44.062523+00:00",
+      "path": "articles/2026-12-26-author-claude-opus-5.6-blender-dune-4.md"
     },
     {
       "name": "Comet: Growing Full-Body Motion from Egocentric Observations",
@@ -45171,6 +45249,24 @@
       "path": "articles/2026-11-09-https-x.com-i-article-2118611825109729280.md"
     },
     {
+      "name": "AI動画の今週(5)：11月第3週に伸びた型",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/11/21/ai-video-weekly-05/",
+      "published": "2026-11-21",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "SNS投稿の表示・いいね数や著者の観測結果は記事内の報告で、独立確認していない。各SNSでの検索順位・表示条件も変動しうる。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2123951991957454935"
+      ],
+      "fetched_at": "2026-12-26T06:40:25.543190+00:00",
+      "path": "articles/2026-11-21-author-ai-5-11-3.md"
+    },
+    {
       "name": "AI動画の指示を具体化する：カメラワーク名を使う",
       "genre": "article",
       "url": "https://x.com/tetumemo/status/2119916693346799846",
@@ -63269,6 +63365,24 @@
       "path": "articles/2026-11-12-author-notion-fireworks-ai.md"
     },
     {
+      "name": "Nous Research partners with Microsoft to bring Hermes Agent to the enterprise",
+      "genre": "article",
+      "url": "https://nousresearch.com/hermes-enterprise-in-microsoft-teams",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・隔離方式・共有スキルの効果は記事中のNous Researchの説明であり、独立検証は未確認。記事は提供内容を説明する発表記事で、具体的な導入手順は掲載していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2123959599619514434"
+      ],
+      "fetched_at": "2026-12-26T06:45:30.116760+00:00",
+      "path": "articles/2026-11-18-author-nous-research-partners-with-microsoft-to-bring-hermes-agent-to-the-enterprise.md"
+    },
+    {
       "name": "Now Hacked: 大丸鋲螺製作所のオンラインショップ情報漏えい記事",
       "genre": "article",
       "url": "https://now-hacked.com/en/incidents/76546",
@@ -71437,6 +71551,24 @@
       ],
       "fetched_at": "2026-12-04T10:35:43.931689+00:00",
       "path": "articles/2026-11-05-author-welm-image-a-unified-image-generation-model-towards-visual-intelligence.md"
+    },
+    {
+      "name": "WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.26409",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク性能や比較結果は論文著者らの報告であり、ここでは独立に再現・検証していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123930230419009730"
+      ],
+      "fetched_at": "2026-12-26T06:43:49.002620+00:00",
+      "path": "articles/2026-11-19-author-wemm-video-pushing-the-frontiers-of-open-source-omni-modal-video-understanding.md"
     },
     {
       "name": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
@@ -101550,6 +101682,37 @@
       "fetched_at": "2026-12-21T19:02:24.489324+00:00",
       "path": "entries/coding-agent/kevintngo-inkloop.md",
       "summary": "Inkloopはコーディングエージェント向けのアートスタイル集で、READMEではRuneを「Medieval Storybook」として案内しています。Runeを使う依頼例として、月夜の庭を題材にしたブックプレートや、紋章風の予報アイコンと雨が近づく際の雲のアニメーションが示されています。投稿者は、Runeの画風に不"
+    },
+    {
+      "name": "brain-recall",
+      "genre": "coding-agent",
+      "url": "https://github.com/0xTaoZ/brain-recall",
+      "repo": "0xTaoZ/brain-recall",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-12-04",
+      "updated": "2026-12-16",
+      "archived": false,
+      "stars": 39,
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 16,
+      "commits_90d": 16,
+      "commit_cadence": "weekly",
+      "size_kb": 237,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2133005580415775049"
+      ],
+      "fetched_at": "2026-12-26T06:46:31.643816+00:00",
+      "path": "entries/coding-agent/0xtaoz-brain-recall.md",
+      "summary": "READMEによると、Claude Code、Codex、Gemini CLI、OpenCodeなどのセッション履歴と各エージェントのメモリファイルを共有インデックス化し、過去の作業を検索できる。検索結果にはファイルと行の出典情報が付く。Cursorもメモリファイルの共有対象として記載されている。これらはREADMEに"
     },
     {
       "name": "Thenwise",
@@ -140522,6 +140685,27 @@
       "fetched_at": "2026-12-26T03:04:33Z",
       "path": "links/link-service/i8k.tv-i8k.md",
       "summary": "映画・ドラマ・アニメなどの外部サイトを分類して探せる影视ナビゲーションサイト。"
+    },
+    {
+      "name": "myNoise",
+      "genre": "link-service",
+      "url": "https://mynoise.net/",
+      "pricing": "freemium",
+      "pricing_detail": "公式サイトは無料で利用可能。任意の寄付でウェブサイトの lifetime privileged access を得られる。寄付額の例は1回$10〜$30、または月$5。モバイルアプリは別製品で別途購入。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "サイト上の音源は個人・私的利用向け。公開・業務利用などには別途許諾が必要と公式ライセンス案内に記載。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/abir35627/status/2123922793666646105"
+      ],
+      "fetched_at": "2026-12-26T06:35:05Z",
+      "path": "links/link-service/mynoise.net-mynoise.md",
+      "summary": "環境音やサウンドスケープを再生し、集中・休息などのための聴取環境を整える。"
     },
     {
       "name": "n8n",
@@ -191803,6 +191987,37 @@
       "summary": "CT画像またはMR画像から解剖学的構造をセグメンテーションする。READMEでは、標準タスク total は117クラス、total_mr はMR画像の50クラスと説明されている。"
     },
     {
+      "name": "WinScript",
+      "genre": "other",
+      "url": "https://github.com/flick9000/winscript",
+      "repo": "flick9000/winscript",
+      "license": "GPL-3.0",
+      "stars": 3175,
+      "language": "Astro",
+      "created": "2024-05-29",
+      "updated": "2026-12-20",
+      "forks": 195,
+      "open_issues": 8,
+      "commits_30d": 43,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 18367,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2132994364850700323"
+      ],
+      "fetched_at": "2026-12-26T06:48:58.506153+00:00",
+      "path": "entries/other/flick9000-winscript.md",
+      "summary": "Windowsの不要コンポーネント削除、プライバシー関連設定の変更、パフォーマンス調整、アプリ一括インストール用スクリプトの生成、無人セットアップ用autounattend.xmlの作成を行うツール。READMEではMicrosoft Store、OneDrive、Copilot、Edgeのアンインストール、テレメトリ"
+    },
+    {
       "name": "Stream Tube",
       "genre": "other",
       "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
@@ -196453,6 +196668,37 @@
       "type": "repo",
       "path": "entries/other/morluto-awesome-reverse-engineering.md",
       "summary": "リバースエンジニアリングのツールと学習リソースを、対象別に整理したキュレーションリスト。"
+    },
+    {
+      "name": "FreePEP",
+      "genre": "other",
+      "url": "https://github.com/siknet/FreePEP",
+      "repo": "siknet/FreePEP",
+      "license": "MIT",
+      "stars": 1988,
+      "language": "Python",
+      "created": "2026-08-31",
+      "updated": "2026-12-21",
+      "forks": 294,
+      "open_issues": 3,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 257,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは教材の著作権は人民教育出版社等に帰属するとし、商用利用を禁止、ダウンロード後24時間以内の削除を求めています。利用時はこの条件と公式教材の利用条件を確認してください。README内の大量取得を促す説明と、他利用者への負荷を抑えるよう求める注意書きは併記されています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2132994112865566836"
+      ],
+      "fetched_at": "2026-12-26T06:49:07.498618+00:00",
+      "path": "entries/other/siknet-freepep.md",
+      "summary": "人教社中小学電子教材プラットフォーム向けに、教材カタログから学段・学科・学年などを選び、一括ダウンロードしてPDFに合成するツール。READMEは780冊超の内蔵カタログ、WebUIと対話式CLI、高解像度JPG取得とPDF合成を説明しています。これらはREADME記載の機能説明で、独立した動作検証はしていません。"
     },
     {
       "name": "Transub Player",
@@ -209019,6 +209265,37 @@
       "summary": "READMEによると、Solanaトークンの上位保有者をスキャンし、実際の流通量に対する保有割合、関連ウォレットの統合表示、関連・新規・送金されたウォレットが現在の流動性に売却した場合の価格シナリオを表示します。Mint・Freeze権限、変更可能なメタデータ、Token-2022の送金手数料、流動性を引き出せる主体も"
     },
     {
+      "name": "House Planner",
+      "genre": "other",
+      "url": "https://github.com/egmalt/house-planner",
+      "repo": "egmalt/house-planner",
+      "license": "MIT",
+      "stars": 441,
+      "language": "TypeScript",
+      "created": "2026-10-01",
+      "updated": "2026-10-01",
+      "forks": 48,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 6914,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 本文に記載した事項。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dogahack/status/2136613277018812875"
+      ],
+      "fetched_at": "2026-12-26T06:49:03.730716+00:00",
+      "path": "entries/other/egmalt-house-planner.md",
+      "summary": "ミリメートル単位の実寸2D間取りを作成し、壁・ドア・窓・家具などを配置できます。3DではModel表示と、壁材・外装仕上げに応じたMaterials表示を選べます。衛生・電気・給水・床暖房の各ネットワークを編集し、間取りとネットワークから数量を計算して、JSON価格カタログに基づく資材見積もりを作成できます。READM"
+    },
+    {
       "name": "CupO-X",
       "genre": "other",
       "url": "https://github.com/kbykb/CupO-X",
@@ -210005,6 +210282,37 @@
       "fetched_at": "2026-11-29T02:38:49.016023+00:00",
       "path": "entries/other/kekee000-fonteditor-core.md",
       "summary": "READMEによると、TTF、WOFF、WOFF2、EOT、SVGの読み書きと、OTFの読み込み・TTFへの変換に対応する。グリフの調整、SVGからのグリフ生成、フォントの最適化・統合・検索などの機能も記載されている。"
+    },
+    {
+      "name": "bevy_voxel_world",
+      "genre": "other",
+      "url": "https://github.com/splashdust/bevy_voxel_world",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 取得済みGitHub API情報のlicenseはApache-2.0だが、READMEのライセンスバッジはMIT/Apacheと表示している。適用ライセンスをREADME本文だけでは確定できない。 READMEのライセンスバッジはMIT/Apache-2.0と示す一方、取得済みGitHub API情報はApache-2.0。ライセンス表記に食い違いがあるため、適用条件はリポジトリのLICENSEで確認が必要。投稿文の編集差分を別ワールド・ネットワーク・セーブファイルへ移せるという説明は、提供されたREADME本文では確認できない。Bevyの対応バージョンや依存条件も、この本文からは確認できない。",
+      "repo": "splashdust/bevy_voxel_world",
+      "stars": 381,
+      "forks": 49,
+      "open_issues": 4,
+      "size_kb": 44280,
+      "language": "Rust",
+      "created": "2023-10-29",
+      "updated": "2026-12-21",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 15,
+      "commits_90d": 91,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2123952032281190891"
+      ],
+      "fetched_at": "2026-12-26T06:39:03.558728+00:00",
+      "path": "entries/other/splashdust-bevy_voxel_world.md",
+      "summary": "Bevyでボクセル地形を生成・変更するプラグイン。READMEによると、マルチスレッドのメッシュ生成、チャンクの生成・破棄、テクスチャ割り当てに対応する。地形参照関数によるプロシージャル層と、set_voxelで変更してHashMapに保持する永続層があり、永続層がプロシージャル層を上書きする。材質ごとに上面・側面・下"
     },
     {
       "name": "Anthropic / Claude Privacy Rights & GDPR Toolkit",
@@ -213682,6 +213990,37 @@
       "summary": "READMEでは、コンピューター基礎、プログラミング、テスト設計、API/UI自動化、性能テスト、CI/CD、AI支援テスト、AIアプリ評価までを段階別に学ぶロードマップとして紹介されています。AI関連章には、AIによるテスト用例・スクリプト作成やコードレビュー、RAG/Agent/大規模言語モデルの評価などが挙げられ"
     },
     {
+      "name": "textmode.js",
+      "genre": "other",
+      "url": "https://github.com/humanbydefinition/textmode.js",
+      "repo": "humanbydefinition/textmode.js",
+      "license": "MIT",
+      "stars": 206,
+      "language": "TypeScript",
+      "created": "2025-07-14",
+      "updated": "2026-12-14",
+      "forks": 4,
+      "open_issues": 2,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 42,
+      "size_kb": 6131,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132996632438256060"
+      ],
+      "fetched_at": "2026-12-26T06:45:36.266816+00:00",
+      "path": "entries/other/humanbydefinition-textmode.js.md",
+      "summary": "ブラウザー上でASCIIアート／テキストモードのグラフィックスをリアルタイム描画するライブラリ。文字・色・glyph rampや2D/3Dプリミティブの描画、TTF/OTF/WOFFフォントやビットマップタイルセットの読込、独立したグリッド・フォント・変換・不透明度・ブレンドモードを持つレイヤー合成に対応するとREAD"
+    },
+    {
       "name": "Portals",
       "genre": "other",
       "url": "https://github.com/emollick/ai-portals",
@@ -213926,6 +214265,37 @@
       "fetched_at": "2026-12-20T23:54:47.728971+00:00",
       "path": "entries/other/niluk-worldmodels101.md",
       "summary": "ワールドモデルの5分類を9章で学ぶ対話型コース。READMEによると約2時間、登録不要で、各章に操作できる例、論文への参照、短いクイズ、印刷用PDFがある。"
+    },
+    {
+      "name": "obliterate-model",
+      "genre": "other",
+      "url": "https://github.com/0xSero/obliterate-model",
+      "repo": "0xSero/obliterate-model",
+      "license": "MIT",
+      "stars": 195,
+      "language": "Python",
+      "created": "2026-12-15",
+      "updated": "2026-12-15",
+      "forks": 39,
+      "open_issues": 3,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 22,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEには対応形式やベンチマーク値の記載があるが、実行条件・依存関係の詳細は確認できない。評価値はREADME記載の作者報告であり、独立実測ではない。投稿にあるGSM8K 98.0%→98.0%はREADMEにも同じ値があるが、READMEではStock 50問、編集後50/50 exact matchと記載。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2133012232497725562"
+      ],
+      "fetched_at": "2026-12-26T06:38:24.210155+00:00",
+      "path": "entries/other/0xsero-obliterate-model.md",
+      "summary": "LLMの拒否方向アブレーションを、BF16や量子化済みのチェックポイントに対して行うAgent Skill。READMEはFP8、MXFP4、NVFP4を含むネイティブ量子化形式での編集、GPU上でsafetensorsのシャードを順に処理する方式、および量子化格子を直接更新するgrid_quant.pyを説明している"
     },
     {
       "name": "Uncensored Models",
@@ -215996,6 +216366,37 @@
       "fetched_at": "2026-12-23T07:40:32.065855+00:00",
       "path": "entries/other/codejunkie99-rattlecraft.md",
       "summary": "作者のREADMEによると、レイヤー、マスク、調整レイヤー、PSD・PNGなどの読み書き、画像フィルター、タイムライン、3Dレイヤー、JSONパラメーターによる自動化に対応。CLIとMCPサーバーを提供する。"
+    },
+    {
+      "name": "pydelatin",
+      "genre": "other",
+      "url": "https://github.com/kylebarron/pydelatin",
+      "repo": "kylebarron/pydelatin",
+      "license": "MIT",
+      "stars": 98,
+      "language": "C",
+      "created": "2020-07-25",
+      "updated": "2026-12-14",
+      "forks": 12,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 21,
+      "size_kb": 2803,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2133004190196572599"
+      ],
+      "fetched_at": "2026-12-26T06:44:05.158751+00:00",
+      "path": "entries/other/kylebarron-pydelatin.md",
+      "summary": "標高または高さマップの配列から地形メッシュを生成します。2次元配列のほか、幅と高さを指定した1次元配列を入力でき、最大三角形誤差や三角形数・頂点数の上限などを設定できます。頂点と三角形インデックスを取得でき、decode_eleでMapbox Terrain RGBまたはTerrarium PNG配列を標高に変換できま"
     },
     {
       "name": "LivLiv Stage",
@@ -248410,6 +248811,37 @@
       "summary": "READMEによると、脚本、キャラクター・場面・小道具の設定、絵コンテ、Seedance向けの構造化プロンプト、素材接続表を作成する。出力にはオフラインHTML看板も含まれる。画像や完成動画は外部で生成する必要がある。"
     },
     {
+      "name": "NeonClipping",
+      "genre": "video-gen",
+      "url": "https://github.com/iamajmeena/neonclipping",
+      "repo": "iamajmeena/neonclipping",
+      "license": "AGPL-3.0",
+      "stars": 3805,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-12-06",
+      "forks": 280,
+      "open_issues": 101,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 91,
+      "size_kb": 8149,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿はMITと記載していますが、取得済みリポジトリ情報のライセンスはAGPL-3.0です。README本文にはライセンス条件の説明がなく、元投稿のMIT表記とは一致しません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Ryrenz/status/2123960091812475125"
+      ],
+      "fetched_at": "2026-12-26T06:49:19.631134+00:00",
+      "path": "entries/video-gen/iamajmeena-neonclipping.md",
+      "summary": "YouTube・Twitch・Kickの動画やローカルMP4から、字幕・タイトル・冒頭文付きの9:16縦型クリップを作成する。Fast modeは音声を先に解析し、候補部分だけ動画を取得して字幕付きで書き出す。Deep modeでは動画全体を取得し、映像の動きやカット密度も候補選びに使う。顔カメラとゲーム映像のレイアウ"
+    },
+    {
       "name": "ComfyUI-AnimateDiff-Evolved",
       "genre": "video-gen",
       "url": "https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved",
@@ -252727,6 +253159,37 @@
       "fetched_at": "2026-12-21T21:15:09.308215+00:00",
       "path": "entries/video-gen/eyeline-labs-id-v2v.md",
       "summary": "公式READMEによると、入力動画、スタイル付き先頭フレーム、任意の追加キーフレーム、テキストプロンプトを使って、シーン・照明・スタイルをキーフレームに沿わせた動画を生成する。READMEは人物の同一性や表情、視線、身体の動きを保つことを目的・機能として説明しているが、これはREADMEの記述であり、独立実測ではない。"
+    },
+    {
+      "name": "WeMM-Video",
+      "genre": "video-gen",
+      "url": "https://github.com/Tencent/WeMM-Video",
+      "repo": "Tencent/WeMM-Video",
+      "license": "unknown",
+      "stars": 347,
+      "language": "Python",
+      "created": "2026-11-17",
+      "updated": "2026-12-03",
+      "forks": 20,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 18,
+      "size_kb": 49737,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの能力・ベンチマーク記述はリポジトリ作者による説明で、独立検証ではありません。モデル重みごとの利用条件はREADMEに示されたリンク先を含め今回の確認範囲では不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123930230419009730"
+      ],
+      "fetched_at": "2026-12-26T06:43:54.538398+00:00",
+      "path": "entries/video-gen/tencent-wemm-video.md",
+      "summary": "テキスト・画像・音声・動画を入力し、テキストで応答する中国語・英語対応のマルチモーダルモデル群。動画ではフレームと元音声を併用でき、音声や動画の理解・推論を扱うとREADMEは説明しています。動画生成機能の記載はありません。"
     },
     {
       "name": "HyperFrames Motion Library",
