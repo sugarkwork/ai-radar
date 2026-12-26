@@ -1,5 +1,5 @@
 {
-  "count": 10182,
+  "count": 10201,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -51182,6 +51182,24 @@
       "path": "articles/2026-12-13-author-building-a-photorealistic-browser-game-with-gpt-6.3-astra.md"
     },
     {
+      "name": "Building always-on agents",
+      "genre": "article",
+      "url": "https://claude.com/ja/resources/articles/building-always-on-agents",
+      "published": "2026-11-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "78%のコスト差はAnthropicが記載した長期コーディングベンチマーク上の主張。記事本文にはベンチマークの詳細条件が示されていないため、独立検証済みの一般的なコスト差として扱わない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132619156248031472"
+      ],
+      "fetched_at": "2026-12-26T12:31:41.288172+00:00",
+      "path": "articles/2026-11-13-author-building-always-on-agents.md"
+    },
+    {
       "name": "Building always-on agents: agentic AI architecture",
       "genre": "article",
       "url": "https://claude.com/resources/articles/building-always-on-agents",
@@ -55110,6 +55128,24 @@
       "path": "articles/2026-11-26-author-deepl-ai-aure-v2.md"
     },
     {
+      "name": "DeepSeek API Docs Change Log: DeepSeek-V4.1-Flash-1214 Update",
+      "genre": "article",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "並列ツール呼び出しによる待ち時間・タスク時間の改善はDeepSeekの説明であり、ここでは独立実測していない。Responses API資料では parallel_tool_calls パラメーターは無視され、並列呼び出しは常時有効と説明されているため、API形式ごとの設定方法を一律に解釈しないこと。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132738076061413515"
+      ],
+      "fetched_at": "2026-12-26T12:27:07.731842+00:00",
+      "path": "articles/2026-12-14-author-deepseek-api-docs-change-log-deepseek-v4.1-flash-1214-update.md"
+    },
+    {
       "name": "DeepSeek API に音声と検索、1時間の文字起こしは約12セント",
       "genre": "article",
       "url": "https://lifemakers.com/articles/deepseek-api-app-features-voice-search-pricing",
@@ -55857,6 +55893,24 @@
       ],
       "fetched_at": "2026-12-14T07:38:19.891643+00:00",
       "path": "articles/2023-09-12-author-efficient-memory-management-for-large-language-model-serving-with-pagedattention.md"
+    },
+    {
+      "name": "EfficientSkillの精査とコードレビュー用スキルでの再現報告",
+      "genre": "article",
+      "url": "https://x.com/FluxxwaveMaster/status/2132623605129499022",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "再現実験の数値、実運用レビューの結果、論文の採算・ノイズに関する評価は投稿者の報告であり、独立した再実施や測定は確認していない。論文自体はarXivのプレプリントで、査読済みとは確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FluxxwaveMaster/status/2132623605129499022"
+      ],
+      "fetched_at": "2026-12-26T12:30:16.799233+00:00",
+      "path": "articles/2026-12-15-author-efficientskill.md"
     },
     {
       "name": "Eleven Dubbing v2.5：歌唱を含む動画吹き替え",
@@ -58583,6 +58637,24 @@
       ],
       "fetched_at": "2026-12-02T05:35:25.487118+00:00",
       "path": "articles/2026-12-01-author-google-rolls-out-7-big-android-features-including-asl-to-text.md"
+    },
+    {
+      "name": "Google SearchのトップページにGeminiのショートカットとチャット履歴サイドバーを追加",
+      "genre": "article",
+      "url": "https://9to5google.com/2026/11/19/google-search-homepage-gemini-sidebar-update/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はRobby Steinによる発表を確認したと報じる一方、記事執筆時点では筆者の端末で新デザインを確認できていない。機能の実機提供状況は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2124087847515013582"
+      ],
+      "fetched_at": "2026-12-26T12:23:05.396625+00:00",
+      "path": "articles/2026-11-19-author-google-search-gemini.md"
     },
     {
       "name": "Google SpannerCG：AIコーディングエージェント向けコードグラフの紹介と導入手順",
@@ -64741,6 +64813,24 @@
       "path": "articles/2026-10-21-author-meta-q3-2026.md"
     },
     {
+      "name": "Meta reconsiders net-zero timeline as emissions rise",
+      "genre": "article",
+      "url": "https://trellis.net/article/meta-2026-sustainability-report/",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値と背景はTrellis記事の報道内容。記事がリンクするMeta 2026 Sustainability Report PDFは確認ツールで取得できず、数値の独立照合は未完了。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2124087847515013582"
+      ],
+      "fetched_at": "2026-12-26T12:22:56.157710+00:00",
+      "path": "articles/2026-11-19-author-meta-reconsiders-net-zero-timeline-as-emissions-rise.md"
+    },
+    {
       "name": "Meta's AI ambitions circle back to advertising",
       "genre": "article",
       "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
@@ -64775,6 +64865,22 @@
       ],
       "fetched_at": "2026-12-22T02:20:01.727272+00:00",
       "path": "articles/2026-12-20-author-meta-s-muse-will-use-your-chats-for-instagram-ads-what-about-the-eu.md"
+    },
+    {
+      "name": "Metano launches with $12M to help enterprises secure AI agents",
+      "genre": "article",
+      "url": "https://siliconangle.com/2026/11/19/metano-launches-with-12m-to-help-enterprises-secure-ai-agents/",
+      "published": "2026-11-19",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2124087847515013582"
+      ],
+      "fetched_at": "2026-12-26T12:23:34.200752+00:00",
+      "path": "articles/2026-11-19-author-metano-launches-with-12m-to-help-enterprises-secure-ai-agents.md"
     },
     {
       "name": "Metatron — A Promptable Whole-Body Execution Layer for Humanoids",
@@ -67435,6 +67541,22 @@
       "path": "articles/2026-12-18-author-open-weights-are-under-threat-the-proposed-trace-act-would-restrict-access-to-op.md"
     },
     {
+      "name": "OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby",
+      "genre": "article",
+      "url": "https://thedefiant.io/frontier/ai/openai-brings-gpt-live-1-1-to-api-with-cheaper-standby",
+      "published": "2026-11-20",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2124087847515013582"
+      ],
+      "fetched_at": "2026-12-26T12:23:25.624990+00:00",
+      "path": "articles/2026-11-20-author-openai-brings-gpt-live-1.1-to-api-with-cheaper-standby.md"
+    },
+    {
       "name": "OpenAI Disbands Its Robotics Team: Why GPT-6 Astra Is the New Robot Brain",
       "genre": "article",
       "url": "https://explainx.ai/blog/openai-disbands-robotics-team-gpt-6-astra-robots-fortune-2026",
@@ -68465,6 +68587,42 @@
       ],
       "fetched_at": "2026-12-24T20:13:30.986332+00:00",
       "path": "articles/2026-12-16-author-performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer.md"
+    },
+    {
+      "name": "Perplexity ComputerをChrome・Edge・Brave・Arcで使うブラウザー拡張機能の記事",
+      "genre": "article",
+      "url": "https://cryptobriefing.com/perplexity-computer-chromium-browser-extension/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事が述べる拡張機能の公開時期、版番号・サイズ、バックグラウンドでのデータ収集に関する説明は、今回確認した公式資料では確認できていない。プライバシーの説明は記事がPerplexity側の主張として紹介した内容で、独立検証ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2124087847515013582"
+      ],
+      "fetched_at": "2026-12-26T12:23:11.655616+00:00",
+      "path": "articles/2026-11-20-author-perplexity-computer-chrome-edge-brave-arc-5c596cb90fdcbf5b.md"
+    },
+    {
+      "name": "Perplexity ComputerをChrome・Edge・Brave・Arcで使うブラウザー拡張機能の記事",
+      "genre": "article",
+      "url": "https://www.tokenpost.com/news/technology/62349",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された機能・データ取扱いの説明は独立検証していない。実用性と再現性は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2124087847515013582"
+      ],
+      "fetched_at": "2026-12-26T12:23:04.751510+00:00",
+      "path": "articles/2026-11-20-author-perplexity-computer-chrome-edge-brave-arc.md"
     },
     {
       "name": "Perplexity Launches Frontier Research With 10,000+ GPUs",
@@ -72515,6 +72673,24 @@
       ],
       "fetched_at": "2026-12-14T07:37:24.554626+00:00",
       "path": "articles/2024-03-04-author-taming-throughput-latency-tradeoff-in-llm-inference-with-sarathi-serve.md"
+    },
+    {
+      "name": "Tandem Health poursuit son déploiement dans les hôpitaux publics en France",
+      "genre": "article",
+      "url": "https://souverainete-it.fr/tandem-health-poursuit-son-deploiement-dans-les-hopitaux-publics-en-france/",
+      "published": "2026-08-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や効果の説明は記事および掲載された病院関係者の発言に基づく。独立した動作検証や効果測定は確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132738076061413515"
+      ],
+      "fetched_at": "2026-12-26T12:27:34.462659+00:00",
+      "path": "articles/2026-08-26-author-tandem-health-poursuit-son-d-ploiement-dans-les-h-pitaux-publics-en-france.md"
     },
     {
       "name": "TangiMap: Context-Aware Generative Function Mapping for Tangible Input Devices",
@@ -77396,6 +77572,24 @@
       "path": "articles/2026-12-23-author-cartes-sur-tables-fran-ois-hollande-d-voile-un-jeu-pour-affronter-les-questions.md"
     },
     {
+      "name": "À Dunkerque, le scribe IA soigne la paperasse sans guérir le désert médical",
+      "genre": "article",
+      "url": "https://alliancy.fr/a-dunkerque-le-scribe-ia-soigne-la-paperasse-sans-guerir-le-desert-medical-24e634b0-6707-4b01-8dde-195ac97c3300",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "費用対効果は病院側がROI調査未実施と説明。音声削除や契約上の可逆性などはTandem側の説明として記事に記載され、独立確認されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132737924999315891"
+      ],
+      "fetched_at": "2026-12-26T12:19:49.568643+00:00",
+      "path": "articles/2026-12-14-author-dunkerque-le-scribe-ia-soigne-la-paperasse-sans-gu-rir-le-d-sert-m-dical.md"
+    },
+    {
       "name": "「4000個」のアプリを自作　最初は“全然興味ナシ“だった社員を巻き込んだ、老舗建設会社のDXがすごかった",
       "genre": "article",
       "url": "https://www.itmedia.co.jp/business/articles/2611/20/news030.html",
@@ -78704,6 +78898,42 @@
       ],
       "fetched_at": "2026-12-04T11:19:11.443226+00:00",
       "path": "articles/2026-11-13-author-3e53a65d.md"
+    },
+    {
+      "name": "ダンケルク病院におけるAI医療記録支援の導入",
+      "genre": "article",
+      "url": "https://www.deltafm.fr/l-hopital-de-dunkerque-mise-sur-l-ia-pour-ameliorer-les-consultations",
+      "published": "2026-11-19",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "所要時間の短縮や患者受け入れ増加などの効果は記事中の病院側の説明・期待であり、独立した評価結果は示されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132737924999315891"
+      ],
+      "fetched_at": "2026-12-26T12:19:56.554754+00:00",
+      "path": "articles/2026-11-19-author-ai-9ac1a53375067cd6.md"
+    },
+    {
+      "name": "ダンケルク：クラスIIa認証のAIスクライブが医師を支援",
+      "genre": "article",
+      "url": "https://www.briefia.fr/article/dunkerque-une-ia-scribe-certifiee-2a-assiste-les-medecins",
+      "published": "2026-10-30",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "導入実績、認証、処理時間、データ保護などはBrief IAが報じた内容。この記事以外の独立資料との照合は行っていない。記事中の効果や企業の技術的主張は報告として扱う。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132737924999315891"
+      ],
+      "fetched_at": "2026-12-26T12:21:27.904597+00:00",
+      "path": "articles/2026-10-30-author-iia-ai.md"
     },
     {
       "name": "テスト作成工数を最大90%削減するAI×QA専門家のサービス「DAAQ」提供開始",
@@ -107781,6 +108011,37 @@
       "summary": "既存の.blend、glTF/GLB、OBJ、FBX、USD、PLY、STL、プリミティブのJSONシーン仕様、またはアイデアからシーンを用意し、対象ビューの画像を目標にして各オブジェクトのUVテクスチャ、Principled BSDFマテリアル、照明を設定する手順を提供する。出力は編集・再照明・別カメラからのレンダリ"
     },
     {
+      "name": "omp-lora",
+      "genre": "coding-agent",
+      "url": "https://github.com/wolfiesch/omp-lora",
+      "repo": "wolfiesch/omp-lora",
+      "license": "MIT",
+      "stars": 29,
+      "language": "Python",
+      "created": "2026-12-06",
+      "updated": "2026-12-09",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 22,
+      "commit_cadence": "daily",
+      "commits_90d": 22,
+      "size_kb": 6344,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマーク結果は作者の報告で、独立検証は未確認。READMEは対象モデルのライセンスをApache-2.0と記載するが、ベースモデル自体の利用条件はこのREADMEだけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132732596064792720"
+      ],
+      "fetched_at": "2026-12-26T12:20:01.871108+00:00",
+      "path": "entries/coding-agent/wolfiesch-omp-lora.md",
+      "summary": "Qwen4-35B-A3B用のcoding-agent LoRAと対応するMTP speculative-decoding draft headを提供し、stock oh-my-piでの利用を想定する。READMEにはllama.cppでモデル、LoRA、draft headを指定してllama-serverを起動する"
+    },
+    {
       "name": "GAP — Grokbot And Pi",
       "genre": "coding-agent",
       "url": "https://github.com/Chasen-Liao/grokbot-and-pi",
@@ -113376,6 +113637,27 @@
       ],
       "fetched_at": "2026-12-26T07:21:41.543234+00:00",
       "path": "articles/2026-12-07-author-copilot-fusion-1-among-coding-agents-at-one-third-the-cost.md"
+    },
+    {
+      "name": "Cursor",
+      "genre": "coding-agent",
+      "url": "https://cursor.com/",
+      "pricing": "freemium",
+      "pricing_detail": "公式料金ページはFree $0/月、Plus $8/月、Premium $30/月、Super $100/月、Ultra $200/月、Teams $30+/ユーザー/月、Enterpriseは個別見積もりと表示。税・手数料別。公式ドキュメントのプラン名・金額とは不一致あり。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式の料金情報に不一致がある。公式料金ページは Free $0/月、Plus $8/月、Premium $30/月などと表示する一方、公式ドキュメントは Hobby無料、Pro $20/月、Pro+ $60/月などと記載している。表示地域・時点・プラン体系の違いを確定できないため、申込前に公式料金ページで確認が必要。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/AkterBrist39045/status/2124086086343516267"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/coding-agent/cursor.com-cursor.md",
+      "summary": "AIエージェントを利用したソフトウェア開発を支援するサービス。"
     },
     {
       "name": "DeepSeek V4.1 Flash Coding GGUF",
@@ -156609,6 +156891,24 @@
       "path": "articles/2025-11-04-author-code-execution-with-mcp-building-more-efficient-agents.md"
     },
     {
+      "name": "Connect an MCP server once, use it from every agent",
+      "genre": "mcp-server",
+      "url": "https://depot.dev/blog/mcp-in-managed-agents",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明および社内利用例はDepotによる記述。独立した動作検証は確認していないため、実用性・再現性は未確認（unverified）。記事ではMCP対応プロバイダーとしてAmp、Claude Code、Claude Managed Agents、Devin、OpenAIを挙げる一方、ネイティブMCPツールとして列挙する箇所はAmp、Claude Code、Codex。対象範囲は記事記載の通り。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/kylegalbraith/status/2132622990571368924"
+      ],
+      "fetched_at": "2026-12-26T12:30:19.543761+00:00",
+      "path": "articles/2026-11-17-author-connect-an-mcp-server-once-use-it-from-every-agent.md"
+    },
+    {
       "name": "Content MCP",
       "genre": "mcp-server",
       "url": "https://github.com/wolffe/content-mcp",
@@ -157183,6 +157483,37 @@
       "fetched_at": "2026-12-22T12:17:07.753273+00:00",
       "path": "entries/mcp-server/learnmore-smart-mcp-no-anthropic.md",
       "summary": "READMEによると、MCPサーバーの前段に置くリバースプロキシ、またはアプリに組み込むライブラリとして、ネットワーク接続元IP、HTTPヘッダー、MCPのJSON-RPC initialize を判定し、Anthropic/Claudeクライアントを拒否する設計。遮断時は条件に応じてHTTP 451またはHTTP 4"
+    },
+    {
+      "name": "sharkgate",
+      "genre": "mcp-server",
+      "url": "https://github.com/HaruSameee/sharkgate-mcp",
+      "repo": "HaruSameee/sharkgate-mcp",
+      "license": "Apache-2.0",
+      "stars": 0,
+      "language": "Rust",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 81,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿はコード実行が毎回承認されると述べていますが、READMEではClaude側で「ask every time」に設定するよう推奨しており、毎回承認が強制されるとは確認できません。READMEはコード実行ツールが任意コードを実行でき、プロンプトインジェクションで呼び出しを誘導される可能性を明記しています。週500ドル分のクレジットに関する条件はREADMEから確認できません。記載の手順・機能はREADME上の説明であり、独立した実機検証はありません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hrs0_0m/status/2132619583425233091"
+      ],
+      "fetched_at": "2026-12-26T12:32:03.802341+00:00",
+      "path": "entries/mcp-server/harusameee-sharkgate-mcp.md",
+      "summary": "READMEによると、ClaudeのカスタムリモートMCPコネクタから、ホームサーバー上のゲートウェイを経由してWindows PC上のUnity・Blender MCPツールを許可リスト方式で中継します。Blenderではシーン情報やビューポート画像の取得、設定で有効にした場合のPython実行、または登録済みスクリ"
     },
     {
       "name": "サインタイム MCPサーバー（提供予定）",
@@ -228344,6 +228675,37 @@
       "summary": "公式READMEでは、PCM音声を解析して、音量やリズムに反応するカプセル状のスペクトラム表示を描画するコンポーネントと説明されています。SwiftUI、AppKit、HTML Canvas向けの表示方法が記載され、帯域数、色、幅、間隔、感度などを調整できます。"
     },
     {
+      "name": "TronCut",
+      "genre": "other",
+      "url": "https://github.com/Achuan-2/TronCut",
+      "repo": "Achuan-2/TronCut",
+      "license": "AGPL-3.0",
+      "stars": 75,
+      "language": "TypeScript",
+      "created": "2026-10-13",
+      "updated": "2026-11-09",
+      "forks": 4,
+      "open_issues": 3,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 12465,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると新バージョンのインストーラーは自動生成されず、自分でビルドする必要がある。READMEがリンクするCamtasia実プロジェクトの検証内容は未確認であり、投稿にあるテスト結果は独立確認できていない。アプリの対応言語はREADMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124123915123601638"
+      ],
+      "fetched_at": "2026-12-26T12:34:56.318375+00:00",
+      "path": "entries/other/achuan-2-troncut.md",
+      "summary": "画面録画後に背景・余白・角丸・カーソル表示やクリックに応じたズームを編集できる。複数トラック編集、テキスト・字幕、キーフレームアニメーション、矢印や部分ぼかしなどの注釈、動画書き出しに対応するとREADMEに記載。ローカル音声認識による字幕生成と、Windowsシステム音声・Kokoro/VITS ONNX・LuxTT"
+    },
+    {
       "name": "izomapa",
       "genre": "other",
       "url": "https://github.com/adamklatovsky/izomapa",
@@ -265093,6 +265455,37 @@
       "fetched_at": "2026-12-22T00:34:24.056477+00:00",
       "path": "entries/video-gen/tahoma2d-tahoma2d.md",
       "summary": "公式READMEでは、Tahoma2Dを2Dおよびストップモーションアニメーションソフトウェアと説明しています。Toonz Studio Ghibli Versionを基にしたソフトウェアとも記載されています。"
+    },
+    {
+      "name": "Omni-Reason-1",
+      "genre": "video-gen",
+      "url": "https://github.com/hokindeng/omni-reason",
+      "repo": "hokindeng/omni-reason",
+      "license": "Apache-2.0",
+      "stars": 695,
+      "language": "Python",
+      "created": "2026-11-25",
+      "updated": "2026-12-09",
+      "forks": 27,
+      "open_issues": 3,
+      "commits_30d": 30,
+      "commit_cadence": "daily",
+      "commits_90d": 31,
+      "size_kb": 127431,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの性能値はプロジェクト側の評価報告であり、独立した再測定ではない。モデル重み、データ、ベンチマークは各配布元・コンポーネントのライセンス条件に従う。投稿文の「3066万組」はREADMEの「30.66 million sample pairs」と一致するが、GitHub自体にはデータ本体ではなく実装・ガイド・索引等が置かれる。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2132624678430843287"
+      ],
+      "fetched_at": "2026-12-26T12:30:25.553792+00:00",
+      "path": "entries/video-gen/hokindeng-omni-reason.md",
+      "summary": "動画と指示を入力し、物体追跡、映像の復元・編集、視覚的制約の推論、目標指向の動作予測などの動画回答を生成する。外観や個体識別などの文脈が必要なタスクでは、別の参照素材を追加する入力方式もREADMEに記載されている。"
     },
     {
       "name": "Yume: An Interactive World Generation Model",
