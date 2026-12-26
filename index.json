@@ -1,5 +1,5 @@
 {
-  "count": 10327,
+  "count": 10345,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -14362,6 +14362,37 @@
       "fetched_at": "2026-12-23T09:24:54.566835+00:00",
       "path": "entries/3d-motion/ianhuang0630-blenderalchemyofficial.md",
       "summary": "視覚言語モデルを使い、Blenderの編集用Pythonスクリプトの候補を生成し、レンダリング結果を評価する。READMEには手続き型マテリアル、形状キー、照明の編集例がある。生成した候補と採用された編集のコード・画像のパスも取得できる。"
+    },
+    {
+      "name": "Mawari · 回り",
+      "genre": "3d-motion",
+      "url": "https://github.com/haskaomni/mawari",
+      "repo": "haskaomni/mawari",
+      "license": "MIT",
+      "stars": 98,
+      "language": "TypeScript",
+      "created": "2026-12-25",
+      "updated": "2026-12-26",
+      "forks": 16,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 21867,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成動画の品質や各機能の実用性は独立検証していません。API利用条件・料金は接続するリレーやモデルに依存し、READMEだけでは確定できません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hiwise_aigc/status/2136635608089108799"
+      ],
+      "fetched_at": "2026-12-26T14:50:32.044998+00:00",
+      "path": "entries/3d-motion/haskaomni-mawari.md",
+      "summary": "テキスト、画像、内蔵プリセット、ローカルの360°ターンテーブル動画から、ブラウザー上で回転して確認できるキャラクター表示を作成できます。ステージではドラッグ操作、ズーム、背景切替、アクリルケース表示、PNGスナップショット、360°動画録画に対応するとREADMEに記載されています。フレームを埋め込んだ単一HTMLや"
     },
     {
       "name": "RallyBench: Trollvei 84",
@@ -38007,6 +38038,37 @@
       "summary": "READMEによると、NexusはChatGPT、DeepSeekなどのAIアシスタントとローカルワークステーションをMCP経由で接続するデスクトップアプリ、サーバー、実行デーモンからなる構成です。ローカルファイル操作、コマンド実行、Git、ブラウザー操作、Windowsのコンピューター操作、LSP連携などの機能を掲げ"
     },
     {
+      "name": "JevRouter",
+      "genre": "agent-framework",
+      "url": "https://github.com/BillionsBobby/JevRouter",
+      "repo": "BillionsBobby/JevRouter",
+      "license": "MIT",
+      "stars": 477,
+      "language": "TypeScript",
+      "created": "2026-09-18",
+      "updated": "2026-11-29",
+      "forks": 33,
+      "open_issues": 14,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 2878,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値はREADME記載の実験結果で、独立実測ではありません。READMEでは公式Jev APIまたはOpenRouterのAPIキーを利用すると説明されていますが、料金や各サービスの利用条件はここでは確認していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2132512439119880495"
+      ],
+      "fetched_at": "2026-12-26T14:53:37.333800+00:00",
+      "path": "entries/agent-framework/billionsbobby-jevrouter.md",
+      "summary": "モデル、サブエージェント、Skills、MCPツール、CLI、プラグインを候補集合にまとめ、Jevに型付きの選択を問い合わせます。ルーターは可用性、権限、リスク、確認条件を適用します。単一判断のrouteと複数ステップ計画のplanを提供し、判断・計画の記録を保存します。README記載のToolathlon比較は最初"
+    },
+    {
       "name": "world-taste",
       "genre": "agent-framework",
       "url": "https://github.com/StarKnightt/world-taste",
@@ -49324,6 +49386,24 @@
       "path": "articles/2026-10-09-author-agentic-large-language-models.md"
     },
     {
+      "name": "Agentic inference capacity grew 4.6× in a year, versus 2.6× for compute capacity",
+      "genre": "article",
+      "url": "https://epoch.ai/data-insights/agentic-inference-capacity-growth",
+      "published": "2026-11-18",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載値はEpoch AIのモデル推定。実際の性能はソフトウェア効率などで変わり、記事の不確実性区間は出荷数とハードウェア構成の不確実性を扱う一方、モデル化された推論性能の不確実性は含まない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124201178305364012"
+      ],
+      "fetched_at": "2026-12-26T15:01:23.973561+00:00",
+      "path": "articles/2026-11-18-author-agentic-inference-capacity-grew-4.6-in-a-year-versus-2.6-for-compute-capacity.md"
+    },
+    {
       "name": "Agents Are Software: Introducing the Next Chapter of Redis Iris",
       "genre": "article",
       "url": "https://redis.io/blog/agents-are-software-introducing-the-next-chapter-of-redis-iris/",
@@ -50146,6 +50226,24 @@
       ],
       "fetched_at": "2026-12-25T20:19:27.971368+00:00",
       "path": "articles/2026-12-03-author-anyflow-2.0-large-scale-video-diffusion-distillation-with-distributional-traject.md"
+    },
+    {
+      "name": "AnyFlow 2.0のMiniMax H3用4ステップLoRAとComfyUI設定",
+      "genre": "article",
+      "url": "https://vfx-desk.com/articles/anyflow-20-4-step-distillation-lora-for-minimaxh3",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事に記載された手順・設定の実機での再現性は未確認。NVlabsの該当ブランチREADMEは今回開けず、記事中のREADME由来とされる仕様や設定を独立に照合できていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/VFXDESK/status/2132571933984301451"
+      ],
+      "fetched_at": "2026-12-26T14:58:55.960007+00:00",
+      "path": "articles/2026-12-09-author-anyflow-2.0-minimax-h3-4-lora-comfyui.md"
     },
     {
       "name": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
@@ -63203,6 +63301,24 @@
       "path": "articles/2026-12-21-author-just-in-time-speculative-decoding.md"
     },
     {
+      "name": "Justin Sun-backed B.AI partners with Baidu Cloud to advance AI crypto payments",
+      "genre": "article",
+      "url": "https://crypto.news/justin-sun-bai-baidu-ai-cloud-payments-partnership/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提携発表の一次投稿は確認できたが、X本文を取得できず、記事による引用内容以上の独立確認はできていない。記事中のBAIclaw等の機能説明も本調査では実機検証していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/joejossy_12/status/2132549353411624973"
+      ],
+      "fetched_at": "2026-12-26T14:50:50.772603+00:00",
+      "path": "articles/2026-12-09-author-justin-sun-backed-b.ai-partners-with-baidu-cloud-to-advance-ai-crypto-payments.md"
+    },
+    {
       "name": "KNR Systemsの2トン級ヒューマノイド、歩行テスト通過",
       "genre": "article",
       "url": "https://www.sidae.com/article/2026111810554254867",
@@ -66791,6 +66907,24 @@
       ],
       "fetched_at": "2026-12-23T23:31:14.264829+00:00",
       "path": "articles/2026-11-16-author-movieroll.md"
+    },
+    {
+      "name": "Multimodal Audio-based Disease Prediction with Transformer-based Hierarchical Fusion Network",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2410.09289",
+      "published": "2024-10-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "論文ページは、COVID-19、パーキンソン病、病的構音障害の予測性能を著者らの実験結果として報告しています。ここでは独立再現や臨床での有効性を確認していません。arXivは臨床判断に使う際の注意を明記しています。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/arnaudmercier/status/2136839324570173884"
+      ],
+      "fetched_at": "2026-12-26T15:03:49.846170+00:00",
+      "path": "articles/2024-10-11-author-multimodal-audio-based-disease-prediction-with-transformer-based-hierarchical-fu.md"
     },
     {
       "name": "Muse Glimmer 1.5 now available on AI Gateway",
@@ -115840,6 +115974,30 @@
       "summary": "READMEでは、アプリをマウスで操作する担当と、キーボード・スクリーンリーダーで操作する担当を分け、キーボード操作で完了できない作業を見つけて修正する構成を説明している。修正後は、操作の成功と読み上げ、再読み込み後の値、未提示ケース、修正を戻した場合の再現、画面表示、型チェック・lint・テスト、SonarQubeの"
     },
     {
+      "name": "Nova-1B",
+      "genre": "coding-agent",
+      "url": "https://huggingface.co/Anindya121/Llama-Nova-1B-Chat",
+      "model": "Anindya121/Llama-Nova-1B-Chat",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Hugging Faceの指定モデルページは取得できず、同ページのモデルカード本文と配布ファイルを直接確認できていない。READMEでは4,096トークンのコンテキスト上限、Python 3.10以上、Transformers・Accelerate・PyTorchを案内している。日本語対応は確認できない。評価値は作者の評価コードと条件による報告で、独立検証ではない。",
+      "downloads": 95,
+      "likes": 5,
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2136687930077008347"
+      ],
+      "fetched_at": "2026-12-26T14:55:40.283577+00:00",
+      "path": "models/coding-agent/anindya121-llama-nova-1b-chat.md",
+      "summary": "作者のREADMEでは、コード生成と英語チャット向けの言語モデルとして説明されている。TransformersのAutoTokenizerとAutoModelForCausalLMで読み込み、チャット形式の入力を生成に渡す例が掲載されている。README記載の評価では、公開版のHumanEvalは18.3%（30/16"
+    },
+    {
       "name": "Perplexity Hydra 1 Flash",
       "genre": "coding-agent",
       "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
@@ -138376,6 +138534,30 @@
       "path": "articles/2026-11-14-author-h3-image-character-swap-multiple-by-color-v0.1.md"
     },
     {
+      "name": "H3 Image Character Swap V1",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/akatz-ai/MiniMax-H3-Image-Character-Swap-LoRA",
+      "model": "akatz-ai/MiniMax-H3-Image-Character-Swap-LoRA",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用と再配布にはMiniMax-H3-Image Community License Agreementが適用され、地域制限と別途許諾の要件がある。具体的な適用条件はライセンス本文で確認が必要。",
+      "downloads": 130766,
+      "likes": 97,
+      "created": "2026-11-20",
+      "updated": "2026-11-20",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/akatz_ai/status/2124202173143880172"
+      ],
+      "fetched_at": "2026-12-26T15:00:45Z",
+      "path": "models/image-gen/akatz-ai-minimax-h3-image-character-swap-lora.md",
+      "summary": "参照シートのキャラクターで静止画中の人物を置き換える画像編集用LoRA。作者は、キャラクターの顔・衣装・スタイルを移し、元画像のポーズ、構図、照明に沿わせる用途と説明している。ページに掲載された比較は選択例で、作者自身も小さい人物や遮蔽などの確認を勧め、衣装の一部が残る、対象を取り違える等の限界を記載している。"
+    },
+    {
       "name": "H3 Image Edit vs Qwen Image 2.1 Edit",
       "genre": "image-gen",
       "url": "https://www.reddit.com/r/StableDiffusion/comments/1y0csoc/h3_image_edit_vs_qwen_image_21_edit/",
@@ -144572,6 +144754,25 @@
       "fetched_at": "2026-12-14T17:41:17Z",
       "path": "links/link-asset/itch.io-tiny-dungeons-collection.md",
       "summary": "Roupiksによる、ローグライク／ダンジョンクローラー向けピクセルアート素材パックのコレクション。"
+    },
+    {
+      "name": "Transitions.dev",
+      "genre": "link-asset",
+      "url": "https://transitions.dev/",
+      "pricing": "freemium",
+      "pricing_detail": "無料のコアライブラリは51種。Proは月額12ドル、単独席。公式料金ページ記載。",
+      "signup_required": "無料のコアCSSスニペット閲覧・コピーとFree skillは不要。Pro機能の利用にはサインインが必要。",
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/dextune/status/2124163426175905941"
+      ],
+      "fetched_at": "2026-12-26T14:51:47.803473+00:00",
+      "path": "links/link-asset/transitions.dev-transitions.dev.md",
+      "summary": "Web UIに使える再利用可能なCSSトランジションを探し、プレビューしてスニペットを取得するためのライブラリ。"
     },
     {
       "name": "Uiverse",
@@ -161608,6 +161809,37 @@
       "summary": "AIモデルの推論を実行するスタック。READMEでは、NVIDIA CUDA、AMD ROCm、Intel OneAPI、Google TPU、AWS Trainium／Inferentia 2、およびCPU向けのビルド設定を案内している。LLM例はLlama 3.1／3.2、Qwen 3.5、LFM 2.5に対応し、"
     },
     {
+      "name": "Rapid-MLX",
+      "genre": "model-serving",
+      "url": "https://github.com/raullenchai/Rapid-MLX",
+      "repo": "raullenchai/Rapid-MLX",
+      "license": "Apache-2.0",
+      "stars": 4300,
+      "language": "Python",
+      "created": "2026-02-25",
+      "updated": "2026-12-26",
+      "forks": 448,
+      "open_issues": 25,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 135818,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rapidmlx/status/2124165676218945684"
+      ],
+      "fetched_at": "2026-12-26T14:57:30.912318+00:00",
+      "path": "entries/model-serving/raullenchai-rapid-mlx.md",
+      "summary": "Apple Silicon Mac上でMLXを使ってLLMをローカル提供するサーバーです。CLIからモデルを起動し、コーディングエージェントやSDKアプリ、OpenAI互換・Anthropic互換クライアントから利用できます。READMEには連続バッチ処理、Radix prefix cache、OpenAIとAnthr"
+    },
+    {
       "name": "CPA Manager Plus",
       "genre": "model-serving",
       "url": "https://github.com/seakee/CPA-Manager-Plus",
@@ -166183,6 +166415,37 @@
       "summary": "C++/CUDA製のネイティブ推論ランタイム。READMEはRTX 3050 8GBでのコード編集ベンチマークと、ホストメモリからエキスパートをストリーミングしてQwen3.6-35B-A3Bを動かす機能を説明している。性能値は作者による報告。"
     },
     {
+      "name": "Vok",
+      "genre": "model-serving",
+      "url": "https://github.com/vok-sh/vok",
+      "repo": "vok-sh/vok",
+      "license": "Apache-2.0",
+      "stars": 41,
+      "language": "TypeScript",
+      "created": "2026-12-09",
+      "updated": "2026-12-26",
+      "forks": 1,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 88252,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された性能値・機能・対応モデルはリポジトリ作者の説明として掲載。今回の確認では独立した実測や実機動作を検証していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2136691684906090761"
+      ],
+      "fetched_at": "2026-12-26T15:04:08.780377+00:00",
+      "path": "entries/model-serving/vok-sh-vok.md",
+      "summary": "READMEでは、VokをローカルLLMと画像・動画・音声・3Dの推論に対応するネイティブ実行エンジンとして紹介している。vok serveによるモデル提供、vok ai image・video・upscale・object・speak・transcribeのCLI例がある。加えて、TypeScript/Vokのコンパ"
+    },
+    {
       "name": "pwilkin/llama.cpp",
       "genre": "model-serving",
       "url": "https://github.com/pwilkin/llama.cpp",
@@ -166518,6 +166781,37 @@
       "fetched_at": "2026-12-26T14:37:36.776630+00:00",
       "path": "entries/model-serving/xero00000-expert-streaming-engine.md",
       "summary": "READMEでは、NVIDIA GPU・システムRAM・NVMe SSDを使うローカル推論エンジンおよびデスクトップアプリと説明されている。CPU-only packagesも提供すると記載。READMEに掲載された性能値や対応範囲はプロジェクト側の主張で、独立検証は未確認。"
+    },
+    {
+      "name": "Nova-1B",
+      "genre": "model-serving",
+      "url": "https://github.com/Rover1218/nova-1b",
+      "repo": "Rover1218/nova-1b",
+      "license": "Apache-2.0",
+      "stars": 35,
+      "language": "Python",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 1839,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはNovaを大規模モデルの代替ではない学習プロジェクトと説明し、事実や数学の誤り、長いコード等の弱点を挙げています。掲載スコアはリポジトリ独自の評価コードによるもので、評価データや質問の限界もREADMEに記載されています。モデルの日本語対応、重みの利用条件、実行時の資源要件の詳細は、提示されたREADMEの範囲では確認できません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2136687930077008347"
+      ],
+      "fetched_at": "2026-12-26T14:57:40.358076+00:00",
+      "path": "entries/model-serving/rover1218-nova-1b.md",
+      "summary": "約9.7億パラメータのコード・英語チャットモデルNovaの学習パイプライン、ノートブック、評価コードと学習の記録を参照できます。READMEにはHugging Face Transformersでモデルを読み込み、チャット形式で推論する例があります。"
     },
     {
       "name": "ESPA",
@@ -173849,6 +174143,30 @@
       "path": "articles/2026-12-15-author-qwen4-35b-a3b-gsq-rco-iq3_xxs-ollama.md"
     },
     {
+      "name": "Qwen4-35B-A3B LlamAmpere 3090 OpenUncensored ATX GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/Kriicky/Qwen4-35B-A3B-LlamAmpere-3090-OpenUncensored-ATX-GGUF",
+      "model": "Kriicky/Qwen4-35B-A3B-LlamAmpere-3090-OpenUncensored-ATX-GGUF",
+      "license": "apache-2.0",
+      "downloads": 10143,
+      "likes": 3,
+      "created": "2026-12-11",
+      "updated": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "拒答率・ベンチマーク・速度・メモリ値はモデル作者による報告で、独立検証ではない。作者は一部の評価が単一実行であり、2〜3ポイント程度の差はノイズとして扱うよう記載している。また、この版は実験的としている。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/HeLi8866/status/2132504280716480781"
+      ],
+      "fetched_at": "2026-12-26T14:57:27+00:00",
+      "path": "models/model-serving/kriicky-qwen4-35b-a3b-llamampere-3090-openuncensored-atx-gguf.md",
+      "summary": "Qwen4-35B-A3BをベースにOpenUncensoredの編集を重みに適用し、量子化したGGUFモデル。モデルカードにはコード生成などの速度・評価結果が掲載されている。数値は配布者による測定報告で、独立実測ではない。"
+    },
+    {
       "name": "Qwen4-35B-A3B MTP Q4_0 tables GGUF",
       "genre": "model-serving",
       "url": "https://huggingface.co/DevParker/qwen4-35b-a3b-mtp-q4-tables-gguf",
@@ -174326,6 +174644,30 @@
       "fetched_at": "2026-12-15T07:48:17Z",
       "path": "models/model-serving/piggy12-qwen4-35b-a3b-dmtp.md",
       "summary": "Qwen4-35B-A3BのネイティブMTPで最初の候補トークンを生成し、DMTPの並列ドラフトで続きの候補を提案、ターゲットモデルで検証する推測デコード用ドラフトモデル。モデルカード掲載の公開ベンチマーク値はGSM8K 4.6154、HumanEval 3.8242、MATH500 4.3418（いずれも検証あたりの"
+    },
+    {
+      "name": "Qwen4-35B-A3B-ja-clean-Uncensored-Heretic",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/OS-Software/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic",
+      "model": "OS-Software/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic",
+      "license": "apache-2.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能表は配布者がUD-Q4_K_XL GGUFで評価した結果。独立再現は確認していない。モデルカードは安全調整を大幅に低減したと説明し、有害・不正確・偏った出力の可能性が標準モデルより高いとしている。",
+      "downloads": 448,
+      "likes": 8,
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132502121614352691"
+      ],
+      "fetched_at": "2026-12-26T14:57:53.438392+00:00",
+      "path": "models/model-serving/os-software-qwen4-35b-a3b-ja-clean-uncensored-heretic.md",
+      "summary": "Qwen4-35B-A3B-ja-cleanを基にした、回答拒否を減らす目的の日本語向けテキスト生成モデル。配布者の評価表では、UD-Q4_K_XL GGUFで拒否数、MMLU、HumanEval、日本語出力への他言語混入率を比較している。これらは配布者の報告値であり、独立実測ではない。"
     },
     {
       "name": "Qwen4-35B-A3BをStrataでローカル実行する手順（Linux.do）",
@@ -215760,6 +216102,37 @@
       "summary": "作者によると、原作のゲームロジックを再実装し、ローカルの原作データを読み込んで両作品の物語を進められる。迷宮ギミック、戦闘、ミニゲーム、セーブの機能を実装。Resource Browser、Battle Editor、Effect Editorも提供する。"
     },
     {
+      "name": "TorrentPlayer",
+      "genre": "other",
+      "url": "https://github.com/torrentplayer/torrentplayer",
+      "repo": "torrentplayer/torrentplayer",
+      "license": "Apache-2.0",
+      "stars": 1088,
+      "language": "Rust",
+      "created": "2026-10-20",
+      "updated": "2026-12-23",
+      "forks": 42,
+      "open_issues": 16,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 52249,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: READMEのライセンスバッジは MIT または Apache-2.0 と記載するが、GitHub APIで取得済みのライセンス欄は Apache-2.0。対象版の実際のライセンス条件は添付READMEだけでは確定できない。 シーク時間や再生開始時間の数値はREADME内の作者による説明で、独立した実機検証ではない。README本文が途中で切れているため、実行条件や依存関係の詳細は確認できない。READMEのバッジは MIT または Apache-2.0 を示す一方、GitHub APIのライセンス欄は Apache-2.0。対象版のライセンス条件はLICENSEとの照合が必要。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124205200290590991"
+      ],
+      "fetched_at": "2026-12-26T15:04:05.787507+00:00",
+      "path": "entries/other/torrentplayer-torrentplayer.md",
+      "summary": "BitTorrent経由の動画・音声を、ダウンロード完了前に再生するデスクトップアプリ。READMEによると、再生中の位置を優先して取得し、シーク先から再生を再開できる。磁気リンク、.torrentファイル、リンクを開け、内蔵検索と再生キューもある。キュー内の項目はバックグラウンドでダウンロードされ、視聴中の項目が優先"
+    },
+    {
       "repo": "anishfn/shapeshift",
       "name": "Shapeshift",
       "genre": "other",
@@ -244063,6 +244436,31 @@
       "summary": "配布者は、本モデルを日本語回答とツール呼び出し向けに調整したQwen4-35B-A3BベースのGGUFと説明しています。画像入力用のmmprojファイルも別途配布され、llama.cppでの画像入力例が記載されています。配布者による小規模なツール形式テストは6/6通過との報告ですが、一般的なベンチマークではありません。"
     },
     {
+      "name": "Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/mradermacher/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-GGUF",
+      "model": "mradermacher/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-GGUF",
+      "license": "apache-2.0",
+      "downloads": 7224,
+      "likes": 4,
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "flags": [
+        "malicious",
+        "unverified"
+      ],
+      "risk_notes": "OS-Softwareのモデルカードは安全調整の大幅な低減と、有害・不正確・偏った・攻撃的な出力の可能性上昇を明記し、研究・実験用途に限定するよう案内している。https://huggingface.co/OS-Software/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-GGUF 回答拒否率・MMLU・HumanEval・日本語への他言語混入率とテンソル編集の説明はOS-Software版の評価・説明であり、この配布ページのGGUF量子化版で同一条件の再検証が行われたかは確認できない。mradermacherページ掲載の量子化形式・サイズはOS-Software版と異なる。配布者は上流のモデルについて安全調整が大幅に低減され、有害・不正確・偏った出力の可能性が高まると記載している。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132502121614352691"
+      ],
+      "fetched_at": "2026-12-26T14:58:16Z",
+      "path": "models/other/mradermacher-qwen4-35b-a3b-ja-clean-uncensored-heretic-gguf.md",
+      "summary": "Qwen4-35B-A3B-ja-cleanを基にした日本語向けGGUF量子化モデルをローカル推論などで利用できる。モデルカードにはQ2_KからQ8_0までの量子化ファイルとmmproj補助ファイルが掲載されている。配布者はQ4_K_SとQ4_K_Mを推奨としている。"
+    },
+    {
       "name": "Raon-1 nano",
       "genre": "other",
       "url": "https://huggingface.co/KRAFTON/Raon-1-nano",
@@ -268477,6 +268875,37 @@
       "summary": "テキスト、画像、動画を入力にしたインタラクティブな世界生成を目指すプロジェクト。READMEには、画像からの動画生成、テキスト条件付き動画生成、長尺動画生成、動画DiTの学習・蒸留、実世界のカメラ軌跡をキーボード操作へ変換するデータセット処理コードが記載されている。5Bモデルによるテキストから動画生成では、重みを配置し"
     },
     {
+      "name": "Loxi-Edit",
+      "genre": "video-gen",
+      "url": "https://github.com/Soul-AILab/Loxi-Edit",
+      "repo": "Soul-AILab/Loxi-Edit",
+      "license": "Apache-2.0",
+      "stars": 675,
+      "language": "Python",
+      "created": "2026-12-07",
+      "updated": "2026-12-09",
+      "forks": 29,
+      "open_issues": 3,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 15,
+      "size_kb": 33317,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は重みをApache-2.0と説明しているが、提示されたREADME本文ではモデル重み自体のライセンス条件を確認できない。リポジトリのライセンス表示と重みの利用条件は区別が必要。性能値はREADME記載の主張で、独立実測は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2132522756805713963"
+      ],
+      "fetched_at": "2026-12-26T14:56:00.936483+00:00",
+      "path": "entries/video-gen/soul-ailab-loxi-edit.md",
+      "summary": "単一の参照画像を使い、ライブ動画ストリームの演者をキャラクターに置き換える1.3B・4ステップの自己回帰拡散モデルとして説明されています。READMEは、演者の動き・表情・シーンを保つことを目的として記載しています。性能・品質の記述はREADME上の報告で、独立実測ではありません。"
+    },
+    {
       "name": "ComfyUI-MiniMax-H3-Turbo",
       "genre": "video-gen",
       "url": "https://github.com/Larryvrh/ComfyUI-MiniMax-H3-Turbo",
@@ -275993,6 +276422,24 @@
       ],
       "fetched_at": "2026-12-21T09:19:36.097885+00:00",
       "path": "articles/2026-12-17-author-api-5-gemini-tasks-notebook-0.md"
+    },
+    {
+      "name": "AURA: Audio-Driven Streaming Avatars in Real Time",
+      "genre": "video-gen",
+      "url": "https://kyutai.org/aura/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度・品質の数値は記事中でKyutaiが報告した評価結果。第三者による独立検証や、記事の手順を用いた実環境での再現性は確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2124178527868375121"
+      ],
+      "fetched_at": "2026-12-26T14:49:49.376639+00:00",
+      "path": "articles/2026-11-20-author-aura-audio-driven-streaming-avatars-in-real-time.md"
     },
     {
       "name": "After The Cut：表情演技と動画生成の継続手法",
