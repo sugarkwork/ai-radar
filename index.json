@@ -1,5 +1,5 @@
 {
-  "count": 9272,
+  "count": 9280,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42680,6 +42680,24 @@
       "path": "articles/2026-11-14-author-a-timeline-of-trump-administration-s-response-to-faa-ground-stop.md"
     },
     {
+      "name": "A year in milliseconds: 2026 Radar Year in Review",
+      "genre": "article",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "published": "2026-12-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値はCloudflareのネットワークおよびAI Gatewayで観測された範囲の集計であり、インターネット全体や非公開の閉域利用を代表するものではない。記事は集計結果と方法の説明であり、投稿にあるサイト防御・モデル選定・構造化APIやレート制限の提案を実証するものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/OLDPANN/status/2136389068460355695"
+      ],
+      "fetched_at": "2026-12-25T23:50:07.218274+00:00",
+      "path": "articles/2026-12-16-author-a-year-in-milliseconds-2026-radar-year-in-review.md"
+    },
+    {
       "name": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.05986",
@@ -68971,6 +68989,24 @@
       "path": "articles/2026-12-15-author-what-is-bingx-multi-chart-and-how-to-trade-multiple-futures-pairs-in-one-view.md"
     },
     {
+      "name": "What We Learned Building PayPal's MCP Gateway",
+      "genre": "article",
+      "url": "https://developer.paypal.com/community/blog/PayPal_MCP_Gateway/",
+      "published": "2026-10-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中のサーバー数・ツール呼び出し数・審査内容はPayPalチームの報告で、独立実測ではない。元投稿にあるKong、Gartner、Snowflakeの数値や主張はこの記事では確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/stretchcloud/status/2136444347688390875"
+      ],
+      "fetched_at": "2026-12-25T23:51:32.728401+00:00",
+      "path": "articles/2026-10-08-author-what-we-learned-building-paypal-s-mcp-gateway.md"
+    },
+    {
       "name": "What agentic AI actually means for creatives",
       "genre": "article",
       "url": "https://www.creativebloq.com/features/what-agentic-ai-actually-means-for-creatives",
@@ -69053,6 +69089,22 @@
       ],
       "fetched_at": "2026-12-25T21:51:15.543235+00:00",
       "path": "articles/2026-11-17-author-what-s-new-in-azure-container-apps-at-ignite-26.md"
+    },
+    {
+      "name": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents",
+      "genre": "article",
+      "url": "https://techcommunity.microsoft.com/blog/AzureSQLBlog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+      "published": "2026-11-17",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tomonari_q/status/2123770710028099674"
+      ],
+      "fetched_at": "2026-12-25T23:55:15.680396+00:00",
+      "path": "articles/2026-11-17-author-what-s-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agen.md"
     },
     {
       "name": "What’s next for AI and math",
@@ -178862,6 +178914,37 @@
       "summary": "Minecraftクライアント向けの描画エンジン兼最適化mod。READMEでは、フレームレートの改善、マイクロスタッターの低減、複数のグラフィック上の問題の修正を目的としていると説明されています。効果の程度はREADMEでは定量化されていません。"
     },
     {
+      "name": "Streamdown",
+      "genre": "other",
+      "url": "https://github.com/vercel/streamdown",
+      "repo": "vercel/streamdown",
+      "license": "unknown",
+      "stars": 5828,
+      "language": "TypeScript",
+      "created": "2025-08-15",
+      "updated": "2026-12-24",
+      "forks": 371,
+      "open_issues": 49,
+      "commits_30d": 60,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 9214,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのAPIメタデータではライセンスを確認できませんでした。利用条件は不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136417633658642618"
+      ],
+      "fetched_at": "2026-12-26T00:01:31.284724+00:00",
+      "path": "entries/other/vercel-streamdown.md",
+      "summary": "AIモデルの出力中にMarkdownを整形表示するReact向けライブラリです。未完了のMarkdownブロックを扱い、GitHub Flavored Markdownの表・タスクリスト・取り消し線、KaTeXによる数式、Mermaid図、Shikiによるコードのシンタックスハイライトに対応するとREADMEに記載され"
+    },
+    {
       "repo": "WyattBlue/auto-editor",
       "name": "Auto-Editor",
       "genre": "other",
@@ -197914,6 +197997,37 @@
       "summary": "映画から1秒間隔でフレームを抽出し、字幕とともにAI分析用のZIPを作成できる。AIの分析結果を読み込むと、剧情泳道时间轴・構造ツリー・観客の感情曲線を生成し、段落ノートを編集してMarkdownなどに出力できる。作者のREADMEによる機能説明。出典: https://github.com/bkingfilm/lap"
     },
     {
+      "name": "use-stick-to-bottom",
+      "genre": "other",
+      "url": "https://github.com/stackblitz-labs/use-stick-to-bottom",
+      "repo": "stackblitz-labs/use-stick-to-bottom",
+      "license": "MIT",
+      "stars": 795,
+      "language": "TypeScript",
+      "created": "2024-09-07",
+      "updated": "2026-06-04",
+      "forks": 62,
+      "open_issues": 25,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 220,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136417633658642618"
+      ],
+      "fetched_at": "2026-12-26T00:01:15.079592+00:00",
+      "path": "entries/other/stackblitz-labs-use-stick-to-bottom.md",
+      "summary": "READMEでは、React用のフックとコンポーネントでスクロールコンテナを末尾に追従させ、新しい内容の追加や内容のサイズ変更に合わせて表示位置を保つと説明している。上方向へのユーザースクロールで追従を解除できる。コンポーネントでは isAtBottom と scrollToBottom を利用でき、フックでは scr"
+    },
+    {
       "name": "StableNormal",
       "genre": "other",
       "url": "https://github.com/Stable-X/StableNormal",
@@ -198222,6 +198336,37 @@
       "fetched_at": "2026-12-25T17:44:06.769910+00:00",
       "path": "entries/other/5hyuns-maya-workflow-kit-for-blender.md",
       "summary": "Maya風のワークフローをBlenderに追加する拡張。READMEでは、Space長押しのホットボックス、右クリック等のマーキングメニュー、Modeling／Rigging／Animation／FX／Renderingのメニューセット、Maya風ナビゲーションと選択操作、Channel Box／Layer Edito"
+    },
+    {
+      "name": "Git Diff View",
+      "genre": "other",
+      "url": "https://github.com/MrWangJustToDo/git-diff-view",
+      "repo": "MrWangJustToDo/git-diff-view",
+      "stars": 744,
+      "forks": 49,
+      "open_issues": 13,
+      "size_kb": 7769,
+      "language": "TypeScript",
+      "created": "2024-01-15",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 4,
+      "commits_90d": 48,
+      "commit_cadence": "weekly",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136417633658642618"
+      ],
+      "fetched_at": "2026-12-26T00:01:46.247733+00:00",
+      "path": "entries/other/mrwangjusttodo-git-diff-view.md",
+      "summary": "Git差分またはファイル比較を、左右分割・統合表示で描画するUIライブラリ。READMEではReact、Vue、Solid、Svelte、Lynx、CLI向けのパッケージを案内し、Lowlight、Shiki、Lezerによる構文ハイライト、テーマ、行折り返し、カスタムウィジェットなどを説明している。"
     },
     {
       "name": "RustyRAR",
@@ -200156,6 +200301,37 @@
       "last_release_at": "",
       "path": "entries/other/amirmushichge-pixel-plays.md",
       "summary": "ボッチャ、橋からの飛び込み、洗濯物入れ、テニス、スケートボードの5本を収録。READMEには公開プレイ先が掲載されている。"
+    },
+    {
+      "name": "Cesium for Unity",
+      "genre": "other",
+      "url": "https://github.com/CesiumGS/cesium-unity",
+      "repo": "CesiumGS/cesium-unity",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実行時の具体的なUnity対応版、依存関係、必要環境は添付READMEに記載がなく未確認。Cesium ionのコンテンツ利用には任意の商用サブスクリプションがあるとREADMEに記載されている。",
+      "stars": 552,
+      "forks": 138,
+      "open_issues": 117,
+      "size_kb": 5873,
+      "language": "C#",
+      "created": "2022-05-23",
+      "updated": "2026-12-03",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 5,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2123770843306274845"
+      ],
+      "fetched_at": "2026-12-25T23:50:48.769391+00:00",
+      "path": "entries/other/cesiumgs-cesium-unity.md",
+      "summary": "Unityで3D Tilesとオープン標準を使った3D地理空間アプリや体験を構築するためのプラグイン。Cesium ionや他のソースから、フォトグラメトリ、地形、画像、3D建物などの実世界コンテンツをストリーミングできる。Unityエディターと実行時にコンテンツを可視化・操作でき、Unityのゲームオブジェクト、物理"
     },
     {
       "name": "NoteCraft",
@@ -250238,6 +250414,30 @@
       "fetched_at": "2026-12-20T21:43:28Z",
       "path": "models/video-gen/evex3x-minimax-h3-mixed-nvfp4-3step-fused.md",
       "summary": "作者は3ステップの混合モデルとして公開し、RTX 5050で単一パスの動画生成を行ったと報告している。"
+    },
+    {
+      "name": "MiniMax H3 Motion LoRAs",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/kentskooking/MiniMax-H3-Motion-LoRAs",
+      "model": "kentskooking/MiniMax-H3-Motion-LoRAs",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モーション特性や画質保持の効果は配布者の説明で、独立した実機検証は未確認。LoRAとワークフローはMITと記載されているが、MiniMax H3ベースチェックポイントには上流のCommunity License Agreementが適用される。",
+      "downloads": 5874,
+      "likes": 38,
+      "created": "2026-12-19",
+      "updated": "2026-12-25",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/sep_is_heim/status/2136334738965299641"
+      ],
+      "fetched_at": "2026-12-25T23:53:01Z",
+      "path": "models/video-gen/kentskooking-minimax-h3-motion-loras.md",
+      "summary": "配布者の説明では、MiniMax H3向けにアニメーション動作を付与するattention-only motion LoRAを収録。Anim2D Motion V1は2Dアニメ風の動き向けで、ComfyUI用ワークフローも含まれる。効果の独立検証は未確認。"
     },
     {
       "name": "MiniMax H3 Temporal Upscaler 4x V2",
