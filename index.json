@@ -1,5 +1,5 @@
 {
-  "count": 10695,
+  "count": 10710,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -40908,6 +40908,37 @@
       "summary": "Neo4jのノードから隣接関係を1ホップずつ探索する。各ホップでTypeSafeのsystem_one構造化判定APIに関係候補を渡し、次に進む候補の確率分布を取得する。上位候補や確率しきい値を使ったビームサーチで経路を選び、neo4j-vizで周辺グラフとともに表示する。自由記述のゴール、特定ノード、経路パターンの3"
     },
     {
+      "name": "Beyond GTA Clips",
+      "genre": "agent-framework",
+      "url": "https://github.com/beyondtahir/beyondgtaclips",
+      "repo": "beyondtahir/beyondgtaclips",
+      "license": "unknown",
+      "stars": 185,
+      "language": "Python",
+      "created": "2026-11-19",
+      "updated": "2026-11-20",
+      "forks": 22,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 15,
+      "size_kb": 21296,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README抜粋が途中で終わっているため、依存関係、実行条件、最短手順の詳細は確認できない。ライセンスも不明。収益額や「バイラル」効果はREADME上の説明で、独立確認されていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2124363493113770239"
+      ],
+      "fetched_at": "2026-12-26T19:26:20.037883+00:00",
+      "path": "entries/agent-framework/beyondtahir-beyondgtaclips.md",
+      "summary": "READMEでは、配信映像から見どころを選び、9:16の短尺クリップ、字幕、フック文、投稿用のキャプションやハッシュタグを含む POSTING.md を作るツールと説明されている。Claude、ChatGPTのほかKimi、Gemini、AIなしでも使えるとの記載がある。これらはREADMEの説明で、独立した動作確認は"
+    },
+    {
       "repo": "RUC-NLPIR/CoworkOS",
       "name": "CoworkOS",
       "genre": "agent-framework",
@@ -61867,6 +61898,22 @@
       "path": "articles/2026-12-14-author-google-gemini-transcribe-1-gemini-transcribe-live-1.md"
     },
     {
+      "name": "Googleの音声文字起こしモデル「Gemini Transcribe 1」「Gemini Transcribe Live 1」の発表と利用方法",
+      "genre": "article",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "published": "2026-12-11",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/kwsk_create/status/2132328511767822476"
+      ],
+      "fetched_at": "2026-12-26T19:26:54.701759+00:00",
+      "path": "articles/2026-12-11-author-google-gemini-transcribe-1-gemini-transcribe-live-1.md"
+    },
+    {
       "name": "Googleアカウントのデータをエクスポートする手順と復元時の注意",
       "genre": "article",
       "url": "https://x.com/i/article/2122928210568716288",
@@ -71376,6 +71423,24 @@
       "path": "articles/2026-12-15-author-openai-chatgpt-chat-work.md"
     },
     {
+      "name": "OpenAI、GPT-6.3 Astraを発表：動画・音声理解と映像制作機能",
+      "genre": "article",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "映像・アニメーション制作の品質や、投稿で述べられた発表動画の制作過程は独立に確認していない。記事内の制作能力に関する記述はOpenAIの説明として扱う。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2132329648289878210"
+      ],
+      "fetched_at": "2026-12-26T19:26:44.454335+00:00",
+      "path": "articles/2026-12-11-author-openai-gpt-6.3-astra.md"
+    },
+    {
       "name": "OpenAI、未公開AIモデルを一部顧客に提供するVoyager計画を報道",
       "genre": "article",
       "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
@@ -79090,6 +79155,24 @@
       ],
       "fetched_at": "2026-12-07T13:28:49.197654+00:00",
       "path": "articles/2026-12-02-author-vercel-ai-gateway-fish-audio-s3-pro-transcribe-2-pro.md"
+    },
+    {
+      "name": "Vercel AI GatewayでMuse Ember 1.1を利用する公式告知",
+      "genre": "article",
+      "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "告知の無料提供期間は2026-12-15で終了。確認時点のモデルページでは通常料金として入力$0.07／100万トークン、出力$0.35／100万トークンとされ、無料枠対象外でAI Gateway Creditsが必要。投稿文の価格・移行に関する主張は告知の当初条件と現在のモデルページを区別して参照すること。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xxbwxx888/status/2132319279735509169"
+      ],
+      "fetched_at": "2026-12-26T19:27:50.565733+00:00",
+      "path": "articles/2026-12-08-author-vercel-ai-gateway-muse-ember-1.1.md"
     },
     {
       "name": "Vercel AI GatewayでTinsel Alphaをstealth previewとして利用する手順",
@@ -115898,6 +115981,37 @@
       "summary": "Claude Codeの4役割のエージェントパイプラインで、トピック、研究論文、数学概念をもとにManim Communityでアニメーションを構成・レンダリングする。出力は動画に加え、ストーリーボード、シーンごとのPythonファイル、ナレーション原稿、summary.md。READMEではライブアクション映像、フレ"
     },
     {
+      "name": "site-to-map",
+      "genre": "coding-agent",
+      "url": "https://github.com/dofy/site-to-map",
+      "repo": "dofy/site-to-map",
+      "license": "MIT",
+      "stars": 11,
+      "language": "JavaScript",
+      "created": "2026-11-11",
+      "updated": "2026-11-15",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 38,
+      "size_kb": 27248,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132339810886881655"
+      ],
+      "fetched_at": "2026-12-26T19:20:10.621326+00:00",
+      "path": "entries/coding-agent/dofy-site-to-map.md",
+      "summary": "個人ホームページ、リンク集、ナビゲーションサイトのカテゴリを町、リンク先を建物やクリック可能な標識などに割り当て、折り紙風の3Dマップを生成するエージェントスキル。地形はシードから生成され、海岸・島・湾・湖沼地帯など5種の世界、山・川・湖・道路・森林などを含む。建物形状37種、プロップ12種を用意。閲覧者の現地時刻に応"
+    },
+    {
       "name": "D1V",
       "genre": "coding-agent",
       "url": "https://github.com/d1vai/d1v-app",
@@ -138990,6 +139104,37 @@
       "summary": "READMEによると、コードでイラスト、描画タイムラプス、映像、解説、インタラクティブなWebアートを作成する。32種類の描画スタイルを用意し、各スタイルで完成画像と描画過程の映像を同じソースから生成すると説明している。音楽や効果音もコードで作成できるとしている。"
     },
     {
+      "name": "RePixel",
+      "genre": "image-gen",
+      "url": "https://github.com/juansebsol/re-pixel",
+      "repo": "juansebsol/re-pixel",
+      "license": "Apache-2.0",
+      "stars": 1880,
+      "language": "Rust",
+      "created": "2026-11-24",
+      "updated": "2026-12-26",
+      "forks": 131,
+      "open_issues": 13,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 14894,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は内蔵モデルを6種類と主張するが、公式READMEは合計10種類（拡大7種類、修復3種類）と記載。 投稿文は内蔵モデルを6種類としていますが、公式READMEは10種類と記載しています。READMEではFine detailが元画像にないディテールを生成すると説明されています。README記載の速度・品質例は作者側の報告で、独立した実測ではありません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2132338121014726993"
+      ],
+      "fetched_at": "2026-12-26T19:26:33.456856+00:00",
+      "path": "entries/image-gen/juansebsol-re-pixel.md",
+      "summary": "公式READMEによると、写真・Web画像・イラスト・文字画像向けの拡大モデル7種類と、修復モデル3種類を利用できます。顔修復、JPEG圧縮ノイズの修復、ノイズ除去、シャープ化、ほこり・傷の除去、白黒写真のカラー化、バッチ処理に対応すると説明されています。拡大率の指定や幅・高さの指定、PNG/JPEG出力、CLIも記載"
+    },
+    {
       "name": "AI Comic Factory",
       "genre": "image-gen",
       "url": "https://github.com/jbilcke-hf/ai-comic-factory",
@@ -152191,6 +152336,37 @@
       "summary": "按剧本、分镜、角色与场景资产、视频生成、配音口型、剪辑和发布等环节，整理 AI 短剧与漫剧相关工具；README 还提供零代码、一站式平台、全本地和 Agent 工作流示例。"
     },
     {
+      "name": "Aesthetic Atlas",
+      "genre": "link-inspiration",
+      "url": "https://github.com/wechat-numbshark/aesthetic-atlas",
+      "repo": "wechat-numbshark/aesthetic-atlas",
+      "license": "MIT",
+      "stars": 15,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-09",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 97051,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132332252428111963"
+      ],
+      "fetched_at": "2026-12-26T19:22:13.906361+00:00",
+      "path": "entries/link-inspiration/wechat-numbshark-aesthetic-atlas.md",
+      "summary": "READMEによると、石橋・水辺の小屋・柳・旅人と猫の同一シーンを350種類の美術・工芸・アニメ・UIスタイルで比較できる。各作例にDepth-Anything-V2の深度マップを用意し、ブラウザーでの2.5D視差表示、ライブUIプレビュー、最大4スタイルの並列比較、画像生成・動画演出・Web/UI設計・ビジュアルDN"
+    },
+    {
       "name": "Awesome Brains",
       "genre": "link-inspiration",
       "url": "https://github.com/lakshyabuilds/awesome-brains",
@@ -160075,6 +160251,37 @@
       "summary": "30以上の領域をカバーする **160個の MCP ツール**を1つのサーバーで提供する。データは無料の公開 API のみ（有料 API キー不要、と README に明記）。"
     },
     {
+      "name": "GeminiDock",
+      "genre": "mcp-server",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "repo": "hejingzhouai/geminidock",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-22",
+      "commit_cadence": "daily",
+      "commits_30d": 30,
+      "commits_90d": 30,
+      "size_kb": 380,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "バックグラウンド実行、並行処理、分離、自動回復などの効果はREADME上の作者説明であり、独立した実機検証は未確認。Geminiアプリのサブスクリプション枠の具体的な条件・上限はREADMEに記載がない。",
+      "stars": 1066,
+      "forks": 138,
+      "open_issues": 5,
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TiagerBao/status/2132334017878049068"
+      ],
+      "fetched_at": "2026-12-26T19:21:55.591855+00:00",
+      "path": "entries/mcp-server/hejingzhouai-geminidock.md",
+      "summary": "READMEによると、GeminiDockはmacOS版Gemini.appのタスクモードをCLIとstdio MCPから利用するローカルツール。タスクをバックグラウンドへ送信し、結果ファイルを回収する機能や、既存会話への追問、タスク状態の確認を説明している。READMEでは四重のタスク分離機構、複数アカウントの分離、"
+    },
+    {
       "name": "pretrain-index",
       "genre": "mcp-server",
       "url": "https://github.com/Sudhendra/pretrain-index",
@@ -162458,6 +162665,37 @@
       "fetched_at": "2026-12-22T05:47:39.574134+00:00",
       "path": "entries/mcp-server/lzinga-us-gov-open-data-mcp.md",
       "summary": "公式READMEによると、米国政府など40以上のAPIを扱うMCPサーバーとTypeScript SDKで、300以上のツールを提供する。経済、医療、立法、金融、環境などのデータが対象。複数機関のデータを組み合わせる案内、WASMサンドボックスでのJavaScript実行、必要なモジュールや分野だけを読み込む設定、st"
+    },
+    {
+      "name": "nnInteractive Agent",
+      "genre": "mcp-server",
+      "url": "https://github.com/MIC-DKFZ/nninteractive-agent",
+      "repo": "MIC-DKFZ/nninteractive-agent",
+      "license": "Apache-2.0",
+      "stars": 115,
+      "language": "Python",
+      "created": "2026-10-19",
+      "updated": "2026-12-17",
+      "forks": 14,
+      "open_issues": 3,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 13,
+      "size_kb": 8979,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマーク値（14画像で平均Dice 0.81〜0.85、約4分/画像）は作者側の報告。添付READMEだけではベンチマーク手順・条件の詳細や独立した再現確認はできない。README末尾が途中で切れているため、後半の記述は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132334435370770530"
+      ],
+      "fetched_at": "2026-12-26T19:25:57.451864+00:00",
+      "path": "entries/mcp-server/mic-dkfz-nninteractive-agent.md",
+      "summary": "自然言語でセグメント対象を指定すると、エージェントがnnInteractiveにscribbleを与え、3D結果を確認して修正する。CT、MRI、顕微鏡画像、電子顕微鏡画像、写真を対象としてREADMEに記載。MCPサーバーと、作業手順・修正方法・検証方法を教えるskillを提供し、任意でブラウザー上のWebデモも利用"
     },
     {
       "name": "U.S. Census Bureau Data API MCP",
@@ -168852,6 +169090,37 @@
       "fetched_at": "2026-11-24T01:27:14.046500+00:00",
       "path": "entries/model-serving/czg86389-hub-muse2api.md",
       "summary": "READMEによると、muse.ai の機能を OpenAI 互換 REST API として提供し、Chat Completions と Responses によるテキスト対話、画像生成・編集、動画生成を利用できます。動画はタスク作成と状態確認を行う非同期 API に対応し、生成メディアを保存するエンドポイントも備えま"
+    },
+    {
+      "name": "LookAtMyQuant",
+      "genre": "model-serving",
+      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+      "repo": "ShinMegamiBoson/lookatmyquant",
+      "license": "MIT",
+      "stars": 1546,
+      "language": "Python",
+      "created": "2026-10-31",
+      "updated": "2026-12-24",
+      "forks": 119,
+      "open_issues": 22,
+      "commits_30d": 75,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 106288,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるInkling 2 Miniの4種類のビルド、HumanEvalの数値、必要メモリ、Mac限定という条件は、添付README内で確認できない。投稿者の報告として扱い、独立確認済みの性能値とは区別する。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/neuronxwhite/status/2124351412192923998"
+      ],
+      "fetched_at": "2026-12-26T19:29:38.096981+00:00",
+      "path": "entries/model-serving/shinmegamiboson-lookatmyquant.md",
+      "summary": "READMEによると、モデルの各部分の量子化による出力変化をフル精度モデルとのKLダイバージェンスで測定し、指定サイズ内で影響を抑える量子化コンパイラを提供する。Apple Silicon（MLX）、NVIDIA GPU（CUDA）、iOS/macOS（Swift）向けのランタイムが記載されている。"
     },
     {
       "repo": "ollaya-dev/ollaya",
@@ -192062,6 +192331,35 @@
       "fetched_at": "2026-12-15T06:42:48.820367+00:00",
       "path": "entries/other/openai-tiktoken.md",
       "summary": "OpenAIモデル向けのBPEトークナイザー。READMEには、エンコーディングの取得、テキストのトークン化と復元、モデル名に対応するエンコーディングの取得が例示されている。また、独自のEncodingオブジェクトを作成したり、プラグイン機構で独自エンコーディングを登録したりする手順がある。"
+    },
+    {
+      "name": "xtool",
+      "genre": "other",
+      "url": "https://github.com/xtool-org/xtool",
+      "repo": "xtool-org/xtool",
+      "license": "MIT",
+      "stars": 19819,
+      "language": "Swift",
+      "created": "2024-11-17",
+      "updated": "2026-12-26",
+      "forks": 1434,
+      "open_issues": 169,
+      "commits_30d": 8,
+      "commit_cadence": "weekly",
+      "commits_90d": 61,
+      "size_kb": 11705,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/0xGky/status/2132316145440924159"
+      ],
+      "fetched_at": "2026-12-26T19:29:04.041538+00:00",
+      "path": "entries/other/xtool-org-xtool.md",
+      "summary": "SwiftPMパッケージからiOSアプリをビルドし、署名してインストールできる。Apple Developer Servicesとのプログラム連携にも対応。CLIにはセットアップ、認証、Darwin Swift SDK管理、プロジェクト作成・実行、デバイス一覧・アプリのインストール等のコマンドがある。READMEでは2"
     },
     {
       "name": "ActivityWatch",
@@ -236320,6 +236618,37 @@
       "summary": ".rvt、.rfa、.rte、.rftを読み、メタデータ、プレビュー画像、埋め込みスキーマを取得します。対応するRevitリリースでは、壁、床、屋根、ドア、窓、階段、カーテンウォール、家具、MEP、構造などの要素を復元し、IFC4、glTF、平面SVG、CSVへ出力できます。CLI、Rustライブラリ、Pythonバイ"
     },
     {
+      "name": "Terrain3D Scatter",
+      "genre": "other",
+      "url": "https://github.com/aL1-robot/terrain3d_scatter",
+      "repo": "aL1-robot/terrain3d_scatter",
+      "license": "MIT",
+      "stars": 184,
+      "language": "C++",
+      "created": "2026-11-29",
+      "updated": "2026-12-26",
+      "forks": 20,
+      "open_issues": 2,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8868,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載に基づく機能・手順で、実機での動作や実用性は独立確認していない。Godot 4.7以降、Terrain3D 1.1.0が要件。ビルド済みライブラリはWindows x86_64とLinux x86_64向けで、macOS用は未提供。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132324703427596704"
+      ],
+      "fetched_at": "2026-12-26T19:24:18.537576+00:00",
+      "path": "entries/other/al1-robot-terrain3d_scatter.md",
+      "summary": "Terrain3Dのheight/control mapを直接読み、レイキャストなしで32mセル単位にワーカースレッド上で配置を生成する。密度・傾斜・高さ・テクスチャ・ノイズのフィルター、レイヤー間の回避・誘引、メッシュの簡略LODとベイク済みimpostor、エリア別プロファイル、編集・スカルプト・ペイント後の更新、"
+    },
+    {
       "repo": "ScriptedAlchemy/grok-bot-cli",
       "name": "grok-bot-cli",
       "genre": "other",
@@ -237956,6 +238285,37 @@
       "fetched_at": "2026-12-21T18:19:50.842876+00:00",
       "path": "entries/other/ist-daslab-rco.md",
       "summary": "予算制約付きの離散割当を、Riemannian Constrained Optimization（RCO）で探索するリファレンス実装です。READMEは、混合精度量子化（線形層に2〜8 bitを割り当て）とMoE専門家の枝刈りに適用するパイプラインを説明しています。処理段階は、GPTQデータベース作成、RCO探索、Hu"
+    },
+    {
+      "name": "Sandcove（沙滩小筑）",
+      "genre": "other",
+      "url": "https://github.com/guzhezao/sandcove",
+      "repo": "guzhezao/sandcove",
+      "license": "GPL-3.0",
+      "stars": 116,
+      "language": "TypeScript",
+      "created": "2026-10-28",
+      "updated": "2026-10-28",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 3225,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132317157229040053"
+      ],
+      "fetched_at": "2026-12-26T19:28:30.346866+00:00",
+      "path": "entries/other/guzhezao-sandcove.md",
+      "summary": "READMEによると、砂地を掘る・盛る・水を注ぐ操作で水路や水池を作り、砂の塔・城壁・弧状の堤を地形として造形できます。海嘯を起こして防壁や地形の変化を観察でき、視点の回転・拡大縮小にも対応します。小人は歩行し、水を避け、波にさらわれることがあります。得点はなく、現時点でセーブとレベル機能はありません。"
     },
     {
       "name": "YHMX · 个人终端",
@@ -250917,6 +251277,30 @@
       "summary": "日本語音声を文字起こしする約262MパラメータのRNN-T ONNXモデル。公式モデルカードでは、約0.09〜60秒の単一発話をCPU上で認識するPython例を掲載している。作者の記事の評価では、asr-ja-benchの5データセットにおける加重平均strict CERは貪欲法で6.19%、幅4のビームサーチで6."
     },
     {
+      "name": "Kimi K3.1 Pro",
+      "genre": "other",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "model": "moonshotai/Kimi-K3.1-Pro",
+      "license": "other",
+      "downloads": 179732,
+      "likes": 2660,
+      "created": "2026-11-02",
+      "updated": "2026-12-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿の「最低8枚のB300または4台の8x H100が必要」というGPU要件は、確認した公式資料では裏付けられない。公式APIは96個のSafetensors分割と総ファイルサイズ1,561,352,937,446 bytesを示しており、投稿の「1.56TB・96分割」は確認できる。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/LJL06019/status/2124363135507435914"
+      ],
+      "fetched_at": "2026-12-26T19:21:49Z",
+      "path": "models/other/moonshotai-kimi-k3.1-pro.md",
+      "summary": "Moonshot AIは、テキストと画像を扱うオープンウェイトのエージェント型モデルとして公開しています。公式カード記載のコンテキスト長は1,048,576 tokenです。vLLM、SGLangなどでのサービング例と画像入力を含むAPIリクエスト例があります。"
+    },
+    {
       "name": "Knowlective",
       "genre": "other",
       "url": "https://github.com/knowlective-org/knowlective",
@@ -258860,6 +259244,24 @@
       "previous_prompt_sha1": "4acce17224c6073b83044ab62c35572af30f06f7",
       "path": "prompts/prompt-design/jackchen1919-character-sheet.md",
       "summary": "1人のキャラクターについて、左にアップ、右に全身の前・横・後ろを並べた**キャラクターデザインシート**を1枚で生成する。"
+    },
+    {
+      "name": "人物画像・動画生成で光の向きを指定するプロンプト例",
+      "genre": "prompt-design",
+      "url": "https://x.com/ai_hakase_/status/2132328227418825126",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者が紹介する見本付き16選のリンク先は確認できていない。プロンプト例の生成結果や再現性も独立には確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132328227418825126"
+      ],
+      "fetched_at": "2026-12-26T19:24:03.559311+00:00",
+      "path": "articles/2026-12-14-author-b755251b.md"
     },
     {
       "name": "制約付き混合戦略GroupDROによるシステムプロンプト選択",
