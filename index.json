@@ -1,5 +1,5 @@
 {
-  "count": 9818,
+  "count": 9839,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -9144,6 +9144,37 @@
       "summary": "順不同の画像群から画素ごとの光線、深度、信頼度、カメラ姿勢を推定する。推論結果から3D点群を取得でき、ブラウザーUIやオフライン出力も用意されている。"
     },
     {
+      "name": "LATO.2",
+      "genre": "3d-motion",
+      "url": "https://github.com/LoHhhha/LATO.2",
+      "repo": "LoHhhha/LATO.2",
+      "license": "MIT",
+      "stars": 598,
+      "language": "Python",
+      "created": "2026-07-12",
+      "updated": "2026-11-22",
+      "forks": 41,
+      "open_issues": 7,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 51338,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは生成メッシュに穴や誤った接続が残る場合があると記載し、スケール拡大で大部分を解消できると著者らは考えていると説明しています。処理時間・VRAMの記載はH800での著者報告で、独立実測ではありません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2124004880759087589"
+      ],
+      "fetched_at": "2026-12-26T08:40:44.091241+00:00",
+      "path": "entries/3d-motion/lohhhha-lato.2.md",
+      "summary": "V-Flowで指定した数の頂点位置を生成し、T-Flowでその頂点の接続を予測するメッシュ生成手法です。READMEでは、パーツ単位の生成とトポロジー適応編集を挙げています。画像入力ではTRELLISの疎構造ステージで粗いボクセル足場を作り、V-Flow、T-Flowの順に処理します。画像からの実行例は python "
+    },
+    {
       "name": "EDGE (Editable Dance Generation From Music)",
       "genre": "3d-motion",
       "url": "https://github.com/Stanford-TML/EDGE",
@@ -15868,6 +15899,37 @@
       "summary": "Blenderでメッシュの粘土オービットを描き、Seedream5 Pro/Seedance2.5で再スタイルし、既知カメラのままUVへ焼き付ける実装。"
     },
     {
+      "name": "MeshTailor",
+      "genre": "3d-motion",
+      "url": "https://github.com/khelevaster-ship-it/MeshTailor",
+      "repo": "khelevaster-ship-it/MeshTailor",
+      "license": "MIT",
+      "stars": 44,
+      "language": "JavaScript",
+      "created": "2026-11-24",
+      "updated": "2026-12-25",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 39987,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・効果は作者の説明に基づき、独立した実用性・再現性は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132860734430191982"
+      ],
+      "fetched_at": "2026-12-26T08:37:11.415353+00:00",
+      "path": "entries/3d-motion/khelevaster-ship-it-meshtailor.md",
+      "summary": "ブラウザー上で、3Dモデルから切り出した衣服を新しい体型に合わせたり、切り出した衣服を元に平面パネルから新しい衣服を作成して着せたりできる。布として設定した衣服はドレープし、ブーツやバックルなどSolidに設定した部品は形状を保つ。衣服の穴の補修、手動調整、衣服の書き出しにも対応するとREADMEに記載されている。機能"
+    },
+    {
       "name": "ComfyUI-FlowHMR",
       "genre": "3d-motion",
       "url": "https://github.com/Niutonian/ComfyUI-FlowHMR",
@@ -17289,6 +17351,37 @@
       "summary": "Vulkan computeベースの3D Gaussian Splattingトレーナー。READMEではCUDAを使わず、NVIDIA・AMD・Intel GPUをWindows/Linuxで、Apple GPUをmacOS/iOSで、Arm Mali・Qualcomm Adreno GPUをAndroidで扱うと説"
     },
     {
+      "name": "Espalier-2.1",
+      "genre": "3d-motion",
+      "url": "https://github.com/overyonder/espalier",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順とVRAM・所要時間はREADMEに記載された作者側の説明・測定値で、独立検証はありません。添付READMEの範囲では、OS、依存関係のバージョン、導入手順、利用条件を確認できません。 GitHub APIでライセンスを確認できていません。",
+      "repo": "overyonder/espalier",
+      "stars": 22,
+      "forks": 4,
+      "open_issues": 0,
+      "size_kb": 6018,
+      "language": "Python",
+      "created": "2026-10-14",
+      "updated": "2026-11-10",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 47,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132838087923261812"
+      ],
+      "fetched_at": "2026-12-26T08:47:28.473647+00:00",
+      "path": "entries/3d-motion/overyonder-espalier.md",
+      "summary": "READMEによると、単一の参照画像からGLB形式の3D素材を生成します。形状生成後にUV展開し、TRELLIS.2でベースのPBRテクスチャを作成、最大15視点のペイントを投影してテクスチャを仕上げる構成です。"
+    },
+    {
       "name": "Ink Walker Street",
       "genre": "3d-motion",
       "url": "https://github.com/ChetasLua/ink-walker-street",
@@ -17783,6 +17876,35 @@
       "fetched_at": "2026-12-26T05:07:15.448688+00:00",
       "path": "entries/3d-motion/axel-labs-inc-prism.md",
       "summary": "READMEによると、MoE／hybrid-attention LLMのトークン経路、ルーターロジット、アテンション、活性化、記録済み重みタイルなどをブラウザ上で3D表示し、SSE／HTTPのライブ接続または tokens-v1 JSONトレースから探索できる。ステップやレイヤーを選び、トークン経路や複数ステップの差を"
+    },
+    {
+      "name": "Blender Animation Assist (BAA)",
+      "genre": "3d-motion",
+      "url": "https://github.com/IUG-NAN/Blender-Animation-Assist",
+      "repo": "IUG-NAN/Blender-Animation-Assist",
+      "stars": 18,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 76,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-22",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 0,
+      "commits_90d": 4,
+      "commit_cadence": "monthly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tarava777/status/2124001754551357541"
+      ],
+      "fetched_at": "2026-12-26T08:35:41.929646+00:00",
+      "path": "entries/3d-motion/iug-nan-blender-animation-assist.md",
+      "summary": "READMEでは、PoseAssist、スマートIK、IK/FK切り替え、反対側コピー、チェーンモーション、FreePivot、別Actionからの全身ポーズ流用、Rig Tweakを案内しています。PoseAssistは手のIK操作に応じた肩・胸郭・骨盤などの動きの補助、チェーンモーションは親ボーンの回転配分や遅れて"
     },
     {
       "name": "OpenTopos",
@@ -51832,6 +51954,24 @@
       "path": "articles/2026-11-10-author-code-graph-rag-cve-2026-87008.md"
     },
     {
+      "name": "Code Proof For Everybody",
+      "genre": "article",
+      "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中のApacheの証明例、公開物、社内プロジェクトでの結果はMeta側の報告であり、ここでは独立に再現・検証していない。証明の保証範囲は形式化された仕様とモデル内で、記事もApache例についてファイルシステムのシンボリックリンク解決までは保証しないと説明している。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132838398432059784"
+      ],
+      "fetched_at": "2026-12-26T08:41:48.850287+00:00",
+      "path": "articles/2026-12-14-author-code-proof-for-everybody.md"
+    },
+    {
       "name": "Codex for (almost) everything",
       "genre": "article",
       "url": "https://openai.com/index/codex-for-almost-everything/",
@@ -53910,6 +54050,24 @@
       ],
       "fetched_at": "2026-12-24T18:27:29.657710+00:00",
       "path": "articles/2025-10-16-author-equipping-agents-for-the-real-world-with-agent-skills.md"
+    },
+    {
+      "name": "Espalier-2: TRELLIS.2を16 GB GPUで1536解像度実行",
+      "genre": "article",
+      "url": "https://over-yonder.tech/games/espalier/",
+      "published": "2026-10-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-10-15公開のEspalier-2を説明する一方、確認時点のリンク先READMEはEspalier-2.1の別パイプライン（Hunyuan3D-2.1、TRELLIS.2はテクスチャ工程）を記載している。記事記載の手順・性能値が現行READMEの版にも当てはまるかは確認できない。記事のGPU使用量・所要時間・出力同等性は著者の報告で、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132838087923261812"
+      ],
+      "fetched_at": "2026-12-26T08:47:09.740244+00:00",
+      "path": "articles/2026-10-15-author-espalier-2-trellis.2-16-gb-gpu-1536.md"
     },
     {
       "name": "Eurostar Breach: Supplier App Intrusion May Expose Customer Data",
@@ -66463,6 +66621,24 @@
       "path": "articles/2026-06-23-author-power-flexible-ai-data-centers-a-new-paradigm-for-grid-responsive-compute.md"
     },
     {
+      "name": "Pre-training LLM without Learning Rate Decay Enhances Supervised Fine-Tuning",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2603.16127",
+      "published": "2026-03-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified：論文の実験結果・著者の解釈を独立に再現確認していない。著者らは1B・8Bモデルの実験で、warmup後に学習率を一定に保つWSOが減衰スケジュールよりSFT後の性能で優れたと報告している。適用範囲や実用上の再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/rS_alonewolf/status/2132829886977089631"
+      ],
+      "fetched_at": "2026-12-26T08:43:44.977766+00:00",
+      "path": "articles/2026-03-17-author-pre-training-llm-without-learning-rate-decay-enhances-supervised-fine-tuning.md"
+    },
+    {
       "name": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.33947",
@@ -74528,6 +74704,24 @@
       "path": "articles/2026-11-17-author-mise-gh-skill-dotfiles-agent-skills.md"
     },
     {
+      "name": "oMLX向けDirectional steeringの実験提案（Qwen3.8 Flash Next）",
+      "genre": "article",
+      "url": "https://github.com/jundot/omlx/discussions/5461",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・品質の数値は投稿者による測定報告で、独立した再測定は確認していない。実験ブランチの実用性や再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123975954334613883"
+      ],
+      "fetched_at": "2026-12-26T08:46:07.764459+00:00",
+      "path": "articles/2026-11-20-author-omlx-directional-steering-qwen3.8-flash-next.md"
+    },
+    {
       "name": "pi-H3: Video Generation in 2–4 Steps Without a VAE Decoder",
       "genre": "article",
       "url": "https://hanshengchen.com/blog/pi-h3/",
@@ -75837,6 +76031,24 @@
       "path": "articles/2026-11-13-author-7.md"
     },
     {
+      "name": "コードで作るAIイラストは、専用画像モデルの出力より便利",
+      "genre": "article",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "published": "2026-11-28",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事で挙げる生成物の品質や編集性は著者の説明・評価であり、各環境での実用性や再現性は独立確認されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132845708638310411"
+      ],
+      "fetched_at": "2026-12-26T08:42:59.829611+00:00",
+      "path": "articles/2026-11-28-author-ai.md"
+    },
+    {
       "name": "サプライチェーン攻撃とWordPressの脆弱性、情報漏洩の原因はどこにあるのか｜30年前の大手の常駐開発と、いまの中小のWeb開発を比べて",
       "genre": "article",
       "url": "https://exbridge.jp/vibeblog/2026-11-16-supply-chain-kogeki-joho-roei-genin.html",
@@ -76020,6 +76232,24 @@
       ],
       "fetched_at": "2026-12-26T03:20:52.286881+00:00",
       "path": "articles/2026-12-25-author-1c937257.md"
+    },
+    {
+      "name": "トゥーン調キャラクターの雨天表現",
+      "genre": "article",
+      "url": "https://tech.sumzap.co.jp/entry/toon-character-rainy-look",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の手順とコード断片は掲載されているが、プロジェクト一式の配布や、記載内容の独立した再現・実機検証は確認していない。記事内の「検証環境」は Unity 6000.5.0f1、URP 17.5.0、Unity Toon Shader 0.15.0-preview。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2132839151254827503"
+      ],
+      "fetched_at": "2026-12-26T08:36:26.726162+00:00",
+      "path": "articles/2026-12-15-author-c4bd6c28.md"
     },
     {
       "name": "ノートPC上のQwen4 35B・NVFP4＋DFlash 2の速度報告",
@@ -105330,6 +105560,37 @@
       "summary": "リポジトリをスキャンし、利用者への質問で不足する判断を補い、.harness/spec.jsonを作成する。仕様からAGENTS.md、CLAUDE.md、skillsなどを生成し、checkでリポジトリや仕様との整合性を確認する。READMEではCodex、Claude Code、Cursor、およびAGENTS.m"
     },
     {
+      "name": "CAPYBALA BPY SKILL - BLENDER AUTOMATION",
+      "genre": "coding-agent",
+      "url": "https://github.com/capybala18/capybala-bpy-skill",
+      "repo": "capybala18/capybala-bpy-skill",
+      "license": "MIT",
+      "stars": 14,
+      "language": "Python",
+      "created": "2026-09-15",
+      "updated": "2026-09-16",
+      "forks": 2,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 45442,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにある効果・品質評価と作例は作者の説明で、独立した実機検証ではない。ギャラリーは作者が選んだ結果で、別モデルでは結果が変わるとREADME自身が説明している。車体と人物は作者が既知の弱点としている。提示されたREADME本文は「Using this with an agent」節の途中で終わっているため、残りの手順や利用条件は確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132853201753796863"
+      ],
+      "fetched_at": "2026-12-26T08:38:07.999453+00:00",
+      "path": "entries/coding-agent/capybala18-capybala-bpy-skill.md",
+      "summary": "Blenderを操作するコーディングエージェント向けの運用手順書と、素材、パラメトリック形状、建物、道路、地形、参照画像からの三視点再構成、形状・寸法計測などのbpyライブラリを提供する。READMEは、部品一覧を先に計画し、カメラ・照明・素材のプリセットを用いて制作し、レンダー統計を見て自己レビューするStage A"
+    },
+    {
       "name": "OpenJev for OpenCode",
       "genre": "coding-agent",
       "url": "https://github.com/darwintechlab/openjev",
@@ -118497,6 +118758,37 @@
       "summary": "PyTorchベースの時系列予測パッケージ。READMEでは、時系列データセット、学習用の基底モデル、複数のニューラルネットワーク構成、複数期間の予測指標、Optunaによるハイパーパラメータ調整を提供すると説明している。Temporal Fusion Transformer、N-BEATS、N-HiTS、DeepAR"
     },
     {
+      "name": "Awesome Claude Trading",
+      "genre": "finance-quant",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "repo": "RitOnchain/awesome-claude-trading",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの掲載数やバックテストの品質・実行性は作者側の説明で、独立確認していない。READMEが示すライセンス表記は「MIT + CC BY 4.0」だが、素材ごとの適用範囲や利用条件は各ファイルのライセンス確認が必要。 GitHub APIでライセンスを確認できていません。",
+      "stars": 4829,
+      "forks": 711,
+      "open_issues": 31,
+      "size_kb": 1380,
+      "language": "Python",
+      "created": "2026-12-08",
+      "updated": "2026-12-09",
+      "archived": false,
+      "commits_30d": 9,
+      "commits_90d": 9,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2132879608429297690"
+      ],
+      "fetched_at": "2026-12-26T08:42:49.805283+00:00",
+      "path": "entries/finance-quant/ritonchain-awesome-claude-trading.md",
+      "summary": "量的取引を学ぶためのコースとツール集。READMEは学習マップ、公開研究に基づく戦略解説、Pythonバックテスト例、Claude向けプロンプト・ワークフロー・Claude Code設定・MCPサーバー・スキル・エージェント・ガードレールを掲載すると説明している。"
+    },
+    {
       "name": "Riskfolio-Lib",
       "genre": "finance-quant",
       "url": "https://github.com/dcajasn/Riskfolio-Lib",
@@ -129747,6 +130039,37 @@
       "summary": "BEN3チェックポイントを読み込み、画像バッチや動画フレーム列の背景除去を行うComfyUIカスタムノードです。出力は透過RGBA、または黒・白・緑・指定色を合成したRGBから選べ、MASKも出力します。精度はauto/fp16/bf16/fp32、推論解像度は256〜2048、バッチサイズは1〜64に設定できます。"
     },
     {
+      "name": "Nano Banana 3 图像分层剖析与联动工作台",
+      "genre": "image-gen",
+      "url": "https://github.com/Willian-Wu/nano-banana-workflow",
+      "repo": "Willian-Wu/nano-banana-workflow",
+      "license": "unknown",
+      "stars": 9,
+      "language": "TypeScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 4932,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・性能は独立検証していない。READMEはGemini API Paid Tier限定と記すが、モデル名・API仕様・利用条件は公式Gemini資料との照合をしていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132822999393038339"
+      ],
+      "fetched_at": "2026-12-26T08:49:22.050737+00:00",
+      "path": "entries/image-gen/willian-wu-nano-banana-workflow.md",
+      "summary": "READMEは、ローカル画像をオフラインで多層切片化し、透明レイヤーを2DキャンバスまたはZ軸方向に配置して編集できると説明している。レイヤーの移動・拡大縮小・回転、マスクの消去・復元・元画像からの補完、Undo/Redoに対応すると記載。出力形式はレイヤー付きPSD・SVG、透明PNG群を含むZIP、合成PNG、単層"
+    },
+    {
       "name": "comfy-sprite-lab",
       "genre": "image-gen",
       "url": "https://github.com/themessie/comfy-sprite-lab",
@@ -139777,6 +140100,25 @@
       "signup_required": false,
       "path": "links/link-inspiration/theinternetdesigns-com.md",
       "summary": "X（Twitter）と Pinterest に投稿された UI デザインを収集・索引化し、デザインの参考として引けるようにする。ポストの「find beautifully designed websites」に対応する。"
+    },
+    {
+      "name": "Tryll Engine v0.10 Unityデモ一覧",
+      "genre": "link-inspiration",
+      "url": "https://docs.tryllengine.com/v0.10/reference/demos",
+      "pricing": "free",
+      "pricing_detail": "Tryll公式サイトでは、ゲームの総収益が20万米ドルに達するまでは無料、その後はゲーム総収益の1%と説明。公式デモ資料自体の別料金は記載なし。",
+      "signup_required": false,
+      "flags": [],
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132845634948338055"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/link-inspiration/docs.tryllengine.com-tryll-engine-v0.10-unity.md",
+      "summary": "Tryll EngineでUnity向けNPCエージェントを作る際の、公式デモプロジェクトとワークフロー例を確認する資料。"
     },
     {
       "name": "UIAble",
@@ -149889,6 +150231,37 @@
       "fetched_at": "2026-12-22T14:10:13.009490+00:00",
       "path": "entries/mcp-server/iamsupersocks-grokbot-hermes-bridge.md",
       "summary": "Grok BotなどのMCPクライアントから、自分の環境で動くHermes Agentへ質問を送るセルフホスト型ゲートウェイ。hermes_askとhermes_statusを公開する。"
+    },
+    {
+      "name": "WARUDO Agent Bridge",
+      "genre": "mcp-server",
+      "url": "https://github.com/StudioRaming/warudo-agent-bridge",
+      "repo": "StudioRaming/warudo-agent-bridge",
+      "license": "MIT",
+      "stars": 10,
+      "language": "C#",
+      "created": "2026-09-28",
+      "updated": "2026-12-18",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 1865,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの概要には86 tools、本文には91 toolsと異なる記載があります。掲載されている実行例は作者による報告で、独立した動作確認ではありません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132868298845163965"
+      ],
+      "fetched_at": "2026-12-26T08:37:37.264098+00:00",
+      "path": "entries/mcp-server/studioraming-warudo-agent-bridge.md",
+      "summary": "チャットでの指示をMCPツールに変換し、WARUDO内のカメラ移動、表情変更、ポーズ設定、撮影、シーン情報の取得などを行うブリッジです。READMEには、キャラクターの表情一覧を取得してからblendshapeを選ぶ例、身体部位のポーズ指定、カメラ撮影、スケルトン表示によるポーズ確認などが掲載されています。README"
     },
     {
       "name": "iPhone Control",
@@ -166722,6 +167095,37 @@
       "fetched_at": "2026-12-25T23:15:41Z",
       "path": "models/model-serving/llm-jp-llm-jp-4.2-8b-thinking.md",
       "summary": "日本語・英語のテキスト生成向け8B Denseモデル。公式モデルカードにTransformersでの読み込みと生成、vLLMでのサーバー起動例が掲載されている。チャットテンプレートはOpenAI Harmony形式と互換だが、tokenizerは異なるためモデル付属のものを使う必要がある。"
+    },
+    {
+      "name": "oMLX",
+      "genre": "model-serving",
+      "url": "https://github.com/undici77/omlx",
+      "repo": "undici77/omlx",
+      "license": "Apache-2.0",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-04-18",
+      "updated": "2026-12-03",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 106470,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Directional steering実験用ブランチの内容・手順・動作は、提供されたREADMEから確認できない。READMEの導入手順はREADME記載の対象リポジトリに関する説明として扱い、steering機能の根拠とはしていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123975954334613883"
+      ],
+      "fetched_at": "2026-12-26T08:46:53.524101+00:00",
+      "path": "entries/model-serving/undici77-omlx.md",
+      "summary": "READMEでは、Apple Silicon上でテキストLLM、視覚言語モデル、OCRモデル、埋め込みモデル、rerankerを扱う推論サーバーと説明されている。連続バッチ処理と階層型KVキャッシュを備え、管理画面からモデル管理やチャット等を行えるとしている。"
     },
     {
       "type": "model",
@@ -196930,6 +197334,37 @@
       "summary": "Telegramの公開チャンネル、グループ、ボットを人気順・最近追加・カテゴリ別に探し、TGboxの詳細ページを参照できる。"
     },
     {
+      "name": "wasmdroid",
+      "genre": "other",
+      "url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "repo": "Aditya1404Sal/wasmdroid",
+      "license": "MIT",
+      "stars": 2525,
+      "language": "Go",
+      "created": "2026-12-06",
+      "updated": "2026-12-25",
+      "forks": 289,
+      "open_issues": 4,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 6320,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2132924906807734515"
+      ],
+      "fetched_at": "2026-12-26T08:37:52.626043+00:00",
+      "path": "entries/other/aditya1404sal-wasmdroid.md",
+      "summary": "Android 15・16・17をブラウザーのタブ内で起動し、APKやアプリバンドルをインストールして利用できる。READMEでは、アプリのクラッシュ表示やログ確認、ユーザー自身のリレーを介したadb・Android Studio接続、MCP経由のAIエージェントによる端末操作も案内されている。"
+    },
+    {
       "name": "Astral 3D Editor",
       "genre": "other",
       "url": "https://github.com/mlt131220/Astral3D",
@@ -212445,6 +212880,37 @@
       "summary": "端末上で速度測定を行い、TUIまたはCLIで利用できます。READMEではレイテンシ・ダウンロード・アップロードの表示、JSON/CSV/Markdown等の出力、ローカル履歴の保存と閲覧、テーマ設定、診断機能を説明しています。測定結果や品質評価の有効性は独立に確認していません。"
     },
     {
+      "name": "OpenXplorer",
+      "genre": "other",
+      "url": "https://github.com/AKolenda/openxplorer",
+      "repo": "AKolenda/openxplorer",
+      "license": "AGPL-3.0",
+      "stars": 451,
+      "language": "Rust",
+      "created": "2026-09-12",
+      "updated": "2026-12-25",
+      "forks": 31,
+      "open_issues": 3,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 130612,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能や「100,000項目のフォルダーでも高速」という性能はREADMEにある作者側の説明で、独立した実測結果は確認していない。ビルド時の依存関係や各機能の詳細な利用条件はREADMEに記載がない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/fhwofjow51260/status/2132820934474240024"
+      ],
+      "fetched_at": "2026-12-26T08:49:46.710469+00:00",
+      "path": "entries/other/akolenda-openxplorer.md",
+      "summary": "公式READMEでは、タブ、分割表示、フォルダーツリー、複数の表示形式、ファイル操作の取り消し、ごみ箱、別プロセスでのプレビュー、ZIP・TAR・7zのフォルダー表示、SMB・SFTP・FTP・WebDAV・NFSへの対応を説明している。また、既定のファイルマネージャーとして設定し、他アプリの開く／保存ダイアログでも使"
+    },
+    {
       "name": "CVEDeck",
       "genre": "other",
       "url": "https://github.com/HACKER2025998/cvedeck",
@@ -215437,6 +215903,37 @@
       "fetched_at": "2026-12-07T06:45:06.089608+00:00",
       "path": "entries/other/tsora1603-pixora-icons.md",
       "summary": "Linuxデスクトップ向けのピクセル風アイコンテーマです。Pixoraは固定色、Pixora Darkは同じアートワークにダークテーマ向けフォールバックを使います。Pixora Accentはフォルダーの本体部分をKDEのアクセントカラーに合わせ、グリフは形状と細部を保ちながらその色の暗い色合いで表示するとREADME"
+    },
+    {
+      "name": "ArcheOne-3D",
+      "genre": "other",
+      "url": "https://github.com/ArcheOne-AI/ArcheOne-3D",
+      "repo": "ArcheOne-AI/ArcheOne-3D",
+      "license": "Apache-2.0",
+      "stars": 277,
+      "language": "Python",
+      "created": "2026-12-13",
+      "updated": "2026-12-14",
+      "forks": 11,
+      "open_issues": 2,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 82999,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの提供内容は推論例の途中で切れているため、全依存関係や実行条件は確認できない。自然言語の対応範囲と日本語対応もREADME記載からは不明。ベンチマーク性能はREADMEに記載された著者側の評価結果で、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132830541569458286"
+      ],
+      "fetched_at": "2026-12-26T08:47:51.776830+00:00",
+      "path": "entries/other/archeone-ai-archeone-3d.md",
+      "summary": "画像と自然言語指示などの入力から、指定された物体の3Dバウンディングボックスを出力する。入力にはカテゴリラベル、2D点、矩形のプロンプトも使えるとREADMEに記載。深度入力は任意。出力は対象ごとのJSON配列で、カメラ座標系の中心位置と寸法はメートル単位、角度はπで正規化される。"
     },
     {
       "name": "CalculiX",
@@ -226370,6 +226867,37 @@
       "summary": "公式READMEは、トップダウンのピクセルアート形式のサンドボックスゲームとして、プロシージャルなワールド生成、マルチプレイヤー、mobのロジック、建築システム、動的ライティングを挙げています。"
     },
     {
+      "name": "Halfling68k",
+      "genre": "other",
+      "url": "https://github.com/yunkya2/halfling68k",
+      "repo": "yunkya2/halfling68k",
+      "license": "unknown",
+      "stars": 7,
+      "language": "C",
+      "created": "2026-12-12",
+      "updated": "2026-12-26",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 66,
+      "commit_cadence": "daily",
+      "commits_90d": 66,
+      "size_kb": 1536,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub API上のライセンス値はunknownですが、READMEにはMITライセンスと記載されています。ライセンスファイル本文は今回の確認資料に含まれていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/yunkya2/status/2132830616215519658"
+      ],
+      "fetched_at": "2026-12-26T08:44:57.056257+00:00",
+      "path": "entries/other/yunkya2-halfling68k.md",
+      "summary": "X68000向けの小規模なHuman68k互換OS。フロッピーディスクから起動し、FATファイルシステム上のファイル操作、Human68k互換DOSコール（Fライン例外 $FFxx）によるプログラム実行を提供するとREADMEに記載されています。シェルではファイル操作、.X・.Rプログラムの実行、バッチファイルの実行に"
+    },
+    {
       "repo": "enoyola/jev-grand-prix",
       "name": "Jev Grand Prix",
       "genre": "other",
@@ -233081,6 +233609,37 @@
       "fetched_at": "2026-12-15T08:27:10.019543+00:00",
       "path": "models/other/aj-gonzalez-gemma-3-270m-it-heretic.md",
       "summary": "Gemma 3 270M ITを元に拒否動作を変更したテキスト生成モデル。モデルカードによると、Heretic 2.xのArbitrary-Rank AblationとTPEハイパーパラメータ探索で変更した。"
+    },
+    {
+      "name": "image-slice",
+      "genre": "other",
+      "url": "https://github.com/junglin830/image-slice",
+      "repo": "junglin830/image-slice",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 4,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132838101810868593"
+      ],
+      "fetched_at": "2026-12-26T08:40:20.538110+00:00",
+      "path": "entries/other/junglin830-image-slice.md",
+      "summary": "キャラクターシート、lineup、sprite sheetなどの複数セル画像について、背景色の空白帯を見つけて分割し、各セルを余白付きで自動切り抜きする。固定グリッドを推測せず、セル同士が接している場合は破損した切り抜きを避けるため処理を拒否するとREADMEに記載。白・灰色・スタジオ背景、および --green によ"
     },
     {
       "name": "langfix",
