@@ -1,5 +1,5 @@
 {
-  "count": 10556,
+  "count": 10599,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -17289,6 +17289,37 @@
       "summary": "READMEによると、HTML5 Canvasで1280×720の動的なピクセルアートを手続き的に描画する。車両や野生動物の動きを追い、ランドマークの物語を読める。"
     },
     {
+      "name": "banana-relight-card",
+      "genre": "3d-motion",
+      "url": "https://github.com/BlacksoilShi/banana-relight-card",
+      "repo": "BlacksoilShi/banana-relight-card",
+      "license": "MIT",
+      "stars": 30,
+      "language": "JavaScript",
+      "created": "2026-12-10",
+      "updated": "2026-12-11",
+      "forks": 4,
+      "open_issues": 0,
+      "commits_30d": 6,
+      "commit_cadence": "weekly",
+      "commits_90d": 6,
+      "size_kb": 14605,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132437948867989978"
+      ],
+      "fetched_at": "2026-12-26T17:45:55.664064+00:00",
+      "path": "entries/3d-motion/blacksoilshi-banana-relight-card.md",
+      "summary": "2×2 G-Buffer画像（RGB原画、深度、法線、マスク）を使い、WebGLの<relight-card>でカードの視差表示、照明調整、ホログラム風仕上げ、360°回転・裏返しを行う構成です。READMEは、単一HTMLへの埋め込み例と、素材画像を処理して各マップを出力するCLI例を掲載しています。見た目や性能に関"
+    },
+    {
       "name": "human-muscle-rig",
       "genre": "3d-motion",
       "url": "https://github.com/robin38n/human-muscle-rig",
@@ -20073,6 +20104,37 @@
       "fetched_at": "2026-12-23T06:22:25.009780+00:00",
       "path": "entries/3d-motion/sfu-nml-flexodeal.md",
       "summary": "公式READMEでは、Hill型筋モデルとdeal.II有限要素ライブラリを使い、骨格筋組織の3D動的または準静的変形を計算するライブラリと説明されている。既定の計算領域は簡略化されたヒト内側腓腹筋。READMEは「works out of the box」な完成品ではなくモデリング用フレームワークとして扱い、必要に応"
+    },
+    {
+      "name": "Pandeer-chan Live2D Studio",
+      "genre": "3d-motion",
+      "url": "https://github.com/vonzoxo/pandeer-chan-live2d-studio",
+      "repo": "vonzoxo/pandeer-chan-live2d-studio",
+      "license": "AGPL-3.0",
+      "stars": 11,
+      "language": "JavaScript",
+      "created": "2026-12-11",
+      "updated": "2026-12-11",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 7,
+      "commit_cadence": "weekly",
+      "commits_90d": 7,
+      "size_kb": 16048,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは公式資料として確認したが、記載された性能・効果（60–120 FPS、追跡が端末内で完結すること等）は独立検証していない。付属のPandeer-chan-Q素材はコードのAGPL-3.0対象外で、作者の許可なしの商用利用等が禁止されている。配信・公開前に自作または利用許諾済みのキャラクターパックへ置き換える必要がある。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132415306798911607"
+      ],
+      "fetched_at": "2026-12-26T17:44:59.289264+00:00",
+      "path": "entries/3d-motion/vonzoxo-pandeer-chan-live2d-studio.md",
+      "summary": "公式READMEによると、WebGL2とCanvas2Dを使ったLive2D風キャラクター表示、頭部の2.5Dパララックスや髪のメッシュ変形、12種類の表情、マウス操作、ローカルMediaPipeによる顔トラッキングを備える。OBS向けに背景透過の独立オーバーレイを用意し、Studio画面と同期する。キャラクターはPN"
     },
     {
       "name": "GenRA",
@@ -35708,6 +35770,37 @@
       "summary": "複数エージェントがサブタスクを発見・取得し、結果の検証と進捗の統合を非同期で行う。Copilot、Codex、Claude Code、Piを単一エージェントのバックエンドとしてサポートする。作者は最大1,024エージェントでの実験を報告している。"
     },
     {
+      "name": "TryPost",
+      "genre": "agent-framework",
+      "url": "https://github.com/trypostit/trypost",
+      "repo": "trypostit/trypost",
+      "license": "AGPL-3.0",
+      "stars": 1754,
+      "language": "PHP",
+      "created": "2026-01-17",
+      "updated": "2026-12-26",
+      "forks": 380,
+      "open_issues": 90,
+      "commits_30d": 55,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 48458,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿の「月4,000ドルの代理店を置き換える」「ブランド戦略や文章・ビジュアルをすべて自動化する」という主張は、READMEでは確認できません。READMEは投稿管理やエージェント連携の機能を説明していますが、代理店費用の削減額や戦略立案の効果を裏付ける資料ではありません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:43:55.821801+00:00",
+      "path": "entries/agent-framework/trypostit-trypost.md",
+      "summary": "READMEによると、AIエージェントやスクリプトからMCPサーバーまたはREST APIを使い、SNS投稿の作成、予約、公開、メディアのアップロード、指標の取得などができます。Webアプリには投稿作成、カレンダーとキュー、承認、ワークスペース、分析機能があります。"
+    },
+    {
       "name": "LLM for Unity（LLMUnity）",
       "genre": "agent-framework",
       "url": "https://github.com/undreamai/LLMUnity",
@@ -38783,6 +38876,35 @@
       "fetched_at": "2026-12-23T10:17:26.353879+00:00",
       "path": "entries/agent-framework/guaardvark-guaardvark.md",
       "summary": "READMEによると、ローカルファイルとのチャット、RAG、デスクトップ・ブラウザーを使うエージェント、並列コーディングエージェント、動画・画像・音楽・音声生成を統合する。MCP経由で外部のコーディングエージェントと連携できる。デスクトップ・シェル・ブラウザーのツールは許可リストへの追加まで非公開と説明されている。"
+    },
+    {
+      "name": "HeartBeat 2.0",
+      "genre": "agent-framework",
+      "url": "https://github.com/electricsheephq/heartbeat2",
+      "repo": "electricsheephq/heartbeat2",
+      "license": "Apache-2.0",
+      "stars": 428,
+      "language": "Python",
+      "created": "2026-10-11",
+      "updated": "2026-12-26",
+      "forks": 18,
+      "open_issues": 125,
+      "commits_30d": 96,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8953,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Ryrenz/status/2132416579803525518"
+      ],
+      "fetched_at": "2026-12-26T17:46:52.153916+00:00",
+      "path": "entries/agent-framework/electricsheephq-heartbeat2.md",
+      "summary": "Hermesエージェントに定期的な起動、フォローアップ、ファイル・プロセス・URL・読み取り専用コマンド・Hermesイベントの監視、継続的な役割を設定できる。READMEによると、監視条件が満たされるまでwatcherはモデル呼び出しを行わず、起動は所属する会話とそのモデルで実行される。"
     },
     {
       "name": "jev-job-search",
@@ -44279,6 +44401,37 @@
       "summary": "READMEでは、MiniCPM-o 5.5向けのオープンソース・デスクトップエージェント基盤として紹介されている。音声・動画・テキスト・イベントを扱う会話、バックグラウンドタスク、ツールやMCPの利用、ローカルエージェント接続、メモリ検索、権限管理などを説明している。これらはREADMEに記載された機能説明で、独立し"
     },
     {
+      "name": "Eye Data",
+      "genre": "agent-framework",
+      "url": "https://github.com/brightdata/social-listening-agent",
+      "repo": "brightdata/social-listening-agent",
+      "license": "unknown",
+      "stars": 18,
+      "language": "TypeScript",
+      "created": "2026-04-23",
+      "updated": "2026-04-26",
+      "forks": 5,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 389,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:44:10.295883+00:00",
+      "path": "entries/agent-framework/brightdata-social-listening-agent.md",
+      "summary": "READMEによると、トピックを指定してReddit、X、LinkedIn、公開ウェブ上の会話を発見し、投稿の感情・テーマ・リスク・機会を分析して、ナラティブと検索可能なグラフ・タイムラインにまとめる参照アプリ。READMEは約30秒、約90件の投稿を処理すると説明しているが、これは独立実測ではなくREADME上の説明"
+    },
+    {
       "name": "Paper Demo Agent",
       "genre": "agent-framework",
       "url": "https://github.com/wshuai190/PaperDemoAgent",
@@ -44714,6 +44867,37 @@
       "summary": "Oxylabs の Web API をコーディングエージェントから使うためのスキル集。3本構成:"
     },
     {
+      "name": "AI Social Media Manager",
+      "genre": "agent-framework",
+      "url": "https://github.com/filnik/social-media-manager-AI",
+      "repo": "filnik/social-media-manager-AI",
+      "license": "MIT",
+      "stars": 13,
+      "language": "unknown",
+      "created": "2026-02-14",
+      "updated": "2026-12-13",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 4,
+      "size_kb": 991,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明と効果は作者による記述で、独立した実用性・再現性の確認はない。元投稿の「6 Grok Bots」「$0 in agency fees」という説明は、このREADMEが示すClaude Code向け構成と一致しないため採用説明には含めない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:42:28.578679+00:00",
+      "path": "entries/agent-framework/filnik-social-media-manager-ai.md",
+      "summary": "READMEによると、Claude Codeでブランドの音声・トーン・対象者情報を参照し、LinkedIn投稿、Reels/TikTok/YouTube向け動画台本、LinkedInカルーセル、コンテンツ案、他市場の投稿を参考にしたアイデアの再構成を行う。ブランド設定用の/create-brandもあり、資料からの設定"
+    },
+    {
       "name": "ComicStudio",
       "genre": "agent-framework",
       "url": "https://github.com/CallmeTruong/Comic_Studio",
@@ -44805,6 +44989,37 @@
       "fetched_at": "2026-12-24T11:27:34.266544+00:00",
       "path": "entries/agent-framework/lschiweck-llm-npc-agents.md",
       "summary": "公式READMEによると、Python/FastAPIの音声バックエンドとUnityクライアントを組み合わせ、プレイヤーとNPCの音声対話、NPC同士の短い会話、ゲーム状態に応じたコンテキスト注入を扱う。キャラクターごとの人格・知識・役割や、会話の起動・相手指定も構成できると説明されている。プレイヤーが話し始めた際の自"
+    },
+    {
+      "name": "social-media-agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/lucasgrow/social-media-agent",
+      "repo": "lucasgrow/social-media-agent",
+      "license": "MIT",
+      "stars": 12,
+      "language": "Python",
+      "created": "2026-06-08",
+      "updated": "2026-06-08",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 2104,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能や効果は作者の説明で、独立した実機検証は未確認です。OpenAI/Gemini APIの利用料金や個別の利用条件はREADMEに記載がありません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:43:56.337119+00:00",
+      "path": "entries/agent-framework/lucasgrow-social-media-agent.md",
+      "summary": "READMEによると、プロフィールごとのInstagram投稿制作を支援します。Instagram、X/Twitter、YouTubeのリンクから参照を取り込み、プロフィールのDESIGN.mdやVOICE.mdを使ったプロンプト生成、OpenAIまたはGeminiによる画像生成、HTMLでの文字スライド描画、複数枚カ"
     },
     {
       "name": "BeatCMO",
@@ -45206,6 +45421,37 @@
       "summary": "エージェントがMarkdownの知識ページを作成・更新する際に、初期構成、索引、リンク、検索、構造チェックを管理する。ソースの取り込み、ページ間の関係探索、更新期限の確認もCLIから行える。"
     },
     {
+      "name": "Hum",
+      "genre": "agent-framework",
+      "url": "https://github.com/hum-growth/hum",
+      "repo": "hum-growth/hum",
+      "license": "MIT",
+      "stars": 5,
+      "language": "Python",
+      "created": "2026-04-05",
+      "updated": "2026-05-12",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 680,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿案の作成・公開を代理店の業務と同等に代替できることや、費用が無料になることはREADMEから確認できない。X・LinkedInのAPI接続条件や料金も、提示されたREADME範囲では不明。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:42:52.137477+00:00",
+      "path": "entries/agent-framework/hum-growth-hum.md",
+      "summary": "X・LinkedIn向けの投稿案を作成するAIエージェント用スキル。READMEでは、フィードの収集と順位付け、調査に基づくアイデア出し、利用者の文体に沿った投稿案作成、承認後のAPI経由での公開、コメント返信案の作成などを説明している。"
+    },
+    {
       "name": "hermes-snooze",
       "genre": "agent-framework",
       "url": "https://github.com/AIverflow/hermes-snooze",
@@ -45266,6 +45512,37 @@
       "fetched_at": "2026-12-25T09:52:55.186355+00:00",
       "path": "entries/agent-framework/4ndychu-hermes-team-admin.md",
       "summary": "Hermes Agentのグループチャット（ルーム）の作成、メンバー変更、名称・設定の管理、退出・解散、およびエージェントの作成、改名、画像・表示設定、削除をCLIで行う。チャット内でメインエージェントに依頼して操作するスキルも含む。READMEでは、変更前のバックアップ、変更ログ、削除時の確認動作を説明している。"
+    },
+    {
+      "name": "AI Social Agent",
+      "genre": "agent-framework",
+      "url": "https://github.com/SamurAIGPT/open-ai-social-agent",
+      "repo": "SamurAIGPT/open-ai-social-agent",
+      "license": "MIT",
+      "stars": 4,
+      "language": "unknown",
+      "created": "2026-08-26",
+      "updated": "2026-09-29",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 1,
+      "size_kb": 65,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README上で多くの機能はBlueprintまたは本番未確認とされています。`social.read_posts` は本番未配備、Creator Discovery関連タスクも本番稼働未確認です。公開・予約投稿は接続アカウントとプロバイダーの利用可否に依存します。実運用での動作は独立確認していません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:43:43.010580+00:00",
+      "path": "entries/agent-framework/samuraigpt-open-ai-social-agent.md",
+      "summary": "ソーシャル投稿の公開・予約、アカウント一覧や予約投稿の管理、限定範囲の投稿検索・取得、クリエイター検索関連の手順をまとめています。対応先としてYouTube、TikTok、Instagram、Facebook、LinkedIn、X、Threads、Pinterestなどが記載されています。READMEは、ソーシャルリス"
     },
     {
       "name": "Jev Hold'em",
@@ -46012,6 +46289,37 @@
       "fetched_at": "2026-12-23T02:10:29.878948+00:00",
       "path": "entries/agent-framework/nvidia-ai-iot-microduck-with-jetson.md",
       "summary": "Jetson上のAIエージェントにテキストで指示し、シミュレーション上のMicroduckを移動・旋回・姿勢変更させたり、カメラ映像について質問したりできます。ダッシュボードではカメラ映像、ToFグリッド、会話、ツールの動作を確認でき、移動中に停止を指示できます。README記載の機能説明です。"
+    },
+    {
+      "name": "Social0",
+      "genre": "agent-framework",
+      "url": "https://github.com/adarshkshitij/Multi-Platform-Social-Media-Schedular",
+      "repo": "adarshkshitij/Multi-Platform-Social-Media-Schedular",
+      "license": "AGPL-3.0",
+      "stars": 1,
+      "language": "unknown",
+      "created": "2026-09-17",
+      "updated": "2026-09-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 145063,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 対象リポジトリURLは adarshkshitij/Multi-Platform-Social-Media-Schedular だが、READMEのQuickstartが案内するclone先は Abhishek-B-R/social0-oss.git。READMEが対象リポジトリのものか確認できない。 添付READMEのQuickstartに記載されたclone先は https://github.com/Abhishek-B-R/social0-oss.git で、対象URL https://github.com/adarshkshitij/Multi-Platform-Social-Media-Schedular と一致しません。READMEの対象リポジトリへの帰属と、記載機能の実用・再現性は未確認です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:44:17.357913+00:00",
+      "path": "entries/agent-framework/adarshkshitij-multi-platform-social-media-schedular.md",
+      "summary": "READMEには、9つのSNSへの並列投稿、投稿予約・カレンダー、投稿分析、コメントとDMの統合受信箱、チーム権限管理が記載されています。ダッシュボードと同じ操作をREST API、CLI、MCPサーバーから利用でき、AIエージェント向けの投稿作成・予約・分析・返信機能も説明されています。これらはREADMEの説明であ"
     },
     {
       "name": "Vers Burst SDKs",
@@ -47752,6 +48060,22 @@
       "path": "articles/2026-12-17-author-a-better-harness-can-unlock-smaller-models.md"
     },
     {
+      "name": "A California hiker used AI to navigate a mountain. It nearly killed him",
+      "genre": "article",
+      "url": "https://www.sfchronicle.com/outdoors/article/ai-chatgpt-hiking-mountain-california-22509594.php",
+      "published": "2026-12-05",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/Romka2x/status/2132613551529312392"
+      ],
+      "fetched_at": "2026-12-26T17:38:35.615223+00:00",
+      "path": "articles/2026-12-05-author-a-california-hiker-used-ai-to-navigate-a-mountain.-it-nearly-killed-him.md"
+    },
+    {
       "name": "A Frontier de Sitter model in M theory",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.30255",
@@ -48489,6 +48813,24 @@
       ],
       "fetched_at": "2026-12-26T17:34:26.001773+00:00",
       "path": "articles/2026-11-14-author-ai-is-writing-the-equivalent-of-the-public-internet-every-15-days.md"
+    },
+    {
+      "name": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+      "genre": "article",
+      "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "救助事例とAI助言の関係は記事中の報道・証言に基づく。各事例の独立した一次記録や因果関係はこの記事の確認だけでは検証していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132613551529312392"
+      ],
+      "fetched_at": "2026-12-26T17:38:23.858279+00:00",
+      "path": "articles/2026-12-13-author-ai-keeps-stranding-hikers-in-the-wilderness-talk-to-a-human.md"
     },
     {
       "name": "AI news, Sunday, December 13, 2026 — OpenAIの拡張リーマン予想証明案とLean検査",
@@ -54158,6 +54500,24 @@
       "path": "articles/2026-12-25-author-card-skimmer-found-on-electrolux-westinghouse-and-aeg-online-shops.md"
     },
     {
+      "name": "Carson Peakの負傷者救助：夜間の技術的下降とヘリ救助",
+      "genre": "article",
+      "url": "https://www.monosar.org/missions/2026/7/13/july-11-2026-26-335-27",
+      "published": "2026-07-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "現場の公式事後記録に基づく事例であり、手順の一般的な適用性・再現性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132613551529312392"
+      ],
+      "fetched_at": "2026-12-26T17:38:33.596679+00:00",
+      "path": "articles/2026-07-13-author-carson-peak.md"
+    },
+    {
       "name": "Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models",
       "genre": "article",
       "url": "https://arxiv.org/abs/2612.34081",
@@ -54224,6 +54584,24 @@
       ],
       "fetched_at": "2026-12-26T07:58:52.706396+00:00",
       "path": "articles/2026-12-14-author-charaspowerai-builds-a-christmas-short-with-firefly-boards-and-seedance-2.5.md"
+    },
+    {
+      "name": "Charts of the Week: Agents Pay In Cache",
+      "genre": "article",
+      "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "著者は、トークン支出やGPU価格のデータは代表性が十分でなく、両者の関係から強い結論を出すのは時期尚早と記している。元投稿の「キャッシュで32%、オープンモデルで34%コスト削減」という内訳は記事本文では確認できず、記事の記載はエージェントの価格低下のうち約32パーセントポイントをキャッシュに帰属するというもの。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Grace202020/status/2132417306659807404"
+      ],
+      "fetched_at": "2026-12-26T17:39:31.315339+00:00",
+      "path": "articles/2026-12-11-author-charts-of-the-week-agents-pay-in-cache.md"
     },
     {
       "name": "Charts of the Week: There Is No Gen Z",
@@ -62239,6 +62617,24 @@
       "path": "articles/2026-12-21-author-how-we-built-muse-network.md"
     },
     {
+      "name": "How We Built Safety Into Muse",
+      "genre": "article",
+      "url": "https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse",
+      "published": "2026-09-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載内容は著者によるMuseの設計説明であり、独立した監査・実機検証を示すものではない。記事は「at launch」の構成を説明している。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132415364504117697"
+      ],
+      "fetched_at": "2026-12-26T17:44:21.535873+00:00",
+      "path": "articles/2026-09-08-author-how-we-built-safety-into-muse.md"
+    },
+    {
       "name": "How a deepfake of Marco Rubio exposed the alarming ease of AI voice scams",
       "genre": "article",
       "url": "https://fortune.com/2025/07/10/deepfake-marco-rubio-ai-voice-scams/",
@@ -63103,6 +63499,42 @@
       ],
       "fetched_at": "2026-12-22T20:02:21.664607+00:00",
       "path": "articles/2026-12-20-author-ikea-singapore-customer-data-exposure-involving-yotpo.md"
+    },
+    {
+      "name": "INSS begins testing an AI assistant in Meu INSS",
+      "genre": "article",
+      "url": "https://www.gov.br/inss/pt-br/noticias/inss-inicia-teste-com-inteligencia-artificial-para-facilitar-uso-do-meu-inss/",
+      "published": "2026-12-09",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事はINSSによるパイロット計画と機能説明の発表。回答品質や実用性の独立検証は確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132613551529312392"
+      ],
+      "fetched_at": "2026-12-26T17:38:12.222621+00:00",
+      "path": "articles/2026-12-09-author-inss-begins-testing-an-ai-assistant-in-meu-inss.md"
+    },
+    {
+      "name": "INSS passa a usar inteligência artificial em projeto-piloto para atender segurado",
+      "genre": "article",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/inss-passa-a-usar-inteligencia-artificial-em-projeto-piloto-para-atender-segurado.shtml",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事中の機能・対象・制限はFolhaの報道とINSS担当者の説明に基づく。独立した動作検証や試験結果はこの記事では確認できない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132613551529312392"
+      ],
+      "fetched_at": "2026-12-26T17:38:11.191013+00:00",
+      "path": "articles/2026-12-11-author-inss-passa-a-usar-intelig-ncia-artificial-em-projeto-piloto-para-atender-segurad.md"
     },
     {
       "name": "INTELLECT-5-mini：自动化预训练研究",
@@ -67484,6 +67916,24 @@
       "path": "articles/2026-11-05-author-metrictrail-revisiting-the-power-of-metric-depth-and-local-optimization-for-long.md"
     },
     {
+      "name": "Meu INSS começa a testar IA na Helô: quem pode usar e o que ela faz",
+      "genre": "article",
+      "url": "https://amaraladvocaciaprevidenciaria.com/noticias/meu-inss-inteligencia-artificial-helo-teste-beta-11-dezembro/",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "unverified: 記事に書かれた利用手順や機能の実用性・再現性は独立確認していない。INSS公式発表はベータ版の最新版への更新とHelô経由の利用を案内しているが、記事の細かな参加条件・画面操作は独立確認されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132613551529312392"
+      ],
+      "fetched_at": "2026-12-26T17:38:11.991631+00:00",
+      "path": "articles/2026-12-11-author-meu-inss-come-a-a-testar-ia-na-hel-quem-pode-usar-e-o-que-ela-faz.md"
+    },
+    {
       "name": "Micro1 Is Buying OpenHands for $100 Million. The Real Prize Isn’t the Platform",
       "genre": "article",
       "url": "https://www.inc.com/lucia-auerbach/micro1-100-million-dollars-openhands-acquisition/91458765",
@@ -67678,6 +68128,24 @@
       ],
       "fetched_at": "2026-12-24T18:35:03.283157+00:00",
       "path": "articles/2026-11-25-author-migrating-our-messages-api-to-rust.md"
+    },
+    {
+      "name": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "genre": "article",
+      "url": "https://arxiv.org/html/2612.13801v1",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "数値は著者による評価結果で、独立検証ではない。ハーネス比較は単一スナップショットの実行で、著者らは評価器の限界、未登録の非劣性判定、タスクの開発時重複、価格表・ビルド時点の影響を制約として記載している。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TiagerBao/status/2132437509338705993"
+      ],
+      "fetched_at": "2026-12-26T17:45:31.115014+00:00",
+      "path": "articles/2026-12-08-author-minimax-code-harness-engineering-for-agent-efficiency.md"
     },
     {
       "name": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
@@ -67893,6 +68361,24 @@
       ],
       "fetched_at": "2026-12-26T07:44:38.325738+00:00",
       "path": "articles/2026-12-15-author-minimax-h3-temporal-upscaler-v2-3-pass.md"
+    },
+    {
+      "name": "MiniMax Plan 全档位上线自托管 DeepSeek Flash：按 DeepSeek 官方牌价计费，自报组合 token 成本降约 72%",
+      "genre": "article",
+      "url": "https://www.arex-research.com/articles/a4c4e629-c320-4e56-ad8d-264f9572e249",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "約72%のコスト削減と推論性能向上はMiniMax関係者の報告。記事では第三者による検証を確認できず、評価タスクの構成や使用ハードウェアなども不明。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132613551529312392"
+      ],
+      "fetched_at": "2026-12-26T17:38:54.405163+00:00",
+      "path": "articles/2026-12-13-author-minimax-plan-deepseek-flash-deepseek-token-72.md"
     },
     {
       "name": "MiniMax-H3-Imageで線画化・着色する手順",
@@ -68616,6 +69102,24 @@
       ],
       "fetched_at": "2026-11-10T13:19:00+09:00",
       "path": "articles/2026-10-26-jarvis11x-muse-seedance.md"
+    },
+    {
+      "name": "MuseとRenoise MCPで45秒動画を制作・検品した手順",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2131393832160047439",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "生成結果、所要時間、クレジット数、検品結果は著者の報告であり、独立した実測・再現確認はしていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132426667704611064"
+      ],
+      "fetched_at": "2026-12-26T17:47:32.264180+00:00",
+      "path": "articles/2026-12-11-author-muse-renoise-mcp-45.md"
     },
     {
       "name": "Museにホーム画面を作らせた制作例とコツ",
@@ -71717,6 +72221,24 @@
       ],
       "fetched_at": "2026-12-24T18:28:35.315968+00:00",
       "path": "articles/2026-06-23-author-power-flexible-ai-data-centers-a-new-paradigm-for-grid-responsive-compute.md"
+    },
+    {
+      "name": "Pracowity początek lipca dla ratowników TOPR",
+      "genre": "article",
+      "url": "https://topr.pl/pracowity-poczatek-lipca-dla-ratownikow-topr/",
+      "published": "2026-07-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿にあるカリフォルニアの別事案は、このTOPR記事では確認できない。TOPR記事が裏付けるのはポーランドの事案のみ。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132613551529312392"
+      ],
+      "fetched_at": "2026-12-26T17:38:27.818683+00:00",
+      "path": "articles/2026-07-10-author-pracowity-pocz-tek-lipca-dla-ratownik-w-topr.md"
     },
     {
       "name": "Practical cryptanalysis with MiniMax's latest Internal Model",
@@ -77759,6 +78281,24 @@
       ],
       "fetched_at": "2026-12-25T05:36:44.271413+00:00",
       "path": "articles/2026-11-23-author-unlocking-the-power-of-loops-in-pretrained-llms-with-loop-residuals.md"
+    },
+    {
+      "name": "Unreal Engine 5.9 is now available",
+      "genre": "article",
+      "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available?lang=en",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Unreal CanvasはExperimentalと記載されている。記事に記載された機能の独立した動作確認や実用性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132613551529312392"
+      ],
+      "fetched_at": "2026-12-26T17:38:54.692753+00:00",
+      "path": "articles/2026-12-10-author-unreal-engine-5.9-is-now-available-c22a1a8700.md"
     },
     {
       "name": "UnrealIRCd 6.2.7.1 released & hot-patch to fix 9 security issues, including one CRITICAL (CVE-2026-114713)",
@@ -90924,6 +91464,37 @@
       "summary": "READMEは、コードで短編動画を作る motion-showreel、Web動画・プレゼン用の web-video-presentation、Web制作の web-design-engineer、画像生成とプロンプト作成の gpt-image-2、資料を記事にする beautiful-article、ローカル知識検索"
     },
     {
+      "name": "Supervisor-Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+      "repo": "HKUSTDial/Supervisor-Skills",
+      "license": "unknown",
+      "stars": 15565,
+      "language": "Python",
+      "created": "2026-04-19",
+      "updated": "2026-12-16",
+      "forks": 918,
+      "open_issues": 2,
+      "commits_30d": 15,
+      "commit_cadence": "weekly",
+      "commits_90d": 28,
+      "size_kb": 64564,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに示された機能・効果は作者の説明であり、独立した動作検証は未確認です。READMEのライセンス表示はCC BY-NC-SA 4.0ですが、GitHub APIのライセンス欄はunknownです。利用条件の判断にはLICENSE本文の確認が必要です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ruyi3699/status/2124331784573763978"
+      ],
+      "fetched_at": "2026-12-26T17:41:38.983698+00:00",
+      "path": "entries/coding-agent/hkustdial-supervisor-skills.md",
+      "summary": "科研のIdea構想、文献調査、論文執筆・推敲、科研図の設計、投稿前レビューやrebuttal向けの作業を支援するSkillsを収録。READMEはClaudeやGPT-4などの大規模言語モデル向けに構造化したAI Skillsと説明し、Claude Code / Codexで使う関連プラグインも案内しています。hand"
+    },
+    {
       "name": "Skill Seekers",
       "genre": "coding-agent",
       "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
@@ -102493,6 +103064,37 @@
       "summary": "Claude Codeが依頼内容に応じて読み込む24個のスキルを提供する。READMEには、動画制作、コーディング、学習、デザイン、計画のスキルが掲載されている。各スキルは手法、判断基準、スクリプトをまとめたフォルダーで構成される。"
     },
     {
+      "name": "Open Carrusel",
+      "genre": "coding-agent",
+      "url": "https://github.com/soyenriquerocha/open-carrusel",
+      "repo": "soyenriquerocha/open-carrusel",
+      "license": "MIT",
+      "stars": 550,
+      "language": "TypeScript",
+      "created": "2026-04-15",
+      "updated": "2026-12-10",
+      "forks": 101,
+      "open_issues": 9,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 292,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿は複数のブランド運用業務を代替するツール群として紹介しているが、このリポジトリのREADMEで確認できる対象はカルーセルの作成・編集・書き出し。投稿にある包括的な業務代替や費用効果は確認できない。README記載の機能・手順は独立検証されていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:43:08.051615+00:00",
+      "path": "entries/coding-agent/soyenriquerocha-open-carrusel.md",
+      "summary": "READMEによると、Claude CodeとのチャットでInstagramカルーセルのHTML/CSSスライドを生成・編集し、スライドの並べ替えやテンプレート保存、ブランド設定、参考画像の利用ができる。Puppeteerで各スライドをPNGに書き出し、ZIPで取得する機能も記載されている。これはREADMEに記載され"
+    },
+    {
       "name": "Lattice",
       "genre": "coding-agent",
       "url": "https://github.com/lattice-writer/lattice",
@@ -104298,6 +104900,37 @@
       "summary": "DeepSeek Harnessの会話からadbでAndroid端末を操作するプラグインです。READMEでは、端末一覧、起動・終了、スクリーンショット、タップ・文字入力・スワイプ、アプリ一覧・起動、uiautomatorによるUIツリー取得と要素操作、Vision OCRによるテキスト検索・タップ、logcat・プロ"
     },
     {
+      "name": "Motion Video Director",
+      "genre": "coding-agent",
+      "url": "https://github.com/mattypark/Motion-graphics-skill",
+      "repo": "mattypark/Motion-graphics-skill",
+      "license": "unknown",
+      "stars": 363,
+      "language": "unknown",
+      "created": "2026-10-08",
+      "updated": "2026-10-08",
+      "forks": 74,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 5,
+      "size_kb": 10917,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 対象リポジトリは mattypark/Motion-graphics-skill だが、READMEのQuick installとClaude Code plugin手順は Miftahul-Islam-Efaz/Motion-graphics-skill を指定している。対象リポジトリ固有の導入手順か確認できない。 添付READMEの導入コマンドとプラグイン手順は Miftahul-Islam-Efaz/Motion-graphics-skill を参照していますが、対象リポジトリは mattypark/Motion-graphics-skill です。対象リポジトリ固有の導入先・内容との一致は未確認です。READMEにライセンスの記載がないため利用条件は不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132446548768198697"
+      ],
+      "fetched_at": "2026-12-26T17:36:13.938033+00:00",
+      "path": "entries/coding-agent/mattypark-motion-graphics-skill.md",
+      "summary": "READMEの説明では、Canvas・SVG・Three.js・GSAPを使ったモーショングラフィックス、素材映像の編集、字幕、ナレーション用台本、音声設計、縦・横・正方形形式のMP4出力を扱います。READMEは、これらをスキルの機能として紹介しています。"
+    },
+    {
       "name": "Pi 学习蓝皮书｜Pi Coding Agent 中文学习路线",
       "genre": "coding-agent",
       "url": "https://github.com/xiaomoBoy/pi-bluebook",
@@ -105449,6 +106082,37 @@
       "fetched_at": "2026-12-23T05:31:27.571088+00:00",
       "path": "entries/coding-agent/baylel-games-susuki.md",
       "summary": "公式READMEによると、SusukiはWebGPUでピクセルアートゲームを描画するRust製エンジンです。ブラウザーとデスクトップで同じコードを実行でき、カメラ、照明、天候、衝突、JSON形式のレベル、UI、入力、サウンドなどを備えます。スターターゲームや機能サンプルも同梱されています。"
+    },
+    {
+      "name": "Manim Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/Yusuke710/manim-skill",
+      "repo": "Yusuke710/manim-skill",
+      "license": "MIT",
+      "stars": 254,
+      "language": "HTML",
+      "created": "2026-01-14",
+      "updated": "2026-10-07",
+      "forks": 30,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 2285,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132446548768198697"
+      ],
+      "fetched_at": "2026-12-26T17:37:17.228045+00:00",
+      "path": "entries/coding-agent/yusuke710-manim-skill.md",
+      "summary": "コーディングエージェントに動画の内容を伝え、Manimコードを生成して動画を作成する。READMEでは、ナレーション、ローカルKokoro TTS、字幕タイミングの確認、レンダリング、音声と映像のmuxを含む流れを説明。無音動画ではナレーションを省略できる。動画ビューアーで時刻・シーン名付きの修正メモを作り、参照フレー"
     },
     {
       "name": "AI Second Brain",
@@ -107261,6 +107925,37 @@
       "summary": "作者によると、画面録画から動きのタイミングを計測し、選択したキーフレームをコーディングエージェントに渡す。GSAP、CSS、Framer Motion、Lottie向けのコード生成と、録画からのランディングページ再構築を支援する。"
     },
     {
+      "name": "Animation skills for Claude Code and Codex",
+      "genre": "coding-agent",
+      "url": "https://github.com/kelvinkn17/skills",
+      "repo": "kelvinkn17/skills",
+      "license": "MIT",
+      "stars": 141,
+      "language": "TypeScript",
+      "created": "2026-10-26",
+      "updated": "2026-12-01",
+      "forks": 5,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 12,
+      "size_kb": 1781,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の生成・書き出し機能は作者の説明であり、実用性・再現性は未確認。READMEはCodexを含む複数エージェントへの導入を案内しているが、各環境での動作は個別に確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132446548768198697"
+      ],
+      "fetched_at": "2026-12-26T17:37:06.503197+00:00",
+      "path": "entries/coding-agent/kelvinkn17-skills.md",
+      "summary": "READMEでは、2つのエージェントスキルを案内している。cool-particlesは発光する3D粒子表現、粒子ロゴ、モーフィングする点群などを作成し、テキスト・SVGパス・ロゴ・.glbメッシュから粒子群を構成すると説明されている。fun-isometricは、太い輪郭線のアイソメトリックなアイコンをパーツごとにリ"
+    },
+    {
       "name": "BuildAtScale Claude Code Plugins",
       "genre": "coding-agent",
       "url": "https://github.com/buildatscale-tv/claude-code-plugins",
@@ -108383,6 +109078,37 @@
       "fetched_at": "2026-12-26T02:22:07.505463+00:00",
       "path": "entries/coding-agent/el4cteo-godot-skills.md",
       "summary": "Godot 4.8向けに、GDScriptとC#/.NETの開発、2D・3D、物理、UI、アニメーション、シェーダー、音声、ネットワーク、性能、エクスポート、テスト、ナビゲーションAIなどを扱う23個のスキルを提供する。READMEによると、導入したエージェントはインストール済みエンジンのAPIを参照し、Godotを通"
+    },
+    {
+      "name": "Claude Code Motion Studios / Motion Graphics Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/imMamdouhaboammar/motion-graphics-skills",
+      "repo": "imMamdouhaboammar/motion-graphics-skills",
+      "license": "unknown",
+      "stars": 105,
+      "language": "JavaScript",
+      "created": "2026-09-29",
+      "updated": "2026-12-18",
+      "forks": 25,
+      "open_issues": 0,
+      "commits_30d": 4,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 890389,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではライセンスをLICENSE参照としているが、添付内容からライセンス条件は確認できない。レンダリングに必要な依存関係の名称や具体的な実行条件も、このREADME抜粋では特定できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RealMarvelX/status/2132446548768198697"
+      ],
+      "fetched_at": "2026-12-26T17:37:36.929660+00:00",
+      "path": "entries/coding-agent/immamdouhaboammar-motion-graphics-skills.md",
+      "summary": "READMEによると、モーションデザイン、アニメーション、動画編集、クリエイティブディレクション、制作向けの65個のエージェントスキルを収録。ブランド映像、イベント告知、解説動画、キネティックタイポグラフィ、製品紹介、2D/3Dシーケンスなどの制作を想定している。ChatGPT、Claude Code、Codex、Hy"
     },
     {
       "name": "Claude x Jev",
@@ -111103,6 +111829,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/tanishqkancharla-flow-preview.md",
       "summary": "ユーザージャーニーを、実際のUI状態を示すインタラクティブなキャンバスとしてプレビューする。状態ごとのサムネイル、アニメーション付きナビゲーション、ズーム、アウトライン、ブラウザーに保存されるレビュー印を含む。"
+    },
+    {
+      "name": "Instagram Carousel Skill",
+      "genre": "coding-agent",
+      "url": "https://github.com/social-media-skills/instagram-carousel-skill",
+      "repo": "social-media-skills/instagram-carousel-skill",
+      "license": "MIT",
+      "stars": 37,
+      "language": "Python",
+      "created": "2026-10-28",
+      "updated": "2026-11-11",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 2726,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:42:58.135101+00:00",
+      "path": "entries/coding-agent/social-media-skills-instagram-carousel-skill.md",
+      "summary": "READMEによると、エージェントがブランド情報をもとにInstagramカルーセルの形式選択、表紙案10件とスライド本文・キャプション・代替テキストの作成を行い、内容の誠実性チェック後にレンダリングと確認を支援する。投稿は利用者の承認後にWoopSocial経由で行うと説明されている。レンダラー単体ではJSON仕様か"
     },
     {
       "name": "It",
@@ -117250,6 +118007,37 @@
       "summary": "Éclair CMS 2.0.x向けの200個のAgent Skillsを収録。エージェントがサイトや機能の開発時に参照する診断手順、手順、セキュリティ上の不変条件、受け入れ基準を提供する。Commerce、LMS、SEO、セキュリティなど18の分野を扱う。READMEでは、SkillsはPHP拡張そのものではなく、エ"
     },
     {
+      "name": "AI Copywriter Agent",
+      "genre": "coding-agent",
+      "url": "https://github.com/pedrocunha-dev/ai-copywriter-agent",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンスの記載がなく、ライセンス条件は不明。実用性・再現性は独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "pedrocunha-dev/ai-copywriter-agent",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 236,
+      "language": "Python",
+      "created": "2026-05-23",
+      "updated": "2026-05-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:42:36.543829+00:00",
+      "path": "entries/coding-agent/pedrocunha-dev-ai-copywriter-agent.md",
+      "summary": "READMEによると、話題を入力してウェブ調査レポートを取得し、Reels/TikTok、YouTube Shorts、LinkedIn、Threads向けの形式を選び、登録済みクリエイターの文字起こし例を意味検索して文体を参照したフックとスクリプトを生成する構成。READMEは10件以上のフック生成を説明している。生"
+    },
+    {
       "name": "AI Dash",
       "genre": "coding-agent",
       "url": "https://github.com/LaysonEduardo/ai_dash_godot",
@@ -118375,6 +119163,24 @@
       "fetched_at": "2026-12-25T08:30:55.213182+00:00",
       "path": "entries/coding-agent/pranavsingla101-localsmith.md",
       "summary": "READMEによると、ファイルの検索・編集、コマンド実行、プロジェクトのテストが可能。Manual、Plan、Accept editsの3モードがあり、変更前の承認方法が異なる。ファイルの変更は1日以内ならメッセージ単位で戻せるが、コマンドの副作用は戻せない。"
+    },
+    {
+      "name": "MiniMax M PlanでDeepSeek Flashを利用し、M4と分担する方法",
+      "genre": "coding-agent",
+      "url": "https://m.ithome.com/html/1041188.htm",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "72%のTokenコスト削減やM4単独に近い効果はMiniMax側の報告として記載されており、独立実測ではない。記事本文には評価タスクや再現条件の詳細がないため、実用性・再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132613551529312392"
+      ],
+      "fetched_at": "2026-12-26T17:38:50.500628+00:00",
+      "path": "articles/2026-12-13-author-minimax-m-plan-deepseek-flash-m4.md"
     },
     {
       "name": "MiniMax-M2.7-GGUF",
@@ -119857,6 +120663,37 @@
       "fetched_at": "2026-12-21T20:12:48.328467+00:00",
       "path": "entries/coding-agent/novarii-sklint.md",
       "summary": "第三者のエージェント用 SKILL.md を監査し、プロンプトインジェクションなどの攻撃を検出した場合は書き込みを拒否する。自己更新指示は sklint pull を使う指示に置き換え、純粋なテレメトリーや宣伝の行は削除し、実用文書と混在する場合などはレビュー対象として報告する。READMEによれば、変更対象の行範囲を"
+    },
+    {
+      "name": "social-skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/mehulkundu/social-skills",
+      "repo": "mehulkundu/social-skills",
+      "license": "MIT",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-10-21",
+      "updated": "2026-11-02",
+      "forks": 0,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 378,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 元投稿はGrok Botsとして紹介しているが、対象リポジトリのREADMEはClaude Codeプラグインとして導入する手順を示している。Grok対応はREADMEで確認できない。 元投稿はGrok Botsを挙げていますが、このリポジトリのREADMEはClaude Codeプラグインとして案内しています。Grokでの利用は確認できません。README記載の機能・効果は作者の説明で、独立した動作確認はしていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:42:58.259668+00:00",
+      "path": "entries/coding-agent/mehulkundu-social-skills.md",
+      "summary": "READMEによると、X・LinkedIn・Instagram・YouTube向けの計50スキルを収録。投稿案や動画スクリプトの作成、週次計画、既存投稿の再利用、アカウントや投稿の監査などを行う。作者は、投稿内容は下書きとして作成し、投稿操作は行わないと説明している。"
     },
     {
       "name": "vibe-hardware-skills",
@@ -139986,6 +140823,37 @@
       "summary": "物語のアイデアから、ローカルLLMで脚本・登場人物・ページとコマの内容を作り、ComfyUIでコマ画像を生成します。PILコンポジターでページを組み立て、吹き出し、効果音、斜めのコマ境界、1ページ目のタイトル帯を加え、CBZに出力する構成です。キャラクターの見た目を説明文とseed familyで揃える方法もREADM"
     },
     {
+      "name": "Arch Forge",
+      "genre": "image-gen",
+      "url": "https://github.com/jilt/ArchForge",
+      "repo": "jilt/ArchForge",
+      "license": "GPL-2.0",
+      "stars": 10,
+      "language": "Python",
+      "created": "2026-10-08",
+      "updated": "2026-12-26",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 29,
+      "commit_cadence": "daily",
+      "commits_90d": 70,
+      "size_kb": 97948,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: GitHub APIのライセンス表示はGPL-2.0だが、READMEのWhy Local欄は「Free (MIT)」と記載している。どちらが適用されるか確定できない。 READMEの「MIT」とGitHub APIの「GPL-2.0」が食い違うため、ライセンスを確定できない。速度比較は開発者による各構成1回の測定で、処理条件が異なり、同一画質・同一設定での比較ではない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2132440674393850310"
+      ],
+      "fetched_at": "2026-12-26T17:37:01.784335+00:00",
+      "path": "entries/image-gen/jilt-archforge.md",
+      "summary": "ComfyUI内で建築・SF系画像を補完して拡大するローカル用カスタムノード。入力はドローイング、クレイレンダー、ビューポート画像、コンセプト画像など。READMEはSDXLとMOSSの2エンジン、深度・エッジ等による構造ガイド、任意のSSAO・シャープ処理・遠近補正、最後の超解像を説明している。README記載の開発"
+    },
+    {
       "name": "ComicCrafter AI",
       "genre": "image-gen",
       "url": "https://github.com/Balajee2k/AI-Comic-Crafter",
@@ -145594,6 +146462,37 @@
       "fetched_at": "2026-12-22T22:46:42.654977+00:00",
       "path": "entries/link-asset/tameemsafi-typewriterjs.md",
       "summary": "文字列を1文字ずつ表示・削除するタイプライター風アニメーションをWebページに追加できます。文字列のループ、カーソル表示、入力・削除速度の設定、文字列のHTML表示、絵文字などを分割するカスタム関数に対応します。READMEでは、SafariでArabicやThaiなどのスクリプトの文字整形を改善する設定も説明されてい"
+    },
+    {
+      "name": "KLP Lamé — Kailh Choc & MX Keycaps",
+      "genre": "link-asset",
+      "url": "https://github.com/braindefender/KLP-Lame-Keycaps",
+      "repo": "braindefender/KLP-Lame-Keycaps",
+      "license": "CC-BY-SA-4.0",
+      "stars": 2389,
+      "language": "unknown",
+      "created": "2023-07-18",
+      "updated": "2026-12-14",
+      "forks": 192,
+      "open_issues": 9,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 731642,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README本文の提示が「[normal-part-3-choc-mx]」付近で途切れており、LICENSE本文や素材の利用条件（商用利用、帰属表記、素材の再配布条件）を確認できない。GitHub APIのリポジトリライセンス値はCC-BY-SA-4.0だが、素材自体への適用範囲・条件はこの取得内容だけでは確定できない。README記載の形状・印刷案内は独立した実機検証ではない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132420053861830809"
+      ],
+      "fetched_at": "2026-12-26T17:37:34.454060+00:00",
+      "path": "entries/link-asset/braindefender-klp-lame-keycaps.md",
+      "summary": "Kailh Choc/MXスイッチ向けの曲面キーキャップのFusion 360ソース、Blenderプレビュー用ファイル、STEP/STL形式のモデルと、3Dプリントサービス向けProductionデータを提供する。READMEでは1Uの7バリアントと1.5Uの5バリアントを案内し、STEP/STLにはChoc/MXの"
     },
     {
       "name": "Cursify",
@@ -161419,6 +162318,37 @@
       "fetched_at": "2026-12-22T14:10:13.009490+00:00",
       "path": "entries/mcp-server/iamsupersocks-grokbot-hermes-bridge.md",
       "summary": "Grok BotなどのMCPクライアントから、自分の環境で動くHermes Agentへ質問を送るセルフホスト型ゲートウェイ。hermes_askとhermes_statusを公開する。"
+    },
+    {
+      "name": "UEAgent",
+      "genre": "mcp-server",
+      "url": "https://github.com/CarlxsMG/UEAgent",
+      "repo": "CarlxsMG/UEAgent",
+      "license": "MIT",
+      "stars": 11,
+      "language": "C++",
+      "created": "2026-10-14",
+      "updated": "2026-12-19",
+      "forks": 2,
+      "open_issues": 1,
+      "commits_30d": 66,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 28935,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・安全性はリポジトリ作者の説明であり、独立した実機検証は未確認（unverified）。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132445503665168419"
+      ],
+      "fetched_at": "2026-12-26T17:36:28.906813+00:00",
+      "path": "entries/mcp-server/carlxsmg-ueagent.md",
+      "summary": "READMEによると、UEAgentはUnreal Engine 5.7/5.8エディタ内で動作するMCPサーバープラグインで、Streamable HTTP経由でMCPクライアントから利用する。Blueprintやグラフ、マテリアル、アニメーション、Niagara、Sequencer、UMG、オーディオなどを扱う1,"
     },
     {
       "name": "WARUDO Agent Bridge",
@@ -190830,6 +191760,37 @@
       "fetched_at": "2026-11-11T20:08:46.525455+00:00",
       "path": "entries/other/playcanvas-engine.md",
       "summary": "WebGL2とWebGPUを基盤とするゲームエンジン。ブラウザーで動くインタラクティブな3Dアプリ、ゲーム、ビジュアライゼーションを作成できる。READMEにはグラフィックス、Gaussian Splatting、WebXR、物理演算、アニメーション、入力、音声、アセット配信、JavaScript/TypeScript"
+    },
+    {
+      "name": "OpenIDEA",
+      "genre": "other",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマークは作者がfreqtrade（約770ファイル）を対象に、キャッシュを温めた状態で5回測定した中央値。READMEはIntelliJ IDEAのPython解析の方が深く、Ready時点で同じ処理量ではないと説明している。独立した実測値ではない。",
+      "repo": "l0ng-ai/openidea",
+      "stars": 17253,
+      "forks": 1732,
+      "open_issues": 629,
+      "size_kb": 663704,
+      "language": "TypeScript",
+      "created": "2026-10-21",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2124333294518964257"
+      ],
+      "fetched_at": "2026-12-26T17:49:06.080976+00:00",
+      "path": "entries/other/l0ng-ai-openidea.md",
+      "summary": "IntelliJ IDEA風のキーマップ、ツールウィンドウ、検索操作を備えるネイティブIDE。エディター、コードインサイト、デバッガー、Git、ターミナル、データベース・HTTPクライアントを提供し、60以上の言語に対応するとREADMEに記載。プラグインはWebAssemblyコンポーネントとして動作し、アクション、"
     },
     {
       "name": "ast-grep (sg)",
@@ -238415,6 +239376,37 @@
       "summary": "READMEの説明では、淘宝/天猫・京东・拼多多・抖音・快手の商品価格を監視し、目標価格や価格変化を確認できる。監視一覧、価格履歴、トレンド、線形回帰による予測、複数ソース比較、低価格ランキング、Webhook/メール通知を備えるとされる。Web UIとBearer Token対応のREST APIも記載されている。公"
     },
     {
+      "name": "Crossposter",
+      "genre": "other",
+      "url": "https://github.com/apoorvdarshan/crossposter",
+      "repo": "apoorvdarshan/crossposter",
+      "license": "MIT",
+      "stars": 40,
+      "language": "TypeScript",
+      "created": "2026-05-29",
+      "updated": "2026-08-25",
+      "forks": 12,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 7151,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "X、Instagram、YouTube、Pinterestなどの連携には非公式方式が含まれる。READMEは、各プラットフォームの変更で動作しなくなる可能性や、ログイン確認・制限・アカウント制限の可能性を記載している。投稿予約は予定時刻にサーバーが稼働している必要がある。実機での動作は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:43:16.094400+00:00",
+      "path": "entries/other/apoorvdarshan-crossposter.md",
+      "summary": "READMEによると、自分が管理するSNSアカウント向けのローカル／セルフホスト型投稿ダッシュボード。複数チャンネルへの投稿、画像・動画などの添付、即時投稿、予約投稿、予約一覧の編集・破棄、ローカルの投稿履歴に対応すると説明されている。対応チャンネルとしてX、LinkedIn、Bluesky、Mastodon、Inst"
+    },
+    {
       "name": "Ontographia",
       "genre": "other",
       "url": "https://github.com/edgesentry/ontographia",
@@ -238817,6 +239809,37 @@
       "fetched_at": "2026-11-22T04:54:55.163612+00:00",
       "path": "entries/other/vicimpa-pixprite.md",
       "summary": "ブラウザーまたはデスクトップで動くピクセルアート編集ソフトです。描画、アニメーション、レイヤーや変形を使った編集、タイルマップ作成に対応し、.pixprite、.aseprite、PNG、GIF、APNG、WebM、スプライトシート、ZIP形式でファイルを扱えます。ローカルMCPサーバー経由で、対応クライアントからドキ"
+    },
+    {
+      "name": "Postbase",
+      "genre": "other",
+      "url": "https://github.com/postbasehq/postbase",
+      "repo": "postbasehq/postbase",
+      "license": "AGPL-3.0",
+      "stars": 35,
+      "language": "TypeScript",
+      "created": "2026-09-10",
+      "updated": "2026-12-01",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 3255,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:43:06.849913+00:00",
+      "path": "entries/other/postbasehq-postbase.md",
+      "summary": "SNS投稿を作成・予約し、接続したチャネルへ公開するスケジューラー。READMEによると、ダッシュボードまたはMCPクライアントから操作でき、アプリ内AIエージェントは投稿案を作成し、利用者の確認後に予約する。対応チャネルとしてX、LinkedIn、Bluesky、Mastodon、TikTok、YouTubeを記載。"
     },
     {
       "name": "WholeBoard",
@@ -241594,6 +242617,37 @@
       "summary": "READMEによると、バクー市街地コースを再現したボクセル調のレースゲーム。20台のレース、練習・予選・スプリント・決勝、6ラウンドの選手権、タイヤ戦略、セーフティカー、赤旗、リプレイに対応する。キーボードとゲームパッドで操作できる。"
     },
     {
+      "name": "Livedashboard",
+      "genre": "other",
+      "url": "https://github.com/dizzyx/daily-social-report",
+      "repo": "dizzyx/daily-social-report",
+      "license": "MIT",
+      "stars": 12,
+      "language": "TypeScript",
+      "created": "2026-04-28",
+      "updated": "2026-04-28",
+      "forks": 6,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 86,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、実データ用アダプターはstubで、API接続は実装されていません。デモモードはモックデータを表示します。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:43:11.530164+00:00",
+      "path": "entries/other/dizzyx-daily-social-report.md",
+      "summary": "READMEでは、X・YouTube・LinkedIn・Instagram・TikTokの指標をまとめるダッシュボード、日次レポートの画面表示とPDF印刷、Slack／Discordへの手動・定期通知、ブランド設定を案内しています。モックデータによるデモモードがあり、READMEはAPIキーなしで利用できると説明してい"
+    },
+    {
       "name": "Quackwell General",
       "genre": "other",
       "url": "https://github.com/WebWalker3D/Quackwell-General",
@@ -243321,6 +244375,37 @@
       "fetched_at": "2026-11-17T05:32:48.496739+00:00",
       "path": "entries/other/sumanth077-hands-on-large-language-models.md",
       "summary": "書籍『Hands-On Large Language Models』の全12章に対応するJupyterノートブックを提供する。内容には言語モデルの基礎、トークンと埋め込み、Transformerの内部、テキスト分類、クラスタリングとトピックモデリング、プロンプトエンジニアリング、テキスト生成、意味検索とRAG、マルチモ"
+    },
+    {
+      "name": "Intelligent UV Mapping",
+      "genre": "other",
+      "url": "https://github.com/PieroFra/intelligent_uv",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のテスト結果や性能例は作者による報告で、独立した動作確認・実測ではありません。",
+      "repo": "PieroFra/intelligent_uv",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 34288,
+      "language": "Python",
+      "created": "2026-10-23",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "GPL-3.0",
+      "commits_30d": 28,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2132426613593956739"
+      ],
+      "fetched_at": "2026-12-26T17:35:53.338900+00:00",
+      "path": "entries/other/pierofra-intelligent_uv.md",
+      "summary": "BlenderでUVのシーム計画、アンラップ、パッキング、品質レポートをまとめて実行するアドオン。READMEでは、曲率に基づくシーム、UVアイランドの統合、テクセル密度の調整、UDIM複数タイル、非破壊プレビューを説明しています。任意でRizomUVとの連携もあります。これらはREADMEに記載された機能です。"
     },
     {
       "name": "Jev Inspector",
@@ -249575,6 +250660,37 @@
       "fetched_at": "2026-12-23T11:27:22Z",
       "path": "models/other/huggingfacetb-smolvlm2-256m-video-instruct.md",
       "summary": "画像、複数画像、動画とテキストを入力し、説明文や質問への回答をテキストで生成する。画像・動画の生成には対応しない。"
+    },
+    {
+      "name": "Social Pulse",
+      "genre": "other",
+      "url": "https://github.com/ajay-automates/social-pulse",
+      "repo": "ajay-automates/social-pulse",
+      "license": "unknown",
+      "stars": 0,
+      "language": "TypeScript",
+      "created": "2026-03-06",
+      "updated": "2026-03-06",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 26,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではライセンスが確認できず、利用・再配布条件は不明。元投稿の代理店代替やAIによる戦略・執筆等の説明は、このREADMEでは裏付けられていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:43:31.428385+00:00",
+      "path": "entries/other/ajay-automates-social-pulse.md",
+      "summary": "READMEによると、YouTube、X、LinkedIn、Instagram、Substackの分析値を一つのダッシュボードで確認できる。日次スナップショット、前日比、投稿別の上位表示、自動更新機能も記載されている。"
     },
     {
       "name": "SpriteCalibrator",
@@ -281265,6 +282381,37 @@
       "fetched_at": "2026-12-21T12:33:43.093009+00:00",
       "path": "entries/video-gen/dragonsn-h3livechat.md",
       "summary": "READMEでは、テキストやマイク入力で動画アバターと対話し、LLMが台詞と場面指示を作り、MiniMax H3が映像と音声をローカル生成すると説明されている。既定は384×640、4ステップ。"
+    },
+    {
+      "name": "NovaClip",
+      "genre": "video-gen",
+      "url": "https://github.com/Solacecash/AlphaNovaClip",
+      "repo": "Solacecash/AlphaNovaClip",
+      "license": "MIT",
+      "stars": 1,
+      "language": "unknown",
+      "created": "2026-10-17",
+      "updated": "2026-09-01",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 87161,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された機能・効果は作者の説明で、独立検証は未確認。提示されたREADME本文では導入手順の全体を確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/itsak1to/status/2132616692366704759"
+      ],
+      "fetched_at": "2026-12-26T17:43:19.867417+00:00",
+      "path": "entries/video-gen/solacecash-alphanovaclip.md",
+      "summary": "READMEによると、動画の文字起こし・候補区間の評価・自動クロップ・字幕付きクリップの書き出し、トピックや台本からの動画生成、承認を挟むエージェント編集、動画のプラットフォーム別再利用、投稿用素材の作成を行うツールキット。MCPエンドポイント経由で操作できるとも説明されている。これらはREADME上の説明であり、動作"
     },
     {
       "name": "RoboForcing",
