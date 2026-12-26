@@ -1,5 +1,5 @@
 {
-  "count": 10084,
+  "count": 10109,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -22511,6 +22511,24 @@
       "path": "articles/2026-12-26-author-claude-opus-5.6-blender-dune-4.md"
     },
     {
+      "name": "CodexとC++で原画から3Dアバターを作る手順の紹介",
+      "genre": "3d-motion",
+      "url": "https://x.com/tetumemo/status/2132294526291296346",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "制作例は2回目の途中で約1.2時間、VRM化はまだ途中と記事内で説明されている。完成したVRMの動作や手順の再現性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NORA52507874/status/2132694803498340860"
+      ],
+      "fetched_at": "2026-12-26T11:09:11.763306+00:00",
+      "path": "articles/2026-12-14-author-codex-c-3d.md"
+    },
+    {
       "name": "Comet: Growing Full-Body Motion from Egocentric Observations",
       "genre": "3d-motion",
       "url": "https://research.nvidia.com/labs/dair/comet/",
@@ -24307,6 +24325,24 @@
       ],
       "fetched_at": "2026-12-25T06:20:51.575461+00:00",
       "path": "articles/2026-12-13-author-sculpting-a-3d-deepseek-chan-with-only-blender-python-code-and-shipping-it-to-th.md"
+    },
+    {
+      "name": "Seed3D 3.0：几何精度・多视角参照・部件精修",
+      "genre": "3d-motion",
+      "url": "https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・品質の説明はByteDance Seedによる報告で、独立した実機検証ではない。記事自身が、規則的な低ポリゴン生成、人の顔や指、細い形状、極小文字、極端な視角でのテクスチャ補完、部品接合部には改善余地があると記載している。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132860923949863407"
+      ],
+      "fetched_at": "2026-12-26T11:16:10.637626+00:00",
+      "path": "articles/2026-12-14-author-seed3d-3.0.md"
     },
     {
       "name": "SensitiveSplat",
@@ -42640,6 +42676,37 @@
       "summary": "READMEによると、Hermes Agentで送信者ごとにオーナー用プロフィールと公開用プロフィールを使い分け、公開プロフィールに共有する情報やツールを設定するプラグイン。READMEは、公開側に専用のSOUL.mdと状態領域を用意し、公開対象として選んだ情報だけを投影する構成を説明している。これらはREADMEに記"
     },
     {
+      "name": "clawvisual AI",
+      "genre": "agent-framework",
+      "url": "https://github.com/clawvisual/clawvisual",
+      "repo": "clawvisual/clawvisual",
+      "license": "MIT",
+      "stars": 20,
+      "language": "TypeScript",
+      "created": "2026-03-05",
+      "updated": "2026-03-13",
+      "forks": 3,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 19093,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのローカル実行例ではLLM_API_KEYが必要。実画像生成にはGEMINI_API_KEYとNANO_BANANA_MODELの設定が案内され、設定がない場合はフォールバックや品質低下があり得ると記載されている。独立した実用性・再現性の確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2124054205619147225"
+      ],
+      "fetched_at": "2026-12-26T11:07:54.875714+00:00",
+      "path": "entries/agent-framework/clawvisual-clawvisual.md",
+      "summary": "長文またはURLを入力し、SNS投稿向けのカルーセル構成、タイトル、本文、ハッシュタグ、スライド文案と生成画像を出力する。READMEではX、Instagram、Xiaohongshuなどを用途例として挙げ、縦長・正方形・ストーリー・横長の比率に対応すると説明している。MCP互換サービスとして他のエージェントから呼び出"
+    },
+    {
       "name": "DeepUnity",
       "genre": "agent-framework",
       "url": "https://github.com/smtmRadu/DeepUnity",
@@ -53016,6 +53083,24 @@
       "path": "articles/2026-11-07-author-claude-anthropic-35-wiki-13-48.md"
     },
     {
+      "name": "Claudeを使ったabc予想の証明主張とLeanファイルの検証状況",
+      "genre": "article",
+      "url": "https://maccus.fr/en/abc-conjecture-claude/",
+      "published": "2026-12-08",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の公開時点で確認できたのは証明なしの定理文ファイルであり、証明が後日公開されたという記述の独立検証はこの記事の範囲外。証明主張の真偽は確定していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132860923949863407"
+      ],
+      "fetched_at": "2026-12-26T11:15:04.804829+00:00",
+      "path": "articles/2026-12-08-author-claude-abc-lean.md"
+    },
+    {
       "name": "Claudeを管理役、DeepSeekを実装役にした動画制作の報告",
       "genre": "article",
       "url": "https://x.com/Iampuranthapa/status/2120210216457543974",
@@ -53334,6 +53419,24 @@
       ],
       "fetched_at": "2026-12-26T08:41:48.850287+00:00",
       "path": "articles/2026-12-14-author-code-proof-for-everybody.md"
+    },
+    {
+      "name": "Codex CloudとC++で原画から3Dアバターを制作する手順メモ",
+      "genre": "article",
+      "url": "https://x.com/hajimetwi3/status/2132131703481360391",
+      "published": "2026-12-13",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の制作時間・生成物の状態・品質に関する記述は作者の報告で、独立した動作確認や品質評価は確認できていない。投稿時点ではVRM化は未完了とされている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NORA52507874/status/2132694803498340860"
+      ],
+      "fetched_at": "2026-12-26T11:09:03.926397+00:00",
+      "path": "articles/2026-12-13-author-codex-cloud-c-3d.md"
     },
     {
       "name": "Codex for (almost) everything",
@@ -59371,6 +59474,24 @@
       "path": "articles/2025-07-10-author-how-a-deepfake-of-marco-rubio-exposed-the-alarming-ease-of-ai-voice-scams.md"
     },
     {
+      "name": "How do you control your local engines/recipes?",
+      "genre": "article",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1y0vxt9/how_do_you_control_your_local_enginesrecipes",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者の環境やtok/s・ロード時間は本人の利用経験に基づく記述で、独立実測ではない。画面のローカルモデル切替プラグインの配布先や再現手順は投稿本文に記載されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124065871156957515"
+      ],
+      "fetched_at": "2026-12-26T11:11:09.861428+00:00",
+      "path": "articles/2026-11-20-author-how-do-you-control-your-local-engines-recipes.md"
+    },
+    {
       "name": "How many neurons does a model use to store someone’s birthday?",
       "genre": "article",
       "url": "https://transformer-circuits.pub/2026/birthyears/",
@@ -62003,6 +62124,60 @@
       "path": "articles/2026-12-16-author-kling-4.5-preview.md"
     },
     {
+      "name": "Kodiak AI Launches Daily Commercial, Driverless Highway Service",
+      "genre": "article",
+      "url": "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "運行開始、走行実績、安全性に関する記述はKodiak AI自身の発表であり、独立した検証結果ではない。記事は安全性向上などの効果にも触れるが、将来の効果に関する主張には同社の将来予測に関する注意書きがある。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132860923949863407"
+      ],
+      "fetched_at": "2026-12-26T11:13:23.799572+00:00",
+      "path": "articles/2026-12-14-author-kodiak-ai-launches-daily-commercial-driverless-highway-service.md"
+    },
+    {
+      "name": "Kodiak AI、IKEA向けに無人の高速道路貨物輸送を開始",
+      "genre": "article",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "運行台数、実績、技術の安全性や効果に関する情報の一部はKodiakまたはCEOの説明に基づく。記事が確認する開始時点のIKEA向け無人運行は1台・1路線であり、広範な運行実績や安全性の独立評価を示すものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132860923949863407"
+      ],
+      "fetched_at": "2026-12-26T11:13:49.748288+00:00",
+      "path": "articles/2026-12-14-author-kodiak-ai-ikea.md"
+    },
+    {
+      "name": "Kodiak、テキサス州で無人長距離トラック輸送を開始",
+      "genre": "article",
+      "url": "https://www.axios.com/2026/12/14/kodiak-driverless-long-haul-trucking-texas",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "運行開始、運行条件、顧客などの記事中の事実はAxiosによる報道。記事は独立した安全性・収益性の実測を示していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132860923949863407"
+      ],
+      "fetched_at": "2026-12-26T11:14:34.331190+00:00",
+      "path": "articles/2026-12-14-author-kodiak.md"
+    },
+    {
       "name": "Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA",
       "genre": "article",
       "url": "https://blogs.nvidia.com/blog/korea-secure-agentic-ai/",
@@ -63496,6 +63671,42 @@
       ],
       "fetched_at": "2026-12-24T09:24:27.561203+00:00",
       "path": "articles/2026-11-19-author-mac-phosphene-minimax-h3.md"
+    },
+    {
+      "name": "Magenta AI Assistantによる通話のライブ翻訳",
+      "genre": "article",
+      "url": "https://www.xgadget.de/news/telekom-bietet-mit-magenta-ai-assistant-nun-live-uebersetzung-an/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の「2027年6月末まで無料」は大枠では公式案内と一致するが、Telekom公式ページの条件は対象契約で30日パスを最大6回予約できるというもの。記事の料金は記事掲載時点の案内であり、現行条件は公式ページで確認すること。翻訳品質について独立した実測は確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132860923949863407"
+      ],
+      "fetched_at": "2026-12-26T11:12:36.089108+00:00",
+      "path": "articles/2026-12-15-author-magenta-ai-assistant.md"
+    },
+    {
+      "name": "Magenta AI Assistantによる通話中の翻訳・要約・質問応答",
+      "genre": "article",
+      "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/goodbye-language-barriers-more-than-words-magenta-ai-assistant-revolutionizes-phone-calls",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用可能性や機能の実効性は独立検証していない。対応言語・利用条件・料金・プライバシーの説明はDeutsche Telekomによる記述。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132860923949863407"
+      ],
+      "fetched_at": "2026-12-26T11:12:16.931175+00:00",
+      "path": "articles/2026-12-14-author-magenta-ai-assistant.md"
     },
     {
       "name": "Making Claude Science easier to use and share",
@@ -79509,6 +79720,24 @@
       "path": "articles/2026-11-05-author-c33c3fe8.md"
     },
     {
+      "name": "字节Seed3D 3.0上线：AI 3D生成再提速 “直接上岗”仍差临门一脚",
+      "genre": "article",
+      "url": "https://finance.eastmoney.com/a/202612153955727371.html",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は提供機能や技術展示を紹介しているが、個々の生成結果や物理シミュレーション用途の独立検証は確認できない。記事内の「記者実測」は記事執筆者による試用報告として扱う。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132860923949863407"
+      ],
+      "fetched_at": "2026-12-26T11:16:19.114056+00:00",
+      "path": "articles/2026-12-15-author-seed3d-3.0-ai-3d.md"
+    },
+    {
       "name": "字节视频模型只占token的1.4%，但是占了算力的1/5，说话的艺术",
       "genre": "article",
       "url": "https://x.com/wquguru/status/2133120746650263765",
@@ -80452,6 +80681,24 @@
       ],
       "fetched_at": "2026-12-05T17:20:44.478292+00:00",
       "path": "articles/2026-11-11-author-61cb41e7.md"
+    },
+    {
+      "name": "生成AIがリハビリの日常業務に浸透　前年同月比約26倍、累計3万件を突破",
+      "genre": "article",
+      "url": "https://prtimes.jp/main/html/rd/p/000000038.000175918.html",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "利用件数や運用内容は蘇生会総合病院の発表に基づく。利用ログの集計方法は記事に記載されているが、独立した実測による検証や他施設での再現性は確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Romka2x/status/2132860923949863407"
+      ],
+      "fetched_at": "2026-12-26T11:15:42.716842+00:00",
+      "path": "articles/2026-12-14-author-ai-26-3.md"
     },
     {
       "name": "生成AIで7割が時短実感も4割弱は「負担が増えた」　半数がAIの答えを手で転記、大手企業309人調査",
@@ -94450,6 +94697,35 @@
       "summary": "作者のREADMEによると、既存のアイコンに合わせたSVG作成、位置や線幅の調整、SVGフォルダーの監査、アイコンセットの新規作成に利用できる。明暗背景とテキスト横での比較も案内されている。実用性・再現性は未確認。"
     },
     {
+      "name": "Ref-to-PPTX",
+      "genre": "coding-agent",
+      "url": "https://github.com/forguse/ref-to-pptx-skill",
+      "repo": "forguse/ref-to-pptx-skill",
+      "stars": 1083,
+      "forks": 129,
+      "open_issues": 1,
+      "size_kb": 23131,
+      "language": "Python",
+      "created": "2026-11-28",
+      "updated": "2026-12-14",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 12,
+      "commits_90d": 12,
+      "commit_cadence": "weekly",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132800475435012312"
+      ],
+      "fetched_at": "2026-12-26T11:15:09.394386+00:00",
+      "path": "entries/coding-agent/forguse-ref-to-pptx-skill.md",
+      "summary": "視覚参考と内容資料をもとにページを設計し、HTMLプレビューを作成してから編集可能なPPTXを書き出す。READMEにはHTMLのページ別スクリーンショット確認、PPTX書き出し後の見た目の照合、検証記録を残す手順も記載されている。作者が案内する機能と手順の掲載であり、独立した実機検証は未実施。"
+    },
+    {
       "name": "Mainplane",
       "genre": "coding-agent",
       "url": "https://github.com/mainplane-ai/mainplane",
@@ -96305,6 +96581,37 @@
       "fetched_at": "2026-12-24T11:49:41.747072+00:00",
       "path": "entries/coding-agent/n8n-io-skills.md",
       "summary": "READMEによると、n8nのインスタンス単位MCPサーバーを介してコーディングエージェントからワークフローの作成・編集、フォルダーやプロジェクトへの整理、n8n Agentsの構築を行える。14個の機能スキル、50以上の参照文書と実例を含む。Antigravity用バンドルには15個のスキルとMCP接続が含まれると説"
+    },
+    {
+      "name": "Virality skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/Intelfy-Co/virality-skills",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによるとUI packライブラリは一時オフラインで、skillのスクリプトは結果の代わりに案内を表示します。README末尾は途中で切れており、以降の記載は確認できていません。効果の独立検証はありません。",
+      "repo": "Intelfy-Co/virality-skills",
+      "stars": 681,
+      "forks": 46,
+      "open_issues": 0,
+      "size_kb": 158,
+      "language": "Python",
+      "created": "2026-12-11",
+      "updated": "2026-12-22",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 19,
+      "commits_90d": 19,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2132800475435012312"
+      ],
+      "fetched_at": "2026-12-26T11:15:31.975342+00:00",
+      "path": "entries/coding-agent/intelfy-co-virality-skills.md",
+      "summary": "Roblox向けの4つのAgent Skillsを収録。ゲームのサムネイル・アイコン案の作成、ゲームプレイ動画からの進行CSV抽出と調整、VFXの検索・取得・ゲームへの組み込み、ゲームUIのプレビューとFigmaで編集可能なレイヤー作成を扱います。READMEではUI Packsのライブラリは一時利用不可とされています"
     },
     {
       "name": "堪舆子 · 传统风水与八字顾问",
@@ -107205,6 +107512,37 @@
       "last_release_at": "",
       "path": "entries/coding-agent/teddarific-skills.md",
       "summary": "Claude Code、OpenCode、Codex、Antigravity向けのエージェントスキルを提供します。掲載スキル「anatomy-asset」は、ランディングページや製品サイト向けのアイソメトリックSVGイラストを作るものと説明されています。"
+    },
+    {
+      "name": "WorkbenchAI",
+      "genre": "coding-agent",
+      "url": "https://github.com/a-schaefers/WorkbenchAI",
+      "repo": "a-schaefers/WorkbenchAI",
+      "license": "MIT",
+      "language": "Python",
+      "created": "2026-11-16",
+      "updated": "2026-12-18",
+      "forks": 1,
+      "open_issues": 0,
+      "commit_cadence": "daily",
+      "size_kb": 62587,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEのコスト比較と性能に関する記述は作者による報告。記載された条件での独立検証は確認していない。サブエージェントのネットワークアクセスは既定で有効とREADMEに記載されている。",
+      "stars": 20,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124065871156957515"
+      ],
+      "fetched_at": "2026-12-26T11:10:17.364717+00:00",
+      "path": "entries/coding-agent/a-schaefers-workbenchai.md",
+      "summary": "オーケストレーターが作業を分割し、サブエージェントへ割り当てて、各作業のテスト、再試行、差分レビューを行う構成。サブエージェントはローカルGPU上のモデル、APIモデル、またはその併用に対応するとREADMEに記載されている。画像・音声・動画の制作機能もREADMEで案内されている。"
     },
     {
       "name": "ludo-cli",
@@ -135281,6 +135619,30 @@
       "summary": "作者は、人物写真を別の場面・ポーズ・服装・照明へ再配置する用途を説明している。人物の合成やキャラクターシート作成にも対応するとしている。これは作者の説明であり、独立した性能評価ではない。"
     },
     {
+      "name": "Krea2 Asian Character LoRA",
+      "genre": "image-gen",
+      "url": "https://huggingface.co/fidel1234/Krea2",
+      "model": "fidel1234/Krea2",
+      "license": "mit",
+      "downloads": 1124276,
+      "likes": 75,
+      "created": "2026-09-21",
+      "updated": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベースモデル利用時はKrea 2 Community License AgreementとAcceptable Use Policyにも従う必要があるとモデルカードに記載。個別LoRAの実用性・再現性は独立確認していない。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124078416991551896"
+      ],
+      "fetched_at": "2026-12-26T11:15:27.306312+00:00",
+      "path": "models/image-gen/fidel1234-krea2.md",
+      "summary": "Krea 2 RawおよびTurbo向けとして説明されているLoRA。モデルカードは、主にアジア系、特に日本人を題材に学習したと記載している。推奨ウェイトは0.8〜1.0、推論ステップは20〜30。これらは配布者の説明であり、独立実測ではない。"
+    },
+    {
       "name": "Krea2 vs Minimax H3 vs Z-Image Turbo",
       "genre": "image-gen",
       "url": "https://www.reddit.com/r/StableDiffusion/comments/1xzml7h/krea2_vs_minimax_h3_vs_zimage_turbo/",
@@ -140466,6 +140828,27 @@
       "fetched_at": "2026-12-25T22:30:44.895440+00:00",
       "path": "links/link-asset/exdirect.net-jpyc-ai-x402.md",
       "summary": "x402とJPYCを使い、AIエージェントが商品や有料APIを購入できる仕組みを店舗側に導入するための電子書籍。"
+    },
+    {
+      "name": "Krea2 Asian Character Browser",
+      "genre": "link-asset",
+      "url": "https://huggingface.co/spaces/fidel1234/Krea2_Asian_Character_Showcase",
+      "pricing": "unknown",
+      "pricing_detail": "不明",
+      "signup_required": "不明",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Spaceのページ表示と稼働状態は確認したが、埋め込みビューア内の作例数や各画像のワークフロー・トリガーワードは取得できていない。投稿者は200種類の作例と、サンプル画像メタデータへの情報埋め込みを案内している。料金・登録要否は確認できていない。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2124078416991551896"
+      ],
+      "fetched_at": "2026-12-26T11:16:00Z",
+      "path": "links/link-asset/huggingface.co-krea2-asian-character-browser.md",
+      "summary": "Krea 2向けLoRAの作例・プレビューを閲覧するためのHugging Face Space。"
     },
     {
       "name": "Lead Research Assistant (ComposioHQ)",
@@ -169673,6 +170056,30 @@
       "summary": "Qwen公式モデルカードによると、画像エンコーダーを備えた因果言語モデルで、総35BパラメータのMoE（3B活性化）に加え、20Bのn-gram埋め込みと2BのMTPを含む。ネイティブコンテキスト長は1,048,576トークン。Transformers、vLLM、SGLang、TokenSpeed等での利用方法が案内さ"
     },
     {
+      "name": "Qwen4-35B-A3B Operator 1M iMatrix NVFP4 MTP GGUF",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF",
+      "model": "cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF",
+      "license": "apache-2.0",
+      "downloads": 293779,
+      "likes": 2,
+      "created": "2026-12-13",
+      "updated": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "1Mコンテキスト時の測定はRTX PRO 4000 Blackwell SFF 24 GBで行われ、VRAM空きは作者記載で18.7 MiB。別環境での動作・再現性は未確認。stock llama.cppでは未テストで、作者は専用forkが必要と記載。forkのREADME本文は今回取得できず、パッチや実行条件の独立照合は未完了。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132690911159087396"
+      ],
+      "fetched_at": "2026-12-26T11:13:08.113763+00:00",
+      "path": "models/model-serving/cdiamond-qwen4-35b-a3b-1m-operator-imatrix-nvfp4-mtp-gguf.md",
+      "summary": "Qwen4-35B-A3Bを混合精度で量子化したGGUFモデルを配布。モデルカードには、MTPヘッドとDFlash2ヘッド、n-gramテーブルを含む単一GGUF、および1M・512K・1M drafterなしの起動プロファイルが記載されている。作者は、RTX PRO 4000 Blackwell SFF 24 GBで"
+    },
+    {
       "name": "Qwen4-35B-A3B Phone",
       "genre": "model-serving",
       "url": "https://huggingface.co/off-grid-ai/qwen4-35b-a3b-phone",
@@ -171249,6 +171656,37 @@
       "license_name": "qwen-community-1.0",
       "path": "models/model-serving/pentacoxian-dev-qwen3.8-flash-next-iq3e-q8d-mtp-gguf.md",
       "summary": "Qwen3.8-Flash-NextのIQ3E/Q8D/MTP向けGGUF派生。"
+    },
+    {
+      "name": "pich/llama.cpp",
+      "genre": "model-serving",
+      "url": "https://github.com/pich/llama.cpp",
+      "repo": "pich/llama.cpp",
+      "license": "MIT",
+      "stars": 0,
+      "language": "unknown",
+      "created": "2026-05-07",
+      "updated": "2026-12-13",
+      "forks": 0,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 513272,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "添付READMEでは、投稿にある量子化仕様・ベンチマーク表・ダウンロードと起動手順の詳細、および1M対応ブランチのビルド前提を確認できていない。記載の有無だけでは反証にならないため、これらの主張は未確認。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132690911159087396"
+      ],
+      "fetched_at": "2026-12-26T11:14:30.586884+00:00",
+      "path": "entries/model-serving/pich-llama.cpp.md",
+      "summary": "READMEでは、C/C++でのLLM推論、複数の量子化形式、CPU・GPU向けバックエンド、およびCPUとGPUを併用する推論を説明している。ローカルモデルファイルまたはHugging Face上のモデルを使うCLI実行例と、OpenAI互換APIサーバーの起動例もある。"
     },
     {
       "name": "primitive-ai/Ling-3.2-air-NVFP4A16",
@@ -247384,6 +247822,37 @@
       "summary": "公開リポジトリにあるSKILL.mdを集約し、安全性・ライセンス・品質のゲートを適用して、タスクに合うスキルを検索・選択するオープンソースのパイプラインです。独自のソースレジストリでコーパスを構築したり、分類・重複排除・検索・エクスポート・評価・ホスト連携を変更したりできます。READMEでは、SkillHubの検索層"
     },
     {
+      "name": "Private Mind",
+      "genre": "rag",
+      "url": "https://github.com/software-mansion-labs/private-mind",
+      "repo": "software-mansion-labs/private-mind",
+      "stars": 442,
+      "forks": 57,
+      "open_issues": 38,
+      "size_kb": 248246,
+      "language": "TypeScript",
+      "created": "2025-05-23",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 75,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132702699271377322"
+      ],
+      "fetched_at": "2026-12-26T11:15:34.852760+00:00",
+      "path": "entries/rag/software-mansion-labs-private-mind.md",
+      "summary": "作者の説明では、端末上でのAIチャット、PDF・TXT・Markdown・HTML・CSV文書への質問と出典箇所の表示、任意で有効化するウェブ検索、画像入力、端末内音声入力、対応モデルの選択や独自モデルの追加に対応します。モデルをダウンロードした後は、チャット・文書機能・音声入力をオフラインで使えるとしています。これら"
+    },
+    {
       "name": "RushDB",
       "genre": "rag",
       "url": "https://github.com/rush-db/rushdb",
@@ -254636,6 +255105,22 @@
       "path": "articles/2026-12-16-author-irodori-tts-decoder.md"
     },
     {
+      "name": "Irodori-TTS v5 Technical Report",
+      "genre": "tts-audio",
+      "url": "https://arxiv.org/abs/2612.20156",
+      "published": "2026-12-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/SoundPapers/status/2132793885709525322"
+      ],
+      "fetched_at": "2026-12-26T11:11:32.871892+00:00",
+      "path": "articles/2026-12-12-author-irodori-tts-v5-technical-report.md"
+    },
+    {
       "name": "King Balance Preview",
       "genre": "tts-audio",
       "url": "https://huggingface.co/longyu1315/king-balance-preview",
@@ -254778,6 +255263,30 @@
       "fetched_at": "2026-12-20T21:48:22Z",
       "path": "models/tts-audio/mahiatlinux-liquidlilly1-int8.md",
       "summary": "作者のREADMEによると、音声入力と再生済み音声を80msごとに処理し、発話中の割り込みに対応する。独立した文字起こしサービスは使用しない。短い挨拶の取りこぼし、質問の反復、語尾の欠落が起こり得る。"
+    },
+    {
+      "name": "LongCat-AudioDiT2-NAR-3.5B",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B",
+      "license": "mit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "downloads=0は提示されたHugging Face API取得値だが、今回API応答を直接取得できず、モデルページにも「Downloads are not tracked for this model」と表示されているため、実ダウンロード数としては確認できない。",
+      "model": "meituan-longcat/LongCat-AudioDiT2-NAR-3.5B",
+      "downloads": 0,
+      "likes": 20,
+      "created": "2026-12-09",
+      "updated": "2026-12-14",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/SlipperyGem/status/2132695830096404950"
+      ],
+      "fetched_at": "2026-12-26T11:13:48+00:00",
+      "path": "models/tts-audio/meituan-longcat-longcat-audiodit2-nar-3.5b.md",
+      "summary": "公式READMEに、NAR 3.5Bモデルによるテキスト音声合成と、参照音声・参照文を使うvoice cloningのCLIおよびPython例がある。出力はモノラル24 kHz。README記載のベンチマークは作者側の評価結果で、独立測定ではない。"
     },
     {
       "name": "LongTail-TTS",
@@ -255244,6 +255753,28 @@
       "fetched_at": "2026-12-24T05:00:00Z",
       "path": "models/tts-audio/reson8-rumble-2-flash.md",
       "summary": "音声を文字起こしする自動音声認識モデル。モデルカードでは45言語対応を掲げ、自動言語判定または言語の指定、数字を数字表記または単語表記にする設定、フィラーを残す設定、繰り返し語を保持する設定を説明しています。"
+    },
+    {
+      "name": "Reverb-TTS",
+      "genre": "tts-audio",
+      "url": "https://huggingface.co/software-mansion/Reverb-TTS",
+      "model": "software-mansion/Reverb-TTS",
+      "license": "cc-by-nc-4.0",
+      "downloads": 24842,
+      "likes": 165,
+      "created": "2026-10-01",
+      "updated": "2026-12-03",
+      "flags": [],
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2132702699271377322"
+      ],
+      "fetched_at": "2026-12-26T11:15:09Z",
+      "path": "models/tts-audio/software-mansion-reverb-tts.md",
+      "summary": "参照音声とその書き起こしを使い、参照話者の声質などを反映した音声を生成するゼロショット音声クローニング対応のTTSモデル。モデルカードでは、英語・ドイツ語・フランス語・スペイン語・イタリア語・ポーランド語・ポルトガル語の7言語に対応し、参照音声は3〜20秒のクリーンな音声を想定すると説明している。日本語は対応言語に含ま"
     },
     {
       "name": "SOV-Transcribe-1",
@@ -270860,6 +271391,30 @@
       "fetched_at": "2026-12-15T08:18:11Z",
       "path": "models/video-gen/ashmotv-h3-style-transfer-lora.md",
       "summary": "MiniMax H3 Ref2VA向けのスタイル転写LoRA。モデルカードによると、画像または動画のスタイル参照と内容プロンプトを使い、参照の被写体ではなくスタイルを新しい動画へ反映することを目的とする。"
+    },
+    {
+      "name": "Hearmeman MiniMax-H3 NSFW LoRAs",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/Hearmeman/minimax-h3-loras",
+      "model": "Hearmeman/minimax-h3-loras",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿のHMNSFW AIO（V2、0.62GB、Euler/18 steps/Shift 12等）の説明は、現行READMEの版と一致しない。配布元はV2を310 MB、V2.5を86 MB、V3を621 MB、V4を596 MBと掲載し、それぞれ異なる設定を案内している。作者の性能評価や学習データ説明は独立検証されていない。利用条件はMiniMax H3 Community Licenseに従うとされるが、具体的な許諾範囲はライセンス本文で確認が必要。",
+      "downloads": 135428,
+      "likes": 206,
+      "created": "2026-08-18",
+      "updated": "2026-12-23",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/NFT_Chen/status/2124063819953750211"
+      ],
+      "fetched_at": "2026-12-26T11:16:36.149505+00:00",
+      "path": "models/video-gen/hearmeman-minimax-h3-loras.md",
+      "summary": "MiniMax H3向けの動画モーション用・人体形状用LoRAを配布。READMEにはComfyUIでの利用を想定したファイル一覧と、版ごとのトリガー語、推奨強度、設定例がある。"
     },
     {
       "name": "Higgsfield",
