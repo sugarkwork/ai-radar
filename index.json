@@ -1,5 +1,5 @@
 {
-  "count": 9375,
+  "count": 9391,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -42481,6 +42481,24 @@
       "path": "articles/2026-08-13-author-1-fx-4-fx-sbi-fx.md"
     },
     {
+      "name": "2026–2027 AI 学生优惠汇总：Gemini、Codex、Copilot、Perplexity 哪些还能领",
+      "genre": "article",
+      "url": "https://www.aisubdeal.com/zh/blog/ai-student-discounts-2026/",
+      "published": "2026-12-10",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事は2026-12-24更新。Google公式資料で学生向け12か月試用、SheerID認証、個人Googleアカウントと支払方法の要件、期限後の通常有料プランへの移行、およびGitHub公式資料でCopilot Studentの無料利用と別途有効化が確認できる。Perplexity・Codex等を含む全掲載項目の条件はここでは個別に独立確認していないため、最新の適用条件は各公式ページで要確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aba5556_/status/2136521061693096102"
+      ],
+      "fetched_at": "2026-12-26T03:14:38.571043+00:00",
+      "path": "articles/2026-12-10-author-2026-2027-ai-gemini-codex-copilot-perplexity.md"
+    },
+    {
       "name": "2026年11月9日 Kintone Documentation MCP アップデート情報",
       "genre": "article",
       "url": "https://cybozu.dev/ja/kintone/news/mcp-updates/2026-11-09-update-kintone-documentation-mcp/",
@@ -47598,6 +47616,22 @@
       ],
       "fetched_at": "2026-12-23T07:47:27.123932+00:00",
       "path": "articles/2026-11-17-author-cuda-20-alexnet-alphafold-gpu-20-nvidia.md"
+    },
+    {
+      "name": "CVE-2026-113346：UNIVERGE SV9100 UC Suiteの認証不備",
+      "genre": "article",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-113346",
+      "published": "2026-12-25",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/h_a_t_a_r_a_k_e/status/2136465689133150228"
+      ],
+      "fetched_at": "2026-12-26T03:16:26.078436+00:00",
+      "path": "articles/2026-12-25-author-cve-2026-113346-univerge-sv9100-uc-suite-4f879f4cbc.md"
     },
     {
       "name": "CVE-2026-125615: Movable Type の OSコマンドインジェクション記録",
@@ -53939,6 +53973,24 @@
       ],
       "fetched_at": "2026-12-25T22:49:40.422261+00:00",
       "path": "articles/2026-11-19-author-google-built-a-giant-mirror-dimension-internet-to-test-its-chrome-ai-agents.md"
+    },
+    {
+      "name": "Google Cloud Gemini platform in express mode 概览",
+      "genre": "article",
+      "url": "https://docs.cloud.google.cn/gemini/platform/models/start/express-mode",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "公式ページは対象を「対象となる新規Google Cloudユーザー」とし、@gmail.comアカウントや指定クォータ等の条件を示しています。投稿の「個人Gmailで申請可能、カード不要」という要約だけでは全ての適格条件・制限は分かりません。90日後にCloud Billingを有効化しない場合はExpress Modeへのアクセスが停止すると公式ページに記載されています。記事の手順は公式資料に基づきますが、個別アカウントでの利用可否や実動作は未確認です。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/lwssfxhj/status/2136561990076379341"
+      ],
+      "fetched_at": "2026-12-26T03:07:52.988487+00:00",
+      "path": "articles/2026-12-25-author-google-cloud-gemini-platform-in-express-mode.md"
     },
     {
       "name": "Google DeepMind、細胞応答を予測するCellGemmaを公開",
@@ -63793,6 +63845,24 @@
       "path": "articles/2026-12-20-author-qilin-greater-augusta-utility-district.md"
     },
     {
+      "name": "Qoder CNの無料試用・Credits加贈・夜間割引の解説",
+      "genre": "article",
+      "url": "https://developer.aliyun.com/article/1803304",
+      "published": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "2週間のPro試用、300 Credits、対象地域・資格、適用期間などのキャンペーン条件は、記事の記述として確認したものの、参照できた公式Qoderページでは確認できていません。利用前に公式の当期条件を確認してください。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/lwssfxhj/status/2136561990076379341"
+      ],
+      "fetched_at": "2026-12-26T03:05:52.233594+00:00",
+      "path": "articles/2026-12-22-author-qoder-cn-credits.md"
+    },
+    {
       "name": "QuadLoom 0.1.0：エージェントによるBlender四角面リトポロジー",
       "genre": "article",
       "url": "https://3dnchu.com/archives/quadloom-0-1-0/",
@@ -67048,6 +67118,24 @@
     {
       "name": "The Big Sleep Theory: When to Sleep in the Era of AI?",
       "genre": "article",
+      "url": "https://arxiv.org/abs/2612.38354v1",
+      "published": "2026-12-23",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "価格半減の期間、34件の価格履歴での節約率、約7か月という目安はいずれも論文著者の分析・提案として掲載されている。独立した再現・実用性の確認はしていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/paperpaper886/status/2136644981683261816"
+      ],
+      "fetched_at": "2026-12-26T03:06:06.074060+00:00",
+      "path": "articles/2026-12-23-author-the-big-sleep-theory-when-to-sleep-in-the-era-of-ai-5c2cc44bb2bc9715.md"
+    },
+    {
+      "name": "The Big Sleep Theory: When to Sleep in the Era of AI?",
+      "genre": "article",
       "url": "https://arxiv.org/abs/2612.38354",
       "published": "2026-12-23",
       "flags": [
@@ -67168,6 +67256,24 @@
       ],
       "fetched_at": "2026-11-08T06:51:00+00:00",
       "path": "articles/2026-10-16-y0urdumble-dumble-the-johnson-brothers-ai.md"
+    },
+    {
+      "name": "The LLM API free tier pack: what's in it and how to use it",
+      "genre": "article",
+      "url": "https://perq.sh/blog/llm-api-free-tier-pack-explained",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事内の掲載数や個別オファーは更新で変わり得る。記事の冒頭は28 offersとする一方、同ページのpack案内には異なる集計が表示されており、記事・pack間で件数が一致しない。各APIの対象モデル、枠、アカウントや支払方法の条件は利用前に公式資料で再確認が必要。実際の登録やAPI利用は確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aba5556_/status/2136521061693096102"
+      ],
+      "fetched_at": "2026-12-26T03:16:30.347885+00:00",
+      "path": "articles/2026-11-16-author-the-llm-api-free-tier-pack-what-s-in-it-and-how-to-use-it.md"
     },
     {
       "name": "The Modular Geometric Brain & Weights-Only Frontier MRI (CORTEX Paper III v49.0)",
@@ -73865,6 +73971,22 @@
       "path": "articles/2026-12-18-author-2.md"
     },
     {
+      "name": "怎么做一个真正属于你自己的写作 Skill",
+      "genre": "article",
+      "url": "https://x.com/BbZ33415817501/status/2131743677903176004",
+      "published": "2026-12-12",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/tetumemo/status/2133143860331381076"
+      ],
+      "fetched_at": "2026-12-26T03:14:28.415057+00:00",
+      "path": "articles/2026-12-12-author-skill.md"
+    },
+    {
       "name": "情報処理の促進に関する法律施行規則の一部を改正する省令等について（意見公募結果）",
       "genre": "article",
       "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&Mode=1&id=595320040",
@@ -74914,6 +75036,24 @@
       "path": "articles/2026-11-12-author-youart-desktop-youtube.md"
     },
     {
+      "name": "用行動規則塑造主角與配角：Gemini小説寫作メモ",
+      "genre": "article",
+      "url": "https://x.com/BbZ33415817501/status/2132328373854843284",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "主役の一貫性や「AIらしさ」の改善効果は作者の説明であり、独立した比較・実測は未確認。紹介されたSkill類は同作者のGitHubリポジトリで案内されているが、記事の手法の有効性を裏付けるものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2133143860331381076"
+      ],
+      "fetched_at": "2026-12-26T03:14:38.764197+00:00",
+      "path": "articles/2026-12-14-author-gemini.md"
+    },
+    {
       "name": "画像1枚から3Dの「Idol」を16GB GPUで動かした——キャラシート正面1枚が37秒で26万粒のガウシアンスプラットに。Blender 5.3はアドオンなしで読んで撮れた",
       "genre": "article",
       "url": "https://make-profit.net/2026/11/09/genai-lab-68-idol-image-to-3d-gaussian-splat-16gb-measured-37s-blender-53-no-addon-turntable/",
@@ -75142,6 +75282,24 @@
       ],
       "fetched_at": "2026-12-26T02:39:45.667298+00:00",
       "path": "articles/2026-12-15-author-3-12.md"
+    },
+    {
+      "name": "腾讯 Hy4.1 flash：开放权重不代表普通电脑可运行",
+      "genre": "article",
+      "url": "https://x.com/zzb810206/status/2136643483796652114",
+      "published": "2026-12-24",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "官方模型卡没有给出普通电脑或消费级显卡的最低硬件要求，不能据此确定具体设备能否运行。投稿所列 BF16/INT4 权重总文件大小、价格和限免信息未在本次核对的官方资料中逐项确认。74.9% OSWorld 2.1 成绩为腾讯官方报告值，独立复现情况及成功率计分细节未确认。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/zzb810206/status/2136643483796652114"
+      ],
+      "fetched_at": "2026-12-26T03:06:35.071723+00:00",
+      "path": "articles/2026-12-24-author-hy4.1-flash.md"
     },
     {
       "name": "自主制作AIドラマ《最后的巨魔》",
@@ -80293,6 +80451,37 @@
       "fetched_at": "2026-12-24T14:46:18.362425+00:00",
       "path": "entries/coding-agent/jeffallan-claude-skills.md",
       "summary": "READMEでは、Claude Code向けの開発Skillsとワークフローを提供すると説明している。例として、rubricによるspecのチェックやレビュー、チケット・トラッカー連携、コードベースのintake、テストを先に作るチケット実行などを挙げている。READMEのヘッダーには71 Skills・13 Work"
+    },
+    {
+      "name": "Contains Studio AI Agents",
+      "genre": "coding-agent",
+      "url": "https://github.com/contains-studio/agents",
+      "repo": "contains-studio/agents",
+      "license": "unknown",
+      "stars": 12426,
+      "language": "unknown",
+      "created": "2025-07-28",
+      "updated": "2025-07-28",
+      "forks": 2465,
+      "open_issues": 13,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 143,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは「fully functional and tested」と記載するが、独立した動作確認は未実施。ライセンスは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2123778647962059253"
+      ],
+      "fetched_at": "2026-12-26T03:18:18.314853+00:00",
+      "path": "entries/coding-agent/contains-studio-agents.md",
+      "summary": "READMEによると、設計、エンジニアリング、マーケティング、プロダクト、運用、テストなどの役割別エージェント定義をClaude Codeで利用できる。タスクを説明して適切なエージェントを呼び出すほか、名前を指定して依頼する利用例が示されている。"
     },
     {
       "name": "Stitch Design Skills",
@@ -86027,6 +86216,37 @@
       "fetched_at": "2026-12-24T04:35:08.852136+00:00",
       "path": "entries/coding-agent/gulucaptain-best-paper-writing-skill.md",
       "summary": "研究内容を入力して、タイトル、abstract、introduction、method、experimentsの草稿を作成するためのAgent Skillです。論文タイプに応じた論証の組み立て、図の計画とTikZによる模式図・手法概要図、LaTeXテンプレートへの出力に対応するとREADMEに記載されています。原稿用チ"
+    },
+    {
+      "name": "Claude Agent SDK (TypeScript)",
+      "genre": "coding-agent",
+      "url": "https://github.com/anthropics/claude-agent-sdk-typescript",
+      "repo": "anthropics/claude-agent-sdk-typescript",
+      "license": "unknown",
+      "stars": 1960,
+      "language": "Shell",
+      "created": "2025-09-27",
+      "updated": "2026-12-24",
+      "forks": 270,
+      "open_issues": 274,
+      "commits_30d": 24,
+      "commit_cadence": "daily",
+      "commits_90d": 68,
+      "size_kb": 1072,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは利用条件をAnthropicのCommercial Terms of Serviceに従うとしています。個別コンポーネントや依存関係には別ライセンスが適用される場合があります。リポジトリのライセンスは取得済み情報では特定できていません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/thegreatest_sv/status/2123778647962059253"
+      ],
+      "fetched_at": "2026-12-26T03:17:58.697460+00:00",
+      "path": "entries/coding-agent/anthropics-claude-agent-sdk-typescript.md",
+      "summary": "公式READMEによると、Claude Codeの機能を使うAIエージェントをプログラムから構築できます。コードベースの理解、ファイル編集、コマンド実行、複雑なワークフローの実行を行うエージェントを作成できると説明されています。これらはREADMEに記載された機能説明で、個別環境での動作を独立に検証した結果ではありませ"
     },
     {
       "name": "BAMA: Build Any Mac App",
@@ -105770,6 +105990,24 @@
       ],
       "fetched_at": "2026-12-24T04:40:38.563132+00:00",
       "path": "articles/2026-12-24-author-2t-3t-744b-glm-5.4.md"
+    },
+    {
+      "name": "智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得",
+      "genre": "coding-agent",
+      "url": "https://www.ithome.com/1/047/736.htm",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "配布内容と利用条件はIT之家による報道として確認。ZCode公式ページでの独立確認はできていないため、実際の提供状況やアカウントごとの適用可否は不明。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/lwssfxhj/status/2136561990076379341"
+      ],
+      "fetched_at": "2026-12-26T03:05:46.382540+00:00",
+      "path": "articles/2026-12-25-author-zcode-glm-5.4-1-token.md"
     },
     {
       "name": "Langfuse",
@@ -135592,6 +135830,27 @@
       "summary": "高性能LLMにバックログ全体を投げる前に、「些細・定型・難しい」の判断だけを安く速く済ませ、難しい案件だけをLLMに渡すための判断レイヤー。"
     },
     {
+      "name": "LLM API free tiers and signup credits compared | Perq",
+      "genre": "link-service",
+      "url": "https://perq.sh/compare/llm-api-free-tiers",
+      "pricing": "free",
+      "pricing_detail": "比較ページは無料API枠と新規登録クレジットを掲載。AI21の$10クレジットは7日間と記載。Gemini APIはFree Tier対象モデルの入出力無料枠、Groqはモデル別レート制限付きFree Planとして掲載。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AI21の新規$10クレジットの有効期間・カード要否はAI21公式資料で確認できず。各社の無料枠や条件は変更されるため、利用前にベンダー公式ページで対象モデル、期限、上限、支払方法を確認すること。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aba5556_/status/2136521061693096102"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/link-service/perq.sh-llm-api-free-tiers-and-signup-credits-compared-perq.md",
+      "summary": "LLM・埋め込みAPIプロバイダーの無料枠、日次クォータ、新規登録クレジットを比較する一覧。ページは掲載オファーに申請不要と説明している。"
+    },
+    {
       "name": "LLM Router",
       "genre": "link-service",
       "url": "https://llm-router.org/",
@@ -136237,6 +136496,27 @@
       "fetched_at": "2026-12-21T20:15:18Z",
       "path": "links/link-service/cobalt.tools-cobalt.md",
       "summary": "Web上の動画、音声、写真、GIFを保存するためのサービス。"
+    },
+    {
+      "name": "dl.new Free",
+      "genre": "link-service",
+      "url": "https://dl.new/free",
+      "pricing": "free",
+      "pricing_detail": "$0。DeepSeek V4.1 Flashを週10Mトークン（キャッシュ率95.5%想定）まで利用可能。毎週月曜00:00 UTCにリセット。クレジットカード不要。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "週10Mトークンはキャッシュ率95.5%を想定した表示で、キャッシュ率が低いと実際に使えるトークン数は減る。GitHubログインが必要で、新しいアカウント等は制限される場合がある。無料プランはDeepSeekのみ、週次上限到達後はリセットまでリクエストが停止し、提供元はプランを変更・終了できる。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/lwssfxhj/status/2136561990076379341"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/link-service/dl.new-dl.new-free.md",
+      "summary": "dl.newの無料モデルプラン。既存のAIコーディングエージェントからDeepSeek V4.1 Flashを使うほか、API経由で自作コードから利用できる。"
     },
     {
       "name": "i8K影视导航",
@@ -155990,6 +156270,27 @@
       "fetched_at": "2026-12-15T07:24:26.483029+00:00",
       "path": "models/model-serving/lumineresearch-lumine2.md",
       "summary": "公式モデルカードによると、画面を観察し、キーボード・マウス操作を出力するゲームエージェント。Qwen3.5-9Bを基盤とし、720pの画面を毎秒5回入力、200ミリ秒ごとに操作を出力する構成と説明されている。Adaptive Thinking（必要に応じて推論）とInstant（操作のみ）の2モードを備える。ゲームを長"
+    },
+    {
+      "name": "Magnitude Benchmarks",
+      "genre": "model-serving",
+      "url": "https://magnitude.dev/benchmarks",
+      "pricing": "free",
+      "pricing_detail": "公式READMEはMagnitudeをApache 2.0の無料・オープンソースと説明。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "掲載値はMagnitude運営者による特定構成・4k-token BigCodeBench単一ストリーム等の条件での測定値であり、他の機器・モデル・プロンプトでの性能や実用性を保証しない。投稿のバージョン・一部モデル表記および機能説明は、確認した公式ベンチマークページとREADMEの記載に差があるため、投稿記載をそのまま公式仕様として採用しない。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/OLDPANN/status/2136354883833835773"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/model-serving/magnitude.dev-magnitude-benchmarks.md",
+      "summary": "ローカルでオープンモデルを実行するMagnitudeの、モデル別・ハードウェア別ベンチマークを参照するページ。"
     },
     {
       "name": "Maxwell-V1-Flash",
@@ -226233,6 +226534,37 @@
       "fetched_at": "2026-12-21T07:24:43.402262+00:00",
       "path": "entries/prompt-design/37800556-boop-product-story-skill.md",
       "summary": "作者の説明では、商品名から中国語の短編販促ストーリーの企画、人物の選択や感情の転換を含む脚本作成、特定の一場面の修正を依頼できる。11本の参考作品の対照分析と12類型の展開・演技例へのリンクがある。原動画は含まれない。"
+    },
+    {
+      "name": "小说写作工具箱（小説執筆ツールキット）",
+      "genre": "prompt-design",
+      "url": "https://github.com/brjs0027-coder/novel-writing-toolkit",
+      "repo": "brjs0027-coder/novel-writing-toolkit",
+      "license": "unknown",
+      "stars": 85,
+      "language": "unknown",
+      "created": "2026-12-12",
+      "updated": "2026-12-24",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 14,
+      "commit_cadence": "weekly",
+      "commits_90d": 14,
+      "size_kb": 375,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub API上で不明。投稿が述べるGeminiでの実践、Astra 6.3との比較、および5本のメモの内容は添付READMEでは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2133143860331381076"
+      ],
+      "fetched_at": "2026-12-26T03:15:17.360328+00:00",
+      "path": "entries/prompt-design/brjs0027-coder-novel-writing-toolkit.md",
+      "summary": "小説執筆向けのAI用Skillを提供。READMEでは、中国語・日本語の原稿レビュー用ツールで、二つの原文を段落ごとに比較しながら選択・修正すること、修正例から对白・テンポ・語彙の好みを抽出して次章の参考にすることを説明している。"
     },
     {
       "name": "Agente de vagas",
