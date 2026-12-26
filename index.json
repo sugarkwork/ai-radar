@@ -1,5 +1,5 @@
 {
-  "count": 9802,
+  "count": 9818,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -34023,6 +34023,37 @@
       "summary": "TypeScriptでAIエージェントの挙動、ツール利用、オーケストレーションをコードで定義できます。READMEは、逐次・並列・ループ・ルーティング型のワークフロー、MCPサーバー接続、Google Search・Google Maps・Vertex AI Search・URL contextの組み込みツール、開発用"
     },
     {
+      "name": "Golem",
+      "genre": "agent-framework",
+      "url": "https://github.com/golemcloud/golem",
+      "repo": "golemcloud/golem",
+      "license": "unknown",
+      "stars": 1547,
+      "language": "Rust",
+      "created": "2023-11-24",
+      "updated": "2026-12-26",
+      "forks": 216,
+      "open_issues": 99,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 809372,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある「モデル呼び出し、ツール呼び出し、HTTPリクエストを追記型oplogに記録」という詳細は、確認できたREADMEでは裏付けられません。READMEは中断後に記録済み結果を使って復旧すると説明しています。ライセンス本文は確認できず、ライセンス条件は不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132841079225692360"
+      ],
+      "fetched_at": "2026-12-26T08:32:41.204997+00:00",
+      "path": "entries/agent-framework/golemcloud-golem.md",
+      "summary": "アプリ、サービス、AIエージェントをWebAssembly VM上で動かすアプリケーションクラウド。durable actorやfunctionを使い、中断した処理を記録済みの結果から復旧するとREADMEは説明しています。"
+    },
+    {
       "name": "AgentQL",
       "genre": "agent-framework",
       "url": "https://github.com/tinyfish-io/agentql",
@@ -38933,6 +38964,37 @@
       "fetched_at": "2026-11-23T21:35:46Z",
       "path": "entries/agent-framework/qkal-canny.md",
       "summary": "Claude Code と Codex CLI のフックとして動き、コード編集の後にテスト・ビルド・lint・型チェックが一度も exit 0 で通っていない状態でエージェントが「完了」と報告すると、Stop をブロックして理由（変更ファイル、最後のコマンドと終了コード、何がチェックに数えるか）を返す。"
+    },
+    {
+      "name": "DreamVerse Harness",
+      "genre": "agent-framework",
+      "url": "https://github.com/fastvideo-project/dreamverse-harness",
+      "repo": "fastvideo-project/dreamverse-harness",
+      "license": "MIT",
+      "stars": 133,
+      "language": "TypeScript",
+      "created": "2026-09-24",
+      "updated": "2026-12-24",
+      "forks": 17,
+      "open_issues": 18,
+      "commits_30d": 16,
+      "commit_cadence": "weekly",
+      "commits_90d": 100,
+      "size_kb": 329364,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではresearch previewとされ、breaking changesの可能性が明記されています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Machinedelusion/status/2123983992823112042"
+      ],
+      "fetched_at": "2026-12-26T08:30:18.762887+00:00",
+      "path": "entries/agent-framework/fastvideo-project-dreamverse-harness.md",
+      "summary": "READMEの説明では、チャットで映画を説明すると、エージェントがストーリーの分解、キャラクターや場所の参照設定、各ショットのレンダリング、タイムライン編集を支援します。動画・画像・音声モデルはprovider pluginとして接続する構成です。"
     },
     {
       "name": "Echo",
@@ -53080,6 +53142,24 @@
       "path": "articles/2026-10-19-author-deepseek-v4.1-flash-1017.md"
     },
     {
+      "name": "DeepSeek-V4.1-Flash-1214 更新：並列ツール呼び出しとComputer Use",
+      "genre": "article",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値や処理時間の改善、3Dシーン再構成などの効果はDeepSeekによる報告で、独立検証は確認していない。THU-ResearchMathは非公開の65問セット。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/cutetoxicguy/status/2132921132105842953"
+      ],
+      "fetched_at": "2026-12-26T08:19:45.280151+00:00",
+      "path": "articles/2026-12-14-author-deepseek-v4.1-flash-1214-computer-use.md"
+    },
+    {
       "name": "DeepSeek-V4.1-FlashがローカルVLMでThree.jsの描画を自己確認した事例",
       "genre": "article",
       "url": "https://x.com/analogalok/status/2133189652370829714",
@@ -57855,6 +57935,24 @@
       "path": "articles/2026-11-17-author-how-to-make-an-ai-short-drama-series-full-guide.md"
     },
     {
+      "name": "How to Never Hit Your Grok Bot Limit Again (You're Wasting 80% of It)",
+      "genre": "article",
+      "url": "https://x.com/i/article/2132824043967356928",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「80%」の利用量削減や個別ユーザーの使用量に関する数値は著者の記事内の説明・例で、独立した実測として確認できていない。記事はxAIの資料や担当者の発言を根拠として挙げるが、今回確認できた記事ページでは対応する一次資料へのリンクや原文を検証できなかった。手順の実用性・再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xMortyx/status/2132840554379559324"
+      ],
+      "fetched_at": "2026-12-26T08:32:28.117640+00:00",
+      "path": "articles/2026-12-15-author-how-to-never-hit-your-grok-bot-limit-again-you-re-wasting-80-of-it.md"
+    },
+    {
       "name": "How to Run Muse Glimmer 1.5 30B Uncensored Locally: GGUF, Hardware and Benchmarks",
       "genre": "article",
       "url": "https://atomic.chat/blog/guides/how-to-run-muse-glimmer-1-5-30b-uncensored-locally",
@@ -58507,6 +58605,24 @@
       ],
       "fetched_at": "2026-12-25T07:15:05.054428+00:00",
       "path": "articles/2026-12-14-author-ibai-abad-waited-years-to-make-the-child-of-the-sea.md"
+    },
+    {
+      "name": "Ideogram 4.6・H3 Image・Qwen Image 2.1 の画像編集比較",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1ylefzd/ideogram_46_edit_vs_h3_image_edit_vs_qwen_image/",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "結果や速度の評価は投稿者の環境・設定に基づく報告で、独立した再現確認はない。投稿者はRTX 5090 1台で実行し、プロンプトはPastebin、ワークフローは投稿画像に含めたと述べている。ワークフローや条件を独立に検証できていないため、モデル間の一般的な優劣を示す結果とは扱えない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aiaicreate/status/2132864011003895951"
+      ],
+      "fetched_at": "2026-12-26T08:24:54.420261+00:00",
+      "path": "articles/2026-12-15-author-ideogram-4.6-h3-image-qwen-image-2.1.md"
     },
     {
       "name": "Ignite 2026: Microsoft AI Announces 7 New Models",
@@ -71344,6 +71460,24 @@
       "path": "articles/2026-12-18-author-transfer-files-with-connectors.md"
     },
     {
+      "name": "Treasures FinanceによるConvikのマルチチェーン対応紹介",
+      "genre": "article",
+      "url": "https://x.com/treasures_io/status/2132853418687615408",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "1,600超の銘柄・7発行元・6チェーンという数値、およびConvik側での実際の連携状況はTreasures Financeの投稿者による説明。公式ドキュメントでは複数の発行元・チェーンを扱う仕組みは確認できるが、この投稿の数値やConvikでの実装を独立に確認できていない。投資成績や戦略の有効性を示す情報でもない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/treasures_io/status/2132853418687615408"
+      ],
+      "fetched_at": "2026-12-26T08:26:25.013580+00:00",
+      "path": "articles/2026-12-15-author-treasures-finance-convik.md"
+    },
+    {
       "name": "Tree-Ising: Repairing Language Models with Bit-Level Ising Edits",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.14210",
@@ -83745,6 +83879,37 @@
       "last_release_at": "2026-11-23",
       "path": "entries/coding-agent/akitaonrails-ai-memory.md",
       "summary": "複数のコーディングエージェント、プロジェクト、マシンで共有する長期メモリを提供する。READMEによると、ライフサイクルフックで観測内容を取り込み、セッション終了時にMarkdownページへまとめ、次のセッションに要約を渡す。検索は全文、エンティティ、リンクを使い、ベクトル検索は任意。引き継ぎには担当者を持つ型付きプロ"
+    },
+    {
+      "name": "Playwright CLI with Skills",
+      "genre": "coding-agent",
+      "url": "https://github.com/microsoft/playwright-cli",
+      "repo": "microsoft/playwright-cli",
+      "license": "Apache-2.0",
+      "stars": 16217,
+      "language": "TypeScript",
+      "created": "2020-06-19",
+      "updated": "2026-12-21",
+      "forks": 1028,
+      "open_issues": 0,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 46,
+      "size_kb": 1286,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿が示す「10ステップでMCP約11.4万トークン、CLI約2.7万トークン」という比較値は、READMEでは確認できません。投稿の具体的な測定条件・再現性も不明です。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2132845131128860729"
+      ],
+      "fetched_at": "2026-12-26T08:30:43.556981+00:00",
+      "path": "entries/coding-agent/microsoft-playwright-cli.md",
+      "summary": "ブラウザーの起動・移動、クリックや入力、ページスナップショット取得、要素検索、JavaScript評価、スクリーンショットなどをCLIコマンドで実行できます。READMEは、ページ情報をモデル文脈へ強制的に読み込まないことをトークン効率上の特徴として説明しています。"
     },
     {
       "name": "Awesome Claude Skills",
@@ -129166,6 +129331,37 @@
       "summary": "ComfyUIで局所的な画像編集の変更領域を自動検出し、その外側と境界のブレンド領域以外の画素を参照画像から復元する。手動マスクは不要。continue_from_lastで直前の復元結果を次の編集に使用できる。"
     },
     {
+      "name": "PixelForge",
+      "genre": "image-gen",
+      "url": "https://github.com/SaChiaChe/pixelforge-plugin",
+      "repo": "SaChiaChe/pixelforge-plugin",
+      "license": "MIT",
+      "stars": 14,
+      "language": "Python",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 254,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "効果の説明と作例はREADME掲載者の主張であり、独立した実機検証は未確認。返信やスレッド全体の文脈も未取得。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132852932953391367"
+      ],
+      "fetched_at": "2026-12-26T08:27:17.379888+00:00",
+      "path": "entries/image-gen/sachiache-pixelforge-plugin.md",
+      "summary": "READMEでは、AI画像や写真を指定サイズのピクセル画像へ変換するCLI、プリセット・パレット・ディザリングの指定、スプライトシートのフレーム分割、画像へのピクセル編集を説明している。例として convert photo.jpg -o gb_64.png --preset photo --fit 64x64 --pa"
+    },
+    {
       "type": "repo",
       "name": "sepiablue-ai/ComfyUI-PH3-Manga",
       "genre": "image-gen",
@@ -151877,6 +152073,37 @@
       "summary": "1.58-bitモデル向けの推論フレームワークで、CPUとGPU向け最適化カーネルを提供するとREADMEは説明している。公式対応モデルとしてBitNet-b1.58-2B-4Tと2種の埋め込みモデルを掲載し、モデルごとのCPUアーキテクチャおよびI2_S/TL1/TL2カーネル対応表を示す。READMEはCPUでの速"
     },
     {
+      "name": "llmfit",
+      "genre": "model-serving",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "速度やメモリ適合性の値はREADME上では推定値として説明されている。ベンチマーク機能も記載されているが、個別環境での実測結果は未確認。",
+      "repo": "AlexsJones/llmfit",
+      "stars": 41971,
+      "forks": 2774,
+      "open_issues": 78,
+      "size_kb": 45680,
+      "language": "Rust",
+      "created": "2026-02-15",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/RoundtableSpace/status/2132940006578962510"
+      ],
+      "fetched_at": "2026-12-26T08:28:35.166171+00:00",
+      "path": "entries/model-serving/alexsjones-llmfit.md",
+      "summary": "CPU、システムRAM、GPU、VRAMなどを検出し、モデルのパラメーター数、コンテキスト長、量子化形式からメモリ使用量と速度を推定して、実行候補を提示する。TUI、Webダッシュボード、REST API、複数GPU、ローカルランタイム連携、クラスタ計画、ベンチマーク機能もREADMEに記載されている。"
+    },
+    {
       "name": "SGLang",
       "genre": "model-serving",
       "url": "https://github.com/sgl-project/sglang",
@@ -165733,6 +165960,24 @@
       "summary": "公式モデルカードは、Sico-GUI-4Bをスクリーンショットと自然言語の指示を入力し、タップ・入力・スクロール・画面遷移などの構造化アクションを出力するAndroid向けマルチモーダルGUIエージェントと説明している。出力座標はスクリーンショットに対し0〜1000に正規化される。"
     },
     {
+      "name": "SoloSpec: Turning Any LLM into Its Own Diffusion Drafter",
+      "genre": "model-serving",
+      "url": "https://nvlabs.github.io/SoloSpec/",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の比較値は、公式資料ではRTX PRO 6000・Qwen3.8-27B (NVFP4) などの条件付き評価として示されている。別GPUや推論エンジンで同じ速度になるとは限らない。記事・READMEの記載を独立実測したものではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2132966963051896849"
+      ],
+      "fetched_at": "2026-12-26T08:19:40.859043+00:00",
+      "path": "articles/2026-12-14-author-solospec-turning-any-llm-into-its-own-diffusion-drafter.md"
+    },
+    {
       "name": "Step 5 Preview",
       "genre": "model-serving",
       "url": "https://huggingface.co/stepfun-ai/Step-5-Preview",
@@ -174652,6 +174897,37 @@
       "summary": "プロセス、ポート、コンテナ、ファイルをPIDに結び付け、起動までの親子関係や、サービス・コンテナ・シェルなどの管理コンテキストを調べる。人向けレポート、JSON出力、対話型TUIを提供するとREADMEは説明している。"
     },
     {
+      "name": "WinBoat",
+      "genre": "other",
+      "url": "https://github.com/winboat-org/winboat",
+      "repo": "winboat-org/winboat",
+      "license": "MIT",
+      "stars": 23636,
+      "language": "TypeScript",
+      "created": "2025-04-04",
+      "updated": "2026-10-04",
+      "forks": 785,
+      "open_issues": 344,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 17356,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはベータ版で不具合が起こり得ると説明している。Docker Desktopは非対応。投稿にある「タスクバーへ固定」はREADMEで確認できなかったため、掲載情報として採用していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2123993555710759159"
+      ],
+      "fetched_at": "2026-12-26T08:22:21.933988+00:00",
+      "path": "entries/other/winboat-org-winboat.md",
+      "summary": "READMEによると、WindowsをDockerまたはPodmanコンテナ内のVMとして実行し、FreeRDPとWindows RemoteAppプロトコルを使って個別アプリをLinuxのウィンドウとして表示する。完全なWindowsデスクトップにもアクセスでき、ホームディレクトリをWindows側にマウントしてファ"
+    },
+    {
       "name": "Renovate",
       "genre": "other",
       "url": "https://github.com/renovatebot/renovate",
@@ -178785,6 +179061,37 @@
       "fetched_at": "2026-12-24T19:45:24.877905+00:00",
       "path": "entries/other/google-or-tools.md",
       "summary": "組合せ最適化のためのソフトウェア群。公式READMEはCP-SATを含む制約プログラミングソルバー、線形計画ソルバー、ナップサックや経路探索などのアルゴリズムを挙げている。投稿者は、ゲーム面の空間占有・障害物・クリア条件を数理制約にし、CP-SATで解のない面を検査する使い方を提案している。"
+    },
+    {
+      "name": "openage",
+      "genre": "other",
+      "url": "https://github.com/SFTtech/openage",
+      "repo": "SFTtech/openage",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると現時点でゲームプレイは基本的に機能しない。プレイにはAoE 1/2の原作またはDefinitive Editionが必要で、原作の音声・画像素材は同梱されない。 GitHub APIでライセンスを確認できていません。",
+      "stars": 14713,
+      "forks": 1303,
+      "open_issues": 209,
+      "size_kb": 19746,
+      "language": "Python",
+      "created": "2013-11-03",
+      "updated": "2026-12-23",
+      "archived": false,
+      "commits_30d": 12,
+      "commits_90d": 100,
+      "commit_cadence": "weekly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2123997332286972262"
+      ],
+      "fetched_at": "2026-12-26T08:26:40.850155+00:00",
+      "path": "entries/other/sfttech-openage.md",
+      "summary": "Genie Engineのクローンを目指すエンジン。nyan形式による改造、統合PythonコンソールとAPI、PythonでのAIスクリプトをプロジェクトの目標として掲げている。READMEでは現在のゲームプレイは基本的に機能しないと説明されている。"
     },
     {
       "name": "Hacker101",
@@ -222641,6 +222948,37 @@
       "summary": "自然文で希望する基板を説明し、設計エージェントが要件を確認して、実在するJLCPCB部品とKiCadフットプリントを使った回路図・基板を作成するとREADMEは説明している。TraceMakerによる配置・配線、KiCad DRC、ngspiceシミュレーション、部品・基板・送料の見積もり、FreeCADによる3Dプリ"
     },
     {
+      "name": "Worldsmith",
+      "genre": "other",
+      "url": "https://github.com/ovidiuvio/worldsmith",
+      "repo": "ovidiuvio/worldsmith",
+      "license": "MIT",
+      "stars": 35,
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "updated": "2026-12-22",
+      "forks": 6,
+      "open_issues": 1,
+      "commits_30d": 19,
+      "commit_cadence": "weekly",
+      "commits_90d": 19,
+      "size_kb": 57115,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能・種類数・動画レンダリングの説明はREADME記載に基づき、独立した動作確認はしていない。デスクトップGPU上でWebGL2とEXT_color_buffer_floatが必要。READMEではWindows、Linux、Safari、スマートフォン、弱いGPU、およびChrome以外での動画記録は未テストとされている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/nagi_aiwatch/status/2132850742629474605"
+      ],
+      "fetched_at": "2026-12-26T08:28:50.520627+00:00",
+      "path": "entries/other/ovidiuvio-worldsmith.md",
+      "summary": "READMEによると、ブラウザー上でシード指定により惑星・ガス巨星・恒星系などを手続き生成して表示する。101種類のワールド、外観や色の変更、数百の調整項目、設定を含む共有リンクが説明されている。カメラ飛行、HUD、音楽付きのフレーム単位レンダリング機能もREADMEで紹介されている。"
+    },
+    {
       "name": "DeskLoaf",
       "genre": "other",
       "url": "https://github.com/freakme83/deskloaf",
@@ -239836,6 +240174,37 @@
       "summary": "ノードや辺を持つ無限キャンバスを交換するJSON Canvasのオープン形式。"
     },
     {
+      "name": "LLM-for-Zotero",
+      "genre": "rag",
+      "url": "https://github.com/yilewang/llm-for-zotero",
+      "repo": "yilewang/llm-for-zotero",
+      "license": "AGPL-3.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文にあるAgent Modeの「undo」は、確認したREADMEでは根拠を確認できないため未確認。READMEの機能説明は作者による記述で、独立した実機検証ではない。",
+      "stars": 3819,
+      "forks": 234,
+      "open_issues": 231,
+      "size_kb": 429174,
+      "language": "TypeScript",
+      "created": "2026-01-29",
+      "updated": "2026-12-24",
+      "archived": false,
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/hsianghui/status/2132857389477142694"
+      ],
+      "fetched_at": "2026-12-26T08:25:30.238346+00:00",
+      "path": "entries/rag/yilewang-llm-for-zotero.md",
+      "summary": "公式READMEによると、ZoteroのPDFリーダー内で現在の論文、選択テキスト、図、スクリーンショット、追加ファイルについて質問・要約でき、回答の引用から元の箇所へ移動できる。回答や会話、研究ノートをZoteroのノートやローカルのMarkdownフォルダーへ保存できる。Agent Modeには、ライブラリ内の検索"
+    },
+    {
       "name": "Open Ontologies",
       "genre": "rag",
       "url": "https://github.com/fabio-rovai/open-ontologies",
@@ -246826,6 +247195,27 @@
       "fetched_at": "2026-12-25T08:13:10Z",
       "path": "models/tts-audio/edgeinstant-edgein-omni-2b.md",
       "summary": "テキスト・音声・画像・動画を入力し、テキストや音声を出力するモデル。公式READMEでは、発話中も入力を処理する全二重会話と音声セッション中のツール呼び出しを説明している。"
+    },
+    {
+      "name": "ElevenLabs",
+      "genre": "tts-audio",
+      "url": "https://elevenlabs.io/",
+      "pricing": "freemium",
+      "pricing_detail": "Freeは月10,000 credits。Starterは通常月額$6で、Instant Voice Cloningを含む。公式ページに初月$1の表示あり。Professional Voice CloningはCreator以上。",
+      "signup_required": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「任意の声を5秒で模倣」という投稿の表現は確認できない。公式料金ページではInstant Voice CloningはStarter以上、Professional Voice CloningはCreator以上と案内されている。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Arina_sharmi/status/2123970424820388214"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/tts-audio/elevenlabs.io-elevenlabs.md",
+      "summary": "テキスト読み上げ、音声制作、ボイスクローニングなどを提供するAI音声サービス。"
     },
     {
       "name": "Fish Audio Automatic Turn Detection Technical Report",
@@ -257083,6 +257473,37 @@
       "fetched_at": "2026-12-17T05:26:17.904972+00:00",
       "path": "entries/video-gen/mohcen56-ytb-edit-kit.md",
       "summary": "READMEでは、音声ナレーションとスクリーンショットや動画素材を渡し、発話に合わせて編集するツール群として説明されている。各ショットの静止画で構成を確認・修正してからHyperFramesでレンダリングし、生成フレームと音声を確認する手順が記載されている。字幕ファイル（SRT・ASS）の生成にも対応するとREADME"
+    },
+    {
+      "name": "AI Video Production Editor",
+      "genre": "video-gen",
+      "url": "https://github.com/LudwigKienle/ai-video-production-editor",
+      "repo": "LudwigKienle/ai-video-production-editor",
+      "language": "TypeScript",
+      "updated": "2026-12-23",
+      "commit_cadence": "daily",
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にあるローカルモデルのワークフローは、確認できたREADME本文では詳細を確認できません。READMEは「local-first」と説明していますが、ローカルでの生成機能や対応モデルまでは確認できません。",
+      "stars": 230,
+      "forks": 52,
+      "open_issues": 7,
+      "size_kb": 82708,
+      "created": "2026-05-03",
+      "license": "GPL-3.0",
+      "commits_30d": 70,
+      "commits_90d": 100,
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Chenfacai0/status/2123997834420658568"
+      ],
+      "fetched_at": "2026-12-26T08:27:37.093062+00:00",
+      "path": "entries/video-gen/ludwigkienle-ai-video-production-editor.md",
+      "summary": "READMEでは、脚本から監督パス、ストーリーボード、撮影、レビュー、編集、カラー、書き出しまでを一つのプロジェクトで扱う制作アプリと説明されています。脚本から登場人物・場所・小道具を抽出し、ショットリスト作成、生成モデルの選択、連続性レビュー、撮り直しキュー、タイムライン編集に進む流れが記載されています。3Dプレビズ"
     },
     {
       "repo": "wj-sidiss/otopilot",
