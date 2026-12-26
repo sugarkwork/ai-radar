@@ -1,5 +1,5 @@
 {
-  "count": 9280,
+  "count": 9287,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -57410,6 +57410,24 @@
       "path": "articles/2026-12-17-author-llmo-ai-llms.txt-ai-robots.txt-5.md"
     },
     {
+      "name": "LLMs are not superhuman at reading and writing neural network weights",
+      "genre": "article",
+      "url": "https://www.seangoedecke.com/llms-are-not-superhuman-at-reading-and-writing-neural-network-weights/",
+      "published": "2026-11-03",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Qwenのループ解消や32k超の数学タスクへの効果は記事内で著者が紹介する結果であり、この記事だけでは独立に検証されていない。記載の分析・調整手順の実用性と再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123764909301248499"
+      ],
+      "fetched_at": "2026-12-26T00:16:12.843699+00:00",
+      "path": "articles/2026-11-03-author-llms-are-not-superhuman-at-reading-and-writing-neural-network-weights.md"
+    },
+    {
       "name": "LLMs を用いたブラックボックス最適化手法における事前情報の影響",
       "genre": "article",
       "url": "https://zenn.dev/exwzd/articles/20261213_llm_bbo_prior_info",
@@ -83697,6 +83715,37 @@
       "type": "repo",
       "path": "entries/coding-agent/oh-my-mermaid-oh-my-mermaid.md",
       "summary": "AI エージェントにコードベースを読ませ、**アーキテクチャ図**を Mermaid で書かせる。エージェント側では /omm-scan を呼ぶ。"
+    },
+    {
+      "name": "input-otp",
+      "genre": "coding-agent",
+      "url": "https://github.com/guilhermerodz/input-otp",
+      "repo": "guilhermerodz/input-otp",
+      "license": "MIT",
+      "stars": 3398,
+      "language": "JavaScript",
+      "created": "2024-02-13",
+      "updated": "2026-09-10",
+      "forks": 102,
+      "open_issues": 17,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3698,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2135953856253284813"
+      ],
+      "fetched_at": "2026-12-26T00:15:43.795780+00:00",
+      "path": "entries/coding-agent/guilhermerodz-input-otp.md",
+      "summary": "ReactでOTP入力欄を組み立てるコンポーネント。実際のテキスト入力は1つに保ち、render propが受け取るslot情報から表示を作る。READMEはSMS autofill、スクリーンリーダー、貼り付け、フォーム連携などを機能として説明している。"
     },
     {
       "name": "claude-tap",
@@ -163287,6 +163336,37 @@
       "summary": "READMEによると、プロンプトを指定してWebページやXML、HTML、JSON、Markdownなどの文書から情報を抽出できる。SmartScraperGraphは単一ページ、SearchGraphは検索結果の複数ページを対象とする。複数ソース用のパイプラインや、音声ファイル・Pythonスクリプトを生成するパイプ"
     },
     {
+      "name": "Floating UI",
+      "genre": "other",
+      "url": "https://github.com/floating-ui/floating-ui",
+      "repo": "floating-ui/floating-ui",
+      "license": "MIT",
+      "stars": 33098,
+      "language": "TypeScript",
+      "created": "2016-03-29",
+      "updated": "2026-12-18",
+      "forks": 1785,
+      "open_issues": 59,
+      "commits_30d": 12,
+      "commit_cadence": "weekly",
+      "commits_90d": 27,
+      "size_kb": 42208,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿に列挙された10種類のコンポーネントがこのリポジトリで個別に提供されるかは、添付READMEから確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2135953856253284813"
+      ],
+      "fetched_at": "2026-12-26T00:18:22.313716+00:00",
+      "path": "entries/other/floating-ui-floating-ui.md",
+      "summary": "ツールチップ、ポップオーバー、ドロップダウンなどのフローティング要素を、別の要素にアンカーして配置するためのライブラリ。画面端での衝突を避ける配置機能があり、React向けにはアクセシブルな操作を組み合わせるためのフックとコンポーネントも提供するとREADMEに記載されている。"
+    },
+    {
       "name": "SigNoz",
       "genre": "other",
       "url": "https://github.com/SigNoz/signoz",
@@ -166592,6 +166672,37 @@
       "fetched_at": "2026-12-24T23:45:41.233935+00:00",
       "path": "entries/other/astral-sh-ty.md",
       "summary": "Pythonコードの型チェックを行い、診断を提示する。Language Serverはコードナビゲーション、補完、コードアクション、自動import、inlay hints、ホバー時のヘルプなどを提供し、VS Code・PyCharm・Neovim等のエディター連携が案内されている。"
+    },
+    {
+      "name": "KaTeX",
+      "genre": "other",
+      "url": "https://github.com/KaTeX/KaTeX",
+      "repo": "KaTeX/KaTeX",
+      "license": "MIT",
+      "stars": 20638,
+      "language": "TypeScript",
+      "created": "2013-07-05",
+      "updated": "2026-12-25",
+      "forks": 1378,
+      "open_issues": 417,
+      "commits_30d": 17,
+      "commit_cadence": "weekly",
+      "commits_90d": 34,
+      "size_kb": 94632,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136417633658642618"
+      ],
+      "fetched_at": "2026-12-26T00:03:34.595471+00:00",
+      "path": "entries/other/katex-katex.md",
+      "summary": "TeX数式をWeb向けに描画するJavaScriptライブラリ。DOM要素へ描画するkatex.renderと、サーバー側レンダリング向けにHTML文字列を生成するkatex.renderToStringを提供します。"
     },
     {
       "name": "iDroid",
@@ -170055,6 +170166,37 @@
       "summary": "READMEによると、Vue、React、SolidなどのJavaScriptアプリに滑らかな画面遷移を追加するユーティリティ。"
     },
     {
+      "name": "Shiki",
+      "genre": "other",
+      "url": "https://github.com/shikijs/shiki",
+      "repo": "shikijs/shiki",
+      "license": "MIT",
+      "stars": 13991,
+      "language": "TypeScript",
+      "created": "2018-10-29",
+      "updated": "2026-12-23",
+      "forks": 645,
+      "open_issues": 25,
+      "commits_30d": 50,
+      "commit_cadence": "daily",
+      "commits_90d": 71,
+      "size_kb": 17751,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136417633658642618"
+      ],
+      "fetched_at": "2026-12-26T00:01:31.269070+00:00",
+      "path": "entries/other/shikijs-shiki.md",
+      "summary": "TextMate文法に基づく構文ハイライトを提供する。READMEはShikiを構文ハイライト用ライブラリと説明している。"
+    },
+    {
       "name": "Nakama",
       "genre": "other",
       "url": "https://github.com/heroiclabs/nakama",
@@ -172294,6 +172436,37 @@
       "fetched_at": "2026-11-13T06:25:29.472768+00:00",
       "path": "entries/other/nexmoe-vidbee.md",
       "summary": "動画・音声を対応サイトからダウンロードするか、ローカルファイルを取り込み、文字起こしを検索可能なライブラリとして管理するデスクトップアプリ。READMEでは、ローカル音声認識、話者ラベル、タイムスタンプ再生、要約・翻訳・質問などのAI処理、ダウンロードキュー、RSS購読、形式やメタデータの設定を説明している。"
+    },
+    {
+      "name": "react-dropzone",
+      "genre": "other",
+      "url": "https://github.com/react-dropzone/react-dropzone",
+      "repo": "react-dropzone/react-dropzone",
+      "license": "MIT",
+      "stars": 11119,
+      "language": "TypeScript",
+      "created": "2014-09-27",
+      "updated": "2026-12-23",
+      "forks": 810,
+      "open_issues": 11,
+      "commits_30d": 26,
+      "commit_cadence": "daily",
+      "commits_90d": 84,
+      "size_kb": 6809,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "自然言語の対応範囲と日本語対応はREADMEで確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2135953856253284813"
+      ],
+      "fetched_at": "2026-12-26T00:18:02.803915+00:00",
+      "path": "entries/other/react-dropzone-react-dropzone.md",
+      "summary": "ReactでHTML5準拠のファイル用ドラッグ＆ドロップ領域を作成できる。hookまたはラッパーコンポーネントを使い、受け入れたファイルをコールバックで受け取れる。"
     },
     {
       "name": "BASIC Computer Games",
@@ -188701,6 +188874,37 @@
       "fetched_at": "2026-11-24T00:31:01.731872+00:00",
       "path": "entries/other/eloialonso-diamond.md",
       "summary": "READMEによると、DIAMONDは拡散モデルの世界モデル内で強化学習エージェントを学習する仕組みです。Atariの事前学習済み世界モデルと方策を試せます。また、CSGOの世界モデルを試す手順も記載されています。"
+    },
+    {
+      "name": "react-medium-image-zoom",
+      "genre": "other",
+      "url": "https://github.com/rpearce/react-medium-image-zoom",
+      "repo": "rpearce/react-medium-image-zoom",
+      "stars": 2125,
+      "forks": 100,
+      "open_issues": 1,
+      "size_kb": 136006,
+      "language": "TypeScript",
+      "created": "2016-07-13",
+      "updated": "2026-12-25",
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "commits_30d": 45,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136417633658642618"
+      ],
+      "fetched_at": "2026-12-26T00:11:48.467563+00:00",
+      "path": "entries/other/rpearce-react-medium-image-zoom.md",
+      "summary": "Reactの画像などをクリックして拡大表示する機能を提供する。READMEには<img>、<picture>、<figure>、SVG、background-imageを使った要素への対応、拡大時のカスタムモーダル、制御コンポーネント、スワイプによる縮小、アクセシビリティ対応が記載されている。"
     },
     {
       "name": "TurtleBot3",
