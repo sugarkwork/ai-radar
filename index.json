@@ -1,5 +1,5 @@
 {
-  "count": 10295,
+  "count": 10305,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -28142,6 +28142,37 @@
       "summary": "READMEはStagehandをブラウザーエージェント向けSDKと説明し、observe()による要素の観察、act()による操作、extract()によるスキーマ検証付きデータ抽出の例を掲載している。ログイン後に請求ページを開き、請求書データを抽出する例もある。元投稿にあるウェブサイトのテスト、アクセシビリティ検査"
     },
     {
+      "name": "Dapr",
+      "genre": "agent-framework",
+      "url": "https://github.com/dapr/dapr",
+      "repo": "dapr/dapr",
+      "license": "Apache-2.0",
+      "stars": 26270,
+      "language": "Go",
+      "created": "2019-06-19",
+      "updated": "2026-12-23",
+      "forks": 2204,
+      "open_issues": 526,
+      "commits_30d": 54,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 219959,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136819507733598261"
+      ],
+      "fetched_at": "2026-12-26T14:23:34.554239+00:00",
+      "path": "entries/agent-framework/dapr-dapr.md",
+      "summary": "Daprは分散アプリケーション、ワークフロー、AIエージェント向けのランタイム。公式READMEによると、ワークフローの進行状況を永続化し、プロセスのクラッシュやPod・ノードの再起動後に未完了の次のステップから再開する。ワークフローパターン、耐久タイマー、再試行ポリシー、子ワークフロー、実行中インスタンスのバージョニ"
+    },
+    {
       "name": "Activepieces",
       "genre": "agent-framework",
       "url": "https://github.com/activepieces/activepieces",
@@ -31155,6 +31186,35 @@
       "summary": "公式READMEによると、PythonからClaude Codeを問い合わせる非同期API query() と、双方向の対話に加えてカスタムツールやフックを扱う ClaudeSDKClient を利用できます。Python関数をインプロセスのMCPサーバーとして登録する例や、ツール実行前にコマンドを判定するフックの例も"
     },
     {
+      "name": "Hatchet",
+      "genre": "agent-framework",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "repo": "hatchet-dev/hatchet",
+      "stars": 8508,
+      "forks": 574,
+      "open_issues": 55,
+      "size_kb": 255135,
+      "language": "Go",
+      "created": "2023-12-15",
+      "updated": "2026-12-24",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 100,
+      "commits_90d": 100,
+      "commit_cadence": "daily",
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136819507733598261"
+      ],
+      "fetched_at": "2026-12-26T14:23:48.612664+00:00",
+      "path": "entries/agent-framework/hatchet-dev-hatchet.md",
+      "summary": "バックグラウンドタスクやAIエージェント、長時間ワークフローの実行を管理する。READMEには、タスクの自動リトライ、将来時刻のスケジュール、イベント・Webhook起動、失敗から回復できるdurable tasks、DAG、監視・ログ機能が挙げられている。これらは公式READMEの機能説明であり、ここでは独立した実機"
+    },
+    {
       "name": "MiroThinker",
       "genre": "agent-framework",
       "url": "https://github.com/MiroMindAI/MiroThinker",
@@ -32116,6 +32176,37 @@
       "summary": "コマンドライン Agent（Claude Code、Codex など）を**常駐させて自分で仕事を拾わせる**ための軽量な中台。ターミナルを開いていない間も、キューに積まれた仕事を順に処理する。"
     },
     {
+      "name": "Inngest",
+      "genre": "agent-framework",
+      "url": "https://github.com/inngest/inngest",
+      "repo": "inngest/inngest",
+      "license": "unknown",
+      "stars": 6153,
+      "language": "Go",
+      "created": "2021-06-07",
+      "updated": "2026-12-26",
+      "forks": 423,
+      "open_issues": 281,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 541533,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは機能を説明する公式資料であり、ここに記した効果は独立した実機検証結果ではない。リポジトリのライセンスは取得済み情報でunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136819507733598261"
+      ],
+      "fetched_at": "2026-12-26T14:23:48.943875+00:00",
+      "path": "entries/agent-framework/inngest-inngest.md",
+      "summary": "イベント、Cronスケジュール、Webhookをトリガーに durable functions を実行する。関数内の steps は失敗時の自動リトライを構成でき、同時実行数やレート制御などのフロー制御も設定できる。READMEの説明に基づく機能紹介で、独立した性能・信頼性の検証ではない。"
+    },
+    {
       "name": "PaperOrchestra",
       "genre": "agent-framework",
       "url": "https://github.com/google-research/paper-orchestra",
@@ -32969,6 +33060,37 @@
       "fetched_at": "2026-12-21T19:12:51.046924+00:00",
       "path": "entries/agent-framework/lymvista-deskdive.md",
       "summary": "公式READMEでは、画面の観察、ポインターとキーボードの操作、クリック透過オーバーレイを提供すると説明されています。スタンドアロンUI、コーディングエージェント向けMCP、CLIおよびローカルACPの利用モードが記載されています。これらはREADME上の機能説明です。"
+    },
+    {
+      "name": "Restate",
+      "genre": "agent-framework",
+      "url": "https://github.com/restatedev/restate",
+      "repo": "restatedev/restate",
+      "license": "unknown",
+      "stars": 4877,
+      "language": "Rust",
+      "created": "2023-01-04",
+      "updated": "2026-12-24",
+      "forks": 274,
+      "open_issues": 552,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 126662,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスは取得情報で不明です。READMEにはライセンス条件の記載がありません。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/AKhomssi/status/2136819507733598261"
+      ],
+      "fetched_at": "2026-12-26T14:23:30.536792+00:00",
+      "path": "entries/agent-framework/restatedev-restate.md",
+      "summary": "分散型の耐障害性アプリケーションを構築するための機能を提供するとREADMEは説明しています。用途としてDurable AI Agents、コードとして記述するワークフロー、マイクロサービスのオーケストレーション、イベント処理、非同期タスクなどを挙げています。"
     },
     {
       "name": "kagent",
@@ -70475,6 +70597,24 @@
       "path": "articles/2026-12-11-author-risc-3d-reconstructing-interactive-3d-scenes-from-real-world-captures.md"
     },
     {
+      "name": "RK1828 Multi-Card Cascade: Deploying a 27B LLM at the Edge",
+      "genre": "article",
+      "url": "https://community.t-firefly.com/en/eco-software/rk1828-27b",
+      "published": "2026-11-16",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値は記事がRockchip公式テストとして掲載した値で、ここでは独立再測定していない。記事に示す構成・数値の実用環境での再現性は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2136697682144182617"
+      ],
+      "fetched_at": "2026-12-26T14:33:41.714833+00:00",
+      "path": "articles/2026-11-16-author-rk1828-multi-card-cascade-deploying-a-27b-llm-at-the-edge.md"
+    },
+    {
       "name": "RLVR²: Reinforcement Learning with Verifiable Rubric-based Ranking",
       "genre": "article",
       "url": "https://arxiv.org/abs/2609.23457",
@@ -81701,6 +81841,24 @@
       ],
       "fetched_at": "2026-12-19T06:21:37.764884+00:00",
       "path": "articles/2026-11-15-author-50-ai.md"
+    },
+    {
+      "name": "政治資金収支報告書の点検システムの作り方｜AIに判定させない・条文は e-Gov と突き合わせる・作成ソフトの XML まで",
+      "genre": "article",
+      "url": "https://exbridge.jp/vibeblog/2026-12-26-seiji-shikin-shuushi-houkokusho-tenken-system.html",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "総務省の作成ソフトへのXML取り込みは実物で未確認と記事に明記されている。政治団体区分の番号の一部も様式の並び順から推定したとのこと。銀行各社の実際のCSVでの確認、手書き領収書やかすれた感熱紙の読み取りも未確認。これらは著者の記載に基づく情報で、独立実測ではない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2136734680687010008"
+      ],
+      "fetched_at": "2026-12-26T14:30:03.085720+00:00",
+      "path": "articles/2026-12-26-author-ai-e-gov-xml.md"
     },
     {
       "name": "数学の勉強のKnowledge Tracingと個人別ロードマップの検証",
@@ -115969,6 +116127,24 @@
       "fetched_at": "2026-12-25T06:52:17Z",
       "path": "models/coding-agent/bartowski-radixark_daisyrose-27b-gguf.md",
       "summary": "RadixArkのDaisyRose-27Bをローカル推論向けにGGUF量子化した配布物。テキスト生成、ツール呼び出し形式の出力、対応する画像プロジェクターを使用した画像入力を扱えると配布者は説明している。MTP層も収録されている。"
+    },
+    {
+      "name": "Replica Skillとは｜Claudeの11個のスキルを最後まで動かした結果と、日本語で使うときの注意",
+      "genre": "coding-agent",
+      "url": "https://www.exdirect.net/mind/replica-skill",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "対象記事本文は取得できず、記事が述べる実行結果や日本語利用時の注意点は未確認。公式READMEにはClaude Codeプラグイン導入手順が掲載されている一方、2026年10月30日付の公開Issueには当時のプラグイン導入がスキルを読み込めず、手動コピーが回避策だったとの報告がある。記事でプラグイン導入を案内する場合は、この報告と対象版を確認すること。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/xb_bittensor/status/2136636062806286683"
+      ],
+      "fetched_at": "2026-12-26T14:26:23.141968+00:00",
+      "path": "articles/2026-12-25-author-replica-skill-claude-11.md"
     },
     {
       "name": "Replit",
@@ -166731,6 +166907,37 @@
       "summary": "通常のCPU搭載PCをネットワークでリング状に連携し、Qwen3.6-35B-A3Bを実行します。リング構成の管理、チャットインターフェース、OpenAI互換インターフェース経由のコーディングエージェントを備えます。READMEでは、現時点で動作するモデルはQwen3.6-35B-A3Bと説明されています。"
     },
     {
+      "name": "SLIM-ARC",
+      "genre": "model-serving",
+      "url": "https://github.com/Nexa-Language/SLIM-ARC",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能値はリポジトリ作者がREADMEで報告したもの。READMEは同一モデル、prompt、pp/tg、キャッシュ状態、資源制約での再現が必要と説明しているが、ここではリンク先の実験記録や実機動作を独立確認していない。投稿の「48.41GBモデル」の容量はREADMEの該当箇所で確認できない。",
+      "repo": "Nexa-Language/SLIM-ARC",
+      "stars": 24,
+      "forks": 8,
+      "open_issues": 0,
+      "size_kb": 298141,
+      "language": "Python",
+      "created": "2026-06-21",
+      "updated": "2026-08-22",
+      "archived": false,
+      "license": "Apache-2.0",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/crazyMLguy/status/2136695633331568980"
+      ],
+      "fetched_at": "2026-12-26T14:34:16.118564+00:00",
+      "path": "entries/model-serving/nexa-language-slim-arc.md",
+      "summary": "メモリ制約のある端末でMoE大規模言語モデルを推論するためのランタイム。READMEはmmapによるオンデマンド読み込み、段階に応じたページアクセス、MoE専門家の予測・回収、圧力を考慮した常駐管理、重みとKV cacheの資源予算調整を説明している。"
+    },
+    {
       "name": "baremetal.llm",
       "genre": "model-serving",
       "url": "https://github.com/quanliew28/baremetal.llm",
@@ -180455,6 +180662,37 @@
       "fetched_at": "2026-12-23T03:19:20.070428+00:00",
       "path": "entries/other/xai-org-x-algorithm.md",
       "summary": "READMEによると、XのFor Youフィードで投稿候補を取得し、ランキングし、表示可否をフィルタリングするコードを公開している。ランキングは閲覧者の最近の反応履歴などを入力として投稿ごとの反応確率を予測し、重みを用いてスコア化する。"
+    },
+    {
+      "name": "NGINX",
+      "genre": "other",
+      "url": "https://github.com/nginx/nginx",
+      "repo": "nginx/nginx",
+      "license": "BSD-2-Clause",
+      "stars": 34666,
+      "language": "C",
+      "created": "2015-06-23",
+      "updated": "2026-12-25",
+      "forks": 8437,
+      "open_issues": 575,
+      "commits_30d": 42,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 77182,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿にある個別リリース日と更新間隔は、添付READMEでは確認できない。Windows版はREADMEで開発・テスト用途のProof-of-Concept段階とされている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Ryrenz/status/2124165957065044167"
+      ],
+      "fetched_at": "2026-12-26T14:33:58.453461+00:00",
+      "path": "entries/other/nginx-nginx.md",
+      "summary": "Webサーバー、ロードバランサー、リバースプロキシ、APIゲートウェイ、コンテンツキャッシュとして利用できる。機能はモジュールで構成され、静的または動的モジュールとして組み込める。"
     },
     {
       "name": "shadPS4",
@@ -237216,6 +237454,37 @@
       "fetched_at": "2026-12-05T15:17:52.130859+00:00",
       "path": "entries/other/arttemiiss-aurora-farm-watchface.md",
       "summary": "作者のREADMEによると、45秒周期で昼夜が切り替わるアニメーションを表示する。昼は小屋から出た少年が木を切り、夜はオーロラや星、羊と狼の場面が描かれる。時刻・日付、歩数と目標に応じた表示、Samsung Healthの睡眠表示設定、目標達成時の花火、低バッテリー時の表示変化、羊や小屋をタップした際の反応も説明されて"
+    },
+    {
+      "name": "LastPixel",
+      "genre": "other",
+      "url": "https://github.com/hader-oss/lastpixel",
+      "repo": "hader-oss/lastpixel",
+      "license": "MIT",
+      "stars": 5,
+      "language": "JavaScript",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 3,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 17958,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ner0__chan/status/2136820776380879122"
+      ],
+      "fetched_at": "2026-12-26T14:21:37.780171+00:00",
+      "path": "entries/other/hader-oss-lastpixel.md",
+      "summary": "HTMLデッキ上で要素の移動・グループ化・整列、色の置換、テキストや画像の追加、スライドの並べ替え・複製・削除、全画面表示、編集内容のHTMLへの保存ができるとREADMEに記載。PowerPoint、Keynote、PDFは非対応。"
     },
     {
       "name": "Mini Racing",
