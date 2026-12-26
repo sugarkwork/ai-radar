@@ -2,13 +2,13 @@
 
 全件の一覧。README には件数のみを載せている。
 
-収録 9304 件 — リポジトリ 6117, リンク集 231, 記事 2311, モデル 626, プロンプト 19 / ⚑ 要確認 7900 件
+収録 9306 件 — リポジトリ 6118, リンク集 231, 記事 2312, モデル 626, プロンプト 19 / ⚑ 要確認 7902 件
 
-## リポジトリ（6117）
+## リポジトリ（6118）
 
 ★=スター / fork=フォーク / 更新頻度=直近30日のコミット数から判定（毎日・週次・月次・停滞） / 30日commit=直近30日（最大100件まで計測） / 最終push=上流の最終push日 / 取得=GitHub API から取得した日 / 記録更新=このエントリの最終更新日
 
-### その他（1928）
+### その他（1929）
 
 | 名前 | ★ | fork | 更新頻度 | 30日commit | 最終push | 取得 | 記録更新 | ライセンス |
 |---|---:|---:|---|---:|---|---|---|---|
@@ -1532,6 +1532,7 @@
 | [UiUi](entries/other/ktiays-uiui.md) ⚑ | 260 | 13 | 月次 | 2 | 2026-12-22 | 2026-12-22 | 2026-12-26 | MIT |
 | [World of Oldcraft: The Broken Sky](entries/other/witnesstodark-broken-sky.md) | 260 | 97 | 月次 | 3 | 2026-12-16 | 2026-12-21 | 2026-12-26 | MIT |
 | [ah-douyin-clean-downloader](entries/other/ahang008-ah-douyin-clean-downloader.md) ⚑ | 260 | 41 | 月次 | 0 | 2026-11-14 | 2026-12-23 | 2026-12-26 | unknown |
+| [Pokémon Studio](entries/other/pokemonworkshop-pokemonstudio.md) ⚑ | 259 | 38 | 週次 | 9 | 2026-12-22 | 2026-12-26 | 2026-12-26 | unknown |
 | [UpdateLock](entries/other/hhht110-updatelock.md) ⚑ | 259 | 23 | 停滞 | 0 | 2026-10-11 | 2026-12-22 | 2026-12-26 | unknown |
 | [Mecari](entries/other/google-mecari.md) ⚑ | 257 | 8 | 週次 | 7 | 2026-12-13 | 2026-12-14 | 2026-12-26 | Apache-2.0 |
 | [pyFluidSynth](entries/other/amberwhitehead-pyfluidsynth.md) ⚑ | 255 | 63 | 月次 | 2 | 2026-12-07 | 2026-12-22 | 2026-12-26 | LGPL-2.1 |
@@ -8093,9 +8094,9 @@
 - **[mcp-dispatch (Qwen3-1.7B)](models/mcp-server/vivekparikh-ideas-mcp-dispatch-qwen3-1.7b.md)** ⚑
   - ユーザー依頼とMCPツール候補の短い一覧を受け取り、ツール名と引数を含むJSON-RPC tools/call、必須引数が欠けている場合の確認要求、または該当ツールなしを表すJSONを1つ出力する。ツールの実行は行わず、実行判断はホスト側が担う。作者の説明では、Dispatcherが出力をツールのJSON Schema
 
-## 記事（2311）
+## 記事（2312）
 
-### 記事（1889）
+### 記事（1890）
 
 - **[$0のデジタル参謀長で月$80,000の契約候補を作ったというX投稿（動画付き）](articles/2026-10-22-bober_smart-0-80-000-x.md)** ⚑  @Bober_smart
 - **[1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた](articles/2026-12-18-author-1.6bit-deepseek-v4.1-flash-1214-64gb-pc.md)** ⚑
@@ -9610,6 +9611,7 @@
 - **[Verifiable Agentic Traffic Class: A Policed Quality-of-Service Mechanism for Agentic AI Traffic, Evaluated from Simulation to Real-Kernel Adversarial Testing](articles/2026-11-10-author-verifiable-agentic-traffic-class-a-policed-quality-of-service-mechanism-for-agen.md)** ⚑
 - **[Veritas: A Verifier Generation Harness for Agent Tasks](articles/2026-11-09-author-veritas-a-verifier-generation-harness-for-agent-tasks.md)** ⚑
 - **[VideoEvolve: Co-Evolving Memory and Retrieval for Long Video Understanding](articles/2026-10-07-author-videoevolve-co-evolving-memory-and-retrieval-for-long-video-understanding.md)** ⚑
+- **[VideoTurkoの解説：4GB GTX 1050 TiでMiniMax H3動画を生成するメモリパッチと計測記録](articles/2026-11-20-author-videoturko-4gb-gtx-1050-ti-minimax-h3.md)** ⚑
 - **[Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation](articles/2026-09-10-author-vidu-s2-real-time-interactive-editable-and-spatial-video-generation.md)** ⚑
 - **[Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation](articles/2025-06-04-author-voyager-long-range-and-world-consistent-video-diffusion-for-explorable-3d-scene.md)**
 - **[VulDB: D-Link DAP-2310 1.00_o772 Web Backend ExeShell OS command injection (CVE-2026-156216)](articles/2026-12-19-author-vuldb-d-link-dap-2310-1.00_o772-web-backend-exeshell-os-command-injection-cve-20.md)** ⚑
@@ -12781,6 +12783,7 @@
 - [Verifiable Agentic Traffic Class: A Policed Quality-of-Service Mechanism for Agentic AI Traffic, Evaluated from Simulation to Real-Kernel Adversarial Testing](articles/2026-11-10-author-verifiable-agentic-traffic-class-a-policed-quality-of-service-mechanism-for-agen.md) — unverified / 結果は合成トラフィックまたはサンドボックス規模の評価に基づく。論文自身も、エージェントらしい通信パターンを模倣するスプーファーを分類器が見逃した例や、ネットワーク遅延を加えるとタイミング特徴が識別に使えなくなった例を報告している。一般環境での有効性は未確認。
 - [Veritas: A Verifier Generation Harness for Agent Tasks](articles/2026-11-09-author-veritas-a-verifier-generation-harness-for-agent-tasks.md) — unverified / 手法とベンチマーク結果は論文著者の報告であり、ここでは独立に再現・検証していない。論文の評価条件と、実運用での有効性は区別して読むこと。
 - [VideoEvolve: Co-Evolving Memory and Retrieval for Long Video Understanding](articles/2026-10-07-author-videoevolve-co-evolving-memory-and-retrieval-for-long-video-understanding.md) — unverified / 実装の動作や再現性は独立に確認していない。ベンチマークでの有効性は論文著者らの報告。
+- [VideoTurkoの解説：4GB GTX 1050 TiでMiniMax H3動画を生成するメモリパッチと計測記録](articles/2026-11-20-author-videoturko-4gb-gtx-1050-ti-minimax-h3.md) — unverified / 記事執筆者は実機で検証していない。記事が紹介する作者の記録では、無改造版とのバイト一致が確認されたのは56・141フレームで、158〜209フレームには同じ条件・バイナリでの実行記録のみ。また配布元READMEはクリーン環境でのインストール通し試験が未了としている。
 - [Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation](articles/2026-09-10-author-vidu-s2-real-time-interactive-editable-and-spatial-video-generation.md) — unverified / 投稿文のOpenSplineやローカルでのサム・アルトマンのアバター事例は、この論文ページでは裏付けられないため、本記事の内容に含めない。論文の実験結果は独立に再現確認していない。
 - [VulDB: D-Link DAP-2310 1.00_o772 Web Backend ExeShell OS command injection (CVE-2026-156216)](articles/2026-12-19-author-vuldb-d-link-dap-2310-1.00_o772-web-backend-exeshell-os-command-injection-cve-20.md) — unverified / VulDBが公開PoCありとする記述は確認できたが、リンク先の助言資料は取得できず、PoCの内容・実用性は未確認。VulDB記事には対策情報がないとある一方、D-LinkはDAP-2310全ハードウェア版をEOL/EOSとして交換を推奨している。CVE-2026-156216に対する個別の修正ファームウェアや影響範囲は確認できていない。
 - [VulDB: Linksys Velop LN1100（CVE-2026-156256）のコマンドインジェクション情報](articles/2026-12-19-author-vuldb-linksys-velop-ln1100-cve-2026-156256.md) — unverified / VulDBは公開PoCがあること、認証不要で遠隔攻撃可能であること、既知の緩和策がないことを記載しているが、これらは独立に検証できていない。VulDB記事のタイムラインは開示日を2026-12-19とする一方、投稿本文は12月21日公開としており日付に食い違いがある。
@@ -16962,6 +16965,7 @@
 - [Pixelium Design](entries/other/shika-works-pixelium-design.md) — unverified / READMEには必要なVue・Node.jsのバージョンなど具体的な実行条件の記載がありません。
 - [UiUi](entries/other/ktiays-uiui.md) — unverified / 一次資料で未確認: 技術背景。
 - [ah-douyin-clean-downloader](entries/other/ahang008-ah-douyin-clean-downloader.md) — unverified / ライセンスは不明。依存パッケージとOS要件は添付READMEに明記されていない。作者によると、映像に焼き込まれたロゴや字幕は除去できず、バッチ文字起こしは個別の聴取校正を受けていない。意味校正・改稿には追加のモデル利用量が必要。 GitHub APIでライセンスを確認できていません。
+- [Pokémon Studio](entries/other/pokemonworkshop-pokemonstudio.md) — unverified / READMEはゲームテキストの編集・翻訳機能を説明していますが、利用者向けの対応言語一覧や日本語対応は確認できません。LICENSE.mdの内容は添付READMEに含まれていないため、ライセンス条件は不明です。 GitHub APIでライセンスを確認できていません。
 - [UpdateLock](entries/other/hhht110-updatelock.md) — unverified / READMEによると、今回のリリースではWindows 7、Windows 11、Windows Server 2016で禁止・再起動・復元の全手順を実機検証していない。作者はWindows 10の実行画面を確認したと記載している。重要データをバックアップし、更新のインストール・削除中は操作しないこと。v3.3 EXEは信頼されたAuthenticode証明書で署名されておらず、Windowsで未知の発行元やSmartScreenの警告が表示される場合がある。 GitHub APIでライセンスを確認できていません。
 - [Mecari](entries/other/google-mecari.md) — unverified / READMEはモデルの実行速度や精度の数値を示していない。WebAssemblyデモの存在は記載されているが、ブラウザでの実用性能は未確認。モデルの学習データは非公開。
 - [pyFluidSynth](entries/other/amberwhitehead-pyfluidsynth.md) — unverified / READMEは、FluidSynthの全機能がPythonにバインドされているわけではなく、誤った呼び出しでクラッシュする場合があると説明しています。

@@ -1,5 +1,5 @@
 {
-  "count": 9304,
+  "count": 9306,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -68686,6 +68686,24 @@
       ],
       "fetched_at": "2026-12-21T17:35:48.575781+00:00",
       "path": "articles/2026-10-07-author-videoevolve-co-evolving-memory-and-retrieval-for-long-video-understanding.md"
+    },
+    {
+      "name": "VideoTurkoの解説：4GB GTX 1050 TiでMiniMax H3動画を生成するメモリパッチと計測記録",
+      "genre": "article",
+      "url": "https://make-profit.net/2026/11/20/genai-lab-112-videoturko-minimax-h3-on-4gb-gtx-1050-ti-stable-diffusion-cpp-memory-patches-hyperflow-flash-13-7b-q4-k-m-gguf-209-frames-8-7s-640x384-57-minutes-vram-3777mib-byte-identical-gates-licens/",
+      "published": "2026-11-20",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事執筆者は実機で検証していない。記事が紹介する作者の記録では、無改造版とのバイト一致が確認されたのは56・141フレームで、158〜209フレームには同じ条件・バイナリでの実行記録のみ。また配布元READMEはクリーン環境でのインストール通し試験が未了としている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Phantom_202601/status/2123777007511302573"
+      ],
+      "fetched_at": "2026-12-26T01:01:29.748936+00:00",
+      "path": "articles/2026-11-20-author-videoturko-4gb-gtx-1050-ti-minimax-h3.md"
     },
     {
       "name": "Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation",
@@ -205332,6 +205350,37 @@
       "fetched_at": "2026-12-23T10:04:00.158518+00:00",
       "path": "entries/other/ahang008-ah-douyin-clean-downloader.md",
       "summary": "READMEによると、単一動画の原音声・映像を再エンコードせず保存できる。博主の公開作品を原動画、機械文字起こしのMarkdown・SRT、認識証拠とともに保存し、指標表と索引を生成する。中断後の再開にも対応するとされる。"
+    },
+    {
+      "name": "Pokémon Studio",
+      "genre": "other",
+      "url": "https://github.com/PokemonWorkshop/PokemonStudio",
+      "repo": "PokemonWorkshop/PokemonStudio",
+      "license": "unknown",
+      "stars": 259,
+      "language": "TypeScript",
+      "created": "2022-07-01",
+      "updated": "2026-12-22",
+      "forks": 38,
+      "open_issues": 147,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 25,
+      "size_kb": 73451,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはゲームテキストの編集・翻訳機能を説明していますが、利用者向けの対応言語一覧や日本語対応は確認できません。LICENSE.mdの内容は添付READMEに含まれていないため、ライセンス条件は不明です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2123778400695599228"
+      ],
+      "fetched_at": "2026-12-26T01:03:24.749609+00:00",
+      "path": "entries/other/pokemonworkshop-pokemonstudio.md",
+      "summary": "ゲームのクリーチャーやアイテムなどのデータ、設定、テキストを編集できます。テキストの翻訳、Pokémon SDK（ゲームエンジンとスターターキット）の更新にも対応するとREADMEに記載されています。Tiledで管理するマップとマップリンクを専用コンバーターでPSDK形式に変換できます。イベント管理はversion 3"
     },
     {
       "name": "UpdateLock",
