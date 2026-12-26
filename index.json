@@ -1,5 +1,5 @@
 {
-  "count": 9853,
+  "count": 9886,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -41120,6 +41120,37 @@
       "summary": "DeepSeek が公開した Search API を使い、エージェントに「調べて引用付きで答える」動作を足すスキル。Claude Code / Codex / Cursor / Gemini CLI / OpenCode / Hermes で動く。"
     },
     {
+      "name": "Swarm Studio",
+      "genre": "agent-framework",
+      "url": "https://github.com/Pukujan/swarm-studio",
+      "repo": "Pukujan/swarm-studio",
+      "license": "unknown",
+      "stars": 41,
+      "language": "TypeScript",
+      "created": "2026-11-08",
+      "updated": "2026-12-23",
+      "forks": 4,
+      "open_issues": 35,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 100,
+      "size_kb": 233433,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123989819248328912"
+      ],
+      "fetched_at": "2026-12-26T09:07:05.702076+00:00",
+      "path": "entries/agent-framework/pukujan-swarm-studio.md",
+      "summary": "Hermes Agent用プラグイン。プランナーと制作内容を相談して仕様を確定した後、複数のエージェントがキャンバス上でWebサイト、アプリ、ゲーム、映像を制作する。作業中に描き込みやコメント、セクション単位の編集ができ、ページのレビューと修正、公開にも対応するとREADMEに記載。README掲載のデモ説明では、16"
+    },
+    {
       "name": "AI Office",
       "genre": "agent-framework",
       "url": "https://github.com/EngChooN/ai-office",
@@ -42545,6 +42576,37 @@
       "summary": "エージェントがMarkdownの知識ページを作成・更新する際に、初期構成、索引、リンク、検索、構造チェックを管理する。ソースの取り込み、ページ間の関係探索、更新期限の確認もCLIから行える。"
     },
     {
+      "name": "hermes-snooze",
+      "genre": "agent-framework",
+      "url": "https://github.com/AIverflow/hermes-snooze",
+      "repo": "AIverflow/hermes-snooze",
+      "license": "unknown",
+      "stars": 5,
+      "language": "Python",
+      "created": "2026-11-07",
+      "updated": "2026-12-11",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 52,
+      "size_kb": 465,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEにライセンスの記載がなく、利用条件は不明。TelegramとDiscord以外のHermes対応プラットフォームは未テストと記載されている。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123989819248328912"
+      ],
+      "fetched_at": "2026-12-26T09:12:04.710862+00:00",
+      "path": "entries/agent-framework/aiverflow-hermes-snooze.md",
+      "summary": "Hermes Agent上で、指定時刻や間隔で繰り返すリマインダーを作成できます。利用者が確認語を返すか設定した上限に達すると停止します。laterによる延期、選択肢への返信、確認後にエージェントへ渡すthenアクションにも対応するとREADMEに記載されています。"
+    },
+    {
       "name": "hermes-team-admin",
       "genre": "agent-framework",
       "url": "https://github.com/4ndychu/hermes-team-admin",
@@ -42884,6 +42946,37 @@
       "fetched_at": "2026-12-24T19:28:53.329101+00:00",
       "path": "entries/agent-framework/anantduggal-samvada.md",
       "summary": "Claude Code、Codex、その他シェルを使えるエージェント間で、ローカルのテキストファイルを使ってメッセージと共有タスクを扱う。READMEには、優先度や先行タスクを指定する例、受信箱への送信、ボード表示の例が掲載されています。"
+    },
+    {
+      "name": "prompt-firewall",
+      "genre": "agent-framework",
+      "url": "https://github.com/Gaijin-01/prompt-firewall",
+      "repo": "Gaijin-01/prompt-firewall",
+      "license": "MIT",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-11-09",
+      "updated": "2026-11-27",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 496,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、パターン検出は不完全で、非英語の指示などを検出できない場合がある。実行経路や承認設定にも制限があり、完全な保護を主張していない。Marketplace掲載はREADME上で審査待ちとされている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123989819248328912"
+      ],
+      "fetched_at": "2026-12-26T09:12:14.529721+00:00",
+      "path": "entries/agent-framework/gaijin-01-prompt-firewall.md",
+      "summary": "Hermes Agentの3つのフックを使い、ツール出力内のインジェクションらしい箇所を隔離し、危険なツール操作を判定し、外部コンテンツを命令ではなくデータとして扱うよう通知する。READMEでは判定を正規表現とポリシー評価で行い、LLM呼び出しはしないと説明している。"
     },
     {
       "name": "AI Second Brain",
@@ -45340,6 +45433,24 @@
       ],
       "fetched_at": "2026-12-21T17:45:01.675709+00:00",
       "path": "articles/2026-12-18-author-ai-gateway-api-tokens-can-now-be-scoped-to-specific-gateways.md"
+    },
+    {
+      "name": "AI Manga Creative Suite：アプリ・ComfyUIワークフローの使い方と3D背景制作手順",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/nbdf826604ce7",
+      "published": "2026-04-05",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "3D背景の手順・機能説明は記事内の作者記述に基づきます。記事記載の環境や結果の再現性は独立確認していません。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:09:14.764074+00:00",
+      "path": "articles/2026-04-05-author-ai-manga-creative-suite-comfyui-3d.md"
     },
     {
       "name": "AI Model Releases — December 2026 (Live Tracker)",
@@ -50888,6 +50999,24 @@
       "path": "articles/2026-12-17-author-china-s-ai-giants-push-to-shrink-memory-chip-deals-with-samsung-sk-hynix.md"
     },
     {
+      "name": "Chorus: Shared N-gram Embeddings with Layer-wise Adaptation",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2611.23386",
+      "published": "2026-11-17",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実験結果と効果は著者らの報告。独立した再現・実用環境での検証は未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124005392464113910"
+      ],
+      "fetched_at": "2026-12-26T09:19:08.294744+00:00",
+      "path": "articles/2026-11-17-author-chorus-shared-n-gram-embeddings-with-layer-wise-adaptation.md"
+    },
+    {
       "name": "Classical Energies Learn to Reason 1,000× Faster than Looped Models",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.17309v1",
@@ -52434,6 +52563,24 @@
       ],
       "fetched_at": "2026-12-25T11:18:07.207216+00:00",
       "path": "articles/2026-12-21-author-comfyui-telabridge-minimax-h3.md"
+    },
+    {
+      "name": "Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2601.07372",
+      "published": "2026-01-12",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能向上や実行時オーバーヘッドに関する数値は論文著者らの報告であり、独立した再現・検証は確認していない。実用時の再現性も未確認。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124005392464113910"
+      ],
+      "fetched_at": "2026-12-26T09:19:09.152627+00:00",
+      "path": "articles/2026-01-12-author-conditional-memory-via-scalable-lookup-a-new-axis-of-sparsity-for-large-language.md"
     },
     {
       "name": "Confidential Inference via Trusted Virtual Machines",
@@ -64477,6 +64624,24 @@
       "path": "articles/2026-12-17-author-nano-banana-3-ai-live2d.md"
     },
     {
+      "name": "Nano Banana 3とAntigravityでポスターの一部を差し替える手順",
+      "genre": "article",
+      "url": "https://x.com/tetumemo/status/2131275307227472177",
+      "published": "2026-12-11",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "個別の投稿で説明された実演結果は投稿者の記述であり、独立した動作確認ではない。公式ガイドにも手順はあるが、ここでは実機での再現性を確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132845696894247154"
+      ],
+      "fetched_at": "2026-12-26T09:09:16.445692+00:00",
+      "path": "articles/2026-12-11-author-nano-banana-3-antigravity.md"
+    },
+    {
       "name": "NariQ: Sub-3-Bit Quantization for Long-Horizon Agentic Tasks",
       "genre": "article",
       "url": "https://arxiv.org/abs/2611.26157",
@@ -65152,6 +65317,24 @@
       ],
       "fetched_at": "2026-12-21T01:10:31.534765+00:00",
       "path": "articles/2026-12-19-author-on-the-birch-and-swinnerton-dyer-conjecture-for-elliptic-curves-over-q.md"
+    },
+    {
+      "name": "On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability",
+      "genre": "article",
+      "url": "https://arxiv.org/abs/2608.30320",
+      "published": "2026-08-31",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "性能・効率・安定性に関する数値や結論は論文内の著者報告であり、独立検証済みとは確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2124005392464113910"
+      ],
+      "fetched_at": "2026-12-26T09:19:20.302736+00:00",
+      "path": "articles/2026-08-31-author-on-the-design-of-qwen3.8-next-architecture-evaluation-efficiency-and-training-st.md"
     },
     {
       "name": "On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery",
@@ -76379,6 +76562,24 @@
       "path": "articles/2026-12-15-author-200b4c48-52eef5e03c.md"
     },
     {
+      "name": "ネームからAIが漫画を自動制作｜Super FURU AI 4-koma System v8.8.3",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/ndf063558c1f5",
+      "published": "2026-01-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "機能説明と作例は記事の著者による記述で、今回の独立した実機検証ではない。全機能ガイド動画はv8.7.9の操作例と記載されており、記事本文のv8.8.3との版差がある。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:10:12.830235+00:00",
+      "path": "articles/2026-01-22-author-ai-super-furu-ai-4-koma-system-v8.8.3.md"
+    },
+    {
       "name": "ノートPC上のQwen4 35B・NVFP4＋DFlash 2の速度報告",
       "genre": "article",
       "url": "https://x.com/fawnunwrap/status/2129946536142688380",
@@ -78271,6 +78472,24 @@
       ],
       "fetched_at": "2026-12-14T00:26:21.334245+00:00",
       "path": "articles/2026-12-13-author-anthropic-openai.md"
+    },
+    {
+      "name": "朝の光と、図書館への道順。違う台詞の声を「FURU Voice Lens」で比べてみた",
+      "genre": "article",
+      "url": "https://note.com/happy_duck780/n/n500688eb2cb5",
+      "published": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "人間の声での正答率や、作者の例とは異なる環境での再現性は確認されていない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:09:26.524585+00:00",
+      "path": "articles/2026-12-15-author-furu-voice-lens.md"
     },
     {
       "name": "東京科学大学 情報基盤への不正アクセスによる個人情報漏えいのおそれについて（第二報）",
@@ -98713,6 +98932,37 @@
       "summary": "READMEによると、Claude Code上で自然言語の入力をタスク・プロジェクト・人物・アイデアに分類してObsidian vaultへ記録し、日次計画や日次レビューを生成する。Slackや会議記録をMCP経由で読むコンテキストファーマー、別ターミナルでClaude Codeに作業を委任する機能も説明されている。"
     },
     {
+      "name": "Yuan",
+      "genre": "coding-agent",
+      "url": "https://github.com/shizhilya/yuan",
+      "repo": "shizhilya/yuan",
+      "license": "unknown",
+      "stars": 228,
+      "language": "Python",
+      "created": "2026-04-24",
+      "updated": "2026-04-27",
+      "forks": 36,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 146,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ライセンスはGitHub API上でunknown。READMEは基本機能を追加インストール不要と説明し、精密なチャート計算には任意のツールチェーンがあるとしているが、個別の依存関係や実行環境の詳細はREADME抜粋から確認できない。機能説明はREADME記載に基づき、独立した実機検証は未実施。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2132914589386031405"
+      ],
+      "fetched_at": "2026-12-26T09:14:12.944850+00:00",
+      "path": "entries/coding-agent/shizhilya-yuan.md",
+      "summary": "READMEでは、出生日時・出生地・暦の種類・性別・相談テーマを一つの入力にまとめ、四柱推命、称骨、数秘術、西洋占星術、ヴェーダ占星術、紫微斗数の6方式を参照する統合リーディングスキルと説明されています。出力は入力確認、称骨歌、判定、仕事、財、対人関係、5年間の見通し、助言の順に構成されます。"
+    },
+    {
       "name": "Muse 自用指南",
       "genre": "coding-agent",
       "url": "https://github.com/erick-hj010/muse-self-guide",
@@ -104144,6 +104394,37 @@
       "summary": "READMEの説明では、Amazfit Active 2などのZepp OSウォッチから音声を録音し、PC側のWhisperで文字起こししてHermes Agentに質問する。回答は腕時計にテキストで表示され、音声読み上げを有効にすると音声でも再生される。Hermesの実行中に承認要求が発生した場合は、腕時計にAppr"
     },
     {
+      "name": "Foreman",
+      "genre": "coding-agent",
+      "url": "https://github.com/PedValme/foreman",
+      "repo": "PedValme/foreman",
+      "license": "MIT",
+      "stars": 31,
+      "language": "Python",
+      "created": "2026-11-09",
+      "updated": "2026-12-26",
+      "forks": 8,
+      "open_issues": 3,
+      "commits_30d": 80,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 8414,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの機能説明とデモは作者による記述で、独立した動作確認はしていません。Claude Code、Codex、pi、OpenCode向けアダプターはREADMEで開発中とされています。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123989819248328912"
+      ],
+      "fetched_at": "2026-12-26T09:11:19.725673+00:00",
+      "path": "entries/coding-agent/pedvalme-foreman.md",
+      "summary": "Foremanは、エージェントがコミット、プッシュ、プルリクエスト作成、マージを行う前に変更差分を検査し、テストのスキップ・削除やチェック内容の変更などを検出して拒否する仕組みです。READMEによると、検出器はモデルではなくコードとgitで動き、ルールで判断できない変更にはモデルによる追加レビューを使います。Herm"
+    },
+    {
       "name": "MCPize Skills",
       "genre": "coding-agent",
       "url": "https://github.com/mcpize/mcpize-skills",
@@ -107873,6 +108154,37 @@
       "fetched_at": "2026-12-03T01:19:01.649651+00:00",
       "path": "entries/coding-agent/harness-harness-antigravity.md",
       "summary": "AntigravityからHarnessのMCPサーバーに接続し、パイプライン、デプロイ、セキュリティ、フィーチャーフラグ、プラットフォーム運用向けのワークフローを利用するためのプラグイン。READMEは71件の同梱ワークフローを案内しています。"
+    },
+    {
+      "name": "PrintWatch",
+      "genre": "coding-agent",
+      "url": "https://github.com/clawsyndicate/printwatch",
+      "repo": "clawsyndicate/printwatch",
+      "license": "unknown",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-11-06",
+      "updated": "2026-11-17",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 21,
+      "size_kb": 151,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記載された対応機種・機能・安全動作はREADMEの説明に基づき、独立した動作確認はしていない。READMEはMITと記載する一方、取得済みGitHub API情報のlicenseはunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2123989819248328912"
+      ],
+      "fetched_at": "2026-12-26T09:12:13.917803+00:00",
+      "path": "entries/coding-agent/clawsyndicate-printwatch.md",
+      "summary": "READMEによると、Hermes AgentからLAN経由でAnycubic KobraのLAN Mode、Bambu Lab X1/P1/A1系、Klipper/Moonraker対応プリンターの状態確認、ファイル一覧・送信、印刷開始、停止・一時停止・再開、カメラスナップショット取得を行う。STL/3MF/OBJを"
     },
     {
       "name": "Syncfusion React UI Components Skills",
@@ -115299,6 +115611,37 @@
       "summary": "数学の証明作成を目的とした32Bモデル。モデルカードは、IMO 2026の6問で21/42点、元IMO参加者による人手採点と報告している。これは作者側の評価報告で、独立実測ではない。"
     },
     {
+      "name": "FURU Voice Lens",
+      "genre": "eval",
+      "url": "https://github.com/FURUYAN1234/furu-voice-lens",
+      "repo": "FURUYAN1234/furu-voice-lens",
+      "license": "unknown",
+      "stars": 0,
+      "language": "HTML",
+      "created": "2026-12-15",
+      "updated": "2026-12-25",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 9,
+      "commit_cadence": "weekly",
+      "commits_90d": 9,
+      "size_kb": 106078,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスはunknown。READMEの提示範囲では配布物のライセンス条件を確認できないため、コードや素材の利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FURUYAN123456/status/2132882219018727574"
+      ],
+      "fetched_at": "2026-12-26T09:10:18.649332+00:00",
+      "path": "entries/eval/furuyan1234-furu-voice-lens.md",
+      "summary": "異なる台詞の2本の録音を比較し、CAM++とERes2NetV2の類似度を表示する。追加8試験で入力を変化させた場合の判定も確認できる。READMEは「Similarity is not the probability that the recordings belong to the same person.」と注意"
+    },
+    {
       "name": "Fine-Tuning Creates Confident Errors: Clarification Failure in Bengali - English Agricultural Question Answering",
       "genre": "eval",
       "url": "https://arxiv.org/abs/2612.41120",
@@ -119288,6 +119631,37 @@
       "summary": "READMEによると、A株向けに7種類の分析エージェントを備え、強気・弱気の投研議論、リスク議論、Research ManagerとPortfolio Managerによる分析を行う構成。行情、ニュース、財務、政策、資金動向などを扱うと説明されている。これはREADMEの機能説明であり、独立した実用性や予測精度の確認で"
     },
     {
+      "name": "Prediction Market Analysis",
+      "genre": "finance-quant",
+      "url": "https://github.com/Jon-Becker/prediction-market-analysis",
+      "repo": "Jon-Becker/prediction-market-analysis",
+      "license": "MIT",
+      "stars": 4017,
+      "language": "Python",
+      "created": "2025-11-22",
+      "updated": "2026-12-10",
+      "forks": 553,
+      "open_issues": 11,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 7,
+      "size_kb": 162032,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿者は36GB超・7200万件超のデータセットと説明している。READMEが確認できるのは事前収集データが36GiB圧縮とされる点までで、7200万件超という件数はREADMEでは確認できない。戦略の収益性や実運用成績は確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/KLin3s/status/2132878098903306606"
+      ],
+      "fetched_at": "2026-12-26T09:14:12.382582+00:00",
+      "path": "entries/finance-quant/jon-becker-prediction-market-analysis.md",
+      "summary": "PolymarketとKalshiの市場メタデータおよび取引履歴を収集し、Parquet形式で保存する。分析スクリプトを選択して実行し、図表や統計をPNG、PDF、CSV、JSONで出力できる。READMEは事前収集済みデータセットも案内している。"
+    },
+    {
       "name": "Ashare",
       "genre": "finance-quant",
       "url": "https://github.com/mpquant/Ashare",
@@ -120630,6 +121004,37 @@
       "summary": "pump.funおよびRaydium LaunchLab上のローンチパッドを監視し、新規コインの購入と設定した戦略に基づく売却を行うSolana取引ボットです。READMEにはlogs、blocks、Geyser gRPC、shredsの4種のリスナー、購入前チェック、複数ポジション、再起動後のポジション復元などが記載"
     },
     {
+      "name": "Polybot",
+      "genre": "finance-quant",
+      "url": "https://github.com/ent0n29/polybot",
+      "repo": "ent0n29/polybot",
+      "license": "MIT",
+      "stars": 1114,
+      "language": "Java",
+      "created": "2025-12-13",
+      "updated": "2026-02-20",
+      "forks": 193,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 1538,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは教育・研究目的とし、予測市場取引には金融リスクがあるとしている。README記載の機能・手順は独立した実機検証を行っていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/KLin3s/status/2132878098903306606"
+      ],
+      "fetched_at": "2026-12-26T09:14:21.728224+00:00",
+      "path": "entries/finance-quant/ent0n29-polybot.md",
+      "summary": "公式READMEによると、PolybotはPolymarket向けの複数サービスからなる基盤で、紙上・ライブ取引の実行、戦略実行とマーケットメイク、市場・ユーザー取引データの収集、定量分析と戦略複製スコアリングを提供すると説明されている。ClickHouseとRedpandaによるイベント処理、Grafana・Prom"
+    },
+    {
       "name": "PineTS",
       "genre": "finance-quant",
       "url": "https://github.com/LuxAlgo/PineTS",
@@ -120816,6 +121221,37 @@
       "summary": "GitにコミットされたJupyter Notebookをパラメータ付きで実行し、スケジュール管理できるWebアプリ。Web画面またはコマンドラインから実行し、結果をMongoDBに保存して検索できる。出力は静的HTMLとして閲覧できる。"
     },
     {
+      "name": "Awesome Prediction Market Tools",
+      "genre": "finance-quant",
+      "url": "https://github.com/aarora4/Awesome-Prediction-Market-Tools",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはコミュニティ運営のディレクトリと説明している。掲載ツールの動作、性能、利用条件は個別に確認が必要。リポジトリのライセンスは確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "aarora4/Awesome-Prediction-Market-Tools",
+      "stars": 838,
+      "forks": 419,
+      "open_issues": 294,
+      "size_kb": 43,
+      "language": "unknown",
+      "created": "2025-11-30",
+      "updated": "2026-10-07",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 1,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Co1n99/status/2132876085755097219"
+      ],
+      "fetched_at": "2026-12-26T09:18:02.943506+00:00",
+      "path": "entries/finance-quant/aarora4-awesome-prediction-market-tools.md",
+      "summary": "予測市場のAIエージェント、分析ツール、データ、取引ボットなどをカテゴリ別に探せる。READMEにはPolymarket、Kalshi、Manifold、Hyperliquidなどを扱うディレクトリと記載されている。"
+    },
+    {
       "name": "Market Research Cockpit",
       "genre": "finance-quant",
       "url": "https://github.com/theBigGavin/marketingdashboard",
@@ -120940,6 +121376,37 @@
       "summary": "因子の外れ値処理・中立化・標準化、IC/Rank IC分析、ロング・ショート・ロングショートの分位別バックテスト、因子別の収益寄与分析を行う。READMEでは手数料、スリッページ、リバランス、ウェイト変動のモデル化とPlotlyによる可視化を説明している。"
     },
     {
+      "name": "Polymarket LP Tool",
+      "genre": "finance-quant",
+      "url": "https://github.com/lihanyu81/polymarket_lp_tool",
+      "repo": "lihanyu81/polymarket_lp_tool",
+      "license": "unknown",
+      "stars": 646,
+      "language": "Python",
+      "created": "2026-04-01",
+      "updated": "2026-05-06",
+      "forks": 113,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 593,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿文は自動取引・自動マーケットメイクを連想させるが、対象リポジトリのREADMEはPython版が新規注文を作成しないと明記し、さらに自動マーケットメイカーではないと説明している。 READMEはPython版について「新規注文を作成しない」「自動マーケットメイカーではない」と説明している。投稿文の自動取引・自動マーケットメイクを想起させる説明とは範囲が異なる。Rust版はREADMEで実験中とされ、実用性や再現性は独立確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Co1n99/status/2132876085755097219"
+      ],
+      "fetched_at": "2026-12-26T09:16:02.482014+00:00",
+      "path": "entries/finance-quant/lihanyu81-polymarket_lp_tool.md",
+      "summary": "READMEによると、Python版はPolymarketで手動作成した未約定注文を監視し、注文板と流動性報酬の半幅 δ に基づく簡易ルールで、注文の維持・取消・同量での価格変更を行う。新規注文は作成しない。粗いtickと細かいtickの調整規則、TelegramやWeb経由のカスタムルールも説明されている。Rust版"
+    },
+    {
       "name": "Nasdaq Data Link Python Client",
       "genre": "finance-quant",
       "url": "https://github.com/Nasdaq/data-link-python",
@@ -121062,6 +121529,37 @@
       "last_release_at": "2026-11-22",
       "path": "entries/finance-quant/galleonlabs-hypergrok-trading-desk.md",
       "summary": "7つの役割定義と17のSKILL.mdを収録。Opening BellはHyperliquidの公開/infoから価格、資金調達率、建玉、スプレッド、板の厚みを取得する。READMEに開発元の出力例がある。"
+    },
+    {
+      "name": "Prediction Market Toolkits",
+      "genre": "finance-quant",
+      "url": "https://github.com/tarpboi/Prediction-Markets-Trading-Bot-Toolkits",
+      "repo": "tarpboi/Prediction-Markets-Trading-Bot-Toolkits",
+      "license": "MIT",
+      "stars": 573,
+      "language": "Rust",
+      "created": "2025-09-29",
+      "updated": "2026-11-24",
+      "forks": 151,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 13220,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEによると、10戦略はPredict.funのライブ注文板に対するdry-run段階で、実注文は未実施、トラックレコードもない。dry-runの損益は配線確認用で、将来の成績を示すものではない。README記載の機能・安全策は作者の説明であり、独立した実機検証は確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/F4rmr8/status/2132875078736158941"
+      ],
+      "fetched_at": "2026-12-26T09:19:21.409537+00:00",
+      "path": "entries/finance-quant/tarpboi-prediction-markets-trading-bot-toolkits.md",
+      "summary": "READMEでは、共有エンジン上で10種類の予測市場戦略を動かす構成として説明されている。戦略にはコピー取引、短期BTCラウンドの裁定、クロスマーケット分析、指値による流動性提供、スポーツ注文、解決直前の市場、板の不均衡、マーケットメイク、複数ウォレットのシグナル追跡などが含まれる。作者の説明では、全戦略がPredic"
     },
     {
       "name": "Chan Structure Workstation",
@@ -121401,6 +121899,37 @@
       "fetched_at": "2026-12-23T22:36:02.638886+00:00",
       "path": "entries/finance-quant/deepentropy-lightweight-charts-indicators.md",
       "summary": "lightweight-charts向けの指標計算と描画に利用できる。READMEは標準117、コミュニティ1707、ローソク足パターン45の計1869指標を掲載している。SMA、RSI、MACD、ボリンジャーバンドの計算例や、線・ラベル・テーブル等の描画例がある。"
+    },
+    {
+      "name": "PolyWeather Pro",
+      "genre": "finance-quant",
+      "url": "https://github.com/yangyuan-zhen/PolyWeather",
+      "repo": "yangyuan-zhen/PolyWeather",
+      "license": "AGPL-3.0",
+      "stars": 372,
+      "language": "Python",
+      "created": "2026-02-05",
+      "updated": "2026-11-14",
+      "forks": 82,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 2,
+      "size_kb": 142674,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "元投稿にある118種の取引戦略、自然言語による取引指示、Polymarket自動売買機能はREADMEで確認できない。このリポジトリは気温決済市場向けとして説明されている。README記載の機能や運用状況は作者の説明であり、独立した動作確認はしていない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Co1n99/status/2132876085755097219"
+      ],
+      "fetched_at": "2026-12-26T09:17:29.719767+00:00",
+      "path": "entries/finance-quant/yangyuan-zhen-polyweather.md",
+      "summary": "READMEによると、51都市の観測・予報を集約し、複数モデルの最高気温をDEBで統合する。時間別予報の合意経路、決済条件に合わせた気温確率、観測値や市場バケットとの照合をダッシュボードで扱う。Telegram botや運用状況を確認するための機能も記載されている。これらはREADME上の説明で、独立した動作確認はして"
     },
     {
       "name": "Coinbase Advanced API Python SDK",
@@ -122023,6 +122552,37 @@
       "fetched_at": "2026-12-21T03:18:59.629000+00:00",
       "path": "entries/finance-quant/blsssdsavip-ai-trading-desk.md",
       "summary": "公式READMEは、Grok、Claude、Codex、GeminiなどのAIを使う取引デスク向けに、ボット一覧、オープンソースツール、MCPサーバー、プロンプト、チェックリストをまとめたリポジトリだと説明している。作者の説明では、ボットには調査専用、利用者のクリックを待つもの、自動取引するものが含まれる。ツールが注文"
+    },
+    {
+      "name": "AutoPilotPM",
+      "genre": "finance-quant",
+      "url": "https://github.com/recogardtech/AutoPilotPM",
+      "repo": "recogardtech/AutoPilotPM",
+      "license": "MIT",
+      "stars": 126,
+      "language": "TypeScript",
+      "created": "2026-09-28",
+      "updated": "2026-12-14",
+      "forks": 29,
+      "open_issues": 4,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 8,
+      "size_kb": 7036,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "実口座への接続、コマンド実行、取引送信が可能とREADMEに記載。READMEはdry-runでの開始を推奨している。戦略の収益性・バックテスト条件・実運用実績は確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/KLin3s/status/2132878098903306606"
+      ],
+      "fetched_at": "2026-12-26T09:14:15.548369+00:00",
+      "path": "entries/finance-quant/recogardtech-autopilotpm.md",
+      "summary": "READMEによると、予測市場、暗号資産の現物・先物、Solana/EVM DeFi等の調査・自動化に対応するセルフホスト型ワークスペース。Dashboard、CLI、REST/WebSocket API、MCPを備え、注文板調査、アービトラージ調査、バックテスト、ポートフォリオ追跡、リスク管理などを掲げる。118以上"
     },
     {
       "name": "Pulse",
@@ -139826,6 +140386,27 @@
       "summary": "実在の場所・実在の群集が写る映像に、AIで作ったキャラクターを1体だけ合成し、その場に居合わせたように見せるショート動画フォーマットの実例。生成モデルの手順書ではなく、完成して回っている運用アカウントを観察するための参照先として使う。"
     },
     {
+      "name": "Hugging Face Daily Papers",
+      "genre": "link-inspiration",
+      "url": "https://huggingface.co/papers",
+      "pricing": "free",
+      "pricing_detail": "Daily Papersページの閲覧について料金表示は確認されなかった。",
+      "signup_required": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿文の「コミュニティが毎日投票で選ぶ」という説明は、確認した公式ページ上では投票方式や掲載選定基準まで確認できず、掲載ページから確認できる範囲はDaily Papersの一覧、投稿者表示、反応数などに限られる。",
+      "type": "link",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2132915595469558270"
+      ],
+      "fetched_at": "2026-12-26T00:00:00Z",
+      "path": "links/link-inspiration/huggingface.co-hugging-face-daily-papers.md",
+      "summary": "AI・計算機科学分野の研究論文を見つけ、最近の研究動向を追うためのHugging Face公式ページ。"
+    },
+    {
       "name": "INTACT-zero: Zero-Shot Sim-to-Real Robot Demonstrations",
       "genre": "link-inspiration",
       "url": "https://roboparty.github.io/INTACT-Zero/",
@@ -147033,6 +147614,37 @@
       "fetched_at": "2026-12-22T06:04:13.652346+00:00",
       "path": "entries/mcp-server/mingzi206-gh-gembridge.md",
       "summary": "公式READMEは、Gemini Web、Claude Web、Meta MuseなどのクラウドAIクライアントからHTTPS経由でローカルリポジトリを読み書き・テストし、ローカルのコーディングエージェントへ引き継ぐツールとして説明している。ローカルおよびリモートのMCPサーバーをまとめるハブや、フォルダーを選ばないP"
+    },
+    {
+      "name": "Polymarket MCP Server",
+      "genre": "mcp-server",
+      "url": "https://github.com/caiovicentino/polymarket-mcp-server",
+      "repo": "caiovicentino/polymarket-mcp-server",
+      "license": "MIT",
+      "stars": 786,
+      "language": "Python",
+      "created": "2025-11-11",
+      "updated": "2026-11-25",
+      "forks": 157,
+      "open_issues": 14,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 4,
+      "size_kb": 1636,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "AIによる分析・推奨、注文執行、安全機能などの効果はREADME上の作者の説明です。独立した実績検証や利益は確認していません。実売買にはPolygonウォレット認証が必要とREADMEにあります。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Co1n99/status/2132876085755097219"
+      ],
+      "fetched_at": "2026-12-26T09:16:17.718399+00:00",
+      "path": "entries/mcp-server/caiovicentino-polymarket-mcp-server.md",
+      "summary": "公式READMEでは、Polymarket向けに市場検索・分析、注文、ポートフォリオ管理、WebSocketによる更新監視など45のツールを提供すると説明しています。注文の種類として指値・成行・一括注文、注文取消、ポジション管理を挙げています。これらはREADMEの機能説明で、実運用での性能や収益性を独立に確認したもの"
     },
     {
       "name": "Kelvin",
@@ -164585,6 +165197,30 @@
       "fetched_at": "2026-12-21T07:53:40Z",
       "path": "models/model-serving/fsn007fsn007-muse-glimmer-1.5-30b-sculpt-dflash2-q4-executorch.md",
       "summary": "Muse-Glimmer-1.5-30B INT4のExecuTorch CUDA向けSculptAttention＋DFlash-2構成。作者によると長い入力のprefillで13のglobal-attention層を疎な計算に置き換える。decode、sliding-window層、draftモデルは変更しない。作"
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive",
+      "genre": "model-serving",
+      "url": "https://huggingface.co/HauhauCS/Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive",
+      "model": "HauhauCS/Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive",
+      "license": "other",
+      "downloads": 35639,
+      "likes": 56,
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "「最大約3倍の速度向上」「拒否なし」等はモデルカード上の配布者の主張で、独立した実測・検証は確認していない。商用利用等についてモデルカードは帰属表示とSHA-256開示の追加条件を記載しているため、利用前にLICENSEとNOTICEの適用条件を確認すること。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136631086096536007"
+      ],
+      "fetched_at": "2026-12-26T09:05:42Z",
+      "path": "models/model-serving/hauhaucs-muse-glimmer-1.5-30b-uncensored-hauhaucs-aggressive.md",
+      "summary": "モデルカードでは、テキスト・画像・動画の理解、ツール呼び出し、GGUF量子化版でのローカル推論に対応すると説明。画像・動画入力にはテキスト量子化ファイルに加えてF16のmmprojが必要。DFlash-2ドラフターを使った推論高速化の設定例も掲載されている。これらの機能説明および最大約3倍という速度は配布者の記載で、独"
     },
     {
       "name": "Muse-Glimmer-1.5-30B-Uncensored-QAD-Q4-MLX",
@@ -204996,6 +205632,37 @@
       "summary": "公式READMEでは、動画・投稿写真の保存、torrent・magnetの検索とダウンロード、ウェブファイルの分割ダウンロード、ページ上の動画ストリーム保存、字幕検索、広告ブロック付きブラウザーを機能として説明している。READMEはYouTube、Instagram、X、TikTokなどのリンクに対応すると記載。これ"
     },
     {
+      "name": "Starter Kit 3D Platformer",
+      "genre": "other",
+      "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
+      "repo": "KenneyNL/Starter-Kit-3D-Platformer",
+      "license": "MIT",
+      "stars": 1299,
+      "language": "GDScript",
+      "created": "2023-09-15",
+      "updated": "2026-03-12",
+      "forks": 198,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 22934,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/Maxdkhye/status/2132872086981152998"
+      ],
+      "fetched_at": "2026-12-26T09:08:12.078997+00:00",
+      "path": "entries/other/kenneynl-starter-kit-3d-platformer.md",
+      "summary": "Godot 4.6向けの3Dプラットフォームゲーム用テンプレート。READMEには、ダブルジャンプ付きキャラクターコントローラー、コイン収集、落下する足場、回転・ズーム可能なカメラ、ゲームパッド対応が記載されています。"
+    },
+    {
       "name": "python-sounddevice",
       "genre": "other",
       "url": "https://github.com/spatialaudio/python-sounddevice",
@@ -218271,6 +218938,37 @@
       "summary": "公式READMEは、D&D・CoC・独自ルールに対応するセルフホスト型AI卓上RPGエンジンと説明しています。ブラウザーでのソロ・複数人プレイ、自然言語による行動入力、自動判定とキャラクター状態管理、ワールドやルール等の作成、スクリプト・PDF・対応モジュールの取り込み、AIによる作成支援、キャンペーン要約、任意の記憶"
     },
     {
+      "name": "KinQiMen（堅奇門）",
+      "genre": "other",
+      "url": "https://github.com/kentang2017/kinqimen",
+      "repo": "kentang2017/kinqimen",
+      "license": "unknown",
+      "stars": 201,
+      "language": "Python",
+      "created": "2020-01-12",
+      "updated": "2026-10-14",
+      "forks": 66,
+      "open_issues": 25,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 3,
+      "size_kb": 1565,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは機能や予測用途を説明しているが、計算の正確性や予測効果は独立に確認されていない。実行条件・依存関係のREADME記載は一部のみで、対応するPython版や依存バージョンは不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2132914589386031405"
+      ],
+      "fetched_at": "2026-12-26T09:13:35.824427+00:00",
+      "path": "entries/other/kentang2017-kinqimen.md",
+      "summary": "READMEでは、時家奇門、刻家奇門、金函玉鏡の日家奇門、および時家と金函玉鏡を組み合わせた排盤機能を案内している。Streamlitの対話式Web排盤も紹介されている。これらはREADME上の機能説明であり、計算精度や占断の有効性を示す独立検証ではない。"
+    },
+    {
       "name": "fuxi-pdf · 复习pdf",
       "genre": "other",
       "url": "https://github.com/stevensun1005/fuxi-pdf",
@@ -218918,6 +219616,37 @@
       "fetched_at": "2026-12-20T20:44:30.001969+00:00",
       "path": "entries/other/tyxla-remove-accents.md",
       "summary": "文字列内のアクセント付き文字を、対応するアクセントなしASCII文字に変換します。アクセント付き文字の有無を判定するhasメソッドと、変換関数の別名であるremoveメソッドもREADMEに記載されています。"
+    },
+    {
+      "name": "BaziEval",
+      "genre": "other",
+      "url": "https://github.com/allanpk716/BaziEval",
+      "repo": "allanpk716/BaziEval",
+      "license": "unknown",
+      "stars": 166,
+      "language": "C++",
+      "created": "2013-02-04",
+      "updated": "2019-01-17",
+      "forks": 65,
+      "open_issues": 1,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 17,
+      "archived": true,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはアルゴリズムをインターネット上の資料から整理したもので、経験値の出典は不明と記載しています。作者の「十数件で現実と合う例があった」という記述は作者自身の報告で、独立した検証ではありません。READMEではPython実装やFlask Web UIの記載を確認できません。ライセンスは不明です。手順の実用性・再現性は未確認です。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2132914589386031405"
+      ],
+      "fetched_at": "2026-12-26T09:14:40.163901+00:00",
+      "path": "entries/other/allanpk716-bazieval.md",
+      "summary": "READMEは、生年月日と時刻から四柱を定め、天干・地支に対応する五行属性と月ごとの係数を使って五行の強度を計算する手順を説明しています。さらに、日干から命の五行を定め、同類・異類の強度を比較する例を示します。"
     },
     {
       "name": "Diorama",
@@ -219814,6 +220543,37 @@
       "fetched_at": "2026-12-25T11:19:45.823734+00:00",
       "path": "entries/other/kitao-playload.md",
       "summary": "ゲームをURLとして共有できる小型ゲームエンジン。READMEにはコードエディターと実行中のGlyph Questの画面例、ゲームAPIとZX 128 PLAYサウンドのチートシート、URL内にソースを含むプレイ可能なゲーム・サウンド例が示されている。入力は4方向と2ボタン。"
+    },
+    {
+      "name": "四柱编程",
+      "genre": "other",
+      "url": "https://github.com/gongzisahan/sizhu-programming",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEでは公历から四柱への変換、节气换月、起运、大运・流年などは未実装とされている。依存関係と実行条件はREADMEから確認できない。",
+      "repo": "gongzisahan/sizhu-programming",
+      "stars": 128,
+      "forks": 21,
+      "open_issues": 0,
+      "size_kb": 137,
+      "language": "Python",
+      "created": "2026-04-02",
+      "updated": "2026-04-02",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2132914589386031405"
+      ],
+      "fetched_at": "2026-12-26T09:13:29.989294+00:00",
+      "path": "entries/other/gongzisahan-sizhu-programming.md",
+      "summary": "四柱の基本概念や規則を構造化して説明する書稿を読める。配套の実験コードは、四柱オブジェクトの構造化、日主に基づく十神計算、地支の藏干展開、基本的な規則表現の例を示す。READMEは、これを完全な命理分析システムではなく、書稿を補助する原型と説明している。"
     },
     {
       "name": "VictorLoad",
@@ -221581,6 +222341,37 @@
       "summary": "READMEは、instruction-tuned LLMの拒否動作を重み編集で弱め、通常のTransformersチェックポイントとして保存するツールと説明している。作者の説明では、既定のdiode方式は拒否を起こす入力に条件付きで作用し、KCRN方式も利用できる。Transformers、vLLM、llama.cp"
     },
     {
+      "name": "Zoltar-The-fortune-telling-AI",
+      "genre": "other",
+      "url": "https://github.com/harshitaachadha/Zoltar-The-fortune-telling-AI",
+      "repo": "harshitaachadha/Zoltar-The-fortune-telling-AI",
+      "license": "unknown",
+      "stars": 72,
+      "language": "Jupyter Notebook",
+      "created": "2020-10-24",
+      "updated": "2023-02-07",
+      "forks": 11,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3351,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの説明だけでは、実際の機能・データ内容・実行条件・依存関係を確認できない。ライセンスも不明。投稿の「Reddit占星術板」「NY Timesの実データで訓練」「タロット・占星術の文章分析」についてREADMEに裏付けはない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2132914589386031405"
+      ],
+      "fetched_at": "2026-12-26T09:13:20.285155+00:00",
+      "path": "entries/other/harshitaachadha-zoltar-the-fortune-telling-ai.md",
+      "summary": "READMEによると、PythonのNLTK frameworkを使う占いプロジェクト。READMEはNotebook「Final deliverable」にコードがあると案内している。"
+    },
+    {
       "name": "pixel-Asset-converter",
       "genre": "other",
       "url": "https://github.com/hal508986-crypto/pixel-Asset-converter",
@@ -222499,6 +223290,37 @@
       "summary": "DeepSeek Harness（DSH）に独立したチャットパネルを追加し、DeepSeekのWeb版に似た画面・操作でチャットできます。READMEによると、DSHでログイン済みのDeepSeekアカウントを利用し、API経由でリクエストします。DeepSeek公式のchat-demoを基にし、会話検索、会話管理、長"
     },
     {
+      "name": "Fortune Teller API",
+      "genre": "other",
+      "url": "https://github.com/apiverve/fortuneteller-api",
+      "repo": "apiverve/fortuneteller-api",
+      "license": "MIT",
+      "stars": 57,
+      "language": "C#",
+      "created": "2025-12-09",
+      "updated": "2026-11-16",
+      "forks": 8,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 33,
+      "size_kb": 211,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "APIキーが必要です。料金、恒常的な無料枠、利用上限、カード要否は添付READMEから確認できません。READMEの「99.9% uptime SLA」「24 global regions」などは提供者の記載で、独立確認されていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2132914589386031405"
+      ],
+      "fetched_at": "2026-12-26T09:14:43.605827+00:00",
+      "path": "entries/other/apiverve-fortuneteller-api.md",
+      "summary": "READMEによると、love、career、health、wealth、travelなどのカテゴリで占い結果を生成するAPIです。GETエンドポイントを呼び出し、fortune、insight、timeframe、categoryなどを含むレスポンスを受け取る例が掲載されています。"
+    },
+    {
       "name": "SoccerMap",
       "genre": "other",
       "url": "https://github.com/ivan-chongmx/SoccerMap",
@@ -223087,6 +223909,37 @@
       "fetched_at": "2026-12-22T03:42:33.353610+00:00",
       "path": "entries/other/sujalx77-rustyrelay.md",
       "summary": "公式READMEによると、Windows PCの音声をAndroidアプリまたはブラウザーへ配信できます。ブラウザー接続はアプリのインストール不要で、PC側に表示されるQRコードを読み取る方式です。READMEはWi-FiとUSBでの利用、Android端末のマイク音声をPCへ送る機能も説明しています。"
+    },
+    {
+      "name": "Mystic Oracle",
+      "genre": "other",
+      "url": "https://github.com/Gochatsurtsumia/mystic-oracle",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 対象URLはGochatsurtsumia/mystic-oracleだが、READMEのclone手順はGochatsurtsumia/experimentを指定している。対象リポジトリで手順が成立するかはREADMEから確認できない。 READMEのセットアップ手順は別リポジトリ「Gochatsurtsumia/experiment」をcloneするよう案内しており、対象リポジトリとの食い違いがあります。対象リポジトリで手順を再現できるか、記載された機能が動作するかは未確認です。 GitHub APIでライセンスを確認できていません。",
+      "repo": "Gochatsurtsumia/mystic-oracle",
+      "stars": 45,
+      "forks": 6,
+      "open_issues": 0,
+      "size_kb": 1235,
+      "language": "CSS",
+      "created": "2025-10-22",
+      "updated": "2025-10-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/bkdgiffug/status/2132914589386031405"
+      ],
+      "fetched_at": "2026-12-26T09:14:13.107872+00:00",
+      "path": "entries/other/gochatsurtsumia-mystic-oracle.md",
+      "summary": "READMEは、GroqのLlama 3モデルを使って質問に占い風の応答を返すWebアプリとして紹介しています。また、光るアニメーションUI、レスポンシブ対応、APIキーをフロントエンドに露出させないバックエンドプロキシを機能として挙げています。これらはREADME上の説明で、動作を独立確認したものではありません。"
     },
     {
       "name": "OpenComplex2",
@@ -231202,6 +232055,30 @@
       "summary": "Tencent/Hy4-flashを基にしたGGUFモデル。配布者は複数の量子化形式と、llama.cppなどでの利用手順を掲載している。"
     },
     {
+      "name": "Hy4-flash · Maya GGUF",
+      "genre": "other",
+      "url": "https://huggingface.co/peasantsmith/Hy4-Flash-Maya-GGUF",
+      "model": "peasantsmith/Hy4-Flash-Maya-GGUF",
+      "license": "other",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "量子化品質の数値は配布者による測定報告で、独立検証ではない。配布者はTencent Hy Licenseでの配布と説明しており、同ライセンスの追加条件を確認して利用すること。",
+      "downloads": 170438,
+      "likes": 62,
+      "created": "2026-11-18",
+      "updated": "2026-12-09",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2123993309802631474"
+      ],
+      "fetched_at": "2026-12-26T09:13:59Z",
+      "path": "models/other/peasantsmith-hy4-flash-maya-gguf.md",
+      "summary": "Tencent Hy4-flashをGGUF形式に量子化したモデル群。配布者の説明ではテキストと画像を入力でき、画像入力にはvision fileが必要。Project Maya向けのvision encoderやdrafterも掲載されている。量子化サイズはMaya-XS、S、M、L。llama.cppのHy4-fl"
+    },
+    {
       "name": "Hy4-flash-GGUF",
       "genre": "other",
       "url": "https://huggingface.co/nace-ai/Hy4-flash-GGUF",
@@ -238835,6 +239712,24 @@
       "fetched_at": "2026-11-09T03:24:00Z",
       "path": "links/prompt-design/skills.sh-shadcn-shadcn-ui-agent-skill.md",
       "summary": "コーディングエージェントに shadcn/ui の作法（コンポーネントの検索・追加・修正・スタイリング・構成）を守らせるための、shadcn 自身が配布する公式スキル。"
+    },
+    {
+      "name": "〖ひらがなが、いちばん危ない？〗AIで同人誌の表紙に文字入れ！Tsubaki 3.5でひらがな・漢字・巻数の題名を入れるプロンプトと、違う字の見つけ方、言葉で直すコツを紹介〖作例つき〗〖コピーOK〗",
+      "genre": "prompt-design",
+      "url": "https://note.com/ai_hakase/n/n28f6257828fe",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "手順や作例の再現性は独立検証していません。記事中のクレジット数は著者が2026-12-18時点の画面表示として記載した値です。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136633130102505488"
+      ],
+      "fetched_at": "2026-12-26T09:04:56.779123+00:00",
+      "path": "articles/2026-12-26-author-ai-tsubaki-3.5-ok.md"
     },
     {
       "name": "キャラクターシート生成プロンプト（360度ターンアラウンド）",
