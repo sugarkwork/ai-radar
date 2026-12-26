@@ -1,5 +1,5 @@
 {
-  "count": 9965,
+  "count": 10007,
   "items": [
     {
       "repo": "mrdoob/three.js",
@@ -22358,6 +22358,54 @@
       "path": "articles/2022-09-29-author-dreamfusion-text-to-3d-using-2d-diffusion.md"
     },
     {
+      "name": "Dust 4B",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-4b",
+      "model": "Sandflow/dust-research-v1-4b",
+      "license": "cc-by-nc-4.0",
+      "downloads": 2628,
+      "likes": 30,
+      "created": "2026-12-04",
+      "updated": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "3DCodeBench・CADBench・Sand3D-Benchの数値はモデルカード掲載値（greedy、各1回）で、独立した再測定ではありません。日本語を含む自然言語の対応範囲は明記されていません。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132865287842344997"
+      ],
+      "fetched_at": "2026-12-26T10:06:49.063076+00:00",
+      "path": "models/3d-motion/sandflow-dust-research-v1-4b.md",
+      "summary": "画像またはテキストの説明から、Sand3D形式の編集可能なPythonプログラムを生成する。モデルカードでは、ハードサーフェス、植物・岩・地形などの有機物、CAD部品が対象として説明され、人物・動物・クリーチャーは対象外とされている。出力コードを実行して3Dアセットを作成し、数値を変更して派生形状を作る使い方も案内され"
+    },
+    {
+      "name": "Dust 9B",
+      "genre": "3d-motion",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "model": "Sandflow/dust-research-v1-9b",
+      "license": "cc-by-nc-4.0",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "モデルカード記載のベンチマーク値は配布者側の報告であり、独立検証ではない。",
+      "downloads": 4952,
+      "likes": 592,
+      "created": "2026-12-04",
+      "updated": "2026-12-15",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132865287842344997"
+      ],
+      "fetched_at": "2026-12-26T10:14:44.777079+00:00",
+      "path": "models/3d-motion/sandflow-dust-research-v1-9b.md",
+      "summary": "画像またはテキストから、名前付きパーツや実寸情報を含むSand3Dプログラムを生成する。ハードサーフェス、植物・岩・地形などの有機物、CADパーツが対象として記載されている。モデルカードでは人物・動物・クリーチャーは対象外とされる。出力コードを実行してアセット化し、寸法などを編集してバリエーションを作れると説明されてい"
+    },
+    {
       "name": "Dust Research v1 9B GGUF",
       "genre": "3d-motion",
       "url": "https://huggingface.co/mradermacher/dust-research-v1-9b-GGUF",
@@ -29346,6 +29394,37 @@
       "fetched_at": "2026-12-14T01:38:53.544586+00:00",
       "path": "entries/agent-framework/bittersecurity-decepticon.md",
       "summary": "公式READMEによると、Decepticonは自律型レッドチームエージェントとして紹介され、ターミナル、ブラウザー、Ghidra、BloodHoundを利用するWebワークスペースを備える。専門ワークロードのBloodHound CE、Sliver C2、REA/Ghidraはオンデマンドで起動する。READMEはX"
+    },
+    {
+      "name": "Omnigent",
+      "genre": "agent-framework",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "repo": "omnigent-ai/omnigent",
+      "license": "Apache-2.0",
+      "stars": 11946,
+      "language": "Python",
+      "created": "2026-06-11",
+      "updated": "2026-12-26",
+      "forks": 2049,
+      "open_issues": 2994,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 680024,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/kevinlu310/status/2136762185015775261"
+      ],
+      "fetched_at": "2026-12-26T10:19:23.648777+00:00",
+      "path": "entries/agent-framework/omnigent-ai-omnigent.md",
+      "summary": "Claude Code、Codex、Cursor、OpenCodeなどのエージェントを共通のオーケストレーション層で実行・管理するツールです。複数エージェントの併用、セッション共有、ポリシー設定、クラウドサンドボックスの利用をREADMEで案内しています。これらはREADMEに記載された機能説明であり、独立した実機検証"
     },
     {
       "name": "dsh-purge Community",
@@ -41490,6 +41569,37 @@
       "summary": "ego liteのブラウザーAgent向けの可 pluggableな意思決定層です。既定ではJev（System One）を使い、番号付き要素表を入力として、操作（クリック、テキスト入力、選択、スクロール、待機、完了、ブロック）と対象要素を一度のリクエストで返します。READMEによると、ほかに構造化抽出、アクションキ"
     },
     {
+      "name": "Pi Live Compact",
+      "genre": "agent-framework",
+      "url": "https://github.com/MerkyorLynn/pi-live-compact",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載のベンチマークは作者による報告で、独立した実測としては確認していません。各環境での効果や再現性も未確認です。",
+      "repo": "MerkyorLynn/pi-live-compact",
+      "stars": 34,
+      "forks": 1,
+      "open_issues": 1,
+      "size_kb": 12485,
+      "language": "JavaScript",
+      "created": "2026-11-12",
+      "updated": "2026-12-26",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 34,
+      "commits_90d": 62,
+      "commit_cadence": "daily",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124035114074046702"
+      ],
+      "fetched_at": "2026-12-26T10:15:58.739258+00:00",
+      "path": "entries/agent-framework/merkyorlynn-pi-live-compact.md",
+      "summary": "Piの履歴投影とusageコールバックを使い、長いツール結果の入口アーカイブ（L1）、完了タスクの剪裁（L2）、モデルへの段階折り畳み依頼（L3）を行う拡張です。READMEによると拡張自身はモデルを呼び出しません。アーカイブや折り畳みの原文は、live_compact_contextなどで検索・読み戻せます。Pi T"
+    },
+    {
       "name": "michaelboeding/skills",
       "genre": "agent-framework",
       "url": "https://github.com/michaelboeding/skills",
@@ -41672,6 +41782,37 @@
       "last_release_at": "2026-11-12",
       "path": "entries/agent-framework/brainwires-jevwire.md",
       "summary": "状態と型付き質問を入力し、定義済みの回答候補に対する確率を返す分類モデルをハーネスに接続します。README記載では、7つのMCPツール、各ツールに対応する組み込み用のrun関数、Claude Codeのフックを提供します。生成、算術、数え上げ、日付比較、複数段階の推論には使わないと説明されています。出典: https"
+    },
+    {
+      "name": "Hybro",
+      "genre": "agent-framework",
+      "url": "https://github.com/hybroai/hybro",
+      "repo": "hybroai/hybro",
+      "license": "Apache-2.0",
+      "stars": 26,
+      "language": "Python",
+      "created": "2026-06-24",
+      "updated": "2026-12-25",
+      "forks": 13,
+      "open_issues": 16,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 271072,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/kevinlu310/status/2136762185015775261"
+      ],
+      "fetched_at": "2026-12-26T10:19:43.368287+00:00",
+      "path": "entries/agent-framework/hybroai-hybro.md",
+      "summary": "公式READMEでは、Hybroをエージェント相互運用プラットフォームとして説明しています。A2A経由でエージェントを接続し、互換MCPクライアントからエージェントの検索、メッセージ送信、セッションの読み取りができます。アプリ、MCP、APIから作業を送信する手順も掲載されています。"
     },
     {
       "name": "trc-8004-contracts",
@@ -43063,6 +43204,37 @@
       "fetched_at": "2026-12-21T16:40:44.812859+00:00",
       "path": "entries/agent-framework/geneonosis-neutron-email-triage.md",
       "summary": "READMEによると、Proton Mail Bridge経由でメールを分類する非公式のReact + TypeScript + Electronアプリで、CLIも提供します。CLIは既定でdry-runの分類を行い、履歴・設定・ヘルスチェックを表示できます。READMEは、分類や移動の実機での効果を独立に証明するもの"
+    },
+    {
+      "name": "Oshawott",
+      "genre": "agent-framework",
+      "url": "https://github.com/ming-kang/Oshawott",
+      "repo": "ming-kang/Oshawott",
+      "license": "MIT",
+      "stars": 3,
+      "language": "TypeScript",
+      "created": "2026-11-12",
+      "updated": "2026-12-26",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 78,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 7941,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "確認結果（公式READMEとの相違）: 投稿は会話ごとに独立したファイル領域があると説明しているが、READMEは全会話が共用する10 GiBのワークスペースを説明している。 投稿では会話ごとに独立したファイル領域と説明されているが、READMEでは全会話が10 GiBの共有ワークスペースを使うと記載。ページ変更操作やページ内コード実行は確認を有効にでき、コード実行は毎回コードを表示して確認を待つ。実機での動作は未検証。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124035114074046702"
+      ],
+      "fetched_at": "2026-12-26T10:16:13.836562+00:00",
+      "path": "entries/agent-framework/ming-kang-oshawott.md",
+      "summary": "ChromiumとFirefox向けのPi DurableベースのブラウザーAgent拡張。会話・ツール呼び出し・タスク進行を保存し、ブラウザー再起動後に続行できるとREADMEに記載。ページ閲覧、内容抽出、要素操作、タブ管理に対応。ページ変更操作は確認設定を利用でき、ページ内コードの実行は実行前にコードを表示して確認"
     },
     {
       "name": "Samvada（agent-bus）",
@@ -45456,6 +45628,24 @@
       ],
       "fetched_at": "2026-12-24T20:10:29.208324+00:00",
       "path": "articles/2026-12-17-author-ace-music-v1-flash-yue2.md"
+    },
+    {
+      "name": "ACE-to-YuE2 workflow introduction",
+      "genre": "article",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1ytchvq/workflow_introduction_acetoyue2_for_great_audio/",
+      "published": "2026-12-25",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿本文自体には具体的な操作手順がなく、動画内の説明内容は本文から確認できない。音質向上の効果、実用性、再現性は独立確認していない。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136671644014027234"
+      ],
+      "fetched_at": "2026-12-26T10:16:51.021828+00:00",
+      "path": "articles/2026-12-25-author-ace-to-yue2-workflow-introduction.md"
     },
     {
       "name": "AEGEAN — Three.jsで描く海辺の3D体験",
@@ -54038,6 +54228,24 @@
       ],
       "fetched_at": "2026-12-25T06:50:12.110953+00:00",
       "path": "articles/2026-12-15-author-disrupting-the-use-of-claude-in-a-deceptive-recruitment-operation-for-russia-s-w.md"
+    },
+    {
+      "name": "Diting v0.19.0のローカル利用メモ：HTTP fetch・組み込みMCP・WebMCP",
+      "genre": "article",
+      "url": "https://github.com/yinnho/diting/discussions/120",
+      "published": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "記事の説明と手順は作者の記述であり、独立した実機検証は未確認（unverified）。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/aginxbrowser/status/2136755984638833014"
+      ],
+      "fetched_at": "2026-12-26T10:06:15.633910+00:00",
+      "path": "articles/2026-12-26-author-diting-v0.19.0-http-fetch-mcp-webmcp.md"
     },
     {
       "name": "Do You See What You Draw? A Semantic Closed-Loop Framework for Holistic Evaluation of Unified Multimodal Models",
@@ -83652,6 +83860,37 @@
       "summary": "READMEは「AIと対話してReactアプリを作る」例示アプリと説明している。投稿者はWebサイトのURLを貼ってReactアプリとして再構築できると述べているが、この機能の範囲や結果はREADMEから確認できない。"
     },
     {
+      "name": "Paseo",
+      "genre": "coding-agent",
+      "url": "https://github.com/getpaseo/paseo",
+      "repo": "getpaseo/paseo",
+      "license": "unknown",
+      "stars": 28941,
+      "language": "TypeScript",
+      "created": "2025-10-13",
+      "updated": "2026-12-26",
+      "forks": 3634,
+      "open_issues": 2141,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 312990,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの記載ではlicenseが確認できないため、利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/kevinlu310/status/2136762185015775261"
+      ],
+      "fetched_at": "2026-12-26T10:18:57.187180+00:00",
+      "path": "entries/coding-agent/getpaseo-paseo.md",
+      "summary": "Claude Code、Codex、Copilot、OpenCodeなどのコーディングエージェントを共通の環境から利用できる。複数のエージェントをそれぞれのworktreeで並行実行し、ファイル編集、差分レビュー、プルリクエスト、ターミナルを扱う。デスクトップ、モバイル、Web、CLIに対応するとREADMEに記載され"
+    },
+    {
       "name": "Vibe Kanban",
       "genre": "coding-agent",
       "url": "https://github.com/BloopAI/vibe-kanban",
@@ -108434,6 +108673,37 @@
       "summary": "READMEによると、Claude CodeにHTML/CSS/JavaScriptによる自己完結型アニメーションの作成を指示するスキル。生成物は単一HTMLファイルで、色のCSSカスタムプロパティ、アニメーションのタイミング、操作バーなどの設計指針を含む。動画書き出しは別のhtml-to-video CLI（h2v）"
     },
     {
+      "name": "lmsk",
+      "genre": "coding-agent",
+      "url": "https://github.com/HugoLopes45/lmsk",
+      "repo": "HugoLopes45/lmsk",
+      "license": "MIT",
+      "stars": 5,
+      "language": "TypeScript",
+      "created": "2026-11-09",
+      "updated": "2026-12-21",
+      "forks": 0,
+      "open_issues": 4,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 61,
+      "size_kb": 969,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の機能・検出ルール数・動作説明は作者による説明で、独立した実機検証は未確認。検出されない形式の秘密、画像・PDF・署名データ、ツールや応答の一部などに制限がある。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124035114074046702"
+      ],
+      "fetched_at": "2026-12-26T10:16:09.944817+00:00",
+      "path": "entries/coding-agent/hugolopes45-lmsk.md",
+      "summary": "READMEによると、lmskはClaude Codeではローカルプロキシ、piでは拡張機能として動作し、モデルへ送るリクエスト内で検出したAPIキー、パスワード、トークン、メールアドレスなどを偽値に置換する。対応するファイル・シェルツールの呼び出しでは完全一致する偽値を元の値に戻し、読み取る返信にも条件付きで元の値を"
+    },
+    {
       "name": "opencode-context-panel",
       "genre": "coding-agent",
       "url": "https://github.com/tazmen3/opencode-context-panel",
@@ -109426,6 +109696,37 @@
       "fetched_at": "2026-12-24T13:30:13.438533+00:00",
       "path": "entries/coding-agent/pratnomenis-pi-a2ui.md",
       "summary": "Piのターミナル内で、関連する質問をまとめたフォームを表示し、回答を次の処理に渡せる。READMEではNode.jsのバージョン、OS、テストランナーを選んでCIワークフロー作成前に指定する例を挙げている。フォームのほか、表示を維持するウィジェットと読み取り専用ビューアーも提供する。"
+    },
+    {
+      "name": "pi-ipython",
+      "genre": "coding-agent",
+      "url": "https://github.com/hiennguyen9874/pi-ipython",
+      "repo": "hiennguyen9874/pi-ipython",
+      "license": "unknown",
+      "stars": 2,
+      "language": "TypeScript",
+      "created": "2026-11-16",
+      "updated": "2026-12-25",
+      "forks": 2,
+      "open_issues": 50,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 2126,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEはカーネルがサンドボックスではなく、ユーザー権限でファイル操作・プログラム起動・ネットワーク利用を行えると明記。piの通常の権限確認はCell内の操作を検査せず、環境変数の秘密情報もモデルのコンテキストへ出る可能性がある。READMEに記載された機能説明であり、独立した動作検証は未実施。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124035114074046702"
+      ],
+      "fetched_at": "2026-12-26T10:16:29.760356+00:00",
+      "path": "entries/coding-agent/hiennguyen9874-pi-ipython.md",
+      "summary": "モデルが直接呼び出すツールをipythonにまとめ、永続Pythonカーネルでコードを実行する。セル間で変数、関数、importが維持され、会話のcompact後もカーネル内の状態が残る。Pythonからファイル読み込み、シェルコマンド、他のpiツール呼び出しができる。"
     },
     {
       "name": "pi-time-machine",
@@ -113354,6 +113655,37 @@
       "summary": "Web・ターミナルUIを自律的に探索し、指定された性質が成立するか検証するプロパティベーステストツール。"
     },
     {
+      "name": "LLM-as-a-Verifier",
+      "genre": "eval",
+      "url": "https://github.com/llm-as-a-verifier/llm-as-a-verifier",
+      "repo": "llm-as-a-verifier/llm-as-a-verifier",
+      "license": "MIT",
+      "stars": 3391,
+      "language": "Python",
+      "created": "2026-04-09",
+      "updated": "2026-12-23",
+      "forks": 292,
+      "open_issues": 36,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 118617,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された性能値はプロジェクト側の報告であり、独立検証ではない。APIキーが必要な実行例がある。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136671864852226064"
+      ],
+      "fetched_at": "2026-12-26T10:14:33.306365+00:00",
+      "path": "entries/eval/llm-as-a-verifier-llm-as-a-verifier.md",
+      "summary": "LLMを使って候補の比較・採点を行い、Best-of-N選択やエージェントの進捗追跡に使うフレームワーク。READMEには画像候補の比較、ベンチマーク例も記載されている。"
+    },
+    {
       "name": "τ²-bench",
       "genre": "eval",
       "url": "https://github.com/sierra-research/tau2-bench",
@@ -113794,6 +114126,37 @@
       "last_release_at": "2026-11-10",
       "path": "entries/eval/huggingface-repo2rlenv.md",
       "summary": "既存リポジトリのマージ済みPR、コミット履歴、セキュリティ勧告、関数、端末記録などをもとに、コーディングエージェントの学習・評価向けタスク環境を生成する。READMEは24種類の生成器とHarbor形式への出力を説明している。"
+    },
+    {
+      "name": "whiteboard-ai-tutor",
+      "genre": "eval",
+      "url": "https://github.com/molly554/whiteboard-ai-tutor",
+      "repo": "molly554/whiteboard-ai-tutor",
+      "license": "MIT",
+      "stars": 663,
+      "language": "HTML",
+      "created": "2026-11-11",
+      "updated": "2026-12-18",
+      "forks": 38,
+      "open_issues": 7,
+      "commits_30d": 21,
+      "commit_cadence": "daily",
+      "commits_90d": 39,
+      "size_kb": 9896,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの取得本文は途中で途切れており、依存関係・実行条件・最短手順の該当箇所を確認できない。README記載のベンチマーク結果は著者側の報告で、独立実測ではない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/TheArthiAI/status/2124047568976191790"
+      ],
+      "fetched_at": "2026-12-26T10:07:47.119777+00:00",
+      "path": "entries/eval/molly554-whiteboard-ai-tutor.md",
+      "summary": "LLMがJSON形式で描画指示を出し、ブラウザー上のプレイヤーが手書き風にホワイトボードへ再生する参照実装と、Claude・Gemini・DeepSeekのモデル比較ベンチマークを含む。READMEによると、記録済みレッスンを再生でき、モデル比較画面で同じ質問のボードや記録された指標を見比べられる。新しいレッスンの生成"
     },
     {
       "name": "PatchScope",
@@ -114847,6 +115210,37 @@
       "fetched_at": "2026-12-22T00:00:40.468474+00:00",
       "path": "entries/eval/a2sys-ai-agent-studio.md",
       "summary": "公式READMEの説明では、ベンチマークタスクセット上でエージェントを実行してタスクごとのスコアを得られる。試行のモデル呼び出し・ツール呼び出しをトレースで確認し、完了した試行を任意のステップから分岐して、指示・ツール結果・モデルを変更して再実行できる。実験の実行結果、コスト、タスクごとの結果を比較できる。これらはRE"
+    },
+    {
+      "name": "Paint-RL",
+      "genre": "eval",
+      "url": "https://github.com/OpenVerify-AI/Paint-RL",
+      "repo": "OpenVerify-AI/Paint-RL",
+      "license": "unknown",
+      "stars": 25,
+      "language": "Python",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 1,
+      "commit_cadence": "monthly",
+      "commits_90d": 1,
+      "size_kb": 491,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "リポジトリのライセンスはGitHub API上でunknown。READMEに評価結果は記載されているが、この候補資料だけでは独立した再現・実測を確認していない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136671864852226064"
+      ],
+      "fetched_at": "2026-12-26T10:14:50.922782+00:00",
+      "path": "entries/eval/openverify-ai-paint-rl.md",
+      "summary": "Inkling-SmallまたはInkling-2-Miniを使い、テキスト指示からp5.brushのJavaScriptスケッチを生成して水彩風画像を描く学習レシピ。READMEでは、LLM-as-a-Verifierによる細粒度の報酬と、通常のLLM-as-a-Judge報酬を比較できるとしている。"
     },
     {
       "name": "ProgramBench Pro",
@@ -116646,6 +117040,22 @@
       "path": "articles/2026-11-20-author-kotoba.md"
     },
     {
+      "name": "LLM-as-a-Verifier: A General-Purpose Verification Framework",
+      "genre": "eval",
+      "url": "https://arxiv.org/abs/2607.05391",
+      "published": "2026-07-06",
+      "flags": [],
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ai_hakase_/status/2136671864852226064"
+      ],
+      "fetched_at": "2026-12-26T10:14:10.367714+00:00",
+      "path": "articles/2026-07-06-author-llm-as-a-verifier-a-general-purpose-verification-framework.md"
+    },
+    {
       "name": "LLMは令和8年の税金を計算できるか — 正解を計算エンジンに作らせた120問のベンチマーク",
       "genre": "eval",
       "url": "https://zenn.dev/aioneautopilot/articles/jp-tax-bench-reiwa8",
@@ -116741,6 +117151,37 @@
       ],
       "fetched_at": "2026-12-25T03:55:40.511286+00:00",
       "path": "articles/2026-10-14-author-minfovisqa-a-multilingual-benchmark-for-information-rich-visual-question-answeri.md"
+    },
+    {
+      "name": "MasterFabric · Airflow MLOps",
+      "genre": "eval",
+      "url": "https://github.com/masterfabric/masterfabric-airflow-mlops",
+      "repo": "masterfabric/masterfabric-airflow-mlops",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 64,
+      "size_kb": 4506,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の実行結果・性能値は作者の報告で、独立した再現性は未確認。README抜粋にライセンスの記載がないため、利用条件は不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/gurkandev/status/2124024662413770896"
+      ],
+      "fetched_at": "2026-12-26T10:15:55.734853+00:00",
+      "path": "entries/eval/masterfabric-masterfabric-airflow-mlops.md",
+      "summary": "Airflowによる月次解約予測パイプラインを題材に、11項目のデータ品質ゲート、PSIによる特徴量ドリフト確認、再学習判断、MLflowへのモデル登録とchampion alias更新、FastAPIによるalias追従配信、カナリア評価とロールバックを扱う。Feastのpoint-in-time学習特徴量とオンライ"
     },
     {
       "name": "Mistral 5 Nano vs qfn3.8 Merlin W4A16 · Three.js test",
@@ -152330,6 +152771,35 @@
       "summary": "Amazonの商品検索、ASINによる詳細取得、価格履歴の集計、割引商品の検索、目標価格の監視、複数マーケットプレイスの比較をMCPツールとして提供する。価格監視はSQLiteに保存し、オンデマンドで再確認する。日本を含む12のマーケットプレイスを扱うとREADMEに記載されている。"
     },
     {
+      "name": "ae-mcp",
+      "genre": "mcp-server",
+      "url": "https://github.com/ptewalk/ae-mcp",
+      "repo": "ptewalk/ae-mcp",
+      "license": "MIT",
+      "stars": 4,
+      "language": "Rust",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 10,
+      "commit_cadence": "weekly",
+      "commits_90d": 10,
+      "size_kb": 225,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/ichigoro_15/status/2136749195180536230"
+      ],
+      "fetched_at": "2026-12-26T10:10:12.199183+00:00",
+      "path": "entries/mcp-server/ptewalk-ae-mcp.md",
+      "summary": "After EffectsをAIアシスタントに接続するMCPサーバー。READMEは、プロジェクトやコンポジション、レイヤー、キーフレーム、エフェクト、テキスト、3Dカメラ・ライト、レンダーキューなどを扱う17 MCPツールと217操作を挙げている。音声解析、フレーム・プレビュー出力、式の検査、動画レンダリング機能も記"
+    },
+    {
       "name": "pixelduet",
       "genre": "mcp-server",
       "url": "https://github.com/kimjungminn24/pixel-duet",
@@ -153148,6 +153618,37 @@
       "summary": "AIエージェント向けに日時計算を提供する。"
     },
     {
+      "name": "Developer Profile MCP server",
+      "genre": "mcp-server",
+      "url": "https://github.com/furkanvijapura/developer-profile-mcp",
+      "repo": "furkanvijapura/developer-profile-mcp",
+      "license": "MIT",
+      "stars": 0,
+      "language": "TypeScript",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "forks": 1,
+      "open_issues": 1,
+      "commits_30d": 5,
+      "commit_cadence": "weekly",
+      "commits_90d": 5,
+      "size_kb": 105,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/FurkanVijapura/status/2136752492725862532"
+      ],
+      "fetched_at": "2026-12-26T10:06:40.083310+00:00",
+      "path": "entries/mcp-server/furkanvijapura-developer-profile-mcp.md",
+      "summary": "公開されている職務プロフィール情報を、MCPの10個の読み取り専用ツール、Markdownリソース、3つのプロンプト、5つのAgent Skills経由でAIアシスタントに提供する。READMEにはプロフィール、経験、学歴・資格、スキル、モバイル・AIの専門性、プロジェクト、サービス、連絡先情報が対象として挙げられてい"
+    },
+    {
       "name": "Freebies MCP",
       "genre": "mcp-server",
       "url": "https://github.com/jsh110119526-del/freebies-mcp",
@@ -153224,6 +153725,24 @@
       ],
       "fetched_at": "2026-12-06T08:37:28.451247+00:00",
       "path": "articles/2026-12-04-author-google-drive-mcp.md"
+    },
+    {
+      "name": "Google Search Console MCP: Step by Step Setup Guide (OAuth + 36 Free Tools)",
+      "genre": "mcp-server",
+      "url": "https://suganthan.com/blog/google-search-console-mcp-server/",
+      "published": "2026-03-22",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ツール数、機能、無料・オープンソース、ローカル実行やデータ取扱いに関する説明は記事執筆者の記述で、独立検証していません。記事には実用・再現性未確認の注意を付けてください。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/suganthan/status/2136762789427589437"
+      ],
+      "fetched_at": "2026-12-26T10:08:55.276481+00:00",
+      "path": "articles/2026-03-22-author-google-search-console-mcp-step-by-step-setup-guide-oauth-36-free-tools.md"
     },
     {
       "name": "JustLend MCP Server（full, read + write）",
@@ -165629,6 +166148,37 @@
       "summary": "ローカルでオープンモデルを実行するMagnitudeの、モデル別・ハードウェア別ベンチマークを参照するページ。"
     },
     {
+      "name": "MasterFabric · LLM Serving Bench",
+      "genre": "model-serving",
+      "url": "https://github.com/masterfabric/masterfabric-llm-serving-bench",
+      "repo": "masterfabric/masterfabric-llm-serving-bench",
+      "license": "unknown",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の数値・結論を独立に再測定したものではありません。READMEでは測定条件や未制御事項をADR 0002に案内していますが、その内容は今回の確認資料に含まれていません。ライセンスはGitHub API上でunknownです。 GitHub APIでライセンスを確認できていません。",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 2132,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-23",
+      "archived": false,
+      "commits_30d": 0,
+      "commits_90d": 51,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/gurkandev/status/2124024662413770896"
+      ],
+      "fetched_at": "2026-12-26T10:16:41.303729+00:00",
+      "path": "entries/model-serving/masterfabric-masterfabric-llm-serving-bench.md",
+      "summary": "READMEでは、llama.cppのMetal GPU実行・CPUコンテナ実行とApple MLXを比較し、同時リクエスト数、プロンプト長、重み量子化、KVキャッシュ量子化、プロンプトキャッシュ、長文コンテキスト、投機的デコードを測定対象として説明しています。負荷生成スクリプトと結果ファイルを用いたベンチマーク構成で"
+    },
+    {
       "name": "Maxwell-V1-Flash",
       "genre": "model-serving",
       "url": "https://huggingface.co/maxwell-model/Maxwell-V1-Flash",
@@ -172407,6 +172957,37 @@
       "summary": "構造化データ（表や時系列など）を扱うPythonライブラリ。市場データの分析・整理に利用する例が投稿で紹介されている。"
     },
     {
+      "name": "TanStack Query",
+      "genre": "other",
+      "url": "https://github.com/TanStack/query",
+      "repo": "TanStack/query",
+      "license": "MIT",
+      "stars": 50865,
+      "language": "TypeScript",
+      "created": "2019-09-10",
+      "updated": "2026-12-25",
+      "forks": 4226,
+      "open_issues": 195,
+      "commits_30d": 63,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 154668,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136684964125241642"
+      ],
+      "fetched_at": "2026-12-26T10:13:03.943852+00:00",
+      "path": "entries/other/tanstack-query.md",
+      "summary": "サーバー状態の取得、キャッシュ、同期、更新を簡素化する非同期状態管理ライブラリです。READMEには、REST・GraphQL・Promiseなどに対応するプロトコル非依存の取得、再取得、ページネーション、無限スクロール、ミューテーション、依存クエリ、バックグラウンド更新、プリフェッチ、キャンセル、React Susp"
+    },
+    {
       "name": "Bevy",
       "genre": "other",
       "url": "https://github.com/bevyengine/bevy",
@@ -173024,6 +173605,37 @@
       "fetched_at": "2026-12-22T20:40:17.476672+00:00",
       "path": "entries/other/sharkdp-fd.md",
       "summary": "ファイルシステム内の項目を検索するコマンドラインツール。正規表現またはglobによる検索、拡張子指定、隠しファイルやignore対象の検索ができる。"
+    },
+    {
+      "name": "Zod",
+      "genre": "other",
+      "url": "https://github.com/colinhacks/zod",
+      "repo": "colinhacks/zod",
+      "license": "MIT",
+      "stars": 44711,
+      "language": "TypeScript",
+      "created": "2020-03-07",
+      "updated": "2026-12-23",
+      "forks": 2515,
+      "open_issues": 178,
+      "commits_30d": 24,
+      "commit_cadence": "daily",
+      "commits_90d": 75,
+      "size_kb": 27400,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136684964125241642"
+      ],
+      "fetched_at": "2026-12-26T10:11:49.650147+00:00",
+      "path": "entries/other/colinhacks-zod.md",
+      "summary": "TypeScript向けのスキーマ検証ライブラリ。スキーマを定義し、入力データを検証して型付きの結果を得られる。READMEには、オブジェクトのスキーマ定義、.parse()による検証、.safeParse()による結果処理、型推論の例がある。"
     },
     {
       "name": "Puter",
@@ -175274,6 +175886,37 @@
       "fetched_at": "2026-12-21T19:30:44.536726+00:00",
       "path": "entries/other/atsushisakai-pythonrobotics.md",
       "summary": "ロボティクスアルゴリズムのPythonコード集と教科書を提供する。READMEは、拡張カルマンフィルタによる位置推定、GPS/IMU融合、パーティクルフィルタ、経路計画、経路追従、アーム・空中・二足歩行の例を挙げている。"
+    },
+    {
+      "name": "Uppy",
+      "genre": "other",
+      "url": "https://github.com/transloadit/uppy",
+      "repo": "transloadit/uppy",
+      "license": "MIT",
+      "stars": 31131,
+      "language": "TypeScript",
+      "created": "2015-11-16",
+      "updated": "2026-12-24",
+      "forks": 2146,
+      "open_issues": 139,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 464892,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・有効性・依存関係。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136684964125241642"
+      ],
+      "fetched_at": "2026-12-26T10:10:46.108519+00:00",
+      "path": "entries/other/transloadit-uppy.md",
+      "summary": "ブラウザーからファイルを選択・プレビューし、S3、Cloudflare R2、Supabase Storage、Vercel Blob、自前サーバーなどへアップロードするJavaScriptライブラリ。tus標準による再開可能アップロードに対応するとREADMEに記載されています。React、Next.js、Vue、S"
     },
     {
       "name": "watermarks-remover",
@@ -184404,6 +185047,37 @@
       "summary": "手持ちのテキストから語彙とマージ規則を学習し、文字列をトークンID列へ変換して復号できる。BasicTokenizerとRegexTokenizerで事前分割の影響を比較できる。"
     },
     {
+      "name": "react-hot-toast",
+      "genre": "other",
+      "url": "https://github.com/timolins/react-hot-toast",
+      "repo": "timolins/react-hot-toast",
+      "stars": 11002,
+      "forks": 382,
+      "open_issues": 144,
+      "size_kb": 2230,
+      "language": "TypeScript",
+      "created": "2020-12-07",
+      "updated": "2026-09-16",
+      "archived": false,
+      "license": "MIT",
+      "commits_30d": 0,
+      "commits_90d": 0,
+      "commit_cadence": "stale",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 有効性・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136684964125241642"
+      ],
+      "fetched_at": "2026-12-26T10:09:59.336568+00:00",
+      "path": "entries/other/timolins-react-hot-toast.md",
+      "summary": "Reactアプリで通知を表示できる。READMEはカスタマイズ、Promise APIによるローディング表示、アクセシビリティ、headless hooksを特徴として挙げている。"
+    },
+    {
       "name": "OpenSCAD",
       "genre": "other",
       "url": "https://github.com/openscad/openscad",
@@ -188021,6 +188695,37 @@
       "summary": "粘贴网盘分享链接、视频作品链接或 P2P 链接，解析内容并浏览、预览或下载。README 列出的网盘包括夸克、UC、迅雷、百度、139、123、115、光鸭和蓝奏云；视频平台包括抖音、快手、微博、小红书、哔哩哔哩、AcFun 和 Pixiv。还列有 GitHub 浏览与下载、浏览器下载接管、并发分片与断点续传等功能。以"
     },
     {
+      "name": "react-error-boundary",
+      "genre": "other",
+      "url": "https://github.com/bvaughn/react-error-boundary",
+      "repo": "bvaughn/react-error-boundary",
+      "license": "MIT",
+      "stars": 7993,
+      "language": "TypeScript",
+      "created": "2017-07-18",
+      "updated": "2026-12-07",
+      "forks": 232,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 17,
+      "size_kb": 8099,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 依存関係・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136684964125241642"
+      ],
+      "fetched_at": "2026-12-26T10:11:00.927739+00:00",
+      "path": "entries/other/bvaughn-react-error-boundary.md",
+      "summary": "Reactコンポーネントの子孫ツリーでレンダリング中に発生したエラーを捕捉し、fallback UIを表示できます。fallbackからresetErrorBoundaryを呼び出して再試行する例がREADMEにあります。useErrorBoundaryフックは、最寄りの境界でエラーを表示またはリセットする用途です。"
+    },
+    {
       "name": "Cult UI",
       "genre": "other",
       "url": "https://github.com/nolly-studio/cult-ui",
@@ -189846,6 +190551,37 @@
       "fetched_at": "2026-12-18T14:12:34.790531+00:00",
       "path": "entries/other/rodzill4-material-maker.md",
       "summary": "公式READMEは、プロシージャルなテクスチャ作成と3Dモデルへのペイントに使えるツールと説明しています。UIはGodotのGraphEditベースで、テクスチャとブラシをノードとして接続して扱います。"
+    },
+    {
+      "name": "Boring avatars",
+      "genre": "other",
+      "url": "https://github.com/boringdesigners/boring-avatars",
+      "repo": "boringdesigners/boring-avatars",
+      "license": "MIT",
+      "stars": 6535,
+      "language": "TypeScript",
+      "created": "2020-12-23",
+      "updated": "2026-06-19",
+      "forks": 219,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3053,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "投稿中の短縮URLとこのリポジトリの対応関係、および投稿者が述べる用途の詳細は、添付READMEだけでは確認できない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136684964125241642"
+      ],
+      "fetched_at": "2026-12-26T10:12:40.556196+00:00",
+      "path": "entries/other/boringdesigners-boring-avatars.md",
+      "summary": "ユーザー名、メールアドレス、または任意の文字列からSVG形式のプロフィールアバターを生成するReactライブラリ。READMEには6種類のvariant、サイズ、色、正方形表示の設定例がある。"
     },
     {
       "name": "melonJS 2",
@@ -194300,6 +195036,37 @@
       "summary": "公式READMEによると、人物・顔の自動認識、角度補正、背景色の変更、証明写真の自動トリミング、写真のレイアウトができます。CLIには、写真種別・用紙サイズ・行列数・余白・裁ち落とし線などの設定項目もあります。READMEは、入力を一般的な要件に合う単独人物の肖像写真としており、複雑な写真では予期しない結果が起きる場合"
     },
     {
+      "name": "ThumbHash",
+      "genre": "other",
+      "url": "https://github.com/evanw/thumbhash",
+      "repo": "evanw/thumbhash",
+      "license": "MIT",
+      "stars": 4257,
+      "language": "Swift",
+      "created": "2023-03-22",
+      "updated": "2024-05-26",
+      "forks": 92,
+      "open_issues": 28,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 105,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは画像読み込み時の体験改善を目的として説明している。実用時の効果や再現性は独立に確認していない。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136684964125241642"
+      ],
+      "fetched_at": "2026-12-26T10:09:53.730533+00:00",
+      "path": "entries/other/evanw-thumbhash.md",
+      "summary": "画像のプレースホルダーをコンパクトに表現し、実画像の読み込み中に表示できる。READMEによると、画像の縦横比、より詳しい画像情報、色、アルファチャンネルを表現する。"
+    },
+    {
       "name": "Agentic Design Patterns — 学習用PDF・Notebook",
       "genre": "other",
       "url": "https://github.com/evoiz/Agentic-Design-Patterns",
@@ -197180,6 +197947,37 @@
       "fetched_at": "2026-12-21T20:58:10.624993+00:00",
       "path": "entries/other/czzzzzzj-mdldm-maitian.md",
       "summary": "公式READMEの説明では、複数の動画配信プラットフォーム向けの配信計画、投稿フォームへの入力、投稿後のリンク取得、視聴・反応・フォロワー数の収集、ダッシュボード表示、通知に対応する。国内プラットフォームではフォーム入力後に停止し、利用者が公開操作を行う設計とされる。自社サイトを接続するコンバージョン機能も記載されてい"
+    },
+    {
+      "name": "LiberNT",
+      "genre": "other",
+      "url": "https://github.com/LiberNT/LiberNT",
+      "repo": "LiberNT/LiberNT",
+      "license": "GPL-3.0",
+      "stars": 3237,
+      "language": "C",
+      "created": "2026-05-04",
+      "updated": "2026-12-26",
+      "forks": 243,
+      "open_issues": 761,
+      "commits_30d": 100,
+      "commit_cadence": "daily",
+      "commits_90d": 100,
+      "size_kb": 1053474,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEは開発中のプレリリースで、依存するPCではなく仮想マシンまたは予備機で試すよう案内しています。Windows 11互換性や普段使うWindowsソフトの動作は、READMEの記載だけでは確認できません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/0xGky/status/2136728217696546923"
+      ],
+      "fetched_at": "2026-12-26T10:05:29.658461+00:00",
+      "path": "entries/other/libernt-libernt.md",
+      "summary": "amd64、arm64、riscv64を主な対象とするNT系OSプロジェクトです。READMEではUEFI起動、PCIe・USB・ストレージ関連、Raspberry Piなどのボード対応、NTFSへのインストール機能を説明しています。Mesaを使うグラフィックスドライバーモデルや、FEXを使うArm上のWoW64はビル"
     },
     {
       "name": "Zrythm",
@@ -210309,6 +211107,37 @@
       "fetched_at": "2026-12-19T18:15:50.211313+00:00",
       "path": "entries/other/tordanik-osm2world.md",
       "summary": "OpenStreetMapデータから3Dモデルを作成し、glTF/glb、OBJ、POV-Ray形式で出力できる。3D Tilesの生成と、OpenGLによる画像レンダリングにも対応するとREADMEに記載されている。利用形態はコマンドラインツール、デスクトップアプリ付属のGUIビューアー、Maven/Gradle経由"
+    },
+    {
+      "name": "zundo",
+      "genre": "other",
+      "url": "https://github.com/charkour/zundo",
+      "repo": "charkour/zundo",
+      "license": "MIT",
+      "stars": 905,
+      "language": "TypeScript",
+      "created": "2021-04-02",
+      "updated": "2026-01-30",
+      "forks": 30,
+      "open_issues": 24,
+      "commits_30d": 0,
+      "commit_cadence": "stale",
+      "commits_90d": 0,
+      "size_kb": 3034,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "一次資料で未確認: 技術背景・実行条件。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/awe0_io/status/2136684964125241642"
+      ],
+      "fetched_at": "2026-12-26T10:12:03.137319+00:00",
+      "path": "entries/other/charkour-zundo.md",
+      "summary": "Zustandのストアにtemporalミドルウェアを追加し、undo、redo、履歴消去を使える。履歴に含める状態の選択、保存件数の上限、状態比較関数などを設定できる。"
     },
     {
       "name": "All-In-One Music Structure Analyzer",
@@ -231728,6 +232557,68 @@
       "summary": "Godot 4.6製の2D精密ピクセルプラットフォーマー。メインルートは中程度の難易度で、全11枚のコイン収集では危険な脇道、崖際の落下、狭い移動足場のタイミングが求められる。緑・赤のスライムや、地形内に配置された短い案内文がある。ブラウザーでプレイでき、プロジェクトをGodotで開いてローカル実行できる。"
     },
     {
+      "name": "MasterFabric Data Architecture",
+      "genre": "other",
+      "url": "https://github.com/masterfabric/masterfabric-data-architecture-adr",
+      "repo": "masterfabric/masterfabric-data-architecture-adr",
+      "license": "unknown",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 59,
+      "size_kb": 3460,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/gurkandev/status/2124024662413770896"
+      ],
+      "fetched_at": "2026-12-26T10:16:41.408530+00:00",
+      "path": "entries/other/masterfabric-masterfabric-data-architecture-adr.md",
+      "summary": "READMEは、モバイル事業者向けの参照データ・AI基盤を、lakehouse、streaming、MLOps、オンプレLLM、LLM servingなど8つのラボと結び付けて説明する。全体構成図、C4図、13件のADR、測定値に基づくコストモデル、Cloudera対応表を収録し、各ラボのREADMEにある104件の数"
+    },
+    {
+      "name": "MasterFabric GenAI Foundations",
+      "genre": "other",
+      "url": "https://github.com/masterfabric/masterfabric-genai-foundations",
+      "repo": "masterfabric/masterfabric-genai-foundations",
+      "license": "unknown",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 48,
+      "size_kb": 3302,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "提示されたREADME本文はQuickstartの前で途切れているため、導入手順、依存関係、実行条件は確認できない。ライセンスも確認できない。結果や性能値はREADMEに記載された作者側の報告で、独立実測ではない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/gurkandev/status/2124024662413770896"
+      ],
+      "fetched_at": "2026-12-26T10:16:42.838244+00:00",
+      "path": "entries/other/masterfabric-masterfabric-genai-foundations.md",
+      "summary": "READMEの説明では、PyTorchでGPT形式の文字単位Transformer、LoRA、GAN、REINFORCE、WGAN-GP、DDPM・DDIM、小規模画像向け拡散モデル、DPO、Classifier-Free Guidanceを実装。各項目にテスト、実行済みノートブック、結果が用意されていると記載されてい"
+    },
+    {
       "name": "Patalight",
       "genre": "other",
       "url": "https://github.com/Slyre/patalight",
@@ -232309,6 +233200,37 @@
       "fetched_at": "2026-12-22T12:16:28.994772+00:00",
       "path": "entries/other/learnmore-smart-no-anthropic-headers.md",
       "summary": "READMEによると、9種類のホスティング／プロキシ環境向け設定でAnthropic系botのUser-AgentをHTTP 451で拒否し、TDM opt-out関連ヘッダーを付ける。サイトに対してUser-Agent拒否、robots.txt、tdmrep.json、応答ヘッダーを検査するNode.js CLIも掲"
+    },
+    {
+      "name": "pi-yt",
+      "genre": "other",
+      "url": "https://github.com/heohlee/pi-yt",
+      "repo": "heohlee/pi-yt",
+      "license": "MIT",
+      "stars": 1,
+      "language": "TypeScript",
+      "created": "2026-11-09",
+      "updated": "2026-12-21",
+      "forks": 0,
+      "open_issues": 2,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 77,
+      "size_kb": 506,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEではLinuxをサポート対象とし、macOSは未テスト、Windowsは非対応としている。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/GitTrend0x/status/2124035114074046702"
+      ],
+      "fetched_at": "2026-12-26T10:16:26.190501+00:00",
+      "path": "entries/other/heohlee-pi-yt.md",
+      "summary": "PiからYouTubeライブラリを再生する。README記載の機能は、Recommended、History、Watch later、Liked videos、プレイリスト、キュー、検索のオーバーレイ表示、再生・シャッフル・キュー操作・シーク・音量調整、Piステータスバーでの再生状況表示。"
     },
     {
       "name": "ranotion",
@@ -233354,6 +234276,30 @@
       "fetched_at": "2026-12-26T02:58:24Z",
       "path": "models/other/ivanbanny-dirtflow-v0.md",
       "summary": "テキスト、観測済みブロック、編集範囲、読み取り専用の周辺コンテキストを条件に、Minecraftの建築を生成・編集する2段階モデル。形状を生成した後、候補位置に完全なブロック状態を割り当てる。build/replace、complete、repair、materialsの各タスクに対応するとモデルカードに記載されている"
+    },
+    {
+      "name": "Dust Research v1 2B",
+      "genre": "other",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-2b",
+      "model": "Sandflow/dust-research-v1-2b",
+      "license": "cc-by-nc-4.0",
+      "downloads": 2632,
+      "likes": 35,
+      "created": "2026-12-01",
+      "updated": "2026-12-15",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GPU要件の「24 GB」は作者ページの記載だが、GPUの型番や環境別の実行条件は明記されていない。ベンチマーク値と生成機能の説明は作者による記載で、独立した実機検証は未確認。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/dextune/status/2132865287842344997"
+      ],
+      "fetched_at": "2026-12-26T10:06:49.020284+00:00",
+      "path": "models/other/sandflow-dust-research-v1-2b.md",
+      "summary": "作者のモデルカードによると、画像または文章を入力して、部品名や寸法を持つSand3D Pythonプログラムを生成する。入力例は単一写真、複数方向の写真、参照シート、メッシュの4方向画像、CAD部品の4方向画像、文章。生成プログラムはBlender上で実行してGLBに書き出す例が示されている。作者はハードサーフェス、植"
     },
     {
       "name": "Edama Petit 0.1 31B A3B Roleplay JA Abliterated GGUF",
@@ -234451,6 +235397,99 @@
       "fetched_at": "2026-12-25T05:22:06.269584+00:00",
       "path": "entries/other/cristianadam-markus.md",
       "summary": "MarkdownをHTMLに変換し、ASTの取得や独自レンダリングも行える。GFM拡張は表、自動リンク、取り消し線、タスクリスト、タグフィルター、LaTeX数式を個別に有効化できる。ストリーミングAPIは確定したブロックを順番に通知する。"
+    },
+    {
+      "name": "MasterFabric Realtime Telco",
+      "genre": "other",
+      "url": "https://github.com/masterfabric/masterfabric-realtime-telco",
+      "repo": "masterfabric/masterfabric-realtime-telco",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-20",
+      "updated": "2026-11-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 48,
+      "size_kb": 5092,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README記載の性能・検知結果は著者が示した実行結果で、独立検証は未確認。実用性と再現性も未確認。ライセンスはGitHub API上でunknown。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/gurkandev/status/2124024662413770896"
+      ],
+      "fetched_at": "2026-12-26T10:14:52.021555+00:00",
+      "path": "entries/other/masterfabric-masterfabric-realtime-telco.md",
+      "summary": "READMEによると、合成した携帯ネットワークKPIをKafkaに送り、Spark Structured StreamingでIcebergのbronze・silver・gold系データ処理とセル単位の状態付きアラート検知を行う構成。重複排除、遅延データのwatermark処理、アラートのMERGE出力を扱う。検知対象"
+    },
+    {
+      "name": "MasterFabric Spark Rust Bench",
+      "genre": "other",
+      "url": "https://github.com/masterfabric/masterfabric-spark-rust-bench",
+      "repo": "masterfabric/masterfabric-spark-rust-bench",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 46,
+      "size_kb": 2946,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "GitHub APIでライセンスはunknown。READMEのベンチマーク結果は作者が記載したApple M4 Pro環境での測定で、別環境での再現性は未確認。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/gurkandev/status/2124024662413770896"
+      ],
+      "fetched_at": "2026-12-26T10:16:48.764716+00:00",
+      "path": "entries/other/masterfabric-masterfabric-spark-rust-bench.md",
+      "summary": "同一の6種類の分析SQLをPySpark、Scala Spark、Polars、Apache DataFusion、DuckDBで実行し、Parquetデータの10M〜200M行で比較する。50M・200M行ではSparkが書き込んだIcebergテーブルの読み込みも扱う。READMEにはクエリ結果の一致確認、実行時間"
+    },
+    {
+      "name": "MasterFabric · Lakehouse Lab",
+      "genre": "other",
+      "url": "https://github.com/masterfabric/masterfabric-lakehouse-lab",
+      "repo": "masterfabric/masterfabric-lakehouse-lab",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-20",
+      "updated": "2026-11-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 51,
+      "size_kb": 5038,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの実測値・機能説明はリポジトリ作者による記載で、独立した実機検証はしていない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/gurkandev/status/2124024662413770896"
+      ],
+      "fetched_at": "2026-12-26T10:15:13.208187+00:00",
+      "path": "entries/other/masterfabric-masterfabric-lakehouse-lab.md",
+      "summary": "合成通信事業者データをlandingし、Apache Sparkでbronze・silver・goldの各層に処理してApache Icebergテーブルへ保存し、TrinoからSQLで参照するlakehouse環境を構築する。READMEでは、重複や遅延レコードのMERGE処理、品質ゲート、スキーマ・パーティション進"
     },
     {
       "name": "Maxwell-V1.0-Flash Heretic SmoothQuant + GPTQ W8A8 INT8",
@@ -240831,6 +241870,35 @@
       "summary": "ComfyUIの「PALEALLOY / Prompt → Lighting Prompt Palette」ノードで、照明関連の項目を一覧から選び、英語のプロンプト文字列を生成する。55項目を5カテゴリに収録し、各項目にサムネイルと英語・日本語ラベルがある。選択値はクリック順に小文字化してカンマ区切りで連結され、同一タ"
     },
     {
+      "name": "ComfyUI Music Style Selector",
+      "genre": "prompt-design",
+      "url": "https://github.com/VRAM-Hoarder/ComfyUI_Music_Style_Selector",
+      "repo": "VRAM-Hoarder/ComfyUI_Music_Style_Selector",
+      "license": "MIT",
+      "stars": 1,
+      "language": "Python",
+      "created": "2026-12-20",
+      "updated": "2026-12-25",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 11,
+      "commit_cadence": "weekly",
+      "commits_90d": 11,
+      "size_kb": 66,
+      "archived": false,
+      "flags": [],
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "risk_notes": "",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136671644014027234"
+      ],
+      "fetched_at": "2026-12-26T10:16:57.640223+00:00",
+      "path": "entries/prompt-design/vram-hoarder-comfyui_music_style_selector.md",
+      "summary": "READMEによると、14カテゴリ・224種類の音楽スタイルを通常のドロップダウンから選べます。選択内容から、指定した接頭辞、スタイル名、BPMの目安、キー傾向、主要楽器を含むテキスト行とスタイル名を出力します。Auto (let the model decide) は空文字を出力します。スタイルの傾向値はREADME"
+    },
+    {
       "name": "ADA MODE for GPT-6.3 Astra",
       "genre": "prompt-design",
       "url": "https://x.com/NFT_Chen/status/2135179359254364539",
@@ -241083,6 +242151,24 @@
       "fetched_at": "2026-12-24T00:00:00+09:00",
       "path": "links/prompt-design/directorslookbook.app-director-s-lookbook.md",
       "summary": "画像や動画などの生成向けに、映画撮影の見た目を参照したプロンプトを組み立てる。"
+    },
+    {
+      "name": "DotsのサブエージェントにGPT-6.3 Astra Ultraで設計・実装・テストを依頼する方法",
+      "genre": "prompt-design",
+      "url": "https://x.com/Majin_AppSheet/status/2132376224798577075",
+      "published": "2026-12-14",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "Codex利用枠が減らないという結果は作者の環境での報告で、継続性やCodex上のAstra Ultraとの出力同等性は未確認。作者自身も比較検証はしていないと述べている。",
+      "type": "article",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/tetumemo/status/2132796575751823614"
+      ],
+      "fetched_at": "2026-12-26T10:13:50.864407+00:00",
+      "path": "articles/2026-12-14-author-dots-gpt-6.3-astra-ultra.md"
     },
     {
       "name": "GPT-6.3 Astra - how to get 101% of the best OpenAI model (full prompting course)",
@@ -245247,6 +246333,68 @@
       ],
       "fetched_at": "2026-12-24T09:29:58.375381+00:00",
       "path": "articles/2026-11-13-author-mem-sql-memory-empowered-text-to-sql.md"
+    },
+    {
+      "name": "MasterFabric · On-Prem LLM Stack",
+      "genre": "rag",
+      "url": "https://github.com/masterfabric/masterfabric-onprem-llm-stack",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEに記載された測定値はApple M4 Pro上のDocker/Colima、k3d環境で得た結果で、CPU推論。別環境での再現性は未確認。README上でライセンスが明示されているかは、提供されたREADME本文の範囲では確認できない。 GitHub APIでライセンスを確認できていません。",
+      "repo": "masterfabric/masterfabric-onprem-llm-stack",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "size_kb": 2561,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-23",
+      "archived": false,
+      "license": "unknown",
+      "commits_30d": 0,
+      "commits_90d": 68,
+      "commit_cadence": "monthly",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/gurkandev/status/2124024662413770896"
+      ],
+      "fetched_at": "2026-12-26T10:15:57.856076+00:00",
+      "path": "entries/rag/masterfabric-masterfabric-onprem-llm-stack.md",
+      "summary": "READMEによると、ローカルKubernetes上でオープンウェイトのチャットモデルと埋め込みモデルをOpenAI互換APIとして提供し、pgvectorの文書コーパスを検索するRAG APIを構成する。入力・検索コンテキスト・出力へのガードレール、リクエストごとのクロスエンコーダ再ランキング、Prometheusと"
+    },
+    {
+      "name": "MasterFabric · Secure Data AI",
+      "genre": "rag",
+      "url": "https://github.com/masterfabric/masterfabric-secure-data-ai",
+      "repo": "masterfabric/masterfabric-secure-data-ai",
+      "license": "unknown",
+      "stars": 0,
+      "language": "Python",
+      "created": "2026-11-21",
+      "updated": "2026-11-23",
+      "forks": 0,
+      "open_issues": 0,
+      "commits_30d": 0,
+      "commit_cadence": "monthly",
+      "commits_90d": 65,
+      "size_kb": 3298,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "README抜粋にQuickstart以降の内容が含まれず、依存関係、実行条件、最短手順、制限事項は確認できない。READMEの評価値はリポジトリ作者による報告で、独立実測ではない。リポジトリのライセンスはAPI情報で不明。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/gurkandev/status/2124024662413770896"
+      ],
+      "fetched_at": "2026-12-26T10:16:42.103035+00:00",
+      "path": "entries/rag/masterfabric-masterfabric-secure-data-ai.md",
+      "summary": "合成データを対象に、PIIの検出・マスキング、DuckDBでの列マスキングと行フィルタ、ACL適用後に検索するRAG、OWASP LLM向けガードレール、プロンプトインジェクション対策、ハッシュチェーン監査ログ、消去処理、データ主体リクエスト処理を扱う。README記載の評価では、RAG評価で未許可チャンクが99.6%"
     },
     {
       "type": "model",
@@ -266267,6 +267415,37 @@
       "summary": "BennyDaBallのHyperFlow INT8重みをロードするComfyUIノード。"
     },
     {
+      "name": "MiniMax-H3-Looped (Looped-H3 v2.1)",
+      "genre": "video-gen",
+      "url": "https://github.com/ModelsLab/MiniMax-H3-Looped",
+      "repo": "ModelsLab/MiniMax-H3-Looped",
+      "license": "unknown",
+      "stars": 3,
+      "language": "Python",
+      "created": "2026-12-25",
+      "updated": "2026-12-26",
+      "forks": 1,
+      "open_issues": 0,
+      "commits_30d": 2,
+      "commit_cadence": "monthly",
+      "commits_90d": 2,
+      "size_kb": 35,
+      "archived": false,
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "READMEの推論時間・音声品質・Whisper評価・画質等の数値は開発者の報告で、独立した再現確認はない。READMEにライセンスの記載がなく、コードおよびモデル重みの利用条件は確認できない。 GitHub APIでライセンスを確認できていません。",
+      "type": "repo",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136641074026496350"
+      ],
+      "fetched_at": "2026-12-26T10:10:12.688300+00:00",
+      "path": "entries/video-gen/modelslab-minimax-h3-looped.md",
+      "summary": "READMEでは、MiniMax-H3を基盤にした動画と32 kHzステレオ音声の生成を説明し、テキストからの生成と静止画を使った動画生成のCLI例、Python API例を掲載している。ループ回数や先頭フレーム固定などの設定例もある。"
+    },
+    {
       "name": "mbc2",
       "genre": "video-gen",
       "url": "https://github.com/Khalil-Alturk/mbc2",
@@ -268448,6 +269627,30 @@
       "fetched_at": "2026-12-24T09:54:41.458135+00:00",
       "path": "models/video-gen/akhaliq-minimax-h3-image-fun-controlnet-union-2.0.md",
       "summary": "配布者のREADMEでは、MiniMax-H3動画モデルにCanny、Depth、HED、MLSD、Pose、Scribble、Layout、Grayの制御動画を入力するControlNet-Union-2.0として説明されている。動画インペイントにも対応すると記載。READMEはH3-Image DiTでは制御信号が"
+    },
+    {
+      "name": "MiniMax-H3-Looped (Looped-H3 v2.1)",
+      "genre": "video-gen",
+      "url": "https://huggingface.co/ModelsLab/MiniMax-H3-Looped",
+      "model": "ModelsLab/MiniMax-H3-Looped",
+      "license": "other",
+      "downloads": 0,
+      "likes": 19,
+      "created": "2026-12-25",
+      "updated": "2026-12-26",
+      "flags": [
+        "unverified"
+      ],
+      "risk_notes": "ベンチマーク値はREADMEにある開発元の報告で、独立した再測定は未確認。利用条件は上流モデルのライセンスにも依存する可能性があるため、実際の利用前に各モデルの条件を確認してください。",
+      "type": "model",
+      "added": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "https://x.com/mapte_fireball/status/2136641074026496350"
+      ],
+      "fetched_at": "2026-12-26T10:09:21.637699+00:00",
+      "path": "models/video-gen/modelslab-minimax-h3-looped.md",
+      "summary": "開発元のREADMEは、テキストから動画と32 kHzステレオ音声を生成し、任意の静止画を起点にした動画生成もできると説明しています。lock_first_frame による先頭フレーム固定オプションも記載されています。これらの機能・効果は開発元の説明です。"
     },
     {
       "name": "Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA",
